@@ -118665,20 +118665,20 @@
     "id": "mcq-bcc0e4f00968e522d2eadf51",
     "sourceIndex": 1431,
     "kind": "practice",
-    "q": "An 85-year-old man with Parkinson disease and recurrent falls freezes when walking through doorways. He takes carbidopa-levodopa and quetiapine for hallucinations. Examination shows a shuffling gait, reduced arm swing, and difficulty with tandem walking. Which advice about physical therapy and cueing is appropriate?",
+    "q": "An 85-year-old with Parkinson disease freezes at doorways. Timed straight walking improves after treadmill practice, but the doorway arrests persist. Repeated practice with auditory pacing has also failed. Visual acuity is preserved. Which rehabilitation plan best matches his response?",
     "o": [
-      "Offer cueing therapy with an expectation of established long-term benefit",
-      "Avoid visual cueing because it is associated with more freezing episodes",
-      "Avoid auditory pacing because it is associated with poorer gait performance",
-      "Offer external cueing therapy and assess the individual gait response"
+      "Rehearse steps over floor lines",
+      "Train to a metronome rhythm",
+      "Progress straight treadmill distance",
+      "Rehearse large arm movements"
     ],
-    "c": 3,
+    "c": 0,
     "accepted": [
-      3
+      0
     ],
     "t": "Hazzard",
-    "explanation": "**External cueing with auditory pacing, a walking stick or visual cues can improve gait and reduce freezing in some patients.** The long-term benefits of these exercise interventions remain unknown.\n\n**A. Offer cueing therapy with an expectation of established long-term benefit.** Cueing improves gait for some patients, but the long-term benefits of all the exercise interventions in Parkinson disease are still unknown.\n**B. Avoid visual cueing because it is associated with more freezing episodes.** Visual cues are one of the external cueing strategies that can decrease episodes of freezing for some patients, the reverse of this claim.\n**C. Avoid auditory pacing because it is associated with poorer gait performance.** Auditory pacing is an external cue that can improve gait, and the success of rhythmic cueing led to trials of treadmill training.\n**D. Offer external cueing therapy and assess the individual gait response.** External cues can improve gait and decrease freezing in some patients but not all, so his individual gait response is assessed.\n\nTrap: Promising established long-term benefit tempts because cueing does improve gait and freezing, but the long-term benefits of exercise interventions in Parkinson disease are still unknown.\n\nReference · Hazzard 8e, pp. 831–832.",
-    "ref": "Hazzard 8e, pp. 831–832",
+    "explanation": "**External cues help selected patients. Try a visual marker at the doorway and reassess the response.**\n\n**A. Rehearse steps over floor lines.** A floor line offers an alternative external cue at the site where he still freezes.\n**B. Train to a metronome rhythm.** Auditory pacing can reduce freezing in some patients, but his observed episodes persisted with rhythmic sound.\n**C. Progress straight treadmill distance.** Improved walking speed and distance do not establish improved initiation at the doorway.\n**D. Rehearse large arm movements.** High-amplitude practice targets general motor performance, whereas a visual cue already improved the specific barrier.\n\nTrap: A metronome rhythm can be useful for freezing, but it repeats the auditory strategy that already failed.\n\nReference · Hazzard 8e, ch. 55, pp. 831–832 and Zoetewei et al., J Parkinsons Dis 2024, Assessments.",
+    "ref": "Hazzard 8e, ch. 55, pp. 831–832 and Zoetewei et al., J Parkinsons Dis 2024, Assessments",
     "images": [],
     "topic": 40,
     "law": false,
@@ -118686,46 +118686,46 @@
     "chapterTitle": "Rehabilitation",
     "sourceType": "Hazzard practice",
     "sourceChecked": {
-      "release": "v678",
-      "route": "source-review",
-      "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed.",
-      "locator": "p. 832",
+      "release": "practice-rewrite-8",
+      "route": "practice-rewrite",
+      "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 55",
+      "locator": "Hazzard 8e, ch. 55, pp. 831–832 and Zoetewei et al., J Parkinsons Dis 2024, Assessments",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-12T22:33:51+02:00"
+      "changedAt": "2026-12-15T22:33:17+00:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Offer cueing therapy with an expectation of established long-term benefit.** Cueing improves gait for some patients, but the long-term benefits of all the exercise interventions in Parkinson disease are still unknown."
+          "body": ". Rehearse steps over floor lines.** A floor line offers an alternative external cue at the site where he still freezes."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Avoid visual cueing because it is associated with more freezing episodes.** Visual cues are one of the external cueing strategies that can decrease episodes of freezing for some patients, the reverse of this claim."
+          "body": ". Train to a metronome rhythm.** Auditory pacing can reduce freezing in some patients, but his observed episodes persisted with rhythmic sound."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Avoid auditory pacing because it is associated with poorer gait performance.** Auditory pacing is an external cue that can improve gait, and the success of rhythmic cueing led to trials of treadmill training."
+          "body": ". Progress straight treadmill distance.** Improved walking speed and distance do not establish improved initiation at the doorway."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Offer external cueing therapy and assess the individual gait response.** External cues can improve gait and decrease freezing in some patients but not all, so his individual gait response is assessed."
+          "body": ". Rehearse large arm movements.** High-amplitude practice targets general motor performance, whereas a visual cue already improved the specific barrier."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**External cueing with auditory pacing, a walking stick or visual cues can improve gait and reduce freezing in some patients.** The long-term benefits of these exercise interventions remain unknown.\n"
+        "text": "**External cues help selected patients. Try a visual marker at the doorway and reassess the response.**\n"
       },
       {
         "options": [
@@ -118748,7 +118748,7 @@
         ]
       },
       {
-        "text": "\nTrap: Promising established long-term benefit tempts because cueing does improve gait and freezing, but the long-term benefits of exercise interventions in Parkinson disease are still unknown.\n\nReference · Hazzard 8e, pp. 831–832."
+        "text": "\nTrap: A metronome rhythm can be useful for freezing, but it repeats the auditory strategy that already failed.\n\nReference · Hazzard 8e, ch. 55, pp. 831–832 and Zoetewei et al., J Parkinsons Dis 2024, Assessments."
       }
     ],
     "content_changed": true
@@ -129089,20 +129089,20 @@
     "id": "mcq-5370ea051bdd319b25804b14",
     "sourceIndex": 1544,
     "kind": "practice",
-    "q": "An 88-year-old man with Parkinson disease of 12 years' standing has seen silent, well-formed figures of people in his living room for 2 years, and he knows they are not real. He is admitted with pneumonia. His wife says that last week he recited the months backward for the nurse without error. Which finding most directly shows a new delirium?",
+    "q": "An 88-year-old with Parkinson disease and longstanding formed hallucinations develops fluctuating inattention over 24 hours during pneumonia. He remains fully alert but repeatedly gives illogical, unrelated replies. The visions are unchanged. Which interpretation follows from the Confusion Assessment Method?",
     "o": [
-      "Figures of people in the room, the same ones he has described at home for 2 years",
-      "His recall for appointments and names has slowly worsened over the past 8 months",
-      "Today he halts at October going back through the year and loses his place",
-      "He gives the wrong date and the wrong hospital name, but follows talk easily"
+      "Lucid periods favor stable disease",
+      "Reduced arousal is still needed",
+      "The visions supply the third feature",
+      "The findings support delirium"
     ],
-    "c": 2,
+    "c": 3,
     "accepted": [
-      2
+      3
     ],
     "t": "Hazzard",
-    "explanation": "**Acute onset and inattention are the central features of delirium.** A change from his own baseline on a simple attention task such as the months backward shows it, whereas long-standing hallucinations and disorientation alone do not.\n\n**A. Figures of people in the room, the same ones he has described at home for 2 years.** Hallucinations he has had for 2 years with insight are part of his Parkinson disease, not evidence of an acute change.\n**B. His recall for appointments and names has slowly worsened over the past 8 months.** A decline over 8 months is insidious, the pattern of dementia rather than delirium.\n**C. Today he halts at October going back through the year and loses his place.** Reciting the months backward without error last week and failing today is an acute change in attention, a central feature of delirium.\n**D. He gives the wrong date and the wrong hospital name, but follows talk easily.** Disorientation is a frequently associated feature, not a cardinal one, and with attention intact it does not establish delirium.\n\nTrap: The wrong date and hospital name tempt because disorientation is common in delirium, but it is an associated feature rather than a cardinal one, whereas the newly failed months-backward test decides.\n\nReference · Hazzard 8e, ch. 58, p. 883.",
-    "ref": "Hazzard 8e, ch. 58, p. 883",
+    "explanation": "**Acute fluctuation and inattention require either disorganized thinking or altered consciousness. Illogical replies complete the algorithm despite preserved alertness.**\n\n**A. Lucid periods favor stable disease.** Brief recovery can occur during delirium and does not negate the change from baseline.\n**B. Reduced arousal is still needed.** An altered level of consciousness is an alternative to disorganized thinking, not an additional requirement.\n**C. The visions supply the third feature.** Chronic hallucinations overlap with Parkinson symptoms and do not substitute for disorganized thinking in this algorithm.\n**D. The findings support delirium.** The acute fluctuating course, inattention and illogical replies together satisfy the required combination.\n\nTrap: Reduced arousal can complete the algorithm, but his disorganized replies already meet the alternative criterion.\n\nReference · Hazzard 8e, ch. 58, pp. 883–885, Table 58-3. Inouye et al., Ann Intern Med 1990, Measurements and Main Results and Witt et al., J Neurol 2024, How is delirium diagnosed in Parkinson disease?.",
+    "ref": "Hazzard 8e, ch. 58, pp. 883–885, Table 58-3. Inouye et al., Ann Intern Med 1990, Measurements and Main Results and Witt et al., J Neurol 2024, How is delirium diagnosed in Parkinson disease?",
     "images": [],
     "topic": 40,
     "law": false,
@@ -129110,46 +129110,46 @@
     "chapterTitle": "Delirium",
     "sourceType": "Hazzard practice",
     "sourceChecked": {
-      "release": "v718",
-      "route": "fix78-harden",
+      "release": "practice-rewrite-8",
+      "route": "practice-rewrite",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 58",
-      "locator": "p. 883",
+      "locator": "Hazzard 8e, ch. 58, pp. 883–885, Table 58-3. Inouye et al., Ann Intern Med 1990, Measurements and Main Results and Witt et al., J Neurol 2024, How is delirium diagnosed in Parkinson disease?",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-13T16:54:01+00:00"
+      "changedAt": "2026-12-15T22:33:17+00:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Figures of people in the room, the same ones he has described at home for 2 years.** Hallucinations he has had for 2 years with insight are part of his Parkinson disease, not evidence of an acute change."
+          "body": ". Lucid periods favor stable disease.** Brief recovery can occur during delirium and does not negate the change from baseline."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". His recall for appointments and names has slowly worsened over the past 8 months.** A decline over 8 months is insidious, the pattern of dementia rather than delirium."
+          "body": ". Reduced arousal is still needed.** An altered level of consciousness is an alternative to disorganized thinking, not an additional requirement."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Today he halts at October going back through the year and loses his place.** Reciting the months backward without error last week and failing today is an acute change in attention, a central feature of delirium."
+          "body": ". The visions supply the third feature.** Chronic hallucinations overlap with Parkinson symptoms and do not substitute for disorganized thinking in this algorithm."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". He gives the wrong date and the wrong hospital name, but follows talk easily.** Disorientation is a frequently associated feature, not a cardinal one, and with attention intact it does not establish delirium."
+          "body": ". The findings support delirium.** The acute fluctuating course, inattention and illogical replies together satisfy the required combination."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Acute onset and inattention are the central features of delirium.** A change from his own baseline on a simple attention task such as the months backward shows it, whereas long-standing hallucinations and disorientation alone do not.\n"
+        "text": "**Acute fluctuation and inattention require either disorganized thinking or altered consciousness. Illogical replies complete the algorithm despite preserved alertness.**\n"
       },
       {
         "options": [
@@ -129172,7 +129172,7 @@
         ]
       },
       {
-        "text": "\nTrap: The wrong date and hospital name tempt because disorientation is common in delirium, but it is an associated feature rather than a cardinal one, whereas the newly failed months-backward test decides.\n\nReference · Hazzard 8e, ch. 58, p. 883."
+        "text": "\nTrap: Reduced arousal can complete the algorithm, but his disorganized replies already meet the alternative criterion.\n\nReference · Hazzard 8e, ch. 58, pp. 883–885, Table 58-3. Inouye et al., Ann Intern Med 1990, Measurements and Main Results and Witt et al., J Neurol 2024, How is delirium diagnosed in Parkinson disease?."
       }
     ],
     "content_changed": true
@@ -131028,20 +131028,20 @@
     "id": "mcq-1a600327d37cdbbd4ebcf0e4",
     "sourceIndex": 1565,
     "kind": "practice",
-    "q": "A 77-year-old man with early Parkinson disease lives alone and independently manages his IADLs. His daughter requests power of attorney because she believes he has dementia. He has mild rest tremor, cogwheeling, and bradykinesia. MoCA is 24/30 with visuospatial and executive errors, but he accurately describes his medicines, manages finances online, and drives safely. Which response addresses the discrepancy between cognitive screening and function?",
+    "q": "A 77-year-old with Parkinson disease developed formed visual hallucinations 6 months after motor onset. For another 7 years he managed daily life normally. Over 18 months he has lost route-finding and medication-management skills. Testing confirms global, spatial and executive decline. Which diagnosis fits?",
     "o": [
-      "Arrange formal neuropsychological assessment of the cognitive findings",
-      "Treat the MoCA result as establishing loss of decision-making capacity",
-      "Diagnose Parkinson disease dementia from the screening result",
-      "Treat his independent function as excluding cognitive impairment"
+      "Parkinson disease dementia",
+      "Dementia with Lewy bodies",
+      "Parkinson-related mild impairment",
+      "Superimposed hypoactive delirium"
     ],
     "c": 0,
     "accepted": [
       0
     ],
     "t": "Hazzard",
-    "explanation": "**Neuropsychological assessment confirms impairment and clarifies its type, and Parkinson disease dementia requires cognitive impairment severe enough to impair daily living.**\n\n**A. Arrange formal neuropsychological assessment of the cognitive findings.** Formal testing confirms whether his visuospatial and executive errors are a true objective impairment, which with intact function would be mild cognitive impairment in Parkinson disease rather than dementia. His score of 24 of 30 falls below the cutoff score of 26, where the test detects 90% of mild cognitive impairment.\n**B. Treat the MoCA result as establishing loss of decision-making capacity.** A screening score alone does not establish lost capacity, and he manages medicines, money and driving.\n**C. Diagnose Parkinson disease dementia from the screening result.** Parkinson disease dementia needs cognitive impairment severe enough to impair daily living, which he does not have.\n**D. Treat his independent function as excluding cognitive impairment.** Mild cognitive impairment in Parkinson disease means objective impairment without functional loss, so function does not exclude it.\n\nTrap: Diagnosing Parkinson disease dementia from the score is tempting, but dementia needs functional impairment, whereas he functions well.\n\nReference · Hazzard 8e, ch. 57, pp. 867, 870; Nasreddine et al., J Am Geriatr Soc 2005;53:695–699.",
-    "ref": "Hazzard 8e, ch. 57, pp. 867, 870",
+    "explanation": "**Cognitive dependence years after established motor disease supports Parkinson disease dementia. Early hallucinations do not set the onset of dementia.**\n\n**A. Parkinson disease dementia.** Global decline and deficits in multiple domains now disrupt navigation and medication management after years of independence.\n**B. Dementia with Lewy bodies.** This designation fits dementia beginning before or within a year of parkinsonism, whereas the early symptom here was hallucination.\n**C. Parkinson-related mild impairment.** The loss of independent medication management from impaired planning exceeds the functional limit for mild impairment.\n**D. Superimposed hypoactive delirium.** A progressive cognitive decline without an acute fluctuating change would not fit the usual hours-to-days onset of delirium.\n\nTrap: Dementia with Lewy bodies is tempting from the early visions, but the one-year distinction concerns the onset of dementia itself.\n\nReference · Hazzard 8e, ch. 57, pp. 867, 870, ch. 58, p. 883 and ch. 61, p. 941, Table 61-4. Kalbe et al., J Neurol 2024, Assessment of cognitive impairment.",
+    "ref": "Hazzard 8e, ch. 57, pp. 867, 870, ch. 58, p. 883 and ch. 61, p. 941, Table 61-4. Kalbe et al., J Neurol 2024, Assessment of cognitive impairment",
     "images": [],
     "topic": 40,
     "law": false,
@@ -131049,46 +131049,46 @@
     "chapterTitle": "Cognitive Changes in Normal and Pathologic Aging",
     "sourceType": "Hazzard practice",
     "sourceChecked": {
-      "release": "v678",
-      "route": "source-review",
-      "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed.",
-      "locator": "p. 867; p. 870",
+      "release": "practice-rewrite-8",
+      "route": "practice-rewrite",
+      "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 57",
+      "locator": "Hazzard 8e, ch. 57, pp. 867, 870, ch. 58, p. 883 and ch. 61, p. 941, Table 61-4. Kalbe et al., J Neurol 2024, Assessment of cognitive impairment",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-12T22:53:11+02:00"
+      "changedAt": "2026-12-15T22:33:17+00:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Arrange formal neuropsychological assessment of the cognitive findings.** Formal testing confirms whether his visuospatial and executive errors are a true objective impairment, which with intact function would be mild cognitive impairment in Parkinson disease rather than dementia. His score of 24 of 30 falls below the cutoff score of 26, where the test detects 90% of mild cognitive impairment."
+          "body": ". Parkinson disease dementia.** Global decline and deficits in multiple domains now disrupt navigation and medication management after years of independence."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Treat the MoCA result as establishing loss of decision-making capacity.** A screening score alone does not establish lost capacity, and he manages medicines, money and driving."
+          "body": ". Dementia with Lewy bodies.** This designation fits dementia beginning before or within a year of parkinsonism, whereas the early symptom here was hallucination."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Diagnose Parkinson disease dementia from the screening result.** Parkinson disease dementia needs cognitive impairment severe enough to impair daily living, which he does not have."
+          "body": ". Parkinson-related mild impairment.** The loss of independent medication management from impaired planning exceeds the functional limit for mild impairment."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Treat his independent function as excluding cognitive impairment.** Mild cognitive impairment in Parkinson disease means objective impairment without functional loss, so function does not exclude it."
+          "body": ". Superimposed hypoactive delirium.** A progressive cognitive decline without an acute fluctuating change would not fit the usual hours-to-days onset of delirium."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Neuropsychological assessment confirms impairment and clarifies its type, and Parkinson disease dementia requires cognitive impairment severe enough to impair daily living.**\n"
+        "text": "**Cognitive dependence years after established motor disease supports Parkinson disease dementia. Early hallucinations do not set the onset of dementia.**\n"
       },
       {
         "options": [
@@ -131111,9 +131111,10 @@
         ]
       },
       {
-        "text": "\nTrap: Diagnosing Parkinson disease dementia from the score is tempting, but dementia needs functional impairment, whereas he functions well.\n\nReference · Hazzard 8e, ch. 57, pp. 867, 870; Nasreddine et al., J Am Geriatr Soc 2005;53:695–699."
+        "text": "\nTrap: Dementia with Lewy bodies is tempting from the early visions, but the one-year distinction concerns the onset of dementia itself.\n\nReference · Hazzard 8e, ch. 57, pp. 867, 870, ch. 58, p. 883 and ch. 61, p. 941, Table 61-4. Kalbe et al., J Neurol 2024, Assessment of cognitive impairment."
       }
-    ]
+    ],
+    "content_changed": true
   },
   {
     "id": "mcq-2c223c2f36036e7414b416d7",
@@ -131487,20 +131488,20 @@
     "id": "mcq-786946bb4f99fad83d6d571c",
     "sourceIndex": 1570,
     "kind": "practice",
-    "q": "A 76-year-old woman with Parkinson disease started pramipexole 2 years ago and now has compulsive online shopping and gambling debts. When her neurologist halved the dose, her slowness and stiffness worsened, and she asks to go back to the old dose. She takes no levodopa. What is the best management?",
+    "q": "A 76-year-old with Parkinson disease developed gambling debts on pramipexole. A supervised reduction controlled the gambling. Two attempts to stop the final low dose produced severe, prolonged withdrawal symptoms despite adequate motor control with levodopa. Which strategy best balances the competing risks?",
     "o": [
-      "Return to the old pramipexole dose and ask her family to manage the money",
-      "Taper pramipexole and treat her motor symptoms with carbidopa-levodopa",
-      "Switch pramipexole to the rotigotine patch, a steadier dopamine agonist",
-      "Keep the halved dose and add quetiapine to curb the urges"
+      "Restore the previous full dose",
+      "Switch to a full-dose rotigotine patch",
+      "Taper to the lowest dose she tolerates",
+      "Add quetiapine to permit withdrawal"
     ],
-    "c": 1,
+    "c": 2,
     "accepted": [
-      1
+      2
     ],
     "t": "Hazzard",
-    "explanation": "**Impulse control disorders are dose dependent with dopamine agonists and much less common with levodopa, so the agonist is reduced or stopped and levodopa covers the motor symptoms.**\n\n**A. Return to the old pramipexole dose and ask her family to manage the money.** Impulse control disorders (compulsive shopping and gambling) are dose-dependent dopamine agonist adverse effects, so restoring the full pramipexole dose perpetuates the trigger despite family oversight.\n**B. Taper pramipexole and treat her motor symptoms with carbidopa-levodopa.** Carbidopa-levodopa is the most effective oral motor therapy and is safer than dopamine agonists in patients older than 70 years, with much lower risk of impulse control disorders.\n**C. Switch pramipexole to the rotigotine patch, a steadier dopamine agonist.** Transdermal rotigotine is still a dopamine agonist (stimulating D1, D2, and D3 receptors) and carries the same class risk of impulse control disorders as pramipexole.\n**D. Keep the halved dose and add quetiapine to curb the urges.** Antipsychotics such as quetiapine manage drug-induced hallucinations rather than impulse control behaviors, whereas continuing the agonist sustains the underlying dopaminergic cause.\n\nTrap: The rotigotine patch is tempting because steady delivery seems gentler, but it is a dopamine agonist, whereas levodopa carries much less risk.\n\nReference · Hazzard 8e, ch. 61, pp. 943, 946.",
-    "ref": "Hazzard 8e, ch. 61, pp. 943, 946",
+    "explanation": "**When agonist withdrawal prevents complete discontinuation, aim for the lowest tolerated dose while monitoring the impulse control disorder.**\n\n**A. Restore the previous full dose.** Returning to the original exposure risks recurrence of the dose-related gambling behavior.\n**B. Switch to a full-dose rotigotine patch.** Transdermal delivery still exposes her to a dopamine agonist. Impulsive behavior is a risk across this class.\n**C. Taper to the lowest dose she tolerates.** Further reduction has twice caused severe withdrawal, and the gambling already responded to dose reduction.\n**D. Add quetiapine to permit withdrawal.** Quetiapine lacks supporting evidence as treatment for the underlying impulse control disorder.\n\nTrap: Restoring the previous full dose could relieve withdrawal but would restore the exposure associated with gambling.\n\nReference · Hazzard 8e, ch. 61, pp. 943–944, 946. Witt et al., J Neurol 2024, Impulse control disorders and Höglinger et al., Neurol Res Pract 2024, Akinetic crisis and withdrawal syndromes.",
+    "ref": "Hazzard 8e, ch. 61, pp. 943–944, 946. Witt et al., J Neurol 2024, Impulse control disorders and Höglinger et al., Neurol Res Pract 2024, Akinetic crisis and withdrawal syndromes",
     "images": [],
     "topic": 40,
     "law": false,
@@ -131508,46 +131509,46 @@
     "chapterTitle": "Parkinson Disease and Related Disorders",
     "sourceType": "Hazzard practice",
     "sourceChecked": {
-      "release": "v731",
-      "route": "fix78-harden",
+      "release": "practice-rewrite-8",
+      "route": "practice-rewrite",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 61",
-      "locator": "ch. 61, pp. 943, 946",
+      "locator": "Hazzard 8e, ch. 61, pp. 943–944, 946. Witt et al., J Neurol 2024, Impulse control disorders and Höglinger et al., Neurol Res Pract 2024, Akinetic crisis and withdrawal syndromes",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-13T19:10:42+00:00"
+      "changedAt": "2026-12-15T22:33:17+00:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Return to the old pramipexole dose and ask her family to manage the money.** Impulse control disorders (compulsive shopping and gambling) are dose-dependent dopamine agonist adverse effects, so restoring the full pramipexole dose perpetuates the trigger despite family oversight."
+          "body": ". Restore the previous full dose.** Returning to the original exposure risks recurrence of the dose-related gambling behavior."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Taper pramipexole and treat her motor symptoms with carbidopa-levodopa.** Carbidopa-levodopa is the most effective oral motor therapy and is safer than dopamine agonists in patients older than 70 years, with much lower risk of impulse control disorders."
+          "body": ". Switch to a full-dose rotigotine patch.** Transdermal delivery still exposes her to a dopamine agonist. Impulsive behavior is a risk across this class."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Switch pramipexole to the rotigotine patch, a steadier dopamine agonist.** Transdermal rotigotine is still a dopamine agonist (stimulating D1, D2, and D3 receptors) and carries the same class risk of impulse control disorders as pramipexole."
+          "body": ". Taper to the lowest dose she tolerates.** Further reduction has twice caused severe withdrawal, and the gambling already responded to dose reduction."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Keep the halved dose and add quetiapine to curb the urges.** Antipsychotics such as quetiapine manage drug-induced hallucinations rather than impulse control behaviors, whereas continuing the agonist sustains the underlying dopaminergic cause."
+          "body": ". Add quetiapine to permit withdrawal.** Quetiapine lacks supporting evidence as treatment for the underlying impulse control disorder."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Impulse control disorders are dose dependent with dopamine agonists and much less common with levodopa, so the agonist is reduced or stopped and levodopa covers the motor symptoms.**\n"
+        "text": "**When agonist withdrawal prevents complete discontinuation, aim for the lowest tolerated dose while monitoring the impulse control disorder.**\n"
       },
       {
         "options": [
@@ -131570,7 +131571,7 @@
         ]
       },
       {
-        "text": "\nTrap: The rotigotine patch is tempting because steady delivery seems gentler, but it is a dopamine agonist, whereas levodopa carries much less risk.\n\nReference · Hazzard 8e, ch. 61, pp. 943, 946."
+        "text": "\nTrap: Restoring the previous full dose could relieve withdrawal but would restore the exposure associated with gambling.\n\nReference · Hazzard 8e, ch. 61, pp. 943–944, 946. Witt et al., J Neurol 2024, Impulse control disorders and Höglinger et al., Neurol Res Pract 2024, Akinetic crisis and withdrawal syndromes."
       }
     ],
     "content_changed": true
@@ -136839,20 +136840,20 @@
     "id": "mcq-f1c3a5bc15d26f12564b740c",
     "sourceIndex": 1628,
     "kind": "practice",
-    "q": "An 82-year-old woman develops slowness and rigidity 3 weeks after starting metoclopramide 10 mg three times daily for nausea. What is the best approach?",
+    "q": "An 82-year-old developed bilateral slowness and cogwheel rigidity after 4 months of metoclopramide. It was stopped 5 weeks ago. Examination shows improvement but persistent rigidity. There were no earlier motor symptoms. Which interpretation best guides follow-up?",
     "o": [
-      "Start carbidopa–levodopa and reassess",
-      "Stop or reduce the culprit drug",
-      "Add an antimuscarinic for the rigidity",
-      "Reassure her that this is normal aging"
+      "Onset was too late for this reaction",
+      "Recovery is still within the usual window",
+      "Persistence establishes underlying disease",
+      "The residual signs indicate tardive dyskinesia"
     ],
     "c": 1,
     "accepted": [
       1
     ],
     "t": "Hazzard",
-    "explanation": "**Anti-dopaminergic drugs such as metoclopramide can cause parkinsonism that is mistaken for a new disease and treated with another drug, so stopping or reducing the culprit is the better approach.**\n\n**A. Start carbidopa–levodopa and reassess.** Starting carbidopa-levodopa adds a second drug to treat an adverse effect of metoclopramide, creating a classic prescribing cascade. Anti-Parkinson therapy exposes her unnecessarily to orthostatic hypotension and delirium while leaving dopamine-receptor blockade active.\n**B. Stop or reduce the culprit drug.** Metoclopramide is an antidopaminergic medication that induces parkinsonism mimicking idiopathic Parkinson disease, so discontinuing or reducing the dose removes the offending cause.\n**C. Add an antimuscarinic for the rigidity.** Adding an antimuscarinic exposes an older woman to confusion, delirium, and anticholinergic toxicity instead of reversing metoclopramide's antidopaminergic mechanism.\n**D. Reassure her that this is normal aging.** Drug-induced parkinsonism closely resembles idiopathic Parkinson disease and is often misattributed to aging or a new illness. Symptom onset 3 weeks after starting metoclopramide points directly to a reversible medication effect rather than normal aging.\n\nTrap: Carbidopa–levodopa is tempting as treating parkinsonism, but it starts a prescribing cascade.\n\nReference · Hazzard 8e, ch. 22, p. 305, Table 22-2.",
-    "ref": "Hazzard 8e, ch. 22, p. 305, Table 22-2",
+    "explanation": "**Metoclopramide can cause parkinsonism during the first 6 months. Recovery often takes 2 to 3 months after withdrawal, so persistent signs at week 5 remain compatible.**\n\n**A. Onset was too late for this reaction.** The onset after 4 months falls within the common first 6 months of exposure.\n**B. Recovery is still within the usual window.** Five weeks is shorter than the usual 2 to 3 months for parkinsonian symptoms to subside.\n**C. Persistence establishes underlying disease.** A much longer course after complete withdrawal could suggest unmasked Parkinson disease, whereas she is already improving.\n**D. The residual signs indicate tardive dyskinesia.** Tardive dyskinesia produces involuntary movements, rather than a residual syndrome of slowness and rigidity.\n\nTrap: Persistence can suggest underlying disease after prolonged withdrawal, but the current course is short and improving.\n\nReference · Hazzard 8e, ch. 22, p. 305 and ch. 61, pp. 940–941. Metoclopramide prescribing information, sections 5.1–5.2 and Postuma et al., Mov Disord 2015, PDF p. 8.",
+    "ref": "Hazzard 8e, ch. 22, p. 305 and ch. 61, pp. 940–941. Metoclopramide prescribing information, sections 5.1–5.2 and Postuma et al., Mov Disord 2015, PDF p. 8",
     "images": [],
     "topic": 40,
     "law": false,
@@ -136860,46 +136861,46 @@
     "chapterTitle": "MEDICATION PRESCRIBING AND DE-PRESCRIBING",
     "sourceType": "Hazzard practice",
     "sourceChecked": {
-      "release": "v754",
-      "route": "fix78-harden",
-      "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 22, Table 22-2",
-      "locator": "ch. 22, p. 305, Table 22-2",
+      "release": "practice-rewrite-8",
+      "route": "practice-rewrite",
+      "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 22",
+      "locator": "Hazzard 8e, ch. 22, p. 305 and ch. 61, pp. 940–941. Metoclopramide prescribing information, sections 5.1–5.2 and Postuma et al., Mov Disord 2015, PDF p. 8",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-14T00:04:05+00:00"
+      "changedAt": "2026-12-15T22:33:17+00:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Start carbidopa–levodopa and reassess.** Starting carbidopa-levodopa adds a second drug to treat an adverse effect of metoclopramide, creating a classic prescribing cascade. Anti-Parkinson therapy exposes her unnecessarily to orthostatic hypotension and delirium while leaving dopamine-receptor blockade active."
+          "body": ". Onset was too late for this reaction.** The onset after 4 months falls within the common first 6 months of exposure."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Stop or reduce the culprit drug.** Metoclopramide is an antidopaminergic medication that induces parkinsonism mimicking idiopathic Parkinson disease, so discontinuing or reducing the dose removes the offending cause."
+          "body": ". Recovery is still within the usual window.** Five weeks is shorter than the usual 2 to 3 months for parkinsonian symptoms to subside."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Add an antimuscarinic for the rigidity.** Adding an antimuscarinic exposes an older woman to confusion, delirium, and anticholinergic toxicity instead of reversing metoclopramide's antidopaminergic mechanism."
+          "body": ". Persistence establishes underlying disease.** A much longer course after complete withdrawal could suggest unmasked Parkinson disease, whereas she is already improving."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Reassure her that this is normal aging.** Drug-induced parkinsonism closely resembles idiopathic Parkinson disease and is often misattributed to aging or a new illness. Symptom onset 3 weeks after starting metoclopramide points directly to a reversible medication effect rather than normal aging."
+          "body": ". The residual signs indicate tardive dyskinesia.** Tardive dyskinesia produces involuntary movements, rather than a residual syndrome of slowness and rigidity."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Anti-dopaminergic drugs such as metoclopramide can cause parkinsonism that is mistaken for a new disease and treated with another drug, so stopping or reducing the culprit is the better approach.**\n"
+        "text": "**Metoclopramide can cause parkinsonism during the first 6 months. Recovery often takes 2 to 3 months after withdrawal, so persistent signs at week 5 remain compatible.**\n"
       },
       {
         "options": [
@@ -136922,7 +136923,7 @@
         ]
       },
       {
-        "text": "\nTrap: Carbidopa–levodopa is tempting as treating parkinsonism, but it starts a prescribing cascade.\n\nReference · Hazzard 8e, ch. 22, p. 305, Table 22-2."
+        "text": "\nTrap: Persistence can suggest underlying disease after prolonged withdrawal, but the current course is short and improving.\n\nReference · Hazzard 8e, ch. 22, p. 305 and ch. 61, pp. 940–941. Metoclopramide prescribing information, sections 5.1–5.2 and Postuma et al., Mov Disord 2015, PDF p. 8."
       }
     ],
     "content_changed": true
@@ -519745,6 +519746,3174 @@
     "sourceChecked": {
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 59",
       "locator": "Hazzard 8e, ch. 59, pp. 915–916 and ch. 18, p. 256",
+      "outcome": "VERIFIED"
+    }
+  },
+  {
+    "id": "mcq-94e84a40e8ac550ca60e108f",
+    "sourceIndex": 12027,
+    "kind": "practice",
+    "q": "A 74-year-old with reduced facial expression and left arm swing has definite rigidity. Painful finger arthritis limits rapid hand testing. Toe tapping is slow initially and becomes smaller, with progressive pauses despite full strength. Which observation completes the motor syndrome of parkinsonism?",
+    "o": [
+      "Reduced facial animation",
+      "Diminishing foot movement",
+      "Pain-limited finger speed",
+      "Asymmetric arm swing"
+    ],
+    "c": 1,
+    "accepted": [
+      1
+    ],
+    "t": "Hazzard",
+    "explanation": "**Slowness with progressively smaller movements establishes limb bradykinesia. In combination with rigidity, the toe movements establish parkinsonism despite an unreliable hand examination.**\n\n**A. Reduced facial animation.** Facial bradykinesia is suggestive but cannot replace evidence of bradykinesia during a limb task.\n**B. Diminishing foot movement.** Toe tapping is a valid limb task and shows progressive decrement in addition to slowness.\n**C. Pain-limited finger speed.** Slow finger movements without demonstrable decrement are insufficient, particularly when movement hurts.\n**D. Asymmetric arm swing.** Reduced swing is a useful clue but cannot by itself demonstrate progressive slowing or loss of amplitude during repetition.\n\nTrap: Pain-limited finger speed can mimic bradykinesia, but the additional decrement is demonstrable at the foot.\n\nReference · Hazzard 8e, ch. 61, pp. 939–941. Postuma et al., Mov Disord 2015, Bradykinesia, PDF p. 5 and Gelyana et al., Curr Neurol Neurosci Rep 2026, Overview of Parkinsonism.",
+    "ref": "Hazzard 8e, ch. 61, pp. 939–941. Postuma et al., Mov Disord 2015, Bradykinesia, PDF p. 5 and Gelyana et al., Curr Neurol Neurosci Rep 2026, Overview of Parkinsonism",
+    "images": [],
+    "topic": 40,
+    "law": false,
+    "chapter": "61",
+    "chapterTitle": "Parkinson Disease and Related Disorders",
+    "sourceType": "Hazzard practice",
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Reduced facial animation.** Facial bradykinesia is suggestive but cannot replace evidence of bradykinesia during a limb task."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Diminishing foot movement.** Toe tapping is a valid limb task and shows progressive decrement in addition to slowness."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Pain-limited finger speed.** Slow finger movements without demonstrable decrement are insufficient, particularly when movement hurts."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Asymmetric arm swing.** Reduced swing is a useful clue but cannot by itself demonstrate progressive slowing or loss of amplitude during repetition."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**Slowness with progressively smaller movements establishes limb bradykinesia. In combination with rigidity, the toe movements establish parkinsonism despite an unreliable hand examination.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Pain-limited finger speed can mimic bradykinesia, but the additional decrement is demonstrable at the foot.\n\nReference · Hazzard 8e, ch. 61, pp. 939–941. Postuma et al., Mov Disord 2015, Bradykinesia, PDF p. 5 and Gelyana et al., Curr Neurol Neurosci Rep 2026, Overview of Parkinsonism."
+      }
+    ],
+    "sourceChecked": {
+      "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 61",
+      "locator": "Hazzard 8e, ch. 61, pp. 939–941. Postuma et al., Mov Disord 2015, Bradykinesia, PDF p. 5 and Gelyana et al., Curr Neurol Neurosci Rep 2026, Overview of Parkinsonism",
+      "outcome": "VERIFIED"
+    }
+  },
+  {
+    "id": "mcq-4293bc4cf7ea2b3fc5d2e92f",
+    "sourceIndex": 12028,
+    "kind": "practice",
+    "q": "A 69-year-old with clear limb bradykinesia has a postural hand tremor and isolated cogwheeling at the wrist. Repeated observation at rest shows no tremor. Which additional finding during passive elbow movement would establish the second cardinal sign needed for parkinsonism?",
+    "o": [
+      "Resistance confined to rapid extension",
+      "Rhythmic catches on a supple background",
+      "Uniform resistance at different speeds",
+      "Resistance confined to active opposition"
+    ],
+    "c": 2,
+    "accepted": [
+      2
+    ],
+    "t": "Hazzard",
+    "explanation": "**Rigidity produces resistance independent of movement speed in a relaxed limb. Cogwheeling without underlying sustained resistance does not suffice.**\n\n**A. Resistance confined to rapid extension.** A speed-dependent increase in tone points toward spasticity rather than parkinsonian rigidity.\n**B. Rhythmic catches on a supple background.** An isolated cogwheel sensation can reflect transmitted tremor and does not establish rigidity.\n**C. Uniform resistance at different speeds.** Passive resistance independent of speed meets the rigidity criterion when the patient is relaxed.\n**D. Resistance confined to active opposition.** Resistance from failure to relax during passive testing cannot establish increased muscle tone.\n\nTrap: Rhythmic catches are tempting because of the wrist finding, but cogwheeling needs an underlying increase in tone.\n\nReference · Hazzard 8e, ch. 61, pp. 939–941 and Postuma et al., Mov Disord 2015, Rigidity, PDF p. 5.",
+    "ref": "Hazzard 8e, ch. 61, pp. 939–941 and Postuma et al., Mov Disord 2015, Rigidity, PDF p. 5",
+    "images": [],
+    "topic": 40,
+    "law": false,
+    "chapter": "61",
+    "chapterTitle": "Parkinson Disease and Related Disorders",
+    "sourceType": "Hazzard practice",
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Resistance confined to rapid extension.** A speed-dependent increase in tone points toward spasticity rather than parkinsonian rigidity."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Rhythmic catches on a supple background.** An isolated cogwheel sensation can reflect transmitted tremor and does not establish rigidity."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Uniform resistance at different speeds.** Passive resistance independent of speed meets the rigidity criterion when the patient is relaxed."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Resistance confined to active opposition.** Resistance from failure to relax during passive testing cannot establish increased muscle tone."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**Rigidity produces resistance independent of movement speed in a relaxed limb. Cogwheeling without underlying sustained resistance does not suffice.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Rhythmic catches are tempting because of the wrist finding, but cogwheeling needs an underlying increase in tone.\n\nReference · Hazzard 8e, ch. 61, pp. 939–941 and Postuma et al., Mov Disord 2015, Rigidity, PDF p. 5."
+      }
+    ],
+    "sourceChecked": {
+      "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 61",
+      "locator": "Hazzard 8e, ch. 61, pp. 939–941 and Postuma et al., Mov Disord 2015, Rigidity, PDF p. 5",
+      "outcome": "VERIFIED"
+    }
+  },
+  {
+    "id": "mcq-b2b02a22bd38319250ff3f73",
+    "sourceIndex": 12029,
+    "kind": "practice",
+    "q": "A 71-year-old has unilateral bradykinesia with progressive decrement and normal tone. A hand tremor appears several seconds after arm extension and disappears when he starts reaching. He has been holding objects throughout the visit. What should the examiner do before classifying the motor syndrome?",
+    "o": [
+      "Compare successive handwriting samples",
+      "Prolong the outstretched arm posture",
+      "Repeat finger-to-nose movements",
+      "Inspect the relaxed wrist at rest"
+    ],
+    "c": 3,
+    "accepted": [
+      3
+    ],
+    "t": "Hazzard",
+    "explanation": "**A delayed postural tremor may be re-emergent, but classifying it as a rest tremor requires observation in a genuinely relaxed limb.**\n\n**A. Compare successive handwriting samples.** Writing can accentuate kinetic tremor but cannot demonstrate the missing rest component.\n**B. Prolong the outstretched arm posture.** A longer postural observation still cannot establish whether tremor occurs in the absence of voluntary activity.\n**C. Repeat finger-to-nose movements.** This assesses action tremor and leaves the motor requirement for a resting observation unresolved.\n**D. Inspect the relaxed wrist at rest.** With the arm relaxed and free of tasks, the examiner can determine whether the tremor also occurs at rest.\n\nTrap: Prolonging the outstretched arm posture may bring out re-emergent tremor, but it does not replace observing the relaxed hand.\n\nReference · Hazzard 8e, ch. 61, pp. 939–940 and Postuma et al., Mov Disord 2015, Rest tremor, PDF p. 5.",
+    "ref": "Hazzard 8e, ch. 61, pp. 939–940 and Postuma et al., Mov Disord 2015, Rest tremor, PDF p. 5",
+    "images": [],
+    "topic": 40,
+    "law": false,
+    "chapter": "61",
+    "chapterTitle": "Parkinson Disease and Related Disorders",
+    "sourceType": "Hazzard practice",
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Compare successive handwriting samples.** Writing can accentuate kinetic tremor but cannot demonstrate the missing rest component."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Prolong the outstretched arm posture.** A longer postural observation still cannot establish whether tremor occurs in the absence of voluntary activity."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Repeat finger-to-nose movements.** This assesses action tremor and leaves the motor requirement for a resting observation unresolved."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Inspect the relaxed wrist at rest.** With the arm relaxed and free of tasks, the examiner can determine whether the tremor also occurs at rest."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**A delayed postural tremor may be re-emergent, but classifying it as a rest tremor requires observation in a genuinely relaxed limb.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Prolonging the outstretched arm posture may bring out re-emergent tremor, but it does not replace observing the relaxed hand.\n\nReference · Hazzard 8e, ch. 61, pp. 939–940 and Postuma et al., Mov Disord 2015, Rest tremor, PDF p. 5."
+      }
+    ],
+    "sourceChecked": {
+      "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 61",
+      "locator": "Hazzard 8e, ch. 61, pp. 939–940 and Postuma et al., Mov Disord 2015, Rest tremor, PDF p. 5",
+      "outcome": "VERIFIED"
+    }
+  },
+  {
+    "id": "mcq-c101e21709bfcd156a3906d1",
+    "sourceIndex": 12030,
+    "kind": "practice",
+    "q": "A 76-year-old developed asymmetric bradykinesia and rigidity 3 years ago. Levodopa restored near-normal function and limb rest tremor was documented. He walked independently until a pelvic fracture prompted wheelchair use under non-weight-bearing orders. Other findings are typical. Which interpretation fits the diagnostic criteria for Parkinson disease?",
+    "o": [
+      "The wheelchair lowers clinical certainty",
+      "Prior tremor no longer supports diagnosis",
+      "Clinically established disease still fits",
+      "Diagnosis requires presynaptic imaging"
+    ],
+    "c": 2,
+    "accepted": [
+      2
+    ],
+    "t": "Hazzard",
+    "explanation": "**Wheelchair dependence explained by a fracture does not indicate rapid parkinsonian progression. The motor response and documented rest tremor support clinically established Parkinson disease.**\n\n**A. The wheelchair lowers clinical certainty.** Use within 5 years matters when parkinsonian gait impairment is responsible, whereas his restriction follows injury.\n**B. Prior tremor no longer supports diagnosis.** A limb rest tremor documented on an earlier examination remains supportive even when absent on treatment.\n**C. Clinically established disease still fits.** An independently sufficient orthopedic cause prevents attributing wheelchair use to rapid neurological deterioration.\n**D. Diagnosis requires presynaptic imaging.** The clinical diagnosis can be made without functional dopamine imaging when the necessary clinical features are documented.\n\nTrap: Reduced clinical certainty from wheelchair use would misattribute an orthopedic restriction to the neurological disease.\n\nReference · Hazzard 8e, ch. 61, pp. 939–941 and Postuma et al., Mov Disord 2015, Table 1 and confounding conditions, PDF pp. 4, 6–8.",
+    "ref": "Hazzard 8e, ch. 61, pp. 939–941 and Postuma et al., Mov Disord 2015, Table 1 and confounding conditions, PDF pp. 4, 6–8",
+    "images": [],
+    "topic": 40,
+    "law": false,
+    "chapter": "61",
+    "chapterTitle": "Parkinson Disease and Related Disorders",
+    "sourceType": "Hazzard practice",
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". The wheelchair lowers clinical certainty.** Use within 5 years matters when parkinsonian gait impairment is responsible, whereas his restriction follows injury."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Prior tremor no longer supports diagnosis.** A limb rest tremor documented on an earlier examination remains supportive even when absent on treatment."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Clinically established disease still fits.** An independently sufficient orthopedic cause prevents attributing wheelchair use to rapid neurological deterioration."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Diagnosis requires presynaptic imaging.** The clinical diagnosis can be made without functional dopamine imaging when the necessary clinical features are documented."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**Wheelchair dependence explained by a fracture does not indicate rapid parkinsonian progression. The motor response and documented rest tremor support clinically established Parkinson disease.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Reduced clinical certainty from wheelchair use would misattribute an orthopedic restriction to the neurological disease.\n\nReference · Hazzard 8e, ch. 61, pp. 939–941 and Postuma et al., Mov Disord 2015, Table 1 and confounding conditions, PDF pp. 4, 6–8."
+      }
+    ],
+    "sourceChecked": {
+      "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 61",
+      "locator": "Hazzard 8e, ch. 61, pp. 939–941 and Postuma et al., Mov Disord 2015, Table 1 and confounding conditions, PDF pp. 4, 6–8",
+      "outcome": "VERIFIED"
+    }
+  },
+  {
+    "id": "mcq-7f78a0078b0df8fd599d2b8c",
+    "sourceIndex": 12031,
+    "kind": "practice",
+    "q": "A 70-year-old with 4 years of levodopa-responsive parkinsonism now requires soft food because of progressive swallowing impairment. Speech remains intelligible. Dental disease and structural causes have been excluded. Alongside swallowing support, how should this development affect diagnostic planning?",
+    "o": [
+      "Wait for speech to become unintelligible",
+      "Reconsider when tube feeding begins",
+      "Investigate an atypical syndrome",
+      "Attribute it to inadequate levodopa"
+    ],
+    "c": 2,
+    "accepted": [
+      2
+    ],
+    "t": "Hazzard",
+    "explanation": "**Dysphagia requiring soft food within 5 years constitutes early severe bulbar dysfunction. Reassess for an atypical parkinsonian disorder.**\n\n**A. Wait for speech to become unintelligible.** Severe speech impairment is an alternative indicator of bulbar dysfunction rather than a prerequisite for the swallowing criterion.\n**B. Reconsider when tube feeding begins.** Tube feeding qualifies, but a required soft diet already meets the severity threshold.\n**C. Investigate an atypical syndrome.** The need for modified food consistency already qualifies within the first 5 years, even with clear speech.\n**D. Attribute it to inadequate levodopa.** Swallowing impairment can resist dopamine replacement even when limb symptoms respond, so undertreatment cannot be assumed.\n\nTrap: Waiting for tube feeding overlooks the required soft diet, which already qualifies as severe dysphagia in this setting.\n\nReference · Hazzard 8e, ch. 61, pp. 939–941 and Postuma et al., Mov Disord 2015, Early bulbar dysfunction, PDF pp. 6, 8.",
+    "ref": "Hazzard 8e, ch. 61, pp. 939–941 and Postuma et al., Mov Disord 2015, Early bulbar dysfunction, PDF pp. 6, 8",
+    "images": [],
+    "topic": 40,
+    "law": false,
+    "chapter": "61",
+    "chapterTitle": "Parkinson Disease and Related Disorders",
+    "sourceType": "Hazzard practice",
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Wait for speech to become unintelligible.** Severe speech impairment is an alternative indicator of bulbar dysfunction rather than a prerequisite for the swallowing criterion."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Reconsider when tube feeding begins.** Tube feeding qualifies, but a required soft diet already meets the severity threshold."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Investigate an atypical syndrome.** The need for modified food consistency already qualifies within the first 5 years, even with clear speech."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Attribute it to inadequate levodopa.** Swallowing impairment can resist dopamine replacement even when limb symptoms respond, so undertreatment cannot be assumed."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**Dysphagia requiring soft food within 5 years constitutes early severe bulbar dysfunction. Reassess for an atypical parkinsonian disorder.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Waiting for tube feeding overlooks the required soft diet, which already qualifies as severe dysphagia in this setting.\n\nReference · Hazzard 8e, ch. 61, pp. 939–941 and Postuma et al., Mov Disord 2015, Early bulbar dysfunction, PDF pp. 6, 8."
+      }
+    ],
+    "sourceChecked": {
+      "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 61",
+      "locator": "Hazzard 8e, ch. 61, pp. 939–941 and Postuma et al., Mov Disord 2015, Early bulbar dysfunction, PDF pp. 6, 8",
+      "outcome": "VERIFIED"
+    }
+  },
+  {
+    "id": "mcq-62f9aef30b1d0e735705013e",
+    "sourceIndex": 12032,
+    "kind": "practice",
+    "q": "A 73-year-old man with 2 years of asymmetric parkinsonism develops severe urinary retention and erectile dysfunction. Ultrasound also shows prostatic enlargement. He has preserved mobility and cognition. What should the team establish before interpreting the retention as early autonomic failure?",
+    "o": [
+      "Whether erectile symptoms came first",
+      "Whether urgency came before retention",
+      "Whether obstruction is responsible",
+      "Whether blood pressure falls upright"
+    ],
+    "c": 2,
+    "accepted": [
+      2
+    ],
+    "t": "Hazzard",
+    "explanation": "**Severe urinary retention within 5 years raises concern for autonomic failure. In men this requires associated erectile dysfunction and exclusion of prostatic obstruction.**\n\n**A. Whether erectile symptoms came first.** The criterion requires associated erectile dysfunction, without specifying that it precede the urinary symptoms.\n**B. Whether urgency came before retention.** Severe retention itself can qualify after alternative causes have been excluded, without a prior incontinent phase.\n**C. Whether obstruction is responsible.** Prostatic obstruction can explain retention independently of neurological disease and must be assessed before attribution.\n**D. Whether blood pressure falls upright.** Orthostatic hypotension is an alternative manifestation of autonomic failure and cannot establish the cause of his retention.\n\nTrap: Checking whether blood pressure falls upright can reveal another autonomic sign, but it cannot identify the mechanism of retention.\n\nReference · Hazzard 8e, ch. 61, pp. 941, 943. Postuma et al., Mov Disord 2015, PDF p. 8 and Wenning et al., Mov Disord 2022, Table 3.",
+    "ref": "Hazzard 8e, ch. 61, pp. 941, 943. Postuma et al., Mov Disord 2015, PDF p. 8 and Wenning et al., Mov Disord 2022, Table 3",
+    "images": [],
+    "topic": 40,
+    "law": false,
+    "chapter": "61",
+    "chapterTitle": "Parkinson Disease and Related Disorders",
+    "sourceType": "Hazzard practice",
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Whether erectile symptoms came first.** The criterion requires associated erectile dysfunction, without specifying that it precede the urinary symptoms."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Whether urgency came before retention.** Severe retention itself can qualify after alternative causes have been excluded, without a prior incontinent phase."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Whether obstruction is responsible.** Prostatic obstruction can explain retention independently of neurological disease and must be assessed before attribution."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Whether blood pressure falls upright.** Orthostatic hypotension is an alternative manifestation of autonomic failure and cannot establish the cause of his retention."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**Severe urinary retention within 5 years raises concern for autonomic failure. In men this requires associated erectile dysfunction and exclusion of prostatic obstruction.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Checking whether blood pressure falls upright can reveal another autonomic sign, but it cannot identify the mechanism of retention.\n\nReference · Hazzard 8e, ch. 61, pp. 941, 943. Postuma et al., Mov Disord 2015, PDF p. 8 and Wenning et al., Mov Disord 2022, Table 3."
+      }
+    ],
+    "sourceChecked": {
+      "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 61",
+      "locator": "Hazzard 8e, ch. 61, pp. 941, 943. Postuma et al., Mov Disord 2015, PDF p. 8 and Wenning et al., Mov Disord 2022, Table 3",
+      "outcome": "VERIFIED"
+    }
+  },
+  {
+    "id": "mcq-65ea67d97df7bcf539d951d8",
+    "sourceIndex": 12033,
+    "kind": "practice",
+    "q": "A 75-year-old with levodopa-responsive bradykinesia now appears symmetric on examination. His neurologist recorded isolated right-sided rigidity at onset, with left-sided involvement 18 months later. Facial expression is reduced and limb rest tremor has never been seen. Which statement best fits the diagnostic history?",
+    "o": [
+      "The sequence fits Parkinson disease",
+      "Current symmetry outweighs the early record",
+      "Absent rest tremor rules out Parkinson disease",
+      "Symmetry favors supranuclear palsy now"
+    ],
+    "c": 0,
+    "accepted": [
+      0
+    ],
+    "t": "Hazzard",
+    "explanation": "**The symmetry warning requires bilateral onset without side predominance as well as a symmetric examination. Later spread does not erase a unilateral beginning.**\n\n**A. The sequence fits Parkinson disease.** Motor findings that begin on one side can become bilateral as Parkinson disease progresses.\n**B. Current symmetry outweighs the early record.** This warning requires symmetric involvement at onset, whereas only one side was affected initially.\n**C. Absent rest tremor rules out Parkinson disease.** The absence of tremor is less discriminating than the pattern of onset and motor response.\n**D. Symmetry favors supranuclear palsy now.** Symmetric parkinsonism can accompany this disorder. Other characteristic findings include early postural instability and prominent axial rigidity.\n\nTrap: Current symmetry is tempting as an atypical sign, but the initial lateralization determines whether this warning applies.\n\nReference · Hazzard 8e, ch. 61, pp. 939–941. Postuma et al., Mov Disord 2015, Table 1, PDF p. 6 and Gelyana et al., Curr Neurol Neurosci Rep 2026, Parkinson’s Disease.",
+    "ref": "Hazzard 8e, ch. 61, pp. 939–941. Postuma et al., Mov Disord 2015, Table 1, PDF p. 6 and Gelyana et al., Curr Neurol Neurosci Rep 2026, Parkinson’s Disease",
+    "images": [],
+    "topic": 40,
+    "law": false,
+    "chapter": "61",
+    "chapterTitle": "Parkinson Disease and Related Disorders",
+    "sourceType": "Hazzard practice",
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". The sequence fits Parkinson disease.** Motor findings that begin on one side can become bilateral as Parkinson disease progresses."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Current symmetry outweighs the early record.** This warning requires symmetric involvement at onset, whereas only one side was affected initially."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Absent rest tremor rules out Parkinson disease.** The absence of tremor is less discriminating than the pattern of onset and motor response."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Symmetry favors supranuclear palsy now.** Symmetric parkinsonism can accompany this disorder. Other characteristic findings include early postural instability and prominent axial rigidity."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**The symmetry warning requires bilateral onset without side predominance as well as a symmetric examination. Later spread does not erase a unilateral beginning.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Current symmetry is tempting as an atypical sign, but the initial lateralization determines whether this warning applies.\n\nReference · Hazzard 8e, ch. 61, pp. 939–941. Postuma et al., Mov Disord 2015, Table 1, PDF p. 6 and Gelyana et al., Curr Neurol Neurosci Rep 2026, Parkinson’s Disease."
+      }
+    ],
+    "sourceChecked": {
+      "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 61",
+      "locator": "Hazzard 8e, ch. 61, pp. 939–941. Postuma et al., Mov Disord 2015, Table 1, PDF p. 6 and Gelyana et al., Curr Neurol Neurosci Rep 2026, Parkinson’s Disease",
+      "outcome": "VERIFIED"
+    }
+  },
+  {
+    "id": "mcq-e18676d21b0ab30b7a7e2180",
+    "sourceIndex": 12034,
+    "kind": "practice",
+    "q": "A 79-year-old with hypertension has 4 years of progressive bilateral leg bradykinesia, rigidity and freezing. Arm movements and downgaze remain normal. Brain imaging shows multiple basal ganglia lacunes with extensive small-vessel disease, preserved ventricular proportions and normal midbrain volume. Levodopa has offered little benefit. Which diagnosis fits best?",
+    "o": [
+      "Idiopathic Parkinson disease",
+      "Vascular parkinsonism",
+      "Normal pressure hydrocephalus",
+      "Progressive supranuclear palsy"
+    ],
+    "c": 1,
+    "accepted": [
+      1
+    ],
+    "t": "Hazzard",
+    "explanation": "**Symmetric leg-predominant parkinsonism with ischemic lesions favors vascular parkinsonism. Restriction to the legs beyond 3 years argues against idiopathic Parkinson disease.**\n\n**A. Idiopathic Parkinson disease.** Continued restriction to the lower limbs for more than 3 years is an exclusion criterion.\n**B. Vascular parkinsonism.** The distribution of symptoms and the documented ischemic burden support a vascular contribution.\n**C. Normal pressure hydrocephalus.** Freezing can occur, but the expected ventricular enlargement is absent and the scan instead shows extensive lacunar disease.\n**D. Progressive supranuclear palsy.** Early freezing can suggest this disorder, but downgaze remains intact and the distribution of infarcts supports a vascular cause.\n\nTrap: Normal pressure hydrocephalus can resemble this gait syndrome, but lacunes rather than ventricular enlargement dominate the imaging.\n\nReference · Hazzard 8e, ch. 61, pp. 940–941, Tables 61-3 and 61-4. Postuma et al., Mov Disord 2015, PDF p. 8 and Gelyana et al., Curr Neurol Neurosci Rep 2026, Vascular parkinsonism.",
+    "ref": "Hazzard 8e, ch. 61, pp. 940–941, Tables 61-3 and 61-4. Postuma et al., Mov Disord 2015, PDF p. 8 and Gelyana et al., Curr Neurol Neurosci Rep 2026, Vascular parkinsonism",
+    "images": [],
+    "topic": 40,
+    "law": false,
+    "chapter": "61",
+    "chapterTitle": "Parkinson Disease and Related Disorders",
+    "sourceType": "Hazzard practice",
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Idiopathic Parkinson disease.** Continued restriction to the lower limbs for more than 3 years is an exclusion criterion."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Vascular parkinsonism.** The distribution of symptoms and the documented ischemic burden support a vascular contribution."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Normal pressure hydrocephalus.** Freezing can occur, but the expected ventricular enlargement is absent and the scan instead shows extensive lacunar disease."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Progressive supranuclear palsy.** Early freezing can suggest this disorder, but downgaze remains intact and the distribution of infarcts supports a vascular cause."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**Symmetric leg-predominant parkinsonism with ischemic lesions favors vascular parkinsonism. Restriction to the legs beyond 3 years argues against idiopathic Parkinson disease.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Normal pressure hydrocephalus can resemble this gait syndrome, but lacunes rather than ventricular enlargement dominate the imaging.\n\nReference · Hazzard 8e, ch. 61, pp. 940–941, Tables 61-3 and 61-4. Postuma et al., Mov Disord 2015, PDF p. 8 and Gelyana et al., Curr Neurol Neurosci Rep 2026, Vascular parkinsonism."
+      }
+    ],
+    "sourceChecked": {
+      "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 61",
+      "locator": "Hazzard 8e, ch. 61, pp. 940–941, Tables 61-3 and 61-4. Postuma et al., Mov Disord 2015, PDF p. 8 and Gelyana et al., Curr Neurol Neurosci Rep 2026, Vascular parkinsonism",
+      "outcome": "VERIFIED"
+    }
+  },
+  {
+    "id": "mcq-f0667686cfb0ca76d89a2b4b",
+    "sourceIndex": 12035,
+    "kind": "practice",
+    "q": "An otherwise typical 71-year-old with asymmetric parkinsonism has fallen three times during his second year of symptoms. One fall followed documented syncope, another occurred on sheet ice, and one was an unexplained backward fall while turning indoors. Which conclusion should guide reassessment?",
+    "o": [
+      "Both nonsyncopal falls meet the definition",
+      "Balance-related recurrence is unconfirmed",
+      "The blackout confirms postural instability",
+      "Falls become informative after year three"
+    ],
+    "c": 1,
+    "accepted": [
+      1
+    ],
+    "t": "Hazzard",
+    "explanation": "**The early warning sign requires more than one fall per year from impaired balance within 3 years. Syncope and an exceptional environmental hazard do not establish recurrent imbalance.**\n\n**A. Both nonsyncopal falls meet the definition.** Slipping on ice is excluded when a person with normal balance would also be likely to fall.\n**B. Balance-related recurrence is unconfirmed.** The indoor fall is concerning, but one such event in a year falls short of the recurrence criterion.\n**C. The blackout confirms postural instability.** A fall due to loss of consciousness should be investigated separately from falls caused by impaired balance.\n**D. Falls become informative after year three.** The early years are precisely when recurrent falls from impaired balance raise concern for an alternative diagnosis.\n\nTrap: Counting both nonsyncopal falls overlooks the circumstances on the ice, where a person with intact balance could also fall.\n\nReference · Hazzard 8e, ch. 61, pp. 940–941 and Postuma et al., Mov Disord 2015, Recurrent falls, PDF pp. 8–9.",
+    "ref": "Hazzard 8e, ch. 61, pp. 940–941 and Postuma et al., Mov Disord 2015, Recurrent falls, PDF pp. 8–9",
+    "images": [],
+    "topic": 40,
+    "law": false,
+    "chapter": "61",
+    "chapterTitle": "Parkinson Disease and Related Disorders",
+    "sourceType": "Hazzard practice",
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Both nonsyncopal falls meet the definition.** Slipping on ice is excluded when a person with normal balance would also be likely to fall."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Balance-related recurrence is unconfirmed.** The indoor fall is concerning, but one such event in a year falls short of the recurrence criterion."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". The blackout confirms postural instability.** A fall due to loss of consciousness should be investigated separately from falls caused by impaired balance."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Falls become informative after year three.** The early years are precisely when recurrent falls from impaired balance raise concern for an alternative diagnosis."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**The early warning sign requires more than one fall per year from impaired balance within 3 years. Syncope and an exceptional environmental hazard do not establish recurrent imbalance.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Counting both nonsyncopal falls overlooks the circumstances on the ice, where a person with intact balance could also fall.\n\nReference · Hazzard 8e, ch. 61, pp. 940–941 and Postuma et al., Mov Disord 2015, Recurrent falls, PDF pp. 8–9."
+      }
+    ],
+    "sourceChecked": {
+      "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 61",
+      "locator": "Hazzard 8e, ch. 61, pp. 940–941 and Postuma et al., Mov Disord 2015, Recurrent falls, PDF pp. 8–9",
+      "outcome": "VERIFIED"
+    }
+  },
+  {
+    "id": "mcq-23225100d7af2663de6c634f",
+    "sourceIndex": 12036,
+    "kind": "practice",
+    "q": "A 73-year-old taking levodopa reports unchanged hand slowness over 6 years. His prescription has increased several times since diagnosis. He brings a symptom diary from his first year. Which step best determines whether the apparent stability warrants reconsidering the diagnosis?",
+    "o": [
+      "Accept his unchanged symptom report",
+      "Get prior serial motor examinations",
+      "Arrange an acute levodopa challenge",
+      "Compare the two most recent visits"
+    ],
+    "c": 1,
+    "accepted": [
+      1
+    ],
+    "t": "Hazzard",
+    "explanation": "**Lack of motor progression is concerning only when documented over at least 5 years and unexplained by treatment. Review longitudinal examinations and the treatment course together.**\n\n**A. Accept his unchanged symptom report.** Escalating treatment could preserve apparent function despite progression, so the report alone is insufficient.\n**B. Get prior serial motor examinations.** A retrospective symptom account cannot establish continuous absence of progression on clinical examination.\n**C. Arrange an acute levodopa challenge.** A substantial acute response can support the diagnosis but cannot establish the course over previous years.\n**D. Compare the two most recent visits.** A recent plateau is insufficient unless the record establishes continuous stability across at least 5 years.\n\nTrap: An unchanged symptom report after dose increases can reflect successful compensation for progression.\n\nReference · Hazzard 8e, ch. 61, pp. 939–941. Postuma et al., Mov Disord 2015, PDF p. 8 and Hopfner et al., J Neurol 2024, question 4.",
+    "ref": "Hazzard 8e, ch. 61, pp. 939–941. Postuma et al., Mov Disord 2015, PDF p. 8 and Hopfner et al., J Neurol 2024, question 4",
+    "images": [],
+    "topic": 40,
+    "law": false,
+    "chapter": "61",
+    "chapterTitle": "Parkinson Disease and Related Disorders",
+    "sourceType": "Hazzard practice",
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Accept his unchanged symptom report.** Escalating treatment could preserve apparent function despite progression, so the report alone is insufficient."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Get prior serial motor examinations.** A retrospective symptom account cannot establish continuous absence of progression on clinical examination."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Arrange an acute levodopa challenge.** A substantial acute response can support the diagnosis but cannot establish the course over previous years."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Compare the two most recent visits.** A recent plateau is insufficient unless the record establishes continuous stability across at least 5 years."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**Lack of motor progression is concerning only when documented over at least 5 years and unexplained by treatment. Review longitudinal examinations and the treatment course together.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: An unchanged symptom report after dose increases can reflect successful compensation for progression.\n\nReference · Hazzard 8e, ch. 61, pp. 939–941. Postuma et al., Mov Disord 2015, PDF p. 8 and Hopfner et al., J Neurol 2024, question 4."
+      }
+    ],
+    "sourceChecked": {
+      "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 61",
+      "locator": "Hazzard 8e, ch. 61, pp. 939–941. Postuma et al., Mov Disord 2015, PDF p. 8 and Hopfner et al., J Neurol 2024, question 4",
+      "outcome": "VERIFIED"
+    }
+  },
+  {
+    "id": "mcq-9ab96b9c21961d8e36b9973e",
+    "sourceIndex": 12037,
+    "kind": "practice",
+    "q": "A 67-year-old reports progressive smell loss, constipation and dream enactment over 3 years. Evaluation finds no alternative explanation. Sleep testing confirms loss of normal muscle relaxation during rapid eye movement sleep. He remains independent. Which next assessment best guides clinical classification?",
+    "o": [
+      "Quantify odor identification again",
+      "Repeat overnight polysomnography",
+      "Request striatal transporter imaging",
+      "Test repetitive actions and rigidity"
+    ],
+    "c": 3,
+    "accepted": [
+      3
+    ],
+    "t": "Hazzard",
+    "explanation": "**A cluster of unexplained nonmotor symptoms warrants evaluation for parkinsonism. Clinical motor diagnosis requires limb bradykinesia with rigidity or rest tremor.**\n\n**A. Quantify odor identification again.** Objective olfactory loss can support a diagnosis but does not establish a motor syndrome.\n**B. Repeat overnight polysomnography.** The sleep disorder may precede several synucleinopathies and cannot distinguish them or establish motor onset.\n**C. Request striatal transporter imaging.** Abnormal uptake can indicate nigrostriatal degeneration but cannot replace demonstration of the cardinal motor signs.\n**D. Test repetitive actions and rigidity.** Limb slowing with progressive decrement plus rigidity would establish motor parkinsonism even without tremor.\n\nTrap: Repeating overnight polysomnography would confirm a relevant early marker, but the missing information is motor examination.\n\nReference · Hazzard 8e, ch. 61, pp. 939–942. Postuma et al., Mov Disord 2015, PDF p. 5 and Hopfner et al., J Neurol 2024, questions 10a–10b.",
+    "ref": "Hazzard 8e, ch. 61, pp. 939–942. Postuma et al., Mov Disord 2015, PDF p. 5 and Hopfner et al., J Neurol 2024, questions 10a–10b",
+    "images": [],
+    "topic": 40,
+    "law": false,
+    "chapter": "61",
+    "chapterTitle": "Parkinson Disease and Related Disorders",
+    "sourceType": "Hazzard practice",
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Quantify odor identification again.** Objective olfactory loss can support a diagnosis but does not establish a motor syndrome."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Repeat overnight polysomnography.** The sleep disorder may precede several synucleinopathies and cannot distinguish them or establish motor onset."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Request striatal transporter imaging.** Abnormal uptake can indicate nigrostriatal degeneration but cannot replace demonstration of the cardinal motor signs."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Test repetitive actions and rigidity.** Limb slowing with progressive decrement plus rigidity would establish motor parkinsonism even without tremor."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**A cluster of unexplained nonmotor symptoms warrants evaluation for parkinsonism. Clinical motor diagnosis requires limb bradykinesia with rigidity or rest tremor.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Repeating overnight polysomnography would confirm a relevant early marker, but the missing information is motor examination.\n\nReference · Hazzard 8e, ch. 61, pp. 939–942. Postuma et al., Mov Disord 2015, PDF p. 5 and Hopfner et al., J Neurol 2024, questions 10a–10b."
+      }
+    ],
+    "sourceChecked": {
+      "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 61",
+      "locator": "Hazzard 8e, ch. 61, pp. 939–942. Postuma et al., Mov Disord 2015, PDF p. 5 and Hopfner et al., J Neurol 2024, questions 10a–10b",
+      "outcome": "VERIFIED"
+    }
+  },
+  {
+    "id": "mcq-44107c26dcdf331dfecf57de",
+    "sourceIndex": 12038,
+    "kind": "practice",
+    "q": "A 68-year-old develops bilateral rigidity and decrementing movements over 6 weeks, with new personality change and a focal seizure. He is medically stable after emergency treatment. Structural imaging is unremarkable. Which cause warrants targeted investigation before assigning a degenerative diagnosis?",
+    "o": [
+      "Vascular parkinsonism",
+      "Corticobasal syndrome",
+      "Autoimmune encephalitis",
+      "Dementia with Lewy bodies"
+    ],
+    "c": 2,
+    "accepted": [
+      2
+    ],
+    "t": "Hazzard",
+    "explanation": "**Subacute parkinsonism with behavioral change and seizures warrants investigation for autoimmune or paraneoplastic encephalitis. Targeted antibody testing can help establish the cause.**\n\n**A. Vascular parkinsonism.** Symmetric motor signs can fit, but imaging lacks an explanatory ischemic lesion and the seizure accompanies rapid behavioral decline.\n**B. Corticobasal syndrome.** A focal motor event can distract from the absence of the typical highly asymmetric progressive limb syndrome.\n**C. Autoimmune encephalitis.** The time course and combination of seizures with behavioral change support an inflammatory neurological disorder.\n**D. Dementia with Lewy bodies.** Behavioral and motor symptoms can coexist in this disorder, but progression over weeks requires a search for a secondary cause.\n\nTrap: Vascular parkinsonism is tempting with bilateral rigidity, but the imaging offers no corresponding ischemic explanation.\n\nReference · Hazzard 8e, ch. 61, pp. 939–941 and ch. 63, p. 994. Gelyana et al., Curr Neurol Neurosci Rep 2026, Autoimmune and paraneoplastic parkinsonism and Bruno et al., Neurol Clin Pract 2024, Motor Features.",
+    "ref": "Hazzard 8e, ch. 61, pp. 939–941 and ch. 63, p. 994. Gelyana et al., Curr Neurol Neurosci Rep 2026, Autoimmune and paraneoplastic parkinsonism and Bruno et al., Neurol Clin Pract 2024, Motor Features",
+    "images": [],
+    "topic": 40,
+    "law": false,
+    "chapter": "61",
+    "chapterTitle": "Parkinson Disease and Related Disorders",
+    "sourceType": "Hazzard practice",
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Vascular parkinsonism.** Symmetric motor signs can fit, but imaging lacks an explanatory ischemic lesion and the seizure accompanies rapid behavioral decline."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Corticobasal syndrome.** A focal motor event can distract from the absence of the typical highly asymmetric progressive limb syndrome."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Autoimmune encephalitis.** The time course and combination of seizures with behavioral change support an inflammatory neurological disorder."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Dementia with Lewy bodies.** Behavioral and motor symptoms can coexist in this disorder, but progression over weeks requires a search for a secondary cause."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**Subacute parkinsonism with behavioral change and seizures warrants investigation for autoimmune or paraneoplastic encephalitis. Targeted antibody testing can help establish the cause.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Vascular parkinsonism is tempting with bilateral rigidity, but the imaging offers no corresponding ischemic explanation.\n\nReference · Hazzard 8e, ch. 61, pp. 939–941 and ch. 63, p. 994. Gelyana et al., Curr Neurol Neurosci Rep 2026, Autoimmune and paraneoplastic parkinsonism and Bruno et al., Neurol Clin Pract 2024, Motor Features."
+      }
+    ],
+    "sourceChecked": {
+      "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 61",
+      "locator": "Hazzard 8e, ch. 61, pp. 939–941 and ch. 63, p. 994. Gelyana et al., Curr Neurol Neurosci Rep 2026, Autoimmune and paraneoplastic parkinsonism and Bruno et al., Neurol Clin Pract 2024, Motor Features",
+      "outcome": "VERIFIED"
+    }
+  },
+  {
+    "id": "mcq-728f5c6f61cfaecf6bb6fc38",
+    "sourceIndex": 12039,
+    "kind": "practice",
+    "q": "A 74-year-old man with Parkinson disease has persistent painful diabetic neuropathy and moderate depression. Burning in both feet persists throughout his levodopa cycle despite good motor control. Renal and hepatic function are normal. Which single drug best addresses both problems?",
+    "o": [
+      "Gabapentin",
+      "Sertraline",
+      "Mirtazapine",
+      "Duloxetine"
+    ],
+    "c": 3,
+    "accepted": [
+      3
+    ],
+    "t": "Hazzard",
+    "explanation": "**Duloxetine can treat neuropathic pain and is particularly useful when depression coexists in Parkinson disease.**\n\n**A. Gabapentin.** This is another preferred option for neuropathic pain, but it does not address the depressive episode.\n**B. Sertraline.** This antidepressant can help moderate depression with lethargy, but it lacks the preferred dual role for neuropathic pain.\n**C. Mirtazapine.** A depressive episode with prominent insomnia or agitation would favor this agent more than the present pain syndrome.\n**D. Duloxetine.** The continuous neuropathic pain and concurrent depression favor a drug that can treat both conditions.\n\nTrap: Gabapentin fits the pain syndrome, but coexisting depression favors an antidepressant with neuropathic efficacy.\n\nReference · Hazzard 8e, pp. 945, 947, 1063 and Höglinger et al., Neurol Res Pract 2024, PMC11157782, Pain and Affective disorders.",
+    "ref": "Hazzard 8e, pp. 945, 947, 1063 and Höglinger et al., Neurol Res Pract 2024, PMC11157782, Pain and Affective disorders",
+    "images": [],
+    "topic": 40,
+    "law": false,
+    "chapter": "61",
+    "chapterTitle": "Parkinson Disease and Related Disorders",
+    "sourceType": "Hazzard practice",
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Gabapentin.** This is another preferred option for neuropathic pain, but it does not address the depressive episode."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Sertraline.** This antidepressant can help moderate depression with lethargy, but it lacks the preferred dual role for neuropathic pain."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Mirtazapine.** A depressive episode with prominent insomnia or agitation would favor this agent more than the present pain syndrome."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Duloxetine.** The continuous neuropathic pain and concurrent depression favor a drug that can treat both conditions."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**Duloxetine can treat neuropathic pain and is particularly useful when depression coexists in Parkinson disease.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Gabapentin fits the pain syndrome, but coexisting depression favors an antidepressant with neuropathic efficacy.\n\nReference · Hazzard 8e, pp. 945, 947, 1063 and Höglinger et al., Neurol Res Pract 2024, PMC11157782, Pain and Affective disorders."
+      }
+    ],
+    "sourceChecked": {
+      "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 61",
+      "locator": "Hazzard 8e, pp. 945, 947, 1063 and Höglinger et al., Neurol Res Pract 2024, PMC11157782, Pain and Affective disorders",
+      "outcome": "VERIFIED"
+    }
+  },
+  {
+    "id": "mcq-2e096d46583b1e6af688e007",
+    "sourceIndex": 12040,
+    "kind": "practice",
+    "q": "A 78-year-old woman with Parkinson disease limits drinking before outings and drinks most at supper. She feels lightheaded standing each morning and voids four times nightly. Her residual is low. Her cardiac and renal function are normal. Which initial change best addresses both problems?",
+    "o": [
+      "Shift fluid intake earlier",
+      "Reduce the total daily volume",
+      "Start bedtime desmopressin",
+      "Start an antimuscarinic"
+    ],
+    "c": 0,
+    "accepted": [
+      0
+    ],
+    "t": "Hazzard",
+    "explanation": "**Limit late intake to reduce nocturia. Preserve daytime hydration to reduce orthostatic symptoms.**\n\n**A. Shift fluid intake earlier.** Redistributing intake can reduce the evening load. Adequate hydration remains important for upright pressure.\n**B. Reduce the total daily volume.** Reducing total intake risks aggravating morning hypotension when she already restricts daytime fluids.\n**C. Start bedtime desmopressin.** This targets documented nocturnal polyuria and requires monitoring, whereas late fluid intake is already a modifiable contributor.\n**D. Start an antimuscarinic.** This targets reduced bladder capacity, which cannot be inferred from nighttime frequency and a low residual alone.\n\nTrap: Reducing the total daily volume confuses the timing of fluid restriction with limiting the entire day's intake.\n\nReference · Hazzard 8e, pp. 675, 947–948 and Höglinger et al., Neurol Res Pract 2024, PMC11157782, Bladder dysfunction and Orthostatic hypotension.",
+    "ref": "Hazzard 8e, pp. 675, 947–948 and Höglinger et al., Neurol Res Pract 2024, PMC11157782, Bladder dysfunction and Orthostatic hypotension",
+    "images": [],
+    "topic": 40,
+    "law": false,
+    "chapter": "61",
+    "chapterTitle": "Parkinson Disease and Related Disorders",
+    "sourceType": "Hazzard practice",
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Shift fluid intake earlier.** Redistributing intake can reduce the evening load. Adequate hydration remains important for upright pressure."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Reduce the total daily volume.** Reducing total intake risks aggravating morning hypotension when she already restricts daytime fluids."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Start bedtime desmopressin.** This targets documented nocturnal polyuria and requires monitoring, whereas late fluid intake is already a modifiable contributor."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Start an antimuscarinic.** This targets reduced bladder capacity, which cannot be inferred from nighttime frequency and a low residual alone."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**Limit late intake to reduce nocturia. Preserve daytime hydration to reduce orthostatic symptoms.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Reducing the total daily volume confuses the timing of fluid restriction with limiting the entire day's intake.\n\nReference · Hazzard 8e, pp. 675, 947–948 and Höglinger et al., Neurol Res Pract 2024, PMC11157782, Bladder dysfunction and Orthostatic hypotension."
+      }
+    ],
+    "sourceChecked": {
+      "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 61",
+      "locator": "Hazzard 8e, pp. 675, 947–948 and Höglinger et al., Neurol Res Pract 2024, PMC11157782, Bladder dysfunction and Orthostatic hypotension",
+      "outcome": "VERIFIED"
+    }
+  },
+  {
+    "id": "mcq-bcad2ae9ed5d8f6005ec7700",
+    "sourceIndex": 12041,
+    "kind": "practice",
+    "q": "A 76-year-old man with Parkinson disease and documented detrusor overactivity has severe urge leakage despite behavioral and oral therapy. He lives alone, has difficulty fastening buttons and empties his bladder normally. What should the team verify before offering bladder botulinum toxin injections?",
+    "o": [
+      "Ability to complete a diary",
+      "Ability to self-catheterize",
+      "Capacity to monitor weight",
+      "Tolerance of mirabegron"
+    ],
+    "c": 1,
+    "accepted": [
+      1
+    ],
+    "t": "Hazzard",
+    "explanation": "**Even with normal baseline emptying, motor and cognitive abilities must permit intermittent self-catheterization if retention develops after bladder injection.**\n\n**A. Ability to complete a diary.** A diary helps guide behavioral treatment, but recording voids does not establish the dexterity needed if emptying worsens.\n**B. Ability to self-catheterize.** His hand difficulty could prevent the procedure he might need to perform after treatment.\n**C. Capacity to monitor weight.** Weight monitoring is relevant to desmopressin for nocturnal polyuria, a different treatment pathway.\n**D. Tolerance of mirabegron.** Severe hypertension can limit mirabegron use, but suitability for this oral alternative does not establish procedural safety.\n\nTrap: Completing a diary suggests organizational ability, but it does not demonstrate the manual skills needed for self-catheterization.\n\nReference · Hazzard 8e, pp. 714–715, 947, Höglinger et al., Neurol Res Pract 2024, Bladder dysfunction and European Association of Urology male lower urinary tract symptoms guideline 2026, sections 5.2.4 and 5.5.1.",
+    "ref": "Hazzard 8e, pp. 714–715, 947, Höglinger et al., Neurol Res Pract 2024, Bladder dysfunction and European Association of Urology male lower urinary tract symptoms guideline 2026, sections 5.2.4 and 5.5.1",
+    "images": [],
+    "topic": 40,
+    "law": false,
+    "chapter": "61",
+    "chapterTitle": "Parkinson Disease and Related Disorders",
+    "sourceType": "Hazzard practice",
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Ability to complete a diary.** A diary helps guide behavioral treatment, but recording voids does not establish the dexterity needed if emptying worsens."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Ability to self-catheterize.** His hand difficulty could prevent the procedure he might need to perform after treatment."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Capacity to monitor weight.** Weight monitoring is relevant to desmopressin for nocturnal polyuria, a different treatment pathway."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Tolerance of mirabegron.** Severe hypertension can limit mirabegron use, but suitability for this oral alternative does not establish procedural safety."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**Even with normal baseline emptying, motor and cognitive abilities must permit intermittent self-catheterization if retention develops after bladder injection.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Completing a diary suggests organizational ability, but it does not demonstrate the manual skills needed for self-catheterization.\n\nReference · Hazzard 8e, pp. 714–715, 947, Höglinger et al., Neurol Res Pract 2024, Bladder dysfunction and European Association of Urology male lower urinary tract symptoms guideline 2026, sections 5.2.4 and 5.5.1."
+      }
+    ],
+    "sourceChecked": {
+      "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 61",
+      "locator": "Hazzard 8e, pp. 714–715, 947, Höglinger et al., Neurol Res Pract 2024, Bladder dysfunction and European Association of Urology male lower urinary tract symptoms guideline 2026, sections 5.2.4 and 5.5.1",
+      "outcome": "VERIFIED"
+    }
+  },
+  {
+    "id": "mcq-1369d752a8d6eb710ba7456a",
+    "sourceIndex": 12042,
+    "kind": "practice",
+    "q": "A 73-year-old man with Parkinson disease and nightly awakenings to void records 36 mL/kg of urine daily across 3 days. Overnight output is 39% of the daily total. He passes large volumes at night, empties well and has little daytime urgency. Which interpretation should guide further evaluation?",
+    "o": [
+      "Nocturnal polyuria is present",
+      "Global polyuria is present",
+      "Reduced capacity is primary",
+      "The diary is too short to use"
+    ],
+    "c": 0,
+    "accepted": [
+      0
+    ],
+    "t": "Hazzard",
+    "explanation": "**Nighttime urine production exceeds the 33% threshold for older adults despite a total daily volume below the global polyuria threshold.**\n\n**A. Nocturnal polyuria is present.** At age 73 an overnight fraction of 39% exceeds the threshold of 33%.\n**B. Global polyuria is present.** His 36 mL/kg falls short of the daily requirement of more than 40 mL/kg.\n**C. Reduced capacity is primary.** Large nighttime voids and the high overnight fraction favor excess production over a storage limitation.\n**D. The diary is too short to use.** A validated diary recorded for 3 days provides the required duration for assessment.\n\nTrap: Global polyuria would require excessive total production, whereas the abnormality lies in its nighttime distribution.\n\nReference · Hazzard 8e, pp. 701–703, 715, 947 and European Association of Urology male lower urinary tract symptoms guideline 2026, sections 5.5.1–5.5.2, Höglinger et al., Neurol Res Pract 2024, Bladder dysfunction.",
+    "ref": "Hazzard 8e, pp. 701–703, 715, 947 and European Association of Urology male lower urinary tract symptoms guideline 2026, sections 5.5.1–5.5.2, Höglinger et al., Neurol Res Pract 2024, Bladder dysfunction",
+    "images": [],
+    "topic": 40,
+    "law": false,
+    "chapter": "61",
+    "chapterTitle": "Parkinson Disease and Related Disorders",
+    "sourceType": "Hazzard practice",
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Nocturnal polyuria is present.** At age 73 an overnight fraction of 39% exceeds the threshold of 33%."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Global polyuria is present.** His 36 mL/kg falls short of the daily requirement of more than 40 mL/kg."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Reduced capacity is primary.** Large nighttime voids and the high overnight fraction favor excess production over a storage limitation."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". The diary is too short to use.** A validated diary recorded for 3 days provides the required duration for assessment."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**Nighttime urine production exceeds the 33% threshold for older adults despite a total daily volume below the global polyuria threshold.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Global polyuria would require excessive total production, whereas the abnormality lies in its nighttime distribution.\n\nReference · Hazzard 8e, pp. 701–703, 715, 947 and European Association of Urology male lower urinary tract symptoms guideline 2026, sections 5.5.1–5.5.2, Höglinger et al., Neurol Res Pract 2024, Bladder dysfunction."
+      }
+    ],
+    "sourceChecked": {
+      "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 61",
+      "locator": "Hazzard 8e, pp. 701–703, 715, 947 and European Association of Urology male lower urinary tract symptoms guideline 2026, sections 5.5.1–5.5.2, Höglinger et al., Neurol Res Pract 2024, Bladder dysfunction",
+      "outcome": "VERIFIED"
+    }
+  },
+  {
+    "id": "mcq-77c4a82edbf85f5c796aa57f",
+    "sourceIndex": 12043,
+    "kind": "practice",
+    "q": "A 76-year-old with Parkinson disease now passes a soft stool daily on fiber. Bloating still occurs predictably with recurrent stiffness 40 minutes before each levodopa dose and resolves when movement improves. Examination shows no impaction. Which change best targets the residual symptoms?",
+    "o": [
+      "Add daily lubiprostone",
+      "Add a stimulant laxative",
+      "Reduce individual levodopa doses",
+      "Shorten levodopa intervals"
+    ],
+    "c": 3,
+    "accepted": [
+      3
+    ],
+    "t": "Hazzard",
+    "explanation": "**Reduced peristalsis during wearing-off can cause intermittent bloating. Shortening levodopa intervals can reduce those gaps.**\n\n**A. Add daily lubiprostone.** This can help persistent constipation, but regular soft stools suggest that the current bowel regimen is working.\n**B. Add a stimulant laxative.** A stimulant can treat persistent constipation but would not address the recurrent loss of drug effect.\n**C. Reduce individual levodopa doses.** This addresses peak-dose dyskinesia, whereas his stiffness and bloating develop as the previous dose wears off.\n**D. Shorten levodopa intervals.** His predictable return of stiffness suggests waning benefit. Sustaining the motor response can also relieve bloating linked to these periods.\n\nTrap: Adding daily lubiprostone would target constipation, but the timing of the remaining bloating points to loss of dopaminergic benefit.\n\nReference · Hazzard 8e, pp. 945–946, 948, 1379 and Höglinger et al., Neurol Res Pract 2024, Therapy of fluctuations.",
+    "ref": "Hazzard 8e, pp. 945–946, 948, 1379 and Höglinger et al., Neurol Res Pract 2024, Therapy of fluctuations",
+    "images": [],
+    "topic": 40,
+    "law": false,
+    "chapter": "61",
+    "chapterTitle": "Parkinson Disease and Related Disorders",
+    "sourceType": "Hazzard practice",
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Add daily lubiprostone.** This can help persistent constipation, but regular soft stools suggest that the current bowel regimen is working."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Add a stimulant laxative.** A stimulant can treat persistent constipation but would not address the recurrent loss of drug effect."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Reduce individual levodopa doses.** This addresses peak-dose dyskinesia, whereas his stiffness and bloating develop as the previous dose wears off."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Shorten levodopa intervals.** His predictable return of stiffness suggests waning benefit. Sustaining the motor response can also relieve bloating linked to these periods."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**Reduced peristalsis during wearing-off can cause intermittent bloating. Shortening levodopa intervals can reduce those gaps.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Adding daily lubiprostone would target constipation, but the timing of the remaining bloating points to loss of dopaminergic benefit.\n\nReference · Hazzard 8e, pp. 945–946, 948, 1379 and Höglinger et al., Neurol Res Pract 2024, Therapy of fluctuations."
+      }
+    ],
+    "sourceChecked": {
+      "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 61",
+      "locator": "Hazzard 8e, pp. 945–946, 948, 1379 and Höglinger et al., Neurol Res Pract 2024, Therapy of fluctuations",
+      "outcome": "VERIFIED"
+    }
+  },
+  {
+    "id": "mcq-ccd8c271c2683eb4622f40a5",
+    "sourceIndex": 12044,
+    "kind": "practice",
+    "q": "A 73-year-old woman with Parkinson disease falls asleep promptly after her last levodopa dose. At 03:00 she wakes rigid, unable to roll over or move the blankets. She sometimes voids after waking but reports no urgency. Which adjustment most directly addresses the pattern?",
+    "o": [
+      "Add trazodone for sleep initiation",
+      "Treat reduced bladder capacity",
+      "Extend nighttime motor coverage",
+      "Start treatment for dream enactment"
+    ],
+    "c": 2,
+    "accepted": [
+      2
+    ],
+    "t": "Hazzard",
+    "explanation": "**Immobility on awakening suggests nocturnal akinesia. A longer-acting bedtime levodopa preparation can extend motor coverage into the night.**\n\n**A. Add trazodone for sleep initiation.** She falls asleep readily, so targeting sleep onset misses the motor problem interrupting sleep.\n**B. Treat reduced bladder capacity.** This could explain awakenings from urgency, but her immobility precedes the occasional trip to the toilet.\n**C. Extend nighttime motor coverage.** Loss of benefit overnight can leave her too slow to turn in bed, provoking repeated awakenings.\n**D. Start treatment for dream enactment.** That disorder produces movements during dreaming, whereas she is awake and unable to turn.\n\nTrap: Reduced bladder capacity can interrupt sleep, but urination follows her awakening rather than triggering it.\n\nReference · Hazzard 8e, p. 947 and Höglinger et al., Neurol Res Pract 2024, Sleep disorders and Bladder dysfunction.",
+    "ref": "Hazzard 8e, p. 947 and Höglinger et al., Neurol Res Pract 2024, Sleep disorders and Bladder dysfunction",
+    "images": [],
+    "topic": 40,
+    "law": false,
+    "chapter": "61",
+    "chapterTitle": "Parkinson Disease and Related Disorders",
+    "sourceType": "Hazzard practice",
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Add trazodone for sleep initiation.** She falls asleep readily, so targeting sleep onset misses the motor problem interrupting sleep."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Treat reduced bladder capacity.** This could explain awakenings from urgency, but her immobility precedes the occasional trip to the toilet."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Extend nighttime motor coverage.** Loss of benefit overnight can leave her too slow to turn in bed, provoking repeated awakenings."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Start treatment for dream enactment.** That disorder produces movements during dreaming, whereas she is awake and unable to turn."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**Immobility on awakening suggests nocturnal akinesia. A longer-acting bedtime levodopa preparation can extend motor coverage into the night.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Reduced bladder capacity can interrupt sleep, but urination follows her awakening rather than triggering it.\n\nReference · Hazzard 8e, p. 947 and Höglinger et al., Neurol Res Pract 2024, Sleep disorders and Bladder dysfunction."
+      }
+    ],
+    "sourceChecked": {
+      "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 61",
+      "locator": "Hazzard 8e, p. 947 and Höglinger et al., Neurol Res Pract 2024, Sleep disorders and Bladder dysfunction",
+      "outcome": "VERIFIED"
+    }
+  },
+  {
+    "id": "mcq-2ae48a5cfa3e3bd8c750803a",
+    "sourceIndex": 12045,
+    "kind": "practice",
+    "q": "A 75-year-old man with stable Parkinson disease reports an evening urge to move his legs at rest, relieved by walking. Symptoms disrupt sleep despite removal of triggers. Morning ferritin is 86 ng/mL, transferrin saturation 17% and hemoglobin normal. Which management best fits these findings?",
+    "o": [
+      "A trial of oral iron tablets",
+      "Intravenous iron replacement",
+      "Observation pending anemia",
+      "Extra evening levodopa"
+    ],
+    "c": 1,
+    "accepted": [
+      1
+    ],
+    "t": "Hazzard",
+    "explanation": "**Transferrin saturation below 20% supports iron replacement for restless legs syndrome. At ferritin 86 ng/mL the recommended route is intravenous.**\n\n**A. A trial of oral iron tablets.** Oral treatment is an option at lower ferritin concentrations, whereas his value is already above 75 ng/mL.\n**B. Intravenous iron replacement.** Ferritin between 75 and 100 ng/mL places him in the intravenous treatment range despite normal hemoglobin.\n**C. Observation pending anemia.** The transferrin saturation of 17% meets the iron treatment criterion without requiring anemia.\n**D. Extra evening levodopa.** Levodopa can relieve symptoms transiently but carries an augmentation risk and does not correct low iron availability.\n\nTrap: A trial of oral iron seems reasonable with low saturation, but the ferritin range directs the route of replacement.\n\nKey note: Hazzard describes intravenous iron as usually reserved for malabsorption. The newer sleep guideline specifies intravenous treatment at ferritin levels between 75 and 100 ng/mL when supplementation is indicated.\n\nReference · Hazzard 8e, pp. 652, 948 and Winkelman et al., J Clin Sleep Med 2025, Good practice statement and recommendation 11.",
+    "ref": "Hazzard 8e, pp. 652, 948 and Winkelman et al., J Clin Sleep Med 2025, Good practice statement and recommendation 11",
+    "images": [],
+    "topic": 40,
+    "law": false,
+    "chapter": "61",
+    "chapterTitle": "Parkinson Disease and Related Disorders",
+    "sourceType": "Hazzard practice",
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". A trial of oral iron tablets.** Oral treatment is an option at lower ferritin concentrations, whereas his value is already above 75 ng/mL."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Intravenous iron replacement.** Ferritin between 75 and 100 ng/mL places him in the intravenous treatment range despite normal hemoglobin."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Observation pending anemia.** The transferrin saturation of 17% meets the iron treatment criterion without requiring anemia."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Extra evening levodopa.** Levodopa can relieve symptoms transiently but carries an augmentation risk and does not correct low iron availability."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**Transferrin saturation below 20% supports iron replacement for restless legs syndrome. At ferritin 86 ng/mL the recommended route is intravenous.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: A trial of oral iron seems reasonable with low saturation, but the ferritin range directs the route of replacement.\n\nKey note: Hazzard describes intravenous iron as usually reserved for malabsorption. The newer sleep guideline specifies intravenous treatment at ferritin levels between 75 and 100 ng/mL when supplementation is indicated.\n\nReference · Hazzard 8e, pp. 652, 948 and Winkelman et al., J Clin Sleep Med 2025, Good practice statement and recommendation 11."
+      }
+    ],
+    "sourceChecked": {
+      "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 61",
+      "locator": "Hazzard 8e, pp. 652, 948 and Winkelman et al., J Clin Sleep Med 2025, Good practice statement and recommendation 11",
+      "outcome": "VERIFIED"
+    }
+  },
+  {
+    "id": "mcq-70a4c4b4a4e7d1b66bce9d54",
+    "sourceIndex": 12046,
+    "kind": "practice",
+    "q": "A 78-year-old woman with Parkinson disease began striking out during vivid dreams after a sertraline increase. Polysomnography confirmed loss of normal rapid eye movement atonia. Despite supervised withdrawal 9 months ago, episodes persist and she has injured her partner. Which interpretation should guide management?",
+    "o": [
+      "Classify it as an isolated parasomnia",
+      "Treat a secondary parasomnia",
+      "Continue waiting for drug washout",
+      "Treat nocturnal loss of mobility"
+    ],
+    "c": 1,
+    "accepted": [
+      1
+    ],
+    "t": "Hazzard",
+    "explanation": "**Persistent dream enactment after withdrawal of a provoking drug warrants treatment as a secondary sleep behavior disorder when Parkinson disease is present.**\n\n**A. Classify it as an isolated parasomnia.** An isolated diagnosis would overlook the established neurologic disorder associated with this parasomnia.\n**B. Treat a secondary parasomnia.** The attacks continue well after drug withdrawal, and Parkinson disease provides an established underlying cause.\n**C. Continue waiting for drug washout.** Symptoms can improve over several months. Persistent injurious episodes warrant reassessment and treatment rather than continued observation.\n**D. Treat nocturnal loss of mobility.** Overnight akinesia makes turning difficult. Movements during vivid dreams fit a different sleep disorder.\n\nTrap: Waiting for drug washout is tempting because sertraline precipitated the attacks, but stopping it does not reliably eliminate them.\n\nReference · Hazzard 8e, p. 947 and Howell et al., J Clin Sleep Med 2023, Drug-induced or exacerbated sleep behavior disorder, Discussion.",
+    "ref": "Hazzard 8e, p. 947 and Howell et al., J Clin Sleep Med 2023, Drug-induced or exacerbated sleep behavior disorder, Discussion",
+    "images": [],
+    "topic": 40,
+    "law": false,
+    "chapter": "61",
+    "chapterTitle": "Parkinson Disease and Related Disorders",
+    "sourceType": "Hazzard practice",
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Classify it as an isolated parasomnia.** An isolated diagnosis would overlook the established neurologic disorder associated with this parasomnia."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Treat a secondary parasomnia.** The attacks continue well after drug withdrawal, and Parkinson disease provides an established underlying cause."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Continue waiting for drug washout.** Symptoms can improve over several months. Persistent injurious episodes warrant reassessment and treatment rather than continued observation."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Treat nocturnal loss of mobility.** Overnight akinesia makes turning difficult. Movements during vivid dreams fit a different sleep disorder."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**Persistent dream enactment after withdrawal of a provoking drug warrants treatment as a secondary sleep behavior disorder when Parkinson disease is present.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Waiting for drug washout is tempting because sertraline precipitated the attacks, but stopping it does not reliably eliminate them.\n\nReference · Hazzard 8e, p. 947 and Howell et al., J Clin Sleep Med 2023, Drug-induced or exacerbated sleep behavior disorder, Discussion."
+      }
+    ],
+    "sourceChecked": {
+      "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 61",
+      "locator": "Hazzard 8e, p. 947 and Howell et al., J Clin Sleep Med 2023, Drug-induced or exacerbated sleep behavior disorder, Discussion",
+      "outcome": "VERIFIED"
+    }
+  },
+  {
+    "id": "mcq-c5bd5f7899d9c0e6990030b8",
+    "sourceIndex": 12047,
+    "kind": "practice",
+    "q": "A 75-year-old man with Parkinson disease reports exhaustion after light tasks. He sleeps well, stays awake when inactive and remains eager to garden. Symptoms are similar throughout his levodopa cycle. He prefers a nonpharmacologic plan. Which statement best guides management?",
+    "o": [
+      "Exercise is indicated for fatigue",
+      "Psychotherapy targets fatigue directly",
+      "Sleep attacks explain the exhaustion",
+      "The symptoms reflect wearing-off"
+    ],
+    "c": 0,
+    "accepted": [
+      0
+    ],
+    "t": "Hazzard",
+    "explanation": "**Fatigue can occur independently of sleepiness and apathy. Offer a structured physical intervention after addressing contributing factors.**\n\n**A. Exercise is indicated for fatigue.** Disproportionate exhaustion despite adequate sleep fits fatigue, for which physical interventions are recommended.\n**B. Psychotherapy targets fatigue directly.** Cognitive behavioral therapy has a role in depression and anxiety. A specific recommendation for psychotherapy to treat fatigue is lacking.\n**C. Sleep attacks explain the exhaustion.** Fatigue involves reduced energy, whereas sleep attacks involve involuntary sleep that he has not experienced.\n**D. The symptoms reflect wearing-off.** A relationship to waning benefit would support this explanation, but exhaustion remains constant across doses.\n\nTrap: Sleep attacks require a different medication review, but he remains awake even when resting.\n\nReference · Hazzard 8e, pp. 946, 948, Höglinger et al., Neurol Res Pract 2024, Affective disorders, and Kalbe et al., J Neurol 2024, nonpharmacological treatment of fatigue.",
+    "ref": "Hazzard 8e, pp. 946, 948, Höglinger et al., Neurol Res Pract 2024, Affective disorders, and Kalbe et al., J Neurol 2024, nonpharmacological treatment of fatigue",
+    "images": [],
+    "topic": 40,
+    "law": false,
+    "chapter": "61",
+    "chapterTitle": "Parkinson Disease and Related Disorders",
+    "sourceType": "Hazzard practice",
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Exercise is indicated for fatigue.** Disproportionate exhaustion despite adequate sleep fits fatigue, for which physical interventions are recommended."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Psychotherapy targets fatigue directly.** Cognitive behavioral therapy has a role in depression and anxiety. A specific recommendation for psychotherapy to treat fatigue is lacking."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Sleep attacks explain the exhaustion.** Fatigue involves reduced energy, whereas sleep attacks involve involuntary sleep that he has not experienced."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". The symptoms reflect wearing-off.** A relationship to waning benefit would support this explanation, but exhaustion remains constant across doses."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**Fatigue can occur independently of sleepiness and apathy. Offer a structured physical intervention after addressing contributing factors.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Sleep attacks require a different medication review, but he remains awake even when resting.\n\nReference · Hazzard 8e, pp. 946, 948, Höglinger et al., Neurol Res Pract 2024, Affective disorders, and Kalbe et al., J Neurol 2024, nonpharmacological treatment of fatigue."
+      }
+    ],
+    "sourceChecked": {
+      "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 61",
+      "locator": "Hazzard 8e, pp. 946, 948, Höglinger et al., Neurol Res Pract 2024, Affective disorders, and Kalbe et al., J Neurol 2024, nonpharmacological treatment of fatigue",
+      "outcome": "VERIFIED"
+    }
+  },
+  {
+    "id": "mcq-13dc12aebec1ca1a2987f8f4",
+    "sourceIndex": 12048,
+    "kind": "practice",
+    "q": "A 74-year-old woman with Parkinson disease has abrupt blood pressure drops with near-collapse and little warning during standing practice. She has poor balance and supine hypertension. Medication review is complete. Her swallowing and fluid tolerance are normal. Which measure best provides temporary pressure support for a supervised 20-minute session?",
+    "o": [
+      "Use a rapid water bolus",
+      "Cross legs when symptoms start",
+      "Add daily salt supplements",
+      "Start daily fludrocortisone"
+    ],
+    "c": 0,
+    "accepted": [
+      0
+    ],
+    "t": "Hazzard",
+    "explanation": "**A rapid water bolus before a predictable trigger can raise blood pressure within 5 to 10 minutes for about 30 to 45 minutes.**\n\n**A. Use a rapid water bolus.** Drinking 500 mL over 2 to 3 minutes shortly before therapy gives a transient pressor response covering her session.\n**B. Cross legs when symptoms start.** Little warning and impaired balance make a standing countermeasure unreliable and difficult to perform.\n**C. Add daily salt supplements.** Salt expands plasma volume rather than targeting a single session. Her supine hypertension calls for caution.\n**D. Start daily fludrocortisone.** This can increase supine pressure disproportionately and does not provide a short targeted response.\n\nTrap: Crossing the legs is attractive as a bedside maneuver, but it depends on warning symptoms and adequate balance.\n\nReference · Hazzard 8e, pp. 675, 948, Wieling et al., Lancet Neurol 2022, Physical countermanoeuvres, Bolus water drinking and Increasing dietary salt intake, Juraschek et al., Hypertension 2024, Practical steps to manage orthostatic hypotension.",
+    "ref": "Hazzard 8e, pp. 675, 948, Wieling et al., Lancet Neurol 2022, Physical countermanoeuvres, Bolus water drinking and Increasing dietary salt intake, Juraschek et al., Hypertension 2024, Practical steps to manage orthostatic hypotension",
+    "images": [],
+    "topic": 40,
+    "law": false,
+    "chapter": "61",
+    "chapterTitle": "Parkinson Disease and Related Disorders",
+    "sourceType": "Hazzard practice",
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Use a rapid water bolus.** Drinking 500 mL over 2 to 3 minutes shortly before therapy gives a transient pressor response covering her session."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Cross legs when symptoms start.** Little warning and impaired balance make a standing countermeasure unreliable and difficult to perform."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Add daily salt supplements.** Salt expands plasma volume rather than targeting a single session. Her supine hypertension calls for caution."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Start daily fludrocortisone.** This can increase supine pressure disproportionately and does not provide a short targeted response."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**A rapid water bolus before a predictable trigger can raise blood pressure within 5 to 10 minutes for about 30 to 45 minutes.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Crossing the legs is attractive as a bedside maneuver, but it depends on warning symptoms and adequate balance.\n\nReference · Hazzard 8e, pp. 675, 948, Wieling et al., Lancet Neurol 2022, Physical countermanoeuvres, Bolus water drinking and Increasing dietary salt intake, Juraschek et al., Hypertension 2024, Practical steps to manage orthostatic hypotension."
+      }
+    ],
+    "sourceChecked": {
+      "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 61",
+      "locator": "Hazzard 8e, pp. 675, 948, Wieling et al., Lancet Neurol 2022, Physical countermanoeuvres, Bolus water drinking and Increasing dietary salt intake, Juraschek et al., Hypertension 2024, Practical steps to manage orthostatic hypotension",
+      "outcome": "VERIFIED"
+    }
+  },
+  {
+    "id": "mcq-377694c344f2e388d776ad70",
+    "sourceIndex": 12049,
+    "kind": "practice",
+    "q": "A 70-year-old woman with Parkinson disease avoids outings for fear of deteriorating in public. A 2-week diary shows anxiety on waking and throughout the day, including periods of excellent mobility. Panic is unrelated to medication timing. Which treatment best addresses the pattern?",
+    "o": [
+      "Try cognitive behavioral therapy",
+      "Add a daytime dopamine agonist",
+      "Add entacapone at selected doses",
+      "Prescribe supervised exercise"
+    ],
+    "c": 0,
+    "accepted": [
+      0
+    ],
+    "t": "Hazzard",
+    "explanation": "**Constant anxiety without fluctuations should not prompt dopaminergic escalation. Cognitive behavioral therapy addresses anxiety and fear of progression.**\n\n**A. Try cognitive behavioral therapy.** Her persistent fear and avoidance are appropriate targets even when motor control is good.\n**B. Add a daytime dopamine agonist.** Agonists can help anxiety associated with affective fluctuations, whereas her symptoms persist throughout the cycle.\n**C. Add entacapone at selected doses.** This targets predictable wearing-off, which the diary does not link to her anxiety.\n**D. Prescribe supervised exercise.** Exercise can help other nonmotor symptoms, but evidence is insufficient for a specific recommendation for anxiety.\n\nTrap: A daytime dopamine agonist is tempting for panic during Parkinson disease, but the absence of fluctuations changes treatment.\n\nReference · Hazzard 8e, pp. 945, 947, Höglinger et al., Neurol Res Pract 2024, Affective disorders and Kalbe et al., J Neurol 2024, nonpharmacological treatment of anxiety.",
+    "ref": "Hazzard 8e, pp. 945, 947, Höglinger et al., Neurol Res Pract 2024, Affective disorders and Kalbe et al., J Neurol 2024, nonpharmacological treatment of anxiety",
+    "images": [],
+    "topic": 40,
+    "law": false,
+    "chapter": "61",
+    "chapterTitle": "Parkinson Disease and Related Disorders",
+    "sourceType": "Hazzard practice",
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Try cognitive behavioral therapy.** Her persistent fear and avoidance are appropriate targets even when motor control is good."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Add a daytime dopamine agonist.** Agonists can help anxiety associated with affective fluctuations, whereas her symptoms persist throughout the cycle."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Add entacapone at selected doses.** This targets predictable wearing-off, which the diary does not link to her anxiety."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Prescribe supervised exercise.** Exercise can help other nonmotor symptoms, but evidence is insufficient for a specific recommendation for anxiety."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**Constant anxiety without fluctuations should not prompt dopaminergic escalation. Cognitive behavioral therapy addresses anxiety and fear of progression.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: A daytime dopamine agonist is tempting for panic during Parkinson disease, but the absence of fluctuations changes treatment.\n\nReference · Hazzard 8e, pp. 945, 947, Höglinger et al., Neurol Res Pract 2024, Affective disorders and Kalbe et al., J Neurol 2024, nonpharmacological treatment of anxiety."
+      }
+    ],
+    "sourceChecked": {
+      "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 61",
+      "locator": "Hazzard 8e, pp. 945, 947, Höglinger et al., Neurol Res Pract 2024, Affective disorders and Kalbe et al., J Neurol 2024, nonpharmacological treatment of anxiety",
+      "outcome": "VERIFIED"
+    }
+  },
+  {
+    "id": "mcq-d89fa2383bca9da57c29ff7b",
+    "sourceIndex": 12050,
+    "kind": "practice",
+    "q": "A 73-year-old woman with Parkinson disease and mild cognitive impairment has moderate depression dominated by agitation and insomnia. Dopaminergic therapy is optimized. Her partner reports recurrent punching during sleep, and polysomnography confirms loss of rapid eye movement atonia. Which antidepressant best matches this phenotype?",
+    "o": [
+      "Mirtazapine",
+      "Amitriptyline",
+      "Sertraline",
+      "Trazodone"
+    ],
+    "c": 3,
+    "accepted": [
+      3
+    ],
+    "t": "Hazzard",
+    "explanation": "**Trazodone is an option for moderate depression with agitation and insomnia. Coexisting dream enactment weighs against mirtazapine.**\n\n**A. Mirtazapine.** Although often considered with insomnia, it is specifically discouraged in this phenotype when rapid eye movement sleep behavior disorder is present.\n**B. Amitriptyline.** The option of using this drug for associated sleep disturbance is restricted to cognitively unimpaired patients.\n**C. Sertraline.** This is among the phenotype-based choices for prominent lethargy, whereas agitation and insomnia dominate here.\n**D. Trazodone.** The agitated, sleep-disturbed presentation favors trazodone when dream enactment limits the other sedating option.\n\nTrap: Mirtazapine usually addresses insomnia, but the witnessed dream enactment and loss of normal muscle atonia change the choice.\n\nKey note: Hazzard suggests mirtazapine for depression with insomnia. The later Parkinson guideline advises against it when rapid eye movement sleep behavior disorder coexists.\n\nReference · Hazzard 8e, p. 947 and Höglinger et al., Neurol Res Pract 2024, Affective disorders, Kalbe et al., J Neurol 2024, Pharmacological treatment of depressive disorders.",
+    "ref": "Hazzard 8e, p. 947 and Höglinger et al., Neurol Res Pract 2024, Affective disorders, Kalbe et al., J Neurol 2024, Pharmacological treatment of depressive disorders",
+    "images": [],
+    "topic": 40,
+    "law": false,
+    "chapter": "61",
+    "chapterTitle": "Parkinson Disease and Related Disorders",
+    "sourceType": "Hazzard practice",
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Mirtazapine.** Although often considered with insomnia, it is specifically discouraged in this phenotype when rapid eye movement sleep behavior disorder is present."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Amitriptyline.** The option of using this drug for associated sleep disturbance is restricted to cognitively unimpaired patients."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Sertraline.** This is among the phenotype-based choices for prominent lethargy, whereas agitation and insomnia dominate here."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Trazodone.** The agitated, sleep-disturbed presentation favors trazodone when dream enactment limits the other sedating option."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**Trazodone is an option for moderate depression with agitation and insomnia. Coexisting dream enactment weighs against mirtazapine.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Mirtazapine usually addresses insomnia, but the witnessed dream enactment and loss of normal muscle atonia change the choice.\n\nKey note: Hazzard suggests mirtazapine for depression with insomnia. The later Parkinson guideline advises against it when rapid eye movement sleep behavior disorder coexists.\n\nReference · Hazzard 8e, p. 947 and Höglinger et al., Neurol Res Pract 2024, Affective disorders, Kalbe et al., J Neurol 2024, Pharmacological treatment of depressive disorders."
+      }
+    ],
+    "sourceChecked": {
+      "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 61",
+      "locator": "Hazzard 8e, p. 947 and Höglinger et al., Neurol Res Pract 2024, Affective disorders, Kalbe et al., J Neurol 2024, Pharmacological treatment of depressive disorders",
+      "outcome": "VERIFIED"
+    }
+  },
+  {
+    "id": "mcq-6e064ae202c17d739a5e116b",
+    "sourceIndex": 12051,
+    "kind": "practice",
+    "q": "An 80-year-old man with Parkinson disease scores high on a depression questionnaire because of slowing, fatigue and disturbed sleep. He rarely initiates activities but enjoys visits and describes his mood as good. Which interpretation best guides assessment before prescribing?",
+    "o": [
+      "Apathy warrants its own evaluation",
+      "The score establishes depression",
+      "Low initiative establishes anhedonia",
+      "Fatigue and apathy are interchangeable"
+    ],
+    "c": 0,
+    "accepted": [
+      0
+    ],
+    "t": "Hazzard",
+    "explanation": "**Somatic symptoms can inflate a depression score in Parkinson disease. Reduced initiative warrants separate assessment for apathy.**\n\n**A. Apathy warrants its own evaluation.** Reduced initiative can occur without depression, so the clinician should assess motivation separately from mood.\n**B. The score establishes depression.** Motor and vegetative symptoms can raise a screening score even without sadness, loss of interest or pleasure.\n**C. Low initiative establishes anhedonia.** Anhedonia is loss of enjoyment, whereas he still enjoys visits once engaged.\n**D. Fatigue and apathy are interchangeable.** These can coexist, but low energy and reduced motivation require separate assessment.\n\nTrap: Anhedonia can accompany reduced initiative, but his preserved enjoyment argues against equating the two.\n\nReference · Hazzard 8e, pp. 947–949 and Kalbe et al., J Neurol 2024, PMC11561078, Diagnosis of affective disorders and medical history.",
+    "ref": "Hazzard 8e, pp. 947–949 and Kalbe et al., J Neurol 2024, PMC11561078, Diagnosis of affective disorders and medical history",
+    "images": [],
+    "topic": 40,
+    "law": false,
+    "chapter": "61",
+    "chapterTitle": "Parkinson Disease and Related Disorders",
+    "sourceType": "Hazzard practice",
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Apathy warrants its own evaluation.** Reduced initiative can occur without depression, so the clinician should assess motivation separately from mood."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". The score establishes depression.** Motor and vegetative symptoms can raise a screening score even without sadness, loss of interest or pleasure."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Low initiative establishes anhedonia.** Anhedonia is loss of enjoyment, whereas he still enjoys visits once engaged."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Fatigue and apathy are interchangeable.** These can coexist, but low energy and reduced motivation require separate assessment."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**Somatic symptoms can inflate a depression score in Parkinson disease. Reduced initiative warrants separate assessment for apathy.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Anhedonia can accompany reduced initiative, but his preserved enjoyment argues against equating the two.\n\nReference · Hazzard 8e, pp. 947–949 and Kalbe et al., J Neurol 2024, PMC11561078, Diagnosis of affective disorders and medical history."
+      }
+    ],
+    "sourceChecked": {
+      "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 61",
+      "locator": "Hazzard 8e, pp. 947–949 and Kalbe et al., J Neurol 2024, PMC11561078, Diagnosis of affective disorders and medical history",
+      "outcome": "VERIFIED"
+    }
+  },
+  {
+    "id": "mcq-89b9366a46b2b018e395e184",
+    "sourceIndex": 12052,
+    "kind": "practice",
+    "q": "A 63-year-old electrician with early Parkinson disease can no longer fasten connectors because of right-hand slowness and rigidity. He wants to postpone levodopa for 3 years to protect his future mobility. Which statement should guide the decision?",
+    "o": [
+      "Deferral prevents later motor fluctuations",
+      "Prompt treatment slows neurodegeneration",
+      "Long-acting treatment prevents dyskinesia",
+      "His work impairment favors starting now"
+    ],
+    "c": 3,
+    "accepted": [
+      3
+    ],
+    "t": "Hazzard",
+    "explanation": "**Function-limiting symptoms can justify levodopa even before age 65. Deferring treatment has not been shown to prevent later motor complications.**\n\n**A. Deferral prevents later motor fluctuations.** Disease duration and daily dose influence fluctuation risk more than the date treatment begins.\n**B. Prompt treatment slows neurodegeneration.** Levodopa improves symptoms, but evidence does not establish a change in disease progression.\n**C. Long-acting treatment prevents dyskinesia.** Starting with extended release has shown no advantage over immediate release for preventing dyskinesia.\n**D. His work impairment favors starting now.** Fine hand movements and rigidity usually respond well. Loss of occupational function weighs in favor of treatment even in a younger adult.\n\nTrap: Deferral sounds protective because complications often appear after years of treatment, but that timing does not prove drug toxicity.\n\nReference · Hazzard 8e, ch. 61, pp. 939, 943, Höllerhage et al., Journal of Neurology 2024, Initial monotherapy, and Mittal et al., Frontiers in Neurology 2026, sections 4.1–4.2.",
+    "ref": "Hazzard 8e, ch. 61, pp. 939, 943, Höllerhage et al., Journal of Neurology 2024, Initial monotherapy, and Mittal et al., Frontiers in Neurology 2026, sections 4.1–4.2",
+    "images": [],
+    "topic": 40,
+    "law": false,
+    "chapter": "61",
+    "chapterTitle": "Parkinson Disease and Related Disorders",
+    "sourceType": "Hazzard practice",
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Deferral prevents later motor fluctuations.** Disease duration and daily dose influence fluctuation risk more than the date treatment begins."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Prompt treatment slows neurodegeneration.** Levodopa improves symptoms, but evidence does not establish a change in disease progression."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Long-acting treatment prevents dyskinesia.** Starting with extended release has shown no advantage over immediate release for preventing dyskinesia."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". His work impairment favors starting now.** Fine hand movements and rigidity usually respond well. Loss of occupational function weighs in favor of treatment even in a younger adult."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**Function-limiting symptoms can justify levodopa even before age 65. Deferring treatment has not been shown to prevent later motor complications.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Deferral sounds protective because complications often appear after years of treatment, but that timing does not prove drug toxicity.\n\nReference · Hazzard 8e, ch. 61, pp. 939, 943, Höllerhage et al., Journal of Neurology 2024, Initial monotherapy, and Mittal et al., Frontiers in Neurology 2026, sections 4.1–4.2."
+      }
+    ],
+    "sourceChecked": {
+      "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 61",
+      "locator": "Hazzard 8e, ch. 61, pp. 939, 943, Höllerhage et al., Journal of Neurology 2024, Initial monotherapy, and Mittal et al., Frontiers in Neurology 2026, sections 4.1–4.2",
+      "outcome": "VERIFIED"
+    }
+  },
+  {
+    "id": "mcq-36b35f783301b665a70857c4",
+    "sourceIndex": 12053,
+    "kind": "practice",
+    "q": "A 62-year-old woman with newly diagnosed Parkinson disease has mild unilateral rigidity. She remains independent and wants modest symptom relief with a single daily tablet. After counseling, she prefers to defer levodopa and avoid dopamine agonists. Which monotherapy fits?",
+    "o": [
+      "Safinamide",
+      "Amantadine",
+      "Rasagiline",
+      "Entacapone"
+    ],
+    "c": 2,
+    "accepted": [
+      2
+    ],
+    "t": "Hazzard",
+    "explanation": "**A monoamine oxidase B inhibitor can provide modest symptomatic benefit. Rasagiline is suitable as monotherapy in early disease.**\n\n**A. Safinamide.** Despite a related mechanism, its role is in combination with levodopa for motor fluctuations.\n**B. Amantadine.** This is not recommended for early monotherapy. Its established role includes treatment of levodopa-induced dyskinesia.\n**C. Rasagiline.** A dose of 1 mg once daily is an option when a mild symptomatic effect is sufficient.\n**D. Entacapone.** This agent prolongs the action of administered levodopa, which she has elected to defer.\n\nTrap: Safinamide shares the enzyme target, but its indication requires concomitant levodopa.\n\nReference · Hazzard 8e, ch. 61, pp. 943–945, Höllerhage et al., Journal of Neurology 2024, parts I–II, and Mittal et al., Frontiers in Neurology 2026, section 4.2.",
+    "ref": "Hazzard 8e, ch. 61, pp. 943–945, Höllerhage et al., Journal of Neurology 2024, parts I–II, and Mittal et al., Frontiers in Neurology 2026, section 4.2",
+    "images": [],
+    "topic": 40,
+    "law": false,
+    "chapter": "61",
+    "chapterTitle": "Parkinson Disease and Related Disorders",
+    "sourceType": "Hazzard practice",
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Safinamide.** Despite a related mechanism, its role is in combination with levodopa for motor fluctuations."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Amantadine.** This is not recommended for early monotherapy. Its established role includes treatment of levodopa-induced dyskinesia."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Rasagiline.** A dose of 1 mg once daily is an option when a mild symptomatic effect is sufficient."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Entacapone.** This agent prolongs the action of administered levodopa, which she has elected to defer."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**A monoamine oxidase B inhibitor can provide modest symptomatic benefit. Rasagiline is suitable as monotherapy in early disease.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Safinamide shares the enzyme target, but its indication requires concomitant levodopa.\n\nReference · Hazzard 8e, ch. 61, pp. 943–945, Höllerhage et al., Journal of Neurology 2024, parts I–II, and Mittal et al., Frontiers in Neurology 2026, section 4.2."
+      }
+    ],
+    "sourceChecked": {
+      "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 61",
+      "locator": "Hazzard 8e, ch. 61, pp. 943–945, Höllerhage et al., Journal of Neurology 2024, parts I–II, and Mittal et al., Frontiers in Neurology 2026, section 4.2",
+      "outcome": "VERIFIED"
+    }
+  },
+  {
+    "id": "mcq-8851e9f87c2f799a7f9cdeb7",
+    "sourceIndex": 12054,
+    "kind": "practice",
+    "q": "A 64-year-old with Parkinson disease takes ropinirole alone. His tremor has improved, but buttoning remains difficult throughout the day. Higher doses produced ankle edema that resolved on returning to his current dose. He wants to retain the benefit. Which addition best addresses the remaining disability?",
+    "o": [
+      "Add carbidopa–levodopa",
+      "Add daily istradefylline",
+      "Add oral entacapone",
+      "Add trihexyphenidyl"
+    ],
+    "c": 0,
+    "accepted": [
+      0
+    ],
+    "t": "Hazzard",
+    "explanation": "**When agonist monotherapy gives incomplete relief and side effects limit escalation, adding levodopa can improve residual motor symptoms.**\n\n**A. Add carbidopa–levodopa.** Persistent impairment of fine hand movements is a responsive target. Dose-limiting edema makes combination treatment reasonable.\n**B. Add daily istradefylline.** This agent reduces off time in patients already taking levodopa, whereas his difficulty is continuous.\n**C. Add oral entacapone.** This adjunct targets motor fluctuations. It acts by prolonging levodopa exposure, which is absent here.\n**D. Add trihexyphenidyl.** Its principal motor target is tremor, which has already improved, rather than persistent slowness.\n\nTrap: Daily istradefylline targets off periods, but he has continuous disability on agonist monotherapy.\n\nReference · Hazzard 8e, ch. 61, pp. 939, 943–945, 947, Table 61-7, and Höllerhage et al., Journal of Neurology 2024, Early combination therapy.",
+    "ref": "Hazzard 8e, ch. 61, pp. 939, 943–945, 947, Table 61-7, and Höllerhage et al., Journal of Neurology 2024, Early combination therapy",
+    "images": [],
+    "topic": 40,
+    "law": false,
+    "chapter": "61",
+    "chapterTitle": "Parkinson Disease and Related Disorders",
+    "sourceType": "Hazzard practice",
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Add carbidopa–levodopa.** Persistent impairment of fine hand movements is a responsive target. Dose-limiting edema makes combination treatment reasonable."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Add daily istradefylline.** This agent reduces off time in patients already taking levodopa, whereas his difficulty is continuous."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Add oral entacapone.** This adjunct targets motor fluctuations. It acts by prolonging levodopa exposure, which is absent here."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Add trihexyphenidyl.** Its principal motor target is tremor, which has already improved, rather than persistent slowness."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**When agonist monotherapy gives incomplete relief and side effects limit escalation, adding levodopa can improve residual motor symptoms.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Daily istradefylline targets off periods, but he has continuous disability on agonist monotherapy.\n\nReference · Hazzard 8e, ch. 61, pp. 939, 943–945, 947, Table 61-7, and Höllerhage et al., Journal of Neurology 2024, Early combination therapy."
+      }
+    ],
+    "sourceChecked": {
+      "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 61",
+      "locator": "Hazzard 8e, ch. 61, pp. 939, 943–945, 947, Table 61-7, and Höllerhage et al., Journal of Neurology 2024, Early combination therapy",
+      "outcome": "VERIFIED"
+    }
+  },
+  {
+    "id": "mcq-a380308d781b2062cec6dbec",
+    "sourceIndex": 12055,
+    "kind": "practice",
+    "q": "A 63-year-old woman with Parkinson disease has troublesome wearing off despite adjustment of levodopa intervals. Cognition is intact. Hepatic impairment limits drug selection, but kidney function is normal. The specialist and patient agree on an adjunctive dopamine agonist. Which agent is favored by this pattern of organ impairment?",
+    "o": [
+      "Ropinirole",
+      "Rotigotine",
+      "Pramipexole",
+      "Cabergoline"
+    ],
+    "c": 2,
+    "accepted": [
+      2
+    ],
+    "t": "Hazzard",
+    "explanation": "**Preserved renal function favors pramipexole when hepatic impairment matters because elimination is predominantly renal.**\n\n**A. Ropinirole.** Hepatic cytochrome P450 metabolism is important for this agent despite similar motor efficacy.\n**B. Rotigotine.** Transdermal delivery avoids swallowing but the drug still undergoes metabolism by several hepatic enzymes.\n**C. Pramipexole.** This agent relies mainly on renal excretion, which is advantageous with her organ function profile.\n**D. Cabergoline.** This ergot agonist carries valvular and fibrotic risks that argue against its use for Parkinson disease.\n\nTrap: Rotigotine bypasses the oral route, but its patch does not eliminate reliance on metabolic clearance.\n\nReference · Hazzard 8e, ch. 61, pp. 944–945, and Höllerhage et al., Journal of Neurology 2024, Selection of dopamine agonists.",
+    "ref": "Hazzard 8e, ch. 61, pp. 944–945, and Höllerhage et al., Journal of Neurology 2024, Selection of dopamine agonists",
+    "images": [],
+    "topic": 40,
+    "law": false,
+    "chapter": "61",
+    "chapterTitle": "Parkinson Disease and Related Disorders",
+    "sourceType": "Hazzard practice",
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Ropinirole.** Hepatic cytochrome P450 metabolism is important for this agent despite similar motor efficacy."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Rotigotine.** Transdermal delivery avoids swallowing but the drug still undergoes metabolism by several hepatic enzymes."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Pramipexole.** This agent relies mainly on renal excretion, which is advantageous with her organ function profile."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Cabergoline.** This ergot agonist carries valvular and fibrotic risks that argue against its use for Parkinson disease."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**Preserved renal function favors pramipexole when hepatic impairment matters because elimination is predominantly renal.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Rotigotine bypasses the oral route, but its patch does not eliminate reliance on metabolic clearance.\n\nReference · Hazzard 8e, ch. 61, pp. 944–945, and Höllerhage et al., Journal of Neurology 2024, Selection of dopamine agonists."
+      }
+    ],
+    "sourceChecked": {
+      "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 61",
+      "locator": "Hazzard 8e, ch. 61, pp. 944–945, and Höllerhage et al., Journal of Neurology 2024, Selection of dopamine agonists",
+      "outcome": "VERIFIED"
+    }
+  },
+  {
+    "id": "mcq-d0c5d42627ea2f42a7ec99e4",
+    "sourceIndex": 12056,
+    "kind": "practice",
+    "q": "A 71-year-old with Parkinson disease takes ropinirole and carbidopa–levodopa. After ciprofloxacin begins, she develops daytime sleepiness and new ankle edema despite unchanged motor control and normal kidney function. Which drug interaction should guide the antiparkinsonian medication review?",
+    "o": [
+      "Reduced levodopa absorption",
+      "Increased agonist exposure",
+      "Weaker peripheral protection",
+      "Prolonged levodopa action"
+    ],
+    "c": 1,
+    "accepted": [
+      1
+    ],
+    "t": "Hazzard",
+    "explanation": "**Ciprofloxacin can increase ropinirole exposure. Sleepiness and ankle edema are characteristic dopamine agonist adverse effects.**\n\n**A. Reduced levodopa absorption.** Competition with dietary protein can impair levodopa benefit, whereas her motor control is unchanged.\n**B. Increased agonist exposure.** Monitor for ropinirole toxicity and review its dose during and shortly after ciprofloxacin treatment.\n**C. Weaker peripheral protection.** Reduced peripheral decarboxylase inhibition would favor gastrointestinal intolerance rather than this combination of sleepiness and edema.\n**D. Prolonged levodopa action.** Entacapone prolongs levodopa action, but the new prescription instead interacts with her dopamine agonist.\n\nTrap: Prolonged levodopa action might suggest excessive dopaminergic treatment, but the antibiotic increases exposure to ropinirole.\n\nReference · Hazzard 8e, ch. 61, pp. 943–945, ciprofloxacin prescribing information 2025, sections 5.16 and 7, and Mittal et al., Frontiers in Neurology 2026, Protein–levodopa interaction.",
+    "ref": "Hazzard 8e, ch. 61, pp. 943–945, ciprofloxacin prescribing information 2025, sections 5.16 and 7, and Mittal et al., Frontiers in Neurology 2026, Protein–levodopa interaction",
+    "images": [],
+    "topic": 40,
+    "law": false,
+    "chapter": "61",
+    "chapterTitle": "Parkinson Disease and Related Disorders",
+    "sourceType": "Hazzard practice",
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Reduced levodopa absorption.** Competition with dietary protein can impair levodopa benefit, whereas her motor control is unchanged."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Increased agonist exposure.** Monitor for ropinirole toxicity and review its dose during and shortly after ciprofloxacin treatment."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Weaker peripheral protection.** Reduced peripheral decarboxylase inhibition would favor gastrointestinal intolerance rather than this combination of sleepiness and edema."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Prolonged levodopa action.** Entacapone prolongs levodopa action, but the new prescription instead interacts with her dopamine agonist."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**Ciprofloxacin can increase ropinirole exposure. Sleepiness and ankle edema are characteristic dopamine agonist adverse effects.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Prolonged levodopa action might suggest excessive dopaminergic treatment, but the antibiotic increases exposure to ropinirole.\n\nReference · Hazzard 8e, ch. 61, pp. 943–945, ciprofloxacin prescribing information 2025, sections 5.16 and 7, and Mittal et al., Frontiers in Neurology 2026, Protein–levodopa interaction."
+      }
+    ],
+    "sourceChecked": {
+      "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 61",
+      "locator": "Hazzard 8e, ch. 61, pp. 943–945, ciprofloxacin prescribing information 2025, sections 5.16 and 7, and Mittal et al., Frontiers in Neurology 2026, Protein–levodopa interaction",
+      "outcome": "VERIFIED"
+    }
+  },
+  {
+    "id": "mcq-7e402e62e766c4a7a7a59955",
+    "sourceIndex": 12057,
+    "kind": "practice",
+    "q": "A 78-year-old with Parkinson disease takes carbidopa–levodopa 10/100 mg three times daily. Walking improves reliably between doses, but nausea follows each tablet. Which change directly reduces peripheral dopamine formation while preserving the amount of levodopa per dose?",
+    "o": [
+      "Add entacapone 200 mg per dose",
+      "Increase carbidopa to 25 mg",
+      "Retain carbidopa and add domperidone",
+      "Add low-dose metoclopramide"
+    ],
+    "c": 1,
+    "accepted": [
+      1
+    ],
+    "t": "Hazzard",
+    "explanation": "**Carbidopa limits peripheral conversion of levodopa to dopamine. Increasing carbidopa can reduce nausea without increasing the levodopa dose.**\n\n**A. Add entacapone 200 mg per dose.** Entacapone prolongs levodopa action by a different pathway and targets wearing off, which he does not report.\n**B. Increase carbidopa to 25 mg.** The higher carbidopa content strengthens peripheral inhibition while retaining the effective 100 mg levodopa dose.\n**C. Retain carbidopa and add domperidone.** A peripheral antagonist can reduce nausea by blocking dopamine receptors rather than reducing dopamine production.\n**D. Add low-dose metoclopramide.** Central dopamine antagonism risks worsening parkinsonism despite the intended relief of nausea.\n\nTrap: Domperidone is tempting because it blocks peripheral dopamine receptors. More carbidopa reduces the formation of dopamine itself.\n\nReference · Hazzard 8e, ch. 61, pp. 943–944, carbidopa and levodopa prescribing information 2026, Clinical Pharmacology and Usual Initial Dosage, and American Geriatrics Society Beers Criteria 2023, Table 3, PDF p. 16.",
+    "ref": "Hazzard 8e, ch. 61, pp. 943–944, carbidopa and levodopa prescribing information 2026, Clinical Pharmacology and Usual Initial Dosage, and American Geriatrics Society Beers Criteria 2023, Table 3, PDF p. 16",
+    "images": [],
+    "topic": 40,
+    "law": false,
+    "chapter": "61",
+    "chapterTitle": "Parkinson Disease and Related Disorders",
+    "sourceType": "Hazzard practice",
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Add entacapone 200 mg per dose.** Entacapone prolongs levodopa action by a different pathway and targets wearing off, which he does not report."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Increase carbidopa to 25 mg.** The higher carbidopa content strengthens peripheral inhibition while retaining the effective 100 mg levodopa dose."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Retain carbidopa and add domperidone.** A peripheral antagonist can reduce nausea by blocking dopamine receptors rather than reducing dopamine production."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Add low-dose metoclopramide.** Central dopamine antagonism risks worsening parkinsonism despite the intended relief of nausea."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**Carbidopa limits peripheral conversion of levodopa to dopamine. Increasing carbidopa can reduce nausea without increasing the levodopa dose.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Domperidone is tempting because it blocks peripheral dopamine receptors. More carbidopa reduces the formation of dopamine itself.\n\nReference · Hazzard 8e, ch. 61, pp. 943–944, carbidopa and levodopa prescribing information 2026, Clinical Pharmacology and Usual Initial Dosage, and American Geriatrics Society Beers Criteria 2023, Table 3, PDF p. 16."
+      }
+    ],
+    "sourceChecked": {
+      "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 61",
+      "locator": "Hazzard 8e, ch. 61, pp. 943–944, carbidopa and levodopa prescribing information 2026, Clinical Pharmacology and Usual Initial Dosage, and American Geriatrics Society Beers Criteria 2023, Table 3, PDF p. 16",
+      "outcome": "VERIFIED"
+    }
+  },
+  {
+    "id": "mcq-4e9658c8ec0e2963d5d70826",
+    "sourceIndex": 12058,
+    "kind": "practice",
+    "q": "A 70-year-old with Parkinson disease loses reliable morning benefit after adding a protein-rich breakfast at 08:00. He takes immediate-release levodopa with breakfast. The same dose works promptly between meals, and he tolerates fasting doses. Which adjustment best addresses the new pattern?",
+    "o": [
+      "Add entacapone at 08:00",
+      "Use controlled release",
+      "Increase the first dose",
+      "Take the dose at 07:15"
+    ],
+    "c": 3,
+    "accepted": [
+      3
+    ],
+    "t": "Hazzard",
+    "explanation": "**Protein can compete with levodopa absorption. Moving the dose 45 to 60 minutes before breakfast addresses the timing problem.**\n\n**A. Add entacapone at 08:00.** This prolongs the effect of an absorbed dose, whereas the problem is unreliable onset at breakfast.\n**B. Use controlled release.** Food interferes more with absorption of conventional extended-release preparations, making this a poor solution.\n**C. Increase the first dose.** A larger dose can help wearing off, but his other doses are effective when separated from food.\n**D. Take the dose at 07:15.** The new schedule allows 45 minutes before the protein-rich meal without altering the dose.\n\nTrap: Controlled release offers a longer exposure profile, but its greater dependence on food can make onset less predictable.\n\nReference · Hazzard 8e, ch. 61, pp. 943–945, Höllerhage et al., Journal of Neurology 2024, Extended-release levodopa, and Mittal et al., Frontiers in Neurology 2026, sections 4.3 and 6, Protein–levodopa interaction.",
+    "ref": "Hazzard 8e, ch. 61, pp. 943–945, Höllerhage et al., Journal of Neurology 2024, Extended-release levodopa, and Mittal et al., Frontiers in Neurology 2026, sections 4.3 and 6, Protein–levodopa interaction",
+    "images": [],
+    "topic": 40,
+    "law": false,
+    "chapter": "61",
+    "chapterTitle": "Parkinson Disease and Related Disorders",
+    "sourceType": "Hazzard practice",
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Add entacapone at 08:00.** This prolongs the effect of an absorbed dose, whereas the problem is unreliable onset at breakfast."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Use controlled release.** Food interferes more with absorption of conventional extended-release preparations, making this a poor solution."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Increase the first dose.** A larger dose can help wearing off, but his other doses are effective when separated from food."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Take the dose at 07:15.** The new schedule allows 45 minutes before the protein-rich meal without altering the dose."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**Protein can compete with levodopa absorption. Moving the dose 45 to 60 minutes before breakfast addresses the timing problem.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Controlled release offers a longer exposure profile, but its greater dependence on food can make onset less predictable.\n\nReference · Hazzard 8e, ch. 61, pp. 943–945, Höllerhage et al., Journal of Neurology 2024, Extended-release levodopa, and Mittal et al., Frontiers in Neurology 2026, sections 4.3 and 6, Protein–levodopa interaction."
+      }
+    ],
+    "sourceChecked": {
+      "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 61",
+      "locator": "Hazzard 8e, ch. 61, pp. 943–945, Höllerhage et al., Journal of Neurology 2024, Extended-release levodopa, and Mittal et al., Frontiers in Neurology 2026, sections 4.3 and 6, Protein–levodopa interaction",
+      "outcome": "VERIFIED"
+    }
+  },
+  {
+    "id": "mcq-d78e1fb15d5d7118efa92db9",
+    "sourceIndex": 12059,
+    "kind": "practice",
+    "q": "A 75-year-old taking immediate-release levodopa changed to conventional controlled-release tablets to extend benefit. Her first morning dose now takes much longer to relieve stiffness, but dexterity eventually returns and remains good until lunch. Which explanation best guides her next prescription?",
+    "o": [
+      "Her dose is wearing off prematurely",
+      "A sudden off state is developing",
+      "Diphasic dyskinesia delays benefit",
+      "The dose reaches its peak later"
+    ],
+    "c": 3,
+    "accepted": [
+      3
+    ],
+    "t": "Hazzard",
+    "explanation": "**Controlled-release levodopa has a slower, less predictable onset. The eventual return of dexterity shows a preserved response.**\n\n**A. Her dose is wearing off prematurely.** Wearing off is a return of symptoms after benefit, whereas she is waiting for the initial improvement.\n**B. A sudden off state is developing.** Sudden off periods interrupt mobility unpredictably over minutes rather than consistently delaying morning benefit.\n**C. Diphasic dyskinesia delays benefit.** Diphasic dyskinesia causes involuntary movements as drug effect rises and falls, not isolated stiffness before benefit.\n**D. The dose reaches its peak later.** Delayed absorption can leave her rigid early in the morning despite an adequate later response.\n\nTrap: Premature wearing off shortens an established period of improvement, but the delay here precedes that period.\n\nReference · Hazzard 8e, ch. 61, pp. 943–946, and Höllerhage et al., Journal of Neurology 2024, Extended-release levodopa.",
+    "ref": "Hazzard 8e, ch. 61, pp. 943–946, and Höllerhage et al., Journal of Neurology 2024, Extended-release levodopa",
+    "images": [],
+    "topic": 40,
+    "law": false,
+    "chapter": "61",
+    "chapterTitle": "Parkinson Disease and Related Disorders",
+    "sourceType": "Hazzard practice",
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Her dose is wearing off prematurely.** Wearing off is a return of symptoms after benefit, whereas she is waiting for the initial improvement."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". A sudden off state is developing.** Sudden off periods interrupt mobility unpredictably over minutes rather than consistently delaying morning benefit."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Diphasic dyskinesia delays benefit.** Diphasic dyskinesia causes involuntary movements as drug effect rises and falls, not isolated stiffness before benefit."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". The dose reaches its peak later.** Delayed absorption can leave her rigid early in the morning despite an adequate later response."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**Controlled-release levodopa has a slower, less predictable onset. The eventual return of dexterity shows a preserved response.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Premature wearing off shortens an established period of improvement, but the delay here precedes that period.\n\nReference · Hazzard 8e, ch. 61, pp. 943–946, and Höllerhage et al., Journal of Neurology 2024, Extended-release levodopa."
+      }
+    ],
+    "sourceChecked": {
+      "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 61",
+      "locator": "Hazzard 8e, ch. 61, pp. 943–946, and Höllerhage et al., Journal of Neurology 2024, Extended-release levodopa",
+      "outcome": "VERIFIED"
+    }
+  },
+  {
+    "id": "mcq-2bf2b1712cd89c87cea24969",
+    "sourceIndex": 12060,
+    "kind": "practice",
+    "q": "A 76-year-old with advanced Parkinson disease takes six daily levodopa doses. Some doses produce prompt mobility lasting several hours. On other occasions a correctly taken dose produces no improvement at any point. There are no involuntary movements. Which explanation best guides assessment?",
+    "o": [
+      "End-of-dose wearing off",
+      "Sudden unpredictable offs",
+      "Diphasic dyskinesia",
+      "Erratic gastric emptying"
+    ],
+    "c": 3,
+    "accepted": [
+      3
+    ],
+    "t": "Hazzard",
+    "explanation": "**An entire missed motor response despite correct dosing suggests dose failure. Poor gastric emptying can make levodopa delivery unreliable.**\n\n**A. End-of-dose wearing off.** Wearing off requires an initial benefit that fades, whereas the affected doses never produce one.\n**B. Sudden unpredictable offs.** These episodes interrupt mobility over minutes rather than presenting as failure to improve after a dose.\n**C. Diphasic dyskinesia.** This complication produces abnormal movements as a dose starts and ends, absent in this diary.\n**D. Erratic gastric emptying.** Variable passage through the stomach can explain why some doses fail despite preserved responses to others.\n\nTrap: End-of-dose wearing off is common with frequent dosing, but the distinction is whether benefit ever began.\n\nReference · Hazzard 8e, ch. 61, pp. 944–946 and Mittal et al., Frontiers in Neurology 2026, section 7.3.3.",
+    "ref": "Hazzard 8e, ch. 61, pp. 944–946 and Mittal et al., Frontiers in Neurology 2026, section 7.3.3",
+    "images": [],
+    "topic": 40,
+    "law": false,
+    "chapter": "61",
+    "chapterTitle": "Parkinson Disease and Related Disorders",
+    "sourceType": "Hazzard practice",
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". End-of-dose wearing off.** Wearing off requires an initial benefit that fades, whereas the affected doses never produce one."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Sudden unpredictable offs.** These episodes interrupt mobility over minutes rather than presenting as failure to improve after a dose."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Diphasic dyskinesia.** This complication produces abnormal movements as a dose starts and ends, absent in this diary."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Erratic gastric emptying.** Variable passage through the stomach can explain why some doses fail despite preserved responses to others."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**An entire missed motor response despite correct dosing suggests dose failure. Poor gastric emptying can make levodopa delivery unreliable.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: End-of-dose wearing off is common with frequent dosing, but the distinction is whether benefit ever began.\n\nReference · Hazzard 8e, ch. 61, pp. 944–946 and Mittal et al., Frontiers in Neurology 2026, section 7.3.3."
+      }
+    ],
+    "sourceChecked": {
+      "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 61",
+      "locator": "Hazzard 8e, ch. 61, pp. 944–946 and Mittal et al., Frontiers in Neurology 2026, section 7.3.3",
+      "outcome": "VERIFIED"
+    }
+  },
+  {
+    "id": "mcq-7b4fd99d5224eee4641f4af6",
+    "sourceIndex": 12061,
+    "kind": "practice",
+    "q": "A 73-year-old with Parkinson disease uses inhaled levodopa for sudden daytime immobility despite scheduled oral treatment. It works within 20 minutes when his daughter helps. Alone, he handles the device slowly and sometimes remains immobile. What should the clinician check before changing treatment?",
+    "o": [
+      "Observe a complete rescue dose",
+      "Investigate gastric emptying",
+      "Review the preceding oral dose",
+      "Look for end-of-dose chorea"
+    ],
+    "c": 0,
+    "accepted": [
+      0
+    ],
+    "t": "Hazzard",
+    "explanation": "**Inhaled levodopa can act within 10 to 30 minutes. The discrepancy with assistance makes delivery technique the immediate concern.**\n\n**A. Observe a complete rescue dose.** One application requires sequential use of two capsules, a practical obstacle during loss of dexterity.\n**B. Investigate gastric emptying.** Gastric delay can disrupt oral dosing but does not explain inconsistent delivery through an inhaler.\n**C. Review the preceding oral dose.** This can guide targeted extension of a predictable gap, whereas his episodes are sudden and respond to assisted rescue.\n**D. Look for end-of-dose chorea.** Diphasic dyskinesia produces involuntary movements at dose transitions rather than isolated immobility.\n\nTrap: Investigating gastric emptying can help with oral dose failures but misses the difference between assisted and unassisted inhalation.\n\nReference · Hazzard 8e, ch. 61, pp. 945–946 and Höllerhage et al., Journal of Neurology 2024, Inhaled levodopa.",
+    "ref": "Hazzard 8e, ch. 61, pp. 945–946 and Höllerhage et al., Journal of Neurology 2024, Inhaled levodopa",
+    "images": [],
+    "topic": 40,
+    "law": false,
+    "chapter": "61",
+    "chapterTitle": "Parkinson Disease and Related Disorders",
+    "sourceType": "Hazzard practice",
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Observe a complete rescue dose.** One application requires sequential use of two capsules, a practical obstacle during loss of dexterity."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Investigate gastric emptying.** Gastric delay can disrupt oral dosing but does not explain inconsistent delivery through an inhaler."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Review the preceding oral dose.** This can guide targeted extension of a predictable gap, whereas his episodes are sudden and respond to assisted rescue."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Look for end-of-dose chorea.** Diphasic dyskinesia produces involuntary movements at dose transitions rather than isolated immobility."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**Inhaled levodopa can act within 10 to 30 minutes. The discrepancy with assistance makes delivery technique the immediate concern.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Investigating gastric emptying can help with oral dose failures but misses the difference between assisted and unassisted inhalation.\n\nReference · Hazzard 8e, ch. 61, pp. 945–946 and Höllerhage et al., Journal of Neurology 2024, Inhaled levodopa."
+      }
+    ],
+    "sourceChecked": {
+      "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 61",
+      "locator": "Hazzard 8e, ch. 61, pp. 945–946 and Höllerhage et al., Journal of Neurology 2024, Inhaled levodopa",
+      "outcome": "VERIFIED"
+    }
+  },
+  {
+    "id": "mcq-57578f5c2331e3aeadd8f3df",
+    "sourceIndex": 12062,
+    "kind": "practice",
+    "q": "A 70-year-old with Parkinson disease receives intermittent subcutaneous apomorphine for sudden immobility. Intravenous ondansetron is proposed for postoperative nausea. His blood pressure is 128/74 mm Hg and his corrected QT interval is normal. Which consideration should guide this prescription?",
+    "o": [
+      "Avoiding dopamine blockade is sufficient",
+      "A normal cardiac tracing permits use",
+      "Joint use risks profound hypotension",
+      "The interaction concerns pump therapy"
+    ],
+    "c": 2,
+    "accepted": [
+      2
+    ],
+    "t": "Hazzard",
+    "explanation": "**Ondansetron is contraindicated with apomorphine because the combination can cause profound hypotension and loss of consciousness.**\n\n**A. Avoiding dopamine blockade is sufficient.** Ondansetron avoids worsening parkinsonism through dopamine blockade. Its separate interaction with apomorphine still applies.\n**B. A normal cardiac tracing permits use.** The contraindication concerns coadministration even when the baseline tracing shows no prolonged interval.\n**C. Joint use risks profound hypotension.** The interaction creates a risk of marked hypotension despite a normal pressure before administration.\n**D. The interaction concerns pump therapy.** Apomorphine can be given intermittently or by continuous infusion. The restriction does not depend on a pump.\n\nTrap: Avoiding dopamine blockade makes ondansetron attractive in Parkinson disease. Apomorphine creates a separate contraindication.\n\nReference · Hazzard 8e, ch. 61, p. 944, ondansetron injection prescribing information 2024, section 4, Veilleux Carpentier et al., Movement Disorders Clinical Practice 2026, Harmful Medication, and Mittal et al., Frontiers in Neurology 2026, section 7.3.2.",
+    "ref": "Hazzard 8e, ch. 61, p. 944, ondansetron injection prescribing information 2024, section 4, Veilleux Carpentier et al., Movement Disorders Clinical Practice 2026, Harmful Medication, and Mittal et al., Frontiers in Neurology 2026, section 7.3.2",
+    "images": [],
+    "topic": 40,
+    "law": false,
+    "chapter": "61",
+    "chapterTitle": "Parkinson Disease and Related Disorders",
+    "sourceType": "Hazzard practice",
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Avoiding dopamine blockade is sufficient.** Ondansetron avoids worsening parkinsonism through dopamine blockade. Its separate interaction with apomorphine still applies."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". A normal cardiac tracing permits use.** The contraindication concerns coadministration even when the baseline tracing shows no prolonged interval."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Joint use risks profound hypotension.** The interaction creates a risk of marked hypotension despite a normal pressure before administration."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". The interaction concerns pump therapy.** Apomorphine can be given intermittently or by continuous infusion. The restriction does not depend on a pump."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**Ondansetron is contraindicated with apomorphine because the combination can cause profound hypotension and loss of consciousness.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Avoiding dopamine blockade makes ondansetron attractive in Parkinson disease. Apomorphine creates a separate contraindication.\n\nReference · Hazzard 8e, ch. 61, p. 944, ondansetron injection prescribing information 2024, section 4, Veilleux Carpentier et al., Movement Disorders Clinical Practice 2026, Harmful Medication, and Mittal et al., Frontiers in Neurology 2026, section 7.3.2."
+      }
+    ],
+    "sourceChecked": {
+      "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 61",
+      "locator": "Hazzard 8e, ch. 61, p. 944, ondansetron injection prescribing information 2024, section 4, Veilleux Carpentier et al., Movement Disorders Clinical Practice 2026, Harmful Medication, and Mittal et al., Frontiers in Neurology 2026, section 7.3.2",
       "outcome": "VERIFIED"
     }
   }
