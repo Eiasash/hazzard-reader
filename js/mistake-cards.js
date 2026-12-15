@@ -156,16 +156,14 @@ window.HazzardMistakeCards = (() => {
       summary:topic?{href:HazzardStats.summaryURL(topic)}:null};
   }
 
-  async function renderList(host){
-    host.innerHTML='<p role="status">Loading…</p>';
+  // The Weak spots filter of the Questions panel: its topic rows, their concept cards and All topics.
+  async function renderList(host,current){
     try{
-      const [data,first]=await Promise.all([load(),HazzardStats.weakSpots()]);
+      const data=await load();
       if(!host.isConnected)return;
       const S=HazzardStats,opened=new Set(HazzardScreenResume.get('weak-spots')?.opened||[]);
-      const results=document.createElement('div'),more=document.createElement('details'),mix=document.createElement('a');
+      const results=document.createElement('div'),more=document.createElement('details');
       more.className='stats-more';more.innerHTML='<summary class="all-topics">All topics</summary>';
-      mix.href='#';mix.dataset.weakDrill='';mix.className='quiet';mix.textContent='Practice a mix of these';
-      let current=first;
       const order=S.topicOrder(draw);
       more.append(order);
       function remember(){HazzardScreenResume.set('weak-spots',{opened:[...opened]});}
@@ -185,8 +183,7 @@ window.HazzardMistakeCards = (() => {
         const {rows,topics,choice}=current;
         const list=more.open?S.allTopics(topics):rows;
         // One list serves both views. The disclosure follows the short list.
-        if(more.open)more.append(results);else mix.before(results);
-        mix.hidden=more.open||!S.mixRows(rows).length;
+        if(more.open)more.append(results);else more.before(results);
         more.hidden=!topics.length;
         const items=list.map(topic=>{
           const href=topicPractice(topic,choice)||HazzardMCQ.setURL(topic.ids,topic.name);
@@ -197,9 +194,7 @@ window.HazzardMistakeCards = (() => {
         });
         results.innerHTML=items.join('')||'<p class="weak-empty">No open misses.</p>';
       }
-      host.replaceChildren(S.poolControl(first.all,async()=>{
-        const next=await S.weakSpots();if(host.isConnected){current=next;draw();}
-      }),mix,more,results);
+      host.replaceChildren(results,more);
       more.ontoggle=()=>{remember();draw();};
       results.addEventListener('toggle',event=>{
         const fold=event.target.closest?.('[data-weak-topic]');if(!fold)return;

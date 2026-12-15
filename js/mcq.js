@@ -1193,15 +1193,17 @@ window.HazzardMCQ = (() => {
       return !answered(q,grades instanceof Map?grades.get(id):grades[id]);
     });
   }
-  // A view filter, independent of the source chips and of any running attempt.
-  function unansweredToggle(state,onChange){
+  // A view filter, independent of the source chips and of any running attempt. The Questions panel's
+  // Saved and Weak spots filters use the same pill on their own field.
+  function unansweredToggle(state,onChange,{field='unansweredOnly',label='Not answered yet'}={}){
     const button=document.createElement('button');
-    button.type='button';button.dataset.filterUnanswered='';
+    button.type='button';
+    if(field==='unansweredOnly')button.dataset.filterUnanswered='';else button.dataset.filterList=field;
     button.innerHTML=HazzardIcon('check');
-    button.append('Not answered yet');
-    const paint=()=>button.setAttribute('aria-pressed',String(!!state.unansweredOnly));
+    button.append(label);
+    const paint=()=>button.setAttribute('aria-pressed',String(!!state[field]));
     button.onclick=()=>{
-      state.unansweredOnly=!state.unansweredOnly;
+      state[field]=!state[field];
       paint();onChange();
     };
     paint();
@@ -1291,11 +1293,11 @@ window.HazzardMCQ = (() => {
     overdue:({items})=>HazzardReview.overdueBatch(items),
     // A review queue kept from an older release (Review, Review more).
     review:({items,official=false,more=false})=>more?HazzardReview.nextBatch(items,official):HazzardReview.todayBatch(items,official),
-    // Normal starts draw unanswered questions. A retry draws open work only.
-    // Only an explicit Redo may draw every question again.
-    set:({rows,answers,redo=false,retry=false,size=0,weakDrill=false})=>{
+    // Normal starts draw unanswered questions. A retry draws open work only (misses, and with allowDue
+    // a saved question due again). Only an explicit Redo may draw every question again.
+    set:({rows,answers,redo=false,retry=false,allowDue=false,size=0,weakDrill=false})=>{
       if(weakDrill)rows=rows.filter(inSyllabusMix);
-      const open=redo?rows:retry?readyForPractice({rows,answers,allowDue:false}):unanswered(rows,answers);
+      const open=redo?rows:retry?readyForPractice({rows,answers,allowDue}):unanswered(rows,answers);
       const ids=shuffle(open).map(q=>q.id);
       return {ids:size>0?ids.slice(0,size):ids,open:redo?null:open.length};
     },

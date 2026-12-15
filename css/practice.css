@@ -23,17 +23,17 @@ body :is(#mcqViewport,#library) .directory-types button:disabled {opacity:.55}
 .question-filter-row,
 body :is(#mcqViewport,#library) .directory-types:is(.source-toggles,.track-toggles) {display:flex;flex-wrap:wrap;align-items:center;gap:8px}
 body :is(#mcqViewport,#library) .directory-types:is(.source-toggles,.track-toggles) button,
-body button[data-filter-unanswered] {
+body button:is([data-filter-unanswered],[data-filter-list]) {
   box-sizing:border-box;display:inline-flex;align-items:center;gap:6px;flex:0 0 auto;min-block-size:44px;margin:0;padding:0 14px;
   border:1px solid var(--control);border-radius:999px;background:none;box-shadow:none;color:var(--ink);
   font:400 var(--type-control)/1.2 var(--ui);white-space:nowrap;
 }
 body :is(#mcqViewport,#library) .directory-types:is(.source-toggles,.track-toggles) button[aria-pressed=true],
-body button[data-filter-unanswered][aria-pressed=true] {background:var(--accent-soft);border-color:var(--accent);font-weight:700}
+body button:is([data-filter-unanswered],[data-filter-list])[aria-pressed=true] {background:var(--accent-soft);border-color:var(--accent);font-weight:700}
 body :is(#mcqViewport,#library) .directory-types:is(.source-toggles,.track-toggles) .ic,
-body button[data-filter-unanswered] .ic {inline-size:18px;block-size:18px;fill:none;stroke:var(--accent);stroke-width:2.6}
+body button:is([data-filter-unanswered],[data-filter-list]) .ic {inline-size:18px;block-size:18px;fill:none;stroke:var(--accent);stroke-width:2.6}
 body :is(#mcqViewport,#library) .directory-types:is(.source-toggles,.track-toggles) [aria-pressed=false] .ic,
-body button[data-filter-unanswered][aria-pressed=false] .ic,
+body button:is([data-filter-unanswered],[data-filter-list])[aria-pressed=false] .ic,
 body button[data-filter-unanswered][hidden] {display:none!important}
 body button[data-filter-unanswered] {justify-self:start;align-self:center;inline-size:max-content}
 .question-menu-filters {display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin-block:var(--s2);direction:ltr}
@@ -125,19 +125,15 @@ body:has(#mcqViewport:not([hidden]) .review-session) #findToggle {display:none!i
 .practice-card {
   padding:.75em;border:1px solid var(--rule);border-radius:8px;background:var(--surface);color:var(--ink);
 }
-#statsViewport .stats-page>details.practice-card {padding-block:0;margin-block-end:var(--s2)}
-#statsViewport .stats-page>details.practice-card[open] {padding-block-end:.65em}
-#statsViewport .stats-page>details>summary {cursor:pointer;align-content:center;min-height:44px;color:var(--ink);font:600 var(--type-body)/1.3 var(--ui)}
-#statsViewport .stats-page>details>summary::marker {color:var(--accent)}
+#statsViewport .stats-page>#questions {margin-block:var(--s2)}
 #statsViewport .question-tests {display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:var(--s1);margin-block-end:var(--s2)}
 #statsViewport .question-tests a {display:flex;justify-content:center;text-align:center}
-#statsViewport:has(#questions[open] .directory-start:not([hidden])) {padding-block-end:70px}
+#statsViewport:has(#questions .directory-start:not([hidden])) {padding-block-end:70px}
 #statsViewport .track-toggles[hidden] {display:none}
-#statsViewport #weak-spots :is([data-weak-drill],summary.all-topics) {min-height:var(--tap);align-items:center}
-#statsViewport [data-weak-drill]:not([hidden]) {display:inline-flex}
+#statsViewport .directory-weak summary.all-topics {min-height:var(--tap);align-items:center}
 #statsViewport .topic-performance-row small {white-space:normal;overflow-wrap:normal}
-#statsViewport #weak-spots .topic-performance-row {gap:1px;padding:6px 0;min-height:44px}
-#statsViewport #weak-spots .weak-concepts summary {min-height:44px}
+#statsViewport .directory-weak .topic-performance-row {gap:1px;padding:6px 0;min-height:44px}
+#statsViewport .directory-weak .weak-concepts summary {min-height:44px}
 :is(#desk,#statsViewport) .home-progress-card {padding:var(--s1)}
 #mcqViewport .test-config {display:grid;gap:var(--s1);margin-block-end:var(--s2)}
 #mcqViewport .test-config [data-pool-status]:empty {display:none}

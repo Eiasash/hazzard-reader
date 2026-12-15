@@ -164,15 +164,16 @@ window.HazzardStats=(()=>{
     let today=null;try{today=M().answeredToday();}catch{}
     return {coverage,past:m.measure(coverage.available),practice:m.measure(pool),today};
   }
-  function overview(host,m){
+  // The score card heads the screen; the reading card closes it, below the questions.
+  function overview(host,reading,m){
     if(!m.ready){host.textContent='Saved progress is unavailable.';return;}
-    host.append(document.getElementById('progressDetails').content.cloneNode(true));
+    reading.append(document.getElementById('progressDetails').content.cloneNode(true));
     const {subspecialty,basic}=HazzardStudyHome.showProgress(host,m);
     const detail=document.createElement('small');
     detail.className='meta';
     detail.textContent='Subspecialty '+ratio(subspecialty.answered,subspecialty.total)+' · Basic track '+ratio(basic.answered,basic.total);
     host.querySelector('#progressCard').after(detail);
-    groupFigures(host);
+    groupFigures(host);groupFigures(reading);
   }
   // Expected exam questions lost: exam weight times the chance of missing, starting
   // from a 65% prior so untried high-yield topics rank beside missed ones.
@@ -236,9 +237,10 @@ window.HazzardStats=(()=>{
       (qualifiesA&&qualifiesB?a.rate-b.rate:0)||a.name.localeCompare(b.name);
   };
   const rankTopics=(rows,sort='weakest')=>rows.sort(sort==='most'?(a,b)=>b.total-a.total||frequencyTie(a,b):sort==='fewest'?(a,b)=>a.total-b.total||frequencyTie(a,b):weakestFirst);
+  // Up to five topics with open first-try misses; ids: every question they offer to redo.
   async function weakSpots(){
-    const data=await files(),m=model(data),topics=missedTopicRows(data,m);
-    return {rows:topics.filter(row=>row.misses.length).slice(0,5),topics,all:m.all,choice:poolChoice()};
+    const data=await files(),m=model(data),topics=missedTopicRows(data,m),rows=topics.filter(row=>row.misses.length).slice(0,5);
+    return {rows,topics,ids:new Set(rows.flatMap(row=>row.misses)),choice:poolChoice()};
   }
   // Today's draw: every weak topic, weakest first (weakRank: a question's place is its weakest topic's), and each
   // chapter's share of past exam questions (the yield weight).
@@ -301,26 +303,6 @@ window.HazzardStats=(()=>{
     paint();return host;
   }
   const allTopics=topics=>rankTopics([...topics],topicSort());
-  const mixRows=rows=>{
-    const ids=new Set(rows.flatMap(row=>row.misses));
-    return [...new Map(rows.flatMap(row=>row.list).filter(q=>ids.has(q.id)&&M().inSyllabusMix(q)).map(q=>[q.id,q])).values()];
-  };
-  async function weakDrillURL(){
-    const {rows}=await weakSpots();
-    const {ids}=M().pick('set',{rows:mixRows(rows),retry:true,weakDrill:true,size:20});
-    if(!ids.length)throw Error('No misses left in these topics.');
-    return M().sessionURL(ids)+'&retry=1&weakDrill=1';
-  }
-  // Capture phase: the router must not first follow the Practice link's own href.
-  addEventListener('click',event=>{
-    const link=event.target.closest?.('[data-weak-drill]');if(!link)return;
-    event.preventDefault();if(link.getAttribute('aria-busy')==='true')return;link.setAttribute('aria-busy','true');
-    weakDrillURL().then(url=>{link.removeAttribute('aria-busy');HazzardRouter.go(url);}).catch(error=>{
-      link.removeAttribute('aria-busy');let note=link.parentElement.querySelector('.stats-drill-status');
-      if(!note){note=document.createElement('span');note.className='meta stats-drill-status';note.setAttribute('role','status');link.after(note);}
-      note.textContent=' '+error.message;
-    });
-  },true);
   function captureState(){
     const host=document.getElementById('statsViewport');
     if(!host||host.hidden)return null;
@@ -355,14 +337,13 @@ window.HazzardStats=(()=>{
       const page=M().createViewport(host,'Questions & progress');
       page.className='mcq-page stats-page';
       page.innerHTML=recovery()+
-        '<details name="question-section" class="practice-card" id="weak-spots"><summary>Weak spots</summary><div data-topic-list></div></details>'+
-        '<details name="question-section" class="practice-card" id="saved"><summary>Saved questions</summary><div data-collection></div></details>'+
-        '<details name="question-section" class="practice-card" id="questions"><summary>All questions</summary><div data-bank></div></details>'+
+        '<section id="stats-overview"></section>'+
+        '<section class="practice-card" id="questions" aria-label="All questions">'+
         '<div class="question-tests"><a class="test-config-link" data-timed-test href="?chapter=mock&amp;n=20">'+HazzardIcon('clock')+'Create a test</a>'+
         '<a class="test-config-link" href="?chapter=mock&amp;simulation=1">'+HazzardIcon('calendar')+'Full past papers</a></div>'+
-        '<section id="stats-overview"></section>';
-      overview(host.querySelector('#stats-overview'),m);
-      await HazzardPracticeDirectory.studySections(host,m,signal,snap);
+        '<div data-bank></div></section><section id="stats-reading"></section>';
+      overview(host.querySelector('#stats-overview'),host.querySelector('#stats-reading'),m);
+      await HazzardPracticeDirectory.studySections(host,m,signal);
       if(ticket!==openTicket||!host.isConnected)return;
       if(snap)restoreState(snap);
     }catch{
@@ -381,5 +362,5 @@ window.HazzardStats=(()=>{
     if(!active||!host?.isConnected||host.hidden||!topicChange(event))return;
     open(host.parentElement,captureState());
   });
-  return {get active(){return active;},open,close,captureState,restoreState,chapter,firstTry,MIN_FIRST_TRY,MIN_TOPIC_MISSES,isWeak,chapterMeasure,files,snapshot,model,officialCoverage,progressCounts,weakDrillURL,weakSpots,topicChange,topicRow,topicOrder,allTopics,mixRows,summaryURL,poolChoice,poolControl,poolNoun,todayDrawTopics,rankChapters,cramOrder};
+  return {get active(){return active;},open,close,captureState,restoreState,chapter,firstTry,MIN_FIRST_TRY,MIN_TOPIC_MISSES,isWeak,chapterMeasure,files,snapshot,model,officialCoverage,progressCounts,weakSpots,topicChange,topicRow,topicOrder,allTopics,summaryURL,poolChoice,poolControl,poolNoun,todayDrawTopics,rankChapters,cramOrder};
 })();
