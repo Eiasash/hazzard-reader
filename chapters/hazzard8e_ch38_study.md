@@ -265,9 +265,9 @@ Transurethral needle ablation gave less durable relief than TURP, while microwav
 
 Physical activity, a low-meat, vegetable-rich diet, and managing obesity and diabetes link observationally to lower BPH risk. However, clinical trials have not proved prevention.
 
-> Current practice (not the book): Newer minimally invasive options include water vapor thermal therapy, Aquablation, prostatic artery embolization, and temporary implanted devices. Current guidelines dropped needle ablation and microwave thermotherapy — EAU male LUTS guideline, 2026.
+> Current practice (not the book): Newer minimally invasive options include water vapor thermal therapy, Aquablation, prostatic artery embolization, and temporary implanted devices. The AUA BPH guideline removed statements on transurethral needle ablation and microwave thermotherapy — AUA BPH guideline amendment.
 
-<p class="section-sources">Sources: <a href="?chapter=38#p565">Hazzard p. 565</a>, <a href="?chapter=38#p568">pp. 568–570</a></p>
+<p class="section-sources">Sources: <a href="?chapter=38#p565">Hazzard p. 565</a>, <a href="?chapter=38#p568">pp. 568–570</a>; AUA BPH guideline amendment 2023 (PMID 37706750) &amp; 2026 Part III (PMID 42095468).</p>
 
 ## Book quirks
 

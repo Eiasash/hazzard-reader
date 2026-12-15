@@ -250,7 +250,7 @@ Long-term survival appears similar when surgery is deferred until progression, y
 
 **Metastatic disease requires both systemic and symptom control.** Metastatic breast cancer is incurable at any age, so treatment aims at palliation. Commonest recurrence sites are bone, soft tissue (skin and nodes), pleura, and lung.
 
-Median survival is about 2 to 7 years after recurrence is found. About 20% of hormone receptor-positive patients remain alive at 5 years. Survival is longer with ER-positive, nonvisceral disease following a long disease-free interval.
+Median survival is about 2 to 7 years after recurrence is found. About 20% of hormone receptor-positive patients remain alive at 5 years. Harrison adds that survival is longer with ER-positive, nonvisceral disease following a long disease-free interval.
 
 Start hormone receptor-positive disease with endocrine therapy unless visceral disease threatens life or progresses rapidly. An aromatase inhibitor plus a CDK4/6 inhibitor appears effective and about as well tolerated as in younger patients. Monitor patients for cytopenias or diarrhea, and give HER2-directed therapy for HER2-positive disease.
 
@@ -277,7 +277,7 @@ yes: Start initial endocrine therapy (such as an aromatase inhibitor plus a CDK4
 no: Start systemic chemotherapy for visceral crisis, endocrine-refractory disease, or triple-negative tumors; sequential single agents match combinations with less toxicity (p. 1403–1404)
 ```
 
-<p class="section-sources">Sources: <a href="?chapter=89#p1403">Hazzard p. 1403–1405</a></p>
+<p class="section-sources">Sources: <a href="?chapter=89#p1403">Hazzard p. 1403–1405</a>; Harrison 22e, p. 639 (ER-positive metastatic prognosis).</p>
 
 ## Treatment toxicities that distinguish the drugs
 
@@ -287,13 +287,13 @@ no: Start systemic chemotherapy for visceral crisis, endocrine-refractory diseas
 
 <span data-exam-ids="mcq-6b33c388396f05e09b68141c" data-exam-read-page="1404" data-reader-metadata="exam"></span>
 
-**Cyclophosphamide causes chemical cystitis.** Its hepatic metabolite acrolein injures the bladder mucosa, causing dysuria and chemical or hemorrhagic cystitis. Give vigorous hydration and monitor for myelosuppression and nausea. Methotrexate causes mucositis, renal injury, and occasional myelosuppression.
+**Cyclophosphamide causes cystitis, myelosuppression, and nausea and vomiting.** Harrison adds that its hepatic metabolite acrolein injures the bladder mucosa, causing chemical cystitis. Maintain excellent hydration during cyclophosphamide therapy. Methotrexate causes mucositis, renal injury, and occasional myelosuppression.
 
 Carboplatin and cisplatin both cause myelosuppression. Cisplatin also causes substantial nausea, vomiting, and nephrotoxicity.
 
 <span data-exam-ids="mcq-550fdfd2885a7718c788d9b9" data-exam-read-page="1404" data-reader-metadata="exam"></span>
 
-**Trastuzumab causes cardiomyopathy and infusion reactions.** Trastuzumab is a monoclonal antibody targeting HER2. Cardiac toxicity occurs most often after anthracyclines, which independently cause cardiomyopathy. Paclitaxel characteristically causes peripheral neuropathy, hypersensitivity reactions, and myelosuppression rather than left ventricular dysfunction.
+**Trastuzumab causes cardiomyopathy and infusion reactions.** Trastuzumab is a monoclonal antibody targeting HER2. The Herceptin prescribing information notes the highest incidence of cardiac dysfunction occurs when trastuzumab is administered with an anthracycline (which independently causes cardiomyopathy). Paclitaxel characteristically causes peripheral neuropathy, hypersensitivity reactions, and myelosuppression rather than left ventricular dysfunction.
 
 > Current practice (not the book): Measure left ventricular ejection fraction before trastuzumab, every 3 months during therapy, and at completion. Withhold the drug for a significant decline — Herceptin (trastuzumab) prescribing information.
 
@@ -316,7 +316,7 @@ Other cytotoxic and HER2-targeted agents in Table 89-4 carry distinct toxicity p
 
 **Endocrine toxicities differ by drug class.** Letrozole, anastrozole, and exemestane (aromatase inhibitors) cause hot flashes, arthralgia, and bone loss. This bone loss raises concern in patients with falls or osteoporosis. Tamoxifen, a selective estrogen receptor modulator (SERM), carries rare thrombotic and endometrial risks.
 
-Fulvestrant causes injection-site pain, hot flashes, malaise, and nausea. Megestrol acetate, also used as an appetite stimulant, causes weight gain, gastrointestinal symptoms, and potential adrenal insufficiency.
+Fulvestrant causes injection-site pain, hot flashes, malaise, and nausea. Megestrol acetate, also used as an appetite stimulant, causes weight gain and gastrointestinal side effects.
 
 Chapter 88 adds the bone plan at aromatase inhibitor start: assess fracture risk, advise exercise, calcium, and vitamin D, and start bone-directed therapy for T-scores below −2.0, below −1.5 with one risk factor, or two or more risk factors (<a href="?chapter=88#p1390">Ch. 88 p1390</a>).
 
@@ -328,7 +328,7 @@ Chapter 88 adds the bone plan at aromatase inhibitor start: assess fracture risk
 
 [June 2026 Basic Q145](?chapter=bank&q=mcq-550fdfd2885a7718c788d9b9)
 
-<p class="section-sources">Sources: <a href="?chapter=89#p1404">Hazzard p. 1404</a> (Table 89-4).</p>
+<p class="section-sources">Sources: <a href="?chapter=89#p1404">Hazzard p. 1404</a> (Table 89-4); Harrison 22e, p. 563 (cyclophosphamide acrolein cystitis and hydration); Herceptin (trastuzumab) prescribing information.</p>
 
 ## Prevention
 
@@ -370,7 +370,7 @@ Most tumors are infiltrating ductal carcinomas, and 70% to 80% express ER. Stage
 
 ## Palliative care, disparities and access
 
-**Address practical and social barriers early.** Access, transportation, cost, social support, language barriers, and clinician bias delay treatment and worsen mortality. Refer affected patients early to patient navigation, social work, resource assistance, and trained interpreters.
+**Address practical and social barriers early.** Access, transportation, cost, social support, racial inequities, and clinician bias delay treatment and worsen mortality. Refer affected patients early to patient navigation, social work, and resource assistance.
 
 **Palliative care is not limited to end-of-life care.** Integrating palliative care alongside active anticancer therapy, including chemotherapy, improves quality of life and sometimes survival. Start palliative care at diagnosis of metastatic disease and early for symptomatic curable cancer. Early involvement eases symptom relief, family support, and transitions to hospice when needed.
 
@@ -409,7 +409,7 @@ Most tumors are infiltrating ductal carcinomas, and 70% to 80% express ER. Stage
 | 18–24 mo | Usual disease control with primary endocrine therapy (40%–70% shrinkage) | — |
 | Every 1–2 yr | Follow-up mammography if life expectancy ≥5–10 yr | — |
 | Yearly | Gynecologic exam on tamoxifen with an intact uterus | — |
-| Cyclophosphamide | Causes myelosuppression and acrolein-induced cystitis; maintain vigorous hydration and consider mesna | 2025 |
+| Cyclophosphamide | Causes myelosuppression, nausea/vomiting, and cystitis. Harrison adds acrolein-induced chemical cystitis requiring excellent hydration. Mesna may prevent severe cystitis. | 2025 |
 
 <p class="section-sources">Sources: <a href="?chapter=89#p1395">Hazzard pp. 1395–1406</a></p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-550fdfd2885a7718c788d9b9,mcq-6b33c388396f05e09b68141c,mcq-e761fdbaf9a3e692c91a5d37,mcq-754300e4e14e133ec8506c3d">Asked 4x · 2026, 2025, 2024, 2020</a></p>
@@ -467,19 +467,19 @@ Most tumors are infiltrating ductal carcinomas, and 70% to 80% express ER. Stage
 
 <details class="study-self-check" data-check-key="89s:recall-7"><summary>Apart from myelosuppression and nausea, which toxicity does cyclophosphamide cause?</summary>
 
-<strong>Cystitis (sometimes hemorrhagic)</strong>, caused by its metabolite acrolein, so hydration must be maintained. (<a href="?chapter=89#p1404">p. 1404</a>)
+<strong>Cystitis</strong> is listed with cyclophosphamide (alongside myelosuppression and nausea/vomiting). Harrison adds that its metabolite acrolein causes chemical cystitis. Excellent hydration must be maintained during cyclophosphamide use. [<a href="?chapter=89#p1404">p. 1404</a>]
 
 </details>
 
 <details class="study-self-check" data-check-key="89s:recall-8"><summary>What are the listed toxicities of trastuzumab, and how is the heart monitored?</summary>
 
-<strong>Cardiomyopathy and infusion reactions</strong>; cardiac toxicity is commonest after anthracyclines; the label adds ejection fraction checks before starting and every 3 months. (<a href="?chapter=89#p1404">p. 1404</a>)
+<strong>Cardiomyopathy and infusion reactions</strong> occur with trastuzumab. The Herceptin label notes the highest incidence of cardiac dysfunction occurs when given with an anthracycline. It recommends ejection fraction checks before starting and every 3 months. [<a href="?chapter=89#p1404">p. 1404</a>]
 
 </details>
 
 <details class="study-self-check" data-check-key="89s:recall-9"><summary>How do the side effects of aromatase inhibitors and tamoxifen differ?</summary>
 
-<strong>Aromatase inhibitors cause arthralgias and bone density loss; tamoxifen causes vaginal effects, rare thrombosis, and endometrial hyperplasia/carcinoma</strong> (both: hot flashes; assess baseline fracture risk). (<a href="?chapter=89#p1404">p. 1404</a>)
+<strong>Aromatase inhibitors cause arthralgias and bone density loss; tamoxifen causes vaginal effects, rare thrombosis, and endometrial hyperplasia/carcinoma</strong> (both cause hot flashes). [<a href="?chapter=89#p1404">p. 1404</a>] Assess baseline fracture risk and advise exercise, calcium, and vitamin D with aromatase inhibitors. [<a href="?chapter=88#p1390">p. 1390</a>]
 
 </details>
 
@@ -491,7 +491,7 @@ Most tumors are infiltrating ductal carcinomas, and 70% to 80% express ER. Stage
 
 <details class="study-self-check" data-check-key="89s:recall-11"><summary>Which two CARG-BC predictors carry the most points, and what totals define low, intermediate and high risk?</summary>
 
-<strong>Planned treatment >3 months and ≥1 fall in 6 months (4 points each)</strong>; anthracycline adds 1. Age ≥65: low 0–5, intermediate 6–11, high ≥12. (<a href="?chapter=89#p1402">p. 1402</a>)
+<strong>Planned treatment >3 months (4 points) and anthracycline (1 point)</strong> contribute alongside falls. One or more falls (≥1) add 4 points. At age ≥65, total score stratifies toxicity risk. Low is 0–5, intermediate 6–11, and high ≥12. [<a href="?chapter=89#p1403">p. 1403</a>]
 
 </details>
 
