@@ -34,7 +34,7 @@ window.HazzardMistakeCards = (() => {
     action.className = 'mistake-redo-link primary';
     empty.className = 'meta';
     empty.setAttribute('role', 'status');
-    empty.textContent = 'No unanswered questions on this card.';
+    empty.textContent = HazzardMCQ.noMatches;
     const state = {unansweredOnly: rows.length > 1 && history.state?.unansweredConcept === card.id};
     function draw() {
       const visible = HazzardMCQ.pick('menu', {rows, unansweredOnly:state.unansweredOnly});
@@ -164,8 +164,6 @@ window.HazzardMistakeCards = (() => {
       const S=HazzardStats,opened=new Set(HazzardScreenResume.get('weak-spots')?.opened||[]);
       const results=document.createElement('div'),more=document.createElement('details');
       more.className='stats-more';more.innerHTML='<summary class="all-topics">All topics</summary>';
-      const order=S.topicOrder(draw);
-      more.append(order);
       function remember(){HazzardScreenResume.set('weak-spots',{opened:[...opened]});}
       function concepts(ids){
         const missed=new Set(ids),groups=new Map();
@@ -181,18 +179,18 @@ window.HazzardMistakeCards = (() => {
       }
       function draw(){
         const {rows,topics,choice}=current;
-        const list=more.open?S.allTopics(topics):rows;
+        const list=more.open?topics:rows;
         // One list serves both views. The disclosure follows the short list.
         if(more.open)more.append(results);else more.before(results);
         more.hidden=!topics.length;
         const items=list.map(topic=>{
-          const href=topicPractice(topic,choice)||HazzardMCQ.setURL(topic.ids,topic.name);
+          const href=topicPractice(topic,choice);
           const cards=topic.misses.length>1?concepts(topic.misses):[];
           return '<div class="weak-topic">'+S.topicRow(topic,href)+
             (cards.length?'<details class="weak-concepts" data-weak-topic="'+escape(topic.id)+'"'+(opened.has(topic.id)?' open':'')+'><summary>Concept cards · '+cards.length+'</summary><ul class="directory-list">'+
               cards.map(({card,ids})=>'<li class="question-list-entry"><a class="directory-question" href="?chapter=bank&amp;concept='+encodeURIComponent(card.id)+'"><bdi dir="auto" lang="'+escape(card.lang)+'">'+escape(card.title)+'</bdi><small>'+ids.size+' missed</small></a></li>').join('')+'</ul></details>':'')+'</div>';
         });
-        results.innerHTML=items.join('')||'<p class="weak-empty">No open misses.</p>';
+        results.innerHTML=items.join('');
       }
       host.replaceChildren(results,more);
       more.ontoggle=()=>{remember();draw();};
