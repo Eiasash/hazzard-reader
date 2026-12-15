@@ -408,7 +408,7 @@ Cardiovascular aging lowers the threshold for overt disorders even when some fin
 
 <details class="study-self-check" data-check-key="73s:recall-5"><summary>How do physiologic valvular regurgitation, aortic sclerosis, gross MAC, and coronary atherosclerosis separate aging from disease?</summary>
 
-<strong>Trivial/mild central regurgitation (90% by 80) is normal</strong>; coronary atherosclerosis and gross MAC (≤40% women >90y, 4:1 F:M) signal disease, while aortic sclerosis (1.5× mortality) only simulates it. [<a href="?chapter=73#p1119">pp. 1119–1120</a>]
+<strong>Trivial or mild central regurgitation can reflect normal aging</strong>, with multivalvular regurgitation in 90% of apparently healthy adults by age 80. [<a href="?chapter=73#p1120">p. 1120</a>] Coronary atherosclerosis and gross MAC suggest disease, with gross MAC in up to 40% of women older than 90 and a female-to-male ratio of 4 to 1. [<a href="?chapter=73#p1119">pp. 1119–1120</a>] Aortic sclerosis can mimic valve disease without significant obstruction and is associated with 1.5-fold cardiovascular mortality. [<a href="?chapter=73#p1119">p. 1119</a>]
 
 </details>
 

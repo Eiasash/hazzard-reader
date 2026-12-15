@@ -19422,12 +19422,6 @@
       "firstSix": "Max dose 1800 mg daily 150",
       "sha256": "d42d74b82d869f530e794debe84016bcd4fe187bd1b51c491ffce0f0e71082cd"
     },
-    "question/mcq-86e71dd2f3bd67c3beac3b96/option/1@f8260f32f4f87d28896df057840600dbe428239f91305bb7da2bccb5acb96fe6": {
-      "source": "Harrison 22e",
-      "locator": "p. 149",
-      "firstSix": "Diagnosis that remains uncertain after a",
-      "sha256": "6086aea4844c4041099185ad4f4b43e70dda8a9467056e8af5f104775fd69044"
-    },
     "question/mcq-97f8b83e00e75ce9ba219fcf/option/0@2d7b7242e317419071f4f9429242a46cf52e7a8cd00a35e1ab01d272976ce704": {
       "source": "Hazzard 8e",
       "locator": "p. 1711",
@@ -59472,6 +59466,12 @@
       "firstSix": "A thorough history and physical examination",
       "sha256": "0c69f816e7bb236693138498d5b14359d39ab23f829f2a2c376d51fc704d5f45"
     },
+    "question/mcq-86e71dd2f3bd67c3beac3b96/option/1@5484726f8344bf76e4d2f2be27d0f23f8aace547c144d2aec4a22c90b164565a": {
+      "source": "basic/2024-09/key.pdf",
+      "locator": "PDF p. 4",
+      "firstSix": "149א ב ג ד כל התשובות",
+      "sha256": "853650a60bbdf548d968cc6d1727bb50ce62e2ad6e44585391efb5b1fd920f46"
+    },
     "question/mcq-86e71dd2f3bd67c3beac3b96/option/1@cf4957b81615af37fe1a648f94c8460bd642da8c1ad393b7b67b5860d079be5d": {
       "source": "Hazzard 8e",
       "locator": "p. 1676",
@@ -59483,6 +59483,12 @@
       "locator": "p. 1676",
       "firstSix": "A thorough history and physical examination",
       "sha256": "0c69f816e7bb236693138498d5b14359d39ab23f829f2a2c376d51fc704d5f45"
+    },
+    "question/mcq-86e71dd2f3bd67c3beac3b96/option/2@5484726f8344bf76e4d2f2be27d0f23f8aace547c144d2aec4a22c90b164565a": {
+      "source": "basic/2024-09/key.pdf",
+      "locator": "PDF p. 4",
+      "firstSix": "149א ב ג ד כל התשובות",
+      "sha256": "853650a60bbdf548d968cc6d1727bb50ce62e2ad6e44585391efb5b1fd920f46"
     },
     "question/mcq-8d11851067332e73d676c0a9/opening@12ba26d98a20a786a826534c4c8f84c716aa7532809ae1390172cf8a223e75c8": {
       "source": "Hazzard 8e",
@@ -60733,12 +60739,6 @@
       "firstSix": "Strong Moderate In people with knee",
       "sha256": "317c482ae5a26eab04cfd27af9f6c1db00110927d58a26d5b2f567a08f6285f7"
     },
-    "study/2s/sentence/d283778aacc7cd6515e2@d283778aacc7cd6515e2fe6fa0acd858b72a86bf62a05167251ed53daf86ba4f": {
-      "source": "law-sources-2026/cbs344.pdf",
-      "locator": "PDF p. 4",
-      "firstSix": "חלקם של האזרחים הוותיקים עולה בהדרגה",
-      "sha256": "8e86a5c3a1651c4c697afbc9c1d3ea026fffb8d1c6034557dbf9e6ad50771f0e"
-    },
     "study/30s/sentence/3f05bb1599c8e976b2d8@3f05bb1599c8e976b2d884744814a61789433bd1af0ef46484ad6bb4b05f27a4": {
       "source": "Harrison 22e",
       "locator": "p. 3188",
@@ -60889,6 +60889,12 @@
       "firstSix": "We make a weak recommendation on",
       "sha256": "ddba4161cc6238ffcb40cca8cacb12f650e6bae6e37fe8856dd07a1513664774"
     },
+    "study/62s/sentence/6f2bf01f0c86746c03d4@6f2bf01f0c86746c03d42ee6708c281b77de1df212c79450b113157e3f338f7d": {
+      "source": "guidelines/PMC11569583-Strbian-2024-ESO-ESMINT-basilar-artery-occlusion-fulltext-BioC.json",
+      "locator": "section: Discussion",
+      "firstSix": "See also PICO 2 and 3",
+      "sha256": "df2c9b904d79660ee6807dd4f40ec0afd0bf9ed71671664f39a1cf89f22e1a1a"
+    },
     "study/62s/sentence/76218fce80dcf32cfb44@76218fce80dcf32cfb44819a8a14e6cb6c400455db613232acd9b80dd1181920": {
       "source": "guidelines/PMC13491549-Prabhakaran-2026-AHA-ASA-AIS-guideline-fulltext.html",
       "locator": "section: Recommendation 3.2 #8 (Class 1, Level of Evidence A):",
@@ -60912,12 +60918,6 @@
       "locator": "section: 1.3.5",
       "sha256": "53d3db8efe5aa2fa0b4a9ca6b10d65a72db8c3a6d56823dfb37276e2ead47ef1",
       "source": "guidelines/NICE-NG228-2022-subarachnoid-haemorrhage-recommendations.html"
-    },
-    "study/62s/sentence/bb0f8b4ed1b2035271ea@bb0f8b4ed1b2035271ea39137a80740a2fcecfef0c7dafc33b70a34e39dc7e34": {
-      "source": "guidelines/PMC11569583-Strbian-2024-ESO-ESMINT-basilar-artery-occlusion-fulltext-BioC.json",
-      "locator": "section: Plain language summary",
-      "firstSix": "Treat patients with basilar artery occlusion",
-      "sha256": "ccce4475cd9ac9b100aa3eca27eb8fdc55ba489a821d58c4781dae429e639953"
     },
     "study/62s/sentence/c7f6648af060cb8bd1da@c7f6648af060cb8bd1da87da020159f6b7a15f419b4f09d07bf3bf533a5a193d": {
       "firstSix": "Overall we strongly recommend using prothrombin",
@@ -61002,6 +61002,24 @@
       "locator": "p. 1122",
       "firstSix": "At exercise testing isolated ventricular ectopic",
       "sha256": "ae8ea0c0ea1bd5f928132cb805a94a733975ff173110d295e0e52893c1535c5e"
+    },
+    "study/73s/sentence/840904c068e1c250904a@840904c068e1c250904ab766f8569eac694e5cb0eceb79b882b48f7693668b5d": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1119",
+      "firstSix": "It is present in up to",
+      "sha256": "a42737af804c17693b8b4249487743692d9bcb8403317386a6b4afb18292de04"
+    },
+    "study/73s/sentence/c6952dbabe29970a2a86@c6952dbabe29970a2a86c9b071a523b32b46bb5ea0404dd3a619c144e6ce6382": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1119",
+      "firstSix": "The relationship between age-related degenerative changes",
+      "sha256": "daef89acf92f20c82df382e42330cd6889aac1e4675c19b5cf4048e089884d81"
+    },
+    "study/73s/sentence/dd5aeaff8c4767fbee50@dd5aeaff8c4767fbee50c830cc5912bef964f54104dad97200fc7f2dc1fe97ab": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1120",
+      "firstSix": "By the age of 80 90",
+      "sha256": "d40c05f38e45f1b22f56df271a2cf42d0bf167a4141e90b04b8abc0ed94c6d15"
     },
     "study/75s/sentence/21041a951c4d2472bc8a@76125ffbf47a3e1bab31b0c50d331091e269f6c02bab8c16cf4767d110e5636c": {
       "source": "guidelines/ESC-EACTS-2025-valvular-heart-disease-guideline-Praz-EurHeartJ-46-4635.pdf",
@@ -65466,8 +65484,8 @@
       "issue": "numbers-n1#4/54/122/123"
     },
     "study/73s": {
-      "issue": "r4-guide#60",
-      "change": "c6eaa5cf4811799044deaa9998968c69cfcd514a0eac6e8be533cf48632e73b9"
+      "issue": "r5-follow.4",
+      "change": "4f37e7683179d322f28f1db1361483f543cea50536397bcc0d5e3c3d6106a700"
     },
     "study/76s": {
       "issue": "r4-guide#53",
@@ -65750,8 +65768,8 @@
       "issue": "numbers-n2#1"
     },
     "study/2s": {
-      "issue": "r5-held/A6",
-      "change": "dbf4e423db70c73d4f44f0e622555cbb5bb8a4c20586d2c3a64166269fe9b722"
+      "change": "762010c8fc5aabe497d4a9ef394ecbdad660f503982598b380c32863b55cc31f",
+      "issue": "numbers-n2#0/11/12/13/77"
     },
     "study/32s": {
       "change": "ddf3bf15e752843de10cf4e7903786b5973aad622fbd2c58d86bf8e16cc25154",
@@ -65790,8 +65808,8 @@
       "change": "b6c52460eac0762d058ab598c97c2242954817502533ce9b81c1f099b43c5479"
     },
     "study/62s": {
-      "issue": "r5-held-r4-guide#140",
-      "change": "a8296a76005c3cc3a2a3de2b94a5c97f782075110acc3e666896040a65ae56cf"
+      "issue": "r5-follow.7",
+      "change": "016d42dad3e4d49b8be83847ad3856645545dff29a5a8dfde4aeab14f8eaeb71"
     },
     "study/65s": {
       "issue": "r4-guide.147",
@@ -65802,8 +65820,8 @@
       "change": "bb99cd7bf99ab5f005823a486f185156104ea3720503e49a977b7e9ed345f0fc"
     },
     "study/71s": {
-      "issue": "r5-held/A6",
-      "change": "4b94f4d863a457c0321cd563bb0274187bb1470f093d8beef19f42e6ebbaea30"
+      "issue": "r5-held/follow#3",
+      "change": "e88092fa7fd2dca9f1e24cdf37d8a19db1ee7c70fe1275e9ff33b4b8c8258221"
     },
     "study/74s": {
       "issue": "r4-guide#54/r4-guide#55/r4-guide#56/r4-guide#57/r4-guide#58",
@@ -67771,7 +67789,7 @@
     },
     "question/mcq-86e71dd2f3bd67c3beac3b96": {
       "issue": "r5-held/A4-8",
-      "change": "8dd563ff83c0fdccc4a82774776fe8cd2561cc93538d9e1e979fa24288770aea"
+      "change": "fd6d8cd88d14a86cad41db8c1e4f08ff84ca58eef53824e5c221c225ad2b8f16"
     },
     "question/mcq-97f8b83e00e75ce9ba219fcf": {
       "issue": "depth-d4#19",
