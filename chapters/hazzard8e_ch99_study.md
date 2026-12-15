@@ -557,9 +557,9 @@ Near end of life, strict A1C, blood pressure, and lipid targets lose benefit, an
 
 If stopping insulin in Stage D, use daily urinalysis and give 6 units rapid-acting insulin above 360 mg/dL. Continuing insulin is mandatory in T1D. Cut prior dose 25% as morning glargine and adjust 10%–20% outside 144–360 mg/dL. Never stop all treatment at a **months prognosis** (Stage B); simplify drugs and relax diets.
 
-> Current practice (not the book): Prioritize comfort, avoiding hypoglycemia and symptomatic hyperglycemia. Deintensify as organ failure develops; at the end of life most type 2 diabetes drugs may be removed, with no consensus for type 1 diabetes.
+> Current practice (not the book): Prioritize comfort, avoiding hypoglycemia and symptomatic hyperglycemia — ADA Standards of Care; Diabetes UK End-of-Life Guidance. Deintensify as organ failure develops; at the end of life type 2 diabetes drugs may be stopped, whereas insulin should not be stopped in type 1 diabetes (consider simplified basal dosing to prevent DKA) — Diabetes UK End-of-Life Guidance.
 
-<p class="section-sources">Sources: <a href="?chapter=99#p1585">Hazzard pp. 1585–1586</a> (<a href="?chapter=99#book-table-99-16">Table 99-16</a>); ADA Standards of Care 2026, section 13</p>
+<p class="section-sources">Sources: <a href="?chapter=99#p1585">Hazzard pp. 1585–1586</a> (<a href="?chapter=99#book-table-99-16">Table 99-16</a>); ADA Standards of Care 2026, section 13; Diabetes UK End of Life Guidance for Diabetes Care (5th ed., 2024)</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;q=mcq-803bd75b3c3a8ecbbb228d97">Asked 1x · 2025</a></p>
 
 ## Book quirks

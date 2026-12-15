@@ -149,7 +149,7 @@ Screen and treat ASB only before an **endoscopic urologic procedure with mucosal
 
 High-risk procedures include transurethral prostate or bladder surgery, ureteroscopy with lithotripsy, and percutaneous stone surgery. Low-risk procedures do not warrant ASB screening. Examples include diagnostic cystoscopy alone, ureteric stent removal, and uncomplicated catheter exchange. Elective nephrostomy exchange counts as urologic instrumentation needing a preprocedure culture.
 
-> Current practice (not the book): In percutaneous nephrostomy preparation, routinely check urinalysis and reserve urine cultures for suspected infection, while asymptomatic bacteriuria increases infectious risk during nephrostomy tube exchange. Routine antibiotic prophylaxis remains debated.
+> Current practice (not the book): In percutaneous nephrostomy preparation, routinely check urinalysis and reserve urine cultures for suspected infection, while asymptomatic bacteriuria increases infectious risk during nephrostomy tube exchange. Routine antibiotic prophylaxis remains debated — CIRSE Standards of Practice.
 
 <p class="section-sources">Sources: <a href="?chapter=106#p1702">Hazzard pp. 1702–1703</a>, <a href="?chapter=106#p1707">pp. 1707–1708</a> · <a href="?chapter=106#book-table-106-2">Table 106-2</a> · <a href="https://www.idsociety.org/practice-guideline/asymptomatic-bacteriuria/">IDSA ASB Guideline 2019</a> · CIRSE Standards of Practice 2026 (PMC12963180) · EAU Urological Infections Guidelines 2026</p>
 
@@ -197,7 +197,7 @@ Clinical resolution is the treatment endpoint, so **skip test-of-cure cultures**
 
 UTI is elusive in PALTC residents because baseline urinary symptoms and advanced dementia mask classic complaints. Without specific urinary symptoms, **behavioral change (except delirium), functional decline, falls, or anorexia** should not trigger UTI testing. Cloudy or foul-smelling urine alone reflects dehydration, diet, or medications rather than infection.
 
-> Current practice (not the book): With bacteriuria plus delirium or a fall, seek other causes first. Observe carefully if local symptoms, fever, and instability are absent. Treat suspected sepsis promptly.
+> Current practice (not the book): With bacteriuria plus delirium or a fall, seek other causes first. Observe carefully if local symptoms, fever, and instability are absent. Treat suspected sepsis promptly — IDSA asymptomatic bacteriuria guideline.
 
 ### Surveillance versus clinical criteria
 
@@ -338,9 +338,9 @@ Fluoroquinolones are no longer first-line for simple cystitis because of rising 
 
 > Current practice (not the book): For extended-spectrum β-lactamase (ESBL) cystitis, prefer nitrofurantoin, TMP-SMX, pivmecillinam, gepotidacin, sulopenem, or single-dose aminoglycoside. Avoid pivmecillinam in pyelonephritis. Oral fosfomycin is an alternative option only for *E. coli* because *Klebsiella* fosA may inactivate it.
 
-> Current practice (not the book): TMP-SMX raises hyperkalemia risk with angiotensin-converting enzyme (ACE) inhibitors, angiotensin receptor blockers (ARBs), and angiotensin receptor-neprilysin inhibitors (ARNIs) in kidney disease. Avoid combining it with phenytoin (toxicity risk), and avoid warfarin when possible or monitor INR closely.
+> Current practice (not the book): TMP-SMX raises hyperkalemia risk with angiotensin-converting enzyme (ACE) inhibitors, angiotensin receptor blockers (ARBs), and angiotensin receptor-neprilysin inhibitors (ARNIs) in kidney disease — AGS Beers Criteria. Avoid combining it with phenytoin (toxicity risk), and avoid warfarin when possible or monitor INR closely.
 
-> Current practice (not the book): Standard doses assume CrCl above 60 mL/min. Reduce ciprofloxacin below 30 mL/min. Reduce TMP-SMX at 15–29 mL/min and avoid below 15. Avoid nitrofurantoin below 30 mL/min.
+> Current practice (not the book): Standard doses assume CrCl above 60 mL/min. Reduce ciprofloxacin below 30 mL/min. Reduce TMP-SMX at 15–29 mL/min and avoid below 15. Avoid nitrofurantoin below 30 mL/min — AGS Beers Criteria.
 
 ### Duration and complicating factors
 
@@ -372,7 +372,7 @@ Amoxicillin-clavulanate (up to, second-line) | 7 | p. 1709
 High-risk cystitis (≤72 h response) | 7 | p. 1710
 ```
 
-<p class="section-sources">Sources: <a href="?chapter=106#p1708">Hazzard pp. 1708–1711</a> · <a href="?chapter=106#book-table-106-6">Table 106-6</a> · <a href="?chapter=106#book-table-106-7">Table 106-7</a> · Harrison 22e, pp. 1093–1094 · IDSA AMR Guidance 2026 · EAU Urological Infections Guidelines 2026 · AGS Beers Criteria 2023</p>
+<p class="section-sources">Sources: <a href="?chapter=106#p1708">Hazzard pp. 1708–1711</a> · <a href="?chapter=106#book-table-106-6">Table 106-6</a> · <a href="?chapter=106#book-table-106-7">Table 106-7</a> · Harrison 22e, pp. 1093–1094 · IDSA AMR Guidance 2026 · EAU Urological Infections Guidelines 2026 · AGS Beers Criteria 2023 (Table 6)</p>
 
 ## Treating complicated UTI
 
@@ -395,7 +395,7 @@ In severe illness or high MDRO risk, continue intravenous therapy until suscepti
 | TMP-SMX | 160/800 mg twice daily, 7–14 days | Requires initial parenteral dose if started empirically |
 | Amoxicillin-clavulanate | 875 mg twice daily, 10–14 days | Lower efficacy, use only after parenteral therapy |
 
-> Current practice (not the book): Base empiric therapy on sepsis, prior cultures, and 12-month fluoroquinolone use. Include carbapenems in sepsis. Otherwise use third- or fourth-generation cephalosporins, piperacillin-tazobactam, fluoroquinolones, or selected oral agents.
+> Current practice (not the book): Base empiric therapy on sepsis, prior cultures, and 12-month fluoroquinolone use. Include carbapenems in sepsis. Otherwise use third- or fourth-generation cephalosporins, piperacillin-tazobactam, fluoroquinolones, or selected oral agents — IDSA complicated UTI guideline.
 
 > Current practice (not the book): For improving complicated UTI, give 5–7 days of a fluoroquinolone or 7 days of a non-fluoroquinolone. Count from the first effective dose, and use 7 days for associated gram-negative bacteremia. Individualize obstruction, prostatitis, or abscess.
 
@@ -466,11 +466,11 @@ Cranberry proanthocyanidin (PAC) may block bacterial adherence, but clinical evi
 | Suppressive antibiotics | Higher sepsis/emergency visits, resistance, and *C. difficile* | Avoid routinely, reserve for rare morbidity |
 | Methenamine, D-mannose, probiotics | Insufficient evidence to recommend | Evidence remains limited |
 
-> Current practice (not the book): A newer Cochrane review found cranberry products reduce recurrent UTI in adult women and children. Optimal dose and frail-older-adult data remain limited.
+> Current practice (not the book): A newer Cochrane review found cranberry products reduce recurrent UTI in adult women and children — Williams et al., Cochrane review. In institutionalized older adults, moderate-certainty evidence shows little or no benefit (3 studies, 1,489 participants; RR 0.93, 95% CI 0.67–1.30), and current evidence does not support cranberry use in older adults — Williams et al., Cochrane review.
 
-> Current practice (not the book): Daily D-mannose failed to reduce recurrent UTI in primary care. Methenamine hippurate was non-inferior to daily low-dose antibiotic prophylaxis in women, though frail-elderly data remain limited.
+> Current practice (not the book): Daily D-mannose failed to reduce recurrent UTI in primary care — Hayward et al., JAMA Internal Medicine. Methenamine hippurate was non-inferior to daily low-dose antibiotic prophylaxis in women, though frail-elderly data remain limited — ALTAR trial, BMJ.
 
-<p class="section-sources">Sources: <a href="?chapter=106#p1713">Hazzard pp. 1713–1714</a></p>
+<p class="section-sources">Sources: <a href="?chapter=106#p1713">Hazzard pp. 1713–1714</a> · Harrison 22e, p. 1095 · Williams et al., <em>Cochrane Database Syst Rev</em> 2023 (PMID 37947276) · Hayward et al., <em>JAMA Intern Med</em> 2024 (PMC11002776) · Harding et al. (ALTAR trial), <em>BMJ</em> 2022 (PMC8905684)</p>
 
 ## Preventing catheter-associated UTI
 

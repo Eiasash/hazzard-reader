@@ -263,7 +263,7 @@ Primary insomnia is a diagnosis of exclusion. Always evaluate secondary causes b
 
 **Cognitive behavioral therapy for insomnia (CBT-I)** is first-line therapy for chronic insomnia. It matches hypnotics short-term with better long-term outcomes; nonpharmacologic measures, including sleep hygiene education, are preferred in older adults. Antihistamines, other antidepressants, antipsychotics, and anticonvulsants lack systematic evidence for primary insomnia.
 
-> Current practice (not the book): Avoid Z-drugs (zolpidem, eszopiclone, zaleplon) due to delirium, falls, and fractures. Use CBT-I first-line, or low-dose doxepin (≤6 mg), dual orexin receptor antagonists (DORAs), or ramelteon — AGS Beers Criteria, 2023; AGS alternatives to Beers Criteria medications, 2025.
+> Current practice (not the book): Avoid Z-drugs (zolpidem, eszopiclone, zaleplon) due to delirium, falls, and fractures. Use CBT-I first-line; European guidance recommends against ramelteon and allows short-term daridorexant or prolonged-release melatonin, whereas AGS guidance permits low-dose doxepin or ramelteon — European Insomnia Guideline; AGS Beers guidance.
 
 ### Sleep-disordered breathing and primary sleep disorders
 
@@ -294,7 +294,7 @@ title: Sleep-disordered breathing (SDB) prevalence across older age groups (%)
 
 > Current practice (not the book): Treat restless legs syndrome with alpha-2-delta ligands (gabapentin, gabapentin enacarbil, pregabalin) and iron (if ferritin ≤75 ng/mL or transferrin saturation <20%) rather than standard dopamine agonists, which cause augmentation. Avoid triazolam and valproic acid in periodic limb movement disorder. Immediate-release melatonin is an option for REM sleep behavior disorder — American Academy of Sleep Medicine (AASM) RLS/PLMD guideline, 2025; AASM RBD guideline, 2023.
 
-<p class="section-sources">Sources: <a href="?chapter=66#p1034">Hazzard p. 1034–1036</a>; <a href="?chapter=44#p651">Ch 44 p. 651</a>; <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC11701286/">AASM RLS and PLMD guideline, 2025</a></p>
+<p class="section-sources">Sources: <a href="?chapter=66#p1034">Hazzard p. 1034–1036</a>; <a href="?chapter=44#p651">Ch 44 p. 651</a>; <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC11701286/">AASM RLS and PLMD guideline, 2025</a>; European Insomnia Guideline (Riemann et al., <em>J Sleep Res</em> 2023; prolonged-release melatonin age ≥55 yr up to 3 mo; EMA Circadin 2 mg); AGS Beers Criteria 2023 and 2025 alternatives (doxepin ≤6 mg)</p>
 
 ## Substance use disorders
 
