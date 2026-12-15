@@ -252,7 +252,8 @@ window.HazzardMCQView = function({chapter,viewport,readerScroll,onShow,onNotes,o
     const tick=setInterval(()=>{
       if(host.hidden||!loaded)return;
       const clock=host.querySelector('[data-mock-clock]');
-      if(clock&&(timedRun()||expiredTimedPaper())){const left=timeLeft();if(left<=0)finishTimed();else{clock.textContent=HazzardPlan.clock(left)+' left';clock.classList.toggle('is-low',left<300);}}
+      const timer=clock&&paperTimer();
+      if(timer){const left=timeLeft(timer);if(left<=0)finishTimed();else{clock.textContent=HazzardPlan.clock(left)+' left';clock.classList.toggle('is-low',left<300);}}
     },1000);
     lifetime.signal.addEventListener('abort',()=>clearInterval(tick));
     function nextPosition(list){
@@ -849,9 +850,14 @@ window.HazzardMCQView = function({chapter,viewport,readerScroll,onShow,onNotes,o
 
     let bodyTurn=0,paperConfirm=null;
     // Timed papers keep answers hidden until the paper ends; the clock lives in the study-plan store.
-    function timeLeft(){const t=HazzardPlan.timer();return t?t.limit-((t.pausedAt||Date.now())-t.start)/1000:0;}
-    function expiredTimedPaper(){if(!mockMode||!paper||paper.finished)return false;const t=HazzardPlan.timer();return !!t&&t.paperId===HazzardPlan.paperId(paper.ids)&&!t.done&&timeLeft()<=0;}
-    function timedRun(){if(!mockMode||!paper||paper.finished)return false;const t=HazzardPlan.timer();return !!t&&t.paperId===HazzardPlan.paperId(paper.ids)&&!t.done&&timeLeft()>0;}
+    function paperTimer(){
+      if(!mockMode||!paper||paper.finished)return null;
+      const timer=HazzardPlan.timer();
+      return timer&&!timer.done&&timer.paperId===HazzardPlan.paperId(paper.ids)?timer:null;
+    }
+    function timeLeft(t=paperTimer()){return t?t.limit-((t.pausedAt||Date.now())-t.start)/1000:0;}
+    function expiredTimedPaper(){const t=paperTimer();return !!t&&timeLeft(t)<=0;}
+    function timedRun(){return timeLeft()>0;}
     let finishError='';
     function currentTimedPaper(){
       const stored=readPaper()?.paper;
@@ -1669,7 +1675,9 @@ window.HazzardMCQView = function({chapter,viewport,readerScroll,onShow,onNotes,o
     // Pause (the button, or the app leaving the screen: lock, app switch, discard, kill) saves the answers and the time
     // left. Full past papers keep their exam clock running.
     function pauseTimed(){
-      if(!mockMode||building||!paper||paper.finished||!timedRun())return false;
+      const timer=!building&&paperTimer();
+      if(!timer)return false;
+      if(timeLeft(timer)<=0){finishTimed(false);return true;}
       save();
       HazzardPlan.pauseTimer(HazzardPlan.paperId(paper.ids),true);
       return true;
@@ -1822,7 +1830,7 @@ window.HazzardMCQView = function({chapter,viewport,readerScroll,onShow,onNotes,o
       }
       if(action==='finish-paper'){
         paperConfirm=null;paperConfirmTrigger=null;
-        if(timedRun()||expiredTimedPaper()){finishTimed();return;}
+        if(paperTimer()){finishTimed();return;}
         if(paper){paper.finished=true;paper.finishedAt=paper.at=Date.now();reviewingPaper=false;paperPending=true;try{HazzardScreenResume.keep({mcqReviewingPaper:false});}catch{}save();render();host.scrollTop=0;}
         return;
       }
@@ -1875,7 +1883,7 @@ window.HazzardMCQView = function({chapter,viewport,readerScroll,onShow,onNotes,o
              paperConfirm='end';paperConfirmTrigger='next';render();
             return;
           }
-          if(timedRun()||expiredTimedPaper()){finishTimed();return;}
+          if(paperTimer()){finishTimed();return;}
           paper.finished=true;paper.finishedAt=paper.at=Date.now();reviewingPaper=false;paperConfirm=null;paperConfirmTrigger=null;paperPending=true;
           try{HazzardScreenResume.keep({mcqReviewingPaper:false});}catch{}
           save();render();host.scrollTop=0;return;
@@ -1885,7 +1893,11 @@ window.HazzardMCQView = function({chapter,viewport,readerScroll,onShow,onNotes,o
       if(button.dataset.option===undefined)return;
       if(mockMode&&paper?.finished)return;
       const chosenIndex=Number(button.dataset.option);
-      if(timedRun()){
+      // An expired paper is still timed until submission. A tap between
+      // the deadline and the next clock tick must never grade a late choice.
+      const timer=paperTimer();
+      if(timer){
+        if(timeLeft(timer)<=0){finishTimed();return;}
         const saved=saveTimedChoice(q,{selected:chosenIndex,checked:true});
         const y=host.scrollTop;render(saved?'answer':false);host.scrollTop=y;return;
       }

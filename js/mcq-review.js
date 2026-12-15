@@ -6,20 +6,23 @@ window.HazzardReview = (() => {
   // The study day is the Israeli date (the exam and the ward run on Israel time), whatever zone the device is set to.
   const israel=new Intl.DateTimeFormat('en-CA',{timeZone:'Asia/Jerusalem',year:'numeric',month:'2-digit',day:'2-digit',hour:'2-digit',minute:'2-digit',second:'2-digit',hourCycle:'h23'});
   const israelParts=at=>Object.fromEntries(israel.formatToParts(new Date(at)).map(p=>[p.type,p.value]));
-  function day(at=Date.now()){
-    const p=israelParts(at);
-    return `${p.year}-${p.month}-${p.day}`;
-  }
+  const dayKey=p=>`${p.year}-${p.month}-${p.day}`;
+  function day(at=Date.now()){return dayKey(israelParts(at));}
+  // Compare wall-clock readings in one coordinate system, independent of the device zone.
+  const wallTime=p=>Date.UTC(+p.year,+p.month-1,+p.day,+p.hour,+p.minute,+p.second);
   let currentDay=day(),dayTimer;
   function checkDay(){
     clearTimeout(dayTimer);
-    const now=new Date(),today=day(now);
+    const now=new Date(),p=israelParts(now),today=dayKey(p);
     if(today!==currentDay){
       currentDay=today;
       dispatchEvent(new Event('hazzard-review-day'));
     }
-    const p=israelParts(now),left=((24-Number(p.hour))*3600-Number(p.minute)*60-Number(p.second))*1000;
-    dayTimer=setTimeout(checkDay,Math.max(1000,left-now.getMilliseconds()));
+    // A clock change during the day shifts the actual midnight by an hour.
+    const midnight=Date.UTC(+p.year,+p.month-1,+p.day+1);
+    const projected=now.getTime()+midnight-wallTime(p)-now.getMilliseconds();
+    const correction=midnight-wallTime(israelParts(projected));
+    dayTimer=setTimeout(checkDay,Math.max(1,projected+correction-Date.now()));
   }
   checkDay();
   for(const event of ['pageshow','focus'])addEventListener(event,checkDay);

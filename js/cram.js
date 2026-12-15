@@ -17,7 +17,7 @@ window.HazzardCram = (() => {
     }).catch(error => { numbersPromise = null; throw error; });
   }
   function manifest() {
-    return manifestPromise ||= json('manifest.json').catch(error => { manifestPromise = null; throw error; });
+    return manifestPromise ||= (window.HazzardManifest||json('manifest.json')).catch(error => { manifestPromise = null; throw error; });
   }
   function lawCards() {
     return lawPromise ||= Promise.all([

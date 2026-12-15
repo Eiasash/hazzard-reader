@@ -33,8 +33,16 @@ window.HazzardStats=(()=>{
     return {answers,review,bad,log,settings,simulation,paper};
   }
   // A chapter's questions: the ones it cites (or its Israeli law / Required articles collection).
+  function chapterIds(key,evidence,lawIds,articleIds){
+    if(key==='law'&&lawIds)return lawIds;
+    if(key==='articles'&&articleIds)return articleIds;
+    // The library index already carries the resolved chapter memberships.
+    // Other callers can pass the full bibliography instead.
+    if(evidence.currentChapters)return /^\d+$/.test(key)?evidence.currentChapters[key]||[]:evidence.study[key]?.ids||[];
+    return HazzardEvidence.studyIds(evidence,key);
+  }
   function inChapter(chKey,evidence,lawIds,articleIds){
-    const ids=new Set((chKey==='law'&&lawIds?lawIds:chKey==='articles'&&articleIds?articleIds:HazzardEvidence.studyIds(evidence,chKey)).map(M().currentId));
+    const ids=new Set(chapterIds(chKey,evidence,lawIds,articleIds).map(M().currentId));
     return q=>ids.has(q.id)||(chKey!=='law'&&chKey!=='articles'&&String(M().studyChapter(q))===chKey);
   }
   function chapterQuestions(pool,chKey,evidence,m,lawIds,articleIds){
@@ -69,7 +77,7 @@ window.HazzardStats=(()=>{
     const paint=()=>{for(const button of chips.children){button.setAttribute('aria-pressed',String(button.dataset.track===choice.track));button.disabled=choice.kind==='practice';}};
     const save=()=>{HazzardScreenResume.set(POOL_KEY,{...choice});paint();onChange(choice);};
     chips.onclick=event=>{const button=event.target.closest('[data-track]');if(!button||button.disabled||button.dataset.track===choice.track)return;choice.track=button.dataset.track;save();};
-    paint();host.append(HazzardPracticeDirectory.sourceToggle(all,choice,save),chips);
+    paint();host.append(HazzardControls.sourceToggle(all,choice,save),chips);
     return host;
   }
   // "exam questions" while the pool is past papers only.
@@ -283,7 +291,7 @@ window.HazzardStats=(()=>{
     const [{stats,evidence,law,articles,examShares,examShareOrder}]=await Promise.all([HazzardStudyHome.libraryStats(),M().loadAliases()]),m=model(stats);
     if(!m.ready)throw Error('The answer record is unavailable.');
     const official=rankingPool(m);
-    const rows=ids.map((id,order)=>{const members=new Set((id==='law'?law||[]:id==='articles'?articles||[]:HazzardEvidence.studyIds(evidence,id)).map(M().currentId));return rowMeasure(m,official.filter(q=>members.has(q.id)),{id,order});});
+    const rows=ids.map((id,order)=>{const members=new Set(chapterIds(id,evidence,law,articles).map(M().currentId));return rowMeasure(m,official.filter(q=>members.has(q.id)),{id,order});});
     return rankChapters(rows,examShares,examShareOrder?.length?examShareOrder:ids);
   }
   function topicRow(r,href){
@@ -330,10 +338,13 @@ window.HazzardStats=(()=>{
         '<section class="practice-card" id="questions" aria-label="All questions">'+
         '<div class="question-tests"><a class="test-config-link" data-timed-test href="?chapter=mock&amp;n=20">'+HazzardIcon('clock')+'Create a test</a>'+
         '<a class="test-config-link" href="?chapter=mock&amp;simulation=1">'+HazzardIcon('calendar')+'Full past papers</a></div>'+
-        '<div data-bank></div></section><section id="stats-reading"></section>';
+        '<div data-bank></div></section><section id="stats-reading" hidden></section>';
       overview(host.querySelector('#stats-overview'),host.querySelector('#stats-reading'),m);
       await HazzardPracticeDirectory.studySections(host,m,signal);
       if(ticket!==openTicket||!host.isConnected)return;
+      // Keep the reading card out of the empty result slot while the
+      // initial page of titles is loading. Its position is final now.
+      page.querySelector('#stats-reading').hidden=false;
       if(snap)restoreState(snap);
     }catch{
       if(!signal.aborted&&host.isConnected)host.innerHTML='<div class="mcq-page">'+recovery()+'<p role="alert">Questions and progress could not be loaded.</p></div>';

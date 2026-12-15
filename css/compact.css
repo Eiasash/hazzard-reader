@@ -118,22 +118,6 @@ button.tip:active{background:var(--tint)}
 #statsViewport .stats-weak-link{min-block-size:0;padding-block:5px}
 #statsViewport .stats-weak-link h3{text-decoration:none}
 
-/* ---------- Notebook ---------- */
-.notebook-empty :is(h2,a)>.ic{margin-inline-end:6px}
-#panel .nb-chapter-summary .nb-counts{display:flex;gap:12px}
-#panel .nb-chapter-summary .nb-counts .ic{inline-size:13px;block-size:13px;margin-inline-end:3px;vertical-align:-2px}
-.notebook-empty{padding:10px 14px}
-.notebook-empty h2{margin:0 0 2px;font:600 var(--type-body)/1.3 var(--ui)}
-.notebook-empty a{min-height:var(--tap-min);font:600 var(--chrome-strong)/1.3 var(--ui);text-decoration:none}
-/* Chapter rows: number and title at the reading text's size, counts in small grey. */
-#panel .nb-group>summary.nb-chapter-summary{min-block-size:var(--tap-min)!important;padding-block:5px}
-#panel .nb-chapter-summary strong{font:600 var(--type-body)/1.3 var(--ui)}
-#panel .nb-chapter-summary .nb-counts{color:var(--muted);font:var(--secondary-weight,400) var(--chrome)/1.3 var(--ui)}
-/* Saved explanation excerpts: one label and one remove per question, the excerpts a plain list. */
-#panel .nb-answer-rows>li{border:0}
-#panel .nb-answer-rows .nb-quote{min-block-size:var(--tap-min)!important;padding:3px 0}
-#panel .nb-answer-rows .nb-answer-text{font:400 var(--type-body)/1.5 var(--reading)}
-
 /* ---------- Buttons, site-wide: one filled main action per screen; the rest are plain links or borderless chips ---------- */
 /* Practice: Daily review is the main action; Flashcards is a plain row like the tools under it. */
 #panel [data-pane="practice"] .practice-due{min-block-size:36px!important;padding:5px 12px}
@@ -170,7 +154,7 @@ button.tip:active{background:var(--tint)}
 /* The filled main action is slimmer too. */
 .mcq-page [data-mcq="start"],.practice-result-actions .primary,button.primary.full{min-block-size:36px!important;font:600 var(--chrome-strong)/1.2 var(--ui)}
 /* Disclosure summaries used as section rows. */
-#panel[data-current-pane=tools] .settings-group>summary,#panel[data-primary="true"] .nb-group>summary{font-size:var(--type-body)}
+#panel[data-current-pane=tools] .settings-group>summary{font-size:var(--type-body)}
 
 /* ---------- Addendum from Eias's phone screenshots ---------- */
 /* Top / bottom scroll buttons: small, translucent, drawn inside the page margin so they never sit on the text;

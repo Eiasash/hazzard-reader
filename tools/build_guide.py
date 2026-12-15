@@ -299,8 +299,8 @@ def steps(page, url):
     mark=control('#notebookChapterList .nb-highlight a.nb-quote')
     mark.wait_for()
     yield ('Find a highlight',
-           'Tap the notebook icon at the top of the screen. Search for a word you marked or open the chapter. Tap the highlighted text to return to the passage.',
-           390, [mark])
+           'Tap the notebook icon at the top. In Highlights, search for a word or choose a colour. Open the chapter and tap the text to return to the passage.',
+           390, [(mark,'below-right')])
 
     go('?chapter=drugs&via=practice')
     page.locator('#drugSearch').fill('Donepezil')

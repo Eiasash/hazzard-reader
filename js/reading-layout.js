@@ -563,15 +563,26 @@ window.HazzardReading = (() => {
       }
     }
   }
-  function labelTableGuidance(copy){
+  function labelTableGuidance(copy,study,ch){
     const words=text=>(text.toLowerCase().match(/\p{L}+/gu)||[]).filter(word=>word!=='of').sort().join(' ');
-    for(const paragraph of copy.querySelectorAll('p:has(>strong:only-child)')){
+    const guides='p[data-content-block="how-to-read"]';
+    for(const paragraph of copy.querySelectorAll(study||ch==='articles'?guides+',p:has(>strong:only-child)':guides)){
+      const labeled=paragraph.matches(guides);
       const title=clean(paragraph.textContent);
-      if(title!==clean(paragraph.firstElementChild.textContent))continue;
+      if(!labeled&&title!==clean(paragraph.firstElementChild.textContent))continue;
       const next=paragraph.nextElementSibling,heading=paragraph.previousElementSibling;
-      if(/^how to read\b/i.test(title)&&next?.matches('ul,ol')){
+      if((labeled||/^how to read\b/i.test(title))&&next?.matches('ul,ol')){
+        // A heading that links to a guide elsewhere does not own the next list.
+        const link=paragraph.querySelector('a[href]');
+        if(paragraph.parentElement.classList.contains('content-note')||link&&clean(link.textContent)===title)continue;
+        // Keep one frame around the title and its list across both books and
+        // Study pages. Move intact nodes, preserving highlight spans and IDs.
         paragraph.dataset.contentBlock='how-to-read';
-      }else if(next?.matches('table,.table-wrap')&&heading?.matches('h2,h3,h4')&&
+        const box=document.createElement('div');box.className='content-note';
+        paragraph.before(box);
+        while(box.nextSibling!==next)box.append(box.nextSibling);
+        box.append(next);
+      }else if(study&&next?.matches('table,.table-wrap')&&heading?.matches('h2,h3,h4')&&
           !/\d/.test(title)&&words(title)===words(heading.textContent)){
         paragraph.dataset.repeatedTableTitle='';
         const table=next.matches('table')?next:next.querySelector('table');
@@ -581,9 +592,11 @@ window.HazzardReading = (() => {
     }
   }
   function arrange(copy,ch,register){
-    if(copy.dataset.readingArranged||!/^(\d+s|laws)$/.test(ch))return;
+    if(copy.dataset.readingArranged)return;
+    const study=/^(\d+s|laws)$/.test(ch);
+    labelTableGuidance(copy,study,ch);
+    if(!study)return;
     copy.dataset.readingArranged=ch;
-    labelTableGuidance(copy);
     const he=ch==='laws',title=copy.querySelector(':scope>h1');
     flowPassages(copy,register);
     const originals=[...copy.children];
