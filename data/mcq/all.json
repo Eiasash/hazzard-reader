@@ -495273,20 +495273,20 @@
     "id": "mcq-1b29582500d4ee1182853621",
     "sourceIndex": 7118,
     "kind": "practice",
-    "q": "A 91-year-old man with advanced dementia began gastrostomy feeding 6 weeks ago. His weight rose by 2 kg but he remains unable to feed himself. A sacral pressure ulcer closed, and a new ulcer appeared on a previously intact heel. He also had another aspiration pneumonia and a positive urine culture during an afebrile period. His son points out that the total number of ulcers is unchanged. Which development matches the higher complication rate observed in residents receiving tube feeds compared with those without feeding tubes?",
+    "q": "A 91-year-old with advanced dementia has a nonhealing sacral pressure injury. Reversible causes of poor intake have been addressed. He enjoys a few spoonfuls of purée, then turns away. His proxy prioritizes comfort but requests a feeding tube to heal the wound. Which recommendation fits both concerns?",
     "o": [
-      "Skin breakdown at a second pressure site",
-      "The recurrence of pulmonary aspiration",
-      "Continued dependence despite increased weight",
-      "The urinary finding during clinical stability"
+      "Place a gastrostomy for healing",
+      "Offer food while he accepts it",
+      "Use a nasal tube during wound care",
+      "Finish each prescribed supplement"
     ],
-    "c": 0,
+    "c": 1,
     "accepted": [
-      0
+      1
     ],
     "t": "Mitchell, Advanced Dementia, New England Journal of Medicine 2015",
-    "explanation": "**One observational comparison linked tube feeding to more new pressure ulcers and less frequent healing of existing ulcers. The heel lesion counts as a new injury despite sacral healing.**\n\n**A. Skin breakdown at a second pressure site.** The stable ulcer count conceals an incident wound at a previously intact site, the outcome observed more often with tubes.\n**B. The recurrence of pulmonary aspiration.** Failure to prevent aspiration does not by itself demonstrate an excess of events among tube-fed residents.\n**C. Continued dependence despite increased weight.** His 2 kg gain has not restored function, but persistent disability is different from an increased incidence of new complications.\n**D. The urinary finding during clinical stability.** A positive urine culture during clinical stability does not establish symptomatic infection in advanced dementia.\n\nTrap: Recurrent aspiration shows that protection failed in this patient, but the signal for increased incidence concerned new pressure ulcers.\n\nReference · Mitchell, Advanced Dementia, New England Journal of Medicine 2015, Eating Problems and Infections, pp. 2533–2540.",
-    "ref": "Mitchell, Advanced Dementia, New England Journal of Medicine 2015, Eating Problems and Infections, pp. 2533–2540",
+    "explanation": "**Hand feeding should follow his comfort cues. Tube feeding has no established healing benefit and has been associated with additional pressure injuries.**\n\n**A. Place a gastrostomy for healing.** In advanced dementia, gastrostomy has not been shown to improve healing of established pressure injuries.\n**B. Offer food while he accepts it.** Comfort feeding permits stopping when he turns away, even if intake remains below the nutritional prescription.\n**C. Use a nasal tube during wound care.** The evidence against artificial feeding in severe dementia also applies to temporary enteral support solely for wound healing.\n**D. Finish each prescribed supplement.** Supplements can promote weight gain. Completing an assigned volume despite signs of refusal conflicts with the purpose of comfort feeding.\n\nTrap: A gastrostomy for healing seems attractive when intake falls, but observational evidence links tube feeding to less frequent wound closure.\n\nReference · Mitchell, Advanced Dementia, N Engl J Med 2015, Eating Problems, pp. 2533–2540. Hazzard 8e, pp. 692, 916 and 1048. Wound Healing Society 2023 update, guideline 8.7.",
+    "ref": "Mitchell, Advanced Dementia, N Engl J Med 2015, Eating Problems, pp. 2533–2540. Hazzard 8e, pp. 692, 916 and 1048. Wound Healing Society 2023 update, guideline 8.7",
     "images": [],
     "topic": 10,
     "law": false,
@@ -495296,43 +495296,46 @@
     "bookChapter": "articles",
     "suppliedArticle": true,
     "sourceChecked": {
-      "source": "Mitchell, Advanced Dementia, New England Journal of Medicine 2015",
-      "locator": "Eating Problems and Infections, pp. 2533–2540",
-      "outcome": "VERIFIED"
+      "release": "practice-rewrite-10",
+      "route": "practice-rewrite",
+      "source": "Mitchell",
+      "locator": "Mitchell, Advanced Dementia, N Engl J Med 2015, Eating Problems, pp. 2533–2540. Hazzard 8e, pp. 692, 916 and 1048. Wound Healing Society 2023 update, guideline 8.7",
+      "outcome": "VERIFIED",
+      "changedAt": "2026-12-15T22:46:33+00:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Skin breakdown at a second pressure site.** The stable ulcer count conceals an incident wound at a previously intact site, the outcome observed more often with tubes."
+          "body": ". Place a gastrostomy for healing.** In advanced dementia, gastrostomy has not been shown to improve healing of established pressure injuries."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". The recurrence of pulmonary aspiration.** Failure to prevent aspiration does not by itself demonstrate an excess of events among tube-fed residents."
+          "body": ". Offer food while he accepts it.** Comfort feeding permits stopping when he turns away, even if intake remains below the nutritional prescription."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Continued dependence despite increased weight.** His 2 kg gain has not restored function, but persistent disability is different from an increased incidence of new complications."
+          "body": ". Use a nasal tube during wound care.** The evidence against artificial feeding in severe dementia also applies to temporary enteral support solely for wound healing."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". The urinary finding during clinical stability.** A positive urine culture during clinical stability does not establish symptomatic infection in advanced dementia."
+          "body": ". Finish each prescribed supplement.** Supplements can promote weight gain. Completing an assigned volume despite signs of refusal conflicts with the purpose of comfort feeding."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**One observational comparison linked tube feeding to more new pressure ulcers and less frequent healing of existing ulcers. The heel lesion counts as a new injury despite sacral healing.**\n"
+        "text": "**Hand feeding should follow his comfort cues. Tube feeding has no established healing benefit and has been associated with additional pressure injuries.**\n"
       },
       {
         "options": [
@@ -495355,9 +495358,10 @@
         ]
       },
       {
-        "text": "\nTrap: Recurrent aspiration shows that protection failed in this patient, but the signal for increased incidence concerned new pressure ulcers.\n\nReference · Mitchell, Advanced Dementia, New England Journal of Medicine 2015, Eating Problems and Infections, pp. 2533–2540."
+        "text": "\nTrap: A gastrostomy for healing seems attractive when intake falls, but observational evidence links tube feeding to less frequent wound closure.\n\nReference · Mitchell, Advanced Dementia, N Engl J Med 2015, Eating Problems, pp. 2533–2540. Hazzard 8e, pp. 692, 916 and 1048. Wound Healing Society 2023 update, guideline 8.7."
       }
-    ]
+    ],
+    "content_changed": true
   },
   {
     "id": "mcq-13c700e294916922f63530ca",
@@ -526346,6 +526350,3790 @@
     "sourceChecked": {
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 61",
       "locator": "Hazzard 8e, ch. 61, pp. 943–945, Höllerhage et al., Journal of Neurology 2024, Intermittent apomorphine, and Mittal et al., Frontiers in Neurology 2026, section 7.3.2",
+      "outcome": "VERIFIED"
+    }
+  },
+  {
+    "id": "mcq-cdbc8175fad9b101c52089e4",
+    "sourceIndex": 12102,
+    "kind": "practice",
+    "q": "An 84-year-old with dementia grimaces during changes of an atraumatic sacral dressing. The pressure injury has new pockets, pale granulation that bleeds with minimal contact and more drainage. Its edges remain dry. She is afebrile and adjacent skin looks normal. What should the nurse suspect first?",
+    "o": [
+      "Maceration of wound edges",
+      "An occult wound infection",
+      "Trauma from gauze removal",
+      "Normal granulation growth"
+    ],
+    "c": 1,
+    "accepted": [
+      1
+    ],
+    "t": "Hazzard",
+    "explanation": "**Friability and new pocketing suggest a local wound infection. New pain behavior matters even without redness or heat.**\n\n**A. Maceration of wound edges.** Greater drainage raises this concern, but dry edges argue against maceration as the cause of deeper pockets.\n**B. An occult wound infection.** Recesses lacking healthy granulation can appear before classic inflammation becomes visible.\n**C. Trauma from gauze removal.** Adherent gauze can strip new tissue, whereas the dressing here is atraumatic and pocketing has developed.\n**D. Normal granulation growth.** Healthy granulation should look moist and pink or beefy red, unlike the pale tissue that now bleeds on contact.\n\nTrap: Maceration of wound edges could follow increased drainage, but these margins are dry. The new pockets and friability point to infection within the wound bed.\n\nReference · Hazzard 8e, ch. 46, pp. 690 and 696, and Wound Healing Society 2023 update, guidelines 3.4 and 5.3.",
+    "ref": "Hazzard 8e, ch. 46, pp. 690 and 696, and Wound Healing Society 2023 update, guidelines 3.4 and 5.3",
+    "images": [],
+    "topic": 10,
+    "law": false,
+    "chapter": "46",
+    "chapterTitle": "Pressure Injuries",
+    "sourceType": "Hazzard practice",
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Maceration of wound edges.** Greater drainage raises this concern, but dry edges argue against maceration as the cause of deeper pockets."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". An occult wound infection.** Recesses lacking healthy granulation can appear before classic inflammation becomes visible."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Trauma from gauze removal.** Adherent gauze can strip new tissue, whereas the dressing here is atraumatic and pocketing has developed."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Normal granulation growth.** Healthy granulation should look moist and pink or beefy red, unlike the pale tissue that now bleeds on contact."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**Friability and new pocketing suggest a local wound infection. New pain behavior matters even without redness or heat.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Maceration of wound edges could follow increased drainage, but these margins are dry. The new pockets and friability point to infection within the wound bed.\n\nReference · Hazzard 8e, ch. 46, pp. 690 and 696, and Wound Healing Society 2023 update, guidelines 3.4 and 5.3."
+      }
+    ],
+    "sourceChecked": {
+      "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 46",
+      "locator": "Hazzard 8e, ch. 46, pp. 690 and 696, and Wound Healing Society 2023 update, guidelines 3.4 and 5.3",
+      "outcome": "VERIFIED"
+    }
+  },
+  {
+    "id": "mcq-583eccc3380a618fd123f632",
+    "sourceIndex": 12103,
+    "kind": "practice",
+    "q": "A 79-year-old receives silver dressings after sacral pressure injury debridement. Healthy granulation and moderate drainage remain without inflammation, sepsis or bone involvement. Tissue culture yields 100,000 colony-forming units per gram of Staphylococcus aureus alone. Which order fits this response?",
+    "o": [
+      "Continue silver through closure",
+      "Change to cadexomer iodine",
+      "Start oral antistaphylococcal therapy",
+      "Switch to plain absorbent foam"
+    ],
+    "c": 3,
+    "accepted": [
+      3
+    ],
+    "t": "Hazzard",
+    "explanation": "**Topical antimicrobial treatment can stop at 100,000 colony-forming units per gram or less in the absence of beta-hemolytic streptococci.**\n\n**A. Continue silver through closure.** Maintaining antimicrobial exposure after bacterial balance returns increases concern about resistance.\n**B. Change to cadexomer iodine.** This can suppress new biofilm. Residual growth at the upper limit of bacterial balance does not justify another antimicrobial.\n**C. Start oral antistaphylococcal therapy.** A residual tissue isolate without spreading cellulitis, sepsis or bone infection does not indicate systemic therapy.\n**D. Switch to plain absorbent foam.** Foam handles moderate drainage. His bacterial burden now permits removal of the antimicrobial component.\n\nTrap: Continuing silver until closure confuses bacterial balance with sterility, which treatment does not require.\n\nReference · Hazzard 8e, ch. 46, pp. 694–695, and Wound Healing Society 2023 update, guidelines 4.6 and 6.3.",
+    "ref": "Hazzard 8e, ch. 46, pp. 694–695, and Wound Healing Society 2023 update, guidelines 4.6 and 6.3",
+    "images": [],
+    "topic": 10,
+    "law": false,
+    "chapter": "46",
+    "chapterTitle": "Pressure Injuries",
+    "sourceType": "Hazzard practice",
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Continue silver through closure.** Maintaining antimicrobial exposure after bacterial balance returns increases concern about resistance."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Change to cadexomer iodine.** This can suppress new biofilm. Residual growth at the upper limit of bacterial balance does not justify another antimicrobial."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Start oral antistaphylococcal therapy.** A residual tissue isolate without spreading cellulitis, sepsis or bone infection does not indicate systemic therapy."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Switch to plain absorbent foam.** Foam handles moderate drainage. His bacterial burden now permits removal of the antimicrobial component."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**Topical antimicrobial treatment can stop at 100,000 colony-forming units per gram or less in the absence of beta-hemolytic streptococci.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Continuing silver until closure confuses bacterial balance with sterility, which treatment does not require.\n\nReference · Hazzard 8e, ch. 46, pp. 694–695, and Wound Healing Society 2023 update, guidelines 4.6 and 6.3."
+      }
+    ],
+    "sourceChecked": {
+      "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 46",
+      "locator": "Hazzard 8e, ch. 46, pp. 694–695, and Wound Healing Society 2023 update, guidelines 4.6 and 6.3",
+      "outcome": "VERIFIED"
+    }
+  },
+  {
+    "id": "mcq-089049a11a0df239b454e43f",
+    "sourceIndex": 12104,
+    "kind": "practice",
+    "q": "A 71-year-old has recurrent drainage from an ischial pressure injury after culture-directed antibiotic therapy for biopsy-proven osteomyelitis. Imaging shows a retained segment of dead bone. He is stable, adequately perfused and fit for surgery. What should guide the next treatment?",
+    "o": [
+      "Start hyperbaric oxygen first",
+      "Prolong the previous regimen",
+      "Proceed directly to flap coverage",
+      "Excise devitalized bone"
+    ],
+    "c": 3,
+    "accepted": [
+      3
+    ],
+    "t": "Hazzard",
+    "explanation": "**Persistent devitalized bone favors recurrence despite active antibiotics. Durable control requires debridement with culture-directed treatment.**\n\n**A. Start hyperbaric oxygen first.** This adjunct has suboptimal results with advanced pressure-related bone involvement and cannot remove the retained segment.\n**B. Prolong the previous regimen.** Drug susceptibility does not correct the persistence of dead bone after medical treatment.\n**C. Proceed directly to flap coverage.** Vascularized tissue can support healing. Closing over retained infected bone leaves a barrier to durable healing.\n**D. Excise devitalized bone.** Removing the persistent focus of infection complements antibiotics selected from bone culture results.\n\nTrap: Hyperbaric oxygen is tempting after treatment failure. Extensive soft tissue and bone involvement limits its results in pressure injuries.\n\nReference · Hazzard 8e, ch. 46, pp. 695–696, and Wound Healing Society 2023 update, guidelines 3.8 and 6.3.",
+    "ref": "Hazzard 8e, ch. 46, pp. 695–696, and Wound Healing Society 2023 update, guidelines 3.8 and 6.3",
+    "images": [],
+    "topic": 10,
+    "law": false,
+    "chapter": "46",
+    "chapterTitle": "Pressure Injuries",
+    "sourceType": "Hazzard practice",
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Start hyperbaric oxygen first.** This adjunct has suboptimal results with advanced pressure-related bone involvement and cannot remove the retained segment."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Prolong the previous regimen.** Drug susceptibility does not correct the persistence of dead bone after medical treatment."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Proceed directly to flap coverage.** Vascularized tissue can support healing. Closing over retained infected bone leaves a barrier to durable healing."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Excise devitalized bone.** Removing the persistent focus of infection complements antibiotics selected from bone culture results."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**Persistent devitalized bone favors recurrence despite active antibiotics. Durable control requires debridement with culture-directed treatment.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Hyperbaric oxygen is tempting after treatment failure. Extensive soft tissue and bone involvement limits its results in pressure injuries.\n\nReference · Hazzard 8e, ch. 46, pp. 695–696, and Wound Healing Society 2023 update, guidelines 3.8 and 6.3."
+      }
+    ],
+    "sourceChecked": {
+      "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 46",
+      "locator": "Hazzard 8e, ch. 46, pp. 695–696, and Wound Healing Society 2023 update, guidelines 3.8 and 6.3",
+      "outcome": "VERIFIED"
+    }
+  },
+  {
+    "id": "mcq-8b39966c4413ab1835ef0373",
+    "sourceIndex": 12105,
+    "kind": "practice",
+    "q": "A 74-year-old with diabetes in a temperate region has a well-perfused superficial heel pressure injury with new pus and 1.8 cm of erythema. He is systemically well, without recent antibiotics, drug allergies or risk factors for resistant organisms. Which oral agent offers appropriate narrow empiric coverage?",
+    "o": [
+      "Linezolid",
+      "Levofloxacin",
+      "Cefuroxime",
+      "Cephalexin"
+    ],
+    "c": 3,
+    "accepted": [
+      3
+    ],
+    "t": "Hazzard",
+    "explanation": "**Purulence with erythema extending less than 2 cm and no deep or systemic involvement indicates mild infection. Initial coverage can target aerobic gram-positive organisms.**\n\n**A. Linezolid.** This would address a high risk of methicillin-resistant Staphylococcus aureus, which his history does not suggest.\n**B. Levofloxacin.** This is an alternative for beta-lactam intolerance, but his history permits a narrower first-line choice.\n**C. Cefuroxime.** Broader coverage including gram-negative organisms is more appropriate for moderate or severe disease than this superficial infection.\n**D. Cephalexin.** A first-generation cephalosporin suits an uncomplicated mild infection. It covers susceptible staphylococci and streptococci.\n\nTrap: Cefuroxime is tempting for surrounding redness, but the erythema falls short of 2 cm and the infection remains superficial.\n\nReference · Hazzard 8e, ch. 46, p. 697 and IWGDF/IDSA diabetes-related foot infection guideline 2023, PDF pp. 14, 24–26, Tables 1 and 4.",
+    "ref": "Hazzard 8e, ch. 46, p. 697 and IWGDF/IDSA diabetes-related foot infection guideline 2023, PDF pp. 14, 24–26, Tables 1 and 4",
+    "images": [],
+    "topic": 10,
+    "law": false,
+    "chapter": "46",
+    "chapterTitle": "Pressure Injuries",
+    "sourceType": "Hazzard practice",
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Linezolid.** This would address a high risk of methicillin-resistant Staphylococcus aureus, which his history does not suggest."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Levofloxacin.** This is an alternative for beta-lactam intolerance, but his history permits a narrower first-line choice."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Cefuroxime.** Broader coverage including gram-negative organisms is more appropriate for moderate or severe disease than this superficial infection."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Cephalexin.** A first-generation cephalosporin suits an uncomplicated mild infection. It covers susceptible staphylococci and streptococci."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**Purulence with erythema extending less than 2 cm and no deep or systemic involvement indicates mild infection. Initial coverage can target aerobic gram-positive organisms.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Cefuroxime is tempting for surrounding redness, but the erythema falls short of 2 cm and the infection remains superficial.\n\nReference · Hazzard 8e, ch. 46, p. 697 and IWGDF/IDSA diabetes-related foot infection guideline 2023, PDF pp. 14, 24–26, Tables 1 and 4."
+      }
+    ],
+    "sourceChecked": {
+      "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 46",
+      "locator": "Hazzard 8e, ch. 46, p. 697 and IWGDF/IDSA diabetes-related foot infection guideline 2023, PDF pp. 14, 24–26, Tables 1 and 4",
+      "outcome": "VERIFIED"
+    }
+  },
+  {
+    "id": "mcq-0205b1818b1d0b15aa65d501",
+    "sourceIndex": 12106,
+    "kind": "practice",
+    "q": "An 80-year-old with diabetes has a persistent deep heel pressure injury over the calcaneus. Bone probing and inflammatory markers are equivocal. Radiographs 3 weeks apart remain inconclusive. An implanted device precludes magnetic resonance imaging. Which noninvasive investigation best addresses the remaining uncertainty?",
+    "o": [
+      "Repeat plain radiography",
+      "Leukocyte scintigraphy",
+      "Serial C-reactive protein",
+      "Culture of wound drainage"
+    ],
+    "c": 1,
+    "accepted": [
+      1
+    ],
+    "t": "Hazzard",
+    "explanation": "**Suspected calcaneal osteomyelitis still warrants advanced imaging. Leukocyte scintigraphy is an alternative when magnetic resonance imaging is unavailable.**\n\n**A. Repeat plain radiography.** Repeating normal films after 2 to 3 weeks can reveal missed changes, but that interval has already passed without clarification.\n**B. Leukocyte scintigraphy.** This nuclear imaging study can help assess bone involvement when initial findings are inconclusive.\n**C. Serial C-reactive protein.** An inflammatory marker alone cannot reliably establish or exclude osteomyelitis after equivocal initial studies.\n**D. Culture of wound drainage.** Drainage reflects surface contamination and cannot establish that the underlying calcaneus is infected.\n\nTrap: Repeat plain radiography is useful after an early negative film, but the delayed films have already failed to settle this case.\n\nReference · Hazzard 8e, ch. 46, p. 695 and IWGDF/IDSA diabetes-related foot infection guideline 2023, recommendations 7–9, PDF pp. 5 and 20–21.",
+    "ref": "Hazzard 8e, ch. 46, p. 695 and IWGDF/IDSA diabetes-related foot infection guideline 2023, recommendations 7–9, PDF pp. 5 and 20–21",
+    "images": [],
+    "topic": 10,
+    "law": false,
+    "chapter": "46",
+    "chapterTitle": "Pressure Injuries",
+    "sourceType": "Hazzard practice",
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Repeat plain radiography.** Repeating normal films after 2 to 3 weeks can reveal missed changes, but that interval has already passed without clarification."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Leukocyte scintigraphy.** This nuclear imaging study can help assess bone involvement when initial findings are inconclusive."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Serial C-reactive protein.** An inflammatory marker alone cannot reliably establish or exclude osteomyelitis after equivocal initial studies."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Culture of wound drainage.** Drainage reflects surface contamination and cannot establish that the underlying calcaneus is infected."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**Suspected calcaneal osteomyelitis still warrants advanced imaging. Leukocyte scintigraphy is an alternative when magnetic resonance imaging is unavailable.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Repeat plain radiography is useful after an early negative film, but the delayed films have already failed to settle this case.\n\nReference · Hazzard 8e, ch. 46, p. 695 and IWGDF/IDSA diabetes-related foot infection guideline 2023, recommendations 7–9, PDF pp. 5 and 20–21."
+      }
+    ],
+    "sourceChecked": {
+      "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 46",
+      "locator": "Hazzard 8e, ch. 46, p. 695 and IWGDF/IDSA diabetes-related foot infection guideline 2023, recommendations 7–9, PDF pp. 5 and 20–21",
+      "outcome": "VERIFIED"
+    }
+  },
+  {
+    "id": "mcq-4836517560af31775ad04d18",
+    "sourceIndex": 12107,
+    "kind": "practice",
+    "q": "A 77-year-old recovering from hip fracture has a lateral malleolar pressure injury covered by firmly adherent dry eschar. The foot is cool, without drainage, edema or erythema. The resting ankle-brachial index is 0.52. Alongside offloading, which plan should guide discharge?",
+    "o": [
+      "Start moisture-retentive care",
+      "Begin local enzymatic therapy",
+      "Arrange sharp tissue removal",
+      "Refer for vascular assessment"
+    ],
+    "c": 3,
+    "accepted": [
+      3
+    ],
+    "t": "Hazzard",
+    "explanation": "**An ankle-brachial index of 0.90 or less is abnormal. Stable eschar on an ischemic limb should remain intact pending restoration of blood flow.**\n\n**A. Start moisture-retentive care.** Occlusion softens necrotic tissue. Loss of stable eschar would expose a defect with insufficient blood supply for healing.\n**B. Begin local enzymatic therapy.** Enzymatic removal is more conservative than sharp treatment. The need for adequate perfusion still applies.\n**C. Arrange sharp tissue removal.** An advancing infection could change the urgency of removal, but the dry adherent cover lacks inflammatory changes.\n**D. Refer for vascular assessment.** A vascular specialist should assess the opportunity to restore flow before moist treatment or removal of ischemic tissue.\n\nTrap: Local enzymatic therapy looks gentle, but even gradual eschar removal can leave an ischemic wound unable to heal.\n\nReference · Hazzard 8e, ch. 46, pp. 689 and 696, Wound Healing Society 2023 update, guidelines 4.3–4.4, and Gornik et al., Circulation 2024, Resting ABI and Additional Physiological Testing.",
+    "ref": "Hazzard 8e, ch. 46, pp. 689 and 696, Wound Healing Society 2023 update, guidelines 4.3–4.4, and Gornik et al., Circulation 2024, Resting ABI and Additional Physiological Testing",
+    "images": [],
+    "topic": 10,
+    "law": false,
+    "chapter": "46",
+    "chapterTitle": "Pressure Injuries",
+    "sourceType": "Hazzard practice",
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Start moisture-retentive care.** Occlusion softens necrotic tissue. Loss of stable eschar would expose a defect with insufficient blood supply for healing."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Begin local enzymatic therapy.** Enzymatic removal is more conservative than sharp treatment. The need for adequate perfusion still applies."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Arrange sharp tissue removal.** An advancing infection could change the urgency of removal, but the dry adherent cover lacks inflammatory changes."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Refer for vascular assessment.** A vascular specialist should assess the opportunity to restore flow before moist treatment or removal of ischemic tissue."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**An ankle-brachial index of 0.90 or less is abnormal. Stable eschar on an ischemic limb should remain intact pending restoration of blood flow.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Local enzymatic therapy looks gentle, but even gradual eschar removal can leave an ischemic wound unable to heal.\n\nReference · Hazzard 8e, ch. 46, pp. 689 and 696, Wound Healing Society 2023 update, guidelines 4.3–4.4, and Gornik et al., Circulation 2024, Resting ABI and Additional Physiological Testing."
+      }
+    ],
+    "sourceChecked": {
+      "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 46",
+      "locator": "Hazzard 8e, ch. 46, pp. 689 and 696, Wound Healing Society 2023 update, guidelines 4.3–4.4, and Gornik et al., Circulation 2024, Resting ABI and Additional Physiological Testing",
+      "outcome": "VERIFIED"
+    }
+  },
+  {
+    "id": "mcq-239deaf53621452949dbb2f8",
+    "sourceIndex": 12108,
+    "kind": "practice",
+    "q": "An 81-year-old receiving anticoagulation has loose superficial slough scattered among islands of fragile granulation in a perfused sacral pressure injury. She wants removal during this bedside visit. Which mechanical method best preserves the viable bed?",
+    "o": [
+      "Wet-to-dry gauze",
+      "Whirlpool therapy",
+      "Monofilament pad",
+      "Hydrosurgical jet"
+    ],
+    "c": 2,
+    "accepted": [
+      2
+    ],
+    "t": "Hazzard",
+    "explanation": "**A monofilament pad can lift slough atraumatically. It can also disrupt surface biofilm.**\n\n**A. Wet-to-dry gauze.** Adherent fibers can remove live granulation along with the devitalized tissue and cause pain.\n**B. Whirlpool therapy.** Immersion can loosen debris but risks maceration, bacterial contamination and circulatory compromise.\n**C. Monofilament pad.** The fibers remove superficial slough while sparing the intervening islands of viable tissue.\n**D. Hydrosurgical jet.** A water jet can achieve surgical-type debridement. Anticoagulation weighs against extensive excision when superficial clearance is sufficient.\n\nTrap: Wet-to-dry gauze offers mechanical separation but can strip newly formed tissue from the bed.\n\nReference · Hazzard 8e, ch. 46, p. 696 and Wound Healing Society 2023 update, guideline 4.4, Mechanical debridement.",
+    "ref": "Hazzard 8e, ch. 46, p. 696 and Wound Healing Society 2023 update, guideline 4.4, Mechanical debridement",
+    "images": [],
+    "topic": 10,
+    "law": false,
+    "chapter": "46",
+    "chapterTitle": "Pressure Injuries",
+    "sourceType": "Hazzard practice",
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Wet-to-dry gauze.** Adherent fibers can remove live granulation along with the devitalized tissue and cause pain."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Whirlpool therapy.** Immersion can loosen debris but risks maceration, bacterial contamination and circulatory compromise."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Monofilament pad.** The fibers remove superficial slough while sparing the intervening islands of viable tissue."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Hydrosurgical jet.** A water jet can achieve surgical-type debridement. Anticoagulation weighs against extensive excision when superficial clearance is sufficient."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**A monofilament pad can lift slough atraumatically. It can also disrupt surface biofilm.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Wet-to-dry gauze offers mechanical separation but can strip newly formed tissue from the bed.\n\nReference · Hazzard 8e, ch. 46, p. 696 and Wound Healing Society 2023 update, guideline 4.4, Mechanical debridement."
+      }
+    ],
+    "sourceChecked": {
+      "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 46",
+      "locator": "Hazzard 8e, ch. 46, p. 696 and Wound Healing Society 2023 update, guideline 4.4, Mechanical debridement",
+      "outcome": "VERIFIED"
+    }
+  },
+  {
+    "id": "mcq-08180ce1951d787e895cecee",
+    "sourceIndex": 12109,
+    "kind": "practice",
+    "q": "An 83-year-old with treated lymphoma and persistent immunosuppression has a perfused trochanteric pressure injury covered by extensive adherent necrosis. She is medically fit for anesthesia, with normal coagulation and no cellulitis. Which statement best guides prompt preparation of the bed?",
+    "o": [
+      "Bedside curettage is preferred",
+      "Moist occlusion is suitable here",
+      "Suction can prepare this bed first",
+      "Operative debridement fits best"
+    ],
+    "c": 3,
+    "accepted": [
+      3
+    ],
+    "t": "Hazzard",
+    "explanation": "**Extensive necrosis favors removal in the operating room. Immunosuppression and the amount of dead tissue both argue against autolysis.**\n\n**A. Bedside curettage is preferred.** Conservative sharp work is useful for maintenance. The large initial burden calls for operating room clearance.\n**B. Moist occlusion is suitable here.** Absence of cellulitis does not remove the contraindications of immunosuppression and extensive necrosis.\n**C. Suction can prepare this bed first.** Negative pressure therapy requires prior removal of the dead tissue that covers this wound.\n**D. Operative debridement fits best.** Rapid clearance of a large necrotic burden favors surgical removal even in the absence of sepsis.\n\nTrap: Moist occlusion can serve a noninfected wound, but both the extensive necrosis and impaired immunity make it unsuitable here.\n\nReference · Hazzard 8e, ch. 46, pp. 695–697, and Wound Healing Society 2023 update, guideline 4.4.",
+    "ref": "Hazzard 8e, ch. 46, pp. 695–697, and Wound Healing Society 2023 update, guideline 4.4",
+    "images": [],
+    "topic": 10,
+    "law": false,
+    "chapter": "46",
+    "chapterTitle": "Pressure Injuries",
+    "sourceType": "Hazzard practice",
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Bedside curettage is preferred.** Conservative sharp work is useful for maintenance. The large initial burden calls for operating room clearance."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Moist occlusion is suitable here.** Absence of cellulitis does not remove the contraindications of immunosuppression and extensive necrosis."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Suction can prepare this bed first.** Negative pressure therapy requires prior removal of the dead tissue that covers this wound."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Operative debridement fits best.** Rapid clearance of a large necrotic burden favors surgical removal even in the absence of sepsis."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**Extensive necrosis favors removal in the operating room. Immunosuppression and the amount of dead tissue both argue against autolysis.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Moist occlusion can serve a noninfected wound, but both the extensive necrosis and impaired immunity make it unsuitable here.\n\nReference · Hazzard 8e, ch. 46, pp. 695–697, and Wound Healing Society 2023 update, guideline 4.4."
+      }
+    ],
+    "sourceChecked": {
+      "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 46",
+      "locator": "Hazzard 8e, ch. 46, pp. 695–697, and Wound Healing Society 2023 update, guideline 4.4",
+      "outcome": "VERIFIED"
+    }
+  },
+  {
+    "id": "mcq-dbe0047cdd11e2befe8bc587",
+    "sourceIndex": 12110,
+    "kind": "practice",
+    "q": "A 75-year-old has a contracting ischial pressure injury with healthy granulation, scant clear drainage and intact edges. His daughter has finished the packaged wound cleanser. The household supply meets drinking-water standards. Which advice is appropriate at the next dressing change?",
+    "o": [
+      "Gentle tap rinsing is suitable",
+      "Clean edges permit skipping lavage",
+      "Dilute iodine protects granulation",
+      "Sterile saline prevents more infections"
+    ],
+    "c": 0,
+    "accepted": [
+      0
+    ],
+    "t": "Hazzard",
+    "explanation": "**Water from a reliable source is suitable for cleansing a clean pressure injury. Minimize chemical and mechanical trauma to granulation tissue.**\n\n**A. Gentle tap rinsing is suitable.** Reliable tap water does not increase the infection rate during routine wound cleansing.\n**B. Clean edges permit skipping lavage.** The bed still needs gentle cleansing at each dressing change, even while the wound contracts.\n**C. Dilute iodine protects granulation.** Antimicrobial action can be useful in selected wounds, but povidone-iodine is unsuitable on this clean healing surface.\n**D. Sterile saline prevents more infections.** Saline is reasonable for clean wounds, but a preventive advantage over reliable water has not been demonstrated.\n\nTrap: Sterile saline sounds safer, but reliable drinking water does not increase the infection rate.\n\nKey note: Hazzard generally discourages water because it lacks antiseptic activity. Newer guidance allows tap water from a reliable source instead.\n\nReference · Hazzard 8e, ch. 46, pp. 692–693 and 697, and Wound Healing Society 2023 update, guidelines 3.5 and 4.5.",
+    "ref": "Hazzard 8e, ch. 46, pp. 692–693 and 697, and Wound Healing Society 2023 update, guidelines 3.5 and 4.5",
+    "images": [],
+    "topic": 10,
+    "law": false,
+    "chapter": "46",
+    "chapterTitle": "Pressure Injuries",
+    "sourceType": "Hazzard practice",
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Gentle tap rinsing is suitable.** Reliable tap water does not increase the infection rate during routine wound cleansing."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Clean edges permit skipping lavage.** The bed still needs gentle cleansing at each dressing change, even while the wound contracts."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Dilute iodine protects granulation.** Antimicrobial action can be useful in selected wounds, but povidone-iodine is unsuitable on this clean healing surface."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Sterile saline prevents more infections.** Saline is reasonable for clean wounds, but a preventive advantage over reliable water has not been demonstrated."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**Water from a reliable source is suitable for cleansing a clean pressure injury. Minimize chemical and mechanical trauma to granulation tissue.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Sterile saline sounds safer, but reliable drinking water does not increase the infection rate.\n\nKey note: Hazzard generally discourages water because it lacks antiseptic activity. Newer guidance allows tap water from a reliable source instead.\n\nReference · Hazzard 8e, ch. 46, pp. 692–693 and 697, and Wound Healing Society 2023 update, guidelines 3.5 and 4.5."
+      }
+    ],
+    "sourceChecked": {
+      "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 46",
+      "locator": "Hazzard 8e, ch. 46, pp. 692–693 and 697, and Wound Healing Society 2023 update, guidelines 3.5 and 4.5",
+      "outcome": "VERIFIED"
+    }
+  },
+  {
+    "id": "mcq-cbb92b4c983130f916a8b7f9",
+    "sourceIndex": 12111,
+    "kind": "practice",
+    "q": "A 72-year-old has a pressure injury over the elbow with exposed pink dermis, trace drainage and robust surrounding skin. Repeated transfers create friction. Nurses want to inspect the surface between changes without lifting the dressing. Which primary material best fits?",
+    "o": [
+      "Polyurethane film",
+      "Regular hydrocolloid",
+      "Polyurethane foam",
+      "Calcium alginate pad"
+    ],
+    "c": 0,
+    "accepted": [
+      0
+    ],
+    "t": "Hazzard",
+    "explanation": "**A transparent film permits inspection and protects against friction. Minimal exudate makes its lack of absorption acceptable.**\n\n**A. Polyurethane film.** A self-adherent semipermeable membrane protects a partial-thickness defect while keeping its surface visible.\n**B. Regular hydrocolloid.** A standard wafer is opaque, despite its usefulness for a lightly draining wound.\n**C. Polyurethane foam.** The foam obscures the bed despite offering a nonadherent surface for dressing changes.\n**D. Calcium alginate pad.** The trace output could let an alginate dry against the wound bed between changes.\n\nTrap: A regular hydrocolloid suits light drainage, but visualization is better with a thin wafer than with this opaque version.\n\nReference · Hazzard 8e, ch. 46, pp. 693–694, Table 46-2, and Wound Healing Society 2023 update, guidelines 5.3–5.4.",
+    "ref": "Hazzard 8e, ch. 46, pp. 693–694, Table 46-2, and Wound Healing Society 2023 update, guidelines 5.3–5.4",
+    "images": [],
+    "topic": 10,
+    "law": false,
+    "chapter": "46",
+    "chapterTitle": "Pressure Injuries",
+    "sourceType": "Hazzard practice",
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Polyurethane film.** A self-adherent semipermeable membrane protects a partial-thickness defect while keeping its surface visible."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Regular hydrocolloid.** A standard wafer is opaque, despite its usefulness for a lightly draining wound."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Polyurethane foam.** The foam obscures the bed despite offering a nonadherent surface for dressing changes."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Calcium alginate pad.** The trace output could let an alginate dry against the wound bed between changes."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**A transparent film permits inspection and protects against friction. Minimal exudate makes its lack of absorption acceptable.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: A regular hydrocolloid suits light drainage, but visualization is better with a thin wafer than with this opaque version.\n\nReference · Hazzard 8e, ch. 46, pp. 693–694, Table 46-2, and Wound Healing Society 2023 update, guidelines 5.3–5.4."
+      }
+    ],
+    "sourceChecked": {
+      "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 46",
+      "locator": "Hazzard 8e, ch. 46, pp. 693–694, Table 46-2, and Wound Healing Society 2023 update, guidelines 5.3–5.4",
+      "outcome": "VERIFIED"
+    }
+  },
+  {
+    "id": "mcq-9f87cc4ea2e61b2ec9f17b92",
+    "sourceIndex": 12112,
+    "kind": "practice",
+    "q": "A 73-year-old with diabetes developed a great-toe pressure injury under a rigid splint. Biopsy confirms phalangeal osteomyelitis. Vascular assessment is normal. Bone remains covered. Imaging shows no abscess, hardware or sequestrum. He prefers to avoid surgery. Which plan is reasonable alongside pressure relief?",
+    "o": [
+      "A short 3-week course of therapy",
+      "Long-term antimicrobial suppression",
+      "Immediate operative drainage",
+      "Targeted antibiotics for 6 weeks"
+    ],
+    "c": 3,
+    "accepted": [
+      3
+    ],
+    "t": "Hazzard",
+    "explanation": "**Selected forefoot osteomyelitis can be managed without surgery when perfusion is intact, bone remains covered and drainage is unnecessary. An unresected infection warrants 6 weeks of antibiotics.**\n\n**A. A short 3-week course of therapy.** A shorter course can follow minor amputation with a positive bone margin, whereas no bone has been removed.\n**B. Long-term antimicrobial suppression.** Suppression generally requires retained hardware or extensive unresectable dead bone, neither of which complicates this case.\n**C. Immediate operative drainage.** Urgent intervention would matter for a deep collection or severe ischemia, but imaging and perfusion findings do not suggest either.\n**D. Targeted antibiotics for 6 weeks.** The infected phalanx remains in place, supporting the full course for nonsurgical treatment.\n\nTrap: The 3-week regimen is tempting for a small bone, but the shorter duration depends on resection, not size.\n\nKey note: Hazzard describes surgical debridement with antibiotics for pressure-related osteomyelitis. Newer foot infection guidance allows medical treatment instead in selected forefoot cases.\n\nReference · Hazzard 8e, ch. 46, p. 695 and IWGDF/IDSA diabetes-related foot infection guideline 2023, PDF pp. 6–7 and 28.",
+    "ref": "Hazzard 8e, ch. 46, p. 695 and IWGDF/IDSA diabetes-related foot infection guideline 2023, PDF pp. 6–7 and 28",
+    "images": [],
+    "topic": 10,
+    "law": false,
+    "chapter": "46",
+    "chapterTitle": "Pressure Injuries",
+    "sourceType": "Hazzard practice",
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". A short 3-week course of therapy.** A shorter course can follow minor amputation with a positive bone margin, whereas no bone has been removed."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Long-term antimicrobial suppression.** Suppression generally requires retained hardware or extensive unresectable dead bone, neither of which complicates this case."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Immediate operative drainage.** Urgent intervention would matter for a deep collection or severe ischemia, but imaging and perfusion findings do not suggest either."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Targeted antibiotics for 6 weeks.** The infected phalanx remains in place, supporting the full course for nonsurgical treatment."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**Selected forefoot osteomyelitis can be managed without surgery when perfusion is intact, bone remains covered and drainage is unnecessary. An unresected infection warrants 6 weeks of antibiotics.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: The 3-week regimen is tempting for a small bone, but the shorter duration depends on resection, not size.\n\nKey note: Hazzard describes surgical debridement with antibiotics for pressure-related osteomyelitis. Newer foot infection guidance allows medical treatment instead in selected forefoot cases.\n\nReference · Hazzard 8e, ch. 46, p. 695 and IWGDF/IDSA diabetes-related foot infection guideline 2023, PDF pp. 6–7 and 28."
+      }
+    ],
+    "sourceChecked": {
+      "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 46",
+      "locator": "Hazzard 8e, ch. 46, p. 695 and IWGDF/IDSA diabetes-related foot infection guideline 2023, PDF pp. 6–7 and 28",
+      "outcome": "VERIFIED"
+    }
+  },
+  {
+    "id": "mcq-ce3b84bc0d298b4c4c05a8e9",
+    "sourceIndex": 12113,
+    "kind": "practice",
+    "q": "A 70-year-old has a chronic sacral pressure injury extending to muscle. After complete debridement, pressure redistribution and nutritional correction, suction dressings control exudate. Loose fibrin still accumulates between changes and the bed granulates poorly. Which modification most directly addresses both problems?",
+    "o": [
+      "Add pulsed electrical stimulation",
+      "Add low-intensity laser treatment",
+      "Add irrigation with a dwell phase",
+      "Apply a growth factor preparation"
+    ],
+    "c": 2,
+    "accepted": [
+      2
+    ],
+    "t": "Hazzard",
+    "explanation": "**Adding instillation and a dwell period to negative pressure therapy may clear fibrinous debris and promote granulation.**\n\n**A. Add pulsed electrical stimulation.** Electrical stimulation can support closure, but it does not provide mechanical removal of the accumulating fibrin.\n**B. Add low-intensity laser treatment.** Possible effects on inflammation and regeneration do not provide the missing cleansing action.\n**C. Add irrigation with a dwell phase.** Irrigation during negative pressure treatment targets the retained fibrin while supporting granulation.\n**D. Apply a growth factor preparation.** Growth factors stimulate healing cells but do not remove the fibrin that repeatedly collects on the bed.\n\nTrap: Pulsed electrical stimulation can reduce wound area, but retained debris calls for a treatment that also cleanses.\n\nReference · Hazzard 8e, ch. 46, pp. 686 and 697, and Wound Healing Society 2023 update, guidelines 7b.1–7b.3 and 7b.5.",
+    "ref": "Hazzard 8e, ch. 46, pp. 686 and 697, and Wound Healing Society 2023 update, guidelines 7b.1–7b.3 and 7b.5",
+    "images": [],
+    "topic": 10,
+    "law": false,
+    "chapter": "46",
+    "chapterTitle": "Pressure Injuries",
+    "sourceType": "Hazzard practice",
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Add pulsed electrical stimulation.** Electrical stimulation can support closure, but it does not provide mechanical removal of the accumulating fibrin."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Add low-intensity laser treatment.** Possible effects on inflammation and regeneration do not provide the missing cleansing action."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Add irrigation with a dwell phase.** Irrigation during negative pressure treatment targets the retained fibrin while supporting granulation."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Apply a growth factor preparation.** Growth factors stimulate healing cells but do not remove the fibrin that repeatedly collects on the bed."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**Adding instillation and a dwell period to negative pressure therapy may clear fibrinous debris and promote granulation.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Pulsed electrical stimulation can reduce wound area, but retained debris calls for a treatment that also cleanses.\n\nReference · Hazzard 8e, ch. 46, pp. 686 and 697, and Wound Healing Society 2023 update, guidelines 7b.1–7b.3 and 7b.5."
+      }
+    ],
+    "sourceChecked": {
+      "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 46",
+      "locator": "Hazzard 8e, ch. 46, pp. 686 and 697, and Wound Healing Society 2023 update, guidelines 7b.1–7b.3 and 7b.5",
+      "outcome": "VERIFIED"
+    }
+  },
+  {
+    "id": "mcq-924cfa6b629dc0318ec1dbb0",
+    "sourceIndex": 12114,
+    "kind": "practice",
+    "q": "A 79-year-old develops a persistent maroon patch over the trochanter 48 hours after prolonged surgery. Despite immediate unloading the intact area enlarges. Her daughter asks about noncontact low-frequency ultrasound. Which statement best guides this decision?",
+    "o": [
+      "Early treatment has limited evidence",
+      "Treatment awaits visible tissue loss",
+      "Electrical stimulation is indicated",
+      "Its purpose is to image the damage"
+    ],
+    "c": 0,
+    "accepted": [
+      0
+    ],
+    "t": "Hazzard",
+    "explanation": "**This evolving deep tissue pressure injury is still within the potential window for ultrasound. If selected, treatment should begin during evolution.**\n\n**A. Early treatment has limited evidence.** The technique has been used for deep tissue injury, but the evidence is modest.\n**B. Treatment awaits visible tissue loss.** Deferring intervention until the full extent of loss appears risks missing the period of active evolution.\n**C. Electrical stimulation is indicated.** Electrical stimulation targets stage 2 through stage 4 and unstageable injuries, rather than this evolving deep tissue lesion.\n**D. Its purpose is to image the damage.** High-resolution diagnostic ultrasound shows deeper structures, whereas the proposed low-frequency application is therapeutic.\n\nTrap: Waiting for visible tissue loss clarifies depth, but this intervention targets the evolving injury.\n\nReference · Hazzard 8e, ch. 46, pp. 686, 688 and 697, Wound Healing Society 2023 update, guideline 7b.4, and International Pressure Injury Guideline, 4th edition, September 2026, Quick Reference Guide, PDF p. 22, WC4.",
+    "ref": "Hazzard 8e, ch. 46, pp. 686, 688 and 697, Wound Healing Society 2023 update, guideline 7b.4, and International Pressure Injury Guideline, 4th edition, September 2026, Quick Reference Guide, PDF p. 22, WC4",
+    "images": [],
+    "topic": 10,
+    "law": false,
+    "chapter": "46",
+    "chapterTitle": "Pressure Injuries",
+    "sourceType": "Hazzard practice",
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Early treatment has limited evidence.** The technique has been used for deep tissue injury, but the evidence is modest."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Treatment awaits visible tissue loss.** Deferring intervention until the full extent of loss appears risks missing the period of active evolution."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Electrical stimulation is indicated.** Electrical stimulation targets stage 2 through stage 4 and unstageable injuries, rather than this evolving deep tissue lesion."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Its purpose is to image the damage.** High-resolution diagnostic ultrasound shows deeper structures, whereas the proposed low-frequency application is therapeutic."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**This evolving deep tissue pressure injury is still within the potential window for ultrasound. If selected, treatment should begin during evolution.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Waiting for visible tissue loss clarifies depth, but this intervention targets the evolving injury.\n\nReference · Hazzard 8e, ch. 46, pp. 686, 688 and 697, Wound Healing Society 2023 update, guideline 7b.4, and International Pressure Injury Guideline, 4th edition, September 2026, Quick Reference Guide, PDF p. 22, WC4."
+      }
+    ],
+    "sourceChecked": {
+      "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 46",
+      "locator": "Hazzard 8e, ch. 46, pp. 686, 688 and 697, Wound Healing Society 2023 update, guideline 7b.4, and International Pressure Injury Guideline, 4th edition, September 2026, Quick Reference Guide, PDF p. 22, WC4",
+      "outcome": "VERIFIED"
+    }
+  },
+  {
+    "id": "mcq-c7edbfa11d160c1e7f3386fc",
+    "sourceIndex": 12115,
+    "kind": "practice",
+    "q": "A 77-year-old has a clean, perfused trochanteric pressure injury. It has stopped contracting despite sustained offloading, appropriate dressings and adequate nutrition. Comorbidities are controlled and the patient declines reconstruction. Which statement best guides a discussion about platelet-rich plasma?",
+    "o": [
+      "Treatment requires planned surgery",
+      "The clean bed predicts a response",
+      "Specific benefit remains unclear",
+      "It should replace moist dressings"
+    ],
+    "c": 2,
+    "accepted": [
+      2
+    ],
+    "t": "Hazzard",
+    "explanation": "**Failure of comprehensive care permits consideration of growth factor therapy. The benefit of platelet-rich plasma for pressure injuries remains uncertain.**\n\n**A. Treatment requires planned surgery.** A failure to respond to initial comprehensive care is a separate reason to consider this intervention.\n**B. The clean bed predicts a response.** A clean bed permits consideration of advanced therapy. The uncertain healing benefit prevents a reliable prediction in this patient.\n**C. Specific benefit remains unclear.** A stalled, well-prepared wound permits discussion, but clinical evidence for platelet-rich plasma in pressure injuries is conflicting.\n**D. It should replace moist dressings.** Superiority over conventional care has not been established, so the proposed treatment remains adjunctive.\n\nTrap: Planned surgery is one setting for growth factor use, but failure of comprehensive wound management is another.\n\nKey note: Hazzard describes improved healing with platelet-rich plasma. Updated guidance instead considers its benefit for pressure injuries uncertain.\n\nReference · Hazzard 8e, ch. 46, pp. 693 and 697, and Wound Healing Society 2023 update, Adjuvant therapies, guideline 7a.1.",
+    "ref": "Hazzard 8e, ch. 46, pp. 693 and 697, and Wound Healing Society 2023 update, Adjuvant therapies, guideline 7a.1",
+    "images": [],
+    "topic": 10,
+    "law": false,
+    "chapter": "46",
+    "chapterTitle": "Pressure Injuries",
+    "sourceType": "Hazzard practice",
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Treatment requires planned surgery.** A failure to respond to initial comprehensive care is a separate reason to consider this intervention."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". The clean bed predicts a response.** A clean bed permits consideration of advanced therapy. The uncertain healing benefit prevents a reliable prediction in this patient."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Specific benefit remains unclear.** A stalled, well-prepared wound permits discussion, but clinical evidence for platelet-rich plasma in pressure injuries is conflicting."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". It should replace moist dressings.** Superiority over conventional care has not been established, so the proposed treatment remains adjunctive."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**Failure of comprehensive care permits consideration of growth factor therapy. The benefit of platelet-rich plasma for pressure injuries remains uncertain.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Planned surgery is one setting for growth factor use, but failure of comprehensive wound management is another.\n\nKey note: Hazzard describes improved healing with platelet-rich plasma. Updated guidance instead considers its benefit for pressure injuries uncertain.\n\nReference · Hazzard 8e, ch. 46, pp. 693 and 697, and Wound Healing Society 2023 update, Adjuvant therapies, guideline 7a.1."
+      }
+    ],
+    "sourceChecked": {
+      "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 46",
+      "locator": "Hazzard 8e, ch. 46, pp. 693 and 697, and Wound Healing Society 2023 update, Adjuvant therapies, guideline 7a.1",
+      "outcome": "VERIFIED"
+    }
+  },
+  {
+    "id": "mcq-8b97cd3ca714ed49166121b5",
+    "sourceIndex": 12116,
+    "kind": "practice",
+    "q": "An independently mobile 80-year-old on anticoagulation strikes her buttock in a witnessed fall. She stands immediately. An intact purple swelling is visible over the posterior pelvis 30 minutes later. She was active throughout the preceding days. What should the admitting team investigate first?",
+    "o": [
+      "Acute traumatic hematoma",
+      "Deep tissue pressure injury",
+      "Stage 1 pressure injury",
+      "Unstageable pressure injury"
+    ],
+    "c": 0,
+    "accepted": [
+      0
+    ],
+    "t": "Hazzard",
+    "explanation": "**An immediate swelling after direct impact warrants assessment for a traumatic hematoma. Deep tissue pressure injury usually follows substantial loading in the preceding 48 to 72 hours.**\n\n**A. Acute traumatic hematoma.** The swelling appeared immediately at the impact site, making traumatic bleeding a stronger explanation than delayed pressure damage.\n**B. Deep tissue pressure injury.** Purple skin can suggest this lesion, but the category should not be used for traumatic discoloration.\n**C. Stage 1 pressure injury.** Intact skin can fit stage 1, but purple discoloration lies outside its erythema criterion.\n**D. Unstageable pressure injury.** This requires full-thickness loss obscured by slough or eschar, whereas the discoloration covers intact skin.\n\nTrap: Deep tissue pressure injury is tempting over a bony prominence, but the prior exposure history and immediate onset favor trauma.\n\nReference · Hazzard 8e, ch. 46, pp. 685–688, Figure 46-1 and National Pressure Injury Advisory Panel, Pressure Injury Stages 2016, pp. 1–2.",
+    "ref": "Hazzard 8e, ch. 46, pp. 685–688, Figure 46-1 and National Pressure Injury Advisory Panel, Pressure Injury Stages 2016, pp. 1–2",
+    "images": [],
+    "topic": 10,
+    "law": false,
+    "chapter": "46",
+    "chapterTitle": "Pressure Injuries",
+    "sourceType": "Hazzard practice",
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Acute traumatic hematoma.** The swelling appeared immediately at the impact site, making traumatic bleeding a stronger explanation than delayed pressure damage."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Deep tissue pressure injury.** Purple skin can suggest this lesion, but the category should not be used for traumatic discoloration."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Stage 1 pressure injury.** Intact skin can fit stage 1, but purple discoloration lies outside its erythema criterion."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Unstageable pressure injury.** This requires full-thickness loss obscured by slough or eschar, whereas the discoloration covers intact skin."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**An immediate swelling after direct impact warrants assessment for a traumatic hematoma. Deep tissue pressure injury usually follows substantial loading in the preceding 48 to 72 hours.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Deep tissue pressure injury is tempting over a bony prominence, but the prior exposure history and immediate onset favor trauma.\n\nReference · Hazzard 8e, ch. 46, pp. 685–688, Figure 46-1 and National Pressure Injury Advisory Panel, Pressure Injury Stages 2016, pp. 1–2."
+      }
+    ],
+    "sourceChecked": {
+      "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 46",
+      "locator": "Hazzard 8e, ch. 46, pp. 685–688, Figure 46-1 and National Pressure Injury Advisory Panel, Pressure Injury Stages 2016, pp. 1–2",
+      "outcome": "VERIFIED"
+    }
+  },
+  {
+    "id": "mcq-4ddef7f4885e8b323bc60b17",
+    "sourceIndex": 12117,
+    "kind": "practice",
+    "q": "A 78-year-old wheelchair user pushes forward across the seat edge with each transfer. Over several months both posterior thighs develop thick, dry, hyperpigmented bands at the contact line. The epidermis is continuous, temperature matches adjacent skin and there is no localized erythema. Which diagnosis best fits?",
+    "o": [
+      "Stage 1 pressure injury",
+      "Deep tissue pressure injury",
+      "Chronic friction-related injury",
+      "Partial-thickness pressure loss"
+    ],
+    "c": 2,
+    "accepted": [
+      2
+    ],
+    "t": "Hazzard",
+    "explanation": "**Repeated sliding during transfers can cause chronic friction injury. Thickening and increased pigmentation distinguish this pattern from an acute pressure lesion.**\n\n**A. Stage 1 pressure injury.** A localized area of nonblanching erythema is required, whereas these are chronic thickened bands.\n**B. Deep tissue pressure injury.** Persistent deep red, purple or maroon change signals deeper damage, unlike gradual thickening from repeated surface contact.\n**C. Chronic friction-related injury.** Repeated superficial rubbing can produce hyperkeratosis with pigmentation along the transfer path.\n**D. Partial-thickness pressure loss.** Exposed dermis or a compatible blister would support this diagnosis, but the epidermis remains continuous and dry.\n\nTrap: Stage 1 pressure injury is tempting because the surface remains intact, but the transfer-related thickening is a friction lesion.\n\nReference · Hazzard 8e, ch. 46, pp. 681, 687–688 and National Pressure Injury Advisory Panel, Pressure Injury Stages 2016, pp. 1–2.",
+    "ref": "Hazzard 8e, ch. 46, pp. 681, 687–688 and National Pressure Injury Advisory Panel, Pressure Injury Stages 2016, pp. 1–2",
+    "images": [],
+    "topic": 10,
+    "law": false,
+    "chapter": "46",
+    "chapterTitle": "Pressure Injuries",
+    "sourceType": "Hazzard practice",
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Stage 1 pressure injury.** A localized area of nonblanching erythema is required, whereas these are chronic thickened bands."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Deep tissue pressure injury.** Persistent deep red, purple or maroon change signals deeper damage, unlike gradual thickening from repeated surface contact."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Chronic friction-related injury.** Repeated superficial rubbing can produce hyperkeratosis with pigmentation along the transfer path."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Partial-thickness pressure loss.** Exposed dermis or a compatible blister would support this diagnosis, but the epidermis remains continuous and dry."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**Repeated sliding during transfers can cause chronic friction injury. Thickening and increased pigmentation distinguish this pattern from an acute pressure lesion.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Stage 1 pressure injury is tempting because the surface remains intact, but the transfer-related thickening is a friction lesion.\n\nReference · Hazzard 8e, ch. 46, pp. 681, 687–688 and National Pressure Injury Advisory Panel, Pressure Injury Stages 2016, pp. 1–2."
+      }
+    ],
+    "sourceChecked": {
+      "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 46",
+      "locator": "Hazzard 8e, ch. 46, pp. 681, 687–688 and National Pressure Injury Advisory Panel, Pressure Injury Stages 2016, pp. 1–2",
+      "outcome": "VERIFIED"
+    }
+  },
+  {
+    "id": "mcq-4ce962ba90ad6503afaba732",
+    "sourceIndex": 12118,
+    "kind": "practice",
+    "q": "A 74-year-old with deeply pigmented skin is recovering from shock. During sacral inspection, staff cannot distinguish a color change, but the area feels cooler and firmer than adjacent tissue. An adjunctive assessment confirms focal subepidermal edema. Which interpretation should guide documentation?",
+    "o": [
+      "Edema establishes the first stage",
+      "Coolness establishes deep tissue injury",
+      "Clinical reassessment is still indicated",
+      "Preserved color excludes pressure damage"
+    ],
+    "c": 2,
+    "accepted": [
+      2
+    ],
+    "t": "Hazzard",
+    "explanation": "**Changes in firmness and temperature can precede visible damage. Focal edema supports concern for early injury but does not independently establish stage 1.**\n\n**A. Edema establishes the first stage.** Stage 1 requires localized nonblanchable erythema, which the examination has yet to establish.\n**B. Coolness establishes deep tissue injury.** Temperature change alone does not document the characteristic discoloration or epidermal separation over a dark bed.\n**C. Clinical reassessment is still indicated.** Edema detection complements inspection and palpation, especially when color differences are difficult to appreciate.\n**D. Preserved color excludes pressure damage.** Underlying edema can appear before erythema becomes clinically evident.\n\nTrap: Assigning the first stage from edema alone confuses an early warning sign with the required visible skin finding.\n\nReference · Hazzard 8e, ch. 46, pp. 685–688 and International Pressure Injury Guideline, 4th edition, September 2026, Skin and Tissue Assessment, PDF pp. 6–8.",
+    "ref": "Hazzard 8e, ch. 46, pp. 685–688 and International Pressure Injury Guideline, 4th edition, September 2026, Skin and Tissue Assessment, PDF pp. 6–8",
+    "images": [],
+    "topic": 10,
+    "law": false,
+    "chapter": "46",
+    "chapterTitle": "Pressure Injuries",
+    "sourceType": "Hazzard practice",
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Edema establishes the first stage.** Stage 1 requires localized nonblanchable erythema, which the examination has yet to establish."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Coolness establishes deep tissue injury.** Temperature change alone does not document the characteristic discoloration or epidermal separation over a dark bed."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Clinical reassessment is still indicated.** Edema detection complements inspection and palpation, especially when color differences are difficult to appreciate."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Preserved color excludes pressure damage.** Underlying edema can appear before erythema becomes clinically evident."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**Changes in firmness and temperature can precede visible damage. Focal edema supports concern for early injury but does not independently establish stage 1.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Assigning the first stage from edema alone confuses an early warning sign with the required visible skin finding.\n\nReference · Hazzard 8e, ch. 46, pp. 685–688 and International Pressure Injury Guideline, 4th edition, September 2026, Skin and Tissue Assessment, PDF pp. 6–8."
+      }
+    ],
+    "sourceChecked": {
+      "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 46",
+      "locator": "Hazzard 8e, ch. 46, pp. 685–688 and International Pressure Injury Guideline, 4th edition, September 2026, Skin and Tissue Assessment, PDF pp. 6–8",
+      "outcome": "VERIFIED"
+    }
+  },
+  {
+    "id": "mcq-20a89ae728bfd48aa37c408e",
+    "sourceIndex": 12119,
+    "kind": "practice",
+    "q": "An 86-year-old with a hip fracture lay immobilized overnight. After 48 hours a nonblanching maroon patch appeared on the opposite heel, with intact skin and adequate arterial flow. After unloading, the area returned to normal without opening. How should the original diagnosis be recorded?",
+    "o": [
+      "Reclassify as a resolved stage 1 injury",
+      "Record transient reactive hyperemia",
+      "Retain deep tissue pressure injury",
+      "Record a healed unstageable wound"
+    ],
+    "c": 2,
+    "accepted": [
+      2
+    ],
+    "t": "Hazzard",
+    "explanation": "**Maroon skin appearing 48 hours after intense pressure is characteristic of deep tissue pressure injury. The lesion can resolve without tissue loss.**\n\n**A. Reclassify as a resolved stage 1 injury.** Although stage 1 can resolve, maroon discoloration distinguishes this presentation from nonblanchable erythema.\n**B. Record transient reactive hyperemia.** Reperfusion can cause blanchable redness, whereas this lesion remained maroon and nonblanching.\n**C. Retain deep tissue pressure injury.** Persistent maroon discoloration after intense pressure fits the diagnosis even when the skin remains intact.\n**D. Record a healed unstageable wound.** The original site lacked an open full-thickness defect obscured by slough or eschar.\n\nTrap: A resolved stage 1 injury sounds plausible after complete recovery, but the original color determines which pattern fits.\n\nReference · Hazzard 8e, ch. 46, pp. 685–688, Figure 46-1 and National Pressure Injury Advisory Panel, Pressure Injury Stages 2016, pp. 1–2.",
+    "ref": "Hazzard 8e, ch. 46, pp. 685–688, Figure 46-1 and National Pressure Injury Advisory Panel, Pressure Injury Stages 2016, pp. 1–2",
+    "images": [],
+    "topic": 10,
+    "law": false,
+    "chapter": "46",
+    "chapterTitle": "Pressure Injuries",
+    "sourceType": "Hazzard practice",
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Reclassify as a resolved stage 1 injury.** Although stage 1 can resolve, maroon discoloration distinguishes this presentation from nonblanchable erythema."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Record transient reactive hyperemia.** Reperfusion can cause blanchable redness, whereas this lesion remained maroon and nonblanching."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Retain deep tissue pressure injury.** Persistent maroon discoloration after intense pressure fits the diagnosis even when the skin remains intact."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Record a healed unstageable wound.** The original site lacked an open full-thickness defect obscured by slough or eschar."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**Maroon skin appearing 48 hours after intense pressure is characteristic of deep tissue pressure injury. The lesion can resolve without tissue loss.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: A resolved stage 1 injury sounds plausible after complete recovery, but the original color determines which pattern fits.\n\nReference · Hazzard 8e, ch. 46, pp. 685–688, Figure 46-1 and National Pressure Injury Advisory Panel, Pressure Injury Stages 2016, pp. 1–2."
+      }
+    ],
+    "sourceChecked": {
+      "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 46",
+      "locator": "Hazzard 8e, ch. 46, pp. 685–688, Figure 46-1 and National Pressure Injury Advisory Panel, Pressure Injury Stages 2016, pp. 1–2",
+      "outcome": "VERIFIED"
+    }
+  },
+  {
+    "id": "mcq-d8de7b7c18ffae65534274bf",
+    "sourceIndex": 12120,
+    "kind": "practice",
+    "q": "A 77-year-old with darkly pigmented skin is recovering from a stage 3 sacral pressure injury. Drainage stopped last week. A continuous thin layer of new skin now covers the entire defect. The surface is dry and much lighter than its surroundings. Which statement best describes healing?",
+    "o": [
+      "The wound has reached closure",
+      "Closure awaits return of pigmentation",
+      "The residual patch represents stage 2",
+      "The earlier fall in drainage marked closure"
+    ],
+    "c": 0,
+    "accepted": [
+      0
+    ],
+    "t": "Hazzard",
+    "explanation": "**Complete epithelial coverage establishes closure. Normal pigmentation may return later, so the pale surface can represent a healed stage 3 injury.**\n\n**A. The wound has reached closure.** Continuous epithelium across the whole surface fulfills the criterion for a resurfaced wound.\n**B. Closure awaits return of pigmentation.** New epithelium in darkly pigmented skin may initially lack its original color.\n**C. The residual patch represents stage 2.** Stage 2 involves partial skin loss exposing dermis, whereas new skin now covers the defect.\n**D. The earlier fall in drainage marked closure.** Declining exudate indicates improvement, but the endpoint requires complete epithelial coverage.\n\nTrap: Waiting for return of pigmentation would postpone documenting closure even though the wound has fully resurfaced.\n\nReference · Hazzard 8e, ch. 46, pp. 687, 689–690, Figures 46-2 and 46-3 and National Pressure Ulcer Advisory Panel, The Facts about Reverse Staging, 2000, p. 1.",
+    "ref": "Hazzard 8e, ch. 46, pp. 687, 689–690, Figures 46-2 and 46-3 and National Pressure Ulcer Advisory Panel, The Facts about Reverse Staging, 2000, p. 1",
+    "images": [],
+    "topic": 10,
+    "law": false,
+    "chapter": "46",
+    "chapterTitle": "Pressure Injuries",
+    "sourceType": "Hazzard practice",
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". The wound has reached closure.** Continuous epithelium across the whole surface fulfills the criterion for a resurfaced wound."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Closure awaits return of pigmentation.** New epithelium in darkly pigmented skin may initially lack its original color."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". The residual patch represents stage 2.** Stage 2 involves partial skin loss exposing dermis, whereas new skin now covers the defect."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". The earlier fall in drainage marked closure.** Declining exudate indicates improvement, but the endpoint requires complete epithelial coverage."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**Complete epithelial coverage establishes closure. Normal pigmentation may return later, so the pale surface can represent a healed stage 3 injury.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Waiting for return of pigmentation would postpone documenting closure even though the wound has fully resurfaced.\n\nReference · Hazzard 8e, ch. 46, pp. 687, 689–690, Figures 46-2 and 46-3 and National Pressure Ulcer Advisory Panel, The Facts about Reverse Staging, 2000, p. 1."
+      }
+    ],
+    "sourceChecked": {
+      "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 46",
+      "locator": "Hazzard 8e, ch. 46, pp. 687, 689–690, Figures 46-2 and 46-3 and National Pressure Ulcer Advisory Panel, The Facts about Reverse Staging, 2000, p. 1",
+      "outcome": "VERIFIED"
+    }
+  },
+  {
+    "id": "mcq-f7735918f08e6078d520ac33",
+    "sourceIndex": 12121,
+    "kind": "practice",
+    "q": "A 76-year-old kidney transplant recipient has a chronic ischial pressure ulcer. Despite reliable unloading, a firm hyperkeratotic nodule at its edge has enlarged to 1.4 cm and bleeds with gentle contact. The remaining bed is granulating. Before planned flap closure, what should the surgeon request?",
+    "o": [
+      "Culture of surface drainage",
+      "Tissue biopsy for histology",
+      "Imaging for underlying osteomyelitis",
+      "Review once diameter reaches 2 cm"
+    ],
+    "c": 1,
+    "accepted": [
+      1
+    ],
+    "t": "Hazzard",
+    "explanation": "**A growing keratotic nodule in a chronic wound raises concern for squamous cell carcinoma. Obtain tissue for histology before reconstruction.**\n\n**A. Culture of surface drainage.** A surface culture reflects contamination and cannot establish the nature of a solid enlarging lesion.\n**B. Tissue biopsy for histology.** Immunosuppression increases concern for squamous malignancy. The new lesion requires histologic confirmation.\n**C. Imaging for underlying osteomyelitis.** Bone infection can delay healing of deep ulcers but would not establish the diagnosis of a growing keratotic nodule.\n**D. Review once diameter reaches 2 cm.** A diameter above 2 cm increases metastatic risk, but suspicious lesions warrant biopsy even when smaller.\n\nTrap: Waiting until the diameter reaches 2 cm confuses a marker of metastatic risk with the indication for tissue diagnosis.\n\nReference · Hazzard 8e, ch. 46, pp. 686, 695, 697 and ch. 93, pp. 1459–1460. Wound Healing Society guidelines, 2023 update, guideline 6.8.",
+    "ref": "Hazzard 8e, ch. 46, pp. 686, 695, 697 and ch. 93, pp. 1459–1460. Wound Healing Society guidelines, 2023 update, guideline 6.8",
+    "images": [],
+    "topic": 10,
+    "law": false,
+    "chapter": "46",
+    "chapterTitle": "Pressure Injuries",
+    "sourceType": "Hazzard practice",
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Culture of surface drainage.** A surface culture reflects contamination and cannot establish the nature of a solid enlarging lesion."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Tissue biopsy for histology.** Immunosuppression increases concern for squamous malignancy. The new lesion requires histologic confirmation."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Imaging for underlying osteomyelitis.** Bone infection can delay healing of deep ulcers but would not establish the diagnosis of a growing keratotic nodule."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Review once diameter reaches 2 cm.** A diameter above 2 cm increases metastatic risk, but suspicious lesions warrant biopsy even when smaller."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**A growing keratotic nodule in a chronic wound raises concern for squamous cell carcinoma. Obtain tissue for histology before reconstruction.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Waiting until the diameter reaches 2 cm confuses a marker of metastatic risk with the indication for tissue diagnosis.\n\nReference · Hazzard 8e, ch. 46, pp. 686, 695, 697 and ch. 93, pp. 1459–1460. Wound Healing Society guidelines, 2023 update, guideline 6.8."
+      }
+    ],
+    "sourceChecked": {
+      "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 46",
+      "locator": "Hazzard 8e, ch. 46, pp. 686, 695, 697 and ch. 93, pp. 1459–1460. Wound Healing Society guidelines, 2023 update, guideline 6.8",
+      "outcome": "VERIFIED"
+    }
+  },
+  {
+    "id": "mcq-2344ac2b4c802ce290f8a8ee",
+    "sourceIndex": 12122,
+    "kind": "practice",
+    "q": "An 83-year-old man with diabetes has a nonhealing lateral foot pressure injury despite effective unloading. The ankle-brachial index is 1.08. Pedal pulses are weak, toe pressure is 26 mm Hg and transcutaneous oxygen pressure is 24 mm Hg. Which assessment should guide the healing plan?",
+    "o": [
+      "Severe ischemia threatens healing",
+      "Normal ankle pressure excludes ischemia",
+      "Local oxygen predicts adequate healing",
+      "Ankle vessels are noncompressible"
+    ],
+    "c": 0,
+    "accepted": [
+      0
+    ],
+    "t": "Hazzard",
+    "explanation": "**Toe pressure below 30 mm Hg indicates severe ischemia and reduced healing potential despite an apparently normal ankle-brachial index.**\n\n**A. Severe ischemia threatens healing.** The toe pressure of 26 mm Hg is below the threshold associated with poor healing even when ankle measurements appear normal.\n**B. Normal ankle pressure excludes ischemia.** An index of 1.08 falls in the normal reporting range. It cannot reliably exclude severe distal hypoperfusion.\n**C. Local oxygen predicts adequate healing.** A transcutaneous oxygen pressure above 30 mm Hg supports healing potential, whereas his measurement is 24 mm Hg.\n**D. Ankle vessels are noncompressible.** An ankle-brachial index above 1.40 supports noncompressibility, whereas his recorded value is 1.08.\n\nTrap: Normal ankle pressure is reassuring in isolation, but severe distal ischemia can coexist with that result.\n\nReference · Hazzard 8e, ch. 46, pp. 681–682, 696. Gornik et al., Circulation 2024, Peripheral artery disease guideline, Resting ankle-brachial index and additional physiological testing.",
+    "ref": "Hazzard 8e, ch. 46, pp. 681–682, 696. Gornik et al., Circulation 2024, Peripheral artery disease guideline, Resting ankle-brachial index and additional physiological testing",
+    "images": [],
+    "topic": 10,
+    "law": false,
+    "chapter": "46",
+    "chapterTitle": "Pressure Injuries",
+    "sourceType": "Hazzard practice",
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Severe ischemia threatens healing.** The toe pressure of 26 mm Hg is below the threshold associated with poor healing even when ankle measurements appear normal."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Normal ankle pressure excludes ischemia.** An index of 1.08 falls in the normal reporting range. It cannot reliably exclude severe distal hypoperfusion."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Local oxygen predicts adequate healing.** A transcutaneous oxygen pressure above 30 mm Hg supports healing potential, whereas his measurement is 24 mm Hg."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Ankle vessels are noncompressible.** An ankle-brachial index above 1.40 supports noncompressibility, whereas his recorded value is 1.08."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**Toe pressure below 30 mm Hg indicates severe ischemia and reduced healing potential despite an apparently normal ankle-brachial index.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Normal ankle pressure is reassuring in isolation, but severe distal ischemia can coexist with that result.\n\nReference · Hazzard 8e, ch. 46, pp. 681–682, 696. Gornik et al., Circulation 2024, Peripheral artery disease guideline, Resting ankle-brachial index and additional physiological testing."
+      }
+    ],
+    "sourceChecked": {
+      "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 46",
+      "locator": "Hazzard 8e, ch. 46, pp. 681–682, 696. Gornik et al., Circulation 2024, Peripheral artery disease guideline, Resting ankle-brachial index and additional physiological testing",
+      "outcome": "VERIFIED"
+    }
+  },
+  {
+    "id": "mcq-1d4fc70101c88cd2cefb9e42",
+    "sourceIndex": 12123,
+    "kind": "practice",
+    "q": "A 72-year-old woman has a sacral pressure wound whose surface opening is shrinking. Drainage persists. Examination identifies an irregular 5 cm tract leading to a cavity that remains inaccessible to topical treatment despite repeated conservative care. She is clinically stable. Which step best addresses stalled healing?",
+    "o": [
+      "Apply suction over the opening",
+      "Continue until the opening closes",
+      "Seek surgical exploration",
+      "Close the opening with a flap"
+    ],
+    "c": 2,
+    "accepted": [
+      2
+    ],
+    "t": "Hazzard",
+    "explanation": "**A persistent sinus with an inaccessible cavity warrants surgical exploration and unroofing. A smaller opening can conceal tissue that remains untreated.**\n\n**A. Apply suction over the opening.** Negative pressure can remove edema, but covering the opening does not establish access to the entire untreated cavity.\n**B. Continue until the opening closes.** Surface closure would conceal the residual cavity, so narrowing of the opening is an inadequate endpoint here.\n**C. Seek surgical exploration.** Opening the irregular extension permits direct assessment and treatment of the hidden cavity.\n**D. Close the opening with a flap.** Durable closure requires filling the defect, which first requires defining and treating its full extent.\n\nTrap: Suction over the opening is tempting for drainage, but tissue that remains inaccessible cannot reliably respond.\n\nReference · Hazzard 8e, ch. 46, pp. 689, 696–697. Wound Healing Society guidelines, 2023 update, guidelines 6.1 and 6.9 and International Pressure Injury Guideline, September 2026, WC6, PDF p. 23.",
+    "ref": "Hazzard 8e, ch. 46, pp. 689, 696–697. Wound Healing Society guidelines, 2023 update, guidelines 6.1 and 6.9 and International Pressure Injury Guideline, September 2026, WC6, PDF p. 23",
+    "images": [],
+    "topic": 10,
+    "law": false,
+    "chapter": "46",
+    "chapterTitle": "Pressure Injuries",
+    "sourceType": "Hazzard practice",
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Apply suction over the opening.** Negative pressure can remove edema, but covering the opening does not establish access to the entire untreated cavity."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Continue until the opening closes.** Surface closure would conceal the residual cavity, so narrowing of the opening is an inadequate endpoint here."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Seek surgical exploration.** Opening the irregular extension permits direct assessment and treatment of the hidden cavity."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Close the opening with a flap.** Durable closure requires filling the defect, which first requires defining and treating its full extent."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**A persistent sinus with an inaccessible cavity warrants surgical exploration and unroofing. A smaller opening can conceal tissue that remains untreated.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Suction over the opening is tempting for drainage, but tissue that remains inaccessible cannot reliably respond.\n\nReference · Hazzard 8e, ch. 46, pp. 689, 696–697. Wound Healing Society guidelines, 2023 update, guidelines 6.1 and 6.9 and International Pressure Injury Guideline, September 2026, WC6, PDF p. 23."
+      }
+    ],
+    "sourceChecked": {
+      "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 46",
+      "locator": "Hazzard 8e, ch. 46, pp. 689, 696–697. Wound Healing Society guidelines, 2023 update, guidelines 6.1 and 6.9 and International Pressure Injury Guideline, September 2026, WC6, PDF p. 23",
+      "outcome": "VERIFIED"
+    }
+  },
+  {
+    "id": "mcq-1e2f660a8f24dc47da64bfb1",
+    "sourceIndex": 12124,
+    "kind": "practice",
+    "q": "A medically fit 71-year-old with paraplegia has a stage 3 ischial injury unchanged despite sustained pressure relief, adequate nutrition and optimized local treatment. Perfusion is adequate, infection has been excluded and he can comply with postoperative unloading. Which referral best fits his goal of durable closure?",
+    "o": [
+      "Reconstructive surgery",
+      "Hyperbaric oxygen service",
+      "Vascular intervention",
+      "Therapeutic ultrasound"
+    ],
+    "c": 0,
+    "accepted": [
+      0
+    ],
+    "t": "Hazzard",
+    "explanation": "**A full-thickness stage 3 wound that fails optimized conservative treatment warrants assessment for flap reconstruction.**\n\n**A. Reconstructive surgery.** His failure to heal despite correction of modifiable risks and ability to tolerate recovery favor surgical assessment.\n**B. Hyperbaric oxygen service.** Refractory osteomyelitis can justify this adjunct, but infection has been excluded here.\n**C. Vascular intervention.** Restoration of arterial supply is a priority for ischemic wounds, whereas his perfusion is adequate.\n**D. Therapeutic ultrasound.** Ultrasound may help some refractory wounds as an adjunct. It cannot replace assessment for definitive surgical repair in this suitable candidate.\n\nTrap: Hyperbaric oxygen is tempting for a refractory wound, but its role in refractory osteomyelitis does not transfer to this clean injury.\n\nReference · Hazzard 8e, ch. 46, pp. 695–697. Wound Healing Society guidelines, 2023 update, guidelines 4.3, 6.8 and 7b.4 and International Pressure Injury Guideline, September 2026, WC6, PDF p. 23.",
+    "ref": "Hazzard 8e, ch. 46, pp. 695–697. Wound Healing Society guidelines, 2023 update, guidelines 4.3, 6.8 and 7b.4 and International Pressure Injury Guideline, September 2026, WC6, PDF p. 23",
+    "images": [],
+    "topic": 10,
+    "law": false,
+    "chapter": "46",
+    "chapterTitle": "Pressure Injuries",
+    "sourceType": "Hazzard practice",
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Reconstructive surgery.** His failure to heal despite correction of modifiable risks and ability to tolerate recovery favor surgical assessment."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Hyperbaric oxygen service.** Refractory osteomyelitis can justify this adjunct, but infection has been excluded here."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Vascular intervention.** Restoration of arterial supply is a priority for ischemic wounds, whereas his perfusion is adequate."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Therapeutic ultrasound.** Ultrasound may help some refractory wounds as an adjunct. It cannot replace assessment for definitive surgical repair in this suitable candidate."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**A full-thickness stage 3 wound that fails optimized conservative treatment warrants assessment for flap reconstruction.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Hyperbaric oxygen is tempting for a refractory wound, but its role in refractory osteomyelitis does not transfer to this clean injury.\n\nReference · Hazzard 8e, ch. 46, pp. 695–697. Wound Healing Society guidelines, 2023 update, guidelines 4.3, 6.8 and 7b.4 and International Pressure Injury Guideline, September 2026, WC6, PDF p. 23."
+      }
+    ],
+    "sourceChecked": {
+      "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 46",
+      "locator": "Hazzard 8e, ch. 46, pp. 695–697. Wound Healing Society guidelines, 2023 update, guidelines 4.3, 6.8 and 7b.4 and International Pressure Injury Guideline, September 2026, WC6, PDF p. 23",
+      "outcome": "VERIFIED"
+    }
+  },
+  {
+    "id": "mcq-36aba4286d58157915b3cd43",
+    "sourceIndex": 12125,
+    "kind": "practice",
+    "q": "A 69-year-old wheelchair user has a recurrent ischial ulcer over a focal bony prominence and a fibrotic bursal cavity. Bone biopsy excludes osteomyelitis. The team plans reconstruction. Which operative approach best addresses recurrence while preserving load distribution?",
+    "o": [
+      "Perform a radical ischial resection",
+      "Excise the fibrotic cavity alone",
+      "Preserve the bursa as padding",
+      "Limited ostectomy with bursectomy"
+    ],
+    "c": 3,
+    "accepted": [
+      3
+    ],
+    "t": "Hazzard",
+    "explanation": "**Remove the fibrotic bursa and contour the prominence. Excessive bone removal can shift weight bearing to other sites.**\n\n**A. Perform a radical ischial resection.** Extensive ischial excision risks exposing the urethra and shifting excessive loading to another site.\n**B. Excise the fibrotic cavity alone.** This addresses the bursa but leaves the underlying prominence responsible for focal compression.\n**C. Preserve the bursa as padding.** A fibrotic bursal cavity is itself a target for removal rather than a durable substitute for soft tissue coverage.\n**D. Limited ostectomy with bursectomy.** Limited removal corrects the focal pressure point while avoiding unnecessary loss of supporting bone.\n\nTrap: Radical ischial resection may seem more durable, but shifting the load can create a different pressure point.\n\nReference · Hazzard 8e, ch. 46, pp. 681, 697 and Wound Healing Society guidelines, 2023 update, guidelines 6.4–6.5.",
+    "ref": "Hazzard 8e, ch. 46, pp. 681, 697 and Wound Healing Society guidelines, 2023 update, guidelines 6.4–6.5",
+    "images": [],
+    "topic": 10,
+    "law": false,
+    "chapter": "46",
+    "chapterTitle": "Pressure Injuries",
+    "sourceType": "Hazzard practice",
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Perform a radical ischial resection.** Extensive ischial excision risks exposing the urethra and shifting excessive loading to another site."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Excise the fibrotic cavity alone.** This addresses the bursa but leaves the underlying prominence responsible for focal compression."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Preserve the bursa as padding.** A fibrotic bursal cavity is itself a target for removal rather than a durable substitute for soft tissue coverage."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Limited ostectomy with bursectomy.** Limited removal corrects the focal pressure point while avoiding unnecessary loss of supporting bone."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**Remove the fibrotic bursa and contour the prominence. Excessive bone removal can shift weight bearing to other sites.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Radical ischial resection may seem more durable, but shifting the load can create a different pressure point.\n\nReference · Hazzard 8e, ch. 46, pp. 681, 697 and Wound Healing Society guidelines, 2023 update, guidelines 6.4–6.5."
+      }
+    ],
+    "sourceChecked": {
+      "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 46",
+      "locator": "Hazzard 8e, ch. 46, pp. 681, 697 and Wound Healing Society guidelines, 2023 update, guidelines 6.4–6.5",
+      "outcome": "VERIFIED"
+    }
+  },
+  {
+    "id": "mcq-e99c70e470ddb1d38dea9c3e",
+    "sourceIndex": 12126,
+    "kind": "practice",
+    "q": "A 78-year-old man awaiting closure of a clean sacral pressure ulcer has repeated fecal contamination despite prompt cleansing and barrier protection. Examination finds no fistula. Management has focused on containment. He wishes to avoid additional surgery. What should the team propose first?",
+    "o": [
+      "Require colostomy before closure",
+      "Consider a scheduled bowel regimen",
+      "Intensify cleansing after soiling",
+      "Start ongoing systemic antibiotics"
+    ],
+    "c": 1,
+    "accepted": [
+      1
+    ],
+    "t": "Hazzard",
+    "explanation": "**Without a fistula, surgical diversion is not routinely necessary for healing. A bowel program can reduce wound contamination while avoiding the burden of another operation.**\n\n**A. Require colostomy before closure.** Diversion can help selected patients but carries substantial risk and is not a prerequisite in this setting.\n**B. Consider a scheduled bowel regimen.** A nonsurgical continence strategy has yet to be tried and can reduce exposure of the ulcer to stool.\n**C. Intensify cleansing after soiling.** Cleansing protects perineal skin but occurs after exposure, which remains recurrent despite prompt care.\n**D. Start ongoing systemic antibiotics.** Contamination alone lacks the indications for systemic treatment, such as spreading cellulitis, sepsis or bone infection.\n\nTrap: Requiring colostomy before closure overlooks the absence of a fistula and the potential for effective nonsurgical management.\n\nReference · Hazzard 8e, ch. 46, pp. 685, 695 and Wound Healing Society guidelines, 2023 update, guidelines 6.3 and 6.6.",
+    "ref": "Hazzard 8e, ch. 46, pp. 685, 695 and Wound Healing Society guidelines, 2023 update, guidelines 6.3 and 6.6",
+    "images": [],
+    "topic": 10,
+    "law": false,
+    "chapter": "46",
+    "chapterTitle": "Pressure Injuries",
+    "sourceType": "Hazzard practice",
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Require colostomy before closure.** Diversion can help selected patients but carries substantial risk and is not a prerequisite in this setting."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Consider a scheduled bowel regimen.** A nonsurgical continence strategy has yet to be tried and can reduce exposure of the ulcer to stool."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Intensify cleansing after soiling.** Cleansing protects perineal skin but occurs after exposure, which remains recurrent despite prompt care."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Start ongoing systemic antibiotics.** Contamination alone lacks the indications for systemic treatment, such as spreading cellulitis, sepsis or bone infection."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**Without a fistula, surgical diversion is not routinely necessary for healing. A bowel program can reduce wound contamination while avoiding the burden of another operation.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Requiring colostomy before closure overlooks the absence of a fistula and the potential for effective nonsurgical management.\n\nReference · Hazzard 8e, ch. 46, pp. 685, 695 and Wound Healing Society guidelines, 2023 update, guidelines 6.3 and 6.6."
+      }
+    ],
+    "sourceChecked": {
+      "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 46",
+      "locator": "Hazzard 8e, ch. 46, pp. 685, 695 and Wound Healing Society guidelines, 2023 update, guidelines 6.3 and 6.6",
+      "outcome": "VERIFIED"
+    }
+  },
+  {
+    "id": "mcq-a0c6f1d5d340c2ee4137fc2b",
+    "sourceIndex": 12127,
+    "kind": "practice",
+    "q": "A 72-year-old woman with diabetes is preparing for elective flap reconstruction of an ischial pressure injury. Glycated hemoglobin last month was 8.3%. After treatment adjustment, her complete 14-day glucose record shows 57% time in the target range. Which statement should guide surgical planning?",
+    "o": [
+      "The older marker requires postponement",
+      "Recent glucose data support readiness",
+      "Sensor monitoring suffices in surgery",
+      "Target glucose below 100 mg/dL"
+    ],
+    "c": 1,
+    "accepted": [
+      1
+    ],
+    "t": "Hazzard",
+    "explanation": "**More than 50% time in range over 14 days can support adequate preoperative control. An elevated glycated hemoglobin result alone does not justify postponement.**\n\n**A. The older marker requires postponement.** The usual preoperative glycated hemoglobin goal is below 8%. Missing it alone is insufficient reason to delay surgery.\n**B. Recent glucose data support readiness.** Her 57% time in range exceeds the preoperative threshold and can substitute for glycated hemoglobin when assessing control.\n**C. Sensor monitoring suffices in surgery.** A sensor can inform preoperative readiness but should not be the sole intraoperative monitoring method.\n**D. Target glucose below 100 mg/dL.** The usual operative target is 100 to 180 mg/dL. Tighter control increases hypoglycemia risk.\n\nTrap: Postponement may seem justified because poor control increases flap dehiscence. The older marker alone should not determine timing.\n\nReference · Hazzard 8e, ch. 46, p. 697. Wound Healing Society guidelines, 2023 update, guideline 6.12 and American Diabetes Association, Diabetes Care in the Hospital 2026, recommendations 16.14–16.15, PDF p. 8.",
+    "ref": "Hazzard 8e, ch. 46, p. 697. Wound Healing Society guidelines, 2023 update, guideline 6.12 and American Diabetes Association, Diabetes Care in the Hospital 2026, recommendations 16.14–16.15, PDF p. 8",
+    "images": [],
+    "topic": 10,
+    "law": false,
+    "chapter": "46",
+    "chapterTitle": "Pressure Injuries",
+    "sourceType": "Hazzard practice",
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". The older marker requires postponement.** The usual preoperative glycated hemoglobin goal is below 8%. Missing it alone is insufficient reason to delay surgery."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Recent glucose data support readiness.** Her 57% time in range exceeds the preoperative threshold and can substitute for glycated hemoglobin when assessing control."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Sensor monitoring suffices in surgery.** A sensor can inform preoperative readiness but should not be the sole intraoperative monitoring method."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Target glucose below 100 mg/dL.** The usual operative target is 100 to 180 mg/dL. Tighter control increases hypoglycemia risk."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**More than 50% time in range over 14 days can support adequate preoperative control. An elevated glycated hemoglobin result alone does not justify postponement.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Postponement may seem justified because poor control increases flap dehiscence. The older marker alone should not determine timing.\n\nReference · Hazzard 8e, ch. 46, p. 697. Wound Healing Society guidelines, 2023 update, guideline 6.12 and American Diabetes Association, Diabetes Care in the Hospital 2026, recommendations 16.14–16.15, PDF p. 8."
+      }
+    ],
+    "sourceChecked": {
+      "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 46",
+      "locator": "Hazzard 8e, ch. 46, p. 697. Wound Healing Society guidelines, 2023 update, guideline 6.12 and American Diabetes Association, Diabetes Care in the Hospital 2026, recommendations 16.14–16.15, PDF p. 8",
+      "outcome": "VERIFIED"
+    }
+  },
+  {
+    "id": "mcq-09631bf3bd38998043114719",
+    "sourceIndex": 12128,
+    "kind": "practice",
+    "q": "A 74-year-old with diabetes has undergone repeat flap closure for a stage 4 pressure injury. The incision is intact and perfusion is satisfactory. Her previous reconstruction separated at the suture line. Alongside unloading, which adjunct specifically addresses her risk of another postoperative separation?",
+    "o": [
+      "Electrical stimulation of the incision",
+      "Incisional negative pressure therapy",
+      "Hyperbaric oxygen treatment",
+      "Prolonged systemic antimicrobial therapy"
+    ],
+    "c": 1,
+    "accepted": [
+      1
+    ],
+    "t": "Hazzard",
+    "explanation": "**Incisional negative pressure therapy may reduce dehiscence after flap reconstruction in patients at high risk, even when the incision is closed.**\n\n**A. Electrical stimulation of the incision.** Electrical stimulation can support healing of an existing ulcer, but the present target is prevention of postoperative separation.\n**B. Incisional negative pressure therapy.** A previous separation makes prevention particularly relevant, and suction can be applied over the closed incision.\n**C. Hyperbaric oxygen treatment.** An inadequately perfused flap can warrant this intervention, whereas the current flap is viable.\n**D. Prolonged systemic antimicrobial therapy.** Risk of separation alone does not establish an infection warranting systemic treatment.\n\nTrap: Hyperbaric oxygen treatment can help a threatened flap, but satisfactory perfusion argues against that indication.\n\nReference · Hazzard 8e, ch. 46, pp. 695, 697. Wound Healing Society guidelines, 2023 update, guidelines 6.3 and 6.13 and International Pressure Injury Guideline, September 2026, WC4, PDF p. 22.",
+    "ref": "Hazzard 8e, ch. 46, pp. 695, 697. Wound Healing Society guidelines, 2023 update, guidelines 6.3 and 6.13 and International Pressure Injury Guideline, September 2026, WC4, PDF p. 22",
+    "images": [],
+    "topic": 10,
+    "law": false,
+    "chapter": "46",
+    "chapterTitle": "Pressure Injuries",
+    "sourceType": "Hazzard practice",
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Electrical stimulation of the incision.** Electrical stimulation can support healing of an existing ulcer, but the present target is prevention of postoperative separation."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Incisional negative pressure therapy.** A previous separation makes prevention particularly relevant, and suction can be applied over the closed incision."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Hyperbaric oxygen treatment.** An inadequately perfused flap can warrant this intervention, whereas the current flap is viable."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Prolonged systemic antimicrobial therapy.** Risk of separation alone does not establish an infection warranting systemic treatment."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**Incisional negative pressure therapy may reduce dehiscence after flap reconstruction in patients at high risk, even when the incision is closed.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Hyperbaric oxygen treatment can help a threatened flap, but satisfactory perfusion argues against that indication.\n\nReference · Hazzard 8e, ch. 46, pp. 695, 697. Wound Healing Society guidelines, 2023 update, guidelines 6.3 and 6.13 and International Pressure Injury Guideline, September 2026, WC4, PDF p. 22."
+      }
+    ],
+    "sourceChecked": {
+      "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 46",
+      "locator": "Hazzard 8e, ch. 46, pp. 695, 697. Wound Healing Society guidelines, 2023 update, guidelines 6.3 and 6.13 and International Pressure Injury Guideline, September 2026, WC4, PDF p. 22",
+      "outcome": "VERIFIED"
+    }
+  },
+  {
+    "id": "mcq-2ba6ccd180e74453d0fc3a12",
+    "sourceIndex": 12129,
+    "kind": "practice",
+    "q": "A 68-year-old with spinal cord injury requires reconstruction after excision of a deep trochanteric ulcer. The surgeon can achieve well-perfused, tension-free coverage with either a muscle-containing or a muscle-sparing flap. Each would fill the cavity. Which statement best guides discussion of durability?",
+    "o": [
+      "Including muscle lowers recurrence",
+      "Perforator flaps prevent more complications",
+      "Skin coverage alone determines durability",
+      "A muscle-sparing flap is suitable"
+    ],
+    "c": 3,
+    "accepted": [
+      3
+    ],
+    "t": "Hazzard",
+    "explanation": "**Durable reconstruction requires bulk, padding and tension-free closure. A flap can meet those goals without sacrificing muscle.**\n\n**A. Including muscle lowers recurrence.** Comparisons of common flap types have not established a recurrence advantage from including muscle.\n**B. Perforator flaps prevent more complications.** Evidence does not establish fewer postoperative complications with this flap type than with muscle-containing reconstruction.\n**C. Skin coverage alone determines durability.** Closing the surface without filling the defect would leave inadequate padding over the underlying structures.\n**D. A muscle-sparing flap is suitable.** Adequate soft tissue coverage and filling of the defect matter more than including muscle as a routine requirement.\n\nTrap: Including muscle sounds essential for padding, but a properly selected muscle-sparing flap can also provide the necessary bulk.\n\nReference · Hazzard 8e, ch. 46, pp. 695, 697 and Wound Healing Society guidelines, 2023 update, guideline 6.9.",
+    "ref": "Hazzard 8e, ch. 46, pp. 695, 697 and Wound Healing Society guidelines, 2023 update, guideline 6.9",
+    "images": [],
+    "topic": 10,
+    "law": false,
+    "chapter": "46",
+    "chapterTitle": "Pressure Injuries",
+    "sourceType": "Hazzard practice",
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Including muscle lowers recurrence.** Comparisons of common flap types have not established a recurrence advantage from including muscle."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Perforator flaps prevent more complications.** Evidence does not establish fewer postoperative complications with this flap type than with muscle-containing reconstruction."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Skin coverage alone determines durability.** Closing the surface without filling the defect would leave inadequate padding over the underlying structures."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". A muscle-sparing flap is suitable.** Adequate soft tissue coverage and filling of the defect matter more than including muscle as a routine requirement."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**Durable reconstruction requires bulk, padding and tension-free closure. A flap can meet those goals without sacrificing muscle.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Including muscle sounds essential for padding, but a properly selected muscle-sparing flap can also provide the necessary bulk.\n\nReference · Hazzard 8e, ch. 46, pp. 695, 697 and Wound Healing Society guidelines, 2023 update, guideline 6.9."
+      }
+    ],
+    "sourceChecked": {
+      "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 46",
+      "locator": "Hazzard 8e, ch. 46, pp. 695, 697 and Wound Healing Society guidelines, 2023 update, guideline 6.9",
+      "outcome": "VERIFIED"
+    }
+  },
+  {
+    "id": "mcq-7b63cd48f803dd1072c611d6",
+    "sourceIndex": 12130,
+    "kind": "practice",
+    "q": "A 76-year-old develops ischemic changes in a sacral flap after reconstruction for a deep pressure injury. The surgical team urgently corrects a mechanical perfusion problem, but marginal tissue remains threatened. Which adjunct should the team consider specifically for flap salvage?",
+    "o": [
+      "Incisional suction therapy",
+      "Low-frequency ultrasound",
+      "Hyperbaric oxygen sessions",
+      "Electrical stimulation"
+    ],
+    "c": 2,
+    "accepted": [
+      2
+    ],
+    "t": "Hazzard",
+    "explanation": "**A threatened flap after pressure injury reconstruction is a potential indication for adjunctive hyperbaric oxygen therapy.**\n\n**A. Incisional suction therapy.** This can reduce the risk of dehiscence or surgical site infection but targets incision complications rather than rescue of ischemic tissue.\n**B. Low-frequency ultrasound.** This has been studied for evolving deep tissue pressure injury, whereas the current problem is compromised reconstructed tissue.\n**C. Hyperbaric oxygen sessions.** Persistent perfusion compromise after surgical correction provides a specific rationale for flap salvage.\n**D. Electrical stimulation.** Evidence supports its use in healing open pressure injuries rather than restoring oxygen delivery to a threatened flap.\n\nTrap: Incisional suction is attractive after reconstruction, but its role in preventing separation differs from the urgent perfusion problem.\n\nReference · Hazzard 8e, ch. 46, pp. 695, 697 and Wound Healing Society guidelines, 2023 update, guidelines 6.13, 7b.3 and 7b.4.",
+    "ref": "Hazzard 8e, ch. 46, pp. 695, 697 and Wound Healing Society guidelines, 2023 update, guidelines 6.13, 7b.3 and 7b.4",
+    "images": [],
+    "topic": 10,
+    "law": false,
+    "chapter": "46",
+    "chapterTitle": "Pressure Injuries",
+    "sourceType": "Hazzard practice",
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Incisional suction therapy.** This can reduce the risk of dehiscence or surgical site infection but targets incision complications rather than rescue of ischemic tissue."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Low-frequency ultrasound.** This has been studied for evolving deep tissue pressure injury, whereas the current problem is compromised reconstructed tissue."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Hyperbaric oxygen sessions.** Persistent perfusion compromise after surgical correction provides a specific rationale for flap salvage."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Electrical stimulation.** Evidence supports its use in healing open pressure injuries rather than restoring oxygen delivery to a threatened flap."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**A threatened flap after pressure injury reconstruction is a potential indication for adjunctive hyperbaric oxygen therapy.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Incisional suction is attractive after reconstruction, but its role in preventing separation differs from the urgent perfusion problem.\n\nReference · Hazzard 8e, ch. 46, pp. 695, 697 and Wound Healing Society guidelines, 2023 update, guidelines 6.13, 7b.3 and 7b.4."
+      }
+    ],
+    "sourceChecked": {
+      "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 46",
+      "locator": "Hazzard 8e, ch. 46, pp. 695, 697 and Wound Healing Society guidelines, 2023 update, guidelines 6.13, 7b.3 and 7b.4",
+      "outcome": "VERIFIED"
+    }
+  },
+  {
+    "id": "mcq-3072ad7010f3bd40020ec654",
+    "sourceIndex": 12131,
+    "kind": "practice",
+    "q": "A 79-year-old woman with dysphagia and a sacral pressure injury needs 45 degrees of head elevation during feeding because of aspiration risk. Between meals she tolerates 20 degrees. Staff see frequent sliding toward the footboard. Which statement should guide positioning?",
+    "o": [
+      "Use a ceiling of 30 degrees at meals",
+      "Maintain 45 degrees throughout the day",
+      "A mattress overlay offsets the slide",
+      "Limit the time spent at 45 degrees"
+    ],
+    "c": 3,
+    "accepted": [
+      3
+    ],
+    "t": "Hazzard",
+    "explanation": "**Aspiration risk can justify exceeding 30 degrees during meals. Lower the head afterward to the minimum medically tolerated angle.**\n\n**A. Use a ceiling of 30 degrees at meals.** The usual preventive limit allows exceptions when aspiration risk requires more elevation.\n**B. Maintain 45 degrees throughout the day.** Keeping her elevated beyond the medical need prolongs exposure to shear at the injured sacrum.\n**C. A mattress overlay offsets the slide.** An overlay improves immersion but does not replace positioning or correct downward migration.\n**D. Limit the time spent at 45 degrees.** Between meals she tolerates 20 degrees, reducing the duration of sacral shear. Prevent downward migration while elevated.\n\nTrap: A ceiling of 30 degrees seems protective, but it disregards her documented feeding requirement.\n\nReference · Hazzard 8e, pp. 684, 690, Wound Healing Society guidelines 2023, section 1.2 and International Pressure Injury Guideline, 4th ed., September 2026 Quick Reference Guide, R11, PDF p. 13.",
+    "ref": "Hazzard 8e, pp. 684, 690, Wound Healing Society guidelines 2023, section 1.2 and International Pressure Injury Guideline, 4th ed., September 2026 Quick Reference Guide, R11, PDF p. 13",
+    "images": [],
+    "topic": 10,
+    "law": false,
+    "chapter": "46",
+    "chapterTitle": "Pressure Injuries",
+    "sourceType": "Hazzard practice",
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Use a ceiling of 30 degrees at meals.** The usual preventive limit allows exceptions when aspiration risk requires more elevation."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Maintain 45 degrees throughout the day.** Keeping her elevated beyond the medical need prolongs exposure to shear at the injured sacrum."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". A mattress overlay offsets the slide.** An overlay improves immersion but does not replace positioning or correct downward migration."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Limit the time spent at 45 degrees.** Between meals she tolerates 20 degrees, reducing the duration of sacral shear. Prevent downward migration while elevated."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**Aspiration risk can justify exceeding 30 degrees during meals. Lower the head afterward to the minimum medically tolerated angle.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: A ceiling of 30 degrees seems protective, but it disregards her documented feeding requirement.\n\nReference · Hazzard 8e, pp. 684, 690, Wound Healing Society guidelines 2023, section 1.2 and International Pressure Injury Guideline, 4th ed., September 2026 Quick Reference Guide, R11, PDF p. 13."
+      }
+    ],
+    "sourceChecked": {
+      "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 46",
+      "locator": "Hazzard 8e, pp. 684, 690, Wound Healing Society guidelines 2023, section 1.2 and International Pressure Injury Guideline, 4th ed., September 2026 Quick Reference Guide, R11, PDF p. 13",
+      "outcome": "VERIFIED"
+    }
+  },
+  {
+    "id": "mcq-e1db4269ba5e319c9ffda405",
+    "sourceIndex": 12132,
+    "kind": "practice",
+    "q": "An 88-year-old woman has bilateral trochanteric wounds and fixed hip and knee flexion. Her legs pull her sideways whenever staff lay her on her back. During 90-degree turns her knees and ankles are padded. Which adjustment best unloads the hip prominences?",
+    "o": [
+      "Support an oblique position with wedges",
+      "Increase the frequency of full turns",
+      "Return her to supported supine lying",
+      "Increase the padding between both knees"
+    ],
+    "c": 0,
+    "accepted": [
+      0
+    ],
+    "t": "Hazzard",
+    "explanation": "**With fixed leg flexion, use wedges to support a lateral angle below 90 degrees while protecting the knees and ankles.**\n\n**A. Support an oblique position with wedges.** Partial side lying avoids direct loading over the dependent hip. Check that both trochanter and sacrum are relieved.\n**B. Increase the frequency of full turns.** At full side lying her weight bears directly on a trochanter, exposing the wound on that side.\n**C. Return her to supported supine lying.** The weight of the contracted legs pulls her sideways, making the intended position unstable.\n**D. Increase the padding between both knees.** A thicker separator protects contacting legs but leaves the dependent hip against the mattress.\n\nTrap: Increasing the frequency of full turns would unload one hip at the cost of loading the opposite wound.\n\nReference · Hazzard 8e, pp. 684, 690, 692 and International Pressure Injury Guideline, 4th ed., September 2026 Quick Reference Guide, R10.1, PDF p. 13.",
+    "ref": "Hazzard 8e, pp. 684, 690, 692 and International Pressure Injury Guideline, 4th ed., September 2026 Quick Reference Guide, R10.1, PDF p. 13",
+    "images": [],
+    "topic": 10,
+    "law": false,
+    "chapter": "46",
+    "chapterTitle": "Pressure Injuries",
+    "sourceType": "Hazzard practice",
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Support an oblique position with wedges.** Partial side lying avoids direct loading over the dependent hip. Check that both trochanter and sacrum are relieved."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Increase the frequency of full turns.** At full side lying her weight bears directly on a trochanter, exposing the wound on that side."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Return her to supported supine lying.** The weight of the contracted legs pulls her sideways, making the intended position unstable."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Increase the padding between both knees.** A thicker separator protects contacting legs but leaves the dependent hip against the mattress."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**With fixed leg flexion, use wedges to support a lateral angle below 90 degrees while protecting the knees and ankles.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Increasing the frequency of full turns would unload one hip at the cost of loading the opposite wound.\n\nReference · Hazzard 8e, pp. 684, 690, 692 and International Pressure Injury Guideline, 4th ed., September 2026 Quick Reference Guide, R10.1, PDF p. 13."
+      }
+    ],
+    "sourceChecked": {
+      "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 46",
+      "locator": "Hazzard 8e, pp. 684, 690, 692 and International Pressure Injury Guideline, 4th ed., September 2026 Quick Reference Guide, R10.1, PDF p. 13",
+      "outcome": "VERIFIED"
+    }
+  },
+  {
+    "id": "mcq-f0e83b27fb7e2e8f846b8726",
+    "sourceIndex": 12133,
+    "kind": "practice",
+    "q": "A 73-year-old man in intensive care has an oral endotracheal tube secured by a commercial holder. His cheeks are intact, with moisture beneath one pad. Severe respiratory failure now requires prone ventilation. Which change to his pressure prevention plan is most important before the turn?",
+    "o": [
+      "Pad the contact points under the holder",
+      "Manage moisture beneath the fixation pads",
+      "Choose an alternative fixation method",
+      "Rotate the fixation pads more frequently"
+    ],
+    "c": 2,
+    "accepted": [
+      2
+    ],
+    "t": "Hazzard",
+    "explanation": "**Prone positioning is an exception to the usual preference for a dedicated endotracheal tube fixation device. Arrange alternative securement before turning.**\n\n**A. Pad the contact points under the holder.** A protective dressing can be useful under a suitable device but does not remove the specific restriction during proning.\n**B. Manage moisture beneath the fixation pads.** Moisture control addresses a contributing factor, whereas the new position changes which securement is appropriate.\n**C. Choose an alternative fixation method.** In the prone position the usual holder is unsuitable even when the underlying skin remains intact.\n**D. Rotate the fixation pads more frequently.** Redistributing contact can help during device use but does not make the usual holder suitable while prone.\n\nTrap: Padding the contact points under the holder may protect the cheeks, but the holder itself should be replaced for prone care.\n\nReference · Hazzard 8e, p. 685 and International Pressure Injury Guideline, 4th ed., September 2026 Quick Reference Guide, DRPI3–DRPI6, PDF pp. 20–21.",
+    "ref": "Hazzard 8e, p. 685 and International Pressure Injury Guideline, 4th ed., September 2026 Quick Reference Guide, DRPI3–DRPI6, PDF pp. 20–21",
+    "images": [],
+    "topic": 10,
+    "law": false,
+    "chapter": "46",
+    "chapterTitle": "Pressure Injuries",
+    "sourceType": "Hazzard practice",
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Pad the contact points under the holder.** A protective dressing can be useful under a suitable device but does not remove the specific restriction during proning."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Manage moisture beneath the fixation pads.** Moisture control addresses a contributing factor, whereas the new position changes which securement is appropriate."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Choose an alternative fixation method.** In the prone position the usual holder is unsuitable even when the underlying skin remains intact."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Rotate the fixation pads more frequently.** Redistributing contact can help during device use but does not make the usual holder suitable while prone."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**Prone positioning is an exception to the usual preference for a dedicated endotracheal tube fixation device. Arrange alternative securement before turning.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Padding the contact points under the holder may protect the cheeks, but the holder itself should be replaced for prone care.\n\nReference · Hazzard 8e, p. 685 and International Pressure Injury Guideline, 4th ed., September 2026 Quick Reference Guide, DRPI3–DRPI6, PDF pp. 20–21."
+      }
+    ],
+    "sourceChecked": {
+      "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 46",
+      "locator": "Hazzard 8e, p. 685 and International Pressure Injury Guideline, 4th ed., September 2026 Quick Reference Guide, DRPI3–DRPI6, PDF pp. 20–21",
+      "outcome": "VERIFIED"
+    }
+  },
+  {
+    "id": "mcq-d7515d83f63918dcf066a658",
+    "sourceIndex": 12134,
+    "kind": "practice",
+    "q": "A 76-year-old man receives continuous noninvasive ventilation. His nasal bridge flushes beneath the mask. A thick foam dressing prevents contact there but causes an air leak. Other interfaces are available. Which intervention best preserves respiratory support and skin protection?",
+    "o": [
+      "Tighten the straps over the thick foam",
+      "Refit a differently shaped device",
+      "Add a moisture barrier under the foam",
+      "Support the breathing circuit externally"
+    ],
+    "c": 1,
+    "accepted": [
+      1
+    ],
+    "t": "Hazzard",
+    "explanation": "**Preventive dressings must preserve device function. A different interface can move the pressure away from the threatened site while maintaining ventilation.**\n\n**A. Tighten the straps over the thick foam.** The foam interferes with mask function, and tightening would restore pressure at the threatened interface.\n**B. Refit a differently shaped device.** Fit should match the patient's anatomy. An alternative shape can redistribute bridge pressure while maintaining an effective seal.\n**C. Add a moisture barrier under the foam.** A barrier targets local moisture rather than the loss of seal caused by dressing bulk.\n**D. Support the breathing circuit externally.** Supporting tubing can reduce traction, but it cannot correct the fit problem created by the dressing.\n\nTrap: Tightening the straps over thick foam prioritizes the dressing despite evidence that it compromises device function.\n\nReference · Hazzard 8e, p. 685 and International Pressure Injury Guideline, 4th ed., September 2026 Quick Reference Guide, DRPI1–DRPI6, PDF pp. 20–21.",
+    "ref": "Hazzard 8e, p. 685 and International Pressure Injury Guideline, 4th ed., September 2026 Quick Reference Guide, DRPI1–DRPI6, PDF pp. 20–21",
+    "images": [],
+    "topic": 10,
+    "law": false,
+    "chapter": "46",
+    "chapterTitle": "Pressure Injuries",
+    "sourceType": "Hazzard practice",
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Tighten the straps over the thick foam.** The foam interferes with mask function, and tightening would restore pressure at the threatened interface."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Refit a differently shaped device.** Fit should match the patient's anatomy. An alternative shape can redistribute bridge pressure while maintaining an effective seal."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Add a moisture barrier under the foam.** A barrier targets local moisture rather than the loss of seal caused by dressing bulk."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Support the breathing circuit externally.** Supporting tubing can reduce traction, but it cannot correct the fit problem created by the dressing."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**Preventive dressings must preserve device function. A different interface can move the pressure away from the threatened site while maintaining ventilation.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Tightening the straps over thick foam prioritizes the dressing despite evidence that it compromises device function.\n\nReference · Hazzard 8e, p. 685 and International Pressure Injury Guideline, 4th ed., September 2026 Quick Reference Guide, DRPI1–DRPI6, PDF pp. 20–21."
+      }
+    ],
+    "sourceChecked": {
+      "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 46",
+      "locator": "Hazzard 8e, p. 685 and International Pressure Injury Guideline, 4th ed., September 2026 Quick Reference Guide, DRPI1–DRPI6, PDF pp. 20–21",
+      "outcome": "VERIFIED"
+    }
+  },
+  {
+    "id": "mcq-d4f9fb4ac2bb3bf0034cc1e4",
+    "sourceIndex": 12135,
+    "kind": "practice",
+    "q": "A 75-year-old long-term wheelchair user has short hamstrings and dependent leg edema. Elevating the leg rests rotates his pelvis backward and he slides against the cushion. His seating system has independent powered controls. Which instruction best limits shear while accommodating leg elevation?",
+    "o": [
+      "Tilt the chair before reclining",
+      "Open the backrest on a level seat",
+      "Keep the trunk rigidly upright",
+      "Increase cushion immersion alone"
+    ],
+    "c": 0,
+    "accepted": [
+      0
+    ],
+    "t": "Hazzard",
+    "explanation": "**Limited hamstring length makes recline important during leg elevation to reduce posterior pelvic tilt. Tilt the seat as a unit before reclining the backrest.**\n\n**A. Tilt the chair before reclining.** Whole-seat tilt should precede opening the backrest angle to limit shear during the change.\n**B. Open the backrest on a level seat.** Reclining in isolation increases shear and can worsen the sliding already observed.\n**C. Keep the trunk rigidly upright.** Elevation against short hamstrings encourages posterior pelvic tilt when the seat cannot recline.\n**D. Increase cushion immersion alone.** Immersion spreads pressure across a larger surface but does not address pelvic rotation during leg elevation.\n\nTrap: Opening the backrest on a level seat seems to accommodate tight hamstrings, but recline alone can increase shear.\n\nReference · Hazzard 8e, p. 684 and International Pressure Injury Guideline, 4th ed., Seating, Introduction and S5, Individuals who are long term wheelchair users.",
+    "ref": "Hazzard 8e, p. 684 and International Pressure Injury Guideline, 4th ed., Seating, Introduction and S5, Individuals who are long term wheelchair users",
+    "images": [],
+    "topic": 10,
+    "law": false,
+    "chapter": "46",
+    "chapterTitle": "Pressure Injuries",
+    "sourceType": "Hazzard practice",
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Tilt the chair before reclining.** Whole-seat tilt should precede opening the backrest angle to limit shear during the change."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Open the backrest on a level seat.** Reclining in isolation increases shear and can worsen the sliding already observed."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Keep the trunk rigidly upright.** Elevation against short hamstrings encourages posterior pelvic tilt when the seat cannot recline."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Increase cushion immersion alone.** Immersion spreads pressure across a larger surface but does not address pelvic rotation during leg elevation."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**Limited hamstring length makes recline important during leg elevation to reduce posterior pelvic tilt. Tilt the seat as a unit before reclining the backrest.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Opening the backrest on a level seat seems to accommodate tight hamstrings, but recline alone can increase shear.\n\nReference · Hazzard 8e, p. 684 and International Pressure Injury Guideline, 4th ed., Seating, Introduction and S5, Individuals who are long term wheelchair users."
+      }
+    ],
+    "sourceChecked": {
+      "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 46",
+      "locator": "Hazzard 8e, p. 684 and International Pressure Injury Guideline, 4th ed., Seating, Introduction and S5, Individuals who are long term wheelchair users",
+      "outcome": "VERIFIED"
+    }
+  },
+  {
+    "id": "mcq-1d1ea32a6be6d6098dc8893f",
+    "sourceIndex": 12136,
+    "kind": "practice",
+    "q": "An 81-year-old man with paraplegia develops recurrent ischial redness during a prolonged bowel program. His wheelchair cushion and footrests fit well, and his skin remains normal after ordinary wheelchair use. The family requests a replacement cushion. Which adjustment best addresses the unprotected exposure?",
+    "o": [
+      "Use a ring cushion during bowel care",
+      "Fit a redistributing commode cushion",
+      "Fit an active wheelchair cushion",
+      "Raise both wheelchair footplates"
+    ],
+    "c": 1,
+    "accepted": [
+      1
+    ],
+    "t": "Hazzard",
+    "explanation": "**Seating protection must extend to toileting. Assess and cushion the commode used during the prolonged bowel routine.**\n\n**A. Use a ring cushion during bowel care.** A central opening may appear to protect the ischium, but doughnut-type devices are discouraged.\n**B. Fit a redistributing commode cushion.** Toilet seating also contributes to the daily load. His symptoms arise during that exposure.\n**C. Fit an active wheelchair cushion.** Active cushioning can help during prolonged wheelchair use but would not protect him during the bowel program.\n**D. Raise both wheelchair footplates.** Proper foot support can prevent sliding, but the current wheelchair fit is satisfactory.\n\nTrap: A ring cushion directs attention to the correct sitting period, but its shape is unsuitable for pressure redistribution.\n\nReference · Hazzard 8e, pp. 684, 690, Wound Healing Society guidelines 2023, sections 1.8–1.9 and International Pressure Injury Guideline, 4th ed., Seating, Introduction and Individuals at high risk of pressure injuries.",
+    "ref": "Hazzard 8e, pp. 684, 690, Wound Healing Society guidelines 2023, sections 1.8–1.9 and International Pressure Injury Guideline, 4th ed., Seating, Introduction and Individuals at high risk of pressure injuries",
+    "images": [],
+    "topic": 10,
+    "law": false,
+    "chapter": "46",
+    "chapterTitle": "Pressure Injuries",
+    "sourceType": "Hazzard practice",
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Use a ring cushion during bowel care.** A central opening may appear to protect the ischium, but doughnut-type devices are discouraged."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Fit a redistributing commode cushion.** Toilet seating also contributes to the daily load. His symptoms arise during that exposure."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Fit an active wheelchair cushion.** Active cushioning can help during prolonged wheelchair use but would not protect him during the bowel program."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Raise both wheelchair footplates.** Proper foot support can prevent sliding, but the current wheelchair fit is satisfactory."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**Seating protection must extend to toileting. Assess and cushion the commode used during the prolonged bowel routine.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: A ring cushion directs attention to the correct sitting period, but its shape is unsuitable for pressure redistribution.\n\nReference · Hazzard 8e, pp. 684, 690, Wound Healing Society guidelines 2023, sections 1.8–1.9 and International Pressure Injury Guideline, 4th ed., Seating, Introduction and Individuals at high risk of pressure injuries."
+      }
+    ],
+    "sourceChecked": {
+      "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 46",
+      "locator": "Hazzard 8e, pp. 684, 690, Wound Healing Society guidelines 2023, sections 1.8–1.9 and International Pressure Injury Guideline, 4th ed., Seating, Introduction and Individuals at high risk of pressure injuries",
+      "outcome": "VERIFIED"
+    }
+  },
+  {
+    "id": "mcq-32e48af2b1b5a85f6a938c78",
+    "sourceIndex": 12137,
+    "kind": "practice",
+    "q": "A 74-year-old wheelchair user reports frequent forward leans during computer work. Despite reminders, he has recurrent blanching redness over one sitting bone. He can shift weight independently. Which assessment would best show him during practice whether each maneuver actually relieves the vulnerable site?",
+    "o": [
+      "Record movement with a sensor",
+      "Keep a diary of weight shifts",
+      "Inspect skin after each session",
+      "Display local pressure changes"
+    ],
+    "c": 3,
+    "accepted": [
+      3
+    ],
+    "t": "Hazzard",
+    "explanation": "**Interface pressure mapping provides immediate feedback about unloading at a specific site, even when a patient reports frequent weight shifts.**\n\n**A. Record movement with a sensor.** A movement record can help identify missed turns but cannot directly demonstrate relief at one ischium.\n**B. Keep a diary of weight shifts.** Self-report can overestimate effective pressure relief and does not measure the local load.\n**C. Inspect skin after each session.** Inspection helps judge tissue tolerance over a session but does not reveal which individual movements were effective.\n**D. Display local pressure changes.** The display shows the amount and duration of loading over the affected prominence as he moves.\n\nTrap: A movement sensor can detect activity, but recording a lean does not establish that it unloaded the affected side.\n\nReference · Hazzard 8e, p. 684 and International Pressure Injury Guideline, 4th ed., Seating, Individuals who are independent wheelchair users and Repositioning R15.",
+    "ref": "Hazzard 8e, p. 684 and International Pressure Injury Guideline, 4th ed., Seating, Individuals who are independent wheelchair users and Repositioning R15",
+    "images": [],
+    "topic": 10,
+    "law": false,
+    "chapter": "46",
+    "chapterTitle": "Pressure Injuries",
+    "sourceType": "Hazzard practice",
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Record movement with a sensor.** A movement record can help identify missed turns but cannot directly demonstrate relief at one ischium."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Keep a diary of weight shifts.** Self-report can overestimate effective pressure relief and does not measure the local load."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Inspect skin after each session.** Inspection helps judge tissue tolerance over a session but does not reveal which individual movements were effective."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Display local pressure changes.** The display shows the amount and duration of loading over the affected prominence as he moves."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**Interface pressure mapping provides immediate feedback about unloading at a specific site, even when a patient reports frequent weight shifts.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: A movement sensor can detect activity, but recording a lean does not establish that it unloaded the affected side.\n\nReference · Hazzard 8e, p. 684 and International Pressure Injury Guideline, 4th ed., Seating, Individuals who are independent wheelchair users and Repositioning R15."
+      }
+    ],
+    "sourceChecked": {
+      "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 46",
+      "locator": "Hazzard 8e, p. 684 and International Pressure Injury Guideline, 4th ed., Seating, Individuals who are independent wheelchair users and Repositioning R15",
+      "outcome": "VERIFIED"
+    }
+  },
+  {
+    "id": "mcq-d57eb83bf016a04d4352491c",
+    "sourceIndex": 12138,
+    "kind": "practice",
+    "q": "A 77-year-old wheelchair user has lost 8 kg after illness. His hips now slide sideways, his feet barely reach the footplates and redness appears over one ischium. The air cushion holds its specified pressure. Which statement best guides the equipment review?",
+    "o": [
+      "Correct inflation confirms continued fit",
+      "An active cushion resolves the mismatch",
+      "Pressure feedback replaces refitting",
+      "Foot support affects pelvic alignment"
+    ],
+    "c": 3,
+    "accepted": [
+      3
+    ],
+    "t": "Hazzard",
+    "explanation": "**Changed body dimensions and posture warrant specialist reassessment of the whole seating system, even when cushion inflation remains correct.**\n\n**A. Correct inflation confirms continued fit.** Inflation is an important maintenance check. It cannot establish continued fit after body dimensions change.\n**B. An active cushion resolves the mismatch.** An active cushion can redistribute pressure but does not correct a mismatch in foot support or pelvic alignment.\n**C. Pressure feedback replaces refitting.** Feedback guides unloading maneuvers rather than correcting a chair that no longer fits.\n**D. Foot support affects pelvic alignment.** The seating system includes lower limb support and postural alignment, both disrupted since his weight loss.\n\nTrap: Correct inflation may reassure the family, but weight loss and new asymmetry warrant a fresh seating assessment.\n\nReference · Hazzard 8e, p. 684, Wound Healing Society guidelines 2023, section 1.9 and International Pressure Injury Guideline, 4th ed., Seating S2–S5.",
+    "ref": "Hazzard 8e, p. 684, Wound Healing Society guidelines 2023, section 1.9 and International Pressure Injury Guideline, 4th ed., Seating S2–S5",
+    "images": [],
+    "topic": 10,
+    "law": false,
+    "chapter": "46",
+    "chapterTitle": "Pressure Injuries",
+    "sourceType": "Hazzard practice",
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Correct inflation confirms continued fit.** Inflation is an important maintenance check. It cannot establish continued fit after body dimensions change."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". An active cushion resolves the mismatch.** An active cushion can redistribute pressure but does not correct a mismatch in foot support or pelvic alignment."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Pressure feedback replaces refitting.** Feedback guides unloading maneuvers rather than correcting a chair that no longer fits."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Foot support affects pelvic alignment.** The seating system includes lower limb support and postural alignment, both disrupted since his weight loss."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**Changed body dimensions and posture warrant specialist reassessment of the whole seating system, even when cushion inflation remains correct.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Correct inflation may reassure the family, but weight loss and new asymmetry warrant a fresh seating assessment.\n\nReference · Hazzard 8e, p. 684, Wound Healing Society guidelines 2023, section 1.9 and International Pressure Injury Guideline, 4th ed., Seating S2–S5."
+      }
+    ],
+    "sourceChecked": {
+      "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 46",
+      "locator": "Hazzard 8e, p. 684, Wound Healing Society guidelines 2023, section 1.9 and International Pressure Injury Guideline, 4th ed., Seating S2–S5",
+      "outcome": "VERIFIED"
+    }
+  },
+  {
+    "id": "mcq-38accf1cb04548c3a20d5b90",
+    "sourceIndex": 12139,
+    "kind": "practice",
+    "q": "A 78-year-old woman recovering after hip fracture has intact insensate heels. Fitted suspension boots now hinder independent turning and transfers. When full-length foam supports are tested they stay in place and both heels clear the mattress under load. Which plan best preserves pressure relief and new mobility?",
+    "o": [
+      "Place cushions beneath the calves",
+      "Retain the boots during transfers",
+      "Place sheepskin beneath the heels",
+      "Substitute protective heel foam"
+    ],
+    "c": 0,
+    "accepted": [
+      0
+    ],
+    "t": "Hazzard",
+    "explanation": "**Match heel protection to current mobility. Stable calf support is an alternative when it maintains complete heel clearance under the weight of the legs.**\n\n**A. Place cushions beneath the calves.** They remain high enough under load to free the heels and spread weight across the calves.\n**B. Retain the boots during transfers.** Their interference with newly regained mobility makes the current device a poor match for these activities.\n**C. Place sheepskin beneath the heels.** Sheepskin cushions the contact surface but does not completely remove the heel load.\n**D. Substitute protective heel foam.** Preventive foam supplements elevation and regular repositioning rather than replacing them.\n\nTrap: Retaining the boots seems prudent for sensory loss, but the device should also suit her changing mobility.\n\nReference · Hazzard 8e, pp. 682, 684–685 and International Pressure Injury Guideline, 4th ed., Heels, H1–H4 and H3 Supporting Information.",
+    "ref": "Hazzard 8e, pp. 682, 684–685 and International Pressure Injury Guideline, 4th ed., Heels, H1–H4 and H3 Supporting Information",
+    "images": [],
+    "topic": 10,
+    "law": false,
+    "chapter": "46",
+    "chapterTitle": "Pressure Injuries",
+    "sourceType": "Hazzard practice",
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Place cushions beneath the calves.** They remain high enough under load to free the heels and spread weight across the calves."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Retain the boots during transfers.** Their interference with newly regained mobility makes the current device a poor match for these activities."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Place sheepskin beneath the heels.** Sheepskin cushions the contact surface but does not completely remove the heel load."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Substitute protective heel foam.** Preventive foam supplements elevation and regular repositioning rather than replacing them."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**Match heel protection to current mobility. Stable calf support is an alternative when it maintains complete heel clearance under the weight of the legs.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Retaining the boots seems prudent for sensory loss, but the device should also suit her changing mobility.\n\nReference · Hazzard 8e, pp. 682, 684–685 and International Pressure Injury Guideline, 4th ed., Heels, H1–H4 and H3 Supporting Information."
+      }
+    ],
+    "sourceChecked": {
+      "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 46",
+      "locator": "Hazzard 8e, pp. 682, 684–685 and International Pressure Injury Guideline, 4th ed., Heels, H1–H4 and H3 Supporting Information",
+      "outcome": "VERIFIED"
+    }
+  },
+  {
+    "id": "mcq-5a78d2ec3fc53b6997831f25",
+    "sourceIndex": 12140,
+    "kind": "practice",
+    "q": "A 79-year-old woman is recovering from flap reconstruction of a stage 4 sacral pressure injury. An air-fluidized bed relieves pressure, but she sinks deeply and struggles to reposition. Her team is deciding whether to retain it. Which statement best guides the decision?",
+    "o": [
+      "Difficulty turning matters to bed selection",
+      "Surgical closure ends the indication",
+      "Deep immersion removes the need for turns",
+      "This surface is reserved for extensive burns"
+    ],
+    "c": 0,
+    "accepted": [
+      0
+    ],
+    "t": "Hazzard",
+    "explanation": "**Air-fluidized support is an option after flap repair. Its benefit must be weighed against the mobility limitations of deep immersion.**\n\n**A. Difficulty turning matters to bed selection.** The degree of immersion can restrict movement even when pressure distribution is favorable.\n**B. Surgical closure ends the indication.** Flap reconstruction is itself a setting in which air-fluidized support can be considered.\n**C. Deep immersion removes the need for turns.** Added immersion can reduce pressure but cannot substitute for repositioning.\n**D. This surface is reserved for extensive burns.** Extensive burns are one reason to consider this technology for prevention. Recovery from flap surgery is a separate indication.\n\nTrap: Surgical closure can look like the endpoint of specialized support, but the reconstructed site still needs protection.\n\nReference · Hazzard 8e, pp. 690, 692, Wound Healing Society guidelines 2023, section 1.6 and International Pressure Injury Guideline, 4th ed., September 2026 Quick Reference Guide, PDF p. 16, SS10.",
+    "ref": "Hazzard 8e, pp. 690, 692, Wound Healing Society guidelines 2023, section 1.6 and International Pressure Injury Guideline, 4th ed., September 2026 Quick Reference Guide, PDF p. 16, SS10",
+    "images": [],
+    "topic": 10,
+    "law": false,
+    "chapter": "46",
+    "chapterTitle": "Pressure Injuries",
+    "sourceType": "Hazzard practice",
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Difficulty turning matters to bed selection.** The degree of immersion can restrict movement even when pressure distribution is favorable."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Surgical closure ends the indication.** Flap reconstruction is itself a setting in which air-fluidized support can be considered."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Deep immersion removes the need for turns.** Added immersion can reduce pressure but cannot substitute for repositioning."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". This surface is reserved for extensive burns.** Extensive burns are one reason to consider this technology for prevention. Recovery from flap surgery is a separate indication."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**Air-fluidized support is an option after flap repair. Its benefit must be weighed against the mobility limitations of deep immersion.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Surgical closure can look like the endpoint of specialized support, but the reconstructed site still needs protection.\n\nReference · Hazzard 8e, pp. 690, 692, Wound Healing Society guidelines 2023, section 1.6 and International Pressure Injury Guideline, 4th ed., September 2026 Quick Reference Guide, PDF p. 16, SS10."
+      }
+    ],
+    "sourceChecked": {
+      "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 46",
+      "locator": "Hazzard 8e, pp. 690, 692, Wound Healing Society guidelines 2023, section 1.6 and International Pressure Injury Guideline, 4th ed., September 2026 Quick Reference Guide, PDF p. 16, SS10",
+      "outcome": "VERIFIED"
+    }
+  },
+  {
+    "id": "mcq-1fb84550cc1fe00a7872eae9",
+    "sourceIndex": 12141,
+    "kind": "practice",
+    "q": "A 71-year-old woman with intact skin is scheduled for a 2-hour spinal operation. The team changes her planned position from lateral to prone. A pressure-redistributing operating table surface is available, and lateral contact points were already marked for protection. Which statement should guide preparation?",
+    "o": [
+      "The duration keeps her below high risk",
+      "Replan padding for the newly loaded sites",
+      "The existing lateral plan still suffices",
+      "Reserve redistribution for postoperative care"
+    ],
+    "c": 1,
+    "accepted": [
+      1
+    ],
+    "t": "Hazzard",
+    "explanation": "**Prone positioning confers high operative risk even below 3 hours. Changing posture changes the sites that require protection.**\n\n**A. The duration keeps her below high risk.** Although the procedure is shorter than 3 hours, the prone position independently increases risk.\n**B. Replan padding for the newly loaded sites.** Protective dressings or padding should cover areas bearing pressure in the actual operative posture.\n**C. The existing lateral plan still suffices.** The pressure-bearing sites depend on body position, so protection selected for lateral surgery may miss the newly loaded areas.\n**D. Reserve redistribution for postoperative care.** A pressure-redistributing surface is indicated during the procedure itself as well as during transport for an at-risk patient.\n\nTrap: The short duration is reassuring only for the time criterion, but prone positioning remains an independent reason for precautions.\n\nReference · Hazzard 8e, pp. 684–685 and International Pressure Injury Guideline, 4th ed., September 2026 Quick Reference Guide, PDF pp. 4, 17, RKSP2 and SS17.",
+    "ref": "Hazzard 8e, pp. 684–685 and International Pressure Injury Guideline, 4th ed., September 2026 Quick Reference Guide, PDF pp. 4, 17, RKSP2 and SS17",
+    "images": [],
+    "topic": 10,
+    "law": false,
+    "chapter": "46",
+    "chapterTitle": "Pressure Injuries",
+    "sourceType": "Hazzard practice",
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". The duration keeps her below high risk.** Although the procedure is shorter than 3 hours, the prone position independently increases risk."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Replan padding for the newly loaded sites.** Protective dressings or padding should cover areas bearing pressure in the actual operative posture."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". The existing lateral plan still suffices.** The pressure-bearing sites depend on body position, so protection selected for lateral surgery may miss the newly loaded areas."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Reserve redistribution for postoperative care.** A pressure-redistributing surface is indicated during the procedure itself as well as during transport for an at-risk patient."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**Prone positioning confers high operative risk even below 3 hours. Changing posture changes the sites that require protection.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: The short duration is reassuring only for the time criterion, but prone positioning remains an independent reason for precautions.\n\nReference · Hazzard 8e, pp. 684–685 and International Pressure Injury Guideline, 4th ed., September 2026 Quick Reference Guide, PDF pp. 4, 17, RKSP2 and SS17."
+      }
+    ],
+    "sourceChecked": {
+      "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 46",
+      "locator": "Hazzard 8e, pp. 684–685 and International Pressure Injury Guideline, 4th ed., September 2026 Quick Reference Guide, PDF pp. 4, 17, RKSP2 and SS17",
+      "outcome": "VERIFIED"
+    }
+  },
+  {
+    "id": "mcq-44c394a12508a38bc52abbe3",
+    "sourceIndex": 12142,
+    "kind": "practice",
+    "q": "An 82-year-old man remains immobile during recovery from sepsis. Staff turn him reliably and his foam mattress redistributes pressure without bottoming out. Despite continence and regular linen changes, sweating keeps the sacral interface warm and damp. Which surface change most directly addresses the remaining risk?",
+    "o": [
+      "Alternating pressure air",
+      "Medical-grade sheepskin",
+      "Low-air-loss system",
+      "Air-fluidized therapy bed"
+    ],
+    "c": 2,
+    "accepted": [
+      2
+    ],
+    "t": "Hazzard",
+    "explanation": "**Persistent heat and moisture at the skin interface favor a low-air-loss support surface for microclimate control.**\n\n**A. Alternating pressure air.** Cycling the load limits prolonged tissue deformation but does not by itself specify moisture control.\n**B. Medical-grade sheepskin.** This is discouraged when a full-body pressure redistribution surface is already available.\n**C. Low-air-loss system.** The unresolved problem is heat and moisture at the contact surface despite satisfactory mechanical support.\n**D. Air-fluidized therapy bed.** Routine prevention does not generally require this surface. It may suit exceptionally high risk such as extensive burns or prior full-thickness injury on another surface.\n\nTrap: Alternating pressure air addresses sustained loading, but the residual problem is the warm, moist skin interface.\n\nReference · Hazzard 8e, pp. 682, 684, Wound Healing Society guidelines 2023, section 1.3 and International Pressure Injury Guideline, 4th ed., September 2026 Quick Reference Guide, PDF pp. 15–16, SS8–SS11.",
+    "ref": "Hazzard 8e, pp. 682, 684, Wound Healing Society guidelines 2023, section 1.3 and International Pressure Injury Guideline, 4th ed., September 2026 Quick Reference Guide, PDF pp. 15–16, SS8–SS11",
+    "images": [],
+    "topic": 10,
+    "law": false,
+    "chapter": "46",
+    "chapterTitle": "Pressure Injuries",
+    "sourceType": "Hazzard practice",
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Alternating pressure air.** Cycling the load limits prolonged tissue deformation but does not by itself specify moisture control."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Medical-grade sheepskin.** This is discouraged when a full-body pressure redistribution surface is already available."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Low-air-loss system.** The unresolved problem is heat and moisture at the contact surface despite satisfactory mechanical support."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Air-fluidized therapy bed.** Routine prevention does not generally require this surface. It may suit exceptionally high risk such as extensive burns or prior full-thickness injury on another surface."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**Persistent heat and moisture at the skin interface favor a low-air-loss support surface for microclimate control.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Alternating pressure air addresses sustained loading, but the residual problem is the warm, moist skin interface.\n\nReference · Hazzard 8e, pp. 682, 684, Wound Healing Society guidelines 2023, section 1.3 and International Pressure Injury Guideline, 4th ed., September 2026 Quick Reference Guide, PDF pp. 15–16, SS8–SS11."
+      }
+    ],
+    "sourceChecked": {
+      "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 46",
+      "locator": "Hazzard 8e, pp. 682, 684, Wound Healing Society guidelines 2023, section 1.3 and International Pressure Injury Guideline, 4th ed., September 2026 Quick Reference Guide, PDF pp. 15–16, SS8–SS11",
+      "outcome": "VERIFIED"
+    }
+  },
+  {
+    "id": "mcq-f26954a7524c4367abb0bb1f",
+    "sourceIndex": 12143,
+    "kind": "practice",
+    "q": "A 73-year-old sedated ventilated man receives vasopressors and becomes hypotensive during full turns. He tolerates small movements and has no cervical restriction. His alternating mattress works correctly, yet a warm area has appeared over the occiput. Which adjustment most directly addresses this change?",
+    "o": [
+      "Resume full lateral turns immediately",
+      "Increase mattress cycling frequency",
+      "Use supported shifts of head position",
+      "Rotate the tube fixation pads"
+    ],
+    "c": 2,
+    "accepted": [
+      2
+    ],
+    "t": "Hazzard",
+    "explanation": "**A local warning sign calls for more frequent small shifts. In a sedated ventilated patient the head needs deliberate offloading when safe.**\n\n**A. Resume full lateral turns immediately.** His pressure still falls during full turns, so smaller movements are safer until circulation stabilizes.\n**B. Increase mattress cycling frequency.** Surface changes cannot fully substitute for repositioning or ensure relief at his occiput.\n**C. Use supported shifts of head position.** He tolerates limited movement, allowing pressure relief at the affected prominence despite instability during full turns.\n**D. Rotate the tube fixation pads.** Shifting securements reduces device pressure, but the threatened site is at the back of the head.\n\nTrap: Increasing mattress cycling frequency leaves uncertainty about local unloading and cannot replace deliberate movement.\n\nReference · Hazzard 8e, pp. 683–684 and International Pressure Injury Guideline, 4th ed., Repositioning, Critically ill individuals, September 2026 Quick Reference Guide, PDF pp. 11–13, 20.",
+    "ref": "Hazzard 8e, pp. 683–684 and International Pressure Injury Guideline, 4th ed., Repositioning, Critically ill individuals, September 2026 Quick Reference Guide, PDF pp. 11–13, 20",
+    "images": [],
+    "topic": 10,
+    "law": false,
+    "chapter": "46",
+    "chapterTitle": "Pressure Injuries",
+    "sourceType": "Hazzard practice",
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Resume full lateral turns immediately.** His pressure still falls during full turns, so smaller movements are safer until circulation stabilizes."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Increase mattress cycling frequency.** Surface changes cannot fully substitute for repositioning or ensure relief at his occiput."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Use supported shifts of head position.** He tolerates limited movement, allowing pressure relief at the affected prominence despite instability during full turns."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Rotate the tube fixation pads.** Shifting securements reduces device pressure, but the threatened site is at the back of the head."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**A local warning sign calls for more frequent small shifts. In a sedated ventilated patient the head needs deliberate offloading when safe.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Increasing mattress cycling frequency leaves uncertainty about local unloading and cannot replace deliberate movement.\n\nReference · Hazzard 8e, pp. 683–684 and International Pressure Injury Guideline, 4th ed., Repositioning, Critically ill individuals, September 2026 Quick Reference Guide, PDF pp. 11–13, 20."
+      }
+    ],
+    "sourceChecked": {
+      "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 46",
+      "locator": "Hazzard 8e, pp. 683–684 and International Pressure Injury Guideline, 4th ed., Repositioning, Critically ill individuals, September 2026 Quick Reference Guide, PDF pp. 11–13, 20",
+      "outcome": "VERIFIED"
+    }
+  },
+  {
+    "id": "mcq-a821435ce27474956736954a",
+    "sourceIndex": 12144,
+    "kind": "practice",
+    "q": "A 78-year-old woman used low-friction bedding while dependent for turns after hip surgery. Her elbows remain intact. She now rolls independently and has slipped twice while rising from the bed edge. Which statement best guides rehabilitation?",
+    "o": [
+      "Intact elbows justify the same setup",
+      "Greater activity changes fall risk",
+      "Elbow protectors redistribute pressure",
+      "Independence strengthens the indication"
+    ],
+    "c": 1,
+    "accepted": [
+      1
+    ],
+    "t": "Hazzard",
+    "explanation": "**New mobility changes the safety balance of low-friction fabrics. Reassess transfer safety as independence returns.**\n\n**A. Intact elbows justify the same setup.** An intact surface suggests friction protection may be adequate, but that observation cannot establish transfer safety.\n**B. Greater activity changes fall risk.** The fabric can reduce rubbing during assisted movement but may increase fall risk as independent mobility returns.\n**C. Elbow protectors redistribute pressure.** Padding can limit surface rubbing but does not relieve direct pressure or address slipping during transfers.\n**D. Independence strengthens the indication.** Low-friction fabrics are particularly considered when patients cannot reposition themselves, whereas she now rolls independently.\n\nTrap: Intact elbows are reassuring about friction, but the fabric now warrants a separate safety check.\n\nReference · Hazzard 8e, pp. 683, 685 and International Pressure Injury Guideline, 4th ed., September 2026 Quick Reference Guide, SK3–SK3.1, PDF p. 9.",
+    "ref": "Hazzard 8e, pp. 683, 685 and International Pressure Injury Guideline, 4th ed., September 2026 Quick Reference Guide, SK3–SK3.1, PDF p. 9",
+    "images": [],
+    "topic": 10,
+    "law": false,
+    "chapter": "46",
+    "chapterTitle": "Pressure Injuries",
+    "sourceType": "Hazzard practice",
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Intact elbows justify the same setup.** An intact surface suggests friction protection may be adequate, but that observation cannot establish transfer safety."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Greater activity changes fall risk.** The fabric can reduce rubbing during assisted movement but may increase fall risk as independent mobility returns."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Elbow protectors redistribute pressure.** Padding can limit surface rubbing but does not relieve direct pressure or address slipping during transfers."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Independence strengthens the indication.** Low-friction fabrics are particularly considered when patients cannot reposition themselves, whereas she now rolls independently."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**New mobility changes the safety balance of low-friction fabrics. Reassess transfer safety as independence returns.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Intact elbows are reassuring about friction, but the fabric now warrants a separate safety check.\n\nReference · Hazzard 8e, pp. 683, 685 and International Pressure Injury Guideline, 4th ed., September 2026 Quick Reference Guide, SK3–SK3.1, PDF p. 9."
+      }
+    ],
+    "sourceChecked": {
+      "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 46",
+      "locator": "Hazzard 8e, pp. 683, 685 and International Pressure Injury Guideline, 4th ed., September 2026 Quick Reference Guide, SK3–SK3.1, PDF p. 9",
       "outcome": "VERIFIED"
     }
   }
