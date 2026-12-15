@@ -359,7 +359,7 @@ Revisit preferences as health evolves, and include surrogates so they grasp **nu
 
 <details class="study-self-check" data-check-key="71s:15"><summary>What belongs in closing a serious-illness conversation (Step 6) and in end-of-life preference discussions beyond resuscitation?</summary>
 
-<strong>Summarize, invite questions, arrange follow-up, reaffirm nonabandonment; explore hospitalization, priorities, and preferred death place</strong> with surrogates so nuances are understood. (<a href="?chapter=71#p1092">p. 1092</a>)
+<strong>Summarize decisions, invite questions, arrange follow-up, and reaffirm nonabandonment</strong> [<a href="?chapter=71#p1092">p. 1092</a>]. <strong>Also explore hospitalization, what matters most near death, and preferred place of death</strong> with surrogates present so nuances are understood [<a href="?chapter=71#p1095">p. 1095</a>].
 
 </details>
 
