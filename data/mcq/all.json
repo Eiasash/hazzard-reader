@@ -488105,20 +488105,20 @@
     "id": "mcq-4de6d9948dbcc3a296da4e47",
     "sourceIndex": 7040,
     "kind": "practice",
-    "q": "A 77-year-old accountant developed abrupt slowing after a large hemispheric infarct confirmed on imaging. At 5 months, motor-free set shifting remains at the 8th percentile. His wife opens pill bottles because of weakness. He selects doses and balances accounts independently with a checklist. Which classification fits?",
+    "q": "A 77-year-old accountant has persistent executive decline 5 months after a large hemispheric infarct. Set shifting is at the 8th percentile. His wife now handles shopping because he walks poorly. Which finding during an adapted shopping task best establishes cognitive dependence?",
     "o": [
-      "Possible vascular mild cognitive impairment",
-      "Probable dementia due to vascular disease",
-      "Preclinical vascular cognitive impairment",
-      "Probable vascular mild cognitive impairment"
+      "Needs correction of duplicate orders",
+      "Consults a written list at every aisle",
+      "Takes longer to compare similar prices",
+      "Relies on assistance to reach shelves"
     ],
-    "c": 3,
+    "c": 0,
     "accepted": [
-      3
+      0
     ],
     "t": "VasCog-2-WSO criteria, JAMA Neurology 2025",
-    "explanation": "**Help due to weakness does not meet the cognitive dependency criterion for dementia. Concordant stroke history and imaging make a vascular cause probable.**\n\n**A. Possible vascular mild cognitive impairment.** This lower level of certainty would fit a clinical syndrome lacking imaging or genetic support, but the extensive infarct is documented.\n**B. Probable dementia due to vascular disease.** Dementia requires loss of independence attributable to cognition, whereas hand weakness explains the help with medication packaging.\n**C. Preclinical vascular cognitive impairment.** An informant has observed a change and testing confirms impairment, excluding the clinically silent category.\n**D. Probable vascular mild cognitive impairment.** The 8th percentile falls within the typical 3rd to 16th percentile range. His checklist compensates for slowing while preserving independent decisions.\n\nTrap: Probable dementia seems plausible when his wife handles the bottles, but she compensates for weakness rather than dosing errors.\n\nReference · VasCog-2-WSO criteria, JAMA Neurology 2025, Boxes 1–3, PDF pp. 4–6.",
-    "ref": "VasCog-2-WSO criteria, JAMA Neurology 2025, Boxes 1–3, PDF pp. 4–6",
+    "explanation": "**Dementia requires loss of independence caused by cognitive impairment. Needing another person to correct purchasing decisions is more informative than help with mobility.**\n\n**A. Needs correction of duplicate orders.** Repeated buying errors requiring another person's intervention reveal a cognitive barrier to independent shopping.\n**B. Consults a written list at every aisle.** A checklist can compensate for reduced executive efficiency while preserving independent decisions.\n**C. Takes longer to compare similar prices.** Extra effort supports acquired decline but does not establish that another person must intervene.\n**D. Relies on assistance to reach shelves.** Help with physical access is distinct from dependence caused by failures of judgment or planning.\n\nTrap: Consulting a list repeatedly may look like dependence, but self-directed compensation can preserve independence.\n\nReference · VasCog-2-WSO criteria, JAMA Neurology 2025, Boxes 1–2, PDF pp. 4–5.",
+    "ref": "VasCog-2-WSO criteria, JAMA Neurology 2025, Boxes 1–2, PDF pp. 4–5",
     "images": [],
     "topic": 6,
     "law": false,
@@ -488128,46 +488128,46 @@
     "bookChapter": "articles",
     "suppliedArticle": true,
     "sourceChecked": {
-      "release": "practice-rewrite-5",
+      "release": "practice-rewrite-agy",
       "route": "practice-rewrite",
       "source": "VasCog-2-WSO criteria",
-      "locator": "VasCog-2-WSO criteria, JAMA Neurology 2025, Boxes 1–3, PDF pp. 4–6",
+      "locator": "VasCog-2-WSO criteria, JAMA Neurology 2025, Boxes 1–2, PDF pp. 4–5",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-15T22:03:55+00:00"
+      "changedAt": "2026-12-15T22:56:39+00:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Possible vascular mild cognitive impairment.** This lower level of certainty would fit a clinical syndrome lacking imaging or genetic support, but the extensive infarct is documented."
+          "body": ". Needs correction of duplicate orders.** Repeated buying errors requiring another person's intervention reveal a cognitive barrier to independent shopping."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Probable dementia due to vascular disease.** Dementia requires loss of independence attributable to cognition, whereas hand weakness explains the help with medication packaging."
+          "body": ". Consults a written list at every aisle.** A checklist can compensate for reduced executive efficiency while preserving independent decisions."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Preclinical vascular cognitive impairment.** An informant has observed a change and testing confirms impairment, excluding the clinically silent category."
+          "body": ". Takes longer to compare similar prices.** Extra effort supports acquired decline but does not establish that another person must intervene."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Probable vascular mild cognitive impairment.** The 8th percentile falls within the typical 3rd to 16th percentile range. His checklist compensates for slowing while preserving independent decisions."
+          "body": ". Relies on assistance to reach shelves.** Help with physical access is distinct from dependence caused by failures of judgment or planning."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Help due to weakness does not meet the cognitive dependency criterion for dementia. Concordant stroke history and imaging make a vascular cause probable.**\n"
+        "text": "**Dementia requires loss of independence caused by cognitive impairment. Needing another person to correct purchasing decisions is more informative than help with mobility.**\n"
       },
       {
         "options": [
@@ -488190,7 +488190,7 @@
         ]
       },
       {
-        "text": "\nTrap: Probable dementia seems plausible when his wife handles the bottles, but she compensates for weakness rather than dosing errors.\n\nReference · VasCog-2-WSO criteria, JAMA Neurology 2025, Boxes 1–3, PDF pp. 4–6."
+        "text": "\nTrap: Consulting a list repeatedly may look like dependence, but self-directed compensation can preserve independence.\n\nReference · VasCog-2-WSO criteria, JAMA Neurology 2025, Boxes 1–2, PDF pp. 4–5."
       }
     ],
     "content_changed": true
@@ -489985,20 +489985,20 @@
     "id": "mcq-4bee25b18e6fe3dde6fca6d6",
     "sourceIndex": 7060,
     "kind": "practice",
-    "q": "A 72-year-old woman remains independent and scores normally across cognitive domains. Her spouse describes new anxiety and apathy persisting 14 months, unrelated to life events. Amyloid imaging is positive. Which statement best describes her numeric clinical stage?",
+    "q": "A 72-year-old in an amyloid imaging study has detectable plaques and normal serial cognitive testing. Her husband reports a new loss of initiative lasting 14 months. She remains independent. What should the clinician clarify before interpreting this as the earliest symptomatic change?",
     "o": [
-      "Loss of initiative fits stage 2",
-      "Normal testing keeps her in stage 1",
-      "Independence favors stage 3",
-      "Her baseline function fits stage 0"
+      "Awareness of memory lapses",
+      "Efficiency of routine banking",
+      "Recent events in her life",
+      "Intensity of plaque binding"
     ],
-    "c": 0,
+    "c": 2,
     "accepted": [
-      0
+      2
     ],
     "t": "Alzheimer’s Association, Revised criteria for diagnosis and staging of Alzheimer’s disease, Alzheimer’s & Dementia 2024",
-    "explanation": "**A recent behavioral change lasting at least 6 months can qualify for clinical stage 2 despite normal testing. Objective cognitive deficits are required from stage 3 onward.**\n\n**A. Loss of initiative fits stage 2.** Her unexplained loss of motivation has persisted 14 months, exceeding the 6-month minimum while daily function remains intact.\n**B. Normal testing keeps her in stage 1.** This stage also requires the absence of recent new symptoms, whereas her spouse reports both apathy and anxiety.\n**C. Independence favors stage 3.** Stage 3 permits preserved independence but requires objectively impaired cognition, which is missing.\n**D. Her baseline function fits stage 0.** Stage 0 requires genetically determined disease with normal biomarkers, whereas amyloid imaging is positive.\n\nTrap: Normal testing can suggest stage 1, but the recent behavioral change excludes that classification.\n\nReference · Alzheimer’s Association, Revised criteria for diagnosis and staging of Alzheimer’s disease, Alzheimer’s & Dementia 2024, sections 5.1–5.2, Table 6.",
-    "ref": "Alzheimer’s Association, Revised criteria for diagnosis and staging of Alzheimer’s disease, Alzheimer’s & Dementia 2024, sections 5.1–5.2, Table 6",
+    "explanation": "**Establish whether life events explain the loss of initiative. Unexplained behavioral change persisting at least 6 months can signal transitional decline despite normal cognition.**\n\n**A. Awareness of memory lapses.** A subjective memory complaint is another route to detecting change, but behavioral symptoms can qualify independently.\n**B. Efficiency of routine banking.** Substantial financial difficulty would suggest greater impairment, but the earliest change can leave daily function intact.\n**C. Recent events in her life.** A clear situational explanation would undermine attribution of the new behavior to transitional decline.\n**D. Intensity of plaque binding.** Amyloid burden informs the biological assessment but cannot explain the circumstances surrounding a behavioral change.\n\nTrap: Asking about memory lapses may uncover additional symptoms, but loss of initiative can be the first manifestation in its own right.\n\nReference · Alzheimer’s Association, Revised criteria for diagnosis and staging of Alzheimer’s disease, Alzheimer’s & Dementia 2024, sections 4.3 and 5.1, Table 6.",
+    "ref": "Alzheimer’s Association, Revised criteria for diagnosis and staging of Alzheimer’s disease, Alzheimer’s & Dementia 2024, sections 4.3 and 5.1, Table 6",
     "images": [],
     "topic": 6,
     "law": false,
@@ -490008,46 +490008,46 @@
     "bookChapter": "articles",
     "suppliedArticle": true,
     "sourceChecked": {
-      "release": "practice-rewrite-6",
+      "release": "practice-rewrite-agy",
       "route": "practice-rewrite",
       "source": "Alzheimer’s Association",
-      "locator": "Alzheimer’s Association, Revised criteria for diagnosis and staging of Alzheimer’s disease, Alzheimer’s & Dementia 2024, sections 5.1–5.2, Table 6",
+      "locator": "Alzheimer’s Association, Revised criteria for diagnosis and staging of Alzheimer’s disease, Alzheimer’s & Dementia 2024, sections 4.3 and 5.1, Table 6",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-15T22:11:46+00:00"
+      "changedAt": "2026-12-15T22:56:39+00:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Loss of initiative fits stage 2.** Her unexplained loss of motivation has persisted 14 months, exceeding the 6-month minimum while daily function remains intact."
+          "body": ". Awareness of memory lapses.** A subjective memory complaint is another route to detecting change, but behavioral symptoms can qualify independently."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Normal testing keeps her in stage 1.** This stage also requires the absence of recent new symptoms, whereas her spouse reports both apathy and anxiety."
+          "body": ". Efficiency of routine banking.** Substantial financial difficulty would suggest greater impairment, but the earliest change can leave daily function intact."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Independence favors stage 3.** Stage 3 permits preserved independence but requires objectively impaired cognition, which is missing."
+          "body": ". Recent events in her life.** A clear situational explanation would undermine attribution of the new behavior to transitional decline."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Her baseline function fits stage 0.** Stage 0 requires genetically determined disease with normal biomarkers, whereas amyloid imaging is positive."
+          "body": ". Intensity of plaque binding.** Amyloid burden informs the biological assessment but cannot explain the circumstances surrounding a behavioral change."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**A recent behavioral change lasting at least 6 months can qualify for clinical stage 2 despite normal testing. Objective cognitive deficits are required from stage 3 onward.**\n"
+        "text": "**Establish whether life events explain the loss of initiative. Unexplained behavioral change persisting at least 6 months can signal transitional decline despite normal cognition.**\n"
       },
       {
         "options": [
@@ -490070,7 +490070,7 @@
         ]
       },
       {
-        "text": "\nTrap: Normal testing can suggest stage 1, but the recent behavioral change excludes that classification.\n\nReference · Alzheimer’s Association, Revised criteria for diagnosis and staging of Alzheimer’s disease, Alzheimer’s & Dementia 2024, sections 5.1–5.2, Table 6."
+        "text": "\nTrap: Asking about memory lapses may uncover additional symptoms, but loss of initiative can be the first manifestation in its own right.\n\nReference · Alzheimer’s Association, Revised criteria for diagnosis and staging of Alzheimer’s disease, Alzheimer’s & Dementia 2024, sections 4.3 and 5.1, Table 6."
       }
     ],
     "content_changed": true
@@ -490079,20 +490079,20 @@
     "id": "mcq-36fa4436b87c178525feedb0",
     "sourceIndex": 7061,
     "kind": "practice",
-    "q": "A 73-year-old man with impaired language has surrendered banking after repeated errors but still manages all self-care. Amyloid imaging is strongly positive. Tau imaging shows moderate neocortical uptake extending into lateral temporal and inferior parietal regions. Which integrated stage should the team document?",
+    "q": "A 73-year-old with progressive language impairment and old cerebral infarcts now needs help with correspondence. Amyloid imaging is positive. His family asks whether Alzheimer disease is a major driver of his decline alongside vascular injury. Which additional finding would most strengthen that attribution?",
     "o": [
-      "Clinical 3, biological C",
-      "Clinical 4, biological D",
-      "Clinical 3, biological D",
-      "Clinical 4, biological C"
+      "Intense amyloid tracer binding",
+      "Pronounced cortical atrophy",
+      "Multiple strategic infarcts",
+      "Extensive neocortical tau"
     ],
     "c": 3,
     "accepted": [
       3
     ],
     "t": "Alzheimer’s Association, Revised criteria for diagnosis and staging of Alzheimer’s disease, Alzheimer’s & Dementia 2024",
-    "explanation": "**Dependence in banking with intact self-care indicates clinical stage 4. Moderate neocortical tau uptake establishes biological stage C.**\n\n**A. Clinical 3, biological C.** The imaging fits, but stage 3 requires that he still complete complex activities independently, even if slowly.\n**B. Clinical 4, biological D.** Amyloid is classified as present or absent regardless of intensity. Stage D requires high neocortical tau uptake.\n**C. Clinical 3, biological D.** He no longer manages his finances independently. His moderate neocortical tau uptake also falls short of the high range.\n**D. Clinical 4, biological C.** Taking over a complex daily activity establishes mild functional dependence. Moderate neocortical tau uptake provides the biological category.\n\nTrap: Clinical 3 with biological C matches his imaging, but the loss of independent banking takes him past that clinical boundary.\n\nReference · Alzheimer’s Association, Revised criteria for diagnosis and staging of Alzheimer’s disease, Alzheimer’s & Dementia 2024, Tables 3, 6 and 7.",
-    "ref": "Alzheimer’s Association, Revised criteria for diagnosis and staging of Alzheimer’s disease, Alzheimer’s & Dementia 2024, Tables 3, 6 and 7",
+    "explanation": "**Extensive cortical tau deposition increases the likelihood that Alzheimer pathology is driving current symptoms even when cerebrovascular injury coexists.**\n\n**A. Intense amyloid tracer binding.** Amyloid confirms the pathology but its intensity tracks current clinical impairment less closely than tau distribution.\n**B. Pronounced cortical atrophy.** Atrophy reflects tissue loss that can also arise from ischemic damage or other neurodegenerative diseases.\n**C. Multiple strategic infarcts.** The infarcts document another source of impairment and strengthen the evidence for a vascular contribution.\n**D. Extensive neocortical tau.** The distribution and magnitude of tau deposition correlate closely with clinical impairment and neurodegeneration.\n\nTrap: Intense amyloid tracer binding is compelling evidence of plaques, but neocortical tau better informs attribution of current disability.\n\nReference · Alzheimer’s Association, Revised criteria for diagnosis and staging of Alzheimer’s disease, Alzheimer’s & Dementia 2024, sections 3.6, 4.3, 7.1 and 8.",
+    "ref": "Alzheimer’s Association, Revised criteria for diagnosis and staging of Alzheimer’s disease, Alzheimer’s & Dementia 2024, sections 3.6, 4.3, 7.1 and 8",
     "images": [],
     "topic": 6,
     "law": false,
@@ -490102,46 +490102,46 @@
     "bookChapter": "articles",
     "suppliedArticle": true,
     "sourceChecked": {
-      "release": "practice-rewrite-6",
+      "release": "practice-rewrite-agy",
       "route": "practice-rewrite",
       "source": "Alzheimer’s Association",
-      "locator": "Alzheimer’s Association, Revised criteria for diagnosis and staging of Alzheimer’s disease, Alzheimer’s & Dementia 2024, Tables 3, 6 and 7",
+      "locator": "Alzheimer’s Association, Revised criteria for diagnosis and staging of Alzheimer’s disease, Alzheimer’s & Dementia 2024, sections 3.6, 4.3, 7.1 and 8",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-15T22:11:46+00:00"
+      "changedAt": "2026-12-15T22:56:39+00:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Clinical 3, biological C.** The imaging fits, but stage 3 requires that he still complete complex activities independently, even if slowly."
+          "body": ". Intense amyloid tracer binding.** Amyloid confirms the pathology but its intensity tracks current clinical impairment less closely than tau distribution."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Clinical 4, biological D.** Amyloid is classified as present or absent regardless of intensity. Stage D requires high neocortical tau uptake."
+          "body": ". Pronounced cortical atrophy.** Atrophy reflects tissue loss that can also arise from ischemic damage or other neurodegenerative diseases."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Clinical 3, biological D.** He no longer manages his finances independently. His moderate neocortical tau uptake also falls short of the high range."
+          "body": ". Multiple strategic infarcts.** The infarcts document another source of impairment and strengthen the evidence for a vascular contribution."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Clinical 4, biological C.** Taking over a complex daily activity establishes mild functional dependence. Moderate neocortical tau uptake provides the biological category."
+          "body": ". Extensive neocortical tau.** The distribution and magnitude of tau deposition correlate closely with clinical impairment and neurodegeneration."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Dependence in banking with intact self-care indicates clinical stage 4. Moderate neocortical tau uptake establishes biological stage C.**\n"
+        "text": "**Extensive cortical tau deposition increases the likelihood that Alzheimer pathology is driving current symptoms even when cerebrovascular injury coexists.**\n"
       },
       {
         "options": [
@@ -490164,7 +490164,7 @@
         ]
       },
       {
-        "text": "\nTrap: Clinical 3 with biological C matches his imaging, but the loss of independent banking takes him past that clinical boundary.\n\nReference · Alzheimer’s Association, Revised criteria for diagnosis and staging of Alzheimer’s disease, Alzheimer’s & Dementia 2024, Tables 3, 6 and 7."
+        "text": "\nTrap: Intense amyloid tracer binding is compelling evidence of plaques, but neocortical tau better informs attribution of current disability.\n\nReference · Alzheimer’s Association, Revised criteria for diagnosis and staging of Alzheimer’s disease, Alzheimer’s & Dementia 2024, sections 3.6, 4.3, 7.1 and 8."
       }
     ],
     "content_changed": true
@@ -490831,20 +490831,20 @@
     "id": "mcq-2d12f304278b7cb3f4bc7930",
     "sourceIndex": 7069,
     "kind": "practice",
-    "q": "After 18 months of antibody therapy a 74-year-old woman’s amyloid scan abruptly becomes negative despite persistent cortical tau. Ventricular enlargement and whole-brain atrophy accelerate, while hippocampal size varies little and cognitive decline slows. Which statement best interprets these findings?",
+    "q": "A 74-year-old with early Alzheimer disease has received anti-amyloid treatment for 18 months. Her amyloid scan has become negative, cortical tau persists and cognition declines more slowly. Ventricular enlargement has accelerated during rapid plaque removal. Which conclusion should guide counseling?",
     "o": [
-      "Current scans suggest isolated tauopathy",
-      "Ventricular growth grades neuronal loss",
-      "Plaque changes confound volume trends",
-      "Stable hippocampi imply global sparing"
+      "An isolated tau disorder now fits",
+      "The underlying disease remains active",
+      "Neuronal loss has accelerated",
+      "Biological remission explains the scan"
     ],
-    "c": 2,
+    "c": 1,
     "accepted": [
-      2
+      1
     ],
     "t": "Alzheimer’s Association, Revised criteria for diagnosis and staging of Alzheimer’s disease, Alzheimer’s & Dementia 2024",
-    "explanation": "**Treatment-related amyloid clearance can leave active disease. Abrupt plaque changes limit use of whole-brain volume loss as a measure of neuronal degeneration.**\n\n**A. Current scans suggest isolated tauopathy.** The usual staging sequence cannot be reapplied after therapy has removed previously detectable amyloid.\n**B. Ventricular growth grades neuronal loss.** Abrupt loss of plaques limits interpretation of the ventricular trajectory as a measure of neurodegeneration.\n**C. Plaque changes confound volume trends.** Either mechanism can contribute to volume loss during treatment, weakening the inference that faster atrophy means faster neurodegeneration.\n**D. Stable hippocampi imply global sparing.** The hippocampus appears relatively spared from this treatment-associated volume change, so it need not reflect the whole brain.\n\nTrap: Ventricular enlargement can accelerate during successful antibody therapy, complicating its use as a direct marker of worsening disease.\n\nReference · Alzheimer’s Association, Revised criteria for diagnosis and staging of Alzheimer’s disease, Alzheimer’s & Dementia 2024, Section 9, Treatment effects, pp. 5143–5169.",
-    "ref": "Alzheimer’s Association, Revised criteria for diagnosis and staging of Alzheimer’s disease, Alzheimer’s & Dementia 2024, Section 9, Treatment effects, pp. 5143–5169",
+    "explanation": "**Retain the Alzheimer diagnosis after treatment-related amyloid clearance. Rapid plaque loss confounds the use of brain volume to estimate neuronal loss.**\n\n**A. An isolated tau disorder now fits.** The apparent mismatch follows deliberate amyloid removal, so untreated disease patterns cannot be applied directly.\n**B. The underlying disease remains active.** Antibody treatment can reduce amyloid below detection while the underlying disease process continues.\n**C. Neuronal loss has accelerated.** Rapid plaque removal or associated fluid shifts can enlarge the ventricles without establishing faster neuronal degeneration.\n**D. Biological remission explains the scan.** Loss of detectable amyloid shows a treatment effect but does not establish eradication of disease.\n\nTrap: Accelerated neuronal loss is tempting from the ventricular change, but shifts in fluid and plaque volume can alter the scan.\n\nReference · Alzheimer’s Association, Revised criteria for diagnosis and staging of Alzheimer’s disease, Alzheimer’s & Dementia 2024, section 9, Treatment effects.",
+    "ref": "Alzheimer’s Association, Revised criteria for diagnosis and staging of Alzheimer’s disease, Alzheimer’s & Dementia 2024, section 9, Treatment effects",
     "images": [],
     "topic": 6,
     "law": false,
@@ -490854,46 +490854,46 @@
     "bookChapter": "articles",
     "suppliedArticle": true,
     "sourceChecked": {
-      "release": "practice-rewrite-6",
+      "release": "practice-rewrite-agy",
       "route": "practice-rewrite",
       "source": "Alzheimer’s Association",
-      "locator": "Alzheimer’s Association, Revised criteria for diagnosis and staging of Alzheimer’s disease, Alzheimer’s & Dementia 2024, Section 9, Treatment effects, pp. 5143–5169",
+      "locator": "Alzheimer’s Association, Revised criteria for diagnosis and staging of Alzheimer’s disease, Alzheimer’s & Dementia 2024, section 9, Treatment effects",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-15T22:11:46+00:00"
+      "changedAt": "2026-12-15T22:56:39+00:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Current scans suggest isolated tauopathy.** The usual staging sequence cannot be reapplied after therapy has removed previously detectable amyloid."
+          "body": ". An isolated tau disorder now fits.** The apparent mismatch follows deliberate amyloid removal, so untreated disease patterns cannot be applied directly."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Ventricular growth grades neuronal loss.** Abrupt loss of plaques limits interpretation of the ventricular trajectory as a measure of neurodegeneration."
+          "body": ". The underlying disease remains active.** Antibody treatment can reduce amyloid below detection while the underlying disease process continues."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Plaque changes confound volume trends.** Either mechanism can contribute to volume loss during treatment, weakening the inference that faster atrophy means faster neurodegeneration."
+          "body": ". Neuronal loss has accelerated.** Rapid plaque removal or associated fluid shifts can enlarge the ventricles without establishing faster neuronal degeneration."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Stable hippocampi imply global sparing.** The hippocampus appears relatively spared from this treatment-associated volume change, so it need not reflect the whole brain."
+          "body": ". Biological remission explains the scan.** Loss of detectable amyloid shows a treatment effect but does not establish eradication of disease."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Treatment-related amyloid clearance can leave active disease. Abrupt plaque changes limit use of whole-brain volume loss as a measure of neuronal degeneration.**\n"
+        "text": "**Retain the Alzheimer diagnosis after treatment-related amyloid clearance. Rapid plaque loss confounds the use of brain volume to estimate neuronal loss.**\n"
       },
       {
         "options": [
@@ -490916,7 +490916,7 @@
         ]
       },
       {
-        "text": "\nTrap: Ventricular enlargement can accelerate during successful antibody therapy, complicating its use as a direct marker of worsening disease.\n\nReference · Alzheimer’s Association, Revised criteria for diagnosis and staging of Alzheimer’s disease, Alzheimer’s & Dementia 2024, Section 9, Treatment effects, pp. 5143–5169."
+        "text": "\nTrap: Accelerated neuronal loss is tempting from the ventricular change, but shifts in fluid and plaque volume can alter the scan.\n\nReference · Alzheimer’s Association, Revised criteria for diagnosis and staging of Alzheimer’s disease, Alzheimer’s & Dementia 2024, section 9, Treatment effects."
       }
     ],
     "content_changed": true
@@ -492291,20 +492291,20 @@
     "id": "mcq-d0f16c346bd60cca46f1f29f",
     "sourceIndex": 7085,
     "kind": "practice",
-    "q": "A 78-year-old man with vascular disease and bilateral hearing loss attends audiology. Otoscopy is normal and his four-frequency average is 43 decibels. He belongs to a group at elevated risk of cognitive decline. In a comparable trial subgroup the average cognitive score fell by 0.402 standard deviations with health education and 0.211 with hearing rehabilitation over 3 years. Which interpretation belongs in counseling?",
+    "q": "A 78-year-old with mild cognitive impairment and gradual bilateral sensorineural loss has similar four-frequency averages. His left ear is 15 decibels worse at 4000 hertz and 20 worse at 8000 hertz. Otoscopy and cranial nerve examination are normal. Which investigation addresses the discrepancy?",
     "o": [
-      "About 48% fewer cases of dementia in this subgroup",
-      "A 0.211-unit benefit across the entire trial population",
-      "About 48% less decline in higher-risk participants",
-      "About 52% less decline in higher-risk participants"
+      "Bone conduction testing",
+      "Central auditory assessment",
+      "Magnetic resonance imaging",
+      "Serial home hearing averages"
     ],
     "c": 2,
     "accepted": [
       2
     ],
     "t": "Lin, Age-Related Hearing Loss, New England Journal of Medicine 2024",
-    "explanation": "**The difference represents about 48% less cognitive decline over 3 years in the higher-risk subgroup.**\n\n**A. About 48% fewer cases of dementia in this subgroup.** The values measure change in cognitive scores, while effects on dementia incidence require longer study.\n**B. A 0.211-unit benefit across the entire trial population.** The 0.211 figure is the decline in the treated higher-risk group. The full trial did not show a benefit over 3 years.\n**C. About 48% less decline in higher-risk participants.** The decline of 0.211 is a little over half the control decline of 0.402, leaving a relative reduction of about 48%.\n**D. About 52% less decline in higher-risk participants.** The treated group experienced about 52% of the control decline, so this is the fraction remaining.\n\nTrap: About 52% less decline confuses the fraction remaining with the reduction from the control value.\n\nReference · Lin, Age-Related Hearing Loss, New England Journal of Medicine 2024, Management, PDF p. 7.",
-    "ref": "Lin, Age-Related Hearing Loss, New England Journal of Medicine 2024, Management, PDF p. 7",
+    "explanation": "**Asymmetric hearing loss merits investigation despite similar averages. Differences of at least 15 decibels at two adjacent test frequencies warrant considering magnetic resonance imaging.**\n\n**A. Bone conduction testing.** This helps distinguish conductive from sensorineural loss, but his sensorineural deficit is already established.\n**B. Central auditory assessment.** Cognitive impairment can hinder decoding of speech, but it does not resolve the concern raised by asymmetric pure-tone thresholds.\n**C. Magnetic resonance imaging.** The differences at 4000 and 8000 hertz meet the criterion for imaging the internal auditory canals even without localizing signs.\n**D. Serial home hearing averages.** The four-frequency average ends at 4000 hertz, so tracking it misses the second abnormal frequency.\n\nTrap: Home hearing averages appear reassuring precisely because the 8000-hertz difference falls outside the calculation.\n\nReference · Lin, Age-Related Hearing Loss, New England Journal of Medicine 2024, Evaluation and Table 1, pp. 1506–1508 and NICE NG98, recommendation 1.3.2.",
+    "ref": "Lin, Age-Related Hearing Loss, New England Journal of Medicine 2024, Evaluation and Table 1, pp. 1506–1508 and NICE NG98, recommendation 1.3.2",
     "images": [],
     "topic": 37,
     "law": false,
@@ -492314,43 +492314,46 @@
     "bookChapter": "articles",
     "suppliedArticle": true,
     "sourceChecked": {
-      "source": "Lin, Age-Related Hearing Loss, New England Journal of Medicine 2024",
-      "locator": "Management, PDF p. 7",
-      "outcome": "VERIFIED"
+      "release": "practice-rewrite-agy",
+      "route": "practice-rewrite",
+      "source": "Lin",
+      "locator": "Lin, Age-Related Hearing Loss, New England Journal of Medicine 2024, Evaluation and Table 1, pp. 1506–1508 and NICE NG98, recommendation 1.3.2",
+      "outcome": "VERIFIED",
+      "changedAt": "2026-12-15T22:56:39+00:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". About 48% fewer cases of dementia in this subgroup.** The values measure change in cognitive scores, while effects on dementia incidence require longer study."
+          "body": ". Bone conduction testing.** This helps distinguish conductive from sensorineural loss, but his sensorineural deficit is already established."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". A 0.211-unit benefit across the entire trial population.** The 0.211 figure is the decline in the treated higher-risk group. The full trial did not show a benefit over 3 years."
+          "body": ". Central auditory assessment.** Cognitive impairment can hinder decoding of speech, but it does not resolve the concern raised by asymmetric pure-tone thresholds."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". About 48% less decline in higher-risk participants.** The decline of 0.211 is a little over half the control decline of 0.402, leaving a relative reduction of about 48%."
+          "body": ". Magnetic resonance imaging.** The differences at 4000 and 8000 hertz meet the criterion for imaging the internal auditory canals even without localizing signs."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". About 52% less decline in higher-risk participants.** The treated group experienced about 52% of the control decline, so this is the fraction remaining."
+          "body": ". Serial home hearing averages.** The four-frequency average ends at 4000 hertz, so tracking it misses the second abnormal frequency."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**The difference represents about 48% less cognitive decline over 3 years in the higher-risk subgroup.**\n"
+        "text": "**Asymmetric hearing loss merits investigation despite similar averages. Differences of at least 15 decibels at two adjacent test frequencies warrant considering magnetic resonance imaging.**\n"
       },
       {
         "options": [
@@ -492373,9 +492376,10 @@
         ]
       },
       {
-        "text": "\nTrap: About 52% less decline confuses the fraction remaining with the reduction from the control value.\n\nReference · Lin, Age-Related Hearing Loss, New England Journal of Medicine 2024, Management, PDF p. 7."
+        "text": "\nTrap: Home hearing averages appear reassuring precisely because the 8000-hertz difference falls outside the calculation.\n\nReference · Lin, Age-Related Hearing Loss, New England Journal of Medicine 2024, Evaluation and Table 1, pp. 1506–1508 and NICE NG98, recommendation 1.3.2."
       }
-    ]
+    ],
+    "content_changed": true
   },
   {
     "id": "mcq-767b6cb8ed985f14991976d5",
@@ -494189,20 +494193,20 @@
     "id": "mcq-3543840e328e2cd5c3b73618",
     "sourceIndex": 7106,
     "kind": "practice",
-    "q": "A 74-year-old man with type 2 diabetes and painful hand arthritis asks to reduce his injection burden. At the clinic he draws up insulin correctly but with difficulty. He takes glargine each morning and aspart with breakfast and dinner, 10 and 14 units respectively. His fasting values are 112 to 138 mg/dL. A suitable noninsulin agent will be added. Which initial breakfast and dinner doses of aspart best fit the simplification algorithm?",
+    "q": "A 74-year-old with type 2 diabetes and disabling hand arthritis uses morning glargine and 10 units of aspart with dinner. Fasting glucose ranges from 110 to 135 mg/dL. A suitable noninsulin drug is being added to reduce injections. Which initial change fits?",
     "o": [
-      "Breakfast 0 units, dinner 7 units",
-      "Breakfast 0 units, dinner 0 units",
-      "Breakfast 5 units, dinner 7 units",
-      "Breakfast 10 units, dinner 7 units"
+      "Halve the aspart dose",
+      "Reduce basal coverage",
+      "Use bedtime corrections",
+      "Stop the meal bolus"
     ],
-    "c": 0,
+    "c": 3,
     "accepted": [
-      0
+      3
     ],
     "t": "American Diabetes Association, Older Adults, Diabetes Care 2026",
-    "explanation": "**Stop a mealtime dose of 10 units or less when adding noninsulin treatment. Halve the larger dinner dose to 7 units as noninsulin treatment starts.**\n\n**A. Breakfast 0 units, dinner 7 units.** Adding noninsulin therapy allows the 10-unit breakfast injection to stop. Halving the 14-unit dinner dose leaves 7 units.\n**B. Breakfast 0 units, dinner 0 units.** The 14-unit dinner dose requires an initial 50% reduction and further tapering as replacement therapy increases.\n**C. Breakfast 5 units, dinner 7 units.** Halving both injections treats a dose of exactly 10 units as if it exceeded the cutoff.\n**D. Breakfast 10 units, dinner 7 units.** Keeping the full breakfast dose misses the opportunity to remove that injection when adding the alternative agent.\n\nTrap: Breakfast 5 units appears cautious, but the reduction branch starts above 10 units per injection.\n\nReference · American Diabetes Association, Older Adults, Diabetes Care 2026, Figure 13.3, PDF p. 13.",
-    "ref": "American Diabetes Association, Older Adults, Diabetes Care 2026, Figure 13.3, PDF p. 13",
+    "explanation": "**A mealtime dose of 10 units is at the cutoff for discontinuation during simplification. The new noninsulin agent replaces that injection.**\n\n**A. Halve the aspart dose.** A reduction of 50% is used for larger mealtime doses. That approach starts above 10 units per injection.\n**B. Reduce basal coverage.** His fasting readings are within the 90 to 150 mg/dL range, with no low fasting pattern to prompt reduction.\n**C. Use bedtime corrections.** Rapid-acting insulin at bedtime is inappropriate during simplification even if meal dosing is inconvenient.\n**D. Stop the meal bolus.** The dose permits withdrawal of prandial insulin when the replacement agent is introduced.\n\nTrap: Halving aspart seems conservative, but a dose of exactly 10 units can be stopped when replacement therapy starts.\n\nReference · American Diabetes Association, Older Adults, Diabetes Care 2026, PDF p. 13.",
+    "ref": "American Diabetes Association, Older Adults, Diabetes Care 2026, PDF p. 13",
     "images": [],
     "topic": 22,
     "law": false,
@@ -494212,43 +494216,46 @@
     "bookChapter": "articles",
     "suppliedArticle": true,
     "sourceChecked": {
-      "source": "American Diabetes Association, Older Adults, Diabetes Care 2026",
-      "locator": "Figure 13.3, PDF p. 13",
-      "outcome": "VERIFIED"
+      "release": "practice-rewrite-agy",
+      "route": "practice-rewrite",
+      "source": "American Diabetes Association",
+      "locator": "American Diabetes Association, Older Adults, Diabetes Care 2026, PDF p. 13",
+      "outcome": "VERIFIED",
+      "changedAt": "2026-12-15T22:56:39+00:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Breakfast 0 units, dinner 7 units.** Adding noninsulin therapy allows the 10-unit breakfast injection to stop. Halving the 14-unit dinner dose leaves 7 units."
+          "body": ". Halve the aspart dose.** A reduction of 50% is used for larger mealtime doses. That approach starts above 10 units per injection."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Breakfast 0 units, dinner 0 units.** The 14-unit dinner dose requires an initial 50% reduction and further tapering as replacement therapy increases."
+          "body": ". Reduce basal coverage.** His fasting readings are within the 90 to 150 mg/dL range, with no low fasting pattern to prompt reduction."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Breakfast 5 units, dinner 7 units.** Halving both injections treats a dose of exactly 10 units as if it exceeded the cutoff."
+          "body": ". Use bedtime corrections.** Rapid-acting insulin at bedtime is inappropriate during simplification even if meal dosing is inconvenient."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Breakfast 10 units, dinner 7 units.** Keeping the full breakfast dose misses the opportunity to remove that injection when adding the alternative agent."
+          "body": ". Stop the meal bolus.** The dose permits withdrawal of prandial insulin when the replacement agent is introduced."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Stop a mealtime dose of 10 units or less when adding noninsulin treatment. Halve the larger dinner dose to 7 units as noninsulin treatment starts.**\n"
+        "text": "**A mealtime dose of 10 units is at the cutoff for discontinuation during simplification. The new noninsulin agent replaces that injection.**\n"
       },
       {
         "options": [
@@ -494271,9 +494278,10 @@
         ]
       },
       {
-        "text": "\nTrap: Breakfast 5 units appears cautious, but the reduction branch starts above 10 units per injection.\n\nReference · American Diabetes Association, Older Adults, Diabetes Care 2026, Figure 13.3, PDF p. 13."
+        "text": "\nTrap: Halving aspart seems conservative, but a dose of exactly 10 units can be stopped when replacement therapy starts.\n\nReference · American Diabetes Association, Older Adults, Diabetes Care 2026, PDF p. 13."
       }
-    ]
+    ],
+    "content_changed": true
   },
   {
     "id": "mcq-0147c39573ff333a2a38b385",
@@ -494459,20 +494467,20 @@
     "id": "mcq-2a98558ad5630e49964afd55",
     "sourceIndex": 7109,
     "kind": "practice",
-    "q": "A 79-year-old woman weighing 70 kg attends a nutrition clinic with type 2 diabetes and a body mass index of 28 kg/m². Her Clinical Frailty Scale score is 6, grip strength is falling and she has trouble rising from a chair. She eats about 42 g of protein daily. Renal function is normal. Which initial goal best integrates her nutritional and functional findings?",
+    "q": "A 79-year-old with type 2 diabetes and a body mass index of 29 kg/m² now needs help dressing and rising from a chair. Grip dynamometry shows decline. She consumes 0.9 g/kg of protein daily and can exercise under supervision. Which outcome should guide her lifestyle program?",
     "o": [
-      "At least 56 g daily plus resistance training",
-      "Maintain 42 g daily plus resistance training",
-      "At least 56 g daily plus 7% weight loss",
-      "Increase to 105 g daily for tighter glycemia"
+      "Greater muscle strength",
+      "Lower body weight",
+      "Increased dietary satiety",
+      "Tighter glucose control"
     ],
     "c": 0,
     "accepted": [
       0
     ],
     "t": "American Diabetes Association, Older Adults, Diabetes Care 2026",
-    "explanation": "**At 70 kg the minimum daily protein intake is 56 g. The primary aim in frailty is improved function.**\n\n**A. At least 56 g daily plus resistance training.** At 0.8 g/kg, her minimum is 56 g daily. Combining protein with resistance work supports muscle mass and strength.\n**B. Maintain 42 g daily plus resistance training.** Her current 42 g daily falls below the 0.8 g/kg minimum even though the exercise component is appropriate.\n**C. At least 56 g daily plus 7% weight loss.** The 5% to 7% weight-loss option fits selected adults with excess weight who can exercise safely. Her frailty shifts the primary aim to improving function.\n**D. Increase to 105 g daily for tighter glycemia.** A higher individualized amount can have other uses, but additional protein has no established glycemic advantage.\n\nTrap: Targeting weight loss on the basis of excess weight alone applies evidence from nonfrail older adults to a patient with functional decline.\n\nReference · American Diabetes Association, Older Adults, Diabetes Care 2026, Recommendations 13.11a, 13.11b and 13.12, PDF p. 9.",
-    "ref": "American Diabetes Association, Older Adults, Diabetes Care 2026, Recommendations 13.11a, 13.11b and 13.12, PDF p. 9",
+    "explanation": "**Frailty shifts the primary goal to better physical function. Protein intake already exceeds the minimum of 0.8 g/kg daily but may need individual adjustment for recovery.**\n\n**A. Greater muscle strength.** Protein support combined with resistance exercise targets the loss of strength now limiting daily activities.\n**B. Lower body weight.** Intentional weight reduction is appropriate for selected nonfrail adults with overweight, whereas her loss of independence argues against that priority.\n**C. Increased dietary satiety.** A higher protein intake can increase satiety, but appetite control does not address her functional decline.\n**D. Tighter glucose control.** Increasing protein beyond general recommendations has no established glycemic advantage to justify that as the main goal.\n\nTrap: Lower body weight is tempting because she can exercise despite excess weight. Frailty changes the aim to restoring function.\n\nReference · American Diabetes Association, Older Adults, Diabetes Care 2026, PDF p. 9.",
+    "ref": "American Diabetes Association, Older Adults, Diabetes Care 2026, PDF p. 9",
     "images": [],
     "topic": 22,
     "law": false,
@@ -494482,43 +494490,46 @@
     "bookChapter": "articles",
     "suppliedArticle": true,
     "sourceChecked": {
-      "source": "American Diabetes Association, Older Adults, Diabetes Care 2026",
-      "locator": "Recommendations 13.11a, 13.11b and 13.12, PDF p. 9",
-      "outcome": "VERIFIED"
+      "release": "practice-rewrite-agy",
+      "route": "practice-rewrite",
+      "source": "American Diabetes Association",
+      "locator": "American Diabetes Association, Older Adults, Diabetes Care 2026, PDF p. 9",
+      "outcome": "VERIFIED",
+      "changedAt": "2026-12-15T22:56:39+00:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". At least 56 g daily plus resistance training.** At 0.8 g/kg, her minimum is 56 g daily. Combining protein with resistance work supports muscle mass and strength."
+          "body": ". Greater muscle strength.** Protein support combined with resistance exercise targets the loss of strength now limiting daily activities."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Maintain 42 g daily plus resistance training.** Her current 42 g daily falls below the 0.8 g/kg minimum even though the exercise component is appropriate."
+          "body": ". Lower body weight.** Intentional weight reduction is appropriate for selected nonfrail adults with overweight, whereas her loss of independence argues against that priority."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". At least 56 g daily plus 7% weight loss.** The 5% to 7% weight-loss option fits selected adults with excess weight who can exercise safely. Her frailty shifts the primary aim to improving function."
+          "body": ". Increased dietary satiety.** A higher protein intake can increase satiety, but appetite control does not address her functional decline."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Increase to 105 g daily for tighter glycemia.** A higher individualized amount can have other uses, but additional protein has no established glycemic advantage."
+          "body": ". Tighter glucose control.** Increasing protein beyond general recommendations has no established glycemic advantage to justify that as the main goal."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**At 70 kg the minimum daily protein intake is 56 g. The primary aim in frailty is improved function.**\n"
+        "text": "**Frailty shifts the primary goal to better physical function. Protein intake already exceeds the minimum of 0.8 g/kg daily but may need individual adjustment for recovery.**\n"
       },
       {
         "options": [
@@ -494541,9 +494552,10 @@
         ]
       },
       {
-        "text": "\nTrap: Targeting weight loss on the basis of excess weight alone applies evidence from nonfrail older adults to a patient with functional decline.\n\nReference · American Diabetes Association, Older Adults, Diabetes Care 2026, Recommendations 13.11a, 13.11b and 13.12, PDF p. 9."
+        "text": "\nTrap: Lower body weight is tempting because she can exercise despite excess weight. Frailty changes the aim to restoring function.\n\nReference · American Diabetes Association, Older Adults, Diabetes Care 2026, PDF p. 9."
       }
-    ]
+    ],
+    "content_changed": true
   },
   {
     "id": "mcq-62349cbe16a19eb0ff21199d",
@@ -496447,20 +496459,20 @@
     "id": "mcq-03f6dd740e3e68a98e2bbca4",
     "sourceIndex": 7131,
     "kind": "practice",
-    "q": "A 76-year-old man with a displaced femoral-neck fracture reaches theatre 5 hours after admission. His examination is stable after analgesia. In discussing his course, the team compares the 60-patient pilot of accelerated surgery with the larger observational analysis of mortality. The pilot targeted surgery within 6 hours of admission and reported major complications in 30% versus 47%, with a hazard ratio of 0.60 and a 95% confidence interval of 0.26 to 1.39. The observational comparison found an adjusted mortality risk ratio of 0.81 for surgery within 24 hours. Which interpretation is justified for the narrower timing window that he meets?",
+    "q": "A 76-year-old is recovering after fixation of an intertrochanteric fragility fracture. Osteoporosis was documented before the fall but remains untreated. Renal function and calcium are normal. He asks whether to wait for radiographic union before starting medication. Which statement best guides care?",
     "o": [
-      "A 17-point absolute difference with uncertain benefit",
-      "A 40-point absolute difference with uncertain benefit",
-      "A significant 17% relative reduction in complications",
-      "A significant 19% reduction in the risk of death"
+      "Use supplements until union",
+      "Reassess after gait recovery",
+      "Classify it as an atypical fracture",
+      "Begin a bisphosphonate promptly"
     ],
-    "c": 0,
+    "c": 3,
     "accepted": [
-      0
+      3
     ],
     "t": "Management of Acute Hip Fracture, New England Journal of Medicine 2017",
-    "explanation": "**His 5-hour interval meets the 6-hour pilot definition. The absolute difference was 17 percentage points, but the confidence interval included a hazard ratio of 1.**\n\n**A. A 17-point absolute difference with uncertain benefit.** Subtracting 30% from 47% gives the observed difference, and 0.26 to 1.39 spans the null value.\n**B. A 40-point absolute difference with uncertain benefit.** The 0.60 hazard ratio implies a relative hazard reduction of 40%, which is distinct from a risk difference in percentage points.\n**C. A significant 17% relative reduction in complications.** The difference of 17 is in percentage points and the interval crossing 1 leaves statistical uncertainty.\n**D. A significant 19% reduction in the risk of death.** The mortality risk ratio of 0.81 came from an adjusted observational comparison using a 24-hour boundary.\n\nTrap: The 40-point absolute difference confuses a relative hazard reduction with the observed difference in event rates.\n\nReference · Management of Acute Hip Fracture, New England Journal of Medicine 2017, Time to Surgery, PDF p. 5.",
-    "ref": "Management of Acute Hip Fracture, New England Journal of Medicine 2017, Time to Surgery, PDF p. 5",
+    "explanation": "**Prompt bisphosphonate treatment reduces the risk of another fracture. Concern about impaired fracture healing does not justify waiting for union.**\n\n**A. Use supplements until union.** Calcium and vitamin D are appropriate but do not require postponing osteoporosis medication during healing.\n**B. Reassess after gait recovery.** Early mobilization is valuable, but persistent mobility deficits can last months and should not delay fracture prevention.\n**C. Classify it as an atypical fracture.** Concern about atypical subtrochanteric fractures after prolonged exposure does not fit his untreated osteoporosis and typical fracture.\n**D. Begin a bisphosphonate promptly.** Available evidence does not show impaired fracture healing, and his established osteoporosis warrants secondary prevention.\n\nTrap: Supplements until union are tempting while fixation heals, but the proposed delay lacks evidence of a healing benefit.\n\nReference · Bhandari and Swiontkowski, Management of Acute Hip Fracture, New England Journal of Medicine 2017, PDF p. 8.",
+    "ref": "Bhandari and Swiontkowski, Management of Acute Hip Fracture, New England Journal of Medicine 2017, PDF p. 8",
     "images": [],
     "topic": 38,
     "law": false,
@@ -496470,43 +496482,46 @@
     "bookChapter": "articles",
     "suppliedArticle": true,
     "sourceChecked": {
-      "source": "Management of Acute Hip Fracture, New England Journal of Medicine 2017",
-      "locator": "Time to Surgery, PDF p. 5",
-      "outcome": "VERIFIED"
+      "release": "practice-rewrite-agy",
+      "route": "practice-rewrite",
+      "source": "Bhandari and Swiontkowski",
+      "locator": "Bhandari and Swiontkowski, Management of Acute Hip Fracture, New England Journal of Medicine 2017, PDF p. 8",
+      "outcome": "VERIFIED",
+      "changedAt": "2026-12-15T22:56:39+00:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". A 17-point absolute difference with uncertain benefit.** Subtracting 30% from 47% gives the observed difference, and 0.26 to 1.39 spans the null value."
+          "body": ". Use supplements until union.** Calcium and vitamin D are appropriate but do not require postponing osteoporosis medication during healing."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". A 40-point absolute difference with uncertain benefit.** The 0.60 hazard ratio implies a relative hazard reduction of 40%, which is distinct from a risk difference in percentage points."
+          "body": ". Reassess after gait recovery.** Early mobilization is valuable, but persistent mobility deficits can last months and should not delay fracture prevention."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". A significant 17% relative reduction in complications.** The difference of 17 is in percentage points and the interval crossing 1 leaves statistical uncertainty."
+          "body": ". Classify it as an atypical fracture.** Concern about atypical subtrochanteric fractures after prolonged exposure does not fit his untreated osteoporosis and typical fracture."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". A significant 19% reduction in the risk of death.** The mortality risk ratio of 0.81 came from an adjusted observational comparison using a 24-hour boundary."
+          "body": ". Begin a bisphosphonate promptly.** Available evidence does not show impaired fracture healing, and his established osteoporosis warrants secondary prevention."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**His 5-hour interval meets the 6-hour pilot definition. The absolute difference was 17 percentage points, but the confidence interval included a hazard ratio of 1.**\n"
+        "text": "**Prompt bisphosphonate treatment reduces the risk of another fracture. Concern about impaired fracture healing does not justify waiting for union.**\n"
       },
       {
         "options": [
@@ -496529,9 +496544,10 @@
         ]
       },
       {
-        "text": "\nTrap: The 40-point absolute difference confuses a relative hazard reduction with the observed difference in event rates.\n\nReference · Management of Acute Hip Fracture, New England Journal of Medicine 2017, Time to Surgery, PDF p. 5."
+        "text": "\nTrap: Supplements until union are tempting while fixation heals, but the proposed delay lacks evidence of a healing benefit.\n\nReference · Bhandari and Swiontkowski, Management of Acute Hip Fracture, New England Journal of Medicine 2017, PDF p. 8."
       }
-    ]
+    ],
+    "content_changed": true
   },
   {
     "id": "mcq-6aad259318f254e5efab54c9",
@@ -502585,20 +502601,20 @@
     "id": "mcq-8e93e177a3ab8b595516b175",
     "sourceIndex": 7199,
     "kind": "practice",
-    "q": "A 79-year-old woman with kidney impairment has potassium 6.8 mmol/L and new peaked T waves. She is alert with a strong pulse and blood pressure of 138/72 mm Hg. There is no impending cardiac arrest. Both calcium preparations are available at 10% concentration. Which intravenous order delivers the preferred initial membrane-stabilizing dose in this setting?",
+    "q": "A 79-year-old dialysis patient has potassium 7.4 mmol/L. Ventricular complexes narrow after emergency stabilization. An hour later potassium remains 6.9 mmol/L and the complexes widen again. She is alert with stable circulation. While arranging urgent dialysis, which treatment most rapidly reverses the electrical toxicity?",
     "o": [
-      "Calcium chloride 10 mL over 5 minutes",
-      "Calcium gluconate 30 mL over 10 minutes",
-      "Calcium gluconate 30 mL over 5 minutes",
-      "Calcium gluconate 10 mL over 10 minutes"
+      "Repeat insulin with glucose",
+      "Repeat intravenous calcium gluconate",
+      "Administer nebulized salbutamol",
+      "Start sodium zirconium cyclosilicate"
     ],
     "c": 1,
     "accepted": [
       1
     ],
     "t": "Hazzard",
-    "explanation": "**Electrocardiographic changes in a stable patient call for 30 mL of 10% calcium gluconate over 10 minutes. The equivalent chloride dose uses a smaller volume.**\n\n**A. Calcium chloride 10 mL over 5 minutes.** This supplies an equivalent calcium dose but the chloride preparation is preferred during arrest or impending arrest.\n**B. Calcium gluconate 30 mL over 10 minutes.** This provides the intended 6.8 mmol of calcium in the preparation preferred outside resuscitation.\n**C. Calcium gluconate 30 mL over 5 minutes.** The volume is appropriate for gluconate, but the 5-minute administration time belongs to chloride.\n**D. Calcium gluconate 10 mL over 10 minutes.** The 10 mL volume belongs to the chloride preparation and would underdose the gluconate.\n\nTrap: Calcium chloride 10 mL over 5 minutes delivers an equivalent amount of calcium, but the patient is stable despite the tracing.\n\nReference · Hazzard 8e, Ch. 82, p. 1271 and UK Kidney Association, Management of Hyperkalaemia in Adults, July 2026, guidelines 16.2a and 16.2b.",
-    "ref": "Hazzard 8e, Ch. 82, p. 1271 and UK Kidney Association, Management of Hyperkalaemia in Adults, July 2026, guidelines 16.2a and 16.2b",
+    "explanation": "**Cardiac protection from intravenous calcium is transient. Recurrent conduction changes with persistent hyperkalemia after about 60 minutes warrant another dose.**\n\n**A. Repeat insulin with glucose.** Insulin starts shifting potassium within 15 minutes but does not provide immediate membrane stabilization.\n**B. Repeat intravenous calcium gluconate.** The recurrent widening calls for renewed protection in a patient with stable circulation. Give 30 mL of the 10% preparation over 10 minutes.\n**C. Administer nebulized salbutamol.** At potassium above 6.5 mmol/L salbutamol is a useful adjunct for redistribution, a different task from immediate reversal of conduction toxicity.\n**D. Start sodium zirconium cyclosilicate.** This binder promotes potassium removal in severe hyperkalemia but cannot restore myocardial protection immediately.\n\nTrap: Repeating insulin seems attractive because potassium remains dangerously high, but recurrent widening requires faster protection.\n\nReference · Hazzard 8e, p. 1271 and UK Kidney Association, Management of Hyperkalaemia in Adults, July 2026, pp. 14–15, 84, guidelines 16.2a–16.4.1 and 16.6.1a.",
+    "ref": "Hazzard 8e, p. 1271 and UK Kidney Association, Management of Hyperkalaemia in Adults, July 2026, pp. 14–15, 84, guidelines 16.2a–16.4.1 and 16.6.1a",
     "images": [],
     "topic": 69,
     "law": false,
@@ -502606,43 +502622,46 @@
     "chapterTitle": "Aging of the Kidney",
     "sourceType": "Hazzard practice",
     "sourceChecked": {
-      "source": "Hazzard 8e and UK Kidney Association",
-      "locator": "Ch. 82, p. 1271 and UK Kidney Association, Management of Hyperkalaemia in Adults, July 2026, guidelines 16.2a and 16.2b",
-      "outcome": "VERIFIED"
+      "release": "practice-rewrite-agy",
+      "route": "practice-rewrite",
+      "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 82",
+      "locator": "Hazzard 8e, p. 1271 and UK Kidney Association, Management of Hyperkalaemia in Adults, July 2026, pp. 14–15, 84, guidelines 16.2a–16.4.1 and 16.6.1a",
+      "outcome": "VERIFIED",
+      "changedAt": "2026-12-15T22:56:39+00:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Calcium chloride 10 mL over 5 minutes.** This supplies an equivalent calcium dose but the chloride preparation is preferred during arrest or impending arrest."
+          "body": ". Repeat insulin with glucose.** Insulin starts shifting potassium within 15 minutes but does not provide immediate membrane stabilization."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Calcium gluconate 30 mL over 10 minutes.** This provides the intended 6.8 mmol of calcium in the preparation preferred outside resuscitation."
+          "body": ". Repeat intravenous calcium gluconate.** The recurrent widening calls for renewed protection in a patient with stable circulation. Give 30 mL of the 10% preparation over 10 minutes."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Calcium gluconate 30 mL over 5 minutes.** The volume is appropriate for gluconate, but the 5-minute administration time belongs to chloride."
+          "body": ". Administer nebulized salbutamol.** At potassium above 6.5 mmol/L salbutamol is a useful adjunct for redistribution, a different task from immediate reversal of conduction toxicity."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Calcium gluconate 10 mL over 10 minutes.** The 10 mL volume belongs to the chloride preparation and would underdose the gluconate."
+          "body": ". Start sodium zirconium cyclosilicate.** This binder promotes potassium removal in severe hyperkalemia but cannot restore myocardial protection immediately."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Electrocardiographic changes in a stable patient call for 30 mL of 10% calcium gluconate over 10 minutes. The equivalent chloride dose uses a smaller volume.**\n"
+        "text": "**Cardiac protection from intravenous calcium is transient. Recurrent conduction changes with persistent hyperkalemia after about 60 minutes warrant another dose.**\n"
       },
       {
         "options": [
@@ -502665,28 +502684,29 @@
         ]
       },
       {
-        "text": "\nTrap: Calcium chloride 10 mL over 5 minutes delivers an equivalent amount of calcium, but the patient is stable despite the tracing.\n\nReference · Hazzard 8e, Ch. 82, p. 1271 and UK Kidney Association, Management of Hyperkalaemia in Adults, July 2026, guidelines 16.2a and 16.2b."
+        "text": "\nTrap: Repeating insulin seems attractive because potassium remains dangerously high, but recurrent widening requires faster protection.\n\nReference · Hazzard 8e, p. 1271 and UK Kidney Association, Management of Hyperkalaemia in Adults, July 2026, pp. 14–15, 84, guidelines 16.2a–16.4.1 and 16.6.1a."
       }
-    ]
+    ],
+    "content_changed": true
   },
   {
     "id": "mcq-865c81f15181c236ad510184",
     "sourceIndex": 7200,
     "kind": "practice",
-    "q": "An 85-year-old man with acute kidney injury and potassium 6.6 mmol/L receives 10 units of intravenous soluble insulin with 25 g of glucose. His glucose was 6.8 mmol/L before the infusion and is 9.1 mmol/L immediately afterwards. Serial glucose and potassium checks are arranged. Which additional glucose prescription best addresses his risk of delayed hypoglycemia?",
+    "q": "An 85-year-old weighing 48 kg has acute kidney injury and potassium 6.8 mmol/L. Pretreatment glucose is 6.7 mmol/L. The emergency team plans intravenous soluble insulin 10 units with glucose 25 g and serial blood tests. Which modification best reduces delayed hypoglycemia while preserving prompt potassium redistribution?",
     "o": [
-      "10% glucose at 50 mL/h for 2 hours",
-      "10% glucose at 25 mL/h for 5 hours",
-      "10% glucose at 50 mL/h if below 7 mmol/L now",
-      "10% glucose at 50 mL/h for 5 hours"
+      "Follow with continuous dextrose",
+      "Reduce insulin to 5 units",
+      "Double the initial glucose bolus",
+      "Prolong the combined infusion"
     ],
-    "c": 3,
+    "c": 0,
     "accepted": [
-      3
+      0
     ],
     "t": "Hazzard",
-    "explanation": "**A pretreatment glucose below 7 mmol/L calls for a further 25 g as 10% glucose over 5 hours. The immediate postinfusion rise does not remove that indication.**\n\n**A. 10% glucose at 50 mL/h for 2 hours.** This stops the protective infusion well before the recommended 5 hours despite his low starting value.\n**B. 10% glucose at 25 mL/h for 5 hours.** Halving the rate while keeping the duration delivers half of the intended additional glucose.\n**C. 10% glucose at 50 mL/h if below 7 mmol/L now.** The 7 mmol/L threshold applies to the pretreatment sample rather than a later reading during monitoring.\n**D. 10% glucose at 50 mL/h for 5 hours.** The starting value of 6.8 mmol/L qualifies him for this additional slow infusion.\n\nTrap: Waiting until the level falls below 7 mmol/L confuses the baseline risk threshold with a trigger for rescue treatment.\n\nReference · Hazzard 8e, Ch. 82, p. 1271 and UK Kidney Association, Management of Hyperkalaemia in Adults, July 2026, guidelines 16.3.1, 16.3.3 and 17.2.",
-    "ref": "Hazzard 8e, Ch. 82, p. 1271 and UK Kidney Association, Management of Hyperkalaemia in Adults, July 2026, guidelines 16.3.1, 16.3.3 and 17.2",
+    "explanation": "**A starting glucose below 7 mmol/L warrants a further 25 g by slow infusion after the initial insulin–glucose treatment.**\n\n**A. Follow with continuous dextrose.** Give 10% glucose at 50 mL/h for 5 hours after the initial treatment. This provides substrate throughout the risk period.\n**B. Reduce insulin to 5 units.** A smaller dose may compromise potassium lowering, a particular concern with severe hyperkalemia.\n**C. Double the initial glucose bolus.** Giving 50 g upfront risks transient hyperglycemia and lacks the sustained delivery needed later.\n**D. Prolong the combined infusion.** Giving insulin together with glucose over 4 hours delays assessment of the potassium response.\n\nTrap: Reducing insulin to 5 units seems protective at low body weight, but preserving the standard dose and extending glucose delivery better addresses both risks.\n\nReference · Hazzard 8e, p. 1271 and UK Kidney Association, Management of Hyperkalaemia in Adults, July 2026, pp. 14, 96–98, guidelines 16.3.1 and 16.3.3, Tables 21–22.",
+    "ref": "Hazzard 8e, p. 1271 and UK Kidney Association, Management of Hyperkalaemia in Adults, July 2026, pp. 14, 96–98, guidelines 16.3.1 and 16.3.3, Tables 21–22",
     "images": [],
     "topic": 69,
     "law": false,
@@ -502694,43 +502714,46 @@
     "chapterTitle": "Aging of the Kidney",
     "sourceType": "Hazzard practice",
     "sourceChecked": {
-      "source": "Hazzard 8e and UK Kidney Association",
-      "locator": "Ch. 82, p. 1271 and UK Kidney Association, Management of Hyperkalaemia in Adults, July 2026, guidelines 16.3.1, 16.3.3 and 17.2",
-      "outcome": "VERIFIED"
+      "release": "practice-rewrite-agy",
+      "route": "practice-rewrite",
+      "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 82",
+      "locator": "Hazzard 8e, p. 1271 and UK Kidney Association, Management of Hyperkalaemia in Adults, July 2026, pp. 14, 96–98, guidelines 16.3.1 and 16.3.3, Tables 21–22",
+      "outcome": "VERIFIED",
+      "changedAt": "2026-12-15T22:56:39+00:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". 10% glucose at 50 mL/h for 2 hours.** This stops the protective infusion well before the recommended 5 hours despite his low starting value."
+          "body": ". Follow with continuous dextrose.** Give 10% glucose at 50 mL/h for 5 hours after the initial treatment. This provides substrate throughout the risk period."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". 10% glucose at 25 mL/h for 5 hours.** Halving the rate while keeping the duration delivers half of the intended additional glucose."
+          "body": ". Reduce insulin to 5 units.** A smaller dose may compromise potassium lowering, a particular concern with severe hyperkalemia."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". 10% glucose at 50 mL/h if below 7 mmol/L now.** The 7 mmol/L threshold applies to the pretreatment sample rather than a later reading during monitoring."
+          "body": ". Double the initial glucose bolus.** Giving 50 g upfront risks transient hyperglycemia and lacks the sustained delivery needed later."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". 10% glucose at 50 mL/h for 5 hours.** The starting value of 6.8 mmol/L qualifies him for this additional slow infusion."
+          "body": ". Prolong the combined infusion.** Giving insulin together with glucose over 4 hours delays assessment of the potassium response."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**A pretreatment glucose below 7 mmol/L calls for a further 25 g as 10% glucose over 5 hours. The immediate postinfusion rise does not remove that indication.**\n"
+        "text": "**A starting glucose below 7 mmol/L warrants a further 25 g by slow infusion after the initial insulin–glucose treatment.**\n"
       },
       {
         "options": [
@@ -502753,9 +502776,10 @@
         ]
       },
       {
-        "text": "\nTrap: Waiting until the level falls below 7 mmol/L confuses the baseline risk threshold with a trigger for rescue treatment.\n\nReference · Hazzard 8e, Ch. 82, p. 1271 and UK Kidney Association, Management of Hyperkalaemia in Adults, July 2026, guidelines 16.3.1, 16.3.3 and 17.2."
+        "text": "\nTrap: Reducing insulin to 5 units seems protective at low body weight, but preserving the standard dose and extending glucose delivery better addresses both risks.\n\nReference · Hazzard 8e, p. 1271 and UK Kidney Association, Management of Hyperkalaemia in Adults, July 2026, pp. 14, 96–98, guidelines 16.3.1 and 16.3.3, Tables 21–22."
       }
-    ]
+    ],
+    "content_changed": true
   },
   {
     "id": "mcq-dbd356b7a682d10a468ad8b3",
@@ -507637,20 +507661,20 @@
     "id": "mcq-616924f78920339a5d333846",
     "sourceIndex": 7256,
     "kind": "practice",
-    "q": "An 87-year-old nursing home resident is medically stable after hip fracture fixation. Despite mild dementia, she follows instructions and participates in therapy. She transfers and walks 8 m with one assistant. The facility can provide that help, and she still has realistic mobility goals. The ward proposes early supported discharge with a written handoff and closure of the hospital rehabilitation episode. Which change is needed for this pathway?",
+    "q": "An 87-year-old nursing home resident with mild dementia follows instructions after hip fracture fixation. She is stable, transfers safely and walks 8 m with assistance available at her residence. She still has rehabilitation goals. Which arrangement best meets the conditions for early supported discharge?",
     "o": [
-      "Defer transfer until cognition returns to normal",
-      "Extend hospital care until her goals are met",
-      "Keep the specialist team involved on return",
-      "Wait until she can walk the full corridor"
+      "Written handover to local therapists",
+      "Routine residential nursing care",
+      "Inpatient therapy until walking alone",
+      "Joint care with the specialist team"
     ],
-    "c": 2,
+    "c": 3,
     "accepted": [
-      2
+      3
     ],
     "t": "Hazzard",
-    "explanation": "**Early supported discharge requires continued involvement of the multidisciplinary hip fracture team. Nursing home residence does not preclude this pathway.**\n\n**A. Defer transfer until cognition returns to normal.** The relevant criterion is capacity to participate, which she demonstrates despite mild dementia.\n**B. Extend hospital care until her goals are met.** Further rehabilitation potential is a reason to continue treatment through supported discharge rather than await completion.\n**C. Keep the specialist team involved on return.** A written handoff alone omits the ongoing multidisciplinary input required for supported discharge.\n**D. Wait until she can walk the full corridor.** Short-distance mobility and transfers are sufficient for consideration when the receiving facility can meet her needs.\n\nTrap: Waiting until she can walk the full corridor imposes a longer walking requirement than the short-distance criterion.\n\nReference · Hazzard 8e, Ch. 53, p. 798 and NICE CG124, Hip fracture management, recommendations 1.8.4 and 1.8.6.",
-    "ref": "Hazzard 8e, Ch. 53, p. 798 and NICE CG124, Hip fracture management, recommendations 1.8.4 and 1.8.6",
+    "explanation": "**Early supported discharge requires continued involvement of the multidisciplinary hip fracture team. Short-distance mobility and the ability to participate make this patient a candidate.**\n\n**A. Written handover to local therapists.** A handover helps continuity. It cannot replace the team's continuing role in this discharge pathway.\n**B. Routine residential nursing care.** Nursing home residence does not remove eligibility for coordinated rehabilitation when the facility can provide the required support.\n**C. Inpatient therapy until walking alone.** Transfers and short-distance mobility suffice for consideration when safe help is available, even before full walking independence.\n**D. Joint care with the specialist team.** Her remaining goals can be addressed after transfer with continuing involvement of the specialist team.\n\nTrap: Written handover to local therapists communicates the plan but does not ensure continued input from the fracture team.\n\nReference · Hazzard 8e, ch. 53, p. 798 and NICE CG124, Hip fracture management, recommendations 1.8.4 and 1.8.6.",
+    "ref": "Hazzard 8e, ch. 53, p. 798 and NICE CG124, Hip fracture management, recommendations 1.8.4 and 1.8.6",
     "images": [],
     "topic": 48,
     "law": false,
@@ -507658,43 +507682,46 @@
     "chapterTitle": "Hip Fractures",
     "sourceType": "Hazzard practice",
     "sourceChecked": {
-      "source": "Hazzard 8e and NICE CG124",
-      "locator": "Ch. 53, p. 798 and NICE CG124, Hip fracture management, recommendations 1.8.4 and 1.8.6",
-      "outcome": "VERIFIED"
+      "release": "practice-rewrite-agy",
+      "route": "practice-rewrite",
+      "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 53",
+      "locator": "Hazzard 8e, ch. 53, p. 798 and NICE CG124, Hip fracture management, recommendations 1.8.4 and 1.8.6",
+      "outcome": "VERIFIED",
+      "changedAt": "2026-12-15T22:56:39+00:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Defer transfer until cognition returns to normal.** The relevant criterion is capacity to participate, which she demonstrates despite mild dementia."
+          "body": ". Written handover to local therapists.** A handover helps continuity. It cannot replace the team's continuing role in this discharge pathway."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Extend hospital care until her goals are met.** Further rehabilitation potential is a reason to continue treatment through supported discharge rather than await completion."
+          "body": ". Routine residential nursing care.** Nursing home residence does not remove eligibility for coordinated rehabilitation when the facility can provide the required support."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Keep the specialist team involved on return.** A written handoff alone omits the ongoing multidisciplinary input required for supported discharge."
+          "body": ". Inpatient therapy until walking alone.** Transfers and short-distance mobility suffice for consideration when safe help is available, even before full walking independence."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Wait until she can walk the full corridor.** Short-distance mobility and transfers are sufficient for consideration when the receiving facility can meet her needs."
+          "body": ". Joint care with the specialist team.** Her remaining goals can be addressed after transfer with continuing involvement of the specialist team."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Early supported discharge requires continued involvement of the multidisciplinary hip fracture team. Nursing home residence does not preclude this pathway.**\n"
+        "text": "**Early supported discharge requires continued involvement of the multidisciplinary hip fracture team. Short-distance mobility and the ability to participate make this patient a candidate.**\n"
       },
       {
         "options": [
@@ -507717,9 +507744,10 @@
         ]
       },
       {
-        "text": "\nTrap: Waiting until she can walk the full corridor imposes a longer walking requirement than the short-distance criterion.\n\nReference · Hazzard 8e, Ch. 53, p. 798 and NICE CG124, Hip fracture management, recommendations 1.8.4 and 1.8.6."
+        "text": "\nTrap: Written handover to local therapists communicates the plan but does not ensure continued input from the fracture team.\n\nReference · Hazzard 8e, ch. 53, p. 798 and NICE CG124, Hip fracture management, recommendations 1.8.4 and 1.8.6."
       }
-    ]
+    ],
+    "content_changed": true
   },
   {
     "id": "mcq-56572b961451ac36e34d3dba",
@@ -514117,20 +514145,20 @@
     "id": "mcq-bf7c1bdfcbbe110d3a99668c",
     "sourceIndex": 7328,
     "kind": "practice",
-    "q": "Four memory clinic patients aged 74 to 82 tolerate donepezil 10 mg daily. The team is reviewing eligibility for the 23 mg tablet after discussing its potential adverse effects. Which patient meets the disease stage, exposure and administration requirements for that change?",
+    "q": "A 78-year-old with moderate Alzheimer dementia has stabilized on donepezil 10 mg nightly for 5 months. New oropharyngeal dysphagia makes swallowing whole tablets unsafe. She safely takes liquids and eats independently. Her daughter asks about escalation to 23 mg. Which plan best preserves treatment benefit?",
     "o": [
-      "Moderate dementia, 5 months at this dose, tablets crushed",
-      "Advanced dementia, 2 months at this dose, tablets intact",
-      "Moderate dementia, 3 months at this dose, tablets intact",
-      "Mild dementia, 6 months at this dose, tablets intact"
+      "Crush the 23 mg strength into purée",
+      "Change agents for inadequate response",
+      "Use the dissolving preparation",
+      "Begin withdrawal for advanced disease"
     ],
     "c": 2,
     "accepted": [
       2
     ],
     "t": "Hazzard",
-    "explanation": "**Donepezil 23 mg is an option in moderate or severe Alzheimer dementia after at least 3 months at 10 mg daily. The tablet must be swallowed intact.**\n\n**A. Moderate dementia, 5 months at this dose, tablets crushed.** The 23 mg tablet must be taken intact despite adequate prior exposure.\n**B. Advanced dementia, 2 months at this dose, tablets intact.** Even severe disease requires at least three months at 10 mg before a higher strength is used.\n**C. Moderate dementia, 3 months at this dose, tablets intact.** Moderate disease qualifies and three months meets the minimum period at 10 mg. The higher strength can be swallowed whole.\n**D. Mild dementia, 6 months at this dose, tablets intact.** The maximum dose for mild disease is 10 mg daily despite the longer exposure.\n\nTrap: Advanced dementia does not shorten the three months of treatment at 10 mg required for escalation.\n\nReference · Hazzard 8e, Ch. 59, p. 912 and Aricept prescribing information, sections 2.1–2.3.",
-    "ref": "Hazzard 8e, Ch. 59, p. 912 and Aricept prescribing information, sections 2.1–2.3",
+    "explanation": "**Continue 10 mg as an orally disintegrating tablet. The 23 mg tablet must be swallowed intact even when the disease stage and prior treatment duration permit escalation.**\n\n**A. Crush the 23 mg strength into purée.** She has completed the minimum 3 months at 10 mg. Crushing the higher strength violates its administration requirement.\n**B. Change agents for inadequate response.** Stability after progressive loss can represent treatment benefit even without a rise in cognitive scores.\n**C. Use the dissolving preparation.** Her ability to handle dissolved medication and water allows continued treatment at the effective 10 mg dose.\n**D. Begin withdrawal for advanced disease.** Her moderate stage and preserved participation in meals do not suggest the loss of self-care or interaction that prompts withdrawal.\n\nTrap: Crushing the higher strength would address her swallowing difficulty but is unsuitable for the 23 mg tablet.\n\nReference · Hazzard 8e, ch. 59, pp. 911–912, 916, Table 59-7 and donepezil prescribing information 2021, sections 2.2–2.3.",
+    "ref": "Hazzard 8e, ch. 59, pp. 911–912, 916, Table 59-7 and donepezil prescribing information 2021, sections 2.2–2.3",
     "images": [],
     "topic": 6,
     "law": false,
@@ -514138,43 +514166,46 @@
     "chapterTitle": "Dementia Including Alzheimer Disease",
     "sourceType": "Hazzard practice",
     "sourceChecked": {
-      "source": "Hazzard 8e and Aricept prescribing information",
-      "locator": "Ch. 59, p. 912 and Aricept prescribing information, sections 2.1–2.3",
-      "outcome": "VERIFIED"
+      "release": "practice-rewrite-agy",
+      "route": "practice-rewrite",
+      "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 59",
+      "locator": "Hazzard 8e, ch. 59, pp. 911–912, 916, Table 59-7 and donepezil prescribing information 2021, sections 2.2–2.3",
+      "outcome": "VERIFIED",
+      "changedAt": "2026-12-15T22:56:39+00:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Moderate dementia, 5 months at this dose, tablets crushed.** The 23 mg tablet must be taken intact despite adequate prior exposure."
+          "body": ". Crush the 23 mg strength into purée.** She has completed the minimum 3 months at 10 mg. Crushing the higher strength violates its administration requirement."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Advanced dementia, 2 months at this dose, tablets intact.** Even severe disease requires at least three months at 10 mg before a higher strength is used."
+          "body": ". Change agents for inadequate response.** Stability after progressive loss can represent treatment benefit even without a rise in cognitive scores."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Moderate dementia, 3 months at this dose, tablets intact.** Moderate disease qualifies and three months meets the minimum period at 10 mg. The higher strength can be swallowed whole."
+          "body": ". Use the dissolving preparation.** Her ability to handle dissolved medication and water allows continued treatment at the effective 10 mg dose."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Mild dementia, 6 months at this dose, tablets intact.** The maximum dose for mild disease is 10 mg daily despite the longer exposure."
+          "body": ". Begin withdrawal for advanced disease.** Her moderate stage and preserved participation in meals do not suggest the loss of self-care or interaction that prompts withdrawal."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Donepezil 23 mg is an option in moderate or severe Alzheimer dementia after at least 3 months at 10 mg daily. The tablet must be swallowed intact.**\n"
+        "text": "**Continue 10 mg as an orally disintegrating tablet. The 23 mg tablet must be swallowed intact even when the disease stage and prior treatment duration permit escalation.**\n"
       },
       {
         "options": [
@@ -514197,9 +514228,10 @@
         ]
       },
       {
-        "text": "\nTrap: Advanced dementia does not shorten the three months of treatment at 10 mg required for escalation.\n\nReference · Hazzard 8e, Ch. 59, p. 912 and Aricept prescribing information, sections 2.1–2.3."
+        "text": "\nTrap: Crushing the higher strength would address her swallowing difficulty but is unsuitable for the 23 mg tablet.\n\nReference · Hazzard 8e, ch. 59, pp. 911–912, 916, Table 59-7 and donepezil prescribing information 2021, sections 2.2–2.3."
       }
-    ]
+    ],
+    "content_changed": true
   },
   {
     "id": "mcq-19448448e1ea7877cf2cd77b",
