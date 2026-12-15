@@ -160,7 +160,7 @@ window.HazzardTip = (id, label, text) => '<button type="button" class="tip" popo
   }
   if(window.HazzardEarlyFetch)return;
   const urls=['manifest.json'];
-  urls.push('data/mcq/id-aliases.json');
+  if(!isHome)urls.push('data/mcq/id-aliases.json');
   if(id==='drugs')urls.push('data/drug-lookup.json');
   if(isHome||query.has('stats')||query.get('tab')==='chapters'||query.get('tab')==='notebook'||query.get('review')==='1'||id==='bank'||id==='mock'||query.get('view')==='questions')urls.push('data/home-question-summary.json');
   if((id==='bank'&&!query.has('practiceResume')&&!query.has('review')&&!query.has('redo')&&!query.has('q')&&!query.has('concepts')&&!query.has('concept'))||query.get('view')==='questions')urls.push('data/mcq/directory-start.json');
@@ -173,9 +173,12 @@ window.HazzardTip = (id, label, text) => '<button type="button" class="tip" popo
   early.get=key=>rawEarlyGet(key)?.then(r=>r.clone());
   function start(url){
     if(!url||early.has(url))return;
-    // Start the route's data alongside its code. Waiting for window.load
-    // serialised the entire question summary after the shell and fonts.
-    const job=fetch(url,{priority:url==='data/home-question-summary.json'?'low':'auto'});
+    // On Home, let the controls load before the score. A question route
+    // needs the summary to open, so fetch it alongside that route's code.
+    const summary=url==='data/home-question-summary.json';
+    const get=()=>fetch(url,{priority:summary?'low':'auto'});
+    const job=isHome&&summary&&document.readyState!=='complete'
+      ?new Promise(resolve=>addEventListener('load',resolve,{once:true})).then(get):get();
     job.catch(()=>{});early.set(url,job);
   }
   if(query.has('stats')||query.has('browse'))urls.push('data/mcq/directory-start.json');
@@ -227,7 +230,7 @@ window.HazzardTip = (id, label, text) => '<button type="button" class="tip" popo
 <!-- Portable reading specimen. Inline CSS and script; no runtime dependencies. -->
 <!-- The reading font is fetched with the page: when it arrived after the text, paragraphs re-wrapped and the page jumped. -->
 <link rel="preload" href="fonts/noto-sans-latin-400.woff2" as="font" type="font/woff2" crossorigin>
-<template id="readerBoot"><script src="js/reader-app.js?release=v794" integrity="sha256-C9gTQSyks1XmCOP+KO/j3nggyPrDwUndlS5eAZwRNq0="></script></template>
+<template id="readerBoot"><script src="js/reader-app.js?release=v794" integrity="sha256-sabDnU491qe2JXj2lT2eurPM2PrfU3IpkVvD7DhZ9hY="></script></template>
 <script>
 if(!new URLSearchParams(location.search).has('readerRetry')){
   const boot=document.querySelector('#readerBoot').content.firstElementChild;
@@ -306,8 +309,7 @@ const readerRouteNames=readerOpensQuestions?
     ...(readerOpensNotebook?['reader-notebook','search-terms','answer-highlight-view','question-explanation','question-data','changed-questions']:[]),
     ...(/^(?:\d+s|laws|articles)$/.test(readerChapter)||readerOpensNotebook?['memory-aids','cram']:[])]:
     readerChapter==='drugs'?['chapter-content','exam-evidence','search-terms','drug-index']:[];
-const readerNeedsStats=readerDirectory||readerParams.has('home')||
-  readerParams.has('today')||['home','chapters','flashcards'].includes(readerTab);
+const readerNeedsStats=readerDirectory||readerParams.has('today')||['chapters','flashcards'].includes(readerTab);
 const startup=new Set([...readerModuleNames,...readerRouteNames]);
 if(readerNeedsStats)for(const name of ['stats','changed-questions'])startup.add(name);
 if(readerDirectory)for(const name of ['question-data','practice-directory','search-terms','mistake-cards','chapter-content','exam-evidence'])startup.add(name);

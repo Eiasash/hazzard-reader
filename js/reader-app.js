@@ -6235,8 +6235,6 @@ async function renderRoute(url,state,back,isCurrent,force,snap,superseded){
         HazzardLoadScript('js/image-dimensions.js'),
         HazzardAnswerHighlights.items().length?HazzardLoadScript('js/answer-passage-aliases.js').catch(()=>{}):null
       ]);
-      if(!HazzardAnswerHighlights.items().length)HazzardLoadScript('js/answer-passage-aliases.js').catch(()=>{});
-      HazzardLoadScript('js/law-cards.js').catch(()=>{});
       if(!isCurrent())return;
       const routeKey=url.search+'|'+url.hash;
       if(!mcq||questionRoute!==routeKey){
