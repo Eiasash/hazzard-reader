@@ -2778,24 +2778,6 @@
       "sha256": "126a1a9636700decf02f9d2d5a67e16f9bbcf5e3e188cbebe67b4f8e2616cdbf",
       "source": "guidelines/PMC3170532-Rascovsky-2011-bvFTD-international-consensus-criteria-fulltext.html"
     },
-    "question/mcq-032a2c18787b874cc9ffbb4a/opening@9b331efb20195272faf95fada63995cc7b6f021439eb8064c74dbbd7538d79f6": {
-      "firstSix": "א8 הנוטה למות אם נוכח כי",
-      "locator": "PDF p. 6",
-      "sha256": "1903b4d988bd328d03a61b351571c4ed7bb79168a03321457f8e7025e20dee48",
-      "source": "law/חוק החולה הנוטה למות, תשס_ו-2005.pdf"
-    },
-    "question/mcq-0423ebcb53694bba705308c1/opening@0b251fbe517d4315fd5febf709dc226a94d5353180c2a502869b89d820379791": {
-      "firstSix": "ב חולה בשלב סופי16 על אף",
-      "locator": "PDF p. 11",
-      "sha256": "0b582ec0f6ef4bc6311fb41e14f4fcf654d91c09edac20b2e9e50e525a9630c2",
-      "source": "law/חוק החולה הנוטה למות, תשס_ו-2005.pdf"
-    },
-    "question/mcq-0423ebcb53694bba705308c1/opening@d758f0b2e27e6fedc736e4db65a9cd6437b182acc29774774ca796252c9b51a1": {
-      "firstSix": "רופא אחראי מוסמך לקבוע כי חולה",
-      "locator": "PDF p. 7",
-      "sha256": "381dbce15f9b067034015622ade3f4e7d63b883f0d5f78afd85a25622a1eddd6",
-      "source": "law/חוק החולה הנוטה למות, תשס_ו-2005.pdf"
-    },
     "question/mcq-060e84167055750806ba94e0/trap@3fef203f145eaf33d9d005e8a378d3a26fc532170be0e5712b4f942ad7411bfc": {
       "firstSix": "Tertiary hyperparathyroidism is caused by parathyroid",
       "locator": "p. 1536",
@@ -2909,18 +2891,6 @@
       "locator": "p. 1460",
       "sha256": "0c7abdce87e254eabbf7fc942848eb2aecf78953523eae9744bcc16a89034758",
       "source": "Hazzard 8e"
-    },
-    "question/mcq-170a1e86faa4358c1c38b1b9/opening@f6c81b5ab2ae7d890a2b16e8c2f9fc90bbb7a585a8b71f3431724dde03debef0": {
-      "firstSix": "א34 שנים מיום חתימת טופס ההנחיות",
-      "locator": "PDF p. 17",
-      "sha256": "3ffdbba8457b072ce343257b795bb176efb6bd599b09ede81aec3afa5cdcbdf5",
-      "source": "law/חוק החולה הנוטה למות, תשס_ו-2005.pdf"
-    },
-    "question/mcq-1f3d575732789f07238370da/opening@e1f271d4d82e4c7b2722837237e20c35132ae04062785bf090f8805fdf48054a": {
-      "firstSix": "א8 הנוטה למות אם נוכח כי",
-      "locator": "PDF p. 6",
-      "sha256": "1903b4d988bd328d03a61b351571c4ed7bb79168a03321457f8e7025e20dee48",
-      "source": "law/חוק החולה הנוטה למות, תשס_ו-2005.pdf"
     },
     "question/mcq-212c8a36867291ad136fc1b9/opening@a71e78d7b79feb371f5006486001e99287f003af71ee2223f63d4a362f4cd4e3": {
       "firstSix": "א32 שבו חדל הממנה להיות מסוגל",
@@ -3165,18 +3135,6 @@
       "sha256": "45a7fee9d4c20deca64c005b884406dffac27be3afdcbe4598e2f30bbff32520",
       "source": "law/חוק הכשרות המשפטית והאפוטרופסות, תשכ_ב-1962.pdf"
     },
-    "question/mcq-396c97aad9c833c90dca5a84/opening@60efdab48cbed52e152e12cc5c7effe67b2b70b1103a610cea13cf92689046be": {
-      "firstSix": "ב חולה בשלב סופי16 על אף",
-      "locator": "PDF p. 11",
-      "sha256": "0b582ec0f6ef4bc6311fb41e14f4fcf654d91c09edac20b2e9e50e525a9630c2",
-      "source": "law/חוק החולה הנוטה למות, תשס_ו-2005.pdf"
-    },
-    "question/mcq-396c97aad9c833c90dca5a84/trap@42a2d472da52a20d6873f1b1a2d454806e33a009ca44021ff234491cf7aec7b5": {
-      "firstSix": "ב חולה בשלב סופי16 על אף",
-      "locator": "PDF p. 11",
-      "sha256": "0b582ec0f6ef4bc6311fb41e14f4fcf654d91c09edac20b2e9e50e525a9630c2",
-      "source": "law/חוק החולה הנוטה למות, תשס_ו-2005.pdf"
-    },
     "question/mcq-396d8ddd14c8a2986874a6b8/option/2@94550d5a615b260557055f58b8a5214ab9510d6e0eae39e6a865feafc0072d42": {
       "firstSix": "Neoadjuvant/adjuvant therapy localized rectal cancer Chemoradiation",
       "locator": "p. 1442",
@@ -3242,19 +3200,6 @@
       "locator": "p. 482",
       "sha256": "c988501ef25b9432e6bb3ded58844a6f158d66a9a216b056c350c714e24788b6",
       "source": "Hazzard 8e"
-    },
-    "question/mcq-3f99c17a0288f5635d22445f/option/2@4df676ef742a06092f3e95158ced9957da51e45d95751bd12e53f4f80df3db66": {
-      "continues": true,
-      "firstSix": "תוקף החלטות הוועדה הארצית מותנה ג",
-      "locator": "PDF p. 29",
-      "sha256": "f0f3015c220c82f149a3e18f85482045d7d04de3c0d8e6f95666dda947886956",
-      "source": "law/חוק החולה הנוטה למות, תשס_ו-2005.pdf"
-    },
-    "question/mcq-3f99c17a0288f5635d22445f/option/2@b7de2946e8359112b3d1fd1caff7cdd18a5deda0a93641c54b0696704488fb94": {
-      "firstSix": "הנוהגים מעת לעת במערכת הבריאות בישראל",
-      "locator": "PDF p. 9",
-      "sha256": "a0c2e5b080d8aca2adc2b29d73d0a9b008edee02cc285abea1215ba0a7753e19",
-      "source": "law/חוק החולה הנוטה למות, תשס_ו-2005.pdf"
     },
     "question/mcq-4098cf08461f5604a264a7c6/opening@98283b75572b330c3958d75cf1566706a6e9def82ef182248877aad7376e9f6e": {
       "firstSix": "על פי חוק החולה הנוטה למות",
@@ -3526,12 +3471,6 @@
       "sha256": "cebc02824f803ad4281fbe8babeefd1e84ba51d07936a050e67fe016f4f80dee",
       "source": "required-reading/1GeriatricsDivisionBroad.pdf"
     },
-    "question/mcq-7db32c744ae34f41f296515f/option/1@0cd1d7624422ba0cc91246b41b8996fa6eecba96e6d00777b81e942c3bc8a900": {
-      "firstSix": "א16 ב5 סבל משמעותי שנקבע לגביו",
-      "locator": "PDF p. 10",
-      "sha256": "7ac99170c086d3138e9a831902608c0e4531b9d7a21f8a8bb28d4e6030ab66aa",
-      "source": "law/חוק החולה הנוטה למות, תשס_ו-2005.pdf"
-    },
     "question/mcq-810b537bd47675b83dbe1776/option/0@7d9ee7b3ed3b82cd57dfa7ff8f48d03ce150292c759c954c7f8fb47cb1bdd38f": {
       "firstSix": "Angiotensin II receptor antagonists are less",
       "locator": "p. 2446",
@@ -3641,12 +3580,6 @@
       "sha256": "d72dec224ae7a7abbad3e3070da5a12503ed8113059ff524bee3606d17e51b32",
       "source": "required-reading/4Recommendations.pdf"
     },
-    "question/mcq-984f0179b0c73b772c9fc507/option/2@3fae0ee858972f5ae2421186a1899fb6d7c2d5bec2eedfd37a6473577b972448": {
-      "firstSix": "א18 לחוק זכויות החולה אלא3 15",
-      "locator": "PDF p. 11",
-      "sha256": "19124a3918a951611645ddbd0f3a49e8160039c90b6fb1ec85d1c7aef665dbd5",
-      "source": "law/חוק החולה הנוטה למות, תשס_ו-2005.pdf"
-    },
     "question/mcq-9dd01eb43b92c48747fd4409/option/0@ecde043bfc945b23c6e801d83df4495f3202133dbe503bf8adb24c578b69c6fc": {
       "firstSix": "3 הוא מתהלך בקושי רק עקב",
       "locator": "PDF p. 2",
@@ -3737,18 +3670,6 @@
       "sha256": "de7e336526c15b694d83abd7cb7259d0bcd0fa85a3883038c20b5117c5ab601d",
       "source": "law/חוק הכשרות המשפטית והאפוטרופסות, תשכ_ב-1962.pdf"
     },
-    "question/mcq-ac637cbe5f26dc8819470129/option/3@24a33be7a6fdc4daef00129f91cc5c762c8e4f0de8f672920d5e9d8cdff5e1b3": {
-      "firstSix": "א34 שנים מיום חתימת טופס ההנחיות",
-      "locator": "PDF p. 17",
-      "sha256": "3ffdbba8457b072ce343257b795bb176efb6bd599b09ede81aec3afa5cdcbdf5",
-      "source": "law/חוק החולה הנוטה למות, תשס_ו-2005.pdf"
-    },
-    "question/mcq-ac637cbe5f26dc8819470129/option/3@de9294881545d224f67c1b3b1ee6030319f8373cc21cf7b73cd8115f681bd3fd": {
-      "firstSix": "הנחיות רפואיות מקדימות או ייפוי כוח",
-      "locator": "PDF p. 21",
-      "sha256": "3eaf83c7f7e2017c7160efba35ed23ffac72e480a7dfaa8994fcf66a9d38d2b7",
-      "source": "law/חוק החולה הנוטה למות, תשס_ו-2005.pdf"
-    },
     "question/mcq-b5b4c869758c63dd0712bd5a/opening@612469154baada273be0fefc173d9963dd6cf495afeaba353ecc539697396c80": {
       "firstSix": "However stage II cancers with high-risk",
       "locator": "p. 1440",
@@ -3759,24 +3680,6 @@
       "firstSix": "א8 הנוטה למות אם נוכח כי",
       "locator": "PDF p. 6",
       "sha256": "1903b4d988bd328d03a61b351571c4ed7bb79168a03321457f8e7025e20dee48",
-      "source": "law/חוק החולה הנוטה למות, תשס_ו-2005.pdf"
-    },
-    "question/mcq-ba5241d69195f70c81883436/opening@ab275bb070313f76d0aeceba016f9e0a682143725e5fd98de1cd66686954dd88": {
-      "firstSix": "א16 ב5 סבל משמעותי שנקבע לגביו",
-      "locator": "PDF p. 10",
-      "sha256": "7ac99170c086d3138e9a831902608c0e4531b9d7a21f8a8bb28d4e6030ab66aa",
-      "source": "law/חוק החולה הנוטה למות, תשס_ו-2005.pdf"
-    },
-    "question/mcq-ba5241d69195f70c81883436/option/0@87382ea10c9c17746e5452267896a4c0dc4b83a67d1f6525c4a50284a8d7ab7b": {
-      "firstSix": "א16 ב5 סבל משמעותי שנקבע לגביו",
-      "locator": "PDF p. 10",
-      "sha256": "7ac99170c086d3138e9a831902608c0e4531b9d7a21f8a8bb28d4e6030ab66aa",
-      "source": "law/חוק החולה הנוטה למות, תשס_ו-2005.pdf"
-    },
-    "question/mcq-ba5241d69195f70c81883436/trap@48a49593971ba09a96a4d0b8604704b228748c5d210238791bcfbd71d19d5712": {
-      "firstSix": "א16 ב5 סבל משמעותי שנקבע לגביו",
-      "locator": "PDF p. 10",
-      "sha256": "7ac99170c086d3138e9a831902608c0e4531b9d7a21f8a8bb28d4e6030ab66aa",
       "source": "law/חוק החולה הנוטה למות, תשס_ו-2005.pdf"
     },
     "question/mcq-bcfe0cc9b13568ab59e1724d/option/1@445f01c1c596022ce3a7921f6b3541951c2489f149de139d558d53b703dbf822": {
@@ -3874,18 +3777,6 @@
       "firstSix": "שהיא נעשית מתוך חסד וחמלה ובין",
       "locator": "PDF p. 12",
       "sha256": "c824c6e7bd32c7783e79451f23758fa5bcedb30efa98b64788c8399f7c5f7373",
-      "source": "law/חוק החולה הנוטה למות, תשס_ו-2005.pdf"
-    },
-    "question/mcq-d4fd47aa770b9e610bf17b41/option/3@bc11e89fc3026d3cbb72ca691fef3068425225423e25f6dcf93811666cd53eaf": {
-      "firstSix": "ב חולה בשלב סופי16 על אף",
-      "locator": "PDF p. 11",
-      "sha256": "0b582ec0f6ef4bc6311fb41e14f4fcf654d91c09edac20b2e9e50e525a9630c2",
-      "source": "law/חוק החולה הנוטה למות, תשס_ו-2005.pdf"
-    },
-    "question/mcq-d4fd47aa770b9e610bf17b41/trap@210ecf4c221dc94bf17c5a96b7f26f8a515c283a4fa4752c2ee0e0466c54367e": {
-      "firstSix": "ב חולה בשלב סופי16 על אף",
-      "locator": "PDF p. 11",
-      "sha256": "0b582ec0f6ef4bc6311fb41e14f4fcf654d91c09edac20b2e9e50e525a9630c2",
       "source": "law/חוק החולה הנוטה למות, תשס_ו-2005.pdf"
     },
     "question/mcq-d7bb1df00a06d845ca207b13/option/3@3fd69d3dbdb68c684da53c4fc76b3e250048b9ad48e684514cddc2c2bb9a63b5": {
@@ -4039,12 +3930,6 @@
       "sha256": "57cfee9e858fa48ac327a5bfd16cd80f0ab8e258f0a45037069b09e334003b18",
       "source": "Hazzard 8e"
     },
-    "question/mcq-f5d03443d11d3e2c2259a235/option/3@04ad43219052ff16c777080e7c6f0138d2f325cf62226ebc2698b37b79ddf7c1": {
-      "firstSix": "כי אינו8 מטופל שנקבע לגביו לפי",
-      "locator": "PDF p. 24",
-      "sha256": "fcd4252f348051e4133121ef8db32c9f61b4e0a6b5a75761afacf66e0c7d960b",
-      "source": "law/חוק החולה הנוטה למות, תשס_ו-2005.pdf"
-    },
     "question/mcq-f8083e85ca5f33b0106da4bc/option/2@95be7b56b301de7f15f06441d1aa24e7ed4176c81bf44b8e0e2b686677998b98": {
       "firstSix": "In addition alternative etiologies for delirium",
       "locator": "p. 1703",
@@ -4068,18 +3953,6 @@
       "locator": "p. 1552",
       "sha256": "b78891fefbc285f40c2a809b66e89ec504fd19d7629a84585517553c09831331",
       "source": "Hazzard 8e"
-    },
-    "question/mcq-fc2252a620410d032fdb8cd8/opening@04bc183a8f3a6f3c4b5071bd924feef335886dc374f0162e4266ba748dfe1801": {
-      "firstSix": "א8 הנוטה למות אם נוכח כי",
-      "locator": "PDF p. 6",
-      "sha256": "1903b4d988bd328d03a61b351571c4ed7bb79168a03321457f8e7025e20dee48",
-      "source": "law/חוק החולה הנוטה למות, תשס_ו-2005.pdf"
-    },
-    "question/mcq-fc2252a620410d032fdb8cd8/opening@96493467b74ef77ebe0e7ddcd1cca39e69d385473270dde9e8e20857a46a42ec": {
-      "firstSix": "אפוטרופוס אפוטרופוס לגוף בעל כשרות מי",
-      "locator": "PDF p. 2",
-      "sha256": "c991fb017d40cabe32956b43829eae359ba9d1037b81a06b83b4dd9cf8ec4a75",
-      "source": "law/חוק החולה הנוטה למות, תשס_ו-2005.pdf"
     },
     "question/mcq-fe3ed1ff87e9893db1784b95/trap@f5e24d295459c7fb04e1a07f881eae6a87ed5007bc69ad0a9a9c4f304353da37": {
       "firstSix": "Because they absorb oral iron poorly",
@@ -106319,6 +106192,1338 @@
       "locator": "section: Falls risk stratification and algorithm",
       "sha256": "16f7a22113e6fc3af9840bc97227c76de6ba6b001d77d4f01ec05a0d72e33c37",
       "source": "guidelines/PMC9523684-World-Falls-Guidelines-2022-AgeAgeing-fulltext.xml"
+    },
+    "question/mcq-52800532ecec81ea317c0bbf/option/1@e7b137b7a4839a8b940604091910f6d4e20d7ad7b11d0a75e66893bbb77940d9": {
+      "firstSix": "א43 מכן ניתנו שוב הנחיות רפואיות",
+      "locator": "PDF p. 20",
+      "sha256": "4221ad874d1f290d4f3cc60cb16e326ebd2403c50e11a338a94c7dfad94e9fc7",
+      "source": "law/חוק החולה הנוטה למות, תשס_ו-2005.pdf"
+    },
+    "question/mcq-52800532ecec81ea317c0bbf/option/3@a24bb8b7bd7492a3b8622f75e7aac1598a3cb6c66a01080b693da558f5cbda5d": {
+      "firstSix": "הנוהגים מעת לעת במערכת הבריאות בישראל",
+      "locator": "PDF p. 9",
+      "sha256": "a0c2e5b080d8aca2adc2b29d73d0a9b008edee02cc285abea1215ba0a7753e19",
+      "source": "law/חוק החולה הנוטה למות, תשס_ו-2005.pdf"
+    },
+    "question/mcq-52800532ecec81ea317c0bbf/opening@82d77403c21baa48b96942a88c998b628c1639f7594e0378ced9c6173b413664": {
+      "firstSix": "א34 שנים מיום חתימת טופס ההנחיות",
+      "locator": "PDF p. 17",
+      "sha256": "3ffdbba8457b072ce343257b795bb176efb6bd599b09ede81aec3afa5cdcbdf5",
+      "source": "law/חוק החולה הנוטה למות, תשס_ו-2005.pdf"
+    },
+    "question/mcq-52800532ecec81ea317c0bbf/opening@859d0d49d6544baaa483184f807af131f35595567f7b9f7faea60e11f40035bc": {
+      "firstSix": "א43 מכן ניתנו שוב הנחיות רפואיות",
+      "locator": "PDF p. 20",
+      "sha256": "4221ad874d1f290d4f3cc60cb16e326ebd2403c50e11a338a94c7dfad94e9fc7",
+      "source": "law/חוק החולה הנוטה למות, תשס_ו-2005.pdf"
+    },
+    "question/mcq-52800532ecec81ea317c0bbf/option/0@68eaf3e6f3292b8640e9989eb700241f7da44d20da607be3677f260ebad1d3db": {
+      "firstSix": "א43 מכן ניתנו שוב הנחיות רפואיות",
+      "locator": "PDF p. 20",
+      "sha256": "4221ad874d1f290d4f3cc60cb16e326ebd2403c50e11a338a94c7dfad94e9fc7",
+      "source": "law/חוק החולה הנוטה למות, תשס_ו-2005.pdf"
+    },
+    "question/mcq-52800532ecec81ea317c0bbf/option/2@77c8ca44568beddda45a534f38a775160727b1dd8db8c0acfadd6642f0a38b29": {
+      "firstSix": "א43 מכן ניתנו שוב הנחיות רפואיות",
+      "locator": "PDF p. 20",
+      "sha256": "4221ad874d1f290d4f3cc60cb16e326ebd2403c50e11a338a94c7dfad94e9fc7",
+      "source": "law/חוק החולה הנוטה למות, תשס_ו-2005.pdf"
+    },
+    "question/mcq-52800532ecec81ea317c0bbf/trap@c40c02ab53335fb215bf4f9df00a0a100fa1ff65c6c49a253a27e18e68fcaa1a": {
+      "firstSix": "א43 מכן ניתנו שוב הנחיות רפואיות",
+      "locator": "PDF p. 20",
+      "sha256": "4221ad874d1f290d4f3cc60cb16e326ebd2403c50e11a338a94c7dfad94e9fc7",
+      "source": "law/חוק החולה הנוטה למות, תשס_ו-2005.pdf"
+    },
+    "question/mcq-de625b9e324bfea06a586c39/opening@76d491e10802cc0f5ce64564f1cd01f750c8235f3083224bec3081f1dae0ff8e": {
+      "firstSix": "א1 הנוטה למות תוך איזון ראוי",
+      "locator": "PDF p. 1",
+      "sha256": "f03081302aa92ea70604f1932382e349d79b8dbf0814b8b0f1e8af9c01f6f13b",
+      "source": "law/חוק החולה הנוטה למות, תשס_ו-2005.pdf"
+    },
+    "question/mcq-de625b9e324bfea06a586c39/opening@5e68d49900a4060de77b09417f96bee90aa08aa8550b059c39227240b3c25a97": {
+      "firstSix": "א1 הנוטה למות תוך איזון ראוי",
+      "locator": "PDF p. 1",
+      "sha256": "f03081302aa92ea70604f1932382e349d79b8dbf0814b8b0f1e8af9c01f6f13b",
+      "source": "law/חוק החולה הנוטה למות, תשס_ו-2005.pdf"
+    },
+    "question/mcq-de625b9e324bfea06a586c39/option/2@4845d18e54eb50e06b030e7990bef983e7e588caa368d203acdc600d90e1983c": {
+      "firstSix": "א1 הנוטה למות תוך איזון ראוי",
+      "locator": "PDF p. 1",
+      "sha256": "f03081302aa92ea70604f1932382e349d79b8dbf0814b8b0f1e8af9c01f6f13b",
+      "source": "law/חוק החולה הנוטה למות, תשס_ו-2005.pdf"
+    },
+    "question/mcq-de625b9e324bfea06a586c39/option/1@c67428f9ef316f26c6d481e7e0ce80d17aa7fe570e2f6e08c1512f65293db0e1": {
+      "firstSix": "בהעדר הנחיות או החלטות כמפורט בסעיף",
+      "locator": "PDF p. 6",
+      "sha256": "f8406347202df9a15c91361186a2150d795a57924c6a345c7ae78e83975c78e5",
+      "source": "law/חוק החולה הנוטה למות, תשס_ו-2005.pdf"
+    },
+    "question/mcq-de625b9e324bfea06a586c39/trap@3c7ce2bd656d01a3a710190f7c99bf8306911d07f65d71d5d7ca2f5de5b203b7": {
+      "firstSix": "בהעדר הנחיות או החלטות כמפורט בסעיף",
+      "locator": "PDF p. 6",
+      "sha256": "f8406347202df9a15c91361186a2150d795a57924c6a345c7ae78e83975c78e5",
+      "source": "law/חוק החולה הנוטה למות, תשס_ו-2005.pdf"
+    },
+    "question/mcq-de625b9e324bfea06a586c39/option/0@b5f07514542987338bef7a4a4a46de5360313f7b434eec4080f6c39d80515f17": {
+      "firstSix": "א1 הנוטה למות תוך איזון ראוי",
+      "locator": "PDF p. 1",
+      "sha256": "f03081302aa92ea70604f1932382e349d79b8dbf0814b8b0f1e8af9c01f6f13b",
+      "source": "law/חוק החולה הנוטה למות, תשס_ו-2005.pdf"
+    },
+    "question/mcq-de625b9e324bfea06a586c39/option/3@e579c07f50696143d6d2e1a2d16f4bd3cc37017553e5b5027aa5caad7a983a54": {
+      "firstSix": "א1 הנוטה למות תוך איזון ראוי",
+      "locator": "PDF p. 1",
+      "sha256": "f03081302aa92ea70604f1932382e349d79b8dbf0814b8b0f1e8af9c01f6f13b",
+      "source": "law/חוק החולה הנוטה למות, תשס_ו-2005.pdf"
+    },
+    "question/mcq-3f99c17a0288f5635d22445f/option/1@ca00e1ccb9fd320f9eaff49f8aca9158e118319f4dfb4a6d3634727458d6ef08": {
+      "firstSix": "הנוהגים מעת לעת במערכת הבריאות בישראל",
+      "locator": "PDF p. 9",
+      "sha256": "a0c2e5b080d8aca2adc2b29d73d0a9b008edee02cc285abea1215ba0a7753e19",
+      "source": "law/חוק החולה הנוטה למות, תשס_ו-2005.pdf"
+    },
+    "question/mcq-3f99c17a0288f5635d22445f/option/3@7007f9805db46cb159283278cea3992c61bb6530c357eb86c01e5d9e93b37663": {
+      "firstSix": "הנוהגים מעת לעת במערכת הבריאות בישראל",
+      "locator": "PDF p. 9",
+      "sha256": "a0c2e5b080d8aca2adc2b29d73d0a9b008edee02cc285abea1215ba0a7753e19",
+      "source": "law/חוק החולה הנוטה למות, תשס_ו-2005.pdf"
+    },
+    "question/mcq-3f99c17a0288f5635d22445f/trap@744f7f2172ab81940d902ea4f681b3b320b5a5fc97911d6b0bff59248cd4a001": {
+      "firstSix": "הנוהגים מעת לעת במערכת הבריאות בישראל",
+      "locator": "PDF p. 9",
+      "sha256": "a0c2e5b080d8aca2adc2b29d73d0a9b008edee02cc285abea1215ba0a7753e19",
+      "source": "law/חוק החולה הנוטה למות, תשס_ו-2005.pdf"
+    },
+    "question/mcq-3f99c17a0288f5635d22445f/opening@c89c99da8cd3c7e49e52781e7c8f65ce575f70fdabe6097cf3e0d56263bc19a1": {
+      "firstSix": "לחוק זכויות החולה17 הוראות תיעוד לפי",
+      "locator": "PDF p. 8",
+      "sha256": "4595a2ce537dbe4dd52503de5d6f443d0f7e8991af8027856154313ac572ac3f",
+      "source": "law/חוק החולה הנוטה למות, תשס_ו-2005.pdf"
+    },
+    "question/mcq-3f99c17a0288f5635d22445f/opening@1a00b69d5f2e6bbf857ed26e16d8cebd095857c251d41b209b4ed1a7f4114064": {
+      "firstSix": "הנוהגים מעת לעת במערכת הבריאות בישראל",
+      "locator": "PDF p. 9",
+      "sha256": "a0c2e5b080d8aca2adc2b29d73d0a9b008edee02cc285abea1215ba0a7753e19",
+      "source": "law/חוק החולה הנוטה למות, תשס_ו-2005.pdf"
+    },
+    "question/mcq-3f99c17a0288f5635d22445f/option/2@8aac1bf04b04bc07f98472a21b55a9a56d8a7e72404a3d43d9f53188d61ad257": {
+      "firstSix": "הנוהגים מעת לעת במערכת הבריאות בישראל",
+      "locator": "PDF p. 9",
+      "sha256": "a0c2e5b080d8aca2adc2b29d73d0a9b008edee02cc285abea1215ba0a7753e19",
+      "source": "law/חוק החולה הנוטה למות, תשס_ו-2005.pdf"
+    },
+    "question/mcq-3f99c17a0288f5635d22445f/option/0@30c0ed2cbc467e5f6baad73fb17f12812c9470ee35d374efa2b5c0773b87a3f2": {
+      "firstSix": "הנוהגים מעת לעת במערכת הבריאות בישראל",
+      "locator": "PDF p. 9",
+      "sha256": "a0c2e5b080d8aca2adc2b29d73d0a9b008edee02cc285abea1215ba0a7753e19",
+      "source": "law/חוק החולה הנוטה למות, תשס_ו-2005.pdf"
+    },
+    "question/mcq-65e0853a12fc85d69cdf9915/opening@70e14ea3a1e449eee2942929a064be887bba56fb70181bc23df9aae004dfae12": {
+      "firstSix": "א47 שבהם קיימת מחלוקת בין הנוגעים",
+      "locator": "PDF p. 24",
+      "sha256": "cae562a5a257272da4d55c36ed0cfa6a8bf24507e955c327c680713732891724",
+      "source": "law/חוק החולה הנוטה למות, תשס_ו-2005.pdf"
+    },
+    "question/mcq-65e0853a12fc85d69cdf9915/opening@47ab899c722b1994abf959f68973990421af98b6718a3791d3f9e5e6bbf4f3d7": {
+      "firstSix": "כי אינו8 מטופל שנקבע לגביו לפי",
+      "locator": "PDF p. 24",
+      "sha256": "fcd4252f348051e4133121ef8db32c9f61b4e0a6b5a75761afacf66e0c7d960b",
+      "source": "law/חוק החולה הנוטה למות, תשס_ו-2005.pdf"
+    },
+    "question/mcq-65e0853a12fc85d69cdf9915/trap@f15b7a74ee00429025ebaa6e796d3c24197d8f28b6f361161bf811fb0f6ee683": {
+      "firstSix": "כי אינו8 מטופל שנקבע לגביו לפי",
+      "locator": "PDF p. 24",
+      "sha256": "fcd4252f348051e4133121ef8db32c9f61b4e0a6b5a75761afacf66e0c7d960b",
+      "source": "law/חוק החולה הנוטה למות, תשס_ו-2005.pdf"
+    },
+    "question/mcq-65e0853a12fc85d69cdf9915/option/0@d947ecebdb315d36bbdb2b5cbb6f7fe27f8e5768b9ec1162d31dabc2c8cc5b6c": {
+      "firstSix": "כי אינו8 מטופל שנקבע לגביו לפי",
+      "locator": "PDF p. 24",
+      "sha256": "fcd4252f348051e4133121ef8db32c9f61b4e0a6b5a75761afacf66e0c7d960b",
+      "source": "law/חוק החולה הנוטה למות, תשס_ו-2005.pdf"
+    },
+    "question/mcq-65e0853a12fc85d69cdf9915/option/1@b74699430cfb19a2832e48e38f62eddda8a2de15c51528f6d929bf395f4e3a7e": {
+      "firstSix": "כי אינו8 מטופל שנקבע לגביו לפי",
+      "locator": "PDF p. 24",
+      "sha256": "fcd4252f348051e4133121ef8db32c9f61b4e0a6b5a75761afacf66e0c7d960b",
+      "source": "law/חוק החולה הנוטה למות, תשס_ו-2005.pdf"
+    },
+    "question/mcq-65e0853a12fc85d69cdf9915/option/3@676fe14a0c1ad081046f7b1b1261f61132fc1abf2cf83cf31a4229d54b473b48": {
+      "firstSix": "כי אינו8 מטופל שנקבע לגביו לפי",
+      "locator": "PDF p. 24",
+      "sha256": "fcd4252f348051e4133121ef8db32c9f61b4e0a6b5a75761afacf66e0c7d960b",
+      "source": "law/חוק החולה הנוטה למות, תשס_ו-2005.pdf"
+    },
+    "question/mcq-65e0853a12fc85d69cdf9915/option/2@356d25a9168f7a819582985066b0ef1d6fc8aa4bdcd65a34dac300ce8e53d26e": {
+      "firstSix": "כי אינו8 מטופל שנקבע לגביו לפי",
+      "locator": "PDF p. 24",
+      "sha256": "fcd4252f348051e4133121ef8db32c9f61b4e0a6b5a75761afacf66e0c7d960b",
+      "source": "law/חוק החולה הנוטה למות, תשס_ו-2005.pdf"
+    },
+    "question/mcq-a3f6b4f5ff5afb2040a43458/option/0@1e0b07e569789e313b1530a4632b859bd6dc5e23b1474a85a2208183e70b6bc0": {
+      "firstSix": "א33 גבי טופס הנחיות רפואיות מקדימות",
+      "locator": "PDF p. 16",
+      "sha256": "cf9234c20075f80e1a0f05c0aeee7d0b5598cb34e52e13eb7fc63763728e4030",
+      "source": "law/חוק החולה הנוטה למות, תשס_ו-2005.pdf"
+    },
+    "question/mcq-a3f6b4f5ff5afb2040a43458/opening@ad92b132dad8999c9aa057bffa98b65a3e760b02607be65358f26108f8d3fd98": {
+      "firstSix": "א33 גבי טופס הנחיות רפואיות מקדימות",
+      "locator": "PDF p. 16",
+      "sha256": "cf9234c20075f80e1a0f05c0aeee7d0b5598cb34e52e13eb7fc63763728e4030",
+      "source": "law/חוק החולה הנוטה למות, תשס_ו-2005.pdf"
+    },
+    "question/mcq-a3f6b4f5ff5afb2040a43458/opening@00c993067b6089e5cab8047a969d252e400d11000dc558b0d6bdf79d25f6be44": {
+      "firstSix": "א33 גבי טופס הנחיות רפואיות מקדימות",
+      "locator": "PDF p. 16",
+      "sha256": "cf9234c20075f80e1a0f05c0aeee7d0b5598cb34e52e13eb7fc63763728e4030",
+      "source": "law/חוק החולה הנוטה למות, תשס_ו-2005.pdf"
+    },
+    "question/mcq-a3f6b4f5ff5afb2040a43458/trap@b9ddb16236f08ac5313e7fffad0b4ec4a7f99c92bea700679bd26525fd6ccb02": {
+      "firstSix": "א33 גבי טופס הנחיות רפואיות מקדימות",
+      "locator": "PDF p. 16",
+      "sha256": "cf9234c20075f80e1a0f05c0aeee7d0b5598cb34e52e13eb7fc63763728e4030",
+      "source": "law/חוק החולה הנוטה למות, תשס_ו-2005.pdf"
+    },
+    "question/mcq-a3f6b4f5ff5afb2040a43458/option/3@4d4c095349b2a967cb70b4feec68b07c3516c3528206e93247aea474f3e21743": {
+      "firstSix": "א33 גבי טופס הנחיות רפואיות מקדימות",
+      "locator": "PDF p. 16",
+      "sha256": "cf9234c20075f80e1a0f05c0aeee7d0b5598cb34e52e13eb7fc63763728e4030",
+      "source": "law/חוק החולה הנוטה למות, תשס_ו-2005.pdf"
+    },
+    "question/mcq-a3f6b4f5ff5afb2040a43458/option/2@9be6ff7f38aef92268749700c2fcdab908644821e4c1cfb89f5375860e42573f": {
+      "firstSix": "א33 גבי טופס הנחיות רפואיות מקדימות",
+      "locator": "PDF p. 16",
+      "sha256": "cf9234c20075f80e1a0f05c0aeee7d0b5598cb34e52e13eb7fc63763728e4030",
+      "source": "law/חוק החולה הנוטה למות, תשס_ו-2005.pdf"
+    },
+    "question/mcq-a3f6b4f5ff5afb2040a43458/option/1@8431480521ccb64af85a203323e9bf68453ced113ac73fdf4151dfed3e0ed4c9": {
+      "firstSix": "א33 גבי טופס הנחיות רפואיות מקדימות",
+      "locator": "PDF p. 16",
+      "sha256": "cf9234c20075f80e1a0f05c0aeee7d0b5598cb34e52e13eb7fc63763728e4030",
+      "source": "law/חוק החולה הנוטה למות, תשס_ו-2005.pdf"
+    },
+    "question/mcq-6bb7a472ee4fa80389615d51/option/2@a9f1abc896812ab491d5bd72792f7646abb4312ccb6f1615dfab2da480188657": {
+      "firstSix": "רופא אחראי מוסמך לקבוע כי חולה",
+      "locator": "PDF p. 7",
+      "sha256": "381dbce15f9b067034015622ade3f4e7d63b883f0d5f78afd85a25622a1eddd6",
+      "source": "law/חוק החולה הנוטה למות, תשס_ו-2005.pdf"
+    },
+    "question/mcq-6bb7a472ee4fa80389615d51/option/1@2e17b43422b3d5cd82d5e85cd7861200fd6984008c9b7bc4a32a9008afff4abb": {
+      "firstSix": "רופא אחראי מוסמך לקבוע כי חולה",
+      "locator": "PDF p. 7",
+      "sha256": "381dbce15f9b067034015622ade3f4e7d63b883f0d5f78afd85a25622a1eddd6",
+      "source": "law/חוק החולה הנוטה למות, תשס_ו-2005.pdf"
+    },
+    "question/mcq-6bb7a472ee4fa80389615d51/opening@9cbc1b944e2880e9da97b436367232b5f92def0f1343806a5fc54c63cb118656": {
+      "firstSix": "רופא אחראי מוסמך לקבוע כי חולה",
+      "locator": "PDF p. 7",
+      "sha256": "381dbce15f9b067034015622ade3f4e7d63b883f0d5f78afd85a25622a1eddd6",
+      "source": "law/חוק החולה הנוטה למות, תשס_ו-2005.pdf"
+    },
+    "question/mcq-6bb7a472ee4fa80389615d51/opening@a5dff2a9e66f52b3e381223d259f9391c91ee13188e4446f361161fc49b5fa18": {
+      "firstSix": "רופא אחראי מוסמך לקבוע כי חולה",
+      "locator": "PDF p. 7",
+      "sha256": "381dbce15f9b067034015622ade3f4e7d63b883f0d5f78afd85a25622a1eddd6",
+      "source": "law/חוק החולה הנוטה למות, תשס_ו-2005.pdf"
+    },
+    "question/mcq-6bb7a472ee4fa80389615d51/option/0@97d35610680e09b2e3a4615893e2c398682f22c2fd19b1f4af2d088954b27914": {
+      "firstSix": "רופא אחראי מוסמך לקבוע כי חולה",
+      "locator": "PDF p. 7",
+      "sha256": "381dbce15f9b067034015622ade3f4e7d63b883f0d5f78afd85a25622a1eddd6",
+      "source": "law/חוק החולה הנוטה למות, תשס_ו-2005.pdf"
+    },
+    "question/mcq-6bb7a472ee4fa80389615d51/option/3@776deab192d7a8b2214c92ff4dc07cc80a9f33800530e7543545318f2d95872f": {
+      "firstSix": "רופא אחראי מוסמך לקבוע כי חולה",
+      "locator": "PDF p. 7",
+      "sha256": "381dbce15f9b067034015622ade3f4e7d63b883f0d5f78afd85a25622a1eddd6",
+      "source": "law/חוק החולה הנוטה למות, תשס_ו-2005.pdf"
+    },
+    "question/mcq-6bb7a472ee4fa80389615d51/trap@059fb62837238525d6537b819a00fba349995fdc88ddbf2c5ebd91b6c112ed3b": {
+      "firstSix": "רופא אחראי מוסמך לקבוע כי חולה",
+      "locator": "PDF p. 7",
+      "sha256": "381dbce15f9b067034015622ade3f4e7d63b883f0d5f78afd85a25622a1eddd6",
+      "source": "law/חוק החולה הנוטה למות, תשס_ו-2005.pdf"
+    },
+    "question/mcq-7db32c744ae34f41f296515f/trap@dd54f831166c92be61d9a3424a9a16147906b22eec7a3e1e0fabc7c73dc97b6d": {
+      "firstSix": "א37 גבי טופס שנוסחו מובא בתוספת",
+      "locator": "PDF p. 18",
+      "sha256": "9db94ba59fcdb52b32ad36f6d2b96296d477fed868e399e137162b54a509277e",
+      "source": "law/חוק החולה הנוטה למות, תשס_ו-2005.pdf"
+    },
+    "question/mcq-7db32c744ae34f41f296515f/opening@423d9e5f7ca562582347b1dcd388428aa8e039a7b512e04c447d399d25903714": {
+      "firstSix": "בשינויים המחויבים2 ב33 סעיף בייפוי הכוח",
+      "locator": "PDF p. 19",
+      "sha256": "250a0148b217bffcbda052c092d5d3617d117147d807da4c72ce26515a74214e",
+      "source": "law/חוק החולה הנוטה למות, תשס_ו-2005.pdf"
+    },
+    "question/mcq-7db32c744ae34f41f296515f/opening@afb899f669fb74ef1c87dbad260ae8d28672302c396efde1ba7fa7b4bcc5dec1": {
+      "firstSix": "א37 גבי טופס שנוסחו מובא בתוספת",
+      "locator": "PDF p. 18",
+      "sha256": "9db94ba59fcdb52b32ad36f6d2b96296d477fed868e399e137162b54a509277e",
+      "source": "law/חוק החולה הנוטה למות, תשס_ו-2005.pdf"
+    },
+    "question/mcq-7db32c744ae34f41f296515f/option/0@759cdcb250f5058274f1e479fd81844e56660513c5d906c2f8030ae4d85bb59f": {
+      "firstSix": "א37 גבי טופס שנוסחו מובא בתוספת",
+      "locator": "PDF p. 18",
+      "sha256": "9db94ba59fcdb52b32ad36f6d2b96296d477fed868e399e137162b54a509277e",
+      "source": "law/חוק החולה הנוטה למות, תשס_ו-2005.pdf"
+    },
+    "question/mcq-7db32c744ae34f41f296515f/option/1@b0a53e0b8dc9078f3073eb52ff08da0f01eb3aa6d1cb2fd319d4ea49e6318a06": {
+      "firstSix": "א37 גבי טופס שנוסחו מובא בתוספת",
+      "locator": "PDF p. 18",
+      "sha256": "9db94ba59fcdb52b32ad36f6d2b96296d477fed868e399e137162b54a509277e",
+      "source": "law/חוק החולה הנוטה למות, תשס_ו-2005.pdf"
+    },
+    "question/mcq-7db32c744ae34f41f296515f/option/3@6bfde7f124fd4ae11b580d7d261a9e49024c17525978b90a02a4f2eb8ed17582": {
+      "firstSix": "בשינויים המחויבים2 ב33 סעיף בייפוי הכוח",
+      "locator": "PDF p. 19",
+      "sha256": "250a0148b217bffcbda052c092d5d3617d117147d807da4c72ce26515a74214e",
+      "source": "law/חוק החולה הנוטה למות, תשס_ו-2005.pdf"
+    },
+    "question/mcq-7db32c744ae34f41f296515f/option/2@f19ec74aebb2555a77a851ad8f53d25a83f72b654d75bb915d03bb611ebc18b1": {
+      "firstSix": "א37 גבי טופס שנוסחו מובא בתוספת",
+      "locator": "PDF p. 18",
+      "sha256": "9db94ba59fcdb52b32ad36f6d2b96296d477fed868e399e137162b54a509277e",
+      "source": "law/חוק החולה הנוטה למות, תשס_ו-2005.pdf"
+    },
+    "question/mcq-837f9818968d2dc7da0bc96e/option/3@bf89099d1e14fad8501e31b77bbab98dda4d5f24ea0bac4256217f4f14d9b83a": {
+      "firstSix": "הנחיות רפואיות מקדימות או ייפוי כוח",
+      "locator": "PDF p. 21",
+      "sha256": "3eaf83c7f7e2017c7160efba35ed23ffac72e480a7dfaa8994fcf66a9d38d2b7",
+      "source": "law/חוק החולה הנוטה למות, תשס_ו-2005.pdf"
+    },
+    "question/mcq-837f9818968d2dc7da0bc96e/option/2@ba0b38ef227f91483c3a57538e33c3726b9dbe59008e98527faea1a833642f1e": {
+      "firstSix": "הנחיות רפואיות מקדימות או ייפוי כוח",
+      "locator": "PDF p. 21",
+      "sha256": "3eaf83c7f7e2017c7160efba35ed23ffac72e480a7dfaa8994fcf66a9d38d2b7",
+      "source": "law/חוק החולה הנוטה למות, תשס_ו-2005.pdf"
+    },
+    "question/mcq-837f9818968d2dc7da0bc96e/option/0@c4d6f679c6e44895301548b034a1911f6add18efeaa3adaa13ff85357b104d9f": {
+      "firstSix": "הנחיות רפואיות מקדימות או ייפוי כוח",
+      "locator": "PDF p. 21",
+      "sha256": "3eaf83c7f7e2017c7160efba35ed23ffac72e480a7dfaa8994fcf66a9d38d2b7",
+      "source": "law/חוק החולה הנוטה למות, תשס_ו-2005.pdf"
+    },
+    "question/mcq-837f9818968d2dc7da0bc96e/trap@c85a8b7753ea6ee05d2823fda411916efefe39ee38f468842af99d7b97e442da": {
+      "firstSix": "הנחיות רפואיות מקדימות או ייפוי כוח",
+      "locator": "PDF p. 21",
+      "sha256": "3eaf83c7f7e2017c7160efba35ed23ffac72e480a7dfaa8994fcf66a9d38d2b7",
+      "source": "law/חוק החולה הנוטה למות, תשס_ו-2005.pdf"
+    },
+    "question/mcq-837f9818968d2dc7da0bc96e/opening@4c4da1705943bb09e7e3e981d802a809267008f042b218ab3756b7eeb9bed3ed": {
+      "firstSix": "הנחיות רפואיות מקדימות או ייפוי כוח",
+      "locator": "PDF p. 21",
+      "sha256": "3eaf83c7f7e2017c7160efba35ed23ffac72e480a7dfaa8994fcf66a9d38d2b7",
+      "source": "law/חוק החולה הנוטה למות, תשס_ו-2005.pdf"
+    },
+    "question/mcq-837f9818968d2dc7da0bc96e/opening@99bf16d7fd0113435c1d1106a44149269bd90375b24f39460aaeeaf0b1a01601": {
+      "firstSix": "הנחיות רפואיות מקדימות או ייפוי כוח",
+      "locator": "PDF p. 21",
+      "sha256": "3eaf83c7f7e2017c7160efba35ed23ffac72e480a7dfaa8994fcf66a9d38d2b7",
+      "source": "law/חוק החולה הנוטה למות, תשס_ו-2005.pdf"
+    },
+    "question/mcq-837f9818968d2dc7da0bc96e/option/1@2440837cceeaf744a99daa962b03cd5612a3ff1aa7d5db7bca085a71da5c369f": {
+      "firstSix": "הנחיות רפואיות מקדימות או ייפוי כוח",
+      "locator": "PDF p. 21",
+      "sha256": "3eaf83c7f7e2017c7160efba35ed23ffac72e480a7dfaa8994fcf66a9d38d2b7",
+      "source": "law/חוק החולה הנוטה למות, תשס_ו-2005.pdf"
+    },
+    "question/mcq-c1ccbb8fa3fae19de6db05d3/option/2@d71eae6a11d1ab57927547a96b74cb85aadf715f1cf15bc0c7f7614de082504e": {
+      "firstSix": "הנוהגים מעת לעת במערכת הבריאות בישראל",
+      "locator": "PDF p. 9",
+      "sha256": "a0c2e5b080d8aca2adc2b29d73d0a9b008edee02cc285abea1215ba0a7753e19",
+      "source": "law/חוק החולה הנוטה למות, תשס_ו-2005.pdf"
+    },
+    "question/mcq-c1ccbb8fa3fae19de6db05d3/option/0@d55cc52eb2191af3aa1f3ca7d971521831fcd32ee7e4a733b4dc9a23fbec34cb": {
+      "firstSix": "א34 שנים מיום חתימת טופס ההנחיות",
+      "locator": "PDF p. 17",
+      "sha256": "3ffdbba8457b072ce343257b795bb176efb6bd599b09ede81aec3afa5cdcbdf5",
+      "source": "law/חוק החולה הנוטה למות, תשס_ו-2005.pdf"
+    },
+    "question/mcq-c1ccbb8fa3fae19de6db05d3/opening@6ddaab88ec5330e5e6f45e51437009cb375b0eba55767084f339c73063ed26a1": {
+      "firstSix": "הנוהגים מעת לעת במערכת הבריאות בישראל",
+      "locator": "PDF p. 9",
+      "sha256": "a0c2e5b080d8aca2adc2b29d73d0a9b008edee02cc285abea1215ba0a7753e19",
+      "source": "law/חוק החולה הנוטה למות, תשס_ו-2005.pdf"
+    },
+    "question/mcq-c1ccbb8fa3fae19de6db05d3/opening@3356913660c2bfc1c975cf9f5d96b7dce820ae88f8e38c02c229faee82535bb9": {
+      "firstSix": "א34 שנים מיום חתימת טופס ההנחיות",
+      "locator": "PDF p. 17",
+      "sha256": "3ffdbba8457b072ce343257b795bb176efb6bd599b09ede81aec3afa5cdcbdf5",
+      "source": "law/חוק החולה הנוטה למות, תשס_ו-2005.pdf"
+    },
+    "question/mcq-c1ccbb8fa3fae19de6db05d3/option/1@3d101ea6f5f07374e2b9c199327761b2263c1aa4d51ab553539dbd38dc6bc679": {
+      "firstSix": "הנוהגים מעת לעת במערכת הבריאות בישראל",
+      "locator": "PDF p. 9",
+      "sha256": "a0c2e5b080d8aca2adc2b29d73d0a9b008edee02cc285abea1215ba0a7753e19",
+      "source": "law/חוק החולה הנוטה למות, תשס_ו-2005.pdf"
+    },
+    "question/mcq-c1ccbb8fa3fae19de6db05d3/option/3@22c31a4f774de8d988bf66ca7b5150de9d647170ed2924621bf588ca0c350c8f": {
+      "firstSix": "א34 שנים מיום חתימת טופס ההנחיות",
+      "locator": "PDF p. 17",
+      "sha256": "3ffdbba8457b072ce343257b795bb176efb6bd599b09ede81aec3afa5cdcbdf5",
+      "source": "law/חוק החולה הנוטה למות, תשס_ו-2005.pdf"
+    },
+    "question/mcq-c1ccbb8fa3fae19de6db05d3/trap@f27ee13945ddf15c365f5557d8ac8f1d8ab1a712d60e1dce6ccfd1ce170b926a": {
+      "firstSix": "הנוהגים מעת לעת במערכת הבריאות בישראל",
+      "locator": "PDF p. 9",
+      "sha256": "a0c2e5b080d8aca2adc2b29d73d0a9b008edee02cc285abea1215ba0a7753e19",
+      "source": "law/חוק החולה הנוטה למות, תשס_ו-2005.pdf"
+    },
+    "question/mcq-ccdea202780e9e5c713a30fa/option/0@8d263c500430a3406a4bf40e7312986da188a374a42b62ea58466f711238e29a": {
+      "firstSix": "א32 שהנותן קיבל מרופא או מאחות",
+      "locator": "PDF p. 16",
+      "sha256": "11985fe745bea584489ca1e703850710ea6c8a6d7606ab51fb199bc480def1d6",
+      "source": "law/חוק החולה הנוטה למות, תשס_ו-2005.pdf"
+    },
+    "question/mcq-ccdea202780e9e5c713a30fa/option/1@8a377c3039d862f0363c09b4c31a13d0ccbfb4904039712d8f64405af85a1f9b": {
+      "firstSix": "א32 שהנותן קיבל מרופא או מאחות",
+      "locator": "PDF p. 16",
+      "sha256": "11985fe745bea584489ca1e703850710ea6c8a6d7606ab51fb199bc480def1d6",
+      "source": "law/חוק החולה הנוטה למות, תשס_ו-2005.pdf"
+    },
+    "question/mcq-ccdea202780e9e5c713a30fa/option/3@edb51224205a72ee4eb97695621a3f20e6145a2bec22c2bc239ae3908c5c95f9": {
+      "firstSix": "א32 שהנותן קיבל מרופא או מאחות",
+      "locator": "PDF p. 16",
+      "sha256": "11985fe745bea584489ca1e703850710ea6c8a6d7606ab51fb199bc480def1d6",
+      "source": "law/חוק החולה הנוטה למות, תשס_ו-2005.pdf"
+    },
+    "question/mcq-ccdea202780e9e5c713a30fa/opening@a049679da18b6ece01bd8ea9e68e0552f7cf9d06bfe232e0e491772906991664": {
+      "firstSix": "א32 שהנותן קיבל מרופא או מאחות",
+      "locator": "PDF p. 16",
+      "sha256": "11985fe745bea584489ca1e703850710ea6c8a6d7606ab51fb199bc480def1d6",
+      "source": "law/חוק החולה הנוטה למות, תשס_ו-2005.pdf"
+    },
+    "question/mcq-ccdea202780e9e5c713a30fa/opening@963a738bdabdf7d9c7b51532cbd0f125c45c735935a5ba325ffa7cb9910478b1": {
+      "firstSix": "א32 שהנותן קיבל מרופא או מאחות",
+      "locator": "PDF p. 16",
+      "sha256": "11985fe745bea584489ca1e703850710ea6c8a6d7606ab51fb199bc480def1d6",
+      "source": "law/חוק החולה הנוטה למות, תשס_ו-2005.pdf"
+    },
+    "question/mcq-ccdea202780e9e5c713a30fa/option/2@dc2590a54c763a2ae979a454b81e55a969eec6edaa6a3a2fbef3a51dcb38e7c5": {
+      "firstSix": "א32 שהנותן קיבל מרופא או מאחות",
+      "locator": "PDF p. 16",
+      "sha256": "11985fe745bea584489ca1e703850710ea6c8a6d7606ab51fb199bc480def1d6",
+      "source": "law/חוק החולה הנוטה למות, תשס_ו-2005.pdf"
+    },
+    "question/mcq-ccdea202780e9e5c713a30fa/trap@553804a2bbd60cb33724a7ab336b5f583a2fadeca8c4b7a488e281f2673893b9": {
+      "firstSix": "א32 שהנותן קיבל מרופא או מאחות",
+      "locator": "PDF p. 16",
+      "sha256": "11985fe745bea584489ca1e703850710ea6c8a6d7606ab51fb199bc480def1d6",
+      "source": "law/חוק החולה הנוטה למות, תשס_ו-2005.pdf"
+    },
+    "question/mcq-4665d432f907f4d47cc149df/option/1@d7acbb77456411e6e5b78fd3946b0ea9efbceecb00a364af558487aec1e4a772": {
+      "firstSix": "א42 מקדימות לפי הוראות סימן ב",
+      "locator": "PDF p. 20",
+      "sha256": "06efec92e1a6ce9b1fa0b78b0fd35b6f704eab45b0e7d086c3c8a3daaadb7047",
+      "source": "law/חוק החולה הנוטה למות, תשס_ו-2005.pdf"
+    },
+    "question/mcq-4665d432f907f4d47cc149df/option/0@037b50d5d9983232943ba6e40eec1fc7e27a39992df92da07f35d359f5e244b9": {
+      "firstSix": "א42 מקדימות לפי הוראות סימן ב",
+      "locator": "PDF p. 20",
+      "sha256": "06efec92e1a6ce9b1fa0b78b0fd35b6f704eab45b0e7d086c3c8a3daaadb7047",
+      "source": "law/חוק החולה הנוטה למות, תשס_ו-2005.pdf"
+    },
+    "question/mcq-4665d432f907f4d47cc149df/option/2@f790f7bf07cd8472554fc07aa236595f962763ec5ff7f47550ceecb59217bf13": {
+      "firstSix": "א42 מקדימות לפי הוראות סימן ב",
+      "locator": "PDF p. 20",
+      "sha256": "06efec92e1a6ce9b1fa0b78b0fd35b6f704eab45b0e7d086c3c8a3daaadb7047",
+      "source": "law/חוק החולה הנוטה למות, תשס_ו-2005.pdf"
+    },
+    "question/mcq-4665d432f907f4d47cc149df/option/3@576bb01ec1f11a78b9780dc29114a1b1d5811c93fac061796f5c2aa8158142c5": {
+      "firstSix": "א42 מקדימות לפי הוראות סימן ב",
+      "locator": "PDF p. 20",
+      "sha256": "06efec92e1a6ce9b1fa0b78b0fd35b6f704eab45b0e7d086c3c8a3daaadb7047",
+      "source": "law/חוק החולה הנוטה למות, תשס_ו-2005.pdf"
+    },
+    "question/mcq-4665d432f907f4d47cc149df/trap@8745c8831b24b7da852bf0374ceb81485204658090d945f040c7865b87f337aa": {
+      "firstSix": "א42 מקדימות לפי הוראות סימן ב",
+      "locator": "PDF p. 20",
+      "sha256": "06efec92e1a6ce9b1fa0b78b0fd35b6f704eab45b0e7d086c3c8a3daaadb7047",
+      "source": "law/חוק החולה הנוטה למות, תשס_ו-2005.pdf"
+    },
+    "question/mcq-4665d432f907f4d47cc149df/opening@d5dd0a048cf903538fc91455fe83fc4aa023720e58a49122a8f4ba8211f4fd00": {
+      "firstSix": "א42 מקדימות לפי הוראות סימן ב",
+      "locator": "PDF p. 20",
+      "sha256": "06efec92e1a6ce9b1fa0b78b0fd35b6f704eab45b0e7d086c3c8a3daaadb7047",
+      "source": "law/חוק החולה הנוטה למות, תשס_ו-2005.pdf"
+    },
+    "question/mcq-4665d432f907f4d47cc149df/opening@274e5a1b05b1566ce85ea5c8432f8a2f06364afdac27e8d224645344e61e153e": {
+      "firstSix": "א42 מקדימות לפי הוראות סימן ב",
+      "locator": "PDF p. 20",
+      "sha256": "06efec92e1a6ce9b1fa0b78b0fd35b6f704eab45b0e7d086c3c8a3daaadb7047",
+      "source": "law/חוק החולה הנוטה למות, תשס_ו-2005.pdf"
+    },
+    "question/mcq-5694c38fb949496efb4aa5f4/option/1@998cbe6d4c805542ba8fe456752afd7944db9079b92d0d976067ca4df64f4918": {
+      "firstSix": "א32 שהנותן קיבל מרופא או מאחות",
+      "locator": "PDF p. 16",
+      "sha256": "11985fe745bea584489ca1e703850710ea6c8a6d7606ab51fb199bc480def1d6",
+      "source": "law/חוק החולה הנוטה למות, תשס_ו-2005.pdf"
+    },
+    "question/mcq-5694c38fb949496efb4aa5f4/opening@325533c1673060d55912bd9e2b58179d529bf288e6171198a4a64a76423d5bb9": {
+      "firstSix": "בחתימת ידם על גבי טופס ההנחיות",
+      "locator": "PDF p. 17",
+      "sha256": "d07f2d7f30042112eb48982090b86cca3a9870cddf59a07d3256a15003b4cc3f",
+      "source": "law/חוק החולה הנוטה למות, תשס_ו-2005.pdf"
+    },
+    "question/mcq-5694c38fb949496efb4aa5f4/opening@963ba99cf1b51f72bdc69322aebcba8626315e997f55c1cffb058cbdd60e05c4": {
+      "firstSix": "בחתימת ידם על גבי טופס ההנחיות",
+      "locator": "PDF p. 17",
+      "sha256": "d07f2d7f30042112eb48982090b86cca3a9870cddf59a07d3256a15003b4cc3f",
+      "source": "law/חוק החולה הנוטה למות, תשס_ו-2005.pdf"
+    },
+    "question/mcq-5694c38fb949496efb4aa5f4/option/2@706309ce895b7d909326a4ef1bd00e1393256fa04d694e8f9250828c9a927606": {
+      "firstSix": "א32 שהנותן קיבל מרופא או מאחות",
+      "locator": "PDF p. 16",
+      "sha256": "11985fe745bea584489ca1e703850710ea6c8a6d7606ab51fb199bc480def1d6",
+      "source": "law/חוק החולה הנוטה למות, תשס_ו-2005.pdf"
+    },
+    "question/mcq-5694c38fb949496efb4aa5f4/trap@afd2d5c7863b10ed085025a61d64059eef6f8375fafa040bca587b6414c935a1": {
+      "firstSix": "א33 גבי טופס הנחיות רפואיות מקדימות",
+      "locator": "PDF p. 16",
+      "sha256": "cf9234c20075f80e1a0f05c0aeee7d0b5598cb34e52e13eb7fc63763728e4030",
+      "source": "law/חוק החולה הנוטה למות, תשס_ו-2005.pdf"
+    },
+    "question/mcq-5694c38fb949496efb4aa5f4/option/0@a8004dff98a90ece91ed0fb3f7ae537ea3ac2a1efdb54c6145b75e46e31e8da4": {
+      "firstSix": "אדם רשאי להביע את רצונו מראש",
+      "locator": "PDF p. 16",
+      "sha256": "421878dd4866506a11b021ed8228533ac5ff9ac62fe156a5fa93a38da5bc6b5a",
+      "source": "law/חוק החולה הנוטה למות, תשס_ו-2005.pdf"
+    },
+    "question/mcq-5694c38fb949496efb4aa5f4/option/3@78bfbb853f517c7ab4204848767f3b5aee6441cff6d0fa97417c9830973f044f": {
+      "firstSix": "בחתימת ידם על גבי טופס ההנחיות",
+      "locator": "PDF p. 17",
+      "sha256": "d07f2d7f30042112eb48982090b86cca3a9870cddf59a07d3256a15003b4cc3f",
+      "source": "law/חוק החולה הנוטה למות, תשס_ו-2005.pdf"
+    },
+    "question/mcq-63697cf4ef138500d3ffdea8/option/1@eced0ea924e8a76a724654d4507db2cc5105611258f02dc927b49968f8ffd429": {
+      "firstSix": "בהעדר הנחיות או החלטות כמפורט בסעיף",
+      "locator": "PDF p. 6",
+      "sha256": "f8406347202df9a15c91361186a2150d795a57924c6a345c7ae78e83975c78e5",
+      "source": "law/חוק החולה הנוטה למות, תשס_ו-2005.pdf"
+    },
+    "question/mcq-63697cf4ef138500d3ffdea8/opening@0a9850919fba3fbfc92c1e3a304b562189daae182412fba1157ce182e67e3651": {
+      "firstSix": "חולים רופא אישי רופא שיש לו",
+      "locator": "PDF p. 5",
+      "sha256": "dac42b2bc4a3b75e8e7bc218e4e76b697b492ebf7a33cacb916cd474d7ff5c39",
+      "source": "law/חוק החולה הנוטה למות, תשס_ו-2005.pdf"
+    },
+    "question/mcq-63697cf4ef138500d3ffdea8/opening@4a8fdab6b2fdece90c8ad0e677902e6bafe09714125c33ffe23f4d9ac6de1917": {
+      "firstSix": "חולים רופא אישי רופא שיש לו",
+      "locator": "PDF p. 5",
+      "sha256": "dac42b2bc4a3b75e8e7bc218e4e76b697b492ebf7a33cacb916cd474d7ff5c39",
+      "source": "law/חוק החולה הנוטה למות, תשס_ו-2005.pdf"
+    },
+    "question/mcq-63697cf4ef138500d3ffdea8/option/2@243c8d3d043c1d15a0b8235306063d2c08ea21823d880d8f6edc3e231c831980": {
+      "firstSix": "חולים רופא אישי רופא שיש לו",
+      "locator": "PDF p. 5",
+      "sha256": "dac42b2bc4a3b75e8e7bc218e4e76b697b492ebf7a33cacb916cd474d7ff5c39",
+      "source": "law/חוק החולה הנוטה למות, תשס_ו-2005.pdf"
+    },
+    "question/mcq-63697cf4ef138500d3ffdea8/option/3@f568672685ea90519d494c30f36c55db1012286cbc6c523be891680d870eeb87": {
+      "firstSix": "חולים רופא אישי רופא שיש לו",
+      "locator": "PDF p. 5",
+      "sha256": "dac42b2bc4a3b75e8e7bc218e4e76b697b492ebf7a33cacb916cd474d7ff5c39",
+      "source": "law/חוק החולה הנוטה למות, תשס_ו-2005.pdf"
+    },
+    "question/mcq-63697cf4ef138500d3ffdea8/option/0@993e612e474f41fc4ea16858910ca9e4b2c65cd2647973617a088ae8c39047e1": {
+      "firstSix": "חולים רופא אישי רופא שיש לו",
+      "locator": "PDF p. 5",
+      "sha256": "dac42b2bc4a3b75e8e7bc218e4e76b697b492ebf7a33cacb916cd474d7ff5c39",
+      "source": "law/חוק החולה הנוטה למות, תשס_ו-2005.pdf"
+    },
+    "question/mcq-63697cf4ef138500d3ffdea8/trap@a758071e34083e11814b10ddd33e9c51effa6adb274b00a172662ca298756da0": {
+      "firstSix": "חולים רופא אישי רופא שיש לו",
+      "locator": "PDF p. 5",
+      "sha256": "dac42b2bc4a3b75e8e7bc218e4e76b697b492ebf7a33cacb916cd474d7ff5c39",
+      "source": "law/חוק החולה הנוטה למות, תשס_ו-2005.pdf"
+    },
+    "question/mcq-a4ba25826c14557932e374a7/option/2@a6d5c1ee1f89748e238dd672a537fb34485290ffc8aa99044828cf33eb18a2b1": {
+      "firstSix": "שהיא נעשית מתוך חסד וחמלה ובין",
+      "locator": "PDF p. 12",
+      "sha256": "c824c6e7bd32c7783e79451f23758fa5bcedb30efa98b64788c8399f7c5f7373",
+      "source": "law/חוק החולה הנוטה למות, תשס_ו-2005.pdf"
+    },
+    "question/mcq-a4ba25826c14557932e374a7/opening@064d700f5982dc3899bf38839d278488aa474499279e41c2281e58d9fe3897ea": {
+      "firstSix": "שהיא נעשית מתוך חסד וחמלה ובין",
+      "locator": "PDF p. 12",
+      "sha256": "c824c6e7bd32c7783e79451f23758fa5bcedb30efa98b64788c8399f7c5f7373",
+      "source": "law/חוק החולה הנוטה למות, תשס_ו-2005.pdf"
+    },
+    "question/mcq-a4ba25826c14557932e374a7/opening@8f144bd699b1c7d9a58098cb7d1f155b87f66f8097d1066e1645614b87473342": {
+      "firstSix": "שהיא נעשית מתוך חסד וחמלה ובין",
+      "locator": "PDF p. 12",
+      "sha256": "c824c6e7bd32c7783e79451f23758fa5bcedb30efa98b64788c8399f7c5f7373",
+      "source": "law/חוק החולה הנוטה למות, תשס_ו-2005.pdf"
+    },
+    "question/mcq-a4ba25826c14557932e374a7/option/0@3da711e54933e98887365be1216f22bd41e8a5de00cecb0db02c60594d2cdae6": {
+      "firstSix": "שהיא נעשית מתוך חסד וחמלה ובין",
+      "locator": "PDF p. 12",
+      "sha256": "c824c6e7bd32c7783e79451f23758fa5bcedb30efa98b64788c8399f7c5f7373",
+      "source": "law/חוק החולה הנוטה למות, תשס_ו-2005.pdf"
+    },
+    "question/mcq-a4ba25826c14557932e374a7/trap@bbeb7c5ef1849e31d78271a1a82317bdeb573332511c4317802288626ecb2e7c": {
+      "firstSix": "שהיא נעשית מתוך חסד וחמלה ובין",
+      "locator": "PDF p. 12",
+      "sha256": "c824c6e7bd32c7783e79451f23758fa5bcedb30efa98b64788c8399f7c5f7373",
+      "source": "law/חוק החולה הנוטה למות, תשס_ו-2005.pdf"
+    },
+    "question/mcq-a4ba25826c14557932e374a7/option/1@fb2d04d8c255774442d0d9224407e376341b9be32889e2714507921e68592baa": {
+      "firstSix": "חולים רופא אישי רופא שיש לו",
+      "locator": "PDF p. 5",
+      "sha256": "dac42b2bc4a3b75e8e7bc218e4e76b697b492ebf7a33cacb916cd474d7ff5c39",
+      "source": "law/חוק החולה הנוטה למות, תשס_ו-2005.pdf"
+    },
+    "question/mcq-a4ba25826c14557932e374a7/option/3@579623a99b0275f73e08dbcf94909d62df13e3a905fd9a10145b5c882a76c479": {
+      "firstSix": "א18 לחוק זכויות החולה אלא3 15",
+      "locator": "PDF p. 11",
+      "sha256": "19124a3918a951611645ddbd0f3a49e8160039c90b6fb1ec85d1c7aef665dbd5",
+      "source": "law/חוק החולה הנוטה למות, תשס_ו-2005.pdf"
+    },
+    "question/mcq-78b9dd3c11a02a439fd6c18e/option/0@bc113702703afb313cbbb1803db8b2b5ecfefc266b799795015e751bebcca630": {
+      "firstSix": "שההנחיות הרפואיות אינן מתאימות לנסיבות המקרה",
+      "locator": "PDF p. 18",
+      "sha256": "6493b541053d09a472fc161090f64a18e27d2264b58b9589e83201ad126a8877",
+      "source": "law/חוק החולה הנוטה למות, תשס_ו-2005.pdf"
+    },
+    "question/mcq-78b9dd3c11a02a439fd6c18e/opening@d48323e4ed8e026749b559e73cacd736cdbe56b6b6b8b76ef5944096c4575547": {
+      "firstSix": "א34 שנים מיום חתימת טופס ההנחיות",
+      "locator": "PDF p. 17",
+      "sha256": "3ffdbba8457b072ce343257b795bb176efb6bd599b09ede81aec3afa5cdcbdf5",
+      "source": "law/חוק החולה הנוטה למות, תשס_ו-2005.pdf"
+    },
+    "question/mcq-78b9dd3c11a02a439fd6c18e/opening@f6a29d27feace73e89f7d6ea5675ce15339b91612d6f3a8a8f3a24aa93d0e83d": {
+      "firstSix": "א44 רפואיות מקדימות וייפויי כוח וימנה",
+      "locator": "PDF p. 21",
+      "sha256": "55a3f8a667a941e35750ab98327a60437d32829cda6c14a22deaea3f4ecbd576",
+      "source": "law/חוק החולה הנוטה למות, תשס_ו-2005.pdf"
+    },
+    "question/mcq-78b9dd3c11a02a439fd6c18e/option/2@b7a8ed5d62356dbf87004a562da9f0cc2012ef9f87431435d3bf7a7469a7f704": {
+      "firstSix": "א34 שנים מיום חתימת טופס ההנחיות",
+      "locator": "PDF p. 17",
+      "sha256": "3ffdbba8457b072ce343257b795bb176efb6bd599b09ede81aec3afa5cdcbdf5",
+      "source": "law/חוק החולה הנוטה למות, תשס_ו-2005.pdf"
+    },
+    "question/mcq-78b9dd3c11a02a439fd6c18e/option/1@37f380b3490be5dde84532974f7afe00f9ffdf44d70ed7cbf155bbe2946337f0": {
+      "firstSix": "א34 שנים מיום חתימת טופס ההנחיות",
+      "locator": "PDF p. 17",
+      "sha256": "3ffdbba8457b072ce343257b795bb176efb6bd599b09ede81aec3afa5cdcbdf5",
+      "source": "law/חוק החולה הנוטה למות, תשס_ו-2005.pdf"
+    },
+    "question/mcq-78b9dd3c11a02a439fd6c18e/trap@07bff36e90df7db965a74142ea205e556bfe1e91985ead5eb35d2b10f9f9fd40": {
+      "firstSix": "א34 שנים מיום חתימת טופס ההנחיות",
+      "locator": "PDF p. 17",
+      "sha256": "3ffdbba8457b072ce343257b795bb176efb6bd599b09ede81aec3afa5cdcbdf5",
+      "source": "law/חוק החולה הנוטה למות, תשס_ו-2005.pdf"
+    },
+    "question/mcq-78b9dd3c11a02a439fd6c18e/option/3@b2d6c9aa8183b8b453f44e57bbb1ff6eb3b7af1c97e045ee23359a53461ce808": {
+      "firstSix": "רופא אחראי מוסמך לקבוע כי חולה",
+      "locator": "PDF p. 7",
+      "sha256": "381dbce15f9b067034015622ade3f4e7d63b883f0d5f78afd85a25622a1eddd6",
+      "source": "law/חוק החולה הנוטה למות, תשס_ו-2005.pdf"
+    },
+    "question/mcq-0423ebcb53694bba705308c1/option/3@676a60bba758394536384dd40da548c98266520448895f0d0e822ee36db039aa": {
+      "firstSix": "רופא אחראי מוסמך לקבוע כי חולה",
+      "locator": "PDF p. 7",
+      "sha256": "381dbce15f9b067034015622ade3f4e7d63b883f0d5f78afd85a25622a1eddd6",
+      "source": "law/חוק החולה הנוטה למות, תשס_ו-2005.pdf"
+    },
+    "question/mcq-0423ebcb53694bba705308c1/opening@8c32c069de879fa327635a980b8e422e4bbf4db56b32f6fb93b562a1bf0c6eb7": {
+      "firstSix": "רופא אחראי מוסמך לקבוע כי חולה",
+      "locator": "PDF p. 7",
+      "sha256": "381dbce15f9b067034015622ade3f4e7d63b883f0d5f78afd85a25622a1eddd6",
+      "source": "law/חוק החולה הנוטה למות, תשס_ו-2005.pdf"
+    },
+    "question/mcq-0423ebcb53694bba705308c1/opening@149f3cf01f245b48e67e66e7712d3145334f5789e57b12f5e39dd194d7f9aa9d": {
+      "firstSix": "רופא אחראי מוסמך לקבוע כי חולה",
+      "locator": "PDF p. 7",
+      "sha256": "381dbce15f9b067034015622ade3f4e7d63b883f0d5f78afd85a25622a1eddd6",
+      "source": "law/חוק החולה הנוטה למות, תשס_ו-2005.pdf"
+    },
+    "question/mcq-0423ebcb53694bba705308c1/trap@fefb15fe8299a6c2918a4a899d2b3d4ddf715ff81b90d3a75f799dc546c0add6": {
+      "firstSix": "ב חולה בשלב סופי16 על אף",
+      "locator": "PDF p. 11",
+      "sha256": "0b582ec0f6ef4bc6311fb41e14f4fcf654d91c09edac20b2e9e50e525a9630c2",
+      "source": "law/חוק החולה הנוטה למות, תשס_ו-2005.pdf"
+    },
+    "question/mcq-0423ebcb53694bba705308c1/option/1@7c7fa0a1b88d89ffd6df20112ff1b2f82103cd3952c4f3929bd3b3eabfb3d369": {
+      "firstSix": "ב חולה בשלב סופי16 על אף",
+      "locator": "PDF p. 11",
+      "sha256": "0b582ec0f6ef4bc6311fb41e14f4fcf654d91c09edac20b2e9e50e525a9630c2",
+      "source": "law/חוק החולה הנוטה למות, תשס_ו-2005.pdf"
+    },
+    "question/mcq-0423ebcb53694bba705308c1/option/2@96fee9dd078b9ec6a5300739a816d83202827f66ab3d3d53fe56339beb9a9401": {
+      "firstSix": "ב חולה בשלב סופי16 על אף",
+      "locator": "PDF p. 11",
+      "sha256": "0b582ec0f6ef4bc6311fb41e14f4fcf654d91c09edac20b2e9e50e525a9630c2",
+      "source": "law/חוק החולה הנוטה למות, תשס_ו-2005.pdf"
+    },
+    "question/mcq-0423ebcb53694bba705308c1/option/0@8ad9bfdc08c361e37cee1558c4bde9b902ab2d30c679298850fd85ad20702579": {
+      "firstSix": "ב חולה בשלב סופי16 על אף",
+      "locator": "PDF p. 11",
+      "sha256": "0b582ec0f6ef4bc6311fb41e14f4fcf654d91c09edac20b2e9e50e525a9630c2",
+      "source": "law/חוק החולה הנוטה למות, תשס_ו-2005.pdf"
+    },
+    "question/mcq-fc2252a620410d032fdb8cd8/opening@708c19a722bb7feccc275b0626e1572b1e7ca5ab3ca6bdeb2e06a89e56a8494c": {
+      "firstSix": "א15 אינו רוצה שחייו יוארכו יש",
+      "locator": "PDF p. 10",
+      "sha256": "85bc448a0255f5f50ef4af0ffd2f420f11efb5f0b51b21f28699b08a931bc1a8",
+      "source": "law/חוק החולה הנוטה למות, תשס_ו-2005.pdf"
+    },
+    "question/mcq-fc2252a620410d032fdb8cd8/opening@47894eeb1b1e50724239b79c12c52a74015ac2efe022edb50b48c3e9036f3de2": {
+      "firstSix": "א15 אינו רוצה שחייו יוארכו יש",
+      "locator": "PDF p. 10",
+      "sha256": "85bc448a0255f5f50ef4af0ffd2f420f11efb5f0b51b21f28699b08a931bc1a8",
+      "source": "law/חוק החולה הנוטה למות, תשס_ו-2005.pdf"
+    },
+    "question/mcq-fc2252a620410d032fdb8cd8/option/0@0e5472615843e82e3be583472e23cc8abfa8026e161e5d9615fd679f96df5158": {
+      "firstSix": "א16 ב5 סבל משמעותי שנקבע לגביו",
+      "locator": "PDF p. 10",
+      "sha256": "7ac99170c086d3138e9a831902608c0e4531b9d7a21f8a8bb28d4e6030ab66aa",
+      "source": "law/חוק החולה הנוטה למות, תשס_ו-2005.pdf"
+    },
+    "question/mcq-fc2252a620410d032fdb8cd8/option/2@ed4b9cdc140a0598b2484fc684fb100893d76e4b7c654f07bc1205fd9b76b998": {
+      "firstSix": "א15 אינו רוצה שחייו יוארכו יש",
+      "locator": "PDF p. 10",
+      "sha256": "85bc448a0255f5f50ef4af0ffd2f420f11efb5f0b51b21f28699b08a931bc1a8",
+      "source": "law/חוק החולה הנוטה למות, תשס_ו-2005.pdf"
+    },
+    "question/mcq-fc2252a620410d032fdb8cd8/trap@0e43a8390251ec1cbe72c840c0969b83ca0859b9c0152088c1e36a91fb204e28": {
+      "firstSix": "א15 אינו רוצה שחייו יוארכו יש",
+      "locator": "PDF p. 10",
+      "sha256": "85bc448a0255f5f50ef4af0ffd2f420f11efb5f0b51b21f28699b08a931bc1a8",
+      "source": "law/חוק החולה הנוטה למות, תשס_ו-2005.pdf"
+    },
+    "question/mcq-fc2252a620410d032fdb8cd8/option/1@aa00e44602dad11d63e0ceaf512d456d4dc6980c47e3112141634f52ac65dc3a": {
+      "firstSix": "א15 אינו רוצה שחייו יוארכו יש",
+      "locator": "PDF p. 10",
+      "sha256": "85bc448a0255f5f50ef4af0ffd2f420f11efb5f0b51b21f28699b08a931bc1a8",
+      "source": "law/חוק החולה הנוטה למות, תשס_ו-2005.pdf"
+    },
+    "question/mcq-fc2252a620410d032fdb8cd8/option/3@bdc067b65b159b8b9d504b06cc0d0faf3cbd91fb5ce47d85a8b058f272664a67": {
+      "firstSix": "חולים רופא אישי רופא שיש לו",
+      "locator": "PDF p. 5",
+      "sha256": "dac42b2bc4a3b75e8e7bc218e4e76b697b492ebf7a33cacb916cd474d7ff5c39",
+      "source": "law/חוק החולה הנוטה למות, תשס_ו-2005.pdf"
+    },
+    "question/mcq-d4fd47aa770b9e610bf17b41/opening@ac861454af08df86a452fddc188977590dcb332d635b0b3c0cd1432b27359d41": {
+      "firstSix": "כפי שהגדיר נותן הנחיות רפואיות מקדימות",
+      "locator": "PDF p. 4",
+      "sha256": "a9cb4a1b765bf048796b34dfa85117f0ce2346c8aad2bf7179e1cc3615b79784",
+      "source": "law/חוק החולה הנוטה למות, תשס_ו-2005.pdf"
+    },
+    "question/mcq-d4fd47aa770b9e610bf17b41/opening@9cee768a00d6a46d007ca2c70909dffeeef5f31a4949a362457c43b0de7bac33": {
+      "firstSix": "כפי שהגדיר נותן הנחיות רפואיות מקדימות",
+      "locator": "PDF p. 4",
+      "sha256": "a9cb4a1b765bf048796b34dfa85117f0ce2346c8aad2bf7179e1cc3615b79784",
+      "source": "law/חוק החולה הנוטה למות, תשס_ו-2005.pdf"
+    },
+    "question/mcq-d4fd47aa770b9e610bf17b41/option/2@37c1b02989385d153ca6b02084bbb4ab87022b64cf8dd0751b5518e9d2a8387b": {
+      "firstSix": "כפי שהגדיר נותן הנחיות רפואיות מקדימות",
+      "locator": "PDF p. 4",
+      "sha256": "a9cb4a1b765bf048796b34dfa85117f0ce2346c8aad2bf7179e1cc3615b79784",
+      "source": "law/חוק החולה הנוטה למות, תשס_ו-2005.pdf"
+    },
+    "question/mcq-d4fd47aa770b9e610bf17b41/option/3@aa2d5319f3cbb1f20cea3cad63a6a5df14451bde968c6024d4b89f664a472bdd": {
+      "firstSix": "בחתימת ידם על גבי טופס ההנחיות",
+      "locator": "PDF p. 17",
+      "sha256": "d07f2d7f30042112eb48982090b86cca3a9870cddf59a07d3256a15003b4cc3f",
+      "source": "law/חוק החולה הנוטה למות, תשס_ו-2005.pdf"
+    },
+    "question/mcq-d4fd47aa770b9e610bf17b41/option/1@c331804e2054ae85e4c99221657a699d64c4f895a1860caebca7c63aee081ebd": {
+      "firstSix": "כפי שהגדיר נותן הנחיות רפואיות מקדימות",
+      "locator": "PDF p. 4",
+      "sha256": "a9cb4a1b765bf048796b34dfa85117f0ce2346c8aad2bf7179e1cc3615b79784",
+      "source": "law/חוק החולה הנוטה למות, תשס_ו-2005.pdf"
+    },
+    "question/mcq-d4fd47aa770b9e610bf17b41/trap@72a294da59d46cabf32612a01d692f89bca5650eaa3d67e51652c1b33cb55040": {
+      "firstSix": "כפי שהגדיר נותן הנחיות רפואיות מקדימות",
+      "locator": "PDF p. 4",
+      "sha256": "a9cb4a1b765bf048796b34dfa85117f0ce2346c8aad2bf7179e1cc3615b79784",
+      "source": "law/חוק החולה הנוטה למות, תשס_ו-2005.pdf"
+    },
+    "question/mcq-d4fd47aa770b9e610bf17b41/option/0@933c43b09bacfcbe0c9a1924abc1e757ea4948a74c05523db2c71bb05904c3a6": {
+      "firstSix": "א16 ב5 סבל משמעותי שנקבע לגביו",
+      "locator": "PDF p. 10",
+      "sha256": "7ac99170c086d3138e9a831902608c0e4531b9d7a21f8a8bb28d4e6030ab66aa",
+      "source": "law/חוק החולה הנוטה למות, תשס_ו-2005.pdf"
+    },
+    "question/mcq-44dc17d1140d56c67beb1fed/opening@229c9174e3de53e0dfab5749f09e8c7a13dfcae0ab5698c33d7ab845f6712d2f": {
+      "firstSix": "להנחיות רפואיות מקדימות שנתן החולה הנוטה",
+      "locator": "PDF p. 8",
+      "sha256": "c679574605e1537807287ab000ca672ba9f2971c48a80046d9721833353f6044",
+      "source": "law/חוק החולה הנוטה למות, תשס_ו-2005.pdf"
+    },
+    "question/mcq-44dc17d1140d56c67beb1fed/opening@a977d8207e58d79c7735865b73afcd753090f8b7a288d9f76010f9067d856073": {
+      "firstSix": "להנחיות רפואיות מקדימות שנתן החולה הנוטה",
+      "locator": "PDF p. 8",
+      "sha256": "c679574605e1537807287ab000ca672ba9f2971c48a80046d9721833353f6044",
+      "source": "law/חוק החולה הנוטה למות, תשס_ו-2005.pdf"
+    },
+    "question/mcq-44dc17d1140d56c67beb1fed/option/1@75eb3f93cff621514a419d8c6b74c9a689da09e6b6c97aee97283a33eaa41ddf": {
+      "firstSix": "א10 למות שאינו בעל כשרות יודיע",
+      "locator": "PDF p. 7",
+      "sha256": "4e2be85ba34289037850be59c76c610e751ffcaf19863eea0646de38e53f77f0",
+      "source": "law/חוק החולה הנוטה למות, תשס_ו-2005.pdf"
+    },
+    "question/mcq-44dc17d1140d56c67beb1fed/option/2@393823c78ab6e4603b8488e58a0399ccd6aabecad70ea47e51a716250180ea81": {
+      "firstSix": "להנחיות רפואיות מקדימות שנתן החולה הנוטה",
+      "locator": "PDF p. 8",
+      "sha256": "c679574605e1537807287ab000ca672ba9f2971c48a80046d9721833353f6044",
+      "source": "law/חוק החולה הנוטה למות, תשס_ו-2005.pdf"
+    },
+    "question/mcq-44dc17d1140d56c67beb1fed/trap@4b2e121ee22eda0585c8b390e747cf66c81e9596a87c278aa57a2bb8086c6d6a": {
+      "firstSix": "להנחיות רפואיות מקדימות שנתן החולה הנוטה",
+      "locator": "PDF p. 8",
+      "sha256": "c679574605e1537807287ab000ca672ba9f2971c48a80046d9721833353f6044",
+      "source": "law/חוק החולה הנוטה למות, תשס_ו-2005.pdf"
+    },
+    "question/mcq-44dc17d1140d56c67beb1fed/option/3@047bbff86a8523f33dc454eda0aac6441cddb2bcf9f99eedc86a0272f3a984c9": {
+      "firstSix": "להנחיות רפואיות מקדימות שנתן החולה הנוטה",
+      "locator": "PDF p. 8",
+      "sha256": "c679574605e1537807287ab000ca672ba9f2971c48a80046d9721833353f6044",
+      "source": "law/חוק החולה הנוטה למות, תשס_ו-2005.pdf"
+    },
+    "question/mcq-44dc17d1140d56c67beb1fed/option/0@a754c285c6b38d5d8b5bd1899700081a8b7a4c0390b548ff74ea9084358aefe8": {
+      "firstSix": "להנחיות רפואיות מקדימות שנתן החולה הנוטה",
+      "locator": "PDF p. 8",
+      "sha256": "c679574605e1537807287ab000ca672ba9f2971c48a80046d9721833353f6044",
+      "source": "law/חוק החולה הנוטה למות, תשס_ו-2005.pdf"
+    },
+    "question/mcq-396c97aad9c833c90dca5a84/option/0@1da4558c9b20af7393c3358a95db062bacf75bec978f7bc16d71b896733fb883": {
+      "firstSix": "א16 ב5 סבל משמעותי שנקבע לגביו",
+      "locator": "PDF p. 10",
+      "sha256": "7ac99170c086d3138e9a831902608c0e4531b9d7a21f8a8bb28d4e6030ab66aa",
+      "source": "law/חוק החולה הנוטה למות, תשס_ו-2005.pdf"
+    },
+    "question/mcq-396c97aad9c833c90dca5a84/opening@3693387c91f20d7a92f5a64d230b87a3538abe7b0a992d9a866254d2becba110": {
+      "firstSix": "א16 ב5 סבל משמעותי שנקבע לגביו",
+      "locator": "PDF p. 10",
+      "sha256": "7ac99170c086d3138e9a831902608c0e4531b9d7a21f8a8bb28d4e6030ab66aa",
+      "source": "law/חוק החולה הנוטה למות, תשס_ו-2005.pdf"
+    },
+    "question/mcq-396c97aad9c833c90dca5a84/opening@91fa4000847f839a8f6eb28350e3520a71edda0e1fd7381d38232b99fe40672c": {
+      "firstSix": "רופא אחראי מוסמך לקבוע כי חולה",
+      "locator": "PDF p. 7",
+      "sha256": "381dbce15f9b067034015622ade3f4e7d63b883f0d5f78afd85a25622a1eddd6",
+      "source": "law/חוק החולה הנוטה למות, תשס_ו-2005.pdf"
+    },
+    "question/mcq-396c97aad9c833c90dca5a84/trap@e0d92a25b4b2c50303ff2340ffbb62216ffc86da7ce9e5892a117e815a90c77c": {
+      "firstSix": "א16 ב5 סבל משמעותי שנקבע לגביו",
+      "locator": "PDF p. 10",
+      "sha256": "7ac99170c086d3138e9a831902608c0e4531b9d7a21f8a8bb28d4e6030ab66aa",
+      "source": "law/חוק החולה הנוטה למות, תשס_ו-2005.pdf"
+    },
+    "question/mcq-396c97aad9c833c90dca5a84/option/2@64e100d08e7f32c6eb2841291e73bad0d645034f88396518f8c09cc21f3e8a6f": {
+      "firstSix": "ב חולה בשלב סופי16 על אף",
+      "locator": "PDF p. 11",
+      "sha256": "0b582ec0f6ef4bc6311fb41e14f4fcf654d91c09edac20b2e9e50e525a9630c2",
+      "source": "law/חוק החולה הנוטה למות, תשס_ו-2005.pdf"
+    },
+    "question/mcq-396c97aad9c833c90dca5a84/option/1@8b4f1003d0a9d5f4ef9000335e797363a0ba59697c48bbe6d723a7d5e1061f0e": {
+      "firstSix": "א16 ב5 סבל משמעותי שנקבע לגביו",
+      "locator": "PDF p. 10",
+      "sha256": "7ac99170c086d3138e9a831902608c0e4531b9d7a21f8a8bb28d4e6030ab66aa",
+      "source": "law/חוק החולה הנוטה למות, תשס_ו-2005.pdf"
+    },
+    "question/mcq-396c97aad9c833c90dca5a84/option/3@764104d3861880ca97db867628792df50c90c04ef7b8bd9aa6c39e2f47a7ced5": {
+      "firstSix": "א16 ב5 סבל משמעותי שנקבע לגביו",
+      "locator": "PDF p. 10",
+      "sha256": "7ac99170c086d3138e9a831902608c0e4531b9d7a21f8a8bb28d4e6030ab66aa",
+      "source": "law/חוק החולה הנוטה למות, תשס_ו-2005.pdf"
+    },
+    "question/mcq-984f0179b0c73b772c9fc507/option/0@d372d343bcebaab1d74514416acd9541b7b9f3ae3bbfcdca9a88e011b2dc8794": {
+      "firstSix": "א18 לחוק זכויות החולה אלא3 15",
+      "locator": "PDF p. 11",
+      "sha256": "19124a3918a951611645ddbd0f3a49e8160039c90b6fb1ec85d1c7aef665dbd5",
+      "source": "law/חוק החולה הנוטה למות, תשס_ו-2005.pdf"
+    },
+    "question/mcq-984f0179b0c73b772c9fc507/option/2@4864ecb0b987cb65f907abf3dc5e29888ca0d6e562cd96b4b759c675f08c1ec6": {
+      "firstSix": "א18 לחוק זכויות החולה אלא3 15",
+      "locator": "PDF p. 11",
+      "sha256": "19124a3918a951611645ddbd0f3a49e8160039c90b6fb1ec85d1c7aef665dbd5",
+      "source": "law/חוק החולה הנוטה למות, תשס_ו-2005.pdf"
+    },
+    "question/mcq-984f0179b0c73b772c9fc507/opening@b25b29e68702acdada4de7183ad86ee357f62d48d1bab45109e16317ac1e798a": {
+      "firstSix": "א18 לחוק זכויות החולה אלא3 15",
+      "locator": "PDF p. 11",
+      "sha256": "19124a3918a951611645ddbd0f3a49e8160039c90b6fb1ec85d1c7aef665dbd5",
+      "source": "law/חוק החולה הנוטה למות, תשס_ו-2005.pdf"
+    },
+    "question/mcq-984f0179b0c73b772c9fc507/option/1@9cd3b0922c95f9aed70d6793e4b5b788211adb91bcfab4ca5b18d9549ba833d3": {
+      "firstSix": "א18 לחוק זכויות החולה אלא3 15",
+      "locator": "PDF p. 11",
+      "sha256": "19124a3918a951611645ddbd0f3a49e8160039c90b6fb1ec85d1c7aef665dbd5",
+      "source": "law/חוק החולה הנוטה למות, תשס_ו-2005.pdf"
+    },
+    "question/mcq-984f0179b0c73b772c9fc507/trap@1fc78411918dbea81a18f121861b67d847f498d55b9cb0c7afb59efcc250a511": {
+      "firstSix": "א18 לחוק זכויות החולה אלא3 15",
+      "locator": "PDF p. 11",
+      "sha256": "19124a3918a951611645ddbd0f3a49e8160039c90b6fb1ec85d1c7aef665dbd5",
+      "source": "law/חוק החולה הנוטה למות, תשס_ו-2005.pdf"
+    },
+    "question/mcq-984f0179b0c73b772c9fc507/option/3@c3c7e05542a0f0902eca962ea039fe7c9dee380a9633436ba29525990a546c39": {
+      "firstSix": "א18 לחוק זכויות החולה אלא3 15",
+      "locator": "PDF p. 11",
+      "sha256": "19124a3918a951611645ddbd0f3a49e8160039c90b6fb1ec85d1c7aef665dbd5",
+      "source": "law/חוק החולה הנוטה למות, תשס_ו-2005.pdf"
+    },
+    "question/mcq-1f3d575732789f07238370da/option/1@42a5ea58a3e9c788fd4e4a23ebe6976fc65f449ea30ac66c42d5e41bc2e2c967": {
+      "firstSix": "אדם רשאי להביע את רצונו מראש",
+      "locator": "PDF p. 16",
+      "sha256": "421878dd4866506a11b021ed8228533ac5ff9ac62fe156a5fa93a38da5bc6b5a",
+      "source": "law/חוק החולה הנוטה למות, תשס_ו-2005.pdf"
+    },
+    "question/mcq-1f3d575732789f07238370da/option/2@c79ee3195ca872cb7baa5161202c8d67426af713a23d8b5733b1f3517d72c275": {
+      "firstSix": "לחוק זכויות החולה17 הוראות תיעוד לפי",
+      "locator": "PDF p. 8",
+      "sha256": "4595a2ce537dbe4dd52503de5d6f443d0f7e8991af8027856154313ac572ac3f",
+      "source": "law/חוק החולה הנוטה למות, תשס_ו-2005.pdf"
+    },
+    "question/mcq-1f3d575732789f07238370da/option/3@9c4b2c0f5ec569e18134c353a4762d3bb5d127b7a015c98752556441094005f6": {
+      "firstSix": "לחוק זכויות החולה17 הוראות תיעוד לפי",
+      "locator": "PDF p. 8",
+      "sha256": "4595a2ce537dbe4dd52503de5d6f443d0f7e8991af8027856154313ac572ac3f",
+      "source": "law/חוק החולה הנוטה למות, תשס_ו-2005.pdf"
+    },
+    "question/mcq-1f3d575732789f07238370da/option/0@099e2e33cd631fe3c967fb4f9f7a47e1cae9abd270d514556619fbf56eb138e7": {
+      "firstSix": "א37 גבי טופס שנוסחו מובא בתוספת",
+      "locator": "PDF p. 18",
+      "sha256": "9db94ba59fcdb52b32ad36f6d2b96296d477fed868e399e137162b54a509277e",
+      "source": "law/חוק החולה הנוטה למות, תשס_ו-2005.pdf"
+    },
+    "question/mcq-1f3d575732789f07238370da/trap@983cfd842d6436b426ba8e850b473c5d4233308304d58686bb19bc2ceea4aff3": {
+      "firstSix": "לחוק זכויות החולה17 הוראות תיעוד לפי",
+      "locator": "PDF p. 8",
+      "sha256": "4595a2ce537dbe4dd52503de5d6f443d0f7e8991af8027856154313ac572ac3f",
+      "source": "law/חוק החולה הנוטה למות, תשס_ו-2005.pdf"
+    },
+    "question/mcq-1f3d575732789f07238370da/opening@98dcbbee143532fd4875ab17ee94f9b1daf733c044d2c7cbea7ac8f89a1abdab": {
+      "firstSix": "לחוק זכויות החולה17 הוראות תיעוד לפי",
+      "locator": "PDF p. 8",
+      "sha256": "4595a2ce537dbe4dd52503de5d6f443d0f7e8991af8027856154313ac572ac3f",
+      "source": "law/חוק החולה הנוטה למות, תשס_ו-2005.pdf"
+    },
+    "question/mcq-1f3d575732789f07238370da/opening@3fa4b6641f4da81c1aa3675488f6179c72cf1eecc1cb54f9425f9b70a10a32a8": {
+      "firstSix": "הנוהגים מעת לעת במערכת הבריאות בישראל",
+      "locator": "PDF p. 9",
+      "sha256": "a0c2e5b080d8aca2adc2b29d73d0a9b008edee02cc285abea1215ba0a7753e19",
+      "source": "law/חוק החולה הנוטה למות, תשס_ו-2005.pdf"
+    },
+    "question/mcq-ed4b1c6389a9692a79be898c/option/2@fdb9038047c9e75d0946675ff2c982e9106db0156ac86cba2a5c857774ba2f85": {
+      "firstSix": "שההנחיות הרפואיות אינן מתאימות לנסיבות המקרה",
+      "locator": "PDF p. 18",
+      "sha256": "6493b541053d09a472fc161090f64a18e27d2264b58b9589e83201ad126a8877",
+      "source": "law/חוק החולה הנוטה למות, תשס_ו-2005.pdf"
+    },
+    "question/mcq-ed4b1c6389a9692a79be898c/opening@7ddfe591c1aab6adb88391d584f3de65cf5558e9863e519de5b360319e3217b5": {
+      "firstSix": "שההנחיות הרפואיות אינן מתאימות לנסיבות המקרה",
+      "locator": "PDF p. 18",
+      "sha256": "6493b541053d09a472fc161090f64a18e27d2264b58b9589e83201ad126a8877",
+      "source": "law/חוק החולה הנוטה למות, תשס_ו-2005.pdf"
+    },
+    "question/mcq-ed4b1c6389a9692a79be898c/trap@5a0f786b5dbb2d446ab4c227897bad9012a750b4e89b8535efd0aa617ef0b9e0": {
+      "firstSix": "שההנחיות הרפואיות אינן מתאימות לנסיבות המקרה",
+      "locator": "PDF p. 18",
+      "sha256": "6493b541053d09a472fc161090f64a18e27d2264b58b9589e83201ad126a8877",
+      "source": "law/חוק החולה הנוטה למות, תשס_ו-2005.pdf"
+    },
+    "question/mcq-ed4b1c6389a9692a79be898c/option/3@4d1da933a0aea5fc93578153e8e91b02ee8c8c43bd69b71f12f2ea6c319b8f95": {
+      "firstSix": "שההנחיות הרפואיות אינן מתאימות לנסיבות המקרה",
+      "locator": "PDF p. 18",
+      "sha256": "6493b541053d09a472fc161090f64a18e27d2264b58b9589e83201ad126a8877",
+      "source": "law/חוק החולה הנוטה למות, תשס_ו-2005.pdf"
+    },
+    "question/mcq-ed4b1c6389a9692a79be898c/option/0@8132bc6e2d3569fec6bc27d6a3429e287cce2956520dcf2fc7abdce8bdb37081": {
+      "firstSix": "רופא אחראי מוסמך לקבוע כי חולה",
+      "locator": "PDF p. 7",
+      "sha256": "381dbce15f9b067034015622ade3f4e7d63b883f0d5f78afd85a25622a1eddd6",
+      "source": "law/חוק החולה הנוטה למות, תשס_ו-2005.pdf"
+    },
+    "question/mcq-ed4b1c6389a9692a79be898c/option/1@c4ee7c6bf74a3926c43c7bf41f458512a7f70d487537be602e2a80aeef6b0c72": {
+      "firstSix": "מחלוקת בין אפוטרופוס לבין קטין חולה",
+      "locator": "PDF p. 25",
+      "sha256": "acfca9518ebc781c1472b39346aab361e79546f46dc92ae2ab3e348e199468e1",
+      "source": "law/חוק החולה הנוטה למות, תשס_ו-2005.pdf"
+    },
+    "question/mcq-ac637cbe5f26dc8819470129/trap@9a5aa9df861e0f6c30a6ff31b5ce42c66b0a0ca2cd3bc996a88a8d35dd61432c": {
+      "firstSix": "א34 שנים מיום חתימת טופס ההנחיות",
+      "locator": "PDF p. 17",
+      "sha256": "3ffdbba8457b072ce343257b795bb176efb6bd599b09ede81aec3afa5cdcbdf5",
+      "source": "law/חוק החולה הנוטה למות, תשס_ו-2005.pdf"
+    },
+    "question/mcq-ac637cbe5f26dc8819470129/option/2@9a325b112ced384b7f1d17c0c41ff977a316dcdb868b221d833268da452ba57c": {
+      "firstSix": "א34 שנים מיום חתימת טופס ההנחיות",
+      "locator": "PDF p. 17",
+      "sha256": "3ffdbba8457b072ce343257b795bb176efb6bd599b09ede81aec3afa5cdcbdf5",
+      "source": "law/חוק החולה הנוטה למות, תשס_ו-2005.pdf"
+    },
+    "question/mcq-ac637cbe5f26dc8819470129/option/0@380d0c5d4887ce5e42dff4baf0d4554602299dd7dc94b1d21c6c6ba791f5d749": {
+      "firstSix": "א34 שנים מיום חתימת טופס ההנחיות",
+      "locator": "PDF p. 17",
+      "sha256": "3ffdbba8457b072ce343257b795bb176efb6bd599b09ede81aec3afa5cdcbdf5",
+      "source": "law/חוק החולה הנוטה למות, תשס_ו-2005.pdf"
+    },
+    "question/mcq-ac637cbe5f26dc8819470129/opening@5fd646cf0fd9518228f75909f4a0007ef95519159952300b7dd50c0bf4ee1f37": {
+      "firstSix": "א34 שנים מיום חתימת טופס ההנחיות",
+      "locator": "PDF p. 17",
+      "sha256": "3ffdbba8457b072ce343257b795bb176efb6bd599b09ede81aec3afa5cdcbdf5",
+      "source": "law/חוק החולה הנוטה למות, תשס_ו-2005.pdf"
+    },
+    "question/mcq-ac637cbe5f26dc8819470129/opening@2154d88a68908aa9f144516b7557dc04a0e55967c614a64e3af6faf0f9ea7a90": {
+      "firstSix": "א34 שנים מיום חתימת טופס ההנחיות",
+      "locator": "PDF p. 17",
+      "sha256": "3ffdbba8457b072ce343257b795bb176efb6bd599b09ede81aec3afa5cdcbdf5",
+      "source": "law/חוק החולה הנוטה למות, תשס_ו-2005.pdf"
+    },
+    "question/mcq-ac637cbe5f26dc8819470129/option/3@23c981b0c80d795d82c72d7803f69e7f7d3cb9453ab0239e3082ac9dba7d4d98": {
+      "firstSix": "א34 שנים מיום חתימת טופס ההנחיות",
+      "locator": "PDF p. 17",
+      "sha256": "3ffdbba8457b072ce343257b795bb176efb6bd599b09ede81aec3afa5cdcbdf5",
+      "source": "law/חוק החולה הנוטה למות, תשס_ו-2005.pdf"
+    },
+    "question/mcq-ac637cbe5f26dc8819470129/option/1@a6e0080d3865e2f18299e0e084405d0736f217d24cf987175cce813547386e50": {
+      "firstSix": "א34 שנים מיום חתימת טופס ההנחיות",
+      "locator": "PDF p. 17",
+      "sha256": "3ffdbba8457b072ce343257b795bb176efb6bd599b09ede81aec3afa5cdcbdf5",
+      "source": "law/חוק החולה הנוטה למות, תשס_ו-2005.pdf"
+    },
+    "question/mcq-1dd920617995a1a6862791a7/option/1@ad260d8ea19c4f623bc106f47442169b09f523966f806530683c4db4ead76c03": {
+      "firstSix": "בהעדר הנחיות או החלטות כמפורט בסעיף",
+      "locator": "PDF p. 6",
+      "sha256": "f8406347202df9a15c91361186a2150d795a57924c6a345c7ae78e83975c78e5",
+      "source": "law/חוק החולה הנוטה למות, תשס_ו-2005.pdf"
+    },
+    "question/mcq-1dd920617995a1a6862791a7/opening@b0e55ce49fdb0cce1f0cce8669b9f55ea1bcd36d0d8dfe2777eae92f8e7317a6": {
+      "firstSix": "בהעדר הנחיות או החלטות כמפורט בסעיף",
+      "locator": "PDF p. 6",
+      "sha256": "f8406347202df9a15c91361186a2150d795a57924c6a345c7ae78e83975c78e5",
+      "source": "law/חוק החולה הנוטה למות, תשס_ו-2005.pdf"
+    },
+    "question/mcq-1dd920617995a1a6862791a7/opening@8460a828493935b38c519c1327a9889af08c8b1a9e012487f435dc48d5b9e188": {
+      "firstSix": "בהעדר הנחיות או החלטות כמפורט בסעיף",
+      "locator": "PDF p. 6",
+      "sha256": "f8406347202df9a15c91361186a2150d795a57924c6a345c7ae78e83975c78e5",
+      "source": "law/חוק החולה הנוטה למות, תשס_ו-2005.pdf"
+    },
+    "question/mcq-1dd920617995a1a6862791a7/option/0@7cd5aade63909664eb0199e6ce0c9938a48b839bc9061b4844c052bad31a1e66": {
+      "firstSix": "בהעדר הנחיות או החלטות כמפורט בסעיף",
+      "locator": "PDF p. 6",
+      "sha256": "f8406347202df9a15c91361186a2150d795a57924c6a345c7ae78e83975c78e5",
+      "source": "law/חוק החולה הנוטה למות, תשס_ו-2005.pdf"
+    },
+    "question/mcq-1dd920617995a1a6862791a7/trap@8afc044f81878f2949c827e6ac05d9cc0bb8c7a9e0e3340d74dead13e6f34b65": {
+      "firstSix": "בהעדר הנחיות או החלטות כמפורט בסעיף",
+      "locator": "PDF p. 6",
+      "sha256": "f8406347202df9a15c91361186a2150d795a57924c6a345c7ae78e83975c78e5",
+      "source": "law/חוק החולה הנוטה למות, תשס_ו-2005.pdf"
+    },
+    "question/mcq-1dd920617995a1a6862791a7/option/3@17b3c387e27401877422c536bd375e85eb8723bc5835c35322fe84f8559a7453": {
+      "firstSix": "בהעדר הנחיות או החלטות כמפורט בסעיף",
+      "locator": "PDF p. 6",
+      "sha256": "f8406347202df9a15c91361186a2150d795a57924c6a345c7ae78e83975c78e5",
+      "source": "law/חוק החולה הנוטה למות, תשס_ו-2005.pdf"
+    },
+    "question/mcq-1dd920617995a1a6862791a7/option/2@fd2c3f8d8d59ac44fe3f2d557232b62858b5e8e557888e3c088694785c326fe7": {
+      "firstSix": "בהעדר הנחיות או החלטות כמפורט בסעיף",
+      "locator": "PDF p. 6",
+      "sha256": "f8406347202df9a15c91361186a2150d795a57924c6a345c7ae78e83975c78e5",
+      "source": "law/חוק החולה הנוטה למות, תשס_ו-2005.pdf"
+    },
+    "question/mcq-ba5241d69195f70c81883436/option/1@aaadeb66ccddc384a661a3d0ff4cc2d5ec5095f9789296e271d2a59773adf0e5": {
+      "firstSix": "א16 ב5 סבל משמעותי שנקבע לגביו",
+      "locator": "PDF p. 10",
+      "sha256": "7ac99170c086d3138e9a831902608c0e4531b9d7a21f8a8bb28d4e6030ab66aa",
+      "source": "law/חוק החולה הנוטה למות, תשס_ו-2005.pdf"
+    },
+    "question/mcq-ba5241d69195f70c81883436/trap@df448757edd24981db2e441a88993aab03b5cb33dbbb37f83d8d54853338fd31": {
+      "firstSix": "א16 ב5 סבל משמעותי שנקבע לגביו",
+      "locator": "PDF p. 10",
+      "sha256": "7ac99170c086d3138e9a831902608c0e4531b9d7a21f8a8bb28d4e6030ab66aa",
+      "source": "law/חוק החולה הנוטה למות, תשס_ו-2005.pdf"
+    },
+    "question/mcq-ba5241d69195f70c81883436/opening@9457448fad525954b637a6f2cc86af2ec63a9226bacea4e53e6cd73a6e7b2426": {
+      "firstSix": "א16 ב5 סבל משמעותי שנקבע לגביו",
+      "locator": "PDF p. 10",
+      "sha256": "7ac99170c086d3138e9a831902608c0e4531b9d7a21f8a8bb28d4e6030ab66aa",
+      "source": "law/חוק החולה הנוטה למות, תשס_ו-2005.pdf"
+    },
+    "question/mcq-ba5241d69195f70c81883436/opening@1a6800496dacdf675f124a025422a949e4a5a6694c780aae1a35798d682d8209": {
+      "firstSix": "א16 ב5 סבל משמעותי שנקבע לגביו",
+      "locator": "PDF p. 10",
+      "sha256": "7ac99170c086d3138e9a831902608c0e4531b9d7a21f8a8bb28d4e6030ab66aa",
+      "source": "law/חוק החולה הנוטה למות, תשס_ו-2005.pdf"
+    },
+    "question/mcq-ba5241d69195f70c81883436/option/2@305327c49bd5ddca55c503985328c1cdfc418c56e442fdf12920382ef6ffb793": {
+      "firstSix": "א16 ב5 סבל משמעותי שנקבע לגביו",
+      "locator": "PDF p. 10",
+      "sha256": "7ac99170c086d3138e9a831902608c0e4531b9d7a21f8a8bb28d4e6030ab66aa",
+      "source": "law/חוק החולה הנוטה למות, תשס_ו-2005.pdf"
+    },
+    "question/mcq-ba5241d69195f70c81883436/option/0@1a889988be1d481ad696344f38284e137856edfb88d05f8120a2dc36b0e002e3": {
+      "firstSix": "א16 ב5 סבל משמעותי שנקבע לגביו",
+      "locator": "PDF p. 10",
+      "sha256": "7ac99170c086d3138e9a831902608c0e4531b9d7a21f8a8bb28d4e6030ab66aa",
+      "source": "law/חוק החולה הנוטה למות, תשס_ו-2005.pdf"
+    },
+    "question/mcq-ba5241d69195f70c81883436/option/3@a40c3b780838a271ce33324f31685e33a830ffeb0e05d70514ebe67acd325c2a": {
+      "firstSix": "א16 ב5 סבל משמעותי שנקבע לגביו",
+      "locator": "PDF p. 10",
+      "sha256": "7ac99170c086d3138e9a831902608c0e4531b9d7a21f8a8bb28d4e6030ab66aa",
+      "source": "law/חוק החולה הנוטה למות, תשס_ו-2005.pdf"
+    },
+    "question/mcq-032a2c18787b874cc9ffbb4a/option/2@51a019bded2074cd84aba26dec8be426634013a1eddd507b25b180ae3f7e9cb1": {
+      "firstSix": "בהעדר הנחיות או החלטות כמפורט בסעיף",
+      "locator": "PDF p. 6",
+      "sha256": "f8406347202df9a15c91361186a2150d795a57924c6a345c7ae78e83975c78e5",
+      "source": "law/חוק החולה הנוטה למות, תשס_ו-2005.pdf"
+    },
+    "question/mcq-032a2c18787b874cc9ffbb4a/option/3@e39647bf16d58cef125f065d0083f209dd7a73080cdef85a798e26cac405c8e1": {
+      "firstSix": "בהעדר הנחיות או החלטות כמפורט בסעיף",
+      "locator": "PDF p. 6",
+      "sha256": "f8406347202df9a15c91361186a2150d795a57924c6a345c7ae78e83975c78e5",
+      "source": "law/חוק החולה הנוטה למות, תשס_ו-2005.pdf"
+    },
+    "question/mcq-032a2c18787b874cc9ffbb4a/option/0@0b282e6c58d7328aca1b96543e45760b6d055a20eaa4e21b9212a122ee90e3e6": {
+      "firstSix": "בהעדר הנחיות או החלטות כמפורט בסעיף",
+      "locator": "PDF p. 6",
+      "sha256": "f8406347202df9a15c91361186a2150d795a57924c6a345c7ae78e83975c78e5",
+      "source": "law/חוק החולה הנוטה למות, תשס_ו-2005.pdf"
+    },
+    "question/mcq-032a2c18787b874cc9ffbb4a/opening@647ef4359a0a72398e0e41cdcd386e43405ed2acf4f2b8f87b77f79e436a55f5": {
+      "firstSix": "בהעדר הנחיות או החלטות כמפורט בסעיף",
+      "locator": "PDF p. 6",
+      "sha256": "f8406347202df9a15c91361186a2150d795a57924c6a345c7ae78e83975c78e5",
+      "source": "law/חוק החולה הנוטה למות, תשס_ו-2005.pdf"
+    },
+    "question/mcq-032a2c18787b874cc9ffbb4a/opening@7d4bdb9bbcfba649cb84e577aa69861eef6cb8747ab6dbbb8009f703f1a3b31d": {
+      "firstSix": "בהעדר הנחיות או החלטות כמפורט בסעיף",
+      "locator": "PDF p. 6",
+      "sha256": "f8406347202df9a15c91361186a2150d795a57924c6a345c7ae78e83975c78e5",
+      "source": "law/חוק החולה הנוטה למות, תשס_ו-2005.pdf"
+    },
+    "question/mcq-032a2c18787b874cc9ffbb4a/option/1@c609bfa0bc87b83136fa12a5e6ef888fc8b05b8938f327054ce8df99dc6530b8": {
+      "firstSix": "בהעדר הנחיות או החלטות כמפורט בסעיף",
+      "locator": "PDF p. 6",
+      "sha256": "f8406347202df9a15c91361186a2150d795a57924c6a345c7ae78e83975c78e5",
+      "source": "law/חוק החולה הנוטה למות, תשס_ו-2005.pdf"
+    },
+    "question/mcq-032a2c18787b874cc9ffbb4a/trap@d45be0e03432bf6f44b4e6bac1f7bf338494d0fba5269b3954622d156d7b28a0": {
+      "firstSix": "בהעדר הנחיות או החלטות כמפורט בסעיף",
+      "locator": "PDF p. 6",
+      "sha256": "f8406347202df9a15c91361186a2150d795a57924c6a345c7ae78e83975c78e5",
+      "source": "law/חוק החולה הנוטה למות, תשס_ו-2005.pdf"
+    },
+    "question/mcq-170a1e86faa4358c1c38b1b9/option/0@ca5041f1f22e34d7031bb9e34fccb2d96e30461dd1abd478434b0925ef7a09b9": {
+      "firstSix": "א8 הנוטה למות אם נוכח כי",
+      "locator": "PDF p. 6",
+      "sha256": "1903b4d988bd328d03a61b351571c4ed7bb79168a03321457f8e7025e20dee48",
+      "source": "law/חוק החולה הנוטה למות, תשס_ו-2005.pdf"
+    },
+    "question/mcq-170a1e86faa4358c1c38b1b9/option/1@0543bd0be60c9dbc842146ec688540f09514c6470e8b6e736978f8ec352335ae": {
+      "firstSix": "א34 שנים מיום חתימת טופס ההנחיות",
+      "locator": "PDF p. 17",
+      "sha256": "3ffdbba8457b072ce343257b795bb176efb6bd599b09ede81aec3afa5cdcbdf5",
+      "source": "law/חוק החולה הנוטה למות, תשס_ו-2005.pdf"
+    },
+    "question/mcq-170a1e86faa4358c1c38b1b9/option/2@c11fa3dfe46319fe5482a07ae66881abedf286456473693ba832630d827362eb": {
+      "firstSix": "א8 הנוטה למות אם נוכח כי",
+      "locator": "PDF p. 6",
+      "sha256": "1903b4d988bd328d03a61b351571c4ed7bb79168a03321457f8e7025e20dee48",
+      "source": "law/חוק החולה הנוטה למות, תשס_ו-2005.pdf"
+    },
+    "question/mcq-170a1e86faa4358c1c38b1b9/option/3@55f95604fff4465c91a6e2cc72888bd78b94c5220684d55ed0d221d72a8d1548": {
+      "firstSix": "אדם רשאי להביע את רצונו מראש",
+      "locator": "PDF p. 16",
+      "sha256": "421878dd4866506a11b021ed8228533ac5ff9ac62fe156a5fa93a38da5bc6b5a",
+      "source": "law/חוק החולה הנוטה למות, תשס_ו-2005.pdf"
+    },
+    "question/mcq-170a1e86faa4358c1c38b1b9/opening@0ae19a627ef6ece6f833d1b211f27d6bcb76e0ce13a54885cf896abe10969457": {
+      "firstSix": "אדם רשאי להביע את רצונו מראש",
+      "locator": "PDF p. 16",
+      "sha256": "421878dd4866506a11b021ed8228533ac5ff9ac62fe156a5fa93a38da5bc6b5a",
+      "source": "law/חוק החולה הנוטה למות, תשס_ו-2005.pdf"
+    },
+    "question/mcq-170a1e86faa4358c1c38b1b9/opening@14a4e4459628b8041f02a49be7972fae9abd7534069a5859f9189c7430bfd3f9": {
+      "firstSix": "א34 שנים מיום חתימת טופס ההנחיות",
+      "locator": "PDF p. 17",
+      "sha256": "3ffdbba8457b072ce343257b795bb176efb6bd599b09ede81aec3afa5cdcbdf5",
+      "source": "law/חוק החולה הנוטה למות, תשס_ו-2005.pdf"
+    },
+    "question/mcq-170a1e86faa4358c1c38b1b9/trap@5676c62ba6247f9fdacf9602f0957f4b0c0ad0df3edaf0404515004c4b898a2a": {
+      "firstSix": "אדם רשאי להביע את רצונו מראש",
+      "locator": "PDF p. 16",
+      "sha256": "421878dd4866506a11b021ed8228533ac5ff9ac62fe156a5fa93a38da5bc6b5a",
+      "source": "law/חוק החולה הנוטה למות, תשס_ו-2005.pdf"
+    },
+    "question/mcq-f5d03443d11d3e2c2259a235/option/2@3d5f96cfa28f715e530d868751d2898d4b5c083c16bcb80e104787afc94c161c": {
+      "firstSix": "א16 ב5 סבל משמעותי שנקבע לגביו",
+      "locator": "PDF p. 10",
+      "sha256": "7ac99170c086d3138e9a831902608c0e4531b9d7a21f8a8bb28d4e6030ab66aa",
+      "source": "law/חוק החולה הנוטה למות, תשס_ו-2005.pdf"
+    },
+    "question/mcq-f5d03443d11d3e2c2259a235/option/1@63bbc673cea79bae5b127fa8211f0be971a832299ac11710c2d2631006350c20": {
+      "firstSix": "חולים רופא אישי רופא שיש לו",
+      "locator": "PDF p. 5",
+      "sha256": "dac42b2bc4a3b75e8e7bc218e4e76b697b492ebf7a33cacb916cd474d7ff5c39",
+      "source": "law/חוק החולה הנוטה למות, תשס_ו-2005.pdf"
+    },
+    "question/mcq-f5d03443d11d3e2c2259a235/trap@46176ff6c75dc51f6729ff4945751b03dad6c6d7993bbe12583e7080a5172cc4": {
+      "firstSix": "שהיא נעשית מתוך חסד וחמלה ובין",
+      "locator": "PDF p. 12",
+      "sha256": "c824c6e7bd32c7783e79451f23758fa5bcedb30efa98b64788c8399f7c5f7373",
+      "source": "law/חוק החולה הנוטה למות, תשס_ו-2005.pdf"
+    },
+    "question/mcq-f5d03443d11d3e2c2259a235/opening@35fe63ae73e2e8bee18669474b0c95a335b24ebf672cbd59d3ed3694b6fc858d": {
+      "firstSix": "א16 ב5 סבל משמעותי שנקבע לגביו",
+      "locator": "PDF p. 10",
+      "sha256": "7ac99170c086d3138e9a831902608c0e4531b9d7a21f8a8bb28d4e6030ab66aa",
+      "source": "law/חוק החולה הנוטה למות, תשס_ו-2005.pdf"
+    },
+    "question/mcq-f5d03443d11d3e2c2259a235/opening@984b82832c2e14f837048ab3aa614956ba3197b986c7db2a4c06d9a9f4f40bfd": {
+      "firstSix": "א16 ב5 סבל משמעותי שנקבע לגביו",
+      "locator": "PDF p. 10",
+      "sha256": "7ac99170c086d3138e9a831902608c0e4531b9d7a21f8a8bb28d4e6030ab66aa",
+      "source": "law/חוק החולה הנוטה למות, תשס_ו-2005.pdf"
+    },
+    "question/mcq-f5d03443d11d3e2c2259a235/option/3@a2a3d56fafd9e6368595a51fa306956647ac4f42fce7438de0d7e2a225c1bdf0": {
+      "firstSix": "א16 ב5 סבל משמעותי שנקבע לגביו",
+      "locator": "PDF p. 10",
+      "sha256": "7ac99170c086d3138e9a831902608c0e4531b9d7a21f8a8bb28d4e6030ab66aa",
+      "source": "law/חוק החולה הנוטה למות, תשס_ו-2005.pdf"
+    },
+    "question/mcq-f5d03443d11d3e2c2259a235/option/0@fca5065b09325b714e39f1a812aa91ab2711c553d823913e2de504714e7f6305": {
+      "firstSix": "א16 ב5 סבל משמעותי שנקבע לגביו",
+      "locator": "PDF p. 10",
+      "sha256": "7ac99170c086d3138e9a831902608c0e4531b9d7a21f8a8bb28d4e6030ab66aa",
+      "source": "law/חוק החולה הנוטה למות, תשס_ו-2005.pdf"
+    },
+    "question/mcq-4e7209fa700b6bc5585ce9c3/option/2@8cbfe3bedca05930418d430f9b1ad224ed230fbd0211eccc1236ceb093980025": {
+      "firstSix": "For older adults the ACP process",
+      "locator": "p. 114",
+      "sha256": "0e382d19e856a4d62f7b44c9f08be0a724e099ca33e53e8134a9e8e0f5c3e353",
+      "source": "Hazzard 8e"
+    },
+    "question/mcq-4e7209fa700b6bc5585ce9c3/option/3@586a9432cdc6c619054868e13da44157e978b53fb0e475b037047e98c01836ef": {
+      "firstSix": "Each concept can be discussed individually",
+      "locator": "p. 114",
+      "sha256": "cbf1cefe455dcca75eb4320bc69c8764af61edec00df7618096574980e730d18",
+      "source": "Hazzard 8e"
+    },
+    "question/mcq-4e7209fa700b6bc5585ce9c3/trap@bbd866cb9f9adb8d79a2cffec9967e993e48c3543c17cf2c9c6d85e0fbb73236": {
+      "firstSix": "Each concept can be discussed individually",
+      "locator": "p. 114",
+      "sha256": "cbf1cefe455dcca75eb4320bc69c8764af61edec00df7618096574980e730d18",
+      "source": "Hazzard 8e"
+    },
+    "question/mcq-4e7209fa700b6bc5585ce9c3/opening@f49d4206fabe3c76342a80ba1a9ee4330eb2a045bda89b1d783606a406e32086": {
+      "firstSix": "Each concept can be discussed individually",
+      "locator": "p. 114",
+      "sha256": "cbf1cefe455dcca75eb4320bc69c8764af61edec00df7618096574980e730d18",
+      "source": "Hazzard 8e"
+    },
+    "question/mcq-4e7209fa700b6bc5585ce9c3/opening@1b4f042622aca2190c99389429cc036e911ed897f67996f10a3a74a9975d6b2c": {
+      "firstSix": "Explore the person's values and priorities",
+      "locator": "p. 114",
+      "sha256": "d781ac4da24d5777675889d644b88fd3e60d695b5648bf8e4416090105412221",
+      "source": "Hazzard 8e"
+    },
+    "question/mcq-4e7209fa700b6bc5585ce9c3/option/0@dffd731684ec1ec45340af2b62f318360f1ee5f9c9f871151a2c802788c535bc": {
+      "firstSix": "If so include them as a",
+      "locator": "section: 1.2.3",
+      "sha256": "bde893a334ebd4e838680e643c4392d162752625f483dbec08cce310a93a2e70",
+      "source": "guidelines/NICE-NG197-shared-decision-making-recommendations.html"
+    },
+    "question/mcq-4e7209fa700b6bc5585ce9c3/option/1@d3ee41f84bb95268d70c9d5d7508a8d8e0412811e52f70b043eabb4a5fe8eab8": {
+      "firstSix": "Rather than having patients make every",
+      "locator": "p. 113",
+      "sha256": "87a3c7620976dd4088fb1294e2397c9249fc12cf26693e42ebb841a888a399eb",
+      "source": "Hazzard 8e"
+    },
+    "question/mcq-5295cf4c0673e5e50fa8796c/option/2@9a33388c75734014fe6c5cd00edc46802110028c362beb60f862a4615e2bd8cb": {
+      "firstSix": "When discussing tests treatments or other",
+      "locator": "section: 1.2.10",
+      "sha256": "b36063373ce0e6ee0915f314fc88a9e89ed0794d1e1f407dd0dfcf20b3da551a",
+      "source": "guidelines/NICE-NG197-shared-decision-making-recommendations.html"
+    },
+    "question/mcq-5295cf4c0673e5e50fa8796c/option/3@cfbefdcdee995babebe4c6eca029aa0fdfdfcfc5ab4c362e2d0e50077939ef42": {
+      "firstSix": "If so include them as a",
+      "locator": "section: 1.2.3",
+      "sha256": "bde893a334ebd4e838680e643c4392d162752625f483dbec08cce310a93a2e70",
+      "source": "guidelines/NICE-NG197-shared-decision-making-recommendations.html"
+    },
+    "question/mcq-5295cf4c0673e5e50fa8796c/option/0@c421f6d905651aa76f069740d25f288009eb261eb695f098195f6db2272b94aa": {
+      "firstSix": "Active solicitation of priorities and preferences",
+      "locator": "p. 113",
+      "sha256": "0c48510197d4cd9bbbcb685fbac39c99666ab3330919baec08c8c50c00128ca3",
+      "source": "Hazzard 8e"
+    },
+    "question/mcq-5295cf4c0673e5e50fa8796c/opening@049b0ad5413084af35b2876a914715608f019401ca39ffcfe851865700be3fa8": {
+      "firstSix": "Especially if a family member or",
+      "locator": "p. 111",
+      "sha256": "6d04b9192ea587bc2005d6a53e0e17c7fdd0d631a349ccdfcad3355274290b49",
+      "source": "Hazzard 8e"
+    },
+    "question/mcq-5295cf4c0673e5e50fa8796c/opening@df815be5f636716eef6b3f477e62b91765bfde11c90c39d256fc4cbd34648a53": {
+      "firstSix": "Rather than having patients make every",
+      "locator": "p. 113",
+      "sha256": "87a3c7620976dd4088fb1294e2397c9249fc12cf26693e42ebb841a888a399eb",
+      "source": "Hazzard 8e"
+    },
+    "question/mcq-5295cf4c0673e5e50fa8796c/trap@7ea07d51cf9d3b129b7cc08750d0ad79c70d9a79c6a073b9fe9cc95baa8c7658": {
+      "firstSix": "Active solicitation of priorities and preferences",
+      "locator": "p. 113",
+      "sha256": "0c48510197d4cd9bbbcb685fbac39c99666ab3330919baec08c8c50c00128ca3",
+      "source": "Hazzard 8e"
+    },
+    "question/mcq-5295cf4c0673e5e50fa8796c/option/1@8e58323b83848544773704503df5036046472ec2704ca1d098d5167be27efbe6": {
+      "firstSix": "Clinicians must then explore the patient's",
+      "locator": "p. 111",
+      "sha256": "f31bbc35e87013f9dc9a5eba17e11eb7c51dbbd23412e1a27450fa6734879283",
+      "source": "Hazzard 8e"
+    },
+    "question/mcq-a6ef404e839df0a1e4270c4f/trap@b4a8246909aa7f9f561bd9a8bea97111d950a59a3d1c8bcf52e8eb40d27c8110": {
+      "firstSix": "When the options are presented as",
+      "locator": "p. 110",
+      "sha256": "6d1e38296bab93e0840f1765aec88bb5cf682dd653b967a0c92a31086edc8b45",
+      "source": "Hazzard 8e"
+    },
+    "question/mcq-a6ef404e839df0a1e4270c4f/opening@6f8381843cc5ed88095761166c1e6a19f4dfdbcb4255389d4d5dc49e8d4763a1": {
+      "firstSix": "Think about using a mixture of",
+      "locator": "section: 1.4.5",
+      "sha256": "e77287ee0c2cf5a20f6b7e52e47c47f2b0a9667fe64bfbd88a4c022704b08427",
+      "source": "guidelines/NICE-NG197-shared-decision-making-recommendations.html"
+    },
+    "question/mcq-a6ef404e839df0a1e4270c4f/opening@1cf490ac90baaeef89611f272ba388eb5c3133e5e4f8d6678f1e5caf071df1b8": {
+      "firstSix": "When the options are presented as",
+      "locator": "p. 110",
+      "sha256": "6d1e38296bab93e0840f1765aec88bb5cf682dd653b967a0c92a31086edc8b45",
+      "source": "Hazzard 8e"
+    },
+    "question/mcq-a6ef404e839df0a1e4270c4f/option/1@29ad00e9ef7c665ae745a7f812938df436b73ef53ed1e57a263836fc489385f7": {
+      "firstSix": "For example use the same denominator",
+      "locator": "section: 1.4.9",
+      "sha256": "45e9895415b96a7da7c4eaa1976931761695390f8a7a3d67de94b69a6cb34f4d",
+      "source": "guidelines/NICE-NG197-shared-decision-making-recommendations.html"
+    },
+    "question/mcq-a6ef404e839df0a1e4270c4f/option/2@2adc98d35db6f827da7ef86e03ed5bf03e10e1ff98a39cfd5df1e5b0de65eb49": {
+      "firstSix": "Use both positive and negative framing",
+      "locator": "section: 1.4.11",
+      "sha256": "83ad87b8c35bb3f1b168aa678b3b0e621c6cf15c05b3fc2f424a2c4e0164cbd1",
+      "source": "guidelines/NICE-NG197-shared-decision-making-recommendations.html"
+    },
+    "question/mcq-a6ef404e839df0a1e4270c4f/option/0@1328dbeeeb7dced1c6d0934d59f731c5530bc2844856105a77b6ba02c21503d9": {
+      "firstSix": "When discussing tests treatments or other",
+      "locator": "section: 1.2.10",
+      "sha256": "b36063373ce0e6ee0915f314fc88a9e89ed0794d1e1f407dd0dfcf20b3da551a",
+      "source": "guidelines/NICE-NG197-shared-decision-making-recommendations.html"
+    },
+    "question/mcq-a6ef404e839df0a1e4270c4f/option/3@e6c6f29aab2162ddc8a09c555ff6a1b2abdc0daafc1cacf398c571e8ae11142f": {
+      "firstSix": "Be aware that different people interpret",
+      "locator": "section: 1.4.6",
+      "sha256": "fbbf1d643e3c371e9dd2e6308456410636365a67a8bdcb762cbcdd5e6cbe5640",
+      "source": "guidelines/NICE-NG197-shared-decision-making-recommendations.html"
     }
   },
   "corrections": {
@@ -108243,12 +109448,12 @@
       "change": "24c8344990b8a625e8bc613082e746e3a77e7aa0d2d9c2a290f58ad21de65e09"
     },
     "question/mcq-032a2c18787b874cc9ffbb4a": {
-      "change": "6ef5de99c2b2ca52055888c30499a9ed4546794f0db1e941c13d9a7ee33a4f5f",
-      "issue": "explain-q5#91"
+      "issue": "cover-16/clinical-decision-mcq-032a2c18787b874cc9ffbb4a",
+      "change": "229344f5a6f9f6f1b2fedfcb3ad2149cf7c9e8c88ab89dd767529f5366930cc2"
     },
     "question/mcq-0423ebcb53694bba705308c1": {
-      "change": "77ea6d74a32b190fec2327f239ae63d07c726aca13a76d59a3cae790cb79a789",
-      "issue": "explain-q5#92"
+      "issue": "cover-16/clinical-decision-mcq-0423ebcb53694bba705308c1",
+      "change": "c1f54d308d85259acd5895f0412f586cc697d765188529571449310b8f666bc1"
     },
     "question/mcq-0474eab0e99f726628457c27": {
       "change": "54872e8795e4ca96195c54ed0b9c04c4c6418b1cdfad3f578bccdb4cea80f1c5",
@@ -108331,8 +109536,8 @@
       "issue": "explain-q5#37"
     },
     "question/mcq-170a1e86faa4358c1c38b1b9": {
-      "change": "333001fc07f0169e7d670ef7d0b3a750b9acf0eadc6aa3c1ea4bbdc267964225",
-      "issue": "explain-q6#29"
+      "issue": "cover-16/clinical-decision-mcq-170a1e86faa4358c1c38b1b9",
+      "change": "35e2feca2195e1010e6d45d52e673c279e7b5b0c2eb3c42210ecd6b7913b22ce"
     },
     "question/mcq-180ae8517c7788df09cb3019": {
       "change": "616b00fa39d4c4c1a8c8ad280854d5d62b859146da2ab0be233e23900922c247",
@@ -108363,8 +109568,8 @@
       "issue": "depth-w8#59"
     },
     "question/mcq-1f3d575732789f07238370da": {
-      "change": "4339234d7d9c7a68df9e682ea93db0e6ed00f35337a6ce6322e363101d243f8b",
-      "issue": "explain-q6#39"
+      "issue": "cover-16/clinical-decision-mcq-1f3d575732789f07238370da",
+      "change": "e88a75d73e311c6944674c67384ed39acf5c075d50c7ca2c381844c1bbbeff55"
     },
     "question/mcq-1f92adb433d6d5cfc18e09d5": {
       "change": "1ae8205feb332cb50fb4b20149706762049c28654e7e0969ec096ae798876f45",
@@ -108459,8 +109664,8 @@
       "issue": "explain-q6#49"
     },
     "question/mcq-396c97aad9c833c90dca5a84": {
-      "change": "4a7114e6078306548c4c5acc035345f21803d399350b84d0de64562b1fc80af6",
-      "issue": "explain-q6#50"
+      "issue": "cover-16/clinical-decision-mcq-396c97aad9c833c90dca5a84",
+      "change": "f9d68d0ff508c784e97d721e3343e3c2a78eff2e8ba45931f43f9a14b51dc6a8"
     },
     "question/mcq-396d8ddd14c8a2986874a6b8": {
       "change": "e57f2897c1ff0bc028d7862773b6605288a11dd637e7d5131c7ad390091cf683",
@@ -108487,8 +109692,8 @@
       "issue": "explain-p1#1"
     },
     "question/mcq-3f99c17a0288f5635d22445f": {
-      "change": "131ee87a7c3b2f4b8dca4169dd4d107c6da261789c929028da1cd537574d94c9",
-      "issue": "explain-q6#5"
+      "issue": "cover-16/clinical-decision-mcq-3f99c17a0288f5635d22445f",
+      "change": "2dd08e9bb190018f7787429a5453de7a70da2f8f2b09ca7ad75ed148d76cfc2f"
     },
     "question/mcq-4098cf08461f5604a264a7c6": {
       "change": "85448543fe94dc5b96e0a5240f8d4100b6ddb7ff4fdf18ac9c6367ad4c388710",
@@ -108571,8 +109776,8 @@
       "issue": "explain-q6#8"
     },
     "question/mcq-52800532ecec81ea317c0bbf": {
-      "change": "bed45bc1df4264319a59c855791744085b3d3395d63490d1b63ff7a8957f8c5a",
-      "issue": "explain-q6#103"
+      "issue": "cover-16/clinical-decision-mcq-52800532ecec81ea317c0bbf",
+      "change": "2772d77fd13209bbf59d1b5046c21c74a04bd1e756692aa53c3531775ec60a24"
     },
     "question/mcq-53d73bf4c0a4e3dc615c8cd4": {
       "issue": "cover-10/clinical-decision-mcq-53d73bf4c0a4e3dc615c8cd4",
@@ -108695,8 +109900,8 @@
       "issue": "explain-q6#11"
     },
     "question/mcq-78b9dd3c11a02a439fd6c18e": {
-      "change": "62a7efaa2d30cdca659250d42efb8030a8c0629c8c45ccc014f48f6ae71a6add",
-      "issue": "explain-q6#106"
+      "issue": "cover-16/clinical-decision-mcq-78b9dd3c11a02a439fd6c18e",
+      "change": "97eca71100ebf968f267fe81b6bb3792d1f8af882c544e4d91e01db8bf52ad36"
     },
     "question/mcq-7a88ba37423c018d21a742c5": {
       "issue": "cover-10/clinical-decision-mcq-7a88ba37423c018d21a742c5",
@@ -108715,8 +109920,8 @@
       "issue": "explain-q6#12"
     },
     "question/mcq-7db32c744ae34f41f296515f": {
-      "change": "3f5bf282cf429125f782b91cb2022b5d32544605aa93d6ec7a254388162ed6f8",
-      "issue": "explain-q6#13"
+      "issue": "cover-16/clinical-decision-mcq-7db32c744ae34f41f296515f",
+      "change": "7b9fa8f1587cc3f13425e735b2f54139cc77480e243e0a3b5697c2e1f884981c"
     },
     "question/mcq-810b537bd47675b83dbe1776": {
       "change": "9d74576224d00a06722c117652b7578e4576aa770ec61c0f3d40b0e33e0c613e",
@@ -108799,8 +110004,8 @@
       "issue": "explain-q6#73"
     },
     "question/mcq-984f0179b0c73b772c9fc507": {
-      "change": "dc1622699cea446e816e093b933c2015e398bdf442bd79671fb474ed91e4b5d3",
-      "issue": "explain-q6#74"
+      "issue": "cover-16/clinical-decision-mcq-984f0179b0c73b772c9fc507",
+      "change": "2c637567feb721428d31b5a76a6947d585df480abc14f262dd200fc051d47d32"
     },
     "question/mcq-98fa37c7cae78dc45438c565": {
       "change": "caa714493a2e173a85c457548f91ff8ef97c46950b955fb6c6b15e98fd9adf82",
@@ -108863,8 +110068,8 @@
       "issue": "depth-w8#25"
     },
     "question/mcq-ac637cbe5f26dc8819470129": {
-      "change": "a25db88721ddf4ccac7579422d304ceb6d7a9b35ac1b169b2fba4756e387cf03",
-      "issue": "explain-q6#79"
+      "issue": "cover-16/clinical-decision-mcq-ac637cbe5f26dc8819470129",
+      "change": "d98a89fa969081fbea9e9dfbf36a905a21f651454817184c67945d13cdfb595d"
     },
     "question/mcq-b2ef7c80a13e0d976cc232e2": {
       "issue": "cover-10/clinical-decision-mcq-b2ef7c80a13e0d976cc232e2",
@@ -108891,8 +110096,8 @@
       "issue": "explain-p1#36"
     },
     "question/mcq-ba5241d69195f70c81883436": {
-      "change": "61af24dc91be5d836c5202dcc0c531242388bc5eb11311a1021e29ac6c2cb752",
-      "issue": "explain-q6#25"
+      "issue": "cover-16/clinical-decision-mcq-ba5241d69195f70c81883436",
+      "change": "26927ae4ce7633048bb8659c5d9024a2bb29b635ac8b57e4e789f6c461c8d936"
     },
     "question/mcq-bbdb0a24e246e62ee91f3db8": {
       "issue": "cover-13/clinical-decision-mcq-bbdb0a24e246e62ee91f3db8",
@@ -108975,8 +110180,8 @@
       "issue": "explain-p1#49"
     },
     "question/mcq-d4fd47aa770b9e610bf17b41": {
-      "change": "f069ec7520a6893acd125d2df55f53b4c218b3c5be43d7126db7345055fa03be",
-      "issue": "explain-q6#88"
+      "issue": "cover-16/clinical-decision-mcq-d4fd47aa770b9e610bf17b41",
+      "change": "f8a1e3c00835a66a77ef180f8d9e0ac550b5147aac41aba7b7811bf51c811830"
     },
     "question/mcq-d7bb1df00a06d845ca207b13": {
       "change": "a1433345b175b308b118de1e21da059f587f03dda80b1362020e6d96739bde52",
@@ -109083,8 +110288,8 @@
       "issue": "depth-w16#25"
     },
     "question/mcq-f5d03443d11d3e2c2259a235": {
-      "change": "53e9c20cc2c0f877754da90108a79f325cfa72738d9d2b1eddb380c4cf3dc4f9",
-      "issue": "explain-q6#96"
+      "issue": "cover-16/clinical-decision-mcq-f5d03443d11d3e2c2259a235",
+      "change": "aa1d97e38a87c19edb2fe49b5d157290ec4d0ae0ca14dec2a29acd1c10ded062"
     },
     "question/mcq-f8083e85ca5f33b0106da4bc": {
       "change": "ff15c58a3006ac0e42c7349a00ee4841f239f2885dff1fbc8f57c7b3ef04649f",
@@ -109099,8 +110304,8 @@
       "issue": "explain-q5#64"
     },
     "question/mcq-fc2252a620410d032fdb8cd8": {
-      "change": "bc6f806006f8a68c2bd2c5cd0711ab6efbd8f32f425e60dbf98943fee51a22cb",
-      "issue": "explain-q6#97"
+      "issue": "cover-16/clinical-decision-mcq-fc2252a620410d032fdb8cd8",
+      "change": "e0a401ff5dcc129e24683638a08f6222dabb34ae76d3eaf07d85349f8389d22c"
     },
     "question/mcq-fe3ed1ff87e9893db1784b95": {
       "change": "b8665a80458a35bcf2ebedc8cb56c0277d46f8bd6513b5661f43422a5c303454",
@@ -117017,6 +118222,74 @@
     "question/mcq-bf70f6cf8f78e8d03e7eb105": {
       "issue": "cover-15/clinical-decision-mcq-bf70f6cf8f78e8d03e7eb105",
       "change": "b1f00097d51e26f9d91a454d18ed2b4c2c847697afe586218756b636c3319121"
+    },
+    "question/mcq-de625b9e324bfea06a586c39": {
+      "issue": "cover-16/clinical-decision-mcq-de625b9e324bfea06a586c39",
+      "change": "668fdc955301b1360490549020c0f80366b4a14bb7c6642610c227636454bdf2"
+    },
+    "question/mcq-65e0853a12fc85d69cdf9915": {
+      "issue": "cover-16/clinical-decision-mcq-65e0853a12fc85d69cdf9915",
+      "change": "2e212a0cff46e3e6b3e71f0e68ba1b120d5935c31e1aebb36a925c68f70456b4"
+    },
+    "question/mcq-a3f6b4f5ff5afb2040a43458": {
+      "issue": "cover-16/clinical-decision-mcq-a3f6b4f5ff5afb2040a43458",
+      "change": "d901da799c916350444ed74ff3cfa7edb123139d30b2bc94b958ae45c2595f93"
+    },
+    "question/mcq-6bb7a472ee4fa80389615d51": {
+      "issue": "cover-16/clinical-decision-mcq-6bb7a472ee4fa80389615d51",
+      "change": "244850ed6f4d60dbd3453623dec0aaea1b0d3dc7e4c46cb42f5a8748135f6fcf"
+    },
+    "question/mcq-837f9818968d2dc7da0bc96e": {
+      "issue": "cover-16/clinical-decision-mcq-837f9818968d2dc7da0bc96e",
+      "change": "f7eb11be75f908f4c8b500f91a027bdf9c8e80dfe31e4d750d105956e71253bd"
+    },
+    "question/mcq-c1ccbb8fa3fae19de6db05d3": {
+      "issue": "cover-16/clinical-decision-mcq-c1ccbb8fa3fae19de6db05d3",
+      "change": "de3cff3652b889a913156d4a6397183b8eb2d75ff1f650d351a289a152f2b3f3"
+    },
+    "question/mcq-ccdea202780e9e5c713a30fa": {
+      "issue": "cover-16/clinical-decision-mcq-ccdea202780e9e5c713a30fa",
+      "change": "1248b60a11ab4e0bfda950fb610ea2aa7441d27e818f6ade39426ce798c696d9"
+    },
+    "question/mcq-4665d432f907f4d47cc149df": {
+      "issue": "cover-16/clinical-decision-mcq-4665d432f907f4d47cc149df",
+      "change": "95d659ecf54cc70404dbf630e48e5870cf1d43ba4eedeba6b5cd0a26882f153d"
+    },
+    "question/mcq-5694c38fb949496efb4aa5f4": {
+      "issue": "cover-16/clinical-decision-mcq-5694c38fb949496efb4aa5f4",
+      "change": "a4212b0d6866b63432945046f29a3532e8ba8060effa645002b42438f7437995"
+    },
+    "question/mcq-63697cf4ef138500d3ffdea8": {
+      "issue": "cover-16/clinical-decision-mcq-63697cf4ef138500d3ffdea8",
+      "change": "04deacb75d5c865cc9a0161f2a10f44c9f0cbf21f3c0cadc1b5996e9e045ae39"
+    },
+    "question/mcq-a4ba25826c14557932e374a7": {
+      "issue": "cover-16/clinical-decision-mcq-a4ba25826c14557932e374a7",
+      "change": "182ff890b14f0a6ee49f7e1d3d8173f08975c891b81a0b6ec856a882bb7216f5"
+    },
+    "question/mcq-44dc17d1140d56c67beb1fed": {
+      "issue": "cover-16/clinical-decision-mcq-44dc17d1140d56c67beb1fed",
+      "change": "2031617c36a1857f33f2239c35036f9eb468f9ecaf9d4c12dea215a4fd1b2a30"
+    },
+    "question/mcq-ed4b1c6389a9692a79be898c": {
+      "issue": "cover-16/clinical-decision-mcq-ed4b1c6389a9692a79be898c",
+      "change": "a7c64c6e213b3dde8a35e8ec359cb5d593f4bd6de9834e02e63245939895fb5f"
+    },
+    "question/mcq-1dd920617995a1a6862791a7": {
+      "issue": "cover-16/clinical-decision-mcq-1dd920617995a1a6862791a7",
+      "change": "053873a204fed55d8ccdc10f7ba5d3feca7d740b77e74698f049fd0c043ac35b"
+    },
+    "question/mcq-4e7209fa700b6bc5585ce9c3": {
+      "issue": "cover-16/clinical-decision-mcq-4e7209fa700b6bc5585ce9c3",
+      "change": "0e5d5e3e8ecf0868f12f08bd8aa6b291daa47b712f8b59687cb7de7038a8fda8"
+    },
+    "question/mcq-5295cf4c0673e5e50fa8796c": {
+      "issue": "cover-16/clinical-decision-mcq-5295cf4c0673e5e50fa8796c",
+      "change": "d6082cf2a42b47eee431711fb27b3626e5e21923e304e84720033bc607ea5fce"
+    },
+    "question/mcq-a6ef404e839df0a1e4270c4f": {
+      "issue": "cover-16/clinical-decision-mcq-a6ef404e839df0a1e4270c4f",
+      "change": "46840d38e9c01117eca2e2203e80dde37eec98cc4bf6bd6a1ab78920d9634807"
     }
   }
 }
