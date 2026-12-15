@@ -2,6 +2,13 @@
   "schema": 1,
   "releases": [
     {
+      "version": "v801",
+      "date": "2026-12-15",
+      "changes": [
+        "175 new practice questions on thin high-yield topics: dementia, pressure injuries, behavioural symptoms, depression, frailty, hip fracture, electrolytes, endocrine, thyroid and blood counts"
+      ]
+    },
+    {
       "version": "v800",
       "date": "2026-12-15",
       "changes": [
