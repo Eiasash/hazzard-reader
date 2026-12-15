@@ -233,7 +233,7 @@ Figure 42-2 (p. 619): how undernutrition, sarcopenia, lower resting metabolic ra
 
 <details class="study-self-check" data-check-key="42s:recall-15"><summary>How does frailty affect postoperative risk and the timing and outcomes of dialysis initiation?</summary>
 
-<strong>Raises postoperative pneumonia, delirium, UTI, stay, institutional discharge, and mortality; drives earlier dialysis</strong> (higher eGFR) without survival/functional benefit, increasing hospitalization and death. (<a href="?chapter=42#p627">p. 627</a>)
+<strong>Raises postoperative pneumonia, delirium, UTI, stay, institutional discharge, and mortality</strong> [<a href="?chapter=42#p627">p. 627</a>]. Frail CKD patients start dialysis earlier (higher estimated GFR) without proven survival or functional benefit, while frailty in incident dialysis predicts higher hospitalization and death [<a href="?chapter=42#p628">p. 628</a>].
 
 </details>
 
@@ -250,7 +250,7 @@ Figure 42-2 (p. 619): how undernutrition, sarcopenia, lower resting metabolic ra
 
 | Topic | Hazzard | Ham's |
 | --- | --- | --- |
-| **Routine primary-care screening** | 2012 international consensus recommends screening adults **≥70 yr** (ICFSR **≥65 yr**) | Despite clear utility in preoperative surgical care, current research does **not** show routine screening in primary care benefits older adults |
+| **Routine primary-care screening** | International consensus conference supported screening adults **≥70 yr**, though Hazzard notes the rationale was less than robust (no follow-up recommendations or proven reversal) | Despite clear utility in preoperative surgical care, current research does **not** show routine screening in primary care benefits older adults |
 | **Reversibility of frailty** | No RCT proves reversal of established frailty | Describes frailty as somewhat reversible and responsive to interventions that alter or slow its trajectory, with **prefrailty** carrying the highest likelihood of reversibility |
 
 - **Intrinsic capacity and physical resilience:** Because standard frailty scores are static and do not capture response to stressors, Ham's highlights **intrinsic capacity** (total physical and mental capacities reflecting healthy aging) and **physical resilience** (the actualized ability to resist functional decline and recover after an acute stressor such as illness or surgery). Proposed dynamic resilience tools include **pre-/post-stressor testing** (e.g., ADL or depression scores before and after elective surgery), **stimulus-response testing** (e.g., heart-rate response around exercise testing), and **microrecoveries** (day-to-day self-rated health variance, with lower variance suggesting greater resilience), though no whole-body resilience test exists yet.
