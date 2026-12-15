@@ -83210,77 +83210,53 @@
       "sha256": "2d7f2356f1199aa580255b704f3a94441f2b9b5efa3d6c35bc36045e03518429",
       "source": "guidelines/PMC3312024-McKhann-2011-NIA-AA-dementia-due-to-AD-criteria-fulltext.xml"
     },
-    "question/mcq-1668e79b464e07969a73ba7b/key-note@c498134c01417235ef81619f81142087ae0b80fda4a0402768c950ab30ae865c": {
-      "firstSix": "In the FIBRONEER-IPF trial population there",
-      "locator": "section: clinical_studies",
-      "sha256": "bf29ff994d691b4597a3c9023eb4e077a5e9ec1fc08fdcd564ce91b366eeffc2",
-      "source": "guidelines/FDA-label-Jascayd-nerandomilast-BoehringerIngelheim-2026-openFDA.json"
+    "question/mcq-1668e79b464e07969a73ba7b/opening@046fe3a989edff8fd5f73e9843327c5d4363ac453e86da28b77b328098f9d54e": {
+      "firstSix": "Consideration should be given to delivering",
+      "locator": "section: Question 3: Should Adults with Interstitial Lung Disease Undertake Pulmonary Rehabilitation?",
+      "sha256": "819fa03f435684b12cdb8c71c985b391f4d2d046e2f427ac85b9cb475fe91ad7",
+      "source": "guidelines/PMC10449064-ATS-pulmonary-rehab-IPF-2023-fulltext.xml"
     },
-    "question/mcq-1668e79b464e07969a73ba7b/key-note@ed5a3d449863d2658aa58507c64648d8f191c80945e8dd0079da8d565702284e": {
-      "firstSix": "Primarily a fibrotic disease IPF treatment",
-      "locator": "p. 1231",
-      "sha256": "5ec80ff816f0aee9afa37d2e1b4d2b0c5dbdf43eb9abe0a4d83c501b29240f1e",
-      "source": "Hazzard 8e"
+    "question/mcq-1668e79b464e07969a73ba7b/opening@9582b447aa40185af106574e0f2713b85e27da385d21c25b97a7dee57a96f9aa": {
+      "firstSix": "Moreover special consideration may be required",
+      "locator": "section: Question 5: Should Adults with Chronic Respiratory Disease Undertake Telerehabilitation?",
+      "sha256": "79826230eb84965a0075312531b7405b38201cf97ec8d78e207fed30d0621ce3",
+      "source": "guidelines/PMC10449064-ATS-pulmonary-rehab-IPF-2023-fulltext.xml"
     },
-    "question/mcq-1668e79b464e07969a73ba7b/opening@12a3270b471d3dd87acb67f403f10328c535020145e508e03f3ee0a612ee1a03": {
-      "firstSix": "The respective treatment differences compared with",
-      "locator": "section: clinical_studies",
-      "sha256": "5cd24bfb57c15aa1465e869f8ffab90032a8c5adfbe5742db56d895d19979e1d",
-      "source": "guidelines/FDA-label-Jascayd-nerandomilast-BoehringerIngelheim-2026-openFDA.json"
+    "question/mcq-1668e79b464e07969a73ba7b/option/0@00128a0c146672a82fd2d3e85cdb080633b5b7a271deb4e578dae982fdea8cda": {
+      "firstSix": "Consideration should be given to delivering",
+      "locator": "section: Question 3: Should Adults with Interstitial Lung Disease Undertake Pulmonary Rehabilitation?",
+      "sha256": "819fa03f435684b12cdb8c71c985b391f4d2d046e2f427ac85b9cb475fe91ad7",
+      "source": "guidelines/PMC10449064-ATS-pulmonary-rehab-IPF-2023-fulltext.xml"
     },
-    "question/mcq-1668e79b464e07969a73ba7b/opening@b6b22da4ef8ad92ffff72a6424a551d30340c4794678aec52dfd23d1e80712c5": {
-      "firstSix": "Patients were also required to be",
-      "locator": "section: clinical_studies",
-      "sha256": "57419bf86a203cd5a8bcfb2572180dff6fba96f0bc46506166bba7431ac116ef",
-      "source": "guidelines/FDA-label-Jascayd-nerandomilast-BoehringerIngelheim-2026-openFDA.json"
+    "question/mcq-1668e79b464e07969a73ba7b/option/0@b6f6c8955d518714e6bbe183478a20b94893091af609def96aea7f7ed426f727": {
+      "firstSix": "Implementation considerationsWe defined exertional hypoxemia as",
+      "locator": "section: Question 5: Should ambulatory oxygen be prescribed to adults with ILD who have severe exertional room air hypoxemia?",
+      "sha256": "9fa0a767addcafba6e41d0c86548569404a99f435d4e78498fd19fceefd8a54d",
+      "source": "guidelines/PMC7667898-Jacobs-2020-ATS-home-oxygen-chronic-lung-disease-guideline-fulltext.xml"
     },
-    "question/mcq-1668e79b464e07969a73ba7b/option/0@1c6549bb9afd7d7f2807ca8717b6424283200fe9b4bb9eb0daca495142ed0bc1": {
-      "firstSix": "The adjusted difference between the nerandomilast",
-      "locator": "section: RESULTS",
-      "sha256": "abc53efa43431a017f44c62e25030e27e12569530575076e7fba00210498df17",
-      "source": "guidelines/PubMed-40387033-FIBRONEER-IPF-2025-NEJM-nerandomilast-abstract.txt"
+    "question/mcq-1668e79b464e07969a73ba7b/option/1@43b9247b0ad1af07fdf30350ccd2c4344fa053074ff6db72661657e20633079c": {
+      "firstSix": "Moreover special consideration may be required",
+      "locator": "section: Question 5: Should Adults with Chronic Respiratory Disease Undertake Telerehabilitation?",
+      "sha256": "79826230eb84965a0075312531b7405b38201cf97ec8d78e207fed30d0621ce3",
+      "source": "guidelines/PMC10449064-ATS-pulmonary-rehab-IPF-2023-fulltext.xml"
     },
-    "question/mcq-1668e79b464e07969a73ba7b/option/0@7ca72c467f090037acac43ba227b2134949269da945c59aa5ecdf46db0598b30": {
-      "firstSix": "The respective treatment differences compared with",
-      "locator": "section: clinical_studies",
-      "sha256": "5cd24bfb57c15aa1465e869f8ffab90032a8c5adfbe5742db56d895d19979e1d",
-      "source": "guidelines/FDA-label-Jascayd-nerandomilast-BoehringerIngelheim-2026-openFDA.json"
+    "question/mcq-1668e79b464e07969a73ba7b/option/2@e15d33c3ce2d36a70b675f101abcfcb8fac13eb1ca9eaa46c401e10e0d897833": {
+      "firstSix": "In a small qualitative study among",
+      "locator": "section: Question 3: Should Adults with Interstitial Lung Disease Undertake Pulmonary Rehabilitation?",
+      "sha256": "7c8ed5e8c8c44584f0bc71458da52783680c639a2e9cb0f53ed9beec12199939",
+      "source": "guidelines/PMC10449064-ATS-pulmonary-rehab-IPF-2023-fulltext.xml"
     },
-    "question/mcq-1668e79b464e07969a73ba7b/option/1@d871fa6d53bfc95c08e50c1dabfad0095345a8cdc4fabc596d7e8a456df5155e": {
-      "firstSix": "The respective treatment differences compared with",
-      "locator": "section: clinical_studies",
-      "sha256": "5cd24bfb57c15aa1465e869f8ffab90032a8c5adfbe5742db56d895d19979e1d",
-      "source": "guidelines/FDA-label-Jascayd-nerandomilast-BoehringerIngelheim-2026-openFDA.json"
+    "question/mcq-1668e79b464e07969a73ba7b/option/3@513780ad7db9a54699ccbb2e9260344c7e52d647ed268bdad2c63b12323d5807": {
+      "firstSix": "A key challenge for using telerehabilitation",
+      "locator": "section: Question 5: Should Adults with Chronic Respiratory Disease Undertake Telerehabilitation?",
+      "sha256": "c2edf265118f21495cec6029ff56ef6c7952a47121416fbc33f3de26fd81e7f0",
+      "source": "guidelines/PMC10449064-ATS-pulmonary-rehab-IPF-2023-fulltext.xml"
     },
-    "question/mcq-1668e79b464e07969a73ba7b/option/1@e550d962d8c8266135aa0ac504d2b5462666b2a0c56770d7d5dfc5152a45fabc": {
-      "firstSix": "The adjusted difference between the nerandomilast",
-      "locator": "section: RESULTS",
-      "sha256": "abc53efa43431a017f44c62e25030e27e12569530575076e7fba00210498df17",
-      "source": "guidelines/PubMed-40387033-FIBRONEER-IPF-2025-NEJM-nerandomilast-abstract.txt"
-    },
-    "question/mcq-1668e79b464e07969a73ba7b/option/2@a6fb50ae070a1edfb60c6ae22fcc71cc583278d694ae109a8195b6fe2a7fca41": {
-      "firstSix": "Prior to Visit 1 and during",
-      "locator": "section: clinical_studies",
-      "sha256": "9eb0aa0500488bfea7872853e65a61e0bf8fdef9350fec0412f2299a6c17497a",
-      "source": "guidelines/FDA-label-Jascayd-nerandomilast-BoehringerIngelheim-2026-openFDA.json"
-    },
-    "question/mcq-1668e79b464e07969a73ba7b/option/3@e270609363905f1c881bab71f0741fd81c3e4554db6d7667cde6d284caade002": {
-      "firstSix": "Patients were also required to be",
-      "locator": "section: clinical_studies",
-      "sha256": "57419bf86a203cd5a8bcfb2572180dff6fba96f0bc46506166bba7431ac116ef",
-      "source": "guidelines/FDA-label-Jascayd-nerandomilast-BoehringerIngelheim-2026-openFDA.json"
-    },
-    "question/mcq-1668e79b464e07969a73ba7b/trap@d5da69fcd1e0ef94b5f3f1bd1eb03812efe7bd810629fb6fc8834230a718230d": {
-      "firstSix": "The respective treatment differences compared with",
-      "locator": "section: clinical_studies",
-      "sha256": "5cd24bfb57c15aa1465e869f8ffab90032a8c5adfbe5742db56d895d19979e1d",
-      "source": "guidelines/FDA-label-Jascayd-nerandomilast-BoehringerIngelheim-2026-openFDA.json"
-    },
-    "question/mcq-1668e79b464e07969a73ba7b/trap@f678642ae2b2e9e69b681201a41c7514c07066c6b76e061633adc3597a7ee02b": {
-      "firstSix": "Overall there was no statistically significant",
-      "locator": "section: clinical_studies",
-      "sha256": "41bf2a65fc548f3fd1a5ea07928ba044a0f2dc8d35bc37f9ea3b068541d0f2a8",
-      "source": "guidelines/FDA-label-Jascayd-nerandomilast-BoehringerIngelheim-2026-openFDA.json"
+    "question/mcq-1668e79b464e07969a73ba7b/trap@4dad522a0399779d071b35e8e1ad376655d0ce002295b07babc2d5733f24d4f1": {
+      "firstSix": "Moreover special consideration may be required",
+      "locator": "section: Question 5: Should Adults with Chronic Respiratory Disease Undertake Telerehabilitation?",
+      "sha256": "79826230eb84965a0075312531b7405b38201cf97ec8d78e207fed30d0621ce3",
+      "source": "guidelines/PMC10449064-ATS-pulmonary-rehab-IPF-2023-fulltext.xml"
     },
     "question/mcq-17ee73f27d7598bb41536d9d/opening@047d9cb9c2e6a7f269d5f50370ba5babd7cdfa250cdd42b3a168efe7a16865c0": {
       "firstSix": "However because drug clearance is more",
@@ -83480,7 +83456,13 @@
       "sha256": "aa6c5f863586c1ce2070f520bdf001232db929769f0ce09030865535ef78db47",
       "source": "guidelines/PMC12264694-ATS-2025-interstitial-lung-abnormalities-fulltext.xml"
     },
-    "question/mcq-3be0b68883d9e6f697bcb80b/option/0@8feb4465d5720b1e6a988daa66c028e67bd9dbb5af0b1b8f2aed547d9ba1c885": {
+    "question/mcq-3be0b68883d9e6f697bcb80b/option/0@4188d0769af004f0e8a21203d5c6fe917f773928530aabd23136c12bde44ed60": {
+      "firstSix": "Definition of ILAChest CT showing bilateral",
+      "locator": "section: Definition of ILA",
+      "sha256": "8130b74353c4dfd19751f733dff8f872ba07744daa1aef73216a76600eb97e03",
+      "source": "guidelines/PMC12264694-ATS-2025-interstitial-lung-abnormalities-fulltext.xml"
+    },
+    "question/mcq-3be0b68883d9e6f697bcb80b/option/0@845385402e7dccc3b530e05142bc5e31e6074d6da1a56e7382f901753c9a5240": {
       "firstSix": "Definition of ILAChest CT showing bilateral",
       "locator": "section: Definition of ILA",
       "sha256": "8130b74353c4dfd19751f733dff8f872ba07744daa1aef73216a76600eb97e03",
@@ -83504,77 +83486,53 @@
       "sha256": "b9f98564b3ed2cef1e8d47ca44715a0a2f270e3db208385a069d7716db2243b1",
       "source": "guidelines/PMC12264694-ATS-2025-interstitial-lung-abnormalities-fulltext.xml"
     },
-    "question/mcq-3be0b68883d9e6f697bcb80b/trap@3a9a8f6cd0e9219d54c6fe41e176f70459818e15de32eed8d34f66fe63d11a1e": {
+    "question/mcq-3be0b68883d9e6f697bcb80b/trap@0be748f5d23a5e9f7ffe314612aaed588071b2151e8e954dca3030671c11052f": {
       "firstSix": "Definition of ILAChest CT showing bilateral",
       "locator": "section: Definition of ILA",
       "sha256": "8130b74353c4dfd19751f733dff8f872ba07744daa1aef73216a76600eb97e03",
       "source": "guidelines/PMC12264694-ATS-2025-interstitial-lung-abnormalities-fulltext.xml"
     },
-    "question/mcq-4582b05c2ea274a2e53ed846/key-note@943bb6e44a0706129fc5b4d0a55480dda97fec9c51c413a2fe8ce1b55b59b75e": {
-      "firstSix": "14 CLINICAL STUDIES 14.1 Idiopathic Pulmonary",
-      "locator": "section: clinical_studies",
-      "sha256": "0598c8e19f8143ae9e50b73a13fc4c93bf726e1658f7317fbe9256eb1965dcc8",
-      "source": "guidelines/FDA-label-Jascayd-nerandomilast-BoehringerIngelheim-2026-openFDA.json"
+    "question/mcq-4582b05c2ea274a2e53ed846/opening@13082fa0c9e1465250010b2ad139e46d649191b2cc3ff76400c9953736129840": {
+      "firstSix": "Recent large-scale studies and meta-analyses however",
+      "locator": "section: 1) GERD",
+      "sha256": "e7350373400c3c860b0574221aef534ed580be3443c5d71b60569b289d7ff060",
+      "source": "guidelines/PMC13646841-Korean-2026-IPF-guideline-fulltext.xml"
     },
-    "question/mcq-4582b05c2ea274a2e53ed846/key-note@c47562672bd8e163bb7322b6ada17ee4afa31ebbf884742271281a3eba16ffa5": {
-      "firstSix": "Primarily a fibrotic disease IPF treatment",
-      "locator": "p. 1231",
-      "sha256": "5ec80ff816f0aee9afa37d2e1b4d2b0c5dbdf43eb9abe0a4d83c501b29240f1e",
-      "source": "Hazzard 8e"
+    "question/mcq-4582b05c2ea274a2e53ed846/opening@80ea93458bcd513fab58598411516f4d54a789aa3b2efd788c02033d10833ba7": {
+      "firstSix": "Remarks Antacid medication and other interventions",
+      "locator": "section: Evidence-based Recommendations for Treatment of IPF",
+      "sha256": "81db576a9d686d3d27909f80da951c5047468d2872f380486478dbc265dcdb3a",
+      "source": "guidelines/PMC9851481-ATS-ERS-JRS-ALAT-2022-IPF-PPF-guideline-fulltext.xml"
     },
-    "question/mcq-4582b05c2ea274a2e53ed846/opening@04793bf9a425edf3525a096245feac2e3642c1fcfe3bc064ce7804b22d299268": {
-      "firstSix": "Reduce JASCAYD to 9 mg twice",
-      "locator": "section: dosage_and_administration",
-      "sha256": "0220c4f5113db9857b310c7d6931d87d83df455aa416485d092f9e2ba5747e91",
-      "source": "guidelines/FDA-label-Jascayd-nerandomilast-BoehringerIngelheim-2026-openFDA.json"
+    "question/mcq-4582b05c2ea274a2e53ed846/option/0@f54428011b8f6113880856e91adf3869a9c763c95ca978b2eef46b8237e96063": {
+      "firstSix": "Remarks Antacid medication and other interventions",
+      "locator": "section: Evidence-based Recommendations for Treatment of IPF",
+      "sha256": "81db576a9d686d3d27909f80da951c5047468d2872f380486478dbc265dcdb3a",
+      "source": "guidelines/PMC9851481-ATS-ERS-JRS-ALAT-2022-IPF-PPF-guideline-fulltext.xml"
     },
-    "question/mcq-4582b05c2ea274a2e53ed846/opening@822aa87c12bc42e3db73986fac76e7883076fd1e0c680a916e6a5adb868d62f5": {
-      "firstSix": "The recommended dosage in patients with",
-      "locator": "section: use_in_specific_populations",
-      "sha256": "34eab9b9ba6bcb006a23dff097a7c92f75d1df9ad0695bb5e024b91b252de9a2",
-      "source": "guidelines/FDA-label-Jascayd-nerandomilast-BoehringerIngelheim-2026-openFDA.json"
+    "question/mcq-4582b05c2ea274a2e53ed846/option/1@0b239a7288640fa1c2d6d4e78d617d44eab75e0725348e2644077d0a20514958": {
+      "firstSix": "Remarks Antacid medication and other interventions",
+      "locator": "section: Evidence-based Recommendations for Treatment of IPF",
+      "sha256": "81db576a9d686d3d27909f80da951c5047468d2872f380486478dbc265dcdb3a",
+      "source": "guidelines/PMC9851481-ATS-ERS-JRS-ALAT-2022-IPF-PPF-guideline-fulltext.xml"
     },
-    "question/mcq-4582b05c2ea274a2e53ed846/option/0@05a24363f52799f53ef1ea9b3ea155add659928bfd687a3496d92c1eefeb7038": {
-      "firstSix": "Recommended Dosage for Concomitant Use with",
-      "locator": "section: dosage_and_administration",
-      "sha256": "57b85371f733c2b080b0884d1df779d4f29b9dd0f2672656138b22edc581ab03",
-      "source": "guidelines/FDA-label-Jascayd-nerandomilast-BoehringerIngelheim-2026-openFDA.json"
+    "question/mcq-4582b05c2ea274a2e53ed846/option/2@55932a864d49e4a40bf69b09e762070b4656c974963c52076a7488cf1dadb914": {
+      "firstSix": "Treating GERD has not been shown",
+      "locator": "section: Acute Exacerbation",
+      "sha256": "1e62dc773c4c694fb65ca82b71d3f757a2976a1c850137b4db0adb9b13fd8e6e",
+      "source": "guidelines/PMC13646841-Korean-2026-IPF-guideline-fulltext.xml"
     },
-    "question/mcq-4582b05c2ea274a2e53ed846/option/0@e592a0cac68bcc40b6093844326ccde7d7bd977f4e5c135d0124d81053dda99c": {
-      "firstSix": "The recommended dosage in patients with",
-      "locator": "section: use_in_specific_populations",
-      "sha256": "34eab9b9ba6bcb006a23dff097a7c92f75d1df9ad0695bb5e024b91b252de9a2",
-      "source": "guidelines/FDA-label-Jascayd-nerandomilast-BoehringerIngelheim-2026-openFDA.json"
+    "question/mcq-4582b05c2ea274a2e53ed846/option/3@e063f568a90490540215ca27405bb9c58eec13f9baed3323f3a6a4c6e58b9a53": {
+      "firstSix": "In the absence of any definitive",
+      "locator": "section: Evidence-based Recommendations for Treatment of IPF",
+      "sha256": "79f26b637e38555c99d2775d6f64981d73dfff19f2ebd4ebe2a879c7a3b56d9d",
+      "source": "guidelines/PMC9851481-ATS-ERS-JRS-ALAT-2022-IPF-PPF-guideline-fulltext.xml"
     },
-    "question/mcq-4582b05c2ea274a2e53ed846/option/1@6c15702f6d4886430094fcf99bfe4b3a63ac02706f771aa6b4ea5d21355d58da": {
-      "firstSix": "The recommended dosage in patients with",
-      "locator": "section: use_in_specific_populations",
-      "sha256": "34eab9b9ba6bcb006a23dff097a7c92f75d1df9ad0695bb5e024b91b252de9a2",
-      "source": "guidelines/FDA-label-Jascayd-nerandomilast-BoehringerIngelheim-2026-openFDA.json"
-    },
-    "question/mcq-4582b05c2ea274a2e53ed846/option/1@881cb4d2f6417cd225469e0b08d1485270a9fc4f240c1fa368673af3d638d725": {
-      "firstSix": "Reduce JASCAYD to 9 mg twice",
-      "locator": "section: dosage_and_administration",
-      "sha256": "0220c4f5113db9857b310c7d6931d87d83df455aa416485d092f9e2ba5747e91",
-      "source": "guidelines/FDA-label-Jascayd-nerandomilast-BoehringerIngelheim-2026-openFDA.json"
-    },
-    "question/mcq-4582b05c2ea274a2e53ed846/option/2@951391021dee1a76b0844e43d04aad4349b6e00b7ae595c57fc87337f9801e49": {
-      "firstSix": "Use of JASCAYD is not recommended",
-      "locator": "section: use_in_specific_populations",
-      "sha256": "20b39cbdd809797e5d5aa6ded2228a40d1eae4e287d1d9153e24a8dcacdddfd4",
-      "source": "guidelines/FDA-label-Jascayd-nerandomilast-BoehringerIngelheim-2026-openFDA.json"
-    },
-    "question/mcq-4582b05c2ea274a2e53ed846/option/3@a293f30736a84ffb3bc1a9cc99c85d15ce30eaedf51f8b9388cfeb6440255199": {
-      "firstSix": "When JASCAYD was used concomitantly with",
-      "locator": "section: drug_interactions",
-      "sha256": "f8b74f1e33c7c3431e4b8c46d917c0969624d0859fcbfa0783f42ccbb1ecae38",
-      "source": "guidelines/FDA-label-Jascayd-nerandomilast-BoehringerIngelheim-2026-openFDA.json"
-    },
-    "question/mcq-4582b05c2ea274a2e53ed846/trap@b5d9b307f89e6bad8bbbb1095085b3ffdd39f1b915cc68d2362b5c600c9737a0": {
-      "firstSix": "Recommended Dosage for Concomitant Use with",
-      "locator": "section: dosage_and_administration",
-      "sha256": "57b85371f733c2b080b0884d1df779d4f29b9dd0f2672656138b22edc581ab03",
-      "source": "guidelines/FDA-label-Jascayd-nerandomilast-BoehringerIngelheim-2026-openFDA.json"
+    "question/mcq-4582b05c2ea274a2e53ed846/trap@f3f17355d206e2e66ba45d7c63836e9812bb37a6291e7cbaa1a5ffed238639e6": {
+      "firstSix": "Recent large-scale studies and meta-analyses however",
+      "locator": "section: 1) GERD",
+      "sha256": "e7350373400c3c860b0574221aef534ed580be3443c5d71b60569b289d7ff060",
+      "source": "guidelines/PMC13646841-Korean-2026-IPF-guideline-fulltext.xml"
     },
     "question/mcq-46bb414460c9431d45edb263/opening@a2b66df6411b359d3a08a6641f7b42c01454ad903b85df84c68587839469d0df": {
       "firstSix": "Conversely older individuals receiving a sodium",
@@ -83900,47 +83858,47 @@
       "sha256": "8290efb0875baaca284a1e29a0cd0f1bdd9a7e9f754e6052017d6451d76487d5",
       "source": "guidelines/FDA-label-pirfenidone-AvKARE-2026-openFDA.json"
     },
-    "question/mcq-780d7e4c73eba425ef38a1cb/opening@83ca2bea02c588a4318a001b03c544027fac29242a90ff77b054bef61d192f85": {
-      "firstSix": "Patients were required to have an",
-      "locator": "section: clinical_studies",
-      "sha256": "3ad9eb0ccaf47bba2a1aa68814efe5f971923cabfc6394457a7166459b6638f5",
-      "source": "guidelines/FDA-label-Ofev-nintedanib-BoehringerIngelheim-2025-openFDA.json"
+    "question/mcq-780d7e4c73eba425ef38a1cb/opening@2c5c510242294dd3c88bbc24cb7ae6e0cd8c095ab05eba07098e4666390f4703": {
+      "firstSix": "However in many individuals immunosuppression is",
+      "locator": "section: Management of SARD-ILD",
+      "sha256": "a852bcdbb9d4b66323125537d2b725ea1a720c6618e0432d1e5c95effd6a01bb",
+      "source": "guidelines/PMC13773556-BSR-2026-SARD-ILD-guideline-fulltext.xml"
     },
-    "question/mcq-780d7e4c73eba425ef38a1cb/opening@e0e5d71ad63551fadc3e1b77c6dc5a77b198067c5f863d796d58673b9bfd7907": {
-      "firstSix": "Patients were diagnosed with SSc-ILD based",
-      "locator": "section: clinical_studies",
-      "sha256": "3dd7ea1a80c1adad3ade5033428dbd420d4fde332bf9a561c68ad89c88d8861f",
-      "source": "guidelines/FDA-label-Ofev-nintedanib-BoehringerIngelheim-2025-openFDA.json"
+    "question/mcq-780d7e4c73eba425ef38a1cb/opening@8f0162657061bf388628ed5d57d651378be760e60c29b64f768ceb3b8f96c6c9": {
+      "firstSix": "1C SoA 98 Rituximab is recommended",
+      "locator": "section: Management of SARD-ILD",
+      "sha256": "23a1f27a4e539f05798a521bf12805c2f29e30d192ced65dc945428fe916131f",
+      "source": "guidelines/PMC13773556-BSR-2026-SARD-ILD-guideline-fulltext.xml"
     },
-    "question/mcq-780d7e4c73eba425ef38a1cb/option/0@16799833dd29071009309cfe5cce6d7be6f786d8672fc71074ffd66e5d5e6d27": {
-      "firstSix": "Patients were required to have an",
-      "locator": "section: clinical_studies",
-      "sha256": "3ad9eb0ccaf47bba2a1aa68814efe5f971923cabfc6394457a7166459b6638f5",
-      "source": "guidelines/FDA-label-Ofev-nintedanib-BoehringerIngelheim-2025-openFDA.json"
+    "question/mcq-780d7e4c73eba425ef38a1cb/option/0@686eb1c9de1e9435a9d1c758f154d7aca104224a26ab95c3fafa84602b7b2539": {
+      "firstSix": "2D SoA 95 In the presence",
+      "locator": "section: Management of SARD-ILD",
+      "sha256": "7438f020f2f2adcb63916ecadd964490b33decb898ee8a7057eb6f9f7f773dcb",
+      "source": "guidelines/PMC13773556-BSR-2026-SARD-ILD-guideline-fulltext.xml"
     },
-    "question/mcq-780d7e4c73eba425ef38a1cb/option/1@fa7d0784a917d74e06183196bc468caf98b7e3fca1a855b4578c57e4ee1264f5": {
-      "firstSix": "Patients were diagnosed with SSc-ILD based",
-      "locator": "section: clinical_studies",
-      "sha256": "3dd7ea1a80c1adad3ade5033428dbd420d4fde332bf9a561c68ad89c88d8861f",
-      "source": "guidelines/FDA-label-Ofev-nintedanib-BoehringerIngelheim-2025-openFDA.json"
+    "question/mcq-780d7e4c73eba425ef38a1cb/option/1@48d0a828ab55d267b9ceba81e180868dcaeb43b233eb95d5f1d6302514703bd5": {
+      "firstSix": "2C SoA 97 Azathioprine may be",
+      "locator": "section: Management of SARD-ILD",
+      "sha256": "9c9c7f24d383aed6e6334b487e89fd7d32dd6d8b0cd07ea02c209fdd4d7103d6",
+      "source": "guidelines/PMC13773556-BSR-2026-SARD-ILD-guideline-fulltext.xml"
     },
-    "question/mcq-780d7e4c73eba425ef38a1cb/option/2@cb139e1f4cdf74f15528a05fc6df83cd97fc043567d118fbd734c9d23b0f9195": {
-      "firstSix": "Patients were required to have an",
-      "locator": "section: clinical_studies",
-      "sha256": "3ad9eb0ccaf47bba2a1aa68814efe5f971923cabfc6394457a7166459b6638f5",
-      "source": "guidelines/FDA-label-Ofev-nintedanib-BoehringerIngelheim-2025-openFDA.json"
+    "question/mcq-780d7e4c73eba425ef38a1cb/option/2@152dadb3787bb3df5b97d1a2b69cda1c89975d47a2e246e96ecea8922896b8bd": {
+      "firstSix": "1C SoA 98 Rituximab is recommended",
+      "locator": "section: Management of SARD-ILD",
+      "sha256": "23a1f27a4e539f05798a521bf12805c2f29e30d192ced65dc945428fe916131f",
+      "source": "guidelines/PMC13773556-BSR-2026-SARD-ILD-guideline-fulltext.xml"
     },
-    "question/mcq-780d7e4c73eba425ef38a1cb/option/3@faaf128342a18c1b2e04fef5920aaf527077b7f4fd59f8f50bff19510a35f171": {
-      "firstSix": "Patients were diagnosed with SSc-ILD based",
-      "locator": "section: clinical_studies",
-      "sha256": "3dd7ea1a80c1adad3ade5033428dbd420d4fde332bf9a561c68ad89c88d8861f",
-      "source": "guidelines/FDA-label-Ofev-nintedanib-BoehringerIngelheim-2025-openFDA.json"
+    "question/mcq-780d7e4c73eba425ef38a1cb/option/3@8ea99bfeb33bd48cccf8cdfa287528531a1d104644f9996d7a0657ee3be2723b": {
+      "firstSix": "1C SoA 99 MMF may be",
+      "locator": "section: Management of SARD-ILD",
+      "sha256": "ac52c7084a90fbba28f5a6e66b45736bf190993a44fab907b403568398047f54",
+      "source": "guidelines/PMC13773556-BSR-2026-SARD-ILD-guideline-fulltext.xml"
     },
-    "question/mcq-780d7e4c73eba425ef38a1cb/trap@e6ab87ac893454158cc9d85b69da1a1ea9ebe1a618f7df1d71e32ad3166efae2": {
-      "firstSix": "Patients were diagnosed with SSc-ILD based",
-      "locator": "section: clinical_studies",
-      "sha256": "3dd7ea1a80c1adad3ade5033428dbd420d4fde332bf9a561c68ad89c88d8861f",
-      "source": "guidelines/FDA-label-Ofev-nintedanib-BoehringerIngelheim-2025-openFDA.json"
+    "question/mcq-780d7e4c73eba425ef38a1cb/trap@f2cdbf2c2420e4b6e7c4c21977189332517010939c35079c9faaf3c3acf63d62": {
+      "firstSix": "However where there is active joint",
+      "locator": "section: Management of SARD-ILD",
+      "sha256": "f2304cdc2a53ca0d41726b758e6be1fb6bac1ea987e6000e9a04d7d69b3fe42e",
+      "source": "guidelines/PMC13773556-BSR-2026-SARD-ILD-guideline-fulltext.xml"
     },
     "question/mcq-7928e48408f7545f12e263bd/opening@e5538520bf1b958440e3d65e5fb19cd71f08784cee21b7b78ccc8a61f1a10ac0": {
       "firstSix": "1B SoA 96 In SSc-ILD chest",
@@ -84806,47 +84764,53 @@
       "sha256": "364e48efed884ab2b5f8485f797847dde329d5cfb54a36ea3f0d7f4afbada703",
       "source": "guidelines/KDIGO-2024-CKD-guideline.pdf"
     },
-    "question/mcq-f1317eb8b3a57ddd6f5cb3a1/opening@a0f888dfed2ab343b64a8c4181e410832418c239d5d71aa9e3c04ce2916d7d62": {
-      "firstSix": "If GFR is acceptable but there",
-      "locator": "section: Single Kidney GFR",
-      "sha256": "2f39aa8ff4005388bd79d8941749493add09e5e2601665104ccb5890cebea3a5",
-      "source": "guidelines/PMC5540357-KDIGO-2017-living-kidney-donor-fulltext.xml"
+    "question/mcq-f1317eb8b3a57ddd6f5cb3a1/opening@933999d686b879c0f867ef36313b7cb2828f7afbf13ef39114b622e6e9f8a00b": {
+      "firstSix": "Practice Point 3.7.1 Once an SGLT2i",
+      "locator": "PDF p. 44",
+      "sha256": "7c5b06e5a7fb50a19a3549c702f600a4600f45e1e40c233a52e99fb6dec6d3c9",
+      "source": "guidelines/KDIGO-2024-CKD-guideline.pdf"
     },
-    "question/mcq-f1317eb8b3a57ddd6f5cb3a1/opening@d91705d36b4218a430cf460ceb04562b986fdae27f4bd30f5086967f134736c9": {
-      "firstSix": "An equivalent difference in kidney function",
-      "locator": "section: Single Kidney GFR",
-      "sha256": "edcef200e41d996d4029eaf1a7c6f6732e30d9ad80537ab7a79ad3f18f06a44c",
-      "source": "guidelines/PMC5540357-KDIGO-2017-living-kidney-donor-fulltext.xml"
+    "question/mcq-f1317eb8b3a57ddd6f5cb3a1/opening@a638a080ea8b0437ffb47d2afd451ae5e584b4068a4b31387c84968896e3ecd4": {
+      "firstSix": "Practice Point 3.7.2 It is reasonable",
+      "locator": "PDF p. 44",
+      "sha256": "55a2780665510fe9e60faa1ca2ea1c89de2eae8676a56b113175716db86996c8",
+      "source": "guidelines/KDIGO-2024-CKD-guideline.pdf"
     },
-    "question/mcq-f1317eb8b3a57ddd6f5cb3a1/option/0@dff1456759fd9b86fed9943da15718c820837a412cd7839193a1d1f08e122776": {
-      "firstSix": "An equivalent difference in kidney function",
-      "locator": "section: Single Kidney GFR",
-      "sha256": "edcef200e41d996d4029eaf1a7c6f6732e30d9ad80537ab7a79ad3f18f06a44c",
-      "source": "guidelines/PMC5540357-KDIGO-2017-living-kidney-donor-fulltext.xml"
+    "question/mcq-f1317eb8b3a57ddd6f5cb3a1/option/0@03e172374e9dfe8f94c2e9909ec99dd32fad73d3f2615f7ca7cfc5a0daaea93b": {
+      "firstSix": "Practice Point 3.7.1 Once an SGLT2i",
+      "locator": "PDF p. 44",
+      "sha256": "7c5b06e5a7fb50a19a3549c702f600a4600f45e1e40c233a52e99fb6dec6d3c9",
+      "source": "guidelines/KDIGO-2024-CKD-guideline.pdf"
     },
-    "question/mcq-f1317eb8b3a57ddd6f5cb3a1/option/1@b633cc879657a5c9d78f8dfeb8c383d018706cdbea905b250c6483303b53ee35": {
-      "firstSix": "Asymmetry in kidney size is generally",
-      "locator": "section: Single Kidney GFR",
-      "sha256": "ef7dceef40fc693660302878d57941ac9c879aee65143fcfba28e4fb544cc1ac",
-      "source": "guidelines/PMC5540357-KDIGO-2017-living-kidney-donor-fulltext.xml"
+    "question/mcq-f1317eb8b3a57ddd6f5cb3a1/option/0@8cdccd494acd73fbd8340d4a3e8929cb566d712fc6db9dea7852b02a5ed93dde": {
+      "firstSix": "Practice Point 3.7.2 It is reasonable",
+      "locator": "PDF p. 44",
+      "sha256": "55a2780665510fe9e60faa1ca2ea1c89de2eae8676a56b113175716db86996c8",
+      "source": "guidelines/KDIGO-2024-CKD-guideline.pdf"
     },
-    "question/mcq-f1317eb8b3a57ddd6f5cb3a1/option/2@626a759be802dfe83cb22e30214f0b3d2a34bc7197862e15a06a4903caca8393": {
-      "firstSix": "If GFR is acceptable but there",
-      "locator": "section: Single Kidney GFR",
-      "sha256": "2f39aa8ff4005388bd79d8941749493add09e5e2601665104ccb5890cebea3a5",
-      "source": "guidelines/PMC5540357-KDIGO-2017-living-kidney-donor-fulltext.xml"
+    "question/mcq-f1317eb8b3a57ddd6f5cb3a1/option/1@cdacf69d79988cc92701d7016444b367ca584a2c1a7dd625baadea0df2c17d56": {
+      "firstSix": "Practice Point 3.7.2 It is reasonable",
+      "locator": "PDF p. 44",
+      "sha256": "55a2780665510fe9e60faa1ca2ea1c89de2eae8676a56b113175716db86996c8",
+      "source": "guidelines/KDIGO-2024-CKD-guideline.pdf"
     },
-    "question/mcq-f1317eb8b3a57ddd6f5cb3a1/option/3@908f4d243d423b7fb9436bb67d09577e3ca49b3706c89c358029517657727fbf": {
-      "firstSix": "Asymmetry in kidney size is generally",
-      "locator": "section: Single Kidney GFR",
-      "sha256": "ef7dceef40fc693660302878d57941ac9c879aee65143fcfba28e4fb544cc1ac",
-      "source": "guidelines/PMC5540357-KDIGO-2017-living-kidney-donor-fulltext.xml"
+    "question/mcq-f1317eb8b3a57ddd6f5cb3a1/option/2@c2ce04ffe7e065c08da437fef0567b01383ac2924dfeb07bb844db05d875cf10": {
+      "firstSix": "Practice Point 3.7.1 Once an SGLT2i",
+      "locator": "PDF p. 44",
+      "sha256": "7c5b06e5a7fb50a19a3549c702f600a4600f45e1e40c233a52e99fb6dec6d3c9",
+      "source": "guidelines/KDIGO-2024-CKD-guideline.pdf"
     },
-    "question/mcq-f1317eb8b3a57ddd6f5cb3a1/trap@b01579e20dd69f4c6166b97561ea6f22e6733065b212bde29148407782616ae3": {
-      "firstSix": "Asymmetry in kidney size is generally",
-      "locator": "section: Single Kidney GFR",
-      "sha256": "ef7dceef40fc693660302878d57941ac9c879aee65143fcfba28e4fb544cc1ac",
-      "source": "guidelines/PMC5540357-KDIGO-2017-living-kidney-donor-fulltext.xml"
+    "question/mcq-f1317eb8b3a57ddd6f5cb3a1/option/3@be0f12ffa63138ea9225e62b5da9260215a9d8fefe191b4bb42a3eb563d0c88a": {
+      "firstSix": "Recommendation 3.7.2 We recommend treating adults",
+      "locator": "PDF p. 44",
+      "sha256": "c259f1496ec930fdd91e20d4f8f9b39ac8cecdb42779df649dde160b36a5ce81",
+      "source": "guidelines/KDIGO-2024-CKD-guideline.pdf"
+    },
+    "question/mcq-f1317eb8b3a57ddd6f5cb3a1/trap@1cb52d5f29017155d19dc589e0bb9186a2943a2fe0ffb8a9c949b68299dfd118": {
+      "firstSix": "Practice Point 3.7.1 Once an SGLT2i",
+      "locator": "PDF p. 44",
+      "sha256": "7c5b06e5a7fb50a19a3549c702f600a4600f45e1e40c233a52e99fb6dec6d3c9",
+      "source": "guidelines/KDIGO-2024-CKD-guideline.pdf"
     },
     "question/mcq-f3c3cfbad3254296e764170b/opening@02d77de988095128315ee170489be15e883160de22bc96cacbdc34abb02e18c0": {
       "firstSix": "These curves were calculated using the",
