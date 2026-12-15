@@ -68840,48 +68840,6 @@
       "sha256": "4404beb60e4c5392da8da9b1f38d1555e8a804fcd97f3fdb3048bcde0d7fe564",
       "source": "exam-cited/Hypertension - Time to benefit of intensive BP 2022 (corrected).xml"
     },
-    "question/mcq-1024c2144bd4a147b802716b/opening@2171ef7bda96fa006c81eead3f4c4e1877a2f8412f4ceb544fd255bce4834edb": {
-      "firstSix": "The adjusted mean change from baseline",
-      "locator": "PDF p. 7",
-      "sha256": "26a48c0389c0eba6f572fefd1a2dd60aa67dc6482e8696d49623e1c4d8dca809",
-      "source": "exam-cited/Dementia - Lecanemab trial NEJM 2023.pdf"
-    },
-    "question/mcq-1024c2144bd4a147b802716b/opening@ca74825f82320e01224eb6bfdfa3737968dbcfd9628428b2deb553a9f56d04da": {
-      "firstSix": "Lecanemab has high selectivity for soluble",
-      "locator": "PDF p. 9",
-      "sha256": "942a7870ee0b83c4810836b2f1e2cf66d06c1287d6d02a218ae6d71a5a27dc15",
-      "source": "exam-cited/Dementia - Lecanemab trial NEJM 2023.pdf"
-    },
-    "question/mcq-1024c2144bd4a147b802716b/option/0@68ac2f94a4bcfdaf7226188de2aed18e4c69cd6edbcbd06df9a057ac44dcbc1b": {
-      "firstSix": "The adjusted mean change from baseline",
-      "locator": "PDF p. 7",
-      "sha256": "26a48c0389c0eba6f572fefd1a2dd60aa67dc6482e8696d49623e1c4d8dca809",
-      "source": "exam-cited/Dementia - Lecanemab trial NEJM 2023.pdf"
-    },
-    "question/mcq-1024c2144bd4a147b802716b/option/1@6405260496cb60d9043d34cfad207303642dd606db4428ce5e0f010ebbaf10f6": {
-      "firstSix": "The adjusted mean change from baseline",
-      "locator": "PDF p. 7",
-      "sha256": "26a48c0389c0eba6f572fefd1a2dd60aa67dc6482e8696d49623e1c4d8dca809",
-      "source": "exam-cited/Dementia - Lecanemab trial NEJM 2023.pdf"
-    },
-    "question/mcq-1024c2144bd4a147b802716b/option/2@17a74078755d4982d0c2aabdc169a1b52e406a0d91937612960bb52aa2493d61": {
-      "firstSix": "The adjusted mean change from baseline",
-      "locator": "PDF p. 7",
-      "sha256": "26a48c0389c0eba6f572fefd1a2dd60aa67dc6482e8696d49623e1c4d8dca809",
-      "source": "exam-cited/Dementia - Lecanemab trial NEJM 2023.pdf"
-    },
-    "question/mcq-1024c2144bd4a147b802716b/option/3@9416fe061035ce2857cd7e13148b97e25fb3a0988cc4142f69a26ffc0ce42f39": {
-      "firstSix": "Lecanemab has high selectivity for soluble",
-      "locator": "PDF p. 9",
-      "sha256": "942a7870ee0b83c4810836b2f1e2cf66d06c1287d6d02a218ae6d71a5a27dc15",
-      "source": "exam-cited/Dementia - Lecanemab trial NEJM 2023.pdf"
-    },
-    "question/mcq-1024c2144bd4a147b802716b/trap@c586f2dfa34b1f6ec55922a12b5c2c6696d67ea8d573fb4bcf3582c269577333": {
-      "firstSix": "The adjusted mean change from baseline",
-      "locator": "PDF p. 7",
-      "sha256": "26a48c0389c0eba6f572fefd1a2dd60aa67dc6482e8696d49623e1c4d8dca809",
-      "source": "exam-cited/Dementia - Lecanemab trial NEJM 2023.pdf"
-    },
     "question/mcq-1331fd07f1fc13df98d19946/opening@2fecae8e76f76e8cc34ad4c99874351fa9ff89741ca4b7cde98b5de4ec0f3e98": {
       "firstSix": "The meta-analysis documented a reduction in",
       "locator": "section: Agitation in the Home with Family Caregivers",
@@ -69032,42 +68990,6 @@
       "sha256": "14156c394e4b66d65ba26d3305c4457639e0657b8161afe136adfbba371212f9",
       "source": "exam-cited/Stroke rehab handbook 2020 - 1 Clinical consequences.pdf"
     },
-    "question/mcq-1b29582500d4ee1182853621/opening@4cba96c0417fb770d6e067a92798ed42d2ad6030c174fb9818bfdc9b0f427d48": {
-      "firstSix": "A 2009 Cochrane review of observational",
-      "locator": "section: Eating Problems",
-      "sha256": "4b4f968061d713b2086737e364fb67277951b04a39257eabaf847e9ab44db7db",
-      "source": "exam-cited/Dementia - Advanced dementia NEJM 2015.xml"
-    },
-    "question/mcq-1b29582500d4ee1182853621/option/0@c2743f6ca2f4f22b05d29a5d204d234de89c7c9c801d6566f9ee13e71143fd80": {
-      "firstSix": "A 2009 Cochrane review of observational",
-      "locator": "section: Eating Problems",
-      "sha256": "4b4f968061d713b2086737e364fb67277951b04a39257eabaf847e9ab44db7db",
-      "source": "exam-cited/Dementia - Advanced dementia NEJM 2015.xml"
-    },
-    "question/mcq-1b29582500d4ee1182853621/option/1@81f4b16957d7cf8b839397c16d582490caa64decea813f293c681825e67cba94": {
-      "firstSix": "A 2009 Cochrane review of observational",
-      "locator": "section: Eating Problems",
-      "sha256": "4b4f968061d713b2086737e364fb67277951b04a39257eabaf847e9ab44db7db",
-      "source": "exam-cited/Dementia - Advanced dementia NEJM 2015.xml"
-    },
-    "question/mcq-1b29582500d4ee1182853621/option/2@e4d7b8cec14984e158fdcf5f3645a6c9febe885ea0c67d73e2ceb68b4e016e6a": {
-      "firstSix": "A 2009 Cochrane review of observational",
-      "locator": "section: Eating Problems",
-      "sha256": "4b4f968061d713b2086737e364fb67277951b04a39257eabaf847e9ab44db7db",
-      "source": "exam-cited/Dementia - Advanced dementia NEJM 2015.xml"
-    },
-    "question/mcq-1b29582500d4ee1182853621/option/3@a29ffe987cf7be6788c0350a0bd980fd048ae6d762dd51eeb09b59d9aebc3d3f": {
-      "firstSix": "A 2009 Cochrane review of observational",
-      "locator": "section: Eating Problems",
-      "sha256": "4b4f968061d713b2086737e364fb67277951b04a39257eabaf847e9ab44db7db",
-      "source": "exam-cited/Dementia - Advanced dementia NEJM 2015.xml"
-    },
-    "question/mcq-1b29582500d4ee1182853621/trap@058673483dd12a23f5c2093461c187ad858204f37c393d0944eb7ed5f895c849": {
-      "firstSix": "A 2009 Cochrane review of observational",
-      "locator": "section: Eating Problems",
-      "sha256": "4b4f968061d713b2086737e364fb67277951b04a39257eabaf847e9ab44db7db",
-      "source": "exam-cited/Dementia - Advanced dementia NEJM 2015.xml"
-    },
     "question/mcq-1cdbd275e00eb6187edba2c7/opening@8830d2d74e11e8263d85f26fa0a75a85368ff74a5349daa5890250b8aa99fee7": {
       "firstSix": "PTA4 in the Better Hearing Ear",
       "locator": "PDF p. 5",
@@ -69152,48 +69074,6 @@
       "sha256": "f9a277feb89bc4d483d9fb80503eefbbabf5259daa63be7320a656951f26a349",
       "source": "exam-cited/Stroke rehab handbook 2020 - 3 Lower extremity and mobility.pdf"
     },
-    "question/mcq-1fb3a71cd2f59f040167dcde/opening@0e20fa96010a01a5534be426c00850a867191aa17ebfa304fe036b8f20b091f6": {
-      "firstSix": "While the WST is the major",
-      "locator": "PDF p. 9",
-      "sha256": "529ff2ac42c5b1a00c7b8577c9996b39202e74eaefd2f13cfe1b04c7bbe04506",
-      "source": "exam-cited/Stroke rehab handbook 2020 - 6 Medical complications.pdf"
-    },
-    "question/mcq-1fb3a71cd2f59f040167dcde/opening@901aa71663d4a892351237db48dbbe8df5b3e207f75cca964e17c28c5f850eeb": {
-      "firstSix": "Specifically 10 sequential 5mL teaspoons was",
-      "locator": "PDF p. 9",
-      "sha256": "f82b9cbe7f2781d1168cf9a854b3726a713f01e18a6275609a59e38930386b27",
-      "source": "exam-cited/Stroke rehab handbook 2020 - 6 Medical complications.pdf"
-    },
-    "question/mcq-1fb3a71cd2f59f040167dcde/option/0@2273a5ff9b698ccb88943f59cbfd688ad8faca4266d276a93e9ec1942f312692": {
-      "firstSix": "While the WST is the major",
-      "locator": "PDF p. 9",
-      "sha256": "529ff2ac42c5b1a00c7b8577c9996b39202e74eaefd2f13cfe1b04c7bbe04506",
-      "source": "exam-cited/Stroke rehab handbook 2020 - 6 Medical complications.pdf"
-    },
-    "question/mcq-1fb3a71cd2f59f040167dcde/option/1@d37179627b24a5c36803666d2c08ca830e86c0408e6ec0099e5f82245476812f": {
-      "firstSix": "Specifically 10 sequential 5mL teaspoons was",
-      "locator": "PDF p. 9",
-      "sha256": "f82b9cbe7f2781d1168cf9a854b3726a713f01e18a6275609a59e38930386b27",
-      "source": "exam-cited/Stroke rehab handbook 2020 - 6 Medical complications.pdf"
-    },
-    "question/mcq-1fb3a71cd2f59f040167dcde/option/2@70f6f6e66800e7f85fb471dee015ad5a4216e4cb6fdeb08544417933eae19531": {
-      "firstSix": "Specifically 10 sequential 5mL teaspoons was",
-      "locator": "PDF p. 9",
-      "sha256": "f82b9cbe7f2781d1168cf9a854b3726a713f01e18a6275609a59e38930386b27",
-      "source": "exam-cited/Stroke rehab handbook 2020 - 6 Medical complications.pdf"
-    },
-    "question/mcq-1fb3a71cd2f59f040167dcde/option/3@7a22be1506c8bb3960667bb4be2255c70d8c06cbd883f806649c8f0525e153bb": {
-      "firstSix": "Specifically 10 sequential 5mL teaspoons was",
-      "locator": "PDF p. 9",
-      "sha256": "f82b9cbe7f2781d1168cf9a854b3726a713f01e18a6275609a59e38930386b27",
-      "source": "exam-cited/Stroke rehab handbook 2020 - 6 Medical complications.pdf"
-    },
-    "question/mcq-1fb3a71cd2f59f040167dcde/trap@0418b475a282941e835a0a0d0a93ca6d03b37ffa3ec0f8c6dd62642162d16f16": {
-      "firstSix": "Specifically 10 sequential 5mL teaspoons was",
-      "locator": "PDF p. 9",
-      "sha256": "f82b9cbe7f2781d1168cf9a854b3726a713f01e18a6275609a59e38930386b27",
-      "source": "exam-cited/Stroke rehab handbook 2020 - 6 Medical complications.pdf"
-    },
     "question/mcq-202c9d1be1d71e51fa740ff4/opening@84aac958c0e4b83c50d6c5daec011e27fdd6db4eb4d56ce8115e9ad4d6a33a0b": {
       "firstSix": "Although the definitions of MACE differed",
       "locator": "section: Primary Outcomes",
@@ -69238,8 +69118,8 @@
     },
     "question/mcq-205f2e055b214351f057a5f3/opening@6d722e6e5beba7d266ff30092817869752d2c1e30577116cf59cae789e820dac": {
       "firstSix": "Patients with severe renal impairment creatinine",
-      "locator": "p. 913",
-      "sha256": "bd132754e9751baa1a87ffda7b8cf41d6bd1e368d59513ae51f598692fd4b255",
+      "locator": "p. 914",
+      "sha256": "5d10940b6f1d771bf6cd9f6ff46a93d34552bced0973b3e615e26e478115c0fa",
       "source": "Hazzard 8e"
     },
     "question/mcq-205f2e055b214351f057a5f3/opening@ae4de2a4ed03e8dcf8e18660b4b915fb5093e2d6c3eafd89249043f971b06564": {
@@ -69255,9 +69135,9 @@
       "source": "articles/5_Dementia-prevention-treatment_JAMA-IM-2024_eScholarship.pdf"
     },
     "question/mcq-205f2e055b214351f057a5f3/option/1@6ae160d76dc1bbe4eb5110c929e8fc8756cd90c2655e079f894ec8d8d9c23c25": {
-      "firstSix": "Patients on memantine IO mg twice",
-      "locator": "p. 913",
-      "sha256": "b9403b8dad5ac575a0d4fc1041893b441c2bc5e78ecf047ba62afdef9a2273fc",
+      "firstSix": "Patients on memantine 10 mg twice",
+      "locator": "p. 914",
+      "sha256": "4648828cad50709e83d3a6d48ba9bab487e1257de9d1ac5ca421c07b8b7915b0",
       "source": "Hazzard 8e"
     },
     "question/mcq-205f2e055b214351f057a5f3/option/2@e8ae18feb4f92bf1828559743959145d3d63642612793e9e794f0e8557281ad6": {
@@ -69274,14 +69154,14 @@
     },
     "question/mcq-205f2e055b214351f057a5f3/option/3@d9eab279c68750cb21fd40c23ef4eea2c0a004589fd7c892cb8676f362708dca": {
       "firstSix": "Patients with severe renal impairment creatinine",
-      "locator": "p. 913",
-      "sha256": "bd132754e9751baa1a87ffda7b8cf41d6bd1e368d59513ae51f598692fd4b255",
+      "locator": "p. 914",
+      "sha256": "5d10940b6f1d771bf6cd9f6ff46a93d34552bced0973b3e615e26e478115c0fa",
       "source": "Hazzard 8e"
     },
     "question/mcq-205f2e055b214351f057a5f3/trap@2b95f8d4d18380a219df1cde682f7c1137ed87a9148f3ba1ceb1b2519e002916": {
-      "firstSix": "Patients on memantine IO mg twice",
-      "locator": "p. 913",
-      "sha256": "b9403b8dad5ac575a0d4fc1041893b441c2bc5e78ecf047ba62afdef9a2273fc",
+      "firstSix": "Patients on memantine 10 mg twice",
+      "locator": "p. 914",
+      "sha256": "4648828cad50709e83d3a6d48ba9bab487e1257de9d1ac5ca421c07b8b7915b0",
       "source": "Hazzard 8e"
     },
     "question/mcq-2220f27231743f86d3587344/opening@9d504f46cb7da91218a47973b478a94447dd85e63bd90d237c9f08836599149f": {
@@ -69728,54 +69608,6 @@
       "sha256": "0f41e9034a5c42cdb2bb96ebcb411525cd4a7d7812fb31e28ba1f6c57c04a97e",
       "source": "exam-cited/Medications - Choosing Wisely AGS 2014.pdf"
     },
-    "question/mcq-302c0d07801c46afa4d22575/opening@3aa9d3b0adc896ac4cc56a941d2277c7b1f192e8b0279a7875da82df90a08bf5": {
-      "firstSix": "A later RCT of older adults",
-      "locator": "PDF p. 6",
-      "sha256": "75ac0fa5a1d5bcb253fa6e3131d6b07d7fea0b89e9ebf90e4c57a48bd83a7207",
-      "source": "exam-cited/Diabetes - ADA Older Adults 2026 (NEWEST).pdf"
-    },
-    "question/mcq-302c0d07801c46afa4d22575/option/0@be7b5d8b5c6b0d65dd187133c27ec0cba358fd3e7d9b607bcd2af470ced26c04": {
-      "firstSix": "In a different open-label crossover design",
-      "locator": "PDF p. 6",
-      "sha256": "920610eaaec4b3c7fa1289d502c934869a6d0c3d117fd927e8a8820c42678186",
-      "source": "exam-cited/Diabetes - ADA Older Adults 2026 (NEWEST).pdf"
-    },
-    "question/mcq-302c0d07801c46afa4d22575/option/1@ccef855d73e384c71d2109de2f29a27e40149361ae2f4d3de7465a7986760ca5": {
-      "firstSix": "A later RCT of older adults",
-      "locator": "PDF p. 6",
-      "sha256": "75ac0fa5a1d5bcb253fa6e3131d6b07d7fea0b89e9ebf90e4c57a48bd83a7207",
-      "source": "exam-cited/Diabetes - ADA Older Adults 2026 (NEWEST).pdf"
-    },
-    "question/mcq-302c0d07801c46afa4d22575/option/2@5e581416d790064feda5d37180194aad9a989221a91d14c992f13adb3f375702": {
-      "firstSix": "In the extension phase of the",
-      "locator": "PDF p. 6",
-      "sha256": "8d72f68b540cbcdc225eddbfb7973b58f8624e86432c5cb5e66d064920362d75",
-      "source": "exam-cited/Diabetes - ADA Older Adults 2026 (NEWEST).pdf"
-    },
-    "question/mcq-302c0d07801c46afa4d22575/option/2@7b2ea13b0cb891457432627d9d785830ae78adc2ab0a02802ad5c073bd428b19": {
-      "firstSix": "More recently in the Auto mated",
-      "locator": "PDF p. 6",
-      "sha256": "3d851c0d0bb2e2953be23231d77ad55ac5d800b2158a21bb98c0174e17bae8b6",
-      "source": "exam-cited/Diabetes - ADA Older Adults 2026 (NEWEST).pdf"
-    },
-    "question/mcq-302c0d07801c46afa4d22575/option/3@4f630097c6eb852c1c8539c1752724a0f0b310d6d428e0ce81d8073769375358": {
-      "firstSix": "There were no differences in TIR",
-      "locator": "PDF p. 13",
-      "sha256": "0dad8b1b7cba57563c4cb75986ec265bd164608d48acfe12ff5c4048525738dc",
-      "source": "exam-cited/Diabetes - ADA Older Adults 2026 (NEWEST).pdf"
-    },
-    "question/mcq-302c0d07801c46afa4d22575/option/3@5f073542c993de053f2b334f820ec9ef46f51cdf0dba08c133ec09a297f44aeb": {
-      "firstSix": "Of note a recent RCT in",
-      "locator": "PDF p. 13",
-      "sha256": "7d11671b8fdcd17cf2484e2dcbb32c2b9f6dd05d35c7cdbd064e8c707b84e874",
-      "source": "exam-cited/Diabetes - ADA Older Adults 2026 (NEWEST).pdf"
-    },
-    "question/mcq-302c0d07801c46afa4d22575/trap@6e788725ef1a1e801db14bdb3d5182e04cff5430a125311d0deab05e378f8f2e": {
-      "firstSix": "In a different open-label crossover design",
-      "locator": "PDF p. 6",
-      "sha256": "920610eaaec4b3c7fa1289d502c934869a6d0c3d117fd927e8a8820c42678186",
-      "source": "exam-cited/Diabetes - ADA Older Adults 2026 (NEWEST).pdf"
-    },
     "question/mcq-3543840e328e2cd5c3b73618/opening@1fff8e6ae3b4ee8e2ed2885a804e7aa91f60418f285822ece282798eaa77a353": {
       "firstSix": "Decrease dose by 50 and add",
       "locator": "PDF p. 13",
@@ -70106,42 +69938,6 @@
       "sha256": "2ab6ef19ee0ec126c5916109e1071015b265ed73cae5192151186aab49eff837",
       "source": "exam-cited/Stroke rehab handbook 2020 - 1 Clinical consequences.pdf"
     },
-    "question/mcq-406083880d7d78343ad5f96b/opening@01c4510bde10869f15ff23f1d945c8cda155c12998e91a78c80261a526c44d6b": {
-      "firstSix": "Event Lecanemab N 898 Placebo N",
-      "locator": "PDF p. 10",
-      "sha256": "064be07e6fc073526e12b6954a5bea03280a53a9ffde4ed77bc8a6183ef5db6f",
-      "source": "exam-cited/Dementia - Lecanemab trial NEJM 2023.pdf"
-    },
-    "question/mcq-406083880d7d78343ad5f96b/option/0@5b719384515edf99f0ab4b47a97275aeed6f6859187c46f2afc3047e084fb4d7": {
-      "firstSix": "Event Lecanemab N 898 Placebo N",
-      "locator": "PDF p. 10",
-      "sha256": "064be07e6fc073526e12b6954a5bea03280a53a9ffde4ed77bc8a6183ef5db6f",
-      "source": "exam-cited/Dementia - Lecanemab trial NEJM 2023.pdf"
-    },
-    "question/mcq-406083880d7d78343ad5f96b/option/1@0c04275c2aaee9b53ba99210fdbadbd2ac6fe1c88a9d864ad96f86323d05ee3f": {
-      "firstSix": "Event Lecanemab N 898 Placebo N",
-      "locator": "PDF p. 10",
-      "sha256": "064be07e6fc073526e12b6954a5bea03280a53a9ffde4ed77bc8a6183ef5db6f",
-      "source": "exam-cited/Dementia - Lecanemab trial NEJM 2023.pdf"
-    },
-    "question/mcq-406083880d7d78343ad5f96b/option/2@64fd179e45328a032c355851be7d7e82910b91117fa5e1aa5d6f6960e0cbbfd9": {
-      "firstSix": "Event Lecanemab N 898 Placebo N",
-      "locator": "PDF p. 10",
-      "sha256": "064be07e6fc073526e12b6954a5bea03280a53a9ffde4ed77bc8a6183ef5db6f",
-      "source": "exam-cited/Dementia - Lecanemab trial NEJM 2023.pdf"
-    },
-    "question/mcq-406083880d7d78343ad5f96b/option/3@95500346c93bfd2861820c8a213a4432997c95b980e7cd87c261697f17aaa5fc": {
-      "firstSix": "Event Lecanemab N 898 Placebo N",
-      "locator": "PDF p. 10",
-      "sha256": "064be07e6fc073526e12b6954a5bea03280a53a9ffde4ed77bc8a6183ef5db6f",
-      "source": "exam-cited/Dementia - Lecanemab trial NEJM 2023.pdf"
-    },
-    "question/mcq-406083880d7d78343ad5f96b/trap@2b3605cbaa392dd2f64b0bdccf87d307be6feeb5e184687d731fa98100c02519": {
-      "firstSix": "Event Lecanemab N 898 Placebo N",
-      "locator": "PDF p. 10",
-      "sha256": "064be07e6fc073526e12b6954a5bea03280a53a9ffde4ed77bc8a6183ef5db6f",
-      "source": "exam-cited/Dementia - Lecanemab trial NEJM 2023.pdf"
-    },
     "question/mcq-425d09a14f7e1faf6015c7f3/opening@2454d5255ba802c48b42a41abf3c35760023d6b0f446deee7999f2d9c26bba8a": {
       "firstSix": "Once agitation has resolved at least",
       "locator": "section: Integrating Pharmacologic Interventions into the Agitation Assessment and Management Algorithm",
@@ -70219,48 +70015,6 @@
       "locator": "PDF p. 5",
       "sha256": "588d3b6e7ad0370df50f3bec4929a594b5dc2d108eaab853d0d7dea57e2e7eac",
       "source": "exam-cited/Dementia - Alzheimer IWG criteria 2024.pdf"
-    },
-    "question/mcq-475cdaaafaae6c0e05a8a5c0/opening@2cf9487dffd6b8c87097dde2be00a4a145b43a6d391a8528b6d2c51b161cfdb9": {
-      "firstSix": "In the revised schema core features",
-      "locator": "p. 984",
-      "sha256": "1b27d9a347b24c9432ac16411ae9df253ebba08fcf08164f536d10bbd17824ca",
-      "source": "Hazzard 8e"
-    },
-    "question/mcq-475cdaaafaae6c0e05a8a5c0/opening@87052e53f376257c3bfbc781d47ded8fe61e024dde27830f5c69ea2fb46f257b": {
-      "firstSix": "Additionally in a study of 592",
-      "locator": "PDF p. 52",
-      "sha256": "a1099ee869ce0b8bbf3e2402515b4dd014f7f61886812204a7a6032086221858",
-      "source": "exam-cited/Dementia - Lancet Commission 2024 (NEWEST).pdf"
-    },
-    "question/mcq-475cdaaafaae6c0e05a8a5c0/option/0@8a53f62fef0b716502773efb45e07e1d36d88b56d69f8fd6239b02faf6ccabcc": {
-      "firstSix": "Additionally in a study of 592",
-      "locator": "PDF p. 52",
-      "sha256": "a1099ee869ce0b8bbf3e2402515b4dd014f7f61886812204a7a6032086221858",
-      "source": "exam-cited/Dementia - Lancet Commission 2024 (NEWEST).pdf"
-    },
-    "question/mcq-475cdaaafaae6c0e05a8a5c0/option/1@2bba885e364ef932911d2ed408b6c0c1f76e7eb5075c27b3c6f517e280fdbe34": {
-      "firstSix": "These include a study demonstrating that",
-      "locator": "PDF p. 52",
-      "sha256": "ec8d2ac4ed3f9897d8fe68032ec26b3fedc2dde47c7dbee299061721331fc227",
-      "source": "exam-cited/Dementia - Lancet Commission 2024 (NEWEST).pdf"
-    },
-    "question/mcq-475cdaaafaae6c0e05a8a5c0/option/2@0256448986714dd596a29f3cebb591b1e2e89eeb173daeffeee68c32ec01b66e": {
-      "firstSix": "While they were initially evaluated for",
-      "locator": "PDF p. 52",
-      "sha256": "7bde875953edeb8bb11be5c6ca7580c84978bb350f101b1dbb215f62941ae0ea",
-      "source": "exam-cited/Dementia - Lancet Commission 2024 (NEWEST).pdf"
-    },
-    "question/mcq-475cdaaafaae6c0e05a8a5c0/option/3@ddda10c0d57228ad4cda39da8517bfaaf712fb084f809c4896029d59da1db7ce": {
-      "firstSix": "Additionally in a study of 592",
-      "locator": "PDF p. 52",
-      "sha256": "a1099ee869ce0b8bbf3e2402515b4dd014f7f61886812204a7a6032086221858",
-      "source": "exam-cited/Dementia - Lancet Commission 2024 (NEWEST).pdf"
-    },
-    "question/mcq-475cdaaafaae6c0e05a8a5c0/trap@d1f646c44e893d6059532f243e3e462325d73bd3676a3bdd23f7bc65a85e6517": {
-      "firstSix": "Additionally in a study of 592",
-      "locator": "PDF p. 52",
-      "sha256": "a1099ee869ce0b8bbf3e2402515b4dd014f7f61886812204a7a6032086221858",
-      "source": "exam-cited/Dementia - Lancet Commission 2024 (NEWEST).pdf"
     },
     "question/mcq-485617b0a424bb59845ece93/opening@594ee094cb8f97001753df9096a462690f4a6e438319334c9ad895f331bc016a": {
       "firstSix": "We recommend as a minimum requirement",
@@ -70862,48 +70616,6 @@
       "sha256": "4404beb60e4c5392da8da9b1f38d1555e8a804fcd97f3fdb3048bcde0d7fe564",
       "source": "exam-cited/Hypertension - Time to benefit of intensive BP 2022 (corrected).xml"
     },
-    "question/mcq-5c3fcf2fde7eda030e5a43a4/opening@d448efa7152cbc622802d8c9bf244b9ef7fd5cb743cb053ea486d69994931fae": {
-      "firstSix": "31 A second meta-analyses found increased",
-      "locator": "PDF p. 31",
-      "sha256": "55175c8b5550ee4ea3506d3df7ce566c0e600d9c97ecef51f2bec2e93db846fb",
-      "source": "exam-cited/Dementia - Lancet Commission 2024 (NEWEST).pdf"
-    },
-    "question/mcq-5c3fcf2fde7eda030e5a43a4/option/0@ce1acd36b8183a3720fb2b2167d2ff97cd3004b74b1ba56c2f7da4c6044e065f": {
-      "firstSix": "31 A second meta-analyses found increased",
-      "locator": "PDF p. 31",
-      "sha256": "55175c8b5550ee4ea3506d3df7ce566c0e600d9c97ecef51f2bec2e93db846fb",
-      "source": "exam-cited/Dementia - Lancet Commission 2024 (NEWEST).pdf"
-    },
-    "question/mcq-5c3fcf2fde7eda030e5a43a4/option/1@5f966a8320ad22dffb4d542e32df21acd361700ac323ffc839bf015e493086ab": {
-      "firstSix": "In an accompanying meta-analysis of 12",
-      "locator": "PDF p. 30",
-      "sha256": "1866774c62e8d91abd09e8abdfa7a47ac991a859317f61262cc4887a72d748b3",
-      "source": "exam-cited/Dementia - Lancet Commission 2024 (NEWEST).pdf"
-    },
-    "question/mcq-5c3fcf2fde7eda030e5a43a4/option/2@57654b1987277a3fdebbdd01c54e541796ce7052e2a19978bca789a73539df7d": {
-      "firstSix": "31 A second meta-analyses found increased",
-      "locator": "PDF p. 31",
-      "sha256": "55175c8b5550ee4ea3506d3df7ce566c0e600d9c97ecef51f2bec2e93db846fb",
-      "source": "exam-cited/Dementia - Lancet Commission 2024 (NEWEST).pdf"
-    },
-    "question/mcq-5c3fcf2fde7eda030e5a43a4/option/3@6e5b3c4cc27f499245b790ce37a9f8396e18f74b393983eacb4ebd88e09cb104": {
-      "firstSix": "251 Vision impairment was associated with",
-      "locator": "PDF p. 30",
-      "sha256": "54b11671f98738c9fcadfac9f46db304f385aa9a0c48c748f9331fa91e8b31c4",
-      "source": "exam-cited/Dementia - Lancet Commission 2024 (NEWEST).pdf"
-    },
-    "question/mcq-5c3fcf2fde7eda030e5a43a4/option/3@a443935b28304d93a026d0f4605e89b4dda601fbb7f59472d65d73e0c70199f0": {
-      "firstSix": "This includes a meta-analysis of 14",
-      "locator": "PDF p. 30",
-      "sha256": "6f26cf9fbfd5dab91eed440a878e046dd1046e967eb6af76414f93bf590df920",
-      "source": "exam-cited/Dementia - Lancet Commission 2024 (NEWEST).pdf"
-    },
-    "question/mcq-5c3fcf2fde7eda030e5a43a4/trap@c37a26d0fe02dd4a506afe7b7ebb92bafd0d80737e6cdad0c3b6ddb72e8b2261": {
-      "firstSix": "In an accompanying meta-analysis of 12",
-      "locator": "PDF p. 30",
-      "sha256": "1866774c62e8d91abd09e8abdfa7a47ac991a859317f61262cc4887a72d748b3",
-      "source": "exam-cited/Dementia - Lancet Commission 2024 (NEWEST).pdf"
-    },
     "question/mcq-5c650a3255159a1babc42ccf/opening@79143872e08b505769cd15d674f13f02e41f5ac5137e4e86092f543a07a7efed": {
       "firstSix": "The presence of an autosomal mutation",
       "locator": "PDF p. 5",
@@ -71246,54 +70958,6 @@
       "sha256": "916ea64ca24c96337a663aec12da6ba48fff5f0e181e04bb49ae16f09539aa0c",
       "source": "exam-cited/Dementia - Advanced dementia NEJM 2015.xml"
     },
-    "question/mcq-6a6bf921cbde78a163d8fa73/opening@7a10e0b4ac3d572ca33a479429f465fdaa315d7f18ad043bb8c9eed76f63826e": {
-      "firstSix": "Somnolence was reported in 4.2 of",
-      "locator": "section: RESULTS",
-      "sha256": "c7b278a97f53769d245c639a3eb6a9ae765d0b2c3b570f562e7a969584b0e956",
-      "source": "guidelines/PubMed-31944580-Herring-2020-suvorexant-AD-insomnia-abstract.xml"
-    },
-    "question/mcq-6a6bf921cbde78a163d8fa73/opening@b002f3ea98c8df1206bada45c4c658bcba5743e0a6b036e972abaac4c539f054": {
-      "firstSix": "Dual orexin antagonists are an alternative",
-      "locator": "section: Integrating Pharmacologic Interventions into the Agitation Assessment and Management Algorithm",
-      "sha256": "9df0355a6250c08491b5dd308b28ee5571c544511d6fe807637b11dad8eaaed6",
-      "source": "exam-cited/Dementia - Agitation algorithm IPA 2023.xml"
-    },
-    "question/mcq-6a6bf921cbde78a163d8fa73/option/0@3d3e1d3fc3dcd0fffd5c39bb96ab370bbda4fd06fb56e23549d7eda4576801c1": {
-      "firstSix": "Somnolence was reported in 4.2 of",
-      "locator": "section: RESULTS",
-      "sha256": "c7b278a97f53769d245c639a3eb6a9ae765d0b2c3b570f562e7a969584b0e956",
-      "source": "guidelines/PubMed-31944580-Herring-2020-suvorexant-AD-insomnia-abstract.xml"
-    },
-    "question/mcq-6a6bf921cbde78a163d8fa73/option/1@90a2fa7c85cab0192f0a2d6e5919d40b096005c5a314f395b9fbc852190230cb": {
-      "firstSix": "Dual orexin antagonists are an alternative",
-      "locator": "section: Integrating Pharmacologic Interventions into the Agitation Assessment and Management Algorithm",
-      "sha256": "9df0355a6250c08491b5dd308b28ee5571c544511d6fe807637b11dad8eaaed6",
-      "source": "exam-cited/Dementia - Agitation algorithm IPA 2023.xml"
-    },
-    "question/mcq-6a6bf921cbde78a163d8fa73/option/2@6677712c5446a7f0f1b50a2bda570179c89027c0312e1379d1a738a2fcd8966e": {
-      "firstSix": "At week 4 the model-based least",
-      "locator": "section: RESULTS",
-      "sha256": "1b4edd28ca1baea49af3249f5be4a8f1fd44a50a6facde87fa1ce316876219d8",
-      "source": "guidelines/PubMed-31944580-Herring-2020-suvorexant-AD-insomnia-abstract.xml"
-    },
-    "question/mcq-6a6bf921cbde78a163d8fa73/option/2@7b6e763436b741fa3da72863702115763591db998120e8e7af6b0b9af74e6aa1": {
-      "firstSix": "Somnolence was reported in 4.2 of",
-      "locator": "section: RESULTS",
-      "sha256": "c7b278a97f53769d245c639a3eb6a9ae765d0b2c3b570f562e7a969584b0e956",
-      "source": "guidelines/PubMed-31944580-Herring-2020-suvorexant-AD-insomnia-abstract.xml"
-    },
-    "question/mcq-6a6bf921cbde78a163d8fa73/option/3@e64b6480d833bf1eaf845e63ac3f75bbf1bbdc73507e4fe03feb55982aeda275": {
-      "firstSix": "Somnolence was reported in 4.2 of",
-      "locator": "section: RESULTS",
-      "sha256": "c7b278a97f53769d245c639a3eb6a9ae765d0b2c3b570f562e7a969584b0e956",
-      "source": "guidelines/PubMed-31944580-Herring-2020-suvorexant-AD-insomnia-abstract.xml"
-    },
-    "question/mcq-6a6bf921cbde78a163d8fa73/trap@44b0dd590f94fea8979eeac2ff2bce3be43ad43d00945e357a3fc93bbd5cc56d": {
-      "firstSix": "Somnolence was reported in 4.2 of",
-      "locator": "section: RESULTS",
-      "sha256": "c7b278a97f53769d245c639a3eb6a9ae765d0b2c3b570f562e7a969584b0e956",
-      "source": "guidelines/PubMed-31944580-Herring-2020-suvorexant-AD-insomnia-abstract.xml"
-    },
     "question/mcq-6aad259318f254e5efab54c9/opening@4f4b23376d98bda6ea372d28ebc04ca2e3e02329797945e38460fb28a8517204": {
       "firstSix": "Hemiarthroplasty involves the insertion of a",
       "locator": "PDF p. 5",
@@ -71492,12 +71156,6 @@
       "sha256": "4cda77c36b1087b130c3cdfdda6b2b08dcbb8ec8f3b491d9d39970b1865aa594",
       "source": "exam-cited/Dementia - Advanced dementia NEJM 2015.xml"
     },
-    "question/mcq-71bb164a189aee9e082ff72d/option/2@61bce5b58529c9de2c8d52c25b55b0c50a542e7fb3a8d91d3f0ef2561f2df948": {
-      "firstSix": "Nevertheless a diagnosis of urinary tract",
-      "locator": "section: Infections",
-      "sha256": "c875fddf42f0a97142ead8e770e7cf05932d412c1910c54986b8c0449c42f985",
-      "source": "exam-cited/Dementia - Advanced dementia NEJM 2015.xml"
-    },
     "question/mcq-71bb164a189aee9e082ff72d/option/3@0e2fbbf11ac159fe96c1b553f52a36f9483a13aa27b71f8cf527523c4e162f2b": {
       "firstSix": "With this presentation the minimal clinical",
       "locator": "section: CONCLUSIONS AND RECOMMENDATIONS",
@@ -71636,42 +71294,6 @@
       "sha256": "eb65f6c530cf441deac63bc132b1067abfc629ba0eced191ae6e66f81fc23f97",
       "source": "exam-cited/Dementia - Vascular dementia VasCog-2 criteria 2025.pdf"
     },
-    "question/mcq-762a15507d39a77c3ab01c33/opening@c5b7f820a34d34983d375bb7056fa4206656373f93a970bbd728173566b29b0a": {
-      "firstSix": "The most common adverse events affecting",
-      "locator": "PDF p. 9",
-      "sha256": "3673bb77dfdf2883e8c74945294ca27acfbe3b22a21451cab85a50f0d08ac9f6",
-      "source": "exam-cited/Dementia - Lecanemab trial NEJM 2023.pdf"
-    },
-    "question/mcq-762a15507d39a77c3ab01c33/option/0@848b631050e4dc87af680900e88075b886a0e2e8f2b27a22e0116cac645f7156": {
-      "firstSix": "The most common adverse events affecting",
-      "locator": "PDF p. 9",
-      "sha256": "3673bb77dfdf2883e8c74945294ca27acfbe3b22a21451cab85a50f0d08ac9f6",
-      "source": "exam-cited/Dementia - Lecanemab trial NEJM 2023.pdf"
-    },
-    "question/mcq-762a15507d39a77c3ab01c33/option/1@87114ed5993ace636f3e6f5c06916eb3f9f04d8663d74a96978f49d479510a51": {
-      "firstSix": "The most commonly reported serious adverse",
-      "locator": "PDF p. 9",
-      "sha256": "ddc4e98775b250e5ae95d6bc0b42fc849f0262a3cc0ee850f3f80456d6b5a279",
-      "source": "exam-cited/Dementia - Lecanemab trial NEJM 2023.pdf"
-    },
-    "question/mcq-762a15507d39a77c3ab01c33/option/2@a449d4e8f6682e9759f97371d5fb0ebc8eed5827ed3911f4428face97b931913": {
-      "firstSix": "Event Lecanemab N 898 Placebo N",
-      "locator": "PDF p. 10",
-      "sha256": "064be07e6fc073526e12b6954a5bea03280a53a9ffde4ed77bc8a6183ef5db6f",
-      "source": "exam-cited/Dementia - Lecanemab trial NEJM 2023.pdf"
-    },
-    "question/mcq-762a15507d39a77c3ab01c33/option/3@db5684902ebdb0dd09a5b9cec08497518723dc59586e69cd7064176ddee6a2ed": {
-      "firstSix": "The most common adverse events affecting",
-      "locator": "PDF p. 9",
-      "sha256": "3673bb77dfdf2883e8c74945294ca27acfbe3b22a21451cab85a50f0d08ac9f6",
-      "source": "exam-cited/Dementia - Lecanemab trial NEJM 2023.pdf"
-    },
-    "question/mcq-762a15507d39a77c3ab01c33/trap@2225a7408e829047de9fa177e0d09bf66d1abaed900db9f9d25a0024da2b74f5": {
-      "firstSix": "The most common adverse events affecting",
-      "locator": "PDF p. 9",
-      "sha256": "3673bb77dfdf2883e8c74945294ca27acfbe3b22a21451cab85a50f0d08ac9f6",
-      "source": "exam-cited/Dementia - Lecanemab trial NEJM 2023.pdf"
-    },
     "question/mcq-767b6cb8ed985f14991976d5/opening@98cf983bd6884e3f789157cc93795f20bdeac5669f0cb77f48aa748213531c83": {
       "firstSix": "Other tests that are performed during",
       "locator": "PDF p. 3",
@@ -71779,96 +71401,6 @@
       "locator": "PDF p. 7",
       "sha256": "84c530901995889edd334e96cc848cc5fec9a8d2dd300fb54b03f4332db3d65b",
       "source": "exam-cited/Hip fracture - Management NEJM 2017.pdf"
-    },
-    "question/mcq-7c28e3de102ea5ac778f9c9a/opening@84bf7d58a3d960b48048baae5abceb0128a71abcbb644ddfdcb77bb118b3c2ae": {
-      "firstSix": "A qualitative synthesis of the literature",
-      "locator": "section: Eating Problems",
-      "sha256": "767835ec4f8050304cd40002579a640e0fb6db4e6d5ea6a48d4700b30270a654",
-      "source": "exam-cited/Dementia - Advanced dementia NEJM 2015.xml"
-    },
-    "question/mcq-7c28e3de102ea5ac778f9c9a/option/0@75c54d9519c870462c20c7db6e84e7ba1e8a8a9860e8ea71aa0908b7a39c90f7": {
-      "firstSix": "A qualitative synthesis of the literature",
-      "locator": "section: Eating Problems",
-      "sha256": "767835ec4f8050304cd40002579a640e0fb6db4e6d5ea6a48d4700b30270a654",
-      "source": "exam-cited/Dementia - Advanced dementia NEJM 2015.xml"
-    },
-    "question/mcq-7c28e3de102ea5ac778f9c9a/option/1@e81b2f53a039a48601a11b3aa9e48134f04a468624017855878b395f824dde6d": {
-      "firstSix": "A qualitative synthesis of the literature",
-      "locator": "section: Eating Problems",
-      "sha256": "767835ec4f8050304cd40002579a640e0fb6db4e6d5ea6a48d4700b30270a654",
-      "source": "exam-cited/Dementia - Advanced dementia NEJM 2015.xml"
-    },
-    "question/mcq-7c28e3de102ea5ac778f9c9a/option/2@c2bd4375b707323b9ea870b01870f295e6cc675ef62425dc1f1a8bf9e01ccce4": {
-      "firstSix": "Oral intake can be encouraged by",
-      "locator": "section: Eating Problems",
-      "sha256": "70df102d9a3db1566c7fcdff65c9d888a5550cd7e4014c0964f6751921e659f5",
-      "source": "exam-cited/Dementia - Advanced dementia NEJM 2015.xml"
-    },
-    "question/mcq-7c28e3de102ea5ac778f9c9a/option/2@e8d056df00d0943185cf7a7ef57f57c4f8750155a565a7907751692eb9ff6686": {
-      "firstSix": "A qualitative synthesis of the literature",
-      "locator": "section: Eating Problems",
-      "sha256": "767835ec4f8050304cd40002579a640e0fb6db4e6d5ea6a48d4700b30270a654",
-      "source": "exam-cited/Dementia - Advanced dementia NEJM 2015.xml"
-    },
-    "question/mcq-7c28e3de102ea5ac778f9c9a/option/3@697939b5a1cdfb431ecd6a3d7b902b04c1264c4e15049db03223a3f40ffbd143": {
-      "firstSix": "A qualitative synthesis of the literature",
-      "locator": "section: Eating Problems",
-      "sha256": "767835ec4f8050304cd40002579a640e0fb6db4e6d5ea6a48d4700b30270a654",
-      "source": "exam-cited/Dementia - Advanced dementia NEJM 2015.xml"
-    },
-    "question/mcq-7c28e3de102ea5ac778f9c9a/option/3@f1cf7c3cf835b188ea7ea8a77b608ece799ccb7ec3bde6f18a058d46a028035e": {
-      "firstSix": "Oral intake can be encouraged by",
-      "locator": "section: Eating Problems",
-      "sha256": "70df102d9a3db1566c7fcdff65c9d888a5550cd7e4014c0964f6751921e659f5",
-      "source": "exam-cited/Dementia - Advanced dementia NEJM 2015.xml"
-    },
-    "question/mcq-7c28e3de102ea5ac778f9c9a/trap@4542bdf1a4235ea8d2b8138184cdfc8f061899a9da8f3a7809fc2b432c8754bc": {
-      "firstSix": "A qualitative synthesis of the literature",
-      "locator": "section: Eating Problems",
-      "sha256": "767835ec4f8050304cd40002579a640e0fb6db4e6d5ea6a48d4700b30270a654",
-      "source": "exam-cited/Dementia - Advanced dementia NEJM 2015.xml"
-    },
-    "question/mcq-7cb5b9fb4ac9f4d4b43ce555/opening@3de45fc9a5fc6b2c3eb5316ba4649cb2d6f2cc4d5a285ae84b7fb9a4144ed7d2": {
-      "firstSix": "FindingsIn this analysis of 6 randomized",
-      "locator": "section: Key Points",
-      "sha256": "4404beb60e4c5392da8da9b1f38d1555e8a804fcd97f3fdb3048bcde0d7fe564",
-      "source": "exam-cited/Hypertension - Time to benefit of intensive BP 2022 (corrected).xml"
-    },
-    "question/mcq-7cb5b9fb4ac9f4d4b43ce555/opening@aee9fbda449f757e1339b11ebb69e4094e1ab07cdd885bd29650e8be1430c1a9": {
-      "firstSix": "To estimate the time to specific",
-      "locator": "section: Statistical Analysis",
-      "sha256": "363ff328311373c1d1e9b0f5b09e523a9b326e5fad3e72b122b1f162c2ec104f",
-      "source": "exam-cited/Hypertension - Time to benefit of intensive BP 2022 (corrected).xml"
-    },
-    "question/mcq-7cb5b9fb4ac9f4d4b43ce555/option/0@8c3a8f2c46c54db549b75b370ffa0d65db373e8bfe26680c3d00116fd1dbf85a": {
-      "firstSix": "We calculated TTB and its CI",
-      "locator": "section: Statistical Analysis",
-      "sha256": "7b046d78371a6bcdae4acb6532e061d885872265dab3284ed2452148082a035f",
-      "source": "exam-cited/Hypertension - Time to benefit of intensive BP 2022 (corrected).xml"
-    },
-    "question/mcq-7cb5b9fb4ac9f4d4b43ce555/option/1@7eaaa4f4f5ff40a44a015900a0f9781a2e75110a40bc521f9e2fc14419771e14": {
-      "firstSix": "FindingsIn this analysis of 6 randomized",
-      "locator": "section: Key Points",
-      "sha256": "4404beb60e4c5392da8da9b1f38d1555e8a804fcd97f3fdb3048bcde0d7fe564",
-      "source": "exam-cited/Hypertension - Time to benefit of intensive BP 2022 (corrected).xml"
-    },
-    "question/mcq-7cb5b9fb4ac9f4d4b43ce555/option/2@f33b2a640dddcf74b8eb250d3539fe4fe5b428e39eb03ca1f3b2d6ec7d35f09a": {
-      "firstSix": "FindingsIn this analysis of 6 randomized",
-      "locator": "section: Key Points",
-      "sha256": "4404beb60e4c5392da8da9b1f38d1555e8a804fcd97f3fdb3048bcde0d7fe564",
-      "source": "exam-cited/Hypertension - Time to benefit of intensive BP 2022 (corrected).xml"
-    },
-    "question/mcq-7cb5b9fb4ac9f4d4b43ce555/option/3@7233e80be987c91673a8fca4d033845f608bb97b65ea2d88a6827b938c70779a": {
-      "firstSix": "Based on our analysis among populations",
-      "locator": "section: Discussion",
-      "sha256": "9b332ef9d20d6d321c52f005fc9c7091df64f7cffa2c2e505ebfb33c0a0e765b",
-      "source": "exam-cited/Hypertension - Time to benefit of intensive BP 2022 (corrected).xml"
-    },
-    "question/mcq-7cb5b9fb4ac9f4d4b43ce555/trap@16b97eb3bd122033602c4d3b07ddeadfec80ca46a9ed5bff83c86e49a0c3d788": {
-      "firstSix": "FindingsIn this analysis of 6 randomized",
-      "locator": "section: Key Points",
-      "sha256": "4404beb60e4c5392da8da9b1f38d1555e8a804fcd97f3fdb3048bcde0d7fe564",
-      "source": "exam-cited/Hypertension - Time to benefit of intensive BP 2022 (corrected).xml"
     },
     "question/mcq-7d5b9b9414c07ca5b5e8e509/opening@0e2a17f3b5b8be071acaa1385b33a8c799d3c645ff32c62fa52c7a4101469834": {
       "firstSix": "A gait speed of less than",
@@ -72133,48 +71665,6 @@
       "locator": "PDF p. 13",
       "sha256": "7b022c319413df3e9c6793e6463d29163001c771dca9bd9f68e53cd0dc291922",
       "source": "exam-cited/Stroke rehab handbook 2020 - 1 Clinical consequences.pdf"
-    },
-    "question/mcq-8dc74638def55747d6e44c4a/opening@75130075ce5d68906d1e7cb980e874cdef2ed463804b63e38599edcf4750d1df": {
-      "firstSix": "A gait speed of less than",
-      "locator": "PDF p. 3",
-      "sha256": "84e821c8a70a37a107897a7000dcb18d8c74f59a847f898c3fc5699ef7e519b7",
-      "source": "exam-cited/Rehab - Mobility assessment NEJM 2021.pdf"
-    },
-    "question/mcq-8dc74638def55747d6e44c4a/opening@a262cd377ef086cba0ff76afe19a59faa64489a962f79017cfc6a7ae7da6f503": {
-      "firstSix": "n engl j med 385 8",
-      "locator": "PDF p. 2",
-      "sha256": "928ad27644fcd5649706d372f7a7bb8020c945e37a5ad111cad56e492144ca2c",
-      "source": "exam-cited/Rehab - Mobility assessment NEJM 2021.pdf"
-    },
-    "question/mcq-8dc74638def55747d6e44c4a/option/0@4437a03c2aedaa3496350c8454bd65463f71e8afda6c7fe8edb882ec027639ae": {
-      "firstSix": "n engl j med 385 8",
-      "locator": "PDF p. 2",
-      "sha256": "928ad27644fcd5649706d372f7a7bb8020c945e37a5ad111cad56e492144ca2c",
-      "source": "exam-cited/Rehab - Mobility assessment NEJM 2021.pdf"
-    },
-    "question/mcq-8dc74638def55747d6e44c4a/option/1@95e764ee2b70a7c9f49eb411057017c77e56526df86e836289cdca82669f3bea": {
-      "firstSix": "n engl j med 385 8",
-      "locator": "PDF p. 2",
-      "sha256": "928ad27644fcd5649706d372f7a7bb8020c945e37a5ad111cad56e492144ca2c",
-      "source": "exam-cited/Rehab - Mobility assessment NEJM 2021.pdf"
-    },
-    "question/mcq-8dc74638def55747d6e44c4a/option/2@5841204bef478fc0f842c0c8fa0f3b022cc883f78922a6f90b0616bffaee4830": {
-      "firstSix": "A gait speed of less than",
-      "locator": "PDF p. 3",
-      "sha256": "84e821c8a70a37a107897a7000dcb18d8c74f59a847f898c3fc5699ef7e519b7",
-      "source": "exam-cited/Rehab - Mobility assessment NEJM 2021.pdf"
-    },
-    "question/mcq-8dc74638def55747d6e44c4a/option/3@b323c43cc1bfba4e8a33c45927edd32761c0b93c1b1b71f8831f8a92ca824f29": {
-      "firstSix": "n engl j med 385 8",
-      "locator": "PDF p. 2",
-      "sha256": "928ad27644fcd5649706d372f7a7bb8020c945e37a5ad111cad56e492144ca2c",
-      "source": "exam-cited/Rehab - Mobility assessment NEJM 2021.pdf"
-    },
-    "question/mcq-8dc74638def55747d6e44c4a/trap@dee553242d11ea1173aeed731f8204a469de7f828a21882960a6e155d406caaa": {
-      "firstSix": "n engl j med 385 8",
-      "locator": "PDF p. 2",
-      "sha256": "928ad27644fcd5649706d372f7a7bb8020c945e37a5ad111cad56e492144ca2c",
-      "source": "exam-cited/Rehab - Mobility assessment NEJM 2021.pdf"
     },
     "question/mcq-90067097ec7b2645a9419da4/opening@0880e7a7a5e35f0d7b031f6812a6d49ab2b5cb591ac2e47ba366de22c061250f": {
       "firstSix": "B The cognitive deficits in isolation",
@@ -72530,12 +72020,6 @@
       "sha256": "a4facdf2bb84910bc9c806123dddc3843420a1a3d939c660d7b5c3f5ff041a26",
       "source": "exam-cited/Hypertension - Time to benefit of intensive BP 2022 (corrected).xml"
     },
-    "question/mcq-a84208f06a045b3c0e3f2043/option/1@023c3f6b946e0d6ffa3466df5b611ac47dc2e678526e5312606f8aae58255a47": {
-      "firstSix": "Based on our analysis among populations",
-      "locator": "section: Discussion",
-      "sha256": "9b332ef9d20d6d321c52f005fc9c7091df64f7cffa2c2e505ebfb33c0a0e765b",
-      "source": "exam-cited/Hypertension - Time to benefit of intensive BP 2022 (corrected).xml"
-    },
     "question/mcq-a84208f06a045b3c0e3f2043/option/2@15071d28ad03e05f9a03c2513e3a2fad0d2cebab880c4aaa5bc6a53f1ebc1aa1": {
       "firstSix": "Finally harms such as injurious fall",
       "locator": "section: Limitations",
@@ -72691,48 +72175,6 @@
       "locator": "PDF p. 3",
       "sha256": "9cdca5f31429c3fa3206a632841fbc696f0c8a1ba4bf5ce79ae675ff2e860476",
       "source": "articles/5_Dementia-prevention-treatment_JAMA-IM-2024_eScholarship.pdf"
-    },
-    "question/mcq-ae90f780e91f03da246ffd68/opening@0c54704944e45a7a825a4880ee078b264290813871cf8ea53803ff10669e51e7": {
-      "firstSix": "Detection and prompt management of gait",
-      "locator": "section: The authors reply:",
-      "sha256": "75933b5ba0e31447dcf292c4c3a55a3618db9d07f36285b07a64d2e017d2c080",
-      "source": "exam-cited/Rehab - Mobility assessment NEJM 2021 (text only).xml"
-    },
-    "question/mcq-ae90f780e91f03da246ffd68/opening@ab0eba0544deb762788ee187ac726a6760d8f8ca3cdb28c7e0c919029c1531c9": {
-      "firstSix": "A gait speed of less than",
-      "locator": "PDF p. 3",
-      "sha256": "84e821c8a70a37a107897a7000dcb18d8c74f59a847f898c3fc5699ef7e519b7",
-      "source": "exam-cited/Rehab - Mobility assessment NEJM 2021.pdf"
-    },
-    "question/mcq-ae90f780e91f03da246ffd68/option/0@9e9a5fc285d420710129d62a3e8d366639492f1e15ba123be9465baba8f11291": {
-      "firstSix": "A gait speed of less than",
-      "locator": "PDF p. 3",
-      "sha256": "84e821c8a70a37a107897a7000dcb18d8c74f59a847f898c3fc5699ef7e519b7",
-      "source": "exam-cited/Rehab - Mobility assessment NEJM 2021.pdf"
-    },
-    "question/mcq-ae90f780e91f03da246ffd68/option/1@23c75fab754c13ad5f91c792e8712250e899da83364d7700b972d02a40514474": {
-      "firstSix": "Detection and prompt management of gait",
-      "locator": "section: The authors reply:",
-      "sha256": "75933b5ba0e31447dcf292c4c3a55a3618db9d07f36285b07a64d2e017d2c080",
-      "source": "exam-cited/Rehab - Mobility assessment NEJM 2021 (text only).xml"
-    },
-    "question/mcq-ae90f780e91f03da246ffd68/option/2@3103d26ec962fc1fa01aceb1d1a4f04c046299b363d40756b15f6d4c170d9872": {
-      "firstSix": "Detection and prompt management of gait",
-      "locator": "section: The authors reply:",
-      "sha256": "75933b5ba0e31447dcf292c4c3a55a3618db9d07f36285b07a64d2e017d2c080",
-      "source": "exam-cited/Rehab - Mobility assessment NEJM 2021 (text only).xml"
-    },
-    "question/mcq-ae90f780e91f03da246ffd68/option/3@1b425e057b47e3cfc9c1879ab3cc8e5ae803521423060f3d3506a61232090a82": {
-      "firstSix": "Detection and prompt management of gait",
-      "locator": "section: The authors reply:",
-      "sha256": "75933b5ba0e31447dcf292c4c3a55a3618db9d07f36285b07a64d2e017d2c080",
-      "source": "exam-cited/Rehab - Mobility assessment NEJM 2021 (text only).xml"
-    },
-    "question/mcq-ae90f780e91f03da246ffd68/trap@842ae6a836e4d9bd6b8f3aad351de33d6f68404feedaed6ef239cb85115b1768": {
-      "firstSix": "Detection and prompt management of gait",
-      "locator": "section: The authors reply:",
-      "sha256": "75933b5ba0e31447dcf292c4c3a55a3618db9d07f36285b07a64d2e017d2c080",
-      "source": "exam-cited/Rehab - Mobility assessment NEJM 2021 (text only).xml"
     },
     "question/mcq-b071358798ef4f1891b3016b/opening@381d3f03826aa6bec7fe0e2aab21a0a58ed00b9240349dea34b703bf95bbc04c": {
       "firstSix": "Time to Surgery Guidelines recommend that",
@@ -73142,48 +72584,6 @@
       "sha256": "6e6c5455d1a75add7e47eee6b97d7fcb5a18a386832eec21a9297f4656d4f25b",
       "source": "exam-cited/Stroke rehab handbook 2020 - 1 Clinical consequences.pdf"
     },
-    "question/mcq-bf70f6cf8f78e8d03e7eb105/opening@b78cb17c164850d788c820d778f157f32fe816a0a1c93444210bef2ba232a523": {
-      "firstSix": "A gait speed of less than",
-      "locator": "PDF p. 3",
-      "sha256": "84e821c8a70a37a107897a7000dcb18d8c74f59a847f898c3fc5699ef7e519b7",
-      "source": "exam-cited/Rehab - Mobility assessment NEJM 2021.pdf"
-    },
-    "question/mcq-bf70f6cf8f78e8d03e7eb105/opening@b81263dfb1db7f5838cbbde7f14d12fa63839ae883c66f113aa29ce5bc4109c3": {
-      "firstSix": "Age yr No of Chair Stands",
-      "locator": "PDF p. 2",
-      "sha256": "a319a784a19f7de446683f1a2647d4f416c4d05091c37a54c8bf5d5da8973999",
-      "source": "exam-cited/Rehab - Mobility assessment NEJM 2021.pdf"
-    },
-    "question/mcq-bf70f6cf8f78e8d03e7eb105/option/0@b7a3b5a42ee2b33d6734389e8d9d85566146c03685f5d23cdad6334943866947": {
-      "firstSix": "A gait speed of less than",
-      "locator": "PDF p. 3",
-      "sha256": "84e821c8a70a37a107897a7000dcb18d8c74f59a847f898c3fc5699ef7e519b7",
-      "source": "exam-cited/Rehab - Mobility assessment NEJM 2021.pdf"
-    },
-    "question/mcq-bf70f6cf8f78e8d03e7eb105/option/1@eb856c548ab3406b79b95a5c908dcf9c29370b7c8b599935f9c243a97191eab7": {
-      "firstSix": "Age yr No of Chair Stands",
-      "locator": "PDF p. 2",
-      "sha256": "a319a784a19f7de446683f1a2647d4f416c4d05091c37a54c8bf5d5da8973999",
-      "source": "exam-cited/Rehab - Mobility assessment NEJM 2021.pdf"
-    },
-    "question/mcq-bf70f6cf8f78e8d03e7eb105/option/2@97c8d53301c6ab4d5512c789c883ec3fc7965d0d058218750996bf466ea01920": {
-      "firstSix": "Age yr No of Chair Stands",
-      "locator": "PDF p. 2",
-      "sha256": "a319a784a19f7de446683f1a2647d4f416c4d05091c37a54c8bf5d5da8973999",
-      "source": "exam-cited/Rehab - Mobility assessment NEJM 2021.pdf"
-    },
-    "question/mcq-bf70f6cf8f78e8d03e7eb105/option/3@357639cf8ffaec3c75540493532fe5f3e8b661d15220aa7caba0ae70e98c7ad1": {
-      "firstSix": "Age yr No of Chair Stands",
-      "locator": "PDF p. 2",
-      "sha256": "a319a784a19f7de446683f1a2647d4f416c4d05091c37a54c8bf5d5da8973999",
-      "source": "exam-cited/Rehab - Mobility assessment NEJM 2021.pdf"
-    },
-    "question/mcq-bf70f6cf8f78e8d03e7eb105/trap@ba1483a3b929d177f6c351a708f86459e7dfac1c59342b7b8e8148a65f9e5386": {
-      "firstSix": "Age yr No of Chair Stands",
-      "locator": "PDF p. 2",
-      "sha256": "a319a784a19f7de446683f1a2647d4f416c4d05091c37a54c8bf5d5da8973999",
-      "source": "exam-cited/Rehab - Mobility assessment NEJM 2021.pdf"
-    },
     "question/mcq-c1a8fd097fb099da9ed5856e/key-note@a7561ec776517e57144055f373e0f35754424aa91bf417eae40192f08b506375": {
       "firstSix": "Glycemic goals should aim to prevent",
       "locator": "PDF p. 16",
@@ -73231,42 +72631,6 @@
       "locator": "PDF p. 16",
       "sha256": "d2767dd43b126bf6b9a1bfa7a4c9eb0d58f287da1ff480eb94df36c743c1b1e3",
       "source": "exam-cited/Diabetes - ADA Older Adults 2026 (NEWEST).pdf"
-    },
-    "question/mcq-c26e8b54a7e95e8eee3e43f6/opening@14b7bb9c1e611fd2725c1b973333bfe18e2dfbdff1e086eda65d458d62d2d21e": {
-      "firstSix": "In a prospective cohort study of",
-      "locator": "PDF p. 23",
-      "sha256": "026c50476d50f13ef96df88cf1e18313e06bd34a6ee6f17b07d57e1509559237",
-      "source": "exam-cited/Dementia - Lancet Commission 2024 (NEWEST).pdf"
-    },
-    "question/mcq-c26e8b54a7e95e8eee3e43f6/option/0@c038d62295cb2b7970ad4f84d60691c6d68c10c6f492df179bf316ebc30bafc1": {
-      "firstSix": "A study in UK primary care",
-      "locator": "PDF p. 24",
-      "sha256": "374fa4b65e4431779bbcea69bf70f63abcf8ca00985650b37ef9545547d760d0",
-      "source": "exam-cited/Dementia - Lancet Commission 2024 (NEWEST).pdf"
-    },
-    "question/mcq-c26e8b54a7e95e8eee3e43f6/option/1@7b878b7bf1af172aaf7e220810f060ea0c97e2600b57961f2618362e3591f21a": {
-      "firstSix": "31 A second meta-analyses found increased",
-      "locator": "PDF p. 31",
-      "sha256": "55175c8b5550ee4ea3506d3df7ce566c0e600d9c97ecef51f2bec2e93db846fb",
-      "source": "exam-cited/Dementia - Lancet Commission 2024 (NEWEST).pdf"
-    },
-    "question/mcq-c26e8b54a7e95e8eee3e43f6/option/2@7c434b6b7ee52ac19224e824854c84926e4b6bb10167a739a5bfa9fc6611b6a0": {
-      "firstSix": "In a prospective cohort study of",
-      "locator": "PDF p. 23",
-      "sha256": "026c50476d50f13ef96df88cf1e18313e06bd34a6ee6f17b07d57e1509559237",
-      "source": "exam-cited/Dementia - Lancet Commission 2024 (NEWEST).pdf"
-    },
-    "question/mcq-c26e8b54a7e95e8eee3e43f6/option/3@f43415089608f0a2705f4d5e7315c9ea3114afe0228683740128e47a28e4d77f": {
-      "firstSix": "26 participants and found that midlife",
-      "locator": "PDF p. 26",
-      "sha256": "e405182f11f1d07eec6d0f1abb3833b8bacffc7ac2d14815f9885fb50b7d5760",
-      "source": "exam-cited/Dementia - Lancet Commission 2024 (NEWEST).pdf"
-    },
-    "question/mcq-c26e8b54a7e95e8eee3e43f6/trap@1908552f1eda746026da6e75336fa8b46105cede9f27d431ab709a6a21ea8b43": {
-      "firstSix": "31 A second meta-analyses found increased",
-      "locator": "PDF p. 31",
-      "sha256": "55175c8b5550ee4ea3506d3df7ce566c0e600d9c97ecef51f2bec2e93db846fb",
-      "source": "exam-cited/Dementia - Lancet Commission 2024 (NEWEST).pdf"
     },
     "question/mcq-c27e7a31e944deedbcd0750e/opening@1fb238512f4f2c690c6383997da8549438530b614f602411640a25cb6c4c18a9": {
       "firstSix": "She needs to understand that the",
@@ -73519,84 +72883,6 @@
       "locator": "section: Integrating Pharmacologic Interventions into the Agitation Assessment and Management Algorithm",
       "sha256": "5a2782e751a7c45b20f0369656f0b42d246fb4674e1afbb26cd24d112fe880a2",
       "source": "exam-cited/Dementia - Agitation algorithm IPA 2023.xml"
-    },
-    "question/mcq-c795fa6f5aaec8d8d61522d9/opening@a0b37096f53bf0cdb70a163a896ee5a49589f9e813d64f21f596dd405cafc28d": {
-      "firstSix": "The existing evidence is preliminary as",
-      "locator": "PDF p. 32",
-      "sha256": "fe6e6b2231eda49a49a03e8be29e2d5e51047414b510332ab3a74f82b8c67892",
-      "source": "exam-cited/Dementia - Lancet Commission 2024 (NEWEST).pdf"
-    },
-    "question/mcq-c795fa6f5aaec8d8d61522d9/opening@c889afc514c9f0d988b149ebc0a3aeee202d6c714f2e530933daf0780dd4705b": {
-      "firstSix": "The existing evidence is preliminary as",
-      "locator": "PDF p. 32",
-      "sha256": "fe6e6b2231eda49a49a03e8be29e2d5e51047414b510332ab3a74f82b8c67892",
-      "source": "exam-cited/Dementia - Lancet Commission 2024 (NEWEST).pdf"
-    },
-    "question/mcq-c795fa6f5aaec8d8d61522d9/option/0@e834a146b19a57f08251253f6a94e6b7d9f081cc59e2788dcb342bf19461f2d3": {
-      "firstSix": "The existing evidence is preliminary as",
-      "locator": "PDF p. 32",
-      "sha256": "fe6e6b2231eda49a49a03e8be29e2d5e51047414b510332ab3a74f82b8c67892",
-      "source": "exam-cited/Dementia - Lancet Commission 2024 (NEWEST).pdf"
-    },
-    "question/mcq-c795fa6f5aaec8d8d61522d9/option/1@d56115b2c2a30ef43a1461f15f0063002e644f756d2edaf641e0e804080e3d11": {
-      "firstSix": "The existing evidence is preliminary as",
-      "locator": "PDF p. 32",
-      "sha256": "fe6e6b2231eda49a49a03e8be29e2d5e51047414b510332ab3a74f82b8c67892",
-      "source": "exam-cited/Dementia - Lancet Commission 2024 (NEWEST).pdf"
-    },
-    "question/mcq-c795fa6f5aaec8d8d61522d9/option/2@73833b38042a1c974c51dfeb33f0f5501026f9839bc0dfe582150d7c88a37343": {
-      "firstSix": "The existing evidence is preliminary as",
-      "locator": "PDF p. 32",
-      "sha256": "fe6e6b2231eda49a49a03e8be29e2d5e51047414b510332ab3a74f82b8c67892",
-      "source": "exam-cited/Dementia - Lancet Commission 2024 (NEWEST).pdf"
-    },
-    "question/mcq-c795fa6f5aaec8d8d61522d9/option/3@9d79868d06e7d5def949f6dddbfc6e2ecf2534011b537ee640ad9c716b6812bb": {
-      "firstSix": "The existing evidence is preliminary as",
-      "locator": "PDF p. 32",
-      "sha256": "fe6e6b2231eda49a49a03e8be29e2d5e51047414b510332ab3a74f82b8c67892",
-      "source": "exam-cited/Dementia - Lancet Commission 2024 (NEWEST).pdf"
-    },
-    "question/mcq-c795fa6f5aaec8d8d61522d9/trap@ca7de3b36d32e170004c876603efb704829761951f73cb3a0f60ed26ade6f484": {
-      "firstSix": "The existing evidence is preliminary as",
-      "locator": "PDF p. 32",
-      "sha256": "fe6e6b2231eda49a49a03e8be29e2d5e51047414b510332ab3a74f82b8c67892",
-      "source": "exam-cited/Dementia - Lancet Commission 2024 (NEWEST).pdf"
-    },
-    "question/mcq-c8e3464276f6f558f1d59f98/opening@72dde9d66038aa7f8092e30e1d59ab0239f98a7b82e603b7075e4911cfb532cc": {
-      "firstSix": "A randomized trial involving 256 residents",
-      "locator": "section: Eating Problems",
-      "sha256": "09775d0220ef0e772d740233fe79008f19215702f3113df52bda2812f4d0c102",
-      "source": "exam-cited/Dementia - Advanced dementia NEJM 2015.xml"
-    },
-    "question/mcq-c8e3464276f6f558f1d59f98/option/0@29c61944b1c9500d7ec1209bfcf48875993eb627d65ac914087c47b1e44ebe4c": {
-      "firstSix": "A randomized trial involving 256 residents",
-      "locator": "section: Eating Problems",
-      "sha256": "09775d0220ef0e772d740233fe79008f19215702f3113df52bda2812f4d0c102",
-      "source": "exam-cited/Dementia - Advanced dementia NEJM 2015.xml"
-    },
-    "question/mcq-c8e3464276f6f558f1d59f98/option/1@d89bfd805ecec46742c6d54ca28c0cc3fd93eb970b9c24a0ff59abaefcb9b608": {
-      "firstSix": "A qualitative synthesis of the literature",
-      "locator": "section: Eating Problems",
-      "sha256": "767835ec4f8050304cd40002579a640e0fb6db4e6d5ea6a48d4700b30270a654",
-      "source": "exam-cited/Dementia - Advanced dementia NEJM 2015.xml"
-    },
-    "question/mcq-c8e3464276f6f558f1d59f98/option/2@9c291246423433159c6d867ef2c78cd241dcdd4cfa940f1dec49a1b14c6d258e": {
-      "firstSix": "Most proxies opted for hand feeding",
-      "locator": "section: Eating Problems",
-      "sha256": "c174292a85e34ad1456df7fb22eef4dcf7c0547d0f9bc102817fc5ae37c9f8c3",
-      "source": "exam-cited/Dementia - Advanced dementia NEJM 2015.xml"
-    },
-    "question/mcq-c8e3464276f6f558f1d59f98/option/3@73e65deb820ab297f7d865285572eba261ba28ca7c1262046e74b95df29cf88a": {
-      "firstSix": "Some observational studies showed that patients",
-      "locator": "section: APPROACH TO DECISION MAKING",
-      "sha256": "0107783ec4723940561189c877441c64e55ecf0d15b61c177ffe90fe15184055",
-      "source": "exam-cited/Dementia - Advanced dementia NEJM 2015.xml"
-    },
-    "question/mcq-c8e3464276f6f558f1d59f98/trap@930874244f7f1fb1505fc1dfdef609d24f8a015a2a4b0743cf586b318aa57100": {
-      "firstSix": "Most proxies opted for hand feeding",
-      "locator": "section: Eating Problems",
-      "sha256": "c174292a85e34ad1456df7fb22eef4dcf7c0547d0f9bc102817fc5ae37c9f8c3",
-      "source": "exam-cited/Dementia - Advanced dementia NEJM 2015.xml"
     },
     "question/mcq-c95a84b53751ac04cdf60301/opening@603cd37c6bbde18f646a46e4a1d78f051306bf34ba6bb70645863e236ec18669": {
       "firstSix": "A period of 6 to 12",
@@ -73933,66 +73219,6 @@
       "locator": "section: Biomarkers that are non‐specific but important in AD pathogenesis",
       "sha256": "f2a09555742e136b44b891df0038d35d2e1f09e5a1cee96adfc6c66eb4ed7c6b",
       "source": "articles/4_AA-revised-criteria-AD_Alz-Dement-2024_PMC11350039.xml"
-    },
-    "question/mcq-ded2cf582b13dbcd1f961240/key-note@9523866f0f9788144250c317cf0e7bab1740b497eb26f2ed6a29c9b62e3cfeab": {
-      "firstSix": "Participants who received citalopram showed significant",
-      "locator": "section: RESULTS",
-      "sha256": "fbb0d520a5e49d5a18c9927c305849a1bf0f81207e4329ae360fc7cb2e22146b",
-      "source": "guidelines/PubMed-24549548-Porsteinsson-2014-JAMA-CitAD-citalopram-agitation-abstract.txt"
-    },
-    "question/mcq-ded2cf582b13dbcd1f961240/key-note@a820b0c405965007feca1904e7ccb3947270ab07b7e7a2be7003462add910b4d": {
-      "firstSix": "The Citalopram for Agitation in Alzheimer's",
-      "locator": "p. 929",
-      "sha256": "034febf74ffa99dc6a2bfbb663b7e2f5239d8e66d442c348362e3960c5661361",
-      "source": "Hazzard 8e"
-    },
-    "question/mcq-ded2cf582b13dbcd1f961240/opening@8bdd452b439e4576f4c1391f9ecd972922d6b125ceaf53b0783a92daef7e6bb1": {
-      "firstSix": "Results from the mADCS-CGIC showed 40",
-      "locator": "section: RESULTS",
-      "sha256": "e980e6df107c1adc82986b7e295086cd1a9599492174d95e65f93fcb16d7f512",
-      "source": "guidelines/PubMed-24549548-Porsteinsson-2014-JAMA-CitAD-citalopram-agitation-abstract.txt"
-    },
-    "question/mcq-ded2cf582b13dbcd1f961240/opening@ccb57ed5f032919c086ae437ab1202a3536f440d7104833de348d59e269a44a2": {
-      "firstSix": "Worsening cognition and QT interval prolongation",
-      "locator": "section: Integrating Pharmacologic Interventions into the Agitation Assessment and Management Algorithm",
-      "sha256": "13bfcc744c7c1a7cdf75a04e26da51b4163fc0ec71dcec120ea4f62bde25a44e",
-      "source": "exam-cited/Dementia - Agitation algorithm IPA 2023.xml"
-    },
-    "question/mcq-ded2cf582b13dbcd1f961240/option/0@65cf7538acde4f3e28e3be8c4fddd92233e34328939e59a36b13ce4f1b1ab44b": {
-      "firstSix": "Results from the mADCS-CGIC showed 40",
-      "locator": "section: RESULTS",
-      "sha256": "e980e6df107c1adc82986b7e295086cd1a9599492174d95e65f93fcb16d7f512",
-      "source": "guidelines/PubMed-24549548-Porsteinsson-2014-JAMA-CitAD-citalopram-agitation-abstract.txt"
-    },
-    "question/mcq-ded2cf582b13dbcd1f961240/option/1@d9baf7a409545f7460c6830d4f65963e547fce058381ea727dc07e62aace6665": {
-      "firstSix": "Participants who received citalopram showed significant",
-      "locator": "section: RESULTS",
-      "sha256": "fbb0d520a5e49d5a18c9927c305849a1bf0f81207e4329ae360fc7cb2e22146b",
-      "source": "guidelines/PubMed-24549548-Porsteinsson-2014-JAMA-CitAD-citalopram-agitation-abstract.txt"
-    },
-    "question/mcq-ded2cf582b13dbcd1f961240/option/2@af872ec0f41aaa6e8518252f813728ca928abfcec4fe59a2e6c0ec37f5ca95ad": {
-      "firstSix": "Participants who received citalopram showed significant",
-      "locator": "section: RESULTS",
-      "sha256": "fbb0d520a5e49d5a18c9927c305849a1bf0f81207e4329ae360fc7cb2e22146b",
-      "source": "guidelines/PubMed-24549548-Porsteinsson-2014-JAMA-CitAD-citalopram-agitation-abstract.txt"
-    },
-    "question/mcq-ded2cf582b13dbcd1f961240/option/3@7f53d85b7c6f5ee00f9c39ff466aaf65a2b2421e6520bb7a97965f5834539d94": {
-      "firstSix": "Worsening of cognition 1.05 points 95",
-      "locator": "section: RESULTS",
-      "sha256": "6ea4259d455743f61e2bb83b34557af505d3333357223f10680d7f8f35f2e946",
-      "source": "guidelines/PubMed-24549548-Porsteinsson-2014-JAMA-CitAD-citalopram-agitation-abstract.txt"
-    },
-    "question/mcq-ded2cf582b13dbcd1f961240/option/3@ad81776df2bbbf2f7c945b08274183167f2275d32fc89ce89c2d11c5a82f6ef6": {
-      "firstSix": "Results from the mADCS-CGIC showed 40",
-      "locator": "section: RESULTS",
-      "sha256": "e980e6df107c1adc82986b7e295086cd1a9599492174d95e65f93fcb16d7f512",
-      "source": "guidelines/PubMed-24549548-Porsteinsson-2014-JAMA-CitAD-citalopram-agitation-abstract.txt"
-    },
-    "question/mcq-ded2cf582b13dbcd1f961240/trap@e0a67bd7a7d60b247c2f55c6843a81aa9b0ca7c72af49f85d8a3b5b03a51caac": {
-      "firstSix": "Participants who received citalopram showed significant",
-      "locator": "section: RESULTS",
-      "sha256": "fbb0d520a5e49d5a18c9927c305849a1bf0f81207e4329ae360fc7cb2e22146b",
-      "source": "guidelines/PubMed-24549548-Porsteinsson-2014-JAMA-CitAD-citalopram-agitation-abstract.txt"
     },
     "question/mcq-e015d220187c01e2ae21cf23/opening@751b2a20417e39d7e04788551c9bd79c5d2032f04dca9222a899ee7461605f5b": {
       "firstSix": "Symptoms and signs accompanying hearing loss",
@@ -74564,48 +73790,6 @@
       "sha256": "494f3a659ac7a93fc236d9aeaa50c908d0413f2121d74c307ac00a7190d4ed91",
       "source": "exam-cited/Stroke rehab handbook 2020 - 6 Medical complications.pdf"
     },
-    "question/mcq-f2b2f0b759bc2f35930412a8/opening@ef0d3f9c77c84e4759754c105ba059bfadc62ec1ac211df12361d4e47988694d": {
-      "firstSix": "In patients who take megestrol acetate",
-      "locator": "PDF p. 2",
-      "sha256": "8bac35d015b920ed6548bb77cda29f20ec343997626bf0c2a2fffa4ccd9fa988",
-      "source": "exam-cited/Medications - Choosing Wisely AGS 2014.pdf"
-    },
-    "question/mcq-f2b2f0b759bc2f35930412a8/option/0@7d2bc68867b3a3b8497d59785d109796996be3145685cb1016c93f179d51aeed": {
-      "firstSix": "Use of megestrol acetate results in",
-      "locator": "PDF p. 2",
-      "sha256": "9a162d81ae420516b1ecdd6b6bd82bed4ca914f35423ba94613d95a2adfc3d61",
-      "source": "exam-cited/Medications - Choosing Wisely AGS 2014.pdf"
-    },
-    "question/mcq-f2b2f0b759bc2f35930412a8/option/1@8b89990cb80e3527cc96d86b14662f9d9a3eae6dca0df1df40de7b7e577a3f75": {
-      "firstSix": "In patients who take megestrol acetate",
-      "locator": "PDF p. 2",
-      "sha256": "8bac35d015b920ed6548bb77cda29f20ec343997626bf0c2a2fffa4ccd9fa988",
-      "source": "exam-cited/Medications - Choosing Wisely AGS 2014.pdf"
-    },
-    "question/mcq-f2b2f0b759bc2f35930412a8/option/2@cd1614a3b1c0240007e18db2bf5d8a7f5c5d8ad7d7c412372c57da080f904a38": {
-      "firstSix": "In patients who take megestrol acetate",
-      "locator": "PDF p. 2",
-      "sha256": "8bac35d015b920ed6548bb77cda29f20ec343997626bf0c2a2fffa4ccd9fa988",
-      "source": "exam-cited/Medications - Choosing Wisely AGS 2014.pdf"
-    },
-    "question/mcq-f2b2f0b759bc2f35930412a8/option/3@0cd46c3d6debbc08340551cf0ac31cff83d8c4bfcc7b2b53f7a184a887676934": {
-      "firstSix": "In patients who take megestrol acetate",
-      "locator": "PDF p. 2",
-      "sha256": "8bac35d015b920ed6548bb77cda29f20ec343997626bf0c2a2fffa4ccd9fa988",
-      "source": "exam-cited/Medications - Choosing Wisely AGS 2014.pdf"
-    },
-    "question/mcq-f2b2f0b759bc2f35930412a8/option/3@cd7c17c71fa3735dd8d2e6298fd512f4fbf657cb97e3a7841784f8e47d57ffe5": {
-      "firstSix": "Use of megestrol acetate results in",
-      "locator": "PDF p. 2",
-      "sha256": "9a162d81ae420516b1ecdd6b6bd82bed4ca914f35423ba94613d95a2adfc3d61",
-      "source": "exam-cited/Medications - Choosing Wisely AGS 2014.pdf"
-    },
-    "question/mcq-f2b2f0b759bc2f35930412a8/trap@9db83d0913ba7db8be155e9bbcd71906ef9b3186304bdadca7a9aca6a4621dbc": {
-      "firstSix": "Use of megestrol acetate results in",
-      "locator": "PDF p. 2",
-      "sha256": "9a162d81ae420516b1ecdd6b6bd82bed4ca914f35423ba94613d95a2adfc3d61",
-      "source": "exam-cited/Medications - Choosing Wisely AGS 2014.pdf"
-    },
     "question/mcq-f327b9019a14d9c877dd0600/opening@f8b558b6bff80c741b9f50f3a197e0923f13157c0778802d36d99d7b8396757a": {
       "firstSix": "Use of benzodiazepines should be reserved",
       "locator": "PDF p. 1",
@@ -74713,48 +73897,6 @@
       "locator": "PDF p. 3",
       "sha256": "76145e7cdd1cee2612aafb206fe237088e6bfb085fa6e596e22ebc3a576fc149",
       "source": "exam-cited/Diabetes - ADA Older Adults 2026 (NEWEST).pdf"
-    },
-    "question/mcq-f64dabba6322ececa983c15f/opening@163d16acbb9e607385a3c265368614faabcfbb10633cc584d6710488decceba9": {
-      "firstSix": "For prostate cancer 1 055 men",
-      "locator": "PDF p. 2",
-      "sha256": "d10f95f65e89abc3e4083391ee4edf9d016ec68a81d1355856ffc164a9202e94",
-      "source": "exam-cited/Medications - Choosing Wisely AGS 2014.pdf"
-    },
-    "question/mcq-f64dabba6322ececa983c15f/opening@203005d0d26c8bce4c91ecfd7e92af0224217971e101e1980bd8ed7637e1f1bc": {
-      "firstSix": "For patients with a life expectancy",
-      "locator": "PDF p. 2",
-      "sha256": "c34736e13a72ac6d92a18e178013ec4bd288aae04977d8154e6029fbb76be88f",
-      "source": "exam-cited/Medications - Choosing Wisely AGS 2014.pdf"
-    },
-    "question/mcq-f64dabba6322ececa983c15f/option/0@7beb22359a978bf066a5019e3e3fc19fe3a1f36a715651da881ffe81fb9ee579": {
-      "firstSix": "For prostate cancer 1 055 men",
-      "locator": "PDF p. 2",
-      "sha256": "d10f95f65e89abc3e4083391ee4edf9d016ec68a81d1355856ffc164a9202e94",
-      "source": "exam-cited/Medications - Choosing Wisely AGS 2014.pdf"
-    },
-    "question/mcq-f64dabba6322ececa983c15f/option/1@60d187453129105296b3c00d1daff1db834ffe6d9d1ce4fdff500c87718a0f5b": {
-      "firstSix": "For breast and colorectal cancer 1",
-      "locator": "PDF p. 2",
-      "sha256": "e43d0a98a7b7a5da58256b779cb3fc0e3be3992576578e28279be1b516cdd61c",
-      "source": "exam-cited/Medications - Choosing Wisely AGS 2014.pdf"
-    },
-    "question/mcq-f64dabba6322ececa983c15f/option/2@694101602841e8afb03789667d5da7823386c0d4a331df705028d7a48355eb2a": {
-      "firstSix": "For patients with a life expectancy",
-      "locator": "PDF p. 2",
-      "sha256": "c34736e13a72ac6d92a18e178013ec4bd288aae04977d8154e6029fbb76be88f",
-      "source": "exam-cited/Medications - Choosing Wisely AGS 2014.pdf"
-    },
-    "question/mcq-f64dabba6322ececa983c15f/option/3@b83947b10a1649e13a06efbd050c85502f0460d76680e989ee12c5780093ea2c": {
-      "firstSix": "For prostate cancer 1 055 men",
-      "locator": "PDF p. 2",
-      "sha256": "d10f95f65e89abc3e4083391ee4edf9d016ec68a81d1355856ffc164a9202e94",
-      "source": "exam-cited/Medications - Choosing Wisely AGS 2014.pdf"
-    },
-    "question/mcq-f64dabba6322ececa983c15f/trap@b41293268144859e4d0b360fffc78c62e9de01e971a00fc90913ca923176d8b4": {
-      "firstSix": "For prostate cancer 1 055 men",
-      "locator": "PDF p. 2",
-      "sha256": "d10f95f65e89abc3e4083391ee4edf9d016ec68a81d1355856ffc164a9202e94",
-      "source": "exam-cited/Medications - Choosing Wisely AGS 2014.pdf"
     },
     "question/mcq-f67a632ed287993894520bf5/opening@6a256b30ee78d40759ffd1304ae14453d7fee4017123147b6d8ccba02101a57b": {
       "firstSix": "Hearing aids amplify sound and more",
@@ -74911,6 +74053,966 @@
       "locator": "PDF p. 5",
       "sha256": "a9928389a090fc9477851010ce4dbbeabc690aa1089070d7afa12a3f8c850027",
       "source": "exam-cited/Hearing - Age-related hearing loss NEJM 2024.pdf"
+    },
+    "question/mcq-71bb164a189aee9e082ff72d/option/2@031d5e48d723f7ec3618cae1c9fea54bbbc926497c09416144c4c813e2f3a47a": {
+      "firstSix": "Nevertheless a diagnosis of urinary tract",
+      "locator": "section: Infections",
+      "sha256": "c875fddf42f0a97142ead8e770e7cf05932d412c1910c54986b8c0449c42f985",
+      "source": "exam-cited/Dementia - Advanced dementia NEJM 2015.xml"
+    },
+    "question/mcq-a84208f06a045b3c0e3f2043/option/1@5638c351dbf438df4cda1afdf40bcedb0594cae3ac4dba034242d0021c864b47": {
+      "firstSix": "Based on our analysis among populations",
+      "locator": "section: Discussion",
+      "sha256": "9b332ef9d20d6d321c52f005fc9c7091df64f7cffa2c2e505ebfb33c0a0e765b",
+      "source": "exam-cited/Hypertension - Time to benefit of intensive BP 2022 (corrected).xml"
+    },
+    "question/mcq-c26e8b54a7e95e8eee3e43f6/option/0@ea55de2a93e05cdefa7abbe3a42aca4bda1f9cd379a804f43edb6ebfcdb1411f": {
+      "firstSix": "Excessive alcohol consumption In the previous",
+      "locator": "PDF p. 26",
+      "sha256": "91cff8270e604b93732f5d6e1f260c8253b5f6038f2ddcc9ceafde91f620816e",
+      "source": "exam-cited/Dementia - Lancet Commission 2024 (NEWEST).pdf"
+    },
+    "question/mcq-c26e8b54a7e95e8eee3e43f6/option/1@6f1a9238b9d65d6cb5a1e77c3efdb70456883c10e4e06bc905b6dbd42b6f9c15": {
+      "firstSix": "207 211 Reduction of excessive alcohol",
+      "locator": "PDF p. 27",
+      "sha256": "78cae9175b5b761b8129cd241d12775da342fb7a6f67977b1072af7b9b5fa973",
+      "source": "exam-cited/Dementia - Lancet Commission 2024 (NEWEST).pdf"
+    },
+    "question/mcq-c26e8b54a7e95e8eee3e43f6/option/1@92d7e8e1334feb6a8d1fd2d72cdfd2e465e1ab212b5cf76da63eff4ee58ac086": {
+      "firstSix": "Excessive alcohol consumption In the previous",
+      "locator": "PDF p. 26",
+      "sha256": "91cff8270e604b93732f5d6e1f260c8253b5f6038f2ddcc9ceafde91f620816e",
+      "source": "exam-cited/Dementia - Lancet Commission 2024 (NEWEST).pdf"
+    },
+    "question/mcq-c26e8b54a7e95e8eee3e43f6/option/2@4381fd7aebbaf5fa0ee6ffc209b9732c6c251ebf698a167327960b652d2bf13f": {
+      "firstSix": "Excessive alcohol consumption In the previous",
+      "locator": "PDF p. 26",
+      "sha256": "91cff8270e604b93732f5d6e1f260c8253b5f6038f2ddcc9ceafde91f620816e",
+      "source": "exam-cited/Dementia - Lancet Commission 2024 (NEWEST).pdf"
+    },
+    "question/mcq-c26e8b54a7e95e8eee3e43f6/option/3@33471b98eb55cd1dedb39b8fb8855848dd46762da4459f2022299b52a444c091": {
+      "firstSix": "Excessive alcohol consumption In the previous",
+      "locator": "PDF p. 26",
+      "sha256": "91cff8270e604b93732f5d6e1f260c8253b5f6038f2ddcc9ceafde91f620816e",
+      "source": "exam-cited/Dementia - Lancet Commission 2024 (NEWEST).pdf"
+    },
+    "question/mcq-c26e8b54a7e95e8eee3e43f6/opening@8ae1faf3c450887288bb187b4fa44d584c9c6a33c6c3c4f84b4027787f3a4672": {
+      "firstSix": "Excessive alcohol consumption In the previous",
+      "locator": "PDF p. 26",
+      "sha256": "91cff8270e604b93732f5d6e1f260c8253b5f6038f2ddcc9ceafde91f620816e",
+      "source": "exam-cited/Dementia - Lancet Commission 2024 (NEWEST).pdf"
+    },
+    "question/mcq-c26e8b54a7e95e8eee3e43f6/opening@b147db33fa2999e7a88d9894ac39f8c014564b66f5078586e21cc707af71371c": {
+      "firstSix": "Excessive alcohol consumption In the previous",
+      "locator": "PDF p. 26",
+      "sha256": "91cff8270e604b93732f5d6e1f260c8253b5f6038f2ddcc9ceafde91f620816e",
+      "source": "exam-cited/Dementia - Lancet Commission 2024 (NEWEST).pdf"
+    },
+    "question/mcq-c26e8b54a7e95e8eee3e43f6/trap@5667ad2c603a847a2f85c03a46374a7287b01c593316d257c8f505555492e9dc": {
+      "firstSix": "Excessive alcohol consumption In the previous",
+      "locator": "PDF p. 26",
+      "sha256": "91cff8270e604b93732f5d6e1f260c8253b5f6038f2ddcc9ceafde91f620816e",
+      "source": "exam-cited/Dementia - Lancet Commission 2024 (NEWEST).pdf"
+    },
+    "question/mcq-5c3fcf2fde7eda030e5a43a4/option/0@cabc362e9b4dabebb043b8247b09f48c22b47e99b8108b9c7ef4966d8ac1f232": {
+      "firstSix": "Variant AD presentations While most often",
+      "locator": "p. 868",
+      "sha256": "ffba7848407a6d0adc2b9d6165dd22f898b99a8a39ce2b27e6595fc873e98239",
+      "source": "Hazzard 8e"
+    },
+    "question/mcq-5c3fcf2fde7eda030e5a43a4/option/1@7888886d1bd395b3f262febc6bb501365c55e09834c48ba0044811281b5f1a97": {
+      "firstSix": "Cataract Reduced visual acuity Light scatter",
+      "locator": "p. 473",
+      "sha256": "2fc27bcb67a0748505b0799601094a9ce2db54651dce416bd40a58a0db7a1a85",
+      "source": "Hazzard 8e"
+    },
+    "question/mcq-5c3fcf2fde7eda030e5a43a4/option/1@0b9013e0c6bb5700fc21db03e87c310c417afd1142e777512397eaee3d577e23": {
+      "firstSix": "Patients may become lost while driving",
+      "locator": "p. 868",
+      "sha256": "ad163b801f1d2dfffc66c2bbdd6f3e79395a8322f972ac939f52199d0a79d3b6",
+      "source": "Hazzard 8e"
+    },
+    "question/mcq-5c3fcf2fde7eda030e5a43a4/option/2@34330dc696adb15d2a4e37adbe9efdc195f35cedd2ba0ba3d467b17773533028": {
+      "firstSix": "In general more complex drawing tasks",
+      "locator": "p. 868",
+      "sha256": "faa2ef8fca10e1909cd6488f309142d838be12048deb4e5350915fef78f633d1",
+      "source": "Hazzard 8e"
+    },
+    "question/mcq-5c3fcf2fde7eda030e5a43a4/option/3@648e9b82aaa72a1a1005fa789536cdf1b721e197c03e5c96787bd7636e228dfa": {
+      "firstSix": "Diabetic retinopathy The progression of diabetic",
+      "locator": "p. 473",
+      "sha256": "2c4d537ff7eee1b0da871938c7b0e33f4fcb0da2ce59b6c1dbd5c4766b6a4d9f",
+      "source": "Hazzard 8e"
+    },
+    "question/mcq-5c3fcf2fde7eda030e5a43a4/opening@b1d6fd272280797517e4aff99b27aa6dabebb64182b7aa804bd70f075c974ac3": {
+      "firstSix": "Uncorrected visual impairment The global prevalence",
+      "locator": "PDF p. 30",
+      "sha256": "24bae6adabbfb4a6d652b2cfa2df141ec1b7fad12a0c16663eba9db90eab5fa2",
+      "source": "exam-cited/Dementia - Lancet Commission 2024 (NEWEST).pdf"
+    },
+    "question/mcq-5c3fcf2fde7eda030e5a43a4/opening@091c42f652349d30f68b306551b0b35a59ecfc8ef7ea6160184eb60f50e3074e": {
+      "firstSix": "Variant AD presentations While most often",
+      "locator": "p. 868",
+      "sha256": "ffba7848407a6d0adc2b9d6165dd22f898b99a8a39ce2b27e6595fc873e98239",
+      "source": "Hazzard 8e"
+    },
+    "question/mcq-5c3fcf2fde7eda030e5a43a4/trap@92a744b32228bda86d37f810ded5aac33905d0fec4ac0f96638bf659ce55f11e": {
+      "firstSix": "Uncorrected visual impairment The global prevalence",
+      "locator": "PDF p. 30",
+      "sha256": "24bae6adabbfb4a6d652b2cfa2df141ec1b7fad12a0c16663eba9db90eab5fa2",
+      "source": "exam-cited/Dementia - Lancet Commission 2024 (NEWEST).pdf"
+    },
+    "question/mcq-c795fa6f5aaec8d8d61522d9/option/0@6deda445fcf63778ed9428f8566f537eb43ee9503bad28f8c7d36c853bc8dd2f": {
+      "firstSix": "Nurses instructed intervention participants to follow",
+      "locator": "PDF p. 32",
+      "sha256": "68f33122c19f72c7540fda516ba0209363f020daa9f84fd0c059b428a6141041",
+      "source": "exam-cited/Dementia - Lancet Commission 2024 (NEWEST).pdf"
+    },
+    "question/mcq-c795fa6f5aaec8d8d61522d9/option/0@82eae3c06b5cdc40260c0601c3ed342eb867dc3b900bf520a83833115708b624": {
+      "firstSix": "266 The intervention was nutrition and",
+      "locator": "PDF p. 32",
+      "sha256": "dcd297513878531e26519c562d82555e46f4b7d68ca1112ec188fe7bc8e3e6b0",
+      "source": "exam-cited/Dementia - Lancet Commission 2024 (NEWEST).pdf"
+    },
+    "question/mcq-c795fa6f5aaec8d8d61522d9/option/1@14eecd8e93c1f6109842fc26696178312339649a24798a4dad3d6e61fb2c4094": {
+      "firstSix": "The existing evidence is preliminary as",
+      "locator": "PDF p. 32",
+      "sha256": "fe6e6b2231eda49a49a03e8be29e2d5e51047414b510332ab3a74f82b8c67892",
+      "source": "exam-cited/Dementia - Lancet Commission 2024 (NEWEST).pdf"
+    },
+    "question/mcq-c795fa6f5aaec8d8d61522d9/option/2@6300b17232df5f1fddae102beca8fd3d220fda04b14dfe675b71fad54c479131": {
+      "firstSix": "It is currently unclear whether the",
+      "locator": "PDF p. 33",
+      "sha256": "8e8e11d7f124cec99db0e28ae86ac6f89b35617e876a3434868407b7d168e34b",
+      "source": "exam-cited/Dementia - Lancet Commission 2024 (NEWEST).pdf"
+    },
+    "question/mcq-c795fa6f5aaec8d8d61522d9/option/3@c50bddf3a5a30bb86918270257c526653b16ad588ef9f883edd443055470d61e": {
+      "firstSix": "The SMARRT trial ran for two",
+      "locator": "PDF p. 32",
+      "sha256": "662a05fb6bfd2aeb6522b1a99f7216b50b5760c131e4f682e008e3a30254ea11",
+      "source": "exam-cited/Dementia - Lancet Commission 2024 (NEWEST).pdf"
+    },
+    "question/mcq-c795fa6f5aaec8d8d61522d9/opening@18b522c97add3806bfc5c0832777374c5e6164e531cd9ca10fe30a503e8e3b0c": {
+      "firstSix": "The SMARRT trial ran for two",
+      "locator": "PDF p. 32",
+      "sha256": "662a05fb6bfd2aeb6522b1a99f7216b50b5760c131e4f682e008e3a30254ea11",
+      "source": "exam-cited/Dementia - Lancet Commission 2024 (NEWEST).pdf"
+    },
+    "question/mcq-c795fa6f5aaec8d8d61522d9/opening@d84068fb1bcba64bf0d9cba557d85ba7844a412374370f55281a11bc7dcbb864": {
+      "firstSix": "The existing evidence is preliminary as",
+      "locator": "PDF p. 32",
+      "sha256": "fe6e6b2231eda49a49a03e8be29e2d5e51047414b510332ab3a74f82b8c67892",
+      "source": "exam-cited/Dementia - Lancet Commission 2024 (NEWEST).pdf"
+    },
+    "question/mcq-c795fa6f5aaec8d8d61522d9/trap@40c106f09d42e262bf65d899d60c30fadc4457a3aad0a97371d5de1c748a502f": {
+      "firstSix": "266 The intervention was nutrition and",
+      "locator": "PDF p. 32",
+      "sha256": "dcd297513878531e26519c562d82555e46f4b7d68ca1112ec188fe7bc8e3e6b0",
+      "source": "exam-cited/Dementia - Lancet Commission 2024 (NEWEST).pdf"
+    },
+    "question/mcq-475cdaaafaae6c0e05a8a5c0/option/0@25489a0e67eb1eaef24cf6b35e3f9fc0b495bb5d0a5bf7421963abdcae97d329": {
+      "firstSix": "Additionally in a study of 592",
+      "locator": "PDF p. 52",
+      "sha256": "a1099ee869ce0b8bbf3e2402515b4dd014f7f61886812204a7a6032086221858",
+      "source": "exam-cited/Dementia - Lancet Commission 2024 (NEWEST).pdf"
+    },
+    "question/mcq-475cdaaafaae6c0e05a8a5c0/option/0@d821e7d8ec281116a261aa87b8f98a51d4bda0118c5282d31c8cc46bef8cdecc": {
+      "firstSix": "These studies are observational not randomised",
+      "locator": "PDF p. 52",
+      "sha256": "21a993a416eddd2b15eda73a7a821110d26a4e5f5d3430d7840a33d541924b87",
+      "source": "exam-cited/Dementia - Lancet Commission 2024 (NEWEST).pdf"
+    },
+    "question/mcq-475cdaaafaae6c0e05a8a5c0/option/1@7015ae60115baa4113b7239d4f9b9eceefdecca5f2aa466d4696bc5392b48811": {
+      "firstSix": "537 Caveats remain about any antipsychotic",
+      "locator": "PDF p. 57",
+      "sha256": "f0cf205b1d4a004ba893fc30df8a7ae204ab32becead3bbdd270280e2716c2dd",
+      "source": "exam-cited/Dementia - Lancet Commission 2024 (NEWEST).pdf"
+    },
+    "question/mcq-475cdaaafaae6c0e05a8a5c0/option/2@3a483bed97c482f33fca662f70c3ddb8a6163728192a32416da14f31961ded8d": {
+      "firstSix": "535 2 An RCT of pimavanserin",
+      "locator": "PDF p. 57",
+      "sha256": "4b831a62f2e42f55140547f9a7dc5d1fc827d9169f20506cdd0827189e76e134",
+      "source": "exam-cited/Dementia - Lancet Commission 2024 (NEWEST).pdf"
+    },
+    "question/mcq-475cdaaafaae6c0e05a8a5c0/option/2@ca0e0816930d19fa1c444c5cac1591901c7cf1c1e7abc3e81bb5c49b705a38fe": {
+      "firstSix": "57 Management We previously discussed how",
+      "locator": "PDF p. 57",
+      "sha256": "95361e35b6a4cfdcfe8df6b7999c03fd9c78afbd1ec3447d86f8cef9f704bb0b",
+      "source": "exam-cited/Dementia - Lancet Commission 2024 (NEWEST).pdf"
+    },
+    "question/mcq-475cdaaafaae6c0e05a8a5c0/option/3@9caabeade03f5804cd2a8203fcd966ed944c0081aa19c5f2a39d52c964dfc7ef": {
+      "firstSix": "Trials show that ChEIs do not",
+      "locator": "PDF p. 52",
+      "sha256": "529145883f63a8d07ed56e83f81ec7e96f5b4d25390ee0959943b154e510c3e0",
+      "source": "exam-cited/Dementia - Lancet Commission 2024 (NEWEST).pdf"
+    },
+    "question/mcq-475cdaaafaae6c0e05a8a5c0/option/3@87d70b3853517e6ecac29c49eea0386961f0057f3d1eeefb618a060adf084d76": {
+      "firstSix": "Management should continue to start with",
+      "locator": "PDF p. 57",
+      "sha256": "742e6c170a69ccc1364e70b1c49304c6b0702f23ce2f5b77f066d847c0dfa0d7",
+      "source": "exam-cited/Dementia - Lancet Commission 2024 (NEWEST).pdf"
+    },
+    "question/mcq-475cdaaafaae6c0e05a8a5c0/opening@bd68b5e07298f14e307003175504ef1456955584f8a984bd41b5cda1abfaee99": {
+      "firstSix": "In the revised schema core features",
+      "locator": "p. 984",
+      "sha256": "1b27d9a347b24c9432ac16411ae9df253ebba08fcf08164f536d10bbd17824ca",
+      "source": "Hazzard 8e"
+    },
+    "question/mcq-475cdaaafaae6c0e05a8a5c0/opening@87ccd24ccca8fdab29c6c1c104ea5f98d58c613202792fedbbcc10b1b7d448ab": {
+      "firstSix": "Management should continue to start with",
+      "locator": "PDF p. 57",
+      "sha256": "742e6c170a69ccc1364e70b1c49304c6b0702f23ce2f5b77f066d847c0dfa0d7",
+      "source": "exam-cited/Dementia - Lancet Commission 2024 (NEWEST).pdf"
+    },
+    "question/mcq-475cdaaafaae6c0e05a8a5c0/trap@9c620e5c668469fe566c7dc839d7a9dce8ecdc2b4300a807051c0505892465d2": {
+      "firstSix": "Additionally in a study of 592",
+      "locator": "PDF p. 52",
+      "sha256": "a1099ee869ce0b8bbf3e2402515b4dd014f7f61886812204a7a6032086221858",
+      "source": "exam-cited/Dementia - Lancet Commission 2024 (NEWEST).pdf"
+    },
+    "question/mcq-302c0d07801c46afa4d22575/option/0@139e1a3a7d628c7b410a09670860c8787a3af2fabeae000cb3471ae9c244cc80": {
+      "firstSix": "Stop correction scale when not needed",
+      "locator": "PDF p. 13",
+      "sha256": "9157facc61552bfdb1f847c502c6db680ebb1038c460c284d29640724abe327f",
+      "source": "exam-cited/Diabetes - ADA Older Adults 2026 (NEWEST).pdf"
+    },
+    "question/mcq-302c0d07801c46afa4d22575/option/1@8c7ce2e83bbfe7d8f56fee7b36f209763665c5017cfea6e5936ccb6467bb01b8": {
+      "firstSix": "While adjusting prandial insulin a simplified",
+      "locator": "PDF p. 13",
+      "sha256": "836e62f2f77307c52783eacb4329c854a03ece9259535f12213dcba9362623ab",
+      "source": "exam-cited/Diabetes - ADA Older Adults 2026 (NEWEST).pdf"
+    },
+    "question/mcq-302c0d07801c46afa4d22575/option/1@c41d50bc04621dace1bf43e53fa83c9aa24749754401fdfec29c778f0005c51a": {
+      "firstSix": "Stop correction scale when not needed",
+      "locator": "PDF p. 13",
+      "sha256": "9157facc61552bfdb1f847c502c6db680ebb1038c460c284d29640724abe327f",
+      "source": "exam-cited/Diabetes - ADA Older Adults 2026 (NEWEST).pdf"
+    },
+    "question/mcq-302c0d07801c46afa4d22575/option/2@a7157c6fde28df2ecefa96be32e3ca9006b56ccb65d16d5a6c2e51b2f14c5e9d": {
+      "firstSix": "Stop correction scale when not needed",
+      "locator": "PDF p. 13",
+      "sha256": "9157facc61552bfdb1f847c502c6db680ebb1038c460c284d29640724abe327f",
+      "source": "exam-cited/Diabetes - ADA Older Adults 2026 (NEWEST).pdf"
+    },
+    "question/mcq-302c0d07801c46afa4d22575/option/3@86f6f50c5ea7a6b19d409abf57bcdcf10a3abc763295548b354bdcdba94a5b17": {
+      "firstSix": "Stop correction scale when not needed",
+      "locator": "PDF p. 13",
+      "sha256": "9157facc61552bfdb1f847c502c6db680ebb1038c460c284d29640724abe327f",
+      "source": "exam-cited/Diabetes - ADA Older Adults 2026 (NEWEST).pdf"
+    },
+    "question/mcq-302c0d07801c46afa4d22575/opening@685cafd8bf40ff569b8ad288f9d12e56c368095c9247076ce6d972ee2dfb72a8": {
+      "firstSix": "Stop correction scale when not needed",
+      "locator": "PDF p. 13",
+      "sha256": "9157facc61552bfdb1f847c502c6db680ebb1038c460c284d29640724abe327f",
+      "source": "exam-cited/Diabetes - ADA Older Adults 2026 (NEWEST).pdf"
+    },
+    "question/mcq-302c0d07801c46afa4d22575/opening@44da69c454365bf7bacbf1041ff128e649444a83df9bfc54a15a2255b1d6d5f3": {
+      "firstSix": "Do not use rapid and short-acting",
+      "locator": "PDF p. 13",
+      "sha256": "81e072e832ca1b7e5bf681b6b5498afbde25ac10812df374403aab0bdaf8d40e",
+      "source": "exam-cited/Diabetes - ADA Older Adults 2026 (NEWEST).pdf"
+    },
+    "question/mcq-302c0d07801c46afa4d22575/trap@2f6d7d73cc391698d44b2a0a2f8c1b64ebd387aa4abd7b4273395d1b0039b94d": {
+      "firstSix": "Do not use rapid and short-acting",
+      "locator": "PDF p. 13",
+      "sha256": "81e072e832ca1b7e5bf681b6b5498afbde25ac10812df374403aab0bdaf8d40e",
+      "source": "exam-cited/Diabetes - ADA Older Adults 2026 (NEWEST).pdf"
+    },
+    "question/mcq-7c28e3de102ea5ac778f9c9a/option/0@47939200291fe33ddf68be743bbb129eb7a2b2298a8164b37df04cfdb95ed6eb": {
+      "firstSix": "A qualitative synthesis of the literature",
+      "locator": "section: Eating Problems",
+      "sha256": "767835ec4f8050304cd40002579a640e0fb6db4e6d5ea6a48d4700b30270a654",
+      "source": "exam-cited/Dementia - Advanced dementia NEJM 2015.xml"
+    },
+    "question/mcq-7c28e3de102ea5ac778f9c9a/option/1@20ae36774a707aacd12ecadab3ea522e8fdd157cef170d10770c21bf415c8cec": {
+      "firstSix": "The goal of hand feeding is",
+      "locator": "section: Eating Problems",
+      "sha256": "3e6be69dc84e90a93c43d14adee6d01941038a8a8e707561cfc39677925af59e",
+      "source": "exam-cited/Dementia - Advanced dementia NEJM 2015.xml"
+    },
+    "question/mcq-7c28e3de102ea5ac778f9c9a/option/2@71e4a2777d16c7c77820609551ded1abfe9302f2dd132f59799f454ced41f08b": {
+      "firstSix": "Oral intake can be encouraged by",
+      "locator": "section: Eating Problems",
+      "sha256": "70df102d9a3db1566c7fcdff65c9d888a5550cd7e4014c0964f6751921e659f5",
+      "source": "exam-cited/Dementia - Advanced dementia NEJM 2015.xml"
+    },
+    "question/mcq-7c28e3de102ea5ac778f9c9a/option/2@2efaf96a1ece02fdb0d5cfbef13cff05efdc89503bd959e5a932446cb4e5c79e": {
+      "firstSix": "A qualitative synthesis of the literature",
+      "locator": "section: Eating Problems",
+      "sha256": "767835ec4f8050304cd40002579a640e0fb6db4e6d5ea6a48d4700b30270a654",
+      "source": "exam-cited/Dementia - Advanced dementia NEJM 2015.xml"
+    },
+    "question/mcq-7c28e3de102ea5ac778f9c9a/option/3@3f46f3a49e6b3a61ab0819c67a643b5646ee0a7e8db7507cec80cb04e3aec64c": {
+      "firstSix": "The goal of hand feeding is",
+      "locator": "section: Eating Problems",
+      "sha256": "3e6be69dc84e90a93c43d14adee6d01941038a8a8e707561cfc39677925af59e",
+      "source": "exam-cited/Dementia - Advanced dementia NEJM 2015.xml"
+    },
+    "question/mcq-7c28e3de102ea5ac778f9c9a/opening@93524b2e59ff9e6e78acc0734b130fa4ab724be2ad4b9357158bd8435cb2ac61": {
+      "firstSix": "A qualitative synthesis of the literature",
+      "locator": "section: Eating Problems",
+      "sha256": "767835ec4f8050304cd40002579a640e0fb6db4e6d5ea6a48d4700b30270a654",
+      "source": "exam-cited/Dementia - Advanced dementia NEJM 2015.xml"
+    },
+    "question/mcq-7c28e3de102ea5ac778f9c9a/opening@76b7a8e5837ebfb3d12df9ad7855b9ad59c288d00d8372f5887e58c10029051c": {
+      "firstSix": "The goal of hand feeding is",
+      "locator": "section: Eating Problems",
+      "sha256": "3e6be69dc84e90a93c43d14adee6d01941038a8a8e707561cfc39677925af59e",
+      "source": "exam-cited/Dementia - Advanced dementia NEJM 2015.xml"
+    },
+    "question/mcq-7c28e3de102ea5ac778f9c9a/trap@d9318c16a871f673d988d35c1c48d76c7486d96824de457a750fa8b3b3f08feb": {
+      "firstSix": "The goal of hand feeding is",
+      "locator": "section: Eating Problems",
+      "sha256": "3e6be69dc84e90a93c43d14adee6d01941038a8a8e707561cfc39677925af59e",
+      "source": "exam-cited/Dementia - Advanced dementia NEJM 2015.xml"
+    },
+    "question/mcq-1b29582500d4ee1182853621/option/0@b24d2e3194271b58f622dd1e6c21004ab548e98d345c2df5002c5e847d4de61d": {
+      "firstSix": "A 2009 Cochrane review of observational",
+      "locator": "section: Eating Problems",
+      "sha256": "4b4f968061d713b2086737e364fb67277951b04a39257eabaf847e9ab44db7db",
+      "source": "exam-cited/Dementia - Advanced dementia NEJM 2015.xml"
+    },
+    "question/mcq-1b29582500d4ee1182853621/option/1@d97dbb323c5f16a882bc8d68b8db5357376b873e3ad5ab743133ae64756ea02d": {
+      "firstSix": "A 2009 Cochrane review of observational",
+      "locator": "section: Eating Problems",
+      "sha256": "4b4f968061d713b2086737e364fb67277951b04a39257eabaf847e9ab44db7db",
+      "source": "exam-cited/Dementia - Advanced dementia NEJM 2015.xml"
+    },
+    "question/mcq-1b29582500d4ee1182853621/option/2@016de52acfe974508fe679a03f75ce20944c73ff3452d29c2e8db8b7fdb2e477": {
+      "firstSix": "A 2009 Cochrane review of observational",
+      "locator": "section: Eating Problems",
+      "sha256": "4b4f968061d713b2086737e364fb67277951b04a39257eabaf847e9ab44db7db",
+      "source": "exam-cited/Dementia - Advanced dementia NEJM 2015.xml"
+    },
+    "question/mcq-1b29582500d4ee1182853621/option/3@f8cc4ca7f8fb0b022bca5c9269bfdeea510d3bce66d23cfdc177e8a03c6fb7c4": {
+      "firstSix": "Nevertheless a diagnosis of urinary tract",
+      "locator": "section: Infections",
+      "sha256": "c875fddf42f0a97142ead8e770e7cf05932d412c1910c54986b8c0449c42f985",
+      "source": "exam-cited/Dementia - Advanced dementia NEJM 2015.xml"
+    },
+    "question/mcq-1b29582500d4ee1182853621/opening@190f15aa6b5ab0a24a2c7c0d2f7d296cb5c69a6b22df9911565169016035bc5d": {
+      "firstSix": "A 2009 Cochrane review of observational",
+      "locator": "section: Eating Problems",
+      "sha256": "4b4f968061d713b2086737e364fb67277951b04a39257eabaf847e9ab44db7db",
+      "source": "exam-cited/Dementia - Advanced dementia NEJM 2015.xml"
+    },
+    "question/mcq-1b29582500d4ee1182853621/opening@2c1ed3d4a4bc7090ce46d30cd6edc7a95f1329411f75b7a1af3b1aee4fdf7179": {
+      "firstSix": "A 2009 Cochrane review of observational",
+      "locator": "section: Eating Problems",
+      "sha256": "4b4f968061d713b2086737e364fb67277951b04a39257eabaf847e9ab44db7db",
+      "source": "exam-cited/Dementia - Advanced dementia NEJM 2015.xml"
+    },
+    "question/mcq-1b29582500d4ee1182853621/trap@4798aeb9d4dcda555dc38f502b7e3a7cf3ea8028d1fae76ae5a1ad91cda7a734": {
+      "firstSix": "A 2009 Cochrane review of observational",
+      "locator": "section: Eating Problems",
+      "sha256": "4b4f968061d713b2086737e364fb67277951b04a39257eabaf847e9ab44db7db",
+      "source": "exam-cited/Dementia - Advanced dementia NEJM 2015.xml"
+    },
+    "question/mcq-c8e3464276f6f558f1d59f98/option/0@bebdf1d8bd7ce8f014f2a5f70094bd623a0661483d9e00af111d28d562499219": {
+      "firstSix": "In the absence of clear directives",
+      "locator": "section: APPROACH TO DECISION MAKING",
+      "sha256": "b2af0d9184432b59865ec136bf7a2922cd17046de8969f7a899973e261adf6c6",
+      "source": "exam-cited/Dementia - Advanced dementia NEJM 2015.xml"
+    },
+    "question/mcq-c8e3464276f6f558f1d59f98/option/1@cc956cc6ece82909f3585f0a6039d92d451b72e448b685e901e4a0b162751c41": {
+      "firstSix": "Providers should also counsel proxies about",
+      "locator": "section: APPROACH TO DECISION MAKING",
+      "sha256": "66dfbb6a006807cac42891eec8811b61f06c059f2f372cecec200ac3678b180e",
+      "source": "exam-cited/Dementia - Advanced dementia NEJM 2015.xml"
+    },
+    "question/mcq-c8e3464276f6f558f1d59f98/option/2@f7a593fd956bc52416c7a57dbef5d38906a853d956eaac2b1f11e99cbd285657": {
+      "firstSix": "A randomized trial involving 256 residents",
+      "locator": "section: Eating Problems",
+      "sha256": "09775d0220ef0e772d740233fe79008f19215702f3113df52bda2812f4d0c102",
+      "source": "exam-cited/Dementia - Advanced dementia NEJM 2015.xml"
+    },
+    "question/mcq-c8e3464276f6f558f1d59f98/option/3@09de08d347341b9e3328e54ae083bc754114a9bde4e8847b900989dd342d1080": {
+      "firstSix": "After the provider has explained the",
+      "locator": "section: APPROACH TO DECISION MAKING",
+      "sha256": "b29a69e78a88c0c34743acee29323e1b7f4a3db3e0d3efdf5b770211bb62ae0d",
+      "source": "exam-cited/Dementia - Advanced dementia NEJM 2015.xml"
+    },
+    "question/mcq-c8e3464276f6f558f1d59f98/opening@b5f4f8ade61f9492990320660118d4ae35a6a051ebf3edb8f2b507f9403f716e": {
+      "firstSix": "In the absence of clear directives",
+      "locator": "section: APPROACH TO DECISION MAKING",
+      "sha256": "b2af0d9184432b59865ec136bf7a2922cd17046de8969f7a899973e261adf6c6",
+      "source": "exam-cited/Dementia - Advanced dementia NEJM 2015.xml"
+    },
+    "question/mcq-c8e3464276f6f558f1d59f98/opening@81903fd3e6bac5f94a583cf0cf4d8c2f0ca7f057a438ca084d0e960d3e167168": {
+      "firstSix": "After the provider has explained the",
+      "locator": "section: APPROACH TO DECISION MAKING",
+      "sha256": "b29a69e78a88c0c34743acee29323e1b7f4a3db3e0d3efdf5b770211bb62ae0d",
+      "source": "exam-cited/Dementia - Advanced dementia NEJM 2015.xml"
+    },
+    "question/mcq-c8e3464276f6f558f1d59f98/trap@0bc06c7df87998046f802e30dd76b24465bb7b16a4acc65572f573c894991416": {
+      "firstSix": "A randomized trial involving 256 residents",
+      "locator": "section: Eating Problems",
+      "sha256": "09775d0220ef0e772d740233fe79008f19215702f3113df52bda2812f4d0c102",
+      "source": "exam-cited/Dementia - Advanced dementia NEJM 2015.xml"
+    },
+    "question/mcq-f64dabba6322ececa983c15f/option/0@0a278982b7f5703a77a7c028d6229eadbdc1d9e05197d60d55235f31ddc84214": {
+      "firstSix": "For prostate cancer 1 055 men",
+      "locator": "PDF p. 2",
+      "sha256": "d10f95f65e89abc3e4083391ee4edf9d016ec68a81d1355856ffc164a9202e94",
+      "source": "exam-cited/Medications - Choosing Wisely AGS 2014.pdf"
+    },
+    "question/mcq-f64dabba6322ececa983c15f/option/1@997b8c2b4916f3bc064ff93d7a8ee9a1b2a3c7aac4e660eeaedbb4c0ec06b320": {
+      "firstSix": "For breast and colorectal cancer 1",
+      "locator": "PDF p. 2",
+      "sha256": "e43d0a98a7b7a5da58256b779cb3fc0e3be3992576578e28279be1b516cdd61c",
+      "source": "exam-cited/Medications - Choosing Wisely AGS 2014.pdf"
+    },
+    "question/mcq-f64dabba6322ececa983c15f/option/2@798ac612ae2781a2d1387d7c44b078fc4c42bc73cea07e2e8fab2168bbd660e7": {
+      "firstSix": "For prostate cancer 1 055 men",
+      "locator": "PDF p. 2",
+      "sha256": "d10f95f65e89abc3e4083391ee4edf9d016ec68a81d1355856ffc164a9202e94",
+      "source": "exam-cited/Medications - Choosing Wisely AGS 2014.pdf"
+    },
+    "question/mcq-f64dabba6322ececa983c15f/option/3@4a7eb5794ab632ad5f0c495f11790dff4000332216be4b12d1daf4a4ed999bad": {
+      "firstSix": "For prostate cancer 1 055 men",
+      "locator": "PDF p. 2",
+      "sha256": "d10f95f65e89abc3e4083391ee4edf9d016ec68a81d1355856ffc164a9202e94",
+      "source": "exam-cited/Medications - Choosing Wisely AGS 2014.pdf"
+    },
+    "question/mcq-f64dabba6322ececa983c15f/option/3@926981ffe079b060e2bc1ab21d5db385a3ce2d7a15958efdfc46e120799dc3b6": {
+      "firstSix": "For breast and colorectal cancer 1",
+      "locator": "PDF p. 2",
+      "sha256": "e43d0a98a7b7a5da58256b779cb3fc0e3be3992576578e28279be1b516cdd61c",
+      "source": "exam-cited/Medications - Choosing Wisely AGS 2014.pdf"
+    },
+    "question/mcq-f64dabba6322ececa983c15f/opening@771010574f58a03f5694008a261542c88751d9797926bf1f6165ccd466a83ff5": {
+      "firstSix": "For prostate cancer 1 055 men",
+      "locator": "PDF p. 2",
+      "sha256": "d10f95f65e89abc3e4083391ee4edf9d016ec68a81d1355856ffc164a9202e94",
+      "source": "exam-cited/Medications - Choosing Wisely AGS 2014.pdf"
+    },
+    "question/mcq-f64dabba6322ececa983c15f/opening@828c40f988dab8eedb25b4fd1bdd18b1ca47df3789cb49322bc734c822bb2381": {
+      "firstSix": "For breast and colorectal cancer 1",
+      "locator": "PDF p. 2",
+      "sha256": "e43d0a98a7b7a5da58256b779cb3fc0e3be3992576578e28279be1b516cdd61c",
+      "source": "exam-cited/Medications - Choosing Wisely AGS 2014.pdf"
+    },
+    "question/mcq-f64dabba6322ececa983c15f/trap@ed34cc58e567565d2e060273eca560337dc5233fee249db94987705747dddfeb": {
+      "firstSix": "For prostate cancer 1 055 men",
+      "locator": "PDF p. 2",
+      "sha256": "d10f95f65e89abc3e4083391ee4edf9d016ec68a81d1355856ffc164a9202e94",
+      "source": "exam-cited/Medications - Choosing Wisely AGS 2014.pdf"
+    },
+    "question/mcq-f2b2f0b759bc2f35930412a8/option/0@ca4e1a8aa3f2212b649ff1b691b3e8edfd1cf09c341d61cf751d724b50d3d328": {
+      "firstSix": "In patients who take megestrol acetate",
+      "locator": "PDF p. 2",
+      "sha256": "8bac35d015b920ed6548bb77cda29f20ec343997626bf0c2a2fffa4ccd9fa988",
+      "source": "exam-cited/Medications - Choosing Wisely AGS 2014.pdf"
+    },
+    "question/mcq-f2b2f0b759bc2f35930412a8/option/1@3ae4e1e012adcc18d0643105702ca56c4f90258b3d682ef9722616c20de93a29": {
+      "firstSix": "In patients who take megestrol acetate",
+      "locator": "PDF p. 2",
+      "sha256": "8bac35d015b920ed6548bb77cda29f20ec343997626bf0c2a2fffa4ccd9fa988",
+      "source": "exam-cited/Medications - Choosing Wisely AGS 2014.pdf"
+    },
+    "question/mcq-f2b2f0b759bc2f35930412a8/option/2@20259ccac215fc6c769c4a4a8f89aa0a9e9db8eb0cf41ebd2f9226b7a0d42603": {
+      "firstSix": "Use of megestrol acetate results in",
+      "locator": "PDF p. 2",
+      "sha256": "9a162d81ae420516b1ecdd6b6bd82bed4ca914f35423ba94613d95a2adfc3d61",
+      "source": "exam-cited/Medications - Choosing Wisely AGS 2014.pdf"
+    },
+    "question/mcq-f2b2f0b759bc2f35930412a8/option/3@c4d625e35f606b57963669d09b18a74d2da360b283c52f2b78fb3adc9b44916b": {
+      "firstSix": "Mirtazapine is likely to cause weight",
+      "locator": "PDF p. 2",
+      "sha256": "c49e406949f1b35ce253ef5859de2cbfd28448db55b408c878fdcd16e27ff686",
+      "source": "exam-cited/Medications - Choosing Wisely AGS 2014.pdf"
+    },
+    "question/mcq-f2b2f0b759bc2f35930412a8/opening@38045649e9197f0aba2fbce1a6c695903d2cefd261121a62e5b4d0df555d9890": {
+      "firstSix": "In patients who take megestrol acetate",
+      "locator": "PDF p. 2",
+      "sha256": "8bac35d015b920ed6548bb77cda29f20ec343997626bf0c2a2fffa4ccd9fa988",
+      "source": "exam-cited/Medications - Choosing Wisely AGS 2014.pdf"
+    },
+    "question/mcq-f2b2f0b759bc2f35930412a8/trap@d37104d45877ff91aea679799eb7b58c763dd406ab762fcad9f1b305e8c67e15": {
+      "firstSix": "In patients who take megestrol acetate",
+      "locator": "PDF p. 2",
+      "sha256": "8bac35d015b920ed6548bb77cda29f20ec343997626bf0c2a2fffa4ccd9fa988",
+      "source": "exam-cited/Medications - Choosing Wisely AGS 2014.pdf"
+    },
+    "question/mcq-1fb3a71cd2f59f040167dcde/option/0@9402d372d0f5665f7d8496ab7623fb30148e5719fece44406052a0ff42bf5e6d": {
+      "firstSix": "Specifically 10 sequential 5mL teaspoons was",
+      "locator": "PDF p. 9",
+      "sha256": "f82b9cbe7f2781d1168cf9a854b3726a713f01e18a6275609a59e38930386b27",
+      "source": "exam-cited/Stroke rehab handbook 2020 - 6 Medical complications.pdf"
+    },
+    "question/mcq-1fb3a71cd2f59f040167dcde/option/0@412293c7b3723888ccb0265d0797f319a9fbc241550ab2bbad5db0a3379c7bd3": {
+      "firstSix": "Some of these methods use clinical",
+      "locator": "PDF p. 9",
+      "sha256": "e800479560deebca1b8c9bf26e5e136893ca0311fb7473996520851c26a5e956",
+      "source": "exam-cited/Stroke rehab handbook 2020 - 6 Medical complications.pdf"
+    },
+    "question/mcq-1fb3a71cd2f59f040167dcde/option/1@49cfd4c1199ac0dbee6fa3d0bc910a8a2b2fb555cbd1af22089d44f45929d097": {
+      "firstSix": "Specifically 10 sequential 5mL teaspoons was",
+      "locator": "PDF p. 9",
+      "sha256": "f82b9cbe7f2781d1168cf9a854b3726a713f01e18a6275609a59e38930386b27",
+      "source": "exam-cited/Stroke rehab handbook 2020 - 6 Medical complications.pdf"
+    },
+    "question/mcq-1fb3a71cd2f59f040167dcde/option/1@3e690dfb4b949b2dbb6b9b36e7970b9df2310e779e6ecb7e001e76f6ff205d98": {
+      "firstSix": "While the WST is the major",
+      "locator": "PDF p. 9",
+      "sha256": "529ff2ac42c5b1a00c7b8577c9996b39202e74eaefd2f13cfe1b04c7bbe04506",
+      "source": "exam-cited/Stroke rehab handbook 2020 - 6 Medical complications.pdf"
+    },
+    "question/mcq-1fb3a71cd2f59f040167dcde/option/2@4ed431f0b287861a08f0d3039e32b7842dedf66ab5ef927e866ed389b1b283a9": {
+      "firstSix": "This study found a sensitivity of",
+      "locator": "PDF p. 9",
+      "sha256": "eda3b0841a6fba133f52dc4764810128301be51fc58ff62b182abe23285400f9",
+      "source": "exam-cited/Stroke rehab handbook 2020 - 6 Medical complications.pdf"
+    },
+    "question/mcq-1fb3a71cd2f59f040167dcde/option/2@cd2af8eec911bf8540e5fcf2b4ae07554df5577a2650947f42014abc8dfa222b": {
+      "firstSix": "While the WST is the major",
+      "locator": "PDF p. 9",
+      "sha256": "529ff2ac42c5b1a00c7b8577c9996b39202e74eaefd2f13cfe1b04c7bbe04506",
+      "source": "exam-cited/Stroke rehab handbook 2020 - 6 Medical complications.pdf"
+    },
+    "question/mcq-1fb3a71cd2f59f040167dcde/option/3@d1daadb62ad66744d52e900fab0c164d6aa9b54c32f2431ca37bc84ec45345be": {
+      "firstSix": "Specifically 10 sequential 5mL teaspoons was",
+      "locator": "PDF p. 9",
+      "sha256": "f82b9cbe7f2781d1168cf9a854b3726a713f01e18a6275609a59e38930386b27",
+      "source": "exam-cited/Stroke rehab handbook 2020 - 6 Medical complications.pdf"
+    },
+    "question/mcq-1fb3a71cd2f59f040167dcde/option/3@dc54c58209be09264164e5a414cc3113b1c908fd1b1139c433c5f8b5b2840d05": {
+      "firstSix": "While the WST is the major",
+      "locator": "PDF p. 9",
+      "sha256": "529ff2ac42c5b1a00c7b8577c9996b39202e74eaefd2f13cfe1b04c7bbe04506",
+      "source": "exam-cited/Stroke rehab handbook 2020 - 6 Medical complications.pdf"
+    },
+    "question/mcq-1fb3a71cd2f59f040167dcde/opening@4afa5ea522b84d918660c1621033adc94c9084df0adb34169c44691de5e87cc2": {
+      "firstSix": "Specifically 10 sequential 5mL teaspoons was",
+      "locator": "PDF p. 9",
+      "sha256": "f82b9cbe7f2781d1168cf9a854b3726a713f01e18a6275609a59e38930386b27",
+      "source": "exam-cited/Stroke rehab handbook 2020 - 6 Medical complications.pdf"
+    },
+    "question/mcq-1fb3a71cd2f59f040167dcde/opening@22eb5e3c1714db01b4698a30bb6ed5e9ccd20c8840c649583f773a0244686144": {
+      "firstSix": "While the WST is the major",
+      "locator": "PDF p. 9",
+      "sha256": "529ff2ac42c5b1a00c7b8577c9996b39202e74eaefd2f13cfe1b04c7bbe04506",
+      "source": "exam-cited/Stroke rehab handbook 2020 - 6 Medical complications.pdf"
+    },
+    "question/mcq-1fb3a71cd2f59f040167dcde/trap@2db11960d0bafccbff3e0654b3cf8bc6ae11cfce493e21069b7cf4f382cc5c0b": {
+      "firstSix": "Specifically 10 sequential 5mL teaspoons was",
+      "locator": "PDF p. 9",
+      "sha256": "f82b9cbe7f2781d1168cf9a854b3726a713f01e18a6275609a59e38930386b27",
+      "source": "exam-cited/Stroke rehab handbook 2020 - 6 Medical complications.pdf"
+    },
+    "question/mcq-406083880d7d78343ad5f96b/option/0@1a230436e054754c989d604d298762f15ba704a09253755bdf806dc72b406b9a": {
+      "firstSix": "Event Lecanemab N 898 Placebo N",
+      "locator": "PDF p. 10",
+      "sha256": "064be07e6fc073526e12b6954a5bea03280a53a9ffde4ed77bc8a6183ef5db6f",
+      "source": "exam-cited/Dementia - Lecanemab trial NEJM 2023.pdf"
+    },
+    "question/mcq-406083880d7d78343ad5f96b/option/1@6cd73703a363998a1f4684cf6849f8cdad393425a0b208b8e0f6703a080515f8": {
+      "firstSix": "Event Lecanemab N 898 Placebo N",
+      "locator": "PDF p. 10",
+      "sha256": "064be07e6fc073526e12b6954a5bea03280a53a9ffde4ed77bc8a6183ef5db6f",
+      "source": "exam-cited/Dementia - Lecanemab trial NEJM 2023.pdf"
+    },
+    "question/mcq-406083880d7d78343ad5f96b/option/2@679f9d908558268776b323f0d3ce5e3c81b8e173b3fa301c607ecbcb58a26174": {
+      "firstSix": "Event Lecanemab N 898 Placebo N",
+      "locator": "PDF p. 10",
+      "sha256": "064be07e6fc073526e12b6954a5bea03280a53a9ffde4ed77bc8a6183ef5db6f",
+      "source": "exam-cited/Dementia - Lecanemab trial NEJM 2023.pdf"
+    },
+    "question/mcq-406083880d7d78343ad5f96b/option/3@2219e6855b5b44107c8d8d37c4c3530b0baa14d09eb1bd16107e65a6da7ca00f": {
+      "firstSix": "The incidence of isolated symptomatic ARIA-H",
+      "locator": "PDF p. 9",
+      "sha256": "5c2570a4a865773bc3a5be40c84370b15b727803cd3196da964eaa87b1ba08bc",
+      "source": "exam-cited/Dementia - Lecanemab trial NEJM 2023.pdf"
+    },
+    "question/mcq-406083880d7d78343ad5f96b/option/3@2bdd49c511f0a16d10c32627ff973e1a0a1f38056d1880e4a0ce4b42a6d90014": {
+      "firstSix": "Symptomatic ARIA-H concurrent with ARIA-E were",
+      "locator": "PDF p. 11",
+      "sha256": "faaeff78517e610e2647589be4c8ca149061b24516a7a620c915140eeb5189b7",
+      "source": "exam-cited/Dementia - Lecanemab trial NEJM 2023.pdf"
+    },
+    "question/mcq-406083880d7d78343ad5f96b/opening@ec75105b5e9c15c80a15ec3ad6fc44b7ae44b76f2ded5fc88e81d74169652019": {
+      "firstSix": "Symptomatic ARIA-H concurrent with ARIA-E were",
+      "locator": "PDF p. 11",
+      "sha256": "faaeff78517e610e2647589be4c8ca149061b24516a7a620c915140eeb5189b7",
+      "source": "exam-cited/Dementia - Lecanemab trial NEJM 2023.pdf"
+    },
+    "question/mcq-406083880d7d78343ad5f96b/opening@46c7122712bd5be71b1799f2216b7c3de1f68c079d22a86b654379ad1d7f50f1": {
+      "firstSix": "Event Lecanemab N 898 Placebo N",
+      "locator": "PDF p. 10",
+      "sha256": "064be07e6fc073526e12b6954a5bea03280a53a9ffde4ed77bc8a6183ef5db6f",
+      "source": "exam-cited/Dementia - Lecanemab trial NEJM 2023.pdf"
+    },
+    "question/mcq-406083880d7d78343ad5f96b/trap@dc61329ccbc301043fbebd29b957d616ac1dc3f60aafb3efeee9fb33e3c0e7b8": {
+      "firstSix": "Event Lecanemab N 898 Placebo N",
+      "locator": "PDF p. 10",
+      "sha256": "064be07e6fc073526e12b6954a5bea03280a53a9ffde4ed77bc8a6183ef5db6f",
+      "source": "exam-cited/Dementia - Lecanemab trial NEJM 2023.pdf"
+    },
+    "question/mcq-1024c2144bd4a147b802716b/option/0@a17c1bf0f1822f22d26d9a279aafd4298f53ebb92681a498a43a41b8d2c224d8": {
+      "firstSix": "The adjusted mean change from baseline",
+      "locator": "PDF p. 7",
+      "sha256": "26a48c0389c0eba6f572fefd1a2dd60aa67dc6482e8696d49623e1c4d8dca809",
+      "source": "exam-cited/Dementia - Lecanemab trial NEJM 2023.pdf"
+    },
+    "question/mcq-1024c2144bd4a147b802716b/option/1@44b1ad50a12ccd12601b204aa736242cacd0f010373bed4ba60393fee2db122b": {
+      "firstSix": "Lecanemab has high selectivity for soluble",
+      "locator": "PDF p. 9",
+      "sha256": "942a7870ee0b83c4810836b2f1e2cf66d06c1287d6d02a218ae6d71a5a27dc15",
+      "source": "exam-cited/Dementia - Lecanemab trial NEJM 2023.pdf"
+    },
+    "question/mcq-1024c2144bd4a147b802716b/option/1@1e6cb557b271189092a86f9187f3acab0bc4e728b10f3127d75730c4c3b35833": {
+      "firstSix": "End Point Lecanemab N 859 Placebo",
+      "locator": "PDF p. 8",
+      "sha256": "58a505fc4ef6a609a0509214fc5a7e8d9255491fd40d3adedfee8497ea650fb4",
+      "source": "exam-cited/Dementia - Lecanemab trial NEJM 2023.pdf"
+    },
+    "question/mcq-1024c2144bd4a147b802716b/option/2@2ff097aed658f4c36685605b7b9fdb77c4052e974092d02effef374dc45b6202": {
+      "firstSix": "Lecanemab has high selectivity for soluble",
+      "locator": "PDF p. 9",
+      "sha256": "942a7870ee0b83c4810836b2f1e2cf66d06c1287d6d02a218ae6d71a5a27dc15",
+      "source": "exam-cited/Dementia - Lecanemab trial NEJM 2023.pdf"
+    },
+    "question/mcq-1024c2144bd4a147b802716b/option/2@a03607df91e2a674aca28426c768cf7f4cb72bd788bac64e64669f3a932ca08e": {
+      "firstSix": "End Point Lecanemab N 859 Placebo",
+      "locator": "PDF p. 8",
+      "sha256": "58a505fc4ef6a609a0509214fc5a7e8d9255491fd40d3adedfee8497ea650fb4",
+      "source": "exam-cited/Dementia - Lecanemab trial NEJM 2023.pdf"
+    },
+    "question/mcq-1024c2144bd4a147b802716b/option/3@e03374066a210bcb111943575e3c37967026618bbebf92bdca6b9e66d63d80c3": {
+      "firstSix": "Lecanemab has high selectivity for soluble",
+      "locator": "PDF p. 9",
+      "sha256": "942a7870ee0b83c4810836b2f1e2cf66d06c1287d6d02a218ae6d71a5a27dc15",
+      "source": "exam-cited/Dementia - Lecanemab trial NEJM 2023.pdf"
+    },
+    "question/mcq-1024c2144bd4a147b802716b/opening@41b85e01b59a380899d6158ed1cb1e8c4a1c356ed9b18f52ecbb1850795a112d": {
+      "firstSix": "Lecanemab has high selectivity for soluble",
+      "locator": "PDF p. 9",
+      "sha256": "942a7870ee0b83c4810836b2f1e2cf66d06c1287d6d02a218ae6d71a5a27dc15",
+      "source": "exam-cited/Dementia - Lecanemab trial NEJM 2023.pdf"
+    },
+    "question/mcq-1024c2144bd4a147b802716b/opening@afdc4a8e86a831a27c3834295802d67c7fa3d800049abe7a9b4c59b4865b6456": {
+      "firstSix": "End Point Lecanemab N 859 Placebo",
+      "locator": "PDF p. 8",
+      "sha256": "58a505fc4ef6a609a0509214fc5a7e8d9255491fd40d3adedfee8497ea650fb4",
+      "source": "exam-cited/Dementia - Lecanemab trial NEJM 2023.pdf"
+    },
+    "question/mcq-1024c2144bd4a147b802716b/trap@6aa99b865763a8c8f2a47841dc4fecffbc398f96d690ced79ba454fd6967dcd3": {
+      "firstSix": "The adjusted mean change from baseline",
+      "locator": "PDF p. 7",
+      "sha256": "26a48c0389c0eba6f572fefd1a2dd60aa67dc6482e8696d49623e1c4d8dca809",
+      "source": "exam-cited/Dementia - Lecanemab trial NEJM 2023.pdf"
+    },
+    "question/mcq-762a15507d39a77c3ab01c33/option/0@78c22c810f4c2fecc8912b6adf0a3b5587626b4cdd3c3cd00b1e52e3c257927d": {
+      "firstSix": "A total of 56 of the",
+      "locator": "PDF p. 9",
+      "sha256": "65f9c81fdd8e68bc37d341ab974cae951f4bd9a44c9645037a477238b3503671",
+      "source": "exam-cited/Dementia - Lecanemab trial NEJM 2023.pdf"
+    },
+    "question/mcq-762a15507d39a77c3ab01c33/option/0@a7df30bb34180bf12cb1f09e54124f9956b3a8526f98f3cb87820d0dbff9b45d": {
+      "firstSix": "Of those who took preventative medications",
+      "locator": "PDF p. 9",
+      "sha256": "9ffc5d6a2fb258813faa0261421d7882813e7c03c8d6bcc61c232b6b980b8a0a",
+      "source": "exam-cited/Dementia - Lecanemab trial NEJM 2023.pdf"
+    },
+    "question/mcq-762a15507d39a77c3ab01c33/option/1@a3e3316be2be6a3d2b5de05fc6f4d18f17662bc34a8e5e6d26f09340b6d56598": {
+      "firstSix": "Of those who took preventative medications",
+      "locator": "PDF p. 9",
+      "sha256": "9ffc5d6a2fb258813faa0261421d7882813e7c03c8d6bcc61c232b6b980b8a0a",
+      "source": "exam-cited/Dementia - Lecanemab trial NEJM 2023.pdf"
+    },
+    "question/mcq-762a15507d39a77c3ab01c33/option/2@5d654951c252845e2ab6bb4701827ba16833203d8defa9699806c1def0ddbe09": {
+      "firstSix": "The most common adverse events affecting",
+      "locator": "PDF p. 9",
+      "sha256": "3673bb77dfdf2883e8c74945294ca27acfbe3b22a21451cab85a50f0d08ac9f6",
+      "source": "exam-cited/Dementia - Lecanemab trial NEJM 2023.pdf"
+    },
+    "question/mcq-762a15507d39a77c3ab01c33/option/3@f93361e0c81c542ba5e87e5113a559ba5143ad64eabe94c7881e32b74332abaf": {
+      "firstSix": "Infusionrelated reactions were largely mild to",
+      "locator": "PDF p. 9",
+      "sha256": "6bb48e07fed7df96995f7168c1e50d50bc324546a4bc68df79d9cd062e37c877",
+      "source": "exam-cited/Dementia - Lecanemab trial NEJM 2023.pdf"
+    },
+    "question/mcq-762a15507d39a77c3ab01c33/opening@5172db156b30cfa831eae516f7e329516f179a54baa49758f165115ec46ae4a2": {
+      "firstSix": "Of those who took preventative medications",
+      "locator": "PDF p. 9",
+      "sha256": "9ffc5d6a2fb258813faa0261421d7882813e7c03c8d6bcc61c232b6b980b8a0a",
+      "source": "exam-cited/Dementia - Lecanemab trial NEJM 2023.pdf"
+    },
+    "question/mcq-762a15507d39a77c3ab01c33/trap@12d3b97b3e617abe0af3a4fd52325e9b055bce919d3aea4d189e43ec78a2ad66": {
+      "firstSix": "The most common adverse events affecting",
+      "locator": "PDF p. 9",
+      "sha256": "3673bb77dfdf2883e8c74945294ca27acfbe3b22a21451cab85a50f0d08ac9f6",
+      "source": "exam-cited/Dementia - Lecanemab trial NEJM 2023.pdf"
+    },
+    "question/mcq-ded2cf582b13dbcd1f961240/option/0@2cebd3f03156e5ae4115624a212154a097673b2b15fad48777092c366c9f9a7b": {
+      "firstSix": "Participants who received citalopram showed significant",
+      "locator": "section: RESULTS",
+      "sha256": "fbb0d520a5e49d5a18c9927c305849a1bf0f81207e4329ae360fc7cb2e22146b",
+      "source": "guidelines/PubMed-24549548-Porsteinsson-2014-JAMA-CitAD-citalopram-agitation-abstract.txt"
+    },
+    "question/mcq-ded2cf582b13dbcd1f961240/option/1@eeaf68ab31268ef98ae1508f64cf1bec836e571752aa1547fa15c330e1f5f837": {
+      "firstSix": "Participants who received citalopram showed significant",
+      "locator": "section: RESULTS",
+      "sha256": "fbb0d520a5e49d5a18c9927c305849a1bf0f81207e4329ae360fc7cb2e22146b",
+      "source": "guidelines/PubMed-24549548-Porsteinsson-2014-JAMA-CitAD-citalopram-agitation-abstract.txt"
+    },
+    "question/mcq-ded2cf582b13dbcd1f961240/option/2@7844f71df5777c9ddb833fa5b7bc9dd555c060806909229d3b51a1b568c932d2": {
+      "firstSix": "Participants who received citalopram showed significant",
+      "locator": "section: RESULTS",
+      "sha256": "fbb0d520a5e49d5a18c9927c305849a1bf0f81207e4329ae360fc7cb2e22146b",
+      "source": "guidelines/PubMed-24549548-Porsteinsson-2014-JAMA-CitAD-citalopram-agitation-abstract.txt"
+    },
+    "question/mcq-ded2cf582b13dbcd1f961240/option/3@095bed2d5d72e2caa9600739f779242326dbf192baef56753f823a7cd4ee3f51": {
+      "firstSix": "Results from the mADCS-CGIC showed 40",
+      "locator": "section: RESULTS",
+      "sha256": "e980e6df107c1adc82986b7e295086cd1a9599492174d95e65f93fcb16d7f512",
+      "source": "guidelines/PubMed-24549548-Porsteinsson-2014-JAMA-CitAD-citalopram-agitation-abstract.txt"
+    },
+    "question/mcq-ded2cf582b13dbcd1f961240/opening@97165822b09768463772ce7104aeaeae4b308d5abb944b92f705b172e8595e9a": {
+      "firstSix": "Results from the mADCS-CGIC showed 40",
+      "locator": "section: RESULTS",
+      "sha256": "e980e6df107c1adc82986b7e295086cd1a9599492174d95e65f93fcb16d7f512",
+      "source": "guidelines/PubMed-24549548-Porsteinsson-2014-JAMA-CitAD-citalopram-agitation-abstract.txt"
+    },
+    "question/mcq-ded2cf582b13dbcd1f961240/opening@52fa6973ed5a133306199b655081e5b4ba395d2db84f97b6fbd6736364c4ec22": {
+      "firstSix": "Worsening cognition and QT interval prolongation",
+      "locator": "section: Integrating Pharmacologic Interventions into the Agitation Assessment and Management Algorithm",
+      "sha256": "13bfcc744c7c1a7cdf75a04e26da51b4163fc0ec71dcec120ea4f62bde25a44e",
+      "source": "exam-cited/Dementia - Agitation algorithm IPA 2023.xml"
+    },
+    "question/mcq-ded2cf582b13dbcd1f961240/trap@5b267a17118f26197f0a6000d273d9adb93cc44b2429dfcaaba5526182e0744a": {
+      "firstSix": "Participants who received citalopram showed significant",
+      "locator": "section: RESULTS",
+      "sha256": "fbb0d520a5e49d5a18c9927c305849a1bf0f81207e4329ae360fc7cb2e22146b",
+      "source": "guidelines/PubMed-24549548-Porsteinsson-2014-JAMA-CitAD-citalopram-agitation-abstract.txt"
+    },
+    "question/mcq-ded2cf582b13dbcd1f961240/key-note@a820b0c405965007feca1904e7ccb3947270ab07b7e7a2be7003462add910b4d": {
+      "firstSix": "The Citalopram for Agitation in Alzheimer's",
+      "locator": "p. 929",
+      "sha256": "034febf74ffa99dc6a2bfbb663b7e2f5239d8e66d442c348362e3960c5661361",
+      "source": "Hazzard 8e"
+    },
+    "question/mcq-ded2cf582b13dbcd1f961240/key-note@9523866f0f9788144250c317cf0e7bab1740b497eb26f2ed6a29c9b62e3cfeab": {
+      "firstSix": "Participants who received citalopram showed significant",
+      "locator": "section: RESULTS",
+      "sha256": "fbb0d520a5e49d5a18c9927c305849a1bf0f81207e4329ae360fc7cb2e22146b",
+      "source": "guidelines/PubMed-24549548-Porsteinsson-2014-JAMA-CitAD-citalopram-agitation-abstract.txt"
+    },
+    "question/mcq-6a6bf921cbde78a163d8fa73/option/0@d37d690f3ac5ce96f5ca7d3ad393da54090e585f85bc942b807b82c9423e04f4": {
+      "firstSix": "Somnolence was reported in 4.2 of",
+      "locator": "section: RESULTS",
+      "sha256": "c7b278a97f53769d245c639a3eb6a9ae765d0b2c3b570f562e7a969584b0e956",
+      "source": "guidelines/PubMed-31944580-Herring-2020-suvorexant-AD-insomnia-abstract.xml"
+    },
+    "question/mcq-6a6bf921cbde78a163d8fa73/option/1@74bc53bd04f172292643f1597934c27e50bbff0f3f90503653d5e34b24c39082": {
+      "firstSix": "Somnolence was reported in 4.2 of",
+      "locator": "section: RESULTS",
+      "sha256": "c7b278a97f53769d245c639a3eb6a9ae765d0b2c3b570f562e7a969584b0e956",
+      "source": "guidelines/PubMed-31944580-Herring-2020-suvorexant-AD-insomnia-abstract.xml"
+    },
+    "question/mcq-6a6bf921cbde78a163d8fa73/option/2@5752052739b72d812ee547ca1d8689aa1df37dc0f81d39c915d1156c7076788e": {
+      "firstSix": "At week 4 the model-based least",
+      "locator": "section: RESULTS",
+      "sha256": "1b4edd28ca1baea49af3249f5be4a8f1fd44a50a6facde87fa1ce316876219d8",
+      "source": "guidelines/PubMed-31944580-Herring-2020-suvorexant-AD-insomnia-abstract.xml"
+    },
+    "question/mcq-6a6bf921cbde78a163d8fa73/option/2@4c37d0c3847ab8e46885f61b2b3ef5aed2c4c4267ccfd919bf46bd27edcccc29": {
+      "firstSix": "Somnolence was reported in 4.2 of",
+      "locator": "section: RESULTS",
+      "sha256": "c7b278a97f53769d245c639a3eb6a9ae765d0b2c3b570f562e7a969584b0e956",
+      "source": "guidelines/PubMed-31944580-Herring-2020-suvorexant-AD-insomnia-abstract.xml"
+    },
+    "question/mcq-6a6bf921cbde78a163d8fa73/option/3@4e3205a487aef61c884fc4c6179e43bfe0abc4b022ed675c0a01cd8c91bfc934": {
+      "firstSix": "Somnolence was reported in 4.2 of",
+      "locator": "section: RESULTS",
+      "sha256": "c7b278a97f53769d245c639a3eb6a9ae765d0b2c3b570f562e7a969584b0e956",
+      "source": "guidelines/PubMed-31944580-Herring-2020-suvorexant-AD-insomnia-abstract.xml"
+    },
+    "question/mcq-6a6bf921cbde78a163d8fa73/opening@6a495f9ee07e81122f4b408de55c651f5761c250ffcec0b94fcb39f37f22e7be": {
+      "firstSix": "Dual orexin antagonists are an alternative",
+      "locator": "section: Integrating Pharmacologic Interventions into the Agitation Assessment and Management Algorithm",
+      "sha256": "9df0355a6250c08491b5dd308b28ee5571c544511d6fe807637b11dad8eaaed6",
+      "source": "exam-cited/Dementia - Agitation algorithm IPA 2023.xml"
+    },
+    "question/mcq-6a6bf921cbde78a163d8fa73/opening@dfcd46a4193e4a23874d1e9b1cf5204149555966226a73c18f12dbd483c7a1df": {
+      "firstSix": "Somnolence was reported in 4.2 of",
+      "locator": "section: RESULTS",
+      "sha256": "c7b278a97f53769d245c639a3eb6a9ae765d0b2c3b570f562e7a969584b0e956",
+      "source": "guidelines/PubMed-31944580-Herring-2020-suvorexant-AD-insomnia-abstract.xml"
+    },
+    "question/mcq-6a6bf921cbde78a163d8fa73/trap@d395e58e509e2857c0e20a44f497108ae6947d2e017d1f59116cf9a7741b8fc7": {
+      "firstSix": "Somnolence was reported in 4.2 of",
+      "locator": "section: RESULTS",
+      "sha256": "c7b278a97f53769d245c639a3eb6a9ae765d0b2c3b570f562e7a969584b0e956",
+      "source": "guidelines/PubMed-31944580-Herring-2020-suvorexant-AD-insomnia-abstract.xml"
+    },
+    "question/mcq-7cb5b9fb4ac9f4d4b43ce555/option/0@ee91c034b7a23eef365c2708fd935a1bd0fe722f086c0bf213207ed54e601b76": {
+      "firstSix": "FindingsIn this analysis of 6 randomized",
+      "locator": "section: Key Points",
+      "sha256": "4404beb60e4c5392da8da9b1f38d1555e8a804fcd97f3fdb3048bcde0d7fe564",
+      "source": "exam-cited/Hypertension - Time to benefit of intensive BP 2022 (corrected).xml"
+    },
+    "question/mcq-7cb5b9fb4ac9f4d4b43ce555/option/1@68a0af4a1ce551331644745547505779962ac9b81450f336a5813eb718e6c9c0": {
+      "firstSix": "FindingsIn this analysis of 6 randomized",
+      "locator": "section: Key Points",
+      "sha256": "4404beb60e4c5392da8da9b1f38d1555e8a804fcd97f3fdb3048bcde0d7fe564",
+      "source": "exam-cited/Hypertension - Time to benefit of intensive BP 2022 (corrected).xml"
+    },
+    "question/mcq-7cb5b9fb4ac9f4d4b43ce555/option/2@42b570f4d38cc26182f8a89db7ef42294606fd60ecbae6f37b60bce4616d69a5": {
+      "firstSix": "FindingsIn this analysis of 6 randomized",
+      "locator": "section: Key Points",
+      "sha256": "4404beb60e4c5392da8da9b1f38d1555e8a804fcd97f3fdb3048bcde0d7fe564",
+      "source": "exam-cited/Hypertension - Time to benefit of intensive BP 2022 (corrected).xml"
+    },
+    "question/mcq-7cb5b9fb4ac9f4d4b43ce555/option/3@f3b8859fdb575f142bbac7c65c9b9e56817f778e60efd5bf4c69aac0a79e6d4e": {
+      "firstSix": "FindingsIn this analysis of 6 randomized",
+      "locator": "section: Key Points",
+      "sha256": "4404beb60e4c5392da8da9b1f38d1555e8a804fcd97f3fdb3048bcde0d7fe564",
+      "source": "exam-cited/Hypertension - Time to benefit of intensive BP 2022 (corrected).xml"
+    },
+    "question/mcq-7cb5b9fb4ac9f4d4b43ce555/opening@4505fea6fb864ee3926125795e7573dd8c50cb098c5d20f2b784f0d9cca384b5": {
+      "firstSix": "FindingsIn this analysis of 6 randomized",
+      "locator": "section: Key Points",
+      "sha256": "4404beb60e4c5392da8da9b1f38d1555e8a804fcd97f3fdb3048bcde0d7fe564",
+      "source": "exam-cited/Hypertension - Time to benefit of intensive BP 2022 (corrected).xml"
+    },
+    "question/mcq-7cb5b9fb4ac9f4d4b43ce555/trap@e68183ecab2d74a9c9ca5090ff2f7d33f68b7ea6e07908954fa60320b03df942": {
+      "firstSix": "FindingsIn this analysis of 6 randomized",
+      "locator": "section: Key Points",
+      "sha256": "4404beb60e4c5392da8da9b1f38d1555e8a804fcd97f3fdb3048bcde0d7fe564",
+      "source": "exam-cited/Hypertension - Time to benefit of intensive BP 2022 (corrected).xml"
+    },
+    "question/mcq-ae90f780e91f03da246ffd68/option/0@cd2b4c9c7e4372ccd95305e480a1739f96db3f3c12fe8ed4e0da9fc1e5dac851": {
+      "firstSix": "A gait speed of less than",
+      "locator": "PDF p. 3",
+      "sha256": "84e821c8a70a37a107897a7000dcb18d8c74f59a847f898c3fc5699ef7e519b7",
+      "source": "exam-cited/Rehab - Mobility assessment NEJM 2021.pdf"
+    },
+    "question/mcq-ae90f780e91f03da246ffd68/option/1@1ac31ef91018aa4afa46a413fd0b515f29317b592b804a80e793efb56178ca23": {
+      "firstSix": "Detection and prompt management of gait",
+      "locator": "section: The authors reply:",
+      "sha256": "75933b5ba0e31447dcf292c4c3a55a3618db9d07f36285b07a64d2e017d2c080",
+      "source": "exam-cited/Rehab - Mobility assessment NEJM 2021 (text only).xml"
+    },
+    "question/mcq-ae90f780e91f03da246ffd68/option/2@c462eddf1a41d13b220b95d55db3b16507c75b8039ba138dff064debcdf95dd7": {
+      "firstSix": "Detection and prompt management of gait",
+      "locator": "section: The authors reply:",
+      "sha256": "75933b5ba0e31447dcf292c4c3a55a3618db9d07f36285b07a64d2e017d2c080",
+      "source": "exam-cited/Rehab - Mobility assessment NEJM 2021 (text only).xml"
+    },
+    "question/mcq-ae90f780e91f03da246ffd68/option/3@86b336007ff6c29ce9dcca50d90583d5dfb5e22d7a37b1e29c0d9fed2f979282": {
+      "firstSix": "Detection and prompt management of gait",
+      "locator": "section: The authors reply:",
+      "sha256": "75933b5ba0e31447dcf292c4c3a55a3618db9d07f36285b07a64d2e017d2c080",
+      "source": "exam-cited/Rehab - Mobility assessment NEJM 2021 (text only).xml"
+    },
+    "question/mcq-ae90f780e91f03da246ffd68/opening@11e80d8e6378556811041af2411529f4ad18b767543100fe8c563c2434bf5498": {
+      "firstSix": "A gait speed of less than",
+      "locator": "PDF p. 3",
+      "sha256": "84e821c8a70a37a107897a7000dcb18d8c74f59a847f898c3fc5699ef7e519b7",
+      "source": "exam-cited/Rehab - Mobility assessment NEJM 2021.pdf"
+    },
+    "question/mcq-ae90f780e91f03da246ffd68/opening@6ca685dcb96c36a36ca3d81ea31ba3c4c1f10d8a0f8b602c14174757b72c2a64": {
+      "firstSix": "Detection and prompt management of gait",
+      "locator": "section: The authors reply:",
+      "sha256": "75933b5ba0e31447dcf292c4c3a55a3618db9d07f36285b07a64d2e017d2c080",
+      "source": "exam-cited/Rehab - Mobility assessment NEJM 2021 (text only).xml"
+    },
+    "question/mcq-ae90f780e91f03da246ffd68/trap@5c8ed98a95304b1bb141a3d92639355cdb66ecde120a5cdc6d7f9ffd0873e49d": {
+      "firstSix": "Detection and prompt management of gait",
+      "locator": "section: The authors reply:",
+      "sha256": "75933b5ba0e31447dcf292c4c3a55a3618db9d07f36285b07a64d2e017d2c080",
+      "source": "exam-cited/Rehab - Mobility assessment NEJM 2021 (text only).xml"
+    },
+    "question/mcq-8dc74638def55747d6e44c4a/option/0@a1d05cfd67ba1d1439812f680de76b060d9972dd5e360efb18fbcd303c3694a1": {
+      "firstSix": "n engl j med 385 8",
+      "locator": "PDF p. 2",
+      "sha256": "928ad27644fcd5649706d372f7a7bb8020c945e37a5ad111cad56e492144ca2c",
+      "source": "exam-cited/Rehab - Mobility assessment NEJM 2021.pdf"
+    },
+    "question/mcq-8dc74638def55747d6e44c4a/option/1@bbec0d34938d7b30c7302485ba926ecaee35048267a4aaf94c3ec59794dbdc9b": {
+      "firstSix": "n engl j med 385 8",
+      "locator": "PDF p. 2",
+      "sha256": "928ad27644fcd5649706d372f7a7bb8020c945e37a5ad111cad56e492144ca2c",
+      "source": "exam-cited/Rehab - Mobility assessment NEJM 2021.pdf"
+    },
+    "question/mcq-8dc74638def55747d6e44c4a/option/2@cb1704b00975d26503b0e1555b0a79a4652cf2647e7dbbeb506b6250116b282e": {
+      "firstSix": "n engl j med 385 8",
+      "locator": "PDF p. 2",
+      "sha256": "928ad27644fcd5649706d372f7a7bb8020c945e37a5ad111cad56e492144ca2c",
+      "source": "exam-cited/Rehab - Mobility assessment NEJM 2021.pdf"
+    },
+    "question/mcq-8dc74638def55747d6e44c4a/option/3@b38056b1fe6de25d59bd7404afeb04d093bc3648276e149250eda67ae90b644c": {
+      "firstSix": "n engl j med 385 8",
+      "locator": "PDF p. 2",
+      "sha256": "928ad27644fcd5649706d372f7a7bb8020c945e37a5ad111cad56e492144ca2c",
+      "source": "exam-cited/Rehab - Mobility assessment NEJM 2021.pdf"
+    },
+    "question/mcq-8dc74638def55747d6e44c4a/option/3@866472dda2ff98a2b710490ebb5dae02766639d4f3ddb34dcab05f0f55c6a5e5": {
+      "firstSix": "A gait speed of less than",
+      "locator": "PDF p. 3",
+      "sha256": "84e821c8a70a37a107897a7000dcb18d8c74f59a847f898c3fc5699ef7e519b7",
+      "source": "exam-cited/Rehab - Mobility assessment NEJM 2021.pdf"
+    },
+    "question/mcq-8dc74638def55747d6e44c4a/opening@979e1a60f56a8171303c713251fb5114bda72e241eaf8e229f9816a6e0d0754d": {
+      "firstSix": "A gait speed of less than",
+      "locator": "PDF p. 3",
+      "sha256": "84e821c8a70a37a107897a7000dcb18d8c74f59a847f898c3fc5699ef7e519b7",
+      "source": "exam-cited/Rehab - Mobility assessment NEJM 2021.pdf"
+    },
+    "question/mcq-8dc74638def55747d6e44c4a/opening@0f7e7e6a0a7ff8e3d837b47c813036792b8e096cc05d4ba9266a07619c2a8292": {
+      "firstSix": "n engl j med 385 8",
+      "locator": "PDF p. 2",
+      "sha256": "928ad27644fcd5649706d372f7a7bb8020c945e37a5ad111cad56e492144ca2c",
+      "source": "exam-cited/Rehab - Mobility assessment NEJM 2021.pdf"
+    },
+    "question/mcq-8dc74638def55747d6e44c4a/trap@850a1a947eeffebd6dd649cc0b9b9ce06409fd23db693a1766650c9a77ba41a0": {
+      "firstSix": "A gait speed of less than",
+      "locator": "PDF p. 3",
+      "sha256": "84e821c8a70a37a107897a7000dcb18d8c74f59a847f898c3fc5699ef7e519b7",
+      "source": "exam-cited/Rehab - Mobility assessment NEJM 2021.pdf"
+    },
+    "question/mcq-bf70f6cf8f78e8d03e7eb105/option/0@2e7afd63ea38855a2e1abed2e25519d9894baa8aa49ae390abb74287dabe7482": {
+      "firstSix": "Age yr No of Chair Stands",
+      "locator": "PDF p. 2",
+      "sha256": "a319a784a19f7de446683f1a2647d4f416c4d05091c37a54c8bf5d5da8973999",
+      "source": "exam-cited/Rehab - Mobility assessment NEJM 2021.pdf"
+    },
+    "question/mcq-bf70f6cf8f78e8d03e7eb105/option/1@0c85fdece9817ab37f9060da053d9ca3d950b7efd0e6598233e2dfd358f71b51": {
+      "firstSix": "Age yr No of Chair Stands",
+      "locator": "PDF p. 2",
+      "sha256": "a319a784a19f7de446683f1a2647d4f416c4d05091c37a54c8bf5d5da8973999",
+      "source": "exam-cited/Rehab - Mobility assessment NEJM 2021.pdf"
+    },
+    "question/mcq-bf70f6cf8f78e8d03e7eb105/option/2@0622b83c9f3e35df335791862b5aaa5b7fcf6dc9f31e3fb79dfe909c784b53f1": {
+      "firstSix": "A gait speed of less than",
+      "locator": "PDF p. 3",
+      "sha256": "84e821c8a70a37a107897a7000dcb18d8c74f59a847f898c3fc5699ef7e519b7",
+      "source": "exam-cited/Rehab - Mobility assessment NEJM 2021.pdf"
+    },
+    "question/mcq-bf70f6cf8f78e8d03e7eb105/option/3@d1fa2fcec07278f0eef0ae4b42a267f85cad094f5af58360d7f4a91f9f3c7d70": {
+      "firstSix": "A gait speed of less than",
+      "locator": "PDF p. 3",
+      "sha256": "84e821c8a70a37a107897a7000dcb18d8c74f59a847f898c3fc5699ef7e519b7",
+      "source": "exam-cited/Rehab - Mobility assessment NEJM 2021.pdf"
+    },
+    "question/mcq-bf70f6cf8f78e8d03e7eb105/opening@5a25dbf9ccb1647a30c08bde7f1cd7d59984dfd9bf56e886e41bd1cb5de1b951": {
+      "firstSix": "Age yr No of Chair Stands",
+      "locator": "PDF p. 2",
+      "sha256": "a319a784a19f7de446683f1a2647d4f416c4d05091c37a54c8bf5d5da8973999",
+      "source": "exam-cited/Rehab - Mobility assessment NEJM 2021.pdf"
+    },
+    "question/mcq-bf70f6cf8f78e8d03e7eb105/opening@81b32b7840703ac93bd4fefee6e8dafb32b88466c366b815758619b17b331623": {
+      "firstSix": "A gait speed of less than",
+      "locator": "PDF p. 3",
+      "sha256": "84e821c8a70a37a107897a7000dcb18d8c74f59a847f898c3fc5699ef7e519b7",
+      "source": "exam-cited/Rehab - Mobility assessment NEJM 2021.pdf"
+    },
+    "question/mcq-bf70f6cf8f78e8d03e7eb105/trap@b1f22a3e3141bfc191c577b866f8b87a8676d886ff7705d3b04044be84d0ea33": {
+      "firstSix": "Age yr No of Chair Stands",
+      "locator": "PDF p. 2",
+      "sha256": "a319a784a19f7de446683f1a2647d4f416c4d05091c37a54c8bf5d5da8973999",
+      "source": "exam-cited/Rehab - Mobility assessment NEJM 2021.pdf"
     }
   },
   "corrections": {
