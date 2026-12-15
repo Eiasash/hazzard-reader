@@ -56,7 +56,7 @@ For a file, give its exact relative name under `guidelines/`, `law/`, `law-sourc
 | Duplicate, absurd or giveaway choices, including near-identical severity or timing opposites | `mcq-0e29c83fa4e034cec7a58761` differs only by before or after breakfast. `mcq-03cdb2c0087e37ebed0c89f4` repeats “before assessing suitability”. |
 | Absolutes, a hedge only in the key, or unique grammatical fit | `mcq-03e28da92e27e549e85f18d3` uses “at all”. `mcq-3f99c17a0288f5635d22445f` singles out the key with a hedge. |
 | Longest choice more than 1.5 times the shortest, uniquely longest or most number-packed key | `mcq-0122d91a2660bd30819dca8b` has the longest key. `mcq-08365612ee9cd565c6be52ce` concentrates numbers in the answer. |
-| Convergence of the most repeated clauses in the key | `mcq-00384be657f1e1694df1efb6` warrants a wording-only read. |
+| Reject a key that alone combines the most common values in two or more varying parts of parallel choices. | **Bad** — “Clinical 2, biological B” among “Clinical 3, biological B”, “Clinical 2, biological C” and “Clinical 1, biological B”. **Good** — `mcq-1fb3a71cd2f59f040167dcde` pairs each percentage with a different examination. |
 | Only the key explains itself | `mcq-0af80d9e5951ed14752b3789` gives its own reason after “as”. `mcq-52919ee9b949f047034c8ca0` uses “since”. Compare `mcq-38291965ee27947e59371896`, where every choice gives a reason. |
 | Only distractors use absolutes | In `mcq-075934150905206a93ff7f1d`, “regardless” singles out a wrong answer. The parallel schedules above avoid this cue. |
 
