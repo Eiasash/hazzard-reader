@@ -17844,12 +17844,6 @@
       "sha256": "326545c7b301cacd0da348f399cc78cda16b7c9f0135e0c79093a82e4469659f",
       "source": "Hazzard 8e"
     },
-    "flashcard/ch52-study-recall-13@67575aea831d4dc88d22d07e4941aa2915e059e8423c6cdd99d766fbd57790de": {
-      "firstSix": "Avoid in patients with other serotonergic",
-      "locator": "p. 1061",
-      "sha256": "8c2e6f4a018524bdbb58927a56a6612d4b5e690dd9f1b10c36dca190588113e8",
-      "source": "Hazzard 8e"
-    },
     "flashcard/ch52-study-recall-15@072262031303817b8369119fb81652d74cf886bc0860fb91e64ea94c9c4cb4c4": {
       "firstSix": "Although the overall failure rate at",
       "locator": "p. 789",
@@ -18450,12 +18444,6 @@
       "firstSix": "ONJ is defined as the presence",
       "sha256": "4fc17c38c4e66bf3df0a6239b2140c66976305c738f26f1d4bc47aa24c2a3e8b"
     },
-    "flashcard/ch51-study-recall-14@725bb6da0d49eb7534b1bbefea992deeb26ca3d4bb5f84a1a39bff0166bf0040": {
-      "source": "Hazzard 8e",
-      "locator": "p. 777",
-      "firstSix": "AFFs are stress or insufficiency fractures",
-      "sha256": "ed49cf89869635443d904d0ee1fc9c90a26dc6f512fb721207d09709b88798a5"
-    },
     "flashcard/ch51-study-recall-15@22998516ffa659b67d5c7085db63df90a6969019283a74aef38d25833f4c74f0": {
       "source": "Hazzard 8e",
       "locator": "p. 778",
@@ -18515,12 +18503,6 @@
       "locator": "p. 762",
       "firstSix": "In cortical bone the resorption period",
       "sha256": "279bf3ea0eaf2a690b18e1f30c75877a0819784d8c069737de982db3b2de3ed5"
-    },
-    "flashcard/ch51-study-recall-2@c9309645783da0ca1907281953c71aa744981831a502b59cb8a6c7377a4a4857": {
-      "source": "Hazzard 8e",
-      "locator": "p. 764",
-      "firstSix": "Mature osteoblasts and osteocytes also produce",
-      "sha256": "5ea6b2f708c2068523b8df3ce96fdf522fdfe195a8c94d03bf24c95fbcb6dcad"
     },
     "flashcard/ch51-study-recall-5@71f18d1f39c321b3ab7869d00eb158530cb9f28448d34e2560af8ddb56c63520": {
       "source": "Hazzard 8e",
@@ -19439,12 +19421,6 @@
       "locator": "p. 828",
       "firstSix": "Rollator or 4-wheeled walker Bilateral Allows",
       "sha256": "7c303ab9cf8d2eff46148cf7819d76e84a4cab7bd3fde1b1804e354e7b38988d"
-    },
-    "flashcard/ch55-study-recall-14@44f1f9e67c644b5d70b93e4574f1a4590608305e211594c6f2092220d92ef641": {
-      "source": "exam-cited/Stroke rehab handbook 2020 - 1 Clinical consequences.pdf",
-      "locator": "PDF p. 15",
-      "firstSix": "1.4.2 Apraxias Apraxia is a disorder",
-      "sha256": "3d80a51f6f6b22497f42908d86d2a3a90d255b82b98d821be53ce5ac055f072c"
     },
     "flashcard/ch55-study-recall-6@5379b38fa4ca20a300912738ca1ff71b6f876dd2b5c2bf58afaaace610e2b21d": {
       "source": "Hazzard 8e",
@@ -23827,12 +23803,6 @@
       "firstSix": "Ibandronate 150 mg 3 mg Oral",
       "sha256": "5dec19cec603b531fd5de39a618a3c9ab471982467853fe07f5a71166eb9654d"
     },
-    "study/88s/row/50bb2c1b065e96648e49@670fb4fe57a0f1a9bd11adbaee0e4ff3b261a8d0df1f746489a84c93aab962d4": {
-      "source": "subspecialty/2024b_refs.pdf",
-      "locator": "PDF p. 1",
-      "firstSix": "מס שאלה ספר פרק עמוד טבלה",
-      "sha256": "008ad1c1c9d1cce490cbb1e47afbb4941e1f02846f7cf354dda271ccf1e909bc"
-    },
     "study/89s/row/0f84f5d1cbbe6eb1b1cb@59634cd4876704cab2bc826ddbf8d14042968d8d1757a6b31c1f5de625c40986": {
       "source": "subspecialty/2025_key.pdf",
       "locator": "PDF p. 1",
@@ -23947,12 +23917,6 @@
       "sha256": "da93392bd96e3348f12f7215d0a541dc58600effd84391db49ad3389048328d6",
       "source": "Hazzard 8e"
     },
-    "study/88s/row/50bb2c1b065e96648e49@4aedab95b2a5139a9331d6842513a097c909b4073146a0921508acd8a547ee16": {
-      "firstSix": "Corticosteroids are a useful adjunct to",
-      "locator": "p. 1391",
-      "sha256": "032b131b20ed19f8a039af6cc43c80254ca8106c6e1d80f4c02dc66b61115cf6",
-      "source": "Hazzard 8e"
-    },
     "study/89s/row/0f84f5d1cbbe6eb1b1cb@1da8e9b5fec43017ad10362b6b4cfea46c6cdfb815fe041c4306130a6af2659f": {
       "firstSix": "The latter causes chemical cystitis therefore",
       "locator": "p. 563",
@@ -24025,71 +23989,119 @@
       "sha256": "6ff083992f61f3473d4cf349a1315d48437c71b99cb9e81ff708cf5e49179c84",
       "source": "Harrison 22e"
     },
-    "study/55s/row/80e7bc2c9815f2d70d87@1a017f83c8180effcd9a2e09a1e3d59e17fb73998a90aadc0ee89162fad7f2f4": {
-      "source": "exam-cited/Stroke rehab handbook 2020 - 2 Recovery and organized care.pdf",
-      "locator": "PDF p. 12",
-      "firstSix": "Functional Independence Measure FIM FIM is",
-      "sha256": "a9ab913a9633a8afa593c858aae4893add8e008a19d1689d7e2b3861f5fcdd44"
-    },
-    "study/55s/row/80e7bc2c9815f2d70d87@1f4fbb2af1565feb1f91347e3ed9803a5e9875abfe66bdcd3806dffdeb382332": {
-      "source": "exam-cited/Stroke rehab handbook 2020 - 2 Recovery and organized care.pdf",
-      "locator": "PDF p. 13",
-      "firstSix": "Each item is scored on a",
-      "sha256": "3eb0505b936aecc58d3edebfa60368190d89d9bc29fd581cdde9da5942665d0c"
-    },
-    "study/55s/row/80e7bc2c9815f2d70d87@3081afe2dfa74d6efa571ec0b98d7f93f71a45bfb2e706de5b9baf8733477fc3": {
-      "source": "subspecialty/2026_album.pdf",
-      "locator": "PDF p. 4",
-      "firstSix": "תחתון 3 5 הגיינת סוגרים 3",
-      "sha256": "ceaca30d6b4ed75612113e875053cb8d43397820a1ce8d2388f242b64b70b741"
-    },
-    "study/55s/row/80e7bc2c9815f2d70d87@433ed1f81c046eb1528856ec1feea268807f3ea58c83a3a56a2276829603557d": {
-      "source": "guidelines/CMS-IRF-PAI-Training-Manual-2012-FIM.pdf",
-      "locator": "PDF p. 48",
-      "firstSix": "Start No SCORE 7 No SCORE",
-      "sha256": "898afd2b5ee2cef6e93ed7f665ea783296f3e377b2862d3a9df78155b9cdff7a"
-    },
-    "study/55s/row/80e7bc2c9815f2d70d87@b4a2661a70e217493701abfc15b37f707c9317f6f40af59e40fc6c08336f61cf": {
-      "source": "exam-cited/Stroke rehab handbook 2020 - 2 Recovery and organized care.pdf",
-      "locator": "PDF p. 13",
-      "firstSix": "A simple summed score of 18",
-      "sha256": "359ee7d26c2c2341f9df962e72278facb2d35bf559902600c6b3bf65b62b2d12"
-    },
-    "study/55s/row/80e7bc2c9815f2d70d87@fea7743b46bd871cf1a73ff1e99541cf83248fe08d0c54718c8b07421a18e322": {
-      "source": "subspecialty/2021_paper.pdf",
-      "locator": "PDF p. 23",
-      "firstSix": "בן84 סובל מדמנציה אושפז במחלקת שיקום",
-      "sha256": "b46145f6c064c2706fbac515ab5d290b190322dd97ecc42be385610e07cb7108"
-    },
     "study/108s/sentence/e96a1097a08b6fde9b24@e96a1097a08b6fde9b242902db2ea9b8371ee27befdb468b08ccb6494b9753ca": {
       "firstSix": "אולם רק בקרב בני65 שנים ומעלה",
       "locator": "section: URL",
       "sha256": "f4923040f9537f5f2c78db8a04f0a7b0d8847d142692308006f51dc4e3c57fd7",
       "source": "guidelines/israel/MoH-2026-08-immunization-guide-influenza-vaccines-360-Hebrew.txt"
     },
-    "study/55s/row/80e7bc2c9815f2d70d87@1bea20e1df19b12013976de2b5e0e3d1fb4ba088b59fe53642c324298b21ffd9": {
-      "firstSix": "2021",
-      "locator": "PDF p. 1",
-      "sha256": "1bea20e1df19b12013976de2b5e0e3d1fb4ba088b59fe53642c324298b21ffd9",
-      "source": "subspecialty/2021_key.pdf"
-    },
-    "study/55s/row/80e7bc2c9815f2d70d87@2ac1a8a23d5d729cb714e5048c9ae241123d6e740db0366cb68e6a21c665ae7c": {
-      "firstSix": "Rehabilitation Nursing Vol 36 No 3",
-      "locator": "PDF p. 1",
-      "sha256": "1d4e87ca8919121ace180477a44f12ba99402be116611cebc5fd62231563df6d",
-      "source": "exam-cited/Rehab - FIM in inpatient rehab 2011.pdf"
-    },
-    "study/55s/row/80e7bc2c9815f2d70d87@b1f7662cbb1052686405232bc3d9506b0ba381266b99168f11285c48ab5b41b9": {
-      "firstSix": "2026",
-      "locator": "PDF p. 1",
-      "sha256": "158a323a7ba44870f23d96f1516dd70aa48e9a72db4ebb026b0a89e212a208ab",
-      "source": "subspecialty/2026_key.pdf"
-    },
     "study/H437s/sentence/08ae6ca4e04505e0a079@08ae6ca4e04505e0a0794f6114a9e7c993e0f7e1b6bcf27b7735f44c2e801212": {
       "firstSix": "Stroke or TIA ABCs glucose Obtain",
       "locator": "p. 3429",
       "sha256": "5a97af87d02e6aed105080b7e9c68f943632ddc96960b1bb892cb6b2fa807e85",
       "source": "Harrison 22e"
+    },
+    "flashcard/ch51-study-recall-14@4895c762a4d8ab9076a4eef8482f23fe2cff49b1bf4d2a93f7bd7aa7728a03f9": {
+      "source": "Hazzard 8e",
+      "locator": "p. 776",
+      "firstSix": "The risk of AFF increases with",
+      "sha256": "92e3c27d3318b49697ae3ec18e4ae2f48aaeeb36252539c60bab1483e1e85f1d"
+    },
+    "flashcard/ch51-study-recall-14@63468be4436fb25c48c9de9e7c973715f060b0887ee4b2db1bab1e5452f97021": {
+      "source": "Hazzard 8e",
+      "locator": "p. 777",
+      "firstSix": "Radiographically AFFs are located in the",
+      "sha256": "7a0c757ce97a6820b3bba01bd8606f52ebb9746ae63e98d14ae72edb6b3c8f05"
+    },
+    "flashcard/ch51-study-recall-14@f5dd9973b740396e45417430d0ec5e8493d44cac84e6d81b940c18d245ee280e": {
+      "source": "Hazzard 8e",
+      "locator": "p. 776",
+      "firstSix": "Further investigations with a bone scan",
+      "sha256": "75b50ba8c9eb2d5f3f7e8164f076fa22f51d69daa2387d92fb7dc43cb5189ed3"
+    },
+    "flashcard/ch51-study-recall-2@fe663e5e83689520ad7177d161897e567f47df2f8a7c32ba14b0c785c7e0dcff": {
+      "source": "Hazzard 8e",
+      "locator": "p. 762",
+      "firstSix": "Osteocytes regulate osteoblastogenesis via two major",
+      "sha256": "6ca61c5766a992f35a794eebf411ad4389f9a6b466e19d565c7ef6903d83e676"
+    },
+    "flashcard/ch51-study-recall-2@1436b95076b74ea53340fd35f140a5f6c452757daf25a4859e6902911e01f124": {
+      "source": "Hazzard 8e",
+      "locator": "p. 764",
+      "firstSix": "Mature osteoblasts and osteocytes also produce",
+      "sha256": "5ea6b2f708c2068523b8df3ce96fdf522fdfe195a8c94d03bf24c95fbcb6dcad"
+    },
+    "flashcard/ch52-study-recall-13@5b7f6f8f41b95c0c590f004f75ee3a2781869953b9b3bf44f9ed83ba4f9dff6f": {
+      "firstSix": "Avoid in patients with other serotonergic",
+      "locator": "p. 1061",
+      "sha256": "8c2e6f4a018524bdbb58927a56a6612d4b5e690dd9f1b10c36dca190588113e8",
+      "source": "Hazzard 8e"
+    },
+    "flashcard/ch55-study-recall-14@cf0eebd7703f6857eaefbc112604ea64659a03253a92cbb566b004144c72908c": {
+      "source": "exam-cited/Stroke rehab handbook 2020 - 1 Clinical consequences.pdf",
+      "locator": "PDF p. 15",
+      "firstSix": "1.4.2 Apraxias Apraxia is a disorder",
+      "sha256": "3d80a51f6f6b22497f42908d86d2a3a90d255b82b98d821be53ce5ac055f072c"
+    },
+    "study/88s/row/9a2725a48ef4f156ffa3@39c03a167b2c2fddb673d3f9557d57084cc746e1697198fc6b64f11726bbedd8": {
+      "firstSix": "Corticosteroids are a useful adjunct to",
+      "locator": "p. 1391",
+      "sha256": "032b131b20ed19f8a039af6cc43c80254ca8106c6e1d80f4c02dc66b61115cf6",
+      "source": "Hazzard 8e"
+    },
+    "study/88s/row/9a2725a48ef4f156ffa3@670fb4fe57a0f1a9bd11adbaee0e4ff3b261a8d0df1f746489a84c93aab962d4": {
+      "source": "subspecialty/2024b_refs.pdf",
+      "locator": "PDF p. 1",
+      "firstSix": "מס שאלה ספר פרק עמוד טבלה",
+      "sha256": "008ad1c1c9d1cce490cbb1e47afbb4941e1f02846f7cf354dda271ccf1e909bc"
+    },
+    "study/55s/row/5b0ac4b1a1e24f54c443@35d7c237c308a70e1569402e7722361e63bd2bb65c465005a42b6b4280363122": {
+      "firstSix": "2026",
+      "locator": "PDF p. 1",
+      "sha256": "158a323a7ba44870f23d96f1516dd70aa48e9a72db4ebb026b0a89e212a208ab",
+      "source": "subspecialty/2026_key.pdf"
+    },
+    "study/55s/row/5b0ac4b1a1e24f54c443@1a017f83c8180effcd9a2e09a1e3d59e17fb73998a90aadc0ee89162fad7f2f4": {
+      "source": "exam-cited/Stroke rehab handbook 2020 - 2 Recovery and organized care.pdf",
+      "locator": "PDF p. 12",
+      "firstSix": "Functional Independence Measure FIM FIM is",
+      "sha256": "a9ab913a9633a8afa593c858aae4893add8e008a19d1689d7e2b3861f5fcdd44"
+    },
+    "study/55s/row/5b0ac4b1a1e24f54c443@1bea20e1df19b12013976de2b5e0e3d1fb4ba088b59fe53642c324298b21ffd9": {
+      "firstSix": "2021",
+      "locator": "PDF p. 1",
+      "sha256": "1bea20e1df19b12013976de2b5e0e3d1fb4ba088b59fe53642c324298b21ffd9",
+      "source": "subspecialty/2021_key.pdf"
+    },
+    "study/55s/row/5b0ac4b1a1e24f54c443@1f4fbb2af1565feb1f91347e3ed9803a5e9875abfe66bdcd3806dffdeb382332": {
+      "source": "exam-cited/Stroke rehab handbook 2020 - 2 Recovery and organized care.pdf",
+      "locator": "PDF p. 13",
+      "firstSix": "Each item is scored on a",
+      "sha256": "3eb0505b936aecc58d3edebfa60368190d89d9bc29fd581cdde9da5942665d0c"
+    },
+    "study/55s/row/5b0ac4b1a1e24f54c443@3081afe2dfa74d6efa571ec0b98d7f93f71a45bfb2e706de5b9baf8733477fc3": {
+      "source": "subspecialty/2026_album.pdf",
+      "locator": "PDF p. 4",
+      "firstSix": "תחתון 3 5 הגיינת סוגרים 3",
+      "sha256": "ceaca30d6b4ed75612113e875053cb8d43397820a1ce8d2388f242b64b70b741"
+    },
+    "study/55s/row/5b0ac4b1a1e24f54c443@433ed1f81c046eb1528856ec1feea268807f3ea58c83a3a56a2276829603557d": {
+      "source": "guidelines/CMS-IRF-PAI-Training-Manual-2012-FIM.pdf",
+      "locator": "PDF p. 48",
+      "firstSix": "Start No SCORE 7 No SCORE",
+      "sha256": "898afd2b5ee2cef6e93ed7f665ea783296f3e377b2862d3a9df78155b9cdff7a"
+    },
+    "study/55s/row/5b0ac4b1a1e24f54c443@b4a2661a70e217493701abfc15b37f707c9317f6f40af59e40fc6c08336f61cf": {
+      "source": "exam-cited/Stroke rehab handbook 2020 - 2 Recovery and organized care.pdf",
+      "locator": "PDF p. 13",
+      "firstSix": "A simple summed score of 18",
+      "sha256": "359ee7d26c2c2341f9df962e72278facb2d35bf559902600c6b3bf65b62b2d12"
+    },
+    "study/55s/row/5b0ac4b1a1e24f54c443@fea7743b46bd871cf1a73ff1e99541cf83248fe08d0c54718c8b07421a18e322": {
+      "source": "subspecialty/2021_paper.pdf",
+      "locator": "PDF p. 23",
+      "firstSix": "בן84 סובל מדמנציה אושפז במחלקת שיקום",
+      "sha256": "b46145f6c064c2706fbac515ab5d290b190322dd97ecc42be385610e07cb7108"
     }
   },
   "corrections": {
@@ -27766,8 +27778,8 @@
       "change": "a6f9d7228687dc1d43b2244774d2884838b61ac7870c08483f260fbac08c8362"
     },
     "study/55s": {
-      "issue": "r2-pg1#39/40/41/r2fix/r2fix",
-      "change": "030980a849666bd42dc5737d01d3d2f29a7787d5f4689b6b2126770829fca606"
+      "issue": "r2-pg1#39/40/41/r2fix/r2fix/r2fix2",
+      "change": "5a549c4d406a9052c2bb1a3af16fbaf0ad033017215cd0ee0b0847ea73c4df2f"
     },
     "study/58s": {
       "change": "29eaf292ca39c2604c8501b2bd6f338f33a6adc6969ac3f16810cf52f1330786",
@@ -27806,8 +27818,8 @@
       "change": "b0cc5ea24a45fba37b67c0e3e079f32e06f08a35d0bf55edadb316c5b6948917"
     },
     "study/88s": {
-      "issue": "r2-pg1#48/49/50/51/r2fix",
-      "change": "00a32c328afc9f2a4b26e78f71212ae81c32a2f863ab4df29683bcb9a88d1e88"
+      "issue": "r2-pg1#48/49/50/51/r2fix/r2fix2",
+      "change": "81535b7710d18f6a4981e8b9a69044fadf05ffccb5b71aa0761f2d14d5d55c51"
     },
     "study/94s": {
       "issue": "numbers-n1#75/76/141/142",
@@ -29554,8 +29566,8 @@
       "issue": "r2-pg6#68"
     },
     "flashcard/ch52-study-recall-13": {
-      "change": "438387ca81d61f9b8f92f97811bae446cce36940d350b9b26d5ad621d3fcdd34",
-      "issue": "r2-pg6#69"
+      "issue": "r2-pg6#69/r2fix2",
+      "change": "a913ed8d6331e12c18352c30f670ecd9c2613f07ccd06ab3f36956a7a188d75c"
     },
     "flashcard/ch52-study-recall-15": {
       "change": "08b793216c29a5a8797e5ce5d2989de27106b854facc3a6829c3bf5b3481f8fb",
@@ -29674,16 +29686,16 @@
       "change": "725cf16001a3e53ca1d25c206d78c56ccd7143771823c5044776e8b83e0a428c"
     },
     "flashcard/ch51-study-recall-14": {
-      "issue": "r2-pg7#42",
-      "change": "2d79f44b5c12d6fc6f24d0244d759ac4c9f6dfcd1fb8e37b3168ce41eeb169e9"
+      "issue": "r2-pg7#42/r2fix2",
+      "change": "e98d20c4cec2effe246382d112a12d7ca2b057d181f00b06a5ec5221e5d6d25b"
     },
     "flashcard/ch51-study-recall-15": {
       "issue": "r2-pg7#43",
       "change": "55b0ab5e994038314d0800c6922b0c43c840537b052e7ace5f73eec4eb961cfd"
     },
     "flashcard/ch51-study-recall-2": {
-      "issue": "r2-pg7#39",
-      "change": "37e39d8c2e8010157aa1abf56d979a815f53889cebf668bfa1b487e16ca80bd8"
+      "issue": "r2-pg7#39/r2fix2",
+      "change": "e8451340973883a98fb92da8f6a12a361a619984d00e31668afa22e98d0194ad"
     },
     "flashcard/ch51-study-recall-5": {
       "issue": "r2-pg7#40",
@@ -29862,8 +29874,8 @@
       "change": "9d0a8a8b654557e210e4cca77e94026fe520ddbfd38a1bb8721707fefd288352"
     },
     "flashcard/ch55-study-recall-14": {
-      "issue": "r2-pg1#45",
-      "change": "43aa1a9edaee4c31e9404e1a45cffdde9d79c4c8ba9305136b802d99d41ad4bc"
+      "issue": "r2-pg1#45/r2fix2",
+      "change": "f3fe3df3fcfcb51e9bd134450559008c57315909d46af017a2940fe1fb7a8578"
     },
     "flashcard/ch55-study-recall-6": {
       "issue": "r2-pg1#42",

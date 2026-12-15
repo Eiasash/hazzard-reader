@@ -417,7 +417,7 @@ Consider surgery when **significant pain and disability persist** despite maxima
 
 <details class="study-self-check" data-check-key="52s:recall-13"><summary>Below what eGFR should systemic NSAIDs be avoided, and what harms (and mechanism misprint) does Hazzard list for tramadol?</summary>
 
-<strong>eGFR &lt;30 mL/min</strong> for systemic NSAIDs [<a href="?chapter=52#p788">p. 788</a>]. Tramadol causes nausea, dizziness, somnolence, vomiting, dependence, and mortality (weak μ-opioid agonist/SNRI, misprinted "inhibitor"), with less constipation and respiratory depression [<a href="?chapter=52#p788">p. 788</a>]. Seizures and serotonin syndrome cautions appear in later chapters [<a href="?chapter=68#p1061">p. 1061</a>].
+<strong>eGFR &lt;30 mL/min</strong> for systemic NSAIDs [<a href="?chapter=52#p788">p. 788</a>]. Tramadol causes nausea, dizziness, somnolence, vomiting, dependence, and mortality (weak μ-opioid agonist/SNRI, misprinted "inhibitor"), with less constipation and respiratory depression [<a href="?chapter=52#p788">p. 788</a>]. Avoid tramadol with other serotonergic drugs or a history of seizures [<a href="?chapter=68#p1061">p. 1061</a>].
 
 </details>
 

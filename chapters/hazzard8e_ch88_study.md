@@ -428,7 +428,7 @@ Caregivers are often older themselves. Nearly **40%** report comorbidities and f
 | 1 in 3 | Hospitalized older patients dying in severe pain (HELP study) | — |
 | 40%–90% / 19%–80% | Cancer fatigue prevalence: during treatment vs post-treatment | — |
 | Nearly 40% | Older cancer caregivers with comorbidities and fair/poor health | — |
-| Haloperidol | Butyrophenone antiemetic (asked for nausea after ondansetron and metoclopramide). | 2024 |
+| Haloperidol | Butyrophenone antiemetic. | 2024 |
 
 <p class="section-sources">Sources: <a href="?chapter=88#p1381">Hazzard pp. 1381–1393</a>; <a href="?chapter=11#p158">Ch. 11</a>; <a href="?chapter=90#p1409">Ch. 90</a>; Harrison 22e, pp. 642, 695, 702</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-1d48795cfd7c82a0d2603459,mcq-68050a5cca6b5c86ca5a1754,mcq-3f018bbcbb31f1f29b15dfb4,mcq-765f7737231c2578f2a85a38,mcq-6ae30a391bf09c01f274cc21,mcq-ad6d7a87fc32ca548731a09f,mcq-7edac86c45eaf0d742915980,mcq-b6010174acb8db2434926ba0">Asked 8x · 2025, 2024, 2022, 2021, 2020</a></p>
