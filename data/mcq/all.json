@@ -1078,7 +1078,7 @@
       1
     ],
     "t": "2020-Subspec",
-    "explanation": "**Agitated delirium is managed first with nonpharmacologic reorientation and removal of tethering devices while preserving essential post-infarction monitoring.**\n\n**A. הטיפול התרופתי יעיל מאוד במקרה זה.** Trials of haloperidol and atypical antipsychotics show no reduction in delirium duration or severity, reserving drugs as a last resort for danger or treatment interference.\n**B. ההמלצות הטיפוליות כוללות גמילה מקתטר שתן וניתוק ממוניטור.** Indwelling bladder catheters and tethering monitors raise delirium risk two- to fourfold through immobilization, so unnecessary equipment is removed while keeping essential cardiac telemetry.\n**C. הגבלה פיזית היא חיונית במקרה כזה.** Physical restraints independently increase delirium risk two- to fourfold and worsen agitation, immobility, and injury rather than keeping the patient safe.\n**D. מומלץ טיפול בבנזודיאזפינים בשעות בלילה בלבד.** Even nighttime benzodiazepines cause oversedation and worsen acute confusion, and are avoided unless delirium stems from seizures or substance withdrawal.\n\nTrap: Physical restraint feels safest after he strikes a nurse, yet restraints worsen agitation, immobility, and delirium risk two- to fourfold.\n\nReference · Hazzard 8e, Ch. 58, pp. 882, 887–889.",
+    "explanation": "**When delirium causes agitation, reduce unnecessary restrictions while protecting essential care.**\n\n**A. הטיפול התרופתי יעיל מאוד במקרה זה.** Drugs have limited evidence of benefit. Reserve them for dangerous agitation or interference with essential care.\n**B. ההמלצות הטיפוליות כוללות גמילה מקתטר שתן וניתוק ממוניטור.** Remove unnecessary equipment that restricts movement, while retaining any monitoring still needed after the infarction.\n**C. הגבלה פיזית היא חיונית במקרה כזה.** Restraint can worsen agitation, immobility and injury risk.\n**D. מומלץ טיפול בבנזודיאזפינים בשעות בלילה בלבד.** Night dosing still risks oversedation and worsening confusion.\n\nTrap: Tying the patient down may seem safest after an assault, but further agitation can increase injury risk.\n\nReference · Hazzard 8e, Ch. 58, pp. 882, 887–889.",
     "ref": "Hazzard 7e · p. 712,713,718",
     "images": [],
     "topic": 5,
@@ -1101,34 +1101,34 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". הטיפול התרופתי יעיל מאוד במקרה זה.** Trials of haloperidol and atypical antipsychotics show no reduction in delirium duration or severity, reserving drugs as a last resort for danger or treatment interference."
+          "body": ". הטיפול התרופתי יעיל מאוד במקרה זה.** Drugs have limited evidence of benefit. Reserve them for dangerous agitation or interference with essential care."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". ההמלצות הטיפוליות כוללות גמילה מקתטר שתן וניתוק ממוניטור.** Indwelling bladder catheters and tethering monitors raise delirium risk two- to fourfold through immobilization, so unnecessary equipment is removed while keeping essential cardiac telemetry."
+          "body": ". ההמלצות הטיפוליות כוללות גמילה מקתטר שתן וניתוק ממוניטור.** Remove unnecessary equipment that restricts movement, while retaining any monitoring still needed after the infarction."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". הגבלה פיזית היא חיונית במקרה כזה.** Physical restraints independently increase delirium risk two- to fourfold and worsen agitation, immobility, and injury rather than keeping the patient safe."
+          "body": ". הגבלה פיזית היא חיונית במקרה כזה.** Restraint can worsen agitation, immobility and injury risk."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". מומלץ טיפול בבנזודיאזפינים בשעות בלילה בלבד.** Even nighttime benzodiazepines cause oversedation and worsen acute confusion, and are avoided unless delirium stems from seizures or substance withdrawal."
+          "body": ". מומלץ טיפול בבנזודיאזפינים בשעות בלילה בלבד.** Night dosing still risks oversedation and worsening confusion."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Agitated delirium is managed first with nonpharmacologic reorientation and removal of tethering devices while preserving essential post-infarction monitoring.**\n"
+        "text": "**When delirium causes agitation, reduce unnecessary restrictions while protecting essential care.**\n"
       },
       {
         "options": [
@@ -1151,7 +1151,7 @@
         ]
       },
       {
-        "text": "\nTrap: Physical restraint feels safest after he strikes a nurse, yet restraints worsen agitation, immobility, and delirium risk two- to fourfold.\n\nReference · Hazzard 8e, Ch. 58, pp. 882, 887–889."
+        "text": "\nTrap: Tying the patient down may seem safest after an assault, but further agitation can increase injury risk.\n\nReference · Hazzard 8e, Ch. 58, pp. 882, 887–889."
       }
     ]
   },
@@ -5381,7 +5381,7 @@
       3
     ],
     "t": "2020-Subspec",
-    "explanation": "**Lumbar spinal stenosis causes position-dependent symptoms. Extension worsens the pain, while bending forward often helps.**\n\n**A. הכאב מחמיר במעבר משכיבה לישיבה.** Lumbar spinal stenosis should not cause pain when moving from lying to sitting. That transition instead triggers mechanical low back pain, often with spondylolisthesis.\n**B. הכאב מחמיר בהליכה בעליה.** Walking uphill flexes the lumbar spine, reducing disc and ligamentum flavum bulging and enlarging spinal canal volume relative to nerve roots. Walking downhill extends the spine and provokes symptoms.\n**C. הכאב מחמיר בהרמה של חפצים כבדים.** Bending, stooping, or lifting heavy objects is characteristic of mechanical low back pain rather than lumbar spinal stenosis. Neurogenic claudication instead builds during prolonged standing and walking.\n**D. הכאב מחמיר בשכיבה על הגב.** Lying supine or adopting a flexed posture relieves spinal stenosis pain by opening the canal, whereas lying prone extends the spine and worsens symptoms.\n\nTrap: Uphill walking takes effort, but the forward lean may actually increase space for the nerve roots.\n\nKey note: The key credits worsening when supine. Chapter 102 describes relief in that position.\n\nReference · Hazzard 8e, Ch. 102, pp. 1632–1633, Table 102-3.",
+    "explanation": "**Lumbar spinal stenosis causes position-dependent symptoms. Extension worsens the pain, while bending forward often helps.**\n\n**A. הכאב מחמיר במעבר משכיבה לישיבה.** Pain with this transition suggests a mechanical source.\n**B. הכאב מחמיר בהליכה בעליה.** Leaning forward may ease symptoms. Downhill walking more often puts the lumbar spine in extension.\n**C. הכאב מחמיר בהרמה של חפצים כבדים.** Pain during lifting is less characteristic than pain with prolonged standing or walking.\n**D. הכאב מחמיר בשכיבה על הגב.** Supine lying can relieve symptoms. Lying prone is the extension posture more likely to aggravate them.\n\nTrap: Uphill walking takes effort, but the forward lean may actually increase space for the nerve roots.\n\nKey note: The key credits worsening when supine. Chapter 102 describes relief in that position.\n\nReference · Hazzard 8e, Ch. 102, pp. 1632–1633, Table 102-3.",
     "ref": "Hazzard 7e · p. 1884",
     "images": [],
     "topic": 55,
@@ -5405,28 +5405,28 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". הכאב מחמיר במעבר משכיבה לישיבה.** Lumbar spinal stenosis should not cause pain when moving from lying to sitting. That transition instead triggers mechanical low back pain, often with spondylolisthesis."
+          "body": ". הכאב מחמיר במעבר משכיבה לישיבה.** Pain with this transition suggests a mechanical source."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". הכאב מחמיר בהליכה בעליה.** Walking uphill flexes the lumbar spine, reducing disc and ligamentum flavum bulging and enlarging spinal canal volume relative to nerve roots. Walking downhill extends the spine and provokes symptoms."
+          "body": ". הכאב מחמיר בהליכה בעליה.** Leaning forward may ease symptoms. Downhill walking more often puts the lumbar spine in extension."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". הכאב מחמיר בהרמה של חפצים כבדים.** Bending, stooping, or lifting heavy objects is characteristic of mechanical low back pain rather than lumbar spinal stenosis. Neurogenic claudication instead builds during prolonged standing and walking."
+          "body": ". הכאב מחמיר בהרמה של חפצים כבדים.** Pain during lifting is less characteristic than pain with prolonged standing or walking."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". הכאב מחמיר בשכיבה על הגב.** Lying supine or adopting a flexed posture relieves spinal stenosis pain by opening the canal, whereas lying prone extends the spine and worsens symptoms."
+          "body": ". הכאב מחמיר בשכיבה על הגב.** Supine lying can relieve symptoms. Lying prone is the extension posture more likely to aggravate them."
         }
       ]
     ],
@@ -5475,7 +5475,7 @@
       2
     ],
     "t": "2020-Subspec",
-    "explanation": "**Normal pressure hydrocephalus combines gait disturbance, urinary incontinence, and cognitive decline with enlarged ventricles on brain imaging, treated by diverting cerebrospinal fluid with a ventriculoperitoneal shunt.**\n\n**A. DOPICAR.** Carbidopa-levodopa replaces striatal dopamine for idiopathic Parkinson disease, whereas normal pressure hydrocephalus is a secondary parkinsonism with poor levodopa response.\n**B. RIVASTIGMINE (EXELON).** Cholinesterase inhibitors target cortical cholinergic loss, whereas cognitive deficits in normal pressure hydrocephalus appear later and mainly involve executive function and attention. They do not reverse the gait failure or incontinence caused by ventricular dilatation.\n**C. ניתוח VENTRICULO-PRITONEAL SHANT.** Patients with the full clinical triad respond best to ventriculoperitoneal shunting, which diverts cerebrospinal fluid for absorption. Gait improves most frequently—83% at the 6-month assessment—whereas memory improves in 46% in 5-year follow-up.\n**D. קרינה לאזור הפריאטלי מימין.** Cranial irradiation treats radiosensitive neoplasms rather than mechanical ventricular dilatation from impaired cerebrospinal fluid flow or absorption.\n\nTrap: Dopicar (carbidopa-levodopa) is tempting because gait failure and falls mimic Parkinson disease, yet normal pressure hydrocephalus responds poorly to levodopa and requires cerebrospinal fluid diversion.\n\nReference · Hazzard 8e, ch. 57, p. 876, and ch. 61, p. 940, Table 61-3.",
+    "explanation": "**Falls, urinary incontinence and progressive cognitive decline with enlarged ventricles suggest normal pressure hydrocephalus, treated by diverting cerebrospinal fluid through a ventriculoperitoneal shunt.**\n\n**A. DOPICAR.** Normal pressure hydrocephalus is among the causes of parkinsonism with a poor levodopa response, so levodopa does not treat it.\n**B. RIVASTIGMINE (EXELON).** A cholinesterase inhibitor treats dementia symptoms but does not divert the cerebrospinal fluid behind his gait and bladder problems.\n**C. ניתוח VENTRICULO-PRITONEAL SHANT.** A shunt diverts cerebrospinal fluid, and gait improves most often while cognition improves in the fewest patients.\n**D. קרינה לאזור הפריאטלי מימין.** Radiation treats a tumor, whereas his problem is impaired absorption of cerebrospinal fluid, which radiation does not address.\n\nTrap: Dopicar is tempting for falls and slowness, but enlarged ventricles with incontinence and cognitive decline point to hydrocephalus, which needs a shunt.\n\nReference · Hazzard 8e, ch. 57, p. 876, and ch. 61, p. 940, Table 61-3.",
     "ref": "Hazzard 7e · p. 948-950",
     "images": [
       "data/mcq/images/40320c3ca7e187114de0.png"
@@ -5495,34 +5495,34 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". DOPICAR.** Carbidopa-levodopa replaces striatal dopamine for idiopathic Parkinson disease, whereas normal pressure hydrocephalus is a secondary parkinsonism with poor levodopa response."
+          "body": ". DOPICAR.** Normal pressure hydrocephalus is among the causes of parkinsonism with a poor levodopa response, so levodopa does not treat it."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". RIVASTIGMINE (EXELON).** Cholinesterase inhibitors target cortical cholinergic loss, whereas cognitive deficits in normal pressure hydrocephalus appear later and mainly involve executive function and attention. They do not reverse the gait failure or incontinence caused by ventricular dilatation."
+          "body": ". RIVASTIGMINE (EXELON).** A cholinesterase inhibitor treats dementia symptoms but does not divert the cerebrospinal fluid behind his gait and bladder problems."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". ניתוח VENTRICULO-PRITONEAL SHANT.** Patients with the full clinical triad respond best to ventriculoperitoneal shunting, which diverts cerebrospinal fluid for absorption. Gait improves most frequently—83% at the 6-month assessment—whereas memory improves in 46% in 5-year follow-up."
+          "body": ". ניתוח VENTRICULO-PRITONEAL SHANT.** A shunt diverts cerebrospinal fluid, and gait improves most often while cognition improves in the fewest patients."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". קרינה לאזור הפריאטלי מימין.** Cranial irradiation treats radiosensitive neoplasms rather than mechanical ventricular dilatation from impaired cerebrospinal fluid flow or absorption."
+          "body": ". קרינה לאזור הפריאטלי מימין.** Radiation treats a tumor, whereas his problem is impaired absorption of cerebrospinal fluid, which radiation does not address."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Normal pressure hydrocephalus combines gait disturbance, urinary incontinence, and cognitive decline with enlarged ventricles on brain imaging, treated by diverting cerebrospinal fluid with a ventriculoperitoneal shunt.**\n"
+        "text": "**Falls, urinary incontinence and progressive cognitive decline with enlarged ventricles suggest normal pressure hydrocephalus, treated by diverting cerebrospinal fluid through a ventriculoperitoneal shunt.**\n"
       },
       {
         "options": [
@@ -5545,7 +5545,7 @@
         ]
       },
       {
-        "text": "\nTrap: Dopicar (carbidopa-levodopa) is tempting because gait failure and falls mimic Parkinson disease, yet normal pressure hydrocephalus responds poorly to levodopa and requires cerebrospinal fluid diversion.\n\nReference · Hazzard 8e, ch. 57, p. 876, and ch. 61, p. 940, Table 61-3."
+        "text": "\nTrap: Dopicar is tempting for falls and slowness, but enlarged ventricles with incontinence and cognitive decline point to hydrocephalus, which needs a shunt.\n\nReference · Hazzard 8e, ch. 57, p. 876, and ch. 61, p. 940, Table 61-3."
       }
     ]
   },
@@ -12066,7 +12066,7 @@
       2
     ],
     "t": "2021-Dec-Subspec",
-    "explanation": "**Undernutrition can impair vaccine responses even before nutritional deficits become severe.**\n\n**A. חסר ויטמין B12 גורם לירידה בתגובה לחיסון ל- pneumococcus.** Older patients with a low vitamin B12 level made weaker antibodies to the pneumococcal polysaccharide vaccine than matched patients with a normal level, independent of age.\n**B. עליה ביצור IL2 מתאי T גורמת לירידה בתגובה שלהם.** Intestinal immunity shifts with aging through decreased interleukin-2 release and reduced T-cell immunity.\n**C. בירידה ברמת אלבומין מתחת ל-3 גרם/ד\"ל מתחילים לראות ירידה בתגובה לחיסונים.** In older outpatients, reduced vaccine responses occur with mild protein-energy malnutrition at serum albumin of 3.0 to 3.5 g/dL, before falling below 3 g/dL.\n**D. עודף ויטמין D מעלה סיכון לזיהומים בדרכי הנשימה.** Vitamin D deficiency, rather than excess, is linked to infection risk.\n\nTrap: Vitamin D excess is tempting because vitamin D is linked to infection risk, but deficiency rather than excess carries that link.\n\nKey note: The key accepts א, ג. The published key gives credit for multiple answers. Low vitamin B12 has been linked to a weaker pneumococcal antibody response. Vaccine responses can already decline at an albumin of 3.0 to 3.5 g/dL, before it falls below 3.\n\nReference · Hazzard 8e, pp. 1301, 1668. Fata et al., Ann Intern Med 1996;124:299–304.",
+    "explanation": "**Undernutrition can impair vaccine responses even before nutritional deficits become severe.**\n\n**A. חסר ויטמין B12 גורם לירידה בתגובה לחיסון ל- pneumococcus.** Older patients with a low vitamin B12 level made weaker antibodies to the pneumococcal polysaccharide vaccine than matched patients with a normal level, independent of age.\n**B. עליה ביצור IL2 מתאי T גורמת לירידה בתגובה שלהם.** The stimulated interleukin-2 response declines with immune aging.\n**C. בירידה ברמת אלבומין מתחת ל-3 גרם/ד\"ל מתחילים לראות ירידה בתגובה לחיסונים.** Reduced vaccine responses can already occur with milder protein-energy malnutrition at 3.0–3.5 g/dL.\n**D. עודף ויטמין D מעלה סיכון לזיהומים בדרכי הנשימה.** The reported nutritional association concerns deficiency rather than excess.\n\nTrap: Vitamin D excess is tempting because vitamin D is linked to infection risk, but deficiency rather than excess carries that link.\n\nKey note: The key accepts א, ג. The published key gives credit for multiple answers. Low vitamin B12 has been linked to a weaker pneumococcal antibody response. Vaccine responses can already decline at an albumin of 3.0 to 3.5 g/dL, before it falls below 3.\n\nReference · Hazzard 8e, pp. 1301, 1668. Fata et al., Ann Intern Med 1996;124:299–304.",
     "ref": "Hazzard 7e · p. 1943-1945",
     "images": [],
     "topic": 27,
@@ -12103,21 +12103,21 @@
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". עליה ביצור IL2 מתאי T גורמת לירידה בתגובה שלהם.** Intestinal immunity shifts with aging through decreased interleukin-2 release and reduced T-cell immunity."
+          "body": ". עליה ביצור IL2 מתאי T גורמת לירידה בתגובה שלהם.** The stimulated interleukin-2 response declines with immune aging."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". בירידה ברמת אלבומין מתחת ל-3 גרם/ד\"ל מתחילים לראות ירידה בתגובה לחיסונים.** In older outpatients, reduced vaccine responses occur with mild protein-energy malnutrition at serum albumin of 3.0 to 3.5 g/dL, before falling below 3 g/dL."
+          "body": ". בירידה ברמת אלבומין מתחת ל-3 גרם/ד\"ל מתחילים לראות ירידה בתגובה לחיסונים.** Reduced vaccine responses can already occur with milder protein-energy malnutrition at 3.0–3.5 g/dL."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". עודף ויטמין D מעלה סיכון לזיהומים בדרכי הנשימה.** Vitamin D deficiency, rather than excess, is linked to infection risk."
+          "body": ". עודף ויטמין D מעלה סיכון לזיהומים בדרכי הנשימה.** The reported nutritional association concerns deficiency rather than excess."
         }
       ]
     ],
@@ -13230,7 +13230,7 @@
       3
     ],
     "t": "2021-Dec-Subspec",
-    "explanation": "**Risk factors for postherpetic neuralgia include prodromal pain, severe acute pain, severe rash, ophthalmic involvement and older age, whereas thoracic dermatome involvement is not among them.**\n\n**A. הופעת כאב לפני פריחה.** Prodromal pain before rash onset increases postherpetic neuralgia risk with a summary rate ratio of 2.29.\n**B. כאב חזק בזמן הפריחה.** Severe acute pain during the zoster rash raises postherpetic neuralgia risk with a summary rate ratio of 2.23.\n**C. גיל מעל 70.** Older age is consistently associated with postherpetic neuralgia, with relative risk estimates rising from 1.22 to 3.11 per 10-year increase.\n**D. מעורבות של INTERCOSTAL NERVE.** The thoracic dermatomes from T1 to L2 are among the most commonly involved sites in zoster and do not increase postherpetic neuralgia risk. By contrast, ophthalmic involvement carries a summary rate ratio of 2.51.\n\nTrap: Pain before the rash is tempting as a feature of ordinary shingles, but prodromal pain is a risk factor, whereas thoracic involvement is not.\n\nReference · Hazzard 8e, ch. 107, p. 1726; Forbes HJ et al., Pain 2016;157:30–54, p. 30.",
+    "explanation": "**Risk factors for postherpetic neuralgia include prodromal pain, severe acute pain, severe rash, ophthalmic involvement and older age, whereas thoracic dermatome involvement is not among them.**\n\n**A. הופעת כאב לפני פריחה.** Prodromal pain before the rash more than doubled the risk of postherpetic neuralgia, so it is a real risk factor.\n**B. כאב חזק בזמן הפריחה.** Severe acute pain during the rash more than doubled the risk of postherpetic neuralgia.\n**C. גיל מעל 70.** Older age was significantly associated with postherpetic neuralgia, with risk rising per decade.\n**D. מעורבות של INTERCOSTAL NERVE.** Thoracic involvement is the commonest site of zoster but is not a risk factor, whereas ophthalmic involvement is.\n\nTrap: Pain before the rash is tempting as a feature of ordinary shingles, but prodromal pain is a risk factor, whereas thoracic involvement is not.\n\nReference · Forbes HJ et al., Pain 2016;157:30–54, p. 30.",
     "ref": "Hazzard 7e · p. 1998",
     "images": [],
     "topic": 14,
@@ -13249,28 +13249,28 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". הופעת כאב לפני פריחה.** Prodromal pain before rash onset increases postherpetic neuralgia risk with a summary rate ratio of 2.29."
+          "body": ". הופעת כאב לפני פריחה.** Prodromal pain before the rash more than doubled the risk of postherpetic neuralgia, so it is a real risk factor."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". כאב חזק בזמן הפריחה.** Severe acute pain during the zoster rash raises postherpetic neuralgia risk with a summary rate ratio of 2.23."
+          "body": ". כאב חזק בזמן הפריחה.** Severe acute pain during the rash more than doubled the risk of postherpetic neuralgia."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". גיל מעל 70.** Older age is consistently associated with postherpetic neuralgia, with relative risk estimates rising from 1.22 to 3.11 per 10-year increase."
+          "body": ". גיל מעל 70.** Older age was significantly associated with postherpetic neuralgia, with risk rising per decade."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". מעורבות של INTERCOSTAL NERVE.** The thoracic dermatomes from T1 to L2 are among the most commonly involved sites in zoster and do not increase postherpetic neuralgia risk. By contrast, ophthalmic involvement carries a summary rate ratio of 2.51."
+          "body": ". מעורבות של INTERCOSTAL NERVE.** Thoracic involvement is the commonest site of zoster but is not a risk factor, whereas ophthalmic involvement is."
         }
       ]
     ],
@@ -13299,7 +13299,7 @@
         ]
       },
       {
-        "text": "\nTrap: Pain before the rash is tempting as a feature of ordinary shingles, but prodromal pain is a risk factor, whereas thoracic involvement is not.\n\nReference · Hazzard 8e, ch. 107, p. 1726; Forbes HJ et al., Pain 2016;157:30–54, p. 30."
+        "text": "\nTrap: Pain before the rash is tempting as a feature of ordinary shingles, but prodromal pain is a risk factor, whereas thoracic involvement is not.\n\nReference · Forbes HJ et al., Pain 2016;157:30–54, p. 30."
       }
     ]
   },
@@ -14705,7 +14705,7 @@
       0
     ],
     "t": "2021-Dec-Subspec",
-    "explanation": "**Healthy independent older adults with intact cognition and few illnesses aim for glycated hemoglobin below 7.5% alongside annual cognitive screening.**\n\n**A. איזון סוכרת עם המוגלובין A1C מתחת ל- 7.5% והערכה קוגניטיבית אחת לשנה.** Older adults with few chronic illnesses and intact cognition and function have longer remaining life expectancy, justifying a glycated hemoglobin goal below 7.5%. Screening for mild cognitive impairment or dementia is recommended from age 65 at the initial visit and annually because unrecognized decline impairs self-care.\n**B. איזון סוכרת עם המוגלובין A1C מתחת ל-7% ואיזון לחץ דם מתחת ל- 130/80.** A glycated hemoglobin below 7% and blood pressure below 130/80 mm Hg are tighter than recommended for this profile. Usual blood pressure targets for healthy older adults with diabetes are below 140/90 mm Hg to limit hypoglycemia and hypotension.\n**C. איזון סוכרת עם ערכי גלוקוז בצום 100-200 ומתן טיפול בסטטינים.** Statin therapy unless contraindicated fits healthy older adults, but the recommended fasting or preprandial glucose range is 90 to 130 mg/dL rather than 100 to 200 mg/dL.\n**D. איזון סוכרת עם ערכי גלוקוז בצום 70-100 ובדיקת גילוי מוקדם לכף רגל סוכרתית.** Screening for diabetic foot complications is appropriate, yet a fasting range of 70 to 100 mg/dL leaves too little margin against hypoglycemia in an 84-year-old.\n\nTrap: Statin therapy is appropriate for healthy independent older adults, making that choice tempting, but the paired fasting glucose range of 100 to 200 mg/dL belongs to poor-health targets.\n\nReference · American Diabetes Association, Standards of Medical Care in Diabetes 2020, pp. S153, S155, recommendation 12.3 and Table 12.1.",
+    "explanation": "**An independent older adult with few illnesses and preserved cognition can aim for glycated hemoglobin below 7.5%. Periodic cognitive screening helps determine whether self-management remains safe.**\n\n**A. איזון סוכרת עם המוגלובין A1C מתחת ל- 7.5% והערכה קוגניטיבית אחת לשנה.** From age 65, screen initially and then annually as appropriate, even before the patient reports cognitive symptoms.\n**B. איזון סוכרת עם המוגלובין A1C מתחת ל-7% ואיזון לחץ דם מתחת ל- 130/80.** Both limits are tighter than the usual goals for this profile, which include blood pressure below 140/90 mm Hg.\n**C. איזון סוכרת עם ערכי גלוקוז בצום 100-200 ומתן טיפול בסטטינים.** Statin treatment can fit this profile, but the fasting range is 90–130 mg/dL.\n**D. איזון סוכרת עם ערכי גלוקוז בצום 70-100 ובדיקת גילוי מוקדם לכף רגל סוכרתית.** Foot assessment is useful. The proposed lower fasting limit leaves little margin against hypoglycemia.\n\nTrap: A statin is appropriate for many independent older adults. Check the glucose range paired with it before accepting the combination.\n\nReference · American Diabetes Association, Standards of Medical Care in Diabetes 2020, pp. S153, S155, recommendation 12.3 and Table 12.1.",
     "ref": "Standards of Medical Care in Diabetes—2020",
     "images": [],
     "topic": 22,
@@ -14732,34 +14732,34 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". איזון סוכרת עם המוגלובין A1C מתחת ל- 7.5% והערכה קוגניטיבית אחת לשנה.** Older adults with few chronic illnesses and intact cognition and function have longer remaining life expectancy, justifying a glycated hemoglobin goal below 7.5%. Screening for mild cognitive impairment or dementia is recommended from age 65 at the initial visit and annually because unrecognized decline impairs self-care."
+          "body": ". איזון סוכרת עם המוגלובין A1C מתחת ל- 7.5% והערכה קוגניטיבית אחת לשנה.** From age 65, screen initially and then annually as appropriate, even before the patient reports cognitive symptoms."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". איזון סוכרת עם המוגלובין A1C מתחת ל-7% ואיזון לחץ דם מתחת ל- 130/80.** A glycated hemoglobin below 7% and blood pressure below 130/80 mm Hg are tighter than recommended for this profile. Usual blood pressure targets for healthy older adults with diabetes are below 140/90 mm Hg to limit hypoglycemia and hypotension."
+          "body": ". איזון סוכרת עם המוגלובין A1C מתחת ל-7% ואיזון לחץ דם מתחת ל- 130/80.** Both limits are tighter than the usual goals for this profile, which include blood pressure below 140/90 mm Hg."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". איזון סוכרת עם ערכי גלוקוז בצום 100-200 ומתן טיפול בסטטינים.** Statin therapy unless contraindicated fits healthy older adults, but the recommended fasting or preprandial glucose range is 90 to 130 mg/dL rather than 100 to 200 mg/dL."
+          "body": ". איזון סוכרת עם ערכי גלוקוז בצום 100-200 ומתן טיפול בסטטינים.** Statin treatment can fit this profile, but the fasting range is 90–130 mg/dL."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". איזון סוכרת עם ערכי גלוקוז בצום 70-100 ובדיקת גילוי מוקדם לכף רגל סוכרתית.** Screening for diabetic foot complications is appropriate, yet a fasting range of 70 to 100 mg/dL leaves too little margin against hypoglycemia in an 84-year-old."
+          "body": ". איזון סוכרת עם ערכי גלוקוז בצום 70-100 ובדיקת גילוי מוקדם לכף רגל סוכרתית.** Foot assessment is useful. The proposed lower fasting limit leaves little margin against hypoglycemia."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Healthy independent older adults with intact cognition and few illnesses aim for glycated hemoglobin below 7.5% alongside annual cognitive screening.**\n"
+        "text": "**An independent older adult with few illnesses and preserved cognition can aim for glycated hemoglobin below 7.5%. Periodic cognitive screening helps determine whether self-management remains safe.**\n"
       },
       {
         "options": [
@@ -14782,7 +14782,7 @@
         ]
       },
       {
-        "text": "\nTrap: Statin therapy is appropriate for healthy independent older adults, making that choice tempting, but the paired fasting glucose range of 100 to 200 mg/dL belongs to poor-health targets.\n\nReference · American Diabetes Association, Standards of Medical Care in Diabetes 2020, pp. S153, S155, recommendation 12.3 and Table 12.1."
+        "text": "\nTrap: A statin is appropriate for many independent older adults. Check the glucose range paired with it before accepting the combination.\n\nReference · American Diabetes Association, Standards of Medical Care in Diabetes 2020, pp. S153, S155, recommendation 12.3 and Table 12.1."
       }
     ]
   },
@@ -36103,7 +36103,7 @@
       3
     ],
     "t": "Hazzard",
-    "explanation": "**Stagnant, uninfected pressure injuries are treated conservatively with autolytic or enzymatic debridement, while anticoagulation is a relative contraindication to sharp debridement.**\n\n**A. Bedside sharp debridement of the slough this week.** Surgical or sharp debridement is the fastest method and is indicated for sepsis, advancing cellulitis, osteomyelitis, or extensive undermining, none of which are present here. Anticoagulant therapy such as warfarin is a relative contraindication because of bleeding risk.\n**B. Wet-to-dry gauze changed three times a day.** Wet-to-dry gauze removes viable granulation and epithelial tissue alongside slough, increases nursing labor, and causes substantial pain.\n**C. Maggot therapy as the fastest first choice.** Biosurgery using disinfected Phaenicia sericata larvae achieves faster complete debridement than standard care (80% versus 48%), rather than being the fastest overall method compared with surgery. Its use is also limited by patient acceptability and local availability.\n**D. Enzymatic debridement with collagenase ointment.** Enzymatic debridement with collagenase ointment degrades devitalized tissue faster than autolysis while remaining conservative and avoiding a blade in an anticoagulated patient.\n\nTrap: Bedside sharp debridement is tempting to clear the slough quickly, yet warfarin anticoagulation is a relative contraindication and the wound is stagnant without acute infection.\n\nReference · Hazzard 8e, ch. 46, p. 696.",
+    "explanation": "**Conservative autolytic or enzymatic debridement suits stagnant wounds that are not acutely infected, and anticoagulant therapy is a relative contraindication to sharp debridement.**\n\n**A. Bedside sharp debridement of the slough this week.** Anticoagulant therapy is a relative contraindication, and a stagnant uninfected wound does not need the fastest method.\n**B. Wet-to-dry gauze changed three times a day.** Wet-to-dry gauze removes viable tissue, causes pain and is not recommended in clinical practice guidelines.\n**C. Maggot therapy as the fastest first choice.** Surgical debridement is the fastest method, whereas biosurgery may not be acceptable to all patients or available.\n**D. Enzymatic debridement with collagenase ointment.** Enzymatic debridement suits a stagnant, uninfected wound and works faster than autolysis without a blade.\n\nTrap: Sharp debridement at the bedside is tempting as the quickest way to clean the bed, but she is anticoagulated and the wound is stagnant rather than infected.\n\nReference · Hazzard 8e, ch. 46, p. 696.",
     "ref": "Hazzard 8e, ch. 46, p. 696",
     "images": [],
     "topic": 10,
@@ -36124,34 +36124,34 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Bedside sharp debridement of the slough this week.** Surgical or sharp debridement is the fastest method and is indicated for sepsis, advancing cellulitis, osteomyelitis, or extensive undermining, none of which are present here. Anticoagulant therapy such as warfarin is a relative contraindication because of bleeding risk."
+          "body": ". Bedside sharp debridement of the slough this week.** Anticoagulant therapy is a relative contraindication, and a stagnant uninfected wound does not need the fastest method."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Wet-to-dry gauze changed three times a day.** Wet-to-dry gauze removes viable granulation and epithelial tissue alongside slough, increases nursing labor, and causes substantial pain."
+          "body": ". Wet-to-dry gauze changed three times a day.** Wet-to-dry gauze removes viable tissue, causes pain and is not recommended in clinical practice guidelines."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Maggot therapy as the fastest first choice.** Biosurgery using disinfected Phaenicia sericata larvae achieves faster complete debridement than standard care (80% versus 48%), rather than being the fastest overall method compared with surgery. Its use is also limited by patient acceptability and local availability."
+          "body": ". Maggot therapy as the fastest first choice.** Surgical debridement is the fastest method, whereas biosurgery may not be acceptable to all patients or available."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Enzymatic debridement with collagenase ointment.** Enzymatic debridement with collagenase ointment degrades devitalized tissue faster than autolysis while remaining conservative and avoiding a blade in an anticoagulated patient."
+          "body": ". Enzymatic debridement with collagenase ointment.** Enzymatic debridement suits a stagnant, uninfected wound and works faster than autolysis without a blade."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Stagnant, uninfected pressure injuries are treated conservatively with autolytic or enzymatic debridement, while anticoagulation is a relative contraindication to sharp debridement.**\n"
+        "text": "**Conservative autolytic or enzymatic debridement suits stagnant wounds that are not acutely infected, and anticoagulant therapy is a relative contraindication to sharp debridement.**\n"
       },
       {
         "options": [
@@ -36174,7 +36174,7 @@
         ]
       },
       {
-        "text": "\nTrap: Bedside sharp debridement is tempting to clear the slough quickly, yet warfarin anticoagulation is a relative contraindication and the wound is stagnant without acute infection.\n\nReference · Hazzard 8e, ch. 46, p. 696."
+        "text": "\nTrap: Sharp debridement at the bedside is tempting as the quickest way to clean the bed, but she is anticoagulated and the wound is stagnant rather than infected.\n\nReference · Hazzard 8e, ch. 46, p. 696."
       }
     ],
     "content_changed": true
@@ -62825,7 +62825,7 @@
       1
     ],
     "t": "Hazzard",
-    "explanation": "**Non-small-cell lung cancer invading the chest wall with limited or no nodal spread is assessed for surgical resection, which improves local control; most stage III (locally advanced) disease instead has mediastinal nodes that preclude upfront surgery.**\n\n**A. Definitive concurrent chemoradiation for locally advanced disease.** Definitive chemoradiation is reserved for unresectable stage III disease with mediastinal nodal involvement, whereas his mediastinal nodes are pathologically clear.\n**B. Surgical evaluation for en bloc resection with the chest wall.** Chest wall invasion with limited or no nodal spread warrants evaluation for surgical resection because of improved local control.\n**C. Palliative radiotherapy to the chest wall with immunotherapy.** Palliative radiotherapy with immunotherapy foregoes curative-intent resection in a fit patient whose tumor is localized with clear mediastinal nodes and no distant metastases.\n**D. Stereotactic body radiotherapy to the primary tumor alone.** Stereotactic body radiotherapy targets isolated small tumors (smaller than 5 cm) in patients who refuse or cannot tolerate surgery, not a 6-cm chest-wall-invading tumor in a fit surgical candidate.\n\nTrap: Definitive concurrent chemoradiation tempts because the disease is locally advanced, but chest wall invasion without mediastinal nodes is assessed for resection, which improves local control.\n\nCurrent practice: By 2025 three cycles of neoadjuvant nivolumab with chemotherapy before surgery were approved for resectable stage IB to IIIA non-small-cell lung cancer, with better event-free survival than chemotherapy alone.\n\nReference · Hazzard 8e, pp. 1424, 1426; Harrison 22e, pp. 623, 625.",
+    "explanation": "**Non-small-cell lung cancer invading the chest wall with limited or no nodal spread is assessed for surgical resection, which improves local control; most stage III (locally advanced) disease instead has mediastinal nodes that preclude upfront surgery.** Accurate mediastinal staging therefore comes first.\n\n**A. Definitive concurrent chemoradiation for locally advanced disease.** Definitive chemoradiation is used when mediastinal nodal disease precludes upfront surgery, but his mediastinal nodes are clear.\n**B. Surgical evaluation for en bloc resection with the chest wall.** Chest wall invasion with spread limited to a hilar node is assessed for resection, because resection improves local control.\n**C. Palliative radiotherapy to the chest wall with immunotherapy.** Palliative treatment abandons cure for a resectable tumor with clear mediastinal nodes and no distant spread.\n**D. Stereotactic body radiotherapy to the primary tumor alone.** Stereotactic radiotherapy is for small, medically inoperable early-stage tumors, not a bulky tumor invading the chest wall in a patient fit for surgery.\n\nTrap: Definitive concurrent chemoradiation tempts because the disease is locally advanced, but chest wall invasion without mediastinal nodes is assessed for resection, which improves local control.\n\nCurrent practice: By 2025 three cycles of neoadjuvant nivolumab with chemotherapy before surgery were approved for resectable stage IB to IIIA non-small-cell lung cancer, with better event-free survival than chemotherapy alone.\n\nReference · Hazzard 8e, pp. 1424, 1426; Harrison 22e, pp. 623, 625.",
     "ref": "Hazzard 8e, pp. 1424, 1426; Harrison 22e, pp. 623, 625",
     "images": [],
     "topic": 26,
@@ -62847,34 +62847,34 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Definitive concurrent chemoradiation for locally advanced disease.** Definitive chemoradiation is reserved for unresectable stage III disease with mediastinal nodal involvement, whereas his mediastinal nodes are pathologically clear."
+          "body": ". Definitive concurrent chemoradiation for locally advanced disease.** Definitive chemoradiation is used when mediastinal nodal disease precludes upfront surgery, but his mediastinal nodes are clear."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Surgical evaluation for en bloc resection with the chest wall.** Chest wall invasion with limited or no nodal spread warrants evaluation for surgical resection because of improved local control."
+          "body": ". Surgical evaluation for en bloc resection with the chest wall.** Chest wall invasion with spread limited to a hilar node is assessed for resection, because resection improves local control."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Palliative radiotherapy to the chest wall with immunotherapy.** Palliative radiotherapy with immunotherapy foregoes curative-intent resection in a fit patient whose tumor is localized with clear mediastinal nodes and no distant metastases."
+          "body": ". Palliative radiotherapy to the chest wall with immunotherapy.** Palliative treatment abandons cure for a resectable tumor with clear mediastinal nodes and no distant spread."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Stereotactic body radiotherapy to the primary tumor alone.** Stereotactic body radiotherapy targets isolated small tumors (smaller than 5 cm) in patients who refuse or cannot tolerate surgery, not a 6-cm chest-wall-invading tumor in a fit surgical candidate."
+          "body": ". Stereotactic body radiotherapy to the primary tumor alone.** Stereotactic radiotherapy is for small, medically inoperable early-stage tumors, not a bulky tumor invading the chest wall in a patient fit for surgery."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Non-small-cell lung cancer invading the chest wall with limited or no nodal spread is assessed for surgical resection, which improves local control; most stage III (locally advanced) disease instead has mediastinal nodes that preclude upfront surgery.**\n"
+        "text": "**Non-small-cell lung cancer invading the chest wall with limited or no nodal spread is assessed for surgical resection, which improves local control; most stage III (locally advanced) disease instead has mediastinal nodes that preclude upfront surgery.** Accurate mediastinal staging therefore comes first.\n"
       },
       {
         "options": [
@@ -73548,7 +73548,7 @@
       0
     ],
     "t": "Hazzard",
-    "explanation": "**Insulin is partly cleared by the kidney, so the dose must often be reduced substantially in renal insufficiency, and kidney failure is a physiologic risk factor for hypoglycemia.**\n\n**A. Less renal insulin clearance; reduce the dose.** Because insulin is partly cleared by the kidneys, a filtration drop from 55 to 28 mL/min/1.73 m² prolongs insulin action and requires substantial dose reduction to stop nocturnal lows.\n**B. Kidney decline raises insulin secretion; add a snack.** Chronic kidney disease impairs insulin clearance and counterregulatory glucagon responses rather than boosting endogenous insulin secretion, so a bedtime snack leaves excess insulin uncorrected.\n**C. Kidney decline boosts muscle uptake; switch insulin type.** Renal insufficiency slows insulin clearance rather than raising muscle uptake, and switching glargine to a peaked intermediate-acting insulin increases nocturnal hypoglycemia risk.\n**D. Less hepatic output from uremia; stop the insulin.** Reduced kidney clearance calls for lowering the insulin dose rather than stopping insulin completely, which would cause severe hyperglycemia.\n\nTrap: Adding a snack is tempting as a quick fix for night lows, but the cause is reduced renal insulin clearance, whereas a lower dose treats it.\n\nReference · Hazzard 8e, ch. 99, p. 1584, Table 99-15.",
+    "explanation": "**Insulin is partly cleared by the kidney, so the dose must often be reduced substantially in renal insufficiency, and kidney failure is a physiologic risk factor for hypoglycemia.**\n\n**A. Less renal insulin clearance; reduce the dose.** Reduced renal clearance prolongs insulin action, so the dose is reduced to stop the night-time lows.\n**B. Kidney decline raises insulin secretion; add a snack.** Kidney decline does not stimulate insulin secretion, and a snack leaves the excess insulin in place.\n**C. Kidney decline boosts muscle uptake; switch insulin type.** The change is slower insulin clearance, and intermediate-acting insulin adds a peak that raises night-time risk.\n**D. Less hepatic output from uremia; stop the insulin.** She needs a lower dose rather than removal of all insulin, which would leave her hyperglycemic.\n\nTrap: Adding a snack is tempting as a quick fix for night lows, but the cause is reduced renal insulin clearance, whereas a lower dose treats it.\n\nReference · Hazzard 8e, ch. 99, p. 1584, Table 99-15.",
     "ref": "Hazzard 8e, ch. 99, p. 1584, Table 99-15",
     "images": [],
     "topic": 24,
@@ -73569,28 +73569,28 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Less renal insulin clearance; reduce the dose.** Because insulin is partly cleared by the kidneys, a filtration drop from 55 to 28 mL/min/1.73 m² prolongs insulin action and requires substantial dose reduction to stop nocturnal lows."
+          "body": ". Less renal insulin clearance; reduce the dose.** Reduced renal clearance prolongs insulin action, so the dose is reduced to stop the night-time lows."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Kidney decline raises insulin secretion; add a snack.** Chronic kidney disease impairs insulin clearance and counterregulatory glucagon responses rather than boosting endogenous insulin secretion, so a bedtime snack leaves excess insulin uncorrected."
+          "body": ". Kidney decline raises insulin secretion; add a snack.** Kidney decline does not stimulate insulin secretion, and a snack leaves the excess insulin in place."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Kidney decline boosts muscle uptake; switch insulin type.** Renal insufficiency slows insulin clearance rather than raising muscle uptake, and switching glargine to a peaked intermediate-acting insulin increases nocturnal hypoglycemia risk."
+          "body": ". Kidney decline boosts muscle uptake; switch insulin type.** The change is slower insulin clearance, and intermediate-acting insulin adds a peak that raises night-time risk."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Less hepatic output from uremia; stop the insulin.** Reduced kidney clearance calls for lowering the insulin dose rather than stopping insulin completely, which would cause severe hyperglycemia."
+          "body": ". Less hepatic output from uremia; stop the insulin.** She needs a lower dose rather than removal of all insulin, which would leave her hyperglycemic."
         }
       ]
     ],
@@ -78888,7 +78888,7 @@
       1
     ],
     "t": "AGS Beers 2023",
-    "explanation": "**Antipsychotics increase the risk of stroke, cognitive decline and mortality in dementia and are avoided for behavioral problems unless nonpharmacologic options have failed or the patient threatens substantial harm.**\n\n**A. Start low-dose risperidone tonight to calm her.** Antipsychotics are avoided for behavioral problems unless nonpharmacologic options have failed and the patient threatens substantial harm to self or others. Simply refusing oral medicines without threatening harm does not justify starting risperidone.\n**B. Discuss stroke and mortality; try nondrug steps.** Discussing stroke and mortality risks with her proxy and trying behavioral and environmental measures aligns with her proxy's comfort goals and avoids premature medication harm.\n**C. Prescribe quetiapine as needed at night.** Both typical and atypical antipsychotics, including quetiapine used chronically or persistently as needed, carry the same cerebrovascular, cognitive, and mortality hazards in dementia.\n**D. Use scheduled low-dose lorazepam for the agitation.** Benzodiazepines such as lorazepam increase risks of cognitive impairment, delirium, falls, fractures, and physical dependence in older adults and are avoided in dementia.\n\nTrap: Scheduled lorazepam is tempting as gentler, but benzodiazepines are also avoided in dementia.\n\nReference · AGS Beers Criteria 2023, J Am Geriatr Soc 2023;71, Tables 2 and 3.",
+    "explanation": "**Antipsychotics increase the risk of stroke, cognitive decline and mortality in dementia and are avoided for behavioral problems unless nonpharmacologic options have failed or the patient threatens substantial harm.**\n\n**A. Start low-dose risperidone tonight to calm her.** Refusing medicines without threatening harm does not meet the conditions for antipsychotic use.\n**B. Discuss stroke and mortality; try nondrug steps.** A risk discussion and nondrug steps follow the recommendation and her proxy's goals.\n**C. Prescribe quetiapine as needed at night.** As-needed antipsychotics carry the same stroke and mortality risks, so they are also avoided.\n**D. Use scheduled low-dose lorazepam for the agitation.** Benzodiazepines are avoided in dementia, because they worsen cognition and raise falls.\n\nTrap: Scheduled lorazepam is tempting as gentler, but benzodiazepines are also avoided in dementia.\n\nReference · AGS Beers Criteria 2023, J Am Geriatr Soc 2023;71, Tables 2 and 3.",
     "ref": "AGS Beers Criteria 2023, J Am Geriatr Soc 2023;71, Tables 2 and 3",
     "images": [],
     "topic": 8,
@@ -78910,28 +78910,28 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Start low-dose risperidone tonight to calm her.** Antipsychotics are avoided for behavioral problems unless nonpharmacologic options have failed and the patient threatens substantial harm to self or others. Simply refusing oral medicines without threatening harm does not justify starting risperidone."
+          "body": ". Start low-dose risperidone tonight to calm her.** Refusing medicines without threatening harm does not meet the conditions for antipsychotic use."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Discuss stroke and mortality; try nondrug steps.** Discussing stroke and mortality risks with her proxy and trying behavioral and environmental measures aligns with her proxy's comfort goals and avoids premature medication harm."
+          "body": ". Discuss stroke and mortality; try nondrug steps.** A risk discussion and nondrug steps follow the recommendation and her proxy's goals."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Prescribe quetiapine as needed at night.** Both typical and atypical antipsychotics, including quetiapine used chronically or persistently as needed, carry the same cerebrovascular, cognitive, and mortality hazards in dementia."
+          "body": ". Prescribe quetiapine as needed at night.** As-needed antipsychotics carry the same stroke and mortality risks, so they are also avoided."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Use scheduled low-dose lorazepam for the agitation.** Benzodiazepines such as lorazepam increase risks of cognitive impairment, delirium, falls, fractures, and physical dependence in older adults and are avoided in dementia."
+          "body": ". Use scheduled low-dose lorazepam for the agitation.** Benzodiazepines are avoided in dementia, because they worsen cognition and raise falls."
         }
       ]
     ],
@@ -93658,7 +93658,7 @@
       1
     ],
     "t": "Hazzard",
-    "explanation": "**In the final days of life, people with type 2 diabetes on diet or metformin can stop glucose monitoring, and care aims at a painless, symptom-free death.**\n\n**A. Continue checks and treat any value above 180 mg/dL.** Tight targets like 180 mg/dL do not apply in Stage D terminal care, where end-of-life glucose ranges run from 108 to 270 mg/dL (6 to 15 mmol/L). Preventing severe hyperglycemia above 350 mg/dL avoids symptomatic thirst and dehydration without daily fingerstick burden.\n**B. Stop metformin and stop routine glucose monitoring.** In Stage D (final days of life), both metformin and routine glucose monitoring stop for patients with type 2 diabetes on diet or metformin, prioritizing a painless, symptom-free death.\n**C. Switch metformin to basal insulin for steadier control.** Switching to basal insulin in a dying patient eating little adds injection burden and hypoglycemia risk. Even in Stage D patients already on insulin, oral drugs stop and insulin is reduced or paused.\n**D. Keep metformin and check glucose once each morning.** Reducing fingersticks to once daily still adds needless discomfort when capillary glucose monitoring stops altogether in Stage D for metformin-treated patients.\n\nTrap: A single morning check is tempting as a lighter compromise, but for a patient on metformin in his final days, monitoring stops.\n\nReference · Hazzard 8e, ch. 99, p. 1586, Table 99-16.",
+    "explanation": "**In the final days of life, people with type 2 diabetes on diet or metformin can stop glucose monitoring, and care aims at a painless, symptom-free death.**\n\n**A. Continue checks and treat any value above 180 mg/dL.** Strict targets no longer apply, because the end-of-life glucose range runs up to 270 mg/dL.\n**B. Stop metformin and stop routine glucose monitoring.** On metformin alone in his final days, both the drug and routine monitoring stop.\n**C. Switch metformin to basal insulin for steadier control.** Adding insulin raises the burden and hypoglycemia risk without benefit in his final days.\n**D. Keep metformin and check glucose once each morning.** For patients on metformin in the final days, monitoring stops rather than being reduced.\n\nTrap: A single morning check is tempting as a lighter compromise, but for a patient on metformin in his final days, monitoring stops.\n\nReference · Hazzard 8e, ch. 99, p. 1586, Table 99-16.",
     "ref": "Hazzard 8e, ch. 99, p. 1586, Table 99-16",
     "images": [],
     "topic": 38,
@@ -93679,28 +93679,28 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Continue checks and treat any value above 180 mg/dL.** Tight targets like 180 mg/dL do not apply in Stage D terminal care, where end-of-life glucose ranges run from 108 to 270 mg/dL (6 to 15 mmol/L). Preventing severe hyperglycemia above 350 mg/dL avoids symptomatic thirst and dehydration without daily fingerstick burden."
+          "body": ". Continue checks and treat any value above 180 mg/dL.** Strict targets no longer apply, because the end-of-life glucose range runs up to 270 mg/dL."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Stop metformin and stop routine glucose monitoring.** In Stage D (final days of life), both metformin and routine glucose monitoring stop for patients with type 2 diabetes on diet or metformin, prioritizing a painless, symptom-free death."
+          "body": ". Stop metformin and stop routine glucose monitoring.** On metformin alone in his final days, both the drug and routine monitoring stop."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Switch metformin to basal insulin for steadier control.** Switching to basal insulin in a dying patient eating little adds injection burden and hypoglycemia risk. Even in Stage D patients already on insulin, oral drugs stop and insulin is reduced or paused."
+          "body": ". Switch metformin to basal insulin for steadier control.** Adding insulin raises the burden and hypoglycemia risk without benefit in his final days."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Keep metformin and check glucose once each morning.** Reducing fingersticks to once daily still adds needless discomfort when capillary glucose monitoring stops altogether in Stage D for metformin-treated patients."
+          "body": ". Keep metformin and check glucose once each morning.** For patients on metformin in the final days, monitoring stops rather than being reduced."
         }
       ]
     ],
@@ -103150,7 +103150,7 @@
       1
     ],
     "t": "Hazzard",
-    "explanation": "**Urgency incontinence drugs are either antimuscarinics or beta-3 agonists; patients with cognitive impairment must be monitored for delirium on antimuscarinics.**\n\n**A. Oxybutynin patch twice weekly.** Although the transdermal oxybutynin patch (3.9 mg daily, applied twice weekly) reduces dry mouth compared with oral tablets, it delivers the same antimuscarinic drug. It still carries systemic central anticholinergic risk of delirium.\n**B. Mirabegron 25 mg once daily.** Mirabegron (25 to 50 mg daily) is a beta-3 agonist that relaxes bladder smooth muscle without muscarinic blockade, avoiding anticholinergic cognitive decline. Beta-3 agonists are avoided only in uncontrolled hypertension, and 132/80 mm Hg is controlled.\n**C. Tolterodine 1 mg twice daily.** Tolterodine (1 to 2 mg twice daily) is an antimuscarinic bladder relaxant that blocks muscarinic receptors. It carries the same class risk of drug-induced delirium and cognitive worsening that solifenacin triggered.\n**D. Darifenacin 7.5 mg once daily.** Darifenacin (7.5 to 15 mg daily) is likewise an antimuscarinic agent. Switching within the antimuscarinic class does not eliminate anticholinergic central nervous system effects in a patient with mild cognitive impairment.\n\nTrap: The oxybutynin patch tempts because transdermal delivery lowers dry mouth, yet it remains an antimuscarinic agent carrying the same cognitive toxicity.\n\nReference · Hazzard 8e, ch. 47, pp. 711–714, Table 47-12.",
+    "explanation": "**Bladder relaxants are either antimuscarinic or beta-3 agonist, and patients with cognitive impairment on antimuscarinics must be watched for drug-induced delirium.** Beta-3 agonists such as mirabegron should not be used in uncontrolled hypertension.\n\n**A. Oxybutynin patch twice weekly.** The patch causes less dry mouth, but it delivers the same antimuscarinic drug with its cognitive effects.\n**B. Mirabegron 25 mg once daily.** A beta-3 agonist has no anticholinergic action, and her blood pressure of 132/80 is controlled.\n**C. Tolterodine 1 mg twice daily.** Tolterodine is an antimuscarinic, the class that caused her confusion, so it would repeat the problem.\n**D. Darifenacin 7.5 mg once daily.** Darifenacin is also an antimuscarinic, so it carries the same class risk of confusion.\n\nTrap: The oxybutynin patch is tempting because it causes less dry mouth than tablets, but it is still an antimuscarinic with the cognitive effects she has just shown.\n\nReference · Hazzard 8e, ch. 47, pp. 711–714, Table 47-12.",
     "ref": "Hazzard 8e, ch. 47, pp. 711–714, Table 47-12",
     "images": [],
     "topic": 11,
@@ -103171,34 +103171,34 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Oxybutynin patch twice weekly.** Although the transdermal oxybutynin patch (3.9 mg daily, applied twice weekly) reduces dry mouth compared with oral tablets, it delivers the same antimuscarinic drug. It still carries systemic central anticholinergic risk of delirium."
+          "body": ". Oxybutynin patch twice weekly.** The patch causes less dry mouth, but it delivers the same antimuscarinic drug with its cognitive effects."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Mirabegron 25 mg once daily.** Mirabegron (25 to 50 mg daily) is a beta-3 agonist that relaxes bladder smooth muscle without muscarinic blockade, avoiding anticholinergic cognitive decline. Beta-3 agonists are avoided only in uncontrolled hypertension, and 132/80 mm Hg is controlled."
+          "body": ". Mirabegron 25 mg once daily.** A beta-3 agonist has no anticholinergic action, and her blood pressure of 132/80 is controlled."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Tolterodine 1 mg twice daily.** Tolterodine (1 to 2 mg twice daily) is an antimuscarinic bladder relaxant that blocks muscarinic receptors. It carries the same class risk of drug-induced delirium and cognitive worsening that solifenacin triggered."
+          "body": ". Tolterodine 1 mg twice daily.** Tolterodine is an antimuscarinic, the class that caused her confusion, so it would repeat the problem."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Darifenacin 7.5 mg once daily.** Darifenacin (7.5 to 15 mg daily) is likewise an antimuscarinic agent. Switching within the antimuscarinic class does not eliminate anticholinergic central nervous system effects in a patient with mild cognitive impairment."
+          "body": ". Darifenacin 7.5 mg once daily.** Darifenacin is also an antimuscarinic, so it carries the same class risk of confusion."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Urgency incontinence drugs are either antimuscarinics or beta-3 agonists; patients with cognitive impairment must be monitored for delirium on antimuscarinics.**\n"
+        "text": "**Bladder relaxants are either antimuscarinic or beta-3 agonist, and patients with cognitive impairment on antimuscarinics must be watched for drug-induced delirium.** Beta-3 agonists such as mirabegron should not be used in uncontrolled hypertension.\n"
       },
       {
         "options": [
@@ -103221,7 +103221,7 @@
         ]
       },
       {
-        "text": "\nTrap: The oxybutynin patch tempts because transdermal delivery lowers dry mouth, yet it remains an antimuscarinic agent carrying the same cognitive toxicity.\n\nReference · Hazzard 8e, ch. 47, pp. 711–714, Table 47-12."
+        "text": "\nTrap: The oxybutynin patch is tempting because it causes less dry mouth than tablets, but it is still an antimuscarinic with the cognitive effects she has just shown.\n\nReference · Hazzard 8e, ch. 47, pp. 711–714, Table 47-12."
       }
     ],
     "content_changed": true
@@ -125034,7 +125034,7 @@
       2
     ],
     "t": "Hazzard",
-    "explanation": "**Metformin's commonest side effect is gastrointestinal discomfort with anorexia and weight loss, so in an undernourished woman with a glycated hemoglobin of 6.3% it is stopped.**\n\n**A. Keep metformin and add an oral nutrition supplement.** Adding a supplement leaves the drug causing gastrointestinal diarrhea and abdominal discomfort active.\n**B. Switch to the extended-release form at the same dose.** Metformin should be avoided during acute hospitalization for major illness causing tissue hypoperfusion and lactic acidosis, making discontinuation safer than switching to extended-release metformin.\n**C. Stop metformin and recheck her weight and glucose.** Her 4-kg weight loss to a body mass index of 19, loose stools, and glycated hemoglobin of 6.3%—far below the relaxed target below 8.5% for frail or poor-health older adults—justify stopping metformin and monitoring glucose.\n**D. Keep metformin and add mirtazapine for her appetite.** Prescribing mirtazapine for metformin-induced anorexia creates a prescribing cascade, adding polypharmacy and sedation while the offending gastrointestinal drug continues.\n\nTrap: Switching to the extended-release form is tempting for loose stools because it causes fewer gastrointestinal effects, but in an undernourished woman stopping the drug suits her better.\n\nReference · Hazzard 8e, ch. 99, pp. 1571, 1576–1577, Tables 99-6 and 99-11.",
+    "explanation": "**Metformin's commonest side effect is gastrointestinal discomfort, sometimes with less appetite and weight loss, so in an undernourished woman with a glycated hemoglobin of 6.3% it is stopped.**\n\n**A. Keep metformin and add an oral nutrition supplement.** A supplement adds calories while the drug behind her poor appetite and loose stools continues.\n**B. Switch to the extended-release form at the same dose.** The extended-release form causes fewer gastrointestinal effects, but she is already underweight, so stopping the drug suits her better than changing its form.\n**C. Stop metformin and recheck her weight and glucose.** Her symptoms, falling weight and glycated hemoglobin of 6.3% leave room to stop the drug and follow her glucose.\n**D. Keep metformin and add mirtazapine for her appetite.** Mirtazapine would treat one drug's side effect with another, adding polypharmacy while the cause continues.\n\nTrap: Switching to the extended-release form is tempting for loose stools because it causes fewer gastrointestinal effects, but in an undernourished woman stopping the drug suits her better.\n\nReference · Hazzard 8e, ch. 99, pp. 1571, 1576–1577, Tables 99-6 and 99-11.",
     "ref": "Hazzard 8e, ch. 99, pp. 1571, 1576–1577, Tables 99-6 and 99-11",
     "images": [],
     "topic": 22,
@@ -125055,34 +125055,34 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Keep metformin and add an oral nutrition supplement.** Adding a supplement leaves the drug causing gastrointestinal diarrhea and abdominal discomfort active."
+          "body": ". Keep metformin and add an oral nutrition supplement.** A supplement adds calories while the drug behind her poor appetite and loose stools continues."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Switch to the extended-release form at the same dose.** Metformin should be avoided during acute hospitalization for major illness causing tissue hypoperfusion and lactic acidosis, making discontinuation safer than switching to extended-release metformin."
+          "body": ". Switch to the extended-release form at the same dose.** The extended-release form causes fewer gastrointestinal effects, but she is already underweight, so stopping the drug suits her better than changing its form."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Stop metformin and recheck her weight and glucose.** Her 4-kg weight loss to a body mass index of 19, loose stools, and glycated hemoglobin of 6.3%—far below the relaxed target below 8.5% for frail or poor-health older adults—justify stopping metformin and monitoring glucose."
+          "body": ". Stop metformin and recheck her weight and glucose.** Her symptoms, falling weight and glycated hemoglobin of 6.3% leave room to stop the drug and follow her glucose."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Keep metformin and add mirtazapine for her appetite.** Prescribing mirtazapine for metformin-induced anorexia creates a prescribing cascade, adding polypharmacy and sedation while the offending gastrointestinal drug continues."
+          "body": ". Keep metformin and add mirtazapine for her appetite.** Mirtazapine would treat one drug's side effect with another, adding polypharmacy while the cause continues."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Metformin's commonest side effect is gastrointestinal discomfort with anorexia and weight loss, so in an undernourished woman with a glycated hemoglobin of 6.3% it is stopped.**\n"
+        "text": "**Metformin's commonest side effect is gastrointestinal discomfort, sometimes with less appetite and weight loss, so in an undernourished woman with a glycated hemoglobin of 6.3% it is stopped.**\n"
       },
       {
         "options": [
@@ -126788,7 +126788,7 @@
       1
     ],
     "t": "Hazzard",
-    "explanation": "**Nonpharmacologic care is the treatment for every delirious patient, and a drug is added only when symptoms interrupt needed therapy or endanger the patient or others.**\n\n**A. Haloperidol 0.25 mg by mouth at bedtime, repeated every 30 minutes if needed.** Haloperidol starting at 0.25 mg every 30 minutes is reserved as a last resort for dangerous agitation, and carries extrapyramidal toxicity, prolonged delirium, and increased dementia mortality.\n**B. No drug; glasses and hearing aid, a clock, family nearby and quiet nights.** Sensory aids, orienting clocks, family presence, and uninterrupted nighttime sleep address reversible triggers directly and cut sleeping medication use from 54% to 31% without prolonging confusion.\n**C. Quetiapine 12.5 mg by mouth each evening, within a 25 mg daily maximum.** Quetiapine 12.5 mg with a 25 mg daily limit matches the geriatric starting dose, yet atypical antipsychotics do not reduce delirium duration, severity, or mortality.\n**D. Lorazepam 0.5 mg by mouth at bedtime to settle the hallucinations and sleep.** Benzodiazepines such as lorazepam are avoided first-line outside alcohol or drug withdrawal and seizures because they oversedate and worsen acute mental status.\n\nTrap: Quetiapine 12.5 mg in the evening tempts because the dose matches the low starting dose for older patients, but a correct dose does not create an indication when he is calm and endangers no one.\n\nReference · Hazzard 8e, ch. 58, pp. 888–889.",
+    "explanation": "**Nonpharmacologic care is the treatment for every delirious patient, and a drug is added only when symptoms interrupt needed therapy or endanger the patient or others.** Hallucinations in a calm, cooperative patient meet neither condition.\n\n**A. Haloperidol 0.25 mg by mouth at bedtime, repeated every 30 minutes if needed.** Haloperidol is the preferred drug only as a last resort for agitation that endangers him or his care, and calm hallucinations are not that.\n**B. No drug; glasses and hearing aid, a clock, family nearby and quiet nights.** Sensory aids, orienting cues, family presence and an uninterrupted night's sleep are the mainstay of treatment and meet his needs.\n**C. Quetiapine 12.5 mg by mouth each evening, within a 25 mg daily maximum.** The dose is right but the indication is missing, and trials of atypical antipsychotics showed no effect on delirium duration or severity.\n**D. Lorazepam 0.5 mg by mouth at bedtime to settle the hallucinations and sleep.** Benzodiazepines are not first-line in delirium because they oversedate and worsen mental status.\n\nTrap: Quetiapine 12.5 mg in the evening tempts because the dose matches the low starting dose for older patients, but a correct dose does not create an indication when he is calm and endangers no one.\n\nReference · Hazzard 8e, ch. 58, pp. 888–889.",
     "ref": "Hazzard 8e, ch. 58, pp. 888–889",
     "images": [],
     "topic": 5,
@@ -126809,34 +126809,34 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Haloperidol 0.25 mg by mouth at bedtime, repeated every 30 minutes if needed.** Haloperidol starting at 0.25 mg every 30 minutes is reserved as a last resort for dangerous agitation, and carries extrapyramidal toxicity, prolonged delirium, and increased dementia mortality."
+          "body": ". Haloperidol 0.25 mg by mouth at bedtime, repeated every 30 minutes if needed.** Haloperidol is the preferred drug only as a last resort for agitation that endangers him or his care, and calm hallucinations are not that."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". No drug; glasses and hearing aid, a clock, family nearby and quiet nights.** Sensory aids, orienting clocks, family presence, and uninterrupted nighttime sleep address reversible triggers directly and cut sleeping medication use from 54% to 31% without prolonging confusion."
+          "body": ". No drug; glasses and hearing aid, a clock, family nearby and quiet nights.** Sensory aids, orienting cues, family presence and an uninterrupted night's sleep are the mainstay of treatment and meet his needs."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Quetiapine 12.5 mg by mouth each evening, within a 25 mg daily maximum.** Quetiapine 12.5 mg with a 25 mg daily limit matches the geriatric starting dose, yet atypical antipsychotics do not reduce delirium duration, severity, or mortality."
+          "body": ". Quetiapine 12.5 mg by mouth each evening, within a 25 mg daily maximum.** The dose is right but the indication is missing, and trials of atypical antipsychotics showed no effect on delirium duration or severity."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Lorazepam 0.5 mg by mouth at bedtime to settle the hallucinations and sleep.** Benzodiazepines such as lorazepam are avoided first-line outside alcohol or drug withdrawal and seizures because they oversedate and worsen acute mental status."
+          "body": ". Lorazepam 0.5 mg by mouth at bedtime to settle the hallucinations and sleep.** Benzodiazepines are not first-line in delirium because they oversedate and worsen mental status."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Nonpharmacologic care is the treatment for every delirious patient, and a drug is added only when symptoms interrupt needed therapy or endanger the patient or others.**\n"
+        "text": "**Nonpharmacologic care is the treatment for every delirious patient, and a drug is added only when symptoms interrupt needed therapy or endanger the patient or others.** Hallucinations in a calm, cooperative patient meet neither condition.\n"
       },
       {
         "options": [
@@ -128639,7 +128639,7 @@
       3
     ],
     "t": "Hazzard",
-    "explanation": "**Sleep-wake disruption in delirium is managed by keeping days active and nights quiet, with night medications and procedures rescheduled to allow an uninterrupted period of sleep.**\n\n**A. Let her nap after lunch to make up lost sleep, keeping the routine night checks.** Daytime napping worsens day–night reversal, and keeping routine 02:00 vital signs and 05:00 blood draws breaks the uninterrupted nighttime sleep window essential to delirium care.\n**B. Leave a night-light on and the door open so staff can see her, with hourly checks.** While closer nursing observation or a sitter helps disruptive patients safely, leaving lights bright and doors open with hourly checks fragments sleep and worsens agitation.\n**C. Melatonin at 21:00 nightly, with blinds kept closed by day so she can rest while ill.** Trials of melatonin and ramelteon in delirium have yielded mixed results, while darkened daytime rooms remove orientation cues.\n**D. Up in a chair with activities by day, a dark quiet room and night care regrouped.** Daytime chair mobility, sensory aids, and structured activities combat immobilization while regrouped nocturnal care protects uninterrupted sleep.\n\nTrap: Melatonin at night tempts as a gentle sleep aid, but its trials in delirium have been mixed, and the darkened days it is paired with deepen the reversed cycle.\n\nReference · Hazzard 8e, ch. 58, pp. 888–889, Table 58-5.",
+    "explanation": "**Sleep-wake disruption in delirium is managed by keeping days active and nights quiet, with night medications and procedures rescheduled to allow an uninterrupted period of sleep.** This may need unit-wide changes to medication rounds and vital-sign timing.\n\n**A. Let her nap after lunch to make up lost sleep, keeping the routine night checks.** Daytime sleep deepens the reversed cycle, and the 02:00 and 05:00 interruptions are exactly what the protocol reschedules.\n**B. Leave a night-light on and the door open so staff can see her, with hourly checks.** Supervision matters, but corridor noise and hourly checks break the uninterrupted sleep period that is central to management.\n**C. Melatonin at 21:00 nightly, with blinds kept closed by day so she can rest while ill.** Trials of melatonin and ramelteon have shown mixed results, and a dark room by day removes the daytime cues she needs.\n**D. Up in a chair with activities by day, a dark quiet room and night care regrouped.** Daytime activities with a quiet, low-lit room at night and a rescheduled nebulizer, vital signs and blood tests restore the cycle.\n\nTrap: Melatonin at night tempts as a gentle sleep aid, but its trials in delirium have been mixed, and the darkened days it is paired with deepen the reversed cycle.\n\nReference · Hazzard 8e, ch. 58, pp. 888–889, Table 58-5.",
     "ref": "Hazzard 8e, ch. 58, pp. 888–889, Table 58-5",
     "images": [],
     "topic": 5,
@@ -128660,34 +128660,34 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Let her nap after lunch to make up lost sleep, keeping the routine night checks.** Daytime napping worsens day–night reversal, and keeping routine 02:00 vital signs and 05:00 blood draws breaks the uninterrupted nighttime sleep window essential to delirium care."
+          "body": ". Let her nap after lunch to make up lost sleep, keeping the routine night checks.** Daytime sleep deepens the reversed cycle, and the 02:00 and 05:00 interruptions are exactly what the protocol reschedules."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Leave a night-light on and the door open so staff can see her, with hourly checks.** While closer nursing observation or a sitter helps disruptive patients safely, leaving lights bright and doors open with hourly checks fragments sleep and worsens agitation."
+          "body": ". Leave a night-light on and the door open so staff can see her, with hourly checks.** Supervision matters, but corridor noise and hourly checks break the uninterrupted sleep period that is central to management."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Melatonin at 21:00 nightly, with blinds kept closed by day so she can rest while ill.** Trials of melatonin and ramelteon in delirium have yielded mixed results, while darkened daytime rooms remove orientation cues."
+          "body": ". Melatonin at 21:00 nightly, with blinds kept closed by day so she can rest while ill.** Trials of melatonin and ramelteon have shown mixed results, and a dark room by day removes the daytime cues she needs."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Up in a chair with activities by day, a dark quiet room and night care regrouped.** Daytime chair mobility, sensory aids, and structured activities combat immobilization while regrouped nocturnal care protects uninterrupted sleep."
+          "body": ". Up in a chair with activities by day, a dark quiet room and night care regrouped.** Daytime activities with a quiet, low-lit room at night and a rescheduled nebulizer, vital signs and blood tests restore the cycle."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Sleep-wake disruption in delirium is managed by keeping days active and nights quiet, with night medications and procedures rescheduled to allow an uninterrupted period of sleep.**\n"
+        "text": "**Sleep-wake disruption in delirium is managed by keeping days active and nights quiet, with night medications and procedures rescheduled to allow an uninterrupted period of sleep.** This may need unit-wide changes to medication rounds and vital-sign timing.\n"
       },
       {
         "options": [
@@ -134364,7 +134364,7 @@
       1
     ],
     "t": "Hazzard",
-    "explanation": "**Chronic traumatic encephalopathy is diagnosed neuropathologically, and no neuroimaging, laboratory or cognitive test can diagnose it definitively during life.**\n\n**A. Brain magnetic resonance imaging showing frontal atrophy.** Brain magnetic resonance imaging helps exclude mimics or suggest tau deposition. However, cortical atrophy is nonspecific and cannot establish chronic traumatic encephalopathy during life.\n**B. Neuropathologic examination of the brain after death.** Autopsy alone confirms the pathognomonic lesion: focal perivascular accumulation of hyperphosphorylated tau in neurons and dot-like neurites around small arterioles at the depths of cortical sulci.\n**C. Memory testing that documents decline over time.** Neuropsychological testing maps deficits in memory, attention, language, and visuospatial skills to characterize the syndrome. Because clinical features overlap with Alzheimer disease, cognitive decline over time cannot establish neuropathology.\n**D. A confirmed history of repeated head impacts.** Cumulative repetitive head impacts (such as his 15 rugby seasons) correlate with pathologic severity in a dose-response manner. Still, exposure history supports clinical suspicion rather than proving the diagnostic sulcal tau lesion.\n\nTrap: A history of repeated head impacts tempts as proof because it is the known exposure, but exposure cannot show the brain lesion that defines the diagnosis.\n\nReference · Hazzard 8e, ch. 64, pp. 997, 1000.",
+    "explanation": "**Chronic traumatic encephalopathy is diagnosed neuropathologically, and no neuroimaging, laboratory or cognitive test can diagnose it definitively during life.** Its clinical picture is nonspecific, so evaluation in life characterizes the syndrome and excludes other causes.\n\n**A. Brain magnetic resonance imaging showing frontal atrophy.** Atrophy on imaging is nonspecific, and no neuroimaging test can definitively diagnose the disease during life.\n**B. Neuropathologic examination of the brain after death.** Definitive diagnosis can only be made at autopsy, by the perivascular tau lesion at the depths of the cortical sulci.\n**C. Memory testing that documents decline over time.** Neuropsychological testing maps deficits in memory and attention, but no cognitive test can diagnose the disease during life.\n**D. A confirmed history of repeated head impacts.** Repetitive head impacts are the exposure linked to the disease, but exposure cannot show the brain lesion that defines it.\n\nTrap: A history of repeated head impacts tempts as proof because it is the known exposure, but exposure cannot show the brain lesion that defines the diagnosis.\n\nReference · Hazzard 8e, ch. 64, pp. 997, 1000.",
     "ref": "Hazzard 8e, ch. 64, pp. 997, 1000",
     "images": [],
     "topic": 6,
@@ -134386,34 +134386,34 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Brain magnetic resonance imaging showing frontal atrophy.** Brain magnetic resonance imaging helps exclude mimics or suggest tau deposition. However, cortical atrophy is nonspecific and cannot establish chronic traumatic encephalopathy during life."
+          "body": ". Brain magnetic resonance imaging showing frontal atrophy.** Atrophy on imaging is nonspecific, and no neuroimaging test can definitively diagnose the disease during life."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Neuropathologic examination of the brain after death.** Autopsy alone confirms the pathognomonic lesion: focal perivascular accumulation of hyperphosphorylated tau in neurons and dot-like neurites around small arterioles at the depths of cortical sulci."
+          "body": ". Neuropathologic examination of the brain after death.** Definitive diagnosis can only be made at autopsy, by the perivascular tau lesion at the depths of the cortical sulci."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Memory testing that documents decline over time.** Neuropsychological testing maps deficits in memory, attention, language, and visuospatial skills to characterize the syndrome. Because clinical features overlap with Alzheimer disease, cognitive decline over time cannot establish neuropathology."
+          "body": ". Memory testing that documents decline over time.** Neuropsychological testing maps deficits in memory and attention, but no cognitive test can diagnose the disease during life."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". A confirmed history of repeated head impacts.** Cumulative repetitive head impacts (such as his 15 rugby seasons) correlate with pathologic severity in a dose-response manner. Still, exposure history supports clinical suspicion rather than proving the diagnostic sulcal tau lesion."
+          "body": ". A confirmed history of repeated head impacts.** Repetitive head impacts are the exposure linked to the disease, but exposure cannot show the brain lesion that defines it."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Chronic traumatic encephalopathy is diagnosed neuropathologically, and no neuroimaging, laboratory or cognitive test can diagnose it definitively during life.**\n"
+        "text": "**Chronic traumatic encephalopathy is diagnosed neuropathologically, and no neuroimaging, laboratory or cognitive test can diagnose it definitively during life.** Its clinical picture is nonspecific, so evaluation in life characterizes the syndrome and excludes other causes.\n"
       },
       {
         "options": [
@@ -154942,7 +154942,7 @@
       0
     ],
     "t": "Hazzard",
-    "explanation": "**The body mass index, airflow obstruction, dyspnea, and exercise capacity (BODE) index captures multidimensional prognosis in chronic obstructive pulmonary disease (COPD), because forced expiratory volume in 1 second (FEV1) alone is insufficient.**\n\n**A. Body mass, obstruction, dyspnea and exercise index.** Her weight of 42 kg at 160 cm (low body mass index), FEV1 of 45% predicted, dressing dyspnea, and 180-meter 6-minute walk directly supply all four components of the index. Together they predict hospitalization and mortality risk.\n**B. Age, dyspnea and airflow obstruction index.** The age, dyspnea, and airflow obstruction index omits both nutritional status (body mass index) and measured 6-minute walk exercise capacity. It therefore misses her 42 kg weight loss and 180-meter walk limitation.\n**C. COPD Comorbidity Test, a score of other diseases.** The COPD Comorbidity Test scores mortality burden from coexisting chronic diseases. Because she has no other chronic conditions, a comorbidity index cannot capture her pulmonary prognosis.\n**D. COPD Assessment Test, a patient symptom questionnaire.** The COPD Assessment Test is a patient symptom questionnaire rather than a multidimensional prognostic index. It omits her FEV1 of 45% predicted, 42 kg weight, and 180-meter 6-minute walk distance.\n\nTrap: The age, dyspnea and airflow obstruction index is tempting because it is another prognostic score, but it leaves out her low weight and short walk.\n\nReference · Hazzard 8e, ch. 81, pp. 1243, 1245, Table 81-4.",
+    "explanation": "**The body mass index, airflow obstruction, dyspnea and exercise capacity (BODE) index informs prognosis in chronic obstructive pulmonary disease (COPD), because forced expiratory volume in 1 second (FEV1) alone does not capture the burden.**\n\n**A. Body mass, obstruction, dyspnea and exercise index.** Her low weight and short 6-minute walk are both scored here, together with her FEV1 and breathlessness.\n**B. Age, dyspnea and airflow obstruction index.** The age, dyspnea and airflow obstruction (ADO) index leaves out her low weight and her short walk.\n**C. COPD Comorbidity Test, a score of other diseases.** The COPD Comorbidity Test (COTE) index scores coexisting diseases, and she has none.\n**D. COPD Assessment Test, a patient symptom questionnaire.** The COPD Assessment Test (CAT) scores symptoms, so it misses her low weight, FEV1 and measured walk.\n\nTrap: The age, dyspnea and airflow obstruction index is tempting because it is another prognostic score, but it leaves out her low weight and short walk.\n\nReference · Hazzard 8e, ch. 81, pp. 1243, 1245, Table 81-4.",
     "ref": "Hazzard 8e, ch. 81, pp. 1243, 1245, Table 81-4",
     "images": [],
     "topic": 21,
@@ -154963,34 +154963,34 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Body mass, obstruction, dyspnea and exercise index.** Her weight of 42 kg at 160 cm (low body mass index), FEV1 of 45% predicted, dressing dyspnea, and 180-meter 6-minute walk directly supply all four components of the index. Together they predict hospitalization and mortality risk."
+          "body": ". Body mass, obstruction, dyspnea and exercise index.** Her low weight and short 6-minute walk are both scored here, together with her FEV1 and breathlessness."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Age, dyspnea and airflow obstruction index.** The age, dyspnea, and airflow obstruction index omits both nutritional status (body mass index) and measured 6-minute walk exercise capacity. It therefore misses her 42 kg weight loss and 180-meter walk limitation."
+          "body": ". Age, dyspnea and airflow obstruction index.** The age, dyspnea and airflow obstruction (ADO) index leaves out her low weight and her short walk."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". COPD Comorbidity Test, a score of other diseases.** The COPD Comorbidity Test scores mortality burden from coexisting chronic diseases. Because she has no other chronic conditions, a comorbidity index cannot capture her pulmonary prognosis."
+          "body": ". COPD Comorbidity Test, a score of other diseases.** The COPD Comorbidity Test (COTE) index scores coexisting diseases, and she has none."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". COPD Assessment Test, a patient symptom questionnaire.** The COPD Assessment Test is a patient symptom questionnaire rather than a multidimensional prognostic index. It omits her FEV1 of 45% predicted, 42 kg weight, and 180-meter 6-minute walk distance."
+          "body": ". COPD Assessment Test, a patient symptom questionnaire.** The COPD Assessment Test (CAT) scores symptoms, so it misses her low weight, FEV1 and measured walk."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**The body mass index, airflow obstruction, dyspnea, and exercise capacity (BODE) index captures multidimensional prognosis in chronic obstructive pulmonary disease (COPD), because forced expiratory volume in 1 second (FEV1) alone is insufficient.**\n"
+        "text": "**The body mass index, airflow obstruction, dyspnea and exercise capacity (BODE) index informs prognosis in chronic obstructive pulmonary disease (COPD), because forced expiratory volume in 1 second (FEV1) alone does not capture the burden.**\n"
       },
       {
         "options": [
@@ -163430,7 +163430,7 @@
       3
     ],
     "t": "Hazzard",
-    "explanation": "**Calcium gluconate stabilizes the myocardial cell membrane, lowering the risk of cardiac arrest, an effect that is immediate but transient and does not lower potassium.**\n\n**A. Increased urinary potassium excretion by the kidneys.** Forced diuresis with loop diuretics is highly effective at removing potassium when kidney function is preserved. In contrast, intravenous calcium gluconate stabilizes the myocardium without lowering potassium levels.\n**B. Redistribution of extracellular potassium into the cells.** Intravenous insulin (acting fastest, within 15 minutes), inhaled beta-agonists, and intravenous bicarbonate (when metabolic acidosis is present) shift potassium into cells, unlike calcium gluconate.\n**C. Removal of body potassium through the intestine.** Exchange resins such as sodium polystyrene sulfonate (or dialysis when kidney function is impaired) remove potassium from the body via the gut rather than stabilizing the heart.\n**D. Stabilization of the myocardial cell membrane.** In severe hyperkalemia with bradycardia of 42/min and conduction delay, intravenous calcium gluconate immediately but transiently stabilizes the myocardial cell membrane to prevent cardiac arrest while shifting and removal begin.\n\nTrap: Shifting potassium into cells is tempting as rapid, but that is insulin, whereas calcium only protects the heart.\n\nReference · Hazzard 8e, ch. 82, p. 1271.",
+    "explanation": "**Calcium gluconate stabilizes the myocardial cell membrane, lowering the risk of cardiac arrest, an effect that is immediate but transient and does not lower potassium.**\n\n**A. Increased urinary potassium excretion by the kidneys.** Increased urinary potassium loss comes from loop diuretics, rather than calcium.\n**B. Redistribution of extracellular potassium into the cells.** Insulin, inhaled beta-agonists and bicarbonate move potassium into cells, unlike calcium.\n**C. Removal of body potassium through the intestine.** Exchange resins such as sodium polystyrene sulfonate remove potassium through the gut.\n**D. Stabilization of the myocardial cell membrane.** Calcium protects the heart at once, so shifting and removal must still follow.\n\nTrap: Shifting potassium into cells is tempting as rapid, but that is insulin, whereas calcium only protects the heart.\n\nReference · Hazzard 8e, ch. 82, p. 1271.",
     "ref": "Hazzard 8e, ch. 82, p. 1271",
     "images": [],
     "topic": 73,
@@ -163452,28 +163452,28 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Increased urinary potassium excretion by the kidneys.** Forced diuresis with loop diuretics is highly effective at removing potassium when kidney function is preserved. In contrast, intravenous calcium gluconate stabilizes the myocardium without lowering potassium levels."
+          "body": ". Increased urinary potassium excretion by the kidneys.** Increased urinary potassium loss comes from loop diuretics, rather than calcium."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Redistribution of extracellular potassium into the cells.** Intravenous insulin (acting fastest, within 15 minutes), inhaled beta-agonists, and intravenous bicarbonate (when metabolic acidosis is present) shift potassium into cells, unlike calcium gluconate."
+          "body": ". Redistribution of extracellular potassium into the cells.** Insulin, inhaled beta-agonists and bicarbonate move potassium into cells, unlike calcium."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Removal of body potassium through the intestine.** Exchange resins such as sodium polystyrene sulfonate (or dialysis when kidney function is impaired) remove potassium from the body via the gut rather than stabilizing the heart."
+          "body": ". Removal of body potassium through the intestine.** Exchange resins such as sodium polystyrene sulfonate remove potassium through the gut."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Stabilization of the myocardial cell membrane.** In severe hyperkalemia with bradycardia of 42/min and conduction delay, intravenous calcium gluconate immediately but transiently stabilizes the myocardial cell membrane to prevent cardiac arrest while shifting and removal begin."
+          "body": ". Stabilization of the myocardial cell membrane.** Calcium protects the heart at once, so shifting and removal must still follow."
         }
       ]
     ],
@@ -181484,7 +181484,7 @@
       3
     ],
     "t": "Hazzard",
-    "explanation": "**Oral nutrition is preferred for pressure injury healing, and restrictive diets that cut intake should be liberalized with a registered dietitian.**\n\n**A. Megestrol acetate to stimulate her appetite.** Megestrol acetate has never been proved effective for appetite in older adults or nursing home residents and carries steroidal side effects.\n**B. A nasogastric tube to meet her full needs.** Nasogastric or gastrostomy tube feeding has not consistently improved pressure injury healing and brings higher rates of aspiration pneumonia, diarrhea, tube displacement, and death than oral feeding.\n**C. Vitamins A, C, and E with zinc to aid healing.** Supplemental vitamins A, C, E, or zinc lack evidence without a confirmed deficiency, whereas meeting 30 to 35 kcal/kg energy and 1.3 to 1.5 g/kg protein orally aids healing.\n**D. Relax her diet limits with a dietitian.** Liberalizing unpalatable low-salt and diabetic restrictions with a dietitian reverses her poor intake and 3 kg weight loss while keeping oral nutrition.\n\nTrap: Megestrol acetate is tempting for anorexia and 3 kg weight loss, yet it lacks proven benefit in nursing home residents and carries steroidal harms.\n\nReference · Hazzard 8e, ch. 46, pp. 685, 692.",
+    "explanation": "**Feeding by mouth is preferred, and dietary restrictions that cut food and fluid intake should be revised or liberalized, ideally by a dietitian.** Megestrol has never been shown effective in older people.\n\n**A. Megestrol acetate to stimulate her appetite.** Megestrol has never been shown to be effective in older patients or nursing home residents and has steroidal side effects.\n**B. A nasogastric tube to meet her full needs.** Tube feeding has not consistently helped pressure injuries and brings more major complications than an oral diet.\n**C. Vitamins A, C, and E with zinc to aid healing.** No evidence supports supplemental vitamins or minerals for healing without a specific deficiency.\n**D. Relax her diet limits with a dietitian.** Restrictions that cut her intake are relaxed first, managed by a registered dietitian where possible.\n\nTrap: Megestrol is tempting because she is eating poorly and losing weight, but it has never been shown to be effective in older patients. A liberalized diet comes first because dietary restrictions should be revised or liberalized when they result in decreased food and fluid intake.\n\nReference · Hazzard 8e, ch. 46, pp. 685, 692.",
     "ref": "Hazzard 8e, ch. 46, pp. 685, 692",
     "images": [],
     "topic": 10,
@@ -181506,34 +181506,34 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Megestrol acetate to stimulate her appetite.** Megestrol acetate has never been proved effective for appetite in older adults or nursing home residents and carries steroidal side effects."
+          "body": ". Megestrol acetate to stimulate her appetite.** Megestrol has never been shown to be effective in older patients or nursing home residents and has steroidal side effects."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". A nasogastric tube to meet her full needs.** Nasogastric or gastrostomy tube feeding has not consistently improved pressure injury healing and brings higher rates of aspiration pneumonia, diarrhea, tube displacement, and death than oral feeding."
+          "body": ". A nasogastric tube to meet her full needs.** Tube feeding has not consistently helped pressure injuries and brings more major complications than an oral diet."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Vitamins A, C, and E with zinc to aid healing.** Supplemental vitamins A, C, E, or zinc lack evidence without a confirmed deficiency, whereas meeting 30 to 35 kcal/kg energy and 1.3 to 1.5 g/kg protein orally aids healing."
+          "body": ". Vitamins A, C, and E with zinc to aid healing.** No evidence supports supplemental vitamins or minerals for healing without a specific deficiency."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Relax her diet limits with a dietitian.** Liberalizing unpalatable low-salt and diabetic restrictions with a dietitian reverses her poor intake and 3 kg weight loss while keeping oral nutrition."
+          "body": ". Relax her diet limits with a dietitian.** Restrictions that cut her intake are relaxed first, managed by a registered dietitian where possible."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Oral nutrition is preferred for pressure injury healing, and restrictive diets that cut intake should be liberalized with a registered dietitian.**\n"
+        "text": "**Feeding by mouth is preferred, and dietary restrictions that cut food and fluid intake should be revised or liberalized, ideally by a dietitian.** Megestrol has never been shown effective in older people.\n"
       },
       {
         "options": [
@@ -181556,7 +181556,7 @@
         ]
       },
       {
-        "text": "\nTrap: Megestrol acetate is tempting for anorexia and 3 kg weight loss, yet it lacks proven benefit in nursing home residents and carries steroidal harms.\n\nReference · Hazzard 8e, ch. 46, pp. 685, 692."
+        "text": "\nTrap: Megestrol is tempting because she is eating poorly and losing weight, but it has never been shown to be effective in older patients. A liberalized diet comes first because dietary restrictions should be revised or liberalized when they result in decreased food and fluid intake.\n\nReference · Hazzard 8e, ch. 46, pp. 685, 692."
       }
     ],
     "content_changed": true
@@ -188625,7 +188625,7 @@
       3
     ],
     "t": "2022-Jun-Subspec",
-    "explanation": "**Olanzapine causes sedation, orthostatic hypotension, and anticholinergic effects at higher doses. Quetiapine also causes sedation, orthostatic hypotension, and anticholinergic effects at higher doses.**\n\n**A. OLANZAPINE ( זיפרקסה).** Olanzapine causes sedation, orthostatic hypotension, high weight-gain risk, and anticholinergic effects at higher doses.\n**B. RISPERIDONE ( ריספרדל).** Risperidone causes dose-dependent extrapyramidal symptoms, orthostatic hypotension, tardive dyskinesia, and hyperprolactinemia rather than prominent anticholinergic toxicity.\n**C. QUETIAPINE ( סרוקוול).** Quetiapine also produces anticholinergic effects at higher doses alongside sedation and orthostasis without establishing a single strongest agent at unspecified doses.\n**D. HALOPERIDOL.** Haloperidol carries high extrapyramidal symptom risk, sedation, orthostasis, and seizures rather than strong anticholinergic potency.\n\nTrap: Judging anticholinergic potency from sedation alone or without dose context is misleading because anticholinergic effects of atypical antipsychotics appear at higher doses.\n\nKey note: The key accepts א, ב, ג, ד. Question cancelled. Olanzapine and quetiapine can both produce anticholinergic effects at higher doses. The side-effect profiles do not establish a single strongest drug at unspecified doses.\n\nReference · Hazzard 8e, ch. 60, p. 928, Table 60-8.",
+    "explanation": "**Olanzapine causes sedation, orthostatic hypotension, and anticholinergic effects at higher doses. Quetiapine also causes sedation, orthostatic hypotension, and anticholinergic effects at higher doses.**\n\n**A. OLANZAPINE ( זיפרקסה).** Olanzapine causes sedation and anticholinergic effects at higher doses, with a high risk of weight gain.\n**B. RISPERIDONE ( ריספרדל).** Risperidone is associated with orthostatic hypotension, dose-dependent extrapyramidal symptoms, tardive dyskinesia, hyperprolactinemia, sedation, and cognitive effects.\n**C. QUETIAPINE ( סרוקוול).** Quetiapine also causes anticholinergic effects at higher doses, alongside sedation and orthostasis.\n**D. HALOPERIDOL.** Haloperidol carries a high risk of extrapyramidal symptoms, alongside sedation, orthostatic hypotension, and seizure.\n\nTrap: Judging anticholinergic potency from sedation alone or without dose context is misleading because anticholinergic effects of atypical antipsychotics appear at higher doses.\n\nKey note: The key accepts א, ב, ג, ד. Question cancelled. Olanzapine and quetiapine can both produce anticholinergic effects at higher doses. The side-effect profiles do not establish a single strongest drug at unspecified doses.\n\nReference · Hazzard 8e, ch. 60, p. 928, Table 60-8.",
     "ref": "Hazzard 7e · p. 963",
     "images": [],
     "topic": 8,
@@ -188646,28 +188646,28 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". OLANZAPINE ( זיפרקסה).** Olanzapine causes sedation, orthostatic hypotension, high weight-gain risk, and anticholinergic effects at higher doses."
+          "body": ". OLANZAPINE ( זיפרקסה).** Olanzapine causes sedation and anticholinergic effects at higher doses, with a high risk of weight gain."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". RISPERIDONE ( ריספרדל).** Risperidone causes dose-dependent extrapyramidal symptoms, orthostatic hypotension, tardive dyskinesia, and hyperprolactinemia rather than prominent anticholinergic toxicity."
+          "body": ". RISPERIDONE ( ריספרדל).** Risperidone is associated with orthostatic hypotension, dose-dependent extrapyramidal symptoms, tardive dyskinesia, hyperprolactinemia, sedation, and cognitive effects."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". QUETIAPINE ( סרוקוול).** Quetiapine also produces anticholinergic effects at higher doses alongside sedation and orthostasis without establishing a single strongest agent at unspecified doses."
+          "body": ". QUETIAPINE ( סרוקוול).** Quetiapine also causes anticholinergic effects at higher doses, alongside sedation and orthostasis."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". HALOPERIDOL.** Haloperidol carries high extrapyramidal symptom risk, sedation, orthostasis, and seizures rather than strong anticholinergic potency."
+          "body": ". HALOPERIDOL.** Haloperidol carries a high risk of extrapyramidal symptoms, alongside sedation, orthostatic hypotension, and seizure."
         }
       ]
     ],
@@ -191076,7 +191076,7 @@
       3
     ],
     "t": "2022-Jun-Subspec",
-    "explanation": "**The 1990 classification of giant cell arteritis requires three of five findings. Tenderness over the temporal artery is one of them.**\n\n**A. ממצאים בביופסיה של העורק הטמפורלי עם הסננת תאים פולינוקלארים.** Polymorphonuclear infiltration is not the biopsy criterion. A positive temporal artery biopsy shows vasculitis centered at the intima-media junction with predominantly mononuclear cell infiltrates or granulomatous inflammation.\n**B. CRP מוגבר פי 3 מהנורמה.** C-reactive protein is not part of the classification set. The laboratory criterion is an erythrocyte sedimentation rate of at least 50 mm/h by the Westergren method.\n**C. לויקופניה.** Leukopenia is outside the five classification criteria. The remaining clinical criteria are symptom onset at age 50 years or older and a new localized headache.\n**D. רגישות במישוש סביב העורק הטמפורלי.** This is the intended criterion: temporal artery tenderness to palpation or decreased pulsation unrelated to arteriosclerosis of cervical arteries.\n\nTrap: Requiring multinucleated giant cells on temporal artery biopsy can mislead, because multinucleated giant cells are found in only 50% of specimens.\n\nKey note: The key accepts א, ב, ג, ד. Question cancelled on appeal. Temporal artery tenderness is a 1990 classification criterion. The biopsy criterion concerns mononuclear or granulomatous inflammation. The laboratory criterion uses the erythrocyte sedimentation rate.\n\nReference · Hazzard 8e, Ch. 100, p. 1605, Table 100-5.",
+    "explanation": "**The 1990 classification of giant cell arteritis requires three of five findings. Tenderness over the temporal artery is one of them.**\n\n**A. ממצאים בביופסיה של העורק הטמפורלי עם הסננת תאים פולינוקלארים.** The expected pattern is predominantly mononuclear infiltration or granulomatous inflammation, often with multinucleated giant cells.\n**B. CRP מוגבר פי 3 מהנורמה.** The inflammatory marker in these criteria is an erythrocyte sedimentation rate of at least 50 mm in the first hour.\n**C. לויקופניה.** A low white cell count is outside the five findings. Age at onset of at least 50 years and a new headache are two others.\n**D. רגישות במישוש סביב העורק הטמפורלי.** Localized tenderness or reduced pulsation qualifies if unrelated to cervical arterial atherosclerosis.\n\nTrap: Requiring multinucleated giant cells on temporal artery biopsy can mislead, because multinucleated giant cells are found in only 50% of specimens.\n\nKey note: The key accepts א, ב, ג, ד. Question cancelled on appeal. Temporal artery tenderness is a 1990 classification criterion. The biopsy criterion concerns mononuclear or granulomatous inflammation. The laboratory criterion uses the erythrocyte sedimentation rate.\n\nReference · Hazzard 8e, Ch. 100, p. 1605, Table 100-5.",
     "ref": "GRS — Rheumatology",
     "images": [],
     "topic": 54,
@@ -191093,28 +191093,28 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". ממצאים בביופסיה של העורק הטמפורלי עם הסננת תאים פולינוקלארים.** Polymorphonuclear infiltration is not the biopsy criterion. A positive temporal artery biopsy shows vasculitis centered at the intima-media junction with predominantly mononuclear cell infiltrates or granulomatous inflammation."
+          "body": ". ממצאים בביופסיה של העורק הטמפורלי עם הסננת תאים פולינוקלארים.** The expected pattern is predominantly mononuclear infiltration or granulomatous inflammation, often with multinucleated giant cells."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". CRP מוגבר פי 3 מהנורמה.** C-reactive protein is not part of the classification set. The laboratory criterion is an erythrocyte sedimentation rate of at least 50 mm/h by the Westergren method."
+          "body": ". CRP מוגבר פי 3 מהנורמה.** The inflammatory marker in these criteria is an erythrocyte sedimentation rate of at least 50 mm in the first hour."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". לויקופניה.** Leukopenia is outside the five classification criteria. The remaining clinical criteria are symptom onset at age 50 years or older and a new localized headache."
+          "body": ". לויקופניה.** A low white cell count is outside the five findings. Age at onset of at least 50 years and a new headache are two others."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". רגישות במישוש סביב העורק הטמפורלי.** This is the intended criterion: temporal artery tenderness to palpation or decreased pulsation unrelated to arteriosclerosis of cervical arteries."
+          "body": ". רגישות במישוש סביב העורק הטמפורלי.** Localized tenderness or reduced pulsation qualifies if unrelated to cervical arterial atherosclerosis."
         }
       ]
     ],
@@ -232222,7 +232222,7 @@
       1
     ],
     "t": "2026-Jun-Subspec",
-    "explanation": "**Severe early autonomic failure, with orthostatic hypotension, urinary and erectile dysfunction, alongside cerebellar ataxia and preserved cognition, favors multiple system atrophy over Parkinson disease.**\n\n**A. נוכחות רעד.** Rest tremor is a core inclusion feature of Parkinson disease that often responds to levodopa when bradykinesia is prominent, whereas absence of rest tremor raises suspicion for an atypical parkinsonian syndrome.\n**B. דיספונקציה אוטונומית קשה ומוקדמת.** Parkinson disease causes only mild-to-moderate autonomic features later in its course, whereas severe early autonomic failure (orthostatic hypotension, urinary incontinence, erectile dysfunction) with cerebellar ataxia and spared cognition points to multiple system atrophy.\n**C. התחלה אסימטרית של המחלה.** Asymmetric motor onset with good dopaminergic response favors idiopathic Parkinson disease, whereas multiple system atrophy more typically shows symmetric parkinsonism and poor levodopa response.\n**D. הזיות ראייה.** Hallucinations (especially visual), fluctuations in cognition, and dream enactment behavior are typical features of dementia with Lewy bodies rather than multiple system atrophy, in which cognitive impairment is not typical.\n\nTrap: Visual hallucinations are tempting as an atypical feature, but they point to Lewy body disease, whereas severe early dysautonomia points to multiple system atrophy.\n\nReference · Hazzard 8e, ch. 61, pp. 939, 943.",
+    "explanation": "**Severe early autonomic failure, with orthostatic hypotension, urinary and erectile dysfunction, alongside cerebellar ataxia and preserved cognition, favors multiple system atrophy over Parkinson disease.**\n\n**A. נוכחות רעד.** Tremor occurs in Parkinson disease and does not separate the two conditions.\n**B. דיספונקציה אוטונומית קשה ומוקדמת.** Autonomic failure is seen mildly in Parkinson disease but is prominent and early in multiple system atrophy.\n**C. התחלה אסימטרית של המחלה.** An asymmetric onset favors Parkinson disease rather than multiple system atrophy.\n**D. הזיות ראייה.** Visual hallucinations point to dementia with Lewy bodies or medication effects, whereas cognition is not typically affected in multiple system atrophy.\n\nTrap: Visual hallucinations are tempting as an atypical feature, but they point to Lewy body disease, whereas severe early dysautonomia points to multiple system atrophy.\n\nReference · Hazzard 8e, ch. 61, pp. 939, 943.",
     "ref": "Hazzard 8e · p. 941 · Table 61-4",
     "images": [],
     "topic": 40,
@@ -232240,28 +232240,28 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". נוכחות רעד.** Rest tremor is a core inclusion feature of Parkinson disease that often responds to levodopa when bradykinesia is prominent, whereas absence of rest tremor raises suspicion for an atypical parkinsonian syndrome."
+          "body": ". נוכחות רעד.** Tremor occurs in Parkinson disease and does not separate the two conditions."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". דיספונקציה אוטונומית קשה ומוקדמת.** Parkinson disease causes only mild-to-moderate autonomic features later in its course, whereas severe early autonomic failure (orthostatic hypotension, urinary incontinence, erectile dysfunction) with cerebellar ataxia and spared cognition points to multiple system atrophy."
+          "body": ". דיספונקציה אוטונומית קשה ומוקדמת.** Autonomic failure is seen mildly in Parkinson disease but is prominent and early in multiple system atrophy."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". התחלה אסימטרית של המחלה.** Asymmetric motor onset with good dopaminergic response favors idiopathic Parkinson disease, whereas multiple system atrophy more typically shows symmetric parkinsonism and poor levodopa response."
+          "body": ". התחלה אסימטרית של המחלה.** An asymmetric onset favors Parkinson disease rather than multiple system atrophy."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". הזיות ראייה.** Hallucinations (especially visual), fluctuations in cognition, and dream enactment behavior are typical features of dementia with Lewy bodies rather than multiple system atrophy, in which cognitive impairment is not typical."
+          "body": ". הזיות ראייה.** Visual hallucinations point to dementia with Lewy bodies or medication effects, whereas cognition is not typically affected in multiple system atrophy."
         }
       ]
     ],
@@ -236412,7 +236412,7 @@
       3
     ],
     "t": "2025-Jun-Subspec",
-    "explanation": "**Overt hypothyroidism—elevated thyroid-stimulating hormone (TSH) with low free T4—always requires lifelong levothyroxine, targeting a TSH up to 4 to 6 mU/L after age 80.**\n\n**A. התחלת טיפול ב- LEVOTHYROXINE (ELTROXIN) במינון 100 מק''ג ליממה.** At age 82 with chronic heart failure, initiating 100 mcg daily risks overreplacement, atrial fibrillation, and bone loss. In patients 65 or older with cardiac disease, levothyroxine is started low—25 or 50 mcg tablets—and titrated slowly.\n**B. ממצא אופייני לאחר שבר בצוואר הירך, לא מצריך טיפול, מומלץ לחזור על הבדיקה לאחר השיקום.** Her TSH of 40 mIU/L with free T4 of 8 pmol/L (normal 10 to 20), constipation, fatigue, and memory decline reflect overt hypothyroidism rather than transient post-fracture illness. Overt disease always requires lifelong hormone replacement without delay.\n**C. התחלת טיפול ב- LEVOTHYROXINE (ELTROXIN) ובדיקת מעקב חוזרת לאחר שבועיים.** Six half-lives of levothyroxine require about 6 weeks for TSH equilibration, and older adults need 7 to 8 weeks due to slower hormone clearance. Rechecking at 2 weeks is premature and misses steady state.\n**D. התחלת טיפול ב- LEVOTHYROXINE (ELTROXIN) עם יעד TSH של 4-6 mlU/L.** At age 82, aiming for the upper normal limit—as high as 4 to 6 mU/L—prevents iatrogenic hyperthyroidism.\n\nTrap: Starting 100 mcg daily is tempting as full replacement for a markedly raised TSH, yet older adults with cardiac disease require starting at 25 or 50 mcg and advancing slowly.\n\nReference · Hazzard 8e, ch. 98, p. 1552.",
+    "explanation": "**High thyroid-stimulating hormone (TSH) with low free T4 is overt hypothyroidism, which always needs treatment, and after 80 the target TSH could be as high as 4 to 6 mU/L.**\n\n**A. התחלת טיפול ב- LEVOTHYROXINE (ELTROXIN) במינון 100 מק''ג ליממה.** With cardiac disease the advice is to start low, with 25 or 50 µg tablets, and go slow.\n**B. ממצא אופייני לאחר שבר בצוואר הירך, לא מצריך טיפול, מומלץ לחזור על הבדיקה לאחר השיקום.** Overt hypothyroidism always requires treatment, so waiting until after rehabilitation is wrong.\n**C. התחלת טיפול ב- LEVOTHYROXINE (ELTROXIN) ובדיקת מעקב חוזרת לאחר שבועיים.** TSH is checked about 6 weeks after starting, and older people may need 7 to 8 weeks.\n**D. התחלת טיפול ב- LEVOTHYROXINE (ELTROXIN) עם יעד TSH של 4-6 mlU/L.** The target TSH is toward the upper limit of normal and could be 4 to 6 mU/L after 80.\n\nTrap: Starting 100 µg is tempting as full replacement, but with cardiac disease the start is low and slow.\n\nReference · Hazzard 8e, ch. 98, p. 1552.",
     "ref": "Hazzard 8e · p. 1552",
     "images": [],
     "topic": 23,
@@ -236430,34 +236430,34 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". התחלת טיפול ב- LEVOTHYROXINE (ELTROXIN) במינון 100 מק''ג ליממה.** At age 82 with chronic heart failure, initiating 100 mcg daily risks overreplacement, atrial fibrillation, and bone loss. In patients 65 or older with cardiac disease, levothyroxine is started low—25 or 50 mcg tablets—and titrated slowly."
+          "body": ". התחלת טיפול ב- LEVOTHYROXINE (ELTROXIN) במינון 100 מק''ג ליממה.** With cardiac disease the advice is to start low, with 25 or 50 µg tablets, and go slow."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". ממצא אופייני לאחר שבר בצוואר הירך, לא מצריך טיפול, מומלץ לחזור על הבדיקה לאחר השיקום.** Her TSH of 40 mIU/L with free T4 of 8 pmol/L (normal 10 to 20), constipation, fatigue, and memory decline reflect overt hypothyroidism rather than transient post-fracture illness. Overt disease always requires lifelong hormone replacement without delay."
+          "body": ". ממצא אופייני לאחר שבר בצוואר הירך, לא מצריך טיפול, מומלץ לחזור על הבדיקה לאחר השיקום.** Overt hypothyroidism always requires treatment, so waiting until after rehabilitation is wrong."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". התחלת טיפול ב- LEVOTHYROXINE (ELTROXIN) ובדיקת מעקב חוזרת לאחר שבועיים.** Six half-lives of levothyroxine require about 6 weeks for TSH equilibration, and older adults need 7 to 8 weeks due to slower hormone clearance. Rechecking at 2 weeks is premature and misses steady state."
+          "body": ". התחלת טיפול ב- LEVOTHYROXINE (ELTROXIN) ובדיקת מעקב חוזרת לאחר שבועיים.** TSH is checked about 6 weeks after starting, and older people may need 7 to 8 weeks."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". התחלת טיפול ב- LEVOTHYROXINE (ELTROXIN) עם יעד TSH של 4-6 mlU/L.** At age 82, aiming for the upper normal limit—as high as 4 to 6 mU/L—prevents iatrogenic hyperthyroidism."
+          "body": ". התחלת טיפול ב- LEVOTHYROXINE (ELTROXIN) עם יעד TSH של 4-6 mlU/L.** The target TSH is toward the upper limit of normal and could be 4 to 6 mU/L after 80."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Overt hypothyroidism—elevated thyroid-stimulating hormone (TSH) with low free T4—always requires lifelong levothyroxine, targeting a TSH up to 4 to 6 mU/L after age 80.**\n"
+        "text": "**High thyroid-stimulating hormone (TSH) with low free T4 is overt hypothyroidism, which always needs treatment, and after 80 the target TSH could be as high as 4 to 6 mU/L.**\n"
       },
       {
         "options": [
@@ -236480,7 +236480,7 @@
         ]
       },
       {
-        "text": "\nTrap: Starting 100 mcg daily is tempting as full replacement for a markedly raised TSH, yet older adults with cardiac disease require starting at 25 or 50 mcg and advancing slowly.\n\nReference · Hazzard 8e, ch. 98, p. 1552."
+        "text": "\nTrap: Starting 100 µg is tempting as full replacement, but with cardiac disease the start is low and slow.\n\nReference · Hazzard 8e, ch. 98, p. 1552."
       }
     ]
   },
@@ -236858,7 +236858,7 @@
       3
     ],
     "t": "2025-Jun-Subspec",
-    "explanation": "**Levodopa causes more wearing-off and dyskinesias than dopamine agonists, whereas agonists cause more hallucinations, daytime drowsiness and ankle edema.**\n\n**A. בצקת בקרסוליים.** Ankle edema is more likely with dopamine agonists than with levodopa because of their distinct receptor profile and longer half-life.\n**B. ישנוניות בשעות היום.** Daytime drowsiness and sudden sleep attacks, including falling asleep at the wheel, occur more often with dopamine agonists than with levodopa.\n**C. הלוצינציות.** Dopamine agonists are more likely than levodopa to cause hallucinations, confusion, and psychosis, especially in older adults.\n**D. פלוקטואציות מוטוריות.** Over half of patients develop motor fluctuations such as wearing-off or dyskinesias after 5 years of levodopa, more often than with agonists. Wearing-off occurs when an adequate levodopa dose no longer lasts at least 6 hours.\n\nTrap: Hallucinations are tempting as a levodopa effect, but agonists cause them more often, whereas motor fluctuations are more common with levodopa.\n\nReference · Hazzard 8e, ch. 61, pp. 943–944.",
+    "explanation": "**Levodopa causes more wearing-off and dyskinesias than dopamine agonists, whereas agonists cause more hallucinations, daytime drowsiness and ankle edema.**\n\n**A. בצקת בקרסוליים.** Ankle edema is more likely with dopamine agonists, whereas levodopa causes it less often.\n**B. ישנוניות בשעות היום.** Daytime drowsiness and sleep attacks are more likely with dopamine agonists than with levodopa.\n**C. הלוצינציות.** Dopamine agonists are more likely than levodopa to cause hallucinations, especially in older adults.\n**D. פלוקטואציות מוטוריות.** Over half of patients develop wearing-off or dyskinesias after 5 years of levodopa, more than with agonists.\n\nTrap: Hallucinations are tempting as a levodopa effect, but agonists cause them more often, whereas motor fluctuations are more common with levodopa.\n\nReference · Hazzard 8e, ch. 61, pp. 943–944.",
     "ref": "Hazzard 8e · p. 943,964",
     "images": [],
     "topic": 40,
@@ -236878,28 +236878,28 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". בצקת בקרסוליים.** Ankle edema is more likely with dopamine agonists than with levodopa because of their distinct receptor profile and longer half-life."
+          "body": ". בצקת בקרסוליים.** Ankle edema is more likely with dopamine agonists, whereas levodopa causes it less often."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". ישנוניות בשעות היום.** Daytime drowsiness and sudden sleep attacks, including falling asleep at the wheel, occur more often with dopamine agonists than with levodopa."
+          "body": ". ישנוניות בשעות היום.** Daytime drowsiness and sleep attacks are more likely with dopamine agonists than with levodopa."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". הלוצינציות.** Dopamine agonists are more likely than levodopa to cause hallucinations, confusion, and psychosis, especially in older adults."
+          "body": ". הלוצינציות.** Dopamine agonists are more likely than levodopa to cause hallucinations, especially in older adults."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". פלוקטואציות מוטוריות.** Over half of patients develop motor fluctuations such as wearing-off or dyskinesias after 5 years of levodopa, more often than with agonists. Wearing-off occurs when an adequate levodopa dose no longer lasts at least 6 hours."
+          "body": ". פלוקטואציות מוטוריות.** Over half of patients develop wearing-off or dyskinesias after 5 years of levodopa, more than with agonists."
         }
       ]
     ],
@@ -241358,7 +241358,7 @@
       0
     ],
     "t": "2025-Jun-Subspec",
-    "explanation": "**Dementia risk remains modifiable through vascular and lifestyle interventions even in individuals carrying high-risk genetic alleles.**\n\n**A. אלל ApoE4 הוא גורם סיכון משמעותי לדמנציה ואין אפשרות להפחתת סיכון זה בהתערבות חיצונית.** The inherited apolipoprotein E epsilon-4 allele itself cannot be changed and speeds annual decline, though healthy cardiovascular factors slow memory decline in carriers and noncarriers alike.\n**B. ישנם 14 גורמי סיכון הניתנים לשינוי, התערבות ושיפור בהם מפחית סיכון לדמנציה במעל 60%.** Fourteen potentially modifiable risk factors together account for about 45% of dementia cases worldwide, rather than more than 60%.\n**C. מעכבי כולין אסטרז לא הראו יעילות משמעותית בהאטת התקדמות דמנציה של מחלת אלצהיימר, ובשל תופעות לוואי משמעותיות עדיף שלא להשתמש בהם.** Cholinesterase inhibitors and memantine are relatively inexpensive, carry few side effects, and modestly slow cognitive decline in Alzheimer disease and dementia with Lewy bodies.\n**D. במטופלים עם דמנציה על רקע מחלת גופיפי לווי (Lewy Body), יש לבדוק ביומרקרים ב-CSF על מנת לאשר את האבחנה.** Cerebrospinal fluid neuronal alpha-synuclein assays show 0.88 sensitivity and 0.95 specificity for synucleinopathies, yet clinical diagnosis does not require them.\n\nTrap: Claiming that 14 modifiable factors prevent over 60% of dementia is tempting because the count of 14 is accurate, but the modeled preventable fraction is about 45%.\n\nReference · Livingston et al., Lancet 2024;404, pp. 572–628.",
+    "explanation": "**Dementia risk is modifiable irrespective of apolipoprotein E genetic status. Overall, 14 modifiable risk factors account for nearly half of the risk for dementia.**\n\n**A. אלל ApoE4 הוא גורם סיכון משמעותי לדמנציה ואין אפשרות להפחתת סיכון זה בהתערבות חיצונית.** The inherited allele itself cannot be altered, although healthy cardiovascular factors slowed memory decline in carriers and noncarriers alike.\n**B. ישנם 14 גורמי סיכון הניתנים לשינוי, התערבות ושיפור בהם מפחית סיכון לדמנציה במעל 60%.** Fourteen potentially modifiable risk factors together account for about 45% of dementia, not more than 60%.\n**C. מעכבי כולין אסטרז לא הראו יעילות משמעותית בהאטת התקדמות דמנציה של מחלת אלצהיימר, ובשל תופעות לוואי משמעותיות עדיף שלא להשתמש בהם.** Cholinesterase inhibitors and memantine are cheap with relatively few side effects and modestly slow cognitive deterioration.\n**D. במטופלים עם דמנציה על רקע מחלת גופיפי לווי (Lewy Body), יש לבדוק ביומרקרים ב-CSF על מנת לאשר את האבחנה.** Spinal fluid alpha-synuclein assays show great promise for Lewy body disease, but the clinical diagnosis does not depend on them.\n\nTrap: The 14 modifiable factors are correct, which makes that statement tempting, but they account for about 45% of dementia, not more than 60%.\n\nReference · Livingston et al., Lancet 2024;404, pp. 572–628.",
     "ref": "Livingston et al. Dementia prevention, intervention, and care: 2024 report of the Lancet standing Commission. Lancet 2024;404:572–628. · p. 573",
     "images": [],
     "topic": 6,
@@ -241382,34 +241382,34 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". אלל ApoE4 הוא גורם סיכון משמעותי לדמנציה ואין אפשרות להפחתת סיכון זה בהתערבות חיצונית.** The inherited apolipoprotein E epsilon-4 allele itself cannot be changed and speeds annual decline, though healthy cardiovascular factors slow memory decline in carriers and noncarriers alike."
+          "body": ". אלל ApoE4 הוא גורם סיכון משמעותי לדמנציה ואין אפשרות להפחתת סיכון זה בהתערבות חיצונית.** The inherited allele itself cannot be altered, although healthy cardiovascular factors slowed memory decline in carriers and noncarriers alike."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". ישנם 14 גורמי סיכון הניתנים לשינוי, התערבות ושיפור בהם מפחית סיכון לדמנציה במעל 60%.** Fourteen potentially modifiable risk factors together account for about 45% of dementia cases worldwide, rather than more than 60%."
+          "body": ". ישנם 14 גורמי סיכון הניתנים לשינוי, התערבות ושיפור בהם מפחית סיכון לדמנציה במעל 60%.** Fourteen potentially modifiable risk factors together account for about 45% of dementia, not more than 60%."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". מעכבי כולין אסטרז לא הראו יעילות משמעותית בהאטת התקדמות דמנציה של מחלת אלצהיימר, ובשל תופעות לוואי משמעותיות עדיף שלא להשתמש בהם.** Cholinesterase inhibitors and memantine are relatively inexpensive, carry few side effects, and modestly slow cognitive decline in Alzheimer disease and dementia with Lewy bodies."
+          "body": ". מעכבי כולין אסטרז לא הראו יעילות משמעותית בהאטת התקדמות דמנציה של מחלת אלצהיימר, ובשל תופעות לוואי משמעותיות עדיף שלא להשתמש בהם.** Cholinesterase inhibitors and memantine are cheap with relatively few side effects and modestly slow cognitive deterioration."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". במטופלים עם דמנציה על רקע מחלת גופיפי לווי (Lewy Body), יש לבדוק ביומרקרים ב-CSF על מנת לאשר את האבחנה.** Cerebrospinal fluid neuronal alpha-synuclein assays show 0.88 sensitivity and 0.95 specificity for synucleinopathies, yet clinical diagnosis does not require them."
+          "body": ". במטופלים עם דמנציה על רקע מחלת גופיפי לווי (Lewy Body), יש לבדוק ביומרקרים ב-CSF על מנת לאשר את האבחנה.** Spinal fluid alpha-synuclein assays show great promise for Lewy body disease, but the clinical diagnosis does not depend on them."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Dementia risk remains modifiable through vascular and lifestyle interventions even in individuals carrying high-risk genetic alleles.**\n"
+        "text": "**Dementia risk is modifiable irrespective of apolipoprotein E genetic status. Overall, 14 modifiable risk factors account for nearly half of the risk for dementia.**\n"
       },
       {
         "options": [
@@ -241432,7 +241432,7 @@
         ]
       },
       {
-        "text": "\nTrap: Claiming that 14 modifiable factors prevent over 60% of dementia is tempting because the count of 14 is accurate, but the modeled preventable fraction is about 45%.\n\nReference · Livingston et al., Lancet 2024;404, pp. 572–628."
+        "text": "\nTrap: The 14 modifiable factors are correct, which makes that statement tempting, but they account for about 45% of dementia, not more than 60%.\n\nReference · Livingston et al., Lancet 2024;404, pp. 572–628."
       }
     ]
   },
@@ -244657,7 +244657,7 @@
       3
     ],
     "t": "2025-Jun-Subspec",
-    "explanation": "**Of the four, escitalopram is not a recognized deep vein thrombosis risk factor; selective serotonin reuptake inhibitors (SSRIs) inhibit platelet activation or aggregation and add bleeding rather than clotting risk.**\n\n**A. טיפול ב- TAMOXIFEN.** Tamoxifen carries a well-established higher risk of venous thromboembolism and stroke, particularly with severe peripheral venous insufficiency or atrial fibrillation. Hormonal therapy raises venous thromboembolism risk nearly threefold, especially in the first year.\n**B. תסמונת נפרוטית.** Nephrotic syndrome (proteinuria above 3 grams per day with hypoalbuminemia) induces a hypercoagulable state and is a recognized venous thromboembolism risk factor, classically presenting with renal vein or deep vein thrombosis.\n**C. סרטן לבלב.** Malignancy increases venous thromboembolism risk four- to sevenfold and accounts for up to 20% of all cases. Cancer cells directly activate coagulation and platelets by expressing tissue factor, platelet agonists, inflammatory cytokines, and plasminogen activator inhibitor-1.\n**D. טיפול תרופתי ב- ESCITALOPRAM ( CIPRALEX).** Selective serotonin reuptake inhibitors inhibit platelet activation and aggregation, raising bleeding risk rather than promoting thrombosis. They are not among the acquired or medication-related venous thromboembolism risk factors.\n\nTrap: Tamoxifen tempts as an anticancer drug that seems protective, but it raises thromboembolic risk; escitalopram acts on platelets and tilts toward bleeding.\n\nReference · Hazzard 8e, pp. 1285–1286, 1390, 1515–1516.",
+    "explanation": "**Of the four, escitalopram is not a recognized deep vein thrombosis risk factor; selective serotonin reuptake inhibitors (SSRIs) inhibit platelet activation or aggregation and add bleeding rather than clotting risk.** Tamoxifen, nephrotic syndrome and malignancy all raise venous thromboembolism risk.\n\n**A. טיפול ב- TAMOXIFEN.** Tamoxifen carries a well-known higher risk of thromboembolic events and stroke, and hormonal therapy is a recognized venous thromboembolism risk factor.\n**B. תסמונת נפרוטית.** Nephrotic syndrome is a recognized, if less common, venous thromboembolism risk factor.\n**C. סרטן לבלב.** Malignancy raises venous thromboembolism risk four- to sevenfold, and cancer cells activate the coagulation cascade and platelets directly.\n**D. טיפול תרופתי ב- ESCITALOPRAM ( CIPRALEX).** SSRIs may inhibit platelet activation or aggregation, which adds bleeding risk, and they are not a recognized venous thromboembolism risk factor.\n\nTrap: Tamoxifen tempts as an anticancer drug that seems protective, but it raises thromboembolic risk; escitalopram acts on platelets and tilts toward bleeding.\n\nReference · Hazzard 8e, pp. 1390, 1515–1516.",
     "ref": "Hazzard 8e · p. 1516",
     "images": [],
     "topic": 80,
@@ -244683,34 +244683,34 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". טיפול ב- TAMOXIFEN.** Tamoxifen carries a well-established higher risk of venous thromboembolism and stroke, particularly with severe peripheral venous insufficiency or atrial fibrillation. Hormonal therapy raises venous thromboembolism risk nearly threefold, especially in the first year."
+          "body": ". טיפול ב- TAMOXIFEN.** Tamoxifen carries a well-known higher risk of thromboembolic events and stroke, and hormonal therapy is a recognized venous thromboembolism risk factor."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". תסמונת נפרוטית.** Nephrotic syndrome (proteinuria above 3 grams per day with hypoalbuminemia) induces a hypercoagulable state and is a recognized venous thromboembolism risk factor, classically presenting with renal vein or deep vein thrombosis."
+          "body": ". תסמונת נפרוטית.** Nephrotic syndrome is a recognized, if less common, venous thromboembolism risk factor."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". סרטן לבלב.** Malignancy increases venous thromboembolism risk four- to sevenfold and accounts for up to 20% of all cases. Cancer cells directly activate coagulation and platelets by expressing tissue factor, platelet agonists, inflammatory cytokines, and plasminogen activator inhibitor-1."
+          "body": ". סרטן לבלב.** Malignancy raises venous thromboembolism risk four- to sevenfold, and cancer cells activate the coagulation cascade and platelets directly."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". טיפול תרופתי ב- ESCITALOPRAM ( CIPRALEX).** Selective serotonin reuptake inhibitors inhibit platelet activation and aggregation, raising bleeding risk rather than promoting thrombosis. They are not among the acquired or medication-related venous thromboembolism risk factors."
+          "body": ". טיפול תרופתי ב- ESCITALOPRAM ( CIPRALEX).** SSRIs may inhibit platelet activation or aggregation, which adds bleeding risk, and they are not a recognized venous thromboembolism risk factor."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Of the four, escitalopram is not a recognized deep vein thrombosis risk factor; selective serotonin reuptake inhibitors (SSRIs) inhibit platelet activation or aggregation and add bleeding rather than clotting risk.**\n"
+        "text": "**Of the four, escitalopram is not a recognized deep vein thrombosis risk factor; selective serotonin reuptake inhibitors (SSRIs) inhibit platelet activation or aggregation and add bleeding rather than clotting risk.** Tamoxifen, nephrotic syndrome and malignancy all raise venous thromboembolism risk.\n"
       },
       {
         "options": [
@@ -244733,7 +244733,7 @@
         ]
       },
       {
-        "text": "\nTrap: Tamoxifen tempts as an anticancer drug that seems protective, but it raises thromboembolic risk; escitalopram acts on platelets and tilts toward bleeding.\n\nReference · Hazzard 8e, pp. 1285–1286, 1390, 1515–1516."
+        "text": "\nTrap: Tamoxifen tempts as an anticancer drug that seems protective, but it raises thromboembolic risk; escitalopram acts on platelets and tilts toward bleeding.\n\nReference · Hazzard 8e, pp. 1390, 1515–1516."
       }
     ]
   },
@@ -249310,7 +249310,7 @@
       1
     ],
     "t": "Hazzard",
-    "explanation": "**Iodine inhibits the activity of collagenase, and silver can also be inhibited in combination with it.**\n\n**A. Collagenase needs sharp debridement first to act.** Although enzymatic debridement frequently follows sharp debridement, collagenase directly digests devitalized necrotic tissue faster than autolytic dressings without requiring surgical excision first.\n**B. Its iodine content inhibits the enzyme.** Betadine (10% povidone with 1% free iodine) directly inhibits collagenase activity, leaving the necrotic slough intact.\n**C. Gauze over collagenase inactivates the enzyme.** Iodine and nanocrystalline silver can experience enzymatic inhibition, whereas plain gauze is not identified as an enzyme inactivator.\n**D. Slough needs 6 weeks of enzyme before it lifts.** Enzymatic ointments work faster than autolytic debridement. Clinicians reassess stagnant wounds at 2 weeks rather than persisting unchanged for 6 weeks.\n\nTrap: Collagenase needing sharp debridement first is tempting because the two are often combined, but the iodine in the cleanser is what inhibits it.\n\nReference · Hazzard 8e, ch. 46, pp. 689, 692, 696.",
+    "explanation": "**Iodine inhibits the activity of collagenase, and silver can also be inhibited in combination with it.** Package inserts list which dressing materials are safe with collagenase.\n\n**A. Collagenase needs sharp debridement first to act.** Enzymatic debridement often follows sharp debridement, but collagenase acts on necrotic tissue directly.\n**B. Its iodine content inhibits the enzyme.** Betadine is povidone-iodine, and iodine inhibits collagenase, which explains the unchanged slough.\n**C. Gauze over collagenase inactivates the enzyme.** Gauze is not named as an inhibitor of collagenase, whereas iodine is.\n**D. Slough needs 6 weeks of enzyme before it lifts.** Enzymatic ointments act faster than autolysis, and an unchanged wound at 2 weeks already calls for review.\n\nTrap: Collagenase needing sharp debridement first is tempting because the two are often combined, but the iodine in the cleanser is what inhibits it.\n\nReference · Hazzard 8e, ch. 46, pp. 689, 692, 696.",
     "ref": "Hazzard 8e, ch. 46, pp. 689, 692, 696",
     "images": [],
     "topic": 10,
@@ -249333,34 +249333,34 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Collagenase needs sharp debridement first to act.** Although enzymatic debridement frequently follows sharp debridement, collagenase directly digests devitalized necrotic tissue faster than autolytic dressings without requiring surgical excision first."
+          "body": ". Collagenase needs sharp debridement first to act.** Enzymatic debridement often follows sharp debridement, but collagenase acts on necrotic tissue directly."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Its iodine content inhibits the enzyme.** Betadine (10% povidone with 1% free iodine) directly inhibits collagenase activity, leaving the necrotic slough intact."
+          "body": ". Its iodine content inhibits the enzyme.** Betadine is povidone-iodine, and iodine inhibits collagenase, which explains the unchanged slough."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Gauze over collagenase inactivates the enzyme.** Iodine and nanocrystalline silver can experience enzymatic inhibition, whereas plain gauze is not identified as an enzyme inactivator."
+          "body": ". Gauze over collagenase inactivates the enzyme.** Gauze is not named as an inhibitor of collagenase, whereas iodine is."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Slough needs 6 weeks of enzyme before it lifts.** Enzymatic ointments work faster than autolytic debridement. Clinicians reassess stagnant wounds at 2 weeks rather than persisting unchanged for 6 weeks."
+          "body": ". Slough needs 6 weeks of enzyme before it lifts.** Enzymatic ointments act faster than autolysis, and an unchanged wound at 2 weeks already calls for review."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Iodine inhibits the activity of collagenase, and silver can also be inhibited in combination with it.**\n"
+        "text": "**Iodine inhibits the activity of collagenase, and silver can also be inhibited in combination with it.** Package inserts list which dressing materials are safe with collagenase.\n"
       },
       {
         "options": [
@@ -268775,7 +268775,7 @@
     "images": [
       "data/mcq/images/geri_2026_basic_q109.webp"
     ],
-    "explanation": "**Chronic obstructive pulmonary disease (COPD) can produce low voltage, a vertical electrical axis and poor R-wave progression.**\n\n**A. AORTIC STENOSIS.** Aortic stenosis produces tall left precordial R waves and deep S waves. Left ventricular pressure overload causes voltage hypertrophy and strain rather than low voltage.\n**B. COPD.** Emphysema can cause small complexes and slow R-wave progression across the chest leads. Right atrial strain may add tall, peaked P waves.\n**C. MITRAL STENOSIS.** Mitral stenosis causes left atrial abnormality, producing broad, often notched P-mitrale waves in the limb leads or atrial fibrillation from atrial enlargement. It does not explain low voltage with slow precordial R-wave progression.\n**D. PERICARDITIS.** Acute pericarditis typically produces diffuse ST-segment elevations rather than isolated emphysema findings. Low complex voltage below 5 mm in limb leads or below 10 mm in chest leads can appear when pericardial effusion develops, not in uncomplicated pericarditis.\n\nTrap: Low voltage suggests a pericardial process, but pericarditis gives diffuse ST elevation with PR depression; low voltage with a vertical axis and P-pulmonale is COPD.\n\nReference · Harrison 22e, ch. 247, pp. 1870–1871, 1873–1874.",
+    "explanation": "**Chronic obstructive pulmonary disease (COPD) can produce low voltage, a vertical electrical axis and poor R-wave progression.** Hyperinflation alters the position of the heart and reduces the voltage recorded at the chest wall.\n\n**A. AORTIC STENOSIS.** Aortic stenosis produces tall left precordial R waves and deep S waves. Left ventricular pressure overload causes voltage hypertrophy and strain rather than low voltage.\n**B. COPD.** Emphysema can cause small complexes and slow R-wave progression across the chest leads. Right atrial strain may add tall, peaked P waves.\n**C. MITRAL STENOSIS.** Mitral stenosis causes broad notched P-mitrale waves or atrial fibrillation from left atrial enlargement.\n**D. PERICARDITIS.** Acute pericarditis causes diffuse concave ST-segment elevations with PR-segment depression.\n\nTrap: Low voltage suggests a pericardial process, but pericarditis gives diffuse ST elevation with PR depression; low voltage with a vertical axis and P-pulmonale is COPD.\n\nReference · Harrison 22e, ch. 247, pp. 1870–1871, 1873–1874.",
     "optionRationales": [
       [
         {
@@ -268795,20 +268795,20 @@
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". MITRAL STENOSIS.** Mitral stenosis causes left atrial abnormality, producing broad, often notched P-mitrale waves in the limb leads or atrial fibrillation from atrial enlargement. It does not explain low voltage with slow precordial R-wave progression."
+          "body": ". MITRAL STENOSIS.** Mitral stenosis causes broad notched P-mitrale waves or atrial fibrillation from left atrial enlargement."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". PERICARDITIS.** Acute pericarditis typically produces diffuse ST-segment elevations rather than isolated emphysema findings. Low complex voltage below 5 mm in limb leads or below 10 mm in chest leads can appear when pericardial effusion develops, not in uncomplicated pericarditis."
+          "body": ". PERICARDITIS.** Acute pericarditis causes diffuse concave ST-segment elevations with PR-segment depression."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Chronic obstructive pulmonary disease (COPD) can produce low voltage, a vertical electrical axis and poor R-wave progression.**\n"
+        "text": "**Chronic obstructive pulmonary disease (COPD) can produce low voltage, a vertical electrical axis and poor R-wave progression.** Hyperinflation alters the position of the heart and reduces the voltage recorded at the chest wall.\n"
       },
       {
         "options": [
@@ -269271,40 +269271,40 @@
     "suppliedArticle": false,
     "explanationIncomplete": false,
     "images": [],
-    "explanation": "**Suspected measles requires airborne isolation in a negative-pressure room.**\n\n**A. Norovirus.** Norovirus spreads via hands, surfaces, and food and requires contact precautions with soap-and-water handwashing and bleach disinfection, without negative-pressure airborne isolation.\n**B. Measles.** Measles spreads via airborne droplet nuclei (smaller than 5 micrometers) that remain suspended over long distances. Preventing transmission requires fit-tested respiratory protection and a negative-pressure airborne-infection isolation room with at least six air exchanges per hour.\n**C. Candida Auris.** Candida auris persists on surfaces and shared equipment and resists some hospital cleaners, requiring strict hand hygiene, contact precautions, and select disinfectants rather than airborne isolation.\n**D. Respiratory Syncytial Virus – RSV.** Respiratory syncytial virus spreads mainly through direct contact with secretions and large respiratory droplets (traveling short distances) rather than small suspended aerosols, so negative-pressure rooms are unnecessary.\n\nTrap: Candida auris is the alarming resistant organism, but it spreads on surfaces and needs contact precautions; measles is airborne and needs a negative-pressure room.\n\nReference · Harrison 22e, ch. 147, pp. 1148–1150; ch. 204, pp. 1538–1539.",
+    "explanation": "**Suspected measles requires airborne isolation in a negative-pressure room.** Suspicion is enough to take precautions while testing proceeds.\n\n**A. Norovirus.** Norovirus requires contact precautions because contaminated hands and surfaces contribute to spread. Negative-pressure isolation is unnecessary.\n**B. Measles.** Measles virus can remain suspended in air, so a patient with suspected infection needs airborne precautions promptly.\n**C. Candida Auris.** Candida auris persists on surfaces and shared equipment in healthcare facilities. Strict hand hygiene, contact precautions, and surface disinfection control spread without airborne isolation.\n**D. Respiratory Syncytial Virus – RSV.** Respiratory syncytial virus spreads through respiratory secretions and close contact. It does not routinely require negative-pressure isolation.\n\nTrap: Candida auris is the alarming resistant organism, but it spreads on surfaces and needs contact precautions; measles is airborne and needs a negative-pressure room.\n\nReference · Harrison 22e, ch. 147, pp. 1148–1150; ch. 204, pp. 1538–1539.",
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Norovirus.** Norovirus spreads via hands, surfaces, and food and requires contact precautions with soap-and-water handwashing and bleach disinfection, without negative-pressure airborne isolation."
+          "body": ". Norovirus.** Norovirus requires contact precautions because contaminated hands and surfaces contribute to spread. Negative-pressure isolation is unnecessary."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Measles.** Measles spreads via airborne droplet nuclei (smaller than 5 micrometers) that remain suspended over long distances. Preventing transmission requires fit-tested respiratory protection and a negative-pressure airborne-infection isolation room with at least six air exchanges per hour."
+          "body": ". Measles.** Measles virus can remain suspended in air, so a patient with suspected infection needs airborne precautions promptly."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Candida Auris.** Candida auris persists on surfaces and shared equipment and resists some hospital cleaners, requiring strict hand hygiene, contact precautions, and select disinfectants rather than airborne isolation."
+          "body": ". Candida Auris.** Candida auris persists on surfaces and shared equipment in healthcare facilities. Strict hand hygiene, contact precautions, and surface disinfection control spread without airborne isolation."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Respiratory Syncytial Virus – RSV.** Respiratory syncytial virus spreads mainly through direct contact with secretions and large respiratory droplets (traveling short distances) rather than small suspended aerosols, so negative-pressure rooms are unnecessary."
+          "body": ". Respiratory Syncytial Virus – RSV.** Respiratory syncytial virus spreads through respiratory secretions and close contact. It does not routinely require negative-pressure isolation."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Suspected measles requires airborne isolation in a negative-pressure room.**\n"
+        "text": "**Suspected measles requires airborne isolation in a negative-pressure room.** Suspicion is enough to take precautions while testing proceeds.\n"
       },
       {
         "options": [
@@ -271699,40 +271699,40 @@
     "suppliedArticle": false,
     "explanationIncomplete": false,
     "images": [],
-    "explanation": "**Myocardial involvement was the leading cause of death with eosinophilic granulomatosis with polyangiitis.**\n\n**A. אי-ספיקת כליות המתקדמת במהירות (RPGN).** Renal disease is less common in eosinophilic granulomatosis with polyangiitis than in microscopic polyangiitis or granulomatosis with polyangiitis, and accounts for fewer deaths than heart involvement.\n**B. דימום אלבאולרי דיפוזי (Diffuse Alveolar Hemorrhage).** Alveolar hemorrhage is life-threatening in small-vessel vasculitis, whereas pulmonary disease here is dominated by asthma and infiltrates rather than fatal hemorrhage.\n**C. מעורבות של שריר הלב.** Myocardial involvement causes 39% of deaths.\n**D. פרפורציה של המעי עקב איסכמיה מזנטריאלית.** Frequent gastrointestinal involvement is not the leading cause of death, whereas myocardial disease causes most deaths.\n\nTrap: Extrapolating renal or alveolar mortality from other vasculitides misses cardiac death here.\n\nReference · Harrison 22e, Ch. 375, p. 2900.",
+    "explanation": "**Myocardial involvement was the leading cause of death in a series of patients with eosinophilic granulomatosis with polyangiitis.** Asthma, eosinophilia, purpura and foot drop suggest this vasculitis.\n\n**A. אי-ספיקת כליות המתקדמת במהירות (RPGN).** Rapidly progressive glomerulonephritis can cause serious illness, but it accounted for fewer deaths than cardiac involvement in this series.\n**B. דימום אלבאולרי דיפוזי (Diffuse Alveolar Hemorrhage).** Pulmonary hemorrhage can be life-threatening, but it was less prominent as a cause of death than myocardial disease.\n**C. מעורבות של שריר הלב.** Myocardial disease accounted for 39% of deaths in this series, supporting cardiac assessment at diagnosis.\n**D. פרפורציה של המעי עקב איסכמיה מזנטריאלית.** Mesenteric ischemia can cause perforation in systemic vasculitis, but it was not the main cause of death in this series.\n\nTrap: Extrapolating renal or alveolar mortality from other vasculitides misses cardiac death here.\n\nReference · Harrison 22e, Ch. 375, p. 2900.",
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". אי-ספיקת כליות המתקדמת במהירות (RPGN).** Renal disease is less common in eosinophilic granulomatosis with polyangiitis than in microscopic polyangiitis or granulomatosis with polyangiitis, and accounts for fewer deaths than heart involvement."
+          "body": ". אי-ספיקת כליות המתקדמת במהירות (RPGN).** Rapidly progressive glomerulonephritis can cause serious illness, but it accounted for fewer deaths than cardiac involvement in this series."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". דימום אלבאולרי דיפוזי (Diffuse Alveolar Hemorrhage).** Alveolar hemorrhage is life-threatening in small-vessel vasculitis, whereas pulmonary disease here is dominated by asthma and infiltrates rather than fatal hemorrhage."
+          "body": ". דימום אלבאולרי דיפוזי (Diffuse Alveolar Hemorrhage).** Pulmonary hemorrhage can be life-threatening, but it was less prominent as a cause of death than myocardial disease."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". מעורבות של שריר הלב.** Myocardial involvement causes 39% of deaths."
+          "body": ". מעורבות של שריר הלב.** Myocardial disease accounted for 39% of deaths in this series, supporting cardiac assessment at diagnosis."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". פרפורציה של המעי עקב איסכמיה מזנטריאלית.** Frequent gastrointestinal involvement is not the leading cause of death, whereas myocardial disease causes most deaths."
+          "body": ". פרפורציה של המעי עקב איסכמיה מזנטריאלית.** Mesenteric ischemia can cause perforation in systemic vasculitis, but it was not the main cause of death in this series."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Myocardial involvement was the leading cause of death with eosinophilic granulomatosis with polyangiitis.**\n"
+        "text": "**Myocardial involvement was the leading cause of death in a series of patients with eosinophilic granulomatosis with polyangiitis.** Asthma, eosinophilia, purpura and foot drop suggest this vasculitis.\n"
       },
       {
         "options": [
@@ -287726,7 +287726,7 @@
     "suppliedArticle": false,
     "explanationIncomplete": false,
     "images": [],
-    "explanation": "**Temporal artery biopsy is a targeted test for occult giant cell arteritis in older adults.**\n\n**A. ביופסיית מח עצם.** Bone marrow biopsy targets unexplained cytopenias, abnormal blood films, or suspected hematologic malignancy, whereas his hemoglobin (12.9 g/dL), leukocyte count (5.8), and platelets (187) show no cytopenia or blood clue.\n**B. ביופסיית כבד.** Minimal elevations of aspartate aminotransferase (42 U/L) and alkaline phosphatase (118 U/L) without biliary or hepatic clues do not justify liver biopsy over investigating occult vasculitis.\n**C. ביופסיית עורק טמפורלי.** In older adults with fever of unknown origin, elevated inflammatory markers (C-reactive protein 84 mg/L), and unrevealing chest and abdominal imaging, temporal artery biopsy should be considered even without typical headache or exam findings.\n**D. ביופסיית עור.** Skin biopsy requires a rash, nodule, or cutaneous lesion to sample. Without skin abnormalities, cutaneous biopsy offers no diagnostic target for prolonged fever.\n\nTrap: Bone marrow biopsy is the reflex deep test for prolonged fever, but it targets cytopenias or abnormal films; in an older adult with a bland workup, occult giant cell arteritis is the target.\n\nReference · Hazzard 8e, Ch. 104, pp. 1675–1676; Ch. 100, p. 1603. Harrison 22e, Ch. 22, pp. 152–153, Figure 22-1. Harrison 21e, pp. 147–149, Figure 20-1.",
+    "explanation": "**Temporal artery biopsy is a targeted test for occult giant cell arteritis in older adults.** Headache is among the most prevalent symptoms of giant cell arteritis. Constitutional symptoms are common and may be the only sign of the disease. When initial workup is unrevealing in an older patient, arterial biopsy identifies vasculitis missed by routine imaging.\n\n**A. ביופסיית מח עצם.** Bone marrow biopsy targets unexplained cytopenias, abnormal blood films, or suspected hematologic malignancy.\n**B. ביופסיית כבד.** Mild transaminase elevation alone is a weak target compared with occult vasculitis.\n**C. ביופסיית עורק טמפורלי.** Occult giant cell arteritis remains a leading cause of fever despite a bland exam.\n**D. ביופסיית עור.** Skin biopsy requires a rash, nodule, or cutaneous lesion to sample. Without skin abnormalities, cutaneous biopsy offers no diagnostic target for prolonged fever.\n\nTrap: Bone marrow biopsy is the reflex deep test for prolonged fever, but it targets cytopenias or abnormal films; in an older adult with a bland workup, occult giant cell arteritis is the target.\n\nReference · Hazzard 8e, Ch. 104, pp. 1675–1676; Ch. 100, p. 1603. Harrison 22e, Ch. 22, pp. 152–153, Figure 22-1. Harrison 21e, pp. 147–149, Figure 20-1.",
     "labTable": {
       "header": [
         "מדד ויחידות",
@@ -287807,21 +287807,21 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". ביופסיית מח עצם.** Bone marrow biopsy targets unexplained cytopenias, abnormal blood films, or suspected hematologic malignancy, whereas his hemoglobin (12.9 g/dL), leukocyte count (5.8), and platelets (187) show no cytopenia or blood clue."
+          "body": ". ביופסיית מח עצם.** Bone marrow biopsy targets unexplained cytopenias, abnormal blood films, or suspected hematologic malignancy."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". ביופסיית כבד.** Minimal elevations of aspartate aminotransferase (42 U/L) and alkaline phosphatase (118 U/L) without biliary or hepatic clues do not justify liver biopsy over investigating occult vasculitis."
+          "body": ". ביופסיית כבד.** Mild transaminase elevation alone is a weak target compared with occult vasculitis."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". ביופסיית עורק טמפורלי.** In older adults with fever of unknown origin, elevated inflammatory markers (C-reactive protein 84 mg/L), and unrevealing chest and abdominal imaging, temporal artery biopsy should be considered even without typical headache or exam findings."
+          "body": ". ביופסיית עורק טמפורלי.** Occult giant cell arteritis remains a leading cause of fever despite a bland exam."
         }
       ],
       [
@@ -287834,7 +287834,7 @@
     ],
     "explanationParts": [
       {
-        "text": "**Temporal artery biopsy is a targeted test for occult giant cell arteritis in older adults.**\n"
+        "text": "**Temporal artery biopsy is a targeted test for occult giant cell arteritis in older adults.** Headache is among the most prevalent symptoms of giant cell arteritis. Constitutional symptoms are common and may be the only sign of the disease. When initial workup is unrevealing in an older patient, arterial biopsy identifies vasculitis missed by routine imaging.\n"
       },
       {
         "options": [
@@ -303311,7 +303311,7 @@
       1
     ],
     "t": "Harrison 22e",
-    "explanation": "**Pulmonary hypertension from left heart disease is treated by optimizing heart failure therapy.**\n\n**A. Start sildenafil to lower her pulmonary artery pressure.** Sildenafil and other pulmonary arterial hypertension vasodilators treat precapillary pulmonary arterial hypertension and offer no proven benefit in left heart disease. In heart failure with preserved ejection fraction, they risk acute pulmonary edema by increasing left ventricular filling.\n**B. Optimize heart-failure therapy: diuretic, SGLT2 inhibitor, less salt.** Her mean pulmonary artery pressure of 34 mmHg, pulmonary artery wedge pressure of 22 mmHg (above 15 mmHg), and pulmonary vascular resistance of 1.8 Wood units (below 2.0 Wood units) define isolated postcapillary pulmonary hypertension from heart failure with preserved ejection fraction. Optimizing diuretics, sodium and fluid restriction, and sodium-glucose cotransporter-2 therapy lowers left atrial pressure.\n**C. Vasoreactivity testing, then a calcium-channel blocker if responsive.** Acute vasoreactivity testing is reserved for idiopathic, heritable, or drug-induced pulmonary arterial hypertension to identify calcium-channel blocker responders. It does not apply to postcapillary pulmonary hypertension from left heart disease.\n**D. Ventilation-perfusion scan to look for chronic thromboembolism.** Ventilation-perfusion scanning screens for chronic thromboembolic pulmonary hypertension, a precapillary disorder where pulmonary artery wedge pressure stays below 15 mmHg. Her elevated wedge pressure of 22 mmHg, ejection fraction of 62%, and dilated left atrium already identify left heart disease.\n\nTrap: Pulmonary vasodilators can harm patients whose pulmonary hypertension reflects elevated left atrial pressure.\n\nReference · Harrison 22e, Ch. 294, pp. 2185, 2190–2192, 2195–2196.",
+    "explanation": "**Pulmonary hypertension from left heart disease is treated by optimizing heart failure therapy.** Elevated wedge pressure with low pulmonary vascular resistance defines isolated postcapillary pulmonary hypertension. Pulmonary arterial hypertension vasodilators offer no proven benefit and risk pulmonary edema in HFpEF.\n\n**A. Start sildenafil to lower her pulmonary artery pressure.** Sildenafil targets precapillary pulmonary arterial hypertension and can worsen congestion in left heart disease.\n**B. Optimize heart-failure therapy: diuretic, SGLT2 inhibitor, less salt.** Lowering left atrial pressure with diuretics, sodium restriction, and an SGLT2 inhibitor treats HFpEF.\n**C. Vasoreactivity testing, then a calcium-channel blocker if responsive.** Acute vasoreactivity testing identifies calcium-channel blocker responders only in precapillary pulmonary arterial hypertension.\n**D. Ventilation-perfusion scan to look for chronic thromboembolism.** Ventilation-perfusion scanning evaluates precapillary thromboembolic disease, where pulmonary wedge pressure stays normal. Elevated wedge pressure and dilated left atrium already identify left heart disease.\n\nTrap: Pulmonary vasodilators can harm patients whose pulmonary hypertension reflects elevated left atrial pressure.\n\nReference · Harrison 22e, Ch. 294, pp. 2185, 2190–2192, 2195–2196.",
     "ref": "Harrison 22e Ch 294 · pp. 2185, 2190–2192, 2195–2196",
     "images": [],
     "topic": 63,
@@ -303333,34 +303333,34 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Start sildenafil to lower her pulmonary artery pressure.** Sildenafil and other pulmonary arterial hypertension vasodilators treat precapillary pulmonary arterial hypertension and offer no proven benefit in left heart disease. In heart failure with preserved ejection fraction, they risk acute pulmonary edema by increasing left ventricular filling."
+          "body": ". Start sildenafil to lower her pulmonary artery pressure.** Sildenafil targets precapillary pulmonary arterial hypertension and can worsen congestion in left heart disease."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Optimize heart-failure therapy: diuretic, SGLT2 inhibitor, less salt.** Her mean pulmonary artery pressure of 34 mmHg, pulmonary artery wedge pressure of 22 mmHg (above 15 mmHg), and pulmonary vascular resistance of 1.8 Wood units (below 2.0 Wood units) define isolated postcapillary pulmonary hypertension from heart failure with preserved ejection fraction. Optimizing diuretics, sodium and fluid restriction, and sodium-glucose cotransporter-2 therapy lowers left atrial pressure."
+          "body": ". Optimize heart-failure therapy: diuretic, SGLT2 inhibitor, less salt.** Lowering left atrial pressure with diuretics, sodium restriction, and an SGLT2 inhibitor treats HFpEF."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Vasoreactivity testing, then a calcium-channel blocker if responsive.** Acute vasoreactivity testing is reserved for idiopathic, heritable, or drug-induced pulmonary arterial hypertension to identify calcium-channel blocker responders. It does not apply to postcapillary pulmonary hypertension from left heart disease."
+          "body": ". Vasoreactivity testing, then a calcium-channel blocker if responsive.** Acute vasoreactivity testing identifies calcium-channel blocker responders only in precapillary pulmonary arterial hypertension."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Ventilation-perfusion scan to look for chronic thromboembolism.** Ventilation-perfusion scanning screens for chronic thromboembolic pulmonary hypertension, a precapillary disorder where pulmonary artery wedge pressure stays below 15 mmHg. Her elevated wedge pressure of 22 mmHg, ejection fraction of 62%, and dilated left atrium already identify left heart disease."
+          "body": ". Ventilation-perfusion scan to look for chronic thromboembolism.** Ventilation-perfusion scanning evaluates precapillary thromboembolic disease, where pulmonary wedge pressure stays normal. Elevated wedge pressure and dilated left atrium already identify left heart disease."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Pulmonary hypertension from left heart disease is treated by optimizing heart failure therapy.**\n"
+        "text": "**Pulmonary hypertension from left heart disease is treated by optimizing heart failure therapy.** Elevated wedge pressure with low pulmonary vascular resistance defines isolated postcapillary pulmonary hypertension. Pulmonary arterial hypertension vasodilators offer no proven benefit and risk pulmonary edema in HFpEF.\n"
       },
       {
         "options": [
