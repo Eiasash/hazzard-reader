@@ -23084,23 +23084,11 @@
       "firstSix": "Older Adults With Indwelling Urinary Catheters",
       "sha256": "4fbcf50d303d44c13d93f6ccedc23843f8cf8d8ad12547644dfca15cf1d19aac"
     },
-    "flashcard/ch11-study-10@3c0fae6edd0d8b138b037323db1213d33a9afb0b19caa1da25f76d1793002c1e": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1690",
-      "firstSix": "According to the Advisory Committee for",
-      "sha256": "005ea62fe7cccd5395194ce742625fefe68e88c33c6267aa4eff60334a2e5d62"
-    },
     "flashcard/ch11-study-10@707acf85bbbad7674d4a7bc097004db9c1bb440620246e561ad47d4de86f30ad": {
       "source": "Hazzard 8e",
       "locator": "p. 165",
       "firstSix": "ACIP recommends tetanus/diphtheria Td or Tdap",
       "sha256": "5a7bf6f76c9666347e09c7d918f4012b718e9410a2dc657938e0cbb73ffb68bf"
-    },
-    "flashcard/ch11-study-10@db16926f91a0748e1ce3b019958063ed36126a273a991fcff087caff1507defd": {
-      "source": "Hazzard 8e",
-      "locator": "p. 165",
-      "firstSix": "In addition adults older than age",
-      "sha256": "b9d2cae529843f6fdee2e5a829fc8419823de72e236b1ad76289eeb1af742e30"
     },
     "flashcard/ch11-study-10@fde06571f0863c72f844fc78081be2ca5d1ea106f23a4b7abafd8c0d777aa664": {
       "source": "Hazzard 8e",
@@ -23312,29 +23300,11 @@
       "firstSix": "TABLE 57-3 EARLY COGNITIVE SYMPTOMS ASSOCIATED",
       "sha256": "7fa36932b4b05a218fcf96d5fb2ad4dc5041dd703301b5e87d3d4d667843bf93"
     },
-    "flashcard/ch59-study-recall-10@de3a60329c475984006db0ca9227785357ca6d5db5ff5a0aa89d8f3b52d2afe3": {
-      "source": "Hazzard 8e",
-      "locator": "p. 903",
-      "firstSix": "TABLE 59-3 EVALUATION OF THE PATIENT",
-      "sha256": "c968adb8a4dc915dc9c9c0f1c402ea59e3cc430d895a25f3fb59a8a2e399b6c2"
-    },
-    "flashcard/ch59-study-recall-15@4845f1c3b8157cfe8fa2a81f7ae7f2f0db0cd96b9a700fcf9d3b40f9505f8de7": {
-      "source": "Hazzard 8e",
-      "locator": "p. 916",
-      "firstSix": "Once patients can no longer identify",
-      "sha256": "dfe06ad69608e38402d996ee0c030173e5b27b56f5a340afbfcc4d93669ed284"
-    },
     "flashcard/ch59-study-recall-4@d0c058eb3095ba69abd44654a346621ba88a0d186b2a9c48d168712184bdef9a": {
       "source": "Hazzard 8e",
       "locator": "p. 895",
       "firstSix": "APOE ε4 genotype may contribute to",
       "sha256": "b55a57f2fde70b2b44547a4a80fd4ecefbca80a8d8e46baea3587c1143f53fca"
-    },
-    "flashcard/ch59-study-recall-5@b9e263c32d7d2e52b3a10289223a5a5ace60fca08e9f559bec029571ab585e56": {
-      "source": "Hazzard 8e",
-      "locator": "p. 896",
-      "firstSix": "syndrome obesity and physical inactivity have",
-      "sha256": "ef2b883643d5cdeb6e24428967245cf247631a29b1108ef9e0c698e8ee46cfe2"
     },
     "flashcard/ch60-mood-and-cognition@b175e88d6acbb23f51d2dfc2c0914cedbcc83a118446ad15a0225d7708ec3619": {
       "source": "Hazzard 8e",
@@ -23461,12 +23431,6 @@
       "locator": "PDF p. 42",
       "firstSix": "www.kidney-international.org summary of recommendation statements and",
       "sha256": "cb47e295da4192b6e1dc490a38fe7de5ed042f90048f68e9b7eb3fdab0710ec1"
-    },
-    "flashcard/ch91-study-6@8339d5ae1486b6ee984e5684b3ef26ce9721d4c205fe82734ff876223a85806f": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1425",
-      "firstSix": "Prospective trials of SBRT in medically",
-      "sha256": "010dc6a9482ae04bd6b7bed378dc882b7ac44eac77cc72d9fe7ae93020996da2"
     },
     "flashcard/ch91-study-9@b8ea4decf395306f7c1e73ce25c9249e77d57e07ef9341b893d26e2aee924879": {
       "source": "Hazzard 8e",
