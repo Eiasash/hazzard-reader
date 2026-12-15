@@ -24614,12 +24614,6 @@
       "sha256": "e28519ea051701c2000f14ea8b880d6b3483e20ce9fcb3cee1f518d52c9d24c2",
       "source": "Hazzard 8e"
     },
-    "question/mcq-14a74b272deb47e84ad4ed44/key-note@a02255f38cad575cc2e9e92a67977adfad79cae49c0e663a1fa716baf9fc6816": {
-      "firstSix": "The prevalence of postconcussive syndrome following",
-      "locator": "p. 995",
-      "sha256": "a6bd9a64707263fbd9d8c0e472745214a7a66d06534c8a5b551ecf021ca57a8d",
-      "source": "Hazzard 8e"
-    },
     "question/mcq-14a74b272deb47e84ad4ed44/option/1@66fcfa48a7e9ddaaaac7e22e44bc9441a8ba14a9d1d297e973fb27c39f5595ac": {
       "firstSix": "Treatment is supportive and the symptoms",
       "locator": "p. 995",
@@ -27068,12 +27062,6 @@
       "sha256": "a8c9111c924976383e58f47617a115913e0e30774c89cc2f300299c8dae89534",
       "source": "required-reading/10Redefiningtheobligation.pdf"
     },
-    "question/mcq-df8cad7b04fb2c606cfc60df/option/0@8309da5b37353db0776593893f4ccabfd2c96ffce65da3ce53fbae069360c08f": {
-      "firstSix": "Rivaroxaban 15 mg BID for 21",
-      "locator": "p. 1520",
-      "sha256": "bd100a9d78aea39e47ac36c7981dd4908481e4f72b1eba4500e829df8b399b18",
-      "source": "Hazzard 8e"
-    },
     "question/mcq-e8b485ecde3675dc9786a734/opening@dc33de6629da7fbe6c62afd83f21cf4397cc9992bad060f7d6d71604b315c5a7": {
       "firstSix": "Similarly in inflammation high hepcidin levels",
       "locator": "p. 764",
@@ -27349,12 +27337,6 @@
       "locator": "PDF p. 6",
       "sha256": "cd909af369523602dbe05866590df0c413e372bc01d1a95dcd9f4c0f91d50b58",
       "source": "guidelines/ASGE-2020-ACPO-volvulus-guideline-Naveed-GIE-fulltext.pdf"
-    },
-    "study/H316s/sentence/db09b2597a5d2efd5685@db09b2597a5d2efd5685224b7219dd5d6cf28889ce85db76b91a1f5f5de4f6b5": {
-      "firstSix": "The in hospital mortality rates range",
-      "locator": "p. 2324",
-      "sha256": "6b253e26bb66acf078df791750fd2ba36724bfdd31eb84d8b36202d0f58164be",
-      "source": "Harrison 22e"
     },
     "question/mcq-04182e576b08982e7e75a1af/option/0@85359ec25cd40a3ace01c3d663797f408997cb8aa0ef58680368f05f230433cd": {
       "firstSix": "Metformin is contraindicated in patients with",
