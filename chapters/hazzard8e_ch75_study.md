@@ -387,7 +387,7 @@ All valve-surgery candidates need preoperative dental clearance with extraction 
 
 Hazzard restricts prophylaxis to prosthetic valves, prior infective endocarditis (IE), and cardiac transplants with abnormal valves. Complex congenital heart disease (CHD) also qualifies.
 
-> Current practice (not the book): Prophylaxis covers prosthetic valves (including TAVR and homografts), repair material, prior IE, specific CHD, and transplant valvulopathy. Bicuspid valves and MVP no longer qualify.
+> Current practice (not the book): ESC and AHA prophylaxis covers prosthetic valves (including transcatheter valves and homografts), valve repair material, prior IE, high-risk CHD, and ventricular assist devices (ESC Class I), while ESC adds transcatheter mitral/tricuspid repair (Class IIa) and heart transplant recipients (Class IIb) — ESC infective endocarditis guideline; AHA infective endocarditis statement. Bicuspid valves and MVP no longer qualify.
 
 For eligible adults taking oral drugs, the book regimen gives **amoxicillin 2 g** 1 hour beforehand. Alternative oral or parenteral regimens cover penicillin allergy or patients unable to swallow.
 
@@ -590,7 +590,11 @@ Table 75-13 (p. 1161): which valve conditions the book lists as needing endocard
 
 </details>
 
-<details class="study-self-check" data-check-key="75s:recall-5"><summary>How do TAVR and SAVR complications differ, and which patient factors favor SAVR, TAVR, or palliative care?</summary>  <strong>TAVR lowers stroke, bleeding, and atrial fibrillation, while raising pacemaker, paravalvular leak (PVL), and vascular risk</strong>; longer survival or concomitant surgery favors SAVR, whereas organ comorbidity or prior chest radiation favors TAVR. Survival &lt;1 year or severe frailty/dementia favors palliation. [<a href="?chapter=75#p1151">p. 1151</a>, <a href="?chapter=75#p1153">1153</a>]  </details>
+<details class="study-self-check" data-check-key="75s:recall-5"><summary>How do TAVR and SAVR complications differ, and which patient factors favor SAVR, TAVR, or palliative care?</summary>
+
+<strong>TAVR lowers stroke/bleeding/AF, raises pacemaker/PVL/vascular risk</strong>; longer survival/concomitant surgery favors SAVR, organ comorbidity/chest radiation favors TAVR. Survival &lt;1 year or severe frailty/dementia favors palliation. [<a href="?chapter=75#p1151">p. 1151</a>, <a href="?chapter=75#p1153">1153</a>]
+
+</details>
 
 <details class="study-self-check" data-check-key="75s:recall-6"><summary>In asymptomatic aortic insufficiency, what annual event rate occurs with LVESD &gt;50 mm versus 40–50 mm?</summary>
 
