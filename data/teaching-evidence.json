@@ -81804,41 +81804,47 @@
       "firstSix": "Unfortunately in PI associated with chronic",
       "sha256": "5e5ae5bacdf46cbdad9b7321171d0453664cfaeb1504a6b51febb09bf33ae3cc"
     },
-    "question/mcq-09631bf3bd38998043114719/opening@97c4d138753418db1dca8063addb44c333aa42a2d0a938dd319f7279e1fa5a60": {
-      "source": "guidelines/PMC11403384-WHS-pressure-ulcer-guidelines-2023-update-fulltext.xml",
-      "locator": "section: SURGICAL TREATMENT",
-      "firstSix": "Level III Principle There is a",
-      "sha256": "dfbfec8a41525272798141cf5ed2ac38d7c3fdce3e35c030e6306b112b4be435"
-    },
-    "question/mcq-09631bf3bd38998043114719/option/0@1394c8e73ea680ee454f13e8ffd7a35085c17418045e1b37087746668837b7bf": {
-      "source": "guidelines/NPIAP-EPUAP-PPPIA-Quick-Reference-Guide-4th-ed-Sept-2026.pdf",
-      "locator": "PDF p. 22",
-      "firstSix": "Conditional recommendation Very low Supported by",
-      "sha256": "2f45d606d73e1491a481b0a5eaa37453f1f4276dc778b03b43347bcff0998ecb"
-    },
-    "question/mcq-09631bf3bd38998043114719/option/1@2dd5eb978108e41fa92c75601b445f392c9abf499bd7b249372803840c224a33": {
-      "source": "guidelines/PMC11403384-WHS-pressure-ulcer-guidelines-2023-update-fulltext.xml",
-      "locator": "section: SURGICAL TREATMENT",
-      "firstSix": "STAT Guideline 6.13 new Incisional negative",
-      "sha256": "e86cad53766f9126850d2bd1cf111a37a9303085e2875f416290a99bb020a3a0"
-    },
-    "question/mcq-09631bf3bd38998043114719/option/2@dd1e91e0c5bd56307409dd496cb9edd7c146287a2b324a6e0be895ab20127100": {
+    "question/mcq-09631bf3bd38998043114719/opening@a59efe4f721dd286ca910ef035b8e564327cf3399608df69a4d0b38909cc4b98": {
       "source": "Hazzard 8e",
-      "locator": "p. 695",
-      "firstSix": "HBOT can also be utilized to",
-      "sha256": "0a841683efb061870d3ae0ab1585603b1f6611940270f262bbd06f63339215bf"
+      "locator": "p. 685",
+      "firstSix": "Incontinence assessment and management with scheduled",
+      "sha256": "e06055f384c38b0c27562e7274f211fecc60ca8b2a10dfaf7b49ddbb999c407e"
     },
-    "question/mcq-09631bf3bd38998043114719/option/3@fe28f5821678e06d0f1e94d66e85e8f9ca979f1ebb7a908aaa542b78bb50b7dd": {
-      "source": "guidelines/PMC11403384-WHS-pressure-ulcer-guidelines-2023-update-fulltext.xml",
-      "locator": "section: SURGICAL TREATMENT",
-      "firstSix": "Level I no change Principle revised",
-      "sha256": "59d858ed6e8a542113011c9fb4b0dae101a385a2602e2540e6fdb9cc27612289"
-    },
-    "question/mcq-09631bf3bd38998043114719/trap@6176d5a8646886f86444ecc1bd606a564b5c8f99668cc546b7cbab984d0ac4ef": {
+    "question/mcq-09631bf3bd38998043114719/opening@cb2b37b965900837b1e0d5dad4c8f3ce4fa81770dda46d60a4264d714e7e5bb9": {
       "source": "Hazzard 8e",
-      "locator": "p. 695",
-      "firstSix": "HBOT can also be utilized to",
-      "sha256": "0a841683efb061870d3ae0ab1585603b1f6611940270f262bbd06f63339215bf"
+      "locator": "p. 682",
+      "firstSix": "Urinary incontinence leads to moisture-associated skin",
+      "sha256": "8ee3b2f3cfcd02d723430e6b0d32f1740889a723e430c3974b6e70ed043b6dce"
+    },
+    "question/mcq-09631bf3bd38998043114719/option/0@d125b713962f5f7be5f51a7d20dba1d42bd82a2188f61c9f63d5fb558a0212cc": {
+      "source": "Hazzard 8e",
+      "locator": "p. 685",
+      "firstSix": "Incontinence assessment and management with scheduled",
+      "sha256": "e06055f384c38b0c27562e7274f211fecc60ca8b2a10dfaf7b49ddbb999c407e"
+    },
+    "question/mcq-09631bf3bd38998043114719/option/1@6217592d73bd1fa03a4645d43ebfc964024f241eedafbe87bef9ba1937045e21": {
+      "source": "Hazzard 8e",
+      "locator": "p. 683",
+      "firstSix": "Excess moisture and incontinence Scheduled toileting",
+      "sha256": "abc22907adf27b0e4c8995f5fc111b1474c974cab20cac2f7a7daac54fa040c6"
+    },
+    "question/mcq-09631bf3bd38998043114719/option/2@568c324b36f1d34e07dec800ca5fa9282ef7c7e9ec6169bc7d20f1e3f666e9ff": {
+      "source": "Hazzard 8e",
+      "locator": "p. 685",
+      "firstSix": "Use of prophylactic silicone foam dressings",
+      "sha256": "421c448ae64f970027e3cfc0e77e602d01ebd2ccbf5f30d42068319dd0dc4790"
+    },
+    "question/mcq-09631bf3bd38998043114719/option/3@e922e8a04d505451936092c5ebe47cfea0fdb81e080ac1c7aa59003dd555d745": {
+      "source": "Hazzard 8e",
+      "locator": "p. 683",
+      "firstSix": "Friction and shearing Use of trapeze",
+      "sha256": "e2eef3a2a834e9dc5979a50727ce9ccd29de084103e7f2849affd79842b4be10"
+    },
+    "question/mcq-09631bf3bd38998043114719/trap@f9ad80c62aaada9251eeccfc631f6af7596d84f4bb9869b3747cf1921e4c2ae8": {
+      "source": "guidelines/NPIAP-pressure-injury-stages-2016.pdf",
+      "locator": "PDF p. 1",
+      "firstSix": "This stage should not be used",
+      "sha256": "ad7082695dc106fae73ca3b45c04ddee27378be7f11774b496b8c8d058ca12b9"
     },
     "question/mcq-0b727e3e3e3d4ad8ee8fa78d/opening@2050cab8d5280f518d331adad4ad985157a81c581c58fe30912ec391365e343d": {
       "source": "Hazzard 8e",
@@ -83400,53 +83406,53 @@
       "firstSix": "Standardized nomenclature for Doppler waveforms from",
       "sha256": "f3d5602280074e74e1fef7dafec10a834095a64ffdf17620ea2f19280424fdf0"
     },
-    "question/mcq-239deaf53621452949dbb2f8/opening@55dfa2298f76c93f172ae9e391b47ae5c2e32ac46ae8d78a9d2aa32caaefb58a": {
+    "question/mcq-239deaf53621452949dbb2f8/opening@3216cb78b4ff9df338feb6d74bceb703a92299304453b639a70f412a4b709622": {
       "source": "Hazzard 8e",
-      "locator": "p. 696",
-      "firstSix": "A monofilament/microfiber debridement pad removes slough",
-      "sha256": "d04bb479a89debf42fe42d35ac4e0a4f84dc0784883791342cbe023ba3af7397"
+      "locator": "p. 693",
+      "firstSix": "Possible sensitivity to adhesive backing",
+      "sha256": "26bf031613482920f92b09cdc3bfad3ea37fd33724db74554a38ca31d91f58c2"
     },
-    "question/mcq-239deaf53621452949dbb2f8/opening@59eebe69650867e4ab45b347eacf16ef95f2ac746a74bf46a3bb3ea241e15e84": {
-      "source": "guidelines/PMC11403384-WHS-pressure-ulcer-guidelines-2023-update-fulltext.xml",
-      "locator": "section: WOUND BED PREPARATION",
-      "firstSix": "There are other materials such as",
-      "sha256": "0f65594c999436d5fa9b8485626f67728e6a658325ab009b62dcb0276915f5de"
-    },
-    "question/mcq-239deaf53621452949dbb2f8/option/0@828cf8eefc0b1f10f16c0dae2c439996ace017ca7e104d2b4e926ed3e724b391": {
+    "question/mcq-239deaf53621452949dbb2f8/opening@7da8041a6c31d27439fe321a59972800c437e3588a93299dfa12396de3e734ad": {
       "source": "Hazzard 8e",
-      "locator": "p. 696",
-      "firstSix": "Wet-todry and wet-to-moist gauze dressings continue",
-      "sha256": "7e9605a50ea9f9c57bcb529f0a28f540969dd1d07a7bc19923bad4f89da56556"
+      "locator": "p. 694",
+      "firstSix": "TABLE 46-2 GENERAL CHARACTERISTICS OF MOISTURE",
+      "sha256": "21e958c6e5f9db269ae28a4c226c44ee0969af555005c099bf919f9e7dfbd664"
     },
-    "question/mcq-239deaf53621452949dbb2f8/option/1@00b6a65a143c907242020953ad18d034c7a6e685d23b6bf300d1b2662954697e": {
-      "source": "guidelines/PMC11403384-WHS-pressure-ulcer-guidelines-2023-update-fulltext.xml",
-      "locator": "section: WOUND BED PREPARATION",
-      "firstSix": "Whirlpool therapy is no longer recommended",
-      "sha256": "83c398c9397056bd8fbfcce3bae3c8b25b029e3e13098630641c116aa27ada20"
-    },
-    "question/mcq-239deaf53621452949dbb2f8/option/2@fc7aaf6f65915e241ffc4fd17480b88fd440f54191f85fe0e82ffaae241aac01": {
-      "source": "guidelines/PMC11403384-WHS-pressure-ulcer-guidelines-2023-update-fulltext.xml",
-      "locator": "section: WOUND BED PREPARATION",
-      "firstSix": "There are other materials such as",
-      "sha256": "0f65594c999436d5fa9b8485626f67728e6a658325ab009b62dcb0276915f5de"
-    },
-    "question/mcq-239deaf53621452949dbb2f8/option/3@6a0b73380ff8bc3a56106d2e7a2833bd54e18cea0597961f945696a71dbde193": {
+    "question/mcq-239deaf53621452949dbb2f8/option/0@268e7bde5f32aaf25a7db97d938cff49f6827a68a3cf04a0d7d451845ec98b96": {
       "source": "Hazzard 8e",
-      "locator": "p. 696",
-      "firstSix": "Relative contraindications include anticoagulant therapy and",
-      "sha256": "69e69da2f787df3b93ebc1be7da8ec73d42846817c82a0e8bf09fa2b28fb0070"
+      "locator": "p. 693",
+      "firstSix": "Possible sensitivity to adhesive backing",
+      "sha256": "26bf031613482920f92b09cdc3bfad3ea37fd33724db74554a38ca31d91f58c2"
     },
-    "question/mcq-239deaf53621452949dbb2f8/option/3@e21cea64ee1edcc430840e8aefdc799300d9378715ec9ac3b8076f55011ddc18": {
+    "question/mcq-239deaf53621452949dbb2f8/option/1@9ca090472a5fe3e4678a2b88f1d764417e51da1af1d5bb578310c97791860d72": {
       "source": "Hazzard 8e",
-      "locator": "p. 696",
-      "firstSix": "The hydro-surgical water knife is an",
-      "sha256": "8f54e9573c3446fd6defc49c7816f12b7228e5a70e3d99b04fb5b3c02c079deb"
+      "locator": "p. 694",
+      "firstSix": "May dry out should not be",
+      "sha256": "f8be2dc514441d10712e4a6a0552919ba64b239ed838121030654b81f031cf6e"
     },
-    "question/mcq-239deaf53621452949dbb2f8/trap@397337f8a9835d65b6b9090fcfbf4911f7ad2e4b41291c68e038346dd32dc52c": {
+    "question/mcq-239deaf53621452949dbb2f8/option/2@d8de2c8125d9e0e0ae7edfcfa214b41b11d77d4fb5fe284799bfef53cffef71b": {
       "source": "Hazzard 8e",
-      "locator": "p. 696",
-      "firstSix": "This method of debridement should be",
-      "sha256": "c0098bbe40aaea0bf137509df61e9a8aa6efa7d9ab189354e8500fca9365de5d"
+      "locator": "p. 694",
+      "firstSix": "Requires secondary dressing or tape to",
+      "sha256": "d4e6d3e870a0f769f667c7eaa02b9a2006997305b72449efe3eeeb9d896209d6"
+    },
+    "question/mcq-239deaf53621452949dbb2f8/option/2@db253ff10683bec27bb10da7a480dc0ae1aac0429357a095974d5a9710e62e18": {
+      "source": "Hazzard 8e",
+      "locator": "p. 694",
+      "firstSix": "TABLE 46-2 GENERAL CHARACTERISTICS OF MOISTURE",
+      "sha256": "21e958c6e5f9db269ae28a4c226c44ee0969af555005c099bf919f9e7dfbd664"
+    },
+    "question/mcq-239deaf53621452949dbb2f8/option/3@5685f8f8ecee6c63d1d7d19240f6e1b9123d4d47fd65225b1304c964f4f6c813": {
+      "source": "Hazzard 8e",
+      "locator": "p. 693",
+      "firstSix": "Moisture vapor transmission rates MVTR vary",
+      "sha256": "8f3a85b4006d63de05789d8d0e48a5dfb10b43b93eb6714335d355582e76a9c4"
+    },
+    "question/mcq-239deaf53621452949dbb2f8/trap@b053faa30aaa8f3f048a91037fd6c7344ab81610c390586e39dce255be9a1463": {
+      "source": "Hazzard 8e",
+      "locator": "p. 694",
+      "firstSix": "May dry out should not be",
+      "sha256": "f8be2dc514441d10712e4a6a0552919ba64b239ed838121030654b81f031cf6e"
     },
     "question/mcq-2430b0cf4ece4ecc88cf9ca8/opening@b310d6b9136e7a51ab72f4b75edb024540737b22067fdb38999484f55f9604b0": {
       "source": "Hazzard 8e",
@@ -84036,47 +84042,47 @@
       "firstSix": "Peak-dose dyskinesias occur when the plasma",
       "sha256": "2e8bb8fb3faedfc9e75aaedbb16fba786108427a8b43a5cf514e8f3ddc13e20b"
     },
-    "question/mcq-2ba6ccd180e74453d0fc3a12/opening@0067aa19affb79c23b84106dcded71d200a0775e1bb59f5b1c85badd7b666bd3": {
-      "source": "guidelines/PMC11403384-WHS-pressure-ulcer-guidelines-2023-update-fulltext.xml",
-      "locator": "section: SURGICAL TREATMENT",
-      "firstSix": "Flap selection for pressure ulcer coverage",
-      "sha256": "eaba9a8974500f099349d651790f56d7dffb5387dbea1a80295c966262074f39"
+    "question/mcq-2ba6ccd180e74453d0fc3a12/opening@b50c731a4f66836441bb4a274731e26aa4c3fc9f2195b717d7e3f44acab58d0a": {
+      "source": "Hazzard 8e",
+      "locator": "p. 689",
+      "firstSix": "Signs of healing include the wound",
+      "sha256": "058d87f9bbf9a6b9ae23ed34982b4a4dad2873173f0f728b4702059bf36936bc"
     },
-    "question/mcq-2ba6ccd180e74453d0fc3a12/opening@3979c1c74496d54e02e073080b539f3185b810ddc3230be77afe57e90c718b3b": {
-      "source": "guidelines/PMC11403384-WHS-pressure-ulcer-guidelines-2023-update-fulltext.xml",
-      "locator": "section: SURGICAL TREATMENT",
-      "firstSix": "Level II no change Principle The",
-      "sha256": "01606564f668bd4b9f0c4dc0dc8a794250575004b958c84dd7fdaa4761561a8d"
+    "question/mcq-2ba6ccd180e74453d0fc3a12/opening@dade31ff9b17cd8edc331602196ec7f5904772d55d59a790af967fbe9bff4768": {
+      "source": "guidelines/NPIAP-EPUAP-PPPIA-Quick-Reference-Guide-4th-ed-Sept-2026.pdf",
+      "locator": "PDF p. 21",
+      "firstSix": "Select a uniform consistent method for",
+      "sha256": "333c87350eda6e98161230db92f546be949bb4084960579ae0a31094796573ee"
     },
-    "question/mcq-2ba6ccd180e74453d0fc3a12/option/0@785f39b6a9e8675569868a7f5d14b3f697328391584670443215768e39f9511e": {
-      "source": "guidelines/PMC11403384-WHS-pressure-ulcer-guidelines-2023-update-fulltext.xml",
-      "locator": "section: SURGICAL TREATMENT",
-      "firstSix": "It has been demonstrated that there",
-      "sha256": "b082fa4afae86edc4005e6379918ce9f15b595005c33fa33f5b7fba39cdaa443"
+    "question/mcq-2ba6ccd180e74453d0fc3a12/option/0@3a490d8b3abfabb844b7765ec5fc56630d2ccf682cc19172585af043cdc8308c": {
+      "source": "Hazzard 8e",
+      "locator": "p. 689",
+      "firstSix": "Of course if the wound is",
+      "sha256": "5e630fdf701a96ee2acdf2dd1fa1cfe1f73feb52a721ef59b948a927467dffc4"
     },
-    "question/mcq-2ba6ccd180e74453d0fc3a12/option/1@32bcde769cdbbca0731968b8808c097767b19c8717d0d5ebe929efd3e5d8b4a5": {
-      "source": "guidelines/PMC11403384-WHS-pressure-ulcer-guidelines-2023-update-fulltext.xml",
-      "locator": "section: SURGICAL TREATMENT",
-      "firstSix": "It has been demonstrated that there",
-      "sha256": "b082fa4afae86edc4005e6379918ce9f15b595005c33fa33f5b7fba39cdaa443"
+    "question/mcq-2ba6ccd180e74453d0fc3a12/option/1@6b7489ccd3121dc222f8e73a61ae2d1774d616fcc9af8fcb872b53596c70ef73": {
+      "source": "Hazzard 8e",
+      "locator": "p. 689",
+      "firstSix": "Final wound closure is measured by",
+      "sha256": "7f8a588be6df5b0ac98a470c29003e7f4ee10693176cfe2d901a4be564da382a"
     },
-    "question/mcq-2ba6ccd180e74453d0fc3a12/option/2@62c8006232eb731b0d897549443b4740cff2dc5a739ceb88893352e6fe80ab87": {
-      "source": "guidelines/PMC11403384-WHS-pressure-ulcer-guidelines-2023-update-fulltext.xml",
-      "locator": "section: SURGICAL TREATMENT",
-      "firstSix": "Level II no change Principle The",
-      "sha256": "01606564f668bd4b9f0c4dc0dc8a794250575004b958c84dd7fdaa4761561a8d"
+    "question/mcq-2ba6ccd180e74453d0fc3a12/option/2@59aaeec3fadc4434237eea2a92434c89d48bcdb6dedd10a0766f029a6bccb948": {
+      "source": "guidelines/NPIAP-pressure-injury-stages-2016.pdf",
+      "locator": "PDF p. 1",
+      "firstSix": "Granulation tissue slough and eschar are",
+      "sha256": "49c7a3eac3cd5390bf3f05cf90713d2494051d7c60d3b025c80639eb282af9fc"
     },
-    "question/mcq-2ba6ccd180e74453d0fc3a12/option/3@9ca23a6d505e592289db9c97d40eedac4318aebf2bf34c01941804ddb1f01dc1": {
-      "source": "guidelines/PMC11403384-WHS-pressure-ulcer-guidelines-2023-update-fulltext.xml",
-      "locator": "section: SURGICAL TREATMENT",
-      "firstSix": "Flap selection for pressure ulcer coverage",
-      "sha256": "eaba9a8974500f099349d651790f56d7dffb5387dbea1a80295c966262074f39"
+    "question/mcq-2ba6ccd180e74453d0fc3a12/option/3@8479e5a000e2f044209b8d6404053a94bf973a2351d282d129d6efee0600a03a": {
+      "source": "Hazzard 8e",
+      "locator": "p. 690",
+      "firstSix": "Always use a centimeter ruler and",
+      "sha256": "dd417dae41317885852af6099db00cbc54f5399182405f7bec0233306bcc1b8f"
     },
-    "question/mcq-2ba6ccd180e74453d0fc3a12/trap@213ec8c7b3b57bf75f17708c09b492f60e59f137fa20500103e98be5559be9ff": {
-      "source": "guidelines/PMC11403384-WHS-pressure-ulcer-guidelines-2023-update-fulltext.xml",
-      "locator": "section: SURGICAL TREATMENT",
-      "firstSix": "Flap selection for pressure ulcer coverage",
-      "sha256": "eaba9a8974500f099349d651790f56d7dffb5387dbea1a80295c966262074f39"
+    "question/mcq-2ba6ccd180e74453d0fc3a12/trap@08ccfa84cbe07c9beac52bc134e7f26c3bff3434650927159d4aca333536fe1a": {
+      "source": "guidelines/NPIAP-EPUAP-PPPIA-Quick-Reference-Guide-4th-ed-Sept-2026.pdf",
+      "locator": "PDF p. 21",
+      "firstSix": "Select a uniform consistent method for",
+      "sha256": "333c87350eda6e98161230db92f546be949bb4084960579ae0a31094796573ee"
     },
     "question/mcq-2bc8f21f12f9228d04184c44/opening@115633a2c1d67d78a6e99b3544af1d2094b48554befff94dd3cc3ab7fe46f11e": {
       "source": "guidelines/PMC10024337-2022-orthostatic-hypotension-review-fulltext.xml",
@@ -84480,41 +84486,47 @@
       "firstSix": "Cognitive effects experienced immediately following an",
       "sha256": "e0f50f96f1eb4a5cc934542e27a5f8db238b7f7db93890d600e970360d6be03c"
     },
-    "question/mcq-32e48af2b1b5a85f6a938c78/opening@cfe6fb9947d4bbf44ba18fd97bb6f8b1eb1128a365ab71a77d9197722e028df4": {
-      "source": "guidelines/IPIG-4th-ed-web-Seating-section.html",
-      "locator": "section: Individuals who are independent wheelchair users",
-      "firstSix": "Consider using interface pressure mapping systems",
-      "sha256": "72425c09e41117684f4222225a22d897728145a53cfbaef067d35abd47921ca8"
+    "question/mcq-32e48af2b1b5a85f6a938c78/opening@54f7fc897cc75188d0ee744623adf8558d210854afc31a6a0c3de9182fae10e9": {
+      "source": "guidelines/IPIG-4th-ed-web-Repositioning-section.html",
+      "locator": "section: Individuals with agitation or dementia",
+      "firstSix": "and communication techniques to facilitate acceptance",
+      "sha256": "0d1480b0f986ea86d00602f9f9e4c213f936071a7f49f60b3e6ac0049efed2e4"
     },
-    "question/mcq-32e48af2b1b5a85f6a938c78/option/0@5ac2fab2132fa52a29b8bae56e4c4c7ec6869d3a99ede98efa72eded86ae22d4": {
-      "source": "guidelines/NPIAP-EPUAP-PPPIA-Quick-Reference-Guide-4th-ed-Sept-2026.pdf",
-      "locator": "PDF p. 14",
-      "firstSix": "GPS Supported by Tier 3A evidence",
-      "sha256": "a05c5169f0174f99a6ebbebfe5aae67bcc97bac9903a4411445119cd94326ecc"
+    "question/mcq-32e48af2b1b5a85f6a938c78/opening@588fe622ee7c5da7b46947a821b0e2837a8c1c769ef4fca1d45c3a241ae33c4b": {
+      "source": "guidelines/IPIG-4th-ed-web-Repositioning-section.html",
+      "locator": "section: Individuals with agitation or dementia",
+      "firstSix": "Use person-centred care approaches e.g distraction",
+      "sha256": "a71b87522cce3988284bd2b0be47a9b572d280f5e7d4f84797997eedcc6b7f3e"
     },
-    "question/mcq-32e48af2b1b5a85f6a938c78/option/1@449630239a67d4cb1261b51581fd0d55f9be43d7abcfcbace48074e39cc245f2": {
-      "source": "guidelines/IPIG-4th-ed-web-Seating-section.html",
-      "locator": "section: Individuals who are independent wheelchair users",
-      "firstSix": "Independent wheelchair users often over-estimate their",
-      "sha256": "cdb553c617dd5c36063948680375e253fdf6b5cfb63a84f89ec0d237d751e26e"
+    "question/mcq-32e48af2b1b5a85f6a938c78/option/0@1e38f4cdc5c27c510df7585193b8a0f85cb345746af2dd609837503d39bd9da4": {
+      "source": "guidelines/IPIG-4th-ed-web-Repositioning-section.html",
+      "locator": "section: Individuals with agitation or dementia",
+      "firstSix": "Use purposeful reminders to reinforce regular",
+      "sha256": "aca873dc93cd6f101b0cef096bb8894ea2cae6f47dcff8a8a7b968639402c6d8"
     },
-    "question/mcq-32e48af2b1b5a85f6a938c78/option/2@8e154b638929b6a72278e9abb7a3fb174229b0cd917cbaaa9fcb08d99b15b59a": {
-      "source": "guidelines/IPIG-4th-ed-web-Seating-section.html",
-      "locator": "section: Individuals with a pressure injury",
-      "firstSix": "Assess the skin and PI after",
-      "sha256": "18fe1b8e20caef8d368599e4a02739fc7a0b85afa1990d07d9a0b673cad3ce30"
-    },
-    "question/mcq-32e48af2b1b5a85f6a938c78/option/3@111b566a1f00cfe7734be21a5434255b47d1fe5803d56cb1ca22b1e9b88f7dc9": {
+    "question/mcq-32e48af2b1b5a85f6a938c78/option/1@378c389579e50658a56ca4e2749e256f475f8fbe196be280d1b5ecf1748f3a6a": {
       "source": "Hazzard 8e",
-      "locator": "p. 684",
-      "firstSix": "Pressure mapping systems may have a",
-      "sha256": "1c37c832b8669eaff02904c3f26e0d8df4d5f82207006e28350fd6eb19c5ca08"
+      "locator": "p. 685",
+      "firstSix": "Use of a protective film such",
+      "sha256": "eba22e5aa30920d596ca02b4b5fb56352a1a3c72cbd57e2e4711c8a9af0e409e"
     },
-    "question/mcq-32e48af2b1b5a85f6a938c78/trap@379bdfbc7d8760fcbd0511d8f5ec905b33ef0235de19fdab27ae2cecc2345e27": {
+    "question/mcq-32e48af2b1b5a85f6a938c78/option/2@dea0ecc8ed72994bb254473cc2985dc54469299c41a250f548cc0edc2abf5279": {
       "source": "guidelines/NPIAP-EPUAP-PPPIA-Quick-Reference-Guide-4th-ed-Sept-2026.pdf",
-      "locator": "PDF p. 14",
-      "firstSix": "GPS Supported by Tier 3A evidence",
-      "sha256": "a05c5169f0174f99a6ebbebfe5aae67bcc97bac9903a4411445119cd94326ecc"
+      "locator": "PDF p. 13",
+      "firstSix": "R.8.1 Prevention Progressive extension of repositioning",
+      "sha256": "a4949fade6cdaba09f1ab06ee4625a272cc18ce2e77b59aa698e7e68c7858208"
+    },
+    "question/mcq-32e48af2b1b5a85f6a938c78/option/3@da99fcfe155bed7f08ddc85d442fe1e95b075434e6a3e5455a55b47bf6df795a": {
+      "source": "guidelines/IPIG-4th-ed-web-Repositioning-section.html",
+      "locator": "section: Individuals with agitation or dementia",
+      "firstSix": "Use person-centred care approaches e.g distraction",
+      "sha256": "a71b87522cce3988284bd2b0be47a9b572d280f5e7d4f84797997eedcc6b7f3e"
+    },
+    "question/mcq-32e48af2b1b5a85f6a938c78/trap@4b3940c8308411bc0bfff8cff6d990b4498b2303ce7bf4f51b28861ae9d1697f": {
+      "source": "Hazzard 8e",
+      "locator": "p. 685",
+      "firstSix": "Even though heel ankle and elbow",
+      "sha256": "2890bf70fe51831f2f406fbfdd82a4e078964c7bafe87af116e955933426c434"
     },
     "question/mcq-332e179ef4869ea847dfde93/opening@4a4022a72027b60f42e7d6355918e6558ca1a0d381f75531f88dd2ac8409c440": {
       "source": "Hazzard 8e",
@@ -84738,47 +84750,47 @@
       "firstSix": "Are there at least 2 supportive",
       "sha256": "1d24f3d17b61ad8b5d5b90f8669df1fe3aaaa064c47312c30c3a1793666ae38b"
     },
-    "question/mcq-36aba4286d58157915b3cd43/opening@8c66ecf25f1c7b067b26c4eaf658a1bfd53d5af3181d8c381678354788f76b06": {
-      "source": "guidelines/PMC11403384-WHS-pressure-ulcer-guidelines-2023-update-fulltext.xml",
-      "locator": "section: SURGICAL TREATMENT",
-      "firstSix": "RETROS Guideline 6.4 revised Underlying bony",
-      "sha256": "90efc4b24ddd46abbb6dfeb1dd4843956c607a6d40f00835224472ad674cc3cf"
+    "question/mcq-36aba4286d58157915b3cd43/opening@65006d356ea6fd3fd2beaac8a9ffbc4a3981bb3e675d12c8e035b6fd42b91d19": {
+      "source": "Hazzard 8e",
+      "locator": "p. 688",
+      "firstSix": "Stage 4 Full-thickness skin and tissue",
+      "sha256": "309ba40a928ea72117099f14a06da7559d7811638223114f43e99fe5307fbd6c"
     },
-    "question/mcq-36aba4286d58157915b3cd43/opening@f7f76b7c93f010cf4b160997b86d2b0339e38233d287cbad5e3b88b9bf7d63e5": {
-      "source": "guidelines/PMC11403384-WHS-pressure-ulcer-guidelines-2023-update-fulltext.xml",
-      "locator": "section: SURGICAL TREATMENT",
-      "firstSix": "When performing pressure ulcer surgery removal",
-      "sha256": "909d3091ce9a0771510ad173935d36d55441eeb28bfff98fa99c4cf79e2b3e1d"
+    "question/mcq-36aba4286d58157915b3cd43/opening@a8af896c8afd6c45981f9d2746afbe6049ff78bec843fc542d318e58fb80f783": {
+      "source": "guidelines/NPIAP-reverse-staging-position-statement.pdf",
+      "locator": "PDF p. 1",
+      "firstSix": "If a pressure ulcer re-opens in",
+      "sha256": "1c39637d056cda9043da7da283e680ec2354f7088032b28cf42f34011cb27d2d"
     },
-    "question/mcq-36aba4286d58157915b3cd43/option/0@e2411fde0bb74a9d90c32591d80530b6950be787e0cf660bf1e980106c7c5ad6": {
-      "source": "guidelines/PMC11403384-WHS-pressure-ulcer-guidelines-2023-update-fulltext.xml",
-      "locator": "section: SURGICAL TREATMENT",
-      "firstSix": "Level III no change Principle Extensive",
-      "sha256": "6a3a02c8e323c0638d5d124a1f5afa641a3127a0080340a3a78a7944cf7a75a3"
+    "question/mcq-36aba4286d58157915b3cd43/option/0@d8876d73bf3c22d002bd346edd003fcb2b0fa148145b8c467ece08b7537a8bc8": {
+      "source": "guidelines/NPIAP-pressure-injury-stages-2016.pdf",
+      "locator": "PDF p. 1",
+      "firstSix": "Stage 3 Pressure Injury Full-thickness skin",
+      "sha256": "90b54541af1286ebdb9e88be0c43a5ff13182c1c7a74f64b93aa717f9636fa6a"
     },
-    "question/mcq-36aba4286d58157915b3cd43/option/1@d5da49d7733b4dc07b0306dd915b0537cb235e817d183e2f1f5dfd8400a371d9": {
-      "source": "guidelines/PMC11403384-WHS-pressure-ulcer-guidelines-2023-update-fulltext.xml",
-      "locator": "section: SURGICAL TREATMENT",
-      "firstSix": "RETROS Guideline 6.4 revised Underlying bony",
-      "sha256": "90efc4b24ddd46abbb6dfeb1dd4843956c607a6d40f00835224472ad674cc3cf"
+    "question/mcq-36aba4286d58157915b3cd43/option/1@bde5d48c6a94762b800628c04b5e9bb90da231b9e60ce2e889621e8b2f0220cf": {
+      "source": "guidelines/NPIAP-pressure-injury-stages-2016.pdf",
+      "locator": "PDF p. 1",
+      "firstSix": "Granulation tissue slough and eschar are",
+      "sha256": "49c7a3eac3cd5390bf3f05cf90713d2494051d7c60d3b025c80639eb282af9fc"
     },
-    "question/mcq-36aba4286d58157915b3cd43/option/2@eaf18bf39e6fbd928efd92d91b4f37580d7e3a1dbc52c3bd86df90b6d8fae422": {
-      "source": "guidelines/PMC11403384-WHS-pressure-ulcer-guidelines-2023-update-fulltext.xml",
-      "locator": "section: SURGICAL TREATMENT",
-      "firstSix": "RETROS Guideline 6.4 revised Underlying bony",
-      "sha256": "90efc4b24ddd46abbb6dfeb1dd4843956c607a6d40f00835224472ad674cc3cf"
+    "question/mcq-36aba4286d58157915b3cd43/option/2@f93b1bdd28220c86812d0d11674a57f3f079942cc106654e085b8f348e4f9c2e": {
+      "source": "guidelines/NPIAP-pressure-injury-stages-2016.pdf",
+      "locator": "PDF p. 1",
+      "firstSix": "Unstageable Pressure Injury Obscured full-thickness skin",
+      "sha256": "2b64e7eea41e4e7145f8a4ae3ecb6e424b1181a38599d09fc66a5537488fbd80"
     },
-    "question/mcq-36aba4286d58157915b3cd43/option/3@7299b3290f2404cda9b1e5d6eee32df36e6fb615764e2133b14eeef31fc4c084": {
-      "source": "guidelines/PMC11403384-WHS-pressure-ulcer-guidelines-2023-update-fulltext.xml",
-      "locator": "section: SURGICAL TREATMENT",
-      "firstSix": "When performing pressure ulcer surgery removal",
-      "sha256": "909d3091ce9a0771510ad173935d36d55441eeb28bfff98fa99c4cf79e2b3e1d"
+    "question/mcq-36aba4286d58157915b3cd43/option/3@a45dcc33f79ea3d5dfe93a1dfa5529b1366cfa84b8cc0f502870b8379bd160bd": {
+      "source": "guidelines/NPIAP-reverse-staging-position-statement.pdf",
+      "locator": "PDF p. 1",
+      "firstSix": "If a pressure ulcer re-opens in",
+      "sha256": "1c39637d056cda9043da7da283e680ec2354f7088032b28cf42f34011cb27d2d"
     },
-    "question/mcq-36aba4286d58157915b3cd43/trap@d9813c632182017cdf4c4637ee40160592bc2252e5456417d0dbc585f1860cfb": {
-      "source": "guidelines/PMC11403384-WHS-pressure-ulcer-guidelines-2023-update-fulltext.xml",
-      "locator": "section: SURGICAL TREATMENT",
-      "firstSix": "Level III no change Principle Extensive",
-      "sha256": "6a3a02c8e323c0638d5d124a1f5afa641a3127a0080340a3a78a7944cf7a75a3"
+    "question/mcq-36aba4286d58157915b3cd43/trap@ebe15901de37343d58d8f3d539a8e6debf3f959425730216f63d338bd9339845": {
+      "source": "guidelines/NPIAP-reverse-staging-position-statement.pdf",
+      "locator": "PDF p. 1",
+      "firstSix": "Pressure ulcers heal to progressively more",
+      "sha256": "6a0ff843f2b4c3beea52b2d4cd3888d43fa8a7a87914db25ded36336f54b4c2b"
     },
     "question/mcq-36b35f783301b665a70857c4/opening@36462f0267b881b2333e87676b74524f4fa3976869216cddaef50c04028ffcdf": {
       "source": "guidelines/PMC11561004-PD-motor-guideline-2024-fulltext.xml",
@@ -86640,53 +86652,53 @@
       "firstSix": "For example neurons express several microtubule-associated",
       "sha256": "c2391e4228fc726fad54f275d1e7d96febc57b451f4ceadb78b4eda4936fe1df"
     },
-    "question/mcq-5a78d2ec3fc53b6997831f25/opening@1a9a62e999ed01afd7bde779990545860a03d651c5da2a911d22ed839f6cee12": {
-      "source": "guidelines/PMC11403384-WHS-pressure-ulcer-guidelines-2023-update-fulltext.xml",
-      "locator": "section: Guideline 1.6:",
-      "firstSix": "An air fluidized surface may be",
-      "sha256": "aa9230c7a69574475767c2037c879d5492a7eddf7c4865a402f93bf69bc95ecb"
+    "question/mcq-5a78d2ec3fc53b6997831f25/opening@16abd929b107d90caa548d4117ca636e90dc8d246347fe4ad669a8b2e98e1ab0": {
+      "source": "guidelines/IPIG-4th-ed-web-Heels-section.html",
+      "locator": "section: H1: Good Practice Statement",
+      "firstSix": "It is good practice to elevate",
+      "sha256": "0b04fa13f625d18c1764d11662a1eb8056073287e0d381143a0016c77b1f5255"
     },
-    "question/mcq-5a78d2ec3fc53b6997831f25/opening@e167d3b05b0e013d1e422d05f3f86b2ee657e90bb5bb4417bd5bc5a86af55e4d": {
-      "source": "guidelines/PMC11403384-WHS-pressure-ulcer-guidelines-2023-update-fulltext.xml",
-      "locator": "section: Guideline 1.6:",
-      "firstSix": "Patient comfort with mobility limitations imposed",
-      "sha256": "114e3e86ed2ab15a95ad1867fa36e415ae62c2af315ce3bfc6d617ea5dfe051a"
-    },
-    "question/mcq-5a78d2ec3fc53b6997831f25/option/0@a6d5da67f4e37edc7119687b6ad76fd8839c971854e91b88d0a2a64a8c96bd62": {
-      "source": "guidelines/PMC11403384-WHS-pressure-ulcer-guidelines-2023-update-fulltext.xml",
-      "locator": "section: Guideline 1.6:",
-      "firstSix": "Patient comfort with mobility limitations imposed",
-      "sha256": "114e3e86ed2ab15a95ad1867fa36e415ae62c2af315ce3bfc6d617ea5dfe051a"
-    },
-    "question/mcq-5a78d2ec3fc53b6997831f25/option/1@e2e00f067e82e9fd5d3c25b21a1827cac305818c14d7a3276ab9bedd75a1f95e": {
-      "source": "guidelines/NPIAP-EPUAP-PPPIA-Quick-Reference-Guide-4th-ed-Sept-2026.pdf",
-      "locator": "PDF p. 16",
-      "firstSix": "Clarifier Clinical expertise N/A SS10.2 Treatment",
-      "sha256": "83d955e1fea705068e3e30e334769f50af1cffc489f0f077fb5bd618a8ed5204"
-    },
-    "question/mcq-5a78d2ec3fc53b6997831f25/option/2@6a2e2a46f23bc766c68b9078673d8629f4f339724aa4684eb561b6c863330862": {
+    "question/mcq-5a78d2ec3fc53b6997831f25/opening@e8f8cb9c3d7983259a0a915227f2ddccac74fa4f6d7706fdbda4d3cbe0de31b8": {
       "source": "Hazzard 8e",
-      "locator": "p. 690",
-      "firstSix": "These devices do not replace turning",
-      "sha256": "3fa618cdcd58ea475824618e324d0a8a85f0453d5148b1cb7308bc1bba715cbc"
+      "locator": "p. 682",
+      "firstSix": "Lack of sensory perception from diabetic",
+      "sha256": "cc6b15624843eae7c023f1e0fb0d3532deaa8da4dc9cb35fa28116f03a032075"
     },
-    "question/mcq-5a78d2ec3fc53b6997831f25/option/3@77714f63d00c8c4f891bed30dff3ddc95b3240c1ca3a30a4fddf771bb1ffec16": {
-      "source": "guidelines/NPIAP-EPUAP-PPPIA-Quick-Reference-Guide-4th-ed-Sept-2026.pdf",
-      "locator": "PDF p. 16",
-      "firstSix": "Conditional recommendation Very low Supported by",
-      "sha256": "d1af12f5748326ed9808920db13d06005ff7bd1512dc64bf0b1b94a6f86fd543"
+    "question/mcq-5a78d2ec3fc53b6997831f25/option/0@948bcc84ee3247743f536ded8dcdf967a725ba92378616d895339ce697451289": {
+      "source": "Hazzard 8e",
+      "locator": "p. 684",
+      "firstSix": "Patients with arterial disease should have",
+      "sha256": "9e9f0c9459b50b2504e83b3fe981202cf9d43d11ab55beee35a3b7b687ce70a5"
     },
-    "question/mcq-5a78d2ec3fc53b6997831f25/option/3@e663f15206f5b35ad164192bcc749db8b187066a3102fdd7a4ac9c791c4c4bc0": {
-      "source": "guidelines/NPIAP-EPUAP-PPPIA-Quick-Reference-Guide-4th-ed-Sept-2026.pdf",
-      "locator": "PDF p. 16",
-      "firstSix": "Clarifier Clinical expertise N/A SS10.2 Treatment",
-      "sha256": "83d955e1fea705068e3e30e334769f50af1cffc489f0f077fb5bd618a8ed5204"
+    "question/mcq-5a78d2ec3fc53b6997831f25/option/0@fd75fcb10570ad4291ad0839be558738aea62ded3fc488177417fa9049fa523b": {
+      "source": "Hazzard 8e",
+      "locator": "p. 682",
+      "firstSix": "When ischemia is present the time",
+      "sha256": "21b704ed4c290611f0eaf78a1d958be02e52686a309411a2a6cef8662441ae11"
     },
-    "question/mcq-5a78d2ec3fc53b6997831f25/trap@4d8e3ea6c465c3e4b7b68b39dd3006d3d3f5481349404f913d81aed2a24675b7": {
-      "source": "guidelines/NPIAP-EPUAP-PPPIA-Quick-Reference-Guide-4th-ed-Sept-2026.pdf",
-      "locator": "PDF p. 16",
-      "firstSix": "Clarifier Clinical expertise N/A SS10.2 Treatment",
-      "sha256": "83d955e1fea705068e3e30e334769f50af1cffc489f0f077fb5bd618a8ed5204"
+    "question/mcq-5a78d2ec3fc53b6997831f25/option/1@f488646d6a08b4e3b4f7eb565ffbc68be6568ad0893468cd073231d2170f787e": {
+      "source": "Hazzard 8e",
+      "locator": "p. 685",
+      "firstSix": "Even though heel ankle and elbow",
+      "sha256": "2890bf70fe51831f2f406fbfdd82a4e078964c7bafe87af116e955933426c434"
+    },
+    "question/mcq-5a78d2ec3fc53b6997831f25/option/2@55df041e9dc5400a2d1c68a980f74dc1220f1a0197130ec815bbddd2c1838ba8": {
+      "source": "Hazzard 8e",
+      "locator": "p. 685",
+      "firstSix": "The skin should be evaluated for",
+      "sha256": "1aed206473d0b1222e60bb68f7f1148c1b334e2d501ae9644477b4c0a24e6824"
+    },
+    "question/mcq-5a78d2ec3fc53b6997831f25/option/3@9011bf4a616aec28ac79a2152c3067efd4312a0911c39304dbb3e2b713990db2": {
+      "source": "guidelines/IPIG-4th-ed-web-Heels-section.html",
+      "locator": "section: Introduction",
+      "firstSix": "The recommendations and good practice statements",
+      "sha256": "7e0f428ca85ad66654b9f6347bcf383d5408d69a564a3d50d48276e6dcbe41dd"
+    },
+    "question/mcq-5a78d2ec3fc53b6997831f25/trap@4bdf9af2fbc978a1c0c30146662d47f82bfb94207046f6c1175f286457f91224": {
+      "source": "Hazzard 8e",
+      "locator": "p. 685",
+      "firstSix": "Even though heel ankle and elbow",
+      "sha256": "2890bf70fe51831f2f406fbfdd82a4e078964c7bafe87af116e955933426c434"
     },
     "question/mcq-5afc5713bd6ed39ad202af7a/opening@0ab46188e0c83b93e338bb8c6fcba68021e1bdc24a02dc09c007ad89d4b41e54": {
       "source": "exam-cited/Dementia - Vascular dementia VasCog-2 criteria 2025.pdf",
@@ -88386,41 +88398,47 @@
       "firstSix": "Many patients can require six or",
       "sha256": "3b92c41bd111dc091030087a1f4d1c2d0fd40534fb515ad583d677041da71b14"
     },
-    "question/mcq-7b63cd48f803dd1072c611d6/opening@72118a2083efda4d18174fc1cf4cceafc56b9666e8a2d33463a7792aef6f1cc3": {
+    "question/mcq-7b63cd48f803dd1072c611d6/opening@5c4b0db02b3d074769a9a2c54e6ee52f30fbf3da7f458f71cfc5670ac4196e68": {
+      "source": "guidelines/NPIAP-EPUAP-PPPIA-Quick-Reference-Guide-4th-ed-Sept-2026.pdf",
+      "locator": "PDF p. 7",
+      "firstSix": "Assessment for localized pain at bony",
+      "sha256": "8dd022a0a45b270727f6553fd1c78e95a159ea6111a9b495703c7ee422adf501"
+    },
+    "question/mcq-7b63cd48f803dd1072c611d6/opening@720a777edeb020ede0c771adcc1e88e2a62f803ef49665434efe4aecd3734090": {
+      "source": "guidelines/NPIAP-pressure-injury-stages-2016.pdf",
+      "locator": "PDF p. 2",
+      "firstSix": "Pain and temperature change often precede",
+      "sha256": "1f1f7108a194265a044c93e9bdef7f1e05d1b2f76ed8e068f933d9cf6b8a4c37"
+    },
+    "question/mcq-7b63cd48f803dd1072c611d6/option/0@e750e8207cc92800212d9a7d2b86e16d4919ca5753fc4c2868bf9f61bab070c8": {
+      "source": "guidelines/NPIAP-EPUAP-PPPIA-Quick-Reference-Guide-4th-ed-Sept-2026.pdf",
+      "locator": "PDF p. 7",
+      "firstSix": "Clarifier Supported by 3C evidence and",
+      "sha256": "dc55521181081cb5307f445eae6c466d96de5422edfa51098007d6bc5f01f234"
+    },
+    "question/mcq-7b63cd48f803dd1072c611d6/option/1@9fdfaacfef370b2cbd0b0b0b2b5d04f6a7b5252490516e833817f656efcb87da": {
+      "source": "guidelines/NPIAP-EPUAP-PPPIA-Quick-Reference-Guide-4th-ed-Sept-2026.pdf",
+      "locator": "PDF p. 20",
+      "firstSix": "Clarifier Clinical expertise N/A DRPI5 Prevention",
+      "sha256": "102631f54bd654458ba755d0ff12489e0f965beab44c25ba6c3c9cb217af0113"
+    },
+    "question/mcq-7b63cd48f803dd1072c611d6/option/2@7e6c4eae859807c22bc73167d40cefaf76961d2ba77ff835c4e85f9f61219ef7": {
+      "source": "guidelines/NPIAP-EPUAP-PPPIA-Quick-Reference-Guide-4th-ed-Sept-2026.pdf",
+      "locator": "PDF p. 20",
+      "firstSix": "GPS Supported by indirect evidence clinical",
+      "sha256": "07dd213b6b634d214fa26cdd464f32cc7094ba55375b17ea35ff6eb35e861902"
+    },
+    "question/mcq-7b63cd48f803dd1072c611d6/option/3@ac19c3a26d2f48447c0dac7f64670503f8a1c9343e23ced170df554acdc9a24d": {
       "source": "Hazzard 8e",
-      "locator": "p. 695",
-      "firstSix": "HBOT can also be utilized to",
-      "sha256": "0a841683efb061870d3ae0ab1585603b1f6611940270f262bbd06f63339215bf"
+      "locator": "p. 685",
+      "firstSix": "Use of prophylactic silicone foam hydrocolloid",
+      "sha256": "133390732fadaa3ab3e40164f3c4ca678723110c4ca60475b0369cb36c0e5c89"
     },
-    "question/mcq-7b63cd48f803dd1072c611d6/option/0@ac33f203e4b14a96e10e75deebfd8f762d202b8387ccf04eed36b599e6435e45": {
-      "source": "guidelines/PMC11403384-WHS-pressure-ulcer-guidelines-2023-update-fulltext.xml",
-      "locator": "section: SURGICAL TREATMENT",
-      "firstSix": "Level III Principle There is a",
-      "sha256": "dfbfec8a41525272798141cf5ed2ac38d7c3fdce3e35c030e6306b112b4be435"
-    },
-    "question/mcq-7b63cd48f803dd1072c611d6/option/1@0f558b9580c821781937cd9872bdb94f8724951e370cb1f623505a25cdcf8140": {
-      "source": "Hazzard 8e",
-      "locator": "p. 697",
-      "firstSix": "Noncontact low frequency ultrasound therapy NCLFUS",
-      "sha256": "3f36e710ae30966e5625235c16af24ffaec395bbf79bda32eb335507ddbd54b9"
-    },
-    "question/mcq-7b63cd48f803dd1072c611d6/option/2@2ae148b3c5b5c24ef2afd903d892862d2fc799e9fc43a612988d567f4649c853": {
-      "source": "Hazzard 8e",
-      "locator": "p. 695",
-      "firstSix": "HBOT can also be utilized to",
-      "sha256": "0a841683efb061870d3ae0ab1585603b1f6611940270f262bbd06f63339215bf"
-    },
-    "question/mcq-7b63cd48f803dd1072c611d6/option/3@9c38bbe5487c31899aac587ae18f48c8999bb341c8954400a539416f7968f014": {
-      "source": "Hazzard 8e",
-      "locator": "p. 697",
-      "firstSix": "Compelling evidence exists for the use",
-      "sha256": "1f9d3f3379b0b34de2cce90540872d170cfbcbedda6f31b3ba99adb0f360b068"
-    },
-    "question/mcq-7b63cd48f803dd1072c611d6/trap@a6dae4ba25017c83ab007736f03f84afec44cf0414e5f7b280c95a0096a3de76": {
-      "source": "guidelines/PMC11403384-WHS-pressure-ulcer-guidelines-2023-update-fulltext.xml",
-      "locator": "section: SURGICAL TREATMENT",
-      "firstSix": "Level III Principle There is a",
-      "sha256": "dfbfec8a41525272798141cf5ed2ac38d7c3fdce3e35c030e6306b112b4be435"
+    "question/mcq-7b63cd48f803dd1072c611d6/trap@2f2dfc2c464f37288df3f99601f583004e5d0855d88be4e3d67f8630e2d3f9a1": {
+      "source": "guidelines/NPIAP-EPUAP-PPPIA-Quick-Reference-Guide-4th-ed-Sept-2026.pdf",
+      "locator": "PDF p. 20",
+      "firstSix": "GPS Supported by indirect evidence clinical",
+      "sha256": "07dd213b6b634d214fa26cdd464f32cc7094ba55375b17ea35ff6eb35e861902"
     },
     "question/mcq-7c82a270f6c106f4b2a35abf/opening@1a53ae5e81048aae3d2e32fc0cd5f712f83533a8330810770d57e961d5d4b83c": {
       "source": "articles/4_AA-revised-criteria-AD_Alz-Dement-2024_PMC11350039.xml",
@@ -89436,47 +89454,53 @@
       "firstSix": "Frontal and/or anterior temporal hypoperfusion or",
       "sha256": "d6b9dc40a36dbec0e80fcb7529b1d76e2e9da12c5492bd8f41d08ddeac3e2100"
     },
-    "question/mcq-924cfa6b629dc0318ec1dbb0/opening@968c595f495fce88412780111e1c66acd989914a844f001bf56e6b414854fb56": {
-      "source": "Hazzard 8e",
-      "locator": "p. 697",
-      "firstSix": "NCLFUS must begin while the deep",
-      "sha256": "b707eb8635985033f54f165f5c646a5a99605d67ffe5a78e980a3cef090c72b2"
+    "question/mcq-924cfa6b629dc0318ec1dbb0/opening@c20af4fa5056cd317338b5ce569b5f927e6be96abddcae62fbf1c8962764a193": {
+      "source": "guidelines/IWGDF-IDSA-2023-diabetes-related-foot-infection-guideline.pdf",
+      "locator": "PDF p. 14",
+      "firstSix": "erythema extending 2 cmb from the",
+      "sha256": "fa194e5cb6321415444a16b687455d3737a51ad3e2a1593fb6865cf0558c0c18"
     },
-    "question/mcq-924cfa6b629dc0318ec1dbb0/opening@c2ef6a379eec11c1769d23d3e225193920dbe64379abc94dee31b8979103fbda": {
-      "source": "Hazzard 8e",
-      "locator": "p. 686",
-      "firstSix": "Deep tissue PI Initially appears as",
-      "sha256": "8d0ebd24fce797df7cb07a6f5c4a0263317ef64dde5f98d58e677436fb98360f"
+    "question/mcq-924cfa6b629dc0318ec1dbb0/opening@f5743b19648e7d3f012cc5af994f7be28bb64dad1b0d598dd41a490702d77836": {
+      "source": "guidelines/IWGDF-IDSA-2023-diabetes-related-foot-infection-guideline.pdf",
+      "locator": "PDF p. 15",
+      "firstSix": "Consideration should be given to hospitalise",
+      "sha256": "943323733558690debbc20aef588b2067ccb808c4706ebccde670a58bc774a0c"
     },
-    "question/mcq-924cfa6b629dc0318ec1dbb0/option/0@35656f314b906b089943b913258cf07fed4323cc870de8b77c8e527e3e7684e5": {
-      "source": "Hazzard 8e",
-      "locator": "p. 697",
-      "firstSix": "Noncontact low frequency ultrasound therapy NCLFUS",
-      "sha256": "3f36e710ae30966e5625235c16af24ffaec395bbf79bda32eb335507ddbd54b9"
+    "question/mcq-924cfa6b629dc0318ec1dbb0/option/0@f802e63a4d9b910659e8b84f995d81b8e43b1e0335530114f144019518d40c6f": {
+      "source": "guidelines/IWGDF-IDSA-2023-diabetes-related-foot-infection-guideline.pdf",
+      "locator": "PDF p. 15",
+      "firstSix": "Consideration should be given to hospitalise",
+      "sha256": "943323733558690debbc20aef588b2067ccb808c4706ebccde670a58bc774a0c"
     },
-    "question/mcq-924cfa6b629dc0318ec1dbb0/option/1@1ddf679013cc95dc2967ad561f3988cb7923734ed8e38b69f6252c72668f27fe": {
-      "source": "Hazzard 8e",
-      "locator": "p. 697",
-      "firstSix": "NCLFUS must begin while the deep",
-      "sha256": "b707eb8635985033f54f165f5c646a5a99605d67ffe5a78e980a3cef090c72b2"
+    "question/mcq-924cfa6b629dc0318ec1dbb0/option/0@fdad90e3772300fa87ef917cf3274519b7e57e71aaa65389fd5ed2ae8ec0f2af": {
+      "source": "guidelines/IWGDF-IDSA-2023-diabetes-related-foot-infection-guideline.pdf",
+      "locator": "PDF p. 15",
+      "firstSix": "This is due to a higher",
+      "sha256": "80bd473252beec33c79705de1134f737e081be6b95de902213eaa2d1a6460bae"
     },
-    "question/mcq-924cfa6b629dc0318ec1dbb0/option/2@7766d07384c5edd8a6e8f991b4e8b833044f07cf47e636ef82f7ffa716043e01": {
-      "source": "guidelines/NPIAP-EPUAP-PPPIA-Quick-Reference-Guide-4th-ed-Sept-2026.pdf",
-      "locator": "PDF p. 22",
-      "firstSix": "Conditional recommendation Very low Supported by",
-      "sha256": "2f45d606d73e1491a481b0a5eaa37453f1f4276dc778b03b43347bcff0998ecb"
+    "question/mcq-924cfa6b629dc0318ec1dbb0/option/1@03bb5eafeda9acf782e696efc3b8b1002a2659ae8b3db21fe359ad60d76db105": {
+      "source": "guidelines/IWGDF-IDSA-2023-diabetes-related-foot-infection-guideline.pdf",
+      "locator": "PDF p. 15",
+      "firstSix": "Fortunately almost all patients with a",
+      "sha256": "66ebd2401d7fc706f5a5af6a19799046b2edb66eaedf545bd8e52d537862123d"
     },
-    "question/mcq-924cfa6b629dc0318ec1dbb0/option/3@4d71af43db269ee4de425dd2895ba8822307b88668dcb076363f605d61c17709": {
-      "source": "Hazzard 8e",
-      "locator": "p. 686",
-      "firstSix": "High-resolution ultrasound is one of the",
-      "sha256": "91fc7b4d197a72be7686a9055553ba610dd6f4d05eaab41858cd6333c5cfa036"
+    "question/mcq-924cfa6b629dc0318ec1dbb0/option/2@aa89a6b6d0f6158c902cc11959499b178e0cfaa8d6ea2e69e6d3aa00eb10b765": {
+      "source": "guidelines/IWGDF-IDSA-2023-diabetes-related-foot-infection-guideline.pdf",
+      "locator": "PDF p. 6",
+      "firstSix": "In people with diabetes peripheral artery",
+      "sha256": "8bcdd6e910616c889408a4a8b5dc42be55f83d12202e53228a9d4e72696f945c"
     },
-    "question/mcq-924cfa6b629dc0318ec1dbb0/trap@53102ba77c178714012689dc6d00ceec86fe3d332804f10468f1bcf5b5acb709": {
-      "source": "Hazzard 8e",
-      "locator": "p. 697",
-      "firstSix": "NCLFUS must begin while the deep",
-      "sha256": "b707eb8635985033f54f165f5c646a5a99605d67ffe5a78e980a3cef090c72b2"
+    "question/mcq-924cfa6b629dc0318ec1dbb0/option/3@837fe3647c168fd5d40733fc1de9349d21c826fc9760fb24fc5f1d55ee1c95d2": {
+      "source": "guidelines/IWGDF-IDSA-2023-diabetes-related-foot-infection-guideline.pdf",
+      "locator": "PDF p. 5",
+      "firstSix": "Perform magnetic resonance imaging when the",
+      "sha256": "72d500698a49479e599acb6ea255598a12dd3eb6648d5f057d3cd85098934fb2"
+    },
+    "question/mcq-924cfa6b629dc0318ec1dbb0/trap@ee82c10328da3c834680bf18d2f4f623d1d2f22a90c4618f2b0fb21916d46bf1": {
+      "source": "guidelines/IWGDF-IDSA-2023-diabetes-related-foot-infection-guideline.pdf",
+      "locator": "PDF p. 15",
+      "firstSix": "Fortunately almost all patients with a",
+      "sha256": "66ebd2401d7fc706f5a5af6a19799046b2edb66eaedf545bd8e52d537862123d"
     },
     "question/mcq-929be238bcf157c5e795b077/opening@c16706d4f289a0e9a92906f5b947af5a293de490e626af210e9ef61a064f1582": {
       "source": "Hazzard 8e",
@@ -92772,65 +92796,47 @@
       "firstSix": "It is particularly likely if dreams",
       "sha256": "165c852c0c09c9ea78fbcaea85d659af66b918994bbe17536290102f4dfc4980"
     },
-    "question/mcq-c7edbfa11d160c1e7f3386fc/key-note@23ff33a8134bbe2685433985af9319991c61febd11aaef9c2721c59c5e98d2cc": {
-      "source": "guidelines/PMC11403384-WHS-pressure-ulcer-guidelines-2023-update-fulltext.xml",
-      "locator": "section: ADJUVANT THERAPIES",
-      "firstSix": "PRP may improve the healing of",
-      "sha256": "13a299eba660ef3c515587e99b91d3ea50d00f629541283dbdb76c2388704f18"
+    "question/mcq-c7edbfa11d160c1e7f3386fc/opening@2720859de058965c5a9c13cb63af89fe447513aa8b441e413ffb7b5a29c0e99c": {
+      "source": "guidelines/NPIAP-EPUAP-PPPIA-Quick-Reference-Guide-4th-ed-Sept-2026.pdf",
+      "locator": "PDF p. 22",
+      "firstSix": "o Follow-up with a more comprehensive",
+      "sha256": "b34a91973ffe3996943ccdd8b77a0f1723f1d5a88c91e637994033b7459e6231"
     },
-    "question/mcq-c7edbfa11d160c1e7f3386fc/key-note@f4ba7e3c8b00edf6e02ad3d69ff3b628bdca1e80f059c84ff877f1382dff8114": {
+    "question/mcq-c7edbfa11d160c1e7f3386fc/opening@a5eb281f9812a89d37e78cda4fcba463c40b3b4ff13a943635824a89c42ed422": {
       "source": "Hazzard 8e",
-      "locator": "p. 697",
-      "firstSix": "Exogenous growth factors platelet-risk plasma and",
-      "sha256": "724810368585bb0f2e4c1d7ad9d23030f47201d9a12cf014cbb84a3fde9917f5"
+      "locator": "p. 689",
+      "firstSix": "Of course if the wound is",
+      "sha256": "5e630fdf701a96ee2acdf2dd1fa1cfe1f73feb52a721ef59b948a927467dffc4"
     },
-    "question/mcq-c7edbfa11d160c1e7f3386fc/opening@1c1618abefec717f379f200f7ae40ea524eaaefe72e4a06270f8be05cc785388": {
-      "source": "guidelines/PMC11403384-WHS-pressure-ulcer-guidelines-2023-update-fulltext.xml",
-      "locator": "section: ADJUVANT THERAPIES",
-      "firstSix": "PRP may improve the healing of",
-      "sha256": "13a299eba660ef3c515587e99b91d3ea50d00f629541283dbdb76c2388704f18"
-    },
-    "question/mcq-c7edbfa11d160c1e7f3386fc/opening@8e507aae67dba325011d4e731769eab1e0e8e0d7bc84b6c09ac3148163281077": {
-      "source": "guidelines/PMC11403384-WHS-pressure-ulcer-guidelines-2023-update-fulltext.xml",
-      "locator": "section: ADJUVANT THERAPIES",
-      "firstSix": "Until further evidence of efficacy is",
-      "sha256": "110f0fdd3d8ee9b05a993de12c4cb77af40f88971f4d858b2ce7aa8e42b471d0"
-    },
-    "question/mcq-c7edbfa11d160c1e7f3386fc/option/0@7c392954836251fa453af44ba1d5f7e0be5fc3f387946dcab52a52f07dbf54e6": {
-      "source": "guidelines/PMC11403384-WHS-pressure-ulcer-guidelines-2023-update-fulltext.xml",
-      "locator": "section: ADJUVANT THERAPIES",
-      "firstSix": "Until further evidence of efficacy is",
-      "sha256": "110f0fdd3d8ee9b05a993de12c4cb77af40f88971f4d858b2ce7aa8e42b471d0"
-    },
-    "question/mcq-c7edbfa11d160c1e7f3386fc/option/1@081c9904735c718b9ccf4110eb917703d51f2ac2adb1bf735049904cfafa1e48": {
+    "question/mcq-c7edbfa11d160c1e7f3386fc/option/0@2caccb4418d577ef00eb208d15f271a7e9134e27f84c22f5af76d9ce0e9f8106": {
       "source": "Hazzard 8e",
-      "locator": "p. 697",
-      "firstSix": "These fairly novel approaches to PI",
-      "sha256": "b56a3329a04cfdfdfe0e235d59108618afac74e45dab381d0a9c21e0328be9bd"
+      "locator": "p. 689",
+      "firstSix": "Signs of healing include the wound",
+      "sha256": "058d87f9bbf9a6b9ae23ed34982b4a4dad2873173f0f728b4702059bf36936bc"
     },
-    "question/mcq-c7edbfa11d160c1e7f3386fc/option/1@d2875fbf415e1ecbaa66dc4ecfb4a5a3906ff9d3d3abb33d6b427314aff014d4": {
-      "source": "guidelines/PMC11403384-WHS-pressure-ulcer-guidelines-2023-update-fulltext.xml",
-      "locator": "section: ADJUVANT THERAPIES",
-      "firstSix": "PRP may improve the healing of",
-      "sha256": "13a299eba660ef3c515587e99b91d3ea50d00f629541283dbdb76c2388704f18"
+    "question/mcq-c7edbfa11d160c1e7f3386fc/option/1@577a0d5d0f56be54726c442075efc5d61c40d0a7828bf4bb6536b43fb437ffba": {
+      "source": "guidelines/NPIAP-EPUAP-PPPIA-Quick-Reference-Guide-4th-ed-Sept-2026.pdf",
+      "locator": "PDF p. 23",
+      "firstSix": "Assess the pressure injury initially and",
+      "sha256": "370f6b2132ad39c731427b1b728e2312fadf549053034d7bddc466d06ad27a58"
     },
-    "question/mcq-c7edbfa11d160c1e7f3386fc/option/2@6240865091139c4aedfdf6378fa050e621d6ca875b3723c295ef02e26f3c4ff3": {
-      "source": "guidelines/PMC11403384-WHS-pressure-ulcer-guidelines-2023-update-fulltext.xml",
-      "locator": "section: ADJUVANT THERAPIES",
-      "firstSix": "PRP may improve the healing of",
-      "sha256": "13a299eba660ef3c515587e99b91d3ea50d00f629541283dbdb76c2388704f18"
+    "question/mcq-c7edbfa11d160c1e7f3386fc/option/2@4d030e13b3343169a47e44976e5e5b55380e2af7b088ebcc9e9c9eb3ab60d2b6": {
+      "source": "guidelines/NPIAP-EPUAP-PPPIA-Quick-Reference-Guide-4th-ed-Sept-2026.pdf",
+      "locator": "PDF p. 22",
+      "firstSix": "o Follow-up with a more comprehensive",
+      "sha256": "b34a91973ffe3996943ccdd8b77a0f1723f1d5a88c91e637994033b7459e6231"
     },
-    "question/mcq-c7edbfa11d160c1e7f3386fc/option/3@f3da8deced66ea70630a424cc7d034ffc3ad0f1ba766ae46ad169de083ae1b22": {
+    "question/mcq-c7edbfa11d160c1e7f3386fc/option/3@6046d824cc0328da3a5255b44296f802bb7cab9ac58f4a9b87f3801d64fb158f": {
       "source": "guidelines/PMC11403384-WHS-pressure-ulcer-guidelines-2023-update-fulltext.xml",
-      "locator": "section: ADJUVANT THERAPIES",
-      "firstSix": "To date there are insufficient studies",
-      "sha256": "b8b746db237913da3955e3ed9887bf5c8ee72ed349d3ca64ae231afd93ca5959"
+      "locator": "section: SURGICAL TREATMENT",
+      "firstSix": "Level I no change Principle revised",
+      "sha256": "59d858ed6e8a542113011c9fb4b0dae101a385a2602e2540e6fdb9cc27612289"
     },
-    "question/mcq-c7edbfa11d160c1e7f3386fc/trap@dc48fcf27eb7b99b70c486edbf2e1dbd09fbce91ceae9dd192bf741a21d1f429": {
-      "source": "guidelines/PMC11403384-WHS-pressure-ulcer-guidelines-2023-update-fulltext.xml",
-      "locator": "section: ADJUVANT THERAPIES",
-      "firstSix": "Until further evidence of efficacy is",
-      "sha256": "110f0fdd3d8ee9b05a993de12c4cb77af40f88971f4d858b2ce7aa8e42b471d0"
+    "question/mcq-c7edbfa11d160c1e7f3386fc/trap@5626532cb63f515787f86da93d25baa1691991984681e890fbf507c1482f1137": {
+      "source": "guidelines/NPIAP-EPUAP-PPPIA-Quick-Reference-Guide-4th-ed-Sept-2026.pdf",
+      "locator": "PDF p. 22",
+      "firstSix": "o Follow-up with a more comprehensive",
+      "sha256": "b34a91973ffe3996943ccdd8b77a0f1723f1d5a88c91e637994033b7459e6231"
     },
     "question/mcq-c9a9d1df3f121ce45b0c8b27/key-note@dbed29a299ac950d5fee892f7d3aaaef2f6c1b04b9a709a37b21aa9629c93fa4": {
       "source": "guidelines/PMC9321158-Wenning-2022-MDS-MSA-diagnostic-criteria-fulltext.xml",
@@ -93114,41 +93120,47 @@
       "firstSix": "If a standard of care is",
       "sha256": "d16695ddc13f2ce0a21595d8d8c194eb1fcc50c98eb1336250e5c855292a6dff"
     },
-    "question/mcq-ce3b84bc0d298b4c4c05a8e9/opening@3a1812b2bc121c80ad5d7fb87de1bf23c46480ce317eb477a91f2d90124e18e0": {
-      "source": "guidelines/PMC11403384-WHS-pressure-ulcer-guidelines-2023-update-fulltext.xml",
-      "locator": "section: ADJUVANT THERAPIES",
-      "firstSix": "Level III Principle The literature supports",
-      "sha256": "704c115b793e0873b8352cd5d27330cd509feb8db76d6a79d4e75207ff7308d1"
+    "question/mcq-ce3b84bc0d298b4c4c05a8e9/opening@70b4cbfc0b914efb5b196619eb5a9d36cedcfa9a2881459a1379522dfdcc4446": {
+      "source": "guidelines/IWGDF-IDSA-2023-diabetes-related-foot-infection-guideline.pdf",
+      "locator": "PDF p. 24",
+      "firstSix": "Recommendation 11 Do not treat clinically",
+      "sha256": "226a093ab85a0c4dbf4c848c3d96e716af9b08954a21599a63626f09008deeb1"
     },
-    "question/mcq-ce3b84bc0d298b4c4c05a8e9/option/0@6b65d338dcf17de50bbe5ec972e4d4715a93faba3c2fdf19716f78ece61b867a": {
-      "source": "guidelines/PMC11403384-WHS-pressure-ulcer-guidelines-2023-update-fulltext.xml",
-      "locator": "section: ADJUVANT THERAPIES",
-      "firstSix": "Level I no change Principle Current",
-      "sha256": "f16fce91421b11f82c4a4e3c797801223d2a6b9f804d04e8a9e398375e15b660"
-    },
-    "question/mcq-ce3b84bc0d298b4c4c05a8e9/option/1@3e0a90bcf783c33b2913dc2ec754b1b400255b9f843e4b955774da33ccbb2506": {
-      "source": "guidelines/PMC11403384-WHS-pressure-ulcer-guidelines-2023-update-fulltext.xml",
-      "locator": "section: ADJUVANT THERAPIES",
-      "firstSix": "Level III Principle Laser therapy may",
-      "sha256": "fb3212511961a82219c36c7fd61a94693f4ae369229c21979ebfee84f373e5a5"
-    },
-    "question/mcq-ce3b84bc0d298b4c4c05a8e9/option/2@b5ff39f1bcbc97fb60e4e99314840cab70a9dee5592f68dd60cdccca8e91f822": {
-      "source": "guidelines/PMC11403384-WHS-pressure-ulcer-guidelines-2023-update-fulltext.xml",
-      "locator": "section: ADJUVANT THERAPIES",
-      "firstSix": "Level III Principle The literature supports",
-      "sha256": "704c115b793e0873b8352cd5d27330cd509feb8db76d6a79d4e75207ff7308d1"
-    },
-    "question/mcq-ce3b84bc0d298b4c4c05a8e9/option/3@1517efaafbe5f02246380034f5a61ae5db280a4453f12702c0f50c595dcd3605": {
+    "question/mcq-ce3b84bc0d298b4c4c05a8e9/opening@7b43cee3cbe6b5099fcea5275d44768d8578aec44df4e8d9e7881e17f72d530e": {
       "source": "Hazzard 8e",
-      "locator": "p. 697",
-      "firstSix": "Growth factors commonly stimulate the proliferation",
-      "sha256": "3ac53db584fa03864700c3a9adfaa4e966edcf45d76c45a42f6234bf40010522"
+      "locator": "p. 695",
+      "firstSix": "Do not rely on cultures of",
+      "sha256": "059010c1d5a607b5f6dea67a0ae857aaffeccf2e3c94ae541156163803ab5feb"
     },
-    "question/mcq-ce3b84bc0d298b4c4c05a8e9/trap@e4fb1cfb8f7505ab7a78840181713b09ed390c373da7d029d3efcef49e8df458": {
-      "source": "guidelines/PMC11403384-WHS-pressure-ulcer-guidelines-2023-update-fulltext.xml",
-      "locator": "section: ADJUVANT THERAPIES",
-      "firstSix": "Level I no change Principle Current",
-      "sha256": "f16fce91421b11f82c4a4e3c797801223d2a6b9f804d04e8a9e398375e15b660"
+    "question/mcq-ce3b84bc0d298b4c4c05a8e9/option/0@0e6f8ea3267e6647ef405da12b0de0c6173eeca3d3ac11534f3221684fabac1b": {
+      "source": "guidelines/IWGDF-IDSA-2023-diabetes-related-foot-infection-guideline.pdf",
+      "locator": "PDF p. 5",
+      "firstSix": "In a person with suspected soft",
+      "sha256": "e6fb57f4771c8433f2c8c01ceb3dea44b3adafa5e9641c7c553eea807f0c007d"
+    },
+    "question/mcq-ce3b84bc0d298b4c4c05a8e9/option/1@95cf46e7fa623cb7af72ce4952899f5cc9288a4a61a0f9f21d4d530ef9b7d89b": {
+      "source": "guidelines/IWGDF-IDSA-2023-diabetes-related-foot-infection-guideline.pdf",
+      "locator": "PDF p. 24",
+      "firstSix": "Recommendation 11 Do not treat clinically",
+      "sha256": "226a093ab85a0c4dbf4c848c3d96e716af9b08954a21599a63626f09008deeb1"
+    },
+    "question/mcq-ce3b84bc0d298b4c4c05a8e9/option/2@4d277cc2289f28e82123583fca5bc87048a17a90527adf673b3be944cd6f9480": {
+      "source": "Hazzard 8e",
+      "locator": "p. 689",
+      "firstSix": "Signs of healing include the wound",
+      "sha256": "058d87f9bbf9a6b9ae23ed34982b4a4dad2873173f0f728b4702059bf36936bc"
+    },
+    "question/mcq-ce3b84bc0d298b4c4c05a8e9/option/3@9c623b02a1745f06a1c5165c1eeef75eee7312d1a45703dac3c6fe3476e72686": {
+      "source": "guidelines/IWGDF-IDSA-2023-diabetes-related-foot-infection-guideline.pdf",
+      "locator": "PDF p. 5",
+      "firstSix": "Diagnose a soft tissue diabetes-related infection",
+      "sha256": "3e460f183e4db1752563d0beda782b2ff194c658b7203189de479fe6a75fcf4e"
+    },
+    "question/mcq-ce3b84bc0d298b4c4c05a8e9/trap@be74e58d16a76e3246de8e5848fed320c83afa57fd483e417369a7fbc400207e": {
+      "source": "Hazzard 8e",
+      "locator": "p. 695",
+      "firstSix": "Do not rely on cultures of",
+      "sha256": "059010c1d5a607b5f6dea67a0ae857aaffeccf2e3c94ae541156163803ab5feb"
     },
     "question/mcq-ce4ac02790d86396214cba3b/opening@725aeffd785518df385be8a631d8ab1deacb4e88bfc6bf6cdf9bc737708eeabd": {
       "source": "guidelines/PMC8166432-Katz-2021-NINDS-TES-consensus-criteria-fulltext.html",
@@ -93726,47 +93738,47 @@
       "firstSix": "Commonly affected areas of cognition are",
       "sha256": "fa36599d917d1267b43f1e0d66edfb666a37ac4d94125b569daa2c174b69fa9a"
     },
-    "question/mcq-d4f9fb4ac2bb3bf0034cc1e4/opening@8deb09c0d50f0fe710d7367b0fbfa99c55ad12143f9f5eff1c2ef4ed35da6ecf": {
+    "question/mcq-d4f9fb4ac2bb3bf0034cc1e4/opening@2c20037344bf46551c03a11fd974c32d6a0f736b7d760ac6d2719a3dad6c31c4": {
       "source": "guidelines/IPIG-4th-ed-web-Seating-section.html",
-      "locator": "section: Individuals who are long term wheelchair users",
-      "firstSix": "Access to recline features is essential",
-      "sha256": "88d57ce7fa87d715329a09362fcd5e9328d22c3d1f9308bffb4d7791cfc700a2"
+      "locator": "section: Individuals with a pressure injury",
+      "firstSix": "Sitting times can be increased or",
+      "sha256": "91d362edf43512ac3a063fc59d8b9652b8389ec70cb8b83ccebf181507113f39"
     },
-    "question/mcq-d4f9fb4ac2bb3bf0034cc1e4/opening@e53b4164d9f727fddd45b6bb09a949ef57fb9089773f936ea2cb4ed2bc73a153": {
-      "source": "guidelines/IPIG-4th-ed-web-Seating-section.html",
-      "locator": "section: Individuals who are long term wheelchair users",
-      "firstSix": "Use tilt-in-space before activating recline",
-      "sha256": "aae04f7f9a1484577d202df986eeaca77e5ee0d6d2c1df7efe50313de4aea2c0"
+    "question/mcq-d4f9fb4ac2bb3bf0034cc1e4/opening@715eaa019854aa29c97150b8d70ee883295b398d34ea0b932cc438ddc78a06b9": {
+      "source": "Hazzard 8e",
+      "locator": "p. 682",
+      "firstSix": "Lack of sensation from neurologic disease",
+      "sha256": "5d93e9f66f18de927ed04145e7820067930a3fae113dc813f35bd000b9ccee34"
     },
-    "question/mcq-d4f9fb4ac2bb3bf0034cc1e4/option/0@8c9138147b4fcefa6388d5cc3c2730290fe55a483cc45b324aee7d1342f818de": {
+    "question/mcq-d4f9fb4ac2bb3bf0034cc1e4/option/0@5e64f0eba4848ca54498fa93926828c9bda06270a7ae0e56f3bb23a0b907b386": {
       "source": "guidelines/IPIG-4th-ed-web-Seating-section.html",
-      "locator": "section: Individuals who are long term wheelchair users",
-      "firstSix": "Use tilt-in-space before activating recline",
-      "sha256": "aae04f7f9a1484577d202df986eeaca77e5ee0d6d2c1df7efe50313de4aea2c0"
+      "locator": "section: Individuals with a pressure injury",
+      "firstSix": "Implement a progressive sitting protocol that",
+      "sha256": "8540bc7db8633d75bfb96d44c36a8f4739b4c8b984d7626735ef74ab1135ee51"
     },
-    "question/mcq-d4f9fb4ac2bb3bf0034cc1e4/option/1@5c5acb39ca51f67ad75347e5361a3d586a0bbb57ca4f60eb96b234cf57ac6cb3": {
+    "question/mcq-d4f9fb4ac2bb3bf0034cc1e4/option/1@931b37473ee8c9ccb24b8e764863a5b0b058f676ca86d9f9b99f076ac5093709": {
       "source": "guidelines/IPIG-4th-ed-web-Seating-section.html",
-      "locator": "section: Individuals who are long term wheelchair users",
-      "firstSix": "Using the recline feature in isolation",
-      "sha256": "a1a1ec0ccc166d2a08e91e7d78298d2800693a03148ff1bc73f68bbe6abd7d47"
+      "locator": "section: Individuals with a pressure injury",
+      "firstSix": "Avoid seating an individual with an",
+      "sha256": "527b1524c6deb8b052fbfdede440336eca7c1cc6f928726b96f4a380abcd39d2"
     },
-    "question/mcq-d4f9fb4ac2bb3bf0034cc1e4/option/2@45982b0c6135602a9887fceb1b23604be4df5011cf753b9ddbe10fb3f95db3b4": {
+    "question/mcq-d4f9fb4ac2bb3bf0034cc1e4/option/2@d3bcf916fa79e3a7cd0572fc7faca0e3ed65ea02b440508ef6c3a5d9130c5225": {
       "source": "guidelines/IPIG-4th-ed-web-Seating-section.html",
-      "locator": "section: Individuals who are long term wheelchair users",
-      "firstSix": "Access to recline features is essential",
-      "sha256": "88d57ce7fa87d715329a09362fcd5e9328d22c3d1f9308bffb4d7791cfc700a2"
+      "locator": "section: Individuals with a pressure injury",
+      "firstSix": "Assess the skin and PI after",
+      "sha256": "18fe1b8e20caef8d368599e4a02739fc7a0b85afa1990d07d9a0b673cad3ce30"
     },
-    "question/mcq-d4f9fb4ac2bb3bf0034cc1e4/option/3@99e64047ba5139a8c2c6cd4710ee1d1533346405f66b12d040dfc1e990650f2f": {
+    "question/mcq-d4f9fb4ac2bb3bf0034cc1e4/option/3@b9864e5ef664ba8e2a652bfae34098b8961b473c4a8d3122664b10e2d897b133": {
       "source": "guidelines/IPIG-4th-ed-web-Seating-section.html",
-      "locator": "section: Introduction",
-      "firstSix": "As an individual immerses sinks in",
-      "sha256": "63284bec4eb4790a90ce6e83c6539cda8add309786153a5e0ff7a3e7d4ce8d94"
+      "locator": "section: Individuals with a pressure injury",
+      "firstSix": "Sitting times can be increased or",
+      "sha256": "91d362edf43512ac3a063fc59d8b9652b8389ec70cb8b83ccebf181507113f39"
     },
-    "question/mcq-d4f9fb4ac2bb3bf0034cc1e4/trap@dc38a2fd7f1206ebd2ee2ed5a1d91bf485a9bec96fd96f6eece6fa97fd5cffdd": {
-      "source": "guidelines/IPIG-4th-ed-web-Seating-section.html",
-      "locator": "section: Individuals who are long term wheelchair users",
-      "firstSix": "Using the recline feature in isolation",
-      "sha256": "a1a1ec0ccc166d2a08e91e7d78298d2800693a03148ff1bc73f68bbe6abd7d47"
+    "question/mcq-d4f9fb4ac2bb3bf0034cc1e4/trap@f9a031ed198ebe724f43f9e94c2ce695c02ee34d38bfc2af18cd815c3ed3d522": {
+      "source": "Hazzard 8e",
+      "locator": "p. 682",
+      "firstSix": "Lack of sensation from neurologic disease",
+      "sha256": "5d93e9f66f18de927ed04145e7820067930a3fae113dc813f35bd000b9ccee34"
     },
     "question/mcq-d57eb83bf016a04d4352491c/opening@0777936ef9f395b507a4968e275747073c0a427d6ea991ac1154acb13592cec0": {
       "source": "guidelines/IPIG-4th-ed-web-Seating-section.html",
@@ -95088,47 +95100,47 @@
       "firstSix": "Swimming will not provoke symptoms but",
       "sha256": "7d26519f8aa653b02ad02a48b0778cc8286cd25e8a32500dd5dd123efedde87d"
     },
-    "question/mcq-f0e83b27fb7e2e8f846b8726/opening@097602b314c402c49daa8eec2d1ec188eb2b2385598bc32240fb072f429e2c1b": {
-      "source": "guidelines/NPIAP-EPUAP-PPPIA-Quick-Reference-Guide-4th-ed-Sept-2026.pdf",
-      "locator": "PDF p. 20",
-      "firstSix": "Conditional recommendation Very Low Supported by",
-      "sha256": "e7378b162bd76835459c20a29401858028d81df9e8e9ff2d5b84f2d9de6160d7"
+    "question/mcq-f0e83b27fb7e2e8f846b8726/opening@aca8f014ec0d8402d1cfb6112c3a438edabfdd932e81f1fadb8229359196679e": {
+      "source": "Hazzard 8e",
+      "locator": "p. 682",
+      "firstSix": "Urinary incontinence leads to moisture-associated skin",
+      "sha256": "8ee3b2f3cfcd02d723430e6b0d32f1740889a723e430c3974b6e70ed043b6dce"
     },
-    "question/mcq-f0e83b27fb7e2e8f846b8726/opening@1c7d9b330eea672a59f4648ce3959e5274f51fbbcb26f116462c2676d216d22c": {
-      "source": "guidelines/NPIAP-EPUAP-PPPIA-Quick-Reference-Guide-4th-ed-Sept-2026.pdf",
-      "locator": "PDF p. 20",
-      "firstSix": "Conditional recommendation Very Low Supported by",
-      "sha256": "e7378b162bd76835459c20a29401858028d81df9e8e9ff2d5b84f2d9de6160d7"
+    "question/mcq-f0e83b27fb7e2e8f846b8726/opening@f17bba13bb62842f9b613eaeaf6dd7efe78693ddf0ba84f7c8edbae6bc497ba2": {
+      "source": "guidelines/NPIAP-pressure-injury-stages-2016.pdf",
+      "locator": "PDF p. 1",
+      "firstSix": "This stage should not be used",
+      "sha256": "ad7082695dc106fae73ca3b45c04ddee27378be7f11774b496b8c8d058ca12b9"
     },
-    "question/mcq-f0e83b27fb7e2e8f846b8726/option/0@d1106a024afebb1d1437528f0cf665630978e4feeb6e9eda2cbe406589df481c": {
-      "source": "guidelines/NPIAP-EPUAP-PPPIA-Quick-Reference-Guide-4th-ed-Sept-2026.pdf",
-      "locator": "PDF p. 20",
-      "firstSix": "GPS Supported by Tier 3C evidence",
-      "sha256": "0924a225b8d5df7828cf0dbf3c58bcc277d0b5575edcd511b829b0866e6179d5"
+    "question/mcq-f0e83b27fb7e2e8f846b8726/option/0@6871ca1eee8e6010cb5e94ebccd723bafd34cbb0551afd3888454fedd1073f97": {
+      "source": "guidelines/NPIAP-pressure-injury-stages-2016.pdf",
+      "locator": "PDF p. 1",
+      "firstSix": "This stage should not be used",
+      "sha256": "ad7082695dc106fae73ca3b45c04ddee27378be7f11774b496b8c8d058ca12b9"
     },
-    "question/mcq-f0e83b27fb7e2e8f846b8726/option/1@43bf46b39c374c404ebaf92a47b7ec5ab5321820d7a5d01e478dda64744600a8": {
-      "source": "guidelines/NPIAP-EPUAP-PPPIA-Quick-Reference-Guide-4th-ed-Sept-2026.pdf",
-      "locator": "PDF p. 20",
-      "firstSix": "Clarifier Clinical expertise N/A DRPI5 Prevention",
-      "sha256": "102631f54bd654458ba755d0ff12489e0f965beab44c25ba6c3c9cb217af0113"
+    "question/mcq-f0e83b27fb7e2e8f846b8726/option/1@6a6c300a329172e75317e2961976e7b14a438112320147f4c70266532cf85f03": {
+      "source": "guidelines/NPIAP-pressure-injury-stages-2016.pdf",
+      "locator": "PDF p. 2",
+      "firstSix": "2 Deep Tissue Pressure Injury Persistent",
+      "sha256": "410987a2f5dbe11840797c494ee662f2571986b67f737dbb5286bd2e4ea73747"
     },
-    "question/mcq-f0e83b27fb7e2e8f846b8726/option/2@b1c86b4d6edc4efb3d105cb8d7eb4d78f8c0bc89851b705c7064fa593cf01f22": {
-      "source": "guidelines/NPIAP-EPUAP-PPPIA-Quick-Reference-Guide-4th-ed-Sept-2026.pdf",
-      "locator": "PDF p. 20",
-      "firstSix": "Conditional recommendation Very Low Supported by",
-      "sha256": "e7378b162bd76835459c20a29401858028d81df9e8e9ff2d5b84f2d9de6160d7"
+    "question/mcq-f0e83b27fb7e2e8f846b8726/option/2@cac9f34ff7bdcc5477c6bd7d33023312d6b1fd98e05232b80e507bced0d92cce": {
+      "source": "Hazzard 8e",
+      "locator": "p. 685",
+      "firstSix": "Prompt cleansing after incontinent episodes with",
+      "sha256": "5ecbfadf3daae80c75858c4d4b834200790373e101458f4b6a6a8cc189f0ba4b"
     },
-    "question/mcq-f0e83b27fb7e2e8f846b8726/option/3@8d0187a72a9d80df9429cc075ef4dad16a2c33018f6c172c038e89e2ac0b87e6": {
-      "source": "guidelines/NPIAP-EPUAP-PPPIA-Quick-Reference-Guide-4th-ed-Sept-2026.pdf",
-      "locator": "PDF p. 20",
-      "firstSix": "regularly repositioning the medical device its",
-      "sha256": "6411bc7400c146c42272e983ac943f59fe4dbfbbbb9a89e29a17610b6123c74d"
+    "question/mcq-f0e83b27fb7e2e8f846b8726/option/3@bcc29ecad9ebdf955a3eae352688c0bb519fd46aaa0ce4f6fcdd0d45f773a145": {
+      "source": "Hazzard 8e",
+      "locator": "p. 685",
+      "firstSix": "Use of a protective film such",
+      "sha256": "eba22e5aa30920d596ca02b4b5fb56352a1a3c72cbd57e2e4711c8a9af0e409e"
     },
-    "question/mcq-f0e83b27fb7e2e8f846b8726/trap@7fb27f31de6c5562a0999f7b77ea7ebae47bb199673cf8e444130d4efe085545": {
-      "source": "guidelines/NPIAP-EPUAP-PPPIA-Quick-Reference-Guide-4th-ed-Sept-2026.pdf",
-      "locator": "PDF p. 20",
-      "firstSix": "Conditional recommendation Very Low Supported by",
-      "sha256": "e7378b162bd76835459c20a29401858028d81df9e8e9ff2d5b84f2d9de6160d7"
+    "question/mcq-f0e83b27fb7e2e8f846b8726/trap@42dce461fab6a0e88b8925a062a62294eefc6599a2f6b64d3181d46ca188047b": {
+      "source": "guidelines/NPIAP-pressure-injury-stages-2016.pdf",
+      "locator": "PDF p. 1",
+      "firstSix": "This stage should not be used",
+      "sha256": "ad7082695dc106fae73ca3b45c04ddee27378be7f11774b496b8c8d058ca12b9"
     },
     "question/mcq-f112528238099ce7ce5e3a44/opening@0d5735f7a5a5a592188378e1edd3e69bb4c9fbfdf08881a2da3024b557236f15": {
       "source": "Hazzard 8e",
