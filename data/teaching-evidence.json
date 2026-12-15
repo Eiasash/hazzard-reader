@@ -24061,12 +24061,6 @@
       "firstSix": "Among the findings to date are",
       "sha256": "44778f60df9659b551a3d65a7b72d6c18038f498350f471cf8f12fff7e2c8e0f"
     },
-    "flashcard/ch99-study-recall-7@33eb54bd513fe942e608814e310eb210d0795b327a8b74aa68a6a823c3e1745d": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1566",
-      "firstSix": "Overall onset of diabetes was delayed",
-      "sha256": "7b4db1bd0f330e4724d283cc093fb4dfff3e6b4538dc3f5dcd13cb2e34f54120"
-    },
     "flashcard/ch99-study-recall-7@bc5159fda1073afb5ebc7fa845c9adee49ba39a086a13dbbd34bade10ad30780": {
       "firstSix": "3 years of active treatment in",
       "locator": "p. 1566",
@@ -28384,8 +28378,8 @@
       "change": "d434e193434cf45a699d6631f3f7a7303560fe389ca88e0135463354532326e2"
     },
     "study/65s": {
-      "issue": "r2-pg9#34/35/36/37/39/40/41/42/43",
-      "change": "b3145b15b45432dbc51379a90f02432b89b432c25597c1f9f14470d60775b0a5"
+      "issue": "r3-cram#2/r3fix#4",
+      "change": "222b13008ecbee5ebd26e8b062ac3bc4daf20fc635a2a14817f88b5702bd352c"
     },
     "study/68s": {
       "issue": "r2-pg8#23/24/26/27/28/29/30/31/32",
@@ -28760,8 +28754,8 @@
       "change": "442a40fd9fb62b32f338ef97df8c2ba571aa3360c38e27afccaaf6c848aafc3a"
     },
     "study/51s": {
-      "issue": "numbers-n3#56/57/58/59/60/61/62/63/64/65/66/r2fix/r2fix/r2fix",
-      "change": "c752df721b0a8906db03c24c262e5853af0b931323ba1f0804a5c9a468aa090a"
+      "issue": "numbers-n3#56/57/58/59/60/61/62/63/64/65/66",
+      "change": "0a2bc4464766279924389beb4d1e8d3968bcf62994106358bfa66347e586590f"
     },
     "study/54s": {
       "issue": "r2-pg4#56/r2-pg4#57/r2-pg4#58/r3-mem#4",
@@ -28812,8 +28806,8 @@
       "change": "f3073b57c94f6b291630724b39d91f69d897f0bd948362c83999102b73233094"
     },
     "study/99s": {
-      "issue": "r2-pg2#11/15/24",
-      "change": "6775609bbfe92efe7f36c67161c4853e6a767b94c1ebd907853d3a65178afde3"
+      "issue": "r3-cram#0",
+      "change": "bd761646114eedb4d74ee64b77ad9c1962cf2394c5b6f929a356f91649a3d5f4"
     },
     "study/H102s": {
       "issue": "r2-pg7#94",
@@ -30703,14 +30697,6 @@
       "issue": "r4-held#16",
       "change": "d1b01a749992559ca4b105158db7940d59f0b12e4d02737f99aa2d7797af432b"
     },
-    "flashcard/ch21-study-15": {
-      "issue": "r4-held#0/r4-held#3",
-      "change": "d68d6e4c2b68735b9b8398c88dbf42c992a28f0bcdda3b22d1b88935eac439f0"
-    },
-    "flashcard/ch21-study-16": {
-      "issue": "r2-pg6#90",
-      "change": "81f47a7c22b908d079caed9c65575b8ed60164ab71d4a1d1fff2662c7e947438"
-    },
     "flashcard/ch49-study-recall-10": {
       "issue": "r4-held#17",
       "change": "3c1775ad2a03ef5ae27c8c8e84bd1231f3b1f7a2e723575912a0de65070363c4"
@@ -30726,26 +30712,6 @@
     "flashcard/ch49-study-recall-5": {
       "issue": "r2-pg4#43",
       "change": "413be0dcea59ff81625420e431e37e1203c81e21b3997691c8a6d04cf63e8559"
-    },
-    "flashcard/ch51-study-recall-1": {
-      "issue": "r4-held#8",
-      "change": "2209e3cd036f1d42116d5f4dee9f3b4e7e9a895984d78a6e8df6efe61062f80a"
-    },
-    "flashcard/ch51-study-recall-14": {
-      "issue": "r2-pg7#42/r2fix2",
-      "change": "e98d20c4cec2effe246382d112a12d7ca2b057d181f00b06a5ec5221e5d6d25b"
-    },
-    "flashcard/ch51-study-recall-15": {
-      "issue": "r2-pg7#43",
-      "change": "55b0ab5e994038314d0800c6922b0c43c840537b052e7ace5f73eec4eb961cfd"
-    },
-    "flashcard/ch51-study-recall-2": {
-      "issue": "r2-pg7#39/r2fix2",
-      "change": "e8451340973883a98fb92da8f6a12a361a619984d00e31668afa22e98d0194ad"
-    },
-    "flashcard/ch51-study-recall-5": {
-      "issue": "r2-pg7#40",
-      "change": "5e053c43cd2bb32f3f1cdc7b00cb0d14c60ad8abeac62a06726ccf4d4003c8dd"
     },
     "flashcard/ch53-study-recall-1": {
       "issue": "r2-pg4#51",
@@ -30774,34 +30740,6 @@
     "flashcard/ch55-study-recall-9": {
       "issue": "r2-pg1#43",
       "change": "13107e49446a5ee8f4d57bd3614d667570e0fe9d975fd0c535c5b06573611a36"
-    },
-    "flashcard/ch65-study-recall-10": {
-      "issue": "r2-pg9#39",
-      "change": "5a9113e197809c7da5faed1333e72dcc8483ad1627b3d597964ac4b0b5eee199"
-    },
-    "flashcard/ch65-study-recall-11": {
-      "issue": "r4-held#13",
-      "change": "b03b8315ed537a04d68de85b2fa775087b198e7dd4d8876340bf101f785e9487"
-    },
-    "flashcard/ch65-study-recall-12": {
-      "issue": "r2-pg9#41",
-      "change": "13b3768d4eec6d73ba85081ccb6e6870a97054dbf649616c69da31e6bd4fc09c"
-    },
-    "flashcard/ch65-study-recall-14": {
-      "issue": "r2-pg9#42",
-      "change": "4c7cc81a2a738add13c3e55d79987ff601c6154c0547b734b1da8cf32cf6d2ea"
-    },
-    "flashcard/ch65-study-recall-15": {
-      "issue": "r2-pg9#43",
-      "change": "4ce299a2ae56f449affff056bab1bfa8dd2b98ddfaa02c45febf620585486b2e"
-    },
-    "flashcard/ch65-study-recall-2": {
-      "issue": "r2-pg9#36",
-      "change": "075f6121297524b3278c88b40c88f75d667e905ea4400f7da0885cc2f53750e8"
-    },
-    "flashcard/ch65-study-recall-4": {
-      "issue": "r2-pg9#37",
-      "change": "e7513c72cdca2a4551ca366918d23cbef758a237835c4403a8b59f21b8c19673"
     },
     "flashcard/ch68-study-recall-14": {
       "issue": "r2-pg8#36",
@@ -30862,14 +30800,6 @@
     "flashcard/ch88-study-recall-7": {
       "issue": "r2-pg1#52",
       "change": "3479ba971b2318577fdab65febe2e1dd894ccd560548842796247e11f5f12c3a"
-    },
-    "flashcard/ch99-study-recall-7": {
-      "issue": "r4-held#7",
-      "change": "ff5852bf171989373cbd7d1ff01fad5d3e60ba6f4066768be794c1e22cad7c8c"
-    },
-    "flashcard/ch99-study-recall-9": {
-      "issue": "r2-pg2#27",
-      "change": "39c8b9fcce1da5ce78d4eb6c386cb9f3d940cc29fedf8d757bd54a359fac590e"
     }
   }
 }
