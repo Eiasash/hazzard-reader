@@ -23359,18 +23359,6 @@
       "firstSix": "Acute Spondylytic Myelopathy Of particular concern",
       "sha256": "5347a12307e9dd197b6ad0e24a4ff618819d6682efd29875f739de7ed47e5ba2"
     },
-    "flashcard/ch21-study-15@aade577c5857cb122d4b6b279b9f1195320d1763730f1025806f12c49b186d46": {
-      "source": "law/shnaton-2025.pdf",
-      "locator": "PDF p. 189",
-      "firstSix": "מהסקר החברתי ממוצע לשנים 2022-2020 עולה",
-      "sha256": "788e915edd02ddce530c6f9bc63931a747c2104ecc3885f8b7b67776c807f102"
-    },
-    "flashcard/ch21-study-15@b1e5b7c36062c4052aa332c6c7df0f2bc6bc495dad31f0a329768221a5a1863b": {
-      "firstSix": "Supporting patients in maintaining connections and",
-      "locator": "p. 299",
-      "sha256": "64e1f8cea5a40e3b28764d07a037a804414a39c6981b19ccca1234a6af635f36",
-      "source": "Hazzard 8e"
-    },
     "flashcard/ch49-study-recall-10@18a88646ea6ea4dfd01a65570522d200aa44b4f6e6f275cabef98eddcdd3de8a": {
       "firstSix": "Pharmacologic Treatments At this time there",
       "locator": "p. 737",
@@ -23461,42 +23449,6 @@
       "sha256": "d1465afc73b3a97c516cdbba7f3e8efe3c058ac7cd6d7d2f83772aae59449ffd",
       "source": "Hazzard 8e"
     },
-    "flashcard/ch51-study-recall-14@63468be4436fb25c48c9de9e7c973715f060b0887ee4b2db1bab1e5452f97021": {
-      "source": "Hazzard 8e",
-      "locator": "p. 777",
-      "firstSix": "Radiographically AFFs are located in the",
-      "sha256": "7a0c757ce97a6820b3bba01bd8606f52ebb9746ae63e98d14ae72edb6b3c8f05"
-    },
-    "flashcard/ch51-study-recall-14@f5dd9973b740396e45417430d0ec5e8493d44cac84e6d81b940c18d245ee280e": {
-      "source": "Hazzard 8e",
-      "locator": "p. 776",
-      "firstSix": "Further investigations with a bone scan",
-      "sha256": "75b50ba8c9eb2d5f3f7e8164f076fa22f51d69daa2387d92fb7dc43cb5189ed3"
-    },
-    "flashcard/ch51-study-recall-15@22998516ffa659b67d5c7085db63df90a6969019283a74aef38d25833f4c74f0": {
-      "source": "Hazzard 8e",
-      "locator": "p. 778",
-      "firstSix": "Individuals with levels 30 nmol/L should",
-      "sha256": "8370338f776cd6991a38f9f74c372094bacf86d281fc7cf561b759178c858bd9"
-    },
-    "flashcard/ch51-study-recall-15@4d6b153cb838720358d6d7fb8bdb3ed2bdf3221839dd0942bd1252439ff04fec": {
-      "source": "Hazzard 8e",
-      "locator": "p. 778",
-      "firstSix": "All should be treated with a",
-      "sha256": "4ab2401322023dde4cae7e7763837947745e0eb71e79122a3000013fb5879a1d"
-    },
-    "flashcard/ch51-study-recall-15@7b7f6a65f0ae2ee5fd579cd520736ff5481ce5d240adcfc8f1ed1173861e098b": {
-      "source": "Hazzard 8e",
-      "locator": "p. 778",
-      "firstSix": "Bisphosphonates are the first-line choice and",
-      "sha256": "a005d138afb7403073222f1f785a68b8c5c480868a776787f9cab499ba5389ae"
-    },
-    "flashcard/ch51-study-recall-15@9b986e8e62fce3edad245cdf4f14b5ef6e5851196121a41b8857747a0ad643a3": {
-      "source": "Hazzard 8e",
-      "locator": "p. 778",
-      "firstSix": "If the 25 OH vitamin D",
-      "sha256": "842a8fc497b9d8eeaba97d6a7176a13581153427c2df0b32effee70d8cc4d21f"
-    },
     "flashcard/ch51-study-recall-1@e5f9ea699fe85cf796926bba976e7c5e68efe7bb055b978e5fbfd9a4d358c1da": {
       "source": "Hazzard 8e",
       "locator": "p. 759",
@@ -23508,24 +23460,6 @@
       "locator": "p. 764",
       "firstSix": "Mature osteoblasts and osteocytes also produce",
       "sha256": "5ea6b2f708c2068523b8df3ce96fdf522fdfe195a8c94d03bf24c95fbcb6dcad"
-    },
-    "flashcard/ch51-study-recall-2@be81f0c1cba956c11268eefa04dd3280783984ebd5c7aa20507c314a7f37fc77": {
-      "source": "Hazzard 8e",
-      "locator": "p. 762",
-      "firstSix": "In cortical bone the resorption period",
-      "sha256": "279bf3ea0eaf2a690b18e1f30c75877a0819784d8c069737de982db3b2de3ed5"
-    },
-    "flashcard/ch51-study-recall-2@fe663e5e83689520ad7177d161897e567f47df2f8a7c32ba14b0c785c7e0dcff": {
-      "source": "Hazzard 8e",
-      "locator": "p. 762",
-      "firstSix": "Osteocytes regulate osteoblastogenesis via two major",
-      "sha256": "6ca61c5766a992f35a794eebf411ad4389f9a6b466e19d565c7ef6903d83e676"
-    },
-    "flashcard/ch51-study-recall-5@71f18d1f39c321b3ab7869d00eb158530cb9f28448d34e2560af8ddb56c63520": {
-      "source": "Hazzard 8e",
-      "locator": "p. 768",
-      "firstSix": "The overall risk of repeat fracture",
-      "sha256": "6afa5e5d0bb515a58200c1d8b72f9a292b9645cab37aa61499541e12adbbd9e0"
     },
     "flashcard/ch53-study-recall-11@01a89dc23ae6de0079bba84e3bd28f829093b4abcc7cdf25d359022aadcac3fd": {
       "firstSix": "The rates of any new clinical",
@@ -23670,12 +23604,6 @@
       "locator": "p. 828",
       "firstSix": "Rollator or 4-wheeled walker Bilateral Allows",
       "sha256": "7c303ab9cf8d2eff46148cf7819d76e84a4cab7bd3fde1b1804e354e7b38988d"
-    },
-    "flashcard/ch65-study-recall-11@073c57785416dfa6b08dde708ecec515d1d31dbf2b7f22ff1b99855088b18e65": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1014",
-      "firstSix": "Appreciating this point is especially important",
-      "sha256": "7956ff86c1473db0bd8215fafe20549e5ea7ebf860269cc11ee9541852e72df3"
     },
     "flashcard/ch65-study-recall-11@e1d7e02e32d28f8b82f4a6257baaab44caa2d58ec8c4d0e6389c3e08e58e309c": {
       "source": "Hazzard 8e",
@@ -23983,35 +23911,11 @@
       "firstSix": "Among the findings to date are",
       "sha256": "44778f60df9659b551a3d65a7b72d6c18038f498350f471cf8f12fff7e2c8e0f"
     },
-    "flashcard/ch99-study-recall-7@c61acd5c797ee5b1690c7fc5882680e79c51904f2cb17dcce0d91d28599c0109": {
-      "firstSix": "The benefit of lifestyle intervention appears",
-      "locator": "p. 1566",
-      "sha256": "db4045b43dd117887aebe2017574b12861763ca3d189df36dc5a1df5af237c0d",
-      "source": "Hazzard 8e"
-    },
-    "flashcard/ch99-study-recall-7@dbd23bc6e894ce3a56b86a7c98479aee441886f8fbb8cdf1fabbc18a33b5f6e7": {
-      "firstSix": "The benefit of lifestyle intervention appears",
-      "locator": "p. 1566",
-      "sha256": "db4045b43dd117887aebe2017574b12861763ca3d189df36dc5a1df5af237c0d",
-      "source": "Hazzard 8e"
-    },
-    "flashcard/ch99-study-recall-9@124f8a4e9af0f834cf201f3e98367b5c6204cbc21550e50aeffcb5c04d65d8e0": {
-      "firstSix": "Table 13.2 Framework for considering treatment",
-      "locator": "PDF p. 8",
-      "sha256": "9fa2c3b755926517a2f9ce331f1c5a0120e1e6c3b9af357e28028d9b28bf5500",
-      "source": "guidelines/ADA-2026-S13-older-adults.pdf"
-    },
     "flashcard/ch99-study-recall-9@746b5602bf0dfb1e9e56ce20cd59aa0ae06455ad3b0009b3b6e6f974655dbcb9": {
       "firstSix": "While the time frame of trials",
       "locator": "PDF p. 9",
       "sha256": "b9a5cffeb52a83b0cc5dc8edd6a65e5a4dda0a5ee44ed5776d571c5feee12644",
       "source": "guidelines/ADA-2026-S13-older-adults.pdf"
-    },
-    "flashcard/ch99-study-recall-9@8ba7cbc51f0db862c5ee2f47542f4ec6ceefbc0e784012be207e8ba2e7c4a22f": {
-      "firstSix": "As CVD prevention with statins especially",
-      "locator": "p. 1571",
-      "sha256": "4d5ec4a55877f9ae236e5f67e45ce3aa3434f835f63f0438513657e685ad3921",
-      "source": "Hazzard 8e"
     },
     "study/49s/row/765d6c77954481a1e758@765d6c77954481a1e7584a5b2f675a932ce026483f6024f8a851fdb458d52ecd": {
       "firstSix": "DIFFERENTIAL DIAGNOSIS WITH CACHEXIA MALNUTRITION AND",
@@ -24060,12 +23964,6 @@
       "locator": "p. 822",
       "firstSix": "After a stroke patients who are",
       "sha256": "a20d9694df4f0c35da3c49b407a919040e55040b757b00d6975191c13a079a86"
-    },
-    "study/65s/sentence/d8686500979042d01985@d8686500979042d019851d05e356975b3c871bd7769c22a7d8ed2210d29715d7": {
-      "source": "guidelines/PubMed-36867173-Lenze-2023-OPTIMUM-augmentation-vs-switch-geriatric-TRD-abstract.txt",
-      "locator": "section: CONCLUSIONS",
-      "firstSix": "In older adults with treatment-resistant depression",
-      "sha256": "f6616df410680f247b0ab444d3e4b47ab6b69110353b00db15bcf4f86893a528"
     },
     "study/68s/diagram/4e700940e2d1f517cfda@4e700940e2d1f517cfdac1b55e42e0ceb4e30ffd9bea440302a44a69484ef469": {
       "source": "Hazzard 8e",
@@ -24235,17 +24133,23 @@
       "sha256": "c34cc2ced67b389d5b633c2893ec556909a5637bf3c75a374dc1c1bb05c033cc",
       "source": "guidelines/ESPEN-2022-practical-guideline-clinical-nutrition-hydration-geriatrics-Volkert-ClinNutr.pdf"
     },
-    "study/99s/sentence/9bbb1b1b97caddee6395@9bbb1b1b97caddee6395c8029a62f6fc88a1561f57dcf3854661dce4e3a8ba64": {
-      "firstSix": "Offer a choice of amitriptyline duloxetine",
-      "locator": "section: 1.1.8",
-      "sha256": "5a41f095205b93334386fec81103a42baca53634bd3dafcef07c02f31126ca07",
-      "source": "guidelines/NICE-CG173-neuropathic-pain-recommendations.html"
-    },
     "study/51s/row/4ad9e27e6bd1c46da146@34586d6bc694a1e7cfb610113e1643dd720fa6ef64637397a8dc0e10ac0d4f57": {
       "source": "hams/Hams8e-ch52-Osteoporosis.pdf",
       "locator": "PDF p. 7",
       "firstSix": "Risedronate 35 mg Oral Weekly CrCl",
       "sha256": "e8f6835bcb7da9cb35f76227118ad18efecb40f20d84ca2582108e04b9829103"
+    },
+    "study/51s/row/4ad9e27e6bd1c46da146@d995c1d3747b78938e3535240a1c0265a94d8a951902436982a6522be4eb4a39": {
+      "source": "hams/Hams8e-ch52-Osteoporosis.pdf",
+      "locator": "PDF p. 7",
+      "firstSix": "Ibandronate 150 mg 3 mg Oral",
+      "sha256": "5dec19cec603b531fd5de39a618a3c9ab471982467853fe07f5a71166eb9654d"
+    },
+    "study/51s/row/4ad9e27e6bd1c46da146@c8865895b41a006f718f8a0fdb2b1e1af3c4d5ded0cca58a83dac416fa0d06bb": {
+      "source": "Hazzard 8e",
+      "locator": "p. 774",
+      "firstSix": "activity 70 mg weekly orally Men",
+      "sha256": "9c1c639e7b4ca346510314e654b0ec2eba0ec8273db63055a94c17190ef84fd5"
     }
   },
   "corrections": {
