@@ -14732,7 +14732,7 @@
     "id": "ch102-study-recall-1",
     "chapter": "102",
     "front": "What is the prevalence range of low back pain in older adults (including the Israeli cohort), and how is duration classified?",
-    "back": "Prevalence is 27%–86% (Israeli: 44% at 70, 58% at 77); acute <4 wk, subacute 4–12 wk, chronic >3 mo (>6 mo), usually episodic. (p. 1629)",
+    "back": "Prevalence ranges from 27% to 86% [p. 1629]. An Israeli study found back pain in 44% of 70-year-olds and 58% of 77-year-olds [p. 1629]. Back pain is categorized as acute (<4 weeks), subacute (4–12 weeks), or chronic (>3 months, or >6 months in some definitions) [p. 1630]. It is usually recurrent or episodic rather than constant [p. 1630].",
     "questionIds": [],
     "recallKeys": [
       "102s:recall-1"
@@ -14771,7 +14771,7 @@
     "id": "ch102-study-recall-4",
     "chapter": "102",
     "front": "What proportion of vertebral compression fractures are symptomatic, what is the 5-year repeat fracture risk, and what finding triggers urgent MRI/CT and surgical consultation?",
-    "back": "~30%–40% symptomatic; >20% 5-yr refracture; new neurologic deficits with abrupt pain trigger urgent MRI/CT and surgical consult for retropulsed fragments. (p. 1631)",
+    "back": "Only 30% to 40% of vertebral compression fractures are symptomatic [p. 1631]. Studies suggest >20% sustain another fracture within 5 years [p. 1631]. New neurologic deficits with abrupt back pain may indicate retropulsed bone fragments requiring urgent MRI or CT and urgent spine-surgeon consultation [p. 1635].",
     "questionIds": [],
     "recallKeys": [
       "102s:recall-4"
@@ -14862,7 +14862,7 @@
     "id": "ch102-study-recall-13",
     "chapter": "102",
     "front": "Why are complete bed rest and long-term bracing avoided in acute osteoporotic VCF, what is calcitonin's duration, and how does the American Society for Bone and Mineral Research (ASBMR) 2019 view vertebral augmentation?",
-    "back": "Avoided for immobility, weakness, disuse osteoporosis; calcitonin 2–4 wk; ASBMR 2019 opposes routine augmentation (no vertebroplasty benefit; insufficient kyphoplasty data). (p. 1638)",
+    "back": "Avoid complete bed rest and prolonged bracing because they cause immobility, weakness, and disuse osteoporosis [p. 1638]. Calcitonin for 2 to 4 weeks may add acute analgesia [p. 1638]. Hazzard notes that vertebral augmentation indications and timing remain controversial [p. 1638]. Current practice (not Hazzard): an ASBMR Task Force (Ebeling and colleagues) reported little benefit of vertebroplasty for pain control in acute or subacute fracture and insufficient evidence to recommend kyphoplasty over nonsurgical treatment.",
     "questionIds": [],
     "recallKeys": [
       "102s:recall-13"
@@ -17285,20 +17285,20 @@
     "id": "ch49-study-recall-3",
     "chapter": "49",
     "front": "Which domain is assessed by BIA and DXA, handgrip, and SPPB?",
-    "back": "Muscle mass (BIA/DXA), strength (handgrip), composite physical performance (SPPB); combining domains separates tissue loss from functional decline. (p. 734)",
+    "back": "BIA and DXA estimate muscle mass [p. 735]. Handgrip dynamometry measures muscle strength [p. 734]. The Short Physical Performance Battery (SPPB) measures composite physical performance [p. 735]. Combining these domains separates tissue loss from functional decline [p. 734].",
     "questionIds": [],
     "recallKeys": [
       "49s:recall-3"
     ],
     "fromRecall": true,
-    "anchor": "p734",
-    "page": 734
+    "anchor": "p735",
+    "page": 735
   },
   {
     "id": "ch49-study-recall-5",
     "chapter": "49",
     "front": "What cutoff tradeoff does the book describe for SARC-F, and has screening proved cost-effective?",
-    "back": "Cutoffs >1 favor sensitivity, ≥4/10 (>4, ~95% specificity) favor specificity; cost-effectiveness is unproven universally or in selected settings. (p. 734)",
+    "back": "Low cutoffs (>1) favor sensitivity, whereas high cutoffs (>4) give good specificity [p. 734]. A score ≥4 predicts clinically important sarcopenia [p. 771]. SARC-F has high specificity (~95%) [p. 771]. Screening cost-effectiveness is unproven universally or in defined care settings [p. 734].",
     "questionIds": [],
     "recallKeys": [
       "49s:recall-5"
@@ -17363,7 +17363,7 @@
     "id": "ch49-study-recall-10",
     "chapter": "49",
     "front": "What is the status of pharmacotherapy for sarcopenia, and what did TRAVERSE find for testosterone?",
-    "back": "No drug is approved; TRAVERSE found testosterone MACE noninferiority (more AF, AKI, PE), and <200–300 ng/dL (6.9–10.4 nmol/L) adds mass without functional benefit. (pp. 737–738)",
+    "back": "No pharmacologic agent is currently approved for sarcopenia [p. 737]. Testosterone may increase muscle mass in men with low serum testosterone (<200–300 ng/dL), without clear functional benefit [p. 737]. Current practice (not Hazzard): in TRAVERSE, testosterone was noninferior to placebo for major cardiac events (Lincoff et al., NEJM). Higher atrial fibrillation, acute kidney injury, and pulmonary embolism occurred with testosterone (Lincoff et al., NEJM).",
     "questionIds": [],
     "recallKeys": [
       "49s:recall-10"
@@ -17415,7 +17415,7 @@
     "id": "ch49-study-recall-15",
     "chapter": "49",
     "front": "Which functional changes are clinically relevant when assessing treatment?",
-    "back": "Gait speed ≥0.1 m/s (0.05 small) or SPPB ≥1 point marks substantial benefit; mass alone omits patient-prioritized mobility, domestic activities, falls, fatigue, QoL. (p. 738)",
+    "back": "Improvements over 0.1 m/s in gait speed or over 1 point in SPPB are clinically relevant [p. 738]. Small meaningful change in gait speed is 0.05 m/s and substantial change is 0.10 m/s [p. 744]. Muscle mass alone omits mobility, domestic activities, falls, fatigue, and quality of life [p. 738].",
     "questionIds": [],
     "recallKeys": [
       "49s:recall-15"
@@ -17701,7 +17701,7 @@
     "id": "ch53-study-recall-1",
     "chapter": "53",
     "front": "How does first-year mortality after hip fracture differ by sex, and how long does excess mortality persist?",
-    "back": "~18% women, 36% men die year 1; excess mortality rises past year 1 even in healthiest women (9 extra per 100 over 4 years). (p. 793)",
+    "back": "Approximately 18% of women and 36% of men die within the first year after hip fracture [p. 793]. The fracture causes nine extra deaths per 100 female patients during the first 4 years [p. 794]. Excess mortality continues rising beyond the first year even in the healthiest women [p. 794].",
     "questionIds": [],
     "recallKeys": [
       "53s:recall-1"
@@ -17740,7 +17740,7 @@
     "id": "ch53-study-recall-4",
     "chapter": "53",
     "front": "How does fracture pattern guide surgical implant choice across Garden I–II, Garden III–IV, intertrochanteric, and subtrochanteric fractures?",
-    "back": "I–II: in situ fixation; III–IV: cemented arthroplasty (THA if active, else hemiarthroplasty); stable intertrochanteric: sliding hip screw; unstable/subtrochanteric (within 5 cm): cephalomedullary nail. (p. 794)",
+    "back": "Nondisplaced femoral-neck fractures (Garden I–II) undergo internal fixation, whereas displaced fractures (Garden III–IV) usually receive arthroplasty (Bhandari & Swiontkowski, NEJM) [p. 794]. AAOS recommends cemented femoral stems for femoral-neck arthroplasty (AAOS). Stable intertrochanteric fractures receive a sliding hip screw or cephalomedullary device (AAOS). Unstable intertrochanteric, reverse-obliquity, and subtrochanteric fractures receive a cephalomedullary device (AAOS).",
     "questionIds": [],
     "recallKeys": [
       "53s:recall-4"
@@ -17831,7 +17831,7 @@
     "id": "ch53-study-recall-11",
     "chapter": "53",
     "front": "What laboratory step is mandatory before starting a bisphosphonate after hip fracture, and what did HORIZON-RFT show for zoledronic acid?",
-    "back": "Check and replete vitamin D first; yearly IV zoledronic acid 5 mg within 90 days cut new fractures 35% and all-cause mortality 28%. (p. 798)",
+    "back": "Check and replete serum vitamin D before starting a bisphosphonate [p. 798]. Current practice (not Hazzard): in HORIZON-RFT, yearly intravenous zoledronic acid 5 mg was compared with placebo (Lyles et al., NEJM). Infusions started within 90 days after hip-fracture repair, with vitamin D and calcium supplementation (Lyles et al., NEJM). Zoledronic acid reduced new clinical fractures by 35% (Lyles et al., NEJM). All-cause mortality fell by 28% (Lyles et al., NEJM).",
     "questionIds": [],
     "recallKeys": [
       "53s:recall-11"
@@ -23597,7 +23597,7 @@
     "id": "ch70-study-2",
     "chapter": "70",
     "front": "What domains belong in the initial assessment beyond bodily symptoms?",
-    "back": "Psychological/spiritual distress, function, cognition, caregiver strain, home environment, and goals, ensuring treatment aligns with patient values and support needs. (p. 1077)",
+    "back": "Symptom burden, psychological and spiritual distress, and patient and family well-being are core palliative goals [p. 1077]. Geriatric palliative care also addresses advance care planning, longitudinal care across settings, caregiver training, and functional assessment with home adjustments [p. 1078]. A complex home environment also triggers inpatient palliative consultation [p. 1082].",
     "questionIds": [],
     "recallKeys": [
       "70s:2"
@@ -23766,7 +23766,7 @@
     "id": "ch70-study-15",
     "chapter": "70",
     "front": "What should be handed over when the place of care changes?",
-    "back": "Goals, resuscitation preferences, symptom/deprescribing plans, supports, crisis responder, and reassessment, preserving continuity and preventing unwanted interventions across care settings. (p. 1078)",
+    "back": "Advance care planning, goals of care, longitudinal tracking across settings, caregiver support, and functional/home adjustments support continuity [p. 1078]. Address polypharmacy and deprescribing as frailty advances [p. 1080], and ensure 24/7 access to a health care clinician to manage acute crises [p. 1084].",
     "questionIds": [],
     "recallKeys": [
       "70s:15"
@@ -23989,7 +23989,7 @@
     "id": "ch79-study-2",
     "chapter": "79",
     "front": "In the blood pressure categories, what readings define stage 1 and stage 2 hypertension?",
-    "back": "Stage 1: SBP 130–139 or DBP 80–89; stage 2: ≥140 or ≥90 mm Hg; discordant values take the higher category for risk. (p. 1221)",
+    "back": "Stage 1: SBP 130–139 or DBP 80–89; stage 2: ≥140 or ≥90 mm Hg [p. 1221]. When SBP and DBP fall into different categories, the higher category applies (AHA/ACC).",
     "questionIds": [],
     "recallKeys": [
       "79s:2"
@@ -24067,20 +24067,20 @@
     "id": "ch79-study-8",
     "chapter": "79",
     "front": "What is the recommended first step for stage 1 hypertension in a patient without diabetes, and which drug is most commonly recommended if it fails?",
-    "back": "6-month lifestyle trial, then half-dose thiazide (chlorthalidone) if SBP ≥130 mm Hg; start drugs immediately if CVD, CKD, or PREVENT ≥7.5%. (p. 1224)",
+    "back": "Try 6 months of lifestyle modification for stage 1 hypertension without diabetes [p. 1225]. Focus treatment on lowering systolic blood pressure below 130 mm Hg [p. 1225]. If lifestyle therapy fails, start a thiazide-type diuretic (typically chlorthalidone) at half the usual dose [p. 1225]. Under the AHA/ACC guideline, adults with BP 130–139/80–89 mm Hg start medication if they have CVD, prior stroke, diabetes, CKD, or 10-year PREVENT risk ≥7.5% (Giacona & Vongpatanasin).",
     "questionIds": [],
     "recallKeys": [
       "79s:8"
     ],
     "fromRecall": true,
-    "anchor": "p1224",
-    "page": 1224
+    "anchor": "p1225",
+    "page": 1225
   },
   {
     "id": "ch79-study-9",
     "chapter": "79",
     "front": "How should drug treatment be started in stage 2 hypertension?",
-    "back": "Start two reduced-dose drugs (thiazide plus ACEi, ideally single-pill) because one rarely suffices; consider monotherapy if ≥85, frail, or orthostatic. (p. 1225)",
+    "back": "Patients with stage 2 hypertension will almost certainly need at least two drugs, so initiate two antihypertensives at reduced doses upfront [p. 1225]. Most often one is a thiazide-type diuretic, with the second chosen for compelling indications or synergy [p. 1225]. Current practice (not Hazzard): AHA/ACC prefers a fixed-dose single-pill combination of two first-line agents (Giacona & Vongpatanasin). Israeli guidance recommends starting with monotherapy and cautious titration with sitting and standing blood pressure monitoring in frailty (IMA position paper).",
     "questionIds": [],
     "recallKeys": [
       "79s:9"
@@ -24093,14 +24093,14 @@
     "id": "ch79-study-10",
     "chapter": "79",
     "front": "When are beta-blockers appropriate for an older patient with hypertension?",
-    "back": "Only for compelling indications (post-MI, CAD, systolic dysfunction), not uncomplicated HTN at ≥60; reassess post-MI after 1 year because LVEF ≥50% lacks benefit. (p. 1225)",
+    "back": "Reserve β-blockers for compelling indications such as prior myocardial infarction, coronary disease, or selected systolic dysfunction, not uncomplicated hypertension [p. 1226]. Current practice (not Hazzard): after myocardial infarction with LVEF ≥50%, long-term β-blockers did not lower death or new myocardial infarction (REDUCE-AMI). In mildly reduced LVEF (40%–49%) after myocardial infarction, β-blockers improved outcomes (Rossello et al.).",
     "questionIds": [],
     "recallKeys": [
       "79s:10"
     ],
     "fromRecall": true,
-    "anchor": "p1225",
-    "page": 1225
+    "anchor": "p1226",
+    "page": 1226
   },
   {
     "id": "ch79-study-11",
@@ -24184,7 +24184,7 @@
     "id": "ch94-study-recall-2",
     "chapter": "94",
     "front": "How do CHIP and CCUS differ under WHO 2022 criteria, and what are CHIP's age prevalence and top driver genes?",
-    "back": "CCUS adds persistent non-MDS cytopenia to CHIP (VAF ≥2%, ≥4% male X-linked; 15% 70s, 20% 90s; DNMT3A, TET2, ASXL1); most never progress. (p. 1475)",
+    "back": "CCUS adds persistent unexplained cytopenia to CHIP without meeting criteria for defined myeloid neoplasms (WHO 5th edition). WHO defines CHIP by myeloid-associated mutations at VAF ≥2% (≥4% for X-linked mutations in males). CHIP prevalence reaches 15% in the 70s and 20% in the 90s [p. 1475]. Common CHIP mutations involve DNMT3A, TET2, and ASXL1 [p. 1475]. Most CHIP does not evolve into MDS or AML [p. 1476].",
     "questionIds": [],
     "recallKeys": [
       "94s:recall-2"
@@ -24197,20 +24197,20 @@
     "id": "ch94-study-recall-3",
     "chapter": "94",
     "front": "Which intrinsic and bone marrow niche shifts drive HSC aging and myeloid skewing?",
-    "back": "CpG C→T drift, ROS, Wnt5a–Cdc42 loss, and sinusoidal shift age HSCs; marrow fat, β-adrenergic tone, and IL-1/IL-6 inflammaging skew toward myelopoiesis. (p. 1476)",
+    "back": "CpG C→T transitions, ROS accumulation, and Wnt5a–Cdc42 activation (loss of polarity) drive intrinsic HSC aging [p. 1477]. Aged HSCs shift to the sinusoidal niche alongside marrow adipogenesis and sympathetic adrenergic myeloid skewing [p. 1479]. Interleukin-1 induces myeloid skewing and IL-6 promotes thrombopoiesis during inflammaging [p. 1479].",
     "questionIds": [],
     "recallKeys": [
       "94s:recall-3"
     ],
     "fromRecall": true,
-    "anchor": "p1476",
-    "page": 1476
+    "anchor": "p1477",
+    "page": 1477
   },
   {
     "id": "ch94-study-recall-4",
     "chapter": "94",
     "front": "Does normal aging lower hemoglobin, and how is unexplained anemia of the elderly (UAE) defined?",
-    "back": "No; aging spares hemoglobin (<13 g/dL men, <12 g/dL nonpregnant women). UAE (34%–44%) is strictly a diagnosis of exclusion, often reflecting blunted EPO. (p. 1479)",
+    "back": "No; aging spares hemoglobin (<13 g/dL men, <12 g/dL women) [p. 1479]. UAE (34%–44%) is a diagnosis of exclusion often linked to insufficient EPO [p. 1480].",
     "questionIds": [],
     "recallKeys": [
       "94s:recall-4"
@@ -24327,7 +24327,7 @@
     "id": "ch94-study-recall-13",
     "chapter": "94",
     "front": "Which single-nucleotide mutation predominates in aging HSCs, and how does marrow niche localization shift with age?",
-    "back": "C→T (CpG→TpG) transitions predominate from 5-methylcytosine deamination, while aged HSCs migrate away from bone-surface periendosteal arteriolar niches toward sinusoidal niches. (p. 1477)",
+    "back": "C→T transitions at CpG dinucleotides predominate as single-nucleotide mutations in aging HSCs [p. 1477]. Aged HSCs migrate from the periendosteal arteriolar niche to the sinusoidal niche [p. 1479].",
     "questionIds": [],
     "recallKeys": [
       "94s:recall-13"
@@ -24340,7 +24340,7 @@
     "id": "ch94-study-recall-14",
     "chapter": "94",
     "front": "When should intravenous iron be avoided despite documented iron deficiency?",
-    "back": "Avoid intravenous iron during active infection, as exogenous iron promotes microbial growth and can worsen systemic infection. (p. 1480)",
+    "back": "Avoid intravenous iron during active infection, as the Israeli Medical Association guideline notes ongoing debate over infection risk with intravenous iron. Hazzard discusses intravenous iron when oral iron fails or is not tolerated [p. 1480].",
     "questionIds": [],
     "recallKeys": [
       "94s:recall-14"
@@ -27708,7 +27708,7 @@
     "id": "ch54-study-5",
     "chapter": "54",
     "front": "What blood-pressure changes were described in stage 1 hypertension?",
-    "back": "BP falls 4–10 mm Hg systolic and 3–8 diastolic with moderate aerobic training regardless of age or sex; resistance training gives about 3 mm Hg. (p. 809)",
+    "back": "Moderate aerobic training lowers blood pressure by 4–10 mm Hg systolic and 3–8 mm Hg diastolic in stage 1 hypertension regardless of age or sex [p. 809]. Progressive resistance training lowers systolic and diastolic pressure by 3 mm Hg overall [p. 809]. However, the effect on systolic blood pressure over age 50 and in hypertensives is smaller and not significant [p. 809].",
     "questionIds": [],
     "recallKeys": [
       "54s:5"
@@ -30074,7 +30074,7 @@
     "id": "ch19-study-16",
     "chapter": "19",
     "front": "Which low-value practices in older adults are highlighted by the American Geriatrics Society Choosing Wisely list?",
-    "back": "Avoid feeding tubes, antipsychotics, benzodiazepines, restraints, and non-metformin HbA1c <7.5% (58 mmol/mol), asymptomatic bacteriuria treatment, appetite stimulants, and unreviewed drugs, preventing harm. (p. 264)",
+    "back": "Do not recommend percutaneous feeding tubes in advanced dementia, and avoid non-metformin drugs to reach HbA1c <7.5% [p. 264]. Avoid benzodiazepines or other sedative-hypnotics as first choice for insomnia, agitation, or delirium, and avoid antimicrobials for asymptomatic bacteriuria [p. 264]. Also avoid unreviewed drugs, prescription appetite stimulants, cholinesterase inhibitors without reassessment, unconsidered cancer screening, and physical restraints in delirium [p. 264].",
     "questionIds": [],
     "recallKeys": [
       "19s:16"
