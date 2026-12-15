@@ -2844,18 +2844,6 @@
       "sha256": "e46982a53c8009c6723bbcf60091bd5545d8357f031e18db429f0268f1c7d2b3",
       "source": "Hazzard 8e"
     },
-    "question/mcq-782d8b9278c74d4866e31ebb/option/0@5fe0d4175c107ddcae83110c3e67dd6a2eaedeb26195921fe5ee7c1d8eb8f3ca": {
-      "firstSix": "Common side effects of SNRIs include",
-      "locator": "p. 930",
-      "sha256": "9f4d9bc489c6e224b9cc2da30fb697e198a4aeba377bfa5fdd5d19202a41a275",
-      "source": "Hazzard 8e"
-    },
-    "question/mcq-782d8b9278c74d4866e31ebb/option/0@7c30e61e1f63ffba5553626ca950d5b352eb8ef32de78a72c0e00aa2a127d6da": {
-      "firstSix": "If side effects are concerning enough",
-      "locator": "p. 1015",
-      "sha256": "bb3276447f654c91e8f1813a629eb7b0b3f86adc07776a4a13116004f5d61b1f",
-      "source": "Hazzard 8e"
-    },
     "question/mcq-804f87a8a5d6935aa84f7f8f/key-note@bfb2764fd1ba8da4311808fe579aaba13744ff1ca4bcf5de5155affecaceb1c7": {
       "firstSix": "Moderate Strong Duloxetine 30 Increased GI",
       "locator": "section: TABLE 6",
@@ -70470,48 +70458,6 @@
       "sha256": "9711bac7df3644c544946ba527bfb580c92695496cd9f3ede8ba69bc101aefb9",
       "source": "guidelines/PMC10175862-Yun-2023-hypernatremia-fulltext.xml"
     },
-    "question/mcq-05d7a2d28b1e5c308f933d53/opening@7b6cf526c4e1ca79447b184a9d0318d453607c03999dc99c3e4290565b66dc7a": {
-      "firstSix": "Symptom remission is indicated by a",
-      "locator": "section: Q.5.b. What are Operational Definitions for Improvement, Response, and Remission?",
-      "sha256": "bab50f4b603e920f03e69f54aff0e80615ed126b8d6e172efc48f8931a44ae04",
-      "source": "guidelines/PMC11351064-CANMAT-depression-fulltext.html"
-    },
-    "question/mcq-05d7a2d28b1e5c308f933d53/opening@7c101fa9a49b4724da8645f0ac45d663962b49c9d3d68b56d35f2e0a27c9e253": {
-      "firstSix": "Early improvement is often defined with",
-      "locator": "section: Q.5.b. What are Operational Definitions for Improvement, Response, and Remission?",
-      "sha256": "8694674afa4c1d4cbe5ad369bd984911b2f5c073e36fefc63b3126bd5ad15774",
-      "source": "guidelines/PMC11351064-CANMAT-depression-fulltext.html"
-    },
-    "question/mcq-05d7a2d28b1e5c308f933d53/option/0@59d1be3405d1e8f4256aa9816eb420ab0c3d86225f24f865243e0c73393e01d4": {
-      "firstSix": "Early improvement is often defined with",
-      "locator": "section: Q.5.b. What are Operational Definitions for Improvement, Response, and Remission?",
-      "sha256": "8694674afa4c1d4cbe5ad369bd984911b2f5c073e36fefc63b3126bd5ad15774",
-      "source": "guidelines/PMC11351064-CANMAT-depression-fulltext.html"
-    },
-    "question/mcq-05d7a2d28b1e5c308f933d53/option/1@72dcd02419fa4e16b37104c6bdc13e03a1961cdb2f1dde61b49ec655bc8b3412": {
-      "firstSix": "Early improvement is often defined with",
-      "locator": "section: Q.5.b. What are Operational Definitions for Improvement, Response, and Remission?",
-      "sha256": "8694674afa4c1d4cbe5ad369bd984911b2f5c073e36fefc63b3126bd5ad15774",
-      "source": "guidelines/PMC11351064-CANMAT-depression-fulltext.html"
-    },
-    "question/mcq-05d7a2d28b1e5c308f933d53/option/2@4159cceb9950346545a4ba25fce9b4fa52ccb4cdb26b8061ceba20c301287825": {
-      "firstSix": "Symptom remission is indicated by a",
-      "locator": "section: Q.5.b. What are Operational Definitions for Improvement, Response, and Remission?",
-      "sha256": "bab50f4b603e920f03e69f54aff0e80615ed126b8d6e172efc48f8931a44ae04",
-      "source": "guidelines/PMC11351064-CANMAT-depression-fulltext.html"
-    },
-    "question/mcq-05d7a2d28b1e5c308f933d53/option/3@5de881e1049fb3ee2d9346d913d53548b502aa547aaaf24dfb517f92ec6c40b7": {
-      "firstSix": "Symptom remission is indicated by a",
-      "locator": "section: Q.5.b. What are Operational Definitions for Improvement, Response, and Remission?",
-      "sha256": "bab50f4b603e920f03e69f54aff0e80615ed126b8d6e172efc48f8931a44ae04",
-      "source": "guidelines/PMC11351064-CANMAT-depression-fulltext.html"
-    },
-    "question/mcq-05d7a2d28b1e5c308f933d53/trap@b14e94ac5285bbf30d3f7a3e4455972b27a97ee743f8779d1464f447dd09ada1": {
-      "firstSix": "Symptom remission is indicated by a",
-      "locator": "section: Q.5.b. What are Operational Definitions for Improvement, Response, and Remission?",
-      "sha256": "bab50f4b603e920f03e69f54aff0e80615ed126b8d6e172efc48f8931a44ae04",
-      "source": "guidelines/PMC11351064-CANMAT-depression-fulltext.html"
-    },
     "question/mcq-0805c358c57a63e0fe6d63aa/opening@99c374a74c5220f07dafc25dc4370137306c69b9e2746a85aa375201bf1313bb": {
       "firstSix": "In patients with suspected PAD toe",
       "locator": "section: Resting ABI and Additional Physiological Testing",
@@ -70908,48 +70854,6 @@
       "sha256": "229009279760f92044a82090378dda91dbe0c39ca69c61463e5b6e1c3643732b",
       "source": "guidelines/PMC4684483-Ismail-MBI-criteria-fulltext.html"
     },
-    "question/mcq-1943e9855f21858f55a7695f/opening@79129536670e9d1f6d10b852c8597c0ec40ca6a577419b75a48bf117e18bdd04": {
-      "firstSix": "When it was not feasible to",
-      "locator": "section: Outcomes",
-      "sha256": "99a15f8aef7929108210f17643b70af383802c577a436fd947d71f6dee0f31d6",
-      "source": "guidelines/PMC10568698-Lenze-OPTIMUM-fulltext.html"
-    },
-    "question/mcq-1943e9855f21858f55a7695f/opening@b972d2825b4ea0ff3c0c61b621cf74c6dc53bbd09d1a8c1d6aa41c77dcf9cf4d": {
-      "firstSix": "Remission was defined as a score",
-      "locator": "section: Outcomes",
-      "sha256": "dffd55a3a971135daa08def7737757667b20e17e51128de6ec61b1e36d29feae",
-      "source": "guidelines/PMC10568698-Lenze-OPTIMUM-fulltext.html"
-    },
-    "question/mcq-1943e9855f21858f55a7695f/option/0@b03e9c17b52b4a5dafe61bd0ae145745433d19786f4b02093b2c55aa808e0a47": {
-      "firstSix": "Remission was defined as a score",
-      "locator": "section: Outcomes",
-      "sha256": "dffd55a3a971135daa08def7737757667b20e17e51128de6ec61b1e36d29feae",
-      "source": "guidelines/PMC10568698-Lenze-OPTIMUM-fulltext.html"
-    },
-    "question/mcq-1943e9855f21858f55a7695f/option/1@87f0b8145a0415f6ef2048b083fa9c70f50ae3cdf3d65cc15640a82da454ff57": {
-      "firstSix": "When it was not feasible to",
-      "locator": "section: Outcomes",
-      "sha256": "99a15f8aef7929108210f17643b70af383802c577a436fd947d71f6dee0f31d6",
-      "source": "guidelines/PMC10568698-Lenze-OPTIMUM-fulltext.html"
-    },
-    "question/mcq-1943e9855f21858f55a7695f/option/2@c16153b40a81c7da2e01960f5bdffc8a17169b87fa79bdc89277e4732c5caafd": {
-      "firstSix": "When it was not feasible to",
-      "locator": "section: Outcomes",
-      "sha256": "99a15f8aef7929108210f17643b70af383802c577a436fd947d71f6dee0f31d6",
-      "source": "guidelines/PMC10568698-Lenze-OPTIMUM-fulltext.html"
-    },
-    "question/mcq-1943e9855f21858f55a7695f/option/3@1241c4bda7ec6a913a6409ed8d7a7fd735943b585f90632a11fac783835cea2b": {
-      "firstSix": "Patients who discontinued the trial before",
-      "locator": "section: Outcomes",
-      "sha256": "34843446aeb58545ab10bd360fd6f130ce865219cef424091615ec93be398e96",
-      "source": "guidelines/PMC10568698-Lenze-OPTIMUM-fulltext.html"
-    },
-    "question/mcq-1943e9855f21858f55a7695f/trap@9522249c23922aa4675387a2d675056b9982b4a2fdfed1d1724722a6b45b1f24": {
-      "firstSix": "When it was not feasible to",
-      "locator": "section: Outcomes",
-      "sha256": "99a15f8aef7929108210f17643b70af383802c577a436fd947d71f6dee0f31d6",
-      "source": "guidelines/PMC10568698-Lenze-OPTIMUM-fulltext.html"
-    },
     "question/mcq-1a6dcd99065d7368127df657/key-note@6f4b6d01a1275ef7faf53397fd0db9ade570b2cefcd36618f12c54e4b682d63b": {
       "firstSix": "Electrical stimulation has been strongly recommended",
       "locator": "p. 697",
@@ -71159,48 +71063,6 @@
       "locator": "section: RESULTS",
       "sha256": "f7e940f44b14ebf7daa3c085c2666239c6fe33b6ea5f8af341de3e5648959421",
       "source": "guidelines/PubMed-21765198-Husebo-2011-BMJ-stepwise-pain-protocol-dementia-agitation-abstract.txt"
-    },
-    "question/mcq-1e2a01386401e5c12b7b51af/opening@0e8ee589ca8001cd17cbc673c3d2627e300d65cf4ee919f80dfc592569401093": {
-      "firstSix": "Determine the dose of lithium according",
-      "locator": "section: 1.4.28",
-      "sha256": "2ce677135566c015766eede318aa6e5d72ae447bd3d590037973aeedc80356cd",
-      "source": "guidelines/NICE-NG222-2022-depression-in-adults-full-recommendations.html"
-    },
-    "question/mcq-1e2a01386401e5c12b7b51af/opening@a3df89cf3674af0eedd00dfc8a4d03401df7d858f5c94d24fbdf139afa22fb25": {
-      "firstSix": "Monitor serum lithium levels 12 hours",
-      "locator": "section: 1.4.27",
-      "sha256": "89b674bb7e451974d6e3d8a19bb9fa0e97c804d19fac8c6e38a2683449697710",
-      "source": "guidelines/NICE-NG222-2022-depression-in-adults-full-recommendations.html"
-    },
-    "question/mcq-1e2a01386401e5c12b7b51af/option/0@8f9e9d8441d2379a24abbf03d2c9d71588ccaef79bf716de27be1004592ff582": {
-      "firstSix": "Determine the dose of lithium according",
-      "locator": "section: 1.4.28",
-      "sha256": "2ce677135566c015766eede318aa6e5d72ae447bd3d590037973aeedc80356cd",
-      "source": "guidelines/NICE-NG222-2022-depression-in-adults-full-recommendations.html"
-    },
-    "question/mcq-1e2a01386401e5c12b7b51af/option/1@77dfef8eedafb07cd8345e4048beeaf3453975e086dd15df1dacf263d3694492": {
-      "firstSix": "Monitor serum lithium levels 12 hours",
-      "locator": "section: 1.4.27",
-      "sha256": "89b674bb7e451974d6e3d8a19bb9fa0e97c804d19fac8c6e38a2683449697710",
-      "source": "guidelines/NICE-NG222-2022-depression-in-adults-full-recommendations.html"
-    },
-    "question/mcq-1e2a01386401e5c12b7b51af/option/2@fabc867e5044d3be9bf3d0f1e9229a88d8227f7921b8758f69a92847f8c1836d": {
-      "firstSix": "Monitor serum lithium levels 12 hours",
-      "locator": "section: 1.4.27",
-      "sha256": "89b674bb7e451974d6e3d8a19bb9fa0e97c804d19fac8c6e38a2683449697710",
-      "source": "guidelines/NICE-NG222-2022-depression-in-adults-full-recommendations.html"
-    },
-    "question/mcq-1e2a01386401e5c12b7b51af/option/3@c503b2fc68751085ae5a1d7d01a2c237d9dd204292c984eded98bd4b65fec2ae": {
-      "firstSix": "Determine the dose of lithium according",
-      "locator": "section: 1.4.28",
-      "sha256": "2ce677135566c015766eede318aa6e5d72ae447bd3d590037973aeedc80356cd",
-      "source": "guidelines/NICE-NG222-2022-depression-in-adults-full-recommendations.html"
-    },
-    "question/mcq-1e2a01386401e5c12b7b51af/trap@76327536b635a0a2ded2a330eecfd6ed059b89a5835e66235ab924e45d1a6c7e": {
-      "firstSix": "Determine the dose of lithium according",
-      "locator": "section: 1.4.28",
-      "sha256": "2ce677135566c015766eede318aa6e5d72ae447bd3d590037973aeedc80356cd",
-      "source": "guidelines/NICE-NG222-2022-depression-in-adults-full-recommendations.html"
     },
     "question/mcq-1eff23df984fabb21e2a1e36/opening@b026d9cd72a1a8d751362222edff8d8ae9213193067578e5778dcc28a254ab4e": {
       "firstSix": "Extension of the lumbar spine causes",
@@ -72036,42 +71898,6 @@
       "sha256": "dc95ea82c94636ace9e92d8aad52be487f0553e3214f784db9ff01707f54a336",
       "source": "guidelines/FDA-label-Rexulti-brexpiprazole-2026-openFDA.json"
     },
-    "question/mcq-41711ac46fd9a482ffa6139f/opening@c88da7cf8f7cf8c7a672cd8fbefb89232467571414ae368f2eac7a430b413b0f": {
-      "firstSix": "This may include monitoring full blood",
-      "locator": "section: 1.4.34",
-      "sha256": "6f407e99ac4b625249df0dc66d7391649b2d234831e6d38b75871bb4fde5ad08",
-      "source": "guidelines/NICE-NG222-2022-depression-in-adults-full-recommendations.html"
-    },
-    "question/mcq-41711ac46fd9a482ffa6139f/option/0@919417e228debe17a5c82dbc32019a0c50e270499d065e45547153b0b45391b0": {
-      "firstSix": "This may include monitoring full blood",
-      "locator": "section: 1.4.34",
-      "sha256": "6f407e99ac4b625249df0dc66d7391649b2d234831e6d38b75871bb4fde5ad08",
-      "source": "guidelines/NICE-NG222-2022-depression-in-adults-full-recommendations.html"
-    },
-    "question/mcq-41711ac46fd9a482ffa6139f/option/1@b0c4084defbd9e46d3b6a7dc1277d4b6ebe3e40040a3da66cf7859070a42208a": {
-      "firstSix": "This may include monitoring full blood",
-      "locator": "section: 1.4.34",
-      "sha256": "6f407e99ac4b625249df0dc66d7391649b2d234831e6d38b75871bb4fde5ad08",
-      "source": "guidelines/NICE-NG222-2022-depression-in-adults-full-recommendations.html"
-    },
-    "question/mcq-41711ac46fd9a482ffa6139f/option/2@b48d02c2638ec58e3111d716cfeacb29746630db263a53d864a309bf939cecdc": {
-      "firstSix": "This may include monitoring full blood",
-      "locator": "section: 1.4.34",
-      "sha256": "6f407e99ac4b625249df0dc66d7391649b2d234831e6d38b75871bb4fde5ad08",
-      "source": "guidelines/NICE-NG222-2022-depression-in-adults-full-recommendations.html"
-    },
-    "question/mcq-41711ac46fd9a482ffa6139f/option/3@debae57d72f14cf8f918865826c548013a0f0946cbeb40793553adb455852e47": {
-      "firstSix": "This may include monitoring full blood",
-      "locator": "section: 1.4.34",
-      "sha256": "6f407e99ac4b625249df0dc66d7391649b2d234831e6d38b75871bb4fde5ad08",
-      "source": "guidelines/NICE-NG222-2022-depression-in-adults-full-recommendations.html"
-    },
-    "question/mcq-41711ac46fd9a482ffa6139f/trap@a3989156d55efd63baea805cc144ce26d8fdada01952f3d2075916626b2ff080": {
-      "firstSix": "This may include monitoring full blood",
-      "locator": "section: 1.4.34",
-      "sha256": "6f407e99ac4b625249df0dc66d7391649b2d234831e6d38b75871bb4fde5ad08",
-      "source": "guidelines/NICE-NG222-2022-depression-in-adults-full-recommendations.html"
-    },
     "question/mcq-44bb36bce555c870dfffd878/opening@77f5e347ecc8b13180f95000540e7fc5f9992a9ced1c030862b2ff421df3061f": {
       "firstSix": "For people 16 and over who",
       "locator": "section: 1.5.9",
@@ -72113,66 +71939,6 @@
       "locator": "section: 1.5.9",
       "sha256": "566bd39ae697a47502680d6f12137c0209d4b34417385c1d33013b7d4871ca41",
       "source": "guidelines/NICE-NG232-2023-head-injury-recommendations.html"
-    },
-    "question/mcq-44d79dcde76dfa086cc513c8/opening@55cb22885649dc3d732a7843a58bec7d2cc34b9262aa0552ba0af5e163c8a843": {
-      "firstSix": "Following the STABLE algorithm an ECT",
-      "locator": "section: STABLE plus medication procedure.",
-      "sha256": "ad510d0f5d24981967f412f3820ebe8937200ecc08513bbfe042b3e2cb923ae0",
-      "source": "guidelines/PMC8595359-PRIDE-ECT-cognition-fulltext.html"
-    },
-    "question/mcq-44d79dcde76dfa086cc513c8/opening@c201cf899f1fb9f9c1a2fc65d8e04628490996a723f986342d6e86b82d266913": {
-      "firstSix": "In Phase 2 of the PRIDE",
-      "locator": "section: INTRODUCTION",
-      "sha256": "6a2f3f6674fe96f69b8c71026be160b982faa2b31ca3b038c16f95ae3b0f396e",
-      "source": "guidelines/PMC8595359-PRIDE-ECT-cognition-fulltext.html"
-    },
-    "question/mcq-44d79dcde76dfa086cc513c8/option/0@a3f86ace84662c5252bf5a99e61921bb56e56514b725df5ae162599bb2c0c234": {
-      "firstSix": "Following the STABLE algorithm an ECT",
-      "locator": "section: STABLE plus medication procedure.",
-      "sha256": "ad510d0f5d24981967f412f3820ebe8937200ecc08513bbfe042b3e2cb923ae0",
-      "source": "guidelines/PMC8595359-PRIDE-ECT-cognition-fulltext.html"
-    },
-    "question/mcq-44d79dcde76dfa086cc513c8/option/0@ed26d19bf54caf59b6b87070b9dabbaa5612f1b14cb7b00fa2df58a6e69da5b9": {
-      "firstSix": "Table notation Wk24 24 weeks SM",
-      "locator": "section: Table 2. Model adjusted * difference in post-treatment neuropsychological assessment scores between STABLE+medication and Medication (Δ Tx ) with 95% confidence interval (CI) and p-values.",
-      "sha256": "3f70e321d4bcff781d5a30b30cf8598e0da81f6177b21edd2715dfc75a7de004",
-      "source": "guidelines/PMC8595359-PRIDE-ECT-cognition-fulltext.html"
-    },
-    "question/mcq-44d79dcde76dfa086cc513c8/option/1@1379b0679e03d91a7d1677de96c9669635145f5992553bd1d676ad9a34868c4d": {
-      "firstSix": "Table notation Wk24 24 weeks SM",
-      "locator": "section: Table 2. Model adjusted * difference in post-treatment neuropsychological assessment scores between STABLE+medication and Medication (Δ Tx ) with 95% confidence interval (CI) and p-values.",
-      "sha256": "3f70e321d4bcff781d5a30b30cf8598e0da81f6177b21edd2715dfc75a7de004",
-      "source": "guidelines/PMC8595359-PRIDE-ECT-cognition-fulltext.html"
-    },
-    "question/mcq-44d79dcde76dfa086cc513c8/option/2@0c03927b8d1c0d6e39ca70f7a5bde0cadf2e5e34a25ae543731eac19e6bc3b56": {
-      "firstSix": "Lithium was held a minimum of",
-      "locator": "section: STABLE plus medication procedure.",
-      "sha256": "d63bbd804f5e04ddad534b7daba09c731e6c89739ddc380d22fc82e57e80c069",
-      "source": "guidelines/PMC8595359-PRIDE-ECT-cognition-fulltext.html"
-    },
-    "question/mcq-44d79dcde76dfa086cc513c8/option/2@5e511c9d0a52292dc6870bfcdbb3888798aab66b43c882e8cc617f9464c5c9c6": {
-      "firstSix": "Table notation Wk24 24 weeks SM",
-      "locator": "section: Table 2. Model adjusted * difference in post-treatment neuropsychological assessment scores between STABLE+medication and Medication (Δ Tx ) with 95% confidence interval (CI) and p-values.",
-      "sha256": "3f70e321d4bcff781d5a30b30cf8598e0da81f6177b21edd2715dfc75a7de004",
-      "source": "guidelines/PMC8595359-PRIDE-ECT-cognition-fulltext.html"
-    },
-    "question/mcq-44d79dcde76dfa086cc513c8/option/3@1fd11045f3d33826947d13ef30edb3df81d30cc5217b66017e4108fee4c67293": {
-      "firstSix": "Following the STABLE algorithm an ECT",
-      "locator": "section: STABLE plus medication procedure.",
-      "sha256": "ad510d0f5d24981967f412f3820ebe8937200ecc08513bbfe042b3e2cb923ae0",
-      "source": "guidelines/PMC8595359-PRIDE-ECT-cognition-fulltext.html"
-    },
-    "question/mcq-44d79dcde76dfa086cc513c8/option/3@ea63072cfbff20b162e979058101ce97ceac7e794ff4527230b2d931b8905db5": {
-      "firstSix": "Table notation Wk24 24 weeks SM",
-      "locator": "section: Table 2. Model adjusted * difference in post-treatment neuropsychological assessment scores between STABLE+medication and Medication (Δ Tx ) with 95% confidence interval (CI) and p-values.",
-      "sha256": "3f70e321d4bcff781d5a30b30cf8598e0da81f6177b21edd2715dfc75a7de004",
-      "source": "guidelines/PMC8595359-PRIDE-ECT-cognition-fulltext.html"
-    },
-    "question/mcq-44d79dcde76dfa086cc513c8/trap@62f346f15b049f8e5e62f8dc4a876290d7c14a38651aefd4c42c0a5ab35fe35b": {
-      "firstSix": "Table notation Wk24 24 weeks SM",
-      "locator": "section: Table 2. Model adjusted * difference in post-treatment neuropsychological assessment scores between STABLE+medication and Medication (Δ Tx ) with 95% confidence interval (CI) and p-values.",
-      "sha256": "3f70e321d4bcff781d5a30b30cf8598e0da81f6177b21edd2715dfc75a7de004",
-      "source": "guidelines/PMC8595359-PRIDE-ECT-cognition-fulltext.html"
     },
     "question/mcq-4892adf316b0593d71d7300c/opening@40cc2b2bf37f9457658d859c37499956d8e5ba6e026cd2ec7ec2bc56d01d3bc5": {
       "firstSix": "The primary outcome was mobility disability",
@@ -72666,48 +72432,6 @@
       "sha256": "03b7958e345a62750d9ada2bf8eeb53097f1f5ecfaa3b6948094cae86dcce8ce",
       "source": "guidelines/Spasovski-2014-EJE-hyponatraemia-guideline-fulltext.pdf"
     },
-    "question/mcq-5d7f4cd38f9754d4cbdb9684/opening@369b893c484cd31923a96e93a71471b5e60b67fa775f48765a2f3235582b3355": {
-      "firstSix": "A sufficient trial of a therapeutic",
-      "locator": "section: THE CLINICAL PROBLEM",
-      "sha256": "26eb4c63be59acbedace1b3aa536c727bdf8d2eec592936d5ed1fc7a93e6c49b",
-      "source": "guidelines/PMC10885705-TRD-older-adults-fulltext.html"
-    },
-    "question/mcq-5d7f4cd38f9754d4cbdb9684/opening@8cbfde2333c8bf0a957e829ce166138ad1a3049221653b67fe9d30645a63a4a2": {
-      "firstSix": "There is broad consensus for defining",
-      "locator": "section: THE CLINICAL PROBLEM",
-      "sha256": "c83efdd53c7a6386108ba2590d397970f0ddf83e988e22099b5073b14cae4e98",
-      "source": "guidelines/PMC10885705-TRD-older-adults-fulltext.html"
-    },
-    "question/mcq-5d7f4cd38f9754d4cbdb9684/option/0@7d306d46bda977a27c0ea84321feb67586edd5032e93f56e96056005c71c1c42": {
-      "firstSix": "A sufficient trial of a therapeutic",
-      "locator": "section: THE CLINICAL PROBLEM",
-      "sha256": "26eb4c63be59acbedace1b3aa536c727bdf8d2eec592936d5ed1fc7a93e6c49b",
-      "source": "guidelines/PMC10885705-TRD-older-adults-fulltext.html"
-    },
-    "question/mcq-5d7f4cd38f9754d4cbdb9684/option/1@e042a9ba7b76af339ba6ee2c1935312fcea41afd6b9527b3b02cf254a611b4c8": {
-      "firstSix": "Definitions of treatment-resistant depression are focused",
-      "locator": "section: THE CLINICAL PROBLEM",
-      "sha256": "e49938d32acb4444a2276790343dd33d011c301f4416c77a3d7de1941cc11c0d",
-      "source": "guidelines/PMC10885705-TRD-older-adults-fulltext.html"
-    },
-    "question/mcq-5d7f4cd38f9754d4cbdb9684/option/2@aae4f2866bc937ee57f73da1955bccbe820398e5e2a29eb927b2baf9adcd09d4": {
-      "firstSix": "There is broad consensus for defining",
-      "locator": "section: THE CLINICAL PROBLEM",
-      "sha256": "c83efdd53c7a6386108ba2590d397970f0ddf83e988e22099b5073b14cae4e98",
-      "source": "guidelines/PMC10885705-TRD-older-adults-fulltext.html"
-    },
-    "question/mcq-5d7f4cd38f9754d4cbdb9684/option/3@ef12f1aebc05cc8053cc98cefea0df70c36771771ac2c8f9ba297200924f0527": {
-      "firstSix": "A sufficient trial of a therapeutic",
-      "locator": "section: THE CLINICAL PROBLEM",
-      "sha256": "26eb4c63be59acbedace1b3aa536c727bdf8d2eec592936d5ed1fc7a93e6c49b",
-      "source": "guidelines/PMC10885705-TRD-older-adults-fulltext.html"
-    },
-    "question/mcq-5d7f4cd38f9754d4cbdb9684/trap@a62c8942a5c8e8126260a83a2b1727d592fe81d9991fdd4ab519716b601c3e36": {
-      "firstSix": "A sufficient trial of a therapeutic",
-      "locator": "section: THE CLINICAL PROBLEM",
-      "sha256": "26eb4c63be59acbedace1b3aa536c727bdf8d2eec592936d5ed1fc7a93e6c49b",
-      "source": "guidelines/PMC10885705-TRD-older-adults-fulltext.html"
-    },
     "question/mcq-5f2781ab59d96166467022de/key-note@19a8ac12b7364f9777d05c708a2448f7bebf8b88fa61467249461993907a093a": {
       "firstSix": "Providing pain medication 30 to 40",
       "locator": "p. 698",
@@ -72899,60 +72623,6 @@
       "locator": "PDF p. 2",
       "sha256": "27efacba8e78a03d84b2db7d4e33bcacd293c78256134e314e59315cfb0e360e",
       "source": "guidelines/Dalhousie-CFS-Guidance-for-Use-2020-EN.pdf"
-    },
-    "question/mcq-6552ce70d208a5a905621a72/key-note@29a57b95c116471aae3133dd18a5893600c8875be35349e7d2cff4487c74600b": {
-      "firstSix": "The average initial course involves three",
-      "locator": "p. 1014",
-      "sha256": "dde1f75afedfea0c6becc3fb84600b78ead50d2d1005375700436add53d1f41a",
-      "source": "Hazzard 8e"
-    },
-    "question/mcq-6552ce70d208a5a905621a72/key-note@6be19a5ebaa332ee9046635037e8c4e29221997e4b2cd7aa39531f392831e3a6": {
-      "firstSix": "An acute course often consists of",
-      "locator": "section: What are the Steps Involved When Getting ECT?",
-      "sha256": "ff0392a9654519460a4a3aa12022d5760334232cf7eaa03a07c5baa3fdb7128b",
-      "source": "guidelines/APA-ECT-patients-families-current-page.html"
-    },
-    "question/mcq-6552ce70d208a5a905621a72/opening@8086eec37f3a51cad17941257fc7298bf7c95d413c335ea0e7a599686868f7c5": {
-      "firstSix": "An acute course often consists of",
-      "locator": "section: What are the Steps Involved When Getting ECT?",
-      "sha256": "ff0392a9654519460a4a3aa12022d5760334232cf7eaa03a07c5baa3fdb7128b",
-      "source": "guidelines/APA-ECT-patients-families-current-page.html"
-    },
-    "question/mcq-6552ce70d208a5a905621a72/opening@b535dd406da3200913d6888983bd70bd69e6fd6cdb91ea5b018edab4debd80e6": {
-      "firstSix": "An acute course often consists of",
-      "locator": "section: What are the Steps Involved When Getting ECT?",
-      "sha256": "ff0392a9654519460a4a3aa12022d5760334232cf7eaa03a07c5baa3fdb7128b",
-      "source": "guidelines/APA-ECT-patients-families-current-page.html"
-    },
-    "question/mcq-6552ce70d208a5a905621a72/option/0@fb0b258327919e8dac8ca1afa3d73381164c29a5e8571d14ac9256b1963fa38f": {
-      "firstSix": "An acute course often consists of",
-      "locator": "section: What are the Steps Involved When Getting ECT?",
-      "sha256": "ff0392a9654519460a4a3aa12022d5760334232cf7eaa03a07c5baa3fdb7128b",
-      "source": "guidelines/APA-ECT-patients-families-current-page.html"
-    },
-    "question/mcq-6552ce70d208a5a905621a72/option/1@4830457a1c116b78d5b28f489b2fb8702e0d40cea14ffbb1feb17f8171cb8a0c": {
-      "firstSix": "An acute course often consists of",
-      "locator": "section: What are the Steps Involved When Getting ECT?",
-      "sha256": "ff0392a9654519460a4a3aa12022d5760334232cf7eaa03a07c5baa3fdb7128b",
-      "source": "guidelines/APA-ECT-patients-families-current-page.html"
-    },
-    "question/mcq-6552ce70d208a5a905621a72/option/2@da32b94f87e840726302f589a5b3775ff9756874ec023d4ec01dcc8e2093ecf7": {
-      "firstSix": "An acute course often consists of",
-      "locator": "section: What are the Steps Involved When Getting ECT?",
-      "sha256": "ff0392a9654519460a4a3aa12022d5760334232cf7eaa03a07c5baa3fdb7128b",
-      "source": "guidelines/APA-ECT-patients-families-current-page.html"
-    },
-    "question/mcq-6552ce70d208a5a905621a72/option/3@763759a7f546e47dde5252c74a77456a489f4840ea20355be77e91dbd2752f95": {
-      "firstSix": "ECT is typically given two or",
-      "locator": "section: What are the Steps Involved When Getting ECT?",
-      "sha256": "61b0a13b2febc33efe2f615d112825efdf744ab9750e7a22a4ac1fbb50627bc6",
-      "source": "guidelines/APA-ECT-patients-families-current-page.html"
-    },
-    "question/mcq-6552ce70d208a5a905621a72/trap@ed1cbfc850b2656cd95c97029fb6e4ccbf4e99f33c7949619bf394c3958be41c": {
-      "firstSix": "An acute course often consists of",
-      "locator": "section: What are the Steps Involved When Getting ECT?",
-      "sha256": "ff0392a9654519460a4a3aa12022d5760334232cf7eaa03a07c5baa3fdb7128b",
-      "source": "guidelines/APA-ECT-patients-families-current-page.html"
     },
     "question/mcq-662c849de069a170d9c1afcf/opening@17cb61680bc38c769365ac0287cff86780236c24862225bfbfcd4a8ae5c36680": {
       "firstSix": "While pseudothrombocytopenia is considered to occur",
@@ -73163,120 +72833,6 @@
       "locator": "section: Summary of Recommendations",
       "sha256": "b6ce3b45ec4191a7302a1b320c4d2e581289bdcf8e8270d421c8c680830ce011",
       "source": "guidelines/PMC11180513-ESE-ES-2024-glucocorticoid-induced-adrenal-insufficiency-guideline-fulltext.xml"
-    },
-    "question/mcq-69e4828ad1e3ef71b7476ff0/opening@35ebbbced9ca50f52a7847cb08ce3de70f19346c8fd70025bb4cb387617a5b7f": {
-      "firstSix": "Major Depressive Syndrome if 2a or",
-      "locator": "PDF p. 4",
-      "sha256": "11a207d9a825796c1a5c4cbfc19de0b0993052e69ee5e8d9a23635747edf42a2",
-      "source": "guidelines/PHQ-instruction-manual-Pfizer-phqscreeners.pdf"
-    },
-    "question/mcq-69e4828ad1e3ef71b7476ff0/opening@925ddf44de8a524f545f08440a781b3fe6c5ef5e1cc50aed5f302435e9dec2a8": {
-      "firstSix": "This is calculated by assigning scores",
-      "locator": "PDF p. 5",
-      "sha256": "03fb4f130f3aca7a698f718812bc68be5cd184a67a4f60402622ff5b86a88cd1",
-      "source": "guidelines/PHQ-instruction-manual-Pfizer-phqscreeners.pdf"
-    },
-    "question/mcq-69e4828ad1e3ef71b7476ff0/option/0@e9c83436848037e8ad3dbd184f6f9e2442e6718de036e0e603250348345e0987": {
-      "firstSix": "This is calculated by assigning scores",
-      "locator": "PDF p. 5",
-      "sha256": "03fb4f130f3aca7a698f718812bc68be5cd184a67a4f60402622ff5b86a88cd1",
-      "source": "guidelines/PHQ-instruction-manual-Pfizer-phqscreeners.pdf"
-    },
-    "question/mcq-69e4828ad1e3ef71b7476ff0/option/1@67495f3ea2cb07413fbfa7b5076ecdcaebad33d93e06dc7a57eed3d886ec25ae": {
-      "firstSix": "This is calculated by assigning scores",
-      "locator": "PDF p. 5",
-      "sha256": "03fb4f130f3aca7a698f718812bc68be5cd184a67a4f60402622ff5b86a88cd1",
-      "source": "guidelines/PHQ-instruction-manual-Pfizer-phqscreeners.pdf"
-    },
-    "question/mcq-69e4828ad1e3ef71b7476ff0/option/1@f0784ee1e457c08723d40da0dcde96d7cad70f48186a1b7e21d8f691cfc24301": {
-      "firstSix": "Major Depressive Syndrome if 2a or",
-      "locator": "PDF p. 4",
-      "sha256": "11a207d9a825796c1a5c4cbfc19de0b0993052e69ee5e8d9a23635747edf42a2",
-      "source": "guidelines/PHQ-instruction-manual-Pfizer-phqscreeners.pdf"
-    },
-    "question/mcq-69e4828ad1e3ef71b7476ff0/option/2@c60e42eb3383a4443d783928fe56d4f02923a1fd6559e89b6214babb67d7748d": {
-      "firstSix": "This is calculated by assigning scores",
-      "locator": "PDF p. 5",
-      "sha256": "03fb4f130f3aca7a698f718812bc68be5cd184a67a4f60402622ff5b86a88cd1",
-      "source": "guidelines/PHQ-instruction-manual-Pfizer-phqscreeners.pdf"
-    },
-    "question/mcq-69e4828ad1e3ef71b7476ff0/option/3@47e36cef5b8632206b5e22b898695db6a9c2ffb97faea3979914f88c284834de": {
-      "firstSix": "Other Depressive Syndrome if 2a or",
-      "locator": "PDF p. 4",
-      "sha256": "4bf749a2e4a8cc46485b0d872f00a4303b3674157f653af74cd4cd83a2617488",
-      "source": "guidelines/PHQ-instruction-manual-Pfizer-phqscreeners.pdf"
-    },
-    "question/mcq-69e4828ad1e3ef71b7476ff0/trap@920c5ae825489bc6dec6592df1e5ad4ace2420e40601be37be3fc1c28bcf8260": {
-      "firstSix": "Major Depressive Syndrome if 2a or",
-      "locator": "PDF p. 4",
-      "sha256": "11a207d9a825796c1a5c4cbfc19de0b0993052e69ee5e8d9a23635747edf42a2",
-      "source": "guidelines/PHQ-instruction-manual-Pfizer-phqscreeners.pdf"
-    },
-    "question/mcq-6e31836e7631d476f39cb0b7/opening@38e72da98d136af0e35f55e0abe14dc2f8bd4c75ec374ac5ca3ffaea6dae326b": {
-      "firstSix": "In step 1 increases improvements from",
-      "locator": "section: Effectiveness Outcomes",
-      "sha256": "ce054ee01deab1a95b3ccadac4f33a15620dc5777491fbc4d84fede5040b1568",
-      "source": "guidelines/PMC10568698-Lenze-OPTIMUM-fulltext.html"
-    },
-    "question/mcq-6e31836e7631d476f39cb0b7/opening@e12c5a882fc9c1bbd3f6841a1daa944fc4e088c3fb099b9e91ae491f82748648": {
-      "firstSix": "A sufficient trial of a therapeutic",
-      "locator": "section: THE CLINICAL PROBLEM",
-      "sha256": "26eb4c63be59acbedace1b3aa536c727bdf8d2eec592936d5ed1fc7a93e6c49b",
-      "source": "guidelines/PMC10885705-TRD-older-adults-fulltext.html"
-    },
-    "question/mcq-6e31836e7631d476f39cb0b7/option/0@5a356414e778bd31d6a73baa32d5290430f1630b63575a47c684ad6ae9eeabd3": {
-      "firstSix": "In step 2 patients who did",
-      "locator": "section: Randomization and Trial Groups",
-      "sha256": "f5cfc1e4806828b01ac700cea44edc4e76678a0da1082ae6a3401eee5698c371",
-      "source": "guidelines/PMC10568698-Lenze-OPTIMUM-fulltext.html"
-    },
-    "question/mcq-6e31836e7631d476f39cb0b7/option/0@eb36be50f1b780589f8b1fe34f4b75bde80d74edc3756f971f009a7d47f48e95": {
-      "firstSix": "In step 2 improvements in the",
-      "locator": "section: Effectiveness Outcomes",
-      "sha256": "227ebe5ef0a6d060574428bd81da94510973c92d8b5333c6fc995835341c01a8",
-      "source": "guidelines/PMC10568698-Lenze-OPTIMUM-fulltext.html"
-    },
-    "question/mcq-6e31836e7631d476f39cb0b7/option/1@2ebafb3781e285d0b25e82b5e1605ba96ce90bc7c522e14535ab108cd263ac45": {
-      "firstSix": "In step 1 fall rates during",
-      "locator": "section: Safety Outcomes",
-      "sha256": "b5aa29a6ea7872059dc53b98613504571e864cb2efd6370f73a48d641634e7f4",
-      "source": "guidelines/PMC10568698-Lenze-OPTIMUM-fulltext.html"
-    },
-    "question/mcq-6e31836e7631d476f39cb0b7/option/1@f9df59ead624c48b91e87e6b29a316761cff559edc977f51aa06427f50097699": {
-      "firstSix": "In step 1 increases improvements from",
-      "locator": "section: Effectiveness Outcomes",
-      "sha256": "ce054ee01deab1a95b3ccadac4f33a15620dc5777491fbc4d84fede5040b1568",
-      "source": "guidelines/PMC10568698-Lenze-OPTIMUM-fulltext.html"
-    },
-    "question/mcq-6e31836e7631d476f39cb0b7/option/2@2c14f28ddeceb3edee9749637e47d13adbda4d237b8c6a562681d5b0e80a4601": {
-      "firstSix": "In step 1 fall rates during",
-      "locator": "section: Safety Outcomes",
-      "sha256": "b5aa29a6ea7872059dc53b98613504571e864cb2efd6370f73a48d641634e7f4",
-      "source": "guidelines/PMC10568698-Lenze-OPTIMUM-fulltext.html"
-    },
-    "question/mcq-6e31836e7631d476f39cb0b7/option/2@86324c0deffcf53994f5738d5ba129f1a84634f9abb7c2ea5a9514332e71c635": {
-      "firstSix": "The difference between the bupropion-augmentation group",
-      "locator": "section: Effectiveness Outcomes",
-      "sha256": "7ed417aea6ea0b6e57696d80d790b6d417d46904791326280a1a02c33ce867ce",
-      "source": "guidelines/PMC10568698-Lenze-OPTIMUM-fulltext.html"
-    },
-    "question/mcq-6e31836e7631d476f39cb0b7/option/3@209c3b574c8d416dfcc6696bea6118c29753a3af8fdfdb50f5f21cb67c3f9470": {
-      "firstSix": "The difference in the change from",
-      "locator": "section: Effectiveness Outcomes",
-      "sha256": "81613bbde3ad9ddb3bd49935e964354e70beacad3be39f25ed3ddfff49b200db",
-      "source": "guidelines/PMC10568698-Lenze-OPTIMUM-fulltext.html"
-    },
-    "question/mcq-6e31836e7631d476f39cb0b7/option/3@5c6628a74fc5403d2e9df464b052d95726b2db60029ba1a6dce6a505f987da01": {
-      "firstSix": "In step 1 fall rates during",
-      "locator": "section: Safety Outcomes",
-      "sha256": "b5aa29a6ea7872059dc53b98613504571e864cb2efd6370f73a48d641634e7f4",
-      "source": "guidelines/PMC10568698-Lenze-OPTIMUM-fulltext.html"
-    },
-    "question/mcq-6e31836e7631d476f39cb0b7/trap@1fd17c825d0d1a5bd44035b58f0f722b294e0e96ac8690499ee01b5bc2a30e1f": {
-      "firstSix": "The difference between the bupropion-augmentation group",
-      "locator": "section: Effectiveness Outcomes",
-      "sha256": "7ed417aea6ea0b6e57696d80d790b6d417d46904791326280a1a02c33ce867ce",
-      "source": "guidelines/PMC10568698-Lenze-OPTIMUM-fulltext.html"
     },
     "question/mcq-71b51230d15fada242cefaca/opening@a96210fe3bfaf9e440e12402ef00c93ac09b7a64a51a4cf629e0ff14196e53af": {
       "firstSix": "Monitor growth an increase 20 in",
@@ -74526,55 +74082,7 @@
       "sha256": "5c680f6f54e2e903cee29b79570c2ca56d0b61ada9a1650146d08df520d2b381",
       "source": "guidelines/PMC12690188-ADA-2026-Standards-section5-health-behaviors-fulltext.html"
     },
-    "question/mcq-a8ad5c44b61ae88b222a573a/key-note@b9187507d047456fa5aefdefdd3d2929f04da70e730d9208d3f76366a9eb06ca": {
-      "firstSix": "Fluoxetine which has a long half-life",
-      "locator": "p. 1016",
-      "sha256": "1444e3809daf53a4c4ac71aeebe70c32fac3a10816ec83d6aad1d4d4d3db578d",
-      "source": "Hazzard 8e"
-    },
-    "question/mcq-a8ad5c44b61ae88b222a573a/key-note@f013021f2a02a58125729f02b6d2536707e2e656976d68d810d8d74b3b4b2467": {
-      "firstSix": "When reducing a person's dose of",
-      "locator": "section: 1.4.18",
-      "sha256": "993ea130f57f63f45c3559562e2d655f4208ef51f6db511582a66e02011dc4f9",
-      "source": "guidelines/NICE-NG222-2022-depression-in-adults-full-recommendations.html"
-    },
-    "question/mcq-a8ad5c44b61ae88b222a573a/opening@0eed7728a0edd937ecbbeb15da000f502bda0ac3c6889a9004c4936086e3170d": {
-      "firstSix": "allow 1 to 2 weeks to",
-      "locator": "section: 1.4.18",
-      "sha256": "7c34eb1122eb7a0bab72c18b114fbf0238f7758b7ca008283962ffe47762d863",
-      "source": "guidelines/NICE-NG222-2022-depression-in-adults-full-recommendations.html"
-    },
     "question/mcq-a8ad5c44b61ae88b222a573a/opening@8239c5a05207564704ff11dac13be2851ca87e783939f2216cdf4faf619931d7": {
-      "firstSix": "When reducing a person's dose of",
-      "locator": "section: 1.4.18",
-      "sha256": "993ea130f57f63f45c3559562e2d655f4208ef51f6db511582a66e02011dc4f9",
-      "source": "guidelines/NICE-NG222-2022-depression-in-adults-full-recommendations.html"
-    },
-    "question/mcq-a8ad5c44b61ae88b222a573a/option/0@e8c5344efbecef041149c64bd1bc6757770ebbe53e25ba64a1efd29ece6c0e08": {
-      "firstSix": "allow 1 to 2 weeks to",
-      "locator": "section: 1.4.18",
-      "sha256": "7c34eb1122eb7a0bab72c18b114fbf0238f7758b7ca008283962ffe47762d863",
-      "source": "guidelines/NICE-NG222-2022-depression-in-adults-full-recommendations.html"
-    },
-    "question/mcq-a8ad5c44b61ae88b222a573a/option/1@57a2356f6097310732263040555df0ce0eef566b056724301578027796b8e695": {
-      "firstSix": "When reducing a person's dose of",
-      "locator": "section: 1.4.18",
-      "sha256": "993ea130f57f63f45c3559562e2d655f4208ef51f6db511582a66e02011dc4f9",
-      "source": "guidelines/NICE-NG222-2022-depression-in-adults-full-recommendations.html"
-    },
-    "question/mcq-a8ad5c44b61ae88b222a573a/option/2@3a8c2041f755aef7fb4c7fb0f74dc47b8e3c98fc6de4d245f1b70fa7359c307f": {
-      "firstSix": "allow 1 to 2 weeks to",
-      "locator": "section: 1.4.18",
-      "sha256": "7c34eb1122eb7a0bab72c18b114fbf0238f7758b7ca008283962ffe47762d863",
-      "source": "guidelines/NICE-NG222-2022-depression-in-adults-full-recommendations.html"
-    },
-    "question/mcq-a8ad5c44b61ae88b222a573a/option/3@a6a777b49de2030977bb331fb236130de7985de365424cc67762c190ef69d7be": {
-      "firstSix": "When reducing a person's dose of",
-      "locator": "section: 1.4.18",
-      "sha256": "993ea130f57f63f45c3559562e2d655f4208ef51f6db511582a66e02011dc4f9",
-      "source": "guidelines/NICE-NG222-2022-depression-in-adults-full-recommendations.html"
-    },
-    "question/mcq-a8ad5c44b61ae88b222a573a/trap@2571419b4e28b593c7be13139794c182a8fc77aa2b07401af0e201f71d7af49d": {
       "firstSix": "When reducing a person's dose of",
       "locator": "section: 1.4.18",
       "sha256": "993ea130f57f63f45c3559562e2d655f4208ef51f6db511582a66e02011dc4f9",
@@ -74771,48 +74279,6 @@
       "locator": "section: ASSESSMENT OF MALIGNANCY RISK",
       "sha256": "5ee6ba997a36d9d0b3c13500ab5a937793f957114ae79a792c380b5f2a39157b",
       "source": "guidelines/PMC10475962-2023-EndocrinolMetab-adrenal-incidentaloma-guideline-updates-review-fulltext.xml"
-    },
-    "question/mcq-b6f33164f0ecb1de363bd848/opening@3627ee29fd225ec51c20c987d9e41559fb26183789e9cbafec4b68d42f6d78f8": {
-      "firstSix": "When prescribing antidepressant medication for people",
-      "locator": "section: 1.4.22",
-      "sha256": "d8cbce375e7e3985d2bafadd4d7fa53f25cfa0d0de2b273a005ebacda9081225",
-      "source": "guidelines/NICE-NG222-2022-depression-in-adults-full-recommendations.html"
-    },
-    "question/mcq-b6f33164f0ecb1de363bd848/opening@4fafeb9648bf014478d8048e9e1adbf193da9fcbb1ae0c08da86a9ef1e6eba2c": {
-      "firstSix": "When prescribing antidepressant medication for people",
-      "locator": "section: 1.4.22",
-      "sha256": "d8cbce375e7e3985d2bafadd4d7fa53f25cfa0d0de2b273a005ebacda9081225",
-      "source": "guidelines/NICE-NG222-2022-depression-in-adults-full-recommendations.html"
-    },
-    "question/mcq-b6f33164f0ecb1de363bd848/option/0@e92e313e9e3a3c32b1c12906353a5900be628b40a54bc919df630949d2e653e1": {
-      "firstSix": "When prescribing antidepressant medication for people",
-      "locator": "section: 1.4.22",
-      "sha256": "d8cbce375e7e3985d2bafadd4d7fa53f25cfa0d0de2b273a005ebacda9081225",
-      "source": "guidelines/NICE-NG222-2022-depression-in-adults-full-recommendations.html"
-    },
-    "question/mcq-b6f33164f0ecb1de363bd848/option/1@efc114a322c887837b6c16c64d1deab476f8850df2f0cedcbecba3bddf14e767": {
-      "firstSix": "When prescribing antidepressant medication for people",
-      "locator": "section: 1.4.22",
-      "sha256": "d8cbce375e7e3985d2bafadd4d7fa53f25cfa0d0de2b273a005ebacda9081225",
-      "source": "guidelines/NICE-NG222-2022-depression-in-adults-full-recommendations.html"
-    },
-    "question/mcq-b6f33164f0ecb1de363bd848/option/2@d7353b728089012583faa7908f73337bf22b16491143bb1eedc90b5bf467a94d": {
-      "firstSix": "When prescribing antidepressant medication for people",
-      "locator": "section: 1.4.22",
-      "sha256": "d8cbce375e7e3985d2bafadd4d7fa53f25cfa0d0de2b273a005ebacda9081225",
-      "source": "guidelines/NICE-NG222-2022-depression-in-adults-full-recommendations.html"
-    },
-    "question/mcq-b6f33164f0ecb1de363bd848/option/3@26f866ca3130fbdb7facc70f15a8cc9a3e96c69f9315199e6b3ec6494b3ee6f3": {
-      "firstSix": "When prescribing antidepressant medication for people",
-      "locator": "section: 1.4.22",
-      "sha256": "d8cbce375e7e3985d2bafadd4d7fa53f25cfa0d0de2b273a005ebacda9081225",
-      "source": "guidelines/NICE-NG222-2022-depression-in-adults-full-recommendations.html"
-    },
-    "question/mcq-b6f33164f0ecb1de363bd848/trap@36ebca205605f49427f0225e13926c57d6ac3e466642b9f956a7ced075a4ff98": {
-      "firstSix": "When prescribing antidepressant medication for people",
-      "locator": "section: 1.4.22",
-      "sha256": "d8cbce375e7e3985d2bafadd4d7fa53f25cfa0d0de2b273a005ebacda9081225",
-      "source": "guidelines/NICE-NG222-2022-depression-in-adults-full-recommendations.html"
     },
     "question/mcq-b9045b6d20067c67555dbe39/opening@81bf91b52288d1fa8dae944ae949521ef5ecd0a8ca6846f577ae99a80c061b0d": {
       "firstSix": "1C Guideline 1.2.2 Monitoring of patients",
@@ -82404,6 +81870,48 @@
       "firstSix": "The AASM suggests against the use",
       "sha256": "08c88bc69768af188b2519475417a402d8c1b2dda00ff0232fcd4f98c87c519f"
     },
+    "question/mcq-05d7a2d28b1e5c308f933d53/opening@955f1f617bc6aba94c6694a349af85e66346dac0bc7e5c00b788109391b2261e": {
+      "source": "guidelines/PMC11351064-CANMAT-depression-fulltext.html",
+      "locator": "section: Q.5.b. What are Operational Definitions for Improvement, Response, and Remission?",
+      "firstSix": "The concept of recovery extends beyond",
+      "sha256": "5961bd8e588febdb441b911e2469e44c530dc4910db7ab4346ea2cc884e27630"
+    },
+    "question/mcq-05d7a2d28b1e5c308f933d53/opening@cd4e40bb60bfbffaadabcee5235858b76f9cc16b6d825798854b94cb73380977": {
+      "source": "guidelines/PMC11351064-CANMAT-depression-fulltext.html",
+      "locator": "section: Q.5.b. What are Operational Definitions for Improvement, Response, and Remission?",
+      "firstSix": "For example a total score of",
+      "sha256": "7d761752baafa244df6ebd55e14ba46734cb590e81bdf57e25ae0ea7cf471616"
+    },
+    "question/mcq-05d7a2d28b1e5c308f933d53/option/0@4cf6a21af6e8a44e43dbc26dcc25671f1f1d1faba5914f0898373dff860b7be7": {
+      "source": "guidelines/PMC11351064-CANMAT-depression-fulltext.html",
+      "locator": "section: Q.5.b. What are Operational Definitions for Improvement, Response, and Remission?",
+      "firstSix": "For example a total score of",
+      "sha256": "7d761752baafa244df6ebd55e14ba46734cb590e81bdf57e25ae0ea7cf471616"
+    },
+    "question/mcq-05d7a2d28b1e5c308f933d53/option/1@52bb90abefaba59b23b8d9d967f6c1acdd70d791434289428d719ac7457a09cc": {
+      "source": "guidelines/PMC11351064-CANMAT-depression-fulltext.html",
+      "locator": "section: Q.5.b. What are Operational Definitions for Improvement, Response, and Remission?",
+      "firstSix": "Symptom remission is indicated by a",
+      "sha256": "bab50f4b603e920f03e69f54aff0e80615ed126b8d6e172efc48f8931a44ae04"
+    },
+    "question/mcq-05d7a2d28b1e5c308f933d53/option/2@6d02c55d9f84307395191036de3695b7c94849c5434eb7b64f831d27fc9d744e": {
+      "source": "guidelines/PMC11351064-CANMAT-depression-fulltext.html",
+      "locator": "section: Q.5.b. What are Operational Definitions for Improvement, Response, and Remission?",
+      "firstSix": "The concept of recovery extends beyond",
+      "sha256": "5961bd8e588febdb441b911e2469e44c530dc4910db7ab4346ea2cc884e27630"
+    },
+    "question/mcq-05d7a2d28b1e5c308f933d53/option/3@c584d51e3a8e94e5411a75afb6b6e79e8135bc4a5698eabcedeb76939b4527ee": {
+      "source": "guidelines/PMC10885705-TRD-older-adults-fulltext.html",
+      "locator": "section: THE CLINICAL PROBLEM",
+      "firstSix": "There is broad consensus for defining",
+      "sha256": "c83efdd53c7a6386108ba2590d397970f0ddf83e988e22099b5073b14cae4e98"
+    },
+    "question/mcq-05d7a2d28b1e5c308f933d53/trap@e114cceed36ec33543f9b940de10b10a0e9734994a3b5c45d1ffd1222d4267d0": {
+      "source": "guidelines/PMC11351064-CANMAT-depression-fulltext.html",
+      "locator": "section: Q.5.b. What are Operational Definitions for Improvement, Response, and Remission?",
+      "firstSix": "The concept of recovery extends beyond",
+      "sha256": "5961bd8e588febdb441b911e2469e44c530dc4910db7ab4346ea2cc884e27630"
+    },
     "question/mcq-06f30c939a733cf53bdaa2b1/opening@23f53ef4d0c69e2ed8acf13f79d07c828d17ebdae1b42e2dc3f8edf596c2926e": {
       "source": "Hazzard 8e",
       "locator": "p. 990",
@@ -82817,6 +82325,48 @@
       "locator": "p. 948",
       "firstSix": "Clinicians should attempt to differentiate fatigue",
       "sha256": "84e93b553dfc8267d5c596d73fdf134fdffb4271fbf15c03750c26bead3a863f"
+    },
+    "question/mcq-0d39df9d30c25db0caf64053/opening@00459c4a84eb436ee1d59f0dcb249d7f368946ccef893839575c3fc6d3741bd9": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1012",
+      "firstSix": "Scores of 5 to 9 indicate",
+      "sha256": "88f24a11dccca4583108df5722065ec2f0b88cc4c862a8a93894478b731075cb"
+    },
+    "question/mcq-0d39df9d30c25db0caf64053/opening@a099989f59f1ede11c675f0d1901371d1422e7ea85bb7a966d20af4ce6c6fbc5": {
+      "source": "guidelines/NICE-NG222-2022-depression-in-adults-full-recommendations.html",
+      "locator": "section: 1.5.1",
+      "firstSix": "For people with less severe depression",
+      "sha256": "ac6cfe9d20582d2f44c7bbcb00899f5fa0fc00bb9f5dddcf827394431bd94adf"
+    },
+    "question/mcq-0d39df9d30c25db0caf64053/option/0@d3577cc95403aa67c7238d87267fa513c85617da4f6abb2fbe3b2a961be5ac93": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1012",
+      "firstSix": "Keep checking on symptoms during treatment",
+      "sha256": "244c6c154f0e77b5a522520a114cdbee0f4ac2f30c443158fa12b7fc2fd0a15b"
+    },
+    "question/mcq-0d39df9d30c25db0caf64053/option/1@ea2c1ded7564a3e289d30863d94f1f564a7f1295817c238299e146ae4221e224": {
+      "source": "guidelines/NICE-NG222-2022-depression-in-adults-full-recommendations.html",
+      "locator": "section: 1.5.1",
+      "firstSix": "For people with less severe depression",
+      "sha256": "ac6cfe9d20582d2f44c7bbcb00899f5fa0fc00bb9f5dddcf827394431bd94adf"
+    },
+    "question/mcq-0d39df9d30c25db0caf64053/option/2@9d4f98eb9a241bb23d4a71ba4be5d1c89542d64ffc0a30d1d85f574292908e78": {
+      "source": "guidelines/NICE-NG222-2022-depression-in-adults-full-recommendations.html",
+      "locator": "section: 1.5.1",
+      "firstSix": "For people with less severe depression",
+      "sha256": "ac6cfe9d20582d2f44c7bbcb00899f5fa0fc00bb9f5dddcf827394431bd94adf"
+    },
+    "question/mcq-0d39df9d30c25db0caf64053/option/3@837bb01607fd0cc0344249a32212a48e43f7c855fee5d37712aba76163c1f16e": {
+      "source": "guidelines/NICE-NG222-2022-depression-in-adults-full-recommendations.html",
+      "locator": "section: 1.5.3",
+      "firstSix": "Only offer it if that is",
+      "sha256": "9eb7d470ce2e841de0ca3d960ab3b4f8df3be60bc1063ee79bce53399787faa4"
+    },
+    "question/mcq-0d39df9d30c25db0caf64053/trap@e97ade52bf77af2a39b7113674284a7c82648e6a235622745c4a3e5d52b01130": {
+      "source": "guidelines/NICE-NG222-2022-depression-in-adults-full-recommendations.html",
+      "locator": "section: 1.5.1",
+      "firstSix": "For people with less severe depression",
+      "sha256": "ac6cfe9d20582d2f44c7bbcb00899f5fa0fc00bb9f5dddcf827394431bd94adf"
     },
     "question/mcq-0fa00a8f796ce4c97bf76804/opening@033ac0a87d9dedaf83006f9992ae7c0393937d39f440b835c00b53e70c3682a6": {
       "source": "Hazzard 8e",
@@ -83322,6 +82872,96 @@
       "firstSix": "Off-periods can also be associated with",
       "sha256": "14a36ac8550b426567c99afcaef4d58d23f4ada2a9d171418ba4625b15ff1a98"
     },
+    "question/mcq-17f3488247c30640591d893f/opening@69f5f0a881683129c871879539f010748e302e7a4b437dd01c1534aa17e49de2": {
+      "source": "guidelines/NICE-NG97-2018-dementia-assessment-management-support.pdf",
+      "locator": "PDF p. 29",
+      "firstSix": "Depression and anxiety 1.7.11 For people",
+      "sha256": "20667076c20a2f205d658c9ad42eea432c6066eddf201ead307c4243e2572449"
+    },
+    "question/mcq-17f3488247c30640591d893f/opening@6ad0e0745a4d55c5667bb36d9d51e6addfdbfa749841b5bce11c9816520d1848": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1015",
+      "firstSix": "Insofar as polypharmacy is a significant",
+      "sha256": "e9a04acc6cd8676eca41460f174be931b9decfb3b5f711e570373830560cddf1"
+    },
+    "question/mcq-17f3488247c30640591d893f/option/0@6d9fdd6edb366321c53eeb8008effe0e41c8dd43d0858f3a9c5c2df262b579dc": {
+      "source": "guidelines/NICE-NG97-2018-dementia-assessment-management-support.pdf",
+      "locator": "PDF p. 29",
+      "firstSix": "Depression and anxiety 1.7.11 For people",
+      "sha256": "20667076c20a2f205d658c9ad42eea432c6066eddf201ead307c4243e2572449"
+    },
+    "question/mcq-17f3488247c30640591d893f/option/1@aa652441aab8024b4db996cdda0a92a91a0ef8853a574241dfe4ea868ab3e66d": {
+      "source": "guidelines/NICE-NG97-2018-dementia-assessment-management-support.pdf",
+      "locator": "PDF p. 29",
+      "firstSix": "1.7.12 Do not routinely offer antidepressants",
+      "sha256": "ed826742ddec0ce42e0ad3130ee6d29fbcfc656e7425d30abb8ba3a433296887"
+    },
+    "question/mcq-17f3488247c30640591d893f/option/2@8d661d5a0bb5c8896beb26896c63a958bbe03840c0035c56e46f257253815643": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1015",
+      "firstSix": "Insofar as polypharmacy is a significant",
+      "sha256": "e9a04acc6cd8676eca41460f174be931b9decfb3b5f711e570373830560cddf1"
+    },
+    "question/mcq-17f3488247c30640591d893f/option/3@19f7b81b0f3b67baab2769b6f944092feead670ef4283d07f0c35765ea25b9c4": {
+      "source": "guidelines/NICE-NG97-2018-dementia-assessment-management-support.pdf",
+      "locator": "PDF p. 29",
+      "firstSix": "1.7.12 Do not routinely offer antidepressants",
+      "sha256": "ed826742ddec0ce42e0ad3130ee6d29fbcfc656e7425d30abb8ba3a433296887"
+    },
+    "question/mcq-17f3488247c30640591d893f/trap@3fb0a2261476f09a59a79b5ecee5300e8617ec3594fc6ad41af2c4231ad7c17d": {
+      "source": "guidelines/NICE-NG97-2018-dementia-assessment-management-support.pdf",
+      "locator": "PDF p. 29",
+      "firstSix": "1.7.12 Do not routinely offer antidepressants",
+      "sha256": "ed826742ddec0ce42e0ad3130ee6d29fbcfc656e7425d30abb8ba3a433296887"
+    },
+    "question/mcq-1943e9855f21858f55a7695f/opening@36fe9c48e0d67397a848e6a2cd94aabaf87b8745f3ab7f2c07621515982d336b": {
+      "source": "guidelines/PMC11351064-CANMAT-depression-fulltext.html",
+      "locator": "section: Q.5.b. What are Operational Definitions for Improvement, Response, and Remission?",
+      "firstSix": "For example a total score of",
+      "sha256": "7d761752baafa244df6ebd55e14ba46734cb590e81bdf57e25ae0ea7cf471616"
+    },
+    "question/mcq-1943e9855f21858f55a7695f/opening@6bc98bca6c1c3c7c522bc9212b89b790c8e2ca0cc6c8aa75f07b3577f793eeb8": {
+      "source": "guidelines/PMC11351064-CANMAT-depression-fulltext.html",
+      "locator": "section: Q.7.a. What Contributes to a Poor Response to Treatment?",
+      "firstSix": "For example undiagnosed sleep apnea may",
+      "sha256": "c5ad4cc9c6aec2ca9da0c268c4c61c15477726da67b6b8bf5dfe48b1e8b10f9d"
+    },
+    "question/mcq-1943e9855f21858f55a7695f/option/0@dc107b4c9ce1cc28557469c0b4f19a0aad47d9e005e04fa50f0798c3d5af36b7": {
+      "source": "guidelines/PMC11351064-CANMAT-depression-fulltext.html",
+      "locator": "section: Q.7.e. What are the Benefits and Drawbacks of Adding an Adjunctive Medication?",
+      "firstSix": "These benefits are especially helpful when",
+      "sha256": "2e9468e23b7b9936bea6d56c7ecb7f1279d1cc453b7d8e5751e415f26b3871b6"
+    },
+    "question/mcq-1943e9855f21858f55a7695f/option/1@2ea8e828f693ac7d70e79f09914e9aaac18dc33de29c9024191d223a04127539": {
+      "source": "guidelines/NICE-NG222-2022-depression-in-adults-full-recommendations.html",
+      "locator": "section: 1.9.2",
+      "firstSix": "If a person's depression has not",
+      "sha256": "4cbac53d30c6f9b40978e9ee5b2da4309cd425420f6256acfc771e92472d3aea"
+    },
+    "question/mcq-1943e9855f21858f55a7695f/option/2@b27f3a9644f61b9b99b95341d72b719503cec6f653c49c3242efb84a218244be": {
+      "source": "Hazzard 8e",
+      "locator": "p. 646",
+      "firstSix": "Clinical Presentation The major symptoms of",
+      "sha256": "6d50f223ea0fa75d2e47fa9bb2b6663351a7784e094e2660e10ac245874cb47b"
+    },
+    "question/mcq-1943e9855f21858f55a7695f/option/2@f8f559ee79659afb720726228bc1db786e5ae981659fd70aca27bd8773710761": {
+      "source": "guidelines/PMC11351064-CANMAT-depression-fulltext.html",
+      "locator": "section: Q.7.a. What Contributes to a Poor Response to Treatment?",
+      "firstSix": "For example undiagnosed sleep apnea may",
+      "sha256": "c5ad4cc9c6aec2ca9da0c268c4c61c15477726da67b6b8bf5dfe48b1e8b10f9d"
+    },
+    "question/mcq-1943e9855f21858f55a7695f/option/3@5e9e7198fdd5412f9fcb27aee052d7cfe1bfb1af470a55f13261f92c70603a40": {
+      "source": "guidelines/PMC11351064-CANMAT-depression-fulltext.html",
+      "locator": "section: Q.5.b. What are Operational Definitions for Improvement, Response, and Remission?",
+      "firstSix": "For example a total score of",
+      "sha256": "7d761752baafa244df6ebd55e14ba46734cb590e81bdf57e25ae0ea7cf471616"
+    },
+    "question/mcq-1943e9855f21858f55a7695f/trap@e16ecd856ce71e418e9c69d55b7240e15dfa0a2345673be62996f05145903bd7": {
+      "source": "guidelines/PMC11351064-CANMAT-depression-fulltext.html",
+      "locator": "section: Q.7.a. What Contributes to a Poor Response to Treatment?",
+      "firstSix": "For example undiagnosed sleep apnea may",
+      "sha256": "c5ad4cc9c6aec2ca9da0c268c4c61c15477726da67b6b8bf5dfe48b1e8b10f9d"
+    },
     "question/mcq-19cb2ed05f8aa844824c810d/opening@2ae1122b2c29d38e547c0dc7099fc32aca46e2815cf0a9280f096523932b0ee7": {
       "source": "Hazzard 8e",
       "locator": "p. 992",
@@ -83490,6 +83130,42 @@
       "firstSix": "In addition expansion of the inferior",
       "sha256": "8eb17ed0b672ef6bb3bd7a7bc4da93d83ee7c095cb0438f9c26acef7e024ab6e"
     },
+    "question/mcq-1b9831890d95d3849fa8e62e/opening@30f8e24f7841d0e7d34986bd38429b7f7fffd935d5c7c109b7c5ee4bbd8da404": {
+      "source": "guidelines/PMC11403384-WHS-pressure-ulcer-guidelines-2023-update-fulltext.xml",
+      "locator": "section: PALLIATIVE WOUND CARE FOR SERIOUSLY ILL PATIENTS WITH PRESSURE ULCERS",
+      "firstSix": "These include providing education to the",
+      "sha256": "9ac81883179ce3602a4b5e4918a9ed5add696cd5428471971b1c73e0edbe9e44"
+    },
+    "question/mcq-1b9831890d95d3849fa8e62e/option/0@ff0d2f7bd17ac07c4ac691ab12eed9a5818902bd61094c3f40d59bd4877b10d7": {
+      "source": "Hazzard 8e",
+      "locator": "p. 697",
+      "firstSix": "Use of hydrogels hydrocolloids alginates polymeric",
+      "sha256": "c8ddeb781cafea25f7ae8e238bf3419c5df4a47f7afad51ef314bdea32dd2467"
+    },
+    "question/mcq-1b9831890d95d3849fa8e62e/option/1@7773086276273f3b3ba60784a83434a90817f0ad805a8dba59cce77c600f473f": {
+      "source": "guidelines/PMC11403384-WHS-pressure-ulcer-guidelines-2023-update-fulltext.xml",
+      "locator": "section: PALLIATIVE WOUND CARE FOR SERIOUSLY ILL PATIENTS WITH PRESSURE ULCERS",
+      "firstSix": "These include providing education to the",
+      "sha256": "9ac81883179ce3602a4b5e4918a9ed5add696cd5428471971b1c73e0edbe9e44"
+    },
+    "question/mcq-1b9831890d95d3849fa8e62e/option/2@859bee32dedab30710aba396b26c7960766d054e40d908276431f0fbf8dc5cd8": {
+      "source": "Hazzard 8e",
+      "locator": "p. 697",
+      "firstSix": "Pharmacologic strategies for severe wound pain",
+      "sha256": "9bd6c6b3bfddc48eae0a1c0632831106876bc64be6974c6e088723952b598e81"
+    },
+    "question/mcq-1b9831890d95d3849fa8e62e/option/3@6c3449758b9bb543c179d4d29e80b53d1ac4e2ba3ab9f3a1185e3131b277c3e3": {
+      "source": "guidelines/PMC11403384-WHS-pressure-ulcer-guidelines-2023-update-fulltext.xml",
+      "locator": "section: PALLIATIVE WOUND CARE FOR SERIOUSLY ILL PATIENTS WITH PRESSURE ULCERS",
+      "firstSix": "Wound quality of life studies suggest",
+      "sha256": "3a4091479b71af12cb01b739125b50220cc8835566f05fef0af5d5b1f0b01fbf"
+    },
+    "question/mcq-1b9831890d95d3849fa8e62e/trap@3aee8719d5b2b217180f872413c19c4c75ade1aa6391ccf82384a92c31c7a8a5": {
+      "source": "Hazzard 8e",
+      "locator": "p. 697",
+      "firstSix": "Use of hydrogels hydrocolloids alginates polymeric",
+      "sha256": "c8ddeb781cafea25f7ae8e238bf3419c5df4a47f7afad51ef314bdea32dd2467"
+    },
     "question/mcq-1d1ea32a6be6d6098dc8893f/opening@00191ca74e38529263b967f3e72683479df2caf166a39ef22e5fa49cd3d90684": {
       "source": "guidelines/PMC11403384-WHS-pressure-ulcer-guidelines-2023-update-fulltext.xml",
       "locator": "section: Guideline 1.8:",
@@ -83579,6 +83255,54 @@
       "locator": "section: SURGICAL TREATMENT",
       "firstSix": "Level III no change Principle Tissue",
       "sha256": "8ca8fb59e758224d6110d1b2fd11098a2b786fe1a85a146cc69a23877a3347ef"
+    },
+    "question/mcq-1e2a01386401e5c12b7b51af/opening@0ed07309ecafc8b34e0be3c78e6d4f7625c0487839dd878fea66abccbaed2436": {
+      "source": "guidelines/NICE-NG222-2022-depression-in-adults-full-recommendations.html",
+      "locator": "section: 1.4.28",
+      "firstSix": "Determine the dose of lithium according",
+      "sha256": "2ce677135566c015766eede318aa6e5d72ae447bd3d590037973aeedc80356cd"
+    },
+    "question/mcq-1e2a01386401e5c12b7b51af/opening@c751d2a19fcf5880baa287f09bef8c70868f6cffa164dffef887e5ea7980abdf": {
+      "source": "guidelines/FDA-label-lithium-carbonate-AmericanHealthPackaging-2026-openFDA.json",
+      "locator": "section: warnings_and_cautions",
+      "firstSix": "Some patients abnormally sensitive to lithium",
+      "sha256": "ffad56d550ec71e87a0123d3d5ba6403f13a1d83e062b5ac9b4d4e4b74e21b74"
+    },
+    "question/mcq-1e2a01386401e5c12b7b51af/option/0@4088f74ae5c494b07bdc407fa792beacbb815b64934dbab18043301dd484799e": {
+      "source": "guidelines/FDA-label-lithium-carbonate-AmericanHealthPackaging-2026-openFDA.json",
+      "locator": "section: warnings_and_cautions",
+      "firstSix": "Neurological signs of lithium toxicity range",
+      "sha256": "42513158e74e44b8c27f56ff08f9cbd3a8eaaaeb149c40d3b31fe038274ae88c"
+    },
+    "question/mcq-1e2a01386401e5c12b7b51af/option/1@40a5142996e0041f1ba504b13e9503c8cd05664a7a1e0426ebaaa246f05f5be9": {
+      "source": "guidelines/FDA-label-lithium-carbonate-AmericanHealthPackaging-2026-openFDA.json",
+      "locator": "section: warnings_and_cautions",
+      "firstSix": "Acute ingestion Impaired renal function Volume",
+      "sha256": "9c6d2e25b610b4c72da10bbdf2b4488d6f6491ad0b5194b895bab61eca1c35e7"
+    },
+    "question/mcq-1e2a01386401e5c12b7b51af/option/2@eb215997491202730b40bf6cab9440a327345638520dcff3306d4c45d3069d86": {
+      "source": "guidelines/NICE-NG222-2022-depression-in-adults-full-recommendations.html",
+      "locator": "section: 1.4.28",
+      "firstSix": "Determine the dose of lithium according",
+      "sha256": "2ce677135566c015766eede318aa6e5d72ae447bd3d590037973aeedc80356cd"
+    },
+    "question/mcq-1e2a01386401e5c12b7b51af/option/3@0a67b20b9063504d3cb771b85e3436781c698f3f347c1d36f398f1b5833e42a3": {
+      "source": "guidelines/NICE-NG222-2022-depression-in-adults-full-recommendations.html",
+      "locator": "section: 1.4.28",
+      "firstSix": "Determine the dose of lithium according",
+      "sha256": "2ce677135566c015766eede318aa6e5d72ae447bd3d590037973aeedc80356cd"
+    },
+    "question/mcq-1e2a01386401e5c12b7b51af/option/3@470c8a4bc36cfe683474e84bf6b16817aae362e6d6e4b5de849628d4cb361e26": {
+      "source": "guidelines/FDA-label-lithium-carbonate-AmericanHealthPackaging-2026-openFDA.json",
+      "locator": "section: warnings_and_cautions",
+      "firstSix": "If symptoms occur decrease dosage or",
+      "sha256": "c0c27bd8db5101d14777afdbd1703e3d2c332b0f3176bce950b4fa0212511ab5"
+    },
+    "question/mcq-1e2a01386401e5c12b7b51af/trap@581c517164b4a579376cb5ea43c84e9081091724fde60e8cde7eb456ffa377ac": {
+      "source": "guidelines/FDA-label-lithium-carbonate-AmericanHealthPackaging-2026-openFDA.json",
+      "locator": "section: warnings_and_cautions",
+      "firstSix": "Some patients abnormally sensitive to lithium",
+      "sha256": "ffad56d550ec71e87a0123d3d5ba6403f13a1d83e062b5ac9b4d4e4b74e21b74"
     },
     "question/mcq-1e2f660a8f24dc47da64bfb1/opening@9decaa40ff9a7bfe5d7f95d02dc8f474100c76acabcb38498e54c4a3a71084a1": {
       "source": "Hazzard 8e",
@@ -84090,6 +83814,48 @@
       "firstSix": "This method of debridement should be",
       "sha256": "c0098bbe40aaea0bf137509df61e9a8aa6efa7d9ab189354e8500fca9365de5d"
     },
+    "question/mcq-2430b0cf4ece4ecc88cf9ca8/opening@b310d6b9136e7a51ab72f4b75edb024540737b22067fdb38999484f55f9604b0": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1018",
+      "firstSix": "However the quality of their social",
+      "sha256": "2d8261d05549c547511093208d18a3e036fc0c2f5ebe7edae648f90fb354d16f"
+    },
+    "question/mcq-2430b0cf4ece4ecc88cf9ca8/opening@c60682b1ec9a6b4da74717400ae0a94b64087b5d0fde01f12aae928a2c8dd066": {
+      "source": "guidelines/PMC11351064-CANMAT-depression-fulltext.html",
+      "locator": "section: Table 2.3.",
+      "firstSix": "Engage with social and community supports",
+      "sha256": "6999bd3bbd0f280c44315425fd96e60dff5e6a6b3dedcd82ac6397558f6d77a1"
+    },
+    "question/mcq-2430b0cf4ece4ecc88cf9ca8/option/0@c629a103e4de86bf074df4a53bbb9e0eb1a274a515d8f82c5226ed3d21fd0082": {
+      "source": "guidelines/PMC11351064-CANMAT-depression-fulltext.html",
+      "locator": "section: Table 2.3.",
+      "firstSix": "Engage with social and community supports",
+      "sha256": "6999bd3bbd0f280c44315425fd96e60dff5e6a6b3dedcd82ac6397558f6d77a1"
+    },
+    "question/mcq-2430b0cf4ece4ecc88cf9ca8/option/1@7ba1715c1ae0301452f5596d2d43a5870d6f827d0f6e3169eab39a50c5ef3a1c": {
+      "source": "guidelines/PMC11351064-CANMAT-depression-fulltext.html",
+      "locator": "section: Table 2.3.",
+      "firstSix": "Enable distraction and connect with people",
+      "sha256": "da27c464d2d3dbd71111fb3d990133746a65db7cee744ce16f634c08e77ba4bd"
+    },
+    "question/mcq-2430b0cf4ece4ecc88cf9ca8/option/2@58d54c6e464155d66c93ed831c6d6869938f1721eebac6d79197ec5bb9d4a867": {
+      "source": "guidelines/PMC11351064-CANMAT-depression-fulltext.html",
+      "locator": "section: Table 2.3.",
+      "firstSix": "Identify professional contacts e.g crisis lines",
+      "sha256": "89789ea37994460e189bd0eb6fce9a7c1335b48a75b8b8580d863ac7d0090fdf"
+    },
+    "question/mcq-2430b0cf4ece4ecc88cf9ca8/option/3@2ad741339bd543d11812915f6b0bedf2b097b6fad21f5bf8dd8dc19c890e289f": {
+      "source": "guidelines/PMC11351064-CANMAT-depression-fulltext.html",
+      "locator": "section: Table 2.3.",
+      "firstSix": "Enlist personalized coping strategies e.g self-management",
+      "sha256": "cfd1db95be0f5e248b243ed5f44cfc22de4c31cb329c7cee7ce466a5637c2c3c"
+    },
+    "question/mcq-2430b0cf4ece4ecc88cf9ca8/trap@63ba283f367f719d747a3a17eb67cc1f96d0e420e9e0f5c01882f076ef4002ff": {
+      "source": "guidelines/PMC11351064-CANMAT-depression-fulltext.html",
+      "locator": "section: Table 2.3.",
+      "firstSix": "Enable distraction and connect with people",
+      "sha256": "da27c464d2d3dbd71111fb3d990133746a65db7cee744ce16f634c08e77ba4bd"
+    },
     "question/mcq-252987fa80b3a45ea037b3f0/opening@01d9dd3668d72d287f611bab65acc7854ef4bf618006777fc1d1b469ad1f5d86": {
       "source": "guidelines/PMC11561004-PD-motor-guideline-2024-fulltext.xml",
       "locator": "section: How effective are intermittent apomorphine administrations compared to standard levodopa in the treatment of PD patients with fluctuations?",
@@ -84137,6 +83903,48 @@
       "locator": "p. 943",
       "firstSix": "A version of carbidopa/levodopa that dissolves",
       "sha256": "699869974e1153a1a6c41bf525d5194d980f83fa346f84f4317416274139e716"
+    },
+    "question/mcq-255b168ea98665c25979872a/opening@40c995c54df0680aafaa18952a30221fa86eace7a7ce68aae7f1f41e5cc244c9": {
+      "source": "guidelines/PMC11351064-CANMAT-depression-fulltext.html",
+      "locator": "section: Table 8.1.",
+      "firstSix": "Given this limited evidence the choice",
+      "sha256": "3b4d31f9178c2657c57a08d105ae7a8ad51ce725aa02ee5db01def999c18c886"
+    },
+    "question/mcq-255b168ea98665c25979872a/opening@c76abd185ec6daf98dc96f05dbc20db0dd448ff9baa79c3e46b75fbd9c597633": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1014",
+      "firstSix": "Unfortunately the beneficial effects tend to",
+      "sha256": "5248134234c97831b9f4044bba4ee4fecdf003be866e4fd6b8b53726e33f88e3"
+    },
+    "question/mcq-255b168ea98665c25979872a/option/0@be21c3dd7a1ee43f134340c2dc5b19432dc30b0e74cf8aed4b14803ef5fdc434": {
+      "source": "guidelines/PMC11351064-CANMAT-depression-fulltext.html",
+      "locator": "section: Table 8.1.",
+      "firstSix": "Given this limited evidence the choice",
+      "sha256": "3b4d31f9178c2657c57a08d105ae7a8ad51ce725aa02ee5db01def999c18c886"
+    },
+    "question/mcq-255b168ea98665c25979872a/option/1@32a336c2d5c4f28d29c9a99969f8d46a78bfa9ff1ede2d450e3ab59ef094cc0d": {
+      "source": "guidelines/PMC11351064-CANMAT-depression-fulltext.html",
+      "locator": "section: Table 8.1.",
+      "firstSix": "Continuation ECT administered at increasing intervals",
+      "sha256": "16ed08a1c88ca14bb250b69c591aa0bfc105edfb2aea08a120b2e57e84f0596b"
+    },
+    "question/mcq-255b168ea98665c25979872a/option/2@891aadd69ed2582cf763aab8d8ad35a5afa7500ad293f3addca72d9238355351": {
+      "source": "guidelines/PMC11351064-CANMAT-depression-fulltext.html",
+      "locator": "section: Table 8.1.",
+      "firstSix": "Lithium when combined with either nortriptyline",
+      "sha256": "ecb61646106e1e81994629161993c6e1a55741b349c7ef3980f08cb6ffe2ce3b"
+    },
+    "question/mcq-255b168ea98665c25979872a/option/3@60a415e837bce3c0f7a6b65b2d5cd8b8fce47e9d1fe127e5c07188ad5d06f6cd": {
+      "source": "guidelines/PMC11351064-CANMAT-depression-fulltext.html",
+      "locator": "section: Table 8.1.",
+      "firstSix": "Given the high recurrence rate a",
+      "sha256": "7fe997db8af04a9a28a60121b5f3dddcc7fc5faaf83c9c00f2431cb0cd9da605"
+    },
+    "question/mcq-255b168ea98665c25979872a/trap@d69e02ec9c27b54bee10945a07a10e68dd5bbbe31a58294bc22e5188c81a2659": {
+      "source": "guidelines/PMC11351064-CANMAT-depression-fulltext.html",
+      "locator": "section: Table 8.1.",
+      "firstSix": "Lithium when combined with either nortriptyline",
+      "sha256": "ecb61646106e1e81994629161993c6e1a55741b349c7ef3980f08cb6ffe2ce3b"
     },
     "question/mcq-27e316127dcfe899105c52d9/opening@385813f14d28d26eecb68aa4cd23c8dd6cc796b099a9ab356cc9ae5f51935171": {
       "source": "guidelines/PMC9120398-Turner-2022-PractNeurol-Gold-Coast-ALS-criteria-Box1-fulltext.html",
@@ -84305,6 +84113,54 @@
       "locator": "p. 256",
       "firstSix": "Actively engage the patient in care",
       "sha256": "684ca39bf21c32d6a189d031e1f87ed159b6752e3e88da7efeabfb2192008fdf"
+    },
+    "question/mcq-297cd16d5eed4803566dd525/opening@6d7c660edde5e46aca5db95b9f934d618c40550e2ef32664aca0bf66292e76ed": {
+      "source": "Hazzard 8e",
+      "locator": "p. 692",
+      "firstSix": "Additional fluids may be needed for",
+      "sha256": "9fd05c8240a6c332f16aebf38cfd59cc0f1021d77e5a655e0f721a8bdf5e980a"
+    },
+    "question/mcq-297cd16d5eed4803566dd525/opening@b1c92871383e89c487c63ef89e570312366bca194482d5820a8edbc5df609423": {
+      "source": "Hazzard 8e",
+      "locator": "p. 692",
+      "firstSix": "Additional fluids may be needed for",
+      "sha256": "9fd05c8240a6c332f16aebf38cfd59cc0f1021d77e5a655e0f721a8bdf5e980a"
+    },
+    "question/mcq-297cd16d5eed4803566dd525/option/0@e169fd5e791de3a33cf8824c951f643972a83595e2510224fdae7a9c0220a510": {
+      "source": "Hazzard 8e",
+      "locator": "p. 692",
+      "firstSix": "Providing 30 to 35 kcal/kg of",
+      "sha256": "950116a40dd8a7228e559f0509cece04030615de3edb46f1736ec3897251b74a"
+    },
+    "question/mcq-297cd16d5eed4803566dd525/option/1@5ecda5d4ea76decc687b724246c9faa955dde82d9e46025321658bde0e658d71": {
+      "source": "Hazzard 8e",
+      "locator": "p. 692",
+      "firstSix": "Providing 30 to 35 kcal/kg of",
+      "sha256": "950116a40dd8a7228e559f0509cece04030615de3edb46f1736ec3897251b74a"
+    },
+    "question/mcq-297cd16d5eed4803566dd525/option/2@569638d35c386ebe2ddfcb06a23bde43e42d49ecec024b59d6b2587919c076c6": {
+      "source": "Hazzard 8e",
+      "locator": "p. 692",
+      "firstSix": "No evidence exists for use of",
+      "sha256": "46b9c7c9bc422e8a0616f5ef8a511ac270b28831b26c8d8eed060d72c28d2967"
+    },
+    "question/mcq-297cd16d5eed4803566dd525/option/3@4f54220f4d81f17eb049aacb75d0bf45229a77264ac9ce90a3136bda526b3dc8": {
+      "source": "Hazzard 8e",
+      "locator": "p. 692",
+      "firstSix": "Free water will need to be",
+      "sha256": "b815b2b3fe25050f25b7b51fe7bed9676fe953a0fd33a64a84c9283bee130d8c"
+    },
+    "question/mcq-297cd16d5eed4803566dd525/option/3@706621add120d8b9cdf9c4f2b9c38ec3f1542ee95b68249c86e5bb29d0424edf": {
+      "source": "Hazzard 8e",
+      "locator": "p. 692",
+      "firstSix": "Additional fluids may be needed for",
+      "sha256": "9fd05c8240a6c332f16aebf38cfd59cc0f1021d77e5a655e0f721a8bdf5e980a"
+    },
+    "question/mcq-297cd16d5eed4803566dd525/trap@2ae0c90c55939f655004a9d2b2cacb7f3b6802315bf4786db18eab75529d2840": {
+      "source": "Hazzard 8e",
+      "locator": "p. 692",
+      "firstSix": "Providing 30 to 35 kcal/kg of",
+      "sha256": "950116a40dd8a7228e559f0509cece04030615de3edb46f1736ec3897251b74a"
     },
     "question/mcq-2ae48a5cfa3e3bd8c750803a/opening@08781d80e6135ce104f70135788a9763467ba8ffe4cee629ffa58b179a8da782": {
       "source": "Hazzard 8e",
@@ -84624,6 +84480,48 @@
       "firstSix": "These motor complications also referred to",
       "sha256": "028a530f6f9b4343907c9f325a4bd9b52e80b23892e31321670e5890404f4c6c"
     },
+    "question/mcq-2c97cfa8e17ba9d561302b60/opening@912ac61b266a2b9453d467f3f2d6c62a0cf18c1a481885d0f0dd894b3409992c": {
+      "source": "guidelines/PMC11403384-WHS-pressure-ulcer-guidelines-2023-update-fulltext.xml",
+      "locator": "section: PALLIATIVE WOUND CARE FOR SERIOUSLY ILL PATIENTS WITH PRESSURE ULCERS",
+      "firstSix": "Under-nutrition is often due to frequent",
+      "sha256": "8549ca6eae880feb6d9e1515659a94d37c1c665392e6c2f7a0aed7646c46b5a1"
+    },
+    "question/mcq-2c97cfa8e17ba9d561302b60/opening@d256c186a1e5c7d94df4d9f5511aca583796890ca50e728b09ffc66c66eb3ce9": {
+      "source": "guidelines/PMC11403384-WHS-pressure-ulcer-guidelines-2023-update-fulltext.xml",
+      "locator": "section: PALLIATIVE WOUND CARE FOR SERIOUSLY ILL PATIENTS WITH PRESSURE ULCERS",
+      "firstSix": "LIT REV NutritionGuideline 8.6 For pressure",
+      "sha256": "d05c0b8a67f27c3c39f35922cd3906f4ce70d3c45a8509f606ebf9e9928d4ad5"
+    },
+    "question/mcq-2c97cfa8e17ba9d561302b60/option/0@acdc3864b5c8acc3cd83b920163b05e389be0c77381541db9e69176371541d56": {
+      "source": "Hazzard 8e",
+      "locator": "p. 692",
+      "firstSix": "Providing 30 to 35 kcal/kg of",
+      "sha256": "950116a40dd8a7228e559f0509cece04030615de3edb46f1736ec3897251b74a"
+    },
+    "question/mcq-2c97cfa8e17ba9d561302b60/option/1@9461dd4335c3e4d8c7eff88dd020ced97339e30e29ce6ece16a64cdc65556552": {
+      "source": "Hazzard 8e",
+      "locator": "p. 692",
+      "firstSix": "Providing 30 to 35 kcal/kg of",
+      "sha256": "950116a40dd8a7228e559f0509cece04030615de3edb46f1736ec3897251b74a"
+    },
+    "question/mcq-2c97cfa8e17ba9d561302b60/option/2@48a24342531f1e1e33172c35b847fd4ecb16cffdaed9d7a620afaa3b29861842": {
+      "source": "guidelines/PMC11403384-WHS-pressure-ulcer-guidelines-2023-update-fulltext.xml",
+      "locator": "section: PALLIATIVE WOUND CARE FOR SERIOUSLY ILL PATIENTS WITH PRESSURE ULCERS",
+      "firstSix": "Under-nutrition is often due to frequent",
+      "sha256": "8549ca6eae880feb6d9e1515659a94d37c1c665392e6c2f7a0aed7646c46b5a1"
+    },
+    "question/mcq-2c97cfa8e17ba9d561302b60/option/3@651e8f66ac532304c3632df2efc32b71a1bb08d3240404af8c64befb14c9bcda": {
+      "source": "guidelines/PMC11403384-WHS-pressure-ulcer-guidelines-2023-update-fulltext.xml",
+      "locator": "section: NUTRITION",
+      "firstSix": "These markers are not very effective",
+      "sha256": "52a75d26068583b26b978819a2bbaeb03f743e5dcc3b1e48d0c82744e1ce02a7"
+    },
+    "question/mcq-2c97cfa8e17ba9d561302b60/trap@10120e3ba9d4d76f9975444353bfa4c4e2888a6f244d79338646c909b646e21a": {
+      "source": "Hazzard 8e",
+      "locator": "p. 692",
+      "firstSix": "Providing 30 to 35 kcal/kg of",
+      "sha256": "950116a40dd8a7228e559f0509cece04030615de3edb46f1736ec3897251b74a"
+    },
     "question/mcq-2cf18541fcb297397971b37a/opening@2ac645252186eaea7bc5689034a9f15407984719843e5520acd69c5fd7b6b210": {
       "source": "Hazzard 8e",
       "locator": "p. 913",
@@ -84785,6 +84683,84 @@
       "locator": "PDF p. 13",
       "firstSix": "Clarifier Clinical expertise N/A R11 Prevention",
       "sha256": "2cfca71354d98cef2d6b4ddce001d5b4603c2b88a38c4256f0c2aa383e3de457"
+    },
+    "question/mcq-318700fbbbe8272f4f342004/opening@816425820ff9079c824460555001bc9d77f0ad4f676a8abfdc01f61e530cb61f": {
+      "source": "guidelines/PMC11351064-CANMAT-depression-fulltext.html",
+      "locator": "section: Q.6.d. How Should Antidepressant Treatment be Discontinued?",
+      "firstSix": "These emergent symptoms generally occur within",
+      "sha256": "775e849c858c865a76e86e9a1943216d1a2325d20f2b1aee4272794e727ff1ef"
+    },
+    "question/mcq-318700fbbbe8272f4f342004/opening@bd7014ce542f974bcc0ad2b63d88f6098c449e97cc6bd8134e1a041c7f77acfa": {
+      "source": "guidelines/NICE-NG222-2022-depression-in-adults-full-recommendations.html",
+      "locator": "section: 1.4.21",
+      "firstSix": "If a person has more severe",
+      "sha256": "ba656b21b21e8dc3565dc0f67510af80a2d64d26ca45cb3ea161386243938d00"
+    },
+    "question/mcq-318700fbbbe8272f4f342004/option/0@a1ed7417718fe8be4a001eb219f03bdb15a6785e2db733289a91cf656d569c84": {
+      "source": "guidelines/NICE-NG222-2022-depression-in-adults-full-recommendations.html",
+      "locator": "section: 1.4.20",
+      "firstSix": "If a person has mild withdrawal",
+      "sha256": "58d4254753db577a4add03588ec61d07d3be95e5b7464011a4e7c1aeafe5ca80"
+    },
+    "question/mcq-318700fbbbe8272f4f342004/option/1@e98eb370a5977e020bf5c84a80ca26fd8cdf866eaba0192878f3967ad48fa7f4": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1016",
+      "firstSix": "If withdrawal symptoms happen even with",
+      "sha256": "561777fd4f2450aacb82bf77ec36893808a38ea13c042456adadc8dc93e69e11"
+    },
+    "question/mcq-318700fbbbe8272f4f342004/option/2@d86ae9c4354d385deee6f7a7fa8b58a35041906d95d4de4c1dac07dbe4e8c602": {
+      "source": "guidelines/NICE-NG222-2022-depression-in-adults-full-recommendations.html",
+      "locator": "section: 1.4.19",
+      "firstSix": "Explain that these symptoms are common",
+      "sha256": "71d68c87e02565ae1794d6b00441abfe4edcbdcee7bb82bf5802a49ef2070a52"
+    },
+    "question/mcq-318700fbbbe8272f4f342004/option/3@4055750eb52aed284590cfd15822821398c174ff192d11b999a860c86871a5fe": {
+      "source": "guidelines/NICE-NG222-2022-depression-in-adults-full-recommendations.html",
+      "locator": "section: 1.4.21",
+      "firstSix": "If a person has more severe",
+      "sha256": "ba656b21b21e8dc3565dc0f67510af80a2d64d26ca45cb3ea161386243938d00"
+    },
+    "question/mcq-318700fbbbe8272f4f342004/trap@dea0fec2e6f5084fbc12ca8689bbfe63c37438a6e2dfdbe961ac1c268bac4129": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1016",
+      "firstSix": "If withdrawal symptoms happen even with",
+      "sha256": "561777fd4f2450aacb82bf77ec36893808a38ea13c042456adadc8dc93e69e11"
+    },
+    "question/mcq-32dcdaa3fb20b8370e0e5930/opening@4e99ed67e9d56a9aeb936bd985c16fb91f5547aca9765d43625dcea754be3513": {
+      "source": "guidelines/PMC11351064-CANMAT-depression-fulltext.html",
+      "locator": "section: Table 8.1.",
+      "firstSix": "Nevertheless some patients report significant and",
+      "sha256": "793d0752dda0ea674c84bb9e4368945cb364ba699cfb0ff99265d3a435532fd6"
+    },
+    "question/mcq-32dcdaa3fb20b8370e0e5930/option/0@b7c95c472e4d60ce4425af661f80a4b25e55d2a9a557de1b6502f1a65357baa8": {
+      "source": "guidelines/PMC11351064-CANMAT-depression-fulltext.html",
+      "locator": "section: Table 8.1.",
+      "firstSix": "Nevertheless some patients report significant and",
+      "sha256": "793d0752dda0ea674c84bb9e4368945cb364ba699cfb0ff99265d3a435532fd6"
+    },
+    "question/mcq-32dcdaa3fb20b8370e0e5930/option/1@6faa19a79d8968db61280a138f7ecf016113e3d4ae85c709c82fc5141d1aa9b9": {
+      "source": "guidelines/PMC11351064-CANMAT-depression-fulltext.html",
+      "locator": "section: Table 8.1.",
+      "firstSix": "Cognitive effects experienced immediately following an",
+      "sha256": "e0f50f96f1eb4a5cc934542e27a5f8db238b7f7db93890d600e970360d6be03c"
+    },
+    "question/mcq-32dcdaa3fb20b8370e0e5930/option/2@c25621f78f487ea8c7fdee85c6d4b26a9df6d962dab8c58e3bed4687d2d7a38a": {
+      "source": "guidelines/PMC11351064-CANMAT-depression-fulltext.html",
+      "locator": "section: Table 8.1.",
+      "firstSix": "Of note is that subjective cognitive",
+      "sha256": "1b8dddbcb71f53f7a7762df5f605c2918c01074e8a4171cdcb6ce9e071e4b4b2"
+    },
+    "question/mcq-32dcdaa3fb20b8370e0e5930/option/3@1c99831884b0e3e8077a8bf43053e00910cc4872fdbe7ae623e1c0b8914f1532": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1014",
+      "firstSix": "Short-term memory loss almost always resolves",
+      "sha256": "b8a6e4df4d7e78abe6c276931ab7b79f1ac177818ff2ffc6e1f61feeba9ea106"
+    },
+    "question/mcq-32dcdaa3fb20b8370e0e5930/trap@9ceae8d827acf8a4ca36fe945f6379ac0236ae6965bab1a1513279d53d3689af": {
+      "source": "guidelines/PMC11351064-CANMAT-depression-fulltext.html",
+      "locator": "section: Table 8.1.",
+      "firstSix": "Cognitive effects experienced immediately following an",
+      "sha256": "e0f50f96f1eb4a5cc934542e27a5f8db238b7f7db93890d600e970360d6be03c"
     },
     "question/mcq-32e48af2b1b5a85f6a938c78/opening@cfe6fb9947d4bbf44ba18fd97bb6f8b1eb1128a365ab71a77d9197722e028df4": {
       "source": "guidelines/IPIG-4th-ed-web-Seating-section.html",
@@ -85146,6 +85122,48 @@
       "firstSix": "Stage 2 Transitional decline mild detectable",
       "sha256": "3102699b860422ddc0b351464b8fc07a9df8eefc3a80945619441bcbea4dd6b7"
     },
+    "question/mcq-374521537c9b1f32761af379/opening@942e8e6260b627dd0406babbe8293b3a3658ed06f5754cf4976c164b7a338b83": {
+      "source": "guidelines/PMC11403384-WHS-pressure-ulcer-guidelines-2023-update-fulltext.xml",
+      "locator": "section: NUTRITION",
+      "firstSix": "These markers are not very effective",
+      "sha256": "52a75d26068583b26b978819a2bbaeb03f743e5dcc3b1e48d0c82744e1ce02a7"
+    },
+    "question/mcq-374521537c9b1f32761af379/opening@bf32cc844b2774ac2f7249f217888f9f37c90e3362b1c5d88dffca75a0bff538": {
+      "source": "guidelines/PMC11403384-WHS-pressure-ulcer-guidelines-2023-update-fulltext.xml",
+      "locator": "section: NUTRITION",
+      "firstSix": "The Academy of Nutrition and Dietetics",
+      "sha256": "517e4d3c8d6394d557f0ad12129d3ea037c27b373b3cc6a9092528d94d88024d"
+    },
+    "question/mcq-374521537c9b1f32761af379/option/0@987e1649c072adfb503e563773d880d7dfe367c1f5ea94dc794a22c08f5d2f3a": {
+      "source": "guidelines/PMC11403384-WHS-pressure-ulcer-guidelines-2023-update-fulltext.xml",
+      "locator": "section: NUTRITION",
+      "firstSix": "Assess body weight regularly and when",
+      "sha256": "ffbe497b17191110f6c8e18338789996a4371d90798c42fa88b96813ee66b69f"
+    },
+    "question/mcq-374521537c9b1f32761af379/option/1@0e7a012b8e3d7cda530eabf52ee663d8e0a028df5346563d80db9e8d4de565a9": {
+      "source": "guidelines/PMC11403384-WHS-pressure-ulcer-guidelines-2023-update-fulltext.xml",
+      "locator": "section: NUTRITION",
+      "firstSix": "The Academy of Nutrition and Dietetics",
+      "sha256": "517e4d3c8d6394d557f0ad12129d3ea037c27b373b3cc6a9092528d94d88024d"
+    },
+    "question/mcq-374521537c9b1f32761af379/option/2@7eafe9bd09713efd4f1deff716e7afefde3585d1dd9f9efdd0b74bf9694fc540": {
+      "source": "Hazzard 8e",
+      "locator": "p. 685",
+      "firstSix": "However these laboratory values should not",
+      "sha256": "6ad49547ebd089661ec5001af3c68169f1d689c846806673eab04b6e108d6072"
+    },
+    "question/mcq-374521537c9b1f32761af379/option/3@95e38821a893a994be814fe864948d964fb0ca59923d6395c219a1eb1447a865": {
+      "source": "guidelines/PMC11403384-WHS-pressure-ulcer-guidelines-2023-update-fulltext.xml",
+      "locator": "section: NUTRITION",
+      "firstSix": "The Academy of Nutrition and Dietetics",
+      "sha256": "517e4d3c8d6394d557f0ad12129d3ea037c27b373b3cc6a9092528d94d88024d"
+    },
+    "question/mcq-374521537c9b1f32761af379/trap@01fac76277cb7bbfe5e745f044b2a8319937f6c49bd9937ea7f093c9bae8e3f1": {
+      "source": "Hazzard 8e",
+      "locator": "p. 685",
+      "firstSix": "However these laboratory values should not",
+      "sha256": "6ad49547ebd089661ec5001af3c68169f1d689c846806673eab04b6e108d6072"
+    },
     "question/mcq-377694c344f2e388d776ad70/opening@0e17c11d7b040889895a29f45a4bdc7e1138eb8d863d823bca331659130fa2d3": {
       "source": "guidelines/PMC11157782-Parkinson-guideline-2024-fulltext.xml",
       "locator": "section: Affective disorders",
@@ -85494,6 +85512,48 @@
       "firstSix": "Obtain additional MRIs after 1 to",
       "sha256": "b160b549c0ed9b9050e182c2787d88c413fa3a91352f637f8e0d69fa02f2a4a8"
     },
+    "question/mcq-41711ac46fd9a482ffa6139f/opening@08396458d7c18ac4d86b4a285055886546f45fae102f72f3792bfd6c3d97f614": {
+      "source": "guidelines/PMC11351064-CANMAT-depression-fulltext.html",
+      "locator": "section: Serotonin-Dopamine Activity Modulators (Low-Dose Atypical Antipsychotics)",
+      "firstSix": "Some agents with Level 1 evidence",
+      "sha256": "6789d21b2a77074c84559d5ec9603c63c87db2cba77cdf5659565b85485dd46d"
+    },
+    "question/mcq-41711ac46fd9a482ffa6139f/opening@f23414a4297cbd07b78251fc0087416b7ef2d736f5433440395bc33a27ef424d": {
+      "source": "guidelines/NICE-NG222-2022-depression-in-adults-full-recommendations.html",
+      "locator": "section: 1.4.34",
+      "firstSix": "This may include monitoring full blood",
+      "sha256": "6f407e99ac4b625249df0dc66d7391649b2d234831e6d38b75871bb4fde5ad08"
+    },
+    "question/mcq-41711ac46fd9a482ffa6139f/option/0@1de4dde667fae8b348f648e3e6b61554643c666491778ac450e97e6bb7cf97ca": {
+      "source": "guidelines/NICE-NG222-2022-depression-in-adults-full-recommendations.html",
+      "locator": "section: 1.4.34",
+      "firstSix": "This may include monitoring full blood",
+      "sha256": "6f407e99ac4b625249df0dc66d7391649b2d234831e6d38b75871bb4fde5ad08"
+    },
+    "question/mcq-41711ac46fd9a482ffa6139f/option/1@1c1b4d355049a242636495b1b22c63837dca1f51132f2136e46d601577d70384": {
+      "source": "Hazzard 8e",
+      "locator": "p. 929",
+      "firstSix": "Escitalopram 5 10 GI distress sexual",
+      "sha256": "7aa915b21af4b76162c83b41f69b69cba00c6eb49bd803e19720cbde4e2e027a"
+    },
+    "question/mcq-41711ac46fd9a482ffa6139f/option/2@5539a8e7bc55c955df7e2b27253aa051a527855b889a2dbf512e01e46360d670": {
+      "source": "guidelines/PMC11351064-CANMAT-depression-fulltext.html",
+      "locator": "section: Serotonin-Dopamine Activity Modulators (Low-Dose Atypical Antipsychotics)",
+      "firstSix": "Some agents with Level 1 evidence",
+      "sha256": "6789d21b2a77074c84559d5ec9603c63c87db2cba77cdf5659565b85485dd46d"
+    },
+    "question/mcq-41711ac46fd9a482ffa6139f/option/3@bd3110c15101520a7f2d7951cd0d0d25e5115849f0c28fce7d4989b2135b2afc": {
+      "source": "guidelines/NICE-NG222-2022-depression-in-adults-full-recommendations.html",
+      "locator": "section: 1.4.34",
+      "firstSix": "This may include monitoring full blood",
+      "sha256": "6f407e99ac4b625249df0dc66d7391649b2d234831e6d38b75871bb4fde5ad08"
+    },
+    "question/mcq-41711ac46fd9a482ffa6139f/trap@f2b786cab5426655518a7d142b74c06ee2c2a6afe05fddb5c48cd904398839f4": {
+      "source": "guidelines/PMC11351064-CANMAT-depression-fulltext.html",
+      "locator": "section: Serotonin-Dopamine Activity Modulators (Low-Dose Atypical Antipsychotics)",
+      "firstSix": "Some agents with Level 1 evidence",
+      "sha256": "6789d21b2a77074c84559d5ec9603c63c87db2cba77cdf5659565b85485dd46d"
+    },
     "question/mcq-4293bc4cf7ea2b3fc5d2e92f/opening@3b554d67604f38bbfbbe343e80072b94dc77bb69459cc288eeb9b7ee681d29fb": {
       "source": "guidelines/eScholarship-1zd719dv-Postuma-2015-MDS-PD-clinical-diagnostic-criteria-fulltext.pdf",
       "locator": "PDF p. 5",
@@ -85763,6 +85823,48 @@
       "locator": "p. 684",
       "firstSix": "Active surfaces reduce pressure by periodically",
       "sha256": "096e8132d58da3d6d9ad4e9db4477ef358176142a9d9b533046f0874ed13110b"
+    },
+    "question/mcq-44d79dcde76dfa086cc513c8/opening@bed1e55d3cd1ad6d1467a43d59ef685805587769c706590740b29b72e0e306ed": {
+      "source": "guidelines/NICE-NG222-2022-depression-in-adults-full-recommendations.html",
+      "locator": "section: 1.13.8",
+      "firstSix": "Stop ECT treatment for a person",
+      "sha256": "00aba6d3de893c35f272c040cbdfae51d2dac7a58a6db1e4b108bcf35b061c7d"
+    },
+    "question/mcq-44d79dcde76dfa086cc513c8/opening@f4c3d1d653270f2f13c6de8db25350bc5b23af56cd689418d8bb23e8faea3ffe": {
+      "source": "guidelines/NICE-NG222-2022-depression-in-adults-full-recommendations.html",
+      "locator": "section: 1.13.9",
+      "firstSix": "If a person's depression has responded",
+      "sha256": "eececdf159c86dc30529038ada228b409e32d0dad7a0ad3f31fffbb55284a349"
+    },
+    "question/mcq-44d79dcde76dfa086cc513c8/option/0@c9fbd3c8c4350fef0965bac0863772e1b3b445321ad6e1ea1bb6f6434f5a2847": {
+      "source": "guidelines/PMC11351064-CANMAT-depression-fulltext.html",
+      "locator": "section: Electroconvulsive Therapy",
+      "firstSix": "An acute course of ECT usually",
+      "sha256": "24ce0d874e1994e6d1d5940838753ec6240e01a946fbc9682168482aeca6d00b"
+    },
+    "question/mcq-44d79dcde76dfa086cc513c8/option/1@e0073eb595d514c9497c230a61767e4409affd70a76cf8e2432647134e86c79d": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1014",
+      "firstSix": "Unfortunately the beneficial effects tend to",
+      "sha256": "5248134234c97831b9f4044bba4ee4fecdf003be866e4fd6b8b53726e33f88e3"
+    },
+    "question/mcq-44d79dcde76dfa086cc513c8/option/2@c59d2d263163c1581b45f315f1f1f1421b3fc627d76358f2db4a2809cc51dfab": {
+      "source": "guidelines/NICE-NG222-2022-depression-in-adults-full-recommendations.html",
+      "locator": "section: 1.13.9",
+      "firstSix": "If a person's depression has responded",
+      "sha256": "eececdf159c86dc30529038ada228b409e32d0dad7a0ad3f31fffbb55284a349"
+    },
+    "question/mcq-44d79dcde76dfa086cc513c8/option/3@446097d06bc720394b2d013a40446783c4bb52b7cdd9fb2ff1b07f54b0310cfd": {
+      "source": "guidelines/NICE-NG222-2022-depression-in-adults-full-recommendations.html",
+      "locator": "section: 1.13.9",
+      "firstSix": "If a person's depression has responded",
+      "sha256": "eececdf159c86dc30529038ada228b409e32d0dad7a0ad3f31fffbb55284a349"
+    },
+    "question/mcq-44d79dcde76dfa086cc513c8/trap@4f894ee5b2ef2083b78c097ee036ce91a29dfdda547daee491dab85d7afe5531": {
+      "source": "guidelines/NICE-NG222-2022-depression-in-adults-full-recommendations.html",
+      "locator": "section: 1.13.8",
+      "firstSix": "Stop ECT treatment for a person",
+      "sha256": "00aba6d3de893c35f272c040cbdfae51d2dac7a58a6db1e4b108bcf35b061c7d"
     },
     "question/mcq-45faa3f3aed45862274c9663/opening@7f818971833b08bc3715a9c4003eb3e5b79f146a3865335a2160e9a5faa42192": {
       "source": "Hazzard 8e",
@@ -87054,6 +87156,138 @@
       "firstSix": "Levodopa is superior to dopamine agonists",
       "sha256": "aee6c572b62832365cd292623325575dd711c40a9c8e8f68f033edf69409cb93"
     },
+    "question/mcq-5d7f4cd38f9754d4cbdb9684/opening@554110c7b4649cbe7ffd8a54a8afa2ed09d28c067d5b57ca42b0a845287fa1ae": {
+      "source": "guidelines/PMC10885705-TRD-older-adults-fulltext.html",
+      "locator": "section: THE CLINICAL PROBLEM",
+      "firstSix": "There is broad consensus for defining",
+      "sha256": "c83efdd53c7a6386108ba2590d397970f0ddf83e988e22099b5073b14cae4e98"
+    },
+    "question/mcq-5d7f4cd38f9754d4cbdb9684/opening@fa2f2b788652874173e33ec2e91aac32e8f126ee45277fac82104f73b1a6b563": {
+      "source": "guidelines/NICE-NG222-2022-depression-in-adults-full-recommendations.html",
+      "locator": "section: 1.9.1",
+      "firstSix": "If a person's depression has not",
+      "sha256": "200c761a97187942c636992c3d610d8d024bd5c83a206bb37c35a0af57234675"
+    },
+    "question/mcq-5d7f4cd38f9754d4cbdb9684/option/0@d1c58f0c239d57e059aa53c667184ec3178b3dbedcc93e76946283238fda0703": {
+      "source": "guidelines/PMC10885705-TRD-older-adults-fulltext.html",
+      "locator": "section: THE CLINICAL PROBLEM",
+      "firstSix": "There is broad consensus for defining",
+      "sha256": "c83efdd53c7a6386108ba2590d397970f0ddf83e988e22099b5073b14cae4e98"
+    },
+    "question/mcq-5d7f4cd38f9754d4cbdb9684/option/1@6c6644808ac06da506ceca5ffbe7cfe4ae110fac67690c0f22c6155402faae6e": {
+      "source": "guidelines/PMC10885705-TRD-older-adults-fulltext.html",
+      "locator": "section: THE CLINICAL PROBLEM",
+      "firstSix": "Definitions of treatment-resistant depression are focused",
+      "sha256": "e49938d32acb4444a2276790343dd33d011c301f4416c77a3d7de1941cc11c0d"
+    },
+    "question/mcq-5d7f4cd38f9754d4cbdb9684/option/2@bb0545ab64db06d1e1c9aa26890489ae99d3f60e7b5565468220d030b8bb03ad": {
+      "source": "guidelines/NICE-NG222-2022-depression-in-adults-full-recommendations.html",
+      "locator": "section: 1.9.1",
+      "firstSix": "If a person's depression has not",
+      "sha256": "200c761a97187942c636992c3d610d8d024bd5c83a206bb37c35a0af57234675"
+    },
+    "question/mcq-5d7f4cd38f9754d4cbdb9684/option/3@b2b8375ca79826bf6e5dd3388e02087059300e77dc8693ac4c01cadfc9d4f193": {
+      "source": "guidelines/PMC10885705-TRD-older-adults-fulltext.html",
+      "locator": "section: THE CLINICAL PROBLEM",
+      "firstSix": "A sufficient trial of a therapeutic",
+      "sha256": "26eb4c63be59acbedace1b3aa536c727bdf8d2eec592936d5ed1fc7a93e6c49b"
+    },
+    "question/mcq-5d7f4cd38f9754d4cbdb9684/trap@7b196b0e74fa41d2ca92a608e72f944a4e073f37a95b7e6287b6707493bb9198": {
+      "source": "guidelines/NICE-NG222-2022-depression-in-adults-full-recommendations.html",
+      "locator": "section: 1.9.1",
+      "firstSix": "If a person's depression has not",
+      "sha256": "200c761a97187942c636992c3d610d8d024bd5c83a206bb37c35a0af57234675"
+    },
+    "question/mcq-5e6a651aa59f280ac04bcc4e/opening@14be0273644e280f5cec61d180652ceffc5fe89fa9e0995e3cd2ea784315cc9a": {
+      "source": "guidelines/PMC11351064-CANMAT-depression-fulltext.html",
+      "locator": "section: Q.2.c. How are Suicide and Safety Risks Managed?",
+      "firstSix": "Validated suicide risk scales are available",
+      "sha256": "328c56f68e248a9b60b3929b0036e19aa0ceee5881d34ef9ffd6d5ee76269359"
+    },
+    "question/mcq-5e6a651aa59f280ac04bcc4e/opening@d342bffa5c7196c3b2f693e1e97f852b918d0a6e1a1fe82f68f472da2b00ed0c": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1018",
+      "firstSix": "Uncontrolled pain is one significant factor",
+      "sha256": "ff8db54e1900b0b2932b42474cfb41760c9686a987943ade4710a7fb8ec3f690"
+    },
+    "question/mcq-5e6a651aa59f280ac04bcc4e/option/0@85caf98bae1f2113471b1336764c0f873cef0b1f20b12f833a0e23cf378e71b6": {
+      "source": "guidelines/PMC11351064-CANMAT-depression-fulltext.html",
+      "locator": "section: Q.2.c. How are Suicide and Safety Risks Managed?",
+      "firstSix": "Validated suicide risk scales are available",
+      "sha256": "328c56f68e248a9b60b3929b0036e19aa0ceee5881d34ef9ffd6d5ee76269359"
+    },
+    "question/mcq-5e6a651aa59f280ac04bcc4e/option/1@eb8825e040c1c2336dc021af02009f93d76755f84b06d3c83bc4719e9e8f01dc": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1018",
+      "firstSix": "However the quality of their social",
+      "sha256": "2d8261d05549c547511093208d18a3e036fc0c2f5ebe7edae648f90fb354d16f"
+    },
+    "question/mcq-5e6a651aa59f280ac04bcc4e/option/2@885c4f90c6935ca1bc4e21492292b3a3fbde3ab0695a625868230a40ba7c25dd": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1017",
+      "firstSix": "Obviously suicidal statements and expressions of",
+      "sha256": "aece1eb2cc5bad29d278922bb7341de4a72ee4f3a6a88552f14a86a40c916289"
+    },
+    "question/mcq-5e6a651aa59f280ac04bcc4e/option/3@ddd59c9f2fb742c9db7e356875f01adab5f93cf8b040ee8588587cfb395929c5": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1018",
+      "firstSix": "Uncontrolled pain is one significant factor",
+      "sha256": "ff8db54e1900b0b2932b42474cfb41760c9686a987943ade4710a7fb8ec3f690"
+    },
+    "question/mcq-5e6a651aa59f280ac04bcc4e/trap@611f0a62491f4c021ea3a0936ca49a17f1e5c39407d7659fdbec70afa6fe3f62": {
+      "source": "guidelines/PMC11351064-CANMAT-depression-fulltext.html",
+      "locator": "section: Q.2.c. How are Suicide and Safety Risks Managed?",
+      "firstSix": "Validated suicide risk scales are available",
+      "sha256": "328c56f68e248a9b60b3929b0036e19aa0ceee5881d34ef9ffd6d5ee76269359"
+    },
+    "question/mcq-6026177b662e97325466bd52/opening@a5711281026ce199ddef95ccce7b22428fa502d3885892137a1c41b4245ee702": {
+      "source": "guidelines/IPIG-4th-ed-web-Nutrition-section.html",
+      "locator": "section: Individuals in end-of-life and palliative care",
+      "firstSix": "If providing supplemental nutrition augments the",
+      "sha256": "9440b8a9e1b0a864cf48f01301a6b321dae1a27b471ac959d38594cd82e63983"
+    },
+    "question/mcq-6026177b662e97325466bd52/opening@d9770ea106ae01d744ccf83a75bb0d0d92acb7d42b737985af6335a329dd029c": {
+      "source": "guidelines/PMC11403384-WHS-pressure-ulcer-guidelines-2023-update-fulltext.xml",
+      "locator": "section: PALLIATIVE WOUND CARE FOR SERIOUSLY ILL PATIENTS WITH PRESSURE ULCERS",
+      "firstSix": "STAT Guideline 8.7 Alternative routes of",
+      "sha256": "1520d5f516536e3cf7f3bcde7635b6f4c7d3f2042c7f589de0cf37ec7293efcd"
+    },
+    "question/mcq-6026177b662e97325466bd52/option/0@965eeb904dae932bdd588c5b8dad761a68fe01805bf995bc5a3c57e44ff72c7c": {
+      "source": "guidelines/PMC11403384-WHS-pressure-ulcer-guidelines-2023-update-fulltext.xml",
+      "locator": "section: PALLIATIVE WOUND CARE FOR SERIOUSLY ILL PATIENTS WITH PRESSURE ULCERS",
+      "firstSix": "Patients with a prognosis of less",
+      "sha256": "4d85352ebf82ad1e95b2c428194ed12db1f0c116fc5834944e09b50cf4ca6a5e"
+    },
+    "question/mcq-6026177b662e97325466bd52/option/0@bd6ee819fc6f9417a0f7b25a35975ac4fb8c7c816312f65a0025dcc1e457af68": {
+      "source": "guidelines/PMC11403384-WHS-pressure-ulcer-guidelines-2023-update-fulltext.xml",
+      "locator": "section: Guideline 2.4:",
+      "firstSix": "If dietary intake continues to be",
+      "sha256": "e571912d14313bf9fcf766cc0617ee3da995dc49f743614217c1da66f12144cd"
+    },
+    "question/mcq-6026177b662e97325466bd52/option/1@87475aff8cdbff9573bc5c718052d419a9976c2ca7508d86ce35ea7c2ddfe532": {
+      "source": "Hazzard 8e",
+      "locator": "p. 692",
+      "firstSix": "If the individual's condition is such",
+      "sha256": "4f4da50f3fd74ccb7f2ec949da045d14adc5188e4e71c26d58510db292338839"
+    },
+    "question/mcq-6026177b662e97325466bd52/option/2@27a621b2723f69ab59a7fe26e7402764501769d935aee32e0228fa9ef5151db8": {
+      "source": "guidelines/IPIG-4th-ed-web-Nutrition-section.html",
+      "locator": "section: Individuals in end-of-life and palliative care",
+      "firstSix": "If providing supplemental nutrition augments the",
+      "sha256": "9440b8a9e1b0a864cf48f01301a6b321dae1a27b471ac959d38594cd82e63983"
+    },
+    "question/mcq-6026177b662e97325466bd52/option/3@0f3a530906ba090ea638023ac67633a63a947816e09695367986de231b08cb45": {
+      "source": "guidelines/IPIG-4th-ed-web-Nutrition-section.html",
+      "locator": "section: Individuals in end-of-life and palliative care",
+      "firstSix": "If providing supplemental nutrition augments the",
+      "sha256": "9440b8a9e1b0a864cf48f01301a6b321dae1a27b471ac959d38594cd82e63983"
+    },
+    "question/mcq-6026177b662e97325466bd52/trap@981315acf4fd470c25829611eb3bc18803259135ce8ad0d5dc1d8243ff0196e7": {
+      "source": "guidelines/PMC11403384-WHS-pressure-ulcer-guidelines-2023-update-fulltext.xml",
+      "locator": "section: PALLIATIVE WOUND CARE FOR SERIOUSLY ILL PATIENTS WITH PRESSURE ULCERS",
+      "firstSix": "STAT Guideline 8.7 Alternative routes of",
+      "sha256": "1520d5f516536e3cf7f3bcde7635b6f4c7d3f2042c7f589de0cf37ec7293efcd"
+    },
     "question/mcq-62f9aef30b1d0e735705013e/opening@6298a71610bca3ac8daf92e351636b55257712e374d1ccdf82a3e222785f04fb": {
       "source": "guidelines/eScholarship-1zd719dv-Postuma-2015-MDS-PD-clinical-diagnostic-criteria-fulltext.pdf",
       "locator": "PDF p. 8",
@@ -87144,6 +87378,48 @@
       "firstSix": "Both clinical and genetic evidence of",
       "sha256": "6dcfef50d5ce11f14f1118a4deac42cc3fb3fe2079e49b0a09d9920311c36236"
     },
+    "question/mcq-6552ce70d208a5a905621a72/opening@8ec84bf33dc89bd01d5627acbadb68b6597347457a7c48b2524418092a95f3e2": {
+      "source": "guidelines/PMC11351064-CANMAT-depression-fulltext.html",
+      "locator": "section: Electroconvulsive Therapy",
+      "firstSix": "An acute course of ECT usually",
+      "sha256": "24ce0d874e1994e6d1d5940838753ec6240e01a946fbc9682168482aeca6d00b"
+    },
+    "question/mcq-6552ce70d208a5a905621a72/opening@d3ae62f8626352b1bce005919a758e7a41b73a96061d2eddd772b28c4e6774de": {
+      "source": "guidelines/NICE-NG222-2022-depression-in-adults-full-recommendations.html",
+      "locator": "section: 1.13.5",
+      "firstSix": "For people whose depression has not",
+      "sha256": "8c4da35ac561e1c6656c9730e8542dda2018b23f288a3700a7a1c7e661ff12ae"
+    },
+    "question/mcq-6552ce70d208a5a905621a72/option/0@9bdaee2889b4a877732efaed303ba3ba0c6002ecaa255df99a92285b7cef7a9d": {
+      "source": "guidelines/PMC11351064-CANMAT-depression-fulltext.html",
+      "locator": "section: Electroconvulsive Therapy",
+      "firstSix": "An acute course of ECT usually",
+      "sha256": "24ce0d874e1994e6d1d5940838753ec6240e01a946fbc9682168482aeca6d00b"
+    },
+    "question/mcq-6552ce70d208a5a905621a72/option/1@019b9ef9dabacf5b5124ad11d0817a8add03712fc9f5f30e68d242ddea1c9214": {
+      "source": "guidelines/NICE-NG222-2022-depression-in-adults-full-recommendations.html",
+      "locator": "section: 1.13.2",
+      "firstSix": "Take into account the risks associated",
+      "sha256": "70fef20b670643b9591979d2d0731dab4a46c186a5bc19df766776c9185d852c"
+    },
+    "question/mcq-6552ce70d208a5a905621a72/option/2@c1aab752f607f20e5b14143fb4d0becd72fad4e7e38f4eeb2ff1bbf6facfe892": {
+      "source": "guidelines/NICE-NG222-2022-depression-in-adults-full-recommendations.html",
+      "locator": "section: 1.13.5",
+      "firstSix": "For people whose depression has not",
+      "sha256": "8c4da35ac561e1c6656c9730e8542dda2018b23f288a3700a7a1c7e661ff12ae"
+    },
+    "question/mcq-6552ce70d208a5a905621a72/option/3@2fb5aadec95a997dd094c4c70f00fc3ddbefb778126e0a76d9ce957c53f10455": {
+      "source": "guidelines/NICE-NG222-2022-depression-in-adults-full-recommendations.html",
+      "locator": "section: 1.13.1",
+      "firstSix": "Consider electroconvulsive therapy ECT for the",
+      "sha256": "0c351e7d6f3a505c470c5c95a2281135788b09041f63fa09d8cfb9c8284760fd"
+    },
+    "question/mcq-6552ce70d208a5a905621a72/trap@7c488fce1cf7d5c2c9015d7587889184cbe50770f74bc71325417c18525e55c1": {
+      "source": "guidelines/NICE-NG222-2022-depression-in-adults-full-recommendations.html",
+      "locator": "section: 1.13.5",
+      "firstSix": "For people whose depression has not",
+      "sha256": "8c4da35ac561e1c6656c9730e8542dda2018b23f288a3700a7a1c7e661ff12ae"
+    },
     "question/mcq-65ea67d97df7bcf539d951d8/opening@6315525ce8c6c6477b256dab23b78e6d7781aac7e8b552aa9a75ae55383baa1d": {
       "source": "guidelines/eScholarship-1zd719dv-Postuma-2015-MDS-PD-clinical-diagnostic-criteria-fulltext.pdf",
       "locator": "PDF p. 6",
@@ -87191,6 +87467,96 @@
       "locator": "PDF p. 6",
       "firstSix": "The patient or caregiver reports bilateral",
       "sha256": "9017358d4dbb12d5b8cbb96c2722287948b55e382d89d174e3114666a85f72dc"
+    },
+    "question/mcq-69e4828ad1e3ef71b7476ff0/opening@37a9faa453ce46e6504e2bbed99b0fc513d68ee8953f21f16d44e94de930bce5": {
+      "source": "guidelines/PHQ-instruction-manual-Pfizer-phqscreeners.pdf",
+      "locator": "PDF p. 4",
+      "firstSix": "Major Depressive Syndrome if 2a or",
+      "sha256": "11a207d9a825796c1a5c4cbfc19de0b0993052e69ee5e8d9a23635747edf42a2"
+    },
+    "question/mcq-69e4828ad1e3ef71b7476ff0/opening@f1312481ce70d90de70a270e09997f166b50cbd7f6c0eb950bb42d5e581b89c4": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1011",
+      "firstSix": "plus question 2 mood with symptoms",
+      "sha256": "8ef180d9b576c076f072b878aaf1687fa623b3f016fa6f1433d9b739eef560ab"
+    },
+    "question/mcq-69e4828ad1e3ef71b7476ff0/option/0@a4b89c896a517fac30a5b0f0f4e066ebbcb4cd0e9d94d6e97052a402e318cb90": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1011",
+      "firstSix": "PHQ-9 Instructions for Use Using the",
+      "sha256": "549fa55728a76dfb2d6173ca0e536672051c00e5d8304377d1834fd2c868ce37"
+    },
+    "question/mcq-69e4828ad1e3ef71b7476ff0/option/0@c74b9b9519a959433f6fb2d7b6613d415b3cac37ced55c3d14922b31d20364f7": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1011",
+      "firstSix": "Add an additional point if the",
+      "sha256": "027f1caed8c9030001e0717cf28f68450e52e74eff89885cbcf16590399d57eb"
+    },
+    "question/mcq-69e4828ad1e3ef71b7476ff0/option/1@badbee543dc6a6bd8ac5e36e4b8a6554a0b210a0ff1745b065b5e26bd4844002": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1011",
+      "firstSix": "plus question 2 mood with symptoms",
+      "sha256": "8ef180d9b576c076f072b878aaf1687fa623b3f016fa6f1433d9b739eef560ab"
+    },
+    "question/mcq-69e4828ad1e3ef71b7476ff0/option/2@41e3dfa16acda53112ec1479123a7f75f2ea7f9f3769be3bfe11ff5b422ad1aa": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1012",
+      "firstSix": "Item 9 on the PHQ-9 asks",
+      "sha256": "2f9c8ffb8a2c57fafcfd6bceab1b4c97ff32100caf7563e28291904105143177"
+    },
+    "question/mcq-69e4828ad1e3ef71b7476ff0/option/2@c0178444529020a1e41c94d189780434aae6a770b83f501157277a208bbf78e5": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1012",
+      "firstSix": "Scores of 5 to 9 indicate",
+      "sha256": "88f24a11dccca4583108df5722065ec2f0b88cc4c862a8a93894478b731075cb"
+    },
+    "question/mcq-69e4828ad1e3ef71b7476ff0/option/3@2759dd9fec6ae3c7f16d394d386e2e38751dca382a7a5e892cb369c902f9b5e5": {
+      "source": "guidelines/PHQ-instruction-manual-Pfizer-phqscreeners.pdf",
+      "locator": "PDF p. 4",
+      "firstSix": "Major Depressive Syndrome if 2a or",
+      "sha256": "11a207d9a825796c1a5c4cbfc19de0b0993052e69ee5e8d9a23635747edf42a2"
+    },
+    "question/mcq-69e4828ad1e3ef71b7476ff0/trap@2997b392126afd8adf6883a1a7f570091c797f76ba988ecd76ca597ee307ee1f": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1011",
+      "firstSix": "Add an additional point if the",
+      "sha256": "027f1caed8c9030001e0717cf28f68450e52e74eff89885cbcf16590399d57eb"
+    },
+    "question/mcq-6a4a46a44e1f7379426bae03/opening@90368a3ea38557597dbf13d0b19341dd716e11b63e1033c663d187928cb6cd97": {
+      "source": "guidelines/PMC11403384-WHS-pressure-ulcer-guidelines-2023-update-fulltext.xml",
+      "locator": "section: PALLIATIVE WOUND CARE FOR SERIOUSLY ILL PATIENTS WITH PRESSURE ULCERS",
+      "firstSix": "Prior to sharp debridement or for",
+      "sha256": "9ae0472dc099000cc0ada49dc9f5f7fba829a338b32b11910a7020d7efed2930"
+    },
+    "question/mcq-6a4a46a44e1f7379426bae03/option/0@a3e2a34d4ad55b5b8549d6276c7f49dca20cb5eee31fea26afb1dfd9e26b435c": {
+      "source": "Hazzard 8e",
+      "locator": "p. 694",
+      "firstSix": "Cooling effect can help relieve wound",
+      "sha256": "13c79e32290633fa8c0bed91d3023c2f960d7d827b1a3afb7a03ea62dddf9403"
+    },
+    "question/mcq-6a4a46a44e1f7379426bae03/option/1@349efd791d12125aff34bc381dac443e7f7cdf0aba80dbd6a538184c21e8f54d": {
+      "source": "guidelines/PMC11403384-WHS-pressure-ulcer-guidelines-2023-update-fulltext.xml",
+      "locator": "section: PALLIATIVE WOUND CARE FOR SERIOUSLY ILL PATIENTS WITH PRESSURE ULCERS",
+      "firstSix": "These include providing education to the",
+      "sha256": "9ac81883179ce3602a4b5e4918a9ed5add696cd5428471971b1c73e0edbe9e44"
+    },
+    "question/mcq-6a4a46a44e1f7379426bae03/option/2@d37664f7df1b9cc67d211b47b485cb73994cb9806d4bf1e7b43b236526e0c5c8": {
+      "source": "guidelines/PMC11403384-WHS-pressure-ulcer-guidelines-2023-update-fulltext.xml",
+      "locator": "section: PALLIATIVE WOUND CARE FOR SERIOUSLY ILL PATIENTS WITH PRESSURE ULCERS",
+      "firstSix": "These include providing education to the",
+      "sha256": "9ac81883179ce3602a4b5e4918a9ed5add696cd5428471971b1c73e0edbe9e44"
+    },
+    "question/mcq-6a4a46a44e1f7379426bae03/option/3@0328030d37da448dd45680cae839fbb9741890da50ec2c9e4753ea2dcfc48d43": {
+      "source": "guidelines/PMC11403384-WHS-pressure-ulcer-guidelines-2023-update-fulltext.xml",
+      "locator": "section: PALLIATIVE WOUND CARE FOR SERIOUSLY ILL PATIENTS WITH PRESSURE ULCERS",
+      "firstSix": "Prior to sharp debridement or for",
+      "sha256": "9ae0472dc099000cc0ada49dc9f5f7fba829a338b32b11910a7020d7efed2930"
+    },
+    "question/mcq-6a4a46a44e1f7379426bae03/trap@63ecc750525d2fdd6dcf514b9831e5bdb22e13d21cdb7f0464b05da964be905e": {
+      "source": "Hazzard 8e",
+      "locator": "p. 694",
+      "firstSix": "Cooling effect can help relieve wound",
+      "sha256": "13c79e32290633fa8c0bed91d3023c2f960d7d827b1a3afb7a03ea62dddf9403"
     },
     "question/mcq-6b0b9b6e4ed6f44799910233/opening@e1004a5f1807e55882368d7b8a54883ffd9cd57b6dcc38ccf565cf55f66a887f": {
       "source": "Hazzard 8e",
@@ -87365,6 +87731,60 @@
       "locator": "p. 875",
       "firstSix": "Perseveration and confabulation are common indicators",
       "sha256": "f4990598af00c4491dc513ad78fb9d1cca6ce81d3010c8e6d9ad820619dba5a6"
+    },
+    "question/mcq-6e31836e7631d476f39cb0b7/opening@3be8ce66f661cd27a85800fc29c76a99e1b0bb0be3e071fd14ef51f418892e71": {
+      "source": "guidelines/PMC10885705-TRD-older-adults-fulltext.html",
+      "locator": "section: Table 2.",
+      "firstSix": "Treatment Comments Augmentation of antidepressant therapy",
+      "sha256": "32a0b5fca1cc92e938f411777996c0d6fb1d0cfd1d24946536b08fff64b425b8"
+    },
+    "question/mcq-6e31836e7631d476f39cb0b7/opening@d6d0bb80c48f1037304de2705c74d3e0b07c429ea0920c6a6e484b2a435f36a3": {
+      "source": "guidelines/PMC11351064-CANMAT-depression-fulltext.html",
+      "locator": "section: Q.7.e. What are the Benefits and Drawbacks of Adding an Adjunctive Medication?",
+      "firstSix": "These benefits are especially helpful when",
+      "sha256": "2e9468e23b7b9936bea6d56c7ecb7f1279d1cc453b7d8e5751e415f26b3871b6"
+    },
+    "question/mcq-6e31836e7631d476f39cb0b7/option/0@ddd85ee3c1f992f6db362ac4816f6bdf2bcee3341c6fba9c8dd1c432e0fd5f0d": {
+      "source": "guidelines/PMC10568698-Lenze-OPTIMUM-fulltext.html",
+      "locator": "section: Safety Outcomes",
+      "firstSix": "The risk ratio for falls in",
+      "sha256": "348d25b4d62ac0c1d9b69caed7467c3d8e8444ccdf98151db706e77f453554e8"
+    },
+    "question/mcq-6e31836e7631d476f39cb0b7/option/1@2472e8864cd88dfc5093ee206d9286084294c6f5fd9f3fdbbde181b5edadd20b": {
+      "source": "guidelines/PMC10885705-TRD-older-adults-fulltext.html",
+      "locator": "section: Table 2.",
+      "firstSix": "Treatment Comments Augmentation of antidepressant therapy",
+      "sha256": "32a0b5fca1cc92e938f411777996c0d6fb1d0cfd1d24946536b08fff64b425b8"
+    },
+    "question/mcq-6e31836e7631d476f39cb0b7/option/2@1ff725a5303a2d77f417a0b99985ed122fa7d8e5f3cca8066e55a766113d2e39": {
+      "source": "guidelines/PMC10885705-TRD-older-adults-fulltext.html",
+      "locator": "section: Table 2.",
+      "firstSix": "Treatment Comments Augmentation of antidepressant therapy",
+      "sha256": "32a0b5fca1cc92e938f411777996c0d6fb1d0cfd1d24946536b08fff64b425b8"
+    },
+    "question/mcq-6e31836e7631d476f39cb0b7/option/2@5524f7838084356ac18d44f6c29a2bf7b8791141379fe5254917002c27cae099": {
+      "source": "guidelines/PMC10885705-TRD-older-adults-fulltext.html",
+      "locator": "section: Table 2.",
+      "firstSix": "43 The recommended doses in patients",
+      "sha256": "bb8d653cd7558c3b2ec7d30d962c42bea1b2bc8ae8cbdc299130390de04d0fb8"
+    },
+    "question/mcq-6e31836e7631d476f39cb0b7/option/3@11b076c9aaac66d7fb2dfff507085b03a9cce8c7b31c185d486c5aa6a6c20455": {
+      "source": "guidelines/PMC10568698-Lenze-OPTIMUM-fulltext.html",
+      "locator": "section: CONCLUSIONS",
+      "firstSix": "In older adults with treatment-resistant depression",
+      "sha256": "f6616df410680f247b0ab444d3e4b47ab6b69110353b00db15bcf4f86893a528"
+    },
+    "question/mcq-6e31836e7631d476f39cb0b7/option/3@90e89e915e9535c55d94ecc1d89b45a600aa1dcda8316f00780c34c75ebbbd00": {
+      "source": "guidelines/PMC11351064-CANMAT-depression-fulltext.html",
+      "locator": "section: Q.7.e. What are the Benefits and Drawbacks of Adding an Adjunctive Medication?",
+      "firstSix": "Adding an adjunctive agent retains partial",
+      "sha256": "c31b91016dc16d29622353bd74f7823c9afb1beeb3812a3a4ee506dac9a3a195"
+    },
+    "question/mcq-6e31836e7631d476f39cb0b7/trap@51b7901f994f101b88978a8bbd03b358d2b5602ccfb60bbbb0fd3dbe85fb13ee": {
+      "source": "guidelines/PMC10568698-Lenze-OPTIMUM-fulltext.html",
+      "locator": "section: Safety Outcomes",
+      "firstSix": "The risk ratio for falls in",
+      "sha256": "348d25b4d62ac0c1d9b69caed7467c3d8e8444ccdf98151db706e77f453554e8"
     },
     "question/mcq-6e8aa6b655f54e142c70f0c9/opening@df68fbbd024e476f56f1f016bfa80bead16c47b1a47e41399abbb0c51bd856fa": {
       "source": "guidelines/PMC12839495-PD-hospital-care-review-fulltext.xml",
@@ -87587,6 +88007,48 @@
       "locator": "section: Grief and dementia",
       "firstSix": "Increasing severity of illness and transitions",
       "sha256": "f7a9c850ce2dadf2aa900d165ce45aca3670459aa023da1da176a2c601a258a7"
+    },
+    "question/mcq-73c84a4c936fe1226cf688b7/opening@1a7ff40d4502192282bc3c43bbb648406f9910703008b4019f1463bf15aef57c": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1009",
+      "firstSix": "Someone can be surrounded by family",
+      "sha256": "66db0333ad255e2cdb0ab18de731e90011ac70f1b9dbf012f282c855853bc2e2"
+    },
+    "question/mcq-73c84a4c936fe1226cf688b7/opening@f312712f60507c0e9dd9fe7b9ec5d35219009cacaefe78e72c44cf2a8b7e3ceb": {
+      "source": "guidelines/NICE-NG222-2022-depression-in-adults-full-recommendations.html",
+      "locator": "section: 1.10.7",
+      "firstSix": "For people with chronic depressive symptoms",
+      "sha256": "2bd562af8e383eeb1735ea2aab95c1efbab2d567420057b1bd922dc1661514c0"
+    },
+    "question/mcq-73c84a4c936fe1226cf688b7/option/0@fbf2fe0e20d10002271e4478f82d8a464ed2bde60e27d9de0f8cdaf92af49404": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1009",
+      "firstSix": "While not a replacement for more",
+      "sha256": "e1eb05a943e2474b29269e17f8a7db5fb6d5fb9c58aa0c1a2acae1266df238c5"
+    },
+    "question/mcq-73c84a4c936fe1226cf688b7/option/1@681a149f955251ebe970a1188746252794e91f50002836d1ca0b524f7cc4d8f6": {
+      "source": "guidelines/NICE-NG222-2022-depression-in-adults-full-recommendations.html",
+      "locator": "section: 1.10.7",
+      "firstSix": "For people with chronic depressive symptoms",
+      "sha256": "2bd562af8e383eeb1735ea2aab95c1efbab2d567420057b1bd922dc1661514c0"
+    },
+    "question/mcq-73c84a4c936fe1226cf688b7/option/2@9670d79b73c97668d5b6545eaa70ac27f90539a322fbc60fc881ca2906d11577": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1009",
+      "firstSix": "The term loneliness designates the perception",
+      "sha256": "fb5d3b6f43285221de1ebf0a63f745f10ab71edeb5ebadfdf9269beb45f4a1e8"
+    },
+    "question/mcq-73c84a4c936fe1226cf688b7/option/3@8c2bd6304c0491ed1ffe810de7dbf3647e62a79e48f39145a88b5964cc969662": {
+      "source": "guidelines/NICE-NG222-2022-depression-in-adults-full-recommendations.html",
+      "locator": "section: 1.10.7",
+      "firstSix": "For people with chronic depressive symptoms",
+      "sha256": "2bd562af8e383eeb1735ea2aab95c1efbab2d567420057b1bd922dc1661514c0"
+    },
+    "question/mcq-73c84a4c936fe1226cf688b7/trap@b56bc1b5e3e84f2d02d6457f57f04d7d1b20846a83a3a01e0794f693e052f2b8": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1009",
+      "firstSix": "Someone can be surrounded by family",
+      "sha256": "66db0333ad255e2cdb0ab18de731e90011ac70f1b9dbf012f282c855853bc2e2"
     },
     "question/mcq-74d2ba0bd4e5d0a997ad3533/option/0@4568226d0ec83812d109e969e8f2ab45456c11bd7a7c2b348c01fd30cf5ee813": {
       "source": "exam-cited/Dementia - Vascular dementia VasCog-2 criteria 2025.pdf",
@@ -87935,6 +88397,54 @@
       "locator": "p. 948",
       "firstSix": "For those who have bloating because",
       "sha256": "751935c94ec4a9e8beb41a066297e8f2d13b323ca2b552a26ce5a7b5dfc016c7"
+    },
+    "question/mcq-782d8b9278c74d4866e31ebb/opening@d3c05020f88d2a33453ca1608ee62d634477b7031702523b5ebd4607ff28bc59": {
+      "source": "guidelines/FDA-label-Wellbutrin-XL-bupropion-Bausch-2026-openFDA.json",
+      "locator": "section: contraindications",
+      "firstSix": "4 CONTRAINDICATIONS Wellbutrin XL is contraindicated",
+      "sha256": "f9737c54c918f8fcd1571314ae131868b1399c9a7e9a80070708373f59763a57"
+    },
+    "question/mcq-782d8b9278c74d4866e31ebb/opening@d4777552e1bc4a478870662a33f3b4a5e320884e87250ec5812a52f8548d72d9": {
+      "source": "guidelines/PMC11351064-CANMAT-depression-fulltext.html",
+      "locator": "section: Table 3.5.",
+      "firstSix": "Based on studies where sexual dysfunction",
+      "sha256": "a571ac0c587b663e7f7b304a64d0d9624a92c8fdb1e721d3f6a721ba69ad9775"
+    },
+    "question/mcq-782d8b9278c74d4866e31ebb/option/0@91792113fe6b3f49a845fb57a053d20c9643a5b408db63b1a22da59b894b2c27": {
+      "source": "guidelines/FDA-label-Wellbutrin-XL-bupropion-Bausch-2026-openFDA.json",
+      "locator": "section: contraindications",
+      "firstSix": "4 CONTRAINDICATIONS Wellbutrin XL is contraindicated",
+      "sha256": "f9737c54c918f8fcd1571314ae131868b1399c9a7e9a80070708373f59763a57"
+    },
+    "question/mcq-782d8b9278c74d4866e31ebb/option/1@d991399b07812e70f40f89170377275e0f6fd7f189f1b98b2d1e12c6c184734a": {
+      "source": "guidelines/PMC11351064-CANMAT-depression-fulltext.html",
+      "locator": "section: Table 3.5.",
+      "firstSix": "Based on studies where sexual dysfunction",
+      "sha256": "a571ac0c587b663e7f7b304a64d0d9624a92c8fdb1e721d3f6a721ba69ad9775"
+    },
+    "question/mcq-782d8b9278c74d4866e31ebb/option/2@94f55164bca72ce045780df394ed028c3954095a926643f675b7547237119e43": {
+      "source": "Hazzard 8e",
+      "locator": "p. 929",
+      "firstSix": "Nortriptyline 10 25 75 150 Therapeutic",
+      "sha256": "ef21cb04eb1dab54e830950428f247c72db557bdb1777c09570404d04528f110"
+    },
+    "question/mcq-782d8b9278c74d4866e31ebb/option/3@c1794b5027d08e4a9fe683c2682efb0a3d27a1253851a03128b164d4946d4cfc": {
+      "source": "Hazzard 8e",
+      "locator": "p. 930",
+      "firstSix": "Common side effects of SNRIs include",
+      "sha256": "9f4d9bc489c6e224b9cc2da30fb697e198a4aeba377bfa5fdd5d19202a41a275"
+    },
+    "question/mcq-782d8b9278c74d4866e31ebb/trap@7dc87a477fe375338ca70650b2e076725c93e7bd59537d8e1da5f38270e72aa3": {
+      "source": "guidelines/FDA-label-Wellbutrin-XL-bupropion-Bausch-2026-openFDA.json",
+      "locator": "section: contraindications",
+      "firstSix": "4 CONTRAINDICATIONS Wellbutrin XL is contraindicated",
+      "sha256": "f9737c54c918f8fcd1571314ae131868b1399c9a7e9a80070708373f59763a57"
+    },
+    "question/mcq-782d8b9278c74d4866e31ebb/trap@d682f06a401f2110a6ec19aabd7d3f8bb4c2749befd01a9ccef0865b75c918b5": {
+      "source": "guidelines/PMC11351064-CANMAT-depression-fulltext.html",
+      "locator": "section: Table 3.5.",
+      "firstSix": "Based on studies where sexual dysfunction",
+      "sha256": "a571ac0c587b663e7f7b304a64d0d9624a92c8fdb1e721d3f6a721ba69ad9775"
     },
     "question/mcq-786946bb4f99fad83d6d571c/opening@9aaa40f56daf8a9dc0dbf372ef43f3b75193990b548a698cf224d6937e562d1a": {
       "source": "guidelines/PMC11588934-PD-delirium-psychosis-2024-fulltext.xml",
@@ -88464,6 +88974,90 @@
       "firstSix": "Screening for depression is recommended annually",
       "sha256": "16ffb22bd2838f50bd2c1cba9b4c18f53b4fbe49d93c3d8ccc0b098f06943206"
     },
+    "question/mcq-85986952168024a2fc642cbe/opening@b9535cb4e60c8fa57b6010483958935759d66050966d63c5107168a0b8fb6349": {
+      "source": "guidelines/NICE-NG222-2022-depression-in-adults-full-recommendations.html",
+      "locator": "section: 1.16.11",
+      "firstSix": "Ensure teams providing CRHT interventions to",
+      "sha256": "b78dc996954aed9be55e56dac17f5f500e7130e00eecf636ccd71769450af096"
+    },
+    "question/mcq-85986952168024a2fc642cbe/opening@dc5fb30bf7d55a4fa0fdc847c78b638638e0836c8259e3ff2a9b3d259c077c4b": {
+      "source": "guidelines/NICE-NG222-2022-depression-in-adults-full-recommendations.html",
+      "locator": "section: 1.16.15",
+      "firstSix": "Consider using CRHT teams for people",
+      "sha256": "42290f30330aac0d056cce9f9046e4ed50f075e495ecc0c056e292cae38b44a2"
+    },
+    "question/mcq-85986952168024a2fc642cbe/option/0@ccbb6d608b59633b0d3a628185cf1cccb27590a328627a112447fcb27f1d6791": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1017",
+      "firstSix": "Staff in a busy primary care",
+      "sha256": "e9185042397dc1a31b6587e6a436e91838789ab17b527aaad498b7a65483156c"
+    },
+    "question/mcq-85986952168024a2fc642cbe/option/1@5f69095427733aa3e649327aebd8a196c1acf665900bc36e6ad0ae82c570477f": {
+      "source": "guidelines/NICE-NG222-2022-depression-in-adults-full-recommendations.html",
+      "locator": "section: 1.16.10",
+      "firstSix": "Consider crisis resolution and home treatment",
+      "sha256": "0214568de8b37b6e79d18cdf43f43b13db82fb3fcf6c4372207a184a67c016df"
+    },
+    "question/mcq-85986952168024a2fc642cbe/option/2@e50752abaf7cd15fa338f8becc4b1b5da10d44fe8c61b0b7d098e946145b4671": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1014",
+      "firstSix": "It involves coordination between the patient",
+      "sha256": "0aea7793522796bf6a17dadecdd49ef7b80326b89f075bb3d5151b7c53a7fe6f"
+    },
+    "question/mcq-85986952168024a2fc642cbe/option/3@44f98e1baaa23e2cc2ff81a773ce4f32e7d8aec53a6e799e467456d02e744dac": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1018",
+      "firstSix": "Referral to a mental health professional",
+      "sha256": "10267d6d27248f0a63f693f096940b06f5bb6706fc3b3735e91d86ddd5c89599"
+    },
+    "question/mcq-85986952168024a2fc642cbe/trap@cf8408ae14849a3ae233e90b7a166e72a23832dacf26378d99f4b7493e31245d": {
+      "source": "guidelines/NICE-NG222-2022-depression-in-adults-full-recommendations.html",
+      "locator": "section: 1.16.11",
+      "firstSix": "Ensure teams providing CRHT interventions to",
+      "sha256": "b78dc996954aed9be55e56dac17f5f500e7130e00eecf636ccd71769450af096"
+    },
+    "question/mcq-86553ffd9d4634598286984c/opening@e081c237aa1b9666c60ada3174564043ba7e8b8291b9139a6166895fc718722e": {
+      "source": "guidelines/NICE-NG222-2022-depression-in-adults-full-recommendations.html",
+      "locator": "section: 1.9.1",
+      "firstSix": "If a person's depression has not",
+      "sha256": "200c761a97187942c636992c3d610d8d024bd5c83a206bb37c35a0af57234675"
+    },
+    "question/mcq-86553ffd9d4634598286984c/opening@e0b0915be56c847653dd160cb18736029c0369624db6d81480b80a417ae21b4f": {
+      "source": "guidelines/NICE-NG222-2022-depression-in-adults-full-recommendations.html",
+      "locator": "section: 1.9.1",
+      "firstSix": "If a person's depression has not",
+      "sha256": "200c761a97187942c636992c3d610d8d024bd5c83a206bb37c35a0af57234675"
+    },
+    "question/mcq-86553ffd9d4634598286984c/option/0@7d4ee7a23cbc3b572594e505bc72b643a83f807bbb719f5463f44fb3a9349fca": {
+      "source": "guidelines/PMC11351064-CANMAT-depression-fulltext.html",
+      "locator": "section: Q.7.d. When and how Should Antidepressants be Switched?",
+      "firstSix": "At that point the decision should",
+      "sha256": "9ba8a58edc479d325a42b61a4ad122fb24bdffdbe857b7fbe84e369561806028"
+    },
+    "question/mcq-86553ffd9d4634598286984c/option/1@fec4090be38ccdc30784e2fe344eeba20abe604de377138a0d0e38c6e3aa5f4c": {
+      "source": "guidelines/NICE-NG222-2022-depression-in-adults-full-recommendations.html",
+      "locator": "section: 1.9.1",
+      "firstSix": "If any of these are the",
+      "sha256": "f19523861cca43e39d9b9572f87dc250de88520bf63667c9a975f7476633bfa4"
+    },
+    "question/mcq-86553ffd9d4634598286984c/option/2@13860aa98a6931ca25aa936d555e9d0cce55005e3f21c19e6afb1d58a5fda2a7": {
+      "source": "guidelines/PMC11351064-CANMAT-depression-fulltext.html",
+      "locator": "section: Q.7.d. When and how Should Antidepressants be Switched?",
+      "firstSix": "At that point the decision should",
+      "sha256": "9ba8a58edc479d325a42b61a4ad122fb24bdffdbe857b7fbe84e369561806028"
+    },
+    "question/mcq-86553ffd9d4634598286984c/option/3@766bb09f5e7cb7b80aaf481a1bf146eb9900cf4fe5d6e5a9fa2551cdaa5fa70c": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1014",
+      "firstSix": "Appreciating this point is especially important",
+      "sha256": "7956ff86c1473db0bd8215fafe20549e5ea7ebf860269cc11ee9541852e72df3"
+    },
+    "question/mcq-86553ffd9d4634598286984c/trap@2540b7756b931fdb50f5551ea1d2abf745a762e511fabdbe18b76c08f74f92c9": {
+      "source": "guidelines/PMC11351064-CANMAT-depression-fulltext.html",
+      "locator": "section: Q.7.d. When and how Should Antidepressants be Switched?",
+      "firstSix": "Notably if early improvement is not",
+      "sha256": "a0f468fba46937272811ff868cc4319bba08794c71080e53220754f18b6d7581"
+    },
     "question/mcq-8851e9f87c2f799a7f9cdeb7/opening@824edcbbce15494f40aa63a97652bfafdb50ac302f1605a2e079f0d1a99b9231": {
       "source": "guidelines/PMC11561004-PD-motor-guideline-2024-fulltext.xml",
       "locator": "section: Should a switch of monotherapy or a combination therapy be considered for PD patients with inadequate efficacy, who have not yet experienced motor complications (fluctuations/dyskinesias)?",
@@ -88559,6 +89153,54 @@
       "locator": "PDF p. 6",
       "firstSix": "Document this either objectively 30 in",
       "sha256": "39eaea0a254af49c6b46d3ab5d805b8f7a1b2dd1b3c36ba943ed58778ad6d136"
+    },
+    "question/mcq-88e4516a9e2f64e1b52015f6/opening@2b6e16d7ba74a4fcac35f54eff9333ad032dca2f8c48fa17dea9287e2ea32523": {
+      "source": "guidelines/PMC11403384-WHS-pressure-ulcer-guidelines-2023-update-fulltext.xml",
+      "locator": "section: PALLIATIVE WOUND CARE FOR SERIOUSLY ILL PATIENTS WITH PRESSURE ULCERS",
+      "firstSix": "Clinicians must recognize that patients and",
+      "sha256": "9a7ea996f17224d938ee4536ebef19eea913441a8abfe850e1edae719cad5208"
+    },
+    "question/mcq-88e4516a9e2f64e1b52015f6/opening@6dd3d06532a4a50cf43ec24ebf42565775a6229c211fe50544029072bb32e8c7": {
+      "source": "Hazzard 8e",
+      "locator": "p. 698",
+      "firstSix": "Prevention should still consist of use",
+      "sha256": "4cb93008379d27900f24d19ff3bb3108bd7d510842b7f2098b43119c2cf3525f"
+    },
+    "question/mcq-88e4516a9e2f64e1b52015f6/option/0@254dac6f207aa0ecbb232cda0eddf9f602afefaf972488b1c331a30bec95fe72": {
+      "source": "guidelines/PMC11403384-WHS-pressure-ulcer-guidelines-2023-update-fulltext.xml",
+      "locator": "section: PALLIATIVE WOUND CARE FOR SERIOUSLY ILL PATIENTS WITH PRESSURE ULCERS",
+      "firstSix": "These wishes should be documented accordingly",
+      "sha256": "00aac6c4e5bbe63c350208c9c529bb30f46af440fcc8d020fe7418fd133eed2c"
+    },
+    "question/mcq-88e4516a9e2f64e1b52015f6/option/0@ecd5b27b4a5281e413c069314c4a23734742705760e3f1aa58769160d4fbd427": {
+      "source": "guidelines/PMC11403384-WHS-pressure-ulcer-guidelines-2023-update-fulltext.xml",
+      "locator": "section: PALLIATIVE WOUND CARE FOR SERIOUSLY ILL PATIENTS WITH PRESSURE ULCERS",
+      "firstSix": "When pressure-reducing support surfaces are used",
+      "sha256": "e2a3ab70d69190763ffaf4d8ea03e905d31d8584e399bd3dd5aedcdb75921d54"
+    },
+    "question/mcq-88e4516a9e2f64e1b52015f6/option/1@b7c67a4a7e84ad94985c47cf49eea2af9344db7590cb0c480018684aaa3a5cf7": {
+      "source": "guidelines/PMC11403384-WHS-pressure-ulcer-guidelines-2023-update-fulltext.xml",
+      "locator": "section: PALLIATIVE WOUND CARE FOR SERIOUSLY ILL PATIENTS WITH PRESSURE ULCERS",
+      "firstSix": "Exact turning intervals for optimal pressure",
+      "sha256": "a69783694449866b6ab0a14bef20d464923a057023c5f8f6721cc2b8b6293e1e"
+    },
+    "question/mcq-88e4516a9e2f64e1b52015f6/option/2@e55ef89bde2ed5db27f06259724a268444fbd9384817f54dc551d97c1816f204": {
+      "source": "guidelines/PMC11403384-WHS-pressure-ulcer-guidelines-2023-update-fulltext.xml",
+      "locator": "section: PALLIATIVE WOUND CARE FOR SERIOUSLY ILL PATIENTS WITH PRESSURE ULCERS",
+      "firstSix": "Level III Principle When possible standard",
+      "sha256": "39e366c039819b4648388b71cd29ed8404b305e3dccd8834101e4480bbd82166"
+    },
+    "question/mcq-88e4516a9e2f64e1b52015f6/option/3@7e7ff697d15a8676d25eb92ce8f0147de72af08ae38b1a2b9b1734a8dbd2679e": {
+      "source": "guidelines/PMC11403384-WHS-pressure-ulcer-guidelines-2023-update-fulltext.xml",
+      "locator": "section: PALLIATIVE WOUND CARE FOR SERIOUSLY ILL PATIENTS WITH PRESSURE ULCERS",
+      "firstSix": "This must be balanced with the",
+      "sha256": "4ca8568a0fdc4fe5cf5e57cd3e560db9fc8a1a26e44e86e2d36b1ef69d1cf8da"
+    },
+    "question/mcq-88e4516a9e2f64e1b52015f6/trap@73ee8a6f38aa93a6b53acdc19cdf8d42ff47af7faa3daa9dbdfbd36bd9579a0a": {
+      "source": "guidelines/PMC11403384-WHS-pressure-ulcer-guidelines-2023-update-fulltext.xml",
+      "locator": "section: PALLIATIVE WOUND CARE FOR SERIOUSLY ILL PATIENTS WITH PRESSURE ULCERS",
+      "firstSix": "When pressure-reducing support surfaces are used",
+      "sha256": "e2a3ab70d69190763ffaf4d8ea03e905d31d8584e399bd3dd5aedcdb75921d54"
     },
     "question/mcq-89b9366a46b2b018e395e184/opening@40fda7e7b0c5c546234b4b38c8175bbd8944fcbb9220e2f1bbc02a2151575dba": {
       "source": "guidelines/PMC13506391-Parkinson-diagnosis-clinical-guidelines-2026-fulltext.xml",
@@ -89051,6 +89693,48 @@
       "locator": "p. 927",
       "firstSix": "In patients whose antipsychotic medications are",
       "sha256": "1e919fc9cbe1d4c54a348499d02e6937660addcbc47a6d6660765fdeac8fd6b8"
+    },
+    "question/mcq-940fd3f38c80a7b8f75ad22a/opening@4b17db9604a7a4b26e54dd49f1147ed67f15a7f30af9007f968d4f2cb8289620": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1014",
+      "firstSix": "It involves coordination between the patient",
+      "sha256": "0aea7793522796bf6a17dadecdd49ef7b80326b89f075bb3d5151b7c53a7fe6f"
+    },
+    "question/mcq-940fd3f38c80a7b8f75ad22a/opening@791e5ad20095fe3acc64264801fde32ede426aafab2d444ed08556443baa24bf": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1014",
+      "firstSix": "It involves coordination between the patient",
+      "sha256": "0aea7793522796bf6a17dadecdd49ef7b80326b89f075bb3d5151b7c53a7fe6f"
+    },
+    "question/mcq-940fd3f38c80a7b8f75ad22a/option/0@2951c6dbc343c935d6ac75b50709c40ebd6266ecfb8969b112e5f8c628e41736": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1014",
+      "firstSix": "It involves coordination between the patient",
+      "sha256": "0aea7793522796bf6a17dadecdd49ef7b80326b89f075bb3d5151b7c53a7fe6f"
+    },
+    "question/mcq-940fd3f38c80a7b8f75ad22a/option/1@c0280b3eea127b8b22ff1750ab8b05e81026a4e5b992f4eab5dba45508b219a6": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1014",
+      "firstSix": "It involves coordination between the patient",
+      "sha256": "0aea7793522796bf6a17dadecdd49ef7b80326b89f075bb3d5151b7c53a7fe6f"
+    },
+    "question/mcq-940fd3f38c80a7b8f75ad22a/option/2@57d20a54ff07fa3d130f2ff9c15a92e601d03694982dd2816fa3c2b915af0dc6": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1014",
+      "firstSix": "It involves coordination between the patient",
+      "sha256": "0aea7793522796bf6a17dadecdd49ef7b80326b89f075bb3d5151b7c53a7fe6f"
+    },
+    "question/mcq-940fd3f38c80a7b8f75ad22a/option/3@92d4118bdb760185450a1c1bd0f7d063bb92c4328923ad69d4cd8170ac4b1ed9": {
+      "source": "guidelines/NICE-NG222-2022-depression-in-adults-full-recommendations.html",
+      "locator": "section: 1.16.7",
+      "firstSix": "Collaborative care for people with depression",
+      "sha256": "9ec3cc7b1cd36de77bac4241a03247c981d01b2dd1d27ef8636af129393a64a3"
+    },
+    "question/mcq-940fd3f38c80a7b8f75ad22a/trap@59334b6978a1f20d2574877e67e3c9562541ffff7066707772defe25fef562a7": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1014",
+      "firstSix": "It involves coordination between the patient",
+      "sha256": "0aea7793522796bf6a17dadecdd49ef7b80326b89f075bb3d5151b7c53a7fe6f"
     },
     "question/mcq-94e84a40e8ac550ca60e108f/opening@903f7366d2dcdbcae63113b4b3a6d7ded0e43dfe417c80aac6341cd1fc01ffbc": {
       "source": "guidelines/eScholarship-1zd719dv-Postuma-2015-MDS-PD-clinical-diagnostic-criteria-fulltext.pdf",
@@ -89574,6 +90258,42 @@
       "firstSix": "E Severity Symptoms are severe enough",
       "sha256": "1f19a93845b4a49ba80a7df8a580569dcb2b7e0a0bdd15ac57f7237cd5d40822"
     },
+    "question/mcq-9deab29c9835ee48038f23db/opening@d12954ecf45e175368878c6bd8e2442b7ef0a3348def97da1d79faa016ee4011": {
+      "source": "guidelines/IPIG-4th-ed-web-Nutrition-section.html",
+      "locator": "section: Supporting Information",
+      "firstSix": "Individuals with an existing PI have",
+      "sha256": "a838463f4ea5b5c21f64d4f7f8f88f21c23d713704f1a9fc14313cc98a3fcbd2"
+    },
+    "question/mcq-9deab29c9835ee48038f23db/option/0@411c704f1b7119bc8c9579f571f31941701d6e700fa2b94145b18b9fac314fe5": {
+      "source": "guidelines/IPIG-4th-ed-web-Nutrition-section.html",
+      "locator": "section: Supporting Information",
+      "firstSix": "Nutrition assessment and planning Individuals with",
+      "sha256": "d571e48e7c2cd9f971aa95f1116d471725d17d5256672edcb346a654a178fb37"
+    },
+    "question/mcq-9deab29c9835ee48038f23db/option/1@e91b01d8b80a826eebdfacbc07453e0c94591ed88ed620b896b321a0652ae8b8": {
+      "source": "guidelines/IPIG-4th-ed-web-Nutrition-section.html",
+      "locator": "section: Supporting Information",
+      "firstSix": "A two-step approach to nutrition assessment",
+      "sha256": "1436eeb00ee01fa0b780c18316a880c986436a4d2af32ae1597bce5707496f96"
+    },
+    "question/mcq-9deab29c9835ee48038f23db/option/2@49659eab69378337ed490089b396f075caa243dc456021a16c4aee5ec1233bc4": {
+      "source": "Hazzard 8e",
+      "locator": "p. 685",
+      "firstSix": "However these laboratory values should not",
+      "sha256": "6ad49547ebd089661ec5001af3c68169f1d689c846806673eab04b6e108d6072"
+    },
+    "question/mcq-9deab29c9835ee48038f23db/option/3@49b97c7631b8c8028c39139c28bdf81a64c07ac1c67fcc6ef63cda34f713e001": {
+      "source": "guidelines/PMC11403384-WHS-pressure-ulcer-guidelines-2023-update-fulltext.xml",
+      "locator": "section: Guideline 2.5:",
+      "firstSix": "Give vitamin and mineral supplements if",
+      "sha256": "c3ff4cecc407e938235558e60bd007e1146764d7761b4279309c346e7f0c6086"
+    },
+    "question/mcq-9deab29c9835ee48038f23db/trap@477b96c8163d9bd8b99777f9cd745ca2290e16bb4577c1f9d9c52b232054b7fe": {
+      "source": "guidelines/IPIG-4th-ed-web-Nutrition-section.html",
+      "locator": "section: Supporting Information",
+      "firstSix": "Individuals with an existing PI have",
+      "sha256": "a838463f4ea5b5c21f64d4f7f8f88f21c23d713704f1a9fc14313cc98a3fcbd2"
+    },
     "question/mcq-9e8b34a1a6ebdbc3336f9c70/opening@604aa12912efdefa8794381332bee54c7e7f76b81d0ab10d48e4fe7938ed11ab": {
       "source": "guidelines/PMC11588934-PD-delirium-psychosis-2024-fulltext.xml",
       "locator": "section: Does a change in Parkinson's disease therapy in people with PD who experience psychosis lead to a reduction in psychotic symptoms?",
@@ -89813,6 +90533,48 @@
       "locator": "section: Core clinical features.",
       "firstSix": "Assessment scales for characterizing and quantifying",
       "sha256": "1c552170143713d3b0fe460e0ea740fcbd1561ed58fc9501983dc96b76a13990"
+    },
+    "question/mcq-a07f65732c4f66ff568008dc/opening@7088d5c3c6949370698754eba8d31f580d3964e0b7b3166f68d54bffee93af21": {
+      "source": "guidelines/NICE-NG222-2022-depression-in-adults-full-recommendations.html",
+      "locator": "section: 1.16.8",
+      "firstSix": "Refer people with more severe depression",
+      "sha256": "ac29a6f7dd5cc39cd29909b984c68153ed8a6eac635c73e2c17ba53dbcab1c05"
+    },
+    "question/mcq-a07f65732c4f66ff568008dc/opening@e1c5d99a727805285b8ceb9e308df1b5198d173fd321dbb905cb7643cf16fd31": {
+      "source": "guidelines/NICE-NG222-2022-depression-in-adults-full-recommendations.html",
+      "locator": "section: 1.16.8",
+      "firstSix": "Refer people with more severe depression",
+      "sha256": "ac29a6f7dd5cc39cd29909b984c68153ed8a6eac635c73e2c17ba53dbcab1c05"
+    },
+    "question/mcq-a07f65732c4f66ff568008dc/option/0@d7e9ef5e3e85c389dd1ec4dea5f0a06e0db8df055c25cc4e32af49ee8a43d078": {
+      "source": "guidelines/NICE-NG222-2022-depression-in-adults-full-recommendations.html",
+      "locator": "section: 1.16.12",
+      "firstSix": "Consider inpatient treatment for people with",
+      "sha256": "dc2d1e3b63c4f9bd5ba87511183f08c9a3e81109d01636d082dc46e27f9ca3ec"
+    },
+    "question/mcq-a07f65732c4f66ff568008dc/option/1@09b92e73848f6cf02273f1e372b5bd24ac86ded3af0d7ee48be2c31602a3eb81": {
+      "source": "guidelines/NICE-NG222-2022-depression-in-adults-full-recommendations.html",
+      "locator": "section: 1.16.8",
+      "firstSix": "Refer people with more severe depression",
+      "sha256": "ac29a6f7dd5cc39cd29909b984c68153ed8a6eac635c73e2c17ba53dbcab1c05"
+    },
+    "question/mcq-a07f65732c4f66ff568008dc/option/2@f574c1f1fa159432dbdbbf53a1f9429e9860fb8f907de72822372054cc751157": {
+      "source": "guidelines/NICE-NG222-2022-depression-in-adults-full-recommendations.html",
+      "locator": "section: 1.10.7",
+      "firstSix": "For people with chronic depressive symptoms",
+      "sha256": "2bd562af8e383eeb1735ea2aab95c1efbab2d567420057b1bd922dc1661514c0"
+    },
+    "question/mcq-a07f65732c4f66ff568008dc/option/3@c94702106ca23131bcca10c46c823b49db1e4c3691df8c5d6117fdcd81b63ff8": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1014",
+      "firstSix": "Especially if symptoms remain mild it",
+      "sha256": "7e12481db86dfb0dad617e0f3a2e27e15d189475ab72787aa5f85d9e9b6eaec0"
+    },
+    "question/mcq-a07f65732c4f66ff568008dc/trap@a2d6061b44f071bfec5dab459d72c4522fb30831d025cb52323ecd25b8c79a68": {
+      "source": "guidelines/NICE-NG222-2022-depression-in-adults-full-recommendations.html",
+      "locator": "section: 1.16.12",
+      "firstSix": "Consider inpatient treatment for people with",
+      "sha256": "dc2d1e3b63c4f9bd5ba87511183f08c9a3e81109d01636d082dc46e27f9ca3ec"
     },
     "question/mcq-a0c6f1d5d340c2ee4137fc2b/opening@e1db2aa56a1738c2fa1987ba96a6f907dddd36a7c75ecfefc6adcb43bb374130": {
       "source": "guidelines/ADA-2026-S16-hospital.pdf",
@@ -90222,6 +90984,54 @@
       "firstSix": "However a more recent randomized placebo-controlled",
       "sha256": "5663b3ad9e59b859b8c639aa55f1550b6ba7157efd30f9ed86f5d54cba5196f5"
     },
+    "question/mcq-a8ad5c44b61ae88b222a573a/key-note@14f793addee6f6dc2d54b6e4f75ac8dace971bc66caeccc8fd3fb8d267bc9ab0": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1016",
+      "firstSix": "Fluoxetine which has a long half-life",
+      "sha256": "1444e3809daf53a4c4ac71aeebe70c32fac3a10816ec83d6aad1d4d4d3db578d"
+    },
+    "question/mcq-a8ad5c44b61ae88b222a573a/key-note@578942af369fcf06ec6a1028aa50c247668f53377c3ab652ce00e9f5351ca6d1": {
+      "source": "guidelines/NICE-NG222-2022-depression-in-adults-full-recommendations.html",
+      "locator": "section: 1.4.18",
+      "firstSix": "When reducing a person's dose of",
+      "sha256": "993ea130f57f63f45c3559562e2d655f4208ef51f6db511582a66e02011dc4f9"
+    },
+    "question/mcq-a8ad5c44b61ae88b222a573a/opening@7d6881cbe424e5f645896be1ace4fe166f4bea07978adc7e24477a74d82632ff": {
+      "source": "guidelines/NICE-NG222-2022-depression-in-adults-full-recommendations.html",
+      "locator": "section: 1.4.18",
+      "firstSix": "allow 1 to 2 weeks to",
+      "sha256": "7c34eb1122eb7a0bab72c18b114fbf0238f7758b7ca008283962ffe47762d863"
+    },
+    "question/mcq-a8ad5c44b61ae88b222a573a/option/0@80d0d8ccd46f7774d089430cf2d5656219e89a56d7a7ba881b44f296104ae77f": {
+      "source": "guidelines/NICE-NG222-2022-depression-in-adults-full-recommendations.html",
+      "locator": "section: 1.4.16",
+      "firstSix": "When stopping a person's antidepressant medication",
+      "sha256": "4a6caeb05f6d6cf8d40978bff0bcac1ef890f97c411d2a9962d16e1bd67a49a2"
+    },
+    "question/mcq-a8ad5c44b61ae88b222a573a/option/1@ba8f5c85a87a5550cb4c86a00868c930b3c53297db512c7a5bc5ffefa9f665d2": {
+      "source": "guidelines/NICE-NG222-2022-depression-in-adults-full-recommendations.html",
+      "locator": "section: 1.4.18",
+      "firstSix": "When reducing a person's dose of",
+      "sha256": "993ea130f57f63f45c3559562e2d655f4208ef51f6db511582a66e02011dc4f9"
+    },
+    "question/mcq-a8ad5c44b61ae88b222a573a/option/2@2f3bfc07ec7d548a0c601b912f9e63dfe00fbcefa5d62e6e0092c49ac04aa02a": {
+      "source": "guidelines/NICE-NG222-2022-depression-in-adults-full-recommendations.html",
+      "locator": "section: 1.4.18",
+      "firstSix": "When reducing a person's dose of",
+      "sha256": "993ea130f57f63f45c3559562e2d655f4208ef51f6db511582a66e02011dc4f9"
+    },
+    "question/mcq-a8ad5c44b61ae88b222a573a/option/3@be82e69fc61afd986e644e60ca48b7e40e4cd1c310506160f865a8946d315a3e": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1016",
+      "firstSix": "In this background the only settings",
+      "sha256": "d07aeee204fe20c6f853fc18a3edf57e27a12956fdda91c2894d7641e25b762f"
+    },
+    "question/mcq-a8ad5c44b61ae88b222a573a/trap@e1901deb515ca82dcfb9fb34ab87f23874bb67b3d3c4885a90700f8c3206eb24": {
+      "source": "guidelines/NICE-NG222-2022-depression-in-adults-full-recommendations.html",
+      "locator": "section: 1.4.18",
+      "firstSix": "When reducing a person's dose of",
+      "sha256": "993ea130f57f63f45c3559562e2d655f4208ef51f6db511582a66e02011dc4f9"
+    },
     "question/mcq-a8b4dccfd6b03571d018bba8/opening@0f7ee785ac906700554e7c13d6fd3e9802ebf08bc8ee1245df2a197ea3a8e93d": {
       "source": "Hazzard 8e",
       "locator": "p. 944",
@@ -90468,6 +91278,48 @@
       "firstSix": "Overall evidence in support of fludrocortisone",
       "sha256": "04164773cdaa6c98a9692fdd0522c6ccea8db13c5dddca6cf14438dad230a9d6"
     },
+    "question/mcq-b26344f229381990700e0919/opening@4a399b0fba2859549331d30973e2bf8efb36fe52de0ac8556c0f2f6782d93a00": {
+      "source": "Hazzard 8e",
+      "locator": "p. 692",
+      "firstSix": "High energy high protein supplements are",
+      "sha256": "daf12fa29ee25a7266e52d452422d23ced6bc99a372888fc56fa929957669082"
+    },
+    "question/mcq-b26344f229381990700e0919/opening@9cdde5c3fc81052878cb75857be3b6c83f5ea5fea262d9ae5c7c4fbafd01aa00": {
+      "source": "guidelines/PMC11403384-WHS-pressure-ulcer-guidelines-2023-update-fulltext.xml",
+      "locator": "section: NUTRITION",
+      "firstSix": "The unique contribution of specific vitamins",
+      "sha256": "eaec14d23c9a534e1a71ac8343ba1d548f8f8e46f1d502f1a754fd4a5109eff8"
+    },
+    "question/mcq-b26344f229381990700e0919/option/0@f85e2012c2da19474fe8067064de7b359479972fd66108b5455855169678d2ec": {
+      "source": "Hazzard 8e",
+      "locator": "p. 692",
+      "firstSix": "No evidence exists for use of",
+      "sha256": "46b9c7c9bc422e8a0616f5ef8a511ac270b28831b26c8d8eed060d72c28d2967"
+    },
+    "question/mcq-b26344f229381990700e0919/option/1@733f74693e685b7545d8a81c33c614b4ba9ce21a7716455661d8f4421789acad": {
+      "source": "Hazzard 8e",
+      "locator": "p. 692",
+      "firstSix": "High energy high protein supplements are",
+      "sha256": "daf12fa29ee25a7266e52d452422d23ced6bc99a372888fc56fa929957669082"
+    },
+    "question/mcq-b26344f229381990700e0919/option/2@70bee38c20f9d5de593ed69560de524663ef8aa9d403af820b95d73e7286f715": {
+      "source": "guidelines/PMC11403384-WHS-pressure-ulcer-guidelines-2023-update-fulltext.xml",
+      "locator": "section: NUTRITION",
+      "firstSix": "The unique contribution of specific vitamins",
+      "sha256": "eaec14d23c9a534e1a71ac8343ba1d548f8f8e46f1d502f1a754fd4a5109eff8"
+    },
+    "question/mcq-b26344f229381990700e0919/option/3@e2f8df0f4bbdd2112827fe0d4e75861f9fa8b5b06c38a2fa9ef593b3762c6779": {
+      "source": "Hazzard 8e",
+      "locator": "p. 692",
+      "firstSix": "A daily multivitamin and mineral supplement",
+      "sha256": "a111d55f6ded3f5bd308ee01fc5080be86238aa4dc81ea4ef67a7a2ffc8b79fd"
+    },
+    "question/mcq-b26344f229381990700e0919/trap@8cba5f9eb3440a69036fe8aeec9bf14312cc0010df68bedafdd14fdcc435113a": {
+      "source": "guidelines/PMC11403384-WHS-pressure-ulcer-guidelines-2023-update-fulltext.xml",
+      "locator": "section: NUTRITION",
+      "firstSix": "The unique contribution of specific vitamins",
+      "sha256": "eaec14d23c9a534e1a71ac8343ba1d548f8f8e46f1d502f1a754fd4a5109eff8"
+    },
     "question/mcq-b2b02a22bd38319250ff3f73/opening@a926ca591976478efc20b302807472e61f28c0e9d0e7e4389f04302f86468195": {
       "source": "guidelines/eScholarship-1zd719dv-Postuma-2015-MDS-PD-clinical-diagnostic-criteria-fulltext.pdf",
       "locator": "PDF p. 5",
@@ -90539,6 +91391,48 @@
       "locator": "p. 925",
       "firstSix": "Support groups can provide caregivers with",
       "sha256": "3bd738f3218c734418e48bedd8864b54a51e7cf5b5ead8bd32eac41335e9f549"
+    },
+    "question/mcq-b3f79b5c49979f15875c9a71/opening@caca52bdc0af9ebd552166d89babdae4b61444398a4bb7040501d280330f5af0": {
+      "source": "Hazzard 8e",
+      "locator": "p. 697",
+      "firstSix": "On the other hand clinicians should",
+      "sha256": "6b9dac28115230d84594a6dab0a70cc3f87119f535262513feefc63a273c9979"
+    },
+    "question/mcq-b3f79b5c49979f15875c9a71/opening@d0c66b77b03ba6fe4c415f745772c7cfddadb41f1a6e7604edcd34344d03c519": {
+      "source": "guidelines/PMC11403384-WHS-pressure-ulcer-guidelines-2023-update-fulltext.xml",
+      "locator": "section: PALLIATIVE WOUND CARE FOR SERIOUSLY ILL PATIENTS WITH PRESSURE ULCERS",
+      "firstSix": "Since these antiseptics may be cytotoxic",
+      "sha256": "d263c1cb037bdec229db3a288d5c7c198cd206664aa61ee41f4d020018f8f96b"
+    },
+    "question/mcq-b3f79b5c49979f15875c9a71/option/0@d0e70109646176812ce46c17b993b03d918cda8ae18a557db5695f236a2e2801": {
+      "source": "Hazzard 8e",
+      "locator": "p. 697",
+      "firstSix": "These antiseptic agents have been shown",
+      "sha256": "1e95c7ebf07962aff31cee8e1f4d230f8380defe3a9ed553be8d298b78bb068a"
+    },
+    "question/mcq-b3f79b5c49979f15875c9a71/option/1@543ef3f5d60ece6deea4016a366857337a3f91786b90a3962b09955bbc558783": {
+      "source": "guidelines/PMC11403384-WHS-pressure-ulcer-guidelines-2023-update-fulltext.xml",
+      "locator": "section: PALLIATIVE WOUND CARE FOR SERIOUSLY ILL PATIENTS WITH PRESSURE ULCERS",
+      "firstSix": "Cleansing the wound with antiseptics such",
+      "sha256": "a793e70fc2b969c926d721fcdbdda676b2c577a91e3a1aba27110830ea7c1188"
+    },
+    "question/mcq-b3f79b5c49979f15875c9a71/option/2@d45eae3517e1606c12a0ba44bf4f15c2fd8075f33505624c1b6f1a1b365283ee": {
+      "source": "Hazzard 8e",
+      "locator": "p. 697",
+      "firstSix": "On the other hand clinicians should",
+      "sha256": "6b9dac28115230d84594a6dab0a70cc3f87119f535262513feefc63a273c9979"
+    },
+    "question/mcq-b3f79b5c49979f15875c9a71/option/3@1e2e668d39ea0cac5b8bd54f9ec2ed8dba1b11b8c7405f37244695eb3c9460b1": {
+      "source": "Hazzard 8e",
+      "locator": "p. 697",
+      "firstSix": "PI with odorous drainage in patients",
+      "sha256": "faeab49099a5d1b6656fabe6cf561262fd9ae0e7f37f511c1bd7996ed7025c87"
+    },
+    "question/mcq-b3f79b5c49979f15875c9a71/trap@15478e28290b83beaefcfae4df4740220deda7a5e10f0178c49c1f2ec5722e17": {
+      "source": "Hazzard 8e",
+      "locator": "p. 697",
+      "firstSix": "On the other hand clinicians should",
+      "sha256": "6b9dac28115230d84594a6dab0a70cc3f87119f535262513feefc63a273c9979"
     },
     "question/mcq-b46dee1b712ef7233b180dfd/opening@f80d310baf9f2b338a7d55ec97b3bd4d536ff1c510142b00d10966b0234111ef": {
       "source": "guidelines/EMA-Leqembi-product-information-2026.pdf",
@@ -90684,6 +91578,96 @@
       "firstSix": "Overall there is little evidence that",
       "sha256": "f1f2341b7e438301ec727ed4c1afe01fa32e6bbdb803fbf735f4b268a2a80b5a"
     },
+    "question/mcq-b6e323a2671c0eac63588c07/opening@bb218b779b2cde6f5e1626c4868d0db3f129eeb3137e00b9da8f2ccc46ec9c03": {
+      "source": "guidelines/PMC11403384-WHS-pressure-ulcer-guidelines-2023-update-fulltext.xml",
+      "locator": "section: PALLIATIVE WOUND CARE FOR SERIOUSLY ILL PATIENTS WITH PRESSURE ULCERS",
+      "firstSix": "There is no validated risk stratification",
+      "sha256": "4429f7bf12abc3187146d4b216b130d665e9e607ff1ebb6bb4acbbaae72cec5d"
+    },
+    "question/mcq-b6e323a2671c0eac63588c07/opening@c1dba245036b2532c90647e1bbd30af583bb06ebe122039b4b523d413fe49867": {
+      "source": "guidelines/PMC11403384-WHS-pressure-ulcer-guidelines-2023-update-fulltext.xml",
+      "locator": "section: PALLIATIVE WOUND CARE FOR SERIOUSLY ILL PATIENTS WITH PRESSURE ULCERS",
+      "firstSix": "STAT SystemicSkin Failure and pressure ulcers",
+      "sha256": "1d06c27e2810a8eac8d64e793a76b838e6563c6227f08ca884dc8cd6921e1d50"
+    },
+    "question/mcq-b6e323a2671c0eac63588c07/option/0@7baba4d6a32751f42ec2b02f5396690ae161988ad6fbf24446fdb752567bf4c6": {
+      "source": "guidelines/PMC11403384-WHS-pressure-ulcer-guidelines-2023-update-fulltext.xml",
+      "locator": "section: PALLIATIVE WOUND CARE FOR SERIOUSLY ILL PATIENTS WITH PRESSURE ULCERS",
+      "firstSix": "There is no validated risk stratification",
+      "sha256": "4429f7bf12abc3187146d4b216b130d665e9e607ff1ebb6bb4acbbaae72cec5d"
+    },
+    "question/mcq-b6e323a2671c0eac63588c07/option/1@1c8f1af2625ee051af3a4b7723c0651b13e29444db12949270d50ae4b256ec9d": {
+      "source": "guidelines/PMC11403384-WHS-pressure-ulcer-guidelines-2023-update-fulltext.xml",
+      "locator": "section: PALLIATIVE WOUND CARE FOR SERIOUSLY ILL PATIENTS WITH PRESSURE ULCERS",
+      "firstSix": "The same survey found a lack",
+      "sha256": "b3a68e1145f5d825569852a5711d3b8dca82fa20fda48ee40ddba8cbfb8ff22b"
+    },
+    "question/mcq-b6e323a2671c0eac63588c07/option/2@c7501761df176e8a3f4c5a59f1b828c9455ae03578e96b5ebbc676cd5315d81e": {
+      "source": "guidelines/PMC11403384-WHS-pressure-ulcer-guidelines-2023-update-fulltext.xml",
+      "locator": "section: PALLIATIVE WOUND CARE FOR SERIOUSLY ILL PATIENTS WITH PRESSURE ULCERS",
+      "firstSix": "Generally these changes are not considered",
+      "sha256": "38ec922454abf269c712cbfdda40668c05819fbc5e886695ca923d8e524e0c13"
+    },
+    "question/mcq-b6e323a2671c0eac63588c07/option/3@ccabeb9f7044f1d57f17b4bf37ae7fc8f76c2e90a0e2c9a2a152c1b0fc503776": {
+      "source": "guidelines/PMC11403384-WHS-pressure-ulcer-guidelines-2023-update-fulltext.xml",
+      "locator": "section: PALLIATIVE WOUND CARE FOR SERIOUSLY ILL PATIENTS WITH PRESSURE ULCERS",
+      "firstSix": "Currently it is unclear whether SCALE",
+      "sha256": "ba96db71a88a09accd27ce67ba3b22ea47ba87f955166408bd6f9988629baf9b"
+    },
+    "question/mcq-b6e323a2671c0eac63588c07/trap@78725f7dce619954724cedd67ac53b0d12c1aef871fc37bb4b0e19235c4b859f": {
+      "source": "guidelines/PMC11403384-WHS-pressure-ulcer-guidelines-2023-update-fulltext.xml",
+      "locator": "section: PALLIATIVE WOUND CARE FOR SERIOUSLY ILL PATIENTS WITH PRESSURE ULCERS",
+      "firstSix": "There is no validated risk stratification",
+      "sha256": "4429f7bf12abc3187146d4b216b130d665e9e607ff1ebb6bb4acbbaae72cec5d"
+    },
+    "question/mcq-b6e64b3fab0929e225111d7b/opening@1d3bccbf3842a2340348e96283212afc0c831c15b1b46801bd18faf6906a4f6c": {
+      "source": "guidelines/NICE-NG222-2022-depression-in-adults-full-recommendations.html",
+      "locator": "section: 1.9.1",
+      "firstSix": "If a person's depression has not",
+      "sha256": "200c761a97187942c636992c3d610d8d024bd5c83a206bb37c35a0af57234675"
+    },
+    "question/mcq-b6e64b3fab0929e225111d7b/opening@4682fcbb53b7c4f11ebde02c1fd701f1d3d60c956ed2a06191f8ff37939d5796": {
+      "source": "guidelines/NICE-NG222-2022-depression-in-adults-full-recommendations.html",
+      "locator": "section: 1.9.1",
+      "firstSix": "If a person's depression has not",
+      "sha256": "200c761a97187942c636992c3d610d8d024bd5c83a206bb37c35a0af57234675"
+    },
+    "question/mcq-b6e64b3fab0929e225111d7b/option/0@5b7d77cf7c4f38b0f970c493ec8d95fef5f6066e2689c9e836ee34c44b547066": {
+      "source": "guidelines/NICE-NG222-2022-depression-in-adults-full-recommendations.html",
+      "locator": "section: 1.9.4",
+      "firstSix": "If a person's depression has had",
+      "sha256": "b09c5d816c089799d101d5ec929833d3df74920dcdb53beaabe5249d28e9655a"
+    },
+    "question/mcq-b6e64b3fab0929e225111d7b/option/1@4f1cd0827c8599db5b703f36418dad36d54cf7f3edf9c012a6ed3e597dde9d0d": {
+      "source": "guidelines/NICE-NG222-2022-depression-in-adults-full-recommendations.html",
+      "locator": "section: 1.9.4",
+      "firstSix": "Options include switching to an alternative",
+      "sha256": "85c04aa6695c89df6c366c4b0447786d89cc0b419f3b31858650a77f4c7f38c4"
+    },
+    "question/mcq-b6e64b3fab0929e225111d7b/option/1@8860bdd472d0ed569f79722060cb2efc9b814555ba5a2ddc064828fdf2eb54b7": {
+      "source": "guidelines/NICE-NG222-2022-depression-in-adults-full-recommendations.html",
+      "locator": "section: 1.9.1",
+      "firstSix": "If any of these are the",
+      "sha256": "f19523861cca43e39d9b9572f87dc250de88520bf63667c9a975f7476633bfa4"
+    },
+    "question/mcq-b6e64b3fab0929e225111d7b/option/2@c0da6c3b0e7e240260cf411b636a68da5e9e6e8a45fb9528b589962566b18425": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1014",
+      "firstSix": "The clinician can provide referrals for",
+      "sha256": "a76b64e3e34f353d5e324e5defa3c8b36baab831b3fc73e158510a17c4bb860a"
+    },
+    "question/mcq-b6e64b3fab0929e225111d7b/option/3@c50a727b2afba56b6c1300126ae44f74938d01c513c3c414de692c81ff3b8cdc": {
+      "source": "guidelines/NICE-NG222-2022-depression-in-adults-full-recommendations.html",
+      "locator": "section: 1.9.1",
+      "firstSix": "If any of these are the",
+      "sha256": "f19523861cca43e39d9b9572f87dc250de88520bf63667c9a975f7476633bfa4"
+    },
+    "question/mcq-b6e64b3fab0929e225111d7b/trap@ca63cad3c00ef8603572db246555ae9bd6e9f84cae12f5d3ed9ca9f6d29bc5be": {
+      "source": "guidelines/NICE-NG222-2022-depression-in-adults-full-recommendations.html",
+      "locator": "section: 1.9.1",
+      "firstSix": "If a person's depression has not",
+      "sha256": "200c761a97187942c636992c3d610d8d024bd5c83a206bb37c35a0af57234675"
+    },
     "question/mcq-b6f19b0f1419e117adf922d8/opening@688cdb5a4dd3666b1cebedcdf1a4c675e65e50a438f89c63a2ae1280f674f86f": {
       "source": "Hazzard 8e",
       "locator": "p. 854",
@@ -90719,6 +91703,54 @@
       "locator": "p. 869",
       "firstSix": "On these types of assessments scores",
       "sha256": "fefc7bab7647f85a0ed221ba36d331f065f937b0189f3296f488c3c72636eae2"
+    },
+    "question/mcq-b6f33164f0ecb1de363bd848/opening@69ec67ec423082f9df37e1959e414b9aff15f9de49af2199aa01013dc0e3352b": {
+      "source": "guidelines/NICE-NG222-2022-depression-in-adults-full-recommendations.html",
+      "locator": "section: 1.4.23",
+      "firstSix": "Do not routinely start treatment with",
+      "sha256": "381b7602167a8ad1ff8cb820bfad0e941aadbfeffdf12cd56626e409e0302719"
+    },
+    "question/mcq-b6f33164f0ecb1de363bd848/opening@e1909af45c99b762ca4ebf746ff9c77ba9bbfe393f7ac31cfca449b4d7d008ab": {
+      "source": "guidelines/NICE-NG222-2022-depression-in-adults-full-recommendations.html",
+      "locator": "section: 1.2.12",
+      "firstSix": "If a person with depression is",
+      "sha256": "261cd6116dfeeb7160b122ace0a3011a5c672ffa0de1095fbc65517429bc3452"
+    },
+    "question/mcq-b6f33164f0ecb1de363bd848/option/0@08ca0423e86966028e917731d26e297dd17877e3f1418f032716067cddaf324b": {
+      "source": "guidelines/NICE-NG222-2022-depression-in-adults-full-recommendations.html",
+      "locator": "section: 1.4.23",
+      "firstSix": "Do not routinely start treatment with",
+      "sha256": "381b7602167a8ad1ff8cb820bfad0e941aadbfeffdf12cd56626e409e0302719"
+    },
+    "question/mcq-b6f33164f0ecb1de363bd848/option/1@b59d8ef9280aa299937a2625c0db1e259d27217170dface5a99fcc4273829669": {
+      "source": "guidelines/NICE-NG222-2022-depression-in-adults-full-recommendations.html",
+      "locator": "section: 1.2.12",
+      "firstSix": "If a person with depression is",
+      "sha256": "261cd6116dfeeb7160b122ace0a3011a5c672ffa0de1095fbc65517429bc3452"
+    },
+    "question/mcq-b6f33164f0ecb1de363bd848/option/2@9da7733c39bafcc6919f267088cf4e87cfacd71e3e7b7094d7a6fe5f494eaf70": {
+      "source": "guidelines/NICE-NG222-2022-depression-in-adults-full-recommendations.html",
+      "locator": "section: 1.2.12",
+      "firstSix": "If a person with depression is",
+      "sha256": "261cd6116dfeeb7160b122ace0a3011a5c672ffa0de1095fbc65517429bc3452"
+    },
+    "question/mcq-b6f33164f0ecb1de363bd848/option/2@a639457df84f714caf9a877f9ba056e31b8ece9a5026afa8c244b6e8a02fcc41": {
+      "source": "guidelines/NICE-NG222-2022-depression-in-adults-full-recommendations.html",
+      "locator": "section: 1.4.22",
+      "firstSix": "When prescribing antidepressant medication for people",
+      "sha256": "d8cbce375e7e3985d2bafadd4d7fa53f25cfa0d0de2b273a005ebacda9081225"
+    },
+    "question/mcq-b6f33164f0ecb1de363bd848/option/3@d72f3f3418e2440b878af0c38e400d75e177e80091b39cbfe2ea518cf43a0e91": {
+      "source": "guidelines/NICE-NG222-2022-depression-in-adults-full-recommendations.html",
+      "locator": "section: 1.2.12",
+      "firstSix": "If a person with depression is",
+      "sha256": "261cd6116dfeeb7160b122ace0a3011a5c672ffa0de1095fbc65517429bc3452"
+    },
+    "question/mcq-b6f33164f0ecb1de363bd848/trap@f27589c85fd358a68739435dc0be64be1d0e38065357f58fa1162f3e940d5e82": {
+      "source": "guidelines/NICE-NG222-2022-depression-in-adults-full-recommendations.html",
+      "locator": "section: 1.4.23",
+      "firstSix": "Do not routinely start treatment with",
+      "sha256": "381b7602167a8ad1ff8cb820bfad0e941aadbfeffdf12cd56626e409e0302719"
     },
     "question/mcq-b75876f6594beb483f5f5e32/opening@b9c42934c192ac275fd181e2c54a102f2664e2a92b71d4676dc4d949da6b6b18": {
       "source": "Hazzard 8e",
@@ -93090,6 +94122,48 @@
       "firstSix": "Behavioral or sensory offs can also",
       "sha256": "73abd01ced3af02239ee794de50a45e2454e6fe9a5b06c54e6d8e712344c5c3e"
     },
+    "question/mcq-db35f41289e8ea16b14f500e/opening@10f79e964fc9107825f973b5ea24875d0be097f79ebf2a3364ace19f0a0bf874": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1016",
+      "firstSix": "In this background the only settings",
+      "sha256": "d07aeee204fe20c6f853fc18a3edf57e27a12956fdda91c2894d7641e25b762f"
+    },
+    "question/mcq-db35f41289e8ea16b14f500e/opening@5b704fae6bc1c3aa6de54d899ba04c46bd52edb613d72637210bc8fd02e3092a": {
+      "source": "guidelines/NICE-NG222-2022-depression-in-adults-full-recommendations.html",
+      "locator": "section: 1.8.5",
+      "firstSix": "For people who have remitted from",
+      "sha256": "e1aa58c782a254c06d36da56c2e4b7e432b2265296522766f272bbb05cb28bb9"
+    },
+    "question/mcq-db35f41289e8ea16b14f500e/option/0@d202e7fe4e9cc260a80f5fa525ce7863ab66758fd1e13b45e47b424fcc4bb560": {
+      "source": "guidelines/NICE-NG222-2022-depression-in-adults-full-recommendations.html",
+      "locator": "section: 1.8.5",
+      "firstSix": "For people who have remitted from",
+      "sha256": "e1aa58c782a254c06d36da56c2e4b7e432b2265296522766f272bbb05cb28bb9"
+    },
+    "question/mcq-db35f41289e8ea16b14f500e/option/1@5f2f1a34738466a9cb932fd02f089b84a416cca3880ac2f0b881f7a8b5992dba": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1016",
+      "firstSix": "In this background the only settings",
+      "sha256": "d07aeee204fe20c6f853fc18a3edf57e27a12956fdda91c2894d7641e25b762f"
+    },
+    "question/mcq-db35f41289e8ea16b14f500e/option/2@8dc3feead24d0e8b74a50a2d6a9ee0f1c2067cc9ac2b047acd488645b311cf17": {
+      "source": "guidelines/NICE-NG222-2022-depression-in-adults-full-recommendations.html",
+      "locator": "section: 1.8.5",
+      "firstSix": "For people who have remitted from",
+      "sha256": "e1aa58c782a254c06d36da56c2e4b7e432b2265296522766f272bbb05cb28bb9"
+    },
+    "question/mcq-db35f41289e8ea16b14f500e/option/3@2f41b315608c452eaa52be23ba87271aa78ae9b88d29143adac0d75426f5e82a": {
+      "source": "guidelines/NICE-NG222-2022-depression-in-adults-full-recommendations.html",
+      "locator": "section: 1.8.5",
+      "firstSix": "For people who have remitted from",
+      "sha256": "e1aa58c782a254c06d36da56c2e4b7e432b2265296522766f272bbb05cb28bb9"
+    },
+    "question/mcq-db35f41289e8ea16b14f500e/trap@bc293c021a9cb2097a0fc65cbdedf19c672f56b63a9ffbc67484c840d16e2b3e": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1016",
+      "firstSix": "In this background the only settings",
+      "sha256": "d07aeee204fe20c6f853fc18a3edf57e27a12956fdda91c2894d7641e25b762f"
+    },
     "question/mcq-dbe0047cdd11e2befe8bc587/key-note@1f32c452e467f62128626032f8da47af63e89dcba0a76a83a8dfb46ec229c912": {
       "source": "Hazzard 8e",
       "locator": "p. 692",
@@ -93822,6 +94896,48 @@
       "firstSix": "Tolcapone 100 and 200-mg tablets is",
       "sha256": "48d425fa5997a54eb0dae79e77161bf41356e18b83e7e6b5a9e5c0cd6fd9a4c1"
     },
+    "question/mcq-eb632e618b15f7d9c30f0214/opening@033af8d1daec23b2f1452bef08f09467efc6d3482f76ad9e699d2466d504e7de": {
+      "source": "guidelines/NICE-NG222-2022-depression-in-adults-full-recommendations.html",
+      "locator": "section: 1.2.10",
+      "firstSix": "Check if they have any of",
+      "sha256": "2ac9899887a48d647144c7d4e0bfed94129356b73f953a21db95de32626a0c50"
+    },
+    "question/mcq-eb632e618b15f7d9c30f0214/opening@5408af77445422f915343091b5c21c30097e8507f1dd4825572fe5dfa8f723ff": {
+      "source": "guidelines/NICE-NG222-2022-depression-in-adults-full-recommendations.html",
+      "locator": "section: 1.2.8",
+      "firstSix": "Always ask people with depression directly",
+      "sha256": "013c96fc2dd8302d39ad39a9a8ebf17bf0204cc1123f439d4a67c681cc889842"
+    },
+    "question/mcq-eb632e618b15f7d9c30f0214/option/0@b8ba0b19dc8c3ec49b4f9a17573348ffbd8c4d4360ade3b45d2b185f59b72228": {
+      "source": "guidelines/NICE-NG222-2022-depression-in-adults-full-recommendations.html",
+      "locator": "section: 1.2.10",
+      "firstSix": "Check if they have any of",
+      "sha256": "2ac9899887a48d647144c7d4e0bfed94129356b73f953a21db95de32626a0c50"
+    },
+    "question/mcq-eb632e618b15f7d9c30f0214/option/1@e9d6261e4b68c6bb20781c75efd7da3a3a62471276eafdb2b312c13ca27d9a02": {
+      "source": "guidelines/NICE-NG222-2022-depression-in-adults-full-recommendations.html",
+      "locator": "section: 1.4.3",
+      "firstSix": "For all people with depression having",
+      "sha256": "94c58d631affd20cb174f303fcf87aea8ba59155328723c2a22d126c8a706a99"
+    },
+    "question/mcq-eb632e618b15f7d9c30f0214/option/2@5dab1aae02dff59b8dfa207fc56910769aa03d9f1a92f2b9a8a9a05f98917ef2": {
+      "source": "guidelines/NICE-NG222-2022-depression-in-adults-full-recommendations.html",
+      "locator": "section: 1.9.1",
+      "firstSix": "If a person's depression has not",
+      "sha256": "200c761a97187942c636992c3d610d8d024bd5c83a206bb37c35a0af57234675"
+    },
+    "question/mcq-eb632e618b15f7d9c30f0214/option/3@75a18b06ab57de77fc5f247b35d60c7f3d8754d27ed06263009256b6bc26cbea": {
+      "source": "guidelines/NICE-NG222-2022-depression-in-adults-full-recommendations.html",
+      "locator": "section: 1.2.11",
+      "firstSix": "This is particularly important during high-risk",
+      "sha256": "b268a51b76722928d8a7fd86d257eee23f215d3a22925a153df639d2d076925e"
+    },
+    "question/mcq-eb632e618b15f7d9c30f0214/trap@e13b67dbe40194c8f52978546d4c644caee10a613b95015d72f265614882cb8f": {
+      "source": "guidelines/NICE-NG222-2022-depression-in-adults-full-recommendations.html",
+      "locator": "section: 1.2.10",
+      "firstSix": "Check if they have any of",
+      "sha256": "2ac9899887a48d647144c7d4e0bfed94129356b73f953a21db95de32626a0c50"
+    },
     "question/mcq-ecca9426b723e22c342da97e/opening@30ea704f2e6e39f12dc09635e184a873dd6afa170f6ee6986d8fab9d62c1aa78": {
       "source": "Hazzard 8e",
       "locator": "p. 983",
@@ -94355,6 +95471,42 @@
       "locator": "PDF p. 4",
       "firstSix": "Last the potential for diagnostic error",
       "sha256": "8077ba271018257ec984edb665c661e8231cf7294774d58fa3a3ae6b982a91ac"
+    },
+    "question/mcq-f4f12ee003cab6e54ec1571c/opening@2124a9f2fab43ccd5c6a84ef9da715eb47b387504c74274f11b257e3f3f59524": {
+      "source": "guidelines/IPIG-4th-ed-web-Nutrition-section.html",
+      "locator": "section: Implementation considerations (for all supplementation for promoting PI healing)",
+      "firstSix": "Assess renal function to ensure that",
+      "sha256": "e7975fd914cabdcd465176e9d2b4883c7d00d227efeb8d63f1966835fb8f1522"
+    },
+    "question/mcq-f4f12ee003cab6e54ec1571c/option/0@7181c8e93c8e0d67ab082cdc3d6e1f32f8aa4effb6613269534ad12e803ac45d": {
+      "source": "guidelines/PMC11403384-WHS-pressure-ulcer-guidelines-2023-update-fulltext.xml",
+      "locator": "section: Guideline 2.4:",
+      "firstSix": "If dietary intake continues to be",
+      "sha256": "e571912d14313bf9fcf766cc0617ee3da995dc49f743614217c1da66f12144cd"
+    },
+    "question/mcq-f4f12ee003cab6e54ec1571c/option/1@c8423a23cfbf13b602275b9ad652f666c3f71a8f333e6fc362b29fed5270f8a5": {
+      "source": "guidelines/IPIG-4th-ed-web-Nutrition-section.html",
+      "locator": "section: Implementation considerations (for all supplementation for promoting PI healing)",
+      "firstSix": "Consider the adequacy of the individual's",
+      "sha256": "b25c5fc57b1736975d1e4fa231b078fdaf122ecfe16f5567488e784a53d38ed6"
+    },
+    "question/mcq-f4f12ee003cab6e54ec1571c/option/2@9137afb599c66f1efbb531922f597004edbffe75c9750e6a0fb3710a868c21d4": {
+      "source": "guidelines/IPIG-4th-ed-web-Nutrition-section.html",
+      "locator": "section: Implementation considerations (for all supplementation for promoting PI healing)",
+      "firstSix": "Assess renal function to ensure that",
+      "sha256": "e7975fd914cabdcd465176e9d2b4883c7d00d227efeb8d63f1966835fb8f1522"
+    },
+    "question/mcq-f4f12ee003cab6e54ec1571c/option/3@3da24949980b9df006b3992ea1fc15c8d51836cba5c7b1dd304e426104a48575": {
+      "source": "guidelines/PMC11403384-WHS-pressure-ulcer-guidelines-2023-update-fulltext.xml",
+      "locator": "section: NUTRITION",
+      "firstSix": "These markers are not very effective",
+      "sha256": "52a75d26068583b26b978819a2bbaeb03f743e5dcc3b1e48d0c82744e1ce02a7"
+    },
+    "question/mcq-f4f12ee003cab6e54ec1571c/trap@b8e58be8647f69a571e91f85576d6e3ebfe9b334f4892f2a7eb246833ac98ba1": {
+      "source": "guidelines/IPIG-4th-ed-web-Nutrition-section.html",
+      "locator": "section: Implementation considerations (for all supplementation for promoting PI healing)",
+      "firstSix": "Assess renal function to ensure that",
+      "sha256": "e7975fd914cabdcd465176e9d2b4883c7d00d227efeb8d63f1966835fb8f1522"
     },
     "question/mcq-f6553076861d31c331326ffb/opening@6abbfe0e0af9714cb6bf7cfaf03ec3ad6dab6bf76ef4c25bedd89018bfe867c5": {
       "source": "guidelines/PMC5496518-McKeith-2017-DLB-fourth-consensus-fulltext.xml",
@@ -96049,8 +97201,8 @@
       "issue": "depth-w1#39"
     },
     "question/mcq-2430b0cf4ece4ecc88cf9ca8": {
-      "change": "1b2ce54e5fe7c9fc6d10e539c3bf75825ecf97e88b8b2ad98d1c8b3bd54c7576",
-      "issue": "explain-q3#149"
+      "issue": "rewrite-11/safety-planning",
+      "change": "55d04ef877915e4f921c996f2655da103d5f3016f14eab2a2630986cd0deea7d"
     },
     "question/mcq-24aeae2b7c99ec7399bd78c1": {
       "change": "963cc9fa4f1c47486cca0eb384e6c84aefe618ce8628ccb0b3493ad38ab86c61",
@@ -96289,8 +97441,8 @@
       "issue": "explain-q3#79"
     },
     "question/mcq-782d8b9278c74d4866e31ebb": {
-      "change": "ab4c3a84f8f3a2ff81d8ca719d6f9fe651bdf9e0f190df462082964f658f7b3c",
-      "issue": "explain-q4#17"
+      "issue": "rewrite-11/adverse-effect-substitution",
+      "change": "fa01d26a9d605478c1f06ef2e96cef482636e1201487e03d62a9b9744c83014d"
     },
     "question/mcq-7b58f76782234650b2b31fd8": {
       "issue": "rewrite-1/independence-cue",
@@ -104932,6 +106084,10 @@
       "issue": "rewrite-5/sleep-guidance-update",
       "change": "dd70e6df4fd917accf447d4601cf6b13238ab3bf2412eefce130b8c448f2b3da"
     },
+    "question/mcq-05d7a2d28b1e5c308f933d53": {
+      "issue": "rewrite-11/remission-clinical-impact",
+      "change": "21704def97de5a89bb27d21fc5fbbc002904f7095dc4556a3459d508044b96e0"
+    },
     "question/mcq-06f30c939a733cf53bdaa2b1": {
       "issue": "rewrite-4/mutation-clause-cue",
       "change": "f0b37f79ef110e4ab5a57816e7691311723404f50ab6f6d184de0d2176d9670d"
@@ -104939,6 +106095,10 @@
     "question/mcq-07e47cfa5ea92afee35500ce": {
       "issue": "rewrite-4/hypoactive-giveaway",
       "change": "3741ecf7e36cfe738f99c01567ac563960808c526fb0c9e8c741a79856d86cf5"
+    },
+    "question/mcq-0d39df9d30c25db0caf64053": {
+      "issue": "rewrite-11/active-monitoring",
+      "change": "04277b5c64dc60de43f6a7a71107628f48cd536a2b10c07bd4e1125f3511d923"
     },
     "question/mcq-0fab0a62ed2d40cd490ed1da": {
       "issue": "rewrite-4/instrument-choice",
@@ -104956,6 +106116,14 @@
       "issue": "rewrite-5/supranuclear-palsy-long-stem",
       "change": "e6453767d731a8f70322288882e924b98bc69e8aeba6b6a53021c537a339e484"
     },
+    "question/mcq-17f3488247c30640591d893f": {
+      "issue": "rewrite-11/dementia-treatment-reassessment",
+      "change": "a36558c40c34718929acb202ce68a3a89e9f0471db890f8dddbcb41489115e0f"
+    },
+    "question/mcq-1943e9855f21858f55a7695f": {
+      "issue": "rewrite-11/unresolved-somatic-symptoms",
+      "change": "878e1b223ec944dea71557d1f3b5edff48971c6138479b1af873b9503e60d8a7"
+    },
     "question/mcq-19cb2ed05f8aa844824c810d": {
       "issue": "rewrite-4/alien-limb-cue",
       "change": "6c7baeffec16eab8b6b1f1a0033bb4443f1d2fc524cb484f0be508757dca194a"
@@ -104963,6 +106131,10 @@
     "question/mcq-1b29582500d4ee1182853621": {
       "issue": "rewrite-10/pressure-injury-feeding-decision",
       "change": "1c1d4c25f403da6acf2d6015c53792855585a54b53cdd5c75099c1970bc79b2d"
+    },
+    "question/mcq-1e2a01386401e5c12b7b51af": {
+      "issue": "rewrite-11/lithium-clinical-toxicity",
+      "change": "ed09c8f62be8ef576af7113c816ae1254257ddb7062ba5c9add5e98f7478b2cf"
     },
     "question/mcq-205f2e055b214351f057a5f3": {
       "issue": "rewrite-6/symptom-triggered-imaging",
@@ -104976,6 +106148,10 @@
       "issue": "rewrite-5/exam-case-focus",
       "change": "5b3caba79818ff0f1a650f75a4417697eba015db98d2aa55f2e386e2ed48d8cd"
     },
+    "question/mcq-255b168ea98665c25979872a": {
+      "issue": "rewrite-11/recurrence-after-somatic-therapy",
+      "change": "da63c2ce91282256eb97617afaae01a1ec340ed074c381eda0345b3a3080768b"
+    },
     "question/mcq-27e316127dcfe899105c52d9": {
       "issue": "rewrite-4/test-prognosis-pair",
       "change": "399b00c70044755b7f3750d463cfaea12f37ddc45bd6f47dff7a374b8458cca8"
@@ -104987,6 +106163,14 @@
     "question/mcq-2d12f304278b7cb3f4bc7930": {
       "issue": "rewrite-6/exam-case-focus",
       "change": "6104645a58656c4b9e27db870ed5ddf32b0b49bd886486b108c45d3e441baaa1"
+    },
+    "question/mcq-318700fbbbe8272f4f342004": {
+      "issue": "rewrite-11/severe-discontinuation",
+      "change": "056cb1f1686aeb4668f6d10d55955bbdd405677b53e69c51f5f10adfd9939c58"
+    },
+    "question/mcq-32dcdaa3fb20b8370e0e5930": {
+      "issue": "rewrite-11/cognitive-outcomes",
+      "change": "b89fb6cc54088788179e23b7bfd5d8a0e403619432e1c25c7d864cb4601e7011"
     },
     "question/mcq-36fa4436b87c178525feedb0": {
       "issue": "rewrite-6/exam-case-focus",
@@ -105004,6 +106188,10 @@
       "issue": "rewrite-6/symptomatic-edema",
       "change": "4a0dd52c8779c09e3919bdfdacc532c6ea75eace2dd945c2992d15a301788e06"
     },
+    "question/mcq-41711ac46fd9a482ffa6139f": {
+      "issue": "rewrite-11/augmentation-movement-toxicity",
+      "change": "2c77f767f5a208f1b4a62a265e61e8e171bae80896f5412bde4086ac08672395"
+    },
     "question/mcq-432bcc8980b51ee0fb1d9e38": {
       "issue": "rewrite-5/exam-case-focus",
       "change": "ff37214c5ffc295588a4a846c839b5ec5506ff0182e03a4db490ebca8b9591ab"
@@ -105011,6 +106199,10 @@
     "question/mcq-44460bf756cebb943172c145": {
       "issue": "rewrite-4/proxy-medical-scope",
       "change": "7fed8bb612e2d8a242e91db5eb711c7e6d7ed4c2c332c8ecf0b9487828d91b02"
+    },
+    "question/mcq-44d79dcde76dfa086cc513c8": {
+      "issue": "rewrite-11/stable-remission-endpoint",
+      "change": "318d75b8cba6a6ae18132372882997d18771596a756b06f2e3e197e8511fa540"
     },
     "question/mcq-45faa3f3aed45862274c9663": {
       "issue": "rewrite-4/clinical-phenotype",
@@ -105076,9 +106268,25 @@
       "issue": "rewrite-5/exam-case-focus",
       "change": "79d28d8e43c39663455d9cbf75f0e57c66a2b8f7847210b0b6c0d8d6d82727ff"
     },
+    "question/mcq-5d7f4cd38f9754d4cbdb9684": {
+      "issue": "rewrite-11/inadequate-exposure",
+      "change": "56c210931334d4a4093b860ed2457a6fae6cd1df0d5b5eb22a140b47d6e5477f"
+    },
+    "question/mcq-5e6a651aa59f280ac04bcc4e": {
+      "issue": "rewrite-11/modifiable-distress",
+      "change": "e6f7de28db7780a5b70f5738d3b4e85808bb6911a4712ced5067a0eb810062ec"
+    },
     "question/mcq-64f1451ca05f716a54ecf7ae": {
       "issue": "rewrite-5/exam-case-focus",
       "change": "4d2904ad25074d03a21419b4c413a2f6bbd6896db9ad2d0763386d82472e9c68"
+    },
+    "question/mcq-6552ce70d208a5a905621a72": {
+      "issue": "rewrite-11/previous-incomplete-course",
+      "change": "69f029dbdfbebe7a92bf8367c4b5df949c8ba31b2de56abcd77593514e27bd89"
+    },
+    "question/mcq-69e4828ad1e3ef71b7476ff0": {
+      "issue": "rewrite-11/symptom-impact",
+      "change": "63d6f62bc50ea19e71f6fcb93316b6c9e2a286c46860edd3855928628e56ca25"
     },
     "question/mcq-6b29551f166fec779e4a82df": {
       "issue": "rewrite-5/discordant-clinical-screen",
@@ -105092,9 +106300,17 @@
       "issue": "rewrite-5/alcohol-profile-long-choices",
       "change": "83bab5f20dfb54c5257f6da41f3021e13ab849001648fea02ccc03dc92878d36"
     },
+    "question/mcq-6e31836e7631d476f39cb0b7": {
+      "issue": "rewrite-11/augmentation-falls",
+      "change": "206c421d6aaf6b137f3b9db821c56dced468ef5b697580298e25c65064f9f7c8"
+    },
     "question/mcq-7253f4193a13a93ec62d783f": {
       "issue": "rewrite-5/frontal-screening-stem-cue",
       "change": "4156077f8358ad7420ba9e041e46f7681b379e5ebc1c0f779695a47b0b7723df"
+    },
+    "question/mcq-73c84a4c936fe1226cf688b7": {
+      "issue": "rewrite-11/chronic-isolation",
+      "change": "ab0edbc37dd9680bc4c40f66b87e16a76785d2c9ff679e18e155e158c79facdd"
     },
     "question/mcq-74d2ba0bd4e5d0a997ad3533": {
       "issue": "rewrite-5/exam-case-focus",
@@ -105128,6 +106344,14 @@
       "issue": "rewrite-5/mentation-list",
       "change": "12325bd4892f1dff0aa6dfadde57c412944770f9ffb956c0cf9cf6de11a7c6c0"
     },
+    "question/mcq-85986952168024a2fc642cbe": {
+      "issue": "rewrite-11/supervised-transition",
+      "change": "75495441b751e1353aa81ef19a22e762173616520350dca62782b95cd230d33c"
+    },
+    "question/mcq-86553ffd9d4634598286984c": {
+      "issue": "rewrite-11/early-nonresponse",
+      "change": "a15ec579c689cc1e25db951bdc6a2e0795d91d2cf6442f6f77e11f96516d7f45"
+    },
     "question/mcq-8a3825f7c6be4db044c87b0f": {
       "issue": "rewrite-6/pneumonia-escalation",
       "change": "49ce18e434d377d650876c53d6c7fe72efce9778c61205faa4f19783b9878e62"
@@ -105147,6 +106371,10 @@
     "question/mcq-93354becb4215261814175fc": {
       "issue": "rewrite-4/exam-shape",
       "change": "3914314cc40e2b28e67723027f2a9991f014ca607569b4ebc5f0096f5aeb2c28"
+    },
+    "question/mcq-940fd3f38c80a7b8f75ad22a": {
+      "issue": "rewrite-11/collaborative-care-escalation",
+      "change": "007479c3b65b8a481ff2a709e1e9f356bd2dff2934289a5feeddb3b57c852e07"
     },
     "question/mcq-974196f3bcdd34eefee5e9fb": {
       "issue": "rewrite-4/eye-movement-technique",
@@ -105168,6 +106396,10 @@
       "issue": "rewrite-4/repeated-exam-stem",
       "change": "3700799169095144e03e37bb7d58529192ac15bf8018a31bae6d16fe855306f4"
     },
+    "question/mcq-a07f65732c4f66ff568008dc": {
+      "issue": "rewrite-11/social-complexity-referral",
+      "change": "aab0b56594e2e1eef8f96d490c302059ed75a4e763f4942c3f7525da2dfe3378"
+    },
     "question/mcq-a3cf84964cfc7f4f08f0426f": {
       "issue": "rewrite-4/depression-screen-general",
       "change": "8d8c4944aa1db9789d23cf476d546f5f1b8baf3abcc23262b51e1a714d5b95f1"
@@ -105175,6 +106407,10 @@
     "question/mcq-a64c0e3f89d10e437b79fca0": {
       "issue": "rewrite-4/support-scope",
       "change": "63d691911d11d7d0d62104dd1b33e1becb0c76fec22f03fa999d1673b2ca695f"
+    },
+    "question/mcq-a8ad5c44b61ae88b222a573a": {
+      "issue": "rewrite-11/fluoxetine-high-dose",
+      "change": "8391c91b1ca55ed70d759d1bae4b3aa3ca23b3fa909ad5a68cbc1dbfb1b06033"
     },
     "question/mcq-ab90ebe37b728aa48236aac2": {
       "issue": "rewrite-6/hemorrhage-course",
@@ -105192,9 +106428,17 @@
       "issue": "rewrite-6/exam-case-focus",
       "change": "e492b09312b648032e139fa1b9437f807eae1cb56ea8486a74829427d3194428"
     },
+    "question/mcq-b6e64b3fab0929e225111d7b": {
+      "issue": "rewrite-11/psychotherapy-delivery",
+      "change": "6c1d1f50c49279358adab064df9a70b3c17c9ec627d7f52fa95b668d7ed96251"
+    },
     "question/mcq-b6f19b0f1419e117adf922d8": {
       "issue": "rewrite-5/weak-executive-test-foils",
       "change": "8c45df25e820d1ad2f8dc54f75712d4f1e4e8bde78bae0e277e1a6c96c531a3e"
+    },
+    "question/mcq-b6f33164f0ecb1de363bd848": {
+      "issue": "rewrite-11/safer-prescribing",
+      "change": "e021f8c6b413102843a152f66bcf5bb017510d8088f0ff0b5c7a3c8678769826"
     },
     "question/mcq-b75876f6594beb483f5f5e32": {
       "issue": "rewrite-5/survival-interval-recall",
@@ -105252,6 +106496,10 @@
       "issue": "rewrite-5/exam-case-focus",
       "change": "f1c5a6f96961bd1bc5bb2c91f4ae7968182ce29fb69a958d9e210d1c7eca5c15"
     },
+    "question/mcq-db35f41289e8ea16b14f500e": {
+      "issue": "rewrite-11/recurrent-episode-maintenance",
+      "change": "ff65b97eca3297b57c923c1ad676fecebf26d7fa9edd69edef7487c27a45cc8b"
+    },
     "question/mcq-dc2493ff6fb55cbf9a4036c6": {
       "issue": "rewrite-5/exam-case-focus",
       "change": "0256275499f5d43771b0bcee4e830f8f828fe769f202791e4e8f774b567b425e"
@@ -105283,6 +106531,10 @@
     "question/mcq-e996e9c780915e57fd5153f7": {
       "issue": "rewrite-4/frontal-fall-safety",
       "change": "bb38ddffafacc236249948ad4dad8c5ad9a8a33f5113d8dc2f0feaaf81e759ca"
+    },
+    "question/mcq-eb632e618b15f7d9c30f0214": {
+      "issue": "rewrite-11/early-agitation",
+      "change": "c1fed91db6a5036645fae0b714aba5dea493d5d5242c9944c03f0a857a3e40d4"
     },
     "question/mcq-eec1bed6f3ff84098e32d95e": {
       "issue": "rewrite-6/resuming-after-hemorrhagic-changes",
