@@ -513,7 +513,7 @@ no: Finish 6-month total course (positive culture at 4-5 months = failure) (p. 1
 - Hazzard misprints the close-contact tuberculosis window-prophylaxis group as "children older than 5 years" instead of younger than 5 years (p1694).
 - Table 105-12 mislabels the 4-month continuation phase header as "6 MONTHS" (6 months is the total regimen duration) (p1695).
 - The tuberculosis treatment table prints overlapping pyrazinamide weight bands (40–55 and 46–75 kg), misprints nucleoside as "non-nucleoside" reverse transcriptase inhibitors with efavirenz, and labels intolerance rows as resistant-strain regimens [p. 1695].
-- In the tuberculosis drug-intolerance substitutions on p1696, items b and d print "an agent" without naming the omitted drug (rifampin or all hepatotoxic agents) (p1696).
+- In the tuberculosis drug-intolerance substitutions, items b and d print "an agent" for an added second-line drug (where "injectable" was dropped), rather than omitting rifampin or hepatotoxic agents [p. 1696].
 
 ## Key numbers
 

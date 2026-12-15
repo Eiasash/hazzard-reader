@@ -261,7 +261,7 @@ Effective secondary fall prevention connects multiple teams with shared decision
 
 <a id="p217"></a>
 
-Establish premorbid function across ADLs, mobility, and caregiving support, then compare it with current ability. **Relying on a paid caregiver signals baseline functional dependence** rather than exempting risk. Generic ED vulnerability tools (<a href="?chapter=15#book-table-15-4">Table 15-4</a>) include:
+Establish premorbid function across ADLs, mobility, and caregiving support, then compare it with current ability. Generic ED vulnerability tools (<a href="?chapter=15#book-table-15-4">Table 15-4</a>) include:
 
 - Pro-Age, Acutely Presenting Older Patient (APOP), and interRAI
 - Identification of Seniors at Risk (ISAR), Rowland, and Runciman
@@ -487,7 +487,7 @@ Figure 15-2 (p. 211): the 4AT items with their points and score bands, and the R
 
 <details class="study-self-check" data-check-key="15s:recall-10"><summary>How do the three mechanisms of fall injury differ, and what cord syndrome results from cervical hyperextension?</summary>
 
-<strong>Predisposing risks, impaired protective responses, and injury-severity amplifiers</strong> drive fall risk, impact, and harm; cervical hyperextension in spondylotic stenosis causes central cord syndrome. (<a href="?chapter=15#p215">pp. 215–216</a>)
+<strong>Predisposing risks, impaired protective responses, and injury-severity amplifiers</strong> drive fall risk, impact, and harm; Hazzard prints spinal cord contusion (anterior cord syndrome) with cervical stenosis and degenerative disc disease, whereas hyperextension classically causes central cord syndrome. [[pp. 215–216](?chapter=15#p215)]
 
 </details>
 

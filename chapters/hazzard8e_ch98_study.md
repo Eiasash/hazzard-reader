@@ -278,7 +278,7 @@ Thyroid cancer incidence rises with age, peaking at ages 65 to 69. Tumors arise 
 
 **Prognosis** is excellent and improving, though 5-year survival falls somewhat from age 75 (p. 1556).
 
-**Surgery** by an experienced surgeon is primary therapy for differentiated cancer at any age. Hazzard offers lobectomy for 1 to 4 cm intrathyroidal tumors. High-risk cases get TSH suppression with β-blockers and bisphosphonates, while low-risk disease targets lower-normal TSH. Radioactive iodine ablates residual disease in selected cases (recombinant TSH allows scanning without withdrawal hypothyroidism), and multitargeted kinase inhibitors treat radioiodine-refractory metastases.
+**Surgery** by an experienced surgeon is primary therapy for differentiated cancer at any age. Hazzard offers lobectomy for 1 to 4 cm tumors without extrathyroidal extension and without lymph node involvement. High-risk cases receive high-dose levothyroxine to suppress TSH (with β-blockers and bisphosphonates mitigating cardiac and bone adverse effects), while low-risk disease targets the lower half of the normal TSH range. Radioactive iodine ablates residual disease in selected cases (recombinant TSH allows scanning without withdrawal hypothyroidism), and multitargeted kinase inhibitors treat radioiodine-refractory metastases.
 
 > Current practice (not the book): ATA 2025 favors lobectomy for localized cancer ≤2 cm, optionally >2 to 4 cm. Selected papillary cancer ≤1 cm allows active surveillance. Individualize TSH suppression, and avoid long-term suppression in low- or intermediate-risk disease without biochemical or structural recurrence.
 
@@ -313,7 +313,7 @@ no: Perform ultrasound-guided FNA if nodule meets size and risk criteria -> if F
 
 ## Book quirks
 
-- Hazzard states that more than 50% of 19 hyperthyroid signs occurred in older adults, whereas Table 98-3 lists weight loss at exactly 50%, so two signs strictly exceeded 50% and three reached 50% or more on p. 1549.
+- Hazzard states that three of 19 hyperthyroid signs were found in more than 50% of older patients, whereas the hyperthyroid-signs table lists weight loss at exactly 50% [p. 1549].
 - Hazzard misprints 'Overt hyperthyroidism' directly under the Hypothyroidism heading on p. 1551.
 - Hazzard mistakenly groups lithium inside 'All compounds containing iodine, including amiodarone and lithium,' whereas lithium contains no iodine and Table 98-1 lists them separately on p. 1552.
 - Hazzard misprints creatine kinase as 'creatinine phosphokinase' on p. 1553.
