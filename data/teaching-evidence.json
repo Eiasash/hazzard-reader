@@ -83209,6 +83209,1710 @@
       "locator": "section: 2. Criteria for all-cause dementia: Core clinical criteria",
       "sha256": "2d7f2356f1199aa580255b704f3a94441f2b9b5efa3d6c35bc36045e03518429",
       "source": "guidelines/PMC3312024-McKhann-2011-NIA-AA-dementia-due-to-AD-criteria-fulltext.xml"
+    },
+    "question/mcq-1668e79b464e07969a73ba7b/key-note@c498134c01417235ef81619f81142087ae0b80fda4a0402768c950ab30ae865c": {
+      "firstSix": "In the FIBRONEER-IPF trial population there",
+      "locator": "section: clinical_studies",
+      "sha256": "bf29ff994d691b4597a3c9023eb4e077a5e9ec1fc08fdcd564ce91b366eeffc2",
+      "source": "guidelines/FDA-label-Jascayd-nerandomilast-BoehringerIngelheim-2026-openFDA.json"
+    },
+    "question/mcq-1668e79b464e07969a73ba7b/key-note@ed5a3d449863d2658aa58507c64648d8f191c80945e8dd0079da8d565702284e": {
+      "firstSix": "Primarily a fibrotic disease IPF treatment",
+      "locator": "p. 1231",
+      "sha256": "5ec80ff816f0aee9afa37d2e1b4d2b0c5dbdf43eb9abe0a4d83c501b29240f1e",
+      "source": "Hazzard 8e"
+    },
+    "question/mcq-1668e79b464e07969a73ba7b/opening@12a3270b471d3dd87acb67f403f10328c535020145e508e03f3ee0a612ee1a03": {
+      "firstSix": "The respective treatment differences compared with",
+      "locator": "section: clinical_studies",
+      "sha256": "5cd24bfb57c15aa1465e869f8ffab90032a8c5adfbe5742db56d895d19979e1d",
+      "source": "guidelines/FDA-label-Jascayd-nerandomilast-BoehringerIngelheim-2026-openFDA.json"
+    },
+    "question/mcq-1668e79b464e07969a73ba7b/opening@b6b22da4ef8ad92ffff72a6424a551d30340c4794678aec52dfd23d1e80712c5": {
+      "firstSix": "Patients were also required to be",
+      "locator": "section: clinical_studies",
+      "sha256": "57419bf86a203cd5a8bcfb2572180dff6fba96f0bc46506166bba7431ac116ef",
+      "source": "guidelines/FDA-label-Jascayd-nerandomilast-BoehringerIngelheim-2026-openFDA.json"
+    },
+    "question/mcq-1668e79b464e07969a73ba7b/option/0@1c6549bb9afd7d7f2807ca8717b6424283200fe9b4bb9eb0daca495142ed0bc1": {
+      "firstSix": "The adjusted difference between the nerandomilast",
+      "locator": "section: RESULTS",
+      "sha256": "abc53efa43431a017f44c62e25030e27e12569530575076e7fba00210498df17",
+      "source": "guidelines/PubMed-40387033-FIBRONEER-IPF-2025-NEJM-nerandomilast-abstract.txt"
+    },
+    "question/mcq-1668e79b464e07969a73ba7b/option/0@7ca72c467f090037acac43ba227b2134949269da945c59aa5ecdf46db0598b30": {
+      "firstSix": "The respective treatment differences compared with",
+      "locator": "section: clinical_studies",
+      "sha256": "5cd24bfb57c15aa1465e869f8ffab90032a8c5adfbe5742db56d895d19979e1d",
+      "source": "guidelines/FDA-label-Jascayd-nerandomilast-BoehringerIngelheim-2026-openFDA.json"
+    },
+    "question/mcq-1668e79b464e07969a73ba7b/option/1@d871fa6d53bfc95c08e50c1dabfad0095345a8cdc4fabc596d7e8a456df5155e": {
+      "firstSix": "The respective treatment differences compared with",
+      "locator": "section: clinical_studies",
+      "sha256": "5cd24bfb57c15aa1465e869f8ffab90032a8c5adfbe5742db56d895d19979e1d",
+      "source": "guidelines/FDA-label-Jascayd-nerandomilast-BoehringerIngelheim-2026-openFDA.json"
+    },
+    "question/mcq-1668e79b464e07969a73ba7b/option/1@e550d962d8c8266135aa0ac504d2b5462666b2a0c56770d7d5dfc5152a45fabc": {
+      "firstSix": "The adjusted difference between the nerandomilast",
+      "locator": "section: RESULTS",
+      "sha256": "abc53efa43431a017f44c62e25030e27e12569530575076e7fba00210498df17",
+      "source": "guidelines/PubMed-40387033-FIBRONEER-IPF-2025-NEJM-nerandomilast-abstract.txt"
+    },
+    "question/mcq-1668e79b464e07969a73ba7b/option/2@a6fb50ae070a1edfb60c6ae22fcc71cc583278d694ae109a8195b6fe2a7fca41": {
+      "firstSix": "Prior to Visit 1 and during",
+      "locator": "section: clinical_studies",
+      "sha256": "9eb0aa0500488bfea7872853e65a61e0bf8fdef9350fec0412f2299a6c17497a",
+      "source": "guidelines/FDA-label-Jascayd-nerandomilast-BoehringerIngelheim-2026-openFDA.json"
+    },
+    "question/mcq-1668e79b464e07969a73ba7b/option/3@e270609363905f1c881bab71f0741fd81c3e4554db6d7667cde6d284caade002": {
+      "firstSix": "Patients were also required to be",
+      "locator": "section: clinical_studies",
+      "sha256": "57419bf86a203cd5a8bcfb2572180dff6fba96f0bc46506166bba7431ac116ef",
+      "source": "guidelines/FDA-label-Jascayd-nerandomilast-BoehringerIngelheim-2026-openFDA.json"
+    },
+    "question/mcq-1668e79b464e07969a73ba7b/trap@d4d4d66ae392ee6fcab46cb7959a2e79593e7e1ebc54da1b4efb079073e236f9": {
+      "firstSix": "Overall there was no statistically significant",
+      "locator": "section: clinical_studies",
+      "sha256": "41bf2a65fc548f3fd1a5ea07928ba044a0f2dc8d35bc37f9ea3b068541d0f2a8",
+      "source": "guidelines/FDA-label-Jascayd-nerandomilast-BoehringerIngelheim-2026-openFDA.json"
+    },
+    "question/mcq-1668e79b464e07969a73ba7b/trap@d5da69fcd1e0ef94b5f3f1bd1eb03812efe7bd810629fb6fc8834230a718230d": {
+      "firstSix": "The respective treatment differences compared with",
+      "locator": "section: clinical_studies",
+      "sha256": "5cd24bfb57c15aa1465e869f8ffab90032a8c5adfbe5742db56d895d19979e1d",
+      "source": "guidelines/FDA-label-Jascayd-nerandomilast-BoehringerIngelheim-2026-openFDA.json"
+    },
+    "question/mcq-17ee73f27d7598bb41536d9d/opening@047d9cb9c2e6a7f269d5f50370ba5babd7cdfa250cdd42b3a168efe7a16865c0": {
+      "firstSix": "However because drug clearance is more",
+      "locator": "PDF p. 134",
+      "sha256": "25d18112fe198ecf4ef17e02a2b866c57f8118ddf74cf213072a8b11f13ed9d6",
+      "source": "guidelines/KDIGO-2024-CKD-guideline.pdf"
+    },
+    "question/mcq-17ee73f27d7598bb41536d9d/opening@37de57a517de07df4953b53c3222650331c43f803be9421fad0aeab0cc07eaf1": {
+      "firstSix": "However because drug clearance is more",
+      "locator": "PDF p. 134",
+      "sha256": "25d18112fe198ecf4ef17e02a2b866c57f8118ddf74cf213072a8b11f13ed9d6",
+      "source": "guidelines/KDIGO-2024-CKD-guideline.pdf"
+    },
+    "question/mcq-17ee73f27d7598bb41536d9d/option/0@b427212b4804d3bdab306475972acebd72709504eb5c629ea9059c4c20f720a5": {
+      "firstSix": "However because drug clearance is more",
+      "locator": "PDF p. 134",
+      "sha256": "25d18112fe198ecf4ef17e02a2b866c57f8118ddf74cf213072a8b11f13ed9d6",
+      "source": "guidelines/KDIGO-2024-CKD-guideline.pdf"
+    },
+    "question/mcq-17ee73f27d7598bb41536d9d/option/1@0f1546f2e98803360fc6853bc3793ef410c9aeb6c53fc2ac75eb02eaa0ef97f2": {
+      "firstSix": "However because drug clearance is more",
+      "locator": "PDF p. 134",
+      "sha256": "25d18112fe198ecf4ef17e02a2b866c57f8118ddf74cf213072a8b11f13ed9d6",
+      "source": "guidelines/KDIGO-2024-CKD-guideline.pdf"
+    },
+    "question/mcq-17ee73f27d7598bb41536d9d/option/2@76c6ffc7ff598e7bbc575cf509fb9a7e1d7453f6978e2c3cb974ddf0b4626389": {
+      "firstSix": "However because drug clearance is more",
+      "locator": "PDF p. 134",
+      "sha256": "25d18112fe198ecf4ef17e02a2b866c57f8118ddf74cf213072a8b11f13ed9d6",
+      "source": "guidelines/KDIGO-2024-CKD-guideline.pdf"
+    },
+    "question/mcq-17ee73f27d7598bb41536d9d/option/3@72a248726108b9384dd3a2a8a9b964b7895a6296451c42d37538a42ea9de30bc": {
+      "firstSix": "However because drug clearance is more",
+      "locator": "PDF p. 134",
+      "sha256": "25d18112fe198ecf4ef17e02a2b866c57f8118ddf74cf213072a8b11f13ed9d6",
+      "source": "guidelines/KDIGO-2024-CKD-guideline.pdf"
+    },
+    "question/mcq-17ee73f27d7598bb41536d9d/trap@9c42150609ed535f0dffb038fcc73d6b59f193e526014c0696796cd727923686": {
+      "firstSix": "However because drug clearance is more",
+      "locator": "PDF p. 134",
+      "sha256": "25d18112fe198ecf4ef17e02a2b866c57f8118ddf74cf213072a8b11f13ed9d6",
+      "source": "guidelines/KDIGO-2024-CKD-guideline.pdf"
+    },
+    "question/mcq-1d03f84caa8481d0b67fa118/opening@37bb83cbd21a26591c4ea1d10361d9ba540c0a56c756db77ac46eda99cde5899": {
+      "firstSix": "Studies of renal perfusion in healthy",
+      "locator": "p. 1272",
+      "sha256": "6a12b453a6fb93561eee3258494fc8a6062edc2fe2e1da58a9c711b55594aa1d",
+      "source": "Hazzard 8e"
+    },
+    "question/mcq-1d03f84caa8481d0b67fa118/opening@df530a19698527efca7a257577628aaa081d762ac4d558c74bae9f5d38e0061f": {
+      "firstSix": "This is accompanied by increasing resistance",
+      "locator": "p. 1268",
+      "sha256": "da522bd50a0ec86911109402e14fae8a4e5e3d33e54246b7f57c580b6e757ca9",
+      "source": "Hazzard 8e"
+    },
+    "question/mcq-1d03f84caa8481d0b67fa118/option/0@6b9cf0e6873d1d44502c4e434ddc594043a1861eccb50201df94cc1d6c1e6651": {
+      "firstSix": "This is accompanied by increasing resistance",
+      "locator": "p. 1268",
+      "sha256": "da522bd50a0ec86911109402e14fae8a4e5e3d33e54246b7f57c580b6e757ca9",
+      "source": "Hazzard 8e"
+    },
+    "question/mcq-1d03f84caa8481d0b67fa118/option/1@a6f816971f0fd10d5dabbd0d493324cf0a69d5c299a1bd578ad9a675cb1613f6": {
+      "firstSix": "Studies of renal perfusion in healthy",
+      "locator": "p. 1272",
+      "sha256": "6a12b453a6fb93561eee3258494fc8a6062edc2fe2e1da58a9c711b55594aa1d",
+      "source": "Hazzard 8e"
+    },
+    "question/mcq-1d03f84caa8481d0b67fa118/option/2@51040d99f0a827d6abf9ac6be7670a0bd3c59d54bdda5506042add9d60d33a65": {
+      "firstSix": "This is accompanied by increasing resistance",
+      "locator": "p. 1268",
+      "sha256": "da522bd50a0ec86911109402e14fae8a4e5e3d33e54246b7f57c580b6e757ca9",
+      "source": "Hazzard 8e"
+    },
+    "question/mcq-1d03f84caa8481d0b67fa118/option/3@227b8f813db888ece5da29e6223a1deac61219bf038cb1860fdb5983155eac0f": {
+      "firstSix": "This is accompanied by increasing resistance",
+      "locator": "p. 1268",
+      "sha256": "da522bd50a0ec86911109402e14fae8a4e5e3d33e54246b7f57c580b6e757ca9",
+      "source": "Hazzard 8e"
+    },
+    "question/mcq-1d03f84caa8481d0b67fa118/trap@9a3f2a6352a49f898928bf4efc2705e6b7994b8c80e1410c2b7f0521fac2b522": {
+      "firstSix": "Studies of renal perfusion in healthy",
+      "locator": "p. 1272",
+      "sha256": "6a12b453a6fb93561eee3258494fc8a6062edc2fe2e1da58a9c711b55594aa1d",
+      "source": "Hazzard 8e"
+    },
+    "question/mcq-1d03f84caa8481d0b67fa118/trap@a9f3a8fdc98f15a6d53e5a4380095b85677fd6bd1c9b282c7ebb8794407ebad2": {
+      "firstSix": "Studies of renal perfusion in healthy",
+      "locator": "p. 1272",
+      "sha256": "6a12b453a6fb93561eee3258494fc8a6062edc2fe2e1da58a9c711b55594aa1d",
+      "source": "Hazzard 8e"
+    },
+    "question/mcq-28b772b008ec78e11a9a0e95/opening@501fadbe8cdcad1df8bd22bc53dde3f18fbcf94a99eceecb90236d1c5b187f9c": {
+      "firstSix": "In 2017 CKD in diabetes represented",
+      "locator": "PDF p. 22",
+      "sha256": "ac1b96ccb2ce429f2b7cec09a4b1c19ff6ca58276b2d880c6424565cd9813497",
+      "source": "guidelines/KDIGO-2024-CKD-guideline.pdf"
+    },
+    "question/mcq-28b772b008ec78e11a9a0e95/opening@815cfcbc9455a843b0a3825e92c2d7c338e29746cafc5f6ebd406ceaa320f19e": {
+      "firstSix": "1.1.3 Evaluation of chronicity Practice Point",
+      "locator": "PDF p. 34",
+      "sha256": "a737b11ae7a9535efad68d127aeb7b6b0633e20a84fe7ce145c57bcffba59e98",
+      "source": "guidelines/KDIGO-2024-CKD-guideline.pdf"
+    },
+    "question/mcq-28b772b008ec78e11a9a0e95/option/0@9e652b2da9fa7c4dd2445734c85d87514470ef15e85bc9bc2a566129d58476e4": {
+      "firstSix": "In 2017 CKD in diabetes represented",
+      "locator": "PDF p. 22",
+      "sha256": "ac1b96ccb2ce429f2b7cec09a4b1c19ff6ca58276b2d880c6424565cd9813497",
+      "source": "guidelines/KDIGO-2024-CKD-guideline.pdf"
+    },
+    "question/mcq-28b772b008ec78e11a9a0e95/option/1@8175be3cedfbae0293b66f3bca9d950cf002ab54b9cf7804eb268a758ad0154a": {
+      "firstSix": "1.1.3 Evaluation of chronicity Practice Point",
+      "locator": "PDF p. 34",
+      "sha256": "a737b11ae7a9535efad68d127aeb7b6b0633e20a84fe7ce145c57bcffba59e98",
+      "source": "guidelines/KDIGO-2024-CKD-guideline.pdf"
+    },
+    "question/mcq-28b772b008ec78e11a9a0e95/option/2@a38323a1ca46c14948569e9a2f270aeecf7117db1e78a78e09fc7c0d2981da15": {
+      "firstSix": "In 2017 CKD in diabetes represented",
+      "locator": "PDF p. 22",
+      "sha256": "ac1b96ccb2ce429f2b7cec09a4b1c19ff6ca58276b2d880c6424565cd9813497",
+      "source": "guidelines/KDIGO-2024-CKD-guideline.pdf"
+    },
+    "question/mcq-28b772b008ec78e11a9a0e95/option/3@f5a28cede3ceb4343efb98a00f8389f97ab75370223d5c23cd357487a64b9bab": {
+      "firstSix": "In the absence of evidence of",
+      "locator": "PDF p. 22",
+      "sha256": "45a104d13d697201a73c64ea3872e930d670edc38f22ab9e8f99d43433a59145",
+      "source": "guidelines/KDIGO-2024-CKD-guideline.pdf"
+    },
+    "question/mcq-28b772b008ec78e11a9a0e95/trap@bc7285c12dff00cd33a5a25fc45d219d86854e0fd9226b771164025586a907b2": {
+      "firstSix": "1.1.3 Evaluation of chronicity Practice Point",
+      "locator": "PDF p. 34",
+      "sha256": "a737b11ae7a9535efad68d127aeb7b6b0633e20a84fe7ce145c57bcffba59e98",
+      "source": "guidelines/KDIGO-2024-CKD-guideline.pdf"
+    },
+    "question/mcq-3a5299bcbfa73d95fe19a96c/opening@984917e1b8c09bdc4038d1835cf57a5129d2faa473b803a1b1eda1fe684d8396": {
+      "firstSix": "Definition of Progressive Pulmonary FibrosisDefinition of",
+      "locator": "section: Definition of PPF",
+      "sha256": "9d8766c1fc8925eb9f5b5277058cd7a4a83eb4164a4b3df59df437656558e422",
+      "source": "guidelines/PMC9851481-ATS-ERS-JRS-ALAT-2022-IPF-PPF-guideline-fulltext.xml"
+    },
+    "question/mcq-3a5299bcbfa73d95fe19a96c/opening@e067913ea06bc80c9aaed52755048e179a210e529454fc998adc7f4ee3b0d80a": {
+      "firstSix": "New ground-glass opacity with traction bronchiectasis",
+      "locator": "section: Definition of PPF",
+      "sha256": "0a1c47cca46b7c06d13cdf03c9a063d7a4775d3fa582d34ed314038e9cc28da7",
+      "source": "guidelines/PMC9851481-ATS-ERS-JRS-ALAT-2022-IPF-PPF-guideline-fulltext.xml"
+    },
+    "question/mcq-3a5299bcbfa73d95fe19a96c/option/0@cd7fc171c28a8ad96d33bf36f486e27616e53218063e9107f1609c748494a77b": {
+      "firstSix": "Definition of Progressive Pulmonary FibrosisDefinition of",
+      "locator": "section: Definition of PPF",
+      "sha256": "9d8766c1fc8925eb9f5b5277058cd7a4a83eb4164a4b3df59df437656558e422",
+      "source": "guidelines/PMC9851481-ATS-ERS-JRS-ALAT-2022-IPF-PPF-guideline-fulltext.xml"
+    },
+    "question/mcq-3a5299bcbfa73d95fe19a96c/option/1@5ff8772a5e520f4c88b17579b8ff3594e4b25b965fe47b59d188896c5402c307": {
+      "firstSix": "Definition of Progressive Pulmonary FibrosisDefinition of",
+      "locator": "section: Definition of PPF",
+      "sha256": "9d8766c1fc8925eb9f5b5277058cd7a4a83eb4164a4b3df59df437656558e422",
+      "source": "guidelines/PMC9851481-ATS-ERS-JRS-ALAT-2022-IPF-PPF-guideline-fulltext.xml"
+    },
+    "question/mcq-3a5299bcbfa73d95fe19a96c/option/2@63ab15700b3609337fc6d7e4ef46eb9b894b0d4a99ff798b2cdaf5964bd1cb2c": {
+      "firstSix": "New ground-glass opacity with traction bronchiectasis",
+      "locator": "section: Definition of PPF",
+      "sha256": "0a1c47cca46b7c06d13cdf03c9a063d7a4775d3fa582d34ed314038e9cc28da7",
+      "source": "guidelines/PMC9851481-ATS-ERS-JRS-ALAT-2022-IPF-PPF-guideline-fulltext.xml"
+    },
+    "question/mcq-3a5299bcbfa73d95fe19a96c/option/3@9e03a4082679312d34aa6b7c89379ed9edc51ddbfbe882a361a5923dad91f10e": {
+      "firstSix": "New ground-glass opacity with traction bronchiectasis",
+      "locator": "section: Definition of PPF",
+      "sha256": "0a1c47cca46b7c06d13cdf03c9a063d7a4775d3fa582d34ed314038e9cc28da7",
+      "source": "guidelines/PMC9851481-ATS-ERS-JRS-ALAT-2022-IPF-PPF-guideline-fulltext.xml"
+    },
+    "question/mcq-3a5299bcbfa73d95fe19a96c/trap@353c39926ee2f1da6c8cefaae70cf994349084fb5d8feb7896258ec8fa1b7da8": {
+      "firstSix": "Definition of Progressive Pulmonary FibrosisDefinition of",
+      "locator": "section: Definition of PPF",
+      "sha256": "9d8766c1fc8925eb9f5b5277058cd7a4a83eb4164a4b3df59df437656558e422",
+      "source": "guidelines/PMC9851481-ATS-ERS-JRS-ALAT-2022-IPF-PPF-guideline-fulltext.xml"
+    },
+    "question/mcq-3be0b68883d9e6f697bcb80b/opening@103fdc841bdac63bf58b3d16b158bcefa4251aec47279f56fdd4b4ee5bcb4aed": {
+      "firstSix": "We define ILAs as nondependent bilateral",
+      "locator": "section: Definition of ILA",
+      "sha256": "aa6c5f863586c1ce2070f520bdf001232db929769f0ce09030865535ef78db47",
+      "source": "guidelines/PMC12264694-ATS-2025-interstitial-lung-abnormalities-fulltext.xml"
+    },
+    "question/mcq-3be0b68883d9e6f697bcb80b/opening@7907992ebc26fb15508ac9ddad813c240897d357d3c415ef24c39537330b715f": {
+      "firstSix": "We define ILAs as nondependent bilateral",
+      "locator": "section: Definition of ILA",
+      "sha256": "aa6c5f863586c1ce2070f520bdf001232db929769f0ce09030865535ef78db47",
+      "source": "guidelines/PMC12264694-ATS-2025-interstitial-lung-abnormalities-fulltext.xml"
+    },
+    "question/mcq-3be0b68883d9e6f697bcb80b/option/0@8feb4465d5720b1e6a988daa66c028e67bd9dbb5af0b1b8f2aed547d9ba1c885": {
+      "firstSix": "Definition of ILAChest CT showing bilateral",
+      "locator": "section: Definition of ILA",
+      "sha256": "8130b74353c4dfd19751f733dff8f872ba07744daa1aef73216a76600eb97e03",
+      "source": "guidelines/PMC12264694-ATS-2025-interstitial-lung-abnormalities-fulltext.xml"
+    },
+    "question/mcq-3be0b68883d9e6f697bcb80b/option/1@8fc4a57dab1c532cc5a5b46157f55567de06dd5d589dbb1f815988b706de400c": {
+      "firstSix": "Definition of ILAChest CT showing bilateral",
+      "locator": "section: Definition of ILA",
+      "sha256": "8130b74353c4dfd19751f733dff8f872ba07744daa1aef73216a76600eb97e03",
+      "source": "guidelines/PMC12264694-ATS-2025-interstitial-lung-abnormalities-fulltext.xml"
+    },
+    "question/mcq-3be0b68883d9e6f697bcb80b/option/2@0fc65356ad3c5ca79b35e2d326fb9e7b7be075135fa2c73469da24d50543e8e1": {
+      "firstSix": "Findings Not Considered an ILACategoryExamplesExtent Mild/limited",
+      "locator": "section: Definition of ILA",
+      "sha256": "b9f98564b3ed2cef1e8d47ca44715a0a2f270e3db208385a069d7716db2243b1",
+      "source": "guidelines/PMC12264694-ATS-2025-interstitial-lung-abnormalities-fulltext.xml"
+    },
+    "question/mcq-3be0b68883d9e6f697bcb80b/option/3@8b380efc4f9997a29bf5d15c5d707a899847aa588f81bdefb33e1931c20475e5": {
+      "firstSix": "Findings Not Considered an ILACategoryExamplesExtent Mild/limited",
+      "locator": "section: Definition of ILA",
+      "sha256": "b9f98564b3ed2cef1e8d47ca44715a0a2f270e3db208385a069d7716db2243b1",
+      "source": "guidelines/PMC12264694-ATS-2025-interstitial-lung-abnormalities-fulltext.xml"
+    },
+    "question/mcq-3be0b68883d9e6f697bcb80b/trap@3a9a8f6cd0e9219d54c6fe41e176f70459818e15de32eed8d34f66fe63d11a1e": {
+      "firstSix": "Definition of ILAChest CT showing bilateral",
+      "locator": "section: Definition of ILA",
+      "sha256": "8130b74353c4dfd19751f733dff8f872ba07744daa1aef73216a76600eb97e03",
+      "source": "guidelines/PMC12264694-ATS-2025-interstitial-lung-abnormalities-fulltext.xml"
+    },
+    "question/mcq-4582b05c2ea274a2e53ed846/key-note@943bb6e44a0706129fc5b4d0a55480dda97fec9c51c413a2fe8ce1b55b59b75e": {
+      "firstSix": "14 CLINICAL STUDIES 14.1 Idiopathic Pulmonary",
+      "locator": "section: clinical_studies",
+      "sha256": "0598c8e19f8143ae9e50b73a13fc4c93bf726e1658f7317fbe9256eb1965dcc8",
+      "source": "guidelines/FDA-label-Jascayd-nerandomilast-BoehringerIngelheim-2026-openFDA.json"
+    },
+    "question/mcq-4582b05c2ea274a2e53ed846/key-note@c47562672bd8e163bb7322b6ada17ee4afa31ebbf884742271281a3eba16ffa5": {
+      "firstSix": "Primarily a fibrotic disease IPF treatment",
+      "locator": "p. 1231",
+      "sha256": "5ec80ff816f0aee9afa37d2e1b4d2b0c5dbdf43eb9abe0a4d83c501b29240f1e",
+      "source": "Hazzard 8e"
+    },
+    "question/mcq-4582b05c2ea274a2e53ed846/opening@04793bf9a425edf3525a096245feac2e3642c1fcfe3bc064ce7804b22d299268": {
+      "firstSix": "Reduce JASCAYD to 9 mg twice",
+      "locator": "section: dosage_and_administration",
+      "sha256": "0220c4f5113db9857b310c7d6931d87d83df455aa416485d092f9e2ba5747e91",
+      "source": "guidelines/FDA-label-Jascayd-nerandomilast-BoehringerIngelheim-2026-openFDA.json"
+    },
+    "question/mcq-4582b05c2ea274a2e53ed846/opening@822aa87c12bc42e3db73986fac76e7883076fd1e0c680a916e6a5adb868d62f5": {
+      "firstSix": "The recommended dosage in patients with",
+      "locator": "section: use_in_specific_populations",
+      "sha256": "34eab9b9ba6bcb006a23dff097a7c92f75d1df9ad0695bb5e024b91b252de9a2",
+      "source": "guidelines/FDA-label-Jascayd-nerandomilast-BoehringerIngelheim-2026-openFDA.json"
+    },
+    "question/mcq-4582b05c2ea274a2e53ed846/option/0@b715fc6268f8ab14b8d5bd80881729307778578a19247775adc903de7482e46c": {
+      "firstSix": "Recommended Dosage for Concomitant Use with",
+      "locator": "section: dosage_and_administration",
+      "sha256": "57b85371f733c2b080b0884d1df779d4f29b9dd0f2672656138b22edc581ab03",
+      "source": "guidelines/FDA-label-Jascayd-nerandomilast-BoehringerIngelheim-2026-openFDA.json"
+    },
+    "question/mcq-4582b05c2ea274a2e53ed846/option/1@9e48d849963cd9fb4ae5128796b69f60344036a5cf98c01fdd0ce59f353b5e07": {
+      "firstSix": "The recommended dosage in patients with",
+      "locator": "section: use_in_specific_populations",
+      "sha256": "34eab9b9ba6bcb006a23dff097a7c92f75d1df9ad0695bb5e024b91b252de9a2",
+      "source": "guidelines/FDA-label-Jascayd-nerandomilast-BoehringerIngelheim-2026-openFDA.json"
+    },
+    "question/mcq-4582b05c2ea274a2e53ed846/option/1@d281103935c32a856c24bbeed6644d8e243c9268a7451458936c378f4509658f": {
+      "firstSix": "Reduce JASCAYD to 9 mg twice",
+      "locator": "section: dosage_and_administration",
+      "sha256": "0220c4f5113db9857b310c7d6931d87d83df455aa416485d092f9e2ba5747e91",
+      "source": "guidelines/FDA-label-Jascayd-nerandomilast-BoehringerIngelheim-2026-openFDA.json"
+    },
+    "question/mcq-4582b05c2ea274a2e53ed846/option/2@19608877024eae35d2b01edc97578837f103fad7d8f999dabf99ecabfc83db03": {
+      "firstSix": "Use of JASCAYD is not recommended",
+      "locator": "section: use_in_specific_populations",
+      "sha256": "20b39cbdd809797e5d5aa6ded2228a40d1eae4e287d1d9153e24a8dcacdddfd4",
+      "source": "guidelines/FDA-label-Jascayd-nerandomilast-BoehringerIngelheim-2026-openFDA.json"
+    },
+    "question/mcq-4582b05c2ea274a2e53ed846/option/3@a293f30736a84ffb3bc1a9cc99c85d15ce30eaedf51f8b9388cfeb6440255199": {
+      "firstSix": "When JASCAYD was used concomitantly with",
+      "locator": "section: drug_interactions",
+      "sha256": "f8b74f1e33c7c3431e4b8c46d917c0969624d0859fcbfa0783f42ccbb1ecae38",
+      "source": "guidelines/FDA-label-Jascayd-nerandomilast-BoehringerIngelheim-2026-openFDA.json"
+    },
+    "question/mcq-4582b05c2ea274a2e53ed846/trap@b5d9b307f89e6bad8bbbb1095085b3ffdd39f1b915cc68d2362b5c600c9737a0": {
+      "firstSix": "Recommended Dosage for Concomitant Use with",
+      "locator": "section: dosage_and_administration",
+      "sha256": "57b85371f733c2b080b0884d1df779d4f29b9dd0f2672656138b22edc581ab03",
+      "source": "guidelines/FDA-label-Jascayd-nerandomilast-BoehringerIngelheim-2026-openFDA.json"
+    },
+    "question/mcq-46bb414460c9431d45edb263/opening@1d76490bd562a42b5ed8fed065874af5505f55c755977f5cb4f26318929cfa4d": {
+      "firstSix": "This results in a compromise in",
+      "locator": "p. 1268",
+      "sha256": "f9d49f6341c28c565f05370acf51d370430246522de9a1c3a641108d21e1f427",
+      "source": "Hazzard 8e"
+    },
+    "question/mcq-46bb414460c9431d45edb263/opening@4bacd8d9810e4d486f0c9781cd8345e5cab806e1cdfb79a58e8e3c546f734d1c": {
+      "firstSix": "Conversely older individuals receiving a sodium",
+      "locator": "section: Decline in renal tubular function",
+      "sha256": "59d67d61328ac0a30112da7e00b1559c0d9548f36a7f658130d0392e07c0e10a",
+      "source": "guidelines/PMC13521335-2026-renal-aging-biomarkers-fulltext.json"
+    },
+    "question/mcq-46bb414460c9431d45edb263/option/0@c8956b63428a4d441ce188b495387f278373fcc28709cb2f9e8ea4f8882d3234": {
+      "firstSix": "Subjects older than 60 years exhibit",
+      "locator": "section: Decline in renal tubular function",
+      "sha256": "bf66431c57daa5bba0688a401f5a43fa6081fa6fd66e05234a527832ba693369",
+      "source": "guidelines/PMC13521335-2026-renal-aging-biomarkers-fulltext.json"
+    },
+    "question/mcq-46bb414460c9431d45edb263/option/1@f5a606d28f61a340984059637a9a0655416428f001569b912938067edcc5a46e": {
+      "firstSix": "Subjects older than 60 years exhibit",
+      "locator": "section: Decline in renal tubular function",
+      "sha256": "bf66431c57daa5bba0688a401f5a43fa6081fa6fd66e05234a527832ba693369",
+      "source": "guidelines/PMC13521335-2026-renal-aging-biomarkers-fulltext.json"
+    },
+    "question/mcq-46bb414460c9431d45edb263/option/2@0ad027113a83003bc8f1dc2f725f7ea8ac8509e16d5fcf98161126a58f03fcb9": {
+      "firstSix": "Conversely older individuals receiving a sodium",
+      "locator": "section: Decline in renal tubular function",
+      "sha256": "59d67d61328ac0a30112da7e00b1559c0d9548f36a7f658130d0392e07c0e10a",
+      "source": "guidelines/PMC13521335-2026-renal-aging-biomarkers-fulltext.json"
+    },
+    "question/mcq-46bb414460c9431d45edb263/option/3@e8ca73a94c90a729dd89bfd02067a1b2f47365fa3f55f80930f13efb54a531ae": {
+      "firstSix": "Conversely older individuals receiving a sodium",
+      "locator": "section: Decline in renal tubular function",
+      "sha256": "59d67d61328ac0a30112da7e00b1559c0d9548f36a7f658130d0392e07c0e10a",
+      "source": "guidelines/PMC13521335-2026-renal-aging-biomarkers-fulltext.json"
+    },
+    "question/mcq-46bb414460c9431d45edb263/trap@47adf02b7c14154a015f4a064d01d05ecc52fabf69fe3355817c171235734638": {
+      "firstSix": "Although baseline homeostasis of fluids and",
+      "locator": "p. 1268",
+      "sha256": "c4d0c8e60af7cec480133dd00e8ca8caf0af30defc55c89b6c6a4a97204958b7",
+      "source": "Hazzard 8e"
+    },
+    "question/mcq-46bb414460c9431d45edb263/trap@eca66041b5e7377280adc01668ae5f1e58db324bcb9354e6dd36e3b5214a196a": {
+      "firstSix": "Although baseline homeostasis of fluids and",
+      "locator": "p. 1268",
+      "sha256": "c4d0c8e60af7cec480133dd00e8ca8caf0af30defc55c89b6c6a4a97204958b7",
+      "source": "Hazzard 8e"
+    },
+    "question/mcq-51da1159b9b1ba443759122d/opening@b33e943c3c1226d7a0de43ce104d65ac7f745d91d11b529d4debf161cd5e9cf3": {
+      "firstSix": "CTD-UIP should be considered when honeycomb",
+      "locator": "section: Radiological Features of UIP",
+      "sha256": "7226b531ea13cc7d724d77c84c781e160bf99414cfb0b1e962c5e7f65bd6cfdf",
+      "source": "guidelines/PMC9851481-ATS-ERS-JRS-ALAT-2022-IPF-PPF-guideline-fulltext.xml"
+    },
+    "question/mcq-51da1159b9b1ba443759122d/option/0@386908bd3c66412b7b32ccacf6ff078b8a209cc2df3b20f77e7f7720ff6e87c0": {
+      "firstSix": "CTD-UIP should be considered when honeycomb",
+      "locator": "section: Radiological Features of UIP",
+      "sha256": "7226b531ea13cc7d724d77c84c781e160bf99414cfb0b1e962c5e7f65bd6cfdf",
+      "source": "guidelines/PMC9851481-ATS-ERS-JRS-ALAT-2022-IPF-PPF-guideline-fulltext.xml"
+    },
+    "question/mcq-51da1159b9b1ba443759122d/option/1@6902d089a53794d941e5fb07dfce2fd119784bf5697e874b25466d5df2492b50": {
+      "firstSix": "HP-UIP should be considered when fibrosis",
+      "locator": "section: Radiological Features of UIP",
+      "sha256": "7a3153b26fe9d026746e359e9101e0c58ae586e794090b86b0ef61555f7dab6d",
+      "source": "guidelines/PMC9851481-ATS-ERS-JRS-ALAT-2022-IPF-PPF-guideline-fulltext.xml"
+    },
+    "question/mcq-51da1159b9b1ba443759122d/option/2@00a4ba5b07f86855ebbffc27aa9e157126994732e50ce201be66564f547c1b87": {
+      "firstSix": "The subpleural cysts of paraseptal emphysema",
+      "locator": "section: Radiological Features of UIP",
+      "sha256": "6f5536d6ed2516e05e79dd1133401d4eab98c7d0206a6f8ae51019552d685df2",
+      "source": "guidelines/PMC9851481-ATS-ERS-JRS-ALAT-2022-IPF-PPF-guideline-fulltext.xml"
+    },
+    "question/mcq-51da1159b9b1ba443759122d/option/3@21119e046fdd896c531b5ae04be889a3f6b4446373497fdcb1fff57a5241213d": {
+      "firstSix": "High-Resolution Computed Tomography Patterns in Idiopathic",
+      "locator": "section: Radiological Features of UIP",
+      "sha256": "77839ac1150d9c2674b4f7ececedd550459a1339a862cb9bb32c7be8ffb764e5",
+      "source": "guidelines/PMC9851481-ATS-ERS-JRS-ALAT-2022-IPF-PPF-guideline-fulltext.xml"
+    },
+    "question/mcq-51da1159b9b1ba443759122d/trap@e79168ee3ca1e9b4817fb1711072dd7b9e25f1356a1974f8f3caca6d682c2920": {
+      "firstSix": "HP-UIP should be considered when fibrosis",
+      "locator": "section: Radiological Features of UIP",
+      "sha256": "7a3153b26fe9d026746e359e9101e0c58ae586e794090b86b0ef61555f7dab6d",
+      "source": "guidelines/PMC9851481-ATS-ERS-JRS-ALAT-2022-IPF-PPF-guideline-fulltext.xml"
+    },
+    "question/mcq-57fc66f3c119bafa54287960/opening@a3d6a2e93a81fa8fc8287542002362853c38d5aced12be9009600ff94ad090bc": {
+      "firstSix": "Most of the decrease in weight",
+      "locator": "p. 1271",
+      "sha256": "ec8ed993845494f91013be0f6490e23a6450523fa6f1e9c8ce96301ea057fb95",
+      "source": "Hazzard 8e"
+    },
+    "question/mcq-57fc66f3c119bafa54287960/opening@b1b6d0eb0cce296cda3026a805391ef1c6470e3600a498598dc33f63a28fc89c": {
+      "firstSix": "With aging cortical volume and thickness",
+      "locator": "section: Reduction in renal volume and weight",
+      "sha256": "621b3cd0150eec1ccfaa0a572d572838e6d40bf4d3cf9ef6d081c93ad2bbfd60",
+      "source": "guidelines/PMC13521335-2026-renal-aging-biomarkers-fulltext.json"
+    },
+    "question/mcq-57fc66f3c119bafa54287960/option/0@5983bfdb5c109b4c117e3244d299f380c3f8c7251592e2e37e977ba09a3d3aac": {
+      "firstSix": "Most of the decrease in weight",
+      "locator": "p. 1271",
+      "sha256": "ec8ed993845494f91013be0f6490e23a6450523fa6f1e9c8ce96301ea057fb95",
+      "source": "Hazzard 8e"
+    },
+    "question/mcq-57fc66f3c119bafa54287960/option/1@33e4b1437ee401e4920ad65dc2301fc0dc2fb5aaabe48d40c91c8a2d5651ede4": {
+      "firstSix": "Most of the decrease in weight",
+      "locator": "p. 1271",
+      "sha256": "ec8ed993845494f91013be0f6490e23a6450523fa6f1e9c8ce96301ea057fb95",
+      "source": "Hazzard 8e"
+    },
+    "question/mcq-57fc66f3c119bafa54287960/option/2@b329836780899fc1495a04e43081b8be01e90bc09313f113eb2da4c6371afc61": {
+      "firstSix": "With aging cortical volume and thickness",
+      "locator": "section: Reduction in renal volume and weight",
+      "sha256": "621b3cd0150eec1ccfaa0a572d572838e6d40bf4d3cf9ef6d081c93ad2bbfd60",
+      "source": "guidelines/PMC13521335-2026-renal-aging-biomarkers-fulltext.json"
+    },
+    "question/mcq-57fc66f3c119bafa54287960/option/3@dac4ba55fba8c8190aff137aa29b1d3cbc0a51e0939ba4de215bb7360bd26e37": {
+      "firstSix": "Most of the decrease in weight",
+      "locator": "p. 1271",
+      "sha256": "ec8ed993845494f91013be0f6490e23a6450523fa6f1e9c8ce96301ea057fb95",
+      "source": "Hazzard 8e"
+    },
+    "question/mcq-57fc66f3c119bafa54287960/trap@d3bf5fb1f852b6d15a0e30e8370b9863860f7fcdb44100523af581369d366aad": {
+      "firstSix": "With aging cortical volume and thickness",
+      "locator": "section: Reduction in renal volume and weight",
+      "sha256": "621b3cd0150eec1ccfaa0a572d572838e6d40bf4d3cf9ef6d081c93ad2bbfd60",
+      "source": "guidelines/PMC13521335-2026-renal-aging-biomarkers-fulltext.json"
+    },
+    "question/mcq-5a40c67e5a832a8e31e326f5/opening@841a1bb3ac8e00f411c03b7848d9423a723ae91aab1710b215bdaf42e6c5e15c": {
+      "firstSix": "Definition of Progressive Pulmonary FibrosisDefinition of",
+      "locator": "section: Definition of PPF",
+      "sha256": "9d8766c1fc8925eb9f5b5277058cd7a4a83eb4164a4b3df59df437656558e422",
+      "source": "guidelines/PMC9851481-ATS-ERS-JRS-ALAT-2022-IPF-PPF-guideline-fulltext.xml"
+    },
+    "question/mcq-5a40c67e5a832a8e31e326f5/opening@dbaa16da4f7a2ae8ba591135fcfbbd95069e442cd18937c05915c83e7953dec6": {
+      "firstSix": "For example a patient beginning with",
+      "locator": "section: Physiological Criteria for PPF",
+      "sha256": "c4dc4f89923b908f52fa4eda7d7695b7771cd6f5607264c34b046ba63972cb8b",
+      "source": "guidelines/PMC9851481-ATS-ERS-JRS-ALAT-2022-IPF-PPF-guideline-fulltext.xml"
+    },
+    "question/mcq-5a40c67e5a832a8e31e326f5/option/0@a8710f3fbbed07f0c64e422bb8c86dbc76977d2484d0533bcf67c108e7f3b12a": {
+      "firstSix": "Definition of Progressive Pulmonary FibrosisDefinition of",
+      "locator": "section: Definition of PPF",
+      "sha256": "9d8766c1fc8925eb9f5b5277058cd7a4a83eb4164a4b3df59df437656558e422",
+      "source": "guidelines/PMC9851481-ATS-ERS-JRS-ALAT-2022-IPF-PPF-guideline-fulltext.xml"
+    },
+    "question/mcq-5a40c67e5a832a8e31e326f5/option/1@44dc4d941b8b4a5565528d9e974c3a264808b4849874da68025ddeceea6727bc": {
+      "firstSix": "New fine reticulation d",
+      "locator": "section: Definition of PPF",
+      "sha256": "ae4322cdc64eaf330325e822ce2879bd3a620806868413f113704e396d62fa42",
+      "source": "guidelines/PMC9851481-ATS-ERS-JRS-ALAT-2022-IPF-PPF-guideline-fulltext.xml"
+    },
+    "question/mcq-5a40c67e5a832a8e31e326f5/option/2@85098b002a5fca5a26de3a1f210ac74fe2803120c111da25feef8f1f9539debf": {
+      "firstSix": "Absolute decline in FVC 5 predicted",
+      "locator": "section: Definition of PPF",
+      "sha256": "25c24ce381af36e2bb4c9613fdc9f5bb59884a137b453d7e5518a04ab3d4b0f9",
+      "source": "guidelines/PMC9851481-ATS-ERS-JRS-ALAT-2022-IPF-PPF-guideline-fulltext.xml"
+    },
+    "question/mcq-5a40c67e5a832a8e31e326f5/option/3@4d0aaddfc8a0edfad8b3b7c5f79554b7134362586d0e0cb178bc1253f461f091": {
+      "firstSix": "Absolute decline in DlCO corrected for",
+      "locator": "section: Definition of PPF",
+      "sha256": "7c7ff838af938f23672b1e6d53427a2ed9520421f2ce2bc512ea92af00f60d01",
+      "source": "guidelines/PMC9851481-ATS-ERS-JRS-ALAT-2022-IPF-PPF-guideline-fulltext.xml"
+    },
+    "question/mcq-5a40c67e5a832a8e31e326f5/trap@36be84a46821d17d6b768aba79b7b209444b6d4d82732108b58463b71ffbb8d9": {
+      "firstSix": "For example a patient beginning with",
+      "locator": "section: Physiological Criteria for PPF",
+      "sha256": "c4dc4f89923b908f52fa4eda7d7695b7771cd6f5607264c34b046ba63972cb8b",
+      "source": "guidelines/PMC9851481-ATS-ERS-JRS-ALAT-2022-IPF-PPF-guideline-fulltext.xml"
+    },
+    "question/mcq-6205f328bb68f5f524759d03/opening@7f1c569ee3b474e80c37095bb17064720a591622a3fe92729acc7c546efcf362": {
+      "firstSix": "IPF is the likely diagnosis when",
+      "locator": "section: Probable UIP pattern in the diagnostic approach to IPF",
+      "sha256": "560f4138f7290725597a9d92851905960a424abd14d650f0b082d842cf85ae4c",
+      "source": "guidelines/PMC9851481-ATS-ERS-JRS-ALAT-2022-IPF-PPF-guideline-fulltext.xml"
+    },
+    "question/mcq-6205f328bb68f5f524759d03/opening@ca77e38b1b69fc30d1c97516eaf6362120dc7e6c40a836d40ea069807058e05d": {
+      "firstSix": "IPF is the likely diagnosis when",
+      "locator": "section: Probable UIP pattern in the diagnostic approach to IPF",
+      "sha256": "560f4138f7290725597a9d92851905960a424abd14d650f0b082d842cf85ae4c",
+      "source": "guidelines/PMC9851481-ATS-ERS-JRS-ALAT-2022-IPF-PPF-guideline-fulltext.xml"
+    },
+    "question/mcq-6205f328bb68f5f524759d03/option/0@d8aedd1f985cb75169971d638fa7ee38ee0fae2c821aa8a06b11f1172c360b59": {
+      "firstSix": "IPF is the likely diagnosis when",
+      "locator": "section: Probable UIP pattern in the diagnostic approach to IPF",
+      "sha256": "560f4138f7290725597a9d92851905960a424abd14d650f0b082d842cf85ae4c",
+      "source": "guidelines/PMC9851481-ATS-ERS-JRS-ALAT-2022-IPF-PPF-guideline-fulltext.xml"
+    },
+    "question/mcq-6205f328bb68f5f524759d03/option/1@b12605e0e9392d581ebd9bd69006f73ae1e43062f616918049c050a84d4bc9f6": {
+      "firstSix": "IPF is the likely diagnosis when",
+      "locator": "section: Probable UIP pattern in the diagnostic approach to IPF",
+      "sha256": "560f4138f7290725597a9d92851905960a424abd14d650f0b082d842cf85ae4c",
+      "source": "guidelines/PMC9851481-ATS-ERS-JRS-ALAT-2022-IPF-PPF-guideline-fulltext.xml"
+    },
+    "question/mcq-6205f328bb68f5f524759d03/option/2@d5aeb25d6c4488620e56bc01faed94c57efc9f3201d559790a08d1e3e8337549": {
+      "firstSix": "IPF is the likely diagnosis when",
+      "locator": "section: Probable UIP pattern in the diagnostic approach to IPF",
+      "sha256": "560f4138f7290725597a9d92851905960a424abd14d650f0b082d842cf85ae4c",
+      "source": "guidelines/PMC9851481-ATS-ERS-JRS-ALAT-2022-IPF-PPF-guideline-fulltext.xml"
+    },
+    "question/mcq-6205f328bb68f5f524759d03/option/3@8d4b30d420f81ca9d47503017fbddb13dfa7df915aaf76f1799c7877d9e36d55": {
+      "firstSix": "IPF is the likely diagnosis when",
+      "locator": "section: Probable UIP pattern in the diagnostic approach to IPF",
+      "sha256": "560f4138f7290725597a9d92851905960a424abd14d650f0b082d842cf85ae4c",
+      "source": "guidelines/PMC9851481-ATS-ERS-JRS-ALAT-2022-IPF-PPF-guideline-fulltext.xml"
+    },
+    "question/mcq-6205f328bb68f5f524759d03/trap@4f2e1a2f0a81ec477a8d7118df7be46ff6f523d31c628e6916545f30363006b1": {
+      "firstSix": "IPF is the likely diagnosis when",
+      "locator": "section: Probable UIP pattern in the diagnostic approach to IPF",
+      "sha256": "560f4138f7290725597a9d92851905960a424abd14d650f0b082d842cf85ae4c",
+      "source": "guidelines/PMC9851481-ATS-ERS-JRS-ALAT-2022-IPF-PPF-guideline-fulltext.xml"
+    },
+    "question/mcq-635e1fe743b6fc6f70b31d22/opening@1dd43ffe3ccb3b88cf28a9c533b30831d4d971b8fce5cf72fe3e19972e5edd88": {
+      "firstSix": "In a study of 1847 normotensive",
+      "locator": "section: Nephrosclerosis",
+      "sha256": "7094aaa6ac8cd5eab0067d950a6ac85c73d342c5a01392ddd82c573005cdf94b",
+      "source": "guidelines/PMC13521335-2026-renal-aging-biomarkers-fulltext.json"
+    },
+    "question/mcq-635e1fe743b6fc6f70b31d22/opening@d556d4f469faf6fceb82348e36fc5325b6bb9f19fffcdcf78777b9a51f040f96": {
+      "firstSix": "In a study of 1847 normotensive",
+      "locator": "section: Nephrosclerosis",
+      "sha256": "7094aaa6ac8cd5eab0067d950a6ac85c73d342c5a01392ddd82c573005cdf94b",
+      "source": "guidelines/PMC13521335-2026-renal-aging-biomarkers-fulltext.json"
+    },
+    "question/mcq-635e1fe743b6fc6f70b31d22/option/0@a66f47779f265597b105d177013492deaafccca38aecdb8a7a47a0ee1dbe164f": {
+      "firstSix": "In a study of 1847 normotensive",
+      "locator": "section: Nephrosclerosis",
+      "sha256": "7094aaa6ac8cd5eab0067d950a6ac85c73d342c5a01392ddd82c573005cdf94b",
+      "source": "guidelines/PMC13521335-2026-renal-aging-biomarkers-fulltext.json"
+    },
+    "question/mcq-635e1fe743b6fc6f70b31d22/option/1@2b3831a657d1f997deb884316f1b21f9fba36d279897464697afbc039acdb726": {
+      "firstSix": "In a study of 1847 normotensive",
+      "locator": "section: Nephrosclerosis",
+      "sha256": "7094aaa6ac8cd5eab0067d950a6ac85c73d342c5a01392ddd82c573005cdf94b",
+      "source": "guidelines/PMC13521335-2026-renal-aging-biomarkers-fulltext.json"
+    },
+    "question/mcq-635e1fe743b6fc6f70b31d22/option/2@74badee6dc2452b0a9013ce6fc795f77ad61df49ff3585de94ca260fb5bba9ac": {
+      "firstSix": "Biopsies that exceeded this threshold exhibited",
+      "locator": "section: Nephrosclerosis",
+      "sha256": "ff0f9d1408bd2e8ee1eb9fcdc9f8f0334908d158eb79d6010eb47a23b5bbb23d",
+      "source": "guidelines/PMC13521335-2026-renal-aging-biomarkers-fulltext.json"
+    },
+    "question/mcq-635e1fe743b6fc6f70b31d22/option/3@2020f03b82b52bcfdcdcc653c4bbac8200e7537fcfbbfaea90e41a326a70d95e": {
+      "firstSix": "In a study of 1847 normotensive",
+      "locator": "section: Nephrosclerosis",
+      "sha256": "7094aaa6ac8cd5eab0067d950a6ac85c73d342c5a01392ddd82c573005cdf94b",
+      "source": "guidelines/PMC13521335-2026-renal-aging-biomarkers-fulltext.json"
+    },
+    "question/mcq-635e1fe743b6fc6f70b31d22/trap@09fc8129378a2c00c966ed549561ce844a1ab92236bdfad7db53664f6ac745a2": {
+      "firstSix": "In a study of 1847 normotensive",
+      "locator": "section: Nephrosclerosis",
+      "sha256": "7094aaa6ac8cd5eab0067d950a6ac85c73d342c5a01392ddd82c573005cdf94b",
+      "source": "guidelines/PMC13521335-2026-renal-aging-biomarkers-fulltext.json"
+    },
+    "question/mcq-6970135bbdf68abbad9622c5/opening@5281da0e77cedba83c77a1aea2d12319b95d6d5189e529b3498c7be1c70c7a1b": {
+      "firstSix": "2.3 Dosage Modifications due to Adverse",
+      "locator": "section: dosage_and_administration",
+      "sha256": "8290efb0875baaca284a1e29a0cd0f1bdd9a7e9f754e6052017d6451d76487d5",
+      "source": "guidelines/FDA-label-pirfenidone-AvKARE-2026-openFDA.json"
+    },
+    "question/mcq-6970135bbdf68abbad9622c5/opening@8616de1d472c59c372c124c4b4ce3daaf6167c15d819d4687169931e6e9768f5": {
+      "firstSix": "Upon initiation of treatment titrate to",
+      "locator": "section: dosage_and_administration",
+      "sha256": "42e1b2b7e3c43459f51ffd402be70a8ac3f5075901ea93eeda63e71fe78e7f46",
+      "source": "guidelines/FDA-label-pirfenidone-AvKARE-2026-openFDA.json"
+    },
+    "question/mcq-6970135bbdf68abbad9622c5/option/0@cfc1e9e9311462c2e0c7f4216357c90e006d5250964f07d0593b930f7a463aba": {
+      "firstSix": "Upon initiation of treatment titrate to",
+      "locator": "section: dosage_and_administration",
+      "sha256": "42e1b2b7e3c43459f51ffd402be70a8ac3f5075901ea93eeda63e71fe78e7f46",
+      "source": "guidelines/FDA-label-pirfenidone-AvKARE-2026-openFDA.json"
+    },
+    "question/mcq-6970135bbdf68abbad9622c5/option/1@23fe862a27e5ca0a140a7b0e17d21ad3752f1f840f8cfd43303fe392d4f2ba1d": {
+      "firstSix": "Upon initiation of treatment titrate to",
+      "locator": "section: dosage_and_administration",
+      "sha256": "42e1b2b7e3c43459f51ffd402be70a8ac3f5075901ea93eeda63e71fe78e7f46",
+      "source": "guidelines/FDA-label-pirfenidone-AvKARE-2026-openFDA.json"
+    },
+    "question/mcq-6970135bbdf68abbad9622c5/option/1@bf5e8d9baa53c9080eda1b5ffff6eacc1ee59b466a8ed363c06047b5c3a25a91": {
+      "firstSix": "2.3 Dosage Modifications due to Adverse",
+      "locator": "section: dosage_and_administration",
+      "sha256": "8290efb0875baaca284a1e29a0cd0f1bdd9a7e9f754e6052017d6451d76487d5",
+      "source": "guidelines/FDA-label-pirfenidone-AvKARE-2026-openFDA.json"
+    },
+    "question/mcq-6970135bbdf68abbad9622c5/option/2@024411f9cdb241a5abbd964d19820dc7d95ab567ce27c39fbf8afe07187ed5e0": {
+      "firstSix": "For treatment interruption of less than",
+      "locator": "section: dosage_and_administration",
+      "sha256": "574ab675f9974678f7cb593512c55daf2b43f86cf545eff5c89a5e60b6e3b5e7",
+      "source": "guidelines/FDA-label-pirfenidone-AvKARE-2026-openFDA.json"
+    },
+    "question/mcq-6970135bbdf68abbad9622c5/option/3@d9c2994b89dccc5ead7808c0874d8bad9f0c0110de57a2f765d747f5d45b2a4f": {
+      "firstSix": "Upon initiation of treatment titrate to",
+      "locator": "section: dosage_and_administration",
+      "sha256": "42e1b2b7e3c43459f51ffd402be70a8ac3f5075901ea93eeda63e71fe78e7f46",
+      "source": "guidelines/FDA-label-pirfenidone-AvKARE-2026-openFDA.json"
+    },
+    "question/mcq-6970135bbdf68abbad9622c5/trap@375a7655544330e4dae763908d679a42a4e86078ed3a68ba8c4f877748f5e4d2": {
+      "firstSix": "2.3 Dosage Modifications due to Adverse",
+      "locator": "section: dosage_and_administration",
+      "sha256": "8290efb0875baaca284a1e29a0cd0f1bdd9a7e9f754e6052017d6451d76487d5",
+      "source": "guidelines/FDA-label-pirfenidone-AvKARE-2026-openFDA.json"
+    },
+    "question/mcq-780d7e4c73eba425ef38a1cb/opening@83ca2bea02c588a4318a001b03c544027fac29242a90ff77b054bef61d192f85": {
+      "firstSix": "Patients were required to have an",
+      "locator": "section: clinical_studies",
+      "sha256": "3ad9eb0ccaf47bba2a1aa68814efe5f971923cabfc6394457a7166459b6638f5",
+      "source": "guidelines/FDA-label-Ofev-nintedanib-BoehringerIngelheim-2025-openFDA.json"
+    },
+    "question/mcq-780d7e4c73eba425ef38a1cb/opening@e0e5d71ad63551fadc3e1b77c6dc5a77b198067c5f863d796d58673b9bfd7907": {
+      "firstSix": "Patients were diagnosed with SSc-ILD based",
+      "locator": "section: clinical_studies",
+      "sha256": "3dd7ea1a80c1adad3ade5033428dbd420d4fde332bf9a561c68ad89c88d8861f",
+      "source": "guidelines/FDA-label-Ofev-nintedanib-BoehringerIngelheim-2025-openFDA.json"
+    },
+    "question/mcq-780d7e4c73eba425ef38a1cb/option/0@16799833dd29071009309cfe5cce6d7be6f786d8672fc71074ffd66e5d5e6d27": {
+      "firstSix": "Patients were required to have an",
+      "locator": "section: clinical_studies",
+      "sha256": "3ad9eb0ccaf47bba2a1aa68814efe5f971923cabfc6394457a7166459b6638f5",
+      "source": "guidelines/FDA-label-Ofev-nintedanib-BoehringerIngelheim-2025-openFDA.json"
+    },
+    "question/mcq-780d7e4c73eba425ef38a1cb/option/1@fa7d0784a917d74e06183196bc468caf98b7e3fca1a855b4578c57e4ee1264f5": {
+      "firstSix": "Patients were diagnosed with SSc-ILD based",
+      "locator": "section: clinical_studies",
+      "sha256": "3dd7ea1a80c1adad3ade5033428dbd420d4fde332bf9a561c68ad89c88d8861f",
+      "source": "guidelines/FDA-label-Ofev-nintedanib-BoehringerIngelheim-2025-openFDA.json"
+    },
+    "question/mcq-780d7e4c73eba425ef38a1cb/option/2@cb139e1f4cdf74f15528a05fc6df83cd97fc043567d118fbd734c9d23b0f9195": {
+      "firstSix": "Patients were required to have an",
+      "locator": "section: clinical_studies",
+      "sha256": "3ad9eb0ccaf47bba2a1aa68814efe5f971923cabfc6394457a7166459b6638f5",
+      "source": "guidelines/FDA-label-Ofev-nintedanib-BoehringerIngelheim-2025-openFDA.json"
+    },
+    "question/mcq-780d7e4c73eba425ef38a1cb/option/3@faaf128342a18c1b2e04fef5920aaf527077b7f4fd59f8f50bff19510a35f171": {
+      "firstSix": "Patients were diagnosed with SSc-ILD based",
+      "locator": "section: clinical_studies",
+      "sha256": "3dd7ea1a80c1adad3ade5033428dbd420d4fde332bf9a561c68ad89c88d8861f",
+      "source": "guidelines/FDA-label-Ofev-nintedanib-BoehringerIngelheim-2025-openFDA.json"
+    },
+    "question/mcq-780d7e4c73eba425ef38a1cb/trap@c269ba38217b5cb7bef7bfb4338cd3b7b5fde918e8e1c9a03c9f5a5bf0952288": {
+      "firstSix": "Patients were diagnosed with SSc-ILD based",
+      "locator": "section: clinical_studies",
+      "sha256": "3dd7ea1a80c1adad3ade5033428dbd420d4fde332bf9a561c68ad89c88d8861f",
+      "source": "guidelines/FDA-label-Ofev-nintedanib-BoehringerIngelheim-2025-openFDA.json"
+    },
+    "question/mcq-7928e48408f7545f12e263bd/opening@e5538520bf1b958440e3d65e5fb19cd71f08784cee21b7b78ccc8a61f1a10ac0": {
+      "firstSix": "1B SoA 96 In SSc-ILD chest",
+      "locator": "section: How frequently should people with known SARD-ILD be monitored for disease progression?",
+      "sha256": "17d374ad910abbec68755e91fd34d7b116e8f7ab0d9f806d12ed4f2ad197d7d4",
+      "source": "guidelines/PMC13773556-BSR-2026-SARD-ILD-guideline-fulltext.xml"
+    },
+    "question/mcq-7928e48408f7545f12e263bd/opening@f82208f3e2b9f6e8c22630cb9d86a5cba8b15f162e825e49b655d99db02a4fca": {
+      "firstSix": "If deterioration of symptoms is suspected",
+      "locator": "section: How frequently should people with known SARD-ILD be monitored for disease progression?",
+      "sha256": "59e39849be6b2e8f5b5d99c6d514bb246e2622e822a2a1b42b0baa1f91d19fbb",
+      "source": "guidelines/PMC13773556-BSR-2026-SARD-ILD-guideline-fulltext.xml"
+    },
+    "question/mcq-7928e48408f7545f12e263bd/option/0@0c6935b908a3b257c043adf31d7fed5fa800cff681cf2374355d2412447dba2c": {
+      "firstSix": "If deterioration of symptoms is suspected",
+      "locator": "section: How frequently should people with known SARD-ILD be monitored for disease progression?",
+      "sha256": "59e39849be6b2e8f5b5d99c6d514bb246e2622e822a2a1b42b0baa1f91d19fbb",
+      "source": "guidelines/PMC13773556-BSR-2026-SARD-ILD-guideline-fulltext.xml"
+    },
+    "question/mcq-7928e48408f7545f12e263bd/option/1@0aebf11831c9333f30207426a1ecf890e4ae7092398c5eff284235d348eb9744": {
+      "firstSix": "1B SoA 96 In SSc-ILD consider",
+      "locator": "section: How frequently should people with known SARD-ILD be monitored for disease progression?",
+      "sha256": "6397137411d9a7a539e9cbda78bd33340c12b519ab9f83251e1cc8a830611250",
+      "source": "guidelines/PMC13773556-BSR-2026-SARD-ILD-guideline-fulltext.xml"
+    },
+    "question/mcq-7928e48408f7545f12e263bd/option/2@03d2873463e593d32b72940163c7af94adad1c2885bfbc2e1d8b161b1d7aa748": {
+      "firstSix": "1D SoA 99 In SSc-ILD PFTs",
+      "locator": "section: How frequently should people with known SARD-ILD be monitored for disease progression?",
+      "sha256": "c9d191794c2908101fb4bdfc3612c3dd3494609ffdef816a78631b636c611540",
+      "source": "guidelines/PMC13773556-BSR-2026-SARD-ILD-guideline-fulltext.xml"
+    },
+    "question/mcq-7928e48408f7545f12e263bd/option/2@a51156bc25c13e4c313a2890bf295bc38a55722efa46ead7eb2429d238b9a1df": {
+      "firstSix": "1D SoA 99 In SSc-ILD PFTs",
+      "locator": "section: How frequently should people with known SARD-ILD be monitored for disease progression?",
+      "sha256": "c9d191794c2908101fb4bdfc3612c3dd3494609ffdef816a78631b636c611540",
+      "source": "guidelines/PMC13773556-BSR-2026-SARD-ILD-guideline-fulltext.xml"
+    },
+    "question/mcq-7928e48408f7545f12e263bd/option/3@585e88c41a22a280cb7175fbaf571149970bf6a57d09056bdca88f79e8e132e7": {
+      "firstSix": "1B SoA 96 In SSc-ILD chest",
+      "locator": "section: How frequently should people with known SARD-ILD be monitored for disease progression?",
+      "sha256": "17d374ad910abbec68755e91fd34d7b116e8f7ab0d9f806d12ed4f2ad197d7d4",
+      "source": "guidelines/PMC13773556-BSR-2026-SARD-ILD-guideline-fulltext.xml"
+    },
+    "question/mcq-7928e48408f7545f12e263bd/option/3@7883b2eb44f02cef01cfcc4c870758f5e55ab97479ec39498f2f13d51b109c1e": {
+      "firstSix": "If deterioration of symptoms is suspected",
+      "locator": "section: How frequently should people with known SARD-ILD be monitored for disease progression?",
+      "sha256": "59e39849be6b2e8f5b5d99c6d514bb246e2622e822a2a1b42b0baa1f91d19fbb",
+      "source": "guidelines/PMC13773556-BSR-2026-SARD-ILD-guideline-fulltext.xml"
+    },
+    "question/mcq-7928e48408f7545f12e263bd/trap@b8e72641553a80fcf0a7ca038c99e4fa5805d8d9535f01ff3bc6c614e4bcfabc": {
+      "firstSix": "If deterioration of symptoms is suspected",
+      "locator": "section: How frequently should people with known SARD-ILD be monitored for disease progression?",
+      "sha256": "59e39849be6b2e8f5b5d99c6d514bb246e2622e822a2a1b42b0baa1f91d19fbb",
+      "source": "guidelines/PMC13773556-BSR-2026-SARD-ILD-guideline-fulltext.xml"
+    },
+    "question/mcq-7e47cbadde7e6aff31d511f2/opening@26605cc84d20df0e4f8d431453acb84b7cff0e79efa766283f2102b6c39ef878": {
+      "firstSix": "Waiting for at least 12 hours",
+      "locator": "PDF p. 67",
+      "sha256": "6fbe9aa249c50ab4a7b8bf5a8964bfd27f9bc4fcfa5d8c19dd6eb63d0daf0db1",
+      "source": "guidelines/KDIGO-2024-CKD-guideline.pdf"
+    },
+    "question/mcq-7e47cbadde7e6aff31d511f2/opening@43aaab24dd8d9c75839e88f512247e58442a03ae9e8a9e17252e4cf47ad38eb3": {
+      "firstSix": "Waiting for at least 12 hours",
+      "locator": "PDF p. 67",
+      "sha256": "6fbe9aa249c50ab4a7b8bf5a8964bfd27f9bc4fcfa5d8c19dd6eb63d0daf0db1",
+      "source": "guidelines/KDIGO-2024-CKD-guideline.pdf"
+    },
+    "question/mcq-7e47cbadde7e6aff31d511f2/option/0@aa32652dbe7fb69035d521439552cbe3bf9215a76899be5f5ea3f642b218af38": {
+      "firstSix": "Waiting for at least 12 hours",
+      "locator": "PDF p. 67",
+      "sha256": "6fbe9aa249c50ab4a7b8bf5a8964bfd27f9bc4fcfa5d8c19dd6eb63d0daf0db1",
+      "source": "guidelines/KDIGO-2024-CKD-guideline.pdf"
+    },
+    "question/mcq-7e47cbadde7e6aff31d511f2/option/1@066641e6a6b9f3e2340b4b3def56ad5cf4a15de7d73a5f43eae1ab8a72ddafc3": {
+      "firstSix": "Waiting for at least 12 hours",
+      "locator": "PDF p. 67",
+      "sha256": "6fbe9aa249c50ab4a7b8bf5a8964bfd27f9bc4fcfa5d8c19dd6eb63d0daf0db1",
+      "source": "guidelines/KDIGO-2024-CKD-guideline.pdf"
+    },
+    "question/mcq-7e47cbadde7e6aff31d511f2/option/2@7108668c700d6d4cc1a6a5cdd2467490be4893cad342d46c9feb5a9fac147865": {
+      "firstSix": "Waiting for at least 12 hours",
+      "locator": "PDF p. 67",
+      "sha256": "6fbe9aa249c50ab4a7b8bf5a8964bfd27f9bc4fcfa5d8c19dd6eb63d0daf0db1",
+      "source": "guidelines/KDIGO-2024-CKD-guideline.pdf"
+    },
+    "question/mcq-7e47cbadde7e6aff31d511f2/option/3@73ad32372351135612ec2ec3171e17705e6f7e80aef6e4f71395109e87994c1c": {
+      "firstSix": "Waiting for at least 12 hours",
+      "locator": "PDF p. 67",
+      "sha256": "6fbe9aa249c50ab4a7b8bf5a8964bfd27f9bc4fcfa5d8c19dd6eb63d0daf0db1",
+      "source": "guidelines/KDIGO-2024-CKD-guideline.pdf"
+    },
+    "question/mcq-7e47cbadde7e6aff31d511f2/trap@12229855e98d564cc4f62fb35f6301e86e5a884443b55c3e933fa7b366cf50dc": {
+      "firstSix": "Waiting for at least 12 hours",
+      "locator": "PDF p. 67",
+      "sha256": "6fbe9aa249c50ab4a7b8bf5a8964bfd27f9bc4fcfa5d8c19dd6eb63d0daf0db1",
+      "source": "guidelines/KDIGO-2024-CKD-guideline.pdf"
+    },
+    "question/mcq-817faa3df3ca5d866dddbcdb/opening@afd838f4ee9cb421168dd90900c90c8ac65f464c38489f07bf64fc42513369c6": {
+      "firstSix": "High-Resolution Computed Tomography Patterns in Idiopathic",
+      "locator": "section: Radiological Features of UIP",
+      "sha256": "77839ac1150d9c2674b4f7ececedd550459a1339a862cb9bb32c7be8ffb764e5",
+      "source": "guidelines/PMC9851481-ATS-ERS-JRS-ALAT-2022-IPF-PPF-guideline-fulltext.xml"
+    },
+    "question/mcq-817faa3df3ca5d866dddbcdb/opening@c6e9901088dc183c38bb93886af4150b479e98b184b3b5df880fa1c374a5bfe6": {
+      "firstSix": "The key change to the figure",
+      "locator": "section: Diagnostic Approach",
+      "sha256": "370cf5027df3ff2733c8e6fec55c613b699a7133b85364a2190e957307d5d283",
+      "source": "guidelines/PMC9851481-ATS-ERS-JRS-ALAT-2022-IPF-PPF-guideline-fulltext.xml"
+    },
+    "question/mcq-817faa3df3ca5d866dddbcdb/option/0@9a82b36f955023d459d33006c912f1d24f554cdcd2e7f00e14212ead3dc3f81b": {
+      "firstSix": "High-Resolution Computed Tomography Patterns in Idiopathic",
+      "locator": "section: Radiological Features of UIP",
+      "sha256": "77839ac1150d9c2674b4f7ececedd550459a1339a862cb9bb32c7be8ffb764e5",
+      "source": "guidelines/PMC9851481-ATS-ERS-JRS-ALAT-2022-IPF-PPF-guideline-fulltext.xml"
+    },
+    "question/mcq-817faa3df3ca5d866dddbcdb/option/1@55351c3fe525c3f9358bfe0b8ac05c151794022ae05901f468240a30a40b547f": {
+      "firstSix": "The key change to the figure",
+      "locator": "section: Diagnostic Approach",
+      "sha256": "370cf5027df3ff2733c8e6fec55c613b699a7133b85364a2190e957307d5d283",
+      "source": "guidelines/PMC9851481-ATS-ERS-JRS-ALAT-2022-IPF-PPF-guideline-fulltext.xml"
+    },
+    "question/mcq-817faa3df3ca5d866dddbcdb/option/2@521ab00d5a56f736ff18d194f0a32f930c1c72676832ef2ee37e310545fb96d8": {
+      "firstSix": "A diagnosis of UIP made by",
+      "locator": "section: Histopathological Features of UIP",
+      "sha256": "c98ed70c3aeda5a57d715df209ae4d5a5e88a76d2dc97fede93c7c46bf0870b9",
+      "source": "guidelines/PMC9851481-ATS-ERS-JRS-ALAT-2022-IPF-PPF-guideline-fulltext.xml"
+    },
+    "question/mcq-817faa3df3ca5d866dddbcdb/option/3@2874f789589fff17d8026e73b3384f1fb845d00acce9940b452df91269894ae1": {
+      "firstSix": "The key change to the figure",
+      "locator": "section: Diagnostic Approach",
+      "sha256": "370cf5027df3ff2733c8e6fec55c613b699a7133b85364a2190e957307d5d283",
+      "source": "guidelines/PMC9851481-ATS-ERS-JRS-ALAT-2022-IPF-PPF-guideline-fulltext.xml"
+    },
+    "question/mcq-817faa3df3ca5d866dddbcdb/trap@14bb79982825a5387c830da91cf770227a4a51d6186e23aa9a330ecd402b9097": {
+      "firstSix": "The rationale is the committee's observation",
+      "locator": "section: Diagnostic Approach",
+      "sha256": "186c212fb9b68d3a330e37eecd3efd0463f838a9478233ef7da859b2599f30b7",
+      "source": "guidelines/PMC9851481-ATS-ERS-JRS-ALAT-2022-IPF-PPF-guideline-fulltext.xml"
+    },
+    "question/mcq-8563e8b540e7f0104aa710de/opening@157607c36f3c632245a449a7bf8cfb33cda660973d0753c4ba5993c3722bfad3": {
+      "firstSix": "Increased risk of ILD is associated",
+      "locator": "section: Disease-specific screening recommendations",
+      "sha256": "2a17be5a388a926fff46c7c9970e6965f9120a70d371a273dad8ad4f900fd710",
+      "source": "guidelines/PMC13773556-BSR-2026-SARD-ILD-guideline-fulltext.xml"
+    },
+    "question/mcq-8563e8b540e7f0104aa710de/opening@ea01415dfe84cc6d73f6ba1a8479c632d376230f22481ff369c90a7e613a3f0a": {
+      "firstSix": "In practice PFTs are often utilized",
+      "locator": "section: Disease-specific screening recommendations",
+      "sha256": "fb8a5432a59c041b49e644e88f3299988b41e79342736a3126ee6473f429113a",
+      "source": "guidelines/PMC13773556-BSR-2026-SARD-ILD-guideline-fulltext.xml"
+    },
+    "question/mcq-8563e8b540e7f0104aa710de/option/0@a16f5d1a33d9d8cb245c8d0b03361f43c6450a023d25ed858ddf1587c4e639b7": {
+      "firstSix": "In contrast anti-TIF1γ transcriptional intermediary factor-1",
+      "locator": "section: Disease-specific screening recommendations",
+      "sha256": "a034ddea71cc515542322da2bb61423eeb08f1116d7181ae2b77962601834882",
+      "source": "guidelines/PMC13773556-BSR-2026-SARD-ILD-guideline-fulltext.xml"
+    },
+    "question/mcq-8563e8b540e7f0104aa710de/option/1@94aae792378a5e7f497439113074b193c7c048711b7ae37c819dbbde8961970e": {
+      "firstSix": "In contrast anti-TIF1γ transcriptional intermediary factor-1",
+      "locator": "section: Disease-specific screening recommendations",
+      "sha256": "a034ddea71cc515542322da2bb61423eeb08f1116d7181ae2b77962601834882",
+      "source": "guidelines/PMC13773556-BSR-2026-SARD-ILD-guideline-fulltext.xml"
+    },
+    "question/mcq-8563e8b540e7f0104aa710de/option/2@2346344e7bfca02afdd8a90bc18744dec789d0611907266272e81b6f8a3ab65b": {
+      "firstSix": "Increased risk of ILD is associated",
+      "locator": "section: Disease-specific screening recommendations",
+      "sha256": "2a17be5a388a926fff46c7c9970e6965f9120a70d371a273dad8ad4f900fd710",
+      "source": "guidelines/PMC13773556-BSR-2026-SARD-ILD-guideline-fulltext.xml"
+    },
+    "question/mcq-8563e8b540e7f0104aa710de/option/3@3a84f6d6e806be92c665fcbb01c00627220cb75524a50f5c96e701e3eefc92cb": {
+      "firstSix": "In contrast anti-TIF1γ transcriptional intermediary factor-1",
+      "locator": "section: Disease-specific screening recommendations",
+      "sha256": "a034ddea71cc515542322da2bb61423eeb08f1116d7181ae2b77962601834882",
+      "source": "guidelines/PMC13773556-BSR-2026-SARD-ILD-guideline-fulltext.xml"
+    },
+    "question/mcq-8563e8b540e7f0104aa710de/trap@a8e13b30b190c8ace8c61e398e316dc4a42030f035b4cd5109aa540b96caf23d": {
+      "firstSix": "In contrast anti-TIF1γ transcriptional intermediary factor-1",
+      "locator": "section: Disease-specific screening recommendations",
+      "sha256": "a034ddea71cc515542322da2bb61423eeb08f1116d7181ae2b77962601834882",
+      "source": "guidelines/PMC13773556-BSR-2026-SARD-ILD-guideline-fulltext.xml"
+    },
+    "question/mcq-8942c4bdb4b984f64f0529c6/opening@7cbf9b14a1f63ecab1b61700f69f6444e8d21e7eabb479dc11bc83376bfab3b2": {
+      "firstSix": "Chronic Obstructive Pulmonary Disease In adults",
+      "locator": "section: Summary of Recommendations",
+      "sha256": "d6dc7bac90e376d84c5865c18087c8ef658e579a750992b49377fcaf25b2db52",
+      "source": "guidelines/PMC7667898-Jacobs-2020-ATS-home-oxygen-chronic-lung-disease-guideline-fulltext.xml"
+    },
+    "question/mcq-8942c4bdb4b984f64f0529c6/opening@a6d10924e20a8ecaed082ef327e2a5b679f4f656e69bc89f4389c20b555eefa1": {
+      "firstSix": "ATS recommendationFor adults with ILD who",
+      "locator": "section: Question 4: Should long-term oxygen be prescribed for adults with ILD who have severe chronic resting room air hypoxemia?",
+      "sha256": "e7dbbeb92e7ce0152b4a9573879363b17a5b00fa1cd19efb9b2a7c95b2b03067",
+      "source": "guidelines/PMC7667898-Jacobs-2020-ATS-home-oxygen-chronic-lung-disease-guideline-fulltext.xml"
+    },
+    "question/mcq-8942c4bdb4b984f64f0529c6/option/0@7b082ade73e33be03a732fc73c3a99305bf8342827eefc49908f9d7706a5e00a": {
+      "firstSix": "Chronic Obstructive Pulmonary Disease In adults",
+      "locator": "section: Summary of Recommendations",
+      "sha256": "d6dc7bac90e376d84c5865c18087c8ef658e579a750992b49377fcaf25b2db52",
+      "source": "guidelines/PMC7667898-Jacobs-2020-ATS-home-oxygen-chronic-lung-disease-guideline-fulltext.xml"
+    },
+    "question/mcq-8942c4bdb4b984f64f0529c6/option/1@2e5724d66b5963e1bf38fb309c0963658af571293fdc6c16f60e5367ca4da7eb": {
+      "firstSix": "Chronic Obstructive Pulmonary Disease In adults",
+      "locator": "section: Summary of Recommendations",
+      "sha256": "d6dc7bac90e376d84c5865c18087c8ef658e579a750992b49377fcaf25b2db52",
+      "source": "guidelines/PMC7667898-Jacobs-2020-ATS-home-oxygen-chronic-lung-disease-guideline-fulltext.xml"
+    },
+    "question/mcq-8942c4bdb4b984f64f0529c6/option/2@535aa44ed685acefb04384f39692cb8540c4dcf24823360075eacf69641644b4": {
+      "firstSix": "Chronic Obstructive Pulmonary Disease In adults",
+      "locator": "section: Summary of Recommendations",
+      "sha256": "d6dc7bac90e376d84c5865c18087c8ef658e579a750992b49377fcaf25b2db52",
+      "source": "guidelines/PMC7667898-Jacobs-2020-ATS-home-oxygen-chronic-lung-disease-guideline-fulltext.xml"
+    },
+    "question/mcq-8942c4bdb4b984f64f0529c6/option/3@b9571cfc7915b911d41c1ff516b67d115e1e726e487f0a9ab72eea8188f14daa": {
+      "firstSix": "Chronic Obstructive Pulmonary Disease In adults",
+      "locator": "section: Summary of Recommendations",
+      "sha256": "d6dc7bac90e376d84c5865c18087c8ef658e579a750992b49377fcaf25b2db52",
+      "source": "guidelines/PMC7667898-Jacobs-2020-ATS-home-oxygen-chronic-lung-disease-guideline-fulltext.xml"
+    },
+    "question/mcq-8942c4bdb4b984f64f0529c6/trap@b96ae70d3e37ceb3d260140f441cf5549ed6f2cf8bfe0530650d3a8959984760": {
+      "firstSix": "Chronic Obstructive Pulmonary Disease In adults",
+      "locator": "section: Summary of Recommendations",
+      "sha256": "d6dc7bac90e376d84c5865c18087c8ef658e579a750992b49377fcaf25b2db52",
+      "source": "guidelines/PMC7667898-Jacobs-2020-ATS-home-oxygen-chronic-lung-disease-guideline-fulltext.xml"
+    },
+    "question/mcq-8e569de5a71e93e67ab02197/opening@cd37309e843c49c1934c8f585269de7021a9fc08799695564779192011bdde81": {
+      "firstSix": "Persistent albuminuria categories Description and range",
+      "locator": "PDF p. 11",
+      "sha256": "a373e31ae98bd7a8f9ca4ac0b256a525238a24b7560d69d2448ace746d7210cd",
+      "source": "guidelines/KDIGO-2024-CKD-guideline.pdf"
+    },
+    "question/mcq-8e569de5a71e93e67ab02197/opening@e5f7748cc36600ef9496374b888e940a6208a95b870466543aea165b78cf9436": {
+      "firstSix": "Several studies have demonstrated that 25",
+      "locator": "PDF p. 68",
+      "sha256": "3c82e96d04055d3118f4d8eb906eb426c908d09818490e474b117c4dc6f3e1b5",
+      "source": "guidelines/KDIGO-2024-CKD-guideline.pdf"
+    },
+    "question/mcq-8e569de5a71e93e67ab02197/option/0@507c490898a3caf932de0cc6b53da04afbfa30f5663cd823f37a6a102fe38220": {
+      "firstSix": "In 2017 CKD in diabetes represented",
+      "locator": "PDF p. 22",
+      "sha256": "ac1b96ccb2ce429f2b7cec09a4b1c19ff6ca58276b2d880c6424565cd9813497",
+      "source": "guidelines/KDIGO-2024-CKD-guideline.pdf"
+    },
+    "question/mcq-8e569de5a71e93e67ab02197/option/1@00de0bcf341fc3023b3acaf019876103215b98d35f01913681f1c3b03c2f8a08": {
+      "firstSix": "Table 3 Albuminuria categories in chronic",
+      "locator": "PDF p. 22",
+      "sha256": "6757d6a8a9e56eae6a53db618219cf10bdf0f0c5a7d0275b531f6993f27eb8be",
+      "source": "guidelines/KDIGO-2024-CKD-guideline.pdf"
+    },
+    "question/mcq-8e569de5a71e93e67ab02197/option/2@a97f94e97613cca60fd42133d7d9be6547f3466cb089c7243a9e2a114df15835": {
+      "firstSix": "Table 2 GFR categories in CKD",
+      "locator": "PDF p. 22",
+      "sha256": "56948cd00ef3391aee7a68dea84e9a6040718cd971a1554ba1242e24bdf558fb",
+      "source": "guidelines/KDIGO-2024-CKD-guideline.pdf"
+    },
+    "question/mcq-8e569de5a71e93e67ab02197/option/3@398dbbaf44ecc54d03c0acabacbb8c606a958d7f0b7ce046e92f75f36972fae2": {
+      "firstSix": "Table 2 GFR categories in CKD",
+      "locator": "PDF p. 22",
+      "sha256": "56948cd00ef3391aee7a68dea84e9a6040718cd971a1554ba1242e24bdf558fb",
+      "source": "guidelines/KDIGO-2024-CKD-guideline.pdf"
+    },
+    "question/mcq-8e569de5a71e93e67ab02197/option/3@a4c1b46caadf19ec25402b9c4627332cc06830bdcbd265b965e04c5d7190e78f": {
+      "firstSix": "Table 3 Albuminuria categories in chronic",
+      "locator": "PDF p. 22",
+      "sha256": "6757d6a8a9e56eae6a53db618219cf10bdf0f0c5a7d0275b531f6993f27eb8be",
+      "source": "guidelines/KDIGO-2024-CKD-guideline.pdf"
+    },
+    "question/mcq-8e569de5a71e93e67ab02197/trap@acdb51bdb2593bab3910c170020f27c84c276a64fa59377da7c02fb0ac7b3de1": {
+      "firstSix": "CKD is classified based on Cause",
+      "locator": "PDF p. 22",
+      "sha256": "6436c4b97b5ea8cb387043def36429237810eb577a8939beb660058f7ffca225",
+      "source": "guidelines/KDIGO-2024-CKD-guideline.pdf"
+    },
+    "question/mcq-9454592dcf577a7f4313f14d/opening@c7a81fda820b3e2855209e0e716b7e7a992bd7a057ce1fe0128b105a10dd0348": {
+      "firstSix": "Implementation considerationsWe defined exertional hypoxemia as",
+      "locator": "section: Question 5: Should ambulatory oxygen be prescribed to adults with ILD who have severe exertional room air hypoxemia?",
+      "sha256": "9fa0a767addcafba6e41d0c86548569404a99f435d4e78498fd19fceefd8a54d",
+      "source": "guidelines/PMC7667898-Jacobs-2020-ATS-home-oxygen-chronic-lung-disease-guideline-fulltext.xml"
+    },
+    "question/mcq-9454592dcf577a7f4313f14d/opening@fa8ee6e0c8d21425512dc5873fc0d13788d0f27e7ce773c178d1f6e412cb713f": {
+      "firstSix": "Liquid Oxygen In patients with chronic",
+      "locator": "section: Summary of Recommendations",
+      "sha256": "ef4b0ea2426b6c5efb8d5e135f3285b6adde8d04f4f19f81374036e1dfd0e125",
+      "source": "guidelines/PMC7667898-Jacobs-2020-ATS-home-oxygen-chronic-lung-disease-guideline-fulltext.xml"
+    },
+    "question/mcq-9454592dcf577a7f4313f14d/option/0@54e256bda3268fc96900de48f38bdc40f05b993877bbfadd393d7aa929d91fa2": {
+      "firstSix": "Liquid Oxygen In patients with chronic",
+      "locator": "section: Summary of Recommendations",
+      "sha256": "ef4b0ea2426b6c5efb8d5e135f3285b6adde8d04f4f19f81374036e1dfd0e125",
+      "source": "guidelines/PMC7667898-Jacobs-2020-ATS-home-oxygen-chronic-lung-disease-guideline-fulltext.xml"
+    },
+    "question/mcq-9454592dcf577a7f4313f14d/option/1@ee5ed7c5ebf7bd805415b9fb12dae654271141c88255edeefeba68ce77fc0e21": {
+      "firstSix": "Liquid Oxygen In patients with chronic",
+      "locator": "section: Summary of Recommendations",
+      "sha256": "ef4b0ea2426b6c5efb8d5e135f3285b6adde8d04f4f19f81374036e1dfd0e125",
+      "source": "guidelines/PMC7667898-Jacobs-2020-ATS-home-oxygen-chronic-lung-disease-guideline-fulltext.xml"
+    },
+    "question/mcq-9454592dcf577a7f4313f14d/option/2@a70205b64bd8c55b3b653141335c41156d15e22fed83e28613a0b9f35ada3a6c": {
+      "firstSix": "Implementation considerationsWe defined exertional hypoxemia as",
+      "locator": "section: Question 5: Should ambulatory oxygen be prescribed to adults with ILD who have severe exertional room air hypoxemia?",
+      "sha256": "9fa0a767addcafba6e41d0c86548569404a99f435d4e78498fd19fceefd8a54d",
+      "source": "guidelines/PMC7667898-Jacobs-2020-ATS-home-oxygen-chronic-lung-disease-guideline-fulltext.xml"
+    },
+    "question/mcq-9454592dcf577a7f4313f14d/option/3@eb29a416e2b3c8e63de506c5a7cbb6b1d0b6c7a9f86765484e9a787db1db1016": {
+      "firstSix": "Liquid Oxygen In patients with chronic",
+      "locator": "section: Summary of Recommendations",
+      "sha256": "ef4b0ea2426b6c5efb8d5e135f3285b6adde8d04f4f19f81374036e1dfd0e125",
+      "source": "guidelines/PMC7667898-Jacobs-2020-ATS-home-oxygen-chronic-lung-disease-guideline-fulltext.xml"
+    },
+    "question/mcq-9454592dcf577a7f4313f14d/trap@97dc209e01c0e60fd79af992c089a8102eef59a43a6f0f77807e78c4cc514c73": {
+      "firstSix": "Liquid Oxygen In patients with chronic",
+      "locator": "section: Summary of Recommendations",
+      "sha256": "ef4b0ea2426b6c5efb8d5e135f3285b6adde8d04f4f19f81374036e1dfd0e125",
+      "source": "guidelines/PMC7667898-Jacobs-2020-ATS-home-oxygen-chronic-lung-disease-guideline-fulltext.xml"
+    },
+    "question/mcq-a149a2f7332586282ef5e0d8/opening@56aa0bafdc421c27d21ea1b874b3d52dfae9a55a9dd957de88e1edb69855241e": {
+      "firstSix": "In general a donor immediately loses",
+      "locator": "section: GFR after Kidney Donation",
+      "sha256": "f58c1e85844ef9c0d49ad3379a816a2bd6f4406b8322d72cf0e0c7441ad056b9",
+      "source": "guidelines/PMC5540357-KDIGO-2017-living-kidney-donor-fulltext.xml"
+    },
+    "question/mcq-a149a2f7332586282ef5e0d8/opening@bbd9a2579dc35819b7600f15c4780f89b0a4302cb03d1d5f7aa0598d96f527fa": {
+      "firstSix": "In general a donor immediately loses",
+      "locator": "section: GFR after Kidney Donation",
+      "sha256": "f58c1e85844ef9c0d49ad3379a816a2bd6f4406b8322d72cf0e0c7441ad056b9",
+      "source": "guidelines/PMC5540357-KDIGO-2017-living-kidney-donor-fulltext.xml"
+    },
+    "question/mcq-a149a2f7332586282ef5e0d8/option/0@0a93871d6281a08a4098b4d99b36be1993262158c7ec4fd5fd1bacc9e66c2858": {
+      "firstSix": "A person with a predonation GFR",
+      "locator": "section: Selection: Criteria for Acceptable Predonation GFR",
+      "sha256": "bcbd835e6bf1bbfa02fe940e8d22a89c28661789a865786b68ee1d74ededf575",
+      "source": "guidelines/PMC5540357-KDIGO-2017-living-kidney-donor-fulltext.xml"
+    },
+    "question/mcq-a149a2f7332586282ef5e0d8/option/1@3bd2f091675e294b16edbbbfa0ec1af891a992f8962f25382dc749a760e7199f": {
+      "firstSix": "In general a donor immediately loses",
+      "locator": "section: GFR after Kidney Donation",
+      "sha256": "f58c1e85844ef9c0d49ad3379a816a2bd6f4406b8322d72cf0e0c7441ad056b9",
+      "source": "guidelines/PMC5540357-KDIGO-2017-living-kidney-donor-fulltext.xml"
+    },
+    "question/mcq-a149a2f7332586282ef5e0d8/option/2@963d344979e233f5dfaeaef964c4fc72488b2bba458acdff4bcdf8e19ddfc057": {
+      "firstSix": "In general a donor immediately loses",
+      "locator": "section: GFR after Kidney Donation",
+      "sha256": "f58c1e85844ef9c0d49ad3379a816a2bd6f4406b8322d72cf0e0c7441ad056b9",
+      "source": "guidelines/PMC5540357-KDIGO-2017-living-kidney-donor-fulltext.xml"
+    },
+    "question/mcq-a149a2f7332586282ef5e0d8/option/3@e2b35549c28036403cb80cdb7da6e64aeecefdb54edbe6006f6cb3208bf4eb4e": {
+      "firstSix": "In general a donor immediately loses",
+      "locator": "section: GFR after Kidney Donation",
+      "sha256": "f58c1e85844ef9c0d49ad3379a816a2bd6f4406b8322d72cf0e0c7441ad056b9",
+      "source": "guidelines/PMC5540357-KDIGO-2017-living-kidney-donor-fulltext.xml"
+    },
+    "question/mcq-a149a2f7332586282ef5e0d8/trap@651266ee1f39fd338dc65b205d2a2b141e0cdd37fb535c9c575134fcb710a373": {
+      "firstSix": "In general a donor immediately loses",
+      "locator": "section: GFR after Kidney Donation",
+      "sha256": "f58c1e85844ef9c0d49ad3379a816a2bd6f4406b8322d72cf0e0c7441ad056b9",
+      "source": "guidelines/PMC5540357-KDIGO-2017-living-kidney-donor-fulltext.xml"
+    },
+    "question/mcq-ad93287bdcd32bf43b9ba230/opening@5278afa286356d8e952b9442920a007bb7d0d752b43a624bdc98ef0fd9d5ba27": {
+      "firstSix": "Definition of ILDDefinition of interstitial lung",
+      "locator": "section: Definition of ILD",
+      "sha256": "9c762586e618bfd24b8d2217926936a37e89a471d3771ff8189fd8b1ec1349bd",
+      "source": "guidelines/PMC12264694-ATS-2025-interstitial-lung-abnormalities-fulltext.xml"
+    },
+    "question/mcq-ad93287bdcd32bf43b9ba230/option/0@b323eed492e6a569885e38e7b09aee033c8426985677a890bf962b6dd77c7959": {
+      "firstSix": "Definition of ILDDefinition of interstitial lung",
+      "locator": "section: Definition of ILD",
+      "sha256": "9c762586e618bfd24b8d2217926936a37e89a471d3771ff8189fd8b1ec1349bd",
+      "source": "guidelines/PMC12264694-ATS-2025-interstitial-lung-abnormalities-fulltext.xml"
+    },
+    "question/mcq-ad93287bdcd32bf43b9ba230/option/1@447720ce3ff658357794096b6f9d32b226b10c5692079aa8933119938339157f": {
+      "firstSix": "Definition of ILDDefinition of interstitial lung",
+      "locator": "section: Definition of ILD",
+      "sha256": "9c762586e618bfd24b8d2217926936a37e89a471d3771ff8189fd8b1ec1349bd",
+      "source": "guidelines/PMC12264694-ATS-2025-interstitial-lung-abnormalities-fulltext.xml"
+    },
+    "question/mcq-ad93287bdcd32bf43b9ba230/option/2@5958a5f72b8e2332dd0fb57d6f0633df5d901537de6fe17a6f07584b5b358f5e": {
+      "firstSix": "Definition of ILDDefinition of interstitial lung",
+      "locator": "section: Definition of ILD",
+      "sha256": "9c762586e618bfd24b8d2217926936a37e89a471d3771ff8189fd8b1ec1349bd",
+      "source": "guidelines/PMC12264694-ATS-2025-interstitial-lung-abnormalities-fulltext.xml"
+    },
+    "question/mcq-ad93287bdcd32bf43b9ba230/option/3@c64c7e8167814aeec858e2e6806094e88d527cebb7c55eb82637765a6a620cfa": {
+      "firstSix": "Definition of ILDDefinition of interstitial lung",
+      "locator": "section: Definition of ILD",
+      "sha256": "9c762586e618bfd24b8d2217926936a37e89a471d3771ff8189fd8b1ec1349bd",
+      "source": "guidelines/PMC12264694-ATS-2025-interstitial-lung-abnormalities-fulltext.xml"
+    },
+    "question/mcq-ad93287bdcd32bf43b9ba230/trap@e804ed8767a1e2ae205e4b68a7cda262c3d2ab5a90b47b78cf2d24f5b74cb750": {
+      "firstSix": "Definition of ILDDefinition of interstitial lung",
+      "locator": "section: Definition of ILD",
+      "sha256": "9c762586e618bfd24b8d2217926936a37e89a471d3771ff8189fd8b1ec1349bd",
+      "source": "guidelines/PMC12264694-ATS-2025-interstitial-lung-abnormalities-fulltext.xml"
+    },
+    "question/mcq-b6b5de89b821bbefd8ddc966/opening@36ad49cef8ba5b42d91289b537545acf9e50d81a18bbbab9da0b3e89d634034e": {
+      "firstSix": "Table 16 Factors causing biological variation",
+      "locator": "PDF p. 39",
+      "sha256": "07351afcfa1bcf3926aeb100ab3625ec4cd9069f0bf166f9c6688ffac67c5390",
+      "source": "guidelines/KDIGO-2024-CKD-guideline.pdf"
+    },
+    "question/mcq-b6b5de89b821bbefd8ddc966/opening@d61a7894b1908b754e774a2141cac557e1a5b2b91059eed11caaa02fbf831365": {
+      "firstSix": "The numeric equivalence of ACR in",
+      "locator": "PDF p. 77",
+      "sha256": "edf4b17491fccf7c0e196babfe6fb0154012a90730b482e403dfce0186bf1f1a",
+      "source": "guidelines/KDIGO-2024-CKD-guideline.pdf"
+    },
+    "question/mcq-b6b5de89b821bbefd8ddc966/option/0@cb72708ba6079ad4f96370751a55ee2ec18ca3ba9f7a8bb500da39b0c43b8112": {
+      "firstSix": "The ACR accounts for hydration and",
+      "locator": "PDF p. 78",
+      "sha256": "a967f9d4c95a088feabe376b7369c7be3f67aac567ab3d9885667f50e313dc42",
+      "source": "guidelines/KDIGO-2024-CKD-guideline.pdf"
+    },
+    "question/mcq-b6b5de89b821bbefd8ddc966/option/1@2569020803f8da0bebc3d443c9c06ddc62f73f73325df45272604902d3a47798": {
+      "firstSix": "The numeric equivalence of ACR in",
+      "locator": "PDF p. 77",
+      "sha256": "edf4b17491fccf7c0e196babfe6fb0154012a90730b482e403dfce0186bf1f1a",
+      "source": "guidelines/KDIGO-2024-CKD-guideline.pdf"
+    },
+    "question/mcq-b6b5de89b821bbefd8ddc966/option/2@ea8eda66866aa3529bddde4854478ecd839f5d3acf636d3e1a20d718a863110d": {
+      "firstSix": "Table 16 Factors causing biological variation",
+      "locator": "PDF p. 39",
+      "sha256": "07351afcfa1bcf3926aeb100ab3625ec4cd9069f0bf166f9c6688ffac67c5390",
+      "source": "guidelines/KDIGO-2024-CKD-guideline.pdf"
+    },
+    "question/mcq-b6b5de89b821bbefd8ddc966/option/3@462404e255d3758ec2e85b2166957238bcb9b487146072846a4e51cd3950aff2": {
+      "firstSix": "Table 3 Albuminuria categories in chronic",
+      "locator": "PDF p. 22",
+      "sha256": "6757d6a8a9e56eae6a53db618219cf10bdf0f0c5a7d0275b531f6993f27eb8be",
+      "source": "guidelines/KDIGO-2024-CKD-guideline.pdf"
+    },
+    "question/mcq-b6b5de89b821bbefd8ddc966/trap@deef6471cc6391f29d08ebd8fac8a25ba1634beccfc3cc947c9a9c76f53640fa": {
+      "firstSix": "Urine ACR in older adult population",
+      "locator": "PDF p. 83",
+      "sha256": "85312f5a3ee294b0c6840803b3e2c7c7f560188e1dcbc890a392f869c19fef99",
+      "source": "guidelines/KDIGO-2024-CKD-guideline.pdf"
+    },
+    "question/mcq-c08f86a8951f8d21bf25ea23/opening@4560dd145fb601aa5ba242752b7568b5854a0d2fa94b761330cd133bb2e4f58f": {
+      "firstSix": "For AST or ALT greater than",
+      "locator": "section: dosage_and_administration",
+      "sha256": "43ca342bac6cffa105638456b91dc829e9833f7986a7d40454eaf97b29abfb69",
+      "source": "guidelines/FDA-label-Ofev-nintedanib-BoehringerIngelheim-2025-openFDA.json"
+    },
+    "question/mcq-c08f86a8951f8d21bf25ea23/opening@c90bb42ea244a55cde37d97c8638fc8fde280247955535f13f10060d6c3fc9c4": {
+      "firstSix": "Once liver enzymes have returned to",
+      "locator": "section: dosage_and_administration",
+      "sha256": "fc5dd6d6fc284723891e6d528317495a40b5309c38f838f6eb41dc99b86daf9f",
+      "source": "guidelines/FDA-label-Ofev-nintedanib-BoehringerIngelheim-2025-openFDA.json"
+    },
+    "question/mcq-c08f86a8951f8d21bf25ea23/option/0@936de1550d6afda19b5135414beedd3d21fb7348b663317e9cb9bfaca0df21cb": {
+      "firstSix": "Once liver enzymes have returned to",
+      "locator": "section: dosage_and_administration",
+      "sha256": "fc5dd6d6fc284723891e6d528317495a40b5309c38f838f6eb41dc99b86daf9f",
+      "source": "guidelines/FDA-label-Ofev-nintedanib-BoehringerIngelheim-2025-openFDA.json"
+    },
+    "question/mcq-c08f86a8951f8d21bf25ea23/option/1@9035d24507dd586974f85b36439003c834752f1cd92302535b3437955455738c": {
+      "firstSix": "Discontinue OFEV in patients with AST",
+      "locator": "section: dosage_and_administration",
+      "sha256": "2f434b46eea45e7b3db4181270ac125ffa843d700efcbd8ac91363409669f7a7",
+      "source": "guidelines/FDA-label-Ofev-nintedanib-BoehringerIngelheim-2025-openFDA.json"
+    },
+    "question/mcq-c08f86a8951f8d21bf25ea23/option/2@daa680f5256fa51bfc0ab2aaf63d5859109f343b2ace5decc549fc791ad94581": {
+      "firstSix": "For AST or ALT greater than",
+      "locator": "section: dosage_and_administration",
+      "sha256": "43ca342bac6cffa105638456b91dc829e9833f7986a7d40454eaf97b29abfb69",
+      "source": "guidelines/FDA-label-Ofev-nintedanib-BoehringerIngelheim-2025-openFDA.json"
+    },
+    "question/mcq-c08f86a8951f8d21bf25ea23/option/3@ab83131fca46e1261d4def54d75fee032c2c05a652259404570aba87d2fe745f": {
+      "firstSix": "Once liver enzymes have returned to",
+      "locator": "section: dosage_and_administration",
+      "sha256": "fc5dd6d6fc284723891e6d528317495a40b5309c38f838f6eb41dc99b86daf9f",
+      "source": "guidelines/FDA-label-Ofev-nintedanib-BoehringerIngelheim-2025-openFDA.json"
+    },
+    "question/mcq-c08f86a8951f8d21bf25ea23/trap@d01f31d9cd5bef49c6271b12e61f9c61f0bf015976f293513f48d6dc0f72f0d8": {
+      "firstSix": "Once liver enzymes have returned to",
+      "locator": "section: dosage_and_administration",
+      "sha256": "fc5dd6d6fc284723891e6d528317495a40b5309c38f838f6eb41dc99b86daf9f",
+      "source": "guidelines/FDA-label-Ofev-nintedanib-BoehringerIngelheim-2025-openFDA.json"
+    },
+    "question/mcq-d3d185682b0d2938684cb44e/opening@161cdfd926fd3e6405684ca132e9baa2081c173c6d0bb7f79873a539b9387a63": {
+      "firstSix": "For example the overestimation of GFR",
+      "locator": "PDF p. 67",
+      "sha256": "1acad1075dae4dd70cd25d80c6cc134bfbb734af3647399e5d740ef6a58cbe79",
+      "source": "guidelines/KDIGO-2024-CKD-guideline.pdf"
+    },
+    "question/mcq-d3d185682b0d2938684cb44e/opening@c225e1461b6242586c52b157480477588514916b44638a8a2b31827abeb8c934": {
+      "firstSix": "For example the overestimation of GFR",
+      "locator": "PDF p. 67",
+      "sha256": "1acad1075dae4dd70cd25d80c6cc134bfbb734af3647399e5d740ef6a58cbe79",
+      "source": "guidelines/KDIGO-2024-CKD-guideline.pdf"
+    },
+    "question/mcq-d3d185682b0d2938684cb44e/option/0@5b0eba24d9a0388ea41dc0f8b3b6a953d7c31e9330f7f7802ad82f3b065e0165": {
+      "firstSix": "For example the overestimation of GFR",
+      "locator": "PDF p. 67",
+      "sha256": "1acad1075dae4dd70cd25d80c6cc134bfbb734af3647399e5d740ef6a58cbe79",
+      "source": "guidelines/KDIGO-2024-CKD-guideline.pdf"
+    },
+    "question/mcq-d3d185682b0d2938684cb44e/option/1@976da4befbcc8a804867332b97bf97a76a9fe57f81378b9116dff240811df8eb": {
+      "firstSix": "For example the overestimation of GFR",
+      "locator": "PDF p. 67",
+      "sha256": "1acad1075dae4dd70cd25d80c6cc134bfbb734af3647399e5d740ef6a58cbe79",
+      "source": "guidelines/KDIGO-2024-CKD-guideline.pdf"
+    },
+    "question/mcq-d3d185682b0d2938684cb44e/option/2@814b605c009e9599edb56924b84958b13953626c04d870ac77f72511e5d90861": {
+      "firstSix": "This will always be an overestimate",
+      "locator": "p. 1269",
+      "sha256": "ef8cd27a0510095efb3dc3fed52b05f116deb7e05bab98d85378c425849a241c",
+      "source": "Hazzard 8e"
+    },
+    "question/mcq-d3d185682b0d2938684cb44e/option/3@90db70b4fe90144ee8dbe54261b860ee27fe055da2fbd029c5553788f08d042a": {
+      "firstSix": "For example the overestimation of GFR",
+      "locator": "PDF p. 67",
+      "sha256": "1acad1075dae4dd70cd25d80c6cc134bfbb734af3647399e5d740ef6a58cbe79",
+      "source": "guidelines/KDIGO-2024-CKD-guideline.pdf"
+    },
+    "question/mcq-d3d185682b0d2938684cb44e/trap@86bb3a41f99bc478ce7dccf0fd981b089b40ca043e16caef0ec94f86352fd0a4": {
+      "firstSix": "For example the overestimation of GFR",
+      "locator": "PDF p. 67",
+      "sha256": "1acad1075dae4dd70cd25d80c6cc134bfbb734af3647399e5d740ef6a58cbe79",
+      "source": "guidelines/KDIGO-2024-CKD-guideline.pdf"
+    },
+    "question/mcq-e03ff358e07af30d27da25bc/opening@555cfa0241b896db3c9cc24beb62d185e36c64a275cd83d8310ddcd45f0538e8": {
+      "firstSix": "A probable UIP pattern shows reticular",
+      "locator": "section: 2. High-resolution computed tomography findings",
+      "sha256": "1956484f7998a5c1026e09700af49d2e596b870bc3d561cd3dbbcd85f9d77bfc",
+      "source": "guidelines/PMC13646841-Korean-2026-IPF-guideline-fulltext.xml"
+    },
+    "question/mcq-e03ff358e07af30d27da25bc/opening@d3a22eff542309ef30c9bc72d9ad078da916639d2eed252bfc836c1363874658": {
+      "firstSix": "The subpleural cysts of paraseptal emphysema",
+      "locator": "section: Radiological Features of UIP",
+      "sha256": "6f5536d6ed2516e05e79dd1133401d4eab98c7d0206a6f8ae51019552d685df2",
+      "source": "guidelines/PMC9851481-ATS-ERS-JRS-ALAT-2022-IPF-PPF-guideline-fulltext.xml"
+    },
+    "question/mcq-e03ff358e07af30d27da25bc/option/0@e1c27d56a849413b10a49d6d06e4f8458e34cd8415995631d1dc5337b05477c5": {
+      "firstSix": "High-Resolution Computed Tomography Patterns in Idiopathic",
+      "locator": "section: Radiological Features of UIP",
+      "sha256": "77839ac1150d9c2674b4f7ececedd550459a1339a862cb9bb32c7be8ffb764e5",
+      "source": "guidelines/PMC9851481-ATS-ERS-JRS-ALAT-2022-IPF-PPF-guideline-fulltext.xml"
+    },
+    "question/mcq-e03ff358e07af30d27da25bc/option/1@28b210d4581e7424d6c39c71fcce14d04714ce81ae3d501c8b6e4bddbf9137b8": {
+      "firstSix": "High-Resolution Computed Tomography Patterns in Idiopathic",
+      "locator": "section: Radiological Features of UIP",
+      "sha256": "77839ac1150d9c2674b4f7ececedd550459a1339a862cb9bb32c7be8ffb764e5",
+      "source": "guidelines/PMC9851481-ATS-ERS-JRS-ALAT-2022-IPF-PPF-guideline-fulltext.xml"
+    },
+    "question/mcq-e03ff358e07af30d27da25bc/option/2@170544a452f0b3985a1e7bcee6a61641aa080652124282ef41fe4e0793016da9": {
+      "firstSix": "High-Resolution Computed Tomography Patterns in Idiopathic",
+      "locator": "section: Radiological Features of UIP",
+      "sha256": "77839ac1150d9c2674b4f7ececedd550459a1339a862cb9bb32c7be8ffb764e5",
+      "source": "guidelines/PMC9851481-ATS-ERS-JRS-ALAT-2022-IPF-PPF-guideline-fulltext.xml"
+    },
+    "question/mcq-e03ff358e07af30d27da25bc/option/2@a4d2d62463fab66741703284514ce861c9679fc3f03aa409297f8725cc5b56b9": {
+      "firstSix": "The subpleural cysts of paraseptal emphysema",
+      "locator": "section: Radiological Features of UIP",
+      "sha256": "6f5536d6ed2516e05e79dd1133401d4eab98c7d0206a6f8ae51019552d685df2",
+      "source": "guidelines/PMC9851481-ATS-ERS-JRS-ALAT-2022-IPF-PPF-guideline-fulltext.xml"
+    },
+    "question/mcq-e03ff358e07af30d27da25bc/option/3@e0d2d0a99eced547319176a2be700b9bc17c347870aa348df9f6709ee7b323b8": {
+      "firstSix": "The indeterminate for UIP category applies",
+      "locator": "section: 2. High-resolution computed tomography findings",
+      "sha256": "b8568f4b2dac40e118169944e7564a7230f5ac49477c6b61ef09fed6894786dc",
+      "source": "guidelines/PMC13646841-Korean-2026-IPF-guideline-fulltext.xml"
+    },
+    "question/mcq-e03ff358e07af30d27da25bc/trap@2ef3cd718a5017331749df2d3fb312b15bd20bec8eebed78ace37f2e9362b1a9": {
+      "firstSix": "The subpleural cysts of paraseptal emphysema",
+      "locator": "section: Radiological Features of UIP",
+      "sha256": "6f5536d6ed2516e05e79dd1133401d4eab98c7d0206a6f8ae51019552d685df2",
+      "source": "guidelines/PMC9851481-ATS-ERS-JRS-ALAT-2022-IPF-PPF-guideline-fulltext.xml"
+    },
+    "question/mcq-e2a58375f4d065a4914f4a17/opening@c32533392913dff51d8e8985056f26b5bcef622a79e9bc1fca3ebdfcc357959f": {
+      "firstSix": "Table 16 Factors causing biological variation",
+      "locator": "PDF p. 39",
+      "sha256": "07351afcfa1bcf3926aeb100ab3625ec4cd9069f0bf166f9c6688ffac67c5390",
+      "source": "guidelines/KDIGO-2024-CKD-guideline.pdf"
+    },
+    "question/mcq-e2a58375f4d065a4914f4a17/opening@ed739020b40eaa21872ef6ab9faa10504277c09ef2af94a0772b05997298d0ab": {
+      "firstSix": "Confirm ACR 30 mg/g 3 mg/mmol",
+      "locator": "PDF p. 39",
+      "sha256": "5a09fd77c6417f4aa2bfb7422225d2a827fd16bdb9a49d1d9f731cec0f8070df",
+      "source": "guidelines/KDIGO-2024-CKD-guideline.pdf"
+    },
+    "question/mcq-e2a58375f4d065a4914f4a17/option/0@aea2d0d43ac8886e4dcd19da9c3dfc475a5516560ed6def0294dd80192b90a1d": {
+      "firstSix": "Confirm ACR 30 mg/g 3 mg/mmol",
+      "locator": "PDF p. 39",
+      "sha256": "5a09fd77c6417f4aa2bfb7422225d2a827fd16bdb9a49d1d9f731cec0f8070df",
+      "source": "guidelines/KDIGO-2024-CKD-guideline.pdf"
+    },
+    "question/mcq-e2a58375f4d065a4914f4a17/option/1@bf4a012d332b543392b260652f555a7b73aa25f681cb22fb208dae22856b9825": {
+      "firstSix": "Overnight first void in the morning",
+      "locator": "PDF p. 77",
+      "sha256": "b85a57027b4fc97cf556c01d4df1aa62eaeff525d0859ea955666c8c0d702d2c",
+      "source": "guidelines/KDIGO-2024-CKD-guideline.pdf"
+    },
+    "question/mcq-e2a58375f4d065a4914f4a17/option/2@b28a67e497d7b7499002753fdde6f2f55997481481c8a29f871130b825e2ebce": {
+      "firstSix": "Table 16 Factors causing biological variation",
+      "locator": "PDF p. 39",
+      "sha256": "07351afcfa1bcf3926aeb100ab3625ec4cd9069f0bf166f9c6688ffac67c5390",
+      "source": "guidelines/KDIGO-2024-CKD-guideline.pdf"
+    },
+    "question/mcq-e2a58375f4d065a4914f4a17/option/3@988e5ea3e963d06b603c5a9b42de55a8133ba897701b940a381ab12cb2acf7e4": {
+      "firstSix": "Confirm reagent strip positive albuminuria and/or",
+      "locator": "PDF p. 39",
+      "sha256": "96b5f1fb5167855db52358dd372a692c996d499b5ac353c27c5dab015fa879ed",
+      "source": "guidelines/KDIGO-2024-CKD-guideline.pdf"
+    },
+    "question/mcq-e2a58375f4d065a4914f4a17/trap@0d361cb27d2a1798dc5b3449a25a97a6668aa794ce2f3be4772482fe6277607e": {
+      "firstSix": "Confirm reagent strip positive albuminuria and/or",
+      "locator": "PDF p. 39",
+      "sha256": "96b5f1fb5167855db52358dd372a692c996d499b5ac353c27c5dab015fa879ed",
+      "source": "guidelines/KDIGO-2024-CKD-guideline.pdf"
+    },
+    "question/mcq-e300f84ec2ceed6c747316c4/opening@005b2e1bc805f1f9c48ab42c3987deada5b9c7a33f0949dd877f53ceb000c74c": {
+      "firstSix": "Remarks FPF is defined by at",
+      "locator": "section: Screening",
+      "sha256": "28703fb14a9f84aea20fa45e5fbaae6bde2bca63328ac19ed5eef76ae87e8550",
+      "source": "guidelines/PMC12264694-ATS-2025-interstitial-lung-abnormalities-fulltext.xml"
+    },
+    "question/mcq-e300f84ec2ceed6c747316c4/opening@dd8f83d17e06a72ed67202e449ab5f556309884f52b4df4a315d87e2b33a849e": {
+      "firstSix": "Vote Approved by 36 of 37",
+      "locator": "section: Screening",
+      "sha256": "cfd1ab175a7b3a2aca624ca7610ba44c77b4da5fe31a7fe0aa6d622414805942",
+      "source": "guidelines/PMC12264694-ATS-2025-interstitial-lung-abnormalities-fulltext.xml"
+    },
+    "question/mcq-e300f84ec2ceed6c747316c4/option/0@c2f572e2ddae535d0f5abc2647594a57108af292cd811cb1d915f443d11b7908": {
+      "firstSix": "Remarks FPF is defined by at",
+      "locator": "section: Screening",
+      "sha256": "28703fb14a9f84aea20fa45e5fbaae6bde2bca63328ac19ed5eef76ae87e8550",
+      "source": "guidelines/PMC12264694-ATS-2025-interstitial-lung-abnormalities-fulltext.xml"
+    },
+    "question/mcq-e300f84ec2ceed6c747316c4/option/1@d0aeacf1781022e561050be7c2a81da0927edcf30243fa45371f7f33618cec19": {
+      "firstSix": "Vote Approved by 37 of 37",
+      "locator": "section: Screening",
+      "sha256": "8d81a1e84f3f5c8299b2e8e0b82edb8ea7d1bf9002c18cfeb4d2a18aa267a40e",
+      "source": "guidelines/PMC12264694-ATS-2025-interstitial-lung-abnormalities-fulltext.xml"
+    },
+    "question/mcq-e300f84ec2ceed6c747316c4/option/2@4e20022f3883a2d87fdaf5b2d85d5707ec0962d76aca8e893fc4277943ae70f3": {
+      "firstSix": "Vote Approved by 20 of 37",
+      "locator": "section: Screening",
+      "sha256": "70c3f52f5ed75c717ca558a45296d36fef657ac831d1ed6bd082c3324917a156",
+      "source": "guidelines/PMC12264694-ATS-2025-interstitial-lung-abnormalities-fulltext.xml"
+    },
+    "question/mcq-e300f84ec2ceed6c747316c4/option/3@65a7c3a80ff958d452972f3b44f35d46f1ff5cb7feb4865adf9fa2675ea90ffc": {
+      "firstSix": "Remarks FPF is defined by at",
+      "locator": "section: Screening",
+      "sha256": "28703fb14a9f84aea20fa45e5fbaae6bde2bca63328ac19ed5eef76ae87e8550",
+      "source": "guidelines/PMC12264694-ATS-2025-interstitial-lung-abnormalities-fulltext.xml"
+    },
+    "question/mcq-e300f84ec2ceed6c747316c4/option/3@947079e4c21ca7500d6ab949970af0fa300ab1eb80de3985f3d1650e12213a86": {
+      "firstSix": "Remarks FPF is defined by at",
+      "locator": "section: Screening",
+      "sha256": "28703fb14a9f84aea20fa45e5fbaae6bde2bca63328ac19ed5eef76ae87e8550",
+      "source": "guidelines/PMC12264694-ATS-2025-interstitial-lung-abnormalities-fulltext.xml"
+    },
+    "question/mcq-e300f84ec2ceed6c747316c4/trap@3333cb096fcc177e3d02c1aa99a88b28ba4fa8fc212f0723239b394c269f1575": {
+      "firstSix": "Remarks FPF is defined by at",
+      "locator": "section: Screening",
+      "sha256": "28703fb14a9f84aea20fa45e5fbaae6bde2bca63328ac19ed5eef76ae87e8550",
+      "source": "guidelines/PMC12264694-ATS-2025-interstitial-lung-abnormalities-fulltext.xml"
+    },
+    "question/mcq-e53abfaac654dafe8fb83ed7/key-note@13bdc5c036f0ffd4d39b691487ff4bfaeca456ca358b9fcc99b7e862c1485d27": {
+      "firstSix": "This will always be an overestimate",
+      "locator": "p. 1269",
+      "sha256": "ef8cd27a0510095efb3dc3fed52b05f116deb7e05bab98d85378c425849a241c",
+      "source": "Hazzard 8e"
+    },
+    "question/mcq-e53abfaac654dafe8fb83ed7/key-note@6cdadae8b7bd284cd71a5eccba993385643c08fb39aee3c1029cea74f2178b5e": {
+      "firstSix": "Of note measured CrCl had substantially",
+      "locator": "PDF p. 68",
+      "sha256": "1b87c918fd0d7aabe0eff620f5765e34f7a3d51924fd28ba3c390b5ed74ab2c9",
+      "source": "guidelines/KDIGO-2024-CKD-guideline.pdf"
+    },
+    "question/mcq-e53abfaac654dafe8fb83ed7/opening@2dacb82b8b5890a41d5f2e7b4357dcffd3d6fd0fd0b7d7b05628c7fab8e2b710": {
+      "firstSix": "Of note measured CrCl had substantially",
+      "locator": "PDF p. 68",
+      "sha256": "1b87c918fd0d7aabe0eff620f5765e34f7a3d51924fd28ba3c390b5ed74ab2c9",
+      "source": "guidelines/KDIGO-2024-CKD-guideline.pdf"
+    },
+    "question/mcq-e53abfaac654dafe8fb83ed7/opening@4c6923fae332d3e9e09591d70f0b7c69d13708e80a31bd1ad26a2c3e7b51ec67": {
+      "firstSix": "A systematic review of GFR methods",
+      "locator": "PDF p. 68",
+      "sha256": "c84f67eb3d4926ace998ecb0dd3c6fd53335678cde42e646de5afae071aa6b1d",
+      "source": "guidelines/KDIGO-2024-CKD-guideline.pdf"
+    },
+    "question/mcq-e53abfaac654dafe8fb83ed7/option/0@e5a70f7ed089a333d080259d0eea4ce4f006e5a974d185741e5b9c5ec74805a0": {
+      "firstSix": "Of note measured CrCl had substantially",
+      "locator": "PDF p. 68",
+      "sha256": "1b87c918fd0d7aabe0eff620f5765e34f7a3d51924fd28ba3c390b5ed74ab2c9",
+      "source": "guidelines/KDIGO-2024-CKD-guideline.pdf"
+    },
+    "question/mcq-e53abfaac654dafe8fb83ed7/option/1@7373dbce385bc48ef16254379e52170114969e148ba2db892b1015ca0d501f03": {
+      "firstSix": "Several studies have documented the impact",
+      "locator": "PDF p. 67",
+      "sha256": "b2f88b654d377ddd7b1d5704c872555a85d0cb62b5b415254300193c6dd88eb7",
+      "source": "guidelines/KDIGO-2024-CKD-guideline.pdf"
+    },
+    "question/mcq-e53abfaac654dafe8fb83ed7/option/2@224ca9139da1fa6c9cb7e0192414d10f39eece995d5ef3272cb7a7eb68ab37f4": {
+      "firstSix": "This will always be an overestimate",
+      "locator": "p. 1269",
+      "sha256": "ef8cd27a0510095efb3dc3fed52b05f116deb7e05bab98d85378c425849a241c",
+      "source": "Hazzard 8e"
+    },
+    "question/mcq-e53abfaac654dafe8fb83ed7/option/3@36b56f58ab0b00a54e0b1306e5ca5ae16f7172cf49b1a2bcf118b209da3be23d": {
+      "firstSix": "However because drug clearance is more",
+      "locator": "PDF p. 134",
+      "sha256": "25d18112fe198ecf4ef17e02a2b866c57f8118ddf74cf213072a8b11f13ed9d6",
+      "source": "guidelines/KDIGO-2024-CKD-guideline.pdf"
+    },
+    "question/mcq-e53abfaac654dafe8fb83ed7/trap@da6b3f89eebecdf2bc2d72d6001dd9c5c2f6bb41d27f16784ba40580413ec7cd": {
+      "firstSix": "This will always be an overestimate",
+      "locator": "p. 1269",
+      "sha256": "ef8cd27a0510095efb3dc3fed52b05f116deb7e05bab98d85378c425849a241c",
+      "source": "Hazzard 8e"
+    },
+    "question/mcq-e8573ac68f956ee7f23de459/opening@7d451776426d08c9b2edf61546357b3ba2f023940b1ec56b279678260135d830": {
+      "firstSix": "Moderate CYP1A2 Inhibitors e.g ciprofloxacin With",
+      "locator": "section: dosage_and_administration",
+      "sha256": "bf8006730a7d5da14d890a7669b61a81854aafec438bc488b7875062bc095dba",
+      "source": "guidelines/FDA-label-pirfenidone-AvKARE-2026-openFDA.json"
+    },
+    "question/mcq-e8573ac68f956ee7f23de459/opening@be732e95fd765b0d99aca26ef7c7d2ac41ba1c08c1f17547d692a39389823559": {
+      "firstSix": "Moderate CYP1A2 Inhibitors Concomitant administration of",
+      "locator": "section: drug_interactions",
+      "sha256": "35d855063e7a47a7397d87977a1329d5ac6a94ab8bf19fd7d1fbf758a734b27f",
+      "source": "guidelines/FDA-label-pirfenidone-AvKARE-2026-openFDA.json"
+    },
+    "question/mcq-e8573ac68f956ee7f23de459/option/0@e0666fcb2e9344e1741e3efe35288c35b3ab8867869d425f8e800a63be8c16a0": {
+      "firstSix": "Moderate CYP1A2 Inhibitors e.g ciprofloxacin With",
+      "locator": "section: dosage_and_administration",
+      "sha256": "bf8006730a7d5da14d890a7669b61a81854aafec438bc488b7875062bc095dba",
+      "source": "guidelines/FDA-label-pirfenidone-AvKARE-2026-openFDA.json"
+    },
+    "question/mcq-e8573ac68f956ee7f23de459/option/1@751cd90c08945b3d2154dfb9d927472fe6b2221f93b416530df245a717297baa": {
+      "firstSix": "Moderate CYP1A2 Inhibitors e.g ciprofloxacin With",
+      "locator": "section: dosage_and_administration",
+      "sha256": "bf8006730a7d5da14d890a7669b61a81854aafec438bc488b7875062bc095dba",
+      "source": "guidelines/FDA-label-pirfenidone-AvKARE-2026-openFDA.json"
+    },
+    "question/mcq-e8573ac68f956ee7f23de459/option/2@06423b0f204865c4b9c8fbb3b4e33da4c9e01a8046431998fe3b20ce0cfcadda": {
+      "firstSix": "2.4 Dosage Modifications due to Drug",
+      "locator": "section: dosage_and_administration",
+      "sha256": "dccc2ba371bbcff7c65f7dc308b6c0400463ed62ff13cfdddc2a79bfd79134e8",
+      "source": "guidelines/FDA-label-pirfenidone-AvKARE-2026-openFDA.json"
+    },
+    "question/mcq-e8573ac68f956ee7f23de459/option/3@5848883021f253a8e68351ffb7a8d278ca11ad25c2fc9fe9e16640403a421d88": {
+      "firstSix": "Moderate CYP1A2 Inhibitors e.g ciprofloxacin With",
+      "locator": "section: dosage_and_administration",
+      "sha256": "bf8006730a7d5da14d890a7669b61a81854aafec438bc488b7875062bc095dba",
+      "source": "guidelines/FDA-label-pirfenidone-AvKARE-2026-openFDA.json"
+    },
+    "question/mcq-e8573ac68f956ee7f23de459/trap@11becf455b2d172f2b0f50017341d82da40b87763ac2a78d9fd99747b8e9aa8b": {
+      "firstSix": "Moderate CYP1A2 Inhibitors e.g ciprofloxacin With",
+      "locator": "section: dosage_and_administration",
+      "sha256": "bf8006730a7d5da14d890a7669b61a81854aafec438bc488b7875062bc095dba",
+      "source": "guidelines/FDA-label-pirfenidone-AvKARE-2026-openFDA.json"
+    },
+    "question/mcq-ed8539c59f5fedf217d5f06c/opening@4a3b0bb6024752a6e5f97c267e6295fb2fc0848e7fc272c098290bdfba035180": {
+      "firstSix": "Since there is also a steady",
+      "locator": "p. 1268",
+      "sha256": "d551effa875c9654b12a83e71e964ed1a773759fe3cdf82686a752ae68abe934",
+      "source": "Hazzard 8e"
+    },
+    "question/mcq-ed8539c59f5fedf217d5f06c/opening@e503170dd4fcd8121f00f30a1e9f52abaeb879d55a45450e3d29c7781cc14685": {
+      "firstSix": "Above-knee amputation128 Non-GFR determinants of SCr",
+      "locator": "PDF p. 37",
+      "sha256": "ffb955255889fead40b3717c3de27fc87ec6517e2a9f2a0053280ea94c911460",
+      "source": "guidelines/KDIGO-2024-CKD-guideline.pdf"
+    },
+    "question/mcq-ed8539c59f5fedf217d5f06c/option/0@6196a7ac62473f5df6222d81a3d54be260a0761d47ba20a0d8f66a7255035a24": {
+      "firstSix": "Since there is also a steady",
+      "locator": "p. 1268",
+      "sha256": "d551effa875c9654b12a83e71e964ed1a773759fe3cdf82686a752ae68abe934",
+      "source": "Hazzard 8e"
+    },
+    "question/mcq-ed8539c59f5fedf217d5f06c/option/1@abada6a0825abd53f1fac62829010e70d39ec754d58cac76eb7b64fee98d4673": {
+      "firstSix": "The combination of eGFRcr and eGFRcys",
+      "locator": "PDF p. 68",
+      "sha256": "27fcbe46f11592fe09a3d148acf7bdca40576eeeb0ebb545b313d8c7db7cb762",
+      "source": "guidelines/KDIGO-2024-CKD-guideline.pdf"
+    },
+    "question/mcq-ed8539c59f5fedf217d5f06c/option/2@7e51c76ef5e9de2003b8917cc3bf4c98262b9d6f049ed124b23ead114a7456c7": {
+      "firstSix": "Cystatin C less influenced by muscle",
+      "locator": "section: Decline in glomerular filtration rate",
+      "sha256": "afc7d264efef0c2674cad8c4c6334098d9fd1ec28d9ff50787c042e0ebd4159f",
+      "source": "guidelines/PMC13521335-2026-renal-aging-biomarkers-fulltext.json"
+    },
+    "question/mcq-ed8539c59f5fedf217d5f06c/option/3@4e33f142f4c281d370fad36aa034e84ab326d63fbd7e2513c1dd4994838f74b6": {
+      "firstSix": "Consider eGFRcys rather than eGFRcr-cys in",
+      "locator": "PDF p. 36",
+      "sha256": "1e23462760b0b4818a4c5539bfd754ad92cd6e54f66fdc7ff3d2e1672324fe4a",
+      "source": "guidelines/KDIGO-2024-CKD-guideline.pdf"
+    },
+    "question/mcq-ed8539c59f5fedf217d5f06c/trap@97b87e2b2dbdf8fb2e7312b635b79bb7067c7b216d3352ca0f27ab11b0f80ae1": {
+      "firstSix": "The combination of eGFRcr and eGFRcys",
+      "locator": "PDF p. 68",
+      "sha256": "27fcbe46f11592fe09a3d148acf7bdca40576eeeb0ebb545b313d8c7db7cb762",
+      "source": "guidelines/KDIGO-2024-CKD-guideline.pdf"
+    },
+    "question/mcq-f0b635142504fee468fc9dcc/opening@7072adc562d0b49bab582b26ee74f51fe0489cefde93f34d4d68253cf4bb5bb5": {
+      "firstSix": "Recommendation 3.6.3 We recommend starting RASi",
+      "locator": "PDF p. 43",
+      "sha256": "fd16c0ccc2c1dc2465c22603fa9237922b0b1091b3f65afb92942656cc925ff3",
+      "source": "guidelines/KDIGO-2024-CKD-guideline.pdf"
+    },
+    "question/mcq-f0b635142504fee468fc9dcc/opening@f6004273b10bd0379182b4c5ac3a1548f54d13da0c46f2c80bc8fd6254472e33": {
+      "firstSix": "Table 3 Albuminuria categories in chronic",
+      "locator": "PDF p. 22",
+      "sha256": "6757d6a8a9e56eae6a53db618219cf10bdf0f0c5a7d0275b531f6993f27eb8be",
+      "source": "guidelines/KDIGO-2024-CKD-guideline.pdf"
+    },
+    "question/mcq-f0b635142504fee468fc9dcc/option/0@bee2765177cc3e87144ed7a035169d6c7942b681aeebb936355e1c55b00b6ad3": {
+      "firstSix": "Practice Point 3.6.6 Consider starting people",
+      "locator": "PDF p. 44",
+      "sha256": "80a2b069ff282a5545ccc37c709599256210e9648507adb2a73619ff479dd57c",
+      "source": "guidelines/KDIGO-2024-CKD-guideline.pdf"
+    },
+    "question/mcq-f0b635142504fee468fc9dcc/option/1@932ddcf4bb4be1c8ae80d0d709aacbdbbd0cecce59f946b2ec55ffccd1685afd": {
+      "firstSix": "Recommendation 3.6.2 We suggest starting RASi",
+      "locator": "PDF p. 43",
+      "sha256": "364e48efed884ab2b5f8485f797847dde329d5cfb54a36ea3f0d7f4afbada703",
+      "source": "guidelines/KDIGO-2024-CKD-guideline.pdf"
+    },
+    "question/mcq-f0b635142504fee468fc9dcc/option/1@e57c863b0355a840ddb509b7958481bf92b56ec7a4dc1827a452a12bdb194225": {
+      "firstSix": "Table 3 Albuminuria categories in chronic",
+      "locator": "PDF p. 22",
+      "sha256": "6757d6a8a9e56eae6a53db618219cf10bdf0f0c5a7d0275b531f6993f27eb8be",
+      "source": "guidelines/KDIGO-2024-CKD-guideline.pdf"
+    },
+    "question/mcq-f0b635142504fee468fc9dcc/option/2@081916b7c220d2092bb0ce4011a170011d6998a8c0bca300579601b5e61df116": {
+      "firstSix": "Table 3 Albuminuria categories in chronic",
+      "locator": "PDF p. 22",
+      "sha256": "6757d6a8a9e56eae6a53db618219cf10bdf0f0c5a7d0275b531f6993f27eb8be",
+      "source": "guidelines/KDIGO-2024-CKD-guideline.pdf"
+    },
+    "question/mcq-f0b635142504fee468fc9dcc/option/3@074b22ffded0971a7961a674dd6bf55b3e3ee3ee6f9ce3bb316918bee66a26f1": {
+      "firstSix": "Table 3 Albuminuria categories in chronic",
+      "locator": "PDF p. 22",
+      "sha256": "6757d6a8a9e56eae6a53db618219cf10bdf0f0c5a7d0275b531f6993f27eb8be",
+      "source": "guidelines/KDIGO-2024-CKD-guideline.pdf"
+    },
+    "question/mcq-f0b635142504fee468fc9dcc/trap@71ebe7cb065a8a8d361acaf6a6ef1fa6e49ae847495c26b2a08058286634fc9f": {
+      "firstSix": "Recommendation 3.6.2 We suggest starting RASi",
+      "locator": "PDF p. 43",
+      "sha256": "364e48efed884ab2b5f8485f797847dde329d5cfb54a36ea3f0d7f4afbada703",
+      "source": "guidelines/KDIGO-2024-CKD-guideline.pdf"
+    },
+    "question/mcq-f1317eb8b3a57ddd6f5cb3a1/opening@a0f888dfed2ab343b64a8c4181e410832418c239d5d71aa9e3c04ce2916d7d62": {
+      "firstSix": "If GFR is acceptable but there",
+      "locator": "section: Single Kidney GFR",
+      "sha256": "2f39aa8ff4005388bd79d8941749493add09e5e2601665104ccb5890cebea3a5",
+      "source": "guidelines/PMC5540357-KDIGO-2017-living-kidney-donor-fulltext.xml"
+    },
+    "question/mcq-f1317eb8b3a57ddd6f5cb3a1/opening@d91705d36b4218a430cf460ceb04562b986fdae27f4bd30f5086967f134736c9": {
+      "firstSix": "An equivalent difference in kidney function",
+      "locator": "section: Single Kidney GFR",
+      "sha256": "edcef200e41d996d4029eaf1a7c6f6732e30d9ad80537ab7a79ad3f18f06a44c",
+      "source": "guidelines/PMC5540357-KDIGO-2017-living-kidney-donor-fulltext.xml"
+    },
+    "question/mcq-f1317eb8b3a57ddd6f5cb3a1/option/0@dff1456759fd9b86fed9943da15718c820837a412cd7839193a1d1f08e122776": {
+      "firstSix": "An equivalent difference in kidney function",
+      "locator": "section: Single Kidney GFR",
+      "sha256": "edcef200e41d996d4029eaf1a7c6f6732e30d9ad80537ab7a79ad3f18f06a44c",
+      "source": "guidelines/PMC5540357-KDIGO-2017-living-kidney-donor-fulltext.xml"
+    },
+    "question/mcq-f1317eb8b3a57ddd6f5cb3a1/option/1@b633cc879657a5c9d78f8dfeb8c383d018706cdbea905b250c6483303b53ee35": {
+      "firstSix": "Asymmetry in kidney size is generally",
+      "locator": "section: Single Kidney GFR",
+      "sha256": "ef7dceef40fc693660302878d57941ac9c879aee65143fcfba28e4fb544cc1ac",
+      "source": "guidelines/PMC5540357-KDIGO-2017-living-kidney-donor-fulltext.xml"
+    },
+    "question/mcq-f1317eb8b3a57ddd6f5cb3a1/option/2@626a759be802dfe83cb22e30214f0b3d2a34bc7197862e15a06a4903caca8393": {
+      "firstSix": "If GFR is acceptable but there",
+      "locator": "section: Single Kidney GFR",
+      "sha256": "2f39aa8ff4005388bd79d8941749493add09e5e2601665104ccb5890cebea3a5",
+      "source": "guidelines/PMC5540357-KDIGO-2017-living-kidney-donor-fulltext.xml"
+    },
+    "question/mcq-f1317eb8b3a57ddd6f5cb3a1/option/3@908f4d243d423b7fb9436bb67d09577e3ca49b3706c89c358029517657727fbf": {
+      "firstSix": "Asymmetry in kidney size is generally",
+      "locator": "section: Single Kidney GFR",
+      "sha256": "ef7dceef40fc693660302878d57941ac9c879aee65143fcfba28e4fb544cc1ac",
+      "source": "guidelines/PMC5540357-KDIGO-2017-living-kidney-donor-fulltext.xml"
+    },
+    "question/mcq-f1317eb8b3a57ddd6f5cb3a1/trap@e02c395f80a8f8b4eb652f86d902964472c892e67d9aed888b8b1ef9be2e4b0a": {
+      "firstSix": "Asymmetry in kidney size is generally",
+      "locator": "section: Single Kidney GFR",
+      "sha256": "ef7dceef40fc693660302878d57941ac9c879aee65143fcfba28e4fb544cc1ac",
+      "source": "guidelines/PMC5540357-KDIGO-2017-living-kidney-donor-fulltext.xml"
+    },
+    "question/mcq-f3c3cfbad3254296e764170b/opening@02d77de988095128315ee170489be15e883160de22bc96cacbdc34abb02e18c0": {
+      "firstSix": "These curves were calculated using the",
+      "locator": "p. 1268",
+      "sha256": "e0c2d8f5b62c7eb28e356d6a82bcb2d7c69b578b792ddea67d4866cacdace976",
+      "source": "Hazzard 8e"
+    },
+    "question/mcq-f3c3cfbad3254296e764170b/opening@50da3594f7681a3be68b8f3150a43139308e14b54df2e14996130a402225b7e1": {
+      "firstSix": "Special populations Patients with renal impairment",
+      "locator": "PDF p. 3",
+      "sha256": "5e58a54f93e8d943030e0b2adbeeb2f5ef55fbbf0d0ba374e95fa42597a140a1",
+      "source": "guidelines/EMA-Aclasta-zoledronic-acid-EPAR-product-information.pdf"
+    },
+    "question/mcq-f3c3cfbad3254296e764170b/option/0@926669ba6cd0b3129d0f23fca5abda56b8f25e7aeb8ad089eada00ead575fb5c": {
+      "firstSix": "These curves were calculated using the",
+      "locator": "p. 1268",
+      "sha256": "e0c2d8f5b62c7eb28e356d6a82bcb2d7c69b578b792ddea67d4866cacdace976",
+      "source": "Hazzard 8e"
+    },
+    "question/mcq-f3c3cfbad3254296e764170b/option/1@9463716efdce066a8e1f691b63316dd8d67597f3100e4a7766eb0a34cbe109fc": {
+      "firstSix": "Creatinine clearance should be calculated based",
+      "locator": "PDF p. 4",
+      "sha256": "6453cb4f565bf27ac1ac3f9625af8f0d0a5207523aad6bdc36509a004dfbf91d",
+      "source": "guidelines/EMA-Aclasta-zoledronic-acid-EPAR-product-information.pdf"
+    },
+    "question/mcq-f3c3cfbad3254296e764170b/option/2@fa7eba91f5f2a0906c4a6a608f06f4a6adb414fed355d74b34d9630a5a55a954": {
+      "firstSix": "These curves were calculated using the",
+      "locator": "p. 1268",
+      "sha256": "e0c2d8f5b62c7eb28e356d6a82bcb2d7c69b578b792ddea67d4866cacdace976",
+      "source": "Hazzard 8e"
+    },
+    "question/mcq-f3c3cfbad3254296e764170b/option/3@378b39a7687c821a9b7cf3e77cc5b05007ba05bee0919cd81cad1e2fd94c1d81": {
+      "firstSix": "Special populations Patients with renal impairment",
+      "locator": "PDF p. 3",
+      "sha256": "5e58a54f93e8d943030e0b2adbeeb2f5ef55fbbf0d0ba374e95fa42597a140a1",
+      "source": "guidelines/EMA-Aclasta-zoledronic-acid-EPAR-product-information.pdf"
+    },
+    "question/mcq-f3c3cfbad3254296e764170b/trap@3f4f5cf1ff8d1482af607f7d13121fcca56417eb2d5ec1ba0e53a4d145d2258c": {
+      "firstSix": "These curves were calculated using the",
+      "locator": "p. 1268",
+      "sha256": "e0c2d8f5b62c7eb28e356d6a82bcb2d7c69b578b792ddea67d4866cacdace976",
+      "source": "Hazzard 8e"
+    },
+    "question/mcq-f889959e6d6d33ef99407c9e/opening@a9c748837dafc1c7ddcebc839dc4c0b257edfbacea9ba80a66b7113eac436643": {
+      "firstSix": "1B SoA 98 Consider tocilizumab as",
+      "locator": "section: Management of SARD-ILD",
+      "sha256": "fe75058aed772f7cd4c6a4a17ad40a8538c69deebaecc0d61f580c98c56bb477",
+      "source": "guidelines/PMC13773556-BSR-2026-SARD-ILD-guideline-fulltext.xml"
+    },
+    "question/mcq-f889959e6d6d33ef99407c9e/opening@b379572138c484a846293391c506bb4e7fbab1fdf9147bbaf17e0b14230b5fca": {
+      "firstSix": "1B SoA 98 Consider tocilizumab as",
+      "locator": "section: Management of SARD-ILD",
+      "sha256": "fe75058aed772f7cd4c6a4a17ad40a8538c69deebaecc0d61f580c98c56bb477",
+      "source": "guidelines/PMC13773556-BSR-2026-SARD-ILD-guideline-fulltext.xml"
+    },
+    "question/mcq-f889959e6d6d33ef99407c9e/option/0@9d296cf7e4d59dbc7d621bad289863fc6b9ab2f9d5c2138cd527643bbd8f2fed": {
+      "firstSix": "1A 97 Azathioprine may be considered",
+      "locator": "section: Management of SARD-ILD",
+      "sha256": "41a444e3737ce2069c558b51830eabf8dd8e05df075525d9b007db9ef33cf521",
+      "source": "guidelines/PMC13773556-BSR-2026-SARD-ILD-guideline-fulltext.xml"
+    },
+    "question/mcq-f889959e6d6d33ef99407c9e/option/1@36870989e3d571e54eda4384f57e908c8800490c4485e660c8628d50838ba2b2": {
+      "firstSix": "Particular caution is warranted in individuals",
+      "locator": "section: Management of SARD-ILD",
+      "sha256": "db0b94ac4aaf77074ac01d0ad58e17b2bc8009f9ce911b5bb16daaf8cad7fb54",
+      "source": "guidelines/PMC13773556-BSR-2026-SARD-ILD-guideline-fulltext.xml"
+    },
+    "question/mcq-f889959e6d6d33ef99407c9e/option/1@501d2af2ee70af10d5785d4f2e180601fe7dad57bfa3748fbe0a9ddf55318a59": {
+      "firstSix": "1C SoA 95 In SSc-ILD we",
+      "locator": "section: Management of SARD-ILD",
+      "sha256": "e06234bc9dc91eb57d8936b5f74fade5954572216a500fa1520b3a0f1a8674ba",
+      "source": "guidelines/PMC13773556-BSR-2026-SARD-ILD-guideline-fulltext.xml"
+    },
+    "question/mcq-f889959e6d6d33ef99407c9e/option/2@1c6c98140fc72b1189d20df5a91f476a32b3d7425981e7220ed02cf43d12cd49": {
+      "firstSix": "AHSCT should not be offered where",
+      "locator": "section: Management of SARD-ILD",
+      "sha256": "36857bd8d204d3190905a1e045b8d54a8211b7939690957ea33512f92b22b238",
+      "source": "guidelines/PMC13773556-BSR-2026-SARD-ILD-guideline-fulltext.xml"
+    },
+    "question/mcq-f889959e6d6d33ef99407c9e/option/3@83b0c50b866c5020d9e6a72d2f2f9ed3553169e9aa938d6f4189ae84dcf080b8": {
+      "firstSix": "1B SoA 98 Consider tocilizumab as",
+      "locator": "section: Management of SARD-ILD",
+      "sha256": "fe75058aed772f7cd4c6a4a17ad40a8538c69deebaecc0d61f580c98c56bb477",
+      "source": "guidelines/PMC13773556-BSR-2026-SARD-ILD-guideline-fulltext.xml"
+    },
+    "question/mcq-f889959e6d6d33ef99407c9e/trap@f5084f8dd51f7f3127e3ae75294ae1d772b14772d6aecab3e3bb0aa78c4f9148": {
+      "firstSix": "1C SoA 95 In SSc-ILD we",
+      "locator": "section: Management of SARD-ILD",
+      "sha256": "e06234bc9dc91eb57d8936b5f74fade5954572216a500fa1520b3a0f1a8674ba",
+      "source": "guidelines/PMC13773556-BSR-2026-SARD-ILD-guideline-fulltext.xml"
+    },
+    "question/mcq-fcb652262bab4eae401aaf35/opening@9e4d4147ea508f4555f32062bbde9c935e0493535d6135de26c9e451c54e7713": {
+      "firstSix": "The remaining nephrons undergo compensatory hypertrophy",
+      "locator": "section: Decline in nephron number and compensatory hypertrophy",
+      "sha256": "903839cbec1fe4bac7b6061e87acd72283189a939ac17c2e13224ab114c147ae",
+      "source": "guidelines/PMC13521335-2026-renal-aging-biomarkers-fulltext.json"
+    },
+    "question/mcq-fcb652262bab4eae401aaf35/opening@d2bda176eb1e72878c803e094c0d80c025c6fdbf8f414370b4d2d8fcdab71e69": {
+      "firstSix": "Tubular hypertrophy then occurs in the",
+      "locator": "p. 1272",
+      "sha256": "287c65026eee4f28d3fdd40d6f6dbe330f96e4a2e476b5974d679325692a6783",
+      "source": "Hazzard 8e"
+    },
+    "question/mcq-fcb652262bab4eae401aaf35/option/0@c0b37ab9cbc4d15fb2a2e2976cbd01dcbed8933b7e44c4fe55097f87ec388f25": {
+      "firstSix": "With thinning of the cortex there",
+      "locator": "p. 1272",
+      "sha256": "dbc1190367ea60925dde237ed9d8fdf0ec7a1cd16ad2e6df493fc043dbe5cf5a",
+      "source": "Hazzard 8e"
+    },
+    "question/mcq-fcb652262bab4eae401aaf35/option/1@4e930820a56ace6bc6e46ded77e591356262e0d99a1f71e1359e8d77a3463c40": {
+      "firstSix": "Changes in the arterial wall such",
+      "locator": "section: Nephrosclerosis",
+      "sha256": "f96f5f1c0d65a9b59d8fcccbdd1972b8dbafb9b4fb3b4bf0167cf44cbbe934ed",
+      "source": "guidelines/PMC13521335-2026-renal-aging-biomarkers-fulltext.json"
+    },
+    "question/mcq-fcb652262bab4eae401aaf35/option/2@e0c80e73140aef618004141487ad5cfb6a6db73e2fe4b66e2826844399da83a1": {
+      "firstSix": "Tubule With the loss of the",
+      "locator": "p. 1272",
+      "sha256": "867f5a5a40c56db5848b16a60b5f19e0e975a7db413cd8436979c183347e7572",
+      "source": "Hazzard 8e"
+    },
+    "question/mcq-fcb652262bab4eae401aaf35/option/3@d5e538637d37f2c27ff1023e79fc0beccfdbe1e4b79fa7157a71c5187130ea70": {
+      "firstSix": "Tubular hypertrophy then occurs in the",
+      "locator": "p. 1272",
+      "sha256": "287c65026eee4f28d3fdd40d6f6dbe330f96e4a2e476b5974d679325692a6783",
+      "source": "Hazzard 8e"
+    },
+    "question/mcq-fcb652262bab4eae401aaf35/trap@8c6068e2bd417795400bc8266e12880333d17bc8b2cb08464aefd8f40421ee0f": {
+      "firstSix": "Tubule With the loss of the",
+      "locator": "p. 1272",
+      "sha256": "867f5a5a40c56db5848b16a60b5f19e0e975a7db413cd8436979c183347e7572",
+      "source": "Hazzard 8e"
     }
   },
   "corrections": {
