@@ -20917,36 +20917,6 @@
       "firstSix": "In as many as 50 of",
       "sha256": "e331648a50f4efac1ac8ed03d0d546ea644eecc28abaafdea382f03ebfb8a33f"
     },
-    "study/36s/sentence/cef1427dbb6e3feaae11@cef1427dbb6e3feaae11d7e228bc4a89db5f0850c9e14b1f942af504280800aa": {
-      "source": "Harrison 22e",
-      "locator": "p. 712",
-      "firstSix": "For women with evidence of functional",
-      "sha256": "b91f344a86b365bf6bb1bcfe7a48c28581d9bff8270feac0543c1b4fb0062494"
-    },
-    "study/75s/sentence/0ffe11732e900636a0ba@0ffe11732e900636a0badb0195f898230aa37d88ec47581f62abeb2f72542bb0": {
-      "source": "guidelines/ESC-EACTS-2025-valvular-heart-disease-guideline-Praz-EurHeartJ-46-4635.pdf",
-      "locator": "PDF p. 60",
-      "firstSix": "Table 11 Peri-operative management of antithrombotic",
-      "sha256": "e1a24a8f0cec0d8f2bf000bf2c4093aba7693e2a7fb9b64e2a61431cc93b34ae"
-    },
-    "study/84s/sentence/1c58e31af7998db96997@1c58e31af7998db96997f52150e6f53197d9f6f60208931b1bcfd2fe1b55726c": {
-      "source": "guidelines/PMC7878331-Peery-2021-AGA-CPU-diverticulitis-fulltext.json",
-      "locator": "section: BEST PRACTICE ADVICE 3:",
-      "firstSix": "Based on this evidence colonoscopy is",
-      "sha256": "1d18f308df987263d390e785e4aec9a9c1f194d0916d5aa654a92bb31afef108"
-    },
-    "study/84s/sentence/3345439ca4fc4ff3288e@77919c2ccf0cca6f91cc91caf35271286dc1268314d7f1385426212444fb72d6": {
-      "source": "guidelines/PMC7878331-Peery-2021-AGA-CPU-diverticulitis-fulltext.json",
-      "locator": "section: BEST PRACTICE ADVICE 7:",
-      "firstSix": "Antibiotic treatment is advised in patients",
-      "sha256": "062a1f917bf3f29e6530a8e95eab5da6bd159155403b9680b1a21d3aa0a256f0"
-    },
-    "study/84s/sentence/bff591d5002522abe3e4@bff591d5002522abe3e431c3c74a0baae93ecbcd07b0c108513af2d706103a39": {
-      "source": "guidelines/ASGE-2020-ACPO-volvulus-guideline-Naveed-GIE-fulltext.pdf",
-      "locator": "PDF p. 6",
-      "firstSix": "For patients with ACPO who are",
-      "sha256": "cd909af369523602dbe05866590df0c413e372bc01d1a95dcd9f4c0f91d50b58"
-    },
     "question/pq-6ed59a06dced98c4/option/1@19470cc3f69dde5405c7e925dd58272695125e91bd826a34999f637b8cce8ce5": {
       "firstSix": "Whereas the AST ALT ratio is",
       "locator": "p. 2635",
