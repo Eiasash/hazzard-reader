@@ -12482,7 +12482,7 @@
     "id": "ch63-study-recall-5",
     "chapter": "63",
     "front": "Which 3-of-6 early symptoms define possible bvFTD, and how does symptomatic drug therapy differ from AD/DLB?",
-    "back": "Disinhibition, apathy, lost empathy, repetitive behaviors, hyperorality, executive deficits (visuospatial spared); SSRIs help behavior/compulsions, while cholinesterase inhibitors lack basis and worsen agitation. (p. 982)",
+    "back": "Three of six early symptoms (disinhibition, apathy, lost sympathy/empathy, repetitive behaviors, hyperorality, executive deficits with visuospatial sparing) meet possible bvFTD criteria [p. 982]. SSRIs may help behavior and compulsions, whereas cholinesterase inhibitors lack theoretical basis and can aggravate agitation [p. 991].",
     "questionIds": [],
     "recallKeys": [
       "63s:recall-5"
@@ -12495,7 +12495,7 @@
     "id": "ch63-study-recall-6",
     "chapter": "63",
     "front": "How do svPPA and lvPPA differ in speech profile, anatomy, pathology, and cholinesterase-inhibitor eligibility?",
-    "back": "svPPA: fluent, semantic loss, anterior temporal, TDP-43C; lvPPA: slow, poor repetition, left temporoparietal, AD pathology, so biomarker-confirmed lvPPA suits cholinesterase inhibitors. (pp. 988–989)",
+    "back": "svPPA causes fluent speech with lost word meaning, left anterior temporal lobe atrophy, and TDP-43 type C inclusions [p. 988]. lvPPA causes slow speech, impaired repetition, and usually underlying AD pathology [p. 987]. Biomarker-confirmed lvPPA may respond to cholinesterase inhibitors [p. 988]. lvPPA atrophy involves the left posterior superior/middle temporal gyri and inferior parietal lobule [p. 993].",
     "questionIds": [],
     "recallKeys": [
       "63s:recall-6"
@@ -12547,7 +12547,7 @@
     "id": "ch63-study-recall-10",
     "chapter": "63",
     "front": "What MRI sign, 5-year dysphagia rate, and fall/rigidity profile characterize PSP?",
-    "back": "Hummingbird sign (dorsal midbrain atrophy, dilated third ventricle), 46% 5-year dysphagia, 60% early backward falls, axial > appendicular rigidity, ~25% bradykinesia. (p. 993)",
+    "back": "MRI shows the hummingbird sign (dorsal midbrain atrophy with dilated third ventricle) [p. 993]. Early gait changes occur in nearly all patients, with 60% presenting with falls (often backward) [p. 992]. Axial exceeds appendicular rigidity, dysphagia affects 46% within 5 years, and bradykinesia occurs in about a quarter of autopsy-proven cases [p. 992].",
     "questionIds": [],
     "recallKeys": [
       "63s:recall-10"
@@ -12638,7 +12638,7 @@
     "id": "ch87-study-recall-2",
     "chapter": "87",
     "front": "How does self-reported constipation prevalence change with age, and does weekly stool frequency fall with normal aging?",
-    "back": "Prevalence rises with age; stool frequency does not fall (women 26%→34%, men 16%→26%, ≥65→≥84, equalizing >80); straining and hard stools drive complaints (1%–7% ≤2/week). (p. 1354)",
+    "back": "Constipation prevalence rises in adults ≥65 years [p. 1354]. Community rates reach 26% (women) and 16% (men), rising to 34% and 26% at age 84+ [p. 1354]. Prevalence tends to equalize after age 80 [p. 1355]. Weekly bowel-movement frequency does not change with age, and only 1%–7% report two or fewer bowel movements weekly [p. 1355].",
     "questionIds": [],
     "recallKeys": [
       "87s:recall-2"
@@ -12651,7 +12651,7 @@
     "id": "ch87-study-recall-3",
     "chapter": "87",
     "front": "Which age-related colonic structural, neural, and hormonal changes predispose older adults to constipation?",
-    "back": "Left-colonic collagen, reduced inhibitory innervation, and >60 beta-endorphin binding (with earlier female circular-muscle changes and fewer acetylcholine and nitric oxide neurons) slow propulsion. (p. 1356)",
+    "back": "Left-colonic collagen increases and inhibitory enteric neurons (acetylcholine and nitric oxide) decline with age [p. 1356]. Individuals over age 60 have higher beta-endorphin binding in the gut wall, and circular-muscle decline occurs earlier in women [p. 1357].",
     "questionIds": [],
     "recallKeys": [
       "87s:recall-3"
@@ -12664,7 +12664,7 @@
     "id": "ch87-study-recall-4",
     "chapter": "87",
     "front": "How do rectal dysmotility and pelvic floor dyssynergia differ mechanistically in an older adult who strains without leakage?",
-    "back": "Rectal dysmotility reduces contractions (14% post-impaction) with higher compliance/blunted urge; dyssynergia paradoxically contracts pelvic floor/EAS (<20% relaxation) via sacral loss vs discoordinated propulsion. (p. 1357)",
+    "back": "Rectal dysmotility reduces contractions (14% after disimpaction) with higher compliance and blunted urge, while dyssynergia causes paradoxical contraction or failure to relax the pelvic floor and external anal sphincter [p. 1357]. Anorectal manometry shows <20% relaxation of resting anal sphincter pressure [p. 1358].",
     "questionIds": [],
     "recallKeys": [
       "87s:recall-4"
@@ -12703,14 +12703,14 @@
     "id": "ch87-study-recall-7",
     "chapter": "87",
     "front": "What is the first bedside examination for watery leakage in dementia, and what if the rectum is empty?",
-    "back": "Do a digital rectal exam first; if empty, obtain a plain abdominal radiograph because proximal loading causes overflow (52% nursing-home cases; enemas/lactulose resolve 94%). (p. 1361)",
+    "back": "Perform a digital rectal exam first to detect rectal impaction [p. 1364]. If the rectum is empty with suspected constipation, obtain a plain abdominal radiograph [p. 1365]. Overflow explained 52% of long-standing nursing-home fecal incontinence [p. 1361]. Adherent enema and lactulose regimens resolved overflow in 94% of residents [p. 1361].",
     "questionIds": [],
     "recallKeys": [
       "87s:recall-7"
     ],
     "fromRecall": true,
-    "anchor": "p1361",
-    "page": 1361
+    "anchor": "p1364",
+    "page": 1364
   },
   {
     "id": "ch87-study-recall-8",
@@ -12781,7 +12781,7 @@
     "id": "ch87-study-recall-13",
     "chapter": "87",
     "front": "Which laxative has the highest evidence grade in Hazzard, and what signature harms match senna, mineral oil, and bisacodyl?",
-    "back": "PEG has Level 1 evidence (lactulose/psyllium Level 2); senna causes melanosis coli, mineral oil lipoid pneumonia (avoid), and bisacodyl cramps, rectal burning, or hypokalemia. (p. 1372)",
+    "back": "PEG has Level 1 evidence [p. 1372]. Lactulose and psyllium have Level 2 evidence [p. 1372]. Bisacodyl causes abdominal cramps and suppository rectal burning (electrolyte effect printed as hyperkalemia [sic]) [p. 1373]. Senna causes melanosis coli and mineral oil risks lipid pneumonia (avoid oral mineral oil per AGS Beers Criteria) [p. 1374].",
     "questionIds": [],
     "recallKeys": [
       "87s:recall-13"
@@ -12807,7 +12807,7 @@
     "id": "ch87-study-recall-15",
     "chapter": "87",
     "front": "Which enemas and suppositories are safest or forbidden in older adults, and how is refractory opioid-induced constipation managed?",
-    "back": "Tap-water enemas and glycerin (then bisacodyl) suppositories are safest; never soapsuds or CKD phosphate enemas; refractory opioid-induced constipation adds PAMORAs (naldemedine/naloxegol/methylnaltrexone; alvimopan postoperative ileus). (p. 1376)",
+    "back": "Tap-water enemas are safest for regular use; avoid soapsuds enemas, and avoid regular phosphate enemas in CKD [p. 1376]. Glycerin is the first-line suppository, followed by bisacodyl [p. 1377]. Refractory opioid-induced constipation adds PAMORAs (naldemedine, naloxegol, methylnaltrexone; alvimopan is used for postoperative ileus) [p. 1378].",
     "questionIds": [],
     "recallKeys": [
       "87s:recall-15"
@@ -13211,20 +13211,20 @@
     "id": "ch51-study-recall-1",
     "chapter": "51",
     "front": "How does the WHO classify DXA T-scores, why is the T-score (not Z-score) used in older adults, and what share of hip fractures occur above the osteoporosis threshold?",
-    "back": "Normal ≥−1.0, osteopenia <−1.0 to >−2.5, osteoporosis ≤−2.5 (severe adds fragility fracture); young-adult T-scores expose age-related loss, yet >50% of hip fractures occur >−2.5. (p. 759)",
+    "back": "WHO DXA T-score categories: normal >−1, osteopenia below −1 (table prints ≤1 [sic]) to >−2.5, osteoporosis ≤−2.5, and severe osteoporosis ≤−2.5 plus a fragility fracture [p. 760]. Young-adult T-scores expose age-related bone loss, yet >50% of hip fractures occur at T-scores better than −2.5 [p. 759].",
     "questionIds": [],
     "recallKeys": [
       "51s:recall-1"
     ],
     "fromRecall": true,
-    "anchor": "p759",
-    "page": 759
+    "anchor": "p760",
+    "page": 760
   },
   {
     "id": "ch51-study-recall-2",
     "chapter": "51",
     "front": "How long do cortical and trabecular resorption and a full bone remodeling cycle last, and how do RANKL, osteoprotegerin, and sclerostin regulate bone cells?",
-    "back": "~30 days cortical, 43 trabecular resorption; 6–9 months remodeling; RANKL drives osteoclasts (blocked by OPG decoy), while sclerostin inhibits Wnt osteoblast formation. (p. 762)",
+    "back": "Resorption lasts ~30 days in cortical bone [p. 762]. Trabecular resorption lasts ~43 days [p. 762]. The full remodeling cycle lasts 6–9 months [p. 763]. RANKL activates osteoclasts (blocked by the osteoprotegerin decoy receptor), while sclerostin inhibits Wnt osteoblast formation [p. 764].",
     "questionIds": [],
     "recallKeys": [
       "51s:recall-2"
@@ -13263,7 +13263,7 @@
     "id": "ch51-study-recall-5",
     "chapter": "51",
     "front": "Which fragility fractures trigger osteoporosis pharmacotherapy without requiring a DXA scan first, and what is the first-year repeat fracture risk?",
-    "back": "Hip, vertebral, or wrist fragility fractures warrant therapy without DXA (or osteopenic pelvis, proximal humerus) because first-year repeat fracture risk is 20%. (p. 768)",
+    "back": "Wrist, vertebral, or hip fragility fractures warrant therapy without BMD testing [p. 768]. Overall repeat fracture risk within the first year is 20% [p. 768].",
     "questionIds": [],
     "recallKeys": [
       "51s:recall-5"
@@ -13380,20 +13380,20 @@
     "id": "ch51-study-recall-14",
     "chapter": "51",
     "front": "How is osteonecrosis of the jaw defined, and how do you recognize and evaluate a suspected atypical femoral fracture?",
-    "back": "ONJ: exposed necrotic jawbone unhealed ≥8 weeks; AFF: lateral transverse subtrochanteric/diaphyseal stress fracture (cortical thickening); evaluate thigh/groin pain with bilateral femur X-rays (then MRI). (p. 776)",
+    "back": "ONJ is exposed, necrotic maxillofacial bone that does not heal within 8 weeks [p. 777]. AFFs are transverse/short oblique lateral subtrochanteric or diaphyseal stress fractures with cortical thickening; evaluate thigh or groin pain with bilateral femur X-rays and then MRI [pp. 776–777].",
     "questionIds": [],
     "recallKeys": [
       "51s:recall-14"
     ],
     "fromRecall": true,
-    "anchor": "p776",
-    "page": 776
+    "anchor": "p777",
+    "page": 777
   },
   {
     "id": "ch51-study-recall-15",
     "chapter": "51",
     "front": "When is a bisphosphonate drug holiday considered, and what are Hazzard's vitamin D repletion thresholds and first-line drugs in nursing homes?",
-    "back": "Holiday at 3–5 yr (low/moderate risk); nursing homes: ≥800 IU D, 1,200 mg Ca (≤50 nmol/L→2,000; ≤30→50,000 load, 3,000–4,000), bisphosphonates first-line (IV aids adherence). (p. 777)",
+    "back": "Consider a bisphosphonate holiday after 3–5 years in low- or moderate-risk patients [p. 777]. Nursing-home residents should receive ≥800 IU/day vitamin D plus 1,200 mg/day calcium [p. 778]. If 25(OH) vitamin D is ≤50 nmol/L, start 2,000 IU/day [p. 778]. If ≤30 nmol/L, give a 50,000 IU loading dose then 3,000–4,000 IU/day [p. 778]. Bisphosphonates are first-line, with IV dosing improving adherence [p. 778].",
     "questionIds": [],
     "recallKeys": [
       "51s:recall-15"
@@ -19445,15 +19445,14 @@
     "id": "ch16-study-13",
     "chapter": "16",
     "front": "Should chronic catheter use itself trigger continuous antibiotic prophylaxis?",
-    "back": "No; avoid continuous antimicrobial prophylaxis in chronically catheterized residents, along with routine monthly surveillance cultures and arbitrary monthly catheter changes. (Ch. 47, pp. 715–716)",
+    "back": "No; chronically catheterized residents should not receive continuous antimicrobial prophylaxis [p. 232]. Routine or fixed-interval catheter changes are not warranted [pp. 715–716].",
     "questionIds": [],
     "recallKeys": [
       "16s:13"
     ],
     "fromRecall": true,
-    "anchor": "p715",
-    "page": 715,
-    "readChapter": "47"
+    "anchor": "p232",
+    "page": 232
   },
   {
     "id": "ch16-study-14",
@@ -28500,7 +28499,7 @@
     "id": "ch1-study-6",
     "chapter": "1",
     "front": "What can clinicians tell an older patient who asks whether dietary restriction prolongs human life?",
-    "back": "Human lifespan extension is unproven, though BP and lipids improve; prolonged restriction risks poor wound healing, weaker infection defense, and osteoporosis. (p. 6)",
+    "back": "Dietary restriction improves blood pressure and lipids in humans, though lifespan extension remains unknown [p. 6]. Prolonged calorie reduction may impair wound healing, reduce infection defense, and lead to osteoporosis (not in the book; Harrison [p. 3874]).",
     "questionIds": [],
     "recallKeys": [
       "1s:6"
@@ -28539,14 +28538,14 @@
     "id": "ch1-study-9",
     "chapter": "1",
     "front": "How do mammalian sirtuins affect mouse lifespan when overexpressed?",
-    "back": "Brain SIRT1 (BRASTO) and male whole-body SIRT6 extend lifespan; whole-body SIRT1 improves metabolism and reduces some neoplasia without extending overall life. (p. 9)",
+    "back": "Brain-only overexpression of SIRT1 extends mouse lifespan [p. 10]. Whole-body overexpression of SIRT6 extends lifespan in male mice [p. 10]. Whole-body overexpression of SIRT1 protects against metabolic dysfunction and certain neoplasia without extending overall lifespan [p. 10].",
     "questionIds": [],
     "recallKeys": [
       "1s:9"
     ],
     "fromRecall": true,
-    "anchor": "p9",
-    "page": 9
+    "anchor": "p10",
+    "page": 10
   },
   {
     "id": "ch1-study-10",
@@ -29540,7 +29539,7 @@
     "id": "ch14-study-12",
     "chapter": "14",
     "front": "Which three steps distinguish STEADI from generic advice to be careful?",
-    "back": "Screen for fall risk, assess modifiable contributors, and intervene directly, because screening alone without targeted risk intervention does not prevent falls. (p. 202)",
+    "back": "Screen for fall risk, assess modifiable contributors, and intervene directly as a coordinated approach shown to reduce falls [p. 202].",
     "questionIds": [],
     "recallKeys": [
       "14s:12"
