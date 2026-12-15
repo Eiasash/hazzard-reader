@@ -56999,20 +56999,20 @@
     "id": "mcq-4a67daf896618faf079e1cb0",
     "sourceIndex": 762,
     "kind": "practice",
-    "q": "A sexually active 72-year-old has persistent obstructive symptoms despite medication. Prostate volume is 46 mL with lateral enlargement and no middle lobe. Preserving ejaculation and using local anesthesia matter more to him than maximal flow improvement. Which procedure best fits?",
+    "q": "A fit 68-year-old taking finasteride for prostatic enlargement would pursue treatment if cancer were found. Estimated life expectancy exceeds 10 years. Prostate-specific antigen fell from 3.2 to 1.6 ng/mL at 6 months and subsequently measured 2.3 and 2.4 ng/mL despite adherence. Which interpretation is appropriate?",
     "o": [
-      "Prostatic urethral lift",
-      "Bipolar prostate resection",
-      "Transurethral incision",
-      "Holmium laser enucleation"
+      "Further evaluation is warranted",
+      "The pretreatment level remains decisive",
+      "The initial decline remains reassuring",
+      "Age favors ending surveillance"
     ],
     "c": 0,
     "accepted": [
       0
     ],
     "t": "Hazzard",
-    "explanation": "**A prostatic urethral lift can preserve ejaculation and can be performed under local anesthesia. A gland below 70 mL without a middle lobe fits the recommended anatomy.**\n\n**A. Prostatic urethral lift.** The 46 mL gland is below 70 mL and lacks a middle lobe. Discuss less symptom relief and a greater likelihood of retreatment than after resection.\n**B. Bipolar prostate resection.** Resection can improve flow more than a lift, but retrograde ejaculation is a recognized trade-off and regional or general anesthesia is usual.\n**C. Transurethral incision.** Local anesthesia is feasible, but incision usually suits a gland below 30 mL. His gland measures 46 mL.\n**D. Holmium laser enucleation.** Laser enucleation can relieve obstruction, but retrograde ejaculation remains a concern given this patient's priorities.\n\nTrap: Transurethral incision offers local anesthesia, but the 46 mL volume exceeds its usual range below 30 mL.\n\nReference · Hazzard 8e, Ch. 38, pp. 568, 569, 570 and EAU non-neurogenic male lower urinary tract symptoms guideline 2026, section 5.3.5.a.",
-    "ref": "Hazzard 8e, Ch. 38, pp. 568, 569, 570 and EAU non-neurogenic male lower urinary tract symptoms guideline 2026, section 5.3.5.a",
+    "explanation": "**Finasteride lowers prostate-specific antigen, so establish a new baseline after 6 months. A confirmed rise warrants evaluation if detecting cancer would alter management.**\n\n**A. Further evaluation is warranted.** Both recent values exceed the treated baseline of 1.6 ng/mL and a diagnosis would affect his care.\n**B. The pretreatment level remains decisive.** Waiting for a return to 3.2 ng/mL overlooks the new baseline established on treatment.\n**C. The initial decline remains reassuring.** The initial fall fits the expected medication effect but does not negate the later confirmed increase.\n**D. Age favors ending surveillance.** Age alone does not settle the decision when life expectancy exceeds 10 years and diagnosis would change management.\n\nTrap: Waiting for the pretreatment level can delay investigation because the relevant comparison is with the lower value established on finasteride.\n\nReference · Hazzard 8e, Ch. 38, p. 567 and European Association of Urology, Non-neurogenic Male Lower Urinary Tract Symptoms 2026, section 6.2.",
+    "ref": "Hazzard 8e, Ch. 38, p. 567 and European Association of Urology, Non-neurogenic Male Lower Urinary Tract Symptoms 2026, section 6.2",
     "images": [],
     "topic": 50,
     "law": false,
@@ -57020,46 +57020,46 @@
     "chapterTitle": "BENIGN PROSTATE DISORDERS",
     "sourceType": "Hazzard practice",
     "sourceChecked": {
-      "source": "Hazzard 8e and EAU non-neurogenic male lower urinary tract symptoms guideline 2026",
-      "locator": "Ch. 38, pp. 568, 569, 570 and EAU non-neurogenic male lower urinary tract symptoms guideline 2026, section 5.3.5.a",
+      "source": "Hazzard 8e and European Association of Urology",
+      "locator": "Ch. 38, p. 567 and European Association of Urology, Non-neurogenic Male Lower Urinary Tract Symptoms 2026, section 6.2",
       "outcome": "VERIFIED",
-      "release": "practice-cover-13",
       "route": "practice-cover",
-      "changedAt": "2026-12-15T23:07:07+00:00"
+      "release": "practice-cover-13",
+      "changedAt": "2026-12-15T23:26:56+00:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Prostatic urethral lift.** The 46 mL gland is below 70 mL and lacks a middle lobe. Discuss less symptom relief and a greater likelihood of retreatment than after resection."
+          "body": ". Further evaluation is warranted.** Both recent values exceed the treated baseline of 1.6 ng/mL and a diagnosis would affect his care."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Bipolar prostate resection.** Resection can improve flow more than a lift, but retrograde ejaculation is a recognized trade-off and regional or general anesthesia is usual."
+          "body": ". The pretreatment level remains decisive.** Waiting for a return to 3.2 ng/mL overlooks the new baseline established on treatment."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Transurethral incision.** Local anesthesia is feasible, but incision usually suits a gland below 30 mL. His gland measures 46 mL."
+          "body": ". The initial decline remains reassuring.** The initial fall fits the expected medication effect but does not negate the later confirmed increase."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Holmium laser enucleation.** Laser enucleation can relieve obstruction, but retrograde ejaculation remains a concern given this patient's priorities."
+          "body": ". Age favors ending surveillance.** Age alone does not settle the decision when life expectancy exceeds 10 years and diagnosis would change management."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**A prostatic urethral lift can preserve ejaculation and can be performed under local anesthesia. A gland below 70 mL without a middle lobe fits the recommended anatomy.**\n"
+        "text": "**Finasteride lowers prostate-specific antigen, so establish a new baseline after 6 months. A confirmed rise warrants evaluation if detecting cancer would alter management.**\n"
       },
       {
         "options": [
@@ -57082,7 +57082,7 @@
         ]
       },
       {
-        "text": "\nTrap: Transurethral incision offers local anesthesia, but the 46 mL volume exceeds its usual range below 30 mL.\n\nReference · Hazzard 8e, Ch. 38, pp. 568, 569, 570 and EAU non-neurogenic male lower urinary tract symptoms guideline 2026, section 5.3.5.a."
+        "text": "\nTrap: Waiting for the pretreatment level can delay investigation because the relevant comparison is with the lower value established on finasteride.\n\nReference · Hazzard 8e, Ch. 38, p. 567 and European Association of Urology, Non-neurogenic Male Lower Urinary Tract Symptoms 2026, section 6.2."
       }
     ],
     "content_changed": true
@@ -166552,20 +166552,20 @@
     "id": "mcq-8ef998b3c87a0ca6df11d3e1",
     "sourceIndex": 1952,
     "kind": "practice",
-    "q": "A 77-year-old with diabetes has poor flow despite medical therapy. Repeated peak flow is 8 mL/s on voids over 200 mL, with residuals near 180 mL. Before surgery, the clinician needs to distinguish obstruction from weak detrusor contraction. Which test directly separates them?",
+    "q": "A 77-year-old man taking tamsulosin has improved flow but still leaks before reaching the toilet after sudden urges. Urinalysis is normal. Residual urine after two representative voids measures 185 and 195 mL. He requests solifenacin. Which prescribing decision is appropriate?",
     "o": [
-      "Pressure-flow assessment",
-      "Repeat free uroflowmetry",
-      "Cystoscopy of the outlet",
-      "Filling cystometry alone"
+      "Defer solifenacin and review emptying",
+      "Add a low initial dose of solifenacin",
+      "Start solifenacin and monitor closely",
+      "Replace tamsulosin with solifenacin"
     ],
     "c": 0,
     "accepted": [
       0
     ],
     "t": "Hazzard",
-    "explanation": "**Low flow can reflect either increased outlet resistance or poor bladder contraction. Simultaneous pressure and flow measurements during voiding distinguish these mechanisms.**\n\n**A. Pressure-flow assessment.** High detrusor pressure with low flow favors obstruction. Low detrusor pressure with low flow instead suggests impaired contraction.\n**B. Repeat free uroflowmetry.** Voids over 200 mL exceed the preferred 150 mL minimum, but free flow alone cannot show how much pressure the bladder generates.\n**C. Cystoscopy of the outlet.** Endoscopy can identify structural disease but does not measure the pressure-flow relationship needed to establish functional obstruction.\n**D. Filling cystometry alone.** Filling measurements assess storage and compliance. They do not establish the pressure needed to produce flow during voiding.\n\nTrap: Filling cystometry records pressure, but the decisive information is pressure relative to flow while the bladder empties.\n\nReference · Hazzard 8e, Ch. 38, pp. 562, 563 and EAU non-neurogenic male lower urinary tract symptoms guideline 2026, sections 4.9 and 4.12.1.",
-    "ref": "Hazzard 8e, Ch. 38, pp. 562, 563 and EAU non-neurogenic male lower urinary tract symptoms guideline 2026, sections 4.9 and 4.12.1",
+    "explanation": "**Avoid adding an antimuscarinic when postvoid residual exceeds 150 mL. Persistent urgency leakage can coexist with impaired emptying despite improved flow.**\n\n**A. Defer solifenacin and review emptying.** Both residuals exceed 150 mL. Antimuscarinics can further impair bladder emptying.\n**B. Add a low initial dose of solifenacin.** The residual exceeds 150 mL even before treatment and a lower starting dose does not remove that concern.\n**C. Start solifenacin and monitor closely.** Monitoring is useful during combination treatment but does not overcome an already elevated baseline residual.\n**D. Replace tamsulosin with solifenacin.** The same caution above 150 mL also applies to antimuscarinic monotherapy.\n\nTrap: Starting solifenacin and monitoring closely sounds protective, but his residual already exceeds the 150 mL limit for the combination.\n\nReference · Hazzard 8e, Ch. 38, pp. 562, 567 and European Association of Urology, Non-neurogenic Male Lower Urinary Tract Symptoms 2026, sections 5.2.3 and 5.2.7.b.",
+    "ref": "Hazzard 8e, Ch. 38, pp. 562, 567 and European Association of Urology, Non-neurogenic Male Lower Urinary Tract Symptoms 2026, sections 5.2.3 and 5.2.7.b",
     "images": [],
     "topic": 11,
     "law": false,
@@ -166573,46 +166573,46 @@
     "chapterTitle": "BENIGN PROSTATE DISORDERS",
     "sourceType": "Hazzard practice",
     "sourceChecked": {
-      "source": "Hazzard 8e and EAU non-neurogenic male lower urinary tract symptoms guideline 2026",
-      "locator": "Ch. 38, pp. 562, 563 and EAU non-neurogenic male lower urinary tract symptoms guideline 2026, sections 4.9 and 4.12.1",
+      "source": "Hazzard 8e and European Association of Urology",
+      "locator": "Ch. 38, pp. 562, 567 and European Association of Urology, Non-neurogenic Male Lower Urinary Tract Symptoms 2026, sections 5.2.3 and 5.2.7.b",
       "outcome": "VERIFIED",
-      "release": "practice-cover-13",
       "route": "practice-cover",
-      "changedAt": "2026-12-15T23:07:07+00:00"
+      "release": "practice-cover-13",
+      "changedAt": "2026-12-15T23:26:56+00:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Pressure-flow assessment.** High detrusor pressure with low flow favors obstruction. Low detrusor pressure with low flow instead suggests impaired contraction."
+          "body": ". Defer solifenacin and review emptying.** Both residuals exceed 150 mL. Antimuscarinics can further impair bladder emptying."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Repeat free uroflowmetry.** Voids over 200 mL exceed the preferred 150 mL minimum, but free flow alone cannot show how much pressure the bladder generates."
+          "body": ". Add a low initial dose of solifenacin.** The residual exceeds 150 mL even before treatment and a lower starting dose does not remove that concern."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Cystoscopy of the outlet.** Endoscopy can identify structural disease but does not measure the pressure-flow relationship needed to establish functional obstruction."
+          "body": ". Start solifenacin and monitor closely.** Monitoring is useful during combination treatment but does not overcome an already elevated baseline residual."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Filling cystometry alone.** Filling measurements assess storage and compliance. They do not establish the pressure needed to produce flow during voiding."
+          "body": ". Replace tamsulosin with solifenacin.** The same caution above 150 mL also applies to antimuscarinic monotherapy."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Low flow can reflect either increased outlet resistance or poor bladder contraction. Simultaneous pressure and flow measurements during voiding distinguish these mechanisms.**\n"
+        "text": "**Avoid adding an antimuscarinic when postvoid residual exceeds 150 mL. Persistent urgency leakage can coexist with impaired emptying despite improved flow.**\n"
       },
       {
         "options": [
@@ -166635,7 +166635,7 @@
         ]
       },
       {
-        "text": "\nTrap: Filling cystometry records pressure, but the decisive information is pressure relative to flow while the bladder empties.\n\nReference · Hazzard 8e, Ch. 38, pp. 562, 563 and EAU non-neurogenic male lower urinary tract symptoms guideline 2026, sections 4.9 and 4.12.1."
+        "text": "\nTrap: Starting solifenacin and monitoring closely sounds protective, but his residual already exceeds the 150 mL limit for the combination.\n\nReference · Hazzard 8e, Ch. 38, pp. 562, 567 and European Association of Urology, Non-neurogenic Male Lower Urinary Tract Symptoms 2026, sections 5.2.3 and 5.2.7.b."
       }
     ],
     "content_changed": true
@@ -534160,20 +534160,20 @@
     "id": "mcq-b929b3d7a73967a0c1a1d05c",
     "sourceIndex": 7596,
     "kind": "practice",
-    "q": "A 69-year-old remains continent after a synthetic midurethral sling for stress leakage. Examination reveals one flat 0.2 cm² area of exposed vaginal mesh. She has no pain or infection. Which advice should guide management?",
+    "q": "A 69-year-old develops urgency leakage and a weak intermittent stream after previously successful continence surgery. She now strains to void. Urinalysis is normal and the residual is 70 mL. What should her primary physician arrange?",
     "o": [
-      "A trial of local estrogen is reasonable",
-      "Complete removal best preserves continence",
-      "The exposed area warrants surgery by size",
-      "Partial removal minimizes future extrusion"
+      "Refer for urologic assessment",
+      "Start urgency medication alone",
+      "Refer if the residual reaches 200 mL",
+      "Review after bladder training"
     ],
     "c": 0,
     "accepted": [
       0
     ],
     "t": "Hazzard",
-    "explanation": "**For a single vaginal exposure smaller than 1 cm², discuss topical estrogen cream. If she chooses this treatment, reassess within 3 months.**\n\n**A. A trial of local estrogen is reasonable.** A single 0.2 cm² exposure is below the 1 cm² threshold for considering removal on size alone.\n**B. Complete removal best preserves continence.** Removing the entire vaginal portion carries a higher risk of recurrent stress leakage than partial removal.\n**C. The exposed area warrants surgery by size.** Size alone favors considering removal at 1 cm² or more, whereas this area measures 0.2 cm².\n**D. Partial removal minimizes future extrusion.** Partial removal carries a higher rate of subsequent extrusion, even though it better preserves continence.\n\nTrap: Complete removal may limit future extrusion, but it carries a greater risk of recurrent stress incontinence than partial removal.\n\nReference · Hazzard 8e, Ch. 47, p. 714 and NICE NG123, recommendations 1.11.3 to 1.11.7.",
-    "ref": "Hazzard 8e, Ch. 47, p. 714 and NICE NG123, recommendations 1.11.3 to 1.11.7",
+    "explanation": "**New voiding difficulty after continence surgery warrants specialist assessment even with a modest residual. An outlet complication can present with urgency.**\n\n**A. Refer for urologic assessment.** Previous continence surgery and new straining both support investigation for an underlying outlet problem.\n**B. Start urgency medication alone.** Treating urgency in isolation can miss impaired emptying related to the prior operation.\n**C. Refer if the residual reaches 200 mL.** A residual of 200 mL is a separate referral criterion. The history already supplies an indication.\n**D. Review after bladder training.** Training may help uncomplicated urgency but should not delay evaluation of postoperative voiding difficulty.\n\nTrap: Waiting until the residual reaches 200 mL overlooks the importance of new straining after previous continence surgery.\n\nReference · Hazzard 8e, Ch. 47, pp. 705, 708 and NICE NG123, recommendation 1.3.20 and AUA/SUFU Idiopathic Overactive Bladder guideline 2024, p. 16.",
+    "ref": "Hazzard 8e, Ch. 47, pp. 705, 708 and NICE NG123, recommendation 1.3.20 and AUA/SUFU Idiopathic Overactive Bladder guideline 2024, p. 16",
     "images": [],
     "topic": 11,
     "law": false,
@@ -534182,7 +534182,7 @@
     "sourceType": "Hazzard practice",
     "sourceChecked": {
       "source": "Hazzard 8e and NICE NG123",
-      "locator": "Ch. 47, p. 714 and NICE NG123, recommendations 1.11.3 to 1.11.7",
+      "locator": "Ch. 47, pp. 705, 708 and NICE NG123, recommendation 1.3.20 and AUA/SUFU Idiopathic Overactive Bladder guideline 2024, p. 16",
       "outcome": "VERIFIED"
     },
     "optionRationales": [
@@ -534190,34 +534190,34 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". A trial of local estrogen is reasonable.** A single 0.2 cm² exposure is below the 1 cm² threshold for considering removal on size alone."
+          "body": ". Refer for urologic assessment.** Previous continence surgery and new straining both support investigation for an underlying outlet problem."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Complete removal best preserves continence.** Removing the entire vaginal portion carries a higher risk of recurrent stress leakage than partial removal."
+          "body": ". Start urgency medication alone.** Treating urgency in isolation can miss impaired emptying related to the prior operation."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". The exposed area warrants surgery by size.** Size alone favors considering removal at 1 cm² or more, whereas this area measures 0.2 cm²."
+          "body": ". Refer if the residual reaches 200 mL.** A residual of 200 mL is a separate referral criterion. The history already supplies an indication."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Partial removal minimizes future extrusion.** Partial removal carries a higher rate of subsequent extrusion, even though it better preserves continence."
+          "body": ". Review after bladder training.** Training may help uncomplicated urgency but should not delay evaluation of postoperative voiding difficulty."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**For a single vaginal exposure smaller than 1 cm², discuss topical estrogen cream. If she chooses this treatment, reassess within 3 months.**\n"
+        "text": "**New voiding difficulty after continence surgery warrants specialist assessment even with a modest residual. An outlet complication can present with urgency.**\n"
       },
       {
         "options": [
@@ -534240,7 +534240,7 @@
         ]
       },
       {
-        "text": "\nTrap: Complete removal may limit future extrusion, but it carries a greater risk of recurrent stress incontinence than partial removal.\n\nReference · Hazzard 8e, Ch. 47, p. 714 and NICE NG123, recommendations 1.11.3 to 1.11.7."
+        "text": "\nTrap: Waiting until the residual reaches 200 mL overlooks the importance of new straining after previous continence surgery.\n\nReference · Hazzard 8e, Ch. 47, pp. 705, 708 and NICE NG123, recommendation 1.3.20 and AUA/SUFU Idiopathic Overactive Bladder guideline 2024, p. 16."
       }
     ]
   },
@@ -534776,20 +534776,20 @@
     "id": "mcq-7674096b2cdddec3b3ef7909",
     "sourceIndex": 7603,
     "kind": "practice",
-    "q": "A 78-year-old with documented stress leakage and normal emptying remains bothered after 5 months of supervised exercises. She declines a sling and colposuspension but would accept an outpatient injection. Which counseling point applies to urethral bulking?",
+    "q": "A 78-year-old with diabetic gastroparesis remains bothered by urgency leakage despite supervised bladder training. Early satiety and vomiting persist. Blood pressure is controlled and emptying is satisfactory. Which oral treatment best avoids aggravating her gastrointestinal symptoms?",
     "o": [
-      "Repeat treatment may be needed",
-      "Benefit generally matches a sling",
-      "Benefit is permanent once achieved",
-      "A failed sling is required first"
+      "Mirabegron",
+      "Trospium",
+      "Solifenacin",
+      "Duloxetine"
     ],
     "c": 0,
     "accepted": [
       0
     ],
     "t": "Hazzard",
-    "explanation": "**Bulking is an option when other operations are unacceptable. Benefit can wane and repeat injections may be needed.**\n\n**A. Repeat treatment may be needed.** Further treatment may be needed to obtain adequate urethral closure or restore waning benefit.\n**B. Benefit generally matches a sling.** Available evidence suggests lower effectiveness than standard stress incontinence operations, including a sling.\n**C. Benefit is permanent once achieved.** Symptom relief can wear off over time even after a good initial response.\n**D. A failed sling is required first.** Declining other procedures is enough to consider bulking without a previous operation.\n\nTrap: Permanent benefit should not be promised because an initially effective treatment can wear off.\n\nReference · Hazzard 8e, Ch. 47, pp. 709, 714 and NICE NG123, recommendations 1.5.2 and 1.5.3.",
-    "ref": "Hazzard 8e, Ch. 47, pp. 709, 714 and NICE NG123, recommendations 1.5.2 and 1.5.3",
+    "explanation": "**Mirabegron offers an alternative when impaired gastric emptying makes antimuscarinic therapy hazardous. Monitor blood pressure during treatment.**\n\n**A. Mirabegron.** This beta-3 agonist avoids the antimuscarinic effect on gastrointestinal motility while treating urgency.\n**B. Trospium.** Trospium has relatively low penetration into the brain. It still warrants caution in patients with impaired gastric emptying.\n**C. Solifenacin.** Solifenacin is an antimuscarinic and can further impair gastric motility in someone with symptomatic gastroparesis.\n**D. Duloxetine.** This drug can have a role in selected patients with stress leakage, whereas she has persistent urgency.\n\nTrap: Trospium can look attractive when trying to limit central adverse effects, but gastric dysmotility is the concern here.\n\nReference · Hazzard 8e, Ch. 47, pp. 713, 714 and AUA/SUFU Idiopathic Overactive Bladder guideline 2024, statement 19, p. 27 and NICE NG123, recommendation 1.4.32.",
+    "ref": "Hazzard 8e, Ch. 47, pp. 713, 714 and AUA/SUFU Idiopathic Overactive Bladder guideline 2024, statement 19, p. 27 and NICE NG123, recommendation 1.4.32",
     "images": [],
     "topic": 11,
     "law": false,
@@ -534797,8 +534797,8 @@
     "chapterTitle": "Incontinence",
     "sourceType": "Hazzard practice",
     "sourceChecked": {
-      "source": "Hazzard 8e and NICE NG123",
-      "locator": "Ch. 47, pp. 709, 714 and NICE NG123, recommendations 1.5.2 and 1.5.3",
+      "source": "Hazzard 8e and AUA/SUFU Idiopathic Overactive Bladder guideline 2024",
+      "locator": "Ch. 47, pp. 713, 714 and AUA/SUFU Idiopathic Overactive Bladder guideline 2024, statement 19, p. 27 and NICE NG123, recommendation 1.4.32",
       "outcome": "VERIFIED"
     },
     "optionRationales": [
@@ -534806,34 +534806,34 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Repeat treatment may be needed.** Further treatment may be needed to obtain adequate urethral closure or restore waning benefit."
+          "body": ". Mirabegron.** This beta-3 agonist avoids the antimuscarinic effect on gastrointestinal motility while treating urgency."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Benefit generally matches a sling.** Available evidence suggests lower effectiveness than standard stress incontinence operations, including a sling."
+          "body": ". Trospium.** Trospium has relatively low penetration into the brain. It still warrants caution in patients with impaired gastric emptying."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Benefit is permanent once achieved.** Symptom relief can wear off over time even after a good initial response."
+          "body": ". Solifenacin.** Solifenacin is an antimuscarinic and can further impair gastric motility in someone with symptomatic gastroparesis."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". A failed sling is required first.** Declining other procedures is enough to consider bulking without a previous operation."
+          "body": ". Duloxetine.** This drug can have a role in selected patients with stress leakage, whereas she has persistent urgency."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Bulking is an option when other operations are unacceptable. Benefit can wane and repeat injections may be needed.**\n"
+        "text": "**Mirabegron offers an alternative when impaired gastric emptying makes antimuscarinic therapy hazardous. Monitor blood pressure during treatment.**\n"
       },
       {
         "options": [
@@ -534856,7 +534856,7 @@
         ]
       },
       {
-        "text": "\nTrap: Permanent benefit should not be promised because an initially effective treatment can wear off.\n\nReference · Hazzard 8e, Ch. 47, pp. 709, 714 and NICE NG123, recommendations 1.5.2 and 1.5.3."
+        "text": "\nTrap: Trospium can look attractive when trying to limit central adverse effects, but gastric dysmotility is the concern here.\n\nReference · Hazzard 8e, Ch. 47, pp. 713, 714 and AUA/SUFU Idiopathic Overactive Bladder guideline 2024, statement 19, p. 27 and NICE NG123, recommendation 1.4.32."
       }
     ]
   },
@@ -535040,20 +535040,20 @@
     "id": "mcq-453f4446cf8810d40ba4d8dc",
     "sourceIndex": 7606,
     "kind": "practice",
-    "q": "A 71-year-old remains bothered by pure exertional leakage after supervised pelvic floor training. Coughing reproduces leakage immediately. Examination shows good pelvic support, voiding is easy and the residual is 35 mL. She is considering her first continence operation. Which preoperative plan is appropriate?",
+    "q": "A 71-year-old previously managed continence independently. After admission with shock she needed a catheter for output monitoring. She is now stable and mobile. Before discharge the team worries that removing it abruptly might cause leakage. Which approach best supports recovery?",
     "o": [
-      "Confirm the diagnosis by cystoscopy",
-      "Proceed with surgical counseling",
-      "Request routine pelvic imaging",
-      "Obtain multichannel cystometry first"
+      "Keep it until discharge for dryness",
+      "Remove it and schedule toileting",
+      "Give preventive antibiotics first",
+      "Clamp it before removal to retrain"
     ],
     "c": 1,
     "accepted": [
       1
     ],
     "t": "Hazzard",
-    "explanation": "**Her history and examination demonstrate uncomplicated stress incontinence. Routine multichannel cystometry adds little before primary surgery when voiding is normal.**\n\n**A. Confirm the diagnosis by cystoscopy.** Cystoscopy is unnecessary for the initial evaluation of isolated urinary leakage without another indication.\n**B. Proceed with surgical counseling.** She has demonstrated stress leakage and lacks a complicating feature requiring preoperative cystometry.\n**C. Request routine pelvic imaging.** Routine imaging is unnecessary for uncomplicated stress leakage and her residual is already known.\n**D. Obtain multichannel cystometry first.** Unclear symptoms, voiding difficulty, prolapse or previous continence surgery would change that decision.\n\nTrap: Multichannel cystometry becomes important before surgery in complex cases, but persistent symptoms despite training alone do not establish that need.\n\nReference · Hazzard 8e, Ch. 47, p. 714 and NICE NG123, recommendations 1.3.15 to 1.3.19.",
-    "ref": "Hazzard 8e, Ch. 47, p. 714 and NICE NG123, recommendations 1.3.15 to 1.3.19",
+    "explanation": "**Remove the catheter once monitoring is unnecessary. Bladder retraining can begin with scheduled toileting without preliminary catheter clamping.**\n\n**A. Keep it until discharge for dryness.** Continence concerns alone do not justify prolonging invasive drainage after recovery from shock.\n**B. Remove it and schedule toileting.** Planned trips to the toilet can start after removal while staff assess voiding and continence.\n**C. Give preventive antibiotics first.** Routine prophylaxis is unwarranted in a stable patient whose catheter was used for monitoring.\n**D. Clamp it before removal to retrain.** Clamping is unnecessary before removal and delays the opportunity to assess natural voiding.\n\nTrap: Clamping before removal sounds like training, but recovery can begin with scheduled visits to the toilet after removal.\n\nReference · Hazzard 8e, Ch. 47, pp. 710, 711 and Centers for Disease Control and Prevention, catheter-associated urinary tract infection prevention recommendations I.A, III.F and III.K.",
+    "ref": "Hazzard 8e, Ch. 47, pp. 710, 711 and Centers for Disease Control and Prevention, catheter-associated urinary tract infection prevention recommendations I.A, III.F and III.K",
     "images": [],
     "topic": 11,
     "law": false,
@@ -535061,8 +535061,8 @@
     "chapterTitle": "Incontinence",
     "sourceType": "Hazzard practice",
     "sourceChecked": {
-      "source": "Hazzard 8e and NICE NG123",
-      "locator": "Ch. 47, p. 714 and NICE NG123, recommendations 1.3.15 to 1.3.19",
+      "source": "Hazzard 8e and Centers for Disease Control and Prevention",
+      "locator": "Ch. 47, pp. 710, 711 and Centers for Disease Control and Prevention, catheter-associated urinary tract infection prevention recommendations I.A, III.F and III.K",
       "outcome": "VERIFIED"
     },
     "optionRationales": [
@@ -535070,34 +535070,34 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Confirm the diagnosis by cystoscopy.** Cystoscopy is unnecessary for the initial evaluation of isolated urinary leakage without another indication."
+          "body": ". Keep it until discharge for dryness.** Continence concerns alone do not justify prolonging invasive drainage after recovery from shock."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Proceed with surgical counseling.** She has demonstrated stress leakage and lacks a complicating feature requiring preoperative cystometry."
+          "body": ". Remove it and schedule toileting.** Planned trips to the toilet can start after removal while staff assess voiding and continence."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Request routine pelvic imaging.** Routine imaging is unnecessary for uncomplicated stress leakage and her residual is already known."
+          "body": ". Give preventive antibiotics first.** Routine prophylaxis is unwarranted in a stable patient whose catheter was used for monitoring."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Obtain multichannel cystometry first.** Unclear symptoms, voiding difficulty, prolapse or previous continence surgery would change that decision."
+          "body": ". Clamp it before removal to retrain.** Clamping is unnecessary before removal and delays the opportunity to assess natural voiding."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Her history and examination demonstrate uncomplicated stress incontinence. Routine multichannel cystometry adds little before primary surgery when voiding is normal.**\n"
+        "text": "**Remove the catheter once monitoring is unnecessary. Bladder retraining can begin with scheduled toileting without preliminary catheter clamping.**\n"
       },
       {
         "options": [
@@ -535120,7 +535120,7 @@
         ]
       },
       {
-        "text": "\nTrap: Multichannel cystometry becomes important before surgery in complex cases, but persistent symptoms despite training alone do not establish that need.\n\nReference · Hazzard 8e, Ch. 47, p. 714 and NICE NG123, recommendations 1.3.15 to 1.3.19."
+        "text": "\nTrap: Clamping before removal sounds like training, but recovery can begin with scheduled visits to the toilet after removal.\n\nReference · Hazzard 8e, Ch. 47, pp. 710, 711 and Centers for Disease Control and Prevention, catheter-associated urinary tract infection prevention recommendations I.A, III.F and III.K."
       }
     ]
   },
@@ -535392,20 +535392,20 @@
     "id": "mcq-705371c5b3b7aaa840e37a50",
     "sourceIndex": 7610,
     "kind": "practice",
-    "q": "A fit 74-year-old has disabling stress leakage despite supervised training. Evaluation supports surgery. She declines synthetic implants and accepts tissue harvest. This would be her first continence procedure. Which option best fits these preferences?",
+    "q": "A 74-year-old taking morning furosemide starts a hypnotic and an evening nutritional drink. She now sleeps through her usual urge and wakes wet. Daytime control is unchanged. Her diary shows unchanged overnight output and she voids easily with a residual of 45 mL. What should be reviewed first?",
     "o": [
-      "Anterior vaginal wall repair",
-      "Artificial urinary sphincter",
-      "Autologous rectus fascial sling",
-      "Retropubic midurethral mesh sling"
+      "The need for a bladder relaxant",
+      "Possible chronic retention",
+      "The dose of the sedative",
+      "Her evening fluid allowance"
     ],
     "c": 2,
     "accepted": [
       2
     ],
     "t": "Hazzard",
-    "explanation": "**An autologous rectus fascial sling uses the patient's own tissue to support urethral closure. It is an established alternative to a synthetic midurethral implant.**\n\n**A. Anterior vaginal wall repair.** Anterior colporrhaphy is not recommended as a primary operation to correct stress leakage.\n**B. Artificial urinary sphincter.** In women this is generally reserved for persistent stress incontinence after previous surgery has failed.\n**C. Autologous rectus fascial sling.** This operation provides sling support without implanting synthetic mesh and can be offered as primary surgery.\n**D. Retropubic midurethral mesh sling.** This is an effective option but entails a permanent synthetic implant that she declines.\n\nTrap: A retropubic midurethral mesh sling addresses urethral support but conflicts with her preference to avoid a permanent synthetic implant.\n\nReference · Hazzard 8e, Ch. 47, pp. 714, 715 and NICE NG123, recommendations 1.5.2, 1.5.7, 1.5.12 and 1.5.14.",
-    "ref": "Hazzard 8e, Ch. 47, pp. 714, 715 and NICE NG123, recommendations 1.5.2, 1.5.7, 1.5.12 and 1.5.14",
+    "explanation": "**Sedating drugs can interfere with waking and toileting or reduce urethral resistance. The timing points to a reversible medication effect.**\n\n**A. The need for a bladder relaxant.** A new pattern limited to sleep after starting sedation merits medication review before assuming bladder overactivity.\n**B. Possible chronic retention.** A residual of 45 mL is below 100 mL and makes substantial retention less likely.\n**C. The dose of the sedative.** The onset after starting a hypnotic and difficulty waking favor drug-related loss of continence.\n**D. Her evening fluid allowance.** The diary shows stable night-time output rather than a new increase in urine production.\n\nTrap: Reducing evening fluid intake seems logical for wet nights, but the diary shows unchanged production while her ability to awaken has changed.\n\nReference · Hazzard 8e, Ch. 47, pp. 702, 703, 705, 707 and AUA/SUFU Idiopathic Overactive Bladder guideline 2024, pp. 14–15.",
+    "ref": "Hazzard 8e, Ch. 47, pp. 702, 703, 705, 707 and AUA/SUFU Idiopathic Overactive Bladder guideline 2024, pp. 14–15",
     "images": [],
     "topic": 11,
     "law": false,
@@ -535413,8 +535413,8 @@
     "chapterTitle": "Incontinence",
     "sourceType": "Hazzard practice",
     "sourceChecked": {
-      "source": "Hazzard 8e and NICE NG123",
-      "locator": "Ch. 47, pp. 714, 715 and NICE NG123, recommendations 1.5.2, 1.5.7, 1.5.12 and 1.5.14",
+      "source": "Hazzard 8e and AUA/SUFU Idiopathic Overactive Bladder guideline 2024",
+      "locator": "Ch. 47, pp. 702, 703, 705, 707 and AUA/SUFU Idiopathic Overactive Bladder guideline 2024, pp. 14–15",
       "outcome": "VERIFIED"
     },
     "optionRationales": [
@@ -535422,34 +535422,34 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Anterior vaginal wall repair.** Anterior colporrhaphy is not recommended as a primary operation to correct stress leakage."
+          "body": ". The need for a bladder relaxant.** A new pattern limited to sleep after starting sedation merits medication review before assuming bladder overactivity."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Artificial urinary sphincter.** In women this is generally reserved for persistent stress incontinence after previous surgery has failed."
+          "body": ". Possible chronic retention.** A residual of 45 mL is below 100 mL and makes substantial retention less likely."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Autologous rectus fascial sling.** This operation provides sling support without implanting synthetic mesh and can be offered as primary surgery."
+          "body": ". The dose of the sedative.** The onset after starting a hypnotic and difficulty waking favor drug-related loss of continence."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Retropubic midurethral mesh sling.** This is an effective option but entails a permanent synthetic implant that she declines."
+          "body": ". Her evening fluid allowance.** The diary shows stable night-time output rather than a new increase in urine production."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**An autologous rectus fascial sling uses the patient's own tissue to support urethral closure. It is an established alternative to a synthetic midurethral implant.**\n"
+        "text": "**Sedating drugs can interfere with waking and toileting or reduce urethral resistance. The timing points to a reversible medication effect.**\n"
       },
       {
         "options": [
@@ -535472,7 +535472,7 @@
         ]
       },
       {
-        "text": "\nTrap: A retropubic midurethral mesh sling addresses urethral support but conflicts with her preference to avoid a permanent synthetic implant.\n\nReference · Hazzard 8e, Ch. 47, pp. 714, 715 and NICE NG123, recommendations 1.5.2, 1.5.7, 1.5.12 and 1.5.14."
+        "text": "\nTrap: Reducing evening fluid intake seems logical for wet nights, but the diary shows unchanged production while her ability to awaken has changed.\n\nReference · Hazzard 8e, Ch. 47, pp. 702, 703, 705, 707 and AUA/SUFU Idiopathic Overactive Bladder guideline 2024, pp. 14–15."
       }
     ]
   },
