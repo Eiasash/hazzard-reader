@@ -191,11 +191,13 @@ _INSPECT = r"""([view, retiredLabels]) => {
     }
   }
   if (view === 'Progress' && !split) {
-    check(all('#weak-spots').length === 1 && !all('#stats-weak').length, 'ROUTES one topic list in Progress');
+    check(all('#questions').length === 1 && !all('#weak-spots,#saved,#stats-weak').length &&
+          all('#questions [data-filter-list]').map(e => e.dataset.filterList).join() === 'saved,weak',
+          'ROUTES one questions panel with the Saved and Weak spots filters in Progress');
     if (!separate) {
-      const parts = all('#statsViewport :is(#weak-spots,#saved,#questions)');
-      check(parts.map(e => e.id).join() === 'weak-spots,saved,questions',
-            'ROUTES one ordered list of weak spots, saved and all questions');
+      const parts = all('#statsViewport :is(#stats-overview,#questions,#stats-reading)');
+      check(parts.map(e => e.id).join() === 'stats-overview,questions,stats-reading',
+            'ROUTES progress card, then the one questions panel, then reading');
       const tests = all('#statsViewport a[href*="chapter=mock"]').filter(visible);
       check(tests.length === 2 && tests.filter(a => new URL(a.href).searchParams.has('simulation')).length === 1 &&
             tests.some(a => new URL(a.href).searchParams.has('n')), 'ROUTES one timed test and one full paper entry');
@@ -315,7 +317,7 @@ def _views(page, size):
     if not page.evaluate("""card => HazzardRelease.version === 'v781' ||
             card === document.querySelector('#statsViewport .home-progress-card')""", shared):
         faults.append(f"ROUTES Home and Progress must reuse the same score card ({size})")
-    visit("Saved", "?chapter=bank#changed", ".practice-empty")
+    visit("Saved", "?chapter=bank#changed", "#questions [data-filter-list=saved][aria-pressed=true]")
     if page.evaluate("location.hash") != "#saved":
         faults.append("ROUTES legacy changed route must resolve to Saved")
     visit("Chapters", "?tab=chapters", "#chapterRows .chapter-name")
