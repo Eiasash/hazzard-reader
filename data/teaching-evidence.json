@@ -28808,8 +28808,8 @@
       "change": "442a40fd9fb62b32f338ef97df8c2ba571aa3360c38e27afccaaf6c848aafc3a"
     },
     "study/51s": {
-      "issue": "numbers-n3#56/57/58/59/60/61/62/63/64/65/66/r2fix/r2fix/r2fix",
-      "change": "c752df721b0a8906db03c24c262e5853af0b931323ba1f0804a5c9a468aa090a"
+      "issue": "numbers-n3#56/57/58/59/60/61/62/63/64/65/66",
+      "change": "0a2bc4464766279924389beb4d1e8d3968bcf62994106358bfa66347e586590f"
     },
     "study/54s": {
       "issue": "r2-pg4#56/r2-pg4#57/r2-pg4#58/r3-mem#4",
@@ -28860,7 +28860,7 @@
       "change": "f3073b57c94f6b291630724b39d91f69d897f0bd948362c83999102b73233094"
     },
     "study/99s": {
-      "issue": "r2-pg2#11/15/24/r3-cram#0",
+      "issue": "r3-cram#0",
       "change": "bd761646114eedb4d74ee64b77ad9c1962cf2394c5b6f929a356f91649a3d5f4"
     },
     "study/H102s": {
@@ -29663,10 +29663,6 @@
       "change": "5595cbc72495d83896d293eb0b6e66f96744f8fd580a9a39c38cf0f6509db5d1",
       "issue": "r2-pg2#50/51"
     },
-    "flashcard/ch99-study-recall-7": {
-      "change": "ebabae3f1f17ae2453e674b89b575dfd10b3b8411e12f6c4e65e9275e0d8c10c",
-      "issue": "r2-pg2#26"
-    },
     "study/56s": {
       "change": "7f856b1daf8f36bf5a1fa62e9d7f94b421b2565f258989dd4754750ff0dd52a3",
       "issue": "r2-pg2#80/81"
@@ -29699,10 +29695,6 @@
       "change": "306fdc4a5f492f8dd2ef469830db19efc7a16e749206678962800ba414e87732",
       "issue": "r2-pg4#44"
     },
-    "flashcard/ch49-study-recall-15": {
-      "change": "416d2f0679359071a275da41d224efdadde643a7945ceb0d27f12d10c5915ca8",
-      "issue": "r2-pg4#45"
-    },
     "flashcard/ch49-study-recall-5": {
       "change": "413be0dcea59ff81625420e431e37e1203c81e21b3997691c8a6d04cf63e8559",
       "issue": "r2-pg4#43"
@@ -29710,14 +29702,6 @@
     "flashcard/ch53-study-recall-1": {
       "change": "746a0e0a6dbbdfd2ad1b33b6538bab5ba408bbc9f97ca839649f633716c570d5",
       "issue": "r2-pg4#51"
-    },
-    "flashcard/ch53-study-recall-11": {
-      "change": "ac8381ac093e337bd6e0f57ea4e01edfc10ebac630f4f62157faca1180da50dd",
-      "issue": "r2-pg4#53"
-    },
-    "flashcard/ch53-study-recall-4": {
-      "change": "4e048fc7b5dc1476e785d3207e4c2dff1701c0717e8eb6ea62a4f5097f429845",
-      "issue": "r2-pg4#52"
     },
     "flashcard/ch54-study-5": {
       "change": "371f06c2be7bbe940243739bbb66918741a99e1136b8a205b1d7e536383cc037",
@@ -29843,10 +29827,6 @@
       "change": "4af9e7b6260976a713543e5ee6fb864d50e239e783a0962553d42e1cd034cf4f",
       "issue": "r2-pg6#62"
     },
-    "flashcard/ch21-study-15": {
-      "change": "187888da960ff55275cbc0c0a425f74527daba932aef1379b48d40679a904484",
-      "issue": "r2-pg6#89/r2fix3"
-    },
     "flashcard/ch52-study-recall-12": {
       "change": "e1a3840e10b27bd33f3f09deed6355f5c939eec52a40434e5f316d974297846a",
       "issue": "r2-pg6#68"
@@ -29967,18 +29947,6 @@
       "issue": "r2-pg7#58",
       "change": "f7d3dd675b60fff9e2818c759003816c175cef840eaa5f8e280599fb16ce3f85"
     },
-    "flashcard/ch51-study-recall-1": {
-      "issue": "r2-pg7#38/r2fix3",
-      "change": "b306f4d87416ece1e6a8463f145e71c8d814e13052a6ccb2ed0c9a3ffd9ec25c"
-    },
-    "flashcard/ch51-study-recall-14": {
-      "issue": "r2-pg7#42/r2fix2",
-      "change": "e98d20c4cec2effe246382d112a12d7ca2b057d181f00b06a5ec5221e5d6d25b"
-    },
-    "flashcard/ch51-study-recall-5": {
-      "issue": "r2-pg7#40",
-      "change": "5e053c43cd2bb32f3f1cdc7b00cb0d14c60ad8abeac62a06726ccf4d4003c8dd"
-    },
     "flashcard/ch63-study-recall-10": {
       "issue": "r2-pg7#64",
       "change": "102775ecca850673154d9037388646b92a8f5384e80ec63fe86ac21590ffc2d4"
@@ -29990,18 +29958,6 @@
     "flashcard/ch63-study-recall-6": {
       "issue": "r2-pg7#63",
       "change": "e76dffcd5a6c0d0e067a9589543d6c1caa1f38ec78d76f3887ab65b909cdfb8d"
-    },
-    "flashcard/ch87-study-recall-15": {
-      "issue": "r2-pg7#22",
-      "change": "2516ca2be87f9402869876ff14938babce399d6c730f774e2ca4dcb21c0a7b68"
-    },
-    "flashcard/ch87-study-recall-3": {
-      "issue": "r2-pg7#18/r2fix3",
-      "change": "3f8712a08bceda21f2bc07f500ac0bc42615ba3ebd2bafc9899e392cab36515b"
-    },
-    "flashcard/ch87-study-recall-7": {
-      "issue": "r2-pg7#20",
-      "change": "f63197783468cac4ddf8ec826effbb10da4d3253d99e58bc03c8794b25c98fea"
     },
     "study/16s": {
       "issue": "r2-pg7#53/54/55/56/57",
@@ -30034,14 +29990,6 @@
     "flashcard/ch61-study-recall-9": {
       "issue": "r2-pg8#45",
       "change": "6c509e0f6dba0b31adcc79aa15ab073eedb137ae3348dc98145fbc2752633bc8"
-    },
-    "flashcard/ch68-study-recall-14": {
-      "issue": "r2-pg8#36",
-      "change": "f98e883d50f0c3a92bf1860955eef030c752c95e5a44842572e3aea6699caa77"
-    },
-    "flashcard/ch68-study-recall-5": {
-      "issue": "r2-pg8#33",
-      "change": "c7ea65df5563200511650d201a4a4964bc8619db2220bd9590c3c737c64d1be3"
     },
     "flashcard/ch68-study-recall-9": {
       "issue": "r2-pg8#34",
@@ -30082,18 +30030,6 @@
     "flashcard/ch65-study-recall-10": {
       "issue": "r2-pg9#39",
       "change": "5a9113e197809c7da5faed1333e72dcc8483ad1627b3d597964ac4b0b5eee199"
-    },
-    "flashcard/ch65-study-recall-12": {
-      "issue": "r2-pg9#41",
-      "change": "13b3768d4eec6d73ba85081ccb6e6870a97054dbf649616c69da31e6bd4fc09c"
-    },
-    "flashcard/ch65-study-recall-14": {
-      "issue": "r2-pg9#42",
-      "change": "4c7cc81a2a738add13c3e55d79987ff601c6154c0547b734b1da8cf32cf6d2ea"
-    },
-    "flashcard/ch65-study-recall-15": {
-      "issue": "r2-pg9#43",
-      "change": "4ce299a2ae56f449affff056bab1bfa8dd2b98ddfaa02c45febf620585486b2e"
     },
     "flashcard/ch66-study-12": {
       "issue": "r2-pg9#64",
@@ -30155,10 +30091,6 @@
       "issue": "r2-pg1#26",
       "change": "fc6ee3dcf07d18ecb6a7c9b65384a677f408231c06f8f2e2e32fdf96910742c8"
     },
-    "flashcard/ch81-study-recall-16": {
-      "issue": "r2-pg1#73",
-      "change": "dc71c90e3aaaacea3aa580eeb2d1685aa5d067be0226025d9e8447f346fc64f6"
-    },
     "flashcard/ch88-study-recall-10": {
       "issue": "r2-pg1#53/r2fix/r2fix3",
       "change": "54e46a11bb9bf2b18f79374eeacb2c3a2ccefec23e7ac07c2abace362028902b"
@@ -30166,10 +30098,6 @@
     "flashcard/ch88-study-recall-11": {
       "issue": "r2-pg1#54/55",
       "change": "a93633871fba884224c3f650ae45c81f4ec02c8c662db512987debde27fca9fd"
-    },
-    "flashcard/ch88-study-recall-7": {
-      "issue": "r2-pg1#52",
-      "change": "3479ba971b2318577fdab65febe2e1dd894ccd560548842796247e11f5f12c3a"
     },
     "flashcard/ch89-study-recall-11": {
       "issue": "r2-pg1#38",
