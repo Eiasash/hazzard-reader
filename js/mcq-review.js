@@ -170,7 +170,7 @@ window.HazzardReview = (() => {
       if(!idSet.has(id)||!record(a)||!Number.isFinite(a.at)||a.at<0)continue;
       const selected=a.selected===null?null:(Number.isInteger(a.selected)&&a.selected>=0&&a.selected<=(id.startsWith('pq-')?9:4)?a.selected:undefined);
       if(selected===undefined||typeof a.checked!=='boolean'||(a.checked&&selected===null))continue;
-      if(!out[id]||a.at>=out[id].at)out[id]={selected,checked:a.checked,at:a.at};
+      if(!out[id]||a.at>=out[id].at)out[id]={selected,checked:a.checked,at:a.at,...(a.wording!=null?{wording:a.wording}:{})};
     }
     return out;
   }
@@ -235,7 +235,7 @@ window.HazzardReview = (() => {
     const answers=cleanBatchAnswers(ids,saved.answers);
     for(const id of ids){
       if(!answers[id]?.checked&&!remaining.has(id)&&records[id]?.checked){
-        answers[id]={selected:records[id].selected,checked:true,at:records[id].at};
+        answers[id]={...records[id]};
       }
     }
     const allDone=ids.length>0&&ids.every(id=>answers[id]?.checked||!remaining.has(id));
