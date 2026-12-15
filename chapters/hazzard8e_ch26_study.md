@@ -176,7 +176,7 @@ Traffic Ordinance §12B requires reporting patients aged 16 or older to the Medi
 | Continuous oxygen | Chronic driving-impairing condition or sudden-incapacitation risk requiring Medical Institute for Road Safety report | 2026 |
 | Activation request | Enduring power of attorney activation requires filing a request and the attorney-in-fact's signature | 2026 |
 
-<p class="section-sources">Sources: <a href="?chapter=26#p361">Hazzard pp. 361–368</a></p>
+<p class="section-sources">Sources: <a href="?chapter=26#p361">Hazzard pp. 361–368</a>; <a href="?chapter=law#law-marvad-6-2023">Israel MoH Circular 6/2023 &amp; Traffic Ordinance §12B</a>; <a href="?chapter=law#law-mr-10-2006">MoH Circular 10/2006 §9.3.1</a>; <a href="?chapter=law#law-urgent-poa">MoH &amp; Administrator General joint letter (7 Aug 2023) &amp; Legal Capacity and Guardianship Law §32יט</a>; <a href="?chapter=law#law-informed-consent">Patient's Rights Law 1996 §15(3)</a></p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-9976242ecf825d241593f4bd,mcq-b057a2ce63d661c48b469edf,mcq-ecd64ab60c729ac9474151bc,mcq-7425037b62dd263eb00a7790,mcq-892e75ca458f60b67b249129,mcq-2a733ae05cc2358d92d04f65">Asked 6x · 2026, 2025, 2023, 2021</a></p>
 
 ## Israeli context

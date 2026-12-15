@@ -147,7 +147,7 @@
       "gist": "Alzheimer diagnosis"
     },
     "mcq-4022e7f03af5b3eaeb7ba769": {
-      "chapter": "104",
+      "chapter": "11",
       "method": "topic-8e",
       "gist": "Pneumococcal vaccination"
     },
@@ -227,7 +227,7 @@
       "title7": "Cellular and Neurochemical Aspects of the Aging Brain"
     },
     "mcq-4856c7ff9699788b6989204c": {
-      "chapter": "63",
+      "chapter": "61",
       "method": "topic-8e",
       "gist": "Multiple system atrophy"
     },
@@ -279,8 +279,8 @@
       "gist": "Advanced heart failure and LVAD"
     },
     "mcq-0f379d4cc1e8545a79a292fb": {
-      "chapter": "97",
-      "method": "title-8e",
+      "chapter": "39",
+      "method": "topic-8e",
       "gist": "Aging and fluid homeostasis",
       "chapter7": 108,
       "title7": "Aging of the Endocrine System and Selected Endocrine Disorders",
@@ -977,7 +977,7 @@
       "gist": "Respiratory aging"
     },
     "mcq-77b00818873a0ab6f67a6a08": {
-      "chapter": "65",
+      "chapter": "60",
       "method": "topic-8e",
       "gist": "Antidepressants and QT"
     },
@@ -987,7 +987,7 @@
       "gist": "Antipsychotic anticholinergic effects"
     },
     "mcq-5b7cd8474f47b3387f03b012": {
-      "chapter": "65",
+      "chapter": "66",
       "method": "topic-8e",
       "gist": "Complicated grief"
     },
@@ -1195,12 +1195,12 @@
       "gist": "Patients on levodopa with advanced motor complications are considered for duodenal levodop"
     },
     "mcq-f61f4503b91e103bbd6d96d0": {
-      "chapter": "102",
+      "chapter": "51",
       "method": "topic-8e",
       "gist": "A previous vertebral fracture raises the risk of another fracture."
     },
     "mcq-58097bd742d304c155cd4494": {
-      "chapter": "74",
+      "chapter": "79",
       "method": "topic-8e",
       "gist": "ACE inhibitors treat hypertension and improve survival after myocardial infarction."
     },
