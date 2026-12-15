@@ -16302,12 +16302,6 @@
       "sha256": "d522ec65c4b45143f4a782efd934ac946c7f4e68b6b7c2a09aa4c95920afb231",
       "source": "guidelines/PubMed-21205966-Studenski-2011-JAMA-gait-speed-survival-abstract.txt"
     },
-    "study/99s/sentence/3fa5f27d83dc9ddb9e83@3fa5f27d83dc9ddb9e83d6300a526724f876b2fe63b4a85af1a09ef2cd21c5e9": {
-      "firstSix": "Until more evidence is available intake",
-      "locator": "PDF p. 4",
-      "sha256": "c34cc2ced67b389d5b633c2893ec556909a5637bf3c75a374dc1c1bb05c033cc",
-      "source": "guidelines/ESPEN-2022-practical-guideline-clinical-nutrition-hydration-geriatrics-Volkert-ClinNutr.pdf"
-    },
     "study/H18s/row/430235678cc0ca01ef2d@430235678cc0ca01ef2ddb5a4a96d4bc4a0df3119a89945e7dc2c9926a85c013": {
       "firstSix": "TABLE 18-4 Red Flag Symptoms and",
       "locator": "p. 126",
@@ -16438,12 +16432,6 @@
       "firstSix": "Avoid using medications other than metformin",
       "locator": "p. 264",
       "sha256": "55cace6a7937e04472075e13fff995c55bf9b1cf34177039768dab131a331db9",
-      "source": "Hazzard 8e"
-    },
-    "flashcard/ch49-study-recall-3@d1cf889f39df341ddf000163074641f900c1d7999bb4d7e552c85d2f0ab3b8c6": {
-      "firstSix": "The recommended first parameter to be",
-      "locator": "p. 734",
-      "sha256": "b7b081161d0bcfbd77cbf917ed0e4f8d17fafe5cd8c269e717595359d2a8c1ee",
       "source": "Hazzard 8e"
     },
     "flashcard/ch54-study-5@1a2d2612a5d4746c529a24c39f62bd553e287148089216cf85aff40b30eaf39a": {
@@ -23082,12 +23070,6 @@
       "locator": "p. 3429",
       "sha256": "5a97af87d02e6aed105080b7e9c68f943632ddc96960b1bb892cb6b2fa807e85",
       "source": "Harrison 22e"
-    },
-    "flashcard/ch51-study-recall-14@f5dd9973b740396e45417430d0ec5e8493d44cac84e6d81b940c18d245ee280e": {
-      "source": "Hazzard 8e",
-      "locator": "p. 776",
-      "firstSix": "Further investigations with a bone scan",
-      "sha256": "75b50ba8c9eb2d5f3f7e8164f076fa22f51d69daa2387d92fb7dc43cb5189ed3"
     },
     "flashcard/ch52-study-recall-13@5b7f6f8f41b95c0c590f004f75ee3a2781869953b9b3bf44f9ed83ba4f9dff6f": {
       "firstSix": "Avoid in patients with other serotonergic",
