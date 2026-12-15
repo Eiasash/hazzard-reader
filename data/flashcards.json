@@ -1554,8 +1554,8 @@
   {
     "id": "ch58-proactive-consultation",
     "chapter": "58",
-    "front": "What did the randomized hip-fracture prevention trial measure?",
-    "back": "Proactive geriatric consultation lowered delirium from 50% to 32% (relative risk 0.64) versus usual care. The chapter summary states this as a 40% risk reduction; benefit reflects multicomponent care, not a single component.",
+    "front": "How did proactive geriatric consultation affect delirium after hip fracture in a randomized trial?",
+    "back": "Proactive geriatric consultation lowered delirium from 50% to 32% (relative risk 0.64) versus usual care. This was roughly a 40% relative reduction in delirium after hip fracture.",
     "page": 887,
     "anchor": "ch58-consultation",
     "questionIds": [
@@ -7303,7 +7303,7 @@
     "id": "ch15-cam-baseline",
     "chapter": "15",
     "front": "After a hip fracture a nursing-home resident is drowsy, disoriented, and fails months backward. Why can neither CAM nor UB-2 alone diagnose delirium yet?",
-    "back": "Both lack collateral acute-fluctuation history (CAM Feature 1); UB-2 only triggers 3D-CAM. 4AT subtotal 3 (1–3) needs <10 s alertness and collateral history.",
+    "back": "The Confusion Assessment Method (CAM) requires evidence of acute onset and a fluctuating course. UB-2 is a two-item screen, followed by 3D-CAM if positive. On the 4AT, collateral history helps establish acute change or fluctuation. Clearly abnormal alertness alone scores 4, enough to suggest possible delirium. A score of 1–3 suggests possible cognitive impairment.",
     "page": 211,
     "anchor": "exam-p211-mcq-8c8695c6e0e9292f086c2501",
     "questionIds": [
@@ -10352,7 +10352,7 @@
     "id": "ch93-study-9",
     "chapter": "93",
     "front": "How do mechanisms and FDA 5% dosing schedules compare for topical 5-fluorouracil and imiquimod?",
-    "back": "5-FU inhibits thymidylate synthetase and imiquimod activates TLR-7. In actinic keratosis, 5-FU is applied once daily for up to 4 weeks and imiquimod twice weekly for 16 weeks. Per label, topical fluorouracil usually continues for 2 to 4 weeks in actinic keratosis. For superficial basal cell carcinoma, fluorouracil continues for at least 3 to 6 weeks. Imiquimod is applied 5 times weekly for 6 weeks to superficial basal cell carcinoma up to 2 cm.",
+    "back": "5-FU inhibits thymidylate synthetase and imiquimod activates TLR-7. Apply fluorouracil cream twice daily for actinic keratosis or superficial basal cell carcinoma. The usual duration is 2 to 4 weeks for actinic keratosis. For superficial basal cell carcinoma, continue for at least 3 to 6 weeks. Apply imiquimod twice weekly for 16 weeks for actinic keratosis. Imiquimod is applied 5 times weekly for 6 weeks to superficial basal cell carcinoma up to 2 cm.",
     "questionIds": [],
     "recallKeys": [
       "93s:9"
@@ -11898,8 +11898,8 @@
   {
     "id": "ch59-study-recall-4",
     "chapter": "59",
-    "front": "How much does Apolipoprotein E (APOE) ε4 raise Alzheimer disease risk in Hazzard, and when is genetic testing recommended?",
-    "back": "~Fourfold (≥1 copy), ~12-fold (2). Avoid routine APOE ε4 testing; reserve PSEN1, PSEN2, and APP testing for specialists evaluating suspected familial AD. Current practice: APOE ε4 status guides anti-amyloid eligibility and counseling. [p. 895, 906]",
+    "front": "How much does Apolipoprotein E (APOE) ε4 raise Alzheimer disease risk, and when is genetic testing recommended?",
+    "back": "~Fourfold (≥1 copy), ~12-fold (2). Avoid routine APOE ε4 testing. Reserve PSEN1, PSEN2, and APP testing for specialists evaluating suspected familial AD [p. 895, 906]. Current practice: APOE ε4 status guides anti-amyloid eligibility and counseling.",
     "questionIds": [],
     "recallKeys": [
       "59s:recall-4"
@@ -11911,7 +11911,7 @@
   {
     "id": "ch59-study-recall-5",
     "chapter": "59",
-    "front": "What Alzheimer disease risk estimates does Hazzard report for midlife obesity, physical inactivity, traumatic brain injury, late-life depression, and low education?",
+    "front": "What Alzheimer disease risk estimates are associated with midlife obesity, physical inactivity, traumatic brain injury, late-life depression, and low education?",
     "back": "Midlife obesity (RR 1.60) and physical inactivity (RR 1.82) raise AD risk. Late-life depression carries pooled OR 1.65. Moderate TBI raises risk twofold and severe TBI with LOC fourfold. Low education carries pooled RR 1.80. [p. 896, 897]",
     "questionIds": [],
     "recallKeys": [
@@ -11976,7 +11976,7 @@
   {
     "id": "ch59-study-recall-10",
     "chapter": "59",
-    "front": "Which routine laboratory tests and brain imaging does Hazzard recommend for a patient with documented cognitive impairment?",
+    "front": "Which routine laboratory tests and brain imaging are recommended for a patient with documented cognitive impairment?",
     "back": "Obtain brain CT or MRI in documented cognitive impairment. Recommended labs include vitamin B12, folate, TSH, electrolytes, CBC, LFTs, and 25-OH vitamin D (plus HIV or syphilis if atypical or at-risk). Check thiamine (vitamin B1) for assumed heavy alcohol use. [p. 903, 906]",
     "questionIds": [],
     "recallKeys": [
@@ -12041,7 +12041,7 @@
   {
     "id": "ch59-study-recall-15",
     "chapter": "59",
-    "front": "What did SPRINT-MIND show for intensive blood pressure control, and what are Hazzard's triggers for 24-hour supervision, stopping dementia drugs, and avoiding feeding tubes?",
+    "front": "What did SPRINT-MIND show for intensive blood pressure control, and what are the clinical triggers for 24-hour supervision, stopping dementia drugs, and avoiding feeding tubes?",
     "back": "SBP <120 vs <140 mm Hg cut incident MCI by 19%. Arrange 24-hour supervision once patients cannot recognize what to do in emergencies. Consider stopping AChEIs or memantine when patients lose meaningful social interaction or self-care. Avoid feeding tubes (no survival, comfort, ulcer, infection, or aspiration benefit). [p. 915, 916]",
     "questionIds": [],
     "recallKeys": [
@@ -12900,7 +12900,7 @@
     "id": "ch99-study-recall-7",
     "chapter": "99",
     "front": "In the Diabetes Prevention Program, how did intensive lifestyle intervention compare with metformin in participants older than 60 years?",
-    "back": "Lifestyle outperformed metformin after 60: 5%–7% weight loss cut diabetes over 70% (3 years) and delayed onset ~4 years (15 years), boosting insulin sensitivity. (p. 1565)",
+    "back": "Lifestyle outperformed metformin in older adults, with reduced progression to diabetes despite only 5%–7% weight loss [pp. 1565–1566]. Over 3 years, lifestyle cut progression over 70% after age 60 [p. 1566]. Protection persisted during 15 years of follow-up [p. 1566]. Onset was delayed ~4 years compared with placebo [p. 1566].",
     "questionIds": [],
     "recallKeys": [
       "99s:recall-7"
@@ -12926,7 +12926,7 @@
     "id": "ch99-study-recall-9",
     "chapter": "99",
     "front": "Why are statins recommended for most older adults with diabetes, and how has the blood pressure target shifted in ADA 2026?",
-    "back": "Statins benefit within 1–2 years (2.5y, ADA 2026) unless end-stage; BP target tightened from <140/90 to <130/80 mm Hg when safe, reducing vascular events. (p. 1571)",
+    "back": "Statins benefit within 1–2 years unless end-stage [p. 1571]. Current guidance estimates statin time to benefit at 2.5 years. The earlier blood pressure target was <140/90 mm Hg for most older adults with diabetes [p. 1572]. High-risk patients may consider a 130/80 mm Hg target [p. 1572]. Current practice targets BP <130/80 mm Hg for healthy and complex/intermediate groups when safe, reducing vascular events.",
     "questionIds": [],
     "recallKeys": [
       "99s:recall-9"
@@ -13213,20 +13213,20 @@
     "id": "ch51-study-recall-1",
     "chapter": "51",
     "front": "How does the WHO classify DXA T-scores, why is the T-score (not Z-score) used in older adults, and what share of hip fractures occur above the osteoporosis threshold?",
-    "back": "Normal ≥−1.0, osteopenia <−1.0 to >−2.5, osteoporosis ≤−2.5 (severe adds fragility fracture); young-adult T-scores expose age-related loss, yet >50% of hip fractures occur >−2.5. (p. 759)",
+    "back": "World Health Organization (WHO) dual-energy x-ray absorptiometry (DXA) T-score categories: normal >−1, osteopenia ≤−1 but >−2.5, osteoporosis ≤−2.5, and severe osteoporosis ≤−2.5 plus a fragility fracture [p. 760]. T-scores compare bone mineral density (BMD) with the young-adult peak, revealing age-related bone loss [p. 759]. A Z-score can mask that loss because it compares people with peers of the same age and sex. Greater than 50% of all hip fractures occur at T-scores better than −2.5 [p. 759].",
     "questionIds": [],
     "recallKeys": [
       "51s:recall-1"
     ],
     "fromRecall": true,
-    "anchor": "p759",
-    "page": 759
+    "anchor": "p760",
+    "page": 760
   },
   {
     "id": "ch51-study-recall-2",
     "chapter": "51",
     "front": "How long do cortical and trabecular resorption and a full bone remodeling cycle last, and how do RANKL, osteoprotegerin, and sclerostin regulate bone cells?",
-    "back": "~30 days cortical, 43 trabecular resorption; 6–9 months remodeling; RANKL drives osteoclasts (blocked by OPG decoy), while sclerostin inhibits Wnt osteoblast formation. (p. 762)",
+    "back": "Resorption lasts ~30 days in cortical bone [p. 762]. Trabecular resorption lasts ~43 days [p. 762]. The full remodeling cycle lasts 6–9 months [p. 763]. RANKL activates osteoclasts (blocked by the osteoprotegerin decoy receptor) [p. 764]. Sclerostin inhibits Wnt osteoblast formation [p. 762].",
     "questionIds": [],
     "recallKeys": [
       "51s:recall-2"
@@ -13265,7 +13265,7 @@
     "id": "ch51-study-recall-5",
     "chapter": "51",
     "front": "Which fragility fractures trigger osteoporosis pharmacotherapy without requiring a DXA scan first, and what is the first-year repeat fracture risk?",
-    "back": "Hip, vertebral, or wrist fragility fractures warrant therapy without DXA (or osteopenic pelvis, proximal humerus) because first-year repeat fracture risk is 20%. (p. 768)",
+    "back": "Wrist, vertebral, or hip fragility fractures warrant therapy without BMD testing [p. 768]. Overall repeat fracture risk within the first year is 20% [p. 768].",
     "questionIds": [],
     "recallKeys": [
       "51s:recall-5"
@@ -13382,20 +13382,20 @@
     "id": "ch51-study-recall-14",
     "chapter": "51",
     "front": "How is osteonecrosis of the jaw defined, and how do you recognize and evaluate a suspected atypical femoral fracture?",
-    "back": "ONJ: exposed necrotic jawbone unhealed ≥8 weeks; AFF: lateral transverse subtrochanteric/diaphyseal stress fracture (cortical thickening); evaluate thigh/groin pain with bilateral femur X-rays (then MRI). (p. 776)",
+    "back": "ONJ is exposed, necrotic maxillofacial bone that does not heal within 8 weeks [p. 777]. AFFs are transverse/short oblique lateral subtrochanteric or diaphyseal stress fractures with cortical thickening [p. 777]. Evaluate thigh or groin pain with an X-ray [p. 776]. A bone scan or MRI may be needed [p. 776].",
     "questionIds": [],
     "recallKeys": [
       "51s:recall-14"
     ],
     "fromRecall": true,
-    "anchor": "p776",
-    "page": 776
+    "anchor": "p777",
+    "page": 777
   },
   {
     "id": "ch51-study-recall-15",
     "chapter": "51",
-    "front": "When is a bisphosphonate drug holiday considered, and what are Hazzard's vitamin D repletion thresholds and first-line drugs in nursing homes?",
-    "back": "Holiday at 3–5 yr (low/moderate risk); nursing homes: ≥800 IU D, 1,200 mg Ca (≤50 nmol/L→2,000; ≤30→50,000 load, 3,000–4,000), bisphosphonates first-line (IV aids adherence). (p. 777)",
+    "front": "When is a bisphosphonate drug holiday considered, and what are the vitamin D repletion thresholds and first-line drugs in nursing homes?",
+    "back": "Consider a bisphosphonate holiday after 3–5 years in low- or moderate-risk patients [p. 777]. Nursing-home residents should receive ≥800 IU/day vitamin D plus 1,200 mg/day calcium [p. 778]. If 25(OH) vitamin D is ≤50 nmol/L, start 2,000 IU/day [p. 778]. If ≤30 nmol/L, give a 50,000 IU loading dose then 3,000–4,000 IU/day [p. 778]. Bisphosphonates are first-line, with IV dosing improving adherence [p. 778].",
     "questionIds": [],
     "recallKeys": [
       "51s:recall-15"
@@ -15475,7 +15475,7 @@
     "id": "ch65-study-recall-2",
     "chapter": "65",
     "front": "Which two core features distinguish geriatric depression when unmet basic needs dominate the presentation?",
-    "back": "Anhedonia (lost interest/pleasure) and hopelessness erode motivation, though urgent safety or physiological deficits (food, shelter, critical medicines) usually outweigh treating depression alone. (p. 1008)",
+    "back": "Anhedonia (lost interest/pleasure) and hopelessness erode motivation, though urgent safety or physiological deficits (food, shelter, critical medicines) usually outweigh treating depression alone. [pp. 1008–1009]",
     "questionIds": [],
     "recallKeys": [
       "65s:recall-2"
@@ -15501,14 +15501,14 @@
     "id": "ch65-study-recall-4",
     "chapter": "65",
     "front": "How do Patient Health Questionnaire-9 (PHQ-9) severity bands and diagnostic counting rules differ, and what defines probable dysthymia?",
-    "back": "0–4, 5–9, ≥10 grade severity; diagnosis counts items 1–8 ≥2, item 9 ≥1, item 10 impairment; dysthymia needs 3–4 symptoms including item 2 (2 years). (p. 1010)",
+    "back": "0–4, 5–9, ≥10 grade severity; diagnosis counts items 1–8 ≥2, item 9 ≥1, item 10 impairment; dysthymia needs 3–4 symptoms including item 2 (2 years). [pp. 1009, 1011–1012]",
     "questionIds": [],
     "recallKeys": [
       "65s:recall-4"
     ],
     "fromRecall": true,
-    "anchor": "p1010",
-    "page": 1010
+    "anchor": "p1009",
+    "page": 1009
   },
   {
     "id": "ch65-study-recall-5",
@@ -15578,8 +15578,8 @@
   {
     "id": "ch65-study-recall-10",
     "chapter": "65",
-    "front": "Why does Hazzard advise against antidepressants for minor/subsyndromal depression or routinely in dementia?",
-    "back": "Evidence shows no benefit in minor depression and questionable efficacy generally in dementia; favor nonpharmacologic care, watchful waiting, and caregiver support, reserving trials for comorbid major depression and discontinuing if no measurable benefit. (p. 1012)",
+    "front": "Why avoid antidepressants for minor or subsyndromal depression and avoid routine use in dementia?",
+    "back": "Evidence shows no benefit in minor depression and questionable efficacy generally in dementia; favor nonpharmacologic care, watchful waiting, and caregiver support, reserving trials for comorbid major depression and discontinuing if no measurable benefit. [pp. 1012, 1015]",
     "questionIds": [],
     "recallKeys": [
       "65s:recall-10"
@@ -15592,7 +15592,7 @@
     "id": "ch65-study-recall-11",
     "chapter": "65",
     "front": "How long do most antidepressants take for measurable effect, why does slow up-titration help, and which side effect do patients most often withhold?",
-    "back": "Effect takes 6–8 weeks; slow titration boosts adherence; sexual dysfunction is withheld because personalized attention and fewer side effects prevent unannounced stopping. (p. 1014)",
+    "back": "Antidepressants typically take 6 to 8 weeks for a measurable effect [p. 1014]. Slow up-titration improves adherence through more personalized attention and fewer side effects [p. 1015]. Patients are reluctant to report side effects—especially sexual dysfunction—unless asked, and may simply stop the medication instead [p. 1015].",
     "questionIds": [],
     "recallKeys": [
       "65s:recall-11"
@@ -15605,7 +15605,7 @@
     "id": "ch65-study-recall-12",
     "chapter": "65",
     "front": "What are the typical SSRI/SNRI discontinuation symptoms, and why is distinguishing them from relapse critical?",
-    "back": "Flu-like/GI symptoms, dizziness/vertigo, sweating, chills, insomnia, vivid dreams, depressed mood, numbness, shock-like sensations; misreading them as relapse causes unnecessary tests, ineffective therapy, and higher costs. (p. 1015)",
+    "back": "Flu-like/GI symptoms, dizziness/vertigo, sweating, chills, insomnia, vivid dreams, depressed mood, numbness, shock-like sensations; misreading them as relapse causes unnecessary tests, ineffective therapy, and higher costs. [pp. 1015–1016]",
     "questionIds": [],
     "recallKeys": [
       "65s:recall-12"
@@ -15631,7 +15631,7 @@
     "id": "ch65-study-recall-14",
     "chapter": "65",
     "front": "What four elements are the minimum suicide risk assessment in depressed older adults, and which findings signal especially high immediate risk?",
-    "back": "Assess suicidal thoughts, intent, plans, and lethal means; rehearsed plans, firearms, uncontrolled pain (older men), or command hallucinations signal urgent risk (means removal/hospitalization). (p. 1008)",
+    "back": "Assess suicidal thoughts, intent, plans, and lethal means; a rehearsed or near-action plan (especially with a firearm) and command hallucinations signal especially high risk, while uncontrolled pain is a suicide risk factor (especially in older men). [pp. 1008, 1018]",
     "questionIds": [],
     "recallKeys": [
       "65s:recall-14"
@@ -15644,7 +15644,7 @@
     "id": "ch65-study-recall-15",
     "chapter": "65",
     "front": "When should older adults be referred to general versus geriatric psychiatry, and what nonpharmacologic care helps in long-term care?",
-    "back": "General: non-response, worsening, ECT, augmentation; geriatric: medical complexity, cognitive impairment, bipolar, psychosis. In long-term care, use choices, quiet, socialization, caregiver support, and reminiscence therapy first. (p. 1018)",
+    "back": "General: non-response, worsening, ECT, augmentation; geriatric: medical complexity, cognitive impairment, bipolar, psychosis. In long-term care, use choices, quiet, socialization, caregiver support, and reminiscence therapy first. [pp. 1018–1019]",
     "questionIds": [],
     "recallKeys": [
       "65s:recall-15"
@@ -22490,7 +22490,7 @@
     "id": "ch11-study-9",
     "chapter": "11",
     "front": "Which vaccines are indicated broadly by age in older adults, and which is reserved for specific conditions like asplenia or complement deficiency?",
-    "back": "Broadly age-indicated: influenza, pneumococcal, and zoster [p. 165]. Meningococcal vaccination (not covered in this Hazzard chapter) is reserved for specific conditions or exposures such as asplenia and complement deficiency (Harrison/ACIP).",
+    "back": "Broadly age-indicated: influenza, pneumococcal, and zoster [p. 165]. Meningococcal vaccination is reserved for specific conditions or exposures such as asplenia and complement deficiency (Harrison/ACIP).",
     "questionIds": [],
     "recallKeys": [
       "11s:9"
@@ -22502,8 +22502,8 @@
   {
     "id": "ch11-study-10",
     "chapter": "11",
-    "front": "What pneumococcal interval does Hazzard Chapter 11 print, and what is the Td/Tdap schedule for adults older than 65?",
-    "back": "PCV13 then PPSV23 in 6–12 months [p. 165]. A minimum 8-week interval appears in the pneumonia chapter [p. 1690]. Give one Tdap replacing Td if unboosted, then Td/Tdap every 10 years [p. 165].",
+    "front": "What sequential PCV13-to-PPSV23 intervals are used in older adults, and what is the Td/Tdap schedule for adults older than 65?",
+    "back": "PCV13 then PPSV23 in 6–12 months [p. 165]. The minimum interval is 8 weeks [p. 1690]. Give a one-time Tdap in place of Td if no pertussis booster was given after age 19 [p. 165]. Continue Td or Tdap boosters every 10 years [p. 165].",
     "questionIds": [],
     "recallKeys": [
       "11s:10"
@@ -24819,7 +24819,7 @@
     "id": "ch91-study-6",
     "chapter": "91",
     "front": "What curative local option suits medically inoperable early NSCLC, and how did CALGB 140503 update surgery for small peripheral tumors?",
-    "back": "SBRT achieves >92% local control, 56%–60% 3-yr OS; Hazzard prefers lobectomy over limited resection [p. 1425]. In current practice (NEJM), sublobar resection was noninferior to lobectomy for peripheral node-negative NSCLC ≤2 cm. Disease-free survival HR was 1.01.",
+    "back": "SBRT achieves >92% local control, 56%–60% 3-yr OS; lobectomy is standard over limited resection [p. 1425]. In current practice (NEJM), sublobar resection was noninferior to lobectomy for peripheral node-negative NSCLC ≤2 cm. Disease-free survival HR was 1.01.",
     "questionIds": [],
     "recallKeys": [
       "91s:6"
@@ -24858,7 +24858,7 @@
     "id": "ch91-study-9",
     "chapter": "91",
     "front": "Why is broad NGS molecular testing mandatory before starting therapy in NSCLC, and what are osimertinib's key trials and toxicities?",
-    "back": "Matched targeted therapy gives better control, quality of life and PFS than chemotherapy; monitor pneumonitis, cardiomyopathy, and QTc [pp. 1427–1428]. FLAURA osimertinib improved OS (38.6 vs 31.8 mo) [p. 1428]. Hazzard notes ADAURA lacked OS benefit [p. 1427]. In current practice (ADAURA, NEJM), 5-year stage II–IIIA OS was 85% vs 73%.",
+    "back": "Matched targeted therapy gives better control, quality of life and PFS than chemotherapy; monitor pneumonitis, cardiomyopathy, and QTc [pp. 1427–1428]. FLAURA osimertinib improved OS (38.6 vs 31.8 mo) [p. 1428]. Earlier ADAURA analysis lacked OS benefit [p. 1427]. In current practice (ADAURA, NEJM), 5-year stage II–IIIA OS was 85% vs 73%.",
     "questionIds": [],
     "recallKeys": [
       "91s:9"
@@ -24884,7 +24884,7 @@
     "id": "ch91-study-11",
     "chapter": "91",
     "front": "Which paraneoplastic syndromes distinguish SCLC from squamous cell carcinoma and adenocarcinoma, and how is LEMS distinguished from myasthenia gravis?",
-    "back": "SCLC causes SIADH, Cushing, and LEMS; Hazzard links osteoarthropathy and hypercalcemia in squamous cancer (see Book quirks) [p. 1424]. Squamous cancer causes PTHrP hypercalcemia and adenocarcinoma causes hypertrophic osteoarthropathy (Harrison). LEMS shows 20–50 Hz CMAP increment (vs anti-AChR MG) and P/Q-type calcium channel antibodies with hyporeflexia and dry mouth (Harrison).",
+    "back": "SCLC causes SIADH, Cushing, and LEMS [p. 1424]. Squamous cell carcinoma is linked to PTHrP-mediated hypercalcemia (Harrison). Hypertrophic osteoarthropathy is associated mainly with adenocarcinoma (Harrison). LEMS shows 20–50 Hz CMAP increment (vs anti-AChR MG) and P/Q-type calcium channel antibodies with hyporeflexia and dry mouth (Harrison).",
     "questionIds": [],
     "recallKeys": [
       "91s:11"
@@ -30553,20 +30553,20 @@
     "id": "ch21-study-15",
     "chapter": "21",
     "front": "Why must clinicians separate subjective loneliness from living alone or raw contact frequency?",
-    "back": "Cohabitation or frequent contact does not prevent subjective loneliness (26.6% of Israelis aged 65+ feel lonely, Brookdale 2025); ask if relationships feel meaningful and address hearing or mobility barriers. (pp. 298–300)",
+    "back": "People living alone reported a lack of companionship more often, but some who lived with others felt it too [p. 299]. In Israel, 86.8% of adults aged 65+ have friends to meet or talk with by phone (2020–2022 Central Bureau of Statistics Social Survey). Yet 26.6% of Israelis aged 65+ still feel lonely occasionally or often (2022–2024 Central Bureau of Statistics Social Survey). Support patients in maintaining connections and healthy behaviors [p. 299].",
     "questionIds": [],
     "recallKeys": [
       "21s:15"
     ],
     "fromRecall": true,
-    "anchor": "p298",
-    "page": 298
+    "anchor": "p299",
+    "page": 299
   },
   {
     "id": "ch21-study-16",
     "chapter": "21",
     "front": "How do informal advance care planning conversations differ from completed legal documents?",
-    "back": "Informal talks share preferences; legal documents formalize directives and surrogates, so facilitate both because barriers stall completion and surrogates must locate documents. (pp. 294–295)",
+    "back": "Informal talks share preferences; legal documents formalize directives and surrogates; encourage and facilitate both discussions and documentation, and remind patients to review plans regularly [pp. 294–295].",
     "questionIds": [],
     "recallKeys": [
       "21s:16"

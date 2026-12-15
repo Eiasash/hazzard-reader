@@ -108,7 +108,7 @@ Guidelines cited by Hazzard advise annual low-dose CT for smokers with ≥30 pac
 
 Prostate-specific antigen (PSA) screening carries immediate harms. Elevated results trigger biopsies causing hematuria, pain, or infection, and treating indolent cancers causes incontinence or sexual dysfunction. The USPSTF and American Cancer Society advise individualized PSA decisions at ages 55 to 69 when life expectancy exceeds 10 to 15 years, and recommend against screening over age 70 [pp. 162, 164]. Any small mortality benefit takes over **10 years** to appear, so Hazzard's authors advise against routine screening.
 
-> Current practice (not the book): Israel’s Ministry of Health advises against routine population prostate-specific antigen screening. Clinicians should favor individualized decisions based on personal and family history.
+> Current practice (not the book): The Israeli Ministry of Health prostate cancer report notes professional bodies advised against routine population prostate-specific antigen screening. Clinicians should favor individualized decisions based on personal and family history.
 
 ```chart
 type: bar
@@ -128,7 +128,7 @@ Lung low-dose CT (heavy smokers) | 6 | p. 163
 | Lung | 6 years | 15 smoke-free years or unfit for surgery | Low-dose CT ages 60–74 (≥20 pack-years) |
 | Prostate | >10 years. | Cites USPSTF/ACS: individualized decision at 55–69 if life expectancy >10–15 years, no screening over 70 [pp. 162, 164]. Authors advise against routine screening | Routine PSA screening advised against |
 
-<p class="section-sources">Sources: <a href="?chapter=11#p160">Hazzard pp. 160–164</a>, <a href="?chapter=11#book-table-11-1">Table 11-1</a>, <a href="?chapter=11#book-figure-11-1">Figure 11-1</a>; <a href="?chapter=8#p119">pp. 119</a>, <a href="?chapter=89#p1395">1395–1396</a>, <a href="?chapter=99#p1561">1561</a></p>
+<p class="section-sources">Sources: <a href="?chapter=11#p160">Hazzard pp. 160–164</a>, <a href="?chapter=11#book-table-11-1">Table 11-1</a>, <a href="?chapter=11#book-figure-11-1">Figure 11-1</a>; <a href="?chapter=8#p119">pp. 119</a>, <a href="?chapter=89#p1395">1395–1396</a>, <a href="?chapter=99#p1561">1561</a>; Israel Ministry of Health / ICDC prostate cancer report, 2024</p>
 
 ## Treating asymptomatic chronic conditions
 
@@ -425,7 +425,7 @@ Prevention in this setting shifts toward **immediate comfort** and function, inc
 
 <details class="study-self-check" data-check-key="11s:9"><summary>Which vaccines are indicated broadly by age in older adults, and which is reserved for specific conditions like asplenia or complement deficiency?</summary>  <strong>Broadly age-indicated: influenza, pneumococcal, and zoster</strong> [<a href="?chapter=11#p165">p. 165</a>]. Meningococcal vaccination is reserved for specific conditions or exposures such as asplenia and complement deficiency (Harrison/ACIP).  </details>
 
-<details class="study-self-check" data-check-key="11s:10"><summary>What sequential PCV13-to-PPSV23 intervals are used in older adults, and what is the Td/Tdap schedule for adults older than 65?</summary>  <strong>PCV13 then PPSV23 in 6–12 months</strong> [<a href="?chapter=11#p165">p. 165</a>]. A minimum 8-week interval applies in high-risk immunocompromising or CSF-leak conditions [<a href="?chapter=105#p1690">p. 1690</a>]. Give a one-time Tdap in place of Td if no pertussis booster was given after age 19 [<a href="?chapter=11#p165">p. 165</a>]. Continue Td or Tdap boosters every 10 years [<a href="?chapter=11#p165">p. 165</a>].  </details>
+<details class="study-self-check" data-check-key="11s:10"><summary>What sequential PCV13-to-PPSV23 intervals are used in older adults, and what is the Td/Tdap schedule for adults older than 65?</summary>  <strong>PCV13 then PPSV23 in 6–12 months</strong> [<a href="?chapter=11#p165">p. 165</a>]. The minimum interval is 8 weeks [<a href="?chapter=105#p1690">p. 1690</a>]. Give a one-time Tdap in place of Td if no pertussis booster was given after age 19 [<a href="?chapter=11#p165">p. 165</a>]. Continue Td or Tdap boosters every 10 years [<a href="?chapter=11#p165">p. 165</a>].  </details>
 
 <details class="study-self-check" data-check-key="11s:11"><summary>How effective is two-dose recombinant zoster vaccine (RZV) compared with one-dose live zoster vaccine (ZVL) at age ≥70?</summary>
 

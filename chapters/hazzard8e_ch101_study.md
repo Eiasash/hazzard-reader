@@ -294,7 +294,7 @@ Overall cancer risk may be lower in LOL, except for non-Hodgkin lymphoma (NHL). 
 - **Voclosporin:** oral calcineurin inhibitor for lupus nephritis.
 - **Anifrolumab:** anti-type I interferon receptor therapy for extrarenal SLE.
 
-> Current practice (not the book): Give hydroxychloroquine 5 mg/kg actual body weight daily to all patients with lupus and keep maintenance glucocorticoids ≤5 mg/day or off. For active lupus nephritis, anchor on glucocorticoids with mycophenolate or low-dose intravenous cyclophosphamide, and consider early combination with belimumab, obinutuzumab, or a calcineurin inhibitor — EULAR lupus nephritis recommendations (Fanouriakis et al.).
+> Current practice (not the book): Give hydroxychloroquine 5 mg/kg actual body weight daily to all patients with lupus and keep maintenance glucocorticoids ≤5 mg/day or off. For active lupus nephritis, anchor on glucocorticoids with mycophenolate or low-dose intravenous cyclophosphamide, and consider adding belimumab or a calcineurin inhibitor — EULAR SLE recommendations (Fanouriakis et al.), 2024.
 
 Table 101-7 (p. 1620): the items of the 2019 lupus classification criteria, starting with the antinuclear antibody (ANA) titer needed for entry.
 
@@ -318,7 +318,7 @@ _ANA, antinuclear antibody; dsDNA, double-stranded deoxyribonucleic acid; Sm, Sm
 
 > Current practice (not the book): classification needs ANA ≥1:80 plus ≥10 weighted points with ≥1 clinical criterion; neuropsychiatric includes delirium; serositis does not include peritonitis — Aringer et al., 2019.
 
-<p class="section-sources">Sources: <a href="?chapter=101#p1619">Hazzard pp. 1619–1622</a>; <a href="?chapter=101#book-table-101-7">Table 101-7</a>; <a href="?chapter=101#book-table-101-8">Table 101-8</a>; <a href="?chapter=101#book-figure-101-4">Figure 101-4</a>; EULAR/ACR SLE criteria 2019; EULAR SLE recommendations 2024; EULAR lupus nephritis update (Fanouriakis et al., <em>Ann Rheum Dis</em> 2026)</p>
+<p class="section-sources">Sources: <a href="?chapter=101#p1619">Hazzard pp. 1619–1622</a>; <a href="?chapter=101#book-table-101-7">Table 101-7</a>; <a href="?chapter=101#book-table-101-8">Table 101-8</a>; <a href="?chapter=101#book-figure-101-4">Figure 101-4</a>; EULAR/ACR SLE criteria 2019; EULAR SLE 2023 update (Fanouriakis et al., <em>Ann Rheum Dis</em> 2024, PMID 37827694); EULAR lupus nephritis 2025 update (Fanouriakis et al., <em>Ann Rheum Dis</em> 2026, PMID 41107121)</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;q=mcq-5bd556826b1d81bb1416aceb">Asked 1x · 2023</a></p>
 
 ## Sjögren syndrome

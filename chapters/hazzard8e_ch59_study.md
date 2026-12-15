@@ -331,7 +331,7 @@ Table 59-7 (p. 912): indication, formulations, dose steps and adverse effects of
 
 </details>
 
-<details class="study-self-check" data-check-key="59s:recall-4"><summary>How much does Apolipoprotein E (APOE) ε4 raise Alzheimer disease risk, and when is genetic testing recommended?</summary>  <strong>~Fourfold (≥1 copy), ~12-fold (2).</strong> Avoid routine APOE ε4 testing; reserve PSEN1, PSEN2, and APP testing for specialists evaluating suspected familial AD. Current practice: APOE ε4 status guides anti-amyloid eligibility and counseling. [<a href="?chapter=59#p895">p. 895</a>, <a href="?chapter=59#p906">906</a>]  </details>
+<details class="study-self-check" data-check-key="59s:recall-4"><summary>How much does Apolipoprotein E (APOE) ε4 raise Alzheimer disease risk, and when is genetic testing recommended?</summary>  <strong>~Fourfold (≥1 copy), ~12-fold (2).</strong> Avoid routine APOE ε4 testing. Reserve PSEN1, PSEN2, and APP testing for specialists evaluating suspected familial AD [<a href="?chapter=59#p895">p. 895</a>, <a href="?chapter=59#p906">906</a>]. Current practice: APOE ε4 status guides anti-amyloid eligibility and counseling.  </details>
 
 <details class="study-self-check" data-check-key="59s:recall-5"><summary>What Alzheimer disease risk estimates are associated with midlife obesity, physical inactivity, traumatic brain injury, late-life depression, and low education?</summary>  <strong>Midlife obesity (RR 1.60) and physical inactivity (RR 1.82)</strong> raise AD risk. Late-life depression carries pooled OR 1.65. Moderate TBI raises risk twofold and severe TBI with LOC fourfold. Low education carries pooled RR 1.80. [<a href="?chapter=59#p896">p. 896</a>, <a href="?chapter=59#p897">897</a>]  </details>
 
