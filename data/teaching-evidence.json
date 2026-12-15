@@ -24368,72 +24368,6 @@
       "firstSix": "For women who have a life",
       "sha256": "4cc4bccdb25c4d1698b68261c8573c55a37388ce5e2555114faea1093e720402"
     },
-    "flashcard/ch15-yearbook@8a18a0e304f8fb3698f8e2a96602facfbf5a56716dbfbd825a4406a22a0cd65a": {
-      "source": "law/shnaton-2024.pdf",
-      "locator": "PDF p. 138",
-      "firstSix": "התפלגות האשפוזים של בני65 במחלקות האשפוז",
-      "sha256": "c698409aab1dbd809ca67211ab75e903b84eca887a01abb43fcba9a76691d674"
-    },
-    "flashcard/ch15-yearbook@b4f7f8e502cc6e5b2500cdedb7af336a4604915ba9355ffb42ae7a6e5ce98ee4": {
-      "source": "law/shnaton-2025.pdf",
-      "locator": "PDF p. 135",
-      "firstSix": "שיעור האשפוז עולה עם הגיל מ",
-      "sha256": "d63c1f28c61ab0eda5785a50f20dcf247b9d08b82e060ddc9de7ea415a121335"
-    },
-    "flashcard/ch45-position-or-hearing@c82b548fa9f0a61df742a617d08da95b0d7a612b5b1d6489342b875b1ef78f11": {
-      "source": "Hazzard 8e",
-      "locator": "p. 670",
-      "firstSix": "Episodic dizziness less than 1 minute",
-      "sha256": "2c58ed2d27d6ec53b72588802ae95543de0e6f0c2a4ac85e5fe6bfd2a3def9c1"
-    },
-    "flashcard/ch76-mra-discharge@2da7fe47cd0b5d8f06f3082a7504efdaabc93ca1b678332ff2fc3332f0b707a0": {
-      "source": "guidelines/AHA-ACC-HFSA-2022-heart-failure-guideline-Heidenreich-fulltext.pdf",
-      "locator": "PDF p. 37",
-      "firstSix": "In patients with HFrEF and NYHA",
-      "sha256": "bdb67be1ed4dec7bceb5687f5163d0eca2e39a3b4ff31d849d36b890be22a378"
-    },
-    "flashcard/ch76-mra-discharge@3188f3106a1b2a19ed856c6967861c47df7b6b5f67a27080cfd9783b34848c4f": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1181",
-      "firstSix": "These agents are contraindicated in patients",
-      "sha256": "194b818f6cd9c6ece1688dd1b9462f626fbd9660c2150b25526b379349f70ca1"
-    },
-    "flashcard/ch99-poor-health@c46a8be7d8e918d2bd82149fa9041675a466725f95c267dda7cee2238fe9dda1": {
-      "source": "exam-cited/Diabetes - ADA Older Adults 2022.pdf",
-      "locator": "PDF p. 5",
-      "firstSix": "It is important to match complexity",
-      "sha256": "d6907e959a52999fadacced6963061c4cd79ad6b6681ed0969c5abdc2ddf767d"
-    },
-    "flashcard/ch82-study-recall-9@91370a371c413415df5a745b0297e59c98c0f18bec2745f6837128738af695f6": {
-      "firstSix": "In consequence hypomagnesemic patients are clinically",
-      "locator": "p. 356",
-      "sha256": "637f08a050b8299e4d64f9306f9f7653dc5e8bd13f6780617935a9716b06695d",
-      "source": "Harrison 22e"
-    },
-    "flashcard/ch79-study-10@b188f42a2b5a07e337857681c19cf0d0965d1607235bee98134754aab693b079": {
-      "firstSix": "Among patients with acute myocardial infarction",
-      "locator": "section: CONCLUSIONS",
-      "sha256": "e82e50ecb7fc8fa8fc0f9d2e9b71f48458b073cb70b3e4cf5ab544d30a5d056e",
-      "source": "guidelines/PubMed-38587241-Yndigegn-2024-NEJM-REDUCE-AMI-beta-blockers-post-MI-preserved-EF-abstract.txt"
-    },
-    "flashcard/ch1-study-6@e731ae1ea878a00b8983354170546c7763a50ebdae396dc0748dc8b34b8dae73": {
-      "source": "Harrison 22e",
-      "locator": "p. 3874",
-      "firstSix": "For instance prolonged reduction of calorie",
-      "sha256": "f12d41b7fa75344f9e48bf1ecffd11b8d763363f58d7a55df28fe392d604bd69"
-    },
-    "flashcard/ch18-study-10@3b1e665351bed2d3c393faf30db90ea22361aae76565deefc8d84aa88fa3950d": {
-      "source": "Hazzard 8e",
-      "locator": "p. 258",
-      "firstSix": "These interventions reduce rehospitalizations by about",
-      "sha256": "780bd7d5606ee0a7d60a1ffbf2608b216cb164e612011e119a4950d0f2e3bf55"
-    },
-    "flashcard/ch94-renal-anemia-pneumonia@f57c437da795d9cc7e05ae33225bef22366fee1972fd907f1e4519ddd2477a39": {
-      "source": "Harrison 22e",
-      "locator": "p. 764",
-      "firstSix": "Similarly in inflammation high hepcidin levels",
-      "sha256": "3892cd3c5a39f3318c372518c7db646e37a55dd3fc2f3e2149cb39bf84b750c9"
-    },
     "study/89s/sentence/5cd600f3fba83ffdb4f3@5cd600f3fba83ffdb4f34375ce5e8b66cac67f2d4e91059b8a5a897decd34cfe": {
       "firstSix": "Cardiac assessments as performed at baseline",
       "locator": "PDF p. 6",
@@ -24542,23 +24476,11 @@
       "sha256": "ab7107cbc587ad188c1b8ae7bca2b74de0a5735cbad848a28b017fe841c75e2f",
       "source": "guidelines/PubMed-38912654-Malhotra-2024-SURMOUNT-OSA-tirzepatide-abstract.txt"
     },
-    "study/101s/sentence/131f2bf04b764ee1a7dc@131f2bf04b764ee1a7dc51c44546024ff47a8620ed6c040d72e00722fbd74a85": {
-      "firstSix": "R1-2 A preliminary assessment of fracture",
-      "locator": "section: RESULTS",
-      "sha256": "7f7a038c5e8c9fe823d60f031d9fe0f8bce2d78bfe3aa7a997b744190946b6ba",
-      "source": "guidelines/PubMed-39556468-Paccou-2024-ECTS-GIOP-guideline-abstract.xml"
-    },
     "study/29s/sentence/f7f53154ff1d4d1e8779@f7f53154ff1d4d1e8779268d75290a2d1dc77719fb23798e4452dd86b7207a6f": {
       "firstSix": "Recommendation 2.1 Quality of the evidence",
       "locator": "section: Executive summary",
       "sha256": "279f73a75be22bbc40419822f1c48bdde407071a7d3a62978930bf64d72678d5",
       "source": "guidelines/PMC10763721-Aldecoa-2024-ESAIC-postoperative-delirium-guideline-fulltext-BioC.json"
-    },
-    "study/95s/sentence/be66a0541604e70b157f@be66a0541604e70b157f9d6518b700304c852bac59fb4f8e0cd7345f6a3cc898": {
-      "firstSix": "CLINICAL PARTICULARS 4.1 Therapeutic indications Tibsovo",
-      "locator": "PDF p. 2",
-      "sha256": "05d0301d2c2e8263a3d068600fd24b01771cb1593962bc806a98e8946799f2bf",
-      "source": "guidelines/EMA-Tibsovo-ivosidenib-EPAR-product-information.pdf"
     },
     "study/87s/sentence/0dd32348824b5d870ff3@0dd32348824b5d870ff3b0eb1c7358d8dadd03572f88fbf639ed7fdd9c99e78c": {
       "firstSix": "In patients with laxative refractory OIC",
@@ -24596,12 +24518,6 @@
       "sha256": "36d072e58728466b73f18a4ccacfccab3ae373a69820bcb4609488312abe489d",
       "source": "guidelines/PMC12478568-AGS-Beers-2023-fulltext.txt"
     },
-    "study/51s/sentence/82847012f1162778e376@82847012f1162778e3763ee845dd4ab62d87aee7e9ab92091b9f08c1d5f68500": {
-      "firstSix": "Clinical risk factors for osteoporosis/fractures not",
-      "locator": "section: Screening and case finding",
-      "sha256": "5bf5425807040379d35c2e9e4ff310074ff6a7f5a51d021429feb69abe8405c2",
-      "source": "guidelines/PMC12417299-Gregson-2025-NOGG-2024-osteoporosis-guideline-fulltext-BioC.json"
-    },
     "study/87s/sentence/bdd5c99a0c63431f94b7@bdd5c99a0c63431f94b75cab77130e8162c07dcc7e67086ee30a86188432ed87": {
       "firstSix": "1 INDICATIONS AND USAGE Alvimopan capsules",
       "locator": "section: indications_and_usage",
@@ -24625,18 +24541,6 @@
       "locator": "section: 1.3.4",
       "sha256": "8c1352566e23c7d242eb07432d2b5a5a60a86822be1825cc8000ab9e41f8ffbe",
       "source": "guidelines/NICE-NG230-2022-thyroid-cancer-recommendations.html"
-    },
-    "study/106s/sentence/95fbe39b6afd0585f15c@95fbe39b6afd0585f15c4d9680ccbcc6f10414fb767e795d6bff9a8e8cf6f168": {
-      "firstSix": "The guidelines panel suggests initially selecting",
-      "locator": "section: RESULTS",
-      "sha256": "cf57863d2294e0119e6f566375e36791c56103aa4259997fc9da22dd4c4342d9",
-      "source": "guidelines/PubMed-41419213-IDSA-2025-cUTI-empiric-abstract.xml"
-    },
-    "study/106s/sentence/d1acf04aa2dc36453564@d1acf04aa2dc3645356469a667907f204fafa350a5e9a972274e9232737eacac": {
-      "firstSix": "Moderate Strong Nitrofurantoin 30 Potential for",
-      "locator": "section: TABLE 6",
-      "sha256": "4104e2cfbb73dc0b63d47d43b1e303143b74c3a49ba80ec4b2cd5a8399d8ff31",
-      "source": "guidelines/PMC12478568-AGS-Beers-2023-fulltext.txt"
     },
     "study/16s/sentence/f40808b61fc8741c4c11@f40808b61fc8741c4c11dac318ff3841b0990aa53124677a29bce73ea3ca94e3": {
       "firstSix": "Most residents are older and have",
@@ -24668,12 +24572,6 @@
       "sha256": "fcf4f448da7d9a6e01e5bc4d6c63072be0cf2726efa55df7d4e31a4dfcd7c603",
       "source": "guidelines/MoH-MR-04-2015-palliative-sedation-dying-patient-Hebrew.pdf"
     },
-    "study/105s/sentence/b1641908ce0995cdfce9@b1641908ce0995cdfce98df2ba3adc4e11e23732a804fce91bbd02ad758c03cb": {
-      "firstSix": "Nosocomial pneumonia NP also known as",
-      "locator": "section: What are the key differences between nosocomial pneumonia and ventilator-associated pneumonia?",
-      "sha256": "182bd9a073098b2a2ede88856a68ddb2462c0255c7272cdaa51c1587f82715ec",
-      "source": "guidelines/PMC12489817-Torres-2017-ERS-HAP-VAP-guideline-fulltext.xml"
-    },
     "study/87s/sentence/7bb4ea6ec8695c7faabf@7bb4ea6ec8695c7faabfc82f0e69e768ee1495119cf5ba3649dde9e2e8b1db4b": {
       "firstSix": "Because the mortality rate of patients",
       "locator": "PDF p. 2",
@@ -24698,29 +24596,11 @@
       "sha256": "97fb736247a4428808d2715f3f03f443538de4df7008c4cd4829077387cf08ed",
       "source": "guidelines/RomeFoundation-Rome-V-criteria-page.html"
     },
-    "study/106s/sentence/52f5729e566e51028729@52f5729e566e5102872930350636389e486bde923e2eefbdd67e105fe905214a": {
-      "firstSix": "Avoid if CrCl 30 mL min",
-      "locator": "section: TABLE 6",
-      "sha256": "eeb4e59612b9e8bd87266be18ac89840770d8fae5eb984f13840ca7740bc5d03",
-      "source": "guidelines/PMC12478568-AGS-Beers-2023-fulltext.txt"
-    },
-    "study/106s/sentence/293ead6ce48b7d87ab35@293ead6ce48b7d87ab35d0e288ffe1217f5ad2a993e41eef32eb551907bafc01": {
-      "firstSix": "In this randomized clinical trial daily",
-      "locator": "section: Conclusions and Relevance",
-      "sha256": "59cadafe211ee8db3022a306a939ec61e25b24d258a743b4340df497f076bb9d",
-      "source": "guidelines/PMC11002776-Hayward-2024-d-mannose-recurrent-UTI-RCT-BioC.json"
-    },
     "study/98s/sentence/6347bf2a03f1050dd0dc@6347bf2a03f1050dd0dc2461bb75b7d279d5c7e006b1300ec0e6380da25ab2a3": {
       "firstSix": "Over the past years the ETA",
       "locator": "section: Introduction",
       "sha256": "5203b8a936f432f191a2f3c242c0793912ce2cf509a132f2e2c18c46c24c2517",
       "source": "guidelines/PMC10448590-Durante-2023-ETA-thyroid-nodule-guideline-fulltext-BioC.json"
-    },
-    "study/105s/sentence/1666ba5bae0b9b01d30b@1666ba5bae0b9b01d30bb9ff91ce283710eaef1f0419852bffdfdf7a1c48aff3": {
-      "firstSix": "RecommendationWe recommend abandoning use of the",
-      "locator": "section: Question 11: In the Inpatient Setting, Should Adults with CAP and Risk Factors for MRSA or P. aeruginosa Be Treated with Extended-Spectrum Antibiotic Therapy Instead of Standard CAP Regimens?",
-      "sha256": "821c9e7d574f5ea965f54e4efea7cc765a175c9f34604c29750610c3c6e55673",
-      "source": "guidelines/PMC6812437-Metlay-2019-ATS-IDSA-CAP-guideline-fulltext.xml"
     },
     "study/87s/sentence/e42ffaac40f436df933e@e42ffaac40f436df933eea0467b4a010e111e0a3be5c787db3f5601fe5fa98ca": {
       "firstSix": "Implementation considerations Short-term use is defined",
