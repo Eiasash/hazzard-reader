@@ -110494,6 +110494,1302 @@
       "locator": "section: בדיקת יכולת התפקוד תתאפשר במספר דרכים:",
       "sha256": "d23e369c14499731163ea9e7ed0e465095acddab35322e788b79c84eccc4cc41",
       "source": "guidelines/BTL-long-term-care-ADL-assessment-Hebrew.html"
+    },
+    "question/mcq-1746223bed498785265bad88/opening@b97ba6bbcd0683d81cb170781bd8b7f338d94d6abd9d40e6e030e547570109fd": {
+      "firstSix": "אשפוז במוסד סיעודי מסויים על פי",
+      "locator": "PDF p. 5",
+      "sha256": "a563ad8c60b0be751e7d858dfee48f53ada1df83387b8397cfbb7476bd17c7be",
+      "source": "law/files_circulars_mk_MK08_2018.pdf"
+    },
+    "question/mcq-1746223bed498785265bad88/opening@e4771a7725cde4e2090318fc7a04b6ceb33a6a4251d87dfd34730a5d792e1d57": {
+      "firstSix": "אשפוז במוסד סיעודי מסויים על פי",
+      "locator": "PDF p. 5",
+      "sha256": "a563ad8c60b0be751e7d858dfee48f53ada1df83387b8397cfbb7476bd17c7be",
+      "source": "law/files_circulars_mk_MK08_2018.pdf"
+    },
+    "question/mcq-1746223bed498785265bad88/option/0@4b81884789101eafd4e1bbefc1efe933b50088588d3157abcb4e723a0dfcd820": {
+      "firstSix": "אשפוז במוסד סיעודי מסויים על פי",
+      "locator": "PDF p. 5",
+      "sha256": "a563ad8c60b0be751e7d858dfee48f53ada1df83387b8397cfbb7476bd17c7be",
+      "source": "law/files_circulars_mk_MK08_2018.pdf"
+    },
+    "question/mcq-1746223bed498785265bad88/option/1@4fffd2c8cd196fe4b4530aa4c2678f5e26d4b564fb84f6b485a55ed6417e53bf": {
+      "firstSix": "כאשר אתם מתקשרים למוסד האשפוז או",
+      "locator": "section: מימוש קוד",
+      "sha256": "873003935455d9ef3bb421843d4f9a9149e78c8f6bb731038046a04559a9b0a4",
+      "source": "guidelines/MoH-me-health-2026-funding-nursing-care-hospitalization-Hebrew.html"
+    },
+    "question/mcq-1746223bed498785265bad88/option/2@00b063c471e92718680be4c667a5805dfecdb6441323cfedff0c276f63fb6dfb": {
+      "firstSix": "הסכם עם משרד הבריאות מאפשר למשפחה",
+      "locator": "section: מימוש קוד",
+      "sha256": "c9dca344583c0fbef2f2b6d134787a861984b7093c93141ffd5a7e55b1f03c8c",
+      "source": "guidelines/MoH-me-health-2026-funding-nursing-care-hospitalization-Hebrew.html"
+    },
+    "question/mcq-1746223bed498785265bad88/option/3@a7fbd1e7dcdb70b7ca02ef21f21f3e5e733be2585d56010e403e27ad686b6819": {
+      "firstSix": "אפשר להגיש את הבקשות ללשכת הבריאות",
+      "locator": "section: איך מגישים בקשה למימון אשפוז סיעודי בלשכת הבריאות?",
+      "sha256": "d8a2452b2d364d151bb7f8928eedfbd4f2d9930aa680902d4e6f78d3736c4ac1",
+      "source": "guidelines/MoH-me-health-2026-funding-nursing-care-hospitalization-Hebrew.html"
+    },
+    "question/mcq-1746223bed498785265bad88/trap@6fbf673ba78c0f5b89cff7fb0678e0c50672c499545b7302e33ab10726a01698": {
+      "firstSix": "אשפוז במוסד סיעודי מסויים על פי",
+      "locator": "PDF p. 5",
+      "sha256": "a563ad8c60b0be751e7d858dfee48f53ada1df83387b8397cfbb7476bd17c7be",
+      "source": "law/files_circulars_mk_MK08_2018.pdf"
+    },
+    "question/mcq-17ffdb5005ad7839e6702175/opening@00880df780e596a554606ebc0361135e7a6ff2f2722e6df11dda681fe7a35c02": {
+      "firstSix": "משרד הב ריאות האגף לגריאטריה נהלי",
+      "locator": "PDF p. 8",
+      "sha256": "fca3991db2252f4bb138d9b295c64c14756e5bd54922363de2b478d33de8174e",
+      "source": "guidelines/MoH-ng-0-1-2-geriatric-procedure-Hebrew.pdf"
+    },
+    "question/mcq-17ffdb5005ad7839e6702175/opening@edaddbc7081efcafa336d1dd4ae5319169a71f788ce9772539853c31fd3cf12c": {
+      "firstSix": "משרד הב ריאות האגף לגריאטריה נהלי",
+      "locator": "PDF p. 8",
+      "sha256": "fca3991db2252f4bb138d9b295c64c14756e5bd54922363de2b478d33de8174e",
+      "source": "guidelines/MoH-ng-0-1-2-geriatric-procedure-Hebrew.pdf"
+    },
+    "question/mcq-17ffdb5005ad7839e6702175/option/0@a0f5d1f57e57bfc092dcf01b5e23f0d26563c1ba269bb7a9174a242a375c74f8": {
+      "firstSix": "משרד הב ריאות האגף לגריאטריה נהלי",
+      "locator": "PDF p. 8",
+      "sha256": "fca3991db2252f4bb138d9b295c64c14756e5bd54922363de2b478d33de8174e",
+      "source": "guidelines/MoH-ng-0-1-2-geriatric-procedure-Hebrew.pdf"
+    },
+    "question/mcq-17ffdb5005ad7839e6702175/option/1@b057426e67e49f10d282132f9412c47f880e0a898e83a05b62f5687e331117aa": {
+      "firstSix": "משרד הב ריאות האגף לגריאטריה נהלי",
+      "locator": "PDF p. 8",
+      "sha256": "fca3991db2252f4bb138d9b295c64c14756e5bd54922363de2b478d33de8174e",
+      "source": "guidelines/MoH-ng-0-1-2-geriatric-procedure-Hebrew.pdf"
+    },
+    "question/mcq-17ffdb5005ad7839e6702175/option/2@3c36bfbbe2db2cd0133e894881ccea8c17222a90935a816c516397ec4d0eafc2": {
+      "firstSix": "משרד הב ריאות האגף לגריאטריה נהלי",
+      "locator": "PDF p. 8",
+      "sha256": "fca3991db2252f4bb138d9b295c64c14756e5bd54922363de2b478d33de8174e",
+      "source": "guidelines/MoH-ng-0-1-2-geriatric-procedure-Hebrew.pdf"
+    },
+    "question/mcq-17ffdb5005ad7839e6702175/option/3@be0dbf9d5d912e7cf216eb16779195f9a271a51dbb8988e083dac3715158ca40": {
+      "firstSix": "משרד הב ריאות האגף לגריאטריה נהלי",
+      "locator": "PDF p. 8",
+      "sha256": "fca3991db2252f4bb138d9b295c64c14756e5bd54922363de2b478d33de8174e",
+      "source": "guidelines/MoH-ng-0-1-2-geriatric-procedure-Hebrew.pdf"
+    },
+    "question/mcq-17ffdb5005ad7839e6702175/trap@a0f46a676a2fa542ec92635ff04d552dbc59bb698d8603b5a662e2bae4206943": {
+      "firstSix": "משרד הב ריאות האגף לגריאטריה נהלי",
+      "locator": "PDF p. 8",
+      "sha256": "fca3991db2252f4bb138d9b295c64c14756e5bd54922363de2b478d33de8174e",
+      "source": "guidelines/MoH-ng-0-1-2-geriatric-procedure-Hebrew.pdf"
+    },
+    "question/mcq-18de930f3abfdec1027fa5a9/opening@8100c264754160732853aebb86e9c3ccb3a24b59b8c358af4183bfe0d3381ab3": {
+      "firstSix": "אשפוז לפני סיום תהליכי הזכאות במקרים",
+      "locator": "PDF p. 19",
+      "sha256": "7460e1943918842dc4fb8795bb472f219275c7f395652521170c2eefb3b7bbfd",
+      "source": "law/files_circulars_mk_MK08_2018.pdf"
+    },
+    "question/mcq-18de930f3abfdec1027fa5a9/opening@f4985ec110d1ec0690d077c5f957d19a26370506970ae3275cc3d0ac65b6ec70": {
+      "firstSix": "חשוב לציין המשפחה תידרש לשאת בתשלום",
+      "locator": "section: האם אפשר להתאשפז לפני חתימה על כתבי ההתחייבויות והוראות הקבע?",
+      "sha256": "6ddde07d735f6299e59eb206e98496589d40074a6d7432af89bab2a101c72355",
+      "source": "guidelines/MoH-me-health-2026-funding-nursing-care-hospitalization-Hebrew.html"
+    },
+    "question/mcq-18de930f3abfdec1027fa5a9/option/0@7221bfd3719181530e0a6406456f55e56f4b14a12eb860a10063a036c5de025a": {
+      "firstSix": "חשוב לציין המשפחה תידרש לשאת בתשלום",
+      "locator": "section: האם אפשר להתאשפז לפני חתימה על כתבי ההתחייבויות והוראות הקבע?",
+      "sha256": "6ddde07d735f6299e59eb206e98496589d40074a6d7432af89bab2a101c72355",
+      "source": "guidelines/MoH-me-health-2026-funding-nursing-care-hospitalization-Hebrew.html"
+    },
+    "question/mcq-18de930f3abfdec1027fa5a9/option/1@c87dd353fcd5ad9a6880284fa17c625a703828c2d9eda74265ba8dbd07ed2915": {
+      "firstSix": "ההחלטה נתונה לשיקול הדעת של רופא",
+      "locator": "section: האם אפשר להתאשפז לפני חתימה על כתבי ההתחייבויות והוראות הקבע?",
+      "sha256": "44273ff68eed627316c07bc71defeaf68337ebae0cadefadf5c3076bac23466f",
+      "source": "guidelines/MoH-me-health-2026-funding-nursing-care-hospitalization-Hebrew.html"
+    },
+    "question/mcq-18de930f3abfdec1027fa5a9/option/2@2e7f5e3c246f4d805497d15d5a841cb60f491fddbfd2b13f83b08542f88bdc36": {
+      "firstSix": "חשוב לציין המשפחה תידרש לשאת בתשלום",
+      "locator": "section: האם אפשר להתאשפז לפני חתימה על כתבי ההתחייבויות והוראות הקבע?",
+      "sha256": "6ddde07d735f6299e59eb206e98496589d40074a6d7432af89bab2a101c72355",
+      "source": "guidelines/MoH-me-health-2026-funding-nursing-care-hospitalization-Hebrew.html"
+    },
+    "question/mcq-18de930f3abfdec1027fa5a9/option/3@7dca01a302fed2e58969a70e06d1683ba8722b5b3713667bd255029e43f9538b": {
+      "firstSix": "במקרים חריגים בלבד אפשר להפנות מטופל",
+      "locator": "section: האם אפשר להתאשפז לפני חתימה על כתבי ההתחייבויות והוראות הקבע?",
+      "sha256": "8e4155f0f89fb8ded19593944291deca5d6725bde0461273624d5dafc17c6304",
+      "source": "guidelines/MoH-me-health-2026-funding-nursing-care-hospitalization-Hebrew.html"
+    },
+    "question/mcq-18de930f3abfdec1027fa5a9/trap@1be2912db0aa3081a912c647cbe70e60e06c13831c839d2eae2b56f17c409778": {
+      "firstSix": "חשוב לציין המשפחה תידרש לשאת בתשלום",
+      "locator": "section: האם אפשר להתאשפז לפני חתימה על כתבי ההתחייבויות והוראות הקבע?",
+      "sha256": "6ddde07d735f6299e59eb206e98496589d40074a6d7432af89bab2a101c72355",
+      "source": "guidelines/MoH-me-health-2026-funding-nursing-care-hospitalization-Hebrew.html"
+    },
+    "question/mcq-27b76fde00a847d833730e10/opening@b13051b46aa01871007657233f6f9ee783a69f9c5ff9f1f6078b71653937ffb6": {
+      "firstSix": "בדיקה תפקוד על ידי מעריך מוסמך",
+      "locator": "section: בדיקת יכולת התפקוד תתאפשר במספר דרכים:",
+      "sha256": "ca752a474f6e94121a36397ea672704dc26f2f34843ff2624291ca7353ca4196",
+      "source": "guidelines/BTL-long-term-care-ADL-assessment-Hebrew.html"
+    },
+    "question/mcq-27b76fde00a847d833730e10/opening@d096607bf55616bee006278d510ebf46a6c419b97df63112c85bf009d344fbcb": {
+      "firstSix": "אם אינך מקבל גמלת סיעוד והתאשפזת",
+      "locator": "section: אשפוז בבית חולים",
+      "sha256": "0f5a97b8fa6f8f597bf9f92ea0084746f677b20fce72aa56bdd771ebc79f5c8a",
+      "source": "guidelines/BTL-long-term-care-benefit-eligibility-zakaut-Hebrew.html"
+    },
+    "question/mcq-27b76fde00a847d833730e10/option/0@c0f6b4bb690aa3546e640d8da2d4050b31962a77864a750419b550153b4b43f1": {
+      "firstSix": "אם אתה מקבל גמלת סיעוד והתאשפזת",
+      "locator": "section: אשפוז בבית חולים",
+      "sha256": "c0bf2eef6d7ddb51b2b5271b255bc1f79f38ba6e7fa0d033522d142394616615",
+      "source": "guidelines/BTL-long-term-care-benefit-eligibility-zakaut-Hebrew.html"
+    },
+    "question/mcq-27b76fde00a847d833730e10/option/1@f414b5cf3856fec97455df86078f1f3ba77a08cf726eeea7e38c6829024b3d41": {
+      "firstSix": "לבקשה יש לצרף אישור רפואי הנקרא",
+      "locator": "section: אשפוז בבית חולים",
+      "sha256": "3af179a6d543141ce5f707842025857f27a945b080c76a7b8bb2b09ead666cea",
+      "source": "guidelines/BTL-long-term-care-benefit-eligibility-zakaut-Hebrew.html"
+    },
+    "question/mcq-27b76fde00a847d833730e10/option/2@8b47d5cf40bd15e154a72490f62a9934217bf6745e570fefc3c70180bed007c9": {
+      "firstSix": "לבקשה יש לצרף אישור רפואי הנקרא",
+      "locator": "section: אשפוז בבית חולים",
+      "sha256": "3af179a6d543141ce5f707842025857f27a945b080c76a7b8bb2b09ead666cea",
+      "source": "guidelines/BTL-long-term-care-benefit-eligibility-zakaut-Hebrew.html"
+    },
+    "question/mcq-27b76fde00a847d833730e10/option/3@18eee4418226e012c06ce658df7390624b8baa58c5f65cee9355677d7718402c": {
+      "firstSix": "בדיקה תפקוד על ידי מעריך מוסמך",
+      "locator": "section: בדיקת יכולת התפקוד תתאפשר במספר דרכים:",
+      "sha256": "ca752a474f6e94121a36397ea672704dc26f2f34843ff2624291ca7353ca4196",
+      "source": "guidelines/BTL-long-term-care-ADL-assessment-Hebrew.html"
+    },
+    "question/mcq-27b76fde00a847d833730e10/trap@17f47708b650320380d3803ddc02f4d0e8b6e47e21a87e1ecb84ab9f1bf389e1": {
+      "firstSix": "לבקשה יש לצרף אישור רפואי הנקרא",
+      "locator": "section: אשפוז בבית חולים",
+      "sha256": "3af179a6d543141ce5f707842025857f27a945b080c76a7b8bb2b09ead666cea",
+      "source": "guidelines/BTL-long-term-care-benefit-eligibility-zakaut-Hebrew.html"
+    },
+    "question/mcq-29d1610e0d1e89ee622a6512/opening@042398c51b92b4edc5ab126407a1464c357a55531939c885e05d877dd07f69ec": {
+      "firstSix": "טיפול צמוד עם עומס טיפולי רב",
+      "locator": "PDF p. 3",
+      "sha256": "46357a8068fd3e700294f418ba8ef33dbee8ff06da17fdd738eebbeb67e40119",
+      "source": "law/ng-0-2-1.pdf"
+    },
+    "question/mcq-29d1610e0d1e89ee622a6512/opening@312ea5c6180ec797c7f36f3e233ecacb6f3e1be83721e0014ba9317686d1fad9": {
+      "firstSix": "4 בעיות נשימתיות הדורשות א טיפול",
+      "locator": "PDF p. 3",
+      "sha256": "80b17d88d1b2146fc9b4c1d5f63783d37a37591cd9a9d019c48d52aa643d66a6",
+      "source": "law/ng-0-2-1.pdf"
+    },
+    "question/mcq-29d1610e0d1e89ee622a6512/option/0@d1c875427f74904c1218b0da08997e171151d6549e160d7bd58f2c86e3875eb7": {
+      "firstSix": "10 מטופל בהנשמה ממושכת חולה הזקוק",
+      "locator": "PDF p. 4",
+      "sha256": "31b6e4665e9d8607aa929d3dd4bd8c0af8aa8e77c909f92de13a212f7223a175",
+      "source": "law/ng-0-2-1.pdf"
+    },
+    "question/mcq-29d1610e0d1e89ee622a6512/option/1@0a4c9fc40c376b74c04585a36b6f61e240078177ef6260ef1460681670586a8e": {
+      "firstSix": "4 בעיות נשימתיות הדורשות א טיפול",
+      "locator": "PDF p. 3",
+      "sha256": "80b17d88d1b2146fc9b4c1d5f63783d37a37591cd9a9d019c48d52aa643d66a6",
+      "source": "law/ng-0-2-1.pdf"
+    },
+    "question/mcq-29d1610e0d1e89ee622a6512/option/2@f1d24e3c36ce3cfa52cd517e2d667fe7719977b0f6350954d439280ed60a2093": {
+      "firstSix": "משרד הבריאות האגף לגריאטריה נהלי בתי",
+      "locator": "PDF p. 4",
+      "sha256": "7eb0ef3264ae11f42f7cae4386b9e210cf1129ce7c4a3bf1b8ccbbc1a5801bca",
+      "source": "law/ng-0-2-1.pdf"
+    },
+    "question/mcq-29d1610e0d1e89ee622a6512/option/3@bb0830b705ad1e7680075254ea3bfafacfcd6d5871fd038cdf3ed4276e28dfd4": {
+      "firstSix": "4 בעיות נשימתיות הדורשות א טיפול",
+      "locator": "PDF p. 3",
+      "sha256": "80b17d88d1b2146fc9b4c1d5f63783d37a37591cd9a9d019c48d52aa643d66a6",
+      "source": "law/ng-0-2-1.pdf"
+    },
+    "question/mcq-29d1610e0d1e89ee622a6512/trap@93413396b8bc96933665c3474f7c2363bcfffcdc6b690a237a44cc8e22ea49c2": {
+      "firstSix": "4 בעיות נשימתיות הדורשות א טיפול",
+      "locator": "PDF p. 3",
+      "sha256": "80b17d88d1b2146fc9b4c1d5f63783d37a37591cd9a9d019c48d52aa643d66a6",
+      "source": "law/ng-0-2-1.pdf"
+    },
+    "question/mcq-304ceca59a3527f9b1f4d802/opening@13b4cf48aabbb860545217a8a5adc853760fc44f2b319946af3fe8e4105947b0": {
+      "firstSix": "לפנותJלקבלתJחוותJדעתJנוספתJשלJרופאJמומחהJבגריאטריהJאוJבשיקוםJ המקובלJומוסכםJעלJדעתJהגורםJהמבטח",
+      "locator": "PDF p. 3",
+      "sha256": "c7e57a181cfd1d0a3dd0082220b4c5a5108114267bfc4ab17a361f2aff7fa276",
+      "source": "guidelines/MoH-MR-26-2010-Hebrew-transfer-status.pdf"
+    },
+    "question/mcq-304ceca59a3527f9b1f4d802/opening@b3d1eb6a661c9c62a7a0f9602a79772b885c39ee4d046676e06bd4b75c4291b2": {
+      "firstSix": "איJההסכמהJתתועדJותפורטJברשומתJהמטופל JJ",
+      "locator": "PDF p. 3",
+      "sha256": "a5607af31eb43140151b6f021503d6a921825ff5979e60fd0d4d2257bfc42f72",
+      "source": "guidelines/MoH-MR-26-2010-Hebrew-transfer-status.pdf"
+    },
+    "question/mcq-304ceca59a3527f9b1f4d802/option/0@d321dac730d222efcc08432c81ac29143138e210f4af75a9d49b8f8befb27fd0": {
+      "firstSix": "לפנותJלקבלתJחוותJדעתJנוספתJשלJרופאJמומחהJבגריאטריהJאוJבשיקוםJ המקובלJומוסכםJעלJדעתJהגורםJהמבטח",
+      "locator": "PDF p. 3",
+      "sha256": "c7e57a181cfd1d0a3dd0082220b4c5a5108114267bfc4ab17a361f2aff7fa276",
+      "source": "guidelines/MoH-MR-26-2010-Hebrew-transfer-status.pdf"
+    },
+    "question/mcq-304ceca59a3527f9b1f4d802/option/1@cf0998551e96d17a22a34dcf3de2c3381163f365fa14df822b255de78ec68666": {
+      "firstSix": "לפנותJלקבלתJחוותJדעתJנוספתJשלJרופאJמומחהJבגריאטריהJאוJבשיקוםJ המקובלJומוסכםJעלJדעתJהגורםJהמבטח",
+      "locator": "PDF p. 3",
+      "sha256": "c7e57a181cfd1d0a3dd0082220b4c5a5108114267bfc4ab17a361f2aff7fa276",
+      "source": "guidelines/MoH-MR-26-2010-Hebrew-transfer-status.pdf"
+    },
+    "question/mcq-304ceca59a3527f9b1f4d802/option/2@0146fa888dd1b26d13360612aace5db31c4bcba784df4139e97372c0ed6aaeec": {
+      "firstSix": "לפנותJלקבלתJחוותJדעתJנוספתJשלJרופאJמומחהJבגריאטריהJאוJבשיקוםJ המקובלJומוסכםJעלJדעתJהגורםJהמבטח",
+      "locator": "PDF p. 3",
+      "sha256": "c7e57a181cfd1d0a3dd0082220b4c5a5108114267bfc4ab17a361f2aff7fa276",
+      "source": "guidelines/MoH-MR-26-2010-Hebrew-transfer-status.pdf"
+    },
+    "question/mcq-304ceca59a3527f9b1f4d802/option/3@f17c9636cfb007496d77ccc35ba27b9b001a24a3e56d5729b9f57c119b7e81c4": {
+      "firstSix": "לפנותJלקבלתJחוותJדעתJנוספתJשלJרופאJמומחהJבגריאטריהJאוJבשיקוםJ המקובלJומוסכםJעלJדעתJהגורםJהמבטח",
+      "locator": "PDF p. 3",
+      "sha256": "c7e57a181cfd1d0a3dd0082220b4c5a5108114267bfc4ab17a361f2aff7fa276",
+      "source": "guidelines/MoH-MR-26-2010-Hebrew-transfer-status.pdf"
+    },
+    "question/mcq-304ceca59a3527f9b1f4d802/trap@fb4468c70a568685e417eb017c4b173bed53eb701eff436fb351e9cf40b7c5ff": {
+      "firstSix": "לפנותJלקבלתJחוותJדעתJנוספתJשלJרופאJמומחהJבגריאטריהJאוJבשיקוםJ המקובלJומוסכםJעלJדעתJהגורםJהמבטח",
+      "locator": "PDF p. 3",
+      "sha256": "c7e57a181cfd1d0a3dd0082220b4c5a5108114267bfc4ab17a361f2aff7fa276",
+      "source": "guidelines/MoH-MR-26-2010-Hebrew-transfer-status.pdf"
+    },
+    "question/mcq-40559ed4acb62c9fbd2e6954/opening@5ee73d01ef69de4d38c4ac7da80d489b6f7832ab4087bb2af21a93f87b2f839a": {
+      "firstSix": "אמותJמידהJלאשפוזJמ טופלJבמחלקהJלסיעודJמורכבJ JJ 4.1 ה מטופלJמוגדרJכסיעודיJאוJתשושJנפשJ",
+      "locator": "PDF p. 2",
+      "sha256": "dec658a49909d43560d96f96d8881c2ccf8e27543fdf5b10ca052f24933a82c7",
+      "source": "law/MoH-MR-04-2010-complex-nursing-geriatric-ward-standards-Hebrew.pdf"
+    },
+    "question/mcq-40559ed4acb62c9fbd2e6954/opening@c9801f8554fb6262a6a206fe51269019a5d75db624e5dea5537505c1701d657b": {
+      "firstSix": "משרד הבריאות האגף לגריאטריה נהלי בתי",
+      "locator": "PDF p. 4",
+      "sha256": "7eb0ef3264ae11f42f7cae4386b9e210cf1129ce7c4a3bf1b8ccbbc1a5801bca",
+      "source": "law/ng-0-2-1.pdf"
+    },
+    "question/mcq-40559ed4acb62c9fbd2e6954/option/0@d9814d77f0fd02570f69685a20958a93cc393b3cd81b713c5186ed66d170faad": {
+      "firstSix": "משרד הבריאות האגף לגריאטריה נהלי בתי",
+      "locator": "PDF p. 4",
+      "sha256": "7eb0ef3264ae11f42f7cae4386b9e210cf1129ce7c4a3bf1b8ccbbc1a5801bca",
+      "source": "law/ng-0-2-1.pdf"
+    },
+    "question/mcq-40559ed4acb62c9fbd2e6954/option/1@2ed6473303bd25c9c657ce2bf5a01169ef339b4dbcbadb9dbf36f30ec396893d": {
+      "firstSix": "משרד הבריאות האגף לגריאטריה נהלי בתי",
+      "locator": "PDF p. 4",
+      "sha256": "7eb0ef3264ae11f42f7cae4386b9e210cf1129ce7c4a3bf1b8ccbbc1a5801bca",
+      "source": "law/ng-0-2-1.pdf"
+    },
+    "question/mcq-40559ed4acb62c9fbd2e6954/option/2@4a21240483e71f049b70cb5dcd1a66b9bf327f90f7c021fac7fb9607125642bd": {
+      "firstSix": "JJ ב מטופלJתת-אקוטי JשאינוJסיעודיJ J תשושJנפשJבאופןJקבועJוהינוJ",
+      "locator": "PDF p. 3",
+      "sha256": "968ff30cf3108bc39dcb10713424f4c2f130b634520b7dd2d550ae7666d633d5",
+      "source": "law/MoH-MR-04-2010-complex-nursing-geriatric-ward-standards-Hebrew.pdf"
+    },
+    "question/mcq-40559ed4acb62c9fbd2e6954/option/3@c977f875d5cba6623869e1510fe1281dfd9d9f4147e930ff844e11712ba247b6": {
+      "firstSix": "אמותJמידהJלאשפוזJמ טופלJבמחלקהJלסיעודJמורכבJ JJ 4.1 ה מטופלJמוגדרJכסיעודיJאוJתשושJנפשJ",
+      "locator": "PDF p. 2",
+      "sha256": "dec658a49909d43560d96f96d8881c2ccf8e27543fdf5b10ca052f24933a82c7",
+      "source": "law/MoH-MR-04-2010-complex-nursing-geriatric-ward-standards-Hebrew.pdf"
+    },
+    "question/mcq-40559ed4acb62c9fbd2e6954/trap@7e1d69d9b31f05376c71778ecb44716a35bf709082f2c9fb6577d1657df1b8de": {
+      "firstSix": "JJ ב מטופלJתת-אקוטי JשאינוJסיעודיJ J תשושJנפשJבאופןJקבועJוהינוJ",
+      "locator": "PDF p. 3",
+      "sha256": "968ff30cf3108bc39dcb10713424f4c2f130b634520b7dd2d550ae7666d633d5",
+      "source": "law/MoH-MR-04-2010-complex-nursing-geriatric-ward-standards-Hebrew.pdf"
+    },
+    "question/mcq-4d5ff3bcf9013e5abdd0f284/opening@688ed7ba4824207d761d528032817902b9bfd89b64c252276346ae13de3ce0bd": {
+      "firstSix": "אם אתה מקבל גמלת סיעוד ואתה",
+      "locator": "section: מגורים בבית אבות",
+      "sha256": "91bccec2c0139e533f7f41e907ee674f5d4dbea801a1769afbc1fe969999bf24",
+      "source": "guidelines/BTL-long-term-care-benefit-eligibility-zakaut-Hebrew.html"
+    },
+    "question/mcq-4d5ff3bcf9013e5abdd0f284/opening@87a916b14f9eea7761b31afc7ea1e9266433e884d997a56d2c16e662289d1bf0": {
+      "firstSix": "אם אתה גר במוסד סיעודי ת",
+      "locator": "section: מגורים במוסד סיעודי",
+      "sha256": "b9df3032b9371d7464e33467cb3937f687688bb3f6398dc9b08cb70a80035606",
+      "source": "guidelines/BTL-long-term-care-benefit-eligibility-zakaut-Hebrew.html"
+    },
+    "question/mcq-4d5ff3bcf9013e5abdd0f284/option/0@fb78c26844e129ccb36dc4d23d8f83cd60581b61e3b117a1b2b6dbc890f3d58b": {
+      "firstSix": "אם אתה מקבל גמלת סיעוד ואתה",
+      "locator": "section: מגורים בבית אבות",
+      "sha256": "91bccec2c0139e533f7f41e907ee674f5d4dbea801a1769afbc1fe969999bf24",
+      "source": "guidelines/BTL-long-term-care-benefit-eligibility-zakaut-Hebrew.html"
+    },
+    "question/mcq-4d5ff3bcf9013e5abdd0f284/option/1@24a17cf6c644af6639e38bb6c26851c316fe031c21c10075428c2d090d960f19": {
+      "firstSix": "אם אתה גר במוסד סיעודי ת",
+      "locator": "section: מגורים במוסד סיעודי",
+      "sha256": "b9df3032b9371d7464e33467cb3937f687688bb3f6398dc9b08cb70a80035606",
+      "source": "guidelines/BTL-long-term-care-benefit-eligibility-zakaut-Hebrew.html"
+    },
+    "question/mcq-4d5ff3bcf9013e5abdd0f284/option/2@e9c4c0ceeeac86358328f307a489066010e39ba3ce02021d1990e9b95c74beb6": {
+      "firstSix": "לא ת היה זכאי לגמלת סיעוד",
+      "locator": "section: מגורים במוסד סיעודי",
+      "sha256": "31b16b422cf24a23c18297c9bec0ccd7cc5b3c2178afaa81ea9f4af8b10998aa",
+      "source": "guidelines/BTL-long-term-care-benefit-eligibility-zakaut-Hebrew.html"
+    },
+    "question/mcq-4d5ff3bcf9013e5abdd0f284/option/3@9cff723b0635502d1cfc72c70566cbdc81fc9e0df012c9976b4eed198ee581f3": {
+      "firstSix": "אם אתה שוהה במוסד בפיקוח משרד",
+      "locator": "section: מגורים במוסד סיעודי",
+      "sha256": "74d318d7810a321ae7270559ecf27975c8ac5e32b90eb2fa21dbe8d825fe823c",
+      "source": "guidelines/BTL-long-term-care-benefit-eligibility-zakaut-Hebrew.html"
+    },
+    "question/mcq-4d5ff3bcf9013e5abdd0f284/trap@518f744124b46eb922bb2f169f2ed245f3c17d156a82609261127a3c3ae56da2": {
+      "firstSix": "אם אתה גר במוסד סיעודי ת",
+      "locator": "section: מגורים במוסד סיעודי",
+      "sha256": "b9df3032b9371d7464e33467cb3937f687688bb3f6398dc9b08cb70a80035606",
+      "source": "guidelines/BTL-long-term-care-benefit-eligibility-zakaut-Hebrew.html"
+    },
+    "question/mcq-5e5f55bf19cc80f1c05a891f/opening@e368fcd220753587716fcb386b41a3fabbeeb44be48b28d44a3f9788d3b307e5": {
+      "firstSix": "J Jהתנאים Jהמשפחתיים J סוציאליים Jוהסביבתיים",
+      "locator": "PDF p. 6",
+      "sha256": "b3e0a472117cd02583e71133d69c9a9184243e90d4a515ebb609b68190404bde",
+      "source": "guidelines/MoH-MR-04-2009-geriatric-rehabilitation-circular-Hebrew.pdf"
+    },
+    "question/mcq-5e5f55bf19cc80f1c05a891f/opening@f659414cf8b1afc9f70c260d52c1afa0dd0c49a21f803d14fc6762b4d7363907": {
+      "firstSix": "JJ 4.3.2 פ צעJלחץJ פצעיםJבדרגהJ3-4 J",
+      "locator": "PDF p. 2",
+      "sha256": "99b800be7b395bbbe4648382ee2755b4f3664635f0d17a3a3ca2c6d1ffb6f2d4",
+      "source": "law/MoH-MR-04-2010-complex-nursing-geriatric-ward-standards-Hebrew.pdf"
+    },
+    "question/mcq-5e5f55bf19cc80f1c05a891f/option/0@0d0a75466a9596f23aaed4fc9a7a0ca6265312b38edf315cc3df89730e3906cd": {
+      "firstSix": "8 מטופל שיקומי מטופל הזקוק לטיפול",
+      "locator": "PDF p. 3",
+      "sha256": "981f87479963442129540be6324a2ed573ddb45bf1bc457ff0e0b142eff916c3",
+      "source": "law/ng-0-2-1.pdf"
+    },
+    "question/mcq-5e5f55bf19cc80f1c05a891f/option/1@579524619dfe387ed80d57ecbb36054f87f5d9dc052d3f6dfc6d80c6906574fb": {
+      "firstSix": "JכלJמטופלJעםJפוטנציאלJשיקום J כפיJשנקבעJבחוזריJמינהלJרפואה",
+      "locator": "PDF p. 3",
+      "sha256": "a98b8fc00750e09463db7687a041cb3f73323703bc979824d9787809a1257633",
+      "source": "law/MoH-MR-04-2010-complex-nursing-geriatric-ward-standards-Hebrew.pdf"
+    },
+    "question/mcq-5e5f55bf19cc80f1c05a891f/option/2@beddce36315c722ed3fe8cc4a981c69f1d7b392ed8d3db3a183e802178a1aecc": {
+      "firstSix": "J Jהתנאים Jהמשפחתיים J סוציאליים Jוהסביבתיים",
+      "locator": "PDF p. 6",
+      "sha256": "b3e0a472117cd02583e71133d69c9a9184243e90d4a515ebb609b68190404bde",
+      "source": "guidelines/MoH-MR-04-2009-geriatric-rehabilitation-circular-Hebrew.pdf"
+    },
+    "question/mcq-5e5f55bf19cc80f1c05a891f/option/3@83e0c121dccd44347a9aa558896bdff11ef15eb0712fc26147c0bfa5015c6f2c": {
+      "firstSix": "J Jהתנאים Jהמשפחתיים J סוציאליים Jוהסביבתיים",
+      "locator": "PDF p. 6",
+      "sha256": "b3e0a472117cd02583e71133d69c9a9184243e90d4a515ebb609b68190404bde",
+      "source": "guidelines/MoH-MR-04-2009-geriatric-rehabilitation-circular-Hebrew.pdf"
+    },
+    "question/mcq-5e5f55bf19cc80f1c05a891f/trap@a8438379af87dc421cb541e8b4dbad0caa2269ad073cddc8e6bab23d7bc92333": {
+      "firstSix": "5.3 JJמצביםJשאינםJמונעיםJואינםJJדוחיםJטיפולJשיקומי א.JJ פצעJלחץJJאשרJלאJמונעJאתJביצועJטיפולJשיקומיJאיננוJמהווהJהתוויתJנגד להפניהJלמסגרתJשיקומית",
+      "locator": "PDF p. 4",
+      "sha256": "8674781637d480038204e2a36402fd3ff7c0cde38e6585bd30a9d352113d2114",
+      "source": "guidelines/MoH-MR-04-2009-geriatric-rehabilitation-circular-Hebrew.pdf"
+    },
+    "question/mcq-678806c4c281c1ce1b8af42f/opening@d7f4b8338e0c9438fbc15ac4818fcfb97361fe4d92f425480b3e704a84a5fb9f": {
+      "firstSix": "המטופל בן/בת הזוג של המטופל 21",
+      "locator": "PDF p. 2",
+      "sha256": "2fcc5a857950d7f31da892bbf56e1b5019caaff62004c9a671665fe2d826226d",
+      "source": "law/files_circulars_mk_MK08_2018.pdf"
+    },
+    "question/mcq-678806c4c281c1ce1b8af42f/opening@e16e72ac028cbb8b7b9d6bcdcbf2ae1ce441c3b31eb0227915f9753fbbe3bf0f": {
+      "firstSix": "בן/בת בגיר/ה של מטופל המתגורר/ת בחו",
+      "locator": "PDF p. 14",
+      "sha256": "6be59656b4308045433d60beae17b0a615f923cec8787e4fd8c2c04a6f7740c5",
+      "source": "law/files_circulars_mk_MK08_2018.pdf"
+    },
+    "question/mcq-678806c4c281c1ce1b8af42f/option/0@0779ae84793df35b3dfc1d526f7200911bfca5d8550749f87c975e49afbcdc6b": {
+      "firstSix": "המטופל בן/בת הזוג של המטופל 21",
+      "locator": "PDF p. 2",
+      "sha256": "2fcc5a857950d7f31da892bbf56e1b5019caaff62004c9a671665fe2d826226d",
+      "source": "law/files_circulars_mk_MK08_2018.pdf"
+    },
+    "question/mcq-678806c4c281c1ce1b8af42f/option/1@d4887e14da1e2e0da8c553663a28c619077e35dc2cee4de343dde09f2e306114": {
+      "firstSix": "21 הכנסות שוטפות של בנים/בנות של",
+      "locator": "PDF p. 2",
+      "sha256": "5ffec7eb30597305271624d29747d1f75b8d019aec394ef1a2bfc4edb47a048a",
+      "source": "law/files_circulars_mk_MK08_2018.pdf"
+    },
+    "question/mcq-678806c4c281c1ce1b8af42f/option/2@f05c1cf9740e77dcd2e94f065eb7eb14e58a06644c56d2a8950c2f2c2b7694ca": {
+      "firstSix": "21 בן/בת של המטופל כולל מאומץ",
+      "locator": "PDF p. 4",
+      "sha256": "4743fa3968c0ba3c3d2fa2b7c5251ce66520ff694ef556776af0776998754cb1",
+      "source": "law/files_circulars_mk_MK08_2018.pdf"
+    },
+    "question/mcq-678806c4c281c1ce1b8af42f/option/3@275d2e46c444bafa6ff9793135f2fdb4b5e47c87b3b579231512c21e3951b198": {
+      "firstSix": "בן/בת בגיר/ה של מטופל המתגורר/ת בחו",
+      "locator": "PDF p. 14",
+      "sha256": "6be59656b4308045433d60beae17b0a615f923cec8787e4fd8c2c04a6f7740c5",
+      "source": "law/files_circulars_mk_MK08_2018.pdf"
+    },
+    "question/mcq-678806c4c281c1ce1b8af42f/trap@230a47f9b27bd4da5042838fb639692a372bcebf81b2df487a6af754d2cb1d5d": {
+      "firstSix": "בן/בת בגיר/ה של מטופל המתגורר/ת בחו",
+      "locator": "PDF p. 14",
+      "sha256": "6be59656b4308045433d60beae17b0a615f923cec8787e4fd8c2c04a6f7740c5",
+      "source": "law/files_circulars_mk_MK08_2018.pdf"
+    },
+    "question/mcq-74390ebe46364eff047cd0da/opening@ca908f7eec812acfa8ebfbb4e80288357abf2333122ae987c9b00148cbe2815e": {
+      "firstSix": "J Jסמכויות J JJ ה סמכוי",
+      "locator": "PDF p. 2",
+      "sha256": "13783a86e92b0b4db6433b5ffd49e9637ff322651d6e7ee2149ddfb9005af226",
+      "source": "guidelines/MoH-MR-26-2010-Hebrew-transfer-status.pdf"
+    },
+    "question/mcq-74390ebe46364eff047cd0da/opening@fdee45f5639ec59c3b3634785f30e578cd62397575143831c1b280755195b6c8": {
+      "firstSix": "J Jסמכויות J JJ ה סמכוי",
+      "locator": "PDF p. 2",
+      "sha256": "13783a86e92b0b4db6433b5ffd49e9637ff322651d6e7ee2149ddfb9005af226",
+      "source": "guidelines/MoH-MR-26-2010-Hebrew-transfer-status.pdf"
+    },
+    "question/mcq-74390ebe46364eff047cd0da/option/0@1fef120b83b473d8344af99a55ceb4677a4eb3643792709335e7ef531689667c": {
+      "firstSix": "J Jסמכויות J JJ ה סמכוי",
+      "locator": "PDF p. 2",
+      "sha256": "13783a86e92b0b4db6433b5ffd49e9637ff322651d6e7ee2149ddfb9005af226",
+      "source": "guidelines/MoH-MR-26-2010-Hebrew-transfer-status.pdf"
+    },
+    "question/mcq-74390ebe46364eff047cd0da/option/1@a7d7a18727e63a49e988e6225cefae46dd66c2af12066a5d14b97f4fbc24e3c3": {
+      "firstSix": "במקרים Jבהם Jיוגדר Jמטופל J J",
+      "locator": "PDF p. 2",
+      "sha256": "9e9c89e04962516b558916256b1f7b0f6b650614a554a9a6aab48f711701272f",
+      "source": "guidelines/MoH-MR-26-2010-Hebrew-transfer-status.pdf"
+    },
+    "question/mcq-74390ebe46364eff047cd0da/option/2@dd44d40b4a5900994b3caec71c11eebbfaa7e670610d870205ddbbe0230f24ef": {
+      "firstSix": "J Jסמכויות J JJ ה סמכוי",
+      "locator": "PDF p. 2",
+      "sha256": "13783a86e92b0b4db6433b5ffd49e9637ff322651d6e7ee2149ddfb9005af226",
+      "source": "guidelines/MoH-MR-26-2010-Hebrew-transfer-status.pdf"
+    },
+    "question/mcq-74390ebe46364eff047cd0da/option/3@a588bf71a209838724c094b990018439d7b16fb787ece82ede1b267bf1c69f69": {
+      "firstSix": "J Jסמכויות J JJ ה סמכוי",
+      "locator": "PDF p. 2",
+      "sha256": "13783a86e92b0b4db6433b5ffd49e9637ff322651d6e7ee2149ddfb9005af226",
+      "source": "guidelines/MoH-MR-26-2010-Hebrew-transfer-status.pdf"
+    },
+    "question/mcq-74390ebe46364eff047cd0da/trap@2a41c93fded2dd5928b2742b9c86ef022bfd1746b78d0df865078f43ff949445": {
+      "firstSix": "J Jסמכויות J JJ ה סמכוי",
+      "locator": "PDF p. 2",
+      "sha256": "13783a86e92b0b4db6433b5ffd49e9637ff322651d6e7ee2149ddfb9005af226",
+      "source": "guidelines/MoH-MR-26-2010-Hebrew-transfer-status.pdf"
+    },
+    "question/mcq-750dc14340fd38b5dbc81481/opening@1561a069ee78483871f67129a1cc4c78273c9896ed16c29d4efc038c4fb43430": {
+      "firstSix": "JJ 5 J J JשחרורJמביתJחוליםJכללי JJJ",
+      "locator": "PDF p. 3",
+      "sha256": "e57fabd2f765be52867a75aedb03b8264554097ac9665852c1c2eae3d067c211",
+      "source": "guidelines/MoH-MR-26-2010-Hebrew-transfer-status.pdf"
+    },
+    "question/mcq-750dc14340fd38b5dbc81481/opening@e1f8c2799e7bef6f2aa94eb097feec7faae77397911143af93f31b5bc6b415ff": {
+      "firstSix": "JJ 5.1.3 J JJ Jמטופל שהוגדרJכחולהJ",
+      "locator": "PDF p. 4",
+      "sha256": "3e30df38a2c21d442c6734d64cb8472828c294c6a9592473208f4b7d9870dcd7",
+      "source": "guidelines/MoH-MR-26-2010-Hebrew-transfer-status.pdf"
+    },
+    "question/mcq-750dc14340fd38b5dbc81481/option/0@1847949f118e6b1e8306e8cfccf6a11789158845b029225d12fcd73df6588a6e": {
+      "firstSix": "JJ 5.1.3 J JJ Jמטופל שהוגדרJכחולהJ",
+      "locator": "PDF p. 4",
+      "sha256": "3e30df38a2c21d442c6734d64cb8472828c294c6a9592473208f4b7d9870dcd7",
+      "source": "guidelines/MoH-MR-26-2010-Hebrew-transfer-status.pdf"
+    },
+    "question/mcq-750dc14340fd38b5dbc81481/option/1@de1426be5672819583840de8d5ff8e8c63dc4838cbafa49d8fce6a50bb0e30d9": {
+      "firstSix": "JJ 5.1.3 J JJ Jמטופל שהוגדרJכחולהJ",
+      "locator": "PDF p. 4",
+      "sha256": "3e30df38a2c21d442c6734d64cb8472828c294c6a9592473208f4b7d9870dcd7",
+      "source": "guidelines/MoH-MR-26-2010-Hebrew-transfer-status.pdf"
+    },
+    "question/mcq-750dc14340fd38b5dbc81481/option/2@1d0743d4f674b4c8f089df8e8512b795c0ddaf370becd7e241366ab83bd9a3ee": {
+      "firstSix": "JJ 5 J J JשחרורJמביתJחוליםJכללי JJJ",
+      "locator": "PDF p. 3",
+      "sha256": "e57fabd2f765be52867a75aedb03b8264554097ac9665852c1c2eae3d067c211",
+      "source": "guidelines/MoH-MR-26-2010-Hebrew-transfer-status.pdf"
+    },
+    "question/mcq-750dc14340fd38b5dbc81481/option/3@6657e3103cee535f0e8dafca07acd7b4d6b2fd370c8af411a61169ea600ac2dd": {
+      "firstSix": "JJ 5.1.3 J JJ Jמטופל שהוגדרJכחולהJ",
+      "locator": "PDF p. 4",
+      "sha256": "3e30df38a2c21d442c6734d64cb8472828c294c6a9592473208f4b7d9870dcd7",
+      "source": "guidelines/MoH-MR-26-2010-Hebrew-transfer-status.pdf"
+    },
+    "question/mcq-750dc14340fd38b5dbc81481/trap@5b790944b7813a781aaff52d80a82dbdfae3b9f487f0fd891ad95cb89e0000ae": {
+      "firstSix": "JJ 5.1.3 J JJ Jמטופל שהוגדרJכחולהJ",
+      "locator": "PDF p. 4",
+      "sha256": "3e30df38a2c21d442c6734d64cb8472828c294c6a9592473208f4b7d9870dcd7",
+      "source": "guidelines/MoH-MR-26-2010-Hebrew-transfer-status.pdf"
+    },
+    "question/mcq-75b1ccda7e9a630f8f985053/opening@6c7097d426ae884406004baf657bb18451ab32446725d802785d4a47639d4169": {
+      "firstSix": "יש לוודא כי למטופל קיימת אפשרות",
+      "locator": "PDF p. 5",
+      "sha256": "3931dc0f4040f3f70808708b9ac640d71eb52b322557770cf3465e95dafbae38",
+      "source": "guidelines/MoH-nursing-264-2026-discharge-Hebrew.pdf"
+    },
+    "question/mcq-75b1ccda7e9a630f8f985053/opening@9ef7bd74d245f3e400ceb1524b29ad10fb7bd8a78c89a6a7c69d2e363936a398": {
+      "firstSix": "יש לוודא כי למטופל קיימת אפשרות",
+      "locator": "PDF p. 5",
+      "sha256": "3931dc0f4040f3f70808708b9ac640d71eb52b322557770cf3465e95dafbae38",
+      "source": "guidelines/MoH-nursing-264-2026-discharge-Hebrew.pdf"
+    },
+    "question/mcq-75b1ccda7e9a630f8f985053/option/0@2cc5f797902c9939e10656a14653c764a71084642d00fef1a4ce7f73e239a405": {
+      "firstSix": "בעת המעבר מאשפוז לקהילה יש לוודא",
+      "locator": "PDF p. 5",
+      "sha256": "bfddef89560d81a9a6d4abd40a0c0eba1670fe7da7d4f81790bc08024b9162f7",
+      "source": "guidelines/MoH-nursing-264-2026-discharge-Hebrew.pdf"
+    },
+    "question/mcq-75b1ccda7e9a630f8f985053/option/1@77346cbcec2fd50fe627941015dd5a97ab1d12bb0895a8b00cf4b51027ea8fe4": {
+      "firstSix": "בדיק ת ה הבנ ה של",
+      "locator": "PDF p. 5",
+      "sha256": "9e2d3c60e3c4edfa8158e56431b5e3464f4d38ebf0482fb7e674c754cc89fda2",
+      "source": "guidelines/MoH-nursing-264-2026-discharge-Hebrew.pdf"
+    },
+    "question/mcq-75b1ccda7e9a630f8f985053/option/2@b31329fd26a32e1b29f7b926c234ca55c94cf61c08d001189fa4d5d49838c85c": {
+      "firstSix": "וידוא קבלת מרשמים לטיפול תרופתי בשחרור",
+      "locator": "PDF p. 5",
+      "sha256": "c643cd7172315aa767c92e455e46b3f71df6be7c82817bd273d1f99915dc29ab",
+      "source": "guidelines/MoH-nursing-264-2026-discharge-Hebrew.pdf"
+    },
+    "question/mcq-75b1ccda7e9a630f8f985053/option/3@f27c2aa2089d2ea94a5b88830cc4acc856153f640aa001c3740b9c5bb2483c91": {
+      "firstSix": "יש לוודא כי למטופל קיימת אפשרות",
+      "locator": "PDF p. 5",
+      "sha256": "3931dc0f4040f3f70808708b9ac640d71eb52b322557770cf3465e95dafbae38",
+      "source": "guidelines/MoH-nursing-264-2026-discharge-Hebrew.pdf"
+    },
+    "question/mcq-75b1ccda7e9a630f8f985053/trap@210dfcb228cae758bef2120cbac9ab53b1a555dfffb240d4fa2d0d073e88fb98": {
+      "firstSix": "יש לוודא כי למטופל קיימת אפשרות",
+      "locator": "PDF p. 5",
+      "sha256": "3931dc0f4040f3f70808708b9ac640d71eb52b322557770cf3465e95dafbae38",
+      "source": "guidelines/MoH-nursing-264-2026-discharge-Hebrew.pdf"
+    },
+    "question/mcq-8736631ae8431aab9f44b987/opening@e49be82221eff7418d28be6a4b1b49c4b3650cd222457cce7360248b9ca4efd8": {
+      "firstSix": "קצבה ממשרד הביטחון הטבה של עזרת",
+      "locator": "section: תנאי חמישי – אתה לא מקבל גמלה סיעודית אחרת מגוף ממשלתי",
+      "sha256": "596fad928b8de88d4522ff20b14e3c3a3eeea7a692fa008eaae17132cf8a2a32",
+      "source": "guidelines/BTL-long-term-care-benefit-eligibility-zakaut-Hebrew.html"
+    },
+    "question/mcq-8736631ae8431aab9f44b987/opening@f6381ffed7fe3cc562ebbde64670d37a8670e4c0fbe2899e646250b14d197089": {
+      "firstSix": "שים לב אם אתה מקבל ממשרד",
+      "locator": "section: תנאי חמישי – אתה לא מקבל גמלה סיעודית אחרת מגוף ממשלתי",
+      "sha256": "dd8f280f1d4e1845298a70188ec2581701f93b4493a0413cf4cd5d6658effc1d",
+      "source": "guidelines/BTL-long-term-care-benefit-eligibility-zakaut-Hebrew.html"
+    },
+    "question/mcq-8736631ae8431aab9f44b987/option/0@7dd1fbc4b5628df5d79a560abd2b5daaae28571227cb10b091c7d9ac926eb3f4": {
+      "firstSix": "קצבה ממשרד הביטחון הטבה של עזרת",
+      "locator": "section: תנאי חמישי – אתה לא מקבל גמלה סיעודית אחרת מגוף ממשלתי",
+      "sha256": "596fad928b8de88d4522ff20b14e3c3a3eeea7a692fa008eaae17132cf8a2a32",
+      "source": "guidelines/BTL-long-term-care-benefit-eligibility-zakaut-Hebrew.html"
+    },
+    "question/mcq-8736631ae8431aab9f44b987/option/1@52414549ee6b1166348241d5e992ea9db8996e7ec31a69fc480d5135e3cb4f4d": {
+      "firstSix": "קצבה ממשרד הביטחון הטבה של עזרת",
+      "locator": "section: תנאי חמישי – אתה לא מקבל גמלה סיעודית אחרת מגוף ממשלתי",
+      "sha256": "596fad928b8de88d4522ff20b14e3c3a3eeea7a692fa008eaae17132cf8a2a32",
+      "source": "guidelines/BTL-long-term-care-benefit-eligibility-zakaut-Hebrew.html"
+    },
+    "question/mcq-8736631ae8431aab9f44b987/option/2@e1b493dfaf13617f739fee869c43b725c9c91922ca2b4c47fbff678add944345": {
+      "firstSix": "שים לב אם אתה מקבל ממשרד",
+      "locator": "section: תנאי חמישי – אתה לא מקבל גמלה סיעודית אחרת מגוף ממשלתי",
+      "sha256": "dd8f280f1d4e1845298a70188ec2581701f93b4493a0413cf4cd5d6658effc1d",
+      "source": "guidelines/BTL-long-term-care-benefit-eligibility-zakaut-Hebrew.html"
+    },
+    "question/mcq-8736631ae8431aab9f44b987/option/3@e877d7e4d3d499c678244de351f00ac04bcc80439205cbfd25adea94c9185420": {
+      "firstSix": "שים לב אם אתה מקבל ממשרד",
+      "locator": "section: תנאי חמישי – אתה לא מקבל גמלה סיעודית אחרת מגוף ממשלתי",
+      "sha256": "dd8f280f1d4e1845298a70188ec2581701f93b4493a0413cf4cd5d6658effc1d",
+      "source": "guidelines/BTL-long-term-care-benefit-eligibility-zakaut-Hebrew.html"
+    },
+    "question/mcq-8736631ae8431aab9f44b987/trap@5b714c46f946ff41361ce4f2657adfa4fad3c368f3cb0a9671dc00ca122b4b9f": {
+      "firstSix": "קצבה ממשרד הביטחון הטבה של עזרת",
+      "locator": "section: תנאי חמישי – אתה לא מקבל גמלה סיעודית אחרת מגוף ממשלתי",
+      "sha256": "596fad928b8de88d4522ff20b14e3c3a3eeea7a692fa008eaae17132cf8a2a32",
+      "source": "guidelines/BTL-long-term-care-benefit-eligibility-zakaut-Hebrew.html"
+    },
+    "question/mcq-87eb0aeda40fecf288aad831/opening@94c6cde660aee7d6b9b57b1ba4e34a5887472d056f7c374e7358fb9a55c2816d": {
+      "firstSix": "על המוסד לאפשר את שהייתו על",
+      "locator": "PDF p. 8",
+      "sha256": "fe155d56174eb84ac9b6a26b8581a8959f79ba352b873c24c19cf9d5076a43f6",
+      "source": "guidelines/MoH-ng-0-1-2-geriatric-procedure-Hebrew.pdf"
+    },
+    "question/mcq-87eb0aeda40fecf288aad831/opening@db82a999e10a01d4faf4039bb043f19ac4f53b2ff26e0f38dbd9e3807734cf7f": {
+      "firstSix": "סיכום בטבלה אופק אישפוז פרוגנוזה הנחייה",
+      "locator": "PDF p. 8",
+      "sha256": "84cced23600a6803c4a00815d0525cabee657bb3fab5d4c22d982af174f40796",
+      "source": "guidelines/MoH-ng-0-1-2-geriatric-procedure-Hebrew.pdf"
+    },
+    "question/mcq-87eb0aeda40fecf288aad831/option/0@492139deffc5ad3f1b40bbe70d2aa64201ad1a5a9103974fad96bfe66c8c7c67": {
+      "firstSix": "על המוסד לאפשר את שהייתו על",
+      "locator": "PDF p. 8",
+      "sha256": "fe155d56174eb84ac9b6a26b8581a8959f79ba352b873c24c19cf9d5076a43f6",
+      "source": "guidelines/MoH-ng-0-1-2-geriatric-procedure-Hebrew.pdf"
+    },
+    "question/mcq-87eb0aeda40fecf288aad831/option/1@df308bbc868570d784fa2fcf4b273b364ff67945d54bac7d2d3752330ccf8fcd": {
+      "firstSix": "על המוסד לאפשר את שהייתו על",
+      "locator": "PDF p. 8",
+      "sha256": "fe155d56174eb84ac9b6a26b8581a8959f79ba352b873c24c19cf9d5076a43f6",
+      "source": "guidelines/MoH-ng-0-1-2-geriatric-procedure-Hebrew.pdf"
+    },
+    "question/mcq-87eb0aeda40fecf288aad831/option/2@4b36d809064b3f9bde98cb8b18e5c32ae8477d22fda83e48bee59bd49aebb556": {
+      "firstSix": "סיכום בטבלה אופק אישפוז פרוגנוזה הנחייה",
+      "locator": "PDF p. 8",
+      "sha256": "84cced23600a6803c4a00815d0525cabee657bb3fab5d4c22d982af174f40796",
+      "source": "guidelines/MoH-ng-0-1-2-geriatric-procedure-Hebrew.pdf"
+    },
+    "question/mcq-87eb0aeda40fecf288aad831/option/3@1c93562a4ba786b21518f0dbf3a99687c5f577bbb30825e3c54c08946b53414f": {
+      "firstSix": "על המוסד לאפשר את שהייתו על",
+      "locator": "PDF p. 8",
+      "sha256": "fe155d56174eb84ac9b6a26b8581a8959f79ba352b873c24c19cf9d5076a43f6",
+      "source": "guidelines/MoH-ng-0-1-2-geriatric-procedure-Hebrew.pdf"
+    },
+    "question/mcq-87eb0aeda40fecf288aad831/trap@756e70b430d5547c9f914af83fcb515b6aaecf84bffee25f777bb7f08652295c": {
+      "firstSix": "על המוסד לאפשר את שהייתו על",
+      "locator": "PDF p. 8",
+      "sha256": "fe155d56174eb84ac9b6a26b8581a8959f79ba352b873c24c19cf9d5076a43f6",
+      "source": "guidelines/MoH-ng-0-1-2-geriatric-procedure-Hebrew.pdf"
+    },
+    "question/mcq-89d4577489a2ff9b3b35dc07/opening@616e3738e43e95561d2b532ce22c8105201e685717d95ad6b21f960d639b4104": {
+      "firstSix": "JJ 5.1.3 J JJ Jמטופל שהוגדרJכחולהJ",
+      "locator": "PDF p. 4",
+      "sha256": "3e30df38a2c21d442c6734d64cb8472828c294c6a9592473208f4b7d9870dcd7",
+      "source": "guidelines/MoH-MR-26-2010-Hebrew-transfer-status.pdf"
+    },
+    "question/mcq-89d4577489a2ff9b3b35dc07/opening@9c37fbcb929f3eb7a1e4af310ec6c6661caf7ba4e640ecf68998ce507f87d7a5": {
+      "firstSix": "JJ 5.1.3 J JJ Jמטופל שהוגדרJכחולהJ",
+      "locator": "PDF p. 4",
+      "sha256": "3e30df38a2c21d442c6734d64cb8472828c294c6a9592473208f4b7d9870dcd7",
+      "source": "guidelines/MoH-MR-26-2010-Hebrew-transfer-status.pdf"
+    },
+    "question/mcq-89d4577489a2ff9b3b35dc07/option/0@af529940d612aa98fc3ee0981e53b0c6a34cd173609780277caa9c5874db6e72": {
+      "firstSix": "JJ 5.1.3 J JJ Jמטופל שהוגדרJכחולהJ",
+      "locator": "PDF p. 4",
+      "sha256": "3e30df38a2c21d442c6734d64cb8472828c294c6a9592473208f4b7d9870dcd7",
+      "source": "guidelines/MoH-MR-26-2010-Hebrew-transfer-status.pdf"
+    },
+    "question/mcq-89d4577489a2ff9b3b35dc07/option/1@49d45eb56b02a450f9eb2eadf23505e214aff7c038d0d613108410df3ff5f93d": {
+      "firstSix": "JJ 5.1.3 J JJ Jמטופל שהוגדרJכחולהJ",
+      "locator": "PDF p. 4",
+      "sha256": "3e30df38a2c21d442c6734d64cb8472828c294c6a9592473208f4b7d9870dcd7",
+      "source": "guidelines/MoH-MR-26-2010-Hebrew-transfer-status.pdf"
+    },
+    "question/mcq-89d4577489a2ff9b3b35dc07/option/2@f410dfb93f70bbcce55bc8bb60dc1ad47f9241c9fe3cae0afffd09e3bc926076": {
+      "firstSix": "JJ 5.1.3 J JJ Jמטופל שהוגדרJכחולהJ",
+      "locator": "PDF p. 4",
+      "sha256": "3e30df38a2c21d442c6734d64cb8472828c294c6a9592473208f4b7d9870dcd7",
+      "source": "guidelines/MoH-MR-26-2010-Hebrew-transfer-status.pdf"
+    },
+    "question/mcq-89d4577489a2ff9b3b35dc07/option/3@7eb212c4fd544df13107e99127b2c48d59f86b7e1b1bf49b546622b75f5e6365": {
+      "firstSix": "JJ 5.1.3 J JJ Jמטופל שהוגדרJכחולהJ",
+      "locator": "PDF p. 4",
+      "sha256": "3e30df38a2c21d442c6734d64cb8472828c294c6a9592473208f4b7d9870dcd7",
+      "source": "guidelines/MoH-MR-26-2010-Hebrew-transfer-status.pdf"
+    },
+    "question/mcq-89d4577489a2ff9b3b35dc07/trap@e59e61b969f30da7b64588acd074fb92ec9ad8d0e3b48636f4b6f7a024e2fd49": {
+      "firstSix": "JJ 5.1.3 J JJ Jמטופל שהוגדרJכחולהJ",
+      "locator": "PDF p. 4",
+      "sha256": "3e30df38a2c21d442c6734d64cb8472828c294c6a9592473208f4b7d9870dcd7",
+      "source": "guidelines/MoH-MR-26-2010-Hebrew-transfer-status.pdf"
+    },
+    "question/mcq-8dc6ad6e3dad26549ca6e5d3/opening@1b3377e509aeb8d9f8129d7eda83e1c2acf7ded60ee37604dccf8de222ec47f8": {
+      "firstSix": "4 בעיות נשימתיות הדורשות א טיפול",
+      "locator": "PDF p. 3",
+      "sha256": "80b17d88d1b2146fc9b4c1d5f63783d37a37591cd9a9d019c48d52aa643d66a6",
+      "source": "law/ng-0-2-1.pdf"
+    },
+    "question/mcq-8dc6ad6e3dad26549ca6e5d3/opening@ff802fdae7c6218d9febe3cb8be54809c424f9ffd64498cdc7059c1c8c9c208a": {
+      "firstSix": "טיפול צמוד עם עומס טיפולי רב",
+      "locator": "PDF p. 3",
+      "sha256": "46357a8068fd3e700294f418ba8ef33dbee8ff06da17fdd738eebbeb67e40119",
+      "source": "law/ng-0-2-1.pdf"
+    },
+    "question/mcq-8dc6ad6e3dad26549ca6e5d3/option/0@8e062cf41e3bead370103f9af3ca68cfc2bb06ab79da39bed04b0fd43039d55d": {
+      "firstSix": "אמותJמידהJלאשפוזJמ טופלJבמחלקהJלסיעודJמורכבJ JJ 4.1 ה מטופלJמוגדרJכסיעודיJאוJתשושJנפשJ",
+      "locator": "PDF p. 2",
+      "sha256": "dec658a49909d43560d96f96d8881c2ccf8e27543fdf5b10ca052f24933a82c7",
+      "source": "law/MoH-MR-04-2010-complex-nursing-geriatric-ward-standards-Hebrew.pdf"
+    },
+    "question/mcq-8dc6ad6e3dad26549ca6e5d3/option/1@ad9bcf9289e0563af704cf0ce4dfa9b3c83b1b1f0bda7884de4ebda8e87fbbd9": {
+      "firstSix": "מטופלJהיכולJלהיותJמטופלJבביתו JJ J 6",
+      "locator": "PDF p. 3",
+      "sha256": "8f922f91d29e3845e57e770504ba8392da55b48b304c64d9acc028c3a140f7a6",
+      "source": "law/MoH-MR-04-2010-complex-nursing-geriatric-ward-standards-Hebrew.pdf"
+    },
+    "question/mcq-8dc6ad6e3dad26549ca6e5d3/option/2@c7fd91fda322b6869500294266138098625512ab4e12cc23afaed55c220872fb": {
+      "firstSix": "JכלJמטופלJעםJפוטנציאלJשיקום J כפיJשנקבעJבחוזריJמינהלJרפואה",
+      "locator": "PDF p. 3",
+      "sha256": "a98b8fc00750e09463db7687a041cb3f73323703bc979824d9787809a1257633",
+      "source": "law/MoH-MR-04-2010-complex-nursing-geriatric-ward-standards-Hebrew.pdf"
+    },
+    "question/mcq-8dc6ad6e3dad26549ca6e5d3/option/3@d92b5ad20caeed40856c24f7a3c90b6ffd175814d7bcbe55eb0d2a5df5771775": {
+      "firstSix": "טיפול צמוד עם עומס טיפולי רב",
+      "locator": "PDF p. 3",
+      "sha256": "46357a8068fd3e700294f418ba8ef33dbee8ff06da17fdd738eebbeb67e40119",
+      "source": "law/ng-0-2-1.pdf"
+    },
+    "question/mcq-8dc6ad6e3dad26549ca6e5d3/trap@8a2b87eedc69d49575098c8676a38d1727653420a97469c400afb23ba5d147d6": {
+      "firstSix": "טיפול צמוד עם עומס טיפולי רב",
+      "locator": "PDF p. 3",
+      "sha256": "46357a8068fd3e700294f418ba8ef33dbee8ff06da17fdd738eebbeb67e40119",
+      "source": "law/ng-0-2-1.pdf"
+    },
+    "question/mcq-981017253e3fc7007bec84a7/opening@8b5c43315855e65e18c14b65b48441c55d321ddd553a8ea1244c792e117b6530": {
+      "firstSix": "7 מחלות שבעטיין יש לתת יע",
+      "locator": "PDF p. 3",
+      "sha256": "376fdd38200f7bd7b9031c73b24cf3427e4785668c5135cabfea4a95d47f730c",
+      "source": "law/ng-0-2-1.pdf"
+    },
+    "question/mcq-981017253e3fc7007bec84a7/opening@b7897aa58bc7344bde51f0452e5ce6e612caed340053c8d9eeab2c4e71d6fb9f": {
+      "firstSix": "6 מחלות ממאירות הדורשות טיפול אקטיבי",
+      "locator": "PDF p. 3",
+      "sha256": "e6261ba24edb0e278c73ec194aece0c339223cd3b61db206b6b1a33382d589fc",
+      "source": "law/ng-0-2-1.pdf"
+    },
+    "question/mcq-981017253e3fc7007bec84a7/option/0@03eef5734fd75d9a764ba9796f9adfb41dae52f7ec814b9433fd198fbb8daff2": {
+      "firstSix": "JJ 4.3.3 צורךJבמתןJעירויJנוזליםJו אוJטיפולJתרופתיJתוךJורידיJלזמןJממושך JJJJJJJJ JJ",
+      "locator": "PDF p. 2",
+      "sha256": "8b484c64307dec5e6d2be0ce672e3d9d4ffcc831cac667619d5a3aa19106a702",
+      "source": "law/MoH-MR-04-2010-complex-nursing-geriatric-ward-standards-Hebrew.pdf"
+    },
+    "question/mcq-981017253e3fc7007bec84a7/option/1@6a96025c16c61324107785d6f2824fab6297062434a9825971b2657950adc738": {
+      "firstSix": "JJ ב מטופלJתת-אקוטי JשאינוJסיעודיJ J תשושJנפשJבאופןJקבועJוהינוJ",
+      "locator": "PDF p. 3",
+      "sha256": "968ff30cf3108bc39dcb10713424f4c2f130b634520b7dd2d550ae7666d633d5",
+      "source": "law/MoH-MR-04-2010-complex-nursing-geriatric-ward-standards-Hebrew.pdf"
+    },
+    "question/mcq-981017253e3fc7007bec84a7/option/2@f69c9a89862957c26628ce4d24573ebed90559d085130149527a55c1b01e3010": {
+      "firstSix": "JJ 4.3.3 צורךJבמתןJעירויJנוזליםJו אוJטיפולJתרופתיJתוךJורידיJלזמןJממושך JJJJJJJJ JJ",
+      "locator": "PDF p. 2",
+      "sha256": "8b484c64307dec5e6d2be0ce672e3d9d4ffcc831cac667619d5a3aa19106a702",
+      "source": "law/MoH-MR-04-2010-complex-nursing-geriatric-ward-standards-Hebrew.pdf"
+    },
+    "question/mcq-981017253e3fc7007bec84a7/option/3@a5153d2560c4cc332ed462849b1fade829a274f51ceeae6d58fba3b793d81f91": {
+      "firstSix": "7 מחלות שבעטיין יש לתת יע",
+      "locator": "PDF p. 3",
+      "sha256": "376fdd38200f7bd7b9031c73b24cf3427e4785668c5135cabfea4a95d47f730c",
+      "source": "law/ng-0-2-1.pdf"
+    },
+    "question/mcq-981017253e3fc7007bec84a7/trap@3f07c52683c5cfa340f28e16745fb13ca4e9c613f205ce07acfbd90cc091e153": {
+      "firstSix": "7 מחלות שבעטיין יש לתת יע",
+      "locator": "PDF p. 3",
+      "sha256": "376fdd38200f7bd7b9031c73b24cf3427e4785668c5135cabfea4a95d47f730c",
+      "source": "law/ng-0-2-1.pdf"
+    },
+    "question/mcq-9bb040518292d3c649a02b43/opening@a50ef18a9c81c3b3cb216d8ad488c6075e5ba68e0c6d52e1e27a023bee0639b0": {
+      "firstSix": "16 3.6 נסיבות מיוחדות של בנים/בנות",
+      "locator": "PDF p. 18",
+      "sha256": "58646e21713609aaef548480b7b69c6f770359f858a9984b4eacd0e0a99ae715",
+      "source": "law/files_circulars_mk_MK08_2018.pdf"
+    },
+    "question/mcq-9bb040518292d3c649a02b43/option/0@290e800058e6e0b7534360380ff826f03ad3bbbc093c09263e7a436121735bfb": {
+      "firstSix": "16 3.6 נסיבות מיוחדות של בנים/בנות",
+      "locator": "PDF p. 18",
+      "sha256": "58646e21713609aaef548480b7b69c6f770359f858a9984b4eacd0e0a99ae715",
+      "source": "law/files_circulars_mk_MK08_2018.pdf"
+    },
+    "question/mcq-9bb040518292d3c649a02b43/option/1@9dfd8594b90e222053c5a6dc78cd7fd9092aad73d31a2d1cf6326b4be68b36ec": {
+      "firstSix": "16 3.6 נסיבות מיוחדות של בנים/בנות",
+      "locator": "PDF p. 18",
+      "sha256": "58646e21713609aaef548480b7b69c6f770359f858a9984b4eacd0e0a99ae715",
+      "source": "law/files_circulars_mk_MK08_2018.pdf"
+    },
+    "question/mcq-9bb040518292d3c649a02b43/option/2@2b966f0364ba45a55930d63143672f824497cdb7ac7556fa10276f83c659352c": {
+      "firstSix": "16 3.6 נסיבות מיוחדות של בנים/בנות",
+      "locator": "PDF p. 18",
+      "sha256": "58646e21713609aaef548480b7b69c6f770359f858a9984b4eacd0e0a99ae715",
+      "source": "law/files_circulars_mk_MK08_2018.pdf"
+    },
+    "question/mcq-9bb040518292d3c649a02b43/option/3@477c0a7cdf5f4a73621e5b44351f3cdb587ee1957b641fe198415eb985092f26": {
+      "firstSix": "16 3.6 נסיבות מיוחדות של בנים/בנות",
+      "locator": "PDF p. 18",
+      "sha256": "58646e21713609aaef548480b7b69c6f770359f858a9984b4eacd0e0a99ae715",
+      "source": "law/files_circulars_mk_MK08_2018.pdf"
+    },
+    "question/mcq-9bb040518292d3c649a02b43/trap@8c48a1731dc6f91dfa0949b938f42d363f22878c227964e9403344094fc611a5": {
+      "firstSix": "16 3.6 נסיבות מיוחדות של בנים/בנות",
+      "locator": "PDF p. 18",
+      "sha256": "58646e21713609aaef548480b7b69c6f770359f858a9984b4eacd0e0a99ae715",
+      "source": "law/files_circulars_mk_MK08_2018.pdf"
+    },
+    "question/mcq-9d87ea43ac9ecc5d38f89c9f/opening@3d60812f5c64fd66d9332de127104da4551d6980a85ae63b476355b8554aa0a2": {
+      "firstSix": "בזמן הבדיקה רצוי שיהיה מלווה שמכיר",
+      "locator": "section: בדיקת יכולת התפקוד תתאפשר במספר דרכים:",
+      "sha256": "c1bd959eff7e3c21066e3062dccc138d51c71a05cdcbc1910ea8deaf0cf07337",
+      "source": "guidelines/BTL-long-term-care-ADL-assessment-Hebrew.html"
+    },
+    "question/mcq-9d87ea43ac9ecc5d38f89c9f/opening@e10a2dc31d5fb910542943f069e09641abbab5ad7f84223a924efb4f1ce2c951": {
+      "firstSix": "מי שסובל מירידה קוגניטיבית על בן",
+      "locator": "section: בדיקת יכולת התפקוד תתאפשר במספר דרכים:",
+      "sha256": "925a8af95a84b5205317d1058f14a38696000ecb2eeffdd3990a456ac23bda16",
+      "source": "guidelines/BTL-long-term-care-ADL-assessment-Hebrew.html"
+    },
+    "question/mcq-9d87ea43ac9ecc5d38f89c9f/option/0@8e976c674473c9a6b43396ee93e4104252f3e31c3764d83f223b3f43757cb978": {
+      "firstSix": "מי שסובל מירידה קוגניטיבית על בן",
+      "locator": "section: בדיקת יכולת התפקוד תתאפשר במספר דרכים:",
+      "sha256": "925a8af95a84b5205317d1058f14a38696000ecb2eeffdd3990a456ac23bda16",
+      "source": "guidelines/BTL-long-term-care-ADL-assessment-Hebrew.html"
+    },
+    "question/mcq-9d87ea43ac9ecc5d38f89c9f/option/1@9fc56b78346670e957ff0185e9e9439063686d240dc98bfd94053c9a11000368": {
+      "firstSix": "מי שסובל מירידה קוגניטיבית על בן",
+      "locator": "section: בדיקת יכולת התפקוד תתאפשר במספר דרכים:",
+      "sha256": "925a8af95a84b5205317d1058f14a38696000ecb2eeffdd3990a456ac23bda16",
+      "source": "guidelines/BTL-long-term-care-ADL-assessment-Hebrew.html"
+    },
+    "question/mcq-9d87ea43ac9ecc5d38f89c9f/option/2@1af19574621bf5127b3582873273bcfd9f387bfaadb7c4a2964ee53f67d8c065": {
+      "firstSix": "מי שסובל מירידה קוגניטיבית על בן",
+      "locator": "section: בדיקת יכולת התפקוד תתאפשר במספר דרכים:",
+      "sha256": "925a8af95a84b5205317d1058f14a38696000ecb2eeffdd3990a456ac23bda16",
+      "source": "guidelines/BTL-long-term-care-ADL-assessment-Hebrew.html"
+    },
+    "question/mcq-9d87ea43ac9ecc5d38f89c9f/option/3@d5365ee4832ae16aa1d3c51103824229fa3141d5f55308205929b56d3c49f05e": {
+      "firstSix": "מי שסובל מירידה קוגניטיבית על בן",
+      "locator": "section: בדיקת יכולת התפקוד תתאפשר במספר דרכים:",
+      "sha256": "925a8af95a84b5205317d1058f14a38696000ecb2eeffdd3990a456ac23bda16",
+      "source": "guidelines/BTL-long-term-care-ADL-assessment-Hebrew.html"
+    },
+    "question/mcq-9d87ea43ac9ecc5d38f89c9f/trap@5fe8708d2590bb7d7fca2bf6c342c2724d741d4c5e501b72cdb4d5660039c0ca": {
+      "firstSix": "מי שסובל מירידה קוגניטיבית על בן",
+      "locator": "section: בדיקת יכולת התפקוד תתאפשר במספר דרכים:",
+      "sha256": "925a8af95a84b5205317d1058f14a38696000ecb2eeffdd3990a456ac23bda16",
+      "source": "guidelines/BTL-long-term-care-ADL-assessment-Hebrew.html"
+    },
+    "question/mcq-a1b73a75922c47041adb0711/opening@d151cb2dd2702ef283ed42a80cc8782fb5efdc288800f687d53b704f687fcdf9": {
+      "firstSix": "שהות בבית חולים כללי או בחופשה",
+      "locator": "PDF p. 20",
+      "sha256": "a9a27c48b17570ea450be57c36bd158788b482844e9d131ef3a95c869ba488ac",
+      "source": "law/files_circulars_mk_MK08_2018.pdf"
+    },
+    "question/mcq-a1b73a75922c47041adb0711/opening@dce7808ab2140371533f69897fbea238bbc80672c7047578fc6de898108062ff": {
+      "firstSix": "במסגרת הסכם זה המוסד יבטיח את",
+      "locator": "section: האם אשפוז בבית החולים ישפיע על סכום ההשתתפות החודשי של המשפחה?",
+      "sha256": "2fa528dc267e66e12febb99b14777ada22614fb72a0a8ecf55eaa829b071d7e9",
+      "source": "guidelines/MoH-me-health-2026-funding-nursing-care-hospitalization-Hebrew.html"
+    },
+    "question/mcq-a1b73a75922c47041adb0711/option/0@b57c300da1d53bc35e594ad14c7f4ca6694a7bf0e08dafc05532f6cf212f72c7": {
+      "firstSix": "שהות בבית חולים כללי או בחופשה",
+      "locator": "PDF p. 20",
+      "sha256": "a9a27c48b17570ea450be57c36bd158788b482844e9d131ef3a95c869ba488ac",
+      "source": "law/files_circulars_mk_MK08_2018.pdf"
+    },
+    "question/mcq-a1b73a75922c47041adb0711/option/1@b014c2011925af2d02c8042748f9088f6f5c8549f2d4ba96803b36eab3e5486f": {
+      "firstSix": "שהות בבית חולים כללי או בחופשה",
+      "locator": "PDF p. 20",
+      "sha256": "a9a27c48b17570ea450be57c36bd158788b482844e9d131ef3a95c869ba488ac",
+      "source": "law/files_circulars_mk_MK08_2018.pdf"
+    },
+    "question/mcq-a1b73a75922c47041adb0711/option/2@37e85b29b48c9bbcbc58b2e8d38508be738ecb1ae2ba7a7c804cc85d88d50500": {
+      "firstSix": "במסגרת הסכם זה המוסד יבטיח את",
+      "locator": "section: האם אשפוז בבית החולים ישפיע על סכום ההשתתפות החודשי של המשפחה?",
+      "sha256": "2fa528dc267e66e12febb99b14777ada22614fb72a0a8ecf55eaa829b071d7e9",
+      "source": "guidelines/MoH-me-health-2026-funding-nursing-care-hospitalization-Hebrew.html"
+    },
+    "question/mcq-a1b73a75922c47041adb0711/option/3@63b93dea58515114c3e0196d08be6759735ede4bd05ed195f42b551914b40318": {
+      "firstSix": "במסגרת הסכם זה המוסד יבטיח את",
+      "locator": "section: האם אשפוז בבית החולים ישפיע על סכום ההשתתפות החודשי של המשפחה?",
+      "sha256": "2fa528dc267e66e12febb99b14777ada22614fb72a0a8ecf55eaa829b071d7e9",
+      "source": "guidelines/MoH-me-health-2026-funding-nursing-care-hospitalization-Hebrew.html"
+    },
+    "question/mcq-a1b73a75922c47041adb0711/trap@32b2e51df09a39bd509a2aa431762ad374ae9daca0eca7e5d284193ad7b2a092": {
+      "firstSix": "שהות בבית חולים כללי או בחופשה",
+      "locator": "PDF p. 20",
+      "sha256": "a9a27c48b17570ea450be57c36bd158788b482844e9d131ef3a95c869ba488ac",
+      "source": "law/files_circulars_mk_MK08_2018.pdf"
+    },
+    "question/mcq-a402980fe96f4dee8783c3e7/opening@250ad462e3d734f043675ef779b51d87bd75d5045540e9e537a8d74f8ff08e32": {
+      "firstSix": "6.2 אםJחילוקיJהדעותJלאJייפתרו J יועברJהענייןJלהכרעתJראש JהאגףJלגריאטריהJבמשרדJ הבריאותJו",
+      "locator": "PDF p. 3",
+      "sha256": "d10ab9cab796e06492f927772feb61c27ae9b34f03ef27b975bb09e2dae07e0e",
+      "source": "law/MoH-MR-04-2010-complex-nursing-geriatric-ward-standards-Hebrew.pdf"
+    },
+    "question/mcq-a402980fe96f4dee8783c3e7/opening@5fecc8499582828f361b06b68135b22952248a6c44ba5630b7f23474c4a4bb69": {
+      "firstSix": "מנגנוןJהכרעהJלגביJאשפוז JJ 6.1 ב מקרים Jשל",
+      "locator": "PDF p. 3",
+      "sha256": "c525f5ed8f0b82da3bd4d846bbbbdccfd9ee46a45930744d35eb5e105f221711",
+      "source": "law/MoH-MR-04-2010-complex-nursing-geriatric-ward-standards-Hebrew.pdf"
+    },
+    "question/mcq-a402980fe96f4dee8783c3e7/option/0@7ae38e8ba2ab1f82799d165742ef9df7be9b1355ea0b09bbde0e58d2e4b8cbc4": {
+      "firstSix": "6.2 אםJחילוקיJהדעותJלאJייפתרו J יועברJהענייןJלהכרעתJראש JהאגףJלגריאטריהJבמשרדJ הבריאותJו",
+      "locator": "PDF p. 3",
+      "sha256": "d10ab9cab796e06492f927772feb61c27ae9b34f03ef27b975bb09e2dae07e0e",
+      "source": "law/MoH-MR-04-2010-complex-nursing-geriatric-ward-standards-Hebrew.pdf"
+    },
+    "question/mcq-a402980fe96f4dee8783c3e7/option/1@7316244df8def9b135872c144df06607014a9feb6f0f54fa2b13f029143b1432": {
+      "firstSix": "מנגנוןJהכרעהJלגביJאשפוז JJ 6.1 ב מקרים Jשל",
+      "locator": "PDF p. 3",
+      "sha256": "c525f5ed8f0b82da3bd4d846bbbbdccfd9ee46a45930744d35eb5e105f221711",
+      "source": "law/MoH-MR-04-2010-complex-nursing-geriatric-ward-standards-Hebrew.pdf"
+    },
+    "question/mcq-a402980fe96f4dee8783c3e7/option/2@59c7b4b3861c81e184c3e926fb0042261074cedf6477bbd88a3717c13c111cbe": {
+      "firstSix": "זה J JJ J J4.7 J",
+      "locator": "PDF p. 3",
+      "sha256": "caa11004c9fa7f2690846ca093fb5059d86523cf7c6241d0e27bca44500bb677",
+      "source": "guidelines/MoH-MR-26-2010-Hebrew-transfer-status.pdf"
+    },
+    "question/mcq-a402980fe96f4dee8783c3e7/option/3@596082bd9a77937fc85d489b6afea11a44dc20060526361f63b59a6ac3d85198": {
+      "firstSix": "לפנותJלקבלתJחוותJדעתJנוספתJשלJרופאJמומחהJבגריאטריהJאוJבשיקוםJ המקובלJומוסכםJעלJדעתJהגורםJהמבטח",
+      "locator": "PDF p. 3",
+      "sha256": "c7e57a181cfd1d0a3dd0082220b4c5a5108114267bfc4ab17a361f2aff7fa276",
+      "source": "guidelines/MoH-MR-26-2010-Hebrew-transfer-status.pdf"
+    },
+    "question/mcq-a402980fe96f4dee8783c3e7/trap@8efb733e7700cf7e7b59d9348b0d2031bb46da85cf2685c8bdcdde0b66ef8212": {
+      "firstSix": "6.2 אםJחילוקיJהדעותJלאJייפתרו J יועברJהענייןJלהכרעתJראש JהאגףJלגריאטריהJבמשרדJ הבריאותJו",
+      "locator": "PDF p. 3",
+      "sha256": "d10ab9cab796e06492f927772feb61c27ae9b34f03ef27b975bb09e2dae07e0e",
+      "source": "law/MoH-MR-04-2010-complex-nursing-geriatric-ward-standards-Hebrew.pdf"
+    },
+    "question/mcq-a902ab985f8c4195c7dd35c9/opening@8b4fcfbc95c63a91c224eea64b0c0edc0499b301c4296f6b5d96609042350018": {
+      "firstSix": "אם שני בני הזוג סיעודיים נחבר",
+      "locator": "section: חישוב הכנסות כאשר שני בני הזוג סיעודיים",
+      "sha256": "3b2335a75d0279bea15f39356bf8c2f3e809036e2314fce757b3e176ef08a576",
+      "source": "guidelines/BTL-long-term-care-benefit-eligibility-zakaut-Hebrew.html"
+    },
+    "question/mcq-a902ab985f8c4195c7dd35c9/opening@e94c3b5a545e08fb1f4d486a0dc7cbdabc57c6e077e2a31d09b4276caa5c6a1f": {
+      "firstSix": "אם שני בני הזוג סיעודיים נחבר",
+      "locator": "section: חישוב הכנסות כאשר שני בני הזוג סיעודיים",
+      "sha256": "3b2335a75d0279bea15f39356bf8c2f3e809036e2314fce757b3e176ef08a576",
+      "source": "guidelines/BTL-long-term-care-benefit-eligibility-zakaut-Hebrew.html"
+    },
+    "question/mcq-a902ab985f8c4195c7dd35c9/option/0@5a2ac192bb1f3f76d104b39fd6317448e1a4b5ec3c4c085b642986b87f08f227": {
+      "firstSix": "אם שני בני הזוג סיעודיים נחבר",
+      "locator": "section: חישוב הכנסות כאשר שני בני הזוג סיעודיים",
+      "sha256": "3b2335a75d0279bea15f39356bf8c2f3e809036e2314fce757b3e176ef08a576",
+      "source": "guidelines/BTL-long-term-care-benefit-eligibility-zakaut-Hebrew.html"
+    },
+    "question/mcq-a902ab985f8c4195c7dd35c9/option/1@ede8c6b404007c50b389944fc0145921144ce78c052c782a61008cc28fe35bb6": {
+      "firstSix": "מצב משפחתי סכום ההכנסה החל ב",
+      "locator": "section: חישוב הכנסות כאשר שני בני הזוג סיעודיים",
+      "sha256": "adff6c3e53cc695a749c2d3f022d3607556fa0e4459c30d749746a644fb01bf4",
+      "source": "guidelines/BTL-long-term-care-benefit-eligibility-zakaut-Hebrew.html"
+    },
+    "question/mcq-a902ab985f8c4195c7dd35c9/option/2@4bdd2dd55a647e05c42e26aa996571a9af3f0b02ce5364b660f312c899e174a7": {
+      "firstSix": "מצב משפחתי סכום ההכנסה החל ב",
+      "locator": "section: חישוב הכנסות כאשר שני בני הזוג סיעודיים",
+      "sha256": "adff6c3e53cc695a749c2d3f022d3607556fa0e4459c30d749746a644fb01bf4",
+      "source": "guidelines/BTL-long-term-care-benefit-eligibility-zakaut-Hebrew.html"
+    },
+    "question/mcq-a902ab985f8c4195c7dd35c9/option/3@e2e4ef004aa64f33b1f2550faa2dd4da6858d6a58648fd1e5fe13969480d6e8e": {
+      "firstSix": "אם שני בני הזוג סיעודיים נחבר",
+      "locator": "section: חישוב הכנסות כאשר שני בני הזוג סיעודיים",
+      "sha256": "3b2335a75d0279bea15f39356bf8c2f3e809036e2314fce757b3e176ef08a576",
+      "source": "guidelines/BTL-long-term-care-benefit-eligibility-zakaut-Hebrew.html"
+    },
+    "question/mcq-a902ab985f8c4195c7dd35c9/trap@f5d0b30be6097070427d085ad3d5d6873f7cb5d72831b54eb181db633841e05d": {
+      "firstSix": "אם שני בני הזוג סיעודיים נחבר",
+      "locator": "section: חישוב הכנסות כאשר שני בני הזוג סיעודיים",
+      "sha256": "3b2335a75d0279bea15f39356bf8c2f3e809036e2314fce757b3e176ef08a576",
+      "source": "guidelines/BTL-long-term-care-benefit-eligibility-zakaut-Hebrew.html"
+    },
+    "question/mcq-bd1dad6df4ce03a675507437/opening@c445dcf1a04cde620bb36f72e0bb18d6be223b001c7889e6024da280ce74dc15": {
+      "firstSix": "מטופלים שאינם מתאימים לאשפוז סיעודי בטבלה",
+      "locator": "PDF p. 1",
+      "sha256": "c26255f835f9082b138ce9daea6fc82792b9a2256a1f010d18e2691eb8c62544",
+      "source": "guidelines/MoH-NoHospitalizationClassifications-table-Hebrew.pdf"
+    },
+    "question/mcq-bd1dad6df4ce03a675507437/opening@f3c996869dd1db0d3ecca5425c82f28644a26aa1d42a67857b00eae7cd1160a3": {
+      "firstSix": "4 מטופל תשוש אדם אשר מפאת",
+      "locator": "PDF p. 2",
+      "sha256": "cebc02824f803ad4281fbe8babeefd1e84ba51d07936a050e67fe016f4f80dee",
+      "source": "law/ng-0-2-1.pdf"
+    },
+    "question/mcq-bd1dad6df4ce03a675507437/option/0@cb72a2f0a73ed039da6b7f3e42f7e79d5b75f89ee06deed6d28c63e027dace91": {
+      "firstSix": "משרד הבריאות האגף לגריאטריה נהלי בתי",
+      "locator": "PDF p. 3",
+      "sha256": "353f358db13a45e80b5489540ea4aea24f3191d56383313b1b36446bd802afc3",
+      "source": "law/ng-0-2-1.pdf"
+    },
+    "question/mcq-bd1dad6df4ce03a675507437/option/1@a0e05af0dbfc402ea49a6b9736782db79bd914ad6619c64bcc23490841b190e8": {
+      "firstSix": "יש לפנות לקופת החולים חודש עד",
+      "locator": "PDF p. 1",
+      "sha256": "f7e1693f2a982f999044fa1f04ebae205b5e662de0f7f774431c0f9547d626d8",
+      "source": "guidelines/MoH-NoHospitalizationClassifications-table-Hebrew.pdf"
+    },
+    "question/mcq-bd1dad6df4ce03a675507437/option/2@1595a379e6bb2e09e589a26637f36578f83ae22e03f08f6e5d589c58eb3083b4": {
+      "firstSix": "מטופלים שאינם מתאימים לאשפוז סיעודי בטבלה",
+      "locator": "PDF p. 1",
+      "sha256": "c26255f835f9082b138ce9daea6fc82792b9a2256a1f010d18e2691eb8c62544",
+      "source": "guidelines/MoH-NoHospitalizationClassifications-table-Hebrew.pdf"
+    },
+    "question/mcq-bd1dad6df4ce03a675507437/option/3@f02f35e2f4ba618fac4cf414b2b0eefdec646d1734f94be90a29f18978a5cf44": {
+      "firstSix": "קביעת המצב הרפואי-תפקודי וההתאמה לאשפוז במוסד",
+      "locator": "section: תהליך אשפוז בקוד משרד הבריאות מורכב משני שלבים:",
+      "sha256": "6075e3784941dcadb40d93366610cdea9e45657b5f52373ae63295e6abaa7ba3",
+      "source": "guidelines/MoH-me-health-2026-nursing-code-Hebrew.html"
+    },
+    "question/mcq-bd1dad6df4ce03a675507437/trap@10836b7984e13cb37d343dc1ceb63c6ef9c4ab294aa302b1c4d9958e04b4f382": {
+      "firstSix": "מטופלים שאינם מתאימים לאשפוז סיעודי בטבלה",
+      "locator": "PDF p. 1",
+      "sha256": "c26255f835f9082b138ce9daea6fc82792b9a2256a1f010d18e2691eb8c62544",
+      "source": "guidelines/MoH-NoHospitalizationClassifications-table-Hebrew.pdf"
+    },
+    "question/mcq-c41eb259799167a6221bb890/opening@1f0a61a0ed0f12103ac008d750918f4aadabb6117965a210dae0478e86ebd603": {
+      "firstSix": "יש לציין כי כספי הביטוח הסיעודי",
+      "locator": "PDF p. 1",
+      "sha256": "86d4a4174108084f0034ed8173ddd8cabcbd2910c20f6b6f8f258bc0beb155bd",
+      "source": "guidelines/MoH-other-hospitalization-funding-eligibility-Hebrew.pdf"
+    },
+    "question/mcq-c41eb259799167a6221bb890/opening@3eb69a07a99233bb7bc758b9bb6aaf1cc3540c81da4ece232d3e5fed925e740f": {
+      "firstSix": "תגמולים המשולמים למטופל או לבן/בת הזוג",
+      "locator": "PDF p. 6",
+      "sha256": "069e3fe7083bc5e844af4cd6d75eaa8693e6b9a0e9a8397e49d0cfd54d322430",
+      "source": "law/files_circulars_mk_MK08_2018.pdf"
+    },
+    "question/mcq-c41eb259799167a6221bb890/option/0@87715a07fa113d3326a1dd99a94dd7961706f17534eadc2c2309c570dde70cf4": {
+      "firstSix": "כל תושב ישראל זכאי לקבל סיוע",
+      "locator": "PDF p. 5",
+      "sha256": "c093372e71f973fa1d311f2a56218d07a9f242a1177762f4acab518f58adb5fd",
+      "source": "law/files_circulars_mk_MK08_2018.pdf"
+    },
+    "question/mcq-c41eb259799167a6221bb890/option/1@55dae919a2e2d2a8af1862f9cc261d963d041f64bf7d88b74eadd9c6bc663412": {
+      "firstSix": "יש לציין כי כספי הביטוח הסיעודי",
+      "locator": "PDF p. 1",
+      "sha256": "86d4a4174108084f0034ed8173ddd8cabcbd2910c20f6b6f8f258bc0beb155bd",
+      "source": "guidelines/MoH-other-hospitalization-funding-eligibility-Hebrew.pdf"
+    },
+    "question/mcq-c41eb259799167a6221bb890/option/2@28cb09881d391f4639d4969065298265c0ec863778d8035ac6371fdec4f8320f": {
+      "firstSix": "תגמולים המשולמים למטופל או לבן/בת הזוג",
+      "locator": "PDF p. 6",
+      "sha256": "069e3fe7083bc5e844af4cd6d75eaa8693e6b9a0e9a8397e49d0cfd54d322430",
+      "source": "law/files_circulars_mk_MK08_2018.pdf"
+    },
+    "question/mcq-c41eb259799167a6221bb890/option/3@a305fa53ffc587fc253eac0eb3a3bd3cc01df90b2a13c45fc205fc5373b0fc83": {
+      "firstSix": "הפונה אינו זכאי לשירות אשפוז סיעודי",
+      "locator": "PDF p. 5",
+      "sha256": "519a6f9f175454eb953a85ce8f4169ef645807bdafd87e64091d3032321950e9",
+      "source": "law/files_circulars_mk_MK08_2018.pdf"
+    },
+    "question/mcq-c41eb259799167a6221bb890/trap@601c9211cb2a1f8f0fc665e245593cb987abc876c9eb88516ce1abb6dc526782": {
+      "firstSix": "תגמולים המשולמים למטופל או לבן/בת הזוג",
+      "locator": "PDF p. 6",
+      "sha256": "069e3fe7083bc5e844af4cd6d75eaa8693e6b9a0e9a8397e49d0cfd54d322430",
+      "source": "law/files_circulars_mk_MK08_2018.pdf"
+    },
+    "question/mcq-d264e67c83242b2c9d9c3c88/opening@77350a790785782486e3cba4454734a0bc7013a240f1ae7892d7fbdd9f7d9ec3": {
+      "firstSix": "תוכל לקבל את כל קצבת הסיעוד",
+      "locator": "section: קבלת קצבה מלאה בכסף למי שמעסיק מטפל צמוד",
+      "sha256": "0f185e85442f686eab66552209dcacc47d19807cdb51bb79b0de794be2d757bf",
+      "source": "guidelines/BTL-2026-long-term-care-cash-benefit-Hebrew.html"
+    },
+    "question/mcq-d264e67c83242b2c9d9c3c88/opening@7c58556d919062676091d99a796b53ba0a81a8e9793a59bcb99ad1002da3bd65": {
+      "firstSix": "המטפל אינו בן משפחה",
+      "locator": "section: קבלת קצבה מלאה בכסף למי שמעסיק מטפל צמוד",
+      "sha256": "0239e3c3b5edb4997779b25bf42d959da3035edc1b8bcedaa8385cefdb3bba2c",
+      "source": "guidelines/BTL-2026-long-term-care-cash-benefit-Hebrew.html"
+    },
+    "question/mcq-d264e67c83242b2c9d9c3c88/option/0@254fc7047348389a709e7ac56ad245f39db5560514466ac2974b19168fe7f7ce": {
+      "firstSix": "תוכל לקבל את כל קצבת הסיעוד",
+      "locator": "section: קבלת קצבה מלאה בכסף למי שמעסיק מטפל צמוד",
+      "sha256": "0f185e85442f686eab66552209dcacc47d19807cdb51bb79b0de794be2d757bf",
+      "source": "guidelines/BTL-2026-long-term-care-cash-benefit-Hebrew.html"
+    },
+    "question/mcq-d264e67c83242b2c9d9c3c88/option/1@f0585a320b3f43c38baf8273a35348a400919264d6624ab3fed1d25cd96d782a": {
+      "firstSix": "תוכל לקבל את כל קצבת הסיעוד",
+      "locator": "section: קבלת קצבה מלאה בכסף למי שמעסיק מטפל צמוד",
+      "sha256": "0f185e85442f686eab66552209dcacc47d19807cdb51bb79b0de794be2d757bf",
+      "source": "guidelines/BTL-2026-long-term-care-cash-benefit-Hebrew.html"
+    },
+    "question/mcq-d264e67c83242b2c9d9c3c88/option/2@f39e4d4025f247f850d683bb4aa71ba497bd08f48e8c9bde4eda92498da4999d": {
+      "firstSix": "המטפל מועסק בשכר על פי חוזה",
+      "locator": "section: קבלת קצבה מלאה בכסף למי שמעסיק מטפל צמוד",
+      "sha256": "4c46c7b6644bd3ab628e3e8ab03cd3a21b90c1365d59befb8ccae92622992127",
+      "source": "guidelines/BTL-2026-long-term-care-cash-benefit-Hebrew.html"
+    },
+    "question/mcq-d264e67c83242b2c9d9c3c88/option/3@f9f5da11d4aa16107bbde347bc83e90bb35a5f1c4c431b1d9bf659efeba0f6f6": {
+      "firstSix": "המטפל אינו בן משפחה",
+      "locator": "section: קבלת קצבה מלאה בכסף למי שמעסיק מטפל צמוד",
+      "sha256": "0239e3c3b5edb4997779b25bf42d959da3035edc1b8bcedaa8385cefdb3bba2c",
+      "source": "guidelines/BTL-2026-long-term-care-cash-benefit-Hebrew.html"
+    },
+    "question/mcq-d264e67c83242b2c9d9c3c88/trap@fbf0b11ee9262e00d1412fbf9a609324b45b479b678f2c7641fe0347ddd84e18": {
+      "firstSix": "תוכל לקבל את כל קצבת הסיעוד",
+      "locator": "section: קבלת קצבה מלאה בכסף למי שמעסיק מטפל צמוד",
+      "sha256": "0f185e85442f686eab66552209dcacc47d19807cdb51bb79b0de794be2d757bf",
+      "source": "guidelines/BTL-2026-long-term-care-cash-benefit-Hebrew.html"
+    },
+    "question/mcq-eacf72c95e7688e0a083e94f/opening@0cbaa3423e191ac67b3a374c1b3204c3441b996eaf9d75fbbf02a2662c49d98e": {
+      "firstSix": "שימו לב אם אתה מגיש בקשה",
+      "locator": "section: בדיקה מחדש  בשל החמרה במצב הבריאותי",
+      "sha256": "33c3d7f3d543d47c1c4c53f52f9b1649a198d8c8b29847bede4b0ae6e2dd9c34",
+      "source": "guidelines/BTL-long-term-care-ADL-assessment-Hebrew.html"
+    },
+    "question/mcq-eacf72c95e7688e0a083e94f/opening@2a03d2285fa7c72f7910a77d23811f149e5c9970192d10027e27cde4b19e49ad": {
+      "firstSix": "אם חלה החמרה במצבך הבריאותי מהבדיקה",
+      "locator": "section: בדיקה מחדש  בשל החמרה במצב הבריאותי",
+      "sha256": "dceff0168f1b083b1a84ac107d26a8389118bd2eb1ef22a243f7b0cd5aae5bc6",
+      "source": "guidelines/BTL-long-term-care-ADL-assessment-Hebrew.html"
+    },
+    "question/mcq-eacf72c95e7688e0a083e94f/option/0@2fc9a46c132a8ee737ee55bcd676ab9846257a61904c2d5dc47d3b0c05b9595e": {
+      "firstSix": "אם חלה החמרה במצבך הבריאותי מהבדיקה",
+      "locator": "section: בדיקה מחדש  בשל החמרה במצב הבריאותי",
+      "sha256": "dceff0168f1b083b1a84ac107d26a8389118bd2eb1ef22a243f7b0cd5aae5bc6",
+      "source": "guidelines/BTL-long-term-care-ADL-assessment-Hebrew.html"
+    },
+    "question/mcq-eacf72c95e7688e0a083e94f/option/1@cc4eab26f9c426b32fd23a37dbdddac2525cea223b3eb8541bd4788aa1c99dc3": {
+      "firstSix": "שימו לב אם אתה מגיש בקשה",
+      "locator": "section: בדיקה מחדש  בשל החמרה במצב הבריאותי",
+      "sha256": "33c3d7f3d543d47c1c4c53f52f9b1649a198d8c8b29847bede4b0ae6e2dd9c34",
+      "source": "guidelines/BTL-long-term-care-ADL-assessment-Hebrew.html"
+    },
+    "question/mcq-eacf72c95e7688e0a083e94f/option/2@b70f41bd4840a6a28d0b1a36d90466f6db5ec1434f11e91f59e04ff855627b46": {
+      "firstSix": "שימו לב אם אתה מגיש בקשה",
+      "locator": "section: בדיקה מחדש  בשל החמרה במצב הבריאותי",
+      "sha256": "33c3d7f3d543d47c1c4c53f52f9b1649a198d8c8b29847bede4b0ae6e2dd9c34",
+      "source": "guidelines/BTL-long-term-care-ADL-assessment-Hebrew.html"
+    },
+    "question/mcq-eacf72c95e7688e0a083e94f/option/3@509bdd2385c75da8b736d0a60def8bda75f552c11e00f97aed3e86d333d5e064": {
+      "firstSix": "אם חלה החמרה במצבך הבריאותי מהבדיקה",
+      "locator": "section: בדיקה מחדש  בשל החמרה במצב הבריאותי",
+      "sha256": "dceff0168f1b083b1a84ac107d26a8389118bd2eb1ef22a243f7b0cd5aae5bc6",
+      "source": "guidelines/BTL-long-term-care-ADL-assessment-Hebrew.html"
+    },
+    "question/mcq-eacf72c95e7688e0a083e94f/trap@d3d2fa961d822f3eed03d1d0654d6df854add70b9a4b2fad907a0428b768c751": {
+      "firstSix": "שימו לב אם אתה מגיש בקשה",
+      "locator": "section: בדיקה מחדש  בשל החמרה במצב הבריאותי",
+      "sha256": "33c3d7f3d543d47c1c4c53f52f9b1649a198d8c8b29847bede4b0ae6e2dd9c34",
+      "source": "guidelines/BTL-long-term-care-ADL-assessment-Hebrew.html"
+    },
+    "question/mcq-ebcfb05d028165d39579edf7/opening@bf98aa320c21c7dcf448de6f427641a2b926a995a9f3d48e96f9b052b3f1380c": {
+      "firstSix": "משרד הבריאות האגף לגריאטריה נהלי בתי",
+      "locator": "PDF p. 3",
+      "sha256": "353f358db13a45e80b5489540ea4aea24f3191d56383313b1b36446bd802afc3",
+      "source": "law/ng-0-2-1.pdf"
+    },
+    "question/mcq-ebcfb05d028165d39579edf7/opening@d7b80b535cbe0246762f99b38000a5c1978011fc7bae0607b8fea4cde10650db": {
+      "firstSix": "יש לפנות לקופת החולים חודשים ספורים",
+      "locator": "PDF p. 1",
+      "sha256": "29079077225d3ec2d3fd5e866832338d856665124134617dd35e3b2945927d32",
+      "source": "guidelines/MoH-NoHospitalizationClassifications-table-Hebrew.pdf"
+    },
+    "question/mcq-ebcfb05d028165d39579edf7/option/0@70d8013a03aab9b866c72581d9734daa8a6639074c413cb042523ac5f2599c62": {
+      "firstSix": "יש לפנות לקופת החולים חודשים ספורים",
+      "locator": "PDF p. 1",
+      "sha256": "29079077225d3ec2d3fd5e866832338d856665124134617dd35e3b2945927d32",
+      "source": "guidelines/MoH-NoHospitalizationClassifications-table-Hebrew.pdf"
+    },
+    "question/mcq-ebcfb05d028165d39579edf7/option/1@92a3e5c864190a2838d988231db718a636d65a46201e431e1ff57a0d30e07faf": {
+      "firstSix": "יש לפנות לקופת החולים חודשים ספורים",
+      "locator": "PDF p. 1",
+      "sha256": "29079077225d3ec2d3fd5e866832338d856665124134617dd35e3b2945927d32",
+      "source": "guidelines/MoH-NoHospitalizationClassifications-table-Hebrew.pdf"
+    },
+    "question/mcq-ebcfb05d028165d39579edf7/option/2@b10c4a0fbd95b55854fd509420fe0f5a7fd1da877283f3e798bda2ee54110d68": {
+      "firstSix": "יש לפנות לקופת החולים חודשים ספורים",
+      "locator": "PDF p. 1",
+      "sha256": "29079077225d3ec2d3fd5e866832338d856665124134617dd35e3b2945927d32",
+      "source": "guidelines/MoH-NoHospitalizationClassifications-table-Hebrew.pdf"
+    },
+    "question/mcq-ebcfb05d028165d39579edf7/option/3@f6940ad12ee872db7f214bc27cce3b9489ccc7519e0b25ca751bc67de7075958": {
+      "firstSix": "מטופלים שאינם מתאימים לאשפוז סיעודי בטבלה",
+      "locator": "PDF p. 1",
+      "sha256": "c26255f835f9082b138ce9daea6fc82792b9a2256a1f010d18e2691eb8c62544",
+      "source": "guidelines/MoH-NoHospitalizationClassifications-table-Hebrew.pdf"
+    },
+    "question/mcq-ebcfb05d028165d39579edf7/trap@2dc914ef9b01ae6a88f2d974481ffdd80515d595ddb65d33ed78937a4c6d8c83": {
+      "firstSix": "יש לפנות לקופת החולים חודשים ספורים",
+      "locator": "PDF p. 1",
+      "sha256": "29079077225d3ec2d3fd5e866832338d856665124134617dd35e3b2945927d32",
+      "source": "guidelines/MoH-NoHospitalizationClassifications-table-Hebrew.pdf"
+    },
+    "question/mcq-ede243a9ac371de617feac44/opening@40e54d642ddb785840d0685f7242521d8f7d330e9717019f0e31708c5c1a16d1": {
+      "firstSix": "2.2 במידה ומטופל סופני עם אופק",
+      "locator": "PDF p. 7",
+      "sha256": "470207417859073b5b0f779b33dc12ddd8d607f3aad95e7f14f924bc17b90739",
+      "source": "guidelines/MoH-ng-0-1-2-geriatric-procedure-Hebrew.pdf"
+    },
+    "question/mcq-ede243a9ac371de617feac44/opening@41d3d30f16eafd6018ac81fd40aa3112767da3fe4b61e5a0da63f4a2f152001c": {
+      "firstSix": "2.2 במידה ומטופל סופני עם אופק",
+      "locator": "PDF p. 7",
+      "sha256": "470207417859073b5b0f779b33dc12ddd8d607f3aad95e7f14f924bc17b90739",
+      "source": "guidelines/MoH-ng-0-1-2-geriatric-procedure-Hebrew.pdf"
+    },
+    "question/mcq-ede243a9ac371de617feac44/option/0@f74d48f269430fc293ddc3b057e08abd7ce9190ae342bc4e35f35427b9756f13": {
+      "firstSix": "2.2 במידה ומטופל סופני עם אופק",
+      "locator": "PDF p. 7",
+      "sha256": "470207417859073b5b0f779b33dc12ddd8d607f3aad95e7f14f924bc17b90739",
+      "source": "guidelines/MoH-ng-0-1-2-geriatric-procedure-Hebrew.pdf"
+    },
+    "question/mcq-ede243a9ac371de617feac44/option/1@8e44985bb32a78ff433c39138b843e77a24afb84602f60af5b8a098ea71b46fc": {
+      "firstSix": "משרד הב ריאות האגף לגריאטריה נהלי",
+      "locator": "PDF p. 8",
+      "sha256": "fca3991db2252f4bb138d9b295c64c14756e5bd54922363de2b478d33de8174e",
+      "source": "guidelines/MoH-ng-0-1-2-geriatric-procedure-Hebrew.pdf"
+    },
+    "question/mcq-ede243a9ac371de617feac44/option/2@fd41e1f53c21eb9cf8397572290ea0d135b7edc0d2bbf595d1e3a75bd79fdf58": {
+      "firstSix": "2.2 במידה ומטופל סופני עם אופק",
+      "locator": "PDF p. 7",
+      "sha256": "470207417859073b5b0f779b33dc12ddd8d607f3aad95e7f14f924bc17b90739",
+      "source": "guidelines/MoH-ng-0-1-2-geriatric-procedure-Hebrew.pdf"
+    },
+    "question/mcq-ede243a9ac371de617feac44/option/3@1429c12babf9ffc70d235700f88b5ff5b160c87e3584e8429745b718a1e25cd9": {
+      "firstSix": "2.2 במידה ומטופל סופני עם אופק",
+      "locator": "PDF p. 7",
+      "sha256": "470207417859073b5b0f779b33dc12ddd8d607f3aad95e7f14f924bc17b90739",
+      "source": "guidelines/MoH-ng-0-1-2-geriatric-procedure-Hebrew.pdf"
+    },
+    "question/mcq-ede243a9ac371de617feac44/trap@480ca49ec13a493b93d9703072b49edd7cad389c26ab56e7a22aff6f4c47d833": {
+      "firstSix": "2.2 במידה ומטופל סופני עם אופק",
+      "locator": "PDF p. 7",
+      "sha256": "470207417859073b5b0f779b33dc12ddd8d607f3aad95e7f14f924bc17b90739",
+      "source": "guidelines/MoH-ng-0-1-2-geriatric-procedure-Hebrew.pdf"
+    },
+    "question/mcq-f2e7b17610f906e2bfcc60d2/opening@53ea75a4ba9a86c8820c45ccb07a712fcf3f7dad4773a218f6687194d8d5afbe": {
+      "firstSix": "לאחרJתוםJשהותJשלJלפחותJ30JיוםJבבי חJכללי",
+      "locator": "PDF p. 2",
+      "sha256": "30d7719525786254fe16ce8e1df04b5a8d1cacf164aa3a3ee3e690b0eee3346e",
+      "source": "guidelines/MoH-MR-48-2008-longterm-ventilation-Hebrew.pdf"
+    },
+    "question/mcq-f2e7b17610f906e2bfcc60d2/opening@f85f61c0a8a7bb860df236c5ffe2083f70c4cdffa726c1266dd0c8b40eec12d2": {
+      "firstSix": "נעשוJלפחותJ3JניסיונותJגמילהJבהפרשJשלJשבועJשלאJצלחו JJ",
+      "locator": "PDF p. 2",
+      "sha256": "7f5141fbceefd7d345fb07f37ec334b827eabd38d3022110cd4072709439f3b5",
+      "source": "guidelines/MoH-MR-48-2008-longterm-ventilation-Hebrew.pdf"
+    },
+    "question/mcq-f2e7b17610f906e2bfcc60d2/option/0@ca0c8d401b41f373997a04ae14ce3b19308bf8c9031b97fcdff68bf3348120e8": {
+      "firstSix": "מטופל J הזקוקJלהנשמהJממושכתJ הנשמהJמלאכותיתJע יJמכשיר J",
+      "locator": "PDF p. 3",
+      "sha256": "de6f5df3650abd2fe173ad8e64f313ec721bcaf6ce764f9fc415ad6671c2cc43",
+      "source": "law/MoH-MR-04-2010-complex-nursing-geriatric-ward-standards-Hebrew.pdf"
+    },
+    "question/mcq-f2e7b17610f906e2bfcc60d2/option/1@e9f60e4a182656b50106f148b7d5f72256786a5b9c9046c61292cf8ebe0c3223": {
+      "firstSix": "נעשוJלפחותJ3JניסיונותJגמילהJבהפרשJשלJשבועJשלאJצלחו JJ",
+      "locator": "PDF p. 2",
+      "sha256": "7f5141fbceefd7d345fb07f37ec334b827eabd38d3022110cd4072709439f3b5",
+      "source": "guidelines/MoH-MR-48-2008-longterm-ventilation-Hebrew.pdf"
+    },
+    "question/mcq-f2e7b17610f906e2bfcc60d2/option/2@d9986fe316092f9ea23a1a40ecc033ce711cd7478a96861a450a63f7445ad161": {
+      "firstSix": "יציבJהמודינמיתJללאJצורךJבתרופותJיונוטרופיותJחיוביות",
+      "locator": "PDF p. 2",
+      "sha256": "dbbe4eb73245037384c2ea82f49cc1fef8911cbb619cf0365576e0a511e3eb6f",
+      "source": "guidelines/MoH-MR-48-2008-longterm-ventilation-Hebrew.pdf"
+    },
+    "question/mcq-f2e7b17610f906e2bfcc60d2/option/3@fc21cf59a69941fbe6185e7a667c3650f52ba9e037f3a74f5b96b5f1b06d35e7": {
+      "firstSix": "JJ J J4.3 J J JישJלחזורJולנסותJלגמולJכלJחולהJמונשםJמספרJפעמיםJבמהלךJהאשפוזJהממושך",
+      "locator": "PDF p. 2",
+      "sha256": "ad444372a7f63464e77a7b469a2f64cdf5ae6628f81fa87b56de7091d7ffe328",
+      "source": "guidelines/MoH-MR-48-2008-longterm-ventilation-Hebrew.pdf"
+    },
+    "question/mcq-f2e7b17610f906e2bfcc60d2/trap@c91c69418b0d6aedc07fcb8e24cbb88bbac63860ffaedf5bc20c608e0a273f7c": {
+      "firstSix": "JJ J J4.3 J J JישJלחזורJולנסותJלגמולJכלJחולהJמונשםJמספרJפעמיםJבמהלךJהאשפוזJהממושך",
+      "locator": "PDF p. 2",
+      "sha256": "ad444372a7f63464e77a7b469a2f64cdf5ae6628f81fa87b56de7091d7ffe328",
+      "source": "guidelines/MoH-MR-48-2008-longterm-ventilation-Hebrew.pdf"
+    },
+    "question/mcq-f4fb63f9570e3c340599fc59/opening@65cb6b510532d10cf36ffe5b09567ef4a3013a70a1f30b43426753e665468616": {
+      "firstSix": "J ח קופ ח Jתודיע JלנציגJ",
+      "locator": "PDF p. 4",
+      "sha256": "d4e3675e8c6b38decf69fb3960855207be0948c59e8a04b725e5fff9493788fc",
+      "source": "guidelines/MoH-MR-26-2010-Hebrew-transfer-status.pdf"
+    },
+    "question/mcq-f4fb63f9570e3c340599fc59/opening@eba9fcc15b8135eb7f2458bef520c486e63918e27d49591c370f1273918f6c34": {
+      "firstSix": "J ח קופ ח Jתודיע JלנציגJ",
+      "locator": "PDF p. 4",
+      "sha256": "d4e3675e8c6b38decf69fb3960855207be0948c59e8a04b725e5fff9493788fc",
+      "source": "guidelines/MoH-MR-26-2010-Hebrew-transfer-status.pdf"
+    },
+    "question/mcq-f4fb63f9570e3c340599fc59/option/0@54a2e9a101ad910a7526343bbb818635cdb5aaeeb58157aa6e1cb48c775a28bc": {
+      "firstSix": "J ח קופ ח Jתודיע JלנציגJ",
+      "locator": "PDF p. 4",
+      "sha256": "d4e3675e8c6b38decf69fb3960855207be0948c59e8a04b725e5fff9493788fc",
+      "source": "guidelines/MoH-MR-26-2010-Hebrew-transfer-status.pdf"
+    },
+    "question/mcq-f4fb63f9570e3c340599fc59/option/1@445956e24ff6e8b973313d68c36e8de71bb147091964b2536cc868aabbe972aa": {
+      "firstSix": "J ח קופ ח Jתודיע JלנציגJ",
+      "locator": "PDF p. 4",
+      "sha256": "d4e3675e8c6b38decf69fb3960855207be0948c59e8a04b725e5fff9493788fc",
+      "source": "guidelines/MoH-MR-26-2010-Hebrew-transfer-status.pdf"
+    },
+    "question/mcq-f4fb63f9570e3c340599fc59/option/2@2c06ec56d1356f36001447ea3e6f0d8579215be3f9166ca695b602a784fe267a": {
+      "firstSix": "7.3 הסכמה להכלל בתוכנית נספח3 054",
+      "locator": "PDF p. 4",
+      "sha256": "4545c6be15961287b750a25ca789068ba3ee68b27e121b167d25b207e929af81",
+      "source": "guidelines/MoH-ng-0-5-4-nursing-IV-treatment-Hebrew.pdf"
+    },
+    "question/mcq-f4fb63f9570e3c340599fc59/option/3@187bafb34208ff146b129c97015ab90347dbf4534d9c3eb0d66aa15bde85c389": {
+      "firstSix": "J ח קופ ח Jתודיע JלנציגJ",
+      "locator": "PDF p. 4",
+      "sha256": "d4e3675e8c6b38decf69fb3960855207be0948c59e8a04b725e5fff9493788fc",
+      "source": "guidelines/MoH-MR-26-2010-Hebrew-transfer-status.pdf"
+    },
+    "question/mcq-f4fb63f9570e3c340599fc59/trap@51a68695033bd90846c7cc90d7221f971077c9be2da0a9de468d0c8ff1e92309": {
+      "firstSix": "J ח קופ ח Jתודיע JלנציגJ",
+      "locator": "PDF p. 4",
+      "sha256": "d4e3675e8c6b38decf69fb3960855207be0948c59e8a04b725e5fff9493788fc",
+      "source": "guidelines/MoH-MR-26-2010-Hebrew-transfer-status.pdf"
     }
   },
   "corrections": {
