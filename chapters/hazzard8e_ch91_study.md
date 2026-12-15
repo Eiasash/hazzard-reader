@@ -456,7 +456,7 @@ The phase III ESOGIA trial (Elderly Selection on Geriatric Index Assessment) stu
 
 <details class="study-self-check" data-check-key="91s:15"><summary>What does ECOG performance status miss in older adults with lung cancer, and what did ESOGIA, CALGB, and ASCO 2023 establish?</summary>
 
-<strong>ECOG misses cognition, polypharmacy, nutrition, comorbidities, function, social support</strong>; CGA preserved OS with less toxicity (ESOGIA ≥70) and predicted toxicity [<a href="?chapter=91#p1433">p. 1433</a>]. ASCO advises GA for all patients over 65 years old with cancer (Dale et al.). Older adults (65+ years old) receiving systemic therapy with GA-identified deficits should receive GA-guided management (GAM).
+<strong>ECOG misses cognition, polypharmacy, nutrition, comorbidities, function, social support</strong>; CGA preserved OS with less toxicity (ESOGIA ≥70) [<a href="?chapter=91#p1433">p. 1433</a>]. In CALGB, a brief CGA in over 500 patients predicted chemotherapy toxicity better than physician-rated performance status [<a href="?chapter=91#p1433">p. 1433</a>]. ASCO advises GA for all patients over 65 years old with cancer (Dale et al.). Older adults (65+ years old) receiving systemic therapy with GA-identified deficits should receive GA-guided management (GAM).
 
 </details>
 

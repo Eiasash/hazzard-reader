@@ -14862,12 +14862,6 @@
       "firstSix": "Shoulder pain 75 90 is more",
       "sha256": "e28519ea051701c2000f14ea8b880d6b3483e20ce9fcb3cee1f518d52c9d24c2"
     },
-    "flashcard/ch100-pmr-girdles@9e4508914a6117764acf8ccb817a5ca75f476cabc66ce0f0577301d41c225630": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1602",
-      "firstSix": "An NSAID or COX-2 inhibitor may",
-      "sha256": "935e6c02df33432412993ac15ddf6d62d9cdccb6ffdd357a1d7dc7c731781ba3"
-    },
     "flashcard/ch100-pmr-girdles@bcced188a0c6ff5973d5c2501e1d8a05e590efc61cf7acfdfd273a84983a5529": {
       "source": "Hazzard 8e",
       "locator": "p. 1601",
@@ -15125,12 +15119,6 @@
       "locator": "section: USA.",
       "firstSix": "The update group made a strong",
       "sha256": "e25887baff092bbd34dd6309402425591ea21f54dd1a43d9dac38ce93a8444ac"
-    },
-    "flashcard/ch45-epley-particles@93e5f00ae2ba019c3efed7dc2d80bfde61793750e14b10e45c64a0656977da3c": {
-      "source": "Hazzard 8e",
-      "locator": "p. 676",
-      "firstSix": "The patient should be told not",
-      "sha256": "7eafde9d09cad51fefabac826627c6ebdc555e4094c105031f1fbb382b7129de"
     },
     "flashcard/ch45-epley-particles@eefb88f8ed5e4450e4e77a52fe4fb0d95563bfdd2b52d512e81f7799e0b57da4": {
       "source": "guidelines/PubMed-28248609-Bhattacharyya-2017-AAO-HNS-BPPV-guideline-abstract.txt",
@@ -17802,12 +17790,6 @@
       "sha256": "e10648b6eb66af450ff416c7a19f0d21411cd34fa7c6083ac9fad0e5d3556034",
       "source": "Harrison 22e"
     },
-    "flashcard/ch21-study-15@510e231fae266da787db5211cbb601d2611718438b0b2386858bebb71f0c9f7e": {
-      "firstSix": "Loneliness 26.6 of the 65 feel",
-      "locator": "section: Social and economic (Brookdale yearbook 2025, chapter 3; data 2023 unless stated)",
-      "sha256": "cd095c2b298ea446b96827e8f5b4ba75faeefb0bc80b65b7ecc385d1515fdab9",
-      "source": "law/israel-data-latest.md"
-    },
     "flashcard/ch21-study-15@b1e5b7c36062c4052aa332c6c7df0f2bc6bc495dad31f0a329768221a5a1863b": {
       "firstSix": "Supporting patients in maintaining connections and",
       "locator": "p. 299",
@@ -18065,12 +18047,6 @@
       "locator": "section: RECOMMENDATIONS",
       "sha256": "7a914f97bfe2fecd1faccf857c63e3d1e99c3d0870206841d541c074cdf5531b",
       "source": "guidelines/PubMed-37459573-Dale-2023-ASCO-geriatric-assessment-guideline-abstract.txt"
-    },
-    "flashcard/ch91-study-15@d95d7339aa615529b28afae61916779d394392688648111b391d287883c01e8c": {
-      "firstSix": "It was a multicenter study comparing",
-      "locator": "p. 1433",
-      "sha256": "7f4ede5f8dbe1f7ad767de0df23dda8094b283a2ca455a574395f9888ac65ad2",
-      "source": "Hazzard 8e"
     },
     "flashcard/ch91-study-6@048bbbf3963c7f8087554cc783b5621afa21ad9a10054e578809399aae69ad24": {
       "firstSix": "After a median follow-up of 7",
@@ -18474,12 +18450,6 @@
       "firstSix": "A drug holiday may be considered",
       "sha256": "7de12b655d0f9d58092303d1dbbb6a584ff2697dec8ea5920067490a3b4c3b35"
     },
-    "flashcard/ch51-study-recall-1@04c0f5bb8cd5ede58c9e777cb6e951ff0c44c0a11c8ead9bf017b9d4643427ea": {
-      "source": "Hazzard 8e",
-      "locator": "p. 760",
-      "firstSix": "TABLE 51-1 WORLD HEALTH ORGANIZATION CRITERIA",
-      "sha256": "70a59631a7cb5ceb191f362c0dce60a52c1463aaf78f5f178cfa120dea2fe505"
-    },
     "flashcard/ch51-study-recall-1@5ea817ea847b6deac6bf7eaf18311ba9b84e51ea55035b86c990112801ad96c0": {
       "source": "Hazzard 8e",
       "locator": "p. 759",
@@ -18635,12 +18605,6 @@
       "locator": "p. 1355",
       "firstSix": "The preponderance of women over men",
       "sha256": "7905efbb922056244d592a47644fcfefde5c9429e664617d2a75ee72373734d6"
-    },
-    "flashcard/ch87-study-recall-3@d6508fb138884b3d04202dc8525cc22001502b0f2c968a498def106b50fa088b": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1356",
-      "firstSix": "This may be secondary to a",
-      "sha256": "3b19d499c8af613a9906ef241866ad334287007d53342d06e7384c874d05015d"
     },
     "flashcard/ch87-study-recall-3@d6a424fd4f60c9fe0313cf335cba79ab9ce2dccf47ee40f9d41ef0772df40625": {
       "source": "Hazzard 8e",
@@ -19584,24 +19548,6 @@
         }
       ]
     },
-    "flashcard/ch88-study-recall-10@aa555452410be049e347436cb8dfc3ec54380814880213fe8fa886087d880d1f": {
-      "source": "guidelines/PubMed-34591080-Li-2021-GAIN-JAMAOncol-abstract.txt",
-      "locator": "section: RESULTS",
-      "firstSix": "Incidence of grade 3 or higher",
-      "sha256": "d92295b11bff4442b8742f5efcdf73ec9afaaa390fa06fa0d40682ece2f8a780"
-    },
-    "flashcard/ch88-study-recall-10@c8d0bb1aa9895162b81dac6989b90488cb5bbad8aa46fd5ee4553aaf5b2b4b14": {
-      "source": "guidelines/PubMed-34741815-Mohile-2021-GAP70-Lancet-abstract.txt",
-      "locator": "section: FINDINGS",
-      "firstSix": "A lower proportion of patients in",
-      "sha256": "9f05f1b20b17b47cb1a395ed3f7e4751031a24e36d9b8321f18ee36785f29854"
-    },
-    "flashcard/ch88-study-recall-10@f47ce9c11523054ae72818d1bc4319bf0457b020e9c227fb6ea97803f800f5ee": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1389",
-      "firstSix": "TABLE 88-2 COMPARISONS OF VARIOUS SCREENING",
-      "sha256": "43444ee7454478c738f9326594917dcc78ef1b24b3ff933b8fa6aeccfd2cd37e"
-    },
     "flashcard/ch88-study-recall-11@72d4e205ae1f7df3f5b6bc1978b02b6901c9801cfa01176a4ea2cecf5064a27b": {
       "source": "Hazzard 8e",
       "locator": "p. 1390",
@@ -19649,24 +19595,6 @@
       "locator": "section: RESULTS",
       "firstSix": "Eight independent predictors were identified each",
       "sha256": "36dd3a7b02365b153364ae84b2ca83911d497508bd82d5ed37fb4fa6ab4118b9"
-    },
-    "flashcard/ch89-study-recall-7@954f8a055772940eceafc0e4f658eba779420b640b7f4450ab2a6b207655dfeb": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1404",
-      "firstSix": "TABLE 89-4 ENDOCRINE AND CYTOTOXIC AGENTS",
-      "sha256": "b6d9154c3e33273af9e88bcc02d9491035b437cd0fe9ae4dfe9b98609cbb5ac6"
-    },
-    "flashcard/ch89-study-recall-7@974800df0498aad31937f2dd345b8e7fa33d8c0df33968e31cab12776f0a7855": {
-      "source": "Harrison 22e",
-      "locator": "p. 563",
-      "firstSix": "The latter causes chemical cystitis therefore",
-      "sha256": "2152ca37afed073af5209ff9c5ca6b5f95395a7aef8f8190fdac930ea83801c2"
-    },
-    "flashcard/ch89-study-recall-8@b0cbe40c238cb7b756ea74995318e834e57a97541e0a65f2892a6f22e2d5da0f": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1404",
-      "firstSix": "TABLE 89-4 ENDOCRINE AND CYTOTOXIC AGENTS",
-      "sha256": "b6d9154c3e33273af9e88bcc02d9491035b437cd0fe9ae4dfe9b98609cbb5ac6"
     },
     "flashcard/ch89-study-recall-9@41a4260e89e254142603f18f5e7d716846290c72722f683755c5fc891f9f3430": {
       "source": "Hazzard 8e",
@@ -23839,24 +23767,6 @@
       "firstSix": "Higher complication rates are observed in",
       "sha256": "894260071f662ebcb9a1a37825e5ae2501aad8347934c0363abc344957a14e56"
     },
-    "flashcard/ch89-study-recall-7@ddf4a7553e1d55b4d5b0b273f26aa21e57da9f443ee54f791e82f9fa945a4c64": {
-      "firstSix": "The latter causes chemical cystitis therefore",
-      "locator": "p. 563",
-      "sha256": "2152ca37afed073af5209ff9c5ca6b5f95395a7aef8f8190fdac930ea83801c2",
-      "source": "Harrison 22e"
-    },
-    "flashcard/ch89-study-recall-8@5d1c33dfdb78a373e51fe89cffbeacab51bdb53bc00d1dba11a5b3c40d13cc6c": {
-      "firstSix": "The following schedule is recommended Baseline",
-      "locator": "section: warnings_and_cautions",
-      "sha256": "326f4d31378eeeb61b1a68818fdfae80e85f3ba3632b550bf6e27da7fc1638c0",
-      "source": "guidelines/FDA-label-Herceptin-trastuzumab-Genentech-openFDA.json"
-    },
-    "flashcard/ch89-study-recall-8@b37bdff15a1a15aec11b388d25e7ce957c1195af9989d8bc52f6380a6c3fed12": {
-      "firstSix": "The highest absolute incidence occurs when",
-      "locator": "section: warnings_and_cautions",
-      "sha256": "7c18c2c834c8cb0405ccbf43da09089404e88e86fc16e82f6f8a5ce89be9225b",
-      "source": "guidelines/FDA-label-Herceptin-trastuzumab-Genentech-openFDA.json"
-    },
     "question/mcq-2fdd846e83242323d98210d5/option/0@19c06f737da018fb9dff58f6088d86c9c958aba966c92085b34a5eae2b9b50d6": {
       "firstSix": "Best practice guidelines recommend the Timed",
       "locator": "p. 637",
@@ -24043,18 +23953,6 @@
       "firstSix": "1.4.2 Apraxias Apraxia is a disorder",
       "sha256": "3d80a51f6f6b22497f42908d86d2a3a90d255b82b98d821be53ce5ac055f072c"
     },
-    "study/88s/row/9a2725a48ef4f156ffa3@39c03a167b2c2fddb673d3f9557d57084cc746e1697198fc6b64f11726bbedd8": {
-      "firstSix": "Corticosteroids are a useful adjunct to",
-      "locator": "p. 1391",
-      "sha256": "032b131b20ed19f8a039af6cc43c80254ca8106c6e1d80f4c02dc66b61115cf6",
-      "source": "Hazzard 8e"
-    },
-    "study/88s/row/9a2725a48ef4f156ffa3@670fb4fe57a0f1a9bd11adbaee0e4ff3b261a8d0df1f746489a84c93aab962d4": {
-      "source": "subspecialty/2024b_refs.pdf",
-      "locator": "PDF p. 1",
-      "firstSix": "מס שאלה ספר פרק עמוד טבלה",
-      "sha256": "008ad1c1c9d1cce490cbb1e47afbb4941e1f02846f7cf354dda271ccf1e909bc"
-    },
     "study/55s/row/5b0ac4b1a1e24f54c443@35d7c237c308a70e1569402e7722361e63bd2bb65c465005a42b6b4280363122": {
       "firstSix": "2026",
       "locator": "PDF p. 1",
@@ -24102,6 +24000,120 @@
       "locator": "PDF p. 23",
       "firstSix": "בן84 סובל מדמנציה אושפז במחלקת שיקום",
       "sha256": "b46145f6c064c2706fbac515ab5d290b190322dd97ecc42be385610e07cb7108"
+    },
+    "flashcard/ch21-study-15@c7144d233331fbc8b5a3c7856ac351ad55157e55521029e1007941bc19f8148a": {
+      "source": "Hazzard 8e",
+      "locator": "p. 299",
+      "firstSix": "Feeling a lack of companionship some",
+      "sha256": "6829ba1871e3df916b09587a1329b38fbc014c33f983d154db3dd3c285f0621a"
+    },
+    "flashcard/ch45-epley-particles@6b1579c4729833cb7cdd28422dce4e6ec3fd2aef569db1e2f8eabc85e59d3550": {
+      "source": "Hazzard 8e",
+      "locator": "p. 676",
+      "firstSix": "The patient should be told not",
+      "sha256": "7eafde9d09cad51fefabac826627c6ebdc555e4094c105031f1fbb382b7129de"
+    },
+    "flashcard/ch55-study-recall-14@008ecdce2fd362c86e267a46ca97037b614cfb86cb264fa088d34590b0cb71d4": {
+      "source": "Hazzard 8e",
+      "locator": "p. 958",
+      "firstSix": "ACA infarcts result predominantly in contralateral",
+      "sha256": "0ae8e23768346becf03ba51910420167ce3f1a597ad5acaf283c6fff7e4ec4b6"
+    },
+    "flashcard/ch55-study-recall-14@a1d29c365525658478c39458b3ec49c7201cf3c9bcc641190d7bbdffdc25031b": {
+      "source": "Hazzard 8e",
+      "locator": "p. 958",
+      "firstSix": "It produces a complete contralateral hemiplegia",
+      "sha256": "3f5590ef81c6b317687e7f747cadedbec8e6bf668277416293ad72e89d8ba92b"
+    },
+    "flashcard/ch55-study-recall-14@a3db9738db8009fbafaa7d5b4983ff968e454177021f016c1e692d2ac067be42": {
+      "source": "exam-cited/Stroke rehab handbook 2020 - 1 Clinical consequences.pdf",
+      "locator": "PDF p. 17",
+      "firstSix": "17 of 27 www.ebrsr.com Classic Brainstem",
+      "sha256": "6e6c5455d1a75add7e47eee6b97d7fcb5a18a386832eec21a9297f4656d4f25b"
+    },
+    "flashcard/ch87-study-recall-3@6fd4b1e8ece3f449baed0a6d07d10ea8b1d5dfc34267c2e25923cdf7f8c0c02d": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1357",
+      "firstSix": "Such a decrease in inhibitory nerve",
+      "sha256": "6b072c17dba4dd71cdc576837e9ccaf7ac53ed6fa2c0afd4132914ecd6fb0f8c"
+    },
+    "flashcard/ch88-study-recall-10@a0bc249f0d77194e4c35ed0b27aa1e6f8f322aea86d7083dc94de234e86d6c12": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1388",
+      "firstSix": "In the 620 patients randomized a",
+      "sha256": "dbf400430fabb53c15dcfa90deeb7c0ec6c15196ad328205de3d59e99da055a7"
+    },
+    "flashcard/ch88-study-recall-10@f0bfc2c56b3ab80e6e9a9e62ae58f2c4ec45cd5f27eddd55e63149819ede0184": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1388",
+      "firstSix": "Findings revealed that the intervention arm",
+      "sha256": "91c0873887b2d395a0c3edb63f2e75f696aa7cd72b3bbb1a2cd55354c572f2b1"
+    },
+    "flashcard/ch88-study-recall-10@ff95fecb40c87061fb48a12881c2089c918e66e79fa8078e9f7a845c99f02d68": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1389",
+      "firstSix": "TABLE 88-2 COMPARISONS OF VARIOUS SCREENING",
+      "sha256": "43444ee7454478c738f9326594917dcc78ef1b24b3ff933b8fa6aeccfd2cd37e"
+    },
+    "flashcard/ch89-study-recall-8@db56db243cf6f668c85da3ecfde2d3071d5d2eec10d2e22c5394a10881d1decc": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1404",
+      "firstSix": "TABLE 89-4 ENDOCRINE AND CYTOTOXIC AGENTS",
+      "sha256": "b6d9154c3e33273af9e88bcc02d9491035b437cd0fe9ae4dfe9b98609cbb5ac6"
+    },
+    "flashcard/ch89-study-recall-8@f3e2cc8b3a1ead8423f665e8678fb49c23827daff14855d6bdf1e5a8fec2e60c": {
+      "source": "guidelines/FDA-label-Herceptin-trastuzumab-Genentech-openFDA.json",
+      "locator": "section: warnings_and_cautions",
+      "firstSix": "The following schedule is recommended Baseline",
+      "sha256": "326f4d31378eeeb61b1a68818fdfae80e85f3ba3632b550bf6e27da7fc1638c0"
+    },
+    "flashcard/ch91-study-15@0c6a665b1350417c2e6be2c5ffdfb85ce6cba2a92146e173584c2037c6830cd7": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1433",
+      "firstSix": "It was a multicenter study comparing",
+      "sha256": "7f4ede5f8dbe1f7ad767de0df23dda8094b283a2ca455a574395f9888ac65ad2"
+    },
+    "flashcard/ch91-study-15@45d31ccbc36fc58c671ffbdff17b1e2bccfefa79b848a430c99098568fcdd23a": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1433",
+      "firstSix": "This brief primarily selfadministered CGA large",
+      "sha256": "df6fa0a83771a53e153306643c99a008fe4c9d6105fabc8f5503b640c468046e"
+    },
+    "flashcard/ch94-renal-anemia-pneumonia@46f73ea2a892ffb1958b2607ceb59892b364205f108608676417935aee2f66ef": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1294",
+      "firstSix": "In general anemia develops when the",
+      "sha256": "ee158a635636e7f6c195e0950d9fa9c28a869323d49249da08e8e1fe164f2b05"
+    },
+    "flashcard/ch94-renal-anemia-pneumonia@e136885657a969f018a66536f6508216318fab99fdeafa5cd90f98520afe3ab0": {
+      "source": "Harrison 22e",
+      "locator": "p. 791",
+      "firstSix": "TABLE 105-2 Features Common to Most",
+      "sha256": "5eed1fda433781b855eac9cfd8e3f0a3b549974fb670afb010156ccd8430eddd"
+    },
+    "flashcard/ch94-renal-anemia-pneumonia@f57c437da795d9cc7e05ae33225bef22366fee1972fd907f1e4519ddd2477a39": {
+      "source": "Harrison 22e",
+      "locator": "p. 764",
+      "firstSix": "Similarly in inflammation high hepcidin levels",
+      "sha256": "3892cd3c5a39f3318c372518c7db646e37a55dd3fc2f3e2149cb39bf84b750c9"
+    },
+    "flashcard/ch51-study-recall-1@6dfd95c6e84b1d6a52d410557d65b271304b68b3a9e3ad5ae83b977c2015a5b1": {
+      "source": "Hazzard 8e",
+      "locator": "p. 760",
+      "firstSix": "TABLE 51-1 WORLD HEALTH ORGANIZATION CRITERIA",
+      "sha256": "70a59631a7cb5ceb191f362c0dce60a52c1463aaf78f5f178cfa120dea2fe505"
+    },
+    "flashcard/ch89-study-recall-7@7c9840a901c62beea4177c1603a769eaa02d59b4be41a5dab03511114d48e7a9": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1404",
+      "firstSix": "TABLE 89-4 ENDOCRINE AND CYTOTOXIC AGENTS",
+      "sha256": "b6d9154c3e33273af9e88bcc02d9491035b437cd0fe9ae4dfe9b98609cbb5ac6"
+    },
+    "flashcard/ch59-hospice-criteria@2931a3f22a6608ffa9f881be6a2c3067fdf62ee0f2a7d6b2ed6eaa4ba2cc68c7": {
+      "source": "exam-cited/Dementia - Advanced dementia NEJM 2015.xml",
+      "locator": "section: THE CLINICAL PROBLEM",
+      "firstSix": "Estimating life expectancy in cases of",
+      "sha256": "e1f13502cbbdfcb2a68cb8325ba01e0c386e5e45801e91531e2035629deaeffb"
     }
   },
   "corrections": {
@@ -27818,8 +27830,8 @@
       "change": "b0cc5ea24a45fba37b67c0e3e079f32e06f08a35d0bf55edadb316c5b6948917"
     },
     "study/88s": {
-      "issue": "r2-pg1#48/49/50/51/r2fix/r2fix2",
-      "change": "81535b7710d18f6a4981e8b9a69044fadf05ffccb5b71aa0761f2d14d5d55c51"
+      "issue": "r2-pg1#48/49/50/51/r2fix/r2fix2/r2fix3",
+      "change": "df53a2ae49c2f14072bafc7f85048e1647722a881dd977da82ef2f2d7e33f691"
     },
     "study/94s": {
       "issue": "numbers-n1#75/76/141/142",
@@ -28626,8 +28638,8 @@
       "change": "7161491f2657a802ab0469c569b84288c570d13895451feceb3bb275f3585958"
     },
     "flashcard/ch100-pmr-girdles": {
-      "issue": "r2-fc#108",
-      "change": "f5a2c5ec7ec3594cc6d4bacbd53b398caefec3e372b37a5b513efc0b41a7bb23"
+      "issue": "r2-fc#108/r2fix3",
+      "change": "0a3faa90abf56b26cc38c06935ad459999a9773fdb7b45ab2b67d18de746a75b"
     },
     "flashcard/ch101-tb-before-anti-tnf": {
       "issue": "r2-fc#135",
@@ -28658,8 +28670,8 @@
       "change": "78c109b2429f77e61cab39b35aab4936fe52edda62aceb3bcc5b396d74eb2fd7"
     },
     "flashcard/ch104-tb-tests": {
-      "issue": "r2-fc#131",
-      "change": "4cdcfc21cadcd29a1479ac1adf3398643368d93eef57c44c5463c1aa67282d69"
+      "issue": "r2-fc#131/r2fix3",
+      "change": "2adcb5bf85408df55b212eadb2e366add147bdcd3ae4c9a24694fdabae2cc1fb"
     },
     "flashcard/ch104-vaccination-record": {
       "issue": "r2-fc#127",
@@ -28738,8 +28750,8 @@
       "change": "5405212d81fde9b76f36c4dd5416320feb12b87b3dd76b40a93b832f1dd7c944"
     },
     "flashcard/ch43-sensory-gait": {
-      "issue": "r2-fc#42",
-      "change": "e080c890f4fa20b9e5e7b8a05a742ac7075a3b3d94eb871cd7bfb026a333e5ae"
+      "issue": "r2-fc#42/r2fix3",
+      "change": "f3fb939edcae296630844051e48aeda66d9ba61fc690e120502b425d3a4ea8f5"
     },
     "flashcard/ch44-z-drug-latency": {
       "issue": "r2-fc#70",
@@ -28758,8 +28770,8 @@
       "change": "aab38394118f5efee73b96c9ab37789710fac2a751ae20698ed694aa50ba1396"
     },
     "flashcard/ch45-epley-particles": {
-      "issue": "r2-fc#116",
-      "change": "3fb445263b0c1d26b24390676ef1d9c8d4be86307a1256ef9cc4f2462a1c730e"
+      "issue": "r2-fc#116/r2fix3",
+      "change": "1b2e9cf42884dce9cf1f8bafb26cbbf16b3a1f4551d3d63d57b7f0c25651d51d"
     },
     "flashcard/ch45-position-or-hearing": {
       "issue": "r2-fc#114",
@@ -28846,8 +28858,8 @@
       "change": "a0b8b8724281f56e2edf93071247129485112171b864c291f902a9d6787a6a73"
     },
     "flashcard/ch55-apraxia": {
-      "issue": "r2-fc#5",
-      "change": "0fddaf150c2bc0cb92366fab532a8090dfa71feedf7473d2ca59c890a39ff3cd"
+      "issue": "r2-fc#5/r2fix3",
+      "change": "ad6dc68dddda4b28db794f7faf0fff366506d67e9b399ac996c8d5e35b869a27"
     },
     "flashcard/ch55-fim-assistance": {
       "issue": "r2-fc#4",
@@ -28862,8 +28874,8 @@
       "change": "2b57169548e68478ddaedda440af800502ee6cf4769301e6b9deef360f78a67e"
     },
     "flashcard/ch55-rehab-referral": {
-      "issue": "r2-fc#3",
-      "change": "bdfe63fb702654e937d5bd9b91662a44a64b8b3ebbf97d33fc05a9aa5602e625"
+      "issue": "r2-fc#3/r2fix3",
+      "change": "a5b41bf75f99b8bcf3071ef8556a0a0e6c047df6f2174138c51e4d8793d282b1"
     },
     "flashcard/ch58-cam-pattern": {
       "issue": "r2-fc#13",
@@ -28914,8 +28926,8 @@
       "change": "345f898e373ae28263af599741be46c9ebb511cce955ed6e1fbb671bcf049060"
     },
     "flashcard/ch59-hospice-criteria": {
-      "issue": "r2-fc#10",
-      "change": "395e6f3c8d1b0bee08cea9d99dd376e3939acae94df8bb2119467e3f08165148"
+      "issue": "r2-fc#10/r2fix3",
+      "change": "788d6546d7adcab7911f2452a18247e1a61debc9c1745f84d82501b38aba05e8"
     },
     "flashcard/ch60-lithium-thiazide": {
       "issue": "r2-fc#92",
@@ -28930,8 +28942,8 @@
       "change": "a7e77c340113d176b11955f24476091455625ad616e9a09259405977560bba73"
     },
     "flashcard/ch61-action-tremor": {
-      "issue": "r2-fc#11",
-      "change": "4c3775dfe8c559280b01ed283212c4a7097a4c219906a3b73e63dca785490c8e"
+      "issue": "r2-fc#11/r2fix3",
+      "change": "0cbb86c2a6200f1064d32e9e2bad0cf6da8b58ee996c7f59e9acbc47e5575d44"
     },
     "flashcard/ch62-acute-seizures": {
       "issue": "r2-fc#50/51",
@@ -28978,8 +28990,8 @@
       "change": "7946141c1b58c4646a25fb83fe13a627755536c6d9026c6398c49ebf4c25178e"
     },
     "flashcard/ch7-current-wishes": {
-      "issue": "r2-fc#52",
-      "change": "b23c04ac83ca9579bd69086518e1e8a304970478291e770e8d72209dfae3f6b4"
+      "issue": "r2-fc#52/r2fix3",
+      "change": "ed0431051a2ee23744b4d47ea72b597467eb58f0de8fbe4a33ccc24a43786426"
     },
     "flashcard/ch72-intimacy": {
       "issue": "r2-fc#73",
@@ -29034,8 +29046,8 @@
       "change": "eea0d14fec1bf1182e7c4a7d5854078f5f1cb9a8f602981aa07b980b115b3884"
     },
     "flashcard/ch78-short-lesion": {
-      "issue": "r2-fc#117",
-      "change": "1f8d1567a154499e84011400f6a95e396c7463b674bfeebd8e9b089bed334e13"
+      "issue": "r2-fc#117/r2fix3",
+      "change": "c840cb56fe7f131de162f7d8733033c54960a33ec62c34f8c475fbe2df196083"
     },
     "flashcard/ch78-statin-older-adults": {
       "issue": "r2-fc#118",
@@ -29146,8 +29158,8 @@
       "change": "b47c10abd22c87b7d5ea1d3efef54eaf7a26239931f9ddbc2141b0c059968c8a"
     },
     "flashcard/ch94-renal-anemia-pneumonia": {
-      "issue": "r2-fc#122",
-      "change": "7eb3e3ff24ac8f50fa393de23fc58055784b450c4a645b5af22e662fb8dae744"
+      "issue": "r2-fc#122/r2fix3",
+      "change": "11fb5769504ecdec7f512ae9a60f22130b374a0a1512c4a273185789c79786d9"
     },
     "flashcard/ch94-stable-renal-anemia": {
       "issue": "r2-fc#123",
@@ -29442,8 +29454,8 @@
       "issue": "r2-pg4#19"
     },
     "flashcard/ch79-study-8": {
-      "change": "a9e64da30312ffa1f290c7f506bc13bb07f5da7a7710606d37e4812cb991acf4",
-      "issue": "r2-pg4#20"
+      "change": "b0c7ab141983a096dec96816e12daec4660d42d3bef3c756465ffaa7d27cd23c",
+      "issue": "r2-pg4#20/r2fix3"
     },
     "flashcard/ch79-study-9": {
       "change": "8da40fe97a142f0d80df660b9d2dafbec0ed361ff1477bb55bb8af68cdd09d47",
@@ -29554,8 +29566,8 @@
       "issue": "r2-pg6#62"
     },
     "flashcard/ch21-study-15": {
-      "change": "b633d4867111ab6cf9e18adde54e8a283daf3b0b6b44340e8e88519dc6cfa52e",
-      "issue": "r2-pg6#89"
+      "change": "187888da960ff55275cbc0c0a425f74527daba932aef1379b48d40679a904484",
+      "issue": "r2-pg6#89/r2fix3"
     },
     "flashcard/ch21-study-16": {
       "change": "81f47a7c22b908d079caed9c65575b8ed60164ab71d4a1d1fff2662c7e947438",
@@ -29634,8 +29646,8 @@
       "issue": "r2-pg6#32"
     },
     "flashcard/ch91-study-15": {
-      "change": "df2ecf95f63f2ef4def36a0d792f480fe253ac43408faa27d3c78d2f200b0fbc",
-      "issue": "r2-pg6#33"
+      "change": "1745b44977d56a39f7ce08162edf9693310536eee3f8e6fb17f117af9d1f89b0",
+      "issue": "r2-pg6#33/r2fix3"
     },
     "flashcard/ch91-study-6": {
       "change": "978489d530599931f551867d499854e723dcd608837d1aceb0eb35b13f33ca7f",
@@ -29682,8 +29694,8 @@
       "change": "f7d3dd675b60fff9e2818c759003816c175cef840eaa5f8e280599fb16ce3f85"
     },
     "flashcard/ch51-study-recall-1": {
-      "issue": "r2-pg7#38",
-      "change": "725cf16001a3e53ca1d25c206d78c56ccd7143771823c5044776e8b83e0a428c"
+      "issue": "r2-pg7#38/r2fix3",
+      "change": "b306f4d87416ece1e6a8463f145e71c8d814e13052a6ccb2ed0c9a3ffd9ec25c"
     },
     "flashcard/ch51-study-recall-14": {
       "issue": "r2-pg7#42/r2fix2",
@@ -29726,8 +29738,8 @@
       "change": "7a37fbd83f76def15e3f9ab21c9eabd8c4717b212e6c90ffb8a08abd2d3c63d9"
     },
     "flashcard/ch87-study-recall-3": {
-      "issue": "r2-pg7#18",
-      "change": "a22ef3040f3e1e81f67596ffc852e440d2aabcbfeddf50a5b2e77e784c7acb70"
+      "issue": "r2-pg7#18/r2fix3",
+      "change": "3f8712a08bceda21f2bc07f500ac0bc42615ba3ebd2bafc9899e392cab36515b"
     },
     "flashcard/ch87-study-recall-4": {
       "issue": "r2-pg7#19",
@@ -29874,8 +29886,8 @@
       "change": "9d0a8a8b654557e210e4cca77e94026fe520ddbfd38a1bb8721707fefd288352"
     },
     "flashcard/ch55-study-recall-14": {
-      "issue": "r2-pg1#45/r2fix2",
-      "change": "f3fe3df3fcfcb51e9bd134450559008c57315909d46af017a2940fe1fb7a8578"
+      "issue": "r2-pg1#45/r2fix2/r2fix3",
+      "change": "5450ffd1a45581f4c33346fcbf8cd0f83eafac26427a4729acbbb16abf4aeeba"
     },
     "flashcard/ch55-study-recall-6": {
       "issue": "r2-pg1#42",
@@ -29914,8 +29926,8 @@
       "change": "dc71c90e3aaaacea3aa580eeb2d1685aa5d067be0226025d9e8447f346fc64f6"
     },
     "flashcard/ch88-study-recall-10": {
-      "issue": "r2-pg1#53/r2fix",
-      "change": "68f604743a241000d36df51bb0a4627627b7d143a8f30bdd41b6827be334d4fd"
+      "issue": "r2-pg1#53/r2fix/r2fix3",
+      "change": "54e46a11bb9bf2b18f79374eeacb2c3a2ccefec23e7ac07c2abace362028902b"
     },
     "flashcard/ch88-study-recall-11": {
       "issue": "r2-pg1#54/55",
@@ -29930,12 +29942,12 @@
       "change": "aa8509a9e06a94748bc1aff1da4aae7a776bcc1411e761820120fe607f552dde"
     },
     "flashcard/ch89-study-recall-7": {
-      "issue": "r2-pg1#35/r2fix",
-      "change": "c92d40044a118ce6fbee7b951042080b772445cb95af48ff9f93a739e981d8b2"
+      "issue": "r2-pg1#35/r2fix/r2fix3",
+      "change": "3154d518bc43fbee79ccdc559bfb5c59dc1598602a331c8932eb15f101c4f771"
     },
     "flashcard/ch89-study-recall-8": {
-      "issue": "r2-pg1#36/r2fix",
-      "change": "838b063798aea71353a585eb761ebf1caed81d3498a6c339abdc211638a0f36a"
+      "issue": "r2-pg1#36/r2fix/r2fix3",
+      "change": "92e05cb5b552d077f931d83da1a5dc8b64d2889f5ef4bdb79b940b03df4008c7"
     },
     "flashcard/ch89-study-recall-9": {
       "issue": "r2-pg1#37",

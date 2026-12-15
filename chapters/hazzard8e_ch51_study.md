@@ -470,7 +470,7 @@ Risk factors or prior fractures strongly justify drug therapy in long-term care.
 
 <details class="study-self-check" data-check-key="51s:recall-1"><summary>How does the WHO classify DXA T-scores, why is the T-score (not Z-score) used in older adults, and what share of hip fractures occur above the osteoporosis threshold?</summary>
 
-<strong>WHO DXA T-score categories: normal &gt;−1, osteopenia below −1 (table prints ≤1 [sic]) to &gt;−2.5, osteoporosis ≤−2.5, and severe osteoporosis ≤−2.5 plus a fragility fracture [<a href="?chapter=51#p760">p. 760</a>].</strong> Young-adult T-scores expose age-related bone loss, yet &gt;50% of hip fractures occur at T-scores better than −2.5 [<a href="?chapter=51#p759">p. 759</a>].
+<strong>WHO DXA T-score categories: normal &gt;−1, osteopenia ≤−1 (table prints ≤1 [sic]) but &gt;−2.5, osteoporosis ≤−2.5, and severe osteoporosis ≤−2.5 plus a fragility fracture [<a href="?chapter=51#p760">p. 760</a>].</strong> Young-adult T-scores expose age-related bone loss, yet &gt;50% of hip fractures occur at T-scores better than −2.5 [<a href="?chapter=51#p759">p. 759</a>].
 
 </details>
 

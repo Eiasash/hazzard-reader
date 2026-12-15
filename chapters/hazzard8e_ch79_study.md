@@ -454,7 +454,7 @@ Past-exam questions linked to this chapter (6):
 
 <details class="study-self-check" data-check-key="79s:8"><summary>What is the recommended first step for stage 1 hypertension in a patient without diabetes, and which drug is most commonly recommended if it fails?</summary>
 
-<strong>Try 6 months of lifestyle modification for stage 1 hypertension without diabetes</strong> [<a href="?chapter=79#p1225">p. 1225</a>]. Focus treatment on lowering systolic blood pressure below 130 mm Hg [<a href="?chapter=79#p1225">p. 1225</a>]. If lifestyle therapy fails, start a thiazide-type diuretic (typically chlorthalidone) at half the usual dose [<a href="?chapter=79#p1225">p. 1225</a>]. Under the AHA/ACC guideline, adults with BP 130–139/80–89 mm Hg start medication if they have CVD, prior stroke, diabetes, CKD, or 10-year PREVENT risk ≥7.5% (Giacona &amp; Vongpatanasin).
+<strong>Try 6 months of lifestyle modification for stage 1 hypertension without diabetes</strong> [<a href="?chapter=79#p1224">pp. 1224–1225</a>]. Focus treatment on lowering systolic blood pressure below 130 mm Hg [<a href="?chapter=79#p1225">p. 1225</a>]. If lifestyle therapy fails, start a thiazide-type diuretic (typically chlorthalidone) at half the usual dose [<a href="?chapter=79#p1225">p. 1225</a>]. Under the AHA/ACC guideline, adults with BP 130–139/80–89 mm Hg start medication if they have CVD, prior stroke, diabetes, CKD, or 10-year PREVENT risk ≥7.5% (Giacona &amp; Vongpatanasin).
 
 </details>
 

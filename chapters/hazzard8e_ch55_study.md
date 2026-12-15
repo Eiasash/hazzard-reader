@@ -533,7 +533,7 @@ In sarcopenia, training at **60% to 80% of one-repetition maximum (1RM)**, 2 to 
 
 | Measure | Value | Page / Asked |
 |---|---|---|
-| **Functional Independence Measure (FIM) structure & item reading** | 18 items (13 motor, 5 cognitive). Scored 1–7. Total 18–126. Level 5 = supervision/setup, 6 = modified independence. Motor 6 with problem solving 2 or memory 3 needs supervision. Walk/stairs 1 despite intact transfers/cognition points to non-weight-bearing. | <a href="?chapter=laws&amp;lawCard=ima-2026-15#law-card-ima-2026-15">IMA FIM</a> · 2026. 2021 |
+| **Functional Independence Measure (FIM) structure & item reading** | 18 items (13 motor, 5 cognitive). Scored 1–7. Total 18–126. Level 5 = supervision/setup, 6 = modified independence. Motor 6 with problem solving 2 or memory 3 needs supervision. Walk/stairs 1 despite intact transfers/cognition points to non-weight-bearing. | [IMA FIM](?chapter=laws&lawCard=ima-2026-15#law-card-ima-2026-15) · 2026. 2021 |
 | **Timed rise to standing** | 5 rises from sitting to standing; screens leg strength for ambulation and stairs | [p. 820](?chapter=55#p820) · 2026 |
 | **Posterolateral hip precautions** | May need to avoid hip flexion >90°, leg crossing, and inward/outward rotation for initial months; raised toilet seat | [p. 832](?chapter=55#p832) · 2024 |
 | **Hip surgery mobilization** | Surgery day or by postoperative day 1; weight bearing as tolerated when stable | [p. 832](?chapter=55#p832), [Ch. 53, p. 797](?chapter=53#p797) · 2023 |
@@ -731,7 +731,7 @@ Table 55-5 (p. 828): which cane, walker or wheelchair suits which patient.
 
 <details class="study-self-check" data-check-key="55s:recall-14"><summary>How do ACA, MCA, and lower-pontine strokes differ clinically, and what defines apraxia?</summary>
 
-<strong>ACA: leg&gt;arm (abulia, incontinence); MCA: face/arm&gt;leg (aphasia/left neglect); lower-pontine: crossed CN VI (Raymond)/VII (Millard-Gubler).</strong> [<a href="?chapter=62#p958">pp. 958–960</a>] Apraxia impairs learned purposeful movement despite intact strength/sensation/coordination/comprehension (Stroke Rehabilitation Clinician Handbook; <a href="?chapter=62#ch62-praxis">praxis note</a>).
+<strong>ACA: contralateral leg weakness more than shoulder, with abulia and incontinence [<a href="?chapter=62#p958">p. 958</a>].</strong> MCA stem: complete contralateral hemiplegia of face, arm and leg, with aphasia (dominant) or neglect (nondominant) [<a href="?chapter=62#p958">p. 958</a>]. Lower pons: ipsilateral CN VI (Raymond) or CN VII (Millard-Gubler) palsy with contralateral hemiparesis (Stroke Rehabilitation Clinician Handbook; <a href="?chapter=62#ch62-crossed">crossed signs note</a>). Apraxia impairs learned purposeful movement despite intact strength/sensation/coordination/comprehension (Stroke Rehabilitation Clinician Handbook; <a href="?chapter=62#ch62-praxis">praxis note</a>).
 
 </details>
 
