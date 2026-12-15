@@ -24872,12 +24872,6 @@
       "sha256": "13fa0e69e67b2a2f62e6df3b081c9467f2b38f9b7dd1b674a04555a9653fa60b",
       "source": "Hazzard 8e"
     },
-    "question/mcq-10163f2b99f5abe875d7d917/option/3@fb936cd3c60dde6feeecd87efcf2d7f8ec7b0722d0cae417d71cc3deeffb6872": {
-      "firstSix": "Indeed if the patient is not",
-      "locator": "p. 389",
-      "sha256": "732418854e7fafc127c14f5d52dd45f097ec9856ab0272282274b5e7a67f0eb9",
-      "source": "Hazzard 8e"
-    },
     "question/mcq-12c69c59f425d3c5e2eb601a/opening@aa07f4239fc8af0a1893a89392f59b2a2c5071dea2b8550fdc572190dc5ddd77": {
       "firstSix": "Polymyalgia Rheumatica PMR is a clinical",
       "locator": "p. 1600",
@@ -24955,12 +24949,6 @@
       "locator": "p. 3604",
       "sha256": "8851b182046629630938fe33b55efce96e88d7e8e6140b8d0b24dc1815dda93c",
       "source": "Harrison 22e"
-    },
-    "question/mcq-17e66840ae11bd49e4b668cf/option/3@05d4b571d6fc249f7ac435903ef1a92a7f01f99817034699c5d6018f1b4da5a3": {
-      "firstSix": "Adverse Reactions in Pooled Placebo-Controlled Trials",
-      "locator": "section: adverse_reactions",
-      "sha256": "f5d05acfb71e6e3b6e264e979f9303081dd83bde35a14f9a9af4eedd2d3ca34b",
-      "source": "guidelines/FDA-label-Neurontin-gabapentin-ParkeDavisPfizer-2022-openFDA.json"
     },
     "question/mcq-17e66840ae11bd49e4b668cf/option/3@a1c6c9a8af0b870824e4c3e312bbef7aaad5f64c8af6522765c57b01f7baae42": {
       "firstSix": "These medications have a high risk",
@@ -25736,12 +25724,6 @@
       "sha256": "4a50946672ab400877ec48b07ceb906079ee77585fdd9fce0ccb25574b09d027",
       "source": "Hazzard 8e"
     },
-    "question/mcq-3ed537d091c4ac13b638e895/option/3@a49539c204f3d51d52ead6871f985733c60cb94ccc5a22fe233bc40eb43d5302": {
-      "firstSix": "Monoamine oxidase type B MAO-B inhibitors",
-      "locator": "p. 944",
-      "sha256": "778ffc0af0165d6896e9ade9f5705d193dee5071ab3186cefedd9d4f234655b4",
-      "source": "Hazzard 8e"
-    },
     "question/mcq-4022e7f03af5b3eaeb7ba769/opening@9d3ac8a337c4973630b791fe37da94c5b05a43b7c6755f5ee5c32c4143131838": {
       "firstSix": "BEHAVIORS TO MAINTAIN HEALTH Like immunization",
       "locator": "p. 165",
@@ -26462,12 +26444,6 @@
       "sha256": "9c9f3c2b5acca6f07634b666092a290d2cbc1c3f5fa2a566609aec36b1a63e30",
       "source": "Harrison 22e"
     },
-    "question/mcq-7593edb2a1e3694c0322514e/opening@a497a07e3a5756c6c4290344d1266e2d78005a2f5d9876c3ba1024c7f5321f4d": {
-      "firstSix": "Persons with a herniated disk typically",
-      "locator": "p. 120",
-      "sha256": "a5eaf09f99d1e2f8243cfee53a6e70bea7bf61c4cd7c690b143b7772af2b298b",
-      "source": "Harrison 22e"
-    },
     "question/mcq-7593edb2a1e3694c0322514e/option/1@f9d08d221400a768e74c21d7132aef8306aa46b5872ba59bc967d2f8843fd4eb": {
       "firstSix": "Persons with a herniated disk typically",
       "locator": "p. 120",
@@ -26611,12 +26587,6 @@
       "locator": "p. 1205",
       "sha256": "9e831c283d83e3b23add3553307a414c05db3939189a0c75dc21b4a1e386297e",
       "source": "Hazzard 8e"
-    },
-    "question/mcq-850edf61e2f74862653cbfb5/option/0@e3693ffaca9ed27a3ce37475af9a762e68675a1e190cd6c9d17582f4baa2bc38": {
-      "firstSix": "Avoid scheduled use for 8 weeks",
-      "locator": "section: TABLE 2",
-      "sha256": "e8f24675d7d967d1a7a6ab908b72fb8c37d1c665a976cfff3f961cd15f3b7550",
-      "source": "guidelines/PMC12478568-AGS-Beers-2023-fulltext.txt"
     },
     "question/mcq-863336ec5faa197f470aa3e6/opening@4769ff9d4e2681141dd85ef5770fec9d573630d2988eb3bfcb1f77d06b36e2af": {
       "firstSix": "Systemic lupus erythematosus SLE the most",
@@ -27170,12 +27140,6 @@
       "sha256": "d4234e6ca12b1991631f48dbd9fd32befafece2ed2bd19f3fe26b882bce1219b",
       "source": "Harrison 22e"
     },
-    "question/mcq-c5a00bbe977c93453b987289/key-note@8d1522ad5d5646cca9f8d71898add2dc3d8669d2fcddedd7924434307dac56c9": {
-      "firstSix": "The FDA has reduced the maximum",
-      "locator": "p. 787",
-      "sha256": "f92ea7411442cf54e5a270cd2e6ecefea81623ba896f3d158b90eb3fdbee0a95",
-      "source": "Hazzard 8e"
-    },
     "question/mcq-c5a00bbe977c93453b987289/key-note@d06967280005340bceb372f68c7f4885323ff41d841db444eb64154694166863": {
       "conversions": [
         {
@@ -27577,12 +27541,6 @@
       "locator": "p. 1520",
       "sha256": "bd100a9d78aea39e47ac36c7981dd4908481e4f72b1eba4500e829df8b399b18",
       "source": "Hazzard 8e"
-    },
-    "question/mcq-e37ba64de1c10f62779e63e7/option/2@5c2a063ef1cfa846f4223cd77fb1b3c9dd45f2e59d2d0824d7087fda7a7077e6": {
-      "firstSix": "Treatment strategies include establishing trust between",
-      "locator": "section: Abstract",
-      "sha256": "9df982610e37db5e124e912244006d42a7c618fe08572865a03e3512b146f711",
-      "source": "guidelines/PubMed-2710565-Weissman-1989-opioid-pseudoaddiction.xml"
     },
     "question/mcq-e745d36d822fbba49f2bc43c/option/3@65cb097d22f6e63b0dc1a520086c3a8c9ba5e3c891d64d1478a149aeae7d6c48": {
       "firstSix": "Higher bleeding risk surgeries include intra-abdominal",
