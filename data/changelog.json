@@ -2,6 +2,13 @@
   "schema": 1,
   "releases": [
     {
+      "version": "v784",
+      "date": "2026-12-15",
+      "changes": [
+        "Book-checked corrections and tighter explanations for 202 practice and past-exam questions"
+      ]
+    },
+    {
       "version": "v783",
       "date": "2026-12-15",
       "changes": [
