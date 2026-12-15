@@ -841,7 +841,7 @@ def paper_fields(before, after, approvals):
     labels = fields & {"topic", "topics", "chapter", "chapterTitle"}
     if labels and (not row.get("basis") or not labels <= old.keys() & new.keys()):
         return set()
-    if fields - labels and (not fields - labels <= {"q", "labTable", "optionTable", "keySource", "ref"}
+    if fields - labels and (not fields - labels <= {"q", "labTable", "optionTable", "keySource", "ref", "referenceSource"}
                             or not row["paperFile"].lower().endswith(".pdf")
                             or type(row["page"]) is not int or row["page"] < 1):
         return set()
