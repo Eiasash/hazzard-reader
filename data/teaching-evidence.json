@@ -24368,12 +24368,6 @@
       "firstSix": "For women who have a life",
       "sha256": "4cc4bccdb25c4d1698b68261c8573c55a37388ce5e2555114faea1093e720402"
     },
-    "question/mcq-e37ba64de1c10f62779e63e7/option/2@5c2a063ef1cfa846f4223cd77fb1b3c9dd45f2e59d2d0824d7087fda7a7077e6": {
-      "source": "guidelines/PubMed-2710565-Weissman-1989-opioid-pseudoaddiction.xml",
-      "locator": "section: Abstract",
-      "firstSix": "Treatment strategies include establishing trust between",
-      "sha256": "9df982610e37db5e124e912244006d42a7c618fe08572865a03e3512b146f711"
-    },
     "flashcard/ch15-equipped@92347201d8eeeae9657309edd57093fc4e109a804ada8bacfaa39dfc504a69d3": {
       "source": "Hazzard 8e",
       "locator": "p. 218",
@@ -24488,12 +24482,6 @@
       "sha256": "12723884620c7f0ee6f0ef9033a2e4014cba59a02bb1316b3bf37edeb6538a18",
       "source": "Harrison 22e"
     },
-    "question/pq-88a1db7643ee42ab/option/2@756faf56d496527cfb8a55de7ce229fbe07067f62edfe0b9b3d391651acd88d8": {
-      "firstSix": "LATER-STAGE DIAGNOSTIC TESTS Later-stage diagnostic testing",
-      "locator": "p. 154",
-      "sha256": "305e9c71ff96999ea66736a2074deeaa8b277de1032cfa2e71ce2360e597f219",
-      "source": "Harrison 22e"
-    },
     "question/pq-88a1db7643ee42ab/trap@8354d08c1fd07370cd470c816e326bffe094d500a000c72e184edc6daf09455a": {
       "firstSix": "LATER-STAGE DIAGNOSTIC TESTS Later-stage diagnostic testing",
       "locator": "p. 154",
@@ -24553,12 +24541,6 @@
       "locator": "section: CONCLUSIONS",
       "sha256": "e82e50ecb7fc8fa8fc0f9d2e9b71f48458b073cb70b3e4cf5ab544d30a5d056e",
       "source": "guidelines/PubMed-38587241-Yndigegn-2024-NEJM-REDUCE-AMI-beta-blockers-post-MI-preserved-EF-abstract.txt"
-    },
-    "flashcard/ch79-study-9@35f4d9e61224193be6e71d6d94a179d41e2ec8dfedf3c9cda7cb43fa3085ab86": {
-      "firstSix": "For adults with stage-2 hypertension initial",
-      "locator": "section: Simpler, Earlier Pharmacotherapy",
-      "sha256": "bbb32e260641288ec351bdbdd41bb667d303a6f50f230197ab273e3cf60e6966",
-      "source": "guidelines/PMC13550040-Giacona-Vongpatanasin-2026-2025-AHA-ACC-hypertension-guideline-key-updates-CurrCardiolRep-fulltext.xml"
     },
     "flashcard/ch94-study-recall-14@f2cf6d41585ceb207a54967a3a38bdcf0396c67a649b45f7be9b409bd4feb13d": {
       "firstSix": "In situations when oral iron does",
@@ -24770,23 +24752,11 @@
       "sha256": "279f73a75be22bbc40419822f1c48bdde407071a7d3a62978930bf64d72678d5",
       "source": "guidelines/PMC10763721-Aldecoa-2024-ESAIC-postoperative-delirium-guideline-fulltext-BioC.json"
     },
-    "study/95s/sentence/b9e8a0eb049c9a235a09@b9e8a0eb049c9a235a091bfbd66f56627b240241ff87cc81a4564b576a095233": {
-      "firstSix": "Light chain AL amyloidosis DARZALEX is",
-      "locator": "PDF p. 34",
-      "sha256": "e216e88ee46bb337d169f9bc653f53839d5060186a0ef85a329a71b472f05d43",
-      "source": "guidelines/EMA-Darzalex-daratumumab-EPAR-product-information.pdf"
-    },
     "study/95s/sentence/1f3c47e3325c4d995a28@1f3c47e3325c4d995a284ca3236a3fd08507337c33f1f01fb18b2bda72970be7": {
       "firstSix": "A significantly greater proportion of patients",
       "locator": "section: FINDINGS",
       "sha256": "cf45d2d8bdaaecbaf70c2d46887a637955bbdf08ba667f66b6251884b1a64209",
       "source": "guidelines/PubMed-39038479-DellaPorta-2024-COMMANDS-luspatercept-MDS-abstract.xml"
-    },
-    "study/95s/sentence/2aae5e04682816aa36d4@2aae5e04682816aa36d40d3122128c60aafbf4e9f97f48e679a5b47cfd288f31": {
-      "firstSix": "Jaypirca as monotherapy is indicated for",
-      "locator": "PDF p. 2",
-      "sha256": "41495ce1aa59e1c97b7cb002f8dbbcdadad5730c319258470e5d6598c20fa341",
-      "source": "guidelines/EMA-Jaypirca-pirtobrutinib-EPAR-product-information.pdf"
     },
     "study/95s/sentence/3a75eee532412abc2662@3a75eee532412abc2662cd14d719bd742b0cd9657c11ef0b7eb8c068993ba998": {
       "firstSix": "Incorporating brentuximab vedotin into the treatment",
@@ -24799,12 +24769,6 @@
       "locator": "PDF p. 2",
       "sha256": "fcb6e550cebb1e1ed22033bd73636b794f77d1e612211bc2eaced966a958e6fd",
       "source": "guidelines/EMA-Zydelig-idelalisib-EPAR-product-information.pdf"
-    },
-    "study/95s/sentence/7522655bfbdc3c8ab5c2@7522655bfbdc3c8ab5c2fde8e23404906690d5d71700dcdeda07b29b6bc5d96a": {
-      "firstSix": "CLINICAL PARTICULARS 4.1 Therapeutic indications Tibsovo",
-      "locator": "PDF p. 2",
-      "sha256": "05d0301d2c2e8263a3d068600fd24b01771cb1593962bc806a98e8946799f2bf",
-      "source": "guidelines/EMA-Tibsovo-ivosidenib-EPAR-product-information.pdf"
     },
     "study/95s/sentence/7e900860de946e4e4ecc@7e900860de946e4e4eccc180a484682017dcc2944a17534e42f3c4d8fa1b0405": {
       "firstSix": "Monitoring of calcium levels should be",
@@ -24866,23 +24830,11 @@
       "sha256": "520b5e3ae8c9c209f43b02177359a8d644d1321e9d343c0fa9557a1494b13bdc",
       "source": "guidelines/PMC7128977-Woodhead-2011-ERS-ESCMID-LRTI-guideline-fulltext-BioC.json"
     },
-    "study/62s/sentence/91db3f4643cabe52efcd@91db3f4643cabe52efcdf15437bcf4f8eaa603a1c7653648321ea255f63ef115": {
-      "firstSix": "Do not offer anti-embolism stockings for",
-      "locator": "section: 1.4.2",
-      "sha256": "b39e4e7d46024b8c081cb5e37657364570c279350d24ed2ecd176be996ebc6d0",
-      "source": "guidelines/NICE-NG89-2018-VTE-over-16s-reducing-risk-recommendations.html"
-    },
     "study/62s/sentence/a26e8bf7db67f14722b5@a26e8bf7db67f14722b51194ebf4892a5dd27939e16a966500fea24ddcaa34d3": {
       "firstSix": "Basilar artery occlusion BAO comprises only",
       "locator": "section: Introduction",
       "sha256": "fedcd5fee9a0968128b364b3e4a8f01ec8bfaac7b021d4c743f921613e7940d4",
       "source": "guidelines/PMC11569583-Strbian-2024-ESO-ESMINT-basilar-artery-occlusion-fulltext-BioC.json"
-    },
-    "study/105s/sentence/06eef848f4b47d43af5b@06eef848f4b47d43af5b7d6809e94399f0814478d0dbcc14796abdb788758220": {
-      "firstSix": "Recommendation 1 For adult outpatients with",
-      "locator": "PDF p. 5",
-      "sha256": "8ad8e002633ed77d5daf9d35e09f1972e7bf3b3a7944f3fc0b00b4db03af48e4",
-      "source": "guidelines/ATS-2025-CAP-guideline-summary-for-clinicians-AnnalsATS-aaoag068.pdf"
     },
     "study/105s/sentence/b2e4dbb19a2e7cb990d4@b2e4dbb19a2e7cb990d495b446c6b496cdde8abdf83c636c14398f4ff7f629eb": {
       "firstSix": "Recommendation 1 For adult outpatients without",
@@ -24956,12 +24908,6 @@
       "sha256": "4fecd4aef5b76df2db493d6387102029354861ca6e20bab29390e782b8796cc6",
       "source": "guidelines/PMC12489817-Torres-2017-ERS-HAP-VAP-guideline-fulltext.xml"
     },
-    "study/62s/sentence/3093f3c20270911c2609@3093f3c20270911c260995ecc690d7cea96fc67f6b8b70780f317ffff49eb79f": {
-      "firstSix": "Allow at least 12 hours after",
-      "locator": "section: 1.1.13",
-      "sha256": "1f49814f68d2ee488fa28c2a2d57dfdc12401c84743dcbdda6922461e933408d",
-      "source": "guidelines/NICE-NG228-2022-subarachnoid-haemorrhage-recommendations.html"
-    },
     "study/105s/sentence/d76b219f5d4f1087ec22@d76b219f5d4f1087ec22a7660d2cf56cdee7863414c7e7b3e6a18f2d69552b86": {
       "firstSix": "Treatment of rifampin-resistant fluoroquinolone-resistant TB with",
       "locator": "section: Summary of Recommendations",
@@ -24985,12 +24931,6 @@
       "locator": "section: Antiresorptive drug treatment",
       "sha256": "0a34f46c884ad6ce4792c18692600ee6fdba9b84a078f8625e2e415a2d2c023b",
       "source": "guidelines/PMC12417299-Gregson-2025-NOGG-2024-osteoporosis-guideline-fulltext-BioC.json"
-    },
-    "study/62s/sentence/1e60164b0070cdd3d095@1e60164b0070cdd3d09567aefc6da52c6f59e46b75166ed7918bffb1b9a21965": {
-      "firstSix": "TABLE 438-1 Administration of Intravenous Recombinant",
-      "locator": "p. 3441",
-      "sha256": "3ac7d68621813bf4bed6c51801d261591ac98217f13006f0559a7dca0cf5f483",
-      "source": "Harrison 22e"
     },
     "study/106s/sentence/d1acf04aa2dc36453564@d1acf04aa2dc3645356469a667907f204fafa350a5e9a972274e9232737eacac": {
       "firstSix": "Moderate Strong Nitrofurantoin 30 Potential for",
@@ -25088,12 +25028,6 @@
       "sha256": "5203b8a936f432f191a2f3c242c0793912ce2cf509a132f2e2c18c46c24c2517",
       "source": "guidelines/PMC10448590-Durante-2023-ETA-thyroid-nodule-guideline-fulltext-BioC.json"
     },
-    "study/105s/sentence/8a5eb80269dcdae68d7d@8a5eb80269dcdae68d7ddc7c40395089968070abf20706cd10b8af7ab65db2f0": {
-      "firstSix": "For healthy outpatient adults without comorbidities",
-      "locator": "section: Question 8: In the Outpatient Setting, Which Antibiotics Are Recommended for Empiric Treatment of CAP in Adults?",
-      "sha256": "7292b3f66317f1a2a8b86838aa72e9f1a2e681f85e6cc3a018a813c5721b8b79",
-      "source": "guidelines/PMC6812437-Metlay-2019-ATS-IDSA-CAP-guideline-fulltext.xml"
-    },
     "study/105s/sentence/fa86381c30d21c41472b@fa86381c30d21c41472b6c9ad26013dbd8cfa5cab8fd272d0a11df93af376b62": {
       "firstSix": "Recommendation In people aged 12 years",
       "locator": "section: Summary of Recommendations",
@@ -25118,12 +25052,6 @@
       "sha256": "13ddef4224d951ceb3a26066a149a135f7398202406bcaee413b363b75cd9d6b",
       "source": "guidelines/PMC10069946-Martin-Loeches-2023-ERS-sCAP-guideline-fulltext-BioC.json"
     },
-    "study/106s/sentence/94fb8283a316bbff1cb6@94fb8283a316bbff1cb6c3f7c1d9b6f2d33f86fae7bc399ae631b39367f9f258": {
-      "firstSix": "Routine prophylactic administration of pre-procedural antibiotics",
-      "locator": "section: General Preparation Including Antibiotic Administration",
-      "sha256": "b858885009a3951db241144d393c4b9c454d64b725c2137619063ab310862f06",
-      "source": "guidelines/PMC12963180-CIRSE-2026-nephrostomy-ureteric-stent-standards-of-practice-fulltext.xml"
-    },
     "study/106s/sentence/febb57d1fc782b5d55e9@febb57d1fc782b5d55e9a7c203938ce4ddfc5a9dc5d24a58471703790c08e20f": {
       "firstSix": "These data support the use of",
       "locator": "section: AUTHORS' CONCLUSIONS",
@@ -25147,12 +25075,6 @@
       "locator": "section: Summary of Recommendations",
       "sha256": "5951e513e51c2ba71a1d665435965f32629168c130281a1fd1ad9cba24ff7c19",
       "source": "guidelines/PMC11755361-Saukkonen-2025-ATS-CDC-ERS-IDSA-TB-guideline-fulltext-BioC.json"
-    },
-    "study/106s/sentence/6763597c4053c42e467b@6763597c4053c42e467bf31ba0f4f287ed986f7d13eeba9bf6724f7f58384132": {
-      "firstSix": "However there may be little or",
-      "locator": "section: MAIN RESULTS",
-      "sha256": "8a7d11191d4e1b52733ae960fdc29f8985008b2131dfdb5d5930d60579129206",
-      "source": "guidelines/PubMed-37947276-Williams-2023-Cochrane-cranberry-UTI-abstract.xml"
     },
     "study/87s/sentence/e5df30081a98078f450a@e5df30081a98078f450aa3d54f9fdddf2f15ef1d92f5906fb48254afd268782f": {
       "firstSix": "Implementation considerations Dietary assessment is important",
@@ -28851,8 +28773,8 @@
       "issue": "r2-pg6#35/36/37/40/41/42"
     },
     "study/106s": {
-      "issue": "r4-minor#91/r4-guide#101/r4-guide#102/r4-guide#103/r4-guide#104/r4-guide#105/r4-guide#106/r4-guide#107/r4-guide#108",
-      "change": "a5e04e76046cf761291213bf8dc791a4197bf650dd2eeea5e244d9a100d77464"
+      "issue": "r4-minor#91",
+      "change": "a8cb82e780d28b9a83383e0d110ccbfeda976a7a9c2d9aa35fa11d1bc4c24619"
     },
     "study/10s": {
       "issue": "r2-pg5#3/76/77",
@@ -29151,8 +29073,8 @@
       "issue": "numbers-n2#64"
     },
     "study/101s": {
-      "issue": "r4-guide#67/r4-guide#69",
-      "change": "ff0052bceb69d911226b0a5bd2c45ecb65e18ba7d327025e3381746e42e393db"
+      "issue": "r2-pg5#63/64",
+      "change": "dcaf7f07bfaa401cbbd2908ad208a9525ac7dc3de771475bda997beaeeb4f357"
     },
     "study/104s": {
       "issue": "r2-pg5#0/26/27/28/29/32/34",
@@ -29227,8 +29149,8 @@
       "change": "d962ece24d1579501a0251f968c9f370e620aba13d1320f298243fc3ce531980"
     },
     "study/62s": {
-      "issue": "r4-guide#137/r4-guide#138/r4-guide#139/r4-guide#142/r4-guide#143/r4-guide#144/r4-guide#145",
-      "change": "dd706a4d0e60ad17be1eadbf67b4c0a4a30af9ffe039b15bc950cc373d3fe609"
+      "issue": "r2-pg9#27/29/30/31/32/r3-cram#8",
+      "change": "d434e193434cf45a699d6631f3f7a7303560fe389ca88e0135463354532326e2"
     },
     "study/65s": {
       "issue": "r3-cram#2/r3fix#4",
@@ -29271,8 +29193,8 @@
       "change": "ea167161ce1cbe0f117bd71cf7a1a3b4d5092c10f16665b89ed92cabb5b543e1"
     },
     "study/95s": {
-      "issue": "r4-guide#73/r4-guide#74/r4-guide#75/r4-guide#76/r4-guide#77/r4-guide#78/r4-guide#79/r4-guide#80/r4-guide#81/r4-guide#82",
-      "change": "d61cbd12d1ff3409647061490c18b045ca4b515147dc9092be61bfc6f1e9ae4d"
+      "issue": "r2-pg6#0/1/2/5/16/17/18/19/r3-cram#4/r3-cram#5",
+      "change": "31fd130c235ed83e9784cfa7e4a19209561c3e55a29f8b8988da8fbe669d4a2d"
     },
     "study/98s": {
       "issue": "r4-guide#152/r4-guide#153/r4-guide#154",
@@ -29559,8 +29481,8 @@
       "issue": "r2-pg4#24/r2-pg4#25/r2-pg4#26/r2-pg4#27/r2-pg4#28/r2-pg4#30/r2-pg4#31/r2-pg4#32"
     },
     "study/105s": {
-      "issue": "r4-guide#122-132/r4-guide#135-136",
-      "change": "a88d390fcbb835dc807f1142d7d03b5da24e6719e87d8abf3d7dbecabdc7f5cc"
+      "issue": "r2-pg9#0",
+      "change": "a0543da985c86618d432270690180b605d42cf66baea5b8bfe8be1d4dd4f4ddc"
     },
     "study/108s": {
       "issue": "r2-pg8#67/69/r2fix/r2fix",
@@ -29607,8 +29529,8 @@
       "change": "442a40fd9fb62b32f338ef97df8c2ba571aa3360c38e27afccaaf6c848aafc3a"
     },
     "study/51s": {
-      "issue": "r4-guide#109/r4-guide#110/r4-guide#111",
-      "change": "e3a88cff064cf3a32867f8ff9400eaba15670cf8b8bfc02ffc74e67344347021"
+      "issue": "numbers-n3#56/57/58/59/60/61/62/63/64/65/66",
+      "change": "0a2bc4464766279924389beb4d1e8d3968bcf62994106358bfa66347e586590f"
     },
     "study/54s": {
       "issue": "r2-pg4#56/r2-pg4#57/r2-pg4#58/r3-mem#4",
@@ -29627,8 +29549,8 @@
       "issue": "r2-pg4#81/r2-pg4#82/r2-pg4#83"
     },
     "study/75s": {
-      "issue": "r4-guide#3/r4-guide#4",
-      "change": "34b32071e59959b00f74aead28ac864108aae9cfffc4b190228384d09f4295ff"
+      "issue": "r2-pg1#0/1/2/5/6/7/10/11/12/13/14/17/18/19/20/21/22/23/24/25",
+      "change": "c3902fbb2fc8201ae56328e6829a0902214904f933ba2faf02053e36df53e454"
     },
     "study/78s": {
       "issue": "numbers-n3#105/106/107",
