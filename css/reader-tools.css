@@ -385,21 +385,18 @@ body.nav-page-open #readerViewport,body.nav-page-open #library,body.nav-page-ope
   box-shadow: 0 1px 4px rgb(0 0 0 / .22);
 }
 
-/* Keep inline page-citation links flowing naturally in prose at 65% size with a 40px tap height. */
+/* Page references flow with the sentence. */
 :is(#reader #copy, #mcqViewport) a[href*="#p"]:not(.pg,.reading-page-trigger,.sheet-row):not(.mcq-ref-link):not(.mcq-ref-page):not(.mcq-page-link):not(.memory-aid-source a):not(.study-question-row a):not(.clinical-sources a):not(.drug-index a):not([data-card-passage]) {
   display: inline !important;
   min-inline-size: 0 !important;
   min-block-size: 0 !important;
   vertical-align: baseline;
-  font-size: var(--citation-size,.65em);
+  font-size: var(--citation-size);
   margin: 0;
   padding-inline: 0;
   padding-block: 2px;
   white-space: normal;
   overflow-wrap: break-word;
-}
-:is(#reader #copy, #mcqViewport) .inline-cite-group a[href] {
-  font-size: 1em !important;
 }
 :is(#mcqViewport, #reader #copy) .mcq-page-link {
   display: inline-flex;
@@ -469,9 +466,7 @@ body.marking :is(abbr,a).study-abbr {cursor:inherit}
 #abbrTip .abbr-tip-jump {color:var(--accent);font-weight:600;text-decoration:underline;white-space:nowrap;margin-inline-start:4px}
 @media (min-width:900px) and (hover:hover) and (pointer:fine) {
   #copy .hams-notes-link a {display:inline-flex;align-items:center;min-block-size:32px}
-  :is(#copy,#cramBody,#revisionCards,.mcq-explanation) .inline-cite-group,
-  :is(#copy,#cramBody,#revisionCards,.mcq-explanation) .inline-cite-group a[href],
-  #panel .cram-rank {font-size:max(11px,var(--citation-size,.65em))}
+  #panel .cram-rank {font-size:max(11px,var(--citation-size))}
 }
 
 /* Storage notice (with Discard note) above a full-page Settings or Notebook pane: clear the fixed header; the pane below then needs no second gap. */

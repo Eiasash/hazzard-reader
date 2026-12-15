@@ -13,35 +13,18 @@
 .study-cram .memory-aids,.cram-chapter .memory-aids{margin:12px 0}
 #panel #cramBody a[data-standalone-link]{display:inline-flex;align-items:center;min-block-size:40px;padding-block:4px}
 .study-cram button{min-height:44px}
-/* Keep inline citation links flowing naturally inside running text at 65% size while preserving a 40px tap height. */
+/* Inline citations follow the surrounding baseline. */
 :is(#reader #copy, #panel #cramBody) :is(a.pg-cite, a.cram-cite, .study-memory a[href], .study-numbers a[href*="#p"], .cram-numbers a[href*="#p"]):not(.memory-aid-source a, .study-question-row a, .reading-source-former) {
   display: inline !important;
   min-inline-size: 0 !important;
   min-block-size: 0 !important;
   vertical-align: baseline;
-  font-size: var(--citation-size,.65em);
+  font-size: var(--citation-size);
   margin: 0;
   padding-inline: 0;
   padding-block: 2px;
   white-space: normal;
   overflow-wrap: break-word;
-}
-:is(#reader #copy, #panel #cramBody) .inline-cite-group a[href] {
-  font-size: 1em !important;
-}
-/* Inline table and figure links render at surrounding text size; page-number cites stay at 0.65em. */
-:is(#reader #copy, #panel #cramBody, #panel #revisionCards) :is(a[href*="#book-table-"], a[href*="#book-figure-"]):not(.memory-aid-source a, .study-question-row a) {
-  font-size: 1em;
-}
-:is(#reader #copy, #panel #cramBody, #panel #revisionCards) .inline-cite-group:has(a[href*="#book-table-"], a[href*="#book-figure-"]) {
-  white-space: normal !important;
-}
-:is(#reader #copy, #panel #cramBody, #panel #revisionCards) .inline-cite-group:has(a[href*="#book-table-"], a[href*="#book-figure-"]):not(:has(a[href*="#p"])) {
-  font-size: 1em;
-}
-:is(#reader #copy, #panel #cramBody, #panel #revisionCards) .inline-cite-group:has(a[href*="#p"]) :is(a[href*="#book-table-"], a[href*="#book-figure-"]) {
-  font-size: calc(1em / 0.65) !important;
-  white-space: normal !important;
 }
 /* Lines made only of links (Cram "Tested:" / printed-page lines, Study "Tested:" lines, past-exam list rows): 65% lettering,
    but each question or page is its own padded tap box (32px tall, spaced from its neighbour) and the
@@ -69,11 +52,11 @@
 }
 :is(#reader #copy, #panel #cramBody) .memory-aid-source a.pg-cite .cite-token { white-space: nowrap; }
 /* "Hazzard 8e · printed pNNN" and "Tested: ..." lines: citation size, like a.cite-line. */
-:is(.reading-copy,.cram-section,#cramBody) p.memory-aid-source { font-size: var(--citation-size,.65em); }
+:is(.reading-copy,.cram-section,#cramBody) p.memory-aid-source { font-size: var(--citation-size); }
 /* Past-exam list rows ("June 2025: Q30, Q54"): the same citation size as the Tested lines. */
-#reader #copy .chapter-exam-membership li { font-size: var(--citation-size,.65em); }
+#reader #copy .chapter-exam-membership li { font-size: var(--citation-size); }
 #reader #copy .study-question-row .study-source-link {
-  font-size:calc(var(--type-body) * .65);
+  font-size:var(--citation-size);
   display: inline-flex !important;
   align-items: center;
   justify-content: center;

@@ -154480,7 +154480,7 @@
       2
     ],
     "t": "Hazzard",
-    "explanation": "**Dehydration is a precipitant of delirium, flagged by an elevated ratio of blood urea nitrogen to creatinine. The tested response is early recognition and volume repletion.** Heart failure can present with delirium, but clear lungs, no edema and orthostatic hypotension point to overdiuresis. Prerenal azotemia typically shows a blood urea nitrogen to creatinine ratio above 20. Postural hypotension is defined by a systolic blood pressure decrease of 20 mm Hg or more on standing.\n\n**A. Keep the furosemide and restrict fluids, as heart failure itself may cause confusion.** Fluid restriction deepens the dehydration that is driving her delirium, as clear lungs and no edema show she is not overloaded.\n**B. Give haloperidol for the confusion and recheck her volume after the delirium settles.** An antipsychotic leaves the dehydration untreated, and she is drowsy rather than dangerously agitated, so there is no indication.\n**C. Hold or reduce the furosemide and replete fluids, checking weight and chest.** Her blood urea nitrogen to creatinine ratio of 31 exceeds the 20 cutoff and her systolic pressure drops by 24 mm Hg (128 minus 104 mm Hg), meeting the 20 mm Hg postural hypotension threshold. Holding the diuretic and restoring volume treats the dehydration while weights and chest checks guard against overcorrection.\n**D. Raise the furosemide further, since a failing heart often presents as confusion.** Heart failure can present with delirium, but clear lungs, no edema, a blood urea nitrogen to creatinine ratio of 31 (above 20) and a 24 mm Hg systolic postural drop (at least 20 mm Hg) show overdiuresis.\n\nTrap: A further rise in furosemide tempts because a failing heart often presents as confusion, but clear lungs, no edema, a high ratio of blood urea nitrogen to creatinine and a postural drop show overdiuresis.\n\nReference · Hazzard 8e, ch. 58, pp. 882, 888–889, Tables 58-1 and 58-5, and p. 1222; Harrison 22e, ch. 321, p. 2379, Table 321-2.",
+    "explanation": "**Dehydration is a precipitant of delirium, flagged by an elevated ratio of blood urea nitrogen to creatinine. The tested response is early recognition and volume repletion.** Heart failure can present with delirium, but clear lungs, no edema and orthostatic hypotension point to overdiuresis. Prerenal azotemia typically shows a blood urea nitrogen to creatinine ratio above 20. Postural hypotension is defined by a systolic blood pressure decrease of 20 mm Hg or more on standing.\n\n**A. Keep the furosemide and restrict fluids, as heart failure itself may cause confusion.** Fluid restriction deepens the dehydration that is driving her delirium, as clear lungs and no edema show she is not overloaded.\n**B. Give haloperidol for the confusion and recheck her volume after the delirium settles.** An antipsychotic leaves the dehydration untreated, and she is drowsy rather than dangerously agitated, so there is no indication.\n**C. Hold or reduce the furosemide and replete fluids, checking weight and chest.** Her blood urea nitrogen to creatinine ratio of 31 exceeds the 20 cutoff and her systolic pressure drops by 24 mm Hg (128 minus 104 mm Hg), meeting the 20 mm Hg postural hypotension threshold. Holding the diuretic and restoring volume treats the dehydration while weights and chest checks guard against overcorrection.\n**D. Raise the furosemide further, since a failing heart often presents as confusion.** Heart failure can present with delirium, but clear lungs, no edema, a blood urea nitrogen to creatinine ratio of 31 (above 20) and a 24 mm Hg systolic postural drop (at least 20 mm Hg) show overdiuresis.\n\nTrap: A further rise in furosemide tempts because a failing heart often presents as confusion, but clear lungs, no edema, a high ratio of blood urea nitrogen to creatinine and a postural drop show overdiuresis.\n\nReference · Hazzard 8e, ch. 58, pp. 882, 888–889, Tables 58-1 and 58-5, and ch. 79, p. 1222; Harrison 22e, ch. 321, p. 2379, Table 321-2.",
     "ref": "Hazzard 8e, ch. 58, pp. 882, 888–889, Tables 58-1 and 58-5; Harrison 22e, ch. 321, p. 2379, Table 321-2",
     "images": [],
     "topic": 5,
@@ -154489,12 +154489,12 @@
     "chapterTitle": "Delirium",
     "sourceType": "Hazzard practice",
     "sourceChecked": {
-      "release": "v778",
-      "route": "fix778-p2",
-      "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 58; Harrison's Principles of Internal Medicine, 22nd ed., Ch. 321",
-      "locator": "Hazzard pp. 882, 888–889, Tables 58-1 and 58-5; Harrison p. 2379, Table 321-2",
+      "release": "v799",
+      "route": "agyaudit-8",
+      "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Chs. 58 and 79; Harrison's Principles of Internal Medicine, 22nd ed., Ch. 321",
+      "locator": "Hazzard ch. 58, pp. 882, 888–889, Tables 58-1 and 58-5, ch. 79, p. 1222; Harrison ch. 321, p. 2379, Table 321-2",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-14T18:35:05+00:00"
+      "changedAt": "2026-12-15T19:47:04+00:00"
     },
     "optionRationales": [
       [
@@ -154551,7 +154551,7 @@
         ]
       },
       {
-        "text": "\nTrap: A further rise in furosemide tempts because a failing heart often presents as confusion, but clear lungs, no edema, a high ratio of blood urea nitrogen to creatinine and a postural drop show overdiuresis.\n\nReference · Hazzard 8e, ch. 58, pp. 882, 888–889, Tables 58-1 and 58-5, and p. 1222; Harrison 22e, ch. 321, p. 2379, Table 321-2."
+        "text": "\nTrap: A further rise in furosemide tempts because a failing heart often presents as confusion, but clear lungs, no edema, a high ratio of blood urea nitrogen to creatinine and a postural drop show overdiuresis.\n\nReference · Hazzard 8e, ch. 58, pp. 882, 888–889, Tables 58-1 and 58-5, and ch. 79, p. 1222; Harrison 22e, ch. 321, p. 2379, Table 321-2."
       }
     ],
     "content_changed": true

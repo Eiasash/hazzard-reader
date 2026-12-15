@@ -35,6 +35,10 @@
    }
  }
  html body #reader #copy.drug-index .drug-body :is(.drug-brands,[data-drug-section=questions]) a[href] {display:block;min-block-size:44px!important;font:500 max(13px,var(--type-label))/1.4 var(--ui);align-content:center}
+ html body #reader #copy.drug-index .drug-brands a.drug-brand-name[href] {
+   display:flex;flex-wrap:wrap;column-gap:.55em;align-items:baseline;direction:ltr;
+   & bdi {min-inline-size:0;max-inline-size:100%;overflow-wrap:anywhere}
+ }
  #copy.drug-index .drug-resume-notice {margin-block:4px;color:var(--muted)}
  body #reader #copy.drug-index .drug-more-passages {display:block;width:100%;text-align:start;min-block-size:44px!important}
  #copy.drug-index #drugLetters {
