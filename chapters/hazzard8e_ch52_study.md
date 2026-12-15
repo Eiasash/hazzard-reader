@@ -246,7 +246,7 @@ No disease-modifying osteoarthritis drugs (DMOADs) are currently marketed. Bisph
 > Current practice (not the book): 2026 ACR retains duloxetine and conditionally recommends methotrexate for erosive hand OA. It recommends against other SNRIs, tricyclic antidepressants (TCAs), gabapentinoids, glucosamine, and chondroitin for all joints.
 
 ### Intra-articular injections
-**Intra-articular glucocorticoids** (methylprednisolone, triamcinolone) treat one or a few knee or hip joints that stay painful despite oral drugs. They also suit patients in whom systemic NSAIDs are contraindicated, such as eGFR 28 mL/min/1.73 m². Knee injections are clinic-based, whereas hip injections are often ultrasound- or fluoroscopy-guided. Relief typically lasts up to 2 months, and Hazzard limits injections to 3 per 6 months.
+**Intra-articular glucocorticoids** (methylprednisolone, triamcinolone) treat one or a few knee or hip joints that stay painful despite oral drugs. Hazzard indicates them for one or a few joints remaining painful despite oral therapy, especially knee or hip OA. Knee injections are clinic-based, whereas hip injections are often ultrasound- or fluoroscopy-guided. Relief typically lasts up to 2 months, and Hazzard limits injections to 3 per 6 months.
 
 **Intra-articular hyaluronic acid** lacks clear benefit in bias-adjusted meta-analyses, especially in hip OA. Hazzard allows hyaluronic acid only as a last resort. Platelet-rich plasma (PRP) and mesenchymal stem cells (MSCs) are experimental, unapproved, and restricted to trials. The 2019 ACR/AF guideline (Figure 52-5) advises against PRP, MSCs, botulinum toxin, and prolotherapy.
 
@@ -363,7 +363,7 @@ Consider surgery when **significant pain and disability persist** despite maxima
 
 <details class="study-self-check" data-check-key="52s:recall-4"><summary>Which symptom pattern distinguishes inflammatory arthritis from OA, and which radiographic pair confirms knee OA?</summary>
 
-<strong>Stiffness >1 hour improving with activity; joint-space narrowing with osteophytes</strong>. Persistent swelling favors inflammation; OA worsens with activity (stiffness ≤30 min, medial tibiofemoral/patellofemoral). (<a href="?chapter=52#p781">p. 781</a>)
+<strong>Stiffness &gt;1 hour improving with activity</strong>; persistent swelling favors inflammation, whereas OA worsens with activity (stiffness ≤30 min) [<a href="?chapter=52#p781">p. 781</a>]. Knee OA radiographs show medial tibiofemoral or patellofemoral narrowing with osteophytes [<a href="?chapter=52#p782">p. 782</a>].
 
 </details>
 
@@ -375,7 +375,7 @@ Consider surgery when **significant pain and disability persist** despite maxima
 
 <details class="study-self-check" data-check-key="52s:recall-6"><summary>What synovial fluid white blood cell threshold separates OA from inflammatory or infectious arthritis, and which hand radiograph finding points away from OA?</summary>
 
-<strong><2,000 WBC/mm³ (2.0×10⁹/L) for OA; >2 MCPs</strong> suggest non-OA arthritis, as counts >2,000 or crystals indicate inflammatory or infectious arthritis. (<a href="?chapter=52#p783">p. 783</a>)
+<strong>&gt;2 MCPs</strong> suggest non-OA arthritis [<a href="?chapter=52#p782">p. 782</a>]. <strong>&lt;2,000 WBC/mm³</strong> favors OA, whereas counts &gt;2,000 suggest inflammatory or infectious arthritis [<a href="?chapter=52#p783">p. 783</a>]. Gout or pseudogout crystals indicate crystalline arthritis [<a href="?chapter=52#p783">p. 783</a>].
 
 </details>
 
@@ -411,13 +411,13 @@ Consider surgery when **significant pain and disability persist** despite maxima
 
 <details class="study-self-check" data-check-key="52s:recall-12"><summary>Which joints are treated first-line with topical NSAIDs (and why not the hip), and what do PPIs or COX-2 selectivity protect against during oral NSAID therapy?</summary>
 
-<strong>Hand, knee, symptomatic foot (hip too deep); upper GI ulcers/bleeding only</strong>; PPIs/COX-2 still risk renal injury, hypertension, fluid retention, or cardiovascular events. (<a href="?chapter=52#p787">p. 787</a>)
+<strong>Hand, knee, symptomatic foot (hip too deep)</strong> [<a href="?chapter=52#p787">p. 787</a>]. PPIs or COX-2 inhibitors cut upper GI ulcers/bleeding only, while still risking nephrotoxicity and myocardial infarction or stroke [<a href="?chapter=52#p788">p. 788</a>].
 
 </details>
 
 <details class="study-self-check" data-check-key="52s:recall-13"><summary>Below what eGFR should systemic NSAIDs be avoided, and what harms (and mechanism misprint) does Hazzard list for tramadol?</summary>
 
-<strong>eGFR <30 mL/min/1.73 m²; nausea, dizziness, somnolence, vomiting, dependence, mortality; μ-opioid agonist/SNRI (misprinted "inhibitor")</strong>, plus seizures/serotonin syndrome (less constipation, respiratory depression). (<a href="?chapter=52#p788">p. 788</a>)
+<strong>eGFR &lt;30 mL/min</strong> for systemic NSAIDs [<a href="?chapter=52#p788">p. 788</a>]. Tramadol causes nausea, dizziness, somnolence, vomiting, dependence, and mortality (weak μ-opioid agonist/SNRI, misprinted "inhibitor"), with less constipation and respiratory depression [<a href="?chapter=52#p788">p. 788</a>]. Seizures and serotonin syndrome cautions appear in later chapters [<a href="?chapter=68#p1061">p. 1061</a>].
 
 </details>
 
@@ -429,7 +429,7 @@ Consider surgery when **significant pain and disability persist** despite maxima
 
 <details class="study-self-check" data-check-key="52s:recall-15"><summary>What is the 10-year failure rate of high tibial osteotomy, and what are the preferred surgeries for first CMC, PIP, and DIP hand OA?</summary>
 
-<strong>~25% failure; 1st CMC trapeziectomy; PIP silicone arthroplasty (except 2nd PIP: arthrodesis); DIP arthrodesis</strong>; high tibial osteotomy treats unilateral varus medial knee OA. (<a href="?chapter=52#p789">p. 789</a>)
+<strong>~25% 10-year failure</strong>; high tibial osteotomy treats unilateral varus medial knee OA [<a href="?chapter=52#p789">p. 789</a>]. Preferred hand surgeries: first CMC trapeziectomy, PIP silicone arthroplasty (except second PIP: arthrodesis), and DIP arthrodesis [<a href="?chapter=52#p790">p. 790</a>].
 
 </details>
 
