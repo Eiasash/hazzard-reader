@@ -15,7 +15,7 @@ window.HazzardStats=(()=>{
         : Promise.all([HazzardQuestionData.catalog(),json('data/mcq/topics.json'),json('data/mcq/collections.json'),HazzardChanged.load(),M().loadAliases()]).then(([all,topics,collections,changes])=>({all,topics,collections,changes}));
       // Chapter membership and titles, so a topic named after a book chapter counts as the Chapters list does.
       const chapters=HazzardLoadScript('js/exam-evidence.js').then(()=>Promise.all([
-        summary?HazzardStudyHome.libraryStats():HazzardEvidence.load().then(evidence=>({evidence})),json('data/mcq/hazzard8e-toc.json')]));
+        summary?HazzardStudyHome.libraryStats():HazzardEvidence.load().then(evidence=>({evidence})),summary?HazzardStudyHome.reviewContext().then(ctx=>ctx.toc):json('data/mcq/hazzard8e-toc.json')]));
       filesPromise=Promise.all([fetchData,chapters]).then(async([data,[lib,toc]])=>({...data,evidence:lib.evidence,toc,
         lawIds:lib.law||data.collections?.israeliLawEthics?.ids||[],articleIds:lib.articles||data.collections?.suppliedArticles?.ids||[],
         examShares:lib.examShares||(await window.HazzardManifest)?.examShares||{}}))
@@ -213,7 +213,7 @@ window.HazzardStats=(()=>{
   const isWeak=row=>row.answered>=MIN_FIRST_TRY&&row.misses.length>=MIN_TOPIC_MISSES;
   // Topic rows with their first-try misses still open: a miss closes when a later attempt is answered right, read from
   // the answer record (which backups carry). Clears an older Weak spots set kept only on this device still count.
-  function missedTopicRows(data,m){
+  function missedTopicRows(data,m,pool){
     if(!m.ready)throw Error('Topic results unavailable.');
     const cleared=new Map();
     for(const session of Object.values(window.HazzardMistakeCards?.savedPractice()||{})){
@@ -224,7 +224,7 @@ window.HazzardStats=(()=>{
     }
     const answeredRight=q=>{const a=m.standing(q);return !!a?.checked&&m.rightNow(q,a);};
     const stillMissed=q=>m.missedFirst(q)&&!answeredRight(q)&&!(cleared.get(q.id)>=Math.max(m.changes.get(q.id)||0,m.s.answers.value[q.id]?.at||0));
-    return topicRows(data,m).map(row=>({...row,misses:row.list.filter(stillMissed).map(q=>q.id)}));
+    return topicRows(data,m,pool).map(row=>({...row,misses:row.list.filter(stillMissed).map(q=>q.id)}));
   }
   // A topic's Summary: the chapter Summary its row counts (none for a topic with no chapter of that name).
   const summaryURL=row=>/^\d+$/.test(row.chapter||'')||row.chapter==='law'?'?chapter='+row.chapter+'s&focus=full':row.chapter==='articles'?'?chapter=articles':'';
@@ -238,9 +238,16 @@ window.HazzardStats=(()=>{
   };
   const rankTopics=(rows,sort='weakest')=>rows.sort(sort==='most'?(a,b)=>b.total-a.total||frequencyTie(a,b):sort==='fewest'?(a,b)=>a.total-b.total||frequencyTie(a,b):weakestFirst);
   // Up to five topics with open first-try misses; ids: every question they offer to redo.
-  async function weakSpots(){
-    const data=await files(),m=model(data),topics=missedTopicRows(data,m),rows=topics.filter(row=>row.misses.length).slice(0,5);
-    return {rows,topics,ids:new Set(rows.flatMap(row=>row.misses)),choice:poolChoice()};
+  async function weakSpots(scope,filters){
+    const data=await files(),m=model(data),choice=poolChoice();
+    // A specific source or track in the directory narrows this visit only.
+    // With neither restricted, use the same ranking pool as Chapters and Today.
+    if(filters?.kind&&filters.kind!=='all')choice.kind=filters.kind;
+    if(filters?.track&&filters.track!=='all')choice.track=filters.track;
+    const pool=rankingPool(m,choice);
+    const topics=missedTopicRows(data,m,scope?pool.filter(q=>scope.has(q.id)):pool);
+    const rows=topics.filter(row=>row.misses.length).slice(0,5);
+    return {rows,topics,ids:new Set(rows.flatMap(row=>row.misses)),choice};
   }
   // Today's draw: every weak topic, weakest first (weakRank: a question's place is its weakest topic's), and each
   // chapter's share of past exam questions (the yield weight).

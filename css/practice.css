@@ -15,26 +15,29 @@
 .practice-due [data-practice-due] {grid-column:1;font:400 var(--type-label)/1.25 var(--ui)}
 .practice-due > [aria-hidden] {grid-column:2;grid-row:1 / span 2;font-size:var(--type-title)}
 :where(.practice-directory,.mcq-page,.stats-page) h1,#flashcardView .flash-screen-title{font:600 var(--type-title)/1.13 var(--ui);letter-spacing:-.025em;color:var(--ink);margin:0 0 .6em}
-#mcqViewport .practice-directory {padding-block-start:.65em}
-.directory-search {display:block;width:100%;min-height:var(--row-min);padding:var(--row-pad-block) var(--row-pad-inline);color:var(--ink);background:var(--surface);border:1px solid var(--control);border-radius:8px;font:400 var(--type-control)/1.4 var(--ui)}
-body :is(#mcqViewport,#library) .directory-types {margin-block:var(--s2)}
-body :is(#mcqViewport,#library) .directory-types button:disabled {opacity:.55}
-/* Source and unanswered filters share the same checked and plain pills. */
-.question-filter-row,
-body :is(#mcqViewport,#library) .directory-types:is(.source-toggles,.track-toggles) {display:flex;flex-wrap:wrap;align-items:center;gap:8px}
-body :is(#mcqViewport,#library) .directory-types:is(.source-toggles,.track-toggles) button,
-body button:is([data-filter-unanswered],[data-filter-list]) {
-  box-sizing:border-box;display:inline-flex;align-items:center;gap:6px;flex:0 0 auto;min-block-size:44px;margin:0;padding:0 14px;
-  border:1px solid var(--control);border-radius:999px;background:none;box-shadow:none;color:var(--ink);
-  font:400 var(--type-control)/1.2 var(--ui);white-space:nowrap;
+.practice-directory {--filter-type:calc(14px * var(--fs,1));--control-hit-width:44px}
+.directory-search {display:block;width:100%;min-height:var(--row-min);padding:var(--row-pad-block) var(--row-pad-inline);color:var(--ink);background:var(--surface);border:1px solid var(--control);border-radius:8px;font:400 var(--filter-type,var(--type-control))/1.4 var(--ui)}
+/* A compact visible pill inside a full-height touch target. Keep all
+   question filters in the same flow, including the optional track pair. */
+.question-filter-row,.directory-types {display:flex;flex-wrap:wrap;align-items:center;gap:0 3px}
+.directory-types[hidden],body button[data-filter-unanswered][hidden] {display:none!important}
+.directory-types button:disabled {opacity:.55}
+body :is(.directory-types button,button[data-filter-unanswered],button[data-filter-list]) {
+  box-sizing:border-box;position:relative;isolation:isolate;display:inline-flex;justify-content:center;align-items:center;
+  --control-hit-width:44px;gap:.18em;flex:0 0 auto;min-inline-size:var(--control-hit-width);min-block-size:var(--tap-min);margin:0;padding:0 .40em;
+  border:0;border-radius:0;background:none;box-shadow:none;color:var(--ink);
+  font:500 calc(13px * var(--fs,1))/1.2 var(--ui);white-space:nowrap;
 }
-body :is(#mcqViewport,#library) .directory-types:is(.source-toggles,.track-toggles) button[aria-pressed=true],
-body button:is([data-filter-unanswered],[data-filter-list])[aria-pressed=true] {background:var(--accent-soft);border-color:var(--accent);font-weight:700}
-body :is(#mcqViewport,#library) .directory-types:is(.source-toggles,.track-toggles) .ic,
-body button:is([data-filter-unanswered],[data-filter-list]) .ic {inline-size:18px;block-size:18px;fill:none;stroke:var(--accent);stroke-width:2.6}
-body :is(#mcqViewport,#library) .directory-types:is(.source-toggles,.track-toggles) [aria-pressed=false] .ic,
-body button:is([data-filter-unanswered],[data-filter-list])[aria-pressed=false] .ic,
-body button[data-filter-unanswered][hidden] {display:none!important}
+body :is(.directory-types button,button[data-filter-unanswered],button[data-filter-list])::before {
+  content:'';position:absolute;inset:max(0px,calc((var(--tap-min) - 2.95em)/2)) 0;
+  border:1px solid var(--control);border-radius:999px;z-index:-1;
+}
+body :is(.directory-types button,button[data-filter-unanswered],button[data-filter-list])[aria-pressed=true] {font-weight:600}
+body :is(.directory-types button,button[data-filter-unanswered],button[data-filter-list])[aria-pressed=true]::before {background:var(--accent-soft);border-color:var(--accent)}
+body :is(.directory-types button,button[data-filter-unanswered],button[data-filter-list]) .ic {
+  inline-size:1em;block-size:1em;fill:none;stroke:var(--accent);stroke-width:2.8
+}
+body :is(.directory-types button,button[data-filter-unanswered],button[data-filter-list])[aria-pressed=false] .ic {display:none}
 body button[data-filter-unanswered] {justify-self:start;align-self:center;inline-size:max-content}
 .question-menu-filters {display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin-block:var(--s2);direction:ltr}
 .question-menu-filters>.meta:empty {display:none}
@@ -129,7 +132,6 @@ body:has(#mcqViewport:not([hidden]) .review-session) #findToggle {display:none!i
 #statsViewport .question-tests {display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:var(--s1);margin-block-end:var(--s2)}
 #statsViewport .question-tests a {display:flex;justify-content:center;text-align:center}
 #statsViewport:has(#questions .directory-start:not([hidden])) {padding-block-end:70px}
-#statsViewport .track-toggles[hidden] {display:none}
 #statsViewport .directory-weak summary.all-topics {min-height:var(--tap);align-items:center}
 #statsViewport .topic-performance-row small {white-space:normal;overflow-wrap:normal}
 #statsViewport .directory-weak .topic-performance-row {gap:1px;padding:6px 0;min-height:44px}

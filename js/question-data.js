@@ -3,7 +3,9 @@ window.HazzardQuestionData = (() => {
   let catalogPromise, byId, assignmentPromise;
   const chunks=new Map(), bodies=new Map();
   async function json(path){
-    let r;try{r=await fetch(path);}catch(error){throw Object.assign(Error('Not saved offline yet. Reconnect and try again.',{cause:error}),{network:true});}
+    const early=window.HazzardEarlyFetch?.get(path);
+    window.HazzardEarlyFetch?.delete(path);
+    let r;try{r=await (early||fetch(path));}catch(error){throw Object.assign(Error('Not saved offline yet. Reconnect and try again.',{cause:error}),{network:true});}
     if(!r.ok)throw Object.assign(Error('Question data unavailable. Reconnect and try again.'),{network:true});
     try{return await r.json();}catch(error){throw Error('Question data could not be read. Reload the reader and try again.',{cause:error});}
   }
@@ -34,17 +36,31 @@ window.HazzardQuestionData = (() => {
       return items;
     }).catch(error=>{catalogPromise=null;throw error;});
   }
-  function ready(q){return bodies.has(q.id)&&Array.isArray(q.o)&&Object.hasOwn(q,'explanation');}
-  async function hydrate(items){
+  function ready(q){return bodies.has(q.id)&&Array.isArray(q.o)&&Object.hasOwn(q,'explanation')&&
+      (q.kind!=='past'||Array.isArray(q.officialReference?.chapters));}
+  async function loadBodies(items){
     await Promise.all([...new Set(items.filter(q=>!bodies.has(q.id)).map(q=>q.id.slice(4,6)))].map(key=>{
       if(!chunks.has(key))chunks.set(key,readerRows('data/mcq/chunks/'+key+'.json').then(rows=>{
         for(const q of rows){bodies.set(q.id,q);const item=byId?.get(q.id);if(item)Object.assign(item,q);}
       }).catch(e=>{chunks.delete(key);throw e;}));
       return chunks.get(key);
     }));
-    // Import metadata in the canonical question can be a plain citation string.
-    // The bibliography supplies the structured sitting, chapter and page links.
-    const official=items.some(q=>q.kind==='past') ? (await HazzardEvidence.preload()).questions : {};
+  }
+  async function loadStems(items){
+    await loadBodies(items);
+    for(const row of items)row.q=bodies.get(row.id).q;
+  }
+  async function hydrate(items){
+    // A single question normally has its complete bibliography in the
+    // chapter's existing index. Load it in parallel with the body. Fall back
+    // to the full bibliography for shared, unfiled or multi-question requests.
+    const past=items.filter(q=>q.kind==='past');
+    const chapter=past.length===1&&window.HazzardMCQ?.studyChapter(past[0]);
+    // The Law and Articles indexes only carry sitting/number pairs.
+    const refs=!past.length?null:/^\d+$/.test(chapter)?HazzardEvidence.forChapter(chapter):HazzardEvidence.preload();
+    const [,source]=await Promise.all([loadBodies(items),refs]);
+    const official=past.length===1&&!Array.isArray(source?.questions?.[past[0].id]?.chapters)
+      ?(await HazzardEvidence.preload()).questions:source?.questions||{};
     for(const q of items){
       const canonical=bodies.get(q.id);
       if(canonical && official[q.id])canonical.officialReference=official[q.id];
@@ -81,5 +97,5 @@ window.HazzardQuestionData = (() => {
     }).catch(e=>{searchTextPromise=null;throw e;});
   }
   async function full(){return hydrate(await catalog());}
-  return {catalog,hydrate,ready,full,loadSearchText,sittingKey,sittingRows};
+  return {catalog,hydrate,ready,full,loadStems,loadSearchText,sittingKey,sittingRows};
 })();
