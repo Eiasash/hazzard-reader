@@ -38,7 +38,7 @@ Table 63-5 (p. 993): ten neurodegenerative syndromes with their history clues, u
 
 *[sic — MSA: the hot cross bun sign is in the pons (p. 986)]*
 
-<p class="section-sources">Sources: <a href="?chapter=63#p981">Hazzard p. 981–982</a>, <a href="?chapter=63#p987">987</a></p>
+<p class="section-sources">Sources: <a href="?chapter=63#p981">Hazzard p. 981–982</a>, <a href="?chapter=63#p984">984</a>, <a href="?chapter=63#p987">987</a>, <a href="?chapter=63#p989">989</a>, <a href="?chapter=63#p993">993</a></p>
 
 ## Disorders associated with α-synuclein deposition
 
@@ -180,7 +180,7 @@ Falls dominate late-life traumatic brain injury (TBI); anticoagulant/antiplatele
 
 <p class="study-question-row"><a href="?chapter=bank&amp;q=mcq-127a926990dd25ce35544cb7"><span>September 2024 Q42</span> Bradykinesia as a predictor of Parkinson disease dementia</a> <a class="study-source-link" href="?chapter=63#p985" aria-label="exam reference, p985">p985</a></p>
 
-<p class="study-question-row"><a href="?chapter=bank&amp;q=mcq-300e85c3df241e45f364fa87"><span>September 2024 Q23</span> Orthostatic falls, constipation, sleep vocalization, dysarthria, and ataxia in MSA-C</a> <a class="study-source-link" href="?chapter=63#p985" aria-label="exam reference, p985">p985</a></p>
+<p class="study-question-row"><a href="?chapter=bank&amp;q=mcq-300e85c3df241e45f364fa87"><span>September 2024 Q23</span> Orthostatic falls, constipation, sleep vocalization, dysarthria, and ataxia in MSA-C</a> <a class="study-source-link" href="?chapter=63#p986" aria-label="exam reference, p986">p986</a></p>
 
 <p class="study-question-row"><a href="?chapter=bank&amp;q=mcq-14a74b272deb47e84ad4ed44"><span>May 2024 Q57</span> Behavioral features and injury-severity relationship in postconcussive syndrome</a> <a class="study-source-link" href="?chapter=63#p995" aria-label="exam reference, p995">p995</a></p>
 
@@ -206,7 +206,7 @@ Falls dominate late-life traumatic brain injury (TBI); anticoagulant/antiplatele
 
 <p class="study-question-row"><a href="?chapter=bank&amp;q=mcq-7892555b8057c689d6d7f8d4"><span>December 2021 Q89</span> Bilateral frontal hypometabolism on FDG-PET in bvFTD</a> <a class="study-source-link" href="?chapter=63#p989" aria-label="exam reference, p989">p989</a></p>
 
-<p class="study-question-row"><a href="?chapter=bank&amp;q=mcq-4856c7ff9699788b6989204c"><span>2020 Q54</span> Orthostatic hypotension, urinary urgency, poor levodopa response, and ataxia in MSA</a> <a class="study-source-link" href="?chapter=63#p985" aria-label="exam reference, p985">p985</a></p>
+<p class="study-question-row"><a href="?chapter=bank&amp;q=mcq-4856c7ff9699788b6989204c"><span>2020 Q54</span> Orthostatic hypotension, urinary urgency, poor levodopa response, and ataxia in MSA</a> <a class="study-source-link" href="?chapter=63#p986" aria-label="exam reference, p986">p986</a></p>
 
 <p class="study-question-row"><a href="?chapter=bank&amp;q=mcq-1c14df9a7f211b844a328592"><span>2020 Q45</span> SSRI symptomatic therapy for behavioral and hyperoral symptoms of bvFTD</a> <a class="study-source-link" href="?chapter=63#p991" aria-label="exam reference, p991">p991</a></p>
 
@@ -238,13 +238,13 @@ Falls dominate late-life traumatic brain injury (TBI); anticoagulant/antiplatele
 
 <details class="study-self-check" data-check-key="63s:recall-5"><summary>Which 3-of-6 early symptoms define possible bvFTD, and how does symptomatic drug therapy differ from AD/DLB?</summary>
 
-<strong>Disinhibition, apathy, lost empathy, repetitive behaviors, hyperorality, executive deficits</strong> (visuospatial spared); SSRIs help behavior/compulsions, while cholinesterase inhibitors lack basis and worsen agitation. (<a href="?chapter=63#p982">p. 982</a>)
+<strong>Three of six early symptoms (disinhibition, apathy, lost sympathy/empathy, repetitive behaviors, hyperorality, executive deficits with visuospatial sparing) meet possible bvFTD criteria [<a href="?chapter=63#p982">p. 982</a>].</strong> SSRIs may help behavior and compulsions, whereas cholinesterase inhibitors lack theoretical basis and can aggravate agitation [<a href="?chapter=63#p991">p. 991</a>].
 
 </details>
 
 <details class="study-self-check" data-check-key="63s:recall-6"><summary>How do svPPA and lvPPA differ in speech profile, anatomy, pathology, and cholinesterase-inhibitor eligibility?</summary>
 
-<strong>svPPA: fluent, semantic loss, anterior temporal, TDP-43C</strong>; lvPPA: slow, poor repetition, left temporoparietal, AD pathology, so biomarker-confirmed lvPPA suits cholinesterase inhibitors. (<a href="?chapter=63#p988">pp. 988–989</a>)
+<strong>svPPA causes fluent speech with lost word meaning, left anterior temporal lobe atrophy, and TDP-43 type C inclusions [<a href="?chapter=63#p988">p. 988</a>].</strong> lvPPA causes slow speech, impaired repetition, and usually underlying AD pathology [<a href="?chapter=63#p987">p. 987</a>]. Biomarker-confirmed lvPPA may respond to cholinesterase inhibitors [<a href="?chapter=63#p988">p. 988</a>]. lvPPA atrophy involves the left posterior superior/middle temporal gyri and inferior parietal lobule [<a href="?chapter=63#p993">p. 993</a>].
 
 </details>
 
@@ -268,7 +268,7 @@ Falls dominate late-life traumatic brain injury (TBI); anticoagulant/antiplatele
 
 <details class="study-self-check" data-check-key="63s:recall-10"><summary>What MRI sign, 5-year dysphagia rate, and fall/rigidity profile characterize PSP?</summary>
 
-<strong>Hummingbird sign (dorsal midbrain atrophy, dilated third ventricle)</strong>, 46% 5-year dysphagia, 60% early backward falls, axial > appendicular rigidity, ~25% bradykinesia. (<a href="?chapter=63#p993">p. 993</a>)
+<strong>MRI shows the hummingbird sign (dorsal midbrain atrophy with dilated third ventricle) [<a href="?chapter=63#p993">p. 993</a>].</strong> Early gait changes occur in nearly all patients, with 60% presenting with falls (often backward) [<a href="?chapter=63#p992">p. 992</a>]. Axial exceeds appendicular rigidity, dysphagia affects 46% within 5 years, and bradykinesia occurs in about a quarter of autopsy-proven cases [<a href="?chapter=63#p992">p. 992</a>].
 
 </details>
 

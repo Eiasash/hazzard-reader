@@ -149,9 +149,9 @@ Screen and treat ASB only before an **endoscopic urologic procedure with mucosal
 
 High-risk procedures include transurethral prostate or bladder surgery, ureteroscopy with lithotripsy, and percutaneous stone surgery. Low-risk procedures do not warrant ASB screening. Examples include diagnostic cystoscopy alone, ureteric stent removal, and uncomplicated catheter exchange. Elective nephrostomy exchange counts as urologic instrumentation needing a preprocedure culture.
 
-> Current practice (not the book): Before routine nephrostomy tube exchange, check a urinalysis and reserve culture for suspected infection. Routine antibiotic prophylaxis remains debated.
+> Current practice (not the book): In percutaneous nephrostomy preparation, routinely check urinalysis and reserve urine cultures for suspected infection, while asymptomatic bacteriuria increases infectious risk during nephrostomy tube exchange. Routine antibiotic prophylaxis remains debated.
 
-<p class="section-sources">Sources: <a href="?chapter=106#p1702">Hazzard pp. 1702–1703</a>, <a href="?chapter=106#p1707">pp. 1707–1708</a> · <a href="?chapter=106#book-table-106-2">Table 106-2</a> · <a href="https://www.idsociety.org/practice-guideline/asymptomatic-bacteriuria/">IDSA ASB Guideline 2019</a></p>
+<p class="section-sources">Sources: <a href="?chapter=106#p1702">Hazzard pp. 1702–1703</a>, <a href="?chapter=106#p1707">pp. 1707–1708</a> · <a href="?chapter=106#book-table-106-2">Table 106-2</a> · <a href="https://www.idsociety.org/practice-guideline/asymptomatic-bacteriuria/">IDSA ASB Guideline 2019</a> · CIRSE Standards of Practice 2026 (PMC12963180) · EAU Urological Infections Guidelines 2026</p>
 
 ## Community-dwelling older adults: presentation and evaluation
 
@@ -326,7 +326,7 @@ Obtain a urine culture before treating older adults for acute simple cystitis be
 
 Avoid nitrofurantoin when **CrCl is below 30 mL/min** and for long-term suppression. Prolonged use risks pulmonary fibrosis, hepatotoxicity, and peripheral neuropathy. *E. coli* resistance stays below 10%, though *Proteus*, *Pseudomonas*, and some *Klebsiella* resist it intrinsically.
 
-Neither nitrofurantoin nor fosfomycin penetrates kidney tissue or the prostate. TMP-SMX raises serum creatinine by roughly 20% and potentiates sulfonylurea hypoglycemia. It elevates warfarin international normalized ratio (INR); monitor closely and usually cut the warfarin dose by at least 50%. Single-dose fosfomycin keeps activity against many MDROs, with extra doses every 2 to 3 days beyond 3 days.
+Neither nitrofurantoin nor fosfomycin achieves adequate renal parenchymal penetration for complicated UTI. TMP-SMX raises serum creatinine by roughly 20% and potentiates sulfonylurea hypoglycemia. It elevates warfarin international normalized ratio (INR); monitor closely and usually cut the warfarin dose by at least 50%. Single-dose fosfomycin keeps activity against many MDROs, with extra doses every 2 to 3 days beyond 3 days.
 
 <a id="p1709"></a>
 
@@ -336,9 +336,9 @@ Fluoroquinolones are no longer first-line for simple cystitis because of rising 
 - Peripheral neuropathy and central nervous system toxicity.
 - *Clostridioides difficile* colitis.
 
-> Current practice (not the book): For extended-spectrum β-lactamase (ESBL) cystitis, prefer nitrofurantoin, TMP-SMX, pivmecillinam, gepotidacin, sulopenem, or single-dose aminoglycoside. Avoid pivmecillinam in pyelonephritis. Reserve fosfomycin for *E. coli* because *Klebsiella* fosA may inactivate it.
+> Current practice (not the book): For extended-spectrum β-lactamase (ESBL) cystitis, prefer nitrofurantoin, TMP-SMX, pivmecillinam, gepotidacin, sulopenem, or single-dose aminoglycoside. Avoid pivmecillinam in pyelonephritis. Oral fosfomycin is an alternative option only for *E. coli* because *Klebsiella* fosA may inactivate it.
 
-> Current practice (not the book): TMP-SMX raises hyperkalemia risk with angiotensin-converting enzyme (ACE) inhibitors, angiotensin receptor blockers (ARBs), and angiotensin receptor-neprilysin inhibitors (ARNIs) in kidney disease. Avoid combining it with warfarin or phenytoin, or monitor INR closely.
+> Current practice (not the book): TMP-SMX raises hyperkalemia risk with angiotensin-converting enzyme (ACE) inhibitors, angiotensin receptor blockers (ARBs), and angiotensin receptor-neprilysin inhibitors (ARNIs) in kidney disease. Avoid combining it with phenytoin (toxicity risk), and avoid warfarin when possible or monitor INR closely.
 
 > Current practice (not the book): Standard doses assume CrCl above 60 mL/min. Reduce ciprofloxacin below 30 mL/min. Reduce TMP-SMX at 15–29 mL/min and avoid below 15. Avoid nitrofurantoin below 30 mL/min.
 
@@ -372,7 +372,7 @@ Amoxicillin-clavulanate (up to, second-line) | 7 | p. 1709
 High-risk cystitis (≤72 h response) | 7 | p. 1710
 ```
 
-<p class="section-sources">Sources: <a href="?chapter=106#p1708">Hazzard pp. 1708–1711</a> · <a href="?chapter=106#book-table-106-6">Table 106-6</a> · <a href="?chapter=106#book-table-106-7">Table 106-7</a> · Harrison 22e, p. 1094</p>
+<p class="section-sources">Sources: <a href="?chapter=106#p1708">Hazzard pp. 1708–1711</a> · <a href="?chapter=106#book-table-106-6">Table 106-6</a> · <a href="?chapter=106#book-table-106-7">Table 106-7</a> · Harrison 22e, pp. 1093–1094 · IDSA AMR Guidance 2026 · EAU Urological Infections Guidelines 2026 · AGS Beers Criteria 2023</p>
 
 ## Treating complicated UTI
 
@@ -397,7 +397,7 @@ In severe illness or high MDRO risk, continue intravenous therapy until suscepti
 
 > Current practice (not the book): Base empiric therapy on sepsis, prior cultures, and 12-month fluoroquinolone use. Include carbapenems in sepsis. Otherwise use third- or fourth-generation cephalosporins, piperacillin-tazobactam, fluoroquinolones, or selected oral agents.
 
-> Current practice (not the book): For improving complicated UTI, give 5–7 days of a fluoroquinolone or 7 days of a non-fluoroquinolone. Count from the first effective dose, including with gram-negative bacteremia. Individualize obstruction, prostatitis, or abscess.
+> Current practice (not the book): For improving complicated UTI, give 5–7 days of a fluoroquinolone or 7 days of a non-fluoroquinolone. Count from the first effective dose, and use 7 days for associated gram-negative bacteremia. Individualize obstruction, prostatitis, or abscess.
 
 **Complicated UTI initial therapy and step-down**
 
@@ -408,7 +408,7 @@ yes: Hospitalize, relieve obstruction, and start intravenous ceftriaxone or erta
 no: Manage hemodynamically stable patient with support as outpatient: start oral fluoroquinolone for 5–7 days if local resistance ≤10%, or give 1 long-acting parenteral dose before a non-fluoroquinolone oral drug (or when local resistance >10%) -> narrow to culture susceptibilities (pp. 1711–1712)
 ```
 
-<p class="section-sources">Sources: <a href="?chapter=106#p1709">Hazzard p. 1709</a>, <a href="?chapter=106#p1711">pp. 1711–1712</a> · <a href="?chapter=106#book-table-106-6">Table 106-6</a></p>
+<p class="section-sources">Sources: <a href="?chapter=106#p1709">Hazzard p. 1709</a>, <a href="?chapter=106#p1711">pp. 1711–1712</a> · <a href="?chapter=106#book-table-106-6">Table 106-6</a> · IDSA Complicated UTI Guideline 2025 (endorsed by ESCMID)</p>
 
 ## Postacute and long-term care residents: treatment
 
@@ -807,7 +807,6 @@ Febrile catheterized patients with bacteremia | 50% | Ham's 8e (p. 540)</code></
 | --- | --- | --- |
 | **Nitrofurantoin renal cutoff** | Avoids nitrofurantoin below **CrCl 30 mL/min** | Avoids nitrofurantoin below **CrCl 40 mL/min** and bases all UTI table regimens on **CrCl ≥40 mL/min** |
 | **Culture before uncomplicated female cystitis** | Advises urine culture before treating older adults for acute simple cystitis | Healthy older women with uncomplicated cystitis (no diabetes, immunosuppression, tract abnormality, catheter, or nosocomial acquisition) do **not necessarily require pre-treatment culture** unless pyelonephritis, recurrence, or local resistance is a concern |
-| **Fosfomycin prostate penetration** | States neither nitrofurantoin nor fosfomycin penetrates the prostate | Lists **fosfomycin** alongside quinolones and TMP-SMX as agents that penetrate prostatic tissue in bacterial prostatitis |
 
 - **Bacterial prostatitis duration:** Following initial IV therapy for acute bacterial prostatitis, give **2–4 weeks** of oral therapy; relapsing symptomatic bacteriuria may require **~4 weeks** to eradicate a chronic prostatic focus.
 

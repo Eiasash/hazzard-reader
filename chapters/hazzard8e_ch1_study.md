@@ -196,7 +196,7 @@ Early counts of senescent cells below 0.1% in old donors have been revised upwar
 
 Senescent cells can be deleted genetically in adult mice, and senolytic drugs are under study. Human efficacy and safety remain unproven while trials proceed in osteoarthritis and Alzheimer disease. Short telomeres can also impair mitochondria, so damaged telomeres might act even in largely postmitotic tissues such as liver.
 
-> **Current practice (not the book):** Aging biology now recognizes 12 hallmarks, adding disabled macroautophagy, chronic inflammation, and dysbiosis to the 2013 framework. Experimental senolytics include dasatinib, quercetin, and fisetin. Protein restriction raises fibroblast growth factor 21, whose overexpression extends mouse lifespan. — Harrison 22e, pp. 3871–3873, 2025.
+> **Current practice (not the book):** Aging biology recognizes 12 biological processes, including disabled macroautophagy, chronic inflammation, and dysbiosis. Experimental senolytics include dasatinib, quercetin, and fisetin. Protein restriction raises fibroblast growth factor 21, whose overexpression extends mouse lifespan. — Harrison 22e, pp. 3871–3873, 2025.
 
 <p class="section-sources">Sources: <a href="?chapter=1#p13">Hazzard pp. 13–14</a></p>
 
@@ -316,7 +316,7 @@ Several past-exam questions filed under Chapter 1 come from organ-system chapter
 | Water and salt | Baseline and hyperosmolar antidiuretic hormone (ADH, arginine vasopressin) rise, but renal ADH responsiveness and concentrating ability drop; renin, aldosterone, and thirst fall, promoting salt wasting, dehydration, and hypernatremia. |
 | Drug handling | Absorption is largely unchanged; higher body fat raises lipid-soluble drug (e.g. benzodiazepine) volume of distribution; hepatic phase I metabolism (not phase II) and renal clearance decline. |
 | Heart and vessels | Left ventricular mass is unchanged, cavity shrinks with sigmoid septum, left atrium dilates, valves calcify, coronary arteries dilate/calcify, and ~75% of sinoatrial pacemaker cells are lost; 90% of healthy 80-year-olds have mild central valvular regurgitation; electrocardiogram (ECG) PR, QRS, and QT lengthen with left axis deviation; arterial stiffness widens pulse pressure; atherosclerosis is disease, whereas Mönckeberg medial calcification probably reflects aging. |
-| Cognition and social life | Vocabulary, comprehension, and syntax stay preserved while spontaneous word finding and verbal fluency decline; social networks shrink but keep close partners; older adults tend to revise initial social judgments less readily, though one study found no age difference (Hess and Pullen, Psychol Aging, 1994). |
+| Cognition and social life | Vocabulary, comprehension, and syntax stay preserved while spontaneous word finding and verbal fluency decline; social networks shrink at greater ages while keeping a larger proportion of well-known social partners. |
 | Brain protection | Physical exercise (preserving brain volume and neurogenesis), intellectual activity, a modestly lower-calorie diet rich in fruit and vegetables, and treating hypertension, diabetes, and hypercholesterolemia protect the aging brain. |
 | Immunity | Basal interleukin-6 (IL-6) and tumor necrosis factor-α (TNF-α) rise; neutrophil chemotaxis and phagocytosis fall; naïve T cells decline while memory-phenotype T cells expand proportionally. |
 | Lung | Loss of elastic recoil causes air trapping, raising residual volume (RV) and functional residual capacity (FRC); total lung capacity (TLC) stays unchanged or falls slightly; diffusing capacity for carbon monoxide (DLCO) declines. |
@@ -324,7 +324,7 @@ Several past-exam questions filed under Chapter 1 come from organ-system chapter
 | Pancreas | Fat, fibrosis, and lower weight appear after age 70; bicarbonate output falls after age 40; maximal secretin–cholecystokinin (CCK) output rises until age 50 then falls; duct widens slightly; overt exocrine insufficiency is rare without disease. |
 | Skin | Estrogen loss may remove about 30% of skin collagen in the first 5 years after menopause (Medicine Today, 2024); dry, cracked, itchy leg skin (asteatotic eczema) responds to moisturizers and avoiding irritants. |
 
-<p class="section-sources">Sources: Hazzard 8e, pp. 50–51, 56, 68, 302, 513, 586, 666, 848 (Table 56-4), 855, 1116, 1120–1121, 1131, 1237–1238 (Table 81-1), 1267–1269, 1270, 1296, 1300, 1338, 1348 (Table 86-7), 1530, 1533; Hess and Pullen, Psychol Aging, 1994; Medicine Today, 2024.</p>
+<p class="section-sources">Sources: Hazzard 8e, pp. 50–51, 56, 68, 302, 513, 586, 666, 848 (Table 56-4), 855, 1116, 1120–1121, 1131, 1237–1238 (Table 81-1), 1267–1269, 1270, 1296, 1300, 1338, 1348 (Table 86-7), 1530, 1533; Medicine Today, 2024.</p>
 
 ## Book quirks
 
@@ -393,7 +393,7 @@ Several past-exam questions filed under Chapter 1 come from organ-system chapter
 
 <details class="study-self-check" data-check-key="1s:6"><summary>What can clinicians tell an older patient who asks whether dietary restriction prolongs human life?</summary>
 
-<strong>Human lifespan extension is unproven</strong>, though BP and lipids improve; prolonged restriction risks poor wound healing, weaker infection defense, and osteoporosis. (<a href="?chapter=1#p6">p. 6</a>)
+<strong>Dietary restriction improves blood pressure and lipids in humans, though lifespan extension remains unknown [<a href="?chapter=1#p6">p. 6</a>].</strong> Prolonged calorie reduction may impair wound healing, reduce infection defense, and lead to osteoporosis (not in the book; Harrison [p. 3874]).
 
 </details>
 
@@ -411,7 +411,7 @@ Several past-exam questions filed under Chapter 1 come from organ-system chapter
 
 <details class="study-self-check" data-check-key="1s:9"><summary>How do mammalian sirtuins affect mouse lifespan when overexpressed?</summary>
 
-<strong>Brain SIRT1 (BRASTO) and male whole-body SIRT6 extend lifespan</strong>; whole-body SIRT1 improves metabolism and reduces some neoplasia without extending overall life. (<a href="?chapter=1#p9">p. 9</a>)
+<strong>Brain-only overexpression of SIRT1 extends mouse lifespan [<a href="?chapter=1#p10">p. 10</a>].</strong> Whole-body overexpression of SIRT6 extends lifespan in male mice [<a href="?chapter=1#p10">p. 10</a>]. Whole-body overexpression of SIRT1 protects against metabolic dysfunction and certain neoplasia without extending overall lifespan [<a href="?chapter=1#p10">p. 10</a>].
 
 </details>
 
