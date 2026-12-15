@@ -84943,6 +84943,1830 @@
       "locator": "p. 1272",
       "sha256": "867f5a5a40c56db5848b16a60b5f19e0e975a7db413cd8436979c183347e7572",
       "source": "Hazzard 8e"
+    },
+    "question/mcq-00987594080cf36e1c803269/opening@0e1d556fedc52f6df2323bdbcababd798a669eb336adcce084ffd29716a92f0e": {
+      "firstSix": "First repetition determines the score",
+      "locator": "section: Immediate Recall",
+      "sha256": "6581fbf50e8ecfeca566926fac048e30b853177ef54f573bdb5a49490ede8674",
+      "source": "guidelines/PMC10363282-dementia-guidelines-tables-fulltext.html"
+    },
+    "question/mcq-00987594080cf36e1c803269/opening@3414a21d62ea8c32679fe9526d7b29635cad4c0f83df5fe5b82756ca91a26d0f": {
+      "firstSix": "If he/she does not eventually learn",
+      "locator": "section: Immediate Recall",
+      "sha256": "935ded2b2ca140ef21cec67798d8c9128e61d31e6614134e168b317d952db7e1",
+      "source": "guidelines/PMC10363282-dementia-guidelines-tables-fulltext.html"
+    },
+    "question/mcq-00987594080cf36e1c803269/option/0@af97eb2e6f6a59d387e69f85a07283a4baff369d2ab55a531f95d2bc84feeeb3": {
+      "firstSix": "First repetition determines the score",
+      "locator": "section: Immediate Recall",
+      "sha256": "6581fbf50e8ecfeca566926fac048e30b853177ef54f573bdb5a49490ede8674",
+      "source": "guidelines/PMC10363282-dementia-guidelines-tables-fulltext.html"
+    },
+    "question/mcq-00987594080cf36e1c803269/option/1@222e36e105965db9405d65f655033271f493f1ec19015b87f6cc6a0e15b70a1d": {
+      "firstSix": "If he/she does not eventually learn",
+      "locator": "section: Immediate Recall",
+      "sha256": "935ded2b2ca140ef21cec67798d8c9128e61d31e6614134e168b317d952db7e1",
+      "source": "guidelines/PMC10363282-dementia-guidelines-tables-fulltext.html"
+    },
+    "question/mcq-00987594080cf36e1c803269/option/1@ae9757c66b71e2e91a192cb67c76733f0dc0817c49833e5da5594b0a2cbfc71f": {
+      "firstSix": "First repetition determines the score",
+      "locator": "section: Immediate Recall",
+      "sha256": "6581fbf50e8ecfeca566926fac048e30b853177ef54f573bdb5a49490ede8674",
+      "source": "guidelines/PMC10363282-dementia-guidelines-tables-fulltext.html"
+    },
+    "question/mcq-00987594080cf36e1c803269/option/2@d578e02effffb561842f2d5fac32e0f5866ce0e21a719331f603e8ef29358363": {
+      "firstSix": "If the subject could not repeat",
+      "locator": "section: Immediate Recall",
+      "sha256": "26bb9978f8b2abc04db11a8923732a0b4fc5a82331f93620e412e02cc701e580",
+      "source": "guidelines/PMC10363282-dementia-guidelines-tables-fulltext.html"
+    },
+    "question/mcq-00987594080cf36e1c803269/option/3@f23829e06ed351f8daf47b7dd5fc0a1f70daf93b6308eb1af051b4ded411f07c": {
+      "firstSix": "If he/she does not eventually learn",
+      "locator": "section: Immediate Recall",
+      "sha256": "935ded2b2ca140ef21cec67798d8c9128e61d31e6614134e168b317d952db7e1",
+      "source": "guidelines/PMC10363282-dementia-guidelines-tables-fulltext.html"
+    },
+    "question/mcq-00987594080cf36e1c803269/trap@47f9c1dc96d0cae150d3dd2379bb28ae0933305185460bac2764a2e16a3acee3": {
+      "firstSix": "First repetition determines the score",
+      "locator": "section: Immediate Recall",
+      "sha256": "6581fbf50e8ecfeca566926fac048e30b853177ef54f573bdb5a49490ede8674",
+      "source": "guidelines/PMC10363282-dementia-guidelines-tables-fulltext.html"
+    },
+    "question/mcq-00a1be37688c4a0104ed9956/opening@5f460df337e5b5b5339271b0de8a3bf532717566503c6a3156876a3243be408c": {
+      "firstSix": "Do not stop AChE inhibitors in",
+      "locator": "PDF p. 24",
+      "sha256": "a63e72e26fb43de97f125809aab229d09db58d066d9d1876c36f9578e6506951",
+      "source": "guidelines/NICE-NG97-2018-dementia-assessment-management-support.pdf"
+    },
+    "question/mcq-00a1be37688c4a0104ed9956/opening@70dcc7040e91c2af2c01db29bb19196b031ee16a9d4feee3546a4a0d2b728857": {
+      "firstSix": "Treatment with lecanemab should be discontinued",
+      "locator": "PDF p. 3",
+      "sha256": "19086d8782fab906fef6ebd5f4f57da0d5207ac0f3a948753135731c9f94bc79",
+      "source": "guidelines/EMA-Leqembi-product-information-2026.pdf"
+    },
+    "question/mcq-00a1be37688c4a0104ed9956/option/0@332734450459a46ae3c0ba98642f4fe43b40f6fa64c57c4bcf303b49b078bfeb": {
+      "firstSix": "The cognitive testing and symptom progression",
+      "locator": "PDF p. 3",
+      "sha256": "035f3065d529138e40c5ec7f52e5e8086836346ec34f2102485f3b2740246449",
+      "source": "guidelines/EMA-Leqembi-product-information-2026.pdf"
+    },
+    "question/mcq-00a1be37688c4a0104ed9956/option/1@77d03980ee66559ead65e4c714c81ef4b5125bd959b9371b9c78a2b489b29606": {
+      "firstSix": "Treatment with lecanemab should be discontinued",
+      "locator": "PDF p. 3",
+      "sha256": "19086d8782fab906fef6ebd5f4f57da0d5207ac0f3a948753135731c9f94bc79",
+      "source": "guidelines/EMA-Leqembi-product-information-2026.pdf"
+    },
+    "question/mcq-00a1be37688c4a0104ed9956/option/2@5f2f7a7a2483666e8d8222342a6b0cf7a80fbc426575d7d91cf9418c484d7d5a": {
+      "firstSix": "Do not stop AChE inhibitors in",
+      "locator": "PDF p. 24",
+      "sha256": "a63e72e26fb43de97f125809aab229d09db58d066d9d1876c36f9578e6506951",
+      "source": "guidelines/NICE-NG97-2018-dementia-assessment-management-support.pdf"
+    },
+    "question/mcq-00a1be37688c4a0104ed9956/option/2@fee1a298aa62b282716dcfc70d94cfd8560aee3939bd7d94babb7892790a333f": {
+      "firstSix": "Treatment with lecanemab should be discontinued",
+      "locator": "PDF p. 3",
+      "sha256": "19086d8782fab906fef6ebd5f4f57da0d5207ac0f3a948753135731c9f94bc79",
+      "source": "guidelines/EMA-Leqembi-product-information-2026.pdf"
+    },
+    "question/mcq-00a1be37688c4a0104ed9956/option/3@a938e9a2d935726870bc090256b2e037faea2a8e822e997267488bff319e0eea": {
+      "firstSix": "Do not stop AChE inhibitors in",
+      "locator": "PDF p. 24",
+      "sha256": "a63e72e26fb43de97f125809aab229d09db58d066d9d1876c36f9578e6506951",
+      "source": "guidelines/NICE-NG97-2018-dementia-assessment-management-support.pdf"
+    },
+    "question/mcq-00a1be37688c4a0104ed9956/trap@57cc5e91e64c6ada9578d5a9c1e48fc695fe63721d7e14999ba341b0839dab25": {
+      "firstSix": "The cognitive testing and symptom progression",
+      "locator": "PDF p. 3",
+      "sha256": "035f3065d529138e40c5ec7f52e5e8086836346ec34f2102485f3b2740246449",
+      "source": "guidelines/EMA-Leqembi-product-information-2026.pdf"
+    },
+    "question/mcq-024e07e2ff08e1de62ff6a0b/key-note@d76be61adcc1475dfd565ab0dbdb7f0b00d7c321dceb62e6f9af0135d3937de0": {
+      "firstSix": "CLINICAL PARTICULARS 4.1 Therapeutic indications Leqembi",
+      "locator": "PDF p. 2",
+      "sha256": "f5236b731041a65342c420d4b62c4a9e043e5a3c8d46df64e2f904aff5ee7cd2",
+      "source": "guidelines/EMA-Leqembi-product-information-2026.pdf"
+    },
+    "question/mcq-024e07e2ff08e1de62ff6a0b/key-note@e79302bca66c6c965544318e163dc798446ed1c6c19f0572c6f9f1b3f0986e01": {
+      "firstSix": "Currently there are no established preventive",
+      "locator": "p. 915",
+      "sha256": "64e21ab4b4a76719787ce3e6dbd9985ebeb9a3669e817bde394175e56dd7ff1b",
+      "source": "Hazzard 8e"
+    },
+    "question/mcq-024e07e2ff08e1de62ff6a0b/opening@5764ac3d009402124ba6cc5ad18c37db558b0581610942d218cdb62193d984d9": {
+      "firstSix": "CLINICAL PARTICULARS 4.1 Therapeutic indications Leqembi",
+      "locator": "PDF p. 2",
+      "sha256": "f5236b731041a65342c420d4b62c4a9e043e5a3c8d46df64e2f904aff5ee7cd2",
+      "source": "guidelines/EMA-Leqembi-product-information-2026.pdf"
+    },
+    "question/mcq-024e07e2ff08e1de62ff6a0b/opening@c7625026121cc8ac4e33a014dcb712f0c28e7589f7f66da27b4aa65329bf7f82": {
+      "firstSix": "AChEIs have not been shown to",
+      "locator": "p. 911",
+      "sha256": "3e55c08f04c9300592da150b579b310f8e7ed99c576b2ab58168b1460124e0f5",
+      "source": "Hazzard 8e"
+    },
+    "question/mcq-024e07e2ff08e1de62ff6a0b/option/0@d816834bd9ee8b3e170ad6aed853e19d1afc3e169a9f16b353ba871d18c79511": {
+      "firstSix": "Recommendation 10 ChEIs and memantine should",
+      "locator": "section: RESULTS",
+      "sha256": "32ff5d99fcb5f276d9ce8166cf4082f4aa5bb7aad49eb3750ae9103ffb91174a",
+      "source": "guidelines/PMC8802736-CCCDTD5-deprescribing-2022-fulltext.xml"
+    },
+    "question/mcq-024e07e2ff08e1de62ff6a0b/option/0@fa8b8d235b35884766dda971c864be73ee9452d82bdced12f49f987acdb2d630": {
+      "firstSix": "CLINICAL PARTICULARS 4.1 Therapeutic indications Leqembi",
+      "locator": "PDF p. 2",
+      "sha256": "f5236b731041a65342c420d4b62c4a9e043e5a3c8d46df64e2f904aff5ee7cd2",
+      "source": "guidelines/EMA-Leqembi-product-information-2026.pdf"
+    },
+    "question/mcq-024e07e2ff08e1de62ff6a0b/option/1@bc3b11828f6075393071773030c1f6d5fe2e6d2e7a89871f61be6b008b8145f7": {
+      "firstSix": "CLINICAL PARTICULARS 4.1 Therapeutic indications Leqembi",
+      "locator": "PDF p. 2",
+      "sha256": "f5236b731041a65342c420d4b62c4a9e043e5a3c8d46df64e2f904aff5ee7cd2",
+      "source": "guidelines/EMA-Leqembi-product-information-2026.pdf"
+    },
+    "question/mcq-024e07e2ff08e1de62ff6a0b/option/2@a2ddfb2e6ebdc0f05e4c8273b99bb40e3edf9189336ee81b11db0e9030d89f42": {
+      "firstSix": "Whether individuals with MCI who also",
+      "locator": "section: RESULTS",
+      "sha256": "73169d9656f2ef36ee7e26ead7cb0ef2bdba883097f5b8b564d9c6e69e6ac4fa",
+      "source": "guidelines/PMC8802736-CCCDTD5-deprescribing-2022-fulltext.xml"
+    },
+    "question/mcq-024e07e2ff08e1de62ff6a0b/option/3@7c00f089a6ddcf1930cd9c0915add0a0886c6b7486d6dadbeff5dea0d0e63cf0": {
+      "firstSix": "1B There is no evidence that",
+      "locator": "section: RESULTS",
+      "sha256": "e0027ef9153fa104e25b1408bee75a8649e7909f93630b5dfd76c1a1bfd730d4",
+      "source": "guidelines/PMC8802736-CCCDTD5-deprescribing-2022-fulltext.xml"
+    },
+    "question/mcq-024e07e2ff08e1de62ff6a0b/trap@7ee10166960e1cac1504a5ba21c96dd649e2eb21018614aa7c1287f603febff2": {
+      "firstSix": "AChEIs have not been shown to",
+      "locator": "p. 911",
+      "sha256": "3e55c08f04c9300592da150b579b310f8e7ed99c576b2ab58168b1460124e0f5",
+      "source": "Hazzard 8e"
+    },
+    "question/mcq-0936527a457777a6474e0b39/opening@ebb34e119a6e1fa0a8cfad27d4ce3360fb59c8598b0cc42214c35074216b4ce1": {
+      "firstSix": "Differences between men and women in",
+      "locator": "PDF p. 17",
+      "sha256": "0bcefa599986129fffbb957ac434a71cee65c4f8be2afb7b4ba0f37a51c4973e",
+      "source": "guidelines/PMC9508052-MRI-dementia-imaging-Italian-consensus-2022-fulltext.pdf"
+    },
+    "question/mcq-0936527a457777a6474e0b39/opening@f32b95748b3261a307955cd5e348e717e37d0e2f4a6bb1b7d42af23b075da2a9": {
+      "firstSix": "Differences between men and women in",
+      "locator": "PDF p. 17",
+      "sha256": "0bcefa599986129fffbb957ac434a71cee65c4f8be2afb7b4ba0f37a51c4973e",
+      "source": "guidelines/PMC9508052-MRI-dementia-imaging-Italian-consensus-2022-fulltext.pdf"
+    },
+    "question/mcq-0936527a457777a6474e0b39/option/0@92424890fc2ce012af216d085a01c9362118897f33b12df7a19a3dc215af4561": {
+      "firstSix": "Differences between men and women in",
+      "locator": "PDF p. 17",
+      "sha256": "0bcefa599986129fffbb957ac434a71cee65c4f8be2afb7b4ba0f37a51c4973e",
+      "source": "guidelines/PMC9508052-MRI-dementia-imaging-Italian-consensus-2022-fulltext.pdf"
+    },
+    "question/mcq-0936527a457777a6474e0b39/option/1@3b9ff9ed5709b540cf444b36bebd0aadb586b98572cb6e766a4c1d27306426ff": {
+      "firstSix": "Differences between men and women in",
+      "locator": "PDF p. 17",
+      "sha256": "0bcefa599986129fffbb957ac434a71cee65c4f8be2afb7b4ba0f37a51c4973e",
+      "source": "guidelines/PMC9508052-MRI-dementia-imaging-Italian-consensus-2022-fulltext.pdf"
+    },
+    "question/mcq-0936527a457777a6474e0b39/option/2@d987cf18e2401bf755bb9a78db827429ffbd4140b0f5ab4d403db289b9f0c9a8": {
+      "firstSix": "Differences between men and women in",
+      "locator": "PDF p. 17",
+      "sha256": "0bcefa599986129fffbb957ac434a71cee65c4f8be2afb7b4ba0f37a51c4973e",
+      "source": "guidelines/PMC9508052-MRI-dementia-imaging-Italian-consensus-2022-fulltext.pdf"
+    },
+    "question/mcq-0936527a457777a6474e0b39/option/3@86f815be86cf2ae24e00fd66f8b8f709598b57b707d017da23ad648454d9f2e7": {
+      "firstSix": "Differences between men and women in",
+      "locator": "PDF p. 17",
+      "sha256": "0bcefa599986129fffbb957ac434a71cee65c4f8be2afb7b4ba0f37a51c4973e",
+      "source": "guidelines/PMC9508052-MRI-dementia-imaging-Italian-consensus-2022-fulltext.pdf"
+    },
+    "question/mcq-0936527a457777a6474e0b39/trap@f2181fcf4bc48c058be444580a084bb061af45181a7c32c4670502fc97ec2b07": {
+      "firstSix": "Differences between men and women in",
+      "locator": "PDF p. 17",
+      "sha256": "0bcefa599986129fffbb957ac434a71cee65c4f8be2afb7b4ba0f37a51c4973e",
+      "source": "guidelines/PMC9508052-MRI-dementia-imaging-Italian-consensus-2022-fulltext.pdf"
+    },
+    "question/mcq-185ccfdd69682ae6ea13f37e/opening@46b0f7985a3e35596cdd92b7a3bb4462589f670accc49e7b1d347625255842f0": {
+      "firstSix": "Amygdala atrophy is part of this",
+      "locator": "PDF p. 18",
+      "sha256": "c3e0d00be05e221bc964d3621a0556c8177a27f3c8eb2fd1ff045a6b4ebdbdda",
+      "source": "guidelines/PMC9508052-MRI-dementia-imaging-Italian-consensus-2022-fulltext.pdf"
+    },
+    "question/mcq-185ccfdd69682ae6ea13f37e/opening@a362b5c9f2ac8ec2de6cef05195fdb3316e2a720fe610ba3ef08098a83b35559": {
+      "firstSix": "Amygdala atrophy is part of this",
+      "locator": "PDF p. 18",
+      "sha256": "c3e0d00be05e221bc964d3621a0556c8177a27f3c8eb2fd1ff045a6b4ebdbdda",
+      "source": "guidelines/PMC9508052-MRI-dementia-imaging-Italian-consensus-2022-fulltext.pdf"
+    },
+    "question/mcq-185ccfdd69682ae6ea13f37e/option/0@86cdce7ff3c7213b405a01f845e79f516b44ba221c87def55786b6a5591cb09e": {
+      "firstSix": "Amygdala atrophy is part of this",
+      "locator": "PDF p. 18",
+      "sha256": "c3e0d00be05e221bc964d3621a0556c8177a27f3c8eb2fd1ff045a6b4ebdbdda",
+      "source": "guidelines/PMC9508052-MRI-dementia-imaging-Italian-consensus-2022-fulltext.pdf"
+    },
+    "question/mcq-185ccfdd69682ae6ea13f37e/option/1@19c5dea728aaf958f464f9fed1e8e93a978ff1584a589ac51b1ca7e06d64a3da": {
+      "firstSix": "Amygdala atrophy is part of this",
+      "locator": "PDF p. 18",
+      "sha256": "c3e0d00be05e221bc964d3621a0556c8177a27f3c8eb2fd1ff045a6b4ebdbdda",
+      "source": "guidelines/PMC9508052-MRI-dementia-imaging-Italian-consensus-2022-fulltext.pdf"
+    },
+    "question/mcq-185ccfdd69682ae6ea13f37e/option/2@30e0138fdf25ea540fbb8139b406e9688ff3ba0095848346a9533fdf2bcaea2f": {
+      "firstSix": "Amygdala atrophy is part of this",
+      "locator": "PDF p. 18",
+      "sha256": "c3e0d00be05e221bc964d3621a0556c8177a27f3c8eb2fd1ff045a6b4ebdbdda",
+      "source": "guidelines/PMC9508052-MRI-dementia-imaging-Italian-consensus-2022-fulltext.pdf"
+    },
+    "question/mcq-185ccfdd69682ae6ea13f37e/option/3@46dac370e702c5598de55e3323645e0c8f13cfb6953e8da1089ff3f7b256857b": {
+      "firstSix": "Amygdala atrophy is part of this",
+      "locator": "PDF p. 18",
+      "sha256": "c3e0d00be05e221bc964d3621a0556c8177a27f3c8eb2fd1ff045a6b4ebdbdda",
+      "source": "guidelines/PMC9508052-MRI-dementia-imaging-Italian-consensus-2022-fulltext.pdf"
+    },
+    "question/mcq-185ccfdd69682ae6ea13f37e/trap@753eadb8a92463c77a530a09775be5f2970c0010534a7b1ea83ffa98907cd53e": {
+      "firstSix": "Amygdala atrophy is part of this",
+      "locator": "PDF p. 18",
+      "sha256": "c3e0d00be05e221bc964d3621a0556c8177a27f3c8eb2fd1ff045a6b4ebdbdda",
+      "source": "guidelines/PMC9508052-MRI-dementia-imaging-Italian-consensus-2022-fulltext.pdf"
+    },
+    "question/mcq-1c76049927365b2af4fa3ab4/opening@3aaba70a980a1873c6215a71b5a729cd285af78c96330bbeee85668d50919519": {
+      "firstSix": "5 WARNINGS AND PRECAUTIONS Cholinesterase inhibitors",
+      "locator": "section: results[0].warnings_and_cautions",
+      "sha256": "9e0513aeda8bf1a451b2c07384fbc7904c3efb4fdf17d67d1dc71247c746629d",
+      "source": "guidelines/FDA-label-Aricept-donepezil-Eisai-2021-openFDA.json"
+    },
+    "question/mcq-1c76049927365b2af4fa3ab4/opening@f1b13b4152a5c6223999de8826a88ae3be0e759f32db3d554bd3c34cee2b6f78": {
+      "firstSix": "Therefore patients should be monitored closely",
+      "locator": "section: results[0].warnings_and_cautions",
+      "sha256": "ed8d657303dfbcbf116c22ad53306367d23ca1ded685c30d0fc7990875956ac4",
+      "source": "guidelines/FDA-label-Aricept-donepezil-Eisai-2021-openFDA.json"
+    },
+    "question/mcq-1c76049927365b2af4fa3ab4/option/0@89a91f7c0ef9f13515af1e446eb778a62a0d274727d74517c81abc345f0bfed2": {
+      "firstSix": "5.4 Peptic Ulcer Disease and GI",
+      "locator": "section: results[0].warnings_and_cautions",
+      "sha256": "0c9563847c827e82ff4f7c79642ee5033c45b24c7492c519f92febcb6509ab99",
+      "source": "guidelines/FDA-label-Aricept-donepezil-Eisai-2021-openFDA.json"
+    },
+    "question/mcq-1c76049927365b2af4fa3ab4/option/1@af7528a668db0cf178dc5f2c308beeced178bab057f68a3ff814f0bb3f9d82b6": {
+      "firstSix": "5 WARNINGS AND PRECAUTIONS Cholinesterase inhibitors",
+      "locator": "section: results[0].warnings_and_cautions",
+      "sha256": "9e0513aeda8bf1a451b2c07384fbc7904c3efb4fdf17d67d1dc71247c746629d",
+      "source": "guidelines/FDA-label-Aricept-donepezil-Eisai-2021-openFDA.json"
+    },
+    "question/mcq-1c76049927365b2af4fa3ab4/option/2@212cbc10d48cb239148bd8ccc73b496535e342d41b90f3ae7040ac6d8f6b6cb5": {
+      "firstSix": "Therefore patients should be monitored closely",
+      "locator": "section: results[0].warnings_and_cautions",
+      "sha256": "ed8d657303dfbcbf116c22ad53306367d23ca1ded685c30d0fc7990875956ac4",
+      "source": "guidelines/FDA-label-Aricept-donepezil-Eisai-2021-openFDA.json"
+    },
+    "question/mcq-1c76049927365b2af4fa3ab4/option/2@9c3fc79c0c0e5d0eb9e8aa8869394810d053a3f831e9e90393fba7055f1150d2": {
+      "firstSix": "5 WARNINGS AND PRECAUTIONS Cholinesterase inhibitors",
+      "locator": "section: results[0].warnings_and_cautions",
+      "sha256": "9e0513aeda8bf1a451b2c07384fbc7904c3efb4fdf17d67d1dc71247c746629d",
+      "source": "guidelines/FDA-label-Aricept-donepezil-Eisai-2021-openFDA.json"
+    },
+    "question/mcq-1c76049927365b2af4fa3ab4/option/3@01deb2abbc8f401992148c805f6e989ee83f1a359ff65e61ee3f5ca2e1bfffdf": {
+      "firstSix": "5 WARNINGS AND PRECAUTIONS Cholinesterase inhibitors",
+      "locator": "section: results[0].warnings_and_cautions",
+      "sha256": "9e0513aeda8bf1a451b2c07384fbc7904c3efb4fdf17d67d1dc71247c746629d",
+      "source": "guidelines/FDA-label-Aricept-donepezil-Eisai-2021-openFDA.json"
+    },
+    "question/mcq-1c76049927365b2af4fa3ab4/trap@f36a7d54bd3393dbc6cb508f33232f8a6ba864dbb6643fb67af3471d0b1164ac": {
+      "firstSix": "5 WARNINGS AND PRECAUTIONS Cholinesterase inhibitors",
+      "locator": "section: results[0].warnings_and_cautions",
+      "sha256": "9e0513aeda8bf1a451b2c07384fbc7904c3efb4fdf17d67d1dc71247c746629d",
+      "source": "guidelines/FDA-label-Aricept-donepezil-Eisai-2021-openFDA.json"
+    },
+    "question/mcq-1fc84a4bdb8e710663e8bccf/opening@8ec27f07c664f81649a404dc5f20dbf297e6662aaecf494bbeb1534b33f71c4a": {
+      "firstSix": "training to help them adapt their",
+      "locator": "PDF p. 33",
+      "sha256": "a58b32790868c56c043b22166432af2127ef88df29884d69bf7da3032fd9bcbe",
+      "source": "guidelines/NICE-NG97-2018-dementia-assessment-management-support.pdf"
+    },
+    "question/mcq-1fc84a4bdb8e710663e8bccf/opening@fcf02800dd96b55d65faefecbc4b88fe4b69e375d840a0a7ab868ba8e1e3082b": {
+      "firstSix": "1.11.3 Be aware that carer interventions",
+      "locator": "PDF p. 34",
+      "sha256": "342b7076568b90b82e684accfa8d721ffc752ad369e0d923ffc6db6b6666eb9c",
+      "source": "guidelines/NICE-NG97-2018-dementia-assessment-management-support.pdf"
+    },
+    "question/mcq-1fc84a4bdb8e710663e8bccf/option/0@248dfccc1ee3104d1c8141f0a0e9936d5af6191305aa18afc103eea29997acfb": {
+      "firstSix": "education about dementia its symptoms and",
+      "locator": "PDF p. 33",
+      "sha256": "c0ce4a18d63fd7ee779b853b2ecc0b5d21377730bf9256a0f9b11d3577b4eecc",
+      "source": "guidelines/NICE-NG97-2018-dementia-assessment-management-support.pdf"
+    },
+    "question/mcq-1fc84a4bdb8e710663e8bccf/option/1@74978e38c936a624c8d550024ed171df4e818b670963e072506b50150497345a": {
+      "firstSix": "advice on planning enjoyable and meaningful",
+      "locator": "PDF p. 34",
+      "sha256": "1e04cb49cb4d399ae87aaf02881cc3dbc9cb5cfad9d3f557007ba7af17acced1",
+      "source": "guidelines/NICE-NG97-2018-dementia-assessment-management-support.pdf"
+    },
+    "question/mcq-1fc84a4bdb8e710663e8bccf/option/2@8b0475876aa8527f9635d76f63620d992f075ad9ad918c35ade0e6e5a4131565": {
+      "firstSix": "developing personalised strategies and building carer",
+      "locator": "PDF p. 33",
+      "sha256": "325c6a5c794a6dbe2c75e90bd6413cfddf33444688347a0516975e6a4706f3fa",
+      "source": "guidelines/NICE-NG97-2018-dementia-assessment-management-support.pdf"
+    },
+    "question/mcq-1fc84a4bdb8e710663e8bccf/option/3@9548ee8f10a6c4c1a0afc1709292ab0b7f9c612044518b7c753a27392d81feda": {
+      "firstSix": "Local support groups allow for caregivers",
+      "locator": "p. 915",
+      "sha256": "c86c9f5f4d14dc32cd900d8dc8afb7d04992ea98cc7088a756a78825da69730b",
+      "source": "Hazzard 8e"
+    },
+    "question/mcq-1fc84a4bdb8e710663e8bccf/trap@7254704eeb2fc7d68a18c741726a6c615dcf7c7ecc57c68a7031cc9840ece36a": {
+      "firstSix": "training to help them adapt their",
+      "locator": "PDF p. 33",
+      "sha256": "a58b32790868c56c043b22166432af2127ef88df29884d69bf7da3032fd9bcbe",
+      "source": "guidelines/NICE-NG97-2018-dementia-assessment-management-support.pdf"
+    },
+    "question/mcq-2b50ba11151bd22735b7abdf/opening@3f2b2ac5789afed96eef20e1b46a6b1805e91d0748190649534b3a2257e6048c": {
+      "firstSix": "BIMS scores range from 0 to",
+      "locator": "section: Examination",
+      "sha256": "c46f5e09776fb2d05c14fe7003ed7cdb4add1f86b8ec0f81dcbc45e9282472a6",
+      "source": "guidelines/PMC11772712-DETeCD-ADRD-clinical-assessment-instruments-2024-fulltext.xml"
+    },
+    "question/mcq-2b50ba11151bd22735b7abdf/opening@64e1421d7e8cb555fb96b7ae06059c40b53ecfdf26c43d62df37d197a976f91f": {
+      "firstSix": "BIMS Summary Score",
+      "locator": "PDF p. 6",
+      "sha256": "3a01d4e613a89df7b7478724854b87797aa45e7ddc8b1b9dc54b40df2cf432c7",
+      "source": "guidelines/IRF-PAI-2017-BIMS-assessment.pdf"
+    },
+    "question/mcq-2b50ba11151bd22735b7abdf/option/0@5943a78326ccc383cd9780c4781e28fb62a80f536e12d82e851b5cbda9687126": {
+      "firstSix": "Yes after cueing something to wear",
+      "locator": "PDF p. 6",
+      "sha256": "70a21cb557a26b6e4d0065555d2a55ded017014834e46f6ff3e3097a7cd66ae8",
+      "source": "guidelines/IRF-PAI-2017-BIMS-assessment.pdf"
+    },
+    "question/mcq-2b50ba11151bd22735b7abdf/option/1@b3854284df59d3407ba3011f641ca885c8b1aeeac53f4c513599aa008111307c": {
+      "firstSix": "Missed by 1 year 1",
+      "locator": "PDF p. 6",
+      "sha256": "e13281fdbf420259978d53d2971ebe7d0b088ec419ee3063fd121ff753836030",
+      "source": "guidelines/IRF-PAI-2017-BIMS-assessment.pdf"
+    },
+    "question/mcq-2b50ba11151bd22735b7abdf/option/2@1f66233b5388f754ee597fc105e224fb4e5d741c3548b783007e0bd30179785a": {
+      "firstSix": "BIMS scores range from 0 to",
+      "locator": "section: Examination",
+      "sha256": "c46f5e09776fb2d05c14fe7003ed7cdb4add1f86b8ec0f81dcbc45e9282472a6",
+      "source": "guidelines/PMC11772712-DETeCD-ADRD-clinical-assessment-instruments-2024-fulltext.xml"
+    },
+    "question/mcq-2b50ba11151bd22735b7abdf/option/3@a168145b48d91c6fdd7992496c35ccb4e32ab1930dd66783261101b5ddb82b3d": {
+      "firstSix": "Number of words repeated by patient",
+      "locator": "PDF p. 5",
+      "sha256": "256d707b4b1a2bd1e95136545cd4019af193ba7304f2913b6acb15441f85ae28",
+      "source": "guidelines/IRF-PAI-2017-BIMS-assessment.pdf"
+    },
+    "question/mcq-2b50ba11151bd22735b7abdf/trap@b998427408469c4883a9b5c52368511f3e3c38192241547ddb78a7ea5b7197f7": {
+      "firstSix": "Number of words repeated by patient",
+      "locator": "PDF p. 5",
+      "sha256": "256d707b4b1a2bd1e95136545cd4019af193ba7304f2913b6acb15441f85ae28",
+      "source": "guidelines/IRF-PAI-2017-BIMS-assessment.pdf"
+    },
+    "question/mcq-2f888ef2054b0a0fb5087ae3/opening@5baf722cd951ebcad17e9180870cce8423097b414fb33af26bda9acc24625d00": {
+      "firstSix": "Interruption of Treatment If dosing is",
+      "locator": "section: results[0].dosage_and_administration",
+      "sha256": "3a25ffba11c8e3471acab49afe525fb0394edbc1ca6cd1da7ac6908aae788525",
+      "source": "guidelines/FDA-label-Exelon-patch-rivastigmine-Novartis-2024-openFDA.json"
+    },
+    "question/mcq-2f888ef2054b0a0fb5087ae3/opening@772d48f85b0b6cb489a2cce10ea06a1da6a1d1989c41fa2d5bde13550b8d8f8a": {
+      "firstSix": "Dosing Modifications in Patients with Low",
+      "locator": "section: results[0].dosage_and_administration",
+      "sha256": "90da16c8734d430bdfe2dff54deff17ddd6b20aedd2fedaf9fe08358e4333b51",
+      "source": "guidelines/FDA-label-Exelon-patch-rivastigmine-Novartis-2024-openFDA.json"
+    },
+    "question/mcq-2f888ef2054b0a0fb5087ae3/option/0@3d0fd020e177be437ed98e4363ffd226e3fd6e8675297586e4dd2afc4fdce60e": {
+      "firstSix": "d Replace the EXELON PATCH with",
+      "locator": "section: results[0].dosage_and_administration",
+      "sha256": "0e0027695040d529d93f6b4cb887cf37d784c7f009c6d1833e8b87d9a822cb4a",
+      "source": "guidelines/FDA-label-Exelon-patch-rivastigmine-Novartis-2024-openFDA.json"
+    },
+    "question/mcq-2f888ef2054b0a0fb5087ae3/option/1@1355fd6f772b17f169c326af4c6f8c39c203498ba42778f1fa299185717ee0f3": {
+      "firstSix": "Interruption of Treatment If dosing is",
+      "locator": "section: results[0].dosage_and_administration",
+      "sha256": "3a25ffba11c8e3471acab49afe525fb0394edbc1ca6cd1da7ac6908aae788525",
+      "source": "guidelines/FDA-label-Exelon-patch-rivastigmine-Novartis-2024-openFDA.json"
+    },
+    "question/mcq-2f888ef2054b0a0fb5087ae3/option/2@3498c6dd7bcffa77e1cb71c0ea6287467c847a16ea462e47496fb1d8edaed644": {
+      "firstSix": "d Replace the EXELON PATCH with",
+      "locator": "section: results[0].dosage_and_administration",
+      "sha256": "0e0027695040d529d93f6b4cb887cf37d784c7f009c6d1833e8b87d9a822cb4a",
+      "source": "guidelines/FDA-label-Exelon-patch-rivastigmine-Novartis-2024-openFDA.json"
+    },
+    "question/mcq-2f888ef2054b0a0fb5087ae3/option/3@d8bdbc38c0c20d096fbaaff7dc6c2e8fc344dc8c70a72d2bf78f66b1ee996744": {
+      "firstSix": "Dosing Modifications in Patients with Low",
+      "locator": "section: results[0].dosage_and_administration",
+      "sha256": "90da16c8734d430bdfe2dff54deff17ddd6b20aedd2fedaf9fe08358e4333b51",
+      "source": "guidelines/FDA-label-Exelon-patch-rivastigmine-Novartis-2024-openFDA.json"
+    },
+    "question/mcq-2f888ef2054b0a0fb5087ae3/trap@1e8bec86aa33fdfc55d289cd1cca2465654ef7453f4c9c93ea7e22026b3b9b64": {
+      "firstSix": "d Replace the EXELON PATCH with",
+      "locator": "section: results[0].dosage_and_administration",
+      "sha256": "0e0027695040d529d93f6b4cb887cf37d784c7f009c6d1833e8b87d9a822cb4a",
+      "source": "guidelines/FDA-label-Exelon-patch-rivastigmine-Novartis-2024-openFDA.json"
+    },
+    "question/mcq-33298c600f96e10e8f1cebae/opening@25c4665e8f79cc922c2830ccf68990ce84ee9a7e692acd468592b5854d5a012d": {
+      "firstSix": "Level 0 0 to all items",
+      "locator": "section: Derivation of Dependence Level",
+      "sha256": "5f309713f6953fd250806ff60b76943ac83bf1f7899f4b7d00fc186ac7a4af02",
+      "source": "guidelines/PMC10363282-dementia-guidelines-tables-fulltext.html"
+    },
+    "question/mcq-33298c600f96e10e8f1cebae/opening@9fa370f659540538661cbe269e5d1cc720a02415c9ef84089ee8b0aa5ed6c361": {
+      "firstSix": "Items A and B are coded",
+      "locator": "section: 25. Dependence Scale",
+      "sha256": "7be088b27bd60180df413f16780a6f029b1926bdf349256980cbdb22e17bb736",
+      "source": "guidelines/PMC10363282-dementia-guidelines-tables-fulltext.html"
+    },
+    "question/mcq-33298c600f96e10e8f1cebae/option/0@3b824ea8d292ea6b39507aed021400a5f8668d19321bedddcc7150a0da57039b": {
+      "firstSix": "Level 0 0 to all items",
+      "locator": "section: Derivation of Dependence Level",
+      "sha256": "5f309713f6953fd250806ff60b76943ac83bf1f7899f4b7d00fc186ac7a4af02",
+      "source": "guidelines/PMC10363282-dementia-guidelines-tables-fulltext.html"
+    },
+    "question/mcq-33298c600f96e10e8f1cebae/option/1@a88cacc235d25725605a2fee6e71c8f1ba783225db75907b6580797fdcaafc03": {
+      "firstSix": "Level 0 0 to all items",
+      "locator": "section: Derivation of Dependence Level",
+      "sha256": "5f309713f6953fd250806ff60b76943ac83bf1f7899f4b7d00fc186ac7a4af02",
+      "source": "guidelines/PMC10363282-dementia-guidelines-tables-fulltext.html"
+    },
+    "question/mcq-33298c600f96e10e8f1cebae/option/2@9915f0a692c14f843be022dde2a4b2a5b349ea6e399fef0b454333c83b33e9e4": {
+      "firstSix": "Items A and B are coded",
+      "locator": "section: 25. Dependence Scale",
+      "sha256": "7be088b27bd60180df413f16780a6f029b1926bdf349256980cbdb22e17bb736",
+      "source": "guidelines/PMC10363282-dementia-guidelines-tables-fulltext.html"
+    },
+    "question/mcq-33298c600f96e10e8f1cebae/option/3@e41d398197c7bd1009e74e32f496306719cd6956aabc07a73c3d72378304b7ae": {
+      "firstSix": "Level 0 0 to all items",
+      "locator": "section: Derivation of Dependence Level",
+      "sha256": "5f309713f6953fd250806ff60b76943ac83bf1f7899f4b7d00fc186ac7a4af02",
+      "source": "guidelines/PMC10363282-dementia-guidelines-tables-fulltext.html"
+    },
+    "question/mcq-33298c600f96e10e8f1cebae/trap@5f13a9cc24e21b8d16e0adc59726be7323aff08276a84b649a2ec86bcad64d4d": {
+      "firstSix": "Level 0 0 to all items",
+      "locator": "section: Derivation of Dependence Level",
+      "sha256": "5f309713f6953fd250806ff60b76943ac83bf1f7899f4b7d00fc186ac7a4af02",
+      "source": "guidelines/PMC10363282-dementia-guidelines-tables-fulltext.html"
+    },
+    "question/mcq-4265869a0e4b87c1a6e40792/key-note@460c8ebac800c1ad3e12e2e5c30bafe3d8864344b8d93a15ac8d9bc6772ce976": {
+      "firstSix": "Overall the workgroup was somewhat confident",
+      "locator": "section: AUC FOR AMYLOID AND TAU PET CLINICAL SCENARIOS",
+      "sha256": "b040d56ef3e5d3aac6e61ee464f21b92702da495c63c3a01e77a3b5039cbb294",
+      "source": "guidelines/PMC11772739-PET-amyloid-tau-appropriate-use-2025-fulltext.xml"
+    },
+    "question/mcq-4265869a0e4b87c1a6e40792/key-note@ae2d843d91e61084068241a2870848f5969c794611731306f002367367c411b0": {
+      "firstSix": "Additionally amyloid PET and tau PET",
+      "locator": "p. 910",
+      "sha256": "bd11a9cc2270215e58bafdc3421738b1db1e8ffbcaa5619c246e35e1cfcfb622",
+      "source": "Hazzard 8e"
+    },
+    "question/mcq-4265869a0e4b87c1a6e40792/opening@75822b158ec306dac7e4b369e76341bfce4300de52c6eda4a20d65308293b63c": {
+      "firstSix": "Overall the workgroup was somewhat confident",
+      "locator": "section: AUC FOR AMYLOID AND TAU PET CLINICAL SCENARIOS",
+      "sha256": "b040d56ef3e5d3aac6e61ee464f21b92702da495c63c3a01e77a3b5039cbb294",
+      "source": "guidelines/PMC11772739-PET-amyloid-tau-appropriate-use-2025-fulltext.xml"
+    },
+    "question/mcq-4265869a0e4b87c1a6e40792/opening@94faf5663968b2f92d24430c90da92330222116e5a93d6c3daa035efc777709c": {
+      "firstSix": "17 20 Dementia Substantial cognitive impairment",
+      "locator": "section: The continuum of cognitively unimpaired, subjective cognitive decline, mild cognitive impairment, and dementia",
+      "sha256": "3c0322fd801c2ae1614534b1ea37b321925d1be16180f1057da3653db408f64c",
+      "source": "guidelines/PMC11772739-PET-amyloid-tau-appropriate-use-2025-fulltext.xml"
+    },
+    "question/mcq-4265869a0e4b87c1a6e40792/option/0@e6a66ca5522d9216f8430a16af82f76531d5c76cdd745b5169389575bdd2e735": {
+      "firstSix": "Although the workgroup did not discuss",
+      "locator": "section: AUC FOR AMYLOID AND TAU PET CLINICAL SCENARIOS",
+      "sha256": "b5296f96ea97fef6cf83cec9a516c5fb5b3464a7d652e481c42a485d8d9c77e2",
+      "source": "guidelines/PMC11772739-PET-amyloid-tau-appropriate-use-2025-fulltext.xml"
+    },
+    "question/mcq-4265869a0e4b87c1a6e40792/option/1@e4db255802fd7108a8f4e21722535f04e1b4ec8663deae57db3c638efaf45fb4": {
+      "firstSix": "Overall the workgroup was somewhat confident",
+      "locator": "section: AUC FOR AMYLOID AND TAU PET CLINICAL SCENARIOS",
+      "sha256": "b040d56ef3e5d3aac6e61ee464f21b92702da495c63c3a01e77a3b5039cbb294",
+      "source": "guidelines/PMC11772739-PET-amyloid-tau-appropriate-use-2025-fulltext.xml"
+    },
+    "question/mcq-4265869a0e4b87c1a6e40792/option/2@a8191d273a3c1df5744f5e98ca17f3a4bc8dad7c4e05b4ffbfe95140f36646b3": {
+      "firstSix": "Overall the workgroup concluded that tau",
+      "locator": "section: AUC FOR AMYLOID AND TAU PET CLINICAL SCENARIOS",
+      "sha256": "7bff4da9d46842c67f48f41fb5a650924e22147fa6526964c8408787ab1ce81e",
+      "source": "guidelines/PMC11772739-PET-amyloid-tau-appropriate-use-2025-fulltext.xml"
+    },
+    "question/mcq-4265869a0e4b87c1a6e40792/option/3@9f3c1e9491d879f451c9d2aa11d8a392ef09a7f336addb567ac48e49b9980282": {
+      "firstSix": "158 163 164 Overall from the",
+      "locator": "section: AUC FOR AMYLOID AND TAU PET CLINICAL SCENARIOS",
+      "sha256": "52b86ae99ec2e3fb9fe7b51ea23826a5555d2e7a99ea34f2d8ad94bb09d771de",
+      "source": "guidelines/PMC11772739-PET-amyloid-tau-appropriate-use-2025-fulltext.xml"
+    },
+    "question/mcq-4265869a0e4b87c1a6e40792/trap@d70b4fa37346cd9ad78db7cec2406c46badab11f7019094a03fa339caa437bcf": {
+      "firstSix": "Although the workgroup did not discuss",
+      "locator": "section: AUC FOR AMYLOID AND TAU PET CLINICAL SCENARIOS",
+      "sha256": "b5296f96ea97fef6cf83cec9a516c5fb5b3464a7d652e481c42a485d8d9c77e2",
+      "source": "guidelines/PMC11772739-PET-amyloid-tau-appropriate-use-2025-fulltext.xml"
+    },
+    "question/mcq-49ade5a487be7b8d9bb51b93/opening@350b30fa7b5331ce50672a7ba78bc52e9f0216bf486dc0c7d21362cb2d050c34": {
+      "firstSix": "If anticoagulation needs to be commenced",
+      "locator": "PDF p. 6",
+      "sha256": "333c0d0ad3d272184c5f6bd0b996858a3118b3221b344d40231f5e45bc84b7e2",
+      "source": "guidelines/EMA-Leqembi-product-information-2026.pdf"
+    },
+    "question/mcq-49ade5a487be7b8d9bb51b93/opening@edfbab3b5817a88ae6416cf21e368098f3d8ef86062d90a9d5d8c1ce6458f3bf": {
+      "firstSix": "Lecanemab can be reinstated if anticoagulation",
+      "locator": "PDF p. 6",
+      "sha256": "047a2278f10c7346c17159a7967adc5472e5428eb6f6676a2c8092fb085656e5",
+      "source": "guidelines/EMA-Leqembi-product-information-2026.pdf"
+    },
+    "question/mcq-49ade5a487be7b8d9bb51b93/option/0@651aef12624ac8b0aff43c96466cf3a215d2ef04725a4ced3b541e2fdc9d8f05": {
+      "firstSix": "If anticoagulation needs to be commenced",
+      "locator": "PDF p. 6",
+      "sha256": "333c0d0ad3d272184c5f6bd0b996858a3118b3221b344d40231f5e45bc84b7e2",
+      "source": "guidelines/EMA-Leqembi-product-information-2026.pdf"
+    },
+    "question/mcq-49ade5a487be7b8d9bb51b93/option/1@c811b83f3dd92fdb7e21bc3bfde9f894fac765a1074dd0e349a97e4094605ebb": {
+      "firstSix": "If anticoagulation needs to be commenced",
+      "locator": "PDF p. 6",
+      "sha256": "333c0d0ad3d272184c5f6bd0b996858a3118b3221b344d40231f5e45bc84b7e2",
+      "source": "guidelines/EMA-Leqembi-product-information-2026.pdf"
+    },
+    "question/mcq-49ade5a487be7b8d9bb51b93/option/2@a3ec983c03f9c8b827e3bbbb2ce794beb23656ca478276bf61cc5eb8ad72dddf": {
+      "firstSix": "Lecanemab can be reinstated if anticoagulation",
+      "locator": "PDF p. 6",
+      "sha256": "047a2278f10c7346c17159a7967adc5472e5428eb6f6676a2c8092fb085656e5",
+      "source": "guidelines/EMA-Leqembi-product-information-2026.pdf"
+    },
+    "question/mcq-49ade5a487be7b8d9bb51b93/option/3@8b0d9a69593abfac65bf15f5f602f80e9a524079c9756c4f506111d1ac32fcd6": {
+      "firstSix": "The use of concomitant aspirin and",
+      "locator": "PDF p. 6",
+      "sha256": "7c73ca09735b6296ef5b139c2d5d8b5919c3ed5b59c8758e2797d5bfcee14aed",
+      "source": "guidelines/EMA-Leqembi-product-information-2026.pdf"
+    },
+    "question/mcq-49ade5a487be7b8d9bb51b93/trap@32b2e5a5cd17a12dc1a1fdaf77c4fd79ea69ae077e146fa3096f04db85201d3c": {
+      "firstSix": "Lecanemab can be reinstated if anticoagulation",
+      "locator": "PDF p. 6",
+      "sha256": "047a2278f10c7346c17159a7967adc5472e5428eb6f6676a2c8092fb085656e5",
+      "source": "guidelines/EMA-Leqembi-product-information-2026.pdf"
+    },
+    "question/mcq-4c7a19716c92973b4f692bca/opening@550427ff3b7133dc7ba5906cbcb4d4848cf938e31473309ca883ed14a602eed2": {
+      "firstSix": "Final SBT Score Interpretation Item Errors",
+      "locator": "PDF p. 3",
+      "sha256": "1375f653731d1bc6a76683802cf1fbbdeb954eacb25da2cfb64cb2ae2ec4ba7f",
+      "source": "guidelines/Short-Blessed-Test-Washington-University.pdf"
+    },
+    "question/mcq-4c7a19716c92973b4f692bca/opening@92cad5f56ef547ab9786eb1d5572d00d86e045ccc24b2934daea900431506f83": {
+      "firstSix": "Final SBT Score Interpretation Item Errors",
+      "locator": "PDF p. 3",
+      "sha256": "1375f653731d1bc6a76683802cf1fbbdeb954eacb25da2cfb64cb2ae2ec4ba7f",
+      "source": "guidelines/Short-Blessed-Test-Washington-University.pdf"
+    },
+    "question/mcq-4c7a19716c92973b4f692bca/option/0@69a22a4b5931d2019d258ee1a9e1ccd6433a2d38f82fb684e21172effd7b9ed0": {
+      "firstSix": "This is scored as correct if",
+      "locator": "PDF p. 2",
+      "sha256": "8c21a47f9a79a3bb92d4d5ff41a6ef2401a8d2900994cdc9f21194770d01ca6a",
+      "source": "guidelines/Short-Blessed-Test-Washington-University.pdf"
+    },
+    "question/mcq-4c7a19716c92973b4f692bca/option/1@352fdc0df9b92df56d0714462352ab4283155b8d4ea12aecffdc2b6702c77eca": {
+      "firstSix": "Final SBT Score Interpretation Item Errors",
+      "locator": "PDF p. 3",
+      "sha256": "1375f653731d1bc6a76683802cf1fbbdeb954eacb25da2cfb64cb2ae2ec4ba7f",
+      "source": "guidelines/Short-Blessed-Test-Washington-University.pdf"
+    },
+    "question/mcq-4c7a19716c92973b4f692bca/option/2@486f8d20c7b1540afb07dbf97203746a66999237096d3f299d1f1593386447f1": {
+      "firstSix": "Final SBT Score Interpretation Item Errors",
+      "locator": "PDF p. 3",
+      "sha256": "1375f653731d1bc6a76683802cf1fbbdeb954eacb25da2cfb64cb2ae2ec4ba7f",
+      "source": "guidelines/Short-Blessed-Test-Washington-University.pdf"
+    },
+    "question/mcq-4c7a19716c92973b4f692bca/option/3@6fbdba89f8bfbee5b2a5c849b5bf00fa2e5734f4a45e301d877aa90d486aa66c": {
+      "firstSix": "Final SBT Score Interpretation Item Errors",
+      "locator": "PDF p. 3",
+      "sha256": "1375f653731d1bc6a76683802cf1fbbdeb954eacb25da2cfb64cb2ae2ec4ba7f",
+      "source": "guidelines/Short-Blessed-Test-Washington-University.pdf"
+    },
+    "question/mcq-4c7a19716c92973b4f692bca/trap@1f911c28aefd46c63f9be5f3487a77d357598e442f574ff7eccf434a3d6d3af5": {
+      "firstSix": "If the subject cannot recall the",
+      "locator": "PDF p. 2",
+      "sha256": "a78ef02196abac21c5db0fcf788c608ab1b34f959e853c712c554e21cb7b21ff",
+      "source": "guidelines/Short-Blessed-Test-Washington-University.pdf"
+    },
+    "question/mcq-4fc7f21e9aa32e3721a6e544/opening@8d6d6ad454e66c3435b359e369ca24c239970c2fb24309392e8b82ec17ac205f": {
+      "firstSix": "Obtain a recent within 6 months",
+      "locator": "PDF p. 3",
+      "sha256": "626cfa626dc4c02e0f699e7f0071772061cf89956a4ee6466f8a4f73c8e2d964",
+      "source": "guidelines/EMA-Leqembi-product-information-2026.pdf"
+    },
+    "question/mcq-4fc7f21e9aa32e3721a6e544/opening@e70c936b1403957205c8f8b6724c2574789ac9245105613a3912b2137568da1b": {
+      "firstSix": "Obtain an MRI prior to the",
+      "locator": "PDF p. 3",
+      "sha256": "d1ca571e9b543b515f4ce7c25067e19c3666ee801be28a98e7bbf6fdef47181c",
+      "source": "guidelines/EMA-Leqembi-product-information-2026.pdf"
+    },
+    "question/mcq-4fc7f21e9aa32e3721a6e544/option/0@33ade5fb8ed95d5f7699aa1e324e34cf3b3cb6c06df87df90a3ada33a9272237": {
+      "firstSix": "Obtain a recent within 6 months",
+      "locator": "PDF p. 3",
+      "sha256": "626cfa626dc4c02e0f699e7f0071772061cf89956a4ee6466f8a4f73c8e2d964",
+      "source": "guidelines/EMA-Leqembi-product-information-2026.pdf"
+    },
+    "question/mcq-4fc7f21e9aa32e3721a6e544/option/1@a7b2c60a975058158a9937658900983710985c0445863a138c5d23086cf4e7a0": {
+      "firstSix": "Obtain an MRI prior to the",
+      "locator": "PDF p. 3",
+      "sha256": "d1ca571e9b543b515f4ce7c25067e19c3666ee801be28a98e7bbf6fdef47181c",
+      "source": "guidelines/EMA-Leqembi-product-information-2026.pdf"
+    },
+    "question/mcq-4fc7f21e9aa32e3721a6e544/option/2@3ca870923cd9cd559e0ade1ecc1bc15b4a02efb057b75e38f179e543c484cb4d": {
+      "firstSix": "An MRI should be performed prior",
+      "locator": "PDF p. 3",
+      "sha256": "9ba50e52f82e996efdc097b0741b159a876e16dde324fd53f940024b20efe215",
+      "source": "guidelines/EMA-Kisunla-product-information-2026.pdf"
+    },
+    "question/mcq-4fc7f21e9aa32e3721a6e544/option/2@4065f4a7705cbcaafa6be06cbc023afa437bf73abc747e377864a481e0fd24ad": {
+      "firstSix": "Obtain an MRI prior to the",
+      "locator": "PDF p. 3",
+      "sha256": "d1ca571e9b543b515f4ce7c25067e19c3666ee801be28a98e7bbf6fdef47181c",
+      "source": "guidelines/EMA-Leqembi-product-information-2026.pdf"
+    },
+    "question/mcq-4fc7f21e9aa32e3721a6e544/option/3@e00154bbc2bbb5b64c5adfeb07d004f8f771d816113a6e801831ff787e10ba4c": {
+      "firstSix": "Obtain a recent within 6 months",
+      "locator": "PDF p. 3",
+      "sha256": "626cfa626dc4c02e0f699e7f0071772061cf89956a4ee6466f8a4f73c8e2d964",
+      "source": "guidelines/EMA-Leqembi-product-information-2026.pdf"
+    },
+    "question/mcq-4fc7f21e9aa32e3721a6e544/trap@63c1f6318f1ce0d74dc226dc5e1c57879427497e5744c879b590bb07f850bad9": {
+      "firstSix": "Obtain a recent within 6 months",
+      "locator": "PDF p. 3",
+      "sha256": "626cfa626dc4c02e0f699e7f0071772061cf89956a4ee6466f8a4f73c8e2d964",
+      "source": "guidelines/EMA-Leqembi-product-information-2026.pdf"
+    },
+    "question/mcq-51b128385ac3f69b01bb3229/key-note@4bc46b5841dd94f434a6cfeb734c8491c45a7d6ad2cb691573791bd64a251186": {
+      "firstSix": "Although the group did not specifically",
+      "locator": "section: AUC FOR AMYLOID AND TAU PET CLINICAL SCENARIOS",
+      "sha256": "630123e058a5fe4c27d39c56f6a69f0a80cc0ffadc4dc380b59e901f40529633",
+      "source": "guidelines/PMC11772739-PET-amyloid-tau-appropriate-use-2025-fulltext.xml"
+    },
+    "question/mcq-51b128385ac3f69b01bb3229/key-note@657c2f0308a101f7601fd4a39bdabcca3c29587c25e92ca3b173d99a4af05bb9": {
+      "firstSix": "Additionally amyloid PET and tau PET",
+      "locator": "p. 910",
+      "sha256": "bd11a9cc2270215e58bafdc3421738b1db1e8ffbcaa5619c246e35e1cfcfb622",
+      "source": "Hazzard 8e"
+    },
+    "question/mcq-51b128385ac3f69b01bb3229/opening@4751adfbbd93fc7b2fd60c1223b816e6333d01d96198689d4f10c1ca211315b4": {
+      "firstSix": "8 8.1Criteria for clinical scenariosThe following",
+      "locator": "section: AUC FOR AMYLOID AND TAU PET CLINICAL SCENARIOS",
+      "sha256": "e2178d184a0a4fac8f163b953a9308e911aa891aa180853b8cd0e4ce71b6ea1c",
+      "source": "guidelines/PMC11772739-PET-amyloid-tau-appropriate-use-2025-fulltext.xml"
+    },
+    "question/mcq-51b128385ac3f69b01bb3229/opening@d2c1d744e2b4eab17caeb0e26b8c010c7477c7f2b134017489bcf562608dcceb": {
+      "firstSix": "83 84 However in those patients",
+      "locator": "section: AUC FOR AMYLOID AND TAU PET CLINICAL SCENARIOS",
+      "sha256": "d92a8b4ebf2a70217f2bbaee94703c9db1b097ab55893ce895dfe6c93cff4e0c",
+      "source": "guidelines/PMC11772739-PET-amyloid-tau-appropriate-use-2025-fulltext.xml"
+    },
+    "question/mcq-51b128385ac3f69b01bb3229/option/0@8dce619638958ba4e83713fdde93e71aa5c762fe529b9f64fde31706c6e68cb5": {
+      "firstSix": "Disease severity and progression in patients",
+      "locator": "section: AUC FOR AMYLOID AND TAU PET CLINICAL SCENARIOS",
+      "sha256": "67c660b94ee0220a227cccdbb157afe5fc3aec7816da8a575a48b4d17dc7cdd8",
+      "source": "guidelines/PMC11772739-PET-amyloid-tau-appropriate-use-2025-fulltext.xml"
+    },
+    "question/mcq-51b128385ac3f69b01bb3229/option/1@4db414792dc46ce20e58a33803cbadae59d0be4875fb3e324a9307be085d5b62": {
+      "firstSix": "For example increased CSF P tau",
+      "locator": "section: AUC FOR AMYLOID AND TAU PET CLINICAL SCENARIOS",
+      "sha256": "92fdef4764cf907c683f064889e3eeacec4bc89bc222d8bcbf7a9cdcf068fce1",
+      "source": "guidelines/PMC11772739-PET-amyloid-tau-appropriate-use-2025-fulltext.xml"
+    },
+    "question/mcq-51b128385ac3f69b01bb3229/option/2@73a28f925009c369316e1454193c54984b0afcd0b847962381a31c2a28d134c6": {
+      "firstSix": "Overall from a relatively small number",
+      "locator": "section: AUC FOR AMYLOID AND TAU PET CLINICAL SCENARIOS",
+      "sha256": "5cda38edb27e10f0049c296818e320b606a0ce45d3c9b714872ca51976451329",
+      "source": "guidelines/PMC11772739-PET-amyloid-tau-appropriate-use-2025-fulltext.xml"
+    },
+    "question/mcq-51b128385ac3f69b01bb3229/option/3@a75286fed68f0b273fea46a86f33e920a2d51c2a3c292b7bec4ace24c7f2c398": {
+      "firstSix": "Although the group did not specifically",
+      "locator": "section: AUC FOR AMYLOID AND TAU PET CLINICAL SCENARIOS",
+      "sha256": "630123e058a5fe4c27d39c56f6a69f0a80cc0ffadc4dc380b59e901f40529633",
+      "source": "guidelines/PMC11772739-PET-amyloid-tau-appropriate-use-2025-fulltext.xml"
+    },
+    "question/mcq-51b128385ac3f69b01bb3229/trap@762608f24d3e7e15988545759481b406c18a290d3260b8daa0edd93d65c51bd3": {
+      "firstSix": "For example increased CSF P tau",
+      "locator": "section: AUC FOR AMYLOID AND TAU PET CLINICAL SCENARIOS",
+      "sha256": "92fdef4764cf907c683f064889e3eeacec4bc89bc222d8bcbf7a9cdcf068fce1",
+      "source": "guidelines/PMC11772739-PET-amyloid-tau-appropriate-use-2025-fulltext.xml"
+    },
+    "question/mcq-59272afa45014d2306ac16e0/opening@7e8af2ff986526e33268409d4dc93f1761d8a78dcba222c43b7d10cb607d9e6b": {
+      "firstSix": "In case of asymptomatic moderate ARIA",
+      "locator": "PDF p. 4",
+      "sha256": "0c04be5a742d17e5405783c93c47a2200c8418056b78a2a74e415b8cd2f7db7f",
+      "source": "guidelines/EMA-Kisunla-product-information-2026.pdf"
+    },
+    "question/mcq-59272afa45014d2306ac16e0/opening@a4f31f9228579758f111a3b5c45446f6c9262a1e9bfa1dd5190d58168484a3f6": {
+      "firstSix": "In case of asymptomatic moderate ARIA",
+      "locator": "PDF p. 4",
+      "sha256": "0c04be5a742d17e5405783c93c47a2200c8418056b78a2a74e415b8cd2f7db7f",
+      "source": "guidelines/EMA-Kisunla-product-information-2026.pdf"
+    },
+    "question/mcq-59272afa45014d2306ac16e0/option/0@525f1935f135b59b7ddd681d16e8089838a661f7450f0f55dc49645237711094": {
+      "firstSix": "In case of asymptomatic moderate ARIA",
+      "locator": "PDF p. 4",
+      "sha256": "0c04be5a742d17e5405783c93c47a2200c8418056b78a2a74e415b8cd2f7db7f",
+      "source": "guidelines/EMA-Kisunla-product-information-2026.pdf"
+    },
+    "question/mcq-59272afa45014d2306ac16e0/option/1@96a6f52ca1d3717b5e62cb76abf0009d951387ab997c170ac6b5a9e514d2c80a": {
+      "firstSix": "FLAIR hyperintensity 10 cm with associated",
+      "locator": "PDF p. 6",
+      "sha256": "1e3110330353cc0628f8baeefc02d14a59378b274d69eb9f247741c45191cc65",
+      "source": "guidelines/EMA-Kisunla-product-information-2026.pdf"
+    },
+    "question/mcq-59272afa45014d2306ac16e0/option/2@a9f23f8fdca8bcc4742fda78fe6f7720de11d2d011250564887a794efa97c537": {
+      "firstSix": "A follow-up MRI to assess for",
+      "locator": "PDF p. 4",
+      "sha256": "eb7287a0e037275cc3ad718ea7e38460d4d8aa2ac57ca8b6b5a6019fe9da93ed",
+      "source": "guidelines/EMA-Kisunla-product-information-2026.pdf"
+    },
+    "question/mcq-59272afa45014d2306ac16e0/option/3@ee042da98850cf3544e8e51e3cf0fd41d3e2a59f37f1faca18ad66b73de14e8f": {
+      "firstSix": "In case of asymptomatic moderate ARIA",
+      "locator": "PDF p. 4",
+      "sha256": "0c04be5a742d17e5405783c93c47a2200c8418056b78a2a74e415b8cd2f7db7f",
+      "source": "guidelines/EMA-Kisunla-product-information-2026.pdf"
+    },
+    "question/mcq-59272afa45014d2306ac16e0/trap@50d2fc4588dabc7e943794efda538fbeeca76458900c5d42b06d32e8acd7fbaa": {
+      "firstSix": "In case of asymptomatic moderate ARIA",
+      "locator": "PDF p. 4",
+      "sha256": "0c04be5a742d17e5405783c93c47a2200c8418056b78a2a74e415b8cd2f7db7f",
+      "source": "guidelines/EMA-Kisunla-product-information-2026.pdf"
+    },
+    "question/mcq-6331114cf491ca2d1b94f2f7/key-note@0c83c5be6165cb3f18751de474899a8e44c849c62e2677c51c39c5f62930abe9": {
+      "firstSix": "Therefore tau PET was considered by",
+      "locator": "section: AUC FOR AMYLOID AND TAU PET CLINICAL SCENARIOS",
+      "sha256": "7d98a018983992f2daf9cd7adad3998fbd746983d6010281d37a3fb32d76c2ba",
+      "source": "guidelines/PMC11772739-PET-amyloid-tau-appropriate-use-2025-fulltext.xml"
+    },
+    "question/mcq-6331114cf491ca2d1b94f2f7/key-note@3763b82c40e301414d9949f53133799ce5ab7edc6fa74943dddf4d083dde13e1": {
+      "firstSix": "Tau PET imaging is a novel",
+      "locator": "p. 906",
+      "sha256": "fd2b5ae9cb21a612cde4f27f1ec98dd947f14127f74e5a68acf7449e6b60fe84",
+      "source": "Hazzard 8e"
+    },
+    "question/mcq-6331114cf491ca2d1b94f2f7/opening@e3e48715f270d133e9dae079af3a19bfedeb84ba4aae955fb42dfdb6001f5dc5": {
+      "firstSix": "Therefore tau PET was considered by",
+      "locator": "section: AUC FOR AMYLOID AND TAU PET CLINICAL SCENARIOS",
+      "sha256": "7d98a018983992f2daf9cd7adad3998fbd746983d6010281d37a3fb32d76c2ba",
+      "source": "guidelines/PMC11772739-PET-amyloid-tau-appropriate-use-2025-fulltext.xml"
+    },
+    "question/mcq-6331114cf491ca2d1b94f2f7/option/0@9ea2db08ca43119de88cc05bb2a12bf661d42cfd264f93216961e9c1d69376d5": {
+      "firstSix": "Therefore tau PET was considered by",
+      "locator": "section: AUC FOR AMYLOID AND TAU PET CLINICAL SCENARIOS",
+      "sha256": "7d98a018983992f2daf9cd7adad3998fbd746983d6010281d37a3fb32d76c2ba",
+      "source": "guidelines/PMC11772739-PET-amyloid-tau-appropriate-use-2025-fulltext.xml"
+    },
+    "question/mcq-6331114cf491ca2d1b94f2f7/option/1@20fb5ad9f20dcb9e9384fed1ac2d2277e4bbd6c15c07c5966044fb7998e81df3": {
+      "firstSix": "158 163 164 Overall from the",
+      "locator": "section: AUC FOR AMYLOID AND TAU PET CLINICAL SCENARIOS",
+      "sha256": "52b86ae99ec2e3fb9fe7b51ea23826a5555d2e7a99ea34f2d8ad94bb09d771de",
+      "source": "guidelines/PMC11772739-PET-amyloid-tau-appropriate-use-2025-fulltext.xml"
+    },
+    "question/mcq-6331114cf491ca2d1b94f2f7/option/2@40ae2465f72257cbee4374ba9793a1d76f6a3a32a5d3bf3a25939b1dc12e9d2f": {
+      "firstSix": "Therefore tau PET was considered by",
+      "locator": "section: AUC FOR AMYLOID AND TAU PET CLINICAL SCENARIOS",
+      "sha256": "a8cfe1f9c73fd0d58c4f788f2c564b7d5579a18d5200cc7671a29cea2a5b0481",
+      "source": "guidelines/PMC11772739-PET-amyloid-tau-appropriate-use-2025-fulltext.xml"
+    },
+    "question/mcq-6331114cf491ca2d1b94f2f7/option/3@1a30b6f7679704992817f7543c187aa4cec7f46a477b951ef6b6fd0dff0de694": {
+      "firstSix": "Overall the workgroup concluded that tau",
+      "locator": "section: AUC FOR AMYLOID AND TAU PET CLINICAL SCENARIOS",
+      "sha256": "7bff4da9d46842c67f48f41fb5a650924e22147fa6526964c8408787ab1ce81e",
+      "source": "guidelines/PMC11772739-PET-amyloid-tau-appropriate-use-2025-fulltext.xml"
+    },
+    "question/mcq-6331114cf491ca2d1b94f2f7/option/3@56f57c74af9814a6fe54f25700365651f7debcc6fbd4729833d664d97b0a4473": {
+      "firstSix": "Disease severity and progression in patients",
+      "locator": "section: AUC FOR AMYLOID AND TAU PET CLINICAL SCENARIOS",
+      "sha256": "67c660b94ee0220a227cccdbb157afe5fc3aec7816da8a575a48b4d17dc7cdd8",
+      "source": "guidelines/PMC11772739-PET-amyloid-tau-appropriate-use-2025-fulltext.xml"
+    },
+    "question/mcq-6331114cf491ca2d1b94f2f7/trap@d71e5623a573e1058db86495e9c432f2c06aa90ac31cf7bd3c424463aa6d0b22": {
+      "firstSix": "Disease severity and progression in patients",
+      "locator": "section: AUC FOR AMYLOID AND TAU PET CLINICAL SCENARIOS",
+      "sha256": "67c660b94ee0220a227cccdbb157afe5fc3aec7816da8a575a48b4d17dc7cdd8",
+      "source": "guidelines/PMC11772739-PET-amyloid-tau-appropriate-use-2025-fulltext.xml"
+    },
+    "question/mcq-6ef717a88d47ab2f6479551e/opening@4015e20a1bce5686f6f38d7ee2f468d0e584c9b702a7353bb40c998c3f54d75e": {
+      "firstSix": "An objective cognitive assessment either a",
+      "locator": "p. 895",
+      "sha256": "0e265e6c1cf9bb8a01d32a561743d8844708d9b13f87111437ba79581c7e7633",
+      "source": "Hazzard 8e"
+    },
+    "question/mcq-6ef717a88d47ab2f6479551e/opening@938709911823ea0db13bcd09034baccca440bc2552b083ec4ec5efaa4303a146": {
+      "firstSix": "Evidence of significant cognitive decline from",
+      "locator": "section: Major Neurocognitive Disorder",
+      "sha256": "bf99a39593ce2e2ecac909a18ed40cf3ed3c5648443b644cec2d176e3c6500d8",
+      "source": "guidelines/PMC10363282-dementia-guidelines-tables-fulltext.html"
+    },
+    "question/mcq-6ef717a88d47ab2f6479551e/option/0@eb9913f78e750eb89ff24da9b63a2f7b7e15bb1f7a18bdddaaf7a362600c346d": {
+      "firstSix": "The cognitive deficits interfere with independence",
+      "locator": "section: Major Neurocognitive Disorder",
+      "sha256": "08bb248afb237b2cdcf084244528e383ca5e71173fa87d86b061872156577241",
+      "source": "guidelines/PMC10363282-dementia-guidelines-tables-fulltext.html"
+    },
+    "question/mcq-6ef717a88d47ab2f6479551e/option/1@44b20cee33f8e211f7803cda946e784cfb9f3d3a41449f01457241a878ae4a8d": {
+      "firstSix": "Impaired reasoning judgment and handling of",
+      "locator": "p. 895",
+      "sha256": "dcad8d2eb32b66c962aa36975bfe167277e740b876a4bd5b86be1af81079d7ca",
+      "source": "Hazzard 8e"
+    },
+    "question/mcq-6ef717a88d47ab2f6479551e/option/1@71c4ab9547ef034118f3b38bf891d451ae7b43a37cdfd71199a8ecb8b858289e": {
+      "firstSix": "An objective cognitive assessment either a",
+      "locator": "p. 895",
+      "sha256": "0e265e6c1cf9bb8a01d32a561743d8844708d9b13f87111437ba79581c7e7633",
+      "source": "Hazzard 8e"
+    },
+    "question/mcq-6ef717a88d47ab2f6479551e/option/2@38422803ad603f0afc21e025888735fb62051f4f85557e26559feb194e8ffe20": {
+      "firstSix": "An objective cognitive assessment either a",
+      "locator": "p. 895",
+      "sha256": "0e265e6c1cf9bb8a01d32a561743d8844708d9b13f87111437ba79581c7e7633",
+      "source": "Hazzard 8e"
+    },
+    "question/mcq-6ef717a88d47ab2f6479551e/option/3@70009e280b68a9dc3b2e9118a789cb74043cdef878856c162a9f6c313f37829e": {
+      "firstSix": "The cognitive deficits do not interfere",
+      "locator": "section: Mild Neurocognitive Disorder",
+      "sha256": "3dd96be5ba22f8a6567f268fecb0c7196ea4c3a6fd69b841a06cfc7a90d6f58c",
+      "source": "guidelines/PMC10363282-dementia-guidelines-tables-fulltext.html"
+    },
+    "question/mcq-6ef717a88d47ab2f6479551e/trap@876f67b083aee70aa16f6829b2d5cc34af443b9c23eadc664fc221ed44714e33": {
+      "firstSix": "An objective cognitive assessment either a",
+      "locator": "p. 895",
+      "sha256": "0e265e6c1cf9bb8a01d32a561743d8844708d9b13f87111437ba79581c7e7633",
+      "source": "Hazzard 8e"
+    },
+    "question/mcq-7b32f92dbfd71597681c7561/opening@2736cf18be1a4523251196a54b0a7f52cdb375b3681999c966b7c8e119f8c080": {
+      "firstSix": "The CDR Sum of Boxes measure",
+      "locator": "section: The impact of cognitive or behavioral symptoms on IADLs and ADLs",
+      "sha256": "0053f0f9fc5bc4dbb023381469fdeddb93a9500ffacaa8244b874949e7f57739",
+      "source": "guidelines/PMC11772712-DETeCD-ADRD-clinical-assessment-instruments-2024-fulltext.xml"
+    },
+    "question/mcq-7b32f92dbfd71597681c7561/opening@f6279f1689d83d650be15c84dd0486127e0b1d51761d19c365dcbe61d0fccc3e": {
+      "firstSix": "Impairment None 0 Questionable 0.5 Mild",
+      "locator": "section: 22. Clinical Dementia Rating Scale Interview",
+      "sha256": "51220ba2f66c9a751b0eddc50a20336332cc1aaf28d9e3d49fdacc7d0e771c5f",
+      "source": "guidelines/PMC10363282-dementia-guidelines-tables-fulltext.html"
+    },
+    "question/mcq-7b32f92dbfd71597681c7561/option/0@450c88189223982fce236d7990e7d7a07d5d14eea8923f6e47747cbc01ff27ef": {
+      "firstSix": "Mark in only one box for",
+      "locator": "section: CDR® Scoring Rules",
+      "sha256": "235402af5fc80605bee15c8e43f39c42c5735c8f0dec814233a15b2b548ac358",
+      "source": "guidelines/Knight-ADRC-CDR-scoring-rules.html"
+    },
+    "question/mcq-7b32f92dbfd71597681c7561/option/1@ad63feadd476d388062936d899acf3d499a2b5f8974137ea28b074fa9e881360": {
+      "firstSix": "Impairment None 0 Questionable 0.5 Mild",
+      "locator": "section: 22. Clinical Dementia Rating Scale Interview",
+      "sha256": "51220ba2f66c9a751b0eddc50a20336332cc1aaf28d9e3d49fdacc7d0e771c5f",
+      "source": "guidelines/PMC10363282-dementia-guidelines-tables-fulltext.html"
+    },
+    "question/mcq-7b32f92dbfd71597681c7561/option/2@97d4c98d613cc4a4c5c16baa582b224407a68baeedbd58a1dec113acc6056cb8": {
+      "firstSix": "Impairment None 0 Questionable 0.5 Mild",
+      "locator": "section: 22. Clinical Dementia Rating Scale Interview",
+      "sha256": "51220ba2f66c9a751b0eddc50a20336332cc1aaf28d9e3d49fdacc7d0e771c5f",
+      "source": "guidelines/PMC10363282-dementia-guidelines-tables-fulltext.html"
+    },
+    "question/mcq-7b32f92dbfd71597681c7561/option/3@c84ddbb7ffe2b3b011fc25874ae8843998bc82f28e8dbf509cede292f6937c64": {
+      "firstSix": "Impairment None 0 Questionable 0.5 Mild",
+      "locator": "section: 22. Clinical Dementia Rating Scale Interview",
+      "sha256": "51220ba2f66c9a751b0eddc50a20336332cc1aaf28d9e3d49fdacc7d0e771c5f",
+      "source": "guidelines/PMC10363282-dementia-guidelines-tables-fulltext.html"
+    },
+    "question/mcq-7b32f92dbfd71597681c7561/trap@ff5e95a10564973dd01a58ed8c3a70577f1b981810887427d7bc6c76c18e772e": {
+      "firstSix": "Mark in only one box for",
+      "locator": "section: CDR® Scoring Rules",
+      "sha256": "235402af5fc80605bee15c8e43f39c42c5735c8f0dec814233a15b2b548ac358",
+      "source": "guidelines/Knight-ADRC-CDR-scoring-rules.html"
+    },
+    "question/mcq-86cbaa4ed93db4309043f2fd/opening@ee46daa8739db2ba4acce35a552e3ca7c329d7521b99f8eba069b4388b8712a0": {
+      "firstSix": "In case of asymptomatic moderate ARIA",
+      "locator": "PDF p. 4",
+      "sha256": "0c04be5a742d17e5405783c93c47a2200c8418056b78a2a74e415b8cd2f7db7f",
+      "source": "guidelines/EMA-Kisunla-product-information-2026.pdf"
+    },
+    "question/mcq-86cbaa4ed93db4309043f2fd/opening@fe57c822255cc5760df22abe7872592d8429f5bb7624568b5dc64ef37746e2b6": {
+      "firstSix": "ARIA-H microhaemorrhage 4 new incident microhaemorrhages",
+      "locator": "PDF p. 6",
+      "sha256": "4413dbc112ac9450aae7e088d2d23db11e2bfaad65e64d294462e3e1faa3e869",
+      "source": "guidelines/EMA-Kisunla-product-information-2026.pdf"
+    },
+    "question/mcq-86cbaa4ed93db4309043f2fd/option/0@62de1925acf1d4453a16b2a5325c8b969b7caaeae813088c7f077a552e2b25ff": {
+      "firstSix": "ARIA-H microhaemorrhage 4 new incident microhaemorrhages",
+      "locator": "PDF p. 6",
+      "sha256": "4413dbc112ac9450aae7e088d2d23db11e2bfaad65e64d294462e3e1faa3e869",
+      "source": "guidelines/EMA-Kisunla-product-information-2026.pdf"
+    },
+    "question/mcq-86cbaa4ed93db4309043f2fd/option/1@83b95f9654c8ef50a534b42e3b50db6edf391e23a989f198abe1863153749089": {
+      "firstSix": "ARIA-H microhaemorrhage 4 new incident microhaemorrhages",
+      "locator": "PDF p. 6",
+      "sha256": "4413dbc112ac9450aae7e088d2d23db11e2bfaad65e64d294462e3e1faa3e869",
+      "source": "guidelines/EMA-Kisunla-product-information-2026.pdf"
+    },
+    "question/mcq-86cbaa4ed93db4309043f2fd/option/2@0e7a4f3c2af402d39d1b0f65abfe7d93d6bee512dd8ea60ab8dac453c65ad79c": {
+      "firstSix": "ARIA-H microhaemorrhage 4 new incident microhaemorrhages",
+      "locator": "PDF p. 6",
+      "sha256": "4413dbc112ac9450aae7e088d2d23db11e2bfaad65e64d294462e3e1faa3e869",
+      "source": "guidelines/EMA-Kisunla-product-information-2026.pdf"
+    },
+    "question/mcq-86cbaa4ed93db4309043f2fd/option/3@6f08f32c1f1382b1d1ec61d6dd037fada733ffeee430231f2ed1c103a8b0be30": {
+      "firstSix": "Table 1 Dosing recommendations for patients",
+      "locator": "PDF p. 3",
+      "sha256": "3421665267d9e12bcb7602bd331a2d5908f913f3ff0e8c2b63ccb2d3ebf88d20",
+      "source": "guidelines/EMA-Kisunla-product-information-2026.pdf"
+    },
+    "question/mcq-86cbaa4ed93db4309043f2fd/trap@faaa967897ee1d084636d4bbc8ee7842f1a3e8a3f043118edfce1e6c259d9d9f": {
+      "firstSix": "ARIA-H microhaemorrhage 4 new incident microhaemorrhages",
+      "locator": "PDF p. 6",
+      "sha256": "4413dbc112ac9450aae7e088d2d23db11e2bfaad65e64d294462e3e1faa3e869",
+      "source": "guidelines/EMA-Kisunla-product-information-2026.pdf"
+    },
+    "question/mcq-897aa8a85a9edc6ca329417b/opening@86666aa0f95977d567e22874745efae0d6a6f1198c3de54837d4f5ae7d2a3952": {
+      "firstSix": "Impairment None 0 Questionable 0.5 Mild",
+      "locator": "section: 22. Clinical Dementia Rating Scale Interview",
+      "sha256": "51220ba2f66c9a751b0eddc50a20336332cc1aaf28d9e3d49fdacc7d0e771c5f",
+      "source": "guidelines/PMC10363282-dementia-guidelines-tables-fulltext.html"
+    },
+    "question/mcq-897aa8a85a9edc6ca329417b/opening@e280a7d162c3995faba517ac60036fc013076e3785f6f09518933758886fa4a1": {
+      "firstSix": "When three secondary categories are scored",
+      "locator": "section: CDR® Scoring Rules",
+      "sha256": "6f20fd1683f91d4db7406bd8de5ff8a6065796780cfa265cf409e1173809a2cf",
+      "source": "guidelines/Knight-ADRC-CDR-scoring-rules.html"
+    },
+    "question/mcq-897aa8a85a9edc6ca329417b/option/0@d1c6b3dbfe83afba4ff097454a1754cd5d15196802f51f462b074d014b4ac26f": {
+      "firstSix": "When three secondary categories are scored",
+      "locator": "section: CDR® Scoring Rules",
+      "sha256": "6f20fd1683f91d4db7406bd8de5ff8a6065796780cfa265cf409e1173809a2cf",
+      "source": "guidelines/Knight-ADRC-CDR-scoring-rules.html"
+    },
+    "question/mcq-897aa8a85a9edc6ca329417b/option/1@0641b7ebb39c728bec4ed0c6a78d28c991ac9362b8124fdf146f5a1c4919a852": {
+      "firstSix": "If M 0.5 CDR cannot be",
+      "locator": "section: CDR® Scoring Rules",
+      "sha256": "e6139a7a8fa00fef5ffacf0c46b9aebeb925937914b9408b376df12dd19b69c1",
+      "source": "guidelines/Knight-ADRC-CDR-scoring-rules.html"
+    },
+    "question/mcq-897aa8a85a9edc6ca329417b/option/2@6fb0a6356a68d9d783ab7dd9ec7f1a25595aaba40906c79e9b1a6a475232845b": {
+      "firstSix": "If M 0.5 CDR cannot be",
+      "locator": "section: CDR® Scoring Rules",
+      "sha256": "e6139a7a8fa00fef5ffacf0c46b9aebeb925937914b9408b376df12dd19b69c1",
+      "source": "guidelines/Knight-ADRC-CDR-scoring-rules.html"
+    },
+    "question/mcq-897aa8a85a9edc6ca329417b/option/3@0163b6577a970f152dd9b818bf6607335a307147edbe8804eb3f410112fe7103": {
+      "firstSix": "When three secondary categories are scored",
+      "locator": "section: CDR® Scoring Rules",
+      "sha256": "6f20fd1683f91d4db7406bd8de5ff8a6065796780cfa265cf409e1173809a2cf",
+      "source": "guidelines/Knight-ADRC-CDR-scoring-rules.html"
+    },
+    "question/mcq-897aa8a85a9edc6ca329417b/trap@18d845c64cbbe2f3520e195bee1f5baf0ea7ad02890deeabf04ef38c34307003": {
+      "firstSix": "Impairment None 0 Questionable 0.5 Mild",
+      "locator": "section: 22. Clinical Dementia Rating Scale Interview",
+      "sha256": "51220ba2f66c9a751b0eddc50a20336332cc1aaf28d9e3d49fdacc7d0e771c5f",
+      "source": "guidelines/PMC10363282-dementia-guidelines-tables-fulltext.html"
+    },
+    "question/mcq-8a2759e27b8504dd997ebc9a/opening@8da3cb3a9b20f475e9a4dddc890c7fa0bbc95de35a2a512a4f24639cf4e136c7": {
+      "firstSix": "Remembering test instructions Frequency that patient",
+      "locator": "section: ADAS-cog Items.",
+      "sha256": "7c989b9c57a3501081bcd4220516cae698d1d0088f3fb33c48cdfebf937bab14",
+      "source": "guidelines/PMC10363282-dementia-guidelines-tables-fulltext.html"
+    },
+    "question/mcq-8a2759e27b8504dd997ebc9a/opening@fd54c47a274ac2336feb30de790ab440403e3c87bd1acfe628a583849b31c86a": {
+      "firstSix": "Remembering test instructions Frequency that patient",
+      "locator": "section: ADAS-cog Items.",
+      "sha256": "7c989b9c57a3501081bcd4220516cae698d1d0088f3fb33c48cdfebf937bab14",
+      "source": "guidelines/PMC10363282-dementia-guidelines-tables-fulltext.html"
+    },
+    "question/mcq-8a2759e27b8504dd997ebc9a/option/0@4268dfd472040a4909da122436dd447367713c745241b07382c195d6210d5c8e": {
+      "firstSix": "Word recognition Patient is shown 12",
+      "locator": "section: ADAS-cog Items.",
+      "sha256": "a73c37f9dd146863849db0f722eb86337d3e1cac70bdf4a7389a3ea7131154d2",
+      "source": "guidelines/PMC10363282-dementia-guidelines-tables-fulltext.html"
+    },
+    "question/mcq-8a2759e27b8504dd997ebc9a/option/1@9f4d096318365087463f09ed4ae82584d6f041ca60406ec5ff2cae9b221c00f3": {
+      "firstSix": "Remembering test instructions Frequency that patient",
+      "locator": "section: ADAS-cog Items.",
+      "sha256": "7c989b9c57a3501081bcd4220516cae698d1d0088f3fb33c48cdfebf937bab14",
+      "source": "guidelines/PMC10363282-dementia-guidelines-tables-fulltext.html"
+    },
+    "question/mcq-8a2759e27b8504dd997ebc9a/option/2@fb394699052c2832f0c1f09a105d44c5d4b6633e3f4d7dbbd5d6082d2704bb4d": {
+      "firstSix": "Test Items Word recall task 10-item",
+      "locator": "section: ADAS-cog Items.",
+      "sha256": "5f11e9e9d22ad322118d8f346d031ba919534f4e632294c1305d30c465e2bc6b",
+      "source": "guidelines/PMC10363282-dementia-guidelines-tables-fulltext.html"
+    },
+    "question/mcq-8a2759e27b8504dd997ebc9a/option/3@b262b8c4181157c5c6964967c2c1147515edc49c22bf78072dd38d519d37865f": {
+      "firstSix": "Comprehension 5-point rating of patient's ability",
+      "locator": "section: ADAS-cog Items.",
+      "sha256": "3d23fe872ff99fcd9f5d6188ece042622bec7f9ed544751a7c8bbde882482b80",
+      "source": "guidelines/PMC10363282-dementia-guidelines-tables-fulltext.html"
+    },
+    "question/mcq-8a2759e27b8504dd997ebc9a/trap@a3d653fa35cb2b6771799c7eba716bc97f68cd478d5a7e818219f38c75a20060": {
+      "firstSix": "Remembering test instructions Frequency that patient",
+      "locator": "section: ADAS-cog Items.",
+      "sha256": "7c989b9c57a3501081bcd4220516cae698d1d0088f3fb33c48cdfebf937bab14",
+      "source": "guidelines/PMC10363282-dementia-guidelines-tables-fulltext.html"
+    },
+    "question/mcq-8a5c84ea858a449d8ec7bf6c/opening@a2bad8a757822780d719d045aae3521d2104876e99093792129386d77f0bc438": {
+      "firstSix": "1.8.4 For people living with dementia",
+      "locator": "PDF p. 30",
+      "sha256": "7bd5ffaaf112f923a35ee60392ef30477767b7e077b5273b7908e89ec7059174",
+      "source": "guidelines/NICE-NG97-2018-dementia-assessment-management-support.pdf"
+    },
+    "question/mcq-8a5c84ea858a449d8ec7bf6c/opening@cf7edfd22d8f43f0ebc7e8b9eb77918a8c02961809eb13159ae44fc3a27ab2ab": {
+      "firstSix": "alongside self-reported pain and standard clinical",
+      "locator": "PDF p. 30",
+      "sha256": "6eb03761726d0d7699a994b419a27878afe20de1321f3142964735bb5303f306",
+      "source": "guidelines/NICE-NG97-2018-dementia-assessment-management-support.pdf"
+    },
+    "question/mcq-8a5c84ea858a449d8ec7bf6c/option/0@02493804347b964b0c67795d784068d1056b12c7f176dca4e92e692ba82b98c0": {
+      "firstSix": "after any pain management intervention",
+      "locator": "PDF p. 30",
+      "sha256": "de8f26f6fa69d9077893f8bfe0fabcdaa907ea4dcbfccc0bc88fa2b07aa04c1e",
+      "source": "guidelines/NICE-NG97-2018-dementia-assessment-management-support.pdf"
+    },
+    "question/mcq-8a5c84ea858a449d8ec7bf6c/option/0@b2db0e7ae41339902a4106c301d07dbf9dfd2c740dff989c41bde71b198db1e2": {
+      "firstSix": "1.8.4 For people living with dementia",
+      "locator": "PDF p. 30",
+      "sha256": "7bd5ffaaf112f923a35ee60392ef30477767b7e077b5273b7908e89ec7059174",
+      "source": "guidelines/NICE-NG97-2018-dementia-assessment-management-support.pdf"
+    },
+    "question/mcq-8a5c84ea858a449d8ec7bf6c/option/1@4f633d462841c426cf84193caea0d2f01277e7fcd3350b3a7109f96b9ec5aa7c": {
+      "firstSix": "An AD patient with significant chronic",
+      "locator": "p. 916",
+      "sha256": "fbbe34d198755590a2ce07cb155fd0739d3fc6044da1b70e3c512813aa2e2dad",
+      "source": "Hazzard 8e"
+    },
+    "question/mcq-8a5c84ea858a449d8ec7bf6c/option/2@19d8ac37379d03a98b7d07ed856f3a3efeb7a29bac03d591e6d7d2e5223742cd": {
+      "firstSix": "alongside self-reported pain and standard clinical",
+      "locator": "PDF p. 30",
+      "sha256": "6eb03761726d0d7699a994b419a27878afe20de1321f3142964735bb5303f306",
+      "source": "guidelines/NICE-NG97-2018-dementia-assessment-management-support.pdf"
+    },
+    "question/mcq-8a5c84ea858a449d8ec7bf6c/option/3@3e3b4ab9d936ff943ddaeca5da1b5fbc12e5a64d489b8f9b06874d3117523758": {
+      "firstSix": "alongside self-reported pain and standard clinical",
+      "locator": "PDF p. 30",
+      "sha256": "6eb03761726d0d7699a994b419a27878afe20de1321f3142964735bb5303f306",
+      "source": "guidelines/NICE-NG97-2018-dementia-assessment-management-support.pdf"
+    },
+    "question/mcq-8a5c84ea858a449d8ec7bf6c/trap@8d11721b63d94f475fb23ff0ef1ab8f8c124524f6e1f325dd369b7a4eaae4852": {
+      "firstSix": "alongside self-reported pain and standard clinical",
+      "locator": "PDF p. 30",
+      "sha256": "6eb03761726d0d7699a994b419a27878afe20de1321f3142964735bb5303f306",
+      "source": "guidelines/NICE-NG97-2018-dementia-assessment-management-support.pdf"
+    },
+    "question/mcq-8f3e3af89b9264858f4b4f35/opening@459271e7b333c5d1768223d70c42b63af3f704b6fec610b207bdc6b5156bff41": {
+      "firstSix": "Clinicians should also monitor for emergence",
+      "locator": "section: RESULTS",
+      "sha256": "e152869df72bd91217b536f9cadd9e4e1ceda4ddfefba9b3b641a806c3c6f83e",
+      "source": "guidelines/PMC8802736-CCCDTD5-deprescribing-2022-fulltext.xml"
+    },
+    "question/mcq-8f3e3af89b9264858f4b4f35/opening@aa903b61e612d2253f5893cb2ef85ea074c7cdbb219ac6e2c4a2e5e44dbf7dc0": {
+      "firstSix": "In situations in which cognitive enhancers",
+      "locator": "section: RESULTS",
+      "sha256": "c57d9e321df9a882002f518843ebae969052573b8e9e9edc5d14303109c1589a",
+      "source": "guidelines/PMC8802736-CCCDTD5-deprescribing-2022-fulltext.xml"
+    },
+    "question/mcq-8f3e3af89b9264858f4b4f35/option/0@ef00c2a645f8830ccab1e47bdecf7b5c5d7eb973b90462808f52a47d7d8ccae7": {
+      "firstSix": "In situations in which cognitive enhancers",
+      "locator": "section: RESULTS",
+      "sha256": "c57d9e321df9a882002f518843ebae969052573b8e9e9edc5d14303109c1589a",
+      "source": "guidelines/PMC8802736-CCCDTD5-deprescribing-2022-fulltext.xml"
+    },
+    "question/mcq-8f3e3af89b9264858f4b4f35/option/1@1da63a752c8402740d318f21de3b03d0dbc22637180cd8450ae5b406b8fe3c57": {
+      "firstSix": "Clinicians should also monitor for emergence",
+      "locator": "section: RESULTS",
+      "sha256": "e152869df72bd91217b536f9cadd9e4e1ceda4ddfefba9b3b641a806c3c6f83e",
+      "source": "guidelines/PMC8802736-CCCDTD5-deprescribing-2022-fulltext.xml"
+    },
+    "question/mcq-8f3e3af89b9264858f4b4f35/option/2@1bac4103e16755b89425ff40cd5931b28940b2c4aba14ad6a8161386d95dc6fb": {
+      "firstSix": "1C 91 Deprescribing of ChEIs or",
+      "locator": "section: RESULTS",
+      "sha256": "b5b56f81be1b6e758db143dce64aa52584631ad80f055bae7ad417a202a1726b",
+      "source": "guidelines/PMC8802736-CCCDTD5-deprescribing-2022-fulltext.xml"
+    },
+    "question/mcq-8f3e3af89b9264858f4b4f35/option/3@0f37794b9cc55073b5e7e0eded46cd6897a111b77ca35ab49b2773a3156c96cb": {
+      "firstSix": "In situations in which cognitive enhancers",
+      "locator": "section: RESULTS",
+      "sha256": "c57d9e321df9a882002f518843ebae969052573b8e9e9edc5d14303109c1589a",
+      "source": "guidelines/PMC8802736-CCCDTD5-deprescribing-2022-fulltext.xml"
+    },
+    "question/mcq-8f3e3af89b9264858f4b4f35/trap@24121b8ab4c0cf86320303b5be1f60c0d6bd6a6616b799243f3a7239405cad7d": {
+      "firstSix": "In situations in which cognitive enhancers",
+      "locator": "section: RESULTS",
+      "sha256": "c57d9e321df9a882002f518843ebae969052573b8e9e9edc5d14303109c1589a",
+      "source": "guidelines/PMC8802736-CCCDTD5-deprescribing-2022-fulltext.xml"
+    },
+    "question/mcq-9d8168f4d2e49d9ba778d0ef/opening@02734153fca25d08660940e94161ffdac328317722a4e887d6e18993acdd21db": {
+      "firstSix": "19 TABLE 5Comparison of selected brief",
+      "locator": "section: Examination",
+      "sha256": "b8929092244793f268893487140a3e7681c130322184c9baea44c2c49bf7dbbf",
+      "source": "guidelines/PMC11772712-DETeCD-ADRD-clinical-assessment-instruments-2024-fulltext.xml"
+    },
+    "question/mcq-9d8168f4d2e49d9ba778d0ef/opening@9b9657899f466c1d8b9818839d40b6bb1da07bb8dd4f72e13078b1c425a2380f": {
+      "firstSix": "Available at http aging.slu.edu/pdfsurveys/mentalstatus.pdfM ACE 114",
+      "locator": "section: Examination",
+      "sha256": "5e763d1d0ada51d318c3a37b8a0fbd403054a9bdd3c0aed646c77702fccf173e",
+      "source": "guidelines/PMC11772712-DETeCD-ADRD-clinical-assessment-instruments-2024-fulltext.xml"
+    },
+    "question/mcq-9d8168f4d2e49d9ba778d0ef/option/0@99d2eab0256c444b4a6a570a16bff3bca2fedf6e84273df9306b3c755c1fe102": {
+      "firstSix": "Available at http aging.slu.edu/pdfsurveys/mentalstatus.pdfM ACE 114",
+      "locator": "section: Examination",
+      "sha256": "5e763d1d0ada51d318c3a37b8a0fbd403054a9bdd3c0aed646c77702fccf173e",
+      "source": "guidelines/PMC11772712-DETeCD-ADRD-clinical-assessment-instruments-2024-fulltext.xml"
+    },
+    "question/mcq-9d8168f4d2e49d9ba778d0ef/option/1@2798249035b08dfe24c3dc71d7a5eaced8cd28f9a779a589152973108045d0ac": {
+      "firstSix": "It has a maximum score of",
+      "locator": "section: Discussion",
+      "sha256": "3f91b1b29d4e91fe3e80da58e7400f82d62513a76dd6c0f30b36df6e1341ff30",
+      "source": "guidelines/PMC4774042-Mini-Addenbrookes-2015-fulltext.xml"
+    },
+    "question/mcq-9d8168f4d2e49d9ba778d0ef/option/2@886128fa57abd9a7a33ae245250eb7e01c2584c948694589e082789013014d5e": {
+      "firstSix": "Available at http aging.slu.edu/pdfsurveys/mentalstatus.pdfM ACE 114",
+      "locator": "section: Examination",
+      "sha256": "5e763d1d0ada51d318c3a37b8a0fbd403054a9bdd3c0aed646c77702fccf173e",
+      "source": "guidelines/PMC11772712-DETeCD-ADRD-clinical-assessment-instruments-2024-fulltext.xml"
+    },
+    "question/mcq-9d8168f4d2e49d9ba778d0ef/option/3@f8514d4c8e8099c6e3d2d847b50070f9dcb61ee71fe92be03f9fd4c86e937968": {
+      "firstSix": "A lower cut-off of 21/30 by",
+      "locator": "section: Discussion",
+      "sha256": "b1607bb8dee700c163bc9154e9cdb760e9f185467861060f9553567ac3b8e87e",
+      "source": "guidelines/PMC4774042-Mini-Addenbrookes-2015-fulltext.xml"
+    },
+    "question/mcq-9d8168f4d2e49d9ba778d0ef/trap@f087786cadf17d848899d32ec41eaed2d5314f757ec8aeb4eb977a20fa422647": {
+      "firstSix": "Available at http aging.slu.edu/pdfsurveys/mentalstatus.pdfM ACE 114",
+      "locator": "section: Examination",
+      "sha256": "5e763d1d0ada51d318c3a37b8a0fbd403054a9bdd3c0aed646c77702fccf173e",
+      "source": "guidelines/PMC11772712-DETeCD-ADRD-clinical-assessment-instruments-2024-fulltext.xml"
+    },
+    "question/mcq-a342df1179f8d9e7d9d2bac1/opening@06c2ba9dd7472d1964081aa1ba40b7ea2a143815691e09d8f347265a8e3550e6": {
+      "firstSix": "Hand length is not scored",
+      "locator": "PDF p. 1",
+      "sha256": "3b9a39d356e98c9890da74543025557ea6760cba7a74f8bf7b7b45f75fa837e5",
+      "source": "guidelines/Mini-Cog-Instructions-Borson-Standardized-English.pdf"
+    },
+    "question/mcq-a342df1179f8d9e7d9d2bac1/opening@0f6a2472453a860664c66f03f24098afbb05770e53690fbb7f5f2a1a29f080e8": {
+      "firstSix": "When greater sensitivity is desired a",
+      "locator": "PDF p. 1",
+      "sha256": "c6737b30f948cf7df6e5166df60882917021a4ab636e8c0e87bbca8ae3641ec0",
+      "source": "guidelines/Mini-Cog-Instructions-Borson-Standardized-English.pdf"
+    },
+    "question/mcq-a342df1179f8d9e7d9d2bac1/option/0@91e085cdc3ca18dca87cdc37c4a35c3d4e4cc29e6844d563fe98c65d77c3b33f": {
+      "firstSix": "Hand length is not scored",
+      "locator": "PDF p. 1",
+      "sha256": "3b9a39d356e98c9890da74543025557ea6760cba7a74f8bf7b7b45f75fa837e5",
+      "source": "guidelines/Mini-Cog-Instructions-Borson-Standardized-English.pdf"
+    },
+    "question/mcq-a342df1179f8d9e7d9d2bac1/option/1@edfc0f72f863ac6e4090c35caffbf5258e09b75d09b7d193fac2bcf9a4e50454": {
+      "firstSix": "A cut point of 3 on",
+      "locator": "PDF p. 1",
+      "sha256": "5b2476359079489b5b56b52fff242db2be0c0ae7cb08cb6d68752d31e192b3ad",
+      "source": "guidelines/Mini-Cog-Instructions-Borson-Standardized-English.pdf"
+    },
+    "question/mcq-a342df1179f8d9e7d9d2bac1/option/2@057b136cbc21a6d1f792605e1d9658e5ddd9eb3c7aed6eefee861eb1262917fd": {
+      "firstSix": "Clock Draw 0 or 2 points",
+      "locator": "PDF p. 1",
+      "sha256": "2e17ddff6c802702dbc77985e9083112b4f71a585cb18ca46f64965bf4993eda",
+      "source": "guidelines/Mini-Cog-Instructions-Borson-Standardized-English.pdf"
+    },
+    "question/mcq-a342df1179f8d9e7d9d2bac1/option/2@831e6149d55f97aaac135305e09bdc006cd2fd23d48405fd554e399cd4d202e0": {
+      "firstSix": "When greater sensitivity is desired a",
+      "locator": "PDF p. 1",
+      "sha256": "c6737b30f948cf7df6e5166df60882917021a4ab636e8c0e87bbca8ae3641ec0",
+      "source": "guidelines/Mini-Cog-Instructions-Borson-Standardized-English.pdf"
+    },
+    "question/mcq-a342df1179f8d9e7d9d2bac1/option/3@be8296be8da0312b36058b070264a0367ff20381037fa22e2f713eef62e4e35f": {
+      "firstSix": "Word List Version Person's Answers Word",
+      "locator": "PDF p. 1",
+      "sha256": "9ddcb7cf211ab9bef9d90f608ed687d6925d76cc8d60a11810c5cad1a251a2ca",
+      "source": "guidelines/Mini-Cog-Instructions-Borson-Standardized-English.pdf"
+    },
+    "question/mcq-a342df1179f8d9e7d9d2bac1/trap@164ed37407b7a2b3a676fa1857b4f2b4bf7bc0fa295b0bc4b7c6d9f929967a24": {
+      "firstSix": "Word List Version Person's Answers Word",
+      "locator": "PDF p. 1",
+      "sha256": "9ddcb7cf211ab9bef9d90f608ed687d6925d76cc8d60a11810c5cad1a251a2ca",
+      "source": "guidelines/Mini-Cog-Instructions-Borson-Standardized-English.pdf"
+    },
+    "question/mcq-ac9c74c4c75542239924fc2d/opening@0d997245ae1fbc2545755b3b5a4ae15148888c9676174eca730f40cb9b6d6e98": {
+      "firstSix": "Depression and anxiety 1.7.11 For people",
+      "locator": "PDF p. 29",
+      "sha256": "20667076c20a2f205d658c9ad42eea432c6066eddf201ead307c4243e2572449",
+      "source": "guidelines/NICE-NG97-2018-dementia-assessment-management-support.pdf"
+    },
+    "question/mcq-ac9c74c4c75542239924fc2d/opening@4f74853fee248c5eb1952321536662feb2261a5c37e6832d8332c7df4cc9c770": {
+      "firstSix": "1.7.14 For people living with dementia",
+      "locator": "PDF p. 29",
+      "sha256": "eba03e9168da70e8563871ae4a5d322c315106a700325ad893fb2d963d75bdae",
+      "source": "guidelines/NICE-NG97-2018-dementia-assessment-management-support.pdf"
+    },
+    "question/mcq-ac9c74c4c75542239924fc2d/option/0@d93ca02115b9141c58fbeb62aac18a938b170cd90792fba5476c6e6a55909755": {
+      "firstSix": "1.7.14 For people living with dementia",
+      "locator": "PDF p. 29",
+      "sha256": "eba03e9168da70e8563871ae4a5d322c315106a700325ad893fb2d963d75bdae",
+      "source": "guidelines/NICE-NG97-2018-dementia-assessment-management-support.pdf"
+    },
+    "question/mcq-ac9c74c4c75542239924fc2d/option/1@a8c0727a156257aa565be39311c6e81544310df427a361bc88fd17833ff1465d": {
+      "firstSix": "1.7.14 For people living with dementia",
+      "locator": "PDF p. 29",
+      "sha256": "eba03e9168da70e8563871ae4a5d322c315106a700325ad893fb2d963d75bdae",
+      "source": "guidelines/NICE-NG97-2018-dementia-assessment-management-support.pdf"
+    },
+    "question/mcq-ac9c74c4c75542239924fc2d/option/1@e9842ec26657e994fc1cc5b446bec161f4fa802a1a38334f6c2cc41db4f95521": {
+      "firstSix": "Depression and anxiety 1.7.11 For people",
+      "locator": "PDF p. 29",
+      "sha256": "20667076c20a2f205d658c9ad42eea432c6066eddf201ead307c4243e2572449",
+      "source": "guidelines/NICE-NG97-2018-dementia-assessment-management-support.pdf"
+    },
+    "question/mcq-ac9c74c4c75542239924fc2d/option/2@f44a975883b27cbf81d5c380acb6a302ca0306461a1fc481d9b1ca253616bfec": {
+      "firstSix": "1.7.12 Do not routinely offer antidepressants",
+      "locator": "PDF p. 29",
+      "sha256": "ed826742ddec0ce42e0ad3130ee6d29fbcfc656e7425d30abb8ba3a433296887",
+      "source": "guidelines/NICE-NG97-2018-dementia-assessment-management-support.pdf"
+    },
+    "question/mcq-ac9c74c4c75542239924fc2d/option/3@83e731017d0a59d76307fa1d1d80350cc9d09b74d0b3997f6ad838238fcf90cc": {
+      "firstSix": "Sleep problems 1.7.13 Do not offer",
+      "locator": "PDF p. 29",
+      "sha256": "0855b61182487777d744534d717232c2b63158dcc0c790e9a7fa8690e39d16f9",
+      "source": "guidelines/NICE-NG97-2018-dementia-assessment-management-support.pdf"
+    },
+    "question/mcq-ac9c74c4c75542239924fc2d/trap@8a0922af2586b0e411ca42cb8aeafdbfeb632188f06b1a793f4e8d26831b8264": {
+      "firstSix": "Sleep problems 1.7.13 Do not offer",
+      "locator": "PDF p. 29",
+      "sha256": "0855b61182487777d744534d717232c2b63158dcc0c790e9a7fa8690e39d16f9",
+      "source": "guidelines/NICE-NG97-2018-dementia-assessment-management-support.pdf"
+    },
+    "question/mcq-b23c85ac80b53b0bf1b7cd10/opening@63d6d7ab5d64a5ae23ee1feb26e4e2c6802c63f336f5c201218452eae6092387": {
+      "firstSix": "Use clinical judgment in considering whether",
+      "locator": "PDF p. 3",
+      "sha256": "339c4f556dc1f979f63f630077d3cd14e6bf7f36aa43dba0626128363cdd01be",
+      "source": "guidelines/EMA-Leqembi-product-information-2026.pdf"
+    },
+    "question/mcq-b23c85ac80b53b0bf1b7cd10/opening@a110df5cabb9602eee2c1292b712cccbda39bdf232c32485b24550753cd1805d": {
+      "firstSix": "6 Table 1 ARIA MRI Classification",
+      "locator": "PDF p. 6",
+      "sha256": "294c29488bb2fafeff703ab370ff2f2950b82d50314e2b9bc5b70f2c0b229cfe",
+      "source": "guidelines/EMA-Leqembi-product-information-2026.pdf"
+    },
+    "question/mcq-b23c85ac80b53b0bf1b7cd10/option/0@a97b0d4c22a9177c0f54c65c2f95e0e434bc867a3d4fbdd68ebba56a5020d41d": {
+      "firstSix": "6 Table 1 ARIA MRI Classification",
+      "locator": "PDF p. 6",
+      "sha256": "294c29488bb2fafeff703ab370ff2f2950b82d50314e2b9bc5b70f2c0b229cfe",
+      "source": "guidelines/EMA-Leqembi-product-information-2026.pdf"
+    },
+    "question/mcq-b23c85ac80b53b0bf1b7cd10/option/0@b6d59c8fcd63d7420c17855276daac8f8a316723b64510694eb85a2e81cd8164": {
+      "firstSix": "6 Table 1 ARIA MRI Classification",
+      "locator": "PDF p. 6",
+      "sha256": "294c29488bb2fafeff703ab370ff2f2950b82d50314e2b9bc5b70f2c0b229cfe",
+      "source": "guidelines/EMA-Leqembi-product-information-2026.pdf"
+    },
+    "question/mcq-b23c85ac80b53b0bf1b7cd10/option/1@ebf117ba75fa8f8be4d23c848de9b33a9b224392a581e081e56a417c212d1372": {
+      "firstSix": "6 Table 1 ARIA MRI Classification",
+      "locator": "PDF p. 6",
+      "sha256": "294c29488bb2fafeff703ab370ff2f2950b82d50314e2b9bc5b70f2c0b229cfe",
+      "source": "guidelines/EMA-Leqembi-product-information-2026.pdf"
+    },
+    "question/mcq-b23c85ac80b53b0bf1b7cd10/option/2@b414903b91a055c19d09997d7adb0467e9cf752d35f42951383ade105eed37fa": {
+      "firstSix": "Use clinical judgment in considering whether",
+      "locator": "PDF p. 3",
+      "sha256": "339c4f556dc1f979f63f630077d3cd14e6bf7f36aa43dba0626128363cdd01be",
+      "source": "guidelines/EMA-Leqembi-product-information-2026.pdf"
+    },
+    "question/mcq-b23c85ac80b53b0bf1b7cd10/option/3@92c94bdbac139cc7d5ebeadb37d48714425d19c6ec387bd88206072010d9709c": {
+      "firstSix": "Use clinical judgment in considering whether",
+      "locator": "PDF p. 3",
+      "sha256": "339c4f556dc1f979f63f630077d3cd14e6bf7f36aa43dba0626128363cdd01be",
+      "source": "guidelines/EMA-Leqembi-product-information-2026.pdf"
+    },
+    "question/mcq-b23c85ac80b53b0bf1b7cd10/trap@34f215022358f2acfdcafd608f3d6eb437b543ef6913d1b1e2aef9ded40fc366": {
+      "firstSix": "Use clinical judgment in considering whether",
+      "locator": "PDF p. 3",
+      "sha256": "339c4f556dc1f979f63f630077d3cd14e6bf7f36aa43dba0626128363cdd01be",
+      "source": "guidelines/EMA-Leqembi-product-information-2026.pdf"
+    },
+    "question/mcq-b6e8bfcbc03bd2cc36b1b87d/opening@62838c6d051ed4367c34b4733e394e215573451dfffa720a822e4055489b69f8": {
+      "firstSix": "For all BELSOMRA doses take no",
+      "locator": "section: results[0].dosage_and_administration",
+      "sha256": "e42b1a0c8ed7e914420ac26f4621afc91c667c2454472a81fc270300ee97fb5d",
+      "source": "guidelines/FDA-label-Belsomra-suvorexant-2025-openFDA.json"
+    },
+    "question/mcq-b6e8bfcbc03bd2cc36b1b87d/opening@7fc1e5fdde462e5bf69a8504c88eae6851d8fdd4b6f8baf7b5201b9413546193": {
+      "firstSix": "The recommended dose of BELSOMRA is",
+      "locator": "section: results[0].drug_interactions",
+      "sha256": "731bacae607517151b22042ef1906aac4b20fd32c88e4fe07481dc51f79cc14a",
+      "source": "guidelines/FDA-label-Belsomra-suvorexant-2025-openFDA.json"
+    },
+    "question/mcq-b6e8bfcbc03bd2cc36b1b87d/option/0@19935180bd60435a2df5d72dd0b7c2867127ae322f657318ecf6243b51b82931": {
+      "firstSix": "For all BELSOMRA doses take no",
+      "locator": "section: results[0].dosage_and_administration",
+      "sha256": "e42b1a0c8ed7e914420ac26f4621afc91c667c2454472a81fc270300ee97fb5d",
+      "source": "guidelines/FDA-label-Belsomra-suvorexant-2025-openFDA.json"
+    },
+    "question/mcq-b6e8bfcbc03bd2cc36b1b87d/option/1@987fbafd1d35239f465f223981d873a79d1ca3add6a7d94f1924dccab5adbf9f": {
+      "firstSix": "For all BELSOMRA doses take no",
+      "locator": "section: results[0].dosage_and_administration",
+      "sha256": "e42b1a0c8ed7e914420ac26f4621afc91c667c2454472a81fc270300ee97fb5d",
+      "source": "guidelines/FDA-label-Belsomra-suvorexant-2025-openFDA.json"
+    },
+    "question/mcq-b6e8bfcbc03bd2cc36b1b87d/option/2@bbe29e105b92d728b9c2440159b3ce80c0679e3d4b82d4698dfc54d2aad28f3e": {
+      "firstSix": "For all BELSOMRA doses take no",
+      "locator": "section: results[0].dosage_and_administration",
+      "sha256": "e42b1a0c8ed7e914420ac26f4621afc91c667c2454472a81fc270300ee97fb5d",
+      "source": "guidelines/FDA-label-Belsomra-suvorexant-2025-openFDA.json"
+    },
+    "question/mcq-b6e8bfcbc03bd2cc36b1b87d/option/3@304e85efd336368c4348db66ec4639a78deeb5a2d9caff432ced490a75a3773d": {
+      "firstSix": "Recommended dose is 10 mg no",
+      "locator": "section: results[0].dosage_and_administration",
+      "sha256": "83d966bba61b70df2b125d28da2926a080e60dc49cc815804ad7366ee6bd3f8f",
+      "source": "guidelines/FDA-label-Belsomra-suvorexant-2025-openFDA.json"
+    },
+    "question/mcq-b6e8bfcbc03bd2cc36b1b87d/trap@8bf35847967be1acf75ac9941d27834095a00c7258ec9fc76853fe800c08c6d4": {
+      "firstSix": "For all BELSOMRA doses take no",
+      "locator": "section: results[0].dosage_and_administration",
+      "sha256": "e42b1a0c8ed7e914420ac26f4621afc91c667c2454472a81fc270300ee97fb5d",
+      "source": "guidelines/FDA-label-Belsomra-suvorexant-2025-openFDA.json"
+    },
+    "question/mcq-b7904f506e57c13cabf50342/opening@20a3f6548773e65b392218fbdbb9d961a0c9950a6cb7cea3374311ce9116db22": {
+      "firstSix": "Cognitive stimulation Engaging in a range",
+      "locator": "PDF p. 37",
+      "sha256": "3a53ebb7e9f0a911eb98cecb42d344b2e9131ee25b52908ffa86fe239e71a94d",
+      "source": "guidelines/NICE-NG97-2018-dementia-assessment-management-support.pdf"
+    },
+    "question/mcq-b7904f506e57c13cabf50342/opening@df4919b83523d1f830c60d8888bac976398e907ce6ae736a7a07ad27694b22e8": {
+      "firstSix": "For example an AD patient with",
+      "locator": "p. 915",
+      "sha256": "e9b0efc2f65005644c68eae1620889f20161ecadc4cc50846f7127e141f8baeb",
+      "source": "Hazzard 8e"
+    },
+    "question/mcq-b7904f506e57c13cabf50342/option/0@2f4810624d3d5677ceb87e883dbeb377baa96c705e2f40f105b1b18e2fa437fe": {
+      "firstSix": "The emphasis is on improving or",
+      "locator": "PDF p. 37",
+      "sha256": "f2d07657b139c4b42635f7266df3608015ecc1bfeb1f035cae6eb5996ed5a404",
+      "source": "guidelines/NICE-NG97-2018-dementia-assessment-management-support.pdf"
+    },
+    "question/mcq-b7904f506e57c13cabf50342/option/1@802f6bf3dcb6550078711a808b189d1d69f36d5e5bf7f2af95758b96eb0d59da": {
+      "firstSix": "Cognitive training Guided practice on a",
+      "locator": "PDF p. 37",
+      "sha256": "474791da016129994ad23a3e70899fef9f33fcf8a8d87c53ae989e61149005e8",
+      "source": "guidelines/NICE-NG97-2018-dementia-assessment-management-support.pdf"
+    },
+    "question/mcq-b7904f506e57c13cabf50342/option/2@bfd118fa9ceb6a81e0d1cc0fcac93a0690af81c621950db548ab95b53a1c7366": {
+      "firstSix": "For example an AD patient with",
+      "locator": "p. 915",
+      "sha256": "e9b0efc2f65005644c68eae1620889f20161ecadc4cc50846f7127e141f8baeb",
+      "source": "Hazzard 8e"
+    },
+    "question/mcq-b7904f506e57c13cabf50342/option/3@093d1cb259e7fc07f9f57f34692a49128d102e9a1567526f137304d4d9f9a10a": {
+      "firstSix": "For example an AD patient with",
+      "locator": "p. 915",
+      "sha256": "e9b0efc2f65005644c68eae1620889f20161ecadc4cc50846f7127e141f8baeb",
+      "source": "Hazzard 8e"
+    },
+    "question/mcq-b7904f506e57c13cabf50342/trap@c4048bee74d1916229cb98077d654507104b7b4f4c803c6124fb93c80fc2f0b5": {
+      "firstSix": "1.4.7 Do not offer cognitive training",
+      "locator": "PDF p. 22",
+      "sha256": "ed0e4bae0cd042b063f9cddb8e4f7e0a3a83d70f5dea90e2ec9a40d6ee1bdb35",
+      "source": "guidelines/NICE-NG97-2018-dementia-assessment-management-support.pdf"
+    },
+    "question/mcq-bc43b6f0e6c4e50515ff5472/key-note@84905df0d30f091aadab59ca3402ac837a49edc1a8ff1beec08279caac05178c": {
+      "firstSix": "9 assessing atrophy patterns hippocampal and",
+      "locator": "section: Core element six: Iterative diagnostic formulation and multitiered diagnostic testing",
+      "sha256": "72f106446da0561b1f9df887c5bbe5101a8b968fbbea004b5fa99fb19bdbdb36",
+      "source": "guidelines/PMC11772716-DETeCD-ADRD-specialty-guideline-2024-fulltext.xml"
+    },
+    "question/mcq-bc43b6f0e6c4e50515ff5472/key-note@fd9e3001cc82bcd09066d6396006f2754f2b54fd3945c9d4f6fbc98dd2d4b949": {
+      "firstSix": "Recommended laboratory tests include vitamin B12",
+      "locator": "p. 906",
+      "sha256": "cba5956fb0ac75a76c16dde08ed2b600a0aac08706e2a0dead6e841a03e9b279",
+      "source": "Hazzard 8e"
+    },
+    "question/mcq-bc43b6f0e6c4e50515ff5472/opening@d185e4c2381bbf8967b972bfb1117fb208a53eff0e703d94825a29be6aabca18": {
+      "firstSix": "Tests listed in Tier 2 are",
+      "locator": "section: What additional diagnostic testing might a specialist or dementia subspecialist consider?",
+      "sha256": "57aca81fa686228eb4118300d41984b299212fe410a008c9054e1381d3da7c51",
+      "source": "guidelines/PMC11772716-DETeCD-ADRD-specialty-guideline-2024-fulltext.xml"
+    },
+    "question/mcq-bc43b6f0e6c4e50515ff5472/opening@d6fe89f15ea71495c58553ab90044dbc37d35b59c03e997d113a4f55055921dc": {
+      "firstSix": "9 TSH vitamin B12 homocysteine CBC",
+      "locator": "section: Core element six: Iterative diagnostic formulation and multitiered diagnostic testing",
+      "sha256": "e688dcfe029313d65908b882db6fb57076ff33ab9aa8e4daf408908667b834a2",
+      "source": "guidelines/PMC11772716-DETeCD-ADRD-specialty-guideline-2024-fulltext.xml"
+    },
+    "question/mcq-bc43b6f0e6c4e50515ff5472/option/0@5511852220e29b545f75af4ae711d21eed352aaa3672e8cba5e044668626e028": {
+      "firstSix": "9 assessing atrophy patterns hippocampal and",
+      "locator": "section: Core element six: Iterative diagnostic formulation and multitiered diagnostic testing",
+      "sha256": "72f106446da0561b1f9df887c5bbe5101a8b968fbbea004b5fa99fb19bdbdb36",
+      "source": "guidelines/PMC11772716-DETeCD-ADRD-specialty-guideline-2024-fulltext.xml"
+    },
+    "question/mcq-bc43b6f0e6c4e50515ff5472/option/1@63d342bf2efef9861933d7dc277f5ced00c9acea75b3f91504c02fef313f0487": {
+      "firstSix": "9 assessing atrophy patterns hippocampal and",
+      "locator": "section: Core element six: Iterative diagnostic formulation and multitiered diagnostic testing",
+      "sha256": "72f106446da0561b1f9df887c5bbe5101a8b968fbbea004b5fa99fb19bdbdb36",
+      "source": "guidelines/PMC11772716-DETeCD-ADRD-specialty-guideline-2024-fulltext.xml"
+    },
+    "question/mcq-bc43b6f0e6c4e50515ff5472/option/2@33251b1724af5f0bb324e6cc86a16bf416e6edf5982e038f2cca3c0182db4a48": {
+      "firstSix": "9 TSH vitamin B12 homocysteine CBC",
+      "locator": "section: Core element six: Iterative diagnostic formulation and multitiered diagnostic testing",
+      "sha256": "e688dcfe029313d65908b882db6fb57076ff33ab9aa8e4daf408908667b834a2",
+      "source": "guidelines/PMC11772716-DETeCD-ADRD-specialty-guideline-2024-fulltext.xml"
+    },
+    "question/mcq-bc43b6f0e6c4e50515ff5472/option/3@53e4db9e6631e6ff0bf000d494d9adbc64ac993cc8a8adeb32533da6812997f8": {
+      "firstSix": "9 assessing atrophy patterns hippocampal and",
+      "locator": "section: Core element six: Iterative diagnostic formulation and multitiered diagnostic testing",
+      "sha256": "72f106446da0561b1f9df887c5bbe5101a8b968fbbea004b5fa99fb19bdbdb36",
+      "source": "guidelines/PMC11772716-DETeCD-ADRD-specialty-guideline-2024-fulltext.xml"
+    },
+    "question/mcq-bc43b6f0e6c4e50515ff5472/trap@3449be15a03ff9f273a96ff0a86233e1f729ae1bb0af09abf0439814a438caa3": {
+      "firstSix": "9 assessing atrophy patterns hippocampal and",
+      "locator": "section: Core element six: Iterative diagnostic formulation and multitiered diagnostic testing",
+      "sha256": "72f106446da0561b1f9df887c5bbe5101a8b968fbbea004b5fa99fb19bdbdb36",
+      "source": "guidelines/PMC11772716-DETeCD-ADRD-specialty-guideline-2024-fulltext.xml"
+    },
+    "question/mcq-bc4dd5767ebac193a5851ce3/opening@6f405dc6b95e6af3d01f0d2367d2c993289905e6ed7147f7ce0dff9c4a123c34": {
+      "firstSix": "1.3 Care coordination 1.3.1 Provide people",
+      "locator": "PDF p. 20",
+      "sha256": "9dbd0838895e1073d7d4aa617073504cabff83f7416133bfafe6c61fad43de6c",
+      "source": "guidelines/NICE-NG97-2018-dementia-assessment-management-support.pdf"
+    },
+    "question/mcq-bc4dd5767ebac193a5851ce3/opening@d382b2e593c6e1a8fac265d0b1c7d1947c5587aabc4128173adc65b3b59a1eee": {
+      "firstSix": "develop a care and support plan",
+      "locator": "PDF p. 20",
+      "sha256": "cb33c97da537c2b8aaa497df0a01655642783113b14192f92b9338125ee5f081",
+      "source": "guidelines/NICE-NG97-2018-dementia-assessment-management-support.pdf"
+    },
+    "question/mcq-bc4dd5767ebac193a5851ce3/option/0@6b0e0c3f82ed053c5e75be1a33b20f4f56f3132ffea270fa3ebbadb1cac9a899": {
+      "firstSix": "develop a care and support plan",
+      "locator": "PDF p. 20",
+      "sha256": "cb33c97da537c2b8aaa497df0a01655642783113b14192f92b9338125ee5f081",
+      "source": "guidelines/NICE-NG97-2018-dementia-assessment-management-support.pdf"
+    },
+    "question/mcq-bc4dd5767ebac193a5851ce3/option/1@78dc781cbe7ebf7e785f77c6e02b54c7b98497877f6595773fe87130288dcb56": {
+      "firstSix": "1.3 Care coordination 1.3.1 Provide people",
+      "locator": "PDF p. 20",
+      "sha256": "9dbd0838895e1073d7d4aa617073504cabff83f7416133bfafe6c61fad43de6c",
+      "source": "guidelines/NICE-NG97-2018-dementia-assessment-management-support.pdf"
+    },
+    "question/mcq-bc4dd5767ebac193a5851ce3/option/2@a813c7c77f26d8fbf1949d86664ffd5a51c8a4c97988bcb40f3e829fc231a647": {
+      "firstSix": "develop a care and support plan",
+      "locator": "PDF p. 20",
+      "sha256": "cb33c97da537c2b8aaa497df0a01655642783113b14192f92b9338125ee5f081",
+      "source": "guidelines/NICE-NG97-2018-dementia-assessment-management-support.pdf"
+    },
+    "question/mcq-bc4dd5767ebac193a5851ce3/option/3@2572ba36022366ea0a42fd8108c5db509c4c7b67aa4dde75336c2a2872f3ba01": {
+      "firstSix": "1.3 Care coordination 1.3.1 Provide people",
+      "locator": "PDF p. 20",
+      "sha256": "9dbd0838895e1073d7d4aa617073504cabff83f7416133bfafe6c61fad43de6c",
+      "source": "guidelines/NICE-NG97-2018-dementia-assessment-management-support.pdf"
+    },
+    "question/mcq-bc4dd5767ebac193a5851ce3/option/3@d3602b88923c7b58b73d710e8b5c1b2bad91dbebc96412d81125e0acae0acb5d": {
+      "firstSix": "develop a care and support plan",
+      "locator": "PDF p. 20",
+      "sha256": "cb33c97da537c2b8aaa497df0a01655642783113b14192f92b9338125ee5f081",
+      "source": "guidelines/NICE-NG97-2018-dementia-assessment-management-support.pdf"
+    },
+    "question/mcq-bc4dd5767ebac193a5851ce3/trap@ba6814fc0c69cda1a409ce7dc9fd7074694057fcac3edb0325dd91facc0f968b": {
+      "firstSix": "develop a care and support plan",
+      "locator": "PDF p. 20",
+      "sha256": "cb33c97da537c2b8aaa497df0a01655642783113b14192f92b9338125ee5f081",
+      "source": "guidelines/NICE-NG97-2018-dementia-assessment-management-support.pdf"
+    },
+    "question/mcq-c408c16cdd9f3aadc6a0ad05/opening@1e24ff19154f32cad364ef377ba479fa62a89f9d73298266a975c43816ccc86d": {
+      "firstSix": "May have difficulty with choice of",
+      "locator": "section: 23. Global Deterioration Scale",
+      "sha256": "6d356ae77e323ed233dd826ecc07ca863ed35cb0b05616aa67918d3e688e2747",
+      "source": "guidelines/PMC10363282-dementia-guidelines-tables-fulltext.html"
+    },
+    "question/mcq-c408c16cdd9f3aadc6a0ad05/opening@9088c62509027c675b319e21e187470518d012c4db1683dac4d854d331d1c5a4": {
+      "firstSix": "May have difficulty with choice of",
+      "locator": "section: 23. Global Deterioration Scale",
+      "sha256": "6d356ae77e323ed233dd826ecc07ca863ed35cb0b05616aa67918d3e688e2747",
+      "source": "guidelines/PMC10363282-dementia-guidelines-tables-fulltext.html"
+    },
+    "question/mcq-c408c16cdd9f3aadc6a0ad05/option/0@76a71ad0cf1d6ac71581727d18a9531de96d9c5fb47220441628e1104a6c9d6a": {
+      "firstSix": "May have difficulty with choice of",
+      "locator": "section: 23. Global Deterioration Scale",
+      "sha256": "6d356ae77e323ed233dd826ecc07ca863ed35cb0b05616aa67918d3e688e2747",
+      "source": "guidelines/PMC10363282-dementia-guidelines-tables-fulltext.html"
+    },
+    "question/mcq-c408c16cdd9f3aadc6a0ad05/option/1@900cdae5bd0f3ac48331bc273afb7765b3782d562947866d1c9638e73e038fbc": {
+      "firstSix": "Mild cognitive decline Decreased performance in",
+      "locator": "section: 23. Global Deterioration Scale",
+      "sha256": "ef62adaaa2f177dcee3b423fc2b4f524fc0b56d43fbb04eba0bce26628bdd469",
+      "source": "guidelines/PMC10363282-dementia-guidelines-tables-fulltext.html"
+    },
+    "question/mcq-c408c16cdd9f3aadc6a0ad05/option/2@adfa70d0c5387884fe1fb00984cb2e939bdcd9d1531984eca5e47e7f60db75a9": {
+      "firstSix": "Increasing difficulties with dressing and bathing",
+      "locator": "section: 23. Global Deterioration Scale",
+      "sha256": "6bd3062e8c0782b2b429078795002fdcd4d91d0d53cab728473700d09fb5c8de",
+      "source": "guidelines/PMC10363282-dementia-guidelines-tables-fulltext.html"
+    },
+    "question/mcq-c408c16cdd9f3aadc6a0ad05/option/3@52a82dca177aa150b482904fd7bfbe96a0e8c505dd84e67eeb143ee8864a4915": {
+      "firstSix": "Decreased ability to market handle finances",
+      "locator": "section: 23. Global Deterioration Scale",
+      "sha256": "063fb637783e73e8e290a2ee7e491444112e805310eb598d6a190d15f5c390a3",
+      "source": "guidelines/PMC10363282-dementia-guidelines-tables-fulltext.html"
+    },
+    "question/mcq-c408c16cdd9f3aadc6a0ad05/trap@c0ea1562310e136e14cbef9ef4b454d3a8b523883895ad44856f8563880792ca": {
+      "firstSix": "Increasing difficulties with dressing and bathing",
+      "locator": "section: 23. Global Deterioration Scale",
+      "sha256": "6bd3062e8c0782b2b429078795002fdcd4d91d0d53cab728473700d09fb5c8de",
+      "source": "guidelines/PMC10363282-dementia-guidelines-tables-fulltext.html"
+    },
+    "question/mcq-e0cfdb1804a47554235d8af6/opening@331e2322b2bd72e5d7ec858d7e1c018dbdc2381937503b1296e2693f4783534e": {
+      "firstSix": "Memantine hydrochloride extended-release capsules can be",
+      "locator": "section: results[0].dosage_and_administration",
+      "sha256": "3a71db1eb636b863859c2413db00bcfcd615815e97324f58cc6d7ffc4b6a4b55",
+      "source": "guidelines/FDA-label-memantine-ER-capsules-Vangard-2026-openFDA.json"
+    },
+    "question/mcq-e0cfdb1804a47554235d8af6/opening@ca31ea8bb7f21f024ae2e2640b7bbcaa293a834f12b963b4e0708bc19cdaeee0": {
+      "firstSix": "2.3 Dosing in Patients with Renal",
+      "locator": "section: results[0].dosage_and_administration",
+      "sha256": "af8b6df52e81c4b7abbdfcd11137aa36c34293bc647288ddfa1f3788dab5db28",
+      "source": "guidelines/FDA-label-memantine-ER-capsules-Vangard-2026-openFDA.json"
+    },
+    "question/mcq-e0cfdb1804a47554235d8af6/option/0@5b147ea5bef3d15e410b9ff6f565c88c53fc35cf76faf61fb77430d38f103297": {
+      "firstSix": "The entire contents of each memantine",
+      "locator": "section: results[0].dosage_and_administration",
+      "sha256": "5d3555e9f675d1f769d10bed3f2c4cf12e931107f555a0946711d33c9a650e2c",
+      "source": "guidelines/FDA-label-memantine-ER-capsules-Vangard-2026-openFDA.json"
+    },
+    "question/mcq-e0cfdb1804a47554235d8af6/option/0@a65ae416735ff365dac95bad54be3f6a8033ebd2a95a977482493c4f95b874f8": {
+      "firstSix": "The dose should be increased in",
+      "locator": "section: results[0].dosage_and_administration",
+      "sha256": "9f39cd5cbd2a5c580672172ab2c5c1ded7e5a52b98676d41e3a08bd4d313f600",
+      "source": "guidelines/FDA-label-memantine-ER-capsules-Vangard-2026-openFDA.json"
+    },
+    "question/mcq-e0cfdb1804a47554235d8af6/option/1@27dfcecd282449e238752aac4a19dcf34afa7c6ff5eb9376adfe78381b801acd": {
+      "firstSix": "2 DOSAGE AND ADMINISTRATION The recommended",
+      "locator": "section: results[0].dosage_and_administration",
+      "sha256": "5bd162a494c8bf40cfca5c186d49893734ea49c5879321e9aefad566f691e211",
+      "source": "guidelines/FDA-label-memantine-ER-capsules-Vangard-2026-openFDA.json"
+    },
+    "question/mcq-e0cfdb1804a47554235d8af6/option/2@86a21a425f56b0f574c90d67a00e2f648923e240a44d2bae06fb7bcb6cca6403": {
+      "firstSix": "2.3 Dosing in Patients with Renal",
+      "locator": "section: results[0].dosage_and_administration",
+      "sha256": "af8b6df52e81c4b7abbdfcd11137aa36c34293bc647288ddfa1f3788dab5db28",
+      "source": "guidelines/FDA-label-memantine-ER-capsules-Vangard-2026-openFDA.json"
+    },
+    "question/mcq-e0cfdb1804a47554235d8af6/option/3@9c74e454139fa04f1cf4bb40b3ceb6df0fd86d6da4c4cf090820504d2012a4c0": {
+      "firstSix": "Memantine hydrochloride extended-release capsules should not",
+      "locator": "section: results[0].dosage_and_administration",
+      "sha256": "1ebb4c12c35ad8533366d93d5bee17784c38d7626b0195cf06441b1ff1d52b18",
+      "source": "guidelines/FDA-label-memantine-ER-capsules-Vangard-2026-openFDA.json"
+    },
+    "question/mcq-e0cfdb1804a47554235d8af6/trap@81bd1ced1ef4140353a93c400eb0ea8832f54d9edc884eed1ef3db07f1a13465": {
+      "firstSix": "2 DOSAGE AND ADMINISTRATION The recommended",
+      "locator": "section: results[0].dosage_and_administration",
+      "sha256": "5bd162a494c8bf40cfca5c186d49893734ea49c5879321e9aefad566f691e211",
+      "source": "guidelines/FDA-label-memantine-ER-capsules-Vangard-2026-openFDA.json"
+    },
+    "question/mcq-e15914703e5428853d9bf37c/opening@bc15642ea017a6d80de7ca68cb98afd1883a1b854e3bcb088ad1f507f12d2519": {
+      "firstSix": "This includes patients with evidence of",
+      "locator": "section: MRI findings",
+      "sha256": "1e80043a0ddfb544684bce41493ea15a7d64fd05e76b66f30ee62f3a41cc8001",
+      "source": "guidelines/PMC12180672-2025-donanemab-appropriate-use-fulltext.xml"
+    },
+    "question/mcq-e15914703e5428853d9bf37c/option/0@c45544a446cc3efb83775e8449b0dd079be875b41f880abc7765b21a78ba88a9": {
+      "firstSix": "In clinical practice we recommend operationalizing",
+      "locator": "section: MRI findings",
+      "sha256": "946c64c574b86f7ee218c09b2a73a7a27b9e37d89fe9e40404af6ee7bae52a13",
+      "source": "guidelines/PMC12180672-2025-donanemab-appropriate-use-fulltext.xml"
+    },
+    "question/mcq-e15914703e5428853d9bf37c/option/1@aa663c68087359354a86489c020ba5888f6bdc3b5e98849ba4bc3712cf6e536b": {
+      "firstSix": "This includes patients with evidence of",
+      "locator": "section: MRI findings",
+      "sha256": "1e80043a0ddfb544684bce41493ea15a7d64fd05e76b66f30ee62f3a41cc8001",
+      "source": "guidelines/PMC12180672-2025-donanemab-appropriate-use-fulltext.xml"
+    },
+    "question/mcq-e15914703e5428853d9bf37c/option/2@053f54c59c5c27f213d5a7db60a945363d267e8c6d58687ec3ccc1cb33bc8bf3": {
+      "firstSix": "In brief the AUR allow the",
+      "locator": "section: Concomitant medications",
+      "sha256": "6768ec67b71872e2af50292da4b85df209a9b986f1e89369ed7dba97f3ffd00b",
+      "source": "guidelines/PMC12180672-2025-donanemab-appropriate-use-fulltext.xml"
+    },
+    "question/mcq-e15914703e5428853d9bf37c/option/3@afae5314316481270c218c2bce13738b9a9234ea3b963412d0bf98dd374ffa72": {
+      "firstSix": "Baseline MRI findings of prior intracerebral",
+      "locator": "PDF p. 4",
+      "sha256": "17e84a8ede546b62d4a72491ab25a2a276637bb8d1307d1468a2b8adaabd6a84",
+      "source": "guidelines/EMA-Kisunla-product-information-2026.pdf"
+    },
+    "question/mcq-e15914703e5428853d9bf37c/trap@2c6a2039bdc30f4eba09b40c19c852e0272d3b71f3833e5bdee4929f5f03416f": {
+      "firstSix": "Baseline MRI findings of prior intracerebral",
+      "locator": "PDF p. 4",
+      "sha256": "17e84a8ede546b62d4a72491ab25a2a276637bb8d1307d1468a2b8adaabd6a84",
+      "source": "guidelines/EMA-Kisunla-product-information-2026.pdf"
+    },
+    "question/mcq-eaa9f201e7ce140329a116ef/opening@793be751e367d4d2db544ddc7d2b90a9709c8bb6e46a5cb2e84456ce8e0cf419": {
+      "firstSix": "19 TABLE 5Comparison of selected brief",
+      "locator": "section: Examination",
+      "sha256": "b8929092244793f268893487140a3e7681c130322184c9baea44c2c49bf7dbbf",
+      "source": "guidelines/PMC11772712-DETeCD-ADRD-clinical-assessment-instruments-2024-fulltext.xml"
+    },
+    "question/mcq-eaa9f201e7ce140329a116ef/opening@df1f91435ce2ccd9946aad2fdc4ca7dde1d8930643dc9a33881df9131c5bab80": {
+      "firstSix": "19 TABLE 5Comparison of selected brief",
+      "locator": "section: Examination",
+      "sha256": "b8929092244793f268893487140a3e7681c130322184c9baea44c2c49bf7dbbf",
+      "source": "guidelines/PMC11772712-DETeCD-ADRD-clinical-assessment-instruments-2024-fulltext.xml"
+    },
+    "question/mcq-eaa9f201e7ce140329a116ef/option/0@bbeca0ed220d285112673cec3ecaa4c29a3106fe292236300fe8027480351bf1": {
+      "firstSix": "19 TABLE 5Comparison of selected brief",
+      "locator": "section: Examination",
+      "sha256": "b8929092244793f268893487140a3e7681c130322184c9baea44c2c49bf7dbbf",
+      "source": "guidelines/PMC11772712-DETeCD-ADRD-clinical-assessment-instruments-2024-fulltext.xml"
+    },
+    "question/mcq-eaa9f201e7ce140329a116ef/option/1@bd4e061dc770050eaf8b1080c1263baaea3ddb6dddec7a20d250d83de1be4aa6": {
+      "firstSix": "19 TABLE 5Comparison of selected brief",
+      "locator": "section: Examination",
+      "sha256": "b8929092244793f268893487140a3e7681c130322184c9baea44c2c49bf7dbbf",
+      "source": "guidelines/PMC11772712-DETeCD-ADRD-clinical-assessment-instruments-2024-fulltext.xml"
+    },
+    "question/mcq-eaa9f201e7ce140329a116ef/option/2@c69b84294a3b619765e5e0ae143474d7ad4931ebb94fa72f68fd753d4c771060": {
+      "firstSix": "19 TABLE 5Comparison of selected brief",
+      "locator": "section: Examination",
+      "sha256": "b8929092244793f268893487140a3e7681c130322184c9baea44c2c49bf7dbbf",
+      "source": "guidelines/PMC11772712-DETeCD-ADRD-clinical-assessment-instruments-2024-fulltext.xml"
+    },
+    "question/mcq-eaa9f201e7ce140329a116ef/option/3@7d3e48b00179911f5cf53c57930c414e33714b798d53b34162bbc07c75bbd7de": {
+      "firstSix": "19 TABLE 5Comparison of selected brief",
+      "locator": "section: Examination",
+      "sha256": "b8929092244793f268893487140a3e7681c130322184c9baea44c2c49bf7dbbf",
+      "source": "guidelines/PMC11772712-DETeCD-ADRD-clinical-assessment-instruments-2024-fulltext.xml"
+    },
+    "question/mcq-eaa9f201e7ce140329a116ef/trap@fb756b2f5cb1fbf2db90605b25ade3be753a37ab038dc371d1206c35819abc04": {
+      "firstSix": "19 TABLE 5Comparison of selected brief",
+      "locator": "section: Examination",
+      "sha256": "b8929092244793f268893487140a3e7681c130322184c9baea44c2c49bf7dbbf",
+      "source": "guidelines/PMC11772712-DETeCD-ADRD-clinical-assessment-instruments-2024-fulltext.xml"
+    },
+    "question/mcq-f05e5b201b766b57ecb841e2/opening@2f599bb2f2b43bc4a663d521770f98578066b6e53873ec3cc2f750ea950a76eb": {
+      "firstSix": "If signs or symptoms suggest a",
+      "locator": "section: results[0].warnings_and_cautions",
+      "sha256": "e46438618cd126e03657f90fa99aec4c53825eca7b2f1fa2f46a2b49ec328e5a",
+      "source": "guidelines/FDA-label-galantamine-ER-capsules-BryantRanch-2025-openFDA.json"
+    },
+    "question/mcq-f05e5b201b766b57ecb841e2/opening@e58fa7dcdc719a0990002ba27f6eacb6c81c8af624a213588c001e5e2efacc8f": {
+      "firstSix": "2.4 Treatment Interruption If therapy has",
+      "locator": "section: results[0].dosage_and_administration",
+      "sha256": "d1ba8cfb59f5bbc01001b59f987018dc43edb9465c988e7f312f2301a31c8802",
+      "source": "guidelines/FDA-label-galantamine-ER-capsules-BryantRanch-2025-openFDA.json"
+    },
+    "question/mcq-f05e5b201b766b57ecb841e2/option/0@e5a0550ec4f86f6fa41b2771f280b8ba0ac6c6c415478d4f809aeb2e21f446b8": {
+      "firstSix": "2.4 Treatment Interruption If therapy has",
+      "locator": "section: results[0].dosage_and_administration",
+      "sha256": "d1ba8cfb59f5bbc01001b59f987018dc43edb9465c988e7f312f2301a31c8802",
+      "source": "guidelines/FDA-label-galantamine-ER-capsules-BryantRanch-2025-openFDA.json"
+    },
+    "question/mcq-f05e5b201b766b57ecb841e2/option/1@b06622f55c3e66637f8a79fa71b9a99f7e2c20941f80d75cb9e7b3d749b820a0": {
+      "firstSix": "If signs or symptoms suggest a",
+      "locator": "section: results[0].warnings_and_cautions",
+      "sha256": "e46438618cd126e03657f90fa99aec4c53825eca7b2f1fa2f46a2b49ec328e5a",
+      "source": "guidelines/FDA-label-galantamine-ER-capsules-BryantRanch-2025-openFDA.json"
+    },
+    "question/mcq-f05e5b201b766b57ecb841e2/option/2@0ad20319302d47e1c6c62689c4804b6b76614baf62d303540244a14056eee6f0": {
+      "firstSix": "If signs or symptoms suggest a",
+      "locator": "section: results[0].warnings_and_cautions",
+      "sha256": "e46438618cd126e03657f90fa99aec4c53825eca7b2f1fa2f46a2b49ec328e5a",
+      "source": "guidelines/FDA-label-galantamine-ER-capsules-BryantRanch-2025-openFDA.json"
+    },
+    "question/mcq-f05e5b201b766b57ecb841e2/option/3@2c0c6c433a8b7feb7c7d5e7d6b22d413c5b777b5e693dcb34e8000c83df2ea86": {
+      "firstSix": "2.4 Treatment Interruption If therapy has",
+      "locator": "section: results[0].dosage_and_administration",
+      "sha256": "d1ba8cfb59f5bbc01001b59f987018dc43edb9465c988e7f312f2301a31c8802",
+      "source": "guidelines/FDA-label-galantamine-ER-capsules-BryantRanch-2025-openFDA.json"
+    },
+    "question/mcq-f05e5b201b766b57ecb841e2/trap@fffbc56c8b73d4b66a338db8cb7524c681bb56cc629f43a9b5749c21910c06d4": {
+      "firstSix": "If signs or symptoms suggest a",
+      "locator": "section: results[0].warnings_and_cautions",
+      "sha256": "e46438618cd126e03657f90fa99aec4c53825eca7b2f1fa2f46a2b49ec328e5a",
+      "source": "guidelines/FDA-label-galantamine-ER-capsules-BryantRanch-2025-openFDA.json"
+    },
+    "question/mcq-f694c48f21f8f2a221eb1736/opening@7754e640f33d86873e64bebccef061fb431650a685a28ff2f8a117918fd0df2d": {
+      "firstSix": "As rivastigmine has a plasma half-life",
+      "locator": "section: results[0].overdosage",
+      "sha256": "413a1817513cbc1b511533739b03d472057cf69a37296e31a0ba5f73619c2c39",
+      "source": "guidelines/FDA-label-Exelon-patch-rivastigmine-Novartis-2024-openFDA.json"
+    },
+    "question/mcq-f694c48f21f8f2a221eb1736/opening@cdea8060c61b19f7823a4776a0982491ce8304d50d6fe6ef489b192977cd3495": {
+      "firstSix": "Overdosage with cholinesterase inhibitors can result",
+      "locator": "section: results[0].overdosage",
+      "sha256": "12261610eb2991c300a442383dcc2e82737f61c988f5677a9c57596aa7f6d284",
+      "source": "guidelines/FDA-label-Exelon-patch-rivastigmine-Novartis-2024-openFDA.json"
+    },
+    "question/mcq-f694c48f21f8f2a221eb1736/option/0@f16d3e55fbc4e2c9aee635f7512db7cac44b528a31f7c1aabf6f4907cf96061b": {
+      "firstSix": "Interruption of Treatment If dosing is",
+      "locator": "section: results[0].dosage_and_administration",
+      "sha256": "3a25ffba11c8e3471acab49afe525fb0394edbc1ca6cd1da7ac6908aae788525",
+      "source": "guidelines/FDA-label-Exelon-patch-rivastigmine-Novartis-2024-openFDA.json"
+    },
+    "question/mcq-f694c48f21f8f2a221eb1736/option/1@e79ccd53bac811d7b4b530def2f2d3d2204f9fc0417a93ec169ae3b0d03cf702": {
+      "firstSix": "As rivastigmine has a plasma half-life",
+      "locator": "section: results[0].overdosage",
+      "sha256": "413a1817513cbc1b511533739b03d472057cf69a37296e31a0ba5f73619c2c39",
+      "source": "guidelines/FDA-label-Exelon-patch-rivastigmine-Novartis-2024-openFDA.json"
+    },
+    "question/mcq-f694c48f21f8f2a221eb1736/option/2@14cbff47da99d65bb48fb273a8190688e127ed11dea44e8abb0f135c7a07791a": {
+      "firstSix": "Overdosage with cholinesterase inhibitors can result",
+      "locator": "section: results[0].overdosage",
+      "sha256": "12261610eb2991c300a442383dcc2e82737f61c988f5677a9c57596aa7f6d284",
+      "source": "guidelines/FDA-label-Exelon-patch-rivastigmine-Novartis-2024-openFDA.json"
+    },
+    "question/mcq-f694c48f21f8f2a221eb1736/option/2@9b7e07275bd6921e0786d7a98aff041523df870c94d69f17b4f7dc8b31f6fa30": {
+      "firstSix": "Because strategies for the management of",
+      "locator": "section: results[0].overdosage",
+      "sha256": "7e6ae7f9e42a43e0215f1662925ed45bc65707789453732ba72e2d5ee51f3dcb",
+      "source": "guidelines/FDA-label-Exelon-patch-rivastigmine-Novartis-2024-openFDA.json"
+    },
+    "question/mcq-f694c48f21f8f2a221eb1736/option/3@8e929e5b816f30714d8e8f1b5e26521ffd76ba58a670765dc5ea95f591e2e5e8": {
+      "firstSix": "As rivastigmine has a plasma half-life",
+      "locator": "section: results[0].overdosage",
+      "sha256": "413a1817513cbc1b511533739b03d472057cf69a37296e31a0ba5f73619c2c39",
+      "source": "guidelines/FDA-label-Exelon-patch-rivastigmine-Novartis-2024-openFDA.json"
+    },
+    "question/mcq-f694c48f21f8f2a221eb1736/option/3@b9a0826526aff9eb19cbb7a60d4e95a2284d4974168450a4dbe677cf96ec456e": {
+      "firstSix": "Due to the short plasma elimination",
+      "locator": "section: results[0].overdosage",
+      "sha256": "afa08c7b8cbde7151f1213d037eaac703cfc0a2c8bc8d89175877084fba4d769",
+      "source": "guidelines/FDA-label-Exelon-patch-rivastigmine-Novartis-2024-openFDA.json"
+    },
+    "question/mcq-f694c48f21f8f2a221eb1736/trap@48562a64a9dd1f65d9361055810e9b3079fa912ba5963fb43bbd06b322da6a2d": {
+      "firstSix": "As rivastigmine has a plasma half-life",
+      "locator": "section: results[0].overdosage",
+      "sha256": "413a1817513cbc1b511533739b03d472057cf69a37296e31a0ba5f73619c2c39",
+      "source": "guidelines/FDA-label-Exelon-patch-rivastigmine-Novartis-2024-openFDA.json"
+    },
+    "question/mcq-fd3d4f8e09e24ea3041b43c4/opening@887ad6d6294e120c8cf4cbbba5a5e021a03a90210feec4d77ebd38fa46bf0c33": {
+      "firstSix": "For each of these regions therefore",
+      "locator": "PDF p. 19",
+      "sha256": "a0273398fed26f803aa32b917fd081a4c644c2e3eb2e527c336f07a9d90e7a75",
+      "source": "guidelines/PMC9508052-MRI-dementia-imaging-Italian-consensus-2022-fulltext.pdf"
+    },
+    "question/mcq-fd3d4f8e09e24ea3041b43c4/opening@9d27be4bde0df6ada800e05e220bf4b693e0fc87da663cca253de7f8ef67cdd8": {
+      "firstSix": "For each of these regions therefore",
+      "locator": "PDF p. 19",
+      "sha256": "a0273398fed26f803aa32b917fd081a4c644c2e3eb2e527c336f07a9d90e7a75",
+      "source": "guidelines/PMC9508052-MRI-dementia-imaging-Italian-consensus-2022-fulltext.pdf"
+    },
+    "question/mcq-fd3d4f8e09e24ea3041b43c4/option/0@5d7fc6fc96db6ce4c19a2c2bd361d87977e6988b847361b50d0d6b2658223da2": {
+      "firstSix": "For each of these regions therefore",
+      "locator": "PDF p. 19",
+      "sha256": "a0273398fed26f803aa32b917fd081a4c644c2e3eb2e527c336f07a9d90e7a75",
+      "source": "guidelines/PMC9508052-MRI-dementia-imaging-Italian-consensus-2022-fulltext.pdf"
+    },
+    "question/mcq-fd3d4f8e09e24ea3041b43c4/option/1@691f6b81d5baabeef239cc8ef0d6c960587d36b8449e618bdf955b43904a4379": {
+      "firstSix": "For each of these regions therefore",
+      "locator": "PDF p. 19",
+      "sha256": "a0273398fed26f803aa32b917fd081a4c644c2e3eb2e527c336f07a9d90e7a75",
+      "source": "guidelines/PMC9508052-MRI-dementia-imaging-Italian-consensus-2022-fulltext.pdf"
+    },
+    "question/mcq-fd3d4f8e09e24ea3041b43c4/option/2@63871774ff440a7c336526bb8875f5430362bc6832a764e1e57d061e7dc3d4cd": {
+      "firstSix": "For each of these regions therefore",
+      "locator": "PDF p. 19",
+      "sha256": "a0273398fed26f803aa32b917fd081a4c644c2e3eb2e527c336f07a9d90e7a75",
+      "source": "guidelines/PMC9508052-MRI-dementia-imaging-Italian-consensus-2022-fulltext.pdf"
+    },
+    "question/mcq-fd3d4f8e09e24ea3041b43c4/option/2@de7620587b01eb1390818e2fc04b2aee5a71b099bfca538de2ced2e178156159": {
+      "firstSix": "For each of these regions therefore",
+      "locator": "PDF p. 19",
+      "sha256": "a0273398fed26f803aa32b917fd081a4c644c2e3eb2e527c336f07a9d90e7a75",
+      "source": "guidelines/PMC9508052-MRI-dementia-imaging-Italian-consensus-2022-fulltext.pdf"
+    },
+    "question/mcq-fd3d4f8e09e24ea3041b43c4/option/3@0c579d759b80347f8c8969d3bb4b0fa86ea346ddc70b674c4fdf9860e0196e60": {
+      "firstSix": "For each of these regions therefore",
+      "locator": "PDF p. 19",
+      "sha256": "a0273398fed26f803aa32b917fd081a4c644c2e3eb2e527c336f07a9d90e7a75",
+      "source": "guidelines/PMC9508052-MRI-dementia-imaging-Italian-consensus-2022-fulltext.pdf"
+    },
+    "question/mcq-fd3d4f8e09e24ea3041b43c4/trap@da34c02aef15d47511f04eb77be8258814d0f573a1705f50bc7e57aea08fbd78": {
+      "firstSix": "For each of these regions therefore",
+      "locator": "PDF p. 19",
+      "sha256": "a0273398fed26f803aa32b917fd081a4c644c2e3eb2e527c336f07a9d90e7a75",
+      "source": "guidelines/PMC9508052-MRI-dementia-imaging-Italian-consensus-2022-fulltext.pdf"
+    },
+    "question/mcq-fd9dcb77ec8f7ed73d7ffa72/opening@35dc64947b62c64831074a1d979b8f0980caaabe33ccb08bc02508c43e876917": {
+      "firstSix": "The MoCA-MIS6 includes points for the",
+      "locator": "section: Measures",
+      "sha256": "7a8e35bf3d2df7a8ea045620c34b23cc2917bec9ce1cad62f1f9e8b7792fa665",
+      "source": "guidelines/PMC5963962-MoCA-memory-index-2018-fulltext.xml"
+    },
+    "question/mcq-fd9dcb77ec8f7ed73d7ffa72/opening@84b66eae8a791cdec54975184c7976330f641af25ba12ba05506769b3e5aaa58": {
+      "firstSix": "Only the points earned in the",
+      "locator": "section: Measures",
+      "sha256": "fe9c140ec0d0c0dafb997574429a918acea0ada2641996c2fdfb4773319703e5",
+      "source": "guidelines/PMC5963962-MoCA-memory-index-2018-fulltext.xml"
+    },
+    "question/mcq-fd9dcb77ec8f7ed73d7ffa72/option/0@6b6b08a682399e768a4f59614d1dab64747409be288eb985570f093ef36ed0b5": {
+      "firstSix": "The MoCA-MIS6 includes points for the",
+      "locator": "section: Measures",
+      "sha256": "7a8e35bf3d2df7a8ea045620c34b23cc2917bec9ce1cad62f1f9e8b7792fa665",
+      "source": "guidelines/PMC5963962-MoCA-memory-index-2018-fulltext.xml"
+    },
+    "question/mcq-fd9dcb77ec8f7ed73d7ffa72/option/1@5d844c8f564af1a43aaff81d0d95b1c2908a91646315dddb9daaae5aeaf78d18": {
+      "firstSix": "The MoCA-MIS6 includes points for the",
+      "locator": "section: Measures",
+      "sha256": "7a8e35bf3d2df7a8ea045620c34b23cc2917bec9ce1cad62f1f9e8b7792fa665",
+      "source": "guidelines/PMC5963962-MoCA-memory-index-2018-fulltext.xml"
+    },
+    "question/mcq-fd9dcb77ec8f7ed73d7ffa72/option/2@5c291341eb558bae9f24f944eca2085ef533bdfdc9f6f481698d04e7b2004749": {
+      "firstSix": "The MoCA-MIS6 includes points for the",
+      "locator": "section: Measures",
+      "sha256": "7a8e35bf3d2df7a8ea045620c34b23cc2917bec9ce1cad62f1f9e8b7792fa665",
+      "source": "guidelines/PMC5963962-MoCA-memory-index-2018-fulltext.xml"
+    },
+    "question/mcq-fd9dcb77ec8f7ed73d7ffa72/option/3@9113aed74cb9a96371db6a30640cb8c9a590058d15d4a68069fb98b4e58f0af4": {
+      "firstSix": "Only the points earned in the",
+      "locator": "section: Measures",
+      "sha256": "fe9c140ec0d0c0dafb997574429a918acea0ada2641996c2fdfb4773319703e5",
+      "source": "guidelines/PMC5963962-MoCA-memory-index-2018-fulltext.xml"
+    },
+    "question/mcq-fd9dcb77ec8f7ed73d7ffa72/trap@a6fc0a2c22a8a6f21d46151288603558ebab7902c7931822fcb301a0165000c3": {
+      "firstSix": "The MoCA-MIS6 includes points for the",
+      "locator": "section: Measures",
+      "sha256": "7a8e35bf3d2df7a8ea045620c34b23cc2917bec9ce1cad62f1f9e8b7792fa665",
+      "source": "guidelines/PMC5963962-MoCA-memory-index-2018-fulltext.xml"
     }
   },
   "corrections": {

@@ -520307,5 +520307,3525 @@
         "text": "\nTrap: A ratio of 295 mg/g is the highest listed, but the strength of the recommendation also depends on diabetes status.\n\nReference · Hazzard 8e, Ch. 82, pp. 1269, 1275 and KDIGO 2024 Chronic Kidney Disease guideline, Table 3, recommendations 3.6.1 to 3.6.3 and Practice Point 3.6.6."
       }
     ]
+  },
+  {
+    "id": "mcq-a342df1179f8d9e7d9d2bac1",
+    "sourceIndex": 7403,
+    "kind": "practice",
+    "q": "An 82-year-old woman who has started losing track of purchases completes a Mini-Cog. She places the numbers correctly and draws equal-length hands pointing to 11 and 2 for ten past eleven. She recalls one word spontaneously and a second after prompting. How should her performance be classified using the validated dementia cutoff and the alternative intended to increase sensitivity?",
+    "o": [
+      "Score 1, positive by both rules",
+      "Score 3, positive by both rules",
+      "Score 3, positive by one rule",
+      "Score 4, negative by both rules"
+    ],
+    "c": 2,
+    "accepted": [
+      2
+    ],
+    "t": "Hazzard",
+    "explanation": "**Equal hand lengths do not invalidate a correct clock. Her score of 3 falls below the more sensitive cutoff of 4 but reaches the conventional boundary of 3.**\n\n**A. Score 1, positive by both rules.** Discarding the clock because of hand length loses 2 points despite correct hand placement.\n**B. Score 3, positive by both rules.** The conventional screen uses a score below 3, excluding an exact score of 3.\n**C. Score 3, positive by one rule.** The clock earns 2 points and spontaneous recall adds 1. A score of 3 is below 4 but is outside the conventional positive range of 0 to 2.\n**D. Score 4, negative by both rules.** A prompted word earns no credit, so only the first recalled word contributes to the total.\n\nTrap: Score 4 looks plausible if the prompted word is credited, but the recall score requires spontaneous retrieval.\n\nReference · Hazzard 8e, Ch. 59, pp. 903, 906 and Borson, Mini-Cog Instructions for Administration and Scoring, 2016, p. 1 and Abayomi et al., PLoS One 2024, PMC10939258, Introduction.",
+    "ref": "Hazzard 8e, Ch. 59, pp. 903, 906 and Borson, Mini-Cog Instructions for Administration and Scoring, 2016, p. 1 and Abayomi et al., PLoS One 2024, PMC10939258, Introduction",
+    "images": [],
+    "topic": 6,
+    "law": false,
+    "chapter": "59",
+    "chapterTitle": "Dementia Including Alzheimer Disease",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Hazzard 8e and Borson",
+      "locator": "Ch. 59, pp. 903, 906 and Borson, Mini-Cog Instructions for Administration and Scoring, 2016, p. 1 and Abayomi et al., PLoS One 2024, PMC10939258, Introduction",
+      "outcome": "VERIFIED"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Score 1, positive by both rules.** Discarding the clock because of hand length loses 2 points despite correct hand placement."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Score 3, positive by both rules.** The conventional screen uses a score below 3, excluding an exact score of 3."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Score 3, positive by one rule.** The clock earns 2 points and spontaneous recall adds 1. A score of 3 is below 4 but is outside the conventional positive range of 0 to 2."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Score 4, negative by both rules.** A prompted word earns no credit, so only the first recalled word contributes to the total."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**Equal hand lengths do not invalidate a correct clock. Her score of 3 falls below the more sensitive cutoff of 4 but reaches the conventional boundary of 3.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Score 4 looks plausible if the prompted word is credited, but the recall score requires spontaneous retrieval.\n\nReference · Hazzard 8e, Ch. 59, pp. 903, 906 and Borson, Mini-Cog Instructions for Administration and Scoring, 2016, p. 1 and Abayomi et al., PLoS One 2024, PMC10939258, Introduction."
+      }
+    ]
+  },
+  {
+    "id": "mcq-fd9dcb77ec8f7ed73d7ffa72",
+    "sourceIndex": 7404,
+    "kind": "practice",
+    "q": "A 71-year-old retired teacher has increasing difficulty learning new routes. On the Montreal Cognitive Assessment she freely recalls two of five words after the delay. She retrieves another word with a category cue and recognizes one more when offered choices. The remaining word is missed. Which entries belong in the overall test's delayed recall component and the separate Memory Index Score, respectively?",
+    "o": [
+      "2 points and 8 points",
+      "4 points and 8 points",
+      "2 points and 9 points",
+      "4 points and 9 points"
+    ],
+    "c": 2,
+    "accepted": [
+      2
+    ],
+    "t": "Hazzard",
+    "explanation": "**Free retrieval contributes 2 points to the overall test. Weighting the successive levels of recall gives a separate memory index of 9.**\n\n**A. 2 points and 8 points.** This credits the category cue but omits the single index point earned by successful recognition.\n**B. 4 points and 8 points.** This credits both prompted words in the overall test while omitting the recognition point from the index.\n**C. 2 points and 9 points.** The two free recalls earn 6 index points, the category cue adds 2 and recognition adds 1.\n**D. 4 points and 9 points.** The index is correct, but neither of the two prompted responses contributes to the overall test score.\n\nTrap: An index of 8 points counts free and category-cued retrieval but overlooks the final recognition credit.\n\nReference · Hazzard 8e, Ch. 59, pp. 903, 906 and Kaur et al., Alzheimer Dis Assoc Disord 2018, PMC5963962, Measures and Atri et al., Alzheimers Dement 2025, PMC11772712, Examination.",
+    "ref": "Hazzard 8e, Ch. 59, pp. 903, 906 and Kaur et al., Alzheimer Dis Assoc Disord 2018, PMC5963962, Measures and Atri et al., Alzheimers Dement 2025, PMC11772712, Examination",
+    "images": [],
+    "topic": 6,
+    "law": false,
+    "chapter": "59",
+    "chapterTitle": "Dementia Including Alzheimer Disease",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Hazzard 8e and Kaur et al.",
+      "locator": "Ch. 59, pp. 903, 906 and Kaur et al., Alzheimer Dis Assoc Disord 2018, PMC5963962, Measures and Atri et al., Alzheimers Dement 2025, PMC11772712, Examination",
+      "outcome": "VERIFIED"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". 2 points and 8 points.** This credits the category cue but omits the single index point earned by successful recognition."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". 4 points and 8 points.** This credits both prompted words in the overall test while omitting the recognition point from the index."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". 2 points and 9 points.** The two free recalls earn 6 index points, the category cue adds 2 and recognition adds 1."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". 4 points and 9 points.** The index is correct, but neither of the two prompted responses contributes to the overall test score."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**Free retrieval contributes 2 points to the overall test. Weighting the successive levels of recall gives a separate memory index of 9.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: An index of 8 points counts free and category-cued retrieval but overlooks the final recognition credit.\n\nReference · Hazzard 8e, Ch. 59, pp. 903, 906 and Kaur et al., Alzheimer Dis Assoc Disord 2018, PMC5963962, Measures and Atri et al., Alzheimers Dement 2025, PMC11772712, Examination."
+      }
+    ]
+  },
+  {
+    "id": "mcq-4c7a19716c92973b4f692bca",
+    "sourceIndex": 7405,
+    "kind": "practice",
+    "q": "A 79-year-old woman undergoing the Short Blessed Test gives the correct year but the wrong month. She estimates the time 50 minutes late. She skips one number counting backwards and needs the examiner to supply December before reciting the remaining months in reverse correctly. On delayed recall she changes only the street number. Which weighted error total should guide interpretation?",
+    "o": [
+      "12 points",
+      "10 points",
+      "7 points",
+      "9 points"
+    ],
+    "c": 3,
+    "accepted": [
+      3
+    ],
+    "t": "Hazzard",
+    "explanation": "**The month error adds 3 points. The counting error, prompt and incorrect street number add 2 each, for a total of 9.**\n\n**A. 12 points.** Her estimate is within the permitted hour, so the time item contributes no additional 3 points.\n**B. 10 points.** The wrong month carries weight 3, whereas the heavier weight of 4 applies to a wrong year.\n**C. 7 points.** Supplying December incurs a 2-point penalty even though she completes the remaining sequence correctly.\n**D. 9 points.** The error weights for counting, reverse months and recall are each 2, added to the 3 for the wrong month.\n\nTrap: The total of 7 points overlooks the prompt needed to start the reverse sequence, which counts even when the subsequent months are correct.\n\nReference · Hazzard 8e, Ch. 59, pp. 903, 906 and Short Blessed Test, Washington University version, administration and scoring, PDF pp. 2 and 3 and Atri et al., Alzheimers Dement 2025, PMC11772712, Table 4.",
+    "ref": "Hazzard 8e, Ch. 59, pp. 903, 906 and Short Blessed Test, Washington University version, administration and scoring, PDF pp. 2 and 3 and Atri et al., Alzheimers Dement 2025, PMC11772712, Table 4",
+    "images": [],
+    "topic": 6,
+    "law": false,
+    "chapter": "59",
+    "chapterTitle": "Dementia Including Alzheimer Disease",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Hazzard 8e and Short Blessed Test",
+      "locator": "Ch. 59, pp. 903, 906 and Short Blessed Test, Washington University version, administration and scoring, PDF pp. 2 and 3 and Atri et al., Alzheimers Dement 2025, PMC11772712, Table 4",
+      "outcome": "VERIFIED"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". 12 points.** Her estimate is within the permitted hour, so the time item contributes no additional 3 points."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". 10 points.** The wrong month carries weight 3, whereas the heavier weight of 4 applies to a wrong year."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". 7 points.** Supplying December incurs a 2-point penalty even though she completes the remaining sequence correctly."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". 9 points.** The error weights for counting, reverse months and recall are each 2, added to the 3 for the wrong month."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**The month error adds 3 points. The counting error, prompt and incorrect street number add 2 each, for a total of 9.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: The total of 7 points overlooks the prompt needed to start the reverse sequence, which counts even when the subsequent months are correct.\n\nReference · Hazzard 8e, Ch. 59, pp. 903, 906 and Short Blessed Test, Washington University version, administration and scoring, PDF pp. 2 and 3 and Atri et al., Alzheimers Dement 2025, PMC11772712, Table 4."
+      }
+    ]
+  },
+  {
+    "id": "mcq-2b50ba11151bd22735b7abdf",
+    "sourceIndex": 7406,
+    "kind": "practice",
+    "q": "An 83-year-old man in rehabilitation repeats two words on his first attempt and all three after instruction is repeated. He gives the correct month and weekday but is one year behind. Later he recalls two words spontaneously and the third with a cue. Which score and category should be recorded on the Brief Interview for Mental Status?",
+    "o": [
+      "11 points, moderate impairment",
+      "14 points, intact cognition",
+      "12 points, moderate impairment",
+      "13 points, intact cognition"
+    ],
+    "c": 2,
+    "accepted": [
+      2
+    ],
+    "t": "Hazzard",
+    "explanation": "**The initial repetition contributes 2 points, temporal orientation 5 and delayed recall 5. The total of 12 is at the upper boundary of moderate impairment.**\n\n**A. 11 points, moderate impairment.** A word retrieved after cueing earns 1 point, which is missed if credit is confined to spontaneous recall.\n**B. 14 points, intact cognition.** Both the first repetition and the year earn 2 of 3 points, leaving him two points short of this total.\n**C. 12 points, moderate impairment.** His 12 points fall within the moderate range of 8 to 12, immediately below the intact range.\n**D. 13 points, intact cognition.** Repetition is scored on the first attempt, so successful relearning does not raise the initial 2 to 3.\n\nTrap: The 13 points needed for intact cognition appear attainable after repetition, but the initial attempt determines that component.\n\nReference · Hazzard 8e, Ch. 59, pp. 903, 906 and Brief Interview for Mental Status, admission instrument version 1.5, items C0200 to C0500, PDF pp. 5–6 and Atri et al., Alzheimers Dement 2025, PMC11772712, Table 4.",
+    "ref": "Hazzard 8e, Ch. 59, pp. 903, 906 and Brief Interview for Mental Status, admission instrument version 1.5, items C0200 to C0500, PDF pp. 5–6 and Atri et al., Alzheimers Dement 2025, PMC11772712, Table 4",
+    "images": [],
+    "topic": 6,
+    "law": false,
+    "chapter": "59",
+    "chapterTitle": "Dementia Including Alzheimer Disease",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Hazzard 8e and Brief Interview for Mental Status",
+      "locator": "Ch. 59, pp. 903, 906 and Brief Interview for Mental Status, admission instrument version 1.5, items C0200 to C0500, PDF pp. 5–6 and Atri et al., Alzheimers Dement 2025, PMC11772712, Table 4",
+      "outcome": "VERIFIED"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". 11 points, moderate impairment.** A word retrieved after cueing earns 1 point, which is missed if credit is confined to spontaneous recall."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". 14 points, intact cognition.** Both the first repetition and the year earn 2 of 3 points, leaving him two points short of this total."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". 12 points, moderate impairment.** His 12 points fall within the moderate range of 8 to 12, immediately below the intact range."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". 13 points, intact cognition.** Repetition is scored on the first attempt, so successful relearning does not raise the initial 2 to 3."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**The initial repetition contributes 2 points, temporal orientation 5 and delayed recall 5. The total of 12 is at the upper boundary of moderate impairment.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: The 13 points needed for intact cognition appear attainable after repetition, but the initial attempt determines that component.\n\nReference · Hazzard 8e, Ch. 59, pp. 903, 906 and Brief Interview for Mental Status, admission instrument version 1.5, items C0200 to C0500, PDF pp. 5–6 and Atri et al., Alzheimers Dement 2025, PMC11772712, Table 4."
+      }
+    ]
+  },
+  {
+    "id": "mcq-9d8168f4d2e49d9ba778d0ef",
+    "sourceIndex": 7407,
+    "kind": "practice",
+    "q": "A 76-year-old man who struggles with unfamiliar appointments takes the Mini-Addenbrooke's Cognitive Examination. He scores 3 for temporal orientation, 6 for learning a name and address, 6 for animal fluency, 4 for clock drawing and 3 for delayed address recall. How should the result be interpreted against the two proposed screening cutoffs?",
+    "o": [
+      "19 points, both cutoffs reached",
+      "22 points, broader cutoff alone",
+      "25 points, broader cutoff alone",
+      "22 points, both cutoffs reached"
+    ],
+    "c": 1,
+    "accepted": [
+      1
+    ],
+    "t": "Hazzard",
+    "explanation": "**Initial learning and delayed recall both count. The total of 22 meets the broader screening criterion but lies just outside the more specific range.**\n\n**A. 19 points, both cutoffs reached.** Omitting the 3 delayed recall points overlooks a scored component distinct from initial learning.\n**B. 22 points, broader cutoff alone.** A total of 22 meets the broader cutoff of 25 or less but exceeds the stricter cutoff of 21 or less.\n**C. 25 points, broader cutoff alone.** Using 6 points for both memory trials ignores that delayed recall earned only 3.\n**D. 22 points, both cutoffs reached.** The more specific range ends at 21, so including 22 would extend it one point too far.\n\nTrap: A total of 19 points would appear to clear the stricter cutoff because it leaves out the delayed address trial.\n\nReference · Hazzard 8e, Ch. 59, pp. 903, 906 and Atri et al., Alzheimers Dement 2025, PMC11772712, Tables 4 and 5 and Hsieh et al., Dement Geriatr Cogn Disord 2015, PMC4774042, Discussion.",
+    "ref": "Hazzard 8e, Ch. 59, pp. 903, 906 and Atri et al., Alzheimers Dement 2025, PMC11772712, Tables 4 and 5 and Hsieh et al., Dement Geriatr Cogn Disord 2015, PMC4774042, Discussion",
+    "images": [],
+    "topic": 6,
+    "law": false,
+    "chapter": "59",
+    "chapterTitle": "Dementia Including Alzheimer Disease",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Hazzard 8e and Atri et al.",
+      "locator": "Ch. 59, pp. 903, 906 and Atri et al., Alzheimers Dement 2025, PMC11772712, Tables 4 and 5 and Hsieh et al., Dement Geriatr Cogn Disord 2015, PMC4774042, Discussion",
+      "outcome": "VERIFIED"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". 19 points, both cutoffs reached.** Omitting the 3 delayed recall points overlooks a scored component distinct from initial learning."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". 22 points, broader cutoff alone.** A total of 22 meets the broader cutoff of 25 or less but exceeds the stricter cutoff of 21 or less."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". 25 points, broader cutoff alone.** Using 6 points for both memory trials ignores that delayed recall earned only 3."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". 22 points, both cutoffs reached.** The more specific range ends at 21, so including 22 would extend it one point too far."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**Initial learning and delayed recall both count. The total of 22 meets the broader screening criterion but lies just outside the more specific range.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: A total of 19 points would appear to clear the stricter cutoff because it leaves out the delayed address trial.\n\nReference · Hazzard 8e, Ch. 59, pp. 903, 906 and Atri et al., Alzheimers Dement 2025, PMC11772712, Tables 4 and 5 and Hsieh et al., Dement Geriatr Cogn Disord 2015, PMC4774042, Discussion."
+      }
+    ]
+  },
+  {
+    "id": "mcq-eaa9f201e7ce140329a116ef",
+    "sourceIndex": 7408,
+    "kind": "practice",
+    "q": "Two older adults are assessed for subtle functional changes. A 79-year-old man who left school after 9 years without a diploma scores 25 on the Saint Louis University Mental Status Examination. A 76-year-old college graduate with 16 years of education scores 26. Using education-specific screening thresholds, which interpretation should guide further evaluation?",
+    "o": [
+      "The woman alone is positive",
+      "The man alone screens positive",
+      "Both assessments are positive",
+      "Both assessments are negative"
+    ],
+    "c": 0,
+    "accepted": [
+      0
+    ],
+    "t": "Hazzard",
+    "explanation": "**The higher score crosses the screening threshold because it belongs to the more educated patient. His 25 reaches the lower boundary of the normal range for his education.**\n\n**A. The woman alone is positive.** At her education level the screening threshold is below 27, whereas his is below 25.\n**B. The man alone screens positive.** His lower raw result remains outside the positive range, which ends at 24 for his education.\n**C. Both assessments are positive.** Applying the threshold below 27 to both overlooks the lower cutoff for his 9 years of schooling.\n**D. Both assessments are negative.** Although 25 clears his threshold, her score of 26 is still below the required 27.\n\nTrap: Calling both assessments positive would apply the higher educational threshold to a man who completed 9 years.\n\nReference · Hazzard 8e, Ch. 59, pp. 903, 906 and Atri et al., Alzheimers Dement 2025, PMC11772712, Table 5 and Loveless et al., Alzheimers Dement 2026, PMC13736156, section 3.3.10.",
+    "ref": "Hazzard 8e, Ch. 59, pp. 903, 906 and Atri et al., Alzheimers Dement 2025, PMC11772712, Table 5 and Loveless et al., Alzheimers Dement 2026, PMC13736156, section 3.3.10",
+    "images": [],
+    "topic": 6,
+    "law": false,
+    "chapter": "59",
+    "chapterTitle": "Dementia Including Alzheimer Disease",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Hazzard 8e and Atri et al.",
+      "locator": "Ch. 59, pp. 903, 906 and Atri et al., Alzheimers Dement 2025, PMC11772712, Table 5 and Loveless et al., Alzheimers Dement 2026, PMC13736156, section 3.3.10",
+      "outcome": "VERIFIED"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". The woman alone is positive.** At her education level the screening threshold is below 27, whereas his is below 25."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". The man alone screens positive.** His lower raw result remains outside the positive range, which ends at 24 for his education."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Both assessments are positive.** Applying the threshold below 27 to both overlooks the lower cutoff for his 9 years of schooling."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Both assessments are negative.** Although 25 clears his threshold, her score of 26 is still below the required 27."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**The higher score crosses the screening threshold because it belongs to the more educated patient. His 25 reaches the lower boundary of the normal range for his education.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Calling both assessments positive would apply the higher educational threshold to a man who completed 9 years.\n\nReference · Hazzard 8e, Ch. 59, pp. 903, 906 and Atri et al., Alzheimers Dement 2025, PMC11772712, Table 5 and Loveless et al., Alzheimers Dement 2026, PMC13736156, section 3.3.10."
+      }
+    ]
+  },
+  {
+    "id": "mcq-00987594080cf36e1c803269",
+    "sourceIndex": 7409,
+    "kind": "practice",
+    "q": "A 77-year-old woman with new difficulty following conversations is assessed with the Mini-Mental State Examination. She hears the instructions clearly and repeats one of the three targets on the first presentation. Across six learning attempts she repeats up to two at a time, eventually producing each target on at least one occasion but never all three together. Which entry best describes registration and the interpretability of delayed recall?",
+    "o": [
+      "Registration 2, retention uncertain",
+      "Registration 1, retention uncertain",
+      "Registration 1, retention assessable",
+      "Registration 3, retention assessable"
+    ],
+    "c": 1,
+    "accepted": [
+      1
+    ],
+    "t": "Hazzard",
+    "explanation": "**Registration is scored from the first repetition. Failure to learn the complete set within six attempts makes delayed recall uninterpretable.**\n\n**A. Registration 2, retention uncertain.** The best trial contained two words, but registration uses the first repetition rather than the best performance.\n**B. Registration 1, retention uncertain.** One correct initial response earns 1 point. Incomplete acquisition prevents a meaningful test of later retention.\n**C. Registration 1, retention assessable.** The initial score is correct but the complete set was never learned within the six permitted trials.\n**D. Registration 3, retention assessable.** Producing different words across separate trials neither earns full initial credit nor establishes learning of all three together.\n\nTrap: Registration of 2 looks reasonable from her best trial, but later attempts serve learning rather than initial scoring.\n\nReference · Hazzard 8e, Ch. 59, pp. 903, 906 and Schneider, Alzheimers and Dementia Guidelines and Tables 2023, PMC10363282, section 19, Immediate Recall.",
+    "ref": "Hazzard 8e, Ch. 59, pp. 903, 906 and Schneider, Alzheimers and Dementia Guidelines and Tables 2023, PMC10363282, section 19, Immediate Recall",
+    "images": [],
+    "topic": 6,
+    "law": false,
+    "chapter": "59",
+    "chapterTitle": "Dementia Including Alzheimer Disease",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Hazzard 8e and Schneider",
+      "locator": "Ch. 59, pp. 903, 906 and Schneider, Alzheimers and Dementia Guidelines and Tables 2023, PMC10363282, section 19, Immediate Recall",
+      "outcome": "VERIFIED"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Registration 2, retention uncertain.** The best trial contained two words, but registration uses the first repetition rather than the best performance."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Registration 1, retention uncertain.** One correct initial response earns 1 point. Incomplete acquisition prevents a meaningful test of later retention."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Registration 1, retention assessable.** The initial score is correct but the complete set was never learned within the six permitted trials."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Registration 3, retention assessable.** Producing different words across separate trials neither earns full initial credit nor establishes learning of all three together."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**Registration is scored from the first repetition. Failure to learn the complete set within six attempts makes delayed recall uninterpretable.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Registration of 2 looks reasonable from her best trial, but later attempts serve learning rather than initial scoring.\n\nReference · Hazzard 8e, Ch. 59, pp. 903, 906 and Schneider, Alzheimers and Dementia Guidelines and Tables 2023, PMC10363282, section 19, Immediate Recall."
+      }
+    ]
+  },
+  {
+    "id": "mcq-897aa8a85a9edc6ca329417b",
+    "sourceIndex": 7410,
+    "kind": "practice",
+    "q": "A 77-year-old man has consistent slight forgetfulness with partial recollection of recent events. His Clinical Dementia Rating interview yields a memory rating of 0.5, orientation 1, judgment 1, home and hobbies 0.5 and personal care 0. He appears capable during brief social exchanges but now needs his wife to accompany him shopping because he cannot manage purchases. Which global rating should be recorded?",
+    "o": [
+      "Very mild decline at 0.5",
+      "Moderate decline at 2",
+      "Normal function at 0",
+      "Mild impairment at 1"
+    ],
+    "c": 3,
+    "accepted": [
+      3
+    ],
+    "t": "Hazzard",
+    "explanation": "**Loss of independent shopping brings community affairs to 1. Three secondary ratings now reach 1, raising the global score to 1 despite the memory rating of 0.5.**\n\n**A. Very mild decline at 0.5.** This would fit fewer than three secondary ratings at 1 or above, but casual social appearance obscures his loss of independence.\n**B. Moderate decline at 2.** With a memory rating of 0.5 the global rating can rise to 1 but cannot reach 2.\n**C. Normal function at 0.** A memory rating of 0.5 rules out a global score of 0 even when personal care is preserved.\n**D. Mild impairment at 1.** Community affairs joins orientation and judgment at 1, meeting the three-category rule for a memory rating of 0.5.\n\nTrap: Very mild decline at 0.5 would miss that impaired shopping counts even when the patient still looks well at social gatherings.\n\nReference · Hazzard 8e, Ch. 59, pp. 902, 907 and Knight Alzheimer Disease Research Center, Clinical Dementia Rating Scoring Rules, memory as primary category and Schneider 2023, PMC10363282, section 22.",
+    "ref": "Hazzard 8e, Ch. 59, pp. 902, 907 and Knight Alzheimer Disease Research Center, Clinical Dementia Rating Scoring Rules, memory as primary category and Schneider 2023, PMC10363282, section 22",
+    "images": [],
+    "topic": 6,
+    "law": false,
+    "chapter": "59",
+    "chapterTitle": "Dementia Including Alzheimer Disease",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Hazzard 8e and Knight Alzheimer Disease Research Center",
+      "locator": "Ch. 59, pp. 902, 907 and Knight Alzheimer Disease Research Center, Clinical Dementia Rating Scoring Rules, memory as primary category and Schneider 2023, PMC10363282, section 22",
+      "outcome": "VERIFIED"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Very mild decline at 0.5.** This would fit fewer than three secondary ratings at 1 or above, but casual social appearance obscures his loss of independence."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Moderate decline at 2.** With a memory rating of 0.5 the global rating can rise to 1 but cannot reach 2."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Normal function at 0.** A memory rating of 0.5 rules out a global score of 0 even when personal care is preserved."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Mild impairment at 1.** Community affairs joins orientation and judgment at 1, meeting the three-category rule for a memory rating of 0.5."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**Loss of independent shopping brings community affairs to 1. Three secondary ratings now reach 1, raising the global score to 1 despite the memory rating of 0.5.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Very mild decline at 0.5 would miss that impaired shopping counts even when the patient still looks well at social gatherings.\n\nReference · Hazzard 8e, Ch. 59, pp. 902, 907 and Knight Alzheimer Disease Research Center, Clinical Dementia Rating Scoring Rules, memory as primary category and Schneider 2023, PMC10363282, section 22."
+      }
+    ]
+  },
+  {
+    "id": "mcq-7b32f92dbfd71597681c7561",
+    "sourceIndex": 7411,
+    "kind": "practice",
+    "q": "An 81-year-old woman undergoing a Clinical Dementia Rating interview has scores of 1 for memory, 0.5 for orientation, 1 for judgment and 1 for community affairs. Cognitive difficulty has forced her to abandon complex sewing and demanding household tasks, but she still manages routine chores. A shoulder injury means her husband fastens her clothing. She initiates and directs her personal care independently. Which sum of boxes reflects her cognitive disability?",
+    "o": [
+      "6.5 with dressing dependence",
+      "4.5 with self-care intact",
+      "4.0 with slight hobby loss",
+      "5.5 with prompts to dress"
+    ],
+    "c": 1,
+    "accepted": [
+      1
+    ],
+    "t": "Hazzard",
+    "explanation": "**Home and hobbies contributes 1 and personal care contributes zero. Adding these to the four previously rated boxes gives 4.5.**\n\n**A. 6.5 with dressing dependence.** Dressing help can warrant 2 points when caused by cognitive loss, but hers is due to the shoulder injury.\n**B. 4.5 with self-care intact.** Abandoning complex hobbies represents definite mild impairment at home, while physical help alone earns no cognitive disability points.\n**C. 4.0 with slight hobby loss.** A half point describes slight impairment in hobbies, short of the definite loss of demanding tasks described here.\n**D. 5.5 with prompts to dress.** Adding 1 for personal care requires cognitive prompting, whereas she directs her routine independently.\n\nTrap: Dressing dependence at 6.5 would mistake physical assistance with clothing for dependence caused by cognitive impairment.\n\nReference · Hazzard 8e, Ch. 59, pp. 902, 907 and Schneider 2023, PMC10363282, section 22 and Knight Alzheimer Disease Research Center, Clinical Dementia Rating Scoring Rules and Atri et al. 2025, PMC11772712, Table 3.",
+    "ref": "Hazzard 8e, Ch. 59, pp. 902, 907 and Schneider 2023, PMC10363282, section 22 and Knight Alzheimer Disease Research Center, Clinical Dementia Rating Scoring Rules and Atri et al. 2025, PMC11772712, Table 3",
+    "images": [],
+    "topic": 6,
+    "law": false,
+    "chapter": "59",
+    "chapterTitle": "Dementia Including Alzheimer Disease",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Hazzard 8e and Schneider 2023",
+      "locator": "Ch. 59, pp. 902, 907 and Schneider 2023, PMC10363282, section 22 and Knight Alzheimer Disease Research Center, Clinical Dementia Rating Scoring Rules and Atri et al. 2025, PMC11772712, Table 3",
+      "outcome": "VERIFIED"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". 6.5 with dressing dependence.** Dressing help can warrant 2 points when caused by cognitive loss, but hers is due to the shoulder injury."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". 4.5 with self-care intact.** Abandoning complex hobbies represents definite mild impairment at home, while physical help alone earns no cognitive disability points."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". 4.0 with slight hobby loss.** A half point describes slight impairment in hobbies, short of the definite loss of demanding tasks described here."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". 5.5 with prompts to dress.** Adding 1 for personal care requires cognitive prompting, whereas she directs her routine independently."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**Home and hobbies contributes 1 and personal care contributes zero. Adding these to the four previously rated boxes gives 4.5.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Dressing dependence at 6.5 would mistake physical assistance with clothing for dependence caused by cognitive impairment.\n\nReference · Hazzard 8e, Ch. 59, pp. 902, 907 and Schneider 2023, PMC10363282, section 22 and Knight Alzheimer Disease Research Center, Clinical Dementia Rating Scoring Rules and Atri et al. 2025, PMC11772712, Table 3."
+      }
+    ]
+  },
+  {
+    "id": "mcq-c408c16cdd9f3aadc6a0ad05",
+    "sourceIndex": 7412,
+    "kind": "practice",
+    "q": "An 80-year-old man with Alzheimer dementia stopped managing purchases and finances last year. He now cannot recall his home address and would be unsafe living without assistance. His daughter chooses clothing appropriate to the weather. Once the clothes are set out, he dresses and bathes independently. Which stage best describes his current function on the Global Deterioration Scale?",
+    "o": [
+      "Stage 5",
+      "Stage 3",
+      "Stage 6",
+      "Stage 4"
+    ],
+    "c": 0,
+    "accepted": [
+      0
+    ],
+    "t": "Hazzard",
+    "explanation": "**Loss of essential personal information and the need for help selecting clothes favor stage 5. Dressing himself remains possible after the choice is made.**\n\n**A. Stage 5.** He now needs help to live safely and to choose clothing, beyond the loss of financial skills alone.\n**B. Stage 3.** Deficits limited to demanding occupational or social roles would underestimate his dependence for everyday decisions.\n**C. Stage 6.** At this stage difficulty extends to dressing and bathing themselves, which he still accomplishes independently.\n**D. Stage 4.** Difficulty handling purchases and finances fit this earlier level, but he has since lost a major fact about his current life.\n\nTrap: Stage 6 is tempting because help with clothing has begun, but selecting clothes and physically dressing are distinct milestones.\n\nReference · Hazzard 8e, Ch. 59, pp. 902, 907 and Schneider 2023, PMC10363282, section 23, Global Deterioration Scale and Atri et al. 2025, PMC11772712, Table 3.",
+    "ref": "Hazzard 8e, Ch. 59, pp. 902, 907 and Schneider 2023, PMC10363282, section 23, Global Deterioration Scale and Atri et al. 2025, PMC11772712, Table 3",
+    "images": [],
+    "topic": 6,
+    "law": false,
+    "chapter": "59",
+    "chapterTitle": "Dementia Including Alzheimer Disease",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Hazzard 8e and Schneider 2023",
+      "locator": "Ch. 59, pp. 902, 907 and Schneider 2023, PMC10363282, section 23, Global Deterioration Scale and Atri et al. 2025, PMC11772712, Table 3",
+      "outcome": "VERIFIED"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Stage 5.** He now needs help to live safely and to choose clothing, beyond the loss of financial skills alone."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Stage 3.** Deficits limited to demanding occupational or social roles would underestimate his dependence for everyday decisions."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Stage 6.** At this stage difficulty extends to dressing and bathing themselves, which he still accomplishes independently."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Stage 4.** Difficulty handling purchases and finances fit this earlier level, but he has since lost a major fact about his current life."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**Loss of essential personal information and the need for help selecting clothes favor stage 5. Dressing himself remains possible after the choice is made.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Stage 6 is tempting because help with clothing has begun, but selecting clothes and physically dressing are distinct milestones.\n\nReference · Hazzard 8e, Ch. 59, pp. 902, 907 and Schneider 2023, PMC10363282, section 23, Global Deterioration Scale and Atri et al. 2025, PMC11772712, Table 3."
+      }
+    ]
+  },
+  {
+    "id": "mcq-33298c600f96e10e8f1cebae",
+    "sourceIndex": 7413,
+    "kind": "practice",
+    "q": "A 78-year-old woman with Alzheimer dementia needs advice about routine household tasks once each week and reminders of family names once each month. She carries out the chores herself, spends most days alone safely and walks to nearby shops independently. She needs no further assistance. Which level on the Dependence Scale follows from the frequency and type of these supports?",
+    "o": [
+      "Level 3",
+      "Level 4",
+      "Level 1",
+      "Level 2"
+    ],
+    "c": 3,
+    "accepted": [
+      3
+    ],
+    "t": "Hazzard",
+    "explanation": "**Weekly advice on chores reaches the frequent category and establishes dependence level 2. Occasional reminders about names do not raise the level further.**\n\n**A. Level 3.** She needs neither supervision while awake nor accompaniment outside or during bathing or meals.\n**B. Level 4.** This would require help such as dressing, regular toileting assistance or feeding beyond the reported reminders.\n**C. Level 1.** A single occasional reminder would fit, but the help with chores reaches the weekly frequency threshold.\n**D. Level 2.** Weekly advice gives the first item a score of 2, sufficient for this level even before considering the monthly reminders.\n\nTrap: Level 3 would follow from a need for supervision, not from adding the weekly and monthly item scores together.\n\nReference · Hazzard 8e, Ch. 59, pp. 902, 907 and Schneider 2023, PMC10363282, section 25, Dependence Scale and Derivation of Dependence Level.",
+    "ref": "Hazzard 8e, Ch. 59, pp. 902, 907 and Schneider 2023, PMC10363282, section 25, Dependence Scale and Derivation of Dependence Level",
+    "images": [],
+    "topic": 6,
+    "law": false,
+    "chapter": "59",
+    "chapterTitle": "Dementia Including Alzheimer Disease",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Hazzard 8e and Schneider 2023",
+      "locator": "Ch. 59, pp. 902, 907 and Schneider 2023, PMC10363282, section 25, Dependence Scale and Derivation of Dependence Level",
+      "outcome": "VERIFIED"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Level 3.** She needs neither supervision while awake nor accompaniment outside or during bathing or meals."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Level 4.** This would require help such as dressing, regular toileting assistance or feeding beyond the reported reminders."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Level 1.** A single occasional reminder would fit, but the help with chores reaches the weekly frequency threshold."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Level 2.** Weekly advice gives the first item a score of 2, sufficient for this level even before considering the monthly reminders."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**Weekly advice on chores reaches the frequent category and establishes dependence level 2. Occasional reminders about names do not raise the level further.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Level 3 would follow from a need for supervision, not from adding the weekly and monthly item scores together.\n\nReference · Hazzard 8e, Ch. 59, pp. 902, 907 and Schneider 2023, PMC10363282, section 25, Dependence Scale and Derivation of Dependence Level."
+      }
+    ]
+  },
+  {
+    "id": "mcq-8a2759e27b8504dd997ebc9a",
+    "sourceIndex": 7414,
+    "kind": "practice",
+    "q": "During the cognitive subscale of the Alzheimer’s Disease Assessment Scale in a 74-year-old woman with early dementia, the examiner presents a set of 12 target words and later intermixes the targets with 12 distractors. Once she understands the task she recognizes the targets accurately. Before each subsequent trial she needs the rule explained again despite fluent conversation and intact comprehension during interview. Which component of the cognitive subscale should capture that specific difficulty?",
+    "o": [
+      "Recognition of the target words",
+      "Retention of the directions",
+      "Learning on the word recall list",
+      "Comprehension of spoken language"
+    ],
+    "c": 1,
+    "accepted": [
+      1
+    ],
+    "t": "Hazzard",
+    "explanation": "**Repeated explanation during the recognition trials belongs to remembering test instructions. Accurate target selection once prompted distinguishes this problem from a recognition deficit.**\n\n**A. Recognition of the target words.** This item concerns distinguishing the 12 learned words from distractors, which she does accurately after clarification.\n**B. Retention of the directions.** The need for repeated instruction is rated separately during word recognition, even when subsequent selections are correct.\n**C. Learning on the word recall list.** The separate recall task uses a list of 10 words across three trials rather than the recognition set of 12.\n**D. Comprehension of spoken language.** The rating depends on understanding during conversation, which remains intact outside the task.\n\nTrap: Recognition of target words is being tested when the difficulty occurs, but the error concerns the task rule rather than which words she heard.\n\nReference · Hazzard 8e, Ch. 59, pp. 902, 906 and Schneider 2023, PMC10363282, section 28, Alzheimer’s Disease Assessment Scale cognitive subscale, item descriptions.",
+    "ref": "Hazzard 8e, Ch. 59, pp. 902, 906 and Schneider 2023, PMC10363282, section 28, Alzheimer’s Disease Assessment Scale cognitive subscale, item descriptions",
+    "images": [],
+    "topic": 6,
+    "law": false,
+    "chapter": "59",
+    "chapterTitle": "Dementia Including Alzheimer Disease",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Hazzard 8e and Schneider 2023",
+      "locator": "Ch. 59, pp. 902, 906 and Schneider 2023, PMC10363282, section 28, Alzheimer’s Disease Assessment Scale cognitive subscale, item descriptions",
+      "outcome": "VERIFIED"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Recognition of the target words.** This item concerns distinguishing the 12 learned words from distractors, which she does accurately after clarification."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Retention of the directions.** The need for repeated instruction is rated separately during word recognition, even when subsequent selections are correct."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Learning on the word recall list.** The separate recall task uses a list of 10 words across three trials rather than the recognition set of 12."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Comprehension of spoken language.** The rating depends on understanding during conversation, which remains intact outside the task."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**Repeated explanation during the recognition trials belongs to remembering test instructions. Accurate target selection once prompted distinguishes this problem from a recognition deficit.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Recognition of target words is being tested when the difficulty occurs, but the error concerns the task rule rather than which words she heard.\n\nReference · Hazzard 8e, Ch. 59, pp. 902, 906 and Schneider 2023, PMC10363282, section 28, Alzheimer’s Disease Assessment Scale cognitive subscale, item descriptions."
+      }
+    ]
+  },
+  {
+    "id": "mcq-185ccfdd69682ae6ea13f37e",
+    "sourceIndex": 7415,
+    "kind": "practice",
+    "q": "A 73-year-old woman is evaluated for progressive errors in navigation. On coronal magnetic resonance imaging, the left choroid fissure is moderately widened, the temporal horn is enlarged and hippocampal height is reduced. On the right the fissure alone is widened. Which interpretation best fits the side-specific medial temporal atrophy ratings using an age boundary of 75?",
+    "o": [
+      "Normal on both sides",
+      "Abnormal on the left alone",
+      "Abnormal on the right alone",
+      "Abnormal on both sides"
+    ],
+    "c": 1,
+    "accepted": [
+      1
+    ],
+    "t": "Hazzard",
+    "explanation": "**The left side scores 2 and the right scores 1. A unilateral score of 2 is abnormal before age 75 on this visual scale.**\n\n**A. Normal on both sides.** Requiring bilateral scores of 2 overlooks the separate unilateral criterion for patients younger than 75.\n**B. Abnormal on the left alone.** The left horn and hippocampal changes bring that side to 2, which qualifies unilaterally at age 73.\n**C. Abnormal on the right alone.** The isolated fissure change is milder than the combined left-sided findings that reach grade 2.\n**D. Abnormal on both sides.** Right-sided fissure widening with preserved horn and hippocampus scores 1, below the abnormal threshold.\n\nTrap: Calling both sides normal would apply the bilateral requirement for grade 2 despite her age below 75.\n\nReference · Hazzard 8e, Ch. 59, pp. 906, 910 and Pizzini et al., Radiol Med 2022, PMC9508052, Table 4, PDF p. 18.",
+    "ref": "Hazzard 8e, Ch. 59, pp. 906, 910 and Pizzini et al., Radiol Med 2022, PMC9508052, Table 4, PDF p. 18",
+    "images": [],
+    "topic": 6,
+    "law": false,
+    "chapter": "59",
+    "chapterTitle": "Dementia Including Alzheimer Disease",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Hazzard 8e and Pizzini et al.",
+      "locator": "Ch. 59, pp. 906, 910 and Pizzini et al., Radiol Med 2022, PMC9508052, Table 4, PDF p. 18",
+      "outcome": "VERIFIED"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Normal on both sides.** Requiring bilateral scores of 2 overlooks the separate unilateral criterion for patients younger than 75."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Abnormal on the left alone.** The left horn and hippocampal changes bring that side to 2, which qualifies unilaterally at age 73."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Abnormal on the right alone.** The isolated fissure change is milder than the combined left-sided findings that reach grade 2."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Abnormal on both sides.** Right-sided fissure widening with preserved horn and hippocampus scores 1, below the abnormal threshold."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**The left side scores 2 and the right scores 1. A unilateral score of 2 is abnormal before age 75 on this visual scale.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Calling both sides normal would apply the bilateral requirement for grade 2 despite her age below 75.\n\nReference · Hazzard 8e, Ch. 59, pp. 906, 910 and Pizzini et al., Radiol Med 2022, PMC9508052, Table 4, PDF p. 18."
+      }
+    ]
+  },
+  {
+    "id": "mcq-fd3d4f8e09e24ea3041b43c4",
+    "sourceIndex": 7416,
+    "kind": "practice",
+    "q": "An 80-year-old man with slowing and impaired judgment undergoes magnetic resonance imaging. Frontal white matter shows early confluence on the left and diffuse involvement of the entire region on the right. The left basal ganglia contain two separate 4 mm lesions and the right basal ganglia a single 4 mm lesion. All other regions are clear. Which frontal and basal ganglia totals, respectively, belong on the bilateral Age-Related White Matter Changes scale?",
+    "o": [
+      "4 frontal, 4 ganglionic",
+      "4 frontal, 3 ganglionic",
+      "5 frontal, 3 ganglionic",
+      "5 frontal, 4 ganglionic"
+    ],
+    "c": 2,
+    "accepted": [
+      2
+    ],
+    "t": "Hazzard",
+    "explanation": "**The frontal subtotal is 5 and the basal ganglia subtotal is 3. Two discrete ganglionic lesions score differently from a confluent lesion.**\n\n**A. 4 frontal, 4 ganglionic.** Equal totals would undercount diffuse frontal involvement and overcount discrete left ganglionic foci.\n**B. 4 frontal, 3 ganglionic.** Diffuse involvement of the entire right frontal region merits 3 points even without information about the superficial fibers.\n**C. 5 frontal, 3 ganglionic.** Early and diffuse frontal involvement score 2 and 3. Multiple separate ganglionic lesions score 2 on one side and a single 4 mm focus scores 1 on the other.\n**D. 5 frontal, 4 ganglionic.** The two left ganglionic foci would require confluence to earn 3 points instead of 2.\n\nTrap: The total of 4 ganglionic points treats multiple discrete lesions as confluent even though those appearances receive different scores.\n\nReference · Hazzard 8e, Ch. 59, pp. 906, 910 and Pizzini et al., Radiol Med 2022, PMC9508052, Table 6, PDF p. 19.",
+    "ref": "Hazzard 8e, Ch. 59, pp. 906, 910 and Pizzini et al., Radiol Med 2022, PMC9508052, Table 6, PDF p. 19",
+    "images": [],
+    "topic": 6,
+    "law": false,
+    "chapter": "59",
+    "chapterTitle": "Dementia Including Alzheimer Disease",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Hazzard 8e and Pizzini et al.",
+      "locator": "Ch. 59, pp. 906, 910 and Pizzini et al., Radiol Med 2022, PMC9508052, Table 6, PDF p. 19",
+      "outcome": "VERIFIED"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". 4 frontal, 4 ganglionic.** Equal totals would undercount diffuse frontal involvement and overcount discrete left ganglionic foci."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". 4 frontal, 3 ganglionic.** Diffuse involvement of the entire right frontal region merits 3 points even without information about the superficial fibers."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". 5 frontal, 3 ganglionic.** Early and diffuse frontal involvement score 2 and 3. Multiple separate ganglionic lesions score 2 on one side and a single 4 mm focus scores 1 on the other."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". 5 frontal, 4 ganglionic.** The two left ganglionic foci would require confluence to earn 3 points instead of 2."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**The frontal subtotal is 5 and the basal ganglia subtotal is 3. Two discrete ganglionic lesions score differently from a confluent lesion.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: The total of 4 ganglionic points treats multiple discrete lesions as confluent even though those appearances receive different scores.\n\nReference · Hazzard 8e, Ch. 59, pp. 906, 910 and Pizzini et al., Radiol Med 2022, PMC9508052, Table 6, PDF p. 19."
+      }
+    ]
+  },
+  {
+    "id": "mcq-0936527a457777a6474e0b39",
+    "sourceIndex": 7417,
+    "kind": "practice",
+    "q": "An 82-year-old man with progressive amnesia develops a sudden additional loss of function. Urgent brain magnetic resonance imaging already includes high-resolution structural images for hippocampal volume and fluid-suppressed images of white matter disease. The neurologist also needs to identify a recent small infarct and document previous microscopic bleeding. Which two acquisitions best answer the outstanding questions?",
+    "o": [
+      "Diffusion and coronal hippocampal views",
+      "Axial posterior fossa and coronal temporal views",
+      "Susceptibility and additional cortical views",
+      "Diffusion and susceptibility weighting"
+    ],
+    "c": 3,
+    "accepted": [
+      3
+    ],
+    "t": "Hazzard",
+    "explanation": "**Diffusion weighting assesses recent ischemia. Susceptibility weighting reveals prior microscopic hemorrhage.**\n\n**A. Diffusion and coronal hippocampal views.** The first detects recent ischemia but the second characterizes medial temporal atrophy rather than microbleeds.\n**B. Axial posterior fossa and coronal temporal views.** These views help characterize anatomy and signal abnormalities but omit both targeted assessments.\n**C. Susceptibility and additional cortical views.** The first assesses previous hemorrhage but structural cortical views do not substitute for diffusion in recent ischemia.\n**D. Diffusion and susceptibility weighting.** These sequences address recent lacunar injury and small deposits from prior bleeding, respectively.\n\nTrap: Diffusion and coronal hippocampal views address the recent decline and the longstanding amnesia but leave the bleeding question unanswered.\n\nReference · Hazzard 8e, Ch. 59, pp. 906, 910 and Pizzini et al., Radiol Med 2022, PMC9508052, Tables 1 and 2, PDF p. 17 and Dickerson et al., Alzheimers Dement 2025, PMC11772716, Table 4.",
+    "ref": "Hazzard 8e, Ch. 59, pp. 906, 910 and Pizzini et al., Radiol Med 2022, PMC9508052, Tables 1 and 2, PDF p. 17 and Dickerson et al., Alzheimers Dement 2025, PMC11772716, Table 4",
+    "images": [],
+    "topic": 6,
+    "law": false,
+    "chapter": "59",
+    "chapterTitle": "Dementia Including Alzheimer Disease",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Hazzard 8e and Pizzini et al.",
+      "locator": "Ch. 59, pp. 906, 910 and Pizzini et al., Radiol Med 2022, PMC9508052, Tables 1 and 2, PDF p. 17 and Dickerson et al., Alzheimers Dement 2025, PMC11772716, Table 4",
+      "outcome": "VERIFIED"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Diffusion and coronal hippocampal views.** The first detects recent ischemia but the second characterizes medial temporal atrophy rather than microbleeds."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Axial posterior fossa and coronal temporal views.** These views help characterize anatomy and signal abnormalities but omit both targeted assessments."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Susceptibility and additional cortical views.** The first assesses previous hemorrhage but structural cortical views do not substitute for diffusion in recent ischemia."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Diffusion and susceptibility weighting.** These sequences address recent lacunar injury and small deposits from prior bleeding, respectively."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**Diffusion weighting assesses recent ischemia. Susceptibility weighting reveals prior microscopic hemorrhage.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Diffusion and coronal hippocampal views address the recent decline and the longstanding amnesia but leave the bleeding question unanswered.\n\nReference · Hazzard 8e, Ch. 59, pp. 906, 910 and Pizzini et al., Radiol Med 2022, PMC9508052, Tables 1 and 2, PDF p. 17 and Dickerson et al., Alzheimers Dement 2025, PMC11772716, Table 4."
+      }
+    ]
+  },
+  {
+    "id": "mcq-51b128385ac3f69b01bb3229",
+    "sourceIndex": 7418,
+    "kind": "practice",
+    "q": "A dementia specialist considers amyloid positron emission tomography for four patients aged 71 to 82 with objective cognitive decline. All have undergone structural imaging and recent cerebrospinal fluid testing. In three, the aim is to clarify a suspected Alzheimer cause that would change care. In one, the aim is to measure severity after diagnosis. Which referral is best supported?",
+    "o": [
+      "Severity tracking after biomarker confirmation",
+      "Isolated high phosphorylated tau, normal ratios",
+      "Clarification after concordant abnormal ratios",
+      "Clarification after borderline ratios"
+    ],
+    "c": 3,
+    "accepted": [
+      3
+    ],
+    "t": "Hazzard",
+    "explanation": "**Ratios near their decision thresholds leave genuine uncertainty about brain amyloid. Imaging can clarify that uncertainty when the result will alter care.**\n\n**A. Severity tracking after biomarker confirmation.** Following severity with serial amyloid imaging has a rating of 1 because further deposition often plateaus.\n**B. Isolated high phosphorylated tau, normal ratios.** Clearly normal ratios are more informative than an isolated rise in phosphorylated tau and usually obviate amyloid imaging.\n**C. Clarification after concordant abnormal ratios.** A conclusive abnormal profile rarely needs confirmation by another amyloid test and receives a rating of 3.\n**D. Clarification after borderline ratios.** Inconclusive ratios carry an appropriateness rating of 8 out of 9 for amyloid imaging.\n\nTrap: Isolated high phosphorylated tau with normal ratios can look discordant, but the two ratios generally settle the amyloid question.\n\nKey note: Hazzard describes amyloid imaging as a research tool. Updated guidance instead supports selected diagnostic use when spinal fluid testing is inconclusive.\n\nReference · Hazzard 8e, Ch. 59, pp. 906, 910 and Rabinovici et al., Alzheimers Dement 2025, PMC11772739, scenarios 8, 10 and 11.",
+    "ref": "Hazzard 8e, Ch. 59, pp. 906, 910 and Rabinovici et al., Alzheimers Dement 2025, PMC11772739, scenarios 8, 10 and 11",
+    "images": [],
+    "topic": 6,
+    "law": false,
+    "chapter": "59",
+    "chapterTitle": "Dementia Including Alzheimer Disease",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Hazzard 8e and Rabinovici et al.",
+      "locator": "Ch. 59, pp. 906, 910 and Rabinovici et al., Alzheimers Dement 2025, PMC11772739, scenarios 8, 10 and 11",
+      "outcome": "VERIFIED"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Severity tracking after biomarker confirmation.** Following severity with serial amyloid imaging has a rating of 1 because further deposition often plateaus."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Isolated high phosphorylated tau, normal ratios.** Clearly normal ratios are more informative than an isolated rise in phosphorylated tau and usually obviate amyloid imaging."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Clarification after concordant abnormal ratios.** A conclusive abnormal profile rarely needs confirmation by another amyloid test and receives a rating of 3."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Clarification after borderline ratios.** Inconclusive ratios carry an appropriateness rating of 8 out of 9 for amyloid imaging."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**Ratios near their decision thresholds leave genuine uncertainty about brain amyloid. Imaging can clarify that uncertainty when the result will alter care.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Isolated high phosphorylated tau with normal ratios can look discordant, but the two ratios generally settle the amyloid question.\n\nKey note: Hazzard describes amyloid imaging as a research tool. Updated guidance instead supports selected diagnostic use when spinal fluid testing is inconclusive.\n\nReference · Hazzard 8e, Ch. 59, pp. 906, 910 and Rabinovici et al., Alzheimers Dement 2025, PMC11772739, scenarios 8, 10 and 11."
+      }
+    ]
+  },
+  {
+    "id": "mcq-6331114cf491ca2d1b94f2f7",
+    "sourceIndex": 7419,
+    "kind": "practice",
+    "q": "A specialist clinic reviews referrals for amyloid or tau positron emission tomography. Each patient has completed a comprehensive assessment. In patients with unexplained objective impairment, knowing whether Alzheimer disease is responsible would change care. In which situation is either tracer independently considered appropriate for the stated purpose?",
+    "o": [
+      "Clarifying documented amnesia with work errors at 63",
+      "Clarifying typical late-onset amnestic impairment at 71",
+      "Exploring subjective decline with normal testing at 81",
+      "Tracking severity in confirmed Alzheimer dementia at 76"
+    ],
+    "c": 0,
+    "accepted": [
+      0
+    ],
+    "t": "Hazzard",
+    "explanation": "**Objective impairment presenting before age 65 supports diagnostic use of either tracer when Alzheimer disease is suspected and uncertainty remains.**\n\n**A. Clarifying documented amnesia with work errors at 63.** The age at presentation places this syndrome in the younger group, with tau rated 8 alongside amyloid at 9.\n**B. Clarifying typical late-onset amnestic impairment at 71.** For a typical amnestic syndrome starting at 65 or later, amyloid is appropriate at 8 but tau remains uncertain at 6.\n**C. Exploring subjective decline with normal testing at 81.** Even in higher-risk subjective decline, tau is rarely appropriate at 2 and amyloid is uncertain at 6.\n**D. Tracking severity in confirmed Alzheimer dementia at 76.** Routine tracking relies on clinical assessment. Serial amyloid imaging is rarely appropriate and serial tau imaging remains uncertain.\n\nTrap: Tracking severity in confirmed Alzheimer dementia addresses progression, whereas the younger patient still needs an etiologic diagnosis.\n\nKey note: Hazzard describes tau imaging as limited to research. The newer criteria instead support clinical evaluation of selected younger patients.\n\nReference · Hazzard 8e, Ch. 59, pp. 907, 910 and Rabinovici et al., Alzheimers Dement 2025, PMC11772739, scenarios 4 to 6 and 8.",
+    "ref": "Hazzard 8e, Ch. 59, pp. 907, 910 and Rabinovici et al., Alzheimers Dement 2025, PMC11772739, scenarios 4 to 6 and 8",
+    "images": [],
+    "topic": 6,
+    "law": false,
+    "chapter": "59",
+    "chapterTitle": "Dementia Including Alzheimer Disease",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Hazzard 8e and Rabinovici et al.",
+      "locator": "Ch. 59, pp. 907, 910 and Rabinovici et al., Alzheimers Dement 2025, PMC11772739, scenarios 4 to 6 and 8",
+      "outcome": "VERIFIED"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Clarifying documented amnesia with work errors at 63.** The age at presentation places this syndrome in the younger group, with tau rated 8 alongside amyloid at 9."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Clarifying typical late-onset amnestic impairment at 71.** For a typical amnestic syndrome starting at 65 or later, amyloid is appropriate at 8 but tau remains uncertain at 6."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Exploring subjective decline with normal testing at 81.** Even in higher-risk subjective decline, tau is rarely appropriate at 2 and amyloid is uncertain at 6."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Tracking severity in confirmed Alzheimer dementia at 76.** Routine tracking relies on clinical assessment. Serial amyloid imaging is rarely appropriate and serial tau imaging remains uncertain."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**Objective impairment presenting before age 65 supports diagnostic use of either tracer when Alzheimer disease is suspected and uncertainty remains.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Tracking severity in confirmed Alzheimer dementia addresses progression, whereas the younger patient still needs an etiologic diagnosis.\n\nKey note: Hazzard describes tau imaging as limited to research. The newer criteria instead support clinical evaluation of selected younger patients.\n\nReference · Hazzard 8e, Ch. 59, pp. 907, 910 and Rabinovici et al., Alzheimers Dement 2025, PMC11772739, scenarios 4 to 6 and 8."
+      }
+    ]
+  },
+  {
+    "id": "mcq-4265869a0e4b87c1a6e40792",
+    "sourceIndex": 7420,
+    "kind": "practice",
+    "q": "A 77-year-old woman has gradually lost the ability to manage finances and medications because of progressive impairment of memory and reasoning. Clinical evaluation favors Alzheimer disease. The family asks about future decline, and the specialist is comparing the roles of amyloid and tau positron emission tomography specifically for prognosis. Which assessment of appropriateness best fits her current functional stage?",
+    "o": [
+      "Both tracers rated appropriate",
+      "Tau appropriate, amyloid uncertain",
+      "Amyloid rarely appropriate, tau uncertain",
+      "Amyloid appropriate, tau uncertain"
+    ],
+    "c": 1,
+    "accepted": [
+      1
+    ],
+    "t": "Hazzard",
+    "explanation": "**Loss of independence places her in the dementia group. For prognosis at this stage, tau imaging is appropriate and amyloid imaging remains uncertain.**\n\n**A. Both tracers rated appropriate.** This pairing fits prognosis in mild cognitive impairment, with ratings of 8 for amyloid and 7 for tau while independence is largely preserved.\n**B. Tau appropriate, amyloid uncertain.** The prognostic ratings in dementia are 7 for tau and 4 for amyloid on the nine-point scale.\n**C. Amyloid rarely appropriate, tau uncertain.** Amyloid at 1 and tau at 4 fit serial assessment of severity after biomarker confirmation rather than this prognostic question.\n**D. Amyloid appropriate, tau uncertain.** Amyloid at 8 and tau at 6 fit diagnosis of a typical late-onset amnestic syndrome, a different aim from prognosis.\n\nTrap: Having both tracers rated appropriate imports the prognostic ratings for mild impairment despite loss of independent medication management.\n\nKey note: Hazzard describes both scans as research tools. The updated criteria instead distinguish their clinical roles by stage and purpose.\n\nReference · Hazzard 8e, Ch. 59, pp. 907, 910 and Rabinovici et al., Alzheimers Dement 2025, PMC11772739, scenarios 6, 8, 12 and 13.",
+    "ref": "Hazzard 8e, Ch. 59, pp. 907, 910 and Rabinovici et al., Alzheimers Dement 2025, PMC11772739, scenarios 6, 8, 12 and 13",
+    "images": [],
+    "topic": 6,
+    "law": false,
+    "chapter": "59",
+    "chapterTitle": "Dementia Including Alzheimer Disease",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Hazzard 8e and Rabinovici et al.",
+      "locator": "Ch. 59, pp. 907, 910 and Rabinovici et al., Alzheimers Dement 2025, PMC11772739, scenarios 6, 8, 12 and 13",
+      "outcome": "VERIFIED"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Both tracers rated appropriate.** This pairing fits prognosis in mild cognitive impairment, with ratings of 8 for amyloid and 7 for tau while independence is largely preserved."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Tau appropriate, amyloid uncertain.** The prognostic ratings in dementia are 7 for tau and 4 for amyloid on the nine-point scale."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Amyloid rarely appropriate, tau uncertain.** Amyloid at 1 and tau at 4 fit serial assessment of severity after biomarker confirmation rather than this prognostic question."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Amyloid appropriate, tau uncertain.** Amyloid at 8 and tau at 6 fit diagnosis of a typical late-onset amnestic syndrome, a different aim from prognosis."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**Loss of independence places her in the dementia group. For prognosis at this stage, tau imaging is appropriate and amyloid imaging remains uncertain.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Having both tracers rated appropriate imports the prognostic ratings for mild impairment despite loss of independent medication management.\n\nKey note: Hazzard describes both scans as research tools. The updated criteria instead distinguish their clinical roles by stage and purpose.\n\nReference · Hazzard 8e, Ch. 59, pp. 907, 910 and Rabinovici et al., Alzheimers Dement 2025, PMC11772739, scenarios 6, 8, 12 and 13."
+      }
+    ]
+  },
+  {
+    "id": "mcq-6ef717a88d47ab2f6479551e",
+    "sourceIndex": 7421,
+    "kind": "practice",
+    "q": "A 78-year-old man can no longer manage medication changes or settle his bills because he makes sequencing errors. His wife confirms a marked decline. Comprehensive testing documents substantial executive impairment with intact learning, language, perception, attention and social cognition. Delirium and major psychiatric illness have been excluded. Which classification fits the distinction between major neurocognitive disorder and the 2011 core clinical dementia syndrome?",
+    "o": [
+      "Major disorder alone",
+      "Major disorder and dementia",
+      "Mild disorder and dementia",
+      "Mild disorder alone"
+    ],
+    "c": 0,
+    "accepted": [
+      0
+    ],
+    "t": "Hazzard",
+    "explanation": "**Substantial loss of independence from a single affected domain can establish major neurocognitive disorder. It falls short of clinical dementia under the two-domain rule.**\n\n**A. Major disorder alone.** Multiple affected tasks can arise from one impaired domain, which is sufficient for major disorder when independence is lost.\n**B. Major disorder and dementia.** The clinical dementia criteria require two affected domains. Financial errors and medication sequencing both reflect executive dysfunction here.\n**C. Mild disorder and dementia.** The assistance needed exceeds mild disorder and the assessment identifies only one impaired domain.\n**D. Mild disorder alone.** Mild disorder requires retained independence despite possible extra effort or compensatory strategies.\n\nTrap: A dementia diagnosis would count two lost activities as though each demonstrated a different cognitive deficit.\n\nReference · Hazzard 8e, Ch. 59, pp. 894, 895 and Schneider 2023, PMC10363282, section 7 and McKhann et al. 2011, PMC3312024, section 2.",
+    "ref": "Hazzard 8e, Ch. 59, pp. 894, 895 and Schneider 2023, PMC10363282, section 7 and McKhann et al. 2011, PMC3312024, section 2",
+    "images": [],
+    "topic": 6,
+    "law": false,
+    "chapter": "59",
+    "chapterTitle": "Dementia Including Alzheimer Disease",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Hazzard 8e and Schneider 2023",
+      "locator": "Ch. 59, pp. 894, 895 and Schneider 2023, PMC10363282, section 7 and McKhann et al. 2011, PMC3312024, section 2",
+      "outcome": "VERIFIED"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Major disorder alone.** Multiple affected tasks can arise from one impaired domain, which is sufficient for major disorder when independence is lost."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Major disorder and dementia.** The clinical dementia criteria require two affected domains. Financial errors and medication sequencing both reflect executive dysfunction here."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Mild disorder and dementia.** The assistance needed exceeds mild disorder and the assessment identifies only one impaired domain."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Mild disorder alone.** Mild disorder requires retained independence despite possible extra effort or compensatory strategies."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**Substantial loss of independence from a single affected domain can establish major neurocognitive disorder. It falls short of clinical dementia under the two-domain rule.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: A dementia diagnosis would count two lost activities as though each demonstrated a different cognitive deficit.\n\nReference · Hazzard 8e, Ch. 59, pp. 894, 895 and Schneider 2023, PMC10363282, section 7 and McKhann et al. 2011, PMC3312024, section 2."
+      }
+    ]
+  },
+  {
+    "id": "mcq-bc43b6f0e6c4e50515ff5472",
+    "sourceIndex": 7422,
+    "kind": "practice",
+    "q": "A 74-year-old man with slowly progressive memory and language impairment has unrevealing structural imaging, normal blood count, vitamin B12, thyroid and metabolic testing and no acute confusion. His clinician has already arranged inflammatory markers. He has no specific infectious, toxic or autoimmune clues. Which blood measurement completes the first tier of the four-tier cognitive workup before selectively pursuing less common causes?",
+    "o": [
+      "Serum methylmalonic acid",
+      "Antinuclear antibodies",
+      "Circulating homocysteine",
+      "Serum protein electrophoresis"
+    ],
+    "c": 2,
+    "accepted": [
+      2
+    ],
+    "t": "Hazzard",
+    "explanation": "**Homocysteine belongs in the broad initial laboratory panel. The other measurements are selected according to risk factors or abnormalities on initial testing.**\n\n**A. Serum methylmalonic acid.** This is a second-tier measurement selected in light of the clinical profile or initial laboratory findings.\n**B. Antinuclear antibodies.** These are targeted second-tier tests and the history supplies no specific autoimmune indication.\n**C. Circulating homocysteine.** This belongs with vitamin B12 and thyroid testing in the first tier even when the presentation is typical.\n**D. Serum protein electrophoresis.** This belongs in the selective second tier rather than the broad initial panel.\n\nTrap: Methylmalonic acid is closely related to vitamin assessment but belongs to the selective second tier in this framework.\n\nKey note: Hazzard includes folate in its suggested testing. The newer tiered approach instead includes homocysteine routinely and selects folate testing according to the presentation.\n\nReference · Hazzard 8e, Ch. 59, pp. 903, 906 and Dickerson et al., Alzheimers Dement 2025, PMC11772716, Table 4 and recommendation 15.",
+    "ref": "Hazzard 8e, Ch. 59, pp. 903, 906 and Dickerson et al., Alzheimers Dement 2025, PMC11772716, Table 4 and recommendation 15",
+    "images": [],
+    "topic": 6,
+    "law": false,
+    "chapter": "59",
+    "chapterTitle": "Dementia Including Alzheimer Disease",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Hazzard 8e and Dickerson et al.",
+      "locator": "Ch. 59, pp. 903, 906 and Dickerson et al., Alzheimers Dement 2025, PMC11772716, Table 4 and recommendation 15",
+      "outcome": "VERIFIED"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Serum methylmalonic acid.** This is a second-tier measurement selected in light of the clinical profile or initial laboratory findings."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Antinuclear antibodies.** These are targeted second-tier tests and the history supplies no specific autoimmune indication."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Circulating homocysteine.** This belongs with vitamin B12 and thyroid testing in the first tier even when the presentation is typical."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Serum protein electrophoresis.** This belongs in the selective second tier rather than the broad initial panel."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**Homocysteine belongs in the broad initial laboratory panel. The other measurements are selected according to risk factors or abnormalities on initial testing.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Methylmalonic acid is closely related to vitamin assessment but belongs to the selective second tier in this framework.\n\nKey note: Hazzard includes folate in its suggested testing. The newer tiered approach instead includes homocysteine routinely and selects folate testing according to the presentation.\n\nReference · Hazzard 8e, Ch. 59, pp. 903, 906 and Dickerson et al., Alzheimers Dement 2025, PMC11772716, Table 4 and recommendation 15."
+      }
+    ]
+  },
+  {
+    "id": "mcq-e15914703e5428853d9bf37c",
+    "sourceIndex": 7423,
+    "kind": "practice",
+    "q": "A 73-year-old woman has mild Alzheimer dementia with confirmed amyloid pathology and one apolipoprotein E epsilon 4 allele. Before donanemab, brain imaging shows three old lacunes, two punctate microhemorrhages and a Fazekas score of 2. She takes aspirin 100 mg daily as her sole antithrombotic. Which finding meets an exclusion criterion based on the extent of vascular disease?",
+    "o": [
+      "The degree of white matter change",
+      "The burden of small deep infarcts",
+      "The daily antiplatelet exposure",
+      "The number of old hemorrhagic foci"
+    ],
+    "c": 1,
+    "accepted": [
+      1
+    ],
+    "t": "Hazzard",
+    "explanation": "**More than two lacunar infarcts suggest a substantial vascular contribution and warrant exclusion from donanemab under the clinical selection criteria.**\n\n**A. The degree of white matter change.** Severe white matter disease corresponds to a Fazekas score of 3, above her score of 2.\n**B. The burden of small deep infarcts.** Her three lacunes exceed the cutoff of two for this vascular exclusion.\n**C. The daily antiplatelet exposure.** The dose of 100 mg daily is below the permitted monotherapy limit of 325 mg/day.\n**D. The number of old hemorrhagic foci.** The numerical exclusion requires more than four microhemorrhages, whereas she has two.\n\nTrap: The number of old hemorrhagic foci deserves attention, but two microhemorrhages fall short of the numerical exclusion while three lacunes exceed theirs.\n\nReference · Hazzard 8e, Ch. 59, pp. 911, 914 and Rabinovici et al., Donanemab appropriate use recommendations 2025, PMC12180672, sections on imaging and concomitant medications, and Kisunla European product information, sections 4.1 to 4.4.",
+    "ref": "Hazzard 8e, Ch. 59, pp. 911, 914 and Rabinovici et al., Donanemab appropriate use recommendations 2025, PMC12180672, sections on imaging and concomitant medications, and Kisunla European product information, sections 4.1 to 4.4",
+    "images": [],
+    "topic": 6,
+    "law": false,
+    "chapter": "59",
+    "chapterTitle": "Dementia Including Alzheimer Disease",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Hazzard 8e and Rabinovici et al.",
+      "locator": "Ch. 59, pp. 911, 914 and Rabinovici et al., Donanemab appropriate use recommendations 2025, PMC12180672, sections on imaging and concomitant medications, and Kisunla European product information, sections 4.1 to 4.4",
+      "outcome": "VERIFIED"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". The degree of white matter change.** Severe white matter disease corresponds to a Fazekas score of 3, above her score of 2."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". The burden of small deep infarcts.** Her three lacunes exceed the cutoff of two for this vascular exclusion."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". The daily antiplatelet exposure.** The dose of 100 mg daily is below the permitted monotherapy limit of 325 mg/day."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". The number of old hemorrhagic foci.** The numerical exclusion requires more than four microhemorrhages, whereas she has two."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**More than two lacunar infarcts suggest a substantial vascular contribution and warrant exclusion from donanemab under the clinical selection criteria.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: The number of old hemorrhagic foci deserves attention, but two microhemorrhages fall short of the numerical exclusion while three lacunes exceed theirs.\n\nReference · Hazzard 8e, Ch. 59, pp. 911, 914 and Rabinovici et al., Donanemab appropriate use recommendations 2025, PMC12180672, sections on imaging and concomitant medications, and Kisunla European product information, sections 4.1 to 4.4."
+      }
+    ]
+  },
+  {
+    "id": "mcq-8a5c84ea858a449d8ec7bf6c",
+    "sourceIndex": 7424,
+    "kind": "practice",
+    "q": "A 79-year-old woman with moderate Alzheimer dementia and hip osteoarthritis reports little discomfort in clinic. At home she grimaces and pushes carers away during afternoon transfers. She can describe pain during movement but forgets it soon afterward. After an analgesic adjustment the family reports less resistance, although she now appears drowsy. Which follow-up best distinguishes pain relief from a change in alertness?",
+    "o": [
+      "Repeat multimodal assessment on moving",
+      "Repeat a resting pain rating once alertness returns",
+      "Compare family distress ratings at each home visit",
+      "Replace her report with a structured observer rating"
+    ],
+    "c": 0,
+    "accepted": [
+      0
+    ],
+    "t": "Hazzard",
+    "explanation": "**Retain the patient's account when she can give it. Combine structured observation and clinical examination during the provoking task, reassessing after treatment for both relief and adverse effects.**\n\n**A. Repeat multimodal assessment on moving.** Linking her report to observed behavior during the same task tests pain relief. Drowsiness also needs review as a possible treatment effect.\n**B. Repeat a resting pain rating once alertness returns.** A resting assessment misses the reported trigger and may overlook pain that recurs specifically during transfers.\n**C. Compare family distress ratings at each home visit.** Family distress is important but does not establish her pain response to movement after treatment.\n**D. Replace her report with a structured observer rating.** In moderate dementia, structured observation complements her account when she can still describe pain.\n\nTrap: Replacing her report with a structured observer rating seems reasonable given poor recall, but she can describe pain at the time of movement.\n\nReference · Hazzard 8e, Ch. 59, pp. 915, 916 and NICE NG97, Dementia, recommendations 1.8.3 to 1.8.5.",
+    "ref": "Hazzard 8e, Ch. 59, pp. 915, 916 and NICE NG97, Dementia, recommendations 1.8.3 to 1.8.5",
+    "images": [],
+    "topic": 6,
+    "law": false,
+    "chapter": "59",
+    "chapterTitle": "Dementia Including Alzheimer Disease",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Hazzard 8e and NICE NG97",
+      "locator": "Ch. 59, pp. 915, 916 and NICE NG97, Dementia, recommendations 1.8.3 to 1.8.5",
+      "outcome": "VERIFIED"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Repeat multimodal assessment on moving.** Linking her report to observed behavior during the same task tests pain relief. Drowsiness also needs review as a possible treatment effect."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Repeat a resting pain rating once alertness returns.** A resting assessment misses the reported trigger and may overlook pain that recurs specifically during transfers."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Compare family distress ratings at each home visit.** Family distress is important but does not establish her pain response to movement after treatment."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Replace her report with a structured observer rating.** In moderate dementia, structured observation complements her account when she can still describe pain."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**Retain the patient's account when she can give it. Combine structured observation and clinical examination during the provoking task, reassessing after treatment for both relief and adverse effects.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Replacing her report with a structured observer rating seems reasonable given poor recall, but she can describe pain at the time of movement.\n\nReference · Hazzard 8e, Ch. 59, pp. 915, 916 and NICE NG97, Dementia, recommendations 1.8.3 to 1.8.5."
+      }
+    ]
+  },
+  {
+    "id": "mcq-1fc84a4bdb8e710663e8bccf",
+    "sourceIndex": 7425,
+    "kind": "practice",
+    "q": "A 74-year-old man with moderate Alzheimer dementia becomes distressed when his wife corrects his word choices. She has already completed introductory dementia education, has weekly respite and meets friends regularly. She wants help adapting conversations in the moment and would welcome practice with others. Four accessible services begin this week. Which referral best fits her remaining need?",
+    "o": [
+      "Individual teaching on the stages of dementia",
+      "Joint activity sessions for patients and carers",
+      "Coached group rehearsal of family exchanges",
+      "Peer discussion of coping and caregiver stress"
+    ],
+    "c": 2,
+    "accepted": [
+      2
+    ],
+    "t": "Hazzard",
+    "explanation": "**Carer skills training should include adaptation of communication to the individual. A group format fits her preference and allows practice alongside other carers.**\n\n**A. Individual teaching on the stages of dementia.** Anticipatory education is useful but she has already received it and needs help changing her responses.\n**B. Joint activity sessions for patients and carers.** Shared enjoyable activities can support engagement but do not necessarily teach how to respond to language errors.\n**C. Coached group rehearsal of family exchanges.** Rehearsing difficult exchanges addresses communication skills and allows strategies tailored to this couple.\n**D. Peer discussion of coping and caregiver stress.** Peer support can reduce isolation but sharing experiences alone leaves communication skills unpracticed.\n\nTrap: Peer discussion offers the contact she welcomes, but the missing component is coached practice with her own communication difficulties.\n\nReference · Hazzard 8e, Ch. 59, p. 915 and NICE NG97, Dementia, recommendations 1.11.1 to 1.11.3.",
+    "ref": "Hazzard 8e, Ch. 59, p. 915 and NICE NG97, Dementia, recommendations 1.11.1 to 1.11.3",
+    "images": [],
+    "topic": 6,
+    "law": false,
+    "chapter": "59",
+    "chapterTitle": "Dementia Including Alzheimer Disease",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Hazzard 8e and NICE NG97",
+      "locator": "Ch. 59, p. 915 and NICE NG97, Dementia, recommendations 1.11.1 to 1.11.3",
+      "outcome": "VERIFIED"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Individual teaching on the stages of dementia.** Anticipatory education is useful but she has already received it and needs help changing her responses."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Joint activity sessions for patients and carers.** Shared enjoyable activities can support engagement but do not necessarily teach how to respond to language errors."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Coached group rehearsal of family exchanges.** Rehearsing difficult exchanges addresses communication skills and allows strategies tailored to this couple."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Peer discussion of coping and caregiver stress.** Peer support can reduce isolation but sharing experiences alone leaves communication skills unpracticed."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**Carer skills training should include adaptation of communication to the individual. A group format fits her preference and allows practice alongside other carers.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Peer discussion offers the contact she welcomes, but the missing component is coached practice with her own communication difficulties.\n\nReference · Hazzard 8e, Ch. 59, p. 915 and NICE NG97, Dementia, recommendations 1.11.1 to 1.11.3."
+      }
+    ]
+  },
+  {
+    "id": "mcq-86cbaa4ed93db4309043f2fd",
+    "sourceIndex": 7426,
+    "kind": "practice",
+    "q": "A 76-year-old man receiving donanemab at a European memory clinic had three cerebral microhemorrhages at baseline. At his first abnormal surveillance scan the total is 12, with the original three unchanged. He is asymptomatic and the scan shows neither edema nor superficial siderosis. Which assessment of hemorrhagic severity and dose action applies under the licensed protocol?",
+    "o": [
+      "Severe abnormality requiring discontinuation",
+      "Mild abnormality permitting observation",
+      "Moderate abnormality requiring interruption",
+      "Moderate abnormality permitting continuation"
+    ],
+    "c": 2,
+    "accepted": [
+      2
+    ],
+    "t": "Hazzard",
+    "explanation": "**Nine new microhemorrhages meet the moderate category. Suspend dosing pending imaging stability and clinical reassessment.**\n\n**A. Severe abnormality requiring discontinuation.** Severe hemorrhagic change requires at least 10 new lesions, whereas 12 is the total including baseline lesions.\n**B. Mild abnormality permitting observation.** The mild numerical category ends at 4 new lesions and does not expand when symptoms are absent.\n**C. Moderate abnormality requiring interruption.** Subtracting the 3 baseline lesions leaves 9 incident lesions, within the moderate band of 5 to 9.\n**D. Moderate abnormality permitting continuation.** The first episode is asymptomatic but moderate imaging severity itself calls for holding the next dose.\n\nTrap: Severe abnormality requiring discontinuation appears to fit the total lesion count, but the cutoff applies to incident microhemorrhages.\n\nReference · Hazzard 8e, Ch. 59, pp. 911, 914 and Kisunla European product information, section 4.2 and Table 1, section 4.4 Table 2.",
+    "ref": "Hazzard 8e, Ch. 59, pp. 911, 914 and Kisunla European product information, section 4.2 and Table 1, section 4.4 Table 2",
+    "images": [],
+    "topic": 6,
+    "law": false,
+    "chapter": "59",
+    "chapterTitle": "Dementia Including Alzheimer Disease",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Hazzard 8e and Kisunla European product information",
+      "locator": "Ch. 59, pp. 911, 914 and Kisunla European product information, section 4.2 and Table 1, section 4.4 Table 2",
+      "outcome": "VERIFIED"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Severe abnormality requiring discontinuation.** Severe hemorrhagic change requires at least 10 new lesions, whereas 12 is the total including baseline lesions."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Mild abnormality permitting observation.** The mild numerical category ends at 4 new lesions and does not expand when symptoms are absent."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Moderate abnormality requiring interruption.** Subtracting the 3 baseline lesions leaves 9 incident lesions, within the moderate band of 5 to 9."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Moderate abnormality permitting continuation.** The first episode is asymptomatic but moderate imaging severity itself calls for holding the next dose."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**Nine new microhemorrhages meet the moderate category. Suspend dosing pending imaging stability and clinical reassessment.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Severe abnormality requiring discontinuation appears to fit the total lesion count, but the cutoff applies to incident microhemorrhages.\n\nReference · Hazzard 8e, Ch. 59, pp. 911, 914 and Kisunla European product information, section 4.2 and Table 1, section 4.4 Table 2."
+      }
+    ]
+  },
+  {
+    "id": "mcq-59272afa45014d2306ac16e0",
+    "sourceIndex": 7427,
+    "kind": "practice",
+    "q": "A 77-year-old woman with mild Alzheimer dementia stopped donanemab temporarily after headache accompanied by a single 6 cm area of treatment-related edema and five new microhemorrhages. This was her first episode and was clinically nonserious. Three months later she is asymptomatic. The hemorrhagic foci are unchanged and the edema has contracted to one area of 2 cm. Which finding still prevents consideration of resuming treatment?",
+    "o": [
+      "The residual swelling on imaging",
+      "The initial degree of brain swelling",
+      "The elapsed interval since interruption",
+      "The persistence of five small bleeds"
+    ],
+    "c": 0,
+    "accepted": [
+      0
+    ],
+    "t": "Hazzard",
+    "explanation": "**After a symptomatic episode, edema must resolve, hemorrhagic findings must stabilize and symptoms must clear. A smaller focus of edema is still present.**\n\n**A. The residual swelling on imaging.** The remaining 2 cm focus is now mild by size, but resumption requires radiographic resolution of the edema.\n**B. The initial degree of brain swelling.** A solitary 6 cm lesion is moderate, whereas severe edema exceeds 10 cm with associated swelling and sulcal effacement.\n**C. The elapsed interval since interruption.** Reassessment at 3 months falls within the suggested imaging interval of 2 to 4 months.\n**D. The persistence of five small bleeds.** Hemorrhagic changes must stabilize rather than disappear, and the count has remained unchanged.\n\nTrap: Persistence of five small bleeds seems worrisome, but the distinction is stability for hemorrhage and clearance for edema.\n\nReference · Hazzard 8e, Ch. 59, pp. 911, 914 and Kisunla European product information, sections 4.2 and 4.4, and Rabinovici et al., PMC12180672, Management of ARIA.",
+    "ref": "Hazzard 8e, Ch. 59, pp. 911, 914 and Kisunla European product information, sections 4.2 and 4.4, and Rabinovici et al., PMC12180672, Management of ARIA",
+    "images": [],
+    "topic": 6,
+    "law": false,
+    "chapter": "59",
+    "chapterTitle": "Dementia Including Alzheimer Disease",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Hazzard 8e and Kisunla European product information",
+      "locator": "Ch. 59, pp. 911, 914 and Kisunla European product information, sections 4.2 and 4.4, and Rabinovici et al., PMC12180672, Management of ARIA",
+      "outcome": "VERIFIED"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". The residual swelling on imaging.** The remaining 2 cm focus is now mild by size, but resumption requires radiographic resolution of the edema."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". The initial degree of brain swelling.** A solitary 6 cm lesion is moderate, whereas severe edema exceeds 10 cm with associated swelling and sulcal effacement."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". The elapsed interval since interruption.** Reassessment at 3 months falls within the suggested imaging interval of 2 to 4 months."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". The persistence of five small bleeds.** Hemorrhagic changes must stabilize rather than disappear, and the count has remained unchanged."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**After a symptomatic episode, edema must resolve, hemorrhagic findings must stabilize and symptoms must clear. A smaller focus of edema is still present.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Persistence of five small bleeds seems worrisome, but the distinction is stability for hemorrhage and clearance for edema.\n\nReference · Hazzard 8e, Ch. 59, pp. 911, 914 and Kisunla European product information, sections 4.2 and 4.4, and Rabinovici et al., PMC12180672, Management of ARIA."
+      }
+    ]
+  },
+  {
+    "id": "mcq-b7904f506e57c13cabf50342",
+    "sourceIndex": 7428,
+    "kind": "practice",
+    "q": "A 77-year-old former painter with moderate Alzheimer dementia finds naming and reading difficult but can copy designs and match shapes accurately. He wants social contact and varied mental activity, and his daughter wonders whether to enroll him in repeated computerized exercises. The clinic can offer four programs. Which plan best uses his preserved abilities while meeting the therapeutic aim?",
+    "o": [
+      "Individual practice organizing painting supplies",
+      "Individual graded drills on matching shapes",
+      "Group crosswords with written clues and scoring",
+      "Small-group art projects with shared discussion"
+    ],
+    "c": 3,
+    "accepted": [
+      3
+    ],
+    "t": "Hazzard",
+    "explanation": "**Group cognitive stimulation uses varied activities and interaction. Designing tasks around preserved visuospatial skills avoids unnecessary reliance on impaired language.**\n\n**A. Individual practice organizing painting supplies.** Task-specific rehabilitation targets daily independence rather than his stated aim of broader social participation.\n**B. Individual graded drills on matching shapes.** The content fits his strengths but repeated standardized drills constitute cognitive training rather than group stimulation.\n**C. Group crosswords with written clues and scoring.** The social format fits but it repeatedly depends on reading and word retrieval, his main sources of frustration.\n**D. Small-group art projects with shared discussion.** Varied visual projects and interaction draw on preserved skills while pursuing the broader social and cognitive goal.\n\nTrap: Graded drills on matching shapes use preserved abilities, but standardized task practice lacks the broad engagement sought here.\n\nReference · Hazzard 8e, Ch. 59, p. 915 and NICE NG97, Dementia, recommendations 1.4.1 to 1.4.4 and 1.4.7, Terms used in this guideline.",
+    "ref": "Hazzard 8e, Ch. 59, p. 915 and NICE NG97, Dementia, recommendations 1.4.1 to 1.4.4 and 1.4.7, Terms used in this guideline",
+    "images": [],
+    "topic": 6,
+    "law": false,
+    "chapter": "59",
+    "chapterTitle": "Dementia Including Alzheimer Disease",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Hazzard 8e and NICE NG97",
+      "locator": "Ch. 59, p. 915 and NICE NG97, Dementia, recommendations 1.4.1 to 1.4.4 and 1.4.7, Terms used in this guideline",
+      "outcome": "VERIFIED"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Individual practice organizing painting supplies.** Task-specific rehabilitation targets daily independence rather than his stated aim of broader social participation."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Individual graded drills on matching shapes.** The content fits his strengths but repeated standardized drills constitute cognitive training rather than group stimulation."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Group crosswords with written clues and scoring.** The social format fits but it repeatedly depends on reading and word retrieval, his main sources of frustration."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Small-group art projects with shared discussion.** Varied visual projects and interaction draw on preserved skills while pursuing the broader social and cognitive goal."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**Group cognitive stimulation uses varied activities and interaction. Designing tasks around preserved visuospatial skills avoids unnecessary reliance on impaired language.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Graded drills on matching shapes use preserved abilities, but standardized task practice lacks the broad engagement sought here.\n\nReference · Hazzard 8e, Ch. 59, p. 915 and NICE NG97, Dementia, recommendations 1.4.1 to 1.4.4 and 1.4.7, Terms used in this guideline."
+      }
+    ]
+  },
+  {
+    "id": "mcq-4fc7f21e9aa32e3721a6e544",
+    "sourceIndex": 7429,
+    "kind": "practice",
+    "q": "A 72-year-old woman with early Alzheimer disease is due to start lecanemab at a European memory clinic. Her qualifying brain magnetic resonance scan will be seven months old at the first infusion because treatment was delayed. The clinic has scheduled safety scans before infusions five, seven and fourteen. Which revision completes the routine imaging plan for an asymptomatic course?",
+    "o": [
+      "Repeat baseline imaging and add a scan before dose three",
+      "Keep the original scan and add imaging before dose four",
+      "Repeat the baseline scan and add imaging before dose two",
+      "Keep the original scan and add imaging before dose three"
+    ],
+    "c": 0,
+    "accepted": [
+      0
+    ],
+    "t": "Hazzard",
+    "explanation": "**A baseline scan within six months of starting is required. Routine surveillance also includes a scan before the third infusion.**\n\n**A. Repeat baseline imaging and add a scan before dose three.** The existing scan exceeds six months and the first surveillance study is due before the third dose.\n**B. Keep the original scan and add imaging before dose four.** The baseline image is too old and surveillance before dose four would miss the earlier third-dose requirement.\n**C. Repeat the baseline scan and add imaging before dose two.** The first scheduled follow-up for lecanemab precedes the third infusion. The second-infusion schedule belongs to donanemab.\n**D. Keep the original scan and add imaging before dose three.** The added surveillance study is timely but cannot replace the required baseline scan within six months.\n\nTrap: Keeping the original scan while adding the third-dose check leaves the pretreatment study outside the six-month window.\n\nReference · Hazzard 8e, Ch. 59, pp. 911, 914 and Leqembi European product information, section 4.2, Monitoring for amyloid related imaging abnormalities, and Kisunla European product information, section 4.2.",
+    "ref": "Hazzard 8e, Ch. 59, pp. 911, 914 and Leqembi European product information, section 4.2, Monitoring for amyloid related imaging abnormalities, and Kisunla European product information, section 4.2",
+    "images": [],
+    "topic": 6,
+    "law": false,
+    "chapter": "59",
+    "chapterTitle": "Dementia Including Alzheimer Disease",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Hazzard 8e and Leqembi European product information",
+      "locator": "Ch. 59, pp. 911, 914 and Leqembi European product information, section 4.2, Monitoring for amyloid related imaging abnormalities, and Kisunla European product information, section 4.2",
+      "outcome": "VERIFIED"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Repeat baseline imaging and add a scan before dose three.** The existing scan exceeds six months and the first surveillance study is due before the third dose."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Keep the original scan and add imaging before dose four.** The baseline image is too old and surveillance before dose four would miss the earlier third-dose requirement."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Repeat the baseline scan and add imaging before dose two.** The first scheduled follow-up for lecanemab precedes the third infusion. The second-infusion schedule belongs to donanemab."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Keep the original scan and add imaging before dose three.** The added surveillance study is timely but cannot replace the required baseline scan within six months."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**A baseline scan within six months of starting is required. Routine surveillance also includes a scan before the third infusion.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Keeping the original scan while adding the third-dose check leaves the pretreatment study outside the six-month window.\n\nReference · Hazzard 8e, Ch. 59, pp. 911, 914 and Leqembi European product information, section 4.2, Monitoring for amyloid related imaging abnormalities, and Kisunla European product information, section 4.2."
+      }
+    ]
+  },
+  {
+    "id": "mcq-49ade5a487be7b8d9bb51b93",
+    "sourceIndex": 7430,
+    "kind": "practice",
+    "q": "A 75-year-old man with mild Alzheimer dementia has been receiving lecanemab for seven months through a European infusion service. Aspirin monotherapy had been permitted. He now develops a provoked pulmonary embolism requiring therapeutic anticoagulation for a limited period. Brain imaging shows no treatment-related abnormalities. His antithrombotic regimen will be reviewed once the course ends. Which plan best preserves the option of further disease-modifying therapy?",
+    "o": [
+      "Suspend infusions until clot treatment ends",
+      "Continue infusions with closer brain surveillance",
+      "End infusions permanently after the embolic event",
+      "Defer restarting until aspirin is also withdrawn"
+    ],
+    "c": 0,
+    "accepted": [
+      0
+    ],
+    "t": "Hazzard",
+    "explanation": "**A new indication for therapeutic anticoagulation warrants pausing lecanemab. Reinstatement can be considered once anticoagulation is no longer medically indicated.**\n\n**A. Suspend infusions until clot treatment ends.** Pulmonary embolism is a reason to interrupt the antibody while medically necessary anticoagulation proceeds.\n**B. Continue infusions with closer brain surveillance.** Clear imaging today does not remove the reason to pause during concurrent anticoagulant exposure.\n**C. End infusions permanently after the embolic event.** A time-limited need for anticoagulation allows reconsideration when that indication ends.\n**D. Defer restarting until aspirin is also withdrawn.** Concomitant aspirin is permitted and does not by itself require an additional interruption.\n\nTrap: Ending infusions permanently after the embolic event overlooks the difference between ongoing anticoagulation and a course that can end.\n\nReference · Hazzard 8e, Ch. 59, pp. 911, 914 and Leqembi European product information, section 4.4, Concomitant antithrombotic medication.",
+    "ref": "Hazzard 8e, Ch. 59, pp. 911, 914 and Leqembi European product information, section 4.4, Concomitant antithrombotic medication",
+    "images": [],
+    "topic": 6,
+    "law": false,
+    "chapter": "59",
+    "chapterTitle": "Dementia Including Alzheimer Disease",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Hazzard 8e and Leqembi European product information",
+      "locator": "Ch. 59, pp. 911, 914 and Leqembi European product information, section 4.4, Concomitant antithrombotic medication",
+      "outcome": "VERIFIED"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Suspend infusions until clot treatment ends.** Pulmonary embolism is a reason to interrupt the antibody while medically necessary anticoagulation proceeds."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Continue infusions with closer brain surveillance.** Clear imaging today does not remove the reason to pause during concurrent anticoagulant exposure."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". End infusions permanently after the embolic event.** A time-limited need for anticoagulation allows reconsideration when that indication ends."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Defer restarting until aspirin is also withdrawn.** Concomitant aspirin is permitted and does not by itself require an additional interruption."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**A new indication for therapeutic anticoagulation warrants pausing lecanemab. Reinstatement can be considered once anticoagulation is no longer medically indicated.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Ending infusions permanently after the embolic event overlooks the difference between ongoing anticoagulation and a course that can end.\n\nReference · Hazzard 8e, Ch. 59, pp. 911, 914 and Leqembi European product information, section 4.4, Concomitant antithrombotic medication."
+      }
+    ]
+  },
+  {
+    "id": "mcq-b23c85ac80b53b0bf1b7cd10",
+    "sourceIndex": 7431,
+    "kind": "practice",
+    "q": "A 78-year-old woman receiving lecanemab in Europe had headache with a single 3 cm area of treatment-related edema. Symptoms and imaging resolved and treatment resumed. A subsequent surveillance scan shows two distinct new edematous areas measuring 2 cm and 3 cm. There is no hemorrhage or current headache. Which action best fits the grading and recurrence rules?",
+    "o": [
+      "Stop because the new lesions meet severe criteria",
+      "Continue because each lesion is under 5 cm",
+      "Interrupt until the first moderate event clears",
+      "Discontinue for a second qualifying episode"
+    ],
+    "c": 3,
+    "accepted": [
+      3
+    ],
+    "t": "Hazzard",
+    "explanation": "**Multiple sites make the second episode radiographically moderate despite their small size. The earlier symptomatic episode also qualifies, so lecanemab should be discontinued.**\n\n**A. Stop because the new lesions meet severe criteria.** Severe edema requires a focus above 10 cm with swelling and sulcal effacement. Neither small lesion meets that definition.\n**B. Continue because each lesion is under 5 cm.** The mild category requires a single focus under 5 cm, whereas she now has two separate sites.\n**C. Interrupt until the first moderate event clears.** That approach misses the previous symptomatic event, which counts even though its imaging severity was mild.\n**D. Discontinue for a second qualifying episode.** Her initial headache made the first episode count, and the new multifocal edema qualifies by imaging despite absent symptoms.\n\nTrap: Interrupting until the first moderate event clears ignores the earlier episode that qualified through symptoms.\n\nReference · Hazzard 8e, Ch. 59, pp. 911, 914 and Leqembi European product information, section 4.2 and Table 1 in section 4.4.",
+    "ref": "Hazzard 8e, Ch. 59, pp. 911, 914 and Leqembi European product information, section 4.2 and Table 1 in section 4.4",
+    "images": [],
+    "topic": 6,
+    "law": false,
+    "chapter": "59",
+    "chapterTitle": "Dementia Including Alzheimer Disease",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Hazzard 8e and Leqembi European product information",
+      "locator": "Ch. 59, pp. 911, 914 and Leqembi European product information, section 4.2 and Table 1 in section 4.4",
+      "outcome": "VERIFIED"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Stop because the new lesions meet severe criteria.** Severe edema requires a focus above 10 cm with swelling and sulcal effacement. Neither small lesion meets that definition."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Continue because each lesion is under 5 cm.** The mild category requires a single focus under 5 cm, whereas she now has two separate sites."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Interrupt until the first moderate event clears.** That approach misses the previous symptomatic event, which counts even though its imaging severity was mild."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Discontinue for a second qualifying episode.** Her initial headache made the first episode count, and the new multifocal edema qualifies by imaging despite absent symptoms."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**Multiple sites make the second episode radiographically moderate despite their small size. The earlier symptomatic episode also qualifies, so lecanemab should be discontinued.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Interrupting until the first moderate event clears ignores the earlier episode that qualified through symptoms.\n\nReference · Hazzard 8e, Ch. 59, pp. 911, 914 and Leqembi European product information, section 4.2 and Table 1 in section 4.4."
+      }
+    ]
+  },
+  {
+    "id": "mcq-00a1be37688c4a0104ed9956",
+    "sourceIndex": 7432,
+    "kind": "practice",
+    "q": "A 74-year-old man in a European memory service receives lecanemab and donepezil for Alzheimer dementia. At his scheduled review a sustained loss of function and repeat testing confirm progression from mild to moderate disease despite correction of reversible problems. Donepezil remains well tolerated and his family reports continued benefit in daily tasks. Safety imaging is unchanged. Which plan best distinguishes the implications of the new stage for his two medicines?",
+    "o": [
+      "Continue both while safety imaging is stable",
+      "End oral treatment while retaining infusions",
+      "End infusions while retaining oral treatment",
+      "Stop both because function has deteriorated"
+    ],
+    "c": 2,
+    "accepted": [
+      2
+    ],
+    "t": "Hazzard",
+    "explanation": "**Stop lecanemab on progression to moderate dementia under the European indication. The change in severity alone does not warrant withdrawing a useful cholinesterase inhibitor.**\n\n**A. Continue both while safety imaging is stable.** Absence of an imaging complication does not remove the separate stopping rule based on progression to moderate disease.\n**B. End oral treatment while retaining infusions.** The oral drug remains an option at this stage, whereas the antibody indication has been exceeded.\n**C. End infusions while retaining oral treatment.** The antibody has reached its stage limit. Symptomatic treatment can continue while beneficial and tolerated.\n**D. Stop both because function has deteriorated.** The transition to moderate disease is insufficient by itself to justify stopping the cholinesterase inhibitor.\n\nTrap: Continuing both on the strength of stable safety imaging overlooks the separate clinical assessment that determines whether the antibody should continue.\n\nReference · Hazzard 8e, Ch. 59, pp. 911, 914 and Leqembi European product information, section 4.2, NICE NG97 recommendations 1.5.4 and 1.5.5.",
+    "ref": "Hazzard 8e, Ch. 59, pp. 911, 914 and Leqembi European product information, section 4.2, NICE NG97 recommendations 1.5.4 and 1.5.5",
+    "images": [],
+    "topic": 6,
+    "law": false,
+    "chapter": "59",
+    "chapterTitle": "Dementia Including Alzheimer Disease",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Hazzard 8e and Leqembi European product information",
+      "locator": "Ch. 59, pp. 911, 914 and Leqembi European product information, section 4.2, NICE NG97 recommendations 1.5.4 and 1.5.5",
+      "outcome": "VERIFIED"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Continue both while safety imaging is stable.** Absence of an imaging complication does not remove the separate stopping rule based on progression to moderate disease."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". End oral treatment while retaining infusions.** The oral drug remains an option at this stage, whereas the antibody indication has been exceeded."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". End infusions while retaining oral treatment.** The antibody has reached its stage limit. Symptomatic treatment can continue while beneficial and tolerated."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Stop both because function has deteriorated.** The transition to moderate disease is insufficient by itself to justify stopping the cholinesterase inhibitor."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**Stop lecanemab on progression to moderate dementia under the European indication. The change in severity alone does not warrant withdrawing a useful cholinesterase inhibitor.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Continuing both on the strength of stable safety imaging overlooks the separate clinical assessment that determines whether the antibody should continue.\n\nReference · Hazzard 8e, Ch. 59, pp. 911, 914 and Leqembi European product information, section 4.2, NICE NG97 recommendations 1.5.4 and 1.5.5."
+      }
+    ]
+  },
+  {
+    "id": "mcq-2f888ef2054b0a0fb5087ae3",
+    "sourceIndex": 7433,
+    "kind": "practice",
+    "q": "A 78-year-old woman weighing 48 kg has mild Alzheimer dementia and normal liver function. She benefited from a rivastigmine patch delivering 9.5 mg per 24 hours but developed excessive nausea and vomiting. The symptoms have resolved after a two-day interruption. She is hydrated and wishes to resume treatment at a lower daily exposure. Which regimen best addresses her particular susceptibility?",
+    "o": [
+      "A 9.5 mg patch worn on alternate days",
+      "A 9.5 mg patch changed every day",
+      "A 4.6 mg patch changed twice daily",
+      "A 4.6 mg patch changed every day"
+    ],
+    "c": 3,
+    "accepted": [
+      3
+    ],
+    "t": "Hazzard",
+    "explanation": "**Below 50 kg, troublesome gastrointestinal toxicity supports reducing maintenance to 4.6 mg per 24 hours. A two-day break allows resumption at a lower strength.**\n\n**A. A 9.5 mg patch worn on alternate days.** Skipping alternate days breaks the 24-hour replacement schedule instead of reducing the daily patch strength.\n**B. A 9.5 mg patch changed every day.** Resuming the previous strength is possible after at most three missed days, but would repeat the dose associated with vomiting.\n**C. A 4.6 mg patch changed twice daily.** The intended reduction uses a single low-dose patch for 24 hours rather than twice-daily replacement.\n**D. A 4.6 mg patch changed every day.** She is below the 50 kg threshold and has developed the toxicity that warrants considering the lower maintenance dose.\n\nTrap: Wearing a patch on alternate days looks like a dose reduction, but the approved lower strength still requires daily replacement.\n\nReference · Hazzard 8e, Ch. 59, pp. 911, 913 and Rivastigmine transdermal system prescribing information, Exelon 2024, sections 2.1 and 2.2.",
+    "ref": "Hazzard 8e, Ch. 59, pp. 911, 913 and Rivastigmine transdermal system prescribing information, Exelon 2024, sections 2.1 and 2.2",
+    "images": [],
+    "topic": 6,
+    "law": false,
+    "chapter": "59",
+    "chapterTitle": "Dementia Including Alzheimer Disease",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Hazzard 8e and Rivastigmine transdermal system prescribing information",
+      "locator": "Ch. 59, pp. 911, 913 and Rivastigmine transdermal system prescribing information, Exelon 2024, sections 2.1 and 2.2",
+      "outcome": "VERIFIED"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". A 9.5 mg patch worn on alternate days.** Skipping alternate days breaks the 24-hour replacement schedule instead of reducing the daily patch strength."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". A 9.5 mg patch changed every day.** Resuming the previous strength is possible after at most three missed days, but would repeat the dose associated with vomiting."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". A 4.6 mg patch changed twice daily.** The intended reduction uses a single low-dose patch for 24 hours rather than twice-daily replacement."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". A 4.6 mg patch changed every day.** She is below the 50 kg threshold and has developed the toxicity that warrants considering the lower maintenance dose."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**Below 50 kg, troublesome gastrointestinal toxicity supports reducing maintenance to 4.6 mg per 24 hours. A two-day break allows resumption at a lower strength.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Wearing a patch on alternate days looks like a dose reduction, but the approved lower strength still requires daily replacement.\n\nReference · Hazzard 8e, Ch. 59, pp. 911, 913 and Rivastigmine transdermal system prescribing information, Exelon 2024, sections 2.1 and 2.2."
+      }
+    ]
+  },
+  {
+    "id": "mcq-1c76049927365b2af4fa3ab4",
+    "sourceIndex": 7434,
+    "kind": "practice",
+    "q": "A 76-year-old woman taking donepezil has a healed gastric ulcer and still uses naproxen. Her preoperative assessment shows a pulse of 62 with normal conduction. The anesthetist plans to use succinylcholine. Which combination of perioperative concerns should the geriatrician highlight specifically because she takes a cholinesterase inhibitor?",
+    "o": [
+      "Reduced gastric acidity and perioperative bradycardia",
+      "Prolonged motor blockade and faster nodal conduction",
+      "Enhanced muscle relaxation and occult bleeding",
+      "Shortened motor blockade and recurrent ulceration"
+    ],
+    "c": 2,
+    "accepted": [
+      2
+    ],
+    "t": "Hazzard",
+    "explanation": "**Cholinesterase inhibition can exaggerate succinylcholine-type relaxation. Her ulcer history and anti-inflammatory exposure also warrant close observation for gastrointestinal bleeding.**\n\n**A. Reduced gastric acidity and perioperative bradycardia.** The nodal risk is real, but increased cholinergic activity can stimulate gastric acid secretion.\n**B. Prolonged motor blockade and faster nodal conduction.** The anesthetic effect is plausible but the cardiac action can slow conduction and provoke heart block.\n**C. Enhanced muscle relaxation and occult bleeding.** The planned anesthetic can produce an exaggerated block. Both her ulcer history and naproxen increase concern about gastrointestinal blood loss.\n**D. Shortened motor blockade and recurrent ulceration.** The gastrointestinal precaution applies, but cholinesterase inhibition enhances the planned relaxant's effect.\n\nTrap: Prolonged motor blockade is a genuine concern, but faster nodal conduction reverses the expected vagotonic effect.\n\nReference · Hazzard 8e, Ch. 59, pp. 911, 912 and Donepezil prescribing information, Aricept, sections 5.1 to 5.4 and 7.2.",
+    "ref": "Hazzard 8e, Ch. 59, pp. 911, 912 and Donepezil prescribing information, Aricept, sections 5.1 to 5.4 and 7.2",
+    "images": [],
+    "topic": 6,
+    "law": false,
+    "chapter": "59",
+    "chapterTitle": "Dementia Including Alzheimer Disease",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Hazzard 8e and Donepezil prescribing information",
+      "locator": "Ch. 59, pp. 911, 912 and Donepezil prescribing information, Aricept, sections 5.1 to 5.4 and 7.2",
+      "outcome": "VERIFIED"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Reduced gastric acidity and perioperative bradycardia.** The nodal risk is real, but increased cholinergic activity can stimulate gastric acid secretion."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Prolonged motor blockade and faster nodal conduction.** The anesthetic effect is plausible but the cardiac action can slow conduction and provoke heart block."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Enhanced muscle relaxation and occult bleeding.** The planned anesthetic can produce an exaggerated block. Both her ulcer history and naproxen increase concern about gastrointestinal blood loss."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Shortened motor blockade and recurrent ulceration.** The gastrointestinal precaution applies, but cholinesterase inhibition enhances the planned relaxant's effect."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**Cholinesterase inhibition can exaggerate succinylcholine-type relaxation. Her ulcer history and anti-inflammatory exposure also warrant close observation for gastrointestinal bleeding.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Prolonged motor blockade is a genuine concern, but faster nodal conduction reverses the expected vagotonic effect.\n\nReference · Hazzard 8e, Ch. 59, pp. 911, 912 and Donepezil prescribing information, Aricept, sections 5.1 to 5.4 and 7.2."
+      }
+    ]
+  },
+  {
+    "id": "mcq-ac9c74c4c75542239924fc2d",
+    "sourceIndex": 7435,
+    "kind": "practice",
+    "q": "A 75-year-old woman with mild Alzheimer dementia has a first episode of mild depression with anxiety and persistent insomnia. Medical and medication reviews have been unrevealing. Her earlier psychiatric history is unremarkable. Her family has helped her adopt regular bedtimes, but she spends most daylight hours indoors and has stopped her usual outings. Which initial treatment plan best addresses both problems?",
+    "o": [
+      "Sleep hygiene alone plus a mood reassessment",
+      "Psychological therapy plus outdoor walking",
+      "Routine antidepressant plus daytime exercise",
+      "Psychological therapy plus evening melatonin"
+    ],
+    "c": 1,
+    "accepted": [
+      1
+    ],
+    "t": "Hazzard",
+    "explanation": "**Psychological treatment is appropriate for mild depression in mild dementia. For insomnia, add daytime light, exercise and personally meaningful activities to the existing sleep routine.**\n\n**A. Sleep hygiene alone plus a mood reassessment.** The existing routine omits daytime activation and leaves a treatable depressive episode without a psychological intervention.\n**B. Psychological therapy plus outdoor walking.** This addresses the mood symptoms. A regular outdoor activity she enjoys adds daylight and exercise to the established bedtime routine.\n**C. Routine antidepressant plus daytime exercise.** Exercise fits the sleep plan, but routine antidepressant treatment is not advised for this mild episode without a preexisting severe disorder.\n**D. Psychological therapy plus evening melatonin.** The mood intervention fits, but melatonin is not recommended for insomnia in Alzheimer disease.\n\nTrap: Psychological therapy plus evening melatonin pairs appropriate mood care with a sleep treatment that lacks support for Alzheimer insomnia.\n\nReference · Hazzard 8e, Ch. 59, pp. 910, 915 and NICE NG97, Dementia, recommendations 1.7.11 to 1.7.14.",
+    "ref": "Hazzard 8e, Ch. 59, pp. 910, 915 and NICE NG97, Dementia, recommendations 1.7.11 to 1.7.14",
+    "images": [],
+    "topic": 6,
+    "law": false,
+    "chapter": "59",
+    "chapterTitle": "Dementia Including Alzheimer Disease",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Hazzard 8e and NICE NG97",
+      "locator": "Ch. 59, pp. 910, 915 and NICE NG97, Dementia, recommendations 1.7.11 to 1.7.14",
+      "outcome": "VERIFIED"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Sleep hygiene alone plus a mood reassessment.** The existing routine omits daytime activation and leaves a treatable depressive episode without a psychological intervention."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Psychological therapy plus outdoor walking.** This addresses the mood symptoms. A regular outdoor activity she enjoys adds daylight and exercise to the established bedtime routine."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Routine antidepressant plus daytime exercise.** Exercise fits the sleep plan, but routine antidepressant treatment is not advised for this mild episode without a preexisting severe disorder."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Psychological therapy plus evening melatonin.** The mood intervention fits, but melatonin is not recommended for insomnia in Alzheimer disease."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**Psychological treatment is appropriate for mild depression in mild dementia. For insomnia, add daytime light, exercise and personally meaningful activities to the existing sleep routine.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Psychological therapy plus evening melatonin pairs appropriate mood care with a sleep treatment that lacks support for Alzheimer insomnia.\n\nReference · Hazzard 8e, Ch. 59, pp. 910, 915 and NICE NG97, Dementia, recommendations 1.7.11 to 1.7.14."
+      }
+    ]
+  },
+  {
+    "id": "mcq-bc4dd5767ebac193a5851ce3",
+    "sourceIndex": 7436,
+    "kind": "practice",
+    "q": "A 76-year-old woman with moderate Alzheimer dementia receives care from a memory service, a diabetes clinic and home nurses. She can discuss her care and wants her daughter involved in medication decisions. Two incompatible instructions for insulin have reached the home. The immediate prescription has been reconciled. Which longer-term arrangement best prevents another conflict while preserving the patient's participation?",
+    "o": [
+      "A shared plan limited to memory and behavior",
+      "Separate clinic plans reconciled by the daughter",
+      "One plan agreed by the clinicians and daughter",
+      "One coordinator and a jointly reviewed care plan"
+    ],
+    "c": 3,
+    "accepted": [
+      3
+    ],
+    "t": "Hazzard",
+    "explanation": "**Assign one named professional to coordinate care. A shared plan should include comorbidities, agreed review arrangements and the patient's preferences about involving family.**\n\n**A. A shared plan limited to memory and behavior.** Leaving diabetes outside the plan preserves the division that led to conflicting medication instructions.\n**B. Separate clinic plans reconciled by the daughter.** Family support is valuable but does not replace professional responsibility for coordinating care across services.\n**C. One plan agreed by the clinicians and daughter.** The patient can participate and wants help with decisions, which calls for involving her alongside her daughter.\n**D. One coordinator and a jointly reviewed care plan.** A named professional can link the services. Including diabetes and specifying review intervals keeps the agreed plan usable across settings.\n\nTrap: A shared plan limited to memory and behavior leaves management of comorbid disease outside the coordination process.\n\nReference · Hazzard 8e, Ch. 59, pp. 910, 916 and NICE NG97, Dementia, recommendations 1.1.7 and 1.3.1 to 1.3.4.",
+    "ref": "Hazzard 8e, Ch. 59, pp. 910, 916 and NICE NG97, Dementia, recommendations 1.1.7 and 1.3.1 to 1.3.4",
+    "images": [],
+    "topic": 6,
+    "law": false,
+    "chapter": "59",
+    "chapterTitle": "Dementia Including Alzheimer Disease",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Hazzard 8e and NICE NG97",
+      "locator": "Ch. 59, pp. 910, 916 and NICE NG97, Dementia, recommendations 1.1.7 and 1.3.1 to 1.3.4",
+      "outcome": "VERIFIED"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". A shared plan limited to memory and behavior.** Leaving diabetes outside the plan preserves the division that led to conflicting medication instructions."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Separate clinic plans reconciled by the daughter.** Family support is valuable but does not replace professional responsibility for coordinating care across services."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". One plan agreed by the clinicians and daughter.** The patient can participate and wants help with decisions, which calls for involving her alongside her daughter."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". One coordinator and a jointly reviewed care plan.** A named professional can link the services. Including diabetes and specifying review intervals keeps the agreed plan usable across settings."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**Assign one named professional to coordinate care. A shared plan should include comorbidities, agreed review arrangements and the patient's preferences about involving family.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: A shared plan limited to memory and behavior leaves management of comorbid disease outside the coordination process.\n\nReference · Hazzard 8e, Ch. 59, pp. 910, 916 and NICE NG97, Dementia, recommendations 1.1.7 and 1.3.1 to 1.3.4."
+      }
+    ]
+  },
+  {
+    "id": "mcq-e0cfdb1804a47554235d8af6",
+    "sourceIndex": 7437,
+    "kind": "practice",
+    "q": "A 78-year-old man with moderate Alzheimer dementia and stable creatinine clearance of 34 mL/min has tolerated extended-release memantine 7 mg daily for one week followed by 14 mg daily for nine days. He can swallow applesauce safely but cannot swallow an intact capsule. Which next prescription advances treatment at the usual rate while preserving the formulation?",
+    "o": [
+      "Sprinkle the full 21 mg dose once daily",
+      "Sprinkle the full 28 mg dose once daily",
+      "Sprinkle the full 14 mg dose once daily",
+      "Split the 21 mg dose between two meals"
+    ],
+    "c": 0,
+    "accepted": [
+      0
+    ],
+    "t": "Hazzard",
+    "explanation": "**His clearance exceeds the severe impairment range, and he has tolerated the current dose for more than a week. Advance to 21 mg daily and administer the entire capsule contents on applesauce.**\n\n**A. Sprinkle the full 21 mg dose once daily.** The next increment is 7 mg. The capsule can be opened provided the entire dose is swallowed together.\n**B. Sprinkle the full 28 mg dose once daily.** The usual maintenance dose is 28 mg but advancing directly from 14 mg skips an intermediate week at 21 mg.\n**C. Sprinkle the full 14 mg dose once daily.** The 14 mg ceiling applies to clearance of 5 to 29 mL/min, below his current value.\n**D. Split the 21 mg dose between two meals.** The capsule may be opened but dividing its contents is inappropriate even when the daily total is correct.\n\nTrap: The full 28 mg dose is the eventual goal, but the next increase should be limited to 7 mg.\n\nReference · Hazzard 8e, Ch. 59, pp. 913, 914 and Memantine extended-release prescribing information 2026, sections 2.1 and 2.3.",
+    "ref": "Hazzard 8e, Ch. 59, pp. 913, 914 and Memantine extended-release prescribing information 2026, sections 2.1 and 2.3",
+    "images": [],
+    "topic": 6,
+    "law": false,
+    "chapter": "59",
+    "chapterTitle": "Dementia Including Alzheimer Disease",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Hazzard 8e and Memantine extended-release prescribing information 2026",
+      "locator": "Ch. 59, pp. 913, 914 and Memantine extended-release prescribing information 2026, sections 2.1 and 2.3",
+      "outcome": "VERIFIED"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Sprinkle the full 21 mg dose once daily.** The next increment is 7 mg. The capsule can be opened provided the entire dose is swallowed together."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Sprinkle the full 28 mg dose once daily.** The usual maintenance dose is 28 mg but advancing directly from 14 mg skips an intermediate week at 21 mg."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Sprinkle the full 14 mg dose once daily.** The 14 mg ceiling applies to clearance of 5 to 29 mL/min, below his current value."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Split the 21 mg dose between two meals.** The capsule may be opened but dividing its contents is inappropriate even when the daily total is correct."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**His clearance exceeds the severe impairment range, and he has tolerated the current dose for more than a week. Advance to 21 mg daily and administer the entire capsule contents on applesauce.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: The full 28 mg dose is the eventual goal, but the next increase should be limited to 7 mg.\n\nReference · Hazzard 8e, Ch. 59, pp. 913, 914 and Memantine extended-release prescribing information 2026, sections 2.1 and 2.3."
+      }
+    ]
+  },
+  {
+    "id": "mcq-f05e5b201b766b57ecb841e2",
+    "sourceIndex": 7438,
+    "kind": "practice",
+    "q": "A 76-year-old woman with mild Alzheimer dementia had just reached galantamine 16 mg daily when a generalized pustular rash developed. Her family stopped the capsules. Five days later the lesions are improving, but dermatology considers a serious drug-induced skin reaction likely. She had shown a functional benefit. Which plan best reconciles the interruption rule with the skin findings?",
+    "o": [
+      "Resume the previous dose after healing",
+      "Choose a different cognitive treatment",
+      "Switch to divided doses of the same drug",
+      "Restart the lowest dose after healing"
+    ],
+    "c": 1,
+    "accepted": [
+      1
+    ],
+    "t": "Hazzard",
+    "explanation": "**Suspected serious cutaneous toxicity precludes restarting galantamine. The ordinary low-dose restart after a prolonged interruption does not apply in this setting.**\n\n**A. Resume the previous dose after healing.** Five days exceeds the interruption threshold even for a routine restart and the eruption adds a separate reason to avoid it.\n**B. Choose a different cognitive treatment.** The pustular eruption suggests a serious skin reaction and improving lesions do not justify re-exposure.\n**C. Switch to divided doses of the same drug.** Changing the dosage form still reintroduces the medicine associated with the suspected serious reaction.\n**D. Restart the lowest dose after healing.** A break longer than three days usually requires retitration, but the suspected serious reaction supersedes that instruction.\n\nTrap: Restarting the lowest dose after healing would address the interruption but leave the risk of a serious recurrent eruption unresolved.\n\nReference · Hazzard 8e, Ch. 59, pp. 911, 912 and Galantamine extended-release prescribing information 2025, sections 2.4 and 5.1.",
+    "ref": "Hazzard 8e, Ch. 59, pp. 911, 912 and Galantamine extended-release prescribing information 2025, sections 2.4 and 5.1",
+    "images": [],
+    "topic": 6,
+    "law": false,
+    "chapter": "59",
+    "chapterTitle": "Dementia Including Alzheimer Disease",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Hazzard 8e and Galantamine extended-release prescribing information 2025",
+      "locator": "Ch. 59, pp. 911, 912 and Galantamine extended-release prescribing information 2025, sections 2.4 and 5.1",
+      "outcome": "VERIFIED"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Resume the previous dose after healing.** Five days exceeds the interruption threshold even for a routine restart and the eruption adds a separate reason to avoid it."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Choose a different cognitive treatment.** The pustular eruption suggests a serious skin reaction and improving lesions do not justify re-exposure."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Switch to divided doses of the same drug.** Changing the dosage form still reintroduces the medicine associated with the suspected serious reaction."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Restart the lowest dose after healing.** A break longer than three days usually requires retitration, but the suspected serious reaction supersedes that instruction."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**Suspected serious cutaneous toxicity precludes restarting galantamine. The ordinary low-dose restart after a prolonged interruption does not apply in this setting.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Restarting the lowest dose after healing would address the interruption but leave the risk of a serious recurrent eruption unresolved.\n\nReference · Hazzard 8e, Ch. 59, pp. 911, 912 and Galantamine extended-release prescribing information 2025, sections 2.4 and 5.1."
+      }
+    ]
+  },
+  {
+    "id": "mcq-f694c48f21f8f2a221eb1736",
+    "sourceIndex": 7439,
+    "kind": "practice",
+    "q": "An 81-year-old man with moderate Alzheimer dementia developed vomiting, sweating and dizziness after a change in home carers. Pulse is 48 and blood pressure is 92/56 mm Hg. During urgent assessment two rivastigmine patches are found, both applied that morning. Both are removed and supportive treatment begins. His wife has heard that a replacement may be applied the next day. Which interpretation should guide the immediate plan?",
+    "o": [
+      "Resume a lower strength at the next scheduled change",
+      "Restart after a fixed patch-free day if nausea clears",
+      "Seek poison center advice as monitoring continues",
+      "Arrange dialysis for accelerated drug clearance"
+    ],
+    "c": 2,
+    "accepted": [
+      2
+    ],
+    "t": "Hazzard",
+    "explanation": "**The findings suggest symptomatic cholinergic toxicity after a duplicate dose. The 24-hour replacement precaution for asymptomatic overdose cannot substitute for clinical assessment and specialist advice.**\n\n**A. Resume a lower strength at the next scheduled change.** Routine short-interruption instructions do not address symptomatic overdose with a pulse of 48.\n**B. Restart after a fixed patch-free day if nausea clears.** The 24-hour instruction applies to asymptomatic overdose and nausea alone cannot establish recovery from cardiovascular toxicity.\n**C. Seek poison center advice as monitoring continues.** The slow pulse, hypotension and vomiting are manifestations of cholinergic toxicity. Poison center advice is appropriate during active management.\n**D. Arrange dialysis for accelerated drug clearance.** Plasma half-life is about 3.4 hours after patch use. Dialysis is unlikely to help eliminate this short-lived drug.\n\nTrap: A fixed patch-free day sounds familiar, but it addresses asymptomatic exposure and cannot establish recovery in a patient with hypotension.\n\nReference · Hazzard 8e, Ch. 59, pp. 911, 913, 915 and Exelon Patch prescribing information 2024, sections 2.1, 5.1 and 10.",
+    "ref": "Hazzard 8e, Ch. 59, pp. 911, 913, 915 and Exelon Patch prescribing information 2024, sections 2.1, 5.1 and 10",
+    "images": [],
+    "topic": 6,
+    "law": false,
+    "chapter": "59",
+    "chapterTitle": "Dementia Including Alzheimer Disease",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Hazzard 8e and Exelon Patch prescribing information 2024",
+      "locator": "Ch. 59, pp. 911, 913, 915 and Exelon Patch prescribing information 2024, sections 2.1, 5.1 and 10",
+      "outcome": "VERIFIED"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Resume a lower strength at the next scheduled change.** Routine short-interruption instructions do not address symptomatic overdose with a pulse of 48."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Restart after a fixed patch-free day if nausea clears.** The 24-hour instruction applies to asymptomatic overdose and nausea alone cannot establish recovery from cardiovascular toxicity."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Seek poison center advice as monitoring continues.** The slow pulse, hypotension and vomiting are manifestations of cholinergic toxicity. Poison center advice is appropriate during active management."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Arrange dialysis for accelerated drug clearance.** Plasma half-life is about 3.4 hours after patch use. Dialysis is unlikely to help eliminate this short-lived drug."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**The findings suggest symptomatic cholinergic toxicity after a duplicate dose. The 24-hour replacement precaution for asymptomatic overdose cannot substitute for clinical assessment and specialist advice.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: A fixed patch-free day sounds familiar, but it addresses asymptomatic exposure and cannot establish recovery in a patient with hypotension.\n\nReference · Hazzard 8e, Ch. 59, pp. 911, 913, 915 and Exelon Patch prescribing information 2024, sections 2.1, 5.1 and 10."
+      }
+    ]
+  },
+  {
+    "id": "mcq-024e07e2ff08e1de62ff6a0b",
+    "sourceIndex": 7440,
+    "kind": "practice",
+    "q": "A 71-year-old man with objectively confirmed mild cognitive impairment due to Alzheimer disease still manages his finances and prescriptions independently. Amyloid imaging is positive and he carries one apolipoprotein E epsilon 4 allele. He has been taking donepezil solely to prevent dementia. A specialist is separately assessing eligibility for lecanemab. Which plan best distinguishes the two treatment decisions?",
+    "o": [
+      "Taper donepezil while completing the antibody assessment",
+      "Delay both drug decisions until independence is lost",
+      "Retain donepezil because imaging confirms the pathology",
+      "Switch to memantine while completing the antibody assessment"
+    ],
+    "c": 0,
+    "accepted": [
+      0
+    ],
+    "t": "Hazzard",
+    "explanation": "**Consider gradual withdrawal of donepezil because it has no established preventive benefit at this stage. Mild cognitive impairment with confirmed amyloid pathology can still warrant evaluation for lecanemab.**\n\n**A. Taper donepezil while completing the antibody assessment.** The indication for a cholinesterase inhibitor is unsupported here. The antibody indication includes selected patients with symptomatic impairment before dementia.\n**B. Delay both drug decisions until independence is lost.** Waiting for dementia would miss the earlier symptomatic stage included in the antibody indication.\n**C. Retain donepezil because imaging confirms the pathology.** A positive amyloid result does not establish that donepezil prevents progression in mild cognitive impairment.\n**D. Switch to memantine while completing the antibody assessment.** Memantine also lacks an established benefit in mild cognitive impairment and is used at a later stage.\n\nTrap: Retaining donepezil because imaging confirms the pathology confuses eligibility for a targeted antibody with evidence for a different drug class.\n\nKey note: Hazzard describes mild cognitive impairment as having no approved drug treatment. Current antibody indications instead include selected patients with early symptomatic Alzheimer disease.\n\nReference · Hazzard 8e, Ch. 59, pp. 911, 915 and Herrmann et al., Alzheimers Dement 2022, PMC8802736, recommendations 6 and 10, and Leqembi European product information, section 4.1.",
+    "ref": "Hazzard 8e, Ch. 59, pp. 911, 915 and Herrmann et al., Alzheimers Dement 2022, PMC8802736, recommendations 6 and 10, and Leqembi European product information, section 4.1",
+    "images": [],
+    "topic": 6,
+    "law": false,
+    "chapter": "59",
+    "chapterTitle": "Dementia Including Alzheimer Disease",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Hazzard 8e and Herrmann et al.",
+      "locator": "Ch. 59, pp. 911, 915 and Herrmann et al., Alzheimers Dement 2022, PMC8802736, recommendations 6 and 10, and Leqembi European product information, section 4.1",
+      "outcome": "VERIFIED"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Taper donepezil while completing the antibody assessment.** The indication for a cholinesterase inhibitor is unsupported here. The antibody indication includes selected patients with symptomatic impairment before dementia."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Delay both drug decisions until independence is lost.** Waiting for dementia would miss the earlier symptomatic stage included in the antibody indication."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Retain donepezil because imaging confirms the pathology.** A positive amyloid result does not establish that donepezil prevents progression in mild cognitive impairment."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Switch to memantine while completing the antibody assessment.** Memantine also lacks an established benefit in mild cognitive impairment and is used at a later stage."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**Consider gradual withdrawal of donepezil because it has no established preventive benefit at this stage. Mild cognitive impairment with confirmed amyloid pathology can still warrant evaluation for lecanemab.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Retaining donepezil because imaging confirms the pathology confuses eligibility for a targeted antibody with evidence for a different drug class.\n\nKey note: Hazzard describes mild cognitive impairment as having no approved drug treatment. Current antibody indications instead include selected patients with early symptomatic Alzheimer disease.\n\nReference · Hazzard 8e, Ch. 59, pp. 911, 915 and Herrmann et al., Alzheimers Dement 2022, PMC8802736, recommendations 6 and 10, and Leqembi European product information, section 4.1."
+      }
+    ]
+  },
+  {
+    "id": "mcq-b6e8bfcbc03bd2cc36b1b87d",
+    "sourceIndex": 7441,
+    "kind": "practice",
+    "q": "A 78-year-old woman with mild Alzheimer dementia has persistent insomnia despite a structured program of daylight exposure, exercise and sleep routines. Her sleep specialist has selected suvorexant after assessing her fall risk. She takes diltiazem daily, goes to bed at 22:30 and must wake at 05:15 for transport. Which initial dose and administration time meet both the interaction precaution and the required interval from dosing to awakening?",
+    "o": [
+      "Give 5 mg at 21:45",
+      "Give 5 mg at 22:15",
+      "Give 5 mg at 22:30",
+      "Give 10 mg at 22:00"
+    ],
+    "c": 1,
+    "accepted": [
+      1
+    ],
+    "t": "Hazzard",
+    "explanation": "**Diltiazem lowers the recommended starting dose to 5 mg. Administration within 30 minutes of bedtime must still allow at least 7 hours before planned awakening.**\n\n**A. Give 5 mg at 21:45.** The lower dose fits the drug interaction, but the dose would precede bedtime by 45 minutes instead of at most 30.\n**B. Give 5 mg at 22:15.** The dose accounts for metabolic inhibition and the timing provides exactly 7 hours before she must wake.\n**C. Give 5 mg at 22:30.** The interaction adjustment is appropriate but the available sleep period falls 15 minutes short of the 7-hour minimum.\n**D. Give 10 mg at 22:00.** The timing is acceptable, but 10 mg is the ordinary starting dose before adjustment for diltiazem.\n\nTrap: The 22:30 dose of 5 mg addresses the interaction but fails the separate requirement for time before awakening.\n\nReference · Hazzard 8e, Ch. 59, p. 915 and Herring et al., Alzheimers Dement 2020, PMID 31944580, Methods, and Belsomra prescribing information 2025, sections 2.1, 2.4 and 7.2.",
+    "ref": "Hazzard 8e, Ch. 59, p. 915 and Herring et al., Alzheimers Dement 2020, PMID 31944580, Methods, and Belsomra prescribing information 2025, sections 2.1, 2.4 and 7.2",
+    "images": [],
+    "topic": 6,
+    "law": false,
+    "chapter": "59",
+    "chapterTitle": "Dementia Including Alzheimer Disease",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Hazzard 8e and Herring et al.",
+      "locator": "Ch. 59, p. 915 and Herring et al., Alzheimers Dement 2020, PMID 31944580, Methods, and Belsomra prescribing information 2025, sections 2.1, 2.4 and 7.2",
+      "outcome": "VERIFIED"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Give 5 mg at 21:45.** The lower dose fits the drug interaction, but the dose would precede bedtime by 45 minutes instead of at most 30."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Give 5 mg at 22:15.** The dose accounts for metabolic inhibition and the timing provides exactly 7 hours before she must wake."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Give 5 mg at 22:30.** The interaction adjustment is appropriate but the available sleep period falls 15 minutes short of the 7-hour minimum."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Give 10 mg at 22:00.** The timing is acceptable, but 10 mg is the ordinary starting dose before adjustment for diltiazem."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**Diltiazem lowers the recommended starting dose to 5 mg. Administration within 30 minutes of bedtime must still allow at least 7 hours before planned awakening.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: The 22:30 dose of 5 mg addresses the interaction but fails the separate requirement for time before awakening.\n\nReference · Hazzard 8e, Ch. 59, p. 915 and Herring et al., Alzheimers Dement 2020, PMID 31944580, Methods, and Belsomra prescribing information 2025, sections 2.1, 2.4 and 7.2."
+      }
+    ]
+  },
+  {
+    "id": "mcq-8f3e3af89b9264858f4b4f35",
+    "sourceIndex": 7442,
+    "kind": "practice",
+    "q": "A 77-year-old woman with moderate Alzheimer dementia tapered off memantine after 18 months because repetitive dosing errors made continued use unsafe. Four months after withdrawal her family reports new irritability and a sustained loss of function temporally linked to the taper. Evaluation finds no intercurrent illness or recent move. She still takes medicines unsupervised and repeatedly duplicates tablets. Which plan best addresses both the deterioration and the original reason for stopping?",
+    "o": [
+      "Resume her former unsupervised regimen",
+      "Delay review until the six-month visit",
+      "Rule out a retrial despite reliable future support",
+      "Arrange supervision before a retrial"
+    ],
+    "c": 3,
+    "accepted": [
+      3
+    ],
+    "t": "Hazzard",
+    "explanation": "**Monitor behavioral symptoms for 3 to 6 months after withdrawal. A decline linked to stopping may justify reintroduction, but the immediate safety problem with administration must first be corrected.**\n\n**A. Resume her former unsupervised regimen.** A link between withdrawal and worsening may favor reintroduction but does not remove the risk of repeated doses.\n**B. Delay review until the six-month visit.** At month four she is within the 3 to 6 month surveillance period and her new symptoms warrant assessment now.\n**C. Rule out a retrial despite reliable future support.** Once safe administration is possible, meaningful decline related to stopping can justify another treatment trial.\n**D. Arrange supervision before a retrial.** The decline warrants reconsideration, but restarting requires measures to correct the ongoing adherence problem.\n\nTrap: Resuming her former unsupervised regimen follows the signal of deterioration but reinstates the hazard that prompted withdrawal.\n\nReference · Hazzard 8e, Ch. 59, pp. 911, 916 and Herrmann et al., Alzheimers Dement 2022, PMC8802736, recommendations 4, 6 and 8.",
+    "ref": "Hazzard 8e, Ch. 59, pp. 911, 916 and Herrmann et al., Alzheimers Dement 2022, PMC8802736, recommendations 4, 6 and 8",
+    "images": [],
+    "topic": 6,
+    "law": false,
+    "chapter": "59",
+    "chapterTitle": "Dementia Including Alzheimer Disease",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Hazzard 8e and Herrmann et al.",
+      "locator": "Ch. 59, pp. 911, 916 and Herrmann et al., Alzheimers Dement 2022, PMC8802736, recommendations 4, 6 and 8",
+      "outcome": "VERIFIED"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Resume her former unsupervised regimen.** A link between withdrawal and worsening may favor reintroduction but does not remove the risk of repeated doses."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Delay review until the six-month visit.** At month four she is within the 3 to 6 month surveillance period and her new symptoms warrant assessment now."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Rule out a retrial despite reliable future support.** Once safe administration is possible, meaningful decline related to stopping can justify another treatment trial."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Arrange supervision before a retrial.** The decline warrants reconsideration, but restarting requires measures to correct the ongoing adherence problem."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**Monitor behavioral symptoms for 3 to 6 months after withdrawal. A decline linked to stopping may justify reintroduction, but the immediate safety problem with administration must first be corrected.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Resuming her former unsupervised regimen follows the signal of deterioration but reinstates the hazard that prompted withdrawal.\n\nReference · Hazzard 8e, Ch. 59, pp. 911, 916 and Herrmann et al., Alzheimers Dement 2022, PMC8802736, recommendations 4, 6 and 8."
+      }
+    ]
   }
 ]
