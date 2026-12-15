@@ -24368,12 +24368,6 @@
       "firstSix": "For women who have a life",
       "sha256": "4cc4bccdb25c4d1698b68261c8573c55a37388ce5e2555114faea1093e720402"
     },
-    "flashcard/ch15-yearbook@5a788d4192f820b6fbbc7ec554a0b35d6ae9e33c9a6de214f2e2899f3ecd549b": {
-      "source": "law/shnaton-2024.pdf",
-      "locator": "PDF p. 137",
-      "firstSix": "שיעור האשפוז עולה עם הגיל מ",
-      "sha256": "a40061b8bc18f822312de9e4088194f7da902198291a37d11a157aed0c385842"
-    },
     "flashcard/ch15-yearbook@8a18a0e304f8fb3698f8e2a96602facfbf5a56716dbfbd825a4406a22a0cd65a": {
       "source": "law/shnaton-2024.pdf",
       "locator": "PDF p. 138",
@@ -24385,12 +24379,6 @@
       "locator": "PDF p. 135",
       "firstSix": "שיעור האשפוז עולה עם הגיל מ",
       "sha256": "d63c1f28c61ab0eda5785a50f20dcf247b9d08b82e060ddc9de7ea415a121335"
-    },
-    "flashcard/ch45-diastolic-drop@3df017b0af7a166c71746df18759c69b0770ac057db7f970a32a184240a71315": {
-      "source": "guidelines/PMC11067441-AHA-2024-orthostatic-hypotension-supine-hypertension-fulltext.xml",
-      "locator": "section: PRACTICAL STEPS TO MANAGE OH IN ADULTS WITH HYPERTENSION",
-      "firstSix": "Of these only losartan reduces nighttime",
-      "sha256": "0b33b9cfa7798583e49be7ce107c098973dfcf6912540b5a39004d71375ab382"
     },
     "flashcard/ch45-position-or-hearing@c82b548fa9f0a61df742a617d08da95b0d7a612b5b1d6489342b875b1ef78f11": {
       "source": "Hazzard 8e",
@@ -24416,35 +24404,11 @@
       "firstSix": "It is important to match complexity",
       "sha256": "d6907e959a52999fadacced6963061c4cd79ad6b6681ed0969c5abdc2ddf767d"
     },
-    "question/pq-88a1db7643ee42ab/trap@8354d08c1fd07370cd470c816e326bffe094d500a000c72e184edc6daf09455a": {
-      "firstSix": "LATER-STAGE DIAGNOSTIC TESTS Later-stage diagnostic testing",
-      "locator": "p. 154",
-      "sha256": "305e9c71ff96999ea66736a2074deeaa8b277de1032cfa2e71ce2360e597f219",
-      "source": "Harrison 22e"
-    },
-    "flashcard/ch82-study-recall-9@2226cce9354e738555f11401db711237a16b3a560360fcfe5e85304985bdcb38": {
-      "firstSix": "Electrocardiographic changes in hypokalemia include broad",
-      "locator": "p. 356",
-      "sha256": "2f1fc2be3b137b264676cb9dbc9d1c019b316c60bef4c754f8427406721f7799",
-      "source": "Harrison 22e"
-    },
     "flashcard/ch82-study-recall-9@91370a371c413415df5a745b0297e59c98c0f18bec2745f6837128738af695f6": {
       "firstSix": "In consequence hypomagnesemic patients are clinically",
       "locator": "p. 356",
       "sha256": "637f08a050b8299e4d64f9306f9f7653dc5e8bd13f6780617935a9716b06695d",
       "source": "Harrison 22e"
-    },
-    "flashcard/ch102-study-recall-13@0cd11c16c32763ed5db6c5f8a0eb89a200f97f4416934649f0fd63de1fd6d715": {
-      "firstSix": "The indications and timing for the",
-      "locator": "p. 1638",
-      "sha256": "e8dbc5d6c3167552419a01773e5c1cd1f51a9c361ab9410091badfd26388dcb1",
-      "source": "Hazzard 8e"
-    },
-    "flashcard/ch102-study-recall-13@80f8669a7312fa126cf38165c9b97a6b1e8e3b3dabe87e83e634fddbea340d6e": {
-      "firstSix": "injected analgesia it reported little benefit",
-      "locator": "PDF p. 34",
-      "sha256": "f8a873a72030154e3fff0eea39a06c08821bbd3dcb8c3bb03012a4b897491829",
-      "source": "guidelines/BHOF-2022-Clinicians-Guide-osteoporosis.pdf"
     },
     "flashcard/ch79-study-10@b188f42a2b5a07e337857681c19cf0d0965d1607235bee98134754aab693b079": {
       "firstSix": "Among patients with acute myocardial infarction",
@@ -24452,29 +24416,11 @@
       "sha256": "e82e50ecb7fc8fa8fc0f9d2e9b71f48458b073cb70b3e4cf5ab544d30a5d056e",
       "source": "guidelines/PubMed-38587241-Yndigegn-2024-NEJM-REDUCE-AMI-beta-blockers-post-MI-preserved-EF-abstract.txt"
     },
-    "flashcard/ch94-study-recall-14@f2cf6d41585ceb207a54967a3a38bdcf0396c67a649b45f7be9b409bd4feb13d": {
-      "firstSix": "In situations when oral iron does",
-      "locator": "p. 1480",
-      "sha256": "5b4e1c483cd2c23fb1b5454942d6c5431e37baf36930c2fd3d846ff6808fccf2",
-      "source": "Hazzard 8e"
-    },
-    "flashcard/ch104-study-recall-1@68deafd8468876ccc407087c0cbc5d3b142f3e421eace489b4d4e50b1a231b80": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1668",
-      "firstSix": "Disability-adjusted life-years lost due to vaccine",
-      "sha256": "9adca5e70afeda943cee7cf8e73a31591a290b46ea1a0dfd492c48c8c05a4d39"
-    },
     "flashcard/ch1-study-6@e731ae1ea878a00b8983354170546c7763a50ebdae396dc0748dc8b34b8dae73": {
       "source": "Harrison 22e",
       "locator": "p. 3874",
       "firstSix": "For instance prolonged reduction of calorie",
       "sha256": "f12d41b7fa75344f9e48bf1ecffd11b8d763363f58d7a55df28fe392d604bd69"
-    },
-    "flashcard/ch75-study-recall-5@55ab56330eddeb9e25a81204edd615487cdc4844959c8f5184e19a4a7c5cffbf": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1153",
-      "firstSix": "Transcatheter aortic valve replacement An alternative",
-      "sha256": "63d44678159a7ae1103d540ba8edb34d0b7eefb0c9b6a97d593b504521373de2"
     },
     "flashcard/ch18-study-10@3b1e665351bed2d3c393faf30db90ea22361aae76565deefc8d84aa88fa3950d": {
       "source": "Hazzard 8e",
@@ -24482,23 +24428,11 @@
       "firstSix": "These interventions reduce rehospitalizations by about",
       "sha256": "780bd7d5606ee0a7d60a1ffbf2608b216cb164e612011e119a4950d0f2e3bf55"
     },
-    "flashcard/ch18-study-7@0da4c9c9dd74694d431288fe63c4e4c7d7b737c11c2eabb5e0d095ea7c7f726e": {
-      "source": "Hazzard 8e",
-      "locator": "p. 253",
-      "firstSix": "In addition to poor communication between",
-      "sha256": "c3e2e65b3b02b355910bbd7d1edd303a66a7b06fbfa8fc1e8681878580ef8a5f"
-    },
     "flashcard/ch94-renal-anemia-pneumonia@f57c437da795d9cc7e05ae33225bef22366fee1972fd907f1e4519ddd2477a39": {
       "source": "Harrison 22e",
       "locator": "p. 764",
       "firstSix": "Similarly in inflammation high hepcidin levels",
       "sha256": "3892cd3c5a39f3318c372518c7db646e37a55dd3fc2f3e2149cb39bf84b750c9"
-    },
-    "study/75s/sentence/2d7cd2f9a973051ba565@2d7cd2f9a973051ba565a59b9772f863ec297287d5c81777a855b9dc16a8bb0b": {
-      "firstSix": "After surgical repair in the absence",
-      "locator": "PDF p. 14",
-      "sha256": "f41626fa4c2d1b54c9841128d57b8481e5e1fe9e25cee6230ef12fe7e4a9f474",
-      "source": "guidelines/ESC-2023-IE-endocarditis-guideline.pdf"
     },
     "study/89s/sentence/5cd600f3fba83ffdb4f3@5cd600f3fba83ffdb4f34375ce5e8b66cac67f2d4e91059b8a5a897decd34cfe": {
       "firstSix": "Cardiac assessments as performed at baseline",
@@ -24620,12 +24554,6 @@
       "sha256": "279f73a75be22bbc40419822f1c48bdde407071a7d3a62978930bf64d72678d5",
       "source": "guidelines/PMC10763721-Aldecoa-2024-ESAIC-postoperative-delirium-guideline-fulltext-BioC.json"
     },
-    "study/95s/sentence/3a75eee532412abc2662@3a75eee532412abc2662cd14d719bd742b0cd9657c11ef0b7eb8c068993ba998": {
-      "firstSix": "Incorporating brentuximab vedotin into the treatment",
-      "locator": "section: BACKGROUND",
-      "sha256": "3933133dfe383beee683cfd7c96919875ba290dff5faffd71e4d1492e5589683",
-      "source": "guidelines/PubMed-39413375-Herrera-2024-SWOG-S1826-nivolumab-AVD-HL-abstract.xml"
-    },
     "study/95s/sentence/be66a0541604e70b157f@be66a0541604e70b157f9d6518b700304c852bac59fb4f8e0cd7345f6a3cc898": {
       "firstSix": "CLINICAL PARTICULARS 4.1 Therapeutic indications Tibsovo",
       "locator": "PDF p. 2",
@@ -24649,18 +24577,6 @@
       "locator": "section: Abstract",
       "sha256": "ba11052e1ad3dda0a867242d6b9dcd6591154b24b9e7186b3775b4acfea85341",
       "source": "guidelines/PubMed-38016484-Riemann-2023-ESRS-insomnia-guideline-abstract.xml"
-    },
-    "study/105s/sentence/6ff545b0071de3a497d4@6ff545b0071de3a497d4ecb8489dfa58017a0ad0140e207756a9378505fbeac1": {
-      "firstSix": "Most recent publications have shown that",
-      "locator": "section: Community‐acquired pneumonia Who should be admitted to hospital?",
-      "sha256": "520b5e3ae8c9c209f43b02177359a8d644d1321e9d343c0fa9557a1494b13bdc",
-      "source": "guidelines/PMC7128977-Woodhead-2011-ERS-ESCMID-LRTI-guideline-fulltext-BioC.json"
-    },
-    "study/62s/sentence/a26e8bf7db67f14722b5@a26e8bf7db67f14722b51194ebf4892a5dd27939e16a966500fea24ddcaa34d3": {
-      "firstSix": "Basilar artery occlusion BAO comprises only",
-      "locator": "section: Introduction",
-      "sha256": "fedcd5fee9a0968128b364b3e4a8f01ec8bfaac7b021d4c743f921613e7940d4",
-      "source": "guidelines/PMC11569583-Strbian-2024-ESO-ESMINT-basilar-artery-occlusion-fulltext-BioC.json"
     },
     "study/87s/sentence/bd05f78706e6371fe628@bd05f78706e6371fe628b8cf6bafbbdd29b04e42fd0fa75195789bcd75040ecb": {
       "firstSix": "The rectoanal pressure difference along with",
@@ -24692,12 +24608,6 @@
       "sha256": "c33611c20f7bf8499d5df667b5cf439e543e055ddf20a7f7f532cc80b10eb4b3",
       "source": "guidelines/FDA-label-alvimopan-openFDA.json"
     },
-    "study/62s/sentence/c7f6648af060cb8bd1da@c7f6648af060cb8bd1da87da020159f6b7a15f419b4f09d07bf3bf533a5a193d": {
-      "firstSix": "Overall we strongly recommend using prothrombin",
-      "locator": "section: Abstract",
-      "sha256": "d862c678f701d895e3d3dd6beea373fe5a5971af26ca0a2580557e89b7cdd2ef",
-      "source": "guidelines/PubMed-31903428-Christensen-2019-ESO-OAC-reversal-ICH-abstract.xml"
-    },
     "study/98s/sentence/14b311d6730dfab8e2c0@14b311d6730dfab8e2c0e9e06c1f8d090e5af981feac35c8fea987abf72fe8b8": {
       "firstSix": "Offer hemithyroidectomy or total thyroidectomy to",
       "locator": "section: 1.3.1",
@@ -24715,24 +24625,6 @@
       "locator": "section: 1.3.4",
       "sha256": "8c1352566e23c7d242eb07432d2b5a5a60a86822be1825cc8000ab9e41f8ffbe",
       "source": "guidelines/NICE-NG230-2022-thyroid-cancer-recommendations.html"
-    },
-    "study/105s/sentence/747589da16332c028479@747589da16332c0284794e1950a48366434a2b8a2cc9c930de372665aa2b8d56": {
-      "firstSix": "However there are insufficient data to",
-      "locator": "section: Which antibiotics should be considered in the initial empirical treatment of nosocomial pneumonia with risk of MDROs?",
-      "sha256": "4fecd4aef5b76df2db493d6387102029354861ca6e20bab29390e782b8796cc6",
-      "source": "guidelines/PMC12489817-Torres-2017-ERS-HAP-VAP-guideline-fulltext.xml"
-    },
-    "study/105s/sentence/d76b219f5d4f1087ec22@d76b219f5d4f1087ec22a7660d2cf56cdee7863414c7e7b3e6a18f2d69552b86": {
-      "firstSix": "Treatment of rifampin-resistant fluoroquinolone-resistant TB with",
-      "locator": "section: Summary of Recommendations",
-      "sha256": "5951e513e51c2ba71a1d665435965f32629168c130281a1fd1ad9cba24ff7c19",
-      "source": "guidelines/PMC11755361-Saukkonen-2025-ATS-CDC-ERS-IDSA-TB-guideline-fulltext-BioC.json"
-    },
-    "study/105s/sentence/48d45c2354744bfbae02@48d45c2354744bfbae02bade088ba9945cd4b49e1a95b77b45ef61f6f4906946": {
-      "firstSix": "RecommendationWe recommend not obtaining blood cultures",
-      "locator": "section: Question 2: In Adults with CAP, Should Blood Cultures Be Obtained at the Time of Diagnosis?",
-      "sha256": "0eb6a8d934d5eab537d39fb5ff4c0da799a83bc29c966665c126c40fd5c2a67f",
-      "source": "guidelines/PMC6812437-Metlay-2019-ATS-IDSA-CAP-guideline-fulltext.xml"
     },
     "study/106s/sentence/95fbe39b6afd0585f15c@95fbe39b6afd0585f15c4d9680ccbcc6f10414fb767e795d6bff9a8e8cf6f168": {
       "firstSix": "The guidelines panel suggests initially selecting",
@@ -24824,12 +24716,6 @@
       "sha256": "5203b8a936f432f191a2f3c242c0793912ce2cf509a132f2e2c18c46c24c2517",
       "source": "guidelines/PMC10448590-Durante-2023-ETA-thyroid-nodule-guideline-fulltext-BioC.json"
     },
-    "study/62s/sentence/4b531ff1d6dbcf3d5614@4b531ff1d6dbcf3d56142ea6ef69031bf30ada04b0d75a0337381c5d119e4477": {
-      "firstSix": "If people need help to sit",
-      "locator": "section: 1.7.3",
-      "sha256": "036b683e7b5f91b4a44ae05f4448c8be8d185531b69b2ecaf3cf7574780aa754",
-      "source": "guidelines/NICE-NG128-2019-stroke-TIA-recommendations.html"
-    },
     "study/105s/sentence/1666ba5bae0b9b01d30b@1666ba5bae0b9b01d30bb9ff91ce283710eaef1f0419852bffdfdf7a1c48aff3": {
       "firstSix": "RecommendationWe recommend abandoning use of the",
       "locator": "section: Question 11: In the Inpatient Setting, Should Adults with CAP and Risk Factors for MRSA or P. aeruginosa Be Treated with Extended-Spectrum Antibiotic Therapy Instead of Standard CAP Regimens?",
@@ -24865,12 +24751,6 @@
       "locator": "section: 1.5.10",
       "sha256": "9398570e0f16e58f9f4e7f1af39298e187caa5f2405164359d179b7a1883d87f",
       "source": "guidelines/NICE-NG23-2024-menopause-recommendations.html"
-    },
-    "study/105s/sentence/c15168471a8d84aa6bff@c15168471a8d84aa6bffe5bc568f73d4fb0cb419ba7c44b52a895919676f0468": {
-      "firstSix": "Lung ultrasound versus chest X-ray for",
-      "locator": "PDF p. 4",
-      "sha256": "8d4ea74036a370c91c3ba10fdf136737edd0fe7c8af37649ed4f8450febdc612",
-      "source": "guidelines/ATS-2025-CAP-guideline-summary-for-clinicians-AnnalsATS-aaoag068.pdf"
     },
     "study/9s/sentence/7389b4d1e643ad18e4d7@7389b4d1e643ad18e4d75f2ffb34ed0b7381bff8491790bc901e5acdee19e876": {
       "firstSix": "The collective prevalence of CBS in",
