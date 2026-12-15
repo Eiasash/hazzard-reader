@@ -2,6 +2,13 @@
   "schema": 1,
   "releases": [
     {
+      "version": "v791",
+      "date": "2026-12-15",
+      "changes": [
+        "Questions & progress now opens with your score, then one question list with Saved and Weak spots as filters"
+      ]
+    },
+    {
       "version": "v790",
       "date": "2026-12-15",
       "changes": [
