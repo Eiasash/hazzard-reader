@@ -2,6 +2,13 @@
   "schema": 1,
   "releases": [
     {
+      "version": "v793",
+      "date": "2026-12-15",
+      "changes": [
+        "Reference lines of four official questions matched to the printed IMA reference lists"
+      ]
+    },
+    {
       "version": "v792",
       "date": "2026-12-15",
       "changes": [
