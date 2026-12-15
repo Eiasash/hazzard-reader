@@ -255,7 +255,7 @@ Past-exam questions linked to this chapter (8):
 
 <details class="study-self-check" data-check-key="80s:4"><summary>What does a persistent senescence-associated secretory phenotype (SASP) do in the aging lung?</summary>
 
-<strong>Persistent SASP drives chronic inflammation and profibrotic processes</strong> from apoptosis-resistant senescent cells, unlike initial wound-healing immunosuppression. (<a href="?chapter=80#p1229">p. 1229</a>)
+<strong>Persistent SASP drives chronic inflammation and profibrotic processes</strong> from apoptosis-resistant senescent cells, unlike initial wound-healing immunosuppression [<a href="?chapter=80#p1230">p. 1230</a>].
 
 </details>
 
@@ -273,7 +273,7 @@ Past-exam questions linked to this chapter (8):
 
 <details class="study-self-check" data-check-key="80s:7"><summary>What happens to total lung capacity (TLC) with aging, and why?</summary>
 
-<strong>TLC remains relatively constant</strong> because weaker inward lung recoil offsets a stiffer, smaller chest wall (vertebral height loss and calcified rib joints). (<a href="?chapter=81#p1237">Chapter 81, pp. 1237–1238</a>)
+<strong>TLC remains relatively constant</strong> because weaker inward lung recoil offsets a stiffer, smaller chest wall (vertebral height loss and calcified rib joints) [<a href="?chapter=80#p1231">p. 1231</a>].
 
 </details>
 
@@ -297,7 +297,7 @@ Past-exam questions linked to this chapter (8):
 
 <details class="study-self-check" data-check-key="80s:11"><summary>What are the main side effects of antifibrotic drugs for idiopathic pulmonary fibrosis?</summary>
 
-<strong>Nintedanib diarrhea and pirfenidone nausea/photosensitivity rash</strong> frequently cause gastrointestinal intolerance and discontinuation, requiring individualized antifibrotic therapy. (<a href="?chapter=80#p1231">p. 1231</a>)
+<strong>Antifibrotics frequently cause nausea, diarrhea, and discontinuation</strong>, requiring individualized therapy [<a href="?chapter=80#p1231">p. 1231</a>]. Per prescribing labels (not Hazzard), diarrhea is prominent with nintedanib and nausea/photosensitivity rash with pirfenidone.
 
 </details>
 
@@ -315,13 +315,13 @@ Past-exam questions linked to this chapter (8):
 
 <details class="study-self-check" data-check-key="80s:14"><summary>Why are older adults with COVID-19 particularly vulnerable to respiratory failure, disseminated intravascular coagulation, and multiorgan failure?</summary>
 
-<strong>Weak adaptive viral clearance plus excessive innate inflammation</strong> (fewer T/B cells and poor antigen-specific responses) drives diffuse alveolar damage and ARDS. (<a href="?chapter=80#p1231">p. 1231</a>)
+<strong>Weak adaptive viral clearance plus excessive innate inflammation</strong> (fewer T/B cells and poor antigen-specific responses) drives diffuse alveolar damage and ARDS [<a href="?chapter=80#p1230">pp. 1230, 1232</a>].
 
 </details>
 
 <details class="study-self-check" data-check-key="80s:15"><summary>Which non-pharmacologic measures and rehabilitation steps protect the aging lung?</summary>
 
-<strong>Avoid tobacco/pollution, maintain weight, treat heart disease/osteoporosis</strong>, give oxygen if hypoxic, and add cardiopulmonary rehabilitation after illness to protect thorax and diaphragm. (<a href="?chapter=80#p1229">p. 1229</a>)
+<strong>Avoid tobacco/pollution, maintain weight, treat heart disease/osteoporosis</strong>, give oxygen if hypoxic, and add cardiopulmonary rehabilitation after illness to protect thorax and diaphragm [<a href="?chapter=80#p1229">pp. 1229, 1232–1233</a>].
 
 </details>
 
