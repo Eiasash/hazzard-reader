@@ -24452,12 +24452,6 @@
       "sha256": "168d3ea55dddbbc721fae1cbd7991ab674137d729737eed1bb4d68ef214f4092",
       "source": "Hazzard 8e"
     },
-    "question/mcq-10163f2b99f5abe875d7d917/opening@e2857c6602f77e12bc5e80d91bae4709df88d75b7415c60570cdf34dd02e74f2": {
-      "firstSix": "Because many older adults are taking",
-      "locator": "p. 388",
-      "sha256": "18043e40adbcca9fb718760f4c726e1b56e442cc1d2b6c3fbe74168801ff968b",
-      "source": "Hazzard 8e"
-    },
     "question/mcq-10163f2b99f5abe875d7d917/option/1@3cb79a3c7e0d1df521f7ff9d75687503399983ddb596db5aa2998104b62c3e73": {
       "firstSix": "While this does not necessarily preclude",
       "locator": "p. 388",
@@ -24474,12 +24468,6 @@
       "firstSix": "The American Society of Regional Anesthesia",
       "locator": "p. 388",
       "sha256": "2b5745fe0c240afaae44641cc68551a6d4fade5e81a5ca332d458980d1f54e2d",
-      "source": "Hazzard 8e"
-    },
-    "question/mcq-10163f2b99f5abe875d7d917/option/3@90c023fbcde274891ac201175f0abafc02d7deed81f8b39d29baa0d5365c2b6b": {
-      "firstSix": "Maintenance anesthesia is commonly provided with",
-      "locator": "p. 385",
-      "sha256": "13fa0e69e67b2a2f62e6df3b081c9467f2b38f9b7dd1b674a04555a9653fa60b",
       "source": "Hazzard 8e"
     },
     "question/mcq-12c69c59f425d3c5e2eb601a/opening@aa07f4239fc8af0a1893a89392f59b2a2c5071dea2b8550fdc572190dc5ddd77": {
@@ -26162,12 +26150,6 @@
       "sha256": "0432736401634b6a5e39e7fdb8ce4ea9794dd004153d31944dad76c3e4198f51",
       "source": "Harrison 22e"
     },
-    "question/mcq-8ca6469d156b9958785fd27a/opening@d4698d0e04fb2f1a516bad87d59c9caabcd4e5aeab89cf31bf6e257785127a81": {
-      "firstSix": "Patients with mechanical mitral valves should",
-      "locator": "p. 1161",
-      "sha256": "892b3d0bf518b3fb6afed626515920bac9b90ea8648c781f91e9a5f0d2ed97de",
-      "source": "Hazzard 8e"
-    },
     "question/mcq-8dfa707de2e97b3e6d54233d/opening@2147ceef55f27eb2d11fbd35bf405e75007d94b8b21931a474a92c7a017fe5fd": {
       "firstSix": "The reader may require instruction and",
       "locator": "p. 482",
@@ -26497,12 +26479,6 @@
       "locator": "p. 696",
       "sha256": "d04bb479a89debf42fe42d35ac4e0a4f84dc0784883791342cbe023ba3af7397",
       "source": "Hazzard 8e"
-    },
-    "question/mcq-b4921993973602f5da0644cd/option/3@d974c5335ddedf71b30f6f9ff86fb9028e96c9bf4119b0ac59b850501c299f96": {
-      "firstSix": "TABLE 321-2 Major Causes Clinical Features",
-      "locator": "p. 2379",
-      "sha256": "aa8b633b4d4b9755253d625a567752ffa39caf74c8289183969f502edba4aed0",
-      "source": "Harrison 22e"
     },
     "question/mcq-b60a5c800b70299e766b524d/opening@fe8378146603983550e00535c19d188e8894d858a04f70596e49bef76b888fe5": {
       "firstSix": "Physical Exercise There is compelling evidence",
@@ -27108,12 +27084,6 @@
       "firstSix": "TABLE 39-3 CLINICAL FEATURES OF HYPOTHERMIA",
       "locator": "p. 583",
       "sha256": "9903b9b4c510eb21434276eb90f40e44a0eb6b9df338448e8322909ff9dc0a77",
-      "source": "Hazzard 8e"
-    },
-    "question/mcq-f9ddad4ce7003ed68fcf7bd8/key-note@de60687f6d66a09b2986c22b263003c63349bef7103f405f24ac7e4c4df71a9d": {
-      "firstSix": "Studies suggest that older adults present",
-      "locator": "p. 1437",
-      "sha256": "bf2c107fab42c86cd885ec055eb490a43ef62d28e41b412f7f1a54b2f673b627",
       "source": "Hazzard 8e"
     },
     "question/mcq-f9ddad4ce7003ed68fcf7bd8/trap@1e551dbe428dee5f0878fdef5cee3982fdefb948d1d855325a35339c5a75ee80": {
