@@ -1481,12 +1481,20 @@ function readingReturnAnchor(){
   return {chapter:cid,unit,part:parts.indexOf(part),offset,text:part.textContent.slice(Math.max(0,offset-16),offset+16),
     y:anchor.top-readingTopEdge()};
 }
+// A restored scroll position is the starting point for the next gesture.
+// It must not hide the header or save a new place by itself.
+function markReadingLanding(){
+  landingUntil=performance.now()+500;
+  landedScrollTop=readerScroll.scrollTop;
+  readerHasScrolled=landedScrollTop>0;
+  scrollPositions.set(readerScroll,{y:landedScrollTop,from:landedScrollTop});
+}
  function restoreReadingReturn(saved){
    if(!saved||saved.chapter!==cid||!Number.isSafeInteger(saved.offset)||saved.offset<0||!Number.isFinite(saved.y)||readerScroll.inert||mcq?.active||panel.open)return false;
    const parts=unitMap.get(saved.unit)?.parts||[],part=parts[saved.part]||parts[0];
   if(!part?.isConnected||part.textContent.slice(Math.max(0,saved.offset-16),saved.offset+16)!==saved.text)return false;
    const table=part.closest('details.reading-table');
-   if(table&&!HazzardRevisionFocus.hides(table))table.open=true;
+   if(table&&!HazzardRevisionFocus.hides(table))setReadingFold(table,true);
    if(!part.getClientRects().length)return false;
   const walk=document.createTreeWalker(part,NodeFilter.SHOW_TEXT);let offset=saved.offset,node;
   while((node=walk.nextNode())){
@@ -1499,9 +1507,7 @@ function readingReturnAnchor(){
      if(Math.abs(delta)>.5)readerScroll.scrollTop=wanted;
      window.HazzardDebug?.expectScroll(readerScroll,wanted,'reading line');
      lastReadingAnchor={range,top,offset:saved.y};
-     readerHasScrolled=readerScroll.scrollTop>0;
-     landedScrollTop=readerScroll.scrollTop;
-     scrollPositions.set(readerScroll,{y:landedScrollTop,from:landedScrollTop});
+     markReadingLanding();
     return true;
   }
   return false;
@@ -4164,7 +4170,10 @@ function disclosureKeyMap(root=copy){
 }
 const restoredFolds=new WeakMap();
 function setReadingFold(fold,open){
-  if(fold.open!==open){restoredFolds.set(fold,open);fold.open=open;}
+  // A newly inserted open fold can still have its initial toggle queued.
+  // Its arrival, like a restored open state, is not a reading action.
+  restoredFolds.set(fold,open);
+  if(fold.open!==open)fold.open=open;
 }
 function markDefaultDisclosures(root=copy){
   if(!root)return;
@@ -4368,42 +4377,120 @@ function showNotebookArrival(parts,snippet=''){
   notebookArrivalTimer=setTimeout(()=>{CSS.highlights?.delete('notebook-arrival');for(const node of arrivalParts)node.classList.remove('notebook-arrival-fallback');arrivalParts=[];},1400);
   return true;
 }
+// Some public Study sections were rewritten or split. Match distinctive terms
+// in both editions, and accept only a unique target in the named chapter.
+const studyPlaceMoves={
+  '8s':{from:/days backward.*months backward.*Ultra-Brief/i,to:/days backward.*months backward.*Ultra-Brief/i},
+  '10s':{from:/immediate memory.*language.*frontal.*executive.*decision making/i,to:/^Immediate memory holds new facts/i},
+  '11s':{from:/immunization.*near-term.*balance.*screening/i,to:/^Immunization.*near-term.*balance.*screening/i},
+  '15s':{from:/^EQUiPPED.*education.*feedback.*decision support/i,to:/\(EQUiPPED\).*education.*feedback.*decision support/i},
+  '27s':{from:/Table 27-2.*Edmonton Frail Scale.*17 deficits/i,to:/surgical table.*Edmonton Frail Scale.*17 deficits/i},
+  '55s':{from:/ACA.*MCA.*face.*arm more than.*leg/i,to:/^Weakness pattern.*face and arm more than leg.*middle cerebral artery/i},
+  '61s':{from:/DaT SPECT.*separates essential tremor.*from PD/i,to:/^DaT SPECT trap.*normal uptake.*presynaptic/i},
+  '62s':{from:/past-exam.*delayed hydrocephalus.*subarachnoid hemorrhage/i,to:/^June 2023 Q17.*delayed hydrocephalus.*SAH/i},
+  '65s':{from:/הסקר החברתי.*למ.ס.*2022–2024.*2025.*ברוקדייל.*לוח/,to:/^בשנים 2022–2024 26\.6% .*65 ומעלה.*בדידות/,selector:'p',chapter:'66s',citation:/ברוקדייל, 2025, לוח 3\.39/},
+  '77s':{from:/DOACs.*warfarin.*apixaban.*edoxaban.*major bleeding/i,to:/apixaban and edoxaban.*lowered major bleeding/i},
+  '82s':{from:/^Functional reserve.*GFR.*normal creatinine/i,to:/^Physiologic changes.*glomerular filtration rate$/i,selector:'h2'}
+};
+function studyPlaceMove(p){
+  const rule=studyPlaceMoves[p?.chapter];
+  return rule?.from?.test(p.snippet)?rule:null;
+}
+// When a published passage moved chapters, only a plain Resume follows it.
+// Require the same survey, figures and source in the active chapter text.
+async function followMovedPlace(params){
+  const place=readJSON(PLACE_KEY,{}).chapters?.[params.get('chapter')];
+  const move=studyPlaceMove(place);
+  if(!move?.chapter)return;
+  const next=manifestChapters.find(c=>String(c.number)===move.chapter);
+  if(!next)return;
+  let text;
+  try{text=await loadChapterText(next);}catch{return;}
+  const lines=text.replaceAll('**','').split('\n').filter(line=>move.to.test(line));
+  if(lines.length!==1||!move.citation.test(lines[0]))return;
+  params.set('chapter',move.chapter);
+  params.set('resume',place.chapter);
+  params.set('focus','full');
+}
+function savedChapterPlace(url){
+  const places=readJSON(PLACE_KEY,{}).chapters;
+  const from=places?.[url.searchParams.get('resume')];
+  // Use the moved passage alone. A scroll coordinate or folded table in the
+  // old chapter cannot describe the new chapter.
+  if(studyPlaceMove(from)?.chapter===cid&&placeUnit(from))return {chapter:from.chapter,snippet:from.snippet};
+  const own=places?.[cid];
+  return studyPlaceMove(own)?.chapter?null:own;
+}
+// A requested tab always wins. Only a plain resume can follow a verified
+// relocation between the two views of the same article.
+function savedPlaceMode(p){
+  if(p?.readingLayout!=='quick')return 'full';
+  if(!studyPlaceMove(p))return 'quick';
+  if(cid!==p.chapter)return 'full'; // Home label before loading the article.
+  const moved=placeUnit(p,false,true);
+  return moved?.parts.some(el=>el.closest('[data-reading-full-only]'))?'full':'quick';
+}
 function openNotebookBookmark(place){
   const unit=place.snippet?placeUnit(place,true):unitMap.get(place.unit);
   // Older chapter bookmarks can refer to the original edition label. Reveal
   // that actual line when chosen, rather than pulsing an invisible range.
   const edition=unit?.parts[0]?.closest('.eyebrow[hidden]');
   if(edition)edition.hidden=false;
-  if(!unit||!showNotebookArrival(unit.parts,place.snippet))goToPlace(place);
+  const original=unit&&highlightText(unit).startsWith(place.snippet);
+  if(!unit||!showNotebookArrival(unit.parts,original?place.snippet:''))goToPlace(place);
 }
-// The saved sentence of a place: its unit when the unit still holds the saved snippet,
-// otherwise the one unit whose text starts with that snippet (a rewrite moved it).
-// Revision and Summary share a unit map. A passage moved to the other tab
-// cannot restore this tab's place. Keep its saved percentage in that case.
-const placePart=unit=>unit?.parts.find(x=>x.isConnected&&!HazzardRevisionFocus.hides(x)&&x.textContent.trim());
-function placeUnit(p,allowPrefix=false){
+function placePart(unit){
+  const el=unit?.parts.find(x=>x.isConnected&&!HazzardRevisionFocus.hides(x)&&x.textContent.trim());
+  // For printed plates the caption is now part of the image.
+  return el?.closest('figcaption.caption-in-image')?.closest('figure')||el;
+}
+function placeUnit(p,bookmark=false,acrossViews=false){
   if(!p?.snippet)return null;
-  const own=p.unit&&unitMap.get(p.unit);
-  const exact=u=>u&&highlightText(u).slice(0,100)===p.snippet&&placePart(u);
-  if(exact(own))return own;
-  const units=[...unitMap.values()],found=units.filter(exact);
-  if(found.length===1)return found[0];
-  if(!allowPrefix)return null;
-  const prefix=u=>u&&highlightText(u).startsWith(p.snippet)&&placePart(u);
-  if(prefix(own))return own;
-  const matches=units.filter(prefix);
-  return matches.length===1?matches[0]:null;
+  const move=studyPlaceMove(p);
+  if(p.chapter!==cid&&move?.chapter!==cid)return null;
+  const own=p.chapter===cid&&unitMap.get(p.unit);
+  const usable=u=>u&&(acrossViews?u.parts.some(el=>copy.contains(el)&&el.textContent.trim()):placePart(u));
+  const unique=matches=>{
+    let hit=null;
+    for(const u of unitMap.values())if(matches(u)&&usable(u)){
+      if(hit)return null;
+      hit=u;
+    }
+    return hit;
+  };
+  const snippet=p.snippet;
+  const label=/^CHAPTER (\d+)s? \/ HAZZARD$/i.exec(snippet);
+  const heading=/^(?:Study summary of Chapter|Chapter) (\d+)(?: Study:| —) ([^;]+)/i.exec(snippet);
+  if((!bookmark&&label)||heading){
+    if((label||heading)[1]!==baseChapterId(cid))return null;
+    return unique(u=>u.parts.some(el=>el.closest('h1'))&&(!heading||highlightText(u)===heading[2]));
+  }
+  const exact=u=>highlightText(u).slice(0,100)===snippet;
+  if(own&&exact(own)&&usable(own))return own;
+  const hit=unique(exact);
+  if(hit)return hit;
+  if(bookmark){
+    const prefix=u=>highlightText(u).startsWith(snippet);
+    if(own&&prefix(own)&&usable(own))return own;
+    const match=unique(prefix);
+    if(match)return match;
+  }
+  const caption=/^(Table \d+[-–]\d+[A-Z]?), printed p\.$/i.exec(snippet);
+  if(caption)return unique(u=>highlightText(u)===caption[1]&&u.parts.some(el=>el.closest('figcaption')));
+  if(!move||move.chapter&&move.chapter!==cid)return null;
+  return unique(u=>move.to.test(highlightText(u))&&(!move.selector||u.parts.some(el=>el.closest(move.selector))));
 }
 function goToPlace(p,exact=false){
   if(!p)return;
+  const target=p.snippet?placeUnit(p):unitMap.get(p.unit),el=placePart(target);
+  // A moved passage has a new layout. Its old character offset and scroll
+  // coordinates belong to the previous text, including on a different tab.
+  if(el&&p.snippet&&(highlightText(target).slice(0,100)!==p.snippet||
+     p.chapter!==cid||savedPlaceMode(p)!==(p.readingLayout||'full')))exact=false;
   landingUntil=performance.now()+500;setHeaderHidden(exact&&p.topBarHidden===true);
-  // The ratio can change when fonts, media, a dock or a hidden header settle. Reuse the actual saved
-  // text range (including its offset within the sentence), as Back already does.
   if(exact&&p.readingAnchor&&restoreReadingReturn(p.readingAnchor))return;
-  if(exact&&p.snippet){
-    const savedTable=placeUnit(p)?.parts.find(x=>x.isConnected&&!HazzardRevisionFocus.hides(x))?.closest('details.reading-table');
-    if(savedTable)savedTable.open=true;
-  }
+  if(el?.closest('h1')){scrollReadingTo(0);landedScrollTop=0;return;}
+  for(let fold=el?.closest('details');fold;fold=fold.parentElement?.closest('details'))setReadingFold(fold,true);
   if(exact&&Number.isFinite(p.readerY)&&p.readerY>=0){
     readerScroll.scrollTop=p.readerY;
     window.HazzardDebug?.expectScroll(readerScroll,p.readerY,'saved place');
@@ -4421,21 +4508,16 @@ function goToPlace(p,exact=false){
     if(!p.snippet)return;
     const here=anchorUnit();
     if(here&&highlightText(here).slice(0,100)===p.snippet)return;
-    const target=placeUnit(p);
-    if(!target||target===here)return;
-    const el=placePart(target);
-    revealReading(el,{block:'start'});
-    const delta=el.getBoundingClientRect().top-(readingTopEdge()+8);
-    window.HazzardDebug?.expectScroll(readerScroll,readerScroll.scrollTop+delta,'saved unit');
-    if(Math.abs(delta)>1)readerScroll.scrollBy(0,delta);
-    landedScrollTop=readerScroll.scrollTop;
-    return;
+    if(!el||target===here)return;
   }
-  const u=p.snippet?placeUnit(p):unitMap.get(p.unit),el=placePart(u);
   if(el){
-    revealReading(el,{block:'start'});
-    const delta=el.getBoundingClientRect().top-(readingTopEdge()+8);
-    if(Math.abs(delta)>1)readerScroll.scrollBy(0,delta);
+    // Realign once the header and the first frame of the new view settle.
+    const href=location.href;
+    return landOnMatch(el).then(()=>{
+      if(location.href!==href||!el.isConnected)return;
+      landedScrollTop=readerScroll.scrollTop;
+      window.HazzardDebug?.expectScroll(readerScroll,landedScrollTop,'saved unit');
+    });
   }else readerScroll.scrollTo(0,(p.ratio||0)*(readerScroll.scrollHeight-readerScroll.clientHeight));
   landedScrollTop=readerScroll.scrollTop;
 }
@@ -5299,7 +5381,7 @@ function notebookStatus(message){
 
 let backupLoaded;
 function loadBackup(){
-  return backupLoaded ||= scripts(['reader-backup','chapter-content','exam-evidence','answer-highlight-view','flashcard-reading','reader-input']).then(()=>HazzardCreateBackup({
+  return backupLoaded ||= scripts(['reader-backup','chapter-content','exam-evidence','question-data','flashcard-reading']).then(()=>HazzardCreateBackup({
     $, PLACE_KEY, BOOKMARK_KEY, READING_KEY, CHAPTER_SORT_KEY, panel, settingsParts, applyDisplay, readDisplay, applyNoteDraft, flushPendingNote, refreshLibraryMarks, refreshResume, LAST_BACKUP_KEY, BACKUP_SENT_KEY, lastBackup, refreshBackupStatus, refreshMissedCount, removals, deviceFileKeys, isNotebookKey, isRecord, validateNotebookValue, notebookValue, mergeNotebookValue, notebookStatus,
     get mcq(){return mcq;},
     get size(){return size;},
@@ -5363,7 +5445,7 @@ function loadChapter(){
     else restoreStudyChecks(copy);
     if(savedReaderY>0&&typeof snap?.topBarHidden==='boolean')setHeaderHidden(snap.topBarHidden);
      if(readingPage&&snap?.width!==readerScroll.clientWidth&&restoreReadingReturn(snap?.readingAnchor||state?.hazzardReadingAnchor))return;
-     scrollReadingTo(savedReaderY);window.HazzardDebug?.expectScroll(readerScroll,savedReaderY,'back');landedScrollTop=readerScroll.scrollTop;return;
+     scrollReadingTo(savedReaderY);window.HazzardDebug?.expectScroll(readerScroll,savedReaderY,'back');markReadingLanding();return;
   }
   copy.querySelectorAll('[data-exam-destination]').forEach(n=>delete n.dataset.examDestination);
   if(done&&cid!=='drugs'){scrollReadingTo(0);landedScrollTop=0;}
@@ -5463,8 +5545,8 @@ function loadChapter(){
     }
   }
   if(!done){
-    const saved=readJSON(PLACE_KEY,{}).chapters?.[cid];
-    const p=copy.dataset.summaryMode&&(saved?.readingLayout||'full')!==copy.dataset.summaryMode?null:saved;
+    const saved=savedChapterPlace(url);
+    const p=copy.dataset.summaryMode&&savedPlaceMode(saved)!==copy.dataset.summaryMode?null:saved;
     if(cid==='drugs'){
       await HazzardLoadScript('js/drug-index.js');
       if(p){
@@ -5474,7 +5556,7 @@ function loadChapter(){
       }else{scrollReadingTo(0);landedScrollTop=0;}
     }else if(p){
       restoreOpenDisclosures(copy,p.open||[],p.closed||[]);
-      if(p.ratio>0){goToPlace(p,true);showResumeNotice();}
+      if(p.ratio>0||p.snippet){await goToPlace(p,true);if(readerScroll.scrollTop>0)showResumeNotice();}
       else{scrollReadingTo(0);landedScrollTop=0;}
     }else{
       scrollReadingTo(0);landedScrollTop=0;
@@ -5989,7 +6071,11 @@ const HazzardRevisionFocus=window.HazzardRevisionFocus=(()=>{
     const place=readJSON(PLACE_KEY,{}).chapters?.[chapter];
     // A deliberate view preference and the layout of the last saved sentence can differ.
     // Records from before Quick revision could be saved were captured in the full chapter.
-    if(url.searchParams.has('resume')&&place?.ratio>0)return place.readingLayout==='quick';
+    if(url.hash.startsWith('#bm-')){
+      const entry=readJSON(BOOKMARK_KEY,[]).find(b=>b.chapter===chapter&&String(b.at)===url.hash.slice(4));
+      if(entry)return savedPlaceMode(entry)==='quick';
+    }
+    if(url.searchParams.has('resume')&&(place?.ratio>0||place?.snippet))return savedPlaceMode(place)==='quick';
     return place?.summaryMode!=='full';
   }
   document.addEventListener('click',event=>{
@@ -6014,6 +6100,10 @@ async function renderRoute(url,state,back,isCurrent,force,snap,superseded){
   if(tableDialog?.open&&url.href!==tableDialogURL)tableDialog.close();
   const requested=url.href;router.canonical(url);
   const params=url.searchParams;
+  if(!url.hash&&params.get('resume')==='1'&&params.size===2&&studyPlaceMoves[params.get('chapter')]?.chapter){
+    await followMovedPlace(params);
+    if(!isCurrent())return;
+  }
   if(params.get('chapter')==='syllabus'){
     params.delete('chapter');params.set('practice','1');params.set('panel','syllabus');
   }
@@ -6068,7 +6158,7 @@ async function renderRoute(url,state,back,isCurrent,force,snap,superseded){
     modules.push(scripts(['search-terms','drug-index','changed-questions']));
   }
   if(pane==='notebook')modules.push(scripts(['question-data','search-terms','question-explanation','answer-highlight-view']),loadNotebook());
-  if(stats||hub||tab==='chapters'||pane==='flashcards')modules.push(scripts(['question-data','chapter-content','exam-evidence','stats','changed-questions']));
+  if(stats||tab==='chapters'||pane==='flashcards')modules.push(scripts(['question-data','chapter-content','exam-evidence','stats','changed-questions']));
   if(books&&launchParams.has('cardSource'))modules.push(scripts(['flashcard-reading','flashcards']));
   if(pane==='flashcards')modules.push(scripts(['flashcard-reading','set-complete','flashcards','memory-aids','marked.min','reader-markdown','question-explanation','reading-layout']));
   if(pane==='backup'||pane==='tools'||settingsParts.has(pane))modules.push(loadBackup());

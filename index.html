@@ -160,9 +160,9 @@ window.HazzardTip = (id, label, text) => '<button type="button" class="tip" popo
   }
   if(window.HazzardEarlyFetch)return;
   const urls=['manifest.json'];
-  if(!isHome)urls.push('data/mcq/id-aliases.json');
+  urls.push('data/mcq/id-aliases.json');
   if(id==='drugs')urls.push('data/drug-lookup.json');
-  if(isHome||query.get('tab')==='chapters'||query.get('tab')==='notebook'||query.has('stats')||query.get('review')==='1'||id==='bank'||query.get('view')==='questions')urls.push('data/home-question-summary.json');
+  if(isHome||query.has('stats')||query.get('tab')==='chapters'||query.get('tab')==='notebook'||query.get('review')==='1'||id==='bank'||id==='mock'||query.get('view')==='questions')urls.push('data/home-question-summary.json');
   if((id==='bank'&&!query.has('practiceResume')&&!query.has('review')&&!query.has('redo')&&!query.has('q')&&!query.has('concepts')&&!query.has('concept'))||query.get('view')==='questions')urls.push('data/mcq/directory-start.json');
   if(query.get('panel')==='revision'||query.get('panel')==='cram'){
     urls.push('data/cram-key-numbers.json');
@@ -173,9 +173,16 @@ window.HazzardTip = (id, label, text) => '<button type="button" class="tip" popo
   early.get=key=>rawEarlyGet(key)?.then(r=>r.clone());
   function start(url){
     if(!url||early.has(url))return;
-    const secondary=url==='data/home-question-summary.json'||url==='data/mcq/id-aliases.json';
-    // The question summary (733 KB) waits for the page's own files, so a slow line spends its bandwidth on what opens the screen first.
-    const job=url==='data/home-question-summary.json'?new Promise(r=>document.readyState==='complete'?r():addEventListener('load',r,{once:true})).then(()=>fetch(url,{priority:'low'})):fetch(url,{priority:secondary?'low':'auto'});job.catch(()=>{});early.set(url,job);
+    // Start the route's data alongside its code. Waiting for window.load
+    // serialised the entire question summary after the shell and fonts.
+    const job=fetch(url,{priority:url==='data/home-question-summary.json'?'low':'auto'});
+    job.catch(()=>{});early.set(url,job);
+  }
+  if(query.has('stats')||query.has('browse'))urls.push('data/mcq/directory-start.json');
+  if(query.has('q')||query.has('review')||query.has('session')||id==='mock'){
+    urls.push('data/mcq/reader-chapters.json');
+    const key=query.get('q')?.match(/^(?:mcq-[a-f0-9]{24}|pq-[a-f0-9]{16})$/)?.[0];
+    if(key)urls.push('data/mcq/chunks/'+key.slice(4,6)+'.json');
   }
   const requiredReading=!query.has('tab')&&/^(?:laws?|articles)$/.test(id);
   if(requiredReading){
@@ -220,6 +227,15 @@ window.HazzardTip = (id, label, text) => '<button type="button" class="tip" popo
 <!-- Portable reading specimen. Inline CSS and script; no runtime dependencies. -->
 <!-- The reading font is fetched with the page: when it arrived after the text, paragraphs re-wrapped and the page jumped. -->
 <link rel="preload" href="fonts/noto-sans-latin-400.woff2" as="font" type="font/woff2" crossorigin>
+<template id="readerBoot"><script src="js/reader-app.js?release=v794" integrity="sha256-3BBzOa1kHITzrSRLoOQf7lF/0XulIEDJoEp7z55RlOQ="></script></template>
+<script>
+if(!new URLSearchParams(location.search).has('readerRetry')){
+  const boot=document.querySelector('#readerBoot').content.firstElementChild;
+  const link=document.createElement('link');
+  link.rel='preload';link.as='script';link.href=boot.src;
+  link.integrity=boot.integrity;link.fetchPriority='high';document.head.append(link);
+}
+</script>
 <template id="readerModules">
 <script defer src="js/reader-health.js"></script>
 <script defer src="js/reader-debug.js"></script>
@@ -280,7 +296,8 @@ if(!location.search&&!location.hash){
   }catch{}
 }
 const readerChapter=readerParams.get('chapter')||'',readerTab=readerParams.get('tab');
-const readerOpensQuestions=['bank','mock'].includes(readerChapter)||readerParams.get('view')==='questions'||readerParams.has('q');
+const readerDirectory=readerParams.has('stats')||readerChapter==='bank'&&readerParams.has('browse');
+const readerOpensQuestions=!readerDirectory&&['bank','mock'].includes(readerChapter)||readerParams.get('view')==='questions'||readerParams.has('q');
 const readerOpensBook=/^(?:\d+s?|laws?|articles|H\d+s)$/.test(readerChapter)&&!readerTab;
 const readerOpensNotebook=readerTab==='notebook'||readerParams.get('panel')==='notebook';
 const readerRouteNames=readerOpensQuestions?
@@ -289,7 +306,13 @@ const readerRouteNames=readerOpensQuestions?
     ...(readerOpensNotebook?['reader-notebook','search-terms','answer-highlight-view','question-explanation','question-data','changed-questions']:[]),
     ...(/^(?:\d+s|laws|articles)$/.test(readerChapter)||readerOpensNotebook?['memory-aids','cram']:[])]:
     readerChapter==='drugs'?['chapter-content','exam-evidence','search-terms','drug-index']:[];
-for(const name of [...readerModuleNames,...readerRouteNames]){
+const readerNeedsStats=readerDirectory||readerParams.has('home')||
+  readerParams.has('today')||['home','chapters','flashcards'].includes(readerTab);
+const startup=new Set([...readerModuleNames,...readerRouteNames]);
+if(readerNeedsStats)for(const name of ['stats','changed-questions'])startup.add(name);
+if(readerDirectory)for(const name of ['question-data','practice-directory','search-terms','mistake-cards','chapter-content','exam-evidence'])startup.add(name);
+if(readerTab==='settings')for(const name of ['reader-backup','chapter-content','exam-evidence','question-data','flashcard-reading'])startup.add(name);
+for(const name of startup){
   const preload=document.createElement('link');
   preload.rel='preload';preload.as='script';preload.href='js/'+name+'.js';
   document.head.append(preload);
@@ -321,7 +344,6 @@ window.HazzardBootFailure=error=>{
   }
 };
 </script>
-<template id="readerBoot"><script src="js/reader-app.js?release=v793" integrity="sha256-l5DGh3CKOJe2kPIjyOAnwmbnTaSt5KiU0oc/WJIijFA="></script></template>
 <script>
 {
   const spec=document.querySelector('#readerBoot').content.firstElementChild;
@@ -791,7 +813,8 @@ body:has(#reader:not([hidden])):not(:has(#panel[open],#statsViewport)) #chapterH
   if(/s$/.test(readerChapter)||readerParams.get('panel')==='revision')initial.push('memory-aids');
   if(readerTab==='flashcards')initial.push('flashcards','memory-aids');
   if(readerChapter==='drugs')initial.push('drug-index');
-  if(readerOpensQuestions||readerParams.has('practice')||readerParams.has('stats')||readerTab==='settings')initial.push('mcq');
+  if(readerOpensQuestions||readerDirectory||readerParams.has('practice')||readerParams.has('stats')||readerTab==='settings')initial.push('mcq');
+  if(readerOpensQuestions)initial.push('law-cards');
   if(readerOpensNotebook||readerOpensQuestions||readerParams.has('practice')||readerTab==='settings')initial.push('study-plan');
   HazzardLoadScreenStyles(initial);
 }
@@ -891,7 +914,7 @@ body:has(#reader:not([hidden])):not(:has(#panel[open],#statsViewport)) #chapterH
   <form class="settings-exam-date" novalidate><label for="examDateInput">Exam date</label><small id="examDatePurpose" class="exam-date-purpose">Sets your daily study pace.</small><input id="examDateInput" type="text" inputmode="numeric" autocomplete="off" maxlength="10" placeholder="DD/MM/YYYY" aria-describedby="examDateNote examDatePurpose"><button type="button" id="examDateClear" class="quiet" hidden>Clear</button><p class="meta" id="examDateNote"></p><button type="submit" id="examDateSave" class="primary" hidden>Save</button></form>
 
 
-<div id="releaseStatus" hidden></div><section id="readerDebug" class="settings-group" hidden><small id="settingsVersion">Version v793</small></section>
+<div id="releaseStatus" hidden></div><section id="readerDebug" class="settings-group" hidden><small id="settingsVersion">Version v794</small></section>
 
 <p id="offlineReady" class="meta" role="status" hidden></p>
 

@@ -75,6 +75,17 @@ window.HazzardPracticeDirectory = (() => {
         return;
       }
     }
+    // Mixed lists can cross sittings. Use the existing chapter previews for
+    // one page of rows, then fetch just the missing bodies for unfiled items.
+    if(missing.length<=PAGE&&window.HazzardHomeSummary){
+      const chapters=new Set(missing.map(q=>String(HazzardMCQ.studyChapter(q))));
+      const refs=await Promise.all([...chapters].filter(ch=>/^(?:\d+|law|articles)$/.test(ch))
+        .map(ch=>HazzardEvidence.forChapter(ch)));
+      for(const ref of refs)addStems(missing,ref.directoryStems);
+      const rest=missing.filter(q=>q.q==null);
+      if(rest.length)await data.loadStems(rest);
+      return;
+    }
     const catalog=await data.catalog(),byId=new Map(catalog.map(q=>[q.id,q.q]));
     for(const row of missing)row.q=byId.get(row.id);
   }
@@ -201,7 +212,11 @@ window.HazzardPracticeDirectory = (() => {
     };
   }
   // The Weak spots filter: the questions its topic rows offer to redo (HazzardStats.weakSpots).
-  const weakSpots=()=>HazzardLoadScript('js/stats.js').then(()=>HazzardStats.weakSpots());
+  async function weakSpots(rows,state,members,answers){
+    await HazzardLoadScript('js/stats.js');
+    const scope=selected(rows,{...state,weak:false},members,null,answers);
+    return HazzardStats.weakSpots(new Set(scope.map(q=>q.id)),state);
+  }
   function selected(rows,{kind='all',term='',track='all',sitting='',topics=[],unansweredOnly=false,saved=false,weak=false},chapterMembers,showPool,answers,weakIds){
     let pool=matches(rows,kind,term);
     if(saved)pool=HazzardMCQ.savedQuestions(pool);
@@ -360,7 +375,7 @@ window.HazzardPracticeDirectory = (() => {
       for(const sitting of exams)select.add(new Option(sittingName(sitting),sitting));
       select.value=state.sitting;track.hidden=exam.hidden=state.kind==='practice';
       select.onchange=()=>{state.sitting=select.value;onChange();};
-      if(exams.length){exam.append(select);form.append(track,exam);}
+      if(exams.length){row.append(track);exam.append(select);form.append(exam);}
     }
     const input=element('input','directory-search');
     if(search){
@@ -469,15 +484,27 @@ window.HazzardPracticeDirectory = (() => {
       let weak=null;
       try{if(selection.term.trim())await prepareSearch(rows,selection.term);}
       catch{if(ticket===drawTurn&&!signal.aborted)status.textContent='Question text could not load. Try your search again.';return;}
-      try{if(selection.weak)weak=await weakSpots();}
+      try{if(selection.weak)weak=await weakSpots(rows,selection,members,answers);}
       catch{if(ticket===drawTurn&&!signal.aborted)status.textContent='Weak spots could not load. Try again.';return;}
       if(ticket!==drawTurn||signal.aborted)return;
       // The topic rows lead the Weak spots list, ready before the questions so nothing below them jumps.
-      if(weak)await HazzardMistakeCards.renderList(weakTopics,weak);else weakTopics.replaceChildren();
+      const matches=selected(rows,selection,members,filters.showPool,answers,weak?.ids);
+      const prepare=async batch=>{
+        if(batch.some(q=>q.q==null)){
+          addStems(batch,await startStems());
+          await fullStems(batch);
+        }
+      };
+      // Load the first visible stems alongside the concept cards. Only the
+      // current render may show them, and list() owns the retry action.
+      if(weak?.topics.length){
+        if(!selection.saved)prepare(matches.slice(0,PAGE)).catch(()=>{});
+        await HazzardMistakeCards.renderList(weakTopics,weak);
+      }else weakTopics.replaceChildren();
       if(ticket!==drawTurn||signal.aborted)return;
-      weakTopics.hidden=!weak;
-      shown=selected(rows,selection,members,filters.showPool,answers,weak?.ids);
-      if(timed)timed.href=writeFilters(new URL('?chapter=mock&n=20',location.href),{...selection,saved:false,weak:false}).href;
+      weakTopics.hidden=!weak?.topics.length;
+      shown=matches;
+      if(timed)timed.href=writeFilters(new URL('?chapter=mock&n=20',location.href),selection).href;
       count();
       results.classList.remove('question-sittings');
       if(!shown.length){
@@ -485,7 +512,6 @@ window.HazzardPracticeDirectory = (() => {
         results.replaceChildren();return;
       }
       const limit=refreshPlace?.limit||(ticket===1&&Number.isInteger(prior.limit)?Math.max(PAGE,prior.limit):PAGE);
-      const prepare=async batch=>{if(batch.some(q=>q.q==null)){addStems(batch,await startStems());await fullStems(batch);}};
       const renderRow=q=>row(q,{href:questionURL(q),grouped:selection.saved,answer:HazzardChanged.priorAnswer(q,answers.get(q.id)),saved:saved.questions[q.id]?.saved||selection.saved});
       if(selection.saved)await renderGroups(results,shown,{state:groups,remember:rememberGroups,prepare,renderRow});
       else await list(results,shown,{limit,current:()=>ticket===drawTurn&&!signal.aborted,prepare,renderRow});
