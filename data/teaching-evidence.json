@@ -65430,48 +65430,6 @@
       "sha256": "ea238cc85b236e46231359a0e10ec30dd06a659aea9ccf2bc099e6bdd1be401e",
       "source": "exam-cited/Hypertension - Time to benefit of intensive BP 2022 (corrected).xml"
     },
-    "question/mcq-03f6dd740e3e68a98e2bbca4/opening@3e7f43dc98ac53a82b22ad55d72ec56011dd1696ae97e56bb37679cefbb24775": {
-      "firstSix": "In a small randomized pilot trial",
-      "locator": "PDF p. 5",
-      "sha256": "688dd71885d63e0f1bc4788215528e654168a0f9ad2226ce17f5b92035f6a669",
-      "source": "exam-cited/Hip fracture - Management NEJM 2017.pdf"
-    },
-    "question/mcq-03f6dd740e3e68a98e2bbca4/opening@55149a7a5393eb6db1aa90a6897e03f9ff482d8b821773f428ea9ade0d05f9ac": {
-      "firstSix": "In a small randomized pilot trial",
-      "locator": "PDF p. 5",
-      "sha256": "688dd71885d63e0f1bc4788215528e654168a0f9ad2226ce17f5b92035f6a669",
-      "source": "exam-cited/Hip fracture - Management NEJM 2017.pdf"
-    },
-    "question/mcq-03f6dd740e3e68a98e2bbca4/option/0@03d441e2b3044f083d9df8b9c898170fea5c3bc8a9663c0b362ad4d92987c1d1": {
-      "firstSix": "In a small randomized pilot trial",
-      "locator": "PDF p. 5",
-      "sha256": "688dd71885d63e0f1bc4788215528e654168a0f9ad2226ce17f5b92035f6a669",
-      "source": "exam-cited/Hip fracture - Management NEJM 2017.pdf"
-    },
-    "question/mcq-03f6dd740e3e68a98e2bbca4/option/1@0e215c98443c121eab85c0ff080030368bc045ea572555afa9248124b7f6d15b": {
-      "firstSix": "In a small randomized pilot trial",
-      "locator": "PDF p. 5",
-      "sha256": "688dd71885d63e0f1bc4788215528e654168a0f9ad2226ce17f5b92035f6a669",
-      "source": "exam-cited/Hip fracture - Management NEJM 2017.pdf"
-    },
-    "question/mcq-03f6dd740e3e68a98e2bbca4/option/2@9aadde1c2dd3004cb2f02c017dedc5b2ad9f673c592cbd6606febc506b231f20": {
-      "firstSix": "In a small randomized pilot trial",
-      "locator": "PDF p. 5",
-      "sha256": "688dd71885d63e0f1bc4788215528e654168a0f9ad2226ce17f5b92035f6a669",
-      "source": "exam-cited/Hip fracture - Management NEJM 2017.pdf"
-    },
-    "question/mcq-03f6dd740e3e68a98e2bbca4/option/3@8eefa7d0e8bed54b7b99bc9a998ec4a206e598d1b2ce4c46c8846861f4aec36a": {
-      "firstSix": "Recent evidence suggests that minimizing the",
-      "locator": "PDF p. 5",
-      "sha256": "f0a9477dfb9e1f3d611fbd19eba821580786f2bceffa7b525bdb567f347cf214",
-      "source": "exam-cited/Hip fracture - Management NEJM 2017.pdf"
-    },
-    "question/mcq-03f6dd740e3e68a98e2bbca4/trap@1912b1a5aed14bca0c9dc2f062c2fe605da07e39b63079ec835ec6be11bec262": {
-      "firstSix": "In a small randomized pilot trial",
-      "locator": "PDF p. 5",
-      "sha256": "688dd71885d63e0f1bc4788215528e654168a0f9ad2226ce17f5b92035f6a669",
-      "source": "exam-cited/Hip fracture - Management NEJM 2017.pdf"
-    },
     "question/mcq-066d55054e0b23318fd3b852/opening@df5f1e3bc3dc39a9128e74477571c3b3786103b3be20456dcf494c8d279f6520": {
       "firstSix": "An orexin antagonist for four weeks",
       "locator": "PDF p. 56",
@@ -65964,60 +65922,6 @@
       "sha256": "93bc14cfdb40106c7088b8e002b20a466c3e3e3426eeafc6729295e3ad5e3e5b",
       "source": "exam-cited/Diabetes - ADA Older Adults 2026 (NEWEST).pdf"
     },
-    "question/mcq-2a98558ad5630e49964afd55/opening@2a31983e4046b922627a42accc7ee47bff2182d8dba7ca6f032e75460b380402": {
-      "firstSix": "LIFESTYLE MANAGEMENT Recommendations 13.11a Recommend healthful",
-      "locator": "PDF p. 9",
-      "sha256": "a1abdcc2f1fab3545dbcc57625a791edf2f0f2baa26d054915555a377cf55fe6",
-      "source": "exam-cited/Diabetes - ADA Older Adults 2026 (NEWEST).pdf"
-    },
-    "question/mcq-2a98558ad5630e49964afd55/opening@789142bf868b5cab6385e0f0ec4bb4f856f9a5fa2090a36a3ccc53be73e5c9e3": {
-      "firstSix": "The goal of these programs is",
-      "locator": "PDF p. 9",
-      "sha256": "61818e56d311a65ecbe036b6ec45782563d5652252a66ae8d98899dbab873de5",
-      "source": "exam-cited/Diabetes - ADA Older Adults 2026 (NEWEST).pdf"
-    },
-    "question/mcq-2a98558ad5630e49964afd55/option/0@1819dbf0789f9c28d624462eb492442a957140cdc843892e7ad129aedc47adaa": {
-      "firstSix": "LIFESTYLE MANAGEMENT Recommendations 13.11a Recommend healthful",
-      "locator": "PDF p. 9",
-      "sha256": "a1abdcc2f1fab3545dbcc57625a791edf2f0f2baa26d054915555a377cf55fe6",
-      "source": "exam-cited/Diabetes - ADA Older Adults 2026 (NEWEST).pdf"
-    },
-    "question/mcq-2a98558ad5630e49964afd55/option/0@5d74226d8e1d2795d238cbf3e06f2dda302bdf1fc6813d0a8cc1ae2677bbc87b": {
-      "firstSix": "In populations with sarco penia interventions",
-      "locator": "PDF p. 9",
-      "sha256": "e66dad258ce0fb8509230a7d1663c39d90c80207d19d1a23afd82d74485ab05f",
-      "source": "exam-cited/Diabetes - ADA Older Adults 2026 (NEWEST).pdf"
-    },
-    "question/mcq-2a98558ad5630e49964afd55/option/1@3249215f2aa8818068df8f317e52bc74f4fb531b065e0ee21db121fa697188db": {
-      "firstSix": "LIFESTYLE MANAGEMENT Recommendations 13.11a Recommend healthful",
-      "locator": "PDF p. 9",
-      "sha256": "a1abdcc2f1fab3545dbcc57625a791edf2f0f2baa26d054915555a377cf55fe6",
-      "source": "exam-cited/Diabetes - ADA Older Adults 2026 (NEWEST).pdf"
-    },
-    "question/mcq-2a98558ad5630e49964afd55/option/2@1aaf07640bfc04f8fbb559256119e71e5326a6c72489caf139bb37a94cce942c": {
-      "firstSix": "B 13.12 For older adults with",
-      "locator": "PDF p. 9",
-      "sha256": "f285b9b06ab7ef3f7d78dcc4dd897669d3b29caf97f6c680b9ea2ab01f735cac",
-      "source": "exam-cited/Diabetes - ADA Older Adults 2026 (NEWEST).pdf"
-    },
-    "question/mcq-2a98558ad5630e49964afd55/option/2@9b86f065af678ac73896a763f0de67b0a8b5c8ce20064d0092ccc0754c55a891": {
-      "firstSix": "The goal of these programs is",
-      "locator": "PDF p. 9",
-      "sha256": "61818e56d311a65ecbe036b6ec45782563d5652252a66ae8d98899dbab873de5",
-      "source": "exam-cited/Diabetes - ADA Older Adults 2026 (NEWEST).pdf"
-    },
-    "question/mcq-2a98558ad5630e49964afd55/option/3@13ad1f8b6f5bb9a714e8c6969033feca85f54383be2d3497f5dd9dd09c722389": {
-      "firstSix": "There is no current evidence showing",
-      "locator": "PDF p. 9",
-      "sha256": "5fa0ef6567b92a043da0c0dca96fe404a533513a286c38ed078d11550c104e73",
-      "source": "exam-cited/Diabetes - ADA Older Adults 2026 (NEWEST).pdf"
-    },
-    "question/mcq-2a98558ad5630e49964afd55/trap@2c76424238b818bd52fed6c7e0f95cf88454383c44e0c38d6b35af1e0ba08df6": {
-      "firstSix": "For nonfrail older adults with type",
-      "locator": "PDF p. 9",
-      "sha256": "3a2836cd5c9fa278fbbb7c64405e8372d407a4990f6e42b84326673c8acec12e",
-      "source": "exam-cited/Diabetes - ADA Older Adults 2026 (NEWEST).pdf"
-    },
     "question/mcq-2aaf17fbd514a0e5174e8e18/opening@872909ba17a67ee875b99c23c65d26966d78e966957b01594de63ddefd642081": {
       "firstSix": "The test is considered to be",
       "locator": "PDF p. 2",
@@ -66060,42 +65964,6 @@
       "sha256": "a319a784a19f7de446683f1a2647d4f416c4d05091c37a54c8bf5d5da8973999",
       "source": "exam-cited/Rehab - Mobility assessment NEJM 2021.pdf"
     },
-    "question/mcq-2d12f304278b7cb3f4bc7930/opening@35ab3bb566edacc5d8b65cee20adb5a23930bee49635ddb9811741575f6f950c": {
-      "firstSix": "Serial whole brain volume measures may",
-      "locator": "section: TREATMENT EFFECTS",
-      "sha256": "1b97f9ea22747ff499b27115432e6e6f68912c6d837524bb5ae354a6f3a869c0",
-      "source": "articles/4_AA-revised-criteria-AD_Alz-Dement-2024_PMC11350039.xml"
-    },
-    "question/mcq-2d12f304278b7cb3f4bc7930/opening@6d2d04226040358d29f0d16b8054d9c1f4ab3bad30e2a66317ac1d4b516395eb": {
-      "firstSix": "For example an individual who has",
-      "locator": "section: TREATMENT EFFECTS",
-      "sha256": "18607dd26c7feeea8773e84467e19d93ca1c8e9d4f28b14c8c59cfdc7a54463f",
-      "source": "articles/4_AA-revised-criteria-AD_Alz-Dement-2024_PMC11350039.xml"
-    },
-    "question/mcq-2d12f304278b7cb3f4bc7930/option/0@94c5745eb4fa3da813f6bb1c3943782b7242863affd6e76df71bdc67221687e1": {
-      "firstSix": "Therefore the staging schemes outlined earlier",
-      "locator": "section: TREATMENT EFFECTS",
-      "sha256": "60dd643ecb9a422eaacb263f93d5717fb2b5efa5865c86a6dab543609a62d924",
-      "source": "articles/4_AA-revised-criteria-AD_Alz-Dement-2024_PMC11350039.xml"
-    },
-    "question/mcq-2d12f304278b7cb3f4bc7930/option/2@452618b549a553679b511116eea1dd517874a696237b6bae5b8035710c85cae0": {
-      "firstSix": "150 161 Explanations for the volume",
-      "locator": "section: TREATMENT EFFECTS",
-      "sha256": "f5010fa81edc75e669bfada8b2a42f8b75f6c64949a0bf69eeb0490a4ebd6d35",
-      "source": "articles/4_AA-revised-criteria-AD_Alz-Dement-2024_PMC11350039.xml"
-    },
-    "question/mcq-2d12f304278b7cb3f4bc7930/option/3@97b8b2fe1c2cf122c6ad9cd696c08e6a560284f7b2607a1d6f2d2ab36560e012": {
-      "firstSix": "149 229 232 233 Interestingly the",
-      "locator": "section: TREATMENT EFFECTS",
-      "sha256": "5840848755d63c2ba824fce53ea8eec5a93509863fc8ad36119f2902696fd3ed",
-      "source": "articles/4_AA-revised-criteria-AD_Alz-Dement-2024_PMC11350039.xml"
-    },
-    "question/mcq-2d12f304278b7cb3f4bc7930/trap@629861af1db91f264c5c8f77aefb16cd5f3a48f3428f197f336334b7dcde4c87": {
-      "firstSix": "Anti Aβ immunotherapies that reduce plaque",
-      "locator": "section: TREATMENT EFFECTS",
-      "sha256": "a33fd10ba1f7289859e80c38b6cefd5045212e0e941db9602a507f0488db537c",
-      "source": "articles/4_AA-revised-criteria-AD_Alz-Dement-2024_PMC11350039.xml"
-    },
     "question/mcq-2f6b9ac1952da0a7c857e26d/opening@544a92dce0524d76a02b8848604543db6c6fb7d0f0766e773af7703af4ed8453": {
       "firstSix": "Reasonable glycemic targets would be 7.0",
       "locator": "PDF p. 1",
@@ -66137,54 +66005,6 @@
       "locator": "PDF p. 1",
       "sha256": "0f41e9034a5c42cdb2bb96ebcb411525cd4a7d7812fb31e28ba1f6c57c04a97e",
       "source": "exam-cited/Medications - Choosing Wisely AGS 2014.pdf"
-    },
-    "question/mcq-3543840e328e2cd5c3b73618/opening@1fff8e6ae3b4ee8e2ed2885a804e7aa91f60418f285822ece282798eaa77a353": {
-      "firstSix": "Decrease dose by 50 and add",
-      "locator": "PDF p. 13",
-      "sha256": "0092093d527d68a5073ce305b556ee058e928998e810c293115cc357b7fa3148",
-      "source": "exam-cited/Diabetes - ADA Older Adults 2026 (NEWEST).pdf"
-    },
-    "question/mcq-3543840e328e2cd5c3b73618/opening@d8c6f4d37ddfc2d04a76a27b284d3e8fa1f0b0e392926d8fbc150403176a9b9b": {
-      "firstSix": "Stop correction scale when not needed",
-      "locator": "PDF p. 13",
-      "sha256": "9157facc61552bfdb1f847c502c6db680ebb1038c460c284d29640724abe327f",
-      "source": "exam-cited/Diabetes - ADA Older Adults 2026 (NEWEST).pdf"
-    },
-    "question/mcq-3543840e328e2cd5c3b73618/option/0@5af62c9eb673bf28c2e5958bff64f670893bf5d010664f78bc634c7385e2ba66": {
-      "firstSix": "Decrease dose by 50 and add",
-      "locator": "PDF p. 13",
-      "sha256": "0092093d527d68a5073ce305b556ee058e928998e810c293115cc357b7fa3148",
-      "source": "exam-cited/Diabetes - ADA Older Adults 2026 (NEWEST).pdf"
-    },
-    "question/mcq-3543840e328e2cd5c3b73618/option/0@cc1a851a8ed4ec1c5b89923720222808e53d78906962065fb34183121adb866e": {
-      "firstSix": "Discontinue prandial insulin and add noninsulin",
-      "locator": "PDF p. 13",
-      "sha256": "a9a60060026e168285b13f8676c39844b9e700969bc3560cf650c87ca15824cc",
-      "source": "exam-cited/Diabetes - ADA Older Adults 2026 (NEWEST).pdf"
-    },
-    "question/mcq-3543840e328e2cd5c3b73618/option/1@4011c8dfd3cf2fcdb346e01b5f425520254cd4c97c2720e8d4308348f9a25f86": {
-      "firstSix": "Decrease dose by 50 and add",
-      "locator": "PDF p. 13",
-      "sha256": "0092093d527d68a5073ce305b556ee058e928998e810c293115cc357b7fa3148",
-      "source": "exam-cited/Diabetes - ADA Older Adults 2026 (NEWEST).pdf"
-    },
-    "question/mcq-3543840e328e2cd5c3b73618/option/2@d474ac714289ed6d7ea664d36e166668fd656b730eb9d510812ae21cd7c7727e": {
-      "firstSix": "Stop correction scale when not needed",
-      "locator": "PDF p. 13",
-      "sha256": "9157facc61552bfdb1f847c502c6db680ebb1038c460c284d29640724abe327f",
-      "source": "exam-cited/Diabetes - ADA Older Adults 2026 (NEWEST).pdf"
-    },
-    "question/mcq-3543840e328e2cd5c3b73618/option/3@c9201a7d0dde12d5ab70f3eaaca4bb83cc85cc850c19ff27f67d9eaea09c6a1e": {
-      "firstSix": "Discontinue prandial insulin and add noninsulin",
-      "locator": "PDF p. 13",
-      "sha256": "a9a60060026e168285b13f8676c39844b9e700969bc3560cf650c87ca15824cc",
-      "source": "exam-cited/Diabetes - ADA Older Adults 2026 (NEWEST).pdf"
-    },
-    "question/mcq-3543840e328e2cd5c3b73618/trap@9e00e756cc20a879fe33f8d044c3ecc8804e702ab881dafc05054ef8fc9824eb": {
-      "firstSix": "Stop correction scale when not needed",
-      "locator": "PDF p. 13",
-      "sha256": "9157facc61552bfdb1f847c502c6db680ebb1038c460c284d29640724abe327f",
-      "source": "exam-cited/Diabetes - ADA Older Adults 2026 (NEWEST).pdf"
     },
     "question/mcq-35ed1e1dae0b5637028efae1/opening@49bb5838d15082c74c3e0bb8ca0aff9a35bf747149a370317c3031164ed06400": {
       "firstSix": "A systematic review and meta-analysis of",
@@ -66533,24 +66353,6 @@
       "locator": "PDF p. 3",
       "sha256": "2b25a3189c18d60ce3a44046797ea3b444339bbc5311d5230b4f1e89aac776d8",
       "source": "exam-cited/Dementia - Alzheimer IWG criteria 2024.pdf"
-    },
-    "question/mcq-4de6d9948dbcc3a296da4e47/opening@021a1641658649ed60e4f9e980ccce666421214343a0d5a7ef195cb33893589e": {
-      "firstSix": "Clinical criteria for VCID are supported",
-      "locator": "PDF p. 6",
-      "sha256": "9254fa982e2275e194c6a064d94d6f4a614bedb66f3d3c223262d1a33547fe72",
-      "source": "exam-cited/Dementia - Vascular dementia VasCog-2 criteria 2025.pdf"
-    },
-    "question/mcq-4de6d9948dbcc3a296da4e47/opening@f39fedbb0ea8838d2e802ad30a9c52387743eb7d13f5f06a1700311b3499eaff": {
-      "firstSix": "B The cognitive deficits in isolation",
-      "locator": "PDF p. 4",
-      "sha256": "da5ce985ceebe6bf7c5f84ee76ef7fa4c28f1d4c6f2c0d8322c1f6739de25803",
-      "source": "exam-cited/Dementia - Vascular dementia VasCog-2 criteria 2025.pdf"
-    },
-    "question/mcq-4de6d9948dbcc3a296da4e47/trap@550eace49fbb6e171cccf48715c4726542838238b26d4dded8153f3d7caadd56": {
-      "firstSix": "B The cognitive deficits in isolation",
-      "locator": "PDF p. 4",
-      "sha256": "da5ce985ceebe6bf7c5f84ee76ef7fa4c28f1d4c6f2c0d8322c1f6739de25803",
-      "source": "exam-cited/Dementia - Vascular dementia VasCog-2 criteria 2025.pdf"
     },
     "question/mcq-4e25c3eff12e941516a70d35/opening@043f9e6667a03028756a328e27e1665719db4c150cb67cc54cee482107f27247": {
       "firstSix": "This approach includes continuous observation trying",
@@ -68753,48 +68555,6 @@
       "locator": "PDF p. 7",
       "sha256": "9c6feccd56f6d6d8310b95485844a73f97e0bd6976b482d60d9cc787f1f1279e",
       "source": "exam-cited/Dementia - Vascular dementia VasCog-2 criteria 2025.pdf"
-    },
-    "question/mcq-d0f16c346bd60cca46f1f29f/opening@c0781f4d72416282cdaa3630ae5d231cabda3436edd964867067e3273d20d14d": {
-      "firstSix": "However a prespecified sensitivity analysis showed",
-      "locator": "PDF p. 7",
-      "sha256": "520062f61096bc91e9e25e52c780fb148a35138d6d68648707e0d311cca8e6ed",
-      "source": "exam-cited/Hearing - Age-related hearing loss NEJM 2024.pdf"
-    },
-    "question/mcq-d0f16c346bd60cca46f1f29f/option/0@5f5b93b8538e0ae5192106356c5937ef762e14f1ff8fa7ea142e4ef24276c896": {
-      "firstSix": "Continued follow-up of the ACHIEVE cohort",
-      "locator": "PDF p. 7",
-      "sha256": "3be1fcef6d2e4910d103e99e2e2afa1155cb8047abb11b48561bcb9035952b9a",
-      "source": "exam-cited/Hearing - Age-related hearing loss NEJM 2024.pdf"
-    },
-    "question/mcq-d0f16c346bd60cca46f1f29f/option/1@4ebf5f4c5f478966d1db36ee41ee96ab40dacf25bf22e948732fde2f91d4d76f": {
-      "firstSix": "n engl j med 390 16",
-      "locator": "PDF p. 7",
-      "sha256": "f6088452242c98cd6dfcf33fd30437d53f29386d7879d9ae2510b8276b5df68d",
-      "source": "exam-cited/Hearing - Age-related hearing loss NEJM 2024.pdf"
-    },
-    "question/mcq-d0f16c346bd60cca46f1f29f/option/1@7f3602b7d38a6366ed78f2426051ce95a4943c23c19aadd09833893f002e055e": {
-      "firstSix": "However a prespecified sensitivity analysis showed",
-      "locator": "PDF p. 7",
-      "sha256": "520062f61096bc91e9e25e52c780fb148a35138d6d68648707e0d311cca8e6ed",
-      "source": "exam-cited/Hearing - Age-related hearing loss NEJM 2024.pdf"
-    },
-    "question/mcq-d0f16c346bd60cca46f1f29f/option/2@e034ed276ed73f9811b70a6e2981fe1ea7e0563bafe058549e0552d35667bc46": {
-      "firstSix": "However a prespecified sensitivity analysis showed",
-      "locator": "PDF p. 7",
-      "sha256": "520062f61096bc91e9e25e52c780fb148a35138d6d68648707e0d311cca8e6ed",
-      "source": "exam-cited/Hearing - Age-related hearing loss NEJM 2024.pdf"
-    },
-    "question/mcq-d0f16c346bd60cca46f1f29f/option/3@76ce4a46ae53600e20828e139ba5d89b4b4a2738a4cfb3c6ac9a9844e6c231c8": {
-      "firstSix": "However a prespecified sensitivity analysis showed",
-      "locator": "PDF p. 7",
-      "sha256": "520062f61096bc91e9e25e52c780fb148a35138d6d68648707e0d311cca8e6ed",
-      "source": "exam-cited/Hearing - Age-related hearing loss NEJM 2024.pdf"
-    },
-    "question/mcq-d0f16c346bd60cca46f1f29f/trap@8152c0efcf043ec725951c3d5431033e65c10d9ef61fb26c30196019705f13b3": {
-      "firstSix": "However a prespecified sensitivity analysis showed",
-      "locator": "PDF p. 7",
-      "sha256": "520062f61096bc91e9e25e52c780fb148a35138d6d68648707e0d311cca8e6ed",
-      "source": "exam-cited/Hearing - Age-related hearing loss NEJM 2024.pdf"
     },
     "question/mcq-d8f17719b6f86881747faa74/key-note@039415f5fde59323e7b66dde0e9ce6ccf7bf183b26f43e4b227012f58929fdbf": {
       "firstSix": "Differentiating Diagnostic Approaches to Alzheimer Disease",
@@ -72438,43 +72198,7 @@
       "sha256": "e85344661db6de8dd6b0deaeae196db128d6f704aef0ad2a30485e3783f45680",
       "source": "Hazzard 8e"
     },
-    "question/mcq-616924f78920339a5d333846/opening@6e7ae4561f46ed16f7ccefa8f2936a7003fea1fc3d45d1299b5693fda315f302": {
-      "firstSix": "People admitted from care or nursing",
-      "locator": "section: 1.8.6",
-      "sha256": "ae9aa28b98830a22b32d024adca52b1153f1e983f63cace19bd756ddb7cc2864",
-      "source": "guidelines/NICE-CG124-hip-fracture-management-2023-recommendations.html"
-    },
     "question/mcq-616924f78920339a5d333846/opening@f9066db293f781d7c6543b77993840849947137013e5d06f5f10e778d97d585a": {
-      "firstSix": "Consider early supported discharge as part",
-      "locator": "section: 1.8.4",
-      "sha256": "06dc19812deaaf732dd6edffcf7655cd3c78d190209fdad96e61517496d32cc9",
-      "source": "guidelines/NICE-CG124-hip-fracture-management-2023-recommendations.html"
-    },
-    "question/mcq-616924f78920339a5d333846/option/0@d4eb60b01c20205bf616646b81eb84b39ef3c49d6cbbc83a8f0aa63bc17570aa": {
-      "firstSix": "Consider early supported discharge as part",
-      "locator": "section: 1.8.4",
-      "sha256": "06dc19812deaaf732dd6edffcf7655cd3c78d190209fdad96e61517496d32cc9",
-      "source": "guidelines/NICE-CG124-hip-fracture-management-2023-recommendations.html"
-    },
-    "question/mcq-616924f78920339a5d333846/option/1@b2a1f2e7a2c68399bed91d1a71df9c2fd850f929bf62519191a59a77571f79c7": {
-      "firstSix": "Consider early supported discharge as part",
-      "locator": "section: 1.8.4",
-      "sha256": "06dc19812deaaf732dd6edffcf7655cd3c78d190209fdad96e61517496d32cc9",
-      "source": "guidelines/NICE-CG124-hip-fracture-management-2023-recommendations.html"
-    },
-    "question/mcq-616924f78920339a5d333846/option/2@2fded0c75aaaa4ffb35c83bcb5c65ea577076914e445d19f4bf1ec1038b3d048": {
-      "firstSix": "Consider early supported discharge as part",
-      "locator": "section: 1.8.4",
-      "sha256": "06dc19812deaaf732dd6edffcf7655cd3c78d190209fdad96e61517496d32cc9",
-      "source": "guidelines/NICE-CG124-hip-fracture-management-2023-recommendations.html"
-    },
-    "question/mcq-616924f78920339a5d333846/option/3@95f9f1a83ec9639d42d67c05033a859136929fd8f24ccbfc82ccadd6ee14f2d8": {
-      "firstSix": "Consider early supported discharge as part",
-      "locator": "section: 1.8.4",
-      "sha256": "06dc19812deaaf732dd6edffcf7655cd3c78d190209fdad96e61517496d32cc9",
-      "source": "guidelines/NICE-CG124-hip-fracture-management-2023-recommendations.html"
-    },
-    "question/mcq-616924f78920339a5d333846/trap@c0b9a885ebfc22de2d00d6f81d3a477e2285f055a8fab260d7675c9066ceba43": {
       "firstSix": "Consider early supported discharge as part",
       "locator": "section: 1.8.4",
       "sha256": "06dc19812deaaf732dd6edffcf7655cd3c78d190209fdad96e61517496d32cc9",
@@ -73290,48 +73014,6 @@
       "sha256": "eb19322a789eacae79b0466e0aa1244d5a821991ee8ae10a0dda60e365f5ea22",
       "source": "guidelines/EMA-Aclasta-zoledronic-acid-EPAR-product-information.pdf"
     },
-    "question/mcq-865c81f15181c236ad510184/opening@6438ada7db541672f8d64f59f84a7e4bf723d0af49dd7cf8f385b7cb2ea7ff00": {
-      "firstSix": "2C Guideline 16.3.3 Hyperkalaemia STEP 2",
-      "locator": "PDF p. 14",
-      "sha256": "bfa0fa6cb823c807ebcf6172fdeea5cd334c301062896218fe27e88e5551c27f",
-      "source": "guidelines/UKKA-2026-July-hyperkalaemia-in-adults-guideline.pdf"
-    },
-    "question/mcq-865c81f15181c236ad510184/opening@a4c94fe94261b99b66dc29b392161781eb18f042da969f1e8689d1a5a4205d43": {
-      "firstSix": "2C Guideline 16.3.3 Hyperkalaemia STEP 2",
-      "locator": "PDF p. 14",
-      "sha256": "bfa0fa6cb823c807ebcf6172fdeea5cd334c301062896218fe27e88e5551c27f",
-      "source": "guidelines/UKKA-2026-July-hyperkalaemia-in-adults-guideline.pdf"
-    },
-    "question/mcq-865c81f15181c236ad510184/option/0@5a253f0341a23f3b16dcec029f9493bc7bd7093acc31fa6de4dd5683aeb75c0c": {
-      "firstSix": "2C Guideline 16.3.3 Hyperkalaemia STEP 2",
-      "locator": "PDF p. 14",
-      "sha256": "bfa0fa6cb823c807ebcf6172fdeea5cd334c301062896218fe27e88e5551c27f",
-      "source": "guidelines/UKKA-2026-July-hyperkalaemia-in-adults-guideline.pdf"
-    },
-    "question/mcq-865c81f15181c236ad510184/option/1@b277cd79f1776132bcb2a4ce3269fe2ffbbca1e178bc739f8b20f559b5a5f60d": {
-      "firstSix": "2C Guideline 16.3.3 Hyperkalaemia STEP 2",
-      "locator": "PDF p. 14",
-      "sha256": "bfa0fa6cb823c807ebcf6172fdeea5cd334c301062896218fe27e88e5551c27f",
-      "source": "guidelines/UKKA-2026-July-hyperkalaemia-in-adults-guideline.pdf"
-    },
-    "question/mcq-865c81f15181c236ad510184/option/2@2a796197165750bfae5f6636d095b1c958424c5c10e0b7c785c71d275c3a805e": {
-      "firstSix": "2C Guideline 16.3.3 Hyperkalaemia STEP 2",
-      "locator": "PDF p. 14",
-      "sha256": "bfa0fa6cb823c807ebcf6172fdeea5cd334c301062896218fe27e88e5551c27f",
-      "source": "guidelines/UKKA-2026-July-hyperkalaemia-in-adults-guideline.pdf"
-    },
-    "question/mcq-865c81f15181c236ad510184/option/3@7356d4086599849864988e9ac5436d4b8f5f45c23c6cc0e39d68af137d1126c8": {
-      "firstSix": "2C Guideline 16.3.3 Hyperkalaemia STEP 2",
-      "locator": "PDF p. 14",
-      "sha256": "bfa0fa6cb823c807ebcf6172fdeea5cd334c301062896218fe27e88e5551c27f",
-      "source": "guidelines/UKKA-2026-July-hyperkalaemia-in-adults-guideline.pdf"
-    },
-    "question/mcq-865c81f15181c236ad510184/trap@6fb09e4a0cf9d9e6425ed70ee299afe99b2cea4a6d32c7ba669fb8b6168bca96": {
-      "firstSix": "2C Guideline 16.3.3 Hyperkalaemia STEP 2",
-      "locator": "PDF p. 14",
-      "sha256": "bfa0fa6cb823c807ebcf6172fdeea5cd334c301062896218fe27e88e5551c27f",
-      "source": "guidelines/UKKA-2026-July-hyperkalaemia-in-adults-guideline.pdf"
-    },
     "question/mcq-88eb537dd8348685160bba99/opening@3227bf139af8745df8fd9da149a69f804afdbfb6195c541b8d0545ce286b09c4": {
       "firstSix": "A positive UAG with urine pH",
       "locator": "section: A five-step approach to ABG interpretation: The CLEAR path",
@@ -73475,48 +73157,6 @@
       "locator": "section: Baseline NPI domain scores and prediction of relapse",
       "sha256": "7c9a7bf6aa8c7edb48d4d3a95fa7a19456564d8a88153d93ae53d64bc6387c6d",
       "source": "guidelines/PMC5378647-relapse-hallucinations-fulltext.html"
-    },
-    "question/mcq-8e93e177a3ab8b595516b175/opening@44f7bef2ffd4caf25a27d396ac0ee892506ef33c8cfbac4cb1a2c87fbe67a304": {
-      "firstSix": "1B Guideline 16.2a Hyperkalaemia STEP 1",
-      "locator": "PDF p. 14",
-      "sha256": "41f3c042c02f5f071bc109eb2a71bf1e084a18128600c45bd4e093aef8ff1fbd",
-      "source": "guidelines/UKKA-2026-July-hyperkalaemia-in-adults-guideline.pdf"
-    },
-    "question/mcq-8e93e177a3ab8b595516b175/opening@a29fd88cd03a1abd5b089513bcc148c13beba7d8ae13ce66aea92094cd679c49": {
-      "firstSix": "1B Guideline 16.2a Hyperkalaemia STEP 1",
-      "locator": "PDF p. 14",
-      "sha256": "41f3c042c02f5f071bc109eb2a71bf1e084a18128600c45bd4e093aef8ff1fbd",
-      "source": "guidelines/UKKA-2026-July-hyperkalaemia-in-adults-guideline.pdf"
-    },
-    "question/mcq-8e93e177a3ab8b595516b175/option/0@53e2920acadf3c03858410ea042f2f90ad1ea00183227b37ad9a0181f914c300": {
-      "firstSix": "2C Guideline 16.2b Hyperkalaemia STEP 1",
-      "locator": "PDF p. 14",
-      "sha256": "6882fcb32b312b66a238d545219c86fb45f1daadd3347e34e13ecb5b14606763",
-      "source": "guidelines/UKKA-2026-July-hyperkalaemia-in-adults-guideline.pdf"
-    },
-    "question/mcq-8e93e177a3ab8b595516b175/option/1@d076fe065508d7fa0ceb5d7f8277f7f2f059316215865f599c3a45ebfdda5512": {
-      "firstSix": "1B Guideline 16.2a Hyperkalaemia STEP 1",
-      "locator": "PDF p. 14",
-      "sha256": "41f3c042c02f5f071bc109eb2a71bf1e084a18128600c45bd4e093aef8ff1fbd",
-      "source": "guidelines/UKKA-2026-July-hyperkalaemia-in-adults-guideline.pdf"
-    },
-    "question/mcq-8e93e177a3ab8b595516b175/option/2@95851fdbccc29df4261209a72e90a951292a71cb01558443f0e6bf09dd28e388": {
-      "firstSix": "1B Guideline 16.2a Hyperkalaemia STEP 1",
-      "locator": "PDF p. 14",
-      "sha256": "41f3c042c02f5f071bc109eb2a71bf1e084a18128600c45bd4e093aef8ff1fbd",
-      "source": "guidelines/UKKA-2026-July-hyperkalaemia-in-adults-guideline.pdf"
-    },
-    "question/mcq-8e93e177a3ab8b595516b175/option/3@16567d61d0838a4008701e43bddd51747c026bb3cb66b9cb165cac21d0dff152": {
-      "firstSix": "1B Guideline 16.2a Hyperkalaemia STEP 1",
-      "locator": "PDF p. 14",
-      "sha256": "41f3c042c02f5f071bc109eb2a71bf1e084a18128600c45bd4e093aef8ff1fbd",
-      "source": "guidelines/UKKA-2026-July-hyperkalaemia-in-adults-guideline.pdf"
-    },
-    "question/mcq-8e93e177a3ab8b595516b175/trap@19618c8789deda5a8b05a09edf3c953cc5851f85e0db151947c0ce003fd0dd4b": {
-      "firstSix": "2C Guideline 16.2b Hyperkalaemia STEP 1",
-      "locator": "PDF p. 14",
-      "sha256": "6882fcb32b312b66a238d545219c86fb45f1daadd3347e34e13ecb5b14606763",
-      "source": "guidelines/UKKA-2026-July-hyperkalaemia-in-adults-guideline.pdf"
     },
     "question/mcq-8fa16be00d53e46011440ae8/opening@a99a575987886fd64b1fbb1be6925e3c38ff41b4f5f6d6e846328a17ecdb508a": {
       "firstSix": "1.8.11 Encourage people living with dementia",
@@ -74411,54 +74051,6 @@
       "locator": "section: Procedure",
       "sha256": "fd2f949f9da33260752f8c5bb1afa619c97b3b3013482b493c97419cab8f9a89",
       "source": "guidelines/PMC6006922-IQCODE-scoring-2018-fulltext.xml"
-    },
-    "question/mcq-bf7c1bdfcbbe110d3a99668c/opening@3f4c0f8338e1112e0fda69e848354347e06a0e3604d95f042ef1638141da6cfc": {
-      "firstSix": "The ARICEPT 23 mg tablet should",
-      "locator": "section: results[0].dosage_and_administration",
-      "sha256": "f2efa8a96b0e9b021190b4020f7ece9d723247d03c0e18e3620cf0bd852dbd3c",
-      "source": "guidelines/FDA-label-Aricept-donepezil-Eisai-2021-openFDA.json"
-    },
-    "question/mcq-bf7c1bdfcbbe110d3a99668c/opening@d48498b9e6b27f1b1d65da2d4082af1a64fda43aaa4f650b567298db29a09b80": {
-      "firstSix": "A dose of 23 mg per",
-      "locator": "section: results[0].dosage_and_administration",
-      "sha256": "a4bf228f94e1b241e8c4f83d33b55d394021292f8170b2ebaa69d52b38d9cd6e",
-      "source": "guidelines/FDA-label-Aricept-donepezil-Eisai-2021-openFDA.json"
-    },
-    "question/mcq-bf7c1bdfcbbe110d3a99668c/option/0@1aca4e479909612342157231f8ba719eca066b1c2286ce342494c61ff38835ab": {
-      "firstSix": "The ARICEPT 23 mg tablet should",
-      "locator": "section: results[0].dosage_and_administration",
-      "sha256": "f2efa8a96b0e9b021190b4020f7ece9d723247d03c0e18e3620cf0bd852dbd3c",
-      "source": "guidelines/FDA-label-Aricept-donepezil-Eisai-2021-openFDA.json"
-    },
-    "question/mcq-bf7c1bdfcbbe110d3a99668c/option/1@26d83e2064b3f3d0009be1e086327cfe052e4beecc515c43efa9ad8a117bded6": {
-      "firstSix": "A dose of 23 mg per",
-      "locator": "section: results[0].dosage_and_administration",
-      "sha256": "a4bf228f94e1b241e8c4f83d33b55d394021292f8170b2ebaa69d52b38d9cd6e",
-      "source": "guidelines/FDA-label-Aricept-donepezil-Eisai-2021-openFDA.json"
-    },
-    "question/mcq-bf7c1bdfcbbe110d3a99668c/option/2@4b9b2aa86fb167f67df60b962aebc72119032dcefa43d34596fc887a567d6381": {
-      "firstSix": "The ARICEPT 23 mg tablet should",
-      "locator": "section: results[0].dosage_and_administration",
-      "sha256": "f2efa8a96b0e9b021190b4020f7ece9d723247d03c0e18e3620cf0bd852dbd3c",
-      "source": "guidelines/FDA-label-Aricept-donepezil-Eisai-2021-openFDA.json"
-    },
-    "question/mcq-bf7c1bdfcbbe110d3a99668c/option/2@c698956f352eda88ce65c437968b588d63e0d8d584179e85503cd6f8d4b0b687": {
-      "firstSix": "A dose of 23 mg per",
-      "locator": "section: results[0].dosage_and_administration",
-      "sha256": "a4bf228f94e1b241e8c4f83d33b55d394021292f8170b2ebaa69d52b38d9cd6e",
-      "source": "guidelines/FDA-label-Aricept-donepezil-Eisai-2021-openFDA.json"
-    },
-    "question/mcq-bf7c1bdfcbbe110d3a99668c/option/3@7cd47c795a04afef5469ad67160a07fe217931a81829ee89ad88bafa09fcb31d": {
-      "firstSix": "The maximum recommended dosage of ARICEPT",
-      "locator": "section: results[0].dosage_and_administration",
-      "sha256": "10a5e81905631da3dea654e8cd9d5c8a6f05819d487ce2103d95fc17ce0473dd",
-      "source": "guidelines/FDA-label-Aricept-donepezil-Eisai-2021-openFDA.json"
-    },
-    "question/mcq-bf7c1bdfcbbe110d3a99668c/trap@dcba2ec6620ac1df3aa3901d25a85922c4da80c56b3af100e03ccd3bad09714e": {
-      "firstSix": "A dose of 23 mg per",
-      "locator": "section: results[0].dosage_and_administration",
-      "sha256": "a4bf228f94e1b241e8c4f83d33b55d394021292f8170b2ebaa69d52b38d9cd6e",
-      "source": "guidelines/FDA-label-Aricept-donepezil-Eisai-2021-openFDA.json"
     },
     "question/mcq-c6ed4f5c724efa47c326b9fe/opening@6e589bcee1e3b3e2facfef8a68feec74c646e335bad5e3087a2f4275bb45fd2e": {
       "firstSix": "If a standard of care is",
@@ -81660,6 +81252,48 @@
       "firstSix": "Invasive means of controlling stridor and",
       "sha256": "adc977c1626675c98adb8f1f28f089db330ae144dac28aa35b34bd02ab23d199"
     },
+    "question/mcq-03f6dd740e3e68a98e2bbca4/opening@42bc786ba1a769a1d22da065c94a67c9d4b08861320177bd7a98d7b946142106": {
+      "source": "exam-cited/Hip fracture - Management NEJM 2017.pdf",
+      "locator": "PDF p. 8",
+      "firstSix": "Calcium and vitamin D supplementation are",
+      "sha256": "58872fc5d8e48e46a99ef952cab2025b181e13da2cef5c723bfa6bb73f754e13"
+    },
+    "question/mcq-03f6dd740e3e68a98e2bbca4/opening@f8c6cd6684cda124df310c06c784ccc2aa5a4331ea2531f380e85bc86ed34285": {
+      "source": "exam-cited/Hip fracture - Management NEJM 2017.pdf",
+      "locator": "PDF p. 8",
+      "firstSix": "Calcium and vitamin D supplementation are",
+      "sha256": "58872fc5d8e48e46a99ef952cab2025b181e13da2cef5c723bfa6bb73f754e13"
+    },
+    "question/mcq-03f6dd740e3e68a98e2bbca4/option/0@ba5851f6b734424d06bcef3995f2d5cf79243d27ed17650fb00a646796338404": {
+      "source": "exam-cited/Hip fracture - Management NEJM 2017.pdf",
+      "locator": "PDF p. 8",
+      "firstSix": "Calcium and vitamin D supplementation are",
+      "sha256": "58872fc5d8e48e46a99ef952cab2025b181e13da2cef5c723bfa6bb73f754e13"
+    },
+    "question/mcq-03f6dd740e3e68a98e2bbca4/option/1@d057b98acf3608e27e127a98e937af0bab54e791526a7edb73ec8aef4c8c7109": {
+      "source": "exam-cited/Hip fracture - Management NEJM 2017.pdf",
+      "locator": "PDF p. 8",
+      "firstSix": "Perioperative Care Comprehensive interdisciplinary care in",
+      "sha256": "c9ce192c4b96def95caa9494d902fc86252422e10aed620379c035b55347e843"
+    },
+    "question/mcq-03f6dd740e3e68a98e2bbca4/option/2@02e92d305610f4d7fdb1f09b951965c5de448032ffad539ce0c88a6276e3a194": {
+      "source": "exam-cited/Hip fracture - Management NEJM 2017.pdf",
+      "locator": "PDF p. 8",
+      "firstSix": "Failure rates of the resultant fixation",
+      "sha256": "589612a85bfc4c6d63ca5ff89537e79006c4935a6e693a254651e5d25d7b0223"
+    },
+    "question/mcq-03f6dd740e3e68a98e2bbca4/option/3@a30f0f1b084027e66cbb97d37a7e36b6d1b22a773b8ccb88360bb186a9023f22": {
+      "source": "exam-cited/Hip fracture - Management NEJM 2017.pdf",
+      "locator": "PDF p. 8",
+      "firstSix": "Calcium and vitamin D supplementation are",
+      "sha256": "58872fc5d8e48e46a99ef952cab2025b181e13da2cef5c723bfa6bb73f754e13"
+    },
+    "question/mcq-03f6dd740e3e68a98e2bbca4/trap@45421dacce5c7fd5b71aa62bf70cccce04f28dbb0e803d2727b7dbeb7c2f518d": {
+      "source": "exam-cited/Hip fracture - Management NEJM 2017.pdf",
+      "locator": "PDF p. 8",
+      "firstSix": "Calcium and vitamin D supplementation are",
+      "sha256": "58872fc5d8e48e46a99ef952cab2025b181e13da2cef5c723bfa6bb73f754e13"
+    },
     "question/mcq-044fda38ec480cff8f0e5ccd/opening@08ca2b8a5337e68e754e796ab494f645dce3b98dde6bc2dda795ef6f8068c4b0": {
       "source": "Hazzard 8e",
       "locator": "p. 947",
@@ -84162,6 +83796,54 @@
       "firstSix": "Providing 30 to 35 kcal/kg of",
       "sha256": "950116a40dd8a7228e559f0509cece04030615de3edb46f1736ec3897251b74a"
     },
+    "question/mcq-2a98558ad5630e49964afd55/opening@0df6f2d83d30e1dd6e27b88a5ff82c1a8bec1c73a41f1b67d3e12367c45e28a9": {
+      "source": "exam-cited/Diabetes - ADA Older Adults 2026 (NEWEST).pdf",
+      "locator": "PDF p. 9",
+      "firstSix": "The goal of these programs is",
+      "sha256": "61818e56d311a65ecbe036b6ec45782563d5652252a66ae8d98899dbab873de5"
+    },
+    "question/mcq-2a98558ad5630e49964afd55/opening@40f31108b896898040641737dd7f1eef84351bd9d7fdb09904f55efa2c4e1fd6": {
+      "source": "exam-cited/Diabetes - ADA Older Adults 2026 (NEWEST).pdf",
+      "locator": "PDF p. 9",
+      "firstSix": "LIFESTYLE MANAGEMENT Recommendations 13.11a Recommend healthful",
+      "sha256": "a1abdcc2f1fab3545dbcc57625a791edf2f0f2baa26d054915555a377cf55fe6"
+    },
+    "question/mcq-2a98558ad5630e49964afd55/option/0@1cfe062b9e5d6d5a3969a3a891fa46d0e60da44eababb7f65daadb65cd17326b": {
+      "source": "exam-cited/Diabetes - ADA Older Adults 2026 (NEWEST).pdf",
+      "locator": "PDF p. 9",
+      "firstSix": "In populations with sarco penia interventions",
+      "sha256": "e66dad258ce0fb8509230a7d1663c39d90c80207d19d1a23afd82d74485ab05f"
+    },
+    "question/mcq-2a98558ad5630e49964afd55/option/1@3581700b690631644bdcae8ace34eb49ac3095626d39c1b2e30c490abc3d44bd": {
+      "source": "exam-cited/Diabetes - ADA Older Adults 2026 (NEWEST).pdf",
+      "locator": "PDF p. 9",
+      "firstSix": "For nonfrail older adults with type",
+      "sha256": "3a2836cd5c9fa278fbbb7c64405e8372d407a4990f6e42b84326673c8acec12e"
+    },
+    "question/mcq-2a98558ad5630e49964afd55/option/2@6f85ca038304d88959168308823ee759738b6ce1f39f9c54481af12100087efb": {
+      "source": "exam-cited/Diabetes - ADA Older Adults 2026 (NEWEST).pdf",
+      "locator": "PDF p. 9",
+      "firstSix": "Nevertheless individu alized protein goals may",
+      "sha256": "e1d3bf86358cef3d021b03ca3c8f167c3c4e153bf2251f4072fb06c4496c143c"
+    },
+    "question/mcq-2a98558ad5630e49964afd55/option/3@b5fbcbf990f2b581a3ec2094e17ab11f4cc1aeac53c36716e0dfb412cb99a858": {
+      "source": "exam-cited/Diabetes - ADA Older Adults 2026 (NEWEST).pdf",
+      "locator": "PDF p. 9",
+      "firstSix": "There is no current evidence showing",
+      "sha256": "5fa0ef6567b92a043da0c0dca96fe404a533513a286c38ed078d11550c104e73"
+    },
+    "question/mcq-2a98558ad5630e49964afd55/trap@70a008aa71961478666b1debe6f29d0b87a8e491f8d5bb4e1c2c51609096114f": {
+      "source": "exam-cited/Diabetes - ADA Older Adults 2026 (NEWEST).pdf",
+      "locator": "PDF p. 9",
+      "firstSix": "B 13.12 For older adults with",
+      "sha256": "f285b9b06ab7ef3f7d78dcc4dd897669d3b29caf97f6c680b9ea2ab01f735cac"
+    },
+    "question/mcq-2a98558ad5630e49964afd55/trap@e8a0cfed5ebf17b88acc6b7daca0f176877340a06f36ce3d7525e8cd336f4cf1": {
+      "source": "exam-cited/Diabetes - ADA Older Adults 2026 (NEWEST).pdf",
+      "locator": "PDF p. 9",
+      "firstSix": "The goal of these programs is",
+      "sha256": "61818e56d311a65ecbe036b6ec45782563d5652252a66ae8d98899dbab873de5"
+    },
     "question/mcq-2ae48a5cfa3e3bd8c750803a/opening@08781d80e6135ce104f70135788a9763467ba8ffe4cee629ffa58b179a8da782": {
       "source": "Hazzard 8e",
       "locator": "p. 651",
@@ -84582,11 +84264,47 @@
       "firstSix": "Special Populations Renal Impairment A target",
       "sha256": "271e2c835eace39b1c8cf602f489e069b49b7d92de6a381c8cc925901723aaed"
     },
-    "question/mcq-2d12f304278b7cb3f4bc7930/option/1@b310a82c863de2d58d4933e8ed4c720569e4f7226647c7183422e47b42218d19": {
+    "question/mcq-2d12f304278b7cb3f4bc7930/opening@383a851b4e056896df8862c1f2605d7b6dd34a1defcf5af0f1106f3a44a7a599": {
+      "source": "articles/4_AA-revised-criteria-AD_Alz-Dement-2024_PMC11350039.xml",
+      "locator": "section: TREATMENT EFFECTS",
+      "firstSix": "For example an individual who has",
+      "sha256": "18607dd26c7feeea8773e84467e19d93ca1c8e9d4f28b14c8c59cfdc7a54463f"
+    },
+    "question/mcq-2d12f304278b7cb3f4bc7930/opening@ecb50c2a28b02912f7663d97b60b895682a397b8f734a1eb87e6860552092679": {
       "source": "articles/4_AA-revised-criteria-AD_Alz-Dement-2024_PMC11350039.xml",
       "locator": "section: TREATMENT EFFECTS",
       "firstSix": "Serial whole brain volume measures may",
       "sha256": "1b97f9ea22747ff499b27115432e6e6f68912c6d837524bb5ae354a6f3a869c0"
+    },
+    "question/mcq-2d12f304278b7cb3f4bc7930/option/0@9de3867afa0fa884f34186e3b3cbd1a7aa8d6d56503bd95c2238e936d5fe4907": {
+      "source": "articles/4_AA-revised-criteria-AD_Alz-Dement-2024_PMC11350039.xml",
+      "locator": "section: TREATMENT EFFECTS",
+      "firstSix": "Therefore the staging schemes outlined earlier",
+      "sha256": "60dd643ecb9a422eaacb263f93d5717fb2b5efa5865c86a6dab543609a62d924"
+    },
+    "question/mcq-2d12f304278b7cb3f4bc7930/option/1@e55943935defb17f795aeb7d92568d8458c4f3eeecfd85e1b1e9dc1988ed08be": {
+      "source": "articles/4_AA-revised-criteria-AD_Alz-Dement-2024_PMC11350039.xml",
+      "locator": "section: TREATMENT EFFECTS",
+      "firstSix": "For example an individual who has",
+      "sha256": "18607dd26c7feeea8773e84467e19d93ca1c8e9d4f28b14c8c59cfdc7a54463f"
+    },
+    "question/mcq-2d12f304278b7cb3f4bc7930/option/2@04b644244b39cba82fe33304dcfe8b9d5fabb5b889b89a39e16356d252c4165e": {
+      "source": "articles/4_AA-revised-criteria-AD_Alz-Dement-2024_PMC11350039.xml",
+      "locator": "section: TREATMENT EFFECTS",
+      "firstSix": "Serial whole brain volume measures may",
+      "sha256": "1b97f9ea22747ff499b27115432e6e6f68912c6d837524bb5ae354a6f3a869c0"
+    },
+    "question/mcq-2d12f304278b7cb3f4bc7930/option/3@14b2a684979e545654632abd51abb81849cfa7bdcba8340920f5eeb3d3c28573": {
+      "source": "articles/4_AA-revised-criteria-AD_Alz-Dement-2024_PMC11350039.xml",
+      "locator": "section: TREATMENT EFFECTS",
+      "firstSix": "While Aβ may be reduced to",
+      "sha256": "ede693801cdc3b91fd306fa4ced86ab9a68a77eb5fe01ff9a682590f8fabeab9"
+    },
+    "question/mcq-2d12f304278b7cb3f4bc7930/trap@dfec6453e0c6a82e96ed2ddb68d522c58fc50d1a88b7d96d374d9d143150b4f9": {
+      "source": "articles/4_AA-revised-criteria-AD_Alz-Dement-2024_PMC11350039.xml",
+      "locator": "section: TREATMENT EFFECTS",
+      "firstSix": "150 161 Explanations for the volume",
+      "sha256": "f5010fa81edc75e669bfada8b2a42f8b75f6c64949a0bf69eeb0490a4ebd6d35"
     },
     "question/mcq-2e096d46583b1e6af688e007/opening@0e64b0e02e85d879ba25fdabb5c10855d99b1d095781783e34404123ae255dfe": {
       "source": "guidelines/PMC11157782-Parkinson-guideline-2024-fulltext.xml",
@@ -84864,6 +84582,54 @@
       "firstSix": "In contrast to patients with persistent",
       "sha256": "5d2341e5357951f6068e06176f2036233ce9a79cb1d034b7b1546fa79537f004"
     },
+    "question/mcq-3543840e328e2cd5c3b73618/opening@7dc2fe1204ba06e57daffdab3172e52e9e4f78a0047f3b4aeb37a5c9283be1a7": {
+      "source": "exam-cited/Diabetes - ADA Older Adults 2026 (NEWEST).pdf",
+      "locator": "PDF p. 13",
+      "firstSix": "Discontinue prandial insulin and add noninsulin",
+      "sha256": "a9a60060026e168285b13f8676c39844b9e700969bc3560cf650c87ca15824cc"
+    },
+    "question/mcq-3543840e328e2cd5c3b73618/opening@882e3145f01899d25e57fee3b52d5acd645701fb44e391e352ad7a498143dfef": {
+      "source": "exam-cited/Diabetes - ADA Older Adults 2026 (NEWEST).pdf",
+      "locator": "PDF p. 13",
+      "firstSix": "Stop correction scale when not needed",
+      "sha256": "9157facc61552bfdb1f847c502c6db680ebb1038c460c284d29640724abe327f"
+    },
+    "question/mcq-3543840e328e2cd5c3b73618/option/0@4e7dfad78887c02fe80e2d13a4ef3a9d19f05bea4f78fcfa4c1cadea9c288f4c": {
+      "source": "exam-cited/Diabetes - ADA Older Adults 2026 (NEWEST).pdf",
+      "locator": "PDF p. 13",
+      "firstSix": "Decrease dose by 50 and add",
+      "sha256": "0092093d527d68a5073ce305b556ee058e928998e810c293115cc357b7fa3148"
+    },
+    "question/mcq-3543840e328e2cd5c3b73618/option/0@789f1ed32f627633562e22aa82cd1ef57eb158fd5c3c69ca91e7dc4d5b1db74d": {
+      "source": "exam-cited/Diabetes - ADA Older Adults 2026 (NEWEST).pdf",
+      "locator": "PDF p. 13",
+      "firstSix": "Stop correction scale when not needed",
+      "sha256": "9157facc61552bfdb1f847c502c6db680ebb1038c460c284d29640724abe327f"
+    },
+    "question/mcq-3543840e328e2cd5c3b73618/option/1@ff7721c6b90d55b56b3392e91884e069f0487d7c8917b7ac0a757abb1f9215dc": {
+      "source": "exam-cited/Diabetes - ADA Older Adults 2026 (NEWEST).pdf",
+      "locator": "PDF p. 13",
+      "firstSix": "Stop correction scale when not needed",
+      "sha256": "9157facc61552bfdb1f847c502c6db680ebb1038c460c284d29640724abe327f"
+    },
+    "question/mcq-3543840e328e2cd5c3b73618/option/2@faef4aaecedeb2d2641228866e9383fc417305c0bca579f7e72a97cc31ce5713": {
+      "source": "exam-cited/Diabetes - ADA Older Adults 2026 (NEWEST).pdf",
+      "locator": "PDF p. 13",
+      "firstSix": "Do not use rapid and short-acting",
+      "sha256": "81e072e832ca1b7e5bf681b6b5498afbde25ac10812df374403aab0bdaf8d40e"
+    },
+    "question/mcq-3543840e328e2cd5c3b73618/option/3@b54e7bb0a07291080c2d39e7083d5d5c7f88b1518f34b4d35ef8c13b797024dd": {
+      "source": "exam-cited/Diabetes - ADA Older Adults 2026 (NEWEST).pdf",
+      "locator": "PDF p. 13",
+      "firstSix": "Discontinue prandial insulin and add noninsulin",
+      "sha256": "a9a60060026e168285b13f8676c39844b9e700969bc3560cf650c87ca15824cc"
+    },
+    "question/mcq-3543840e328e2cd5c3b73618/trap@322ec1ff561eb057cc90c6c9100b44618665605dcb0c1677101873523623e181": {
+      "source": "exam-cited/Diabetes - ADA Older Adults 2026 (NEWEST).pdf",
+      "locator": "PDF p. 13",
+      "firstSix": "Stop correction scale when not needed",
+      "sha256": "9157facc61552bfdb1f847c502c6db680ebb1038c460c284d29640724abe327f"
+    },
     "question/mcq-3609539bffbfd93e408ee3af/opening@82f27edf2a4791cebf2e21d7921ed3e3ca3173bc97d75a547dde9239aa648783": {
       "source": "guidelines/PMC11157782-Parkinson-guideline-2024-fulltext.xml",
       "locator": "section: Impulse control disorders",
@@ -85062,65 +84828,41 @@
       "firstSix": "Safinamide is not approved for monotherapy.Recommendation",
       "sha256": "733dee6375b56200e536902d635b52451646f41ad3cc62e9e05b7fd4f07bf25d"
     },
-    "question/mcq-36fa4436b87c178525feedb0/opening@5666143ac51222d30460a758d457d6573ebb6a361470ffaf5de9963bfa5de910": {
+    "question/mcq-36fa4436b87c178525feedb0/opening@60d7f24453dde640f50b33702531afcc8042521f359c8a975f7df2cfdb3dd3a8": {
+      "source": "articles/4_AA-revised-criteria-AD_Alz-Dement-2024_PMC11350039.xml",
+      "locator": "section: Clinical judgment",
+      "firstSix": "That said higher biological stages reflecting",
+      "sha256": "661909c4ef839a4f8648f16d332829a82d590d59e1454adfc2ff15404c0c469a"
+    },
+    "question/mcq-36fa4436b87c178525feedb0/option/0@6b8a72127bbcc6a977bbfa2ce4c3b090b6d3ea21f2cb199bc83f2667870e8271": {
       "source": "articles/4_AA-revised-criteria-AD_Alz-Dement-2024_PMC11350039.xml",
       "locator": "section: Biological staging with amyloid PET and tau PET",
-      "firstSix": "Stage A initial abnormal amyloid PET",
-      "sha256": "5b4b5b83726850830396de35d4ba7a1d6b07bc36c4d4ec607264525397cbc0d9"
+      "firstSix": "Highly reproducible results from observational studies",
+      "sha256": "a1527ebc3136309ec00ab1d8ab1d846cf04112e77ef951ec3d3c830f73d7da7c"
     },
-    "question/mcq-36fa4436b87c178525feedb0/opening@ef0fb11b94d55ef08c1cc83a1b52e13ea99b0a313c068583dd7b3e6f93fc9a44": {
+    "question/mcq-36fa4436b87c178525feedb0/option/1@a527857608da5b1035c08efca777487054c6f07a8b37e83733b4a1d989912b33": {
       "source": "articles/4_AA-revised-criteria-AD_Alz-Dement-2024_PMC11350039.xml",
-      "locator": "section: Numeric clinical staging",
-      "firstSix": "Stage 4 Dementia with mild functional",
-      "sha256": "ff89a49b3f8a9ebc5b22a5f012a9705677dcff51f98e820b5373bb0fffd19dc3"
+      "locator": "section: Biomarkers that are non‐specific but important in AD pathogenesis",
+      "firstSix": "While neurodegeneration and neuronal injury are",
+      "sha256": "00ce6b4d8713cc19746cace652e556508239ba29544ab1e607488119cb475543"
     },
-    "question/mcq-36fa4436b87c178525feedb0/option/0@8625e4f7184831a8774be9bb17b0fc571f7522120d2110436864685915cdeec8": {
+    "question/mcq-36fa4436b87c178525feedb0/option/2@2ac3e4b3e44cba909574ed5b8f3d40b28347576d6778c825f9deabed2232041d": {
       "source": "articles/4_AA-revised-criteria-AD_Alz-Dement-2024_PMC11350039.xml",
-      "locator": "section: Numeric clinical staging",
-      "firstSix": "Stage 2 Transitional decline mild detectable",
-      "sha256": "3102699b860422ddc0b351464b8fc07a9df8eefc3a80945619441bcbea4dd6b7"
+      "locator": "section: MULTIMODAL BIOMARKER PROFILES AND IDENTIFICATION OF COMORBID PATHOLOGIC CHANGE",
+      "firstSix": "224 Examples of direct indicators of",
+      "sha256": "5a09909cf6687f3f5c68c719ab1bb08670398dea4b4278f2ac5ab8e507a668e0"
     },
-    "question/mcq-36fa4436b87c178525feedb0/option/1@6e5d2307fe3e3147b1e8cfb8d26c94f95a6f2b2fea707a1d36b5998c76dad4e6": {
-      "source": "articles/4_AA-revised-criteria-AD_Alz-Dement-2024_PMC11350039.xml",
-      "locator": "section: Biological staging with amyloid PET and tau PET",
-      "firstSix": "Stage A initial abnormal amyloid PET",
-      "sha256": "5b4b5b83726850830396de35d4ba7a1d6b07bc36c4d4ec607264525397cbc0d9"
-    },
-    "question/mcq-36fa4436b87c178525feedb0/option/1@70db1f997ba40ccde4b429004dca37c581980b8e9f2ca22084cda1f6e3c8e31a": {
+    "question/mcq-36fa4436b87c178525feedb0/option/3@e25fcd16ae6cab42515a6d3c7480269e6cb0c3984e428ac5152622bf795116e5": {
       "source": "articles/4_AA-revised-criteria-AD_Alz-Dement-2024_PMC11350039.xml",
       "locator": "section: Biological staging with amyloid PET and tau PET",
-      "firstSix": "53 133 However rather than incorporating",
-      "sha256": "a9f5b4dbd47ff5c8b3c7220159ebee2d8bb17d6f78035c5d7b72c02de532f254"
+      "firstSix": "35 40 In individuals with abnormal",
+      "sha256": "143929207def4b65db0992b4aed35cfca1ebe3e1e01179e883cd044017ec4b70"
     },
-    "question/mcq-36fa4436b87c178525feedb0/option/2@5a935cd496e9f02d44a33513d27ba8762da564510eb2ca243aaf179ae38cb24c": {
-      "source": "articles/4_AA-revised-criteria-AD_Alz-Dement-2024_PMC11350039.xml",
-      "locator": "section: Numeric clinical staging",
-      "firstSix": "Stage 2 Transitional decline mild detectable",
-      "sha256": "3102699b860422ddc0b351464b8fc07a9df8eefc3a80945619441bcbea4dd6b7"
-    },
-    "question/mcq-36fa4436b87c178525feedb0/option/2@8180b8f3121152b0c97be25fc629ee32eb2a49a7609abd06bd5095b9bf0bb81f": {
+    "question/mcq-36fa4436b87c178525feedb0/trap@14664b340c854833181c4bab3738725107f07da0043433ff9981b98b170a605d": {
       "source": "articles/4_AA-revised-criteria-AD_Alz-Dement-2024_PMC11350039.xml",
       "locator": "section: Biological staging with amyloid PET and tau PET",
-      "firstSix": "Stage A initial abnormal amyloid PET",
-      "sha256": "5b4b5b83726850830396de35d4ba7a1d6b07bc36c4d4ec607264525397cbc0d9"
-    },
-    "question/mcq-36fa4436b87c178525feedb0/option/3@344883b0690069678f1230ec49a9e9edc064a2e0cb3da519f427f711982321c7": {
-      "source": "articles/4_AA-revised-criteria-AD_Alz-Dement-2024_PMC11350039.xml",
-      "locator": "section: Biological staging with amyloid PET and tau PET",
-      "firstSix": "Stage A initial abnormal amyloid PET",
-      "sha256": "5b4b5b83726850830396de35d4ba7a1d6b07bc36c4d4ec607264525397cbc0d9"
-    },
-    "question/mcq-36fa4436b87c178525feedb0/option/3@78f24485ee9f62405368477f899543bd26f8a73532953cde292105ba7821416e": {
-      "source": "articles/4_AA-revised-criteria-AD_Alz-Dement-2024_PMC11350039.xml",
-      "locator": "section: Numeric clinical staging",
-      "firstSix": "Stage 4 Dementia with mild functional",
-      "sha256": "ff89a49b3f8a9ebc5b22a5f012a9705677dcff51f98e820b5373bb0fffd19dc3"
-    },
-    "question/mcq-36fa4436b87c178525feedb0/trap@7030844b3f203421c82b9d8342b7bccee35bf504656a7dade750f88c88567890": {
-      "source": "articles/4_AA-revised-criteria-AD_Alz-Dement-2024_PMC11350039.xml",
-      "locator": "section: Numeric clinical staging",
-      "firstSix": "Stage 2 Transitional decline mild detectable",
-      "sha256": "3102699b860422ddc0b351464b8fc07a9df8eefc3a80945619441bcbea4dd6b7"
+      "firstSix": "35 40 In individuals with abnormal",
+      "sha256": "143929207def4b65db0992b4aed35cfca1ebe3e1e01179e883cd044017ec4b70"
     },
     "question/mcq-374521537c9b1f32761af379/opening@942e8e6260b627dd0406babbe8293b3a3658ed06f5754cf4976c164b7a338b83": {
       "source": "guidelines/PMC11403384-WHS-pressure-ulcer-guidelines-2023-update-fulltext.xml",
@@ -86244,47 +85986,47 @@
       "firstSix": "Specific clinical phenotypes common amnestic syndrome",
       "sha256": "b87f2be0c3f1742aa1c71e6fc66be49b4176a649c42744caecc552d4dc7fbb17"
     },
-    "question/mcq-4bee25b18e6fe3dde6fca6d6/opening@40f4b5e298b2793514349028ce4431482db44b8ee34cb28fd65e01a0d318ca35": {
-      "source": "articles/4_AA-revised-criteria-AD_Alz-Dement-2024_PMC11350039.xml",
-      "locator": "section: Numeric clinical staging",
-      "firstSix": "An individual may be assigned to",
-      "sha256": "98da9a1aa5e7f57df17763b83d06a3568ae42ba65b4a6ca18eec17918ff1bd8f"
-    },
-    "question/mcq-4bee25b18e6fe3dde6fca6d6/opening@73196cc338790af56417dc898fa2a799f34399112be493309998d1d8b7ec25fe": {
+    "question/mcq-4bee25b18e6fe3dde6fca6d6/opening@2f5641251710632d8ba622988493bbec588fb78c192383dbe510cd6245eb9879": {
       "source": "articles/4_AA-revised-criteria-AD_Alz-Dement-2024_PMC11350039.xml",
       "locator": "section: Numeric clinical staging",
       "firstSix": "Stage 2 Transitional decline mild detectable",
       "sha256": "3102699b860422ddc0b351464b8fc07a9df8eefc3a80945619441bcbea4dd6b7"
     },
-    "question/mcq-4bee25b18e6fe3dde6fca6d6/option/0@49c8fc103c03ee5e91b6de00e2de3e4cda5ecd94994fc272423c5d0fe8e7d072": {
+    "question/mcq-4bee25b18e6fe3dde6fca6d6/opening@94de65dcb7fd3983779165712c94d1d67b8d5664b281a846e9d758449b56fda9": {
       "source": "articles/4_AA-revised-criteria-AD_Alz-Dement-2024_PMC11350039.xml",
       "locator": "section: Numeric clinical staging",
       "firstSix": "Stage 2 Transitional decline mild detectable",
       "sha256": "3102699b860422ddc0b351464b8fc07a9df8eefc3a80945619441bcbea4dd6b7"
     },
-    "question/mcq-4bee25b18e6fe3dde6fca6d6/option/1@1875e2380281e2e9b8e39baa45d6fa133b02bf67da7ccf0f3703a2a30e872ac6": {
-      "source": "articles/4_AA-revised-criteria-AD_Alz-Dement-2024_PMC11350039.xml",
-      "locator": "section: Numeric clinical staging",
-      "firstSix": "Stage 1 Asymptomatic biomarker evidence only",
-      "sha256": "22ba5d65369a0c5d3775c4f9c47eb70d66c3ad2f7fca7008c180385732eec1af"
-    },
-    "question/mcq-4bee25b18e6fe3dde6fca6d6/option/2@961ee18d6d7e060bb4965137d1eaec417614f870fdc489022a1b31a816361662": {
+    "question/mcq-4bee25b18e6fe3dde6fca6d6/option/0@c48c214ef1743d17a51812f2863cca6124147f2abff66428bea0ad93c6806328": {
       "source": "articles/4_AA-revised-criteria-AD_Alz-Dement-2024_PMC11350039.xml",
       "locator": "section: Numeric clinical staging",
       "firstSix": "An individual may be assigned to",
       "sha256": "98da9a1aa5e7f57df17763b83d06a3568ae42ba65b4a6ca18eec17918ff1bd8f"
     },
-    "question/mcq-4bee25b18e6fe3dde6fca6d6/option/3@0d381cd11ccbcc24eaaeb3551928c85e36c0b9a1ce2146f799bdc8dc7a091867": {
-      "source": "articles/4_AA-revised-criteria-AD_Alz-Dement-2024_PMC11350039.xml",
-      "locator": "section: Stage 0",
-      "firstSix": "Stage 0 represents part of the",
-      "sha256": "f8156fae7fc7fd8f0a6391047d602c22797775f9392716de0a7999fdf18bc3e6"
-    },
-    "question/mcq-4bee25b18e6fe3dde6fca6d6/trap@d083acade8984bc2142f71ee655b17c22a8a1ba6e97a0c2a073497678e5103ee": {
+    "question/mcq-4bee25b18e6fe3dde6fca6d6/option/1@0f984062b1c31b387ee79454c3307093a6ced1193ba4b204815e80812876f201": {
       "source": "articles/4_AA-revised-criteria-AD_Alz-Dement-2024_PMC11350039.xml",
       "locator": "section: Numeric clinical staging",
-      "firstSix": "Stage 1 Asymptomatic biomarker evidence only",
-      "sha256": "22ba5d65369a0c5d3775c4f9c47eb70d66c3ad2f7fca7008c180385732eec1af"
+      "firstSix": "Stage 2 Transitional decline mild detectable",
+      "sha256": "3102699b860422ddc0b351464b8fc07a9df8eefc3a80945619441bcbea4dd6b7"
+    },
+    "question/mcq-4bee25b18e6fe3dde6fca6d6/option/2@c7f0b53c890f531403fdaee4b52aa2781ce2a9c449cb09124def2823c3c50709": {
+      "source": "articles/4_AA-revised-criteria-AD_Alz-Dement-2024_PMC11350039.xml",
+      "locator": "section: Numeric clinical staging",
+      "firstSix": "Stage 2 Transitional decline mild detectable",
+      "sha256": "3102699b860422ddc0b351464b8fc07a9df8eefc3a80945619441bcbea4dd6b7"
+    },
+    "question/mcq-4bee25b18e6fe3dde6fca6d6/option/3@83436f2e8dfe3d8fe3e68283e882643f0246b02aa0c1758a548c693bd0a91175": {
+      "source": "articles/4_AA-revised-criteria-AD_Alz-Dement-2024_PMC11350039.xml",
+      "locator": "section: Biological staging with amyloid PET and tau PET",
+      "firstSix": "53 133 However rather than incorporating",
+      "sha256": "a9f5b4dbd47ff5c8b3c7220159ebee2d8bb17d6f78035c5d7b72c02de532f254"
+    },
+    "question/mcq-4bee25b18e6fe3dde6fca6d6/trap@a24e9fb5cf5eaf7fa71dbb31fc3ae107f11b55d93c8296515a1ec22b6603188d": {
+      "source": "articles/4_AA-revised-criteria-AD_Alz-Dement-2024_PMC11350039.xml",
+      "locator": "section: Numeric clinical staging",
+      "firstSix": "An individual may be assigned to",
+      "sha256": "98da9a1aa5e7f57df17763b83d06a3568ae42ba65b4a6ca18eec17918ff1bd8f"
     },
     "question/mcq-4ce962ba90ad6503afaba732/opening@22105419a8db046f2e8fbc6ce348e6792d4b74fe0f889fa88fd68ada0449d564": {
       "source": "Hazzard 8e",
@@ -86448,35 +86190,47 @@
       "firstSix": "These tissue changes are not classified",
       "sha256": "1a86d6e2769cc1b13e7614ab68ba0e27157355a5a79cf6bd340c1d7f7109182e"
     },
-    "question/mcq-4de6d9948dbcc3a296da4e47/option/0@de574da92d5680153b1cccd1c302360905ad6fb46848f21324ac94b4b96a0ce7": {
-      "source": "exam-cited/Dementia - Vascular dementia VasCog-2 criteria 2025.pdf",
-      "locator": "PDF p. 6",
-      "firstSix": "Clinical criteria for VCID are met",
-      "sha256": "a476e21c1a6ee222e8edd78869591424f7410abc91945b0317bd75e532c000f0"
-    },
-    "question/mcq-4de6d9948dbcc3a296da4e47/option/1@a77c88648f7559a87ea1cbc67251f58f952a6d24ab2a5f512c4f6fab065f2503": {
+    "question/mcq-4de6d9948dbcc3a296da4e47/opening@45632afa05dc5c5de5f4ccb195ace7d070ff4ae37ace97d8e95a418f36d1fec8": {
       "source": "exam-cited/Dementia - Vascular dementia VasCog-2 criteria 2025.pdf",
       "locator": "PDF p. 4",
       "firstSix": "B The cognitive deficits in isolation",
       "sha256": "da5ce985ceebe6bf7c5f84ee76ef7fa4c28f1d4c6f2c0d8322c1f6739de25803"
     },
-    "question/mcq-4de6d9948dbcc3a296da4e47/option/2@d795af36630847d8991cebec72d63182aed841905dc7759ffec36cd2e083046c": {
+    "question/mcq-4de6d9948dbcc3a296da4e47/opening@76ed169f30abf3f087c0c361b331de19f9ee92884782928154e437cc779a93d9": {
       "source": "exam-cited/Dementia - Vascular dementia VasCog-2 criteria 2025.pdf",
-      "locator": "PDF p. 6",
-      "firstSix": "Does not satisfy criteria for mild",
-      "sha256": "91a5a7d86bb9f065290d5412da53b3d2fb011e7ff4cac0d47c31bdd46968e97c"
+      "locator": "PDF p. 4",
+      "firstSix": "B The cognitive deficits in isolation",
+      "sha256": "da5ce985ceebe6bf7c5f84ee76ef7fa4c28f1d4c6f2c0d8322c1f6739de25803"
     },
-    "question/mcq-4de6d9948dbcc3a296da4e47/option/3@46f450839404baadfcdd91b22ac21c925163b6b2741e81d5d9647ade635941dd": {
+    "question/mcq-4de6d9948dbcc3a296da4e47/option/0@1abb5278e3de0644974d4ad7b6e281890efbaa95a5be6d231356f7f2194e1b39": {
+      "source": "exam-cited/Dementia - Vascular dementia VasCog-2 criteria 2025.pdf",
+      "locator": "PDF p. 4",
+      "firstSix": "B The cognitive deficits in isolation",
+      "sha256": "da5ce985ceebe6bf7c5f84ee76ef7fa4c28f1d4c6f2c0d8322c1f6739de25803"
+    },
+    "question/mcq-4de6d9948dbcc3a296da4e47/option/1@8dc5c723e8cea2b1d80192ac4b4b81972c0de97b938c552f6cd63273d725b0c8": {
       "source": "exam-cited/Dementia - Vascular dementia VasCog-2 criteria 2025.pdf",
       "locator": "PDF p. 4",
       "firstSix": "B The cognitive deficits are not",
       "sha256": "dd5fd2d4f83b2854a913668347605f97e40cd3a1b42125866b0a60e89153e4fe"
     },
-    "question/mcq-4de6d9948dbcc3a296da4e47/option/3@4e7bef88276e69580e66d2cb0b9c789682c4cd7696bb2bb00a7f659eb612b906": {
+    "question/mcq-4de6d9948dbcc3a296da4e47/option/2@9f64012058d6188ab24e17171a9c469121389f5076efc00b0f2fff0dc2f19c72": {
       "source": "exam-cited/Dementia - Vascular dementia VasCog-2 criteria 2025.pdf",
       "locator": "PDF p. 4",
-      "firstSix": "Guidance The test performance is typically",
-      "sha256": "f9ecdc6a0b5f853c85d527a023bf0b8a70e9d6206919701e5e11790ee11c22f1"
+      "firstSix": "Guidance Typically the reports will involve",
+      "sha256": "3a184e55f0aedd905f1bc8c99c3cd79f4d71b206069fd9edd0dcb99e90f68213"
+    },
+    "question/mcq-4de6d9948dbcc3a296da4e47/option/3@34fc029ef479b328a0dca0a817d7f51ceaad854c9ac1d20b1d58254af49d0af3": {
+      "source": "exam-cited/Dementia - Vascular dementia VasCog-2 criteria 2025.pdf",
+      "locator": "PDF p. 4",
+      "firstSix": "B The cognitive deficits in isolation",
+      "sha256": "da5ce985ceebe6bf7c5f84ee76ef7fa4c28f1d4c6f2c0d8322c1f6739de25803"
+    },
+    "question/mcq-4de6d9948dbcc3a296da4e47/trap@a911ff08df92acadd12681ffa276a9197c0f9a8324d2412f978e58deb5a14e6e": {
+      "source": "exam-cited/Dementia - Vascular dementia VasCog-2 criteria 2025.pdf",
+      "locator": "PDF p. 4",
+      "firstSix": "B The cognitive deficits are not",
+      "sha256": "dd5fd2d4f83b2854a913668347605f97e40cd3a1b42125866b0a60e89153e4fe"
     },
     "question/mcq-4e9658c8ec0e2963d5d70826/opening@a4b2a54420fbd727f7186ef42ce84e4ee77a8e7fa05c9b5f6b14884211af3dfa": {
       "source": "guidelines/PMC13506391-Parkinson-diagnosis-clinical-guidelines-2026-fulltext.xml",
@@ -87287,6 +87041,48 @@
       "locator": "section: PALLIATIVE WOUND CARE FOR SERIOUSLY ILL PATIENTS WITH PRESSURE ULCERS",
       "firstSix": "STAT Guideline 8.7 Alternative routes of",
       "sha256": "1520d5f516536e3cf7f3bcde7635b6f4c7d3f2042c7f589de0cf37ec7293efcd"
+    },
+    "question/mcq-616924f78920339a5d333846/opening@59085c8c27f7357fd631c510835ff9eaf17a2d49e631923a219fa600601fd97f": {
+      "source": "guidelines/NICE-CG124-hip-fracture-management-2023-recommendations.html",
+      "locator": "section: 1.8.4",
+      "firstSix": "Consider early supported discharge as part",
+      "sha256": "06dc19812deaaf732dd6edffcf7655cd3c78d190209fdad96e61517496d32cc9"
+    },
+    "question/mcq-616924f78920339a5d333846/option/0@8f8b94f336572792ce3f4b40ca7546f43d55e8e58697ec28c05f86644380a35e": {
+      "source": "Hazzard 8e",
+      "locator": "p. 798",
+      "firstSix": "A critical role for the geriatrician",
+      "sha256": "be2014220889206b4f245c4300e97b2ba3cbd898a52c272d81a01be55211da84"
+    },
+    "question/mcq-616924f78920339a5d333846/option/0@9012f9ff3e59a829724e995e98f58adff8d8689f98c889685a24f731d618ae09": {
+      "source": "guidelines/NICE-CG124-hip-fracture-management-2023-recommendations.html",
+      "locator": "section: 1.8.4",
+      "firstSix": "Consider early supported discharge as part",
+      "sha256": "06dc19812deaaf732dd6edffcf7655cd3c78d190209fdad96e61517496d32cc9"
+    },
+    "question/mcq-616924f78920339a5d333846/option/1@0426cce6fe364b8ab15f4c3b2b22d873ad641465f14c0aef000387926041e435": {
+      "source": "guidelines/NICE-CG124-hip-fracture-management-2023-recommendations.html",
+      "locator": "section: 1.8.6",
+      "firstSix": "People admitted from care or nursing",
+      "sha256": "ae9aa28b98830a22b32d024adca52b1153f1e983f63cace19bd756ddb7cc2864"
+    },
+    "question/mcq-616924f78920339a5d333846/option/2@adcacc3ddf9e8e57471b5d929e778219bcb4eefc3f4457b2c18348c67ef77ffb": {
+      "source": "guidelines/NICE-CG124-hip-fracture-management-2023-recommendations.html",
+      "locator": "section: 1.8.4",
+      "firstSix": "Consider early supported discharge as part",
+      "sha256": "06dc19812deaaf732dd6edffcf7655cd3c78d190209fdad96e61517496d32cc9"
+    },
+    "question/mcq-616924f78920339a5d333846/option/3@e25b4d2c85662c511be364d22a7b07fe8356e885ba68fe77163fbce83a80e9a8": {
+      "source": "guidelines/NICE-CG124-hip-fracture-management-2023-recommendations.html",
+      "locator": "section: 1.8.4",
+      "firstSix": "Consider early supported discharge as part",
+      "sha256": "06dc19812deaaf732dd6edffcf7655cd3c78d190209fdad96e61517496d32cc9"
+    },
+    "question/mcq-616924f78920339a5d333846/trap@47f887dd5b023cc98c1a5600352a000fcd9f4c6727cf551521a3950563817596": {
+      "source": "guidelines/NICE-CG124-hip-fracture-management-2023-recommendations.html",
+      "locator": "section: 1.8.4",
+      "firstSix": "Consider early supported discharge as part",
+      "sha256": "06dc19812deaaf732dd6edffcf7655cd3c78d190209fdad96e61517496d32cc9"
     },
     "question/mcq-62f9aef30b1d0e735705013e/opening@6298a71610bca3ac8daf92e351636b55257712e374d1ccdf82a3e222785f04fb": {
       "source": "guidelines/eScholarship-1zd719dv-Postuma-2015-MDS-PD-clinical-diagnostic-criteria-fulltext.pdf",
@@ -89058,6 +88854,48 @@
       "firstSix": "Notably if early improvement is not",
       "sha256": "a0f468fba46937272811ff868cc4319bba08794c71080e53220754f18b6d7581"
     },
+    "question/mcq-865c81f15181c236ad510184/opening@a864452e95208d57b9fa903314ad8d3f871eb5cb162881ca8c2d763a9a4a26e1": {
+      "source": "guidelines/UKKA-2026-July-hyperkalaemia-in-adults-guideline.pdf",
+      "locator": "PDF p. 14",
+      "firstSix": "2C Guideline 16.3.3 Hyperkalaemia STEP 2",
+      "sha256": "bfa0fa6cb823c807ebcf6172fdeea5cd334c301062896218fe27e88e5551c27f"
+    },
+    "question/mcq-865c81f15181c236ad510184/option/0@c06800d693f3eb271057c843b6ebd284ffb2b80246cc8ad489896a55750f6e63": {
+      "source": "guidelines/UKKA-2026-July-hyperkalaemia-in-adults-guideline.pdf",
+      "locator": "PDF p. 97",
+      "firstSix": "This method allows continuous delivery of",
+      "sha256": "32651d21c58a1938260e5362f1b7d3b3a3714aa451c031563706fe6c9b0a012f"
+    },
+    "question/mcq-865c81f15181c236ad510184/option/0@fa822ef56295cfd833544c1ac0d14f07ae9753b135abce675bb8f0f610de81a5": {
+      "source": "guidelines/UKKA-2026-July-hyperkalaemia-in-adults-guideline.pdf",
+      "locator": "PDF p. 97",
+      "firstSix": "The UKKA guideline recommends the use",
+      "sha256": "fbffb5523e9d925b0a7232eba6bc2b419a075f6cb26d57479a83b8dae5df07aa"
+    },
+    "question/mcq-865c81f15181c236ad510184/option/1@2178c639cdd99bf63001da41888aa554f158237d357383805ab6171f21abe194": {
+      "source": "guidelines/UKKA-2026-July-hyperkalaemia-in-adults-guideline.pdf",
+      "locator": "PDF p. 97",
+      "firstSix": "Although most studies have shown that",
+      "sha256": "823428d181b04a6e9a074d4548a6d3095097ae6049e898177b509a98eb7747e4"
+    },
+    "question/mcq-865c81f15181c236ad510184/option/2@92da936efd12417425f0d40b22c5cf46eb69bedc0b8125f04ea4561957bffc08": {
+      "source": "guidelines/UKKA-2026-July-hyperkalaemia-in-adults-guideline.pdf",
+      "locator": "PDF p. 97",
+      "firstSix": "This method allows continuous delivery of",
+      "sha256": "32651d21c58a1938260e5362f1b7d3b3a3714aa451c031563706fe6c9b0a012f"
+    },
+    "question/mcq-865c81f15181c236ad510184/option/3@2fecca644b1e645104ef1eae87a8dda395ec188da9ecce98c1a9a32527186590": {
+      "source": "guidelines/UKKA-2026-July-hyperkalaemia-in-adults-guideline.pdf",
+      "locator": "PDF p. 97",
+      "firstSix": "LaRue et al attempted sequential doses",
+      "sha256": "a8166ad5353ed4482bd259d53e613ec0e764a3885ab07f4e2ae6333ed6052dd2"
+    },
+    "question/mcq-865c81f15181c236ad510184/trap@3f1d8d8409e06c8f0766b292fc4aa622c2ed0a7f337bda09f79469a69f9fd099": {
+      "source": "guidelines/UKKA-2026-July-hyperkalaemia-in-adults-guideline.pdf",
+      "locator": "PDF p. 97",
+      "firstSix": "Further study is required before a",
+      "sha256": "d4a0b9acc05502ca4cd0669cf65ade773da0b3fc72f84813e70fef91b94e1a10"
+    },
     "question/mcq-8851e9f87c2f799a7f9cdeb7/opening@824edcbbce15494f40aa63a97652bfafdb50ac302f1605a2e079f0d1a99b9231": {
       "source": "guidelines/PMC11561004-PD-motor-guideline-2024-fulltext.xml",
       "locator": "section: Should a switch of monotherapy or a combination therapy be considered for PD patients with inadequate efficacy, who have not yet experienced motor complications (fluctuations/dyskinesias)?",
@@ -89477,6 +89315,54 @@
       "locator": "p. 449",
       "firstSix": "It is being used with increased",
       "sha256": "b235b0af012ad73bb7dfb1b59afba42d36f3f5baa18b4fd4b1b89b46ea4fe2f1"
+    },
+    "question/mcq-8e93e177a3ab8b595516b175/opening@87fabe8c2227c5aa9064b89dddd0ff386dc624b608952bbd3c594ae0bcbf0fba": {
+      "source": "guidelines/UKKA-2026-July-hyperkalaemia-in-adults-guideline.pdf",
+      "locator": "PDF p. 84",
+      "firstSix": "Hyperkalaemia is refractory to medical treatment",
+      "sha256": "84377f046b8eafafe4f56a68e749c94056a2fde58d96933d9fea6f03ac46eb74"
+    },
+    "question/mcq-8e93e177a3ab8b595516b175/opening@c8395a332c9f506ef9732671f646b7cc1f20edb475b9d252fd5129eaca23a78c": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1271",
+      "firstSix": "This effect is essentially immediate but",
+      "sha256": "50c7e2291e78a41ce6b771dbb6fa89b39745ce0ade0c9b69fa988258887b1d37"
+    },
+    "question/mcq-8e93e177a3ab8b595516b175/option/0@7f9b697fb5523063c4e7cc0aeb38a58a7609b2b62ca254bb3044d682b3e096ee": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1271",
+      "firstSix": "Insulin works fastest within 15 minutes",
+      "sha256": "700f03482242e2aaa9a27fd110bf4cd4d36e1b9f2e9adddfad89b46ba9da14a2"
+    },
+    "question/mcq-8e93e177a3ab8b595516b175/option/1@05bb5ea6a1c89e84522ea36bff16bca01205ff60de9cff7c3078c25d46f584f2": {
+      "source": "guidelines/UKKA-2026-July-hyperkalaemia-in-adults-guideline.pdf",
+      "locator": "PDF p. 14",
+      "firstSix": "2C Guideline 16.2b Hyperkalaemia STEP 1",
+      "sha256": "6882fcb32b312b66a238d545219c86fb45f1daadd3347e34e13ecb5b14606763"
+    },
+    "question/mcq-8e93e177a3ab8b595516b175/option/1@c9eac95cc8945dfe344232a24915741798a1c72e2dacf8fc10c8ff420268444a": {
+      "source": "guidelines/UKKA-2026-July-hyperkalaemia-in-adults-guideline.pdf",
+      "locator": "PDF p. 14",
+      "firstSix": "1B Guideline 16.2a Hyperkalaemia STEP 1",
+      "sha256": "41f3c042c02f5f071bc109eb2a71bf1e084a18128600c45bd4e093aef8ff1fbd"
+    },
+    "question/mcq-8e93e177a3ab8b595516b175/option/2@bea68025da18c97a94e1eb42d78d504803592939035a5abbe3d5b159063f973d": {
+      "source": "guidelines/UKKA-2026-July-hyperkalaemia-in-adults-guideline.pdf",
+      "locator": "PDF p. 14",
+      "firstSix": "2B Guideline 16.4.1 Hyperkalaemia STEP 2",
+      "sha256": "c64929e48c6e49703d75df63c71c2dedb959c4920f066818f02e0430cf7677dd"
+    },
+    "question/mcq-8e93e177a3ab8b595516b175/option/3@c074d894901b93d8537ebde4e6b6464404f7a2cecb39a31d91b32ed78699dca2": {
+      "source": "guidelines/UKKA-2026-July-hyperkalaemia-in-adults-guideline.pdf",
+      "locator": "PDF p. 15",
+      "firstSix": "2C Guideline 16.6.1a Hyperkalaemia STEP 3",
+      "sha256": "41287dcad91a5f941008c6f1b37de5ce67bb8640af2ba5903a98334ec09a9518"
+    },
+    "question/mcq-8e93e177a3ab8b595516b175/trap@0ce16f5243d51129e9e65fc579f7363dd6b81345e2af0ae7a28f602b1114ad75": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1271",
+      "firstSix": "Insulin works fastest within 15 minutes",
+      "sha256": "700f03482242e2aaa9a27fd110bf4cd4d36e1b9f2e9adddfad89b46ba9da14a2"
     },
     "question/mcq-8fe4362fa229e996c0ea7164/opening@046ce1d7361d176cbbb274fc0c0fc8dd4564fb795b9d58ae67946baf976dce31": {
       "source": "guidelines/PubMed-18580131-Warden-2003-PAINAD-scale-abstract.xml",
@@ -92328,6 +92214,54 @@
       "firstSix": "Lack of driving capability is presumed",
       "sha256": "a35f0f9c7fe4ca6dc3ecd3e313f65e3c472271a4c3b2703fe78d508b0dbed88a"
     },
+    "question/mcq-bf7c1bdfcbbe110d3a99668c/opening@1a4b699b1bfce325aca8b3205ab92a16f16e35e2b3fa28bcaa867e545a15778b": {
+      "source": "Hazzard 8e",
+      "locator": "p. 912",
+      "firstSix": "23-mg tablets should not be split",
+      "sha256": "7351e6e6816b6e2c4da3ce35b6bd55fb07f84de47a9d14279889f1ad34c1ecc5"
+    },
+    "question/mcq-bf7c1bdfcbbe110d3a99668c/opening@ad887057a2afb7f9dd1c7fe34802eb345b69d319e9c16a8a58edfef8c172a309": {
+      "source": "Hazzard 8e",
+      "locator": "p. 912",
+      "firstSix": "10-mg oral disintegrating tablets",
+      "sha256": "30044ebd3986b9c11a2de5ba8807e254d89b74c9568379bff07cae7686c79060"
+    },
+    "question/mcq-bf7c1bdfcbbe110d3a99668c/option/0@5e248ea6ce44a6d002accaf3198c714910af10a6002c909b85cbef00532e420a": {
+      "source": "Hazzard 8e",
+      "locator": "p. 912",
+      "firstSix": "If the clinician thinks there is",
+      "sha256": "01766aabbf1d01c45bf4cc55792e0279ddaf94c073a37b204e7e55bab0f9898e"
+    },
+    "question/mcq-bf7c1bdfcbbe110d3a99668c/option/0@66582a103911828bb2aea0c8155b6473cee394e243555a6756accefb25e9e445": {
+      "source": "Hazzard 8e",
+      "locator": "p. 912",
+      "firstSix": "23-mg tablets should not be split",
+      "sha256": "7351e6e6816b6e2c4da3ce35b6bd55fb07f84de47a9d14279889f1ad34c1ecc5"
+    },
+    "question/mcq-bf7c1bdfcbbe110d3a99668c/option/1@5a52adaf26efd802ec18ca9df02aafd3eb69685c4bbabd50caf9a58a0bc5320a": {
+      "source": "Hazzard 8e",
+      "locator": "p. 911",
+      "firstSix": "Although 18 to 48 of persons",
+      "sha256": "c644c04df6d04d9838326a73911b40cfcba48dc64e31b8eb2e7cea814a6184ad"
+    },
+    "question/mcq-bf7c1bdfcbbe110d3a99668c/option/2@be93b2574dbe9ae0a9b4eaa3eea547671776acd2ae3cb398ffd67ea87ab89145": {
+      "source": "guidelines/FDA-label-Aricept-donepezil-Eisai-2021-openFDA.json",
+      "locator": "section: dosage_and_administration",
+      "firstSix": "Allow ARICEPT ODT to dissolve on",
+      "sha256": "30e9e0e9a5dcc2a4a09e1d80de4a988d6da9a8decf912f4ee3b67d757e878060"
+    },
+    "question/mcq-bf7c1bdfcbbe110d3a99668c/option/3@335ce2b8b13e8f3ccc312e64dd9dbc6b3b0a0f8850120faae4f318c4d583b6be": {
+      "source": "Hazzard 8e",
+      "locator": "p. 916",
+      "firstSix": "When patients are at a stage",
+      "sha256": "d672a83c56772a1f3503a21a23c8dbf156eff4067274d210641a2fb92cff4d2b"
+    },
+    "question/mcq-bf7c1bdfcbbe110d3a99668c/trap@7cb23d10a5794f11df62d11a17d128b010a839082bc7ce2284f9e25e4f5e9197": {
+      "source": "Hazzard 8e",
+      "locator": "p. 912",
+      "firstSix": "23-mg tablets should not be split",
+      "sha256": "7351e6e6816b6e2c4da3ce35b6bd55fb07f84de47a9d14279889f1ad34c1ecc5"
+    },
     "question/mcq-bfcde876757289eb2b428339/opening@0c591a64a2a6c7945ea9b0d278112234d4e96f379f05b56d07291745980f2b1c": {
       "source": "Hazzard 8e",
       "locator": "p. 870",
@@ -93455,6 +93389,48 @@
       "locator": "section: warnings_and_cautions",
       "firstSix": "Co-administration of ciprofloxacin and other drugs",
       "sha256": "69269e206198ec04b62f7d96e4f32a637838ef9db6481ad40f60f963b3621248"
+    },
+    "question/mcq-d0f16c346bd60cca46f1f29f/opening@5bb28255714d269a64652b10af9cfa368510f30f72408bda90397c4d1a793ffa": {
+      "source": "exam-cited/Hearing - Age-related hearing loss NEJM 2024.pdf",
+      "locator": "PDF p. 2",
+      "firstSix": "Symptoms and signs accompanying hearing loss",
+      "sha256": "1f822f8a2491669329473e7152281e6157ae0d036fa27d7d27287b8d1b924006"
+    },
+    "question/mcq-d0f16c346bd60cca46f1f29f/opening@e512e1e9da4c10a444c69acd33f4f8aecfe31cfc50a8a390509a4c850e2fb6c5": {
+      "source": "guidelines/NICE-NG98-hearing-loss-recommendations-2026.html",
+      "locator": "section: 1.3.2",
+      "firstSix": "Consider MRI of the internal auditory",
+      "sha256": "981512c21ed8f1a5f9fc7582b480c981f7eff7bbc044ab270859cfdef17d7e37"
+    },
+    "question/mcq-d0f16c346bd60cca46f1f29f/option/0@b504e94a12ebb99bf13e6b9b74c174785b27449920a30cbfc8c97ea4310f34e9": {
+      "source": "exam-cited/Hearing - Age-related hearing loss NEJM 2024.pdf",
+      "locator": "PDF p. 3",
+      "firstSix": "Other tests that are performed during",
+      "sha256": "c343ba829d6716a30e875f5a2cd80891a3bc1d58592093d11da2aae2d036beba"
+    },
+    "question/mcq-d0f16c346bd60cca46f1f29f/option/1@abac3f34c8161c7f55f34282975a1866462853451b19d22ac4541c7d69977ddd": {
+      "source": "exam-cited/Hearing - Age-related hearing loss NEJM 2024.pdf",
+      "locator": "PDF p. 4",
+      "firstSix": "Impairments with auditory processing and decoding",
+      "sha256": "7580268a90440c4fb77337b2ecc4395ddeabf1ce2f52e005cdde077f73ba8075"
+    },
+    "question/mcq-d0f16c346bd60cca46f1f29f/option/2@b0c129a8c4011b14a4d08f0dd981efa8bea6f41fbbd3d0f7212d6c16fd4a3cd4": {
+      "source": "guidelines/NICE-NG98-hearing-loss-recommendations-2026.html",
+      "locator": "section: 1.3.2",
+      "firstSix": "Consider MRI of the internal auditory",
+      "sha256": "981512c21ed8f1a5f9fc7582b480c981f7eff7bbc044ab270859cfdef17d7e37"
+    },
+    "question/mcq-d0f16c346bd60cca46f1f29f/option/3@9e8398a333d04feb59560870b607850c17f3015cf12c59da5cb07806f3b43438": {
+      "source": "exam-cited/Hearing - Age-related hearing loss NEJM 2024.pdf",
+      "locator": "PDF p. 3",
+      "firstSix": "The World Health Organization classifies hearing",
+      "sha256": "1fe003466c51adf623f959feb228d733ac2a6b3f71e1d8448c92a2c474e036a6"
+    },
+    "question/mcq-d0f16c346bd60cca46f1f29f/trap@1175ad0ec63b1f3eff572a28cfc04dac97e4179e5d612ca010110efdd2ebea8c": {
+      "source": "exam-cited/Hearing - Age-related hearing loss NEJM 2024.pdf",
+      "locator": "PDF p. 3",
+      "firstSix": "The World Health Organization classifies hearing",
+      "sha256": "1fe003466c51adf623f959feb228d733ac2a6b3f71e1d8448c92a2c474e036a6"
     },
     "question/mcq-d1830362e9bdad5c32cb478e/key-note@60cc101ac02c5fb05c7dff8a022f0c7cdfada3289fb18753de1dd41cf0c20b9b": {
       "source": "Hazzard 8e",
@@ -106080,6 +106056,10 @@
       "issue": "rewrite-7/breathing-during-sleep",
       "change": "7e1ad8c7cc1ceeb0978182c58b0ca32f248c91a83dae894ed4fb7e3a9777c0b0"
     },
+    "question/mcq-03f6dd740e3e68a98e2bbca4": {
+      "issue": "rewrite-900/secondary-fracture-prevention",
+      "change": "e272b4fb311c799f04adbe7b917d0d060abd1737e12cbc43485c2905fadbb902"
+    },
     "question/mcq-05ab1b928c4a878b4b1e41f6": {
       "issue": "rewrite-5/sleep-guidance-update",
       "change": "dd70e6df4fd917accf447d4601cf6b13238ab3bf2412eefce130b8c448f2b3da"
@@ -106156,13 +106136,17 @@
       "issue": "rewrite-4/test-prognosis-pair",
       "change": "399b00c70044755b7f3750d463cfaea12f37ddc45bd6f47dff7a374b8458cca8"
     },
+    "question/mcq-2a98558ad5630e49964afd55": {
+      "issue": "rewrite-900/frailty-treatment-target",
+      "change": "8da4840c5a2b7c85fcbd8218dcf88771a7026585817ffff4dde3b82ec120a614"
+    },
     "question/mcq-2b156cb738890255cd012876": {
       "issue": "rewrite-6/exam-case-focus",
       "change": "b2c2d68abe8aa068d344e9a45d604d88824c5c0306cbdf96dc968e49cfd6bd03"
     },
     "question/mcq-2d12f304278b7cb3f4bc7930": {
-      "issue": "rewrite-6/exam-case-focus",
-      "change": "6104645a58656c4b9e27db870ed5ddf32b0b49bd886486b108c45d3e441baaa1"
+      "issue": "rewrite-900/clinical-interpretation-after-clearance",
+      "change": "7bfe41609a53daf8baf6d9989984a2325d621c85a8e3a852fb7595412b1c1fae"
     },
     "question/mcq-318700fbbbe8272f4f342004": {
       "issue": "rewrite-11/severe-discontinuation",
@@ -106172,9 +106156,13 @@
       "issue": "rewrite-11/cognitive-outcomes",
       "change": "b89fb6cc54088788179e23b7bfd5d8a0e403619432e1c25c7d864cb4601e7011"
     },
+    "question/mcq-3543840e328e2cd5c3b73618": {
+      "issue": "rewrite-900/prandial-simplification",
+      "change": "fa7936c03b40b812d6cab2b9d905b5f47382f3723f213fad1b9d8bed2f1cb62e"
+    },
     "question/mcq-36fa4436b87c178525feedb0": {
-      "issue": "rewrite-6/exam-case-focus",
-      "change": "c043be0021d6b35850a0f85e548c042d72a08d6639bc4d6b1a1e0108540eaea8"
+      "issue": "rewrite-900/prognosis-with-copathology",
+      "change": "29c152d2e543198dc9f96d06e60a4f22c0a988e3e97b8f51f56c7cf4900a1404"
     },
     "question/mcq-394baac7227a7624ff7f86cf": {
       "issue": "rewrite-6/exam-case-focus",
@@ -106229,12 +106217,12 @@
       "change": "30b7d739e2b70d81c4867bee955685c4f8f34424b7cd3b6003c5db4c590e2dad"
     },
     "question/mcq-4bee25b18e6fe3dde6fca6d6": {
-      "issue": "rewrite-6/exam-case-focus",
-      "change": "0c5b96493bc597f28bbe9fb77314de4df9bb806b981065cea88431a2f69a7b92"
+      "issue": "rewrite-900/change-from-baseline",
+      "change": "02fe62a0b5ebb7c63834963033a24c673b8478ac78b4352dfac9f9bf6567b5f8"
     },
     "question/mcq-4de6d9948dbcc3a296da4e47": {
-      "issue": "rewrite-5/exam-case-focus",
-      "change": "784c184c3c927fc5bc090057ddfbc677e6b3eeb93179919c4d9fc0e96a59aa0e"
+      "issue": "rewrite-900/poststroke-independence",
+      "change": "84cbdedeac077fda8bb88b9711bee7a4afa6bb6094fc50f7223246ef5dd59dc5"
     },
     "question/mcq-5370ea051bdd319b25804b14": {
       "issue": "rewrite-8/acute-feature-cue",
@@ -106275,6 +106263,10 @@
     "question/mcq-5e6a651aa59f280ac04bcc4e": {
       "issue": "rewrite-11/modifiable-distress",
       "change": "e6f7de28db7780a5b70f5738d3b4e85808bb6911a4712ced5067a0eb810062ec"
+    },
+    "question/mcq-616924f78920339a5d333846": {
+      "issue": "rewrite-900/blinded-choice-outlier",
+      "change": "89fc9c470eec547c429eafcecc87656bd0c7bf061f1480b6c14629f0a676f1e2"
     },
     "question/mcq-64f1451ca05f716a54ecf7ae": {
       "issue": "rewrite-5/exam-case-focus",
@@ -106352,9 +106344,17 @@
       "issue": "rewrite-11/early-nonresponse",
       "change": "a15ec579c689cc1e25db951bdc6a2e0795d91d2cf6442f6f77e11f96516d7f45"
     },
+    "question/mcq-865c81f15181c236ad510184": {
+      "issue": "rewrite-900/insulin-hypoglycemia-prevention",
+      "change": "c9d9b6d595a76b7ecee1e4cf55317d30a6bc106fd8f3522208a7acf685db6b88"
+    },
     "question/mcq-8a3825f7c6be4db044c87b0f": {
       "issue": "rewrite-6/pneumonia-escalation",
       "change": "49ce18e434d377d650876c53d6c7fe72efce9778c61205faa4f19783b9878e62"
+    },
+    "question/mcq-8e93e177a3ab8b595516b175": {
+      "issue": "rewrite-900/recurrent-conduction-toxicity",
+      "change": "0debd6c3fd3cf9ba8caf97ac0ba5061847c4ca3389c20c505e0c048e4653d535"
     },
     "question/mcq-90067097ec7b2645a9419da4": {
       "issue": "rewrite-5/exam-case-focus",
@@ -106460,6 +106460,10 @@
       "issue": "rewrite-6/exam-shape",
       "change": "01f3b5222e49928066a9b0c13cf57cbdd323c9a4109e53990eb5303060f60753"
     },
+    "question/mcq-bf7c1bdfcbbe110d3a99668c": {
+      "issue": "rewrite-900/blinded-choice-convergence",
+      "change": "8a6ba16691bfe6af44eff2617bd8d72a5898dfaa6b1bc873625ac878fa6f3f89"
+    },
     "question/mcq-c1177cc032062edbcaba35ad": {
       "issue": "rewrite-4/pedigree-recall",
       "change": "8d7d98b9594b26b8f0815f4e12af421e7903c006c43233c7475cd58ca32cb618"
@@ -106487,6 +106491,10 @@
     "question/mcq-cce424708f549f2899a22939": {
       "issue": "rewrite-5/exam-case-focus",
       "change": "07b3da744586a975d8798e48f2823d83a9a898302588cb2fa29df24f72274a1a"
+    },
+    "question/mcq-d0f16c346bd60cca46f1f29f": {
+      "issue": "rewrite-900/masked-asymmetry",
+      "change": "4ac1bee207159d3ec723c7bd4a064ce85d036f654bb1287f09b7029dd5e94c8c"
     },
     "question/mcq-d231028640e60e85e399886e": {
       "issue": "rewrite-4/combined-pathology-cue",
