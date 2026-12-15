@@ -269,9 +269,92 @@ function allowTableListBreaks(table){
     }
   }
 }
-// Keep the table itself and its cell nodes intact. The title and controls are
-// reader metadata, outside the saved text index and the full-screen copy.
-function readingTableFrame(table,wrap,bar,caption,above,record,scan,he,boldCaption){
+// One title for the frame, its full-screen view and any new bookmark.
+// Ignore generated controls and locator text when identifying a caption.
+const nonTitle='[data-reader-metadata],.reading-asked,.exam-count,.pg,button,.sr-only,.reading-abbr-first,.reading-source-former,[hidden]';
+function titleOf(node){
+  if(!node)return '';
+  const title=node.querySelector('.reading-fold-label')||node;
+  if(!title.querySelector(nonTitle))return tableText(title);
+  const clone=title.cloneNode(true);
+  clone.querySelectorAll(nonTitle).forEach(n=>n.remove());
+  return tableText(clone);
+}
+function neighbor(wrap,side){
+  let node=wrap[side];
+  while(node?.matches('[data-reader-metadata],:is(p,span):has(>a.pg:only-child),.reading-source-former,.reading-tested-former'))node=node[side];
+  return node;
+}
+const printedNumber=value=>/^table\s+(\d+[-–.]\d+[a-z]?)(?!\w)/i.exec(value)?.[1].toLowerCase().replace(/[.–]/,'-');
+const bareTitle=/^(?:table|טבלה)\s*\d+(?:[.–-]\d+[a-z]?)?(?:[\s,().–-]|continued|cont|p{1,2}\.?\s*\d+)*$/iu;
+const withoutPrintLocator=name=>name.replace(/\s*\(printed\s+[\d–-]+\)$/i,'');
+function printedTitle(image,wrap){
+  const note=wrap.querySelector('figcaption'),number=printedNumber(image.alt);
+  // A scan can have its real title below it, or in a bold lead followed
+  // by ordinary prose. Never borrow the caption of the adjoining plate.
+  if(number){
+    for(const side of ['nextElementSibling','previousElementSibling']){
+      const adjacent=neighbor(wrap,side);
+      const row=adjacent?.matches('.note.caption-in-image')?adjacent.querySelector(':scope>p:only-child'):adjacent;
+      if(!row?.matches('p')||row.querySelector('img,svg'))continue;
+      const lead=row.querySelector(':scope > strong,:scope > em');
+      if(!lead)continue;
+      const line=withoutPrintLocator(titleOf(row));
+      if(printedNumber(line)!==number||!isTableHeading(line))continue;
+      const title=withoutPrintLocator(titleOf(lead));
+      if(title===line||bareTitle.test(title)&&/^TABLE\s+\d+[-–.]\d+[a-z]?\s*■/i.test(line))return row;
+      if(printedNumber(title)===number&&!bareTitle.test(title))return lead;
+    }
+  }
+  // A screen-reader copy of the table number can precede the actual title.
+  const duplicate=note?.querySelector(':scope > .sr-only');
+  if(duplicate&&printedNumber(titleOf(note))===number)duplicate.hidden=true;
+  return note;
+}
+function tableTitle(table,wrap,scan,above,chapter){
+  const fields=()=>[...table.tHead?.rows[0]?.cells||[]].map(titleOf).filter(Boolean).slice(0,2).join(' · ');
+  const section=()=>titleOf([...reader.copy.querySelectorAll('h2,h3,h4,h5,h6')].findLast(h=>h.compareDocumentPosition(wrap)&Node.DOCUMENT_POSITION_FOLLOWING));
+  if(scan){
+    const source=printedTitle(table,wrap),name=withoutPrintLocator(titleOf(source))||table.alt;
+    if(bareTitle.test(name)){
+      const previous=neighbor(wrap,'previousElementSibling');
+      const previousImage=previous?.matches('figure')&&previous.querySelector('details.reading-table>img');
+      const previousCaption=previousImage&&printedNumber(previousImage.alt)===printedNumber(table.alt)&&tableHeadings.get(previousImage)?.caption;
+      if(previousCaption)return {caption:previousCaption.replace(/\s*\(continued\)$/i,'')+' (continued)'};
+      return {caption:table.alt+' · '+(section()||notebookTitle(chapter))};
+    }
+    return {caption:name,source};
+  }
+  const name=above?.matches('p')?titleOf(above):'';
+  if(above?.matches('p:not([data-repeated-table-title])')&&!above.querySelector('img,svg')){
+    const lead=above.querySelector(':scope > strong,:scope > em');
+    const label=withoutPrintLocator(name);
+    if(label&&lead&&label===withoutPrintLocator(titleOf(lead))&&(!/[.!?]$/.test(label)||isTableHeading(label))){
+      // When one printed plate is followed by its text equivalent, the plate
+      // owns the printed caption and the grid names its own comparison.
+      const previous=printedNumber(label)&&neighbor(above,'previousElementSibling');
+      const image=previous&&previous.matches('figure')&&previous.querySelector('img[alt]');
+      if(image&&printedNumber(image.alt)===printedNumber(label))return {caption:fields()};
+      return {caption:label,source:above};
+    }
+  }
+  // A section heading remains an outline destination. Use the column
+  // subjects for its table instead of repeating the heading in the bar.
+  const context=HazzardReading.isSourceLine(name)?neighbor(above,'previousElementSibling'):above;
+  const heading=context?.matches('h2,h3,h4,h5,h6,[data-repeated-table-title]')||wrap.closest('.study-numbers');
+  if(heading)return {caption:fields()||section()||notebookTitle(chapter)};
+  for(let node=above,i=0;node&&i<4&&!node.matches('h1,h2,h3,h4,h5,h6,figure,table,.table-wrap');node=node.previousElementSibling,i++){
+    if(!node.matches('p,.book-caption,figcaption'))continue;
+    const title=titleOf(node);
+    if(node.matches('.book-caption')||isTableHeading(title))return {caption:title};
+  }
+  const firstColumn=tableText(table.tHead?.rows[0]?.cells[0]);
+  const comparison=chapter==='59'&&firstColumn==='Subtype'?'Dementia subtype comparison':chapter==='59'&&firstColumn==='Biomarker framework'?'Alzheimer disease biomarker frameworks':'';
+  return {caption:comparison||section()||fields()||notebookTitle(chapter)};
+}
+// Use the original caption node in the title bar. This keeps its text
+// units, marks, page links and question targets intact.
+function readingTableFrame(table,wrap,bar,caption,source,record,scan,he){
   if(!scan)allowTableListBreaks(table);
   const fold=HazzardChapterContent.disclosure('','reading-table');
   fold.dataset.longKey=record.tableId;
@@ -279,51 +362,31 @@ function readingTableFrame(table,wrap,bar,caption,above,record,scan,he,boldCapti
   summary.className='reading-table-title';
   summary.dir=bar.dir=he?'rtl':'ltr';
   summary.lang=bar.lang=he?'he':'en';
-  const label=document.createElement('span'),kind=document.createElement('span'),subject=document.createElement('bdi');
-  label.className='reading-table-meta';kind.className='reading-table-kind';subject.className='reading-table-subject';
+  const label=document.createElement('span'),kind=document.createElement('span'),subject=source||document.createElement('bdi');
+  label.className='reading-table-meta';kind.className='reading-table-kind';subject.classList.add('reading-table-subject');
   kind.textContent=he?(scan?'טבלה מודפסת':'טבלה'):(scan?'Printed table':'Table');
   label.append(kind);
   if(!scan){
     const count=[...table.tBodies].reduce((n,b)=>n+b.rows.length,0);
     const value=document.createElement('span');value.className='reading-table-count';
     value.textContent=he?(count===1?'שורה אחת':count+' שורות'):count+(count===1?' row':' rows');
-    label.append(value);
+    label.append(' ',value);
+  }else{
+    const note=wrap.querySelector('figcaption');
+    if(note&&note!==subject)note.dataset.tableHeadingCopy='';
   }
-  const titleOf=node=>{
-    if(!node)return '';
-    const clone=node.cloneNode(true);
-    clone.querySelectorAll('[data-reader-metadata],.exam-count,.pg,button,.sr-only').forEach(n=>n.remove());
-    return tableText(clone);
-  };
-  const bare=/^(?:Table|טבלה)\s*\d+(?:[.–-]\d+[A-Za-z]?)?(?:[\s,().–-]|continued|cont|p{1,2}\.?\s*\d+)*$/iu;
-  if(scan&&caption===table.alt+table.alt)caption=table.alt;
-  const prev=titleOf(above);
-  if(scan&&bare.test(caption)&&prev.toLowerCase().startsWith(caption.toLowerCase())&&isTableHeading(prev))caption=prev;
-  if(!caption||bare.test(caption)){
-    const field=scan?'':[...table.tHead?.rows[0]?.cells||[]].map(titleOf).filter(Boolean).slice(0,2).join(' · ');
-    const section=titleOf([...reader.copy.querySelectorAll('h2,h3,h4,h5,h6')].findLast(h=>h.compareDocumentPosition(table)&Node.DOCUMENT_POSITION_FOLLOWING));
-    caption=[caption,field||section||notebookTitle(record.chapter)].filter(Boolean).join(' · ');
-  }
-  subject.textContent=caption;subject.dir='auto';
-  summary.append(label,subject);
+  if(source){
+    // Only the generated label is reader metadata. Highlighted caption
+    // text must remain in the same source index as ordinary paragraphs.
+    delete summary.dataset.readerMetadata;
+    label.dataset.readerMetadata='table';
+    source.classList.remove('caption-in-image');
+    for(const child of source.querySelectorAll('.caption-in-image'))child.classList.remove('caption-in-image');
+  }else subject.textContent=caption;
+  subject.dir='auto';
+  label.append(' ');summary.append(label,subject);
   wrap.classList.add('reading-table-frame');
   wrap.dir=summary.dir;
-  if(above?.matches('p,.book-caption')&&(boldCaption||isTableHeading(prev))&&prev===caption&&!above.querySelector('a[href],button,img,svg,[data-mark-key]')){
-    // The original caption keeps its units and anchor for search and Notebook.
-    above.dataset.tableHeadingCopy='';
-  }
-  if(scan){
-    const note=wrap.querySelector('figcaption');
-    if(note&&!note.querySelector('button,[data-mark-key]')){
-      // A printed caption can repeat the link just above it. Preserve its
-      // anchor and any unique destinations, including links in the notes.
-      const links=[...note.querySelectorAll('a[href]:not(.pg)')];
-      const previous=new Set([...above?.querySelectorAll('a[href]')||[]].map(a=>a.href));
-      const title=titleOf(note);
-      if((title===caption||title===table.alt||title===caption.replace(/\s*\(p\.\s*\d+\)$/i,''))&&
-         links.every(link=>previous.has(link.href)))note.dataset.tableHeadingCopy='';
-    }
-  }
   const full=bar.querySelector('.open-table')||document.createElement('button');
   if(scan){
     full.type='button';full.className='open-printed-table';full.onclick=()=>openZoom(table);bar.prepend(full);
@@ -331,23 +394,22 @@ function readingTableFrame(table,wrap,bar,caption,above,record,scan,he,boldCapti
   full.dir=summary.dir;full.lang=summary.lang;
   full.textContent=he?'מסך מלא':'Full screen';
   full.setAttribute('aria-label',full.textContent+' · '+caption);
-  tableHeadings.get(table).caption=caption;
   table.before(bar,fold);fold.append(table);
   if(scan)for(const foot of wrap.querySelectorAll(':scope > .book-table-footnote'))fold.append(foot);
 }
 // A paragraph describing a table stays in the text, even if it begins with the table number.
 function isTableHeading(text){
-  return /^(?:table|טבלה)\s+\d+(?:[.\u2013-]\d+)?[a-z]?\s*(?:[:\u2014]\s*\S|[.\u2013-]\s+\S|$)/iu.test(text);
+  return /^(?:table|טבלה)\s+\d+(?:[.\u2013-]\d+)?[a-z]?\s*(?:[:\u2014\u25a0.]\s*\S|[.\u2013-]\s+\S|$)/iu.test(text);
 }
 function addTableControls(table,root,chapter,route,title,kind,counts,ordinal){
   if(tableRecords.has(table))return;
   const scan=kind==='scan';
   const wrap=table.parentElement;
-  const above=wrap.matches('.table-wrap,figure,.mcq-lab-scroll')?wrap.previousElementSibling:table.previousElementSibling;
-  const boldCaption=above?.matches('p')&&tableText(above.firstElementChild)===tableText(above)&&above.firstElementChild?.matches('strong');
-  const caption=tableText(scan?table.closest('figure')?.querySelector('figcaption'):table.caption)
-    ||tableText(boldCaption||above?.matches('.book-caption,h2,h3,h4,h5,h6,caption,figcaption')||isTableHeading(tableText(above))?above:null)
-    ||tableText(wrap.closest('.study-numbers')?.querySelector(':scope > summary'));
+  const reading=root===reader.copy&&reader.readingPage;
+  const above=wrap.matches('.table-wrap,figure,.mcq-lab-scroll')?neighbor(wrap,'previousElementSibling'):table.previousElementSibling;
+  const resolved=reading?tableTitle(table,wrap,scan,above,chapter):null;
+  const caption=resolved?.caption||tableText(table.caption)||
+    (above?.matches('.book-caption,h2,h3,h4,h5,h6,caption,figcaption,p:has(>strong:only-child)')||isTableHeading(tableText(above))?titleOf(above):'');
   const he=chapter==='law'||table.closest('[lang]')?.lang==='he';
   const fallback=scan?table.alt:(he?'טבלה':'Table')+' '+(counts.size+1);
   const privateTable=table.closest('.private-study-note,.private-note,.private-table-scroll')||route.q?.startsWith('pq-');
@@ -366,29 +428,9 @@ function addTableControls(table,root,chapter,route,title,kind,counts,ordinal){
   counts.set(hash,(counts.get(hash)||0)+1);
    const record={kind:'table',chapter,route:new URLSearchParams(route).toString(),tableId:key,title:privateTable?fallback:(title||caption||fallback)};
    tableRecords.set(table,record);
-   const nearest=()=>{
-     const headings=[...root.querySelectorAll('h2,h3,h4,h5,h6')];
-     return headings.findLast(h=>h.compareDocumentPosition(table)&Node.DOCUMENT_POSITION_FOLLOWING);
-   };
-   let nearbyCaption;
-   for(let node=above,steps=0;node&&steps<4&&!node.matches('h1,h2,h3,h4,h5,h6,table,.table-wrap');node=node.previousElementSibling,steps++){
-     if(node.matches('.book-caption,figcaption')||isTableHeading(tableText(node))){
-       nearbyCaption=node;break;
-     }
-   }
-     const namedCaption=table.caption||nearbyCaption||(boldCaption?above:null);
-     const captionSource=namedCaption||
-      wrap.closest('.study-numbers')?.querySelector(':scope > summary')||
-      (above?.matches('h2,h3,h4,h5,h6,caption')?above:nearest());
-   const plainCaption=captionSource?.cloneNode(true);
-   plainCaption?.querySelectorAll('[data-reader-metadata],.exam-count,.reading-abbr-first').forEach(node=>node.remove());
-    const captionText=captionSource?.querySelector('.reading-fold-label')?.textContent||tableText(plainCaption);
-    const firstColumn=tableText(table.tHead?.rows[0]?.cells[0]);
-    const comparison=chapter==='59'&&firstColumn==='Subtype'?'Dementia subtype comparison':chapter==='59'&&firstColumn==='Biomarker framework'?'Alzheimer disease biomarker frameworks':'';
-    const context=readingChapterId(chapter)?notebookTitle(chapter):'';
-   const suppliedTitle=title&&tableDisplayTitle(record);
-     tableHeadings.set(table,{chapter:context,caption:privateTable?fallback:scan?caption||fallback:
-       (namedCaption&&captionText)||suppliedTitle||comparison||captionText||caption||fallback});
+   const context=readingChapterId(chapter)?notebookTitle(chapter):'';
+   const displayCaption=reading?caption:tableDisplayTitle(record);
+   tableHeadings.set(table,{chapter:context,caption:displayCaption});
     if(!scan&&wrap.closest('.study-numbers')){
       table.classList.add('key-number-cards');
       const headings=[...table.tHead?.rows[0]?.cells||[]];
@@ -400,7 +442,6 @@ function addTableControls(table,root,chapter,route,title,kind,counts,ordinal){
    if(!scan&&!table.querySelector('th[scope=rowgroup]'))phoneTableRows(table,Boolean(route.concept)||chapter==='16'&&table.tHead?.rows[0]?.cells[1]?.textContent.trim()==='Representative NH problems');
    const bar=document.createElement('div');
    bar.className='table-actions';bar.dataset.readerMetadata='table';
-   const displayCaption=tableHeadings.get(table).caption;
    if(wrap.matches('.table-wrap[role="region"]')){
      const position=(he?'\u05d8\u05d1\u05dc\u05d4 ':'Table ')+ordinal;
      wrap.setAttribute('aria-label',displayCaption===position?position:position+' \u00b7 '+displayCaption);
@@ -419,8 +460,8 @@ function addTableControls(table,root,chapter,route,title,kind,counts,ordinal){
      bar.append(open);
    }
    bar.append(tableBookmarkButton(record,he));
-  if(root===reader.copy&&reader.readingPage){
-    readingTableFrame(table,wrap,bar,displayCaption,above,record,scan,he,boldCaption);
+  if(reading){
+    readingTableFrame(table,wrap,bar,displayCaption,resolved.source,record,scan,he);
   }else if(!scan&&!root.matches('#copy')&&!wrap.matches('.mcq-lab-scroll,.private-table-scroll')){
     const scroll=document.createElement('div');scroll.className='table-content-scroll';
     table.before(bar,scroll);scroll.append(table);
