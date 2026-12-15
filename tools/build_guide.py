@@ -103,8 +103,8 @@ def prepare(page, url):
 
     # A different daily draw may overlap a single topic.
     for _ in range(6):
-        go('?stats=1')
-        page.locator('#weak-spots .topic-performance-row').first.wait_for()
+        go('?stats=1#weak-spots')
+        page.locator('#questions .directory-weak .topic-performance-row').first.wait_for()
         extra = page.evaluate("""async () => {
           const {rows,topics}=await HazzardStats.weakSpots();
           if(rows.length===5)return null;
@@ -116,7 +116,7 @@ def prepare(page, url):
             break
         go('?chapter=bank&q='+extra)
         answer(True)
-    assert page.locator('#weak-spots .topic-performance-row').count()==5
+    assert page.locator('#questions .directory-weak .topic-performance-row').count()==5
     for chapter in ('50','43','59','46'):
         go('?chapter='+chapter+'s&focus=full')
         page.locator('#copy h1').first.wait_for()
@@ -150,15 +150,13 @@ def steps(page, url):
            292, [control('.practice-today [data-review-link]')])
 
     control('#openStatistics').click()
-    control('#weak-spots .topic-performance-row').wait_for()
-    control('#questions > summary').click()
     control('#questions .directory-question').wait_for()
     only = control('#questions [data-filter-unanswered]')
     only.click()
     page.locator('.directory-start:visible').wait_for()
     assert only.get_attribute('aria-pressed')=='true'
     yield ('Find questions you haven’t answered',
-           'In Practice, tap Questions & progress, then All questions. Choose past exams, practice questions or both. You can narrow the list by topic, track or exam sitting. Tap Not answered yet, then Start questions.',
+           'In Practice, tap Questions & progress. The question list is open under your score. Choose past exams, practice questions or both. You can narrow the list by topic, track or exam sitting. Tap Not answered yet, then Start questions.',
            HEIGHT, [only, control('.directory-start')])
 
     go('?chapter=bank&q=mcq-6a7579842d9fd2be047cd3ef')
@@ -169,7 +167,7 @@ def steps(page, url):
            546, [cross])
 
     yield ('Save a question',
-           'Tap Save above a question. To find it again, open Practice, tap Questions & progress, then Saved questions. Tap Saved on the question to remove it from the list.',
+           'Tap Save above a question. To find it again, open Practice, tap Questions & progress, then tap Saved above the list. Tap Saved on the question to remove it from the list.',
            (70,8), [(control('#mcqViewport [data-review-later]'),'left')])
     control('#mcqViewport [data-review-later]').click()
     page.locator('#mcqViewport [data-review-later][aria-pressed=true]').wait_for()
@@ -194,18 +192,21 @@ def steps(page, url):
            'This score is for the set you just finished. Tap Review mistakes to try again. A correct answer clears the mistake and keeps your original score. Tap Next questions for a new set.',
            306, [(review,'below')])
 
-    go('?stats=1')
-    page.locator('#weak-spots .topic-performance-row').first.wait_for()
-    assert page.locator('#weak-spots .topic-performance-row').count()==5
-    assert not page.locator('#weak-spots .all-topics').evaluate('e=>e.parentElement.open')
+    go('?stats=1#weak-spots')
+    page.locator('#questions .directory-weak .topic-performance-row').first.wait_for()
+    assert page.locator('#questions .directory-weak .topic-performance-row').count()==5
+    assert not page.locator('#questions .directory-weak .all-topics').evaluate('e=>e.parentElement.open')
+    weak=control('#questions [data-filter-list=weak]')
+    assert weak.get_attribute('aria-pressed')=='true'
     yield ('Practise your weak spots',
-           'Open Questions & progress in Practice. Weak spots shows up to five topics where mistakes could cost you the most marks. Tap a topic to retry its questions or tap Practice a mix of these.',
-           HEIGHT, [control('#weak-spots [data-weak-drill]')])
+           'In Questions & progress, tap Weak spots. It shows up to five topics where mistakes could cost you the most marks. Tap a topic to retry its questions, or tap Start questions to retry them all. All topics shows the full list.',
+           HEIGHT, [weak, control('#questions .directory-weak .topic-performance-row')])
 
+    go('?stats=1')
     centre(control('#stats-overview'))
     yield ('Read your progress',
-           'Tap All topics for the full list. Scroll down to see the same ring as on Home. It shows your first-try score after ten past-exam questions. The bars show how many questions you’ve answered in each group.',
-           (49,435), [control('#weak-spots .all-topics')])
+           'Your score is at the top of Questions & progress, the same ring as on Home. It shows your first-try score after ten past-exam questions. The bars show how many questions you’ve answered in each group.',
+           (49,435), [control('#stats-overview .home-ring')])
 
     go('?tab=flashcards&order=due')
     page.locator('#flashcardReveal:visible,#flashcardCompletion:visible').first.wait_for()

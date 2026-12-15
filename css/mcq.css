@@ -221,8 +221,6 @@ body.statistics-open #readerViewport #statsViewport{padding-top:48px}
 .nb-short-context { color:var(--muted); font-weight:400; }
 
 /* Saved-question list inside the bank. */
-.mcq-saved-actions { margin:calc(8px * var(--fs,1)) 0 calc(12px * var(--fs,1)); }
-.mcq-saved-actions button { min-height:calc(44px * var(--fs,1)); width:100%; padding:calc(8px * var(--fs,1)) calc(14px * var(--fs,1)); border:1px solid var(--accent); border-radius:calc(8px * var(--fs,1)); background:var(--action-fill,var(--accent)); color:var(--on-accent); font:600 var(--type-control)/1.3 var(--ui); }
 
 /* Mock builder keeps Start paper visible above the bottom tabs at Large text. */
 #mcqViewport .mcq-page.mock-builder { padding-top:calc(10px * var(--fs,1)); padding-bottom:0; }
