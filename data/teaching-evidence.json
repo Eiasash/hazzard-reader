@@ -330,12 +330,6 @@
       "sha256": "b56a3329a04cfdfdfe0e235d59108618afac74e45dab381d0a9c21e0328be9bd",
       "source": "Hazzard 8e"
     },
-    "question/mcq-911d970243b87dbe2fe1c675/option/0@38bf1493eef6cce33a844c7bbd90a32e571d28bf650dacff7b5a871e5a328aba": {
-      "firstSix": "TABLE 16-6 SCREENING HEALTH MAINTENANCE AND",
-      "locator": "p. 232",
-      "sha256": "9e2a1b52ed5297c23846f1857996ae3906a5f65a86f25123d192f0dd633a4f64",
-      "source": "Hazzard 8e"
-    },
     "question/mcq-92095288eae48f2eb7420b46/trap@72e7d638309d9de2a5cb4e7c0a65d04d5fea0d0957775ceb772a7e9e584b2723": {
       "firstSix": "For this reason stable eschar on",
       "locator": "p. 696",
@@ -1416,12 +1410,6 @@
       "sha256": "2d1a924062f06c9a3185b47a055f0defa5e4f30c0d52dcf9da7884359312b8e2",
       "source": "Hazzard 8e"
     },
-    "question/mcq-2e93d7899b1c2036b45aa3c5/option/3@8ed509b9f2f1e6dc30e8c842d501cf388049b9ce603242f89d1c1ddef5d99af2": {
-      "firstSix": "Multicomponent interventions including lifestyle and behavioral",
-      "locator": "p. 699",
-      "sha256": "0ba4a30d3e692fd320b5152b684718d0dd536af939483e574de9c848ae7a0204",
-      "source": "Hazzard 8e"
-    },
     "question/mcq-2e93d7899b1c2036b45aa3c5/option/3@d87e9820851fa5dba06f743d6d29b836785c0c150b071f9cfe8d5192e8e9cf5d": {
       "firstSix": "In several studies behavioral therapies are",
       "locator": "p. 709",
@@ -2464,12 +2452,6 @@
       "firstSix": "The upcoming TAME Targeting Aging by",
       "locator": "p. 60",
       "sha256": "35510134a1e057b92a907bf0544765071d89d8adfea401c06400d9744df640d4",
-      "source": "Hazzard 8e"
-    },
-    "question/mcq-c937e68bd7bfe9a1b0f3123b/option/0@d6e38b265780b6d3cf9a3d7eeb1dbcc3b3d684d6bd061680a711a96f0155b86e": {
-      "firstSix": "Clinical practice guidelines do not recommend",
-      "locator": "p. 707",
-      "sha256": "1c60a3ddcc13e04951512e6d4c71165b05357143ba033bc047ec1fa0ecb142cc",
       "source": "Hazzard 8e"
     },
     "question/mcq-cd1e5b9e55753699940d9d75/key-note@3237bb1858df72c5320ee408b09f22e7dd41930c313b848c4d1888cf3bf94dd3": {
@@ -5177,12 +5159,6 @@
       "sha256": "1903b4d988bd328d03a61b351571c4ed7bb79168a03321457f8e7025e20dee48",
       "source": "law/חוק החולה הנוטה למות, תשס_ו-2005.pdf"
     },
-    "question/mcq-b7b4437f160aeffe8eae6e91/option/3@23f78b7501b52cd92a723662edacfbafac80258b9bd8b86feb4ac25e7d71fe01": {
-      "firstSix": "Evidence is insufficient to systematically recommend",
-      "locator": "p. 1094",
-      "sha256": "d8aa4566a1f1db96b03aa5834bff25d5165d2c0b2b70eeeb312430a32f31d442",
-      "source": "Harrison 22e"
-    },
     "question/mcq-ba5241d69195f70c81883436/opening@ab275bb070313f76d0aeceba016f9e0a682143725e5fd98de1cd66686954dd88": {
       "firstSix": "א16 ב5 סבל משמעותי שנקבע לגביו",
       "locator": "PDF p. 10",
@@ -7322,12 +7298,6 @@
       "firstSix": "TABLE 44-3 EFFECT OF COMMON DRUGS",
       "locator": "p. 658",
       "sha256": "dbe59ee4db5579ee3ea65308d70f45159700bcbe1937c03f4f1af71aefb8fae3",
-      "source": "Hazzard 8e"
-    },
-    "question/mcq-bec9f7bc700b6732cb9a08cd/option/3@d9af1674769868751fe5f5cbefaef2a2afd7a5bc65be1236855ab36e280f5efc": {
-      "firstSix": "generic or Cardura 1 8 mg",
-      "locator": "p. 713",
-      "sha256": "5986b258fa26480086f67a65fc0e747bf069f9958969a585b063c4bcad56ef91",
       "source": "Hazzard 8e"
     },
     "question/mcq-c1702190897fa5c2a444d31c/current-practice@56ba7f03d870302a8e3ab4d609111267d36ec2ba21194976b7df47374663b527": {
