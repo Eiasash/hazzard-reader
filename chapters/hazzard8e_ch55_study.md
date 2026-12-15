@@ -160,7 +160,7 @@ Match the rehabilitation site to medical needs, nursing demands, caregiver suppo
 - **Neurological severity:** Poststroke or neurological injury with FIM below 75 or Barthel below 16/20 requires inpatient rehabilitation.
 - **Specialized needs or non-weight-bearing:** Deficits needing specialized resources or temporary non-weight-bearing mandate inpatient care. Community care applies only if the patient or proxy consents.
 
-Care setting does not appear to affect hip-fracture recovery. However, specialized stroke units and inpatient rehabilitation hospitals improve poststroke survival, function, and discharge home. See Israeli context below for mandatory referral rules and timelines.
+Care setting does not appear to affect hip-fracture recovery. However, specialized stroke units and inpatient rehabilitation hospitals improve poststroke function and discharge home. See Israeli context below for mandatory referral rules and timelines.
 
 > Current practice (not the book): Match poststroke rehabilitation intensity to tolerance using coordinated multidisciplinary inpatient care. In mild-to-moderate stroke, early supported discharge with a rehabilitation team yields comparable outcomes, unlike family-led discharge alone — AHA/ASA adult stroke rehabilitation guideline (Richards et al.), 2026.
 
@@ -278,7 +278,7 @@ Programs typically encourage exercise **3 or more times weekly** to moderate dys
 
 Cardiac rehabilitation combines monitored exercise with risk-factor control. It serves patients after coronary events, revascularization, stable angina, or heart failure. Exercise lowers coagulability and C-reactive protein while boosting fibrinolysis and endothelial vasodilation. Home- and center-based programs match in low-risk patients, and clinician referral boosts adherence.
 
-Heart failure patients need clinical stability and controlled fluid status for **at least 3 to 4 weeks** before starting. Exercise improves muscle vasodilation, lowers sympathetic drive, and raises peak cardiac output without harming left ventricular function. A low ejection fraction does not exclude stable patients.
+Heart failure patients need clinical stability and controlled fluid status for **at least 3 to 4 weeks** before starting. Exercise improves muscle vasodilation, lowers sympathetic drive, and raises peak cardiac output without harming left ventricular function.
 
 Heart failure trials show 15% to 30% higher peak oxygen consumption (VO2), while quality-of-life gains can appear as early as 2 months. Symptoms and ADLs improve by 15% to 50%. Combined mortality and hospitalization drop 28%, and total death drops 29%.
 
@@ -683,7 +683,7 @@ Table 55-5 (p. 828): which cane, walker or wheelchair suits which patient.
 
 <details class="study-self-check" data-check-key="55s:recall-6"><summary>What knee and shoulder range-of-motion thresholds are required for reciprocal stairs and overhead reach, and what are key contraindications to ultrasound, cryotherapy, and TENS?</summary>
 
-<strong>Reciprocal stairs need ≥90° knee flexion; overhead reach 120°–150° shoulder flexion/abduction.</strong> Avoid ultrasound (brain/eyes/gonads/pacemakers/arthroplasties), cryotherapy (ischemia/Raynaud/cold/sensory loss), TENS (pacemakers/defibrillators/sensory-cognitive loss), keeping heat-intolerance pools &lt;32.2°C. (<a href="?chapter=55#p825">p. 825</a>)
+<strong>Reciprocal stairs need ≥90° knee flexion. Overhead reach needs 120°–150° shoulder flexion/abduction.</strong> Avoid ultrasound (brain/eyes/gonads/pacemakers/arthroplasties), cryotherapy (ischemia/Raynaud/cold/sensory loss), and TENS (pacemakers/defibrillators/sensory-cognitive loss). [<a href="?chapter=55#p825">p. 825</a>, <a href="?chapter=55#p826">826</a>]
 
 </details>
 
@@ -701,13 +701,13 @@ Table 55-5 (p. 828): which cane, walker or wheelchair suits which patient.
 
 <details class="study-self-check" data-check-key="55s:recall-9"><summary>Match the clinical scenario to the best walker: unilateral amputee before prosthesis, Parkinson disease with freezing, and pulmonary fibrosis with exertional dyspnea.</summary>
 
-<strong>Amputee (non-weight-bearing): 4-point pick-up; Parkinson: 2-wheeled rolling; dyspnea: 4-wheeled rollator</strong>—2 wheels smooth gait stably, and rollators provide a resting seat (needing hand-brake coordination). (<a href="?chapter=55#p827">p. 827</a>)
+<strong>Amputee (non-weight-bearing): standard pick-up; Parkinson: two-wheeled rolling.</strong> <strong>Dyspnea (cardiopulmonary): 4-wheeled rollator</strong>—rollators provide a resting seat and need hand-brake coordination, while rolling walkers smooth gait. [<a href="?chapter=55#p827">p. 827</a>, <a href="?chapter=55#p828">828</a>]
 
 </details>
 
 <details class="study-self-check" data-check-key="55s:recall-10"><summary>Why are fixed wheelchair footrests discouraged, and which patients may benefit from a power wheelchair versus a scooter?</summary>
 
-<strong>Fixed footrests risk falls</strong> (use removable armrests/footrests); power wheelchairs need safe cognition without arm function (SCI/MS/ALS/multiple amputations), whereas scooters need arm control (cardiopulmonary disease). (<a href="?chapter=55#p827">p. 827</a>)
+<strong>Fixed footrests risk falls</strong> (use removable armrests/footrests). Power wheelchairs need safe cognition without arm function (SCI/MS/ALS/multiple amputations), whereas scooters need arm control (cardiopulmonary disease). [<a href="?chapter=55#p827">p. 827</a>, <a href="?chapter=55#p828">828</a>]
 
 </details>
 
@@ -731,7 +731,7 @@ Table 55-5 (p. 828): which cane, walker or wheelchair suits which patient.
 
 <details class="study-self-check" data-check-key="55s:recall-14"><summary>How do ACA, MCA, and lower-pontine strokes differ clinically, and what defines apraxia?</summary>
 
-<strong>ACA: leg&gt;arm (abulia, incontinence); MCA: face/arm&gt;leg (aphasia/left neglect); lower-pontine: crossed CN VI (Raymond)/VII (Millard-Gubler).</strong> Apraxia impairs learned purposeful movement despite intact strength/sensation/coordination/comprehension. (<a href="?chapter=55#p831">p. 831</a>)
+<strong>ACA: contralateral leg weakness more than shoulder, with abulia and incontinence [<a href="?chapter=62#p958">p. 958</a>].</strong> MCA stem: complete contralateral hemiplegia of face, arm and leg, with aphasia (dominant) or neglect (nondominant) [<a href="?chapter=62#p958">p. 958</a>]. Lower pons: ipsilateral CN VI (Raymond) or CN VII (Millard-Gubler) palsy with contralateral hemiparesis (Stroke Rehabilitation Clinician Handbook; <a href="?chapter=62#ch62-crossed">crossed signs note</a>). Apraxia impairs learned purposeful movement despite intact strength/sensation/coordination/comprehension (Stroke Rehabilitation Clinician Handbook; <a href="?chapter=62#ch62-praxis">praxis note</a>).
 
 </details>
 

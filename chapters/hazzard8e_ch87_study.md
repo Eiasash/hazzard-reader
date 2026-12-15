@@ -104,7 +104,7 @@ Rectal motility and compliance also decline in the oldest age groups. Yet **rect
 
 Causes include diminished sacral parasympathetic outflow from cord ischemia or spinal stenosis. Habitual urge suppression and weak abdominal muscles also contribute. Other outlet-delay factors include rectal dyschezia, sacral cord dysfunction, and pelvic floor descent.
 
-Pelvic floor dyssynergia, though commoner in younger women, can also cause outlet delay. History alone cannot separate rectal dysmotility from dyssynergia, which features four deficits:
+Pelvic floor dyssynergia, though commoner in younger women, can also cause outlet delay. Pelvic floor dyssynergia shows paradoxical anal-canal pressure increases on manometry and these features:
 
 - Paradoxical pelvic-floor contraction
 - Discoordinated abdominal-rectoanal push
@@ -211,7 +211,7 @@ Complications of chronic constipation span three evidence levels. Overflow incon
 | Level 2 | Urinary retention, volvulus, megacolon, diverticular disease |
 | Level 3 | Stercoral perforation, rectal prolapse, reduced quality of life, dementia agitation |
 
-**Overflow fecal incontinence** is passive watery leakage around retained stool. In one study, it explained 52% of long-standing nursing-home incontinence (only 4% referred), while 38% of constipated residents soil. Caregivers often mistake leakage for diarrhea in dementia and give harmful antidiarrheals.
+**Overflow fecal incontinence** is passive watery leakage around retained stool. In one study, it explained 52% of long-standing nursing-home incontinence (only 4% referred), while 38% of constipated residents soil. Patients and caregivers sometimes mistake this passive watery leakage for diarrhea rather than constipation.
 
 Clear the rectum with enemas and lactulose, achieving 94% resolution when adherent. Maintain 2-hourly toileting, bowel charts, and at least 2 weeks of therapy. In another study, daily lactulose and suppositories plus weekly enemas resolved overflow only when complete rectal emptying was sustained over 2 months. Fecal impaction caused 27% of acute United Kingdom (UK) geriatric admissions in one survey.
 
@@ -520,7 +520,7 @@ Table 87-9 (pp. 1373–1374): dose, side effects, onset and mechanism of every l
 
 ![Table 87-9: Medications used in older people with constipation (continued) (p. 1374)](hazzard8e_ch87_table87-9_p1374.webp)
 
-*[sic — Table 87-9 prints 'hyperkalemia' for bisacodyl adverse effects (laxative abuse causes hypokalemia) and lists suppository onset for oral tablets (p. 1373). It calls sorbitol a 'nonabsorbable disaccharide' and files glycerin under 'Stimulant' (p. 1373). Its polyethylene glycol dose and onset are those of a lavage solution (p. 1374).]*
+*[sic — Table 87-9 prints 'hyperkalemia' for bisacodyl adverse effects (laxative abuse causes hypokalemia) and lists suppository onset for oral tablets (p. 1373). It calls sorbitol a 'nonabsorbable disaccharide' and files glycerin under 'Stimulant' (p. 1373). Its polyethylene glycol dose and onset are those of a lavage solution.]* [p. 1373]
 
 <p class="section-sources">Sources: <a href="?chapter=87#p1372">Hazzard p. 1372–1380</a>, <a href="?chapter=87#p1355">p. 1355</a>, <a href="?chapter=87#p1367">p. 1367–1368</a>; <a href="?chapter=87#book-table-87-7">Table 87-7</a>; <a href="?chapter=87#book-table-87-9">Table 87-9</a>; <a href="?chapter=87#book-table-87-10">Table 87-10</a>; <a href="?chapter=87#book-table-87-11">Table 87-11</a>; <a href="?chapter=87#book-figure-87-6">Figure 87-6</a></p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-9ae66d685bd288df1e1dae42,mcq-0b3a1e91eb40ee076419243b,mcq-0b0784b75b4373eb612a632d,mcq-a7ce378a3066d828eaecb394">Asked 4x · 2024, 2023, 2021</a></p>
@@ -539,7 +539,7 @@ Table 87-9 (pp. 1373–1374): dose, side effects, onset and mechanism of every l
 - Table 87-9 mislabels sorbitol alongside lactulose as a 'nonabsorbable disaccharide' and classifies glycerin suppositories under 'Stimulant' laxatives (p. 1373).
 - Table 87-9 lists polyethylene glycol lavage dosing (240–950 mL) and onset (0.5–1 hour) instead of standard daily dosing, and prints 199–250 mL for oil retention enemas (p. 1374).
 - Table 87-7 advises inserting suppositories narrow end first, whereas the text advises blunt end first (p. 1377).
-- Text and Table 87-10 misspell lubiprostone ('Lubioprostone'/'Lubriprostone') and tenapanor ('tenepanor') (p. 1377).
+- Table 87-10 [p. 1375] and text [p. 1377] misspell lubiprostone ('Lubioprostone'/'Lubriprostone') and tenapanor ('tenepanor').
 - Text states pivotal PAMORA trials counted complete spontaneous bowel movements, whereas those trials counted spontaneous bowel movements (p. 1378).
 - Text abbreviates bilateral transcutaneous tibial nerve stimulation as 'TENS' (p. 1378).
 - Figure 87-6 includes milk of magnesia and alvimopan in the treatment algorithm, conflicting with text finding no clear role for magnesium salts in older adults (p. 1379).
@@ -623,19 +623,19 @@ Table 87-9 (pp. 1373–1374): dose, side effects, onset and mechanism of every l
 
 <details class="study-self-check" data-check-key="87s:recall-2"><summary>How does self-reported constipation prevalence change with age, and does weekly stool frequency fall with normal aging?</summary>
 
-<strong>Prevalence rises with age; stool frequency does not fall</strong> (women 26%→34%, men 16%→26%, ≥65→≥84, equalizing >80); straining and hard stools drive complaints (1%–7% ≤2/week). (<a href="?chapter=87#p1354">p. 1354</a>)
+<strong>Constipation prevalence rises in adults ≥65 years [<a href="?chapter=87#p1354">p. 1354</a>].</strong> Community rates reach 26% (women) and 16% (men), rising to 34% and 26% at age 84+ [<a href="?chapter=87#p1354">p. 1354</a>]. Prevalence tends to equalize after age 80 [<a href="?chapter=87#p1355">p. 1355</a>]. Weekly bowel-movement frequency does not change with age, and only 1%–7% report two or fewer bowel movements weekly [<a href="?chapter=87#p1355">p. 1355</a>].
 
 </details>
 
 <details class="study-self-check" data-check-key="87s:recall-3"><summary>Which age-related colonic structural, neural, and hormonal changes predispose older adults to constipation?</summary>
 
-<strong>Left-colonic collagen, reduced inhibitory innervation, and >60 beta-endorphin binding</strong> (with earlier female circular-muscle changes and fewer acetylcholine and nitric oxide neurons) slow propulsion. (<a href="?chapter=87#p1356">p. 1356</a>)
+<strong>Left-colonic collagen increases and inhibitory nerve input to the circular smooth muscle declines with age [<a href="?chapter=87#p1356">pp. 1356–1357</a>].</strong> Individuals over age 60 have higher beta-endorphin binding in the gut wall [<a href="?chapter=87#p1357">p. 1357</a>]. This decline in inhibitory junction potentials occurs earlier in women than in men [<a href="?chapter=87#p1357">p. 1357</a>].
 
 </details>
 
 <details class="study-self-check" data-check-key="87s:recall-4"><summary>How do rectal dysmotility and pelvic floor dyssynergia differ mechanistically in an older adult who strains without leakage?</summary>
 
-<strong>Rectal dysmotility reduces contractions (14% post-impaction) with higher compliance/blunted urge; dyssynergia paradoxically contracts pelvic floor/EAS (<20% relaxation)</strong> via sacral loss vs discoordinated propulsion. (<a href="?chapter=87#p1357">p. 1357</a>)
+<strong>Rectal dysmotility reduces contractions (elicited in only 14% with a history of rectal impaction) with higher compliance and blunted urge, while dyssynergia causes paradoxical contraction or failure to relax the pelvic floor and external anal sphincter [<a href="?chapter=87#p1357">p. 1357</a>].</strong> Anorectal manometry shows &lt;20% relaxation of resting anal sphincter pressure [<a href="?chapter=87#p1358">p. 1358</a>].
 
 </details>
 
@@ -653,7 +653,7 @@ Table 87-9 (pp. 1373–1374): dose, side effects, onset and mechanism of every l
 
 <details class="study-self-check" data-check-key="87s:recall-7"><summary>What is the first bedside examination for watery leakage in dementia, and what if the rectum is empty?</summary>
 
-<strong>Do a digital rectal exam first; if empty, obtain a plain abdominal radiograph</strong> because proximal loading causes overflow (52% nursing-home cases; enemas/lactulose resolve 94%). (<a href="?chapter=87#p1361">p. 1361</a>)
+<strong>Perform a digital rectal exam first to detect rectal impaction [<a href="?chapter=87#p1364">p. 1364</a>].</strong> If the rectum is empty with suspected constipation, obtain a plain abdominal radiograph [<a href="?chapter=87#p1365">p. 1365</a>]. Overflow explained 52% of long-standing nursing-home fecal incontinence [<a href="?chapter=87#p1361">p. 1361</a>]. Adherent enema and lactulose regimens resolved overflow in 94% of residents [<a href="?chapter=87#p1361">p. 1361</a>].
 
 </details>
 
@@ -687,9 +687,9 @@ Table 87-9 (pp. 1373–1374): dose, side effects, onset and mechanism of every l
 
 </details>
 
-<details class="study-self-check" data-check-key="87s:recall-13"><summary>Which laxative has the highest evidence grade in Hazzard, and what signature harms match senna, mineral oil, and bisacodyl?</summary>
+<details class="study-self-check" data-check-key="87s:recall-13"><summary>Which laxative has the highest evidence grade, and what signature harms match senna, mineral oil, and bisacodyl?</summary>
 
-<strong>PEG has Level 1 evidence</strong> (lactulose/psyllium Level 2); senna causes melanosis coli, mineral oil lipoid pneumonia (avoid), and bisacodyl cramps, rectal burning, or hypokalemia. (<a href="?chapter=87#p1372">p. 1372</a>)
+<strong>Polyethylene glycol (PEG) has Level 1 evidence [<a href="?chapter=87#p1372">p. 1372</a>].</strong> Lactulose and psyllium have Level 2 evidence [<a href="?chapter=87#p1372">p. 1372</a>]. Bisacodyl causes abdominal cramps, incontinence, and rectal burning with daily suppository use [<a href="?chapter=87#p1373">p. 1373</a>]. Senna causes melanosis coli, and oral mineral oil risks lipid pneumonia [<a href="?chapter=87#p1374">p. 1374</a>]. Avoid oral mineral oil in older adults because of aspiration risk (American Geriatrics Society Beers Criteria).
 
 </details>
 
@@ -701,7 +701,7 @@ Table 87-9 (pp. 1373–1374): dose, side effects, onset and mechanism of every l
 
 <details class="study-self-check" data-check-key="87s:recall-15"><summary>Which enemas and suppositories are safest or forbidden in older adults, and how is refractory opioid-induced constipation managed?</summary>
 
-<strong>Tap-water enemas and glycerin (then bisacodyl) suppositories are safest; never soapsuds</strong> or CKD phosphate enemas; refractory opioid-induced constipation adds PAMORAs (naldemedine/naloxegol/methylnaltrexone; alvimopan postoperative ileus). (<a href="?chapter=87#p1376">p. 1376</a>)
+<strong>Tap-water enemas are safest for regular use; avoid soapsuds enemas, and avoid regular phosphate enemas in chronic kidney disease (CKD) [<a href="?chapter=87#p1376">p. 1376</a>].</strong> Glycerin is the first-line suppository, followed by bisacodyl [<a href="?chapter=87#p1377">p. 1377</a>]. Refractory opioid-induced constipation adds peripherally acting μ-opioid receptor antagonists (PAMORAs: naldemedine, naloxegol, alvimopan, and methylnaltrexone) [<a href="?chapter=87#p1378">p. 1378</a>].
 
 </details>
 
@@ -824,7 +824,7 @@ Table 87-9 (pp. 1373–1374): dose, side effects, onset and mechanism of every l
 
 <p class="hams-visual-caption" data-grouped-units="" data-reader-metadata="hams-label"><strong>Bulk-fiber contraindication and PEG dosing flow (From Ham's 8e, pp. 204–205)</strong></p>
 <pre data-reader-metadata="hams-visual"><code class="language-flow">Screen for high-dose opioids, dysphagia, major colectomy, suspected rectal mass/obstruction, limited mobility, or inadequate fluid intake?
-yes: Avoid bulk fiber as first-line; prefer low-dose PEG 17 g/day
+yes: Bulk fiber may not be first-line; consider osmotic agents (such as low-dose PEG 17 g/day) when bulking agents or softeners are unsuitable or ineffective
 no: Trial bulk fiber (titrate weekly, drink 30 mL/kg/day, and space 1 h before or 2 h after other medications)</code></pre>
 
 - **Bulk fiber, softeners, and osmotics:** Fiber may impair drug absorption and should be separated **1 hour before or 2 hours after** other medications. Stool softeners are well tolerated without drug interactions, but neither bulking agents nor stool softeners alone are effective for **opioid-induced constipation**. Low-dose **PEG 17 g/day** is well tolerated and more effective than lactulose, whereas **34 g/day** increases bloating, cramping, and flatulence. Use PEG or **magnesium hydroxide** with extreme caution in **heart failure or CKD** due to diarrhea, hypokalemia, and fluid/electrolyte shifts.
