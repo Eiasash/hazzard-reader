@@ -629,7 +629,7 @@ Table 87-9 (pp. 1373–1374): dose, side effects, onset and mechanism of every l
 
 <details class="study-self-check" data-check-key="87s:recall-3"><summary>Which age-related colonic structural, neural, and hormonal changes predispose older adults to constipation?</summary>
 
-<strong>Left-colonic collagen increases and inhibitory enteric neurons (acetylcholine and nitric oxide) decline with age [<a href="?chapter=87#p1356">p. 1356</a>].</strong> Individuals over age 60 have higher beta-endorphin binding in the gut wall, and circular-muscle decline occurs earlier in women [<a href="?chapter=87#p1357">p. 1357</a>].
+<strong>Left-colonic collagen increases and inhibitory nerve input to the circular muscle declines with age [<a href="?chapter=87#p1356">pp. 1356–1357</a>].</strong> Individuals over age 60 have higher beta-endorphin binding in the gut wall, and circular-muscle decline occurs earlier in women [<a href="?chapter=87#p1357">p. 1357</a>].
 
 </details>
 

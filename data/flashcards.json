@@ -209,7 +209,7 @@
     "front": "Under Israel’s geriatric rehabilitation pathway, who makes the hospital recommendation, and who is responsible for providing rehabilitation?",
     "back": "Hospital geriatrics or rehabilitation specialist recommends; health fund provides, after multidisciplinary team consultation and patient and family involvement.",
     "page": null,
-    "anchor": "ch55-il-rehab",
+    "anchor": "law-card-ima-2026-03",
     "questionIds": [
       "mcq-e9726c2e2313e5408517930a",
       "mcq-f7cdd68518d6671b51791c12",
@@ -219,7 +219,8 @@
       "anchor": "hl-u164",
       "label": "Israeli rehabilitation circular 4/2009"
     },
-    "sourceLabel": "חוזר מינהל רפואה · שיקום קשישים בישראל"
+    "sourceLabel": "חוזר מינהל רפואה · שיקום קשישים בישראל",
+    "readChapter": "laws"
   },
   {
     "id": "ch55-fim-assistance",
@@ -240,11 +241,11 @@
     "front": "A stroke survivor understands the instruction and has sufficient strength but cannot demonstrate how to use a familiar object. What should be tested?",
     "back": "Test praxis via imitation or demonstrating learned actions; failure to plan and execute them despite intact strength and comprehension suggests apraxia.",
     "page": 902,
-    "anchor": "ch62-praxis",
+    "anchor": "p902",
     "questionIds": [
       "mcq-de35ec8f8613614fad033467"
     ],
-    "readChapter": "62",
+    "readChapter": "59",
     "sourceLabel": "Stroke Rehabilitation Clinician Handbook & Hazzard"
   },
   {
@@ -595,7 +596,7 @@
     "id": "ch59-hospice-criteria",
     "chapter": "59",
     "front": "What does FAST stage 7c plus a serious complication contribute to hospice assessment in advanced dementia?",
-    "back": "Supports hospice eligibility, though individual prognosis remains uncertain. Stage 7c marks lost ambulation plus serious infection, weight loss, or albumin below 2.5 g/dL.",
+    "back": "Supports hospice eligibility, though individual prognosis remains uncertain. Hospice criteria require FAST stage 7c (unable to walk independently) plus one of six specified complications in the past year.",
     "page": 1048,
     "anchor": "hl-u130",
     "questionIds": [
@@ -671,14 +672,14 @@
     "front": "Tremor is prominent while writing or lifting a spoon, with little tremor in a supported limb at rest. How does this contrast with typical PD (Parkinson disease)?",
     "back": "Essential tremor usually affects posture/action; PD tremor often starts asymmetrically at rest. Mixed patterns occur; propranolol is an established option for limb essential tremor.",
     "page": 940,
-    "anchor": "hl-u759",
+    "anchor": "hl-u22",
     "questionIds": [
       "mcq-c1a3dda929d99ddfdddc6b5c",
       "mcq-a107f1d68006598cfe6fe356",
       "mcq-fe0fe26539d3780822b8f018"
     ],
     "studyReference": {
-      "anchor": "rest-tremor-bradykinesia-and-rigidity",
+      "anchor": "hl-u494",
       "label": "AAN essential tremor guideline"
     },
     "sourceLabel": "Hazzard & Harrison · tremor differentiation"
@@ -3112,7 +3113,7 @@
     "chapter": "43",
     "front": "Why does a patient with diabetic neuropathy watch her feet and lose balance when she looks away?",
     "back": "Loss of position sense makes her depend on vision to judge foot placement; looking away removes that compensation.",
-    "page": 179,
+    "page": 636,
     "anchor": "topic43-sensory",
     "questionIds": [
       "mcq-7a1406b4b7eebfa0139f33f4"
@@ -3606,12 +3607,13 @@
     "chapter": "7",
     "front": "מטופלת מבינה מבקשת לשקול דיאליזה אף שבהנחיות מקדימות סירבה לפעולות פולשניות. מה קובע?",
     "back": "רצונה העכשווי לאחר שיחה על החלופות. הנחיות מקדימות חלות רק במצב עתידי שבו המטופלת אינה כשירה להחליט.",
-    "page": 60,
-    "anchor": "p60",
+    "page": null,
+    "anchor": "law-dying-15",
     "questionIds": [
       "mcq-558754bdd0a7904a5c8cdd50"
     ],
-    "sourceLabel": "חוק החולה הנוטה למות · סעיפים של כשירות והנחיות"
+    "sourceLabel": "חוק החולה הנוטה למות · סעיפים של כשירות והנחיות",
+    "readChapter": "law"
   },
   {
     "id": "ch7-capable-refusal",
@@ -8073,7 +8075,7 @@
     "page": 1601,
     "anchor": "exam-p1601-mcq-1fcd40e8291a57c865060963",
     "front": "A patient has prolonged morning stiffness and struggles to dress. Which pattern favors polymyalgia rheumatica (PMR), and how do 2025 EULAR recommendations guide starting treatment?",
-    "back": "Symmetric shoulder (75%–90%) > hip (50%–70%) pain with preserved strength. Refer and confirm diagnosis before prednisone 15–25 mg/day. NSAIDs are at most an initial option in very mildly affected patients.",
+    "back": "Symmetric shoulder (75%–90%) > hip (50%–70%) pain with preserved strength. Refer and confirm diagnosis before prednisone 15–25 mg/day.",
     "questionIds": [
       "mcq-1fcd40e8291a57c865060963"
     ],
@@ -8301,10 +8303,10 @@
   {
     "id": "ch45-epley-particles",
     "chapter": "45",
-    "page": 673,
+    "page": 676,
     "anchor": "ch45-epley",
     "front": "What do the Dix–Hallpike test and the Epley maneuver accomplish in posterior-canal BPPV, and are post-Epley head restrictions needed?",
-    "back": "Dix–Hallpike triggers torsional-upbeating nystagmus (1–5 s latency, 10–20 s, fatigable); Epley returns otoconia from posterior canal to utricle. Book advises avoiding lying flat for 24 to 48 hours. Current practice advises against postprocedural postural restrictions.",
+    "back": "Dix–Hallpike triggers torsional-upbeating nystagmus (1–5 s latency, 10–20 s, fatigable); Epley returns otoconia from posterior canal to utricle. The older advice was not to lie flat for 24 to 48 hours. Current practice advises against postprocedural postural restrictions.",
     "questionIds": [
       "mcq-0843216d1d80b289ce4c2fe0"
     ],
@@ -8407,7 +8409,7 @@
   {
     "id": "ch78-short-lesion",
     "chapter": "78",
-    "page": 1209,
+    "page": 1212,
     "anchor": "ch78-short-lesion",
     "front": "When does a short focal arterial stenosis in a claudicant justify percutaneous angioplasty?",
     "back": "Only when lifestyle-limiting claudication persists despite an exercise trial; angioplasty has lower morbidity than surgery (rest pain or tissue loss needs urgent evaluation).",
@@ -8733,10 +8735,10 @@
   {
     "id": "ch94-renal-anemia-pneumonia",
     "chapter": "94",
-    "page": 1294,
+    "page": 1480,
     "anchor": "exam-p1480-mcq-5967f5970f29d909cde6fe19",
     "front": "A 92-year-old woman with native aortic stenosis and pneumonia has Hb 8.3 g/dL, normal LDH (275 U/L), ferritin 648 ng/mL, low transferrin, and creatinine 1.9 mg/dL. Why is renal anemia favored over valve hemolysis, and what must be verified before starting an erythropoiesis-stimulating agent (ESA)?",
-    "back": "eGFR <30 favors renal anemia; native valve, normal LDH exclude hemolysis; high ferritin reflects inflammation. Confirm chronic CKD, resolve pneumonia before ESA.",
+    "back": "eGFR below about 35 mL/min favors renal anemia. A native valve and normal LDH argue against hemolysis. High ferritin with low iron reflects inflammation. Confirm chronic CKD, resolve pneumonia before ESA.",
     "questionIds": [
       "mcq-5967f5970f29d909cde6fe19"
     ],
@@ -9032,8 +9034,8 @@
   {
     "id": "ch104-tb-tests",
     "chapter": "104",
-    "page": 1693,
-    "anchor": "p1693",
+    "page": 1675,
+    "anchor": "p1675",
     "front": "A BCG-vaccinated older adult has a positive tuberculin skin test (TST). What can a subsequent IGRA clarify, and what can it NOT answer?",
     "back": "IGRA has slightly higher sensitivity than TST (~75% vs ~70%) with a single draw. It is less affected by prior BCG vaccination, though neither distinguishes latent from active TB; exclude active TB first.",
     "questionIds": [
@@ -9042,7 +9044,6 @@
     "recallKeys": [
       "104s:recall-11"
     ],
-    "readChapter": "105",
     "sourceLabel": "Hazzard & Harrison · latent TB testing"
   },
   {
@@ -11637,7 +11638,7 @@
     "id": "ch55-study-recall-14",
     "chapter": "55",
     "front": "How do ACA, MCA, and lower-pontine strokes differ clinically, and what defines apraxia?",
-    "back": "ACA: leg>arm (abulia, incontinence); MCA: face/arm>leg (aphasia/left neglect); lower-pontine: crossed CN VI (Raymond)/VII (Millard-Gubler). [pp. 958–960] Apraxia impairs learned purposeful movement despite intact strength/sensation/coordination/comprehension (Stroke Rehabilitation Clinician Handbook; praxis note).",
+    "back": "ACA: contralateral leg weakness more than shoulder, with abulia and incontinence [p. 958]. MCA stem: complete contralateral hemiplegia of face, arm and leg, with aphasia (dominant) or neglect (nondominant) [p. 958]. Lower pons: ipsilateral CN VI (Raymond) or CN VII (Millard-Gubler) palsy with contralateral hemiparesis (Stroke Rehabilitation Clinician Handbook; crossed signs note). Apraxia impairs learned purposeful movement despite intact strength/sensation/coordination/comprehension (Stroke Rehabilitation Clinician Handbook; praxis note).",
     "questionIds": [],
     "recallKeys": [
       "55s:recall-14"
@@ -12652,7 +12653,7 @@
     "id": "ch87-study-recall-3",
     "chapter": "87",
     "front": "Which age-related colonic structural, neural, and hormonal changes predispose older adults to constipation?",
-    "back": "Left-colonic collagen increases and inhibitory enteric neurons (acetylcholine and nitric oxide) decline with age [p. 1356]. Individuals over age 60 have higher beta-endorphin binding in the gut wall, and circular-muscle decline occurs earlier in women [p. 1357].",
+    "back": "Left-colonic collagen increases and inhibitory nerve input to the circular muscle declines with age [pp. 1356–1357]. Individuals over age 60 have higher beta-endorphin binding in the gut wall, and circular-muscle decline occurs earlier in women [p. 1357].",
     "questionIds": [],
     "recallKeys": [
       "87s:recall-3"
@@ -13212,7 +13213,7 @@
     "id": "ch51-study-recall-1",
     "chapter": "51",
     "front": "How does the WHO classify DXA T-scores, why is the T-score (not Z-score) used in older adults, and what share of hip fractures occur above the osteoporosis threshold?",
-    "back": "WHO DXA T-score categories: normal >−1, osteopenia below −1 (table prints ≤1 [sic]) to >−2.5, osteoporosis ≤−2.5, and severe osteoporosis ≤−2.5 plus a fragility fracture [p. 760]. Young-adult T-scores expose age-related bone loss, yet >50% of hip fractures occur at T-scores better than −2.5 [p. 759].",
+    "back": "WHO DXA T-score categories: normal >−1, osteopenia ≤−1 (table prints ≤1 [sic]) but >−2.5, osteoporosis ≤−2.5, and severe osteoporosis ≤−2.5 plus a fragility fracture [p. 760]. Young-adult T-scores expose age-related bone loss, yet >50% of hip fractures occur at T-scores better than −2.5 [p. 759].",
     "questionIds": [],
     "recallKeys": [
       "51s:recall-1"
@@ -16553,14 +16554,14 @@
     "id": "ch88-study-recall-10",
     "chapter": "88",
     "front": "What cut-offs define a positive brief CGA screen on G8, GFI, and VES-13, and what did GAP70+ and GAIN prove about acting on CGA results?",
-    "back": "G8 ≤14/17, GFI ≥4/15, VES-13 ≥3/10. Acting on CGA cuts grade 3–5 toxicity (Mohile: 51% vs 71%). GAIN (Li) cut grade ≥3 toxicity (50.5% vs 60.6%; 10.1% drop). [p. 1388, 1389]",
+    "back": "G8 ≤14/17, GFI ≥4/15, VES-13 ≥3/10 [p. 1389]. In Mohile's trial, CGA-guided recommendations gave an absolute 20% reduction in toxicity [p. 1388]. In Li's GAIN trial, a multidisciplinary CGA-guided intervention cut chemotherapy toxicity by 10% [p. 1388].",
     "questionIds": [],
     "recallKeys": [
       "88s:recall-10"
     ],
     "fromRecall": true,
-    "anchor": "p1388",
-    "page": 1388
+    "anchor": "p1389",
+    "page": 1389
   },
   {
     "id": "ch88-study-recall-11",
@@ -19953,7 +19954,7 @@
     "id": "ch89-study-recall-7",
     "chapter": "89",
     "front": "Apart from myelosuppression and nausea, which toxicity does cyclophosphamide cause?",
-    "back": "Cystitis is listed with cyclophosphamide (alongside myelosuppression and nausea/vomiting). Its metabolite acrolein causes chemical cystitis. Excellent hydration must be maintained during cyclophosphamide use. [p. 1404]",
+    "back": "Cystitis is listed with cyclophosphamide (alongside myelosuppression and nausea/vomiting) [p. 1404].",
     "questionIds": [],
     "recallKeys": [
       "89s:recall-7"
@@ -19966,7 +19967,7 @@
     "id": "ch89-study-recall-8",
     "chapter": "89",
     "front": "What are the listed toxicities of trastuzumab, and how is the heart monitored?",
-    "back": "Cardiomyopathy and infusion reactions occur with trastuzumab. The highest incidence of cardiac dysfunction occurs when it is given with an anthracycline. Check ejection fraction before starting and every 3 months. [p. 1404]",
+    "back": "Cardiomyopathy and infusion reactions occur with trastuzumab [p. 1404]. Check ejection fraction before starting and every 3 months (Herceptin prescribing information).",
     "questionIds": [],
     "recallKeys": [
       "89s:recall-8"
@@ -24064,14 +24065,14 @@
     "id": "ch79-study-8",
     "chapter": "79",
     "front": "What is the recommended first step for stage 1 hypertension in a patient without diabetes, and which drug is most commonly recommended if it fails?",
-    "back": "Try 6 months of lifestyle modification for stage 1 hypertension without diabetes [p. 1225]. Focus treatment on lowering systolic blood pressure below 130 mm Hg [p. 1225]. If lifestyle therapy fails, start a thiazide-type diuretic (typically chlorthalidone) at half the usual dose [p. 1225]. Under the AHA/ACC guideline, adults with BP 130–139/80–89 mm Hg start medication if they have CVD, prior stroke, diabetes, CKD, or 10-year PREVENT risk ≥7.5% (Giacona & Vongpatanasin).",
+    "back": "Try 6 months of lifestyle modification for stage 1 hypertension without diabetes [pp. 1224–1225]. Focus treatment on lowering systolic blood pressure below 130 mm Hg [p. 1225]. If lifestyle therapy fails, start a thiazide-type diuretic (typically chlorthalidone) at half the usual dose [p. 1225]. Under the AHA/ACC guideline, adults with BP 130–139/80–89 mm Hg start medication if they have CVD, prior stroke, diabetes, CKD, or 10-year PREVENT risk ≥7.5% (Giacona & Vongpatanasin).",
     "questionIds": [],
     "recallKeys": [
       "79s:8"
     ],
     "fromRecall": true,
-    "anchor": "p1225",
-    "page": 1225
+    "anchor": "p1224",
+    "page": 1224
   },
   {
     "id": "ch79-study-9",
@@ -24935,7 +24936,7 @@
     "id": "ch91-study-15",
     "chapter": "91",
     "front": "What does ECOG performance status miss in older adults with lung cancer, and what did ESOGIA, CALGB, and ASCO 2023 establish?",
-    "back": "ECOG misses cognition, polypharmacy, nutrition, comorbidities, function, social support; CGA preserved OS with less toxicity (ESOGIA ≥70) and predicted toxicity [p. 1433]. ASCO advises GA for all patients over 65 years old with cancer (Dale et al.). Older adults (65+ years old) receiving systemic therapy with GA-identified deficits should receive GA-guided management (GAM).",
+    "back": "ECOG misses cognition, polypharmacy, nutrition, comorbidities, function, social support; CGA preserved OS with less toxicity (ESOGIA ≥70) [p. 1433]. In CALGB, a brief CGA in over 500 patients predicted chemotherapy toxicity better than physician-rated performance status [p. 1433]. ASCO advises GA for all patients over 65 years old with cancer (Dale et al.). Older adults (65+ years old) receiving systemic therapy with GA-identified deficits should receive GA-guided management (GAM).",
     "questionIds": [],
     "recallKeys": [
       "91s:15"
@@ -30552,7 +30553,7 @@
     "id": "ch21-study-15",
     "chapter": "21",
     "front": "Why must clinicians separate subjective loneliness from living alone or raw contact frequency?",
-    "back": "Cohabitation or frequent contact does not prevent subjective loneliness (26.6% of Israelis aged 65+ feel lonely). Support patients in maintaining connections and healthy behaviors [pp. 298–300].",
+    "back": "Living with others does not rule out loneliness: early in the pandemic, 39% of those living with others lacked companionship, versus 50% of those living alone [p. 299]. Support patients in maintaining connections and healthy behaviors [p. 299].",
     "questionIds": [],
     "recallKeys": [
       "21s:15"

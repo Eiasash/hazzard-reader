@@ -467,13 +467,13 @@ Most tumors are infiltrating ductal carcinomas, and 70% to 80% express ER. Stage
 
 <details class="study-self-check" data-check-key="89s:recall-7"><summary>Apart from myelosuppression and nausea, which toxicity does cyclophosphamide cause?</summary>
 
-<strong>Cystitis</strong> is listed with cyclophosphamide (alongside myelosuppression and nausea/vomiting). Its metabolite acrolein causes chemical cystitis. Excellent hydration must be maintained during cyclophosphamide use. [<a href="?chapter=89#p1404">p. 1404</a>]
+<strong>Cystitis</strong> is listed with cyclophosphamide (alongside myelosuppression and nausea/vomiting) [<a href="?chapter=89#p1404">p. 1404</a>].
 
 </details>
 
 <details class="study-self-check" data-check-key="89s:recall-8"><summary>What are the listed toxicities of trastuzumab, and how is the heart monitored?</summary>
 
-<strong>Cardiomyopathy and infusion reactions</strong> occur with trastuzumab. The highest incidence of cardiac dysfunction occurs when it is given with an anthracycline. Check ejection fraction before starting and every 3 months. [<a href="?chapter=89#p1404">p. 1404</a>]
+<strong>Cardiomyopathy and infusion reactions</strong> occur with trastuzumab [<a href="?chapter=89#p1404">p. 1404</a>]. Check ejection fraction before starting and every 3 months (Herceptin prescribing information).
 
 </details>
 

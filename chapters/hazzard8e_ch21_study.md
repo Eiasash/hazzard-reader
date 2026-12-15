@@ -430,7 +430,7 @@ No past-exam questions are currently linked to this chapter.
 
 <details class="study-self-check" data-check-key="21s:15"><summary>Why must clinicians separate subjective loneliness from living alone or raw contact frequency?</summary>
 
-<strong>Cohabitation or frequent contact does not prevent subjective loneliness</strong> (26.6% of Israelis aged 65+ feel lonely). Support patients in maintaining connections and healthy behaviors [<a href="?chapter=21#p299">pp. 298–300</a>].
+<strong>Living with others does not rule out loneliness</strong>: early in the pandemic, 39% of those living with others lacked companionship, versus 50% of those living alone [<a href="?chapter=21#p299">p. 299</a>]. Support patients in maintaining connections and healthy behaviors [<a href="?chapter=21#p299">p. 299</a>].
 
 </details>
 
