@@ -19,7 +19,7 @@ The surface ECG records depolarization and repolarization only from **working at
 | **Normal axis** | **−30° to +100°** | Normal adult myocardium |
 | **Left axis deviation (LAD)** | More negative than **–30°** | **Left anterior fascicular block (axis < –45°; likely most common cause of marked LAD in adults)**, LVH, inferior MI, normal variant |
 | **Right axis deviation (RAD)** | More positive than **+90° to +100°** | RV overload (acute/chronic), lateral MI, **left/right arm lead reversal**, dextrocardia, left pneumothorax, **left posterior fascicular block (> +110° to +120°; very rare isolated)**, normal variant in youth |
-| **Extreme axis deviation** | **–90° to 180°** | Severe RVH, ventricular rhythms, lead misplacement |
+| **Extreme axis deviation** | **−90° to ±180°** | — |
 
 <div class="mistake-trap"><p><strong>Exam trap:</strong> The <strong>P wave represents atrial depolarization</strong>—not repolarization—and ventricular depolarization sweeps <strong>endocardium to epicardium</strong> (the opposite of repolarization), while the <strong>left</strong> (not right) bundle branch splits into anterior and posterior fascicles (pp. 1868, 1870).</p></div>
 

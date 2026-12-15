@@ -6885,7 +6885,7 @@
     "id": "ch26-urgent-poa",
     "chapter": "26",
     "front": "ניקוז דימום תת־דוראלי נחוץ בדחיפות. מה בודקים לפני שחתימת אשת המטופל תספיק?",
-    "back": "בודקים יכולת הסכמה עצמית, סמכות רפואית לאישה במסמך והתקיימות תנאיו. בחריג דחוף מתועד מקבלים הסכמתה לפני אישור רשמי ומפעילים במקביל (§14ב(ה)).",
+    "back": "בודקים יכולת הסכמה עצמית, סמכות רפואית לאישה במסמך והתקיימות תנאיו. במסלול נפרד, אם ייפוי הכוח הופקד והפעלתו טרם אושרה, אפשר לאשר את האישה הנקובה בו כמקבלת החלטות זמנית לפי סעיף 14ב(ה) לחוק זכויות החולה ובכפוף לסעיף 14א.",
     "page": 2,
     "anchor": "ch26-urgent-poa",
     "questionIds": [
@@ -10436,8 +10436,8 @@
   {
     "id": "ch93-study-15",
     "chapter": "93",
-    "front": "When is active surveillance appropriate for BCC, and when is palliative surgery justified near the end of life?",
-    "back": "Use surveillance for asymptomatic low-risk BCC in limited life expectancy; perform palliative surgery for painful, bleeding, or malodorous lesions to preserve quality of life.",
+    "front": "When can active nonintervention or palliative surgery be appropriate for skin cancer near the end of life?",
+    "back": "Consider active nonintervention for asymptomatic skin cancers that are not high risk. Consider palliative surgery when pain, bleeding or odor substantially impairs quality of life.",
     "questionIds": [
       "mcq-e286fc4113925af373df4712",
       "mcq-c726a11761cf151c7d6514dd",
@@ -10909,7 +10909,7 @@
     "id": "ch44-study-recall-3",
     "chapter": "44",
     "front": "How can OSA present atypically in older adults, what exam cut-offs predict SDB, and why does a negative home sleep apnea test not rule out OSA?",
-    "back": "Nocturia, insomnia, confusion, headaches; neck >43 cm (men)/>41 cm (women), Friedman III–IV; negative HSAT doesn't measure sleep directly, so confirm via polysomnography. (p. 646)",
+    "back": "Nocturia, insomnia, confusion, headaches; neck >43 cm (men)/>41 cm (women), Friedman III–IV; negative HSAT doesn't measure sleep directly, so confirm via polysomnography. [pp. 646–649]",
     "questionIds": [],
     "recallKeys": [
       "44s:recall-3"
@@ -12978,7 +12978,7 @@
     "id": "ch99-study-recall-13",
     "chapter": "99",
     "front": "How does the ADA 2026 insulin simplification algorithm handle morning basal insulin, premixed insulin, and prandial doses ≤10 units versus above 10 units?",
-    "back": "Morning basal (90–150 mg/dL), premixed to 70% TDD; stop prandial ≤10 U (noninsulin; metformin if eGFR ≥45), halve/taper >10 U, avoid bedtime, preventing hypoglycemia. (p. 1581)",
+    "back": "Long-acting analogs can provide once-daily basal insulin [p. 1581]. ADA Figure 13.3 guides simplification in older adults. Move basal insulin to the morning, aiming for fasting glucose of 90–150 mg/dL as appropriate. Use 70% of the total premixed dose as morning basal insulin. Stop prandial doses of 10 units or less and halve higher doses. Taper prandial insulin as noninsulin therapy increases. Consider metformin if eGFR is at least 45 mL/min/1.73 m². Avoid rapid- or short-acting insulin at bedtime.",
     "questionIds": [],
     "recallKeys": [
       "99s:recall-13"
@@ -15566,7 +15566,7 @@
     "id": "ch65-study-recall-9",
     "chapter": "65",
     "front": "What is the typical initial ECT (electroconvulsive therapy) course (frequency and duration), and what happens to short-term memory loss?",
-    "back": "Course: 3–6/week for 2–4 weeks (current: 2–3/week, 6–12 total); short-term memory loss almost always resolves within weeks, though autobiographical gaps sometimes persist. (p. 1014)",
+    "back": "A typical initial course includes 3–6 treatments per week for 2–4 weeks [p. 1014]. Short-term memory loss almost always resolves within weeks [p. 1014]. Current practice (APA) uses 2–3 treatments per week. A course often totals 6–12 treatments. Some people experience longer-lasting gaps in autobiographical memory (APA).",
     "questionIds": [],
     "recallKeys": [
       "65s:recall-9"
@@ -17990,7 +17990,7 @@
     "id": "ch67-study-recall-8",
     "chapter": "67",
     "front": "What five behaviors does PAINAD score, and how do percutaneous feeding tubes affect outcomes in advanced dementia (plus how does Israeli law compare)?",
-    "back": "Breathing, negative vocalization, facial expression, body language, consolability; tubes add ulcers without survival benefit; Israeli law prefers oral feeding, barring acute or final-stage PEG. (p. 1048)",
+    "back": "Breathing, negative vocalization, facial expression, body language, consolability (PAINAD indicators, Horgas and Miller, AJN); tubes add ulcers without survival benefit; Israeli law prefers oral feeding, barring acute or final-stage PEG. [p. 1048]",
     "questionIds": [],
     "recallKeys": [
       "67s:recall-8"
@@ -18939,14 +18939,14 @@
     "id": "ch8-study-12",
     "chapter": "8",
     "front": "How is the physical frailty phenotype scored, and what distinguishes Clinical Frailty Scale levels 6, 7, and 9?",
-    "back": "Phenotype (5): 0 robust, 1–2 prefrail, ≥3 frail; CFS 6 needs outside/housekeeping/bathing help; 7 care-dependent, stable; 9 terminal (<6 mo, not severely frail). (p. 125)",
+    "back": "Phenotype (5): 0 robust, 1–2 prefrail, ≥3 frail; CFS 6 needs outside/housekeeping/bathing help; 7 care-dependent, stable; 9 terminal (<6 mo, not severely frail). [pp. 124–125]",
     "questionIds": [],
     "recallKeys": [
       "8s:12"
     ],
     "fromRecall": true,
-    "anchor": "p125",
-    "page": 125
+    "anchor": "p124",
+    "page": 124
   },
   {
     "id": "ch8-study-13",
@@ -19733,14 +19733,14 @@
     "id": "ch74-study-recall-5",
     "chapter": "74",
     "front": "What does the ESC 2023 acute coronary syndrome guideline recommend on access, revascularization, and lipids for older adults?",
-    "back": "Radial access preferred; complete revascularization in STEMI with multivessel disease (culprit only in shock); intravascular imaging should be considered; LDL-C <1.4 mmol/L (55 mg/dL) with ≥50% fall, adding ezetimibe then a PCSK9 inhibitor; routine balloon pump not recommended in shock; shorter DAPT or clopidogrel de-escalation cuts bleeding. (ESC 2023; p. 1145)",
+    "back": "Radial access preferred; complete revascularization in STEMI with multivessel disease (culprit only in shock); intravascular imaging should be considered; LDL-C <1.4 mmol/L (55 mg/dL) with ≥50% fall, adding ezetimibe then a PCSK9 inhibitor; routine balloon pump not recommended in shock; shorter DAPT or clopidogrel de-escalation cuts bleeding. [pp. 1146–1147] (ESC 2023)",
     "questionIds": [],
     "recallKeys": [
       "74s:recall-5"
     ],
     "fromRecall": true,
-    "anchor": "p1145",
-    "page": 1145
+    "anchor": "p1146",
+    "page": 1146
   },
   {
     "id": "ch74-study-recall-6",
@@ -24910,7 +24910,7 @@
     "id": "ch91-study-13",
     "chapter": "91",
     "front": "When can carboplatin replace cisplatin in SCLC, what guides PCI in older adults, and how is relapsed SCLC treated?",
-    "back": "Substitute carboplatin if cisplatin-intolerant; LS-SCLC PCI (+5.4% 3y OS) risks MCI neurotoxicity; relapse >3 mo reuses platinum; after platinum failure tarlatamab beat chemotherapy (DeLLphi-304: 13.6 vs 8.3 mo). (p. 1431)",
+    "back": "Substitute carboplatin if cisplatin is poorly tolerated [p. 1431]. For limited-stage disease, weigh the 5.4% gain in 3-year survival with PCI against cognitive toxicity [p. 1432]. Consider platinum again for relapse more than 3 months after chemotherapy [p. 1432]. Current practice (NEJM 2025). After platinum progression, tarlatamab improved survival over chemotherapy in DeLLphi-304. Median survival was 13.6 versus 8.3 months.",
     "questionIds": [],
     "recallKeys": [
       "91s:13"

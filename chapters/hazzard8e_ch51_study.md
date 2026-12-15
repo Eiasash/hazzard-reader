@@ -339,7 +339,7 @@ Romosozumab (210 mg SC monthly for 12 doses) blocks sclerostin to increase forma
 | Alendronate 70 mg oral weekly | ~50% hip and vertebral | Esophageal irritation, avoid below eGFR 35 mL/min |
 | Risedronate 35 mg weekly or 150 mg monthly | 41–49% vertebral, 36% nonvertebral | Approved for glucocorticoid osteoporosis |
 | Ibandronate 150 mg monthly or 3 mg IV q3mo | ~50% vertebral | No proven hip or nonvertebral reduction; gastrointestinal upset |
-| Zoledronic acid 5 mg IV yearly | 70% vertebral, 41% hip | Post-infusion flu-like reaction, avoid below eGFR 35 mL/min |
+| Zoledronic acid 5 mg IV yearly | Vertebral fractures reduced by 70%. Hip fractures reduced by 41%. | A flu-like reaction can follow infusion. Contraindicated at creatinine clearance below 35 mL/min or with acute renal impairment<span class="study-source-link"> — Reclast label</span>. |
 | Denosumab 60 mg SC q6mo | 68% vertebral, 40% hip, 20% nonvertebral | Rebound vertebral fractures if stopped: move to another antiresorptive first; hypocalcemia in advanced CKD |
 | Teriparatide 20 mcg SC daily | 65% vertebral, 53% nonvertebral | 2-year limit (3 years in Israel if risk stays high), rat osteosarcoma |
 | Abaloparatide 80 mcg SC daily | 86% vertebral, 43% nonvertebral | 2-year maximum |

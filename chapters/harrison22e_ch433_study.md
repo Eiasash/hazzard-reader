@@ -69,7 +69,7 @@ Use a consistent sequence (mental status → cranial nerves → motor → reflex
 | **4– / 4 / 4+ / 5** | Mild weakness (4) | Movement against mild / moderate / strong resistance |
 | **5 / 5** | Full strength | Full power |
 
-<p data-content-block="how-to-read"><strong>How to read the motor strength grades</strong></p>
+<p id="motor-grades" data-content-block="how-to-read"><strong>How to read the motor strength grades</strong></p>
 
 * **What it is for:** the Medical Research Council grading of muscle strength used in the neurologic and musculoskeletal examination; the pattern of weakness matters as much as the grade.
 * **The grades:** 0 no movement; 1 flicker or trace contraction without movement at the joint; 2 movement with gravity eliminated; 3 movement against gravity but not against resistance; 4 movement against resistance (4− mild, 4 moderate, 4+ strong resistance); 5 full power.

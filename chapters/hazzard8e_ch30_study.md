@@ -41,7 +41,7 @@ Nutrition alone cannot restore muscle or endurance in frail older adults with re
 
 Central adiposity means waist circumference of 89 cm or more in women and 102 cm or more in men. A waist-to-hip ratio (WHR) above 1.0 in men and 0.8 in women also marks central fat. Because BMI cannot separate fat from muscle, sarcopenic obesity (heavy but with relatively little muscle) can go unrecognized, and its disability risk is especially high.
 
-> Current practice (not the book): Standard BMI sets underweight below 18.5 and normal at 18.5–24.9 kg/m². Abdominal obesity means waist over 102 cm (men) or 88 cm (women), or WHR over 1.0 or 0.9 — Harrison's Principles of Internal Medicine 22e, 2025.
+> Current practice (not the book): Standard BMI sets underweight below 18.5 and normal at 18.5–24.9 kg/m². For Europeans and Middle Eastern Arab populations, waist cutoffs are above 94 cm in men and 80 cm in women<span class="study-source-link"> (Harrison 22e, Table 414-2, p. 3188)</span>. The older NCEP ATP III<span class="study-source-link"> (2001)</span> cutoff for men was above 102 cm. For women it was above 88 cm<span class="study-source-link"> (Table 420-1, p. 3253)</span>. WHR above 1.0 in men or 0.9 in women is associated with adverse health outcomes<span class="study-source-link"> (Harrison 22e, p. 3181, 2025)</span>.
 
 **Organ-system conditions caused or worsened by excess weight**
 

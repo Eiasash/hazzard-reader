@@ -201,7 +201,7 @@ Hazzard recommends annual clinical exams with TTE every 2 to 3 years for mild AR
 
 Valve-sparing root replacement (David procedure) is used judiciously in older adults because simple replacement is more predictable. Hazzard does not recommend TAVR for AI.
 
-> Current practice (not the book): Guidelines also trigger surgery at LVEF ≤55% or indexed LVESD >25 mm/m². Echo runs every 3–5 years (mild), 1–2 years (moderate), or 6–12 months (severe).
+> Current practice (not the book): For asymptomatic severe aortic regurgitation (AR), ESC/EACTS recommends surgery at LVEF ≤50%, LVESD >50 mm or indexed LVESD >25 mm/m² (Class I). If surgical risk is low, consider earlier surgery at LVEF ≤55%, indexed LVESD >22 mm/m² or indexed end-systolic volume >45 mL/m² (Class IIb). Repeat echo every 2 years in moderate AR. Follow asymptomatic severe AR yearly, or every 3–6 months near a surgical threshold. ACC/AHA treats LVEF ≤55% as a Class I indication if no other cause explains the dysfunction. With normal LV function, ACC/AHA suggests echo every 3–5 years for mild AR, 1–2 years for moderate AR and 6–12 months for severe AR.
 
 > Current practice (not the book): ESC/EACTS (Class IIb) allows TAVI as an option for symptomatic severe AR in inoperable patients with suitable anatomy. ACC/AHA advises against TAVI as harmful in surgical candidates with isolated severe AR.
 
@@ -211,7 +211,7 @@ Asymptomatic chronic AI with normal LV carries 0.2% sudden death and about 3.5% 
 
 Once LV dysfunction begins, >25% per year develop symptoms, and adults >75 years deteriorate earlier. Without surgery, symptomatic mortality exceeds 10% yearly with angina and 20% yearly with heart failure. Annual mortality reaches 25% in NYHA III–IV versus 6% in NYHA II. Severe LV dysfunction carries ≥10% operative mortality and persistent postoperative dysfunction, favoring earlier referral.
 
-<p class="section-sources">Sources: <a href="?chapter=75#p1153">Hazzard p. 1153–1155</a>, <a href="?chapter=75#p1149">p. 1149</a> (<a href="?chapter=75#book-table-75-4">Table 75-4</a>, <a href="?chapter=75#book-table-75-5">Table 75-5</a>, <a href="?chapter=75#book-table-75-6">Table 75-6</a>); 2025 ESC/EACTS valvular heart disease guideline; 2020 ACC/AHA valvular heart disease guideline.</p>
+<p class="section-sources">Sources: <a href="?chapter=75#p1153">Hazzard p. 1153–1155</a>, <a href="?chapter=75#p1149">p. 1149</a> (<a href="?chapter=75#book-table-75-4">Table 75-4</a>, <a href="?chapter=75#book-table-75-5">Table 75-5</a>, <a href="?chapter=75#book-table-75-6">Table 75-6</a>); 2025 ESC/EACTS valvular heart disease guideline, Figure 5 and section 7.5; 2020 ACC/AHA valvular heart disease guideline, Table 5 and section 4.3.3.</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-8b25bc06ab666f9e2b1a5628,mcq-1ca54bc9605d926030d7d932">Asked 2x · 2024, 2021</a></p>
 
 ## Mitral stenosis
@@ -422,7 +422,7 @@ Thromboembolic risk factors include atrial fibrillation (AF), prior thromboembol
 | Mechanical mitral | 2.5–3.5 | Aspirin 75–325 mg lifelong. | ESC/EACTS targets INR 3.0 (2.5–3.5) without risk factors or 3.5 (3.0–4.0) with pro-thrombotic factors, without routine aspirin. ACC/AHA targets INR 3.0 |
 | Bioprosthesis | 2.0–3.0 (for 3 mo) | Aspirin 75–100 mg daily. | ESC/EACTS: aspirin 75–100 mg/day or VKA for 3 months (aortic) and VKA for 3 months (mitral/tricuspid). ACC/AHA: VKA (INR 2.5) for 3–6 months if low bleeding risk |
 
-> Current practice (not the book): Target INR 2.5 (low-risk aortic) or 3.0 (mitral) without routine aspirin. After low-bleeding-risk surgical bioprosthesis, target INR 2.5 with a vitamin K antagonist (VKA) for 3–6 months.
+
 
 > Current practice (not the book): After TAVI without an oral anticoagulation (OAC) indication, ESC/EACTS recommends aspirin 75–100 mg/day for 12 months. Consider lifelong low-dose aspirin afterward; give OAC alone if indicated.
 

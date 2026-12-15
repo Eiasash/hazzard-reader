@@ -345,7 +345,7 @@ Vaccination against influenza and pneumococcus is recommended for all adults age
 
 Hazzard describes sequential pneumococcal vaccination. Give 13-valent pneumococcal conjugate vaccine (PCV13) first. Follow at least 8 weeks later with 23-valent pneumococcal polysaccharide vaccine (PPSV23).
 
-> Current practice (not the book): Israel gives one 20-valent pneumococcal conjugate (PCV20) dose from age 65. Give it at least 1 year after PCV13 or PPSV23, and from age 18 for chronic risks.
+> Current practice (not the book): Israel gives one 20-valent pneumococcal conjugate (PCV20) dose from age 65. Give it at least 1 year after PCV13 or PPSV23, and from age 18 for chronic risks<span class="study-source-link"> — Israel Ministry of Health, Immunization Guide, Pneumococcal Vaccines, May 2025, pp. 7–8</span>.
 
 ### Aspiration prevention, oral hygiene, and medication review
 
@@ -431,9 +431,9 @@ Obtain chest radiography and sputum for acid-fast bacilli (AFB) smear and cultur
 
 Skin testing loses sensitivity with age because of cutaneous anergy. **Bacillus Calmette-Guerin (BCG)** vaccination and nontuberculous mycobacteria also cause false-positive TST results. Neither TST nor IGRA separates latent from active TB.
 
-> Current practice (not the book): Israel’s Ministry of Health uses the Mantoux test first for latent tuberculosis screening. Interferon-gamma release assays are generally second-line. Always exclude active tuberculosis before preventive therapy.
+> Current practice (not the book): Israel’s Ministry of Health uses the Mantoux test first for latent tuberculosis screening. Interferon-gamma release assays are generally second-line. Always exclude active tuberculosis before preventive therapy<a class="study-source-link" href="https://www.gov.il/he/pages/epid-495640526"> — Israel Ministry of Health, Epidemiology Division, Diagnostic tests for latent TB infection, 495640526, p. 4, §§6.1–6.3</a>.
 
-> Current practice (not the book): Israel refers household contacts under age 5 to a tuberculosis center to exclude active disease. Start preventive therapy alongside the Mantoux test regardless of its initial result.
+> Current practice (not the book): Israel refers household contacts under age 5 to a tuberculosis center to exclude active disease. Start preventive therapy alongside the Mantoux test regardless of its initial result<a class="study-source-link" href="https://www.gov.il/he/pages/epid-495640526"> — Israel Ministry of Health, Epidemiology Division, Diagnostic tests for latent TB infection, 495640526, p. 4, §7.2.1.1</a>.
 
 Isoniazid hepatotoxicity affects up to 4% to 5% over age 65 versus under 1% below 65. Hazzard reserves geriatric prophylaxis mainly for a **TST increase of 15 mm or more** over a negative baseline. Close contacts and immunosuppressed patients may still receive treatment despite negative tests.
 

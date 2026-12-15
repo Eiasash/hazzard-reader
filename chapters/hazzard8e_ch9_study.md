@@ -108,7 +108,7 @@ Psychomotor retardation accompanies vascular dementia, subcortical disease, park
 
 Movement disorders are classified by speed, regularity, and relation to posture or action (<a href="?chapter=9#book-table-9-3">Table 9-3</a>). Rest tremor (Parkinson disease, drugs) is a low-frequency, pill-rolling tremor that disappears with movement. Action or postural tremor (essential tremor, drugs) appears during movement or sustained posture and often improves with alcohol. Intention tremor worsens as the limb nears its target in cerebellar disease.
 
-> Current practice (not the book): Consensus criteria classify parkinsonian rest tremor at 4–7 hertz (Hz). Intention tremor is below 5 Hz, essential tremor is 6–10 Hz, and physiologic tremor is 10–12 Hz.
+> Current practice (not the book): Parkinsonian rest tremor is typically 4–7 hertz (Hz)<span class="study-source-link"> (Bhatia et al., 2018)</span>. Intention tremor is below 5 Hz<span class="study-source-link"> (Bhatia et al., International Parkinson and Movement Disorder Society, 2018)</span>. Essential tremor is typically 6–10 Hz<span class="study-source-link"> (Harrison 22e, p. 3509, 2025)</span>. Physiologic tremor is typically 10–12 Hz<span class="study-source-link"> (Harrison 22e, p. 3508, 2025)</span>.
 
 **Abnormal movement signs, key features, and common causes**
 
@@ -262,7 +262,7 @@ Hazzard's chapter lists no performance screens, though <a href="?chapter=8#book-
 - **MoCA (10–15 min):** designed to detect mild cognitive impairment, with an education bias at ≤12 school years; score cutoffs follow below.
 - **MMSE (7–10 min):** prone to age, education, language, and ceiling biases, so a normal MMSE can miss early impairment in highly educated adults.
 
-> Current practice (not the book): A MoCA score ≥26/30 is normal (18–25 mild impairment; +1 point if ≤12 school years). For noticed cognitive decline, the Israeli Ministry of Health advises starting evaluation with the family physician.
+> Current practice (not the book): A MoCA score ≥26/30 is normal (18–25 mild impairment; +1 point if ≤12 school years)<span class="study-source-link"> (MoCA Cognition FAQ, 2026)</span>. For noticed cognitive decline, the Israeli Ministry of Health advises starting evaluation with the family physician<span class="study-source-link"> (<a href="https://me.health.gov.il/older-adult/keep-me-healthy/common-conditions/dementia-and-alzheimer/cognitive-decline-vs-dementia/">Ministry of Health, 2025</a>)</span>.
 
 <p class="section-sources">Sources: <a href="?chapter=9#p136">Hazzard pp. 136</a>, <a href="?chapter=9#p139">139–142</a>; <a href="?chapter=8#p122">Ch. 8 p. 122</a>; Galvin et al. Neurology, 2005; MoCA official site FAQ (mocacognition.com, 2026)</p>
 

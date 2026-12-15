@@ -204,7 +204,7 @@ Desipramine and nortriptyline have fewer side effects but less evidence. <a href
 
 Cyclobenzaprine is a muscle relaxant structurally related to TCAs with efficacy in short-term trials. <a href="?chapter=103#book-table-103-6">Table 103-6</a> lists **5–10 mg** nightly, noting sedation and TCA-like adverse effects.
 
-> Current practice (not the book): American Geriatrics Society (AGS) Beers Criteria advise avoiding amitriptyline, desipramine, nortriptyline, and cyclobenzaprine in older adults. If cyclobenzaprine is clearly needed, start 5 mg for at most 2–3 weeks.
+> Current practice (not the book): The American Geriatrics Society (AGS) Beers Criteria<span class="study-source-link"> (2023)</span> advise avoiding amitriptyline, desipramine, nortriptyline and cyclobenzaprine in older adults. If cyclobenzaprine is clearly needed, start at 5 mg and titrate slowly<span class="study-source-link"> (FDA cyclobenzaprine label, 2026)</span>. Limit use to 2 or 3 weeks<span class="study-source-link"> (FDA cyclobenzaprine tablet label, 2026)</span>.
 
 ### Serotonin-norepinephrine reuptake inhibitors
 
@@ -240,7 +240,7 @@ Pregabalin binds the alpha-2-delta subunit of voltage-gated calcium channels. Fi
 
 Sedation and dizziness are common with both agents, so start low at bedtime and titrate slowly. <a href="?chapter=103#book-table-103-6">Table 103-6</a> lists gabapentin 100–600 mg/day (max 1800 mg). It lists pregabalin 150–300 mg/day (max 450 mg) with renal adjustment. <a href="?chapter=103#book-table-103-7">Table 103-7</a> gives pregabalin higher grades for pain, sleep, fatigue, and HRQOL than mood.
 
-> Current practice (not the book): Reduce pregabalin and gabapentin below CrCl 60 mL/min (AGS Beers Criteria). Halve pregabalin at 30–60 mL/min, use gabapentin 400–1400 mg/day at 30–59 mL/min, and avoid concurrent opioids.
+> Current practice (not the book): Reduce doses of both drugs below CrCl 60 mL/min<span class="study-source-link"> (AGS Beers Criteria, 2023)</span>. At CrCl 30 to 60 mL/min the pregabalin table halves the usual dose<span class="study-source-link"> (FDA Lyrica label, 2025)</span>. For gabapentin at CrCl above 30 through 59 mL/min, the labeled range is 400 to 1,400 mg/day<span class="study-source-link"> (FDA Neurontin label, 2022)</span>. The UK gabapentin table gives 300 to 900 mg/day at CrCl 30 to 49 mL/min<span class="study-source-link"> (UK Neurontin SmPC, renal dosing table)</span>. Avoid concurrent opioids except during a switch to a gabapentinoid or when reducing the opioid dose, and use caution even then<span class="study-source-link"> (AGS Beers Criteria, 2023)</span>.
 
 If a patient cannot walk safely after a dose increase, review the drug before treating fall risk. Combining partly effective drugs is particularly hazardous when several impair balance.
 
@@ -252,7 +252,7 @@ Aside from tramadol, no evidence supports analgesics in fibromyalgia. Tramadol i
 
 Table 103-6 warns against seizure disorders, serotonin syndrome with antidepressants, sedation, confusion, and renal impairment. Review the entire drug list before adding tramadol to an antidepressant. Harrison's textbook advises avoiding strong opioids, which lack efficacy in fibromyalgia. It also generally discourages tramadol because of opioid adverse effects.
 
-> Current practice (not the book): Cap immediate-release tramadol at 300 mg/day over age 75, or 200 mg/day every 12 hours below CrCl 30 mL/min. Avoid extended-release forms below 30 mL/min and watch for hyponatremia (AGS Beers Criteria).
+> Current practice (not the book): Over age 75, limit immediate-release tramadol to 300 mg/day. Below CrCl 30 mL/min, extend the dosing interval to 12 hours and limit the total daily dose to 200 mg<span class="study-source-link"> (FDA immediate-release tramadol label, Teva, 2025)</span>. Avoid extended-release tramadol below CrCl 30 mL/min and monitor for hyponatremia<span class="study-source-link"> (AGS Beers Criteria, 2023)</span>.
 
 ### Hormones, supplements, vitamin D and cannabis
 
