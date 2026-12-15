@@ -1,4 +1,5 @@
 # Derive the runtime catalogue and body chunks from canonical data/mcq/all.json.
+import hashlib
 import json
 import re
 from pathlib import Path
@@ -152,6 +153,13 @@ def clean_question(question):
     return cleaned
 
 
+def practice_wording(q):
+    # Only the words a reader answers. The ID binds this fingerprint to one
+    # question even when another item happens to share its text.
+    data = json.dumps([q['id'], q['q'], q['o']], ensure_ascii=False, separators=(',', ':'))
+    return hashlib.sha256(data.encode('utf-8')).hexdigest()[:24]
+
+
 def generate(root=ROOT):
     # Check the source bank before sanitising paths or writing any release output.
     faults = question_standard.check(root)
@@ -159,6 +167,18 @@ def generate(root=ROOT):
         raise ValueError(f'Question standard failed ({len(faults)}):\n' + '\n'.join(faults[:30]))
     print('Question standard PASS')
     bank = json.loads((root / 'data/mcq/all.json').read_text(encoding='utf-8'))
+    # Before the reader recorded wording on a grade, the only comparable
+    # value was its date. The frozen release history maps each old wording
+    # to the main merge that last changed its stem or choices (0 for the
+    # original). Later wordings use their own fingerprint, including when
+    # a source check only changes the explanation or was done days earlier.
+    history = json.loads((root / 'tools/practice-wording.json').read_bytes())
+    previous = {key: int(at) for at, keys in history['releases'].items() for key in keys}
+    wording = {}
+    for q in bank:
+        if q['kind'] == 'practice' and not q.get('retired'):
+            key = practice_wording(q)
+            wording[q['id']] = previous.get(key, key)
     titles = review_titles(bank)
     all_questions = [clean_question(align_review(q, titles)) for q in bank]
     # The save validator runs before fetch; derive its exact Basic sitting IDs here.
@@ -188,6 +208,8 @@ def generate(root=ROOT):
         chunks.setdefault(chunk, []).append(q)
         row = {k: v for k, v in q.items() if k in FIELDS}
         row['o'] = [None] * len(q['o'])
+        if q['id'] in wording:
+            row['wording'] = wording[q['id']]
         if 'sourceChecked' in q:
             row['sourceChecked'] = {k: v for k, v in q['sourceChecked'].items()
                                     if k == 'changedAt' or (k == 'source' and not q.get('sourceLine'))}
