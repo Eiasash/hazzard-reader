@@ -26138,12 +26138,6 @@
       "sha256": "0967aeb6d0ef8e610633e0a580a0370fb1b42c124477bc87c4c8e2e368fcf229",
       "source": "Hazzard 8e"
     },
-    "question/mcq-568a570a893c8db62fea050b/option/0@af844709deb1c79ac0a298bbb8db514d6e443ccfe3fee43badbb21f23b04d613": {
-      "firstSix": "TABLE 50-8 ASSESSMENT AND TREATMENT OF",
-      "locator": "p. 754",
-      "sha256": "afaed337924fbadcf0306b8ebf4a865e2f57c06ad8cc772c972c345304fb35d0",
-      "source": "Hazzard 8e"
-    },
     "question/mcq-57e9758f76f4b86d937420c0/option/0@3d1cad7e304ef96bb041bfd6b6f45efe4cb39abcb139cfdd73489892a307e6c5": {
       "firstSix": "Enteral nutrition Constipation is a recognized",
       "locator": "p. 1359",
@@ -27038,12 +27032,6 @@
       "sha256": "3edc1db13087aa111b5bb44c2d1345d18e564fabd3051ded622b2ecb453e0cc0",
       "source": "Hazzard 8e"
     },
-    "question/mcq-c89cbd99f0f30325b1a3514f/option/2@95cd64f675829d6b9f22d7afc45c86dbc708a57872af149ba242f20e5f32f141": {
-      "firstSix": "Another trial in adults aged 17",
-      "locator": "p. 1376",
-      "sha256": "8f0125744bf60bf72e376c27c72e96581d92a3cb2e9c8c7ab5f62efd11f1d727",
-      "source": "Hazzard 8e"
-    },
     "question/mcq-c97d4d9e4b8d84832ba06d5f/trap@f6d7af9be97d6113ee10a1ce137976b2e1f6328727f9af1412812556729a43eb": {
       "firstSix": "Factors indicating the likely need for",
       "locator": "p. 2268",
@@ -27745,12 +27733,6 @@
       "locator": "PDF p. 60",
       "sha256": "e1a24a8f0cec0d8f2bf000bf2c4093aba7693e2a7fb9b64e2a61431cc93b34ae",
       "source": "guidelines/ESC-EACTS-2025-valvular-heart-disease-guideline-Praz-EurHeartJ-46-4635.pdf"
-    },
-    "study/84s/sentence/1c58e31af7998db96997@1c58e31af7998db96997f52150e6f53197d9f6f60208931b1bcfd2fe1b55726c": {
-      "firstSix": "Based on this evidence colonoscopy is",
-      "locator": "section: BEST PRACTICE ADVICE 3:",
-      "sha256": "1d18f308df987263d390e785e4aec9a9c1f194d0916d5aa654a92bb31afef108",
-      "source": "guidelines/PMC7878331-Peery-2021-AGA-CPU-diverticulitis-fulltext.json"
     },
     "study/84s/sentence/bff591d5002522abe3e4@bff591d5002522abe3e431c3c74a0baae93ecbcd07b0c108513af2d706103a39": {
       "firstSix": "For patients with ACPO who are",
