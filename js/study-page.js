@@ -465,7 +465,7 @@ window.HazzardStudyPage = (() => {
       tipEl.style.top = Math.round(Math.max(headerBottom, top)) + 'px';
     }
     const ABBR_SEL = ':is(abbr,a).study-abbr';
-    const isMarkedAbbr = el => !el || !!el.closest('[data-marked],a:not(.study-abbr),button,summary') || !!el.querySelector('[data-marked]');
+    const isMarkedAbbr = el => !el || !!el.closest('[data-marked],a:not(.study-abbr),button,summary:not(.reading-table-title)') || !!el.querySelector('[data-marked]');
     function ensureAbbrListeners() {
       if (tipListenersInstalled) return;
       tipListenersInstalled = true;
@@ -485,7 +485,7 @@ window.HazzardStudyPage = (() => {
           if (!event.target?.closest?.('#abbrTip')) hideAbbrTip();
           return;
         }
-        if (abbr.tagName === 'A') event.preventDefault();
+        if (abbr.tagName === 'A'||abbr.closest('.reading-table-subject')) event.preventDefault();
         if ((event.detail && dragged) || !getSelection().isCollapsed || document.body.classList.contains('marking') || isMarkedAbbr(abbr)) {
           if (!event.target?.closest?.('#abbrTip')) hideAbbrTip();
           return;
@@ -561,9 +561,9 @@ window.HazzardStudyPage = (() => {
         return false;
       };
       const normPhrase = s => s.replace(/[-–—\s]+/g, ' ').trim().toLowerCase();
-      const skipSelector = options.allowMetadata
-        ? 'script,style,code,pre,a,button,summary,input,textarea,select,abbr,template,.pg,.sr-only'
-        : 'script,style,code,pre,a,button,summary,input,textarea,select,abbr,template,.pg,.sr-only,[data-reader-metadata]';
+      // An authored table title remains prose even inside the disclosure.
+      const skipSelector = 'script,style,code,pre,a,button,summary:not(.reading-table-title),input,textarea,select,abbr,template,.pg,.sr-only'+
+        (options.allowMetadata?'':',[data-reader-metadata]');
       const walker = proseWalker(root, {
         acceptNode(n) {
           return !n.data.trim() || n.parentElement?.closest(skipSelector) ? NodeFilter.FILTER_REJECT : NodeFilter.FILTER_ACCEPT;
