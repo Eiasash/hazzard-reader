@@ -239,16 +239,28 @@ window.HazzardStats=(()=>{
   // One order for the short list, All topics and the weak draw.
   const weakestFirst=(a,b)=>b.risk-a.risk||a.name.localeCompare(b.name);
   // Up to five topics with open first-try misses; ids: every question they offer to redo.
-  async function weakSpots(scope,filters){
+  async function weakSpots(scope,filters,unrestricted){
     const data=await files(),m=model(data),choice=poolChoice();
     // A specific source or track in the directory narrows this visit only.
     // With neither restricted, use the same ranking pool as Chapters and Today.
     if(filters?.kind&&filters.kind!=='all')choice.kind=filters.kind;
     if(filters?.track&&filters.track!=='all')choice.track=filters.track;
-    const pool=rankingPool(m,choice);
-    const topics=missedTopicRows(data,m,scope?pool.filter(q=>scope.has(q.id)):pool);
-    const rows=topics.filter(row=>row.misses.length).slice(0,5);
-    return {rows,topics,ids:new Set(rows.flatMap(row=>row.misses)),choice};
+    const pool=rankingPool(m,choice).filter(q=>!unrestricted||unrestricted.has(q.id));
+    function rank(selected){
+      const topics=missedTopicRows(data,m,selected);
+      const rows=topics.filter(row=>row.misses.length).slice(0,5);
+      return {rows,topics,ids:new Set(rows.flatMap(row=>row.misses)),choice};
+    }
+    const result=rank(scope?pool.filter(q=>scope.has(q.id)):pool);
+    // Restrict first, then rank. Each single-topic preview must use the
+    // five rows that selecting that topic would actually offer.
+    if(unrestricted)result.preview=members=>{
+      const selected=pool.filter(q=>members.has(q.id));
+      if(!selected.length)return [];
+      const {ids}=rank(selected);
+      return selected.filter(q=>ids.has(q.id));
+    };
+    return result;
   }
   // Today's draw: every weak topic, weakest first (weakRank: a question's place is its weakest topic's), and each
   // chapter's share of past exam questions (the yield weight).
