@@ -256,7 +256,7 @@ Table 95-6 (p. 1491): surface markers that separate chronic lymphocytic leukemia
 - Mantle cell lymphoma is also CD5 and CD43 positive but CD23 negative; confirm with cyclin D1 or t(11;14).
 - Hairy-cell leukemia: strongly CD103 positive, CD5 and CD23 negative. CD10 is negative in all five.
 
-<p class="section-sources">Sources: <a href="?chapter=95#p1490">Hazzard p. 1490–1492, 1497</a>; Harrison 22e pp. 853–856; ibrutinib (Imbruvica) US label; ESMO CLL interim update (<em>Ann Oncol</em> 2024); EMA SmPCs (Calquence, Brukinsa, Jaypirca)</p>
+<p class="section-sources">Sources: <a href="?chapter=95#p1490">Hazzard p. 1490–1492, 1497</a>; Harrison 22e pp. 853–856; ibrutinib (Imbruvica) US label; EMA SmPCs (Calquence, Brukinsa, Jaypirca)</p>
 
 ## Non-Hodgkin and Hodgkin lymphomas
 
@@ -355,7 +355,7 @@ Table 95-11 (p. 1496): six lymphoma risk scores side by side, with the survival 
 
 *[sic — hemoglobin <12 g/dL (FLIPI) and <10.5 g/dL (IPS); IPI extranodal sites >1; IPS white cells ≥15,000/µL]*
 
-<p class="section-sources">Sources: <a href="?chapter=95#p1492">Hazzard p. 1492–1501</a>; Harrison 22e pp. 864–865 (transformation rate, US PI3K withdrawal), 893 (WM *MYD88* L265P); ESMO 2025 Lymphomas CPG; SWOG S1826 (Herrera et al., <em>N Engl J Med</em> 2024); EMA SmPCs (Polivy, Zydelig, Zynlonta)</p>
+<p class="section-sources">Sources: <a href="?chapter=95#p1492">Hazzard p. 1492–1501</a>; Harrison 22e pp. 863 (second-line CAR-T), 864–865 (transformation rate, US PI3K withdrawal), 893 (WM *MYD88* L265P); SWOG S1826 (Herrera et al., <em>N Engl J Med</em> 2024); EMA SmPCs (Polivy, Zydelig)</p>
 
 ## Plasma cell disorders
 
@@ -433,13 +433,13 @@ Administer conjugate pneumococcal, annual influenza, and COVID-19 vaccines to al
 
 Primary amyloid light-chain (**AL**) amyloidosis coexists with multiple myeloma in 10% of cases. It causes heart failure, nephrotic albuminuria, peripheral neuropathy, macroglossia, or periorbital purpura. Confirm amyloid deposits by fat-pad Congo red staining.
 
-Always type the amyloid deposit so transthyretin (ATTR) amyloidosis is not missed. Stage AL amyloidosis using N-terminal pro–B-type natriuretic peptide (NT-proBNP), troponin-T, and FLCs. Median survival spans from under 6 months in severe cardiac disease to ~8 years without high-risk markers.
+Use mass spectrometry to type the amyloid deposit and distinguish light-chain disease from transthyretin (ATTR) amyloidosis. Stage AL amyloidosis using N-terminal pro–B-type natriuretic peptide (NT-proBNP), troponin-T, and FLCs. Median survival spans from under 6 months in severe cardiac disease to ~8 years without high-risk markers.
 
-> Current practice (not the book): Four-drug anti-CD38 induction, B-cell maturation antigen CAR-T, and bispecific antibodies expand myeloma therapy. Mass spectrometry types amyloid, and daratumumab plus cyclophosphamide–bortezomib–dexamethasone is frontline for AL amyloidosis — EHA-EMN myeloma guideline; EHA-ISA AL amyloidosis guideline; EMA Darzalex SmPC.
+> Current practice (not the book): Four-drug anti-CD38 induction, B-cell maturation antigen CAR-T, and bispecific antibodies expand myeloma therapy. Daratumumab with cyclophosphamide, bortezomib and dexamethasone is indicated for adults with newly diagnosed systemic AL amyloidosis — EMA Darzalex SmPC.
 
 <div hidden data-study-aid="Myeloma therapy and amyloidosis" data-reader-metadata="study-aid"></div>
 
-<p class="section-sources">Sources: <a href="?chapter=95#p1501">Hazzard p. 1501–1506</a>; Harrison 22e pp. 883, 888–893, 3285; denosumab (Xgeva) US label and EMA SmPC; EHA-EMN multiple myeloma guidelines, 2025; EHA-ISA AL amyloidosis guidelines, 2022; EMA Darzalex SmPC</p>
+<p class="section-sources">Sources: <a href="?chapter=95#p1501">Hazzard p. 1501–1506</a>; Harrison 22e pp. 883, 888–893, 895–898 (amyloid typing), 3285; denosumab (Xgeva) US label and EMA SmPC; EHA-EMN multiple myeloma guidelines, 2025; EMA Darzalex SmPC, p. 34</p>
 
 ## Book quirks
 

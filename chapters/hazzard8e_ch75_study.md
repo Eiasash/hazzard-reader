@@ -387,7 +387,7 @@ All valve-surgery candidates need preoperative dental clearance with extraction 
 
 Hazzard restricts prophylaxis to prosthetic valves, prior infective endocarditis (IE), and cardiac transplants with abnormal valves. Complex congenital heart disease (CHD) also qualifies.
 
-> Current practice (not the book): ESC and AHA prophylaxis covers prosthetic valves (including transcatheter valves and homografts), valve repair material, prior IE, high-risk CHD, and ventricular assist devices (ESC Class I), while ESC adds transcatheter mitral/tricuspid repair (Class IIa) and heart transplant recipients (Class IIb) — ESC infective endocarditis guideline; AHA infective endocarditis statement. Bicuspid valves and MVP no longer qualify.
+> Current practice (not the book): AHA dental prophylaxis covers prosthetic valves (including transcatheter valves and homografts), prosthetic valve repair material, prior IE, specified high-risk CHD, and heart transplant recipients with regurgitation from a structurally abnormal valve. ESC recommends prophylaxis for ventricular assist devices (Class I), advises considering it for transcatheter mitral or tricuspid repair (Class IIa) and allows consideration after heart transplant (Class IIb).
 
 For eligible adults taking oral drugs, the book regimen gives **amoxicillin 2 g** 1 hour beforehand. Alternative oral or parenteral regimens cover penicillin allergy or patients unable to swallow.
 
@@ -517,7 +517,7 @@ Table 75-13 (p. 1161): which valve conditions the book lists as needing endocard
 | AI surgery triggers | Symptomatic severe; asymptomatic LVEF <50%; consider LVESD >50 mm; possible dilatation >65 mm (×2 echoes); TAVR not advised | [p. 1155](?chapter=75#p1155) |
 | MS area & severity | Normal 4.0–5.0 cm² (usually symptomatic ~2.5–1.5); severe <1.0 cm², mean gradient >10, pulmonary artery pressure >50 mm Hg (mod 1.0–1.5, 5–10, 30–50) | [p. 1156](?chapter=75#p1156) |
 
-<p class="section-sources">Sources: <a href="?chapter=75#p1149">Hazzard pp. 1149–1163</a> (<a href="?chapter=75#book-table-75-1">Tables 75-1</a>–<a href="?chapter=75#book-table-75-15">75-15</a>, <a href="?chapter=75#book-figure-75-1">Figure 75-1</a>).</p>
+<p class="section-sources">Sources: <a href="?chapter=75#p1149">Hazzard pp. 1149–1163</a> (<a href="?chapter=75#book-table-75-1">Tables 75-1</a>–<a href="?chapter=75#book-table-75-15">75-15</a>, <a href="?chapter=75#book-figure-75-1">Figure 75-1</a>); AHA prevention of infective endocarditis wallet card, p. 1 (Wilson et al., 2021 statement); ESC infective endocarditis guideline, 2023, Recommendation Table 1.</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-92f1bc01da4974c018371e81,mcq-4f72edde12c83ecaea816428,mcq-de92a386e0ddf092e78f5d24,mcq-ca4ef9243406c07cf8276806,mcq-65b34859cab672fc287d6c20,mcq-6773688c3c44df05d7ecb0b5,mcq-a48ff09dba8d7490a501c290,mcq-3e9b544b729728bac5b28c1c,mcq-8b25bc06ab666f9e2b1a5628,mcq-d2c5ea7ebee8dc1b114cfb92,mcq-76fb4ce0edbbab9f1ac529f2,mcq-451247c9890caf3f339aeb4d,mcq-1ca54bc9605d926030d7d932,mcq-c1702190897fa5c2a444d31c,mcq-e4cde6058ec0e9998ca3d55c">Asked 15x · 2026, 2025, 2024, 2023, 2021, 2020</a></p>
 
 ## Israeli context
@@ -590,11 +590,7 @@ Table 75-13 (p. 1161): which valve conditions the book lists as needing endocard
 
 </details>
 
-<details class="study-self-check" data-check-key="75s:recall-5"><summary>How do TAVR and SAVR complications differ, and which patient factors favor SAVR, TAVR, or palliative care?</summary>
-
-<strong>TAVR lowers stroke/bleeding/AF, raises pacemaker/PVL/vascular risk</strong>; longer survival/concomitant surgery favors SAVR, organ comorbidity/chest radiation favors TAVR. Survival &lt;1 year or severe frailty/dementia favors palliation. [<a href="?chapter=75#p1151">p. 1151</a>, <a href="?chapter=75#p1153">1153</a>]
-
-</details>
+<details class="study-self-check" data-check-key="75s:recall-5"><summary>How do TAVR and SAVR complications differ, and which patient factors favor SAVR, TAVR, or palliative care?</summary>  <strong>TAVR lowers stroke, bleeding, and atrial fibrillation, while raising pacemaker, paravalvular leak (PVL), and vascular risk</strong>; longer survival or concomitant surgery favors SAVR, whereas organ comorbidity or prior chest radiation favors TAVR. Survival &lt;1 year or severe frailty/dementia favors palliation. [<a href="?chapter=75#p1151">p. 1151</a>, <a href="?chapter=75#p1153">1153</a>]  </details>
 
 <details class="study-self-check" data-check-key="75s:recall-6"><summary>In asymptomatic aortic insufficiency, what annual event rate occurs with LVESD &gt;50 mm versus 40–50 mm?</summary>
 

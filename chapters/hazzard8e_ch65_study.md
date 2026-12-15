@@ -158,7 +158,7 @@ Figure 65-3 (p. 1013): the suicide risk checklist, with the scores that trigger 
 
 <details class="study-self-check" data-check-key="65s:recall-4"><summary>How do Patient Health Questionnaire-9 (PHQ-9) severity bands and diagnostic counting rules differ, and what defines probable dysthymia?</summary>
 
-<strong>0–4, 5–9, ≥10 grade severity; diagnosis counts items 1–8 ≥2, item 9 ≥1, item 10 impairment</strong>; dysthymia needs 3–4 symptoms including item 2 (2 years). [[pp. 1011–1012](?chapter=65#p1011)]
+<strong>0–4, 5–9, ≥10 grade severity; diagnosis counts items 1–8 ≥2, item 9 ≥1, item 10 impairment</strong>; dysthymia needs 3–4 symptoms including item 2 (2 years). [[pp. 1009, 1011–1012](?chapter=65#p1009)]
 
 </details>
 
@@ -192,7 +192,7 @@ Figure 65-3 (p. 1013): the suicide risk checklist, with the scores that trigger 
 
 </details>
 
-<details class="study-self-check" data-check-key="65s:recall-10"><summary>Why does Hazzard advise against antidepressants for minor/subsyndromal depression or routinely in dementia?</summary>
+<details class="study-self-check" data-check-key="65s:recall-10"><summary>Why avoid antidepressants for minor or subsyndromal depression and avoid routine use in dementia?</summary>
 
 <strong>Evidence shows no benefit in minor depression and questionable efficacy generally in dementia</strong>; favor nonpharmacologic care, watchful waiting, and caregiver support, reserving trials for comorbid major depression and discontinuing if no measurable benefit. [[pp. 1012, 1015](?chapter=65#p1012)]
 

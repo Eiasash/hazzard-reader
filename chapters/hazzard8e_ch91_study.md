@@ -422,7 +422,7 @@ The phase III ESOGIA trial (Elderly Selection on Geriatric Index Assessment) stu
 
 </details>
 
-<details class="study-self-check" data-check-key="91s:11"><summary>Which paraneoplastic syndromes distinguish SCLC from squamous cell carcinoma and adenocarcinoma, and how is LEMS distinguished from myasthenia gravis?</summary>  <strong>SCLC causes SIADH, Cushing, and LEMS; squamous cell carcinoma is linked to PTHrP hypercalcemia and adenocarcinoma to hypertrophic osteoarthropathy</strong> [<a href="?chapter=91#p1424">p. 1424</a>] (Harrison). LEMS shows 20–50 Hz CMAP increment (vs anti-AChR MG) and P/Q-type calcium channel antibodies with hyporeflexia and dry mouth (Harrison).  </details>
+<details class="study-self-check" data-check-key="91s:11"><summary>Which paraneoplastic syndromes distinguish SCLC from squamous cell carcinoma and adenocarcinoma, and how is LEMS distinguished from myasthenia gravis?</summary>  <strong>SCLC causes SIADH, Cushing, and LEMS</strong> [<a href="?chapter=91#p1424">p. 1424</a>]. Squamous cell carcinoma is linked to PTHrP-mediated hypercalcemia (Harrison). Hypertrophic osteoarthropathy is associated mainly with adenocarcinoma (Harrison). LEMS shows 20–50 Hz CMAP increment (vs anti-AChR MG) and P/Q-type calcium channel antibodies with hyporeflexia and dry mouth (Harrison).  </details>
 
 <details class="study-self-check" data-check-key="91s:12"><summary>What is the standard treatment backbone for limited-stage versus extensive-stage SCLC, including ADRIATIC?</summary>
 

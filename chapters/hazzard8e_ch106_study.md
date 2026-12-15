@@ -141,7 +141,7 @@ Clinicians should **never screen older adults for ASB** or treat it with antibio
 | Implanted urologic devices (use standard surgical prophylaxis) | No |
 | Endoscopic urologic procedure with mucosal trauma | Yes (screen and target) |
 
-![Table 106-2: Summary of recommendations against screening and treating ASB in older adults (p. 1703)](hazzard8e_ch106_table-106-2_p1703.webp)
+![Table 106-2: Summary of recommendations for screening and treatment of ASB in older adults](hazzard8e_ch106_table-106-2_p1703.webp)
 
 ### The single geriatric exception
 
@@ -149,9 +149,9 @@ Screen and treat ASB only before an **endoscopic urologic procedure with mucosal
 
 High-risk procedures include transurethral prostate or bladder surgery, ureteroscopy with lithotripsy, and percutaneous stone surgery. Low-risk procedures do not warrant ASB screening. Examples include diagnostic cystoscopy alone, ureteric stent removal, and uncomplicated catheter exchange. Elective nephrostomy exchange counts as urologic instrumentation needing a preprocedure culture.
 
-> Current practice (not the book): In percutaneous nephrostomy preparation, routinely check urinalysis and reserve urine cultures for suspected infection, while asymptomatic bacteriuria increases infectious risk during nephrostomy tube exchange. Routine antibiotic prophylaxis remains debated — CIRSE Standards of Practice.
+> Current practice (not the book): In percutaneous nephrostomy preparation, routinely check urinalysis and reserve urine cultures for suspected infection. Routine antibiotic prophylaxis remains debated — CIRSE Standards of Practice.
 
-<p class="section-sources">Sources: <a href="?chapter=106#p1702">Hazzard pp. 1702–1703</a>, <a href="?chapter=106#p1707">pp. 1707–1708</a> · <a href="?chapter=106#book-table-106-2">Table 106-2</a> · <a href="https://www.idsociety.org/practice-guideline/asymptomatic-bacteriuria/">IDSA ASB Guideline 2019</a> · CIRSE Standards of Practice 2026 (PMC12963180) · EAU Urological Infections Guidelines 2026</p>
+<p class="section-sources">Sources: <a href="?chapter=106#p1702">Hazzard pp. 1702–1703</a>, <a href="?chapter=106#p1707">pp. 1707–1708</a> · <a href="?chapter=106#book-table-106-2">Table 106-2</a> · <a href="https://www.idsociety.org/practice-guideline/asymptomatic-bacteriuria/">IDSA ASB Guideline 2019</a> · CIRSE Standards of Practice 2026 (PMC12963180)</p>
 
 ## Community-dwelling older adults: presentation and evaluation
 
@@ -340,7 +340,7 @@ Fluoroquinolones are no longer first-line for simple cystitis because of rising 
 
 > Current practice (not the book): TMP-SMX raises hyperkalemia risk with angiotensin-converting enzyme (ACE) inhibitors, angiotensin receptor blockers (ARBs), and angiotensin receptor-neprilysin inhibitors (ARNIs) in kidney disease — AGS Beers Criteria. Avoid combining it with phenytoin (toxicity risk), and avoid warfarin when possible or monitor INR closely.
 
-> Current practice (not the book): Standard doses assume CrCl above 60 mL/min. Reduce ciprofloxacin below 30 mL/min. Reduce TMP-SMX at 15–29 mL/min and avoid below 15. Avoid nitrofurantoin below 30 mL/min — AGS Beers Criteria.
+> Current practice (not the book): Reduce ciprofloxacin below 30 mL/min. Reduce TMP-SMX at 15–29 mL/min and avoid below 15. Avoid nitrofurantoin below 30 mL/min — AGS Beers Criteria.
 
 ### Duration and complicating factors
 
@@ -372,7 +372,7 @@ Amoxicillin-clavulanate (up to, second-line) | 7 | p. 1709
 High-risk cystitis (≤72 h response) | 7 | p. 1710
 ```
 
-<p class="section-sources">Sources: <a href="?chapter=106#p1708">Hazzard pp. 1708–1711</a> · <a href="?chapter=106#book-table-106-6">Table 106-6</a> · <a href="?chapter=106#book-table-106-7">Table 106-7</a> · Harrison 22e, pp. 1093–1094 · IDSA AMR Guidance 2026 · EAU Urological Infections Guidelines 2026 · AGS Beers Criteria 2023 (Table 6)</p>
+<p class="section-sources">Sources: <a href="?chapter=106#p1708">Hazzard pp. 1708–1711</a> · <a href="?chapter=106#book-table-106-6">Table 106-6</a> · <a href="?chapter=106#book-table-106-7">Table 106-7</a> · Harrison 22e, pp. 1093–1094 · IDSA AMR Guidance 2026 · AGS Beers Criteria 2023 (Table 6)</p>
 
 ## Treating complicated UTI
 

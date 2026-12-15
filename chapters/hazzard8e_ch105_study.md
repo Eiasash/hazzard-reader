@@ -95,7 +95,7 @@ Hazzard defines **hospital-acquired pneumonia (HAP)** by timing relative to admi
 
 ![Table 105-1: Specific risk factors for hospital-acquired pneumonia (p. 1681)](hazzard8e_ch105_table105-1_p1681.webp)
 
-> Current practice (not the book): Hospital-acquired pneumonia requires onset 48 hours or more after admission without prior incubation. Recent hospital discharge alone does not qualify — ERS/ESICM/ESCMID/ALAT HAP/VAP guideline; IDSA/ATS HAP/VAP guideline.
+> Current practice (not the book): Hospital-acquired pneumonia requires onset 48 hours or more after admission without prior incubation. Recent hospital discharge alone does not qualify — IDSA/ATS HAP/VAP guideline.
 
 Hazzard defines health care–associated pneumonia (HCAP) by meeting at least one of six criteria. Up to 50% of emergency pneumonia patients meet HCAP criteria, yet only 10% to 30% carry resistant organisms. The six criteria are:
 
@@ -106,7 +106,7 @@ Hazzard defines health care–associated pneumonia (HCAP) by meeting at least on
 - Home wound care
 - Family member carrying a multidrug-resistant (MDR) pathogen
 
-> Current practice (not the book): The health care–associated pneumonia category is retired — ATS/IDSA CAP guideline; ERS/ESICM/ESCMID/ALAT sCAP guideline. Cover MRSA or Pseudomonas empirically only with locally validated risks: prior respiratory isolation of that organism, or, in severe illness, hospitalization with parenteral antibiotics within 90 days.
+> Current practice (not the book): The health care–associated pneumonia category is retired — ATS/IDSA CAP guideline. Cover MRSA or Pseudomonas empirically only with locally validated risks: prior respiratory isolation of that organism, or, in severe illness, hospitalization with parenteral antibiotics within 90 days.
 
 ### Individual multidrug-resistance and pathogen-specific risks
 
@@ -138,7 +138,7 @@ Six clinical and baseline risk factors define the Ewig and Brito–Niederman cri
 
 Two exam traps appear often in resistant-pathogen questions. First, chronic hemodialysis within 30 days qualifies for Hazzard’s HCAP criteria without recent hospitalization. Second, severe COPD with **FEV₁ below 35%** predicted signals *Pseudomonas aeruginosa* risk, not mild COPD alone.
 
-<p class="section-sources">Sources: <a href="?chapter=105#p1681">Hazzard pp. 1681–1684</a> · <a href="?chapter=105#book-table-105-1">Table 105-1</a> · <a href="?chapter=105#book-table-105-2">Table 105-2</a> · <a href="?chapter=105#book-table-105-3">Table 105-3</a> · <a href="?chapter=105#book-figure-105-1">Figure 105-1</a> · <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC6812437/">ATS/IDSA CAP 2019</a> · IDSA/ATS HAP/VAP guideline, 2016 · ERS/ESICM/ESCMID/ALAT HAP/VAP 2017 (PMC12489817) · ERS/ESICM/ESCMID/ALAT sCAP 2023 (PMC10069946)</p>
+<p class="section-sources">Sources: <a href="?chapter=105#p1681">Hazzard pp. 1681–1684</a> · <a href="?chapter=105#book-table-105-1">Table 105-1</a> · <a href="?chapter=105#book-table-105-2">Table 105-2</a> · <a href="?chapter=105#book-table-105-3">Table 105-3</a> · <a href="?chapter=105#book-figure-105-1">Figure 105-1</a> · <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC6812437/">ATS/IDSA CAP 2019</a> · IDSA/ATS HAP/VAP guideline, 2016</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-58ac2b29058e672521531e55,mcq-3877d8bf6c827ba155cc74d5,mcq-5d2910508d3a03b9779ece99">Asked 3x · 2024, 2021</a></p>
 
 ## Clinical presentation, microbiologic diagnosis, and severity stratification
@@ -166,7 +166,7 @@ A **serum lactate of 2 mmol/L or higher** predicts 30-day mortality. Mid-regiona
 
 Hazzard favors blood cultures for all older pneumonia patients because atypical presentations are common. Adequate sputum is obtained in about one-third of patients. A clean, high-quality Gram stain helps exclude *Staphylococcus aureus*, *Klebsiella pneumoniae*, and *Pseudomonas aeruginosa*.
 
-> Current practice (not the book): Guidelines reserve routine blood cultures in pneumonia for severe illness or resistant pathogens — ATS/IDSA CAP guideline; ERS/ESICM/ESCMID/ALAT sCAP guideline.
+> Current practice (not the book): Obtain blood cultures before antibiotics in hospitalized adults with severe CAP, empiric coverage for or prior infection with MRSA or Pseudomonas, or recent hospitalization with parenteral antibiotics — ATS/IDSA CAP guideline.
 
 Urinary antigens and viral panels complement cultures. Pneumococcal urinary antigen resists prior antibiotics or vaccination, with >60% sensitivity and >90% specificity. However, it remains positive for up to 3 months. Additional rapid diagnostic pearls include:
 
@@ -215,7 +215,7 @@ Useful frailty screens include Identification of Seniors at Risk (ISAR) and the 
 - Oral intolerance or radiographic complications
 - Worsening baseline illness or isolation needs
 
-> Current practice (not the book): Pair clinical judgment with a validated prediction rule for admission decisions — ATS/IDSA CAP guideline; ERS/ESCMID LRTI guideline. Prefer the Pneumonia Severity Index over CURB-65.
+> Current practice (not the book): Pair clinical judgment with a validated prediction rule for admission decisions — ATS/IDSA CAP guideline. Prefer the Pneumonia Severity Index over CURB-65.
 
 Exam traps cluster around CURB-65 and SCAP scoring. **Diastolic blood pressure 60 mm Hg or lower** scores 1 point even when systolic pressure exceeds 90 mm Hg. Age alone (score 1) does not require admission. In SCAP, arterial pH below 7.30 (13 points) carries the highest single weight.
 
@@ -245,7 +245,7 @@ Table 105-7 (p. 1687): major and minor ATS/IDSA criteria for intensive care admi
 
 ![Table 105-7: Prognostic scales: American Thoracic Society/Infectious Diseases Society of America (ATS/IDSA) criteria (p. 1687)](hazzard8e_ch105_table105-7_p1687.webp)
 
-<p class="section-sources">Sources: <a href="?chapter=105#p1683">Hazzard pp. 1683–1687</a> · <a href="?chapter=105#book-table-105-4">Table 105-4</a> · <a href="?chapter=105#book-table-105-5">Table 105-5</a> · <a href="?chapter=105#book-table-105-6">Table 105-6</a> · <a href="?chapter=105#book-table-105-7">Table 105-7</a> · <a href="?chapter=105#book-figure-105-2">Figure 105-2</a> · <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC6812437/">ATS/IDSA CAP 2019</a> · ATS CAP guideline update (Jones et al., <em>Am J Respir Crit Care Med</em> 2026 [2025 update]) · ERS/ESICM/ESCMID/ALAT sCAP 2023 (PMC10069946) · ERS/ESCMID LRTI 2011 (PMC7128977)</p>
+<p class="section-sources">Sources: <a href="?chapter=105#p1683">Hazzard pp. 1683–1687</a> · <a href="?chapter=105#book-table-105-4">Table 105-4</a> · <a href="?chapter=105#book-table-105-5">Table 105-5</a> · <a href="?chapter=105#book-table-105-6">Table 105-6</a> · <a href="?chapter=105#book-table-105-7">Table 105-7</a> · <a href="?chapter=105#book-figure-105-2">Figure 105-2</a> · <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC6812437/">ATS/IDSA CAP 2019</a> · ATS CAP guideline update (Jones et al., <em>Am J Respir Crit Care Med</em> 2026 [2025 update])</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-227a6daa38612e9f01223419,mcq-d9bbf859bdecffecf6be2702,mcq-a755639ae8845f1d1ee36a9e,mcq-2248e492e6c2e7ba57331629,mcq-ffcc81375b777601f194e52e,mcq-c982624ebb3a0cc1c5b9af74">Asked 6x · 2026, 2024, 2023, 2022, 2021, 2020</a></p>
 
 ## Antimicrobial management, duration, treatment failure, and discharge readiness
@@ -272,9 +272,9 @@ Non-frail patients without resistance risks receive standard adult regimens. Mil
 | Directed: ESBL *Enterobacteriaceae* | Ertapenem | Suspect after recent hospitalization or prior antibiotics |
 | Directed: MRSA or anaerobes | Linezolid or vancomycin (MRSA), or ertapenem, amoxicillin-clavulanate, or ceftriaxone plus clindamycin | Consider local susceptibility patterns |
 
-> Current practice (not the book): Healthy outpatients receive amoxicillin, doxycycline, or a macrolide where resistance is below 25%. Comorbid outpatients or nonsevere inpatients receive a β-lactam plus macrolide or doxycycline, or a respiratory fluoroquinolone — ATS/IDSA CAP guideline; ERS/ESCMID LRTI guideline.
+> Current practice (not the book): For healthy outpatients, choose amoxicillin, doxycycline, or a macrolide where pneumococcal macrolide resistance is below 25%. For comorbid outpatients or nonsevere inpatients without resistant-pathogen risk, use a β-lactam plus a macrolide or a respiratory fluoroquinolone alone, reserving β-lactam plus doxycycline in hospital for contraindications to both macrolides and fluoroquinolones — ATS/IDSA CAP guideline.
 
-> Current practice (not the book): Guidelines suggest corticosteroids in severe non-influenza pneumonia and recommend against them in nonsevere cases — ATS/IDSA CAP guideline; ERS/ESICM/ESCMID/ALAT sCAP guideline. Avoid routine anaerobic coverage for aspiration unless lung abscess or empyema is suspected.
+> Current practice (not the book): The ATS update suggests systemic corticosteroids in adults hospitalized with severe CAP, excluding influenza pneumonia, and recommends against them for nonsevere CAP. Avoid routine anaerobic coverage for aspiration unless lung abscess or empyema is suspected.
 
 ### Timing, renal dosing, and resistant-pathogen updates
 
@@ -286,9 +286,9 @@ Adjust doses for body mass index (BMI), renal function, and drug interactions wi
 
 ![Table 105-11: Dosage of the main antibiotics used in pneumonia (p. 1689)](hazzard8e_ch105_table105-11_p1689.webp)
 
-> Current practice (not the book): For non-urinary ESBL infections, prefer a carbapenem and avoid piperacillin-tazobactam or cefepime. Use meropenem or imipenem if critically ill or hypoalbuminemic (European guidance permits piperacillin-tazobactam, amoxicillin-clavulanate, or a quinolone for low-risk non-severe ESBL infection) — IDSA AMR guidance; ESCMID MDR-GNB guideline. For susceptible Pseudomonas, prefer one non-carbapenem β-lactam.
+> Current practice (not the book): For non-urinary ESBL infections, prefer a carbapenem and avoid piperacillin-tazobactam or cefepime. Use meropenem or imipenem if critically ill or hypoalbuminemic — IDSA AMR guidance. For susceptible Pseudomonas, prefer one non-carbapenem β-lactam.
 
-> Current practice (not the book): Empirically cover Pseudomonas aeruginosa and gram-negative bacilli in every hospital-acquired pneumonia case. Add MRSA coverage only when resistance or mortality risk exists — ERS/ESICM/ESCMID/ALAT HAP/VAP guideline; IDSA/ATS HAP/VAP guideline.
+> Current practice (not the book): For hospital-acquired pneumonia, IDSA/ATS recommends empiric coverage of Pseudomonas aeruginosa and other gram-negative bacilli. Add MRSA coverage for MRSA risk factors, unknown local prevalence or high mortality risk — IDSA/ATS HAP/VAP guideline.
 
 ### Oral switch, duration, and treatment failure
 
@@ -334,7 +334,7 @@ yes: Switch IV to oral and treat 5-7 days (extend if Legionella, MRSA, resistant
 no: Treatment failure (5× mortality): broaden therapy, re-image, and check comorbidities, pulmonary embolism, or TB (p. 1690)
 ```
 
-<p class="section-sources">Sources: <a href="?chapter=105#p1687">Hazzard pp. 1687–1690</a> · <a href="?chapter=105#book-table-105-8">Table 105-8</a> · <a href="?chapter=105#book-table-105-9">Table 105-9</a> · <a href="?chapter=105#book-table-105-10">Table 105-10</a> · <a href="?chapter=105#book-table-105-11">Table 105-11</a> · <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC6812437/">ATS/IDSA CAP 2019</a> · ATS CAP guideline, 2025 (and 2026 update) · ERS/ESCMID LRTI 2011 (up to 7–8 d, PMC7128977) · IDSA/ATS HAP/VAP 2016 and ERS HAP/VAP 2017 (PMC12489817) · ERS sCAP 2023 (PMC10069946) · IDSA AMR 2026 · ESCMID MDR-GNB 2022 (PMC12295917) · Harrison 22e p. 1309 (Pseudomonas)</p>
+<p class="section-sources">Sources: <a href="?chapter=105#p1687">Hazzard pp. 1687–1690</a> · <a href="?chapter=105#book-table-105-8">Table 105-8</a> · <a href="?chapter=105#book-table-105-9">Table 105-9</a> · <a href="?chapter=105#book-table-105-10">Table 105-10</a> · <a href="?chapter=105#book-table-105-11">Table 105-11</a> · <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC6812437/">ATS/IDSA CAP 2019</a> · ATS CAP 2025 update (summary for clinicians, <em>Ann Am Thorac Soc</em> 2026, pp. 1006–1007) · IDSA/ATS HAP/VAP 2016 · IDSA AMR 2026 · Harrison 22e p. 1309 (Pseudomonas)</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-dd3ca4e7f3e974c9a3ac3e3f,mcq-f3014e4124339403b1e47209,mcq-f547478edb34790220a0c2ec">Asked 3x · 2026, 2022</a></p>
 
 ## Prevention of pneumonia and aspiration

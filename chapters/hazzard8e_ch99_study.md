@@ -557,9 +557,9 @@ Near end of life, strict A1C, blood pressure, and lipid targets lose benefit, an
 
 If stopping insulin in Stage D, use daily urinalysis and give 6 units rapid-acting insulin above 360 mg/dL. Continuing insulin is mandatory in T1D. Cut prior dose 25% as morning glargine and adjust 10%–20% outside 144–360 mg/dL. Never stop all treatment at a **months prognosis** (Stage B); simplify drugs and relax diets.
 
-> Current practice (not the book): Prioritize comfort, avoiding hypoglycemia and symptomatic hyperglycemia. Deintensify as organ failure develops; at the end of life most type 2 diabetes drugs may be removed, with no consensus for type 1 diabetes.
+> Current practice (not the book): Prioritize comfort, avoiding hypoglycemia and symptomatic hyperglycemia — ADA Standards of Care; Diabetes UK End-of-Life Guidance. Deintensify as organ failure develops; at the end of life type 2 diabetes drugs may be stopped, whereas insulin should not be stopped in type 1 diabetes (consider simplified basal dosing to prevent DKA) — Diabetes UK End-of-Life Guidance.
 
-<p class="section-sources">Sources: <a href="?chapter=99#p1585">Hazzard pp. 1585–1586</a> (<a href="?chapter=99#book-table-99-16">Table 99-16</a>); ADA Standards of Care 2026, section 13</p>
+<p class="section-sources">Sources: <a href="?chapter=99#p1585">Hazzard pp. 1585–1586</a> (<a href="?chapter=99#book-table-99-16">Table 99-16</a>); ADA Standards of Care 2026, section 13; Diabetes UK End of Life Guidance for Diabetes Care (5th ed., 2024)</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;q=mcq-803bd75b3c3a8ecbbb228d97">Asked 1x · 2025</a></p>
 
 ## Book quirks
@@ -694,7 +694,7 @@ Table 99-6 (p. 1571): the three health groups with their criteria, and fasting, 
 
 <details class="study-self-check" data-check-key="99s:recall-7"><summary>In the Diabetes Prevention Program, how did intensive lifestyle intervention compare with metformin in participants older than 60 years?</summary>
 
-<strong>Lifestyle outperformed metformin in older adults</strong>: achieving 5%–7% weight loss reduced diabetes progression [<a href="?chapter=99#p1565">p. 1565</a>]. Over 3 years, lifestyle cut progression over 70% after age 60 [<a href="?chapter=99#p1566">p. 1566</a>]. Protection persisted during 15 years of follow-up [<a href="?chapter=99#p1566">p. 1566</a>]. Onset was delayed ~4 years compared with placebo [<a href="?chapter=99#p1566">p. 1566</a>].
+<strong>Lifestyle outperformed metformin in older adults</strong>, with reduced progression to diabetes despite only 5%–7% weight loss [<a href="?chapter=99#p1565">pp. 1565</a>–<a href="?chapter=99#p1566">1566</a>]. Over 3 years, lifestyle cut progression over 70% after age 60 [<a href="?chapter=99#p1566">p. 1566</a>]. Protection persisted during 15 years of follow-up [<a href="?chapter=99#p1566">p. 1566</a>]. Onset was delayed ~4 years compared with placebo [<a href="?chapter=99#p1566">p. 1566</a>].
 
 </details>
 
@@ -706,7 +706,7 @@ Table 99-6 (p. 1571): the three health groups with their criteria, and fasting, 
 
 <details class="study-self-check" data-check-key="99s:recall-9"><summary>Why are statins recommended for most older adults with diabetes, and how has the blood pressure target shifted in ADA 2026?</summary>
 
-<strong>Statins benefit within 1–2 years</strong> unless end-stage [<a href="?chapter=99#p1571">p. 1571</a>]. Current guidance estimates statin time to benefit at 2.5 years. Hazzard targets BP &lt;140/90 mm Hg in most older adults [<a href="?chapter=99#p1572">p. 1572</a>]. High-risk patients may consider a 130/80 mm Hg target [<a href="?chapter=99#p1572">p. 1572</a>]. Current practice targets BP &lt;130/80 mm Hg for healthy and complex/intermediate groups when safe, reducing vascular events.
+<strong>Statins benefit within 1–2 years</strong> unless end-stage [<a href="?chapter=99#p1571">p. 1571</a>]. Current guidance estimates statin time to benefit at 2.5 years. The earlier blood pressure target was &lt;140/90 mm Hg for most older adults with diabetes [<a href="?chapter=99#p1572">p. 1572</a>]. High-risk patients may consider a 130/80 mm Hg target [<a href="?chapter=99#p1572">p. 1572</a>]. Current practice targets BP &lt;130/80 mm Hg for healthy and complex/intermediate groups when safe, reducing vascular events.
 
 </details>
 

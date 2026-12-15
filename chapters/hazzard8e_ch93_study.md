@@ -140,7 +140,7 @@ Regular skin exams, sun protection, and monthly self-checks; close node checks f
 | Modality | Regimen or technique | Cure rate and geriatric notes |
 | --- | --- | --- |
 | Cryotherapy | Liquid nitrogen (−196°C), ~10-second spray, thaw, repeat | Gold standard for isolated AKs; timed with local anesthesia or thermocouples for selected BCC/SCC |
-| Topical 5-fluorouracil (5-FU) 5% | Twice daily, 2–4 weeks (AK); 3–6, up to 10–12 weeks (superficial BCC) | Inhibits thymidylate synthetase; thought to outperform imiquimod for AKs; same efficacy and safety in older adults |
+| Topical 5-fluorouracil (5-FU) 5% | Hazzard gives once daily up to 4 weeks for AK [<a href="?chapter=93#p1461">p. 1461</a>]. FDA label for AK: apply twice daily. Usual AK duration is 2–4 weeks. Superficial BCC (FDA label): at least 3–6 weeks. Up to 10–12 weeks may be required. | Inhibits thymidylate synthetase; thought to outperform imiquimod for AKs; same efficacy and safety in older adults |
 | Topical imiquimod 5% | AK (face/scalp): 2×/week × 16 weeks; superficial BCC (≤2.0 cm trunk/neck/extremities): 5×/week × 6 weeks | Toll-like receptor-7 (TLR-7) agonist; local irritation common; equivalent older-adult safety |
 | Photodynamic therapy (PDT) | 5-aminolevulinic acid (ALA) converted to porphyrins, then visible-light + oxygen activation | Good cosmesis for nonsurgical patients; head/scalp pain drives discontinuation (offer cold air/analgesia) |
 | Electrodesiccation & curettage (ED&C) | Curettage plus electrodesiccation × 2–4 cycles | 91%–97% 5-year cure for low-risk BCC/SCC, thick AKs, SCC in situ; for low-risk tumors in low-risk areas |
@@ -170,7 +170,7 @@ Before checkpoint immunotherapy, screen carefully for autoimmune disease and sol
 
 Regular clinician skin exams, sun protection, and monthly self-checks are essential. For SCC, follow-up prioritizes regional lymph nodes during the first 2 years. For **low-risk BCC in low-risk sites** with limited life expectancy, some providers offer active surveillance; it is not the standard of care but can avoid unnecessary treatment.
 
-<p class="section-sources">Sources: <a href="?chapter=93#p1456">Hazzard p. 1456–1463</a></p>
+<p class="section-sources">Sources: <a href="?chapter=93#p1456">Hazzard p. 1456–1463</a>; dosing for topical 5-fluorouracil 5% cream, imiquimod 5% cream (superficial BCC), vismodegib (Erivedge), and sonidegib (Odomzo): FDA labels.</p>
 
 ## Melanoma
 
@@ -238,7 +238,7 @@ Noninvasive lentigo maligna has nonsurgical options when surgery is unsuitable. 
 
 Radiolabeled colloid and blue dye locate the **sentinel lymph node (SLN)** during wide excision. Sentinel lymph node biopsy (SLNB) carries 5%–10% complications (infection, seroma, lymphedema) yet remains appropriate in fit adults aged ≥75. Hazzard cites older AJCC 7th-edition criteria (>1 mm, or 0.76–1.0 mm with high-risk features). It also cites routine completion lymph node dissection (CLND).
 
-> Current practice (not the book): AJCC 8th edition drops mitotic rate; T1b is 0.8–1.0 mm or <0.8 mm ulcerated. NCCN recommends SLNB for tumors >1 mm or ulcerated T1 and considers it at 5%–10% nodal risk (such as 0.75–1.0 mm). Nodal ultrasound surveillance replaces routine completion lymphadenectomy — AJCC 8th edition, 2017; MSLT-II trial, 2017 (Harrison 22e, p. 603).
+> Current practice (not the book): AJCC 8th edition drops mitotic rate; T1b is 0.8–1.0 mm or <0.8 mm ulcerated. ESMO recommends SLNB for clinically node-negative tumors thicker than 1.0 mm, discusses it for pT1b, and omits it routinely in pT1a (NCCN also recommends it for ulcerated pT1) — ESMO cutaneous melanoma guideline. Nodal ultrasound surveillance replaces routine completion lymphadenectomy — AJCC 8th edition, 2017; MSLT-II trial, 2017 (Harrison 22e, p. 603).
 
 **Algorithm — melanoma biopsy and sentinel lymph node staging (p. 1467)**
 
@@ -258,19 +258,19 @@ Dabrafenib plus trametinib preserves efficacy in older adults. However, older pa
 
 Checkpoint inhibitors maintain efficacy and safety in older trial enrollees. **Ipilimumab** blocks cytotoxic T-lymphocyte-associated protein 4 (CTLA-4). Nivolumab and pembrolizumab block programmed cell death receptor 1 (PD-1). Monitor closely for severe or fatal immune-mediated hepatitis, pneumonitis, colitis, endocrinopathies, and nephritis.
 
-> Current practice (not the book): Adjuvant PD-1 treats stage IIB–III, and neoadjuvant immunotherapy precedes macroscopic stage III surgery. Metastatic therapy uses combined checkpoint blockade (started first in BRAF-mutant disease) or BRAF-MEK inhibition — Harrison 22e, pp. 603–606, 2025; KEYNOTE-716 trial, 2022; NADINA trial, 2024.
+> Current practice (not the book): Adjuvant checkpoint immunotherapy is considered in stage IIB–IIC and resected stage III except eighth-edition stage IIIA with nodal tumor burden under 1 mm (where it is generally not standard), and neoadjuvant immunotherapy precedes macroscopic stage III surgery — ESMO cutaneous melanoma guideline. Metastatic therapy uses combined checkpoint blockade (started first in BRAF-mutant disease) or BRAF-MEK inhibition — Harrison 22e, pp. 603–606, 2025; KEYNOTE-716 trial, 2022; NADINA trial, 2024.
 
 Asymptomatic **stage I melanoma** requires no routine lab screening. Also skip routine computed tomography (CT), positron emission tomography (PET), or magnetic resonance imaging (MRI). In stage II, use symptom-directed imaging.
 
 Imaging in asymptomatic stage III is discretionary. Stage IV requires tissue confirmation when feasible, full staging imaging, and serum lactate dehydrogenase (LDH).
 
-<p class="section-sources">Sources: <a href="?chapter=93#p1463">Hazzard p. 1463–1469</a>; Harrison 22e, pp. 601, 603; Abbasi et al., <em>Arch Dermatol</em> 2008.</p>
+<p class="section-sources">Sources: <a href="?chapter=93#p1463">Hazzard p. 1463–1469</a>; Harrison 22e, pp. 601, 603; Abbasi et al., <em>Arch Dermatol</em> 2008; ESMO cutaneous melanoma guideline, 2025.</p>
 
 ## Merkel cell carcinoma
 
 **Merkel cell carcinoma (MCC)** is a rare, aggressive neuroendocrine skin cancer with a predilection for older adults. Five-year overall survival is 51% in localized disease and falls to 14% with distant metastases. Major risks are UV exposure, chronic immunosuppression, and Merkel cell polyomavirus (MCPyV) in 8 of 10 tumors.
 
-In older adults, MCC typically arises on sun-exposed head and neck skin (versus the trunk in younger adults). It forms a painless, rapidly growing red-to-purple nodule over ~3 months. The **AEIOU mnemonic** summarizes features: Asymptomatic, Expanding rapidly, Immune suppression, Older age (>50), and UV-exposed site. Lesions are often mistaken initially for cysts, boils, or inflamed follicles.
+In older adults, MCC typically arises on sun-exposed head and neck skin (versus the trunk in younger adults). It forms a painless, rapidly growing red-to-purple nodule over ~3 months. The **AEIOU mnemonic** summarizes features: Asymptomatic, Expanding rapidly, Immune suppression, Older age (>50), and UV-exposed site (Harrison [p. 607]). Lesions are often mistaken initially for cysts, boils, or inflamed follicles.
 
 Under AJCC 8th edition, **stage I** is local disease with a primary ≤2 cm. Stage II is local disease with a larger tumor. Stage III is regional nodal disease, and stage IV is distant spread.
 
@@ -278,7 +278,7 @@ Even small primaries carry ≥15%–20% risk of occult nodal spread. Localized c
 
 > Current practice (not the book): Checkpoint inhibitors (avelumab, pembrolizumab, retifanlimab) replace chemotherapy first-line in advanced MCC, and sentinel node biopsy is recommended for clinically node-negative patients fit for radical treatment — ESMO-EURACAN MCC guideline, 2024 (Harrison 22e, p. 609).
 
-<p class="section-sources">Sources: <a href="?chapter=93#p1469">Hazzard p. 1469–1470</a></p>
+<p class="section-sources">Sources: <a href="?chapter=93#p1469">Hazzard p. 1469–1470</a>; Harrison 22e, pp. 607, 609.</p>
 
 ## Nuances in treatment and geriatric principles
 
@@ -307,7 +307,7 @@ Near the end of life, **active nonintervention** can reasonably be considered fo
 | >6 mm | Melanoma ABCDE diameter warning cutoff | — |
 | >5 / >9 / >19 mm | High-risk keratinocyte carcinoma diameter: mask/genital/acral; cheek/neck/scalp; trunk/limbs | — |
 | −196°C (~10 s × 2) | Liquid nitrogen cryotherapy for isolated actinic keratoses | — |
-| Twice daily 2–4 wk | Topical 5-fluorouracil 5% cream for AKs | — |
+| Twice daily, 2–4 wk (FDA label). Hazzard [<a href="?chapter=93#p1461">p. 1461</a>]: once daily up to 4 wk | Topical 5-fluorouracil 5% cream for AKs | — |
 | 2×/wk × 16 wk; 5×/wk × 6 wk | Imiquimod 5% for AKs; superficial BCC ≤2.0 cm | — |
 | 4–10 mm / 1–3 mm | Standard keratinocyte carcinoma excision margin / Mohs surgery stage width | — |
 | >15 yr | Keratinocyte carcinoma radiation therapy not ideal if life expectancy exceeds this | — |
@@ -316,11 +316,11 @@ Near the end of life, **active nonintervention** can reasonably be considered fo
 | Years 1–2; 5 yr | Peak SCC recurrence window; horizon for 30%–50% second keratinocyte carcinoma | — |
 | 2 mm | Narrow full-thickness biopsy margin for suspected melanoma (no superficial shave) | — |
 | 0.5–1.0 / 1 / 1–2 / 2 cm | Melanoma wide excision: in situ; ≤1.0; >1.0–2.0; >2.0 mm thick (NCCN; Harrison 22e) | — |
-| >1 mm; T1b | Melanoma SLNB recommended (AJCC 8th T1b: 0.8–1.0 mm or ulcerated <0.8 mm); considered at 0.75–1.0 mm (Hazzard: 0.76–1.0 mm + risk feature) | — |
+| >1 mm, or ulcerated T1 | Melanoma SLNB recommended (NCCN; Harrison [p. 603]). Discuss/consider at 0.75–1.0 mm (5%–10% nodal risk). AJCC eighth-edition T1b is 0.8–1.0 mm or ulcerated <0.8 mm. Hazzard: consider SLNB for >1 mm or 0.76–1.0 mm with high-risk features | — |
 | Stage IIB–III | Adjuvant anti-PD-1 immunotherapy today (Harrison 22e; Hazzard: often considered in stage II) | — |
 | ≤2 cm | Stage I Merkel cell carcinoma primary diameter (AJCC 8th) | — |
 
-<p class="section-sources">Sources: <a href="?chapter=93#p1455">Hazzard pp. 1455–1471</a></p>
+<p class="section-sources">Sources: <a href="?chapter=93#p1455">Hazzard pp. 1455–1471</a>; dosing: FDA labels (fluorouracil 5% cream, imiquimod 5% cream, Erivedge, Odomzo); melanoma staging and SLNB: Harrison 22e, pp. 603–606, AJCC 8th edition (Gershenwald et al., 2017), MSLT-II (Faries et al., 2017).</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-02207f011b9ce911fa8d7efa,mcq-03212a29c6c5136df49162da,mcq-18c32735090147ca21409515">Asked 3x · 2025, 2024, 2023</a></p>
 
 ## Israeli context
@@ -339,7 +339,7 @@ Near the end of life, **active nonintervention** can reasonably be considered fo
 
 <details class="study-self-check" data-check-key="93s:recall-1"><summary>When does a presumed actinic keratosis require biopsy, and what mechanisms distinguish cryotherapy, 5-fluorouracil, imiquimod, and photodynamic therapy?</summary>
 
-<strong>Biopsy thick, indurated, hypertrophic, or unresponsive lesions</strong> to exclude SCC; −196°C cryotherapy freezes, 5-FU blocks thymidylate synthetase, imiquimod activates TLR-7, PDT photoactivates ALA-porphyrins. (<a href="?chapter=93#p1457">p. 1457</a>)
+<strong>Biopsy thick, indurated, hypertrophic, or unresponsive lesions</strong> to exclude SCC; −196°C cryotherapy freezes, 5-FU blocks thymidylate synthetase, imiquimod activates TLR-7, PDT photoactivates ALA-porphyrins. [<a href="?chapter=93#p1457">pp. 1457</a>, <a href="?chapter=93#p1460">1460–1461</a>]
 
 </details>
 
@@ -363,7 +363,7 @@ Near the end of life, **active nonintervention** can reasonably be considered fo
 
 <details class="study-self-check" data-check-key="93s:recall-5"><summary>How did AJCC 8th edition and MSLT-II change melanoma sentinel lymph node biopsy thresholds and completion lymph node dissection?</summary>
 
-<strong>Discuss SLNB for T1b (0.8–1.0 mm, or ulcerated <0.8 mm), recommend it >1.0 mm, use ultrasound over CLND</strong>; MSLT-II showed 86% vs 86% melanoma-specific survival and 24.1% vs 6.3% lymphedema. (<a href="?chapter=93#p1468">p. 1468</a> for Hazzard's older criteria; AJCC 8th edition, 2017; MSLT-II, 2017)
+<strong>Recommend SLNB for >1 mm or ulcerated T1 tumors (discuss/consider for thinner non-ulcerated lesions)</strong> (Harrison [p. 603]; Hazzard [<a href="?chapter=93#p1468">p. 1468</a>]). <strong>In MSLT-II, nodal observation replaced routine CLND with similar 3-year melanoma-specific survival (86% vs 86%)</strong> and less lymphedema.
 
 </details>
 
