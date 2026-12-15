@@ -678,12 +678,6 @@
       "sha256": "06ed789e47aa464870bc95fff51bc44691cc4ba7480aad4eadb4f044eb0fe1ba",
       "source": "Harrison 22e"
     },
-    "question/mcq-4bed59ae3cf1737ee204e0c1/opening@823ddb53c5e7bce7efca2f306ab1f8778de526eab566d5ca58eab21caab173b6": {
-      "firstSix": "Constitutional symptoms are common and may",
-      "locator": "p. 1603",
-      "sha256": "ca7c4dc3fd5e5756fc4749e350ec517606b04138ad62c255f2d8de2215c25704",
-      "source": "Hazzard 8e"
-    },
     "question/mcq-4bed59ae3cf1737ee204e0c1/opening@de2018b508859de1a9c850f858ee8b8f4c05717c26d1691a18414c51e4bbe47f": {
       "firstSix": "The most prevalent symptoms include headache",
       "locator": "p. 1603",
@@ -1512,12 +1506,6 @@
       "sha256": "bf31f90e9e6451166e3a1b79fb84c616a6a2c4c3d86ae08f902a8540a8143d8b",
       "source": "Hazzard 8e"
     },
-    "question/mcq-2f73a8a4d4704bd22e35f5be/opening@0bccb06296de12abd974794e57fca2576121b9720deeee10a5f9fa0771d28d09": {
-      "firstSix": "In the home setting the catheter",
-      "locator": "p. 715",
-      "sha256": "6283dc078a580b55db02f8a747e97822253219f0c65d35e23970c266623c1cce",
-      "source": "Hazzard 8e"
-    },
     "question/mcq-2f73a8a4d4704bd22e35f5be/opening@1526aea86621db171e41c6967829dfef846527dc866defad4f56d2f81c9b21a1": {
       "firstSix": "Studies conducted largely among younger paraplegic",
       "locator": "p. 715",
@@ -1788,12 +1776,6 @@
       "sha256": "4748edefdd3965bd9ea064d8b50a86a0319948b7b254b9b4731f2d7ac6fabb10",
       "source": "Hazzard 8e"
     },
-    "question/mcq-5e50bd9cd46f472c7e711150/option/2@1310d6edf6ffd3af2b3e3e8294c13f7cd26efe28a9783ffa3de7971ccd950e54": {
-      "firstSix": "CPAP is usually effective in eliminating",
-      "locator": "p. 649",
-      "sha256": "4748edefdd3965bd9ea064d8b50a86a0319948b7b254b9b4731f2d7ac6fabb10",
-      "source": "Hazzard 8e"
-    },
     "question/mcq-5f7d0f91fb93252ece4cd37e/option/2@e6185714e7653e62b6f61526c7739aeabe7d8d61d46160571d607c81fe642d62": {
       "firstSix": "n engl j med 390 16",
       "locator": "PDF p. 3",
@@ -1913,12 +1895,6 @@
       "locator": "section: TABLE 2",
       "sha256": "df11459d086dc98d552dd80f6bd8b4a3aa3c0b0afd0bb66ae8107f9da40dafaa",
       "source": "guidelines/PMC12478568-AGS-Beers-2023-fulltext.txt"
-    },
-    "question/mcq-72a136f4a9ba1ace859fd966/option/1@92436b0e0a1e72e8b2d011e8022eb6459832286097978b9cc2c22b385fc30cff": {
-      "firstSix": "Usually appendicular lean mass skeletal muscle",
-      "locator": "p. 735",
-      "sha256": "beae9d174dad3501dea1c71a0ff8f4a46701e26f47260e7bdf3698f5720f784c",
-      "source": "Hazzard 8e"
     },
     "question/mcq-72a136f4a9ba1ace859fd966/option/1@e8d7927e37860bdd6efb0afada50fbe062403c21c4be8d39ddc508e60d600521": {
       "firstSix": "The first has the widest evidence",
@@ -2562,12 +2538,6 @@
       "sha256": "5f90db986e6c426a60733bd1659685aa9594eb9b747c8583d69acee6921a2d77",
       "source": "Hazzard 8e"
     },
-    "question/mcq-c41e889858f55a10b59c3c67/option/2@bbca2603fe1d5ab065d3906536aadb3dde6e2c5a8f895633b5f3aa06d600837d": {
-      "firstSix": "PVR values of less than 100",
-      "locator": "p. 707",
-      "sha256": "d8f01d101894d954fde5bcbe2f765d75bb79a244a666010e1bc9cc0a6391e328",
-      "source": "Hazzard 8e"
-    },
     "question/mcq-c41e889858f55a10b59c3c67/option/3@21b7332a4b7504c099eae714b8e66cc87194ae5f37fda2c0bf64fa526f5cb62b": {
       "firstSix": "Functional incontinence results when an older",
       "locator": "p. 704",
@@ -2596,12 +2566,6 @@
       "firstSix": "The upcoming TAME Targeting Aging by",
       "locator": "p. 60",
       "sha256": "35510134a1e057b92a907bf0544765071d89d8adfea401c06400d9744df640d4",
-      "source": "Hazzard 8e"
-    },
-    "question/mcq-c937e68bd7bfe9a1b0f3123b/option/0@2fa4cdeea428b4df43ecb9c3a70dca4d2e76200e6b9966ffa23935c4861e7415": {
-      "firstSix": "Many patients can be treated with",
-      "locator": "p. 707",
-      "sha256": "abda64ecf1b576c9639304c93d53c46f0ecbdd435536385dc446900abd034d70",
       "source": "Hazzard 8e"
     },
     "question/mcq-c937e68bd7bfe9a1b0f3123b/option/0@d6e38b265780b6d3cf9a3d7eeb1dbcc3b3d684d6bd061680a711a96f0155b86e": {
@@ -3372,12 +3336,6 @@
       "sha256": "6ee96ca201bf96b40c0c726e9266109d641ee24f827bcedea5637a86539f1a14",
       "source": "Hazzard 8e"
     },
-    "question/mcq-5247ac9361ebd454c1b5a0c4/option/2@0b38e77752245dc1e0b4b05ca84c95c9b2a7ac94009c32c224da66bc3cd4522c": {
-      "firstSix": "5.2 Hypotension Bradycardia and Sinus Arrest",
-      "locator": "PDF p. 6",
-      "sha256": "2e8469b5c9ea3762b0b49a5c2c30845bcb233354a4c08b4ea2485047f11fa120",
-      "source": "guidelines/Precedex-dexmedetomidine-FDA-label-2026.pdf"
-    },
     "question/mcq-533f173c608bd82b3914a8b5/option/2@df7beb39d12d11dbc4e39055a1efa4d2b54856490f27bdbd576e29f308106bea": {
       "firstSix": "These processes reduce TLC with age",
       "locator": "p. 1231",
@@ -3430,12 +3388,6 @@
       "firstSix": "However these side effects are quite",
       "locator": "p. 1225",
       "sha256": "6ee96ca201bf96b40c0c726e9266109d641ee24f827bcedea5637a86539f1a14",
-      "source": "Hazzard 8e"
-    },
-    "question/mcq-5a09d3c3f32ba23ab592dd22/option/3@aeefa0c0449678389f52601630c0949175c80c5af7c5176ee7d562ea9451c55b": {
-      "firstSix": "Of these only statins alone or",
-      "locator": "p. 1141",
-      "sha256": "87f7a1c1db037b7f8dfa86900f09802ba2f26d6743f719075f5557ac7d1a4fc8",
       "source": "Hazzard 8e"
     },
     "question/mcq-5ef00c1fb1529c65db806330/option/3@6ff3a3bb72d5a351db479fd2171a165ea71ce41a61e05cf9d76e1fb13fc8cef6": {
@@ -4320,12 +4272,6 @@
       "sha256": "a1fd6344fbe2ba64c73007a42eb784b8777daba014f28fd0616bdaf4a3863c15",
       "source": "guidelines/PMC12478568-AGS-Beers-2023-fulltext.txt"
     },
-    "question/mcq-fc12427d6072e3e6343cc8e5/option/2@1a649f0d8a0a325b4c451120c6c9ae58febd14ca305f6a99b70d87a7c3cdaabd": {
-      "firstSix": "Mirtazapine 7.5 30 45 Dry mouth",
-      "locator": "p. 929",
-      "sha256": "804293f1d1b210e5fb1e128aeb8fba06114954c81007ee69770b438533916758",
-      "source": "Hazzard 8e"
-    },
     "question/mcq-fc12427d6072e3e6343cc8e5/trap@5ee96cfe2c83d430ff3d04e0ddd2ead25432890d1b039ff9a8b8c732876a14f7": {
       "firstSix": "Mirtazapine 7.5 30 45 Dry mouth",
       "locator": "p. 929",
@@ -5198,12 +5144,6 @@
       "firstSix": "Despite the huge impact these seemingly",
       "locator": "p. 450",
       "sha256": "266dc9feef4ed5a7b259f77331477d9b19609024c764063c66476c66e913d1cc",
-      "source": "Hazzard 8e"
-    },
-    "question/mcq-8522129fa92613c5c12b561c/option/2@e1cfb3290f30ff9bfa0cad4b8c857c582b57c770c29acbb1878b1113b3acb9e9": {
-      "firstSix": "Reasons include not aligning therapy with",
-      "locator": "p. 449",
-      "sha256": "55efd3c6bd3eff22449e3c73da4b4c80717e2a2e1117bc1c8351fe814e7ba524",
       "source": "Hazzard 8e"
     },
     "question/mcq-8522129fa92613c5c12b561c/option/3@6d3e3b92d183fe60b3a2f04becc98f9dab236cf73302ff220f151f14460fa911": {
@@ -7125,12 +7065,6 @@
       "sha256": "091edfdc89510cd2cd363b2b80a39fe639d29b01a564f9c0f308116ff3f4c823",
       "source": "Hazzard 8e"
     },
-    "question/mcq-4022e7f03af5b3eaeb7ba769/opening@e5753f516ab2ee5f949aaded2828635adb507109bef373f94bcac1a4026b0e09": {
-      "firstSix": "Administer recommended vaccines if vaccination history",
-      "locator": "section: Administer recommended vaccines",
-      "sha256": "f9619326a52171cf165bd6a39403c52523cf0b1c71b00265279fd00421bc40a8",
-      "source": "guidelines/CDC-2025-Adult-Immunization-Schedule-Notes-page.html"
-    },
     "question/mcq-4022e7f03af5b3eaeb7ba769/option/1@14ecc5346f62d7ae5555f2bae771b7b8c8299e5a234fd49bec9c3e7089c0c065": {
       "firstSix": "מומלץ לחסן גם את מי שחוסן",
       "locator": "PDF p. 8",
@@ -7267,12 +7201,6 @@
       "firstSix": "The core features of DLB are",
       "locator": "p. 983",
       "sha256": "bfe771c0db107f672f70b8483b362f79b963b99c9d474a62aca834eb1e1ebc92",
-      "source": "Hazzard 8e"
-    },
-    "question/mcq-5f5bd52885b3e44f366df72b/option/0@a744ef922b23111c055a4ea9ac832c87f3a6c33f0d02cd10b560cc371fb9d570": {
-      "firstSix": "Avoid using prescription appetite stimulants or",
-      "locator": "p. 264",
-      "sha256": "43749ab8e50647e44d81e232ca87b9499454145e7068cabe1061de3c9ebdc690",
       "source": "Hazzard 8e"
     },
     "question/mcq-6592a4a2447a4a4222a125e5/option/0@c2465f12526a3ae4b21319df14ca8555dc45e8178b1359ba7d4005c2a838fef1": {
@@ -7460,12 +7388,6 @@
       "firstSix": "The most established high-risk factors for",
       "locator": "p. 642",
       "sha256": "f425da3444f74795c50e56fc5850538384a37e0ff715e6b8c19a0e38187c7ea5",
-      "source": "Harrison 22e"
-    },
-    "question/mcq-7edac86c45eaf0d742915980/option/3@068e965c609433f1f9f41d12abdd15e5eccccc05f32a4dfadfd47df33ceb3ee7": {
-      "firstSix": "Less common risk factors include chronic",
-      "locator": "p. 642",
-      "sha256": "d52a071a9bee6097fe7e136fe120a03c71127108ba6874b1ccc9e72428d123a5",
       "source": "Harrison 22e"
     },
     "question/mcq-7edac86c45eaf0d742915980/trap@3201963f32b74b24eafede630887ef6736fd58bb231f0795347d2430bb95f692": {
@@ -7690,12 +7612,6 @@
       "sha256": "fee09eae7f50fbf6f5bee0345f1a38724f8f3e82706b7472fe5edac0d4abed4e",
       "source": "guidelines/Brookdale-2018-Elderly-65plus-in-Israel-Facts-and-Figures-Hebrew.pdf"
     },
-    "question/mcq-b53c26359f2994f24955cccd/option/1@fd860272bd8a0e5c7a055621ca623abb2117eba84bad4bd156a308adea074681": {
-      "firstSix": "Ocular involvement in cases of bullous",
-      "locator": "section: Abstract",
-      "sha256": "3b26c14237a61420030809f6a1de2d29f8aafca895ff5e29f2ac58e722f4f4e3",
-      "source": "guidelines/PubMed-35136583-Kate-2021-ocular-BP.xml"
-    },
     "question/mcq-b53c26359f2994f24955cccd/trap@3672281fc90b24ba0fab743281e16b9cfa619c40d8d57414dd775038f113eac5": {
       "firstSix": "Bullous pemphigoid can present with an",
       "locator": "section: Abstract",
@@ -7739,12 +7655,6 @@
       "source": "Hazzard 8e"
     },
     "question/mcq-bec9f7bc700b6732cb9a08cd/opening@abcd811a6b6dbcc6980c7a19adf40d7bc3c808f8771f109fd1abb4ade0e92c12": {
-      "firstSix": "TABLE 44-3 EFFECT OF COMMON DRUGS",
-      "locator": "p. 658",
-      "sha256": "dbe59ee4db5579ee3ea65308d70f45159700bcbe1937c03f4f1af71aefb8fae3",
-      "source": "Hazzard 8e"
-    },
-    "question/mcq-bec9f7bc700b6732cb9a08cd/option/0@532284f7e3f047f77314da0258e13aa8549af384b63f2a99db5f8cc2f9061ad7": {
       "firstSix": "TABLE 44-3 EFFECT OF COMMON DRUGS",
       "locator": "p. 658",
       "sha256": "dbe59ee4db5579ee3ea65308d70f45159700bcbe1937c03f4f1af71aefb8fae3",
