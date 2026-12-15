@@ -2,6 +2,13 @@
   "schema": 1,
   "releases": [
     {
+      "version": "v794",
+      "date": "2026-12-15",
+      "changes": [
+        "Source-checked corrections to the held questions, Study pages and cards; four official questions filed under their teaching chapter"
+      ]
+    },
+    {
       "version": "v793",
       "date": "2026-12-15",
       "changes": [
