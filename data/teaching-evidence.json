@@ -24644,12 +24644,6 @@
       "sha256": "168d3ea55dddbbc721fae1cbd7991ab674137d729737eed1bb4d68ef214f4092",
       "source": "Hazzard 8e"
     },
-    "question/mcq-10163f2b99f5abe875d7d917/key-note@dbb2be59b8da29e7b2628d8dc6f939a3a7644605e18cb064eb4c834f4ebed63d": {
-      "firstSix": "As RA has been linked to",
-      "locator": "p. 388",
-      "sha256": "04b99090dad6545964591dfb4f71e2057406fc27273f43c0701bc7821ae9ac35",
-      "source": "Hazzard 8e"
-    },
     "question/mcq-10163f2b99f5abe875d7d917/opening@e2857c6602f77e12bc5e80d91bae4709df88d75b7415c60570cdf34dd02e74f2": {
       "firstSix": "Because many older adults are taking",
       "locator": "p. 388",
@@ -24732,12 +24726,6 @@
       "firstSix": "Severity of head injury is defined",
       "locator": "p. 994",
       "sha256": "570642ad96868044225171439a171a15989068cb4b5f9a0774a0dfd10f67840e",
-      "source": "Hazzard 8e"
-    },
-    "question/mcq-17e66840ae11bd49e4b668cf/option/1@20165bbf8c41e7bfe3e7d72b61316effca34195f6fff0e353dd57210944dd8dc": {
-      "firstSix": "Venlafaxine IR 37.5 25 50 225",
-      "locator": "p. 929",
-      "sha256": "0a63a90a8691c696a2c0be982f61586aee64cacd9c18696c3f3d8d6855a08331",
       "source": "Hazzard 8e"
     },
     "question/mcq-17e66840ae11bd49e4b668cf/option/1@9ddc0bce6ac7171813e527808e6bd6b36841135580fa7eb13f17b40f4df3418d": {
@@ -27134,12 +27122,6 @@
       "sha256": "1d3690d010276e341a0c71c7290ec435922bdebc05ddcf07b9e5d778574832b3",
       "source": "Hazzard 8e"
     },
-    "question/mcq-db9b505b636e803c1bb580ce/opening@22b8298782ab313569d1f1ee848c4441be132b64019b711b34b113c4dcf97a72": {
-      "firstSix": "Diabetes mellitus and cardiovascular disease two",
-      "locator": "p. 489",
-      "sha256": "fcbf67f5043f9e3b913b90adaf99371fbcd7f25c01e41ad3a99450b06413093f",
-      "source": "Hazzard 8e"
-    },
     "question/mcq-ddd64aa1ef33a9a0ecab66a2/option/0@7bede9b622eee332348eb29902276e5c886fc25cd25807c52faec1a0ba535b61": {
       "firstSix": "הודעת הרופא הסבור שיש צורך בבדיקה",
       "locator": "PDF p. 3",
@@ -27248,12 +27230,6 @@
       "sha256": "3892cd3c5a39f3318c372518c7db646e37a55dd3fc2f3e2149cb39bf84b750c9",
       "source": "Harrison 22e"
     },
-    "question/mcq-e8fbf59e92a0a0a40cd5bae1/option/0@5f57108ef204ebbd0a8cefc40c008242439579234658fccb221dd056960e7bb1": {
-      "firstSix": "TABLE 87-11 PHARMACOLOGIC TREATMENT OF CONSTIPATION",
-      "locator": "p. 1378",
-      "sha256": "1f731f3128650f9f4f63202fad25bd6d22e1920d46f7f448f52f6c65857e10e8",
-      "source": "Hazzard 8e"
-    },
     "question/mcq-edb56cc276c9ff8b92f5efb3/opening@7a12b01e7af98cf6e25387afbbfe704a43a1c82375ba4fc37235575436bea6fc": {
       "firstSix": "Vancomycin may be associated with AKI",
       "locator": "p. 2377",
@@ -27342,12 +27318,6 @@
       "firstSix": "Studies suggest that older adults present",
       "locator": "p. 1437",
       "sha256": "bf2c107fab42c86cd885ec055eb490a43ef62d28e41b412f7f1a54b2f673b627",
-      "source": "Hazzard 8e"
-    },
-    "question/mcq-f9ddad4ce7003ed68fcf7bd8/option/2@102bc1ca460ecfe6f36d5743700922bc8c15564aa3e02bbc57d27da940e70081": {
-      "firstSix": "In randomized studies older adults are",
-      "locator": "p. 1437",
-      "sha256": "4d6c703e0cf7d2a63c648656ea16b294677011f2c3aa5c75b91d8ac900018e55",
       "source": "Hazzard 8e"
     },
     "question/mcq-f9ddad4ce7003ed68fcf7bd8/trap@1e551dbe428dee5f0878fdef5cee3982fdefb948d1d855325a35339c5a75ee80": {
@@ -27456,12 +27426,6 @@
       "firstSix": "In some persons TST reactivity wanes",
       "locator": "p. 1401",
       "sha256": "e69527ffc1ada6a76f01c40ddb2843d1a411dc10e0b8215149a8d62f0bbe04b3",
-      "source": "Harrison 22e"
-    },
-    "study/104s/sentence/10473fb0da7a045b498b@10473fb0da7a045b498b182ec41b98ea6f040fe592a23c7e6648e55a89cc7dce": {
-      "firstSix": "FUO was originally defined by Petersdorf",
-      "locator": "p. 149",
-      "sha256": "2e8e49db9d37daf018f15212e789b32f57407ed1c4c04778441401ba6d8ea17d",
       "source": "Harrison 22e"
     },
     "study/36s/sentence/cef1427dbb6e3feaae11@cef1427dbb6e3feaae11d7e228bc4a89db5f0850c9e14b1f942af504280800aa": {
