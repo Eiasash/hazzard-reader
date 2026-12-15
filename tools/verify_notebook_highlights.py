@@ -15,8 +15,8 @@ class QuietHandler(SimpleHTTPRequestHandler):
         pass
 
 
-# The displayed preview may shorten a word or suppress page credits. For a
-# changed passage, exercise the actual button and check the full original quote.
+# Older releases expand the quote. In the chapter archive the full saved words
+# are already in the link. Open its group and inspect the removal menu without deleting.
 ROWS = r"""(rows, saved) => {
   const seen=new Set(), errors=[], changed=[], links={}, archived={};
   for(const row of rows){
@@ -32,11 +32,15 @@ ROWS = r"""(rows, saved) => {
         url.searchParams.get('answerHighlight')!==id)errors.push(id);
       links[id]=link.href;
     }else{
-      const heading=row.closest('ul').previousElementSibling;
+      const archive=row.closest('details.nb-originals');
+      if(archive&&!archive.open)archive.querySelector(':scope > summary').click();
+      const heading=archive?.querySelector(':scope > summary .nb-heading')||row.closest('ul').previousElementSibling;
       const button=row.querySelector('button.nb-quote');
       const place=row.querySelector('a.nb-original-place[data-original-place]');
-      if(heading?.textContent!=='Saved text from an earlier version'||!button||!row.querySelector('.nb-quiet-remove')||
-          !place?.innerText.trim()||!place.getClientRects().length||!button.getClientRects().length){
+      const menu=row.querySelector('button.nb-row-actions[aria-haspopup="dialog"]');
+      if(heading?.textContent!=='Saved text from an earlier version'||
+          !place?.innerText.trim()||!place.getClientRects().length||
+          (archive?!menu?.getClientRects().length:!button?.getClientRects().length||!row.querySelector('.nb-quiet-remove'))){
         errors.push(id);continue;
       }
       const url=new URL(place.href);
@@ -46,6 +50,18 @@ ROWS = r"""(rows, saved) => {
         errors.push(id);continue;
       }
       archived[id]=url.href;
+      if(archive){
+        const original=place.querySelector('.nb-quote-text');
+        if(original?.textContent!==saved[id].text || !original.getClientRects().length ||
+            archive.parentElement.lastElementChild!==archive ||
+            getComputedStyle(original).whiteSpace==='nowrap')errors.push(id);
+        menu.click();
+        const sheet=document.getElementById(menu.getAttribute('aria-controls'));
+        if(!sheet?.open||!sheet.querySelector('[data-remove]')?.getClientRects().length)errors.push(id);
+        sheet?.close();
+        changed.push(id);
+        continue;
+      }
       if(!button.hasAttribute('aria-expanded')){
         errors.push(id);continue;
       }
