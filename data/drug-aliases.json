@@ -17506,8 +17506,8 @@
       "sources": [
         {
           "chapter": "99",
-          "page": 1559,
-          "quote": "a condition characterized by destruction of the insulin-producing β-cells of the endocrine pancreas, resulting in absolute deficiency"
+          "page": 1581,
+          "quote": "Use of insulin is required in patients with type 1 diabetes mellitus. Insulin also may be needed in patients with type 2 diabetes"
         }
       ],
       "questionExclusions": [
@@ -30030,6 +30030,9 @@
             "גאסטרו"
           ]
         }
+      ],
+      "brandTextExclusions": [
+        "GASTRO"
       ]
     },
     {
@@ -32976,6 +32979,9 @@
             }
           ]
         }
+      ],
+      "brandTextExclusions": [
+        "STUD"
       ]
     },
     {
@@ -40022,9 +40028,16 @@
       "aliases": [],
       "sources": [
         {
-          "chapter": "61",
-          "page": 945,
-          "quote": "daily dosing is now possible with a newly developed COMT inhibitor, opicapone. Adenosine A2A receptors are expressed in the striatum and a newly approved A2A-receptor antagonist (istradefylline"
+          "chapter": "74",
+          "page": 1138,
+          "quote": "a pharmacologic-based stress test (dobutamine, adenosine, or dipyridamole) can be performed."
+        },
+        {
+          "chapter": "77",
+          "page": 1206,
+          "quote": "Adenosine for acute SVT",
+          "printedOnly": true,
+          "image": "chapters/hazzard8e_ch77_table77-10_p1206.webp"
         }
       ],
       "israeliBrands": [
@@ -40225,13 +40238,7 @@
       "name": "Norepinephrine",
       "class": "Vasopressors",
       "aliases": [],
-      "sources": [
-        {
-          "chapter": "60",
-          "page": 929,
-          "quote": "SEROTONIN NOREPINEPHRINE REUPTAKE INHIBITORS"
-        }
-      ],
+      "sources": [],
       "israeliBrands": [
         {
           "name": "NORADRENALINE KALCEKS",
@@ -40271,19 +40278,26 @@
       "classSource": {
         "label": "ATC · C01CA03",
         "url": "https://atcddd.fhi.no/atc_ddd_index/?code=C01CA03"
-      }
+      },
+      "bankOnly": true,
+      "bankSources": [
+        {
+          "id": "mcq-05325a83dcf1494486f1b6d1",
+          "evidenceField": "option[3]",
+          "quote": "Norepinephrine"
+        },
+        {
+          "id": "pq-f8e370c4b8817391",
+          "evidenceField": "option[2]",
+          "quote": "Norepinephrine is the recommended first-line vasopressor for septic shock."
+        }
+      ]
     },
     {
       "name": "Epinephrine",
       "class": "Vasopressors",
       "aliases": [],
-      "sources": [
-        {
-          "chapter": "99",
-          "page": 1583,
-          "quote": "of responses to hypoglycemia with release of counterregulatory hormones such as epinephrine and glucagon occurring before a patient becomes symptomatic and aware of hypoglycemia. The initial"
-        }
-      ],
+      "sources": [],
       "israeliBrands": [
         {
           "name": "ADRENALINE AGUETTANT 0.1 MG/ML PRE-FILLED SYRINGE",
@@ -40678,6 +40692,19 @@
               ]
             }
           ]
+        }
+      ],
+      "bankOnly": true,
+      "bankSources": [
+        {
+          "id": "pq-4cba178646f6ae64",
+          "evidenceField": "option[2]",
+          "quote": "Intramuscular epinephrine"
+        },
+        {
+          "id": "pq-ef346120cc790c80",
+          "evidenceField": "option[2]",
+          "quote": "Give intramuscular epinephrine"
         }
       ]
     },
@@ -41745,9 +41772,9 @@
       "aliases": [],
       "sources": [
         {
-          "chapter": "61",
-          "page": 943,
-          "quote": "levodopa is also metabolized by catechol-O-methyltransferase (COMT) to form 3-O-methyldopa. Entacapone is a currently available COMT inhibitor. This agent extends the plasma half-life of levodopa"
+          "chapter": "45",
+          "page": 669,
+          "quote": "those taking digoxin, β-blockers, or α-methyldopa are most susceptible."
         }
       ],
       "classSource": {
@@ -44334,9 +44361,11 @@
       "aliases": [],
       "sources": [
         {
-          "chapter": "84",
-          "page": 1307,
-          "quote": "in the treatment of Crohn disease include sulfasalazine, mesalamine (5-aminosalicylic acid), and corticosteroids; all of these are well tolerated in the older adult population. However,"
+          "chapter": "101",
+          "page": 1624,
+          "quote": "Para-aminosalicylic acid",
+          "printedOnly": true,
+          "image": "chapters/hazzard8e_ch101_table101-10_p1624.webp"
         }
       ],
       "classSource": {
@@ -50542,9 +50571,9 @@
       "aliases": [],
       "sources": [
         {
-          "chapter": "47",
-          "page": 713,
-          "quote": "5-Alpha Reductase Inhibitor Inhibits type II 5-alpha reductase, interfering with conversion of testosterone to 5-alpha-dihydrotestosterone"
+          "chapter": "97",
+          "page": 1535,
+          "quote": "In the T Trials, compared to placebo, testosterone was associated with a moderate improvement in sexual function"
         }
       ],
       "israeliBrands": [
@@ -51874,7 +51903,8 @@
         }
       ],
       "brandTextExclusions": [
-        "SLEEP AID"
+        "SLEEP AID",
+        "TONIGHT"
       ],
       "classSource": {
         "label": "ATC · R06AA09",
@@ -56076,9 +56106,9 @@
       "aliases": [],
       "sources": [
         {
-          "chapter": "51",
-          "page": 765,
-          "quote": "for using PTH to treat severe osteoporosis (see further discussion below). Calcitonin is a hormone secreted by thyroidal C cells in mammals. Its main biologic effect is the inhibition of"
+          "chapter": "102",
+          "page": 1638,
+          "quote": "Calcitonin (2- to 4-week course) does have some additional analgesic effect in the acute stage."
         }
       ],
       "classSource": {
@@ -56104,7 +56134,7 @@
     },
     {
       "name": "Ivabradine",
-      "class": "Antiarrhythmics",
+      "class": "If-channel inhibitors",
       "aliases": [],
       "sources": [
         {
@@ -56114,8 +56144,8 @@
         }
       ],
       "classSource": {
-        "label": "ATC · C01EB17",
-        "url": "https://atcddd.fhi.no/atc_ddd_index/?code=C01EB17"
+        "label": "Hazzard 8e · p1183",
+        "url": "?chapter=76#p1183"
       }
     },
     {
@@ -62776,21 +62806,6 @@
       ],
       "israeliBrands": [
         {
-          "name": "ENHERTU",
-          "hebrewName": "אנהרטו",
-          "sourceUrl": "https://registries.health.gov.il/Medicines/167%2074%2036545%2000",
-          "registrations": [
-            {
-              "registrationNumber": "167 74 36545 00",
-              "sourceUrl": "https://registries.health.gov.il/Medicines/167%2074%2036545%2000",
-              "form": "POWDER FOR CONCENTRATE FOR SOLUTION FOR INFUSION",
-              "routes": [
-                "I.V"
-              ]
-            }
-          ]
-        },
-        {
           "name": "HERCEPTIN 600 MG/5 ML S.C.",
           "hebrewName": "הרספטין 600 מ\"ג/5 מ\"ל S.C",
           "sourceUrl": "https://registries.health.gov.il/Medicines/154%2080%2034547%2000",
@@ -62860,21 +62875,6 @@
           "searchNames": [
             "HERZUMA",
             "הרזומה"
-          ]
-        },
-        {
-          "name": "KADCYLA",
-          "hebrewName": "קדסיילה",
-          "sourceUrl": "https://registries.health.gov.il/Medicines/151%2063%2033939%2000",
-          "registrations": [
-            {
-              "registrationNumber": "151 63 33939 00",
-              "sourceUrl": "https://registries.health.gov.il/Medicines/151%2063%2033939%2000",
-              "form": "POWDER FOR CONCENTRATE FOR SOLUTION FOR INFUSION",
-              "routes": [
-                "I.V"
-              ]
-            }
           ]
         },
         {
@@ -66479,7 +66479,7 @@
     },
     {
       "name": "Mitotane",
-      "class": "Hormonal cancer therapies",
+      "class": "Adrenolytic antineoplastic agents",
       "aliases": [],
       "sources": [
         {
@@ -66910,7 +66910,7 @@
     },
     {
       "name": "Sodium phosphate",
-      "class": "Vitamins and minerals",
+      "class": "Osmotic laxatives",
       "aliases": [],
       "sources": [
         {
@@ -66920,8 +66920,8 @@
         }
       ],
       "classSource": {
-        "label": "ATC · B05XA09",
-        "url": "https://atcddd.fhi.no/atc_ddd_index/?code=B05XA09"
+        "label": "ATC · A06AD17",
+        "url": "https://atcddd.fhi.no/atc_ddd_index/?code=A06AD17"
       },
       "israeliCombinations": [
         {
@@ -67638,6 +67638,9 @@
             "סקטור"
           ]
         }
+      ],
+      "brandTextExclusions": [
+        "SECTOR"
       ]
     },
     {
@@ -74526,10 +74529,11 @@
       "aliases": [],
       "sources": [
         {
-          "chapter": "101",
-          "page": 1624,
-          "quote": "COL-3 Metrizamide (5-Amino) salicylic acid",
-          "printedOnly": true
+          "chapter": "40",
+          "page": 598,
+          "quote": "Aspirin (median lifespan only), salicylic acid",
+          "printedOnly": true,
+          "image": "chapters/hazzard8e_ch40_table-40-3_p598.webp"
         }
       ],
       "israeliBrands": [
@@ -76652,7 +76656,7 @@
     },
     {
       "name": "Acetaminophen + Orphenadrine",
-      "class": "Nonopioid analgesics",
+      "class": "Muscle relaxants",
       "aliases": [],
       "sources": [],
       "bankSources": [
@@ -76681,8 +76685,8 @@
       ],
       "bankOnly": true,
       "classSource": {
-        "label": "Ministry of Health",
-        "url": "https://registries.health.gov.il/Medicines/018%2008%2020537%2001"
+        "label": "ATC · M03BC51",
+        "url": "https://atcddd.fhi.no/atc_ddd_index/?code=M03BC51"
       }
     },
     {

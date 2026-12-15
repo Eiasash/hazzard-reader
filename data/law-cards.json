@@ -2154,8 +2154,7 @@
         "Carotid endarterectomy benefits appropriately selected patients with recent ipsilateral symptoms and high-grade stenosis, most strongly at 70% or greater. Benefit is greatest within two weeks; selection must account for comorbidity and a perioperative stroke/death risk no greater than 6%. [p.3451]",
         "Current practice (not the book): The validated ABCD² score gives two duration points at ≥60 minutes and one for a history of diabetes. At presentation, systolic pressure ≥140 or diastolic pressure ≥90 gives one point. The printed table’s >60 boundary differs at exactly 60 minutes — Johnston et al., 2007.",
         "Antiphospholipid syndrome is associated with stroke and may require long-term anticoagulation to prevent recurrence; the dedicated APS chapter supplies the additional hematologic associations tested in the linked question. [Harrison 22e, p3447]",
-        "Cerebral venous sinus thrombosis can present with headache, focal deficits or seizures. The page describes heparin treatment even when intracranial hemorrhage is present; this is a specific venous-thrombosis indication, not routine anticoagulation for every ischemic stroke. [Harrison 22e, p3447]",
-        "<cite class=\"study-locator\">The inherited rehabilitation question cites this page, but the page covers stroke mechanisms, thrombophilia and vascular disorders. It does not establish the claim that a particular early-rehabilitation window is the strongest functional-outcome predictor. [Harrison 22e, p3447]</cite>"
+        "Cerebral venous sinus thrombosis can present with headache, focal deficits or seizures. The page describes heparin treatment even when intracranial hemorrhage is present; this is a specific venous-thrombosis indication, not routine anticoagulation for every ischemic stroke. [Harrison 22e, p3447]"
       ],
       "sources": [
         {
@@ -2185,12 +2184,6 @@
           "basis": "Official reference row: Harrison · p. 3087 · Table 420.5 (refs_2022_subspec.pdf, Q91). Earlier-edition Harrison reference; edition is not specified in the official row. Mapped by ABCD2 risk after TIA to 22e ch. 438, Ischemic Stroke; no cross-edition page-number conversion.",
           "showBasis": true,
           "editionComparison": "Official key (IMA 2022-Jun Subspecialty official answer key, 2022_key.pdf, p.3, Q91): option ב — בן 62 , ברקע מחלת ריאות חסימתית, סוכרת ולחץ דם, לחצי דם 148/90 , שבמהלך האירוע הייתה לו חולשה קלה בצד ימין שחלפה לאחר שעה; option ד — בן 90 , ברקע יתר לחץ דם, לחצי דם 130/70 , שבמהלך האירוע הייתה לו חולשה קלה מצד שמאל שחפלה אחרי שעתיים. 22e in hand: ABCD2 weights age, blood pressure, weakness or speech disturbance, duration and diabetes. Table 438-5 prints the two-point duration band as >60 minutes, leaving exactly 60 minutes unstated; the two official accepted answers are retained without re-scoring. [p.3448]"
-        },
-        {
-          "id": "mcq-fb203b324e8a2bd294d852d4",
-          "sitting": "Hazzard",
-          "number": null,
-          "reference": "Hazzard Ch 62 — CEREBROVASCULAR DISEASE · Harrison Ch 438 — Ischemic Stroke"
         },
         {
           "id": "mcq-08ad58cb588514eb5cb52bcb",
@@ -6854,12 +6847,11 @@
       "id": "ima-harrison-22e-ch253",
       "title": "Harrison 22e ch. 253 - Approach to Supraventricular Arrhythmias",
       "direction": "ltr",
-      "citedInPastPapers": true,
       "coverage": "Cited-page reading",
       "editionNotice": "Harrison 22e; printed page numbers. Additional cited reading; this edition/chapter is not listed in P005-2026.",
       "provenance": "Original summaries from visually read rendered pages of the supplied local edition; coverage is limited to the cited questions.",
       "bullets": [
-        "The cited page addresses supraventricular tachycardia: ECG during symptoms, atrial/ventricular relationships and response to AV-nodal blockade help identify the mechanism. Vagal maneuvers or adenosine may terminate AV-node-dependent SVT. <cite class=\"study-locator\">This is not a treatment algorithm for pulseless VT; the linked question's arrest teaching belongs to its separate cardiac-arrest source. (Harrison 22e, ch. 253, p. 1933, Figures 253-1 and 253-2.)</cite>"
+        "The cited page addresses supraventricular tachycardia: ECG during symptoms, atrial/ventricular relationships and response to AV-nodal blockade help identify the mechanism. Vagal maneuvers or adenosine may terminate AV-node-dependent SVT. (Harrison 22e, ch. 253, p. 1933, Figures 253-1 and 253-2.)"
       ],
       "sources": [
         {
@@ -6867,14 +6859,7 @@
           "locator": "Printed pages 1933; each bullet identifies its edition and any comparison chapter. PDF pages = printed + 43."
         }
       ],
-      "questions": [
-        {
-          "id": "mcq-6106e05466de68c93c2de399",
-          "sitting": "2024-Sep-Basic",
-          "number": 115,
-          "reference": "Harrison · ch. 306 · p. 2262 · Image 8"
-        }
-      ]
+      "questions": []
     },
     {
       "id": "ima-harrison-22e-ch258",
@@ -8161,7 +8146,7 @@
       "direction": "ltr",
       "citedInPastPapers": true,
       "coverage": "Cited-page reading",
-      "editionNotice": "Harrison 22e; printed page numbers. Additional cited reading; this edition/chapter is not listed in P005-2026.",
+      "editionNotice": "Harrison 22e; printed page numbers. P005-2026 (p. 5) lists Evaluation of Liver Function for Basic candidates under the misprinted number Chapter 347 (Harrison 22e ch. 348).",
       "provenance": "Original summaries from visually read rendered pages of the supplied local edition; coverage is limited to the cited questions.",
       "bullets": [
         "Albumin has an 18–20-day half-life, so a substantial reduction is less consistent with an isolated very recent hepatic illness. Albumin below 3 g/dL in hepatitis raises possible chronic disease, but renal/GI protein loss, malnutrition and inflammation are alternatives. (Harrison 22e, ch. 348, p. 2635.)",
@@ -8297,12 +8282,11 @@
       "id": "ima-harrison-22e-ch357",
       "title": "Harrison 22e ch. 357 - Diseases of the Gallbladder and Bile Ducts",
       "direction": "ltr",
-      "citedInPastPapers": true,
       "coverage": "Cited-page reading",
       "editionNotice": "Harrison 22e; printed page numbers. Additional cited reading; this edition/chapter is not listed in P005-2026.",
       "provenance": "Original summaries from visually read rendered pages of the supplied local edition; coverage is limited to the cited questions.",
       "bullets": [
-        "The cited page discusses PSC-associated pruritus and lists options including cholestyramine, rifampin, fibrates, sertraline and naltrexone. <cite class=\"study-locator\">It does not establish escitalopram as preferred treatment for uremic pruritus; both the drug and the cause of itch differ.</cite> PSC diagnosis uses multifocal strictures/beading, with MRCP the preferred initial cholangiographic technique. (Harrison 22e, ch. 357, p. 2737.)"
+        "The cited page discusses PSC-associated pruritus and lists options including cholestyramine, rifampin, fibrates, sertraline and naltrexone. PSC diagnosis uses multifocal strictures/beading, with MRCP the preferred initial cholangiographic technique. (Harrison 22e, ch. 357, p. 2737.)"
       ],
       "sources": [
         {
@@ -8310,14 +8294,7 @@
           "locator": "Printed pages 2737; each bullet identifies its edition and any comparison chapter. PDF pages = printed + 43."
         }
       ],
-      "questions": [
-        {
-          "id": "mcq-eb4176cd70d5d177aafe8cc6",
-          "sitting": "2024-May-Subspec",
-          "number": 44,
-          "reference": "Hazzard 8e · p. 1296"
-        }
-      ]
+      "questions": []
     },
     {
       "id": "ima-harrison-22e-ch369",
@@ -8949,8 +8926,7 @@
       "provenance": "Original summaries from visually read rendered pages of the supplied local edition; coverage is limited to the cited questions.",
       "bullets": [
         "Antiphospholipid syndrome is associated with stroke and may require long-term anticoagulation to prevent recurrence; the dedicated APS chapter supplies the additional hematologic associations tested in the linked question. [Harrison 22e, p3447]",
-        "Cerebral venous sinus thrombosis can present with headache, focal deficits or seizures. The page describes heparin treatment even when intracranial hemorrhage is present; this is a specific venous-thrombosis indication, not routine anticoagulation for every ischemic stroke. [Harrison 22e, p3447]",
-        "The inherited rehabilitation question cites this page, but the page covers stroke mechanisms, thrombophilia and vascular disorders. It does not establish the claim that a particular early-rehabilitation window is the strongest functional-outcome predictor. [Harrison 22e, p3447]"
+        "Cerebral venous sinus thrombosis can present with headache, focal deficits or seizures. The page describes heparin treatment even when intracranial hemorrhage is present; this is a specific venous-thrombosis indication, not routine anticoagulation for every ischemic stroke. [Harrison 22e, p3447]"
       ],
       "sources": [
         {
@@ -8959,12 +8935,6 @@
         }
       ],
       "questions": [
-        {
-          "id": "mcq-fb203b324e8a2bd294d852d4",
-          "sitting": "Hazzard",
-          "number": null,
-          "reference": "Hazzard Ch 62 — CEREBROVASCULAR DISEASE · Harrison Ch 438 — Ischemic Stroke"
-        },
         {
           "id": "mcq-08ad58cb588514eb5cb52bcb",
           "sitting": "2026-Jun-Basic",
@@ -9064,34 +9034,6 @@
         }
       ],
       "companionOf": "ima-harrison-22e-ch459"
-    },
-    {
-      "id": "ima-harrison-22e-ch472",
-      "title": "Harrison 22e ch. 472 - Ectoparasite Infestations and Arthropod Injuries",
-      "direction": "ltr",
-      "citedInPastPapers": true,
-      "coverage": "Cited-page reading",
-      "editionNotice": "Harrison 22e; printed page numbers. Additional cited reading; this edition/chapter is not listed in P005-2026.",
-      "provenance": "Original summaries from visually read rendered pages of the supplied local edition; coverage is limited to the cited questions.",
-      "bullets": [
-        "Scabies commonly causes intense nocturnal itching, burrows and lesions at the finger webs, wrists and other characteristic sites; nursing-home outbreaks occur. Crusted scabies may be highly contagious despite little itch in immunocompromised or neurologically impaired patients. [Harrison 22e, p3729]",
-        "Permethrin 5% is a topical scabicide. Treatment usually needs a second application a week later because eggs are relatively resistant, and close contacts should be treated together to prevent reinfestation. Crusted disease may require combined repeated topical and oral treatment. [Harrison 22e, p3729]",
-        "<cite class=\"study-locator\">This cited page supports permethrin for scabies, not for uremic pruritus.</cite> Persistent itch after adequate scabies treatment can reflect hypersensitivity to dead mites; unnecessary repeated topical treatment can itself cause dermatitis. [Harrison 22e, p3729]"
-      ],
-      "sources": [
-        {
-          "document": "Harrison's Principles of Internal Medicine, 22nd edition",
-          "locator": "Printed pages 3729; each bullet identifies its edition and any comparison chapter. PDF pages = printed + 43."
-        }
-      ],
-      "questions": [
-        {
-          "id": "mcq-eb4176cd70d5d177aafe8cc6",
-          "sitting": "2024-May-Subspec",
-          "number": 44,
-          "reference": "Hazzard 8e · p. 1296"
-        }
-      ]
     },
     {
       "id": "ima-harrison-22e-ch492",
@@ -9218,11 +9160,7 @@
         },
         {
           "document": "Original Harrison citation; edition not confirmed",
-          "locator": "2023-Jun-Basic Q105: printed pages 1870, 1874, 1875 - not read."
-        },
-        {
-          "document": "Original Harrison citation; edition not confirmed",
-          "locator": "2024-Sep-Basic Q101: printed pages 1140 - not read."
+          "locator": "2023-Jun-Basic Q105: printed pages 1829, 1830 (labeled Hazzard in official sheet) - not read."
         },
         {
           "document": "Original Harrison citation; edition not confirmed",
@@ -9395,12 +9333,6 @@
           "sitting": "2025-Jun-Basic",
           "number": 121,
           "reference": "Harrison · chs. 53 + 52 · pp. 342, 337 · Figure 52-4"
-        },
-        {
-          "id": "mcq-92fb4b43790e0815a2591e91",
-          "sitting": "2024-Sep-Basic",
-          "number": 101,
-          "reference": "Harrison · ch. 275 · pp. 2060-2061 · Hazzard 8e · ch. 74 · p. 1140"
         },
         {
           "id": "mcq-c2b13ae10a2de825c6655c6f",
@@ -9807,32 +9739,6 @@
           "sitting": "2023-Jun-Basic",
           "number": 130,
           "reference": "הריסון פרק 285, טבלה 285-6"
-        }
-      ],
-      "provenanceOnly": true
-    },
-    {
-      "id": "ima-harrison-unresolved-11",
-      "title": "Harrison edition unconfirmed ch. 293",
-      "direction": "ltr",
-      "citedInPastPapers": true,
-      "coverage": "Not read - citation unresolved",
-      "editionNotice": "The original citation does not identify its edition reliably; page or chapter numbers alone do not establish a match to the supplied books.",
-      "bullets": [
-        "Not read: this card records the unresolved citation, not a verified medical summary. Use the separately linked edition-confirmed card where one is available."
-      ],
-      "sources": [
-        {
-          "document": "Original Harrison citation; edition not confirmed",
-          "locator": "September 2024 Basic Q122. Harrison 21e ch293, Table 293-1 appears on p2190; the related discussion continues on pp2191–2192."
-        }
-      ],
-      "questions": [
-        {
-          "id": "mcq-ba7b8c206bebd10cd84cf627",
-          "sitting": "2024-Sep-Basic",
-          "number": 122,
-          "reference": "Harrison 21e ch293, p2190, Table 293-1, and pp2191–2192 (verified corresponding printed passage)."
         }
       ],
       "provenanceOnly": true
@@ -10257,13 +10163,13 @@
       "coverage": "Selected teaching points",
       "provenance": "Selected points from the assigned chapter.",
       "bullets": [
-        "A cough that persists longer than eight weeks is chronic. Ask about medications, especially ACE inhibitors, as well as upper airway symptoms and reflux. [p.273]",
+        "A cough that persists longer than eight weeks is chronic. Ask about medications, especially ACE inhibitors, as well as upper airway symptoms and reflux. [pp.272-273]",
         "A chest radiograph is part of the initial evaluation of most chronic coughs. A normal film still leaves asthma, reflux and upper airway causes in the differential. [p.273]"
       ],
       "sources": [
         {
           "document": "Harrison's Principles of Internal Medicine, 22nd edition",
-          "locator": "Ch. 40, pp. 273"
+          "locator": "Ch. 40, pp. 272, 273"
         }
       ]
     },
@@ -10314,7 +10220,7 @@
       "coverage": "Selected teaching points",
       "provenance": "Selected points from the assigned chapter.",
       "bullets": [
-        "Interpret a hormone concentration in the context of its feedback loop. A pituitary hormone value within the laboratory range can be inappropriate for the concentration of its target-gland hormone. [p.2977]",
+        "Interpret a hormone concentration in the context of its feedback loop. A pituitary hormone value within the laboratory range can be inappropriate for the concentration of its target-gland hormone. [pp.2977, 2980]",
         "When a single hormone measurement is inconclusive, dynamic testing can assess the response to stimulation or suppression. Choose the test according to the suspected hormone deficiency or excess. [p.2980]"
       ],
       "sources": [
@@ -10756,7 +10662,7 @@
             [
               "Benztropine, trihexyphenidyl",
               "Avoid for preventing or treating antipsychotic extrapyramidal symptoms",
-              "High anticholinergic load; ineffective for antipsychotic extrapyramidal symptoms and inferior in Parkinson disease",
+              "High anticholinergic load; not recommended for prevention or treatment of antipsychotic extrapyramidal symptoms and inferior in Parkinson disease",
               "Strong · moderate"
             ],
             [
