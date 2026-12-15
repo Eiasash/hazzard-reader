@@ -23564,107 +23564,11 @@
       "firstSix": "Avoid Moderate Strong Skeletal muscle relaxants",
       "sha256": "fb6f14a118927d6dba4a126888f9b7dcc5c20eb806cc32ee6500154fbf1ebc75"
     },
-    "question/mcq-e37ba64de1c10f62779e63e7/option/2@5c2a063ef1cfa846f4223cd77fb1b3c9dd45f2e59d2d0824d7087fda7a7077e6": {
-      "source": "guidelines/PubMed-2710565-Weissman-1989-opioid-pseudoaddiction.xml",
-      "locator": "section: Abstract",
-      "firstSix": "Treatment strategies include establishing trust between",
-      "sha256": "9df982610e37db5e124e912244006d42a7c618fe08572865a03e3512b146f711"
-    },
-    "flashcard/ch15-equipped@92347201d8eeeae9657309edd57093fc4e109a804ada8bacfaa39dfc504a69d3": {
-      "source": "Hazzard 8e",
-      "locator": "p. 218",
-      "firstSix": "Across four Veteran's Affairs hospitals EQUiPPED",
-      "sha256": "42fa9f2e8d630fb059848a88d3115be6b0f2e9d42cb3aea45808d939a52f1c35"
-    },
-    "flashcard/ch15-yearbook@5a788d4192f820b6fbbc7ec554a0b35d6ae9e33c9a6de214f2e2899f3ecd549b": {
-      "source": "law/shnaton-2024.pdf",
-      "locator": "PDF p. 137",
-      "firstSix": "שיעור האשפוז עולה עם הגיל מ",
-      "sha256": "a40061b8bc18f822312de9e4088194f7da902198291a37d11a157aed0c385842"
-    },
-    "flashcard/ch15-yearbook@8a18a0e304f8fb3698f8e2a96602facfbf5a56716dbfbd825a4406a22a0cd65a": {
-      "source": "law/shnaton-2024.pdf",
-      "locator": "PDF p. 138",
-      "firstSix": "התפלגות האשפוזים של בני65 במחלקות האשפוז",
-      "sha256": "c698409aab1dbd809ca67211ab75e903b84eca887a01abb43fcba9a76691d674"
-    },
-    "flashcard/ch15-yearbook@b4f7f8e502cc6e5b2500cdedb7af336a4604915ba9355ffb42ae7a6e5ce98ee4": {
-      "source": "law/shnaton-2025.pdf",
-      "locator": "PDF p. 135",
-      "firstSix": "שיעור האשפוז עולה עם הגיל מ",
-      "sha256": "d63c1f28c61ab0eda5785a50f20dcf247b9d08b82e060ddc9de7ea415a121335"
-    },
-    "flashcard/ch45-diastolic-drop@3df017b0af7a166c71746df18759c69b0770ac057db7f970a32a184240a71315": {
-      "source": "guidelines/PMC11067441-AHA-2024-orthostatic-hypotension-supine-hypertension-fulltext.xml",
-      "locator": "section: PRACTICAL STEPS TO MANAGE OH IN ADULTS WITH HYPERTENSION",
-      "firstSix": "Of these only losartan reduces nighttime",
-      "sha256": "0b33b9cfa7798583e49be7ce107c098973dfcf6912540b5a39004d71375ab382"
-    },
     "flashcard/ch58-proactive-consultation@58c3a244cb499209f8a23d8ed6f523da7a98fbd45e1ca018b29e7897244c8d61": {
       "source": "Hazzard 8e",
       "locator": "p. 887",
       "firstSix": "Proactive geriatric consultation has been demonstrated",
       "sha256": "9c2ee8e8673de991f3442e6a8d5537ee4f5a08c84240e616a6561014874f13a4"
-    },
-    "flashcard/ch76-mra-discharge@2da7fe47cd0b5d8f06f3082a7504efdaabc93ca1b678332ff2fc3332f0b707a0": {
-      "source": "guidelines/AHA-ACC-HFSA-2022-heart-failure-guideline-Heidenreich-fulltext.pdf",
-      "locator": "PDF p. 37",
-      "firstSix": "In patients with HFrEF and NYHA",
-      "sha256": "bdb67be1ed4dec7bceb5687f5163d0eca2e39a3b4ff31d849d36b890be22a378"
-    },
-    "flashcard/ch76-mra-discharge@3188f3106a1b2a19ed856c6967861c47df7b6b5f67a27080cfd9783b34848c4f": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1181",
-      "firstSix": "These agents are contraindicated in patients",
-      "sha256": "194b818f6cd9c6ece1688dd1b9462f626fbd9660c2150b25526b379349f70ca1"
-    },
-    "flashcard/ch76-vaccine@3bab08f80c45d9f9270c02c32fd21f212ed531f512a32257bffd070e78afa95a": {
-      "source": "guidelines/PubMed-36400089-Loeb-2022-IVVE-influenza-vaccine-HF-abstract.txt",
-      "locator": "section: FINDINGS",
-      "firstSix": "In a prespecified analysis in which",
-      "sha256": "0de876e52305ab2680fe3f053ee84208eddf569d8564d5fba494bbd419cfb505"
-    },
-    "flashcard/ch97-parathyroid-urine@6d0b3ba38317f7a1da8efad48a606c510ea1a37673d7562fba9327cedb178634": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1539",
-      "firstSix": "24-hour urine calcium 400 mg/24 h",
-      "sha256": "e4d4118429360c6a97f49172b4990bfdeb6887753b65bb5e0afef8ed4a61cdcb"
-    },
-    "flashcard/ch97-parathyroid-urine@d11dac08a17227a885b67c1ca78d3762cf861fa81197575880c9f664559522b6": {
-      "source": "Harrison 22e",
-      "locator": "p. 3278",
-      "firstSix": "TABLE 422-2 Guidelines for Surgery in",
-      "sha256": "3ba014e2cbeeed8e6a193648f56f1869112587662af2f0fc834c7c1d78a8d5cf"
-    },
-    "question/pq-88a1db7643ee42ab/option/2@27e75747db76e9d5e3888be099eb085cdf1454f9745da02cb7dd84f8ad6d7494": {
-      "firstSix": "Biopsies for pathology and/or microbiology evaluation",
-      "locator": "p. 154",
-      "sha256": "12723884620c7f0ee6f0ef9033a2e4014cba59a02bb1316b3bf37edeb6538a18",
-      "source": "Harrison 22e"
-    },
-    "question/pq-88a1db7643ee42ab/option/2@756faf56d496527cfb8a55de7ce229fbe07067f62edfe0b9b3d391651acd88d8": {
-      "firstSix": "LATER-STAGE DIAGNOSTIC TESTS Later-stage diagnostic testing",
-      "locator": "p. 154",
-      "sha256": "305e9c71ff96999ea66736a2074deeaa8b277de1032cfa2e71ce2360e597f219",
-      "source": "Harrison 22e"
-    },
-    "flashcard/ch102-study-recall-13@0cd11c16c32763ed5db6c5f8a0eb89a200f97f4416934649f0fd63de1fd6d715": {
-      "firstSix": "The indications and timing for the",
-      "locator": "p. 1638",
-      "sha256": "e8dbc5d6c3167552419a01773e5c1cd1f51a9c361ab9410091badfd26388dcb1",
-      "source": "Hazzard 8e"
-    },
-    "flashcard/ch102-study-recall-13@80f8669a7312fa126cf38165c9b97a6b1e8e3b3dabe87e83e634fddbea340d6e": {
-      "firstSix": "injected analgesia it reported little benefit",
-      "locator": "PDF p. 34",
-      "sha256": "f8a873a72030154e3fff0eea39a06c08821bbd3dcb8c3bb03012a4b897491829",
-      "source": "guidelines/BHOF-2022-Clinicians-Guide-osteoporosis.pdf"
-    },
-    "flashcard/ch19-study-16@461db510fa9076afeefebf70d7afe9ffd104617e101bf8e80db06837bacae04d": {
-      "firstSix": "Avoid using prescription appetite stimulants or",
-      "locator": "p. 264",
-      "sha256": "e8811dc99dc9577eb23232fd3f7eb6e05fc5aa4e342cfe81a037d2d7f8d94ad3",
-      "source": "Hazzard 8e"
     },
     "flashcard/ch79-study-10@b188f42a2b5a07e337857681c19cf0d0965d1607235bee98134754aab693b079": {
       "firstSix": "Among patients with acute myocardial infarction",
@@ -23695,12 +23599,6 @@
       "locator": "p. 1005",
       "sha256": "e10648b6eb66af450ff416c7a19f0d21411cd34fa7c6083ac9fad0e5d3556034",
       "source": "Harrison 22e"
-    },
-    "flashcard/ch52-study-recall-13@16266fb3e486efc7309f99fb8a6a0f4a43a78524c6dc6c8bbb935757e0923906": {
-      "firstSix": "Narcotic analgesics Tramadol is a weak",
-      "locator": "p. 788",
-      "sha256": "e7bdbcedb960366408791476283cd722fd6a18cd7b5708aee73311a00a0a230b",
-      "source": "Hazzard 8e"
     },
     "flashcard/ch80-study-11@c33a9b39be996ec834dadf65bac24b566da214f619d636e3b92d9fc6b58de6fe": {
       "firstSix": "6 ADVERSE REACTIONS The following adverse",
@@ -23738,29 +23636,11 @@
       "firstSix": "Protein in the Diet In nondiabetic",
       "sha256": "6a61dc1835211504fbd81df9593295e748aa0c377f529c08650b8110631b91ec"
     },
-    "flashcard/ch18-study-10@3b1e665351bed2d3c393faf30db90ea22361aae76565deefc8d84aa88fa3950d": {
-      "source": "Hazzard 8e",
-      "locator": "p. 258",
-      "firstSix": "These interventions reduce rehospitalizations by about",
-      "sha256": "780bd7d5606ee0a7d60a1ffbf2608b216cb164e612011e119a4950d0f2e3bf55"
-    },
-    "flashcard/ch18-study-7@0da4c9c9dd74694d431288fe63c4e4c7d7b737c11c2eabb5e0d095ea7c7f726e": {
-      "source": "Hazzard 8e",
-      "locator": "p. 253",
-      "firstSix": "In addition to poor communication between",
-      "sha256": "c3e2e65b3b02b355910bbd7d1edd303a66a7b06fbfa8fc1e8681878580ef8a5f"
-    },
     "flashcard/ch73-study-recall-1@79867253ea1b8c68926e873be9b7a91917d7293a08b5df851266c4388e8f8a51": {
       "source": "Hazzard 8e",
       "locator": "p. 1117",
       "firstSix": "The number of pacemaker cells is",
       "sha256": "34ac3baca5ed27ebccabec7a7d897fcaf7d2e69771198b813b1d9e38d65942ce"
-    },
-    "flashcard/ch94-renal-anemia-pneumonia@f57c437da795d9cc7e05ae33225bef22366fee1972fd907f1e4519ddd2477a39": {
-      "source": "Harrison 22e",
-      "locator": "p. 764",
-      "firstSix": "Similarly in inflammation high hepcidin levels",
-      "sha256": "3892cd3c5a39f3318c372518c7db646e37a55dd3fc2f3e2149cb39bf84b750c9"
     },
     "flashcard/ch15-study-recall-10@3b5de878a8a7aad9658901e7206892293ae735dc3addb8b6e71c90cbaef931ff": {
       "source": "Hazzard 8e",
