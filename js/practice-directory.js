@@ -78,9 +78,9 @@ window.HazzardPracticeDirectory = (() => {
         if(!missing.length)return;
       }
       const chapters=new Set(missing.map(q=>String(HazzardMCQ.studyChapter(q))));
-      const refs=await Promise.all([...chapters].filter(ch=>/^(?:\d+|law|articles)$/.test(ch))
-        .map(ch=>HazzardEvidence.forChapter(ch)));
-      for(const ref of refs)addStems(missing,ref.directoryStems);
+      const previews=await Promise.all([...chapters].filter(ch=>/^(?:\d+|law|articles)$/.test(ch))
+        .map(data.chapterStems));
+      for(const stems of previews)addStems(missing,stems);
       const rest=missing.filter(q=>q.q==null);
       if(rest.length)await data.loadStems(rest);
       return;
