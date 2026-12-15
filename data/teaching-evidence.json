@@ -24398,18 +24398,6 @@
       "firstSix": "שיעור האשפוז עולה עם הגיל מ",
       "sha256": "d63c1f28c61ab0eda5785a50f20dcf247b9d08b82e060ddc9de7ea415a121335"
     },
-    "flashcard/ch27-doac-bridge@9639d97747c72d2a0f87cdd368875c355db2e081b36a764e9d54561f4c12f0e0": {
-      "source": "Hazzard 8e",
-      "locator": "p. 380",
-      "firstSix": "These medications can be discontinued 1",
-      "sha256": "541a47be535e6bac0dd206bc7714c9ad1f89cdbdb879ef9b32e33c9d443ed106"
-    },
-    "flashcard/ch45-diastolic-drop@0839c14f6f496453d219a8edbac6506de942aabce7ca532698431ffdfd091253": {
-      "source": "Hazzard 8e",
-      "locator": "p. 675",
-      "firstSix": "Adequate hydration increasing salt intake wearing",
-      "sha256": "0f1b65a014deca052249a50c47236566b2c39ca1b0de51cbefc71e954e2a71c5"
-    },
     "flashcard/ch45-diastolic-drop@3df017b0af7a166c71746df18759c69b0770ac057db7f970a32a184240a71315": {
       "source": "guidelines/PMC11067441-AHA-2024-orthostatic-hypotension-supine-hypertension-fulltext.xml",
       "locator": "section: PRACTICAL STEPS TO MANAGE OH IN ADULTS WITH HYPERTENSION",
@@ -24458,12 +24446,6 @@
       "firstSix": "In a prespecified analysis in which",
       "sha256": "0de876e52305ab2680fe3f053ee84208eddf569d8564d5fba494bbd419cfb505"
     },
-    "flashcard/ch97-parathyroid-urine@6d0b3ba38317f7a1da8efad48a606c510ea1a37673d7562fba9327cedb178634": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1539",
-      "firstSix": "24-hour urine calcium 400 mg/24 h",
-      "sha256": "e4d4118429360c6a97f49172b4990bfdeb6887753b65bb5e0afef8ed4a61cdcb"
-    },
     "flashcard/ch97-parathyroid-urine@d11dac08a17227a885b67c1ca78d3762cf861fa81197575880c9f664559522b6": {
       "source": "Harrison 22e",
       "locator": "p. 3278",
@@ -24487,12 +24469,6 @@
       "locator": "p. 154",
       "sha256": "305e9c71ff96999ea66736a2074deeaa8b277de1032cfa2e71ce2360e597f219",
       "source": "Harrison 22e"
-    },
-    "flashcard/ch44-study-recall-14@d06e03aeb79b09b4cc8e79daea80c0f0b18ddb6963701c17af6325e1124d5906": {
-      "firstSix": "The side effects associated with this",
-      "locator": "p. 659",
-      "sha256": "9d735aa5e5464f42a99424945bcf7e6e1872ec40d46b2bdbcadea52a270e4322",
-      "source": "Hazzard 8e"
     },
     "flashcard/ch82-study-recall-12@5fe0a3bf70e6506a0bc7871c190acf6d68ee62f177385790f073cf9ad3ce6059": {
       "firstSix": "Older potassium binders such as SPS",
@@ -24530,12 +24506,6 @@
       "sha256": "e8811dc99dc9577eb23232fd3f7eb6e05fc5aa4e342cfe81a037d2d7f8d94ad3",
       "source": "Hazzard 8e"
     },
-    "flashcard/ch19-study-16@83cfee71ce5faa2266ad64346e699a75b1d9f15e42a6aac1aab1ecf6f4e32b33": {
-      "firstSix": "Avoid using medications other than metformin",
-      "locator": "p. 264",
-      "sha256": "55cace6a7937e04472075e13fff995c55bf9b1cf34177039768dab131a331db9",
-      "source": "Hazzard 8e"
-    },
     "flashcard/ch79-study-10@b188f42a2b5a07e337857681c19cf0d0965d1607235bee98134754aab693b079": {
       "firstSix": "Among patients with acute myocardial infarction",
       "locator": "section: CONCLUSIONS",
@@ -24553,18 +24523,6 @@
       "locator": "p. 1668",
       "firstSix": "Disability-adjusted life-years lost due to vaccine",
       "sha256": "9adca5e70afeda943cee7cf8e73a31591a290b46ea1a0dfd492c48c8c05a4d39"
-    },
-    "flashcard/ch78-study-recall-13@d0167a0aff6be3e84f35ff2a182f8fc5ffdb3af41230c5edbdca3ec1d7c0c549": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1216",
-      "firstSix": "The gain of 6 to 8",
-      "sha256": "70221437f6d54eb63fd9e2c145507a77ac35203890edea2d25db053c164a081d"
-    },
-    "flashcard/ch52-study-recall-13@16266fb3e486efc7309f99fb8a6a0f4a43a78524c6dc6c8bbb935757e0923906": {
-      "firstSix": "Narcotic analgesics Tramadol is a weak",
-      "locator": "p. 788",
-      "sha256": "e7bdbcedb960366408791476283cd722fd6a18cd7b5708aee73311a00a0a230b",
-      "source": "Hazzard 8e"
     },
     "flashcard/ch80-study-11@c33a9b39be996ec834dadf65bac24b566da214f619d636e3b92d9fc6b58de6fe": {
       "firstSix": "6 ADVERSE REACTIONS The following adverse",
@@ -24607,12 +24565,6 @@
       "locator": "p. 253",
       "firstSix": "In addition to poor communication between",
       "sha256": "c3e2e65b3b02b355910bbd7d1edd303a66a7b06fbfa8fc1e8681878580ef8a5f"
-    },
-    "flashcard/ch73-study-recall-1@79867253ea1b8c68926e873be9b7a91917d7293a08b5df851266c4388e8f8a51": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1117",
-      "firstSix": "The number of pacemaker cells is",
-      "sha256": "34ac3baca5ed27ebccabec7a7d897fcaf7d2e69771198b813b1d9e38d65942ce"
     },
     "flashcard/ch94-renal-anemia-pneumonia@f57c437da795d9cc7e05ae33225bef22366fee1972fd907f1e4519ddd2477a39": {
       "source": "Harrison 22e",
@@ -24764,29 +24716,11 @@
       "sha256": "3933133dfe383beee683cfd7c96919875ba290dff5faffd71e4d1492e5589683",
       "source": "guidelines/PubMed-39413375-Herrera-2024-SWOG-S1826-nivolumab-AVD-HL-abstract.xml"
     },
-    "study/95s/sentence/4001dc03462714557e18@4001dc03462714557e189c92f4bdb624da3726381388e22404c5176f370fe5d5": {
-      "firstSix": "Zydelig is indicated as monotherapy for",
-      "locator": "PDF p. 2",
-      "sha256": "fcb6e550cebb1e1ed22033bd73636b794f77d1e612211bc2eaced966a958e6fd",
-      "source": "guidelines/EMA-Zydelig-idelalisib-EPAR-product-information.pdf"
-    },
-    "study/95s/sentence/7e900860de946e4e4ecc@7e900860de946e4e4eccc180a484682017dcc2944a17534e42f3c4d8fa1b0405": {
-      "firstSix": "Monitoring of calcium levels should be",
-      "locator": "PDF p. 4",
-      "sha256": "b7498ce3662e98812670c7f7871eb34dcf2760de5b14dc9543863be5b4ecfb1f",
-      "source": "guidelines/EMA-Xgeva-denosumab-EPAR-product-information.pdf"
-    },
     "study/95s/sentence/be66a0541604e70b157f@be66a0541604e70b157f9d6518b700304c852bac59fb4f8e0cd7345f6a3cc898": {
       "firstSix": "CLINICAL PARTICULARS 4.1 Therapeutic indications Tibsovo",
       "locator": "PDF p. 2",
       "sha256": "05d0301d2c2e8263a3d068600fd24b01771cb1593962bc806a98e8946799f2bf",
       "source": "guidelines/EMA-Tibsovo-ivosidenib-EPAR-product-information.pdf"
-    },
-    "study/62s/sentence/d414525a9786ab8d6751@d414525a9786ab8d67511ee7fd512faa77ff9e335878e0f3e2a88ee694fae976": {
-      "firstSix": "If a CT head scan done",
-      "locator": "section: 1.1.11",
-      "sha256": "5c63910bbf4b4f0d44ddfb16972b50706e8ed661c61b695213e5c5437c6cb445",
-      "source": "guidelines/NICE-NG228-2022-subarachnoid-haemorrhage-recommendations.html"
     },
     "study/87s/sentence/0dd32348824b5d870ff3@0dd32348824b5d870ff3b0eb1c7358d8dadd03572f88fbf639ed7fdd9c99e78c": {
       "firstSix": "In patients with laxative refractory OIC",
@@ -24794,23 +24728,11 @@
       "sha256": "94d17760f12c1437616c7f6f2d637911b2c6d1eb15b8d07a7002f2903c51c2b9",
       "source": "guidelines/AGA-2019-opioid-induced-constipation-guideline-clinical-guidance-page.html"
     },
-    "study/105s/sentence/d2b35638e902a967c058@d2b35638e902a967c058fe6c0718cca9b1820e93578f7213b7e764f3c923f7c7": {
-      "firstSix": "Imipenem or meropenem are preferred for",
-      "locator": "PDF p. 8",
-      "sha256": "09cd80242cd4d7b4cafd4582f009adffd06362f22de385e76f55f41fe44f9650",
-      "source": "guidelines/IDSA-2026-AMR-gram-negative-guidance-Tamma-CID.pdf"
-    },
     "study/105s/sentence/02ac34356b7cc76b413c@02ac34356b7cc76b413c5713bb963c99f72d8aeaa6e05c3ddc9e3f3215ac121f": {
       "firstSix": "Treatment of isoniazid-susceptible rifampin-susceptible TB in",
       "locator": "section: Summary of Recommendations",
       "sha256": "8c70374c2e9fd0f5e48db30b93add72771ac96976a8b6625d6815adcfc9c623a",
       "source": "guidelines/PMC11755361-Saukkonen-2025-ATS-CDC-ERS-IDSA-TB-guideline-fulltext-BioC.json"
-    },
-    "study/62s/sentence/96d749e0da2c625672ff@96d749e0da2c625672ffe1da7a1082101c895b10402d71a450ce574d045bcb6c": {
-      "firstSix": "For people with persistent or progressive",
-      "locator": "section: 1.3.5",
-      "sha256": "53d3db8efe5aa2fa0b4a9ca6b10d65a72db8c3a6d56823dfb37276e2ead47ef1",
-      "source": "guidelines/NICE-NG228-2022-subarachnoid-haemorrhage-recommendations.html"
     },
     "study/36s/sentence/02a8aa35569e893c9510@02a8aa35569e893c9510446e4fcfbddb76d1af343d2ea9f6dddde9606b87ac91": {
       "firstSix": "The resection of lymph nodes does",
@@ -24926,12 +24848,6 @@
       "sha256": "cf57863d2294e0119e6f566375e36791c56103aa4259997fc9da22dd4c4342d9",
       "source": "guidelines/PubMed-41419213-IDSA-2025-cUTI-empiric-abstract.xml"
     },
-    "study/51s/sentence/077ca85df766cba5be68@077ca85df766cba5be68b14d04dfcbf733fdaa6f8aa5979308a1c681d6fa3705": {
-      "firstSix": "Alternative options include denosumab ibandronate hormone",
-      "locator": "section: Antiresorptive drug treatment",
-      "sha256": "0a34f46c884ad6ce4792c18692600ee6fdba9b84a078f8625e2e415a2d2c023b",
-      "source": "guidelines/PMC12417299-Gregson-2025-NOGG-2024-osteoporosis-guideline-fulltext-BioC.json"
-    },
     "study/106s/sentence/d1acf04aa2dc36453564@d1acf04aa2dc3645356469a667907f204fafa350a5e9a972274e9232737eacac": {
       "firstSix": "Moderate Strong Nitrofurantoin 30 Potential for",
       "locator": "section: TABLE 6",
@@ -24980,12 +24896,6 @@
       "sha256": "182bd9a073098b2a2ede88856a68ddb2462c0255c7272cdaa51c1587f82715ec",
       "source": "guidelines/PMC12489817-Torres-2017-ERS-HAP-VAP-guideline-fulltext.xml"
     },
-    "study/106s/sentence/af6cc203f22f54779825@af6cc203f22f54779825689be22b26f39be74451818405f0f967dbc949635ba5": {
-      "firstSix": "For older patients with severe clinical",
-      "locator": "section: Mental Status Changes",
-      "sha256": "7f12e50845fbc18daa263c4b9687229f2b09b23aa43efd2aaeb5a82aae7bf985",
-      "source": "guidelines/IDSA-2019-asymptomatic-bacteriuria-guideline-page.html"
-    },
     "study/87s/sentence/7bb4ea6ec8695c7faabf@7bb4ea6ec8695c7faabfc82f0e69e768ee1495119cf5ba3649dde9e2e8b1db4b": {
       "firstSix": "Because the mortality rate of patients",
       "locator": "PDF p. 2",
@@ -25028,12 +24938,6 @@
       "sha256": "5203b8a936f432f191a2f3c242c0793912ce2cf509a132f2e2c18c46c24c2517",
       "source": "guidelines/PMC10448590-Durante-2023-ETA-thyroid-nodule-guideline-fulltext-BioC.json"
     },
-    "study/105s/sentence/fa86381c30d21c41472b@fa86381c30d21c41472b6c9ad26013dbd8cfa5cab8fd272d0a11df93af376b62": {
-      "firstSix": "Recommendation In people aged 12 years",
-      "locator": "section: Summary of Recommendations",
-      "sha256": "ea35d721e55edb9b453c5749dbbd4d752282b8e1173c0c26bb60f52c0f90cf14",
-      "source": "guidelines/PMC11755361-Saukkonen-2025-ATS-CDC-ERS-IDSA-TB-guideline-fulltext-BioC.json"
-    },
     "study/62s/sentence/4b531ff1d6dbcf3d5614@4b531ff1d6dbcf3d56142ea6ef69031bf30ada04b0d75a0337381c5d119e4477": {
       "firstSix": "If people need help to sit",
       "locator": "section: 1.7.3",
@@ -25045,12 +24949,6 @@
       "locator": "section: Question 11: In the Inpatient Setting, Should Adults with CAP and Risk Factors for MRSA or P. aeruginosa Be Treated with Extended-Spectrum Antibiotic Therapy Instead of Standard CAP Regimens?",
       "sha256": "821c9e7d574f5ea965f54e4efea7cc765a175c9f34604c29750610c3c6e55673",
       "source": "guidelines/PMC6812437-Metlay-2019-ATS-IDSA-CAP-guideline-fulltext.xml"
-    },
-    "study/105s/sentence/bab08205c5f496239f99@bab08205c5f496239f99ef7f97cd5ec0d29229576e6aff463cda4a8758812273": {
-      "firstSix": "Recommendation In patients with sCAP we",
-      "locator": "section: Question 6: Does the addition of steroids to antibiotic therapy in specific sCAP populations lead to better outcomes in comparison to when steroid therapy is not used?",
-      "sha256": "13ddef4224d951ceb3a26066a149a135f7398202406bcaee413b363b75cd9d6b",
-      "source": "guidelines/PMC10069946-Martin-Loeches-2023-ERS-sCAP-guideline-fulltext-BioC.json"
     },
     "study/106s/sentence/febb57d1fc782b5d55e9@febb57d1fc782b5d55e9a7c203938ce4ddfc5a9dc5d24a58471703790c08e20f": {
       "firstSix": "These data support the use of",
@@ -25069,12 +24967,6 @@
       "locator": "section: 1.7.3",
       "sha256": "bc57c8ba42120e591f18d350b8d8ce8672ba89a38fcb395e820e9e0fd4934134",
       "source": "guidelines/NICE-NG123-2019-urinary-incontinence-prolapse-women-recommendations.html"
-    },
-    "study/105s/sentence/3f92c8cb1f78ebc638db@3f92c8cb1f78ebc638db6401040f8c3941e116e8214aab2d4201b0e2ab574d84": {
-      "firstSix": "Treatment of rifampin-resistant fluoroquinolone-resistant TB with",
-      "locator": "section: Summary of Recommendations",
-      "sha256": "5951e513e51c2ba71a1d665435965f32629168c130281a1fd1ad9cba24ff7c19",
-      "source": "guidelines/PMC11755361-Saukkonen-2025-ATS-CDC-ERS-IDSA-TB-guideline-fulltext-BioC.json"
     },
     "study/87s/sentence/e5df30081a98078f450a@e5df30081a98078f450aa3d54f9fdddf2f15ef1d92f5906fb48254afd268782f": {
       "firstSix": "Implementation considerations Dietary assessment is important",
@@ -25117,18 +25009,6 @@
       "locator": "PDF p. 8",
       "sha256": "e7519d38063b810d21559380af747be261453a32eaae9f318f7db2d4dd140ab6",
       "source": "guidelines/DiabetesUK-Trend-2024-End-of-Life-Guidance-for-Diabetes-Care-5th-ed.pdf"
-    },
-    "study/106s/sentence/964675eea0247f85ae60@964675eea0247f85ae6067d9ead8db0af92998ccc0522633323d66d1bbecc71e": {
-      "firstSix": "Non-antibiotic prophylactic treatment with methenamine hippurate",
-      "locator": "section: Conclusion",
-      "sha256": "4bfe9d034637c2682c397d43db1b1c428d62ee9e05c2edb1367d01151e7ac239",
-      "source": "guidelines/PMC8905684-Harding-2022-ALTAR-methenamine-recurrent-UTI-RCT-BioC.json"
-    },
-    "study/62s/sentence/48dbc82933e787399816@48dbc82933e7873998160781f386e87713f9ff2492b96a2933f5df917d154bec": {
-      "firstSix": "We make a weak recommendation on",
-      "locator": "section: Abstract",
-      "sha256": "ddba4161cc6238ffcb40cca8cacb12f650e6bae6e37fe8856dd07a1513664774",
-      "source": "guidelines/PubMed-31903428-Christensen-2019-ESO-OAC-reversal-ICH-abstract.xml"
     }
   },
   "corrections": {
