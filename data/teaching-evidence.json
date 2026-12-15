@@ -24368,23 +24368,11 @@
       "firstSix": "For women who have a life",
       "sha256": "4cc4bccdb25c4d1698b68261c8573c55a37388ce5e2555114faea1093e720402"
     },
-    "flashcard/ch15-equipped@92347201d8eeeae9657309edd57093fc4e109a804ada8bacfaa39dfc504a69d3": {
-      "source": "Hazzard 8e",
-      "locator": "p. 218",
-      "firstSix": "Across four Veteran's Affairs hospitals EQUiPPED",
-      "sha256": "42fa9f2e8d630fb059848a88d3115be6b0f2e9d42cb3aea45808d939a52f1c35"
-    },
     "flashcard/ch15-yearbook@5a788d4192f820b6fbbc7ec554a0b35d6ae9e33c9a6de214f2e2899f3ecd549b": {
       "source": "law/shnaton-2024.pdf",
       "locator": "PDF p. 137",
       "firstSix": "שיעור האשפוז עולה עם הגיל מ",
       "sha256": "a40061b8bc18f822312de9e4088194f7da902198291a37d11a157aed0c385842"
-    },
-    "flashcard/ch15-yearbook@5bfd7f038d7771366c60d9365c87c365593dad7fafa670ccc92067e510c2d684": {
-      "source": "law/shnaton-2025.pdf",
-      "locator": "PDF p. 136",
-      "firstSix": "התפלגות האשפוזים של בני65 במחלקות האשפוז",
-      "sha256": "5ab7f8ca32ee971f2a9d8f169da04eda8591d14e5937f1e71e16e114651bff0a"
     },
     "flashcard/ch15-yearbook@8a18a0e304f8fb3698f8e2a96602facfbf5a56716dbfbd825a4406a22a0cd65a": {
       "source": "law/shnaton-2024.pdf",
@@ -24410,24 +24398,6 @@
       "firstSix": "Episodic dizziness less than 1 minute",
       "sha256": "2c58ed2d27d6ec53b72588802ae95543de0e6f0c2a4ac85e5fe6bfd2a3def9c1"
     },
-    "flashcard/ch51-prednisone-bone@0d91ffe779444511786eca87667f2d6b80d32cdbfc969948307f6ac7703ec208": {
-      "source": "Hazzard 8e",
-      "locator": "p. 769",
-      "firstSix": "Bone loss typically occurs in the",
-      "sha256": "e7e255b92de8228a5c134151da22db45d7e90700aadc38d0fb53d0a124332704"
-    },
-    "flashcard/ch51-teriparatide-duration@1a60048b205b7757a0a83babf32575e1f77da70c625e75926d301d7432175177": {
-      "source": "guidelines/FDA-label-Forteo-teriparatide-openFDA.json",
-      "locator": "section: dosage_and_administration",
-      "firstSix": "2 DOSAGE AND ADMINISTRATION Recommended dosage",
-      "sha256": "7c24ed983e4daee01c9cc00e3f8c5818d83b49fa8ae8d5deb72e556e77e93aa8"
-    },
-    "flashcard/ch51-teriparatide-duration@869764640f33d908b3e6c128c726e05320ae45a3f2d563954a1bb135a4cc9023": {
-      "source": "Hazzard 8e",
-      "locator": "p. 776",
-      "firstSix": "Due to concerns regarding osteosarcoma in",
-      "sha256": "8c13b2bdf0ab35950526ea46cd2ba231c316a4136a5b2589e20a14d66d7d2fbe"
-    },
     "flashcard/ch76-mra-discharge@2da7fe47cd0b5d8f06f3082a7504efdaabc93ca1b678332ff2fc3332f0b707a0": {
       "source": "guidelines/AHA-ACC-HFSA-2022-heart-failure-guideline-Heidenreich-fulltext.pdf",
       "locator": "PDF p. 37",
@@ -24440,41 +24410,17 @@
       "firstSix": "These agents are contraindicated in patients",
       "sha256": "194b818f6cd9c6ece1688dd1b9462f626fbd9660c2150b25526b379349f70ca1"
     },
-    "flashcard/ch76-vaccine@3bab08f80c45d9f9270c02c32fd21f212ed531f512a32257bffd070e78afa95a": {
-      "source": "guidelines/PubMed-36400089-Loeb-2022-IVVE-influenza-vaccine-HF-abstract.txt",
-      "locator": "section: FINDINGS",
-      "firstSix": "In a prespecified analysis in which",
-      "sha256": "0de876e52305ab2680fe3f053ee84208eddf569d8564d5fba494bbd419cfb505"
-    },
-    "flashcard/ch97-parathyroid-urine@d11dac08a17227a885b67c1ca78d3762cf861fa81197575880c9f664559522b6": {
-      "source": "Harrison 22e",
-      "locator": "p. 3278",
-      "firstSix": "TABLE 422-2 Guidelines for Surgery in",
-      "sha256": "3ba014e2cbeeed8e6a193648f56f1869112587662af2f0fc834c7c1d78a8d5cf"
-    },
     "flashcard/ch99-poor-health@c46a8be7d8e918d2bd82149fa9041675a466725f95c267dda7cee2238fe9dda1": {
       "source": "exam-cited/Diabetes - ADA Older Adults 2022.pdf",
       "locator": "PDF p. 5",
       "firstSix": "It is important to match complexity",
       "sha256": "d6907e959a52999fadacced6963061c4cd79ad6b6681ed0969c5abdc2ddf767d"
     },
-    "question/pq-88a1db7643ee42ab/option/2@27e75747db76e9d5e3888be099eb085cdf1454f9745da02cb7dd84f8ad6d7494": {
-      "firstSix": "Biopsies for pathology and/or microbiology evaluation",
-      "locator": "p. 154",
-      "sha256": "12723884620c7f0ee6f0ef9033a2e4014cba59a02bb1316b3bf37edeb6538a18",
-      "source": "Harrison 22e"
-    },
     "question/pq-88a1db7643ee42ab/trap@8354d08c1fd07370cd470c816e326bffe094d500a000c72e184edc6daf09455a": {
       "firstSix": "LATER-STAGE DIAGNOSTIC TESTS Later-stage diagnostic testing",
       "locator": "p. 154",
       "sha256": "305e9c71ff96999ea66736a2074deeaa8b277de1032cfa2e71ce2360e597f219",
       "source": "Harrison 22e"
-    },
-    "flashcard/ch82-study-recall-12@5fe0a3bf70e6506a0bc7871c190acf6d68ee62f177385790f073cf9ad3ce6059": {
-      "firstSix": "Older potassium binders such as SPS",
-      "locator": "PDF p. 7",
-      "sha256": "0406fa43301cf2852371b7d42e2e4e7e54e2c3b79c8b51073bd4ace9b4b8b190",
-      "source": "hams/Hams8e-ch50-Chronic-Kidney-Disease-in-the-Geriatric-Population.pdf"
     },
     "flashcard/ch82-study-recall-9@2226cce9354e738555f11401db711237a16b3a560360fcfe5e85304985bdcb38": {
       "firstSix": "Electrocardiographic changes in hypokalemia include broad",
@@ -24500,12 +24446,6 @@
       "sha256": "f8a873a72030154e3fff0eea39a06c08821bbd3dcb8c3bb03012a4b897491829",
       "source": "guidelines/BHOF-2022-Clinicians-Guide-osteoporosis.pdf"
     },
-    "flashcard/ch19-study-16@461db510fa9076afeefebf70d7afe9ffd104617e101bf8e80db06837bacae04d": {
-      "firstSix": "Avoid using prescription appetite stimulants or",
-      "locator": "p. 264",
-      "sha256": "e8811dc99dc9577eb23232fd3f7eb6e05fc5aa4e342cfe81a037d2d7f8d94ad3",
-      "source": "Hazzard 8e"
-    },
     "flashcard/ch79-study-10@b188f42a2b5a07e337857681c19cf0d0965d1607235bee98134754aab693b079": {
       "firstSix": "Among patients with acute myocardial infarction",
       "locator": "section: CONCLUSIONS",
@@ -24524,23 +24464,11 @@
       "firstSix": "Disability-adjusted life-years lost due to vaccine",
       "sha256": "9adca5e70afeda943cee7cf8e73a31591a290b46ea1a0dfd492c48c8c05a4d39"
     },
-    "flashcard/ch80-study-11@c33a9b39be996ec834dadf65bac24b566da214f619d636e3b92d9fc6b58de6fe": {
-      "firstSix": "6 ADVERSE REACTIONS The following adverse",
-      "locator": "section: results[0].adverse_reactions",
-      "sha256": "b896b3c0920b2e07efef59c3508009f6733ea6f59727a9baed61e1be17bd7c6e",
-      "source": "guidelines/FDA-label-pirfenidone-AvKARE-2026-openFDA.json"
-    },
     "flashcard/ch1-study-6@e731ae1ea878a00b8983354170546c7763a50ebdae396dc0748dc8b34b8dae73": {
       "source": "Harrison 22e",
       "locator": "p. 3874",
       "firstSix": "For instance prolonged reduction of calorie",
       "sha256": "f12d41b7fa75344f9e48bf1ecffd11b8d763363f58d7a55df28fe392d604bd69"
-    },
-    "flashcard/ch83-study-recall-4@3ddcfd78646f536b3d8ba60f21c8013bbfcd0c3b29e6480d2e9463ec32df0787": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1280",
-      "firstSix": "Protein in the Diet In nondiabetic",
-      "sha256": "6a61dc1835211504fbd81df9593295e748aa0c377f529c08650b8110631b91ec"
     },
     "flashcard/ch75-study-recall-5@55ab56330eddeb9e25a81204edd615487cdc4844959c8f5184e19a4a7c5cffbf": {
       "source": "Hazzard 8e",
@@ -24553,12 +24481,6 @@
       "locator": "p. 258",
       "firstSix": "These interventions reduce rehospitalizations by about",
       "sha256": "780bd7d5606ee0a7d60a1ffbf2608b216cb164e612011e119a4950d0f2e3bf55"
-    },
-    "flashcard/ch18-study-10@78863101945f653ba7e78fcefa9ad78cbad54223282f8010d24ac78f55bda673": {
-      "source": "hams/Hams8e-ch09-Hospital-Care.pdf",
-      "locator": "PDF p. 14",
-      "firstSix": "The designated transition coach who is",
-      "sha256": "359661452cb5cc335095b2fbd4e0840204c62595d1c074cdf49fb0847097c91e"
     },
     "flashcard/ch18-study-7@0da4c9c9dd74694d431288fe63c4e4c7d7b737c11c2eabb5e0d095ea7c7f726e": {
       "source": "Hazzard 8e",
@@ -24692,23 +24614,11 @@
       "sha256": "7f7a038c5e8c9fe823d60f031d9fe0f8bce2d78bfe3aa7a997b744190946b6ba",
       "source": "guidelines/PubMed-39556468-Paccou-2024-ECTS-GIOP-guideline-abstract.xml"
     },
-    "study/101s/sentence/4f6c5a46790c9708ded7@4f6c5a46790c9708ded727651841f84c35ef86327d3ff024343aa857e485b034": {
-      "firstSix": "These concern the use of kidney",
-      "locator": "section: RESULTS",
-      "sha256": "fa8075c1500e4a4852f0034c7c6d4f604dcc4418a105d710252baea6f2774add",
-      "source": "guidelines/PubMed-41107121-Fanouriakis-2025-EULAR-lupus-nephritis-abstract.xml"
-    },
     "study/29s/sentence/f7f53154ff1d4d1e8779@f7f53154ff1d4d1e8779268d75290a2d1dc77719fb23798e4452dd86b7207a6f": {
       "firstSix": "Recommendation 2.1 Quality of the evidence",
       "locator": "section: Executive summary",
       "sha256": "279f73a75be22bbc40419822f1c48bdde407071a7d3a62978930bf64d72678d5",
       "source": "guidelines/PMC10763721-Aldecoa-2024-ESAIC-postoperative-delirium-guideline-fulltext-BioC.json"
-    },
-    "study/95s/sentence/1f3c47e3325c4d995a28@1f3c47e3325c4d995a284ca3236a3fd08507337c33f1f01fb18b2bda72970be7": {
-      "firstSix": "A significantly greater proportion of patients",
-      "locator": "section: FINDINGS",
-      "sha256": "cf45d2d8bdaaecbaf70c2d46887a637955bbdf08ba667f66b6251884b1a64209",
-      "source": "guidelines/PubMed-39038479-DellaPorta-2024-COMMANDS-luspatercept-MDS-abstract.xml"
     },
     "study/95s/sentence/3a75eee532412abc2662@3a75eee532412abc2662cd14d719bd742b0cd9657c11ef0b7eb8c068993ba998": {
       "firstSix": "Incorporating brentuximab vedotin into the treatment",
@@ -24727,12 +24637,6 @@
       "locator": "section: Recommendations",
       "sha256": "94d17760f12c1437616c7f6f2d637911b2c6d1eb15b8d07a7002f2903c51c2b9",
       "source": "guidelines/AGA-2019-opioid-induced-constipation-guideline-clinical-guidance-page.html"
-    },
-    "study/105s/sentence/02ac34356b7cc76b413c@02ac34356b7cc76b413c5713bb963c99f72d8aeaa6e05c3ddc9e3f3215ac121f": {
-      "firstSix": "Treatment of isoniazid-susceptible rifampin-susceptible TB in",
-      "locator": "section: Summary of Recommendations",
-      "sha256": "8c70374c2e9fd0f5e48db30b93add72771ac96976a8b6625d6815adcfc9c623a",
-      "source": "guidelines/PMC11755361-Saukkonen-2025-ATS-CDC-ERS-IDSA-TB-guideline-fulltext-BioC.json"
     },
     "study/36s/sentence/02a8aa35569e893c9510@02a8aa35569e893c9510446e4fcfbddb76d1af343d2ea9f6dddde9606b87ac91": {
       "firstSix": "The resection of lymph nodes does",
@@ -24757,12 +24661,6 @@
       "locator": "section: Introduction",
       "sha256": "fedcd5fee9a0968128b364b3e4a8f01ec8bfaac7b021d4c743f921613e7940d4",
       "source": "guidelines/PMC11569583-Strbian-2024-ESO-ESMINT-basilar-artery-occlusion-fulltext-BioC.json"
-    },
-    "study/105s/sentence/b2e4dbb19a2e7cb990d4@b2e4dbb19a2e7cb990d495b446c6b496cdde8abdf83c636c14398f4ff7f629eb": {
-      "firstSix": "Recommendation 1 For adult outpatients without",
-      "locator": "PDF p. 3",
-      "sha256": "fa4772e8f38ced61a52cee52c9a6328a6f58dfaf8167ed438acc4d0d82129fb3",
-      "source": "guidelines/ATS-2025-CAP-guideline-summary-for-clinicians-AnnalsATS-aaoag068.pdf"
     },
     "study/87s/sentence/bd05f78706e6371fe628@bd05f78706e6371fe628b8cf6bafbbdd29b04e42fd0fa75195789bcd75040ecb": {
       "firstSix": "The rectoanal pressure difference along with",
@@ -24793,12 +24691,6 @@
       "locator": "section: indications_and_usage",
       "sha256": "c33611c20f7bf8499d5df667b5cf439e543e055ddf20a7f7f532cc80b10eb4b3",
       "source": "guidelines/FDA-label-alvimopan-openFDA.json"
-    },
-    "study/51s/sentence/b4d3fc31127bc00f830a@d5c40941118fd63c4108c2c7a1e14852862f15f799c62b88dc862b09f9c08179": {
-      "firstSix": "WARNING SEVERE HYPOCALCEMIA IN PATIENTS WITH",
-      "locator": "section: boxed_warning",
-      "sha256": "de81af185fcd847c0fbc47beab02a73dea3ef142c5dedab400e2883ae9bc68b6",
-      "source": "guidelines/FDA-label-Prolia-denosumab-Amgen-openFDA.json"
     },
     "study/62s/sentence/c7f6648af060cb8bd1da@c7f6648af060cb8bd1da87da020159f6b7a15f419b4f09d07bf3bf533a5a193d": {
       "firstSix": "Overall we strongly recommend using prothrombin",
@@ -24884,12 +24776,6 @@
       "sha256": "fcf4f448da7d9a6e01e5bc4d6c63072be0cf2726efa55df7d4e31a4dfcd7c603",
       "source": "guidelines/MoH-MR-04-2015-palliative-sedation-dying-patient-Hebrew.pdf"
     },
-    "study/105s/sentence/97542bb4b9b84ec34a88@97542bb4b9b84ec34a8893557485c784653d0af7537ff2f51a289de431f63623": {
-      "firstSix": "Recommendation 1 For adult outpatients with",
-      "locator": "PDF p. 5",
-      "sha256": "8ad8e002633ed77d5daf9d35e09f1972e7bf3b3a7944f3fc0b00b4db03af48e4",
-      "source": "guidelines/ATS-2025-CAP-guideline-summary-for-clinicians-AnnalsATS-aaoag068.pdf"
-    },
     "study/105s/sentence/b1641908ce0995cdfce9@b1641908ce0995cdfce98df2ba3adc4e11e23732a804fce91bbd02ad758c03cb": {
       "firstSix": "Nosocomial pneumonia NP also known as",
       "locator": "section: What are the key differences between nosocomial pneumonia and ventilator-associated pneumonia?",
@@ -24949,12 +24835,6 @@
       "locator": "section: Question 11: In the Inpatient Setting, Should Adults with CAP and Risk Factors for MRSA or P. aeruginosa Be Treated with Extended-Spectrum Antibiotic Therapy Instead of Standard CAP Regimens?",
       "sha256": "821c9e7d574f5ea965f54e4efea7cc765a175c9f34604c29750610c3c6e55673",
       "source": "guidelines/PMC6812437-Metlay-2019-ATS-IDSA-CAP-guideline-fulltext.xml"
-    },
-    "study/106s/sentence/febb57d1fc782b5d55e9@febb57d1fc782b5d55e9a7c203938ce4ddfc5a9dc5d24a58471703790c08e20f": {
-      "firstSix": "These data support the use of",
-      "locator": "section: AUTHORS' CONCLUSIONS",
-      "sha256": "08b9457a9bd45278f03f7daff48ba0900c87e65f04401e511daf9cf5e188d3bf",
-      "source": "guidelines/PubMed-37947276-Williams-2023-Cochrane-cranberry-UTI-abstract.xml"
     },
     "study/87s/sentence/e42ffaac40f436df933e@e42ffaac40f436df933eea0467b4a010e111e0a3be5c787db3f5601fe5fa98ca": {
       "firstSix": "Implementation considerations Short-term use is defined",
