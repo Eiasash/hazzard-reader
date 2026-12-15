@@ -21971,7 +21971,7 @@
     },
     "study/55s": {
       "issue": "r3-mem#6/r3-cram#3",
-      "change": "20d98e92e3424247ad78ff163a022b97757b15f9dae3c266eb38ce5931324491"
+      "change": "26d7c1e2833cbe39c32f61ebb45b0aec07d00f3f3dd36af3d12c08dd9668be51"
     },
     "study/58s": {
       "issue": "numbers-n1#41/42/116/117",
@@ -23411,7 +23411,7 @@
     },
     "study/articles": {
       "issue": "r3-law#0/1/2/3/4/5/6/7/8/9/10/r3-art#0/r3-art#1",
-      "change": "270f58c5157ad1d154d158993ab34048457fc0e4489e84318f3ec2d5bb7138eb"
+      "change": "f536b4b346467d2313dbf00766c61b76660c5e6b5ced22ce10c672ed1cec72c3"
     },
     "study/60s": {
       "issue": "r3-mem#0",
