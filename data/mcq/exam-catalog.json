@@ -10005,16 +10005,16 @@
       "sitting": "2024-May",
       "number": 15,
       "type": "Circular",
-      "reference": "IMA: source unspecified (X)",
-      "source": "refs_2024May_subspec.pdf",
+      "reference": "יפויי כוח · משרד הבריאות והאפוטרופוס הכללי, הפעלת ייפוי כוח מתמשך בבתי חולים במקרים דחופים, 07.08.2023",
+      "source": "2024-05/references.pdf (Basic track Q15)",
       "edition": 8,
       "paperPage": 6,
       "fromBasic": false,
       "duplicates": [
         2741
       ],
-      "referenceNote": "The published May 2024 row prints X. The 7 August 2023 urgent activation instructions are related teaching, not a printed attribution.",
-      "referenceSource": "IMA 2024-May reference list, Q15: X; earlier bank attribution is unverified",
+      "referenceNote": "הזיהוי «יפויי כוח» מופיע בעמודה השלמה של מראה המקום במסלול הבסיס מאי 2024 (שאלה 15), התואמת להנחיית משרד הבריאות והאפוטרופוס הכללי מ־07.08.2023 (עמ׳ 1–2).",
+      "referenceSource": "IMA 2024-May Basic-track reference list, Q15: יפויי כוח",
       "explanation": "## תשובה נכונה: ג\n\n### למה ג' נכונה?\nלפי חוק הכשרות המשפטית והאפוטרופסות (תיקון 2016), ייפוי כוח מתמשך (יק\"מ) מופעל כאשר הממנה איבד כשירות. **במצב דחוף** – ניתן לקבל הסכמת מיופי הכוח **לפני** קבלת אישור רשמי מהאפוטרופוס הכללי, כדי לא לסכן את חיי המטופל.\n\n---\n\n### למה האחרות שגויות?\n\n- **א' שגויה** – אין צורך במינוי אפוטרופוס זמני כשקיים יק\"מ תקף.\n\nיש להציג את ייפוי הכוח, לקבל התחייבות לפעול לאישור הפעלתו ולתעד את המסמך וההתחייבות ברשומה; כשהמינוי משותף, נדרשת הסכמת כל מיופי הכוח (חוזר הפעלת ייפוי כוח במקרים דחופים, 07.08.2023, pp.1–2).",
       "readerMapping": {
         "passages": {},
@@ -14189,7 +14189,7 @@
       "sitting": "2024-Sep",
       "number": 38,
       "type": "Law",
-      "reference": "ייפוי כוח מתמשך בחולים במקרים דחופים 2023; חוק החולה הנוטה למות",
+      "reference": "הפעלת ייפוי כוח מתמשך בבית חולים במקרים דחופים 2023; חוק החולה הנוטה למות",
       "source": "refs_2024Sep_subspec.pdf",
       "edition": 8,
       "paperPage": null,
@@ -14946,7 +14946,6 @@
       "duplicates": [
         2926
       ],
-      "referenceNote": "Paper cites chapter 61 with pp.912-914 and Table 59-7; the verified table belongs to chapter 59.",
       "explanation": "## הסבר קליני\n\n**מדוע התשובה הנכונה היא D — Memantine וכאבי ראש:**\n\nממנטין הוא אנטגוניסט לקולטן NMDA (N-methyl-D-aspartate) לגלוטמט, המשמש לטיפול באלצהיימר בינוני עד חמור. מנגנון פעולתו מבוסס על חסימה לא-תחרותית של ערוצי סידן המופעלים על ידי גלוטמט, ובכך מפחית עירור נוירוטוקסי כרוני. תופעות הלוואי האופייניות לממנטין כוללות כאבי ראש, סחרחורת, בלבול וסומנולנציה — כולן נגזרות ישירות ממנגנון הפעולה המרכזי שלו על מערכת העצבים המרכזית. על פי עקרונות Hazzard's Geriatric Medicine, ממנטין נסבל באופן כללי טוב יחסית במבוגרים, אך כאבי ראש וסחרחורת הם ממצאים מדווחים עקביים בניסויים קליניים.\n\n---\n\n**מדוע כל אחת מהתשובות האחרות שגויה:**\n\n**A — Donepezil וטכיקרדיה:** דונפזיל (הכתיב הנכון הוא Donepezil, לא Donepazil) הוא מעכב אצטילכולינאסטראז (AChEI). מנגנון פעולתו מגביר את פעילות הכולינרגית, אשר דווקא גורמת **ברדיקרדיה** ולא טכיקרדיה — באמצעות עיכוב כולינרגי על הצומת הסינואטריאלי. טכיקרדיה היא ביטוי אנטיכולינרגי, ההפך ממה שדונפזיל עושה. זוהי טעות קלינית קלאסית הפוכה.\n\n**B — Galantamine ועלייה במשקל:** גלנטמין הוא גם מעכב אצטילכולינאסטראז עם פעילות מודולטורית על קולטני ניקוטין. ההשפעות הכולינרגיות שלו גורמות לאנורקסיה, בחילות, הקאות ו**ירידה במשקל** — לא עלייה. עלייה במשקל אינה תופעת לוואי מוכרת של מעכבי AChE.\n\n**C — Rivastigmine ואצירת שתן:** ריבסטיגמין הוא מעכב AChE נוסף. כמעכב כולינאסטראז, הוא מגביר את פעילות שריר הדטרוסור בשלפוחית השתן ויכול לגרום ל**שכיחות מוגברת של מתן שתן** ואף דחיפות — ולא אצירת שתן. אצירת שתן היא תופעה **אנטיכולינרגית** קלאסית (למשל מתרופות כמו אוקסיבוטינין ישן).\n\n---\n\n**פנינה קלינית לבחינה:**\n\nיש לזכור את הכלל: **AChEI = פרו-כולינרגי = ברדיקרדיה, בחילות, שלשולים, ירידה במשקל**. ממנטין, להיפך, פועל על מסלול גלוטמטרגי ותופעות הלוואי שלו הן בעיקר CNS-ממוקדות: כאבי ראש, סחרחורת ובלבול.",
       "readerMapping": {
         "printedPages": [
@@ -15579,8 +15578,12 @@
         ],
         "namedChapters": [
           "46"
+        ],
+        "supportPages": [
+          696
         ]
-      }
+      },
+      "referenceNote": "Printed IMA citation p. 695 introduces the Debridement subsection, which continues onto p. 696 with the deciding debridement criteria."
     },
     "3506": {
       "id": "mcq-dac49a0a832949e5496bfde8",
@@ -16885,8 +16888,17 @@
         ],
         "namedChapters": [
           "46"
+        ],
+        "citationOnly": [
+          698
+        ],
+        "supportPages": [
+          684,
+          692,
+          695
         ]
-      }
+      },
+      "referenceNote": "Printed IMA citation p. 698 covers Palliative Wound Care/Summary; deciding support-surface and distractor evidence appears on pp. 684, 692, and 695."
     },
     "4568": {
       "id": "mcq-65b34859cab672fc287d6c20",
@@ -21095,6 +21107,9 @@
         ],
         "namedChapters": [
           "58"
+        ],
+        "supportPages": [
+          890
         ]
       }
     },
@@ -21223,8 +21238,7 @@
       "chapter": "law",
       "chapterTitle": "Brookdale yearbook — Israeli required reading",
       "requiredCard": "ima-2026-14",
-      "referenceNote": "Brookdale yearbook: Brookdale statistical yearbook · p. 132. Examined on an earlier edition; figures may differ from the required 2024 edition.",
-      "requiredReadingNote": "examined on an earlier edition",
+      "referenceNote": "Brookdale Statistical Yearbook 2024 (בני 65+ בישראל - 2024), p. 132 directly matches the examined life-expectancy figures.",
       "readerMapping": {
         "relatedTeaching": [
           {
@@ -22767,7 +22781,13 @@
       "topic": 25,
       "mockEligible": false,
       "label": "All answers accepted after appeal",
-      "referenceSource": "IMA 2026-Jun Basic reference list, Q113"
+      "referenceSource": "IMA 2026-Jun Basic reference list, Q113",
+      "readerMapping": {
+        "harrisonChapters": [
+          "66",
+          "102"
+        ]
+      }
     },
     "4907": {
       "id": "mcq-76c6fc011173e3943b9fbd22",

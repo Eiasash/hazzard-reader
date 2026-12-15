@@ -25,7 +25,7 @@ Apply in adults aged ≥65 across ambulatory, acute, and institutional care (exc
 | Anticholinergics (falls/fractures) | Avoid after falls/fractures unless no safer option; cut CNS drugs and reduce fall risk | Causes ataxia, impaired psychomotor function, syncope, and recurrent falls | Strong · high |
 | Estrogen (systemic oral/transdermal) | Do not start; consider deprescribing existing systemic therapy | Breast and endometrial cancer risk plus stroke, thrombosis, heart disease, and dementia | Strong · high |
 | Estrogen (low-dose vaginal) | Acceptable for dyspareunia, recurrent lower UTIs, or vaginal symptoms; after breast cancer, discuss if nonhormonal fails | Safe and effective locally with minimal systemic exposure | Weak · moderate |
-| Skeletal muscle relaxants | Avoid for musculoskeletal complaints (incl. dialysis); excludes spasticity agents baclofen and tizanidine (also substantial harms) | Anticholinergic effects, sedation, fracture risk, and questionable efficacy at tolerated doses | Strong · moderate |
+| Skeletal muscle relaxants | Avoid for musculoskeletal complaints; excludes spasticity agents baclofen and tizanidine (also substantial harms) | Anticholinergic effects, sedation, fracture risk, and questionable efficacy at tolerated doses | Strong · moderate |
 | Baclofen | Avoid if eGFR <60 mL/min/1.73 m² (incl. dialysis); if unavoidable, lowest dose and monitor CNS toxicity | Increased risk of encephalopathy requiring hospitalization and CNS toxicity | Strong · moderate |
 | Mirtazapine, SNRIs, SSRIs, TCAs, carbamazepine, oxcarbazepine, antipsychotics, diuretics, tramadol | Use with caution; monitor sodium closely at initiation and dose changes | May cause or exacerbate SIADH and hyponatremia | Strong · moderate |
 | >=3 CNS-active drugs (antiepileptics/gabapentinoids, TCAs/SSRIs/SNRIs, antipsychotics, benzodiazepines, Z-drugs, opioids, skeletal muscle relaxants) | Avoid >=3 concurrently; minimize total CNS-active drugs | Increased risk of falls and fractures with >=3 concurrent CNS drugs | Strong · high |
@@ -95,7 +95,7 @@ Apply in adults aged ≥65 across ambulatory, acute, and institutional care (exc
 
 **Exam trap:** Do not stop well-controlled warfarin just because it is on the Beers list — the recommendation is to avoid *initiating* warfarin when a suitable direct oral anticoagulant exists. Low-dose vaginal estrogen and doxepin ≤6 mg/day remain acceptable exceptions.
 
-<p class="section-sources">Sources: American Geriatrics Society 2023 Updated AGS Beers Criteria (J Am Geriatr Soc 2023;71:2052–2081, Tables 2–8)</p>
+<p class="section-sources">Sources: American Geriatrics Society 2023 Updated AGS Beers Criteria (J Am Geriatr Soc 2023;71:2052–2081, Tables 2–8) · American Geriatrics Society Alternatives to Selected Medications in the 2023 AGS Beers Criteria (J Am Geriatr Soc 2025; doi:10.1111/jgs.19500, Table 3 &amp; Section 3.5)</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-a542a3a627e208dabd1e6265,mcq-102e4ab82b9fd8d644e4dbbb,mcq-1003c2e78dcf195a31c9d5a2,mcq-2d928ababba95770cc9cd5c7,mcq-4641bad3c4f4169ea022ed51,mcq-13327a29535d18ffb684c32a,mcq-96e73d093ad671f5ad7ae40e,mcq-b7bab775e701c6dacdbdbbcc">Asked 8x · 2026, 2025, 2024, 2022, 2020</a></p>
 
 ## VasCog-2-WSO 2025: vascular cognitive impairment and dementia

@@ -391,11 +391,7 @@ Several past-exam questions filed under Chapter 1 come from organ-system chapter
 
 </details>
 
-<details class="study-self-check" data-check-key="1s:6"><summary>What can clinicians tell an older patient who asks whether dietary restriction prolongs human life?</summary>
-
-<strong>Dietary restriction improves blood pressure and lipids in humans, though lifespan extension remains unknown [<a href="?chapter=1#p6">p. 6</a>].</strong> Prolonged calorie reduction may impair wound healing, reduce infection defense, and lead to osteoporosis (not in the book; Harrison [p. 3874]).
-
-</details>
+<details class="study-self-check" data-check-key="1s:6"><summary>What can clinicians tell an older patient who asks whether dietary restriction prolongs human life?</summary>  <strong>Dietary restriction improves blood pressure and lipids in humans, though lifespan extension remains unknown [<a href="?chapter=1#p6">p. 6</a>].</strong> Prolonged calorie reduction may impair wound healing, reduce infection defense, and lead to osteoporosis (Harrison [p. 3874]).  </details>
 
 <details class="study-self-check" data-check-key="1s:7"><summary>How does insulin/IGF signaling regulate FoxO, and what did early-life GH injections and crowded-litter studies show in mice?</summary>
 

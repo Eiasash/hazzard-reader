@@ -6831,7 +6831,7 @@
             "items": [
               "Low-dose vaginal estrogen needs no routine progestogen, but any postmenopausal bleeding needs evaluation (endometrial trials go only to 1 year).",
               "Breast cancer history: nonhormonal first; avoid ospemifene; prasterone is unstudied.",
-              "Three approved options for postmenopausal sexual dysfunction: conjugated equine estrogen, ospemifene, intravaginal prasterone; no hormone is approved for interest/arousal disorder.",
+              "Three approved options for postmenopausal dyspareunia (distinct from flibanserin for hypoactive sexual desire disorder): conjugated equine estrogen, ospemifene, intravaginal prasterone; no hormone is approved for interest/arousal disorder.",
               "Testosterone: off-label; its only evidence-based female use is postmenopausal hypoactive sexual desire disorder; rare irreversible voice deepening and facial hair."
             ]
           }
@@ -7753,7 +7753,7 @@
             "items": [
               "Hypothesis: shared aging biology drives many chronic diseases at once, which is why age is the biggest shared risk factor for death from most of them (Figure 40-2).",
               "Trap: healthspan is healthy, active life before functional limitation and dependence; lifespan (usually the median) can include years with disability.",
-              "Trap: Hazzard counts 8 pillars; the 2023 canonical list has 12, adding disabled macroautophagy, chronic inflammation and dysbiosis (López-Otín, Cell 2023)."
+              "Trap: Hazzard's biological-aging diagram already includes inflammation; the canonical update expanded the prior hallmark list to 12 by adding disabled macroautophagy, chronic inflammation, and dysbiosis (López-Otín, Cell)."
             ]
           }
         ],
@@ -19826,7 +19826,7 @@
             "title": "",
             "items": [
               "Never-smoker with lung cancer: think woman, adenocarcinoma and a targetable driver (EGFR, ALK) ([p. 1421](?chapter=91#p1421)).",
-              "Ask about asbestos, radon, construction or shipyard work, diesel, cooking or heating smoke, and prior chest radiation (worse in smokers) ([p. 1421](?chapter=91#p1421)).",
+              "Ask about asbestos, radon, construction or shipyard work, diesel, cooking or heating smoke, and prior chest radiation (worse in smokers) [[p. 1422](?chapter=91#p1422)].",
               "Screening trap in the old: trials enrolled few older adults and over 96% of positive screens were false positives; weigh competing mortality, overdiagnosis and biopsy harm ([p. 1422](?chapter=91#p1422))."
             ]
           }
@@ -21974,7 +21974,7 @@
       },
       {
         "title": "Late-onset dystrophies, mitochondrial, and axial myopathies",
-        "mnemonic": "Oculopharyngeal = Old-Age Ptosis & Dysphagia; Facioscapulohumeral Spares Eyes & Throat; Bent Spine Straightens Supine.",
+        "mnemonic": "Oculopharyngeal = Old-Age Ptosis & Dysphagia; Facioscapulohumeral Spares Extraocular & Throat; Bent Spine Straightens Supine.",
         "page": "1599–1600",
         "groups": [
           {

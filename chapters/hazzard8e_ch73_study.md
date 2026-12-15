@@ -386,11 +386,7 @@ Cardiovascular aging lowers the threshold for overt disorders even when some fin
 
 <p class="study-question-row"><a href="?chapter=bank&amp;q=mcq-9cd512aa5d4da9861ca5104a"><span>June 2026 Q48</span> Diffuse myocardial fibrosis versus the SA-to-AV node pacemaker dropout swap and SR calcium reversal</a> <a class="study-source-link" href="?chapter=73#p1116" aria-label="exam reference, p1116">p1116</a></p>
 
-<details class="study-self-check" data-check-key="73s:recall-1"><summary>Which cardiac node suffers the largest age-related pacemaker-cell loss, and why must the quoted percentage be qualified?</summary>
-
-<strong>Sinoatrial (SA) node</strong>: 75% pacemaker-cell loss with fibrosis of the atrioventricular node and left anterior fascicle [<a href="?chapter=73#p1116">p. 1116</a>]. Narrative text states SA pacemaker cells fall 90% by age 70 (replaced by fat), with more modest losses at the AV node [<a href="?chapter=73#p1117">p. 1117</a>].
-
-</details>
+<details class="study-self-check" data-check-key="73s:recall-1"><summary>Which cardiac node suffers the largest age-related pacemaker-cell loss, and why must the quoted percentage be qualified?</summary>  <strong>Sinoatrial (SA) node</strong>: 75% pacemaker-cell loss with fibrosis of the atrioventricular node and left anterior fascicle [<a href="?chapter=73#p1116">p. 1116</a>]. SA pacemaker cells fall 90% by age 70 (replaced by fat), with more modest losses at the AV node [<a href="?chapter=73#p1117">p. 1117</a>].  </details>
 
 <details class="study-self-check" data-check-key="73s:recall-2"><summary>How does normal aging alter sarcoplasmic reticulum calcium handling and cardiomyocyte size?</summary>
 

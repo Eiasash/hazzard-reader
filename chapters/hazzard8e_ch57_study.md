@@ -528,11 +528,7 @@ Cognitive test gain at 5 years (under 10%) | 10% | p. 876
 
 </details>
 
-<details class="study-self-check" data-check-key="57s:recall-5"><summary>Across the dementias compared in Chapter 57, which two consistently impair recognition memory, and which one also impairs remote memory?</summary>
-
-<strong>Alzheimer and Wernicke–Korsakoff impair recognition; only Wernicke–Korsakoff impairs remote memory</strong> consistently, distinguishing them from dementias with preserved recognition. [pp. <a href="?chapter=57#p863">863</a>, <a href="?chapter=57#p865">865</a>]
-
-</details>
+<details class="study-self-check" data-check-key="57s:recall-5"><summary>Across the major dementias, which disorders consistently impair recognition memory, and which one also impairs remote memory?</summary>  <strong>Alzheimer and Wernicke–Korsakoff impair recognition; only Wernicke–Korsakoff impairs remote memory</strong> consistently, distinguishing them from dementias with preserved recognition. [pp. <a href="?chapter=57#p863">863</a>, <a href="?chapter=57#p865">865</a>]  </details>
 
 <details class="study-self-check" data-check-key="57s:recall-8"><summary>What fraction of patients diagnosed with MCI progress to Alzheimer disease, over what time frame, and what fraction may revert to normal?</summary>
 

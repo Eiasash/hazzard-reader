@@ -469,11 +469,7 @@ Older travelers face elevated risks from live vaccines, prophylaxis toxicity, an
 
 <p class="study-question-row"><a href="?chapter=bank&amp;q=mcq-80b1b47e42e14b119b805b9f"><span>December 2021 Q55</span> Nutrition, albumin, vitamin B12, and infection risk</a> <a class="study-source-link" href="?chapter=104#p1668" aria-label="8e teaching passage, p1668">p1668</a></p>
 
-<details class="study-self-check" data-check-key="104s:recall-1"><summary>What is the single most important risk factor for infection with age, when do vaccine responses and vaccine-preventable DALYs change, and what albumin level marks reduced outpatient vaccine response in Hazzard?</summary>
-
-<strong>Comorbid disease accumulation</strong> leads [<a href="?chapter=104#p1667">p. 1667</a>]. Vaccine responses wane as early as the third or fourth decade, and vaccine-preventable DALYs inflect around age 70 [<a href="?chapter=104#p1668">p. 1668</a>]. In outpatients, serum albumin 3.0–3.5 g/dL marks mild protein-energy malnutrition associated with reduced vaccine responses [<a href="?chapter=104#p1668">p. 1668</a>].
-
-</details>
+<details class="study-self-check" data-check-key="104s:recall-1"><summary>What is the single most important risk factor for infection with age, when do vaccine responses and vaccine-preventable disability-adjusted life-years (DALYs) change, and what albumin level marks reduced outpatient vaccine response?</summary>  <strong>Comorbid disease accumulation</strong> leads [<a href="?chapter=104#p1667">p. 1667</a>]. Vaccine responses wane as early as the third or fourth decade, and vaccine-preventable disability-adjusted life-years (DALYs) inflect around age 70 [<a href="?chapter=104#p1668">p. 1668</a>]. In outpatients, serum albumin 3.0–3.5 g/dL marks mild protein-energy malnutrition associated with reduced vaccine responses [<a href="?chapter=104#p1668">p. 1668</a>].  </details>
 
 <details class="study-self-check" data-check-key="104s:recall-2"><summary>In what fraction of older adults with serious infection is fever absent, and when can lower temperatures indicate fever in a nursing-home resident?</summary>
 

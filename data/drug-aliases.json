@@ -5208,7 +5208,7 @@
         {
           "chapter": "60",
           "page": 928,
-          "quote": "Lewy body dementia. Clozapine has evidence of benefit in Parkinson disease psychosis. Evidence specific"
+          "quote": "Due to its low risk for causing EPS, clozapine is a good option for psychotic symptoms in DLB."
         },
         {
           "chapter": "60",
@@ -25823,7 +25823,7 @@
       "sources": [
         {
           "chapter": "108",
-          "page": 1733,
+          "page": 1734,
           "quote": "Antiviral therapy with neuraminidase inhibitors is indicated for treatment of influenza and as chemoprophylaxis for nursing"
         }
       ]
@@ -50149,30 +50149,6 @@
                   "form": "POWDER FOR SOLUTION FOR INFUSION",
                   "routes": [
                     "I.V"
-                  ]
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "ingredients": [
-            "ascorbic acid",
-            "calcium chloride",
-            "test"
-          ],
-          "brands": [
-            {
-              "name": "SPAM NEW",
-              "hebrewName": "ספאם ניו",
-              "sourceUrl": "https://registries.health.gov.il/Medicines/000%2000%2038531%2000",
-              "registrations": [
-                {
-                  "registrationNumber": "000 00 38531 00",
-                  "sourceUrl": "https://registries.health.gov.il/Medicines/000%2000%2038531%2000",
-                  "form": "BUCCAL FILM",
-                  "routes": [
-                    "BUCCAL"
                   ]
                 }
               ]

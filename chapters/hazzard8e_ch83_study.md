@@ -585,11 +585,7 @@ no: Deliver comprehensive conservative kidney care with symptom relief and palli
 
 </details>
 
-<details class="study-self-check" data-check-key="83s:recall-4"><summary>How does dietary protein restriction differ by CKD stage in Hazzard vs KDIGO 2024, and how is pre-dialysis hyperphosphatemia managed?</summary>
-
-Hazzard notes low-protein diets do not appear to reduce ESKD progression in nondiabetic CKD stage 3 or lower [<a href="?chapter=83#p1280">p. 1280</a>]. In CKD stages 4–5, low-protein (0.5–0.6 g/kg/day) or very low-protein (0.3–0.4 g/kg/day) diets may reduce ESKD progression [<a href="?chapter=83#p1280">p. 1280</a>]. Regular monitoring is required to prevent malnourishment [<a href="?chapter=83#p1280">p. 1280</a>]. KDIGO suggests maintaining protein intake at 0.8 g/kg/day in adults with CKD G3–G5. Hyperphosphatemia is managed with a low-phosphate diet, adding oral phosphate binders if diet fails [<a href="?chapter=83#p1280">p. 1280</a>]. Active vitamin D analogs such as calcitriol are reserved with great care for elevated PTH unresponsive to vitamin D due to hypercalcemia and hyperphosphatemia risk [<a href="?chapter=83#p1280">p. 1280</a>].
-
-</details>
+<details class="study-self-check" data-check-key="83s:recall-4"><summary>How does dietary protein restriction differ by CKD stage versus KDIGO 2024 guidance, and how is pre-dialysis hyperphosphatemia managed?</summary>  Low-protein diets do not appear to reduce ESKD progression in nondiabetic CKD stage 3 or lower [<a href="?chapter=83#p1280">p. 1280</a>]. In CKD stages 4–5, low-protein (0.5–0.6 g/kg/day) or very low-protein (0.3–0.4 g/kg/day) diets may reduce ESKD progression [<a href="?chapter=83#p1280">p. 1280</a>]. Regular monitoring is required to prevent malnourishment [<a href="?chapter=83#p1280">p. 1280</a>]. KDIGO suggests maintaining protein intake at 0.8 g/kg/day in adults with CKD G3–G5. Hyperphosphatemia is managed with a low-phosphate diet, adding oral phosphate binders if diet fails [<a href="?chapter=83#p1280">p. 1280</a>]. Active vitamin D analogs such as calcitriol are reserved with great care for elevated PTH unresponsive to vitamin D due to hypercalcemia and hyperphosphatemia risk [<a href="?chapter=83#p1280">p. 1280</a>].  </details>
 
 <p class="study-question-row"><a href="?chapter=bank&amp;q=mcq-7e475d72d1c6b9b8c726614b"><span>June 2022 Q3</span> Drug-associated AKI</a> <a class="study-source-link" href="?chapter=83#p1279" aria-label="8e teaching passage, p1279">p1279</a></p>
 

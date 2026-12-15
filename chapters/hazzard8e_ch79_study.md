@@ -458,17 +458,9 @@ Past-exam questions linked to this chapter (6):
 
 </details>
 
-<details class="study-self-check" data-check-key="79s:9"><summary>How should drug treatment be started in stage 2 hypertension?</summary>
+<details class="study-self-check" data-check-key="79s:9"><summary>How should drug treatment be started in stage 2 hypertension?</summary>  <strong>Patients with stage 2 hypertension will almost certainly need at least two drugs, so initiate two antihypertensives at reduced doses upfront</strong> [<a href="?chapter=79#p1225">p. 1225</a>]. Most often one is a thiazide-type diuretic, with the second chosen for compelling indications or synergy [<a href="?chapter=79#p1225">p. 1225</a>]. Current practice: AHA/ACC prefers a fixed-dose single-pill combination of two first-line agents (Giacona &amp; Vongpatanasin). Israeli guidance recommends starting with monotherapy and cautious titration with sitting and standing blood pressure monitoring in frailty (IMA position paper).  </details>
 
-<strong>Patients with stage 2 hypertension will almost certainly need at least two drugs, so initiate two antihypertensives at reduced doses upfront</strong> [<a href="?chapter=79#p1225">p. 1225</a>]. Most often one is a thiazide-type diuretic, with the second chosen for compelling indications or synergy [<a href="?chapter=79#p1225">p. 1225</a>]. Current practice (not Hazzard): AHA/ACC prefers a fixed-dose single-pill combination of two first-line agents (Giacona &amp; Vongpatanasin). Israeli guidance recommends starting with monotherapy and cautious titration with sitting and standing blood pressure monitoring in frailty (IMA position paper).
-
-</details>
-
-<details class="study-self-check" data-check-key="79s:10"><summary>When are beta-blockers appropriate for an older patient with hypertension?</summary>
-
-<strong>Reserve β-blockers for compelling indications such as prior myocardial infarction, coronary disease, or selected systolic dysfunction, not uncomplicated hypertension</strong> [<a href="?chapter=79#p1226">p. 1226</a>]. Current practice (not Hazzard): after myocardial infarction with LVEF ≥50%, long-term β-blockers did not lower death or new myocardial infarction (REDUCE-AMI). In mildly reduced LVEF (40%–49%) after myocardial infarction, β-blockers improved outcomes (Rossello et al.).
-
-</details>
+<details class="study-self-check" data-check-key="79s:10"><summary>When are beta-blockers appropriate for an older patient with hypertension?</summary>  <strong>Reserve β-blockers for compelling indications such as prior myocardial infarction, coronary disease, or selected systolic dysfunction, not uncomplicated hypertension</strong> [<a href="?chapter=79#p1226">p. 1226</a>]. Current practice: after myocardial infarction with LVEF ≥50%, long-term β-blockers did not lower death or new myocardial infarction (REDUCE-AMI). In mildly reduced LVEF (40%–49%) after myocardial infarction, β-blockers improved outcomes (Rossello et al.).  </details>
 
 <details class="study-self-check" data-check-key="79s:11"><summary>Did switching from hydrochlorothiazide to chlorthalidone improve outcomes in older veterans?</summary>
 
