@@ -720,7 +720,7 @@
       3
     ],
     "t": "2020-Subspec",
-    "explanation": "**Persistent systolic hypertension in an older adult can be treated with a long-acting dihydropyridine such as amlodipine.**\n\n**A. המטופלת עם סיכון קרדיו-וסקולרי נמוך. אין צורך בטיפול להורדת לחצי הדם.** Persistent systolic blood pressure around 165 mm Hg in an independent 85-year-old warrants antihypertensive therapy rather than lifestyle measures alone because active treatment cuts mortality by 12% to 25%, stroke by 35%, and heart failure.\n**B. הימנעות מטיפול ב- HYDOCHLOROTHIASIDE עקב אוסטאופורוזיס.** Thiazide-type diuretics reduce systolic pressure more than diastolic pressure and improve bone mineral density, so osteoporosis is not a reason to avoid hydrochlorothiazide unless hyponatremia or gout develops.\n**C. טיפול ב- DOXAZOCIN (CADEX) כקו ראשון.** Alpha1-adrenergic receptor antagonists such as doxazosin cause postural hypotension and doubled heart failure hospitalizations compared with diuretic monotherapy, restricting monotherapy to men with benign prostatic hypertrophy.\n**D. טיפול ב- AMLODIPINE (AMLO) כקו ראשון.** Long-acting dihydropyridine calcium channel blockers such as amlodipine have proven trial efficacy in older adults with systolic hypertension and lack central nervous system or metabolic adverse effects. Lower starting doses and monitoring for peripheral edema are advised because drug clearance falls with age.\n\nTrap: Osteoporosis makes a diuretic sound undesirable, but thiazides have a favorable effect on bone density.\n\nReference · Hazzard 8e, Ch. 79, pp. 1223, 1226, Table 79-4.",
+    "explanation": "**Persistent systolic hypertension in an older adult can be treated with a long-acting dihydropyridine such as amlodipine.**\n\n**A. המטופלת עם סיכון קרדיו-וסקולרי נמוך. אין צורך בטיפול להורדת לחצי הדם.** Persistent systolic blood pressure around 165 mm Hg in an independent 85-year-old warrants antihypertensive therapy rather than lifestyle measures alone because active treatment cuts mortality by 12% to 25%, stroke by 35%, and heart failure.\n**B. הימנעות מטיפול ב- HYDOCHLOROTHIASIDE עקב אוסטאופורוזיס.** Thiazide-type diuretics improve bone mineral density, so osteoporosis is not a reason to avoid hydrochlorothiazide.\n**C. טיפול ב- DOXAZOCIN (CADEX) כקו ראשון.** Alpha1-adrenergic receptor antagonists such as doxazosin cause postural hypotension and doubled heart failure hospitalizations compared with diuretic monotherapy.\n**D. טיפול ב- AMLODIPINE (AMLO) כקו ראשון.** Long-acting dihydropyridine calcium channel blockers such as amlodipine have proven trial efficacy in older adults with systolic hypertension and lack central nervous system or metabolic adverse effects.\n\nTrap: Osteoporosis makes a diuretic sound undesirable, but thiazides have a favorable effect on bone density.\n\nReference · Hazzard 8e, Ch. 79, pp. 1223, 1226, Table 79-4.",
     "ref": "Hazzard 7e · p. 1231",
     "images": [],
     "topic": 19,
@@ -745,21 +745,21 @@
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". הימנעות מטיפול ב- HYDOCHLOROTHIASIDE עקב אוסטאופורוזיס.** Thiazide-type diuretics reduce systolic pressure more than diastolic pressure and improve bone mineral density, so osteoporosis is not a reason to avoid hydrochlorothiazide unless hyponatremia or gout develops."
+          "body": ". הימנעות מטיפול ב- HYDOCHLOROTHIASIDE עקב אוסטאופורוזיס.** Thiazide-type diuretics improve bone mineral density, so osteoporosis is not a reason to avoid hydrochlorothiazide."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". טיפול ב- DOXAZOCIN (CADEX) כקו ראשון.** Alpha1-adrenergic receptor antagonists such as doxazosin cause postural hypotension and doubled heart failure hospitalizations compared with diuretic monotherapy, restricting monotherapy to men with benign prostatic hypertrophy."
+          "body": ". טיפול ב- DOXAZOCIN (CADEX) כקו ראשון.** Alpha1-adrenergic receptor antagonists such as doxazosin cause postural hypotension and doubled heart failure hospitalizations compared with diuretic monotherapy."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". טיפול ב- AMLODIPINE (AMLO) כקו ראשון.** Long-acting dihydropyridine calcium channel blockers such as amlodipine have proven trial efficacy in older adults with systolic hypertension and lack central nervous system or metabolic adverse effects. Lower starting doses and monitoring for peripheral edema are advised because drug clearance falls with age."
+          "body": ". טיפול ב- AMLODIPINE (AMLO) כקו ראשון.** Long-acting dihydropyridine calcium channel blockers such as amlodipine have proven trial efficacy in older adults with systolic hypertension and lack central nervous system or metabolic adverse effects."
         }
       ]
     ],
@@ -9792,7 +9792,7 @@
       0
     ],
     "t": "2021-Dec-Subspec",
-    "explanation": "**In an asymptomatic patient, the nature of planned urinary instrumentation determines whether a culture will guide prevention.**\n\n**A. בן 85 נשא נפרוסטום המתוכנן להחלפה אלקטיבית של הנפרוסטום, אסימפטומטי.** Elective nephrostomy exchange is treated as an invasive urologic procedure, the setting in which asymptomatic bacteriuria screening and treatment should be considered in older adults. When instrumentation is expected to traumatize mucosa, culture can guide targeted antibiotics.\n**B. בן 78, נשא קתטר קבוע, מתוכנן להחלפה של הקתטר.** Almost all adults with a chronic indwelling urinary catheter have bacteriuria and pyuria, and asymptomatic catheter-associated bacteriuria should not be screened for outside urologic instrumentation. Routine catheter exchange alone does not establish symptomatic infection.\n**C. בת 73, דיירת מחלקה סיעודית, חום 38, בחילות והקאות, סטיק שתן תקין.** With fever and vomiting but no localizing urinary symptoms, a negative dipstick for leukocyte esterase and nitrites makes urinary infection unlikely. Clinicians should consider other potential etiologies and suspend further evaluation for urinary tract infection.\n**D. בת 78, חודש לאחר טיפול אנטיביוטי עקב צמיחת E. COLI בשתן.** A test-of-cure urinalysis or urine culture at the end of antibiotic therapy is not recommended, because follow-up assesses symptom resolution rather than bacterial clearance.\n\nTrap: Any tube exchange may sound invasive. The relevant distinction is the likelihood of mucosal injury.\n\nKey note: The official key credits urine culture before elective nephrostomy exchange, whereas Hazzard recommends screening and treatment for asymptomatic bacteriuria before endoscopic urologic procedures associated with mucosal trauma. In percutaneous nephrostomy preparation, CIRSE standards reserve urine cultures for cases of suspected infection.\n\nReference · Hazzard 8e, Ch. 106, pp. 1702–1704, 1707–1708, 1710; Ryan et al., CIRSE Standards of Practice on Nephrostomy and Ureteric Stent Placement and Exchange, Cardiovasc Intervent Radiol 2026;49:464–479.",
+    "explanation": "**In an asymptomatic patient, the nature of planned urinary instrumentation determines whether a culture will guide prevention.**\n\n**A. בן 85 נשא נפרוסטום המתוכנן להחלפה אלקטיבית של הנפרוסטום, אסימפטומטי.** Elective nephrostomy exchange is treated as an invasive urologic procedure, the setting in which asymptomatic bacteriuria screening and treatment should be considered in older adults. When instrumentation is expected to traumatize mucosa, culture can guide targeted antibiotics.\n**B. בן 78, נשא קתטר קבוע, מתוכנן להחלפה של הקתטר.** Almost all adults with a chronic indwelling urinary catheter have bacteriuria and pyuria, and asymptomatic catheter-associated bacteriuria should not be screened for outside urologic instrumentation.\n**C. בת 73, דיירת מחלקה סיעודית, חום 38, בחילות והקאות, סטיק שתן תקין.** With fever and vomiting but no localizing urinary symptoms, a negative dipstick for leukocyte esterase and nitrites makes urinary infection unlikely.\n**D. בת 78, חודש לאחר טיפול אנטיביוטי עקב צמיחת E. COLI בשתן.** A test-of-cure urinalysis or urine culture at the end of antibiotic therapy is not recommended, because follow-up assesses symptom resolution rather than bacterial clearance.\n\nTrap: Any tube exchange may sound invasive. The relevant distinction is the likelihood of mucosal injury.\n\nKey note: The official key credits urine culture before elective nephrostomy exchange, whereas Hazzard recommends screening and treatment for asymptomatic bacteriuria before endoscopic urologic procedures associated with mucosal trauma. In percutaneous nephrostomy preparation, CIRSE standards reserve urine cultures for cases of suspected infection.\n\nReference · Hazzard 8e, Ch. 106, pp. 1702–1704, 1707–1708, 1710; Ryan et al., CIRSE Standards of Practice on Nephrostomy and Ureteric Stent Placement and Exchange, Cardiovasc Intervent Radiol 2026;49:464–479.",
     "ref": "Hazzard 7e · p. 1974-1978",
     "images": [],
     "topic": 27,
@@ -9823,14 +9823,14 @@
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". בן 78, נשא קתטר קבוע, מתוכנן להחלפה של הקתטר.** Almost all adults with a chronic indwelling urinary catheter have bacteriuria and pyuria, and asymptomatic catheter-associated bacteriuria should not be screened for outside urologic instrumentation. Routine catheter exchange alone does not establish symptomatic infection."
+          "body": ". בן 78, נשא קתטר קבוע, מתוכנן להחלפה של הקתטר.** Almost all adults with a chronic indwelling urinary catheter have bacteriuria and pyuria, and asymptomatic catheter-associated bacteriuria should not be screened for outside urologic instrumentation."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". בת 73, דיירת מחלקה סיעודית, חום 38, בחילות והקאות, סטיק שתן תקין.** With fever and vomiting but no localizing urinary symptoms, a negative dipstick for leukocyte esterase and nitrites makes urinary infection unlikely. Clinicians should consider other potential etiologies and suspend further evaluation for urinary tract infection."
+          "body": ". בת 73, דיירת מחלקה סיעודית, חום 38, בחילות והקאות, סטיק שתן תקין.** With fever and vomiting but no localizing urinary symptoms, a negative dipstick for leukocyte esterase and nitrites makes urinary infection unlikely."
         }
       ],
       [
@@ -11616,7 +11616,7 @@
       1
     ],
     "t": "2021-Dec-Subspec",
-    "explanation": "**Older people have less lean mass and more fat, so highly lipid-soluble benzodiazepines have a larger volume of distribution and stay longer in the body.**\n\n**A. עקב עליה בספיגה התחלת הפעילות מהירה יותר בקשישים.** Drug absorption is largely unchanged with aging rather than faster. Changes in drug distribution, metabolism, and excretion—not faster gastrointestinal absorption—drive prolonged clearance of clonazepam.\n**B. עקב עליה באחוז השומן בגוף זמן הפינוי של התרופה מהגוף ארוך יותר.** Older adults have less lean body mass and greater fat stores than younger adults, increasing the volume of distribution of highly lipid-soluble benzodiazepines. Consequently, highly lipid-soluble benzodiazepines like clonazepam have an increased volume of distribution and persist longer.\n**C. עקב ירידה בפינוי הכלייתי יש צורך להפחית מינון בקשישים.** Renal clearance declines with age and mainly affects renally excreted medications. Lipid-soluble benzodiazepines instead accumulate because expanded fat stores enlarge their volume of distribution and slow elimination.\n**D. בקשישים יש סיכון מוגבר להיווצרות מטבוליטים פעילים עם פינוי איטי.** Aging reduces hepatic oxidative metabolism via cytochrome P450 isoenzymes rather than increasing formation of active metabolites. Reduced clearance from hepatic biotransformation and expanded fat distribution prolongs persistence.\n\nTrap: Reduced renal clearance is tempting because kidney function falls with age, but this drug turns on fat stores.\n\nReference · Hazzard 8e, ch. 22, pp. 302–303.",
+    "explanation": "**Older people have less lean mass and more fat, so highly lipid-soluble benzodiazepines have a larger volume of distribution and stay longer in the body.**\n\n**A. עקב עליה בספיגה התחלת הפעילות מהירה יותר בקשישים.** Drug absorption is largely unchanged with aging rather than faster.\n**B. עקב עליה באחוז השומן בגוף זמן הפינוי של התרופה מהגוף ארוך יותר.** Older adults have less lean body mass and greater fat stores than younger adults, increasing the volume of distribution of highly lipid-soluble benzodiazepines.\n**C. עקב ירידה בפינוי הכלייתי יש צורך להפחית מינון בקשישים.** Renal clearance declines with age and mainly affects renally excreted medications. Lipid-soluble benzodiazepines instead accumulate because expanded fat stores enlarge their volume of distribution and slow elimination.\n**D. בקשישים יש סיכון מוגבר להיווצרות מטבוליטים פעילים עם פינוי איטי.** Aging reduces hepatic oxidative metabolism via cytochrome P450 isoenzymes rather than increasing formation of active metabolites.\n\nTrap: Reduced renal clearance is tempting because kidney function falls with age, but this drug turns on fat stores.\n\nReference · Hazzard 8e, ch. 22, pp. 302–303.",
     "ref": "Hazzard 7e · p. 349",
     "images": [],
     "topic": 8,
@@ -11634,14 +11634,14 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". עקב עליה בספיגה התחלת הפעילות מהירה יותר בקשישים.** Drug absorption is largely unchanged with aging rather than faster. Changes in drug distribution, metabolism, and excretion—not faster gastrointestinal absorption—drive prolonged clearance of clonazepam."
+          "body": ". עקב עליה בספיגה התחלת הפעילות מהירה יותר בקשישים.** Drug absorption is largely unchanged with aging rather than faster."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". עקב עליה באחוז השומן בגוף זמן הפינוי של התרופה מהגוף ארוך יותר.** Older adults have less lean body mass and greater fat stores than younger adults, increasing the volume of distribution of highly lipid-soluble benzodiazepines. Consequently, highly lipid-soluble benzodiazepines like clonazepam have an increased volume of distribution and persist longer."
+          "body": ". עקב עליה באחוז השומן בגוף זמן הפינוי של התרופה מהגוף ארוך יותר.** Older adults have less lean body mass and greater fat stores than younger adults, increasing the volume of distribution of highly lipid-soluble benzodiazepines."
         }
       ],
       [
@@ -11655,7 +11655,7 @@
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". בקשישים יש סיכון מוגבר להיווצרות מטבוליטים פעילים עם פינוי איטי.** Aging reduces hepatic oxidative metabolism via cytochrome P450 isoenzymes rather than increasing formation of active metabolites. Reduced clearance from hepatic biotransformation and expanded fat distribution prolongs persistence."
+          "body": ". בקשישים יש סיכון מוגבר להיווצרות מטבוליטים פעילים עם פינוי איטי.** Aging reduces hepatic oxidative metabolism via cytochrome P450 isoenzymes rather than increasing formation of active metabolites."
         }
       ]
     ],
@@ -28347,7 +28347,7 @@
       0
     ],
     "t": "Hazzard",
-    "explanation": "**Older adults with advanced illness often prioritize function, comfort and family support; options offered should be consistent with what matters to the patient, and providers need not list options inconsistent with his goals.** A recommendation can then be based on his values.\n\n**A. The patient's priorities for his quality of life.** Guiding decision making requires offering treatment options consistent with what matters to the patient (such as function, comfort, and family support) and asking permission to recommend care matching his values and medical circumstances.\n**B. The usual intensity of treatment on the ward.** Defaulting to usual ward intensity ignores individual goals, whereas effective communication aligned with patient priorities reduces unwanted treatment intensity and improves quality of life.\n**C. The cost of further treatment to the institution.** Recommendations are grounded in the patient's expressed values and medical circumstances, not institutional costs, while delivering information in small jargon-free chunks.\n**D. The order of interventions his family prefers.** Although family members often join serious-illness discussions, options and recommendations must follow the patient's own goals and decision-making preferences.\n\nTrap: The family's preferences tempt because they are present and involved, but the options follow the patient's own priorities.\n\nReference · Hazzard 8e, pp. 1089, 1091.",
+    "explanation": "**Older adults with advanced illness often prioritize function, comfort and family support; options offered should be consistent with what matters to the patient, and providers need not list options inconsistent with his goals.**\n\n**A. The patient's priorities for his quality of life.** Guiding decision making requires offering treatment options consistent with what matters to the patient and asking permission to recommend care matching his values and medical circumstances.\n**B. The usual intensity of treatment on the ward.** Defaulting to usual ward intensity ignores individual goals, whereas effective communication aligned with patient priorities reduces unwanted treatment intensity and improves quality of life.\n**C. The cost of further treatment to the institution.** Recommendations are grounded in the patient's expressed values and medical circumstances, not institutional costs.\n**D. The order of interventions his family prefers.** Although family members often join serious-illness discussions, options and recommendations must follow the patient's own goals and decision-making preferences.\n\nTrap: The family's preferences tempt because they are present and involved, but the options follow the patient's own priorities.\n\nReference · Hazzard 8e, pp. 1089, 1091.",
     "ref": "Hazzard Ch 71 — EFFECTIVE COMMUNICATION STRATEGIES FOR PATIENTS WITH SERIOUS ILLNESS",
     "images": [],
     "topic": 28,
@@ -28368,7 +28368,7 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". The patient's priorities for his quality of life.** Guiding decision making requires offering treatment options consistent with what matters to the patient (such as function, comfort, and family support) and asking permission to recommend care matching his values and medical circumstances."
+          "body": ". The patient's priorities for his quality of life.** Guiding decision making requires offering treatment options consistent with what matters to the patient and asking permission to recommend care matching his values and medical circumstances."
         }
       ],
       [
@@ -28382,7 +28382,7 @@
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". The cost of further treatment to the institution.** Recommendations are grounded in the patient's expressed values and medical circumstances, not institutional costs, while delivering information in small jargon-free chunks."
+          "body": ". The cost of further treatment to the institution.** Recommendations are grounded in the patient's expressed values and medical circumstances, not institutional costs."
         }
       ],
       [
@@ -28395,7 +28395,7 @@
     ],
     "explanationParts": [
       {
-        "text": "**Older adults with advanced illness often prioritize function, comfort and family support; options offered should be consistent with what matters to the patient, and providers need not list options inconsistent with his goals.** A recommendation can then be based on his values.\n"
+        "text": "**Older adults with advanced illness often prioritize function, comfort and family support; options offered should be consistent with what matters to the patient, and providers need not list options inconsistent with his goals.**\n"
       },
       {
         "options": [
@@ -38684,7 +38684,7 @@
       3
     ],
     "t": "Hazzard",
-    "explanation": "**Thyroid-stimulating hormone (TSH) is usually tested 6 weeks, six half-lives, after a change, but older people may need 7 to 8 weeks to reach steady state.** The T4 half-life rises to 9 days after 80.\n\n**A. Recheck TSH in 1 to 2 weeks.** Because levothyroxine half-life rises from 7 days to up to 9 days by age 80, rechecking thyroid-stimulating hormone in 1 to 2 weeks covers only 1 to 2 half-lives before steady state is reached.\n**B. Recheck TSH in 12 months.** Annual thyroid-stimulating hormone testing is appropriate only after levels have stabilized on a fixed maintenance dose, not immediately after reducing an excessive dose.\n**C. Check serum T3 in 2 weeks.** Thyroid-stimulating hormone (TSH)—not serum T3—guides dosing and requires 6 to 8 weeks in older adults to reach steady state, making a 2-week T3 check premature and uninformative.\n**D. Recheck TSH in 6 to 8 weeks.** Achieving steady state requires about six half-lives—usually 6 weeks, or 7 to 8 weeks in older adults with slower thyroid hormone clearance—before fine 12-microgram adjustments.\n\nTrap: Rechecking in 1 to 2 weeks is tempting as catching overreplacement early, but steady state needs about 6 half-lives.\n\nReference · Hazzard 8e, ch. 98, pp. 1546, 1552.",
+    "explanation": "**Thyroid-stimulating hormone (TSH) is usually tested 6 weeks, six half-lives, after a change, but older people may need 7 to 8 weeks to reach steady state.**\n\n**A. Recheck TSH in 1 to 2 weeks.** Because levothyroxine half-life rises from 7 days to up to 9 days by age 80, rechecking thyroid-stimulating hormone in 1 to 2 weeks covers only 1 to 2 half-lives before steady state is reached.\n**B. Recheck TSH in 12 months.** Annual thyroid-stimulating hormone testing is appropriate only after levels have stabilized on a fixed maintenance dose, not immediately after reducing an excessive dose.\n**C. Check serum T3 in 2 weeks.** Thyroid-stimulating hormone (TSH)—not serum T3—guides dosing and requires 6 to 8 weeks in older adults to reach steady state, making a 2-week T3 check premature and uninformative.\n**D. Recheck TSH in 6 to 8 weeks.** Achieving steady state requires about six half-lives—usually 6 weeks, or 7 to 8 weeks in older adults with slower thyroid hormone clearance.\n\nTrap: Rechecking in 1 to 2 weeks is tempting as catching overreplacement early, but steady state needs about 6 half-lives.\n\nReference · Hazzard 8e, ch. 98, pp. 1546, 1552.",
     "ref": "Hazzard 8e, ch. 98, pp. 1546, 1552",
     "images": [],
     "topic": 23,
@@ -38726,13 +38726,13 @@
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Recheck TSH in 6 to 8 weeks.** Achieving steady state requires about six half-lives—usually 6 weeks, or 7 to 8 weeks in older adults with slower thyroid hormone clearance—before fine 12-microgram adjustments."
+          "body": ". Recheck TSH in 6 to 8 weeks.** Achieving steady state requires about six half-lives—usually 6 weeks, or 7 to 8 weeks in older adults with slower thyroid hormone clearance."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Thyroid-stimulating hormone (TSH) is usually tested 6 weeks, six half-lives, after a change, but older people may need 7 to 8 weeks to reach steady state.** The T4 half-life rises to 9 days after 80.\n"
+        "text": "**Thyroid-stimulating hormone (TSH) is usually tested 6 weeks, six half-lives, after a change, but older people may need 7 to 8 weeks to reach steady state.**\n"
       },
       {
         "options": [
@@ -52754,7 +52754,7 @@
       1
     ],
     "t": "Hazzard",
-    "explanation": "**Genital lichen sclerosus is treated first with an ultrapotent or potent topical steroid, typically clobetasol propionate 0.05% ointment once daily and then tapered, with emollients alongside.** Topical calcineurin inhibitors are second line, and estrogen has little or no effect.\n\n**A. Hydrocortisone 1% cream applied twice daily.** Hydrocortisone 1% is a mild topical steroid that lacks potency for genital lichen sclerosus, whereas ultrapotent or potent topical corticosteroids remain the gold standard of care with emollients.\n**B. Clobetasol propionate 0.05% ointment once daily.** Ultrapotent or potent topical steroids such as clobetasol propionate 0.05% ointment daily for 3 months, followed by twice-weekly maintenance, are first-line treatment with emollients. Early potent therapy relieves itching, halts scarring, and reduces the under-5% cancer risk.\n**C. Estradiol 0.01% cream applied to the vulva nightly.** Topical estrogen has little or no effect on lichen sclerosus itself, though an estrogen cream base can act purely as an emollient.\n**D. Tacrolimus 0.1% ointment applied twice daily.** Topical calcineurin inhibitors are not licensed for lichen sclerosus and serve as second-line options. In a comparative trial, clobetasol propionate 0.05% achieved a more rapid and complete response than tacrolimus by 12 weeks.\n\nTrap: Estradiol cream tempts for itching in a postmenopausal woman, but estrogen has little or no effect on lichen sclerosus; a potent steroid treats it.\n\nKey note: Hazzard describes moderate-strength topical glucocorticoids for at least 4 weeks, then tapering, whereas current European guidelines make ultrapotent or potent steroids such as clobetasol propionate the first-line treatment.\n\nReference · Hazzard 8e, p. 532; EuroGuiDerm guideline on lichen sclerosus, J Eur Acad Dermatol Venereol 2024;38:1874–1909; European guideline for the management of vulval conditions, J Eur Acad Dermatol Venereol 2022;36:952–972.",
+    "explanation": "**Genital lichen sclerosus is treated first with an ultrapotent or potent topical steroid, typically clobetasol propionate 0.05% ointment once daily and then tapered, with emollients alongside.**\n\n**A. Hydrocortisone 1% cream applied twice daily.** Hydrocortisone 1% is a mild topical steroid that lacks potency for genital lichen sclerosus, whereas ultrapotent or potent topical corticosteroids remain the gold standard of care with emollients.\n**B. Clobetasol propionate 0.05% ointment once daily.** Ultrapotent or potent topical steroids such as clobetasol propionate 0.05% ointment daily for 3 months, followed by twice-weekly maintenance, are first-line treatment with emollients.\n**C. Estradiol 0.01% cream applied to the vulva nightly.** Topical estrogen has little or no effect on lichen sclerosus itself, though an estrogen cream base can act purely as an emollient.\n**D. Tacrolimus 0.1% ointment applied twice daily.** Topical calcineurin inhibitors are not licensed for lichen sclerosus and serve as second-line options. Clobetasol propionate 0.05% achieved a more rapid and complete response than tacrolimus by 12 weeks.\n\nTrap: Estradiol cream tempts for itching in a postmenopausal woman, but estrogen has little or no effect on lichen sclerosus; a potent steroid treats it.\n\nKey note: Hazzard describes moderate-strength topical glucocorticoids for at least 4 weeks, then tapering, whereas current European guidelines make ultrapotent or potent steroids such as clobetasol propionate the first-line treatment.\n\nReference · Hazzard 8e, p. 532; EuroGuiDerm guideline on lichen sclerosus, J Eur Acad Dermatol Venereol 2024;38:1874–1909; European guideline for the management of vulval conditions, J Eur Acad Dermatol Venereol 2022;36:952–972.",
     "ref": "Hazzard 8e, p. 532; EuroGuiDerm guideline on lichen sclerosus, J Eur Acad Dermatol Venereol 2024;38:1874–1909; European guideline for the management of vulval conditions, J Eur Acad Dermatol Venereol 2022;36:952–972",
     "images": [],
     "topic": 11,
@@ -52782,7 +52782,7 @@
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Clobetasol propionate 0.05% ointment once daily.** Ultrapotent or potent topical steroids such as clobetasol propionate 0.05% ointment daily for 3 months, followed by twice-weekly maintenance, are first-line treatment with emollients. Early potent therapy relieves itching, halts scarring, and reduces the under-5% cancer risk."
+          "body": ". Clobetasol propionate 0.05% ointment once daily.** Ultrapotent or potent topical steroids such as clobetasol propionate 0.05% ointment daily for 3 months, followed by twice-weekly maintenance, are first-line treatment with emollients."
         }
       ],
       [
@@ -52796,13 +52796,13 @@
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Tacrolimus 0.1% ointment applied twice daily.** Topical calcineurin inhibitors are not licensed for lichen sclerosus and serve as second-line options. In a comparative trial, clobetasol propionate 0.05% achieved a more rapid and complete response than tacrolimus by 12 weeks."
+          "body": ". Tacrolimus 0.1% ointment applied twice daily.** Topical calcineurin inhibitors are not licensed for lichen sclerosus and serve as second-line options. Clobetasol propionate 0.05% achieved a more rapid and complete response than tacrolimus by 12 weeks."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Genital lichen sclerosus is treated first with an ultrapotent or potent topical steroid, typically clobetasol propionate 0.05% ointment once daily and then tapered, with emollients alongside.** Topical calcineurin inhibitors are second line, and estrogen has little or no effect.\n"
+        "text": "**Genital lichen sclerosus is treated first with an ultrapotent or potent topical steroid, typically clobetasol propionate 0.05% ointment once daily and then tapered, with emollients alongside.**\n"
       },
       {
         "options": [
@@ -73272,7 +73272,7 @@
       1
     ],
     "t": "Hazzard",
-    "explanation": "**Delirium often outlasts treatment of its cause: over half of patients admitted delirious to post-acute care are still delirious a month later.** Patients whose delirium cleared within 2 weeks of admission were the ones who regained prehospital function.\n\n**A. Most patients clear within a month, and function recovers once physical therapy starts.** Delirium symptoms generally persist for a month or more and impair cognition for up to a year, preventing functional recovery despite rehabilitation.\n**B. Over half are still delirious at 1 month; early clearance predicts recovery.** Patients whose delirium clears within 2 weeks of post-acute admission are the ones who regain prehospital function, whereas expecting clearance in 2 days overlooks how slowly symptoms resolve.\n**C. Full delirium affects most transfers yet resolves in 9 of 10 survivors by 6 months.** In post-acute admissions, 16% meet full delirium criteria and another 50% show subsyndromal signs, while as few as 20% achieve complete symptom resolution at 6 months.\n**D. Persisting delirium slows gait training but adds no risk of readmission or death.** Persistent delirium on post-acute admission brings higher rates of falls, rehospitalization, nursing home placement, and mortality.\n\nTrap: Expecting clearance within a month is tempting once the triggers are treated, but over half are still delirious at 1 month.\n\nReference · Hazzard 8e, ch. 58, pp. 884, 890.",
+    "explanation": "**Delirium often outlasts treatment of its cause: over half of patients admitted delirious to post-acute care are still delirious a month later.**\n\n**A. Most patients clear within a month, and function recovers once physical therapy starts.** Delirium symptoms generally persist for a month or more and impair cognition for up to a year, preventing functional recovery despite rehabilitation.\n**B. Over half are still delirious at 1 month; early clearance predicts recovery.** Patients whose delirium clears within 2 weeks of post-acute admission are the ones who regain prehospital function, whereas expecting clearance in 2 days overlooks how slowly symptoms resolve.\n**C. Full delirium affects most transfers yet resolves in 9 of 10 survivors by 6 months.** In post-acute admissions, 16% meet full delirium criteria and another 50% show subsyndromal signs, while as few as 20% achieve complete symptom resolution at 6 months.\n**D. Persisting delirium slows gait training but adds no risk of readmission or death.** Persistent delirium on post-acute admission brings higher rates of falls, rehospitalization, nursing home placement, and mortality.\n\nTrap: Expecting clearance within a month is tempting once the triggers are treated, but over half are still delirious at 1 month.\n\nReference · Hazzard 8e, ch. 58, pp. 884, 890.",
     "ref": "Hazzard 8e, ch. 58, pp. 884, 890",
     "images": [],
     "topic": 5,
@@ -73320,7 +73320,7 @@
     ],
     "explanationParts": [
       {
-        "text": "**Delirium often outlasts treatment of its cause: over half of patients admitted delirious to post-acute care are still delirious a month later.** Patients whose delirium cleared within 2 weeks of admission were the ones who regained prehospital function.\n"
+        "text": "**Delirium often outlasts treatment of its cause: over half of patients admitted delirious to post-acute care are still delirious a month later.**\n"
       },
       {
         "options": [
@@ -82989,7 +82989,7 @@
       3
     ],
     "t": "Hazzard",
-    "explanation": "**A psychotropic trial for neuropsychiatric symptoms defines specific targets, starts low, changes one medication at a time, is time-limited, and is reviewed regularly for risk and benefit.** A caregiver's behavior log helps show timing and response.\n\n**A. Raise the dose weekly until she sleeps through the evening care.** Weekly escalation until sleep replaces a specific behavioral target with oversedation, raising delirium, orthostasis, and falls while increasing early, dose-dependent mortality risk.\n**B. Start citalopram and risperidone together, as each targets a symptom.** Starting citalopram and risperidone simultaneously violates changing one medication at a time, making it impossible to separate benefit or adverse effects such as QTc prolongation.\n**C. Fix one dose for 6 months, then judge it by the overall impression.** Fixing a dose for 6 months ignores time-limited prescribing and routine risk-benefit review; antipsychotics without significant response after 4 weeks should be tapered and withdrawn.\n**D. Name the target, log it, start low, and review on a schedule.** Naming the target behavior, using a caregiver behavior log to time doses around evening care, starting low, and reviewing on schedule allows clear assessment of efficacy and safety.\n\nTrap: Starting citalopram and risperidone together tempts because each targets a different symptom, but one change at a time is the only way to judge each drug.\n\nReference · Hazzard 8e, pp. 926–928, Table 60-7.",
+    "explanation": "**A psychotropic trial for neuropsychiatric symptoms defines specific targets, starts low, changes one medication at a time, is time-limited, and is reviewed regularly for risk and benefit.**\n\n**A. Raise the dose weekly until she sleeps through the evening care.** Weekly escalation until sleep replaces a specific behavioral target with oversedation, raising delirium, orthostasis, and falls while increasing early, dose-dependent mortality risk.\n**B. Start citalopram and risperidone together, as each targets a symptom.** Starting citalopram and risperidone simultaneously violates changing one medication at a time, making it impossible to separate benefit or adverse effects such as QTc prolongation.\n**C. Fix one dose for 6 months, then judge it by the overall impression.** Fixing a dose for 6 months ignores time-limited prescribing and routine risk-benefit review; antipsychotics without significant response after 4 weeks should be tapered and withdrawn.\n**D. Name the target, log it, start low, and review on a schedule.** Naming the target behavior, using a caregiver behavior log to time doses around evening care, starting low, and reviewing on schedule allows clear assessment of efficacy and safety.\n\nTrap: Starting citalopram and risperidone together tempts because each targets a different symptom, but one change at a time is the only way to judge each drug.\n\nReference · Hazzard 8e, pp. 926–928, Table 60-7.",
     "ref": "Hazzard 8e, pp. 926–928, Table 60-7",
     "images": [],
     "topic": 6,
@@ -83011,7 +83011,7 @@
     "content_changed": true,
     "explanationParts": [
       {
-        "text": "**A psychotropic trial for neuropsychiatric symptoms defines specific targets, starts low, changes one medication at a time, is time-limited, and is reviewed regularly for risk and benefit.** A caregiver's behavior log helps show timing and response.\n"
+        "text": "**A psychotropic trial for neuropsychiatric symptoms defines specific targets, starts low, changes one medication at a time, is time-limited, and is reviewed regularly for risk and benefit.**\n"
       },
       {
         "options": [
@@ -84285,7 +84285,7 @@
       1
     ],
     "t": "Hazzard",
-    "explanation": "**Insulin is started low, at 0.1 to 0.2 units/kg a day or 10 to 20 units of long-acting insulin, and adjusted in 2- to 5-unit steps, every 7 days for long-acting analogs.**\n\n**A. 0.5 units/kg (40 units), raised 10 units every 2 days.** Because most older patients with type 2 diabetes show metabolic stability, there is no need to escalate insulin rapidly; starting at 0.5 units/kg (40 units) and adding 10 units every 2 days risks severe hypoglycemia.\n**B. 10 units daily, adjusted by 2 to 5 units about weekly.** Insulin glargine can start at 10 units once daily (within 0.1 to 0.2 units/kg/day or 10 to 20 units daily) and be adjusted in 2- to 5-unit increments every 7 days for long-acting analogs.\n**C. 0.2 units/kg twice daily, adjusted daily by glucose.** Glargine lasts 20 to over 24 hours without a peak for once-daily basal dosing, so twice-daily injections and daily dose changes outpace equilibration.\n**D. 1 unit/kg (80 units), lowered if lows occur.** Total daily doses of 1.0 to 2.0 units/kg (80 units or more) may eventually be required in insulin-resistant type 2 diabetes, but starting at full dose invites severe early hypoglycemia.\n\nTrap: A 40-unit start raised every 2 days is tempting because his value is high, but older patients need no rapid escalation, whereas low weekly steps are safer.\n\nReference · Hazzard 8e, ch. 99, pp. 1581–1582.",
+    "explanation": "**Insulin is started low, at 0.1 to 0.2 units/kg a day or 10 to 20 units of long-acting insulin, and adjusted in 2- to 5-unit steps, every 7 days for long-acting analogs.**\n\n**A. 0.5 units/kg (40 units), raised 10 units every 2 days.** Because most older patients with type 2 diabetes show metabolic stability, there is no need to escalate insulin rapidly; starting at 0.5 units/kg (40 units) and adding 10 units every 2 days risks severe hypoglycemia.\n**B. 10 units daily, adjusted by 2 to 5 units about weekly.** Insulin glargine can start at 10 units once daily and be adjusted in 2- to 5-unit increments every 7 days for long-acting analogs.\n**C. 0.2 units/kg twice daily, adjusted daily by glucose.** Glargine lasts 20 to over 24 hours without a peak for once-daily basal dosing, so twice-daily injections and daily dose changes outpace equilibration.\n**D. 1 unit/kg (80 units), lowered if lows occur.** Total daily doses of 1.0 to 2.0 units/kg (80 units or more) may eventually be required in insulin-resistant type 2 diabetes, but starting at full dose invites severe early hypoglycemia.\n\nTrap: A 40-unit start raised every 2 days is tempting because his value is high, but older patients need no rapid escalation, whereas low weekly steps are safer.\n\nReference · Hazzard 8e, ch. 99, pp. 1581–1582.",
     "ref": "Hazzard 8e, ch. 99, pp. 1581–1582",
     "images": [],
     "topic": 22,
@@ -84313,7 +84313,7 @@
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". 10 units daily, adjusted by 2 to 5 units about weekly.** Insulin glargine can start at 10 units once daily (within 0.1 to 0.2 units/kg/day or 10 to 20 units daily) and be adjusted in 2- to 5-unit increments every 7 days for long-acting analogs."
+          "body": ". 10 units daily, adjusted by 2 to 5 units about weekly.** Insulin glargine can start at 10 units once daily and be adjusted in 2- to 5-unit increments every 7 days for long-acting analogs."
         }
       ],
       [
@@ -86590,7 +86590,7 @@
       1
     ],
     "t": "Hazzard",
-    "explanation": "**Sleep disturbances are common with cholinesterase inhibitors and may improve by changing the dosing schedule, such as taking the dose in the morning.** The adverse effects that should trigger deprescribing are bradycardia, atrioventricular block, syncope, and unintentional weight loss.\n\n**A. Stop donepezil, as a new sleep disturbance is a reason to deprescribe.** Adverse effects that warrant deprescribing cholinesterase inhibitors are bradycardia, atrioventricular nodal block, syncope, and unintentional weight loss; his pulse of 68/min, stable weight, and absence of syncope are reassuring.\n**B. Move the donepezil dose to the morning and continue the titration.** Sleep disturbances are common with cholinesterase inhibitors and may improve by switching from bedtime to morning dosing, allowing planned titration from 5 mg to 10 mg after 4 to 6 weeks.\n**C. Add zolpidem at bedtime and continue the donepezil as planned.** Sleep disturbances with cholinesterase inhibitors are common and may improve simply by altering the dosing schedule to the morning, avoiding unnecessary hypnotics such as zolpidem.\n**D. Halve the bedtime dose to 2.5 mg and stop the planned increase.** Cutting donepezil to 2.5 mg drops below the effective 5 to 10 mg daily dose range and forfeits benefit when a simple schedule shift may resolve the sleep disturbance.\n\nTrap: Stopping donepezil as a reason to deprescribe tempts because the new sleep disturbance is clearly drug-related, but sleep disturbance is handled by morning dosing; the triggers for deprescribing are bradycardia, block, syncope, and weight loss.\n\nReference · Hazzard 8e, pp. 911–912, Table 59-7.",
+    "explanation": "**Sleep disturbances are common with cholinesterase inhibitors and may improve by changing the dosing schedule, such as taking the dose in the morning.**\n\n**A. Stop donepezil, as a new sleep disturbance is a reason to deprescribe.** Adverse effects that warrant deprescribing cholinesterase inhibitors are bradycardia, atrioventricular nodal block, syncope, and unintentional weight loss; his pulse of 68/min, stable weight, and absence of syncope are reassuring.\n**B. Move the donepezil dose to the morning and continue the titration.** Sleep disturbances are common with cholinesterase inhibitors and may improve by switching from bedtime to morning dosing, allowing planned titration from 5 mg to 10 mg after 4 to 6 weeks.\n**C. Add zolpidem at bedtime and continue the donepezil as planned.** Sleep disturbances with cholinesterase inhibitors are common and may improve simply by altering the dosing schedule to the morning, avoiding unnecessary hypnotics such as zolpidem.\n**D. Halve the bedtime dose to 2.5 mg and stop the planned increase.** Cutting donepezil to 2.5 mg drops below the effective 5 to 10 mg daily dose range and forfeits benefit when a simple schedule shift may resolve the sleep disturbance.\n\nTrap: Stopping donepezil as a reason to deprescribe tempts because the new sleep disturbance is clearly drug-related, but sleep disturbance is handled by morning dosing; the triggers for deprescribing are bradycardia, block, syncope, and weight loss.\n\nReference · Hazzard 8e, pp. 911–912, Table 59-7.",
     "ref": "Hazzard 8e, pp. 911–912, Table 59-7",
     "images": [],
     "topic": 8,
@@ -86638,7 +86638,7 @@
     ],
     "explanationParts": [
       {
-        "text": "**Sleep disturbances are common with cholinesterase inhibitors and may improve by changing the dosing schedule, such as taking the dose in the morning.** The adverse effects that should trigger deprescribing are bradycardia, atrioventricular block, syncope, and unintentional weight loss.\n"
+        "text": "**Sleep disturbances are common with cholinesterase inhibitors and may improve by changing the dosing schedule, such as taking the dose in the morning.**\n"
       },
       {
         "options": [
@@ -90156,7 +90156,7 @@
       2
     ],
     "t": "Hazzard",
-    "explanation": "**There is agreement that a statin is discontinued when the CK is more than 10-fold the upper limit of normal.** The myopathy is self-limited, with myalgia and CK settling a median of 2 to 3 months after stopping.\n\n**A. Continue the same dose and watch the pain.** Clinicians agree that a creatine kinase above 10 times the upper limit of normal requires stopping the statin rather than watching at the same dose, and his level is 12 times normal.\n**B. Change to nondaily dosing and repeat the CK.** Nondaily statin dosing is a management option only for lower creatine kinase elevations; above 10 times normal, the statin must be discontinued.\n**C. Stop the statin and follow symptoms and CK.** Discontinuing the statin above 10 times normal allows self-limited myopathy to resolve over a median of 2 to 3 months. Persistent pain or creatine kinase elevation after stopping suggests another myopathy or statin-triggered immune-mediated necrotizing myopathy.\n**D. Switch to a non-CYP3A4 statin without a break.** Switching to a statin cleared outside the cytochrome P450 3A4 pathway is reserved for lower creatine kinase elevations, not a level 12 times normal.\n\nTrap: Nondaily dosing tempts because it is a listed strategy, but it applies to lower CK elevations; above 10 times normal the statin is stopped.\n\nReference · Hazzard 8e, p. 1598.",
+    "explanation": "**There is agreement that a statin is discontinued when the CK is more than 10-fold the upper limit of normal.**\n\n**A. Continue the same dose and watch the pain.** Clinicians agree that a creatine kinase above 10 times the upper limit of normal requires stopping the statin rather than watching at the same dose, and his level is 12 times normal.\n**B. Change to nondaily dosing and repeat the CK.** Nondaily statin dosing is a management option only for lower creatine kinase elevations; above 10 times normal, the statin must be discontinued.\n**C. Stop the statin and follow symptoms and CK.** Discontinuing the statin above 10 times normal allows self-limited myopathy to resolve over a median of 2 to 3 months. Persistent pain or creatine kinase elevation after stopping suggests another myopathy or statin-triggered immune-mediated necrotizing myopathy.\n**D. Switch to a non-CYP3A4 statin without a break.** Switching to a statin cleared outside the cytochrome P450 3A4 pathway is reserved for lower creatine kinase elevations, not a level 12 times normal.\n\nTrap: Nondaily dosing tempts because it is a listed strategy, but it applies to lower CK elevations; above 10 times normal the statin is stopped.\n\nReference · Hazzard 8e, p. 1598.",
     "ref": "Hazzard Ch 100 — MYOPATHIES, POLYMYALGIA RHEUMATICA, AND GIANT CELL ARTERITIS",
     "images": [],
     "topic": 8,
@@ -90205,7 +90205,7 @@
     ],
     "explanationParts": [
       {
-        "text": "**There is agreement that a statin is discontinued when the CK is more than 10-fold the upper limit of normal.** The myopathy is self-limited, with myalgia and CK settling a median of 2 to 3 months after stopping.\n"
+        "text": "**There is agreement that a statin is discontinued when the CK is more than 10-fold the upper limit of normal.**\n"
       },
       {
         "options": [
@@ -94395,7 +94395,7 @@
       2
     ],
     "t": "Hazzard",
-    "explanation": "**Severe psychosis may need admission with an antipsychotic started at once and anti-Parkinson drugs reduced, and if they are withdrawn it is done stepwise over 3 days.** Sudden levodopa withdrawal risks a neuroleptic malignant-like syndrome.\n\n**A. Stop them at once to clear the psychosis as fast as possible.** Abruptly withdrawing antiparkinsonian medications risks precipitating a dangerous neuroleptic malignant-like syndrome, which poses greater immediate hazard than the psychosis.\n**B. Keep them unchanged and rely on the antipsychotic alone.** Severe drug-induced psychosis with acute delirium and line removal requires hospitalization, immediate antipsychotic initiation, and reduction of the offending dopaminergic drugs rather than leaving the regimen unchanged.\n**C. Taper them over days, with the antipsychotic now.** Starting an antipsychotic immediately (such as quetiapine 25 mg at bedtime, pimavanserin, or clozapine if severe) alongside a stepwise 3-day taper avoids withdrawal syndrome while calming the psychosis.\n**D. Stop levodopa at once but continue ropinirole for motor cover.** Withdrawing antiparkinsonian drugs abruptly risks neuroleptic malignant-like syndrome and should be done stepwise over a 3-day period if needed. Moreover, levodopa is safer than dopamine agonists such as ropinirole in patients older than 70 years.\n\nTrap: Stopping levodopa while keeping ropinirole is tempting as partial motor cover, but it risks the syndrome, whereas the agonist is the bigger psychosis risk.\n\nReference · Hazzard 8e, ch. 61, pp. 944, 946.",
+    "explanation": "**Severe psychosis may need admission with an antipsychotic started at once and anti-Parkinson drugs reduced, and if they are withdrawn it is done stepwise over 3 days.**\n\n**A. Stop them at once to clear the psychosis as fast as possible.** Abruptly withdrawing antiparkinsonian medications risks precipitating a dangerous neuroleptic malignant-like syndrome, which poses greater immediate hazard than the psychosis.\n**B. Keep them unchanged and rely on the antipsychotic alone.** Severe drug-induced psychosis with acute delirium and line removal requires hospitalization, immediate antipsychotic initiation, and reduction of the offending dopaminergic drugs rather than leaving the regimen unchanged.\n**C. Taper them over days, with the antipsychotic now.** Starting an antipsychotic immediately (such as quetiapine 25 mg at bedtime, pimavanserin, or clozapine if severe) alongside a stepwise 3-day taper avoids withdrawal syndrome while calming the psychosis.\n**D. Stop levodopa at once but continue ropinirole for motor cover.** Withdrawing antiparkinsonian drugs abruptly risks neuroleptic malignant-like syndrome and should be done stepwise over a 3-day period if needed. Moreover, levodopa is safer than dopamine agonists such as ropinirole in patients older than 70 years.\n\nTrap: Stopping levodopa while keeping ropinirole is tempting as partial motor cover, but it risks the syndrome, whereas the agonist is the bigger psychosis risk.\n\nReference · Hazzard 8e, ch. 61, pp. 944, 946.",
     "ref": "Hazzard 8e, ch. 61, pp. 944, 946",
     "images": [],
     "topic": 40,
@@ -94443,7 +94443,7 @@
     ],
     "explanationParts": [
       {
-        "text": "**Severe psychosis may need admission with an antipsychotic started at once and anti-Parkinson drugs reduced, and if they are withdrawn it is done stepwise over 3 days.** Sudden levodopa withdrawal risks a neuroleptic malignant-like syndrome.\n"
+        "text": "**Severe psychosis may need admission with an antipsychotic started at once and anti-Parkinson drugs reduced, and if they are withdrawn it is done stepwise over 3 days.**\n"
       },
       {
         "options": [
@@ -102689,7 +102689,7 @@
       2
     ],
     "t": "Hazzard",
-    "explanation": "**Prolonged suppressive antibiotics should generally be avoided in older adults because of resistant organisms, and vaginal estrogen is recommended for consideration instead; nitrofurantoin is avoided below a clearance of 30 mL/min.**\n\n**A. Continue daily nitrofurantoin prophylaxis.** With creatinine 1.4 mg/dL at 55 kg and age 80, her estimated creatinine clearance falls below the 30 mL/min threshold where nitrofurantoin should be avoided. Nitrofurantoin is also flagged on the Beers Criteria for avoiding long-term suppression because of pulmonary toxicity, hepatotoxicity, and peripheral neuropathy risks.\n**B. Switch to daily trimethoprim prophylaxis.** Switching to daily trimethoprim continues prolonged antibiotic prophylaxis, which is discouraged in long-term care because matched cohort data show higher risks of urinary hospitalization or sepsis, urinary antibiotic resistance, and Clostridioides difficile infection.\n**C. Use topical vaginal estrogen cream.** Postmenopausal estrogen deficiency depletes vaginal lactobacilli and promotes perineal Escherichia coli colonization, so topical vaginal estrogen cream or ring lowers recurrent infection risk and is recommended for prevention in older women.\n**D. Place a chronic suprapubic catheter.** Chronic suprapubic catheters increase bacteriuria and symptomatic infection rather than preventing them, with insufficient evidence for prophylaxis, and are unsafe in a resident who pulls out catheters.\n\nTrap: Daily trimethoprim is tempting as a better-tolerated prophylaxis, but long-term antibiotic prophylaxis is argued against.\n\nReference · Hazzard 8e, ch. 106, pp. 1708, 1713–1714; Harrison 22e, Ch. 140, p. 1094.",
+    "explanation": "**Prolonged suppressive antibiotics should generally be avoided in older adults because of resistant organisms, and vaginal estrogen is recommended for consideration instead; nitrofurantoin is avoided below a clearance of 30 mL/min.**\n\n**A. Continue daily nitrofurantoin prophylaxis.** With creatinine 1.4 mg/dL at 55 kg and age 80, her estimated creatinine clearance falls below the 30 mL/min threshold where nitrofurantoin should be avoided.\n**B. Switch to daily trimethoprim prophylaxis.** Switching to daily trimethoprim continues prolonged antibiotic prophylaxis, which is discouraged in long-term care because matched cohort data show higher risks of urinary hospitalization or sepsis, urinary antibiotic resistance, and Clostridioides difficile infection.\n**C. Use topical vaginal estrogen cream.** Postmenopausal estrogen deficiency depletes vaginal lactobacilli and promotes perineal Escherichia coli colonization, so topical vaginal estrogen cream or ring lowers recurrent infection risk and is recommended for prevention in older women.\n**D. Place a chronic suprapubic catheter.** Chronic suprapubic catheters increase bacteriuria and symptomatic infection rather than preventing them, with insufficient evidence for prophylaxis, and are unsafe in a resident who pulls out catheters.\n\nTrap: Daily trimethoprim is tempting as a better-tolerated prophylaxis, but long-term antibiotic prophylaxis is argued against.\n\nReference · Hazzard 8e, ch. 106, pp. 1708, 1713–1714; Harrison 22e, Ch. 140, p. 1094.",
     "ref": "Hazzard 8e, ch. 106, pp. 1708, 1713–1714; Harrison 22e, Ch. 140, p. 1094",
     "images": [],
     "topic": 27,
@@ -102711,7 +102711,7 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Continue daily nitrofurantoin prophylaxis.** With creatinine 1.4 mg/dL at 55 kg and age 80, her estimated creatinine clearance falls below the 30 mL/min threshold where nitrofurantoin should be avoided. Nitrofurantoin is also flagged on the Beers Criteria for avoiding long-term suppression because of pulmonary toxicity, hepatotoxicity, and peripheral neuropathy risks."
+          "body": ". Continue daily nitrofurantoin prophylaxis.** With creatinine 1.4 mg/dL at 55 kg and age 80, her estimated creatinine clearance falls below the 30 mL/min threshold where nitrofurantoin should be avoided."
         }
       ],
       [
@@ -112660,7 +112660,7 @@
       2
     ],
     "t": "Hazzard",
-    "explanation": "**Positive airway pressure is first-line treatment for sleep-disordered breathing, delivering a constant pressure, usually 5 to 20 cm of water, that splints the airway open.** In older adults it improves sleepiness, quality of life and mood.\n\n**A. Adaptive servo-ventilation.** Adaptive servo-ventilation treats central sleep apnea not caused by hypoventilation rather than obstructive apnea, and is not recommended when ejection fraction is below 45% because of increased mortality.\n**B. Modafinil each morning on waking.** Modafinil and armodafinil are stimulants approved only for residual daytime sleepiness after obstructive sleep apnea is already adequately treated, not as initial therapy.\n**C. Nightly positive airway pressure.** Continuous positive airway pressure delivers 5 to 20 centimeters of water to splint the airway open, eliminating obstructive apneas and improving sleepiness, mood, and quality of life in older adults.\n**D. Uvulopalatopharyngoplasty surgery.** Uvulopalatopharyngoplasty is an alternative surgical procedure with variable success depending on anatomy and obesity, and airway obstruction can recur from scar tissue growth.\n\nTrap: Modafinil is tempting because it treats his sleepiness, but it is for residual sleepiness after the apnea is treated.\n\nReference · Hazzard 8e, ch. 44, pp. 649–650.",
+    "explanation": "**Positive airway pressure is first-line treatment for sleep-disordered breathing, delivering a constant pressure, usually 5 to 20 cm of water, that splints the airway open.**\n\n**A. Adaptive servo-ventilation.** Adaptive servo-ventilation treats central sleep apnea not caused by hypoventilation rather than obstructive apnea.\n**B. Modafinil each morning on waking.** Modafinil and armodafinil are stimulants approved only for residual daytime sleepiness after obstructive sleep apnea is already adequately treated, not as initial therapy.\n**C. Nightly positive airway pressure.** Continuous positive airway pressure delivers 5 to 20 centimeters of water to splint the airway open, eliminating obstructive apneas and improving sleepiness, mood, and quality of life in older adults.\n**D. Uvulopalatopharyngoplasty surgery.** Uvulopalatopharyngoplasty is an alternative surgical procedure with variable success depending on anatomy and obesity, and airway obstruction can recur from scar tissue growth.\n\nTrap: Modafinil is tempting because it treats his sleepiness, but it is for residual sleepiness after the apnea is treated.\n\nReference · Hazzard 8e, ch. 44, pp. 649–650.",
     "ref": "Hazzard 8e, ch. 44, pp. 649–650",
     "images": [],
     "topic": 21,
@@ -112681,7 +112681,7 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Adaptive servo-ventilation.** Adaptive servo-ventilation treats central sleep apnea not caused by hypoventilation rather than obstructive apnea, and is not recommended when ejection fraction is below 45% because of increased mortality."
+          "body": ". Adaptive servo-ventilation.** Adaptive servo-ventilation treats central sleep apnea not caused by hypoventilation rather than obstructive apnea."
         }
       ],
       [
@@ -112708,7 +112708,7 @@
     ],
     "explanationParts": [
       {
-        "text": "**Positive airway pressure is first-line treatment for sleep-disordered breathing, delivering a constant pressure, usually 5 to 20 cm of water, that splints the airway open.** In older adults it improves sleepiness, quality of life and mood.\n"
+        "text": "**Positive airway pressure is first-line treatment for sleep-disordered breathing, delivering a constant pressure, usually 5 to 20 cm of water, that splints the airway open.**\n"
       },
       {
         "options": [
@@ -114331,7 +114331,7 @@
       2
     ],
     "t": "Hazzard",
-    "explanation": "**Patient-dependent methods need a functional, motivated patient, whereas caregiver-dependent scheduled toileting can be used with impaired cognition and aims to prevent wetting.**\n\n**A. Bladder training with urge suppression and a bladder diary.** Bladder training teaches pelvic muscle exercises, urge suppression, and regular bladder diary tracking, requiring a trained therapist plus adequate cognitive functioning and motivation that advanced dementia prevents.\n**B. Pelvic floor exercises taught with biofeedback.** Even with computer-assisted or manual biofeedback—used when patients bear down instead of contracting pelvic muscles—pelvic floor exercises remain patient-dependent and require ability to learn and practice.\n**C. Staff taking her to void at set times through the day.** Caregiver-dependent scheduled toileting at regular intervals (or prompted voiding offered every 2 hours during the day, helping 25% to 40% of nursing-home residents in a 3-day trial) prevents wetting despite cognitive impairment.\n**D. Progressive lengthening of the interval between voids.** Progressive lengthening or shortening of the intervoiding interval defines bladder retraining (used primarily after catheter removal), which likewise requires adequate cognitive function and motivation.\n\nTrap: Pelvic floor exercises with biofeedback are tempting because biofeedback helps people who struggle to learn, but even then a motivated patient is needed.\n\nReference · Hazzard 8e, ch. 47, pp. 709–710, Table 47-10.",
+    "explanation": "**Patient-dependent methods need a functional, motivated patient, whereas caregiver-dependent scheduled toileting can be used with impaired cognition and aims to prevent wetting.**\n\n**A. Bladder training with urge suppression and a bladder diary.** Bladder training teaches pelvic muscle exercises, urge suppression, and regular bladder diary tracking, requiring a trained therapist plus adequate cognitive functioning and motivation that advanced dementia prevents.\n**B. Pelvic floor exercises taught with biofeedback.** Even with computer-assisted or manual biofeedback—used when patients bear down instead of contracting pelvic muscles—pelvic floor exercises remain patient-dependent and require ability to learn and practice.\n**C. Staff taking her to void at set times through the day.** Caregiver-dependent scheduled toileting at regular intervals prevents wetting despite cognitive impairment.\n**D. Progressive lengthening of the interval between voids.** Progressive lengthening or shortening of the intervoiding interval defines bladder retraining (used primarily after catheter removal), which likewise requires adequate cognitive function and motivation.\n\nTrap: Pelvic floor exercises with biofeedback are tempting because biofeedback helps people who struggle to learn, but even then a motivated patient is needed.\n\nReference · Hazzard 8e, ch. 47, pp. 709–710, Table 47-10.",
     "ref": "Hazzard 8e, ch. 47, pp. 709–710, Table 47-10",
     "images": [],
     "topic": 11,
@@ -114366,7 +114366,7 @@
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Staff taking her to void at set times through the day.** Caregiver-dependent scheduled toileting at regular intervals (or prompted voiding offered every 2 hours during the day, helping 25% to 40% of nursing-home residents in a 3-day trial) prevents wetting despite cognitive impairment."
+          "body": ". Staff taking her to void at set times through the day.** Caregiver-dependent scheduled toileting at regular intervals prevents wetting despite cognitive impairment."
         }
       ],
       [
@@ -132977,7 +132977,7 @@
       1
     ],
     "t": "Hazzard",
-    "explanation": "**Corticobasal syndrome brings progressive asymmetric rigidity, myoclonus, an alien limb, apraxia and cortical sensory loss, and it is an exception to the rule that asymmetry favors Parkinson disease.**\n\n**A. Parkinson disease, a synucleinopathy.** Idiopathic Parkinson disease is an alpha-synucleinopathy with asymmetric onset and good levodopa responsiveness, whereas alien limb, cortical sensory loss, dystonia, and poor levodopa response point elsewhere.\n**B. Corticobasal syndrome, a tauopathy.** Corticobasal syndrome is a tauopathy presenting in the sixth or seventh decade with asymmetric rigidity, limb dystonia, myoclonus, apraxia, cortical sensory loss, alien-limb phenomenon, and focal parietofrontal atrophy.\n**C. Progressive supranuclear palsy, a tauopathy.** Progressive supranuclear palsy is a tauopathy causing symmetric axial rigidity, early falls in the first year, and vertical downgaze palsy with a midbrain hummingbird sign, while alien limb is a relative exclusion.\n**D. Dementia with Lewy bodies, a synucleinopathy.** Dementia with Lewy bodies is an alpha-synucleinopathy featuring visual hallucinations, fluctuations in level of alertness, and dementia within 1 year of parkinsonism onset rather than focal sensory loss and alien limb.\n\nTrap: Parkinson disease is tempting because the onset is asymmetric, but corticobasal syndrome is the exception to that rule.\n\nReference · Hazzard 8e, ch. 61, pp. 939, 941, 943, Table 61-4.",
+    "explanation": "**Corticobasal syndrome brings progressive asymmetric rigidity, myoclonus, an alien limb, apraxia and cortical sensory loss, and it is an exception to the rule that asymmetry favors Parkinson disease.**\n\n**A. Parkinson disease, a synucleinopathy.** Idiopathic Parkinson disease is an alpha-synucleinopathy with asymmetric onset and good levodopa responsiveness, whereas alien limb, cortical sensory loss, dystonia, and poor levodopa response point elsewhere.\n**B. Corticobasal syndrome, a tauopathy.** Corticobasal syndrome is a tauopathy presenting with asymmetric rigidity, limb dystonia, myoclonus, apraxia, cortical sensory loss, alien-limb phenomenon, and focal parietofrontal atrophy.\n**C. Progressive supranuclear palsy, a tauopathy.** Progressive supranuclear palsy is a tauopathy causing symmetric axial rigidity, early falls in the first year, and vertical downgaze palsy with a midbrain hummingbird sign, while alien limb is a relative exclusion.\n**D. Dementia with Lewy bodies, a synucleinopathy.** Dementia with Lewy bodies is an alpha-synucleinopathy featuring visual hallucinations, fluctuations in level of alertness, and dementia within 1 year of parkinsonism onset rather than focal sensory loss and alien limb.\n\nTrap: Parkinson disease is tempting because the onset is asymmetric, but corticobasal syndrome is the exception to that rule.\n\nReference · Hazzard 8e, ch. 61, pp. 939, 941, 943, Table 61-4.",
     "ref": "Hazzard 8e, ch. 61, p. 943, Table 61-4",
     "images": [],
     "topic": 40,
@@ -133005,7 +133005,7 @@
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Corticobasal syndrome, a tauopathy.** Corticobasal syndrome is a tauopathy presenting in the sixth or seventh decade with asymmetric rigidity, limb dystonia, myoclonus, apraxia, cortical sensory loss, alien-limb phenomenon, and focal parietofrontal atrophy."
+          "body": ". Corticobasal syndrome, a tauopathy.** Corticobasal syndrome is a tauopathy presenting with asymmetric rigidity, limb dystonia, myoclonus, apraxia, cortical sensory loss, alien-limb phenomenon, and focal parietofrontal atrophy."
         }
       ],
       [
@@ -133259,7 +133259,7 @@
       2
     ],
     "t": "Hazzard",
-    "explanation": "**Withdrawal or modification of culprit medications is often the only intervention needed, and alpha blockers such as tamsulosin precipitate orthostatic hypotension because aging impairs the baroreflex.**\n\n**A. Add midodrine three times daily.** Pharmacologic pressors such as midodrine (2.5 to 10 mg three times daily) or fludrocortisone (0.1 to 0.5 mg daily) are reserved for severe forms after nonpharmacologic steps and removing offending drugs.\n**B. Switch tamsulosin to terazosin.** Terazosin is another alpha1-adrenergic blocker that precipitates orthostatic hypotension and syncope in older adults who already have age-related baroreflex impairment, so switching keeps the precipitant active.\n**C. Stop tamsulosin and reassess.** Withdrawal or modification of culprit medications is often the only intervention required in older adults, especially when orthostatic hypotension follows starting tamsulosin without cardiac or volume causes.\n**D. Start meclizine for the dizziness.** Vestibular suppressants such as meclizine do not treat orthostatic hypotension and frequently cause falls, confusion, and prolonged dizziness in older adults.\n\nTrap: Switching to terazosin is tempting as a change, but it keeps alpha blockade.\n\nReference · Hazzard 8e, ch. 45, pp. 668, 675.",
+    "explanation": "**Withdrawal or modification of culprit medications is often the only intervention needed, and alpha blockers such as tamsulosin precipitate orthostatic hypotension because aging impairs the baroreflex.**\n\n**A. Add midodrine three times daily.** Pharmacologic pressors such as midodrine (2.5 to 10 mg three times daily) are reserved for severe forms after nonpharmacologic steps and removing offending drugs.\n**B. Switch tamsulosin to terazosin.** Terazosin is another alpha1-adrenergic blocker that precipitates orthostatic hypotension and syncope in older adults who already have age-related baroreflex impairment, so switching keeps the precipitant active.\n**C. Stop tamsulosin and reassess.** Withdrawal or modification of culprit medications is often the only intervention required in older adults, especially when orthostatic hypotension follows starting tamsulosin without cardiac or volume causes.\n**D. Start meclizine for the dizziness.** Vestibular suppressants such as meclizine do not treat orthostatic hypotension and frequently cause falls, confusion, and prolonged dizziness in older adults.\n\nTrap: Switching to terazosin is tempting as a change, but it keeps alpha blockade.\n\nReference · Hazzard 8e, ch. 45, pp. 668, 675.",
     "ref": "Hazzard 8e, ch. 45, pp. 668, 675",
     "images": [],
     "topic": 8,
@@ -133280,7 +133280,7 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Add midodrine three times daily.** Pharmacologic pressors such as midodrine (2.5 to 10 mg three times daily) or fludrocortisone (0.1 to 0.5 mg daily) are reserved for severe forms after nonpharmacologic steps and removing offending drugs."
+          "body": ". Add midodrine three times daily.** Pharmacologic pressors such as midodrine (2.5 to 10 mg three times daily) are reserved for severe forms after nonpharmacologic steps and removing offending drugs."
         }
       ],
       [
@@ -136483,7 +136483,7 @@
       2
     ],
     "t": "Hazzard",
-    "explanation": "**Benzodiazepines are not first-line for delirium because they oversedate and worsen mental status, but a long-standing benzodiazepine has withdrawal potential and is tapered carefully, not stopped at once.** Antipsychotics are kept for agitation that endangers the patient or needed care.\n\n**A. Double the alprazolam to control the agitation while the infection is treated.** Benzodiazepines are not first-line for delirium because they cause oversedation and worsen mental status, and age-related pharmacokinetic and pharmacodynamic shifts cause toxicity even at customary doses.\n**B. Stop the alprazolam today, as benzodiazepines worsen delirium in older adults.** Abruptly stopping a long-standing benzodiazepine risks precipitating a withdrawal delirium syndrome; drugs with withdrawal potential must be tapered carefully rather than halted overnight.\n**C. Avoid extra doses, plan a slow taper, and use nonpharmacologic calming measures.** Avoiding extra doses while planning a gradual taper prevents withdrawal while prioritizing mainstay nonpharmacologic measures such as family presence, reorientation, sensory aids, and uninterrupted sleep.\n**D. Replace the alprazolam with scheduled haloperidol until the infection has settled.** Low-dose haloperidol (starting dose 0.25 mg orally or parenterally) is reserved as a last resort for intractable distress threatening safety. Trials show antipsychotics have no effect on delirium duration and carry increased mortality in patients with dementia.\n\nTrap: Stopping the alprazolam today tempts because benzodiazepines worsen delirium, but after years of use an abrupt stop risks withdrawal; minimizing it means a planned taper.\n\nReference · Hazzard 8e, pp. 885, 888–889.",
+    "explanation": "**Benzodiazepines are not first-line for delirium because they oversedate and worsen mental status, but a long-standing benzodiazepine has withdrawal potential and is tapered carefully, not stopped at once.**\n\n**A. Double the alprazolam to control the agitation while the infection is treated.** Benzodiazepines are not first-line for delirium because they cause oversedation and worsen mental status, and age-related pharmacokinetic and pharmacodynamic shifts cause toxicity even at customary doses.\n**B. Stop the alprazolam today, as benzodiazepines worsen delirium in older adults.** Abruptly stopping a long-standing benzodiazepine risks precipitating a withdrawal delirium syndrome; drugs with withdrawal potential must be tapered carefully rather than halted overnight.\n**C. Avoid extra doses, plan a slow taper, and use nonpharmacologic calming measures.** Avoiding extra doses while planning a gradual taper prevents withdrawal while prioritizing mainstay nonpharmacologic measures such as family presence, reorientation, sensory aids, and uninterrupted sleep.\n**D. Replace the alprazolam with scheduled haloperidol until the infection has settled.** Low-dose haloperidol (starting dose 0.25 mg orally or parenterally) is reserved as a last resort for intractable distress threatening safety.\n\nTrap: Stopping the alprazolam today tempts because benzodiazepines worsen delirium, but after years of use an abrupt stop risks withdrawal; minimizing it means a planned taper.\n\nReference · Hazzard 8e, pp. 885, 888–889.",
     "ref": "Hazzard 8e, pp. 885, 888–889",
     "images": [],
     "topic": 5,
@@ -136525,13 +136525,13 @@
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Replace the alprazolam with scheduled haloperidol until the infection has settled.** Low-dose haloperidol (starting dose 0.25 mg orally or parenterally) is reserved as a last resort for intractable distress threatening safety. Trials show antipsychotics have no effect on delirium duration and carry increased mortality in patients with dementia."
+          "body": ". Replace the alprazolam with scheduled haloperidol until the infection has settled.** Low-dose haloperidol (starting dose 0.25 mg orally or parenterally) is reserved as a last resort for intractable distress threatening safety."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Benzodiazepines are not first-line for delirium because they oversedate and worsen mental status, but a long-standing benzodiazepine has withdrawal potential and is tapered carefully, not stopped at once.** Antipsychotics are kept for agitation that endangers the patient or needed care.\n"
+        "text": "**Benzodiazepines are not first-line for delirium because they oversedate and worsen mental status, but a long-standing benzodiazepine has withdrawal potential and is tapered carefully, not stopped at once.**\n"
       },
       {
         "options": [
@@ -148656,7 +148656,7 @@
       3
     ],
     "t": "Hazzard",
-    "explanation": "**Apixaban is reduced only with at least 2 of age 80 or older, weight under 60 kg and creatinine of 1.5 mg/dL or more, and at 81, 75 kg and creatinine 1.0 he meets 1.**\n\n**A. Reduce to 2.5 mg twice daily for his age.** Age 81 meets only 1 of the 3 dose-reduction criteria (age 80 or older), whereas reducing apixaban to 2.5 mg twice daily requires at least 2 criteria.\n**B. Reduce to 2.5 mg once daily for his age.** Reduction requires at least 2 criteria—his 75 kg weight exceeds the below-60-kg threshold and his 1.0 mg/dL creatinine is below 1.5 mg/dL—and the reduced dose is 2.5 mg twice daily, never once daily.\n**C. Hold apixaban until creatinine is rechecked.** His serum creatinine of 1.0 mg/dL is normal and below the 1.5 mg/dL cutoff, and standard-dose apixaban reduced stroke or systemic embolism by 21% and major bleeding by 31% compared with warfarin.\n**D. Keep the standard 5 mg twice-daily dose.** With only 1 qualifying criterion (age 81, weight 75 kg, creatinine 1.0 mg/dL), the standard 5 mg twice-daily apixaban dose applies.\n\nTrap: Reducing for his age is tempting at 81, but age alone does not lower the dose.\n\nReference · Hazzard 8e, ch. 77, p. 1205, Table 77-9.",
+    "explanation": "**Apixaban is reduced only with at least 2 of age 80 or older, weight under 60 kg and creatinine of 1.5 mg/dL or more, and at 81, 75 kg and creatinine 1.0 he meets 1.**\n\n**A. Reduce to 2.5 mg twice daily for his age.** Age 81 meets only 1 of the 3 dose-reduction criteria (age 80 or older), whereas reducing apixaban to 2.5 mg twice daily requires at least 2 criteria.\n**B. Reduce to 2.5 mg once daily for his age.** Reduction requires at least 2 criteria—his 75 kg weight exceeds the below-60-kg threshold and his 1.0 mg/dL creatinine is below 1.5 mg/dL—and the reduced dose is 2.5 mg twice daily, never once daily.\n**C. Hold apixaban until creatinine is rechecked.** His serum creatinine of 1.0 mg/dL is normal and below the 1.5 mg/dL cutoff.\n**D. Keep the standard 5 mg twice-daily dose.** With only 1 qualifying criterion (age 81, weight 75 kg, creatinine 1.0 mg/dL), the standard 5 mg twice-daily apixaban dose applies.\n\nTrap: Reducing for his age is tempting at 81, but age alone does not lower the dose.\n\nReference · Hazzard 8e, ch. 77, p. 1205, Table 77-9.",
     "ref": "Hazzard 8e, ch. 77, p. 1205, Table 77-9",
     "images": [],
     "topic": 41,
@@ -148691,7 +148691,7 @@
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Hold apixaban until creatinine is rechecked.** His serum creatinine of 1.0 mg/dL is normal and below the 1.5 mg/dL cutoff, and standard-dose apixaban reduced stroke or systemic embolism by 21% and major bleeding by 31% compared with warfarin."
+          "body": ". Hold apixaban until creatinine is rechecked.** His serum creatinine of 1.0 mg/dL is normal and below the 1.5 mg/dL cutoff."
         }
       ],
       [
@@ -159183,7 +159183,7 @@
       3
     ],
     "t": "Hazzard",
-    "explanation": "**A firm, large rectal impaction is evacuated manually before enemas or suppositories are inserted, using local anesthetic gel if needed.** Phosphate enemas then complete the clearance.\n\n**A. Administer an enema first, then perform manual evacuation.** Enemas fail when blocked by a firm, large rectal fecal mass; manual evacuation must precede phosphate enemas for complete rectal clearance.\n**B. Insert a suppository first, then perform manual evacuation.** Glycerin or bisacodyl suppositories belong to regular maintenance treatment after rectal clearance, not initial disimpaction ahead of manual evacuation.\n**C. Wait for an oral softener before evacuating the rectum.** Docusate sodium has no effect on colonic motility and little or no laxative action even at 300 mg/day, leaving the large rectal impaction in place.\n**D. Perform manual evacuation before any enema or suppository.** A firm, large rectal impaction is evacuated manually first—using local anesthetic gel if needed for discomfort—followed by phosphate enemas to clear remaining stool and maintenance laxatives to prevent recurrence.\n\nTrap: Administering an enema to soften the mass is tempting, but a firm, large impaction is evacuated manually before any enema.\n\nReference · Hazzard 8e, ch. 87, pp. 1376, 1378, Table 87-11.",
+    "explanation": "**A firm, large rectal impaction is evacuated manually before enemas or suppositories are inserted, using local anesthetic gel if needed.**\n\n**A. Administer an enema first, then perform manual evacuation.** Enemas fail when blocked by a firm, large rectal fecal mass; manual evacuation must precede phosphate enemas for complete rectal clearance.\n**B. Insert a suppository first, then perform manual evacuation.** Glycerin or bisacodyl suppositories belong to regular maintenance treatment after rectal clearance, not initial disimpaction ahead of manual evacuation.\n**C. Wait for an oral softener before evacuating the rectum.** Docusate sodium has no effect on colonic motility and little or no laxative action even at 300 mg/day, leaving the large rectal impaction in place.\n**D. Perform manual evacuation before any enema or suppository.** A firm, large rectal impaction is evacuated manually first—using local anesthetic gel if needed for discomfort—followed by phosphate enemas to clear remaining stool and maintenance laxatives to prevent recurrence.\n\nTrap: Administering an enema to soften the mass is tempting, but a firm, large impaction is evacuated manually before any enema.\n\nReference · Hazzard 8e, ch. 87, pp. 1376, 1378, Table 87-11.",
     "ref": "Hazzard 8e, ch. 87, pp. 1376, 1378, Table 87-11",
     "images": [],
     "topic": 12,
@@ -159231,7 +159231,7 @@
     ],
     "explanationParts": [
       {
-        "text": "**A firm, large rectal impaction is evacuated manually before enemas or suppositories are inserted, using local anesthetic gel if needed.** Phosphate enemas then complete the clearance.\n"
+        "text": "**A firm, large rectal impaction is evacuated manually before enemas or suppositories are inserted, using local anesthetic gel if needed.**\n"
       },
       {
         "options": [
@@ -167665,7 +167665,7 @@
       1
     ],
     "t": "Hazzard",
-    "explanation": "**With an anaplastic lymphoma kinase (ALK) rearrangement, a targeted inhibitor comes first whatever the PD-L1 level or smoking history; alectinib beat crizotinib, with median progression-free survival of 34.8 against 10.9 months.** Targeting the alteration gives better disease control, quality of life and progression-free survival than standard chemotherapy.\n\n**A. Pembrolizumab alone for PD-L1 above 50 percent.** Single-agent pembrolizumab is indicated only for tumors with a programmed death-ligand 1 (PD-L1) score of 50% or greater that lack epidermal growth factor receptor (EGFR) mutations or anaplastic lymphoma kinase (ALK) gene rearrangements.\n**B. Alectinib, a second-generation ALK inhibitor.** Alectinib is a preferred first-line ALK inhibitor with an 82.9% objective response rate (ORR). Compared with crizotinib, median progression-free survival (PFS) was 34.8 versus 10.9 months, with benefit retained in patients aged 65 or older (hazard ratio 0.45).\n**C. Crizotinib, a first-generation ALK inhibitor.** Crizotinib is a first-generation inhibitor outperformed by second-generation options: brigatinib achieved a 71% objective response rate and 12-month PFS of 67% versus 43% (hazard ratio 0.49).\n**D. Carboplatin and pemetrexed with pembrolizumab.** Chemotherapy plus immunotherapy is used when no actionable molecular alteration is present, whereas targeted inhibition gives superior disease control, quality of life, and progression-free survival.\n\nTrap: Pembrolizumab alone tempts because PD-L1 exceeds 50%, but that applies to tumors without an actionable alteration; an ALK rearrangement calls for a targeted inhibitor first.\n\nCurrent practice: By 2025 lorlatinib, a third-generation ALK inhibitor, was also approved first-line; its adverse effects may include hyperlipidemia, weight gain and cognitive effects.\n\nReference · Hazzard 8e, pp. 1427–1428, Table 91-2; Harrison 22e, p. 628.",
+    "explanation": "**With an anaplastic lymphoma kinase (ALK) rearrangement, a targeted inhibitor comes first whatever the PD-L1 level or smoking history; alectinib beat crizotinib, with median progression-free survival of 34.8 against 10.9 months.**\n\n**A. Pembrolizumab alone for PD-L1 above 50 percent.** Single-agent pembrolizumab is indicated only for tumors with a programmed death-ligand 1 (PD-L1) score of 50% or greater that lack epidermal growth factor receptor (EGFR) mutations or anaplastic lymphoma kinase (ALK) gene rearrangements.\n**B. Alectinib, a second-generation ALK inhibitor.** Alectinib is a preferred first-line ALK inhibitor with an 82.9% objective response rate (ORR). Compared with crizotinib, median progression-free survival (PFS) was 34.8 versus 10.9 months, with benefit retained in patients aged 65 or older (hazard ratio 0.45).\n**C. Crizotinib, a first-generation ALK inhibitor.** Crizotinib is a first-generation inhibitor outperformed by second-generation options: brigatinib achieved a 71% objective response rate and 12-month PFS of 67% versus 43% (hazard ratio 0.49).\n**D. Carboplatin and pemetrexed with pembrolizumab.** Chemotherapy plus immunotherapy is used when no actionable molecular alteration is present, whereas targeted inhibition gives superior disease control, quality of life, and progression-free survival.\n\nTrap: Pembrolizumab alone tempts because PD-L1 exceeds 50%, but that applies to tumors without an actionable alteration; an ALK rearrangement calls for a targeted inhibitor first.\n\nCurrent practice: By 2025 lorlatinib, a third-generation ALK inhibitor, was also approved first-line; its adverse effects may include hyperlipidemia, weight gain and cognitive effects.\n\nReference · Hazzard 8e, pp. 1427–1428, Table 91-2; Harrison 22e, p. 628.",
     "ref": "Hazzard 8e, pp. 1427–1428, Table 91-2; Harrison 22e, p. 628",
     "images": [],
     "topic": 26,
@@ -167713,7 +167713,7 @@
     ],
     "explanationParts": [
       {
-        "text": "**With an anaplastic lymphoma kinase (ALK) rearrangement, a targeted inhibitor comes first whatever the PD-L1 level or smoking history; alectinib beat crizotinib, with median progression-free survival of 34.8 against 10.9 months.** Targeting the alteration gives better disease control, quality of life and progression-free survival than standard chemotherapy.\n"
+        "text": "**With an anaplastic lymphoma kinase (ALK) rearrangement, a targeted inhibitor comes first whatever the PD-L1 level or smoking history; alectinib beat crizotinib, with median progression-free survival of 34.8 against 10.9 months.**\n"
       },
       {
         "options": [
@@ -171446,7 +171446,7 @@
       1
     ],
     "t": "Hazzard",
-    "explanation": "**Iron chelation should be started in lower-risk myelodysplastic syndrome with ongoing transfusion dependence and an expected survival of more than 1 year.**\n\n**A. Stop transfusions to limit iron loading.** Red cell transfusions remain the mainstay of supportive care for symptomatic anemia in lower-risk myelodysplastic syndrome and should continue, while iron chelation removes the iron loaded by 2 units monthly.\n**B. Start iron chelation therapy.** Lower-risk myelodysplastic syndrome, ongoing transfusion dependence (2 units monthly for 18 months with ferritin 2,400 ng/mL), and expected survival over 1 year meet all 3 conditions for starting iron chelation.\n**C. Wait for organ damage before acting.** Iron chelation is initiated once lower-risk disease, ongoing transfusion dependence, and expected survival over 1 year are established, rather than waiting for organ damage.\n**D. Reserve chelation for higher-risk disease.** Chelation targets lower-risk disease (median survival 5.3 years), whereas higher-risk disease carries shorter survival (0.8 to 1.6 years) and is managed primarily with hypomethylating agents.\n\nTrap: Stopping transfusions is tempting to limit iron, but they treat his anemia.\n\nReference · Hazzard 8e, ch. 95, p. 1485.",
+    "explanation": "**Iron chelation should be started in lower-risk myelodysplastic syndrome with ongoing transfusion dependence and an expected survival of more than 1 year.**\n\n**A. Stop transfusions to limit iron loading.** Red cell transfusions remain the mainstay of supportive care for symptomatic anemia in lower-risk myelodysplastic syndrome and should continue, while iron chelation removes the iron loaded by 2 units monthly.\n**B. Start iron chelation therapy.** Lower-risk myelodysplastic syndrome, ongoing transfusion dependence (2 units monthly for 18 months with ferritin 2,400 ng/mL), and expected survival over 1 year meet all 3 conditions for starting iron chelation.\n**C. Wait for organ damage before acting.** Iron chelation is initiated once lower-risk disease, ongoing transfusion dependence, and expected survival over 1 year are established, rather than waiting for organ damage.\n**D. Reserve chelation for higher-risk disease.** Chelation targets lower-risk disease (median survival 5.3 years), whereas higher-risk disease carries shorter survival (0.8 to 1.6 years).\n\nTrap: Stopping transfusions is tempting to limit iron, but they treat his anemia.\n\nReference · Hazzard 8e, ch. 95, p. 1485.",
     "ref": "Hazzard 8e, ch. 95, p. 1485",
     "images": [],
     "topic": 25,
@@ -171491,7 +171491,7 @@
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Reserve chelation for higher-risk disease.** Chelation targets lower-risk disease (median survival 5.3 years), whereas higher-risk disease carries shorter survival (0.8 to 1.6 years) and is managed primarily with hypomethylating agents."
+          "body": ". Reserve chelation for higher-risk disease.** Chelation targets lower-risk disease (median survival 5.3 years), whereas higher-risk disease carries shorter survival (0.8 to 1.6 years)."
         }
       ]
     ],
@@ -176156,7 +176156,7 @@
       2
     ],
     "t": "Hazzard",
-    "explanation": "**Docusate has no effect on colonic motility and little or no laxative action even at 300 mg a day, and it was significantly inferior to psyllium in a randomized trial.**\n\n**A. It risks lipoid pneumonia and fat-soluble vitamin malabsorption.** Lipid pneumonia and fat-soluble vitamin malabsorption are complications of oral mineral oil (15 to 45 mL), a lubricant laxative, rather than docusate sodium.\n**B. It causes colonic fermentation with severe gas and cramping.** Transient abdominal cramps and flatulence from colonic bacterial fermentation into acetic acid and short-chain fatty acids are side effects of lactulose and sorbitol (15 to 30 mL daily or twice daily), not docusate.\n**C. It has minimal laxative action and was inferior to psyllium.** Docusate has no effect on colonic motility and little or no laxative action even at 300 mg/day, was significantly inferior to psyllium in a randomized trial, and leaves nursing-home residents undertreated at risk of fecal impaction.\n**D. It risks mucosal injury and dangerous hyperphosphatemia.** Accumulated rectal mucosal damage, mechanical trauma, and dangerous hyperphosphatemia (especially in kidney impairment) are risks of phosphate enemas, not oral docusate.\n\nTrap: Lipoid pneumonia is tempting as a reason to stop a softener, but that is mineral oil, whereas docusate is stopped because it barely works.\n\nReference · Hazzard 8e, ch. 87, pp. 1373–1374, 1376, Table 87-9.",
+    "explanation": "**Docusate has no effect on colonic motility and little or no laxative action even at 300 mg a day, and it was significantly inferior to psyllium in a randomized trial.**\n\n**A. It risks lipoid pneumonia and fat-soluble vitamin malabsorption.** Lipid pneumonia and fat-soluble vitamin malabsorption are complications of oral mineral oil rather than docusate sodium.\n**B. It causes colonic fermentation with severe gas and cramping.** Transient abdominal cramps and flatulence from colonic bacterial fermentation are side effects of lactulose and sorbitol, not docusate.\n**C. It has minimal laxative action and was inferior to psyllium.** Docusate has no effect on colonic motility and little or no laxative action even at 300 mg/day, was significantly inferior to psyllium, and leaves nursing-home residents undertreated at risk of fecal impaction.\n**D. It risks mucosal injury and dangerous hyperphosphatemia.** Accumulated rectal mucosal damage, mechanical trauma, and dangerous hyperphosphatemia (especially in kidney impairment) are risks of phosphate enemas, not oral docusate.\n\nTrap: Lipoid pneumonia is tempting as a reason to stop a softener, but that is mineral oil, whereas docusate is stopped because it barely works.\n\nReference · Hazzard 8e, ch. 87, pp. 1373–1374, 1376, Table 87-9.",
     "ref": "Hazzard 8e, ch. 87, pp. 1373–1374, 1376, Table 87-9",
     "images": [],
     "topic": 8,
@@ -176177,21 +176177,21 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". It risks lipoid pneumonia and fat-soluble vitamin malabsorption.** Lipid pneumonia and fat-soluble vitamin malabsorption are complications of oral mineral oil (15 to 45 mL), a lubricant laxative, rather than docusate sodium."
+          "body": ". It risks lipoid pneumonia and fat-soluble vitamin malabsorption.** Lipid pneumonia and fat-soluble vitamin malabsorption are complications of oral mineral oil rather than docusate sodium."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". It causes colonic fermentation with severe gas and cramping.** Transient abdominal cramps and flatulence from colonic bacterial fermentation into acetic acid and short-chain fatty acids are side effects of lactulose and sorbitol (15 to 30 mL daily or twice daily), not docusate."
+          "body": ". It causes colonic fermentation with severe gas and cramping.** Transient abdominal cramps and flatulence from colonic bacterial fermentation are side effects of lactulose and sorbitol, not docusate."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". It has minimal laxative action and was inferior to psyllium.** Docusate has no effect on colonic motility and little or no laxative action even at 300 mg/day, was significantly inferior to psyllium in a randomized trial, and leaves nursing-home residents undertreated at risk of fecal impaction."
+          "body": ". It has minimal laxative action and was inferior to psyllium.** Docusate has no effect on colonic motility and little or no laxative action even at 300 mg/day, was significantly inferior to psyllium, and leaves nursing-home residents undertreated at risk of fecal impaction."
         }
       ],
       [
@@ -179792,7 +179792,7 @@
       1
     ],
     "t": "2021-Dec-Subspec",
-    "explanation": "**A clean, healing pressure injury is cleansed with gentle force and a physiologic solution such as normal saline.** Hydrogen peroxide is not used on open wounds.\n\n**A. מי חמצן 3%.** Hydrogen peroxide should not be used on open wounds because it is cytotoxic to fibroblasts. Applying it to a healing wound impairs tissue repair.\n**B. תמיסת NaCl 0.9%.** For clean wounds, gentler mechanical force and physiologic solutions such as normal saline may be used. Normal saline cleanses debris without injuring fibroblasts or newly formed granulation tissue.\n**C. מים מינרלים סטריליים.** Sterile mineral water is neither physiologic nor antiseptic, so it offers no antimicrobial advantage and is less tissue-friendly than isotonic normal saline.\n**D. Polydin 10%.** Clinicians should not apply povidone-iodine as a topical therapy on clean and healing pressure injuries because it is cytotoxic to fibroblasts. Dilute antiseptic cleansers are reserved for necrotic or colonized dirty wounds and applied for 10 to 15 minutes.\n\nTrap: Hydrogen peroxide is tempting because it bubbles and looks active, but it is toxic to fibroblasts, whereas saline suits a clean wound.\n\nKey note: Hazzard notes that saline and water have no antiseptic properties and should seldom be used on pressure injuries because these wounds are colonized with bacteria. It also lists dilute povidone-iodine among antiseptic cleansing solutions. However, for clean wounds, Hazzard allows less force and physiologic solutions such as normal saline. Clinicians should also not use povidone-iodine as a topical therapy on clean and healing pressure injuries.\n\nReference · Hazzard 8e, ch. 46, pp. 692–693, 697.",
+    "explanation": "**A clean, healing pressure injury is cleansed with gentle force and a physiologic solution such as normal saline.**\n\n**A. מי חמצן 3%.** Hydrogen peroxide should not be used on open wounds because it is cytotoxic to fibroblasts.\n**B. תמיסת NaCl 0.9%.** For clean wounds, gentler mechanical force and physiologic solutions such as normal saline may be used. Normal saline cleanses debris without injuring fibroblasts or newly formed granulation tissue.\n**C. מים מינרלים סטריליים.** Sterile mineral water is neither physiologic nor antiseptic, so it offers no antimicrobial advantage and is less tissue-friendly than isotonic normal saline.\n**D. Polydin 10%.** Clinicians should not apply povidone-iodine as a topical therapy on clean and healing pressure injuries because it is cytotoxic to fibroblasts.\n\nTrap: Hydrogen peroxide is tempting because it bubbles and looks active, but it is toxic to fibroblasts, whereas saline suits a clean wound.\n\nKey note: Hazzard notes that saline and water have no antiseptic properties and should seldom be used on pressure injuries because these wounds are colonized with bacteria. It also lists dilute povidone-iodine among antiseptic cleansing solutions. However, for clean wounds, Hazzard allows less force and physiologic solutions such as normal saline. Clinicians should also not use povidone-iodine as a topical therapy on clean and healing pressure injuries.\n\nReference · Hazzard 8e, ch. 46, pp. 692–693, 697.",
     "ref": "Hazzard 7e · p. 792",
     "images": [
       "data/mcq/images/cb304736ad8827905bd5.png"
@@ -179818,7 +179818,7 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". מי חמצן 3%.** Hydrogen peroxide should not be used on open wounds because it is cytotoxic to fibroblasts. Applying it to a healing wound impairs tissue repair."
+          "body": ". מי חמצן 3%.** Hydrogen peroxide should not be used on open wounds because it is cytotoxic to fibroblasts."
         }
       ],
       [
@@ -179839,13 +179839,13 @@
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Polydin 10%.** Clinicians should not apply povidone-iodine as a topical therapy on clean and healing pressure injuries because it is cytotoxic to fibroblasts. Dilute antiseptic cleansers are reserved for necrotic or colonized dirty wounds and applied for 10 to 15 minutes."
+          "body": ". Polydin 10%.** Clinicians should not apply povidone-iodine as a topical therapy on clean and healing pressure injuries because it is cytotoxic to fibroblasts."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**A clean, healing pressure injury is cleansed with gentle force and a physiologic solution such as normal saline.** Hydrogen peroxide is not used on open wounds.\n"
+        "text": "**A clean, healing pressure injury is cleansed with gentle force and a physiologic solution such as normal saline.**\n"
       },
       {
         "options": [
@@ -195131,7 +195131,7 @@
       3
     ],
     "t": "2023-Jun-Subspec",
-    "explanation": "**The aging kidney shows a progressive decline in function with thickening of the basement membrane, mesangial expansion and progressive glomerulosclerosis.**\n\n**A. פרוטאינוריה מהווה שינוי פיזיולוגי צפוי בזקנים בשל הירידה ב- Glomerular Filtration Rate (GFR).** Despite the decline in glomerular filtration rate with aging, proteinuria is not a normal feature in humans (unlike in rodent models) and is always a pathological finding requiring a full work-up. Most adults lose about 10% of glomerular filtration rate per decade after the fourth decade of life, which is distinct from proteinuria.\n**B. עם הגיל מופיעה היפרפילטרציה כפיצוי על הירידה במסת הכליה.** Evidence for hyperfiltration injury comes largely from partial-remnant kidney animal models, whereas human living kidney donors followed for more than 20 years showed no accelerated decline in renal function despite compensatory hypertrophy.\n**C. במצבי Stress ההפרשה החלקית של אשלגן בכליה יורדת.** As glomerular filtration rate declines with age, fractional potassium excretion still rises, though less robustly than in younger adults owing to lower aldosterone levels and aldosterone resistance, predisposing older patients to hyperkalemia.\n**D. בפתולוגיה ניתן לראות התעבות של ה- basement membrane.** Normal aging of the kidney produces progressive functional decline accompanied structurally by basement membrane thickening, mesangial expansion, and progressive glomerulosclerosis. Average renal blood flow falls about 10% per decade from 600 to 300 mL/min per 1.73 square meters by the ninth decade.\n\nTrap: Hyperfiltration is tempting as compensation for lost nephrons, but the evidence comes from animal remnant kidneys.\n\nReference · Hazzard 8e, ch. 82, pp. 1268–1270, 1274.",
+    "explanation": "**The aging kidney shows a progressive decline in function with thickening of the basement membrane, mesangial expansion and progressive glomerulosclerosis.**\n\n**A. פרוטאינוריה מהווה שינוי פיזיולוגי צפוי בזקנים בשל הירידה ב- Glomerular Filtration Rate (GFR).** Despite the decline in glomerular filtration rate with aging, proteinuria is not a normal feature in humans and is always a pathological finding requiring a full work-up.\n**B. עם הגיל מופיעה היפרפילטרציה כפיצוי על הירידה במסת הכליה.** Evidence for hyperfiltration injury comes largely from partial-remnant kidney animal models, whereas human living kidney donors followed for more than 20 years showed no accelerated decline in renal function despite compensatory hypertrophy.\n**C. במצבי Stress ההפרשה החלקית של אשלגן בכליה יורדת.** As glomerular filtration rate declines with age, fractional potassium excretion still rises, though less robustly than in younger adults owing to lower aldosterone levels and aldosterone resistance, predisposing older patients to hyperkalemia.\n**D. בפתולוגיה ניתן לראות התעבות של ה- basement membrane.** Normal aging of the kidney produces progressive functional decline accompanied structurally by basement membrane thickening, mesangial expansion, and progressive glomerulosclerosis.\n\nTrap: Hyperfiltration is tempting as compensation for lost nephrons, but the evidence comes from animal remnant kidneys.\n\nReference · Hazzard 8e, ch. 82, pp. 1268–1270, 1274.",
     "ref": "Hazzard 8e · p. 1268-1269",
     "images": [],
     "topic": 73,
@@ -195158,7 +195158,7 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". פרוטאינוריה מהווה שינוי פיזיולוגי צפוי בזקנים בשל הירידה ב- Glomerular Filtration Rate (GFR).** Despite the decline in glomerular filtration rate with aging, proteinuria is not a normal feature in humans (unlike in rodent models) and is always a pathological finding requiring a full work-up. Most adults lose about 10% of glomerular filtration rate per decade after the fourth decade of life, which is distinct from proteinuria."
+          "body": ". פרוטאינוריה מהווה שינוי פיזיולוגי צפוי בזקנים בשל הירידה ב- Glomerular Filtration Rate (GFR).** Despite the decline in glomerular filtration rate with aging, proteinuria is not a normal feature in humans and is always a pathological finding requiring a full work-up."
         }
       ],
       [
@@ -195179,7 +195179,7 @@
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". בפתולוגיה ניתן לראות התעבות של ה- basement membrane.** Normal aging of the kidney produces progressive functional decline accompanied structurally by basement membrane thickening, mesangial expansion, and progressive glomerulosclerosis. Average renal blood flow falls about 10% per decade from 600 to 300 mL/min per 1.73 square meters by the ninth decade."
+          "body": ". בפתולוגיה ניתן לראות התעבות של ה- basement membrane.** Normal aging of the kidney produces progressive functional decline accompanied structurally by basement membrane thickening, mesangial expansion, and progressive glomerulosclerosis."
         }
       ]
     ],
@@ -196828,7 +196828,7 @@
       0
     ],
     "t": "2023-Jun-Subspec",
-    "explanation": "**Mineral oil, a lubricant laxative, causes lipid pneumonia, malabsorption of fat-soluble vitamins, dehydration and incontinence.**\n\n**A. MINERAL OIL (שמן פרפין) -> Lipid Pneumonia.** Mineral oil, a lubricant laxative (15 to 45 mL, onset 6 to 8 hours), causes lipid pneumonia if aspirated as well as malabsorption of fat-soluble vitamins, dehydration, and fecal incontinence.\n**B. חוקן PHOSPHATE –> עליה בסיכון לזיהומי Clostridium Difficile.** Phosphate enemas (1 unit per rectum, onset 5 to 15 minutes) cause accumulated damage to rectal mucosa, hyperphosphatemia, and mechanical trauma rather than Clostridioides difficile infection.\n**C. BISACODYL - > היפרקלצמיה.** Bisacodyl (5 to 10 mg orally or 10 mg suppositories, onset 0.25 to 1 hour) causes incontinence, hyperkalemia, abdominal cramps, and rectal burning with daily suppositories, not hypercalcemia.\n**D. PSYLLIUM -> תת ספיגה של ויטמין D.** Psyllium (1 teaspoon up to 3 times daily) is a bulk-forming fiber laxative causing bloating and flatulence rather than vitamin D malabsorption, whereas fat-soluble vitamin malabsorption is caused by mineral oil.\n\nTrap: Psyllium with vitamin D malabsorption is tempting because bran impairs iron and calcium absorption, but vitamin malabsorption belongs to mineral oil.\n\nReference · Hazzard 8e, ch. 87, pp. 1373–1374, Table 87-9.",
+    "explanation": "**Mineral oil, a lubricant laxative, causes lipid pneumonia, malabsorption of fat-soluble vitamins, dehydration and incontinence.**\n\n**A. MINERAL OIL (שמן פרפין) -> Lipid Pneumonia.** Mineral oil, a lubricant laxative, causes lipid pneumonia if aspirated as well as malabsorption of fat-soluble vitamins, dehydration, and fecal incontinence.\n**B. חוקן PHOSPHATE –> עליה בסיכון לזיהומי Clostridium Difficile.** Phosphate enemas cause accumulated damage to rectal mucosa, hyperphosphatemia, and mechanical trauma rather than Clostridioides difficile infection.\n**C. BISACODYL - > היפרקלצמיה.** Bisacodyl causes incontinence, hyperkalemia, abdominal cramps, and rectal burning with daily suppositories, not hypercalcemia.\n**D. PSYLLIUM -> תת ספיגה של ויטמין D.** Psyllium is a bulk-forming fiber laxative causing bloating and flatulence rather than vitamin D malabsorption, whereas fat-soluble vitamin malabsorption is caused by mineral oil.\n\nTrap: Psyllium with vitamin D malabsorption is tempting because bran impairs iron and calcium absorption, but vitamin malabsorption belongs to mineral oil.\n\nReference · Hazzard 8e, ch. 87, pp. 1373–1374, Table 87-9.",
     "ref": "Hazzard 8e · p. 1373-1374 · Table 87-9",
     "images": [],
     "topic": 12,
@@ -196854,28 +196854,28 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". MINERAL OIL (שמן פרפין) -> Lipid Pneumonia.** Mineral oil, a lubricant laxative (15 to 45 mL, onset 6 to 8 hours), causes lipid pneumonia if aspirated as well as malabsorption of fat-soluble vitamins, dehydration, and fecal incontinence."
+          "body": ". MINERAL OIL (שמן פרפין) -> Lipid Pneumonia.** Mineral oil, a lubricant laxative, causes lipid pneumonia if aspirated as well as malabsorption of fat-soluble vitamins, dehydration, and fecal incontinence."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". חוקן PHOSPHATE –> עליה בסיכון לזיהומי Clostridium Difficile.** Phosphate enemas (1 unit per rectum, onset 5 to 15 minutes) cause accumulated damage to rectal mucosa, hyperphosphatemia, and mechanical trauma rather than Clostridioides difficile infection."
+          "body": ". חוקן PHOSPHATE –> עליה בסיכון לזיהומי Clostridium Difficile.** Phosphate enemas cause accumulated damage to rectal mucosa, hyperphosphatemia, and mechanical trauma rather than Clostridioides difficile infection."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". BISACODYL - > היפרקלצמיה.** Bisacodyl (5 to 10 mg orally or 10 mg suppositories, onset 0.25 to 1 hour) causes incontinence, hyperkalemia, abdominal cramps, and rectal burning with daily suppositories, not hypercalcemia."
+          "body": ". BISACODYL - > היפרקלצמיה.** Bisacodyl causes incontinence, hyperkalemia, abdominal cramps, and rectal burning with daily suppositories, not hypercalcemia."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". PSYLLIUM -> תת ספיגה של ויטמין D.** Psyllium (1 teaspoon up to 3 times daily) is a bulk-forming fiber laxative causing bloating and flatulence rather than vitamin D malabsorption, whereas fat-soluble vitamin malabsorption is caused by mineral oil."
+          "body": ". PSYLLIUM -> תת ספיגה של ויטמין D.** Psyllium is a bulk-forming fiber laxative causing bloating and flatulence rather than vitamin D malabsorption, whereas fat-soluble vitamin malabsorption is caused by mineral oil."
         }
       ]
     ],
@@ -199251,7 +199251,7 @@
       3
     ],
     "t": "2023-Jun-Subspec",
-    "explanation": "**Functional incontinence in a walking resident with dementia is managed with caregiver-dependent toileting guided by a voiding record, preventing the wet episodes that damage skin.**\n\n**A. פעילות לשימור ושיפור טונוס שרירי אגן.** Pelvic floor muscle exercises are patient-dependent and require adequate cognitive function, physical ability, and motivation to practice repeatedly throughout the day. Alzheimer dementia prevents him from learning and sustaining the technique.\n**B. טיפול תרופתי ב- MIRABEGRON (BETMIGA).** Mirabegron is a beta-3 agonist bladder relaxant indicated for urgency incontinence that can raise blood pressure and is avoided in uncontrolled hypertension. It does not address caregiver-mediated toileting access in functional incontinence.\n**C. חיבור לפנרוס.** External condom catheters carry a higher risk of symptomatic urinary tract infection than absorbent pads and are reserved for intractable incontinence in extremely dependent men without retention. Because this resident walks with a walker and joins daily activities, scheduled toileting is preferred.\n**D. ניהול יומן השתנה ולקיחה יזומה לשירותים.** Habit training uses a variable toileting schedule tailored to the resident's voiding record, and prompted voiding offers toileting every 2 hours during the day. Both caregiver-dependent methods prevent wetting episodes and protect perineal skin from chronic moisture.\n\nTrap: A condom catheter promises dry skin quickly, but it raises infection risk and suits only intractable incontinence, whereas a walking resident can be toileted.\n\nReference · Hazzard 8e, ch. 47, pp. 710, 714–715.",
+    "explanation": "**Functional incontinence in a walking resident with dementia is managed with caregiver-dependent toileting guided by a voiding record, preventing the wet episodes that damage skin.**\n\n**A. פעילות לשימור ושיפור טונוס שרירי אגן.** Pelvic floor muscle exercises are patient-dependent and require adequate cognitive function, physical ability, and motivation to practice repeatedly throughout the day. Alzheimer dementia prevents him from learning and sustaining the technique.\n**B. טיפול תרופתי ב- MIRABEGRON (BETMIGA).** Mirabegron is a beta-3 agonist bladder relaxant indicated for urgency incontinence. It does not address caregiver-mediated toileting access in functional incontinence.\n**C. חיבור לפנרוס.** External condom catheters carry a higher risk of symptomatic urinary tract infection than absorbent pads and are reserved for intractable incontinence in extremely dependent men without retention. Because this resident walks with a walker and joins daily activities, scheduled toileting is preferred.\n**D. ניהול יומן השתנה ולקיחה יזומה לשירותים.** Habit training uses a variable toileting schedule tailored to the resident's voiding record, and prompted voiding offers toileting every 2 hours during the day. Both caregiver-dependent methods prevent wetting episodes and protect perineal skin from chronic moisture.\n\nTrap: A condom catheter promises dry skin quickly, but it raises infection risk and suits only intractable incontinence, whereas a walking resident can be toileted.\n\nReference · Hazzard 8e, ch. 47, pp. 710, 714–715.",
     "ref": "Hazzard 8e · p. 707-708",
     "images": [],
     "topic": 11,
@@ -199286,7 +199286,7 @@
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". טיפול תרופתי ב- MIRABEGRON (BETMIGA).** Mirabegron is a beta-3 agonist bladder relaxant indicated for urgency incontinence that can raise blood pressure and is avoided in uncontrolled hypertension. It does not address caregiver-mediated toileting access in functional incontinence."
+          "body": ". טיפול תרופתי ב- MIRABEGRON (BETMIGA).** Mirabegron is a beta-3 agonist bladder relaxant indicated for urgency incontinence. It does not address caregiver-mediated toileting access in functional incontinence."
         }
       ],
       [
@@ -200087,7 +200087,7 @@
       2
     ],
     "t": "2023-Jun-Subspec",
-    "explanation": "**Precipitating factors are acute insults acting on baseline vulnerability, and abnormal serum albumin is a validated physiologic precipitant.** Depression, functional impairment and severe illness are predisposing factors.\n\n**A. דכאון.** Depression belongs among baseline predisposing factors in validated predictive models rather than an acute precipitating insult.\n**B. ליקוי תפקודי.** Functional impairment is a baseline predisposing vulnerability factor, whereas acute immobilization during hospitalization (often worsened by physical restraints or indwelling catheters) acts as a precipitating factor.\n**C. רמת אלבומין נמוכה.** Abnormal serum albumin is a validated physiologic precipitating factor for delirium alongside abnormal sodium, glucose, potassium, metabolic acidosis, and elevated serum urea.\n**D. מחלת רקע חמורה.** Severe underlying illness and multimorbidity act as predisposing factors that raise baseline vulnerability, whereas acute infections, major surgery, trauma, or urgent admission precipitate the episode.\n\nTrap: Severe underlying illness sounds like an acute trigger, but in validated models it is a predisposing factor, whereas abnormal albumin precipitates.\n\nReference · Hazzard 8e, ch. 58, pp. 881–882, Table 58-1.",
+    "explanation": "**Precipitating factors are acute insults acting on baseline vulnerability, and abnormal serum albumin is a validated physiologic precipitant.**\n\n**A. דכאון.** Depression belongs among baseline predisposing factors in validated predictive models rather than an acute precipitating insult.\n**B. ליקוי תפקודי.** Functional impairment is a baseline predisposing vulnerability factor, whereas acute immobilization during hospitalization acts as a precipitating factor.\n**C. רמת אלבומין נמוכה.** Abnormal serum albumin is a validated physiologic precipitating factor for delirium alongside abnormal sodium, glucose, potassium, metabolic acidosis, and elevated serum urea.\n**D. מחלת רקע חמורה.** Severe underlying illness and multimorbidity act as predisposing factors that raise baseline vulnerability, whereas acute infections, major surgery, trauma, or urgent admission precipitate the episode.\n\nTrap: Severe underlying illness sounds like an acute trigger, but in validated models it is a predisposing factor, whereas abnormal albumin precipitates.\n\nReference · Hazzard 8e, ch. 58, pp. 881–882, Table 58-1.",
     "ref": "Hazzard 8e · p. 882 · Table 58-1",
     "images": [],
     "topic": 5,
@@ -200112,7 +200112,7 @@
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". ליקוי תפקודי.** Functional impairment is a baseline predisposing vulnerability factor, whereas acute immobilization during hospitalization (often worsened by physical restraints or indwelling catheters) acts as a precipitating factor."
+          "body": ". ליקוי תפקודי.** Functional impairment is a baseline predisposing vulnerability factor, whereas acute immobilization during hospitalization acts as a precipitating factor."
         }
       ],
       [
@@ -200132,7 +200132,7 @@
     ],
     "explanationParts": [
       {
-        "text": "**Precipitating factors are acute insults acting on baseline vulnerability, and abnormal serum albumin is a validated physiologic precipitant.** Depression, functional impairment and severe illness are predisposing factors.\n"
+        "text": "**Precipitating factors are acute insults acting on baseline vulnerability, and abnormal serum albumin is a validated physiologic precipitant.**\n"
       },
       {
         "options": [
@@ -202414,7 +202414,7 @@
       3
     ],
     "t": "2023-Jun-Subspec",
-    "explanation": "**Severe aortic stenosis is replaced when symptomatic, with an ejection fraction below 50%, or when other cardiac surgery is planned.** Asymptomatic severe stenosis with a normal ejection fraction is followed with echocardiography.\n\n**A. EF = 60%, שטח מסתם = 0.8 ס״מ² ומפל לחצים של 45 מ״מ כספית במטופלת עם תלונות על כאבים בחזה.** Her valve area of 0.8 square centimeters (below 1.0) and mean gradient of 45 mm Hg (above 40) define severe aortic stenosis. Symptomatic angina requires valve replacement regardless of ejection fraction, as untreated symptomatic patients have only a 50% 5-year survival.\n**B. EF = 40%, שטח מסתם = 0.9 ס״מ² ומפל לחצים של 45 מ״מ כספית במטופלת א-תסמינית.** A valve area of 0.9 square centimeters and mean gradient of 45 mm Hg reflect severe aortic stenosis. Asymptomatic patients with severe aortic stenosis and left ventricular dysfunction (ejection fraction below 50%, here 40%) have an established indication for valve replacement.\n**C. EF = 55%, שטח מסתם = 0.7 ס\"מ² ומפל לחצים של 45 מ\"מ כספית במטופלת א-תסמינית שמתוכננת לניתוח CABG.** With a valve area of 0.7 square centimeters and mean gradient of 45 mm Hg confirming severe stenosis, aortic valve replacement is recommended during concomitant coronary artery bypass surgery regardless of symptoms.\n**D. EF = 55%, שטח מסתם = 0.8 ס״מ² ומפל לחצים של 45 מ״מ כספית במטופלת א-תסמינית.** Although a valve area of 0.8 square centimeters and mean gradient of 45 mm Hg meet criteria for severe stenosis, an asymptomatic patient with an ejection fraction of 55% (at least 50%) and no other planned cardiac surgery is monitored with annual or biannual echocardiography.\n\nTrap: Severe numbers alone are tempting as an indication, but without symptoms, low ejection fraction or other surgery, she is followed.\n\nReference · Hazzard 8e, ch. 75, pp. 1150–1152, Tables 75-1 and 75-2.",
+    "explanation": "**Severe aortic stenosis is replaced when symptomatic, with an ejection fraction below 50%, or when other cardiac surgery is planned.**\n\n**A. EF = 60%, שטח מסתם = 0.8 ס״מ² ומפל לחצים של 45 מ״מ כספית במטופלת עם תלונות על כאבים בחזה.** Her valve area of 0.8 square centimeters (below 1.0) and mean gradient of 45 mm Hg (above 40) define severe aortic stenosis. Symptomatic angina requires valve replacement regardless of ejection fraction, as untreated symptomatic patients have only a 50% 5-year survival.\n**B. EF = 40%, שטח מסתם = 0.9 ס״מ² ומפל לחצים של 45 מ״מ כספית במטופלת א-תסמינית.** A valve area of 0.9 square centimeters and mean gradient of 45 mm Hg reflect severe aortic stenosis. Asymptomatic patients with severe aortic stenosis and left ventricular dysfunction (ejection fraction below 50%, here 40%) have an established indication for valve replacement.\n**C. EF = 55%, שטח מסתם = 0.7 ס\"מ² ומפל לחצים של 45 מ\"מ כספית במטופלת א-תסמינית שמתוכננת לניתוח CABG.** With a valve area of 0.7 square centimeters and mean gradient of 45 mm Hg confirming severe stenosis, aortic valve replacement is recommended during concomitant coronary artery bypass surgery regardless of symptoms.\n**D. EF = 55%, שטח מסתם = 0.8 ס״מ² ומפל לחצים של 45 מ״מ כספית במטופלת א-תסמינית.** Although a valve area of 0.8 square centimeters and mean gradient of 45 mm Hg meet criteria for severe stenosis, an asymptomatic patient with an ejection fraction of 55% (at least 50%) and no other planned cardiac surgery is monitored with annual or biannual echocardiography.\n\nTrap: Severe numbers alone are tempting as an indication, but without symptoms, low ejection fraction or other surgery, she is followed.\n\nReference · Hazzard 8e, ch. 75, pp. 1150–1152, Tables 75-1 and 75-2.",
     "ref": "Hazzard 8e · pp. 1150,1152 · Tables 75-1,75-2",
     "images": [],
     "topic": 17,
@@ -202470,7 +202470,7 @@
     ],
     "explanationParts": [
       {
-        "text": "**Severe aortic stenosis is replaced when symptomatic, with an ejection fraction below 50%, or when other cardiac surgery is planned.** Asymptomatic severe stenosis with a normal ejection fraction is followed with echocardiography.\n"
+        "text": "**Severe aortic stenosis is replaced when symptomatic, with an ejection fraction below 50%, or when other cardiac surgery is planned.**\n"
       },
       {
         "options": [
@@ -202601,7 +202601,7 @@
       3
     ],
     "t": "2023-Jun-Subspec",
-    "explanation": "**Gastrointestinal side effects of cholinesterase inhibitors are eased by taking them with food, so an empty stomach is the wrong advice.** Nausea, anorexia and diarrhea are the commonest adverse effects.\n\n**A. ניתן להקל על הפרעות השינה על ידי נטילת התרופה בבוקר.** Sleep disturbances such as vivid dreams and insomnia are common with cholinesterase inhibitors and may improve by switching to morning dosing, making this statement true.\n**B. תופעות הלוואי השכיחות הינן בחילות, אנורקסיה ושלשולים.** Nausea, anorexia, and diarrhea are the most common adverse effects of cholinesterase inhibitors, making this statement true. Serious triggers for deprescribing instead include bradycardia, atrioventricular nodal block, syncope, and unintentional weight loss.\n**C. מומלץ להתחיל טיפול במינון נמוך ולהעלות מינון כל חודשיים עד הגעה למינון טיפולי.** Starting on a low dose with dose increases approximately every 2 months until a therapeutic dose is achieved improves tolerability, making this statement true. Individual schedules vary by agent, such as increasing donepezil from 5 to 10 mg after 4 to 6 weeks.\n**D. ניתן להקל על תופעות הלוואי הגסטרואינטסטינליות על ידי נטילה על בטן ריקה.** Gastrointestinal side effects are alleviated by taking cholinesterase inhibitors with food rather than on an empty stomach, making empty-stomach dosing false.\n\nTrap: The 2-month titration looks false, but slow titration is correct practice, whereas the empty stomach is the false statement.\n\nKey note: Hazzard text recommends dose increases approximately every 2 months, whereas its drug table uses shorter intervals. Donepezil is increased after 4 to 6 weeks. Galantamine is increased after at least 4 weeks. The rivastigmine patch is increased after 4 to 6 weeks. Oral rivastigmine is increased after a minimum of 2 weeks.\n\nReference · Hazzard 8e, ch. 59, pp. 911–913, Table 59-7.",
+    "explanation": "**Gastrointestinal side effects of cholinesterase inhibitors are eased by taking them with food, so an empty stomach is the wrong advice.**\n\n**A. ניתן להקל על הפרעות השינה על ידי נטילת התרופה בבוקר.** Sleep disturbances such as vivid dreams and insomnia are common with cholinesterase inhibitors and may improve by switching to morning dosing, making this statement true.\n**B. תופעות הלוואי השכיחות הינן בחילות, אנורקסיה ושלשולים.** Nausea, anorexia, and diarrhea are the most common adverse effects of cholinesterase inhibitors, making this statement true.\n**C. מומלץ להתחיל טיפול במינון נמוך ולהעלות מינון כל חודשיים עד הגעה למינון טיפולי.** Starting on a low dose with dose increases approximately every 2 months until a therapeutic dose is achieved improves tolerability, making this statement true.\n**D. ניתן להקל על תופעות הלוואי הגסטרואינטסטינליות על ידי נטילה על בטן ריקה.** Gastrointestinal side effects are alleviated by taking cholinesterase inhibitors with food rather than on an empty stomach, making empty-stomach dosing false.\n\nTrap: The 2-month titration looks false, but slow titration is correct practice, whereas the empty stomach is the false statement.\n\nKey note: Hazzard text recommends dose increases approximately every 2 months, whereas its drug table uses shorter intervals. Donepezil is increased after 4 to 6 weeks. Galantamine is increased after at least 4 weeks. The rivastigmine patch is increased after 4 to 6 weeks. Oral rivastigmine is increased after a minimum of 2 weeks.\n\nReference · Hazzard 8e, ch. 59, pp. 911–913, Table 59-7.",
     "ref": "Hazzard 8e · p. 911",
     "images": [],
     "topic": 6,
@@ -202626,14 +202626,14 @@
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". תופעות הלוואי השכיחות הינן בחילות, אנורקסיה ושלשולים.** Nausea, anorexia, and diarrhea are the most common adverse effects of cholinesterase inhibitors, making this statement true. Serious triggers for deprescribing instead include bradycardia, atrioventricular nodal block, syncope, and unintentional weight loss."
+          "body": ". תופעות הלוואי השכיחות הינן בחילות, אנורקסיה ושלשולים.** Nausea, anorexia, and diarrhea are the most common adverse effects of cholinesterase inhibitors, making this statement true."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". מומלץ להתחיל טיפול במינון נמוך ולהעלות מינון כל חודשיים עד הגעה למינון טיפולי.** Starting on a low dose with dose increases approximately every 2 months until a therapeutic dose is achieved improves tolerability, making this statement true. Individual schedules vary by agent, such as increasing donepezil from 5 to 10 mg after 4 to 6 weeks."
+          "body": ". מומלץ להתחיל טיפול במינון נמוך ולהעלות מינון כל חודשיים עד הגעה למינון טיפולי.** Starting on a low dose with dose increases approximately every 2 months until a therapeutic dose is achieved improves tolerability, making this statement true."
         }
       ],
       [
@@ -202646,7 +202646,7 @@
     ],
     "explanationParts": [
       {
-        "text": "**Gastrointestinal side effects of cholinesterase inhibitors are eased by taking them with food, so an empty stomach is the wrong advice.** Nausea, anorexia and diarrhea are the commonest adverse effects.\n"
+        "text": "**Gastrointestinal side effects of cholinesterase inhibitors are eased by taking them with food, so an empty stomach is the wrong advice.**\n"
       },
       {
         "options": [
@@ -203529,7 +203529,7 @@
       2
     ],
     "t": "2024-May-Subspec",
-    "explanation": "**Clozapine causes agranulocytosis, so blood counts are checked weekly during the first 6 months of treatment.** The other pairings reverse or misplace each drug's typical effect.\n\n**A. QUETIAPINE (SEROQUEL) גורם לעוררות.** Quetiapine (12.5 to 150 mg daily for dementia behavioral symptoms) causes sedation, orthostatic hypotension, and anticholinergic effects at higher doses rather than arousal.\n**B. OLANZEPINE (ZYPREXA) גורם לירידה במשקל.** Olanzapine (2.5 to 10 mg daily) carries a high risk of weight gain, hyperglycemia, and diabetes mellitus along with sedation and gait disturbance, the opposite of weight loss.\n**C. CLOZAPINE ( LEPONEX) גורם לנויטרופניה.** Clozapine (6.25 to 75 mg daily) carries risks of agranulocytosis, excessive sedation, sialorrhea, seizures, and orthostatic hypotension. It requires weekly blood draws to monitor for agranulocytosis and neutropenia during the first 6 months of treatment.\n**D. HALOPERIDOL (HALIDOL) גורם לבחילות.** Haloperidol (0.5 to 5 mg daily) carries a high risk of extrapyramidal symptoms, sedation, orthostatic hypotension, and seizures, and should not be first-line in nonemergent dementia care. Nausea, sedation, and weight gain are instead characteristic of aripiprazole (5 to 10 mg).\n\nTrap: Haloperidol with nausea sounds plausible because many drugs cause nausea, but its listed hazards are extrapyramidal effects and sedation, while nausea belongs to aripiprazole.\n\nReference · Hazzard 8e, ch. 60, p. 928, Table 60-8.",
+    "explanation": "**Clozapine causes agranulocytosis, so blood counts are checked weekly during the first 6 months of treatment.**\n\n**A. QUETIAPINE (SEROQUEL) גורם לעוררות.** Quetiapine causes sedation, orthostatic hypotension, and anticholinergic effects at higher doses rather than arousal.\n**B. OLANZEPINE (ZYPREXA) גורם לירידה במשקל.** Olanzapine carries a high risk of weight gain, hyperglycemia, and diabetes mellitus along with sedation and gait disturbance, the opposite of weight loss.\n**C. CLOZAPINE ( LEPONEX) גורם לנויטרופניה.** Clozapine carries risks of agranulocytosis, excessive sedation, sialorrhea, seizures, and orthostatic hypotension. It requires weekly blood draws to monitor for agranulocytosis and neutropenia during the first 6 months of treatment.\n**D. HALOPERIDOL (HALIDOL) גורם לבחילות.** Haloperidol carries a high risk of extrapyramidal symptoms, sedation, orthostatic hypotension, and seizures. Nausea, sedation, and weight gain are instead characteristic of aripiprazole.\n\nTrap: Haloperidol with nausea sounds plausible because many drugs cause nausea, but its listed hazards are extrapyramidal effects and sedation, while nausea belongs to aripiprazole.\n\nReference · Hazzard 8e, ch. 60, p. 928, Table 60-8.",
     "ref": "Hazzard 8e · p. 889",
     "images": [],
     "topic": 8,
@@ -203552,34 +203552,34 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". QUETIAPINE (SEROQUEL) גורם לעוררות.** Quetiapine (12.5 to 150 mg daily for dementia behavioral symptoms) causes sedation, orthostatic hypotension, and anticholinergic effects at higher doses rather than arousal."
+          "body": ". QUETIAPINE (SEROQUEL) גורם לעוררות.** Quetiapine causes sedation, orthostatic hypotension, and anticholinergic effects at higher doses rather than arousal."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". OLANZEPINE (ZYPREXA) גורם לירידה במשקל.** Olanzapine (2.5 to 10 mg daily) carries a high risk of weight gain, hyperglycemia, and diabetes mellitus along with sedation and gait disturbance, the opposite of weight loss."
+          "body": ". OLANZEPINE (ZYPREXA) גורם לירידה במשקל.** Olanzapine carries a high risk of weight gain, hyperglycemia, and diabetes mellitus along with sedation and gait disturbance, the opposite of weight loss."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". CLOZAPINE ( LEPONEX) גורם לנויטרופניה.** Clozapine (6.25 to 75 mg daily) carries risks of agranulocytosis, excessive sedation, sialorrhea, seizures, and orthostatic hypotension. It requires weekly blood draws to monitor for agranulocytosis and neutropenia during the first 6 months of treatment."
+          "body": ". CLOZAPINE ( LEPONEX) גורם לנויטרופניה.** Clozapine carries risks of agranulocytosis, excessive sedation, sialorrhea, seizures, and orthostatic hypotension. It requires weekly blood draws to monitor for agranulocytosis and neutropenia during the first 6 months of treatment."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". HALOPERIDOL (HALIDOL) גורם לבחילות.** Haloperidol (0.5 to 5 mg daily) carries a high risk of extrapyramidal symptoms, sedation, orthostatic hypotension, and seizures, and should not be first-line in nonemergent dementia care. Nausea, sedation, and weight gain are instead characteristic of aripiprazole (5 to 10 mg)."
+          "body": ". HALOPERIDOL (HALIDOL) גורם לבחילות.** Haloperidol carries a high risk of extrapyramidal symptoms, sedation, orthostatic hypotension, and seizures. Nausea, sedation, and weight gain are instead characteristic of aripiprazole."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Clozapine causes agranulocytosis, so blood counts are checked weekly during the first 6 months of treatment.** The other pairings reverse or misplace each drug's typical effect.\n"
+        "text": "**Clozapine causes agranulocytosis, so blood counts are checked weekly during the first 6 months of treatment.**\n"
       },
       {
         "options": [
@@ -214083,7 +214083,7 @@
       2
     ],
     "t": "2024-Sep-Subspec",
-    "explanation": "**The Short Physical Performance Battery adds balance and chair stands to gait speed and is used to define sarcopenia or grade its severity.**\n\n**A. מבחן BARTHEL מיועד להעריך IADL.** The Barthel index scores 10 basic mobility and self-care tasks (such as walking, transfers, and stairs) at 0, 5, 10, or 15 points up to a total of 100, measuring basic rather than instrumental daily activities.\n**B. מבחן FIM מיועד להעריך סכנה לנפילות.** The functional independence measure scores transfers, locomotion, and daily activities from 0 (unable) to 7 (independent) per item to track inpatient rehabilitation progress, not to predict fall risk.\n**C. מבחן Short Physical Performance Battery (SPPB) מיועד להעריך סרקופניה.** The Short Physical Performance Battery combines a timed 4-meter walk, 5 chair rises, and 3 standing balance tasks (scores below 10 indicate disability risk). It is widely validated to define sarcopenia and grade its severity.\n**D. מבחן Time Up and Go מעריך BADL.** The Timed Up and Go test measures the seconds needed to rise from a chair, walk a short distance, turn, and sit back down, with below 10 seconds normal and above 30 seconds indicating need for mobility assistance. It therefore assesses functional mobility rather than basic daily activities.\n\nTrap: The Timed Up and Go is tempting as a function test, but it times mobility.\n\nReference · Hazzard 8e, ch. 49, p. 735, and ch. 50, pp. 743–744.",
+    "explanation": "**The Short Physical Performance Battery adds balance and chair stands to gait speed and is used to define sarcopenia or grade its severity.**\n\n**A. מבחן BARTHEL מיועד להעריך IADL.** The Barthel index scores 10 basic mobility and self-care tasks (such as walking, transfers, and stairs), measuring basic rather than instrumental daily activities.\n**B. מבחן FIM מיועד להעריך סכנה לנפילות.** The functional independence measure scores transfers, locomotion, and daily activities to track inpatient rehabilitation progress, not to predict fall risk.\n**C. מבחן Short Physical Performance Battery (SPPB) מיועד להעריך סרקופניה.** The Short Physical Performance Battery combines a timed 4-meter walk, 5 chair rises, and 3 standing balance tasks (scores below 10 indicate disability risk). It is widely validated to define sarcopenia and grade its severity.\n**D. מבחן Time Up and Go מעריך BADL.** The Timed Up and Go test measures the seconds needed to rise from a chair, walk a short distance, turn, and sit back down. It therefore assesses functional mobility rather than basic daily activities.\n\nTrap: The Timed Up and Go is tempting as a function test, but it times mobility.\n\nReference · Hazzard 8e, ch. 49, p. 735, and ch. 50, pp. 743–744.",
     "ref": "Hazzard 8e · p. 735,743-744 · Table 50-2",
     "images": [],
     "topic": 47,
@@ -214110,14 +214110,14 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". מבחן BARTHEL מיועד להעריך IADL.** The Barthel index scores 10 basic mobility and self-care tasks (such as walking, transfers, and stairs) at 0, 5, 10, or 15 points up to a total of 100, measuring basic rather than instrumental daily activities."
+          "body": ". מבחן BARTHEL מיועד להעריך IADL.** The Barthel index scores 10 basic mobility and self-care tasks (such as walking, transfers, and stairs), measuring basic rather than instrumental daily activities."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". מבחן FIM מיועד להעריך סכנה לנפילות.** The functional independence measure scores transfers, locomotion, and daily activities from 0 (unable) to 7 (independent) per item to track inpatient rehabilitation progress, not to predict fall risk."
+          "body": ". מבחן FIM מיועד להעריך סכנה לנפילות.** The functional independence measure scores transfers, locomotion, and daily activities to track inpatient rehabilitation progress, not to predict fall risk."
         }
       ],
       [
@@ -214131,7 +214131,7 @@
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". מבחן Time Up and Go מעריך BADL.** The Timed Up and Go test measures the seconds needed to rise from a chair, walk a short distance, turn, and sit back down, with below 10 seconds normal and above 30 seconds indicating need for mobility assistance. It therefore assesses functional mobility rather than basic daily activities."
+          "body": ". מבחן Time Up and Go מעריך BADL.** The Timed Up and Go test measures the seconds needed to rise from a chair, walk a short distance, turn, and sit back down. It therefore assesses functional mobility rather than basic daily activities."
         }
       ]
     ],
@@ -222184,7 +222184,7 @@
       2
     ],
     "t": "Hazzard",
-    "explanation": "**For patients with end-stage dementia, a program of constipating agents if necessary alternating with laxatives on a routine schedule, such as giving regular osmotic laxatives as weekly enemas, may control defecation in many patients with fecal incontinence.** Biofeedback needs a cooperative patient.\n\n**A. Daily loperamide to keep her stools firm.** Giving daily loperamide alone without scheduled bowel evacuation promotes stool retention and recurrent impaction, around which liquid stool leaks as overflow incontinence.\n**B. Daily stimulant laxatives on their own.** Giving daily stimulant laxatives alone without planned control causes frequent loose stools and unpredictable soiling when a resident with end-stage dementia cannot ask to toilet.\n**C. Weekly enemas, with constipating agents between.** Alternating constipating agents if necessary with routine scheduled osmotic laxatives such as weekly enemas establishes predictable bowel clearance and controls fecal incontinence in end-stage dementia.\n**D. Biofeedback three times a week with her daughter.** Biofeedback requires intact executive function and memory to cooperate, learn, and practice sphincter exercises, making it unfeasible in end-stage dementia.\n\nTrap: Daily loperamide to keep her stools firm tempts because they are sometimes loose, but constipating without a scheduled evacuation invites impaction; the program alternates both on a routine schedule.\n\nReference · Hazzard 8e, pp. 717, 1371.",
+    "explanation": "**For patients with end-stage dementia, a program of constipating agents if necessary alternating with laxatives on a routine schedule, such as giving regular osmotic laxatives as weekly enemas, may control defecation in many patients with fecal incontinence.**\n\n**A. Daily loperamide to keep her stools firm.** Giving daily loperamide alone without scheduled bowel evacuation promotes stool retention and recurrent impaction, around which liquid stool leaks as overflow incontinence.\n**B. Daily stimulant laxatives on their own.** Giving daily stimulant laxatives alone without planned control causes frequent loose stools and unpredictable soiling when a resident with end-stage dementia cannot ask to toilet.\n**C. Weekly enemas, with constipating agents between.** Alternating constipating agents if necessary with routine scheduled osmotic laxatives such as weekly enemas establishes predictable bowel clearance and controls fecal incontinence in end-stage dementia.\n**D. Biofeedback three times a week with her daughter.** Biofeedback requires intact executive function and memory to cooperate, learn, and practice sphincter exercises, making it unfeasible in end-stage dementia.\n\nTrap: Daily loperamide to keep her stools firm tempts because they are sometimes loose, but constipating without a scheduled evacuation invites impaction; the program alternates both on a routine schedule.\n\nReference · Hazzard 8e, pp. 717, 1371.",
     "ref": "Hazzard 8e, pp. 717, 1371",
     "images": [],
     "topic": 11,
@@ -222232,7 +222232,7 @@
     ],
     "explanationParts": [
       {
-        "text": "**For patients with end-stage dementia, a program of constipating agents if necessary alternating with laxatives on a routine schedule, such as giving regular osmotic laxatives as weekly enemas, may control defecation in many patients with fecal incontinence.** Biofeedback needs a cooperative patient.\n"
+        "text": "**For patients with end-stage dementia, a program of constipating agents if necessary alternating with laxatives on a routine schedule, such as giving regular osmotic laxatives as weekly enemas, may control defecation in many patients with fecal incontinence.**\n"
       },
       {
         "options": [
@@ -223754,7 +223754,7 @@
       0
     ],
     "t": "Hazzard",
-    "explanation": "**Above a hematocrit of 54% the dose is reduced or testosterone stopped, and men with erythrocytosis are evaluated for causes of hypoxia such as sleep apnea or lung disease.**\n\n**A. Look for a hypoxic cause such as sleep apnea.** If hematocrit exceeds 54% (here 56%), testosterone dosage should be reduced or testosterone should be stopped until hematocrit normalizes. Patients who develop erythrocytosis should be evaluated for disorders causing hypoxia such as obstructive sleep apnea or chronic lung disease.\n**B. Switch to intramuscular undecanoate injections.** Long-acting intramuscular testosterone undecanoate or pellets cannot be withdrawn rapidly when adverse effects like erythrocytosis occur, so they should be avoided in older men.\n**C. Begin yearly prostate-specific antigen checks.** Prostate-specific antigen monitoring and digital rectal examination during testosterone therapy are not recommended at age 70 or older (or with under 10 years life expectancy), and do not evaluate erythrocytosis.\n**D. Measure prolactin and thyroid function now.** Prolactin and thyroid tests evaluate secondary hypogonadism rather than erythrocytosis; patients who develop erythrocytosis should be evaluated for disorders causing hypoxia such as obstructive sleep apnea or chronic lung disease.\n\nTrap: Undecanoate injections are tempting as smoother dosing, but long-acting forms cannot be withdrawn quickly.\n\nReference · Hazzard 8e, ch. 97, pp. 1535–1536.",
+    "explanation": "**Above a hematocrit of 54% the dose is reduced or testosterone stopped, and men with erythrocytosis are evaluated for causes of hypoxia such as sleep apnea or lung disease.**\n\n**A. Look for a hypoxic cause such as sleep apnea.** If hematocrit exceeds 54% (here 56%), testosterone dosage should be reduced or testosterone should be stopped until hematocrit normalizes. Patients who develop erythrocytosis should be evaluated for disorders causing hypoxia such as obstructive sleep apnea or chronic lung disease.\n**B. Switch to intramuscular undecanoate injections.** Long-acting intramuscular testosterone undecanoate or pellets cannot be withdrawn rapidly when adverse effects like erythrocytosis occur, so they should be avoided in older men.\n**C. Begin yearly prostate-specific antigen checks.** Prostate-specific antigen monitoring and digital rectal examination during testosterone therapy are not recommended at age 70 or older (or with under 10 years life expectancy), and do not evaluate erythrocytosis.\n**D. Measure prolactin and thyroid function now.** Prolactin and thyroid tests evaluate secondary hypogonadism rather than erythrocytosis.\n\nTrap: Undecanoate injections are tempting as smoother dosing, but long-acting forms cannot be withdrawn quickly.\n\nReference · Hazzard 8e, ch. 97, pp. 1535–1536.",
     "ref": "Hazzard 8e, ch. 97, pp. 1535–1536",
     "images": [],
     "topic": 43,
@@ -223796,7 +223796,7 @@
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Measure prolactin and thyroid function now.** Prolactin and thyroid tests evaluate secondary hypogonadism rather than erythrocytosis; patients who develop erythrocytosis should be evaluated for disorders causing hypoxia such as obstructive sleep apnea or chronic lung disease."
+          "body": ". Measure prolactin and thyroid function now.** Prolactin and thyroid tests evaluate secondary hypogonadism rather than erythrocytosis."
         }
       ]
     ],
@@ -231962,7 +231962,7 @@
       1
     ],
     "t": "2026-Jun-Subspec",
-    "explanation": "**Homeostenosis is the age-related narrowing of the capacity to maintain homeostasis, so stressors that would normally pose no difficulty overwhelm the aged system.** Even healthy older adults show it with cold or heat, rapid standing or a fluid challenge.\n\n**A. עלייה ברזרבה פיזיולוגית המאפשרת פיצוי טוב יותר במצבי דחק (Stress).** Physiological reserves actually decline with aging, including reduced neurotransmitter synthesis and lower circulating hormone levels. Once initial resilience is exceeded, fewer backup mechanisms remain to prevent system decompensation.\n**B. ירידה הדרגתית בטווח התקין של התפקוד הפיזיולוגי, עם רגישות מוגברת לשינויים קטנים.** Homeostenosis narrows the dynamic capacity to maintain internal stability under challenges like temperature shifts, rapid standing, or fluid loads. Minor perturbations therefore cause disproportionate physiological decompensation.\n**C. פגיעה חדה ופתאומית במערכת אחת בלבד ללא מעורבות רב מערכתית.** Homeostenosis is a gradual, cross-cutting feature of physiological aging across multiple organ systems rather than an abrupt failure of a single system.\n**D. שינוי תלוי מחלה בלבד ואינו חלק מההזדקנות הפיזיולוגית.** Even healthy older adults exhibit homeostenosis when exposed to cold or heat, rapid standing, or an acute fluid challenge, showing it is intrinsic to aging rather than solely a consequence of disease.\n\nTrap: A disease-dependent change tempts because decompensation often follows illness, but even healthy older adults exhibit homeostenosis, and illness is the stressor that exposes it.\n\nReference · Hazzard 8e, pp. 575–576, 580.",
+    "explanation": "**Homeostenosis is the age-related narrowing of the capacity to maintain homeostasis, so stressors that would normally pose no difficulty overwhelm the aged system.**\n\n**A. עלייה ברזרבה פיזיולוגית המאפשרת פיצוי טוב יותר במצבי דחק (Stress).** Physiological reserves actually decline with aging, including reduced neurotransmitter synthesis and lower circulating hormone levels. Once initial resilience is exceeded, fewer backup mechanisms remain to prevent system decompensation.\n**B. ירידה הדרגתית בטווח התקין של התפקוד הפיזיולוגי, עם רגישות מוגברת לשינויים קטנים.** Homeostenosis narrows the dynamic capacity to maintain internal stability under challenges like temperature shifts, rapid standing, or fluid loads. Minor perturbations therefore cause disproportionate physiological decompensation.\n**C. פגיעה חדה ופתאומית במערכת אחת בלבד ללא מעורבות רב מערכתית.** Homeostenosis is a gradual, cross-cutting feature of physiological aging across multiple organ systems rather than an abrupt failure of a single system.\n**D. שינוי תלוי מחלה בלבד ואינו חלק מההזדקנות הפיזיולוגית.** Even healthy older adults exhibit homeostenosis when exposed to cold or heat, rapid standing, or an acute fluid challenge, showing it is intrinsic to aging rather than solely a consequence of disease.\n\nTrap: A disease-dependent change tempts because decompensation often follows illness, but even healthy older adults exhibit homeostenosis, and illness is the stressor that exposes it.\n\nReference · Hazzard 8e, pp. 575–576, 580.",
     "ref": "Hazzard 8e · p. 575",
     "images": [],
     "topic": 76,
@@ -232009,7 +232009,7 @@
     ],
     "explanationParts": [
       {
-        "text": "**Homeostenosis is the age-related narrowing of the capacity to maintain homeostasis, so stressors that would normally pose no difficulty overwhelm the aged system.** Even healthy older adults show it with cold or heat, rapid standing or a fluid challenge.\n"
+        "text": "**Homeostenosis is the age-related narrowing of the capacity to maintain homeostasis, so stressors that would normally pose no difficulty overwhelm the aged system.**\n"
       },
       {
         "options": [
@@ -235792,7 +235792,7 @@
       0
     ],
     "t": "2026-Jun-Subspec",
-    "explanation": "**Marrow blasts are a core prognostic variable, and dependence in daily activities and the Clinical Frailty Scale also predict survival, whereas spleen size is not a prognostic variable in myelodysplastic syndrome.**\n\n**A. טחול מוגדל.** Cytogenetics, bone marrow blasts, hemoglobin, platelets, and absolute neutrophil count are the variables of the revised International Prognostic Scoring System for myelodysplastic syndrome; spleen size is not included.\n**B. צורך בעזרה בתפקודי ADL.** In a prospective geriatric assessment study of older adults treated nonintensively for myelodysplastic syndrome, needing assistance with activities of daily living and high fatigue independently predicted shorter survival.\n**C. כמות בלסטים במח העצם.** Bone marrow blast percentage is a core variable of the revised prognostic score, stratified into below 2%, above 2% to below 5%, 5% to 10%, and above 10% categories.\n**D. Clinical Frailty Scale.** The 9-item Clinical Frailty Scale based on physician judgment is validated to predict overall survival in myelodysplastic syndrome.\n\nTrap: The Clinical Frailty Scale is tempting as a geriatric add-on, but it predicts survival.\n\nReference · Hazzard 8e, ch. 95, pp. 1484–1485, Tables 95-1 and 95-3.",
+    "explanation": "**Marrow blasts are a core prognostic variable, and dependence in daily activities and the Clinical Frailty Scale also predict survival, whereas spleen size is not a prognostic variable in myelodysplastic syndrome.**\n\n**A. טחול מוגדל.** Cytogenetics, bone marrow blasts, hemoglobin, platelets, and absolute neutrophil count are the variables of the revised International Prognostic Scoring System for myelodysplastic syndrome; spleen size is not included.\n**B. צורך בעזרה בתפקודי ADL.** Needing assistance with activities of daily living and high fatigue independently predicted shorter survival.\n**C. כמות בלסטים במח העצם.** Bone marrow blast percentage is a core variable of the revised prognostic score.\n**D. Clinical Frailty Scale.** The 9-item Clinical Frailty Scale based on physician judgment is validated to predict overall survival in myelodysplastic syndrome.\n\nTrap: The Clinical Frailty Scale is tempting as a geriatric add-on, but it predicts survival.\n\nReference · Hazzard 8e, ch. 95, pp. 1484–1485, Tables 95-1 and 95-3.",
     "ref": "Hazzard 8e · p. 1483-1485",
     "images": [],
     "topic": 53,
@@ -235818,14 +235818,14 @@
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". צורך בעזרה בתפקודי ADL.** In a prospective geriatric assessment study of older adults treated nonintensively for myelodysplastic syndrome, needing assistance with activities of daily living and high fatigue independently predicted shorter survival."
+          "body": ". צורך בעזרה בתפקודי ADL.** Needing assistance with activities of daily living and high fatigue independently predicted shorter survival."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". כמות בלסטים במח העצם.** Bone marrow blast percentage is a core variable of the revised prognostic score, stratified into below 2%, above 2% to below 5%, 5% to 10%, and above 10% categories."
+          "body": ". כמות בלסטים במח העצם.** Bone marrow blast percentage is a core variable of the revised prognostic score."
         }
       ],
       [
@@ -239301,7 +239301,7 @@
       0
     ],
     "t": "2025-Jun-Subspec",
-    "explanation": "**In advanced dementia, feeding tubes are associated with new pressure ulcers and with restraint use, without longer survival or protection from aspiration pneumonia.** Careful assisted oral feeding is recommended instead.\n\n**A. מגבירה את הסיכון להתפתחות פצעי לחץ.** Feeding-tube use in advanced dementia is associated with new pressure ulcers and greater use of pharmacologic and physical restraints, and does not improve pressure-ulcer healing.\n**B. עדיפה על האכלה פומית.** Expert initiatives recommend against percutaneous feeding tubes (most often placed during acute hospitalizations) and instead recommend offering careful assisted oral feeding for dysphagia in advanced dementia. Nutritional supplements and appetite stimulants have also not improved clinical outcomes.\n**C. מונעת התפתחות דלקת ריאות מאספירציה.** Studies in advanced dementia show that feeding tubes do not prevent aspiration pneumonia because bypassing the mouth does not stop aspiration of oral secretions or refluxed gastric contents.\n**D. משפרת איכות חיים ותוחלת חיים.** Studies show that feeding tubes in advanced dementia improve neither survival nor quality of life, nor do they improve nutritional markers such as weight or serum albumin.\n\nTrap: That a tube prevents aspiration pneumonia tempts because dysphagia drives the risk, but feeding tubes in advanced dementia do not prevent it.\n\nReference · Hazzard 8e, p. 1048.",
+    "explanation": "**In advanced dementia, feeding tubes are associated with new pressure ulcers and with restraint use, without longer survival or protection from aspiration pneumonia.**\n\n**A. מגבירה את הסיכון להתפתחות פצעי לחץ.** Feeding-tube use in advanced dementia is associated with new pressure ulcers and greater use of pharmacologic and physical restraints, and does not improve pressure-ulcer healing.\n**B. עדיפה על האכלה פומית.** Expert initiatives recommend against percutaneous feeding tubes and instead recommend offering careful assisted oral feeding for dysphagia in advanced dementia.\n**C. מונעת התפתחות דלקת ריאות מאספירציה.** Feeding tubes do not prevent aspiration pneumonia because bypassing the mouth does not stop aspiration of oral secretions or refluxed gastric contents.\n**D. משפרת איכות חיים ותוחלת חיים.** Feeding tubes in advanced dementia improve neither survival nor quality of life, nor do they improve nutritional markers such as weight or serum albumin.\n\nTrap: That a tube prevents aspiration pneumonia tempts because dysphagia drives the risk, but feeding tubes in advanced dementia do not prevent it.\n\nReference · Hazzard 8e, p. 1048.",
     "ref": "Hazzard 8e · p. 1048",
     "images": [],
     "topic": 28,
@@ -239326,27 +239326,27 @@
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". עדיפה על האכלה פומית.** Expert initiatives recommend against percutaneous feeding tubes (most often placed during acute hospitalizations) and instead recommend offering careful assisted oral feeding for dysphagia in advanced dementia. Nutritional supplements and appetite stimulants have also not improved clinical outcomes."
+          "body": ". עדיפה על האכלה פומית.** Expert initiatives recommend against percutaneous feeding tubes and instead recommend offering careful assisted oral feeding for dysphagia in advanced dementia."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". מונעת התפתחות דלקת ריאות מאספירציה.** Studies in advanced dementia show that feeding tubes do not prevent aspiration pneumonia because bypassing the mouth does not stop aspiration of oral secretions or refluxed gastric contents."
+          "body": ". מונעת התפתחות דלקת ריאות מאספירציה.** Feeding tubes do not prevent aspiration pneumonia because bypassing the mouth does not stop aspiration of oral secretions or refluxed gastric contents."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". משפרת איכות חיים ותוחלת חיים.** Studies show that feeding tubes in advanced dementia improve neither survival nor quality of life, nor do they improve nutritional markers such as weight or serum albumin."
+          "body": ". משפרת איכות חיים ותוחלת חיים.** Feeding tubes in advanced dementia improve neither survival nor quality of life, nor do they improve nutritional markers such as weight or serum albumin."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**In advanced dementia, feeding tubes are associated with new pressure ulcers and with restraint use, without longer survival or protection from aspiration pneumonia.** Careful assisted oral feeding is recommended instead.\n"
+        "text": "**In advanced dementia, feeding tubes are associated with new pressure ulcers and with restraint use, without longer survival or protection from aspiration pneumonia.**\n"
       },
       {
         "options": [
@@ -252796,7 +252796,7 @@
       0
     ],
     "t": "Hazzard",
-    "explanation": "**Hypoactive delirium is more common than hyperactive delirium in the emergency department but is identified far less often, and clinician judgment alone is inadequate, so a brief tool such as the 4AT is used.**\n\n**A. A brief delirium tool and a search for the precipitant.** Brief validated emergency department tools such as the 4AT, brief Confusion Assessment Method, or Richmond Agitation Sedation Scale detect acute inattention accurately while prompting a search for the precipitating urinary infection.\n**B. Trusting the nurse's judgment that she is mentally normal.** Emergency nurse or physician clinical judgment alone is inadequate to identify delirium accurately, and missed delirium is associated with prolonged hospital stay, cognitive and functional decline, and post-hospital depression.\n**C. Screening agitated patients first, since they are commoner.** Between 6% and 38% of emergency department adults over age 65 have or develop delirium, and hypoactive delirium is more common than hyperactive delirium even though clinicians detect it far less frequently.\n**D. Early drug treatment, which shortens delirium.** Whether pharmacologic or nonpharmacologic drugs shorten delirium duration or severity in the emergency department remains unproven, making diagnosis and treatment of the underlying precipitant the priority.\n\nTrap: Trusting the triage judgment is tempting, but clinician judgment alone misses hypoactive delirium.\n\nReference · Hazzard 8e, ch. 15, pp. 209, 212, Figure 15-2.",
+    "explanation": "**Hypoactive delirium is more common than hyperactive delirium in the emergency department but is identified far less often, and clinician judgment alone is inadequate, so a brief tool such as the 4AT is used.**\n\n**A. A brief delirium tool and a search for the precipitant.** Brief validated emergency department tools such as the 4AT, brief Confusion Assessment Method, or Richmond Agitation Sedation Scale detect acute inattention accurately while prompting a search for the precipitating urinary infection.\n**B. Trusting the nurse's judgment that she is mentally normal.** Emergency nurse or physician clinical judgment alone is inadequate to identify delirium accurately, and missed delirium is associated with prolonged hospital stay, cognitive and functional decline, and post-hospital depression.\n**C. Screening agitated patients first, since they are commoner.** Hypoactive delirium is more common than hyperactive delirium even though clinicians detect it far less frequently.\n**D. Early drug treatment, which shortens delirium.** Whether pharmacologic or nonpharmacologic drugs shorten delirium duration or severity in the emergency department remains unproven, making diagnosis and treatment of the underlying precipitant the priority.\n\nTrap: Trusting the triage judgment is tempting, but clinician judgment alone misses hypoactive delirium.\n\nReference · Hazzard 8e, ch. 15, pp. 209, 212, Figure 15-2.",
     "ref": "Hazzard 8e, ch. 15, pp. 209, 212, Figure 15-2",
     "images": [],
     "topic": 39,
@@ -252833,7 +252833,7 @@
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Screening agitated patients first, since they are commoner.** Between 6% and 38% of emergency department adults over age 65 have or develop delirium, and hypoactive delirium is more common than hyperactive delirium even though clinicians detect it far less frequently."
+          "body": ". Screening agitated patients first, since they are commoner.** Hypoactive delirium is more common than hyperactive delirium even though clinicians detect it far less frequently."
         }
       ],
       [
@@ -271386,7 +271386,7 @@
     "suppliedArticle": false,
     "explanationIncomplete": false,
     "images": [],
-    "explanation": "**Hospital admission with cirrhosis and ascites warrants prompt diagnostic paracentesis. If spontaneous bacterial peritonitis is suspected, ceftriaxone is an option for community-acquired infection.** An ascitic neutrophil count of at least 250 cells per microliter supports treatment.\n\n**A. אם אין רגישות בבדיקת בטן הסיכון ל- SBP נמוך מאד ויש צורך במעקב בלבד.** Abdominal tenderness is found in only 40% of patients with spontaneous bacterial peritonitis and rebound tenderness is uncommon, so absence of tenderness never excludes infection.\n**B. אם אין חום ומדדי דלקת סיסטמי, מומלץ לטפל תסמינית במיימת ללא ניקור אבחנתי.** Patients with spontaneous bacterial peritonitis may lack fever and present only with nausea, vomiting, or new or worsening hepatic encephalopathy. In hospitalized patients with ascites, diagnostic paracentesis within 12 hours of admission reduces mortality by enabling early detection.\n**C. לאחר ניקור להתחיל ROCEPHIN בשל טרנסלוקציה של חיידקים מהמעי לפריטונאום.** Spontaneous bacterial peritonitis results from enteric bacteria (Escherichia coli, Klebsiella, streptococci, and enterococci) translocating across an edematous bowel wall. After diagnostic paracentesis, traditional treatment is a third-generation cephalosporin such as intravenous cefotaxime 2 g every 12 hours (or ceftriaxone).\n**D. לאחר ניקור להתחיל TAZOCIN בשל שיעור עמידויות גבוה של החיידקים.** Broader antipseudomonal coverage such as piperacillin-tazobactam is reserved for nosocomial or health care-acquired infection caused by multidrug-resistant bacteria, which her community admission lacks.\n\nTrap: Broader coverage may seem safer, but the choice depends on illness severity, exposure history and local resistance. Ascites alone does not establish infection.\n\nReference · Harrison 22e, Ch. 53, p. 329. American Association for the Study of Liver Diseases, Paracentesis on Admission for Cirrhosis with Ascites, 2025.",
+    "explanation": "**Hospital admission with cirrhosis and ascites warrants prompt diagnostic paracentesis. If spontaneous bacterial peritonitis is suspected, ceftriaxone is an option for community-acquired infection.**\n\n**A. אם אין רגישות בבדיקת בטן הסיכון ל- SBP נמוך מאד ויש צורך במעקב בלבד.** Abdominal tenderness is found in only 40% of patients with spontaneous bacterial peritonitis and rebound tenderness is uncommon, so absence of tenderness never excludes infection.\n**B. אם אין חום ומדדי דלקת סיסטמי, מומלץ לטפל תסמינית במיימת ללא ניקור אבחנתי.** Patients with spontaneous bacterial peritonitis may lack fever and present only with nausea, vomiting, or new or worsening hepatic encephalopathy. In hospitalized patients with ascites, diagnostic paracentesis within 12 hours of admission reduces mortality by enabling early detection.\n**C. לאחר ניקור להתחיל ROCEPHIN בשל טרנסלוקציה של חיידקים מהמעי לפריטונאום.** Spontaneous bacterial peritonitis results from enteric bacteria (Escherichia coli, Klebsiella, streptococci, and enterococci) translocating across an edematous bowel wall. After diagnostic paracentesis, traditional treatment is a third-generation cephalosporin such as intravenous cefotaxime 2 g every 12 hours (or ceftriaxone).\n**D. לאחר ניקור להתחיל TAZOCIN בשל שיעור עמידויות גבוה של החיידקים.** Broader antipseudomonal coverage such as piperacillin-tazobactam is reserved for nosocomial or health care-acquired infection caused by multidrug-resistant bacteria, which her community admission lacks.\n\nTrap: Broader coverage may seem safer, but the choice depends on illness severity, exposure history and local resistance. Ascites alone does not establish infection.\n\nReference · Harrison 22e, Ch. 53, p. 329. American Association for the Study of Liver Diseases, Paracentesis on Admission for Cirrhosis with Ascites, 2025.",
     "optionRationales": [
       [
         {
@@ -271419,7 +271419,7 @@
     ],
     "explanationParts": [
       {
-        "text": "**Hospital admission with cirrhosis and ascites warrants prompt diagnostic paracentesis. If spontaneous bacterial peritonitis is suspected, ceftriaxone is an option for community-acquired infection.** An ascitic neutrophil count of at least 250 cells per microliter supports treatment.\n"
+        "text": "**Hospital admission with cirrhosis and ascites warrants prompt diagnostic paracentesis. If spontaneous bacterial peritonitis is suspected, ceftriaxone is an option for community-acquired infection.**\n"
       },
       {
         "options": [
@@ -280643,7 +280643,7 @@
     "suppliedArticle": false,
     "explanationIncomplete": false,
     "images": [],
-    "explanation": "**In gout the fingers, wrists and elbows are involved more often in older patients and in advanced disease.** Early attacks usually affect one joint, most often the base of the big toe, and several joints can become involved later.\n\n**A. מרבית הנשים עם Gout הן פרמנופאוזליות.** Women account for only 5% to 20% of gout cases and most are postmenopausal and elderly—commonly with hypertension, osteoarthritis, mild renal insufficiency, and diuretic therapy—whereas premenopausal gout is rare.\n**B. מפרק ה-MTP של הבוהן הראשונה מעורב בכמעט שליש מהמקרים.** The first metatarsophalangeal joint is affected in 70% to 90% of gout cases (podagra), followed by tarsal joints, ankles, and knees, rather than roughly one-third.\n**C. אצבעות הידיים, שורש כף היד והמרפק מעורבים יותר בזקנים.** Although early attacks usually affect one lower-extremity joint, finger, wrist, and elbow involvement occurs more frequently in older patients and advanced disease and should not be attributed reflexively to osteoarthritis.\n**D. ההתקפים מתחילים בשכיחות שווה לאורך שעות היממה.** Gout flares characteristically begin at night or in the early morning rather than evenly across the day. Typical flares tend to subside spontaneously within 1 to 2 weeks, followed by symptom-free intercritical intervals.\n\nTrap: One third sounds plausible for the big toe in older patients, whose gout is less typical, but the first metatarsophalangeal joint is affected in 70 to 90% of cases.\n\nReference · Harrison 22e, Ch. 384, p. 2958.",
+    "explanation": "**In gout the fingers, wrists and elbows are involved more often in older patients and in advanced disease.**\n\n**A. מרבית הנשים עם Gout הן פרמנופאוזליות.** Women account for only 5% to 20% of gout cases and most are postmenopausal and elderly—commonly with hypertension, osteoarthritis, mild renal insufficiency, and diuretic therapy—whereas premenopausal gout is rare.\n**B. מפרק ה-MTP של הבוהן הראשונה מעורב בכמעט שליש מהמקרים.** The first metatarsophalangeal joint is affected in 70% to 90% of gout cases (podagra), rather than roughly one-third.\n**C. אצבעות הידיים, שורש כף היד והמרפק מעורבים יותר בזקנים.** Although early attacks usually affect one lower-extremity joint, finger, wrist, and elbow involvement occurs more frequently in older patients and advanced disease and should not be attributed reflexively to osteoarthritis.\n**D. ההתקפים מתחילים בשכיחות שווה לאורך שעות היממה.** Gout flares characteristically begin at night or in the early morning rather than evenly across the day.\n\nTrap: One third sounds plausible for the big toe in older patients, whose gout is less typical, but the first metatarsophalangeal joint is affected in 70 to 90% of cases.\n\nReference · Harrison 22e, Ch. 384, p. 2958.",
     "optionRationales": [
       [
         {
@@ -280656,7 +280656,7 @@
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". מפרק ה-MTP של הבוהן הראשונה מעורב בכמעט שליש מהמקרים.** The first metatarsophalangeal joint is affected in 70% to 90% of gout cases (podagra), followed by tarsal joints, ankles, and knees, rather than roughly one-third."
+          "body": ". מפרק ה-MTP של הבוהן הראשונה מעורב בכמעט שליש מהמקרים.** The first metatarsophalangeal joint is affected in 70% to 90% of gout cases (podagra), rather than roughly one-third."
         }
       ],
       [
@@ -280670,13 +280670,13 @@
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". ההתקפים מתחילים בשכיחות שווה לאורך שעות היממה.** Gout flares characteristically begin at night or in the early morning rather than evenly across the day. Typical flares tend to subside spontaneously within 1 to 2 weeks, followed by symptom-free intercritical intervals."
+          "body": ". ההתקפים מתחילים בשכיחות שווה לאורך שעות היממה.** Gout flares characteristically begin at night or in the early morning rather than evenly across the day."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**In gout the fingers, wrists and elbows are involved more often in older patients and in advanced disease.** Early attacks usually affect one joint, most often the base of the big toe, and several joints can become involved later.\n"
+        "text": "**In gout the fingers, wrists and elbows are involved more often in older patients and in advanced disease.**\n"
       },
       {
         "options": [
@@ -290880,7 +290880,7 @@
     "suppliedArticle": false,
     "explanationIncomplete": false,
     "images": [],
-    "explanation": "**Sudden chest pain radiating to the back with a pulse deficit typifies acute aortic syndrome.** Intimal disruption extends along the aorta, compromising branch perfusion and requiring urgent CT angiography. Matching pain onset, duration, radiation, and pulse findings separates aortic emergencies from ischemic and esophageal pain.\n\n**A. כאב חד צדדי, מתגבר באופן הדרגתי, מלווה בעליית לחץ דם - Pulmonary embolism.** Pulmonary embolism causes sudden-onset pleuritic chest pain accompanied by dyspnea, tachypnea, tachycardia, and hypotension rather than gradual unilateral pain with hypertension.\n**B. נמשך כ- 2 דקות, אופי עוויתי - Esophageal reflux.** Gastroesophageal reflux causes burning substernal or epigastric discomfort lasting 10 to 60 minutes, worsened by lying down after meals and relieved by antacids, rather than a brief 2-minute spasmodic pain.\n**C. מופיע במאמץ או חשיפה לקור, נמשך כ- 30 דקות - Stable angina.** Stable angina is provoked by exertion, cold, or stress and typically resolves within 2 to 10 minutes with rest or nitroglycerin, whereas pain lasting more than 30 minutes suggests myocardial infarction.\n**D. כאב פתאומי, מקרין לגב, ירידה בדופק פריפרי - Acute aortic syndrome.** Acute aortic syndrome classically produces sudden-onset, unrelenting tearing, ripping, or knifelike anterior chest pain radiating to the back between the shoulder blades, often with hypertension, aortic insufficiency murmur, or reduced peripheral pulses.\n\nTrap: Exertion or cold fits stable angina, but stable angina resolves within 10 minutes; a 30-minute episode does not match it.\n\nReference · Harrison 22e, ch. 15, p. 103, Table 15-1. Isselbacher et al. Circulation 2022.",
+    "explanation": "**Sudden chest pain radiating to the back with a pulse deficit typifies acute aortic syndrome.**\n\n**A. כאב חד צדדי, מתגבר באופן הדרגתי, מלווה בעליית לחץ דם - Pulmonary embolism.** Pulmonary embolism causes sudden-onset pleuritic chest pain accompanied by dyspnea, tachypnea, tachycardia, and hypotension rather than gradual unilateral pain with hypertension.\n**B. נמשך כ- 2 דקות, אופי עוויתי - Esophageal reflux.** Gastroesophageal reflux causes burning substernal or epigastric discomfort lasting 10 to 60 minutes, worsened by lying down after meals and relieved by antacids, rather than a brief 2-minute spasmodic pain.\n**C. מופיע במאמץ או חשיפה לקור, נמשך כ- 30 דקות - Stable angina.** Stable angina is provoked by exertion, cold, or stress and typically resolves within 2 to 10 minutes with rest or nitroglycerin, whereas pain lasting more than 30 minutes suggests myocardial infarction.\n**D. כאב פתאומי, מקרין לגב, ירידה בדופק פריפרי - Acute aortic syndrome.** Acute aortic syndrome classically produces sudden-onset, unrelenting tearing, ripping, or knifelike anterior chest pain radiating to the back between the shoulder blades, often with hypertension, aortic insufficiency murmur, or reduced peripheral pulses.\n\nTrap: Exertion or cold fits stable angina, but stable angina resolves within 10 minutes; a 30-minute episode does not match it.\n\nReference · Harrison 22e, ch. 15, p. 103, Table 15-1. Isselbacher et al. Circulation 2022.",
     "optionRationales": [
       [
         {
@@ -290913,7 +290913,7 @@
     ],
     "explanationParts": [
       {
-        "text": "**Sudden chest pain radiating to the back with a pulse deficit typifies acute aortic syndrome.** Intimal disruption extends along the aorta, compromising branch perfusion and requiring urgent CT angiography. Matching pain onset, duration, radiation, and pulse findings separates aortic emergencies from ischemic and esophageal pain.\n"
+        "text": "**Sudden chest pain radiating to the back with a pulse deficit typifies acute aortic syndrome.**\n"
       },
       {
         "options": [
@@ -290936,10 +290936,7 @@
         ]
       },
       {
-        "text": "\nTrap: Exertion or cold fits stable angina, but stable angina resolves within 10 minutes; a 30-minute episode does not match it."
-      },
-      {
-        "text": "\nReference · Harrison 22e, ch. 15, p. 103, Table 15-1. Isselbacher et al. Circulation 2022."
+        "text": "\nTrap: Exertion or cold fits stable angina, but stable angina resolves within 10 minutes; a 30-minute episode does not match it.\n\nReference · Harrison 22e, ch. 15, p. 103, Table 15-1. Isselbacher et al. Circulation 2022."
       }
     ]
   },
@@ -296996,7 +296993,7 @@
       2
     ],
     "t": "Hazzard",
-    "explanation": "**Total lung capacity stays relatively constant with aging, because reduced inward recoil raises it while a smaller, stiffer chest wall lowers it.**\n\n**A. Residual volume.** Loss of lung elastic recoil causes greater air trapping after maximal exhalation, increasing residual volume with aging rather than keeping it unchanged.\n**B. Resting lung volume.** Reduced inward elastic recoil makes aging lungs rest at a larger volume, raising functional residual capacity compared with age 30.\n**C. Total lung capacity.** Reduced inward elastic recoil tends to raise total lung capacity while a smaller, stiffer chest wall from vertebral height loss and rib calcification lowers it, leaving total lung capacity relatively constant.\n**D. Forced vital capacity.** Air trapping from lost elasticity and progressive diaphragmatic weakness reduce forced vital capacity with aging (while forced expiratory volume in 1 second drops even more).\n\nTrap: Residual volume is tempting as a stable measure, but air trapping raises it.\n\nReference · Hazzard 8e, ch. 80, p. 1231.",
+    "explanation": "**Total lung capacity stays relatively constant with aging, because reduced inward recoil raises it while a smaller, stiffer chest wall lowers it.**\n\n**A. Residual volume.** Loss of lung elastic recoil causes greater air trapping after maximal exhalation, increasing residual volume with aging rather than keeping it unchanged.\n**B. Resting lung volume.** Reduced inward elastic recoil makes aging lungs rest at a larger volume, raising functional residual capacity compared with age 30.\n**C. Total lung capacity.** Reduced inward elastic recoil tends to raise total lung capacity while a smaller, stiffer chest wall from vertebral height loss and rib calcification lowers it, leaving total lung capacity relatively constant.\n**D. Forced vital capacity.** Air trapping from lost elasticity and progressive diaphragmatic weakness reduce forced vital capacity with aging.\n\nTrap: Residual volume is tempting as a stable measure, but air trapping raises it.\n\nReference · Hazzard 8e, ch. 80, p. 1231.",
     "ref": "Hazzard 8e, ch. 80, p. 1231",
     "images": [],
     "topic": 21,
@@ -297039,7 +297036,7 @@
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Forced vital capacity.** Air trapping from lost elasticity and progressive diaphragmatic weakness reduce forced vital capacity with aging (while forced expiratory volume in 1 second drops even more)."
+          "body": ". Forced vital capacity.** Air trapping from lost elasticity and progressive diaphragmatic weakness reduce forced vital capacity with aging."
         }
       ]
     ],
@@ -388839,7 +388836,7 @@
     "source": "harrison-rq",
     "sourceLine": "Harrison 22e review question · Harrison ch. 343, Nutrient Requirements and Dietary Assessment",
     "ref": "Harrison 22e review question · Harrison ch. 343, Nutrient Requirements and Dietary Assessment",
-    "explanation": "**Carbohydrate provides about 4 kilocalories per gram and has an adult reference range of 45% to 65% of total energy.** The recommended share differs from the energy density of a food.\n\n**A. 7 kcal/g and 10% to 35%.** Alcohol provides energy (about 7 kilocalories per gram) but is not a nutrient, so no recommended macronutrient distribution range exists for it; 10% to 35% of calories is the range for protein.\n**B. 4 kcal/g and 45% to 65%.** The acceptable macronutrient distribution range for carbohydrate is 45% to 65% of calories, supplying 4 kilocalories per gram. The brain alone requires about 100 g of glucose per day for fuel.\n**C. 9 kcal/g and 20% to 35%.** Fat has an acceptable macronutrient distribution range of 20% to 35% of calories and supplies 9 kilocalories per gram. Saturated fat and trans fat should each be limited below 10% of calories.\n**D. 4 kcal/g and 10% to 35%.** Protein supplies 4 kilocalories per gram with a 10% to 35% of calories distribution range and an adult recommended dietary allowance of about 0.8 g per kilogram of desirable body mass per day.\n\nTrap: The 9 kcal/g and 20% to 35% pair describes fat. Energy per gram and the share of total dietary energy answer different questions.\n\nReference · Harrison 22e, Ch. 343, pp. 2598–2599. Health Canada, Dietary Reference Intakes, Acceptable Macronutrient Distribution Ranges for adults.",
+    "explanation": "**Carbohydrate provides about 4 kilocalories per gram and has an adult reference range of 45% to 65% of total energy.**\n\n**A. 7 kcal/g and 10% to 35%.** Alcohol provides energy (about 7 kilocalories per gram) but is not a nutrient, so no recommended macronutrient distribution range exists for it; 10% to 35% of calories is the range for protein.\n**B. 4 kcal/g and 45% to 65%.** The acceptable macronutrient distribution range for carbohydrate is 45% to 65% of calories, supplying 4 kilocalories per gram.\n**C. 9 kcal/g and 20% to 35%.** Fat has an acceptable macronutrient distribution range of 20% to 35% of calories and supplies 9 kilocalories per gram.\n**D. 4 kcal/g and 10% to 35%.** Protein supplies 4 kilocalories per gram with a 10% to 35% of calories distribution range.\n\nTrap: The 9 kcal/g and 20% to 35% pair describes fat. Energy per gram and the share of total dietary energy answer different questions.\n\nReference · Harrison 22e, Ch. 343, pp. 2598–2599. Health Canada, Dietary Reference Intakes, Acceptable Macronutrient Distribution Ranges for adults.",
     "images": [],
     "topic": 9,
     "law": false,
@@ -388863,27 +388860,27 @@
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". 4 kcal/g and 45% to 65%.** The acceptable macronutrient distribution range for carbohydrate is 45% to 65% of calories, supplying 4 kilocalories per gram. The brain alone requires about 100 g of glucose per day for fuel."
+          "body": ". 4 kcal/g and 45% to 65%.** The acceptable macronutrient distribution range for carbohydrate is 45% to 65% of calories, supplying 4 kilocalories per gram."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". 9 kcal/g and 20% to 35%.** Fat has an acceptable macronutrient distribution range of 20% to 35% of calories and supplies 9 kilocalories per gram. Saturated fat and trans fat should each be limited below 10% of calories."
+          "body": ". 9 kcal/g and 20% to 35%.** Fat has an acceptable macronutrient distribution range of 20% to 35% of calories and supplies 9 kilocalories per gram."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". 4 kcal/g and 10% to 35%.** Protein supplies 4 kilocalories per gram with a 10% to 35% of calories distribution range and an adult recommended dietary allowance of about 0.8 g per kilogram of desirable body mass per day."
+          "body": ". 4 kcal/g and 10% to 35%.** Protein supplies 4 kilocalories per gram with a 10% to 35% of calories distribution range."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Carbohydrate provides about 4 kilocalories per gram and has an adult reference range of 45% to 65% of total energy.** The recommended share differs from the energy density of a food.\n"
+        "text": "**Carbohydrate provides about 4 kilocalories per gram and has an adult reference range of 45% to 65% of total energy.**\n"
       },
       {
         "options": [
@@ -472823,7 +472820,7 @@
       2
     ],
     "t": "Hazzard",
-    "explanation": "**A surgical risk calculator enhanced with six geriatric predictors (living situation, fall history, mobility aid use, cognitive impairment, surrogate-signed consent and palliative care on admission) estimates four geriatric outcomes: pressure ulcer, delirium, new mobility aid use and functional decline.** The standard calculator estimates 12 outcomes at 30 days from 21 preoperative predictors.\n\n**A. Risk of pneumonia, wound dehiscence or venous thrombosis.** Standard surgical risk calculators estimate 12 traditional 30-day outcomes (such as pneumonia, dehiscence, or thrombosis) from 21 preoperative predictors, which do not indicate whether she will stay independent.\n**B. Expected length of stay and risk of readmission.** Length of hospital stay and 30-day readmission are traditional surgical quality measures that many older surgical patients value less than preserving functional independence.\n**C. Risk of new mobility aid use and of functional decline.** Adding 6 geriatric risk factors predicts 4 postoperative geriatric outcomes—pressure ulcer, delirium, new mobility aid use, and functional decline—directly addressing her priority of remaining independent.\n**D. Risk of death or a major cardiac event within 30 days.** Thirty-day mortality and cardiac events capture quantity of life, whereas many older surgical patients value maintaining functional independence and quality of life as much as or more than survival.\n\nTrap: Expected length of stay and readmission tempt as standard outcome measures, but they are traditional measures; the geriatric outcomes that bear on independence are new mobility aid use and functional decline.\n\nReference · Hazzard 8e, pp. 399, 403.",
+    "explanation": "**A surgical risk calculator enhanced with six geriatric predictors (living situation, fall history, mobility aid use, cognitive impairment, surrogate-signed consent and palliative care on admission) estimates four geriatric outcomes: pressure ulcer, delirium, new mobility aid use and functional decline.**\n\n**A. Risk of pneumonia, wound dehiscence or venous thrombosis.** Standard surgical risk calculators estimate 12 traditional 30-day outcomes (such as pneumonia, dehiscence, or thrombosis) from 21 preoperative predictors, which do not indicate whether she will stay independent.\n**B. Expected length of stay and risk of readmission.** Length of hospital stay and 30-day readmission are traditional surgical quality measures that many older surgical patients value less than preserving functional independence.\n**C. Risk of new mobility aid use and of functional decline.** Adding 6 geriatric risk factors predicts 4 postoperative geriatric outcomes—pressure ulcer, delirium, new mobility aid use, and functional decline—directly addressing her priority of remaining independent.\n**D. Risk of death or a major cardiac event within 30 days.** Thirty-day mortality and cardiac events capture quantity of life, whereas many older surgical patients value maintaining functional independence and quality of life as much as or more than survival.\n\nTrap: Expected length of stay and readmission tempt as standard outcome measures, but they are traditional measures; the geriatric outcomes that bear on independence are new mobility aid use and functional decline.\n\nReference · Hazzard 8e, pp. 399, 403.",
     "ref": "Hazzard 8e, pp. 399, 403",
     "images": [],
     "topic": 38,
@@ -472871,7 +472868,7 @@
     ],
     "explanationParts": [
       {
-        "text": "**A surgical risk calculator enhanced with six geriatric predictors (living situation, fall history, mobility aid use, cognitive impairment, surrogate-signed consent and palliative care on admission) estimates four geriatric outcomes: pressure ulcer, delirium, new mobility aid use and functional decline.** The standard calculator estimates 12 outcomes at 30 days from 21 preoperative predictors.\n"
+        "text": "**A surgical risk calculator enhanced with six geriatric predictors (living situation, fall history, mobility aid use, cognitive impairment, surrogate-signed consent and palliative care on admission) estimates four geriatric outcomes: pressure ulcer, delirium, new mobility aid use and functional decline.**\n"
       },
       {
         "options": [
