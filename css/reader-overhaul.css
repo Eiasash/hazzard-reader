@@ -22,7 +22,6 @@
 #copy .open-table {min-block-size:44px;min-height:44px;padding:3px 4px;margin:0 0 2px auto;border:0;background:transparent;color:var(--accent);font:600 var(--type-label)/1.35 var(--ui);text-decoration:none}
 #copy figure:has(.continuous-caption) {padding:0;margin:1em 0;border:0;background:transparent}
 #imageZoom .zoom-bar {display:flex;gap:6px;justify-content:flex-end;align-items:center}
-#imageZoom .zoom-bar button,#tableViewer header button {flex:0 0 auto;min-width:44px;min-height:44px;font:600 var(--type-label)/1.15 var(--ui)}
 #tableViewer .table-scroll {max-inline-size:100%}
 #copy img:focus-visible {outline-offset:1px}
 #reader .chapter-nav.endcap {grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin-block:1.5em .6em}
@@ -116,7 +115,6 @@ body.finding.keyboard-open #reader {padding-top:104px}
 .exam-count-list .asked-sitting {display:grid;grid-template-columns:minmax(0,8.5em) minmax(0,1fr);align-items:center;gap:8px;padding:3px 0;border-block-start:1px solid var(--rule)}
 .exam-count-list .asked-sitting>strong {font:600 var(--type-label)/1.3 var(--ui);color:var(--ink)}
 .exam-count-list .asked-question-links {display:flex;flex-wrap:wrap;gap:0 5px}
-#chapterRows .asked-question-links a,.exam-count-list .asked-question-links a,.asked-question-links a {display:inline-flex;align-items:center;justify-content:center;min-height:44px;min-block-size:44px;min-width:44px;min-inline-size:44px;margin:0;padding:2px 4px;border:0;border-radius:0;background:transparent;color:var(--accent);font:600 var(--type-label)/1.2 var(--ui);text-decoration:none}
 #copy.drug-index .drug-entry {border:0;border-bottom:1px solid var(--rule);background:transparent;padding:.45em 0}
 #copy.drug-index .drug-entry>summary {display:flex;flex-direction:column;align-items:flex-start;gap:3px;font-size:var(--type-body);min-height:44px}
 /* Personal notes and Settings remain genuine reader data and controls. */
@@ -166,7 +164,6 @@ body #panel[open][data-primary=true] > [data-pane=notebook]:not([hidden]) {paddi
 #copy figure:has(.book-art-crop)>figcaption[data-image-label-only]:not(:has([data-mark-key])) {display:none}
 #imageZoom,#imageZoom::backdrop {background:var(--surface);color:var(--ink)}
 #imageZoom .zoom-bar {background:var(--surface);border-bottom:1px solid var(--rule)}
-#imageZoom .zoom-bar button {background:var(--surface);color:var(--accent);border-color:var(--control)}
 @media(max-width:700px){
  #copy .table-wrap {max-inline-size:100%;inline-size:100%}
  #copy .table-wrap>table {table-layout:auto;inline-size:100%;max-inline-size:none}
@@ -204,10 +201,6 @@ html:not([data-keyboard-navigation]) :is(#bookmark,.practice-due):focus {outline
 #copy .chapter-exam-membership>ul{margin:2px 0 8px;padding-inline-start:1.25em}
 #copy.study-page>details.study-group:has(+h2),#copy.study-page>details.study-group:has(+h3),#copy.study-page>details.chapter-exam-membership:has(+h2),#copy.study-page>details.chapter-exam-membership:has(+h3){border-block-end:0;margin-block-end:0}
 #copy details.study-group+h2,#copy details.study-group+h3,#copy details.chapter-exam-membership+h2,#copy details.chapter-exam-membership+h3{margin-block-start:.6em}
-.chapter-nav .reading-toggle[aria-pressed="true"] {
-  border-color:var(--accent);background:var(--accent-soft);color:var(--accent);font-weight:600;
-}
-
 /* Notebook follows reading order, with a single list of chapters and sources. */
 #panel #notebookChapterList .nb-chapter {margin:0;padding:0;border:0;border-block-end:1px solid var(--rule);border-radius:0;background:transparent;box-shadow:none}
 #panel #notebookChapterList .nb-chapter-summary {display:grid;grid-template-columns:1fr auto;align-items:center;row-gap:1px;padding:9px 2px;list-style:none}

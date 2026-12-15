@@ -300,6 +300,7 @@ window.HazzardDrugs = (() => {
           const rows=HazzardMCQ.pick('menu',{rows:entry.questions,unansweredOnly:state.unansweredOnly});
           summary.textContent='Linked questions · '+rows.length;
           list.replaceChildren();
+          if(!rows.length)list.append(el('li',HazzardMCQ.noMatches));
           for(const q of rows){
             const row=el('li'),link=el('a',q.sitting&&q.number?HazzardEvidence.label(q):(q.label||'Practice question'));
             link.href=HazzardEvidence.questionURL(q.id);link.dataset.standaloneLink='';
