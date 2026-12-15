@@ -225,12 +225,7 @@ Inside hospitals, geriatricians usually staff **dedicated geriatrics wards** (<a
 | Outpatient: dementia / falls / incontinence | ~69% / ~55% / ~29% | Falls clinics include balance and mobility |
 | Outpatient: other specialized / none | ~28% / ~5% | Frailty, polypharmacy, oncogeriatrics, geropsychiatry, osteoporosis, preoperation, movement disorders, day hospitals |
 
-Syndrome-specific outpatient clinics concentrate expertise while primary care continues broader management. Their impact depends on returning **actionable care plans** to primary clinicians. Clear handoffs prevent fragmented care across four key domains:
-
-- Frailty
-- Cognition
-- Medications
-- Home support
+Syndrome-specific outpatient clinics concentrate expertise while primary care continues broader management. General geriatrics is the most common outpatient service, alongside dementia, falls/balance/mobility, incontinence, and other specialized clinics [p. 186].
 
 <p class="section-sources">Sources: <a href="?chapter=13#p186">Hazzard p. 186–188</a>, <a href="?chapter=13#book-figure-13-3">Figure 13-3</a>, <a href="?chapter=13#book-figure-13-4">Figure 13-4</a></p>
 

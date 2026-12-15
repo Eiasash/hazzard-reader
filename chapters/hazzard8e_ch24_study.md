@@ -343,7 +343,7 @@ no: Consider slower yoga (Iyengar, chair, or restorative) while avoiding inversi
 Refer medically complex patients for 1-on-1 yoga therapy and consider 8-week MBSR meditation as a safe adjunct (p. 340)
 ```
 
-<p class="section-sources">Sources: <a href="?chapter=24#p329">Hazzard p. 329, 337–340</a></p>
+<p class="section-sources">Sources: <a href="?chapter=24#p329">Hazzard p. 329, 337–340</a>; Harrison 22e, p. 3927 (mindfulness meditation pain mechanisms)</p>
 
 ## Manual therapies
 

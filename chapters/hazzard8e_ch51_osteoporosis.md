@@ -356,7 +356,7 @@ Romosozumab is a humanized monoclonal antibody to sclerostin and thereby antagon
 
 Romosozumab, due to its anabolic effect on bone and ease of administration (210 mg monthly SC), when compared to teriparatide (20 mcg daily SC), has the potential to be the preferred agent to treat osteoporosis and therefore decrease the risk of fractures. Its use is currently restricted to a maximum of 12 months due to concerns regarding increased risk of cardiovascular events as observed in one phase 3 clinical trial and the potential for oncogenesis due to previous known association of teriparatide with cancer in rodents. The subanalysis of the antifracture efficacy of romosozumab in old and very old adults is still awaited.
 
-> Current practice (not the book): the 12-dose limit reflects waning of the bone-forming effect; boxed warning for myocardial infarction, stroke and cardiovascular death, not started within a year of either — Evenity label, 2026; BHOF Clinician's Guide, 2022.
+> Current practice (not the book): the 12-dose limit reflects waning of the bone-forming effect; contraindicated in Europe (EMA Evenity SmPC) after any previous myocardial infarction or stroke, whereas the US FDA label carries a boxed warning for myocardial infarction, stroke, and cardiovascular death and bars starting within 1 year of either — EMA Evenity SmPC; Evenity US label, 2026; BHOF Clinician's Guide, 2022.
 
 ## Osteonecrosis Of The Jaw And Atypical Femoral Fractures
 

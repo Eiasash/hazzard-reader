@@ -142,7 +142,7 @@ Antihypertensive initiation appears to increase hip-fracture risk in the first *
 
 ### Depression and statins after age 75
 
-Treating depression differs because most antidepressants act within **6 to 8 weeks** and psychostimulants within days. Depression treatment remains worthwhile even when life expectancy is measured in months.
+Treating depression differs because most antidepressants act within **6 to 8 weeks** and psychostimulants within days. Rapid-onset psychostimulants can be helpful when time to response is critical, such as in rehabilitation or end-of-life care (Ham's).
 
 Randomized primary-prevention statin evidence after age 75 is sparse. The American College of Cardiology/American Heart Association (ACC/AHA) guideline recommends clinical risk assessment. Moderate-intensity statins are reasonable for low-density lipoprotein cholesterol (LDL-C) of **70 to 189 mg/dL** (1.8 to 4.9 mmol/L).
 
@@ -157,7 +157,7 @@ Stopping statins may be reasonable with frailty, multimorbidity, functional decl
 | Hypertension (standard vs. intensive) | 1–5 years (intensive: 1–3 years) | Hip fracture in first **45 days**, orthostatic hypotension, falls |
 | Statins (secondary vs. primary) | <3 months post-myocardial infarction; **2.5 years** primary | Myalgia, rhabdomyolysis, pill burden |
 | Intensive glycemic control | **8–15 years** | Immediate serious hypoglycemia |
-| Depression | **6–8 weeks** (stimulants: days) | Worthwhile even with months to live |
+| Depression | **6–8 weeks** (stimulants: days). | Psychostimulants act within days when rapid response is critical, such as rehabilitation or end-of-life care (Ham's) |
 
 <p class="section-sources">Sources: <a href="?chapter=11#p164">Hazzard pp. 164–165</a>, <a href="?chapter=11#book-table-11-2">Table 11-2</a>; <a href="?chapter=65#p1014">pp. 1014</a>, <a href="?chapter=74#p1141">1141</a>; Chen et al., JAMA Intern Med 2022 (time to benefit of intensive blood pressure lowering, age ≥60); Yourman et al. 2021 (statin time to benefit, 2.5 years); Ham's 8e ch. 22, p. 229 (psychostimulant onset)</p>
 
@@ -283,7 +283,7 @@ no: Deliver brief motivational intervention to build readiness to quit (p. 168)
 
 Drinking above the moderate level is common after age 65. Excess intake means more than **7 drinks weekly** or binge drinking. Brief counseling reduces heavy intake. Dependent drinkers need specialist referral and consideration of naltrexone.
 
-Obesity (BMI **30 kg/m²** or higher) impairs mobility, sleep, and joint pain. Overweight (BMI 25 to under 30) does not increase mortality at any age. After age 70, underweight (BMI under 19) carries higher mortality than severe obesity (BMI over 35). Weight cycling also risks lean-mass loss.
+Obesity (BMI **30 kg/m²** or higher) impairs mobility, sleep, and joint pain. Overweight (BMI 25 to under 30) does not increase mortality at any age. After age 70, underweight (BMI under 19) carries higher mortality than severe obesity (BMI over 35). Weight cycling contributes to higher mortality, whereas lean body mass declines with age alongside basal metabolic rate.
 
 Counseling obese older adults to lose weight improves mobility, function, osteoarthritis, and sleep apnea. It also helps gallbladder disease, nonalcoholic fatty liver disease, and breast, endometrial, or colon cancers. Ask directly about **nonprescribed drugs**, as occasional users rarely volunteer this history. Noninjection drug use contributes to gastroduodenal ulcers, chest pain, myocardial infarction, and death.
 
@@ -425,13 +425,13 @@ Prevention in this setting shifts toward **immediate comfort** and function, inc
 
 <details class="study-self-check" data-check-key="11s:9"><summary>Which vaccines are indicated broadly by age in older adults, and which is reserved for specific conditions like asplenia or complement deficiency?</summary>
 
-<strong>Broadly age-indicated: influenza, pneumococcal, zoster; reserved: meningococcal</strong>, which targets specific conditions or exposures like asplenia and complement deficiency rather than aging alone. (<a href="?chapter=11#p165">p. 165</a>)
+<strong>Broadly age-indicated: influenza, pneumococcal, and zoster</strong> [<a href="?chapter=11#p165">p. 165</a>]. Meningococcal vaccination (not covered in this Hazzard chapter) is reserved for specific conditions or exposures such as asplenia and complement deficiency (Harrison/ACIP).
 
 </details>
 
 <details class="study-self-check" data-check-key="11s:10"><summary>What pneumococcal interval does Hazzard Chapter 11 print, and what is the Td/Tdap schedule for adults older than 65?</summary>
 
-<strong>PCV13 then PPSV23 in 6–12 months (≥8 weeks); one Tdap replacing Td if unboosted after 19, then Td/Tdap every 10 years</strong> for ongoing immunity. (<a href="?chapter=11#p165">p. 165</a>)
+<strong>PCV13 then PPSV23 in 6–12 months</strong> [<a href="?chapter=11#p165">p. 165</a>]. A minimum 8-week interval appears in the pneumonia chapter [<a href="?chapter=105#p1690">p. 1690</a>]. Give one Tdap replacing Td if unboosted, then Td/Tdap every 10 years [<a href="?chapter=11#p165">p. 165</a>].
 
 </details>
 
@@ -542,7 +542,7 @@ Prevention in this setting shifts toward **immediate comfort** and function, inc
 
 | Topic | Hazzard | Ham's |
 | --- | --- | --- |
-| **Pneumococcal schedule (unvaccinated ≥65)** | Single **PCV13** followed by **PPSV23** in 6–12 months (minimum 8 weeks) | Single **PCV20** or **PCV21** (Capvaxive, approved 2024), or **PCV15** followed ≥1 year later by PPSV23, PCV20, or PCV21 |
+| **Pneumococcal schedule (unvaccinated ≥65)** | Single **PCV13** followed by **PPSV23** in 6–12 months. | Single **PCV20** or **PCV21** (see Fig. 16.1). **PCV21** (Capvaxive) was approved in 2024. Or **PCV15** followed ≥1 year later by **PPSV23** |
 | **COVID-19 and RSV vaccines** | Not covered in Chapter 11 | Recommends updated **COVID-19** vaccine (mRNA primary series 2 doses >8 weeks apart) and a single **RSV** vaccine dose (approved 2023; ~**3 years** protection) via shared decision-making |
 
 **Recommended immunizations for older adults (Table 16.1)**

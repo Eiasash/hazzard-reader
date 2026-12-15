@@ -12066,7 +12066,7 @@
     "id": "ch60-study-recall-2",
     "chapter": "60",
     "front": "Which brief informant tool quantifies NPS in clinic, how many domains does it cover, and what key history element separates dementia behaviors from delirium?",
-    "back": "NPI-Q (Neuropsychiatric Inventory-Questionnaire) covers 12 domains plus distress; time course separates years of gradual decline (dementia) from acute fluctuating hours–days (delirium). (p. 922)",
+    "back": "NPI-Q (Neuropsychiatric Inventory-Questionnaire) covers 12 domains plus distress [p. 922]. Time course separates insidious decline (dementia) from acute onset over hours or days with a fluctuating course (delirium) [pp. 920, 923].",
     "questionIds": [],
     "recallKeys": [
       "60s:recall-2"
@@ -12105,7 +12105,7 @@
     "id": "ch60-study-recall-5",
     "chapter": "60",
     "front": "How does depression often present atypically in dementia, and what hallucination feature best distinguishes dementia with Lewy bodies (DLB) from Alzheimer disease?",
-    "back": "Depression (up to 50%) causes agitation, irritability, and anxiety; well-formed visual hallucinations (people, animals, objects) distinguish DLB; use cholinesterase inhibitors, avoid dopamine-blocking antipsychotics. (p. 923)",
+    "back": "Depression (up to 50%) causes agitation, irritability, and anxiety [p. 923]. Well-formed visual hallucinations (people, animals, objects) distinguish DLB [pp. 923–924]. Try cholinesterase inhibitors [p. 984] and avoid dopamine-blocking antipsychotics in DLB [p. 889].",
     "questionIds": [],
     "recallKeys": [
       "60s:recall-5"
@@ -12170,7 +12170,7 @@
     "id": "ch60-study-recall-10",
     "chapter": "60",
     "front": "How does antipsychotic mortality behave over time and dose, and what did CATIE-AD show at 36 weeks?",
-    "back": "Mortality is highest soon after starting and dose-dependent (haloperidol > atypicals); 36-week CATIE-AD showed no functional gain and cognitive decline equaling 1 placebo year. (p. 927)",
+    "back": "Mortality is highest soon after starting and dose-dependent (haloperidol > atypicals) [p. 927]. Over 36-week CATIE-AD, atypical antipsychotics showed no functional gain and cognitive decline equaling 1 placebo year [p. 928].",
     "questionIds": [],
     "recallKeys": [
       "60s:recall-10"
@@ -12222,7 +12222,7 @@
     "id": "ch60-study-recall-14",
     "chapter": "60",
     "front": "What is the evidence for valproate, carbamazepine, cholinesterase inhibitors/memantine, and stimulants in dementia NPS?",
-    "back": "Valproate is ineffective; carbamazepine helped (n=51 RCT) but causes enzyme induction/marrow toxicity; ChEIs+memantine modestly curb chronic NPS; methylphenidate (6-/12-wk), not modafinil, helps apathy. (p. 930)",
+    "back": "Valproate is ineffective; carbamazepine helped (n=51 RCT) but causes enzyme induction/marrow toxicity [p. 930]. ChEIs plus memantine modestly curb chronic NPS, while methylphenidate (6- and 12-week trials), not modafinil, helps apathy [p. 931].",
     "questionIds": [],
     "recallKeys": [
       "60s:recall-14"
@@ -13445,7 +13445,7 @@
     "id": "ch52-study-recall-4",
     "chapter": "52",
     "front": "Which symptom pattern distinguishes inflammatory arthritis from OA, and which radiographic pair confirms knee OA?",
-    "back": "Stiffness >1 hour improving with activity; joint-space narrowing with osteophytes. Persistent swelling favors inflammation; OA worsens with activity (stiffness ≤30 min, medial tibiofemoral/patellofemoral). (p. 781)",
+    "back": "Stiffness >1 hour improving with activity; persistent swelling favors inflammation, whereas OA worsens with activity (stiffness ≤30 min) [p. 781]. Knee OA radiographs show medial tibiofemoral or patellofemoral narrowing with osteophytes [p. 782].",
     "questionIds": [],
     "recallKeys": [
       "52s:recall-4"
@@ -13471,14 +13471,14 @@
     "id": "ch52-study-recall-6",
     "chapter": "52",
     "front": "What synovial fluid white blood cell threshold separates OA from inflammatory or infectious arthritis, and which hand radiograph finding points away from OA?",
-    "back": "<2,000 WBC/mm³ (2.0×10⁹/L) for OA; >2 MCPs suggest non-OA arthritis, as counts >2,000 or crystals indicate inflammatory or infectious arthritis. (p. 783)",
+    "back": ">2 MCPs suggest non-OA arthritis [p. 782]. <2,000 WBC/mm³ favors OA, whereas counts >2,000 suggest inflammatory or infectious arthritis [p. 783]. Gout or pseudogout crystals indicate crystalline arthritis [p. 783].",
     "questionIds": [],
     "recallKeys": [
       "52s:recall-6"
     ],
     "fromRecall": true,
-    "anchor": "p783",
-    "page": 783
+    "anchor": "p782",
+    "page": 782
   },
   {
     "id": "ch52-study-recall-7",
@@ -13549,7 +13549,7 @@
     "id": "ch52-study-recall-12",
     "chapter": "52",
     "front": "Which joints are treated first-line with topical NSAIDs (and why not the hip), and what do PPIs or COX-2 selectivity protect against during oral NSAID therapy?",
-    "back": "Hand, knee, symptomatic foot (hip too deep); upper GI ulcers/bleeding only; PPIs/COX-2 still risk renal injury, hypertension, fluid retention, or cardiovascular events. (p. 787)",
+    "back": "Hand, knee, symptomatic foot (hip too deep) [p. 787]. PPIs or COX-2 inhibitors cut upper GI ulcers/bleeding only, while still risking nephrotoxicity and myocardial infarction or stroke [p. 788].",
     "questionIds": [],
     "recallKeys": [
       "52s:recall-12"
@@ -13562,7 +13562,7 @@
     "id": "ch52-study-recall-13",
     "chapter": "52",
     "front": "Below what eGFR should systemic NSAIDs be avoided, and what harms (and mechanism misprint) does Hazzard list for tramadol?",
-    "back": "eGFR <30 mL/min/1.73 m²; nausea, dizziness, somnolence, vomiting, dependence, mortality; μ-opioid agonist/SNRI (misprinted \"inhibitor\"), plus seizures/serotonin syndrome (less constipation, respiratory depression). (p. 788)",
+    "back": "eGFR <30 mL/min for systemic NSAIDs [p. 788]. Tramadol causes nausea, dizziness, somnolence, vomiting, dependence, and mortality (weak μ-opioid agonist/SNRI, misprinted \"inhibitor\"), with less constipation and respiratory depression [p. 788]. Seizures and serotonin syndrome cautions appear in later chapters [p. 1061].",
     "questionIds": [],
     "recallKeys": [
       "52s:recall-13"
@@ -13588,7 +13588,7 @@
     "id": "ch52-study-recall-15",
     "chapter": "52",
     "front": "What is the 10-year failure rate of high tibial osteotomy, and what are the preferred surgeries for first CMC, PIP, and DIP hand OA?",
-    "back": "~25% failure; 1st CMC trapeziectomy; PIP silicone arthroplasty (except 2nd PIP: arthrodesis); DIP arthrodesis; high tibial osteotomy treats unilateral varus medial knee OA. (p. 789)",
+    "back": "~25% 10-year failure; high tibial osteotomy treats unilateral varus medial knee OA [p. 789]. Preferred hand surgeries: first CMC trapeziectomy, PIP silicone arthroplasty (except second PIP: arthrodesis), and DIP arthrodesis [p. 790].",
     "questionIds": [],
     "recallKeys": [
       "52s:recall-15"
@@ -21227,14 +21227,14 @@
     "id": "ch80-study-4",
     "chapter": "80",
     "front": "What does a persistent senescence-associated secretory phenotype (SASP) do in the aging lung?",
-    "back": "Persistent SASP drives chronic inflammation and profibrotic processes from apoptosis-resistant senescent cells, unlike initial wound-healing immunosuppression. (p. 1229)",
+    "back": "Persistent SASP drives chronic inflammation and profibrotic processes from apoptosis-resistant senescent cells, unlike initial wound-healing immunosuppression [p. 1230].",
     "questionIds": [],
     "recallKeys": [
       "80s:4"
     ],
     "fromRecall": true,
-    "anchor": "p1229",
-    "page": 1229
+    "anchor": "p1230",
+    "page": 1230
   },
   {
     "id": "ch80-study-5",
@@ -21266,15 +21266,14 @@
     "id": "ch80-study-7",
     "chapter": "80",
     "front": "What happens to total lung capacity (TLC) with aging, and why?",
-    "back": "TLC remains relatively constant because weaker inward lung recoil offsets a stiffer, smaller chest wall (vertebral height loss and calcified rib joints). (Chapter 81, pp. 1237–1238)",
+    "back": "TLC remains relatively constant because weaker inward lung recoil offsets a stiffer, smaller chest wall (vertebral height loss and calcified rib joints) [p. 1231].",
     "questionIds": [],
     "recallKeys": [
       "80s:7"
     ],
     "fromRecall": true,
-    "anchor": "p1237",
-    "page": 1237,
-    "readChapter": "81"
+    "anchor": "p1231",
+    "page": 1231
   },
   {
     "id": "ch80-study-8",
@@ -21319,7 +21318,7 @@
     "id": "ch80-study-11",
     "chapter": "80",
     "front": "What are the main side effects of antifibrotic drugs for idiopathic pulmonary fibrosis?",
-    "back": "Nintedanib diarrhea and pirfenidone nausea/photosensitivity rash frequently cause gastrointestinal intolerance and discontinuation, requiring individualized antifibrotic therapy. (p. 1231)",
+    "back": "Antifibrotics frequently cause nausea, diarrhea, and discontinuation, requiring individualized therapy [p. 1231]. Per prescribing labels (not Hazzard), diarrhea is prominent with nintedanib and nausea/photosensitivity rash with pirfenidone.",
     "questionIds": [],
     "recallKeys": [
       "80s:11"
@@ -21358,20 +21357,20 @@
     "id": "ch80-study-14",
     "chapter": "80",
     "front": "Why are older adults with COVID-19 particularly vulnerable to respiratory failure, disseminated intravascular coagulation, and multiorgan failure?",
-    "back": "Weak adaptive viral clearance plus excessive innate inflammation (fewer T/B cells and poor antigen-specific responses) drives diffuse alveolar damage and ARDS. (p. 1231)",
+    "back": "Weak adaptive viral clearance plus excessive innate inflammation (fewer T/B cells and poor antigen-specific responses) drives diffuse alveolar damage and ARDS [pp. 1230, 1232].",
     "questionIds": [],
     "recallKeys": [
       "80s:14"
     ],
     "fromRecall": true,
-    "anchor": "p1231",
-    "page": 1231
+    "anchor": "p1230",
+    "page": 1230
   },
   {
     "id": "ch80-study-15",
     "chapter": "80",
     "front": "Which non-pharmacologic measures and rehabilitation steps protect the aging lung?",
-    "back": "Avoid tobacco/pollution, maintain weight, treat heart disease/osteoporosis, give oxygen if hypoxic, and add cardiopulmonary rehabilitation after illness to protect thorax and diaphragm. (p. 1229)",
+    "back": "Avoid tobacco/pollution, maintain weight, treat heart disease/osteoporosis, give oxygen if hypoxic, and add cardiopulmonary rehabilitation after illness to protect thorax and diaphragm [pp. 1229, 1232–1233].",
     "questionIds": [],
     "recallKeys": [
       "80s:15"
@@ -22492,7 +22491,7 @@
     "id": "ch11-study-9",
     "chapter": "11",
     "front": "Which vaccines are indicated broadly by age in older adults, and which is reserved for specific conditions like asplenia or complement deficiency?",
-    "back": "Broadly age-indicated: influenza, pneumococcal, zoster; reserved: meningococcal, which targets specific conditions or exposures like asplenia and complement deficiency rather than aging alone. (p. 165)",
+    "back": "Broadly age-indicated: influenza, pneumococcal, and zoster [p. 165]. Meningococcal vaccination (not covered in this Hazzard chapter) is reserved for specific conditions or exposures such as asplenia and complement deficiency (Harrison/ACIP).",
     "questionIds": [],
     "recallKeys": [
       "11s:9"
@@ -22505,7 +22504,7 @@
     "id": "ch11-study-10",
     "chapter": "11",
     "front": "What pneumococcal interval does Hazzard Chapter 11 print, and what is the Td/Tdap schedule for adults older than 65?",
-    "back": "PCV13 then PPSV23 in 6–12 months (≥8 weeks); one Tdap replacing Td if unboosted after 19, then Td/Tdap every 10 years for ongoing immunity. (p. 165)",
+    "back": "PCV13 then PPSV23 in 6–12 months [p. 165]. A minimum 8-week interval appears in the pneumonia chapter [p. 1690]. Give one Tdap replacing Td if unboosted, then Td/Tdap every 10 years [p. 165].",
     "questionIds": [],
     "recallKeys": [
       "11s:10"
@@ -24821,7 +24820,7 @@
     "id": "ch91-study-6",
     "chapter": "91",
     "front": "What curative local option suits medically inoperable early NSCLC, and how did CALGB 140503 update surgery for small peripheral tumors?",
-    "back": "SBRT achieves >92% local control, 56%–60% 3-yr OS; for peripheral N0 ≤2 cm tumors, CALGB 140503 proved sublobar noninferior to lobectomy (DFS HR 1.01). (p. 1425)",
+    "back": "SBRT achieves >92% local control, 56%–60% 3-yr OS; Hazzard prefers lobectomy over limited resection [p. 1425]. In current practice (NEJM), sublobar resection was noninferior to lobectomy for peripheral node-negative NSCLC ≤2 cm. Disease-free survival HR was 1.01.",
     "questionIds": [],
     "recallKeys": [
       "91s:6"
@@ -24847,7 +24846,7 @@
     "id": "ch91-study-8",
     "chapter": "91",
     "front": "What is the geriatric trade-off of concurrent chemoradiation in unresectable stage III NSCLC, and how do PACIFIC and LAURA guide consolidation?",
-    "back": "Concurrent CRT can still help select fit adults ≥70 (subset analyses) despite esophagitis/neutropenia; consolidate 12-mo durvalumab (PACIFIC mOS 47.5 vs 29.1) or EGFR+ osimertinib (LAURA PFS 39.1 vs 5.6 mo). (p. 1426)",
+    "back": "Concurrent CRT can still help select fit adults ≥70 (subset analyses) despite esophagitis/neutropenia [p. 1426]. Consolidate with 12-mo durvalumab [p. 1426]. In current practice, updated PACIFIC median OS was 47.5 vs 29.1 mo (J Clin Oncol). For unresectable EGFR+ stage III, LAURA osimertinib improved PFS (39.1 vs 5.6 mo; NEJM).",
     "questionIds": [],
     "recallKeys": [
       "91s:8"
@@ -24860,20 +24859,20 @@
     "id": "ch91-study-9",
     "chapter": "91",
     "front": "Why is broad NGS molecular testing mandatory before starting therapy in NSCLC, and what are osimertinib's key trials and toxicities?",
-    "back": "Matched targeted therapy gives better control, quality of life and PFS than chemotherapy; osimertinib boosts EGFR+ OS: FLAURA (38.6 vs 31.8 mo), ADAURA (85% vs 73% 5-yr); monitor pneumonitis/cardiomyopathy/QTc. (p. 1425)",
+    "back": "Matched targeted therapy gives better control, quality of life and PFS than chemotherapy; monitor pneumonitis, cardiomyopathy, and QTc [pp. 1427–1428]. FLAURA osimertinib improved OS (38.6 vs 31.8 mo) [p. 1428]. Hazzard notes ADAURA lacked OS benefit [p. 1427]. In current practice (ADAURA, NEJM), 5-year stage II–IIIA OS was 85% vs 73%.",
     "questionIds": [],
     "recallKeys": [
       "91s:9"
     ],
     "fromRecall": true,
-    "anchor": "p1425",
-    "page": 1425
+    "anchor": "p1427",
+    "page": 1427
   },
   {
     "id": "ch91-study-10",
     "chapter": "91",
     "front": "How do PD-L1 TPS, histology, and age ≥70 shape first- and second-line therapy in driver-negative metastatic NSCLC?",
-    "back": "PD-L1 ≥50% gets pembrolizumab alone; <50% adds pemetrexed (nonsquamous) or taxane; ≥70 favors weekly nab-paclitaxel (19.9 vs 10.4 mo); docetaxel-ramucirumab lacks OS gain (HR 0.96). (p. 1427)",
+    "back": "PD-L1 ≥50% gets pembrolizumab alone; <50% adds pemetrexed (nonsquamous) or taxane [pp. 1427, 1429–1430]. At age ≥70, weekly nab-paclitaxel improved overall survival [p. 1429]. Nab-paclitaxel achieved 19.9 vs 10.4 mo OS [p. 1431]. Docetaxel-ramucirumab lacked OS gain at age ≥70 (HR 0.96) [p. 1431].",
     "questionIds": [],
     "recallKeys": [
       "91s:10"
@@ -24886,7 +24885,7 @@
     "id": "ch91-study-11",
     "chapter": "91",
     "front": "Which paraneoplastic syndromes distinguish SCLC from squamous cell carcinoma and adenocarcinoma, and how is LEMS distinguished from myasthenia gravis?",
-    "back": "SCLC causes SIADH, Cushing, LEMS; squamous PTHrP hypercalcemia; adenocarcinoma osteoarthropathy. LEMS has P/Q antibodies, hyporeflexia, dry mouth, 20–50 Hz CMAP increment (vs anti-AChR MG). (p. 1424)",
+    "back": "SCLC causes SIADH, Cushing, and LEMS; Hazzard links osteoarthropathy and hypercalcemia in squamous cancer (see Book quirks) [p. 1424]. Squamous cancer causes PTHrP hypercalcemia and adenocarcinoma causes hypertrophic osteoarthropathy (Harrison). LEMS shows 20–50 Hz CMAP increment (vs anti-AChR MG) and P/Q-type calcium channel antibodies with hyporeflexia and dry mouth (Harrison).",
     "questionIds": [],
     "recallKeys": [
       "91s:11"
@@ -24899,7 +24898,7 @@
     "id": "ch91-study-12",
     "chapter": "91",
     "front": "What is the standard treatment backbone for limited-stage versus extensive-stage SCLC, including ADRIATIC?",
-    "back": "Order brain MRI and platinum-etoposide: LS-SCLC gets early CRT plus durvalumab (ADRIATIC OS 55.9 vs 33.4 mo); ES-SCLC adds atezolizumab (12.3 vs 10.3) or durvalumab. (p. 1431)",
+    "back": "Order brain MRI and platinum-etoposide; LS-SCLC gets early CRT, and ES-SCLC adds atezolizumab (12.3 vs 10.3 mo) [p. 1431]. ES-SCLC also adds durvalumab [p. 1432]. In current practice (ADRIATIC, NEJM), LS-SCLC consolidation durvalumab improved OS (55.9 vs 33.4 mo).",
     "questionIds": [],
     "recallKeys": [
       "91s:12"
@@ -24925,7 +24924,7 @@
     "id": "ch91-study-14",
     "chapter": "91",
     "front": "What outcomes did early specialist palliative care improve in metastatic NSCLC, and what supportive regimens are highlighted?",
-    "back": "Early palliative care improved QoL, depression (16% vs 38%), OS (11.6 vs 8.9 mo), and cut aggressive EOL care; give dex+5-HT3+NK1, steroids, gabapentin, bisphosphonates. (p. 1432)",
+    "back": "Early palliative care improved QoL and depression (16% vs 38%) [p. 1432]. It also improved OS (11.6 vs 8.9 mo) and cut aggressive EOL care [p. 1432]. Give dexamethasone plus 5-HT3 and NK1 antagonists, steroids, gabapentin, and bisphosphonates [p. 1433].",
     "questionIds": [],
     "recallKeys": [
       "91s:14"
@@ -24938,7 +24937,7 @@
     "id": "ch91-study-15",
     "chapter": "91",
     "front": "What does ECOG performance status miss in older adults with lung cancer, and what did ESOGIA, CALGB, and ASCO 2023 establish?",
-    "back": "ECOG misses cognition, polypharmacy, nutrition, comorbidities, function, social support; CGA preserved OS with less toxicity (ESOGIA ≥70), predicted toxicity (CALGB); ASCO 2023 advises GA/GAM ≥65. (p. 1433)",
+    "back": "ECOG misses cognition, polypharmacy, nutrition, comorbidities, function, social support; CGA preserved OS with less toxicity (ESOGIA ≥70) and predicted toxicity [p. 1433]. ASCO advises GA for all patients over 65 years old with cancer (Dale et al.). Older adults (65+ years old) receiving systemic therapy with GA-identified deficits should receive GA-guided management (GAM).",
     "questionIds": [],
     "recallKeys": [
       "91s:15"
@@ -30555,20 +30554,20 @@
     "id": "ch21-study-15",
     "chapter": "21",
     "front": "Why must clinicians separate subjective loneliness from living alone or raw contact frequency?",
-    "back": "Cohabitation or frequent contact does not prevent subjective loneliness (26.6% of Israelis aged 65+ feel lonely, Brookdale 2025); ask if relationships feel meaningful and address hearing or mobility barriers. (pp. 298–300)",
+    "back": "Cohabitation or frequent contact does not prevent subjective loneliness (26.6% of Israelis aged 65+ feel lonely). Support patients in maintaining connections and healthy behaviors [pp. 298–300].",
     "questionIds": [],
     "recallKeys": [
       "21s:15"
     ],
     "fromRecall": true,
-    "anchor": "p298",
-    "page": 298
+    "anchor": "p299",
+    "page": 299
   },
   {
     "id": "ch21-study-16",
     "chapter": "21",
     "front": "How do informal advance care planning conversations differ from completed legal documents?",
-    "back": "Informal talks share preferences; legal documents formalize directives and surrogates, so facilitate both because barriers stall completion and surrogates must locate documents. (pp. 294–295)",
+    "back": "Informal talks share preferences; legal documents formalize directives and surrogates; encourage and facilitate both discussions and documentation, and remind patients to review plans regularly [pp. 294–295].",
     "questionIds": [],
     "recallKeys": [
       "21s:16"
