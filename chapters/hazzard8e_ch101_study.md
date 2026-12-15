@@ -210,7 +210,7 @@ Apply the **CONSIDER** checklist before initiating biologic therapy. It structur
 | **I**mmunization | Update vaccines before starting immunomodulators |
 | **D**rug dosing | Adjust drug dosing and review interactions |
 | **E**valuate | Monitor patients closely during treatment |
-| **R**emaining lifespan | Favor steroids or rapid biologics with home monitoring near end of life |
+| **R**emaining lifespan | Weigh biologic benefit against life expectancy (frail elders face high side-effect risk); near end of life, consider biologics only if corticosteroids fail to control disease |
 
 **Cardiovascular disease** is the leading cause of death in autoimmune disorders. Myocardial infarction prognosis in RA resembles diabetes. Prevent osteoporosis with calcium, vitamin D, and antiresorptives. Smoking cessation is associated with lower RA activity and may delay seropositive RA.
 
@@ -340,7 +340,7 @@ Roughly 60% of patients develop **extraglandular disease**, most often nonerosiv
 - **Endocrine:** autoimmune thyroid disease in 13% to 45%.
 - **Renal (~10%):** interstitial nephritis, renal tubular acidosis, glomerulonephritis, and kidney stones.
 
-> Current practice (not the book): Proximal renal tubular acidosis with Fanconi syndrome occurs. However, distal (type 1) renal tubular acidosis is the defect classically associated with Sjögren disease — British Society for Rheumatology Sjögren guideline, 2025.
+> Current practice (not the book): Distal renal tubular acidosis (complete or incomplete) is the defect classically associated with Sjögren disease. <span class="study-source-link">— British Society for Rheumatology Sjögren guideline, 2025</span>
 
 Objective diagnosis combines sicca testing with autoimmunity. Serology characteristically shows polyclonal hypergammaglobulinemia. Typical autoantibodies include ANA (>75%), RF (>66%), anti-Ro (70%), and anti-La (40%).
 

@@ -14,7 +14,7 @@ Table 61-1 (p. 936): the causes of parkinsonism sorted into primary, secondary, 
 
 ![Table 61-1: Classification of the parkinsonian states (p. 936)](hazzard8e_ch61_table61-1_p936.webp)
 
-<p class="section-sources">Sources: <a href="?chapter=61#p935">Hazzard pp. 935–938</a> (<a href="?chapter=61#book-table-61-2">Table 61-2</a>), <a href="?chapter=64#p999">Chapter 64 p. 999</a>.</p>
+<p class="section-sources">Sources: <a href="?chapter=61#p935">Hazzard pp. 935–938</a> (<a href="?chapter=61#book-table-61-2">Table 61-2</a>), <a href="?chapter=64#p999">Chapter 64 p. 999</a>; Ham's 8e, ch. 53, p. 585.</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-5461c18463aace56c08459fe,mcq-c52415f4d7c73e695361110a">Asked 2x · 2024</a></p>
 
 ## Pathophysiology and Braak staging
@@ -93,7 +93,7 @@ Figure 61-1 (p. 942): dopamine transporter scans, normal in essential tremor (A)
 
 ![Figure 61-1: Dopamine transporter SPECT scans, normal in essential tremor (A) and abnormal in primary parkinsonism (B) (p. 942)](hazzard8e_ch61_figure61-1.webp)
 
-<p class="section-sources">Sources: <a href="?chapter=61#p936">Hazzard p. 936</a> (<a href="?chapter=61#book-table-61-1">Table 61-1</a>), <a href="?chapter=61#p939">pp. 939–943</a> (<a href="?chapter=61#book-table-61-3">Tables 61-3</a> and <a href="?chapter=61#book-table-61-4">61-4</a>, <a href="?chapter=61#book-figure-61-1">Figure 61-1</a>); Harrison 22e, p. 3509 (essential tremor drugs).</p>
+<p class="section-sources">Sources: <a href="?chapter=61#p936">Hazzard p. 936</a> (<a href="?chapter=61#book-table-61-1">Table 61-1</a>), <a href="?chapter=61#p938">p. 938</a>, <a href="?chapter=61#p939">pp. 939–943</a> (<a href="?chapter=61#book-table-61-3">Tables 61-3</a> and <a href="?chapter=61#book-table-61-4">61-4</a>, <a href="?chapter=61#book-figure-61-1">Figure 61-1</a>); Harrison 22e, p. 3509 (essential tremor drugs).</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-5aff8ef3237b31ebc14818a4,mcq-fe0fe26539d3780822b8f018,mcq-584a3091801f4b8f87c4f086,mcq-592ed9671a2804086a3079b9,mcq-639704ca0a2e07b231f57fca,mcq-a107f1d68006598cfe6fe356,mcq-13fabc9f0d6f8fd34d20852e,mcq-c1a3dda929d99ddfdddc6b5c">Asked 8x · 2026, 2025, 2024, 2023, 2021</a></p>
 
 ## Motor pharmacotherapy and surgical treatment
@@ -122,7 +122,7 @@ Table 61-6 (p. 945): the dyskinesias, on-off fluctuations, sleepiness and mental
 
 ## Nonmotor features and complications
 
-Nonmotor symptoms — hyposmia, constipation, RBD, depression, anxiety, apathy, orthostatic hypotension, sialorrhea, urinary urgency, and dementia — often precede motor onset and drive nursing-home placement.
+Nonmotor symptoms — hyposmia, constipation, RBD, depression, anxiety, apathy, orthostatic hypotension, sialorrhea, urinary urgency, and dementia — often precede motor onset and are often the strongest drivers of quality of life.
 
 - **Psychosis (visual hallucinations, delusions):** (1) **Rule out delirium/infection/metabolic triggers** first; (2) **simplify and lower dopaminergic load** in order (stop anticholinergics → amantadine → MAO-B/COMT → dopamine agonists → cautiously lower levodopa; **never stop abruptly** — taper stepwise over **3 days** to avoid neuroleptic-malignant-like parkinsonism-hyperpyrexia syndrome); (3) if distressing psychosis persists, start **bedtime quetiapine (25 mg)**, **pimavanserin (34 mg/d)**, or **clozapine** (~1%–2% agranulocytosis; mandatory weekly blood counts). Avoid all typical antipsychotics, risperidone, and olanzapine.
 - **Depression & anxiety:** common intrinsic PD features (NOT a dopaminergic side effect — **lowering dopamine does NOT treat PD depression**); treat with selective serotonin reuptake inhibitors (SSRIs, e.g., sertraline, citalopram/escitalopram), serotonin-norepinephrine reuptake inhibitors (SNRIs), bupropion, nortriptyline, or cognitive behavioral therapy.
@@ -137,7 +137,7 @@ Table 61-7 (p. 947): nondopaminergic drugs by the symptom they treat.
 
 > **Note.** The psychosis row lists clozapine and quetiapine only. Pimavanserin 34 mg once daily is another option; unlike quetiapine, it has prospective clinical trial data supporting its efficacy for psychosis in PD (p. 946).
 
-<p class="section-sources">Sources: <a href="?chapter=61#p942">Hazzard p. 942</a>, <a href="?chapter=61#p945">pp. 945–948</a> (<a href="?chapter=61#book-table-61-7">Table 61-7</a>), <a href="?chapter=59#p912">Chapter 59 p. 912</a></p>
+<p class="section-sources">Sources: <a href="?chapter=61#p942">Hazzard p. 942</a>, <a href="?chapter=61#p945">pp. 945–948</a> (<a href="?chapter=61#book-table-61-7">Table 61-7</a>), <a href="?chapter=59#p912">Chapter 59 p. 912</a>; Ham's 8e, ch. 53, pp. 584, 588.</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-c422e711b9b76e815a130a7a,mcq-dac49a0a832949e5496bfde8,mcq-d1250479506c48ee2bf3b920,mcq-fb38ffdddc5df94e127de7f1,mcq-b722617aa8858adb7209c45d">Asked 5x · 2026, 2024, 2022, 2021</a></p>
 
 ## Rehabilitation, gait, and continuing care
@@ -146,7 +146,7 @@ Early **multidisciplinary rehabilitation** preserves mobility and independence: 
 
 **Gait localization trap:** Parkinsonian gait is narrow-based, stooped, shuffling, and festinating with reduced arm swing and en-bloc turning, whereas a **wide-based, cautious, foot-watching gait** (worsening in the dark / positive Romberg) indicates **peripheral sensory neuropathy**, NOT PD. Screen fall risk with a timed gait test (e.g., Timed Up and Go), assess home hazards, evaluate bone health/osteoporosis, ensure **on-time inpatient levodopa administration**, and integrate early palliative care for advanced dysphagia, recurrent aspiration, and caregiver burden.
 
-<p class="section-sources">Sources: <a href="?chapter=61#p948">Hazzard pp. 948–950</a> (<a href="?chapter=61#book-figure-61-2">Figure 61-2</a>).</p>
+<p class="section-sources">Sources: <a href="?chapter=61#p948">Hazzard pp. 948–950</a> (<a href="?chapter=61#book-figure-61-2">Figure 61-2</a>); Rehab - Gait, falls and Parkinson 2020 (pp. 7, 11–13).</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;q=mcq-7a1406b4b7eebfa0139f33f4">Asked 1x · 2021</a></p>
 
 ## Past exam questions
@@ -259,7 +259,7 @@ After age 60, <strong>prevalence reaches 1%–2%</strong> (incidence 27.2–107.
 
 <details class="study-self-check" data-check-key="61s:recall-3"><summary>How does nigrostriatal terminal loss in Parkinson disease differ from normal aging, and what do Braak stages 1–2, 3, and 5–6 represent?</summary>
 
-<strong>PD loses >60%–80% posterior-dorsal putamen terminals</strong> (aging: 0.5%–1%/yr diffuse); ascending Braak spread hits medulla/olfactory (1–2, premotor), nigra (3, motor), cortex (5–6, dementia). (<a href="?chapter=61#p938">p. 938</a>)
+<strong>PD loses >60%–80% posterior-dorsal putamen terminals</strong> [<a href="?chapter=61#p938">p. 938</a>]. Normal aging loses 0.5%–1% per year [<a href="?chapter=61#p938">p. 938</a>]. Ascending Braak spread hits medulla/olfactory (stages 1–2, premotor) [<a href="?chapter=61#p939">p. 939</a>]. Braak stage 3 involves the nigra (motor) [<a href="?chapter=61#p939">p. 939</a>]. Cortical stages 5–6 correspond with cognitive impairment and dementia [<a href="?chapter=61#p939">p. 939</a>].
 
 </details>
 
@@ -277,7 +277,7 @@ After age 60, <strong>prevalence reaches 1%–2%</strong> (incidence 27.2–107.
 
 <details class="study-self-check" data-check-key="61s:recall-6"><summary>What can dopamine transporter single-photon emission computed tomography (DaT SPECT) distinguish, and what can it not distinguish?</summary>
 
-<strong>DaT SPECT separates PD from essential tremor and drug-induced parkinsonism</strong>, not from PSP, MSA, or DLB, because all neurodegenerative parkinsonisms reduce striatal uptake. (<a href="?chapter=61#p940">p. 940</a>)
+<strong>DaT SPECT separates PD from essential tremor and drug-induced parkinsonism</strong> [<a href="?chapter=61#p941">p. 941</a>]. It does not separate PD from PSP, MSA, or DLB because all neurodegenerative parkinsonisms reduce striatal uptake [<a href="?chapter=61#p940">p. 940</a>].
 
 </details>
 
@@ -295,13 +295,13 @@ After age 60, <strong>prevalence reaches 1%–2%</strong> (incidence 27.2–107.
 
 <details class="study-self-check" data-check-key="61s:recall-9"><summary>Why does Hazzard favor levodopa over dopamine agonists after age 70, and which adverse effects are more common with dopamine agonists?</summary>
 
-<strong>Levodopa is preferred over agonists after age 70</strong> because agonists cause more hallucinations, confusion, psychosis, sleep attacks, somnolence, ankle edema, and impulse control disorders. (<a href="?chapter=61#p943">p. 943</a>)
+<strong>Levodopa is preferred over agonists after age 70</strong> because agonists cause more hallucinations, confusion, psychosis, sleep attacks, somnolence, ankle edema, and impulse control disorders [<a href="?chapter=61#p944">p. 944</a>].
 
 </details>
 
 <details class="study-self-check" data-check-key="61s:recall-10"><summary>How is levodopa wearing-off defined and treated, and how does management differ for peak-dose versus diphasic dyskinesia?</summary>
 
-<strong>Wearing-off (<6-hour dose) needs shorter intervals</strong>, entacapone 200 mg/MAO-B inhibitors, or duodenal infusion (≥6 doses); peak-dose dyskinesia needs lower doses/amantadine, unlike start/end leg diphasic. (<a href="?chapter=61#p944">p. 944</a>)
+<strong>Wearing-off (<6-hour levodopa effect) needs shorter intervals</strong> or MAO-B inhibitors [<a href="?chapter=61#p944">p. 944</a>]. Entacapone 200 mg can be taken with each levodopa dose [<a href="?chapter=61#p944">p. 944</a>]. Refractory patients needing six or more doses may use duodenal infusion or DBS [<a href="?chapter=61#p945">p. 945</a>]. Peak-dose dyskinesia improves with lower doses or adding amantadine, unlike start- and end-of-dose diphasic dyskinesia [<a href="?chapter=61#p946">p. 946</a>].
 
 </details>
 
@@ -313,7 +313,7 @@ After age 60, <strong>prevalence reaches 1%–2%</strong> (incidence 27.2–107.
 
 <details class="study-self-check" data-check-key="61s:recall-12"><summary>Why should antimuscarinics be avoided after age 70, and what is the geriatric safety caveat for antidyskinetic amantadine?</summary>
 
-<strong>Avoid antimuscarinics >70 (cognition, hallucinations, gait freezing)</strong>; renally cleared amantadine (300–400 mg/day) causes confusion, hallucinations, livedo, and edema, requiring ≥65 and renal dose reduction. [<a href="?chapter=61#p944">pp. 944, 947</a>]
+<strong>Avoid antimuscarinics >70 (cognition, hallucinations, gait freezing)</strong> [<a href="?chapter=61#p947">p. 947</a>]. Amantadine (300–400 mg/day) is often poorly tolerated in older adults due to mental adverse effects [<a href="?chapter=61#p944">p. 944</a>].
 
 </details>
 

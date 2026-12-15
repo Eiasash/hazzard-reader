@@ -117,7 +117,7 @@ no: Essential systolic hypertension (>90% of older adults); assess target-organ 
 3. **Sleep apnea** is highly prevalent in older hypertensive adults and may be an important cause of elevated BP.
 4. **Pheochromocytoma** is rare, although autopsy series suggest its incidence rises with age.
 
-> Current practice (not the book): Screen adults with hypertension for primary aldosteronism using plasma aldosterone, renin, and their ratio, at minimum in resistant hypertension regardless of potassium. Use plasma free metanephrines for suspected pheochromocytoma.
+> Current practice (not the book): Screen adults with hypertension for primary aldosteronism using plasma aldosterone, renin, and their ratio, at minimum in resistant hypertension regardless of potassium (Endocrine Society; AHA/ACC). Use plasma free metanephrines for suspected pheochromocytoma (Harrison [p. 3074]).
 
 Assess target-organ damage, recognizing that normal aging changes can confound these findings. Current guidelines also add **urine albumin-to-creatinine ratio (UACR)** to initial testing. Look specifically for five markers of target-organ injury:
 
@@ -129,7 +129,7 @@ Assess target-organ damage, recognizing that normal aging changes can confound t
 
 Document lifestyle habits, including smoking, alcohol, diet, and physical activity. Also record key comorbidities such as dementia, CKD, chronic obstructive pulmonary disease (COPD), and frailty.
 
-<p class="section-sources">Sources: <a href="?chapter=79#p1222">Hazzard pp. 1222–1223</a></p>
+<p class="section-sources">Sources: <a href="?chapter=79#p1222">Hazzard pp. 1222–1223</a>; Endocrine Society Primary Aldosteronism Guideline, 2025; 2025 AHA/ACC Hypertension Guideline (Giacona &amp; Vongpatanasin, 2026); Harrison 22e, p. 3074</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;q=mcq-5c4353506d173329433ddcfd">Asked 1x · 2023</a></p>
 
 ## Treatment effectiveness, trials and time to benefit
@@ -199,7 +199,7 @@ Intensive lowering suits adults aged 60 or older with **life expectancy exceedin
 
 Treatment goals must be individualized using drugs unlikely to cause adverse effects or impair quality of life. Hazzard cites the 2017 ACC/AHA goal **below 130 mm Hg** for community-living adults aged 65 or older. This applies when SBP is ≥130 mm Hg, especially at high cardiovascular or cognitive risk.
 
-A goal of 120 mm Hg may be considered for some patients, though age 75 alone does not mandate it. Patients with **high comorbidity and limited life expectancy** require shared clinical judgment.
+For some patients, a goal of 120 mm Hg may be considered. Patients with **high comorbidity and limited life expectancy** require shared clinical judgment.
 
 > Current practice (not the book): The 2025 AHA/ACC guideline targets below 130/80 mm Hg (medication at 130/80 with comorbidities or Predicting Risk of Cardiovascular Disease EVENTs [PREVENT] risk ≥7.5%); the 2024 ESC targets 120–129/70–79 below age 85 and below 140 if ≥85 or frail.
 
@@ -239,7 +239,7 @@ Without acute organ damage, rapid lowering to normal is unnecessary and may be h
 
 Reassess stable patients periodically for **step-down** therapy, especially after lifestyle success. The OPTIMISE trial (Optimising Treatment for Mild Systolic Hypertension in the Elderly) studied 569 adults aged 80 or older. Withdrawing one drug from ≥2 agents (SBP <150 mm Hg) was noninferior at 12 weeks (86.4% versus 87.7%). Medication reduction was sustained in 66.3% of the withdrawal group, with mean SBP 3.4 mm Hg higher.
 
-<p class="section-sources">Sources: <a href="?chapter=79#p1220">Hazzard p. 1220</a>, <a href="?chapter=79#p1223">pp. 1223–1224</a>; Israeli Society of Hypertension and Israeli Geriatrics Society position paper, 2026, pp. 3–5, 8; British and Irish Hypertension Society (BIHS) hypertensive crisis position document, J Hum Hypertens 2023</p>
+<p class="section-sources">Sources: <a href="?chapter=79#p1220">Hazzard p. 1220</a>, <a href="?chapter=79#p1223">pp. 1223–1224</a>; Israeli Society of Hypertension and Israeli Geriatrics Society position paper, 2026, pp. 3–5, 8; British and Irish Hypertension Society (BIHS) hypertensive crisis position document, J Hum Hypertens 2023; Sheppard et al., JAMA 2020 (OPTIMISE)</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;q=mcq-ba95508abaa2e8c6c5b63ba6">Asked 1x · 2025</a></p>
 
 ## Lifestyle modification
@@ -280,7 +280,7 @@ When stage 1 hypertension persists after 6 months of lifestyle therapy, start a 
 - Angiotensin-converting enzyme (ACE) inhibitors
 - ARBs
 
-**Stage 2 hypertension** almost always requires at least two agents. Initiate two drugs at reduced doses from the outset. Trials averaged two drugs for <140/90 mm Hg and three drugs for <130/80 mm Hg.
+**Stage 2 hypertension** almost always requires at least two agents. Initiate two drugs at reduced doses from the outset.
 
 > Current practice (not the book): The 2025 AHA/ACC favors a single-pill two-drug combination for stage 2 hypertension; the 2024 ESC (and 2026 Israeli paper at age ≥80) allows initial monotherapy in age ≥85, frailty, or orthostatic hypotension.
 
@@ -308,15 +308,15 @@ At low doses, thiazide adverse effects are uncommon. Watch for five main adverse
 
 Table 79-4 cautions against thiazides in **hyponatremia and gout**. Recheck potassium and creatinine after falls, hypokalemia, or postural drops.
 
-Hazzard highlights **chlorthalidone** for its potency and duration. However, the Diuretic Comparison Project (13,523 adults ≥65) found no cardiovascular difference versus hydrochlorothiazide (HR 1.04). Chlorthalidone also caused more hypokalemia than hydrochlorothiazide (6.0% versus 4.4%).
+Hazzard highlights **chlorthalidone** for its potency and longer half-life, stating that equipotent doses yield comparable hypokalemia (whereas the Diuretic Comparison Project below is outside Hazzard). However, the Diuretic Comparison Project (13,523 adults ≥65) found no cardiovascular difference versus hydrochlorothiazide (HR 1.04). Chlorthalidone also caused more hypokalemia than hydrochlorothiazide (6.0% versus 4.4%).
 
-**Aldosterone receptor blockers** (spironolactone, eplerenone) target low-renin and resistant hypertension. Spironolactone is established as the most effective fourth-line drug. Monitor potassium carefully because these drugs can cause hyperkalemia.
+Hazzard notes **aldosterone receptor blockers** (spironolactone, eplerenone) as other alternatives to consider given aldosterone's similarity to age-related BP contributors. Current practice (not the book): PATHWAY-2 established spironolactone as the most effective fourth-line agent (Giacona and Vongpatanasin). Monitor potassium carefully because these drugs can cause hyperkalemia.
 
 ### Angiotensin-converting enzyme inhibitors and angiotensin receptor blockers
 
 ACE inhibitors and ARBs are first-line drugs or synergistic partners with thiazides. They lack central nervous system (CNS) or metabolic side effects, preserve renal function, and reduce proteinuria. They are recommended in **CHF and type 2 diabetes**.
 
-After MI, an ACE inhibitor reduces subsequent heart failure. Continue it indefinitely if hypertension, heart failure, or reduced left ventricular (LV) function coexists.
+After myocardial infarction, ACE inhibitors improve survival in patients with depressed heart function, heart failure, or anterior infarcts. Guidelines suggest considering ACE inhibitors in all patients with coronary heart disease and depressed ventricular function, diabetes, or hypertension.
 
 Monitor creatinine and potassium in renal insufficiency or renal artery stenosis. **Never combine an ACE inhibitor with an ARB**. Dry cough is an ACE-inhibitor effect that usually resolves after switching to an ARB.
 
@@ -342,7 +342,7 @@ Dihydropyridines cause **peripheral edema** (roughly 10%) and are not recommende
 
 **α1-Blockers** (such as doxazosin) cause postural hypotension. In ALLHAT, doxazosin monotherapy doubled heart-failure hospitalization (relative risk 2.04, 95% CI 1.79–2.32) and stopped early. Restrict monotherapy to men needing relief of benign prostatic hypertrophy (BPH) symptoms, or combine with another agent. Use α1-blockers with caution in patients with LV dysfunction.
 
-<p class="section-sources">Sources: <a href="?chapter=74#p1143">Hazzard p. 1143</a>, <a href="?chapter=79#p1224">pp. 1224–1226</a> (Tables 79-3, 79-4); Ishani et al., NEJM 2022;387:2401–2410 (Diuretic Comparison Project).</p>
+<p class="section-sources">Sources: <a href="?chapter=74#p1143">Hazzard p. 1143</a>, <a href="?chapter=79#p1224">pp. 1224–1226</a> (Tables 79-3, 79-4); Ishani et al., NEJM 2022;387:2401–2410 (Diuretic Comparison Project); Giacona &amp; Vongpatanasin, Curr Cardiol Rep 2026 (2025 AHA/ACC; PATHWAY-2).</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-ba95508abaa2e8c6c5b63ba6,mcq-58097bd742d304c155cd4494,mcq-dac12cb3fa30972172b47803">Asked 3x · 2025, 2022, 2020</a></p>
 
 ## Barriers to blood pressure control
@@ -376,20 +376,20 @@ Future priorities include drugs targeting vascular stiffness directly and clarif
 | --- | --- | --- |
 | ≥140 / ≥90 mm Hg | Stage 2 hypertension; start two drugs at reduced doses | 2025 |
 | 6 months | Initial lifestyle trial in stage 1 hypertension without diabetes | 2025, 2023 |
-| 130–139 / 80–89 mm Hg | Stage 1 hypertension; assign higher category if readings differ | 2023 |
+| 130–139 / 80–89 mm Hg | Stage 1 hypertension [<a href="?chapter=79#p1221">p. 1221</a>]. Assign the higher category when systolic and diastolic readings differ (AHA/ACC). | 2023 |
 | 150/110 mm Hg (exam example, not a cut-off). | Repeated reading in a healthy 85-year-old. Hazzard sets no numeric cut-off: primarily diastolic hypertension, especially abrupt-onset, merits renovascular evaluation [<a href="?chapter=79#p1222">p. 1222</a>]. | 2023 |
 | >90% | Older hypertensive cases that are essential, mostly systolic | 2023 |
-| 1 MACE / 100 / 3 years | Major adverse cardiovascular events (MACE) prevented by intensive blood pressure (BP) lowering at age ≥60 | 2023 |
+| 1 MACE / 100 / ~3 years | Major adverse cardiovascular events (MACE) prevented by intensive blood pressure (BP) lowering at age ≥60 (Chen et al., not Hazzard). | 2023 |
 | 12–25% / 35% / 25% | Reduction in death, stroke, and myocardial infarction with active treatment | 2020 |
 | ≥9 readings / 3 visits | Minimum office measurements (or out-of-office) to confirm diagnosis | — |
 | <120 / <80 mm Hg | Normal blood pressure; cardiovascular risk rises above 115/75 mm Hg | — |
-| 120–129 / <80 mm Hg | Elevated blood pressure; treat with lifestyle modification | — |
+| 120–129 / <80 mm Hg | Elevated blood pressure. Lifestyle measures only per AHA/ACC. | — |
 | ~5 mm Hg | Systolic blood pressure (SBP) drop per lifestyle change (weight, exercise, salt, alcohol) | — |
 | SBP <130 mm Hg | General older adult goal; individualize if frail or high comorbidity | — |
 | 150/80 mm Hg | Hypertension in the Very Elderly Trial (HYVET) goal (age ≥80); cut fatal stroke 39%, heart failure 64%, death 21% | — |
 | SBP <120 vs <140 mm Hg | Systolic Blood Pressure Intervention Trial (SPRINT, age ≥75): cut cardiovascular events 34%, death 33% | — |
 
-<p class="section-sources">Sources: <a href="?chapter=79#p1219">Hazzard pp. 1219–1227</a>; Beckett et al., NEJM 2008 (HYVET); Chen et al., JAMA Intern Med 2022;182(6):660–667 (corrected); June 2023 Basic Q127 (150/110 mm Hg example)</p>
+<p class="section-sources">Sources: <a href="?chapter=79#p1219">Hazzard pp. 1219–1227</a>; Beckett et al., NEJM 2008 (HYVET); Chen et al., JAMA Intern Med 2022;182(6):660–667 (corrected); June 2023 Basic Q127 (150/110 mm Hg example); Giacona &amp; Vongpatanasin, Curr Cardiol Rep 2026 (2025 AHA/ACC); Azizi &amp; Juraschek, 2025</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-ba95508abaa2e8c6c5b63ba6,mcq-7559bbef5d36d19293f61fdb,mcq-5c4353506d173329433ddcfd,mcq-7faf3ea2990c59570295210c,mcq-58097bd742d304c155cd4494,mcq-dac12cb3fa30972172b47803">Asked 6x · 2025, 2023, 2022, 2020</a></p>
 
 ## Israeli context
@@ -418,7 +418,7 @@ Past-exam questions linked to this chapter (6):
 
 <details class="study-self-check" data-check-key="79s:2"><summary>In the blood pressure categories, what readings define stage 1 and stage 2 hypertension?</summary>
 
-<strong>Stage 1: SBP 130–139 or DBP 80–89; stage 2: ≥140 or ≥90 mm Hg</strong>; discordant values take the higher category for risk. (<a href="?chapter=79#p1221">p. 1221</a>)
+<strong>Stage 1: SBP 130–139 or DBP 80–89; stage 2: ≥140 or ≥90 mm Hg</strong> [<a href="?chapter=79#p1221">p. 1221</a>]. When SBP and DBP fall into different categories, the higher category applies (AHA/ACC).
 
 </details>
 
@@ -454,19 +454,19 @@ Past-exam questions linked to this chapter (6):
 
 <details class="study-self-check" data-check-key="79s:8"><summary>What is the recommended first step for stage 1 hypertension in a patient without diabetes, and which drug is most commonly recommended if it fails?</summary>
 
-<strong>6-month lifestyle trial, then half-dose thiazide (chlorthalidone)</strong> if SBP ≥130 mm Hg; start drugs immediately if CVD, CKD, or PREVENT ≥7.5%. (<a href="?chapter=79#p1224">p. 1224</a>)
+<strong>Try 6 months of lifestyle modification for stage 1 hypertension without diabetes</strong> [<a href="?chapter=79#p1224">pp. 1224–1225</a>]. Focus treatment on lowering systolic blood pressure below 130 mm Hg [<a href="?chapter=79#p1225">p. 1225</a>]. If lifestyle therapy fails, start a thiazide-type diuretic (typically chlorthalidone) at half the usual dose [<a href="?chapter=79#p1225">p. 1225</a>]. Under the AHA/ACC guideline, adults with BP 130–139/80–89 mm Hg start medication if they have CVD, prior stroke, diabetes, CKD, or 10-year PREVENT risk ≥7.5% (Giacona &amp; Vongpatanasin).
 
 </details>
 
 <details class="study-self-check" data-check-key="79s:9"><summary>How should drug treatment be started in stage 2 hypertension?</summary>
 
-<strong>Start two reduced-dose drugs</strong> (thiazide plus ACEi, ideally single-pill) because one rarely suffices; consider monotherapy if ≥85, frail, or orthostatic. (<a href="?chapter=79#p1225">p. 1225</a>)
+<strong>Patients with stage 2 hypertension will almost certainly need at least two drugs, so initiate two antihypertensives at reduced doses upfront</strong> [<a href="?chapter=79#p1225">p. 1225</a>]. Most often one is a thiazide-type diuretic, with the second chosen for compelling indications or synergy [<a href="?chapter=79#p1225">p. 1225</a>]. Current practice (not Hazzard): AHA/ACC prefers a fixed-dose single-pill combination of two first-line agents (Giacona &amp; Vongpatanasin). Israeli guidance recommends starting with monotherapy and cautious titration with sitting and standing blood pressure monitoring in frailty (IMA position paper).
 
 </details>
 
 <details class="study-self-check" data-check-key="79s:10"><summary>When are beta-blockers appropriate for an older patient with hypertension?</summary>
 
-<strong>Only for compelling indications</strong> (post-MI, CAD, systolic dysfunction), not uncomplicated HTN at ≥60; reassess post-MI after 1 year because LVEF ≥50% lacks benefit. (<a href="?chapter=79#p1225">p. 1225</a>)
+<strong>Reserve β-blockers for compelling indications such as prior myocardial infarction, coronary disease, or selected systolic dysfunction, not uncomplicated hypertension</strong> [<a href="?chapter=79#p1226">p. 1226</a>]. Current practice (not Hazzard): after myocardial infarction with LVEF ≥50%, long-term β-blockers did not lower death or new myocardial infarction (REDUCE-AMI). In mildly reduced LVEF (40%–49%) after myocardial infarction, β-blockers improved outcomes (Rossello et al.).
 
 </details>
 
@@ -539,7 +539,7 @@ Past-exam questions linked to this chapter (6):
 
 | Topic | Hazzard | Ham's |
 | --- | --- | --- |
-| **Atherosclerotic renal artery stenosis (RAS)** | Evaluate abrupt or diastolic HTN with renal artery duplex, MRA, or CTA | Suspect RAS if serum creatinine rises **≥0.5–1.0 mg/dL** after starting an ACEi/ARB or HTN worsens severely, but **medical management matches revascularization** for BP control and CV mortality without surgical risk, so diagnosing RAS adds little value in most older adults |
+| **Atherosclerotic renal artery stenosis (RAS)** | Careful evaluation with a focus on a renovascular cause, especially with relatively abrupt-onset diastolic hypertension. | Suspect RAS if serum creatinine rises **≥0.5–1.0 mg/dL** after starting an ACEi/ARB or HTN worsens severely, but **medical management matches revascularization** for BP control and CV mortality without surgical risk, so diagnosing RAS adds little value in most older adults |
 
 - **Additional secondary causes and baseline evaluation:** Screen for **thyroid disease** (TSH), **parathyroid disease** (calcium and PTH), and **decongestants** (alongside NSAIDs and steroids). Baseline tests include fasting glucose, CBC, lipid profile, creatinine, sodium, potassium, **calcium, TSH**, urinalysis, and ECG; add cognitive/memory testing when clinically warranted.
 

@@ -70,7 +70,7 @@ Not every incapacitated adult requires judicial action. Informal family care man
 
 Court appointment provides judicial oversight, though appointed surrogates vary widely in suitability. Family closeness alone never guarantees knowledge of prior wishes, freedom from conflict, or practical competence. Capacity often goes unchallenged when informal supports cover daily needs. It may surface only during a complex decision or safety crisis.
 
-> Current practice (not the book): Israeli law favors alternatives over guardianship, including enduring power of attorney (urgent hospital activation; 2026 payment-account authority), supported decision-making, and a 6-month temporary medical decision-maker when family agrees — Legal Capacity and Guardianship Law 1962 (Amendment 24, 2026); Patient's Rights Law 1996 (Amendment 16, 2024).
+> Current practice (not the book): Israeli law favors alternatives over guardianship, including enduring power of attorney (temporary medical decision-maker approval for the attorney named in a deposited POA while Administrator General confirmation is pending, plus payment-account authority), supported decision-making, and a temporary medical decision-maker when family agrees. <span class="study-source-link">— Legal Capacity and Guardianship Law 1962 (Amendment 24, 2026); Patient's Rights Law 1996 (Amendment 16, 2024)</span>
 
 ### Israeli alternatives to guardianship
 
@@ -239,7 +239,7 @@ For a will, recalling what one is doing with the estate and expressing some dist
 
 ### Transient incapacity, surrogates, and research consent
 
-Incapacity may be transient or uncertain, as in delirium or after a recent stroke. Postpone non-urgent decisions when feasible and reassess once capacity recovers. If a decision cannot wait, use an interim surrogate for urgent care while clarifying prognosis. Follow known prior wishes, or err toward **aggressive protection of life or continued function** until clarity emerges.
+Incapacity may be transient or uncertain, as in delirium or after a recent stroke. Seek an interim solution—an informal surrogate, durable POA for health affairs, or temporary guardian—while clarifying the prognosis for decisional capacity. Follow known prior wishes, or err toward **aggressive protection of life or continued function** until clarity emerges.
 
 Surrogates apply **substituted judgment** first, deciding as the patient would from prior wishes and long-held beliefs. When prior preferences cannot be established, surrogates use objective best interests. Because impairment lies on a continuum, patients unable to give full consent should still express assent. Assent reflects present willingness to cooperate, pleasure, or pain.
 
@@ -373,7 +373,7 @@ An *adam karov* is a devoted relative or close friend with ongoing contact with 
 
 <details class="study-self-check" data-check-key="10s:9"><summary>Why ask a patient why they are making a choice in private when appropriate?</summary>
 
-<strong>To clarify values or detect coercion or undue influence</strong>; private questioning removes pressure, though interpretation depends on clinical circumstances. (<a href="?chapter=10#p153">p. 153</a>)
+<strong>Asking why they are choosing as they are helps clarify inducements</strong>, though judging "undue" influence remains a clinical judgment. [<a href="?chapter=10#p154">p. 154</a>]
 
 </details>
 
@@ -397,7 +397,7 @@ An *adam karov* is a devoted relative or close friend with ongoing contact with 
 
 <details class="study-self-check" data-check-key="10s:13"><summary>How should an uncertain period of incapacity be approached?</summary>
 
-<strong>Defer non-urgent choices or use an interim surrogate</strong> while treating reversible causes; follow prior wishes, or protect life and function if unknown. (<a href="?chapter=10#p155">p. 155</a>)
+<strong>Seek an interim surrogate (informal, durable POA, or temporary guardian)</strong> while clarifying capacity prognosis; follow prior wishes, or protect life and function if unknown. [<a href="?chapter=10#p155">p. 155</a>]
 
 </details>
 

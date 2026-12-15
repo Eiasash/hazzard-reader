@@ -233,7 +233,7 @@ The citalopram label also applies the 20 mg ceiling in hepatic impairment or cyt
 
 SSRIs and SNRIs can cause syndrome of inappropriate antidiuretic hormone secretion (SIADH) and hyponatremia. SSRIs also increase gastrointestinal bleeding, especially with nonsteroidal anti-inflammatory drugs (NSAIDs). Rarely, SSRIs cause parkinsonism or akathisia.
 
-For persistent anxiety in mild dementia unresponsive to psychotherapy, an SSRI such as citalopram (≤20 mg/day) is first-line. Evidence from dementia trials remains modest. By contrast, **donepezil** treats cognition across mild, moderate, and severe AD rather than primary anxiety. Donepezil can also worsen insomnia.
+For persistent anxiety in mild dementia unresponsive to psychotherapy, an SSRI such as citalopram is a reasonable pharmacologic option. Evidence from dementia trials remains modest. By contrast, **donepezil** treats cognition across mild, moderate, and severe AD rather than primary anxiety. Donepezil can also worsen insomnia.
 
 **Buspirone** requires 2 to 4 weeks for maximal GAD efficacy and is not an acute rescue drug. Limited late-life PTSD data support citalopram and mirtazapine, plus prazosin for sleep-related symptoms only. Gabapentin and, to a lesser extent, pregabalin appear helpful, can be given as needed, have little habit-forming potential, and add analgesic benefit. Pregabalin can still be misused, mainly by patients with a history of drug abuse. Combining opioids with gabapentinoids raises respiratory-depression and death risk.
 
@@ -321,7 +321,7 @@ Routine laboratory clues support screening when alcohol misuse is suspected. Typ
 
 ### Benzodiazepines, opioids, cannabis, and tobacco
 
-Benzodiazepines are often overprescribed without an end point. Long-term use causes tolerance, cognitive impairment, delirium, falls, and dependence. Combining benzodiazepines with opioids markedly increases **overdose and respiratory-depression risk**. Benzodiazepine withdrawal mirrors alcohol withdrawal and requires identical acute management plus supervised gradual tapering.
+Benzodiazepines are often overprescribed without an end point. Long-term use causes tolerance, cognitive impairment, delirium, falls, and dependence. Combining benzodiazepines with opioids markedly increases **overdose and respiratory-depression risk**. Benzodiazepine withdrawal mirrors alcohol withdrawal and requires virtually identical evaluation and acute management.
 
 Long-term opioids are frequently prescribed despite no evidence of superior long-term outcomes. Prevent misuse with **multimodal pain care**, starting with acetaminophen first-line. Other options include SNRIs, gabapentin, or pregabalin without opioid co-prescribing, while avoiding NSAID gastropathy and TCAs. Methadone, naltrexone, and buprenorphine remain understudied in older adults.
 
@@ -329,7 +329,7 @@ Long-term opioids are frequently prescribed despite no evidence of superior long
 
 > Current practice (not the book): The Evaluating Adverse Events in a Global Smoking Cessation Study (EAGLES) compared varenicline and bupropion with nicotine patch or placebo. Neither significantly raised moderate-to-severe neuropsychiatric adverse events. Varenicline achieved the highest abstinence rate (odds ratio 3.61 versus placebo) — Anthenelli et al., *Lancet*, 2016.
 
-<p class="section-sources">Sources: <a href="?chapter=66#p1036">Hazzard p. 1036–1038</a>; <a href="?chapter=23#p317">Ch 23 p. 317</a>; <a href="https://me.health.gov.il/older-adult/specialist-advice/fall-prevention/how-to-prevent-falls/tips/">Israel Ministry of Health, fall prevention, 2026</a></p>
+<p class="section-sources">Sources: <a href="?chapter=66#p1036">Hazzard p. 1036–1038</a>; <a href="?chapter=23#p317">Ch 23 p. 317</a>, <a href="?chapter=23#p326">p. 326</a>; <a href="https://me.health.gov.il/older-adult/specialist-advice/fall-prevention/how-to-prevent-falls/tips/">Israel Ministry of Health, fall prevention, 2026</a></p>
 
 ## Personality disorders
 
@@ -453,7 +453,7 @@ Calorie restriction and appropriate health care are also suggested strategies. A
 
 <details class="study-self-check" data-check-key="66s:5"><summary>What response is appropriate to high acute suicide risk?</summary>
 
-<strong>Arrange emergent psychiatric evaluation, supervision, means removal, and collaborative safety planning</strong>, engaging supports to secure immediate safety. (<a href="?chapter=66#p1030">p. 1030</a>)
+<strong>Arrange emergent psychiatric evaluation, supervision, and lethal-means removal</strong>, engaging family and friends to secure immediate safety. [[pp. 1030–1031](?chapter=66#p1030)]
 
 </details>
 
@@ -495,7 +495,7 @@ Calorie restriction and appropriate health care are also suggested strategies. A
 
 <details class="study-self-check" data-check-key="66s:12"><summary>Why be cautious with benzodiazepines in late-life anxiety?</summary>
 
-<strong>Benzodiazepines impair cognition and driving and increase delirium, falls, and fractures</strong>, while causing dependence and respiratory-depression overdose risk with opioids. (<a href="?chapter=66#p1034">p. 1034</a>)
+<strong>Benzodiazepines impair cognition and driving and increase falls</strong>, while also causing physiologic dependence. [[p. 1034](?chapter=66#p1034)]
 
 </details>
 

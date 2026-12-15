@@ -41,7 +41,7 @@ Age-related dopamine loss and periventricular white matter changes may contribut
 
 Many cognitive complaints blamed on aging reflect medical illnesses, mood disorders, medications, or delirium. Detecting and treating these contributors can stabilize or partially reverse **cognitive impairment**.
 
-> Current practice (not the book): Fourteen modifiable life-course risk factors account for roughly 45% of worldwide dementia. Midlife risks include hypertension, diabetes, depression, hearing loss, and high low-density lipoprotein cholesterol.
+> Current practice (not the book): Fourteen modifiable life-course risk factors account for roughly 45% of worldwide dementia. Midlife risks include hypertension, diabetes, depression, hearing loss, and high low-density lipoprotein cholesterol. <span class="study-source-link">— Livingston et al., Lancet Commission on dementia prevention, intervention, and care, 2024</span>
 
 ### Cardiovascular and metabolic disorders
 
@@ -168,11 +168,11 @@ Complex copying declines early, and early constructional apraxia has been linked
 
 ### Work-up and biomarkers
 
-Interview both patient and informant, as early AD spares self-care while disrupting driving, finances, and shopping. Screen reversible causes with a complete blood count, metabolic panel, and vitamin B12. Obtain brain computed tomography (CT) or magnetic resonance imaging (MRI). Add positron emission tomography (PET) for classification, or human immunodeficiency virus (HIV) and syphilis tests for atypical cases.
+Interview both patient and informant, as early AD spares self-care while disrupting driving, finances, and shopping. Screen reversible causes with a complete blood count, metabolic panel, and vitamin B12. Obtain brain computed tomography (CT) or magnetic resonance imaging (MRI). Add positron emission tomography (PET) for classification, and consider human immunodeficiency virus (HIV) and neurosyphilis testing when dementia is of unclear etiology. <span class="study-source-link">(pp. 876–877)</span>
 
 The Mini-Mental State Examination (MMSE) and Montreal Cognitive Assessment (MoCA) can miss MCI at high education. Confirm storage deficits using story recall and at least a **10-item** learning list with recognition. Core amyloid and tau markers include amyloid or tau PET and cerebrospinal fluid (CSF) β-amyloid or phosphorylated tau. Neurodegeneration markers add brain MRI, fluorodeoxyglucose PET (FDG-PET), or CSF total tau.
 
-> Current practice (not the book): Revised criteria define AD biologically with one abnormal Core 1 biomarker. Options include amyloid PET, approved CSF assays, or plasma phosphorylated tau 217 (≥90% accurate); Stage 3 parallels MCI.
+> Current practice (not the book): Alzheimer's Association revised criteria define AD biologically with one abnormal Core 1 biomarker, whereas the International Working Group (IWG) requires objective cognitive deficits plus AD biomarkers so biomarker-positive cognitively normal persons are not diagnosed with AD. <span class="study-source-link">— Jack et al., Alzheimers Dement 2024; Dubois et al., JAMA Neurol 2024</span> Options include amyloid PET, approved CSF assays, or plasma phosphorylated tau 217 (≥90% accurate); Stage 3 parallels MCI.
 
 ### Management and pharmacotherapy
 
@@ -182,14 +182,14 @@ Later agitation needs routine structure, sleep hygiene, and pain or infection ch
 - Housing and driving cessation
 - Regular exercise and caregiver support
 
-Symptomatic drugs improve cognition and function temporarily across disease stages. **Donepezil**, galantamine, and rivastigmine treat early-to-moderate AD, while memantine treats moderate-to-severe AD. Donepezil and the rivastigmine patch extend through severe disease.
+Approved symptomatic treatments target memory loss in AD by stage. **Donepezil**, galantamine, and rivastigmine treat early-to-moderate AD, while memantine treats moderate-to-severe AD. Per current product labels (not the book), donepezil and the rivastigmine patch extend through severe AD. <span class="study-source-link">(FDA labels: Aricept 2021; Exelon Patch 2024)</span>
 
 **Alzheimer disease drugs by severity stage**
 
 | Medication | Standard AD stage | Severe AD use |
 | --- | --- | --- |
-| Donepezil | Early to moderate | Extends to severe |
-| Rivastigmine | Early to moderate | Patch extends to severe |
+| Donepezil | Early to moderate | Extends to severe (current label, not book) |
+| Rivastigmine | Early to moderate | Patch extends to severe (current label, not book) |
 | Galantamine | Early to moderate | No |
 | Memantine | Moderate to severe | Yes (moderate to severe) |
 
@@ -216,7 +216,7 @@ Table 57-3 (pp. 863–866): onset, course, memory, language, executive, visuospa
 
 *[sic — the table prints bvFTD progression as "Steady, rapid"; the book's own text (p. 873; "As with AD, FTLD patients show insidious onset of symptoms with a gradual progression"), and Table 59-5 (p. 908) give insidious onset and gradual progression.]*
 
-<p class="section-sources">Sources: <a href="?chapter=57#p862">Hazzard p. 862–870</a>; <a href="?chapter=59#p906">Ch. 59 p. 906</a></p>
+<p class="section-sources">Sources: <a href="?chapter=57#p862">Hazzard p. 862–870</a>, <a href="?chapter=57#p876">pp. 876–877</a> (HIV and neurosyphilis); <a href="?chapter=59#p906">Ch. 59 p. 906</a>; FDA labels: Aricept (2021), Exelon Patch (2024)</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;q=mcq-7b2b812163373e9d00543031">Asked 1x · 2020</a></p>
 
 ## Parkinson disease dementia and dementia with Lewy bodies
@@ -260,7 +260,7 @@ Visual hallucinations with an MMSE above 20 favor DLB over early AD. Poor copyin
 
 ### Pharmacotherapy and palliative care
 
-**Cholinesterase inhibitors** (donepezil and rivastigmine) treat cognitive decline in PD, though central nervous system (CNS) bioavailability limits benefit. The rivastigmine patch carries specific approval for mild-to-moderate PDD. Do not raise levodopa or add dopamine agonists for cognitive decline in stable PD. Dopaminergic and anticholinergic drugs may provoke hallucinations.
+**Cholinesterase inhibitors** (donepezil and rivastigmine) treat cognitive decline in PD, though central nervous system (CNS) bioavailability limits benefit. The rivastigmine patch carries specific approval for mild-to-moderate PDD. Dopaminergic and anticholinergic drugs may provoke hallucinations.
 
 Palliative care remains underused in advanced Lewy body dementias. Comprehensive care should integrate these five supports:
 
@@ -363,7 +363,7 @@ yes: Behavioral-variant FTD: disinhibition, apathy, lost empathy, compulsions, a
 no: Classify language or movement FTLD syndrome: isolated early language loss is PPA — labored agrammatic PNFA (tau), lost word meaning semantic dementia (TDP-43), or word-finding pauses + poor sentence repetition + intact single words logopenic PPA; early falls + vertical gaze palsy suggests PSP; asymmetric apraxia + alien limb suggests CBS (pp. 873–874)
 ```
 
-<p class="section-sources">Sources: <a href="?chapter=57#p864">Hazzard p. 864–865</a>, <a href="?chapter=57#p873">p. 873–875</a>; <a href="?chapter=63#p982">Ch. 63 p. 982</a>, <a href="?chapter=63#p987">p. 987</a>, <a href="?chapter=63#p990">p. 990</a>; Harrison 22e, p. 3488 (corticobasal syndrome)</p>
+<p class="section-sources">Sources: <a href="?chapter=57#p864">Hazzard p. 864–865</a>, <a href="?chapter=57#p873">p. 873–875</a>; <a href="?chapter=63#p982">Ch. 63 p. 982</a>, <a href="?chapter=63#p987">p. 987</a>, <a href="?chapter=63#p990">pp. 990–991</a>; Harrison 22e, p. 3488 (corticobasal syndrome)</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-2123175e42ed252688cfa361,mcq-bdc90ebe3c1c31ceaf06284d,mcq-84574748534649bfe7575675,mcq-6e959b7192d8e122edb0cdea">Asked 4x · 2025, 2024, 2023</a></p>
 
 ## Alcohol-related, prion, hydrocephalus, and infectious dementias
@@ -390,7 +390,7 @@ Creutzfeldt–Jakob disease (CJD) is a fatal misfolded-prion encephalopathy, abo
 
 Diagnosis uses electroencephalography (EEG), MRI hyperintensities, and CSF 14-3-3 protein. With no disease-modifying therapy, care centers on hospice, disability support, and caregiver bereavement.
 
-> Current practice (not the book): Second-generation CSF real-time quaking-induced conversion (RT-QuIC) and diffusion-weighted MRI are the best premortem sporadic CJD tests. RT-QuIC shows 90%–95% sensitivity and 98%–99% specificity; 14-3-3 is less accurate.
+> Current practice (not the book): Second-generation CSF real-time quaking-induced conversion (RT-QuIC) and diffusion-weighted MRI are the best premortem sporadic CJD tests. RT-QuIC shows 90%–95% sensitivity and 98%–99% specificity; 14-3-3 is less accurate. <span class="study-source-link">— Harrison 22e, pp. 3530–3531</span>
 
 ### Normal pressure hydrocephalus
 
@@ -530,7 +530,7 @@ Cognitive test gain at 5 years (under 10%) | 10% | p. 876
 
 <details class="study-self-check" data-check-key="57s:recall-5"><summary>Across the dementias compared in Chapter 57, which two consistently impair recognition memory, and which one also impairs remote memory?</summary>
 
-<strong>Alzheimer and Wernicke–Korsakoff impair recognition; only Wernicke–Korsakoff impairs remote memory</strong> consistently, distinguishing them from dementias with preserved recognition. (<a href="?chapter=57#p863">p. 863</a>)
+<strong>Alzheimer and Wernicke–Korsakoff impair recognition; only Wernicke–Korsakoff impairs remote memory</strong> consistently, distinguishing them from dementias with preserved recognition. [pp. <a href="?chapter=57#p863">863</a>, <a href="?chapter=57#p865">865</a>]
 
 </details>
 
@@ -542,7 +542,7 @@ Cognitive test gain at 5 years (under 10%) | 10% | p. 876
 
 <details class="study-self-check" data-check-key="57s:recall-7"><summary>How does the 1-year rule separate Parkinson disease dementia from dementia with Lewy bodies, and what defines probable DLB?</summary>
 
-<strong>PDD: &gt;1 year after parkinsonism; DLB: before/&le;1 year</strong>; probable DLB needs dementia plus &ge;2 core features or 1 plus &ge;1 biomarker, never biomarkers alone. (<a href="?chapter=57#p870">p. 870</a>)
+<strong>PDD: &gt;1 year after parkinsonism; DLB: before/&le;1 year</strong>; probable DLB needs dementia plus &ge;2 core features or 1 plus &ge;1 biomarker. [pp. <a href="?chapter=57#p870">870</a>–<a href="?chapter=57#p871">871</a>]
 
 </details>
 
