@@ -1284,12 +1284,6 @@
       "sha256": "1773323a72838cfa0e7a4b7a15b4f197a7cfa023b42bab452807dc16cdb6864f",
       "source": "Hazzard 8e"
     },
-    "question/mcq-1adb6772dae7443482a4a8f2/option/2@8bf5e565e0a1c9b50aef1348f7f5d802e13ec6fedc0b71493ae6235afa3edc85": {
-      "firstSix": "Hyperbaric oxygen therapy HBOT delivered within",
-      "locator": "p. 695",
-      "sha256": "63b6aae74d25e139a7c6c47be2813a9fa0b966ae3f9f344daae3cd6cdf357498",
-      "source": "Hazzard 8e"
-    },
     "question/mcq-1adb6772dae7443482a4a8f2/option/2@b96a0c2bb76df3a48c3520c684d2ff72fcbb14b27aaf74a2066854de31762248": {
       "firstSix": "Unfortunately in PI associated with chronic",
       "locator": "p. 695",
@@ -1542,12 +1536,6 @@
       "sha256": "a2c2bfe9241f6b77bf83983a316fd7d8636ff9efdd217e234bb84d118e92261b",
       "source": "Hazzard 8e"
     },
-    "question/mcq-3986d2ed32cc52ce59192192/option/2@22598bd1be7f2a5b4dad7769d5bfa3046ef3dfe20f67dfb665c535a4d12f20e3": {
-      "firstSix": "Organ system therapeutic category drug s",
-      "locator": "section: TABLE 2",
-      "sha256": "f56991a2ac5b48ccb9db1e499712086c246f0207b1facffe99cb9ae633b28dc3",
-      "source": "guidelines/PMC12478568-AGS-Beers-2023-fulltext.txt"
-    },
     "question/mcq-3a43b08d8d123ee3f7cab26c/option/3@a797836f24a3e38bd3c97c5feaae12acf22d0363b3f7adc2a3b20b2aff5694d4": {
       "firstSix": "While initial trials found withdrawing centrally",
       "locator": "p. 639",
@@ -1624,12 +1612,6 @@
       "firstSix": "One of the most consistent findings",
       "locator": "p. 92",
       "sha256": "094331bc15ddf04207acd4703c56460e21800a97eb4f050ae02e0a07e2d93089",
-      "source": "Hazzard 8e"
-    },
-    "question/mcq-466122170df1c2890b1355b3/option/2@65801ffde92e0a807dcb2e77c33fa6a36df5818a0d4a35c0fb5496c2562f532a": {
-      "firstSix": "Pharmacologic treatment for severe forms of",
-      "locator": "p. 675",
-      "sha256": "d23fce90b0ab72587d861e20ed1f7327b4f4572ba3a93586cc9c956877d59e24",
       "source": "Hazzard 8e"
     },
     "question/mcq-4a67daf896618faf079e1cb0/trap@a8a36a6db8e6315e039294ab9181107bbc8e891cb943b38adf15f9380642904a": {
@@ -1810,12 +1792,6 @@
       "firstSix": "A large increase in fiber over",
       "locator": "p. 418",
       "sha256": "664bceb58e0f8a93ca95df541f579058dcae4c7235a51b57977d74ce227ec737",
-      "source": "Hazzard 8e"
-    },
-    "question/mcq-6d506de3c9c92a6743c5bcb7/option/3@bd84270f07acf5014235059c0d0bc36d2fa15ade40d84cccd9a808965a8b8f05": {
-      "firstSix": "BIA is useful as a bedside",
-      "locator": "p. 735",
-      "sha256": "656581046609df497c1fe0fdfdbe18f5acb99941d194b8b50845c17bd1ad25ef",
       "source": "Hazzard 8e"
     },
     "question/mcq-6ec400f9db9a3a7e95c14d1f/option/2@c5704c0e8a9f104dce01440f718c8f92b2d63e4b6630d6274de3314081aa2ae5": {
@@ -2712,12 +2688,6 @@
       "sha256": "14462a7282948fcaf966efde7d8ef5060043e4443baeb276ae78fc16cfa8cef3",
       "source": "Hazzard 8e"
     },
-    "question/mcq-eb9c7b03d9cd3c915d84c4fa/option/3@76a8d0e058beec69f9d83bc47568702907f2a3f2cfa7636e3a2d14946fad511a": {
-      "firstSix": "For patients with symptomatic cardioinhibitory CSS",
-      "locator": "p. 675",
-      "sha256": "b68c5872692c95bbb4fab8e8c803f59285d1839c3bf79586554b5f82607bc1ed",
-      "source": "Hazzard 8e"
-    },
     "question/mcq-ec1ec29961295cf8f9b08508/option/2@f3050c2a0a5a5aada4d8c2ac6f7fa005a3047bb96929be6a5fa24e15d3e5207b": {
       "firstSix": "Severe symptomatic hyponatremia is a medical",
       "locator": "p. 587",
@@ -3066,12 +3036,6 @@
       "sha256": "ef1d0c28b24a20529d579e02705dafe7d386b760ef42800475b9cf23430993d6",
       "source": "Hazzard 8e"
     },
-    "question/mcq-2b0122646f1ab7f55a168090/option/2@315c17f259528eb5b3bce7279d3f60e59ca6d852bd8fc42f5df5cc4237d08d75": {
-      "firstSix": "Patients must have their blood counts",
-      "locator": "p. 946",
-      "sha256": "6562830d0b2a1958f575a1bb0a2de4e416d4359f3a50c37e0aa931f99be2bf09",
-      "source": "Hazzard 8e"
-    },
     "question/mcq-2c2087b8c57fe33b61f9f600/trap@55c1009a7a457a7e8ddd41a3d7c1dade0b3c18df15242840604f8d49b24490da": {
       "firstSix": "Despite their efficacy at low doses",
       "locator": "p. 1064",
@@ -3150,19 +3114,7 @@
       "sha256": "49ff13e1b2ac478971d5edc1a26a8138f6052981d67982a34d18dabac75ea480",
       "source": "Hazzard 8e"
     },
-    "question/mcq-403e694b6080f71c890858b4/opening@e595382dde58b96532279ed5deb7946bc5aceec99401a2c389b9ed2278bc1663": {
-      "firstSix": "Additional studies are needed before memantine",
-      "locator": "p. 911",
-      "sha256": "32d6247a217dead6647b7793cf1afc2e21c5dd6eceef4610c23f792bd551be6e",
-      "source": "Hazzard 8e"
-    },
     "question/mcq-403e694b6080f71c890858b4/opening@fb37a072ff5f5a0c06486651e3dd88040948598bfcc6deb279ba1202a8bd34ee": {
-      "firstSix": "AChEIs have not been shown to",
-      "locator": "p. 911",
-      "sha256": "3e55c08f04c9300592da150b579b310f8e7ed99c576b2ab58168b1460124e0f5",
-      "source": "Hazzard 8e"
-    },
-    "question/mcq-403e694b6080f71c890858b4/option/0@fb37a072ff5f5a0c06486651e3dd88040948598bfcc6deb279ba1202a8bd34ee": {
       "firstSix": "AChEIs have not been shown to",
       "locator": "p. 911",
       "sha256": "3e55c08f04c9300592da150b579b310f8e7ed99c576b2ab58168b1460124e0f5",
@@ -3898,12 +3850,6 @@
       "firstSix": "The time frames are not exact",
       "locator": "p. 1016",
       "sha256": "f640df34ac4ee39744810172bfe781f098c650971d741f9c394768336f832edf",
-      "source": "Hazzard 8e"
-    },
-    "question/mcq-d0f6fae5fcbe47628b8351c9/option/2@bb4fe5e9479d608b49ec83524b080bf9919343a748749e57df132e1d88463fbf": {
-      "firstSix": "If someone has had a single",
-      "locator": "p. 1016",
-      "sha256": "c893f61228e1ab2829048c9d2dda8846f7afabb7ff2eb3339f978fa40ccc7a33",
       "source": "Hazzard 8e"
     },
     "question/mcq-d1cec195d03328bf15f54677/key-note@1b685bf682b17590a28b66dfb56de484b90fb662a5c2b89ed1c372ae738839f9": {
@@ -6626,12 +6572,6 @@
       "sha256": "81915a907d679544c16c915a0812bdcce049c53374d1c74830ecb35ddc30a43d",
       "source": "Harrison 22e"
     },
-    "question/mcq-13327a29535d18ffb684c32a/option/3@ac76b2a76713d24bb52d5f942b1a04bd2a4ca2064e9728c733ffc37a85badbf0": {
-      "firstSix": "Avoid Moderate Strong Megestrol Minimal effect",
-      "locator": "PDF p. 8",
-      "sha256": "309dc006a2c542a84210dfc9e20e6863db396a6bce1374ef4ef4766047925fa6",
-      "source": "exam-cited/Medications - Beers Criteria 2019 (old, replaced by 2023).pdf"
-    },
     "question/mcq-13fabc9f0d6f8fd34d20852e/key-note@6e21f3f1d06456a1b7edd433775855eae900dd3c4cc4fc910b5d61761da0c8ea": {
       "continues": true,
       "firstSix": "The UK Brain Bank criteria use",
@@ -6975,12 +6915,6 @@
       "sha256": "bfe771c0db107f672f70b8483b362f79b963b99c9d474a62aca834eb1e1ebc92",
       "source": "Hazzard 8e"
     },
-    "question/mcq-6592a4a2447a4a4222a125e5/option/0@c2465f12526a3ae4b21319df14ca8555dc45e8178b1359ba7d4005c2a838fef1": {
-      "firstSix": "Patients at greatest risk are those",
-      "locator": "p. 1392",
-      "sha256": "082b4c50578cd1e3ebdc87ba81e2a8f0d80e4ac8318ef973209a59f9bc7d6d69",
-      "source": "Hazzard 8e"
-    },
     "question/mcq-65c8bffe42c22e000a778db8/option/3@9a3c3d73e6279a6dce85e0bd9a18a0653c3215b5d9de7d47786622a308df58b8": {
       "firstSix": "The proposed screening tool ISAR comprises",
       "locator": "section: RESULTS",
@@ -7003,12 +6937,6 @@
       "firstSix": "IM 2.5 10 mg Sedation anticholinergic",
       "locator": "p. 928",
       "sha256": "267ca3374a3414f6f18bbe15455e70ee056019b454b1b2fb0b4ebb07cae3f7a4",
-      "source": "Hazzard 8e"
-    },
-    "question/mcq-663fcbfa80f7875e874f04c2/option/3@f8bd9a9d54c16880ef0da1bf7eef1c575a3a8b235cbe814b3f73d13fa753a71f": {
-      "firstSix": "IV 0.5 5 High risk of",
-      "locator": "p. 928",
-      "sha256": "8bea7bf8fcebaff016ffefce457c180d878afd84292b21a296f9f4b09eb7cfe6",
       "source": "Hazzard 8e"
     },
     "question/mcq-663fcbfa80f7875e874f04c2/trap@76180af45eb09c2673e0c5cebba6460401305ff0e1ed1e1a732638030fa1778e": {
@@ -7264,12 +7192,6 @@
       "sha256": "7ebf20a1e6c9df48b6727ab43c7f4c4f04e292bdee5c8b3dc7706e6a6b7a0626",
       "source": "Hazzard 8e"
     },
-    "question/mcq-91b98ca785a73e91ef64d8b4/opening@a70c2af83f61e1843a208a8d4804fdecf49eeb6158a30f55815b2585faadd391": {
-      "firstSix": "Patients with IPF most commonly present",
-      "locator": "p. 1231",
-      "sha256": "23a4d6f0e30725d9f52a59fe41306ddcc1ab84ae817457b423eaa05038b8d769",
-      "source": "Hazzard 8e"
-    },
     "question/mcq-91b98ca785a73e91ef64d8b4/option/3@2aa772052756588238e098a3d8e5db9ac8ed0c317e2208c02bff762c36ddd270": {
       "firstSix": "Patients can also have cough fine",
       "locator": "p. 1231",
@@ -7396,19 +7318,7 @@
       "sha256": "8cdcd4c9f8d8375251d03507641b7d0e469a09ac2594d0d7d210396aecf18645",
       "source": "Hazzard 8e"
     },
-    "question/mcq-b779bb4d9377055ce33a959e/trap@136dbccc07f1bcb5eaa56c548d969693b5274a63812c3e0f5357d3d55361b96e": {
-      "firstSix": "With use of either AChEIs or",
-      "locator": "p. 911",
-      "sha256": "ecf029f1e9d3dabf590da8f46c5c6199756fcb957efd123716cadb45ce1fcd1a",
-      "source": "Hazzard 8e"
-    },
     "question/mcq-bec9f7bc700b6732cb9a08cd/opening@abcd811a6b6dbcc6980c7a19adf40d7bc3c808f8771f109fd1abb4ade0e92c12": {
-      "firstSix": "TABLE 44-3 EFFECT OF COMMON DRUGS",
-      "locator": "p. 658",
-      "sha256": "dbe59ee4db5579ee3ea65308d70f45159700bcbe1937c03f4f1af71aefb8fae3",
-      "source": "Hazzard 8e"
-    },
-    "question/mcq-bec9f7bc700b6732cb9a08cd/option/3@59579a9cad9cf93a845df529bcd6f5f821b8db99100999841021ac9bcae3cff7": {
       "firstSix": "TABLE 44-3 EFFECT OF COMMON DRUGS",
       "locator": "p. 658",
       "sha256": "dbe59ee4db5579ee3ea65308d70f45159700bcbe1937c03f4f1af71aefb8fae3",
@@ -22655,12 +22565,6 @@
       "firstSix": "MAO-B inhibitors are generally safe and",
       "locator": "p. 3503",
       "sha256": "8ed87cddd2cd3657e3dad9d7d529b52a41b705654dba451432f9e5ee0411ce2f",
-      "source": "Harrison 22e"
-    },
-    "question/mcq-e37ba64de1c10f62779e63e7/option/3@0e9ecc5fbfce62832e8356e5603495d8cad1d75792496dd3fee3f9ef19d0dd51": {
-      "firstSix": "Physical dependence is indicated by symptoms",
-      "locator": "p. 81",
-      "sha256": "a31aa34f9a8418576d69714bb3ac874533b9d6e3a70f2ecd4a3dae5ad1580140",
       "source": "Harrison 22e"
     },
     "question/mcq-f487d5826d3f57bd7350d653/key-note@df6279222eae5f60b8bf0bd410335683db36976f881cbe773ce4042c51376733": {
