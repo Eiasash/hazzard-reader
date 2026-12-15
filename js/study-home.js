@@ -78,7 +78,7 @@ window.HazzardStudyHome = (() => {
       for(const [i,item] of catalog.entries()){
         sourceIndex=data.sourceIndex[i]??sourceIndex+1;
         Object.assign(item,{topic:cols.topic[i],chapter:cols.chapter[i],sourceIndex,law:cols.law[i]});
-        for(const key of ['topics','source','mockEligible','studyChapter'])if(cols[key][i]!=null)item[key]=cols[key][i];
+        for(const key of ['topics','source','mockEligible','studyChapter','wording'])if(cols[key][i]!=null)item[key]=cols[key][i];
         if(data.examNumbers[i]!=null)item.examNumber=data.examNumbers[i];
       }
       const ids=indexes=>indexes.map(i=>catalog[i].id);

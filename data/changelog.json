@@ -2,6 +2,27 @@
   "schema": 1,
   "releases": [
     {
+      "version": "v804",
+      "date": "2026-12-16",
+      "changes": [
+        "Next questions and Not answered offer revised practice questions once. Earlier results still count. Return to the same question when switching chapter tabs."
+      ]
+    },
+    {
+      "version": "v803",
+      "date": "2026-12-16",
+      "changes": [
+        "117 practice questions on dementia, stroke and pressure injuries rewritten as harder board-style cases with fuller explanations"
+      ]
+    },
+    {
+      "version": "v802",
+      "date": "2026-12-15",
+      "changes": [
+        "Return to the passage you were reading. Notebook opens the saved note. Saved questions include due reviews, and Topics shows where the questions come from."
+      ]
+    },
+    {
       "version": "v801",
       "date": "2026-12-15",
       "changes": [
