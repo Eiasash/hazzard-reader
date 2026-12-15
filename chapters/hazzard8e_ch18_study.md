@@ -311,7 +311,7 @@ Burdensome transfers correlate with feeding tubes, ICU stays, and stage IV press
 
 <details class="study-self-check" data-check-key="18s:7"><summary>What must accompany a pending laboratory test or held chronic medication on a safe discharge summary?</summary>
 
-<strong>Pending test or change rationale, start/stop dates, last dose, responsible reviewer, and contact</strong>—preventing missed results or dropped chronic therapy. (<a href="?chapter=18#p253">p. 253</a>)
+<strong>Pending results, follow-up tests needed, medication rationale, start/stop dates, last dose, and managing-provider contacts</strong>—preventing missed results or dropped chronic therapy. [<a href="?chapter=18#p253">p. 253</a>]
 
 </details>
 
@@ -329,7 +329,7 @@ Burdensome transfers correlate with feeding tubes, ICU stays, and stage IV press
 
 <details class="study-self-check" data-check-key="18s:10"><summary>What do Coleman's CTI and Naylor's TCM share, and how do their delivery clinicians differ?</summary>
 
-<strong>Both combine prep, home visits, and coaching, cutting rehospitalizations ~1/3</strong>; TCM uses advanced practice nurses; CTI uses nurses, social workers, or community health workers. (<a href="?chapter=18#p258">p. 258</a>)
+<strong>Both combine prep, home visits, and coaching, reducing rehospitalizations by about one-third</strong> (Hazzard states both use nurse practitioner home visits [<a href="?chapter=18#p258">p. 258</a>]). TCM uses master's-prepared advanced practice nurses whereas CTI uses a transition coach, usually a nurse, social worker, or community health worker (Ham's [p. 81]).
 
 </details>
 
