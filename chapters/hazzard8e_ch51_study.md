@@ -107,7 +107,7 @@ A **wrist, vertebral, or hip fragility fracture** mandates drug therapy without 
 
 Examine patients routinely for height loss, progressive kyphosis, and occiput-to-wall distance to find silent vertebral fractures.
 
-> Current practice (not the book): Image the spine if height loss reaches **4 cm or more**. Treat after a **hip or vertebral** fracture regardless of BMD. For proximal humerus, pelvis, or distal forearm fractures, treat if osteopenic; individualize if BMD is normal. — UK National Osteoporosis Guideline Group (NOGG), 2022; Osteoporosis Clinician's Guide (LeBoff et al.), 2022.
+> Current practice (not the book): Image the spine if height loss reaches **4 cm or more**. Treat after a **hip or vertebral** fracture regardless of BMD. For proximal humerus, pelvis, or distal forearm fractures, treat if osteopenic; individualize if BMD is normal — UK National Osteoporosis Guideline Group (NOGG); Osteoporosis Clinician's Guide (LeBoff et al.).
 
 ### Secondary causes of osteoporosis
 
@@ -229,7 +229,7 @@ no: Screen women >65 yr, at-risk postmenopausal women <65 yr, and at-risk men wi
 When osteoporosis, acute compression fracture, Z-score ≤ -2.0, or male osteoporosis is found, run targeted secondary-cause laboratory tests (p. 768)
 ```
 
-<p class="section-sources">Sources: <a href="?chapter=51#p768">Hazzard pp. 768–772</a> (<a href="?chapter=51#book-table-51-3">Table 51-3</a>, <a href="?chapter=51#book-table-51-4">Table 51-4</a>, <a href="?chapter=51#book-figure-51-7">Figure 51-7</a>); <a href="?chapter=97#p1532">Hazzard Ch. 97 p. 1532</a>; diabetes: <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC8979902/">NOGG guideline, 2022</a>; DXA precision error: <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC9546973/">LeBoff et al., Osteoporos Int, 2022</a></p>
+<p class="section-sources">Sources: <a href="?chapter=51#p768">Hazzard pp. 768–772</a> (<a href="?chapter=51#book-table-51-3">Table 51-3</a>, <a href="?chapter=51#book-table-51-4">Table 51-4</a>, <a href="?chapter=51#book-figure-51-7">Figure 51-7</a>); <a href="?chapter=97#p1532">Hazzard Ch. 97 p. 1532</a>; <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC12417299/">NOGG UK clinical guideline, 2024</a>; DXA precision error: <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC9546973/">LeBoff et al., Osteoporos Int, 2022</a></p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-0dd3353be9d7e981544cb1cf,mcq-4b4661426332a286351b76b3,mcq-3bde7ff46a9992e97fc59c24,mcq-f61f4503b91e103bbd6d96d0">Asked 4x · 2026, 2025, 2023, 2022</a></p>
 
 ## Lifestyle, nutrition, and fracture prevention
@@ -309,7 +309,7 @@ Efficacy persists at age ≥75 with fewer falls than placebo. It was also studie
 
 Unlike bisphosphonates, **denosumab is not incorporated into bone**. Its effect wanes once stopped: protection returns to pretreatment levels 12 months after stopping. Fracture risk then rises markedly, especially after a prior vertebral fracture. Stopping can trigger multiple rebound vertebral fractures. Transition promptly to another antiresorptive before stopping denosumab.
 
-> Current practice (not the book): Denosumab never gets a holiday and requires follow-on antiresorptive therapy if stopped. A boxed warning highlights **severe hypocalcemia** in advanced chronic kidney disease (eGFR <30 mL/min/1.73 m²), requiring close calcium monitoring. — UK National Osteoporosis Guideline Group (NOGG), 2022; Prolia product information (European Medicines Agency) and prescribing information, 2026.
+> Current practice (not the book): Denosumab never gets a holiday and requires follow-on antiresorptive therapy if stopped. A boxed warning highlights **severe hypocalcemia** in advanced chronic kidney disease (eGFR <30 mL/min/1.73 m²), requiring close calcium monitoring — Prolia prescribing information.
 
 ### Bone-forming (anabolic) agents
 
@@ -339,7 +339,7 @@ Romosozumab (210 mg SC monthly for 12 doses) blocks sclerostin to increase forma
 | Alendronate 70 mg oral weekly | ~50% hip and vertebral | Esophageal irritation, avoid below eGFR 35 mL/min |
 | Risedronate 35 mg weekly or 150 mg monthly | 41–49% vertebral, 36% nonvertebral | Approved for glucocorticoid osteoporosis |
 | Ibandronate 150 mg monthly or 3 mg IV q3mo | ~50% vertebral | No proven hip or nonvertebral reduction; gastrointestinal upset |
-| Zoledronic acid 5 mg IV yearly | 70% vertebral, 41% hip | Post-infusion flu-like reaction, avoid below eGFR 35 mL/min |
+| Zoledronic acid 5 mg IV yearly | Vertebral fractures reduced by 70%. Hip fractures reduced by 41%. | A flu-like reaction can follow infusion. Contraindicated at creatinine clearance below 35 mL/min or with acute renal impairment<span class="study-source-link"> — Reclast label</span>. |
 | Denosumab 60 mg SC q6mo | 68% vertebral, 40% hip, 20% nonvertebral | Rebound vertebral fractures if stopped: move to another antiresorptive first; hypocalcemia in advanced CKD |
 | Teriparatide 20 mcg SC daily | 65% vertebral, 53% nonvertebral | 2-year limit (3 years in Israel if risk stays high), rat osteosarcoma |
 | Abaloparatide 80 mcg SC daily | 86% vertebral, 43% nonvertebral | 2-year maximum |
@@ -365,7 +365,7 @@ Extension trials after ≥6 years of bisphosphonates showed similar fracture rat
 | Atypical femoral fracture (AFF) | 3.2–50 per 100,000 person-yr (>100 with long-term use) | Image both femurs for thigh or groin pain |
 | Bisphosphonate drug holiday | 3–5 years (low/moderate risk) | High risk may benefit beyond 5 years |
 
-> Current practice (not the book): Reassess after **5 years of oral** or 3 years of intravenous bisphosphonate. The clinician’s guide continues up to 10 years (oral) or 6 years (IV) if high fracture risk persists (T-score ≤−2.5 and/or recent fracture). Denosumab gets no holiday, and denosumab or an anabolic course is followed by an antiresorptive. — UK National Osteoporosis Guideline Group (NOGG), 2022.
+> Current practice (not the book): Reassess after **5 years of oral** or 3 years of intravenous bisphosphonate. If fracture risk remains high (T-score ≤−2.5 or a recent fracture), consider continuing for up to 10 years orally or 6 years with annual intravenous zoledronic acid — Osteoporosis Clinician’s Guide (LeBoff et al.). Denosumab gets no holiday, and denosumab or an anabolic course is followed by an antiresorptive — UK National Osteoporosis Guideline Group (NOGG).
 
 ```chart
 type: bar
@@ -387,7 +387,7 @@ no: Start antiresorptive therapy and follow agent-specific continuation rules: a
 On long-term bisphosphonate or denosumab: evaluate any thigh or groin pain with X-rays of both femurs (then MRI or bone scan if negative) for atypical femoral fracture (p. 776)
 ```
 
-<p class="section-sources">Sources: <a href="?chapter=51#p773">Hazzard pp. 773–777</a> (<a href="?chapter=51#book-table-51-5">Table 51-5</a>); raloxifene and ibandronate limits: <a href="https://www.ema.europa.eu/en/medicines/human/EPAR/evista">Evista</a> and <a href="https://www.ema.europa.eu/en/medicines/human/EPAR/bonviva">Bonviva product information</a>, 2025 and 2024; denosumab rebound: <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC8979902/">NOGG guideline, 2022</a>; denosumab boxed warning in advanced kidney disease: Prolia prescribing information, FDA, 2026; imaging both femurs: <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC9546973/">LeBoff et al., Osteoporos Int, 2022</a>; <a href="https://pharmaceuticalreg.health.gov.il/api/pharmaregistration/IsraelDrugs/Rishum01_21_34206325.pdf#page=2">Terrosa prescribing information, Ministry of Health</a>.</p>
+<p class="section-sources">Sources: <a href="?chapter=51#p773">Hazzard pp. 773–777</a> (<a href="?chapter=51#book-table-51-5">Table 51-5</a>); raloxifene and ibandronate limits: <a href="https://www.ema.europa.eu/en/medicines/human/EPAR/evista">Evista</a> and <a href="https://www.ema.europa.eu/en/medicines/human/EPAR/bonviva">Bonviva product information</a>, 2025 and 2024; denosumab rebound and bisphosphonate reassessment: <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC12417299/">NOGG UK clinical guideline, 2024</a>; denosumab boxed warning in advanced kidney disease: Prolia prescribing information, FDA, 2026; imaging both femurs and bisphosphonate reassessment: <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC9546973/">LeBoff et al., Osteoporos Int, 2022</a>; <a href="https://pharmaceuticalreg.health.gov.il/api/pharmaregistration/IsraelDrugs/Rishum01_21_34206325.pdf#page=2">Terrosa prescribing information, Ministry of Health</a>.</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-50371b2acb85b22aca082547,mcq-b9e9379a1932f5609365e505,mcq-8d483913bdc5a9afe5b428bb,mcq-3bde7ff46a9992e97fc59c24,mcq-54dfe84830860d7279d79548,mcq-4f755479112a3e00ce0716a7,mcq-d445375f0e6d51ddd11cf38f">Asked 7x · 2026, 2024, 2023, 2022, 2021, 2020</a></p>
 
 ## Osteoporosis in nursing homes
@@ -470,13 +470,13 @@ Risk factors or prior fractures strongly justify drug therapy in long-term care.
 
 <details class="study-self-check" data-check-key="51s:recall-1"><summary>How does the WHO classify DXA T-scores, why is the T-score (not Z-score) used in older adults, and what share of hip fractures occur above the osteoporosis threshold?</summary>
 
-<strong>Normal ≥−1.0, osteopenia &lt;−1.0 to &gt;−2.5, osteoporosis ≤−2.5</strong> (severe adds fragility fracture); young-adult T-scores expose age-related loss, yet &gt;50% of hip fractures occur &gt;−2.5. (<a href="?chapter=51#p759">p. 759</a>)
+<strong>World Health Organization (WHO) dual-energy x-ray absorptiometry (DXA) T-score categories: normal &gt;−1, osteopenia ≤−1 but &gt;−2.5, osteoporosis ≤−2.5, and severe osteoporosis ≤−2.5 plus a fragility fracture [<a href="?chapter=51#p760">p. 760</a>].</strong> T-scores compare bone mineral density (BMD) with the young-adult peak, revealing age-related bone loss [<a href="?chapter=51#p759">p. 759</a>]. A Z-score can mask that loss because it compares people with peers of the same age and sex. Greater than 50% of all hip fractures occur at T-scores better than −2.5 [<a href="?chapter=51#p759">p. 759</a>].
 
 </details>
 
 <details class="study-self-check" data-check-key="51s:recall-2"><summary>How long do cortical and trabecular resorption and a full bone remodeling cycle last, and how do RANKL, osteoprotegerin, and sclerostin regulate bone cells?</summary>
 
-<strong>~30 days cortical, 43 trabecular resorption; 6–9 months remodeling;</strong> RANKL drives osteoclasts (blocked by OPG decoy), while sclerostin inhibits Wnt osteoblast formation. (<a href="?chapter=51#p762">p. 762</a>)
+<strong>Resorption lasts ~30 days in cortical bone [<a href="?chapter=51#p762">p. 762</a>].</strong> Trabecular resorption lasts ~43 days [<a href="?chapter=51#p762">p. 762</a>]. The full remodeling cycle lasts 6–9 months [<a href="?chapter=51#p763">p. 763</a>]. RANKL activates osteoclasts (blocked by the osteoprotegerin decoy receptor) [<a href="?chapter=51#p764">p. 764</a>]. Sclerostin inhibits Wnt osteoblast formation [<a href="?chapter=51#p762">p. 762</a>].
 
 </details>
 
@@ -498,7 +498,7 @@ Risk factors or prior fractures strongly justify drug therapy in long-term care.
 
 <details class="study-self-check" data-check-key="51s:recall-5"><summary>Which fragility fractures trigger osteoporosis pharmacotherapy without requiring a DXA scan first, and what is the first-year repeat fracture risk?</summary>
 
-<strong>Hip, vertebral, or wrist fragility fractures warrant therapy without DXA</strong> (or osteopenic pelvis, proximal humerus) because first-year repeat fracture risk is 20%. (<a href="?chapter=51#p768">p. 768</a>)
+<strong>Wrist, vertebral, or hip fragility fractures warrant therapy without BMD testing [<a href="?chapter=51#p768">p. 768</a>].</strong> Overall repeat fracture risk within the first year is 20% [<a href="?chapter=51#p768">p. 768</a>].
 
 </details>
 
@@ -566,13 +566,13 @@ Risk factors or prior fractures strongly justify drug therapy in long-term care.
 
 <details class="study-self-check" data-check-key="51s:recall-14"><summary>How is osteonecrosis of the jaw defined, and how do you recognize and evaluate a suspected atypical femoral fracture?</summary>
 
-<strong>ONJ: exposed necrotic jawbone unhealed ≥8 weeks; AFF: lateral transverse subtrochanteric/diaphyseal stress fracture</strong> (cortical thickening); evaluate thigh/groin pain with bilateral femur X-rays (then MRI). (<a href="?chapter=51#p776">p. 776</a>)
+<strong>ONJ is exposed, necrotic maxillofacial bone that does not heal within 8 weeks [<a href="?chapter=51#p777">p. 777</a>].</strong> AFFs are transverse/short oblique lateral subtrochanteric or diaphyseal stress fractures with cortical thickening [<a href="?chapter=51#p777">p. 777</a>]. Evaluate thigh or groin pain with an X-ray [<a href="?chapter=51#p776">p. 776</a>]. A bone scan or MRI may be needed [<a href="?chapter=51#p776">p. 776</a>].
 
 </details>
 
-<details class="study-self-check" data-check-key="51s:recall-15"><summary>When is a bisphosphonate drug holiday considered, and what are Hazzard's vitamin D repletion thresholds and first-line drugs in nursing homes?</summary>
+<details class="study-self-check" data-check-key="51s:recall-15"><summary>When is a bisphosphonate drug holiday considered, and what are the vitamin D repletion thresholds and first-line drugs in nursing homes?</summary>
 
-<strong>Holiday at 3–5 yr (low/moderate risk);</strong> nursing homes: ≥800 IU D, 1,200 mg Ca (≤50 nmol/L→2,000; ≤30→50,000 load, 3,000–4,000), bisphosphonates first-line (IV aids adherence). (<a href="?chapter=51#p777">p. 777</a>)
+<strong>Consider a bisphosphonate holiday after 3–5 years in low- or moderate-risk patients [<a href="?chapter=51#p777">p. 777</a>].</strong> Nursing-home residents should receive ≥800 IU/day vitamin D plus 1,200 mg/day calcium [<a href="?chapter=51#p778">p. 778</a>]. If 25(OH) vitamin D is ≤50 nmol/L, start 2,000 IU/day [<a href="?chapter=51#p778">p. 778</a>]. If ≤30 nmol/L, give a 50,000 IU loading dose then 3,000–4,000 IU/day [<a href="?chapter=51#p778">p. 778</a>]. Bisphosphonates are first-line, with IV dosing improving adherence [<a href="?chapter=51#p778">p. 778</a>].
 
 </details>
 

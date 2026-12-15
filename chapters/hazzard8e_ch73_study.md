@@ -167,7 +167,7 @@ In the right ventricle, myocyte loss lowers mass, while stiffer pulmonary arteri
 | Resting LV systolic function | Preserved global LVEF, asynchronous relaxation | Regional wall-motion abnormalities |
 | Diastolic transmitral pattern | Delayed relaxation, S4 past age 75 | Pseudonormalized or restrictive filling |
 | Right ventricle | Lower mass and TAPSE, preserved EF | — |
-| Ectopy on testing | Benign APBs (88%) and exercise PVCs (>50%) | Sustained or ischemic arrhythmias |
+| Ectopy on testing | Atrial premature beats in 88% on ambulatory monitoring. Isolated exercise-related ventricular beats in more than half of screened adults over age 80. | — |
 
 **Algorithm — separating normal cardiac aging from pathology on echo and stress testing (p. 1120–1124, 1127)**
 
@@ -408,13 +408,13 @@ Cardiovascular aging lowers the threshold for overt disorders even when some fin
 
 <details class="study-self-check" data-check-key="73s:recall-5"><summary>How do physiologic valvular regurgitation, aortic sclerosis, gross MAC, and coronary atherosclerosis separate aging from disease?</summary>
 
-<strong>Trivial/mild central regurgitation (90% by 80) is normal</strong>; coronary atherosclerosis and gross MAC (≤40% women >90y, 4:1 F:M) signal disease, while aortic sclerosis (1.5× mortality) only simulates it. (<a href="?chapter=73#p1120">p. 1120</a>)
+<strong>Trivial or mild central regurgitation can reflect normal aging</strong>, with multivalvular regurgitation in 90% of apparently healthy adults by age 80. [<a href="?chapter=73#p1120">p. 1120</a>] Coronary atherosclerosis and gross MAC suggest disease, with gross MAC in up to 40% of women older than 90 and a female-to-male ratio of 4 to 1. [<a href="?chapter=73#p1119">pp. 1119–1120</a>] Aortic sclerosis can mimic valve disease without significant obstruction and is associated with 1.5-fold cardiovascular mortality. [<a href="?chapter=73#p1119">p. 1119</a>]
 
 </details>
 
 <details class="study-self-check" data-check-key="73s:recall-6"><summary>How do resting versus peak heart rate, ECG intervals, diastolic filling, and wall motion behave in healthy older adults?</summary>
 
-<strong>Resting HR stays preserved; peak HR falls</strong> (208−0.7×age), PR/QRS/QT prolong (LAD), delayed relaxation is normal, but regional wall-motion abnormalities signal disease. (<a href="?chapter=73#p1121">p. 1121</a>)
+<strong>Resting HR stays preserved; peak HR falls</strong> (208−0.7×age), PR/QRS/QT prolong (LAD), delayed relaxation is normal, but regional wall-motion abnormalities signal disease. [<a href="?chapter=73#p1121">pp. 1121–1124</a>]
 
 </details>
 

@@ -183,7 +183,7 @@ Although healthy lung function declines with age, targeted measures slow acceler
 | **Support linked organs and oxygenation** | Treat heart failure, prevent osteoporotic vertebral fractures that restrict the thorax, and give oxygen if hypoxic |
 | **Refer for rehabilitation** | Cardiac and pulmonary rehabilitation (exercise, education, nutrition, psychosocial support) mitigates decline after acute illness |
 
-> Current practice (not the book): Israel recommends 20-valent pneumococcal conjugate vaccine (PCV20) from age 65 (or 18 with chronic lung disease) and discussing respiratory syncytial virus (RSV) vaccination from age 60, plus ages 18–59 at increased risk including COPD — Ministry of Health pneumococcal vaccine guide, May 2025 (PCV20).
+> Current practice (not the book): Israel recommends 20-valent pneumococcal conjugate vaccine (PCV20) from age 65 (or 18 with chronic lung disease) and discussing respiratory syncytial virus (RSV) vaccination from age 60, plus ages 18–59 at increased risk including COPD — Ministry of Health pneumococcal vaccine guide, May 2025 (PCV20)<span class="study-source-link"> and <a href="https://www.gov.il/BlobFolder/policy/rsv-vaccine/he/files_publications_units_epidemiology_vaccine_guidelines_380_RSV_vaccine.pdf">RSV vaccine guide, August 2026</a> (RSV)</span>.
 
 > Current practice (not the book): In Israel, pulmonary rehabilitation is in the national health basket, funded by the health maintenance organization (HMO), with specialist or family-physician referral and ambulatory hospital-based options — Ministry of Health pulmonary rehabilitation page, 2026.
 
