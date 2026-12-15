@@ -2514,24 +2514,6 @@
       "sha256": "705e423d4ce6e254b9a9d88dee917a78363e27428f28dad6415598789578ffbd",
       "source": "guidelines/4AT-user-guide-the4AT.html"
     },
-    "question/mcq-0e0f6104914f1574748f70fe/option/3@6b78fb57b4835bbadb07f3a254c603da8527f61cc49cc64958e9bfe73e181533": {
-      "firstSix": "However in the phase III PARAGON",
-      "locator": "p. 1188",
-      "sha256": "d8208524d9b9373259d3fb0ff7215cc5cec468662560439f48cbf838cda7e183",
-      "source": "Hazzard 8e"
-    },
-    "question/mcq-0e0f6104914f1574748f70fe/option/3@bdd4de5c2faaf451e5fc3e45f133a31b4e8f34910e58da6c1d284ca233e88926": {
-      "firstSix": "Over a median of 26.2 months",
-      "locator": "p. 1188",
-      "sha256": "a03eda3bb01812582a97b136d3802f5f1457de0230a28c5654a222e78cc5c666",
-      "source": "Hazzard 8e"
-    },
-    "question/mcq-0e0f6104914f1574748f70fe/trap@04fb74a10b9a970a41dc6c2b93aab998842dd5df338ceae47e037f393b738af6": {
-      "firstSix": "However in the phase III PARAGON",
-      "locator": "p. 1188",
-      "sha256": "d8208524d9b9373259d3fb0ff7215cc5cec468662560439f48cbf838cda7e183",
-      "source": "Hazzard 8e"
-    },
     "question/mcq-19128471fccacb87ec9849ba/opening@8df15ec9a65e277ec7aa1c9972e90f383617e9bb17b785d1557d40ba7bc06565": {
       "firstSix": "A realistic goal is weight loss",
       "locator": "p. 786",
@@ -3993,12 +3975,6 @@
       "locator": "p. 1272",
       "sha256": "3486edb5a7196448b04ffafd55a1cf9fad1f03bf3a373d898c80a99c1b0acf93",
       "source": "Hazzard 8e"
-    },
-    "question/mcq-48c74acc47295a8240b1d8bc/option/0@66b67cbf6be75aed761111147b1a06601e31e3cbebd5c88b86cf48d2e496a386": {
-      "firstSix": "Phar macologic diuretics selectively impair Na-Cl",
-      "locator": "p. 346",
-      "sha256": "9d0e5f52b34e7a3418366ed026a4f4eb6fbdcbbd6d8f24739d5ee8c7e623446f",
-      "source": "Harrison 22e"
     },
     "question/mcq-4a31aec84848c723a049cc01/opening@6c5416553d8b27966030ab214e72cb3bc50e0e571c9f5acd7e0f4357f579b441": {
       "firstSix": "בתקופת ההמתנה יש להקפיד על מניעת",
@@ -51699,12 +51675,6 @@
       "sha256": "d8a1d900c654a8c668dac3dc4e8ad12e90c50d4aa136bb619201eb9205b279b9",
       "source": "Hazzard 8e"
     },
-    "question/mcq-511a752a1da30fb3b5a77293/option/1@d9ecf61d86f2f8191f6340f2142cca744263d5fd0efb42f284b87cf02192e9c2": {
-      "firstSix": "The most common and important side",
-      "locator": "p. 1182",
-      "sha256": "87e647529d0f73370654eb349108b8dece79d3d2b67ca6cf39ec39841ec22049",
-      "source": "Hazzard 8e"
-    },
     "question/mcq-590fd27e073f24bf2d056d2b/opening@16c369a382761d4cb6cc66bde1e38842d695ed3397da48e87d1813f1b4095b34": {
       "firstSix": "Congenital forms of neutropenia include Kost",
       "locator": "p. 457",
@@ -86826,6 +86796,42 @@
       "firstSix": "Impulsive rash or careless actions B",
       "sha256": "4e363f6d05f5916a7855afadc1b20ec39c41626f056110a0142cc056955baa39"
     },
+    "question/mcq-00e8dfdf8adec2ded435f657/opening@a38b5296ce38ff5be74b432567ea2fe092839470a76c4568251f345388a68abc": {
+      "source": "guidelines/NICE-NG128-2019-stroke-TIA-recommendations.html",
+      "locator": "section: 1.6.4",
+      "firstSix": "People with acute stroke who are",
+      "sha256": "aa9d0bca7dc859210f32882db95604c387cd3861b484004b8645d1ac37456453"
+    },
+    "question/mcq-00e8dfdf8adec2ded435f657/option/0@a638e02acd4a7acf743d985d76ce17198f622162ae58a5b85a2690b86dba0ed3": {
+      "source": "Hazzard 8e",
+      "locator": "p. 451",
+      "firstSix": "There is currently no evidence to",
+      "sha256": "3668f047b4c5dedbb950111f0b89eaae60ee29c9c7fab4ec4ce1b89da2151eeb"
+    },
+    "question/mcq-00e8dfdf8adec2ded435f657/option/1@e52e15e5bbbec60e3d1172cf5eb427caa6e47b50cb689f454982846095c9a07f": {
+      "source": "exam-cited/Stroke rehab handbook 2020 - 6 Medical complications.pdf",
+      "locator": "PDF p. 21",
+      "firstSix": "Assessment of Swallowing Post Stroke at",
+      "sha256": "68698af02d68f5c7d20ddf87dedda7ced1b3827327457cb766d7c25cf8fd957c"
+    },
+    "question/mcq-00e8dfdf8adec2ded435f657/option/2@4d69da67ba3cde838f058d8bab4b1fc1e77d84c2ed1c096908bc68c8b332bf26": {
+      "source": "guidelines/NICE-NG128-2019-stroke-TIA-recommendations.html",
+      "locator": "section: 1.6.4",
+      "firstSix": "People with acute stroke who are",
+      "sha256": "aa9d0bca7dc859210f32882db95604c387cd3861b484004b8645d1ac37456453"
+    },
+    "question/mcq-00e8dfdf8adec2ded435f657/option/3@ae3d34c3c6a441834dc02db1df59022adc9d834305d4130b8ad11d682533feed": {
+      "source": "Hazzard 8e",
+      "locator": "p. 451",
+      "firstSix": "Enteral nutrition the delivery of nutritive",
+      "sha256": "5a06ee4622807428af1b0c2bf84d7431f4df8e21eaf7a7aff8368c8be45f6c43"
+    },
+    "question/mcq-00e8dfdf8adec2ded435f657/trap@ebef3431ef8c82fc608cb803f914263db5f95d2bf69943e43c018aae6c56fa47": {
+      "source": "guidelines/NICE-NG128-2019-stroke-TIA-recommendations.html",
+      "locator": "section: 1.6.4",
+      "firstSix": "People with acute stroke who are",
+      "sha256": "aa9d0bca7dc859210f32882db95604c387cd3861b484004b8645d1ac37456453"
+    },
     "question/mcq-019c43c6ebe37568e7367e39/opening@a54546cdd33379546d1fe5cd38f353cc4f43ffac17405f98c3e2210155ecd789": {
       "source": "guidelines/ESVS-2023-carotid-vertebral-guideline-Naylor-EJVES-fulltext.pdf",
       "locator": "PDF p. 37",
@@ -86993,6 +86999,48 @@
       "locator": "PDF p. 8",
       "firstSix": "Calcium and vitamin D supplementation are",
       "sha256": "58872fc5d8e48e46a99ef952cab2025b181e13da2cef5c723bfa6bb73f754e13"
+    },
+    "question/mcq-047872f11d6b27f692e785e8/opening@0e6398f58896a79e44718506f3209e7bd2a85ae490b1bf710eba4867986b125a": {
+      "source": "exam-cited/Stroke rehab handbook 2020 - 1 Clinical consequences.pdf",
+      "locator": "PDF p. 11",
+      "firstSix": "Moreover patients with non-dominant hemispheric lesions",
+      "sha256": "cc32e91c7e672edb4ff41a3bef32a243b13c1a6ca1fadc5f4258b92aab6afcc6"
+    },
+    "question/mcq-047872f11d6b27f692e785e8/opening@4d3802a6db6160f88fd069f5359c5ffc630a18961cab8f1b6b82c30788934902": {
+      "source": "exam-cited/Stroke rehab handbook 2020 - 1 Clinical consequences.pdf",
+      "locator": "PDF p. 11",
+      "firstSix": "Moreover patients with non-dominant hemispheric lesions",
+      "sha256": "cc32e91c7e672edb4ff41a3bef32a243b13c1a6ca1fadc5f4258b92aab6afcc6"
+    },
+    "question/mcq-047872f11d6b27f692e785e8/option/0@6508dcc4000bfea1e08846b0a58add9e5ae14029cca6ac3472538b0a3a9d4469": {
+      "source": "exam-cited/Stroke rehab handbook 2020 - 1 Clinical consequences.pdf",
+      "locator": "PDF p. 13",
+      "firstSix": "It is characterized by fluent speech",
+      "sha256": "7b022c319413df3e9c6793e6463d29163001c771dca9bd9f68e53cd0dc291922"
+    },
+    "question/mcq-047872f11d6b27f692e785e8/option/1@67ff0e6d410410edc4f53b8995e412bb271b2b1a78cb12532263b93c48e39e51": {
+      "source": "exam-cited/Stroke rehab handbook 2020 - 1 Clinical consequences.pdf",
+      "locator": "PDF p. 11",
+      "firstSix": "The patient may not observe turn-taking",
+      "sha256": "2b44637c2a16ea27a401f4d44688789fbcb75831f240f28d6fbc1621133a69aa"
+    },
+    "question/mcq-047872f11d6b27f692e785e8/option/2@6775f46310b7e4c3029cdd28e91d138e17b2903c3d0eeca06c0791cff6626046": {
+      "source": "exam-cited/Stroke rehab handbook 2020 - 1 Clinical consequences.pdf",
+      "locator": "PDF p. 15",
+      "firstSix": "Verbal or semantic paraphasias word substituted",
+      "sha256": "0fea1004766939f3497f7cc10ea2a680609517458b5e2f37a35af4eaf079c1a8"
+    },
+    "question/mcq-047872f11d6b27f692e785e8/option/3@c6f8045dc9939029e75b4f899a64ef77270ca80cbcc6afbcc95248863f464740": {
+      "source": "exam-cited/Stroke rehab handbook 2020 - 1 Clinical consequences.pdf",
+      "locator": "PDF p. 15",
+      "firstSix": "Verbal Commonly associated with Broca's aphasia",
+      "sha256": "d1c36df6476031febeac88ef3ce7cb49f31de8a1284525c3f0af648d28ffdd77"
+    },
+    "question/mcq-047872f11d6b27f692e785e8/trap@ca1a75969a2f6ae96cb175d0641ee422cd6c5a262a8b786c510e01449d80f3c0": {
+      "source": "exam-cited/Stroke rehab handbook 2020 - 1 Clinical consequences.pdf",
+      "locator": "PDF p. 11",
+      "firstSix": "The patient may not observe turn-taking",
+      "sha256": "2b44637c2a16ea27a401f4d44688789fbcb75831f240f28d6fbc1621133a69aa"
     },
     "question/mcq-049b9ddc025b8cdb42f9eb0c/opening@0807701acb555532af9d85e8dd5589745e573ec6f6eff57c620d9c7459867176": {
       "source": "guidelines/PMC11157782-Parkinson-guideline-2024-fulltext.xml",
@@ -87197,6 +87245,48 @@
       "locator": "PDF p. 52",
       "firstSix": "If CT/MRI shows acute ischaemia or",
       "sha256": "7092895d404905645cb6767ecb8e2d3ef27683c83aa9303df9edb257f9eb40f1"
+    },
+    "question/mcq-076a54af383d795f6c9ef935/opening@870f67a8c35b664538b599b5a79bcb64a975deadda11d03f24da2a1848682efd": {
+      "source": "exam-cited/Stroke rehab handbook 2020 - 1 Clinical consequences.pdf",
+      "locator": "PDF p. 6",
+      "firstSix": "Contralateral weakness/sensory loss affecting distal contralateral",
+      "sha256": "f6d1f54ed5b852dfa8cdc95862e0fd6cee865412d56db2ce8252d7295b1bed31"
+    },
+    "question/mcq-076a54af383d795f6c9ef935/opening@bac99e203d55cf65fb2c0464c0b22df88087c41aaa8348a7a56f10e5a676e9e7": {
+      "source": "exam-cited/Stroke rehab handbook 2020 - 1 Clinical consequences.pdf",
+      "locator": "PDF p. 13",
+      "firstSix": "A transcortical aphasia is characterized by",
+      "sha256": "992f3b57b2c6d08addd3c104895320889f81cefd32bbf2c7e62aa88e63cbaae7"
+    },
+    "question/mcq-076a54af383d795f6c9ef935/option/0@ad630bca5836262be40a28ee2852fc437fb717d9f5d110b615c6cfd0ea526e1f": {
+      "source": "exam-cited/Stroke rehab handbook 2020 - 1 Clinical consequences.pdf",
+      "locator": "PDF p. 12",
+      "firstSix": "Typically a stroke to the area",
+      "sha256": "46eeb4a92dd487c3343ab6364950cf8eea5fafbfabd5615b0ee088f26e6753c8"
+    },
+    "question/mcq-076a54af383d795f6c9ef935/option/1@17cebf634fcf43599fb15b46cf0b5d911156ada77efd11a0378f77938ebb87c5": {
+      "source": "exam-cited/Stroke rehab handbook 2020 - 1 Clinical consequences.pdf",
+      "locator": "PDF p. 13",
+      "firstSix": "It is characterized by fluent speech",
+      "sha256": "7b022c319413df3e9c6793e6463d29163001c771dca9bd9f68e53cd0dc291922"
+    },
+    "question/mcq-076a54af383d795f6c9ef935/option/2@48516fe910c5a9cc0efd4b9d2b82694c58534291d7e565ebdd1e7efdcf9c9097": {
+      "source": "exam-cited/Stroke rehab handbook 2020 - 1 Clinical consequences.pdf",
+      "locator": "PDF p. 6",
+      "firstSix": "Contralateral weakness/sensory loss affecting distal contralateral",
+      "sha256": "f6d1f54ed5b852dfa8cdc95862e0fd6cee865412d56db2ce8252d7295b1bed31"
+    },
+    "question/mcq-076a54af383d795f6c9ef935/option/3@52602c9c7ca38aa0a5e74bcf84b9790b49838b2842007e54875253050533fdd1": {
+      "source": "exam-cited/Stroke rehab handbook 2020 - 1 Clinical consequences.pdf",
+      "locator": "PDF p. 13",
+      "firstSix": "Conduction Aphasia Conduction aphasia is seen",
+      "sha256": "ce90b7a661f1d876920df9b2536e19a0c008013fafa4d5c3281d48604affc810"
+    },
+    "question/mcq-076a54af383d795f6c9ef935/trap@700d593a3285cebaea200d18e359d90579ea4fa280067691fb8eabed02c031cf": {
+      "source": "exam-cited/Stroke rehab handbook 2020 - 1 Clinical consequences.pdf",
+      "locator": "PDF p. 12",
+      "firstSix": "Typically a stroke to the area",
+      "sha256": "46eeb4a92dd487c3343ab6364950cf8eea5fafbfabd5615b0ee088f26e6753c8"
     },
     "question/mcq-07fe2e1a5ab3a4dfc9a75e19/opening@894d6598556d00477d3bb7f79f7c5cd4df1427b81930fc038891ef1862ce5883": {
       "source": "Hazzard 8e",
@@ -87474,6 +87564,48 @@
       "firstSix": "For example depression in dementia is",
       "sha256": "5aac26411151bd2fc9115d7002a96d8d6f736b66f8e56e77f54ab6d94ea85ecf"
     },
+    "question/mcq-0c3faceebf5564cd197f4fe2/opening@814453408a3664b5ce30fc66f4fd6cbd833ae2dab78a68335f58e0bea85a2535": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1177",
+      "firstSix": "TABLE 76-8 NONPHARMACOLOGIC ASPECTS OF HEART",
+      "sha256": "6fcb93d63b520842662361fd7727cc5c978238afd2a58dec5eea98f9d9abff94"
+    },
+    "question/mcq-0c3faceebf5564cd197f4fe2/opening@ba9964ffd470f36238c954588acfeab1d53225336f76a74187ee770a3ce50caa": {
+      "source": "guidelines/ESC-2021-heart-failure-guideline-McDonagh-fulltext.pdf",
+      "locator": "PDF p. 37",
+      "firstSix": "Provide individualized information to support self-management",
+      "sha256": "f03a3ad37ec8b5d3c411f4c0cd4681c83cb5b447f834c79269e4962ad0fd352d"
+    },
+    "question/mcq-0c3faceebf5564cd197f4fe2/option/0@a6e7a7f520d1ccea9037fde86a1e246696993686f24edecb6d5c08ad3deb206f": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1177",
+      "firstSix": "Self-management of diuretic dosage based on",
+      "sha256": "d326510403c96d25f53072815d3db5df9f78e8786b4b61f99494f60ebdb1fe56"
+    },
+    "question/mcq-0c3faceebf5564cd197f4fe2/option/1@f3d480faec7ad20f00086739b757d0dfbc87b404a3aa5853f1ca8f7ec4df29e3": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1182",
+      "firstSix": "Patients who fail to respond adequately",
+      "sha256": "c5fa0aed826827814cccb509965f89cef3bd152d508e8fd604ee8d394f5392ba"
+    },
+    "question/mcq-0c3faceebf5564cd197f4fe2/option/2@2bdfdb110fab47378e8b8a9a1bb41c9fdf46771c9f1bd0b4f911d9f9fc79ee83": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1172",
+      "firstSix": "Older patients with cognitive impairment depression",
+      "sha256": "0eff8c46057a19c4d9ceda4ef6dd74dd2eba0bf05f318de500f4887036e205b9"
+    },
+    "question/mcq-0c3faceebf5564cd197f4fe2/option/3@530faecc010cc594e689597de9b5142840e8841fbd8603a63aa3be79b08b39b7": {
+      "source": "guidelines/AHA-ACC-HFSA-2022-heart-failure-guideline-Heidenreich-fulltext.pdf",
+      "locator": "PDF p. 33",
+      "firstSix": "For patients with HF and congestive",
+      "sha256": "2ee1f605f32e79fec96c225a51d453fbfae0a8abe0d468a7cd973981f5422bae"
+    },
+    "question/mcq-0c3faceebf5564cd197f4fe2/trap@2cc03e7aa14beeebe55f7eb06b1cf888de9109a1f767bb1a8eaef04cce42f399": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1177",
+      "firstSix": "Self-management of diuretic dosage based on",
+      "sha256": "d326510403c96d25f53072815d3db5df9f78e8786b4b61f99494f60ebdb1fe56"
+    },
     "question/mcq-0ccb63b2ae3d5fe7b83bb2d4/opening@21fd5360e9f659b2b3cbe9ad106ab2bffbf79f5e8a65a96e2eeea2eb03963e97": {
       "source": "Hazzard 8e",
       "locator": "p. 1016",
@@ -87557,6 +87689,174 @@
       "locator": "section: 1.5.1",
       "firstSix": "For people with less severe depression",
       "sha256": "ac6cfe9d20582d2f44c7bbcb00899f5fa0fc00bb9f5dddcf827394431bd94adf"
+    },
+    "question/mcq-0e0f6104914f1574748f70fe/opening@612140b92c14af8dd96185972300a6955b40492086ba98f946a1da53cc22fb1a": {
+      "source": "guidelines/ESC-2023-heart-failure-focused-update-fulltext.pdf",
+      "locator": "PDF p. 6",
+      "firstSix": "The effects were seen in patients",
+      "sha256": "a08221823310672ed25a2ebe71f66440e0cc4fe28c4d90c6766a8979e7899619"
+    },
+    "question/mcq-0e0f6104914f1574748f70fe/opening@d96871968b91d57b37a9637c4ecb0ed17a59d732b8313dadfa621abf2857a3fc": {
+      "source": "guidelines/ESC-2023-heart-failure-focused-update-fulltext.pdf",
+      "locator": "PDF p. 7",
+      "firstSix": "Recommendation Table 2 Recommendation for the",
+      "sha256": "9a429becafa2fe1be8b423e652dd3e1e0fd89757a12fe0f82188088468766660"
+    },
+    "question/mcq-0e0f6104914f1574748f70fe/option/0@76a11d25db09e4d02da2c259b88037075b9eeee19a0ab6545803691132eee4e7": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1188",
+      "firstSix": "Notably in this large trial there",
+      "sha256": "62794fda7e0e3d981a848378090ae7dc47bc84c879ec598ab23115dc900a42bd"
+    },
+    "question/mcq-0e0f6104914f1574748f70fe/option/1@a704f234d8d94367950104fb89fe183a3bf5e58dd6ae29313562342f3f74a8c7": {
+      "source": "guidelines/ESC-2023-heart-failure-focused-update-fulltext.pdf",
+      "locator": "PDF p. 6",
+      "firstSix": "The effect was mainly dri ven",
+      "sha256": "e32cc2fed3178c998086136f4271315d0e6fe48675972d143014bfa80f330be3"
+    },
+    "question/mcq-0e0f6104914f1574748f70fe/option/2@c63315b7663bd5b3b1e141b314247b9602491761fdba4e626ca89b5e53290645": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1187",
+      "firstSix": "When examining the effects of β-blockers",
+      "sha256": "c3f97b08cd0eed1508c034b3ada309b8c3e8f8503fe09d9887052b4d270614dd"
+    },
+    "question/mcq-0e0f6104914f1574748f70fe/option/3@bc2b64f3f514a246702ca5490c408fa28fcc93ca79a8b59f116d2480ffc2f257": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1188",
+      "firstSix": "Thus digoxin does not appear to",
+      "sha256": "b3b955129d93d379ce84853dc835de73ff1126bf427f9f9dcb8fa19521bd93de"
+    },
+    "question/mcq-0e0f6104914f1574748f70fe/trap@51506017f9c7b78f92a29f6523344695320b8d5fc59e5bc45d8cfd8df3073577": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1188",
+      "firstSix": "Notably in this large trial there",
+      "sha256": "62794fda7e0e3d981a848378090ae7dc47bc84c879ec598ab23115dc900a42bd"
+    },
+    "question/mcq-0f5bf3163ae7ca048878ab63/opening@39d239fc107eb90fb71ac7b05a9e8a7057c1431d4419ebba811b22840c5c8da7": {
+      "source": "exam-cited/Stroke rehab handbook 2020 - 1 Clinical consequences.pdf",
+      "locator": "PDF p. 10",
+      "firstSix": "In the extreme they may deny",
+      "sha256": "f63f38255992ae5c40067ed6fd74b5f362a3a490bd7756382c9aaec9205830cb"
+    },
+    "question/mcq-0f5bf3163ae7ca048878ab63/opening@7a26a0afb6cffea57cb5f526ac2433309b7da41bcdb15a0d0280dc1c89db7d8e": {
+      "source": "exam-cited/Stroke rehab handbook 2020 - 1 Clinical consequences.pdf",
+      "locator": "PDF p. 10",
+      "firstSix": "Regulation of Attention by Cerebral Hemisphere",
+      "sha256": "661d16daa339b8194c7661e076c3f579ce32d71ea4afbd9b32a05ed7f5cc0558"
+    },
+    "question/mcq-0f5bf3163ae7ca048878ab63/option/0@4e8c37c85439869125456eb521bde0833432efed5ccc58ec17b3d50e26c3c817": {
+      "source": "exam-cited/Stroke rehab handbook 2020 - 1 Clinical consequences.pdf",
+      "locator": "PDF p. 10",
+      "firstSix": "In the extreme they may deny",
+      "sha256": "f63f38255992ae5c40067ed6fd74b5f362a3a490bd7756382c9aaec9205830cb"
+    },
+    "question/mcq-0f5bf3163ae7ca048878ab63/option/1@a83e0a713ba3475f43b97782305304c87b25c56d26e3ccc28b87dc80ceed44d5": {
+      "source": "exam-cited/Stroke rehab handbook 2020 - 1 Clinical consequences.pdf",
+      "locator": "PDF p. 9",
+      "firstSix": "Milder degrees of neglect involves various",
+      "sha256": "e2310ce83e5033a88b377ebc466ab717457d7833acf26b1b4cc3653f66c2b498"
+    },
+    "question/mcq-0f5bf3163ae7ca048878ab63/option/2@ce75c2edc4a39954e93d8434f11f8455304f494f90e1337d717f7107426a3abb": {
+      "source": "exam-cited/Stroke rehab handbook 2020 - 1 Clinical consequences.pdf",
+      "locator": "PDF p. 15",
+      "firstSix": "Classification of Apraxias Type Site of",
+      "sha256": "3b391fbc2ab0bbc2dd2c6294ca26b3906dbf5f0d70de665edc39ae6158500882"
+    },
+    "question/mcq-0f5bf3163ae7ca048878ab63/option/3@e0a47497335fea214254ad7b092eac3577a806ba2732aa7a7cc395f0739eccb8": {
+      "source": "exam-cited/Stroke rehab handbook 2020 - 1 Clinical consequences.pdf",
+      "locator": "PDF p. 10",
+      "firstSix": "Difficulties generally labeled as emotionally related",
+      "sha256": "e86044e3eed0ec1e9cdfd09cf31ee98194484d17df8ee53dcb2efaa137c2e366"
+    },
+    "question/mcq-0f5bf3163ae7ca048878ab63/trap@ec54f3a1827b05fa56d20476f6bfa64285df2d5d0490aa434987ac04027026da": {
+      "source": "exam-cited/Stroke rehab handbook 2020 - 1 Clinical consequences.pdf",
+      "locator": "PDF p. 10",
+      "firstSix": "Difficulties generally labeled as emotionally related",
+      "sha256": "e86044e3eed0ec1e9cdfd09cf31ee98194484d17df8ee53dcb2efaa137c2e366"
+    },
+    "question/mcq-11b89f9ee7baabeb63d636f5/opening@72fce6bc32478fbe089f81da70b7371a389f83a54ab0716c6ed5b0b273b88596": {
+      "source": "guidelines/Canadian-Stroke-Rehabilitation-2025-part2.pdf",
+      "locator": "PDF p. 83",
+      "firstSix": "The use of assistive equipment clothing",
+      "sha256": "ba3603aefba143eb45b647f927f7ac11bff7c27b7a7add66b3398de7c030c775"
+    },
+    "question/mcq-11b89f9ee7baabeb63d636f5/opening@e685c6155aba03f6f947fea8903c1a8b4c6e6be27996974814d6465f338ff6cc": {
+      "source": "guidelines/Canadian-Stroke-Rehabilitation-2025-part2.pdf",
+      "locator": "PDF p. 82",
+      "firstSix": "Individuals with stroke experiencing incontinence should",
+      "sha256": "fd63d406163c5c4cd013628ff0ba2838c8c054b6411f05127785c40e7cf8ba8e"
+    },
+    "question/mcq-11b89f9ee7baabeb63d636f5/option/0@fa27aa34cff79f0d9f28e28cae3bee25aad71356b283365ebd10f5e2a3583411": {
+      "source": "guidelines/Canadian-Stroke-Rehabilitation-2025-part2.pdf",
+      "locator": "PDF p. 83",
+      "firstSix": "Medication such as anti-cholinergic or adrenergic",
+      "sha256": "e1a97b5be9fe848e31223d9a423965ca34cc606da18b72482f72245aa460f52e"
+    },
+    "question/mcq-11b89f9ee7baabeb63d636f5/option/1@da53099fe5b957654366cf12c16176bb3c2944f9cc3394ecbb5c4d75294338a7": {
+      "source": "guidelines/Canadian-Stroke-Rehabilitation-2025-part2.pdf",
+      "locator": "PDF p. 82",
+      "firstSix": "Post-voiding residual volumes measured with a",
+      "sha256": "f790d895f26b223261e83103640b0cfb3c282c9312ea972db9a37bc6ab187d81"
+    },
+    "question/mcq-11b89f9ee7baabeb63d636f5/option/2@924772d76c588e135fbed79cfa2553514831a2fb4867815fc33fcf00c781870a": {
+      "source": "guidelines/Canadian-Stroke-Rehabilitation-2025-part2.pdf",
+      "locator": "PDF p. 83",
+      "firstSix": "The use of assistive equipment clothing",
+      "sha256": "ba3603aefba143eb45b647f927f7ac11bff7c27b7a7add66b3398de7c030c775"
+    },
+    "question/mcq-11b89f9ee7baabeb63d636f5/option/3@0d021ee2b3ab9caa63be2ba9962147727078172e8362fd9a20d7d7920cd8beaa": {
+      "source": "guidelines/Canadian-Stroke-Rehabilitation-2025-part2.pdf",
+      "locator": "PDF p. 83",
+      "firstSix": "Pelvic floor muscle training may be",
+      "sha256": "b95def99b503d1e937189be04ccd1b1698a71784a124447c03a72c617cc2e960"
+    },
+    "question/mcq-11b89f9ee7baabeb63d636f5/trap@70767e0f33fc6d2a995e3d47d97eff0081a5825db3622a83d1513f31f0d12f3a": {
+      "source": "guidelines/Canadian-Stroke-Rehabilitation-2025-part2.pdf",
+      "locator": "PDF p. 82",
+      "firstSix": "Individuals with stroke experiencing incontinence should",
+      "sha256": "fd63d406163c5c4cd013628ff0ba2838c8c054b6411f05127785c40e7cf8ba8e"
+    },
+    "question/mcq-11f7760f74a17a690a0d1e38/opening@18fd4999e4f36dfb00a8f8537aba8e1e3f86c603da1f5c4e2338046ce91f2b78": {
+      "source": "guidelines/NICE-NG236-2023-stroke-rehabilitation-in-adults-recommendations.html",
+      "locator": "section: 1.16.4",
+      "firstSix": "Review these regularly and manage them",
+      "sha256": "af3897f64d20f5294b1d72be5e7363cc470a7602d02f4890fcc957d2ad065381"
+    },
+    "question/mcq-11f7760f74a17a690a0d1e38/opening@38a8ef2b7b2452045d90d52376be0417dca468a1491b37730d93b76778073a3c": {
+      "source": "guidelines/NICE-NG236-2023-stroke-rehabilitation-in-adults-recommendations.html",
+      "locator": "section: 1.16.4",
+      "firstSix": "Review these regularly and manage them",
+      "sha256": "af3897f64d20f5294b1d72be5e7363cc470a7602d02f4890fcc957d2ad065381"
+    },
+    "question/mcq-11f7760f74a17a690a0d1e38/option/0@d8baf888898f39df675dec0e2e5e4ab46356f5ad4df0c3a3a1bd65757b321052": {
+      "source": "guidelines/NICE-NG236-2023-stroke-rehabilitation-in-adults-recommendations.html",
+      "locator": "section: 1.16.4",
+      "firstSix": "Review these regularly and manage them",
+      "sha256": "af3897f64d20f5294b1d72be5e7363cc470a7602d02f4890fcc957d2ad065381"
+    },
+    "question/mcq-11f7760f74a17a690a0d1e38/option/1@5edca21f2bade9a47421404335151702db2cd99b5f72fca3673bbaf15d3bc4b1": {
+      "source": "guidelines/NICE-NG236-2023-stroke-rehabilitation-in-adults-recommendations.html",
+      "locator": "section: 1.16.4",
+      "firstSix": "Review these regularly and manage them",
+      "sha256": "af3897f64d20f5294b1d72be5e7363cc470a7602d02f4890fcc957d2ad065381"
+    },
+    "question/mcq-11f7760f74a17a690a0d1e38/option/2@7f3d1beb9a8d287a223772bf5b0cd82b8863f571c22dfd4d9a10632ebfd916b5": {
+      "source": "guidelines/NICE-NG236-2023-stroke-rehabilitation-in-adults-recommendations.html",
+      "locator": "section: 1.16.4",
+      "firstSix": "Review these regularly and manage them",
+      "sha256": "af3897f64d20f5294b1d72be5e7363cc470a7602d02f4890fcc957d2ad065381"
+    },
+    "question/mcq-11f7760f74a17a690a0d1e38/option/3@dc67903265439f8b3d50a09f64d0938eefcf2aac220969f44659bbbe84fd15ab": {
+      "source": "Hazzard 8e",
+      "locator": "p. 819",
+      "firstSix": "Health condition Diseases disorders injuries or",
+      "sha256": "e60cb29609f37ba21e52ac74cb62d6538e4f3087fbd28348620c07f3d45d0a55"
+    },
+    "question/mcq-11f7760f74a17a690a0d1e38/trap@723972d175c6dfb67b9167ad16399fd1353614b2b9f034554f7973828b6704e0": {
+      "source": "guidelines/NICE-NG236-2023-stroke-rehabilitation-in-adults-recommendations.html",
+      "locator": "section: 1.16.4",
+      "firstSix": "Review these regularly and manage them",
+      "sha256": "af3897f64d20f5294b1d72be5e7363cc470a7602d02f4890fcc957d2ad065381"
     },
     "question/mcq-132cf18f1b0acaa5173922fa/opening@22e64d301e23e37daf13c4ae928342161636c7b17981f5c66fb7a2ada144cab4": {
       "source": "guidelines/NICE-NG222-2022-depression-in-adults-full-recommendations.html",
@@ -88026,6 +88326,42 @@
       "firstSix": "Dementia within 1 y of the",
       "sha256": "7e68b23e5a6cb3e582c1e495e9ad0ce8a0002e4d33b31c5af171923f8e74357e"
     },
+    "question/mcq-1a7e15032e5248a513a9e2a4/opening@95d9038a5646e10eff6dab49de5c0628ecd3ed708bbee363ea28306df0507a4b": {
+      "source": "guidelines/ESC-2021-heart-failure-guideline-McDonagh-fulltext.pdf",
+      "locator": "PDF p. 37",
+      "firstSix": "To avoid dehydration where fluids are",
+      "sha256": "af8a73d82ce850131c9212273472c084a664d6fa3848218ec79ecd6424206f28"
+    },
+    "question/mcq-1a7e15032e5248a513a9e2a4/option/0@460b90981206defddb7b5b15aed5936a5982b2b46aed4b21e1430fe8d053b9da": {
+      "source": "guidelines/ESC-2021-heart-failure-guideline-McDonagh-fulltext.pdf",
+      "locator": "PDF p. 37",
+      "firstSix": "A fluid restriction of 1.5 2",
+      "sha256": "e03e0c4fc6124bfb4b05c30a21ef37acd82d3a6f00ef21125b92f065539b9ea1"
+    },
+    "question/mcq-1a7e15032e5248a513a9e2a4/option/1@9eb000b811f0502b1c27228a0303597f0d4f71f9868ebd674921073625eb1576": {
+      "source": "guidelines/ESC-2021-heart-failure-guideline-McDonagh-fulltext.pdf",
+      "locator": "PDF p. 37",
+      "firstSix": "Advise to adapt fluid intake to",
+      "sha256": "fe7ee6b693b2061963b45e728ee67abbd200d11144b21c98fe5588fed0b315c0"
+    },
+    "question/mcq-1a7e15032e5248a513a9e2a4/option/2@02c492ff3fcf28c78ed1a4bbb39f595598ee375d9a0db9adfe0d27d758b78f38": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1176",
+      "firstSix": "This recommendation is based on the",
+      "sha256": "fd558bf4e616beb2eb63d11edd2aa09170765e6f60ff3522910fd628de1ea255"
+    },
+    "question/mcq-1a7e15032e5248a513a9e2a4/option/3@d21b235867fcf0056b8403a7101dafbd7935f2c7eff755cc5bdc36c3bc9f47b9": {
+      "source": "guidelines/ESC-2021-heart-failure-guideline-McDonagh-fulltext.pdf",
+      "locator": "PDF p. 37",
+      "firstSix": "Provide individualized information to support self-management",
+      "sha256": "f03a3ad37ec8b5d3c411f4c0cd4681c83cb5b447f834c79269e4962ad0fd352d"
+    },
+    "question/mcq-1a7e15032e5248a513a9e2a4/trap@5a99664b90b8dcc61ac1c71abddc9506ddfa5a0f4effe7c152caac61ff565f77": {
+      "source": "guidelines/ESC-2021-heart-failure-guideline-McDonagh-fulltext.pdf",
+      "locator": "PDF p. 37",
+      "firstSix": "A fluid restriction of 1.5 2",
+      "sha256": "e03e0c4fc6124bfb4b05c30a21ef37acd82d3a6f00ef21125b92f065539b9ea1"
+    },
     "question/mcq-1b29582500d4ee1182853621/opening@009f07fb9652dd02556eb41154edcd8ec4cb74970b57dfd53aab56266bfe0b90": {
       "source": "exam-cited/Dementia - Advanced dementia NEJM 2015.xml",
       "locator": "section: Eating Problems",
@@ -88073,6 +88409,42 @@
       "locator": "section: Eating Problems",
       "firstSix": "A 2009 Cochrane review of observational",
       "sha256": "4b4f968061d713b2086737e364fb67277951b04a39257eabaf847e9ab44db7db"
+    },
+    "question/mcq-1b6958a79776ebfc0e884b1f/opening@5426abf1934d219038ebe451bace91ccc463a89a64a9b5af850655dd7ce08eb4": {
+      "source": "guidelines/NICE-NG128-2019-stroke-TIA-recommendations.html",
+      "locator": "section: 1.4.19",
+      "firstSix": "Ensure that people with ischaemic stroke",
+      "sha256": "93f840337a477ebe21d3115025f1607c294e927fc0230f4038c211f06ce58f4f"
+    },
+    "question/mcq-1b6958a79776ebfc0e884b1f/option/0@ba70bf0d3fef0f94ae8d1b6c383f709705bf236287c32d6b8ddadc9308b4d2c0": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1520",
+      "firstSix": "Choice of anticoagulant therapy Initial VTE",
+      "sha256": "ec67a29281e66fdd2d3985976217ba2db1e989c0e2bef58d36e20887898947a0"
+    },
+    "question/mcq-1b6958a79776ebfc0e884b1f/option/1@fa232d7c44f822950693c754537cc058f52054a296aa740489a8b4db7db9e1d4": {
+      "source": "guidelines/NICE-NG128-2019-stroke-TIA-recommendations.html",
+      "locator": "section: 1.4.19",
+      "firstSix": "Ensure that people with ischaemic stroke",
+      "sha256": "93f840337a477ebe21d3115025f1607c294e927fc0230f4038c211f06ce58f4f"
+    },
+    "question/mcq-1b6958a79776ebfc0e884b1f/option/2@31e3d7cc1607389016d905b72846686c3ed5326e00ec7a27c9f4b8f755241c81": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1520",
+      "firstSix": "Warfarin initiation must be overlapped with",
+      "sha256": "abfe62da52c1517d1ae89041abe31326f3aa483056066a781465ee7f00478bff"
+    },
+    "question/mcq-1b6958a79776ebfc0e884b1f/option/3@964ee62a9a93673147373340a745e2af4b3d8666956012a58ee13a4ce4559a2c": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1521",
+      "firstSix": "Typically CDT of acute proximal DVT",
+      "sha256": "5b55c45ddffc75d7bb8184d039e0ccfeb1e331507e37383491c3e4e407d4f9a8"
+    },
+    "question/mcq-1b6958a79776ebfc0e884b1f/trap@ed156ab2614d99aa7d18a9ee585346cf908313500db5c425c37a695848f931e8": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1520",
+      "firstSix": "Warfarin initiation must be overlapped with",
+      "sha256": "abfe62da52c1517d1ae89041abe31326f3aa483056066a781465ee7f00478bff"
     },
     "question/mcq-1b9831890d95d3849fa8e62e/opening@30f8e24f7841d0e7d34986bd38429b7f7fffd935d5c7c109b7c5ee4bbd8da404": {
       "source": "guidelines/PMC11403384-WHS-pressure-ulcer-guidelines-2023-update-fulltext.xml",
@@ -88662,6 +89034,48 @@
       "firstSix": "Color changes do not include purple",
       "sha256": "ca752c03b6fc55631e7440da3600a7eb83c08a36ae53120d2ad932b87017ebbf"
     },
+    "question/mcq-212751f175e67bf60c42f61b/opening@3cacab277e60953758ab7712a4ddde34429718230ece0e67eaa6fa57be74fe2c": {
+      "source": "guidelines/Canadian-Stroke-Rehabilitation-2025-part2.pdf",
+      "locator": "PDF p. 24",
+      "firstSix": "The upper extremity should not be",
+      "sha256": "01db63b59521a003ffd0b122bad14a39f49415035b650a452a6047d55b543842"
+    },
+    "question/mcq-212751f175e67bf60c42f61b/option/0@d0dbfb00688388b6b9f019303b9df99665c1e59543a52f11bd42e28735f707e9": {
+      "source": "guidelines/Canadian-Stroke-Rehabilitation-2025-part2.pdf",
+      "locator": "PDF p. 24",
+      "firstSix": "The upper extremity should not be",
+      "sha256": "01db63b59521a003ffd0b122bad14a39f49415035b650a452a6047d55b543842"
+    },
+    "question/mcq-212751f175e67bf60c42f61b/option/0@f29703247f147cd6b1c6a1af45683fb390e69760e7be8f8391359932235d4440": {
+      "source": "guidelines/Canadian-Stroke-Rehabilitation-2025-part2.pdf",
+      "locator": "PDF p. 24",
+      "firstSix": "Healthcare staff individuals with stroke family",
+      "sha256": "07be92a2f28e431ea76878543cb1fb53f99538c82c4c3f806311fee186c691f2"
+    },
+    "question/mcq-212751f175e67bf60c42f61b/option/1@6057b4ba10d71ec4fddcc475de850599e044ed01603c18448d53c590d8648a10": {
+      "source": "guidelines/Canadian-Stroke-Rehabilitation-2025-part2.pdf",
+      "locator": "PDF p. 24",
+      "firstSix": "The upper extremity should not be",
+      "sha256": "01db63b59521a003ffd0b122bad14a39f49415035b650a452a6047d55b543842"
+    },
+    "question/mcq-212751f175e67bf60c42f61b/option/2@df664863ca63d8e8b09981f4ed5011318dea557992288aa802892bd5dd91cb97": {
+      "source": "guidelines/Canadian-Stroke-Rehabilitation-2025-part2.pdf",
+      "locator": "PDF p. 24",
+      "firstSix": "Overhead pulleys should not be used",
+      "sha256": "62129d2cb279f6cac911ba7d74057c643cd5b281b2f4c2f64c62b6c42d5f08fa"
+    },
+    "question/mcq-212751f175e67bf60c42f61b/option/3@ec7622b9af1829038d6d44f792aff85593943a2d272ff4908b01ab0ddbf2bf69": {
+      "source": "Hazzard 8e",
+      "locator": "p. 831",
+      "firstSix": "Treatment involves proper positioning to avoid",
+      "sha256": "51c3cda46489d5bbd7ea3d4f34a0114976a3a6b4a5f1c553eb192e2fbc37d8a2"
+    },
+    "question/mcq-212751f175e67bf60c42f61b/trap@80d2f068ffc48e2a8035c0f2565fb79681785bf62f95652e8268a2bb31e5681d": {
+      "source": "guidelines/Canadian-Stroke-Rehabilitation-2025-part2.pdf",
+      "locator": "PDF p. 24",
+      "firstSix": "The upper extremity should not be",
+      "sha256": "01db63b59521a003ffd0b122bad14a39f49415035b650a452a6047d55b543842"
+    },
     "question/mcq-214447d92b5fd3a1ce1f161c/opening@3de87db09d5d76162361697037f479890468b0ba005734b6b0457ce20d2bbb44": {
       "source": "guidelines/PMC11588934-PD-delirium-psychosis-2024-fulltext.xml",
       "locator": "section: Impulse control disorders",
@@ -89136,6 +89550,48 @@
       "firstSix": "Some forms of social isolation such",
       "sha256": "956c395c6bf9c445684f145d5055f787da6c97d6d7a81d843544d12e0dc56973"
     },
+    "question/mcq-277116b7402900be3437f4f3/opening@7db24304f871349338a17b8968e33916bc22934340074e5c8ae9a9edc660b6c2": {
+      "source": "Hazzard 8e",
+      "locator": "p. 450",
+      "firstSix": "Typically smaller amounts per swallow are",
+      "sha256": "f3e41b1de4620c23d787c7c427ab9da3501626f41b7062870532d530b6cdffcb"
+    },
+    "question/mcq-277116b7402900be3437f4f3/opening@fc8d2c809c4c92cfcebf9ca03478ac19b0174f9bead9ae3e2424f53483f982cf": {
+      "source": "Hazzard 8e",
+      "locator": "p. 448",
+      "firstSix": "It is designed also to assist",
+      "sha256": "032c331b376089a2138aa643c6d41a4bab44ac7c777cdde10982e74bd14bc38c"
+    },
+    "question/mcq-277116b7402900be3437f4f3/option/0@e5218ffc88e9d6587e5dd172ed39a5bb6f285ff5d12f82a35710bd808b25a869": {
+      "source": "exam-cited/Stroke rehab handbook 2020 - 6 Medical complications.pdf",
+      "locator": "PDF p. 16",
+      "firstSix": "Double swallowing and coughing after swallowing",
+      "sha256": "5783091d268500d95dc791ac69365a13847b025cd7ef29b20a810e2566cc0f36"
+    },
+    "question/mcq-277116b7402900be3437f4f3/option/1@87b8978e2c3f5e8ad6468a73a1b7e994bfca45ce954cb597f4497f1253e3b653": {
+      "source": "Hazzard 8e",
+      "locator": "p. 450",
+      "firstSix": "Typically smaller amounts per swallow are",
+      "sha256": "f3e41b1de4620c23d787c7c427ab9da3501626f41b7062870532d530b6cdffcb"
+    },
+    "question/mcq-277116b7402900be3437f4f3/option/2@615d983629a71d6ba2cecfdf56577271eccc796f96b6e788ed560b96376a5dd8": {
+      "source": "exam-cited/Stroke rehab handbook 2020 - 6 Medical complications.pdf",
+      "locator": "PDF p. 16",
+      "firstSix": "Head Turn left or right Involves",
+      "sha256": "79e7a434cb01acc928e7da07494d80b914ebebc01c0ca907454ebf24c9d080fa"
+    },
+    "question/mcq-277116b7402900be3437f4f3/option/3@d4b19d2fab8a736d0aed1db78138f4ee34a3d63fcf37a0b170b59bfde6ecdc7a": {
+      "source": "exam-cited/Stroke rehab handbook 2020 - 6 Medical complications.pdf",
+      "locator": "PDF p. 16",
+      "firstSix": "Chin Up Posture Helpful for those",
+      "sha256": "94e8d83327968c7dada65c3df16f31ae6c88d082c528e2fc1de8947d0ec27941"
+    },
+    "question/mcq-277116b7402900be3437f4f3/trap@066dd7d61b2bb909c65ee8b3b1301d304e4e1df4c7c19408be96a1eadf889f6d": {
+      "source": "exam-cited/Stroke rehab handbook 2020 - 6 Medical complications.pdf",
+      "locator": "PDF p. 16",
+      "firstSix": "Double swallowing and coughing after swallowing",
+      "sha256": "5783091d268500d95dc791ac69365a13847b025cd7ef29b20a810e2566cc0f36"
+    },
     "question/mcq-290c43cf994ada46465582fd/opening@04b3e23d94f9ab31ad851578a0783b1e20efa172e3333478c558aa0b0cafd115": {
       "source": "Hazzard 8e",
       "locator": "p. 946",
@@ -89574,6 +90030,48 @@
       "firstSix": "For non-pharmacological treatment of nocturia patients",
       "sha256": "f1ef9b6d302b78ad52b79a8e1765a5bb4109adc0c61dda9596c064ef49f44be4"
     },
+    "question/mcq-2eb4e898f5ab33b794be4b9d/opening@a79c9984db223b20c3e7b3b968f0fb8cf95e37d439d1a990ca9d534b32af8ab6": {
+      "source": "guidelines/Canadian-Stroke-Rehabilitation-2025-part2.pdf",
+      "locator": "PDF p. 26",
+      "firstSix": "This includes hyperalgesia/allodynia temperature asymmetry skin",
+      "sha256": "50414341008a0bd0757c3f251a49f8c1d67febd1afecd12e2a09f83bffebe59e"
+    },
+    "question/mcq-2eb4e898f5ab33b794be4b9d/opening@e5ac634a3a99dd7924f5c7126e83cf97f19d4bb746669d9ece54806f48a25eb9": {
+      "source": "guidelines/Canadian-Stroke-Rehabilitation-2025-part2.pdf",
+      "locator": "PDF p. 26",
+      "firstSix": "Early assessment by a physiatrist or",
+      "sha256": "7a40d59a172437e59d525108c984a0319844e9af00904e5e4bb6f4ab6211b761"
+    },
+    "question/mcq-2eb4e898f5ab33b794be4b9d/option/0@ffa434744e722809ff32e61ca093539a0a3a2b1cbb4be9a8ec512e2cf14bbcf9": {
+      "source": "guidelines/Canadian-Stroke-Rehabilitation-2025-part2.pdf",
+      "locator": "PDF p. 25",
+      "firstSix": "Subacromial corticosteroid injections may be used",
+      "sha256": "367f4b669697881e057b5e7313e5f7aa603681e5723b21a75b7d72c35ce927c1"
+    },
+    "question/mcq-2eb4e898f5ab33b794be4b9d/option/1@74d4a5dfbc38c86a7cd00e323159562c29b788b169f5b39ac4046a7198af553a": {
+      "source": "guidelines/Canadian-Stroke-Rehabilitation-2025-part2.pdf",
+      "locator": "PDF p. 25",
+      "firstSix": "Chemo-denervation botulinum toxin is recommended for",
+      "sha256": "c10ad3db8e05962693970698c481e08ef47d3a23e8df4335ccf0dd6580a7d9ae"
+    },
+    "question/mcq-2eb4e898f5ab33b794be4b9d/option/2@7b160b2d3b856f5c317d830beb8a65550e9601269da33d46a97e4630918e2c30": {
+      "source": "guidelines/Canadian-Stroke-Rehabilitation-2025-part2.pdf",
+      "locator": "PDF p. 26",
+      "firstSix": "Early assessment by a physiatrist or",
+      "sha256": "7a40d59a172437e59d525108c984a0319844e9af00904e5e4bb6f4ab6211b761"
+    },
+    "question/mcq-2eb4e898f5ab33b794be4b9d/option/3@10777324b914a810cfd114392e0284bd31cc56d1c4a36dc1d3ebf03834a31008": {
+      "source": "guidelines/Canadian-Stroke-Rehabilitation-2025-part2.pdf",
+      "locator": "PDF p. 25",
+      "firstSix": "The use of shoulder orthoses may",
+      "sha256": "8f86e467a29c567a7daf9ebe2cd7cf5debc8b70cd13041752047dac62e665d9f"
+    },
+    "question/mcq-2eb4e898f5ab33b794be4b9d/trap@95ef87aac6737f32f1a3eaca828d95856122f9cee60aadfb67ad3dc3a106c290": {
+      "source": "guidelines/Canadian-Stroke-Rehabilitation-2025-part2.pdf",
+      "locator": "PDF p. 25",
+      "firstSix": "Subacromial corticosteroid injections may be used",
+      "sha256": "367f4b669697881e057b5e7313e5f7aa603681e5723b21a75b7d72c35ce927c1"
+    },
     "question/mcq-2f3521ffb3d82879cd5af8d1/opening@b603faba860057b8c5437f8681ae13bb657cfbac9700648cdb221d5580e34e9d": {
       "source": "guidelines/PMC11351064-CANMAT-depression-fulltext.html",
       "locator": "section: Figure 1.1.",
@@ -89825,6 +90323,90 @@
       "locator": "p. 685",
       "firstSix": "Even though heel ankle and elbow",
       "sha256": "2890bf70fe51831f2f406fbfdd82a4e078964c7bafe87af116e955933426c434"
+    },
+    "question/mcq-33b2607c45a40679721f3712/opening@4f206b4171542389b7559ed617ef9df0e40285acbcb4d2bcaf4c4ccab6c79595": {
+      "source": "Hazzard 8e",
+      "locator": "p. 708",
+      "firstSix": "Two or more symptomatic episodes in",
+      "sha256": "02f2efe978f11e5d51aa8fd304c77b8538da797bab9a2dff736cdd393b8a353b"
+    },
+    "question/mcq-33b2607c45a40679721f3712/opening@6be3e0970c9e64cc1dd8001f6b30da5fe1201a836b7bb1f2ae4cd2100a6a2f79": {
+      "source": "guidelines/Canadian-Stroke-Rehabilitation-2025-part2.pdf",
+      "locator": "PDF p. 82",
+      "firstSix": "In case of urinary retention presence",
+      "sha256": "cf880700ab1095a1426843b547f702a0c66ecded25942b3fe7d34b3561b5f81d"
+    },
+    "question/mcq-33b2607c45a40679721f3712/option/0@6e1aec7b749d8ed27067ffdf1562a3225bc2ac250195e1f6302c06c6ef4b52ed": {
+      "source": "guidelines/Canadian-Stroke-Rehabilitation-2025-part2.pdf",
+      "locator": "PDF p. 82",
+      "firstSix": "In case of urinary retention presence",
+      "sha256": "cf880700ab1095a1426843b547f702a0c66ecded25942b3fe7d34b3561b5f81d"
+    },
+    "question/mcq-33b2607c45a40679721f3712/option/1@6d9c0dd665061055e3c18dfb39713280ee1888a4bf5e76b859614ebdb3ad1312": {
+      "source": "Hazzard 8e",
+      "locator": "p. 704",
+      "firstSix": "TABLE 47-5 BASIC TYPES AND CAUSES",
+      "sha256": "a3699df35c60cde21882f4e5a23c943413bd36a2e4817fa85aebe568281d83f4"
+    },
+    "question/mcq-33b2607c45a40679721f3712/option/2@3ef4f957880b4eadc9c24cf26a5bb741c9ce9835dff7a4bd5ff23c2ca8f675f1": {
+      "source": "Hazzard 8e",
+      "locator": "p. 704",
+      "firstSix": "TABLE 47-5 BASIC TYPES AND CAUSES",
+      "sha256": "a3699df35c60cde21882f4e5a23c943413bd36a2e4817fa85aebe568281d83f4"
+    },
+    "question/mcq-33b2607c45a40679721f3712/option/3@1bed969f98ee1f3afeb6f5c7c839499b972fdb85734d7e89982d0f0af5bd3adc": {
+      "source": "guidelines/Canadian-Stroke-Rehabilitation-2025-part2.pdf",
+      "locator": "PDF p. 82",
+      "firstSix": "Urinalysis and urine culture and sensitivity",
+      "sha256": "b279cbc07e32129014c346aaff9ea63dcddf1b7404e1c4a73e92436f8b454fd0"
+    },
+    "question/mcq-33b2607c45a40679721f3712/trap@aca8e88cdf48abd0be7a715b65c610d79e0b2a6f3c4068fcdfb58c65346dc0a2": {
+      "source": "Hazzard 8e",
+      "locator": "p. 704",
+      "firstSix": "TABLE 47-5 BASIC TYPES AND CAUSES",
+      "sha256": "a3699df35c60cde21882f4e5a23c943413bd36a2e4817fa85aebe568281d83f4"
+    },
+    "question/mcq-3462be8dccf6239d0781a619/opening@a6a192117aec8512817db39d2807a9b9263bedc708b3f07f74c0a0739ddb275f": {
+      "source": "guidelines/ESVS-2023-carotid-vertebral-guideline-Naylor-EJVES-fulltext.pdf",
+      "locator": "PDF p. 64",
+      "firstSix": "There are no consensus criteria for",
+      "sha256": "958822dffda62b466f1c840084236c239ee7697287394d0aadc54654b4065ccd"
+    },
+    "question/mcq-3462be8dccf6239d0781a619/opening@cd2f453e1cdb49db26636d3fad552e5a2c5ccec7b8cfcfe34b5ca3753c5e1105": {
+      "source": "guidelines/ESVS-2023-carotid-vertebral-guideline-Naylor-EJVES-fulltext.pdf",
+      "locator": "PDF p. 64",
+      "firstSix": "However TCD is probably the most",
+      "sha256": "170a1dcb3d14e8c80e71217f4433ce27d587307712206e42131d94ec05e6602f"
+    },
+    "question/mcq-3462be8dccf6239d0781a619/option/0@f49d44530a4817a2f982d5b01d413e67d8c1dad9f04d2c9f1a9836c4af1d194b": {
+      "source": "guidelines/ESVS-2023-carotid-vertebral-guideline-Naylor-EJVES-fulltext.pdf",
+      "locator": "PDF p. 64",
+      "firstSix": "Other MRI features include hyperintense signal",
+      "sha256": "8525a557102e23815ab674382ebba61641a7679fb47a6e7adbf9b475333b756b"
+    },
+    "question/mcq-3462be8dccf6239d0781a619/option/1@b1ca0b7445cca59bc6a6654464bee8b01c01157b4dd079adffe15d9e0d4ccc76": {
+      "source": "guidelines/ESVS-2023-carotid-vertebral-guideline-Naylor-EJVES-fulltext.pdf",
+      "locator": "PDF p. 64",
+      "firstSix": "However TCD is probably the most",
+      "sha256": "170a1dcb3d14e8c80e71217f4433ce27d587307712206e42131d94ec05e6602f"
+    },
+    "question/mcq-3462be8dccf6239d0781a619/option/2@182286c4efb8f6d6df560b1433ee4a1d17c8bae5c5abb2ca1fb7e1cdebf9826d": {
+      "source": "guidelines/ESVS-2023-carotid-vertebral-guideline-Naylor-EJVES-fulltext.pdf",
+      "locator": "PDF p. 64",
+      "firstSix": "There are no consensus criteria for",
+      "sha256": "958822dffda62b466f1c840084236c239ee7697287394d0aadc54654b4065ccd"
+    },
+    "question/mcq-3462be8dccf6239d0781a619/option/3@26e4e2c74f9d111ad5cc30a3ad43cf77a17e944eaf2a4a11f4f201be19999d70": {
+      "source": "guidelines/ESVS-2023-carotid-vertebral-guideline-Naylor-EJVES-fulltext.pdf",
+      "locator": "PDF p. 63",
+      "firstSix": "Selective intraarterial administration of 5 mg",
+      "sha256": "d1d91c959a5d6ae1e4218d0d9af48f803bcba91426b6c27556507e7a489b5d00"
+    },
+    "question/mcq-3462be8dccf6239d0781a619/trap@7930880c14e10c273da2e6afd8c98dee44076b69db6e9dcd52662f0106586166": {
+      "source": "guidelines/ESVS-2023-carotid-vertebral-guideline-Naylor-EJVES-fulltext.pdf",
+      "locator": "PDF p. 64",
+      "firstSix": "There are no consensus criteria for",
+      "sha256": "958822dffda62b466f1c840084236c239ee7697287394d0aadc54654b4065ccd"
     },
     "question/mcq-3529bd37b042159da11d46e5/opening@c7000cfe95ad28a4cdf58a578d57df75be476d39d8b8b3fbc15630b2a1d9a313": {
       "source": "guidelines/PMC11351064-CANMAT-depression-fulltext.html",
@@ -90288,6 +90870,90 @@
       "firstSix": "In contrast bitemporal brief pulse ECT",
       "sha256": "eff79339e396071fa0849085393b9981da2391113f6e235cbb2c8b7a9dbd8c40"
     },
+    "question/mcq-3c6da8103860b1ef497a82b1/opening@3a1f4d13945ad35bbd30cfa0e722958c7874ec8458a18ed5d5dbfb9e6d03ebee": {
+      "source": "guidelines/Canadian-Stroke-Rehabilitation-2025-part2.pdf",
+      "locator": "PDF p. 72",
+      "firstSix": "Individuals with visual impairment impacting their",
+      "sha256": "fe1aad4b322547976f2c825bef57ea1cfacba75e7ebb7be714c3cf42e4daa6c0"
+    },
+    "question/mcq-3c6da8103860b1ef497a82b1/opening@674ddd506af7ad83a302bd0ea4cd1445247478eaab9fc006d72579e39a045378": {
+      "source": "guidelines/Canadian-Stroke-Rehabilitation-2025-part2.pdf",
+      "locator": "PDF p. 72",
+      "firstSix": "Individuals with visual impairment impacting their",
+      "sha256": "fe1aad4b322547976f2c825bef57ea1cfacba75e7ebb7be714c3cf42e4daa6c0"
+    },
+    "question/mcq-3c6da8103860b1ef497a82b1/option/0@845b7b6ee26a8470b5962cfb851146133b2f7df4edfa569ad3560599b7903d12": {
+      "source": "guidelines/Canadian-Stroke-Rehabilitation-2025-part2.pdf",
+      "locator": "PDF p. 72",
+      "firstSix": "Mirror therapy should be used to",
+      "sha256": "3853ddecf042fbbc2bd3b23b42ac6513b73b11ae8fef237e31209e7260225d97"
+    },
+    "question/mcq-3c6da8103860b1ef497a82b1/option/1@8ba04766eb2500c6a93ce17b5efdff9b0c82d74e84c2aa3eaa0525d8bc347445": {
+      "source": "guidelines/Canadian-Stroke-Rehabilitation-2025-part2.pdf",
+      "locator": "PDF p. 72",
+      "firstSix": "The use of prisms may be",
+      "sha256": "c447f4860e57c68e22e81b2ad762538124e632633d93c36c6912692c9977dd00"
+    },
+    "question/mcq-3c6da8103860b1ef497a82b1/option/2@2832bce907d0f68e0ec300cf039df64394efecfff8c3c7637c875c6634b7f8b2": {
+      "source": "exam-cited/Stroke rehab handbook 2020 - 1 Clinical consequences.pdf",
+      "locator": "PDF p. 15",
+      "firstSix": "Constructional Either parietal lobe right left",
+      "sha256": "0d164bee6174bd9b358e66843fd536f299ff660278af1357c0ee33aa5ae11119"
+    },
+    "question/mcq-3c6da8103860b1ef497a82b1/option/3@9fda7339cc3aa748242670424c4e6fa4155d2b110d34d38f6849f64f485c8906": {
+      "source": "guidelines/Canadian-Stroke-Rehabilitation-2025-part2.pdf",
+      "locator": "PDF p. 72",
+      "firstSix": "Individuals with visual impairment impacting their",
+      "sha256": "fe1aad4b322547976f2c825bef57ea1cfacba75e7ebb7be714c3cf42e4daa6c0"
+    },
+    "question/mcq-3c6da8103860b1ef497a82b1/trap@d9a3080c687dd755c1f8c8eb79cbb0d5bc3a21fd0239b54bcfa1fe051b26b911": {
+      "source": "guidelines/Canadian-Stroke-Rehabilitation-2025-part2.pdf",
+      "locator": "PDF p. 72",
+      "firstSix": "The use of prisms may be",
+      "sha256": "c447f4860e57c68e22e81b2ad762538124e632633d93c36c6912692c9977dd00"
+    },
+    "question/mcq-3cf6e8993b9b9e495628b007/opening@3effd6a49674a57921f00c5bc8c7dddb44bd263a990e729ea83d85a60dc88411": {
+      "source": "guidelines/PMC12098356-ESO-EANS-2025-intracerebral-haemorrhage-guideline.html",
+      "locator": "section: Table 2.",
+      "firstSix": "In immobile adults with spontaneous ICH",
+      "sha256": "0ba54e27996e126a9d6d0db2d93275f0044d81d3dd6920168c418bf1f612fd6e"
+    },
+    "question/mcq-3cf6e8993b9b9e495628b007/opening@6a3206b05b249691a8fbcbe55e4160f0563747bc73a50b006a9ddeab9befb8fa": {
+      "source": "guidelines/PMC12098356-ESO-EANS-2025-intracerebral-haemorrhage-guideline.html",
+      "locator": "section: Table 2.",
+      "firstSix": "In adults with spontaneous ICH there",
+      "sha256": "8922ca3f093b8a110fa4332c4b4b97c74708b0461916199e4b6a7670df8a04b1"
+    },
+    "question/mcq-3cf6e8993b9b9e495628b007/option/0@013f7e1de417abb0f2aa6400f9621861927aef96eb2fd1c75618c5e76ef0b679": {
+      "source": "exam-cited/Stroke rehab handbook 2020 - 6 Medical complications.pdf",
+      "locator": "PDF p. 37",
+      "firstSix": "There is strong evidence that graduated",
+      "sha256": "69c2e49ca5817c573a41be4837ab4e408dcbb2b52eaeee5809f7a08431dd48e7"
+    },
+    "question/mcq-3cf6e8993b9b9e495628b007/option/1@ec22eaee55fdd38af054d30aa9cc022990f28979c147ec8f1b213c3c698ee2c9": {
+      "source": "guidelines/PMC12098356-ESO-EANS-2025-intracerebral-haemorrhage-guideline.html",
+      "locator": "section: Table 2.",
+      "firstSix": "In adults with spontaneous ICH there",
+      "sha256": "8922ca3f093b8a110fa4332c4b4b97c74708b0461916199e4b6a7670df8a04b1"
+    },
+    "question/mcq-3cf6e8993b9b9e495628b007/option/2@305f5d9d3f26c6d17ca3f1189582b412bdb8b2174578d83dadea92fb22f6042c": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1522",
+      "firstSix": "Mechanical prophylaxis relies on intermittent pneumatic",
+      "sha256": "3c0142317a7c305db54a725155887993b18952387b1984fa6e0efcf08d8d295c"
+    },
+    "question/mcq-3cf6e8993b9b9e495628b007/option/3@f15abd01ab5f0e3d85bd2f3abc1efaf1aa4b764087efb173582bfd3bf925624f": {
+      "source": "exam-cited/Stroke rehab handbook 2020 - 6 Medical complications.pdf",
+      "locator": "PDF p. 37",
+      "firstSix": "There is strong evidence that intermittent",
+      "sha256": "5a5b0a04079e204ebe47b143f110a931712de2cf1d20c078b71f36ced7b65d19"
+    },
+    "question/mcq-3cf6e8993b9b9e495628b007/trap@55e7f96109432e5a1ec385afdd0e9b63c08bb96121404553883d2902ce34e492": {
+      "source": "exam-cited/Stroke rehab handbook 2020 - 6 Medical complications.pdf",
+      "locator": "PDF p. 37",
+      "firstSix": "There is strong evidence that graduated",
+      "sha256": "69c2e49ca5817c573a41be4837ab4e408dcbb2b52eaeee5809f7a08431dd48e7"
+    },
     "question/mcq-3d61a14b4b507a2f39b1f914/opening@213c987e912a6f8ca2e785faf2388a09b67b1a851bd7bc0bdfe5a8f74fc3ba3e": {
       "source": "Hazzard 8e",
       "locator": "p. 1037",
@@ -90702,6 +91368,48 @@
       "firstSix": "The following conditions can also increase",
       "sha256": "275c57762f082c83db27a2dff158a448bd65211a91f137204b669fe13f91d509"
     },
+    "question/mcq-43dbf3918db7a3c77c56215b/opening@2b7a6c334095e7a7c97cd45479d1968af5300b8e66844d89a9316af46bd3096e": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1516",
+      "firstSix": "As such guidelines recommend that an",
+      "sha256": "d85a5a53ccf16be42ebc396fcb44aa47a5c4b8e67839defd080497930daef6c9"
+    },
+    "question/mcq-43dbf3918db7a3c77c56215b/opening@bc67205469c6f4147df9baf781a71f7f6c79a6d274c9ccb719f832da73e44bbf": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1516",
+      "firstSix": "aPL titers at the time of",
+      "sha256": "cdd7d61b33c35620d09bc41b04e7d10a4ee55115567d4accbc99e52080d25b4f"
+    },
+    "question/mcq-43dbf3918db7a3c77c56215b/option/0@7ab46e61d3b9953d058c538ba1c0f755dcf6562fe053092525f45a96b31bce23": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1516",
+      "firstSix": "Antiphospholipid syndrome is defined by persistent",
+      "sha256": "32c38576d5ed7152b4f885779e3ebed4432616c335761e84c19ae6c4b064e199"
+    },
+    "question/mcq-43dbf3918db7a3c77c56215b/option/1@0b925f07ca6a55eaa506be5f4715b919d2a1036411bc71d24c2adc18542b832f": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1516",
+      "firstSix": "As such guidelines recommend that an",
+      "sha256": "d85a5a53ccf16be42ebc396fcb44aa47a5c4b8e67839defd080497930daef6c9"
+    },
+    "question/mcq-43dbf3918db7a3c77c56215b/option/2@31ac5f3d3d292489b6cf09ba35efa6e1bed1f15627619395422ee53a8a30d7f7": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1516",
+      "firstSix": "The prevalence of aPL increases with",
+      "sha256": "2d315b4cb9f0ff41a997c42b17272247750b72864ed78698f5171f4718a01488"
+    },
+    "question/mcq-43dbf3918db7a3c77c56215b/option/3@0087ae18ed9b53a238a81b4e5ac54031ed0b47b54d68b3a776f66f8e80e83a3e": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1516",
+      "firstSix": "These antibodies target multiple sites resulting",
+      "sha256": "75f414fde1566a7fa97b4cf27f59cc08fa3f7b897348696c7e9e6f64a104aea1"
+    },
+    "question/mcq-43dbf3918db7a3c77c56215b/trap@201767df7082c81ff036a7a9a49f632a8cf5c6970d21a52c843579bda2d8ee7a": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1516",
+      "firstSix": "Antiphospholipid syndrome is defined by persistent",
+      "sha256": "32c38576d5ed7152b4f885779e3ebed4432616c335761e84c19ae6c4b064e199"
+    },
     "question/mcq-44107c26dcdf331dfecf57de/opening@86db85e4c101223f1b4a94a77a489cdf775c85366097f70f557a8767795435a4": {
       "source": "Hazzard 8e",
       "locator": "p. 994",
@@ -90786,6 +91494,42 @@
       "firstSix": "Patients with AF who are identified",
       "sha256": "e6d35dbf686eaac2dbc82cb4fdccd370be65f247139aa7582bdff28b3f1175a0"
     },
+    "question/mcq-4498892d6cc7cc15dd7d8520/opening@84f9fa95f69cc0b5c06a6392362b23f8ad7dd1067ab4d081ee98050c12ec2a82": {
+      "source": "guidelines/AHA-ACC-HFSA-2022-heart-failure-guideline-Heidenreich-fulltext.pdf",
+      "locator": "PDF p. 41",
+      "firstSix": "In patients with type 2 diabetes",
+      "sha256": "80304d6496a1c1b51ac31316765800a93d52b913312760ae84f9bef27adf0e69"
+    },
+    "question/mcq-4498892d6cc7cc15dd7d8520/option/0@8deae0f04a30737f0c41738fc083c3843ac750060f121575e7ae29aff15346d2": {
+      "source": "guidelines/AHA-ACC-HFSA-2022-heart-failure-guideline-Heidenreich-fulltext.pdf",
+      "locator": "PDF p. 43",
+      "firstSix": "Saxagliptin increased the risk of hospitalization",
+      "sha256": "d53884326b92786fdda94d2fc3f02c3f681b34bab6e3fa2960c42d170e76cee1"
+    },
+    "question/mcq-4498892d6cc7cc15dd7d8520/option/1@905acd90dd5d78e07a71eec924eb6e010b69120856f9ab70575d7871b766efde": {
+      "source": "guidelines/AHA-ACC-HFSA-2022-heart-failure-guideline-Heidenreich-fulltext.pdf",
+      "locator": "PDF p. 43",
+      "firstSix": "Saxagliptin increased the risk of hospitalization",
+      "sha256": "d53884326b92786fdda94d2fc3f02c3f681b34bab6e3fa2960c42d170e76cee1"
+    },
+    "question/mcq-4498892d6cc7cc15dd7d8520/option/2@25d39580db6f1ea709b1d1f7ce263c8e437480de6550476f69be0f5f0082fe8b": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1181",
+      "firstSix": "Two subsequent randomized clinical trials of",
+      "sha256": "0cd833821434409854c307449ef1537dcac7ade7bb61fb7dca94677867cc7dad"
+    },
+    "question/mcq-4498892d6cc7cc15dd7d8520/option/3@e440d48c5d38ac7b0b3b4ac741d5e4ed257b00ded6a7e2f18730637d4eae348d": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1181",
+      "firstSix": "Two subsequent randomized clinical trials of",
+      "sha256": "0cd833821434409854c307449ef1537dcac7ade7bb61fb7dca94677867cc7dad"
+    },
+    "question/mcq-4498892d6cc7cc15dd7d8520/trap@1f6e1b31845ea016e32e7fbdb4adaa48edddb4758a745a4e22cf9d5a9a2cdf82": {
+      "source": "guidelines/AHA-ACC-HFSA-2022-heart-failure-guideline-Heidenreich-fulltext.pdf",
+      "locator": "PDF p. 43",
+      "firstSix": "Saxagliptin increased the risk of hospitalization",
+      "sha256": "d53884326b92786fdda94d2fc3f02c3f681b34bab6e3fa2960c42d170e76cee1"
+    },
     "question/mcq-44c394a12508a38bc52abbe3/opening@2b879e8eb6b646c2734c2f7a479c42cd873dbf9042fcf4c7b87c54c3048f1ac7": {
       "source": "guidelines/NPIAP-EPUAP-PPPIA-Quick-Reference-Guide-4th-ed-Sept-2026.pdf",
       "locator": "PDF p. 16",
@@ -90827,6 +91571,48 @@
       "locator": "p. 684",
       "firstSix": "Active surfaces reduce pressure by periodically",
       "sha256": "096e8132d58da3d6d9ad4e9db4477ef358176142a9d9b533046f0874ed13110b"
+    },
+    "question/mcq-44cfc0ff9afcd8493db95c8a/opening@4c762e1343de8ece538553e5f0179a9c2fd99fd42ae8d81e0162784d5f119c06": {
+      "source": "guidelines/NICE-NG236-2023-stroke-rehabilitation-in-adults-recommendations.html",
+      "locator": "section: 1.10.3",
+      "firstSix": "Ensure that a suitably trained healthcare",
+      "sha256": "f1286781fcb3bae98048941d026e75398e0faf1e07f78fff1c9e84d9a6543657"
+    },
+    "question/mcq-44cfc0ff9afcd8493db95c8a/opening@e10512396b4d4bb1b24a9d029acecf6492b938bfcef71a0cee900895d4642c66": {
+      "source": "Hazzard 8e",
+      "locator": "p. 451",
+      "firstSix": "Oral Hygiene Poor oral hygiene is",
+      "sha256": "39f003ada573807e3e98c0fa6db92048f7749b556c0f11692280b1f7abf1acbd"
+    },
+    "question/mcq-44cfc0ff9afcd8493db95c8a/option/0@7d0359130736a349c36096bdf9456b22705da6cbbb6378d73dd04740692d0235": {
+      "source": "Hazzard 8e",
+      "locator": "p. 444",
+      "firstSix": "In the latter circumstance the rate",
+      "sha256": "85d80948827654b702bf2e40bcf67e5a50a8d08676c0e2647d2e20b2c3d41277"
+    },
+    "question/mcq-44cfc0ff9afcd8493db95c8a/option/1@fc9a5bcd1c7764e4bbb6648a4b393a643020f98bf0d479bfa63641637d61a135": {
+      "source": "Hazzard 8e",
+      "locator": "p. 451",
+      "firstSix": "Furthermore products to relieve oral dryness",
+      "sha256": "33109c3e866f00d922f91865eb60c81c3b7a58ec49ac4e20e8e3d8767f05608b"
+    },
+    "question/mcq-44cfc0ff9afcd8493db95c8a/option/2@07de5dd7d22dbcfcf103d15a9c15ed2f041fd05d7e637025b301dfe950d9d9e6": {
+      "source": "exam-cited/Stroke rehab handbook 2020 - 6 Medical complications.pdf",
+      "locator": "PDF p. 16",
+      "firstSix": "Five Postures to Improve Swallowing Function",
+      "sha256": "942d5e53a5cbea0a4745803649c9ffec046c08d64ba47b14dc1fecb1fec3d928"
+    },
+    "question/mcq-44cfc0ff9afcd8493db95c8a/option/3@12bb803bf78d9bbd82ae17e90d7ab62eee4728d244e4fae175706aedd1ed46b3": {
+      "source": "guidelines/Canadian-Stroke-Rehabilitation-2025-part2.pdf",
+      "locator": "PDF p. 60",
+      "firstSix": "Active oral hygiene interventions e.g brushing",
+      "sha256": "910c8c480d3fbb4ee252c1cf7b9fcf9c3c581b05c5d2002aea6de74b342ef58f"
+    },
+    "question/mcq-44cfc0ff9afcd8493db95c8a/trap@7790d4d350d8589e5ccc030a61db415f3194ef15773a8800126b9677f4987fb2": {
+      "source": "Hazzard 8e",
+      "locator": "p. 444",
+      "firstSix": "In the latter circumstance the rate",
+      "sha256": "85d80948827654b702bf2e40bcf67e5a50a8d08676c0e2647d2e20b2c3d41277"
     },
     "question/mcq-44d79dcde76dfa086cc513c8/opening@bed1e55d3cd1ad6d1467a43d59ef685805587769c706590740b29b72e0e306ed": {
       "source": "guidelines/NICE-NG222-2022-depression-in-adults-full-recommendations.html",
@@ -90965,6 +91751,84 @@
       "locator": "PDF p. 3",
       "firstSix": "Evidence Behind Preventive Measures for Cognitive",
       "sha256": "6032b0d30b3e9e8e8366661bdcd9a387b25ecc1831f7b20853bd3eea1f2cbe4e"
+    },
+    "question/mcq-48c74acc47295a8240b1d8bc/opening@637ff07cdd6720925a27afb25da3aae7b87c0bc4fd9e499c3501373361958479": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1182",
+      "firstSix": "Patients who fail to respond adequately",
+      "sha256": "c5fa0aed826827814cccb509965f89cef3bd152d508e8fd604ee8d394f5392ba"
+    },
+    "question/mcq-48c74acc47295a8240b1d8bc/opening@f278f8eaea073d3cf84ee63853a605e068770e5f859f99074955439ad0f9edd5": {
+      "source": "guidelines/AHA-ACC-HFSA-2022-heart-failure-guideline-Heidenreich-fulltext.pdf",
+      "locator": "PDF p. 34",
+      "firstSix": "Commonly Used Oral Diuretics in Treatment",
+      "sha256": "bf9081ad7c79e6ae5c85f0361a1d74ebddfab0189a841953ba1c1281617fa507"
+    },
+    "question/mcq-48c74acc47295a8240b1d8bc/option/0@844af0e52e624725a4394a1cb5fd7c1a298cf56c198b8d67efd2a231cb2ccac1": {
+      "source": "guidelines/AHA-ACC-HFSA-2022-heart-failure-guideline-Heidenreich-fulltext.pdf",
+      "locator": "PDF p. 34",
+      "firstSix": "Commonly Used Oral Diuretics in Treatment",
+      "sha256": "bf9081ad7c79e6ae5c85f0361a1d74ebddfab0189a841953ba1c1281617fa507"
+    },
+    "question/mcq-48c74acc47295a8240b1d8bc/option/1@f15fb4a172b6cea3c5db785c3f6a90b6b560520d323f2b4554ef73586daedd9c": {
+      "source": "guidelines/AHA-ACC-HFSA-2022-heart-failure-guideline-Heidenreich-fulltext.pdf",
+      "locator": "PDF p. 34",
+      "firstSix": "Commonly Used Oral Diuretics in Treatment",
+      "sha256": "bf9081ad7c79e6ae5c85f0361a1d74ebddfab0189a841953ba1c1281617fa507"
+    },
+    "question/mcq-48c74acc47295a8240b1d8bc/option/2@babcfe585863b1517615f82f673636e4af5188d867eeac4d133800cdaa01f19b": {
+      "source": "guidelines/AHA-ACC-HFSA-2022-heart-failure-guideline-Heidenreich-fulltext.pdf",
+      "locator": "PDF p. 34",
+      "firstSix": "Commonly Used Oral Diuretics in Treatment",
+      "sha256": "bf9081ad7c79e6ae5c85f0361a1d74ebddfab0189a841953ba1c1281617fa507"
+    },
+    "question/mcq-48c74acc47295a8240b1d8bc/option/3@bd1c5515f4616c140949990ae7c9fdb716921a2d50da108e8a821362be2812a4": {
+      "source": "guidelines/AHA-ACC-HFSA-2022-heart-failure-guideline-Heidenreich-fulltext.pdf",
+      "locator": "PDF p. 33",
+      "firstSix": "For patients with HF and congestive",
+      "sha256": "2ee1f605f32e79fec96c225a51d453fbfae0a8abe0d468a7cd973981f5422bae"
+    },
+    "question/mcq-48c74acc47295a8240b1d8bc/trap@0cf3a8fba7512a31bfbc4027853d9377837f38a6273ae6bc72a839b1199c6143": {
+      "source": "guidelines/AHA-ACC-HFSA-2022-heart-failure-guideline-Heidenreich-fulltext.pdf",
+      "locator": "PDF p. 34",
+      "firstSix": "Commonly Used Oral Diuretics in Treatment",
+      "sha256": "bf9081ad7c79e6ae5c85f0361a1d74ebddfab0189a841953ba1c1281617fa507"
+    },
+    "question/mcq-4a5f2e2fe73a428e58bbc3e5/opening@fdf0eae103bf5dac74c5a8402329b7092e874506ec698d1a866770ccd432d0fb": {
+      "source": "Hazzard 8e",
+      "locator": "p. 449",
+      "firstSix": "For patients with hemiparesis a common",
+      "sha256": "f9c93946b457c6775def69fa642d27f76536686c76551c17c4dc0a435a2256ed"
+    },
+    "question/mcq-4a5f2e2fe73a428e58bbc3e5/option/0@1b805f0db217b3fe5805b99987a6e5e6d588aa12642b277e53fd1ea669c67b8a": {
+      "source": "exam-cited/Stroke rehab handbook 2020 - 6 Medical complications.pdf",
+      "locator": "PDF p. 16",
+      "firstSix": "Head Tilt left or right Head",
+      "sha256": "45d42d56e9c0849c00037081b3e648879078796164493a4abd50e4bec5d542ca"
+    },
+    "question/mcq-4a5f2e2fe73a428e58bbc3e5/option/1@356cf39c7a5ae95103e7869aa0c7e33c91e5b54dc9c6c493ca34d0785b866d3a": {
+      "source": "exam-cited/Stroke rehab handbook 2020 - 6 Medical complications.pdf",
+      "locator": "PDF p. 16",
+      "firstSix": "Head Turn left or right Involves",
+      "sha256": "79e7a434cb01acc928e7da07494d80b914ebebc01c0ca907454ebf24c9d080fa"
+    },
+    "question/mcq-4a5f2e2fe73a428e58bbc3e5/option/2@ada000a0b44169d6b96bdd83fe4baf93e661199514c00765650a5d6463f69d2c": {
+      "source": "Hazzard 8e",
+      "locator": "p. 449",
+      "firstSix": "If the pathophysiologic condition is the",
+      "sha256": "7a2a2adbef41f0a6e2036b1e53d251352198d65655b43644a60b5a09f6c7b315"
+    },
+    "question/mcq-4a5f2e2fe73a428e58bbc3e5/option/3@c6859ec70599e0a107fd3deeec65ba4b268a656a03132cef335b5d553a679021": {
+      "source": "exam-cited/Stroke rehab handbook 2020 - 6 Medical complications.pdf",
+      "locator": "PDF p. 16",
+      "firstSix": "Chin Up Posture Helpful for those",
+      "sha256": "94e8d83327968c7dada65c3df16f31ae6c88d082c528e2fc1de8947d0ec27941"
+    },
+    "question/mcq-4a5f2e2fe73a428e58bbc3e5/trap@4be15d824c0029d6922e1ba5d5e5db7d940e5396cb7b9036d0d44f3885e5a25d": {
+      "source": "exam-cited/Stroke rehab handbook 2020 - 6 Medical complications.pdf",
+      "locator": "PDF p. 16",
+      "firstSix": "Head Tilt left or right Head",
+      "sha256": "45d42d56e9c0849c00037081b3e648879078796164493a4abd50e4bec5d542ca"
     },
     "question/mcq-4acca828c6c0c0e4ee310c67/opening@a54c36bce7e75a83c0553b0a995422da8db3d57c4b79afb6268196beef2d0a1a": {
       "source": "guidelines/NICE-NG222-2022-depression-in-adults-full-recommendations.html",
@@ -91356,6 +92220,90 @@
       "firstSix": "However the absorption of extended-release levodopa",
       "sha256": "762b2fcf9e043ee70af1d17bb9568584a9f072617af58b140cda5aa5737a4608"
     },
+    "question/mcq-4fc2d6535b2d2d3a9034aa7b/opening@1cc268f8af423e56c597623dab47f80fba0c42d8f4165e619c98063c8ee1edc9": {
+      "source": "guidelines/Canadian-Stroke-Rehabilitation-2025-part2.pdf",
+      "locator": "PDF p. 83",
+      "firstSix": "Individuals with stroke experiencing persistent constipation",
+      "sha256": "e521afae667a8b9ef86a26057e2f02e18e09d157980e215b3b0b3dcec61342a2"
+    },
+    "question/mcq-4fc2d6535b2d2d3a9034aa7b/option/0@a41b6278840aae0ddc19b74e6ed2aba4dae1fbe7311080f9692c6f14eedd9596": {
+      "source": "guidelines/Canadian-Stroke-Rehabilitation-2025-part2.pdf",
+      "locator": "PDF p. 83",
+      "firstSix": "Dietary choices judicious use of pharmaceutical",
+      "sha256": "b721494db90f6d074f1441be564184c65a71701ea1ecdafcf157c9f313039ccd"
+    },
+    "question/mcq-4fc2d6535b2d2d3a9034aa7b/option/1@908b4adc0df748d25a71b5fef346356e441aefc451ebdabf4069ff72250b9155": {
+      "source": "guidelines/Canadian-Stroke-Rehabilitation-2025-part2.pdf",
+      "locator": "PDF p. 83",
+      "firstSix": "Establish bowel routines including sitting on",
+      "sha256": "125b1e6806dcc2747c50248f6161fb72c479584098f0d076a843f5f40d89e87a"
+    },
+    "question/mcq-4fc2d6535b2d2d3a9034aa7b/option/2@320b79a7daced0ffd7945f9f9939d8477a463c45e655f9a7349493b0bf9d9331": {
+      "source": "guidelines/Canadian-Stroke-Rehabilitation-2025-part2.pdf",
+      "locator": "PDF p. 83",
+      "firstSix": "The use of assistive equipment clothing",
+      "sha256": "ba3603aefba143eb45b647f927f7ac11bff7c27b7a7add66b3398de7c030c775"
+    },
+    "question/mcq-4fc2d6535b2d2d3a9034aa7b/option/3@366f40c7d1da10b12edfc172e83103daf7b6badf4a835e323d80520e370e5513": {
+      "source": "Hazzard 8e",
+      "locator": "p. 716",
+      "firstSix": "Constipation is extremely common in older",
+      "sha256": "e9a1e5380b6c38af6743a44707b9f7d8b4d7c05b928400bb12b428141634c3a2"
+    },
+    "question/mcq-4fc2d6535b2d2d3a9034aa7b/option/3@87894612772dbf3fac7be5c410a50af4229001ceaa1643660f22de4bb2e65868": {
+      "source": "Hazzard 8e",
+      "locator": "p. 716",
+      "firstSix": "Hard stool in a fecal impaction",
+      "sha256": "426e70ef9ae392a1d47b219df4ab251fe0c2ef15aeea18055ccb19e5111bfb6f"
+    },
+    "question/mcq-4fc2d6535b2d2d3a9034aa7b/trap@14ad6763e3eed09fa8db561aacee005642d37d445cbb916a381ec73bd2c4f44c": {
+      "source": "guidelines/Canadian-Stroke-Rehabilitation-2025-part2.pdf",
+      "locator": "PDF p. 83",
+      "firstSix": "Dietary choices judicious use of pharmaceutical",
+      "sha256": "b721494db90f6d074f1441be564184c65a71701ea1ecdafcf157c9f313039ccd"
+    },
+    "question/mcq-4fdd5fdf5c49f8ed80df1462/opening@7df612885e8c8589a9e2d7514a1746869b2c432f3242dace1f1bb4ffa88873f8": {
+      "source": "guidelines/ESC-2021-heart-failure-guideline-McDonagh-fulltext.pdf",
+      "locator": "PDF p. 89",
+      "firstSix": "Diagnosis and treatment of cardiac amyloidosis",
+      "sha256": "f1e719a3a4f6e402997f9d4d7814c8a41102246fc7c5af2fd2c7b997f7aa0f00"
+    },
+    "question/mcq-4fdd5fdf5c49f8ed80df1462/opening@f1f716af6719ab9347932b88a4d45b8cb2ab25a6a39f45df710292559484f41e": {
+      "source": "guidelines/AHA-ACC-HFSA-2022-heart-failure-guideline-Heidenreich-fulltext.pdf",
+      "locator": "PDF p. 60",
+      "firstSix": "In select patients with wild-type or",
+      "sha256": "98865c0b5a47fc5a665f3ad661a1bf960d288b22c4419d5b409e44a581ad4724"
+    },
+    "question/mcq-4fdd5fdf5c49f8ed80df1462/option/0@9800915c6bb6aae52941511938998ddccb0566d35cbdac9e14ca510d00e49e14": {
+      "source": "guidelines/ESC-2023-heart-failure-focused-update-fulltext.pdf",
+      "locator": "PDF p. 6",
+      "firstSix": "The effect was mainly dri ven",
+      "sha256": "e32cc2fed3178c998086136f4271315d0e6fe48675972d143014bfa80f330be3"
+    },
+    "question/mcq-4fdd5fdf5c49f8ed80df1462/option/1@15c9784171b7e116700e011223a6119196e37380ee2d069d38571aeaa38ee65a": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1183",
+      "firstSix": "Patients with chronic lung disease amyloid",
+      "sha256": "e4789b79f7661af35740d207f3e586e6c738d01b5c0bf61f5db8d3f3df6901ae"
+    },
+    "question/mcq-4fdd5fdf5c49f8ed80df1462/option/2@e09c3d816037cfed95ab466ed135975522b6d0089d89387d043bf8a6210b4b2e": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1182",
+      "firstSix": "Diuretics Diuretics are the most effective",
+      "sha256": "098025cc872e8c9eafbad382708bbd4a18ccbefc529f7db222a2e786a1817fbf"
+    },
+    "question/mcq-4fdd5fdf5c49f8ed80df1462/option/3@6181bf881d384c95f25b9944228b9b5e7bcffcc94cc788bcd46dde4694bf0c41": {
+      "source": "guidelines/AHA-ACC-HFSA-2022-heart-failure-guideline-Heidenreich-fulltext.pdf",
+      "locator": "PDF p. 60",
+      "firstSix": "Given that tafamidis prevents but does",
+      "sha256": "0c1ae32c9d5156cebe4d70c105153c4c51c5e28bda7cf019d2536bd394dd91ea"
+    },
+    "question/mcq-4fdd5fdf5c49f8ed80df1462/trap@5725c954821e1d6ff3f64925d7de75f332dae9e31f62f4c1eaeb151a6018de0b": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1188",
+      "firstSix": "Other agents For patients diagnosed with",
+      "sha256": "d8800895d8a6482c2be061255228479842195ce3b5a4a2ec971706eba095a8ed"
+    },
     "question/mcq-50266cbf40beafbf9ed6f412/opening@397c9c73832a6c70ee2e24a58c25c9d455540e8d518184a1a8413b34d3955cf4": {
       "source": "guidelines/FDA-label-Eliquis-apixaban-openFDA-2026.json",
       "locator": "section: drug_interactions",
@@ -91397,6 +92345,48 @@
       "locator": "section: drug_interactions",
       "firstSix": "7.2 12.3 7.1 Combined P-gp and",
       "sha256": "604c8e0c190a997dbf826d3298be044e13bc0943939fc1b4fce83d1992a0430a"
+    },
+    "question/mcq-511a752a1da30fb3b5a77293/opening@e12dd8490a03139055123cbe62dfeeb463829d449d4d35d86b6e9fe50df45312": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1182",
+      "firstSix": "This is particularly true when using",
+      "sha256": "d7aa8f0fe5249ec266f18583fcd3620782eb4b99936b78b741d4cf924efa50d2"
+    },
+    "question/mcq-511a752a1da30fb3b5a77293/opening@fa9cfbdfad8fa39f09b2dfaacda7be2a9e27e7fdfb6e0e32b40ea76f177e8598": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1182",
+      "firstSix": "The most common and important side",
+      "sha256": "87e647529d0f73370654eb349108b8dece79d3d2b67ca6cf39ec39841ec22049"
+    },
+    "question/mcq-511a752a1da30fb3b5a77293/option/0@e77dfe67f235cd2e079e65037c4a69cc97c965d01e50b0269c8ae058e573be3e": {
+      "source": "guidelines/AHA-ACC-HFSA-2022-heart-failure-guideline-Heidenreich-fulltext.pdf",
+      "locator": "PDF p. 33",
+      "firstSix": "If reversing potential causes and free",
+      "sha256": "25a171c4b05bb213c3d93f4ef33cfb828fdbfdedde3e0fa2ce79a96672578903"
+    },
+    "question/mcq-511a752a1da30fb3b5a77293/option/1@7bec3d18a21b1a80f17ee288f60117e9b09e98286b24097f74b79e41c3ee813c": {
+      "source": "guidelines/AHA-ACC-HFSA-2022-heart-failure-guideline-Heidenreich-fulltext.pdf",
+      "locator": "PDF p. 34",
+      "firstSix": "Diuretic resistance can be overcome in",
+      "sha256": "cbe1c0e2070d09cdbc696271a5cf9407f1cdc26c3593147484a76f5a0c92a7f7"
+    },
+    "question/mcq-511a752a1da30fb3b5a77293/option/2@d3827aff6496b314b71ad1d23f788e578b1793ba2903353108d4329ce0119781": {
+      "source": "guidelines/AHA-ACC-HFSA-2022-heart-failure-guideline-Heidenreich-fulltext.pdf",
+      "locator": "PDF p. 34",
+      "firstSix": "Diuretic resistance can be overcome in",
+      "sha256": "cbe1c0e2070d09cdbc696271a5cf9407f1cdc26c3593147484a76f5a0c92a7f7"
+    },
+    "question/mcq-511a752a1da30fb3b5a77293/option/3@00325f796721afcaf1abf32ee5b843d694cf4d10bde63009e2b1fbf889a6c83b": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1182",
+      "firstSix": "Patients with volume overload may have",
+      "sha256": "1cd0230cf5ba44f896304acc4945317ae924c29aae730443f432a9cdc18fc220"
+    },
+    "question/mcq-511a752a1da30fb3b5a77293/trap@3f3bb79879500d0963f82772765b652c8e7c8b7d0690aaeed2718ad58c665b87": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1182",
+      "firstSix": "This is particularly true when using",
+      "sha256": "d7aa8f0fe5249ec266f18583fcd3620782eb4b99936b78b741d4cf924efa50d2"
     },
     "question/mcq-51b0504c81f09a84645a6645/opening@12ab6a8210d075d7ad1bbe44aa36f94c8cb0d4cb51bfb16e84cc1919fd442960": {
       "source": "exam-cited/Dementia - Lancet Commission 2024 (NEWEST).pdf",
@@ -91811,6 +92801,48 @@
       "locator": "p. 685",
       "firstSix": "Even though heel ankle and elbow",
       "sha256": "2890bf70fe51831f2f406fbfdd82a4e078964c7bafe87af116e955933426c434"
+    },
+    "question/mcq-5b5ca20b80645b3aec1414aa/opening@18700958c276566e7a19b04c0229e329bf83d474481125f97e7883d021cb7135": {
+      "source": "guidelines/ESVS-2023-carotid-vertebral-guideline-Naylor-EJVES-fulltext.pdf",
+      "locator": "PDF p. 25",
+      "firstSix": "No other guideline has made any",
+      "sha256": "a453fbf03315cbe6b5a8486c8927518c1c2fde06f2aa57aff5555ba84b4d841e"
+    },
+    "question/mcq-5b5ca20b80645b3aec1414aa/opening@9ccb0c418c87be9f387f772a4646a9902d439ec19d21d1283f86cf1c077d3d55": {
+      "source": "guidelines/ESVS-2023-carotid-vertebral-guideline-Naylor-EJVES-fulltext.pdf",
+      "locator": "PDF p. 25",
+      "firstSix": "No other guideline has made any",
+      "sha256": "a453fbf03315cbe6b5a8486c8927518c1c2fde06f2aa57aff5555ba84b4d841e"
+    },
+    "question/mcq-5b5ca20b80645b3aec1414aa/option/0@287bac95e363ebc2bdfa46c2318bfe512035619db99035e059a689d1a3a1b9d3": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1212",
+      "firstSix": "By definition patients who experience any",
+      "sha256": "8ddb40bb44dcd4e2bd09a3495dbc8257e6c0b062db2c0e48c1c731c8d8938ff3"
+    },
+    "question/mcq-5b5ca20b80645b3aec1414aa/option/1@7e81c22f5667236011afa682395aa77d2bf4222fa2da60aea45f762272620a3e": {
+      "source": "guidelines/ESVS-2023-carotid-vertebral-guideline-Naylor-EJVES-fulltext.pdf",
+      "locator": "PDF p. 25",
+      "firstSix": "Using trial data electronic health records",
+      "sha256": "6eb85872d934dcc6cc8b13850cc738619092c82e6cb43f4a5932974f6e84afa4"
+    },
+    "question/mcq-5b5ca20b80645b3aec1414aa/option/2@ce504dd665b5324961e946879c3f61563c32fc13df1258205617ace80b4f7f25": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1213",
+      "firstSix": "One must consider multiple factors before",
+      "sha256": "424b9f6a6f77dc38c3c35b3ef9804b35803a0bcad3788bac3d5027305062bf1a"
+    },
+    "question/mcq-5b5ca20b80645b3aec1414aa/option/3@44b85474a8d80f80d399f5230ac175a2f13dbaf81a94f9ab43992cdd62ad12e7": {
+      "source": "guidelines/ESVS-2023-carotid-vertebral-guideline-Naylor-EJVES-fulltext.pdf",
+      "locator": "PDF p. 25",
+      "firstSix": "No other guideline has made any",
+      "sha256": "a453fbf03315cbe6b5a8486c8927518c1c2fde06f2aa57aff5555ba84b4d841e"
+    },
+    "question/mcq-5b5ca20b80645b3aec1414aa/trap@f5a0f25891d46644034c70a37940453c637a38004c2455c966fbde200279d1e2": {
+      "source": "guidelines/ESVS-2023-carotid-vertebral-guideline-Naylor-EJVES-fulltext.pdf",
+      "locator": "PDF p. 25",
+      "firstSix": "Using trial data electronic health records",
+      "sha256": "6eb85872d934dcc6cc8b13850cc738619092c82e6cb43f4a5932974f6e84afa4"
     },
     "question/mcq-5c015ff511f043da1fc9ffa2/opening@1b49ca1afc68ced0ad7e839af420d9eaf5404d5ad72a55cc7ee82d494d010780": {
       "source": "exam-cited/Hypertension - Time to benefit of intensive BP 2022 (corrected).xml",
@@ -92304,6 +93336,48 @@
       "firstSix": "Consider early supported discharge as part",
       "sha256": "06dc19812deaaf732dd6edffcf7655cd3c78d190209fdad96e61517496d32cc9"
     },
+    "question/mcq-61b7b4f9b78c2c2d8985215b/opening@5dcdbd2f9bff15ca78d58063209c27d0d5c9f341450ef821346781e6bd3084bb": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1182",
+      "firstSix": "It is similarly important to counsel",
+      "sha256": "7e690f8fb87584c20c67204317c14772ea73416fbef62e03211fd48c0f98900d"
+    },
+    "question/mcq-61b7b4f9b78c2c2d8985215b/opening@d8977268114e933a23cc20245e7192b214ae1b69c9f1bba16b87d09bcb53eb7a": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1173",
+      "firstSix": "However rales in older individuals may",
+      "sha256": "c756c6feb28389a0f91bc9639450540b85197614dcb4f99a186711adf186e1c8"
+    },
+    "question/mcq-61b7b4f9b78c2c2d8985215b/option/0@11087f90b8d1e573a0259d358f7120664dc81ea7b50bfd34c140af3c7ccabf56": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1186",
+      "firstSix": "Thus diuretics must be titrated judiciously",
+      "sha256": "d8e764dc8e42b28c64cb5b53d9673f188e9bd3e407db6d6676b868aeb5397509"
+    },
+    "question/mcq-61b7b4f9b78c2c2d8985215b/option/1@e2ed7ef75f1c3158b3133e4fd445b7ec2c2a156e9d3212450cd1ffa64268f4fa": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1182",
+      "firstSix": "Patients who fail to respond adequately",
+      "sha256": "c5fa0aed826827814cccb509965f89cef3bd152d508e8fd604ee8d394f5392ba"
+    },
+    "question/mcq-61b7b4f9b78c2c2d8985215b/option/2@952469f61be22a4311e4dfc8deeb77fbe2f775d462dd612021eb2a4b25f17393": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1182",
+      "firstSix": "This is particularly true when using",
+      "sha256": "d7aa8f0fe5249ec266f18583fcd3620782eb4b99936b78b741d4cf924efa50d2"
+    },
+    "question/mcq-61b7b4f9b78c2c2d8985215b/option/3@ecb4ddef8d4ff837d74ce8ead547dc28821ac3b18ad3c7408bd01671957a5d23": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1182",
+      "firstSix": "For optimal effectiveness patients should be",
+      "sha256": "832152a34950221fd6527801d233dc9646dcf61e33c5a48fb97c064fe719e656"
+    },
+    "question/mcq-61b7b4f9b78c2c2d8985215b/trap@7c596dd391165c5734995b86a34d35cf6c6044dc2bd7124561a88956566cb166": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1173",
+      "firstSix": "However rales in older individuals may",
+      "sha256": "c756c6feb28389a0f91bc9639450540b85197614dcb4f99a186711adf186e1c8"
+    },
     "question/mcq-62f9aef30b1d0e735705013e/opening@6298a71610bca3ac8daf92e351636b55257712e374d1ccdf82a3e222785f04fb": {
       "source": "guidelines/eScholarship-1zd719dv-Postuma-2015-MDS-PD-clinical-diagnostic-criteria-fulltext.pdf",
       "locator": "PDF p. 8",
@@ -92345,6 +93419,42 @@
       "locator": "PDF p. 8",
       "firstSix": "Orthostatic hypotension32 orthostatic decrease of blood",
       "sha256": "a6ea6e2e5366cc8cfc785e94fe8097694e3880292e9f3090cc1159c93d4d619e"
+    },
+    "question/mcq-636384eceb515812121e168c/opening@f31ddc1e321cad7ec8de6467b6b0dda0fc11875b036dba691d1992fcd8679ac8": {
+      "source": "Hazzard 8e",
+      "locator": "p. 826",
+      "firstSix": "For persons poststroke electrical stimulation can",
+      "sha256": "cc3d27c036776043df0a8efc39b868530312860b1da1c2865f578f4459215580"
+    },
+    "question/mcq-636384eceb515812121e168c/option/0@c282c61936c53dd23301d0629a6e2ff566a99e1bbfe19aa080f5f2d95b346664": {
+      "source": "Hazzard 8e",
+      "locator": "p. 826",
+      "firstSix": "For persons poststroke electrical stimulation can",
+      "sha256": "cc3d27c036776043df0a8efc39b868530312860b1da1c2865f578f4459215580"
+    },
+    "question/mcq-636384eceb515812121e168c/option/1@3984614c4611788f602ab0b57d92aa2e0cc032b25608d3936ac0c7eca2994c75": {
+      "source": "Hazzard 8e",
+      "locator": "p. 826",
+      "firstSix": "For persons poststroke electrical stimulation can",
+      "sha256": "cc3d27c036776043df0a8efc39b868530312860b1da1c2865f578f4459215580"
+    },
+    "question/mcq-636384eceb515812121e168c/option/2@dbaea59b40bef4751f94766f662ac0c1bc8934362e5ccb459b7b3d8e0caab43e": {
+      "source": "guidelines/Canadian-Stroke-Rehabilitation-2025-part2.pdf",
+      "locator": "PDF p. 33",
+      "firstSix": "Active stretching and joint mobilization exercises",
+      "sha256": "d76a2fa0eed2b9c0acd986edff4d4ff4bfbcd436009f7bde68e60e41411046d0"
+    },
+    "question/mcq-636384eceb515812121e168c/option/3@8af409361eb333d10f885e174ffc7f7e737caf66ad1752543f101362a2910aff": {
+      "source": "guidelines/Canadian-Stroke-Rehabilitation-2025-part2.pdf",
+      "locator": "PDF p. 33",
+      "firstSix": "Chemo-denervation using botulinum toxin is recommended",
+      "sha256": "e7dfbd35a914cecb56f223167f05b10b2fbb8f601a9c875ca1d0cfedad1fcda3"
+    },
+    "question/mcq-636384eceb515812121e168c/trap@a886be25966afc6970b0292e46d619e1f16bef0bf13ef4f241be529e8315fe60": {
+      "source": "Hazzard 8e",
+      "locator": "p. 826",
+      "firstSix": "For persons poststroke electrical stimulation can",
+      "sha256": "cc3d27c036776043df0a8efc39b868530312860b1da1c2865f578f4459215580"
     },
     "question/mcq-640b5cb487a7a894289c375f/opening@731c0ec8e329cf6ad842e24635e95b536bd7a8f6da83fb556ee9dbbec32e2fc8": {
       "source": "Hazzard 8e",
@@ -92429,6 +93539,48 @@
       "locator": "section: 1.13.5",
       "firstSix": "For people whose depression has not",
       "sha256": "8c4da35ac561e1c6656c9730e8542dda2018b23f288a3700a7a1c7e661ff12ae"
+    },
+    "question/mcq-65cf6e623ad8685d9347736b/opening@bd6b991b89eb131930ca9432cbe944d1c0da3fced930343735e0b69699b8a325": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1170",
+      "firstSix": "Second impaired diastolic filling results in",
+      "sha256": "e083f11137335a74505385ca1c1ada09207e73f5d51f0fab59e896204a511ce7"
+    },
+    "question/mcq-65cf6e623ad8685d9347736b/opening@e5a5787c07d8ae25108e65da2ad73091f9f0614bee559679d8186464fc52fc5b": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1170",
+      "firstSix": "This increase in diastolic pressure is",
+      "sha256": "d8e42c844d636f8d3b9ce9d9c5e02c833e4487d2bde7da5ef93cf95f45b28cc2"
+    },
+    "question/mcq-65cf6e623ad8685d9347736b/option/0@6e961c6437a54fd328880b8b0aa59d0968a1a750605a5cb60fb05ed632d1d125": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1170",
+      "firstSix": "Moreover individuals with impaired diastolic function",
+      "sha256": "2dfab5e6c3a11ddeace3d7a903b33759e594c13d9756acb6e517eda9b87a3d17"
+    },
+    "question/mcq-65cf6e623ad8685d9347736b/option/1@2695c5f93ce987ce40f10fbc91468201d9f3a5333c6ae01ec24dad73b7c31be2": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1170",
+      "firstSix": "First the absence of a coordinated",
+      "sha256": "738db9d7c68ccf3be1d2b119c5350f544b86fd3d929874a694d509e29955acef"
+    },
+    "question/mcq-65cf6e623ad8685d9347736b/option/2@3e88e215ffb1f0fb08156b33ca358d79f472fec5fd2cef2e95c82f7cf559cfc7": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1170",
+      "firstSix": "Second the rapid irregular ventricular rate",
+      "sha256": "b818d61573dc1fe1e57907c52cd4a33035ad7839ba3a0deba1fb7688ee04e7c1"
+    },
+    "question/mcq-65cf6e623ad8685d9347736b/option/3@f8947da28993ec47a8a49bc7dbc1205f59b802b0ee63275d0990bde294d08e6a": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1184",
+      "firstSix": "Many patients with HFREF have load-dependent",
+      "sha256": "7ab35ac3bcc0870b25d5214c804dc17746c6cac9d6ce8f6e9b6dba225b8ecdd9"
+    },
+    "question/mcq-65cf6e623ad8685d9347736b/trap@ce2a927f728ca2b054ba1e52d6036bf4fec8e86d01ed01962a0c38346509e614": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1184",
+      "firstSix": "Many patients with HFREF have load-dependent",
+      "sha256": "7ab35ac3bcc0870b25d5214c804dc17746c6cac9d6ce8f6e9b6dba225b8ecdd9"
     },
     "question/mcq-65ea67d97df7bcf539d951d8/opening@6315525ce8c6c6477b256dab23b78e6d7781aac7e8b552aa9a75ae55383baa1d": {
       "source": "guidelines/eScholarship-1zd719dv-Postuma-2015-MDS-PD-clinical-diagnostic-criteria-fulltext.pdf",
@@ -93408,6 +94560,48 @@
       "firstSix": "GPS Supported by indirect evidence clinical",
       "sha256": "07dd213b6b634d214fa26cdd464f32cc7094ba55375b17ea35ff6eb35e861902"
     },
+    "question/mcq-7ba9b32786529323d0076f53/opening@ca355122ea8a67b21bce5e85320cc5608c0e248fc989b4633262b5dc599c2b98": {
+      "source": "guidelines/ESVS-2023-carotid-vertebral-guideline-Naylor-EJVES-fulltext.pdf",
+      "locator": "PDF p. 52",
+      "firstSix": "Recommendation 62 New For patients with",
+      "sha256": "008ad3844dfe55fafd010fcd4a13e850719f3ded0d0b623be0187110e60befff"
+    },
+    "question/mcq-7ba9b32786529323d0076f53/opening@d565265babb99b3c3882d88f7ae37035ecc190cb4fb6848194448bfd5ec6d5e4": {
+      "source": "guidelines/ESVS-2023-carotid-vertebral-guideline-Naylor-EJVES-fulltext.pdf",
+      "locator": "PDF p. 52",
+      "firstSix": "Recommendation 62 New For patients with",
+      "sha256": "008ad3844dfe55fafd010fcd4a13e850719f3ded0d0b623be0187110e60befff"
+    },
+    "question/mcq-7ba9b32786529323d0076f53/option/0@3bfd94dbce61f420f240e5e4c93a3aff625ddbf881256aeec6b1f1f3ba845d7b": {
+      "source": "guidelines/ESVS-2023-carotid-vertebral-guideline-Naylor-EJVES-fulltext.pdf",
+      "locator": "PDF p. 52",
+      "firstSix": "Recommendation 62 New For patients with",
+      "sha256": "008ad3844dfe55fafd010fcd4a13e850719f3ded0d0b623be0187110e60befff"
+    },
+    "question/mcq-7ba9b32786529323d0076f53/option/1@5c45470799f666a5e35944cebb068cace7026a716c83a8ca3f5a062d3d65eb02": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1212",
+      "firstSix": "By definition patients who experience any",
+      "sha256": "8ddb40bb44dcd4e2bd09a3495dbc8257e6c0b062db2c0e48c1c731c8d8938ff3"
+    },
+    "question/mcq-7ba9b32786529323d0076f53/option/2@9abd02e4d90899c7bca05a19b5f24e558449fb1b8a1c079cae3f4e48e86a64e7": {
+      "source": "guidelines/ESVS-2023-carotid-vertebral-guideline-Naylor-EJVES-fulltext.pdf",
+      "locator": "PDF p. 51",
+      "firstSix": "Management of chronic ocular ischaemia syndrome",
+      "sha256": "7693032b5b4670f50e4098ab00cf1ac0587a156095aadfe6d6d9793dc2e13aa8"
+    },
+    "question/mcq-7ba9b32786529323d0076f53/option/3@4d8ec62c54e403b9ee8b7dbdb71c4caf07d3d8c243cc7f3f39f731435d549482": {
+      "source": "guidelines/ESVS-2023-carotid-vertebral-guideline-Naylor-EJVES-fulltext.pdf",
+      "locator": "PDF p. 51",
+      "firstSix": "Management requires expert ophthalmic treatment to",
+      "sha256": "adb314ec9ecdf0f1130702c0ea0cfa3a415d1485af6ad728541c34d0e839c0be"
+    },
+    "question/mcq-7ba9b32786529323d0076f53/trap@c6f3fd7e1c35a7143f9ef5406490653f2492e6e5b307fa999e012bc0687add4c": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1212",
+      "firstSix": "By definition patients who experience any",
+      "sha256": "8ddb40bb44dcd4e2bd09a3495dbc8257e6c0b062db2c0e48c1c731c8d8938ff3"
+    },
     "question/mcq-7cb5b9fb4ac9f4d4b43ce555/opening@347f1e631deece5aa091f07afcd39e0a510614b6329f239da43056b4120759ba": {
       "source": "exam-cited/Hypertension - Time to benefit of intensive BP 2022 (corrected).xml",
       "locator": "section: Introduction",
@@ -93798,6 +94992,48 @@
       "firstSix": "Ensure teams providing CRHT interventions to",
       "sha256": "b78dc996954aed9be55e56dac17f5f500e7130e00eecf636ccd71769450af096"
     },
+    "question/mcq-86536adf41f53131c34bd88c/opening@752f64e6ea687ca28103673bd387ad866d785d429c166f64333b3dcd46c4ea31": {
+      "source": "guidelines/PMC12098356-ESO-EANS-2025-intracerebral-haemorrhage-guideline.html",
+      "locator": "section: Table 2.",
+      "firstSix": "In adults with spontaneous ICH associated",
+      "sha256": "3ed55e14246b9d5c41d4f8129909389b38a365f82adabe138a64c3d1a5518df1"
+    },
+    "question/mcq-86536adf41f53131c34bd88c/opening@d9e735a955b747ddd4b2ff3bfe1065c8ae505d7b34fa319da56dc168e47b9fe6": {
+      "source": "guidelines/PMC12098356-ESO-EANS-2025-intracerebral-haemorrhage-guideline.html",
+      "locator": "section: Table 2.",
+      "firstSix": "Quality of evidence Low Strength of",
+      "sha256": "4831183c407a13a51812e7c22d67fd41546b55912fbfc538d2c963bffe77f107"
+    },
+    "question/mcq-86536adf41f53131c34bd88c/option/0@3db2648fbc2ee32cecbdeb49a9ac326b0584b24cdae5dbce10bcaa76cb759cbb": {
+      "source": "guidelines/AHA-ASA-2022-ICH-clinical-update-slides.pdf",
+      "locator": "PDF p. 14",
+      "firstSix": "2b If the patient is being",
+      "sha256": "31bbcf8e688f6831246f9e1861652cce67715177a5401b4eaa4879ce28c3dceb"
+    },
+    "question/mcq-86536adf41f53131c34bd88c/option/1@d43a3105232549ece4aa8ba95fe6576d2fdbeff7ced2ba2ab9ec5333845d9057": {
+      "source": "guidelines/PMC12098356-ESO-EANS-2025-intracerebral-haemorrhage-guideline.html",
+      "locator": "section: Table 2.",
+      "firstSix": "In adults with spontaneous ICH associated",
+      "sha256": "b09941420cd0eb3baf3eb7523d61441ca107ec81ce52fa5f86646a06a2c604ca"
+    },
+    "question/mcq-86536adf41f53131c34bd88c/option/2@3842f911b021e387f8b8b292d6a913fa2a73259d988851310f2c19049af717c2": {
+      "source": "guidelines/PMC12098356-ESO-EANS-2025-intracerebral-haemorrhage-guideline.html",
+      "locator": "section: Table 2.",
+      "firstSix": "For adults with spontaneous minor or",
+      "sha256": "a680124feb7a0ac20ce88dde469cc7df2bcf1eda759951040439a4ab4899e7db"
+    },
+    "question/mcq-86536adf41f53131c34bd88c/option/3@e732ef796331d678bf81729ea15305c71db4a2de294f8395dd096091152e196f": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1522",
+      "firstSix": "The anticoagulant effect of warfarin can",
+      "sha256": "08d6969b67e94a2853984a630a25fcde9a785abcf23f2f6e5f776c030de3fa3e"
+    },
+    "question/mcq-86536adf41f53131c34bd88c/trap@fd5a2b5401f09a70e731feb6a620c3ca552534de20d2b4daddf494d3ebe05403": {
+      "source": "guidelines/AHA-ASA-2022-ICH-clinical-update-slides.pdf",
+      "locator": "PDF p. 14",
+      "firstSix": "2b If the patient is being",
+      "sha256": "31bbcf8e688f6831246f9e1861652cce67715177a5401b4eaa4879ce28c3dceb"
+    },
     "question/mcq-86553ffd9d4634598286984c/opening@e081c237aa1b9666c60ada3174564043ba7e8b8291b9139a6166895fc718722e": {
       "source": "guidelines/NICE-NG222-2022-depression-in-adults-full-recommendations.html",
       "locator": "section: 1.9.1",
@@ -93881,6 +95117,48 @@
       "locator": "PDF p. 97",
       "firstSix": "Further study is required before a",
       "sha256": "d4a0b9acc05502ca4cd0669cf65ade773da0b3fc72f84813e70fef91b94e1a10"
+    },
+    "question/mcq-867e336cb9361861244de66a/opening@40e864c499c5f4ccb416b42dc81addfdd7936b2ee04e941cc9714a0cc1968076": {
+      "source": "Hazzard 8e",
+      "locator": "p. 450",
+      "firstSix": "While initial studies have shown no",
+      "sha256": "9f81bbdd481425c3b498410ea9a87658113bc9accc3592c6ae683c0ed525b68c"
+    },
+    "question/mcq-867e336cb9361861244de66a/opening@b919bf196e96e8820a962a8391317a99575cbdc7a84a5183f10c23d7ce261f6b": {
+      "source": "Hazzard 8e",
+      "locator": "p. 450",
+      "firstSix": "Other strategies are also available so",
+      "sha256": "879da8c764d0d8f58c15fdce22070f2495f10db3a6401f5c5fc840f95730f7af"
+    },
+    "question/mcq-867e336cb9361861244de66a/option/0@2069ab05d5bf601f2856a1db43e829ec72f2031b6b279ef7962454ff15752ca8": {
+      "source": "guidelines/Canadian-Stroke-Rehabilitation-2025-part2.pdf",
+      "locator": "PDF p. 60",
+      "firstSix": "Referral to a dietitian is recommended",
+      "sha256": "88916493d5191baf92252fe740f54478483b723da2009d211badddf13a808199"
+    },
+    "question/mcq-867e336cb9361861244de66a/option/1@0eeb215c1d17bab6c683d236cae178cf5f04e4518a01ea2ef9a525ffca20cdda": {
+      "source": "Hazzard 8e",
+      "locator": "p. 450",
+      "firstSix": "While initial studies have shown no",
+      "sha256": "9f81bbdd481425c3b498410ea9a87658113bc9accc3592c6ae683c0ed525b68c"
+    },
+    "question/mcq-867e336cb9361861244de66a/option/2@62e67f7cf19eae66fdfbb83e63183d0d3605a79cc7b79b6d2d31a4896ffd9d09": {
+      "source": "exam-cited/Stroke rehab handbook 2020 - 6 Medical complications.pdf",
+      "locator": "PDF p. 13",
+      "firstSix": "Thick fluids or even jelled water",
+      "sha256": "0f8e0a045d0388735db6519b46a9535894b641e25d3887a0977086739f3ac8ff"
+    },
+    "question/mcq-867e336cb9361861244de66a/option/3@10ec0eb82e9082a697372b513fb309fdb4dd2f5e49ce4ef37bd70212cdc2255b": {
+      "source": "guidelines/Canadian-Stroke-Rehabilitation-2025-part2.pdf",
+      "locator": "PDF p. 59",
+      "firstSix": "A Percutaneous Endoscopic Gastrostomy PEG tube",
+      "sha256": "959dbf5736cf687e447b01c40adda578f281eaeaff82209075e1bf8f6f738a45"
+    },
+    "question/mcq-867e336cb9361861244de66a/trap@bea15afdcf1490e763b8efb218f7bdcdf28f0b5d2d156be6ae3fb0f7d9ea0a09": {
+      "source": "Hazzard 8e",
+      "locator": "p. 450",
+      "firstSix": "These free water protocols involve intensive",
+      "sha256": "2bc93fda369fe5447333a404fe1ac31297c062e80949e9892baa44c5a5951973"
     },
     "question/mcq-8851e9f87c2f799a7f9cdeb7/opening@824edcbbce15494f40aa63a97652bfafdb50ac302f1605a2e079f0d1a99b9231": {
       "source": "guidelines/PMC11561004-PD-motor-guideline-2024-fulltext.xml",
@@ -94200,6 +95478,48 @@
       "firstSix": "Deep tissue PI is almost always",
       "sha256": "6dd665a07bf291388e02aed39aa0bace3f5aedc4cfba171a0f7906897d9f4961"
     },
+    "question/mcq-8c0ef9e41d0df2e9565c9aab/opening@a3ca78cdac307f531e99a69e0f7c3529b9043239f6005f6208cbafc0c9d3d504": {
+      "source": "guidelines/NICE-NG236-2023-stroke-rehabilitation-in-adults-recommendations.html",
+      "locator": "section: 1.15.8",
+      "firstSix": "Refer people after stroke to a",
+      "sha256": "f584f004109f55ae6ae62f81abcd4a95c54b7a9956ffda30df10d235c976a7fd"
+    },
+    "question/mcq-8c0ef9e41d0df2e9565c9aab/opening@efaf6d819322e6da7c99add78fc4d2f0263327abb5288fb551f0c2881994a769": {
+      "source": "guidelines/Canadian-Stroke-Rehabilitation-2025-part2.pdf",
+      "locator": "PDF p. 33",
+      "firstSix": "Intrathecal baclofen may be considered for",
+      "sha256": "b82b646cf0f52950b3d99f5af891c0c235b698b9bfa2c51f9c28c5e87f3331f3"
+    },
+    "question/mcq-8c0ef9e41d0df2e9565c9aab/option/0@fe734697199094f79abd908b113260f057d0aa81d5bb0196820a04b066d8fc36": {
+      "source": "guidelines/Canadian-Stroke-Rehabilitation-2025-part2.pdf",
+      "locator": "PDF p. 32",
+      "firstSix": "Oral medications i.e tizanidine and baclofen",
+      "sha256": "e04cbe2bb876d5a19edf0d931d21e43cb915a29262d1879a4fa302f655ae1c92"
+    },
+    "question/mcq-8c0ef9e41d0df2e9565c9aab/option/1@36feb114f7aa8c503c18be993e83d773eee6c7047c0967e8d5a5b92d10540e17": {
+      "source": "guidelines/Canadian-Stroke-Rehabilitation-2025-part2.pdf",
+      "locator": "PDF p. 32",
+      "firstSix": "Assessment and management of complicated post-stroke",
+      "sha256": "4e2a3ed6d8ba93a5d3f940e73d40fce27259c8f0d6bbe178a8c1d24f0960e8d8"
+    },
+    "question/mcq-8c0ef9e41d0df2e9565c9aab/option/2@c771a9d572e16832845429ca184eec603f80a4c344bf4cabf1e64cf214313272": {
+      "source": "guidelines/Canadian-Stroke-Rehabilitation-2025-part2.pdf",
+      "locator": "PDF p. 32",
+      "firstSix": "Chemo-denervation using botulinum toxin should be",
+      "sha256": "6fe72463bb62e0d8ea06cc227e3d7388fa4bb27002b072beb4622b81a229fc99"
+    },
+    "question/mcq-8c0ef9e41d0df2e9565c9aab/option/3@bcd5d08320a11862ad9da8c4770b651052483ec4ce610365a7a57b00b7852a88": {
+      "source": "guidelines/Canadian-Stroke-Rehabilitation-2025-part2.pdf",
+      "locator": "PDF p. 32",
+      "firstSix": "The use of splints may be",
+      "sha256": "0cfc4d2f6cf0fbf95a2a973137814c58852c8aefbd6af8bcff147c5ad901b814"
+    },
+    "question/mcq-8c0ef9e41d0df2e9565c9aab/trap@1ed93b73bc7c75e39b84f57c7b4a10b5928c85fcd891d0fb83f469f9114706ef": {
+      "source": "guidelines/Canadian-Stroke-Rehabilitation-2025-part2.pdf",
+      "locator": "PDF p. 33",
+      "firstSix": "Chemo-denervation using botulinum toxin is recommended",
+      "sha256": "e7dfbd35a914cecb56f223167f05b10b2fbb8f601a9c875ca1d0cfedad1fcda3"
+    },
     "question/mcq-8c99c4473d6d39f30536fd84/opening@6a70b3c6525e0a236fdbc3ab994a8430979acfe63fd1db78280367efc961de6d": {
       "source": "exam-cited/Stroke rehab handbook 2020 - 1 Clinical consequences.pdf",
       "locator": "PDF p. 13",
@@ -94391,6 +95711,48 @@
       "locator": "p. 449",
       "firstSix": "It is being used with increased",
       "sha256": "b235b0af012ad73bb7dfb1b59afba42d36f3f5baa18b4fd4b1b89b46ea4fe2f1"
+    },
+    "question/mcq-8e82266981c8152ebfbd46ce/opening@dec371ad571dfc5da504d456278fb0c277b4161fd0b97198cbd3e12694c32c70": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1182",
+      "firstSix": "Patients with volume overload may have",
+      "sha256": "1cd0230cf5ba44f896304acc4945317ae924c29aae730443f432a9cdc18fc220"
+    },
+    "question/mcq-8e82266981c8152ebfbd46ce/opening@ff1e5a1320e472644323fc30ba0291a92896c8050266d25f5f58463d6845a46e": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1182",
+      "firstSix": "Thus it may be reasonable to",
+      "sha256": "7ce43cada1e3f4cd07b3a807cde8ffe23d12a338326a89b12d401c8129296bdf"
+    },
+    "question/mcq-8e82266981c8152ebfbd46ce/option/0@b7f4be64437f4fe5559fbbe4bbcb50e6ab506670867713f36c10aabfefcad2f4": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1182",
+      "firstSix": "It is similarly important to counsel",
+      "sha256": "7e690f8fb87584c20c67204317c14772ea73416fbef62e03211fd48c0f98900d"
+    },
+    "question/mcq-8e82266981c8152ebfbd46ce/option/1@703b9450683be7d2661e1ba61e89de5912a92010e2c1f066fb0928c1410b7adf": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1182",
+      "firstSix": "In older adults with heart failure",
+      "sha256": "7b928c44dd34b532119acf7ed64efc9d2cb10be9fff33b0edae79d161667a3b5"
+    },
+    "question/mcq-8e82266981c8152ebfbd46ce/option/2@843d4b4a09140992fca6ca49dbcdb05b4fd77c582073995e8ed04aad89265ada": {
+      "source": "guidelines/AHA-ACC-HFSA-2022-heart-failure-guideline-Heidenreich-fulltext.pdf",
+      "locator": "PDF p. 70",
+      "firstSix": "Diuresis should not be discontinued prematurely",
+      "sha256": "458f8a0c2bd2f41de3cb15ddea22cda61cedb4013251786e9bdbe62adbc5a3d4"
+    },
+    "question/mcq-8e82266981c8152ebfbd46ce/option/3@44586cf5f0b3d308c94d3cef12121e0b1de2377d06456651e66ae0df74aa8b47": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1182",
+      "firstSix": "Patients with volume overload may have",
+      "sha256": "1cd0230cf5ba44f896304acc4945317ae924c29aae730443f432a9cdc18fc220"
+    },
+    "question/mcq-8e82266981c8152ebfbd46ce/trap@ede878088c80de8ea91f52ff32525b6d018a9f180f13bde790d9ec9a2864fd5b": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1182",
+      "firstSix": "It is similarly important to counsel",
+      "sha256": "7e690f8fb87584c20c67204317c14772ea73416fbef62e03211fd48c0f98900d"
     },
     "question/mcq-8e93e177a3ab8b595516b175/opening@87fabe8c2227c5aa9064b89dddd0ff386dc624b608952bbd3c594ae0bcbf0fba": {
       "source": "guidelines/UKKA-2026-July-hyperkalaemia-in-adults-guideline.pdf",
@@ -94944,6 +96306,42 @@
       "firstSix": "Concurrent cortical sensory loss is seen",
       "sha256": "137ccd3eb1ddd83036c902d60a91ae53e5b62dd3555962b99b6f1912d0d829a7"
     },
+    "question/mcq-9a19500080bb2aac7677ab78/opening@9129cca9c14600fc8b5da23048de6dffe04c1d26b7f9b236c69ce14669b016b2": {
+      "source": "exam-cited/Stroke rehab handbook 2020 - 1 Clinical consequences.pdf",
+      "locator": "PDF p. 15",
+      "firstSix": "Constructional Either parietal lobe right left",
+      "sha256": "0d164bee6174bd9b358e66843fd536f299ff660278af1357c0ee33aa5ae11119"
+    },
+    "question/mcq-9a19500080bb2aac7677ab78/option/0@a224f5a621e6448fc000bad79f5a10ee9e7fcafdc94034384494ebd1adefb32a": {
+      "source": "exam-cited/Stroke rehab handbook 2020 - 1 Clinical consequences.pdf",
+      "locator": "PDF p. 15",
+      "firstSix": "Classification of Apraxias Type Site of",
+      "sha256": "3b391fbc2ab0bbc2dd2c6294ca26b3906dbf5f0d70de665edc39ae6158500882"
+    },
+    "question/mcq-9a19500080bb2aac7677ab78/option/1@c6fc9ef1abcc58d380a1ea47d4f27c1119b4b09c50c23c63466c482a8f5c0fb6": {
+      "source": "exam-cited/Stroke rehab handbook 2020 - 1 Clinical consequences.pdf",
+      "locator": "PDF p. 16",
+      "firstSix": "Memory loss can be associated with",
+      "sha256": "4e319edda2414ffc1161adaeca5ccaf1d37e9fbae5653a61e4b98335b8b45bd9"
+    },
+    "question/mcq-9a19500080bb2aac7677ab78/option/2@6b5a9482ed410b3cf0ea6fd49f3e4cfc12f919391f4c5e5cc723a85862fac5a8": {
+      "source": "exam-cited/Stroke rehab handbook 2020 - 1 Clinical consequences.pdf",
+      "locator": "PDF p. 9",
+      "firstSix": "More obvious forms of neglect involve",
+      "sha256": "dc3cb530fdb27b2e290c8986b05d8c815cbd893439a93f96798e68c0fc82ca8a"
+    },
+    "question/mcq-9a19500080bb2aac7677ab78/option/3@ece262efa3bb9b270fd25fd1f579498a323df6897d921c167df6d8b8190c36eb": {
+      "source": "exam-cited/Stroke rehab handbook 2020 - 1 Clinical consequences.pdf",
+      "locator": "PDF p. 15",
+      "firstSix": "Constructional Either parietal lobe right left",
+      "sha256": "0d164bee6174bd9b358e66843fd536f299ff660278af1357c0ee33aa5ae11119"
+    },
+    "question/mcq-9a19500080bb2aac7677ab78/trap@a05855b153b25f75566ae629446be761efada77067db8a5a2b1186775475831d": {
+      "source": "exam-cited/Stroke rehab handbook 2020 - 1 Clinical consequences.pdf",
+      "locator": "PDF p. 9",
+      "firstSix": "Unilateral Spatial Neglect USN USN a",
+      "sha256": "7a7ee11cab58f7beb338f4a5d27dbb537c1bb61dd1fa801f7d72f224f05ae252"
+    },
     "question/mcq-9ab96b9c21961d8e36b9973e/opening@8e0d794a74bdf10ee5b7e49a6e02b724f8092dc8a0f935bb4e8c1cb4f8e84506": {
       "source": "Hazzard 8e",
       "locator": "p. 942",
@@ -95268,6 +96666,48 @@
       "firstSix": "Recommendation 16 Consider a duration of",
       "sha256": "712e2fca90d45044dc491dc57a9b5737174bfcb36bcc93a00d1cfc39b9870b63"
     },
+    "question/mcq-a04e74088a7697d69aefc28a/opening@ad8fc548ee9c48e087acffb7a3b9cda79c7afa6f256317102a8e90ed0b198155": {
+      "source": "exam-cited/Stroke rehab handbook 2020 - 6 Medical complications.pdf",
+      "locator": "PDF p. 15",
+      "firstSix": "Ensure that swallowing has taken place",
+      "sha256": "fdaa7dfc9ba13393a08845faf8fcd9351adc0d3d670cc8ce02eda59b09f04ec4"
+    },
+    "question/mcq-a04e74088a7697d69aefc28a/opening@d6c16fa4f50f55f7c1dce149582e509440acfcd32705cd500e97d9a7e277f6ba": {
+      "source": "guidelines/Canadian-Stroke-Rehabilitation-2025-part2.pdf",
+      "locator": "PDF p. 59",
+      "firstSix": "To reduce the risk of aspiration",
+      "sha256": "9c60b8f0c4eaea5464c192e52407812ac4fa969a4839b94370a892f596c7af27"
+    },
+    "question/mcq-a04e74088a7697d69aefc28a/option/0@35ebd424f9e9bfc6d0f66d7b9da41187ce76b75315bcd12598031063da41264e": {
+      "source": "guidelines/Canadian-Stroke-Rehabilitation-2025-part2.pdf",
+      "locator": "PDF p. 59",
+      "firstSix": "To reduce the risk of aspiration",
+      "sha256": "9c60b8f0c4eaea5464c192e52407812ac4fa969a4839b94370a892f596c7af27"
+    },
+    "question/mcq-a04e74088a7697d69aefc28a/option/1@cb0198a450571f1a2f056680dcc77ad83adee5414702cd62bb97dde16a0da84b": {
+      "source": "exam-cited/Stroke rehab handbook 2020 - 6 Medical complications.pdf",
+      "locator": "PDF p. 15",
+      "firstSix": "6.2.3 Low-Risk Feeding Strategies It is",
+      "sha256": "e2a642655b206cfe058d891c161124ef70be77d241e533e94585bbf659301e2f"
+    },
+    "question/mcq-a04e74088a7697d69aefc28a/option/2@0429edc101515e2aca72163341743432e66a0d059bf488b2f3542f4956c9713d": {
+      "source": "exam-cited/Stroke rehab handbook 2020 - 6 Medical complications.pdf",
+      "locator": "PDF p. 13",
+      "firstSix": "Thick fluids or even jelled water",
+      "sha256": "0f8e0a045d0388735db6519b46a9535894b641e25d3887a0977086739f3ac8ff"
+    },
+    "question/mcq-a04e74088a7697d69aefc28a/option/3@f396d90721a863b9fc8193b0e069350d451f71c4678a42b934472ed47a3a2980": {
+      "source": "Hazzard 8e",
+      "locator": "p. 450",
+      "firstSix": "Take small amounts of food or",
+      "sha256": "623f5ab1a34362d914129cdbd09be2695a2743ee7c184c324628903407da40f1"
+    },
+    "question/mcq-a04e74088a7697d69aefc28a/trap@703cf2555f74634023425ead97f8b4dbaade48c6503ab3179ad0b709982c8749": {
+      "source": "exam-cited/Stroke rehab handbook 2020 - 6 Medical complications.pdf",
+      "locator": "PDF p. 15",
+      "firstSix": "6.2.3 Low-Risk Feeding Strategies It is",
+      "sha256": "e2a642655b206cfe058d891c161124ef70be77d241e533e94585bbf659301e2f"
+    },
     "question/mcq-a07f65732c4f66ff568008dc/opening@7088d5c3c6949370698754eba8d31f580d3964e0b7b3166f68d54bffee93af21": {
       "source": "guidelines/NICE-NG222-2022-depression-in-adults-full-recommendations.html",
       "locator": "section: 1.16.8",
@@ -95490,6 +96930,48 @@
       "firstSix": "Rotigotine is mainly metabolized by various",
       "sha256": "287b3b322e617b3604ac75043b7db395d1d53f2b5a0450f354f5a32fdfc43f5b"
     },
+    "question/mcq-a482a6deb806b31649ea7745/opening@4b2ddd412b10c827742922fadb66d7d60b87b20685682319c8721c6108c6d9f6": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1169",
+      "firstSix": "Thus older individuals become increasingly reliant",
+      "sha256": "b6ab1f1e082167af365a6373b7725330d1a5525ccbd8e2d8d6d68a7def8e2dae"
+    },
+    "question/mcq-a482a6deb806b31649ea7745/opening@de195a3af0fdf97e2bc5c486b7bbb39fd73a179cc9c4e417fd97a7dd2a301e2c": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1170",
+      "firstSix": "First the absence of a coordinated",
+      "sha256": "738db9d7c68ccf3be1d2b119c5350f544b86fd3d929874a694d509e29955acef"
+    },
+    "question/mcq-a482a6deb806b31649ea7745/option/0@761da08f3040b15e7e455637baab7385e661ddad9f3a55eedd9547c581403b06": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1170",
+      "firstSix": "Second the rapid irregular ventricular rate",
+      "sha256": "b818d61573dc1fe1e57907c52cd4a33035ad7839ba3a0deba1fb7688ee04e7c1"
+    },
+    "question/mcq-a482a6deb806b31649ea7745/option/1@dce32b2918730d9cf00468fb1f66ecec8851653f1c1fd18c47ae219c52a2b453": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1169",
+      "firstSix": "This pattern is characterized by a",
+      "sha256": "21f1c1b3bfbd6287b755e329f8fd4faaf0e6e2615ff99b79f7b5478817a6d615"
+    },
+    "question/mcq-a482a6deb806b31649ea7745/option/2@882f1baa994ba3e5f4ececffd205c15bada443f91154fed75965f38dfb3bfa42": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1170",
+      "firstSix": "First the absence of a coordinated",
+      "sha256": "738db9d7c68ccf3be1d2b119c5350f544b86fd3d929874a694d509e29955acef"
+    },
+    "question/mcq-a482a6deb806b31649ea7745/option/3@c52bc1991cfca74a960c0e6854a22a1183652a746d06aa6252d92edb814bddd4": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1186",
+      "firstSix": "However chronotropic incompetence or the inability",
+      "sha256": "e9b3cdc6ca5bf2add7f7f762570eb83663a9347c4b72eace70728bc1556a30a8"
+    },
+    "question/mcq-a482a6deb806b31649ea7745/trap@2d5d455aeee4c3315ce4a99a799b54c8ae307e12861c4f9f366b973a13ab3afb": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1170",
+      "firstSix": "Second the rapid irregular ventricular rate",
+      "sha256": "b818d61573dc1fe1e57907c52cd4a33035ad7839ba3a0deba1fb7688ee04e7c1"
+    },
     "question/mcq-a821435ce27474956736954a/opening@457f78f67a7738ae3174973b06477a232c8b46a09326f12805ebc1dc600d82e1": {
       "source": "guidelines/NPIAP-EPUAP-PPPIA-Quick-Reference-Guide-4th-ed-Sept-2026.pdf",
       "locator": "PDF p. 9",
@@ -95705,6 +97187,48 @@
       "locator": "section: Q.7.d. When and how Should Antidepressants be Switched?",
       "firstSix": "If there is less urgency for",
       "sha256": "2458d16d1d43810afe9a7b256e72031f8c42d3fc24bf95d4c40bf5641b163f40"
+    },
+    "question/mcq-ae24b03900ad737e8c8645cb/opening@1b1db7116b4bb0eb50146c676bb4d91ed43c5302801573a97b8e956ca6f1a5f6": {
+      "source": "guidelines/ESC-2021-heart-failure-guideline-McDonagh-fulltext.pdf",
+      "locator": "PDF p. 55",
+      "firstSix": "A satisfactory diuretic response can be",
+      "sha256": "74cbe320961652d77eac88895f2a1b80315b2d379f81e835304c8746f290c21b"
+    },
+    "question/mcq-ae24b03900ad737e8c8645cb/opening@569e22fb2aa465eacfd4f298fb310c8516dab09b7090c58d2bf3d5ce94ebdbcb": {
+      "source": "guidelines/ESC-2021-heart-failure-guideline-McDonagh-fulltext.pdf",
+      "locator": "PDF p. 55",
+      "firstSix": "A satisfactory diuretic response can be",
+      "sha256": "74cbe320961652d77eac88895f2a1b80315b2d379f81e835304c8746f290c21b"
+    },
+    "question/mcq-ae24b03900ad737e8c8645cb/option/0@c23dea2eb4bafa8c0f3ead0f672892bccaadf96a5ad3b100c741235066ee4c95": {
+      "source": "guidelines/ESC-2021-heart-failure-guideline-McDonagh-fulltext.pdf",
+      "locator": "PDF p. 56",
+      "firstSix": "Nitrates are generally administered with an",
+      "sha256": "e71fbda06a83be22a194042d038c261138dee2e6c47ac5df37d66c1b87c948a3"
+    },
+    "question/mcq-ae24b03900ad737e8c8645cb/option/1@ee62b2d44d0fbe54c14962e6a2f8ac268ee9e369836d3cd11d3f914785df8525": {
+      "source": "guidelines/ESC-2021-heart-failure-guideline-McDonagh-fulltext.pdf",
+      "locator": "PDF p. 56",
+      "firstSix": "Nitrates are generally administered with an",
+      "sha256": "e71fbda06a83be22a194042d038c261138dee2e6c47ac5df37d66c1b87c948a3"
+    },
+    "question/mcq-ae24b03900ad737e8c8645cb/option/2@66e940dc969e6251c22af01742c5561751091c66312a597e6ce9683fc0dbc51c": {
+      "source": "guidelines/AHA-ACC-HFSA-2022-heart-failure-guideline-Heidenreich-fulltext.pdf",
+      "locator": "PDF p. 33",
+      "firstSix": "For patients with HF and congestive",
+      "sha256": "2ee1f605f32e79fec96c225a51d453fbfae0a8abe0d468a7cd973981f5422bae"
+    },
+    "question/mcq-ae24b03900ad737e8c8645cb/option/3@4cbef19df4b66e1c3dab1fc2805f081c072a2f43da6ceb2a6178c27a7e735508": {
+      "source": "guidelines/ESC-2021-heart-failure-guideline-McDonagh-fulltext.pdf",
+      "locator": "PDF p. 56",
+      "firstSix": "It is recommended that after achievement",
+      "sha256": "297587b0783cc22864fc1e7f4ba28990b2917f8f8583b5f1ad51f04260423b82"
+    },
+    "question/mcq-ae24b03900ad737e8c8645cb/trap@a019d1fa68247e33a0dded14dac6a8c510b51f5fabbecfc78f0f14eb12f92cf6": {
+      "source": "guidelines/ESC-2021-heart-failure-guideline-McDonagh-fulltext.pdf",
+      "locator": "PDF p. 55",
+      "firstSix": "A satisfactory diuretic response can be",
+      "sha256": "74cbe320961652d77eac88895f2a1b80315b2d379f81e835304c8746f290c21b"
     },
     "question/mcq-ae86b347f3e0b410ccbd4ae6/opening@85926fb3bd1620a41a95e7fe393657e49ffdc90a98e9ec99b3d78d57f8c5c312": {
       "source": "Hazzard 8e",
@@ -98076,6 +99600,42 @@
       "firstSix": "Orthostatic hypotension dizziness and syncope may",
       "sha256": "8d292dc94b4b41e8443102b17f8f2733559d83a5c840ea894633236dd4977a09"
     },
+    "question/mcq-e0281183e7fd26e485f88c2d/opening@ae1b77cd1139b90f80ed0fe64d6390f2f196d0a1b2620b1b2f4b0ffc15f260da": {
+      "source": "guidelines/AHA-ACC-HFSA-2022-heart-failure-guideline-Heidenreich-fulltext.pdf",
+      "locator": "PDF p. 47",
+      "firstSix": "For patients who have LVEF 35",
+      "sha256": "f04afa3583a5974ced00ca1fda06921d28ce89e217cf19e909c8ff3b289fe00c"
+    },
+    "question/mcq-e0281183e7fd26e485f88c2d/option/0@2a1d77303207297a7b6e93cf4b2791f1e307203b311682ec8db2399a88e87d11": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1184",
+      "firstSix": "In contrast to ICDs which reduce",
+      "sha256": "b81488495d91baafe6b0dd7ea5de6465c4e88abadccd2eb8204ed47a186ccfe1"
+    },
+    "question/mcq-e0281183e7fd26e485f88c2d/option/1@045572bc123b2801b3edff9d5c6c9fd976f4e88bfd73a2cea272a38c998a8474": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1183",
+      "firstSix": "All subjects enrolled had a left",
+      "sha256": "66055770c27ac44988913d612ee9d6ce0350d51290fc7c1ceaa436c972b368b0"
+    },
+    "question/mcq-e0281183e7fd26e485f88c2d/option/2@710381586bfcb0648e2e2cf82a05e008a8c5f1ad72f5c025fe6e2d5b2d6de426": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1184",
+      "firstSix": "In the COAPT trial among patients",
+      "sha256": "68dce7960c47c379ba320f862b1f3ed3a8282e94519edf0767f7613c8cb7b42e"
+    },
+    "question/mcq-e0281183e7fd26e485f88c2d/option/3@a91d92efcc1fcef8588f278bdc07713c2b4ab30cd8d00858288ec5f616fcb737": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1184",
+      "firstSix": "Patients with left bundle branch block",
+      "sha256": "fb9782bad8b2113a9a668177e4fe90652b6a15e3b31060970af0cd1f6faedd8b"
+    },
+    "question/mcq-e0281183e7fd26e485f88c2d/trap@4eccb0af02f0a160eed282cd0b7e1955cb82cffe2966b236f5b1ecef27736230": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1184",
+      "firstSix": "In contrast to ICDs which reduce",
+      "sha256": "b81488495d91baafe6b0dd7ea5de6465c4e88abadccd2eb8204ed47a186ccfe1"
+    },
     "question/mcq-e18676d21b0ab30b7a7e2180/opening@0af09774f90fe31c7bccb9773834a0c19753a1d85d088b8d1679c77d50e98bd1": {
       "source": "guidelines/PMC13812215-Parkinsonism-bedside-exam-2026-fulltext.xml",
       "locator": "section: Vascular Parkinsonism",
@@ -98526,6 +100086,48 @@
       "firstSix": "Tolcapone 100 and 200-mg tablets is",
       "sha256": "48d425fa5997a54eb0dae79e77161bf41356e18b83e7e6b5a9e5c0cd6fd9a4c1"
     },
+    "question/mcq-eb03c06be10dac145fe4e70c/opening@aba2a8993b0bfd2d101a51d6671e9c35a6f7e0982a6f95e7eb629355f6a07d32": {
+      "source": "guidelines/Canadian-Stroke-Rehabilitation-2025-part2.pdf",
+      "locator": "PDF p. 42",
+      "firstSix": "To achieve a training effect patients",
+      "sha256": "7c8142723aaf6ee58b13477b633c626e0de788178a7e96181eb5926ee7bcdd82"
+    },
+    "question/mcq-eb03c06be10dac145fe4e70c/opening@ebd02b42ce89d5fa98889fa3ebaaecbb929d8158360801de20e653eaf27bdada": {
+      "source": "guidelines/Canadian-Stroke-Rehabilitation-2025-part2.pdf",
+      "locator": "PDF p. 41",
+      "firstSix": "Once medically stable individuals with stroke",
+      "sha256": "21e23be6b9b412cc316409ccc05806d8ec68990b56333f0e5839601306257946"
+    },
+    "question/mcq-eb03c06be10dac145fe4e70c/option/0@b35d20e732980ab5f1b3ad4c755b6271719325f9c145c0311ea3cbc1fc59e9db": {
+      "source": "Hazzard 8e",
+      "locator": "p. 824",
+      "firstSix": "Exercise to Increase Aerobic Capacity Exercise",
+      "sha256": "814b551bdc1d18944aeea4c7ba1e4694bb8560970e2921baead0aa6547290d09"
+    },
+    "question/mcq-eb03c06be10dac145fe4e70c/option/1@587ba92f0f0ede42defc6c63a676ec42f9424f50a2e704f4847d4f7aad6e9b5f": {
+      "source": "Hazzard 8e",
+      "locator": "p. 824",
+      "firstSix": "To achieve benefits endurance training needs",
+      "sha256": "16caf7df5e354a6cab42e34c8098168c94d2d6c93b8dbf2821ff20a3e1de3a7f"
+    },
+    "question/mcq-eb03c06be10dac145fe4e70c/option/2@355b7002f03933bbe04beca811852f168ef86a1a8bc414e5841c9294c8a49da6": {
+      "source": "guidelines/Canadian-Stroke-Rehabilitation-2025-part2.pdf",
+      "locator": "PDF p. 42",
+      "firstSix": "Individually tailored aerobic training involving large",
+      "sha256": "6c365f7ecdcdb7b1b248e020feb5032980958f72b0df5baaf8b14102f52f1a59"
+    },
+    "question/mcq-eb03c06be10dac145fe4e70c/option/3@1ffc423c5934659398d5d2e5b34d1d4f9baff6044a48c049f4b37807d96dd3c3": {
+      "source": "Hazzard 8e",
+      "locator": "p. 824",
+      "firstSix": "In fact several sessions of shorter",
+      "sha256": "f00a91dc8b8fedce99242de4b1ba43308048347bea3f4448b985254b6f1f8b8d"
+    },
+    "question/mcq-eb03c06be10dac145fe4e70c/trap@da90e2fcf6c85ca44715704a15787fd0e3d876ee8f8e7bce0737a409dde5366c": {
+      "source": "Hazzard 8e",
+      "locator": "p. 824",
+      "firstSix": "Older adults who are beginning a",
+      "sha256": "4cdd52f6c713f9f86b9aa1c3f2eae52fcf7007659a24b48659e0bf1dfa098284"
+    },
     "question/mcq-eb632e618b15f7d9c30f0214/opening@033af8d1daec23b2f1452bef08f09467efc6d3482f76ad9e699d2466d504e7de": {
       "source": "guidelines/NICE-NG222-2022-depression-in-adults-full-recommendations.html",
       "locator": "section: 1.2.10",
@@ -98603,6 +100205,48 @@
       "locator": "section: Q.7.b. What is the Difference Between Treatment-Resistant Depression and Difficult-to-Treat Depression?",
       "firstSix": "In the DTD model the therapeutic",
       "sha256": "514db9a18db82cd3b903e71afaa46f49aaf513d7f6a907fc9e1c95c26627171e"
+    },
+    "question/mcq-ee71416e707d0535be5626cd/opening@6ef17b1e9e0a5ace0afc24cbcfdc7dadeb973a24b58c5102726ced0848788fca": {
+      "source": "guidelines/NICE-NG136-hypertension-in-adults-recommendations.html",
+      "locator": "section: 1.1.6",
+      "firstSix": "If the person's systolic blood pressure",
+      "sha256": "d296a1dedb482d0d2ca151027192979b6375f232d81922df31d332a25a38c6b2"
+    },
+    "question/mcq-ee71416e707d0535be5626cd/opening@a0c3d116d861ebad7847ba1690a54d1fb078391c3f28eb05881373fe1551fcd1": {
+      "source": "guidelines/NICE-NG136-hypertension-in-adults-recommendations.html",
+      "locator": "section: 1.4.16",
+      "firstSix": "In people with a significant postural",
+      "sha256": "479703c921ae1907626cff452599ef57b2adc455bfd39a674458d47579be0f5c"
+    },
+    "question/mcq-ee71416e707d0535be5626cd/option/0@1d4bad8b29ad2b85be0ca7bbb2bb18bbd9970986984c1468104eece87ba2635d": {
+      "source": "guidelines/NICE-NG136-hypertension-in-adults-recommendations.html",
+      "locator": "section: 1.1.6",
+      "firstSix": "If the person's systolic blood pressure",
+      "sha256": "d296a1dedb482d0d2ca151027192979b6375f232d81922df31d332a25a38c6b2"
+    },
+    "question/mcq-ee71416e707d0535be5626cd/option/1@27c433a4491a80615f99e237d9d495e5e7ca0b99b4223e9978f53e65f63451b0": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1186",
+      "firstSix": "This target should be personalized on",
+      "sha256": "a755166ad0c234bfb11aa5623a93ab2830df28b8fc2d4689f9449fc5ac76264f"
+    },
+    "question/mcq-ee71416e707d0535be5626cd/option/2@4ca9b56578cf1fb77bc560c78a8d729cbc9c4991eb7bef796bfcb4e1f2e51874": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1186",
+      "firstSix": "Although there is limited data on",
+      "sha256": "22e385869b98e51724df2b12ab30f8a06dab59e87ad8f2b5893778f4fb234ba1"
+    },
+    "question/mcq-ee71416e707d0535be5626cd/option/3@586746f32f81d006e0652789190893ad31a14d390a640fc01f9ec906d6e6736e": {
+      "source": "guidelines/NICE-NG136-hypertension-in-adults-recommendations.html",
+      "locator": "section: 1.4.16",
+      "firstSix": "In people with a significant postural",
+      "sha256": "479703c921ae1907626cff452599ef57b2adc455bfd39a674458d47579be0f5c"
+    },
+    "question/mcq-ee71416e707d0535be5626cd/trap@d838bf6e718cce7fc463f94cdf568faf934aa1872e871a75482fe5d17be7a069": {
+      "source": "guidelines/NICE-NG136-hypertension-in-adults-recommendations.html",
+      "locator": "section: 1.1.6",
+      "firstSix": "If the person's systolic blood pressure",
+      "sha256": "d296a1dedb482d0d2ca151027192979b6375f232d81922df31d332a25a38c6b2"
     },
     "question/mcq-f0667686cfb0ca76d89a2b4b/opening@8cb20a51d2d43fe10863657a2d354258dde5e5fdd4ee941b463b1cd40f194dfa": {
       "source": "guidelines/PMC10024337-2022-orthostatic-hypotension-review-fulltext.xml",
@@ -99024,6 +100668,48 @@
       "firstSix": "Lesions that are more likely to",
       "sha256": "8cb3910c59a32b2eb47b9a60b1f31b6603b00b93620dcced5b40d34d728176f7"
     },
+    "question/mcq-f7904762d92d23812211736d/opening@64ebb1b2e82efd716e1b4527996da4944517cf32e171b47e456d9c879b9f3c2b": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1186",
+      "firstSix": "However chronotropic incompetence or the inability",
+      "sha256": "e9b3cdc6ca5bf2add7f7f762570eb83663a9347c4b72eace70728bc1556a30a8"
+    },
+    "question/mcq-f7904762d92d23812211736d/opening@c12a82b93a6f6afdcda2465db2f0706a9eb5d85f6975912b05afcee7a981ddc7": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1187",
+      "firstSix": "Accordingly until more data on this",
+      "sha256": "25d52426fc3a75828cbdf7f48498baedb74bc9b18309581f7cdda60553e7c02a"
+    },
+    "question/mcq-f7904762d92d23812211736d/option/0@cd5003de56d5bebb84b3e8eddc2501525885a0c4e4996c77c3f7bc1d4af9e8d6": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1186",
+      "firstSix": "Thus diuretics must be titrated judiciously",
+      "sha256": "d8e764dc8e42b28c64cb5b53d9673f188e9bd3e407db6d6676b868aeb5397509"
+    },
+    "question/mcq-f7904762d92d23812211736d/option/1@363b175cef1a0392121952ecf9ffffa5dc53ca6d0d1f52ba5044f5af3a587363": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1186",
+      "firstSix": "However chronotropic incompetence or the inability",
+      "sha256": "e9b3cdc6ca5bf2add7f7f762570eb83663a9347c4b72eace70728bc1556a30a8"
+    },
+    "question/mcq-f7904762d92d23812211736d/option/2@f9e0846a21669400df4b2d334d3df8b29b7754447f24450dbbab6a45d648c128": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1188",
+      "firstSix": "A randomized crossover trial of isosorbide",
+      "sha256": "229fb599e0e136597bf4eb6c13f03bf056d419857790f4e26f93207148ba4859"
+    },
+    "question/mcq-f7904762d92d23812211736d/option/3@2f21894198e930e5674ff92f7c5819ba55c80318b715c657b8435ccbe286172c": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1183",
+      "firstSix": "All subjects enrolled had a left",
+      "sha256": "66055770c27ac44988913d612ee9d6ce0350d51290fc7c1ceaa436c972b368b0"
+    },
+    "question/mcq-f7904762d92d23812211736d/trap@8aadb049346eb07b912d6a485221a08cb0e3523db185704cdccba2af2c6e18a4": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1186",
+      "firstSix": "Thus diuretics must be titrated judiciously",
+      "sha256": "d8e764dc8e42b28c64cb5b53d9673f188e9bd3e407db6d6676b868aeb5397509"
+    },
     "question/mcq-f834266bdafd4971a15c4aa2/opening@2ddcf856fb9258a8609bfa953d4ab32980d6f50be43ee6c04cea59babf811f21": {
       "source": "Hazzard 8e",
       "locator": "p. 929",
@@ -99191,6 +100877,54 @@
       "locator": "section: Q.3.h. Are Antidepressants Associated With an Increased Risk of Suicide?",
       "firstSix": "The month after discontinuing an antidepressant",
       "sha256": "4942230441ad0982ad11e47c8ab99b76c0115a0877f66cd2b9d02e21a377368b"
+    },
+    "question/mcq-fab7116e5c448b82605061d6/opening@47c8cecd34924e343bd14ad2d51fb8a5864a6f2f675c3f71cb3f2747be8565a1": {
+      "source": "exam-cited/Stroke rehab handbook 2020 - 4 Upper extremity.pdf",
+      "locator": "PDF p. 16",
+      "firstSix": "Since stroke survivors may experience learned",
+      "sha256": "0b3e70da6583811ebe117b78d64ebe559a1b857c3758b2943e4bc1846b42a384"
+    },
+    "question/mcq-fab7116e5c448b82605061d6/opening@6e1169e48170fe68509024b1d43470fcf4c70f8d1b78a7f93859792574fb5efa": {
+      "source": "guidelines/NICE-NG236-2023-stroke-rehabilitation-in-adults-recommendations.html",
+      "locator": "section: 1.13.19",
+      "firstSix": "Consider constraint-induced movement therapy for people",
+      "sha256": "83bd6f2f713d4f9b706b445670255f55a0002760932cfc34c3cc0bac93d868e7"
+    },
+    "question/mcq-fab7116e5c448b82605061d6/option/0@a0e3a431388fb889d8790775116dc1218bc8746f2ec3fb0956f18645318fbe4d": {
+      "source": "Hazzard 8e",
+      "locator": "p. 825",
+      "firstSix": "With CIMT the stronger less affected",
+      "sha256": "8efd82356435da37bdf88383dc47342352425fb37fea2f29eef7df06d9138f8e"
+    },
+    "question/mcq-fab7116e5c448b82605061d6/option/0@f9e7c8c4fec0dca2c3b62d34060e48bfd58c05f06efe6a2d29853e51c8cda76f": {
+      "source": "Hazzard 8e",
+      "locator": "p. 825",
+      "firstSix": "The person is forced to use",
+      "sha256": "41b37220bcf5dfe59365de190d92dcf4b023f158674a01507af5d6c9779fc674"
+    },
+    "question/mcq-fab7116e5c448b82605061d6/option/1@01f3446583b112deeb4a45f3e4341e434087d5eddb744d28680a7a4629558a63": {
+      "source": "exam-cited/Stroke rehab handbook 2020 - 4 Upper extremity.pdf",
+      "locator": "PDF p. 16",
+      "firstSix": "16 of 60 www.ebrsr.com Strength training",
+      "sha256": "a9861b2c0f248a7f82499ffc8ca820f5f1e182a164a98e6044bb809aa4cf40ac"
+    },
+    "question/mcq-fab7116e5c448b82605061d6/option/2@090cb76e80ca25ce867093d86ac4ec7601e29654b84ec1c23f0e6c26d481c43b": {
+      "source": "guidelines/NICE-NG236-2023-stroke-rehabilitation-in-adults-recommendations.html",
+      "locator": "section: 1.13.15",
+      "firstSix": "Consider a trial of electrical stimulation",
+      "sha256": "6a2f8f64595a5db6824d736bd19daefe0a87ed5b09d832e7cd0b2b41d6c5eef1"
+    },
+    "question/mcq-fab7116e5c448b82605061d6/option/3@250fc48caafce76b209dddbe9c67c9943130d544bb26bfbbc80866536657512f": {
+      "source": "guidelines/NICE-NG236-2023-stroke-rehabilitation-in-adults-recommendations.html",
+      "locator": "section: 1.13.10",
+      "firstSix": "Do not routinely offer wrist and",
+      "sha256": "7f55964c95baa121e67c59e2f7cc4edf6910b43ea691804d6533f076123b0579"
+    },
+    "question/mcq-fab7116e5c448b82605061d6/trap@ecd06a31ebe211638cc2652db9c4612169fd5527f4e441c953b4e58f5fa6c07b": {
+      "source": "guidelines/NICE-NG236-2023-stroke-rehabilitation-in-adults-recommendations.html",
+      "locator": "section: 1.13.15",
+      "firstSix": "Consider a trial of electrical stimulation",
+      "sha256": "6a2f8f64595a5db6824d736bd19daefe0a87ed5b09d832e7cd0b2b41d6c5eef1"
     },
     "question/mcq-fade1a61d5f2a1f635c4c14b/opening@8ca50e163a43a97c369ed1e371fae80442d8331b3590f4edfdfcfe5a9ef25f75": {
       "source": "guidelines/NICE-NG222-2022-depression-in-adults-full-recommendations.html",
@@ -100553,8 +102287,8 @@
       "issue": "depth-w3#39"
     },
     "question/mcq-0e0f6104914f1574748f70fe": {
-      "change": "d4f77a7374572c6ad3d5e7de51fae137eb98dbd582be5705f7721a45506045f9",
-      "issue": "explain-q4#44"
+      "issue": "rewrite-15/preserved-function-admission-risk",
+      "change": "4a9c6b80914b3e0a1b8f1ad3bb931e2c0e6e7f72c1932dfb64ef8825468d7557"
     },
     "question/mcq-0e29c83fa4e034cec7a58761": {
       "change": "7b2937352eefb21c229ca4d802fc2cce46da9dedb939ef83b2fcae62f5872fd8",
@@ -101569,8 +103303,8 @@
       "issue": "depth-w1#29"
     },
     "question/mcq-48c74acc47295a8240b1d8bc": {
-      "change": "52cabdc8753980b788cfecd05895f4189a4da4c07ad1cf3a3a84bca5ceff4a60",
-      "issue": "explain-p1#8"
+      "issue": "rewrite-15/oral-loop-selection",
+      "change": "6c933fd6d82fca760796476aba3be0ded6aff19c2a8840484a6f26b0734d8e3c"
     },
     "question/mcq-4a14e28149ca8d71a07b8c1a": {
       "change": "6e9cbd672658280ec2c787ffd9ceb3899f9d462783aae6605c3e7f082ed0af68",
@@ -108697,8 +110431,8 @@
       "issue": "depth-w19#19"
     },
     "question/mcq-511a752a1da30fb3b5a77293": {
-      "change": "5021776abcf059aee534299a192412da393aa49a483983ba212f46f6e76a1bf3",
-      "issue": "depth-w19#47"
+      "issue": "rewrite-15/combination-related-depletion",
+      "change": "36ffe33c1be83a7e8ac9dfd764ae6cd718015b85a6ce952f95a42cadbdb6ba88"
     },
     "question/mcq-590fd27e073f24bf2d056d2b": {
       "change": "87edf2be103f28a154ab9d05e686a3ef465bcab859878e17334966624bbd6643",
@@ -109864,6 +111598,10 @@
       "issue": "rewrite-13/depression-underrecognition",
       "change": "deda56adb8a33640e046bfb2ed9b18c64cc23fe4a9a2009e8c0ec34a95d4651f"
     },
+    "question/mcq-0c3faceebf5564cd197f4fe2": {
+      "issue": "rewrite-15/home-decompensation-plan",
+      "change": "2e951ca6f09923e2d979f5572154fba73e71d82f2af449553f7c60cc8a059fe3"
+    },
     "question/mcq-0d39df9d30c25db0caf64053": {
       "issue": "rewrite-11/active-monitoring",
       "change": "04277b5c64dc60de43f6a7a71107628f48cd536a2b10c07bd4e1125f3511d923"
@@ -109883,6 +111621,10 @@
     "question/mcq-19e00d785e56c44ead88d84c": {
       "issue": "rewrite-14/poststroke-burning-pain",
       "change": "a8d23aa0b3b07145719a0358ebac1340f6778ab6fd04b14bb540900c17ce8c7b"
+    },
+    "question/mcq-1a7e15032e5248a513a9e2a4": {
+      "issue": "rewrite-15/intercurrent-fluid-loss",
+      "change": "f037ae66d041998ee350cea35588fd1e0e2a5223c36870d6d0dbe01ddfaf98ea"
     },
     "question/mcq-1b29582500d4ee1182853621": {
       "issue": "rewrite-10/pressure-injury-feeding-decision",
@@ -109936,6 +111678,10 @@
       "issue": "rewrite-11/augmentation-movement-toxicity",
       "change": "2c77f767f5a208f1b4a62a265e61e8e171bae80896f5412bde4086ac08672395"
     },
+    "question/mcq-4498892d6cc7cc15dd7d8520": {
+      "issue": "rewrite-15/medication-related-decompensation",
+      "change": "651f679bbefffb378be87282b280817fc490b2b96a6c2a388e2d170402691562"
+    },
     "question/mcq-44d79dcde76dfa086cc513c8": {
       "issue": "rewrite-11/stable-remission-endpoint",
       "change": "318d75b8cba6a6ae18132372882997d18771596a756b06f2e3e197e8511fa540"
@@ -109947,6 +111693,10 @@
     "question/mcq-4afd6b8f60fe26bb0103733a": {
       "issue": "rewrite-14/embolism-and-remote-coronary-stenting",
       "change": "d3830214621a0d435c9bedfd53d28e3f568af035a17ef08e0096724f751ce909"
+    },
+    "question/mcq-4fdd5fdf5c49f8ed80df1462": {
+      "issue": "rewrite-15/transthyretin-treatment",
+      "change": "c2b7660742607480b7a17a07a4d4302e14c529cc9788f5408a6d138cf5900b7c"
     },
     "question/mcq-51b0504c81f09a84645a6645": {
       "issue": "rewrite-12/midlife-lipid-counseling",
@@ -109984,9 +111734,17 @@
       "issue": "rewrite-900/blinded-choice-outlier",
       "change": "89fc9c470eec547c429eafcecc87656bd0c7bf061f1480b6c14629f0a676f1e2"
     },
+    "question/mcq-61b7b4f9b78c2c2d8985215b": {
+      "issue": "rewrite-15/edema-without-congestion",
+      "change": "6944494b58213ba9bc201f585b3968aa8418e3f6f5263bfbe21df693bdae51a2"
+    },
     "question/mcq-6552ce70d208a5a905621a72": {
       "issue": "rewrite-11/previous-incomplete-course",
       "change": "69f029dbdfbebe7a92bf8367c4b5df949c8ba31b2de56abcd77593514e27bd89"
+    },
+    "question/mcq-65cf6e623ad8685d9347736b": {
+      "issue": "rewrite-15/preload-sensitivity",
+      "change": "daa8ee930f928b721a991dfbc1739813bd9ceb51929c2e392ccf9d6c413eacc6"
     },
     "question/mcq-69e4828ad1e3ef71b7476ff0": {
       "issue": "rewrite-11/symptom-impact",
@@ -110036,6 +111794,10 @@
       "issue": "rewrite-12/individualized-withdrawal",
       "change": "f276b376d6761849288282cb825b3aa9d4567e28480cfed58dcee71db8c3cd72"
     },
+    "question/mcq-8e82266981c8152ebfbd46ce": {
+      "issue": "rewrite-15/dilution-on-admission",
+      "change": "89d715dc6e17f5ebf6ae8cfe033985b856d7d473cc388299c992f6b25c2c5d0d"
+    },
     "question/mcq-8e93e177a3ab8b595516b175": {
       "issue": "rewrite-900/recurrent-conduction-toxicity",
       "change": "0debd6c3fd3cf9ba8caf97ac0ba5061847c4ca3389c20c505e0c048e4653d535"
@@ -110052,9 +111814,17 @@
       "issue": "rewrite-11/social-complexity-referral",
       "change": "aab0b56594e2e1eef8f96d490c302059ed75a4e763f4942c3f7525da2dfe3378"
     },
+    "question/mcq-a482a6deb806b31649ea7745": {
+      "issue": "rewrite-15/loss-of-atrial-contribution",
+      "change": "546b0dd4976bb70c6a0f0c2fc178f35a6e50871fd83fbd3e546c24dbd41bb1a1"
+    },
     "question/mcq-a8ad5c44b61ae88b222a573a": {
       "issue": "rewrite-11/fluoxetine-high-dose",
       "change": "8391c91b1ca55ed70d759d1bae4b3aa3ca23b3fa909ad5a68cbc1dbfb1b06033"
+    },
+    "question/mcq-ae24b03900ad737e8c8645cb": {
+      "issue": "rewrite-15/inadequate-early-diuresis",
+      "change": "6c4d5bce4f628f42f2db33d267e1e71a16b96b7562474523f8f68a4bac52160e"
     },
     "question/mcq-ae86b347f3e0b410ccbd4ae6": {
       "issue": "rewrite-13/chronic-mood-decision",
@@ -110104,9 +111874,17 @@
       "issue": "rewrite-12/treatment-emergent-hypotension",
       "change": "005efc9caa3ec2d1fe97b1af3d580b9771a65371d1ee75a43890689567ab2403"
     },
+    "question/mcq-e0281183e7fd26e485f88c2d": {
+      "issue": "rewrite-15/resynchronization-referral",
+      "change": "ee1dc311e357cbe625628736a96f0410d8a370986ebe413bf6492df1ffc32acd"
+    },
     "question/mcq-eb632e618b15f7d9c30f0214": {
       "issue": "rewrite-11/early-agitation",
       "change": "c1fed91db6a5036645fae0b714aba5dea493d5d5242c9944c03f0a857a3e40d4"
+    },
+    "question/mcq-ee71416e707d0535be5626cd": {
+      "issue": "rewrite-15/orthostatic-pressure-target",
+      "change": "c3b0151a258a682bdeeecccfa7089763f53ba8f56ee30fcb44f755534001143e"
     },
     "question/mcq-f2b2f0b759bc2f35930412a8": {
       "issue": "rewrite-12/reduced-intake",
@@ -110115,6 +111893,10 @@
     "question/mcq-f64dabba6322ececa983c15f": {
       "issue": "rewrite-12/preventive-care-priorities",
       "change": "8ee28233e72cb170f7d994f5fdd880a2773f47981948004102d48a68c4d87dad"
+    },
+    "question/mcq-f7904762d92d23812211736d": {
+      "issue": "rewrite-15/exertion-after-decongestion",
+      "change": "48cfa876b42ca063085cc7071fa22be7ee2ecaa81873282ce89e866633e7bff5"
     },
     "question/mcq-f8babb999c9059c73fd6734a": {
       "issue": "rewrite-13/grief-treatment",
