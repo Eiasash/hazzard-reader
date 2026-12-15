@@ -2,6 +2,13 @@
   "schema": 1,
   "releases": [
     {
+      "version": "v797",
+      "date": "2026-12-15",
+      "changes": [
+        "165 new practice questions for 17 high-yield chapters that had few, each checked against the book"
+      ]
+    },
+    {
       "version": "v796",
       "date": "2026-12-15",
       "changes": [
