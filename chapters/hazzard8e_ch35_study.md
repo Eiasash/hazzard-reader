@@ -428,6 +428,6 @@ Phosphodiesterase (PDE) inhibitors lack proven benefit or geriatric safety in wo
 - **Local estrogen nuances:** The 90-day low-dose estradiol ring produces **lower systemic absorption and lower adverse-event risk** than conjugated estrogen cream and may be easier to use. Topical vaginal estrogens also **reduce recurrent UTIs**—counsel patients that full benefit for dyspareunia and UTI prevention can take **a few months**—but have **little direct effect on libido or sexual satisfaction**.
 - **Medication contributors and unproven agents:** Overactive bladder antimuscarinics (e.g., **solifenacin**) can worsen vaginal dryness (consider switching to a β3-agonist if bothersome), and Ham's also flags **fibrates** and **some statins** among drugs affecting sexual function. **Herbal supplements**, like PDE5 inhibitors, have no proven benefit for arousal disorders in older women.
 
-<p class="section-sources">Sources: Ham's 8e, pp. 290–293; <a href="?chapter=35#p513">Hazzard p. 513</a>, <a href="?chapter=35#p534">pp. 534–535</a>; FDA Osphena &amp; Intrarosa prescribing information; Davis et al. 2019 Global Consensus (PMC6821450).</p>
+<p class="section-sources">Sources: Ham's 8e, pp. 290–293; <a href="?chapter=35#p513">Hazzard p. 513</a>, <a href="?chapter=36#p534">Ch 36 pp. 534–535</a>; FDA Osphena &amp; Intrarosa prescribing information; Davis et al. 2019 Global Consensus (PMC6821450).</p>
 
 </div>

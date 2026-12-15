@@ -66,6 +66,11 @@ body :is(#tableViewer,#imageZoom)[open] {
   inset:0 0 var(--sheet-floor);block-size:auto;height:auto;max-height:none;margin:0;
 }
 dialog::backdrop {bottom:var(--sheet-floor)}
+/* The icon stays compact. Transparent space in the button belongs to that action alone. */
+:is(.sheet-head,.action-bar,#chapterHeader,#inkStyle)>button,.section-group-toggle,.nb-row-actions,button[data-sim=flag] {
+  --control-hit-height:var(--tap-min);--control-hit-width:var(--tap-min);
+  min-inline-size:var(--tap-min);min-block-size:var(--tap-min);
+}
 /* A sheet owns the title and close button. Only its list scrolls. */
 body :is(dialog.list-sheet,#panel.list-sheet[data-current-pane=contents])[open],
 body :is(#reader #copy,#tableViewer,#mcqViewport) .list-sheet:popover-open {
@@ -80,14 +85,13 @@ body :is(#reader #copy,#tableViewer,#mcqViewport) .list-sheet:popover-open {
   &[data-expanded=true] {--sheet-height:calc(var(--vv-height,100dvh) - var(--nav-bar-height,52px) - 12px)}
   &>.sheet-head {
     display:flex;align-items:center;flex:none;gap:4px;
-    min-block-size:36px;padding:0 6px 0 12px;margin:0;border-bottom:1px solid var(--sheet-edge);
+    padding:0 2px 0 12px;margin:0;border-bottom:1px solid var(--sheet-edge);
   }
   &>.sheet-head :is(h2,strong) {
     margin:0;flex:1;min-width:0;font:600 calc(16px * var(--fs,1))/1.25 var(--ui);text-align:start;
   }
   &>.sheet-head button {
-    --control-hit-height:36px;display:grid;place-items:center;
-    inline-size:36px;min-inline-size:36px;block-size:36px;min-block-size:36px;
+    display:grid;place-items:center;inline-size:var(--tap-min);block-size:var(--tap-min);
     margin:0;padding:0;border:0;border-radius:0;background:transparent;
     color:var(--ink);font:400 22px/1 var(--ui);box-shadow:none;
   }
@@ -115,7 +119,6 @@ body :is(#reader #copy,#tableViewer,#mcqViewport) .list-sheet:popover-open {
   & :is(.sheet-row,.reader-section-link,.directory-question)[aria-current]:not([aria-current=false]) {
     font-weight:700;color:var(--accent);background:var(--accent-soft)
   }
-  & .section-group-toggle {--control-hit-height:var(--toggle-hit);min-block-size:var(--toggle-hit);inline-size:36px}
   & .section-nested .reader-section-link {font-weight:400}
   & .directory-question {min-block-size:var(--toggle-hit);padding:6px 0;text-align:start}
   & .directory-stem {display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:2;overflow:hidden}
@@ -123,9 +126,7 @@ body :is(#reader #copy,#tableViewer,#mcqViewport) .list-sheet:popover-open {
 }
 body #panel.list-sheet[data-current-pane=contents][open] {
   block-size:auto;translate:none;
-  & .sheet-head {min-block-size:36px}
   & .sheet-head #panelTitle {font-size:calc(16px * var(--fs,1))}
-  & #panelExpand {--control-hit-height:36px;block-size:36px;min-block-size:36px}
 }
 .sheet-close {cursor:pointer}
 .sheet-list .reader-section-link bdi {flex:1;min-inline-size:0}
@@ -136,13 +137,14 @@ body #panel.list-sheet[data-current-pane=contents][open] {
 body :is(#markBar,#mcqViewport,#tableViewer,#imageZoom) .action-bar:not([hidden]) {
   display:flex;align-items:center;flex-wrap:wrap;gap:2px 6px;
   &>button:not([hidden]) {
-    --control-hit-height:36px;
     box-sizing:border-box;display:inline-flex;align-items:center;justify-content:center;
-    flex:0 0 auto;gap:4px;min-inline-size:36px;min-block-size:36px;
+    flex:0 0 auto;gap:4px;
     padding:3px .4em;white-space:nowrap;font:600 calc(14px * var(--fs,1))/1.2 var(--ui);
     border:0;border-radius:7px;color:var(--accent);background:none;
   }
-  &>button:is([aria-pressed=true],[aria-expanded=true],[aria-checked=true]) {background:var(--accent-soft)}
+  &>button:is([aria-pressed=true],[aria-expanded=true],[aria-checked=true]) {
+    background:var(--accent-soft);background-clip:padding-box;border-block:4px solid transparent;
+  }
   &>button svg {inline-size:1.3em;block-size:1.3em}
 }
 #highlightEditor .action-bar {justify-content:center}
@@ -151,13 +153,11 @@ body :is(#imageZoom,#tableViewer) .action-bar>button:is(.zoom-in,.zoom-out,[data
 body #tableViewer .table-toolbar.action-bar {gap:3px}
 #markBar .mark-more {margin-block-start:2px;border-top:1px solid var(--sheet-edge)}
 #markBar #inkStyle {display:flex;align-items:center;justify-content:center;gap:1px}
-#markBar #inkStyle>button:not([data-ink=green]) {--control-hit-width:34px;min-inline-size:34px}
 #markBar #inkStyle button[data-ink=green] svg {width:16px;height:16px}
 body #markBar .mark-more.action-bar {gap:1px 3px}
 #markBar #inkStyle button[data-ink=green] {display:flex;align-items:center;gap:4px;padding-inline:5px}
 #markBar #inkStyle button {
-  --control-hit-height:36px;display:grid;place-items:center;padding:0;
-  min-inline-size:36px;min-block-size:36px;background:transparent;border:0;border-radius:6px;
+  display:grid;place-items:center;padding:0;background:transparent;border:0;border-radius:6px;
 }
 #markBar #inkStyle button[aria-pressed=true] {box-shadow:inset 0 0 0 1.5px var(--accent)}
 #markBar #inkStyle [data-ink]:not([data-ink=green])::before {
