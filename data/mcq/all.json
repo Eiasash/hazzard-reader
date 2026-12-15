@@ -76302,20 +76302,20 @@
     "id": "mcq-6e01f03eded3d2e73e472d19",
     "sourceIndex": 971,
     "kind": "practice",
-    "q": "An 86-year-old man with dementia has repeatedly struck aides during morning care despite treatment of pain and constipation and a month of adapted routines. After discussing risks, the team agrees to a trial of oral risperidone 0.25 mg daily targeting physical aggression. His log shows restlessness at breakfast at 07:00, pushing and hitting when aides undress him at 08:00 and shouting during washing at 08:30. Next week personal care moves 15 minutes earlier while breakfast stays unchanged. When should the nurse schedule the dose to anticipate the specific target?",
+    "q": "An 86-year-old with Alzheimer dementia remains dangerously aggressive despite individualized care. A nonemergency antipsychotic trial is agreed. He accepts dissolving tablets but pockets ordinary ones. Diabetes is poorly controlled and previous risperidone caused rigidity. Which low daily dose best fits the formulation and adverse effect constraints?",
     "o": [
-      "At 06:30",
-      "At 07:30",
-      "At 07:15",
-      "At 07:45"
+      "Olanzapine 2.5 mg orally",
+      "Quetiapine 12.5 mg orally",
+      "Aripiprazole 5 mg orally",
+      "Haloperidol 0.5 mg orally"
     ],
     "c": 2,
     "accepted": [
       2
     ],
     "t": "Hazzard",
-    "explanation": "**Give the dose about half an hour before the predictable trigger. Undressing now begins at 07:45, so schedule the dose at 07:15.**\n\n**A. At 06:30.** This targets restlessness during breakfast rather than the physical aggression during undressing.\n**B. At 07:30.** This would suit the former 08:00 start but leaves only 15 minutes under the new schedule.\n**C. At 07:15.** This allows half an hour before the physical aggression expected at the new start of personal care.\n**D. At 07:45.** This anticipates shouting during washing but coincides with the onset of hitting, the actual target.\n\nTrap: At 07:30 the dose still anticipates the original routine, but the trigger has moved 15 minutes earlier.\n\nReference · Hazzard 8e, ch. 60, pp. 926–928, Tables 60-7 and 60-8, and American Psychiatric Association practice guideline, American Journal of Psychiatry 2016, statements 1 and 8, PDF pp. 2–3.",
-    "ref": "Hazzard 8e, ch. 60, pp. 926–928, Tables 60-7 and 60-8, and American Psychiatric Association practice guideline, American Journal of Psychiatry 2016, statements 1 and 8, PDF pp. 2–3",
+    "explanation": "**Aripiprazole is available as a disintegrating tablet and has a low risk of extrapyramidal effects. Use the lowest effective dose.**\n\n**A. Olanzapine 2.5 mg orally.** A disintegrating tablet is available, but the high risk of hyperglycemia is a particular disadvantage with his poor diabetic control.\n**B. Quetiapine 12.5 mg orally.** The dose is at the low end of the range, but its conventional tablet fails the administration requirement.\n**C. Aripiprazole 5 mg orally.** The disintegrating formulation meets his administration needs and 5 mg is the lower end of the dementia dosing range.\n**D. Haloperidol 0.5 mg orally.** This drug has a high risk of extrapyramidal effects. It is unsuitable as initial nonemergency treatment for dementia-related aggression.\n\nTrap: Olanzapine offers a dissolving tablet. Its metabolic effects still pose a substantial risk in poorly controlled diabetes.\n\nReference · Hazzard 8e, ch. 60, pp. 927–928, Tables 60-7 and 60-8, and Reus et al., American Journal of Psychiatry 2016, statements 8 and 14, PDF p. 3.",
+    "ref": "Hazzard 8e, ch. 60, pp. 927–928, Tables 60-7 and 60-8, and Reus et al., American Journal of Psychiatry 2016, statements 8 and 14, PDF p. 3",
     "images": [],
     "topic": 6,
     "law": false,
@@ -76329,43 +76329,43 @@
       "release": "practice-rewrite-3",
       "route": "practice-rewrite",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 60",
-      "locator": "Hazzard 8e, ch. 60, pp. 926–928, Tables 60-7 and 60-8, and American Psychiatric Association practice guideline, American Journal of Psychiatry 2016, statements 1 and 8, PDF pp. 2–3",
+      "locator": "Hazzard 8e, ch. 60, pp. 927–928, Tables 60-7 and 60-8, and Reus et al., American Journal of Psychiatry 2016, statements 8 and 14, PDF p. 3",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-15T21:45:30+00:00"
+      "changedAt": "2026-12-15T21:55:43+00:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". At 06:30.** This targets restlessness during breakfast rather than the physical aggression during undressing."
+          "body": ". Olanzapine 2.5 mg orally.** A disintegrating tablet is available, but the high risk of hyperglycemia is a particular disadvantage with his poor diabetic control."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". At 07:30.** This would suit the former 08:00 start but leaves only 15 minutes under the new schedule."
+          "body": ". Quetiapine 12.5 mg orally.** The dose is at the low end of the range, but its conventional tablet fails the administration requirement."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". At 07:15.** This allows half an hour before the physical aggression expected at the new start of personal care."
+          "body": ". Aripiprazole 5 mg orally.** The disintegrating formulation meets his administration needs and 5 mg is the lower end of the dementia dosing range."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". At 07:45.** This anticipates shouting during washing but coincides with the onset of hitting, the actual target."
+          "body": ". Haloperidol 0.5 mg orally.** This drug has a high risk of extrapyramidal effects. It is unsuitable as initial nonemergency treatment for dementia-related aggression."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Give the dose about half an hour before the predictable trigger. Undressing now begins at 07:45, so schedule the dose at 07:15.**\n"
+        "text": "**Aripiprazole is available as a disintegrating tablet and has a low risk of extrapyramidal effects. Use the lowest effective dose.**\n"
       },
       {
         "options": [
@@ -76388,7 +76388,7 @@
         ]
       },
       {
-        "text": "\nTrap: At 07:30 the dose still anticipates the original routine, but the trigger has moved 15 minutes earlier.\n\nReference · Hazzard 8e, ch. 60, pp. 926–928, Tables 60-7 and 60-8, and American Psychiatric Association practice guideline, American Journal of Psychiatry 2016, statements 1 and 8, PDF pp. 2–3."
+        "text": "\nTrap: Olanzapine offers a dissolving tablet. Its metabolic effects still pose a substantial risk in poorly controlled diabetes.\n\nReference · Hazzard 8e, ch. 60, pp. 927–928, Tables 60-7 and 60-8, and Reus et al., American Journal of Psychiatry 2016, statements 8 and 14, PDF p. 3."
       }
     ],
     "content_changed": true
@@ -80527,19 +80527,19 @@
     "id": "mcq-399e93505b020503a5024580",
     "sourceIndex": 1017,
     "kind": "practice",
-    "q": "An 82-year-old resident with moderate Alzheimer dementia has shouted during 5 of the last 7 evening meals. An aide records the preceding noise, how many choices were offered, the exact words shouted and what happened afterward. The aide describes her own frustration. Attention is unchanged and the resident can respond in short sentences. Which question completes the description of these episodes in a structured behavioral assessment?",
+    "q": "An 82-year-old with dementia shouted during five of seven evening meals. An aide records the noise, available choices, exact words shouted, consequences and her own frustration. The patient can speak in short sentences. Which detail completes the description phase of a structured behavioral assessment?",
     "o": [
-      "How upsetting is supper for her?",
-      "Could impaired hearing contribute?",
-      "Should the menu offer fewer choices?",
-      "Did a quieter table reduce shouting?"
+      "The resident's own distress",
+      "A hearing deficit as a trigger",
+      "A plan to limit menu choices",
+      "The effect of a quieter table"
     ],
     "c": 0,
     "accepted": [
       0
     ],
     "t": "Hazzard",
-    "explanation": "**A description includes the patient's perspective and the distress caused alongside the observed sequence of events.**\n\n**A. How upsetting is supper for her?.** Her account of distress adds information that a record of visible behavior and surrounding events cannot supply.\n**B. Could impaired hearing contribute?.** A sensory deficit is a possible cause to investigate once the behavior has been characterized.\n**C. Should the menu offer fewer choices?.** Reducing competing demands is part of creating a targeted intervention after the assessment.\n**D. Did a quieter table reduce shouting?.** This asks whether an intervention worked, which belongs to evaluation after implementation.\n\nTrap: Impaired hearing could make a noisy room harder to manage, but checking for a sensory contributor belongs to investigation.\n\nReference · Hazzard 8e, ch. 60, pp. 924, 926, Tables 60-4 and 60-6, and Kales et al., Journal of the American Geriatrics Society 2014, Step 1, Describe.",
+    "explanation": "**A description includes the patient's perspective and the distress caused alongside the observed sequence of events.**\n\n**A. The resident's own distress.** Her account adds information that a record of observable behavior and the aide's frustration cannot supply.\n**B. A hearing deficit as a trigger.** A sensory deficit is a possible cause to investigate once the behavior has been characterized.\n**C. A plan to limit menu choices.** Reducing competing demands is part of creating a targeted intervention after the assessment.\n**D. The effect of a quieter table.** Determining whether an intervention worked belongs to evaluation after implementation.\n\nTrap: A hearing deficit could make a noisy room harder to manage, but checking for a sensory contributor belongs to investigation.\n\nReference · Hazzard 8e, ch. 60, pp. 924, 926, Tables 60-4 and 60-6, and Kales et al., Journal of the American Geriatrics Society 2014, Step 1, Describe.",
     "ref": "Hazzard 8e, ch. 60, pp. 924, 926, Tables 60-4 and 60-6, and Kales et al., Journal of the American Geriatrics Society 2014, Step 1, Describe",
     "images": [],
     "topic": 6,
@@ -80556,35 +80556,35 @@
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 60",
       "locator": "Hazzard 8e, ch. 60, pp. 924, 926, Tables 60-4 and 60-6, and Kales et al., Journal of the American Geriatrics Society 2014, Step 1, Describe",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-15T21:45:30+00:00"
+      "changedAt": "2026-12-15T21:55:43+00:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". How upsetting is supper for her?.** Her account of distress adds information that a record of visible behavior and surrounding events cannot supply."
+          "body": ". The resident's own distress.** Her account adds information that a record of observable behavior and the aide's frustration cannot supply."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Could impaired hearing contribute?.** A sensory deficit is a possible cause to investigate once the behavior has been characterized."
+          "body": ". A hearing deficit as a trigger.** A sensory deficit is a possible cause to investigate once the behavior has been characterized."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Should the menu offer fewer choices?.** Reducing competing demands is part of creating a targeted intervention after the assessment."
+          "body": ". A plan to limit menu choices.** Reducing competing demands is part of creating a targeted intervention after the assessment."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Did a quieter table reduce shouting?.** This asks whether an intervention worked, which belongs to evaluation after implementation."
+          "body": ". The effect of a quieter table.** Determining whether an intervention worked belongs to evaluation after implementation."
         }
       ]
     ],
@@ -80613,7 +80613,7 @@
         ]
       },
       {
-        "text": "\nTrap: Impaired hearing could make a noisy room harder to manage, but checking for a sensory contributor belongs to investigation.\n\nReference · Hazzard 8e, ch. 60, pp. 924, 926, Tables 60-4 and 60-6, and Kales et al., Journal of the American Geriatrics Society 2014, Step 1, Describe."
+        "text": "\nTrap: A hearing deficit could make a noisy room harder to manage, but checking for a sensory contributor belongs to investigation.\n\nReference · Hazzard 8e, ch. 60, pp. 924, 926, Tables 60-4 and 60-6, and Kales et al., Journal of the American Geriatrics Society 2014, Step 1, Describe."
       }
     ],
     "content_changed": true
@@ -513176,20 +513176,20 @@
     "id": "mcq-0a9a98cbbbd14900d4d96664",
     "sourceIndex": 7321,
     "kind": "practice",
-    "q": "An 87-year-old woman died after 9 years of progressive amnestic dementia. At autopsy, amyloid immunostaining shows extensive cortical deposits and involvement of vessel walls. The pathologist has already staged the tangles with phospho-tau immunostaining. Many deposits look diffuse, but some have a compact core with surrounding swollen neuronal processes. Which additional procedure is preferred to complete the combined grading of Alzheimer change?",
+    "q": "An 87-year-old woman newly diagnosed with mild Alzheimer dementia still dresses and eats independently. Persistent pain limits activity. She wants cognitive treatment and help planning for an uncertain course. When should her team first offer a palliative approach?",
     "o": [
-      "Quantify amyloid within cortical vessel walls",
-      "Map the regional extent of diffuse deposits",
-      "Grade plaques with modified Bielschowsky",
-      "Count plaques staining for neurofilament alone"
+      "At the loss of basic self-care",
+      "With a need for assisted feeding",
+      "During this initial consultation",
+      "On entering the end-of-life phase"
     ],
     "c": 2,
     "accepted": [
       2
     ],
     "t": "Hazzard",
-    "explanation": "**Neuritic plaque density remains to be assessed separately from the spread of amyloid and tangles. Modified Bielschowsky staining can demonstrate the dystrophic processes needed for this count.**\n\n**A. Quantify amyloid within cortical vessel walls.** Vascular amyloid merits separate reporting but contributes no component to the combined grade.\n**B. Map the regional extent of diffuse deposits.** This refines the overall amyloid phase, which does not distinguish the subset associated with damaged neurites.\n**C. Grade plaques with modified Bielschowsky.** The stain demonstrates dystrophic neurites. The density of plaques containing them determines the remaining grade.\n**D. Count plaques staining for neurofilament alone.** Individual immunostains for dystrophic processes identify partially overlapping subsets and can miss lesions seen by the preferred methods.\n\nTrap: Neurofilament staining does identify injured processes, but counting that subset alone can underrepresent the neuritic plaques.\n\nReference · Hazzard 8e, ch. 59, pp. 898–899 and Montine et al., Acta Neuropathol 2012, PMC3268003, Alzheimer neuropathologic change, Method and Classification, Thal et al., Mol Neurodegener 2025, PMC11907863, Neuropathological hallmark lesions.",
-    "ref": "Hazzard 8e, ch. 59, pp. 898–899 and Montine et al., Acta Neuropathol 2012, PMC3268003, Alzheimer neuropathologic change, Method and Classification, Thal et al., Mol Neurodegener 2025, PMC11907863, Neuropathological hallmark lesions",
+    "explanation": "**Offer flexible, needs-based palliative care from diagnosis because progression is unpredictable. Preserved self-care does not delay that offer.**\n\n**A. At the loss of basic self-care.** Loss of self-care can prompt reconsideration of cognitive medicines, a different decision from initiating supportive care.\n**B. With a need for assisted feeding.** Swallowing difficulty can trigger one-to-one feeding, but her present needs already warrant a palliative approach.\n**C. During this initial consultation.** Her symptom burden can be addressed from diagnosis while the intensity of support follows her needs.\n**D. On entering the end-of-life phase.** Anticipatory planning becomes particularly important near death, well after the first offer of palliative care.\n\nTrap: Loss of basic self-care is a reason to reassess medication goals. Waiting for that milestone would postpone support beyond diagnosis.\n\nReference · Hazzard 8e, ch. 59, p. 916 and NICE NG97, recommendations 1.10.1–1.10.2, PDF p. 32.",
+    "ref": "Hazzard 8e, ch. 59, p. 916 and NICE NG97, recommendations 1.10.1–1.10.2, PDF p. 32",
     "images": [],
     "topic": 6,
     "law": false,
@@ -513200,43 +513200,43 @@
       "release": "practice-rewrite-3",
       "route": "practice-rewrite",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 59",
-      "locator": "Hazzard 8e, ch. 59, pp. 898–899 and Montine et al., Acta Neuropathol 2012, PMC3268003, Alzheimer neuropathologic change, Method and Classification, Thal et al., Mol Neurodegener 2025, PMC11907863, Neuropathological hallmark lesions",
+      "locator": "Hazzard 8e, ch. 59, p. 916 and NICE NG97, recommendations 1.10.1–1.10.2, PDF p. 32",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-15T21:45:30+00:00"
+      "changedAt": "2026-12-15T21:55:43+00:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Quantify amyloid within cortical vessel walls.** Vascular amyloid merits separate reporting but contributes no component to the combined grade."
+          "body": ". At the loss of basic self-care.** Loss of self-care can prompt reconsideration of cognitive medicines, a different decision from initiating supportive care."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Map the regional extent of diffuse deposits.** This refines the overall amyloid phase, which does not distinguish the subset associated with damaged neurites."
+          "body": ". With a need for assisted feeding.** Swallowing difficulty can trigger one-to-one feeding, but her present needs already warrant a palliative approach."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Grade plaques with modified Bielschowsky.** The stain demonstrates dystrophic neurites. The density of plaques containing them determines the remaining grade."
+          "body": ". During this initial consultation.** Her symptom burden can be addressed from diagnosis while the intensity of support follows her needs."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Count plaques staining for neurofilament alone.** Individual immunostains for dystrophic processes identify partially overlapping subsets and can miss lesions seen by the preferred methods."
+          "body": ". On entering the end-of-life phase.** Anticipatory planning becomes particularly important near death, well after the first offer of palliative care."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Neuritic plaque density remains to be assessed separately from the spread of amyloid and tangles. Modified Bielschowsky staining can demonstrate the dystrophic processes needed for this count.**\n"
+        "text": "**Offer flexible, needs-based palliative care from diagnosis because progression is unpredictable. Preserved self-care does not delay that offer.**\n"
       },
       {
         "options": [
@@ -513259,7 +513259,7 @@
         ]
       },
       {
-        "text": "\nTrap: Neurofilament staining does identify injured processes, but counting that subset alone can underrepresent the neuritic plaques.\n\nReference · Hazzard 8e, ch. 59, pp. 898–899 and Montine et al., Acta Neuropathol 2012, PMC3268003, Alzheimer neuropathologic change, Method and Classification, Thal et al., Mol Neurodegener 2025, PMC11907863, Neuropathological hallmark lesions."
+        "text": "\nTrap: Loss of basic self-care is a reason to reassess medication goals. Waiting for that milestone would postpone support beyond diagnosis.\n\nReference · Hazzard 8e, ch. 59, p. 916 and NICE NG97, recommendations 1.10.1–1.10.2, PDF p. 32."
       }
     ],
     "content_changed": true
@@ -514356,20 +514356,20 @@
     "id": "mcq-3430cf83510631f5f2114bf0",
     "sourceIndex": 7334,
     "kind": "practice",
-    "q": "An 81-year-old man applies a rivastigmine patch at 08:00. At 16:00 his daughter finds it detached and brings his site diary to the clinic. All four available areas have intact skin. Over the shoulder blades the left spot was last used 13 days ago. On the right, a previously unused spot lies beside yesterday’s site. His daughter has just applied lotion across his chest. The fourth site is on the front of his left thigh. Which site should she use for immediate replacement to preserve usual exposure?",
+    "q": "An 81-year-old man with dementia repeatedly takes duplicate doses. He scores 18 of 30 on cognitive testing, explains his errors and their consequences, compares home nursing with supervised accommodation and consistently requests daily nursing for reasons his family confirms are feasible. Which conclusion follows from this interview?",
     "o": [
-      "Left shoulder blade",
-      "Right anterior chest",
-      "Left anterior thigh",
-      "Right shoulder blade"
+      "He can resume managing his tablets",
+      "His score requires a proxy decision",
+      "He can consent to complex treatments",
+      "He can choose support for dosing"
     ],
     "c": 3,
     "accepted": [
       3
     ],
     "t": "Hazzard",
-    "explanation": "**A different spot on the right upper back is suitable today. The 14-day restriction applies to the exact site.**\n\n**A. Left shoulder blade.** Reusing that exact spot at day 13 falls one day short of the minimum 14 days.\n**B. Right anterior chest.** Recent lotion application rules out that skin even though the chest is an accepted region.\n**C. Left anterior thigh.** The thigh gives about 20% to 30% lower exposure and is a fallback when preferred areas are unavailable.\n**D. Right shoulder blade.** A fresh spot in the same region is permitted on consecutive days. The replacement should be changed at 08:00 tomorrow.\n\nTrap: The left shoulder blade looks attractive because it has rested longer, but that exact location needs at least 14 days.\n\nReference · Hazzard 8e, ch. 59, p. 913, Table 59-7 and rivastigmine patch prescribing information 2024, sections 2.4 and 12.3.",
-    "ref": "Hazzard 8e, ch. 59, p. 913, Table 59-7 and rivastigmine patch prescribing information 2024, sections 2.4 and 12.3",
+    "explanation": "**Capacity is decision specific. He may be unable to administer medication safely yet retain capacity to choose how that risk is managed.**\n\n**A. He can resume managing his tablets.** Recognizing errors and arranging help demonstrate a capacity to decide about support, distinct from the ability to execute the regimen.\n**B. His score requires a proxy decision.** A low cognitive score prompts assessment, but no single cutoff establishes incapacity for this choice.\n**C. He can consent to complex treatments.** The interview addressed practical support at home and did not assess the demands of a separate treatment decision.\n**D. He can choose support for dosing.** He recognizes the danger, weighs realistic alternatives and explains why he prefers a feasible arrangement.\n\nTrap: Assuming he can resume managing his tablets overlooks the errors that prompted the interview.\n\nReference · Hazzard 8e, ch. 59, pp. 915–916 and ch. 10, pp. 153–154. Facing the new diagnostic and treatment options of Alzheimer’s disease, Alzheimer’s & Dementia, PMC11772727, Capacity assessment.",
+    "ref": "Hazzard 8e, ch. 59, pp. 915–916 and ch. 10, pp. 153–154. Facing the new diagnostic and treatment options of Alzheimer’s disease, Alzheimer’s & Dementia, PMC11772727, Capacity assessment",
     "images": [],
     "topic": 6,
     "law": false,
@@ -514380,43 +514380,43 @@
       "release": "practice-rewrite-3",
       "route": "practice-rewrite",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 59",
-      "locator": "Hazzard 8e, ch. 59, p. 913, Table 59-7 and rivastigmine patch prescribing information 2024, sections 2.4 and 12.3",
+      "locator": "Hazzard 8e, ch. 59, pp. 915–916 and ch. 10, pp. 153–154. Facing the new diagnostic and treatment options of Alzheimer’s disease, Alzheimer’s & Dementia, PMC11772727, Capacity assessment",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-15T21:45:30+00:00"
+      "changedAt": "2026-12-15T21:55:43+00:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Left shoulder blade.** Reusing that exact spot at day 13 falls one day short of the minimum 14 days."
+          "body": ". He can resume managing his tablets.** Recognizing errors and arranging help demonstrate a capacity to decide about support, distinct from the ability to execute the regimen."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Right anterior chest.** Recent lotion application rules out that skin even though the chest is an accepted region."
+          "body": ". His score requires a proxy decision.** A low cognitive score prompts assessment, but no single cutoff establishes incapacity for this choice."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Left anterior thigh.** The thigh gives about 20% to 30% lower exposure and is a fallback when preferred areas are unavailable."
+          "body": ". He can consent to complex treatments.** The interview addressed practical support at home and did not assess the demands of a separate treatment decision."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Right shoulder blade.** A fresh spot in the same region is permitted on consecutive days. The replacement should be changed at 08:00 tomorrow."
+          "body": ". He can choose support for dosing.** He recognizes the danger, weighs realistic alternatives and explains why he prefers a feasible arrangement."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**A different spot on the right upper back is suitable today. The 14-day restriction applies to the exact site.**\n"
+        "text": "**Capacity is decision specific. He may be unable to administer medication safely yet retain capacity to choose how that risk is managed.**\n"
       },
       {
         "options": [
@@ -514439,7 +514439,7 @@
         ]
       },
       {
-        "text": "\nTrap: The left shoulder blade looks attractive because it has rested longer, but that exact location needs at least 14 days.\n\nReference · Hazzard 8e, ch. 59, p. 913, Table 59-7 and rivastigmine patch prescribing information 2024, sections 2.4 and 12.3."
+        "text": "\nTrap: Assuming he can resume managing his tablets overlooks the errors that prompted the interview.\n\nReference · Hazzard 8e, ch. 59, pp. 915–916 and ch. 10, pp. 153–154. Facing the new diagnostic and treatment options of Alzheimer’s disease, Alzheimer’s & Dementia, PMC11772727, Capacity assessment."
       }
     ],
     "content_changed": true
@@ -514720,20 +514720,20 @@
     "id": "mcq-15ea94d16929e03b4b264647",
     "sourceIndex": 7338,
     "kind": "practice",
-    "q": "A 79-year-old woman with moderate Alzheimer dementia has stopped rivastigmine after a supervised taper. She previously did well at 9.5 mg per 24 hours. The original concern was that she applied a second patch without removing the first. Her daughter now manages every dose, including removal of used patches. Four days after the last 4.6 mg patch was removed she loses the ability to dress herself, despite an unchanged cognitive score. Examination and laboratory testing reveal no intercurrent illness. The team judges the deterioration related to stopping treatment. Which prescription is most appropriate today?",
+    "q": "A 79-year-old taking donepezil for presumed Alzheimer dementia reports 3 years of language decline. Her fluent, grammatical speech conceals impaired comprehension of single words. She fails to recognize named objects. Imaging shows left anterior temporal atrophy. Agitation has worsened without cognitive benefit. Which medication change fits the revised diagnosis?",
     "o": [
-      "Apply 4.6 mg per 24 hours",
-      "Resume the 9.5 mg patch",
-      "Apply 13.3 mg per 24 hours",
-      "Continue without treatment"
+      "Plan a monitored taper",
+      "Switch to galantamine",
+      "Substitute memantine",
+      "Continue for logopenic disease"
     ],
     "c": 0,
     "accepted": [
       0
     ],
     "t": "Hazzard",
-    "explanation": "**New dependence attributable to withdrawal supports restarting treatment. After more than 3 days off rivastigmine, restart the patch at 4.6 mg per 24 hours.**\n\n**A. Apply 4.6 mg per 24 hours.** Four days off treatment require the initial strength. Direct supervision now corrects the administration error that prompted withdrawal.\n**B. Resume the 9.5 mg patch.** This is a usual effective dose. The gap exceeds 3 days and calls for retitration.\n**C. Apply 13.3 mg per 24 hours.** Even after tolerating the intermediate patch, escalation requires at least 4 weeks at that strength.\n**D. Continue without treatment.** New functional impairment can justify restarting even when cognition scores remain unchanged.\n\nTrap: The 9.5 mg patch would restore her prior maintenance dose, but the interruption has already passed the 3-day restart boundary.\n\nReference · Hazzard 8e, ch. 59, pp. 911, 913, 916. Herrmann et al., Alzheimer's & Dementia 2022, recommendation 6. Rivastigmine patch prescribing information 2024, sections 2.1 and 2.4.",
-    "ref": "Hazzard 8e, ch. 59, pp. 911, 913, 916. Herrmann et al., Alzheimer's & Dementia 2022, recommendation 6. Rivastigmine patch prescribing information 2024, sections 2.1 and 2.4",
+    "explanation": "**Loss of word and object knowledge with fluent speech suggests semantic variant primary progressive aphasia. The frontotemporal syndrome favors withdrawal of donepezil.**\n\n**A. Plan a monitored taper.** Cholinesterase inhibitors can aggravate agitation in frontotemporal degeneration. Gradual withdrawal permits reassessment for deterioration.\n**B. Switch to galantamine.** Changing agents retains cholinesterase inhibition, which lacks a treatment indication in frontotemporal dementia.\n**C. Substitute memantine.** Memantine is also discouraged in frontotemporal disease, even when a cholinesterase inhibitor has failed.\n**D. Continue for logopenic disease.** The logopenic syndrome impairs retention of longer phrases. Her failure to recognize named objects points instead to loss of semantic knowledge.\n\nTrap: Continuing for logopenic disease is tempting because that variant often reflects Alzheimer pathology. Her fluent speech with loss of meaning identifies a different variant.\n\nReference · Hazzard 8e, ch. 59, p. 911 and ch. 63, pp. 987–988, 991. NICE guideline NG97, recommendation 1.5.15, p. 26. Herrmann et al., Alzheimer's & Dementia 2022, recommendations 3, 5 and 6.",
+    "ref": "Hazzard 8e, ch. 59, p. 911 and ch. 63, pp. 987–988, 991. NICE guideline NG97, recommendation 1.5.15, p. 26. Herrmann et al., Alzheimer's & Dementia 2022, recommendations 3, 5 and 6",
     "images": [],
     "topic": 6,
     "law": false,
@@ -514744,43 +514744,43 @@
       "release": "practice-rewrite-3",
       "route": "practice-rewrite",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 59",
-      "locator": "Hazzard 8e, ch. 59, pp. 911, 913, 916. Herrmann et al., Alzheimer's & Dementia 2022, recommendation 6. Rivastigmine patch prescribing information 2024, sections 2.1 and 2.4",
+      "locator": "Hazzard 8e, ch. 59, p. 911 and ch. 63, pp. 987–988, 991. NICE guideline NG97, recommendation 1.5.15, p. 26. Herrmann et al., Alzheimer's & Dementia 2022, recommendations 3, 5 and 6",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-15T21:45:30+00:00"
+      "changedAt": "2026-12-15T21:55:43+00:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Apply 4.6 mg per 24 hours.** Four days off treatment require the initial strength. Direct supervision now corrects the administration error that prompted withdrawal."
+          "body": ". Plan a monitored taper.** Cholinesterase inhibitors can aggravate agitation in frontotemporal degeneration. Gradual withdrawal permits reassessment for deterioration."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Resume the 9.5 mg patch.** This is a usual effective dose. The gap exceeds 3 days and calls for retitration."
+          "body": ". Switch to galantamine.** Changing agents retains cholinesterase inhibition, which lacks a treatment indication in frontotemporal dementia."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Apply 13.3 mg per 24 hours.** Even after tolerating the intermediate patch, escalation requires at least 4 weeks at that strength."
+          "body": ". Substitute memantine.** Memantine is also discouraged in frontotemporal disease, even when a cholinesterase inhibitor has failed."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Continue without treatment.** New functional impairment can justify restarting even when cognition scores remain unchanged."
+          "body": ". Continue for logopenic disease.** The logopenic syndrome impairs retention of longer phrases. Her failure to recognize named objects points instead to loss of semantic knowledge."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**New dependence attributable to withdrawal supports restarting treatment. After more than 3 days off rivastigmine, restart the patch at 4.6 mg per 24 hours.**\n"
+        "text": "**Loss of word and object knowledge with fluent speech suggests semantic variant primary progressive aphasia. The frontotemporal syndrome favors withdrawal of donepezil.**\n"
       },
       {
         "options": [
@@ -514803,7 +514803,7 @@
         ]
       },
       {
-        "text": "\nTrap: The 9.5 mg patch would restore her prior maintenance dose, but the interruption has already passed the 3-day restart boundary.\n\nReference · Hazzard 8e, ch. 59, pp. 911, 913, 916. Herrmann et al., Alzheimer's & Dementia 2022, recommendation 6. Rivastigmine patch prescribing information 2024, sections 2.1 and 2.4."
+        "text": "\nTrap: Continuing for logopenic disease is tempting because that variant often reflects Alzheimer pathology. Her fluent speech with loss of meaning identifies a different variant.\n\nReference · Hazzard 8e, ch. 59, p. 911 and ch. 63, pp. 987–988, 991. NICE guideline NG97, recommendation 1.5.15, p. 26. Herrmann et al., Alzheimer's & Dementia 2022, recommendations 3, 5 and 6."
       }
     ],
     "content_changed": true
@@ -515168,20 +515168,20 @@
     "id": "mcq-8adcaa1ba871bc09926a4df1",
     "sourceIndex": 7343,
     "kind": "practice",
-    "q": "A 79-year-old man with Alzheimer disease attends a memory clinic. He needs help with finances but handles all basic self-care independently. The clinic runs 24 weekly group discussions and varied mental activities. Its new referrals have the same functional profile as his. The team can alter one program feature next term. Which change has exploratory evidence of a larger cognitive effect in groups like his?",
+    "q": "A 79-year-old woman in rehabilitation has weak grip, slow gait and exhaustion. After recovery from delirium, persistent memory impairment is confirmed on testing. She still pays bills correctly using reminders, although more slowly. She needs help bathing solely because of shoulder pain. Which interpretation best informs her rehabilitation plan?",
     "o": [
-      "Offer 36 sessions over 36 weeks",
-      "Complete 24 sessions in 12 weeks",
-      "Move the group to a residential home",
-      "Substitute individual appointments"
+      "The decline is purely subjective",
+      "Cognitive frailty merits consideration",
+      "Her finances establish mild dementia",
+      "Bathing assistance indicates moderate dementia"
     ],
     "c": 1,
     "accepted": [
       1
     ],
     "t": "Hazzard",
-    "explanation": "**In group cognitive stimulation, milder baseline dementia and meeting at least twice a week were associated with larger gains. This subgroup evidence is exploratory.**\n\n**A. Offer 36 sessions over 36 weeks.** A larger total number of group sessions did not predict a greater cognitive effect.\n**B. Complete 24 sessions in 12 weeks.** Two meetings per week reach the frequency associated with greater benefit in groups with a favorable baseline profile.\n**C. Move the group to a residential home.** Comparisons by community versus care home setting did not identify a difference in effect.\n**D. Substitute individual appointments.** Delivery to individuals rather than groups did not account for variation in cognitive benefit.\n\nTrap: Offering 36 sessions over 36 weeks increases total exposure but leaves the frequency below twice a week.\n\nReference · Hazzard 8e, ch. 59, p. 915. Jack et al., Alzheimer's & Dementia 2024, Table 6. Woods et al., Cochrane Database Syst Rev 2023, Cognitive stimulation, Main results, and NICE guideline NG97, recommendation 1.4.2.",
-    "ref": "Hazzard 8e, ch. 59, p. 915. Jack et al., Alzheimer's & Dementia 2024, Table 6. Woods et al., Cochrane Database Syst Rev 2023, Cognitive stimulation, Main results, and NICE guideline NG97, recommendation 1.4.2",
+    "explanation": "**Cognitive independence is preserved despite physical dependence. Coexisting physical frailty and potentially reversible cognitive impairment without dementia fit cognitive frailty.**\n\n**A. The decline is purely subjective.** Performance below the expected range on objective testing goes beyond a subjective complaint.\n**B. Cognitive frailty merits consideration.** The three physical findings meet the frailty phenotype threshold. Potentially reversible cognitive impairment alongside frailty warrants consideration of this syndrome.\n**C. Her finances establish mild dementia.** Needing extra time and reminders is compatible with continued independence because she still manages the payments herself.\n**D. Bathing assistance indicates moderate dementia.** The need for physical help reflects shoulder pain, whereas cognitive dependence in basic care would support this stage.\n\nTrap: The slower handling of finances can look like mild dementia, but she still completes transactions correctly with compensatory aids.\n\nReference · Hazzard 8e, ch. 59, pp. 896, 907, 915, Table 59-2. Jack et al., Alzheimer's & Dementia 2024, Table 6 and Izquierdo et al., J Nutr Health Aging 2025, section 4.1.4. Montero-Odasso et al., Age Ageing 2022, Assessment and algorithm flow.",
+    "ref": "Hazzard 8e, ch. 59, pp. 896, 907, 915, Table 59-2. Jack et al., Alzheimer's & Dementia 2024, Table 6 and Izquierdo et al., J Nutr Health Aging 2025, section 4.1.4. Montero-Odasso et al., Age Ageing 2022, Assessment and algorithm flow",
     "images": [],
     "topic": 6,
     "law": false,
@@ -515192,43 +515192,43 @@
       "release": "practice-rewrite-3",
       "route": "practice-rewrite",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 59",
-      "locator": "Hazzard 8e, ch. 59, p. 915. Jack et al., Alzheimer's & Dementia 2024, Table 6. Woods et al., Cochrane Database Syst Rev 2023, Cognitive stimulation, Main results, and NICE guideline NG97, recommendation 1.4.2",
+      "locator": "Hazzard 8e, ch. 59, pp. 896, 907, 915, Table 59-2. Jack et al., Alzheimer's & Dementia 2024, Table 6 and Izquierdo et al., J Nutr Health Aging 2025, section 4.1.4. Montero-Odasso et al., Age Ageing 2022, Assessment and algorithm flow",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-15T21:45:30+00:00"
+      "changedAt": "2026-12-15T21:55:43+00:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Offer 36 sessions over 36 weeks.** A larger total number of group sessions did not predict a greater cognitive effect."
+          "body": ". The decline is purely subjective.** Performance below the expected range on objective testing goes beyond a subjective complaint."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Complete 24 sessions in 12 weeks.** Two meetings per week reach the frequency associated with greater benefit in groups with a favorable baseline profile."
+          "body": ". Cognitive frailty merits consideration.** The three physical findings meet the frailty phenotype threshold. Potentially reversible cognitive impairment alongside frailty warrants consideration of this syndrome."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Move the group to a residential home.** Comparisons by community versus care home setting did not identify a difference in effect."
+          "body": ". Her finances establish mild dementia.** Needing extra time and reminders is compatible with continued independence because she still manages the payments herself."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Substitute individual appointments.** Delivery to individuals rather than groups did not account for variation in cognitive benefit."
+          "body": ". Bathing assistance indicates moderate dementia.** The need for physical help reflects shoulder pain, whereas cognitive dependence in basic care would support this stage."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**In group cognitive stimulation, milder baseline dementia and meeting at least twice a week were associated with larger gains. This subgroup evidence is exploratory.**\n"
+        "text": "**Cognitive independence is preserved despite physical dependence. Coexisting physical frailty and potentially reversible cognitive impairment without dementia fit cognitive frailty.**\n"
       },
       {
         "options": [
@@ -515251,7 +515251,7 @@
         ]
       },
       {
-        "text": "\nTrap: Offering 36 sessions over 36 weeks increases total exposure but leaves the frequency below twice a week.\n\nReference · Hazzard 8e, ch. 59, p. 915. Jack et al., Alzheimer's & Dementia 2024, Table 6. Woods et al., Cochrane Database Syst Rev 2023, Cognitive stimulation, Main results, and NICE guideline NG97, recommendation 1.4.2."
+        "text": "\nTrap: The slower handling of finances can look like mild dementia, but she still completes transactions correctly with compensatory aids.\n\nReference · Hazzard 8e, ch. 59, pp. 896, 907, 915, Table 59-2. Jack et al., Alzheimer's & Dementia 2024, Table 6 and Izquierdo et al., J Nutr Health Aging 2025, section 4.1.4. Montero-Odasso et al., Age Ageing 2022, Assessment and algorithm flow."
       }
     ],
     "content_changed": true
