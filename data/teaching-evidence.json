@@ -1440,24 +1440,6 @@
       "sha256": "cb30416dce9dd54f74355da0c53bc19dda4a27106573d0fa0c919258ce19bfee",
       "source": "Hazzard 8e"
     },
-    "question/mcq-5980997a3a7efa47f060050c/opening@fcb1552d4a271d4f9a987914db3017662d15480ac19b78142bf76b127a6aada9": {
-      "firstSix": "The purpose of the first step",
-      "locator": "p. 129",
-      "sha256": "7c0ec164913f34f15459a8a4e7a5018e0bf23dbcdc2113200b3a047d1d910782",
-      "source": "Hazzard 8e"
-    },
-    "question/mcq-5980997a3a7efa47f060050c/option/1@75d5bac28a748e6d45f56be18208351cc33a766c8e1342b7d5685ff9cf72856e": {
-      "firstSix": "COMPREHENSIVE GERIATRIC ASSESSMENT CGA is a",
-      "locator": "p. 128",
-      "sha256": "6f17aefb257c508a014dbc91de23d2ef276a0d5443451e83956ed04bcf690d13",
-      "source": "Hazzard 8e"
-    },
-    "question/mcq-5980997a3a7efa47f060050c/option/2@358926fae5b3ad51b532fa1f37d81ad7a2bbac8fee91016612072f1d16887b7b": {
-      "firstSix": "This evaluation typically includes four dimensions",
-      "locator": "p. 128",
-      "sha256": "2d1a924062f06c9a3185b47a055f0defa5e4f30c0d52dcf9da7884359312b8e2",
-      "source": "Hazzard 8e"
-    },
     "question/mcq-5b13e8a36f37d7675386033a/option/1@a2d33c88a3a554805ed9e70910bccdc2e85e5b1cae08c542106f14b52c90d770": {
       "firstSix": "Cataract Age-related cataract is manifested by",
       "locator": "p. 474",
@@ -2878,18 +2860,6 @@
       "firstSix": "TABLE 58-5 DELIRIUM RISK FACTORS AND",
       "locator": "p. 888",
       "sha256": "6b22893bea28739139ad4a9c40a396532f91ba14eb9935787b4754fc42c8e369",
-      "source": "Hazzard 8e"
-    },
-    "question/mcq-8c5c05e0956051d1b98307be/option/2@eb64210583a164f87ac90f6d1dc2e2e6418beb90791f861749d8a1ad36b58e37": {
-      "firstSix": "The major side effects of ARBs",
-      "locator": "p. 1180",
-      "sha256": "65b17de9cf08a14c01f644df496c13cabb3aa8a155e27961b623bd9eec3c9083",
-      "source": "Hazzard 8e"
-    },
-    "question/mcq-8c5c05e0956051d1b98307be/trap@27787fc143513f4b82fa43d06368b2ba4a5a98ff7292315ea7ebf901759f20ba": {
-      "firstSix": "The major side effects of ARBs",
-      "locator": "p. 1180",
-      "sha256": "65b17de9cf08a14c01f644df496c13cabb3aa8a155e27961b623bd9eec3c9083",
       "source": "Hazzard 8e"
     },
     "question/mcq-8c9797591f63ff3d23bc45b1/key-note@6fe44fd86fe08cbe1ba291969f83e6d986f17aff10c0df4667bd1b9d55945189": {
@@ -19987,18 +19957,6 @@
       "firstSix": "TABLE 105-9 DIRECTED ANTIBIOTIC TREATMENT IN",
       "sha256": "483a242931d83fbe3af6b794b853ed9ee1ab9d53bb1af7f63c87a064d26395f8"
     },
-    "question/mcq-44e34384ad2fffde28fcdbb9/option/2@342491385587a56ea4cc18687d10b1a20b6d3e8ea208e3da0c2c78d54d3928c1": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1180",
-      "firstSix": "Since systemic hypotension is common with",
-      "sha256": "1973bc06d3ced0d73a1251844b6b42b284be29ba054add01c8acd22f08e4147c"
-    },
-    "question/mcq-44e34384ad2fffde28fcdbb9/option/2@e376b4441485c27aedc46a080edfe4361215e2a8c33e7c4a42547605b9ce3ea1": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1180",
-      "firstSix": "Recommended target doses for selected ACE",
-      "sha256": "0871ec6047e523ffae2a7949dcbbe78d954e8afaff8973189f10f6e541f1cf80"
-    },
     "question/mcq-572354876b00f8cddc2fdaba/opening@7a3ea1b6f878b96fdae56f28e551c6a60a98c0b0db67f52d52500e17ad070891": {
       "source": "Hazzard 8e",
       "locator": "p. 568",
@@ -26610,30 +26568,6 @@
       "firstSix": "The minimum expected time to obtain",
       "locator": "p. 737",
       "sha256": "5498c0127cfc83457cf04711f42b4fd598b022dbf2432b8bbc3e3bf88cf630e8",
-      "source": "Hazzard 8e"
-    },
-    "question/mcq-9fe5339f7b1bebfb383f7f8a/option/0@9457f14310edebb65bab64ea4958418e2a0cc0ef3a6d801fc60046aa90670787": {
-      "firstSix": "Although there are an increasing number",
-      "locator": "p. 313",
-      "sha256": "2bd588b4b3900f6d2c1251619f352d360baddaaeaeb010e34fac12c4d8e6cb05",
-      "source": "Hazzard 8e"
-    },
-    "question/mcq-9fe5339f7b1bebfb383f7f8a/option/1@22dcf22a570941682d4c36e9a45853866326193bccf9ff9ed5f033e74769b490": {
-      "firstSix": "To conduct a medication review the",
-      "locator": "p. 313",
-      "sha256": "856b04619c8ae8cf297b8183b08dae452fbd1cf2d16152f7eecf7759fe07c6aa",
-      "source": "Hazzard 8e"
-    },
-    "question/mcq-9fe5339f7b1bebfb383f7f8a/option/2@384200bccb2b1843fbdd5bc9160ae4452625cf9123597ae5483ef1dd208d26ca": {
-      "firstSix": "A medication grid which displays each",
-      "locator": "p. 313",
-      "sha256": "c76c9faa0fceb72f5d53fb7403a666c42ad04b2cc9916fe1f7aa224cfc3a537d",
-      "source": "Hazzard 8e"
-    },
-    "question/mcq-9fe5339f7b1bebfb383f7f8a/option/3@2144b9acbdb3d56d381b2af1c7dac9044126f03310e2bf33b5bcbce8310e3899": {
-      "firstSix": "The goal should thus be to",
-      "locator": "p. 313",
-      "sha256": "053459b9557ecfe3073618b6fecf086e4da141e81bdd9f1ba4f097ae017227d2",
       "source": "Hazzard 8e"
     },
     "question/mcq-a699e7fd3c5f532783da5870/option/0@77e88932ac08ede04b2def07399edb70dd3c69fb868b63ad2a9353d23ff31f59": {
@@ -48613,30 +48547,6 @@
       "sha256": "d3f1279fdef3185509daf3a08d953b6c35477462dace6b218eda3ecce7da3bf4",
       "source": "Hazzard 8e"
     },
-    "question/mcq-d9309635c16e119114246a78/option/0@bcd6c1ab13c2da9846e7e4a11ab817f1150c545c3ec864826d16355e43eda8f3": {
-      "firstSix": "Serum should be obtained for cortisol",
-      "locator": "p. 1553",
-      "sha256": "997286b506ae97d20296f6b583df86ca6e23883f7b95531bf893572c4d7bf978",
-      "source": "Hazzard 8e"
-    },
-    "question/mcq-d9309635c16e119114246a78/option/1@6f42cc181571e12c4350e16b6a0addde720f88a825de4eeede1077c6e791f188": {
-      "firstSix": "An initial dose of 200 to",
-      "locator": "p. 1553",
-      "sha256": "42af389dcd148334bf2e1113007fedd7215cc23d198c267e3eb96ea3d4cb10dd",
-      "source": "Hazzard 8e"
-    },
-    "question/mcq-d9309635c16e119114246a78/option/2@28a7cdcb3d7e3071ccba9f1f1f1caca8acfaad21f4ecc4755d0cd7fd58fa46e5": {
-      "firstSix": "The addition of a T3 preparation",
-      "locator": "p. 1553",
-      "sha256": "382ce995cfa5681c91cfeddc68b3d0288e022542bc84ef180233dc14433aed52",
-      "source": "Hazzard 8e"
-    },
-    "question/mcq-d9309635c16e119114246a78/option/3@67932a4edcf0e1895d3c14eb97eef29e6e6f3f09cd600f4a7656f67d5bbc2fd6": {
-      "firstSix": "Metabolism of all medications is diminished",
-      "locator": "p. 1553",
-      "sha256": "799966e49a0949b77e781f428f3931298629081122207fcfd1bae4f07f127cb7",
-      "source": "Hazzard 8e"
-    },
     "question/mcq-dbb934b7ace8c448489dcf01/option/0@5a51a94b48f3e9d1aec42b247521da92f93dc9c09ca00704b7fc2627a9b228b3": {
       "firstSix": "TABLE 58-4 DIFFERENTIAL DIAGNOSIS OF ALTERED",
       "locator": "p. 886",
@@ -50273,54 +50183,6 @@
       "firstSix": "Progressive supranuclear palsy PSP Insidious Steady",
       "locator": "p. 865",
       "sha256": "0e1e026a403efc45e0155ad7f87983307c00129ad0e4ac941831833ae7cdda6c",
-      "source": "Hazzard 8e"
-    },
-    "question/mcq-f27931ddb2ff92362de32e91/option/0@2583179adaa4c0e44694c5b233b575b3f033270776c5264e681a8da3779018a3": {
-      "firstSix": "High flow nasal cannula O2 can",
-      "locator": "p. 1261",
-      "sha256": "c36285f9c10429e2e079451492ba75e32bbd7ac3039aade31127ae935c950bbb",
-      "source": "Hazzard 8e"
-    },
-    "question/mcq-f27931ddb2ff92362de32e91/option/0@49e2c723fdf6b779271d23f8ef528c0ef8997489c6a1f560d447ad8cba4da0e5": {
-      "firstSix": "Second NPPV usually bilevel positive airway",
-      "locator": "p. 1257",
-      "sha256": "921a76979e66223ec6d59d3b28e76f0236263993308027f5bce07419a2c3755d",
-      "source": "Hazzard 8e"
-    },
-    "question/mcq-f27931ddb2ff92362de32e91/option/1@447024195e78a4b4c781420d071fb604557d78a2eb2948d1aeae4ba5052cac4c": {
-      "firstSix": "Second NPPV usually bilevel positive airway",
-      "locator": "p. 1257",
-      "sha256": "921a76979e66223ec6d59d3b28e76f0236263993308027f5bce07419a2c3755d",
-      "source": "Hazzard 8e"
-    },
-    "question/mcq-f27931ddb2ff92362de32e91/option/1@9f5ab1e885c4646ddc4d755a4b43a2e7d6d1ef4b5f8eed1b512229e588c5965b": {
-      "firstSix": "High-quality RCTs have shown that as",
-      "locator": "p. 1257",
-      "sha256": "39fb3a002ffb2572159c49be63918b42396671539640df3e0981b1be3353caab",
-      "source": "Hazzard 8e"
-    },
-    "question/mcq-f27931ddb2ff92362de32e91/option/2@2fb57c08f4cccf5389ad25848f624acfb568df3957059565ede49333fae5525d": {
-      "firstSix": "Contraindications to NPPV include cardiorespiratory arrest",
-      "locator": "p. 1257",
-      "sha256": "2b0f7b77d0265a73991d992424ebe1f7cde29be1ee93caaabbce4a5cb4852fc8",
-      "source": "Hazzard 8e"
-    },
-    "question/mcq-f27931ddb2ff92362de32e91/option/2@bfe80ac23eadb24b534e4ba7ec420b550813f4f1a1afc528acf40bc13bc73424": {
-      "firstSix": "Contraindications to NPPV include cardiorespiratory arrest",
-      "locator": "p. 1257",
-      "sha256": "2b0f7b77d0265a73991d992424ebe1f7cde29be1ee93caaabbce4a5cb4852fc8",
-      "source": "Hazzard 8e"
-    },
-    "question/mcq-f27931ddb2ff92362de32e91/option/3@cbf1033055e0812ca818fe8c269dc30150a633de011c14eb87be54db300e0bd3": {
-      "firstSix": "Supplemental oxygen Supplemental oxygen should be",
-      "locator": "p. 1261",
-      "sha256": "01551fb1aa61491a0c7480420b41ef74efd7e2794ea0dd02da9ad3a754a5b2dd",
-      "source": "Hazzard 8e"
-    },
-    "question/mcq-f27931ddb2ff92362de32e91/option/3@d326bd48fe3ee0eedf1935d7290e762f0153c870ea98931deb0829fdac8b1925": {
-      "firstSix": "Chronic NPPV is considered for nocturnal",
-      "locator": "p. 1257",
-      "sha256": "94cbbbb79b6545fb35d40648a089a3757425a7591a5f80d61cc7d83049bdeeb8",
       "source": "Hazzard 8e"
     },
     "question/mcq-f4552975d35f52a2deeae022/option/0@40b36c73338d6477a0bb972e868001618070424a0b3530de74953162bf1fec7e": {
@@ -53876,30 +53738,6 @@
       "firstSix": "Patients with RLS or PLMD should",
       "locator": "p. 652",
       "sha256": "6fced356ca68dbe2a23b74ebd21629a182cf08919ac29b8cc39eb0e98afa78da",
-      "source": "Hazzard 8e"
-    },
-    "question/mcq-783cfde2e8c48a3d0c2ff919/option/0@3c5a5fb1d5e7cbaef2be9a5db5bb8c6adc6ff5c9d9c84ffba8cd4fb241c99249": {
-      "firstSix": "ARNi therapy increases the risk of",
-      "locator": "p. 1180",
-      "sha256": "b2b0ff4f199d2c019f8cf35b85332192daa9569193ac3a234482287928caaa7b",
-      "source": "Hazzard 8e"
-    },
-    "question/mcq-783cfde2e8c48a3d0c2ff919/option/1@90ea7c9964f91a87af531943ec7370a982b9ceaf78495abfab7470f4e65b0d86": {
-      "firstSix": "The most common side effect from",
-      "locator": "p. 1180",
-      "sha256": "2bd344b4197a090df288ce88831bf0e0fa60f94b6b6300248decd55a6d383d7b",
-      "source": "Hazzard 8e"
-    },
-    "question/mcq-783cfde2e8c48a3d0c2ff919/option/2@eeefa16c4899d684ec02128b12701d8c353aa19a4ca10e37f410447af7819398": {
-      "firstSix": "Angiotensin receptor neprilysin inhibitor ARNi Sacubitril",
-      "locator": "p. 1180",
-      "sha256": "b3ecfd77fd2ca5aaf15c2858d119c1769477a8e1ae6f4f468521af29557ed714",
-      "source": "Hazzard 8e"
-    },
-    "question/mcq-783cfde2e8c48a3d0c2ff919/option/3@c60797cfb5436330bf94eeceee05790756e324d03c8e11c7d6d5b9b0566e1c4c": {
-      "firstSix": "Since systemic hypotension is common with",
-      "locator": "p. 1180",
-      "sha256": "1973bc06d3ced0d73a1251844b6b42b284be29ba054add01c8acd22f08e4147c",
       "source": "Hazzard 8e"
     },
     "question/mcq-81988966178bdb50332960b9/option/0@175ba2f949deb86b7dabad619170aea013e2524311d412b5cfd81b4cb4c70758": {
@@ -87204,6 +87042,60 @@
       "firstSix": "One review of nine RCTs rated",
       "sha256": "c427b1119f2f4153ecdf912da8f3b0891fb12b32b2025a6830146c0cdd1ec6ab"
     },
+    "question/mcq-06904073587afdefa921b1d9/opening@9dc58ddfce737fd96582b4e6a1bbf8f291519bb90e2765233fc12646c79917d2": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1181",
+      "firstSix": "In addition up to 10 of",
+      "sha256": "348a9725b9f4591d30090a2e4847f1342a83f1d9b430d990146faf05f18a1836"
+    },
+    "question/mcq-06904073587afdefa921b1d9/opening@faebfad30947c3f23ad87d8cacf6b878bc201fafa689921092db49f9158a0f12": {
+      "source": "guidelines/ESC-2021-heart-failure-guideline-McDonagh-fulltext.pdf",
+      "locator": "PDF p. 23",
+      "firstSix": "Eplerenone is more specific for aldosterone",
+      "sha256": "6820dffa6bf52faf3098cb3f293bb69c1b4f036221181de844564d28da2a3890"
+    },
+    "question/mcq-06904073587afdefa921b1d9/option/0@ed2c5bc15b3ae137441cad3f4e82b1f095b706097e4ecad1713cacd4d4aede0f": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1182",
+      "firstSix": "Patients who fail to respond adequately",
+      "sha256": "c5fa0aed826827814cccb509965f89cef3bd152d508e8fd604ee8d394f5392ba"
+    },
+    "question/mcq-06904073587afdefa921b1d9/option/1@34a90af595ad7300053f86839d2ce18d61d1c4f8bcaaa815124a797e36f7654a": {
+      "source": "guidelines/ESC-2021-heart-failure-guideline-McDonagh-fulltext.pdf",
+      "locator": "PDF p. 23",
+      "firstSix": "5.3.3 Mineralocorticoid receptor antagonists MRAs spironolactone",
+      "sha256": "782ae11d5166678be22f6f4a0e4b601372a5bce9b15a62c82c361ab7c644f41f"
+    },
+    "question/mcq-06904073587afdefa921b1d9/option/1@3ce060ef64cc871eafabc8f91cd8f04c0280d1f8b591074e0b692f47e85815d8": {
+      "source": "guidelines/AHA-ACC-HFSA-2022-heart-failure-guideline-Heidenreich-fulltext.pdf",
+      "locator": "PDF p. 37",
+      "firstSix": "In patients with HFrEF and NYHA",
+      "sha256": "bdb67be1ed4dec7bceb5687f5163d0eca2e39a3b4ff31d849d36b890be22a378"
+    },
+    "question/mcq-06904073587afdefa921b1d9/option/2@08c33ca0dbbce1ab992a54a08251f2afabf5adbd981d3b73e5b292b34c278dc3": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1182",
+      "firstSix": "However most patients will require a",
+      "sha256": "5ae23a1517881f56e2405c067dc9a7aabe705d7551b30fb40104e9cef6b275d3"
+    },
+    "question/mcq-06904073587afdefa921b1d9/option/2@6459676bfbd5b90ef08b9dfbf8be63e42e9eacef6645e733b3927e58c0e44b5d": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1182",
+      "firstSix": "Although there is no data to",
+      "sha256": "d1a7e441702772c6f1cfe70a2c7600d80197611fdff41817db335a8ecc605350"
+    },
+    "question/mcq-06904073587afdefa921b1d9/option/3@b20966b22635cab85b1a65121f8086aba0488e4a7c023824c817ba15760dd254": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1182",
+      "firstSix": "These findings confirm that digoxin is",
+      "sha256": "2c466ffd6bf2a425ce7e37671126b67d9ba2afe442baa8d545ebda0570fd2560"
+    },
+    "question/mcq-06904073587afdefa921b1d9/trap@6fbf7785065783031136e09011fc47e6ae5dab4a98275aa99c901ea5b075ca8f": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1182",
+      "firstSix": "Although there is no data to",
+      "sha256": "d1a7e441702772c6f1cfe70a2c7600d80197611fdff41817db335a8ecc605350"
+    },
     "question/mcq-06eb7c888b7fbd274ee0b511/opening@7c6917570d485b5ca6b8b6977b76fc1cdb4a3508a63e8f40da4c4d60f00fe381": {
       "source": "guidelines/ESVS-2023-carotid-vertebral-guideline-Naylor-EJVES-fulltext.pdf",
       "locator": "PDF p. 52",
@@ -88026,6 +87918,42 @@
       "firstSix": "However physical counter-manoeuvres are not useful",
       "sha256": "cb7e9f49c70e443377b09e957174a51363fd6063ae398e8bf49520a4dabbfc44"
     },
+    "question/mcq-1487b5a055074c18b7ba2b22/opening@5b35e057b8f592933895850118be59475f01c8fe451ef40edcdae3b525fb1a40": {
+      "source": "guidelines/ESC-2021-heart-failure-guideline-McDonagh-fulltext.pdf",
+      "locator": "PDF p. 54",
+      "firstSix": "Although a large randomized trial had",
+      "sha256": "3a0cdde0b9abbe5e6d3a68b746811c9a21e066579f5594b63d0d51b0441b412f"
+    },
+    "question/mcq-1487b5a055074c18b7ba2b22/option/0@5ae948a3cd4538b5758fab80b8b42d7755e22c6b9fe1697e3c1cf145be65b599": {
+      "source": "guidelines/ESC-2021-heart-failure-guideline-McDonagh-fulltext.pdf",
+      "locator": "PDF p. 54",
+      "firstSix": "The increase in pulmonary vascular resistance",
+      "sha256": "810c52cfe157dddebfa86a8dad0b3db291aa784f459ae311a511983d973528ca"
+    },
+    "question/mcq-1487b5a055074c18b7ba2b22/option/1@afd10142510e7d1e7336ddc136551bdf83b1cea0eae9e3834097b83e2588b77d": {
+      "source": "guidelines/ESC-2021-heart-failure-guideline-McDonagh-fulltext.pdf",
+      "locator": "PDF p. 51",
+      "firstSix": "In patients with respiratory distress respiratory",
+      "sha256": "155670e5d729fbf43840e47e47ba8c63679877b2172b49269a9d99783082bdf6"
+    },
+    "question/mcq-1487b5a055074c18b7ba2b22/option/2@985041c147e79df0c40a8a6e53fc9bbfe6f1a7a194a4215ba02e99273874d200": {
+      "source": "guidelines/ESC-2021-heart-failure-guideline-McDonagh-fulltext.pdf",
+      "locator": "PDF p. 54",
+      "firstSix": "Although a large randomized trial had",
+      "sha256": "3a0cdde0b9abbe5e6d3a68b746811c9a21e066579f5594b63d0d51b0441b412f"
+    },
+    "question/mcq-1487b5a055074c18b7ba2b22/option/3@96da8026c9c9941af0d389dbaaf45665a1833ebcd45ead6a850a1a21b070ccf3": {
+      "source": "guidelines/ESC-2021-heart-failure-guideline-McDonagh-fulltext.pdf",
+      "locator": "PDF p. 54",
+      "firstSix": "Non-invasive positive pressure ventilation either continuous",
+      "sha256": "560b5e776770207db9954a4a3b80f9338345e7961778cc0fe5706b51da865dbd"
+    },
+    "question/mcq-1487b5a055074c18b7ba2b22/trap@d5e5596e52ad2b2e1e36062c37ae5d4e9366b1325c435d604555aaa220a7deaa": {
+      "source": "guidelines/ESC-2021-heart-failure-guideline-McDonagh-fulltext.pdf",
+      "locator": "PDF p. 51",
+      "firstSix": "In patients with respiratory distress respiratory",
+      "sha256": "155670e5d729fbf43840e47e47ba8c63679877b2172b49269a9d99783082bdf6"
+    },
     "question/mcq-17f09ffd3c364a6152215ab7/opening@307d2a93a2164973192df90a977ce5cb431ca06ea2e812f7f818de88435b13d4": {
       "source": "guidelines/PMC11561078-PD-cognition-guideline-2024-fulltext.xml",
       "locator": "section: Questions to be asked when obtaining a patient’s medical history to assess affective disorders",
@@ -88205,6 +88133,48 @@
       "locator": "section: Q.7.a. What Contributes to a Poor Response to Treatment?",
       "firstSix": "For example undiagnosed sleep apnea may",
       "sha256": "c5ad4cc9c6aec2ca9da0c268c4c61c15477726da67b6b8bf5dfe48b1e8b10f9d"
+    },
+    "question/mcq-19863623854a6a984e5a3ab9/opening@3e6cdc006166fa22fbd765af629a75d27196c67633b0860b78c5cfcabedc75ae": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1177",
+      "firstSix": "Emphasize good nutrition while allowing flexibility",
+      "sha256": "248037919ba51d43eb60ebf5d26e979fbd8d48bf1b32b5b25bca5069e64e3f0e"
+    },
+    "question/mcq-19863623854a6a984e5a3ab9/opening@d780d96e76e3adea4c01b6699e64dc0b8991bdfd7855b74cb5126df8d2874656": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1177",
+      "firstSix": "Dietary sodium restriction has been associated",
+      "sha256": "156ba56d252f1c2f7b4f9fea566237b612bc6aeb70998809e6cab3deae538c7d"
+    },
+    "question/mcq-19863623854a6a984e5a3ab9/option/0@261674375d0619828b2e72f8db1529067e5cde265a109e31f28c1c7548abde45": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1177",
+      "firstSix": "The SODIUM-HF pilot study 38 patients",
+      "sha256": "993a8f2e3fc4b412c0af9245318f8b803dfbceabcebac78daa98593aa9a76939"
+    },
+    "question/mcq-19863623854a6a984e5a3ab9/option/1@2e86227a97ab39c87452eded0ab83d459c194c35df063a709b20413e3beffbca": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1177",
+      "firstSix": "Weight loss is thus a controversial",
+      "sha256": "a097d725adc820b24024a4f82b891b11bd945eb15f58e3498ab7e99f70692b2e"
+    },
+    "question/mcq-19863623854a6a984e5a3ab9/option/2@3803de2373a5437246a9a5ce6a0cd0a03929eff8b1ff92cc5e857d99abcae4c7": {
+      "source": "guidelines/ESC-2021-heart-failure-guideline-McDonagh-fulltext.pdf",
+      "locator": "PDF p. 37",
+      "firstSix": "A fluid restriction of 1.5 2",
+      "sha256": "e03e0c4fc6124bfb4b05c30a21ef37acd82d3a6f00ef21125b92f065539b9ea1"
+    },
+    "question/mcq-19863623854a6a984e5a3ab9/option/3@7761ae02d265a3562e375733601bd767a7af880f73755efe58dbb2c43c3b72ad": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1176",
+      "firstSix": "This recommendation is based on the",
+      "sha256": "fd558bf4e616beb2eb63d11edd2aa09170765e6f60ff3522910fd628de1ea255"
+    },
+    "question/mcq-19863623854a6a984e5a3ab9/trap@f2c1e0f4a0c9982832b58d983029c1352573a5362ff17dbd1aedf2ca6f1f13d3": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1177",
+      "firstSix": "Dietary sodium restriction has been associated",
+      "sha256": "156ba56d252f1c2f7b4f9fea566237b612bc6aeb70998809e6cab3deae538c7d"
     },
     "question/mcq-19e00d785e56c44ead88d84c/opening@10df2b35617f6a7cc73e1ce763d20a0e82f10d9fbe830e31c4cfc3925ff9f301": {
       "source": "guidelines/Canadian-Stroke-Rehabilitation-2025-part2.pdf",
@@ -90030,6 +90000,48 @@
       "firstSix": "For non-pharmacological treatment of nocturia patients",
       "sha256": "f1ef9b6d302b78ad52b79a8e1765a5bb4109adc0c61dda9596c064ef49f44be4"
     },
+    "question/mcq-2e8af180d92f33f1fe3d58cf/opening@73625a2bcd92abd804afb188c4837b8412ba2ac858bd90c8ead4f84a59d6b23c": {
+      "source": "guidelines/AHA-ACC-HFSA-2022-heart-failure-guideline-Heidenreich-fulltext.pdf",
+      "locator": "PDF p. 15",
+      "firstSix": "Currently important delays have been reported",
+      "sha256": "c28bf97946848519045c1af714e97ea7e69249a50255bf113620411b90610ab1"
+    },
+    "question/mcq-2e8af180d92f33f1fe3d58cf/opening@b19c7ac352bd058affc81953366e335abca3e0dbb1b45e3d5d36f05cabceda45": {
+      "source": "guidelines/ESC-2021-heart-failure-guideline-McDonagh-fulltext.pdf",
+      "locator": "PDF p. 21",
+      "firstSix": "Right heart catheterization should be considered",
+      "sha256": "ccce81efab68ba1050cc1bd9d59df64e69f6c6fa0231506c6573a33f9d077fd3"
+    },
+    "question/mcq-2e8af180d92f33f1fe3d58cf/option/0@31d33a7a758c6292c7c1c7da5d76b7437352eb769bb9a4ffcd0643c2eefe1de0": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1175",
+      "firstSix": "Cardiac catheterization and coronary angiography are",
+      "sha256": "003775a823d8f3ee1a6e58be08aff353e2664ed8901bf7960a9133895fa7d7d1"
+    },
+    "question/mcq-2e8af180d92f33f1fe3d58cf/option/1@e7d8a900b955b9f87d4eb31e5cd90cb6179205f1b854e92b287688d94286eba8": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1175",
+      "firstSix": "Alternatively radionuclide angiography can provide an",
+      "sha256": "96e6c1eb8cc1f09f8ab7b0705ed26e613f1910558a3118e5b697585fd21f5522"
+    },
+    "question/mcq-2e8af180d92f33f1fe3d58cf/option/2@5e74a26e7638213d859027abf2dfe88852792e366862ff471f39135e57416c87": {
+      "source": "guidelines/AHA-ACC-HFSA-2022-heart-failure-guideline-Heidenreich-fulltext.pdf",
+      "locator": "PDF p. 11",
+      "firstSix": "Exercise stress testing with echocardiographic evaluation",
+      "sha256": "5173cca6ae0e90887ce66199aaa45979e95a04c35586c676c3dfc2a798129b9f"
+    },
+    "question/mcq-2e8af180d92f33f1fe3d58cf/option/3@ea56bae4f6a2866a25d47a530bb609e553fee76be729fbf367bf7d44f5ff6e22": {
+      "source": "guidelines/AHA-ACC-HFSA-2022-heart-failure-guideline-Heidenreich-fulltext.pdf",
+      "locator": "PDF p. 20",
+      "firstSix": "CMR provides noninvasive characterization of the",
+      "sha256": "d70c9df60a1fb297c4a1cfa3c5e0259a322f7d153a5271853c1e711d166aae3f"
+    },
+    "question/mcq-2e8af180d92f33f1fe3d58cf/trap@14be48d5739f00067eac73f6ac8ff8e0e28611bbe49c573eeda7e2f043e33413": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1175",
+      "firstSix": "Alternatively radionuclide angiography can provide an",
+      "sha256": "96e6c1eb8cc1f09f8ab7b0705ed26e613f1910558a3118e5b697585fd21f5522"
+    },
     "question/mcq-2eb4e898f5ab33b794be4b9d/opening@a79c9984db223b20c3e7b3b968f0fb8cf95e37d439d1a990ca9d534b32af8ab6": {
       "source": "guidelines/Canadian-Stroke-Rehabilitation-2025-part2.pdf",
       "locator": "PDF p. 26",
@@ -90107,6 +90119,48 @@
       "locator": "section: Figure 1.1.",
       "firstSix": "In addition neuroimaging may be recommended",
       "sha256": "09072210755cafc974e02754282a5f7ea0ba16b15fc5e99b93357b41e9f28d1a"
+    },
+    "question/mcq-2f3f9785db3b19cfac68e4ef/opening@94da142cb1fab2ac63e6a7b049c596d82a073a03043be0156626b3f328b8bea6": {
+      "source": "guidelines/ESC-2021-heart-failure-guideline-McDonagh-fulltext.pdf",
+      "locator": "PDF p. 50",
+      "firstSix": "metabolism leading to organ dysfunction.437 453",
+      "sha256": "993b5658256089c58568f67616f35d1a0abb1013d4ce31800be743efaaf71d43"
+    },
+    "question/mcq-2f3f9785db3b19cfac68e4ef/opening@c304dea916ce38c97ac0e0f3e9e033ae11e46416d106fbb5b9948c1ca3c96bbb": {
+      "source": "guidelines/ESC-2021-heart-failure-guideline-McDonagh-fulltext.pdf",
+      "locator": "PDF p. 49",
+      "firstSix": "Since inotropic agents may aggravate arterial",
+      "sha256": "08f5b25e06650a8713a86f1e8ffd97d99cd0c3809ab516ef6deb61d5b70b03f5"
+    },
+    "question/mcq-2f3f9785db3b19cfac68e4ef/option/0@2a5279f180c2a5d20cf95f63c880d2717073d290029bb07944dcf40472050040": {
+      "source": "guidelines/AHA-ACC-HFSA-2022-heart-failure-guideline-Heidenreich-fulltext.pdf",
+      "locator": "PDF p. 67",
+      "firstSix": "Most patients admitted with HF have",
+      "sha256": "1567a8c564dc625dad9c2cbe3cde6984ada54d55a0763d0bca5977910c110583"
+    },
+    "question/mcq-2f3f9785db3b19cfac68e4ef/option/1@68cf560500af5747b2baeecb290d467531f3435509b8c817df133884811888d9": {
+      "source": "guidelines/AHA-ACC-HFSA-2022-heart-failure-guideline-Heidenreich-fulltext.pdf",
+      "locator": "PDF p. 67",
+      "firstSix": "Elevated serum lactate levels may indicate",
+      "sha256": "05dc7f96096cd2196b3c8010c6b4c302439119d260f260c4de44b6b633186ae3"
+    },
+    "question/mcq-2f3f9785db3b19cfac68e4ef/option/2@4471ecbf74270e51d4dd0d4dff05dafc16965ab7f0e19455ad5f7077e02d0b22": {
+      "source": "guidelines/ESC-2021-heart-failure-guideline-McDonagh-fulltext.pdf",
+      "locator": "PDF p. 50",
+      "firstSix": "metabolism leading to organ dysfunction.437 453",
+      "sha256": "993b5658256089c58568f67616f35d1a0abb1013d4ce31800be743efaaf71d43"
+    },
+    "question/mcq-2f3f9785db3b19cfac68e4ef/option/3@8bdef0dbd9070e2fc8403c55a768f136d7387d5bb28d544b700481de5bf93758": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1189",
+      "firstSix": "The physical examination is notable for",
+      "sha256": "04664a6f78e045233947c9691ecbe90b221ed3dd86676237034685ab03ddc1ea"
+    },
+    "question/mcq-2f3f9785db3b19cfac68e4ef/trap@fe4e6fa159b4c10c9830f4ca223b2ba0d3d3d446fa3435ecd7e00b79d91ee42c": {
+      "source": "guidelines/ESC-2021-heart-failure-guideline-McDonagh-fulltext.pdf",
+      "locator": "PDF p. 50",
+      "firstSix": "metabolism leading to organ dysfunction.437 453",
+      "sha256": "993b5658256089c58568f67616f35d1a0abb1013d4ce31800be743efaaf71d43"
     },
     "question/mcq-3072ad7010f3bd40020ec654/opening@d0aadfdbf57c6e52225e3ecd5381fd3759beb614d8f2d1b463281ead129853b8": {
       "source": "Hazzard 8e",
@@ -90834,6 +90888,48 @@
       "firstSix": "Imaging findings IF1 Predominant midbrain atrophy",
       "sha256": "1701a15d51a295b4113e7e37c70bc78a8f8c7448e2412551bcffefa578b3073e"
     },
+    "question/mcq-3b707bc106b0c87645cc3409/opening@735eb07c87d1c378b9ca7ca426dc04066bd0fac54832da8cf75a811b71aa2757": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1178",
+      "firstSix": "Once the patient can exercise continuously",
+      "sha256": "ab59c597f5a808fafe67fa1fb28458308a3433b46a02222aec913fac36d65070"
+    },
+    "question/mcq-3b707bc106b0c87645cc3409/opening@adab8ce0ededd9e7a87ece352356bc4337fabea73b87a4c32684b8b82636cc2b": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1178",
+      "firstSix": "Weekly increases of 1 to 2",
+      "sha256": "45c9ef1646bf0b48df64f1d39f4f8d68f0b996bf08a98e809193904acb592bfc"
+    },
+    "question/mcq-3b707bc106b0c87645cc3409/option/0@250e447b721f1b1510ccdc0f897bf058ba6c837e4efdf03a7c72d3bc27d35508": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1178",
+      "firstSix": "These findings while encouraging should be",
+      "sha256": "2e17801f02149bd63680b00a9481b2c8d4ecdddf84676a14b8f427ad7479e80b"
+    },
+    "question/mcq-3b707bc106b0c87645cc3409/option/1@be24d16ebb7aaf54ba96feed19c90486accb79cba68dec55d45eb7dfcef30839": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1178",
+      "firstSix": "Once the patient feels comfortable exercising",
+      "sha256": "ebd50c1abf197117d5c67731a91eae5d2d1538d3004d514204104a5940419eaf"
+    },
+    "question/mcq-3b707bc106b0c87645cc3409/option/2@09927c38ae308a73543dbd9ee881ab3bf3381fc1b0d4c123f3a8036803fc08cd": {
+      "source": "guidelines/ESC-2021-heart-failure-guideline-McDonagh-fulltext.pdf",
+      "locator": "PDF p. 38",
+      "firstSix": "Recommendations for exercise rehabilitation in patients",
+      "sha256": "b5126d8a9bda51e751fcfd9469edb08d80647d7d73b5e08cb0bd30cfa0eb6d20"
+    },
+    "question/mcq-3b707bc106b0c87645cc3409/option/3@88e130edec6e50e931c55dbc7cd1346e083a041824dc4aa4ef3ede989a49dd25": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1178",
+      "firstSix": "A typical session should include some",
+      "sha256": "7bab9a56c9d28f53e98fd24021c98e55728d6ff285e8f68ae337dd3b24266c68"
+    },
+    "question/mcq-3b707bc106b0c87645cc3409/trap@7ffbf44706e933162363cf7579322a9027a43e59d7b2cf4c0207ac3378b25409": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1178",
+      "firstSix": "These findings while encouraging should be",
+      "sha256": "2e17801f02149bd63680b00a9481b2c8d4ecdddf84676a14b8f427ad7479e80b"
+    },
     "question/mcq-3b89292b0c725e41fb873a46/opening@15ec72f48c95f68439292c0194c6265777fc0e7eeb2b872b20e6201e3cf0c76c": {
       "source": "guidelines/PMC11351064-CANMAT-depression-fulltext.html",
       "locator": "section: Electroconvulsive Therapy",
@@ -90911,6 +91007,54 @@
       "locator": "PDF p. 72",
       "firstSix": "The use of prisms may be",
       "sha256": "c447f4860e57c68e22e81b2ad762538124e632633d93c36c6912692c9977dd00"
+    },
+    "question/mcq-3c86ef89ef6a414026d4e589/opening@518792712f0fab5e41d933ba88996bf8476ec14a1d2ea243fc40fdbd29e652f6": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1179",
+      "firstSix": "Patients should be advised that they",
+      "sha256": "84449d94762c4e8470ef536fc74be9049a0492aea5a7aa337fc48c6e37019080"
+    },
+    "question/mcq-3c86ef89ef6a414026d4e589/opening@5b910fbb5066540bc5b065daa28eb122e8fc8d1242835dcdd16849d058907c3b": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1179",
+      "firstSix": "It is important to monitor heart",
+      "sha256": "6fba25fb753fdc7d30639dfa9e62bafa912a5fb0a3c4bb713a7d7c872b0cfd01"
+    },
+    "question/mcq-3c86ef89ef6a414026d4e589/option/0@119d98a1d2c0aad29699bbd9e3d6d24c93864e498da84b4eb62c07c36125f3f6": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1179",
+      "firstSix": "However if severe adverse effects occur",
+      "sha256": "b6d4d36b2ff2ef5261617ba2f9f1faa71747581c43ef8bbd8ac474144b9f95ad"
+    },
+    "question/mcq-3c86ef89ef6a414026d4e589/option/1@3fd56519564e0bcceb154868c9dfb9ab1708e0b1434fbd9778378d8d3ec94923": {
+      "source": "guidelines/AHA-ACC-HFSA-2022-heart-failure-guideline-Heidenreich-fulltext.pdf",
+      "locator": "PDF p. 37",
+      "firstSix": "Three beta blockers have been shown",
+      "sha256": "e7cb69313c900ec16a421a60171481af962cd34657689b71690674e2533629e4"
+    },
+    "question/mcq-3c86ef89ef6a414026d4e589/option/2@0b36219a5b301c7a3a8c75951f6e8e4c77750e6848e7d9b53960ce9d6076ab3f": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1179",
+      "firstSix": "Patients should be advised that they",
+      "sha256": "84449d94762c4e8470ef536fc74be9049a0492aea5a7aa337fc48c6e37019080"
+    },
+    "question/mcq-3c86ef89ef6a414026d4e589/option/2@2251101f4efa11393f51ac2bbe562bb7a9e684901ecdfc587ab51b683c04e317": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1179",
+      "firstSix": "Starting dosages are carvedilol 3.125 to",
+      "sha256": "0a5b297aa1492c5a04551fe168962e289c1d1115abd4fac1bc924fc8a5cc84b1"
+    },
+    "question/mcq-3c86ef89ef6a414026d4e589/option/3@177fc4655d340c6fc2d76a8a15c30749987af0cb7e5d6675102043b0b6973537": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1182",
+      "firstSix": "Diuretics Diuretics are the most effective",
+      "sha256": "098025cc872e8c9eafbad382708bbd4a18ccbefc529f7db222a2e786a1817fbf"
+    },
+    "question/mcq-3c86ef89ef6a414026d4e589/trap@55579559cb8ec50938466585bf5c340011a81c4e8ad98a89afc5fbd760038d68": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1179",
+      "firstSix": "Patients should be advised that they",
+      "sha256": "84449d94762c4e8470ef536fc74be9049a0492aea5a7aa337fc48c6e37019080"
     },
     "question/mcq-3cf6e8993b9b9e495628b007/opening@3effd6a49674a57921f00c5bc8c7dddb44bd263a990e729ea83d85a60dc88411": {
       "source": "guidelines/PMC12098356-ESO-EANS-2025-intracerebral-haemorrhage-guideline.html",
@@ -91284,6 +91428,90 @@
       "firstSix": "CONTRAINDICATIONS Monoamine Oxidase Inhibitors MAOIs The",
       "sha256": "010621f43ae4eecd1980e1372a24b24df40afccf0d3f8687dd73d581cffe8986"
     },
+    "question/mcq-41c089161cde914a7ce2055f/opening@d79914510381331406aa9612c7c68cd3efea8775bcf168660d0de89824cb073d": {
+      "source": "guidelines/ESC-2021-heart-failure-guideline-McDonagh-fulltext.pdf",
+      "locator": "PDF p. 89",
+      "firstSix": "Diagnosis and treatment of cardiac amyloidosis",
+      "sha256": "f1e719a3a4f6e402997f9d4d7814c8a41102246fc7c5af2fd2c7b997f7aa0f00"
+    },
+    "question/mcq-41c089161cde914a7ce2055f/opening@e0ace78c964b9e0a06484bf1da281835fb0dc668d94399fe70810c2a578b7485": {
+      "source": "guidelines/AHA-ACC-HFSA-2022-heart-failure-guideline-Heidenreich-fulltext.pdf",
+      "locator": "PDF p. 58",
+      "firstSix": "99mTc-PYP scans may be positive even",
+      "sha256": "efaba3de30585289ea755c4c01eb59e0a8058a6bb145f33dff383ea64862eb09"
+    },
+    "question/mcq-41c089161cde914a7ce2055f/option/0@4214a03255f61d50ad074789bf696534196e9682df8ff6048f4db06d92f05c9e": {
+      "source": "guidelines/ESC-2021-heart-failure-guideline-McDonagh-fulltext.pdf",
+      "locator": "PDF p. 89",
+      "firstSix": "bGenerally requires endomyocardial biopsy for a",
+      "sha256": "9b8fa53616811693d8dd3f04807767900535774126e3f56aa03b63f39d0e4f9c"
+    },
+    "question/mcq-41c089161cde914a7ce2055f/option/1@edf5c0e24ce245a447cf15ee76cb7a6ed2ae660b6a64f33864b3616efceaf5cf": {
+      "source": "guidelines/AHA-ACC-HFSA-2022-heart-failure-guideline-Heidenreich-fulltext.pdf",
+      "locator": "PDF p. 58",
+      "firstSix": "In patients for whom a diagnosis",
+      "sha256": "4f94d0d8f4d8886e0f0ea802d38293f17aea0519de24ca56191ba4ce2a068fa2"
+    },
+    "question/mcq-41c089161cde914a7ce2055f/option/2@8a1cb7d0be6ce11a91ff3e7d7a1e26447aa11a3becb4f4ce552d3c48a612441e": {
+      "source": "guidelines/AHA-ACC-HFSA-2022-heart-failure-guideline-Heidenreich-fulltext.pdf",
+      "locator": "PDF p. 58",
+      "firstSix": "In the absence of a light-chain",
+      "sha256": "b26ce5833658ead92a4382365f807587d66659552edbea74480cb34a290613ac"
+    },
+    "question/mcq-41c089161cde914a7ce2055f/option/3@17f5395de4999b663e5edc8a7cdb947d524842a2dee7f0ce0dd79c03d2e0f924": {
+      "source": "guidelines/ESC-2021-heart-failure-guideline-McDonagh-fulltext.pdf",
+      "locator": "PDF p. 89",
+      "firstSix": "Diagnosis and treatment of cardiac amyloidosis",
+      "sha256": "f1e719a3a4f6e402997f9d4d7814c8a41102246fc7c5af2fd2c7b997f7aa0f00"
+    },
+    "question/mcq-41c089161cde914a7ce2055f/trap@d55b70ba41ce7612d8bbaa42002c88d705faaa2fd17c8e18045b3f6534e82f1f": {
+      "source": "guidelines/AHA-ACC-HFSA-2022-heart-failure-guideline-Heidenreich-fulltext.pdf",
+      "locator": "PDF p. 58",
+      "firstSix": "99mTc-PYP scans may be positive even",
+      "sha256": "efaba3de30585289ea755c4c01eb59e0a8058a6bb145f33dff383ea64862eb09"
+    },
+    "question/mcq-425a06381c115aca13c7457b/opening@20344ebde7472da40783ebeec359d724df6c7faeb48e1b01babaffe967d69b5d": {
+      "source": "guidelines/ADA-2026-S10-cardiovascular-risk.pdf",
+      "locator": "PDF p. 16",
+      "firstSix": "A 10.44h In individuals with diabetes",
+      "sha256": "ed5a41ffb8a69708fee7c1753e1fa7a56c8a57639a7898db6f8fdcd06deb10a3"
+    },
+    "question/mcq-425a06381c115aca13c7457b/opening@dc82c0c22560f7cd92a6612b220563d6adad0aadb8ee66ac491a72f0f637bfb1": {
+      "source": "guidelines/ADA-2026-S10-cardiovascular-risk.pdf",
+      "locator": "PDF p. 16",
+      "firstSix": "A A nonsteroidal MRA should not",
+      "sha256": "baadd8cd668b0b64b91f6156e0898025d2af550370ee6b851249e49b45d8d712"
+    },
+    "question/mcq-425a06381c115aca13c7457b/option/0@c0721fc5fb32e7b9557477e88b4b651b06449481c98073b8a253f8bbc7a45076": {
+      "source": "guidelines/KDIGO-2024-CKD-guideline.pdf",
+      "locator": "PDF p. 45",
+      "firstSix": "Practice Point 3.8.3 To mitigate risk",
+      "sha256": "0dce5975c6e1f4a142fac43f71eb83dadbb07ff4c021ad25931312a2be902760"
+    },
+    "question/mcq-425a06381c115aca13c7457b/option/1@88b1c5ef7d6852a0b011e97c0ff714d20e3c1cd69b8b4b9a363b9ae35beb86e2": {
+      "source": "guidelines/ADA-2026-S10-cardiovascular-risk.pdf",
+      "locator": "PDF p. 21",
+      "firstSix": "In people with type 2 diabetes",
+      "sha256": "eecf900302d5c88957a1b61e3b097c613c00dfaa6a6736bc37a5a1b4ac99fb86"
+    },
+    "question/mcq-425a06381c115aca13c7457b/option/2@9191aa2802adb45a16d1a9c899a222c7ea19bf0a1a67451a3b7986d1ef49fc37": {
+      "source": "guidelines/ADA-2026-S10-cardiovascular-risk.pdf",
+      "locator": "PDF p. 16",
+      "firstSix": "A A nonsteroidal MRA should not",
+      "sha256": "baadd8cd668b0b64b91f6156e0898025d2af550370ee6b851249e49b45d8d712"
+    },
+    "question/mcq-425a06381c115aca13c7457b/option/3@39fa81cfcc0b0df9369ba7604ed81877c3473ceb1cbf1c7fb0715a7617750d84": {
+      "source": "guidelines/KDIGO-2024-CKD-guideline.pdf",
+      "locator": "PDF p. 45",
+      "firstSix": "Practice Point 3.8.2 A nonsteroidal MRA",
+      "sha256": "41c3460a0ec42bdf9f12b6b2b46f66e1e4f1050152e9eae0be68a18f8ea2206e"
+    },
+    "question/mcq-425a06381c115aca13c7457b/trap@017c5bc4626f8332d844fef702a93cb786e66e770fa8673675fae13640bdbc9a": {
+      "source": "guidelines/KDIGO-2024-CKD-guideline.pdf",
+      "locator": "PDF p. 45",
+      "firstSix": "Practice Point 3.8.3 To mitigate risk",
+      "sha256": "0dce5975c6e1f4a142fac43f71eb83dadbb07ff4c021ad25931312a2be902760"
+    },
     "question/mcq-4293bc4cf7ea2b3fc5d2e92f/opening@3b554d67604f38bbfbbe343e80072b94dc77bb69459cc288eeb9b7ee681d29fb": {
       "source": "guidelines/eScholarship-1zd719dv-Postuma-2015-MDS-PD-clinical-diagnostic-criteria-fulltext.pdf",
       "locator": "PDF p. 5",
@@ -91656,6 +91884,186 @@
       "firstSix": "Stop ECT treatment for a person",
       "sha256": "00aba6d3de893c35f272c040cbdfae51d2dac7a58a6db1e4b108bcf35b061c7d"
     },
+    "question/mcq-44e34384ad2fffde28fcdbb9/opening@1e3901661422b529f25f6c2c71bdf67c16aea0e30dae6313fcde556dd3132a93": {
+      "source": "guidelines/AHA-ACC-HFSA-2022-heart-failure-guideline-Heidenreich-fulltext.pdf",
+      "locator": "PDF p. 36",
+      "firstSix": "Although ARB are alternatives for patients",
+      "sha256": "6e342b7f39c4229fbfbeec8f65a2e1f6b4eb75c4b8857243a2e6d87d75d34e68"
+    },
+    "question/mcq-44e34384ad2fffde28fcdbb9/opening@2ce89e088f8e100f1e529b0a14b78a4bfb00042303018b318a28b0a932a51fe0": {
+      "source": "guidelines/AHA-ACC-HFSA-2022-heart-failure-guideline-Heidenreich-fulltext.pdf",
+      "locator": "PDF p. 34",
+      "firstSix": "ARNi should not be administered to",
+      "sha256": "ee0a34f9d1eeba188f4643448a2095b4d8eb7f314b56c90e1b6b9813e19c1d95"
+    },
+    "question/mcq-44e34384ad2fffde28fcdbb9/option/0@e0363b630b304d6abfd8c4442e5266e04ad3ca7410c66895d1bc449540f7a3fd": {
+      "source": "guidelines/AHA-ACC-HFSA-2022-heart-failure-guideline-Heidenreich-fulltext.pdf",
+      "locator": "PDF p. 34",
+      "firstSix": "ARNi should not be administered to",
+      "sha256": "ee0a34f9d1eeba188f4643448a2095b4d8eb7f314b56c90e1b6b9813e19c1d95"
+    },
+    "question/mcq-44e34384ad2fffde28fcdbb9/option/1@f23a42c9541b594bd96713207c65cc07175d181b6a936f56c40b2ca4f6f469fd": {
+      "source": "guidelines/AHA-ACC-HFSA-2022-heart-failure-guideline-Heidenreich-fulltext.pdf",
+      "locator": "PDF p. 34",
+      "firstSix": "ACEi should not be administered to",
+      "sha256": "4e4e5aea190cfbda8570b2e5798077ff5a682a514438ef083861602ae6670fc9"
+    },
+    "question/mcq-44e34384ad2fffde28fcdbb9/option/2@32c13798288221d22edfbcd31138aca1c3a8eefdec6a9f71f1fd4932769c0b09": {
+      "source": "guidelines/AHA-ACC-HFSA-2022-heart-failure-guideline-Heidenreich-fulltext.pdf",
+      "locator": "PDF p. 39",
+      "firstSix": "In patients with current or previous",
+      "sha256": "9beb49c616a7ddc87e6610bfe605c976cd27dbe91f0e4c1e3097878c9dbb6663"
+    },
+    "question/mcq-44e34384ad2fffde28fcdbb9/option/3@a511b81ca45e68b37aa7079e9660d62569b42042aec6b4b7937195ea2a4d8c9d": {
+      "source": "guidelines/AHA-ACC-HFSA-2022-heart-failure-guideline-Heidenreich-fulltext.pdf",
+      "locator": "PDF p. 36",
+      "firstSix": "Although ARB are alternatives for patients",
+      "sha256": "6e342b7f39c4229fbfbeec8f65a2e1f6b4eb75c4b8857243a2e6d87d75d34e68"
+    },
+    "question/mcq-44e34384ad2fffde28fcdbb9/option/3@b0884208f18425cb24610e1f147cab142d500b2632fefc4d0b974742dec75382": {
+      "source": "guidelines/AHA-ACC-HFSA-2022-heart-failure-guideline-Heidenreich-fulltext.pdf",
+      "locator": "PDF p. 34",
+      "firstSix": "In patients with previous or current",
+      "sha256": "ef508bce6be6ad15d11c36d88927ac5b37cdd7f74db8329f6305c5cd107c0cb1"
+    },
+    "question/mcq-44e34384ad2fffde28fcdbb9/trap@802b7a4792aa030d5a5320fbeebfdbe5cd82bd7866e08f3cb45dfca240bacb38": {
+      "source": "guidelines/AHA-ACC-HFSA-2022-heart-failure-guideline-Heidenreich-fulltext.pdf",
+      "locator": "PDF p. 34",
+      "firstSix": "ARNi should not be administered to",
+      "sha256": "ee0a34f9d1eeba188f4643448a2095b4d8eb7f314b56c90e1b6b9813e19c1d95"
+    },
+    "question/mcq-450e96358cf19520498e3e31/opening@345153b22d807a7b46f4400e3e5973692f215138859b280165c6e02183391d39": {
+      "source": "guidelines/ESC-2021-heart-failure-guideline-McDonagh-fulltext.pdf",
+      "locator": "PDF p. 47",
+      "firstSix": "cRule-in values for the diagnosis of",
+      "sha256": "9d6bc5f2b5fc58ee78444b1a6db6d90e720889a03408d73c8210dfd8e5a61fb2"
+    },
+    "question/mcq-450e96358cf19520498e3e31/opening@5ba9451cbfd0fccf6f1864213bc8b8bd56042a7ec792212bd0b9635081049f66": {
+      "source": "guidelines/ESC-2021-heart-failure-guideline-McDonagh-fulltext.pdf",
+      "locator": "PDF p. 47",
+      "firstSix": "Cut-offs for acute HF are BNP",
+      "sha256": "b5c6f0ed9e23c073ff9e69cb2562340a1115f478a574124b0301b655b0b15638"
+    },
+    "question/mcq-450e96358cf19520498e3e31/option/0@17d741a0b3fc3fb8d2d989f01b00a497bb917973a48230cd701b845280773052": {
+      "source": "guidelines/ESC-2021-heart-failure-guideline-McDonagh-fulltext.pdf",
+      "locator": "PDF p. 47",
+      "firstSix": "cRule-in values for the diagnosis of",
+      "sha256": "9d6bc5f2b5fc58ee78444b1a6db6d90e720889a03408d73c8210dfd8e5a61fb2"
+    },
+    "question/mcq-450e96358cf19520498e3e31/option/1@27499d906a60badd59796a07360398fd5a552b3bf98b042702c96ff0036a1b85": {
+      "source": "guidelines/ESC-2021-heart-failure-guideline-McDonagh-fulltext.pdf",
+      "locator": "PDF p. 47",
+      "firstSix": "Cut-offs for acute HF are BNP",
+      "sha256": "b5c6f0ed9e23c073ff9e69cb2562340a1115f478a574124b0301b655b0b15638"
+    },
+    "question/mcq-450e96358cf19520498e3e31/option/2@f301fcffc067ff655d111cef0655d4c2a8203e75df438dc36706464eec8f0b2a": {
+      "source": "guidelines/ESC-2021-heart-failure-guideline-McDonagh-fulltext.pdf",
+      "locator": "PDF p. 47",
+      "firstSix": "Higher levels can be found in",
+      "sha256": "9bff5dda1f22bf051daf2152512c88c4c80f7986d5ad72ab1bcacf33fca4b405"
+    },
+    "question/mcq-450e96358cf19520498e3e31/option/3@82471ae3e28244c377300d875ec416986b6c3bf4bc3e4bfb8026d4e8853cb60a": {
+      "source": "guidelines/ESC-2021-heart-failure-guideline-McDonagh-fulltext.pdf",
+      "locator": "PDF p. 47",
+      "firstSix": "In addition to clinical signs and",
+      "sha256": "e5cabbab02b94e279f277787ff68878c6453592fca737b7b83492c61d546aa80"
+    },
+    "question/mcq-450e96358cf19520498e3e31/option/3@d8280fcdf49b67b6cf44262db2fffaba64a3a78a1fe18e52f972da6e1a09a9b3": {
+      "source": "guidelines/ESC-2021-heart-failure-guideline-McDonagh-fulltext.pdf",
+      "locator": "PDF p. 47",
+      "firstSix": "Higher levels can be found in",
+      "sha256": "9bff5dda1f22bf051daf2152512c88c4c80f7986d5ad72ab1bcacf33fca4b405"
+    },
+    "question/mcq-450e96358cf19520498e3e31/trap@4e8c4cf2f5770f49cfb2c5e3282e8e5b8d13c2c8c8238974ee89f06bc71947df": {
+      "source": "guidelines/ESC-2021-heart-failure-guideline-McDonagh-fulltext.pdf",
+      "locator": "PDF p. 47",
+      "firstSix": "cRule-in values for the diagnosis of",
+      "sha256": "9d6bc5f2b5fc58ee78444b1a6db6d90e720889a03408d73c8210dfd8e5a61fb2"
+    },
+    "question/mcq-45e3a5e9829e912ef856d828/opening@5e03d09a89988410d29614cb42fc182d997dbe01271892db8be2b22e455d0d5d": {
+      "source": "guidelines/KDIGO-2024-CKD-guideline.pdf",
+      "locator": "PDF p. 44",
+      "firstSix": "Practice Point 3.7.2 It is reasonable",
+      "sha256": "55a2780665510fe9e60faa1ca2ea1c89de2eae8676a56b113175716db86996c8"
+    },
+    "question/mcq-45e3a5e9829e912ef856d828/opening@d72c37e12d04607659128544e10f40a7a4f60c0d6db2ea8e302213aeff75b2a3": {
+      "source": "guidelines/AHA-ACC-HFSA-2022-heart-failure-guideline-Heidenreich-fulltext.pdf",
+      "locator": "PDF p. 39",
+      "firstSix": "As the use of SGLT2i is",
+      "sha256": "20f6bdfaff0158f9a5ec8930d7ac77ab07316964fbcafc723a93ea1934819934"
+    },
+    "question/mcq-45e3a5e9829e912ef856d828/option/0@fcefd5e5d9a177107802a55c8501a63affd17d1764f86d328f61587bf6194ee9": {
+      "source": "guidelines/AHA-ACC-HFSA-2022-heart-failure-guideline-Heidenreich-fulltext.pdf",
+      "locator": "PDF p. 39",
+      "firstSix": "As the use of SGLT2i is",
+      "sha256": "20f6bdfaff0158f9a5ec8930d7ac77ab07316964fbcafc723a93ea1934819934"
+    },
+    "question/mcq-45e3a5e9829e912ef856d828/option/1@6ee5be24a210edb3104a14eb590784f902f8a1056068c83f44ccb906a9040653": {
+      "source": "guidelines/KDIGO-2024-CKD-guideline.pdf",
+      "locator": "PDF p. 44",
+      "firstSix": "Practice Point 3.7.2 It is reasonable",
+      "sha256": "55a2780665510fe9e60faa1ca2ea1c89de2eae8676a56b113175716db86996c8"
+    },
+    "question/mcq-45e3a5e9829e912ef856d828/option/2@1eaab3f492d3b58cd4a046239a20e02feebbfc6fff82baea8b1e1bc72f5d7f04": {
+      "source": "guidelines/KDIGO-2024-CKD-guideline.pdf",
+      "locator": "PDF p. 44",
+      "firstSix": "Practice Point 3.7.2 It is reasonable",
+      "sha256": "55a2780665510fe9e60faa1ca2ea1c89de2eae8676a56b113175716db86996c8"
+    },
+    "question/mcq-45e3a5e9829e912ef856d828/option/3@a90061ac762bb591a625175f8a82de0e9c4196800c8c41531017f0970b05e4a1": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1181",
+      "firstSix": "The efficacy of SGLT-2 inhibitors appears",
+      "sha256": "92ce0892e064dbc0021f1b17a89209e15041f5a19fef1c0ca2bd7bd78d9ab822"
+    },
+    "question/mcq-45e3a5e9829e912ef856d828/trap@554707e364f3b81363271c9c02a5d60dd47c91ebf0c21f7ddfd835165a59ad49": {
+      "source": "guidelines/AHA-ACC-HFSA-2022-heart-failure-guideline-Heidenreich-fulltext.pdf",
+      "locator": "PDF p. 39",
+      "firstSix": "As the use of SGLT2i is",
+      "sha256": "20f6bdfaff0158f9a5ec8930d7ac77ab07316964fbcafc723a93ea1934819934"
+    },
+    "question/mcq-46b10ce537ab16f13fffd0bd/opening@1321fbadd5aa3658f838ca43b6087b50ac03b54dc7b86c4a9527e38b4cb721ed": {
+      "source": "guidelines/ESC-2021-heart-failure-guideline-McDonagh-fulltext.pdf",
+      "locator": "PDF p. 70",
+      "firstSix": "In patients with HF iron deficiency",
+      "sha256": "31690cb777efc9a832295a5c09459a07acdc0d2c2017d29ae446ce612d998bac"
+    },
+    "question/mcq-46b10ce537ab16f13fffd0bd/opening@3481b40816b07a4e32e428105394d296818edde87bb2b00f5e4e6a3b7f77fdf1": {
+      "source": "guidelines/ESC-2023-heart-failure-focused-update-fulltext.pdf",
+      "locator": "PDF p. 11",
+      "firstSix": "Recommendation Table 5 Recommendations for the",
+      "sha256": "2406d93cb4480fd36e74b3edbe8b2f81a16a242ac7abfbfa96846ef6d8a78916"
+    },
+    "question/mcq-46b10ce537ab16f13fffd0bd/option/0@2f5015a0b7c6aa60c5e2affc32ca642a42e73e4174e870afbb126dba2d192a4d": {
+      "source": "guidelines/AHA-ACC-HFSA-2022-heart-failure-guideline-Heidenreich-fulltext.pdf",
+      "locator": "PDF p. 77",
+      "firstSix": "These findings were confirmed in 2",
+      "sha256": "5b1bf8b8cc36d6f6facd450f3e5f5f89dc0b08bb0353d801fa85f60895e9342a"
+    },
+    "question/mcq-46b10ce537ab16f13fffd0bd/option/1@3acc9606af8aea779f7cce5b9dffcc8259adb3c7f11758343e539714b695b21c": {
+      "source": "guidelines/ESC-2021-heart-failure-guideline-McDonagh-fulltext.pdf",
+      "locator": "PDF p. 70",
+      "firstSix": "Iron deficiency which can be present",
+      "sha256": "7bb563a7250fd992186252ff2b1fc43a244f749d4687e3336c5bf60928b17888"
+    },
+    "question/mcq-46b10ce537ab16f13fffd0bd/option/2@b634b1651e5984334726c33793cac36d75f985fe6a95f3b23e55bbf0375125ff": {
+      "source": "guidelines/ESC-2023-heart-failure-focused-update-fulltext.pdf",
+      "locator": "PDF p. 11",
+      "firstSix": "Recommendation Table 5 Recommendations for the",
+      "sha256": "2406d93cb4480fd36e74b3edbe8b2f81a16a242ac7abfbfa96846ef6d8a78916"
+    },
+    "question/mcq-46b10ce537ab16f13fffd0bd/option/3@305ed1ec10b205af90428c355a7ff9bb0fee94a1f50f7ba042d59270b4cb312c": {
+      "source": "guidelines/ESC-2021-heart-failure-guideline-McDonagh-fulltext.pdf",
+      "locator": "PDF p. 70",
+      "firstSix": "In patients with HF iron deficiency",
+      "sha256": "31690cb777efc9a832295a5c09459a07acdc0d2c2017d29ae446ce612d998bac"
+    },
+    "question/mcq-46b10ce537ab16f13fffd0bd/trap@0ca4696dd66407af8c227a3c841d22c5d254daf6106ee6227cde435362ae7820": {
+      "source": "guidelines/AHA-ACC-HFSA-2022-heart-failure-guideline-Heidenreich-fulltext.pdf",
+      "locator": "PDF p. 77",
+      "firstSix": "These findings were confirmed in 2",
+      "sha256": "5b1bf8b8cc36d6f6facd450f3e5f5f89dc0b08bb0353d801fa85f60895e9342a"
+    },
     "question/mcq-4836517560af31775ad04d18/opening@306985f51187244ce3ac9af053bef38686d81268c0015cd8a70066779b5fa58a": {
       "source": "guidelines/PMC11403384-WHS-pressure-ulcer-guidelines-2023-update-fulltext.xml",
       "locator": "section: WOUND BED PREPARATION",
@@ -91709,6 +92117,54 @@
       "locator": "p. 696",
       "firstSix": "For this reason stable eschar on",
       "sha256": "aeb534fc05d8c4df0c3b08f252c34b321861cfc97fa7127a3027b2f370ab0eee"
+    },
+    "question/mcq-4857b85b76b5273792d9ff6b/opening@39bbc060e7c224f4af3bdb42e970f856738a1bd78d348c5aee65cdbede42a567": {
+      "source": "guidelines/ESC-2021-heart-failure-guideline-McDonagh-fulltext.pdf",
+      "locator": "PDF p. 28",
+      "firstSix": "Furthermore ICD implantation is recommended only",
+      "sha256": "d064460b690249cdb10dc3b5205bd6e6d54a1d6485e95d357191d164da2b6fc3"
+    },
+    "question/mcq-4857b85b76b5273792d9ff6b/opening@e0eea186f9e422eef3c67a4fc3d6aba337009e70e2eb925c68d9d641e74c12c5": {
+      "source": "guidelines/AHA-ACC-HFSA-2022-heart-failure-guideline-Heidenreich-fulltext.pdf",
+      "locator": "PDF p. 47",
+      "firstSix": "In patients with nonischemic DCM or",
+      "sha256": "8b099761540cbb2680ee99f1bd2fbacd7574f3af37450ea5a27e437c8e048288"
+    },
+    "question/mcq-4857b85b76b5273792d9ff6b/option/0@ae5c941e80b8f1e496ff548ba90c77da70b81a68bb22949b503dded7204ef890": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1184",
+      "firstSix": "ICDs reduce mortality from sudden cardiac",
+      "sha256": "e624ffbd90bd1c39d88ebae0551f80f8f6d332c29af610f839af60a53abb394d"
+    },
+    "question/mcq-4857b85b76b5273792d9ff6b/option/1@8e19dfe5200ada94da3dfcc5a0aeaf24f6fd6126adc32cf844f1d905e99fd154": {
+      "source": "guidelines/ESC-2021-heart-failure-guideline-McDonagh-fulltext.pdf",
+      "locator": "PDF p. 28",
+      "firstSix": "Accordingly an ICD for primary prevention",
+      "sha256": "245ccaf70a761f66ed74d57fd81fa13c3af41195222b628bdec49c714e7b6f10"
+    },
+    "question/mcq-4857b85b76b5273792d9ff6b/option/1@c66e89677fd5e50468b009acdfc2921acbc2a764334798a13baeb94996b0d837": {
+      "source": "guidelines/ESC-2021-heart-failure-guideline-McDonagh-fulltext.pdf",
+      "locator": "PDF p. 28",
+      "firstSix": "Furthermore ICD implantation is recommended only",
+      "sha256": "d064460b690249cdb10dc3b5205bd6e6d54a1d6485e95d357191d164da2b6fc3"
+    },
+    "question/mcq-4857b85b76b5273792d9ff6b/option/2@d9d32852e2d5a5b98c8310250c5d04177941dd8a307866e765fca606ae32c740": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1184",
+      "firstSix": "CRT is indicated in patients with",
+      "sha256": "a46a4b114905011ebb09a69706810584b08dc50035a94fea2d89f24f6192f7e3"
+    },
+    "question/mcq-4857b85b76b5273792d9ff6b/option/3@7544c618c66d97bb9dfad56c3d34be593a03d1b008b2462999da7ac01ca42cb6": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1184",
+      "firstSix": "Thus the benefit-to-risk relationship is modified",
+      "sha256": "cb4ab4ea594be7e9ff0e8ec99f5831041bab60f6f5efdadd7c74cfa2ec8df2fe"
+    },
+    "question/mcq-4857b85b76b5273792d9ff6b/trap@7f6d983e9411a2e11a35fe791316c514ff12332b0463f2e54dbc9101caa891b8": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1184",
+      "firstSix": "ICDs reduce mortality from sudden cardiac",
+      "sha256": "e624ffbd90bd1c39d88ebae0551f80f8f6d332c29af610f839af60a53abb394d"
     },
     "question/mcq-4892f6efb4ed6af0a6b2d356/opening@c6e0f0f1a386857e2b5de5093365910e7fb23856dfa801a43c9834b6bdd91b0e": {
       "source": "articles/5_Dementia-prevention-treatment_JAMA-IM-2024_eScholarship.pdf",
@@ -91829,6 +92285,48 @@
       "locator": "PDF p. 16",
       "firstSix": "Head Tilt left or right Head",
       "sha256": "45d42d56e9c0849c00037081b3e648879078796164493a4abd50e4bec5d542ca"
+    },
+    "question/mcq-4ab74ae195b78587347b46ba/opening@1840b779882e0e828444483d8243d3c0b668d5dc516e4092cbe3e2222e4f019f": {
+      "source": "guidelines/ESC-2021-heart-failure-guideline-McDonagh-fulltext.pdf",
+      "locator": "PDF p. 38",
+      "firstSix": "9.5.2 Monitoring with biomarkers Trials investigating",
+      "sha256": "eec0db28cb45889deece2ebcae2241340cba38b20b6a3a4ae7130053e1e12905"
+    },
+    "question/mcq-4ab74ae195b78587347b46ba/opening@e2d8163b36e210baafcc4e28ba2927d98123908893541cf4a3cc86b93056db84": {
+      "source": "guidelines/AHA-ACC-HFSA-2022-heart-failure-guideline-Heidenreich-fulltext.pdf",
+      "locator": "PDF p. 17",
+      "firstSix": "Predischarge BNP and NT-proBNP levels are",
+      "sha256": "e791d488d4af52a90ac06f54c1d1988abaa111b4e995fe9c72340e7056b64812"
+    },
+    "question/mcq-4ab74ae195b78587347b46ba/option/0@6f6daaecf29965e5f33402f25b51a3be8a402212be8a4628ba0e37b6c5f11db3": {
+      "source": "guidelines/AHA-ACC-HFSA-2022-heart-failure-guideline-Heidenreich-fulltext.pdf",
+      "locator": "PDF p. 17",
+      "firstSix": "Although a reduction in BNP and",
+      "sha256": "ad0ec77e08820c868a55500bc0649bb7944fa2a08e82601057d7e273eedadae1"
+    },
+    "question/mcq-4ab74ae195b78587347b46ba/option/1@faedd0eaa2e475923887c99292415ed2572e7c863c5f37d588416d31edd1f21c": {
+      "source": "guidelines/AHA-ACC-HFSA-2022-heart-failure-guideline-Heidenreich-fulltext.pdf",
+      "locator": "PDF p. 17",
+      "firstSix": "Higher levels of BNP and NT-proBNP",
+      "sha256": "9f231acd28b4b3cc432dec015dd9aa1041538b36c76626ff51bc378ab2564bdd"
+    },
+    "question/mcq-4ab74ae195b78587347b46ba/option/2@a67432d73e7f528bb84449d776b5b3b93019fa1489f1e60c2d0f204d2d39885f": {
+      "source": "guidelines/AHA-ACC-HFSA-2022-heart-failure-guideline-Heidenreich-fulltext.pdf",
+      "locator": "PDF p. 17",
+      "firstSix": "Predischarge BNP and NT-proBNP levels are",
+      "sha256": "e791d488d4af52a90ac06f54c1d1988abaa111b4e995fe9c72340e7056b64812"
+    },
+    "question/mcq-4ab74ae195b78587347b46ba/option/3@cc5ef2025f8006a28ca7f070d7bd8f571e728bc3988919b8778b506ee52d0ef2": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1175",
+      "firstSix": "As noted it is difficult to",
+      "sha256": "0f1c7cf4ffee152f1d105f46f4bc94c953f233f499f1778555a8913ef5c9bf7a"
+    },
+    "question/mcq-4ab74ae195b78587347b46ba/trap@cba43c4393a5b481b7f6c1710754807e74a21c5b7b46c3688aecae85c508cd06": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1174",
+      "firstSix": "BNP levels more than 500 pg/mL",
+      "sha256": "4896bffbc7838840b7f40d342b8c83459fa28237d97e7ae883e248f17bf3434e"
     },
     "question/mcq-4acca828c6c0c0e4ee310c67/opening@a54c36bce7e75a83c0553b0a995422da8db3d57c4b79afb6268196beef2d0a1a": {
       "source": "guidelines/NICE-NG222-2022-depression-in-adults-full-recommendations.html",
@@ -92754,6 +93252,102 @@
       "firstSix": "However the risk of dislocation was",
       "sha256": "f58d0fbba1e51f66f1d80431612dbb7674f552ba8090d6b58ced50b61fed2bf1"
     },
+    "question/mcq-590b9024bfeb4c6e40844855/opening@4ce3fc690eddb187ea310e15bb0b51f9600eb13bb64ef5c19e773433067a1b1f": {
+      "source": "Hazzard 8e",
+      "locator": "p. 587",
+      "firstSix": "Hypervolemic individuals such as those with",
+      "sha256": "a07465e5e014179c76e34545a65834d823ea16836f546b7a122ec8eaff643b8b"
+    },
+    "question/mcq-590b9024bfeb4c6e40844855/opening@f821baf78e00daad6f9405592d1e179424bb3ba5bba7956424933592714dd8d4": {
+      "source": "guidelines/ESC-2021-heart-failure-guideline-McDonagh-fulltext.pdf",
+      "locator": "PDF p. 73",
+      "firstSix": "As the pathogenesis of hyponatraemia in",
+      "sha256": "e88d2ea6b1571e187ad1c0629ac52311424e9341af2517a8d06b1cf08fb38647"
+    },
+    "question/mcq-590b9024bfeb4c6e40844855/option/0@9768bd060249717c6d7b5028591579fe6ee18c52b6239874fdda99aa04a2f87a": {
+      "source": "Hazzard 8e",
+      "locator": "p. 587",
+      "firstSix": "Hypovolemic individuals will respond to 0.9",
+      "sha256": "5d56926e29a79337e3cd8ac5efe09f780e354d429d7ba54e5ffa462a9c641c5e"
+    },
+    "question/mcq-590b9024bfeb4c6e40844855/option/1@1d9eeb60126349274e8b6a6d3b66e9b569c0fa0cf73b7537476694f599d641ac": {
+      "source": "guidelines/ESC-2021-heart-failure-guideline-McDonagh-fulltext.pdf",
+      "locator": "PDF p. 72",
+      "firstSix": "It reflects neurohormonal activation and is",
+      "sha256": "9380c9e16cc4aa633817210b50e72431f76fd08eb898be82aa2514615e856362"
+    },
+    "question/mcq-590b9024bfeb4c6e40844855/option/2@402b4a5a05858e1040c52fc8cdc34380942a83ffaf29659855a0f1067d8981b7": {
+      "source": "Hazzard 8e",
+      "locator": "p. 587",
+      "firstSix": "In all circumstances frequent monitoring of",
+      "sha256": "fe3714856e2a567b65320c1942ac249ea2e669c3cdb1523f23abf45944639c4c"
+    },
+    "question/mcq-590b9024bfeb4c6e40844855/option/2@fad6418008ca2c44d6b31a5251305d6ddf66033ef8c3951c6f5c7a2013ce9157": {
+      "source": "Hazzard 8e",
+      "locator": "p. 587",
+      "firstSix": "Hypervolemic individuals such as those with",
+      "sha256": "a07465e5e014179c76e34545a65834d823ea16836f546b7a122ec8eaff643b8b"
+    },
+    "question/mcq-590b9024bfeb4c6e40844855/option/3@3434bbd0727a18d4e91993cae9c9f974105ba2d3a5c8424f803f11b7eaff65ff": {
+      "source": "Hazzard 8e",
+      "locator": "p. 587",
+      "firstSix": "In contrast individuals who are already",
+      "sha256": "fe635ecaceae98f4611c0aa7c98d632a14550356be1b24f5baf3bc62a0593692"
+    },
+    "question/mcq-590b9024bfeb4c6e40844855/trap@f55f20e9cd7693278f40e3cf62d9fc04f5b61e28f3fee9167e80825ac8024826": {
+      "source": "Hazzard 8e",
+      "locator": "p. 587",
+      "firstSix": "Hypovolemic individuals will respond to 0.9",
+      "sha256": "5d56926e29a79337e3cd8ac5efe09f780e354d429d7ba54e5ffa462a9c641c5e"
+    },
+    "question/mcq-5980997a3a7efa47f060050c/opening@23fd6daea761a000f7cdb01ba28defce50e53c4240e1e137482ee63cac4043b3": {
+      "source": "Hazzard 8e",
+      "locator": "p. 130",
+      "firstSix": "If progress is not proceeding according",
+      "sha256": "f0b3b452a1e587e96e5407653496c0c11f58a9d1968d2693d02048de1f309c48"
+    },
+    "question/mcq-5980997a3a7efa47f060050c/opening@6c667d133c7656ec03acdafa799abd06700328add731ebf38e77b9acdcd52cd6": {
+      "source": "Hazzard 8e",
+      "locator": "p. 130",
+      "firstSix": "Again engaging the patient is important",
+      "sha256": "6975dbc68c7911d82654f6ef3797a59b01ad6ed2000464823d31cba2db0baca1"
+    },
+    "question/mcq-5980997a3a7efa47f060050c/option/0@3566eb8e3ef80da2666ad8a0d5a59644ef720c06a2007c12ec986e4669a51e47": {
+      "source": "Hazzard 8e",
+      "locator": "p. 130",
+      "firstSix": "It needs to be determined who",
+      "sha256": "73e599731c2418bd36d1d1ad495af40d60d8d4717b8a63195f266014e003ccf8"
+    },
+    "question/mcq-5980997a3a7efa47f060050c/option/1@307cf98a3dcbdd23c3ccb3116dacd3a1d77d8ee4190f11a247dff4e59d1c6efc": {
+      "source": "guidelines/ESC-2021-heart-failure-guideline-McDonagh-fulltext.pdf",
+      "locator": "PDF p. 35",
+      "firstSix": "No service model has been shown",
+      "sha256": "f1649287f06af5ed6a0cd00a3c41131e03e5437e5ff3d731c842babd67558bec"
+    },
+    "question/mcq-5980997a3a7efa47f060050c/option/2@52d5a16806c366a7c266a897c69a9578fd188b23dbc8a3a3eb026e003b72b986": {
+      "source": "Hazzard 8e",
+      "locator": "p. 130",
+      "firstSix": "Treatment recommendations and implementation plans may",
+      "sha256": "bfbc74d98ecaa92eb14d72f4e3d49eee3d6fa3dd8d34b9d92a1923444f16aeb5"
+    },
+    "question/mcq-5980997a3a7efa47f060050c/option/2@59076111fe83c4772ee0393004fb23f4479eea59274aee4529b3229e08ed8351": {
+      "source": "Hazzard 8e",
+      "locator": "p. 130",
+      "firstSix": "Again engaging the patient is important",
+      "sha256": "6975dbc68c7911d82654f6ef3797a59b01ad6ed2000464823d31cba2db0baca1"
+    },
+    "question/mcq-5980997a3a7efa47f060050c/option/3@c589dcf7c95786d967dc49776450785b821952700994506097b679730f8b1aaa": {
+      "source": "Hazzard 8e",
+      "locator": "p. 130",
+      "firstSix": "Monitoring To ensure that recommendations are",
+      "sha256": "7f483a3cef22e3fd0bc480e375bf78136a12cd18fc156462878f27dfac267c00"
+    },
+    "question/mcq-5980997a3a7efa47f060050c/trap@816ed04172f87c9b9b9509ba310fa614d3dafcfae71cb2bd935b4fd22950d062": {
+      "source": "Hazzard 8e",
+      "locator": "p. 130",
+      "firstSix": "If progress is not proceeding according",
+      "sha256": "f0b3b452a1e587e96e5407653496c0c11f58a9d1968d2693d02048de1f309c48"
+    },
     "question/mcq-5a78d2ec3fc53b6997831f25/opening@16abd929b107d90caa548d4117ca636e90dc8d246347fe4ad669a8b2e98e1ab0": {
       "source": "guidelines/IPIG-4th-ed-web-Heels-section.html",
       "locator": "section: H1: Good Practice Statement",
@@ -93024,6 +93618,48 @@
       "firstSix": "Scores of 5 to 9 indicate",
       "sha256": "88f24a11dccca4583108df5722065ec2f0b88cc4c862a8a93894478b731075cb"
     },
+    "question/mcq-5d7cf030dac06201c2936090/opening@3ac9bc33e6332783b89da32492af1b81a97c8459103e317ce2dbd7c5148c8be0": {
+      "source": "guidelines/AHA-ACC-HFSA-2022-heart-failure-guideline-Heidenreich-fulltext.pdf",
+      "locator": "PDF p. 27",
+      "firstSix": "Stage B pre HF represents a",
+      "sha256": "2b52f7f2b40e51b1b8783739d6c967cdaeb48153885e3131b011dcf09f4ae418"
+    },
+    "question/mcq-5d7cf030dac06201c2936090/opening@aadb99dc9f9a1d99aabb94bcad4e32e041662105dfae734c938c2c87f59b9259": {
+      "source": "guidelines/AHA-ACC-HFSA-2022-heart-failure-guideline-Heidenreich-fulltext.pdf",
+      "locator": "PDF p. 27",
+      "firstSix": "In patients with LVEF 40 ACEi",
+      "sha256": "97d60f75fb75b9ae6eec92e2b029651e8a8a6a40348c6603dc71eff1fb1d7c2f"
+    },
+    "question/mcq-5d7cf030dac06201c2936090/option/0@298d205cae3abda59854c154dd0db5745c22fc19e66dd91a13e70d2778be7b60": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1181",
+      "firstSix": "Based on the results of these",
+      "sha256": "dc036fb8bc6cce2f8c27c9d14aecb44883be83aee9527e41d0a9df5a24ff48e0"
+    },
+    "question/mcq-5d7cf030dac06201c2936090/option/1@bb86c6ef3f97e254598c15c1e5656216f6de587603bf8e5650591055f091f6d7": {
+      "source": "guidelines/AHA-ACC-HFSA-2022-heart-failure-guideline-Heidenreich-fulltext.pdf",
+      "locator": "PDF p. 27",
+      "firstSix": "In patients with LVEF 40 ACEi",
+      "sha256": "97d60f75fb75b9ae6eec92e2b029651e8a8a6a40348c6603dc71eff1fb1d7c2f"
+    },
+    "question/mcq-5d7cf030dac06201c2936090/option/2@7c552292ec12d785c5d7afb4a1a6c3a001a5b983f183be8a32d0402db71b9829": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1182",
+      "firstSix": "Diuretics Diuretics are the most effective",
+      "sha256": "098025cc872e8c9eafbad382708bbd4a18ccbefc529f7db222a2e786a1817fbf"
+    },
+    "question/mcq-5d7cf030dac06201c2936090/option/3@bff3e9d556474456731a38f46894e9c153509a62f1b4f4c64a8ccbd16dcf993f": {
+      "source": "guidelines/AHA-ACC-HFSA-2022-heart-failure-guideline-Heidenreich-fulltext.pdf",
+      "locator": "PDF p. 45",
+      "firstSix": "For patients with symptomatic NYHA class",
+      "sha256": "9418b19861b055c63f91b892f433e601c8f58f2ce674dce9cc4677d9e48377c9"
+    },
+    "question/mcq-5d7cf030dac06201c2936090/trap@829c2b3c4e4b3114bcab7df0091d820558eb80f8bfbc979dc901e79d1bfbd949": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1181",
+      "firstSix": "Based on the results of these",
+      "sha256": "dc036fb8bc6cce2f8c27c9d14aecb44883be83aee9527e41d0a9df5a24ff48e0"
+    },
     "question/mcq-5d7d63932952dab96628cb99/opening@97878f85a3d0aba88a1803991a092a1de8bf0a2576322e9b6cd6c34ae2c99a57": {
       "source": "guidelines/PMC11561004-PD-motor-guideline-2024-fulltext.xml",
       "locator": "section: How effective are dopaminergic and non-dopaminergic substances compared to placebo for the treatment of freezing of gait in PD?",
@@ -93252,6 +93888,54 @@
       "firstSix": "STAT Guideline 8.7 Alternative routes of",
       "sha256": "1520d5f516536e3cf7f3bcde7635b6f4c7d3f2042c7f589de0cf37ec7293efcd"
     },
+    "question/mcq-60eca205784455cbcd4cafdf/key-note@adc3857ee3684c86491695be6b0b476be93c378384fd18d3be56370b7a2619a9": {
+      "source": "guidelines/AHA-ACC-HFSA-2022-heart-failure-guideline-Heidenreich-fulltext.pdf",
+      "locator": "PDF p. 37",
+      "firstSix": "In patients with HFrEF and NYHA",
+      "sha256": "bdb67be1ed4dec7bceb5687f5163d0eca2e39a3b4ff31d849d36b890be22a378"
+    },
+    "question/mcq-60eca205784455cbcd4cafdf/key-note@bef929fd747dcbce295f7f98e8b8adfbf8c9ff12c8553f933f841ba8bf896b33": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1181",
+      "firstSix": "These agents are contraindicated in patients",
+      "sha256": "194b818f6cd9c6ece1688dd1b9462f626fbd9660c2150b25526b379349f70ca1"
+    },
+    "question/mcq-60eca205784455cbcd4cafdf/opening@bf1da93d3b35e0ef14729e1caa9c4ce6c3ae08aaa58eb626ba808914c2b67f95": {
+      "source": "guidelines/AHA-ACC-HFSA-2022-heart-failure-guideline-Heidenreich-fulltext.pdf",
+      "locator": "PDF p. 37",
+      "firstSix": "In patients with HFrEF and NYHA",
+      "sha256": "bdb67be1ed4dec7bceb5687f5163d0eca2e39a3b4ff31d849d36b890be22a378"
+    },
+    "question/mcq-60eca205784455cbcd4cafdf/option/0@efb56f9696909679235f140def9320f742aa27b0a7622b3c23ab7e1470916f84": {
+      "source": "guidelines/AHA-ACC-HFSA-2022-heart-failure-guideline-Heidenreich-fulltext.pdf",
+      "locator": "PDF p. 38",
+      "firstSix": "Initiation in the ambulatory or hospital",
+      "sha256": "edb2ab2d68d0a656758de9493f92a145ca45c114aabafa55d2e4cc88e6448092"
+    },
+    "question/mcq-60eca205784455cbcd4cafdf/option/1@8e168ac6d732a5cb3391aa0cb5c45f82dcc81fc469bd983c951cd2acb36ada8e": {
+      "source": "guidelines/AHA-ACC-HFSA-2022-heart-failure-guideline-Heidenreich-fulltext.pdf",
+      "locator": "PDF p. 38",
+      "firstSix": "Spironolactone and eplerenone are partially excreted",
+      "sha256": "32bf9bedb308a97ac813adc0306f306e5c5c3e566ff4773dba3ab2b6e1f8bbe6"
+    },
+    "question/mcq-60eca205784455cbcd4cafdf/option/2@584fa8dadb6a9ccf1c8329860378d182fdaa62a5bbb5e11e1bbaa9e9e02d9e24": {
+      "source": "guidelines/AHA-ACC-HFSA-2022-heart-failure-guideline-Heidenreich-fulltext.pdf",
+      "locator": "PDF p. 37",
+      "firstSix": "In patients taking MRA whose serum",
+      "sha256": "4a01b88bbd9fd5635bbfc24a15c7bd911976fb4d7225626cda6a59c289183c07"
+    },
+    "question/mcq-60eca205784455cbcd4cafdf/option/3@51b3e972b30a766da26928b582c94eca4245b3cbe931e0fabe9bdcffcb9d2e7d": {
+      "source": "guidelines/AHA-ACC-HFSA-2022-heart-failure-guideline-Heidenreich-fulltext.pdf",
+      "locator": "PDF p. 37",
+      "firstSix": "In patients with HFrEF and NYHA",
+      "sha256": "bdb67be1ed4dec7bceb5687f5163d0eca2e39a3b4ff31d849d36b890be22a378"
+    },
+    "question/mcq-60eca205784455cbcd4cafdf/trap@61ed874d6f2da601cbe54720c29302efc09cf0220eaac2d85b2b5e217cdfa2bc": {
+      "source": "guidelines/AHA-ACC-HFSA-2022-heart-failure-guideline-Heidenreich-fulltext.pdf",
+      "locator": "PDF p. 38",
+      "firstSix": "Initiation in the ambulatory or hospital",
+      "sha256": "edb2ab2d68d0a656758de9493f92a145ca45c114aabafa55d2e4cc88e6448092"
+    },
     "question/mcq-6112dd6b32f410e6f4b6fedc/opening@27341af3da9528b332bc31ae670d8434893892ad1941a9476aab873ecd66a42d": {
       "source": "guidelines/FDA-label-lithium-carbonate-AmericanHealthPackaging-2026-openFDA.json",
       "locator": "section: dosage_and_administration",
@@ -93377,6 +94061,102 @@
       "locator": "p. 1173",
       "firstSix": "However rales in older individuals may",
       "sha256": "c756c6feb28389a0f91bc9639450540b85197614dcb4f99a186711adf186e1c8"
+    },
+    "question/mcq-61c6e05783f9e7768aaa0094/opening@23f1338b2e28d2ef0a6d3d6ce8ffc01e95a5063a0359be79168979dcc087df00": {
+      "source": "guidelines/AHA-ACC-HFSA-2022-heart-failure-guideline-Heidenreich-fulltext.pdf",
+      "locator": "PDF p. 40",
+      "firstSix": "In patients with chronic HFrEF without",
+      "sha256": "68547c9f80d08264fbad1c7ef1bceec7789f545080431f3c077821ab22798358"
+    },
+    "question/mcq-61c6e05783f9e7768aaa0094/opening@a62b88b16ab0a5c9fd52e892d102731e68535aaaadc3549d9f08264849409338": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1183",
+      "firstSix": "Antithrombotic therapy Patients with left ventricular",
+      "sha256": "0ef1af13f380c97b322b80c0842e6c1f0faec7804d7589fd979f5ee37be64926"
+    },
+    "question/mcq-61c6e05783f9e7768aaa0094/option/0@935a8edf05b0100f12fe8d45bd196adc9160385a06a031f691f6a700ec5b1263": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1184",
+      "firstSix": "Aspirin is justified in patients with",
+      "sha256": "b3f9290ed95cb5aef0e94f1821a741d41177aeb93bc427de112ee7051168c3c3"
+    },
+    "question/mcq-61c6e05783f9e7768aaa0094/option/0@c5ac69342b48d675649afd5ea025d32688dd1a61385bca73c97bc400a91da85b": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1184",
+      "firstSix": "As noted previously additional study is",
+      "sha256": "6709d6df55e5737aa6d3c71f07943867ee5d9557906a1e7d1439ff9c1b49ff07"
+    },
+    "question/mcq-61c6e05783f9e7768aaa0094/option/1@be567434aa79eb3d46e444294fbb231458b55b9aaa627ecf3dc7e6d14dff7d67": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1183",
+      "firstSix": "However in the absence of atrial",
+      "sha256": "0f90b272cea3a586a8d585e1519581a651b3bef5cafc15c06f09faeb65a1c879"
+    },
+    "question/mcq-61c6e05783f9e7768aaa0094/option/2@7a7f7b1c0f5842cb0355507e4b98a7f5e57f8aa48a58a49a9fb4cfe56a5166f3": {
+      "source": "guidelines/AHA-ACC-HFSA-2022-heart-failure-guideline-Heidenreich-fulltext.pdf",
+      "locator": "PDF p. 40",
+      "firstSix": "In patients with chronic HFrEF without",
+      "sha256": "68547c9f80d08264fbad1c7ef1bceec7789f545080431f3c077821ab22798358"
+    },
+    "question/mcq-61c6e05783f9e7768aaa0094/option/3@1d80a4936a91936c0d92cfab0a95737a97d3e841cbbe046f03e58881e993c035": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1184",
+      "firstSix": "In patients with nonvalvular atrial fibrillation",
+      "sha256": "1d14e5a94ff2d1e514f2e2d6291ca9c94c342033c6c17798cc9cff2edd496ab6"
+    },
+    "question/mcq-61c6e05783f9e7768aaa0094/trap@4029d417c445bbf88f4621780890d31bfc08373688a54a978ed10a5bb88ef09d": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1183",
+      "firstSix": "Warfarin was associated with fewer ischemic",
+      "sha256": "204c8bc0f76c60f3a4160bc1297f110d0dd8bd28deede35aead369f3f37e449d"
+    },
+    "question/mcq-62bc82b2199c906f18a389a5/opening@16fdd24044440646314b4b4968da3cd508a14abd84fbbadad5708e94446f8fc0": {
+      "source": "guidelines/AHA-ACC-HFSA-2022-heart-failure-guideline-Heidenreich-fulltext.pdf",
+      "locator": "PDF p. 61",
+      "firstSix": "After patients develop end-organ dysfunction or",
+      "sha256": "a4ed048a17350fd15fbe09a02347897a5ad729d6ed9342d8c3e0ed859490150f"
+    },
+    "question/mcq-62bc82b2199c906f18a389a5/opening@3b32541d4b5bbfa2b66d6bc1e1d13a7a58202a8a57d41a4ca813df9b0bc19354": {
+      "source": "guidelines/AHA-ACC-HFSA-2022-heart-failure-guideline-Heidenreich-fulltext.pdf",
+      "locator": "PDF p. 63",
+      "firstSix": "Intolerance to beta blockers as a",
+      "sha256": "c4d07e4e5325e6c4187ac5a16ab9cf8fdbc0d6379b73694fdbab434625a95cd4"
+    },
+    "question/mcq-62bc82b2199c906f18a389a5/option/0@2d9c9d90ea161050b2eefc1ae976bbfda3cc2b9dc74a52dcff0b6216c3ab91e6": {
+      "source": "guidelines/AHA-ACC-HFSA-2022-heart-failure-guideline-Heidenreich-fulltext.pdf",
+      "locator": "PDF p. 61",
+      "firstSix": "In patients with advanced HF when",
+      "sha256": "182caec1f01226171e27acedf7fa491258397fa66b1f6e98673611c05715b6c7"
+    },
+    "question/mcq-62bc82b2199c906f18a389a5/option/1@3fcc472039a8c8d313281bd362b5c50b32dab825405600f3b2d914572fe48b69": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1189",
+      "firstSix": "In patients with persistent pulmonary congestion",
+      "sha256": "73d3c4080d0725779ec43731a630c5896cc30411b36ae3cab6929272ed129773"
+    },
+    "question/mcq-62bc82b2199c906f18a389a5/option/2@c765b4c90f47efccec0115eec941b588bea2e85d1a521cf1d1746783b69c8be5": {
+      "source": "guidelines/AHA-ACC-HFSA-2022-heart-failure-guideline-Heidenreich-fulltext.pdf",
+      "locator": "PDF p. 63",
+      "firstSix": "In patients with HF long-term use",
+      "sha256": "0c27d10639933b999de333d464161825845a5866626c24b4d202293a5b808f5f"
+    },
+    "question/mcq-62bc82b2199c906f18a389a5/option/3@ed562c836dd5d0ba86e431ff63a381524d95a9385d959b46c2a8d04c7f8d1894": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1179",
+      "firstSix": "However if severe adverse effects occur",
+      "sha256": "b6d4d36b2ff2ef5261617ba2f9f1faa71747581c43ef8bbd8ac474144b9f95ad"
+    },
+    "question/mcq-62bc82b2199c906f18a389a5/trap@4b8a65328ddd9c86d717cfab9787a8298951ef78509fe8692de87649a1db53e8": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1189",
+      "firstSix": "Nonetheless extensive clinical experience indicates that",
+      "sha256": "257dc247ca2fd7ad634c942504364bde2e87d6bc4233e655d4bfaaee0013c902"
+    },
+    "question/mcq-62bc82b2199c906f18a389a5/trap@93e5439484ad72acfb2bf1d2ad2423e9811551f093d780905ca90f70cb1913c3": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1189",
+      "firstSix": "The use of intravenous inotropic agents",
+      "sha256": "0dd574017785256c6c4c39624ba55fae4b0296ac713c966dbb2d6eaac4ab7d20"
     },
     "question/mcq-62f9aef30b1d0e735705013e/opening@6298a71610bca3ac8daf92e351636b55257712e374d1ccdf82a3e222785f04fb": {
       "source": "guidelines/eScholarship-1zd719dv-Postuma-2015-MDS-PD-clinical-diagnostic-criteria-fulltext.pdf",
@@ -93720,6 +94500,54 @@
       "firstSix": "Cooling effect can help relieve wound",
       "sha256": "13c79e32290633fa8c0bed91d3023c2f960d7d827b1a3afb7a03ea62dddf9403"
     },
+    "question/mcq-6a61b97e223dc47df457ee2d/opening@5123b97fe0c72059fcfd65724943e4ccb49b0975d8302afda55318b9fa0cf59c": {
+      "source": "guidelines/AHA-ACC-HFSA-2022-heart-failure-guideline-Heidenreich-fulltext.pdf",
+      "locator": "PDF p. 41",
+      "firstSix": "In patients with HFrEF NSAIDs worsen",
+      "sha256": "c8f8dd4e6279cb19a40a6c4517d511e1a37d4bbe04c175ecc076cd4368c37b77"
+    },
+    "question/mcq-6a61b97e223dc47df457ee2d/opening@91f7a208580691e42d69d4b1fc023a66476eec0bd48b15d4aabe0634ff1e4e40": {
+      "source": "guidelines/AHA-ACC-HFSA-2022-heart-failure-guideline-Heidenreich-fulltext.pdf",
+      "locator": "PDF p. 43",
+      "firstSix": "Hence NSAIDs can cause sodium and",
+      "sha256": "707001a24abe776a40f518138a5572b25a5a581da3e9d5457ae7657b104a66ac"
+    },
+    "question/mcq-6a61b97e223dc47df457ee2d/option/0@458824cfd68152ed8d256811f5b0c6ee3b69be879f6971e1cd7808bdce3df8a2": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1182",
+      "firstSix": "In patients hospitalized with an acute",
+      "sha256": "09f0ee6e61a90bb803d5031cc98dd52b810331a30d4ddb1c68dad735341e08b5"
+    },
+    "question/mcq-6a61b97e223dc47df457ee2d/option/1@5ccc45e2b2b96ffcaf08eb3877c8d3144ce5c1faab227649f7435fa5461c7a84": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1173",
+      "firstSix": "In addition NSAIDs antagonize the effects",
+      "sha256": "d1ffb3a3098a1cde256f31f19aaafad40a35daa4dfeaddd585b3b6bcae81aa0a"
+    },
+    "question/mcq-6a61b97e223dc47df457ee2d/option/2@f3eca2ffe63fe54df1e456dfb886e6a5d1ccea74fc09c32af5238e74024f1a8c": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1173",
+      "firstSix": "Even β-blockers including ophthalmologic agents and",
+      "sha256": "2a30ba890c8c45a488831307af6b079e3724b9ba4912f052ab170f9986070e65"
+    },
+    "question/mcq-6a61b97e223dc47df457ee2d/option/3@ab39260cff56e1f95174e384218102b0ae6371e33efe0c90e35a315aee9c41ab": {
+      "source": "guidelines/AHA-ACC-HFSA-2022-heart-failure-guideline-Heidenreich-fulltext.pdf",
+      "locator": "PDF p. 43",
+      "firstSix": "NSAIDs inhibit the synthesis of renal",
+      "sha256": "5c1fc911fbe564af178e0a6df899b64a369f8bb123f37a22d41815c5855ff274"
+    },
+    "question/mcq-6a61b97e223dc47df457ee2d/option/3@d087621f65e3b0b61122d3c3b264d81572e9a986c2716981d023c6247af899fe": {
+      "source": "Hazzard 8e",
+      "locator": "p. 788",
+      "firstSix": "COX-2 selective inhibitors A COX-2 inhibitor",
+      "sha256": "14911530b72c478242ca007a9d98bf5d1e446ba8a4105199210d1268af711af7"
+    },
+    "question/mcq-6a61b97e223dc47df457ee2d/trap@7cebccc9919a32edbbc77ce01105e6ddea788b45fba95b0a165972fb6d737708": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1182",
+      "firstSix": "In patients hospitalized with an acute",
+      "sha256": "09f0ee6e61a90bb803d5031cc98dd52b810331a30d4ddb1c68dad735341e08b5"
+    },
     "question/mcq-6a6bf921cbde78a163d8fa73/opening@19a8278b32ab9ed037673064383711e7090297a3712a238397b351d194ce05f6": {
       "source": "guidelines/FDA-label-Belsomra-suvorexant-2025-openFDA.json",
       "locator": "section: warnings_and_cautions",
@@ -93857,6 +94685,90 @@
       "locator": "section: Cognitive interventions to treat Parkinson’s disease dementia",
       "firstSix": "Therefore no recommendations for cognitive training",
       "sha256": "f1ca4f6fc67354aafbd005a6a91fad59fb02cca1ea2aa23da93e82dd4814b23d"
+    },
+    "question/mcq-6ba9a615646163dee9cae392/opening@b2f50312382290e4bdb612b8a3c0a0715b4f07217f1b40bbddb3eccce0c90044": {
+      "source": "guidelines/AHA-ACC-HFSA-2022-heart-failure-guideline-Heidenreich-fulltext.pdf",
+      "locator": "PDF p. 55",
+      "firstSix": "In patients with HFimpEF after treatment",
+      "sha256": "04430c66e23f4fbbb05300e91a6cd08b36794fb1ca014c330301623ce9c1e582"
+    },
+    "question/mcq-6ba9a615646163dee9cae392/opening@d10dcf4388dbc74a1f0a9bd8f4f4f42374b22c52a74ca1295e734f0096b19b10": {
+      "source": "guidelines/ESC-2021-heart-failure-guideline-McDonagh-fulltext.pdf",
+      "locator": "PDF p. 33",
+      "firstSix": "Of note patients with a history",
+      "sha256": "00f9d3ca33491b9eb5e745ad5c41602a794eada692f568a1ab7ee6346c77cb5d"
+    },
+    "question/mcq-6ba9a615646163dee9cae392/option/0@323cf70a2cba26a9036767cd0b8892e36dc0302701bac24cf499dcd08dfd767f": {
+      "source": "guidelines/AHA-ACC-HFSA-2022-heart-failure-guideline-Heidenreich-fulltext.pdf",
+      "locator": "PDF p. 55",
+      "firstSix": "In patients with HFimpEF after treatment",
+      "sha256": "04430c66e23f4fbbb05300e91a6cd08b36794fb1ca014c330301623ce9c1e582"
+    },
+    "question/mcq-6ba9a615646163dee9cae392/option/1@3081be2f6aaf0982d01119953617011beae17b4c77e5b23da35ad80f58eb367a": {
+      "source": "guidelines/ESC-2021-heart-failure-guideline-McDonagh-fulltext.pdf",
+      "locator": "PDF p. 33",
+      "firstSix": "Of note patients with a history",
+      "sha256": "00f9d3ca33491b9eb5e745ad5c41602a794eada692f568a1ab7ee6346c77cb5d"
+    },
+    "question/mcq-6ba9a615646163dee9cae392/option/2@3e2de420ea9824ee3ee9ce370cf66b8bbc7da5a280fd7434000fcf1cdfb3fbd6": {
+      "source": "guidelines/AHA-ACC-HFSA-2022-heart-failure-guideline-Heidenreich-fulltext.pdf",
+      "locator": "PDF p. 37",
+      "firstSix": "Even if symptoms or LVEF improve",
+      "sha256": "8d291d79609de87f6f8851bb134b3e081681ed5995db8c33f70f78d491e4d682"
+    },
+    "question/mcq-6ba9a615646163dee9cae392/option/3@4f218b7e7509e80c8f9dbf22a6f35446dc2297f9e52d73ace5f8b34ba216aa78": {
+      "source": "guidelines/AHA-ACC-HFSA-2022-heart-failure-guideline-Heidenreich-fulltext.pdf",
+      "locator": "PDF p. 55",
+      "firstSix": "Many patients deemed to have recovered",
+      "sha256": "83e16c0a1b101c5676539612bfb328d60ab6b8b381b32e29380ba94966307a7c"
+    },
+    "question/mcq-6ba9a615646163dee9cae392/trap@a4b872f24342a1fbf48856654fd250d968790032bd82b57f320f9188d1f2f785": {
+      "source": "guidelines/AHA-ACC-HFSA-2022-heart-failure-guideline-Heidenreich-fulltext.pdf",
+      "locator": "PDF p. 55",
+      "firstSix": "Many patients deemed to have recovered",
+      "sha256": "83e16c0a1b101c5676539612bfb328d60ab6b8b381b32e29380ba94966307a7c"
+    },
+    "question/mcq-6d7afc95e11c5c345c1d4395/opening@b6a84286530c277c9f8fcc2ffcf5622d6b9c2084fe6513831563ed9c4cbbc16a": {
+      "source": "guidelines/ESC-2021-heart-failure-guideline-McDonagh-fulltext.pdf",
+      "locator": "PDF p. 33",
+      "firstSix": "An invasively measured pulmonary capillary wedge",
+      "sha256": "2deb880d84c1f54c48a783a72086dc12c7481a2788c514dad45337077704015b"
+    },
+    "question/mcq-6d7afc95e11c5c345c1d4395/opening@d68cfa347b71467b94d57bf44a37f05d4e6d4b71c6b93fd99cf93bc6cca8ab09": {
+      "source": "guidelines/AHA-ACC-HFSA-2022-heart-failure-guideline-Heidenreich-fulltext.pdf",
+      "locator": "PDF p. 11",
+      "firstSix": "The criteria for diagnosis of HFmrEF",
+      "sha256": "a02e2e53c30f9f1da72cf10157565eb5f3b2f0d414a6ef3bca3f14273e91c140"
+    },
+    "question/mcq-6d7afc95e11c5c345c1d4395/option/0@5d79a02bcb69657787756ff7af4abbae5682e04879fbb91ad6d39f6dc61b1c12": {
+      "source": "guidelines/AHA-ACC-HFSA-2022-heart-failure-guideline-Heidenreich-fulltext.pdf",
+      "locator": "PDF p. 11",
+      "firstSix": "Classification of HF by LVEF Type",
+      "sha256": "e550c921d9d547660107d2d0faebbdd5056aa8485615c9d9513bd0495aa28694"
+    },
+    "question/mcq-6d7afc95e11c5c345c1d4395/option/1@3936d68a328b17d1aa67ae7d94cd48e7232ad700980d9ea5bbda4ed063c7f061": {
+      "source": "guidelines/ESC-2021-heart-failure-guideline-McDonagh-fulltext.pdf",
+      "locator": "PDF p. 33",
+      "firstSix": "An invasively measured pulmonary capillary wedge",
+      "sha256": "2deb880d84c1f54c48a783a72086dc12c7481a2788c514dad45337077704015b"
+    },
+    "question/mcq-6d7afc95e11c5c345c1d4395/option/2@503ae4b13b6f07b3d866e5284419e1da5c18d4a7f9249d24489e136c44a0ded8": {
+      "source": "guidelines/ESC-2021-heart-failure-guideline-McDonagh-fulltext.pdf",
+      "locator": "PDF p. 33",
+      "firstSix": "An invasively measured pulmonary capillary wedge",
+      "sha256": "2deb880d84c1f54c48a783a72086dc12c7481a2788c514dad45337077704015b"
+    },
+    "question/mcq-6d7afc95e11c5c345c1d4395/option/3@4955f24d4d12fc078c0bde0a904bcafeb0680c04d2d7cd96ac99296e7667ddca": {
+      "source": "guidelines/AHA-ACC-HFSA-2022-heart-failure-guideline-Heidenreich-fulltext.pdf",
+      "locator": "PDF p. 11",
+      "firstSix": "The criteria for diagnosis of HFmrEF",
+      "sha256": "a02e2e53c30f9f1da72cf10157565eb5f3b2f0d414a6ef3bca3f14273e91c140"
+    },
+    "question/mcq-6d7afc95e11c5c345c1d4395/trap@be89720ebdf52570ec6ab8b154af3fc1393b5acb44558cbe4536cdae7ce12b71": {
+      "source": "guidelines/AHA-ACC-HFSA-2022-heart-failure-guideline-Heidenreich-fulltext.pdf",
+      "locator": "PDF p. 11",
+      "firstSix": "The criteria for diagnosis of HFmrEF",
+      "sha256": "a02e2e53c30f9f1da72cf10157565eb5f3b2f0d414a6ef3bca3f14273e91c140"
     },
     "question/mcq-6e064ae202c17d739a5e116b/opening@7df52f329a892180ec94054854cbccc15633801eccbc7f25a365b5a9d2326de8": {
       "source": "guidelines/PMC11561078-PD-cognition-guideline-2024-fulltext.xml",
@@ -94433,6 +95345,48 @@
       "locator": "section: Table 3.5.",
       "firstSix": "Based on studies where sexual dysfunction",
       "sha256": "a571ac0c587b663e7f7b304a64d0d9624a92c8fdb1e721d3f6a721ba69ad9775"
+    },
+    "question/mcq-783cfde2e8c48a3d0c2ff919/opening@dad95f952de06364cb63a2b65ab42a24a17a6ac67727a9245b8338ebc6179ef0": {
+      "source": "guidelines/AHA-ACC-HFSA-2022-heart-failure-guideline-Heidenreich-fulltext.pdf",
+      "locator": "PDF p. 45",
+      "firstSix": "For patients with symptomatic NYHA class",
+      "sha256": "9418b19861b055c63f91b892f433e601c8f58f2ce674dce9cc4677d9e48377c9"
+    },
+    "question/mcq-783cfde2e8c48a3d0c2ff919/option/0@f84d3f9e9b68bef9f8fbec9d9a4954d7fa7755500044cd492cb44f1866cc6eaf": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1183",
+      "firstSix": "Calcium channel blockers Non-dihydropyridine calcium channel",
+      "sha256": "854bfa9e83082d1fd68960f6b9d257972d648e39bb5224f8fb6676b95064f005"
+    },
+    "question/mcq-783cfde2e8c48a3d0c2ff919/option/1@5c848b4ae31419525cc0fcec5deba28157e33ff311408f7876f59a1be50ac93f": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1179",
+      "firstSix": "However if severe adverse effects occur",
+      "sha256": "b6d4d36b2ff2ef5261617ba2f9f1faa71747581c43ef8bbd8ac474144b9f95ad"
+    },
+    "question/mcq-783cfde2e8c48a3d0c2ff919/option/2@98e444726aa6e59375665105b8fe874d4ed63ded9388ebc9c32e14e62b59da42": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1183",
+      "firstSix": "Ivabradine Ivabradine is a new therapeutic",
+      "sha256": "196d5acd636452bc3f18f231f8649902e9db60addf7dab0520df39d8f43e2694"
+    },
+    "question/mcq-783cfde2e8c48a3d0c2ff919/option/2@a0b03cd8f3a8accb5d63ffb68ad2790138c4906438bc1166790741e4bdb0ca3d": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1183",
+      "firstSix": "Given the well-proven mortality benefits of",
+      "sha256": "443156482335487eadb9ac89ba429aa702cfc1b79d6a3ed7307c39209506c284"
+    },
+    "question/mcq-783cfde2e8c48a3d0c2ff919/option/3@3db0742ded128ed6a0067a3ad2711cce85cfd2095c2a09e8d40379ac1a5453c0": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1182",
+      "firstSix": "These findings confirm that digoxin is",
+      "sha256": "2c466ffd6bf2a425ce7e37671126b67d9ba2afe442baa8d545ebda0570fd2560"
+    },
+    "question/mcq-783cfde2e8c48a3d0c2ff919/trap@bcc826697758b7e3dd2b65a8a1646cb3f03d11ffdeb5181ec0db980053039bc5": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1183",
+      "firstSix": "Given the well-proven mortality benefits of",
+      "sha256": "443156482335487eadb9ac89ba429aa702cfc1b79d6a3ed7307c39209506c284"
     },
     "question/mcq-786946bb4f99fad83d6d571c/opening@9aaa40f56daf8a9dc0dbf372ef43f3b75193990b548a698cf224d6937e562d1a": {
       "source": "guidelines/PMC11588934-PD-delirium-psychosis-2024-fulltext.xml",
@@ -95160,6 +96114,54 @@
       "firstSix": "These free water protocols involve intensive",
       "sha256": "2bc93fda369fe5447333a404fe1ac31297c062e80949e9892baa44c5a5951973"
     },
+    "question/mcq-87f57599f7920ba9e683651a/opening@1138a227ca459f2dac0f54dc768aaf72bc1bc2734937449633c768bfde5e0bdd": {
+      "source": "guidelines/ESC-2021-heart-failure-guideline-McDonagh-fulltext.pdf",
+      "locator": "PDF p. 73",
+      "firstSix": "In clinical practice starting with low",
+      "sha256": "c746c3b8311fabcbbf8adae76de5f580359f34ee6b6e2ea7d195c5fdbfb75fdf"
+    },
+    "question/mcq-87f57599f7920ba9e683651a/opening@707096e250f810e3dc0ff62852ff841a404a08aea592b0715cdc2d245c392106": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1179",
+      "firstSix": "Starting dosages are carvedilol 3.125 to",
+      "sha256": "0a5b297aa1492c5a04551fe168962e289c1d1115abd4fac1bc924fc8a5cc84b1"
+    },
+    "question/mcq-87f57599f7920ba9e683651a/option/0@5efaac6e48f91c382750d459db6f63d83827c5c511bd7c2cfd086e54025606d4": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1179",
+      "firstSix": "Of note although metoprolol succinate long-acting",
+      "sha256": "f111ac8719c607468fb7d7638e64f6b184a925127ef5653b8e875a78ef679c35"
+    },
+    "question/mcq-87f57599f7920ba9e683651a/option/1@6761c2c9c05546688118e53f9871a312bea9eca4c00af26db7323a1a925c4454": {
+      "source": "guidelines/AHA-ACC-HFSA-2022-heart-failure-guideline-Heidenreich-fulltext.pdf",
+      "locator": "PDF p. 37",
+      "firstSix": "Three beta blockers have been shown",
+      "sha256": "e7cb69313c900ec16a421a60171481af962cd34657689b71690674e2533629e4"
+    },
+    "question/mcq-87f57599f7920ba9e683651a/option/2@3ee6aaaae280cc8db0bc82d6b9d426e9b11b5254c3abc3ccdc85154fa2faa978": {
+      "source": "guidelines/AHA-ACC-HFSA-2022-heart-failure-guideline-Heidenreich-fulltext.pdf",
+      "locator": "PDF p. 37",
+      "firstSix": "Three beta blockers have been shown",
+      "sha256": "e7cb69313c900ec16a421a60171481af962cd34657689b71690674e2533629e4"
+    },
+    "question/mcq-87f57599f7920ba9e683651a/option/2@cb66abe8761539bd3e3969075cad69af515b7b245e2d2192be8c8fe7ffcab0e5": {
+      "source": "guidelines/ESC-2021-heart-failure-guideline-McDonagh-fulltext.pdf",
+      "locator": "PDF p. 73",
+      "firstSix": "If there is uncertainty about the",
+      "sha256": "dd9365ebda20ab285dd526909e9eb4d53e03cc37284c47430dfcf6f16115e440"
+    },
+    "question/mcq-87f57599f7920ba9e683651a/option/3@7da34646071fa958f7239197cb7708140c87b70bf7ca7b636e3c5d855956b02e": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1183",
+      "firstSix": "Given the well-proven mortality benefits of",
+      "sha256": "443156482335487eadb9ac89ba429aa702cfc1b79d6a3ed7307c39209506c284"
+    },
+    "question/mcq-87f57599f7920ba9e683651a/trap@ee5bd8af3120b9757a2525a2e612c5aa4d7914174b7cf07e6ba9705cab260df7": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1179",
+      "firstSix": "Of note although metoprolol succinate long-acting",
+      "sha256": "f111ac8719c607468fb7d7638e64f6b184a925127ef5653b8e875a78ef679c35"
+    },
     "question/mcq-8851e9f87c2f799a7f9cdeb7/opening@824edcbbce15494f40aa63a97652bfafdb50ac302f1605a2e079f0d1a99b9231": {
       "source": "guidelines/PMC11561004-PD-motor-guideline-2024-fulltext.xml",
       "locator": "section: Should a switch of monotherapy or a combination therapy be considered for PD patients with inadequate efficacy, who have not yet experienced motor complications (fluctuations/dyskinesias)?",
@@ -95519,6 +96521,60 @@
       "locator": "PDF p. 33",
       "firstSix": "Chemo-denervation using botulinum toxin is recommended",
       "sha256": "e7dfbd35a914cecb56f223167f05b10b2fbb8f601a9c875ca1d0cfedad1fcda3"
+    },
+    "question/mcq-8c5c05e0956051d1b98307be/key-note@0985213350f768d0bfbe50dac083f6d278e6617004432ee6dd88e718a8ad4ae5": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1180",
+      "firstSix": "Indications for downward titration or discontinuation",
+      "sha256": "985a4aa82dda0e32aad921a7a87f4b43bb41ef61b5251a122546a0294ad481cf"
+    },
+    "question/mcq-8c5c05e0956051d1b98307be/key-note@d2a498d17765a50667e24b59add58e6f74481403d4042f1ba406d6ec9ead7158": {
+      "source": "guidelines/KDIGO-2024-CKD-guideline.pdf",
+      "locator": "PDF p. 44",
+      "firstSix": "Practice Point 3.6.4 Continue ACEi or",
+      "sha256": "8ac0b3c6b0f35da038e97d074e338b11c600dbf2a5f5a75341a2b46d01563b80"
+    },
+    "question/mcq-8c5c05e0956051d1b98307be/opening@75856a8472554908bdc6b8d3b10a63c7dfb4baca1cd9df0aea8bf9d8a0ab9321": {
+      "source": "guidelines/KDIGO-2024-CKD-guideline.pdf",
+      "locator": "PDF p. 44",
+      "firstSix": "Practice Point 3.6.4 Continue ACEi or",
+      "sha256": "8ac0b3c6b0f35da038e97d074e338b11c600dbf2a5f5a75341a2b46d01563b80"
+    },
+    "question/mcq-8c5c05e0956051d1b98307be/opening@78f784a290c1e315a2e38970fa4e633fc889cee751133074e696ac6a9d8d89b6": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1180",
+      "firstSix": "Indications for downward titration or discontinuation",
+      "sha256": "985a4aa82dda0e32aad921a7a87f4b43bb41ef61b5251a122546a0294ad481cf"
+    },
+    "question/mcq-8c5c05e0956051d1b98307be/option/0@6a24b3e5496209b07cf9cb2ca189acd2fd0be9e89e13826412b965a8a9823fe8": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1179",
+      "firstSix": "Throughout the titration period blood pressure",
+      "sha256": "a49c230f478de70d5c36ac44e574a032683696f466732befe3e350e4d125a27b"
+    },
+    "question/mcq-8c5c05e0956051d1b98307be/option/1@ef82fd58dc366458dcdb6973f5a4e2f703df5cc63418276bde0c41817c140ebb": {
+      "source": "guidelines/KDIGO-2024-CKD-guideline.pdf",
+      "locator": "PDF p. 44",
+      "firstSix": "Practice Point 3.6.5 Consider reducing the",
+      "sha256": "9e8b907a759a0430167e8f6a0d67bcd343446a96979fdbd97fabb86e7eab2652"
+    },
+    "question/mcq-8c5c05e0956051d1b98307be/option/2@d4fecb6a3d840118ae537584bbed7074a2bd14c1fafe0554c55cbef8de008726": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1180",
+      "firstSix": "The major side effects of ARBs",
+      "sha256": "65b17de9cf08a14c01f644df496c13cabb3aa8a155e27961b623bd9eec3c9083"
+    },
+    "question/mcq-8c5c05e0956051d1b98307be/option/3@d4499bbd1bc3139de8b2363710c11b64dd013cde8d5b3c74d8f03d61e23e2ec5": {
+      "source": "guidelines/KDIGO-2024-CKD-guideline.pdf",
+      "locator": "PDF p. 44",
+      "firstSix": "Practice Point 3.6.4 Continue ACEi or",
+      "sha256": "8ac0b3c6b0f35da038e97d074e338b11c600dbf2a5f5a75341a2b46d01563b80"
+    },
+    "question/mcq-8c5c05e0956051d1b98307be/trap@65abb622b34e4d4e12c7a9a6c05f4dc8c21f6ff86b413e07021759547aa08075": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1180",
+      "firstSix": "Indications for downward titration or discontinuation",
+      "sha256": "985a4aa82dda0e32aad921a7a87f4b43bb41ef61b5251a122546a0294ad481cf"
     },
     "question/mcq-8c99c4473d6d39f30536fd84/opening@6a70b3c6525e0a236fdbc3ab994a8430979acfe63fd1db78280367efc961de6d": {
       "source": "exam-cited/Stroke rehab handbook 2020 - 1 Clinical consequences.pdf",
@@ -96612,6 +97668,48 @@
       "firstSix": "Individuals with an existing PI have",
       "sha256": "a838463f4ea5b5c21f64d4f7f8f88f21c23d713704f1a9fc14313cc98a3fcbd2"
     },
+    "question/mcq-9ded68436f02b2fd191b418e/opening@1c1699a3c224423e5e22aa5cdf8a5087ba04cb34e35b69f4a7094cdd393f0b98": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1189",
+      "firstSix": "The physical examination is notable for",
+      "sha256": "04664a6f78e045233947c9691ecbe90b221ed3dd86676237034685ab03ddc1ea"
+    },
+    "question/mcq-9ded68436f02b2fd191b418e/opening@8ae5cf4a3ad9b692cafd12dc36ef781bd49a56f7c0d7a2ae7c2c45cf271cd374": {
+      "source": "guidelines/AHA-ACC-HFSA-2022-heart-failure-guideline-Heidenreich-fulltext.pdf",
+      "locator": "PDF p. 67",
+      "firstSix": "Most patients admitted with HF have",
+      "sha256": "1567a8c564dc625dad9c2cbe3cde6984ada54d55a0763d0bca5977910c110583"
+    },
+    "question/mcq-9ded68436f02b2fd191b418e/option/0@d12721b86d8f14047aa5460d0bc8218d2f0e062ef75cbbbe838ae698cf4c01ac": {
+      "source": "guidelines/ESC-2021-heart-failure-guideline-McDonagh-fulltext.pdf",
+      "locator": "PDF p. 49",
+      "firstSix": "11.2.3 Isolated right ventricular failure RV",
+      "sha256": "e1dcc7b5c4ef4f01444b4142571979138867930c346e2936366c77a53a610c57"
+    },
+    "question/mcq-9ded68436f02b2fd191b418e/option/1@cb2d2cac2189f5fb4ab8d9c7c119ad285f1674a7c7e02df6775be1435152830e": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1173",
+      "firstSix": "However rales in older individuals may",
+      "sha256": "c756c6feb28389a0f91bc9639450540b85197614dcb4f99a186711adf186e1c8"
+    },
+    "question/mcq-9ded68436f02b2fd191b418e/option/2@d3bdcd1c1296bbcb7ddc00ee6adb5fdb26f9e676aefec3c33876d4a647240a82": {
+      "source": "guidelines/AHA-ACC-HFSA-2022-heart-failure-guideline-Heidenreich-fulltext.pdf",
+      "locator": "PDF p. 67",
+      "firstSix": "Disproportionate elevation of left-sided filling pressures",
+      "sha256": "032ea7bda3ee3b2dce6920fcf22cd5c27be7e9da7fdab3d84f5e7bf8bf682638"
+    },
+    "question/mcq-9ded68436f02b2fd191b418e/option/3@450a7872c380602511dfcf16ba2f1b0afd58c23023f4fd030bccb9d0e8a2c8da": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1189",
+      "firstSix": "Isolated Right Heart Failure While the",
+      "sha256": "44b75132af8322ce29b543e01b35586d8ced08b9f937704ead99573cdea88de7"
+    },
+    "question/mcq-9ded68436f02b2fd191b418e/trap@e7eb34f8dbaefae2eaf3482b4a8431c031ef4521758c137d10002eec76bd56ec": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1173",
+      "firstSix": "While physical signs may be unreliable",
+      "sha256": "5613dcaf2522268bdfc0155798b3197ab8d6f560422d162c2515d0558fa7534e"
+    },
     "question/mcq-9f87cc4ea2e61b2ec9f17b92/key-note@24d114bb6ce6a8b0115ea3cd89c7e73db5c62bc71a1c10f8402c96f8f5d5f75c": {
       "source": "Hazzard 8e",
       "locator": "p. 695",
@@ -96665,6 +97763,54 @@
       "locator": "PDF p. 28",
       "firstSix": "Recommendation 16 Consider a duration of",
       "sha256": "712e2fca90d45044dc491dc57a9b5737174bfcb36bcc93a00d1cfc39b9870b63"
+    },
+    "question/mcq-9fe5339f7b1bebfb383f7f8a/opening@561c0ebad3705f79160d23e4f4fa609a6d5b9095e6970c7e042808d238aa8346": {
+      "source": "guidelines/ESC-2021-heart-failure-guideline-McDonagh-fulltext.pdf",
+      "locator": "PDF p. 36",
+      "firstSix": "Discuss practical issues such as optimal",
+      "sha256": "c2953099eb51c03346a83b2dc02e8518bf076ae7620cc194c1ed411ac738b2c5"
+    },
+    "question/mcq-9fe5339f7b1bebfb383f7f8a/opening@6e1241f63e90e5dedf15c52fe06cb0425ee953d741499e00e5b139dcceee92a6": {
+      "source": "Hazzard 8e",
+      "locator": "p. 313",
+      "firstSix": "Although there are an increasing number",
+      "sha256": "2bd588b4b3900f6d2c1251619f352d360baddaaeaeb010e34fac12c4d8e6cb05"
+    },
+    "question/mcq-9fe5339f7b1bebfb383f7f8a/option/0@08f429230c17c4938713372113d1e3545ecacb599360383ac2c170b144339e3d": {
+      "source": "guidelines/ESC-2021-heart-failure-guideline-McDonagh-fulltext.pdf",
+      "locator": "PDF p. 36",
+      "firstSix": "Discuss practical issues such as optimal",
+      "sha256": "c2953099eb51c03346a83b2dc02e8518bf076ae7620cc194c1ed411ac738b2c5"
+    },
+    "question/mcq-9fe5339f7b1bebfb383f7f8a/option/0@de9bf250142c37cdc4bdbcfed1b43e1e26fc798937c29a914eedb644dd6231ba": {
+      "source": "guidelines/ESC-2021-heart-failure-guideline-McDonagh-fulltext.pdf",
+      "locator": "PDF p. 36",
+      "firstSix": "Discuss possible barriers for medication taking",
+      "sha256": "31bd59af028039b204ca4658896219aa07802da3495cfb214870f8fabe40d3b7"
+    },
+    "question/mcq-9fe5339f7b1bebfb383f7f8a/option/1@797854f5e43b0a39d57b07998984ac95c35a4114a9649b7d97497b4fe4377675": {
+      "source": "guidelines/ESC-2021-heart-failure-guideline-McDonagh-fulltext.pdf",
+      "locator": "PDF p. 36",
+      "firstSix": "Advise on support aids such as",
+      "sha256": "7321a50cc3cbddda44aa6ec4a86023ab3b1a26fd3b2f9a58e88242b017cdf9c3"
+    },
+    "question/mcq-9fe5339f7b1bebfb383f7f8a/option/2@5446642089c923b178b5e1afade2a3b6708de45145406e51189e2a8ec0b565d7": {
+      "source": "guidelines/ESC-2021-heart-failure-guideline-McDonagh-fulltext.pdf",
+      "locator": "PDF p. 36",
+      "firstSix": "Provide written and oral information on",
+      "sha256": "f8a26e75add6f187a6cd104e177006d3cdaf50b53578733c02b72c3f55061605"
+    },
+    "question/mcq-9fe5339f7b1bebfb383f7f8a/option/3@bbb4ff169a70aa48c7ad62a599c21c262278065c10fc019ae5d8ec96d94db76e": {
+      "source": "Hazzard 8e",
+      "locator": "p. 313",
+      "firstSix": "The goal should thus be to",
+      "sha256": "053459b9557ecfe3073618b6fecf086e4da141e81bdd9f1ba4f097ae017227d2"
+    },
+    "question/mcq-9fe5339f7b1bebfb383f7f8a/trap@c0eb1f885fd3dc617fb5fdc622014dcbc006da9b65878ecb1ada759247916b2d": {
+      "source": "guidelines/ESC-2021-heart-failure-guideline-McDonagh-fulltext.pdf",
+      "locator": "PDF p. 36",
+      "firstSix": "Advise on support aids such as",
+      "sha256": "7321a50cc3cbddda44aa6ec4a86023ab3b1a26fd3b2f9a58e88242b017cdf9c3"
     },
     "question/mcq-a04e74088a7697d69aefc28a/opening@ad8fc548ee9c48e087acffb7a3b9cda79c7afa6f256317102a8e90ed0b198155": {
       "source": "exam-cited/Stroke rehab handbook 2020 - 6 Medical complications.pdf",
@@ -97146,6 +98292,48 @@
       "firstSix": "Some patients who stopped smoking may",
       "sha256": "434d70a853919812da0417ddd73028a6d307e6afa327075e568a22310c579f63"
     },
+    "question/mcq-ab5a80a880b0ef151fe7c73a/opening@3c9d3503dad37418d01d9b2d6b6b296483c3823214db4bf517d9f1621c1cdcd2": {
+      "source": "guidelines/AHA-ACC-HFSA-2022-heart-failure-guideline-Heidenreich-fulltext.pdf",
+      "locator": "PDF p. 37",
+      "firstSix": "In patients with HFrEF and NYHA",
+      "sha256": "bdb67be1ed4dec7bceb5687f5163d0eca2e39a3b4ff31d849d36b890be22a378"
+    },
+    "question/mcq-ab5a80a880b0ef151fe7c73a/opening@58e9577f3d19b338e83654a1c3e1249a6138175b84b97b3c4bbfb2e773746cdd": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1181",
+      "firstSix": "Based on the results of these",
+      "sha256": "dc036fb8bc6cce2f8c27c9d14aecb44883be83aee9527e41d0a9df5a24ff48e0"
+    },
+    "question/mcq-ab5a80a880b0ef151fe7c73a/option/0@8d510f0e8ac0260d08e4d28b6320ff4b1bab7d5add94e0ba6978b2d9d9635abc": {
+      "source": "guidelines/AHA-ACC-HFSA-2022-heart-failure-guideline-Heidenreich-fulltext.pdf",
+      "locator": "PDF p. 45",
+      "firstSix": "For patients with symptomatic NYHA class",
+      "sha256": "9418b19861b055c63f91b892f433e601c8f58f2ce674dce9cc4677d9e48377c9"
+    },
+    "question/mcq-ab5a80a880b0ef151fe7c73a/option/1@d1643a19043f36a67adfa2d976b622318aa690593eb605b0b1d307448552a9fe": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1182",
+      "firstSix": "Although there is no data to",
+      "sha256": "d1a7e441702772c6f1cfe70a2c7600d80197611fdff41817db335a8ecc605350"
+    },
+    "question/mcq-ab5a80a880b0ef151fe7c73a/option/2@59d1d31cc2353e6abcbb4b02b715294216f30306b71e14c38054565ed1c9953f": {
+      "source": "guidelines/AHA-ACC-HFSA-2022-heart-failure-guideline-Heidenreich-fulltext.pdf",
+      "locator": "PDF p. 46",
+      "firstSix": "Thus use of digoxin requires caution",
+      "sha256": "fa8b96accb6b44f35ad96828c0bfce647c7be24a292638feef5a8d58dfc27b67"
+    },
+    "question/mcq-ab5a80a880b0ef151fe7c73a/option/3@9c67a4b0128b418a9db618d97246d9c57bb69efcf9208a67bf80c0470a180769": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1181",
+      "firstSix": "In the Eplerenone Post-Acute Myocardial Infarction",
+      "sha256": "fee3291caafd95f5a864e0bc42e358636c4f197b34853ccf3791c75ac5c6c09e"
+    },
+    "question/mcq-ab5a80a880b0ef151fe7c73a/trap@d0454f49a4b32dae87b6f45782fe9edce9825b58e03aee1eb03fc22291978cd1": {
+      "source": "guidelines/AHA-ACC-HFSA-2022-heart-failure-guideline-Heidenreich-fulltext.pdf",
+      "locator": "PDF p. 45",
+      "firstSix": "For patients with symptomatic NYHA class",
+      "sha256": "9418b19861b055c63f91b892f433e601c8f58f2ce674dce9cc4677d9e48377c9"
+    },
     "question/mcq-ac8e5de5cb0fd4c6ba85f75e/opening@43e9c8572993b33ae01f34fd72e8e2e3b884d6d7afc1049134b74e747aa8dd30": {
       "source": "guidelines/NICE-NG222-2022-depression-in-adults-full-recommendations.html",
       "locator": "section: 1.4.18",
@@ -97187,6 +98375,48 @@
       "locator": "section: Q.7.d. When and how Should Antidepressants be Switched?",
       "firstSix": "If there is less urgency for",
       "sha256": "2458d16d1d43810afe9a7b256e72031f8c42d3fc24bf95d4c40bf5641b163f40"
+    },
+    "question/mcq-ada79917b3d472d0864a4bc6/opening@081a255dd6b48cf1dfd3d4ec2d57e3e3c3b38400499a77dcf18ff6ccb52a035d": {
+      "source": "guidelines/KDIGO-2024-CKD-guideline.pdf",
+      "locator": "PDF p. 44",
+      "firstSix": "Practice Point 3.7.3 SGLT2i initiation or",
+      "sha256": "47a43bcba329369989025406360f1a24b5015b3653c9f64d31e667ac95d49569"
+    },
+    "question/mcq-ada79917b3d472d0864a4bc6/opening@5785255738bac1bf765ead7c88161d5bca8447992dd14fa5c5863d3c0c1ee932": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1181",
+      "firstSix": "The efficacy of SGLT-2 inhibitors appears",
+      "sha256": "92ce0892e064dbc0021f1b17a89209e15041f5a19fef1c0ca2bd7bd78d9ab822"
+    },
+    "question/mcq-ada79917b3d472d0864a4bc6/option/0@c2797dcd2b89d3739f70ee5e7b8f323b4abc383b8ba7a9ab5a5d379fb7226cca": {
+      "source": "guidelines/KDIGO-2024-CKD-guideline.pdf",
+      "locator": "PDF p. 44",
+      "firstSix": "Recommendation 3.7.2 We recommend treating adults",
+      "sha256": "c259f1496ec930fdd91e20d4f8f9b39ac8cecdb42779df649dde160b36a5ce81"
+    },
+    "question/mcq-ada79917b3d472d0864a4bc6/option/1@cdf41de942901bd87b35a993dcef041b019153d4d41ecb2ae47cb137f7439c78": {
+      "source": "guidelines/KDIGO-2024-CKD-guideline.pdf",
+      "locator": "PDF p. 44",
+      "firstSix": "Practice Point 3.7.3 SGLT2i initiation or",
+      "sha256": "47a43bcba329369989025406360f1a24b5015b3653c9f64d31e667ac95d49569"
+    },
+    "question/mcq-ada79917b3d472d0864a4bc6/option/2@3fd41ec0f9d1c3003e471687a4d50ded752dcb3051c9a93e4ca2c9f5f82986b2": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1181",
+      "firstSix": "The efficacy of SGLT-2 inhibitors appears",
+      "sha256": "92ce0892e064dbc0021f1b17a89209e15041f5a19fef1c0ca2bd7bd78d9ab822"
+    },
+    "question/mcq-ada79917b3d472d0864a4bc6/option/3@caa6ef0801216c9eba15480f475e26551c3dc9fbc46921aa279bef79a3994c86": {
+      "source": "guidelines/AHA-ACC-HFSA-2022-heart-failure-guideline-Heidenreich-fulltext.pdf",
+      "locator": "PDF p. 39",
+      "firstSix": "As the use of SGLT2i is",
+      "sha256": "20f6bdfaff0158f9a5ec8930d7ac77ab07316964fbcafc723a93ea1934819934"
+    },
+    "question/mcq-ada79917b3d472d0864a4bc6/trap@954a2d7af398387a01f13347094973c45c8d21d97c28abcfa73f2b9581a76038": {
+      "source": "guidelines/KDIGO-2024-CKD-guideline.pdf",
+      "locator": "PDF p. 44",
+      "firstSix": "Recommendation 3.7.2 We recommend treating adults",
+      "sha256": "c259f1496ec930fdd91e20d4f8f9b39ac8cecdb42779df649dde160b36a5ce81"
     },
     "question/mcq-ae24b03900ad737e8c8645cb/opening@1b1db7116b4bb0eb50146c676bb4d91ed43c5302801573a97b8e956ca6f1a5f6": {
       "source": "guidelines/ESC-2021-heart-failure-guideline-McDonagh-fulltext.pdf",
@@ -97307,6 +98537,48 @@
       "locator": "section: warnings_and_cautions",
       "firstSix": "5.5 Activation of Mania or Hypomania",
       "sha256": "cbadd3936e378d08d38dea3f6c166ba53ceb912fcd2b83428ffdf07307e780c2"
+    },
+    "question/mcq-af78d03a7bdc1d48ba38f25e/opening@1617a01f144e7a5f0a79192f6c33706a38c099b4d02fc7dd51cf8c479aecc36b": {
+      "source": "guidelines/AHA-ACC-HFSA-2022-heart-failure-guideline-Heidenreich-fulltext.pdf",
+      "locator": "PDF p. 73",
+      "firstSix": "In patients being discharged after hospitalization",
+      "sha256": "72735cb588992d8cd694ceac47faf85167b5afb57a435f2ea2234d50773d0f13"
+    },
+    "question/mcq-af78d03a7bdc1d48ba38f25e/opening@857e365c63f4a510d4dbcddf09f2a1ab8fe88edc21d68e4f8c3636acc350fd32": {
+      "source": "guidelines/AHA-ACC-HFSA-2022-heart-failure-guideline-Heidenreich-fulltext.pdf",
+      "locator": "PDF p. 74",
+      "firstSix": "Important Components of a Transitional Care",
+      "sha256": "3df0c95a87744466e86df8ff565277b9365da28dc517f41f9472b62e31ebcfa7"
+    },
+    "question/mcq-af78d03a7bdc1d48ba38f25e/option/0@996dc46a9205fb323fed54597566ddaeadcd2f6add1b9d626d0cde07cafaac17": {
+      "source": "guidelines/ESC-2021-heart-failure-guideline-McDonagh-fulltext.pdf",
+      "locator": "PDF p. 59",
+      "firstSix": "In those admitted with ADHF oral",
+      "sha256": "04297dbd30c9e8355e892914fec3a88d8c5efb813feaa99c8ae7964c1c9a3d0b"
+    },
+    "question/mcq-af78d03a7bdc1d48ba38f25e/option/1@6710fcf112754b264cc3facf4337b6f0b7ea276061c94936b75b480765859915": {
+      "source": "guidelines/AHA-ACC-HFSA-2022-heart-failure-guideline-Heidenreich-fulltext.pdf",
+      "locator": "PDF p. 74",
+      "firstSix": "Important Components of a Transitional Care",
+      "sha256": "3df0c95a87744466e86df8ff565277b9365da28dc517f41f9472b62e31ebcfa7"
+    },
+    "question/mcq-af78d03a7bdc1d48ba38f25e/option/2@ca4cd6271609d49fc8a92528f69ea083eefc645dc99968f6770bf735f083fe90": {
+      "source": "guidelines/AHA-ACC-HFSA-2022-heart-failure-guideline-Heidenreich-fulltext.pdf",
+      "locator": "PDF p. 74",
+      "firstSix": "Important Components of a Transitional Care",
+      "sha256": "3df0c95a87744466e86df8ff565277b9365da28dc517f41f9472b62e31ebcfa7"
+    },
+    "question/mcq-af78d03a7bdc1d48ba38f25e/option/3@3eee54342368d6cdb3b6747fc473d749419e795f3a3ca1155547347162cb01a5": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1177",
+      "firstSix": "Self-management of diuretic dosage based on",
+      "sha256": "d326510403c96d25f53072815d3db5df9f78e8786b4b61f99494f60ebdb1fe56"
+    },
+    "question/mcq-af78d03a7bdc1d48ba38f25e/trap@107de93978732ee9a9b103f08908917c576ac5182d1dc00b6c052aa08348dab6": {
+      "source": "guidelines/ESC-2021-heart-failure-guideline-McDonagh-fulltext.pdf",
+      "locator": "PDF p. 59",
+      "firstSix": "In those admitted with ADHF oral",
+      "sha256": "04297dbd30c9e8355e892914fec3a88d8c5efb813feaa99c8ae7964c1c9a3d0b"
     },
     "question/mcq-b06993555c572e93d780b57b/opening@308af0a3114382c36868a2a49022905a5fbbac606e690328d7b9359b80f7050e": {
       "source": "guidelines/NICE-NG222-2022-depression-in-adults-full-recommendations.html",
@@ -97469,6 +98741,48 @@
       "locator": "p. 697",
       "firstSix": "On the other hand clinicians should",
       "sha256": "6b9dac28115230d84594a6dab0a70cc3f87119f535262513feefc63a273c9979"
+    },
+    "question/mcq-b56f19ef88408264db8b55ee/opening@0ce22e57e067d27089b539c5e6224f7ea1f09ee5d7771a9e49ed085e93642773": {
+      "source": "guidelines/AHA-ACC-HFSA-2022-heart-failure-guideline-Heidenreich-fulltext.pdf",
+      "locator": "PDF p. 27",
+      "firstSix": "In patients with LVEF 50 thiazolidinediones",
+      "sha256": "6d19b14c80866819e5187302c829b6222ab05775851458456d0c0479c400a588"
+    },
+    "question/mcq-b56f19ef88408264db8b55ee/opening@82a0c09d44b1fad6c2847371af2fd0987ba09a1af35bd600768f9385134f781a": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1173",
+      "firstSix": "Insulin-sensitizing thiazolidinediones rosiglitazone and pioglitazone can",
+      "sha256": "b19d29fee534522f1381cac6c0f3b7865f316079edd7e35d898b24199710b513"
+    },
+    "question/mcq-b56f19ef88408264db8b55ee/option/0@b7c2204b6916e57692708a5f539f36b519e7c04122bd5aacb3944037b16188b1": {
+      "source": "guidelines/ADA-2026-S10-cardiovascular-risk.pdf",
+      "locator": "PDF p. 16",
+      "firstSix": "10.45 In people with type 2",
+      "sha256": "a19cc893c84e40e8bbb474ca5100dd6054d1583dcd6403dbfa49b9dc697afe34"
+    },
+    "question/mcq-b56f19ef88408264db8b55ee/option/1@01d1fde3393316461c1560483144d0ff2d3da0a37b1fcfcd6f93bca9bce7fe56": {
+      "source": "guidelines/ADA-2026-S10-cardiovascular-risk.pdf",
+      "locator": "PDF p. 16",
+      "firstSix": "A 10.44c In individuals with type",
+      "sha256": "fdd68d04f07bdb859879f1bb91a75cdeb34f8dd637f25b1cf0b4c49821748658"
+    },
+    "question/mcq-b56f19ef88408264db8b55ee/option/2@60413db8768e9863a45a749b4ea6ad95e2c321f6684fee7e1afabf289da3fdd9": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1182",
+      "firstSix": "Diuretics Diuretics are the most effective",
+      "sha256": "098025cc872e8c9eafbad382708bbd4a18ccbefc529f7db222a2e786a1817fbf"
+    },
+    "question/mcq-b56f19ef88408264db8b55ee/option/3@8b5c675f7e66bf2745a73165e1e7c25a2b691df764bf846fe3a1b75c148b325e": {
+      "source": "guidelines/AHA-ACC-HFSA-2022-heart-failure-guideline-Heidenreich-fulltext.pdf",
+      "locator": "PDF p. 29",
+      "firstSix": "Thiazolidinediones have been associated with fluid",
+      "sha256": "29f4fa55c4f8b3241c99cf79df20f2daa60a99028483955d604c5b6a06ca8fbb"
+    },
+    "question/mcq-b56f19ef88408264db8b55ee/trap@5e0110df4b40ce060c085c28a5477f4a8eb7ab8c78e08baa1f109ef289c699ec": {
+      "source": "guidelines/ADA-2026-S10-cardiovascular-risk.pdf",
+      "locator": "PDF p. 16",
+      "firstSix": "10.45 In people with type 2",
+      "sha256": "a19cc893c84e40e8bbb474ca5100dd6054d1583dcd6403dbfa49b9dc697afe34"
     },
     "question/mcq-b6d72dfcfb409739ec7a3740/opening@cedb6efc0d3ca2280a1b137634ffea8f9ed41a2f42d12085ba611aa77a132832": {
       "source": "exam-cited/Stroke rehab handbook 2020 - 1 Clinical consequences.pdf",
@@ -98064,6 +99378,60 @@
       "firstSix": "Switch to DOAC if unable to",
       "sha256": "121480ef11d80696af873fea446d05dd599ad13f85ad58423d3742775944be9f"
     },
+    "question/mcq-c0ba94d8ea28f7d8b14e89bb/opening@43408ab33e4070248d968d6f119d7deb7f6178476f62fa22972f55d3225df4de": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1181",
+      "firstSix": "Hydralazine/nitrates In patients who are unable",
+      "sha256": "0dd9e2c7454dd6917ab38db602b6dbc14be0cf759c5a4e1945d03ecfee58f152"
+    },
+    "question/mcq-c0ba94d8ea28f7d8b14e89bb/opening@ee2ec55a13aa405c870639203ae3d2b6010c38779fddd75d4a2cbf86ec9098d1": {
+      "source": "guidelines/AHA-ACC-HFSA-2022-heart-failure-guideline-Heidenreich-fulltext.pdf",
+      "locator": "PDF p. 39",
+      "firstSix": "In patients with current or previous",
+      "sha256": "9beb49c616a7ddc87e6610bfe605c976cd27dbe91f0e4c1e3097878c9dbb6663"
+    },
+    "question/mcq-c0ba94d8ea28f7d8b14e89bb/option/0@eebd73879e90c3188758427a6d42cd98613f4e7c49b2b677ba18ae2cbb43082d": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1180",
+      "firstSix": "The major side effects of ARBs",
+      "sha256": "65b17de9cf08a14c01f644df496c13cabb3aa8a155e27961b623bd9eec3c9083"
+    },
+    "question/mcq-c0ba94d8ea28f7d8b14e89bb/option/1@173edebba57ba31cdbdc9f6871b73c434f66511f843148e46e21a44ccf9d99d6": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1180",
+      "firstSix": "ARNi therapy increases the risk of",
+      "sha256": "b2b0ff4f199d2c019f8cf35b85332192daa9569193ac3a234482287928caaa7b"
+    },
+    "question/mcq-c0ba94d8ea28f7d8b14e89bb/option/2@bd78756fa60c51b9f823c0400c4f7128b784d13891640edc78ab415b89e86257": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1183",
+      "firstSix": "However in patients with heart failure",
+      "sha256": "fc9f59495c6ee3c483968cadc37e7783d104acaf45c841295ea257864eefeb2b"
+    },
+    "question/mcq-c0ba94d8ea28f7d8b14e89bb/option/3@05a5ec267f5e024b7500f0fc2f9f821000d104f13a9d08ea96eb7ba537a660c9": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1182",
+      "firstSix": "The most common side effects associated",
+      "sha256": "ac78a3babee4d27b7142661572452b2a63c2b593376fb5282cef909bd4fbc5ee"
+    },
+    "question/mcq-c0ba94d8ea28f7d8b14e89bb/option/3@343df092474b7827ae4936fa0c06581ba689c8ce48140b4af1ee9b244b388cd0": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1182",
+      "firstSix": "For older patients treatment should begin",
+      "sha256": "8673ece0c18da2f41c78c1c612008ccbcc5eda87e228300e05fad01591a5e44c"
+    },
+    "question/mcq-c0ba94d8ea28f7d8b14e89bb/trap@5a3100072d95a0858017ac885c8775a8b1951508ff4bf827b3d69fa92aa1a95e": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1180",
+      "firstSix": "Notably ARBs bind directly to angiotensin",
+      "sha256": "e0a6f244c4854c1382e8f6f084c18ecf640ae193ad66ce4d043dabf6b43785a1"
+    },
+    "question/mcq-c0ba94d8ea28f7d8b14e89bb/trap@86dfaf1e7136a798e4f0983f3747e5f99151f8f9c4ee85bda68e62d1f06d4422": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1180",
+      "firstSix": "The major side effects of ARBs",
+      "sha256": "65b17de9cf08a14c01f644df496c13cabb3aa8a155e27961b623bd9eec3c9083"
+    },
     "question/mcq-c101e21709bfcd156a3906d1/opening@bf5379f781ec2e2177b5aa4b70f3cfc55195c404fda0c7fe0e0b8d43b705819f": {
       "source": "guidelines/PMC11157782-Parkinson-guideline-2024-fulltext.xml",
       "locator": "section: Pump therapies",
@@ -98183,6 +99551,48 @@
       "locator": "section: Q.4.c. What is the Difference Between Guided and Unguided DHIs?",
       "firstSix": "Guides are often helpful to motivate",
       "sha256": "bd8625358cf477929eeb1805bd097ee67b2aee399ca9687d601a5be2fd155ce0"
+    },
+    "question/mcq-c3651b79a2bff9be9d6167d3/opening@3a23cbe5296550fc0d232d00baa50de8ca1f85390831bdcb560e421fe0d86f53": {
+      "source": "guidelines/AHA-ACC-HFSA-2022-heart-failure-guideline-Heidenreich-fulltext.pdf",
+      "locator": "PDF p. 38",
+      "firstSix": "Spironolactone and eplerenone are partially excreted",
+      "sha256": "32bf9bedb308a97ac813adc0306f306e5c5c3e566ff4773dba3ab2b6e1f8bbe6"
+    },
+    "question/mcq-c3651b79a2bff9be9d6167d3/opening@fcbe05852eca8d31b872ec530ce4216206d32d0b48e4706cb8d0387743df5bb0": {
+      "source": "guidelines/KDIGO-2024-CKD-guideline.pdf",
+      "locator": "PDF p. 113",
+      "firstSix": "restriction may not be needed.546 556",
+      "sha256": "66bb167e32f6af960f07abb1565b69fb7224ee74f4e165d1031b59337286f483"
+    },
+    "question/mcq-c3651b79a2bff9be9d6167d3/option/0@0f1cf3dcc7a8d3d3fb40ecf89a3112e4b25f339e2f64b79da17bef679ba33949": {
+      "source": "guidelines/KDIGO-2024-CKD-guideline.pdf",
+      "locator": "PDF p. 113",
+      "firstSix": "Assess dietary potassium intake dietary referral",
+      "sha256": "66ab5812ebf657edb54ae29ea892980af9712fcfef824859554cbbe44f7954cc"
+    },
+    "question/mcq-c3651b79a2bff9be9d6167d3/option/1@e58985acf71e4d1b36f0bfa46e65661c582254ed8e3a17a9ac1173dd6c1cbac2": {
+      "source": "guidelines/KDIGO-2024-CKD-guideline.pdf",
+      "locator": "PDF p. 111",
+      "firstSix": "3.11.5 Dietary considerations In early stages",
+      "sha256": "63da7f4231da59519d11599ec46090e48e00fc31d707a6adb5f21aa25a3113c8"
+    },
+    "question/mcq-c3651b79a2bff9be9d6167d3/option/2@ddce0425a996f8c17fa8dbaabe2ab78f6ce65f5c2b6bc8d06387001d81fb073c": {
+      "source": "guidelines/AHA-ACC-HFSA-2022-heart-failure-guideline-Heidenreich-fulltext.pdf",
+      "locator": "PDF p. 38",
+      "firstSix": "Spironolactone and eplerenone are partially excreted",
+      "sha256": "32bf9bedb308a97ac813adc0306f306e5c5c3e566ff4773dba3ab2b6e1f8bbe6"
+    },
+    "question/mcq-c3651b79a2bff9be9d6167d3/option/3@58e2bbdf1e28397aff70e3401d4447c9e00c451010d3af6a551248fd20686165": {
+      "source": "guidelines/KDIGO-2024-CKD-guideline.pdf",
+      "locator": "PDF p. 44",
+      "firstSix": "Practice Point 3.6.3 Hyperkalemia associated with",
+      "sha256": "d167e5926d8a9dd5d1739ffcac43e1086e48e574ba4520f1374b8b3e7a15ebca"
+    },
+    "question/mcq-c3651b79a2bff9be9d6167d3/trap@6ced3e4d5ec5c95f37f93bd6c913b2f9af84cb42b3269408596cf5e74043b363": {
+      "source": "guidelines/KDIGO-2024-CKD-guideline.pdf",
+      "locator": "PDF p. 113",
+      "firstSix": "restriction may not be needed.546 556",
+      "sha256": "66bb167e32f6af960f07abb1565b69fb7224ee74f4e165d1031b59337286f483"
     },
     "question/mcq-c3b956f6f3a70dd997486623/opening@89fc30ef4ef11d578f545ab9d99519605f9c5c0c3d2f42ea98645e4abfef0ec1": {
       "source": "Hazzard 8e",
@@ -98657,6 +100067,48 @@
       "locator": "p. 695",
       "firstSix": "Do not rely on cultures of",
       "sha256": "059010c1d5a607b5f6dea67a0ae857aaffeccf2e3c94ae541156163803ab5feb"
+    },
+    "question/mcq-d059eb0d7f402b83c4d94667/opening@a096809c6b47e2e9dbdb8c125e7823e9a81f41bb4f812e4e4d524c0ea1531571": {
+      "source": "guidelines/AHA-ACC-HFSA-2022-heart-failure-guideline-Heidenreich-fulltext.pdf",
+      "locator": "PDF p. 38",
+      "firstSix": "Diarrhea causing dehydration or loop diuretic",
+      "sha256": "1e22b28e232a8ab445550cf15857bd6fba8d76af6106ffe8fae806182283cd61"
+    },
+    "question/mcq-d059eb0d7f402b83c4d94667/opening@c421c426402519e6b663a252e18ca3ae62954d54e760c1a6a879c51497161eaf": {
+      "source": "guidelines/AHA-ACC-HFSA-2022-heart-failure-guideline-Heidenreich-fulltext.pdf",
+      "locator": "PDF p. 38",
+      "firstSix": "The development of worsening renal function",
+      "sha256": "d6e11c282081e59146f9a1ab47eb5d083cda33ed654d589c9ed18b249ad5b495"
+    },
+    "question/mcq-d059eb0d7f402b83c4d94667/option/0@eec7ebe924e2dba6609f03a6266be4598aae072f0583d47af96a045d76122e95": {
+      "source": "guidelines/AHA-ACC-HFSA-2022-heart-failure-guideline-Heidenreich-fulltext.pdf",
+      "locator": "PDF p. 37",
+      "firstSix": "In patients taking MRA whose serum",
+      "sha256": "4a01b88bbd9fd5635bbfc24a15c7bd911976fb4d7225626cda6a59c289183c07"
+    },
+    "question/mcq-d059eb0d7f402b83c4d94667/option/1@17155e1c237b1d11d78fb1af6827fb6fb6910b29545c4d7c7c06f19d3b34c878": {
+      "source": "guidelines/AHA-ACC-HFSA-2022-heart-failure-guideline-Heidenreich-fulltext.pdf",
+      "locator": "PDF p. 38",
+      "firstSix": "Spironolactone and eplerenone are partially excreted",
+      "sha256": "32bf9bedb308a97ac813adc0306f306e5c5c3e566ff4773dba3ab2b6e1f8bbe6"
+    },
+    "question/mcq-d059eb0d7f402b83c4d94667/option/2@ee0bd37fa78e007f9bd81d233d922fdf354673470eeae373ff521bca300bfaa2": {
+      "source": "guidelines/AHA-ACC-HFSA-2022-heart-failure-guideline-Heidenreich-fulltext.pdf",
+      "locator": "PDF p. 38",
+      "firstSix": "The development of worsening renal function",
+      "sha256": "d6e11c282081e59146f9a1ab47eb5d083cda33ed654d589c9ed18b249ad5b495"
+    },
+    "question/mcq-d059eb0d7f402b83c4d94667/option/3@8837cc78d48f83c81d6ff8e8ed2f9632e83c7c900fce900272d5705f5a6d6fce": {
+      "source": "guidelines/AHA-ACC-HFSA-2022-heart-failure-guideline-Heidenreich-fulltext.pdf",
+      "locator": "PDF p. 38",
+      "firstSix": "Diarrhea causing dehydration or loop diuretic",
+      "sha256": "1e22b28e232a8ab445550cf15857bd6fba8d76af6106ffe8fae806182283cd61"
+    },
+    "question/mcq-d059eb0d7f402b83c4d94667/trap@5dd0c481a65d26a6bf9309d4e45aa025e4a882d61db8f13a7397850852f53ac6": {
+      "source": "guidelines/AHA-ACC-HFSA-2022-heart-failure-guideline-Heidenreich-fulltext.pdf",
+      "locator": "PDF p. 38",
+      "firstSix": "Diarrhea causing dehydration or loop diuretic",
+      "sha256": "1e22b28e232a8ab445550cf15857bd6fba8d76af6106ffe8fae806182283cd61"
     },
     "question/mcq-d0c5d42627ea2f42a7ec99e4/opening@07f0e73051fff81cba58d84c5203394130bd11d6e6b692985371bc8694b00a0f": {
       "source": "Hazzard 8e",
@@ -99233,6 +100685,54 @@
       "locator": "p. 689",
       "firstSix": "If the patient can tolerate or",
       "sha256": "cdf73cc694533ea30160bc78e9ea1e6765b85627a445db5ef59907864b1e5f3a"
+    },
+    "question/mcq-d9309635c16e119114246a78/opening@55d8c47ada0e003f66f382c24bb5120e02d57a644c26cd6f530c0974d0d273f0": {
+      "source": "guidelines/PMC4267409-Jonklaas-2014-ATA-guidelines-treatment-of-hypothyroidism-fulltext.html",
+      "locator": "section: Myxedema Coma",
+      "firstSix": "Thus the therapeutic endpoints in myxedema",
+      "sha256": "d8c95d65a59032fd4956f6820a8de9c4f501fc5e8c2c79b754c9dfa5e30f4b3d"
+    },
+    "question/mcq-d9309635c16e119114246a78/opening@76390f8e3e71bb9b592d49601d3f74e970b985644dac1b002e5250b33a4adf9f": {
+      "source": "guidelines/PMC4267409-Jonklaas-2014-ATA-guidelines-treatment-of-hypothyroidism-fulltext.html",
+      "locator": "section: Myxedema Coma",
+      "firstSix": "Serum thyroxine and triiodothyronine concentrations may",
+      "sha256": "78e9649bc12dcbe61b519e2186bf35bdac2b454903235433b05ec807860e6da4"
+    },
+    "question/mcq-d9309635c16e119114246a78/option/0@d29ce954d1d0b271ed328d241315604017c5c06d1afb629f2516774fceea3cf7": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1553",
+      "firstSix": "An initial dose of 200 to",
+      "sha256": "42af389dcd148334bf2e1113007fedd7215cc23d198c267e3eb96ea3d4cb10dd"
+    },
+    "question/mcq-d9309635c16e119114246a78/option/1@f3eb4486976faf6f3aa1d682718cdb2fd7efa4d60aba69a039f150db9939255c": {
+      "source": "guidelines/PMC4267409-Jonklaas-2014-ATA-guidelines-treatment-of-hypothyroidism-fulltext.html",
+      "locator": "section: Myxedema Coma",
+      "firstSix": "Measurement of thyroid hormones every 1",
+      "sha256": "2b5f5e8c5b741445ea1c496b0ac3325b3d7d53c9ead9d4da90fee192284ecc1a"
+    },
+    "question/mcq-d9309635c16e119114246a78/option/2@2b9691b42cdfdcf78ccf8d364e818d21415520d9b5e90e0edd88b6439777993b": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1553",
+      "firstSix": "The addition of a T3 preparation",
+      "sha256": "382ce995cfa5681c91cfeddc68b3d0288e022542bc84ef180233dc14433aed52"
+    },
+    "question/mcq-d9309635c16e119114246a78/option/3@e7878dba32db1fc6fbb220f291a82524bfd66c87f4e1c5610955537af1d528c9": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1552",
+      "firstSix": "TSH testing usually occurs 6 weeks",
+      "sha256": "73bd08cf8965b88d38f6630a612d551229f0bda402431f8d8bb87e315b03b61b"
+    },
+    "question/mcq-d9309635c16e119114246a78/trap@64bbd3718eb3aa2d57802bb79dfbdbd526155927553edcd576de0fc4f2122ad5": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1553",
+      "firstSix": "The addition of a T3 preparation",
+      "sha256": "382ce995cfa5681c91cfeddc68b3d0288e022542bc84ef180233dc14433aed52"
+    },
+    "question/mcq-d9309635c16e119114246a78/trap@cb26e2e69e1a065653811b3dd38e062ca94fc7f379e00e37f375702cfe0967df": {
+      "source": "guidelines/PMC4267409-Jonklaas-2014-ATA-guidelines-treatment-of-hypothyroidism-fulltext.html",
+      "locator": "section: Myxedema Coma",
+      "firstSix": "Serum thyroxine and triiodothyronine concentrations may",
+      "sha256": "78e9649bc12dcbe61b519e2186bf35bdac2b454903235433b05ec807860e6da4"
     },
     "question/mcq-d99f7cd7a21e8b1578796752/opening@96196ade752da99a5807880747b86a37c2571e1fd68e978c86c02202830647a4": {
       "source": "Hazzard 8e",
@@ -99900,6 +101400,54 @@
       "firstSix": "Continue the same therapy for people",
       "sha256": "7a1a163b16e05550bc7b29a89c9fa289a4a74dcfeaed40ffd7f1852bde0b60ab"
     },
+    "question/mcq-e706f5e097b419993dbd50c8/opening@53e925bc4aa700d744318245eb26ce4edac710dca74bb9311d2903c506a05522": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1180",
+      "firstSix": "Transition from ACE or ARB to",
+      "sha256": "f98d194f3abe95b011601ece6dfbd004e86c3447f5b2a7aceed6e3ee70ce90b3"
+    },
+    "question/mcq-e706f5e097b419993dbd50c8/opening@ba209120b32cff5d88f252030149635267613246b9acc165bb770d19aeacad50": {
+      "source": "guidelines/AHA-ACC-HFSA-2022-heart-failure-guideline-Heidenreich-fulltext.pdf",
+      "locator": "PDF p. 34",
+      "firstSix": "ARNi should not be administered concomitantly",
+      "sha256": "14293ceda3fefc191a56cfb5661c6e35122fb17407935a4834a232b2d123269a"
+    },
+    "question/mcq-e706f5e097b419993dbd50c8/option/0@7984436cb08b242d52fd2dc8ca781ba4f5624444b2915c3a1d36fb897913cb24": {
+      "source": "guidelines/AHA-ACC-HFSA-2022-heart-failure-guideline-Heidenreich-fulltext.pdf",
+      "locator": "PDF p. 34",
+      "firstSix": "ARNi should not be administered concomitantly",
+      "sha256": "14293ceda3fefc191a56cfb5661c6e35122fb17407935a4834a232b2d123269a"
+    },
+    "question/mcq-e706f5e097b419993dbd50c8/option/1@3f4e0af118c0ffa247446d47f05dcb2a7c7515fb4c413043fae5947c120e8067": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1181",
+      "firstSix": "Unless patients are transitioned to ARNi",
+      "sha256": "0b2d92ca4ecb58b7fdd7faea8cc0322dbd658d34f34d1fb6020aac5c97de9440"
+    },
+    "question/mcq-e706f5e097b419993dbd50c8/option/1@9a99d8d059d81e5789a059eba1af190575c47bd751b4514a080bca91a833975c": {
+      "source": "guidelines/AHA-ACC-HFSA-2022-heart-failure-guideline-Heidenreich-fulltext.pdf",
+      "locator": "PDF p. 34",
+      "firstSix": "ARNi should not be administered concomitantly",
+      "sha256": "14293ceda3fefc191a56cfb5661c6e35122fb17407935a4834a232b2d123269a"
+    },
+    "question/mcq-e706f5e097b419993dbd50c8/option/2@bb54e946c3641b5b540958ea7fad40e7425564a471fd7b47058e12d46e2bd41e": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1180",
+      "firstSix": "ARNi therapy increases the risk of",
+      "sha256": "b2b0ff4f199d2c019f8cf35b85332192daa9569193ac3a234482287928caaa7b"
+    },
+    "question/mcq-e706f5e097b419993dbd50c8/option/3@0e40b693f352443d3e084edcef1ab2ba5d1b4fd8a923d3378d74510e004f7778": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1180",
+      "firstSix": "The benefit was seen to a",
+      "sha256": "71550850b8777193d4653faddc14468e2e0594a837b4ab7478defed7c8e74990"
+    },
+    "question/mcq-e706f5e097b419993dbd50c8/trap@0150731c9d5dd63538280f26c964542f064de98312b9e69e66be03a4895ca21d": {
+      "source": "guidelines/AHA-ACC-HFSA-2022-heart-failure-guideline-Heidenreich-fulltext.pdf",
+      "locator": "PDF p. 34",
+      "firstSix": "ARNi should not be administered concomitantly",
+      "sha256": "14293ceda3fefc191a56cfb5661c6e35122fb17407935a4834a232b2d123269a"
+    },
     "question/mcq-e7987ed01fd936174a22e8f7/opening@72cda9596d983f065f5abc62767428c559ce55e0225c589f5122fc957d9c6ea1": {
       "source": "Hazzard 8e",
       "locator": "p. 1202",
@@ -100025,6 +101573,48 @@
       "locator": "section: SURGICAL TREATMENT",
       "firstSix": "Level II no change Principle Unless",
       "sha256": "6f0eb2d3fa4f48fd16b57915281cb2b41637b02b6caacdfdd9054d6851540c72"
+    },
+    "question/mcq-e9d8a7a8abf6bc9939d7553e/opening@36f7fdec89e30744bdc951ce4ad852fd558c153e7e3f1c9a01efe967b8b55044": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1183",
+      "firstSix": "However in patients with heart failure",
+      "sha256": "fc9f59495c6ee3c483968cadc37e7783d104acaf45c841295ea257864eefeb2b"
+    },
+    "question/mcq-e9d8a7a8abf6bc9939d7553e/opening@bde767d444397f391e547e6f3e801ea7023e0f58108b84b5d2e935ac3d7b5d96": {
+      "source": "guidelines/AHA-ACC-HFSA-2022-heart-failure-guideline-Heidenreich-fulltext.pdf",
+      "locator": "PDF p. 42",
+      "firstSix": "Second-generation dihydropyridine calcium channel blockers including",
+      "sha256": "483374ed98b9010600a40b7d9f04f6e201ab1d8f27287e7f8d80e6ed73c94e95"
+    },
+    "question/mcq-e9d8a7a8abf6bc9939d7553e/option/0@833132e78199293f55d3d04a5519cd3b0f889a0cc79aaa94acacf4d4b1205bbd": {
+      "source": "guidelines/ESC-2021-heart-failure-guideline-McDonagh-fulltext.pdf",
+      "locator": "PDF p. 63",
+      "firstSix": "Diltiazem and verapamil increase HF-related events",
+      "sha256": "be2b64f25aa2cabf37ba1ea085ac04db0b6b4957e03ac1ee4d1fcf7ab7ac4c80"
+    },
+    "question/mcq-e9d8a7a8abf6bc9939d7553e/option/1@4b3444b5a72a177421a899f65d0d80c5b412719c1618cbc127c8308bd154504d": {
+      "source": "guidelines/ESC-2021-heart-failure-guideline-McDonagh-fulltext.pdf",
+      "locator": "PDF p. 63",
+      "firstSix": "presence and extent of CAD and",
+      "sha256": "8c7f81ba97fabea2459cd624ef1e1fc2c8cf026836c1e4bad0bc98fdd2e7fdaf"
+    },
+    "question/mcq-e9d8a7a8abf6bc9939d7553e/option/2@e4dfb1223a07117ce4cce92f89243e589410e8a85d0f438f1845e6c61785c22a": {
+      "source": "guidelines/AHA-ACC-HFSA-2022-heart-failure-guideline-Heidenreich-fulltext.pdf",
+      "locator": "PDF p. 42",
+      "firstSix": "Nondihydropyridine calcium channel blockers diltiazem and",
+      "sha256": "05871efed8d5d28ca3f7efc38e3f6358de271bcafea68e603a3da8ff68237870"
+    },
+    "question/mcq-e9d8a7a8abf6bc9939d7553e/option/3@7d21add5fe64a8a18d1c12b79294177623d0f30cb5f70a1392206eddb0e8f5e3": {
+      "source": "guidelines/ESC-2021-heart-failure-guideline-McDonagh-fulltext.pdf",
+      "locator": "PDF p. 63",
+      "firstSix": "presence and extent of CAD and",
+      "sha256": "8c7f81ba97fabea2459cd624ef1e1fc2c8cf026836c1e4bad0bc98fdd2e7fdaf"
+    },
+    "question/mcq-e9d8a7a8abf6bc9939d7553e/trap@e16459159e5e971f919fd3372be56fa6981b9429246845cdaf76abf36d0b6767": {
+      "source": "guidelines/ESC-2021-heart-failure-guideline-McDonagh-fulltext.pdf",
+      "locator": "PDF p. 63",
+      "firstSix": "Diltiazem and verapamil increase HF-related events",
+      "sha256": "be2b64f25aa2cabf37ba1ea085ac04db0b6b4957e03ac1ee4d1fcf7ab7ac4c80"
     },
     "question/mcq-eac0f02677e2874611baa511/opening@151ab4d19e74342c931db63b66d200d71a3b0c1265200f8c63f22c4509203429": {
       "source": "guidelines/PMC11561004-PD-motor-guideline-2024-fulltext.xml",
@@ -100206,6 +101796,48 @@
       "firstSix": "In the DTD model the therapeutic",
       "sha256": "514db9a18db82cd3b903e71afaa46f49aaf513d7f6a907fc9e1c95c26627171e"
     },
+    "question/mcq-ed3da41820b68acbe0dd7950/opening@3d33cf32bfb517be50a19366f47d5eb6aabb338b070a7e580c14e3687bd7f94c": {
+      "source": "guidelines/AHA-ACC-HFSA-2022-heart-failure-guideline-Heidenreich-fulltext.pdf",
+      "locator": "PDF p. 77",
+      "firstSix": "Because the treatment of obstructive sleep",
+      "sha256": "65ee9c4bbf08cc75da8a91f200dba59c10c4ecb31182e32e259fd01919c86b5e"
+    },
+    "question/mcq-ed3da41820b68acbe0dd7950/opening@e202b9aa064105f55443fea14ede2c1dd0ec3b9496a5e6f178a47f6f9abf4727": {
+      "source": "guidelines/ESC-2021-heart-failure-guideline-McDonagh-fulltext.pdf",
+      "locator": "PDF p. 73",
+      "firstSix": "However overnight polysomnography remains the definitive",
+      "sha256": "f4157f2ed957988ff50b5a81ae21fcf045a225752d5b85a6ea2f714e4ae0e86f"
+    },
+    "question/mcq-ed3da41820b68acbe0dd7950/option/0@30a7263f3eb0c718392f1b98979df2db37a21fbdfada6f1681a5e5dfab8d37ca": {
+      "source": "guidelines/ESC-2021-heart-failure-guideline-McDonagh-fulltext.pdf",
+      "locator": "PDF p. 73",
+      "firstSix": "Questionnaires are instrumental in identifying patients",
+      "sha256": "2cc1340d3b9dd2c77271f4f983b532e476ec446c52730365d93acd2636483465"
+    },
+    "question/mcq-ed3da41820b68acbe0dd7950/option/1@d04bb76925f7457f05a665331cd20482e702e140cab3941803e21f6aaaa7befc": {
+      "source": "guidelines/ESC-2021-heart-failure-guideline-McDonagh-fulltext.pdf",
+      "locator": "PDF p. 73",
+      "firstSix": "Other measurements of sleep quality and",
+      "sha256": "d35f3fef2e68ce7ac01b29dd9d52a047e80350cdf0a419eede532613ad275e4e"
+    },
+    "question/mcq-ed3da41820b68acbe0dd7950/option/2@25b070f0e8424aa1cec4db78e33fe6f9cec6a3fa46f534c0f1796f2f8261ba0d": {
+      "source": "guidelines/AHA-ACC-HFSA-2022-heart-failure-guideline-Heidenreich-fulltext.pdf",
+      "locator": "PDF p. 77",
+      "firstSix": "In patients with HF daytime sleepiness",
+      "sha256": "544928e472e334810822fcaaf015912504430587bc0405a17afd38984b4ddc8a"
+    },
+    "question/mcq-ed3da41820b68acbe0dd7950/option/3@18f6c8e506e4c415f0ce9ebbd8d4656635c3f8ce2788edac47f36b3f6f9e7e5d": {
+      "source": "guidelines/AHA-ACC-HFSA-2022-heart-failure-guideline-Heidenreich-fulltext.pdf",
+      "locator": "PDF p. 75",
+      "firstSix": "In patients with HF and suspicion",
+      "sha256": "4349563ca8ecd34a32632dbb15c73c4271f34c706e06bb70da636f1687315dd0"
+    },
+    "question/mcq-ed3da41820b68acbe0dd7950/trap@38dac51a39b19c9451ee3fde07516ee199db7ab07451f43934a6467c012731c4": {
+      "source": "guidelines/ESC-2021-heart-failure-guideline-McDonagh-fulltext.pdf",
+      "locator": "PDF p. 73",
+      "firstSix": "Other measurements of sleep quality and",
+      "sha256": "d35f3fef2e68ce7ac01b29dd9d52a047e80350cdf0a419eede532613ad275e4e"
+    },
     "question/mcq-ee71416e707d0535be5626cd/opening@6ef17b1e9e0a5ace0afc24cbcfdc7dadeb973a24b58c5102726ced0848788fca": {
       "source": "guidelines/NICE-NG136-hypertension-in-adults-recommendations.html",
       "locator": "section: 1.1.6",
@@ -100332,6 +101964,48 @@
       "firstSix": "This stage should not be used",
       "sha256": "ad7082695dc106fae73ca3b45c04ddee27378be7f11774b496b8c8d058ca12b9"
     },
+    "question/mcq-f1479e80b1cd341e053326eb/opening@215132251cb96efc5e1ac96245845825b4709917adf9a5c9d5a1ba5ae9cf4c08": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1188",
+      "firstSix": "A randomized crossover trial of isosorbide",
+      "sha256": "229fb599e0e136597bf4eb6c13f03bf056d419857790f4e26f93207148ba4859"
+    },
+    "question/mcq-f1479e80b1cd341e053326eb/opening@8f277fb1e84ab39fd7256e4dc32fd45585d0d9dc0caa398b49da61b59e718bee": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1188",
+      "firstSix": "As a result use of nitrates",
+      "sha256": "bebfe73f4d45dcb63041348a4232d509fa30dfee9810cf3f4da58497bf242c4b"
+    },
+    "question/mcq-f1479e80b1cd341e053326eb/option/0@e666a20cfffd7733d335f138a5b2b0a791306e069c3be880e0a8e0a8dcb0acf2": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1187",
+      "firstSix": "For these reasons nitrates may serve",
+      "sha256": "e8c0dda2cf00b47e5a291cca03676eea220693988165754e602e0f1e1ef36fab"
+    },
+    "question/mcq-f1479e80b1cd341e053326eb/option/1@5f0faf69b5c261ab4a44f72cecd51e837351e308760c069a2b6da1737798a9d6": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1188",
+      "firstSix": "However in the RELAX trial which",
+      "sha256": "b44f906031d71ee1f68693ca109285e5804c96e3a0e73cc9114d20c65d0b5315"
+    },
+    "question/mcq-f1479e80b1cd341e053326eb/option/2@d37a0882e3ae2a6ddc3276e9c75a32819c3de5cedf36216ec9ffd44abca18cfb": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1182",
+      "firstSix": "Diuretics Diuretics are the most effective",
+      "sha256": "098025cc872e8c9eafbad382708bbd4a18ccbefc529f7db222a2e786a1817fbf"
+    },
+    "question/mcq-f1479e80b1cd341e053326eb/option/3@e12c2e2633bb27b8498a63891f4674214de599d81e170848bce91f0e5cb8025e": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1188",
+      "firstSix": "As a result use of nitrates",
+      "sha256": "bebfe73f4d45dcb63041348a4232d509fa30dfee9810cf3f4da58497bf242c4b"
+    },
+    "question/mcq-f1479e80b1cd341e053326eb/trap@2f6a8640d93fb419c6d3371e08fc9f5d4f88876307325421b56958e203682900": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1187",
+      "firstSix": "However nitrates also have the potential",
+      "sha256": "5bbd48ee7943e065571e26c8bdb494295b776d0c35efe2946a6246653793c45e"
+    },
     "question/mcq-f1c3a5bc15d26f12564b740c/opening@09125546029c725ec43b8f01f5877e316c07d25b0d7de020bbc08b72c0b21dda": {
       "source": "guidelines/FDA-label-Reglan-metoclopramide-tablets-openFDA.json",
       "locator": "section: warnings_and_cautions",
@@ -100415,6 +102089,48 @@
       "locator": "PDF p. 11",
       "firstSix": "However no support surface can entirely",
       "sha256": "5d2c9830b4b95664bb27124cbd2164f002103e0f3c297aee271672f8690a07a6"
+    },
+    "question/mcq-f27931ddb2ff92362de32e91/opening@5d7a6ae8365652f8ddf3a1f7b9c4e430a2013d51c948add474d700ed12d151b8": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1243",
+      "firstSix": "First GOLD defines a reduced FEV1/FVC",
+      "sha256": "3c69a562ecf4708a2d9b98fcb9ff3ae44e120b1a5ad837bc32c51a560449a54f"
+    },
+    "question/mcq-f27931ddb2ff92362de32e91/opening@95786de8d06f4ce2ce6e3dbba5f4c24c31c727ae4f5a7636a0914ad106666841": {
+      "source": "guidelines/ESC-2021-heart-failure-guideline-McDonagh-fulltext.pdf",
+      "locator": "PDF p. 73",
+      "firstSix": "For adequate interpretation it should be",
+      "sha256": "1d26888eb8cb74e2e2b2221cb65f711606a699a5fb1677e391af82596fdc7e79"
+    },
+    "question/mcq-f27931ddb2ff92362de32e91/option/0@47969aed9755917a631413b5f152e81a8eb0ffaacabaa4b593a5375884c530be": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1243",
+      "firstSix": "First GOLD defines a reduced FEV1/FVC",
+      "sha256": "3c69a562ecf4708a2d9b98fcb9ff3ae44e120b1a5ad837bc32c51a560449a54f"
+    },
+    "question/mcq-f27931ddb2ff92362de32e91/option/1@608346d7ded4a8b6b1b8c3df76132272347add9fd561b679a55580357ff1914f": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1244",
+      "firstSix": "First individuals with symptoms of chronic",
+      "sha256": "4441cb6b687f0c1954f3452dc662df2fe8dea5c191d11303093622d541aa938c"
+    },
+    "question/mcq-f27931ddb2ff92362de32e91/option/2@73c2e8f9cd65b62d0e8b52b464a75106609486cb112280690c93277135336e22": {
+      "source": "guidelines/ESC-2021-heart-failure-guideline-McDonagh-fulltext.pdf",
+      "locator": "PDF p. 73",
+      "firstSix": "If there is uncertainty about the",
+      "sha256": "dd9365ebda20ab285dd526909e9eb4d53e03cc37284c47430dfcf6f16115e440"
+    },
+    "question/mcq-f27931ddb2ff92362de32e91/option/3@957aa650358c366f0960e37dde1db52ba792ffac96e2f482cd68435d11363f45": {
+      "source": "guidelines/ESC-2021-heart-failure-guideline-McDonagh-fulltext.pdf",
+      "locator": "PDF p. 73",
+      "firstSix": "For adequate interpretation it should be",
+      "sha256": "1d26888eb8cb74e2e2b2221cb65f711606a699a5fb1677e391af82596fdc7e79"
+    },
+    "question/mcq-f27931ddb2ff92362de32e91/trap@2a2d19e68c26c370cecaef4961749342177fade84c2e93c647742366f31e015a": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1243",
+      "firstSix": "Clinical guidelines therefore recommend that spirometry",
+      "sha256": "ab84df4b79c59e08fd14e8b0174620fc3b3c4ba579b05eca1b1b29447494ddc4"
     },
     "question/mcq-f2b2f0b759bc2f35930412a8/opening@633504db8ea7546e4d1d7343e20622fd34ec539a7be3816cffd0ed6c6f07837d": {
       "source": "exam-cited/Medications - Choosing Wisely AGS 2014.pdf",
@@ -101099,6 +102815,48 @@
       "locator": "section: TABLE 4.",
       "firstSix": "50 Eyelid opening apraxia is an",
       "sha256": "4d98388a4e1c523ec579c2d809decf3376d8e1667bbcaf57528ce7b69d20b943"
+    },
+    "question/mcq-ff2140c67b189b2ccab39f72/opening@2dbefd7df47f4a6fceb94b6b24dd4d73bf104505d3192e518cef09c4ed4e5e38": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1173",
+      "firstSix": "Even β-blockers including ophthalmologic agents and",
+      "sha256": "2a30ba890c8c45a488831307af6b079e3724b9ba4912f052ab170f9986070e65"
+    },
+    "question/mcq-ff2140c67b189b2ccab39f72/opening@d73ff0ab9fed72a8f5244ed59d8bbf93caef860c01b3f44424a56880fa1c0454": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1179",
+      "firstSix": "Contraindications to the use of β-blockers",
+      "sha256": "bd11a5be26f48174cd4bc3bcec8468a8003053261be18842122d5f430c8e8f3d"
+    },
+    "question/mcq-ff2140c67b189b2ccab39f72/option/0@83f4d1859128b1b7b8be21444a9d69866a176bdf34ffc06d7ad14653804fc2c8": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1172",
+      "firstSix": "Other cardiac causes include ventricular arrhythmias",
+      "sha256": "dc2273dbb87fbfaf922e3caf58b70edb3cc8507ce6f7db5d03b7b1ccc4334b47"
+    },
+    "question/mcq-ff2140c67b189b2ccab39f72/option/1@27ddf79dc353404e0fffa02f4567a0773341310f439e4e8e9dc0943f2df4822c": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1173",
+      "firstSix": "Nonsteroidal anti-inflammatory drugs NSAIDs are one",
+      "sha256": "f1f804423db79fd029e6cd44493e67c7b1e32e5151d26b3faf99c8ae66175190"
+    },
+    "question/mcq-ff2140c67b189b2ccab39f72/option/2@5d41fcd0cc6cf171d3341c26980a4fcec71f8c36a1ccd34e4c64372f8b8e2682": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1173",
+      "firstSix": "Insulin-sensitizing thiazolidinediones rosiglitazone and pioglitazone can",
+      "sha256": "b19d29fee534522f1381cac6c0f3b7865f316079edd7e35d898b24199710b513"
+    },
+    "question/mcq-ff2140c67b189b2ccab39f72/option/3@d1b2fb3a189241b63a7751c8a7bc4da95aaf1be045947fac208e0f67bec64de9": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1173",
+      "firstSix": "Corticosteroids and estrogen preparations can also",
+      "sha256": "8aa0bf79ba500f3e6b55fbd7f64ea320a8eb8c519daf314ba8127ecc84d449cf"
+    },
+    "question/mcq-ff2140c67b189b2ccab39f72/trap@57b7a1f4557300f5ce404b334b3442c43f69b0edea123322c1351ac51e0f26c3": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1173",
+      "firstSix": "Insulin-sensitizing thiazolidinediones rosiglitazone and pioglitazone can",
+      "sha256": "b19d29fee534522f1381cac6c0f3b7865f316079edd7e35d898b24199710b513"
     }
   },
   "corrections": {
@@ -101763,12 +103521,12 @@
       "issue": "explain-q2#68"
     },
     "question/mcq-590b9024bfeb4c6e40844855": {
-      "change": "059cf80881487fd40967da5c35ceb50bee614039a2f964253804765a77c32ad0",
-      "issue": "explain-q2#58"
+      "issue": "rewrite-16/congestion-despite-hyponatremia",
+      "change": "b86c1c3fad3b80f95cd3149a29014b8cd1744e615a064c410629997908ea24b2"
     },
     "question/mcq-5980997a3a7efa47f060050c": {
-      "change": "b4013b51d372cebfd96e41a5a509e7a9181658cbc76f0842f55bb1e5ef2f3ab2",
-      "issue": "explain-q1#25"
+      "issue": "rewrite-16/follow-up-after-assessment",
+      "change": "0151a593a420cb3a5a81af5166f373b02cef561f7b6bb43a1322eaf143639c22"
     },
     "question/mcq-59f329c45d213b5d9c08400d": {
       "change": "84628f6d3b4426f9f19fee077d5e0d441e728613362e268eda72986e116b5404",
@@ -102639,8 +104397,8 @@
       "issue": "explain-q3#83"
     },
     "question/mcq-8c5c05e0956051d1b98307be": {
-      "change": "0f82e22648cea9fdff8957a4484c2c8ece68b44124a5e131078b2a12f203298c",
-      "issue": "explain-q4#45"
+      "issue": "rewrite-16/asymptomatic-pressure",
+      "change": "f07fc3d55dcc6d5e619043da24bd2cb27c75102fde42144e53c04210879380dd"
     },
     "question/mcq-8c9797591f63ff3d23bc45b1": {
       "change": "02e1bad81e4bf07b11ce1f7bbb3ff6e2e7c651f47dec2e4b730b68fb36118083",
@@ -103687,8 +105445,8 @@
       "issue": "explain-p1#52"
     },
     "question/mcq-c3651b79a2bff9be9d6167d3": {
-      "change": "a6a0645f61fe04bdfcb15eb57f201929e376d356f47454ad05b1f8b69f8480cb",
-      "issue": "explain-p1#37"
+      "issue": "rewrite-16/potassium-source",
+      "change": "4bae8d13faad5c1f3e6c3c0874a89776162cb004e091292f395c2e990de73b9d"
     },
     "question/mcq-c49291f4ec6d557db5a215f2": {
       "change": "1c4cafc514545d4c3ca7a5109feecec2d45b47c31982c0551cfa1f458864c010",
@@ -107235,8 +108993,8 @@
       "change": "c354951ee855f42e1900c3e3880a81c1774f7bc609c24c7507f00f4c7549acd8"
     },
     "question/mcq-44e34384ad2fffde28fcdbb9": {
-      "issue": "depth-d6#37",
-      "change": "433db1430ff0a0c95ccc244adde0dad0093e4c7cef03dde415ff40d73bd9ab33"
+      "issue": "rewrite-16/remote-angioedema",
+      "change": "6bcdb02061eb4cd83043ba22928f4fbabeb43064470cc89f1c29f8266bfaf43a"
     },
     "question/mcq-572354876b00f8cddc2fdaba": {
       "issue": "depfix#11",
@@ -107863,8 +109621,8 @@
       "issue": "depth-w2#10"
     },
     "question/mcq-9fe5339f7b1bebfb383f7f8a": {
-      "change": "09b3e3163cfa6c72a0c28c34a74ad06def24eee884731937c43dbf64d160e4a5",
-      "issue": "depth-w2#27"
+      "issue": "rewrite-16/timing-and-adherence",
+      "change": "98be1f5931fb3b1b572559ab3a719080cae25e6100129d706ec0552a22db6360"
     },
     "question/mcq-a2b1bfdffef59b162a8dbd0c": {
       "issue": "rewrite-7/dementia-treatment-staging",
@@ -110131,8 +111889,8 @@
       "issue": "depth-w16#17"
     },
     "question/mcq-d9309635c16e119114246a78": {
-      "change": "a224a575b54ab50784e09ddd18be03ac24891a699b309caa6caafa116eb2804a",
-      "issue": "depth-w16#56"
+      "issue": "rewrite-16/cardiac-risk-during-replacement",
+      "change": "f0f297c2da3d3969e8cd4edb5fa5de5155915f1ad602f205a1fe33ded4b81e0b"
     },
     "question/mcq-dbb934b7ace8c448489dcf01": {
       "change": "6de09b9decf2f6f845ce9893680a83def43da60d6efb3ece19d3fcd8129a5665",
@@ -110287,8 +112045,8 @@
       "change": "ea6ee998aad1b79dea54f951e04f3553198b7e0765d517c1684f48c7828aa925"
     },
     "question/mcq-f27931ddb2ff92362de32e91": {
-      "change": "38aa2c3a6e5fffe42d40c39dd96d21e2f85730ebeba2abbd420c753d85e280e3",
-      "issue": "depth-w17#49"
+      "issue": "rewrite-16/pulmonary-congestion-and-spirometry",
+      "change": "5fcc40fd633039531daa87d009d62a00a89c5bd6da9e3deb82ce1791ab901d84"
     },
     "question/mcq-f4552975d35f52a2deeae022": {
       "change": "0664b40a0376c81f8f266c22e10e790e3e4fc5871e0703a90ae111067ad5be63",
@@ -110627,8 +112385,8 @@
       "change": "3eb71d8d89535f72859460d805def4a7f62d1473926e6a88fd4e2dd8a8b3d5c3"
     },
     "question/mcq-783cfde2e8c48a3d0c2ff919": {
-      "change": "a7b8d6e51e5d0208262b15b4e3bcd832ab143b0ecb5882378a191a656ae2c765",
-      "issue": "depth-w20#47"
+      "issue": "rewrite-16/residual-sinus-rate",
+      "change": "45902bb5beb1bbd77701cb663f28bff226eba03e7858b4bb709b56ff23c5ca56"
     },
     "question/mcq-81988966178bdb50332960b9": {
       "change": "f01477970fd11f58b43f1b4ec8b8b71503be97f446b46971a1c557a76f513c3f",
@@ -111586,6 +113344,10 @@
       "issue": "rewrite-12/target-wake-time",
       "change": "3e5fba6059c48ff0cc53d27c4ad4e4a88fa083f98403cd470921a6234ce04148"
     },
+    "question/mcq-06904073587afdefa921b1d9": {
+      "issue": "rewrite-16/endocrine-intolerance",
+      "change": "fe48329b6035b3f8852573e5c705a877ddb7b4b2900df6007e3f065c552cff43"
+    },
     "question/mcq-07fe2e1a5ab3a4dfc9a75e19": {
       "issue": "rewrite-13/mood-versus-intake",
       "change": "0a0002801eec8363815857e409491efd96879ef5fa8761eeea2c830fee59400f"
@@ -111670,6 +113432,10 @@
       "issue": "rewrite-12/prolonged-sleep-counseling",
       "change": "6b75d060051de050c7b521effc20d82e6ab43360c08edbaa19be1c54ef9a191c"
     },
+    "question/mcq-3c86ef89ef6a414026d4e589": {
+      "issue": "rewrite-16/early-fatigue",
+      "change": "60f3395d8adc14c2efc0cc98a980c9b621afa88384801c16b6678be715f08737"
+    },
     "question/mcq-4046487b249c57bca45cd1f8": {
       "issue": "rewrite-14/reading-disability",
       "change": "00d865f596415b10da69fd1c1f845ad4e3d7eea5102e6fe5c90f43a32890ae65"
@@ -111685,6 +113451,10 @@
     "question/mcq-44d79dcde76dfa086cc513c8": {
       "issue": "rewrite-11/stable-remission-endpoint",
       "change": "318d75b8cba6a6ae18132372882997d18771596a756b06f2e3e197e8511fa540"
+    },
+    "question/mcq-45e3a5e9829e912ef856d828": {
+      "issue": "rewrite-16/fasting-safety",
+      "change": "4b07d66ae9edd1b646133e4cc9f8577dca12cb84b87c855e7110f1193433b0ee"
     },
     "question/mcq-4892f6efb4ed6af0a6b2d356": {
       "issue": "rewrite-12/inpatient-cognitive-prevention",
@@ -111730,6 +113500,10 @@
       "issue": "rewrite-11/modifiable-distress",
       "change": "e6f7de28db7780a5b70f5738d3b4e85808bb6911a4712ced5067a0eb810062ec"
     },
+    "question/mcq-60eca205784455cbcd4cafdf": {
+      "issue": "rewrite-16/renal-suitability",
+      "change": "eaee538e14fc4745438ab25aa389e12585a6877257521c8260923a73f74f1594"
+    },
     "question/mcq-616924f78920339a5d333846": {
       "issue": "rewrite-900/blinded-choice-outlier",
       "change": "89fc9c470eec547c429eafcecc87656bd0c7bf061f1480b6c14629f0a676f1e2"
@@ -111757,6 +113531,10 @@
     "question/mcq-6aad259318f254e5efab54c9": {
       "issue": "rewrite-12/socket-decision",
       "change": "6801b977cabe6ad61801f2c0ec45e01a3b50966d3129d0c5e87fe5cb7c1ecb2e"
+    },
+    "question/mcq-6ba9a615646163dee9cae392": {
+      "issue": "rewrite-16/improved-systolic-function",
+      "change": "8519b83e64b38374513446320727a585e653f7ee9a5b92e2f43ca3b819c0e551"
     },
     "question/mcq-6e31836e7631d476f39cb0b7": {
       "issue": "rewrite-11/augmentation-falls",
@@ -111822,6 +113600,14 @@
       "issue": "rewrite-11/fluoxetine-high-dose",
       "change": "8391c91b1ca55ed70d759d1bae4b3aa3ca23b3fa909ad5a68cbc1dbfb1b06033"
     },
+    "question/mcq-ab5a80a880b0ef151fe7c73a": {
+      "issue": "rewrite-16/postinfarction-indication",
+      "change": "8ebf7f736f3585c8694d48cc95fb0633332e173b8144764eaf6e7304ced677e6"
+    },
+    "question/mcq-ada79917b3d472d0864a4bc6": {
+      "issue": "rewrite-16/early-filtration-change",
+      "change": "48ea9d6fc20fc736be8f96ceea5cb78401ddcc5feeeab9704369b3ea858903c0"
+    },
     "question/mcq-ae24b03900ad737e8c8645cb": {
       "issue": "rewrite-15/inadequate-early-diuresis",
       "change": "6c4d5bce4f628f42f2db33d267e1e71a16b96b7562474523f8f68a4bac52160e"
@@ -111850,6 +113636,14 @@
       "issue": "rewrite-900/blinded-choice-convergence",
       "change": "8a6ba16691bfe6af44eff2617bd8d72a5898dfaa6b1bc873625ac878fa6f3f89"
     },
+    "question/mcq-c0ba94d8ea28f7d8b14e89bb": {
+      "issue": "rewrite-16/vasodilator-alternative",
+      "change": "09644ed08144c3ecf5317fdd54e2c55bf970e44f7b8daa46946f6764fb1259ea"
+    },
+    "question/mcq-d059eb0d7f402b83c4d94667": {
+      "issue": "rewrite-16/intercurrent-illness",
+      "change": "ff1aafc1ee81b2a1a854f72b12ec54e8cc3282b2a653e15f973cf84c0bdb50c9"
+    },
     "question/mcq-d0f16c346bd60cca46f1f29f": {
       "issue": "rewrite-900/masked-asymmetry",
       "change": "4ac1bee207159d3ec723c7bd4a064ce85d036f654bb1287f09b7029dd5e94c8c"
@@ -111877,6 +113671,10 @@
     "question/mcq-e0281183e7fd26e485f88c2d": {
       "issue": "rewrite-15/resynchronization-referral",
       "change": "ee1dc311e357cbe625628736a96f0410d8a370986ebe413bf6492df1ffc32acd"
+    },
+    "question/mcq-e706f5e097b419993dbd50c8": {
+      "issue": "rewrite-16/unsafe-transition",
+      "change": "1a5c5bf1409e8c0c24edc37c8c19f573e3ddb15188786c4ae4ecda5184c1d4fb"
     },
     "question/mcq-eb632e618b15f7d9c30f0214": {
       "issue": "rewrite-11/early-agitation",
