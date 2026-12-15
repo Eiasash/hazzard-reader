@@ -590,14 +590,18 @@
   },
   "mcq-0f379d4cc1e8545a79a292fb": {
     "stored": {
-      "ref": "Hazzard 7e · p. 1087"
+      "chapter": "97",
+      "chapterTitle": "Aging of the Endocrine System and Non-Thyroid Endocrine Disorders",
+      "topic": 76
     },
     "paper": {
-      "ref": "Hazzard 7e · Table 108-7"
+      "chapter": "39",
+      "chapterTitle": "Systems Physiology of Aging and Selected Disorders of Homeostasis",
+      "topic": 76
     },
-    "basis": "Eias 15.12.2026: 2020_refs.pdf p. 3 Q76 prints 'HAZZARD טבלה 108-7' (Table 108-7); the stored 'p. 1087' was a misread.",
-    "paperFile": "2020_refs.pdf",
-    "page": 3
+    "basis": "Eias 15.12.2026: re-filed to ch. 39 (water and sodium conservation, Hazzard pp. 586, 588); topic unchanged; wording, options and key unchanged. Earlier approval on this item, already released: {\"ref\": \"Hazzard 7e · p. 1087\"} -> {\"ref\": \"Hazzard 7e · Table 108-7\"} (Eias 15.12.2026: 2020_refs.pdf p. 3 Q76 prints 'HAZZARD טבלה 108-7' (Table 108-7); the stored 'p. 1087' was a misread.)",
+    "paperFile": "2020_paper.pdf",
+    "page": 31
   },
   "mcq-7b2b812163373e9d00543031": {
     "stored": {
@@ -4246,5 +4250,50 @@
     "basis": "Eias 15.12.2026: reference line matched to the printed IMA reference list (read on the rendered page).",
     "paperFile": "stage-a-basic-track/2025/references.pdf",
     "page": 3
+  },
+  "mcq-7b6cc300fca7b2feb736490d": {
+    "stored": {
+      "chapter": "27",
+      "chapterTitle": "PERIOPERATIVE CARE: EVALUATION AND MANAGEMENT",
+      "topic": 38
+    },
+    "paper": {
+      "chapter": "74",
+      "chapterTitle": "Coronary Heart Disease and Dyslipidemia",
+      "topic": 38
+    },
+    "basis": "Eias 15.12.2026: re-filed to ch. 74 (pharmacologic stress imaging when the patient cannot exercise, Hazzard p. 1138); topic unchanged; wording, options and key unchanged.",
+    "paperFile": "2022_paper.pdf",
+    "page": 3
+  },
+  "mcq-241d17b10ca8797e300714dc": {
+    "stored": {
+      "chapter": "65",
+      "chapterTitle": "Major Depression",
+      "topic": 7
+    },
+    "paper": {
+      "chapter": "60",
+      "chapterTitle": "Behavioral Symptoms of Dementia and Psychoactive Drug Therapy",
+      "topic": 7
+    },
+    "basis": "Eias 15.12.2026: re-filed to ch. 60 (paroxetine's anticholinergic effects, Hazzard p. 930); topic unchanged; wording, options and key unchanged.",
+    "paperFile": "2022_paper.pdf",
+    "page": 32
+  },
+  "mcq-4641bad3c4f4169ea022ed51": {
+    "stored": {
+      "chapter": "65",
+      "chapterTitle": "Major Depression",
+      "topic": 7
+    },
+    "paper": {
+      "chapter": "60",
+      "chapterTitle": "Behavioral Symptoms of Dementia and Psychoactive Drug Therapy",
+      "topic": 7
+    },
+    "basis": "Eias 15.12.2026: re-filed to ch. 60 (paroxetine's anticholinergic effects and delirium, Hazzard p. 930); topic unchanged; wording, options and key unchanged.",
+    "paperFile": "2024b_paper.pdf",
+    "page": 23
   }
 }
