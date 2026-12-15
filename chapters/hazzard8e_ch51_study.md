@@ -107,7 +107,7 @@ A **wrist, vertebral, or hip fragility fracture** mandates drug therapy without 
 
 Examine patients routinely for height loss, progressive kyphosis, and occiput-to-wall distance to find silent vertebral fractures.
 
-> Current practice (not the book): Image the spine if height loss reaches **4 cm or more**. Treat after a **hip or vertebral** fracture regardless of BMD. For proximal humerus, pelvis, or distal forearm fractures, treat if osteopenic; individualize if BMD is normal — UK National Osteoporosis Guideline Group (NOGG); Osteoporosis Clinician's Guide (LeBoff et al.).
+> Current practice (not the book): Image the spine if height loss reaches **4 cm or more**. Treat after a **hip or vertebral** fracture regardless of BMD. For proximal humerus, pelvis, or distal forearm fractures, treat if osteopenic; individualize if BMD is normal. — UK National Osteoporosis Guideline Group (NOGG), 2022; Osteoporosis Clinician's Guide (LeBoff et al.), 2022.
 
 ### Secondary causes of osteoporosis
 
@@ -229,7 +229,7 @@ no: Screen women >65 yr, at-risk postmenopausal women <65 yr, and at-risk men wi
 When osteoporosis, acute compression fracture, Z-score ≤ -2.0, or male osteoporosis is found, run targeted secondary-cause laboratory tests (p. 768)
 ```
 
-<p class="section-sources">Sources: <a href="?chapter=51#p768">Hazzard pp. 768–772</a> (<a href="?chapter=51#book-table-51-3">Table 51-3</a>, <a href="?chapter=51#book-table-51-4">Table 51-4</a>, <a href="?chapter=51#book-figure-51-7">Figure 51-7</a>); <a href="?chapter=97#p1532">Hazzard Ch. 97 p. 1532</a>; <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC12417299/">NOGG UK clinical guideline, 2024</a>; DXA precision error: <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC9546973/">LeBoff et al., Osteoporos Int, 2022</a></p>
+<p class="section-sources">Sources: <a href="?chapter=51#p768">Hazzard pp. 768–772</a> (<a href="?chapter=51#book-table-51-3">Table 51-3</a>, <a href="?chapter=51#book-table-51-4">Table 51-4</a>, <a href="?chapter=51#book-figure-51-7">Figure 51-7</a>); <a href="?chapter=97#p1532">Hazzard Ch. 97 p. 1532</a>; diabetes: <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC8979902/">NOGG guideline, 2022</a>; DXA precision error: <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC9546973/">LeBoff et al., Osteoporos Int, 2022</a></p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-0dd3353be9d7e981544cb1cf,mcq-4b4661426332a286351b76b3,mcq-3bde7ff46a9992e97fc59c24,mcq-f61f4503b91e103bbd6d96d0">Asked 4x · 2026, 2025, 2023, 2022</a></p>
 
 ## Lifestyle, nutrition, and fracture prevention
@@ -309,7 +309,7 @@ Efficacy persists at age ≥75 with fewer falls than placebo. It was also studie
 
 Unlike bisphosphonates, **denosumab is not incorporated into bone**. Its effect wanes once stopped: protection returns to pretreatment levels 12 months after stopping. Fracture risk then rises markedly, especially after a prior vertebral fracture. Stopping can trigger multiple rebound vertebral fractures. Transition promptly to another antiresorptive before stopping denosumab.
 
-> Current practice (not the book): Denosumab never gets a holiday and requires follow-on antiresorptive therapy if stopped. A boxed warning highlights **severe hypocalcemia** in advanced chronic kidney disease (eGFR <30 mL/min/1.73 m²), requiring close calcium monitoring — UK National Osteoporosis Guideline Group (NOGG); Prolia product information (European Medicines Agency) and US prescribing information.
+> Current practice (not the book): Denosumab never gets a holiday and requires follow-on antiresorptive therapy if stopped. A boxed warning highlights **severe hypocalcemia** in advanced chronic kidney disease (eGFR <30 mL/min/1.73 m²), requiring close calcium monitoring. — UK National Osteoporosis Guideline Group (NOGG), 2022; Prolia product information (European Medicines Agency) and prescribing information, 2026.
 
 ### Bone-forming (anabolic) agents
 
@@ -365,7 +365,7 @@ Extension trials after ≥6 years of bisphosphonates showed similar fracture rat
 | Atypical femoral fracture (AFF) | 3.2–50 per 100,000 person-yr (>100 with long-term use) | Image both femurs for thigh or groin pain |
 | Bisphosphonate drug holiday | 3–5 years (low/moderate risk) | High risk may benefit beyond 5 years |
 
-> Current practice (not the book): Reassess after **5 years of oral** or 3 years of intravenous bisphosphonate. The clinician’s guide continues up to 10 years (oral) or 6 years (IV) if high fracture risk persists (T-score ≤−2.5 and/or recent fracture). Denosumab gets no holiday, and denosumab or an anabolic course is followed by an antiresorptive — UK National Osteoporosis Guideline Group (NOGG).
+> Current practice (not the book): Reassess after **5 years of oral** or 3 years of intravenous bisphosphonate. The clinician’s guide continues up to 10 years (oral) or 6 years (IV) if high fracture risk persists (T-score ≤−2.5 and/or recent fracture). Denosumab gets no holiday, and denosumab or an anabolic course is followed by an antiresorptive. — UK National Osteoporosis Guideline Group (NOGG), 2022.
 
 ```chart
 type: bar
@@ -387,7 +387,7 @@ no: Start antiresorptive therapy and follow agent-specific continuation rules: a
 On long-term bisphosphonate or denosumab: evaluate any thigh or groin pain with X-rays of both femurs (then MRI or bone scan if negative) for atypical femoral fracture (p. 776)
 ```
 
-<p class="section-sources">Sources: <a href="?chapter=51#p773">Hazzard pp. 773–777</a> (<a href="?chapter=51#book-table-51-5">Table 51-5</a>); raloxifene and ibandronate limits: <a href="https://www.ema.europa.eu/en/medicines/human/EPAR/evista">Evista</a> and <a href="https://www.ema.europa.eu/en/medicines/human/EPAR/bonviva">Bonviva product information</a>, 2025 and 2024; denosumab rebound and bisphosphonate reassessment: <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC12417299/">NOGG UK clinical guideline, 2024</a>; denosumab boxed warning in advanced kidney disease: Prolia prescribing information, FDA, 2026; imaging both femurs: <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC9546973/">LeBoff et al., Osteoporos Int, 2022</a>; <a href="https://pharmaceuticalreg.health.gov.il/api/pharmaregistration/IsraelDrugs/Rishum01_21_34206325.pdf#page=2">Terrosa prescribing information, Ministry of Health</a>.</p>
+<p class="section-sources">Sources: <a href="?chapter=51#p773">Hazzard pp. 773–777</a> (<a href="?chapter=51#book-table-51-5">Table 51-5</a>); raloxifene and ibandronate limits: <a href="https://www.ema.europa.eu/en/medicines/human/EPAR/evista">Evista</a> and <a href="https://www.ema.europa.eu/en/medicines/human/EPAR/bonviva">Bonviva product information</a>, 2025 and 2024; denosumab rebound: <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC8979902/">NOGG guideline, 2022</a>; denosumab boxed warning in advanced kidney disease: Prolia prescribing information, FDA, 2026; imaging both femurs: <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC9546973/">LeBoff et al., Osteoporos Int, 2022</a>; <a href="https://pharmaceuticalreg.health.gov.il/api/pharmaregistration/IsraelDrugs/Rishum01_21_34206325.pdf#page=2">Terrosa prescribing information, Ministry of Health</a>.</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-50371b2acb85b22aca082547,mcq-b9e9379a1932f5609365e505,mcq-8d483913bdc5a9afe5b428bb,mcq-3bde7ff46a9992e97fc59c24,mcq-54dfe84830860d7279d79548,mcq-4f755479112a3e00ce0716a7,mcq-d445375f0e6d51ddd11cf38f">Asked 7x · 2026, 2024, 2023, 2022, 2021, 2020</a></p>
 
 ## Osteoporosis in nursing homes

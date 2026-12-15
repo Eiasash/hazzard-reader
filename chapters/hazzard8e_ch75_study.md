@@ -387,7 +387,7 @@ All valve-surgery candidates need preoperative dental clearance with extraction 
 
 Hazzard restricts prophylaxis to prosthetic valves, prior infective endocarditis (IE), and cardiac transplants with abnormal valves. Complex congenital heart disease (CHD) also qualifies.
 
-> Current practice (not the book): ESC and AHA prophylaxis covers prosthetic valves (including transcatheter valves and homografts), valve repair material, prior IE, high-risk CHD, and ventricular assist devices (ESC Class I), while ESC adds transcatheter mitral/tricuspid repair (Class IIa) and heart transplant recipients (Class IIb) — ESC infective endocarditis guideline; AHA infective endocarditis statement. Bicuspid valves and MVP no longer qualify.
+> Current practice (not the book): Prophylaxis covers prosthetic valves (including TAVR and homografts), repair material, prior IE, specific CHD, and transplant valvulopathy. Bicuspid valves and MVP no longer qualify.
 
 For eligible adults taking oral drugs, the book regimen gives **amoxicillin 2 g** 1 hour beforehand. Alternative oral or parenteral regimens cover penicillin allergy or patients unable to swallow.
 
