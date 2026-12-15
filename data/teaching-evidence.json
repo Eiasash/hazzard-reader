@@ -27074,12 +27074,6 @@
       "sha256": "a33e090ba7b3d6de690b6c3183caddd6aaaac3813e2b7ac19aec82a6b7a868dc",
       "source": "Hazzard 8e"
     },
-    "question/mcq-cf95a85269819d934bae8808/key-note@0f5df8f839c56fe4382b6fd0788dd922f24cbd04a3cb6746b4a43e45b785bc42": {
-      "firstSix": "Based on evidence and known side",
-      "locator": "p. 1376",
-      "sha256": "182f10f33d6d42756ea5edcf23ee8313c5ac5dcab1acf1fd130af1961dd9f08a",
-      "source": "Hazzard 8e"
-    },
     "question/mcq-d06967371079047bbb34729f/opening@c9abbb7ae7168f53cc521f273478200f44b019e7fa553d45318818823cf36ad4": {
       "firstSix": "With appropriate dosage modification and monitoring",
       "locator": "p. 1581",
@@ -27469,12 +27463,6 @@
       "locator": "p. 697",
       "sha256": "192177332d80d3bd3e6db96ea906f0b2c11ee6e085ce7131a9a906ae32e2f11c",
       "source": "Hazzard 8e"
-    },
-    "question/mcq-f32d9fb1734647649c885c9b/key-note@74ae00e0de65d9827572ad21e4421e66f9b18d6dffebe825ad252c54216763bd": {
-      "firstSix": "In the latter situation secondary polycythemia",
-      "locator": "p. 278",
-      "sha256": "f82cec4e737371f456bbfab27bfc067aeebf78145ffc1ac57b1d84fedf359716",
-      "source": "Harrison 22e"
     },
     "question/mcq-f4c9bcb12ff09bad7bfed6bb/opening@4dc82b33c6db588ce9983204dd004234f389c8b2d362c3cb211b1858747ffe3f": {
       "firstSix": "For individuals in more severe hypothermia",
