@@ -1186,13 +1186,14 @@ window.HazzardMCQView = function({chapter,viewport,readerScroll,onShow,onNotes,o
       const state=stateFor(q),accepted=q.accepted||[q.c],mockUnscored=mockMode&&!isScoredMockQuestion(q),correct=!mockUnscored&&state.checked&&(state.right??accepted.includes(state.selected)),script=questionScript(q),letters=script.letters,order=optionOrder(q,bankMode);
       const savedArrival=arrivalId&&!reviewMode&&!timedRun()&&window.HazzardAnswerHighlights.items().some(m=>m.id===arrivalId&&m.questionId===q.id);
       const paperReview=mockMode&&!!paper?.finished&&reviewingPaper;
-      const shown=state.checked&&(paperReview||!timedRun());
+      // A submitted paper reveals every key and explanation. Only an actual
+      // selection counts as a checked answer or displays the reader's choice.
+      const shown=paperReview||(state.checked&&!timedRun());
       // A saved quotation can outlive a graded version. Open its explanation
       // from Notebook without selecting or crediting a new answer.
       const showExplanation=shown||savedArrival;
       syncCompanionMetadata(shown?q:null);
-      const lockOptions=paperReview||(state.checked&&!timedRun());
-      const resultClass=mockUnscored?'':!state.checked?'wrong':correct?'correct':'wrong';
+      const resultClass=mockUnscored||!state.checked?'':correct?'correct':'wrong';
       const acceptedLabels=HazzardMCQ.answerLabels(q,order,accepted);
       const chosen=letters[order.indexOf(state.selected)];
       const resultMessage=(mockUnscored?'Not scored':!state.checked?'Unanswered':state.selected==null&&typeof state.right==='boolean'?(state.right?'First try correct':'First try incorrect'):'You chose '+(chosen||'—'))+' · '+(accepted.length===1?'Correct answer: ':'Accepted answers: ')+acceptedLabels;
@@ -1204,7 +1205,7 @@ window.HazzardMCQView = function({chapter,viewport,readerScroll,onShow,onNotes,o
         const name=questionTopic(q),topicLabel=name===collectionName()||name===chapterTitles[chapter]?'':name;
         const nextDisabled=(!state.checked&&(reviewMode&&(!todayMode||bonusMode)||weakTopic&&position===list.length-1))||
           (!fixedPractice&&!mockMode&&nextPosition(list)<0);
-      const answerOptions=()=>optionRowsHTML({q,order,accepted,pick:state.checked?state.selected:undefined,shown,locked:lockOptions,crossed:i=>crossed.has(q.id,i)});
+      const answerOptions=()=>optionRowsHTML({q,order,accepted,pick:state.checked?state.selected:undefined,shown,locked:shown,crossed:i=>crossed.has(q.id,i)});
       const answerActions=()=>'<div class="mcq-actions"><button class="mcq-pill" data-mcq="prev" '+(position===0?'disabled':'')+'>Prev</button><button class="mcq-pill" data-mcq="next" '+(nextDisabled?'disabled':'')+'>'+((mockMode||weakTopic)&&position===list.length-1?(paperReview?'Back to score':'Finish'):priorDay()?'Start today':'Next')+'</button></div>';
       const last=shown&&state.checked?lastTimes.get(q.id):null;
       const lastLine=last?'<p class="meta mcq-last-time" dir="ltr" lang="en">Last time: <bdi>'+(letters[order.indexOf(last.selected)]||'\u2014')+'</bdi> '+(accepted.includes(last.selected)?'\u2713':'\u2717')+' \u00b7 '+lastDay.format(last.at).replaceAll('/','.')+'</p>':'';

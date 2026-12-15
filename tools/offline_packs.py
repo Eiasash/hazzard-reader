@@ -10,7 +10,7 @@ from pathlib import Path
 import re
 
 TEXT = {'.html', '.md', '.js', '.json', '.css', '.webmanifest'}
-SHELL_DATA = {'abbreviations', 'changelog', 'home-question-summary', 'reader-manifest',
+SHELL_DATA = {'abbreviations', 'changelog', 'home-first', 'home-question-summary', 'reader-manifest',
               'reader-question-index', 'drug-lookup',
               'flashcard-due-index', 'cram-key-numbers', 'id-aliases', 'topics', 'collections'}
 

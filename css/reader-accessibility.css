@@ -38,9 +38,9 @@
 #copy, #copy :is(p, li, td, th, blockquote) {
   font-family: var(--reading);
   font-size:var(--body);
-  line-height: 1.6;
+  line-height:var(--reading-leading,1.6);
 }
-#copy :is(p, li, blockquote)[lang="he"] { line-height: 1.68; }
+#copy :is(p, li, blockquote)[lang="he"] {line-height:var(--reading-leading,1.68)}
 #copy :is(ul,ol):has(>li[dir=rtl]):not(:has(>li:not([dir=rtl]))) { direction:rtl; }
 #copy :is(ul,ol):has(>li[dir=rtl]):has(>li:not([dir=rtl])) { padding-inline-end:var(--s6); }
 #readerScroll, #mcqViewport {

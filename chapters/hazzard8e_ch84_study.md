@@ -313,9 +313,9 @@ Defer colonoscopy acutely to avoid perforation. Perform gentle examination with 
 
 ### Severity and management
 
-Guidelines stratify CI into mild, moderate, or severe disease (<a href="?chapter=84#book-table-84-13">Table 84-13</a>). This staging guides fluid resuscitation, antibiotics, and surgical timing.
+Hazzard (<a href="?chapter=84#book-table-84-13">Table 84-13</a>) prints a greater-than sign for sodium and omits the white blood cell (WBC) comparison sign. This staging guides fluid resuscitation, antibiotics, and surgical timing.
 
-**Colon ischemia severity staging criteria and management**
+**Colon ischemia severity and management (ACG criteria use low sodium and a high white cell count)**
 
 | Stage | Criteria | Management |
 |---|---|---|

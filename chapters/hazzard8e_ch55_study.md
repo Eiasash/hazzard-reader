@@ -78,11 +78,13 @@ Brief office tests screen range of motion (ROM), strength, balance, and activiti
 
 The University of Alabama at Birmingham (UAB) Life-Space Assessment tracks actual mobility over 4 weeks. It uncovers emotional or socioeconomic barriers that clinic exams miss. On exams, do not confuse gait speed with **timed rise to standing 5 times**. Both relate to ambulation, but five chair rises specifically tests lower-limb strength for stairs.
 
-### Measuring functional outcomes: Barthel Index and FIM
+### Barthel and FIM in inpatient rehabilitation (Cournan 2011 and IRF-PAI 2012)
 
 Standardized scales create a shared language across basic and instrumental activities of daily living (IADLs). The Barthel Index feels coarse because it rates only capacity (what a patient can do). In contrast, the Functional Independence Measure (FIM) quantifies **"burden of care"**, the exact help another person gives.
 
-**Barthel Index versus Functional Independence Measure (FIM) comparison**
+**Hazzard Table 50-2** compares mobility measures. Its FIM row prints **0–7** per item. [<a href="?chapter=50#p743">p. 743</a>]
+
+**Barthel Index and Functional Independence Measure (FIM) in rehabilitation (Cournan and IRF-PAI, external)**
 
 | Feature | Barthel Index | Functional Independence Measure (FIM) |
 |---|---|---|
@@ -102,14 +104,14 @@ FIM outperformed the Barthel and Katz indices in reliability, validity, and resp
 
 Postdischarge self-report matches clinician ratings when cognition is intact. Caregiver proxies agree closely on motor and total scores, but less on cognition. Always inspect **individual FIM items** rather than relying solely on the total score. Walking at level 6 with low problem solving (2) and memory (3) still requires safety supervision.
 
-### Practical FIM scoring pitfalls
+### Inpatient FIM scoring pitfalls (IRF-PAI manual, 2012)
 
 Conversely, intact self-care, transfers, and cognition with walking and stairs at 1 suggest physical precautions. An example is non-weight-bearing after an acetabular fracture. Because FIM scores actual performance rather than capacity, four practical pitfalls arise.
 
 - **Safety policies:** Mandatory nighttime fall or no-lift supervision drops an independent patient to level 5.
 - **Distance and stair cutoffs:** Exceeding level 2 requires walking 46 m or climbing 12 to 14 stairs. Walking 30 m supervised stays at level 2, and climbing fewer than 4 stairs scores 1.
 - **Household exception at level 5:** For walking and stairs, level 5 allows household independence (at least 15 m or 4 to 6 stairs). Full-distance supervision also scores 5.
-- **Single-accident drop and drift:** One nocturnal urine spill drops bladder continence back to 1. Inconsistent training impairs cross-facility comparisons.
+- **Bladder management** uses the lower of the assistance and accident-frequency scores. One urinal spill in 7 days scores **5** for frequency, even at night. Assistance scores **1** if the patient performs under **25%** of bladder tasks over 3 days. Inconsistent training impairs cross-facility comparisons.
 
 ### Determining rehabilitation potential
 
@@ -147,7 +149,7 @@ no: Adapt goals for cognitive decline or frequent short COPD walks (p. 821)
 Match inpatient center, nursing facility, or home care to needs (p. 822)
 ```
 
-<p class="section-sources">Sources: <a href="?chapter=55#p820">Hazzard p. 820–822</a>, <a href="?chapter=55#book-table-55-1">Table 55-1</a>, <a href="?chapter=55#book-table-55-2">Table 55-2</a>, <a href="?chapter=55#book-table-55-3">Table 55-3</a>, <a href="?chapter=55#ch55-fim-safety">FIM scoring note</a>, <a href="?chapter=50#p743">Ch 50 p. 743</a>, <a href="?chapter=laws&amp;lawCard=ima-2026-15#law-card-ima-2026-15">IMA FIM card</a></p>
+<p class="section-sources">Sources: <a href="?chapter=55#p820">Hazzard p. 820–822</a>, <a href="?chapter=55#book-table-55-1">Table 55-1</a>, <a href="?chapter=55#book-table-55-2">Table 55-2</a>, <a href="?chapter=55#book-table-55-3">Table 55-3</a>, <a href="?chapter=55#ch55-fim-safety">FIM scoring note</a>, <a href="?chapter=50#p743">Ch 50 p. 743</a>, <a href="?chapter=laws&amp;lawCard=ima-2026-15#law-card-ima-2026-15">IMA FIM card</a> · Cournan, Rehabil Nurs 2011, pp. 112–115 · IRF-PAI training manual 2012, pp. III-25–28, III-41, III-45</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-5323c51583402673a5d61738,mcq-cb821058a8ec2093841fd0cb,mcq-93ed9b58f5e9451decd9ae85,mcq-d77dd3b1ab1dbb492058f5df,mcq-610da062dae0a19d869b2ef7">Asked 5x · 2026, 2022, 2021, 2020</a></p>
 
 ## Settings, interdisciplinary team, exercise, and adaptive aids
@@ -329,9 +331,9 @@ Death rate reduction | 29% | p. 830
 
 Stroke rehabilitation can start as early as **24 to 48 hours** poststroke once medically stable. Early care targets mobility, self-care, emotional support, and preventing deep vein thrombosis (DVT), pressure ulcers, and contractures. Organized stroke units and inpatient interdisciplinary care lower death and raise independence.
 
-Recovery blends intrinsic neurological repair with adaptive task relearning. Intrinsic repair peaks at **1 to 3 months** and mostly plateaus by 6 months. Only 10% of moderate-to-severe strokes recover fully, and hemiplegic gait costs 50% to 67% more energy. Task-specific training yields shorter stays than Bobath therapy.
+The **Stroke Rehabilitation Clinician Handbook** distinguishes intrinsic neurological recovery after stroke from functional recovery through task relearning. Intrinsic repair peaks at **1 to 3 months** and mostly plateaus by 6 months. Only 10% of moderate-to-severe strokes recover fully, and hemiplegic gait costs 50% to 67% more energy. Task-specific training yields shorter stays than Bobath therapy.
 
-Early bedside findings predict walking recovery. Regaining 30-second sitting balance and voluntary leg movement within 72 hours predicts **98% walking** at 6 months. Without those signs, walking probability drops to 27%.
+The handbook estimates walking recovery in **initially nonambulant stroke patients**. Regaining 30-second sitting balance and voluntary leg movement within 72 hours predicts **98% walking** at 6 months. Without those signs, walking probability drops to 27%.
 
 **Poststroke rehabilitation recovery timeline and key functional milestones**
 
@@ -344,9 +346,9 @@ Early bedside findings predict walking recovery. Regaining 30-second sitting bal
 | **Median 9 weeks** | Unilateral spatial neglect recovery | Affects 42% of right-hemisphere vs 8% of left-hemisphere strokes |
 | **By 6 months** | Intrinsic repair mostly plateaus; bladder continence normalizes | Only 10% of moderate-to-severe strokes recover fully; shoulder electrical stimulation may ease pain up to 6 months |
 
-Motor recovery follows **seven Brunnstrom stages**, progressing from flaccid areflexia through spastic synergies to normal control. Do not routinely treat lower-limb spasticity (usually equinovarus) unless painful or disabling. Extensor tone helps support standing.
+The handbook describes **seven Brunnstrom stages** of motor recovery after stroke. Do not routinely treat lower-limb spasticity (usually equinovarus) unless painful or disabling. Extensor tone helps support standing.
 
-**Brunnstrom seven stages of poststroke motor recovery**
+**Brunnstrom stages after stroke (Stroke Rehabilitation Clinician Handbook 2020, external)**
 
 | Brunnstrom stage | Motor pattern and tone |
 |---|---|
@@ -373,7 +375,7 @@ Motor recovery follows **seven Brunnstrom stages**, progressing from flaccid are
 
 Anterior and posterior circulation strokes localize motor, sensory, visual, and cortical deficits. Lacunar infarcts are small noncortical lesions (up to 1.5–2 cm) from occlusion of a single penetrating artery [<a href="?chapter=62#p960">p. 960</a>].
 
-**Cerebral vascular territories and lacunar stroke syndromes**
+**Vascular territories and lacunar syndromes after stroke (Stroke Rehabilitation Clinician Handbook, external)**
 
 | Territory / Syndrome | Motor and visual pattern | Cortical and special features |
 |---|---|---|
@@ -390,7 +392,7 @@ Anterior and posterior circulation strokes localize motor, sensory, visual, and 
 
 Isolated **brainstem strokes** generally spare cognition. They pair ipsilateral cranial nerve (CN) palsies with contralateral limb deficits.
 
-**Brainstem crossed stroke syndromes and cerebellar signs**
+**Crossed brainstem and cerebellar stroke signs (Stroke Rehabilitation Clinician Handbook, external)**
 
 | Syndrome (site / vessel) | Ipsilateral signs | Contralateral and general signs |
 |---|---|---|
@@ -409,7 +411,11 @@ Isolated **brainstem strokes** generally spare cognition. They pair ipsilateral 
 
 ### Aphasia, apraxia, and right-hemisphere neglect
 
-Communication disorders including **aphasia** affect one-third of stroke survivors. Prognosis is worse with older age or delayed treatment. Language is left-dominant in 97% of adults (99% right-handers, 70% left-handers). Right-hemisphere stroke causes aphasia in 30% of left-handers and 5% of right-handers.
+Communication disorders including **aphasia** affect one-third of stroke survivors. Prognosis is worse with older age or delayed treatment.
+
+**Language dominance after stroke (Stroke Rehabilitation Clinician Handbook, external)**
+
+Language is left-dominant in 97% of adults (99% right-handers, 70% left-handers). Right-hemisphere stroke causes aphasia in 30% of left-handers and 5% of right-handers.
 
 **Poststroke aphasia syndromes by fluency, comprehension, and repetition**
 
@@ -432,7 +438,11 @@ Communication disorders including **aphasia** affect one-third of stroke survivo
 
 Never classify aphasia by word-error style alone. **Nonfluent speech with intact comprehension and poor repetition** defines Broca aphasia even if neologisms occur. Mixed transcortical is also called isolation aphasia. Anomic aphasia is fluent aside from word-finding pauses, though some rehabilitation texts rate it mildly nonfluent.
 
-**Apraxia** is inability to perform learned purposeful movement despite intact strength, sensation, coordination, and comprehension. The right hemisphere dominates visuospatial orientation, constructional praxis, and judgment in over 90% of people; it also directs attention to both visual fields. Right strokes cause unilateral neglect in 42% (versus 8% left; median recovery 9 weeks). Anosognosia occurs in up to 36%, masking fall risk.
+**Apraxia** is inability to perform learned purposeful movement despite intact strength, sensation, coordination, and comprehension.
+
+**Spatial neglect after stroke (Stroke Rehabilitation Clinician Handbook, external)**
+
+The right hemisphere dominates visuospatial orientation, constructional praxis, and judgment in over 90% of people; it also directs attention to both visual fields. Right strokes cause unilateral neglect in 42% (versus 8% left; median recovery 9 weeks). Anosognosia occurs in up to 36%, masking fall risk.
 
 - **Ideomotor apraxia:** Left-hemisphere lesion where movement on command fails.
 - **Ideational apraxia:** Bilateral parietal lesion where task sequencing fails.
@@ -455,7 +465,7 @@ Never classify aphasia by word-error style alone. **Nonfluent speech with intact
 
 > Current practice (not the book): Depression affects nearly one-third and anxiety one-fourth of survivors. Screen within 3 days to 3 months and periodically; avoid routine prophylactic antidepressants and benzodiazepines — AHA/ASA adult stroke rehabilitation guideline (Richards et al.), 2026.
 
-**Poststroke depression screening tools by verbal ability**
+**Depression screens for stroke survivors (Stroke Rehabilitation Clinician Handbook 2020, external)**
 
 | PSD screening tool | Target stroke group | Positive cutoff |
 |---|---|---|
@@ -479,7 +489,7 @@ Hemiplegic shoulder pain (34–84%) | 84% | p. 831
 Poststroke depression (15–70%) | 70% | p. 831
 ```
 
-<p class="section-sources">Sources: <a href="?chapter=55#p831">Hazzard p. 831</a>, <a href="?chapter=62#p960">Ch. 62 p. 960</a>, <a href="?chapter=62#ch62-praxis">Ch 62 praxis note</a>; Stroke Rehabilitation Clinician Handbook 2020, Ch. 1, 2, 3, and 7</p>
+<p class="section-sources">Sources: <a href="?chapter=55#p831">Hazzard p. 831</a>, <a href="?chapter=62#p960">Ch. 62 p. 960</a>, <a href="?chapter=62#ch62-praxis">Ch 62 praxis note</a>; Stroke Rehabilitation Clinician Handbook 2020, ch. 1, pp. 6–24, ch. 2, p. 2, ch. 3, pp. 2–3, ch. 7, p. 15</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-2bf17228f99344b4887b156b,mcq-f8e2b002ef51e8ed9620074a,mcq-de35ec8f8613614fad033467,mcq-87d97d9a7a60602c31a10797,mcq-04094d640ab7256b38fe0c81,mcq-1c216c76c7ca78a420618afe,mcq-76c3fe4d0034388d48825975,mcq-ef77c3f440fa29a46ca59282,mcq-bcae0dab35a2e9279066d221">Asked 9x · 2025, 2024, 2023, 2022, 2020</a></p>
 
 ## Parkinsonism, osteoarthritis, arthroplasty, hip fracture, sarcopenia, and postrehabilitation
