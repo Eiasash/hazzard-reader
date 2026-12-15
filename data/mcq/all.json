@@ -492116,7 +492116,7 @@
     "id": "mcq-94d8d083a8c02aada8820fe9",
     "sourceIndex": 7345,
     "kind": "practice",
-    "q": "An 80-year-old man with early dementia living at home is considering a year of tailored strength, balance and daily activity therapy. A randomized program offered up to 50 visits, while controls received usual care plus falls assessment. The adjusted disability difference at 12 months was minus 1.3 points with a 95% confidence interval from minus 5.2 to 2.6. There were 79 versus 200 falls, with an adjusted rate ratio of 0.78 and a 95% interval of 0.50 to 1.30. Which interpretation addresses the primary endpoint?",
+    "q": "An 80-year-old man with early dementia living at home is considering a year of tailored strength, balance and daily activity therapy. A randomized program offered up to 50 visits, while controls received usual care plus falls assessment. The adjusted mean difference in disability at 12 months was minus 1.3 points with a 95% confidence interval from minus 5.2 to 2.6. Between months 4 and 15 there were 79 falls with therapy and 200 with usual care, with an adjusted incidence rate ratio of 0.78 and a 95% confidence interval of 0.5 to 1.3. Which interpretation addresses the primary endpoint?",
     "o": [
       "Self-rated daily function showed no clear benefit",
       "Informant-rated disability showed no clear gain",
@@ -492204,7 +492204,7 @@
     "id": "mcq-dacd641e2a783e116bab0679",
     "sourceIndex": 7346,
     "kind": "practice",
-    "q": "An 85-year-old man and his 65-year-old daughter have both just been diagnosed with dementia after 2 years of progressive functional loss. Subtype evaluation is still underway. Their family has read that the median time to nursing home admission is 3.3 years. Using contemporary all-cause dementia estimates by age and sex, which gap best describes the daughter's longer expected survival from diagnosis?",
+    "q": "An 85-year-old man and his 65-year-old daughter have both just been diagnosed with dementia after 2 years of progressive functional loss. Subtype evaluation is still underway. Their family has read that the median time to nursing home admission is 3.3 years. Using contemporary all-cause dementia estimates by age and sex, how much longer is median survival from diagnosis for the daughter's group?",
     "o": [
       "A 3.5-year difference",
       "A 2.3-year difference",
@@ -492216,8 +492216,8 @@
       2
     ],
     "t": "Hazzard",
-    "explanation": "**The estimates are 8.0 years for a woman diagnosed at 65 and 2.2 years for a man diagnosed at 85. The difference is 5.8 years at the population level.**\n\n**A. A 3.5-year difference.** Using 5.7 years for the younger patient gives the estimate for a man diagnosed at 65.\n**B. A 2.3-year difference.** Using 4.5 years for the daughter would compare a woman and a man both diagnosed at age 85.\n**C. A 5.8-year difference.** Subtracting the father's 2.2 years from the daughter's 8.0 years accounts for both age and sex at diagnosis.\n**D. A 4.7-year difference.** The 3.3 years subtracted here represent time to nursing home admission, a separate endpoint from survival.\n\nTrap: A 3.5-year difference accounts for the two ages but applies the male estimate to the daughter.\n\nKey note: Hazzard gives a broad median of 7 to 10 years for Alzheimer disease. The newer review instead estimates survival across dementia types by age and sex at diagnosis.\n\nReference · Hazzard 8e, Ch. 59, pp. 901, 916 and Brück et al., BMJ 2025, PMC11707802, Abstract and Survival with dementia.",
-    "ref": "Hazzard 8e, Ch. 59, pp. 901, 916 and Brück et al., BMJ 2025, PMC11707802, Abstract and Survival with dementia",
+    "explanation": "**The estimates are 8.0 years for a woman diagnosed at 65 and 2.2 years for a man diagnosed at 85. The difference is 5.8 years at the population level.**\n\n**A. A 3.5-year difference.** Using 5.7 years for the younger patient gives the estimate for a man diagnosed at 65.\n**B. A 2.3-year difference.** Using 4.5 years for the daughter would compare a woman and a man both diagnosed at age 85.\n**C. A 5.8-year difference.** Subtracting the father's 2.2 years from the daughter's 8.0 years accounts for both age and sex at diagnosis.\n**D. A 4.7-year difference.** The 3.3 years subtracted here represent time to nursing home admission, a separate endpoint from survival.\n\nTrap: A 3.5-year difference accounts for the two ages but applies the male estimate to the daughter.\n\nKey note: Hazzard gives a broad median of 7 to 10 years for Alzheimer disease. The newer review instead estimates survival across dementia types by age and sex at diagnosis.\n\nReference · Hazzard 8e, Ch. 59, pp. 901, 916 and Brück et al., BMJ 2025, PMC11707802, Abstract (Results and Conclusions) and supplementary table S8, median survival at ages 65 and 85, PDF p. 12.",
+    "ref": "Hazzard 8e, Ch. 59, pp. 901, 916 and Brück et al., BMJ 2025, PMC11707802, Abstract (Results and Conclusions) and supplementary table S8, median survival at ages 65 and 85, PDF p. 12",
     "images": [],
     "topic": 6,
     "law": false,
@@ -492226,7 +492226,7 @@
     "sourceType": "Hazzard practice",
     "sourceChecked": {
       "source": "Hazzard 8e and Brück et al.",
-      "locator": "Ch. 59, pp. 901, 916 and Brück et al., BMJ 2025, PMC11707802, Abstract and Survival with dementia",
+      "locator": "Ch. 59, pp. 901, 916 and Brück et al., BMJ 2025, PMC11707802, Abstract (Results and Conclusions) and supplementary table S8, median survival at ages 65 and 85, PDF p. 12",
       "outcome": "VERIFIED"
     },
     "optionRationales": [
@@ -492284,7 +492284,7 @@
         ]
       },
       {
-        "text": "\nTrap: A 3.5-year difference accounts for the two ages but applies the male estimate to the daughter.\n\nKey note: Hazzard gives a broad median of 7 to 10 years for Alzheimer disease. The newer review instead estimates survival across dementia types by age and sex at diagnosis.\n\nReference · Hazzard 8e, Ch. 59, pp. 901, 916 and Brück et al., BMJ 2025, PMC11707802, Abstract and Survival with dementia."
+        "text": "\nTrap: A 3.5-year difference accounts for the two ages but applies the male estimate to the daughter.\n\nKey note: Hazzard gives a broad median of 7 to 10 years for Alzheimer disease. The newer review instead estimates survival across dementia types by age and sex at diagnosis.\n\nReference · Hazzard 8e, Ch. 59, pp. 901, 916 and Brück et al., BMJ 2025, PMC11707802, Abstract (Results and Conclusions) and supplementary table S8, median survival at ages 65 and 85, PDF p. 12."
       }
     ]
   },
@@ -493260,19 +493260,19 @@
     "id": "mcq-dd710d2ae117325043a3b9d8",
     "sourceIndex": 7358,
     "kind": "practice",
-    "q": "Four older men in a hematology clinic after venous thrombosis have sustained erythrocytosis despite rehydration. Each carries the same activating Janus kinase 2 variant at residue 617 and has subnormal erythropoietin. In which patient do the paired hemoglobin and hematocrit results permit considering omission of marrow biopsy for the diagnosis of polycythemia vera?",
+    "q": "Four adults aged 72 to 81 are evaluated after venous thrombosis. Repeated counts confirm sustained erythrocytosis despite rehydration. Each carries the same activating Janus kinase 2 variant at residue 617 and has subnormal erythropoietin. Which patient meets the sex-specific thresholds for considering omission of marrow biopsy in the diagnosis of polycythemia vera?",
     "o": [
-      "18.4 g/dL and 56.0%",
-      "18.7 g/dL and 55.8%",
-      "17.8 g/dL and 53.0%",
-      "18.6 g/dL and 55.3%"
+      "A woman with 16.4 g/dL and 49.4%",
+      "A woman with 16.7 g/dL and 49.8%",
+      "A man with 17.8 g/dL and 53.0%",
+      "A man with 18.4 g/dL and 54.9%"
     ],
     "c": 1,
     "accepted": [
       1
     ],
     "t": "Hazzard",
-    "explanation": "**The biopsy exception requires sustained hemoglobin above 18.5 g/dL together with hematocrit above 55.5% in a man carrying a qualifying mutation. Both conditions must hold.**\n\n**A. 18.4 g/dL and 56.0%.** A qualifying hematocrit does not compensate for hemoglobin below the required 18.5 g/dL.\n**B. 18.7 g/dL and 55.8%.** Both values clear the higher thresholds for sustained absolute erythrocytosis in a man.\n**C. 17.8 g/dL and 53.0%.** These values satisfy the ordinary blood criterion but fall short of the additional requirements for omitting biopsy.\n**D. 18.6 g/dL and 55.3%.** Hemoglobin clears the higher cutoff, but hematocrit remains just below 55.5%.\n\nTrap: The hematocrit of 56.0% is the highest result, but the accompanying hemoglobin of 18.4 g/dL fails the paired requirement.\n\nReference · Hazzard 8e, Ch. 96, p. 1516 and Evolution of WHO diagnostic criteria in classical myeloproliferative neoplasms, 2025, PMC11880409, Polycythemia vera, bone marrow biopsy exception.",
+    "explanation": "**With a qualifying mutation and sustained absolute erythrocytosis, biopsy may be unnecessary when hemoglobin exceeds 18.5 g/dL in men or 16.5 g/dL in women and hematocrit exceeds 55.5% in men or 49.5% in women.**\n\n**A. A woman with 16.4 g/dL and 49.4%.** Her results approach but remain below the female biopsy thresholds of 16.5 g/dL and 49.5%.\n**B. A woman with 16.7 g/dL and 49.8%.** Her hemoglobin exceeds 16.5 g/dL and her hematocrit exceeds 49.5%, clearing both thresholds for women.\n**C. A man with 17.8 g/dL and 53.0%.** These results exceed the female thresholds but fall short of the male thresholds of 18.5 g/dL and 55.5%.\n**D. A man with 18.4 g/dL and 54.9%.** Both values exceed the ordinary diagnostic cutoffs of 16.5 g/dL and 49% in men. Neither exceeds the higher biopsy thresholds of 18.5 g/dL and 55.5%.\n\nTrap: The man with 18.4 g/dL and 54.9% has the highest values, but the biopsy exception uses higher thresholds in men.\n\nReference · Hazzard 8e, Ch. 96, p. 1516 and Evolution of WHO diagnostic criteria in classical myeloproliferative neoplasms, 2025, PMC11880409, Polycythemia vera, bone marrow biopsy exception.",
     "ref": "Hazzard 8e, Ch. 96, p. 1516 and Evolution of WHO diagnostic criteria in classical myeloproliferative neoplasms, 2025, PMC11880409, Polycythemia vera, bone marrow biopsy exception",
     "images": [],
     "topic": 85,
@@ -493290,34 +493290,34 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". 18.4 g/dL and 56.0%.** A qualifying hematocrit does not compensate for hemoglobin below the required 18.5 g/dL."
+          "body": ". A woman with 16.4 g/dL and 49.4%.** Her results approach but remain below the female biopsy thresholds of 16.5 g/dL and 49.5%."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". 18.7 g/dL and 55.8%.** Both values clear the higher thresholds for sustained absolute erythrocytosis in a man."
+          "body": ". A woman with 16.7 g/dL and 49.8%.** Her hemoglobin exceeds 16.5 g/dL and her hematocrit exceeds 49.5%, clearing both thresholds for women."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". 17.8 g/dL and 53.0%.** These values satisfy the ordinary blood criterion but fall short of the additional requirements for omitting biopsy."
+          "body": ". A man with 17.8 g/dL and 53.0%.** These results exceed the female thresholds but fall short of the male thresholds of 18.5 g/dL and 55.5%."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". 18.6 g/dL and 55.3%.** Hemoglobin clears the higher cutoff, but hematocrit remains just below 55.5%."
+          "body": ". A man with 18.4 g/dL and 54.9%.** Both values exceed the ordinary diagnostic cutoffs of 16.5 g/dL and 49% in men. Neither exceeds the higher biopsy thresholds of 18.5 g/dL and 55.5%."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**The biopsy exception requires sustained hemoglobin above 18.5 g/dL together with hematocrit above 55.5% in a man carrying a qualifying mutation. Both conditions must hold.**\n"
+        "text": "**With a qualifying mutation and sustained absolute erythrocytosis, biopsy may be unnecessary when hemoglobin exceeds 18.5 g/dL in men or 16.5 g/dL in women and hematocrit exceeds 55.5% in men or 49.5% in women.**\n"
       },
       {
         "options": [
@@ -493340,7 +493340,7 @@
         ]
       },
       {
-        "text": "\nTrap: The hematocrit of 56.0% is the highest result, but the accompanying hemoglobin of 18.4 g/dL fails the paired requirement.\n\nReference · Hazzard 8e, Ch. 96, p. 1516 and Evolution of WHO diagnostic criteria in classical myeloproliferative neoplasms, 2025, PMC11880409, Polycythemia vera, bone marrow biopsy exception."
+        "text": "\nTrap: The man with 18.4 g/dL and 54.9% has the highest values, but the biopsy exception uses higher thresholds in men.\n\nReference · Hazzard 8e, Ch. 96, p. 1516 and Evolution of WHO diagnostic criteria in classical myeloproliferative neoplasms, 2025, PMC11880409, Polycythemia vera, bone marrow biopsy exception."
       }
     ]
   },
