@@ -176,6 +176,9 @@ def generate(out, paths):
         from build_exam_references import compute_exam_shares
 
     src = out if (out / "data/mcq/catalog.json").exists() and (out / "manifest.json").exists() else ROOT
+    # Question menus in Medicines use the same revision tokens as the directory.
+    catalog = json.loads((src / "data/mcq/catalog.json").read_text(encoding="utf-8"))
+    wording = {q["id"]: q["wording"] for q in catalog if "wording" in q}
     # The chapter search needs drug names, not the full book and exam passages.
     drugs = json.loads((src / "data/drug-index.json").read_bytes())["entries"]
     lookup = []
@@ -189,6 +192,9 @@ def generate(out, paths):
                 aliases.extend([brand.get("name"), brand.get("hebrewName")])
         bucket = hashlib.sha256(drug["id"].encode()).hexdigest()[:1]
         part = f"data/drug-details/{bucket}.json"
+        for link in drug["questions"]:
+            if link["id"] in wording:
+                link["wording"] = wording[link["id"]]
         buckets.setdefault(part, {})[drug["id"]] = drug
         dedup_aliases = list(dict.fromkeys(a for a in aliases if a))
         lookup.append({**({"previousId": drug["previousId"]} if "previousId" in drug else {}), "detailFile": part, "bankOnly": drug.get("bankOnly", False), "id": drug["id"], "name": drug["name"], "class": drug.get("class", ""),
@@ -203,7 +209,6 @@ def generate(out, paths):
     (out / drug_lookup).parent.mkdir(parents=True, exist_ok=True)
     (out / drug_lookup).write_text(json.dumps(lookup, ensure_ascii=False, separators=(",", ":"))+"\n", encoding="utf-8", newline="\n")
     paths.add(drug_lookup)
-    catalog = json.loads((src / "data/mcq/catalog.json").read_text(encoding="utf-8"))
     evidence = json.loads((src / "data/mcq/exam-references.json").read_text(encoding="utf-8"))
     collections = json.loads((src / "data/mcq/collections.json").read_text(encoding="utf-8"))
     assignments = json.loads((src / "data/mcq/reader-chapters.json").read_bytes())
@@ -269,7 +274,7 @@ def generate(out, paths):
                            if isinstance(q.get("sourceChecked"), dict) else None) for q in catalog],
     }
     compact["columns"] = {k: [q.get(k) for q in catalog] for k in
-                          ("topic", "topics", "chapter", "law", "source", "mockEligible", "studyChapter")}
+                          ("topic", "topics", "chapter", "law", "source", "mockEligible", "studyChapter", "wording")}
     # sourceIndex is consecutive except at gaps in the original import.
     compact["sourceIndex"] = {i: q["sourceIndex"] for i, q in enumerate(catalog)
                               if not i or q["sourceIndex"] != catalog[i - 1]["sourceIndex"] + 1}

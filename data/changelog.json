@@ -2,6 +2,27 @@
   "schema": 1,
   "releases": [
     {
+      "version": "v806",
+      "date": "2026-12-16",
+      "changes": [
+        "107 new practice questions on delirium, dementia, interstitial lung disease and kidney aging, in the exam's short case format"
+      ]
+    },
+    {
+      "version": "v805",
+      "date": "2026-12-16",
+      "changes": [
+        "146 practice questions on dementia and Parkinson disease rewritten and 27 new ones added, in the exam's short case format"
+      ]
+    },
+    {
+      "version": "v804",
+      "date": "2026-12-16",
+      "changes": [
+        "Next questions and Not answered offer revised practice questions once. Earlier results still count. Return to the same question when switching chapter tabs."
+      ]
+    },
+    {
       "version": "v803",
       "date": "2026-12-16",
       "changes": [
