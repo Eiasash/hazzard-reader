@@ -197,7 +197,7 @@ Across 18 studies, orthogeriatric collaboration was associated with lower **in-h
 
 No mortality difference exists between general and spinal anesthesia. A preoperative regional nerve block substantially eases hip fracture pain and may avoid an indwelling urinary catheter. Limit urinary catheters to patients unable to roll or use a bedpan because of pain.
 
-> Current practice (not the book): Spinal or general anesthesia works well with multimodal analgesia and a preoperative nerve block. On atrial-fibrillation apixaban, **general anesthesia** permits immediate surgery without waiting 72 hours for neuraxial safety — AAOS hip fracture guideline, 2021; American Society of Regional Anesthesia and Pain Medicine (ASRA), 2018.
+> Current practice (not the book): Spinal or general anesthesia works well with multimodal analgesia and a preoperative nerve block. For neuraxial block on apixaban, ASRA suggests discontinuing apixaban 72 hours beforehand (Horlocker et al.).
 
 **Trials comparing spinal versus general anesthesia in hip fracture**
 
@@ -292,7 +292,7 @@ Discharge highly functional patients with strong support directly home whenever 
 
 Every care transition increases error risk because receiving clinicians do not know the patient. Therapy intensity also varies across facilities.
 
-Ideally, the same geriatrician continues care or performs a direct handoff. Write a detailed pretransfer consultation note summarizing active comorbidities and explicit plans for five areas:
+Ideally, the same geriatrician continues care or performs a direct handoff. Write a detailed consultation note just before transfer detailing the comorbidities managed by the geriatrician and the plan of care (organized below across key domains):
 
 - Mobility goals
 - Chronic illnesses
@@ -495,7 +495,7 @@ Advancing past level 2 requires walking 46 m or climbing 12 to 14 stairs. Level 
 
 <details class="study-self-check" data-check-key="53s:recall-1"><summary>How does first-year mortality after hip fracture differ by sex, and how long does excess mortality persist?</summary>
 
-<strong>~18% women, 36% men die year 1</strong>; excess mortality rises past year 1 even in healthiest women (9 extra per 100 over 4 years). (<a href="?chapter=53#p793">p. 793</a>)
+<strong>Approximately 18% of women and 36% of men die within the first year after hip fracture</strong> [<a href="?chapter=53#p793">p. 793</a>]. The fracture causes nine extra deaths per 100 female patients during the first 4 years [<a href="?chapter=53#p794">p. 794</a>]. Excess mortality continues rising beyond the first year even in the healthiest women [<a href="?chapter=53#p794">p. 794</a>].
 
 </details>
 
@@ -513,7 +513,7 @@ Advancing past level 2 requires walking 46 m or climbing 12 to 14 stairs. Level 
 
 <details class="study-self-check" data-check-key="53s:recall-4"><summary>How does fracture pattern guide surgical implant choice across Garden I–II, Garden III–IV, intertrochanteric, and subtrochanteric fractures?</summary>
 
-<strong>I–II: in situ fixation; III–IV: cemented arthroplasty</strong> (THA if active, else hemiarthroplasty); stable intertrochanteric: sliding hip screw; unstable/subtrochanteric (within 5 cm): cephalomedullary nail. (<a href="?chapter=53#p794">p. 794</a>)
+<strong>Nondisplaced femoral-neck fractures (Garden I–II) undergo internal fixation, whereas displaced fractures (Garden III–IV) usually receive arthroplasty</strong> (Bhandari &amp; Swiontkowski, NEJM) [<a href="?chapter=53#p794">p. 794</a>]. AAOS recommends cemented femoral stems for femoral-neck arthroplasty (AAOS). Stable intertrochanteric fractures receive a sliding hip screw or cephalomedullary device (AAOS). Unstable intertrochanteric, reverse-obliquity, and subtrochanteric fractures receive a cephalomedullary device (AAOS).
 
 </details>
 
@@ -555,7 +555,7 @@ Advancing past level 2 requires walking 46 m or climbing 12 to 14 stairs. Level 
 
 <details class="study-self-check" data-check-key="53s:recall-11"><summary>What laboratory step is mandatory before starting a bisphosphonate after hip fracture, and what did HORIZON-RFT show for zoledronic acid?</summary>
 
-<strong>Check and replete vitamin D first</strong>; yearly IV zoledronic acid 5 mg within 90 days cut new fractures 35% and all-cause mortality 28%. (<a href="?chapter=53#p798">p. 798</a>)
+<strong>Check and replete serum vitamin D before starting a bisphosphonate</strong> [<a href="?chapter=53#p798">p. 798</a>]. Current practice (not Hazzard): in HORIZON-RFT, yearly intravenous zoledronic acid 5 mg was compared with placebo (Lyles et al., NEJM). Infusions started within 90 days after hip-fracture repair, with vitamin D and calcium supplementation (Lyles et al., NEJM). Zoledronic acid reduced new clinical fractures by 35% (Lyles et al., NEJM). All-cause mortality fell by 28% (Lyles et al., NEJM).
 
 </details>
 
