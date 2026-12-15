@@ -96,7 +96,7 @@ CPAP is cost-effective over age 65 and well tolerated past age 80. Mild-to-moder
 
 Cheyne-Stokes CSA often responds to CPAP or oxygen; others need bilevel pressure with a backup respiratory rate. Obesity-hypoventilation syndrome usually responds to CPAP alone. Hazzard advises against **adaptive servo-ventilation (ASV)** in heart failure with left ventricular ejection fraction (LVEF) below 45%. ASV increases mortality in these patients.
 
-> Current practice (not the book): SERVE-HF showed higher ASV mortality at LVEF ≤45%. For reduced LVEF heart failure, a 2025 American Academy of Sleep Medicine (AASM) guideline restricts ASV. Limit use to experienced centers with close follow-up.
+> Current practice (not the book): SERVE-HF showed higher ASV mortality at LVEF ≤45%. For reduced LVEF heart failure, a 2025 American Academy of Sleep Medicine (AASM) guideline restricts ASV. Whereas ESC heart failure guidance does not recommend ASV in HFrEF with predominant central sleep apnoea due to increased all-cause and cardiovascular death in SERVE-HF, AASM limits such use to experienced centers with close follow-up.
 
 ### Non-PAP options and overall care
 
@@ -121,7 +121,7 @@ Large randomized trials have not shown fewer cardiovascular events with CPAP. Lo
 
 ![Mild (AHI 5–14) and moderate-to-severe (AHI ≥15) OSA prevalence rise with age and plateau near age 70 (p. 646)](hazzard8e_ch44_figure44-4.webp)
 
-<p class="section-sources">Sources: <a href="?chapter=44#p644">Hazzard pp. 644–651</a>; <a href="?chapter=44#book-table-44-1">Table 44-1</a>; FDA PMA P130008/S090 (2023)</p>
+<p class="section-sources">Sources: <a href="?chapter=44#p644">Hazzard pp. 644–651</a>; <a href="?chapter=44#book-table-44-1">Table 44-1</a>; ESC HF guideline, 2026; FDA PMA P130008/S090 (2023)</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;q=mcq-9263ca029323c02206b33370">Asked 1x · 2021</a></p>
 
 ## Restless legs syndrome and periodic limb movement disorder
@@ -575,7 +575,7 @@ Avoid routine ASV at <strong>LVEF &lt;45% (≤45%)</strong> for central sleep ap
 
 <details class="study-self-check" data-check-key="44s:recall-11"><summary>How do NREM parasomnias differ from RBD, and how is bright light timed in circadian phase disorders?</summary>
 
-<strong>NREM occurs early-night without recall; morning light advances, evening light delays</strong> circadian phase; late-life NREM is rare unless Z-drug–triggered and hard to arouse. (<a href="?chapter=44#p655">p. 655</a>)
+<strong>NREM parasomnias occur early-night without recall</strong> and are rare in late life unless Z-drug–triggered, leaving patients hard to arouse [<a href="?chapter=44#p655">p. 655</a>]. <strong>Morning bright light advances, while evening light delays</strong> circadian phase [<a href="?chapter=44#p657">p. 657</a>].
 
 </details>
 
@@ -593,7 +593,7 @@ Avoid routine ASV at <strong>LVEF &lt;45% (≤45%)</strong> for central sleep ap
 
 <details class="study-self-check" data-check-key="44s:recall-14"><summary>How should long-term hypnotic use with falls be managed, and which short-term medications are potentially safer if CBT-I fails?</summary>
 
-<strong>Gradual taper with CBT-I; low-dose doxepin (≤6 mg), orexin antagonists, or ramelteon</strong> if CBT-I fails, avoiding abrupt withdrawal and Z-drug/benzodiazepine falls or delirium. (<a href="?chapter=44#p659">p. 659</a>)
+<strong>Gradual taper with CBT-I</strong> avoids abrupt withdrawal and Z-drug or benzodiazepine falls and delirium [<a href="?chapter=44#p659">p. 659</a>]. Ramelteon or dual orexin receptor antagonists are options if CBT-I fails [<a href="?chapter=44#p660">p. 660</a>]. Low-dose doxepin (3–6 mg) can also be used for sleep maintenance [<a href="?chapter=44#p661">p. 661</a>].
 
 </details>
 

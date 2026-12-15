@@ -39,7 +39,7 @@ Identifying the primary pain generator requires matching age, aggravating postur
 <p data-content-block="how-to-read"><strong>How to separate mechanical and radicular patterns by posture</strong></p>
 
 - **Sitting relieves pain:** Points toward **lumbar spinal stenosis** (flexion widens the canal) or **facet joint arthritis**—whereas **sitting and forward flexion worsen discogenic and vertebrogenic endplate pain** (pp. 119–120, 123–124, 128).
-- **Standing/walking provokes bilateral buttock/leg pain, shopping-cart flexion relieves it:** Classic **neurogenic claudication** from lumbar spinal stenosis (unlike vascular claudication, standing still can provoke symptoms and flexion relieves them) (p. 120).
+- **Activity provokes back pain radiating into the legs, and rest—especially sitting or shopping-cart forward flexion—relieves it:** Classic **neurogenic claudication** from lumbar spinal stenosis [p. 120].
 - **Below L5 + groin referral:** Suspect **SI joint** (or hip) pathology; check leg-length discrepancy (**20%** have clinically relevant discrepancy **>9 mm**, predisposing to SI, facet, and disk pain) (pp. 119–120).
 
 <div class="mistake-trap"><p><strong>Exam trap:</strong> A normal straight leg raising (SLR) test does <strong>not</strong> exclude lumbar spinal stenosis—SLR is unreliable and usually negative in stenosis, whereas it is ~80% sensitive for <strong>L5–S1 disk herniation</strong> (Table 18-2, p. 121; Table 18-3, p. 124).</p></div>
@@ -62,7 +62,7 @@ Physical examination guides triage for urgent imaging and targeted interventions
 | **Demographics** | **Age >50 years**; age ≤18 years | **Tumor, fracture, vascular abnormality (aortic aneurysm)** (>50 y); congenital defect, tumor, spondylolysis/spondylolisthesis (≤18 y) |
 | **Social & treatment** | **History of cancer**; IV drug use / immunocompromised; **anticoagulant use**; recent spine procedure; **trauma** | **Tumor**; **infection**; **epidural hematoma**; **fracture** |
 | **Symptoms** | Fever, night sweats, chills, weight loss; **pain not relieved by rest or at night**; **saddle anesthesia, urinary/rectal incontinence, sexual dysfunction, rapidly progressive or severe neurologic deficits** | **Infection or tumor**; **cauda equina syndrome** (assess perianal sensation and rectal tone; **urgent MRI**, p. 120) |
-| **Physical exam** | **Saddle anesthesia**, **decreased rectal tone** (plus focal midline tenderness, walking-provoked claudication, or radicular leg radiation) | **Cauda equina syndrome** / structural compromise (fracture, tumor, stenosis, herniation) (pp. 120, 126) |
+| **Physical exam** | **Saddle anesthesia**, **decreased rectal tone** | **Cauda equina syndrome** [p. 126] |
 
 - **Imaging and ancillary studies (pp. 122, 126):**
   - **Avoid routine imaging in acute uncomplicated LBP:** Because most acute cases resolve within 6 weeks and asymptomatic spinal abnormalities are pervasive, **do not order plain films, CT, or MRI** unless **red flags** or **serious/progressive neurologic deficits** are present, or chronic symptoms persist/worsen despite optimal therapy when planning invasive/surgical treatment (pp. 122, 126). In an RCT, obtaining MRI prior to lumbar epidural steroid injection (ESI) did **not** improve outcomes or alter decision-making (p. 122).
@@ -79,7 +79,7 @@ Physical examination guides triage for urgent imaging and targeted interventions
 Management follows a **biopsychosocial, stepped model** prioritizing nonpharmacologic modalities first, adding targeted medications, and reserving procedures or surgery for refractory or neurologically threatening disease (pp. 126–128).
 
 - **Nonpharmacologic & behavioral cornerstones (pp. 126–127):**
-  - **Early resumption of normal activities (including exercise within 2 weeks)** is recommended for both acute axial and radicular LBP—**avoid bed rest** (p. 127). Exercise reduces pain and improves function in radicular and nonradicular LBP (no single modality—such as yoga or Tai Chi—is superior; benefits wane when stopped) (p. 127).
+  - **Early resumption of normal activities (including exercise within 2 weeks)** is widely recommended for acute back pain, though studies are mixed regarding long-term effects on pain and function [p. 127]. Exercise reduces pain and improves function in radicular and nonradicular LBP (no single modality—such as yoga or Tai Chi—is superior; benefits wane when stopped) (p. 127).
   - **Psychopathology is highly co-prevalent** in chronic LBP (**depression 33–67%**, **anxiety 10–30%**, **substance misuse 13–40%**, **axis II personality disorders >50%**); CBT, mindfulness-based stress reduction, operant therapy, and biofeedback improve short-term pain and function (pp. 126).
   - **Integrative therapies** (massage, spinal manipulation, acupuncture) offer modest, short-lived benefit without proven superiority of one modality over another (p. 127).
 - **Pharmacotherapy (pp. 123–126; Table 18-3):**
