@@ -115,16 +115,87 @@ def adjoining_word(edge, char):
 def drug_sense(identity,term,text,start,end,page=None,context=''):
     # These same abbreviations denote a diagnostic test or professional
     # society on real Hazzard pages. Require the pharmacologic sense.
+    before=text[max(0,start-40):start]
+    after=text[end:min(len(text),end+40)]
+    nearby=text[max(0,start-100):end+100]
     if identity=='mineralocorticoid-receptor-antagonists' and term in ('mra','mras'):
-        nearby=text[max(0,start-100):end+100]
         if re.search(r'angiogra|angiogram|magnetic resonance|\bcta\b|\bmri\b|doppler|duplex|vasculature|stenosis',nearby):
             return False
         return bool(re.search(r'mineralocorticoid|aldosterone|spironolactone|eplerenone|finerenone|heart failure|diuretic|\b(?:arni|acei|arbs?|hfpef|hfref)\b|אי ספיקת לב|ספירונולקטון',text+' '+context) or page in {1181,1182,1187,1188})
     if identity=='inhaled-corticosteroid' and term=='ics':
-        nearby=text[max(0,start-100):end+100]
         if re.search(r'continence|cough stress test|\burolog|urodynamic',nearby):
             return False
         return bool(re.search(r'inhal|corticosteroid|bronchodilat|asthma|copd|\b(?:saba|laba|lama)\b|אסתמה|משאף',text+' '+context) or page is not None and 1246<=page<=1254)
+    if identity=='aminosalicylic-acid' and re.search(r'(?:^|\W)5\s*$',before):
+        return False
+    if identity=='adenosine' and (page in {334,336,341,730,945,1170,1515,1657} or re.match(r'\s*(?:triphosphate|diphosphate|monophosphate|a1\b|a2a?\b|receptor)',after)):
+        return False
+    if identity=='antibiotics' and re.search(r'\bantitumor\s*$',before):
+        return False
+    if identity=='anticoagulants' and (re.search(r'\b(?:endogenous|natural|lupus)\s*$',before) or (re.search(r'\balternative\s*$',before) and re.search(r'citrate|platelet clumping|blood film',nearby))):
+        return False
+    if identity=='antivirals' and term=='antiviral' and (re.search(r'\bmitochondrial\s*$',before) or re.match(r'\s*(?:interferon|signaling|,\s*antibacterial)',after)):
+        return False
+    if identity=='biguanide' and re.search(r'\bpolyhexamethylene\s*$',before):
+        return False
+    if identity=='calcitonin' and (page in {764,765,1556} or re.match(r'\s*gene\s*related|\s*generelated',after)):
+        return False
+    if identity=='disulfiram' and re.match(r'\s*like\b',after):
+        return False
+    if identity=='epinephrine' and page is not None:
+        return False
+    if identity=='estradiol' and page in {540,552,553,576,1527,1534}:
+        return False
+    if identity=='glucocorticoids' and (page in {410,580,582,843} or re.match(r'\s*like\b',after)):
+        return False
+    if identity=='hyaluronic-acid' and (page==20 or re.search(r'\burinary\s*$',before)):
+        return False
+    if identity=='hydrogen-peroxide' and page in {12,498,681}:
+        return False
+    if identity=='hypochlorous-acid' and page==498:
+        return False
+    if identity=='il-1-receptor-antagonist' and page==765:
+        return False
+    if identity=='insulin' and page in {3,7,8,11,14,15,16,19,77,375,407,410,413,429,558,581,620,625,628,646,647,668,734,737,764,765,781,808,809,813,824,843,845,847,848,850,851,860,894,896,915,1173,1221,1222,1339,1348,1410,1559,1560,1561,1563,1564,1565,1566,1570,1597,1649}:
+        return False
+    if identity=='lithium' and re.match(r'\s*triborate\b',after):
+        return False
+    if identity=='melatonin' and re.match(r'\s*receptors?\b',after):
+        return False
+    if identity=='melphalan' and re.match(r'\s*flufenamide\b',after):
+        return False
+    if identity=='methyldopa' and re.search(r'\b3\s+o\s*$',before):
+        return False
+    if identity=='mineralocorticoid' and re.match(r'\s*receptor\s+antagonists?\b',after):
+        return False
+    if identity=='muscle-relaxants' and re.search(r'\b(?:smooth|detrusor)\s*$',before):
+        return False
+    if identity=='nitrous-oxide' and page in {647,1323}:
+        return False
+    if identity=='norepinephrine' and (page is not None or re.search(r'reuptake|serotonin|cortisol',nearby)):
+        return False
+    if identity=='opioids' and re.match(r'\s*(?:receptor\s+)?antagonists?\b',after):
+        return False
+    if identity=='polymerase-inhibitor' and (re.search(r'ribose\s*$',before) or 'poly (adp ribose)' in nearby):
+        return False
+    if identity=='progesterone' and re.match(r'\s*(?:receptor|expression)\b',after):
+        return False
+    if identity=='protamine' and (page==1579 or re.search(r'\b(?:neutral|lispro|aspart)\s*$',before) or re.match(r'\s*lispro\b',after)):
+        return False
+    if identity=='proton-pump-inhibitors' and term in ('ppi','ppis') and 'package insert' in nearby:
+        return False
+    if identity=='salicylic-acid' and (page==1624 or re.search(r'amino\)?\s*$',before)):
+        return False
+    if identity=='secretagogues' and (re.search(r'\b(?:gh|insulin)\s*$',before) or re.search(r'hypoglycemi|surreptitious insulin',nearby)):
+        return False
+    if identity=='sorbitol' and page==1565:
+        return False
+    if identity=='testosterone' and page in {337,713}:
+        return False
+    if identity=='trastuzumab' and (page==1445 or re.match(r'\s*(?:deruxtecan|emtansine)\b',after)):
+        return False
+    if identity=='vitamin-k' and re.match(r'\s*(?:antagonists?|dependent)\b',after):
+        return False
     return True
 
 
