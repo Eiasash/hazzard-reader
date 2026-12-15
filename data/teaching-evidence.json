@@ -2988,12 +2988,6 @@
       "sha256": "140bd7242fae5e375035977ecdb6490a5b51e857e1d545d3aac6edaea68aa5e1",
       "source": "guidelines/NICE-NG31-care-of-dying-adults-last-days-recommendations.html"
     },
-    "question/mcq-9345f465e67567b17b3cfd29/opening@11bd957f705c82b2776eb467a612886deebaf8341fbf7a80fdedb187371e4758": {
-      "firstSix": "A meta-analysis of studies examining antipsychotic",
-      "locator": "p. 928",
-      "sha256": "808f9b65d268ba827d23e6b06414f7f849c9976c1114a40306ef79f189fbcaf0",
-      "source": "Hazzard 8e"
-    },
     "question/mcq-93ad66707395c98cc6dc232c/option/2@091005a1bf8ed36693959234d563f1bd65605d9553ea42cdf0c0cb811aad8b77": {
       "firstSix": "The most effective and safe approach",
       "locator": "p. 825",
@@ -3184,24 +3178,6 @@
       "firstSix": "The risk of AFF increases with",
       "locator": "p. 776",
       "sha256": "92e3c27d3318b49697ae3ec18e4ae2f48aaeeb36252539c60bab1483e1e85f1d",
-      "source": "Hazzard 8e"
-    },
-    "question/mcq-b37cd44d5a9680a5e37464e5/option/0@68dfe4078d1695182bf0cbf867cba7ba13eca6f82160e4a99e5af43148f375cd": {
-      "firstSix": "Clinicians should obtain informed consent for",
-      "locator": "p. 926",
-      "sha256": "77aa17d4254b9bc5a432024793e3b648ca893fb9b5957e9dd11187e6b0a5be18",
-      "source": "Hazzard 8e"
-    },
-    "question/mcq-b37cd44d5a9680a5e37464e5/option/0@f96a56c892d9ca980e22d44f1a26a646278d9914b008e2e4737b99f12bb8150a": {
-      "firstSix": "Psychotropics should be used only after",
-      "locator": "p. 925",
-      "sha256": "d20c249f03824c7a8f2825e58d2ab5a772eb43bd0a5158065d2c2f0ee635782c",
-      "source": "Hazzard 8e"
-    },
-    "question/mcq-b37cd44d5a9680a5e37464e5/trap@3c634894c6a37a6f3a97eaf1736f5a4d1c0fa7d3a7a5cab512c3c04c62d6bd03": {
-      "firstSix": "Psychotropics should be used only after",
-      "locator": "p. 925",
-      "sha256": "d20c249f03824c7a8f2825e58d2ab5a772eb43bd0a5158065d2c2f0ee635782c",
       "source": "Hazzard 8e"
     },
     "question/mcq-b4921993973602f5da0644cd/opening@18b63adcac4a3bb196fffdc05dc1c2ec12b44532826d77f813dc67ee9531e8e2": {
@@ -3575,18 +3551,6 @@
       "locator": "section: clinical_studies",
       "sha256": "d288f85300dbf76bb05fbae5312fa0ceb687181df9a3a6de5c0c60d4abdd6634",
       "source": "guidelines/FDA-label-Aricept-donepezil-Eisai-2021-openFDA.json"
-    },
-    "question/mcq-fed6f1d217902c34dafe6e04/opening@d0dc9d8b1faf2662717f8ab6f2b132e2c5bf87f5632e8a868d2aa052f78a6f6e": {
-      "firstSix": "The diagnosis of probable bvFTD is",
-      "locator": "section: III. Probable bvFTD",
-      "sha256": "1bef53b6bbec2b7afaae675e0ab0be01f06f0bbb016249670d2a0c669de4c177",
-      "source": "guidelines/PMC3170532-Rascovsky-2011-bvFTD-international-consensus-criteria-fulltext.html"
-    },
-    "question/mcq-fed6f1d217902c34dafe6e04/opening@e9d2f37ac6655eeb608c49cbe21fac0f7f3dda521366ef48f1ba4612c7b0bc92": {
-      "firstSix": "Under the new framework an individual",
-      "locator": "section: C. Presence of a known pathogenic mutation",
-      "sha256": "126a1a9636700decf02f9d2d5a67e16f9bbcf5e3e188cbebe67b4f8e2616cdbf",
-      "source": "guidelines/PMC3170532-Rascovsky-2011-bvFTD-international-consensus-criteria-fulltext.html"
     },
     "question/mcq-032a2c18787b874cc9ffbb4a/opening@9b331efb20195272faf95fada63995cc7b6f021439eb8064c74dbbd7538d79f6": {
       "firstSix": "א8 הנוטה למות אם נוכח כי",
@@ -23162,54 +23126,6 @@
       "sha256": "e7519d38063b810d21559380af747be261453a32eaae9f318f7db2d4dd140ab6",
       "source": "guidelines/DiabetesUK-Trend-2024-End-of-Life-Guidance-for-Diabetes-Care-5th-ed.pdf"
     },
-    "question/mcq-030a6db9af9bf3af2b41a762/opening@bb652e28fdf439b50a8d32feff1e8d633c89501ef1903d76026396007e5675e2": {
-      "firstSix": "Inform neighbors fire department and police",
-      "locator": "p. 926",
-      "sha256": "0236029ee321faef77d67c91d0fc905c4144215227902b52bec40170a313afe9",
-      "source": "Hazzard 8e"
-    },
-    "question/mcq-030a6db9af9bf3af2b41a762/option/0@778b73c495a7ee2ce96585c63aa0c7dc0b8e6471adcb98997136a782f4338726": {
-      "firstSix": "Clinicians should obtain informed consent for",
-      "locator": "p. 926",
-      "sha256": "77aa17d4254b9bc5a432024793e3b648ca893fb9b5957e9dd11187e6b0a5be18",
-      "source": "Hazzard 8e"
-    },
-    "question/mcq-030a6db9af9bf3af2b41a762/option/0@e5fe9e07e738a8e15e0fadc1d879836d577f81ced14492115d3b4f1ca4005bf3": {
-      "firstSix": "Though study results are not yet",
-      "locator": "p. 931",
-      "sha256": "80ac07a1547526e14d4097f6639550c2a18e549dbe0e6fbbac1a4ce9612f6f71",
-      "source": "Hazzard 8e"
-    },
-    "question/mcq-030a6db9af9bf3af2b41a762/option/1@846423ab81b784d44586950eedd327799b705a8cbe73b018c51001949a7a8222": {
-      "firstSix": "Benzodiazepines Benzodiazepines are used in 8.5",
-      "locator": "p. 931",
-      "sha256": "dbb863433ecf9fcf1763866b1eaa74c69f245dfdbd2e52af22388dae83cfbb6c",
-      "source": "Hazzard 8e"
-    },
-    "question/mcq-030a6db9af9bf3af2b41a762/option/2@970058f40878e49c56b76ae6ba197c1ccab7c4a5ba9d0a3ea4f119c9d6e24e31": {
-      "firstSix": "Inform neighbors fire department and police",
-      "locator": "p. 926",
-      "sha256": "0236029ee321faef77d67c91d0fc905c4144215227902b52bec40170a313afe9",
-      "source": "Hazzard 8e"
-    },
-    "question/mcq-030a6db9af9bf3af2b41a762/option/3@1d884ed721cb6a3c056ba158826ff5045d196dc2978e3b5666b4d2e268b2099f": {
-      "firstSix": "Furthermore valproic acid is poorly tolerated",
-      "locator": "p. 930",
-      "sha256": "3106ed25479dbac403f8d50b69f49bd6461401d38b52152e5a0dd42ec09f2b99",
-      "source": "Hazzard 8e"
-    },
-    "question/mcq-030a6db9af9bf3af2b41a762/option/3@3e92f00cfed7f79deadb9c4ab6b362d2d1f26c2e96da646863a756f6967f6acd": {
-      "firstSix": "Furthermore valproic acid is poorly tolerated",
-      "locator": "p. 930",
-      "sha256": "3106ed25479dbac403f8d50b69f49bd6461401d38b52152e5a0dd42ec09f2b99",
-      "source": "Hazzard 8e"
-    },
-    "question/mcq-030a6db9af9bf3af2b41a762/trap@af805b4ed370c39f5cebf344ba75b09cfb6134831560c40936808881348e1291": {
-      "firstSix": "Though initial case studies of valproic",
-      "locator": "p. 930",
-      "sha256": "80f44dbfec0142e6c65f15ac67f7574f9615e44c36681dd9f13b8812359702da",
-      "source": "Hazzard 8e"
-    },
     "question/mcq-0798a3cfc1e1166c2c6e7d8a/opening@887d2655267d5cf32f7366519c4f4c2e22ee716eda614bd30cc684fe2ea6d6f2": {
       "firstSix": "TABLE 81-11 INDICATIONS FOR LONG-TERM OXYGEN",
       "locator": "p. 1256",
@@ -37899,42 +37815,6 @@
       "sha256": "01bddb914f49774c1d3cfefb5e33e0a699183a979cb2a106c1be42cbb3786028",
       "source": "Hazzard 8e"
     },
-    "question/mcq-cbe5a4a09d9470ced453b3c3/option/0@c67a84b7f759190d093df3cc1455fc05a073c2ff5a7b0ed61d330c6d9e90d9d5": {
-      "firstSix": "A positive biomarker test including an",
-      "locator": "p. 942",
-      "sha256": "ff596d1a02dd68c71d3ab3f4f7bb9671db52a3cc3cc17802e456388c98693144",
-      "source": "Hazzard 8e"
-    },
-    "question/mcq-cbe5a4a09d9470ced453b3c3/option/1@2c6bc722b3ef6d9b3b25a186a7bda92747face7b53917294c08f4a80b417497a": {
-      "firstSix": "A positive biomarker test including an",
-      "locator": "p. 942",
-      "sha256": "ff596d1a02dd68c71d3ab3f4f7bb9671db52a3cc3cc17802e456388c98693144",
-      "source": "Hazzard 8e"
-    },
-    "question/mcq-cbe5a4a09d9470ced453b3c3/option/1@a5ae7bb5555049df118bee5b64ac9bef72baabfba8160277b1c60b6c648622f1": {
-      "firstSix": "Individuals meet the threshold for probable",
-      "locator": "p. 942",
-      "sha256": "b5539160a1ce3f73f4300080f24a0c8f5e1676cae94df5e9190e5b5ad28e7eb4",
-      "source": "Hazzard 8e"
-    },
-    "question/mcq-cbe5a4a09d9470ced453b3c3/option/2@3233e65e9f3b09944e64b8151d0228a3137c7a9cc1c808e8c4a7e140dcdd7882": {
-      "firstSix": "PDD is clinically defined by the",
-      "locator": "p. 939",
-      "sha256": "ae75711c50a26a8639f898f686177ed6d80aa85189f6056de80e53cd6d50d863",
-      "source": "Hazzard 8e"
-    },
-    "question/mcq-cbe5a4a09d9470ced453b3c3/option/2@dc318e1b5ea6f5c3021a197f121c533833d8946fd05792cf16f7eb637dc63079": {
-      "firstSix": "PDD is clinically defined by the",
-      "locator": "p. 939",
-      "sha256": "ae75711c50a26a8639f898f686177ed6d80aa85189f6056de80e53cd6d50d863",
-      "source": "Hazzard 8e"
-    },
-    "question/mcq-cbe5a4a09d9470ced453b3c3/option/3@bf2ef6eb54fdf288adee0d5c6d267dd087ff7c102c163fa9fafeb9195a1f1a77": {
-      "firstSix": "Individuals meet the threshold for probable",
-      "locator": "p. 942",
-      "sha256": "b5539160a1ce3f73f4300080f24a0c8f5e1676cae94df5e9190e5b5ad28e7eb4",
-      "source": "Hazzard 8e"
-    },
     "question/mcq-cfab57b8fd5040313f58e263/option/0@4a05c238ab1d35a4fa17c17ea3529d6a44e7257ac710ea7a1749eae447b58c6a": {
       "firstSix": "Unlike in their younger counterparts LORA",
       "locator": "p. 1610",
@@ -42657,36 +42537,6 @@
       "sha256": "b3d334fa662c097a8423bdd496876bd9036f79df5f39cf788d1b9f8e27081fd7",
       "source": "Hazzard 8e"
     },
-    "question/mcq-36258ead3f0abd7bfd8d5f68/option/0@17224b6886c38496eb082b77a20c20aa21cb77cd123f460caf775c70db994118": {
-      "firstSix": "The MDS criteria for clinically established",
-      "locator": "p. 940",
-      "sha256": "6a41666763b175953d6003a6aa485eb872102bde88a8bbf03af36a293c44126c",
-      "source": "Hazzard 8e"
-    },
-    "question/mcq-36258ead3f0abd7bfd8d5f68/option/0@ee68dce5c35a1aa21796616fb37524f1912ea0db2f5c34aef6d39b66097d1c2a": {
-      "firstSix": "The MDS criteria for clinically established",
-      "locator": "p. 940",
-      "sha256": "6a41666763b175953d6003a6aa485eb872102bde88a8bbf03af36a293c44126c",
-      "source": "Hazzard 8e"
-    },
-    "question/mcq-36258ead3f0abd7bfd8d5f68/option/1@f5fa057ad3e15e27091766cefa5f5580bf663f7c69d93415854280a600c58fe4": {
-      "firstSix": "TABLE 61-3 CRITERIA TO EXCLUDE THE",
-      "locator": "p. 940",
-      "sha256": "e1b1cdf8584784c77479d1800329cc7ca1965508c4b44c2f34bf993b1af71084",
-      "source": "Hazzard 8e"
-    },
-    "question/mcq-36258ead3f0abd7bfd8d5f68/option/2@c35c98b4e700b50d55dd04a6494aaf943472aa60171c6a48076a69c7cd533538": {
-      "firstSix": "TABLE 61-3 CRITERIA TO EXCLUDE THE",
-      "locator": "p. 940",
-      "sha256": "e1b1cdf8584784c77479d1800329cc7ca1965508c4b44c2f34bf993b1af71084",
-      "source": "Hazzard 8e"
-    },
-    "question/mcq-36258ead3f0abd7bfd8d5f68/option/3@9a8c751be7b8e2580b7c6d82e27831f0997c2ba340a890f349b5eb360a9fe3fb": {
-      "firstSix": "The MDS criteria for clinically established",
-      "locator": "p. 940",
-      "sha256": "6a41666763b175953d6003a6aa485eb872102bde88a8bbf03af36a293c44126c",
-      "source": "Hazzard 8e"
-    },
     "question/mcq-367e30a2ed9b80657da3ed48/option/0@dfcd88cd1152fed859ef83ff681e79578ec37890b20690b65f2f498448356ea1": {
       "firstSix": "In hospitalized patients heparin-induced thrombocytopenia HIT",
       "locator": "p. 1514",
@@ -46038,55 +45888,6 @@
       "sha256": "d8648930b287cb6b1a752e3546f5e2b9f936cd9e940e051a48d47421b65f5724",
       "source": "Hazzard 8e"
     },
-    "question/mcq-f112528238099ce7ce5e3a44/option/0@29ecc69d9a785c2a6332caff05f44be073f62e0cc0b8cad43fde897309dfe0c3": {
-      "firstSix": "It is estimated that with every",
-      "locator": "p. 938",
-      "sha256": "b2591e549e9d0c70170ca4b395459347b8358f519bf708ac670e576c7ad96092",
-      "source": "Hazzard 8e"
-    },
-    "question/mcq-f112528238099ce7ce5e3a44/option/0@b594c012181151fc3bbde37db577feeb774069254ae56ced318420fa37721eb4": {
-      "firstSix": "By the time motor symptoms of",
-      "locator": "p. 938",
-      "sha256": "7e0967221e08b5ef9cdde822ffb8d660d1d57af52d1c44d652d9701a5415be58",
-      "source": "Hazzard 8e"
-    },
-    "question/mcq-f112528238099ce7ce5e3a44/option/1@112c9cdb0f08378aa0c86162b543ac8541d1633f4cf2d383b734e7a883bfa334": {
-      "firstSix": "When stimulated these latter two nuclei",
-      "locator": "p. 938",
-      "sha256": "b6e7fd84e8f2d2dc6452e83c9d38925aec0ed0e545438059ddf299d7efb4bbeb",
-      "source": "Hazzard 8e"
-    },
-    "question/mcq-f112528238099ce7ce5e3a44/option/1@69d12264e930bce7c4d1ab374e8e87189fe171547990027041674944546716e6": {
-      "continues": true,
-      "firstSix": "TABLE 61-3 CRITERIA TO EXCLUDE THE",
-      "locator": "p. 940",
-      "sha256": "db752aeffcf404302a89b3dba3d7b0b4915da6e32bedafaae4327681f27812f6",
-      "source": "Hazzard 8e"
-    },
-    "question/mcq-f112528238099ce7ce5e3a44/option/2@5a95a728d4e87e22930d04c2f35224078001400c86d300e87295c3751f5279ff": {
-      "firstSix": "The presence of mixed and asymmetric",
-      "locator": "p. 940",
-      "sha256": "ea90f15cc89eb843778a03c8eee991f63e15b05d33bf7e4054e646add1c2f1a3",
-      "source": "Hazzard 8e"
-    },
-    "question/mcq-f112528238099ce7ce5e3a44/option/2@8ce926b158114e08712c72a31a6c7946b3daf08fe1dac100bad07646b9f898cd": {
-      "firstSix": "Dopamine transporter imaging through SPECT I-123",
-      "locator": "p. 940",
-      "sha256": "2eabbe73350b271fa0bfbcb6bf495c93ecaace02cd19ad9e5cdedcb4b9066571",
-      "source": "Hazzard 8e"
-    },
-    "question/mcq-f112528238099ce7ce5e3a44/option/3@320eda8313236a52cbb6664138a848a259016cf54361f031f83de2aa8243b798": {
-      "firstSix": "Although the diagnosis of PD rests",
-      "locator": "p. 940",
-      "sha256": "2b2e1e7674d2bcb2e6c3a06e180405e7a0dbf6d61b2a8b57f241d3c13f8a4b69",
-      "source": "Hazzard 8e"
-    },
-    "question/mcq-f112528238099ce7ce5e3a44/option/3@e106c3f4ea335999b110c117f597ddf63789c38e43440c2177d892fa88f359a8": {
-      "firstSix": "Although in this way PD could",
-      "locator": "p. 938",
-      "sha256": "849f2baa922c646ede209d06dbb834f1536fa754a218eb8d6fd1c40fe0024c19",
-      "source": "Hazzard 8e"
-    },
     "question/mcq-f36a867b1cc82a728769c382/option/0@4e6d6f00efebaa48295ab835bbb16b02ef680e9c762f01fda84fbef5f3874de5": {
       "firstSix": "With a two-wheeled rolling walker the",
       "locator": "p. 827",
@@ -47924,66 +47725,6 @@
       "sha256": "39a155e55c32e7403283018b103b88e86beb52eac95f86ce82953e1eb02e57c3",
       "source": "Hazzard 8e"
     },
-    "question/mcq-bce087569d68f1d5a050d953/opening@48b18e5ecab58dc2255c75c8ce3d0a91d79b4534444f2ac331b2d0214a308a53": {
-      "firstSix": "Braak stages 1 and 2 correspond",
-      "locator": "p. 939",
-      "sha256": "a1ad29d992275926023f353192a170ce447313709f14590bd6461dde52d3502d",
-      "source": "Hazzard 8e"
-    },
-    "question/mcq-bce087569d68f1d5a050d953/option/0@45e67b4dd0c2c8aab071791bbfe72996ce9e286d61f555331a108a1db1358c56": {
-      "firstSix": "Braak stages 1 and 2 correspond",
-      "locator": "p. 939",
-      "sha256": "a1ad29d992275926023f353192a170ce447313709f14590bd6461dde52d3502d",
-      "source": "Hazzard 8e"
-    },
-    "question/mcq-bce087569d68f1d5a050d953/option/0@4d2dbf8201fe26064840f868b9d0d52388e64646f61815a63e8b2f7bcb093a08": {
-      "firstSix": "Braak stages 1 and 2 correspond",
-      "locator": "p. 939",
-      "sha256": "a1ad29d992275926023f353192a170ce447313709f14590bd6461dde52d3502d",
-      "source": "Hazzard 8e"
-    },
-    "question/mcq-bce087569d68f1d5a050d953/option/1@2fdade9d6fa369a7ef90a10aca47ec82815af0aa7b8a877e8491be4e07b53084": {
-      "firstSix": "Lewy body deposition in the original",
-      "locator": "p. 939",
-      "sha256": "f8b3e27f19f43f9356a0a7cd0fe131d9ab435f4c32f09edd1d5698287450a03c",
-      "source": "Hazzard 8e"
-    },
-    "question/mcq-bce087569d68f1d5a050d953/option/1@6668d03081f84b42fa39c0804a972c75101215c4c1220b005bf8fb91d251e918": {
-      "firstSix": "Lewy body deposition in the original",
-      "locator": "p. 939",
-      "sha256": "f8b3e27f19f43f9356a0a7cd0fe131d9ab435f4c32f09edd1d5698287450a03c",
-      "source": "Hazzard 8e"
-    },
-    "question/mcq-bce087569d68f1d5a050d953/option/2@5caee85f4811b0f26870b13e34b976d458d83a3104c3df7a3056aa3a14474a10": {
-      "firstSix": "Similarly cortical Lewy body formation seen",
-      "locator": "p. 939",
-      "sha256": "27de668312e0302e77d82edadc394b56db5181500953ec76988481684bd08f62",
-      "source": "Hazzard 8e"
-    },
-    "question/mcq-bce087569d68f1d5a050d953/option/2@c3e5eeb706cef40f8be91fcb25567188a94b283a24b00b19439cb91a63cb4942": {
-      "firstSix": "Similarly cortical Lewy body formation seen",
-      "locator": "p. 939",
-      "sha256": "27de668312e0302e77d82edadc394b56db5181500953ec76988481684bd08f62",
-      "source": "Hazzard 8e"
-    },
-    "question/mcq-bce087569d68f1d5a050d953/option/3@85fe812c6b3ba6afb7bd99c10767b21ee248ac10076d6ad574324b4c170ebff3": {
-      "firstSix": "More recent revisions of this model",
-      "locator": "p. 939",
-      "sha256": "afdb730b16573a78f6954333052e56fb572c1618ab4cdd7ddaeff54db906c487",
-      "source": "Hazzard 8e"
-    },
-    "question/mcq-bce087569d68f1d5a050d953/option/3@abc840e2570f68c66d40b4bc40bf7f40c2049d47b684702598a3096db79ddd32": {
-      "firstSix": "Lewy body deposition in the original",
-      "locator": "p. 939",
-      "sha256": "f8b3e27f19f43f9356a0a7cd0fe131d9ab435f4c32f09edd1d5698287450a03c",
-      "source": "Hazzard 8e"
-    },
-    "question/mcq-bce087569d68f1d5a050d953/trap@694c87e6a6d1fa4e58775c75c3082e4d32fac2b8e0c85043451e17c3685b9e61": {
-      "firstSix": "While it may be difficult to",
-      "locator": "p. 939",
-      "sha256": "311908552b670633e177eaecabeefae73c495029add69a21280e03549f8e91a6",
-      "source": "Hazzard 8e"
-    },
     "question/mcq-bcfe0cc9b13568ab59e1724d/opening@78aa735e0de09afc6b0bf31ab92cebebab36c4a7009983071c0ff673d21a51ce": {
       "firstSix": "TABLE 377-1 Inflammatory Myopathies Clinical and",
       "locator": "p. 2910",
@@ -49494,30 +49235,6 @@
       "firstSix": "The withdrawal of a causative drug",
       "locator": "p. 460",
       "sha256": "461c11da8b25fdc095bd1d6a3ddddd9f11028d08ae081cc9a6988ff2fcc52891",
-      "source": "Hazzard 8e"
-    },
-    "question/mcq-88c4378e0c63d9e3a8f15e19/option/0@bea0802d363fcdf04dc80b9b0eaa590d59a719126c2d5750b24183bf37ff72c7": {
-      "firstSix": "This imaging modality can also be",
-      "locator": "p. 941",
-      "sha256": "eed18f2fb8b24e596bf40c40ce5ee3246064fe4dc738c233dcce2f315b4d341e",
-      "source": "Hazzard 8e"
-    },
-    "question/mcq-88c4378e0c63d9e3a8f15e19/option/1@4987a515011c4f5a7bdc534c0aea999220a6f6f4c5717e6c453db3785e56137b": {
-      "firstSix": "A Normal dopamine transporter imaging through",
-      "locator": "p. 942",
-      "sha256": "1603631ac75143753f0fd759ea4e4a87df0a97ec752cd7360e79842c8c790df6",
-      "source": "Hazzard 8e"
-    },
-    "question/mcq-88c4378e0c63d9e3a8f15e19/option/2@3eb54daccb4c11dc0d455b1a4ee4d1db271ad92bc58ea799327d391914ee806d": {
-      "firstSix": "B Asymmetric loss of putaminal dopaminergic",
-      "locator": "p. 942",
-      "sha256": "b5dac148b4c4a2a978de7daf8b3fa62383c430c68b556cf78f2f875a551ff677",
-      "source": "Hazzard 8e"
-    },
-    "question/mcq-88c4378e0c63d9e3a8f15e19/option/3@edd5959b391237527ff040785ec77d07e07c9eb31e9310ab70352572f54a71f6": {
-      "firstSix": "B Asymmetric loss of putaminal dopaminergic",
-      "locator": "p. 942",
-      "sha256": "b5dac148b4c4a2a978de7daf8b3fa62383c430c68b556cf78f2f875a551ff677",
       "source": "Hazzard 8e"
     },
     "question/mcq-940e1a2218bb564522f838ea/option/0@8484ae79e22be5345f93c61613d10ecce98cc55ecaf6a0ab451ef72927aece6a": {
@@ -52026,24 +51743,6 @@
       "firstSix": "The diagnosis of CLL requires presence",
       "locator": "p. 1490",
       "sha256": "faf6feb120851fed67d8d99eef8c2d768692f794d2f1d851e3f82e5d74275ac8",
-      "source": "Hazzard 8e"
-    },
-    "question/mcq-639049ea12e45e22f5ae1938/option/0@16de19dd14a0b52d5855e8f7648ab8667c6854442460b0413a424fead0cb8045": {
-      "firstSix": "TABLE 60-6 GENERAL BEHAVIORAL STRATEGIES FOR",
-      "locator": "p. 926",
-      "sha256": "37f96d7d9e6773156a9062ba08605d1e300eef0f9eac9887c2318154576ffacb",
-      "source": "Hazzard 8e"
-    },
-    "question/mcq-639049ea12e45e22f5ae1938/option/1@ce7eee5db31bf7c6943cf319fb44537dcd5018fccc4c924272fa4dafab6f3231": {
-      "firstSix": "TABLE 60-6 GENERAL BEHAVIORAL STRATEGIES FOR",
-      "locator": "p. 926",
-      "sha256": "37f96d7d9e6773156a9062ba08605d1e300eef0f9eac9887c2318154576ffacb",
-      "source": "Hazzard 8e"
-    },
-    "question/mcq-639049ea12e45e22f5ae1938/option/2@e367bc33a464f6f4a15b79efb65d5fdf36295ac77422d27a8c2c04c7d881bd60": {
-      "firstSix": "TABLE 60-6 GENERAL BEHAVIORAL STRATEGIES FOR",
-      "locator": "p. 926",
-      "sha256": "37f96d7d9e6773156a9062ba08605d1e300eef0f9eac9887c2318154576ffacb",
       "source": "Hazzard 8e"
     },
     "question/mcq-66ccc4806be30db38956eb5f/option/1@434ffe4c0f4d6a81bc5bfeea2e7af2446e3141a15a0b4299238f8ce596e82613": {
@@ -55365,30 +55064,6 @@
       "firstSix": "Patients with RLS or PLMD should",
       "locator": "p. 652",
       "sha256": "6fced356ca68dbe2a23b74ebd21629a182cf08919ac29b8cc39eb0e98afa78da",
-      "source": "Hazzard 8e"
-    },
-    "question/mcq-75197ece65eb85212a855619/option/0@63885831459f3036585bdf8aace20dbc542dd95e7428754a9f37d85f73aa55e8": {
-      "firstSix": "Clozapine and quetiapine though not specifically",
-      "locator": "p. 928",
-      "sha256": "2136898bfbdd1838f049793e0e8124c52d8aa40ea7f64e35dea54eb2549daf6e",
-      "source": "Hazzard 8e"
-    },
-    "question/mcq-75197ece65eb85212a855619/option/1@7ff6dc615454dd8b9e48604c15388f81f3bab5da645a0fc223d4525ddaf0058f": {
-      "firstSix": "Extrapyramidal side effects can include parkinsonian",
-      "locator": "p. 928",
-      "sha256": "3b3b29088055eacb431732c873c1110593de40e00796e8b8c4907cce1a26503c",
-      "source": "Hazzard 8e"
-    },
-    "question/mcq-75197ece65eb85212a855619/option/2@3ecd774915cabd7dccc52b17dc4028513f3fe4a9ba2e22aecb857cb6388f6b9c": {
-      "firstSix": "IV 0.5 5 High risk of",
-      "locator": "p. 928",
-      "sha256": "8bea7bf8fcebaff016ffefce457c180d878afd84292b21a296f9f4b09eb7cfe6",
-      "source": "Hazzard 8e"
-    },
-    "question/mcq-75197ece65eb85212a855619/option/3@9b39c10315c994692d2d4861298efb0157848872a738db21cb7f41f83f935d66": {
-      "firstSix": "Oral disintegrating tablets 0.25 1 mg",
-      "locator": "p. 928",
-      "sha256": "62f8210f6df7993b41ea655006208b162e8b2e6bdc46c121624d538fe222bbcd",
       "source": "Hazzard 8e"
     },
     "question/mcq-783cfde2e8c48a3d0c2ff919/option/0@3c5a5fb1d5e7cbaef2be9a5db5bb8c6adc6ff5c9d9c84ffba8cd4fb241c99249": {
@@ -75259,18 +74934,6 @@
       "sha256": "ec58f464e3bb944790368428f162156bdd01f88d3f2e0f2a1f69201ef9a1e2e1",
       "source": "guidelines/PMC5516529-Hoglinger-2017-MDS-PSP-criteria-with-tables.html"
     },
-    "question/mcq-39f1922a636abdbff1124e6e/option/2@5aa29733928e4d84b494421bb3b11f0f0e517c1210298591c0530ebd509f5f58": {
-      "firstSix": "Limb akinesia",
-      "locator": "section: TABLE 4.",
-      "sha256": "216a18bbd0ef7a719efc7944c21b9eaac50510626bbb58168181d39e5882315f",
-      "source": "guidelines/PMC5516529-Hoglinger-2017-MDS-PSP-criteria-with-tables.html"
-    },
-    "question/mcq-39f1922a636abdbff1124e6e/option/3@da3370ab10118f1e715df7687a2f2209727f003dc4a3a49278892fef88a22a41": {
-      "firstSix": "This is identified by testing for",
-      "locator": "p. 992",
-      "sha256": "f4ddffec73ae9769753441d576dcfe8e67b487fa4b9f5b63e05e975073573429",
-      "source": "Hazzard 8e"
-    },
     "question/mcq-39f1922a636abdbff1124e6e/trap@6fcc6348bf90e8a7a853ef0b047f6f50f946c470abd6f502cd0b6be7e22eaf12": {
       "firstSix": "more than simple levitation",
       "locator": "section: TABLE 4.",
@@ -77389,24 +77052,6 @@
       "sha256": "0172f9aafc9ac4283297b804ad9cb1184b80a883a3c868b17a123d04a7d85743",
       "source": "guidelines/PMC10363282-dementia-guidelines-tables-fulltext.html"
     },
-    "question/mcq-91672b2a517f1667da868fab/option/2@6fe8d5efc406bf9ff3290279b5256ee7e3c87863a0a5763c37956847506db743": {
-      "firstSix": "All the following criteria must be",
-      "locator": "section: Probable bvFTD",
-      "sha256": "0172f9aafc9ac4283297b804ad9cb1184b80a883a3c868b17a123d04a7d85743",
-      "source": "guidelines/PMC10363282-dementia-guidelines-tables-fulltext.html"
-    },
-    "question/mcq-91672b2a517f1667da868fab/option/3@54e8c989d2808691e6b7c72d462cc448282207492e401e81c122730a354c76cc": {
-      "firstSix": "A Meets criteria for possible or",
-      "locator": "section: Table 3.",
-      "sha256": "c3009fae6191e29e9978a61d86ef6e2d62ec2dbf6c1f00a47e927add53b3c49d",
-      "source": "guidelines/PMC3170532-Rascovsky-2011-bvFTD-international-consensus-criteria-fulltext.html"
-    },
-    "question/mcq-91672b2a517f1667da868fab/trap@83945e41c410c80afa5014567587195bf5d0a5fd942b416d738ac0d0bfdc37d4": {
-      "firstSix": "Frontal and/or anterior temporal hypoperfusion or",
-      "locator": "section: Table 3.",
-      "sha256": "d6b9dc40a36dbec0e80fcb7529b1d76e2e9da12c5492bd8f41d08ddeac3e2100",
-      "source": "guidelines/PMC3170532-Rascovsky-2011-bvFTD-international-consensus-criteria-fulltext.html"
-    },
     "question/mcq-91682d6fccfcd7ac80fb06f6/opening@e2af7f9df8b525d5a30bb8dba0eee87b65076f9fa53766aa9f6c5c03aa8684a3": {
       "firstSix": "Recommendation 8 ChEIs should not be",
       "locator": "section: RESULTS",
@@ -77466,18 +77111,6 @@
       "locator": "p. 988",
       "sha256": "4cde2d1fce900cb0f5792198d8c65bad087cc78a995443b7f78e41c22061c086",
       "source": "Hazzard 8e"
-    },
-    "question/mcq-93354becb4215261814175fc/option/2@bf1022f45c80398dd607a500d730afb89a4dcec4f22eb7fe9709bf74b52c5587": {
-      "firstSix": "This same mechanism can cause impairment",
-      "locator": "section: Logopenic variant PPA (also known as logopenic progressive aphasia or as logopenic PPA).",
-      "sha256": "1915f93a54ddb32297501669a273070f28c89d85a2a8252d1dd7bda744049da8",
-      "source": "guidelines/PMC3059138-Gorno-Tempini-2011-PPA-classification-criteria-fulltext.html"
-    },
-    "question/mcq-93354becb4215261814175fc/option/3@32c96a04f6fec02677b73cbfe2b8b7ca6e8376f3c505c60fa2a39ba46d18a9e6": {
-      "firstSix": "Imaging abnormalities in the left posterior",
-      "locator": "section: Nonfluent/agrammatic variant PPA (also known as progressive nonfluent aphasia and as PPA-agrammatic).",
-      "sha256": "76ea27a74b541e93547b7f9020d1cac5444beca9aced02bea499a5c0bac80f12",
-      "source": "guidelines/PMC3059138-Gorno-Tempini-2011-PPA-classification-criteria-fulltext.html"
     },
     "question/mcq-93354becb4215261814175fc/trap@6f882a4ab101a853579231e9b21a1afec7d29934c12629223b0ec8209bd1a968": {
       "firstSix": "8 9 11 37 38 While",
@@ -78421,41 +78054,11 @@
       "sha256": "ffa62e5bb14a7776a18994fe0f40bc4f2f9cf12435d8ecc5d5c5540ff327b4fa",
       "source": "guidelines/PMC12003616-PSP-2025-MDS-implementation-fulltext.html"
     },
-    "question/mcq-c6c1e434afdb641736f42f77/opening@ecb02f145716d3f18564e1487150a76a071bd595eceadd2719974833960f5bca": {
-      "firstSix": "Postural instability P1 Repeated unprovoked falls",
-      "locator": "section: TABLE 4.",
-      "sha256": "825ed73d342b09cba56686540facd910f7388b046e49ad16413679554579e174",
-      "source": "guidelines/PMC5516529-Hoglinger-2017-MDS-PSP-criteria-with-tables.html"
-    },
-    "question/mcq-c6c1e434afdb641736f42f77/option/0@ae41a1fe9e7f17f106015797519204de7c67d26bc69bb29903c1ea69b2b4b549": {
-      "firstSix": "P3 More than two steps backward",
-      "locator": "section: TABLE 4.",
-      "sha256": "8b4ce93f7fd576eefefc5ddd7b498464f9c55c584559d25cb279d554f876737b",
-      "source": "guidelines/PMC5516529-Hoglinger-2017-MDS-PSP-criteria-with-tables.html"
-    },
-    "question/mcq-c6c1e434afdb641736f42f77/option/1@959303396ea29c421bed5e7ba2338b9668faa041d51ac946dc1873657eb4bfb5": {
-      "firstSix": "P2 Tendency to fall on the",
-      "locator": "section: TABLE 4.",
-      "sha256": "0779795b3765fa18362d59e0d48ad77a20936dd00c74be398bd30d9bf38b3e16",
-      "source": "guidelines/PMC5516529-Hoglinger-2017-MDS-PSP-criteria-with-tables.html"
-    },
     "question/mcq-c6c1e434afdb641736f42f77/option/2@2f3093ce41b2e4b5f412a18bce282d001e6fc0b8c0ce13bc514e3baee3d05dda": {
       "firstSix": "Combination of the clinical features for",
       "locator": "section: Table 2.",
       "sha256": "ffa62e5bb14a7776a18994fe0f40bc4f2f9cf12435d8ecc5d5c5540ff327b4fa",
       "source": "guidelines/PMC12003616-PSP-2025-MDS-implementation-fulltext.html"
-    },
-    "question/mcq-c6c1e434afdb641736f42f77/option/3@52b40eba83092d45484e6f02b6d2425d5e7ac03fadd43654658dfc81660c498d": {
-      "firstSix": "Postural instability P1 Repeated unprovoked falls",
-      "locator": "section: TABLE 4.",
-      "sha256": "825ed73d342b09cba56686540facd910f7388b046e49ad16413679554579e174",
-      "source": "guidelines/PMC5516529-Hoglinger-2017-MDS-PSP-criteria-with-tables.html"
-    },
-    "question/mcq-c6c1e434afdb641736f42f77/trap@86ef93246e88e670e2a6aed14aac1cf0c6985c3a22d8fda290dc5014d25b9601": {
-      "firstSix": "Postural instability P1 Repeated unprovoked falls",
-      "locator": "section: TABLE 4.",
-      "sha256": "825ed73d342b09cba56686540facd910f7388b046e49ad16413679554579e174",
-      "source": "guidelines/PMC5516529-Hoglinger-2017-MDS-PSP-criteria-with-tables.html"
     },
     "question/mcq-c6ed4f5c724efa47c326b9fe/opening@6e589bcee1e3b3e2facfef8a68feec74c646e335bad5e3087a2f4275bb45fd2e": {
       "firstSix": "If a standard of care is",
@@ -79345,24 +78948,6 @@
       "sha256": "f9dea25865e957100ea8c42cb754de8eb79549353020b4e2372f677c14aa98b9",
       "source": "guidelines/PMC5516529-Hoglinger-2017-MDS-PSP-criteria-with-tables.html"
     },
-    "question/mcq-e996e9c780915e57fd5153f7/option/0@20471725ad02fae5b9ed5b0bede0c5f9ad5c8a198067ef445606df62fc8eeec5": {
-      "firstSix": "C2 Frontal cognitive/behavioral presentation Defined as",
-      "locator": "section: TABLE 4.",
-      "sha256": "4dea55a1ec8a0be0e8f4e732e07f668c42931cf4f4926b3bfa84115687caf53f",
-      "source": "guidelines/PMC5516529-Hoglinger-2017-MDS-PSP-criteria-with-tables.html"
-    },
-    "question/mcq-e996e9c780915e57fd5153f7/option/1@7267f45867ca26ecdbc83d8cb58ace25ff8b5baf98cf92a5080e89c108596fad": {
-      "firstSix": "Dysexecutive syndrome E.g reverse digit span",
-      "locator": "section: TABLE 4.",
-      "sha256": "549063c17f546eb1ccad50d7530a5b029a6e28cd9e8c1df2a81fd6165fa17553",
-      "source": "guidelines/PMC5516529-Hoglinger-2017-MDS-PSP-criteria-with-tables.html"
-    },
-    "question/mcq-e996e9c780915e57fd5153f7/option/2@f273a9089ab8e250eaa12baae8b52d79caf2a1cca3fea4e95a712d9b0c583672": {
-      "firstSix": "Reduced phonemic verbal fluency E.g D",
-      "locator": "section: TABLE 4.",
-      "sha256": "f9dea25865e957100ea8c42cb754de8eb79549353020b4e2372f677c14aa98b9",
-      "source": "guidelines/PMC5516529-Hoglinger-2017-MDS-PSP-criteria-with-tables.html"
-    },
     "question/mcq-e996e9c780915e57fd5153f7/option/3@2931e024ac44e8625c012ad146fe91899c4c97e56ccc37aa7bf2c5b64a74f7c3": {
       "firstSix": "CC3 Dysphagia Otherwise unexplained difficulty in",
       "locator": "section: TABLE 4.",
@@ -79765,6 +79350,54 @@
       "firstSix": "Treatment is indicated in patients with",
       "sha256": "f7799d4f1829302f7f1f4919a4f3023c7ca24b7dcc627b201d03a50cb9f334e6"
     },
+    "question/mcq-030a6db9af9bf3af2b41a762/opening@386954b789aababd087a72a79499278cf8ebd39f04e94e7c4c3d639669f59b5d": {
+      "source": "guidelines/PMC13664287-NPI-caregiver-distress-fulltext.html",
+      "locator": "section: 2.2. Measures",
+      "firstSix": "For each domain the domain score",
+      "sha256": "43fe496d56218dd7bdc399224916a3a6dc9886fedaf9a8ee76dbbdafd02e3750"
+    },
+    "question/mcq-030a6db9af9bf3af2b41a762/opening@8f278c9896c8492e1aadf09a8f60dac595021b0c99f589ac4e26a92671951292": {
+      "source": "Hazzard 8e",
+      "locator": "p. 922",
+      "firstSix": "It is a self-administered informant-based instrument",
+      "sha256": "b5067b03609cdaa5b6606e8ffd00c501468cc480cd44960b08284687cc67e2a7"
+    },
+    "question/mcq-030a6db9af9bf3af2b41a762/option/0@c86b2ec186d0b09cc5317924d285d32bbf7f6c2c099426c1a686c71342c32586": {
+      "source": "guidelines/PMC13664287-NPI-caregiver-distress-fulltext.html",
+      "locator": "section: 2.2. Measures",
+      "firstSix": "For each domain the domain score",
+      "sha256": "43fe496d56218dd7bdc399224916a3a6dc9886fedaf9a8ee76dbbdafd02e3750"
+    },
+    "question/mcq-030a6db9af9bf3af2b41a762/option/1@514d9cdaa4d7621f69ad17e9d28c97e3b16ca87a512ea16f194164e2e058a0f2": {
+      "source": "guidelines/PMC13664287-NPI-caregiver-distress-fulltext.html",
+      "locator": "section: 2.2. Measures",
+      "firstSix": "NPI symptom count was defined as",
+      "sha256": "cb07b6ee962acc323c6445a17e74ec0e4a10b074e6bad01194b767a16f8dec20"
+    },
+    "question/mcq-030a6db9af9bf3af2b41a762/option/1@5b68f5d571b38640323ad3ea7ddb85844891e1e98c6c7a73568e9da5f90b1527": {
+      "source": "Hazzard 8e",
+      "locator": "p. 922",
+      "firstSix": "It is a self-administered informant-based instrument",
+      "sha256": "b5067b03609cdaa5b6606e8ffd00c501468cc480cd44960b08284687cc67e2a7"
+    },
+    "question/mcq-030a6db9af9bf3af2b41a762/option/2@27f860ea77d5c2e413757d085e4ae1bb07e042b01b31d46758aaae204f19d394": {
+      "source": "guidelines/PMC13664287-NPI-caregiver-distress-fulltext.html",
+      "locator": "section: 2.2. Measures",
+      "firstSix": "Frequency was rated from 1 occasionally",
+      "sha256": "862972c52c8193fe681b1e4f9dcc3232b527fd892dfd6a2ec1c153c4b0ebb0b4"
+    },
+    "question/mcq-030a6db9af9bf3af2b41a762/option/3@e19ffd7e7a172917ed3b794ed4a7775ce50e11ea89412d4d95b1a242b3f522a4": {
+      "source": "guidelines/PMC13664287-NPI-caregiver-distress-fulltext.html",
+      "locator": "section: 2.2. Measures",
+      "firstSix": "Caregiver burden was assessed using the",
+      "sha256": "ff638062ea93a2501598976a89bb2fcc596815734fb9a4e5960f34fed6df6199"
+    },
+    "question/mcq-030a6db9af9bf3af2b41a762/trap@39a879bdd7a37c8e36b97d753bc597424ffa3d6d2250a9387b0a57751f4d5f16": {
+      "source": "guidelines/PMC13664287-NPI-caregiver-distress-fulltext.html",
+      "locator": "section: 2.2. Measures",
+      "firstSix": "For each domain the domain score",
+      "sha256": "43fe496d56218dd7bdc399224916a3a6dc9886fedaf9a8ee76dbbdafd02e3750"
+    },
     "question/mcq-03581b2dba5cf0b2be22dcc9/opening@77229e400aae37b867231da3a00b7991cb12f21dbcc58bd086bd9c27d5ef91ea": {
       "source": "guidelines/NICE-NG97-2018-dementia-assessment-management-support.pdf",
       "locator": "PDF p. 37",
@@ -79914,6 +79547,108 @@
       "locator": "section: RECOMMENDATIONS",
       "firstSix": "The key recommendations in this Clinical",
       "sha256": "8554d3e3a57f09c634f5495dabe88aca76804c2187b48855c1d9b000bb0e98a6"
+    },
+    "question/mcq-06f30c939a733cf53bdaa2b1/opening@23f53ef4d0c69e2ed8acf13f79d07c828d17ebdae1b42e2dc3f8edf596c2926e": {
+      "source": "Hazzard 8e",
+      "locator": "p. 990",
+      "firstSix": "Similarly whether a mutation carrier is",
+      "sha256": "cfd6321f1cddb3a5e871208b0873375c7c1a38ede13c876a38cf45dffd4bcec5"
+    },
+    "question/mcq-06f30c939a733cf53bdaa2b1/opening@4da37fcb2a1108e6440e05a5824fa1c2793c32636542a0ca1121e82584b298d7": {
+      "source": "Hazzard 8e",
+      "locator": "p. 990",
+      "firstSix": "Similarly whether a mutation carrier is",
+      "sha256": "cfd6321f1cddb3a5e871208b0873375c7c1a38ede13c876a38cf45dffd4bcec5"
+    },
+    "question/mcq-06f30c939a733cf53bdaa2b1/option/0@98ef32ab157edf773b150da71df2a5a4edac6c8544bf0e2ad79d9a0be1a51819": {
+      "source": "Hazzard 8e",
+      "locator": "p. 990",
+      "firstSix": "Similarly whether a mutation carrier is",
+      "sha256": "cfd6321f1cddb3a5e871208b0873375c7c1a38ede13c876a38cf45dffd4bcec5"
+    },
+    "question/mcq-06f30c939a733cf53bdaa2b1/option/1@5400bc8f428ac53efe9469f331ec2911d657f9661d1bff14df5accb540dfc03f": {
+      "source": "Hazzard 8e",
+      "locator": "p. 990",
+      "firstSix": "The illness can begin as a",
+      "sha256": "b4535d2cb8f683d1865f315429302a373e49d888fb0f85e27f9cbbabf6accdd3"
+    },
+    "question/mcq-06f30c939a733cf53bdaa2b1/option/2@24f6cb9e162b895018ad89eb32c04c25f0c4328f04cd439ed7597dadfb2c1246": {
+      "source": "Hazzard 8e",
+      "locator": "p. 990",
+      "firstSix": "Type B is often associated with",
+      "sha256": "52e8eab5cb3254ebae060aa57cb71957980b9760e47656bef3ed271197faeee0"
+    },
+    "question/mcq-06f30c939a733cf53bdaa2b1/option/3@41640adfec7bf7a53ce8af48fcbb217b60b0e01206c174fe6fe5820e02560572": {
+      "source": "Hazzard 8e",
+      "locator": "p. 990",
+      "firstSix": "In some cases a mutation in",
+      "sha256": "0e7b0db17f5a6c9bef8bf27b808089240ea2aba0e3c03d0d54312a00b6eb2d13"
+    },
+    "question/mcq-06f30c939a733cf53bdaa2b1/trap@fddbc28b4e7064458126804e6a2a96876d6a5e3a59012c266fe79cf5dbfa6cd7": {
+      "source": "Hazzard 8e",
+      "locator": "p. 990",
+      "firstSix": "TDP-C is the pattern associated with",
+      "sha256": "859c09794b9212203475baf9a312243e22f98994d37ec4a77593f609aa811383"
+    },
+    "question/mcq-07e47cfa5ea92afee35500ce/opening@a366855338b33f9932324936193b0ab5152613ffc73f6c83b8d52e13c865cabb": {
+      "source": "guidelines/PMC5795032-2018-delirium-motor-subtypes-fulltext.xml",
+      "locator": "section: K-DMSS",
+      "firstSix": "The DMSS is an 11-item scale",
+      "sha256": "2429b07645e7e8bf0150f669d44c4daf9e9ef8d721564fecff8f11bddba8af9a"
+    },
+    "question/mcq-07e47cfa5ea92afee35500ce/opening@a4d04bcb64a79a48157376e45cd03ab5e429bf3175d5a9323c10a40b38469eb8": {
+      "source": "guidelines/PMC5795032-2018-delirium-motor-subtypes-fulltext.xml",
+      "locator": "section: K-DMSS",
+      "firstSix": "The hypoactive subtype is assigned if",
+      "sha256": "0e59d094d618396a1eeedd90e5800d3a87197e0c3a16dbd380afae2675a346ac"
+    },
+    "question/mcq-07e47cfa5ea92afee35500ce/option/0@229af2680b342cb90123d1ea914956aacedfc991e055a846a55e3471afa23e67": {
+      "source": "guidelines/PMC5795032-2018-delirium-motor-subtypes-fulltext.xml",
+      "locator": "section: K-DMSS",
+      "firstSix": "The hypoactive subtype is assigned if",
+      "sha256": "0e59d094d618396a1eeedd90e5800d3a87197e0c3a16dbd380afae2675a346ac"
+    },
+    "question/mcq-07e47cfa5ea92afee35500ce/option/1@79709c4f68ac0224d8bff5b56d6d7b0ee769b94782256a29c06ba0450a253e7e": {
+      "source": "guidelines/PMC5795032-2018-delirium-motor-subtypes-fulltext.xml",
+      "locator": "section: K-DMSS",
+      "firstSix": "The mixed subtype is assigned if",
+      "sha256": "aca5929656d1f372c31e0c67f6b79a547f493b5c9da1f623899d8bfbcdb82d30"
+    },
+    "question/mcq-07e47cfa5ea92afee35500ce/option/1@dbdc59d2a20f446867ca9393923c381dc9186dc36f666f4c77c1748f8e683e52": {
+      "source": "guidelines/PMC5795032-2018-delirium-motor-subtypes-fulltext.xml",
+      "locator": "section: K-DMSS",
+      "firstSix": "The DMSS is an 11-item scale",
+      "sha256": "2429b07645e7e8bf0150f669d44c4daf9e9ef8d721564fecff8f11bddba8af9a"
+    },
+    "question/mcq-07e47cfa5ea92afee35500ce/option/2@7302ca2701a83bb63483cffce25825f4e64dfe756effbcc96ac2d9116dc74e59": {
+      "source": "guidelines/PMC5795032-2018-delirium-motor-subtypes-fulltext.xml",
+      "locator": "section: K-DMSS",
+      "firstSix": "The DMSS hyperactive subtype is assigned",
+      "sha256": "f8dd2ada7cd2dd229b18735441da434a875a2cfd251c9f8f5d09c07d2b298c8b"
+    },
+    "question/mcq-07e47cfa5ea92afee35500ce/option/2@8acf1ba6e54832ccefb99cbafc8fc98311c7890305a2707eecb4316fcd5dad92": {
+      "source": "guidelines/PMC5795032-2018-delirium-motor-subtypes-fulltext.xml",
+      "locator": "section: K-DMSS",
+      "firstSix": "The DMSS is an 11-item scale",
+      "sha256": "2429b07645e7e8bf0150f669d44c4daf9e9ef8d721564fecff8f11bddba8af9a"
+    },
+    "question/mcq-07e47cfa5ea92afee35500ce/option/3@37144dca74bf98270bcb684ef6b33d83f51fc197f484b9b4d572c45d06127ce2": {
+      "source": "guidelines/PMC5795032-2018-delirium-motor-subtypes-fulltext.xml",
+      "locator": "section: K-DMSS",
+      "firstSix": "The hypoactive subtype is assigned if",
+      "sha256": "0e59d094d618396a1eeedd90e5800d3a87197e0c3a16dbd380afae2675a346ac"
+    },
+    "question/mcq-07e47cfa5ea92afee35500ce/option/3@a163372228f3514199da79f580256438fed7cc848363b1dbed023dd65e196510": {
+      "source": "guidelines/PMC5795032-2018-delirium-motor-subtypes-fulltext.xml",
+      "locator": "section: K-DMSS",
+      "firstSix": "No motor subtype is assigned if",
+      "sha256": "4a8e28e00b4b577075e53827073626ae7ec1690aaffcf2a96451081aec05da70"
+    },
+    "question/mcq-07e47cfa5ea92afee35500ce/trap@04d037ca601c982f53250aeb3c5cbad03942f74fa37adb9d1b0254a4bcc694ea": {
+      "source": "guidelines/PMC5795032-2018-delirium-motor-subtypes-fulltext.xml",
+      "locator": "section: K-DMSS",
+      "firstSix": "The DMSS is an 11-item scale",
+      "sha256": "2429b07645e7e8bf0150f669d44c4daf9e9ef8d721564fecff8f11bddba8af9a"
     },
     "question/mcq-08c9622c0bf583383adcfc8f/opening@1c687d670f985aee995cc0d258c17a88fa7b8be14147193dd8fb112f62bdd128": {
       "source": "Hazzard 8e",
@@ -80161,6 +79896,114 @@
       "firstSix": "Care should be made to avoid",
       "sha256": "4cf998943da865ac63d83f8bc81f04d58f6d7385692cfe5c84db00e73740f1ba"
     },
+    "question/mcq-0fa00a8f796ce4c97bf76804/opening@033ac0a87d9dedaf83006f9992ae7c0393937d39f440b835c00b53e70c3682a6": {
+      "source": "Hazzard 8e",
+      "locator": "p. 921",
+      "firstSix": "TABLE 60-1 NEUROPSYCHIATRIC SYMPTOMS DOMAIN EXAMPLES",
+      "sha256": "684019ad089174a3f80a1528edac124de5090a6e787399f5de02129a45b24216"
+    },
+    "question/mcq-0fa00a8f796ce4c97bf76804/opening@22b478bdc630ad82e4646fb8e578809698f6dda07ee777b82e91c55c357e45f7": {
+      "source": "Hazzard 8e",
+      "locator": "p. 921",
+      "firstSix": "TABLE 60-1 NEUROPSYCHIATRIC SYMPTOMS DOMAIN EXAMPLES",
+      "sha256": "684019ad089174a3f80a1528edac124de5090a6e787399f5de02129a45b24216"
+    },
+    "question/mcq-0fa00a8f796ce4c97bf76804/option/0@548eb9ef5114b683e349fec2f44ed163eec98dfc985e04d19db7af359ebc26be": {
+      "source": "Hazzard 8e",
+      "locator": "p. 921",
+      "firstSix": "TABLE 60-1 NEUROPSYCHIATRIC SYMPTOMS DOMAIN EXAMPLES",
+      "sha256": "684019ad089174a3f80a1528edac124de5090a6e787399f5de02129a45b24216"
+    },
+    "question/mcq-0fa00a8f796ce4c97bf76804/option/1@2ebe0f211d978e98f773bc9730826a3583b74747c3128a9e377e47729d8783f9": {
+      "source": "Hazzard 8e",
+      "locator": "p. 921",
+      "firstSix": "TABLE 60-1 NEUROPSYCHIATRIC SYMPTOMS DOMAIN EXAMPLES",
+      "sha256": "684019ad089174a3f80a1528edac124de5090a6e787399f5de02129a45b24216"
+    },
+    "question/mcq-0fa00a8f796ce4c97bf76804/option/1@e987721cd2f3bfef8dc18c5ef2a0b36d6de5d10a646e9c72a9f8fb5de52661f9": {
+      "source": "Hazzard 8e",
+      "locator": "p. 926",
+      "firstSix": "Inform neighbors fire department and police",
+      "sha256": "0236029ee321faef77d67c91d0fc905c4144215227902b52bec40170a313afe9"
+    },
+    "question/mcq-0fa00a8f796ce4c97bf76804/option/2@d663ce9b6ef4bc2b4ac1037d527476b5ae214ecec80ae9304539e5b9a137de80": {
+      "source": "Hazzard 8e",
+      "locator": "p. 921",
+      "firstSix": "TABLE 60-1 NEUROPSYCHIATRIC SYMPTOMS DOMAIN EXAMPLES",
+      "sha256": "684019ad089174a3f80a1528edac124de5090a6e787399f5de02129a45b24216"
+    },
+    "question/mcq-0fa00a8f796ce4c97bf76804/option/3@eb568ba092d612a6466583e12a9d24f8411c3ffbccd929a7464f57bef7b2388c": {
+      "source": "Hazzard 8e",
+      "locator": "p. 921",
+      "firstSix": "TABLE 60-1 NEUROPSYCHIATRIC SYMPTOMS DOMAIN EXAMPLES",
+      "sha256": "684019ad089174a3f80a1528edac124de5090a6e787399f5de02129a45b24216"
+    },
+    "question/mcq-0fa00a8f796ce4c97bf76804/trap@9af8f171ef9779d8732198d8747175ca59815badc64fb17ba4a6242d1f63e4c4": {
+      "source": "Hazzard 8e",
+      "locator": "p. 921",
+      "firstSix": "TABLE 60-1 NEUROPSYCHIATRIC SYMPTOMS DOMAIN EXAMPLES",
+      "sha256": "684019ad089174a3f80a1528edac124de5090a6e787399f5de02129a45b24216"
+    },
+    "question/mcq-0fab0a62ed2d40cd490ed1da/opening@296a2bdfb30d1641f32005d471f5f28370787432d52954fcbc87e720bebb967c": {
+      "source": "guidelines/PMC11772712-DETeCD-ADRD-clinical-assessment-instruments-2024-fulltext.xml",
+      "locator": "section: History of mood and/or behavioral symptoms",
+      "firstSix": "It can take 5 to 10",
+      "sha256": "c309d2e7b75152fceb1606cd8726e7c7e9f6ddb73f98b294eb3b6221ce2b9e59"
+    },
+    "question/mcq-0fab0a62ed2d40cd490ed1da/opening@cae03583e3956bb0c89b7fb7721e0b169e8cc72461538eeeddcb9a72ce471b4e": {
+      "source": "guidelines/PMC11772712-DETeCD-ADRD-clinical-assessment-instruments-2024-fulltext.xml",
+      "locator": "section: History of mood and/or behavioral symptoms",
+      "firstSix": "Provides information regarding severity of symptoms",
+      "sha256": "e72f9da646c4136a5899cf32e94edebaeffad73b61dff6aeba098dea66ec1dfe"
+    },
+    "question/mcq-0fab0a62ed2d40cd490ed1da/option/0@eee59434ee4c4f824eaf706b5ce883e57f864fcbc24007f99d03164393f0f415": {
+      "source": "guidelines/PMC11772712-DETeCD-ADRD-clinical-assessment-instruments-2024-fulltext.xml",
+      "locator": "section: History of mood and/or behavioral symptoms",
+      "firstSix": "Available at https www.alz.org/media/Documents/npiq questionnaire.pdf NPI",
+      "sha256": "f8befc4458dcaf16bb62fbfb603b373664a8c665c03895f15b56dcd9e3045b38"
+    },
+    "question/mcq-0fab0a62ed2d40cd490ed1da/option/1@388c1be86159a58150769d3e3469897de8c6340c13e31bc3d91969e696b8730b": {
+      "source": "guidelines/PMC11772712-DETeCD-ADRD-clinical-assessment-instruments-2024-fulltext.xml",
+      "locator": "section: History of mood and/or behavioral symptoms",
+      "firstSix": "The primary goal is case detection",
+      "sha256": "454430fda273cc34b5d44d0ac06187760b8da781aef77e319c9b621a37b9f4c4"
+    },
+    "question/mcq-0fab0a62ed2d40cd490ed1da/option/1@4a80e5f6bc3b246d4bd38d28bbe8656394c977d3d0d18a6ccfdf66c76415f1ae": {
+      "source": "guidelines/PMC11772712-DETeCD-ADRD-clinical-assessment-instruments-2024-fulltext.xml",
+      "locator": "section: History of mood and/or behavioral symptoms",
+      "firstSix": "MBI C 17 34 item questionnaire",
+      "sha256": "cc74c056b33af0a25df2cef89ca1f267773a525b31d0b48f11e28137c8864bb1"
+    },
+    "question/mcq-0fab0a62ed2d40cd490ed1da/option/2@481d6084369e7ea6a1605980f50a110e8d8da28c261a9beb1f58f847a4c7b365": {
+      "source": "guidelines/PMC11772712-DETeCD-ADRD-clinical-assessment-instruments-2024-fulltext.xml",
+      "locator": "section: History of mood and/or behavioral symptoms",
+      "firstSix": "Severity total range 0 36 none",
+      "sha256": "53de9971fb196f450daec073ae572ae637c035f06867337c3113e53eef2af78c"
+    },
+    "question/mcq-0fab0a62ed2d40cd490ed1da/option/2@fbfc8625f957b717e784808564aee52fb2314036258c134a5f320c4acc43ab07": {
+      "source": "guidelines/PMC11772712-DETeCD-ADRD-clinical-assessment-instruments-2024-fulltext.xml",
+      "locator": "section: History of mood and/or behavioral symptoms",
+      "firstSix": "TABLE 2Validated instruments to assist in",
+      "sha256": "d642e621e34420687a39b0564c7f9cdbe4057b52e29bee25a3220783ec7c306c"
+    },
+    "question/mcq-0fab0a62ed2d40cd490ed1da/option/3@1b5f305a2b8fe7e7e2252e36c0dea30f73d01c2583c251815b8d09f9447bdeb3": {
+      "source": "guidelines/PMC11772712-DETeCD-ADRD-clinical-assessment-instruments-2024-fulltext.xml",
+      "locator": "section: History of mood and/or behavioral symptoms",
+      "firstSix": "Provides information regarding severity of symptoms",
+      "sha256": "e72f9da646c4136a5899cf32e94edebaeffad73b61dff6aeba098dea66ec1dfe"
+    },
+    "question/mcq-0fab0a62ed2d40cd490ed1da/option/3@63281c4b1688edde3068e52220c92c39f105e0034f659452ad6cd3ac6e83ac3b": {
+      "source": "guidelines/PMC13664287-NPI-caregiver-distress-fulltext.html",
+      "locator": "section: 2.2. Measures",
+      "firstSix": "The ZBI comprises 22 items rated",
+      "sha256": "4eae2ae618dca3b79c6de25dbe7ad28ee55cf269b7da70366a581c900b516e39"
+    },
+    "question/mcq-0fab0a62ed2d40cd490ed1da/trap@2b3fe80051f41466225597996f34c1dce12a561a52959050a46ee9610f34882e": {
+      "source": "guidelines/PMC11772712-DETeCD-ADRD-clinical-assessment-instruments-2024-fulltext.xml",
+      "locator": "section: History of mood and/or behavioral symptoms",
+      "firstSix": "Available at https www.alz.org/media/Documents/npiq questionnaire.pdf NPI",
+      "sha256": "f8befc4458dcaf16bb62fbfb603b373664a8c665c03895f15b56dcd9e3045b38"
+    },
     "question/mcq-128e49cd60a18dd603a134ce/opening@7a0df816b743aa8898e847f7b41cf748b6a70364132162d7a8aee20e78ef37fa": {
       "source": "guidelines/PMC10069183-Alamowitch-2023-ESO-tenecteplase-AIS-guideline-fulltext.html",
       "locator": "section: Abstract",
@@ -80352,6 +80195,48 @@
       "locator": "section: dosage_and_administration",
       "firstSix": "A dose of 23 mg per",
       "sha256": "a4bf228f94e1b241e8c4f83d33b55d394021292f8170b2ebaa69d52b38d9cd6e"
+    },
+    "question/mcq-19cb2ed05f8aa844824c810d/opening@2ae1122b2c29d38e547c0dc7099fc32aca46e2815cf0a9280f096523932b0ee7": {
+      "source": "Hazzard 8e",
+      "locator": "p. 992",
+      "firstSix": "Muscle relaxants and physical therapy with",
+      "sha256": "8848501892cfe1b1ae5820fb36bb6af69e488a08e9555c83d8fd9be0a14b807c"
+    },
+    "question/mcq-19cb2ed05f8aa844824c810d/opening@beeeed7647f4f059fd13d81925dcd5a0486d2dbe6cf5d164351d52732c76f674": {
+      "source": "Hazzard 8e",
+      "locator": "p. 991",
+      "firstSix": "Severe upper limb dystonia can result",
+      "sha256": "acf7d78c383dc061b6e49f63cf39f92a0cd03a44a4d05a47a977169ae5670cde"
+    },
+    "question/mcq-19cb2ed05f8aa844824c810d/option/0@aa3165744d13822a2cb125dcd3876f965c7a80d297582991d848505586afdcde": {
+      "source": "Hazzard 8e",
+      "locator": "p. 992",
+      "firstSix": "Clonazepam may be instituted for myoclonus",
+      "sha256": "ab7ed0fa47f74c0deb59413bbb9b493640e6a0ab4012c2019195665d04b1d059"
+    },
+    "question/mcq-19cb2ed05f8aa844824c810d/option/1@b584692b82b42a13d433120b827b7a707cf9977c907db40c0ecfd5d8016362a8": {
+      "source": "Hazzard 8e",
+      "locator": "p. 992",
+      "firstSix": "Levodopa is beneficial in the minority",
+      "sha256": "4bc8f51afeadf41d6b251415f7631749674d7720ec2484388949c3a890af0cc7"
+    },
+    "question/mcq-19cb2ed05f8aa844824c810d/option/2@17bb15ef8f5a838fcf2edb0657847fd4b805a6ce099c250a0261efd2a056f003": {
+      "source": "Hazzard 8e",
+      "locator": "p. 992",
+      "firstSix": "There is no theoretical basis for",
+      "sha256": "a2901246743a4db28449f323543c0a8704cb4c94d7a04bd9943ce1e7369f37ce"
+    },
+    "question/mcq-19cb2ed05f8aa844824c810d/option/3@a28a1636afe56a7588aaa16885a91e0f69405df4080ef0d2e4fa45016941a3aa": {
+      "source": "Hazzard 8e",
+      "locator": "p. 992",
+      "firstSix": "Muscle relaxants and physical therapy with",
+      "sha256": "8848501892cfe1b1ae5820fb36bb6af69e488a08e9555c83d8fd9be0a14b807c"
+    },
+    "question/mcq-19cb2ed05f8aa844824c810d/trap@35633b7767b10d8417dbe71f3ab98d1e94458a326e9dd2e4696a22bdfba38cd4": {
+      "source": "Hazzard 8e",
+      "locator": "p. 992",
+      "firstSix": "Clonazepam may be instituted for myoclonus",
+      "sha256": "ab7ed0fa47f74c0deb59413bbb9b493640e6a0ab4012c2019195665d04b1d059"
     },
     "question/mcq-1adb6772dae7443482a4a8f2/opening@149e8687d9f79dddbbf80e5defcf3c75a3c94397bf71c0db78bcde484f7980ce": {
       "source": "guidelines/PMC11403384-WHS-pressure-ulcer-guidelines-2023-update-fulltext.xml",
@@ -81067,6 +80952,48 @@
       "firstSix": "Although 18 to 48 of persons",
       "sha256": "c644c04df6d04d9838326a73911b40cfcba48dc64e31b8eb2e7cea814a6184ad"
     },
+    "question/mcq-27e316127dcfe899105c52d9/opening@385813f14d28d26eecb68aa4cd23c8dd6cc796b099a9ab356cc9ae5f51935171": {
+      "source": "guidelines/PMC9120398-Turner-2022-PractNeurol-Gold-Coast-ALS-criteria-Box1-fulltext.html",
+      "locator": "section: Box 1.",
+      "firstSix": "Lower motor neurone dysfunction in a",
+      "sha256": "220c3f20c75e5dd28f0d25e88c3e6ea45250e385b776f6d9d315577faf8d4730"
+    },
+    "question/mcq-27e316127dcfe899105c52d9/opening@a3bf2806f45c7bc3aa6ea78cd2d565d531793e4e978967b458799a7469c82034": {
+      "source": "guidelines/PMC9120398-Turner-2022-PractNeurol-Gold-Coast-ALS-criteria-Box1-fulltext.html",
+      "locator": "section: Box 1.",
+      "firstSix": "Lower motor neurone dysfunction in a",
+      "sha256": "220c3f20c75e5dd28f0d25e88c3e6ea45250e385b776f6d9d315577faf8d4730"
+    },
+    "question/mcq-27e316127dcfe899105c52d9/option/0@1dd4789571da98f4e62d9555fe3c02e5d1f1e3c3a54ad7225be84065fc4b5831": {
+      "source": "guidelines/PMC9120398-Turner-2022-PractNeurol-Gold-Coast-ALS-criteria-Box1-fulltext.html",
+      "locator": "section: Box 1.",
+      "firstSix": "Lower motor neurone dysfunction in a",
+      "sha256": "220c3f20c75e5dd28f0d25e88c3e6ea45250e385b776f6d9d315577faf8d4730"
+    },
+    "question/mcq-27e316127dcfe899105c52d9/option/1@949eb18f9e5519aaa5f2e20e1ff421dd0e3401dad4fc6dfe00bf687afe0299ba": {
+      "source": "guidelines/PMC9120398-Turner-2022-PractNeurol-Gold-Coast-ALS-criteria-Box1-fulltext.html",
+      "locator": "section: Box 1.",
+      "firstSix": "Lower motor neurone dysfunction in a",
+      "sha256": "220c3f20c75e5dd28f0d25e88c3e6ea45250e385b776f6d9d315577faf8d4730"
+    },
+    "question/mcq-27e316127dcfe899105c52d9/option/2@250af2146086c651402168dd9ba67511d9ff3f40f0d180d18acb6e2392a81007": {
+      "source": "guidelines/PMC9120398-Turner-2022-PractNeurol-Gold-Coast-ALS-criteria-Box1-fulltext.html",
+      "locator": "section: Box 1.",
+      "firstSix": "Upper motor neurone dysfunction implies at",
+      "sha256": "68ef3c13afb737b4617845d8f560077f52c4c1c09edac802d2132e98908bd027"
+    },
+    "question/mcq-27e316127dcfe899105c52d9/option/3@98ff594873e5781f40dcc4b792c73fd59fa95862e61209ecfe11bc1d3f65a562": {
+      "source": "guidelines/PMC9120398-Turner-2022-PractNeurol-Gold-Coast-ALS-criteria-Box1-fulltext.html",
+      "locator": "section: Box 1.",
+      "firstSix": "Lower motor neurone dysfunction in a",
+      "sha256": "220c3f20c75e5dd28f0d25e88c3e6ea45250e385b776f6d9d315577faf8d4730"
+    },
+    "question/mcq-27e316127dcfe899105c52d9/trap@84fb775c6985abf7c4b80cb75013f0c6fa584dad6829684b94fd681d02dfbe82": {
+      "source": "guidelines/PMC9120398-Turner-2022-PractNeurol-Gold-Coast-ALS-criteria-Box1-fulltext.html",
+      "locator": "section: Box 1.",
+      "firstSix": "Lower motor neurone dysfunction in a",
+      "sha256": "220c3f20c75e5dd28f0d25e88c3e6ea45250e385b776f6d9d315577faf8d4730"
+    },
     "question/mcq-27f42bd3893f5bfa6ac52a5e/opening@25742addf9c15ed290fc4fbc8ddfc186bd92b57f41059ab5c9883c71f591eb62": {
       "source": "guidelines/NPIAP-EPUAP-PPPIA-Quick-Reference-Guide-4th-ed-Sept-2026.pdf",
       "locator": "PDF p. 19",
@@ -81589,6 +81516,54 @@
       "firstSix": "Patients who demonstrate an inability to",
       "sha256": "7161ae6854726c4730f8ff1f27a08371ffe64e08a197f42bf0f7d7487a75cac0"
     },
+    "question/mcq-36258ead3f0abd7bfd8d5f68/opening@1f3ae62a46b05b47bc961fd2ad670e2b4c5a3760879e3bdfcffc500d2e84a412": {
+      "source": "guidelines/eScholarship-1zd719dv-Postuma-2015-MDS-PD-clinical-diagnostic-criteria-fulltext.pdf",
+      "locator": "PDF p. 6",
+      "firstSix": "Document this either objectively 30 in",
+      "sha256": "39eaea0a254af49c6b46d3ab5d805b8f7a1b2dd1b3c36ba943ed58778ad6d136"
+    },
+    "question/mcq-36258ead3f0abd7bfd8d5f68/opening@69f94bb7baa29db80f889eee806a2b6f50564e1ab495b535e9e54328d3812796": {
+      "source": "Hazzard 8e",
+      "locator": "p. 940",
+      "firstSix": "The MDS criteria for clinically established",
+      "sha256": "6a41666763b175953d6003a6aa485eb872102bde88a8bbf03af36a293c44126c"
+    },
+    "question/mcq-36258ead3f0abd7bfd8d5f68/option/0@c7cade8baf636194f2fc0fcc8d9d8a743b1a85d1d6ca2a8a5c842ab487dbf308": {
+      "source": "guidelines/eScholarship-1zd719dv-Postuma-2015-MDS-PD-clinical-diagnostic-criteria-fulltext.pdf",
+      "locator": "PDF p. 6",
+      "firstSix": "The presence of either olfactory loss",
+      "sha256": "dad68330b394b0bb76b5bbe6733db5e8b29c820871dce58ea6ce3a98197d6e4f"
+    },
+    "question/mcq-36258ead3f0abd7bfd8d5f68/option/0@d56be756041eb9c0cd6e683388a057211ec345d68ab5020ab7c0fdedc323cab1": {
+      "source": "guidelines/eScholarship-1zd719dv-Postuma-2015-MDS-PD-clinical-diagnostic-criteria-fulltext.pdf",
+      "locator": "PDF p. 6",
+      "firstSix": "Rest tremor of a limb documented",
+      "sha256": "0c61f2085369806bdf619c29b96586163b24973d3f2f2dbd525db9a79f45778f"
+    },
+    "question/mcq-36258ead3f0abd7bfd8d5f68/option/1@466143a55309ec0e0fb25e19be9c80398d9364bedb6f45f49313e0d1b47e7faa": {
+      "source": "guidelines/eScholarship-1zd719dv-Postuma-2015-MDS-PD-clinical-diagnostic-criteria-fulltext.pdf",
+      "locator": "PDF p. 6",
+      "firstSix": "The presence of either olfactory loss",
+      "sha256": "dad68330b394b0bb76b5bbe6733db5e8b29c820871dce58ea6ce3a98197d6e4f"
+    },
+    "question/mcq-36258ead3f0abd7bfd8d5f68/option/2@204305a3bd67b061e089660e61d07f7e987e4c475037f7a0af4d951c781dd15f": {
+      "source": "guidelines/eScholarship-1zd719dv-Postuma-2015-MDS-PD-clinical-diagnostic-criteria-fulltext.pdf",
+      "locator": "PDF p. 6",
+      "firstSix": "Document this either objectively 30 in",
+      "sha256": "39eaea0a254af49c6b46d3ab5d805b8f7a1b2dd1b3c36ba943ed58778ad6d136"
+    },
+    "question/mcq-36258ead3f0abd7bfd8d5f68/option/3@0f5bb59145fc30804f1d1c394be818ae9e57b2f29fe22e4f449a064ba88798e6": {
+      "source": "guidelines/eScholarship-1zd719dv-Postuma-2015-MDS-PD-clinical-diagnostic-criteria-fulltext.pdf",
+      "locator": "PDF p. 7",
+      "firstSix": "Currently available tests that meet this",
+      "sha256": "e706ab9c059c8132a4fa28a609d2b064a2dfdba97daa12bb98aba19b5c71b413"
+    },
+    "question/mcq-36258ead3f0abd7bfd8d5f68/trap@5c99b0f1cc55c37895b8c724af5f9664e92bd4b9f9aca7b0be9f378f7b449509": {
+      "source": "guidelines/eScholarship-1zd719dv-Postuma-2015-MDS-PD-clinical-diagnostic-criteria-fulltext.pdf",
+      "locator": "PDF p. 6",
+      "firstSix": "The presence of either olfactory loss",
+      "sha256": "dad68330b394b0bb76b5bbe6733db5e8b29c820871dce58ea6ce3a98197d6e4f"
+    },
     "question/mcq-399e93505b020503a5024580/opening@21e3318d1184a17fdff6c0b4ce045477cbdd7d3bce9f8e3639f00dbf507aac44": {
       "source": "Hazzard 8e",
       "locator": "p. 924",
@@ -81624,6 +81599,18 @@
       "locator": "p. 924",
       "firstSix": "As described in the previous section",
       "sha256": "7697235ebd0c498ff4d7cc58e3c6ccfc96b3db5d9a0d3ec6e25c4c527b768769"
+    },
+    "question/mcq-39f1922a636abdbff1124e6e/option/2@da3370ab10118f1e715df7687a2f2209727f003dc4a3a49278892fef88a22a41": {
+      "source": "Hazzard 8e",
+      "locator": "p. 992",
+      "firstSix": "This is identified by testing for",
+      "sha256": "f4ddffec73ae9769753441d576dcfe8e67b487fa4b9f5b63e05e975073573429"
+    },
+    "question/mcq-39f1922a636abdbff1124e6e/option/3@5aa29733928e4d84b494421bb3b11f0f0e517c1210298591c0530ebd509f5f58": {
+      "source": "guidelines/PMC5516529-Hoglinger-2017-MDS-PSP-criteria-with-tables.html",
+      "locator": "section: TABLE 4.",
+      "firstSix": "Limb akinesia",
+      "sha256": "216a18bbd0ef7a719efc7944c21b9eaac50510626bbb58168181d39e5882315f"
     },
     "question/mcq-3f443ce1b1615ff04b99701a/opening@89708c6010c552893336a9c23af22eda7ef3df68b2da8a3cfb07666277a49be9": {
       "source": "guidelines/FDA-label-galantamine-ER-capsules-BryantRanch-2025-openFDA.json",
@@ -81859,6 +81846,180 @@
       "firstSix": "As such it is recommended that",
       "sha256": "5bc1be9644f422198377a5506239ace4941c3515e1e8e58ab1629a6ead992103"
     },
+    "question/mcq-44460bf756cebb943172c145/opening@1aa4ff030beaff18c568b45f5cae064c853e381ce111e552856ae7126a827af9": {
+      "source": "law/חוק הכשרות המשפטית והאפוטרופסות, תשכ_ב-1962.pdf",
+      "locator": "PDF p. 29",
+      "firstSix": "לבריאותו בחוק זה ייפוי כוח רפואי",
+      "sha256": "89882612a4800533484528effe902a4162f8ebfe5d4848d4bebb55fa8d4ad5df"
+    },
+    "question/mcq-44460bf756cebb943172c145/opening@c7af5d29c17a0600cfe3c151c73d60b57b4456d1b5bae5021c42b721cb1735ac": {
+      "source": "law/חוק הכשרות המשפטית והאפוטרופסות, תשכ_ב-1962.pdf",
+      "locator": "PDF p. 18",
+      "firstSix": "מתן הסכמה לבדיקה פסיכיאטרית לטיפול א2",
+      "sha256": "81ef60d41aa8be8837ffeed552a90af5da1c0c9d2402b7cb1e72268ad19eae60"
+    },
+    "question/mcq-44460bf756cebb943172c145/option/0@391c84090d26bf22bf215ce9e4af0ca930dd01298f86a15eca8ca6bda90cf019": {
+      "source": "law/חוק הכשרות המשפטית והאפוטרופסות, תשכ_ב-1962.pdf",
+      "locator": "PDF p. 18",
+      "firstSix": "מתן הסכמה לבדיקה פסיכיאטרית לטיפול א2",
+      "sha256": "81ef60d41aa8be8837ffeed552a90af5da1c0c9d2402b7cb1e72268ad19eae60"
+    },
+    "question/mcq-44460bf756cebb943172c145/option/1@d07d4c799d9afadfb48d3dbb21a7279de6c6b8d8cec77d892ab93c98a43cee80": {
+      "source": "law/חוק הכשרות המשפטית והאפוטרופסות, תשכ_ב-1962.pdf",
+      "locator": "PDF p. 29",
+      "firstSix": "לבריאותו בחוק זה ייפוי כוח רפואי",
+      "sha256": "89882612a4800533484528effe902a4162f8ebfe5d4848d4bebb55fa8d4ad5df"
+    },
+    "question/mcq-44460bf756cebb943172c145/option/2@02390a76f1683a6ef69b32c803a3fb49e80151b4bbb9a88400d649a0907a99d7": {
+      "source": "law/חוק הכשרות המשפטית והאפוטרופסות, תשכ_ב-1962.pdf",
+      "locator": "PDF p. 18",
+      "firstSix": "מתן הסכמה לבדיקה פסיכיאטרית לטיפול א2",
+      "sha256": "81ef60d41aa8be8837ffeed552a90af5da1c0c9d2402b7cb1e72268ad19eae60"
+    },
+    "question/mcq-44460bf756cebb943172c145/option/3@32c2fb5893369439dd019a074a61c1855411d820e22f8f6a8aec03e90f5484d5": {
+      "source": "law/חוק הכשרות המשפטית והאפוטרופסות, תשכ_ב-1962.pdf",
+      "locator": "PDF p. 14",
+      "firstSix": "מסוגל להבין בדבר מי שמסוגל להבין",
+      "sha256": "4bf3a591b3a20cbb8e4336d30d819bc4fe95fc4cb5dd3e71a975890f98567427"
+    },
+    "question/mcq-44460bf756cebb943172c145/option/3@379597695ec439a31487d15c6fd1da311b6d807b89d5fb031c0ecc9d4be603e7": {
+      "source": "law/חוק הכשרות המשפטית והאפוטרופסות, תשכ_ב-1962.pdf",
+      "locator": "PDF p. 26",
+      "firstSix": "בייפוי כוח מתמשך יפרט הממנה את",
+      "sha256": "901b60ccced61bad429c3a4818f807c71943e3466afbf41e86009542742216b7"
+    },
+    "question/mcq-44460bf756cebb943172c145/trap@6a6b6fd4cde9633e03cc8b9ad4a6c786a581cd5629a747b4c49515f67cbfa6f7": {
+      "source": "law/חוק הכשרות המשפטית והאפוטרופסות, תשכ_ב-1962.pdf",
+      "locator": "PDF p. 18",
+      "firstSix": "מתן הסכמה לבדיקה פסיכיאטרית לטיפול א2",
+      "sha256": "81ef60d41aa8be8837ffeed552a90af5da1c0c9d2402b7cb1e72268ad19eae60"
+    },
+    "question/mcq-45faa3f3aed45862274c9663/opening@7f818971833b08bc3715a9c4003eb3e5b79f146a3865335a2160e9a5faa42192": {
+      "source": "Hazzard 8e",
+      "locator": "p. 988",
+      "firstSix": "Approximately 20 show TDP pathology usually",
+      "sha256": "c5441ce82099d35caf76fd46c260dda16149ae4cb6867b129dde1def8280ee6a"
+    },
+    "question/mcq-45faa3f3aed45862274c9663/opening@c42823f1b7b6a597405329a036bb128d1288e631910caf1041a2eac42b171926": {
+      "source": "Hazzard 8e",
+      "locator": "p. 988",
+      "firstSix": "Of all the PPA syndromes svPPA",
+      "sha256": "713e7b116bdd367122d45fbd0191920e6894c70fbef411ee3f4bf46a563057e6"
+    },
+    "question/mcq-45faa3f3aed45862274c9663/option/0@3bc33cd6ada4978776164895ae9ab7e3075033253155c54081f8d1a3a8ed0497": {
+      "source": "Hazzard 8e",
+      "locator": "p. 988",
+      "firstSix": "When it starts on the left",
+      "sha256": "8752643672f547fdd0e5d047eb1b29f1d7c5d6615346a8144fd815d0a3e29405"
+    },
+    "question/mcq-45faa3f3aed45862274c9663/option/1@dbaa70a7bbcc1837ab00fce7225e77f62e644a4a8e8b832554923f915ccbd802": {
+      "source": "Hazzard 8e",
+      "locator": "p. 988",
+      "firstSix": "svPPA patients can develop compulsions and",
+      "sha256": "a5112cbfd1feda010bb82b00eab88c9d303d68769d912e11d6865a504169e90e"
+    },
+    "question/mcq-45faa3f3aed45862274c9663/option/2@fa2e83c6e980ed1d930b56078cd977585018703763d4a5d40b455781695fef53": {
+      "source": "Hazzard 8e",
+      "locator": "p. 988",
+      "firstSix": "In contrast to AD many svPPA",
+      "sha256": "5d46811508f39444ae005c8b1a3a16a89997ef85fc4a3aa295ae0d1d9811c1b9"
+    },
+    "question/mcq-45faa3f3aed45862274c9663/option/3@7de394e7e13010c06dd17ce4176f592f5fcbfced7b0d77c71f9c16482f36b969": {
+      "source": "Hazzard 8e",
+      "locator": "p. 987",
+      "firstSix": "These patients exhibit profound echoic memory",
+      "sha256": "d745fa023595c402b7f1f6dc850a867d427b4475396e0cebc3df7ac3ac065fc7"
+    },
+    "question/mcq-45faa3f3aed45862274c9663/trap@2bab007ddaa2d374b52b4fb7d40329dde1a80f1a99a9aa519f19cf8a42df395b": {
+      "source": "Hazzard 8e",
+      "locator": "p. 988",
+      "firstSix": "Patients with svPPA display surface dyslexia",
+      "sha256": "079345c3ac0e49eab8cb253e7191af202325dea6524d5b25605acca2f18e0155"
+    },
+    "question/mcq-47cb073e7ec63afa3fecf5b9/opening@be1ae591daf8aa9804e3328a2d174fba8c6df5ce32dba83ed8732295c3f3671e": {
+      "source": "guidelines/PMC11592298-Boston-criteria-CAA-2024-fulltext.xml",
+      "locator": "section: 2. Diagnosis",
+      "firstSix": "In addition the presence of a",
+      "sha256": "5287900f35db526d12c1f16865e9110fd1aad82ea0e8d605cddcad12cdbff671"
+    },
+    "question/mcq-47cb073e7ec63afa3fecf5b9/opening@da2773eb9b9c6bb48b8ebcd3049582ea2c39712f43032baa3655de58337c7f3b": {
+      "source": "guidelines/PMC11592298-Boston-criteria-CAA-2024-fulltext.xml",
+      "locator": "section: 5.2.2. Subcortical White Matter Lesions",
+      "firstSix": "In order to fulfill this white",
+      "sha256": "caf720735b54a8551a2d13b0eed86f15724021e1d787073deb2abf7ba68b5e6b"
+    },
+    "question/mcq-47cb073e7ec63afa3fecf5b9/option/0@5905801ebc389cfef13a50acd1be218c34ae4cca5940ea8bff8d901a624c6766": {
+      "source": "guidelines/PMC11592298-Boston-criteria-CAA-2024-fulltext.xml",
+      "locator": "section: 2. Diagnosis",
+      "firstSix": "In addition the presence of a",
+      "sha256": "5287900f35db526d12c1f16865e9110fd1aad82ea0e8d605cddcad12cdbff671"
+    },
+    "question/mcq-47cb073e7ec63afa3fecf5b9/option/1@aab4cff72550978853e906466aea0603979a37fdb3cb19527c76f63a581a31a9": {
+      "source": "guidelines/PMC11592298-Boston-criteria-CAA-2024-fulltext.xml",
+      "locator": "section: 2. Diagnosis",
+      "firstSix": "Possible CAA differs from probable CAA",
+      "sha256": "ee20f91ca45a0c8a25c6dc5a587a8cb02d727f63f1715ec69f3ca38256350786"
+    },
+    "question/mcq-47cb073e7ec63afa3fecf5b9/option/2@647f3d898c255208f5df9b687b00e95437dc44b3f4fdf141a00d87bedffe1501": {
+      "source": "guidelines/PMC11592298-Boston-criteria-CAA-2024-fulltext.xml",
+      "locator": "section: 2. Diagnosis",
+      "firstSix": "The second highest category probable CAA",
+      "sha256": "e2d7747002bdb45027a9efc4b174db41d4dbb748d544dccb4738bd5568229bbb"
+    },
+    "question/mcq-47cb073e7ec63afa3fecf5b9/option/3@098fb1522d1e3dc7d9cf590ce378987aacf6e4431914a7ed6047685814bc6511": {
+      "source": "guidelines/PMC11592298-Boston-criteria-CAA-2024-fulltext.xml",
+      "locator": "section: 2. Diagnosis",
+      "firstSix": "The highest category definite CAA can",
+      "sha256": "0f01bd7f4ad630c0ff4e77c04a11d712cc9e8e4c905b14436d058aa856b6d181"
+    },
+    "question/mcq-47cb073e7ec63afa3fecf5b9/trap@140ec3ffde054d697205891efbf360d2f8408f131935650854ca0defc953fae4": {
+      "source": "guidelines/PMC11592298-Boston-criteria-CAA-2024-fulltext.xml",
+      "locator": "section: 5.2.2. Subcortical White Matter Lesions",
+      "firstSix": "In order to fulfill this white",
+      "sha256": "caf720735b54a8551a2d13b0eed86f15724021e1d787073deb2abf7ba68b5e6b"
+    },
+    "question/mcq-47d08ffa501e75a45ba8faa6/opening@3045a89efd0ce37f1eb3d70e9559dab439d1f92f029ac196187144f4fb094d2d": {
+      "source": "Hazzard 8e",
+      "locator": "p. 989",
+      "firstSix": "These behaviors can falsely lower verbal",
+      "sha256": "c89489a6a84cb9ca3d372d0ac0ed817bd42bf50e9d5d8641427885fe6baf5d6c"
+    },
+    "question/mcq-47d08ffa501e75a45ba8faa6/opening@73eb3d1a1c129bbe25723c00787042d01bc89d50676720062c1e62f1dfd1143e": {
+      "source": "Hazzard 8e",
+      "locator": "p. 989",
+      "firstSix": "When closely scrutinized poor scores on",
+      "sha256": "5c4f3f0b950f0ea605db9098533f7a79da7aa3bd1362e99ec0d906634d0e55f1"
+    },
+    "question/mcq-47d08ffa501e75a45ba8faa6/option/0@240bd617f311c8aad4eaa4d0e439489394100606ffe3d08305ee90ee0d420933": {
+      "source": "guidelines/PMC3170532-Rascovsky-2011-bvFTD-international-consensus-criteria-fulltext.html",
+      "locator": "section: Table 3.",
+      "firstSix": "Possible bvFTD Three of the following",
+      "sha256": "65e6ffb98667c5d2ada6b2db8820c4f1549464ff02278fe69f2fb0614523c86e"
+    },
+    "question/mcq-47d08ffa501e75a45ba8faa6/option/1@7f6f7cb7887301e14736847955fbe340448dd1d56d0a2a074ccf6bf225f1217e": {
+      "source": "Hazzard 8e",
+      "locator": "p. 989",
+      "firstSix": "When closely scrutinized poor scores on",
+      "sha256": "5c4f3f0b950f0ea605db9098533f7a79da7aa3bd1362e99ec0d906634d0e55f1"
+    },
+    "question/mcq-47d08ffa501e75a45ba8faa6/option/2@3231b05d260addf649e2cdf18ed4bfb29289cb6cdb199ab63b94c3f456f30f16": {
+      "source": "Hazzard 8e",
+      "locator": "p. 989",
+      "firstSix": "Thus executive function tests should not",
+      "sha256": "d0c2725de59954754a1cf6a7dd8a5c6109e096ff3539cbd707ddec339bcc454c"
+    },
+    "question/mcq-47d08ffa501e75a45ba8faa6/option/3@9937c7e589419e0c0dcd523c0d82354e7850749ab03f21485dd36067c3440b68": {
+      "source": "Hazzard 8e",
+      "locator": "p. 989",
+      "firstSix": "When closely scrutinized poor scores on",
+      "sha256": "5c4f3f0b950f0ea605db9098533f7a79da7aa3bd1362e99ec0d906634d0e55f1"
+    },
+    "question/mcq-47d08ffa501e75a45ba8faa6/trap@b652c9fddfbf1374ace9b37ac54de6c7a889fae4a0f18399e11a31b55551d5f5": {
+      "source": "Hazzard 8e",
+      "locator": "p. 989",
+      "firstSix": "When closely scrutinized poor scores on",
+      "sha256": "5c4f3f0b950f0ea605db9098533f7a79da7aa3bd1362e99ec0d906634d0e55f1"
+    },
     "question/mcq-49e04701128c9e324744461e/opening@0acbd7a357958ae54362d1ee690a95553173d87a6d8694f8519885c7b6c62ada": {
       "source": "guidelines/PMC11403384-WHS-pressure-ulcer-guidelines-2023-update-fulltext.xml",
       "locator": "section: WOUND BED PREPARATION",
@@ -81954,6 +82115,54 @@
       "locator": "p. 682",
       "firstSix": "Persons older than 65 years admitted",
       "sha256": "f376ade7fc8c1e052fd6170fe6e6d299d1de7ac869978daac50ed48cd43aa743"
+    },
+    "question/mcq-542eb20ceaf650cfd003d162/opening@28468c47c78887b6be056f6395ee4b87886efb35b9726507722761ac988d40a5": {
+      "source": "guidelines/APA-2016-antipsychotics-dementia-guideline-fulltext.pdf",
+      "locator": "PDF p. 27",
+      "firstSix": "When patients are being treated for",
+      "sha256": "6bd16e8ab5b39e12ee4e6d6cd12236237b5c188517bd94d7044c02d354c7a14a"
+    },
+    "question/mcq-542eb20ceaf650cfd003d162/opening@dd98ba9c6acaf7948bca6746ce535a91dcefa099cabdedb4f8661527ad814e3a": {
+      "source": "guidelines/APA-2016-antipsychotics-dementia-guideline-fulltext.pdf",
+      "locator": "PDF p. 27",
+      "firstSix": "In such circumstances further dose adjustments",
+      "sha256": "8441dcd358deef3de467f280ec3b7d976b00ec75e1b0fc1ac775c576cb4bbe2a"
+    },
+    "question/mcq-542eb20ceaf650cfd003d162/option/0@49503a1887bea6bde08cd2e8f1f7ee0cdbd2c5dfcd7a694e06f69489e5a004e9": {
+      "source": "guidelines/APA-2016-antipsychotics-dementia-guideline-fulltext.pdf",
+      "locator": "PDF p. 27",
+      "firstSix": "In such circumstances further dose adjustments",
+      "sha256": "8441dcd358deef3de467f280ec3b7d976b00ec75e1b0fc1ac775c576cb4bbe2a"
+    },
+    "question/mcq-542eb20ceaf650cfd003d162/option/1@bbe8aa7e2603e0ae02d86d4cdf847253ad0e7861375406d8979befe2564fa327": {
+      "source": "Hazzard 8e",
+      "locator": "p. 927",
+      "firstSix": "If a risk/benefit assessment favors the",
+      "sha256": "0cd1782fd9c1c86f35308f1da97a685f2f01b87e9bd4700df0308a19af29e700"
+    },
+    "question/mcq-542eb20ceaf650cfd003d162/option/1@ee68e57b43717b1698f1e2391478ffedacfbbc43a3c4d592707a825af30e2b06": {
+      "source": "guidelines/APA-2016-antipsychotics-dementia-guideline-fulltext.pdf",
+      "locator": "PDF p. 27",
+      "firstSix": "Consequently in an effort to reduce",
+      "sha256": "3f0b7bfa6d330df8105de375370e7930bc791ca8b62dd4446d2bc62c66ad96ec"
+    },
+    "question/mcq-542eb20ceaf650cfd003d162/option/2@a9decc774493ed8e839cdae782be40edded690ddd81373d9a3b6f20365cffa11": {
+      "source": "guidelines/APA-2016-antipsychotics-dementia-guideline-fulltext.pdf",
+      "locator": "PDF p. 27",
+      "firstSix": "If there is no clinically significant",
+      "sha256": "55360de0f82aea999a1c2bc796c4cf84a0dcc7e2912095c7f1730ff6d53ea8ee"
+    },
+    "question/mcq-542eb20ceaf650cfd003d162/option/3@747445759f688fea62b6245c6296052a9ff175e1c763ca3075d93ae7c9d75565": {
+      "source": "guidelines/APA-2016-antipsychotics-dementia-guideline-fulltext.pdf",
+      "locator": "PDF p. 27",
+      "firstSix": "If severe dangerous or significantly distressing",
+      "sha256": "4eec63fc02e75013179356ebff47349600d2156ec991c7bb00a0822cfe3d8b3b"
+    },
+    "question/mcq-542eb20ceaf650cfd003d162/trap@bc9b237af2c8cb829263ee914cd9e4196da8c823ab0ad9857d1ccd90f2252a1e": {
+      "source": "guidelines/APA-2016-antipsychotics-dementia-guideline-fulltext.pdf",
+      "locator": "PDF p. 27",
+      "firstSix": "When patients are being treated for",
+      "sha256": "6bd16e8ab5b39e12ee4e6d6cd12236237b5c188517bd94d7044c02d354c7a14a"
     },
     "question/mcq-5aeaddbf5094f41e25dc455f/opening@267227f6604eab1071b90e351f8ecf4f10ed250db033f16ee01877511f24493f": {
       "source": "guidelines/PMC11403384-WHS-pressure-ulcer-guidelines-2023-update-fulltext.xml",
@@ -82188,6 +82397,48 @@
       "locator": "section: dosage_and_administration",
       "firstSix": "If dosing is interrupted for more",
       "sha256": "bf8841ec5416aa6adf97042cff49f7e400e0dced6fb890151f3c6c60d995a850"
+    },
+    "question/mcq-639049ea12e45e22f5ae1938/opening@1a5b9af74f9efc444ff2d5065a58cc91b57501b06dfea638000a1313cc8b90af": {
+      "source": "guidelines/PMC4146407-Kales-2014-JAGS-DICE-neuropsychiatric-symptoms-dementia-fulltext.xml",
+      "locator": "section: Step 2-Investigate",
+      "firstSix": "When the caregiver moves the patient's",
+      "sha256": "59116ea013526c7a71986aab8c62435cc641f266a0666286164a3d329354055a"
+    },
+    "question/mcq-639049ea12e45e22f5ae1938/opening@51d063624ff0302ff87f241ec935594becf8e9469ff5cffa9aa377f55d89088d": {
+      "source": "Hazzard 8e",
+      "locator": "p. 924",
+      "firstSix": "In the investigate phase the provider",
+      "sha256": "d5c5e0f4d8db4b1cbfeddcdb77b6e8639cade0bc5206bf07f8f3599c63352f91"
+    },
+    "question/mcq-639049ea12e45e22f5ae1938/option/0@bf83aa89f518a66713bbcf47ad07b0f47775e170525551e25deb87014223828c": {
+      "source": "guidelines/PMC4146407-Kales-2014-JAGS-DICE-neuropsychiatric-symptoms-dementia-fulltext.xml",
+      "locator": "section: Step 1–Describe",
+      "firstSix": "Strategies for eliciting details include asking",
+      "sha256": "e9b89bdc8aa1df052ab2b98242795b4d25de951c0662f5f7c3eb3541481b6162"
+    },
+    "question/mcq-639049ea12e45e22f5ae1938/option/1@adfef4205df41a76a97a6e4a86816286f7ce9d7b0bd4621db208d68489a404f7": {
+      "source": "guidelines/PMC4146407-Kales-2014-JAGS-DICE-neuropsychiatric-symptoms-dementia-fulltext.xml",
+      "locator": "section: Step 3 - CREATE",
+      "firstSix": "Helping the caregiver establish a new",
+      "sha256": "a9f7838f9287b86ba1b34efdbedb07b30bf47a3d08b47b3ec4a88ef3d94559f8"
+    },
+    "question/mcq-639049ea12e45e22f5ae1938/option/2@5bd6175c5863c5c1129771422e5079c3b1dc9de6ec3665dfd02ed673a791b459": {
+      "source": "guidelines/PMC4146407-Kales-2014-JAGS-DICE-neuropsychiatric-symptoms-dementia-fulltext.xml",
+      "locator": "section: Step 4 - EVALUATE",
+      "firstSix": "If an intervention was attempted it",
+      "sha256": "3fbb7c78907c7101d33c4a4be1adc4fb975ec41e836d1dae89ad5e9210765338"
+    },
+    "question/mcq-639049ea12e45e22f5ae1938/option/3@90cf6e461ea6585c98e4bd786663b95eebe4f2524f6b00a84d91b0d96f1d6139": {
+      "source": "guidelines/PMC4146407-Kales-2014-JAGS-DICE-neuropsychiatric-symptoms-dementia-fulltext.xml",
+      "locator": "section: Step 2-Investigate",
+      "firstSix": "When the caregiver moves the patient's",
+      "sha256": "59116ea013526c7a71986aab8c62435cc641f266a0666286164a3d329354055a"
+    },
+    "question/mcq-639049ea12e45e22f5ae1938/trap@e27f3e4ec08f7fb49231317f20067c88c768b980ecf55a3e9292f287681d95f3": {
+      "source": "guidelines/PMC4146407-Kales-2014-JAGS-DICE-neuropsychiatric-symptoms-dementia-fulltext.xml",
+      "locator": "section: Step 3 - CREATE",
+      "firstSix": "Helping the caregiver establish a new",
+      "sha256": "a9f7838f9287b86ba1b34efdbedb07b30bf47a3d08b47b3ec4a88ef3d94559f8"
     },
     "question/mcq-63ebb23696fba0e2f17b3ab3/opening@7ecfc9b41e80ccfd99fef0fd10f8f9cc4516eaaf81f8c6d70fa456629290c106": {
       "source": "guidelines/NPIAP-pressure-injury-stages-2016.pdf",
@@ -82651,6 +82902,48 @@
       "firstSix": "Tissue biopsy or quantitative swab technique",
       "sha256": "4691f87392165054f6bb0f5ca4d709e8bce7fbe78225b0ef50c8274157cd42c8"
     },
+    "question/mcq-75197ece65eb85212a855619/opening@00ec7ecbfdacaf1a56bf5555fc9c479049272d5d017477ac1425ed4f56a39796": {
+      "source": "guidelines/FDA-label-Clozaril-clozapine-HLS-2025-openFDA.json",
+      "locator": "section: dosage_and_administration",
+      "firstSix": "Recommend hematology consultation No dosage modification",
+      "sha256": "07db82347404beb44b0184f1407194b767ab0203ba0204f6d51502ef567e2b6d"
+    },
+    "question/mcq-75197ece65eb85212a855619/opening@7e967ef5c0bf640494fe7cc0bca27c527e07da7081f7c42ed36a458cc5aadd04": {
+      "source": "guidelines/FDA-label-Clozaril-clozapine-HLS-2025-openFDA.json",
+      "locator": "section: dosage_and_administration",
+      "firstSix": "Recommended Dosage Modification Recommended Frequency of",
+      "sha256": "ac152bbcba16799717889adfe93c77bb975b6e1cdb14e5e97f7b4b5ed02dc312"
+    },
+    "question/mcq-75197ece65eb85212a855619/option/0@dbe15d7c86481eb30372421d761e8d8d5c16d8d6a93bed9cf415885583fca72f": {
+      "source": "guidelines/FDA-label-Clozaril-clozapine-HLS-2025-openFDA.json",
+      "locator": "section: dosage_and_administration",
+      "firstSix": "No dosage modification continue treatment Three",
+      "sha256": "2345f4630c18134f72064f41b456680dbe9ffeec97481564b75a611f06070eac"
+    },
+    "question/mcq-75197ece65eb85212a855619/option/1@84145a87ca198934ba4ea76a1552b32aa4291e120cd493d7165d0ca45b6b40b2": {
+      "source": "guidelines/FDA-label-Clozaril-clozapine-HLS-2025-openFDA.json",
+      "locator": "section: dosage_and_administration",
+      "firstSix": "Recommended Dosage Modification Recommended Frequency of",
+      "sha256": "ac152bbcba16799717889adfe93c77bb975b6e1cdb14e5e97f7b4b5ed02dc312"
+    },
+    "question/mcq-75197ece65eb85212a855619/option/2@617881f75ca92b10e372cf3a9f470dad68789fa595871a63c315c147072ed1eb": {
+      "source": "guidelines/FDA-label-Clozaril-clozapine-HLS-2025-openFDA.json",
+      "locator": "section: dosage_and_administration",
+      "firstSix": "Recommend hematology consultation No dosage modification",
+      "sha256": "07db82347404beb44b0184f1407194b767ab0203ba0204f6d51502ef567e2b6d"
+    },
+    "question/mcq-75197ece65eb85212a855619/option/3@0b4e2e4c6fb4c34f788c6d8bb36b4278c70e8faff03771235ac8a8479f929ef5": {
+      "source": "guidelines/FDA-label-Clozaril-clozapine-HLS-2025-openFDA.json",
+      "locator": "section: dosage_and_administration",
+      "firstSix": "Recommended Dosage Modification Recommended Frequency of",
+      "sha256": "ac152bbcba16799717889adfe93c77bb975b6e1cdb14e5e97f7b4b5ed02dc312"
+    },
+    "question/mcq-75197ece65eb85212a855619/trap@d89588f37d93c74d111c3de8b7e038b4a86fc65faed4969626578fe825f08ce7": {
+      "source": "guidelines/FDA-label-Clozaril-clozapine-HLS-2025-openFDA.json",
+      "locator": "section: dosage_and_administration",
+      "firstSix": "No dosage modification continue treatment Three",
+      "sha256": "2345f4630c18134f72064f41b456680dbe9ffeec97481564b75a611f06070eac"
+    },
     "question/mcq-75a210c0bb3af94cbc0b1761/opening@455c3e896bccde8989f3497de8de989c6d93f7c277c50fbeeae8ecc02f58de8b": {
       "source": "Hazzard 8e",
       "locator": "p. 904",
@@ -82698,6 +82991,60 @@
       "locator": "PDF p. 1",
       "firstSix": "paranoia hallucinations arising over the last",
       "sha256": "4a76f87badd87b4031a2497de7cc0851665c0021c92fed1b21bfec0f5695523a"
+    },
+    "question/mcq-79ebe6600cedbb9346542170/key-note@82a3fbc872177e87433295f8dabc6d90da6a394ec6651cf3cd2e902446ca7cb6": {
+      "source": "guidelines/PMC9321158-Wenning-2022-MDS-MSA-diagnostic-criteria-fulltext.xml",
+      "locator": "section: Cardiovascular Autonomic Failure",
+      "firstSix": "Neurogenic orthostatic hypotension is defined as",
+      "sha256": "c4fc547caca5bc5e5262e402753fd78937558ca081047f12f5c8fa7abaec385e"
+    },
+    "question/mcq-79ebe6600cedbb9346542170/key-note@b05c892d124aa213e7d2899f9b354d3a226371e09de9be32a542828543d29ff4": {
+      "source": "Hazzard 8e",
+      "locator": "p. 986",
+      "firstSix": "Diagnostic criteria for the orthostatic component",
+      "sha256": "6f0737ff7aee110e8a0b4b6ff0d12053881c4770d0c5cb0202316b505e7dff54"
+    },
+    "question/mcq-79ebe6600cedbb9346542170/opening@af0e7366306a2538a89c5c740d5c29b67b3d26d92bb2e8e078cd873eb54ed30e": {
+      "source": "guidelines/PMC9321158-Wenning-2022-MDS-MSA-diagnostic-criteria-fulltext.xml",
+      "locator": "section: Cardiovascular Autonomic Failure",
+      "firstSix": "Neurogenic orthostatic hypotension is defined as",
+      "sha256": "c4fc547caca5bc5e5262e402753fd78937558ca081047f12f5c8fa7abaec385e"
+    },
+    "question/mcq-79ebe6600cedbb9346542170/opening@e06baf7f2995895401d1a0743f647048066eb4caef6ba9d337a2dbadb5997055": {
+      "source": "guidelines/PMC9321158-Wenning-2022-MDS-MSA-diagnostic-criteria-fulltext.xml",
+      "locator": "section: Cardiovascular Autonomic Failure",
+      "firstSix": "Neurogenic orthostatic hypotension is defined as",
+      "sha256": "c4fc547caca5bc5e5262e402753fd78937558ca081047f12f5c8fa7abaec385e"
+    },
+    "question/mcq-79ebe6600cedbb9346542170/option/0@a4d5b59e2b4f0ba3c4e71cc15f8516ad41b275ca431c2fa0dee8bd0ae53f8e1a": {
+      "source": "guidelines/PMC9321158-Wenning-2022-MDS-MSA-diagnostic-criteria-fulltext.xml",
+      "locator": "section: Cardiovascular Autonomic Failure",
+      "firstSix": "Neurogenic orthostatic hypotension is defined as",
+      "sha256": "c4fc547caca5bc5e5262e402753fd78937558ca081047f12f5c8fa7abaec385e"
+    },
+    "question/mcq-79ebe6600cedbb9346542170/option/1@711d1271bb7d0300883b24e7dd0b54d56d98b08820a4d0955d8c36e34a8f05bb": {
+      "source": "guidelines/PMC9321158-Wenning-2022-MDS-MSA-diagnostic-criteria-fulltext.xml",
+      "locator": "section: Cardiovascular Autonomic Failure",
+      "firstSix": "22 The classical 20/10 mmHg BP",
+      "sha256": "9e15e6adbfaad78013e5bb19df3f6513ddf4de8ce5a2bc2415ca68ee5d385ead"
+    },
+    "question/mcq-79ebe6600cedbb9346542170/option/2@0af7af14b7183ff18bfc57fb60a4c5b8049d87025133e8c7e8160ef8d2c538d3": {
+      "source": "guidelines/PMC9321158-Wenning-2022-MDS-MSA-diagnostic-criteria-fulltext.xml",
+      "locator": "section: Cardiovascular Autonomic Failure",
+      "firstSix": "Neurogenic orthostatic hypotension is defined as",
+      "sha256": "c4fc547caca5bc5e5262e402753fd78937558ca081047f12f5c8fa7abaec385e"
+    },
+    "question/mcq-79ebe6600cedbb9346542170/option/3@2af85c8f3ffb3c255c125896f9bc133dbf7ed54a77d2be7b882f9c54f51f42fb": {
+      "source": "guidelines/PMC9321158-Wenning-2022-MDS-MSA-diagnostic-criteria-fulltext.xml",
+      "locator": "section: Cardiovascular Autonomic Failure",
+      "firstSix": "25 26 27 28 29 Therefore",
+      "sha256": "7839e795f67cbfd78b61acb9e7573b8cc67f1ceaa2ecc7a26bf758f1bde5e51d"
+    },
+    "question/mcq-79ebe6600cedbb9346542170/trap@29498dd92099be876de8887812f360e3898d614dc4802b37a6ee1027a7ecbae7": {
+      "source": "guidelines/PMC9321158-Wenning-2022-MDS-MSA-diagnostic-criteria-fulltext.xml",
+      "locator": "section: Cardiovascular Autonomic Failure",
+      "firstSix": "22 The classical 20/10 mmHg BP",
+      "sha256": "9e15e6adbfaad78013e5bb19df3f6513ddf4de8ce5a2bc2415ca68ee5d385ead"
     },
     "question/mcq-7b58f76782234650b2b31fd8/opening@409ac283019918b1f6bdfbe668eeb0d7c32fbe971e73ece72a7920238f243d71": {
       "source": "Hazzard 8e",
@@ -82938,6 +83285,54 @@
       "locator": "section: 2.2. Measures",
       "firstSix": "For each domain the domain score",
       "sha256": "43fe496d56218dd7bdc399224916a3a6dc9886fedaf9a8ee76dbbdafd02e3750"
+    },
+    "question/mcq-88c4378e0c63d9e3a8f15e19/opening@462401e5f94e95aae749ac9f650a09ed8c3698650607f76c294542a505619426": {
+      "source": "guidelines/eScholarship-1zd719dv-Postuma-2015-MDS-PD-clinical-diagnostic-criteria-fulltext.pdf",
+      "locator": "PDF p. 8",
+      "firstSix": "For patients who are untreated or",
+      "sha256": "4c93cf251965aca6c3ba569b7a6fc1e91f0e98989c3e2992147ed3a1f00e9e64"
+    },
+    "question/mcq-88c4378e0c63d9e3a8f15e19/opening@7613b3368e73dd78a85d5262a07ac0492953729116b56e5c73c379db6656d4e1": {
+      "source": "guidelines/eScholarship-1zd719dv-Postuma-2015-MDS-PD-clinical-diagnostic-criteria-fulltext.pdf",
+      "locator": "PDF p. 8",
+      "firstSix": "Or if parkinsonism clearly persists long",
+      "sha256": "0241f6113410cdb628e21113818d1321d7f24302281730d91f471c5877bb0bdf"
+    },
+    "question/mcq-88c4378e0c63d9e3a8f15e19/option/0@0aef04b940153c97a52f57eb67e68fbeb478c24b17fd9c0f36978b434435cfe8": {
+      "source": "guidelines/eScholarship-1zd719dv-Postuma-2015-MDS-PD-clinical-diagnostic-criteria-fulltext.pdf",
+      "locator": "PDF p. 8",
+      "firstSix": "Or if parkinsonism clearly persists long",
+      "sha256": "0241f6113410cdb628e21113818d1321d7f24302281730d91f471c5877bb0bdf"
+    },
+    "question/mcq-88c4378e0c63d9e3a8f15e19/option/1@69167ddc2aeda71bdc8bcf966f5f27bd25cb90c0db01b16fbe709404a335fd5b": {
+      "source": "Hazzard 8e",
+      "locator": "p. 940",
+      "firstSix": "It cannot however differentiate between PD",
+      "sha256": "c2dea1d7a1493be1b188b69ca8b2f1a4ec42bf701507ff7b37dc0870455b366a"
+    },
+    "question/mcq-88c4378e0c63d9e3a8f15e19/option/2@e60d10846154330dff3b538e458d39df8888ca3061df603a1d01d3b6cada5b89": {
+      "source": "guidelines/eScholarship-1zd719dv-Postuma-2015-MDS-PD-clinical-diagnostic-criteria-fulltext.pdf",
+      "locator": "PDF p. 6",
+      "firstSix": "Document this either objectively 30 in",
+      "sha256": "39eaea0a254af49c6b46d3ab5d805b8f7a1b2dd1b3c36ba943ed58778ad6d136"
+    },
+    "question/mcq-88c4378e0c63d9e3a8f15e19/option/3@b559aba0ce9b3611098bd7689e2c8add5a5870af2281ca7c9bfa1a9708079c5e": {
+      "source": "guidelines/eScholarship-1zd719dv-Postuma-2015-MDS-PD-clinical-diagnostic-criteria-fulltext.pdf",
+      "locator": "PDF p. 8",
+      "firstSix": "Because mild parkinsonism and tremor may",
+      "sha256": "b7331aa4470fb88c3f1e9ee6466be07935ecde2133e790ad824c83da69ef0875"
+    },
+    "question/mcq-88c4378e0c63d9e3a8f15e19/option/3@d8e40b117f2fd3991b83e9521301eb8cac6e62776201d98c830a922775a41bfa": {
+      "source": "guidelines/eScholarship-1zd719dv-Postuma-2015-MDS-PD-clinical-diagnostic-criteria-fulltext.pdf",
+      "locator": "PDF p. 8",
+      "firstSix": "Absence of observable response to high-dose",
+      "sha256": "37b0136f26faabaf26d38033dc7d1dd313435882289c14ccacaea37d84546ea8"
+    },
+    "question/mcq-88c4378e0c63d9e3a8f15e19/trap@7b658418e56f185a4443b19ebb729da700c527de454576ca95d2cde2a2d5f098": {
+      "source": "guidelines/eScholarship-1zd719dv-Postuma-2015-MDS-PD-clinical-diagnostic-criteria-fulltext.pdf",
+      "locator": "PDF p. 6",
+      "firstSix": "Document this either objectively 30 in",
+      "sha256": "39eaea0a254af49c6b46d3ab5d805b8f7a1b2dd1b3c36ba943ed58778ad6d136"
     },
     "question/mcq-899e2918beb1a16e3c52ab33/opening@0bd64e65c0eb3d74142e3bcaa55f6fbc2e6b1e1385b18d3ca2462de7cc0ccff0": {
       "source": "guidelines/PMC11772716-DETeCD-ADRD-specialty-guideline-2024-fulltext.xml",
@@ -83239,6 +83634,24 @@
       "firstSix": "Low level of AD neuropathologic change",
       "sha256": "4807c9d28ada314d8880008c7e9d57de2656d9a781f43d4ed900357eea36ae8f"
     },
+    "question/mcq-91672b2a517f1667da868fab/option/2@54e8c989d2808691e6b7c72d462cc448282207492e401e81c122730a354c76cc": {
+      "source": "guidelines/PMC3170532-Rascovsky-2011-bvFTD-international-consensus-criteria-fulltext.html",
+      "locator": "section: Table 3.",
+      "firstSix": "A Meets criteria for possible or",
+      "sha256": "c3009fae6191e29e9978a61d86ef6e2d62ec2dbf6c1f00a47e927add53b3c49d"
+    },
+    "question/mcq-91672b2a517f1667da868fab/option/3@6fe8d5efc406bf9ff3290279b5256ee7e3c87863a0a5763c37956847506db743": {
+      "source": "guidelines/PMC10363282-dementia-guidelines-tables-fulltext.html",
+      "locator": "section: Probable bvFTD",
+      "firstSix": "All the following criteria must be",
+      "sha256": "0172f9aafc9ac4283297b804ad9cb1184b80a883a3c868b17a123d04a7d85743"
+    },
+    "question/mcq-91672b2a517f1667da868fab/trap@e4f4680f27d9ef687837f302b4620d4de24c89c1ebcd1d1300af4f104aa2f972": {
+      "source": "guidelines/PMC3170532-Rascovsky-2011-bvFTD-international-consensus-criteria-fulltext.html",
+      "locator": "section: Table 3.",
+      "firstSix": "Frontal and/or anterior temporal hypoperfusion or",
+      "sha256": "d6b9dc40a36dbec0e80fcb7529b1d76e2e9da12c5492bd8f41d08ddeac3e2100"
+    },
     "question/mcq-923d2ebf3ddbd5998c170229/opening@41e48acc67c2cb436aecdda58aefeb5c55ca246b15a5dbb6df4638ccc7a4af56": {
       "source": "guidelines/PMC11772727-AD-capacity-consent-2024-NCBI.xml",
       "locator": "section: Capacity assessment",
@@ -83280,6 +83693,48 @@
       "locator": "section: Capacity assessment",
       "firstSix": "It measures the ability to understand",
       "sha256": "eda1036f28bd15d8bdc26051b52756b9d8cc18b86bb6b2b46cacd671f83eece9"
+    },
+    "question/mcq-929be238bcf157c5e795b077/opening@c16706d4f289a0e9a92906f5b947af5a293de490e626af210e9ef61a064f1582": {
+      "source": "Hazzard 8e",
+      "locator": "p. 988",
+      "firstSix": "When it starts on the left",
+      "sha256": "8752643672f547fdd0e5d047eb1b29f1d7c5d6615346a8144fd815d0a3e29405"
+    },
+    "question/mcq-929be238bcf157c5e795b077/option/0@e5735140eac1b76a59d18e659e59329007c986a8ccee26abf44b7b8b0b96e9d3": {
+      "source": "Hazzard 8e",
+      "locator": "p. 988",
+      "firstSix": "When it starts on the left",
+      "sha256": "8752643672f547fdd0e5d047eb1b29f1d7c5d6615346a8144fd815d0a3e29405"
+    },
+    "question/mcq-929be238bcf157c5e795b077/option/1@6c41057ef15a90fe64f38850999363ab3723b005f9b4b4e47a3aedbb102a4763": {
+      "source": "Hazzard 8e",
+      "locator": "p. 988",
+      "firstSix": "These patients have difficulty naming and",
+      "sha256": "a417925b96d512d8a78a154a106c584a8e232703b360f39844e7ca0fdb9472f1"
+    },
+    "question/mcq-929be238bcf157c5e795b077/option/1@c1607beb4a260ab0482204722415a57600d5092b25cc5705a3d9a8a30c1c579e": {
+      "source": "Hazzard 8e",
+      "locator": "p. 988",
+      "firstSix": "When it starts on the left",
+      "sha256": "8752643672f547fdd0e5d047eb1b29f1d7c5d6615346a8144fd815d0a3e29405"
+    },
+    "question/mcq-929be238bcf157c5e795b077/option/2@04bd2cd2afdf07ec3c70823be86e9b401144687d1f89c7a6780ad5e14a99336a": {
+      "source": "guidelines/PMC3059138-Gorno-Tempini-2011-PPA-classification-criteria-fulltext.html",
+      "locator": "section: Logopenic variant PPA (also known as logopenic progressive aphasia or as logopenic PPA).",
+      "firstSix": "52 Imaging abnormalities in the left",
+      "sha256": "69755885f5f0c1f249075617baa072e91671f5b76599e7961efd3d47154cd662"
+    },
+    "question/mcq-929be238bcf157c5e795b077/option/3@db0d8de34f2d2d59004f12e432ebe78dadfbf54d793ceeff9f527fa0b00a62f4": {
+      "source": "guidelines/PMC3059138-Gorno-Tempini-2011-PPA-classification-criteria-fulltext.html",
+      "locator": "section: Nonfluent/agrammatic variant PPA (also known as progressive nonfluent aphasia and as PPA-agrammatic).",
+      "firstSix": "Imaging abnormalities in the left posterior",
+      "sha256": "76ea27a74b541e93547b7f9020d1cac5444beca9aced02bea499a5c0bac80f12"
+    },
+    "question/mcq-929be238bcf157c5e795b077/trap@f4af3ffe783b72e5e502740bfbe78c00b18ec13e452cbb431a566583d094d3c5": {
+      "source": "Hazzard 8e",
+      "locator": "p. 988",
+      "firstSix": "When it starts on the left",
+      "sha256": "8752643672f547fdd0e5d047eb1b29f1d7c5d6615346a8144fd815d0a3e29405"
     },
     "question/mcq-930fd8feda972c6b392004de/opening@9f140e5645eb1d5b68df09609a90d21df5865bd95bb61489154e3c108b5b6441": {
       "source": "Hazzard 8e",
@@ -83323,6 +83778,66 @@
       "firstSix": "Nursing home residents should be reassessed",
       "sha256": "6ebb7951ea6584aabc25e6517fd4d6056b97ba1897c7db0cbe346f0bc2195371"
     },
+    "question/mcq-93354becb4215261814175fc/option/2@32c96a04f6fec02677b73cbfe2b8b7ca6e8376f3c505c60fa2a39ba46d18a9e6": {
+      "source": "guidelines/PMC3059138-Gorno-Tempini-2011-PPA-classification-criteria-fulltext.html",
+      "locator": "section: Nonfluent/agrammatic variant PPA (also known as progressive nonfluent aphasia and as PPA-agrammatic).",
+      "firstSix": "Imaging abnormalities in the left posterior",
+      "sha256": "76ea27a74b541e93547b7f9020d1cac5444beca9aced02bea499a5c0bac80f12"
+    },
+    "question/mcq-93354becb4215261814175fc/option/3@bf1022f45c80398dd607a500d730afb89a4dcec4f22eb7fe9709bf74b52c5587": {
+      "source": "guidelines/PMC3059138-Gorno-Tempini-2011-PPA-classification-criteria-fulltext.html",
+      "locator": "section: Logopenic variant PPA (also known as logopenic progressive aphasia or as logopenic PPA).",
+      "firstSix": "This same mechanism can cause impairment",
+      "sha256": "1915f93a54ddb32297501669a273070f28c89d85a2a8252d1dd7bda744049da8"
+    },
+    "question/mcq-9345f465e67567b17b3cfd29/opening@12fc1e03acaf253c37ee44c941ebbb75db7749fcb5d22f50063e7148c8489ea3": {
+      "source": "guidelines/APA-2016-antipsychotics-dementia-guideline-fulltext.pdf",
+      "locator": "PDF p. 27",
+      "firstSix": "When a medication taper is attempted",
+      "sha256": "0adaf585f0d786cd7f258ee473bb9097868ea81f5411a4bd80b36e7e8cbc3c34"
+    },
+    "question/mcq-9345f465e67567b17b3cfd29/opening@4c3a6df7233d9cf70a008b9ef267d507f11a6fee2b0208e04f14641141b0f23f": {
+      "source": "guidelines/APA-2016-antipsychotics-dementia-guideline-fulltext.pdf",
+      "locator": "PDF p. 27",
+      "firstSix": "The nature of such assessment may",
+      "sha256": "0bb23ccc5c49cf6247aa5e5dc9120a1fb3aecc872bbfdf4bc55a23c597e262c3"
+    },
+    "question/mcq-9345f465e67567b17b3cfd29/option/0@8af6d2fac1e5c0f52a065d1abcde3bb1436ea1883ac1b24759e514508958dc3f": {
+      "source": "guidelines/APA-2016-antipsychotics-dementia-guideline-fulltext.pdf",
+      "locator": "PDF p. 27",
+      "firstSix": "The nature of such assessment may",
+      "sha256": "0bb23ccc5c49cf6247aa5e5dc9120a1fb3aecc872bbfdf4bc55a23c597e262c3"
+    },
+    "question/mcq-9345f465e67567b17b3cfd29/option/0@dc456eeba67b4e4dca1b14344f43c09e92d769afc2c910ed16e65340e571a671": {
+      "source": "Hazzard 8e",
+      "locator": "p. 927",
+      "firstSix": "In patients whose antipsychotic medications are",
+      "sha256": "1e919fc9cbe1d4c54a348499d02e6937660addcbc47a6d6660765fdeac8fd6b8"
+    },
+    "question/mcq-9345f465e67567b17b3cfd29/option/1@39183cd0a10fe8bf200cbd3722ba75f7217077529cd39a3da0fe90f9ab50cb90": {
+      "source": "Hazzard 8e",
+      "locator": "p. 927",
+      "firstSix": "In patients whose antipsychotic medications are",
+      "sha256": "1e919fc9cbe1d4c54a348499d02e6937660addcbc47a6d6660765fdeac8fd6b8"
+    },
+    "question/mcq-9345f465e67567b17b3cfd29/option/2@bb09422b61328353aa93e657c391da9ff65e991f944dde0c9498d3a0fae35930": {
+      "source": "guidelines/APA-2016-antipsychotics-dementia-guideline-fulltext.pdf",
+      "locator": "PDF p. 27",
+      "firstSix": "The nature of such assessment may",
+      "sha256": "0bb23ccc5c49cf6247aa5e5dc9120a1fb3aecc872bbfdf4bc55a23c597e262c3"
+    },
+    "question/mcq-9345f465e67567b17b3cfd29/option/3@4624e044a5ce8e5b718033ac4eda4b08f444474f73e683970e0e23d7b9ea9668": {
+      "source": "guidelines/APA-2016-antipsychotics-dementia-guideline-fulltext.pdf",
+      "locator": "PDF p. 27",
+      "firstSix": "When a medication taper is attempted",
+      "sha256": "0adaf585f0d786cd7f258ee473bb9097868ea81f5411a4bd80b36e7e8cbc3c34"
+    },
+    "question/mcq-9345f465e67567b17b3cfd29/trap@6f561bfe038f522ad01a64601fd165fb47dad1376c7c385ba583d535258cf53d": {
+      "source": "Hazzard 8e",
+      "locator": "p. 927",
+      "firstSix": "In patients whose antipsychotic medications are",
+      "sha256": "1e919fc9cbe1d4c54a348499d02e6937660addcbc47a6d6660765fdeac8fd6b8"
+    },
     "question/mcq-94d8d083a8c02aada8820fe9/opening@a940158eb310d269c7b4fead6eb740fabf46eb634ec4aa19a26dff09d20128a1": {
       "source": "guidelines/PMC9523684-World-Falls-Guidelines-2022-AgeAgeing-fulltext.xml",
       "locator": "section: Assessment and algorithm flow",
@@ -83364,6 +83879,84 @@
       "locator": "section: Assessment and algorithm flow",
       "firstSix": "Resources with simple instructions on how",
       "sha256": "35a514c32fc70748e3a41eeecb9a348e637c8d6dba5ee648b7db5522c3623a0c"
+    },
+    "question/mcq-974196f3bcdd34eefee5e9fb/opening@3b9a72d4dc6b040f07db46cd90e75a28d88a964418430c7f7d0837a4c0b874ed": {
+      "source": "guidelines/PMC5516529-Hoglinger-2017-MDS-PSP-criteria-with-tables.html",
+      "locator": "section: TABLE 4.",
+      "firstSix": "O2 Slow velocity of vertical saccades",
+      "sha256": "1e86450093d2b5f7ce28b7c6896e8bb141bc77c451345b295dc4a2e24650620f"
+    },
+    "question/mcq-974196f3bcdd34eefee5e9fb/opening@624fd5e5625ce1a1871b394386def32a98486029118f09b1c97b6dc871b1ec09": {
+      "source": "guidelines/PMC5516529-Hoglinger-2017-MDS-PSP-criteria-with-tables.html",
+      "locator": "section: TABLE 4.",
+      "firstSix": "O2 Slow velocity of vertical saccades",
+      "sha256": "1e86450093d2b5f7ce28b7c6896e8bb141bc77c451345b295dc4a2e24650620f"
+    },
+    "question/mcq-974196f3bcdd34eefee5e9fb/option/0@7a098979a5de2ee81b3e4a7d72419b5d01f56c4d6e09d32bea147456948448c5": {
+      "source": "guidelines/PMC5516529-Hoglinger-2017-MDS-PSP-criteria-with-tables.html",
+      "locator": "section: TABLE 4.",
+      "firstSix": "O2 Slow velocity of vertical saccades",
+      "sha256": "1e86450093d2b5f7ce28b7c6896e8bb141bc77c451345b295dc4a2e24650620f"
+    },
+    "question/mcq-974196f3bcdd34eefee5e9fb/option/1@5ad8090cb7df79f9eb4cffe278b57f8cc0a92cdafac6fd2a1e935c78de985bae": {
+      "source": "guidelines/PMC5516529-Hoglinger-2017-MDS-PSP-criteria-with-tables.html",
+      "locator": "section: TABLE 4.",
+      "firstSix": "O2 Slow velocity of vertical saccades",
+      "sha256": "1e86450093d2b5f7ce28b7c6896e8bb141bc77c451345b295dc4a2e24650620f"
+    },
+    "question/mcq-974196f3bcdd34eefee5e9fb/option/2@df3538da1db860d067d78240b4319ea59361d52d29d10a43c61d4b122d349e26": {
+      "source": "guidelines/PMC5516529-Hoglinger-2017-MDS-PSP-criteria-with-tables.html",
+      "locator": "section: TABLE 4.",
+      "firstSix": "Operationalized definitions of core clinical features",
+      "sha256": "3bff129766df8fb21658ec564b59899a2056ad33c075bb403479cfd354376e23"
+    },
+    "question/mcq-974196f3bcdd34eefee5e9fb/option/3@54e7d97189edc8488edf4746e2e614a1bb566728e9eca0e1c1956dd4fc7bff44": {
+      "source": "guidelines/PMC5516529-Hoglinger-2017-MDS-PSP-criteria-with-tables.html",
+      "locator": "section: TABLE 4.",
+      "firstSix": "O2 Slow velocity of vertical saccades",
+      "sha256": "1e86450093d2b5f7ce28b7c6896e8bb141bc77c451345b295dc4a2e24650620f"
+    },
+    "question/mcq-974196f3bcdd34eefee5e9fb/trap@af5ae92525468cffe91708b373f9d4930bb054d7537d6ae1d1505eb23999eb72": {
+      "source": "guidelines/PMC5516529-Hoglinger-2017-MDS-PSP-criteria-with-tables.html",
+      "locator": "section: TABLE 4.",
+      "firstSix": "O2 Slow velocity of vertical saccades",
+      "sha256": "1e86450093d2b5f7ce28b7c6896e8bb141bc77c451345b295dc4a2e24650620f"
+    },
+    "question/mcq-97713193f33861de8e07c13f/opening@69135b16a0c97cdcb101da239f57309f9940e5dbbca30659d659e1e663be8bde": {
+      "source": "guidelines/NICE-NG97-2018-dementia-assessment-management-support.pdf",
+      "locator": "PDF p. 20",
+      "firstSix": "develop a care and support plan",
+      "sha256": "cb33c97da537c2b8aaa497df0a01655642783113b14192f92b9338125ee5f081"
+    },
+    "question/mcq-97713193f33861de8e07c13f/option/0@c04142f29e753608bca43d6c46b87373bebe02706db93fa59648065b4ef8f97b": {
+      "source": "guidelines/NICE-NG97-2018-dementia-assessment-management-support.pdf",
+      "locator": "PDF p. 20",
+      "firstSix": "1.3 Care coordination 1.3.1 Provide people",
+      "sha256": "9dbd0838895e1073d7d4aa617073504cabff83f7416133bfafe6c61fad43de6c"
+    },
+    "question/mcq-97713193f33861de8e07c13f/option/1@db812434911b12406fe7e31cc56e68fb71fc06e2f37c08b2f70e402d3a65dbed": {
+      "source": "guidelines/NICE-NG97-2018-dementia-assessment-management-support.pdf",
+      "locator": "PDF p. 20",
+      "firstSix": "develop a care and support plan",
+      "sha256": "cb33c97da537c2b8aaa497df0a01655642783113b14192f92b9338125ee5f081"
+    },
+    "question/mcq-97713193f33861de8e07c13f/option/2@03b0fea12d38d382c80c561f94df13d5bb87dd8aaf8b804c999f7f44526f9619": {
+      "source": "guidelines/NICE-NG97-2018-dementia-assessment-management-support.pdf",
+      "locator": "PDF p. 20",
+      "firstSix": "develop a care and support plan",
+      "sha256": "cb33c97da537c2b8aaa497df0a01655642783113b14192f92b9338125ee5f081"
+    },
+    "question/mcq-97713193f33861de8e07c13f/option/3@ba6e906354d029836039701cdc4edf5f06fdeddd0dc229e33baacf0276d8ac81": {
+      "source": "guidelines/NICE-NG97-2018-dementia-assessment-management-support.pdf",
+      "locator": "PDF p. 13",
+      "firstSix": "1.1.9 For people who do not",
+      "sha256": "14aa29a1f871a54d36cfeda3ea2126dec26f17bfc82c47d697dca6d4a0c32e7d"
+    },
+    "question/mcq-97713193f33861de8e07c13f/trap@1dc863f54fc40f96c6a1c0a9d36121a6bda797d1225c99244b4a9f673350f620": {
+      "source": "guidelines/NICE-NG97-2018-dementia-assessment-management-support.pdf",
+      "locator": "PDF p. 20",
+      "firstSix": "1.3 Care coordination 1.3.1 Provide people",
+      "sha256": "9dbd0838895e1073d7d4aa617073504cabff83f7416133bfafe6c61fad43de6c"
     },
     "question/mcq-9a12db771d029bd14ccbaea1/opening@7cc656fe653140e474dd278f0b48e480d4eba8d39b428587e4144f192f139ea4": {
       "source": "articles/1_AGS-Beers-2023.pdf",
@@ -83467,6 +84060,48 @@
       "firstSix": "Level III no change Principle Extensive",
       "sha256": "6a3a02c8e323c0638d5d124a1f5afa641a3127a0080340a3a78a7944cf7a75a3"
     },
+    "question/mcq-a070b3da0b69e66b2db89e22/opening@70c9963ce46bc207fc4c8a5a1c3bddae0113202347b90e87568a0710efcc8181": {
+      "source": "Hazzard 8e",
+      "locator": "p. 983",
+      "firstSix": "The core features of DLB are",
+      "sha256": "bfe771c0db107f672f70b8483b362f79b963b99c9d474a62aca834eb1e1ebc92"
+    },
+    "question/mcq-a070b3da0b69e66b2db89e22/opening@dda96be663ea054f1d4132ab8136e8486bd94805ef6b5176649bcd2548c0e0b0": {
+      "source": "guidelines/PMC5496518-McKeith-2017-DLB-fourth-consensus-fulltext.xml",
+      "locator": "section: Core clinical features.",
+      "firstSix": "Assessment scales for characterizing and quantifying",
+      "sha256": "1c552170143713d3b0fe460e0ea740fcbd1561ed58fc9501983dc96b76a13990"
+    },
+    "question/mcq-a070b3da0b69e66b2db89e22/option/0@a651a2fab1b3eaa248598df602c3230d8b3c7f7d5d39d3581b978fae34208dc4": {
+      "source": "guidelines/PMC5496518-McKeith-2017-DLB-fourth-consensus-fulltext.xml",
+      "locator": "section: Core clinical features.",
+      "firstSix": "Assessment scales for characterizing and quantifying",
+      "sha256": "1c552170143713d3b0fe460e0ea740fcbd1561ed58fc9501983dc96b76a13990"
+    },
+    "question/mcq-a070b3da0b69e66b2db89e22/option/1@9e5eb9352fada5f2b3dd3282e7b9b9554c9988bb485cf4c1a2cbae0dbd59cae1": {
+      "source": "guidelines/PMC5496518-McKeith-2017-DLB-fourth-consensus-fulltext.xml",
+      "locator": "section: Core clinical features.",
+      "firstSix": "They are typically well-formed featuring people",
+      "sha256": "26161f27336de50046587cbd954160cf431938bdcf25cc23a1925f97b57c266e"
+    },
+    "question/mcq-a070b3da0b69e66b2db89e22/option/2@8d87755e60bfa6fae3397e9decb83a7144ed813eb409b8782ded13cb1bfc8205": {
+      "source": "Hazzard 8e",
+      "locator": "p. 984",
+      "firstSix": "TABLE 63-3 MCKEITH CRITERIA FOR DLBa",
+      "sha256": "355c9ae835afc99591838eba2c6d8a7b75177da37866b1397e52c733c147bd3c"
+    },
+    "question/mcq-a070b3da0b69e66b2db89e22/option/3@1c372b99b1acc0b7d0d5a5b8b264a4c76ab861915b4ad824808e6b09997c74a0": {
+      "source": "guidelines/PMC5496518-McKeith-2017-DLB-fourth-consensus-fulltext.xml",
+      "locator": "section: Core clinical features.",
+      "firstSix": "Fluctuation.DLB fluctuations have been described in",
+      "sha256": "c021f0e811641b27600cfa1974dadaa876bd1c0af5ba5a74a4e9b8da2973121f"
+    },
+    "question/mcq-a070b3da0b69e66b2db89e22/trap@c91145beda5b4d3a0f50bab74a0ba3e30c3a76545c0337a9bd6644edc926ab62": {
+      "source": "guidelines/PMC5496518-McKeith-2017-DLB-fourth-consensus-fulltext.xml",
+      "locator": "section: Core clinical features.",
+      "firstSix": "Assessment scales for characterizing and quantifying",
+      "sha256": "1c552170143713d3b0fe460e0ea740fcbd1561ed58fc9501983dc96b76a13990"
+    },
     "question/mcq-a132ea2ef16a4189accca19e/opening@d3ce0421b53b819d65e07507e0bc2f77f45257ec1cb8e2617f4c3b4789813af3": {
       "source": "exam-cited/Diabetes - ADA Older Adults 2026 (NEWEST).pdf",
       "locator": "PDF p. 13",
@@ -83508,6 +84143,144 @@
       "locator": "PDF p. 13",
       "firstSix": "Stop correction scale when not needed",
       "sha256": "9157facc61552bfdb1f847c502c6db680ebb1038c460c284d29640724abe327f"
+    },
+    "question/mcq-a3cf84964cfc7f4f08f0426f/opening@92e68ff7e165fb12184470b83a97b244f2564d12bab12b7b454d0698b521c745": {
+      "source": "guidelines/PMC11772712-DETeCD-ADRD-clinical-assessment-instruments-2024-fulltext.xml",
+      "locator": "section: History of mood and/or behavioral symptoms",
+      "firstSix": "Scores of 11 suggestion probable depression",
+      "sha256": "8910d5a4ffa55ed57dadeda66e36906360b0fb287ad49dbc555c93ae1cb7e66c"
+    },
+    "question/mcq-a3cf84964cfc7f4f08f0426f/opening@b43af065f0b0ed88179b0a97c16014aca827edba5df8bfe9a2e273a54f81868d": {
+      "source": "guidelines/PMC11772712-DETeCD-ADRD-clinical-assessment-instruments-2024-fulltext.xml",
+      "locator": "section: History of mood and/or behavioral symptoms",
+      "firstSix": "Scores of 11 suggestion probable depression",
+      "sha256": "8910d5a4ffa55ed57dadeda66e36906360b0fb287ad49dbc555c93ae1cb7e66c"
+    },
+    "question/mcq-a3cf84964cfc7f4f08f0426f/option/0@b06a7d04caa2add5e2d6122146b7a266d05e68df9a67231a5f396d39be8ede9d": {
+      "source": "guidelines/PMC11772712-DETeCD-ADRD-clinical-assessment-instruments-2024-fulltext.xml",
+      "locator": "section: History of mood and/or behavioral symptoms",
+      "firstSix": "Each item rated 0 absent 1",
+      "sha256": "864846b97831dc24f55502bc7445ade24ad5297bcb2c2d779d10191aec57a918"
+    },
+    "question/mcq-a3cf84964cfc7f4f08f0426f/option/1@62e2e80a4168472a63d9a6834d3fd5737fa90ae977a8b27983f6bc02f42f2de5": {
+      "source": "guidelines/PMC11772712-DETeCD-ADRD-clinical-assessment-instruments-2024-fulltext.xml",
+      "locator": "section: History of mood and/or behavioral symptoms",
+      "firstSix": "Each item rated 0 absent 1",
+      "sha256": "864846b97831dc24f55502bc7445ade24ad5297bcb2c2d779d10191aec57a918"
+    },
+    "question/mcq-a3cf84964cfc7f4f08f0426f/option/2@1ccd16c2d259f452448de0da1cb52db26685fb398805f10fd7478619aba38666": {
+      "source": "guidelines/PMC11772712-DETeCD-ADRD-clinical-assessment-instruments-2024-fulltext.xml",
+      "locator": "section: History of mood and/or behavioral symptoms",
+      "firstSix": "Available download from https www.mdcalc.com/calc/1725/phq9-patient-health-questionnaire9 CSDD",
+      "sha256": "1a51a478b41fa374964555c499f3b7e9d218c0aabd3afdc6367a2a434283cb3d"
+    },
+    "question/mcq-a3cf84964cfc7f4f08f0426f/option/3@4e8d6e34738a725e69fad854170e2c30bbc1d262d7dd329625c7b4379b888b89": {
+      "source": "guidelines/PMC11772712-DETeCD-ADRD-clinical-assessment-instruments-2024-fulltext.xml",
+      "locator": "section: History of mood and/or behavioral symptoms",
+      "firstSix": "Each item rated 0 absent 1",
+      "sha256": "864846b97831dc24f55502bc7445ade24ad5297bcb2c2d779d10191aec57a918"
+    },
+    "question/mcq-a3cf84964cfc7f4f08f0426f/option/3@d5f6d576b6a16f0af35bdffbb3c0cdef5e4155022e2313c2cc9a74f5b45dbe66": {
+      "source": "guidelines/PMC11772712-DETeCD-ADRD-clinical-assessment-instruments-2024-fulltext.xml",
+      "locator": "section: History of mood and/or behavioral symptoms",
+      "firstSix": "Scores of 11 suggestion probable depression",
+      "sha256": "8910d5a4ffa55ed57dadeda66e36906360b0fb287ad49dbc555c93ae1cb7e66c"
+    },
+    "question/mcq-a3cf84964cfc7f4f08f0426f/trap@a41c0bcef37fb37010b637ff36cc7152506e4b78996838d9ec4d47f6a046b9cd": {
+      "source": "guidelines/PMC11772712-DETeCD-ADRD-clinical-assessment-instruments-2024-fulltext.xml",
+      "locator": "section: History of mood and/or behavioral symptoms",
+      "firstSix": "Each item rated 0 absent 1",
+      "sha256": "864846b97831dc24f55502bc7445ade24ad5297bcb2c2d779d10191aec57a918"
+    },
+    "question/mcq-a64c0e3f89d10e437b79fca0/opening@37e4717cc9fd02de827f0059325eff9546b7aa34fad690d21a0fd4ea1d492637": {
+      "source": "law/חוק הכשרות המשפטית והאפוטרופסות, תשכ_ב-1962.pdf",
+      "locator": "PDF p. 62",
+      "firstSix": "ולהסביר לו את כל אלה בשפה",
+      "sha256": "45a7fee9d4c20deca64c005b884406dffac27be3afdcbe4598e2f30bbff32520"
+    },
+    "question/mcq-a64c0e3f89d10e437b79fca0/opening@ad52166bef2d3bdda24b3590179e1c73594b29859d2b67518cc5d66803f12d29": {
+      "source": "law/takanot-11262.pdf",
+      "locator": "PDF p. 6",
+      "firstSix": "התומך רשאי להיות נוכח בכל הליך",
+      "sha256": "b1b2b032325b6ebd376d59d194a1d605cdcbaaf6f3dcf178dd16c0e1197a0143"
+    },
+    "question/mcq-a64c0e3f89d10e437b79fca0/option/0@41f776c931c2cd53e19c417a62ce3491beeb5f3f43ae8560e19ddd2ecaa5aa56": {
+      "source": "law/takanot-11262.pdf",
+      "locator": "PDF p. 6",
+      "firstSix": "התומך רשאי להיות נוכח בכל הליך",
+      "sha256": "b1b2b032325b6ebd376d59d194a1d605cdcbaaf6f3dcf178dd16c0e1197a0143"
+    },
+    "question/mcq-a64c0e3f89d10e437b79fca0/option/1@4e7038715a62a647b781756d8398316bc0a0de8503e283ccdc103779252e44f3": {
+      "source": "law/חוק הכשרות המשפטית והאפוטרופסות, תשכ_ב-1962.pdf",
+      "locator": "PDF p. 62",
+      "firstSix": "ולהסביר לו את כל אלה בשפה",
+      "sha256": "45a7fee9d4c20deca64c005b884406dffac27be3afdcbe4598e2f30bbff32520"
+    },
+    "question/mcq-a64c0e3f89d10e437b79fca0/option/2@456c309f75e88433aa1918d9f0d2574eb279d570de5a0d73df1775e3a69c5ae0": {
+      "source": "law/takanot-11262.pdf",
+      "locator": "PDF p. 8",
+      "firstSix": "קובץ התקנקו 26211 תונקתה ץבקובץ 2380",
+      "sha256": "f329e9b1f711bb2654997e01e83c6edf6ddc442a337d7cf9416298ad2e526f5b"
+    },
+    "question/mcq-a64c0e3f89d10e437b79fca0/option/3@587635d83e01e13a6f46e824d397bcffdfae9858acfdf662a34b415cd1eace6e": {
+      "source": "law/takanot-11262.pdf",
+      "locator": "PDF p. 6",
+      "firstSix": "תומך רשאי לבצע פעולה משפטית למימוש",
+      "sha256": "c1b11e0561ce9aa2d975d3fbbbf7db842384bfa6907f13ff5469b013f210bfe0"
+    },
+    "question/mcq-a64c0e3f89d10e437b79fca0/trap@4e41300f4f5d7a77845236ffbc67d5c18a23bb5cf6933bcc6cf84d0e612872e1": {
+      "source": "law/takanot-11262.pdf",
+      "locator": "PDF p. 8",
+      "firstSix": "קובץ התקנקו 26211 תונקתה ץבקובץ 2380",
+      "sha256": "f329e9b1f711bb2654997e01e83c6edf6ddc442a337d7cf9416298ad2e526f5b"
+    },
+    "question/mcq-a8403df7df9a19dbc977135a/opening@4a3232f4b31e79e95bdf6fff08d43a45023bf9e3561f9dc45a0c70d2e8a037b9": {
+      "source": "guidelines/PMC8477302-ADMET2-fulltext.html",
+      "locator": "section: Adverse Events and Safety Monitoring",
+      "firstSix": "Weight loss of 7 or more",
+      "sha256": "c50e82f688b933314bb04ef4c1bc7613db4f21c35d425a1e924392f0e248aeda"
+    },
+    "question/mcq-a8403df7df9a19dbc977135a/opening@816b83f19cf651d48493e7582e5a62e20287e07b05c860ea88029e3c0a1060f1": {
+      "source": "guidelines/PMC8477302-ADMET2-fulltext.html",
+      "locator": "section: Adverse Events and Safety Monitoring",
+      "firstSix": "Weight loss of 7 or more",
+      "sha256": "c50e82f688b933314bb04ef4c1bc7613db4f21c35d425a1e924392f0e248aeda"
+    },
+    "question/mcq-a8403df7df9a19dbc977135a/option/0@0d1286242ade4948a9889271c7faba7b561c381367d14e5400922155e7e3e855": {
+      "source": "guidelines/PMC8477302-ADMET2-fulltext.html",
+      "locator": "section: Adverse Events and Safety Monitoring",
+      "firstSix": "Weight loss of 7 or more",
+      "sha256": "c50e82f688b933314bb04ef4c1bc7613db4f21c35d425a1e924392f0e248aeda"
+    },
+    "question/mcq-a8403df7df9a19dbc977135a/option/0@dd3d818a070bd34dfc36b4e0ad7dabe841497f12da07a42dc26b6950538c95c5": {
+      "source": "guidelines/PMC8477302-ADMET2-fulltext.html",
+      "locator": "section: Adverse Events and Safety Monitoring",
+      "firstSix": "Weight loss of 7 or more",
+      "sha256": "c50e82f688b933314bb04ef4c1bc7613db4f21c35d425a1e924392f0e248aeda"
+    },
+    "question/mcq-a8403df7df9a19dbc977135a/option/1@a2987d93607053ddeb3e3c41ae3035d8857a39479a67175dfa0487a1990efe17": {
+      "source": "guidelines/PMC8477302-ADMET2-fulltext.html",
+      "locator": "section: Adverse Events and Safety Monitoring",
+      "firstSix": "Weight loss of 7 or more",
+      "sha256": "c50e82f688b933314bb04ef4c1bc7613db4f21c35d425a1e924392f0e248aeda"
+    },
+    "question/mcq-a8403df7df9a19dbc977135a/option/2@201ec22e85fcaa80e93010d1ae754db08cd0e9161779d796ae89a7d4ff7b4f64": {
+      "source": "guidelines/PMC8477302-ADMET2-fulltext.html",
+      "locator": "section: Adverse Events and Safety Monitoring",
+      "firstSix": "Weight loss of 7 or more",
+      "sha256": "c50e82f688b933314bb04ef4c1bc7613db4f21c35d425a1e924392f0e248aeda"
+    },
+    "question/mcq-a8403df7df9a19dbc977135a/option/3@9c65ec74f550259e81b4cf54d3314e6d1107ac423471c9f280e11aceff72e48a": {
+      "source": "guidelines/PMC8477302-ADMET2-fulltext.html",
+      "locator": "section: Adverse Events and Safety Monitoring",
+      "firstSix": "Weight loss of 7 or more",
+      "sha256": "c50e82f688b933314bb04ef4c1bc7613db4f21c35d425a1e924392f0e248aeda"
+    },
+    "question/mcq-a8403df7df9a19dbc977135a/trap@ef6655c677c229ae7b1260431beb1e1cc5a57ad07597f8452c9c21a4120f40a6": {
+      "source": "guidelines/PMC8477302-ADMET2-fulltext.html",
+      "locator": "section: Adverse Events and Safety Monitoring",
+      "firstSix": "Weight loss of 7 or more",
+      "sha256": "c50e82f688b933314bb04ef4c1bc7613db4f21c35d425a1e924392f0e248aeda"
     },
     "question/mcq-a9c3e847f44cb32aa1d412a6/opening@7b24972048e536b68892d80e93e2d2091d7c9f89ad81f4adceb5cec40dff1f2f": {
       "source": "guidelines/PMC3312024-McKhann-2011-NIA-AA-dementia-due-to-AD-criteria-fulltext.xml",
@@ -83599,6 +84372,72 @@
       "firstSix": "The amount of time the patient",
       "sha256": "cf1f08356c5cb6f34da49310be97baf9c372d3500a43d6f4e23e26ad9baf0955"
     },
+    "question/mcq-af65114b1a5bad5efb987a9d/opening@9948dfce447a131a319bce477c6e453fac573876b99ac95cc35bfed081626b5d": {
+      "source": "guidelines/MHRA-DSU-2011-citalopram-escitalopram-QT-prolongation.html",
+      "locator": "section: Use with drugs that increase escitalopram and citalopram levels",
+      "firstSix": "Patients who currently take doses higher",
+      "sha256": "e64092d1f8c522d228d5d27c76f9605d6994a8ee6c1611d9f91819bebc1570ad"
+    },
+    "question/mcq-af65114b1a5bad5efb987a9d/opening@a7cdfb98a89d9d2d416c63348ec780d52249dd096f1e39492b68ad944940c3ed": {
+      "source": "Hazzard 8e",
+      "locator": "p. 929",
+      "firstSix": "Sertraline 25 200 GI distress sexual",
+      "sha256": "cfe5cd9e970e996f5ae3ebbb14758f183a4b00aeec91f3332c5ca866a7da9f34"
+    },
+    "question/mcq-af65114b1a5bad5efb987a9d/option/0@397a236e75270152f616b4f25e775dcaaa0548d8638cf611e5e1dfe7d23992f5": {
+      "source": "guidelines/MHRA-DSU-2011-citalopram-escitalopram-QT-prolongation.html",
+      "locator": "section: Use with drugs that increase escitalopram and citalopram levels",
+      "firstSix": "Patients who currently take doses higher",
+      "sha256": "e64092d1f8c522d228d5d27c76f9605d6994a8ee6c1611d9f91819bebc1570ad"
+    },
+    "question/mcq-af65114b1a5bad5efb987a9d/option/0@f8dcbe87b8a94f97b848782fba4036fdad44cfa7cb9167c912335c4733a0661d": {
+      "source": "Hazzard 8e",
+      "locator": "p. 929",
+      "firstSix": "Citalopram 5 10 20 GI distress",
+      "sha256": "fa3c4d14077875efd8193698713c823b9a00048e9c98822e4759a40b617fb024"
+    },
+    "question/mcq-af65114b1a5bad5efb987a9d/option/1@aaa9d45343023b1f52da35a569e47069b095c40d6832b50a5930b611eca95aa5": {
+      "source": "guidelines/MHRA-DSU-2011-citalopram-escitalopram-QT-prolongation.html",
+      "locator": "section: Use with drugs that increase escitalopram and citalopram levels",
+      "firstSix": "Patients who currently take doses higher",
+      "sha256": "e64092d1f8c522d228d5d27c76f9605d6994a8ee6c1611d9f91819bebc1570ad"
+    },
+    "question/mcq-af65114b1a5bad5efb987a9d/option/1@fea7a8492ad6a72fcb733c5b495e2f42dd3ed9c66ba96301837de82d1a3242d5": {
+      "source": "Hazzard 8e",
+      "locator": "p. 929",
+      "firstSix": "Escitalopram 5 10 GI distress sexual",
+      "sha256": "7aa915b21af4b76162c83b41f69b69cba00c6eb49bd803e19720cbde4e2e027a"
+    },
+    "question/mcq-af65114b1a5bad5efb987a9d/option/2@986a482d238e40f382105b47275a2b1810a1cf15555eb95ad3647bf70c0a67a1": {
+      "source": "Hazzard 8e",
+      "locator": "p. 929",
+      "firstSix": "Sertraline 25 200 GI distress sexual",
+      "sha256": "cfe5cd9e970e996f5ae3ebbb14758f183a4b00aeec91f3332c5ca866a7da9f34"
+    },
+    "question/mcq-af65114b1a5bad5efb987a9d/option/2@a9e47ada481fd9473542b84937b78e8bcb2d72193505604522f8d216e63a520b": {
+      "source": "Hazzard 8e",
+      "locator": "p. 929",
+      "firstSix": "Paroxetine CR 10 12.5 40 50",
+      "sha256": "25453686afefeec2673f5f7dc7a5f84b94ab69728257c413df42f17990fe07fc"
+    },
+    "question/mcq-af65114b1a5bad5efb987a9d/option/3@b5cca9ce5ecca113dac56ecafae45152a0810bee313f2c01249a5522b5546380": {
+      "source": "Hazzard 8e",
+      "locator": "p. 922",
+      "firstSix": "TABLE 60-3 MEDICATIONS WITH ANTICHOLINERGIC ACTIVITY",
+      "sha256": "eaed2bc7483ca14daf663418a9709552191513a8ba28453241d1f976a185562e"
+    },
+    "question/mcq-af65114b1a5bad5efb987a9d/option/3@dbec012b67107976bbd602f512c68d3176c21ae0ecbd616457cdf52490ff84aa": {
+      "source": "Hazzard 8e",
+      "locator": "p. 929",
+      "firstSix": "Paroxetine CR 10 12.5 40 50",
+      "sha256": "25453686afefeec2673f5f7dc7a5f84b94ab69728257c413df42f17990fe07fc"
+    },
+    "question/mcq-af65114b1a5bad5efb987a9d/trap@673d2cec6035ea242548cbf59b002b2baa7b5eb69bacbb667c37311020326d57": {
+      "source": "guidelines/MHRA-DSU-2011-citalopram-escitalopram-QT-prolongation.html",
+      "locator": "section: Use with drugs that increase escitalopram and citalopram levels",
+      "firstSix": "Patients who currently take doses higher",
+      "sha256": "e64092d1f8c522d228d5d27c76f9605d6994a8ee6c1611d9f91819bebc1570ad"
+    },
     "question/mcq-b2c8bbe2c49a7ecb853a5fb3/opening@5ac669d3e521fcc3bc7108672d36d0b498f624ebc1c6b14690103963ddb86692": {
       "source": "Hazzard 8e",
       "locator": "p. 696",
@@ -83646,6 +84485,48 @@
       "locator": "section: WOUND BED PREPARATION",
       "firstSix": "Autolytic debridement is not recommended for",
       "sha256": "b566d4db0c8dfbae7935df9616cce0c3764fb35c22f566c6c9496dd22f169de6"
+    },
+    "question/mcq-b37cd44d5a9680a5e37464e5/opening@6304d855eee42af6258300fa2e1fe427aa54e595e6615c07b9ad9018d7bab577": {
+      "source": "guidelines/PMC13664287-NPI-caregiver-distress-fulltext.html",
+      "locator": "section: 2.2. Measures",
+      "firstSix": "For descriptive purposes ZBI total scores",
+      "sha256": "8840af4cc21542a83c0328257ed299043015c77ff73520bd211e91dc8837ef34"
+    },
+    "question/mcq-b37cd44d5a9680a5e37464e5/opening@eb45e1da4529927425c5618722c5dcdfd43a2738e14966c0b6d3850864a9460c": {
+      "source": "guidelines/PMC13664287-NPI-caregiver-distress-fulltext.html",
+      "locator": "section: 2.2. Measures",
+      "firstSix": "For descriptive purposes ZBI total scores",
+      "sha256": "8840af4cc21542a83c0328257ed299043015c77ff73520bd211e91dc8837ef34"
+    },
+    "question/mcq-b37cd44d5a9680a5e37464e5/option/0@a5fdc3ded39d6e0bfd8c2805bcafcd2581dcc33c39b6a07817952284a66ad66c": {
+      "source": "guidelines/PMC13664287-NPI-caregiver-distress-fulltext.html",
+      "locator": "section: 2.2. Measures",
+      "firstSix": "For descriptive purposes ZBI total scores",
+      "sha256": "8840af4cc21542a83c0328257ed299043015c77ff73520bd211e91dc8837ef34"
+    },
+    "question/mcq-b37cd44d5a9680a5e37464e5/option/1@b42ffe5f4b8ca7471e5d62646500a574cde6adeac40933211abb6fb5ee15287d": {
+      "source": "guidelines/PMC13664287-NPI-caregiver-distress-fulltext.html",
+      "locator": "section: 2.2. Measures",
+      "firstSix": "For descriptive purposes ZBI total scores",
+      "sha256": "8840af4cc21542a83c0328257ed299043015c77ff73520bd211e91dc8837ef34"
+    },
+    "question/mcq-b37cd44d5a9680a5e37464e5/option/2@a48c509329e6657d0c30a1e346ac39bd0562aa44f1f98e48817faacb7506989f": {
+      "source": "guidelines/PMC13664287-NPI-caregiver-distress-fulltext.html",
+      "locator": "section: 2.2. Measures",
+      "firstSix": "For descriptive purposes ZBI total scores",
+      "sha256": "8840af4cc21542a83c0328257ed299043015c77ff73520bd211e91dc8837ef34"
+    },
+    "question/mcq-b37cd44d5a9680a5e37464e5/option/3@52e848dbbb48e377c5be28be18c53d5b0c271503001e2faca839cdfe070fe7e1": {
+      "source": "guidelines/PMC13664287-NPI-caregiver-distress-fulltext.html",
+      "locator": "section: 2.2. Measures",
+      "firstSix": "NPI symptom count was defined as",
+      "sha256": "cb07b6ee962acc323c6445a17e74ec0e4a10b074e6bad01194b767a16f8dec20"
+    },
+    "question/mcq-b37cd44d5a9680a5e37464e5/trap@e7ad114f42af79c123f0030ff901ff98520118df2e64ae6201a92473895a26a9": {
+      "source": "guidelines/PMC13664287-NPI-caregiver-distress-fulltext.html",
+      "locator": "section: 2.2. Measures",
+      "firstSix": "For descriptive purposes ZBI total scores",
+      "sha256": "8840af4cc21542a83c0328257ed299043015c77ff73520bd211e91dc8837ef34"
     },
     "question/mcq-b56c5272ef1d1ca224d3f186/opening@62b94d5acf3926f1400d5b2b1d1b6e933cd9a24b02a91068904d1721c7fda03c": {
       "source": "Hazzard 8e",
@@ -83857,6 +84738,90 @@
       "firstSix": "Buproprion should be avoided in individuals",
       "sha256": "5471fe8c1a43ed81b2311236750562f2584784eb855fa10004053061ac48062c"
     },
+    "question/mcq-bb6e805087c5876543ba01e2/opening@278535373026de72ed4adb2b5024c1df0e389848e11cebbe05db94051bb14652": {
+      "source": "Hazzard 8e",
+      "locator": "p. 984",
+      "firstSix": "Patients with DLB should be tried",
+      "sha256": "b39b3443f31193044aac2a784aac64033afa637f3f729011082be2293cd9eccf"
+    },
+    "question/mcq-bb6e805087c5876543ba01e2/opening@e03d262a12d20953dc2613f2173743ed0d3b5b08032d22fd272aeca0457bcf8b": {
+      "source": "guidelines/NICE-NG97-2018-dementia-assessment-management-support.pdf",
+      "locator": "PDF p. 26",
+      "firstSix": "1.5.10 Offer donepezil or rivastigmine to",
+      "sha256": "a9a80cf5d4f4233d01fc4131db4c7536db59a67b828786966430e209c0dbb43e"
+    },
+    "question/mcq-bb6e805087c5876543ba01e2/option/0@ad49c681066d593c2be27e5aa30e2747638bd88b713e7dc624b43c80097e6509": {
+      "source": "guidelines/NICE-NG97-2018-dementia-assessment-management-support.pdf",
+      "locator": "PDF p. 26",
+      "firstSix": "1.5.11 Only consider galantamine for people",
+      "sha256": "d8c94e35a2692c9091ceded5a3cf938ca3d734d2b5bf6474291a234f7b991faa"
+    },
+    "question/mcq-bb6e805087c5876543ba01e2/option/1@5765bf087cede486709807a077c1c2733e88f19065dc56824b0766f9454bdab6": {
+      "source": "guidelines/NICE-NG97-2018-dementia-assessment-management-support.pdf",
+      "locator": "PDF p. 26",
+      "firstSix": "1.5.13 Consider memantine for people with",
+      "sha256": "91687c1e041bdc904cdb9436dad9b98803ba4a3e123de3dfcfe94d0c6a50f7dc"
+    },
+    "question/mcq-bb6e805087c5876543ba01e2/option/2@714a643850312e1d527eb6d4300828bc9da71452c0b70d2890cb449558a62505": {
+      "source": "guidelines/PMC5496518-McKeith-2017-DLB-fourth-consensus-fulltext.xml",
+      "locator": "section: Neuropsychiatric symptoms.",
+      "firstSix": "CHEIs may produce substantial reduction in",
+      "sha256": "a4e76a31cd7cc09a09dd4f2b3ad75a8326c530751eaca40a568b6b0eb5313492"
+    },
+    "question/mcq-bb6e805087c5876543ba01e2/option/3@71f4cfd780997a63b9fa0c01bf129c2959d9342beb6ca13f16b84668222615bc": {
+      "source": "guidelines/PMC5496518-McKeith-2017-DLB-fourth-consensus-fulltext.xml",
+      "locator": "section: Neuropsychiatric symptoms.",
+      "firstSix": "Newer drugs targeting the serotonergic system",
+      "sha256": "de8c7e82e3cbf53c92a4d92fc3b32d19058c677287c428aabaa5d6ac84171b4a"
+    },
+    "question/mcq-bb6e805087c5876543ba01e2/trap@f54fcbd503aa1cd7ce2b5e4bd2a6ec24ed4ec1d14a95e90254ba9016d822d3fe": {
+      "source": "guidelines/NICE-NG97-2018-dementia-assessment-management-support.pdf",
+      "locator": "PDF p. 26",
+      "firstSix": "1.5.11 Only consider galantamine for people",
+      "sha256": "d8c94e35a2692c9091ceded5a3cf938ca3d734d2b5bf6474291a234f7b991faa"
+    },
+    "question/mcq-bce087569d68f1d5a050d953/opening@1ec5f5a5fb9146f34430894113c4c365fe58bb81787ec91825fa2882285e5c88": {
+      "source": "guidelines/PMC11561062-PD-diagnostic-guideline-2024-fulltext.xml",
+      "locator": "section: Question 9: what is the predictive value of standardized polysomnography for detecting isolated REM sleep behavior disorder, as compared to the clinical follow-up for the diagnosis of PD?",
+      "firstSix": "RBD symptoms can be assessed via",
+      "sha256": "268af6fd77e9c9d630429d125c8c146279fe77721cb7234769df4aed5dc95686"
+    },
+    "question/mcq-bce087569d68f1d5a050d953/opening@b01db6209fb5b79bfc728c5104480f1611af2d88181ef01d7bdc9b1bab773996": {
+      "source": "guidelines/PMC11561062-PD-diagnostic-guideline-2024-fulltext.xml",
+      "locator": "section: Question 9: what is the predictive value of standardized polysomnography for detecting isolated REM sleep behavior disorder, as compared to the clinical follow-up for the diagnosis of PD?",
+      "firstSix": "The gold standard for diagnosis remains",
+      "sha256": "00e9e73b5f49d7e3a39ae7d3d4d8008d305bc515988ef247b11307d18f9a4627"
+    },
+    "question/mcq-bce087569d68f1d5a050d953/option/0@9913bd171147f7b1343a67ea025d966556e74c32f1296b20b58f1808e64169d4": {
+      "source": "guidelines/PMC11561062-PD-diagnostic-guideline-2024-fulltext.xml",
+      "locator": "section: Question 9: what is the predictive value of standardized polysomnography for detecting isolated REM sleep behavior disorder, as compared to the clinical follow-up for the diagnosis of PD?",
+      "firstSix": "The diagnosis of probable RBD should",
+      "sha256": "7edc93105f88e906f375120417a6e99d91056b7cd2ab2aa05faab7db82b6b649"
+    },
+    "question/mcq-bce087569d68f1d5a050d953/option/1@64521845c6fb126857e7a3efe8d85c91a695933981b2faab6fc8750872d26f4e": {
+      "source": "guidelines/PMC11157782-Parkinson-guideline-2024-fulltext.xml",
+      "locator": "section: Imaging diagnostics",
+      "firstSix": "Dopamine transporter SPECT DAT-SPECT can be",
+      "sha256": "047670c8a6e7e5b49b7ee80aebc317bb6c3adc1c4b4f8db00e5ce54f0824a68c"
+    },
+    "question/mcq-bce087569d68f1d5a050d953/option/2@cd18db4ad90ca7f1a05c80c3193acd1b49183bb2cb7c5c26db48b920c5c04eef": {
+      "source": "guidelines/PMC11561062-PD-diagnostic-guideline-2024-fulltext.xml",
+      "locator": "section: Question 9: what is the predictive value of standardized polysomnography for detecting isolated REM sleep behavior disorder, as compared to the clinical follow-up for the diagnosis of PD?",
+      "firstSix": "The gold standard for diagnosis remains",
+      "sha256": "00e9e73b5f49d7e3a39ae7d3d4d8008d305bc515988ef247b11307d18f9a4627"
+    },
+    "question/mcq-bce087569d68f1d5a050d953/option/3@98e9b801ea69008ab8de94ff6c3ec2e892abaf33aca094b1ad204a634b91e7a7": {
+      "source": "Hazzard 8e",
+      "locator": "p. 941",
+      "firstSix": "Impaired performance on olfactory identification testing",
+      "sha256": "9c3c4c586eae850443f061b919014f82f2baf88a57d2bf16c53df473f772ca66"
+    },
+    "question/mcq-bce087569d68f1d5a050d953/trap@704248f74f17cc6a3090a3467bccaeb73392297b64a500fd398cda0793623e0e": {
+      "source": "guidelines/PMC11561062-PD-diagnostic-guideline-2024-fulltext.xml",
+      "locator": "section: Question 9: what is the predictive value of standardized polysomnography for detecting isolated REM sleep behavior disorder, as compared to the clinical follow-up for the diagnosis of PD?",
+      "firstSix": "The diagnosis of probable RBD should",
+      "sha256": "7edc93105f88e906f375120417a6e99d91056b7cd2ab2aa05faab7db82b6b649"
+    },
     "question/mcq-bd175f8f5331733c4720b315/opening@410b890ad43a4f764202d9dceaa6c5d68478e9b855b4984510d9f253e74dc4f2": {
       "source": "guidelines/FDA-label-Collagenase-Santyl-ointment-DailyMed.pdf",
       "locator": "PDF p. 1",
@@ -83953,6 +84918,54 @@
       "firstSix": "LIT REV Guideline 3.9 Heel ulcers",
       "sha256": "98932e108a07a19531e5058019431bf3ec300adc2548cfb5c793353e88b18513"
     },
+    "question/mcq-c1177cc032062edbcaba35ad/opening@787746a03eba9dc3275210e534cfc06a5ec22dae1cfa5361c84190be8b8210f3": {
+      "source": "Hazzard 8e",
+      "locator": "p. 990",
+      "firstSix": "Patients with the VCP mutation develop",
+      "sha256": "f8a881bff28283ddc66ff43feff23976b59d2dd8182053341c53a67ba2e61569"
+    },
+    "question/mcq-c1177cc032062edbcaba35ad/option/0@d1779aa1c465eabb50f94b75879b7749ee322786bbe088d7ac9069d3a51c3232": {
+      "source": "Hazzard 8e",
+      "locator": "p. 991",
+      "firstSix": "Fasciculations and weakness are noted as",
+      "sha256": "b03802840330e5f2370d7480f1c046b59fa5a0b3ec9de9d2e6f7318085683144"
+    },
+    "question/mcq-c1177cc032062edbcaba35ad/option/0@e729fad2014a1b124afb3321ff348dd3c6408924f5cd906f00585230108e845e": {
+      "source": "Hazzard 8e",
+      "locator": "p. 990",
+      "firstSix": "In 2011 a mutation in the",
+      "sha256": "7be6f0faaf28b7c03b3cf7e1952ab74f5fdbe38451f7fa94b9ae8cf71c51fc06"
+    },
+    "question/mcq-c1177cc032062edbcaba35ad/option/1@f7457ed3a7a2a430dd340784767f08f065d4e2178fc061f6504048ec158db044": {
+      "source": "Hazzard 8e",
+      "locator": "p. 990",
+      "firstSix": "Patients with the VCP mutation develop",
+      "sha256": "f8a881bff28283ddc66ff43feff23976b59d2dd8182053341c53a67ba2e61569"
+    },
+    "question/mcq-c1177cc032062edbcaba35ad/option/2@1f9d919eb0872fbcb58c2f0515fd8414a4545f28684c9bbe6c63ba836bebf665": {
+      "source": "Hazzard 8e",
+      "locator": "p. 990",
+      "firstSix": "In 1998 it was discovered that",
+      "sha256": "e03eca2f4647ffc9f5423590fcbdb3de5ad89388aaa2a60603ecc023f9695ae9"
+    },
+    "question/mcq-c1177cc032062edbcaba35ad/option/3@cf7f3885bd0c6372cf3c22eb262b587281e50db70009e3775b4743f74efb42a3": {
+      "source": "Hazzard 8e",
+      "locator": "p. 990",
+      "firstSix": "Asymmetry is common sometimes with one",
+      "sha256": "7a1251869b8be1b2c2509f0d2edde15a0bbafd87bac78665a385760d58741431"
+    },
+    "question/mcq-c1177cc032062edbcaba35ad/option/3@f960c24371f6d2dc8091172112c2796fc1c5eea7f6f26b31d61934269f8adc1b": {
+      "source": "Hazzard 8e",
+      "locator": "p. 990",
+      "firstSix": "The phenotype is more variable than",
+      "sha256": "c94685f8db6fa23967b51f2063f03f0c23d7b0424472a02a13b7b96de03734f6"
+    },
+    "question/mcq-c1177cc032062edbcaba35ad/trap@217d179fe4285e24d0fd539a7c15fb53ebd3daae5aae23d18105dc10f578fe27": {
+      "source": "Hazzard 8e",
+      "locator": "p. 990",
+      "firstSix": "In 2011 a mutation in the",
+      "sha256": "7be6f0faaf28b7c03b3cf7e1952ab74f5fdbe38451f7fa94b9ae8cf71c51fc06"
+    },
     "question/mcq-c468d3ea8f9e110240f6aaf2/opening@7bf7363c1a6c4f0ec845a46f5a4b80885c18c9414c7ee408c9c483afbebd77ab": {
       "source": "Hazzard 8e",
       "locator": "p. 899",
@@ -84025,6 +85038,36 @@
       "firstSix": "The generation of Aβ from APP",
       "sha256": "53fa74207364f9286450917fb97f0d245af291e8327147ca514177f87ed79dd8"
     },
+    "question/mcq-c6c1e434afdb641736f42f77/opening@05220e073f2e4b52dfdf9c23c24b7cb60e9e97e301d82dc7fc06eec73aac75c8": {
+      "source": "guidelines/PMC5516529-Hoglinger-2017-MDS-PSP-criteria-with-tables.html",
+      "locator": "section: TABLE 4.",
+      "firstSix": "Postural instability P1 Repeated unprovoked falls",
+      "sha256": "825ed73d342b09cba56686540facd910f7388b046e49ad16413679554579e174"
+    },
+    "question/mcq-c6c1e434afdb641736f42f77/option/0@959303396ea29c421bed5e7ba2338b9668faa041d51ac946dc1873657eb4bfb5": {
+      "source": "guidelines/PMC5516529-Hoglinger-2017-MDS-PSP-criteria-with-tables.html",
+      "locator": "section: TABLE 4.",
+      "firstSix": "P2 Tendency to fall on the",
+      "sha256": "0779795b3765fa18362d59e0d48ad77a20936dd00c74be398bd30d9bf38b3e16"
+    },
+    "question/mcq-c6c1e434afdb641736f42f77/option/1@73f6c73649aadb751f646ed443e2b6129e18f6e97c9dd85396772f7140b5dd0f": {
+      "source": "guidelines/PMC5516529-Hoglinger-2017-MDS-PSP-criteria-with-tables.html",
+      "locator": "section: TABLE 4.",
+      "firstSix": "P3 More than two steps backward",
+      "sha256": "8b4ce93f7fd576eefefc5ddd7b498464f9c55c584559d25cb279d554f876737b"
+    },
+    "question/mcq-c6c1e434afdb641736f42f77/option/3@7916e72d54e38295ed240cb20250bbd0524ad215e6bdb230c2fedc40194ee7a2": {
+      "source": "guidelines/PMC5516529-Hoglinger-2017-MDS-PSP-criteria-with-tables.html",
+      "locator": "section: TABLE 4.",
+      "firstSix": "Postural instability P1 Repeated unprovoked falls",
+      "sha256": "825ed73d342b09cba56686540facd910f7388b046e49ad16413679554579e174"
+    },
+    "question/mcq-c6c1e434afdb641736f42f77/trap@c08f843518bdb77271135afab8e39cd10b42f6b158fae1f6d26d8eccabe73faa": {
+      "source": "guidelines/PMC5516529-Hoglinger-2017-MDS-PSP-criteria-with-tables.html",
+      "locator": "section: TABLE 4.",
+      "firstSix": "Postural instability P1 Repeated unprovoked falls",
+      "sha256": "825ed73d342b09cba56686540facd910f7388b046e49ad16413679554579e174"
+    },
     "question/mcq-c783fc21af0589c9f2673711/opening@0e15b5c02bb43d0f8d9bb57b476bf32ee58431126d9559e1dd9e0034f52533e1": {
       "source": "Hazzard 8e",
       "locator": "p. 897",
@@ -84090,6 +85133,48 @@
       "locator": "p. 897",
       "firstSix": "Younger-onset patients include individuals with familial",
       "sha256": "a9c7e048474f756866588196f6b7962065da1f3d5fc7785c5ec5e00eaf994ee8"
+    },
+    "question/mcq-cbe5a4a09d9470ced453b3c3/opening@480ef8671fbdac1fd078d6a34444c4001bf2ee5f3db0be7ff7000096dc993948": {
+      "source": "guidelines/PMC5496518-McKeith-2017-DLB-fourth-consensus-fulltext.xml",
+      "locator": "section: Indicative biomarkers.",
+      "firstSix": "Dementia without any core clinical features",
+      "sha256": "7da5f22aa06095ab3a7a1760c29c24b8bc070c2eaf623c8cbfbb0d7ddac9cd8a"
+    },
+    "question/mcq-cbe5a4a09d9470ced453b3c3/opening@b26f57637e86b5674368f61861433c75355224b911aaa516dedcc97305f91b71": {
+      "source": "guidelines/PMC5496518-McKeith-2017-DLB-fourth-consensus-fulltext.xml",
+      "locator": "section: Indicative biomarkers.",
+      "firstSix": "Probable DLB should not be diagnosed",
+      "sha256": "ce71cb74dbd6fcbb4d2bbbf2fc22c361c6b84aa38d3c017475e45a4ba221cf8f"
+    },
+    "question/mcq-cbe5a4a09d9470ced453b3c3/option/0@42689d83b97d3f4e6e5e883f96ce3b1093241b4bd677331fbf134f216e163e92": {
+      "source": "guidelines/PMC5496518-McKeith-2017-DLB-fourth-consensus-fulltext.xml",
+      "locator": "section: Indicative biomarkers.",
+      "firstSix": "Probable DLB should not be diagnosed",
+      "sha256": "ce71cb74dbd6fcbb4d2bbbf2fc22c361c6b84aa38d3c017475e45a4ba221cf8f"
+    },
+    "question/mcq-cbe5a4a09d9470ced453b3c3/option/1@68b18181831d6d27f5d23f04ce4d204941ec24c884c2e38e8ace7f3c5b47c376": {
+      "source": "guidelines/PMC5496518-McKeith-2017-DLB-fourth-consensus-fulltext.xml",
+      "locator": "section: Indicative biomarkers.",
+      "firstSix": "Dementia without any core clinical features",
+      "sha256": "7da5f22aa06095ab3a7a1760c29c24b8bc070c2eaf623c8cbfbb0d7ddac9cd8a"
+    },
+    "question/mcq-cbe5a4a09d9470ced453b3c3/option/2@a3909819418205ec1e23abac3cb6529f4a6498abe6e3bfafda527c9304670df6": {
+      "source": "Hazzard 8e",
+      "locator": "p. 939",
+      "firstSix": "PDD is clinically defined by the",
+      "sha256": "ae75711c50a26a8639f898f686177ed6d80aa85189f6056de80e53cd6d50d863"
+    },
+    "question/mcq-cbe5a4a09d9470ced453b3c3/option/3@647a5f27767c8c02523bf13ecfa3395c343842ef8e1a577147f2a4d16dfa98ae": {
+      "source": "Hazzard 8e",
+      "locator": "p. 942",
+      "firstSix": "A positive biomarker test including an",
+      "sha256": "ff596d1a02dd68c71d3ab3f4f7bb9671db52a3cc3cc17802e456388c98693144"
+    },
+    "question/mcq-cbe5a4a09d9470ced453b3c3/trap@fa4bfd804454a3bde34356387029da7df78a201e0f842356e8d2883ff4708d1b": {
+      "source": "guidelines/PMC5496518-McKeith-2017-DLB-fourth-consensus-fulltext.xml",
+      "locator": "section: Indicative biomarkers.",
+      "firstSix": "Probable DLB should not be diagnosed",
+      "sha256": "ce71cb74dbd6fcbb4d2bbbf2fc22c361c6b84aa38d3c017475e45a4ba221cf8f"
     },
     "question/mcq-cffe10956485d34b0b9134a4/opening@944ff79bfeced3f547b0f0470db58b6b24af5925b5d30a9ed57db32572d4e188": {
       "source": "exam-cited/Stroke rehab handbook 2020 - 7 Depression and community.pdf",
@@ -84253,6 +85338,78 @@
       "firstSix": "In the erect sitting position the",
       "sha256": "3444c2878e44aed71b0f34bfb4e60352d8c5c629676613bcb00cdf836afc0b84"
     },
+    "question/mcq-d1830362e9bdad5c32cb478e/key-note@60cc101ac02c5fb05c7dff8a022f0c7cdfada3289fb18753de1dd41cf0c20b9b": {
+      "source": "Hazzard 8e",
+      "locator": "p. 948",
+      "firstSix": "Cholinesterase inhibitors including donepezil and rivastigmine",
+      "sha256": "68a2f3aa71498d2b960a3da9ed100c0382868026d396263038e52d0d07e97c94"
+    },
+    "question/mcq-d1830362e9bdad5c32cb478e/key-note@7718b0675cbd622e17295554dd74b7ff25ce900e24883597c78e9ccb0110d08e": {
+      "source": "guidelines/PMC11157782-Parkinson-guideline-2024-fulltext.xml",
+      "locator": "section: Cognitive disorders",
+      "firstSix": "Pharmacological treatment with Rivastigmine Donepezil and",
+      "sha256": "aba374ede047b14d75cb6cb4bb78ca09973145327549d38b6062d124289c3580"
+    },
+    "question/mcq-d1830362e9bdad5c32cb478e/opening@23c4833cf2093421678a7c53b40783e97dc7459cdd3d473d50e60133d92c789c": {
+      "source": "guidelines/PMC11561078-PD-cognition-guideline-2024-fulltext.xml",
+      "locator": "section: Recommendations for the assessment of activities of daily living daily living activity impairment to support a diagnosis of Parkinson’s disease dementia",
+      "firstSix": "Significant ADL impairment associated with worsening",
+      "sha256": "5fbfdc840af7bf5cb4083803be70b10e655cc1e5f98f964b7e2c820630c9e84c"
+    },
+    "question/mcq-d1830362e9bdad5c32cb478e/opening@53b757f61582e695e5444c2eef02c51a06db95bf4aa703a8f50932045020ddc3": {
+      "source": "guidelines/PMC11157782-Parkinson-guideline-2024-fulltext.xml",
+      "locator": "section: Cognitive disorders",
+      "firstSix": "Cognitive disorders in PD patients were",
+      "sha256": "1e3776f0c5fea8b66fc747671f2575434e9e0495c13934e64f36e344afc010db"
+    },
+    "question/mcq-d1830362e9bdad5c32cb478e/option/0@104ad63aabea0d6294a338570f1cc0339158a2aa0c68f0f8c7161af0a4403e0c": {
+      "source": "guidelines/PMC11157782-Parkinson-guideline-2024-fulltext.xml",
+      "locator": "section: Cognitive disorders",
+      "firstSix": "Pharmacological treatment with Rivastigmine Donepezil and",
+      "sha256": "aba374ede047b14d75cb6cb4bb78ca09973145327549d38b6062d124289c3580"
+    },
+    "question/mcq-d1830362e9bdad5c32cb478e/option/0@65d313b8f6548f5a96d77839249fa7e4ff7aef5eeaa21195719e3c2273056c40": {
+      "source": "guidelines/PMC11157782-Parkinson-guideline-2024-fulltext.xml",
+      "locator": "section: Cognitive disorders",
+      "firstSix": "Rivastigmine should be used to treat",
+      "sha256": "e7e5e917ec438f24ce6890b631c12723f499185a201400eb49b997bcc814e374"
+    },
+    "question/mcq-d1830362e9bdad5c32cb478e/option/1@43b9ed0ac11712d649f2222c121fe2eee83303a96bb43b2ba3a37068e82d256d": {
+      "source": "guidelines/PMC11157782-Parkinson-guideline-2024-fulltext.xml",
+      "locator": "section: Cognitive disorders",
+      "firstSix": "Donepezil can be used for treating",
+      "sha256": "59d33ba169fc3a5aaab972be8f0ff20b42eb8e23828b41ad15e8b704679c6779"
+    },
+    "question/mcq-d1830362e9bdad5c32cb478e/option/1@99525e2e0911391b1dbcc997e50c5b8f8a23bc7860c17c4a5dbff7ca53f6fdff": {
+      "source": "guidelines/PMC11157782-Parkinson-guideline-2024-fulltext.xml",
+      "locator": "section: Cognitive disorders",
+      "firstSix": "Pharmacological treatment with Rivastigmine Donepezil and",
+      "sha256": "aba374ede047b14d75cb6cb4bb78ca09973145327549d38b6062d124289c3580"
+    },
+    "question/mcq-d1830362e9bdad5c32cb478e/option/2@95fcdf3d142c7721382da4a2bd85d5064d06bf97b30b50c42032e5b183f9f6a6": {
+      "source": "guidelines/PMC11561078-PD-cognition-guideline-2024-fulltext.xml",
+      "locator": "section: Pharmacological interventions to treat Parkinson’s disease mild cognitive impairment",
+      "firstSix": "It was found that psychomotor speed",
+      "sha256": "f5b1bc89d67cf2624c6c2474143cb6e9b4b9af1a6e05ca3afb421b3ca1f07c93"
+    },
+    "question/mcq-d1830362e9bdad5c32cb478e/option/3@180e5f1814e07d0258cb994de8114aa366a29f8d2f35c42fbee89f4b35db72f9": {
+      "source": "guidelines/PMC11561078-PD-cognition-guideline-2024-fulltext.xml",
+      "locator": "section: Cognitive training to treat Parkinson’s disease mild cognitive impairment",
+      "firstSix": "However training studies considering individual domains",
+      "sha256": "609535785c95e66d1e3d216deb90d724d38b0fdf608cc3ce33b94c307ac6ef4a"
+    },
+    "question/mcq-d1830362e9bdad5c32cb478e/option/3@9ba58d525fb252679de448dc8f81037dcf1f7dc899163180a99797a8157cabe2": {
+      "source": "guidelines/PMC11561078-PD-cognition-guideline-2024-fulltext.xml",
+      "locator": "section: Cognitive training to treat Parkinson’s disease mild cognitive impairment",
+      "firstSix": "However based on expert discussions the",
+      "sha256": "2fa318f81199d08518885f6e6889b12731f6c99f96a701031898a2bb9254d61f"
+    },
+    "question/mcq-d1830362e9bdad5c32cb478e/trap@00926405e621060a5fd390cb563d24e24950323271783a7c9fbcc53f820b971f": {
+      "source": "guidelines/PMC11561078-PD-cognition-guideline-2024-fulltext.xml",
+      "locator": "section: Recommendations for the assessment of activities of daily living daily living activity impairment to support a diagnosis of Parkinson’s disease dementia",
+      "firstSix": "Significant ADL impairment associated with worsening",
+      "sha256": "5fbfdc840af7bf5cb4083803be70b10e655cc1e5f98f964b7e2c820630c9e84c"
+    },
     "question/mcq-d1cec195d03328bf15f54677/key-note@3960cf370d93ec92cfcf7840295489fbbfe0c6fb45eb3218e476340731253df8": {
       "source": "Hazzard 8e",
       "locator": "p. 977",
@@ -84306,6 +85463,48 @@
       "locator": "section: Table 2.",
       "firstSix": "Quality of evidence Very low Strength",
       "sha256": "e7344becf66a6b2b53a96cd942298c5288af2cdbce2e5c4c452236a1e16a1a48"
+    },
+    "question/mcq-d231028640e60e85e399886e/opening@c174d4f9ed25131a80e7a74b98637a9d62e68d87d365ff8c9d6b1168d0488dc1": {
+      "source": "Hazzard 8e",
+      "locator": "p. 987",
+      "firstSix": "Clinical genetic and imaging studies have",
+      "sha256": "8e1802bf94e043deb6f650beea40cb0015be16ccc727ca209a0f0725fb5edabf"
+    },
+    "question/mcq-d231028640e60e85e399886e/opening@d9a682eebf0f281ec255688aba03fb192333d866c2dfb2ce409945025685a09d": {
+      "source": "guidelines/PMC3059138-Gorno-Tempini-2011-PPA-classification-criteria-fulltext.html",
+      "locator": "section: Logopenic variant PPA (also known as logopenic progressive aphasia or as logopenic PPA).",
+      "firstSix": "Word retrieval in spontaneous speech and",
+      "sha256": "d94ddca0ec71222b359943dc728e06e3a28b062012b996d0985a8d57c6431dcf"
+    },
+    "question/mcq-d231028640e60e85e399886e/option/0@d76e5b909374c23d5f2f93ce7e91be8c4090a0b1a25fc20355d249c4d234e984": {
+      "source": "guidelines/PMC3059138-Gorno-Tempini-2011-PPA-classification-criteria-fulltext.html",
+      "locator": "section: Nonfluent/agrammatic variant PPA (also known as progressive nonfluent aphasia and as PPA-agrammatic).",
+      "firstSix": "Imaging abnormalities in the left posterior",
+      "sha256": "76ea27a74b541e93547b7f9020d1cac5444beca9aced02bea499a5c0bac80f12"
+    },
+    "question/mcq-d231028640e60e85e399886e/option/1@c7896cf460be34b448456f5e9b7559428e675cdd74786ec6c6936ff39bec6fc6": {
+      "source": "guidelines/PMC3059138-Gorno-Tempini-2011-PPA-classification-criteria-fulltext.html",
+      "locator": "section: Semantic variant PPA (also known as semantic dementia, or as PPA-semantic).",
+      "firstSix": "In the current guidelines anomia and",
+      "sha256": "b7a2e04f9487ad15d19392101bb4e3ce52c540198be8b9878a574483ca955544"
+    },
+    "question/mcq-d231028640e60e85e399886e/option/2@14667b489a3401ee971b8ec7a0de08a39c7975cf742d53be3de470f872152415": {
+      "source": "Hazzard 8e",
+      "locator": "p. 987",
+      "firstSix": "Clinical genetic and imaging studies have",
+      "sha256": "8e1802bf94e043deb6f650beea40cb0015be16ccc727ca209a0f0725fb5edabf"
+    },
+    "question/mcq-d231028640e60e85e399886e/option/3@b6801a3c39cd5565a0c4d4d8da8d7fe5edefee9b3009667103546f3ae6d9bb9f": {
+      "source": "guidelines/PMC3059138-Gorno-Tempini-2011-PPA-classification-criteria-fulltext.html",
+      "locator": "section: Logopenic variant PPA (also known as logopenic progressive aphasia or as logopenic PPA).",
+      "firstSix": "This same mechanism can cause impairment",
+      "sha256": "1915f93a54ddb32297501669a273070f28c89d85a2a8252d1dd7bda744049da8"
+    },
+    "question/mcq-d231028640e60e85e399886e/trap@e8cd9df8528ac67d473111fe1673b8d07f8959cfd009e9170b476edcc22deb91": {
+      "source": "guidelines/PMC3059138-Gorno-Tempini-2011-PPA-classification-criteria-fulltext.html",
+      "locator": "section: Nonfluent/agrammatic variant PPA (also known as progressive nonfluent aphasia and as PPA-agrammatic).",
+      "firstSix": "Imaging abnormalities in the left posterior",
+      "sha256": "76ea27a74b541e93547b7f9020d1cac5444beca9aced02bea499a5c0bac80f12"
     },
     "question/mcq-d82e28869794045b5f18c177/opening@d10ba624a616ea2fcafcdf5b6bd0f3ec4c7819c2c5219540b0561d59a7cc7b3c": {
       "source": "Hazzard 8e",
@@ -84613,6 +85812,54 @@
       "firstSix": "Total PAF calculation We incorporated the",
       "sha256": "b95da215d8a935999bec0b8f87e436b43c5d4b1f74baf257da41d1bf53f0dfd4"
     },
+    "question/mcq-dec78682e7000b9d0b50bb85/opening@99d98a1a7ed7e84a1983ea6d7ab3e67196924942f84e6bb132d8375da0ed73ac": {
+      "source": "guidelines/FDA-label-Celexa-citalopram-Allergan-2023-openFDA.json",
+      "locator": "section: warnings_and_cautions",
+      "firstSix": "Discontinue CELEXA in patients who are",
+      "sha256": "535f3b1460a159a2b5a95d627b79931b78c6ebdb4a9069731b9420bf8860dae7"
+    },
+    "question/mcq-dec78682e7000b9d0b50bb85/option/0@99d4252dc08c2df98739f92f454fee2ee86e3a2904a3f3cbb030bf796fe47c8c": {
+      "source": "guidelines/FDA-label-Celexa-citalopram-Allergan-2023-openFDA.json",
+      "locator": "section: warnings_and_cautions",
+      "firstSix": "The maximum dose should also be",
+      "sha256": "ec04e46a537a99285e468fdc6aab521402ff19814b3dc1f4618f5d605bd61e68"
+    },
+    "question/mcq-dec78682e7000b9d0b50bb85/option/0@bdd8e9d6b0f4cc9bdb978ebaf9185ee92580ddf32b4c5af7376cbc304bad718d": {
+      "source": "guidelines/FDA-label-Celexa-citalopram-Allergan-2023-openFDA.json",
+      "locator": "section: warnings_and_cautions",
+      "firstSix": "Discontinue CELEXA in patients who are",
+      "sha256": "535f3b1460a159a2b5a95d627b79931b78c6ebdb4a9069731b9420bf8860dae7"
+    },
+    "question/mcq-dec78682e7000b9d0b50bb85/option/1@8688b68236169d71c50982211dd13aad9fdb9209de9e32ec8bb3d8077017aba4": {
+      "source": "guidelines/FDA-label-Celexa-citalopram-Allergan-2023-openFDA.json",
+      "locator": "section: warnings_and_cautions",
+      "firstSix": "Discontinue CELEXA in patients who are",
+      "sha256": "535f3b1460a159a2b5a95d627b79931b78c6ebdb4a9069731b9420bf8860dae7"
+    },
+    "question/mcq-dec78682e7000b9d0b50bb85/option/2@a5e8eb3dd47709c89fd4ab4f27677accff138509778a5cc24b06297ad0e49274": {
+      "source": "Hazzard 8e",
+      "locator": "p. 928",
+      "firstSix": "bAll antipsychotics have a black-box warning",
+      "sha256": "1c4a01e95cb68cd124b86e461afa576990ea03d26c58a994ed546916f52abb87"
+    },
+    "question/mcq-dec78682e7000b9d0b50bb85/option/2@f623411209bcfd520c5b4c0c72e573f34706df7ad9ccecd6e6037f7b106b65de": {
+      "source": "guidelines/FDA-label-Celexa-citalopram-Allergan-2023-openFDA.json",
+      "locator": "section: warnings_and_cautions",
+      "firstSix": "CELEXA should also be avoided in",
+      "sha256": "6b359d6705bec05b93207b0b49d46d7735c76ac608e041360e1ed1a5816fe527"
+    },
+    "question/mcq-dec78682e7000b9d0b50bb85/option/3@d953d33c027cb3a2d5df6a094370fc497067401fcf2f0ef1c81883d899a406a4": {
+      "source": "guidelines/FDA-label-Celexa-citalopram-Allergan-2023-openFDA.json",
+      "locator": "section: warnings_and_cautions",
+      "firstSix": "Discontinue CELEXA in patients who are",
+      "sha256": "535f3b1460a159a2b5a95d627b79931b78c6ebdb4a9069731b9420bf8860dae7"
+    },
+    "question/mcq-dec78682e7000b9d0b50bb85/trap@eccea5f1f7257a8dba3c92b0cd765cbde2a2471591e4f3abf3d7dedb9fdc301d": {
+      "source": "guidelines/FDA-label-Celexa-citalopram-Allergan-2023-openFDA.json",
+      "locator": "section: warnings_and_cautions",
+      "firstSix": "Discontinue CELEXA in patients who are",
+      "sha256": "535f3b1460a159a2b5a95d627b79931b78c6ebdb4a9069731b9420bf8860dae7"
+    },
     "question/mcq-dede90e54c1a02114e8bb1a8/opening@d23536891c3f2fa7634608cd87b1ef5ad08815ed5c74efa16d66264e7c09634e": {
       "source": "Hazzard 8e",
       "locator": "p. 1059",
@@ -84648,6 +85895,48 @@
       "locator": "p. 1059",
       "firstSix": "Form BPI-SF 15 questions that assess",
       "sha256": "dd2e15d691de3e8730c5916c1ff2aad0a7ebddc995e846f9003a3bb441e10e02"
+    },
+    "question/mcq-def61e8caade30d13b59cd2e/opening@56db19b04e9afaeae1855076b457acdcac77c29d2c2151698ac791043b4b499e": {
+      "source": "Hazzard 8e",
+      "locator": "p. 991",
+      "firstSix": "Selective serotonin reuptake inhibitor SSRI medications",
+      "sha256": "16e0b36878406dff2e7b485b9a4bfd6f2d1d689c0c60746146f3df68d62d12bc"
+    },
+    "question/mcq-def61e8caade30d13b59cd2e/opening@671ce080478b0545c8a03fbde185cfc7ee0f898500dbe642de305330cfa31066": {
+      "source": "Hazzard 8e",
+      "locator": "p. 987",
+      "firstSix": "In addition to changes in personality",
+      "sha256": "c004d3130d2d583c6d89a583928dfa64832afa43723622dc0c39b00555b037e4"
+    },
+    "question/mcq-def61e8caade30d13b59cd2e/option/0@d7a79dbce1b9885cb51e0f0728b0db41ae33896529ad3684ec6205e7b5c978b3": {
+      "source": "Hazzard 8e",
+      "locator": "p. 991",
+      "firstSix": "Selective serotonin reuptake inhibitor SSRI medications",
+      "sha256": "16e0b36878406dff2e7b485b9a4bfd6f2d1d689c0c60746146f3df68d62d12bc"
+    },
+    "question/mcq-def61e8caade30d13b59cd2e/option/1@0ab722bef040d195465e5d0327f13a94cdd0a730e257cef1305119534ed06f2c": {
+      "source": "Hazzard 8e",
+      "locator": "p. 991",
+      "firstSix": "If delusions are problematic atypical neuroleptics",
+      "sha256": "b2768905183c4ed76d6ce42d0cd5e05c28a7fcdcde7e6f1cbdbb26ac371d3743"
+    },
+    "question/mcq-def61e8caade30d13b59cd2e/option/2@38c202e5efb28dbcf4174db956f206f380deb0cd5c50e3d8b7a7fc67246db64f": {
+      "source": "Hazzard 8e",
+      "locator": "p. 991",
+      "firstSix": "There is no theoretical basis for",
+      "sha256": "109843be3d7af1d097027b1667c3c7c06a29ed503ca78edbf488938b49424d87"
+    },
+    "question/mcq-def61e8caade30d13b59cd2e/option/3@003fcf1f15f349a68d8620de1ef657a263a15e681189f77c9671114203bb7618": {
+      "source": "guidelines/NICE-NG97-2018-dementia-assessment-management-support.pdf",
+      "locator": "PDF p. 26",
+      "firstSix": "1.5.15 Do not offer AChE inhibitors",
+      "sha256": "f076cdef999426ed004738d39a1c0bd85a1d21f7a421d855affa7f03800a1161"
+    },
+    "question/mcq-def61e8caade30d13b59cd2e/trap@67b377635661dbfb037d2b56619cfb9bcc95756c5c056b6248ab512e2ff6bbf1": {
+      "source": "Hazzard 8e",
+      "locator": "p. 991",
+      "firstSix": "If delusions are problematic atypical neuroleptics",
+      "sha256": "b2768905183c4ed76d6ce42d0cd5e05c28a7fcdcde7e6f1cbdbb26ac371d3743"
     },
     "question/mcq-df5b7b8f0514651c670b3fdc/opening@1ae3563d65a2b4e57f4200d54b106bb56a033bf43ab52af6f5141c8321161ad9": {
       "source": "Hazzard 8e",
@@ -84864,6 +86153,24 @@
       "locator": "PDF p. 15",
       "firstSix": "242 Essential criteria Effective serum osmolality",
       "sha256": "94881d8ac0f09a57bb7dbb5b3044981aef90d9bbbfd3d78d4e6434d90b719520"
+    },
+    "question/mcq-e996e9c780915e57fd5153f7/option/0@14a3ec970f2990d6418765c6064b521bb4c7bc609ab7a323392fdf4eec5cdcd8": {
+      "source": "guidelines/PMC5516529-Hoglinger-2017-MDS-PSP-criteria-with-tables.html",
+      "locator": "section: TABLE 4.",
+      "firstSix": "C2 Frontal cognitive/behavioral presentation Defined as",
+      "sha256": "4dea55a1ec8a0be0e8f4e732e07f668c42931cf4f4926b3bfa84115687caf53f"
+    },
+    "question/mcq-e996e9c780915e57fd5153f7/option/1@f273a9089ab8e250eaa12baae8b52d79caf2a1cca3fea4e95a712d9b0c583672": {
+      "source": "guidelines/PMC5516529-Hoglinger-2017-MDS-PSP-criteria-with-tables.html",
+      "locator": "section: TABLE 4.",
+      "firstSix": "Reduced phonemic verbal fluency E.g D",
+      "sha256": "f9dea25865e957100ea8c42cb754de8eb79549353020b4e2372f677c14aa98b9"
+    },
+    "question/mcq-e996e9c780915e57fd5153f7/option/2@7267f45867ca26ecdbc83d8cb58ace25ff8b5baf98cf92a5080e89c108596fad": {
+      "source": "guidelines/PMC5516529-Hoglinger-2017-MDS-PSP-criteria-with-tables.html",
+      "locator": "section: TABLE 4.",
+      "firstSix": "Dysexecutive syndrome E.g reverse digit span",
+      "sha256": "549063c17f546eb1ccad50d7530a5b029a6e28cd9e8c1df2a81fd6165fa17553"
     },
     "question/mcq-e99c86220a4824ffde49858e/opening@7a5f5bb3f71c9f330f02171460cda688b799d4ebbade8ea87eee38b1bb0b74d4": {
       "source": "guidelines/NPIAP-EPUAP-PPPIA-Quick-Reference-Guide-4th-ed-Sept-2026.pdf",
@@ -85099,6 +86406,102 @@
       "firstSix": "It does not include subjective cognitive",
       "sha256": "d8f0890b344caadf2f6c5f9fb5a35e076b3a4a94ef05b0bb95aeb65e17370f0a"
     },
+    "question/mcq-f112528238099ce7ce5e3a44/opening@0d5735f7a5a5a592188378e1edd3e69bb4c9fbfdf08881a2da3024b557236f15": {
+      "source": "Hazzard 8e",
+      "locator": "p. 940",
+      "firstSix": "It cannot however differentiate between PD",
+      "sha256": "c2dea1d7a1493be1b188b69ca8b2f1a4ec42bf701507ff7b37dc0870455b366a"
+    },
+    "question/mcq-f112528238099ce7ce5e3a44/opening@bb4753aa8493a7c5996e8ff52ce5502df164e9cd892370ca399142aeac763c6c": {
+      "source": "guidelines/eScholarship-1zd719dv-Postuma-2015-MDS-PD-clinical-diagnostic-criteria-fulltext.pdf",
+      "locator": "PDF p. 6",
+      "firstSix": "Downward vertical supranuclear gaze palsy or",
+      "sha256": "b31f9a33b9222a9eefee82c9481ae346a52eac8d88296f3d87d6eb5f3216e3f0"
+    },
+    "question/mcq-f112528238099ce7ce5e3a44/option/0@33c0935f89cf2305ce0a798e9eeff4f64e18e53a865f6e0edd77e311f6e7fb56": {
+      "source": "guidelines/eScholarship-1zd719dv-Postuma-2015-MDS-PD-clinical-diagnostic-criteria-fulltext.pdf",
+      "locator": "PDF p. 6",
+      "firstSix": "Downward vertical supranuclear gaze palsy or",
+      "sha256": "b31f9a33b9222a9eefee82c9481ae346a52eac8d88296f3d87d6eb5f3216e3f0"
+    },
+    "question/mcq-f112528238099ce7ce5e3a44/option/1@66f031c718bace8d1b00b86ce48fa208f4589b1177c4dd7f593b57f7de5ea47c": {
+      "source": "Hazzard 8e",
+      "locator": "p. 940",
+      "firstSix": "It cannot however differentiate between PD",
+      "sha256": "c2dea1d7a1493be1b188b69ca8b2f1a4ec42bf701507ff7b37dc0870455b366a"
+    },
+    "question/mcq-f112528238099ce7ce5e3a44/option/2@eaa316809f5bdb172028f16bf31e7cbc3eed2a61c11a4f5c89054adf7cec7b12": {
+      "source": "Hazzard 8e",
+      "locator": "p. 938",
+      "firstSix": "In contrast normal aging is associated",
+      "sha256": "858b0a0527ab0a7d6972f6d700a1ebdd1e89bb5d0cb6f4670010f21fcc199bc3"
+    },
+    "question/mcq-f112528238099ce7ce5e3a44/option/3@1f44d120d3f56e1467176148600fea3b884f06edf7213db6c331de268d91760f": {
+      "source": "guidelines/eScholarship-1zd719dv-Postuma-2015-MDS-PD-clinical-diagnostic-criteria-fulltext.pdf",
+      "locator": "PDF p. 6",
+      "firstSix": "Downward vertical supranuclear gaze palsy or",
+      "sha256": "b31f9a33b9222a9eefee82c9481ae346a52eac8d88296f3d87d6eb5f3216e3f0"
+    },
+    "question/mcq-f112528238099ce7ce5e3a44/option/3@87946773bab5c39c9c522193cb7b32fcba3e7f76febb227a49a596732e61a9b4": {
+      "source": "guidelines/eScholarship-1zd719dv-Postuma-2015-MDS-PD-clinical-diagnostic-criteria-fulltext.pdf",
+      "locator": "PDF p. 6",
+      "firstSix": "Presence of red flags counterbalanced by",
+      "sha256": "732449ba4ddd2ae9fed928de55370694244db65349f436b49adee2b1b478e288"
+    },
+    "question/mcq-f112528238099ce7ce5e3a44/trap@08ec26acc5f89ab6b85a93f133cb0f51a6ee74f070805f7ab5a5ac483c267cfc": {
+      "source": "guidelines/eScholarship-1zd719dv-Postuma-2015-MDS-PD-clinical-diagnostic-criteria-fulltext.pdf",
+      "locator": "PDF p. 6",
+      "firstSix": "Downward vertical supranuclear gaze palsy or",
+      "sha256": "b31f9a33b9222a9eefee82c9481ae346a52eac8d88296f3d87d6eb5f3216e3f0"
+    },
+    "question/mcq-f112528238099ce7ce5e3a44/trap@09c8b77c45937e09e54dc1e1634e7a441a24baa740180094b361e7112b8cda89": {
+      "source": "guidelines/eScholarship-1zd719dv-Postuma-2015-MDS-PD-clinical-diagnostic-criteria-fulltext.pdf",
+      "locator": "PDF p. 6",
+      "firstSix": "Presence of red flags counterbalanced by",
+      "sha256": "732449ba4ddd2ae9fed928de55370694244db65349f436b49adee2b1b478e288"
+    },
+    "question/mcq-f1cc13450fbfa60b3cef2c3c/opening@164b59787090dabe3368d293108e426fca83e5c50b9e819cb8c535bf6ef49ebc": {
+      "source": "Hazzard 8e",
+      "locator": "p. 986",
+      "firstSix": "Occurrence of symptoms suggestive of MSA",
+      "sha256": "b75d5d9790bafe781023443948bac6a1e38c1afad7a6e3dc5888a16a50981370"
+    },
+    "question/mcq-f1cc13450fbfa60b3cef2c3c/opening@4b5cf04859eafb2ab28b76d2b058603b1e701c205ca5ea7df45c91048f3d6858": {
+      "source": "guidelines/PMC9321158-Wenning-2022-MDS-MSA-diagnostic-criteria-fulltext.xml",
+      "locator": "section: Brain MRI Markers",
+      "firstSix": "47 The hot cross bun sign",
+      "sha256": "8efd050b57d45c8abe87b22650860482bf45512bba1542a3c069a9a3153a2fc0"
+    },
+    "question/mcq-f1cc13450fbfa60b3cef2c3c/option/0@a670372f6e0911343115e8bbdefbde3674818ccde96dedda03bd92aee20ddb6e": {
+      "source": "guidelines/PMC9321158-Wenning-2022-MDS-MSA-diagnostic-criteria-fulltext.xml",
+      "locator": "section: Exclusion Features for Clinically Established and Clinically Probable MSA Diagnosis",
+      "firstSix": "Alternative conditions known to produce autonomic",
+      "sha256": "89ac2d47eb979a8fff14b857becffa975016c5c9a97d9501a76edfcc6d9a0dcb"
+    },
+    "question/mcq-f1cc13450fbfa60b3cef2c3c/option/1@017a9d5f22105f634cfff4ee3e060157bb33401cad7a1ad6a9391e77f0c39687": {
+      "source": "Hazzard 8e",
+      "locator": "p. 986",
+      "firstSix": "Electromyography EMG abnormalities at the anal",
+      "sha256": "15839ea57bf5af8fefbf310448ca3287d79eeed5c30d7740866b08c17957c0f3"
+    },
+    "question/mcq-f1cc13450fbfa60b3cef2c3c/option/2@6ecfaad5fda4681c8e70cb72d45c15b7e48cf0cc17028270b384e637ef580922": {
+      "source": "guidelines/PMC9321158-Wenning-2022-MDS-MSA-diagnostic-criteria-fulltext.xml",
+      "locator": "section: Exclusion Features for Clinically Established and Clinically Probable MSA Diagnosis",
+      "firstSix": "Genetic screening for the common spinocerebellar",
+      "sha256": "6830b3bb4c0f8984abadcbae82ba6346c958ab08e67701f102f822ce6f9a54c3"
+    },
+    "question/mcq-f1cc13450fbfa60b3cef2c3c/option/3@3d1158bbe31cb4e8419a7224e6df4f0fbeb535c726c5b85841a01492906b9255": {
+      "source": "guidelines/PMC9321158-Wenning-2022-MDS-MSA-diagnostic-criteria-fulltext.xml",
+      "locator": "section: Brain MRI Markers",
+      "firstSix": "For the diagnosis of clinically established",
+      "sha256": "e941eb6020463dbe08132806e4af88d435e09234f2b179dad014827b7d361e6c"
+    },
+    "question/mcq-f1cc13450fbfa60b3cef2c3c/trap@f795bd3bf8d63500c61bf824db81e4b2698af4b7794147f59390816f32e94b20": {
+      "source": "guidelines/PMC9321158-Wenning-2022-MDS-MSA-diagnostic-criteria-fulltext.xml",
+      "locator": "section: Brain MRI Markers",
+      "firstSix": "47 The hot cross bun sign",
+      "sha256": "8efd050b57d45c8abe87b22650860482bf45512bba1542a3c069a9a3153a2fc0"
+    },
     "question/mcq-f2dca2721395c791023099bd/opening@01882afe656ad2bc160e81776ecd522d3e82b3e304152ea5e9ad77834867ef48": {
       "source": "Hazzard 8e",
       "locator": "p. 926",
@@ -85284,6 +86687,48 @@
       "locator": "p. 916",
       "firstSix": "Once patients can no longer identify",
       "sha256": "dfe06ad69608e38402d996ee0c030173e5b27b56f5a340afbfcc4d93669ed284"
+    },
+    "question/mcq-f8e0859aaeffa8d21512a809/opening@98dd15925dc6d001741d4ccb036b543db03cc46a2495c274f74df0d051ce2052": {
+      "source": "guidelines/PMC3170532-Rascovsky-2011-bvFTD-international-consensus-criteria-fulltext.html",
+      "locator": "section: III. Probable bvFTD",
+      "firstSix": "Individuals with a phenocopy syndrome may",
+      "sha256": "1b246c86c6b3db927e48b837d7af938d7d9eb6864273e9a7361bb2d501b074a8"
+    },
+    "question/mcq-f8e0859aaeffa8d21512a809/option/0@ba268912f09283648989bbebe92df409c52cd8e0af902f2eef3efaa811c1f647": {
+      "source": "guidelines/PMC3170532-Rascovsky-2011-bvFTD-international-consensus-criteria-fulltext.html",
+      "locator": "section: III. Probable bvFTD",
+      "firstSix": "Individuals with a phenocopy syndrome may",
+      "sha256": "1b246c86c6b3db927e48b837d7af938d7d9eb6864273e9a7361bb2d501b074a8"
+    },
+    "question/mcq-f8e0859aaeffa8d21512a809/option/1@5079b51fa6eb6ad8db315571eb11c82b301003a110cb952787ec665a96349d47": {
+      "source": "guidelines/PMC3170532-Rascovsky-2011-bvFTD-international-consensus-criteria-fulltext.html",
+      "locator": "section: Table 3.",
+      "firstSix": "International consensus criteria for behavioural variant",
+      "sha256": "cb8db4379ff0283afc6382d3cd716ec468bd723254eb9487fe8af3200380e26f"
+    },
+    "question/mcq-f8e0859aaeffa8d21512a809/option/1@55bfb14e22a7eb8ae30510e537f404c1c301e2dd2eee02dd7bb8cb6287b06152": {
+      "source": "guidelines/PMC3170532-Rascovsky-2011-bvFTD-international-consensus-criteria-fulltext.html",
+      "locator": "section: Table 3.",
+      "firstSix": "Possible bvFTD Three of the following",
+      "sha256": "65e6ffb98667c5d2ada6b2db8820c4f1549464ff02278fe69f2fb0614523c86e"
+    },
+    "question/mcq-f8e0859aaeffa8d21512a809/option/2@6267fa819a1ce32bf2723e2f4eed08b32f88f19b7bcf32f4851a3fef0cd7c342": {
+      "source": "guidelines/PMC3170532-Rascovsky-2011-bvFTD-international-consensus-criteria-fulltext.html",
+      "locator": "section: Table 3.",
+      "firstSix": "A Meets criteria for possible bvFTD",
+      "sha256": "7fd9dfdcb5f5bdcbb080c9594fa61d138ab259ad084a39c83dc7910a9869ff38"
+    },
+    "question/mcq-f8e0859aaeffa8d21512a809/option/3@9a15ab4646933ec23bf02708bd7ad2d28a7a8fed34a9079566c9e30e9f54d3b8": {
+      "source": "Hazzard 8e",
+      "locator": "p. 896",
+      "firstSix": "There is evidence of lower performance",
+      "sha256": "0be9c9a37bdda4f8b571ec4287b29c64865e92108a553e01b4427759ed0e866a"
+    },
+    "question/mcq-f8e0859aaeffa8d21512a809/trap@cc44408c0dd4a7fdd3d3450e8c687b77f73f320d69d315ffc28a40703eb68fba": {
+      "source": "guidelines/PMC3170532-Rascovsky-2011-bvFTD-international-consensus-criteria-fulltext.html",
+      "locator": "section: Table 3.",
+      "firstSix": "International consensus criteria for behavioural variant",
+      "sha256": "cb8db4379ff0283afc6382d3cd716ec468bd723254eb9487fe8af3200380e26f"
     },
     "question/mcq-fa1b58b12edfc7b28c073a16/opening@9d10cf0b6e460ad9d40c5e89a00566fc92de4d3247e75959d5f5e126ed56dfd3": {
       "source": "guidelines/AHRQ-Preventing-Pressure-Ulcers-Toolkit-Tools-3D-Braden-3E-Norton.html",
@@ -85518,6 +86963,54 @@
       "locator": "section: 2. Criteria for all-cause dementia: Core clinical criteria",
       "firstSix": "Neuropsychological testing should be performed when",
       "sha256": "2d7f2356f1199aa580255b704f3a94441f2b9b5efa3d6c35bc36045e03518429"
+    },
+    "question/mcq-fed6f1d217902c34dafe6e04/opening@12a296b49e24b75b9f8a3a2dad2bb60d43f64bb7f690242221ab358edb91451e": {
+      "source": "guidelines/PMC3170532-Rascovsky-2011-bvFTD-international-consensus-criteria-fulltext.html",
+      "locator": "section: Table 3.",
+      "firstSix": "Possible bvFTD Three of the following",
+      "sha256": "65e6ffb98667c5d2ada6b2db8820c4f1549464ff02278fe69f2fb0614523c86e"
+    },
+    "question/mcq-fed6f1d217902c34dafe6e04/opening@9bb27ea7473c933adba077758bfd9ef7389ee7dca5512a64bacccf4fe0b858af": {
+      "source": "guidelines/PMC3170532-Rascovsky-2011-bvFTD-international-consensus-criteria-fulltext.html",
+      "locator": "section: Table 3.",
+      "firstSix": "Complex compulsive or ritualistic behaviours D.3",
+      "sha256": "47ae324d56277a88eacd539c97c4240be434a0ca009930caf103f63f31fad6cd"
+    },
+    "question/mcq-fed6f1d217902c34dafe6e04/option/0@41391e8612d4a4f2de24674883f6ca9c02472b4eeb4ad1563c75e38f5b318c40": {
+      "source": "guidelines/PMC3170532-Rascovsky-2011-bvFTD-international-consensus-criteria-fulltext.html",
+      "locator": "section: Table 3.",
+      "firstSix": "A Early behavioural disinhibition one of",
+      "sha256": "e0beefdbd778d82fd41ff1252404773a46bb493301333026e17a32e3127cbcfb"
+    },
+    "question/mcq-fed6f1d217902c34dafe6e04/option/0@79bb796cd4c2d6d6046f446beaab59c93b2fae24d15a31b220610513856ada6f": {
+      "source": "guidelines/PMC3170532-Rascovsky-2011-bvFTD-international-consensus-criteria-fulltext.html",
+      "locator": "section: Table 3.",
+      "firstSix": "Impulsive rash or careless actions B",
+      "sha256": "4e363f6d05f5916a7855afadc1b20ec39c41626f056110a0142cc056955baa39"
+    },
+    "question/mcq-fed6f1d217902c34dafe6e04/option/1@1ed66fd00099c8faafb844618ac0058d786e75d079dd6ca721925ee0ea6987d3": {
+      "source": "Hazzard 8e",
+      "locator": "p. 989",
+      "firstSix": "Thus executive function tests should not",
+      "sha256": "d0c2725de59954754a1cf6a7dd8a5c6109e096ff3539cbd707ddec339bcc454c"
+    },
+    "question/mcq-fed6f1d217902c34dafe6e04/option/2@20b1f96935a75bbe2659530b2e2a32b01a59db8993e9835dcbfb0e5fa54cfaff": {
+      "source": "guidelines/PMC3170532-Rascovsky-2011-bvFTD-international-consensus-criteria-fulltext.html",
+      "locator": "section: Table 3.",
+      "firstSix": "Complex compulsive or ritualistic behaviours D.3",
+      "sha256": "47ae324d56277a88eacd539c97c4240be434a0ca009930caf103f63f31fad6cd"
+    },
+    "question/mcq-fed6f1d217902c34dafe6e04/option/3@6540924ac1625d96021a00bcc21d278a43217572780fb21384015e56132199a7": {
+      "source": "guidelines/PMC3170532-Rascovsky-2011-bvFTD-international-consensus-criteria-fulltext.html",
+      "locator": "section: Table 3.",
+      "firstSix": "A Meets criteria for possible bvFTD",
+      "sha256": "7fd9dfdcb5f5bdcbb080c9594fa61d138ab259ad084a39c83dc7910a9869ff38"
+    },
+    "question/mcq-fed6f1d217902c34dafe6e04/trap@8fd32e4bb366dc589928c464d7d9c9c863be6afd9c47177845a9cf250c2b0624": {
+      "source": "guidelines/PMC3170532-Rascovsky-2011-bvFTD-international-consensus-criteria-fulltext.html",
+      "locator": "section: Table 3.",
+      "firstSix": "Impulsive rash or careless actions B",
+      "sha256": "4e363f6d05f5916a7855afadc1b20ec39c41626f056110a0142cc056955baa39"
     },
     "question/mcq-ff25275340a5e8a1d0040699/opening@24111f4d9c85b56227b68334dda12683eca9752a1f0f1bc2f5cbda6cfa3311ab": {
       "source": "Hazzard 8e",
@@ -86724,8 +88217,8 @@
       "issue": "explain-q3#3/explain-q3#64"
     },
     "question/mcq-030a6db9af9bf3af2b41a762": {
-      "change": "72a06e31e1a262ca58bb3fd2615eb30a7b7de4876897f9e67bf5dd5f8d322105",
-      "issue": "depth-w1#44"
+      "issue": "rewrite-4/activity-wording",
+      "change": "4cd0c5a9e7b896d0171914df5e8fc988617a16b8476f86c74f466c471d32461a"
     },
     "question/mcq-044fda38ec480cff8f0e5ccd": {
       "change": "8bcde8e26c4e8923b5961e9e7ef51104cd234a523d1f5b5fc87ec12c24e8fe55",
@@ -86756,8 +88249,8 @@
       "issue": "depth-w1#52"
     },
     "question/mcq-0fa00a8f796ce4c97bf76804": {
-      "change": "7c514f719b9aec7506064d6e1f82489e78d023a21c304ba299a2063e592174f6",
-      "issue": "explain-q3#115"
+      "issue": "rewrite-4/repetitive-behavior-cue",
+      "change": "b71871dc04945124f5c674fad89844ab699b7a053afb2056b1a1e3f1577fbcc5"
     },
     "question/mcq-15e7c8eebead17b5f8e9ab98": {
       "change": "006df42da75ffd74a353aadefc6d90ddd8b9bb84802bc3a68422ba3dd9fb9168",
@@ -86996,8 +88489,8 @@
       "issue": "explain-q4#33"
     },
     "question/mcq-639049ea12e45e22f5ae1938": {
-      "change": "f4f8e75f8a91de52580b66c9a28adda6c569ea0fa183a4b7fae0eeeb6d8b6d4e",
-      "issue": "depth-w18#43"
+      "issue": "rewrite-4/bath-cue",
+      "change": "9f6676681fee8ec0a580004b34a0a0e640b498451876fdd65a317deb34e6ce25"
     },
     "question/mcq-693cebe2b3ad33a2cd684910": {
       "change": "1bb682764e0842dd765e9c0b38e048a915cba9a528d4e2beb75914a39af9ded6",
@@ -87084,8 +88577,8 @@
       "change": "bb9e4f7bf535d2012181942ff822b63e359afb9283fb6f5dd3f3cef9fd9d4257"
     },
     "question/mcq-88c4378e0c63d9e3a8f15e19": {
-      "change": "b2949e68c6ac29a78eba6174623e850c9627eabbc940137b6d08ef6bd5820b48",
-      "issue": "depth-w16#45"
+      "issue": "rewrite-4/drug-parkinsonism-recall",
+      "change": "03ec8260e65fb9612c9ba67ccfd236d457e1f63f6dfca40fd2218a6f8a21e361"
     },
     "question/mcq-8935bc64881038952dbb8e30": {
       "change": "999e207c8e8e3d56ec9b01bf46e0db8128b2f89f7d6a89fa273611ff33920d1e",
@@ -87124,8 +88617,8 @@
       "issue": "depth-w5#51"
     },
     "question/mcq-9345f465e67567b17b3cfd29": {
-      "change": "0a01d315f678415f399ec134fccabba6933acbadd64d272a2f77bcd34c579cbf",
-      "issue": "explain-q3#124"
+      "issue": "rewrite-4/taper-schedule-recall",
+      "change": "58d9a7f11db7c1cd01f2bb491cd945a5723ff890f27769154867dd92eac768b4"
     },
     "question/mcq-93ad66707395c98cc6dc232c": {
       "change": "3b1479644bde13d6c19cb865addad7e2ae363392035e35d3c4994073ef171635",
@@ -87184,8 +88677,8 @@
       "issue": "explain-q3#5"
     },
     "question/mcq-a8403df7df9a19dbc977135a": {
-      "change": "0f8617f1b826a751dbd5adb8c51a279db49f5731f75952e159616c2afb3605b6",
-      "issue": "explain-q3#125"
+      "issue": "rewrite-4/apathy-drug-cue",
+      "change": "fee89868d2cda54ced1be44ae7b5eb51dda5264201e9abe74e99d55ed09aff73"
     },
     "question/mcq-aa7281edda3f5115f5e9031d": {
       "change": "415388223e417c1b9e1a788596edf82187aa42446dfd2741eb4fd54a824b2220",
@@ -87232,8 +88725,8 @@
       "issue": "depth-w11#38"
     },
     "question/mcq-b37cd44d5a9680a5e37464e5": {
-      "change": "b7a48ceb75d2b1be36b7a5f41ab6e126ee04588029714577778d880142c007dc",
-      "issue": "explain-q3#24/explain-q3#126"
+      "issue": "rewrite-4/respite-giveaway",
+      "change": "d3fef771c99f70cc2427e7b11cac5ee8f16f1241094e6e1d88ea67239d770ad9"
     },
     "question/mcq-b4921993973602f5da0644cd": {
       "change": "93a678644c400db66af56a2125064ecba8d295a843630f46c4ad449fac36fef6",
@@ -87356,8 +88849,8 @@
       "issue": "depth-w18#45"
     },
     "question/mcq-d1830362e9bdad5c32cb478e": {
-      "change": "3ef0b6c41b9e02eb5d0839d687adcd166db6254116dcbc79c6471dc4d5d5d1c9",
-      "issue": "explain-q3#27"
+      "issue": "rewrite-4/cognition-stage-treatment",
+      "change": "354a12a53b1885f1ae6f65fd5d32923377ea62bcd1bd6f932957e89234c49070"
     },
     "question/mcq-d1cec195d03328bf15f54677": {
       "issue": "rewrite-1/warfarin-antidote-recall",
@@ -87400,8 +88893,8 @@
       "issue": "explain-q3#144"
     },
     "question/mcq-dec78682e7000b9d0b50bb85": {
-      "change": "7e0571cc444f8a1ad08b0363d889f34bec210e087bead5450eb380dbdd1058d9",
-      "issue": "explain-q3#128"
+      "issue": "rewrite-4/cardiac-safety-cue",
+      "change": "51b342f826f92864d7c0bd04af2b548684fdf5d086e2b400308bfb63a36e620d"
     },
     "question/mcq-e08615c0affc35e5eb50c977": {
       "change": "144863cd11dbb79120e04e25073925a86cf6c0da6bdbc289241a8eae74e9e9e5",
@@ -87476,8 +88969,8 @@
       "issue": "explain-q3#59"
     },
     "question/mcq-fed6f1d217902c34dafe6e04": {
-      "change": "f93a3fc3c7a44ea3d577e869d4b0a583720c999a9ae6fd886257c398b9965538",
-      "issue": "explain-q3#148"
+      "issue": "rewrite-4/behavior-count",
+      "change": "233746d741d6cbf817206686f46cc70665febfd0fd95ccaaecab0c23743cd15d"
     },
     "question/mcq-00317118b566ed4ee84efb08": {
       "change": "31070c0e177ce7d08f749faa16288ea01056e78b42e8367d1227930ea484f40b",
@@ -91384,8 +92877,8 @@
       "change": "564d195f424b11d9440efd2f89167bddb5d063ec77bfb016b731f44e375f7490"
     },
     "question/mcq-47d08ffa501e75a45ba8faa6": {
-      "issue": "depth-d2#34",
-      "change": "7ef1a50a8cc3aec8370ff619be26a971594b3662c9ee512bf763c3ab68ed5fae"
+      "issue": "rewrite-4/memory-exclusion",
+      "change": "9566862f66cc6e60cbabc56eb688322184fa11753d19aff426f7c883633f5a74"
     },
     "question/mcq-6dce0a323206853cad760389": {
       "issue": "depfix#5",
@@ -93436,8 +94929,8 @@
       "issue": "depth-w9#58"
     },
     "question/mcq-cbe5a4a09d9470ced453b3c3": {
-      "change": "127018a61325be76d6c61da1110614b1e49ac1393f7077f943aa55d99763bbc3",
-      "issue": "depth-w9#45"
+      "issue": "rewrite-4/biomarker-classification",
+      "change": "90c950304b3449d464f0300028b8e870c2edc7cf4a8aca05062fe3c9f648bbea"
     },
     "question/mcq-cfab57b8fd5040313f58e263": {
       "change": "f583895171f6ad38a4a62664e27b372f7b60b44f52b0a6335c7dfc3f7036c708",
@@ -93936,8 +95429,8 @@
       "issue": "depth-w13#28"
     },
     "question/mcq-36258ead3f0abd7bfd8d5f68": {
-      "change": "a7a40d745bc07aeb93ee4fa75c435b760b67298940385b1a0853d9c948062f16",
-      "issue": "depth-w13#45"
+      "issue": "rewrite-4/supportive-criterion-double-count",
+      "change": "0e75e805e63a2bbb1e66f65ab96f198c7015e1bf2a2061b5e4fced4ff2935ae9"
     },
     "question/mcq-367e30a2ed9b80657da3ed48": {
       "change": "657be6edab3c6c3dd38a1795699ca67fc6bbaa8e4709627d6c7bd15bce4873aa",
@@ -94264,8 +95757,8 @@
       "issue": "depth-w14#58"
     },
     "question/mcq-f112528238099ce7ce5e3a44": {
-      "change": "0e36002052628376a0387d27d6ad4d5ae319d05cdfca95e381c4ee6b9354578f",
-      "issue": "depth-w14#45"
+      "issue": "rewrite-4/scan-specificity-cue",
+      "change": "5ca6c007043a0df0ebd009b20eed375cbeabbeef7386355cc3f9fd1707fe7490"
     },
     "question/mcq-f36a867b1cc82a728769c382": {
       "change": "d9281850ed12d2ff05023cbfcdd6d25c41c647fb6a0dac7279f652ae089fd858",
@@ -94404,8 +95897,8 @@
       "issue": "depth-w15#31"
     },
     "question/mcq-bce087569d68f1d5a050d953": {
-      "change": "e2aa8b91507a94baaf573bb886ee02838eebd7f2dec685feed62e3beff8726b1",
-      "issue": "depth-w15#45"
+      "issue": "rewrite-4/premotor-stage-recall",
+      "change": "40a55b2e4a7b13fbce9968bdd605b4e2f2d69ac099c516285afe57e49c45560e"
     },
     "question/mcq-c35a61d0a99e0341824cca5c": {
       "change": "965e48985a786eb4b394822e1b2cad9fcf1cd24c9a23d2f9b632bc8a87afeb05",
@@ -95084,8 +96577,8 @@
       "issue": "depth-w20#31"
     },
     "question/mcq-75197ece65eb85212a855619": {
-      "change": "6ef0beefe3ffa29a334fc38d024972fa3d98170f3092cc7f527ba01c59cc4ebb",
-      "issue": "depth-w20#43"
+      "issue": "rewrite-4/neuroleptic-reaction-cue",
+      "change": "616c853c58cde45f1563081516d9215697127f89dce12f6636387e2795d693ee"
     },
     "question/mcq-783cfde2e8c48a3d0c2ff919": {
       "change": "a7b8d6e51e5d0208262b15b4e3bcd832ab143b0ecb5882378a191a656ae2c765",
@@ -95459,6 +96952,14 @@
       "issue": "rewrite-1/outdated-diagnostic-scope",
       "change": "e0c7551c2fc76018e0d011bf838e43395d5339eb769e82e7e0629c6f67b0f601"
     },
+    "question/mcq-06f30c939a733cf53bdaa2b1": {
+      "issue": "rewrite-4/mutation-clause-cue",
+      "change": "f0b37f79ef110e4ab5a57816e7691311723404f50ab6f6d184de0d2176d9670d"
+    },
+    "question/mcq-07e47cfa5ea92afee35500ce": {
+      "issue": "rewrite-4/hypoactive-giveaway",
+      "change": "3741ecf7e36cfe738f99c01567ac563960808c526fb0c9e8c741a79856d86cf5"
+    },
     "question/mcq-0a9a98cbbbd14900d4d96664": {
       "issue": "rewrite-3/laboratory-minutiae",
       "change": "ed5d6f7c52a2b2105756c478f58402a2545c4833a03fde0c9d2b1a31f833e0cf"
@@ -95475,6 +96976,10 @@
       "issue": "rewrite-3/delirium-giveaway",
       "change": "8501fbd92547a4ef4b0ce293fd8afd61abf06a09190a7b01d235d20c68fb3685"
     },
+    "question/mcq-0fab0a62ed2d40cd490ed1da": {
+      "issue": "rewrite-4/prognosis-generalities",
+      "change": "4c238e05ce188109654b84fdf5590db0f4afbcb036ab1a0a2b0debe9a0f81a83"
+    },
     "question/mcq-15ea94d16929e03b4b264647": {
       "issue": "rewrite-3/revised-diagnosis-deprescribing",
       "change": "d1886423b7aa6bd6f8c4147b31cfbee441f41b4f807abb0e45295b3ca0d7f545"
@@ -95482,6 +96987,10 @@
     "question/mcq-19448448e1ea7877cf2cd77b": {
       "issue": "rewrite-3/high-dose-safety",
       "change": "6f3397f8d8acfeefa813afa0712acfffaba6a7548fa2e2ac84a79061dc1438e1"
+    },
+    "question/mcq-19cb2ed05f8aa844824c810d": {
+      "issue": "rewrite-4/alien-limb-cue",
+      "change": "6c7baeffec16eab8b6b1f1a0033bb4443f1d2fc524cb484f0be508757dca194a"
     },
     "question/mcq-1b00c327761416530dfd0834": {
       "issue": "rewrite-3/sensory-barrier-cue",
@@ -95498,6 +97007,10 @@
     "question/mcq-231153cff5b5f6797587385c": {
       "issue": "rewrite-3/test-giveaway",
       "change": "bfe7aeefee227322f4c2dc44d9388347bfe5adc67f9652148305255dbd7d6144"
+    },
+    "question/mcq-27e316127dcfe899105c52d9": {
+      "issue": "rewrite-4/test-prognosis-pair",
+      "change": "399b00c70044755b7f3750d463cfaea12f37ddc45bd6f47dff7a374b8458cca8"
     },
     "question/mcq-2b4b6a24ee075c661b8800bf": {
       "issue": "rewrite-1/comfort-drug-weak-alternatives",
@@ -95519,9 +97032,29 @@
       "issue": "rewrite-3/medication-management-capacity",
       "change": "e4c5b0f9eda2342a19a6986455845641fcfad0b9ed852978c6d7284b269922f7"
     },
+    "question/mcq-39f1922a636abdbff1124e6e": {
+      "issue": "rewrite-4/exam-shape",
+      "change": "6f517be96540de6a0c9ab50c6371f6d218a5dbadcbc7aa3820a658f5f72eeb6d"
+    },
     "question/mcq-3f443ce1b1615ff04b99701a": {
       "issue": "rewrite-1/duplicated-renal-ceiling",
       "change": "741e7e8db584a8a24afa7fc50d4543adf8d7302c14c4c3819acdec4dc2a88af0"
+    },
+    "question/mcq-44460bf756cebb943172c145": {
+      "issue": "rewrite-4/proxy-medical-scope",
+      "change": "7fed8bb612e2d8a242e91db5eb711c7e6d7ed4c2c332c8ecf0b9487828d91b02"
+    },
+    "question/mcq-45faa3f3aed45862274c9663": {
+      "issue": "rewrite-4/clinical-phenotype",
+      "change": "dbbe59d7944415348a7d618bb9074a898c9f937f302247e196ee6800ee121d38"
+    },
+    "question/mcq-47cb073e7ec63afa3fecf5b9": {
+      "issue": "rewrite-4/cortical-bleed-cue",
+      "change": "919ac13b61379feea3a7ffd4f9262cae5148e244ba09e48280981b333aa70a0b"
+    },
+    "question/mcq-542eb20ceaf650cfd003d162": {
+      "issue": "rewrite-4/antipsychotic-outcome-recall",
+      "change": "47bf0519b200f0f46422758452a34cc5b6de9575da43c650657c6216b7c7e78b"
     },
     "question/mcq-5aeaddbf5094f41e25dc455f": {
       "issue": "rewrite-2/closure-criterion-recall",
@@ -95555,6 +97088,10 @@
       "issue": "rewrite-3/interaction-motor-cue",
       "change": "2d0e46fc53a3b052074630dfa836ec37aa660f11220c02ab1575d855d8daa410"
     },
+    "question/mcq-79ebe6600cedbb9346542170": {
+      "issue": "rewrite-4/orthostatic-cutoff-cue",
+      "change": "6e87144bea2920976e2d4d481a6d211220944c168fab2f42e345f1b62780042b"
+    },
     "question/mcq-7f8621126e4a6083e90ac5fc": {
       "issue": "rewrite-3/subtype-convergence",
       "change": "9e6ee8170426627af1397e1bb37b63229ba74cb644a3fde91f4e5076a5cb7572"
@@ -95575,25 +97112,73 @@
       "issue": "rewrite-3/low-grade-giveaway",
       "change": "b7fef4429c39652270addd83fd77bd9c437be7c2fda91ef168409869dc986df8"
     },
+    "question/mcq-91672b2a517f1667da868fab": {
+      "issue": "rewrite-4/exam-shape",
+      "change": "184ca6344f6d3e4237436f4c507aa1c7bd397ed8381b069db48e3cc2df9015f1"
+    },
     "question/mcq-923d2ebf3ddbd5998c170229": {
       "issue": "rewrite-3/capacity-wording-cue",
       "change": "da8a77ebc282d43981240a9558053f0d3980d263da764493c27b433981492802"
+    },
+    "question/mcq-929be238bcf157c5e795b077": {
+      "issue": "rewrite-4/language-lateralization",
+      "change": "386204bd826126c4dde3b0e6e2a52e5e1ab14e04b764904a1e8233c3d1da605b"
     },
     "question/mcq-930fd8feda972c6b392004de": {
       "issue": "rewrite-2/reassessment-routine-recall",
       "change": "00b8533e2554de90975dccd6f041972371d04a1445c568c7b260406deb1c6a88"
     },
+    "question/mcq-93354becb4215261814175fc": {
+      "issue": "rewrite-4/exam-shape",
+      "change": "3914314cc40e2b28e67723027f2a9991f014ca607569b4ebc5f0096f5aeb2c28"
+    },
     "question/mcq-94d8d083a8c02aada8820fe9": {
       "issue": "rewrite-3/exercise-fall-risk",
       "change": "f82bcd44114081cb40be6a59362a306887c1ff54af5004413d39afb752b192ce"
+    },
+    "question/mcq-974196f3bcdd34eefee5e9fb": {
+      "issue": "rewrite-4/reflex-giveaway",
+      "change": "e353e6bdf882690d9274e16cccfe225b10523d7b75869af3590220904821a374"
+    },
+    "question/mcq-97713193f33861de8e07c13f": {
+      "issue": "rewrite-4/home-needs-study-recall",
+      "change": "7ae6cef1f3bb51a1678e48c61c3321bee4391e0e42306f5c501773ada41cc218"
     },
     "question/mcq-9f63cc6cc65463643f15d415": {
       "issue": "rewrite-2/flap-timing-cue",
       "change": "b40dd26cfe999e11fc38170cd154b6719df0481fbba39a697cd49b982a098ca0"
     },
+    "question/mcq-a070b3da0b69e66b2db89e22": {
+      "issue": "rewrite-4/repeated-exam-stem",
+      "change": "3700799169095144e03e37bb7d58529192ac15bf8018a31bae6d16fe855306f4"
+    },
+    "question/mcq-a3cf84964cfc7f4f08f0426f": {
+      "issue": "rewrite-4/depression-screen-general",
+      "change": "8d8c4944aa1db9789d23cf476d546f5f1b8baf3abcc23262b51e1a714d5b95f1"
+    },
+    "question/mcq-a64c0e3f89d10e437b79fca0": {
+      "issue": "rewrite-4/support-scope",
+      "change": "63d691911d11d7d0d62104dd1b33e1becb0c76fec22f03fa999d1673b2ca695f"
+    },
     "question/mcq-a9c3e847f44cb32aa1d412a6": {
       "issue": "rewrite-3/longitudinal-cue",
       "change": "fb8d445fd9533b2b3893ccc8a44a4d841f696641e0e967c0f0f28aafc37c956a"
+    },
+    "question/mcq-af65114b1a5bad5efb987a9d": {
+      "issue": "rewrite-4/ssri-dose-giveaway",
+      "change": "6a28bc6c395bd302289064a797b54dbf15d2c3489891da49caebdce93ad46734"
+    },
+    "question/mcq-bb6e805087c5876543ba01e2": {
+      "issue": "rewrite-4/hallucination-giveaway",
+      "change": "9d8215290d44e43f2b87b952ef436bc22e4839463ea698139bfaba474913a5ed"
+    },
+    "question/mcq-c1177cc032062edbcaba35ad": {
+      "issue": "rewrite-4/pedigree-recall",
+      "change": "8d7d98b9594b26b8f0815f4e12af421e7903c006c43233c7475cd58ca32cb618"
+    },
+    "question/mcq-c6c1e434afdb641736f42f77": {
+      "issue": "rewrite-4/exam-shape",
+      "change": "faafd65281035cce3019dcf835e83416203ab2e494c5fd1fdad88cd7f819c5de"
     },
     "question/mcq-c783fc21af0589c9f2673711": {
       "issue": "rewrite-3/presenilin-clause-convergence",
@@ -95606,6 +97191,10 @@
     "question/mcq-d00b5d5423bc4af54ce92bdf": {
       "issue": "rewrite-3/blood-test-arithmetic",
       "change": "014b2b39a5c8929f1f933e831dd3e27a283254af60afc3f11df77215b697223d"
+    },
+    "question/mcq-d231028640e60e85e399886e": {
+      "issue": "rewrite-4/combined-pathology-cue",
+      "change": "1d49320bb6fc0541da093e6ecfed4fd70199fb975fcb4ffaa486d82e6d41648e"
     },
     "question/mcq-d82e28869794045b5f18c177": {
       "issue": "rewrite-1/susceptibility-giveaway",
@@ -95631,6 +97220,14 @@
       "issue": "rewrite-1/pain-scale-selection",
       "change": "c163e67242fbfb476dd05703e0755455cd423133d247f8a9ae593d2eda7650c5"
     },
+    "question/mcq-def61e8caade30d13b59cd2e": {
+      "issue": "rewrite-4/craving-choice-cue",
+      "change": "f4df96ced56ddbc44118605a57af94d333e434042cab7ebe5bee06fa3eebd592"
+    },
+    "question/mcq-e996e9c780915e57fd5153f7": {
+      "issue": "rewrite-4/exam-shape",
+      "change": "9781a1b8fb03f8d0889ac3c2216c8e6ddef8abd34d02e8dc77f12bd5dfd61710"
+    },
     "question/mcq-ed967846fe968c3c7afb2e1b": {
       "issue": "rewrite-3/synaptic-marker-recall",
       "change": "c0dc0887496fce55eecc0113a81f5f52302a2263ef5b7494b1bd3a5dbd16df95"
@@ -95639,9 +97236,17 @@
       "issue": "rewrite-3/blood-assay-obvious-exclusions",
       "change": "0ce69326f7e7af73bc2d51e7dc969b5d39a67a3dbd19ec9ae16b704a41dcfcbf"
     },
+    "question/mcq-f1cc13450fbfa60b3cef2c3c": {
+      "issue": "rewrite-4/imaging-recall",
+      "change": "62e592df6c4ba6252e7b371bf26621c4d574cf3b585b2282a46da76fa2c64e6c"
+    },
     "question/mcq-f7d0ce44633c1eb003b8e277": {
       "issue": "rewrite-2/repeated-angle-sequence",
       "change": "abeb499206950542c8c4c65c4ee06426062340bbba8b6daf931ec55422753fd1"
+    },
+    "question/mcq-f8e0859aaeffa8d21512a809": {
+      "issue": "rewrite-4/behavioral-stereotype",
+      "change": "b5e5056ab9e7b7dc34d5099a8bcc29efd973938066df4f1c8db5ac0037984ee8"
     },
     "question/mcq-fb203b324e8a2bd294d852d4": {
       "issue": "rewrite-1/rehabilitation-obvious-stop",
