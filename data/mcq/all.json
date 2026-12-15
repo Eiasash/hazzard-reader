@@ -35723,20 +35723,20 @@
     "id": "mcq-ff25275340a5e8a1d0040699",
     "sourceIndex": 531,
     "kind": "practice",
-    "q": "A 79-year-old man with a hip fracture spent several hours immobilized before transfer. His sacral skin remains intact. The rehabilitation team considers a model of compression beneath a bony prominence using a muscle layer 20 mm thick at rest. Which combination of residual thickness and uninterrupted loading time meets the experimental whole-muscle benchmark for irreversible injury?",
+    "q": "A 79-year-old man admitted after a fall spent 6 hours on the floor. He cannot turn independently. His 07:00 comprehensive skin examination was normal. He is repositioned at 07:30, undergoes a radiological procedure from 08:00 to 09:30 and remains hemodynamically stable. Hip surgery ends at 13:30 and the next shift begins at 15:00. Which event first calls for another complete head-to-toe skin and tissue assessment?",
     "o": [
-      "9 mm for 120 minutes",
-      "10 mm for 150 minutes",
-      "5 mm for 90 minutes",
-      "11 mm for 180 minutes"
+      "End of imaging at 09:30",
+      "The assisted turn at 07:30",
+      "Surgical recovery at 13:30",
+      "The change of shift at 15:00"
     ],
     "c": 0,
     "accepted": [
       0
     ],
     "t": "Hazzard",
-    "explanation": "**Sustained strain above 50% for 2 hours caused irreversible whole-muscle injury. An intact skin surface can conceal this damage.**\n\n**A. 9 mm for 120 minutes.** Loss of 11 of the original 20 mm exceeds half the thickness and lasts the full 2 hours.\n**B. 10 mm for 150 minutes.** A reduction to half the original thickness reaches exactly 50%, short of the specified strain above 50%.\n**C. 5 mm for 90 minutes.** The larger deformation lasts less than 2 hours. It also falls below the separate single-cell rupture benchmark above 80%.\n**D. 11 mm for 180 minutes.** More than half the initial thickness remains, so the strain misses the benchmark despite prolonged loading.\n\nTrap: The 150 minutes at 10 mm satisfy the duration requirement, but the experiment required more than half the thickness to be lost.\n\nReference · Hazzard 8e, ch. 46, p. 681. Edsberg et al., J Wound Ostomy Continence Nurs 2016, Initial Revisions to Staging System.",
-    "ref": "Hazzard 8e, ch. 46, p. 681. Edsberg et al., J Wound Ostomy Continence Nurs 2016, Initial Revisions to Staging System",
+    "explanation": "**Completion of a radiological procedure warrants a comprehensive assessment on return. A normal initial skin examination can conceal deeper muscle injury.**\n\n**A. End of imaging at 09:30.** Radiology completion counts as a care transition even if the patient's condition appears unchanged.\n**B. The assisted turn at 07:30.** Turning calls for inspection of visible pressure points, which differs from the complete examination due after imaging.\n**C. Surgical recovery at 13:30.** Completion of surgery also warrants reassessment, but the radiological procedure creates an earlier indication.\n**D. The change of shift at 15:00.** Acute care requires risk reassessment each shift, but that routine interval does not replace a postprocedure check.\n\nTrap: The assisted turn is a useful opportunity to inspect exposed pressure points, but it does not replace assessment on return from imaging.\n\nReference · Hazzard 8e, ch. 46, pp. 681–683 and International Pressure Injury Guideline, 4th edition, September 2026, Skin and Tissue Assessment, recommendations STA5–STA6, PDF p. 7.",
+    "ref": "Hazzard 8e, ch. 46, pp. 681–683 and International Pressure Injury Guideline, 4th edition, September 2026, Skin and Tissue Assessment, recommendations STA5–STA6, PDF p. 7",
     "images": [],
     "topic": 10,
     "law": false,
@@ -35747,43 +35747,43 @@
       "release": "practice-rewrite-2",
       "route": "practice-rewrite",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 46",
-      "locator": "Hazzard 8e, ch. 46, p. 681. Edsberg et al., J Wound Ostomy Continence Nurs 2016, Initial Revisions to Staging System",
+      "locator": "Hazzard 8e, ch. 46, pp. 681–683 and International Pressure Injury Guideline, 4th edition, September 2026, Skin and Tissue Assessment, recommendations STA5–STA6, PDF p. 7",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-15T21:30:03+00:00"
+      "changedAt": "2026-12-15T21:41:23+00:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". 9 mm for 120 minutes.** Loss of 11 of the original 20 mm exceeds half the thickness and lasts the full 2 hours."
+          "body": ". End of imaging at 09:30.** Radiology completion counts as a care transition even if the patient's condition appears unchanged."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". 10 mm for 150 minutes.** A reduction to half the original thickness reaches exactly 50%, short of the specified strain above 50%."
+          "body": ". The assisted turn at 07:30.** Turning calls for inspection of visible pressure points, which differs from the complete examination due after imaging."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". 5 mm for 90 minutes.** The larger deformation lasts less than 2 hours. It also falls below the separate single-cell rupture benchmark above 80%."
+          "body": ". Surgical recovery at 13:30.** Completion of surgery also warrants reassessment, but the radiological procedure creates an earlier indication."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". 11 mm for 180 minutes.** More than half the initial thickness remains, so the strain misses the benchmark despite prolonged loading."
+          "body": ". The change of shift at 15:00.** Acute care requires risk reassessment each shift, but that routine interval does not replace a postprocedure check."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Sustained strain above 50% for 2 hours caused irreversible whole-muscle injury. An intact skin surface can conceal this damage.**\n"
+        "text": "**Completion of a radiological procedure warrants a comprehensive assessment on return. A normal initial skin examination can conceal deeper muscle injury.**\n"
       },
       {
         "options": [
@@ -35806,7 +35806,7 @@
         ]
       },
       {
-        "text": "\nTrap: The 150 minutes at 10 mm satisfy the duration requirement, but the experiment required more than half the thickness to be lost.\n\nReference · Hazzard 8e, ch. 46, p. 681. Edsberg et al., J Wound Ostomy Continence Nurs 2016, Initial Revisions to Staging System."
+        "text": "\nTrap: The assisted turn is a useful opportunity to inspect exposed pressure points, but it does not replace assessment on return from imaging.\n\nReference · Hazzard 8e, ch. 46, pp. 681–683 and International Pressure Injury Guideline, 4th edition, September 2026, Skin and Tissue Assessment, recommendations STA5–STA6, PDF p. 7."
       }
     ],
     "content_changed": true
@@ -181472,20 +181472,20 @@
     "id": "mcq-20720facc0f100136614f57d",
     "sourceIndex": 2430,
     "kind": "practice",
-    "q": "A 90-year-old resident with a stage 3 sacral pressure injury lost 3 kg while eating a restrictive diet. Swallowing is safe. After the dietitian liberalizes her meals, she consumes 1,560 kcal daily against an assessed goal of 1,920 kcal. She accepts one extra drink daily but consistently stops after 180 mL. All four protein-enriched products supply the needed micronutrients. Which full serving closes the energy gap within both her volume limit and the recommended energy density range?",
+    "q": "A 90-year-old woman with a stage 3 sacral wound lost 4 kg and now weighs 80 kg without edema. She cannot meet her requirements despite liberalized meals and supplements. Her clinicians agree to provide additional enteral nutrition to support positive nitrogen balance. Renal function is preserved. Which combined daily intake from all routes lies within both weight-based targets for this purpose?",
     "o": [
-      "140 mL providing 365 kcal",
-      "175 mL providing 345 kcal",
-      "200 mL providing 370 kcal",
-      "165 mL providing 360 kcal"
+      "2,240 kcal and 108 g protein",
+      "2,640 kcal and 90 g protein",
+      "2,720 kcal and 126 g protein",
+      "2,560 kcal and 112 g protein"
     ],
     "c": 3,
     "accepted": [
       3
     ],
     "t": "Hazzard",
-    "explanation": "**She needs another 360 kcal in at most 180 mL. A serving of 165 mL providing 360 kcal meets the recommended density of 1.5 to 2.4 kcal/mL.**\n\n**A. 140 mL providing 365 kcal.** Although the volume is attractive, approximately 2.61 kcal/mL exceeds the upper end of 2.4 kcal/mL.\n**B. 175 mL providing 345 kcal.** She can finish this serving, but 345 kcal falls short of her daily energy deficit.\n**C. 200 mL providing 370 kcal.** She stops at 180 mL and therefore cannot finish the prescribed volume.\n**D. 165 mL providing 360 kcal.** The serving provides about 2.18 kcal/mL, which falls within the target range and fits her tolerated volume.\n\nTrap: The 140 mL serving looks ideal for early fullness, but it exceeds 2.4 kcal/mL.\n\nReference · Hazzard 8e, ch. 46, pp. 685, 692 and International Pressure Injury Guideline, 4th ed., Nutrition, Nutritional Supplementation for Individuals with a Pressure Injury, Implementation considerations for promoting healing.",
-    "ref": "Hazzard 8e, ch. 46, pp. 685, 692 and International Pressure Injury Guideline, 4th ed., Nutrition, Nutritional Supplementation for Individuals with a Pressure Injury, Implementation considerations for promoting healing",
+    "explanation": "**Nutritional support for positive nitrogen balance aims for about 30 to 35 kcal/kg and 1.25 to 1.5 g of protein/kg daily. At 80 kg, 2,560 kcal and 112 g meet both targets.**\n\n**A. 2,240 kcal and 108 g protein.** Protein is adequate, but energy remains below the 2,400 kcal lower target at her current weight.\n**B. 2,640 kcal and 90 g protein.** The energy intake is in range, but 90 g for 80 kg falls below the minimum of 1.25 g/kg.\n**C. 2,720 kcal and 126 g protein.** This meets the energy target but exceeds the upper protein target of 120 g for her current weight.\n**D. 2,560 kcal and 112 g protein.** This gives 32 kcal/kg and 1.4 g of protein/kg, both within the target ranges.\n\nTrap: The 126 g protein plan uses the upper target for her previous weight, but her current weight is 80 kg.\n\nKey note: Hazzard gives 1.3 to 1.5 g/kg for wound healing. The newer wound care guideline uses a lower boundary of 1.25 g/kg for nutritional support aimed at positive nitrogen balance.\n\nReference · Hazzard 8e, ch. 46, pp. 685, 692 and Wound Healing Society guidelines 2023, sections 2.3 and 2.4.",
+    "ref": "Hazzard 8e, ch. 46, pp. 685, 692 and Wound Healing Society guidelines 2023, sections 2.3 and 2.4",
     "images": [],
     "topic": 10,
     "law": false,
@@ -181497,43 +181497,43 @@
       "release": "practice-rewrite-2",
       "route": "practice-rewrite",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 46",
-      "locator": "Hazzard 8e, ch. 46, pp. 685, 692 and International Pressure Injury Guideline, 4th ed., Nutrition, Nutritional Supplementation for Individuals with a Pressure Injury, Implementation considerations for promoting healing",
+      "locator": "Hazzard 8e, ch. 46, pp. 685, 692 and Wound Healing Society guidelines 2023, sections 2.3 and 2.4",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-15T21:30:03+00:00"
+      "changedAt": "2026-12-15T21:41:23+00:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". 140 mL providing 365 kcal.** Although the volume is attractive, approximately 2.61 kcal/mL exceeds the upper end of 2.4 kcal/mL."
+          "body": ". 2,240 kcal and 108 g protein.** Protein is adequate, but energy remains below the 2,400 kcal lower target at her current weight."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". 175 mL providing 345 kcal.** She can finish this serving, but 345 kcal falls short of her daily energy deficit."
+          "body": ". 2,640 kcal and 90 g protein.** The energy intake is in range, but 90 g for 80 kg falls below the minimum of 1.25 g/kg."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". 200 mL providing 370 kcal.** She stops at 180 mL and therefore cannot finish the prescribed volume."
+          "body": ". 2,720 kcal and 126 g protein.** This meets the energy target but exceeds the upper protein target of 120 g for her current weight."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". 165 mL providing 360 kcal.** The serving provides about 2.18 kcal/mL, which falls within the target range and fits her tolerated volume."
+          "body": ". 2,560 kcal and 112 g protein.** This gives 32 kcal/kg and 1.4 g of protein/kg, both within the target ranges."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**She needs another 360 kcal in at most 180 mL. A serving of 165 mL providing 360 kcal meets the recommended density of 1.5 to 2.4 kcal/mL.**\n"
+        "text": "**Nutritional support for positive nitrogen balance aims for about 30 to 35 kcal/kg and 1.25 to 1.5 g of protein/kg daily. At 80 kg, 2,560 kcal and 112 g meet both targets.**\n"
       },
       {
         "options": [
@@ -181556,7 +181556,7 @@
         ]
       },
       {
-        "text": "\nTrap: The 140 mL serving looks ideal for early fullness, but it exceeds 2.4 kcal/mL.\n\nReference · Hazzard 8e, ch. 46, pp. 685, 692 and International Pressure Injury Guideline, 4th ed., Nutrition, Nutritional Supplementation for Individuals with a Pressure Injury, Implementation considerations for promoting healing."
+        "text": "\nTrap: The 126 g protein plan uses the upper target for her previous weight, but her current weight is 80 kg.\n\nKey note: Hazzard gives 1.3 to 1.5 g/kg for wound healing. The newer wound care guideline uses a lower boundary of 1.25 g/kg for nutritional support aimed at positive nitrogen balance.\n\nReference · Hazzard 8e, ch. 46, pp. 685, 692 and Wound Healing Society guidelines 2023, sections 2.3 and 2.4."
       }
     ],
     "content_changed": true
@@ -249117,20 +249117,20 @@
     "id": "mcq-27f42bd3893f5bfa6ac52a5e",
     "sourceIndex": 4693,
     "kind": "practice",
-    "q": "A 79-year-old man with diabetic neuropathy requires ventilation and vasopressors in intensive care. Both heels are intact. The team already suspends his heels and turns him regularly. It adds multilayered soft silicone foam over both heels and the sacrum. His daughter asks about the site particularly vulnerable to loss of protective sensation in diabetes. What absolute reduction at that site was seen per 100 critical care patients with preventive dressings?",
+    "q": "A 79-year-old man with diabetic sensory loss is ventilated in intensive care. Turning, a pressure-redistributing mattress and calf supports keep his heels clear of the bed, but vasopressors are still required. The heels are intact and show no rubbing against linen. A thin hydrocolloid protects skin beneath his tracheostomy flange. The team wants additional protection at the site specifically endangered by sensory neuropathy. Which dressing should they select?",
     "o": [
-      "9 fewer injuries",
-      "4 fewer injuries",
-      "10 fewer injuries",
-      "12 fewer injuries"
+      "Soft silicone multilayer foam",
+      "A thin hydrocolloid dressing",
+      "A transparent protective film",
+      "A conformable silicone gel sheet"
     ],
     "c": 0,
     "accepted": [
       0
     ],
     "t": "Hazzard",
-    "explanation": "**Diabetic sensory loss particularly endangers the heel. Heel injury incidence fell from 12% to 3% with preventive silicone foam, an absolute reduction of 9 percentage points.**\n\n**A. 9 fewer injuries.** Subtracting the treated rate of 3% from the comparison rate of 12% gives the heel-specific benefit.\n**B. 4 fewer injuries.** The decline from 5% to 1% applies to the sacrum, which was also protected in this patient.\n**C. 10 fewer injuries.** The number needed to treat of 10 concerns prevention of any pressure injury, a broader outcome.\n**D. 12 fewer injuries.** The untreated heel injury rate was 12%, but 3% of protected patients still developed a heel injury.\n\nTrap: The estimate of 10 fewer injuries borrows the combined outcome instead of using the heel rates.\n\nReference · Hazzard 8e, ch. 46, pp. 682, 685 and International Pressure Injury Guideline, 4th ed., September 2026 Quick Reference Guide, PDF pp. 4, 9, 19, RKSP3, SK2, H4–H5.",
-    "ref": "Hazzard 8e, ch. 46, pp. 682, 685 and International Pressure Injury Guideline, 4th ed., September 2026 Quick Reference Guide, PDF pp. 4, 9, 19, RKSP3, SK2, H4–H5",
+    "explanation": "**Diabetic sensory loss puts the heels at particular risk. For heel protection, choose a multilayered foam dressing with soft silicone adhesive.**\n\n**A. Soft silicone multilayer foam.** Preventive dressings supplement heel suspension and regular turns. Soft silicone adhesive foam is the preferred heel dressing.\n**B. A thin hydrocolloid dressing.** Thin hydrocolloid helps protect against friction. Its use under a tracheostomy flange addresses a different form of pressure exposure.\n**C. A transparent protective film.** A film addresses rubbing against linen, whereas the suspended heels are already clear of that contact.\n**D. A conformable silicone gel sheet.** Silicone gel has a role under medical devices. The heel recommendation specifies a multilayer foam structure as well as silicone adhesive.\n\nTrap: The conformable silicone gel sheet sounds suitable, but silicone alone does not provide the recommended multilayer foam construction.\n\nReference · Hazzard 8e, ch. 46, pp. 682, 685 and International Pressure Injury Guideline, 4th ed., September 2026 Quick Reference Guide, PDF pp. 4, 9, 19–21, RKSP3, SK2, H4–H5 and DRPI6.",
+    "ref": "Hazzard 8e, ch. 46, pp. 682, 685 and International Pressure Injury Guideline, 4th ed., September 2026 Quick Reference Guide, PDF pp. 4, 9, 19–21, RKSP3, SK2, H4–H5 and DRPI6",
     "images": [],
     "topic": 10,
     "law": false,
@@ -249143,43 +249143,43 @@
       "release": "practice-rewrite-2",
       "route": "practice-rewrite",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 46",
-      "locator": "Hazzard 8e, ch. 46, pp. 682, 685 and International Pressure Injury Guideline, 4th ed., September 2026 Quick Reference Guide, PDF pp. 4, 9, 19, RKSP3, SK2, H4–H5",
+      "locator": "Hazzard 8e, ch. 46, pp. 682, 685 and International Pressure Injury Guideline, 4th ed., September 2026 Quick Reference Guide, PDF pp. 4, 9, 19–21, RKSP3, SK2, H4–H5 and DRPI6",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-15T21:30:03+00:00"
+      "changedAt": "2026-12-15T21:41:23+00:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". 9 fewer injuries.** Subtracting the treated rate of 3% from the comparison rate of 12% gives the heel-specific benefit."
+          "body": ". Soft silicone multilayer foam.** Preventive dressings supplement heel suspension and regular turns. Soft silicone adhesive foam is the preferred heel dressing."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". 4 fewer injuries.** The decline from 5% to 1% applies to the sacrum, which was also protected in this patient."
+          "body": ". A thin hydrocolloid dressing.** Thin hydrocolloid helps protect against friction. Its use under a tracheostomy flange addresses a different form of pressure exposure."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". 10 fewer injuries.** The number needed to treat of 10 concerns prevention of any pressure injury, a broader outcome."
+          "body": ". A transparent protective film.** A film addresses rubbing against linen, whereas the suspended heels are already clear of that contact."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". 12 fewer injuries.** The untreated heel injury rate was 12%, but 3% of protected patients still developed a heel injury."
+          "body": ". A conformable silicone gel sheet.** Silicone gel has a role under medical devices. The heel recommendation specifies a multilayer foam structure as well as silicone adhesive."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Diabetic sensory loss particularly endangers the heel. Heel injury incidence fell from 12% to 3% with preventive silicone foam, an absolute reduction of 9 percentage points.**\n"
+        "text": "**Diabetic sensory loss puts the heels at particular risk. For heel protection, choose a multilayered foam dressing with soft silicone adhesive.**\n"
       },
       {
         "options": [
@@ -249202,7 +249202,7 @@
         ]
       },
       {
-        "text": "\nTrap: The estimate of 10 fewer injuries borrows the combined outcome instead of using the heel rates.\n\nReference · Hazzard 8e, ch. 46, pp. 682, 685 and International Pressure Injury Guideline, 4th ed., September 2026 Quick Reference Guide, PDF pp. 4, 9, 19, RKSP3, SK2, H4–H5."
+        "text": "\nTrap: The conformable silicone gel sheet sounds suitable, but silicone alone does not provide the recommended multilayer foam construction.\n\nReference · Hazzard 8e, ch. 46, pp. 682, 685 and International Pressure Injury Guideline, 4th ed., September 2026 Quick Reference Guide, PDF pp. 4, 9, 19–21, RKSP3, SK2, H4–H5 and DRPI6."
       }
     ],
     "content_changed": true

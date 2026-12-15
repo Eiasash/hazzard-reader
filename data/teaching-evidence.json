@@ -81739,47 +81739,59 @@
       "firstSix": "Among the many choices is vancomycin",
       "sha256": "7cfc3b222a1f1230ddc865163c772a61b8174f960f8f6a13e500b2c5a1682fec"
     },
-    "question/mcq-20720facc0f100136614f57d/opening@22e3f750b8f784658144680dcb7bb1713f20d8596f302da6467d167b1e299f25": {
-      "source": "guidelines/IPIG-4th-ed-web-Nutrition-section.html",
-      "locator": "section: Implementation considerations (for all supplementation for promoting PI healing)",
-      "firstSix": "Serve supplement dose with an energy",
-      "sha256": "0a610c0d11d627edf31d387d9c4683fd8a4dccc70997414f5fc71d19cd999c7c"
+    "question/mcq-20720facc0f100136614f57d/key-note@15035de13070bb3e8d72d9754c04304860b38a733187e7da6e5adfa32cd5da47": {
+      "source": "Hazzard 8e",
+      "locator": "p. 692",
+      "firstSix": "Providing 30 to 35 kcal/kg of",
+      "sha256": "950116a40dd8a7228e559f0509cece04030615de3edb46f1736ec3897251b74a"
     },
-    "question/mcq-20720facc0f100136614f57d/opening@8311655073bfc402568271444ed870503efd388c1d4cd0be3b037a0dcd6f316a": {
-      "source": "guidelines/IPIG-4th-ed-web-Nutrition-section.html",
-      "locator": "section: Implementation considerations (for all supplementation for promoting PI healing)",
-      "firstSix": "Serve supplement dose with an energy",
-      "sha256": "0a610c0d11d627edf31d387d9c4683fd8a4dccc70997414f5fc71d19cd999c7c"
+    "question/mcq-20720facc0f100136614f57d/key-note@e5f1f2c168381e5396c8ac01aeebacfc87e869c0947b4724cce625abddba897f": {
+      "source": "guidelines/PMC11403384-WHS-pressure-ulcer-guidelines-2023-update-fulltext.xml",
+      "locator": "section: Guideline 2.4:",
+      "firstSix": "If dietary intake continues to be",
+      "sha256": "e571912d14313bf9fcf766cc0617ee3da995dc49f743614217c1da66f12144cd"
     },
-    "question/mcq-20720facc0f100136614f57d/option/0@a8ef2d15c87dba57fcb6ea80fbeff7e6ef86f6cb4ec0f98777b78d568bae00da": {
-      "source": "guidelines/IPIG-4th-ed-web-Nutrition-section.html",
-      "locator": "section: Implementation considerations (for all supplementation for promoting PI healing)",
-      "firstSix": "Serve supplement dose with an energy",
-      "sha256": "0a610c0d11d627edf31d387d9c4683fd8a4dccc70997414f5fc71d19cd999c7c"
+    "question/mcq-20720facc0f100136614f57d/opening@41d4cffb4a1417997d4b4ab4a2c09fdf9a88d0c87923d9114fc1c3b9dabe287f": {
+      "source": "guidelines/PMC11403384-WHS-pressure-ulcer-guidelines-2023-update-fulltext.xml",
+      "locator": "section: Guideline 2.4:",
+      "firstSix": "If dietary intake continues to be",
+      "sha256": "e571912d14313bf9fcf766cc0617ee3da995dc49f743614217c1da66f12144cd"
     },
-    "question/mcq-20720facc0f100136614f57d/option/1@e8ec9745ccd8cdd39e298631942d083863dbffc4548ca89a63389473572285d5": {
-      "source": "guidelines/IPIG-4th-ed-web-Nutrition-section.html",
-      "locator": "section: Nutritional Supplementation for Individuals with a Pressure Injury",
-      "firstSix": "These options are used when individuals",
-      "sha256": "cddbe97be7e396bc276f3ebe1f80affcc0359c6762041f0b5bacd622d5157d57"
+    "question/mcq-20720facc0f100136614f57d/opening@9e31d44c7a2f11140848dbc598a73d1599907ee7a43a6ffb340a528595849fe5": {
+      "source": "guidelines/PMC11403384-WHS-pressure-ulcer-guidelines-2023-update-fulltext.xml",
+      "locator": "section: Guideline 2.4:",
+      "firstSix": "If dietary intake continues to be",
+      "sha256": "e571912d14313bf9fcf766cc0617ee3da995dc49f743614217c1da66f12144cd"
     },
-    "question/mcq-20720facc0f100136614f57d/option/2@1726ff31d0c5a70bfa1ea03d25c1f5635a001f017095578853f9760120afe372": {
-      "source": "guidelines/IPIG-4th-ed-web-Nutrition-section.html",
-      "locator": "section: Implementation considerations (for all supplementation for promoting PI healing)",
-      "firstSix": "Recognize challenges in implementation including resource",
-      "sha256": "477dfa5c04fa15cf6a2282915be877edc9eb36e22050e2cd9d5c0393af052db8"
+    "question/mcq-20720facc0f100136614f57d/option/0@b68136e894f82b1f24201992864c73818a250bfefe1760eb44adf368ac76f8b5": {
+      "source": "guidelines/PMC11403384-WHS-pressure-ulcer-guidelines-2023-update-fulltext.xml",
+      "locator": "section: Guideline 2.4:",
+      "firstSix": "If dietary intake continues to be",
+      "sha256": "e571912d14313bf9fcf766cc0617ee3da995dc49f743614217c1da66f12144cd"
     },
-    "question/mcq-20720facc0f100136614f57d/option/3@d877133f8efb8a6c4dd4fdf0b7cbe14da1c9954e9a9c0beda8da88282b9155fa": {
-      "source": "guidelines/IPIG-4th-ed-web-Nutrition-section.html",
-      "locator": "section: Implementation considerations (for all supplementation for promoting PI healing)",
-      "firstSix": "Serve supplement dose with an energy",
-      "sha256": "0a610c0d11d627edf31d387d9c4683fd8a4dccc70997414f5fc71d19cd999c7c"
+    "question/mcq-20720facc0f100136614f57d/option/1@6d86cac63decaf9f09070997f8fcca3494a280e518afdd456b8f67bc7490f098": {
+      "source": "guidelines/PMC11403384-WHS-pressure-ulcer-guidelines-2023-update-fulltext.xml",
+      "locator": "section: Guideline 2.4:",
+      "firstSix": "If dietary intake continues to be",
+      "sha256": "e571912d14313bf9fcf766cc0617ee3da995dc49f743614217c1da66f12144cd"
     },
-    "question/mcq-20720facc0f100136614f57d/trap@f3cbd80ada93ef88267cf1f9e77fa405357aae8899e24c0de248535dc0de23f9": {
-      "source": "guidelines/IPIG-4th-ed-web-Nutrition-section.html",
-      "locator": "section: Implementation considerations (for all supplementation for promoting PI healing)",
-      "firstSix": "Serve supplement dose with an energy",
-      "sha256": "0a610c0d11d627edf31d387d9c4683fd8a4dccc70997414f5fc71d19cd999c7c"
+    "question/mcq-20720facc0f100136614f57d/option/2@37edf5fbbd6820a91a4f2189473ae2090dbee675896113dd1d6495a8150ba1de": {
+      "source": "guidelines/PMC11403384-WHS-pressure-ulcer-guidelines-2023-update-fulltext.xml",
+      "locator": "section: Guideline 2.4:",
+      "firstSix": "If dietary intake continues to be",
+      "sha256": "e571912d14313bf9fcf766cc0617ee3da995dc49f743614217c1da66f12144cd"
+    },
+    "question/mcq-20720facc0f100136614f57d/option/3@567a68277df942753e1022910d7a41cfc07d068daed0ae2e5483d8476c383834": {
+      "source": "guidelines/PMC11403384-WHS-pressure-ulcer-guidelines-2023-update-fulltext.xml",
+      "locator": "section: Guideline 2.4:",
+      "firstSix": "If dietary intake continues to be",
+      "sha256": "e571912d14313bf9fcf766cc0617ee3da995dc49f743614217c1da66f12144cd"
+    },
+    "question/mcq-20720facc0f100136614f57d/trap@e7e3e3a6a419a31a42b71273a6db9ec2df6f7868faeaf2768f434af788edc4d3": {
+      "source": "guidelines/PMC11403384-WHS-pressure-ulcer-guidelines-2023-update-fulltext.xml",
+      "locator": "section: Guideline 2.4:",
+      "firstSix": "If dietary intake continues to be",
+      "sha256": "e571912d14313bf9fcf766cc0617ee3da995dc49f743614217c1da66f12144cd"
     },
     "question/mcq-21255ba4f39019f88b3f3298/opening@4d0e1e00c308c18b1cc4e71a0f6dd096e47657ffeb11d7efb673b57b52094ede": {
       "source": "Hazzard 8e",
@@ -82045,47 +82057,65 @@
       "firstSix": "Although 18 to 48 of persons",
       "sha256": "c644c04df6d04d9838326a73911b40cfcba48dc64e31b8eb2e7cea814a6184ad"
     },
-    "question/mcq-27f42bd3893f5bfa6ac52a5e/opening@9bdcc300e60b1fdf517db5a40b3b20bd9ffd5775b9d5e9a38789ed20fe1b9dd2": {
+    "question/mcq-27f42bd3893f5bfa6ac52a5e/opening@25742addf9c15ed290fc4fbc8ddfc186bd92b57f41059ab5c9883c71f591eb62": {
+      "source": "guidelines/NPIAP-EPUAP-PPPIA-Quick-Reference-Guide-4th-ed-Sept-2026.pdf",
+      "locator": "PDF p. 19",
+      "firstSix": "Conditional recommendation Low Supported by Tiers",
+      "sha256": "a73c502a3373b7b5ae816eefd130b4878016a9b5c1a07ed72aba587e17fb386e"
+    },
+    "question/mcq-27f42bd3893f5bfa6ac52a5e/opening@a05ad65b7b71c6a8b6b1e32a87d2b9fc941f9a5b7ac92f9e08bafa6f406ee55d": {
       "source": "Hazzard 8e",
       "locator": "p. 682",
       "firstSix": "Lack of sensory perception from diabetic",
       "sha256": "cc6b15624843eae7c023f1e0fb0d3532deaa8da4dc9cb35fa28116f03a032075"
     },
-    "question/mcq-27f42bd3893f5bfa6ac52a5e/opening@eeaacdb487718f72c868e11a21e9060450769bbbc80280a0222b4ba909f63f86": {
-      "source": "Hazzard 8e",
-      "locator": "p. 685",
-      "firstSix": "Use of prophylactic silicone foam dressings",
-      "sha256": "421c448ae64f970027e3cfc0e77e602d01ebd2ccbf5f30d42068319dd0dc4790"
+    "question/mcq-27f42bd3893f5bfa6ac52a5e/option/0@280d709aa614962cb2c2c98a16448b93fd6ec11fa8e8f80ebe5aefa0eb07e9b5": {
+      "source": "guidelines/NPIAP-EPUAP-PPPIA-Quick-Reference-Guide-4th-ed-Sept-2026.pdf",
+      "locator": "PDF p. 19",
+      "firstSix": "Conditional recommendation Low Supported by Tiers",
+      "sha256": "a73c502a3373b7b5ae816eefd130b4878016a9b5c1a07ed72aba587e17fb386e"
     },
-    "question/mcq-27f42bd3893f5bfa6ac52a5e/option/0@747846b6cbf6960535084a434961b3971ef6d58845b11202db84382080affaeb": {
-      "source": "Hazzard 8e",
-      "locator": "p. 685",
-      "firstSix": "Use of prophylactic silicone foam dressings",
-      "sha256": "421c448ae64f970027e3cfc0e77e602d01ebd2ccbf5f30d42068319dd0dc4790"
+    "question/mcq-27f42bd3893f5bfa6ac52a5e/option/0@4ac005a301fd0f761a6ccd68ca8751e4c5ab2d66342c1b417ad69c58544272be": {
+      "source": "guidelines/NPIAP-EPUAP-PPPIA-Quick-Reference-Guide-4th-ed-Sept-2026.pdf",
+      "locator": "PDF p. 19",
+      "firstSix": "GPS Supported by indirect evidence clinical",
+      "sha256": "ea40be204b303458b0f7e71e092f87747d4674f7704970f76d3198b6fabb48f1"
     },
-    "question/mcq-27f42bd3893f5bfa6ac52a5e/option/1@6357690bb25865c2b29013502c66ad0087e05a2f3ca3486174aa7bdfab2f5956": {
+    "question/mcq-27f42bd3893f5bfa6ac52a5e/option/1@8d009dc2fc25dddc63e26ad700d6fb0b68639a48e6620b04fbc91dcaaa895164": {
       "source": "Hazzard 8e",
       "locator": "p. 685",
-      "firstSix": "Use of prophylactic silicone foam dressings",
-      "sha256": "421c448ae64f970027e3cfc0e77e602d01ebd2ccbf5f30d42068319dd0dc4790"
+      "firstSix": "Use of prophylactic silicone foam hydrocolloid",
+      "sha256": "133390732fadaa3ab3e40164f3c4ca678723110c4ca60475b0369cb36c0e5c89"
     },
-    "question/mcq-27f42bd3893f5bfa6ac52a5e/option/2@c4a7defad63953ec03db42e005aeb6e55ca4866b9366ee5515b1d017230c4077": {
+    "question/mcq-27f42bd3893f5bfa6ac52a5e/option/1@ff8b53e9e7144dee061c1c20ce48aa5ed30789096c34348f6c0946faf498abca": {
       "source": "Hazzard 8e",
       "locator": "p. 685",
-      "firstSix": "Use of prophylactic silicone foam dressings",
-      "sha256": "421c448ae64f970027e3cfc0e77e602d01ebd2ccbf5f30d42068319dd0dc4790"
+      "firstSix": "Use of a protective film such",
+      "sha256": "eba22e5aa30920d596ca02b4b5fb56352a1a3c72cbd57e2e4711c8a9af0e409e"
     },
-    "question/mcq-27f42bd3893f5bfa6ac52a5e/option/3@333a60d32f308a243e6272ca2f55812d5d52bb496f2dffd6d859979af69de397": {
+    "question/mcq-27f42bd3893f5bfa6ac52a5e/option/2@02498d1caeffd39530f59c1b0fc33a2a6c745a4dd2f6e48c78fa3980e64caaed": {
       "source": "Hazzard 8e",
       "locator": "p. 685",
-      "firstSix": "Use of prophylactic silicone foam dressings",
-      "sha256": "421c448ae64f970027e3cfc0e77e602d01ebd2ccbf5f30d42068319dd0dc4790"
+      "firstSix": "Use of a protective film such",
+      "sha256": "eba22e5aa30920d596ca02b4b5fb56352a1a3c72cbd57e2e4711c8a9af0e409e"
     },
-    "question/mcq-27f42bd3893f5bfa6ac52a5e/trap@cf321cf07ceceb49023a0d6c5bf2d4f80a5cd9bc8824dd5655c68c502906df6f": {
+    "question/mcq-27f42bd3893f5bfa6ac52a5e/option/3@0e7ba09e33ff319bd45b27ed1333b88a807dcd040be94867d4af0119eaee0186": {
+      "source": "guidelines/NPIAP-EPUAP-PPPIA-Quick-Reference-Guide-4th-ed-Sept-2026.pdf",
+      "locator": "PDF p. 19",
+      "firstSix": "Conditional recommendation Low Supported by Tiers",
+      "sha256": "a73c502a3373b7b5ae816eefd130b4878016a9b5c1a07ed72aba587e17fb386e"
+    },
+    "question/mcq-27f42bd3893f5bfa6ac52a5e/option/3@614bb68ac30d2ab33b4eea7307f6c294eaefc4b424f020f68a6713669b13f486": {
       "source": "Hazzard 8e",
       "locator": "p. 685",
-      "firstSix": "Use of prophylactic silicone foam dressings",
-      "sha256": "421c448ae64f970027e3cfc0e77e602d01ebd2ccbf5f30d42068319dd0dc4790"
+      "firstSix": "Use of prophylactic silicone foam hydrocolloid",
+      "sha256": "133390732fadaa3ab3e40164f3c4ca678723110c4ca60475b0369cb36c0e5c89"
+    },
+    "question/mcq-27f42bd3893f5bfa6ac52a5e/trap@eb85e27ce5c427c27d45bea19843f4311d6312fb2b749d2a6ddb2eb2349f2e1a": {
+      "source": "guidelines/NPIAP-EPUAP-PPPIA-Quick-Reference-Guide-4th-ed-Sept-2026.pdf",
+      "locator": "PDF p. 19",
+      "firstSix": "Conditional recommendation Low Supported by Tiers",
+      "sha256": "a73c502a3373b7b5ae816eefd130b4878016a9b5c1a07ed72aba587e17fb386e"
     },
     "question/mcq-2af37f8ea0870e86fe1d9bb2/opening@05b68c77d35c513ffc2e1d082d93cb06b0e99de49d0d3479d4910c3832e1ad33": {
       "source": "Hazzard 8e",
@@ -85081,53 +85111,47 @@
       "firstSix": "Suitable candidates for CIMT are patients",
       "sha256": "5714861518cb7913c3de12479de890d91c10ca54bb4cea5fd54e17c1c4f35ca6"
     },
-    "question/mcq-ff25275340a5e8a1d0040699/opening@4057dddd4bd221aac2a15ff20b10d38b8e070d0f6d603db38b592f47752954e1": {
-      "source": "Hazzard 8e",
-      "locator": "p. 681",
-      "firstSix": "Observations of an entire muscle have",
-      "sha256": "95f0bcd7ed9b4c353e4470c1a64b3f5dc7fca2a18442adaae8f14b54c468090c"
-    },
-    "question/mcq-ff25275340a5e8a1d0040699/opening@636aa79fc77734c1d573119d889edbd274b37c49803cb5986bdb113de9a61971": {
+    "question/mcq-ff25275340a5e8a1d0040699/opening@24111f4d9c85b56227b68334dda12683eca9752a1f0f1bc2f5cbda6cfa3311ab": {
       "source": "Hazzard 8e",
       "locator": "p. 681",
       "firstSix": "Muscle tissue is metabolically active and",
       "sha256": "2fd9690475af7dc8b2e27c0ba9ca4383b0f4f264961a0cc7cccce439003fb2e1"
     },
-    "question/mcq-ff25275340a5e8a1d0040699/option/0@f2e0512e09309d5fa07bea74b73e865ba4394b3b1659c6fc0b2233fa3df79ecc": {
-      "source": "Hazzard 8e",
-      "locator": "p. 681",
-      "firstSix": "Observations of an entire muscle have",
-      "sha256": "95f0bcd7ed9b4c353e4470c1a64b3f5dc7fca2a18442adaae8f14b54c468090c"
+    "question/mcq-ff25275340a5e8a1d0040699/opening@7676900f780705e1567e42ccf8fa2824caced7cf6ac8fced98eb1b501f29b148": {
+      "source": "guidelines/NPIAP-EPUAP-PPPIA-Quick-Reference-Guide-4th-ed-Sept-2026.pdf",
+      "locator": "PDF p. 7",
+      "firstSix": "When there is a transition of",
+      "sha256": "a3682968738493d66e93dd861aac0f19ff2217771382b57ce189662bbf236f5c"
     },
-    "question/mcq-ff25275340a5e8a1d0040699/option/1@8c9b36680110ca2759b1a9959b8d0fc6f200ac2a637da182f7da76515bcbd9f6": {
-      "source": "Hazzard 8e",
-      "locator": "p. 681",
-      "firstSix": "Observations of an entire muscle have",
-      "sha256": "95f0bcd7ed9b4c353e4470c1a64b3f5dc7fca2a18442adaae8f14b54c468090c"
+    "question/mcq-ff25275340a5e8a1d0040699/option/0@0a3ef734ddcad36313fd89d5092b07b61fb1d0e89117cb128716794733674407": {
+      "source": "guidelines/NPIAP-EPUAP-PPPIA-Quick-Reference-Guide-4th-ed-Sept-2026.pdf",
+      "locator": "PDF p. 7",
+      "firstSix": "When there is a transition of",
+      "sha256": "a3682968738493d66e93dd861aac0f19ff2217771382b57ce189662bbf236f5c"
     },
-    "question/mcq-ff25275340a5e8a1d0040699/option/2@29e50d0020f2d5c0f28f3e1e054f0845934dbaaad3051465e14729f0a55bf266": {
-      "source": "Hazzard 8e",
-      "locator": "p. 681",
-      "firstSix": "Observations of an entire muscle have",
-      "sha256": "95f0bcd7ed9b4c353e4470c1a64b3f5dc7fca2a18442adaae8f14b54c468090c"
+    "question/mcq-ff25275340a5e8a1d0040699/option/1@3acbd67b65bc578e8d0e3870411cb537a54f847949a42edb38a33342979f2e14": {
+      "source": "guidelines/NPIAP-EPUAP-PPPIA-Quick-Reference-Guide-4th-ed-Sept-2026.pdf",
+      "locator": "PDF p. 7",
+      "firstSix": "GPS Clinical expertise N/A STA6 It",
+      "sha256": "314e4b923f33dabc509cacb84ebe490334c7431a1acfb7286182e932da662263"
     },
-    "question/mcq-ff25275340a5e8a1d0040699/option/2@700ca8e013458192cbfc12c2b89910258f948ba855842a5fca290bb22abcc559": {
-      "source": "Hazzard 8e",
-      "locator": "p. 681",
-      "firstSix": "Observing single muscle cells has demonstrated",
-      "sha256": "28f2ac84795c36ad48583a89fac4bf8671c22192c4fba07e575ea30ce100d257"
+    "question/mcq-ff25275340a5e8a1d0040699/option/2@8919480056456f68fd9df28a6667fc435ec81dddc4ffb9b02e966df30c2a34c6": {
+      "source": "guidelines/NPIAP-EPUAP-PPPIA-Quick-Reference-Guide-4th-ed-Sept-2026.pdf",
+      "locator": "PDF p. 7",
+      "firstSix": "When there is a transition of",
+      "sha256": "a3682968738493d66e93dd861aac0f19ff2217771382b57ce189662bbf236f5c"
     },
-    "question/mcq-ff25275340a5e8a1d0040699/option/3@aa210661da40c6a18a0137f7a2ee0f98635d22adcc380654c30d8b0378e43f3a": {
+    "question/mcq-ff25275340a5e8a1d0040699/option/3@bb877c9f92a2de1525d9c10fbfe7eb5653601af1c97abd8906e7f600bc37390c": {
       "source": "Hazzard 8e",
-      "locator": "p. 681",
-      "firstSix": "Observations of an entire muscle have",
-      "sha256": "95f0bcd7ed9b4c353e4470c1a64b3f5dc7fca2a18442adaae8f14b54c468090c"
+      "locator": "p. 683",
+      "firstSix": "In acute care hospitals risk assessment",
+      "sha256": "a6aa8ce8eec726b0e94575afe028f0252d9cd950054d90b8dbbdcc527c7a9360"
     },
-    "question/mcq-ff25275340a5e8a1d0040699/trap@36fe37c693bbf44e57f77b702c0a6ed2bc8619aa5fd63e96f4933108e8c386b0": {
-      "source": "Hazzard 8e",
-      "locator": "p. 681",
-      "firstSix": "Observations of an entire muscle have",
-      "sha256": "95f0bcd7ed9b4c353e4470c1a64b3f5dc7fca2a18442adaae8f14b54c468090c"
+    "question/mcq-ff25275340a5e8a1d0040699/trap@25449070092108d1e471fc5e7b77e436402ae5719c59e66708194c3c9cf724d2": {
+      "source": "guidelines/NPIAP-EPUAP-PPPIA-Quick-Reference-Guide-4th-ed-Sept-2026.pdf",
+      "locator": "PDF p. 7",
+      "firstSix": "GPS Clinical expertise N/A STA6 It",
+      "sha256": "314e4b923f33dabc509cacb84ebe490334c7431a1acfb7286182e932da662263"
     }
   },
   "corrections": {
@@ -85645,7 +85669,7 @@
     },
     "question/mcq-20720facc0f100136614f57d": {
       "issue": "rewrite-2/nutrition-obvious-alternatives",
-      "change": "0f5eae125c4b8f0d84a10de2ea3b81dea3988eb38278e029df72323a78358bfb"
+      "change": "1dbfef1f4de04312dd03c0dd09a23557658c839a95ce91e5bac437678f94c8b0"
     },
     "question/mcq-21655115594c8fb8b74ecb68": {
       "change": "c0db92163c2fc7ead25c280db147f9e4ee16ac4b1789965a07863f37ddb1fdb3",
@@ -91617,7 +91641,7 @@
     },
     "question/mcq-27f42bd3893f5bfa6ac52a5e": {
       "issue": "rewrite-2/foam-prevention-recall",
-      "change": "551e9d9166c0e2acd53c340e5db74af7505c862296f67838ebfb734dca57872a"
+      "change": "d3435808913cc2cff196bfe1c2b803eb7265210f2062d2471de4065830dd1563"
     },
     "question/mcq-2c222ff05e233d6a6fe09f61": {
       "change": "04408fa19b5f3a92f4bfdd74cfe7a195282234c00e3e901071ed94849ea4b441",
@@ -95108,8 +95132,8 @@
       "change": "ab01ad87be84e1dc62682cf8ef8c4c256788c892b1156efdb7df169c9f630a0f"
     },
     "question/mcq-ff25275340a5e8a1d0040699": {
-      "issue": "rewrite-2/muscle-strain-recall",
-      "change": "93810976c8a983d5dcbbf469369b431bcb9dca58e6a060eb07ea0f5e7c1e359f"
+      "issue": "rewrite-2/perioperative-pressure-check",
+      "change": "dec41538a95b059c95b5a2cb2be2513d7febc13f350fef5987ffa35c2bf1deb2"
     }
   }
 }
