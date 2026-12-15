@@ -1555,7 +1555,7 @@
     "id": "ch58-proactive-consultation",
     "chapter": "58",
     "front": "What did the randomized hip-fracture prevention trial measure?",
-    "back": "Proactive geriatric consultation lowered delirium from 50% to 32% (relative risk 0.64) versus usual care. In hip-fracture prevention, this corresponds to an approximate 40% risk reduction; benefit reflects multicomponent care rather than a single component.",
+    "back": "Proactive geriatric consultation lowered delirium from 50% to 32% (relative risk 0.64) versus usual care. The chapter summary states this as a 40% risk reduction; benefit reflects multicomponent care, not a single component.",
     "page": 887,
     "anchor": "ch58-consultation",
     "questionIds": [
@@ -7303,7 +7303,7 @@
     "id": "ch15-cam-baseline",
     "chapter": "15",
     "front": "After a hip fracture a nursing-home resident is drowsy, disoriented, and fails months backward. Why can neither CAM nor UB-2 alone diagnose delirium yet?",
-    "back": "Both CAM and 4AT require collateral history for acute onset or fluctuating course (CAM Feature 1). UB-2 is only a two-item screen that triggers 3D-CAM. On the 4AT, a score of 4 or higher suggests possible delirium and 1–3 suggests possible cognitive impairment, so collateral acute-change assessment determines final classification.",
+    "back": "Both lack collateral acute-fluctuation history (CAM Feature 1); UB-2 only triggers 3D-CAM. 4AT subtotal 3 (1–3) needs <10 s alertness and collateral history.",
     "page": 211,
     "anchor": "exam-p211-mcq-8c8695c6e0e9292f086c2501",
     "questionIds": [
