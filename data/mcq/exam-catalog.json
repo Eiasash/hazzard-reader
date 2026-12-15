@@ -200,6 +200,9 @@
           1075
         ],
         "edition": 8
+      },
+      "readerMapping": {
+        "bankChapter": "68"
       }
     },
     "22": {
@@ -1522,7 +1525,7 @@
         "release": "v75"
       },
       "readerMapping": {
-        "bankChapter": "97"
+        "bankChapter": "39"
       }
     },
     "84": {
@@ -3655,7 +3658,10 @@
       "duplicates": [],
       "q": "בת 85, ברקע דיכאון, פרפור עליות התקפי, היפרליפידמיה. אושפזה במחלקת פנימית גריאטרית בתמונה קלינית של דלקת ריאות. תרופות: ECITRALOPAM 30 mg X1; AMIODARONE 200 mg X1; RIVAROXABAN 15 mg X1. הותחל טיפול ב- LEVOFLOXACIN (TAVANIC). יומיים לאחר האשפוז היא נמצאת מחוסרת הכרה במיטתה. הממצא במוניטור מופיע בתמונה 3. מספר תרופות אותן החולה מקבלת יכולות לגרום לתופעה זו. איזו תרופה לא גורמת לתופעה?",
       "explanation": "ריווארוקסבן (Rivaroxaban) הוא מעכב ישיר של פקטור Xa, ומנגנון פעולתו הוא אנטי-קואגולנטי בלבד — הוא אינו משפיע כלל על מוליכות חשמלית בלב, על מרווח ה-QT, ואינו קשור בשום מנגנון להארכת רפולריזציה חדרית. לפיכך, הוא **אינו תורם** להתפתחות Torsades de Pointes ואחראי לתשובה הנכונה.\n\n---\n\n**מדוע שאר התרופות כן תורמות:**\n\n**אמיודארון (A):** זהו נוגד הפרעות קצב מסוג III הידוע ביותר כמאריך מרווח QT. מנגנונו כולל חסימת ערוצי אשלגן (IKr), מה שמביא להארכה משמעותית של פוטנציאל הפעולה ויצירת אחרפוטנציאלים מוקדמים (EADs) — הבסיס הפתופיזיולוגי של Torsades. אמיודארון הוא גם מעכב חזק של CYP3A4 ו-CYP2C9, מה שמגביר רמות של תרופות נוספות. חשוב לציין כי למרות הארכת QT, Torsades עם אמיודארון פחות שכיח יחסית בהשוואה לנוגדי הפרעות קצב אחרים מסיבות מורכבות — אך הוא ודאי תורם במצב זה.\n\n**אסציטלופרם (B):** ה-SSRI מסוג זה הוא מבין ה-SSRIs בעל הפוטנציאל **הגבוה ביותר** להארכת QT, בשל חסימה ישירה של ערוץ IKr (hERG). ה-FDA הנפיק אזהרה ספציפית על כך, במיוחד במינונים גבוהים ובקשישים. בשילוב עם תרופות נוספות המאריכות QT, הסיכון הוא סינרגיסטי.\n\n**לבופלוקסצין (C):** פלואורוקינולונים, ובמיוחד לבופלוקסצין, הם גורם קלאסי ומוכר להארכת QT והשראת Torsades. גם כאן המנגנון כולל חסימת ערוץ IKr. בגיל מבוגר, עם ירידה בקצב הסינוס, היפוקלמיה, ובשילוב תרופות נוספות כבמקרה זה — הסיכון מוגבר באופן משמעותי.\n\n---\n\n**פנינה קלינית / טיפ לבחינה:**\n\nבמטופל גריאטרי עם Torsades de Pointes, יש לבצע סקר שיטתי של **כל** התרופות המאריכות QT באמצעות כלים כגון CredibleMeds/AzCERT. השילוב הקלאסי המסוכן הוא: אמיודארון + אנטיביוטיקה מהמשפחה הפלואורוקינולונית + SSRI — שלושה חוסמי IKr בו-זמנית. ריווארוקסבן ושאר NOACs **לעולם** אינם מאריכים QT ואין לבלבל בין תפקידם האנטי-קואגולנטי לבין השפעה אלקטרופיזיולוגית.",
-      "explanationReviewNote": "the official key is D; the original source text is being checked."
+      "explanationReviewNote": "the official key is D; the original source text is being checked.",
+      "readerMapping": {
+        "bankChapter": "45"
+      }
     },
     "174": {
       "id": "mcq-08e57c41fba38974834cfcc7",
@@ -3695,6 +3701,9 @@
         "edition": 8,
         "status": "Sentence-level source-image corrections; original IMA 7e bibliography retained. Review notes identify unresolved passages.",
         "release": "v75"
+      },
+      "readerMapping": {
+        "bankChapter": "88"
       }
     },
     "176": {
@@ -4463,7 +4472,8 @@
             "anchor": "ch46s-asteatotic-eczema",
             "label": "Asteatotic eczema, DermNet"
           }
-        ]
+        ],
+        "bankChapter": "46"
       }
     },
     "3153": {
@@ -5155,7 +5165,10 @@
       "fromBasic": false,
       "duplicates": [
         2506
-      ]
+      ],
+      "readerMapping": {
+        "bankChapter": "66"
+      }
     },
     "3185": {
       "id": "mcq-f61f4503b91e103bbd6d96d0",
@@ -6806,7 +6819,8 @@
             "text": "Delayed hydrocephalus presents several days to weeks after the SAH",
             "rangeText": "Delayed hydrocephalus presents several days to weeks after the SAH"
           }
-        }
+        },
+        "bankChapter": "62"
       }
     },
     "3252": {
@@ -9821,8 +9835,8 @@
         2736
       ],
       "explanation": "קלוזפין (לפונקס) ידוע כגורם לנויטרופניה ואגרנולוציטוזיס, וזו תופעת הלוואי החמורה ביותר הקשורה לתרופה זו. השכיחות של אגרנולוציטוזיס (נויטרופילים מתחת ל-500/מ\"מ³) עומדת על כ-1–2% מהמטופלים. בגלל סיכון זה, כל מטופל המקבל קלוזפין חייב להיות במעקב המטולוגי קפדני: בטבלה 60-8 מצוין ניטור דם שבועי בששת החודשים הראשונים (Hazzard 8e p.928); אין להוסיף כאן לוח מעקב מאוחר שלא אומת. על פי עקרונות הפסיכוגריאטריה ב-Hazzard's Geriatric Medicine, קלוזפין שמורה לטיפול בפסיכוזה עמידה לטיפול או לפסיכוזה הקשורה למחלת פרקינסון, דווקא בשל פרופיל תופעות הלוואי הקשות שלה ויתרונה בהיעדר תופעות חוץ-פירמידאליות משמעותיות.\n\n**מדוע שאר התשובות שגויות:**\n\n**תשובה א'** — קווטיאפין (סרוקוול) ידוע דווקא כגורם לנמנום וסדציה ניכרת, ולא לעוררות. זוהי תופעת הלוואי הנפוצה ביותר שלו, הנובעת מאנטגוניזם היסטמינרגי (H1) חזק. אצל קשישים, ההשפעה המרדימה עלולה להגביר סיכון לנפילות ולבלבול, ולכן יש להתחיל במינונים נמוכים מאוד.\n\n**תשובה ב'** — אולנזפין (זיפרקסה) גורם דווקא לעלייה במשקל, לא לירידה. תרופה זו קשורה לסיכון מטבולי גבוה: עלייה משמעותית במשקל, עמידות לאינסולין והתפתחות סוכרת מסוג 2. עלייה במשקל נובעת מאנטגוניזם על קולטני H1 ומוסקריניים, וכן מהשפעה על קולטני סרוטונין 5-HT2C. אצל קשישים תוצאה מטבולית זו בעלת משמעות קלינית רבה.\n\n**תשובה ד'** — הלופרידול (הלידול) אינו ידוע בעיקר כגורם לבחילות. תופעות הלוואי המאפיינות אותו הן תופעות חוץ-פירמידאליות (EPS): פרקינסוניזם, אקתיסיה, דיסטוניה חריפה ודיסקינזיה טרדיבית. בגריאטריה, הלופרידול אף קשור לסיכון מוגבר לתמותה ולאירועים מוחיים בחולי דמנציה.\n\n**פנינה קלינית:** בבחינות, זכרו את הכלל: \"קלוזפין = ספירת דם\". כל שאלה הנוגעת לאגרנולוציטוזיס או מעקב המטולוגי בטיפול אנטי-פסיכוטי — התשובה היא קלוזפין. זוהי תרופה יחידה בקטגוריה שבה ניטור דם חובה על פי פרוטוקול ממשלתי מחייב.",
-      "readerReference": "Hazzard 8e · p. 928,946-947",
-      "referenceNote": "The official list cites Chapter 58 p889. The pharmacology in the explanation also draws on Chapter 60 p928 and Chapter 61 pp946–947.",
+      "readerReference": "Hazzard 8e · p. 928 · Table 60-8",
+      "referenceNote": "The official list cites Chapter 58 p. 889, which does not discuss clozapine or agranulocytosis. Antipsychotic side effects including clozapine neutropenia are taught in Chapter 60, p. 928, Table 60-8.",
       "topics": [
         49
       ],
@@ -9833,11 +9847,24 @@
         "namedChapters": [
           "58"
         ],
+        "chapters": [
+          "60"
+        ],
+        "citationOnly": [
+          889
+        ],
         "supportPages": [
-          928,
-          946,
-          947
-        ]
+          928
+        ],
+        "tables": [
+          "60-8"
+        ],
+        "passages": {
+          "928": {
+            "text": "Table 60-8",
+            "imageFile": "hazzard8e_ch60_table60-8_p928.webp"
+          }
+        }
       }
     },
     "3341": {
@@ -11285,7 +11312,7 @@
           "87"
         ],
         "tables": [
-          "87-4"
+          "87-9"
         ],
         "supportPages": [
           1374
@@ -11737,8 +11764,7 @@
           "64"
         ],
         "chapters": [
-          "60",
-          "64"
+          "60"
         ],
         "tables": [
           "60-4"
@@ -13311,13 +13337,15 @@
           "68"
         ],
         "tables": [
-          "68-3"
+          "68-8"
         ],
         "passages": {
           "1064": "Tricyclic antidepressants (TCAs) and serotonin-norepinephrine reuptake inhibitors (SNRIs) ca",
           "1063": "Table 68-8"
         }
-      }
+      },
+      "readerReference": "Hazzard 8e · pp. 1063–1064 · Table 68-8",
+      "referenceNote": "The IMA bibliography prints Table 68-3 (Unidimensional Scales for Pain Measurement, p. 1059). The coanalgesic medications table on pp. 1063–1064 listing duloxetine is Table 68-8. The original citation is preserved."
     },
     "3440": {
       "id": "mcq-14024c36301bd94117cfdcb6",
@@ -15448,7 +15476,8 @@
             "anchor": "ch72-il-capacity",
             "label": "ארבע יכולות קליניות וכשרות משפטית"
           }
-        ]
+        ],
+        "bankChapter": "10"
       }
     },
     "3503": {
@@ -16029,7 +16058,8 @@
             "text": "Anticholinergic effects may increase risk of delirium",
             "rangeText": "Anticholinergic effects may increase risk of delirium"
           }
-        }
+        },
+        "bankChapter": "60"
       }
     },
     "3520": {
@@ -18141,8 +18171,7 @@
           "68"
         ],
         "chapters": [
-          "67",
-          "68"
+          "67"
         ],
         "passages": {
           "1048": {
@@ -22451,7 +22480,7 @@
         "question": 102,
         "encoding": "Lossless WebP; original dimensions and pixels preserved"
       },
-      "referenceNote": "IMA names Chapter 59 and pp. 945-946. Those pages are in Chapter 61 and concern Parkinson therapy. The dementia drug and cardiac reasoning are given separately in the explanation.",
+      "referenceNote": "IMA prints Chapter 59 pp. 945–946, which are in Chapter 61 (Parkinson therapy). Donepezil-induced bradycardia, atrioventricular block, and syncope are taught in Chapter 59, pp. 911–912, Table 59-7.",
       "readerMapping": {
         "printedPages": [
           945,
@@ -22468,12 +22497,17 @@
           946
         ],
         "supportPages": [
+          911,
           912
         ],
         "passages": {
           "912": "Table 59-7"
-        }
-      }
+        },
+        "tables": [
+          "59-7"
+        ]
+      },
+      "readerReference": "Hazzard 8e · ch. 59 · pp. 911–912 · Table 59-7"
     },
     "4896": {
       "id": "mcq-169ad641559c80a2d32e67e4",
@@ -22541,7 +22575,8 @@
       "chapterTitle": "Harrison 22e ch. 41 – Hemoptysis",
       "topic": 21,
       "mockEligible": false,
-      "referenceSource": "IMA 2026-Jun Basic reference list, Q105"
+      "referenceSource": "IMA 2026-Jun Basic reference list, Q105",
+      "referenceNote": "The IMA bibliography prints Harrison ch. 41 p. 275 (off by one). The chronic bronchitis bacterial superinfection passage (H. influenzae, S. pneumoniae, M. catarrhalis) is on Harrison 22e ch. 41, p. 274."
     },
     "4899": {
       "id": "mcq-b0d89d8a46116a81fe73db67",
@@ -25106,7 +25141,15 @@
       "chapterTitle": "Harrison 22e ch. 316 – Cardiogenic Shock and Pulmonary Edema",
       "topic": 18,
       "mockEligible": false,
-      "referenceSource": "IMA 2024-Sep Basic reference list, Q109"
+      "referenceSource": "IMA 2024-Sep Basic reference list, Q109",
+      "referenceNote": "Official reference cites Harrison 21e ch. 305 p. 2256 (Cardiogenic Shock and Pulmonary Edema), which corresponds to Harrison 22e ch. 316 (pp. 2325–2331).",
+      "readerMapping": {
+        "bankChapter": "ima-harrison-22e-ch316",
+        "bankChapterTitle": "Harrison 22e ch. 316 – Cardiogenic Shock and Pulmonary Edema",
+        "harrisonChapters": [
+          "316"
+        ]
+      }
     },
     "5003": {
       "id": "mcq-6655a23a9c4d6fc4c36f3cf9",
@@ -25171,7 +25214,15 @@
       "chapterTitle": "Harrison 22e ch. 295 – Approach to the Patient with Disease of the Respiratory System",
       "topic": 21,
       "mockEligible": false,
-      "referenceSource": "IMA 2024-Sep Basic reference list, Q111"
+      "referenceSource": "IMA 2024-Sep Basic reference list, Q111",
+      "referenceNote": "Official reference cites Harrison 21e ch. 284 p. 2132 (Approach to the Patient with Disease of the Respiratory System), which corresponds to Harrison 22e ch. 295 (p. 2200).",
+      "readerMapping": {
+        "bankChapter": "ima-harrison-22e-ch295",
+        "bankChapterTitle": "Harrison 22e ch. 295 – Approach to the Patient with Disease of the Respiratory System",
+        "harrisonChapters": [
+          "295"
+        ]
+      }
     },
     "5005": {
       "id": "mcq-198ab646e7008a77fe305c2e",
@@ -25577,8 +25628,11 @@
             "anchor": "law-card-ima-harrison-22e-ch246",
             "label": "Harrison 22e, ch. 246 Physical Examination of the Cardiovascular System"
           }
-        ]
-      }
+        ],
+        "bankChapter": "ima-harrison-22e-ch246",
+        "bankChapterTitle": "Harrison 22e ch. 246 – Physical Examination of the Cardiovascular System"
+      },
+      "referenceNote": "Official reference cites Harrison 21e ch. 239 pp. 1821–1822 (Physical Examination of the Cardiovascular System), which corresponds to Harrison 22e ch. 246 (pp. 1865–1867)."
     },
     "5023": {
       "id": "mcq-fd62ae6e9175c023e5245b39",
@@ -26332,7 +26386,15 @@
       "chapterTitle": "Harrison 22e ch. 370 – Rheumatoid Arthritis",
       "topic": 54,
       "mockEligible": false,
-      "referenceSource": "IMA 2024-May Basic reference list, Q112"
+      "referenceSource": "IMA 2024-May Basic reference list, Q112",
+      "referenceNote": "Official reference cites Harrison 21e ch. 370 p. 2851 (Approach to Articular and Musculoskeletal Disorders), which corresponds to Harrison 22e ch. 382 (pp. 2941, 2945).",
+      "readerMapping": {
+        "bankChapter": "ima-harrison-22e-ch382",
+        "bankChapterTitle": "Harrison 22e ch. 382 – Approach to Articular and Musculoskeletal Disorders",
+        "harrisonChapters": [
+          "382"
+        ]
+      }
     },
     "5056": {
       "id": "mcq-0cb5ebbfdf9b6fcfbc2a7d24",
@@ -27067,6 +27129,25 @@
         "height": 448
       },
       "readerMapping": {
+        "printedPages": [
+          1709
+        ],
+        "namedChapters": [
+          "106"
+        ],
+        "chapters": [
+          "106"
+        ],
+        "tables": [
+          "106-6"
+        ],
+        "bankChapter": "106",
+        "passages": {
+          "1709": {
+            "text": "Table 106-6",
+            "imageFile": "hazzard8e_ch106_table-106-6_p1709.webp"
+          }
+        },
         "relatedTeaching": [
           {
             "chapter": "articles",
@@ -27074,7 +27155,8 @@
             "label": "Harrison 22e, ch. 149 Treatment and Prophylaxis of Bacterial Infections"
           }
         ]
-      }
+      },
+      "referenceNote": "The IMA bibliography misprints Harrison for Hazzard. Chapter 106, p. 1709, Table 106-6 is in Hazzard 8e (Urinary Tract Infections) and lists QT prolongation for ciprofloxacin."
     },
     "5087": {
       "id": "mcq-3db8f79d6c1ea4dc3c778d48",
@@ -27353,7 +27435,7 @@
       "topic": 24,
       "mockEligible": false,
       "referenceSource": "IMA 2023-Jun Basic reference list, Q105",
-      "referenceNote": "Official reference reads Hazzard 1829-1830, which does not match Hazzard 8e; chapter assigned by topic.",
+      "referenceNote": "Official reference prints Hazzard 1829–1830 (misprint for Harrison 21e pp. 1829–1830, Electrocardiography; Hazzard 8e ends at p. 1740). Mapped to Harrison 22e ch. 247 (pp. 1874–1875, Figure 247-15).",
       "imageSource": {
         "file": "2023/images.pdf",
         "url": "https://ima-files.s3.amazonaws.com/639908_4a095bbd-318d-4d76-bb2c-bb60d3cc414e.pdf",
@@ -27373,17 +27455,8 @@
         "height": 692
       },
       "readerMapping": {
-        "printedPages": [
-          1829,
-          1830
-        ],
-        "topicOnly": true,
-        "chapters": [
-          "82"
-        ],
-        "supportPages": [
-          1270,
-          1271
+        "harrisonChapters": [
+          "247"
         ],
         "bankChapter": "ima-harrison-22e-ch247",
         "bankChapterTitle": "Harrison 22e ch. 247 – Electrocardiography"
@@ -27725,27 +27798,18 @@
       "topic": 24,
       "mockEligible": false,
       "referenceSource": "IMA 2023-Jun Basic reference list, Q116",
-      "referenceNote": "The IMA bibliography names Hazzard pp. 434–435. These Chapter 30 pages discuss nutritional support. The separate teaching passage for uremic burr cells is Harrison 21e, Chapter 63, p. 434, Figure 63-10.",
+      "referenceNote": "The IMA bibliography prints Hazzard pp. 434–435 (misprint for Harrison 21e ch. 63 pp. 434–435; Hazzard 8e pp. 434–435 are in Chapter 30 Nutrition). Uremic burr cells (echinocytes) are taught in Harrison 22e ch. 65, p. 440, Figure 65-16, and ch. 66, pp. 445–446.",
       "readerMapping": {
-        "printedPages": [
-          434,
-          435
+        "harrisonChapters": [
+          "66"
         ],
-        "topicOnly": false,
-        "chapters": [
-          "83"
-        ],
-        "citationOnly": [
-          434,
-          435
-        ],
-        "supportPages": [],
-        "passages": {},
+        "bankChapter": "ima-harrison-22e-ch65",
+        "bankChapterTitle": "Harrison 22e ch. 65 – Interpreting Peripheral Blood Smears",
         "relatedTeaching": [
           {
             "chapter": "83",
             "anchor": "ch83-harrison-burr",
-            "label": "Harrison 21e, ch. 63, p. 434, Figure 63-10"
+            "label": "Harrison 22e, ch. 65, p. 440, Figure 65-16 (uremic burr cells)"
           }
         ]
       }
@@ -28554,7 +28618,7 @@
       "topic": 55,
       "mockEligible": false,
       "referenceSource": "IMA 2023-Jun Basic reference list, Q141",
-      "referenceNote": "Official reference reads Hazzard 118, Table 17-1, which does not match Hazzard 8e; chapter assigned by topic.",
+      "referenceNote": "Official reference prints Hazzard p. 118 Table 17-1 (misprint for Harrison 21e p. 118 Table 17-1; Harrison 22e ch. 18, p. 126, Table 18-4). Mapped to Hazzard 8e ch. 102 (pp. 1630–1631, 1636, Table 102-7).",
       "readerMapping": {
         "printedPages": [
           118
@@ -28564,7 +28628,7 @@
           "102"
         ],
         "tables": [
-          "17-1"
+          "102-7"
         ],
         "citationOnly": [
           118
