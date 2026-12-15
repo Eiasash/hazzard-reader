@@ -137,13 +137,15 @@ Tinnitus, dizziness, vertigo, or Raynaud (under) | 20% | p. 1644
 
 Patients can spend long hours in bed yet wake unrefreshed. Ask plainly about unrefreshing sleep, witnessed apneas, and leg symptoms. Do not blame all nighttime complaints on fibromyalgia. Sleep hygiene cannot replace evaluation for a primary sleep disorder.
 
-Clinical complaints mirror trouble falling asleep, staying asleep, and early-morning awakening. A 2017 polysomnography meta-analysis confirmed shorter total sleep and lower sleep efficiency than healthy controls. Patients also showed greater wake after sleep onset, more stage 1 sleep, and less slow-wave sleep.
+Clinical complaints mirror trouble falling asleep, staying asleep, and early-morning awakening.
+
+> Current practice (not the book): A polysomnography meta-analysis by Wu and colleagues confirmed shorter total sleep and lower sleep efficiency than healthy controls. Patients also showed greater wake after sleep onset, more stage 1 sleep, and less slow-wave sleep.
 
 <a id="p1649"></a>
 
 ![Table 103-4, p1649](hazzard8e_ch103_table103-4_p1649.webp)
 
-<p class="section-sources">Sources: <a href="?chapter=103#p1646">Hazzard p. 1646</a>, <a href="?chapter=103#p1649">p. 1649</a></p>
+<p class="section-sources">Sources: <a href="?chapter=103#p1646">Hazzard p. 1646</a>, <a href="?chapter=103#p1649">p. 1649</a>; Wu et al., J Psychosom Res 2017</p>
 
 ## Assessment and differential diagnosis
 
@@ -220,9 +222,9 @@ SNRIs can raise blood pressure, so monitor vital signs. Taking doses with food a
 | Milnacipran | Start 12.5 mg/day → 50 mg twice daily (authors avoid in older adults due to limited data) | Higher grade (++) for fatigue and HRQOL; lower grade (+) for pain, sleep, and mood; headache, nausea |
 | Venlafaxine | 75–100 mg/day (<a href="?chapter=103#book-table-103-6">Table 103-6</a>) | Monitor blood pressure, hepatotoxicity, and discontinuation symptoms |
 
-> Current practice (not the book): Start duloxetine at 30 mg daily for 1 week, then 60 mg. Avoid in chronic liver disease, cirrhosis, or creatinine clearance (CrCl) below 30 mL/min (AGS Beers Criteria).
+> Current practice (not the book): Start duloxetine at 30 mg daily for 1 week, then 60 mg (Cymbalta label). Avoid in chronic liver disease or cirrhosis (Cymbalta label), or at creatinine clearance (CrCl) below 30 mL/min (AGS Beers Criteria).
 
-> Current practice (not the book): Halve milnacipran maintenance to 25 mg twice daily at CrCl 5–29 mL/min, and avoid in end-stage renal disease. Cut venlafaxine 25%–50% at CrCl 30–89 mL/min and ≥50% in severe renal impairment.
+> Current practice (not the book): Halve milnacipran maintenance to 25 mg twice daily at CrCl 5–29 mL/min, and avoid in end-stage renal disease (Savella label). Cut venlafaxine 25%–50% at CrCl 30–89 mL/min and ≥50% in severe renal impairment (<30 mL/min or hemodialysis; Effexor XR label; European SmPCs use different GFR thresholds).
 
 Favoring an SNRI over a TCA reflects tolerability, not a mandate to medicate every new patient. When severe generalized pain coexists with depression, duloxetine is a reasonable choice. Titrate slowly to detect intolerance while maintaining education and graded activity.
 
@@ -230,7 +232,7 @@ Favoring an SNRI over a TCA reflects tolerability, not a mandate to medicate eve
 
 Selective serotonin reuptake inhibitors (SSRIs) may be less effective than SNRIs for chronic pain. Some clinicians still find them better for depression and better tolerated than TCAs. <a href="?chapter=103#book-table-103-6">Table 103-6</a> lists fluoxetine 20–80 mg daily and citalopram **20–40 mg** daily.
 
-> Current practice (not the book): The Israeli citalopram label limits dosing to **20 mg/day over age 65** due to QT prolongation risk, as in the European restriction (Medicines and Healthcare products Regulatory Agency [MHRA] Drug Safety Update, 2011). SSRIs and SNRIs can also cause hyponatremia, especially after dose changes.
+> Current practice (not the book): The Israeli citalopram label limits dosing to **20 mg/day over age 65** due to QT prolongation risk, as in the European restriction (Medicines and Healthcare products Regulatory Agency [MHRA] Drug Safety Update, 2011). SSRIs and SNRIs can also cause SIADH or hyponatremia; monitor sodium closely when starting or changing doses (AGS Beers Criteria).
 
 ### Gabapentinoids
 
@@ -286,7 +288,7 @@ Each decision point requires **at least 30% less pain and significantly improved
 Confirm fibromyalgia clinically, treat or refer sleep and mood disorders, stop fatigue-inducing drugs, and provide tailored education (p. 1647, p. 1652)
 Cardiac risk or cardiac symptoms present before aerobic exercise (p. 1652)?
 yes: Perform cardiac stress testing, treat coronary disease, and then initiate cleared individualized aerobic exercise (p. 1652)
-no: Start individualized aerobic exercise via physical therapy (20 min, 2-3 times/wk), with optional tai chi, yoga, or acupuncture (p. 1649, p. 1652, p. 1654)
+no: Start individualized aerobic exercise via physical therapy (20 min, 2-3 times/wk), with optional tai chi, yoga, or acupuncture [pp. 1652–1654]
 At least 30% pain reduction and significantly improved function on FIQ (p. 1652, p. 1654)?
 yes: Maintain ongoing exercise and consider gradual drug tapering if improvement is sustained (p. 1652)
 no: Add CBT with or without stepped-care drugs (prefer SNRI over TCA, or low bedtime gabapentinoid), then multidisciplinary pain program if refractory (p. 1647, p. 1649, p. 1652)
@@ -404,7 +406,7 @@ Conversely, if widespread pain settles while one movement stays restricted, retu
 
 - Hazzard p. 1644 prints the 1990 ACR criteria sensitivity and specificity reversed (81% sensitive and 88% specific instead of 88.4% and 81.1%).
 - Hazzard Table 103-1 (p. 1646) prints a WPI score of 4–6 for the 2011 criteria, whereas the 2010/2011 original uses 3–6 and 4–6 belongs to the 2016 revision.
-- Hazzard p. 1649 and p. 1653 describe the studied aerobic exercise regimen with the contradictory phrase "20 minutes daily, 2–3 times a week".
+- Hazzard [p. 1653] describes the studied aerobic exercise regimen with the contradictory phrase "20 minutes daily, 2–3 times a week".
 - Hazzard Table 103-10 (p. 1660) prints a shortened version of the ACR hip osteoarthritis criteria, changing ≤ and ≥ cutoffs to < and > and omitting age over 50 and ESR ≤ 45 mm/h.
 
 ## Key numbers

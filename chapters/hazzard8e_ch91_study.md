@@ -172,7 +172,7 @@ no: Stereotactic body radiotherapy (SBRT) achieving over 92% local control (p. 1
 
 > Current practice (not the book): Without *EGFR* or *ALK* drivers, neoadjuvant nivolumab (CheckMate 816: 5-year OS 65.4% vs 55.0%) improves survival in resectable stage II–IIIA disease. Perioperative pembrolizumab (KEYNOTE-671: 36-month OS 71% vs 64%) with chemotherapy also improves survival — CheckMate 816 (*NEJM*, 2025); KEYNOTE-671 (*Lancet*, 2024).
 
-> Current practice (not the book): Osimertinib improves *EGFR*-mutant IB–IIIA DFS (HR 0.17, ADAURA). Five-year OS is 85% vs 73% (II–IIIA; 88% vs 78% overall). Alectinib improves *ALK*-positive 2-year DFS in stage II–IIIA (93.8% vs 63.0%; brain HR 0.22, ALINA) — ADAURA (*NEJM*, 2023); ALINA (*NEJM*, 2024).
+> Current practice (not the book): Osimertinib improves *EGFR*-mutant stage IB–IIIA DFS (HR 0.20, ADAURA). Five-year OS is 85% vs 73% (II–IIIA; 88% vs 78% overall). Alectinib improves *ALK*-positive 2-year DFS in stage II–IIIA (93.8% vs 63.0%; brain HR 0.22, ALINA) — ADAURA (*NEJM*, 2023); ALINA (*NEJM*, 2024).
 
 ### Stage III management and consolidation immunotherapy
 
@@ -184,7 +184,7 @@ In **PACIFIC** (*n* = 713), consolidation durvalumab (10 mg/kg every 2 weeks × 
 
 > Current practice (not the book): At the 5-year PACIFIC update, median OS with durvalumab was 47.5 vs 29.1 months and 5-year OS 42.9% vs 33.4%. In unresectable *EGFR*-mutated stage III disease, consolidation osimertinib prolongs PFS (LAURA: 39.1 vs 5.6 months, HR 0.16) — PACIFIC (*J Clin Oncol*, 2022); LAURA (*NEJM*, 2024).
 
-<p class="section-sources">Sources: <a href="?chapter=91#p1425">Hazzard pp. 1425–1427</a>; Harrison 22e, Chap. 83 (LACE); Lung ART (<em>Lancet Oncol</em>, 2022); trials named in the current-practice lines.</p>
+<p class="section-sources">Sources: <a href="?chapter=91#p1425">Hazzard pp. 1425–1427</a>; Harrison 22e, Chap. 83 (LACE; p. 625, Table 83-10, ADAURA DFS); Lung ART (<em>Lancet Oncol</em>, 2022); trials named in the current-practice lines.</p>
 
 ## Metastatic non–small-cell lung cancer: targeted therapy, immunotherapy, and chemotherapy
 
@@ -246,11 +246,11 @@ Autoimmune toxicity from an **immune checkpoint inhibitor (ICI)** can affect mul
 
 ### Chemotherapy in older adults, maintenance, and second-line
 
-Age alone is not a contraindication to systemic therapy. Fit older adults benefit from 4–6 cycles of platinum doublet therapy. Favor **pemetrexed in nonsquamous NSCLC**, because squamous tumors express high thymidylate synthase. In a subgroup analysis at age `≥70` years, overall survival was longer with weekly nab-paclitaxel plus carboplatin than with every-3-week solvent-bound paclitaxel (19.9 vs 10.4 months).
+Age alone is not a contraindication to systemic therapy. Fit older adults benefit from 4–6 cycles of platinum doublet therapy. Favor **pemetrexed in nonsquamous NSCLC**, because squamous tumors express high thymidylate synthase (Harrison). In a subgroup analysis at age `≥70` years, overall survival was longer with weekly nab-paclitaxel plus carboplatin than with every-3-week solvent-bound paclitaxel (19.9 vs 10.4 months).
 
 Maintenance pemetrexed (PARAMOUNT, 17% `>70` years) reduced progression in older adults (HR 0.35) without an OS gain. Second-line **ramucirumab** blocks vascular endothelial growth factor receptor 2 (VEGFR-2). Adding ramucirumab to docetaxel showed no OS benefit at age `≥70` years (HR 0.96 vs 0.74 in `<70`). Second-line nivolumab, pembrolizumab, or atezolizumab all outperform docetaxel when no first-line ICI was given.
 
-<p class="section-sources">Sources: <a href="?chapter=91#p1427">Hazzard pp. 1427–1431</a>; Harrison 22e, Chap. 83 (p. 628: driver frequencies and CROWN; p. 617, Table 83-1: RET frequency)</p>
+<p class="section-sources">Sources: <a href="?chapter=91#p1427">Hazzard pp. 1427–1431</a>; Harrison 22e, Chap. 83 (p. 629: thymidylate synthase; p. 628: driver frequencies and CROWN; p. 617, Table 83-1: RET frequency)</p>
 
 ## Small-cell lung cancer
 
@@ -280,7 +280,7 @@ Sensitive relapse (`>3 months`) retains good responsiveness to **platinum plus e
 
 > Current practice (not the book): After platinum progression, the DLL3-directed T-cell engager tarlatamab prolongs OS over chemotherapy (DeLLphi-304: 13.6 vs 8.3 months, HR 0.60). It causes fewer grade ≥3 AEs (54% vs 80%) but needs cycle-1 cytokine-release syndrome monitoring — DeLLphi-304 (*NEJM*, 2025).
 
-<p class="section-sources">Sources: <a href="?chapter=91#p1423">Hazzard pp. 1423</a>, <a href="?chapter=91#p1431">1431–1432</a></p>
+<p class="section-sources">Sources: <a href="?chapter=91#p1423">Hazzard pp. 1423, 1425</a>, <a href="?chapter=91#p1431">1431–1432</a></p>
 
 ## Palliative care, supportive care, and geriatric assessment
 
@@ -402,7 +402,7 @@ The phase III ESOGIA trial (Elderly Selection on Geriatric Index Assessment) stu
 
 <details class="study-self-check" data-check-key="91s:6"><summary>What curative local option suits medically inoperable early NSCLC, and how did CALGB 140503 update surgery for small peripheral tumors?</summary>
 
-<strong>SBRT achieves >92% local control, 56%–60% 3-yr OS</strong>; for peripheral N0 ≤2 cm tumors, CALGB 140503 proved sublobar noninferior to lobectomy (DFS HR 1.01). (<a href="?chapter=91#p1425">p. 1425</a>)
+<strong>SBRT achieves &gt;92% local control, 56%–60% 3-yr OS</strong>; Hazzard prefers lobectomy over limited resection [<a href="?chapter=91#p1425">p. 1425</a>]. In current practice (NEJM), sublobar resection was noninferior to lobectomy for peripheral node-negative NSCLC ≤2 cm. Disease-free survival HR was 1.01.
 
 </details>
 
@@ -414,31 +414,31 @@ The phase III ESOGIA trial (Elderly Selection on Geriatric Index Assessment) stu
 
 <details class="study-self-check" data-check-key="91s:8"><summary>What is the geriatric trade-off of concurrent chemoradiation in unresectable stage III NSCLC, and how do PACIFIC and LAURA guide consolidation?</summary>
 
-<strong>Concurrent CRT can still help select fit adults ≥70 (subset analyses) despite esophagitis/neutropenia</strong>; consolidate 12-mo durvalumab (PACIFIC mOS 47.5 vs 29.1) or EGFR+ osimertinib (LAURA PFS 39.1 vs 5.6 mo). (<a href="?chapter=91#p1426">p. 1426</a>)
+<strong>Concurrent CRT can still help select fit adults ≥70 (subset analyses) despite esophagitis/neutropenia</strong> [<a href="?chapter=91#p1426">p. 1426</a>]. Consolidate with 12-mo durvalumab [<a href="?chapter=91#p1426">p. 1426</a>]. In current practice, updated PACIFIC median OS was 47.5 vs 29.1 mo (J Clin Oncol). For unresectable EGFR+ stage III, LAURA osimertinib improved PFS (39.1 vs 5.6 mo; NEJM).
 
 </details>
 
 <details class="study-self-check" data-check-key="91s:9"><summary>Why is broad NGS molecular testing mandatory before starting therapy in NSCLC, and what are osimertinib's key trials and toxicities?</summary>
 
-<strong>Matched targeted therapy gives better control, quality of life and PFS than chemotherapy</strong>; osimertinib boosts EGFR+ OS: FLAURA (38.6 vs 31.8 mo), ADAURA (85% vs 73% 5-yr); monitor pneumonitis/cardiomyopathy/QTc. (<a href="?chapter=91#p1425">p. 1425</a>)
+<strong>Matched targeted therapy gives better control, quality of life and PFS than chemotherapy</strong>; monitor pneumonitis, cardiomyopathy, and QTc [<a href="?chapter=91#p1427">pp. 1427–1428</a>]. FLAURA osimertinib improved OS (38.6 vs 31.8 mo) [<a href="?chapter=91#p1428">p. 1428</a>]. Hazzard notes ADAURA lacked OS benefit [<a href="?chapter=91#p1427">p. 1427</a>]. In current practice (ADAURA, NEJM), 5-year stage II–IIIA OS was 85% vs 73%.
 
 </details>
 
 <details class="study-self-check" data-check-key="91s:10"><summary>How do PD-L1 TPS, histology, and age ≥70 shape first- and second-line therapy in driver-negative metastatic NSCLC?</summary>
 
-<strong>PD-L1 ≥50% gets pembrolizumab alone; <50% adds pemetrexed (nonsquamous) or taxane</strong>; ≥70 favors weekly nab-paclitaxel (19.9 vs 10.4 mo); docetaxel-ramucirumab lacks OS gain (HR 0.96). (<a href="?chapter=91#p1427">p. 1427</a>)
+<strong>PD-L1 ≥50% gets pembrolizumab alone; &lt;50% adds pemetrexed (nonsquamous) or taxane</strong> [<a href="?chapter=91#p1427">pp. 1427, 1429–1430</a>]. At age ≥70, weekly nab-paclitaxel improved overall survival [<a href="?chapter=91#p1429">p. 1429</a>]. Nab-paclitaxel achieved 19.9 vs 10.4 mo OS [<a href="?chapter=91#p1431">p. 1431</a>]. Docetaxel-ramucirumab lacked OS gain at age ≥70 (HR 0.96) [<a href="?chapter=91#p1431">p. 1431</a>].
 
 </details>
 
 <details class="study-self-check" data-check-key="91s:11"><summary>Which paraneoplastic syndromes distinguish SCLC from squamous cell carcinoma and adenocarcinoma, and how is LEMS distinguished from myasthenia gravis?</summary>
 
-<strong>SCLC causes SIADH, Cushing, LEMS; squamous PTHrP hypercalcemia; adenocarcinoma osteoarthropathy</strong>. LEMS has P/Q antibodies, hyporeflexia, dry mouth, 20–50 Hz CMAP increment (vs anti-AChR MG). (<a href="?chapter=91#p1424">p. 1424</a>)
+<strong>SCLC causes SIADH, Cushing, and LEMS; Hazzard links osteoarthropathy and hypercalcemia in squamous cancer (see Book quirks)</strong> [<a href="?chapter=91#p1424">p. 1424</a>]. Squamous cancer causes PTHrP hypercalcemia and adenocarcinoma causes hypertrophic osteoarthropathy (Harrison). LEMS shows 20–50 Hz CMAP increment (vs anti-AChR MG) and P/Q-type calcium channel antibodies with hyporeflexia and dry mouth (Harrison).
 
 </details>
 
 <details class="study-self-check" data-check-key="91s:12"><summary>What is the standard treatment backbone for limited-stage versus extensive-stage SCLC, including ADRIATIC?</summary>
 
-<strong>Order brain MRI and platinum-etoposide</strong>: LS-SCLC gets early CRT plus durvalumab (ADRIATIC OS 55.9 vs 33.4 mo); ES-SCLC adds atezolizumab (12.3 vs 10.3) or durvalumab. (<a href="?chapter=91#p1431">p. 1431</a>)
+<strong>Order brain MRI and platinum-etoposide</strong>; LS-SCLC gets early CRT, and ES-SCLC adds atezolizumab (12.3 vs 10.3 mo) [<a href="?chapter=91#p1431">p. 1431</a>]. ES-SCLC also adds durvalumab [<a href="?chapter=91#p1432">p. 1432</a>]. In current practice (ADRIATIC, NEJM), LS-SCLC consolidation durvalumab improved OS (55.9 vs 33.4 mo).
 
 </details>
 
@@ -450,13 +450,13 @@ The phase III ESOGIA trial (Elderly Selection on Geriatric Index Assessment) stu
 
 <details class="study-self-check" data-check-key="91s:14"><summary>What outcomes did early specialist palliative care improve in metastatic NSCLC, and what supportive regimens are highlighted?</summary>
 
-<strong>Early palliative care improved QoL, depression (16% vs 38%), OS (11.6 vs 8.9 mo), and cut aggressive EOL care</strong>; give dex+5-HT3+NK1, steroids, gabapentin, bisphosphonates. (<a href="?chapter=91#p1432">p. 1432</a>)
+<strong>Early palliative care improved QoL and depression (16% vs 38%)</strong> [<a href="?chapter=91#p1432">p. 1432</a>]. It also improved OS (11.6 vs 8.9 mo) and cut aggressive EOL care [<a href="?chapter=91#p1432">p. 1432</a>]. Give dexamethasone plus 5-HT3 and NK1 antagonists, steroids, gabapentin, and bisphosphonates [<a href="?chapter=91#p1433">p. 1433</a>].
 
 </details>
 
 <details class="study-self-check" data-check-key="91s:15"><summary>What does ECOG performance status miss in older adults with lung cancer, and what did ESOGIA, CALGB, and ASCO 2023 establish?</summary>
 
-<strong>ECOG misses cognition, polypharmacy, nutrition, comorbidities, function, social support</strong>; CGA preserved OS with less toxicity (ESOGIA ≥70), predicted toxicity (CALGB); ASCO 2023 advises GA/GAM ≥65. (<a href="?chapter=91#p1433">p. 1433</a>)
+<strong>ECOG misses cognition, polypharmacy, nutrition, comorbidities, function, social support</strong>; CGA preserved OS with less toxicity (ESOGIA ≥70) and predicted toxicity [<a href="?chapter=91#p1433">p. 1433</a>]. ASCO advises GA for all patients over 65 years old with cancer (Dale et al.). Older adults (65+ years old) receiving systemic therapy with GA-identified deficits should receive GA-guided management (GAM).
 
 </details>
 
