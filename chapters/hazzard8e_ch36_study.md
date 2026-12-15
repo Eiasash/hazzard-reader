@@ -409,7 +409,7 @@ ACOG recommends incidental bilateral salpingectomy when feasible. Older women al
 
 Most women with ovarian cancer warrant surgery, even at advanced age, for staging and optimal debulking. **Outcomes are better on average when a gynecologic oncologist performs the initial surgery; a first partial operation followed by a second to finish staging is associated with worse outcomes.**
 
-> Current practice (not the book): Germline *BRCA1/2* testing is recommended for all epithelial ovarian cancers. Maintenance oral poly-ADP ribose polymerase (PARP) inhibitors (niraparib, olaparib, rucaparib) after platinum chemotherapy improve survival. [Harrison 22e, pp. 710, 712]
+> Current practice (not the book): Germline *BRCA1/2* testing is recommended for all epithelial ovarian cancers. In women with homologous DNA repair defects, maintenance oral poly-ADP ribose polymerase (PARP) inhibitors (niraparib, olaparib, rucaparib) after platinum chemotherapy improve survival. [Harrison 22e, pp. 710, 712]
 
 <p class="section-sources">Sources: <a href="?chapter=36#p539">Hazzard pp. 527, 539–540</a> · Harrison 22e pp. 710, 712, 2025</p>
 

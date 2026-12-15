@@ -631,7 +631,7 @@ Medications contribute to 30% or more of delirium cases, most often psychoactive
 
 <details class="study-self-check" data-check-key="9s:18"><summary>Which findings point to Charles Bonnet syndrome rather than dementia with Lewy bodies?</summary>
 
-<strong>Visual loss, preserved insight, and clear sensorium</strong> point to Charles Bonnet syndrome, because progressive dementia, fluctuations, parkinsonism, and REM sleep behavior disorder are absent. (<a href="?chapter=9#p141">p. 141</a>)
+<strong>Visual loss, preserved insight, and clear sensorium</strong> point to Charles Bonnet syndrome, because progressive dementia, fluctuations, parkinsonism, and REM sleep behavior disorder are absent. [[pp. 141, 148](?chapter=9#p141)], [[p. 942](?chapter=61#p942)]
 
 </details>
 
@@ -685,7 +685,7 @@ Medications contribute to 30% or more of delirium cases, most often psychoactive
 
 <details class="study-self-check" data-check-key="9s:5b"><summary>What is the clinical significance of an isolated sixth cranial nerve (abducens) palsy and of tongue deviation on protrusion?</summary>
 
-<strong>CN VI palsy may signal raised intracranial pressure; tongue deviates toward an ipsilateral CN XII lesion</strong>, pushed by unopposed contralateral genioglossus. (<a href="?chapter=9#p143">p. 143</a>)
+<strong>CN VI palsy may signal raised intracranial pressure; tongue deviates toward an ipsilateral CN XII lesion</strong>, pushed by unopposed contralateral genioglossus. [[pp. 143, 146](?chapter=9#p143)]
 
 </details>
 
