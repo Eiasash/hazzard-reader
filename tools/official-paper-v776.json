@@ -2316,14 +2316,16 @@
   },
   "mcq-2420c29631c2ef60e0dcfac5": {
     "stored": {
-      "chapter": "7",
-      "chapterTitle": "DECISION MAKING AND ADVANCE CARE PLANNING: WHAT MATTERS MOST"
+      "ref": "IMA: source unspecified (X)",
+      "referenceSource": "IMA 2024-May reference list, Q15: X; earlier bank attribution is unverified"
     },
     "paper": {
-      "chapter": "law",
-      "chapterTitle": "Israeli law & ethics"
+      "ref": "ייפוי כוח",
+      "referenceSource": "IMA 2024-May reference list, Q15: ייפוי כוח (no chapter or page printed)"
     },
-    "basis": "The source is an Israeli law, public directive or Brookdale publication."
+    "basis": "Eias 15.12.2026: reference line matched to the printed IMA reference list (read on the rendered page).",
+    "paperFile": "stage-a-basic-track/2024-05/references.pdf",
+    "page": 1
   },
   "mcq-e093e5a4b6fbeef11a52e246": {
     "stored": {
@@ -2635,14 +2637,14 @@
   },
   "mcq-e72e8a76b8db84bd613defc5": {
     "stored": {
-      "chapter": "7",
-      "chapterTitle": "DECISION MAKING AND ADVANCE CARE PLANNING: WHAT MATTERS MOST"
+      "ref": "ייפוי כוח מתמשך בחולים במקרים דחופים 2023; חוק החולה הנוטה למות"
     },
     "paper": {
-      "chapter": "law",
-      "chapterTitle": "Israeli law & ethics"
+      "ref": "הפעלת ייפוי כוח מתמשך בבית חולים במקרים דחופים 2023; חוק החולה הנוטה למות"
     },
-    "basis": "The source is an Israeli law, public directive or Brookdale publication."
+    "basis": "Eias 15.12.2026: reference line matched to the printed IMA reference list (read on the rendered page).",
+    "paperFile": "2024b_refs.pdf",
+    "page": 1
   },
   "mcq-e2505429368dfde81cea15ac": {
     "stored": {
@@ -4222,5 +4224,27 @@
       "topic": 5
     },
     "basis": "Eias 15.12.2026 refile: 2026_refs.pdf p. 2 Q58 cites Hazzard ch. 58 p. 889 (Delirium; Palliative and End-of-Life Care on p. 890), topic 5 Delirium."
+  },
+  "mcq-0aa5f686e3b59340f14db1f7": {
+    "stored": {
+      "ref": "Official reference (book not stated) · ch. 100 · p. 1605"
+    },
+    "paper": {
+      "ref": "Hazzard 8e · ch. 100 · p. 1605"
+    },
+    "basis": "Eias 15.12.2026: reference line matched to the printed IMA reference list (read on the rendered page).",
+    "paperFile": "stage-a-basic-track/2025/references.pdf",
+    "page": 3
+  },
+  "mcq-de92a386e0ddf092e78f5d24": {
+    "stored": {
+      "ref": "Official reference (book not stated) · ch. 75 · p. 1161 · Table 75-14"
+    },
+    "paper": {
+      "ref": "Hazzard 8e · ch. 75 · p. 1161 · Table 75-14"
+    },
+    "basis": "Eias 15.12.2026: reference line matched to the printed IMA reference list (read on the rendered page).",
+    "paperFile": "stage-a-basic-track/2025/references.pdf",
+    "page": 3
   }
 }
