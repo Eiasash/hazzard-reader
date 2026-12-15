@@ -78,7 +78,7 @@ Cyanosis is a bluish discoloration of skin and/or mucous membranes (most promine
 - **NOT associated with clubbing (p. 279):** **Peripheral cyanosis** (cold, low CO, Raynaud's, PVD, DVT), **acutely developing central cyanosis**, and **methemoglobinemia / sulfhemoglobinemia**.
 - **Hypertrophic osteoarthropathy (p. 279):** Subperiosteal new bone formation along the distal diaphyses of long bones causing painful, symmetric arthritis-like changes in **shoulders, knees, ankles, wrists, and elbows**; occurs with clubbing in **primary/metastatic lung cancer, mesothelioma, bronchiectasis, or hepatic cirrhosis** and is confirmed by **bone radiograph or MRI**.
 
-<div class="mistake-trap"><p><strong>Exam trap:</strong> June 2025 Q109 awarded credit for all four choices. Severe emphysema can cause central cyanosis. Raynaud phenomenon and arterial or venous obstruction can turn fingers blue through reduced peripheral blood flow. <strong>Clubbing needs a separate explanation.</strong> Consider a chronic right-to-left shunt, lung malignancy, bronchiectasis, cirrhosis or infective endocarditis (pp. 278–279).</p></div>
+<div class="mistake-trap"><p><strong>Exam trap:</strong> June 2025 Q109 awarded credit for all four choices. Severe emphysema can cause central cyanosis. Raynaud phenomenon and arterial or venous obstruction can turn fingers blue through reduced peripheral blood flow. <strong>Clubbing is not expected in acute central or peripheral cyanosis, though it may occasionally accompany chronic pulmonary disease.</strong> Consider a chronic right-to-left shunt, lung malignancy, bronchiectasis, cirrhosis or infective endocarditis [pp. 278–279].</p></div>
 
 <p class="section-sources">Sources: Harrison 22e, Ch. 42, pp. 278–279.</p>
 
