@@ -25670,12 +25670,6 @@
       "sha256": "04a1cdffba855a9af568d2590cfe162bcc5145f7232f95a888379597a226b638",
       "source": "Hazzard 8e"
     },
-    "question/mcq-3ed537d091c4ac13b638e895/option/3@41cdeb0290b53fef6059e32fe592c9e64b0d09df9477c79e5e55fc2d0feb60eb": {
-      "firstSix": "Other problems more likely to occur",
-      "locator": "p. 944",
-      "sha256": "4a50946672ab400877ec48b07ceb906079ee77585fdd9fce0ccb25574b09d027",
-      "source": "Hazzard 8e"
-    },
     "question/mcq-4022e7f03af5b3eaeb7ba769/opening@9d3ac8a337c4973630b791fe37da94c5b05a43b7c6755f5ee5c32c4143131838": {
       "firstSix": "BEHAVIORS TO MAINTAIN HEALTH Like immunization",
       "locator": "p. 165",
@@ -27546,12 +27540,6 @@
       "firstSix": "TABLE 39-3 CLINICAL FEATURES OF HYPOTHERMIA",
       "locator": "p. 583",
       "sha256": "9903b9b4c510eb21434276eb90f40e44a0eb6b9df338448e8322909ff9dc0a77",
-      "source": "Hazzard 8e"
-    },
-    "question/mcq-f856d60d69318d56b9d040e2/option/1@0577ee7b23309743d539e2877b5e8263933df4f6fc4d09b7e34a44cec7c8475a": {
-      "firstSix": "Prostate brachytherapy as monotherapy is indicated",
-      "locator": "p. 1415",
-      "sha256": "fd02c72e58831705a3cb3707b6bb67e246b22fcb7520d26146a5009ca705debb",
       "source": "Hazzard 8e"
     },
     "question/mcq-f9ddad4ce7003ed68fcf7bd8/key-note@de60687f6d66a09b2986c22b263003c63349bef7103f405f24ac7e4c4df71a9d": {
