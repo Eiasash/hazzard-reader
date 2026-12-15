@@ -55608,20 +55608,20 @@
     "id": "mcq-0d2d6814b0802a6ee6df9449",
     "sourceIndex": 747,
     "kind": "practice",
-    "q": "A 72-year-old referred for stress leakage has failed three months of supervised exercises. Coughing reproduces the leak and brings the anterior vaginal wall to the opening. Residual urine is 40 mL. She wants surgical correction. Which preoperative assessment is appropriate?",
+    "q": "A 72-year-old previously leaked only with exertion. Over three days she develops urgency leakage and dysuria. She empties easily, with 45 mL remaining. Urine microscopy shows pyuria but the nitrite test is negative. What should precede reclassification of her incontinence?",
     "o": [
-      "Restrict testing to repeat residual measurement",
-      "Proceed on the positive cough test alone",
-      "Multichannel filling and voiding cystometry",
-      "Reserve urodynamics for postoperative leakage"
+      "Repeat the nitrite test",
+      "Start a bladder relaxant",
+      "Send urine for culture",
+      "Measure residual urine again"
     ],
     "c": 2,
     "accepted": [
       2
     ],
     "t": "Hazzard",
-    "explanation": "**Anterior prolapse warrants multichannel filling and voiding cystometry before stress incontinence surgery. Demonstrated stress leakage alone would not demand this test in an uncomplicated primary repair.**\n\n**A. Restrict testing to repeat residual measurement.** A residual of 40 mL does not remove the indication created by anterior prolapse. Repeating it cannot substitute for filling and voiding assessment.\n**B. Proceed on the positive cough test alone.** Clinical demonstration can suffice for uncomplicated stress incontinence. Anterior prolapse is a specific exception.\n**C. Multichannel filling and voiding cystometry.** The anterior compartment prolapse changes the preoperative evaluation despite demonstrable stress leakage and a low residual.\n**D. Reserve urodynamics for postoperative leakage.** The prolapse is present before surgery, so the indication for cystometry applies while the operation is being planned.\n\nTrap: Proceeding on the positive cough test alone applies the uncomplicated pathway despite coexisting anterior prolapse.\n\nKey note: Hazzard allows omission of urodynamics for stress leakage without voiding difficulty. Guidelines instead call for preoperative testing with anterior or apical prolapse.\n\nReference · Hazzard 8e, Ch. 47, pp. 708, 714 and NICE NG123, recommendations 1.3.15, 1.3.16 and 1.9.1.",
-    "ref": "Hazzard 8e, Ch. 47, pp. 708, 714 and NICE NG123, recommendations 1.3.15, 1.3.16 and 1.9.1",
+    "explanation": "**New dysuria and pyuria warrant evaluation for infection despite a negative nitrite test. Reassess the pattern of leakage after addressing this reversible contributor.**\n\n**A. Repeat the nitrite test.** Another dipstick would still leave a symptomatic patient with pyuria without the indicated culture.\n**B. Start a bladder relaxant.** The new urgency may reflect infection, so address that possibility before attributing symptoms to bladder overactivity.\n**C. Send urine for culture.** Urinary symptoms with pyuria justify culture and sensitivity testing even when nitrites are absent.\n**D. Measure residual urine again.** An unforced void leaving 45 mL suggests adequate emptying because the residual is below 100 mL.\n\nTrap: A bladder relaxant may eventually help persistent urgency, but dysuria and pyuria change the immediate priority.\n\nReference · Hazzard 8e, Ch. 47, pp. 702, 705, 707 and NICE NG123, recommendation 1.3.7, and AUA/SUFU Idiopathic Overactive Bladder Guideline 2024, p. 14.",
+    "ref": "Hazzard 8e, Ch. 47, pp. 702, 705, 707 and NICE NG123, recommendation 1.3.7, and AUA/SUFU Idiopathic Overactive Bladder Guideline 2024, p. 14",
     "images": [],
     "topic": 11,
     "law": false,
@@ -55633,45 +55633,45 @@
     ],
     "sourceChecked": {
       "source": "Hazzard 8e and NICE NG123",
-      "locator": "Ch. 47, pp. 708, 714 and NICE NG123, recommendations 1.3.15, 1.3.16 and 1.9.1",
+      "locator": "Ch. 47, pp. 702, 705, 707 and NICE NG123, recommendation 1.3.7, and AUA/SUFU Idiopathic Overactive Bladder Guideline 2024, p. 14",
       "outcome": "VERIFIED",
-      "release": "practice-cover-12",
       "route": "practice-cover",
-      "changedAt": "2026-12-15T22:59:10+00:00"
+      "release": "practice-cover-12",
+      "changedAt": "2026-12-15T23:21:29+00:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Restrict testing to repeat residual measurement.** A residual of 40 mL does not remove the indication created by anterior prolapse. Repeating it cannot substitute for filling and voiding assessment."
+          "body": ". Repeat the nitrite test.** Another dipstick would still leave a symptomatic patient with pyuria without the indicated culture."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Proceed on the positive cough test alone.** Clinical demonstration can suffice for uncomplicated stress incontinence. Anterior prolapse is a specific exception."
+          "body": ". Start a bladder relaxant.** The new urgency may reflect infection, so address that possibility before attributing symptoms to bladder overactivity."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Multichannel filling and voiding cystometry.** The anterior compartment prolapse changes the preoperative evaluation despite demonstrable stress leakage and a low residual."
+          "body": ". Send urine for culture.** Urinary symptoms with pyuria justify culture and sensitivity testing even when nitrites are absent."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Reserve urodynamics for postoperative leakage.** The prolapse is present before surgery, so the indication for cystometry applies while the operation is being planned."
+          "body": ". Measure residual urine again.** An unforced void leaving 45 mL suggests adequate emptying because the residual is below 100 mL."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Anterior prolapse warrants multichannel filling and voiding cystometry before stress incontinence surgery. Demonstrated stress leakage alone would not demand this test in an uncomplicated primary repair.**\n"
+        "text": "**New dysuria and pyuria warrant evaluation for infection despite a negative nitrite test. Reassess the pattern of leakage after addressing this reversible contributor.**\n"
       },
       {
         "options": [
@@ -55694,7 +55694,7 @@
         ]
       },
       {
-        "text": "\nTrap: Proceeding on the positive cough test alone applies the uncomplicated pathway despite coexisting anterior prolapse.\n\nKey note: Hazzard allows omission of urodynamics for stress leakage without voiding difficulty. Guidelines instead call for preoperative testing with anterior or apical prolapse.\n\nReference · Hazzard 8e, Ch. 47, pp. 708, 714 and NICE NG123, recommendations 1.3.15, 1.3.16 and 1.9.1."
+        "text": "\nTrap: A bladder relaxant may eventually help persistent urgency, but dysuria and pyuria change the immediate priority.\n\nReference · Hazzard 8e, Ch. 47, pp. 702, 705, 707 and NICE NG123, recommendation 1.3.7, and AUA/SUFU Idiopathic Overactive Bladder Guideline 2024, p. 14."
       }
     ],
     "content_changed": true
@@ -55981,20 +55981,20 @@
     "id": "mcq-f9524b46b1a938ac2f210cf3",
     "sourceIndex": 751,
     "kind": "practice",
-    "q": "An 82-year-old has severe stress leakage two years after radical prostatectomy despite supervised pelvic exercises. He had pelvic radiotherapy, empties well, can operate a pump and wants surgery. Which option warrants discussion first?",
+    "q": "An independent 78-year-old man reports urgency leakage. His stream is strong and the postvoid residual is 65 mL. Urinalysis is normal. Rectal examination reveals a firm irregular nodule in one prostate lobe. Which approach is appropriate?",
     "o": [
-      "An artificial urinary sphincter",
-      "Adjustable periurethral balloons",
-      "A fixed male urethral sling",
-      "An external penile compression clamp"
+      "Arrange urologic evaluation now",
+      "Wait for a residual of 200 mL",
+      "Refer if bladder training fails",
+      "Monitor urine for microscopic blood"
     ],
     "c": 0,
     "accepted": [
       0
     ],
     "t": "Hazzard",
-    "explanation": "**An artificial sphincter is appropriate for severe male stress incontinence when cognition and dexterity allow use. Previous irradiation increases the importance of counseling about outcomes.**\n\n**A. An artificial urinary sphincter.** Severe leakage favors this device and he can operate the pump. Discuss the possibility of poorer results after pelvic radiotherapy.\n**B. Adjustable periurethral balloons.** Prior pelvic radiotherapy is a reason to avoid the noncircumferential balloon compression device.\n**C. A fixed male urethral sling.** Severe incontinence and previous pelvic radiotherapy both limit the efficacy of a fixed sling.\n**D. An external penile compression clamp.** A clamp can help men declining surgery or unable to undergo it. This patient seeks operative treatment of severe leakage.\n\nTrap: A fixed sling can help selected men after prostate surgery, but both severity and irradiation reduce the expected benefit here.\n\nReference · Hazzard 8e, Ch. 47, pp. 703, 714, 716 and EAU non-neurogenic male lower urinary tract symptoms guideline 2026, sections 5.6.5.b.1 and 5.6.5.c.",
-    "ref": "Hazzard 8e, Ch. 47, pp. 703, 714, 716 and EAU non-neurogenic male lower urinary tract symptoms guideline 2026, sections 5.6.5.b.1 and 5.6.5.c",
+    "explanation": "**Focal prostatic induration warrants evaluation for malignancy even when emptying appears adequate. A residual below 100 mL does not exclude this separate concern.**\n\n**A. Arrange urologic evaluation now.** A palpable irregular nodule warrants investigation independently of urine flow or the degree of retention.\n**B. Wait for a residual of 200 mL.** A residual of 200 mL is itself a referral criterion, whereas the nodule warrants attention at 65 mL.\n**C. Refer if bladder training fails.** Failed conservative therapy is a separate reason to refer, but an abnormal prostate examination already warrants assessment.\n**D. Monitor urine for microscopic blood.** Hematuria can prompt further evaluation, but its absence does not resolve the concern raised by focal induration.\n\nTrap: Waiting for a residual of 200 mL confuses evidence of impaired emptying with a separate reason to investigate the prostate.\n\nReference · Hazzard 8e, Ch. 47, pp. 705, 707, 708 and AUA/SUFU Idiopathic Overactive Bladder Guideline 2024, Table 4.",
+    "ref": "Hazzard 8e, Ch. 47, pp. 705, 707, 708 and AUA/SUFU Idiopathic Overactive Bladder Guideline 2024, Table 4",
     "images": [],
     "topic": 11,
     "law": false,
@@ -56002,46 +56002,46 @@
     "chapterTitle": "Incontinence",
     "sourceType": "Hazzard practice",
     "sourceChecked": {
-      "source": "Hazzard 8e and EAU non-neurogenic male lower urinary tract symptoms guideline 2026",
-      "locator": "Ch. 47, pp. 703, 714, 716 and EAU non-neurogenic male lower urinary tract symptoms guideline 2026, sections 5.6.5.b.1 and 5.6.5.c",
+      "source": "Hazzard 8e and AUA/SUFU Idiopathic Overactive Bladder Guideline 2024",
+      "locator": "Ch. 47, pp. 705, 707, 708 and AUA/SUFU Idiopathic Overactive Bladder Guideline 2024, Table 4",
       "outcome": "VERIFIED",
-      "release": "practice-cover-12",
       "route": "practice-cover",
-      "changedAt": "2026-12-15T22:59:10+00:00"
+      "release": "practice-cover-12",
+      "changedAt": "2026-12-15T23:21:29+00:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". An artificial urinary sphincter.** Severe leakage favors this device and he can operate the pump. Discuss the possibility of poorer results after pelvic radiotherapy."
+          "body": ". Arrange urologic evaluation now.** A palpable irregular nodule warrants investigation independently of urine flow or the degree of retention."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Adjustable periurethral balloons.** Prior pelvic radiotherapy is a reason to avoid the noncircumferential balloon compression device."
+          "body": ". Wait for a residual of 200 mL.** A residual of 200 mL is itself a referral criterion, whereas the nodule warrants attention at 65 mL."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". A fixed male urethral sling.** Severe incontinence and previous pelvic radiotherapy both limit the efficacy of a fixed sling."
+          "body": ". Refer if bladder training fails.** Failed conservative therapy is a separate reason to refer, but an abnormal prostate examination already warrants assessment."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". An external penile compression clamp.** A clamp can help men declining surgery or unable to undergo it. This patient seeks operative treatment of severe leakage."
+          "body": ". Monitor urine for microscopic blood.** Hematuria can prompt further evaluation, but its absence does not resolve the concern raised by focal induration."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**An artificial sphincter is appropriate for severe male stress incontinence when cognition and dexterity allow use. Previous irradiation increases the importance of counseling about outcomes.**\n"
+        "text": "**Focal prostatic induration warrants evaluation for malignancy even when emptying appears adequate. A residual below 100 mL does not exclude this separate concern.**\n"
       },
       {
         "options": [
@@ -56064,7 +56064,7 @@
         ]
       },
       {
-        "text": "\nTrap: A fixed sling can help selected men after prostate surgery, but both severity and irradiation reduce the expected benefit here.\n\nReference · Hazzard 8e, Ch. 47, pp. 703, 714, 716 and EAU non-neurogenic male lower urinary tract symptoms guideline 2026, sections 5.6.5.b.1 and 5.6.5.c."
+        "text": "\nTrap: Waiting for a residual of 200 mL confuses evidence of impaired emptying with a separate reason to investigate the prostate.\n\nReference · Hazzard 8e, Ch. 47, pp. 705, 707, 708 and AUA/SUFU Idiopathic Overactive Bladder Guideline 2024, Table 4."
       }
     ],
     "content_changed": true
@@ -56444,20 +56444,20 @@
     "id": "mcq-09722781a8f941ee67fd502b",
     "sourceIndex": 756,
     "kind": "practice",
-    "q": "An 83-year-old man with refractory urgency leakage, diabetes and heart failure reports a 60% reduction in symptoms during temporary sacral stimulation. He remains bothered by occasional leakage. Which counseling is appropriate before removing the temporary equipment?",
+    "q": "An 83-year-old develops urgency leakage and thirst. His diary shows large voids totaling 4.2 L daily. Glucose and potassium are normal, urinalysis is bland and he retains 40 mL after voiding. Which additional test best targets a reversible cause?",
     "o": [
-      "A reduction of 75% is required",
-      "Residual leakage precludes implantation",
-      "He qualifies for the permanent implant",
-      "The external generator is definitive"
+      "Repeat postvoid scan soon",
+      "Filling cystometry",
+      "Serum calcium measurement",
+      "Urine flow measurement"
     ],
     "c": 2,
     "accepted": [
       2
     ],
     "t": "Hazzard",
-    "explanation": "**The response exceeds the 50% threshold for considering permanent implantation. Improvement is sufficient for candidacy even when leakage persists.**\n\n**A. A reduction of 75% is required.** The usual threshold is at least 50%, so requiring 75% would exclude a patient whose 60% response qualifies.\n**B. Residual leakage precludes implantation.** Complete dryness is unnecessary. A symptom reduction of at least 50% is sufficient for consideration.\n**C. He qualifies for the permanent implant.** A 60% reduction exceeds the 50% criterion for proceeding to the second stage. Discuss realistic expectations given his comorbidities.\n**D. The external generator is definitive.** The external stimulator tests response. Permanent therapy uses an implanted generator if the patient elects to proceed.\n\nTrap: Residual leakage can persist after a successful test because the usual criterion is improvement of at least 50%, not complete dryness.\n\nReference · Hazzard 8e, Ch. 47, p. 714 and EAU non-neurogenic male lower urinary tract symptoms guideline 2026, section 5.6.6.b, Sacral neuromodulation.",
-    "ref": "Hazzard 8e, Ch. 47, p. 714 and EAU non-neurogenic male lower urinary tract symptoms guideline 2026, section 5.6.6.b, Sacral neuromodulation",
+    "explanation": "**Urine output above 3 L/day indicates polyuria. Hypercalcemia can impair urinary concentration and precipitate leakage through excessive urine production.**\n\n**A. Repeat postvoid scan soon.** A residual of 40 mL is below 100 mL and does not explain the large total urine output.\n**B. Filling cystometry.** This evaluates bladder storage, whereas the diary shows excess production above 3 L/day.\n**C. Serum calcium measurement.** High calcium can reduce renal responsiveness to vasopressin, explaining high urine output despite normal glucose.\n**D. Urine flow measurement.** Flow assessment helps characterize obstruction or impaired contraction, neither of which explains production of 4.2 L daily.\n\nTrap: Filling cystometry may clarify bladder contractions, but large individual voids and daily output above 3 L/day point first to polyuria.\n\nReference · Hazzard 8e, Ch. 47, pp. 702, 705, 707 and AUA/SUFU Idiopathic Overactive Bladder Guideline 2024, p. 15, and Yun et al., Evaluation and Management of Hypernatremia in Adults 2023, Diagnostic Approach.",
+    "ref": "Hazzard 8e, Ch. 47, pp. 702, 705, 707 and AUA/SUFU Idiopathic Overactive Bladder Guideline 2024, p. 15, and Yun et al., Evaluation and Management of Hypernatremia in Adults 2023, Diagnostic Approach",
     "images": [],
     "topic": 11,
     "law": false,
@@ -56465,46 +56465,46 @@
     "chapterTitle": "Incontinence",
     "sourceType": "Hazzard practice",
     "sourceChecked": {
-      "source": "Hazzard 8e and EAU non-neurogenic male lower urinary tract symptoms guideline 2026",
-      "locator": "Ch. 47, p. 714 and EAU non-neurogenic male lower urinary tract symptoms guideline 2026, section 5.6.6.b, Sacral neuromodulation",
+      "source": "Hazzard 8e and AUA/SUFU Idiopathic Overactive Bladder Guideline 2024",
+      "locator": "Ch. 47, pp. 702, 705, 707 and AUA/SUFU Idiopathic Overactive Bladder Guideline 2024, p. 15, and Yun et al., Evaluation and Management of Hypernatremia in Adults 2023, Diagnostic Approach",
       "outcome": "VERIFIED",
-      "release": "practice-cover-12",
       "route": "practice-cover",
-      "changedAt": "2026-12-15T22:59:10+00:00"
+      "release": "practice-cover-12",
+      "changedAt": "2026-12-15T23:21:29+00:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". A reduction of 75% is required.** The usual threshold is at least 50%, so requiring 75% would exclude a patient whose 60% response qualifies."
+          "body": ". Repeat postvoid scan soon.** A residual of 40 mL is below 100 mL and does not explain the large total urine output."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Residual leakage precludes implantation.** Complete dryness is unnecessary. A symptom reduction of at least 50% is sufficient for consideration."
+          "body": ". Filling cystometry.** This evaluates bladder storage, whereas the diary shows excess production above 3 L/day."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". He qualifies for the permanent implant.** A 60% reduction exceeds the 50% criterion for proceeding to the second stage. Discuss realistic expectations given his comorbidities."
+          "body": ". Serum calcium measurement.** High calcium can reduce renal responsiveness to vasopressin, explaining high urine output despite normal glucose."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". The external generator is definitive.** The external stimulator tests response. Permanent therapy uses an implanted generator if the patient elects to proceed."
+          "body": ". Urine flow measurement.** Flow assessment helps characterize obstruction or impaired contraction, neither of which explains production of 4.2 L daily."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**The response exceeds the 50% threshold for considering permanent implantation. Improvement is sufficient for candidacy even when leakage persists.**\n"
+        "text": "**Urine output above 3 L/day indicates polyuria. Hypercalcemia can impair urinary concentration and precipitate leakage through excessive urine production.**\n"
       },
       {
         "options": [
@@ -56527,7 +56527,7 @@
         ]
       },
       {
-        "text": "\nTrap: Residual leakage can persist after a successful test because the usual criterion is improvement of at least 50%, not complete dryness.\n\nReference · Hazzard 8e, Ch. 47, p. 714 and EAU non-neurogenic male lower urinary tract symptoms guideline 2026, section 5.6.6.b, Sacral neuromodulation."
+        "text": "\nTrap: Filling cystometry may clarify bladder contractions, but large individual voids and daily output above 3 L/day point first to polyuria.\n\nReference · Hazzard 8e, Ch. 47, pp. 702, 705, 707 and AUA/SUFU Idiopathic Overactive Bladder Guideline 2024, p. 15, and Yun et al., Evaluation and Management of Hypernatremia in Adults 2023, Diagnostic Approach."
       }
     ],
     "content_changed": true
@@ -533368,20 +533368,20 @@
     "id": "mcq-1cb9b7f26f3efa8731170c76",
     "sourceIndex": 7587,
     "kind": "practice",
-    "q": "A 74-year-old with nonproliferative diabetic retinopathy has thickening involving the center of the macula. Best-corrected acuity remains 20/25. She can attend frequent reviews and prefers to minimize procedures. Which counseling is appropriate?",
+    "q": "A 74-year-old is diagnosed with type 2 diabetes after years without testing. She sees well and had new reading glasses fitted last month. The optician checked acuity and refraction without retinal assessment. Which plan best addresses her risk of existing eye disease?",
     "o": [
-      "Central edema calls for immediate injections",
-      "Wait for new vessels before treating",
-      "Focal laser is preferred initially",
-      "Close observation is reasonable"
+      "Count the refraction as screening",
+      "Defer until the first annual review",
+      "Begin surveillance after five years",
+      "Arrange a dilated examination now"
     ],
     "c": 3,
     "accepted": [
       3
     ],
     "t": "Hazzard",
-    "explanation": "**Center-involving diabetic macular edema with vision of 20/25 or better can be monitored closely. Start intravitreal treatment targeting vascular endothelial growth factor if vision worsens.**\n\n**A. Central edema calls for immediate injections.** At 20/25 or better, close observation with treatment for visual decline is reasonable despite central involvement.\n**B. Wait for new vessels before treating.** Macular edema can threaten vision at any stage of retinopathy. Worsening acuity can justify treatment before proliferation develops.\n**C. Focal laser is preferred initially.** Focal laser is generally a second-line treatment for macular edema. With acuity of 20/25, close monitoring is reasonable.\n**D. Close observation is reasonable.** Her 20/25 acuity meets the good-vision criterion. Close surveillance allows treatment promptly if vision deteriorates.\n\nTrap: Immediate injections sound compelling because the center is involved, but preserved acuity of 20/25 allows close observation with treatment for visual decline.\n\nReference · Hazzard 8e, Ch. 99, p. 1573 and American Diabetes Association, Standards of Care 2026, section 12, Anti-VEGF Treatment.",
-    "ref": "Hazzard 8e, Ch. 99, p. 1573 and American Diabetes Association, Standards of Care 2026, section 12, Anti-VEGF Treatment",
+    "explanation": "**Arrange a dilated comprehensive examination at diagnosis. Type 2 diabetes can remain undetected for years, allowing retinal disease to develop before diagnosis.**\n\n**A. Count the refraction as screening.** Refraction and acuity testing do not supply the comprehensive retinal assessment needed at diagnosis.\n**B. Defer until the first annual review.** Annual surveillance does not justify delaying the initial assessment when the duration of hyperglycemia is unknown.\n**C. Begin surveillance after five years.** The usual five-year delay applies to type 1 diabetes, where the onset of hyperglycemia is more readily identified.\n**D. Arrange a dilated examination now.** She may already have retinopathy from unrecognized hyperglycemia despite the recent prescription for glasses.\n\nTrap: Waiting for the first annual review overlooks the years of possible unrecognized disease before type 2 diabetes was diagnosed.\n\nReference · Hazzard 8e, Ch. 99, p. 1573 and American Diabetes Association, Diabetes Care 2026, section 12, Diabetic Retinopathy, recommendations 12.3 and 12.4, Screening in type 1 and type 2 diabetes.",
+    "ref": "Hazzard 8e, Ch. 99, p. 1573 and American Diabetes Association, Diabetes Care 2026, section 12, Diabetic Retinopathy, recommendations 12.3 and 12.4, Screening in type 1 and type 2 diabetes",
     "images": [],
     "topic": 22,
     "law": false,
@@ -533390,7 +533390,7 @@
     "sourceType": "Hazzard practice",
     "sourceChecked": {
       "source": "Hazzard 8e and American Diabetes Association",
-      "locator": "Ch. 99, p. 1573 and American Diabetes Association, Standards of Care 2026, section 12, Anti-VEGF Treatment",
+      "locator": "Ch. 99, p. 1573 and American Diabetes Association, Diabetes Care 2026, section 12, Diabetic Retinopathy, recommendations 12.3 and 12.4, Screening in type 1 and type 2 diabetes",
       "outcome": "VERIFIED"
     },
     "optionRationales": [
@@ -533398,34 +533398,34 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Central edema calls for immediate injections.** At 20/25 or better, close observation with treatment for visual decline is reasonable despite central involvement."
+          "body": ". Count the refraction as screening.** Refraction and acuity testing do not supply the comprehensive retinal assessment needed at diagnosis."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Wait for new vessels before treating.** Macular edema can threaten vision at any stage of retinopathy. Worsening acuity can justify treatment before proliferation develops."
+          "body": ". Defer until the first annual review.** Annual surveillance does not justify delaying the initial assessment when the duration of hyperglycemia is unknown."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Focal laser is preferred initially.** Focal laser is generally a second-line treatment for macular edema. With acuity of 20/25, close monitoring is reasonable."
+          "body": ". Begin surveillance after five years.** The usual five-year delay applies to type 1 diabetes, where the onset of hyperglycemia is more readily identified."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Close observation is reasonable.** Her 20/25 acuity meets the good-vision criterion. Close surveillance allows treatment promptly if vision deteriorates."
+          "body": ". Arrange a dilated examination now.** She may already have retinopathy from unrecognized hyperglycemia despite the recent prescription for glasses."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Center-involving diabetic macular edema with vision of 20/25 or better can be monitored closely. Start intravitreal treatment targeting vascular endothelial growth factor if vision worsens.**\n"
+        "text": "**Arrange a dilated comprehensive examination at diagnosis. Type 2 diabetes can remain undetected for years, allowing retinal disease to develop before diagnosis.**\n"
       },
       {
         "options": [
@@ -533448,7 +533448,7 @@
         ]
       },
       {
-        "text": "\nTrap: Immediate injections sound compelling because the center is involved, but preserved acuity of 20/25 allows close observation with treatment for visual decline.\n\nReference · Hazzard 8e, Ch. 99, p. 1573 and American Diabetes Association, Standards of Care 2026, section 12, Anti-VEGF Treatment."
+        "text": "\nTrap: Waiting for the first annual review overlooks the years of possible unrecognized disease before type 2 diabetes was diagnosed.\n\nReference · Hazzard 8e, Ch. 99, p. 1573 and American Diabetes Association, Diabetes Care 2026, section 12, Diabetic Retinopathy, recommendations 12.3 and 12.4, Screening in type 1 and type 2 diabetes."
       }
     ]
   },
@@ -533632,20 +533632,20 @@
     "id": "mcq-09cca39e41aefaed9c1a48ed",
     "sourceIndex": 7590,
     "kind": "practice",
-    "q": "A 78-year-old with diabetes has biopsy-confirmed osteomyelitis confined to a toe. Vascular studies exclude peripheral arterial disease, soft tissue covers the bone and immediate drainage is unnecessary. He prefers to avoid resection. Which statement should guide shared decision-making?",
+    "q": "A 78-year-old with diabetes and loss of protective sensation has a newly swollen, warm midfoot. The skin is intact, discomfort is minimal and weight-bearing radiographs are normal. Which action should accompany urgent specialist assessment while further imaging is arranged?",
     "o": [
-      "Topical antibiotics should supplement therapy",
-      "Confirmed infection warrants urgent resection",
-      "Antibiotic treatment alone is reasonable",
-      "Three weeks suffice with bone retained"
+      "Delay offloading until confirmation",
+      "Restrict walking if pain worsens",
+      "Begin immediate offloading",
+      "Bear weight in extra-depth shoes"
     ],
     "c": 2,
     "accepted": [
       2
     ],
     "t": "Hazzard",
-    "explanation": "**Antibiotics without surgery can be considered for forefoot osteomyelitis without peripheral arterial disease, exposed bone or an immediate drainage requirement. Consider six weeks of systemic antibiotics.**\n\n**A. Topical antibiotics should supplement therapy.** Adding topical antibiotics to systemic treatment is discouraged for diabetic foot osteomyelitis. His preference for avoiding surgery does not change that recommendation.\n**B. Confirmed infection warrants urgent resection.** Urgent surgical assessment is particularly important with severe infection, deep abscess or severe ischemia. Confirmation of forefoot osteomyelitis alone does not mandate resection.\n**C. Antibiotic treatment alone is reasonable.** The toe location, preserved perfusion and absence of exposed bone or a drainage indication favor a medical approach. Six weeks is suggested when infected bone remains.\n**D. Three weeks suffice with bone retained.** Up to three weeks applies after minor amputation with a positive bone margin culture. Treating without bone resection generally calls for six weeks.\n\nTrap: Three weeks sounds appropriate for a small toe lesion, but that shorter course concerns a positive bone margin after minor amputation.\n\nReference · Hazzard 8e, Ch. 99, p. 1573 and IWGDF and IDSA diabetes-related foot infection guideline 2023, recommendations 16 and 18 to 22, PDF pp. 6–7 and 31.",
-    "ref": "Hazzard 8e, Ch. 99, p. 1573 and IWGDF and IDSA diabetes-related foot infection guideline 2023, recommendations 16 and 18 to 22, PDF pp. 6–7 and 31",
+    "explanation": "**Suspect acute Charcot arthropathy even before deformity appears. Avoid weight bearing pending definitive management and consider magnetic resonance imaging despite normal radiographs.**\n\n**A. Delay offloading until confirmation.** Early radiographs may be normal and further imaging should not delay protection of the foot.\n**B. Restrict walking if pain worsens.** Neuropathy can leave active disease nearly painless, so pain is an unreliable trigger for protection.\n**C. Begin immediate offloading.** Protect the foot from further loading as soon as active Charcot disease is suspected.\n**D. Bear weight in extra-depth shoes.** Accommodating the swelling does not provide the non-weight-bearing protection required during evaluation.\n\nTrap: Delaying offloading until confirmation risks continued loading of a foot with active disease despite an initially normal radiograph.\n\nReference · Hazzard 8e, Ch. 99, p. 1573 and NICE NG19, Diabetic foot problems, recommendations 1.7.2 to 1.7.5.",
+    "ref": "Hazzard 8e, Ch. 99, p. 1573 and NICE NG19, Diabetic foot problems, recommendations 1.7.2 to 1.7.5",
     "images": [],
     "topic": 22,
     "law": false,
@@ -533653,8 +533653,8 @@
     "chapterTitle": "Diabetes Mellitus",
     "sourceType": "Hazzard practice",
     "sourceChecked": {
-      "source": "Hazzard 8e and IWGDF and IDSA diabetes-related foot infection guideline 2023",
-      "locator": "Ch. 99, p. 1573 and IWGDF and IDSA diabetes-related foot infection guideline 2023, recommendations 16 and 18 to 22, PDF pp. 6–7 and 31",
+      "source": "Hazzard 8e and NICE NG19",
+      "locator": "Ch. 99, p. 1573 and NICE NG19, Diabetic foot problems, recommendations 1.7.2 to 1.7.5",
       "outcome": "VERIFIED"
     },
     "optionRationales": [
@@ -533662,34 +533662,34 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Topical antibiotics should supplement therapy.** Adding topical antibiotics to systemic treatment is discouraged for diabetic foot osteomyelitis. His preference for avoiding surgery does not change that recommendation."
+          "body": ". Delay offloading until confirmation.** Early radiographs may be normal and further imaging should not delay protection of the foot."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Confirmed infection warrants urgent resection.** Urgent surgical assessment is particularly important with severe infection, deep abscess or severe ischemia. Confirmation of forefoot osteomyelitis alone does not mandate resection."
+          "body": ". Restrict walking if pain worsens.** Neuropathy can leave active disease nearly painless, so pain is an unreliable trigger for protection."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Antibiotic treatment alone is reasonable.** The toe location, preserved perfusion and absence of exposed bone or a drainage indication favor a medical approach. Six weeks is suggested when infected bone remains."
+          "body": ". Begin immediate offloading.** Protect the foot from further loading as soon as active Charcot disease is suspected."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Three weeks suffice with bone retained.** Up to three weeks applies after minor amputation with a positive bone margin culture. Treating without bone resection generally calls for six weeks."
+          "body": ". Bear weight in extra-depth shoes.** Accommodating the swelling does not provide the non-weight-bearing protection required during evaluation."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Antibiotics without surgery can be considered for forefoot osteomyelitis without peripheral arterial disease, exposed bone or an immediate drainage requirement. Consider six weeks of systemic antibiotics.**\n"
+        "text": "**Suspect acute Charcot arthropathy even before deformity appears. Avoid weight bearing pending definitive management and consider magnetic resonance imaging despite normal radiographs.**\n"
       },
       {
         "options": [
@@ -533712,7 +533712,7 @@
         ]
       },
       {
-        "text": "\nTrap: Three weeks sounds appropriate for a small toe lesion, but that shorter course concerns a positive bone margin after minor amputation.\n\nReference · Hazzard 8e, Ch. 99, p. 1573 and IWGDF and IDSA diabetes-related foot infection guideline 2023, recommendations 16 and 18 to 22, PDF pp. 6–7 and 31."
+        "text": "\nTrap: Delaying offloading until confirmation risks continued loading of a foot with active disease despite an initially normal radiograph.\n\nReference · Hazzard 8e, Ch. 99, p. 1573 and NICE NG19, Diabetic foot problems, recommendations 1.7.2 to 1.7.5."
       }
     ]
   },
