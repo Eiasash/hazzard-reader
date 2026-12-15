@@ -271,7 +271,7 @@ AABB transfusion cutoff in general population | 7 | p. 1480
 | Estimated glomerular filtration rate (eGFR) <30 mL/min/1.73 m² | Renal erythropoietin (EPO)-deficiency anemia almost always present (Harrison 22e) | 2024 |
 | Ferritin <100 ng/mL with transferrin saturation (TSAT) <40%, or 100–<300 with TSAT <25% | Kidney Disease: Improving Global Outcomes (KDIGO) 2026: start iron in nondialysis chronic kidney disease (CKD) | 2022 |
 | Hemoglobin (Hb) <13 g/dL (men); <12 g/dL (women) | World Health Organization (WHO) anemia cutoff, unchanged by healthy aging | — |
-| Ferritin <30 ng/mL | Iron deficiency (Israeli Medical Association, IMA, 2025); <100 with TSAT <20% in inflammation; in men and postmenopausal women, endoscopy up front to find the cause (Harrison 22e) | 2020 |
+| Ferritin <30 ng/mL | Iron deficiency threshold <span class="study-source-link">(Israeli Medical Association, IMA, 2025)</span>. In inflammation, ferritin <100 ng/mL with transferrin saturation (TSAT) <20% indicates iron deficiency. Treatment of the underlying disorder controls anemia of inflammation rather than giving iron <span class="study-source-link">(Harrison 22e)</span>. In men and postmenopausal women, gastrointestinal endoscopy helps identify the bleeding source <span class="study-source-link">(Harrison 22e)</span>. | <span class="exam-chip">2020</span> |
 | 30–80 mg/day | Elemental oral iron (IMA). Hepcidin stays raised for up to 24 h, so give iron salts every other day [<a href="?chapter=94#p1480">p. 1480</a>] | — |
 | Hb <7 g/dL; <8 g/dL | Transfusion threshold in Hazzard (Association for the Advancement of Blood & Biotherapies, AABB): general; end-organ ischemia | — |
 | 34%–44% | Older-adult anemia classified as unexplained anemia of the elderly (UAE) | — |
@@ -280,12 +280,12 @@ AABB transfusion cutoff in general population | 7 | p. 1480
 | 4; 5th | Lifetime self-renewal divisions of a hematopoietic stem cell (HSC); regenerative potential lost on the 5th | — |
 | 65; 70 years | Median diagnosis age: acute myeloid leukemia (AML); myelodysplastic syndrome (MDS) | — |
 | >10% (≥65 y); >20% (≥85 y) | Community anemia prevalence | — |
-| 2.8 ± 1.6 g/dL; 93% | Hb drop after hip-fracture surgery; anemic at nadir (Halm 2004) | 2022 |
+| 2.8 ± 1.6 g/dL | Mean hemoglobin drop after hip-fracture surgery. At the postsurgery nadir, 93.0% are anemic <span class="study-source-link">(Halm 2004)</span>. Acute blood loss causes normocytic anemia as fluids lower hemoglobin acutely, whereas iron deficiency develops only if bleeding is protracted <span class="study-source-link">(Harrison 22e)</span>. | <span class="exam-chip">2022</span> |
 | 12–20%; 6–20%; 9–16%; 4–8% | Share of late-life anemia: iron deficiency; inflammation; MDS; CKD | — |
 | 8.5–10.0; <11.5 g/dL | KDIGO: Hb to start an erythropoiesis-stimulating agent (ESA); maintenance target | — |
 | <7.5; <8; <10 g/dL | AABB 2023: cardiac surgery; orthopedic surgery or cardiovascular disease. AABB 2025: acute myocardial infarction | — |
 
-<p class="section-sources">Sources: <a href="?chapter=94#p1473">Hazzard pp. 1473–1480</a></p>
+<p class="section-sources">Sources: <a href="?chapter=94#p1473">Hazzard pp. 1473–1480</a>; Harrison 22e, pp. 765–769, 807; Halm et al. (2004); IMA (2025); KDIGO (2026); AABB (2023, 2025)</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-5967f5970f29d909cde6fe19,mcq-e3641c7ad953ca3a3d403746,mcq-b64b2a93425c5569d9a155e6,mcq-e8b485ecde3675dc9786a734">Asked 4x · 2024, 2022, 2020</a></p>
 
 ## Israeli context

@@ -291,7 +291,7 @@ During COVID-19, the **Israel Ad Hoc COVID-19 Committee** issued crisis triage g
 | ≥ 16 years | Mandatory unsafe-driver reporting age in Israel | — |
 | 54% / 87% | 1-year dialysis: 54% survival (≥80y); 87% nursing-home death/decline | — |
 
-<p class="section-sources">Sources: <a href="?chapter=72#p1097">Hazzard pp. 1097–1110</a>; <a href="?chapter=83#p1296">Ch. 83 p. 1296</a>; Dying Patient Act 2005, ss. 3, 8, 34, 39; Traffic Ordinance s. 12B / MoH Circular 6/2023</p>
+<p class="section-sources">Sources: <a href="?chapter=72#p1097">Hazzard pp. 1097–1110</a>; <a href="?chapter=10#p151">Ch. 10 pp. 151–152</a>; <a href="?chapter=83#p1296">Ch. 83 p. 1296</a>; Dying Patient Act 2005, ss. 3, 8, 34, 39; Traffic Ordinance s. 12B / MoH Circular 6/2023</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-c96af8d727732c9078673e23,mcq-3cb7ddba4d5a84d56620fbae,mcq-48a5d49ae2033ae5ac32e7a1,mcq-b548e0a478043a7ca7d21e89,mcq-77439aa8a979ace4bbc4db8e,mcq-7bd5c333fb742a1192c41f33,mcq-da1e76694d63f5b833729f75,mcq-494727bd6d0b833fa37bea32">Asked 8x · 2025, 2024, 2023, 2022, 2020</a></p>
 
 ## Israeli context

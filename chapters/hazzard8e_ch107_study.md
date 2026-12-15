@@ -419,7 +419,7 @@ Hematopoietic stem cell transplant (prospective) | 68% | p. 1730
 | Risk-based (adult) | Adult meningococcal vaccination is risk-based, unlike age-based influenza, pneumococcal, and zoster vaccines | 2022 |
 | PHN risk factors | Prodromal/severe pain, severe rash, ophthalmic zoster—not intercostal location | 2021 |
 
-<p class="section-sources">Sources: <a href="?chapter=107#p1719">Hazzard pp. 1719–1730</a></p>
+<p class="section-sources">Sources: <a href="?chapter=107#p1719">Hazzard pp. 1719–1730</a>; CDC Adult Immunization Schedule (2025, risk-based adult meningococcal MenACWY vaccination)</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-20ec42c28a8afefb8a0ba9b1,mcq-ac1abd6998b64fa59be16762,mcq-c6b00b5d138b700320dd560b,mcq-b12477251a8488577c30c601,mcq-e2f476b23df1d76c68961d12,mcq-d99b606239fb4820b0b484db">Asked 6x · 2026, 2023, 2022, 2021, 2020</a></p>
 
 ## Israeli context

@@ -8771,7 +8771,7 @@
             ]
           }
         ],
-        "source": "Hazzard 8e, pp667–669; Harrison 22e, Table 436-7, p. 2381",
+        "source": "Hazzard 8e, pp667–669; Harrison 22e, Table 436-7, p. 3419",
         "tested": [
           {
             "sitting": "2022-Jun",
@@ -9237,8 +9237,8 @@
             ]
           }
         ],
-        "page": "703–705, 714",
-        "source": "Hazzard 8e, Tables 47-5 and 47-9, pp. 703–705, 714",
+        "page": "703–705, 709, 714",
+        "source": "Hazzard 8e, Tables 47-5 and 47-9, pp. 703–705, 709, 714",
         "tested": [
           {
             "sitting": "2020",
@@ -10124,7 +10124,7 @@
       {
         "title": "Secondary osteoporosis screen",
         "mnemonic": "Men, Z minus 2 = Seek Secondary; Steroids Strip bone in 6 months",
-        "page": "768–769; Ch. 97, p. 1532",
+        "page": "768–769",
         "groups": [
           {
             "title": "",
@@ -10133,7 +10133,7 @@
             ]
           }
         ],
-        "source": "Hazzard 8e, Table 51-3, pp768–769; Ch 97, p1532",
+        "source": "Hazzard 8e, Table 51-3, pp768–769",
         "tested": [
           {
             "sitting": "2025-Jun",
@@ -10896,11 +10896,11 @@
             "items": [
               "Soft-tissue overuse injuries are by far the commonest; eccentric (lowering) work may add muscle injury.",
               "Sudden death rises briefly during vigorous bouts, yet regular activity lowers the overall risk.",
-              "Diabetes: delay exercise if glucose is above 14 mmol/L (250 mg/dL) with ketones, watch for delayed hypoglycemia, care for the feet, and keep proliferative retinopathy away from isometric lifting with Valsalva."
+              "Diabetes: delay exercise in type 1 diabetes if glucose is above 14 mmol/L (250 mg/dL) with ketones, watch for delayed hypoglycemia, care for the feet, and keep proliferative retinopathy away from isometric lifting with Valsalva."
             ]
           }
         ],
-        "source": "Hazzard 8e, p813–814",
+        "source": "Hazzard 8e, p813–814; Harrison 22e, p. 3206",
         "revisionGroup": "Risks, Diabetes Precautions, and Pre-Exercise Screening"
       },
       {
@@ -10992,7 +10992,7 @@
       {
         "title": "Mobility aids and stairs",
         "mnemonic": "Cane in the opposite hand — up with the good, down with the bad.",
-        "page": "827–828",
+        "page": "827–829",
         "groups": [
           {
             "title": "",
@@ -11003,7 +11003,7 @@
             ]
           }
         ],
-        "source": "Hazzard 8e, p827–828",
+        "source": "Hazzard 8e, p827–829",
         "tested": [
           {
             "sitting": "2026-Jun",
@@ -11205,7 +11205,7 @@
           {
             "title": "",
             "items": [
-              "Exam links: the health fund is responsible and a geriatrics or rehabilitation specialist sets the goals; non-blocking pressure ulcers or nasogastric tubes, home or nasal oxygen and temporary non-weight-bearing do not delay rehabilitation, but acute infection, delirium, an acute cardiac event or deep vein thrombosis defers referral until reassessed.",
+              "Exam links: the health fund is responsible and a geriatrics or rehabilitation specialist sets the goals; non-blocking pressure ulcers, nasogastric or gastrostomy feeding tubes, and temporary non-weight-bearing do not delay rehabilitation, but acute infection, delirium, an acute cardiac event or deep vein thrombosis defers referral until reassessed.",
               "Trap: inpatient care also fits a new post-illness decline or a home-support gap, such as an upper-limb fracture that stops walker use; a non-weight-bearing patient goes to inpatient rehabilitation unless the patient or proxy chooses community care."
             ]
           }
@@ -12682,13 +12682,13 @@
             "items": [
               "Clear-cut depression in mild dementia is treated now with a selective serotonin reuptake inhibitor (SSRI) such as escitalopram or sertraline, not donepezil or mirtazapine.",
               "Confusion and urinary retention after a new antidepressant: paroxetine, the anticholinergic SSRI.",
-              "Sodium: every SSRI and serotonin-norepinephrine reuptake inhibitor lists hyponatremia; mirtazapine and bupropion do not.",
+              "Sodium: every SSRI, serotonin-norepinephrine reuptake inhibitor, and mirtazapine can exacerbate or cause syndrome of inappropriate antidiuretic hormone secretion (SIADH) or hyponatremia; monitor sodium closely when starting or changing doses.",
               "Lithium toxicity trap: a new thiazide added to an angiotensin-converting enzyme inhibitor.",
               "Beers (exam): cut the benzodiazepine first in any older adult, cognition intact or not; Z-drugs only shorten sleep onset slightly; avoid 3 or more central nervous system-active drugs."
             ]
           }
         ],
-        "source": "Hazzard 8e, p929–931; AGS Beers Criteria 2019 (exam-cited)",
+        "source": "Hazzard 8e, p929–931; AGS Beers Criteria 2019, Table 4, p. 13 (exam-cited)",
         "tested": [
           {
             "sitting": "2021-Dec",
