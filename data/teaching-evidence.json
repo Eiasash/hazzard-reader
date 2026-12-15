@@ -71042,43 +71042,43 @@
       "sha256": "cca98969405ca18321870c2b846eabd6d63f9f59ff664323406939062a462cec",
       "source": "guidelines/PMC11707802-prognosis-dementia-2025-fulltext.xml"
     },
-    "question/mcq-dd710d2ae117325043a3b9d8/opening@00c7e002498adf8384ac43af60507f0b4e0a6b107c9c43758eab3f6ce791b98d": {
+    "question/mcq-dd710d2ae117325043a3b9d8/opening@337e0e00567859224b38fa8d4b2aeeefb3e915f13070898d872d6669b7c3cec1": {
       "firstSix": "A BM trephine biopsy may not",
       "locator": "section: Polycythemia vera (PV)",
       "sha256": "67ea927342401323979284c8e0159bbeeeff4ab8cc60ca074f88c9e70f4979e4",
       "source": "guidelines/PMC11880409-2025-WHO-ICC-classification-myeloproliferative-neoplasms-fulltext.json"
     },
-    "question/mcq-dd710d2ae117325043a3b9d8/opening@80cde3c593dd92789e8912c058524b995b3d875c06048bb12d3085b265f303ad": {
+    "question/mcq-dd710d2ae117325043a3b9d8/option/0@a1d2f49e8a78686913da56a4b302bea9ec3f170dadefa584cf5b18ba238113be": {
       "firstSix": "A BM trephine biopsy may not",
       "locator": "section: Polycythemia vera (PV)",
       "sha256": "67ea927342401323979284c8e0159bbeeeff4ab8cc60ca074f88c9e70f4979e4",
       "source": "guidelines/PMC11880409-2025-WHO-ICC-classification-myeloproliferative-neoplasms-fulltext.json"
     },
-    "question/mcq-dd710d2ae117325043a3b9d8/option/0@e68e913570d7a19327c142ebc97f48d1d94d35333428bbf57f55a5575a3a34ce": {
+    "question/mcq-dd710d2ae117325043a3b9d8/option/1@8c314666bd9f72259685f341869b8401a728d19c3081509d5b9fa75eabfbde99": {
       "firstSix": "A BM trephine biopsy may not",
       "locator": "section: Polycythemia vera (PV)",
       "sha256": "67ea927342401323979284c8e0159bbeeeff4ab8cc60ca074f88c9e70f4979e4",
       "source": "guidelines/PMC11880409-2025-WHO-ICC-classification-myeloproliferative-neoplasms-fulltext.json"
     },
-    "question/mcq-dd710d2ae117325043a3b9d8/option/1@cb6da3c456a764218f493022e305aede81fdeb85ca2e227a25204b960b7f6ae7": {
+    "question/mcq-dd710d2ae117325043a3b9d8/option/2@dcab7ad574152b9ac26d5038b194258fb71ecd68515738f2648af9f78f1761d7": {
       "firstSix": "A BM trephine biopsy may not",
       "locator": "section: Polycythemia vera (PV)",
       "sha256": "67ea927342401323979284c8e0159bbeeeff4ab8cc60ca074f88c9e70f4979e4",
       "source": "guidelines/PMC11880409-2025-WHO-ICC-classification-myeloproliferative-neoplasms-fulltext.json"
     },
-    "question/mcq-dd710d2ae117325043a3b9d8/option/2@f54c779a39fe66f17aaf40436e8f26501c3cdf0895910a7b4b5d0637989ae485": {
+    "question/mcq-dd710d2ae117325043a3b9d8/option/3@67c752c82e76105a97b6ba6495e46245899258af28b2c0b1bb43096aae630cf4": {
       "firstSix": "A BM trephine biopsy may not",
       "locator": "section: Polycythemia vera (PV)",
       "sha256": "67ea927342401323979284c8e0159bbeeeff4ab8cc60ca074f88c9e70f4979e4",
       "source": "guidelines/PMC11880409-2025-WHO-ICC-classification-myeloproliferative-neoplasms-fulltext.json"
     },
-    "question/mcq-dd710d2ae117325043a3b9d8/option/3@04911b06b45b7197ca7b8dbcce1cb1d9be299ea8d54215e5da730d2f618571a5": {
-      "firstSix": "A BM trephine biopsy may not",
+    "question/mcq-dd710d2ae117325043a3b9d8/option/3@f809f71eec5035e9415e52c2d235a8ba6d8573ba408e9a06191a81654d4c192c": {
+      "firstSix": "et al ref Blood A1 Elevated",
       "locator": "section: Polycythemia vera (PV)",
-      "sha256": "67ea927342401323979284c8e0159bbeeeff4ab8cc60ca074f88c9e70f4979e4",
+      "sha256": "727a15e357bbcb56adc649d15c66c26c37e38e7b3c7ede186f2542c6b53c214f",
       "source": "guidelines/PMC11880409-2025-WHO-ICC-classification-myeloproliferative-neoplasms-fulltext.json"
     },
-    "question/mcq-dd710d2ae117325043a3b9d8/trap@55acc324c2d703f0c259b83c211a3268030a20bd909cf92d293c43c0f32bd22f": {
+    "question/mcq-dd710d2ae117325043a3b9d8/trap@ac1922347a167a1b36423b50594aeae9fadf6aac6a9cef410d0513696eb2ab48": {
       "firstSix": "A BM trephine biopsy may not",
       "locator": "section: Polycythemia vera (PV)",
       "sha256": "67ea927342401323979284c8e0159bbeeeff4ab8cc60ca074f88c9e70f4979e4",
