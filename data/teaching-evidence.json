@@ -16278,12 +16278,6 @@
       "sha256": "e5472e232984a7ccbfdd509c4d43c741c1a0758741ceaa6e028335b42608b0ef",
       "source": "Hazzard 8e"
     },
-    "flashcard/ch99-study-recall-9@746b5602bf0dfb1e9e56ce20cd59aa0ae06455ad3b0009b3b6e6f974655dbcb9": {
-      "firstSix": "While the time frame of trials",
-      "locator": "PDF p. 9",
-      "sha256": "b9a5cffeb52a83b0cc5dc8edd6a65e5a4dda0a5ee44ed5776d571c5feee12644",
-      "source": "guidelines/ADA-2026-S13-older-adults.pdf"
-    },
     "study/44s/sentence/950d5a9f3db81dd63077@950d5a9f3db81dd630771d5d589146e3664f9c4bbc4d70d3f43021536ac879fb": {
       "firstSix": "The use of adaptive servo-ventilation ASV",
       "locator": "PDF p. 68",
@@ -16494,18 +16488,6 @@
       "sha256": "b7b081161d0bcfbd77cbf917ed0e4f8d17fafe5cd8c269e717595359d2a8c1ee",
       "source": "Hazzard 8e"
     },
-    "flashcard/ch53-study-recall-11@01a89dc23ae6de0079bba84e3bd28f829093b4abcc7cdf25d359022aadcac3fd": {
-      "firstSix": "The rates of any new clinical",
-      "locator": "section: RESULTS",
-      "sha256": "f203c18b6b956837e9f39280bf10026ca7db0f9f696d8448d8a704fb31d0504a",
-      "source": "guidelines/PubMed-17878149-Lyles-2007-NEJM-HORIZON-RFT-zoledronic-acid-after-hip-fracture-abstract.txt"
-    },
-    "flashcard/ch53-study-recall-11@2558987033c46b582781fa76bdc4d59be8924ea7d023a1e0c965b0346cc4880f": {
-      "firstSix": "The infusions were first administered within",
-      "locator": "section: METHODS",
-      "sha256": "434518c63545c2add13704639a1730e490fa406f25924e5ce53665a62592ca37",
-      "source": "guidelines/PubMed-17878149-Lyles-2007-NEJM-HORIZON-RFT-zoledronic-acid-after-hip-fracture-abstract.txt"
-    },
     "flashcard/ch53-study-recall-1@515dacc40549e172a48aa361281f095ce4e39f540a0cba54b71a97ef89f72e3c": {
       "firstSix": "the fracture itself is responsible for",
       "locator": "p. 794",
@@ -16516,12 +16498,6 @@
       "firstSix": "CEPHALOMEDULLARY DEVICE STABLE INTERTROCHANTERIC FRACTURES In",
       "locator": "PDF p. 8",
       "sha256": "691e38accbedbc1b0c226f96ad71e019f10a97c993de76b6182379da318ed030",
-      "source": "guidelines/AAOS-2021-Management-of-Hip-Fractures-in-Older-Adults-CPG.pdf"
-    },
-    "flashcard/ch53-study-recall-4@925ba278090f1847248be1cc16eccf0f24687565184afa2ad19a7addb53da419": {
-      "firstSix": "8 View background material via the",
-      "locator": "PDF p. 8",
-      "sha256": "71fcd2aa6f2db0c5795f52e5bdbd918a89792bb8ca266142f4daa97d902881a6",
       "source": "guidelines/AAOS-2021-Management-of-Hip-Fractures-in-Older-Adults-CPG.pdf"
     },
     "flashcard/ch54-study-5@1a2d2612a5d4746c529a24c39f62bd553e287148089216cf85aff40b30eaf39a": {
@@ -16806,22 +16782,10 @@
       "sha256": "c584b5a6cd411213e4859b8e94944d1355a02f9539823db29432d6b961c4e087",
       "source": "Hazzard 8e"
     },
-    "study/49s/sentence/a12a2c9fa03657a65628@a12a2c9fa03657a65628cc681e8b6629dc590b5a648f829c3bdc01d5e7318f03": {
-      "firstSix": "The criteria are 1 difficulty lifting",
-      "locator": "p. 771",
-      "sha256": "15fe882d7c29824ea3fc8af528e1ea0aaed7c7815d352ee410e1abe077d925e6",
-      "source": "Hazzard 8e"
-    },
     "study/49s/sentence/b71039d036613dfd649f@b71039d036613dfd649f73a0370c7b5c958d1ba8b9b9d08835505b299429fd7a": {
       "firstSix": "DIFFERENTIAL DIAGNOSIS WITH CACHEXIA MALNUTRITION AND",
       "locator": "p. 736",
       "sha256": "c584b5a6cd411213e4859b8e94944d1355a02f9539823db29432d6b961c4e087",
-      "source": "Hazzard 8e"
-    },
-    "study/53s/sentence/cdac80e0177bf3a2cd53@cdac80e0177bf3a2cd53b39e30bfee30dcc0e73e430a63a105fda98a9a79f863": {
-      "firstSix": "orthopedic ward without geriatrics consultation did",
-      "locator": "p. 797",
-      "sha256": "6b477313a7cd5a45226bb1911e44a8f0807829ed1a56d63a64edc1e3f1da1e94",
       "source": "Hazzard 8e"
     },
     "study/54s/row/a0ee160f9ed19900e9a8@5a720152ed234e5820458f3a7b1da3626e50f7d3493b08fbef3ba86b0a1acefa": {
@@ -17334,12 +17298,6 @@
       "firstSix": "Progression of the neuropathologic burden leads",
       "sha256": "86eb6e538ea4a0ffd2d73ed0574c5612fb16385f392d8ffd9cd5dd4e6f6b2fa9"
     },
-    "study/77s/sentence/439212b13cb4957980c8@439212b13cb4957980c84104298dd5b8799a411a837e64057a12d608aabac263": {
-      "source": "guidelines/PMC11095842-Joglar-2023-ACC-AHA-ACCP-HRS-AF-guideline-Circulation-fulltext.xml",
-      "locator": "section: Chronic Kidney Disease (CKD)/Kidney Failure",
-      "firstSix": "For patients with AF at elevated",
-      "sha256": "ebbc3335a51657c6d0160824ca469eec9d9885af3a907bc5012e8e444910c92c"
-    },
     "study/77s/sentence/b8e8c38cf315b2161c41@b8e8c38cf315b2161c418c66cc55c24c1c95d7438ab5cd1424133069b3cde49e": {
       "source": "Hazzard 8e",
       "locator": "p. 1202",
@@ -17602,12 +17560,6 @@
       "firstSix": "Supporting patients in maintaining connections and",
       "locator": "p. 299",
       "sha256": "64e1f8cea5a40e3b28764d07a037a804414a39c6981b19ccca1234a6af635f36",
-      "source": "Hazzard 8e"
-    },
-    "flashcard/ch21-study-16@73c0617708374d9fccd44c76486c1b9f0a6a85a35de5aa5ac03026ebbfd7720a": {
-      "firstSix": "Clinicians can help to encourage and",
-      "locator": "p. 294",
-      "sha256": "5105e74cb6939eb013df5ee97bcdefcbffe2d9fa2f48135e6aabd63fe4f6f8d8",
       "source": "Hazzard 8e"
     },
     "flashcard/ch52-study-recall-12@2cfb21fc8bcab36882fa455248ff4c41b1120e61a652a47e91d5b7425c7df616": {
@@ -18258,12 +18210,6 @@
       "firstSix": "In cortical bone the resorption period",
       "sha256": "279bf3ea0eaf2a690b18e1f30c75877a0819784d8c069737de982db3b2de3ed5"
     },
-    "flashcard/ch51-study-recall-5@d93c2a98cfe06fd16ce1df97b70f32b79d7c013fa6fa9ea346cf81c2035d13dd": {
-      "source": "Hazzard 8e",
-      "locator": "p. 768",
-      "firstSix": "Fractures that are likely related to",
-      "sha256": "d8a37ef601b4dd1fb970c03c60dbbc08ca8e212cc55a3df8c159ee58d2ecb529"
-    },
     "flashcard/ch63-study-recall-10@0b518deb8019e4d68d9b44631a242fc6168a147d089b054f94176a98e4c081d5": {
       "source": "Hazzard 8e",
       "locator": "p. 993",
@@ -18317,12 +18263,6 @@
       "locator": "p. 988",
       "firstSix": "be amenable to treatment with cholinesterase",
       "sha256": "9669c195516b6514d23aa7140e3b329fff511ec5518e9d17636693df6bfd2494"
-    },
-    "flashcard/ch87-study-recall-15@d62197ff6457dcd6d636dd49ca437a9d273d46a3b61b8f1e7ce396d34682aa89": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1376",
-      "firstSix": "Tap water enemas are the safest",
-      "sha256": "d228cf7ccf389d1382571b50d06460fb3193e82c94af08bf13a27a28b14a5333"
     },
     "flashcard/ch87-study-recall-2@02db931a9c3a97a14e711ea2211b31776f916634f0179a67f5e4aa7ff8a4b78e": {
       "source": "Hazzard 8e",
@@ -18425,12 +18365,6 @@
       "locator": "p. 3872",
       "firstSix": "GENE Genomic instability Epigenetic alterations Telomere",
       "sha256": "cec732c27150d3d079fa1526724cc2ed14e6293041efe03a303e6f378298b139"
-    },
-    "study/87s/diagram/921587413e9d7cc09928@921587413e9d7cc09928cc0cac641e05f3c6eebe8c7b1f25277c66bf428aeb82": {
-      "source": "hams/Hams8e-ch20-Constipation-and-Fecal-Incontinence.pdf",
-      "locator": "PDF p. 7",
-      "firstSix": "Low-dose PEG 17 g/day increases stool",
-      "sha256": "8871e1535ddf08506e00da876f748bdc539fa36ba00ce2f0d99bd0d0e5af451c"
     },
     "study/H102s/sentence/36a875cf450b0b20308d@36a875cf450b0b20308df3951ea39b2df72a209feb488fae6ec833799da7bc29": {
       "source": "Harrison 22e",
@@ -18606,12 +18540,6 @@
       "firstSix": "Thus it is safer to utilize",
       "sha256": "37accc3808c808ea0da4a1fa67ab2a910dfbdf92ebf6f8cd401af76cb7928100"
     },
-    "flashcard/ch68-study-recall-14@773897091a6f4463a563c28b462c1cbb6b773aac8ebf2b4c06a7e9715af6088c": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1066",
-      "firstSix": "Contraindications to VP and KP include",
-      "sha256": "248d8b91288f878c83231dfbb8ae602a535f623ac13696127b73ac145ad1e1a0"
-    },
     "flashcard/ch83-study-recall-4@23a89a2583d5e69735f0349a0c51f8bcf60409e94241e5f896fe7b84f66c79a1": {
       "source": "Hazzard 8e",
       "locator": "p. 1280",
@@ -18695,18 +18623,6 @@
       "locator": "PDF p. 1",
       "firstSix": "Prevalence and Impact Parkinson's disease PD",
       "sha256": "951c29897cc41a20bd24f0677eced94473104f3c2318464adb6ed09d93de3c90"
-    },
-    "study/68s/sentence/b76d636d4e4ac15de75c@b76d636d4e4ac15de75ce6d1cfe066f2c1760091d04258268c91ba800888dbf8": {
-      "source": "guidelines/BHOF-2022-Clinicians-Guide-osteoporosis.pdf",
-      "locator": "PDF p. 36",
-      "firstSix": "Nerve root block injection Percutaneous dorsal",
-      "sha256": "83aa3eb968fd201218e11114ed8da18373d7008c81f78a874755897192f00113"
-    },
-    "study/68s/sentence/d3fb283416c2a079aee2@d3fb283416c2a079aee2051db5fcd512563717cd1d2073246d96cff781ef91b5": {
-      "source": "guidelines/PMC12478568-AGS-Beers-2023-fulltext.txt",
-      "locator": "section: TABLE 3",
-      "firstSix": "If one of the drugs must",
-      "sha256": "88f50ce7238078f8e7687ceb746e64f2754bc9eee96d046771d4ebac6696097b"
     },
     "study/83s/sentence/5ccd1fcd06725ae7cac9@5ccd1fcd06725ae7cac96db289d269c87bd0506e941e10a75292d6ee6b31b6e4": {
       "source": "law/חוק החולה הנוטה למות, תשס_ו-2005.pdf",
@@ -19211,12 +19127,6 @@
       "locator": "p. 752",
       "firstSix": "More often the abnormality is nonspecific",
       "sha256": "b3f4c07b9ff415fb6000c961c465ccc94f5faab5ce15bf8146eceb0051746f6d"
-    },
-    "study/55s/sentence/345e44110d0636a026f1@345e44110d0636a026f1819ffec060d54595fdd49110f8c38e4b86a42e2ff049": {
-      "source": "Hazzard 8e",
-      "locator": "p. 822",
-      "firstSix": "After a stroke patients who are",
-      "sha256": "a20d9694df4f0c35da3c49b407a919040e55040b757b00d6975191c13a079a86"
     },
     "study/75s/diagram/87654a54b6f7744836f3@9ba3a65d56dc0728a54877552ab8b7be132d587326f26dee74b844e80b74e9e3": {
       "source": "Hazzard 8e",
@@ -23413,23 +23323,11 @@
       "firstSix": "Each item is scored on a",
       "sha256": "3eb0505b936aecc58d3edebfa60368190d89d9bc29fd581cdde9da5942665d0c"
     },
-    "study/55s/row/5b0ac4b1a1e24f54c443@433ed1f81c046eb1528856ec1feea268807f3ea58c83a3a56a2276829603557d": {
-      "source": "guidelines/CMS-IRF-PAI-Training-Manual-2012-FIM.pdf",
-      "locator": "PDF p. 48",
-      "firstSix": "Start No SCORE 7 No SCORE",
-      "sha256": "898afd2b5ee2cef6e93ed7f665ea783296f3e377b2862d3a9df78155b9cdff7a"
-    },
     "study/55s/row/5b0ac4b1a1e24f54c443@b4a2661a70e217493701abfc15b37f707c9317f6f40af59e40fc6c08336f61cf": {
       "source": "exam-cited/Stroke rehab handbook 2020 - 2 Recovery and organized care.pdf",
       "locator": "PDF p. 13",
       "firstSix": "A simple summed score of 18",
       "sha256": "359ee7d26c2c2341f9df962e72278facb2d35bf559902600c6b3bf65b62b2d12"
-    },
-    "study/55s/row/5b0ac4b1a1e24f54c443@fea7743b46bd871cf1a73ff1e99541cf83248fe08d0c54718c8b07421a18e322": {
-      "source": "subspecialty/2021_paper.pdf",
-      "locator": "PDF p. 23",
-      "firstSix": "בן84 סובל מדמנציה אושפז במחלקת שיקום",
-      "sha256": "b46145f6c064c2706fbac515ab5d290b190322dd97ecc42be385610e07cb7108"
     },
     "flashcard/ch45-epley-particles@6b1579c4729833cb7cdd28422dce4e6ec3fd2aef569db1e2f8eabc85e59d3550": {
       "source": "Hazzard 8e",
@@ -23442,12 +23340,6 @@
       "locator": "p. 958",
       "firstSix": "ACA infarcts result predominantly in contralateral",
       "sha256": "0ae8e23768346becf03ba51910420167ce3f1a597ad5acaf283c6fff7e4ec4b6"
-    },
-    "flashcard/ch55-study-recall-14@a3db9738db8009fbafaa7d5b4983ff968e454177021f016c1e692d2ac067be42": {
-      "source": "exam-cited/Stroke rehab handbook 2020 - 1 Clinical consequences.pdf",
-      "locator": "PDF p. 17",
-      "firstSix": "17 of 27 www.ebrsr.com Classic Brainstem",
-      "sha256": "6e6c5455d1a75add7e47eee6b97d7fcb5a18a386832eec21a9297f4656d4f25b"
     },
     "flashcard/ch87-study-recall-3@6fd4b1e8ece3f449baed0a6d07d10ea8b1d5dfc34267c2e25923cdf7f8c0c02d": {
       "source": "Hazzard 8e",
@@ -23502,12 +23394,6 @@
       "locator": "p. 764",
       "firstSix": "Similarly in inflammation high hepcidin levels",
       "sha256": "3892cd3c5a39f3318c372518c7db646e37a55dd3fc2f3e2149cb39bf84b750c9"
-    },
-    "flashcard/ch51-study-recall-1@6dfd95c6e84b1d6a52d410557d65b271304b68b3a9e3ad5ae83b977c2015a5b1": {
-      "source": "Hazzard 8e",
-      "locator": "p. 760",
-      "firstSix": "TABLE 51-1 WORLD HEALTH ORGANIZATION CRITERIA",
-      "sha256": "70a59631a7cb5ceb191f362c0dce60a52c1463aaf78f5f178cfa120dea2fe505"
     },
     "flashcard/ch89-study-recall-7@7c9840a901c62beea4177c1603a769eaa02d59b4be41a5dab03511114d48e7a9": {
       "source": "Hazzard 8e",
