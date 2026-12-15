@@ -79969,53 +79969,53 @@
       "firstSix": "Begin at 5 mg once daily",
       "sha256": "618ab95c51d6a76d1120d08d1599183da35df806aae19c999976554378982dc6"
     },
-    "question/mcq-0a9a98cbbbd14900d4d96664/opening@a4c02f7ecebcc79ec61a2bb5b6ec86b5f56ebcd0769cead4166fa4ce912ea0cf": {
-      "source": "guidelines/PMC3268003-Montine-AD-neuropathology-2012-fulltext.xml",
-      "locator": "section: AD NEUROPATHOLOGIC CHANGE",
-      "firstSix": "ClassificationAD neuropathologic change should be ranked",
-      "sha256": "c52acff15c19b7ee33027cac398cf33133b8fde313853735aaa559cbdbaee82e"
+    "question/mcq-0a9a98cbbbd14900d4d96664/opening@66894f312783d0fe92fc69a3a34d18114b55ab370c88330918414237429de924": {
+      "source": "guidelines/NICE-NG97-2018-dementia-assessment-management-support.pdf",
+      "locator": "PDF p. 32",
+      "firstSix": "1.10 Palliative care 1.10.1 From diagnosis",
+      "sha256": "6a19155b3980361cf61254f6f1774546c2670b27ed9223376f839dfeb93c421b"
     },
-    "question/mcq-0a9a98cbbbd14900d4d96664/opening@ed77d73379737935558844476aeb988cf9ac2d6d7e2902ee96a4bac306c40a61": {
-      "source": "guidelines/PMC3268003-Montine-AD-neuropathology-2012-fulltext.xml",
-      "locator": "section: AD NEUROPATHOLOGIC CHANGE",
-      "firstSix": "Preferred methods for detection of neuritic",
-      "sha256": "fe8b68af5686bdff6447ca7faf66b0f6533765e8175130be018efb2a62af12f6"
+    "question/mcq-0a9a98cbbbd14900d4d96664/opening@793de982966574379c294aa6dbb1baef48cd6e91014fbd715e7b679263ef4efa": {
+      "source": "guidelines/NICE-NG97-2018-dementia-assessment-management-support.pdf",
+      "locator": "PDF p. 32",
+      "firstSix": "1.10 Palliative care 1.10.1 From diagnosis",
+      "sha256": "6a19155b3980361cf61254f6f1774546c2670b27ed9223376f839dfeb93c421b"
     },
-    "question/mcq-0a9a98cbbbd14900d4d96664/option/0@a527ed863d3161496536d1fb461ba52c1a97e9e845befefc3d5bc5e80a107c73": {
-      "source": "guidelines/PMC3268003-Montine-AD-neuropathology-2012-fulltext.xml",
-      "locator": "section: AD NEUROPATHOLOGIC CHANGE",
-      "firstSix": "Although cerebral amyloid angiopathy CAA is",
-      "sha256": "899dfe96951c43811e4d871f2fd1f8a92683b430e351af3ffeb312ae5d0fb5f2"
+    "question/mcq-0a9a98cbbbd14900d4d96664/option/0@e8e8bdf25f3cfff478fb7613fd0d5a4c62a536d63ea23c94b8cc1ad2e5b26246": {
+      "source": "Hazzard 8e",
+      "locator": "p. 916",
+      "firstSix": "When patients are at a stage",
+      "sha256": "d672a83c56772a1f3503a21a23c8dbf156eff4067274d210641a2fb92cff4d2b"
     },
-    "question/mcq-0a9a98cbbbd14900d4d96664/option/1@1e98012067674e784525dcda1185677838da1ee9f551498e5596d1e109b5ac2a": {
-      "source": "guidelines/PMC11907863-Thal-neuropathology-2025-fulltext.xml",
-      "locator": "section: Neuropathological hallmark lesions",
-      "firstSix": "The assessment of the entire extent",
-      "sha256": "b51bee1342ca276c3fa8e4db4d6d381128fb1cadacd3afe376f51357e02222ea"
+    "question/mcq-0a9a98cbbbd14900d4d96664/option/1@293e43320eadb17bf072de533a4cf501b65ae0a91439dec8daf4be5d59d81e0d": {
+      "source": "Hazzard 8e",
+      "locator": "p. 916",
+      "firstSix": "As swallowing difficulties develop modified diets",
+      "sha256": "bc2f44cd5d2560e834156cc2bd442d0c795f77fb965b639377e4d72c1b45dc03"
     },
-    "question/mcq-0a9a98cbbbd14900d4d96664/option/2@6686e146a6a0f16df48d8596650f5a5877394cf1e5a80af0b84714b8e9042e07": {
-      "source": "guidelines/PMC3268003-Montine-AD-neuropathology-2012-fulltext.xml",
-      "locator": "section: AD NEUROPATHOLOGIC CHANGE",
-      "firstSix": "Preferred methods for detection of neuritic",
-      "sha256": "fe8b68af5686bdff6447ca7faf66b0f6533765e8175130be018efb2a62af12f6"
+    "question/mcq-0a9a98cbbbd14900d4d96664/option/2@8f6b3c6e33549b2ec65242a133207bb192710646f9b998b5b38ca32af63ebd8c": {
+      "source": "guidelines/NICE-NG97-2018-dementia-assessment-management-support.pdf",
+      "locator": "PDF p. 32",
+      "firstSix": "1.10 Palliative care 1.10.1 From diagnosis",
+      "sha256": "6a19155b3980361cf61254f6f1774546c2670b27ed9223376f839dfeb93c421b"
     },
-    "question/mcq-0a9a98cbbbd14900d4d96664/option/2@aba28383851837b3d0b215e21c8034496c2fce34a3631d27c6ac81120fdf081f": {
-      "source": "guidelines/PMC11907863-Thal-neuropathology-2025-fulltext.xml",
-      "locator": "section: Neuropathological hallmark lesions",
-      "firstSix": "The Consortium to Establish a Registry",
-      "sha256": "aeedec0046a2a0f3ee68b0470eb6ca37bdcf597f6cd7007e3b0b8af4b128d5b2"
+    "question/mcq-0a9a98cbbbd14900d4d96664/option/3@ddeaa1182ffb8ffe772b067c39ed3723252db74f95b29380c66603c9a64d0691": {
+      "source": "guidelines/NICE-NG97-2018-dementia-assessment-management-support.pdf",
+      "locator": "PDF p. 32",
+      "firstSix": "1.10.2 For people living with dementia",
+      "sha256": "3f79cec18d284bbe0e21c55237115e8b3fa244b2c13cc712551a9bcecc7ab973"
     },
-    "question/mcq-0a9a98cbbbd14900d4d96664/option/3@120b5ed7c5b0d4127c6ee7104e0ef29f8f0fc7cee7b63f65bb42d0ca6aaa3407": {
-      "source": "guidelines/PMC3268003-Montine-AD-neuropathology-2012-fulltext.xml",
-      "locator": "section: AD NEUROPATHOLOGIC CHANGE",
-      "firstSix": "Preferred methods for detection of neuritic",
-      "sha256": "fe8b68af5686bdff6447ca7faf66b0f6533765e8175130be018efb2a62af12f6"
+    "question/mcq-0a9a98cbbbd14900d4d96664/trap@1830476866aebcd21e74b8241aa506162593e88c444cd791391124e9d4f6a3da": {
+      "source": "guidelines/NICE-NG97-2018-dementia-assessment-management-support.pdf",
+      "locator": "PDF p. 32",
+      "firstSix": "1.10 Palliative care 1.10.1 From diagnosis",
+      "sha256": "6a19155b3980361cf61254f6f1774546c2670b27ed9223376f839dfeb93c421b"
     },
-    "question/mcq-0a9a98cbbbd14900d4d96664/trap@060ae98c7d294481d19218dbc92a9bee8cd6794e3e8554060d64f8b8b4320fe0": {
-      "source": "guidelines/PMC3268003-Montine-AD-neuropathology-2012-fulltext.xml",
-      "locator": "section: AD NEUROPATHOLOGIC CHANGE",
-      "firstSix": "Preferred methods for detection of neuritic",
-      "sha256": "fe8b68af5686bdff6447ca7faf66b0f6533765e8175130be018efb2a62af12f6"
+    "question/mcq-0a9a98cbbbd14900d4d96664/trap@87777e99b762a2be02f9f1fa351005d02bb9e1d6795e10d4ed61d32d40f1a4ff": {
+      "source": "Hazzard 8e",
+      "locator": "p. 916",
+      "firstSix": "When patients are at a stage",
+      "sha256": "d672a83c56772a1f3503a21a23c8dbf156eff4067274d210641a2fb92cff4d2b"
     },
     "question/mcq-0ae873b6b487cff2c570ddef/key-note@2c19f90a9cf05a54769aef173fc8688c45baeb8fe5fc21e948697241aa81d8d0": {
       "source": "articles/4_AA-revised-criteria-AD_Alz-Dement-2024_PMC11350039.xml",
@@ -80203,59 +80203,65 @@
       "firstSix": "The plasminogen activator tenecteplase 0.25 mg/kg",
       "sha256": "95d86cde8811ec6d87e3b641994df99e8aebf2ed8bd970582ea6401faf9491e9"
     },
-    "question/mcq-15ea94d16929e03b4b264647/opening@055b3ec08d2cc88fa031b38081b81b9544e5d81d63d756a9ac80daa058e44fac": {
+    "question/mcq-15ea94d16929e03b4b264647/opening@1eacc803d56fd0bf1c936d0272e77a187a5012f6d5280740c3ab40d1f9ba7efe": {
+      "source": "guidelines/PMC8802736-CCCDTD5-deprescribing-2022-fulltext.xml",
+      "locator": "section: RESULTS",
+      "firstSix": "Recommendation 3 For individuals prescribed ChEIs",
+      "sha256": "d8fbab1aab630f01680b46692a667ff6ddcbe412f79390c8809ced16bf1ac97d"
+    },
+    "question/mcq-15ea94d16929e03b4b264647/opening@a437d0f5ed8ef0aa95cac9af8894e179b2f64e56cb26271b67eabe369b359bde": {
+      "source": "Hazzard 8e",
+      "locator": "p. 988",
+      "firstSix": "Approximately 20 show TDP pathology usually",
+      "sha256": "c5441ce82099d35caf76fd46c260dda16149ae4cb6867b129dde1def8280ee6a"
+    },
+    "question/mcq-15ea94d16929e03b4b264647/option/0@d8ed590f3a611b86c57058cb8414f25c6d8442522b35b8f1b9fbe9eda1f89bb3": {
       "source": "guidelines/PMC8802736-CCCDTD5-deprescribing-2022-fulltext.xml",
       "locator": "section: RESULTS",
       "firstSix": "Recommendation 6 Deprescribing of ChEIs or",
       "sha256": "f961d06fcb6273e9b38134bd3636fa0717b847c3cb85cd3b5fffa78fec53e041"
     },
-    "question/mcq-15ea94d16929e03b4b264647/opening@68c5617e6d3913515077d3a6716f99c6050f482f9006c17750fb7408a88c8a56": {
-      "source": "guidelines/FDA-label-Exelon-patch-rivastigmine-Novartis-2024-openFDA.json",
-      "locator": "section: results[0].dosage_and_administration",
-      "firstSix": "If dosing is interrupted for more",
-      "sha256": "25edcc173c178997d04652123337df29d9226a0b5f3daf9c1985969fc8b8cd02"
+    "question/mcq-15ea94d16929e03b4b264647/option/0@f7392a3886e94c6f21220df1a91916c7251cb94f874483cc309e7830e24e7be6": {
+      "source": "Hazzard 8e",
+      "locator": "p. 991",
+      "firstSix": "There is no theoretical basis for",
+      "sha256": "109843be3d7af1d097027b1667c3c7c06a29ed503ca78edbf488938b49424d87"
     },
-    "question/mcq-15ea94d16929e03b4b264647/option/0@70ae19058daa24dafa9ae2ba5083c6d98993d5a17ab6acecba72d183f48d9635": {
+    "question/mcq-15ea94d16929e03b4b264647/option/1@7768b546d6af8ef1f82267ea7abe370a6b3f15e31893a4790ad04565c03d2409": {
+      "source": "guidelines/NICE-NG97-2018-dementia-assessment-management-support.pdf",
+      "locator": "PDF p. 26",
+      "firstSix": "1.5.15 Do not offer AChE inhibitors",
+      "sha256": "f076cdef999426ed004738d39a1c0bd85a1d21f7a421d855affa7f03800a1161"
+    },
+    "question/mcq-15ea94d16929e03b4b264647/option/2@b1e681f20843dd82111c2711a72604a11b89553687f8b4005d6bc8e637922780": {
       "source": "guidelines/PMC8802736-CCCDTD5-deprescribing-2022-fulltext.xml",
       "locator": "section: RESULTS",
-      "firstSix": "In situations in which cognitive enhancers",
-      "sha256": "c57d9e321df9a882002f518843ebae969052573b8e9e9edc5d14303109c1589a"
+      "firstSix": "For individuals prescribed memantine for indications",
+      "sha256": "4ad668eed5a038d5e552ce170a5aeaee02343ce328ae6f6c1719102ba88756b3"
     },
-    "question/mcq-15ea94d16929e03b4b264647/option/0@f93dc5b542b79c3745b8d09c90929a97005a3e386961cc5357f9176a8cbeef0a": {
-      "source": "guidelines/FDA-label-Exelon-patch-rivastigmine-Novartis-2024-openFDA.json",
-      "locator": "section: results[0].dosage_and_administration",
-      "firstSix": "If dosing is interrupted for more",
-      "sha256": "25edcc173c178997d04652123337df29d9226a0b5f3daf9c1985969fc8b8cd02"
+    "question/mcq-15ea94d16929e03b4b264647/option/3@4ccd23d72404aa294e4bbf35a994de5b14584feb6d28bafc692d82e787c1e388": {
+      "source": "Hazzard 8e",
+      "locator": "p. 987",
+      "firstSix": "These patients exhibit profound echoic memory",
+      "sha256": "d745fa023595c402b7f1f6dc850a867d427b4475396e0cebc3df7ac3ac065fc7"
     },
-    "question/mcq-15ea94d16929e03b4b264647/option/1@0efd00f28f655d86b22ce44afef7a73f0ccd5ce2e6eef68c713d498b6f69cb9a": {
-      "source": "guidelines/FDA-label-Exelon-patch-rivastigmine-Novartis-2024-openFDA.json",
-      "locator": "section: results[0].dosage_and_administration",
-      "firstSix": "2.1 Dose Titration After a minimum",
-      "sha256": "4a3e854a6b89b83cd009f558ea77d413ad16b9579d9b2bd111aac0a45531f780"
+    "question/mcq-15ea94d16929e03b4b264647/option/3@5083a84e4b4f0c2cf1bd81d8d841e43d77f4f934e9f16b1e5f09f70ae9f4fd5a": {
+      "source": "Hazzard 8e",
+      "locator": "p. 988",
+      "firstSix": "Therefore even when they are provided",
+      "sha256": "e01cc917419062a3d62d612da701cee01b65f145caf7e47b06ee830e101b1384"
     },
-    "question/mcq-15ea94d16929e03b4b264647/option/1@9fcf2ea2d2c18c715ba5cea78f88cd8ebd3bf0d873d3881b13d2ebc0651f5328": {
-      "source": "guidelines/FDA-label-Exelon-patch-rivastigmine-Novartis-2024-openFDA.json",
-      "locator": "section: results[0].dosage_and_administration",
-      "firstSix": "If dosing is interrupted for more",
-      "sha256": "25edcc173c178997d04652123337df29d9226a0b5f3daf9c1985969fc8b8cd02"
+    "question/mcq-15ea94d16929e03b4b264647/trap@d78ff1dab72e5848ab6d603e7c16148df8d74c00c0b096c22076ffa2cd363b7b": {
+      "source": "Hazzard 8e",
+      "locator": "p. 988",
+      "firstSix": "Approximately 20 show TDP pathology usually",
+      "sha256": "c5441ce82099d35caf76fd46c260dda16149ae4cb6867b129dde1def8280ee6a"
     },
-    "question/mcq-15ea94d16929e03b4b264647/option/2@a17a706854a84a86817543d87b34cfafc44c9498a50b97feaf6561989f0cf892": {
-      "source": "guidelines/FDA-label-Exelon-patch-rivastigmine-Novartis-2024-openFDA.json",
-      "locator": "section: results[0].dosage_and_administration",
-      "firstSix": "Following a minimum additional 4 weeks",
-      "sha256": "f4de70dc860b3bf8600b9876b32482b94e066e82db9d5aa3e697d8154b8cff03"
-    },
-    "question/mcq-15ea94d16929e03b4b264647/option/3@149136e2d61ca79890356e4bf4fe85745fcb320c391083ca41ddad3c24986cd3": {
-      "source": "guidelines/PMC8802736-CCCDTD5-deprescribing-2022-fulltext.xml",
-      "locator": "section: RESULTS",
-      "firstSix": "Recommendation 6 Deprescribing of ChEIs or",
-      "sha256": "f961d06fcb6273e9b38134bd3636fa0717b847c3cb85cd3b5fffa78fec53e041"
-    },
-    "question/mcq-15ea94d16929e03b4b264647/trap@ccd2e50911e01763a1bd5bc988a73f536296c9a0d14b8554f4e49bc993f26be9": {
-      "source": "guidelines/FDA-label-Exelon-patch-rivastigmine-Novartis-2024-openFDA.json",
-      "locator": "section: results[0].dosage_and_administration",
-      "firstSix": "If dosing is interrupted for more",
-      "sha256": "25edcc173c178997d04652123337df29d9226a0b5f3daf9c1985969fc8b8cd02"
+    "question/mcq-15ea94d16929e03b4b264647/trap@f2dfb3d73fa5861043ee22820606a078ec4d506f6f2502dd4ee87b8838c6df3a": {
+      "source": "Hazzard 8e",
+      "locator": "p. 987",
+      "firstSix": "Clinical genetic and imaging studies have",
+      "sha256": "8e1802bf94e043deb6f650beea40cb0015be16ccc727ca209a0f0725fb5edabf"
     },
     "question/mcq-1904407ac923c5e35093bc75/opening@2b867c43564fc34c5bd7ac8f8575c8fa181d8393e00b007448bb852c1e1e0949": {
       "source": "Hazzard 8e",
@@ -81541,53 +81547,47 @@
       "firstSix": "Substantial concomitant cerebrovascular disease defined by",
       "sha256": "2ce6f205e9fa7b078e457f8e075955567d9dabf72f41c70cabec2bf05aac104c"
     },
-    "question/mcq-3430cf83510631f5f2114bf0/opening@43120aa71df700743e4890d0e4dfd7c8f53b77b76b181dfaf87233d51198875b": {
-      "source": "guidelines/FDA-label-Exelon-patch-rivastigmine-Novartis-2024-openFDA.json",
-      "locator": "section: results[0].dosage_and_administration",
-      "firstSix": "e Change the site of patch",
-      "sha256": "fa0ca195814b12182023ef0105e379037ac090d002d846995a92c47836578d80"
+    "question/mcq-3430cf83510631f5f2114bf0/opening@b8c5f3fe868db3471e48bfb6ca5b36ed6223aa512c2252edf5d7447810c3ebc0": {
+      "source": "Hazzard 8e",
+      "locator": "p. 154",
+      "firstSix": "CAPACITY TO MAKE SPECIFIC DECISIONS Decisional",
+      "sha256": "b5a6ae3fb400d66bc845540ef577dbbd449d5edb697fb834eb836c71522283e6"
     },
-    "question/mcq-3430cf83510631f5f2114bf0/opening@44e3d308f7d2b554b651e8e56bec6e70f0bf7044221fcff100f2fd92603a3b53": {
-      "source": "guidelines/FDA-label-Exelon-patch-rivastigmine-Novartis-2024-openFDA.json",
-      "locator": "section: results[0].dosage_and_administration",
-      "firstSix": "Do not apply a new patch",
-      "sha256": "8b9418441e14466de240370b7f2a457f20b4dfc748a01c0e153cfdbc278ed30f"
+    "question/mcq-3430cf83510631f5f2114bf0/opening@eaae797d9c8920ecb3723d33f235bc17e093195bee53d08932af3fc88d147700": {
+      "source": "Hazzard 8e",
+      "locator": "p. 154",
+      "firstSix": "Patients who demonstrate an inability to",
+      "sha256": "7161ae6854726c4730f8ff1f27a08371ffe64e08a197f42bf0f7d7487a75cac0"
     },
-    "question/mcq-3430cf83510631f5f2114bf0/option/0@b008e175d3ca7ec0a8e0e6e24d868166808acbe17a7295b92e9eef3bd6034b8c": {
-      "source": "guidelines/FDA-label-Exelon-patch-rivastigmine-Novartis-2024-openFDA.json",
-      "locator": "section: results[0].dosage_and_administration",
-      "firstSix": "Do not apply a new patch",
-      "sha256": "8b9418441e14466de240370b7f2a457f20b4dfc748a01c0e153cfdbc278ed30f"
+    "question/mcq-3430cf83510631f5f2114bf0/option/0@10e5eb4b24bcf9da66000d9a6b025f4c8e8d3319ba9a48156262e8eded7b9640": {
+      "source": "Hazzard 8e",
+      "locator": "p. 154",
+      "firstSix": "Patients who demonstrate an inability to",
+      "sha256": "7161ae6854726c4730f8ff1f27a08371ffe64e08a197f42bf0f7d7487a75cac0"
     },
-    "question/mcq-3430cf83510631f5f2114bf0/option/1@abaf730460a918e6fcc5445ee2cf065797a91db796eeddee0a0acbb0a835f954": {
-      "source": "guidelines/FDA-label-Exelon-patch-rivastigmine-Novartis-2024-openFDA.json",
-      "locator": "section: results[0].dosage_and_administration",
-      "firstSix": "Do not apply to a skin",
-      "sha256": "f123f8ce969c615ce38abb6b75a4d59610c9b27e43bf4ea5450fadc53a1d8f54"
+    "question/mcq-3430cf83510631f5f2114bf0/option/1@e5f743eb43847e70525345625dc9e193898643f94c10214dc06290f7235f2ce0": {
+      "source": "Hazzard 8e",
+      "locator": "p. 153",
+      "firstSix": "Traditional Mental Status Tools Tools commonly",
+      "sha256": "f3685035eb7b9612266a88f62559eac8721ff60f1f401485f9043f0de6d0bb63"
     },
-    "question/mcq-3430cf83510631f5f2114bf0/option/2@3440a9fa7b904a6ea241c4fb26412e2db2093583b7380fb30b06680511f4ff1d": {
-      "source": "guidelines/FDA-label-Exelon-patch-rivastigmine-Novartis-2024-openFDA.json",
-      "locator": "section: results[0].pharmacokinetics",
-      "firstSix": "Two other sites abdomen and thigh",
-      "sha256": "c2b42d95bd69a1644b1e8a9dd4e70ea51e6f4852c88d4335c66c9983b151dff0"
+    "question/mcq-3430cf83510631f5f2114bf0/option/2@df7c6dc2324643a8411361f81093b6e997415b13c5e7d7a4328152f9a83e8178": {
+      "source": "Hazzard 8e",
+      "locator": "p. 154",
+      "firstSix": "CAPACITY TO MAKE SPECIFIC DECISIONS Decisional",
+      "sha256": "b5a6ae3fb400d66bc845540ef577dbbd449d5edb697fb834eb836c71522283e6"
     },
-    "question/mcq-3430cf83510631f5f2114bf0/option/3@6ab83b1c6ec33378058a063a4f01b3de3f3fe574becfe11407c9351de0ec6c83": {
-      "source": "guidelines/FDA-label-Exelon-patch-rivastigmine-Novartis-2024-openFDA.json",
-      "locator": "section: results[0].dosage_and_administration",
-      "firstSix": "If a patch falls off or",
-      "sha256": "eae922c7652fae892eb5379aea95598cc26b4824caf1b0af813343d64de62309"
+    "question/mcq-3430cf83510631f5f2114bf0/option/3@b8e819d67a86d36e40f4396bf54d25388a2684b52f864c5a330d39cb6665e709": {
+      "source": "Hazzard 8e",
+      "locator": "p. 154",
+      "firstSix": "A reasonable approach in this scenario",
+      "sha256": "654269080868b5fce9e5ec9917ec3131c85a6b33857d605ee4df52429e1478e4"
     },
-    "question/mcq-3430cf83510631f5f2114bf0/option/3@6af4074ff8b6fa3e038a124cf8bd94731eda700cc3fa4cdbc2d863c599271e4d": {
-      "source": "guidelines/FDA-label-Exelon-patch-rivastigmine-Novartis-2024-openFDA.json",
-      "locator": "section: results[0].dosage_and_administration",
-      "firstSix": "e Change the site of patch",
-      "sha256": "fa0ca195814b12182023ef0105e379037ac090d002d846995a92c47836578d80"
-    },
-    "question/mcq-3430cf83510631f5f2114bf0/trap@9dd4dec3fee8d1cdeed29c173b9ec97406a994f0fca30eefbd1a92773be2132e": {
-      "source": "guidelines/FDA-label-Exelon-patch-rivastigmine-Novartis-2024-openFDA.json",
-      "locator": "section: results[0].dosage_and_administration",
-      "firstSix": "Do not apply a new patch",
-      "sha256": "8b9418441e14466de240370b7f2a457f20b4dfc748a01c0e153cfdbc278ed30f"
+    "question/mcq-3430cf83510631f5f2114bf0/trap@dd6e69616a753ec2b98e8eb351e3565a603365c970bb3fb614b779a60780d322": {
+      "source": "Hazzard 8e",
+      "locator": "p. 154",
+      "firstSix": "Patients who demonstrate an inability to",
+      "sha256": "7161ae6854726c4730f8ff1f27a08371ffe64e08a197f42bf0f7d7487a75cac0"
     },
     "question/mcq-399e93505b020503a5024580/opening@21e3318d1184a17fdff6c0b4ce045477cbdd7d3bce9f8e3639f00dbf507aac44": {
       "source": "Hazzard 8e",
@@ -81595,7 +81595,7 @@
       "firstSix": "TABLE 60-4 DESCRIBE INVESTIGATE CREATE AND",
       "sha256": "73388f9093eb4f6ac50c0ac114e8c1041b641741e9b3bc815ed98edb777be8a5"
     },
-    "question/mcq-399e93505b020503a5024580/option/0@ae5826fdab0e47a1947a52c33692c24f65a4664a3e6341173c65e28de4ff1f1a": {
+    "question/mcq-399e93505b020503a5024580/option/0@ec251ba3b400c42196334954e4b12f3c909f85854c50643d6beb9f59e49319d7": {
       "source": "guidelines/PMC4146407-Kales-2014-JAGS-DICE-neuropsychiatric-symptoms-dementia-fulltext.xml",
       "locator": "section: Step 1–Describe",
       "firstSix": "It is important to understand what",
@@ -81613,13 +81613,13 @@
       "firstSix": "TABLE 60-4 DESCRIBE INVESTIGATE CREATE AND",
       "sha256": "73388f9093eb4f6ac50c0ac114e8c1041b641741e9b3bc815ed98edb777be8a5"
     },
-    "question/mcq-399e93505b020503a5024580/option/3@87b82db2985b9a45b838a87d084582973dbfc60c0bbd89174413e6107373e46d": {
+    "question/mcq-399e93505b020503a5024580/option/3@bb080ec67e460af563d5b1ceedc8d526ceb68ecef038dfc16c9de11d57925587": {
       "source": "Hazzard 8e",
       "locator": "p. 924",
       "firstSix": "The final step of the DICE",
       "sha256": "53adf84e55e027253aad3c96c37389617fed10d10cc6077419854ba3187518e1"
     },
-    "question/mcq-399e93505b020503a5024580/trap@b8ef5cc989a8a94d6ff4e772478853197e7332565cf9978224f8f7101bb88dde": {
+    "question/mcq-399e93505b020503a5024580/trap@c35259a1ecf65d3e1d69e56fd00ec939c793f46c09edeffd089944d5f868510b": {
       "source": "Hazzard 8e",
       "locator": "p. 924",
       "firstSix": "As described in the previous section",
@@ -82495,47 +82495,59 @@
       "firstSix": "7.1 7.2 7.3 7.1 Metoclopramide Due",
       "sha256": "fcae8a40567e519217c0abf59ecaaa0cca41b8c87544eb948c2545c39d1bfd2d"
     },
-    "question/mcq-6e01f03eded3d2e73e472d19/opening@083224f53f3614a4c107dd87031d7c0a2779949e6e2ac95e466a576920b04247": {
+    "question/mcq-6e01f03eded3d2e73e472d19/opening@0583fa0d849fbb836b433524cccc58b6ae3da8c5628e549c2c7c54293378c851": {
       "source": "Hazzard 8e",
       "locator": "p. 927",
-      "firstSix": "Consider timing doses around difficult behaviors",
-      "sha256": "3dd777d7cf0513016345f0b0b83ca53950a554ea6a1559f457d72d97ad7ccc1f"
+      "firstSix": "If a risk/benefit assessment favors the",
+      "sha256": "0cd1782fd9c1c86f35308f1da97a685f2f01b87e9bd4700df0308a19af29e700"
     },
-    "question/mcq-6e01f03eded3d2e73e472d19/opening@56ab4c1d4ae078f45365b76633dc8bc55ac0b81429c6d6d336fb9db0b91775c0": {
+    "question/mcq-6e01f03eded3d2e73e472d19/opening@8f81fff81689de9819d46260758915473f4abe99e040e28b2362e65dcaa04e45": {
       "source": "Hazzard 8e",
-      "locator": "p. 926",
-      "firstSix": "Behavior logs kept by the caregiver",
-      "sha256": "4ccdc0c7da8effd8e95581673a4f7264b593c9a93a83c7c143ad0ff9c4a6a7ca"
+      "locator": "p. 928",
+      "firstSix": "Oral disintegrating tablets 5 10 mg",
+      "sha256": "05fbb26de60a20d0ca88e8fac67a3718c54b73d1221aba0ce5f23314fba5e78a"
     },
-    "question/mcq-6e01f03eded3d2e73e472d19/option/0@57ce8fd69b9791eb5ca72e6d71300868a61dcf0fda4e6b6d072400aeeb260256": {
+    "question/mcq-6e01f03eded3d2e73e472d19/option/0@eb7bb96446e6049d2f6d076a47c99c4803b39699ac7e453369e0c3ac752734b0": {
       "source": "Hazzard 8e",
-      "locator": "p. 926",
-      "firstSix": "Behavior logs kept by the caregiver",
-      "sha256": "4ccdc0c7da8effd8e95581673a4f7264b593c9a93a83c7c143ad0ff9c4a6a7ca"
+      "locator": "p. 928",
+      "firstSix": "IM 2.5 10 mg Sedation anticholinergic",
+      "sha256": "267ca3374a3414f6f18bbe15455e70ee056019b454b1b2fb0b4ebb07cae3f7a4"
     },
-    "question/mcq-6e01f03eded3d2e73e472d19/option/1@d97760dad0a40a3b548912055ea0141096502684ebcfc728dacd6a1d18796c7c": {
+    "question/mcq-6e01f03eded3d2e73e472d19/option/1@12298ce0243b4d7b43156eac7ad40d215b2b7167365e2846504931b681f67396": {
       "source": "Hazzard 8e",
-      "locator": "p. 926",
-      "firstSix": "Behavior logs kept by the caregiver",
-      "sha256": "4ccdc0c7da8effd8e95581673a4f7264b593c9a93a83c7c143ad0ff9c4a6a7ca"
+      "locator": "p. 928",
+      "firstSix": "Tablet 12.5 150 mg Sedation orthostatic",
+      "sha256": "e28cde20ca802190bdec2535e56c0902b27160d7a44fb651904db72d70680bd8"
     },
-    "question/mcq-6e01f03eded3d2e73e472d19/option/2@0029db0442dbf77742bcab2d46f439718db1890c037829b9ac113d0f642fbfcb": {
+    "question/mcq-6e01f03eded3d2e73e472d19/option/2@df6f759d32bcb002eae8bf64528f0dfa110782e0bf4aacda3c87f8d388bc0df2": {
       "source": "Hazzard 8e",
-      "locator": "p. 927",
-      "firstSix": "Consider timing doses around difficult behaviors",
-      "sha256": "3dd777d7cf0513016345f0b0b83ca53950a554ea6a1559f457d72d97ad7ccc1f"
+      "locator": "p. 928",
+      "firstSix": "Oral disintegrating tablets 5 10 mg",
+      "sha256": "05fbb26de60a20d0ca88e8fac67a3718c54b73d1221aba0ce5f23314fba5e78a"
     },
-    "question/mcq-6e01f03eded3d2e73e472d19/option/3@5281fe05e415bf5e36faa0a380d9a8a254ae3b29cae4c5be40465b214efa74e8": {
-      "source": "Hazzard 8e",
-      "locator": "p. 926",
-      "firstSix": "Behavior logs kept by the caregiver",
-      "sha256": "4ccdc0c7da8effd8e95581673a4f7264b593c9a93a83c7c143ad0ff9c4a6a7ca"
+    "question/mcq-6e01f03eded3d2e73e472d19/option/3@7ce935039ec3d653aceffb30d51b64820f51fd214b606ef0856102cbc292a378": {
+      "source": "guidelines/APA-2016-Reus-AmJPsychiatry-antipsychotics-dementia-fulltext-2.pdf",
+      "locator": "PDF p. 3",
+      "firstSix": "APA recommends that in the absence",
+      "sha256": "dbb37e851e8bdd9e6cddb19ba8ec1ed72042a11a879c3d0dee37607422268496"
     },
-    "question/mcq-6e01f03eded3d2e73e472d19/trap@2bc00275f9dcb7227c6d61d4655a695282634f5b274422ff137f2b4b1675a1c0": {
+    "question/mcq-6e01f03eded3d2e73e472d19/option/3@c19a263aa07ee5773f9bc8abd250c89804d9540987a30e0b1d949fc79d9644ce": {
       "source": "Hazzard 8e",
-      "locator": "p. 927",
-      "firstSix": "Consider timing doses around difficult behaviors",
-      "sha256": "3dd777d7cf0513016345f0b0b83ca53950a554ea6a1559f457d72d97ad7ccc1f"
+      "locator": "p. 928",
+      "firstSix": "IV 0.5 5 High risk of",
+      "sha256": "8bea7bf8fcebaff016ffefce457c180d878afd84292b21a296f9f4b09eb7cfe6"
+    },
+    "question/mcq-6e01f03eded3d2e73e472d19/trap@075e60f95ad75801329be38545fc00bd885f9438c4bef8790d9efdc7d06069c7": {
+      "source": "Hazzard 8e",
+      "locator": "p. 928",
+      "firstSix": "IM 2.5 10 mg Sedation anticholinergic",
+      "sha256": "267ca3374a3414f6f18bbe15455e70ee056019b454b1b2fb0b4ebb07cae3f7a4"
+    },
+    "question/mcq-6e01f03eded3d2e73e472d19/trap@736f17684049c1057234e32fd474d78435bb4b14ce882982d09e75dcd06d0bda": {
+      "source": "Hazzard 8e",
+      "locator": "p. 928",
+      "firstSix": "Oral disintegrating tablets 0.25 1 mg",
+      "sha256": "62f8210f6df7993b41ea655006208b162e8b2e6bdc46c121624d538fe222bbcd"
     },
     "question/mcq-6e1e1d47ac6a085842c8d600/opening@129be6c2ee12e760558509674c15827daf9bdc2ada6c20d73cace073b77ae8eb": {
       "source": "exam-cited/Diabetes - ADA Older Adults 2026 (NEWEST).pdf",
@@ -82969,47 +82981,53 @@
       "firstSix": "15 16 Amyloid PET results directly",
       "sha256": "5c618640ede0561f38eca50607fc9e5639351789ad20db2c5e9ac732dd45f1e4"
     },
-    "question/mcq-8adcaa1ba871bc09926a4df1/opening@19dc27a9be71a1d052f4513bac9eb419e7a7c0bf1df649d627aad461808d8dba": {
-      "source": "guidelines/PMC9891430-Cochrane-cognitive-stimulation-2023-NCBI.xml",
-      "locator": "section: Main results",
-      "firstSix": "However we did find improvements in",
-      "sha256": "6bfb0310f51cfc04d2891d684753f4aecb72ed85bbdd3c3a93fff08f7c308ea8"
+    "question/mcq-8adcaa1ba871bc09926a4df1/opening@0bba12e623ea8366813fdf316dfee4bc6d7edc8646f15a3a70126eec7a62c469": {
+      "source": "Hazzard 8e",
+      "locator": "p. 896",
+      "firstSix": "The patient maintains preserved independence in",
+      "sha256": "be7aa1579d0c5b795b465cd7ed9a866e4c835f1e0b8bcd260b38c76983fc2885"
     },
-    "question/mcq-8adcaa1ba871bc09926a4df1/opening@98aa16d8fa0a899f675b86960730384514270c821485eab0ada15641ee8ffc5c": {
-      "source": "guidelines/PMC9891430-Cochrane-cognitive-stimulation-2023-NCBI.xml",
-      "locator": "section: Main results",
-      "firstSix": "Imbalance in numbers of studies and",
-      "sha256": "50c59ca155bf051fc5971baeeff51b15e7cf87104a44be8a4e216c6a9d3b820f"
+    "question/mcq-8adcaa1ba871bc09926a4df1/opening@4ee217f610cdb7c7e2e71e70b1f9ba1c9a66f5a8fa14928d3f78b037b590e7f3": {
+      "source": "guidelines/PMC11812118-Izquierdo-2025-ICFSR-global-consensus-exercise-older-adults-fulltext.xml",
+      "locator": "section: Considerations regarding exercise for frail individuals with cognitive impairment",
+      "firstSix": "4.1.4 The cognitive frailty construct is",
+      "sha256": "72eefdc79477a047d22a6194f628a706185f0faee3c38bac39778db9fe72cdc7"
     },
-    "question/mcq-8adcaa1ba871bc09926a4df1/option/0@ad80f0c9d89d20510e08625f211a3075275723d2ee59184ef9f1762426919495": {
-      "source": "guidelines/PMC9891430-Cochrane-cognitive-stimulation-2023-NCBI.xml",
-      "locator": "section: Main results",
-      "firstSix": "In exploratory subgroup analyses we did",
-      "sha256": "2534a81d960a105129d7a3e98214f09395a31c55248a786e5b74148b26afaaf8"
+    "question/mcq-8adcaa1ba871bc09926a4df1/option/0@1339a56b3b72e429bd81567478b2c23fc904f1136132078d4820179a745bc9d3": {
+      "source": "Hazzard 8e",
+      "locator": "p. 907",
+      "firstSix": "SCD is currently defined as a",
+      "sha256": "306016300973b725032a0a3ee616174de5fe5f7379119d17f2b33ffaf1e2e9bf"
     },
-    "question/mcq-8adcaa1ba871bc09926a4df1/option/1@b638e34ba07203a40dd821be29efbebfdab1250f0c6c97371164341824cfc476": {
-      "source": "guidelines/PMC9891430-Cochrane-cognitive-stimulation-2023-NCBI.xml",
-      "locator": "section: Main results",
-      "firstSix": "However we did find improvements in",
-      "sha256": "6bfb0310f51cfc04d2891d684753f4aecb72ed85bbdd3c3a93fff08f7c308ea8"
+    "question/mcq-8adcaa1ba871bc09926a4df1/option/1@46a36c2c61d3ea624b5749e332c21dae3bb1e9aa8a4f9cd0c11cc450a1481295": {
+      "source": "guidelines/PMC11812118-Izquierdo-2025-ICFSR-global-consensus-exercise-older-adults-fulltext.xml",
+      "locator": "section: Considerations regarding exercise for frail individuals with cognitive impairment",
+      "firstSix": "4.1.4 The cognitive frailty construct is",
+      "sha256": "72eefdc79477a047d22a6194f628a706185f0faee3c38bac39778db9fe72cdc7"
     },
-    "question/mcq-8adcaa1ba871bc09926a4df1/option/2@f38014fe03daefc6d8a767b10e6268e4b026b1899f4768d2bef5c4e7895cf7c8": {
-      "source": "guidelines/PMC9891430-Cochrane-cognitive-stimulation-2023-NCBI.xml",
-      "locator": "section: Main results",
-      "firstSix": "In exploratory subgroup analyses we did",
-      "sha256": "2534a81d960a105129d7a3e98214f09395a31c55248a786e5b74148b26afaaf8"
+    "question/mcq-8adcaa1ba871bc09926a4df1/option/1@87ddcd02a62008cfd7f78600036090e1fd5a6c3709bad310c2b5f22487866887": {
+      "source": "guidelines/PMC9523684-World-Falls-Guidelines-2022-AgeAgeing-fulltext.xml",
+      "locator": "section: Assessment and algorithm flow",
+      "firstSix": "The FP includes 5 criteria slow",
+      "sha256": "7e8cc8423ce20639682dae0577ba5b3aa29bd16ec5eb22bfba68a4ff5ea48376"
     },
-    "question/mcq-8adcaa1ba871bc09926a4df1/option/3@c08a5a4ae4e67c3e126a41ac2e33e249119900eae8749c24220d6bc671b39aca": {
-      "source": "guidelines/PMC9891430-Cochrane-cognitive-stimulation-2023-NCBI.xml",
-      "locator": "section: Main results",
-      "firstSix": "In exploratory subgroup analyses we did",
-      "sha256": "2534a81d960a105129d7a3e98214f09395a31c55248a786e5b74148b26afaaf8"
+    "question/mcq-8adcaa1ba871bc09926a4df1/option/2@86d7324ddcc85a896ec48f3b08796af9e116a6984ca131f92e6e916d07ec3477": {
+      "source": "Hazzard 8e",
+      "locator": "p. 896",
+      "firstSix": "The patient maintains preserved independence in",
+      "sha256": "be7aa1579d0c5b795b465cd7ed9a866e4c835f1e0b8bcd260b38c76983fc2885"
     },
-    "question/mcq-8adcaa1ba871bc09926a4df1/trap@8a991f1541a1249f9a0028d296d5e7843b3cecea0d38504d761df0057524b39a": {
-      "source": "guidelines/PMC9891430-Cochrane-cognitive-stimulation-2023-NCBI.xml",
-      "locator": "section: Main results",
-      "firstSix": "However we did find improvements in",
-      "sha256": "6bfb0310f51cfc04d2891d684753f4aecb72ed85bbdd3c3a93fff08f7c308ea8"
+    "question/mcq-8adcaa1ba871bc09926a4df1/option/3@eddfc564d8dbea098c3bc76981b5526ce9225be8ad397a32543129dfee60856c": {
+      "source": "articles/4_AA-revised-criteria-AD_Alz-Dement-2024_PMC11350039.xml",
+      "locator": "section: Numeric clinical staging",
+      "firstSix": "Stage 5 Dementia with moderate functional",
+      "sha256": "54cf0489eafbeb4bb1cc52b7931d79a0b4ee03f76c022cd2d66a2d5b8a8b5c36"
+    },
+    "question/mcq-8adcaa1ba871bc09926a4df1/trap@945f7c5524d233801ff6cd210b90581f3d8daf454cb7064d7ba043bab8b1067e": {
+      "source": "Hazzard 8e",
+      "locator": "p. 896",
+      "firstSix": "The patient maintains preserved independence in",
+      "sha256": "be7aa1579d0c5b795b465cd7ed9a866e4c835f1e0b8bcd260b38c76983fc2885"
     },
     "question/mcq-8cb584efa048fffc9c3cb9d1/opening@da29a0f15e0f8695955fbfea9e7ed6faba82f7d26da9960283fb45b9414ecb3d": {
       "source": "Hazzard 8e",
@@ -86838,8 +86856,8 @@
       "issue": "depth-w9#47"
     },
     "question/mcq-399e93505b020503a5024580": {
-      "issue": "rewrite-3/dining-room-obvious-trigger",
-      "change": "189781fcc247332107967498c5ceef1b3c7be94b928ff4a40cde141277734c20"
+      "issue": "rewrite-3/question-mark-headers",
+      "change": "ca71876608e62d9a64860733e828a6cb1728c5a1aaa0921a2f8bf6118fdef28c"
     },
     "question/mcq-3b037c400863e51f4b51195f": {
       "change": "266f847c5fd7c53609272590f1f4728bb1bbc154d231fa0662ff561e83e573d5",
@@ -93038,8 +93056,8 @@
       "issue": "depth-w7#51"
     },
     "question/mcq-6e01f03eded3d2e73e472d19": {
-      "issue": "rewrite-3/risperidone-implausible-alternatives",
-      "change": "d3c1e0ef7864800fa9bd065649ead77e29d9ea50553fd04376652e1270831914"
+      "issue": "rewrite-3/unsupported-exact-timing",
+      "change": "97e96e0c880869edcdf0dcc94250792bae696e2b298eed8b520724187341dbdf"
     },
     "question/mcq-7186c3eb065e4705a8c34eb7": {
       "change": "dc6ace182610ed61efed8386e14b4bc252076fc4c132c9140dfa9d8cd4cf5f78",
@@ -95442,8 +95460,8 @@
       "change": "e0c7551c2fc76018e0d011bf838e43395d5339eb769e82e7e0629c6f67b0f601"
     },
     "question/mcq-0a9a98cbbbd14900d4d96664": {
-      "issue": "rewrite-3/plaque-component-recall",
-      "change": "af3abf32196c5c0abfccb15a28494de2cce8b0f356b3b56b3e5d6b5c8240b276"
+      "issue": "rewrite-3/laboratory-minutiae",
+      "change": "ed5d6f7c52a2b2105756c478f58402a2545c4833a03fde0c9d2b1a31f833e0cf"
     },
     "question/mcq-0ae873b6b487cff2c570ddef": {
       "issue": "rewrite-1/superseded-biomarker-rule",
@@ -95458,8 +95476,8 @@
       "change": "8501fbd92547a4ef4b0ce293fd8afd61abf06a09190a7b01d235d20c68fb3685"
     },
     "question/mcq-15ea94d16929e03b4b264647": {
-      "issue": "rewrite-3/withdrawal-attribution-cue",
-      "change": "9c340665fa6ba2c752b044b7dce0298627c89360ec6264fbd03b602010570c16"
+      "issue": "rewrite-3/revised-diagnosis-deprescribing",
+      "change": "d1886423b7aa6bd6f8c4147b31cfbee441f41b4f807abb0e45295b3ca0d7f545"
     },
     "question/mcq-19448448e1ea7877cf2cd77b": {
       "issue": "rewrite-3/high-dose-safety",
@@ -95498,8 +95516,8 @@
       "change": "8ec90dac9253ea48cc2961131b76767643eb9a4f9aa409160afe8e83d98dd49a"
     },
     "question/mcq-3430cf83510631f5f2114bf0": {
-      "issue": "rewrite-3/replacement-clause-cue",
-      "change": "1c9bcaa4c87143adae54ebf549bbc149edca973f5e497a846c6e30b8fcbf30e2"
+      "issue": "rewrite-3/medication-management-capacity",
+      "change": "e4c5b0f9eda2342a19a6986455845641fcfad0b9ed852978c6d7284b269922f7"
     },
     "question/mcq-3f443ce1b1615ff04b99701a": {
       "issue": "rewrite-1/duplicated-renal-ceiling",
@@ -95550,8 +95568,8 @@
       "change": "da676ef3f3bdcd9efcab6ed66784389b23fda9c54a7ef9dc6b4ddaad99efea9b"
     },
     "question/mcq-8adcaa1ba871bc09926a4df1": {
-      "issue": "rewrite-3/repeated-program-pairs",
-      "change": "afe214e4eeb398bcb2258bad112d9192681e16a9344330386b32bae77bad948e"
+      "issue": "rewrite-3/exercise-cognitive-classification",
+      "change": "8da56b663c4a64c79b637b06f47b56da330eb06bfeaac9f5589ee0646918a12e"
     },
     "question/mcq-906dd2b6568804b1e8cc6b83": {
       "issue": "rewrite-3/low-grade-giveaway",
