@@ -48,6 +48,8 @@ The concept of an ED specializing in older adult processes and outcomes of care 
 
 ![Figure 15-1 continued](hazzard8e_ch15_figure-15-1-continued_p209.webp)
 
+> *FIGURE 15-1. (Continued)*
+
 ## DELIRIUM
 
 A range of 6% to 38% of ED adults over age 65 present with (prevalent delirium) or develop (incident delirium) delirium. Hypoactive delirium is more common than hyperactive delirium, yet has been identified by ED nurses and physicians far less frequently. Delirium is a transient symptom precipitated by an acute stressor or physiological insult, but is associated with an increased hospital length of stay, cognitive and functional decline, and post-hospital depression. Common precipitating factors are summarized in Table 15-3.
@@ -73,6 +75,8 @@ ED nurse or physician judgment alone is inadequate to identify delirium accurate
 <a id="p211"></a>**[p. 211]**
 
 ![Figure 15-2 continued](hazzard8e_ch15_figure-15-2-continued_p211.webp)
+
+> *FIGURE 15-2. (Continued)*
 
 > The RASS panel prints "Score other than 0 = Delirium" *[sic — RASS rates the level of consciousness: the same figure's bCAM (p210) scores it only as step III, after an acute or fluctuating change and inattention, and in older ED patients a RASS other than 0 was 84% sensitive and 88% specific for delirium (Han et al., Acad Emerg Med 2015), so a nonzero score flags possible delirium for a delirium assessment such as the bCAM, CAM-ICU or 4AT rather than establishing it]*. In addition, the 4AT panel prints '4 Assessment Test' (official 4AT v1.2 title: '4AT — Assessment test for delirium & cognitive impairment', and score 0 reads 'delirium or severe cognitive impairment unlikely'), and the RASS panel omits '+4 Combative' (full scale +4 to −5) and prints '> 10 seconds' for −1 versus '< 10 seconds' for −2 *[sic — Sessler et al., AJRCCM 2002 defines −1 Drowsy as sustained eye opening/contact ≥ 10 seconds and −2 Light sedation as < 10 seconds, with no gap at 10 seconds]*.
 
@@ -146,6 +150,8 @@ As the proportion of older adults presenting to EDs increases in coming decades,
 <a id="p216"></a>**[p. 216]**
 
 ![Figure 15-5 continued](hazzard8e_ch15_figure-15-5-continued_p216.webp)
+
+> *FIGURE 15-5. (Continued)*
 
 ![Figure 15-6](hazzard8e_ch15_figure-15-6_p216.webp)
 
