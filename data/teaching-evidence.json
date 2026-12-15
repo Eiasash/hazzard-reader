@@ -91553,60 +91553,6 @@
       "sha256": "2d0806969594f8fec93a30d91baa38da1fec39175a9535361688907b9653d4b0",
       "source": "guidelines/EAU-2026-non-neurogenic-male-LUTS-ch5-disease-management-web.html"
     },
-    "question/mcq-4a67daf896618faf079e1cb0/opening@be4732e3c420543475f82e002da76e87b4e910cfc0412145f0b32306ecfdfed0": {
-      "firstSix": "3 Recommendation Strength rating Offer Prostatic",
-      "locator": "section: 5.3.5.a. Prostatic urethral lift",
-      "sha256": "40ca070f1465eb812bb2eacebf78f7ca71b5f07605076ec97842df23cc5e2560",
-      "source": "guidelines/EAU-2026-non-neurogenic-male-LUTS-ch5-disease-management-web.html"
-    },
-    "question/mcq-4a67daf896618faf079e1cb0/opening@8f90d5025436c6e53cbb8707b5019c0c5d739ca24035d86cb5badcbcdf914d67": {
-      "firstSix": "Mechanism of action Prostatic urethral lift",
-      "locator": "section: 5.3.5.a. Prostatic urethral lift",
-      "sha256": "3b494e95773ecffce484c5f3f289d41db482dc5aac9474bde07d9286834673f7",
-      "source": "guidelines/EAU-2026-non-neurogenic-male-LUTS-ch5-disease-management-web.html"
-    },
-    "question/mcq-4a67daf896618faf079e1cb0/trap@104e82b95e7613acfaf7ea129cd031a2a3cf48a5aa1bb2b698f9c690f7d6dc80": {
-      "firstSix": "Transurethral incision of the prostate TUIP",
-      "locator": "p. 570",
-      "sha256": "a6e0fd42ad01cfd71f45562ca3afb9542022287d46d7f9eb158a657303c4c56f",
-      "source": "Hazzard 8e"
-    },
-    "question/mcq-4a67daf896618faf079e1cb0/option/0@e80db1e64fdf5ba86b4bd12ca940595084e18224ae33a81c0774d16fb4bd9398": {
-      "firstSix": "1b Patients should be informed that",
-      "locator": "section: 5.3.5.a. Prostatic urethral lift",
-      "sha256": "8fee67467bafd17a8a4f14a9600e3d0bd4d849090125b174db6a5b422fef90ea",
-      "source": "guidelines/EAU-2026-non-neurogenic-male-LUTS-ch5-disease-management-web.html"
-    },
-    "question/mcq-4a67daf896618faf079e1cb0/option/0@8a6492f0b3ad2ee3b8163eee9ba18f494f9bfef7e6a2b8c74b6faf1e87fc2c6e": {
-      "firstSix": "3 Recommendation Strength rating Offer Prostatic",
-      "locator": "section: 5.3.5.a. Prostatic urethral lift",
-      "sha256": "40ca070f1465eb812bb2eacebf78f7ca71b5f07605076ec97842df23cc5e2560",
-      "source": "guidelines/EAU-2026-non-neurogenic-male-LUTS-ch5-disease-management-web.html"
-    },
-    "question/mcq-4a67daf896618faf079e1cb0/option/1@a0ee8f067d912304fd6c0b3747b3994c732b1983f341ff994a12872922137532": {
-      "firstSix": "Both open simple prostatectomy and TURP",
-      "locator": "p. 568",
-      "sha256": "914b24c3ff8170d4ef8a5b048bc453abe8db9b680503bb480f2b553131873aff",
-      "source": "Hazzard 8e"
-    },
-    "question/mcq-4a67daf896618faf079e1cb0/option/2@26f8dfccd57be543dd8225e38a493f9a30203448235f894bb493c54bc7aecf64": {
-      "firstSix": "Transurethral incision of the prostate TUIP",
-      "locator": "p. 570",
-      "sha256": "a6e0fd42ad01cfd71f45562ca3afb9542022287d46d7f9eb158a657303c4c56f",
-      "source": "Hazzard 8e"
-    },
-    "question/mcq-4a67daf896618faf079e1cb0/option/2@4df55199a95dd8abdb72541eac897f70e42693781f0ffdaf37767aad156ae0c2": {
-      "firstSix": "Transurethral incision of the prostate TUIP",
-      "locator": "p. 570",
-      "sha256": "a6e0fd42ad01cfd71f45562ca3afb9542022287d46d7f9eb158a657303c4c56f",
-      "source": "Hazzard 8e"
-    },
-    "question/mcq-4a67daf896618faf079e1cb0/option/3@3cf71a36a490a70ac1634be6d337a919cb73468a2a9275a998ea1ac07fec0a72": {
-      "firstSix": "Side effects of laser enucleation vary",
-      "locator": "p. 569",
-      "sha256": "e8b8386d209579796032450bdb0010e0b14d8ce621c0be69943895638812b6dd",
-      "source": "Hazzard 8e"
-    },
     "question/mcq-547576d656fb8d8bea550882/opening@3274129baaf120a7ed93871578a97f53de889e753435834390d20034e5e2c9e5": {
       "firstSix": "Any magnitude of change however may",
       "locator": "p. 559",
@@ -91972,60 +91918,6 @@
       "locator": "p. 561",
       "sha256": "1cfaa8469a4c61fe8eec9df757563ce388d981688bbcc2f8596b2f963b234efb",
       "source": "Hazzard 8e"
-    },
-    "question/mcq-8ef998b3c87a0ca6df11d3e1/trap@1af4bc8974a8e5c8f3150f5259f4f6a3ac28fd0d646d12ac01242556ce7f3302": {
-      "firstSix": "The standard for diagnosing BOO is",
-      "locator": "p. 562",
-      "sha256": "3efd4ca8b5d9a4d9ad64cadf1ae12ac3d74f141873e06aa02cb02cd54fee6753",
-      "source": "Hazzard 8e"
-    },
-    "question/mcq-8ef998b3c87a0ca6df11d3e1/option/1@2bdf1ceaca36d235cb653a59cd1c4786d87958d80f72f982fd517977e2198a93": {
-      "firstSix": "Uroflowmetry is best conducted with BVs",
-      "locator": "section: 4.9. Uroflowmetry",
-      "sha256": "ff0a661cc074eda33a7a4326b0ef97bceecbc778aa75a6fded34ae2388b7ba90",
-      "source": "guidelines/EAU-2026-non-neurogenic-male-LUTS-ch4-diagnostic-evaluation-web.html"
-    },
-    "question/mcq-8ef998b3c87a0ca6df11d3e1/option/3@e09c3f5b9318edb61c2a24c7d8da9953e41cde1be680f01523032c7a3f2c0143": {
-      "firstSix": "Cystometry measures bladder pressure during filling",
-      "locator": "p. 562",
-      "sha256": "5dee835c730fb5329734f8fcb42b5bcfebd7d81b758ff91dc6939ea254a0f860",
-      "source": "Hazzard 8e"
-    },
-    "question/mcq-8ef998b3c87a0ca6df11d3e1/option/3@d8940f766a5a6070d08c024653b376286c9937080e124328cc953aed375be525": {
-      "firstSix": "Cystometry measures bladder pressure during filling",
-      "locator": "p. 562",
-      "sha256": "5dee835c730fb5329734f8fcb42b5bcfebd7d81b758ff91dc6939ea254a0f860",
-      "source": "Hazzard 8e"
-    },
-    "question/mcq-8ef998b3c87a0ca6df11d3e1/opening@a4af0a61b74e4b423a88f23b5e0784b441697669e2a50432e716354a14b35293": {
-      "firstSix": "Low urine flow rate is not",
-      "locator": "p. 562",
-      "sha256": "ca1caa7a4aa4df035c40b5d0b416dab0824a767e74c3b4ebadd7897af779d407",
-      "source": "Hazzard 8e"
-    },
-    "question/mcq-8ef998b3c87a0ca6df11d3e1/opening@d55a927d181c68b5302940eb5291c6ae6293d2268fb5814de534ffc84a86b7be": {
-      "firstSix": "The standard for diagnosing BOO is",
-      "locator": "p. 562",
-      "sha256": "3efd4ca8b5d9a4d9ad64cadf1ae12ac3d74f141873e06aa02cb02cd54fee6753",
-      "source": "Hazzard 8e"
-    },
-    "question/mcq-8ef998b3c87a0ca6df11d3e1/option/2@d8381bf5634435ad9924bc0b4a7586c251f8de5c52cb48f87d94e2cb1f6f0db4": {
-      "firstSix": "Cystoscopy should not be used to",
-      "locator": "p. 562",
-      "sha256": "3761d592c2a9dd700538f870997ebb150e5668028018776c03a552d91b45a47e",
-      "source": "Hazzard 8e"
-    },
-    "question/mcq-8ef998b3c87a0ca6df11d3e1/option/0@49d267475882be160667e9dfafed9341c1ce9ed2cac6f466fc93cce46635f418": {
-      "firstSix": "A high bladder pressure combined with",
-      "locator": "p. 562",
-      "sha256": "cc046dc3483f56649237cc5f8e001e123c0c03be443e1be8f992b5ae0aeca823",
-      "source": "Hazzard 8e"
-    },
-    "question/mcq-8ef998b3c87a0ca6df11d3e1/option/0@53e637833b5a9637aa91b747ff5ae7c3d5852201b946bd2189f29cd047c682ab": {
-      "firstSix": "Bladder outflow obstruction/BPO must be differentiated",
-      "locator": "section: 4.12.1. Diagnosing bladder outflow obstruction",
-      "sha256": "2ae9193704658494dd1045338a5a55ce1e4c2a95ab79a370822e69771fa330a0",
-      "source": "guidelines/EAU-2026-non-neurogenic-male-LUTS-ch4-diagnostic-evaluation-web.html"
     },
     "question/mcq-b2e7909ca027f47ca334c142/option/0@ed465c0ae88a0008e0d7b2df158744c4a1c31729435283d5d38c5d45c10a08cc": {
       "firstSix": "Avoid Moderate Strong Mineral oil given",
@@ -100523,48 +100415,6 @@
       "sha256": "e036a8be15fc11ef0893e136c476e4e0a9018bc7d6ac73db5733687bdd6fe6df",
       "source": "guidelines/ADA-2026-S12-retinopathy-neuropathy-foot-care-PMC12690177.html"
     },
-    "question/mcq-453f4446cf8810d40ba4d8dc/opening@bfa7a421a758ced8767cdba1f8d6bdd7d4828fd8ba15edc0b4246bd06f3ecc1d": {
-      "firstSix": "Do not perform multichannel filling and",
-      "locator": "section: 1.3.15",
-      "sha256": "a36ca927b0a8586f843b8ca4da4d89a7ad98bafc7daccff88bafe3ea884853ee",
-      "source": "guidelines/NICE-NG123-2019-urinary-incontinence-prolapse-women-recommendations.html"
-    },
-    "question/mcq-453f4446cf8810d40ba4d8dc/opening@d16167237277df7e8e3aa77a0707f5bbe00bacd64bb41481a23c10809d73196f": {
-      "firstSix": "Urodynamics are not necessarily required for",
-      "locator": "p. 714",
-      "sha256": "0f60a20131a4205e26300d0190e04c4c544796840967e6288abe9866c55bd366",
-      "source": "Hazzard 8e"
-    },
-    "question/mcq-453f4446cf8810d40ba4d8dc/option/0@a41beccbc811833ff87ec8456ef8489a8ea445ff9758aa37888c971ff4a5937a": {
-      "firstSix": "Do not use cystoscopy in the",
-      "locator": "section: 1.3.18",
-      "sha256": "3a4b5c06472067c3d24fc51eb3a6b96a90e42f84979011e464b3d2ef5babd26c",
-      "source": "guidelines/NICE-NG123-2019-urinary-incontinence-prolapse-women-recommendations.html"
-    },
-    "question/mcq-453f4446cf8810d40ba4d8dc/option/1@ae856be41c834826ef6666b909a0d1d343fedc5d46ba279f9ea30a4a75f8e113": {
-      "firstSix": "Do not perform multichannel filling and",
-      "locator": "section: 1.3.15",
-      "sha256": "a36ca927b0a8586f843b8ca4da4d89a7ad98bafc7daccff88bafe3ea884853ee",
-      "source": "guidelines/NICE-NG123-2019-urinary-incontinence-prolapse-women-recommendations.html"
-    },
-    "question/mcq-453f4446cf8810d40ba4d8dc/option/2@4f464cbea3751957c0a0154a74281a0874ebdff2598b727a2f1fa015c74bddf3": {
-      "firstSix": "Do not use imaging MRI CT",
-      "locator": "section: 1.3.19",
-      "sha256": "d37f4757b6dae8876554185ac14b9bb366a87ff8f1cf69f190070cf5adb842b8",
-      "source": "guidelines/NICE-NG123-2019-urinary-incontinence-prolapse-women-recommendations.html"
-    },
-    "question/mcq-453f4446cf8810d40ba4d8dc/option/3@859710055ca33bb629da6d1ff45ce0761db3faa5a69e1002977b2948d7bfbe5c": {
-      "firstSix": "After undertaking a detailed clinical history",
-      "locator": "section: 1.3.16",
-      "sha256": "03461aa5aa6ebdb09ac4c09e8f72528312b876a9bf12f35d393be8aeaee1a4b4",
-      "source": "guidelines/NICE-NG123-2019-urinary-incontinence-prolapse-women-recommendations.html"
-    },
-    "question/mcq-453f4446cf8810d40ba4d8dc/trap@044a042ce8683e884364921a62d2f1028cb61e1a905fae56f5f0078c2d16bd15": {
-      "firstSix": "Urodynamics are not necessarily required for",
-      "locator": "p. 714",
-      "sha256": "0f60a20131a4205e26300d0190e04c4c544796840967e6288abe9866c55bd366",
-      "source": "Hazzard 8e"
-    },
     "question/mcq-4582b05c2ea274a2e53ed846/opening@13082fa0c9e1465250010b2ad139e46d649191b2cc3ff76400c9953736129840": {
       "firstSix": "Recent large-scale studies and meta-analyses however",
       "locator": "section: 1) GERD",
@@ -102329,48 +102179,6 @@
       "sha256": "6c66687552fc0be733d702c28c83e59c0f078ed78727d3d3350a1a6934becf0c",
       "source": "Hazzard 8e"
     },
-    "question/mcq-705371c5b3b7aaa840e37a50/opening@d88cff23974b9781fb6cf45fe17ac8974f6fd6a454df1f319ca7f4c0024441d3": {
-      "firstSix": "A pubovaginal sling using autologous fascia",
-      "locator": "p. 714",
-      "sha256": "11fb65e877c14dde1cba8ab6c897ce8ca6f7cc642b5f650a4ff409518628cec8",
-      "source": "Hazzard 8e"
-    },
-    "question/mcq-705371c5b3b7aaa840e37a50/opening@f585a4345320f9b037417cce04f6195c4d3f54e04a9d9c4101a42e9a05e7db7c": {
-      "firstSix": "If non-surgical management for stress urinary",
-      "locator": "section: 1.5.2",
-      "sha256": "009931fdc686a3fc21982d0aed22e2dc66a3b27e29934fd73b48d048622f61bf",
-      "source": "guidelines/NICE-NG123-2019-urinary-incontinence-prolapse-women-recommendations.html"
-    },
-    "question/mcq-705371c5b3b7aaa840e37a50/option/0@08e36bd9b5e4411e60a1c0ac9ef35d49fa4f2d2bd4d2d797b188eb9ff6b82786": {
-      "firstSix": "Do not offer women the following",
-      "locator": "section: 1.5.14",
-      "sha256": "81b459519caa127f252924831b57d5e2e66feb0fb8cefbf6afa3f5b8f87d8ffa",
-      "source": "guidelines/NICE-NG123-2019-urinary-incontinence-prolapse-women-recommendations.html"
-    },
-    "question/mcq-705371c5b3b7aaa840e37a50/option/1@c676ad56b75d08f5e2ec3873546a8b702077c9178a474c55a584dd95dc818df8": {
-      "firstSix": "Do not offer women an artificial",
-      "locator": "section: 1.5.12",
-      "sha256": "0f0da3b2e04315d85a0a25e72acefcd17e3815a6b9f6e4458bce9a2b6c92a7c4",
-      "source": "guidelines/NICE-NG123-2019-urinary-incontinence-prolapse-women-recommendations.html"
-    },
-    "question/mcq-705371c5b3b7aaa840e37a50/option/2@0533082e3e3cc0617092ac3e3fbf4593f1174476d400145c08b7f59ec86f77c1": {
-      "firstSix": "If non-surgical management for stress urinary",
-      "locator": "section: 1.5.2",
-      "sha256": "009931fdc686a3fc21982d0aed22e2dc66a3b27e29934fd73b48d048622f61bf",
-      "source": "guidelines/NICE-NG123-2019-urinary-incontinence-prolapse-women-recommendations.html"
-    },
-    "question/mcq-705371c5b3b7aaa840e37a50/option/3@fdb4c64648e1d459e701fd66dd94b79027f04d00a478e0437aae69b6c2abd13f": {
-      "firstSix": "When offering a retropubic mid-urethral mesh",
-      "locator": "section: 1.5.7",
-      "sha256": "387f10e3bf79b4be9b5404afb7c89d7c7b6588c0a1d98756b5f921923e3847a3",
-      "source": "guidelines/NICE-NG123-2019-urinary-incontinence-prolapse-women-recommendations.html"
-    },
-    "question/mcq-705371c5b3b7aaa840e37a50/trap@9e39f43cf84aa339eb8dcedb28a53d052371afbded4721403521495f00b80b0b": {
-      "firstSix": "When offering a retropubic mid-urethral mesh",
-      "locator": "section: 1.5.7",
-      "sha256": "387f10e3bf79b4be9b5404afb7c89d7c7b6588c0a1d98756b5f921923e3847a3",
-      "source": "guidelines/NICE-NG123-2019-urinary-incontinence-prolapse-women-recommendations.html"
-    },
     "question/mcq-705a7dd63bd2b53167291138/opening@92b2d4bf35b350b36a0eb657a98cd9dce0f6bd92c8e8b74f90b1a658188d6c9f": {
       "firstSix": "To meet diagnostic criteria for probable",
       "locator": "p. 984",
@@ -102628,48 +102436,6 @@
       "locator": "section: Question 3: Should ambulatory oxygen be prescribed for adults with COPD who have severe exertional room air hypoxemia?",
       "firstSix": "Ambulatory oxygen devices vary in terms",
       "sha256": "b09b7ac282228f5f3c5e1e49f853a514d00bf69eaed505348450da532d7459e1"
-    },
-    "question/mcq-7674096b2cdddec3b3ef7909/opening@272902fe11d35de6a989e685f0ab230dee47ced10f4fe905f23fea348013311d": {
-      "firstSix": "Consider intramural bulking agents to manage",
-      "locator": "section: 1.5.3",
-      "sha256": "9585a91fdceabdae35b499ec6293a0b3c937878e0092dadd9e56ead58aed965e",
-      "source": "guidelines/NICE-NG123-2019-urinary-incontinence-prolapse-women-recommendations.html"
-    },
-    "question/mcq-7674096b2cdddec3b3ef7909/opening@c1410b15e48bb4c2468b963fe91d0a8dc6e9dd14e5faa059a00eae41e59b29c0": {
-      "firstSix": "Explain to the woman that these",
-      "locator": "section: 1.5.3",
-      "sha256": "cc60ca1df48e3139035801b83b2e3901c5fc27d58f7aceb3f19c7bfce9bbf859",
-      "source": "guidelines/NICE-NG123-2019-urinary-incontinence-prolapse-women-recommendations.html"
-    },
-    "question/mcq-7674096b2cdddec3b3ef7909/option/0@b20335b895a5474a729d0c4b17e00dba6c4ed49987cd6c479340cc4996a151bd": {
-      "firstSix": "Explain to the woman that these",
-      "locator": "section: 1.5.3",
-      "sha256": "cc60ca1df48e3139035801b83b2e3901c5fc27d58f7aceb3f19c7bfce9bbf859",
-      "source": "guidelines/NICE-NG123-2019-urinary-incontinence-prolapse-women-recommendations.html"
-    },
-    "question/mcq-7674096b2cdddec3b3ef7909/option/1@c56d05408f9db265324dfbfbb2b88a196dbdb9c271b36901ef812b368c12ff48": {
-      "firstSix": "Explain to the woman that these",
-      "locator": "section: 1.5.3",
-      "sha256": "cc60ca1df48e3139035801b83b2e3901c5fc27d58f7aceb3f19c7bfce9bbf859",
-      "source": "guidelines/NICE-NG123-2019-urinary-incontinence-prolapse-women-recommendations.html"
-    },
-    "question/mcq-7674096b2cdddec3b3ef7909/option/2@c0fc55a4a693d061dfa36bed390312ed3e2bc21789f08e19054e6d582dccbd4f": {
-      "firstSix": "Explain to the woman that these",
-      "locator": "section: 1.5.3",
-      "sha256": "cc60ca1df48e3139035801b83b2e3901c5fc27d58f7aceb3f19c7bfce9bbf859",
-      "source": "guidelines/NICE-NG123-2019-urinary-incontinence-prolapse-women-recommendations.html"
-    },
-    "question/mcq-7674096b2cdddec3b3ef7909/option/3@0428b6ffaae11385d3173ff682c25d2b0f143edef77b2273b8f500bb3daf6980": {
-      "firstSix": "Consider intramural bulking agents to manage",
-      "locator": "section: 1.5.3",
-      "sha256": "9585a91fdceabdae35b499ec6293a0b3c937878e0092dadd9e56ead58aed965e",
-      "source": "guidelines/NICE-NG123-2019-urinary-incontinence-prolapse-women-recommendations.html"
-    },
-    "question/mcq-7674096b2cdddec3b3ef7909/trap@b2ad042285a6853517f334797f02357e46a5822ba710a00b219013965fb06864": {
-      "firstSix": "Explain to the woman that these",
-      "locator": "section: 1.5.3",
-      "sha256": "cc60ca1df48e3139035801b83b2e3901c5fc27d58f7aceb3f19c7bfce9bbf859",
-      "source": "guidelines/NICE-NG123-2019-urinary-incontinence-prolapse-women-recommendations.html"
     },
     "question/mcq-780d7e4c73eba425ef38a1cb/opening@2c5c510242294dd3c88bbc24cb7ae6e0cd8c095ab05eba07098e4666390f4703": {
       "firstSix": "However in many individuals immunosuppression is",
@@ -105022,48 +104788,6 @@
       "locator": "PDF p. 22",
       "firstSix": "1.4.7 Do not offer cognitive training",
       "sha256": "ed0e4bae0cd042b063f9cddb8e4f7e0a3a83d70f5dea90e2ec9a40d6ee1bdb35"
-    },
-    "question/mcq-b929b3d7a73967a0c1a1d05c/opening@78fac2475f8b2fb7c90297b66a99171d10f8ac30d310d64c6c2883e3a52bcfb4": {
-      "firstSix": "Offer a follow up appointment within",
-      "locator": "section: 1.11.4",
-      "sha256": "6e21054c7a99125ae7bda36f04a3fb9d377ef492aaa27b1a0896ec3434ec39c5",
-      "source": "guidelines/NICE-NG123-2019-urinary-incontinence-prolapse-women-recommendations.html"
-    },
-    "question/mcq-b929b3d7a73967a0c1a1d05c/opening@cc19a5a7fc4b49905ca34b558760e9532b52698d1fe4015889469021bcf6d942": {
-      "firstSix": "Discuss non-surgical treatment with topical oestrogen",
-      "locator": "section: 1.11.3",
-      "sha256": "5a45c2916a967fe7a97bb8ea3da71bdd3ab23a5aaced9a6e55cafa13c91969ff",
-      "source": "guidelines/NICE-NG123-2019-urinary-incontinence-prolapse-women-recommendations.html"
-    },
-    "question/mcq-b929b3d7a73967a0c1a1d05c/option/0@855d48f70459718cb77d1fdfa8f7fcaa5be6aae3336a0e73a7ac360de9c169b5": {
-      "firstSix": "Discuss non-surgical treatment with topical oestrogen",
-      "locator": "section: 1.11.3",
-      "sha256": "5a45c2916a967fe7a97bb8ea3da71bdd3ab23a5aaced9a6e55cafa13c91969ff",
-      "source": "guidelines/NICE-NG123-2019-urinary-incontinence-prolapse-women-recommendations.html"
-    },
-    "question/mcq-b929b3d7a73967a0c1a1d05c/option/1@b5edaf6fae7ad6095071a43fb263983fb34c346943c548c1d29ba1e345b1adb7": {
-      "firstSix": "Discuss with women who have vaginal",
-      "locator": "section: 1.11.7",
-      "sha256": "44dfc28550411ebd54b6b2f0185bf52f553fe65d41511b31dfcdac5eaea40461",
-      "source": "guidelines/NICE-NG123-2019-urinary-incontinence-prolapse-women-recommendations.html"
-    },
-    "question/mcq-b929b3d7a73967a0c1a1d05c/option/2@465b69567b62bea50e2b09a625145c276f8266088edc03cf571d29b624c23a38": {
-      "firstSix": "Consider partial or complete surgical removal",
-      "locator": "section: 1.11.5",
-      "sha256": "12b50b17b0ad4bbfc418662929d03965707ead00cb778c1e28f87116f6368f97",
-      "source": "guidelines/NICE-NG123-2019-urinary-incontinence-prolapse-women-recommendations.html"
-    },
-    "question/mcq-b929b3d7a73967a0c1a1d05c/option/3@162ced25040d01c6c80d441ab4fe07e4d73e85bb4825e7da4ff0af3b272dd657": {
-      "firstSix": "Discuss with women who have vaginal",
-      "locator": "section: 1.11.7",
-      "sha256": "44dfc28550411ebd54b6b2f0185bf52f553fe65d41511b31dfcdac5eaea40461",
-      "source": "guidelines/NICE-NG123-2019-urinary-incontinence-prolapse-women-recommendations.html"
-    },
-    "question/mcq-b929b3d7a73967a0c1a1d05c/trap@8fa889dcaa703a1af3757d082a4d3d11304fea75d4b39b3098cc9fb304baf6f7": {
-      "firstSix": "Discuss with women who have vaginal",
-      "locator": "section: 1.11.7",
-      "sha256": "44dfc28550411ebd54b6b2f0185bf52f553fe65d41511b31dfcdac5eaea40461",
-      "source": "guidelines/NICE-NG123-2019-urinary-incontinence-prolapse-women-recommendations.html"
     },
     "question/mcq-bc4dd5767ebac193a5851ce3/opening@6f405dc6b95e6af3d01f0d2367d2c993289905e6ed7147f7ce0dff9c4a123c34": {
       "firstSix": "1.3 Care coordination 1.3.1 Provide people",
@@ -107428,6 +107152,276 @@
       "locator": "section: 2. Exercise Intensity Techniques",
       "sha256": "450ebb095ecd620300affb0ded83ae5c1ec04f59739ba1d19a8a9607c9c0d85d",
       "source": "guidelines/PMC7344739-2020-exercise-prescription-rehab-fulltext.xml"
+    },
+    "question/mcq-4a67daf896618faf079e1cb0/opening@4d309c62ca55bf5c48287f4bd37118ce05342ee177433ad19e1dcc2b791bf152": {
+      "source": "guidelines/EAU-2026-non-neurogenic-male-LUTS-ch6-followup-web.html",
+      "locator": "section: 6.2. Medical treatment",
+      "firstSix": "A new baseline PSA should be",
+      "sha256": "efc07208c95c1e5d724255e3572679d41456c06a051bfcc0e4aace09ba3007a5"
+    },
+    "question/mcq-4a67daf896618faf079e1cb0/opening@dc2ecd6309dfdf8978da85c5c1164fa32c3db2e3d93a4c1e3a7d717d5fd2b338": {
+      "source": "guidelines/EAU-2026-non-neurogenic-male-LUTS-ch6-followup-web.html",
+      "locator": "section: 6.2. Medical treatment",
+      "firstSix": "A new baseline PSA should be",
+      "sha256": "efc07208c95c1e5d724255e3572679d41456c06a051bfcc0e4aace09ba3007a5"
+    },
+    "question/mcq-4a67daf896618faf079e1cb0/option/2@cab92e7590173202a0146c5683fa78f4dd50cffba42b9f27c0e3227a8f111891": {
+      "source": "Hazzard 8e",
+      "locator": "p. 567",
+      "firstSix": "5αRIs decrease PSA levels by 40",
+      "sha256": "af1e45d95a0b253d7ccbe5e40aee2479927d898b963f58b0e97fc9d0822995cc"
+    },
+    "question/mcq-4a67daf896618faf079e1cb0/option/3@2eb24a5db6d86f248605b3d293db282f4772b14d90dfde011a9924afd13a5539": {
+      "source": "guidelines/EAU-2026-non-neurogenic-male-LUTS-ch6-followup-web.html",
+      "locator": "section: 6.2. Medical treatment",
+      "firstSix": "Men taking 5-ARIs should be followed",
+      "sha256": "5f8f32225e6c7a133d31103dc539b6747306039a2db7189efe8f916a1213bb19"
+    },
+    "question/mcq-4a67daf896618faf079e1cb0/option/1@59063a91ce6346267362e98b768b1ec33b2842038e562ea5e6a3000ddf210535": {
+      "source": "guidelines/EAU-2026-non-neurogenic-male-LUTS-ch6-followup-web.html",
+      "locator": "section: 6.2. Medical treatment",
+      "firstSix": "A new baseline PSA should be",
+      "sha256": "efc07208c95c1e5d724255e3572679d41456c06a051bfcc0e4aace09ba3007a5"
+    },
+    "question/mcq-4a67daf896618faf079e1cb0/option/0@da516ac2924c1768ee53c75c29d39e19a5c1abb0ab7d1141c3e760bdba7994e6": {
+      "source": "guidelines/EAU-2026-non-neurogenic-male-LUTS-ch6-followup-web.html",
+      "locator": "section: 6.2. Medical treatment",
+      "firstSix": "A new baseline PSA should be",
+      "sha256": "efc07208c95c1e5d724255e3572679d41456c06a051bfcc0e4aace09ba3007a5"
+    },
+    "question/mcq-4a67daf896618faf079e1cb0/trap@00001017697e419cdce58a75927e6f790985138f0236e25078db546e7a17827b": {
+      "source": "guidelines/EAU-2026-non-neurogenic-male-LUTS-ch6-followup-web.html",
+      "locator": "section: 6.2. Medical treatment",
+      "firstSix": "A new baseline PSA should be",
+      "sha256": "efc07208c95c1e5d724255e3572679d41456c06a051bfcc0e4aace09ba3007a5"
+    },
+    "question/mcq-8ef998b3c87a0ca6df11d3e1/option/1@e06fab123c5e249f416cd209649ebcb1c7f966bac49092fe5907f8cadad91b9c": {
+      "source": "guidelines/EAU-2026-non-neurogenic-male-LUTS-ch5-disease-management-web.html",
+      "locator": "section: 5.2.7.b. α1-blockers + muscarinic receptor antagonists",
+      "firstSix": "Weak Do not prescribe combination treatment",
+      "sha256": "62b92a393a660badf5ba8415b929998f8145ae145805db685ad14ecda8e989c4"
+    },
+    "question/mcq-8ef998b3c87a0ca6df11d3e1/option/2@0b973f1c99cf354d1acd27742bcfb0b13ff8df70c2dcc539739175d10e73bf95": {
+      "source": "guidelines/EAU-2026-non-neurogenic-male-LUTS-ch5-disease-management-web.html",
+      "locator": "section: 5.2.7.b. α1-blockers + muscarinic receptor antagonists",
+      "firstSix": "Weak Do not prescribe combination treatment",
+      "sha256": "62b92a393a660badf5ba8415b929998f8145ae145805db685ad14ecda8e989c4"
+    },
+    "question/mcq-8ef998b3c87a0ca6df11d3e1/option/0@e41cb9bb38d3d4f5fa3bab4c22e6a51127e1016b07881fb7db8e4a098a619e12": {
+      "source": "guidelines/EAU-2026-non-neurogenic-male-LUTS-ch5-disease-management-web.html",
+      "locator": "section: 5.2.7.b. α1-blockers + muscarinic receptor antagonists",
+      "firstSix": "Weak Do not prescribe combination treatment",
+      "sha256": "62b92a393a660badf5ba8415b929998f8145ae145805db685ad14ecda8e989c4"
+    },
+    "question/mcq-8ef998b3c87a0ca6df11d3e1/option/0@c4e47b89d4e8aab6ab97c431e3b1bd1da92fa22947abb3443f77c3d97e1f6676": {
+      "source": "guidelines/EAU-2026-non-neurogenic-male-LUTS-ch5-disease-management-web.html",
+      "locator": "section: 5.2.3. Muscarinic receptor antagonists",
+      "firstSix": "Theoretically antimuscarinics might decrease bladder strength",
+      "sha256": "953bd114a70df4273b029c44a5a75133c4ff0ccd289c17633a57c01191ef9656"
+    },
+    "question/mcq-8ef998b3c87a0ca6df11d3e1/trap@65558b35e03bea836658855855a310231967d0862338d462d6feae20e06c6e08": {
+      "source": "guidelines/EAU-2026-non-neurogenic-male-LUTS-ch5-disease-management-web.html",
+      "locator": "section: 5.2.7.b. α1-blockers + muscarinic receptor antagonists",
+      "firstSix": "Weak Do not prescribe combination treatment",
+      "sha256": "62b92a393a660badf5ba8415b929998f8145ae145805db685ad14ecda8e989c4"
+    },
+    "question/mcq-8ef998b3c87a0ca6df11d3e1/option/3@e3e1669870f73da7dca857a5f6dad7b14fa5e3ec3129f8030fdb1fd0ed7e5a1d": {
+      "source": "guidelines/EAU-2026-non-neurogenic-male-LUTS-ch5-disease-management-web.html",
+      "locator": "section: 5.2.3. Muscarinic receptor antagonists",
+      "firstSix": "Strong Do not use antimuscarinic overactive",
+      "sha256": "16d9acf14644846196921811c290f978489b7ae8cbce5ac289b361a7b7ce1426"
+    },
+    "question/mcq-8ef998b3c87a0ca6df11d3e1/opening@2a84f91cf2330d357c5272abb46fd60a2687a77733b40eb3c30af667c35060e1": {
+      "source": "guidelines/EAU-2026-non-neurogenic-male-LUTS-ch5-disease-management-web.html",
+      "locator": "section: 5.2.7.b. α1-blockers + muscarinic receptor antagonists",
+      "firstSix": "Weak Do not prescribe combination treatment",
+      "sha256": "62b92a393a660badf5ba8415b929998f8145ae145805db685ad14ecda8e989c4"
+    },
+    "question/mcq-8ef998b3c87a0ca6df11d3e1/opening@5fcec90c9111371f78bddf21ee5fd40e8ef1142a40fe2154d3729d09c08a23fa": {
+      "source": "Hazzard 8e",
+      "locator": "p. 562",
+      "firstSix": "PVR should be considered in men",
+      "sha256": "16af75e2702ac1edebd5c9837efe7e03bcff911bc2c7deff1656a0a79b4fa56f"
+    },
+    "question/mcq-453f4446cf8810d40ba4d8dc/opening@650443d2f750fcc6154d3ea0a0929ba8017fb08a001b459acac95220d8e60988": {
+      "source": "Hazzard 8e",
+      "locator": "p. 710",
+      "firstSix": "Such catheters always should be removed",
+      "sha256": "b63b9463f2e5a7258e5b683cad0efe973461bd372363e1e35c59acfb54b7019c"
+    },
+    "question/mcq-453f4446cf8810d40ba4d8dc/opening@868569275787062ed6e45d55cefd91d8cd001516fb23a842bc2a58492516f62e": {
+      "source": "Hazzard 8e",
+      "locator": "p. 711",
+      "firstSix": "before removal is not necessary 2",
+      "sha256": "210e670d606d4a51553c5081ec56864b0e964c90e40f9fbf71bbb0c69049d0d8"
+    },
+    "question/mcq-453f4446cf8810d40ba4d8dc/option/0@f32c458eb878deebc2a1c6df7aa42b7ecf3f50c89d08d374b766f79497e56191": {
+      "source": "guidelines/CDC-CAUTI-summary-of-recommendations-2024.html",
+      "locator": "section: I. Appropriate Urinary Catheter Use",
+      "firstSix": "Avoid use of urinary catheters in",
+      "sha256": "d9c6cdb1a1f139647b24ee1362b2ffeef9bfc0b55dbc201bc784e7d7cd1329bb"
+    },
+    "question/mcq-453f4446cf8810d40ba4d8dc/option/1@d4f8f2068e3783b731e4e650142495b02449a9da5e8b03512efaea65a4b7c8e5": {
+      "source": "Hazzard 8e",
+      "locator": "p. 711",
+      "firstSix": "Initiate a toileting schedule",
+      "sha256": "091721200ef3fa3bd64cabfaaa12f3856a51c45192a116c8b25ea85a28e331f2"
+    },
+    "question/mcq-453f4446cf8810d40ba4d8dc/option/2@78991fe08a80ac406542c2323383ce28eb5d07a758f8e1a4d86d7d360c4ecf0c": {
+      "source": "guidelines/CDC-CAUTI-summary-of-recommendations-2024.html",
+      "locator": "section: III. Proper Techniques for Urinary Catheter Maintenance",
+      "firstSix": "II III.F Unless clinical indications exist",
+      "sha256": "d0dcab06b9bce73b754ffc0067572def9a28d8b490cce493d86d5311445c10ab"
+    },
+    "question/mcq-453f4446cf8810d40ba4d8dc/option/3@da4df692b65c11a23e6118c5dad882dad1ca5c6f7fa45de30612129f56be6830": {
+      "source": "guidelines/CDC-CAUTI-summary-of-recommendations-2024.html",
+      "locator": "section: III. Proper Techniques for Urinary Catheter Maintenance",
+      "firstSix": "II III.K Clamping indwelling catheters prior",
+      "sha256": "2699e2c7ba44b636a58c3c237d973a94fbf4426175a9b47255d80fd517af6b7e"
+    },
+    "question/mcq-453f4446cf8810d40ba4d8dc/trap@b9c24548c4734f06443c30e43a000e55cb668471dc23a2dbc8f54a4ce61a0d19": {
+      "source": "guidelines/CDC-CAUTI-summary-of-recommendations-2024.html",
+      "locator": "section: III. Proper Techniques for Urinary Catheter Maintenance",
+      "firstSix": "II III.K Clamping indwelling catheters prior",
+      "sha256": "2699e2c7ba44b636a58c3c237d973a94fbf4426175a9b47255d80fd517af6b7e"
+    },
+    "question/mcq-705371c5b3b7aaa840e37a50/opening@ce8e9b0bc7525cfff72e65f994d5864a8bfa42d3b069e8de5058be741fc0d241": {
+      "source": "Hazzard 8e",
+      "locator": "p. 703",
+      "firstSix": "TABLE 47-4 MEDICATIONS THAT CAN POTENTIALLY",
+      "sha256": "ebb6fbef1d137e1f3e335dbbf5dc8e428712bb87c53bbebbad8af3f6e14bfcaa"
+    },
+    "question/mcq-705371c5b3b7aaa840e37a50/opening@ee5c6363780d269505452ec1ebdfa7e662eeba1e48b9fc7abb1f1c3f5a603366": {
+      "source": "Hazzard 8e",
+      "locator": "p. 705",
+      "firstSix": "For those with nocturia or nocturnal",
+      "sha256": "f236e7aa4a85afcaac0ef97b8ddced242d9245f4396f44e92675ad211221b758"
+    },
+    "question/mcq-705371c5b3b7aaa840e37a50/option/0@2bbc2c42cec533940221fe4aabb30a26525cb13f37b0b784807e05769871f5b3": {
+      "source": "Hazzard 8e",
+      "locator": "p. 705",
+      "firstSix": "For those with nocturia or nocturnal",
+      "sha256": "f236e7aa4a85afcaac0ef97b8ddced242d9245f4396f44e92675ad211221b758"
+    },
+    "question/mcq-705371c5b3b7aaa840e37a50/option/1@e284c2ea155e7b9dcc7a76f81ecabd724284d9345669a3814c79ee4f3ad54620": {
+      "source": "Hazzard 8e",
+      "locator": "p. 707",
+      "firstSix": "PVR values of less than 100",
+      "sha256": "d8f01d101894d954fde5bcbe2f765d75bb79a244a666010e1bc9cc0a6391e328"
+    },
+    "question/mcq-705371c5b3b7aaa840e37a50/option/2@81ef76ce3dc8a715e349559aafee5af36206283340324e5dfa71648e1c7219c7": {
+      "source": "Hazzard 8e",
+      "locator": "p. 703",
+      "firstSix": "TABLE 47-4 MEDICATIONS THAT CAN POTENTIALLY",
+      "sha256": "ebb6fbef1d137e1f3e335dbbf5dc8e428712bb87c53bbebbad8af3f6e14bfcaa"
+    },
+    "question/mcq-705371c5b3b7aaa840e37a50/option/3@e652343793976a258f96a7ab738aec292d37c6f51134f3ff5964920490486894": {
+      "source": "guidelines/AUA-SUFU-2024-overactive-bladder-guideline-unabridged.pdf",
+      "locator": "PDF p. 15",
+      "firstSix": "Measuring and recording voided volumes provides",
+      "sha256": "c9304668bcf48ccbc828bb4593430ed345e531c0373a6c888fd7018707e58b51"
+    },
+    "question/mcq-705371c5b3b7aaa840e37a50/trap@6f2c40519dbcca33d100e71a7d847df432c6acb73ea9542d641063db0c0561a8": {
+      "source": "guidelines/AUA-SUFU-2024-overactive-bladder-guideline-unabridged.pdf",
+      "locator": "PDF p. 15",
+      "firstSix": "Measuring and recording voided volumes provides",
+      "sha256": "c9304668bcf48ccbc828bb4593430ed345e531c0373a6c888fd7018707e58b51"
+    },
+    "question/mcq-7674096b2cdddec3b3ef7909/opening@002ce3e522e2dddeca8ddb38a15026286dbbbbd653b66d88c68d834d911221d6": {
+      "source": "guidelines/NICE-NG123-2019-urinary-incontinence-prolapse-women-recommendations.html",
+      "locator": "section: 1.4.32",
+      "firstSix": "For beta-3-adrenoceptor agonists recommended as options",
+      "sha256": "5d4d8f3587698600debb216081c7070bc6269e1803dd6a770dd6448016c5d59e"
+    },
+    "question/mcq-7674096b2cdddec3b3ef7909/opening@41c7ec84bde4cdc247b99670158349ba421f0e20665ccfdfbd25c6d432544968": {
+      "source": "Hazzard 8e",
+      "locator": "p. 714",
+      "firstSix": "Beta-3agonists could potentially lead to elevated",
+      "sha256": "53f4e940c62c51d7b323530a253b9ff7cee18418cc00ebe0d9037af70c161f91"
+    },
+    "question/mcq-7674096b2cdddec3b3ef7909/option/0@ac429af00f02bc1e8900ee162b3b4dbd7ad2e4f4c3dbd4dc730a16a39af675ec": {
+      "source": "Hazzard 8e",
+      "locator": "p. 714",
+      "firstSix": "Beta-3agonists could potentially lead to elevated",
+      "sha256": "53f4e940c62c51d7b323530a253b9ff7cee18418cc00ebe0d9037af70c161f91"
+    },
+    "question/mcq-7674096b2cdddec3b3ef7909/option/1@b4ed7d4754f70dfc3fb528c324b68017b7da96ae71855b3a9c59a517c492a6fc": {
+      "source": "guidelines/AUA-SUFU-2024-overactive-bladder-guideline-unabridged.pdf",
+      "locator": "PDF p. 27",
+      "firstSix": "Use of these medications can affect",
+      "sha256": "2ea20d649d44a912a8f61d773f63c4e9316f254774521533b374c5f960393a2a"
+    },
+    "question/mcq-7674096b2cdddec3b3ef7909/option/1@e30f6416d9877dfa58d42fe6c22c7b7a9940ddc762dff9c77a23fe8696e6fe04": {
+      "source": "guidelines/AUA-SUFU-2024-overactive-bladder-guideline-unabridged.pdf",
+      "locator": "PDF p. 27",
+      "firstSix": "Based on these drug characteristics it",
+      "sha256": "cacaffc7246cf0498fe6a32a5bb62d1bccc7c59902d73979e80422ce7888001f"
+    },
+    "question/mcq-7674096b2cdddec3b3ef7909/option/2@6919ee8f29f33456b6888f8daea96480e3f3ffbcec08d0e3a4ac18be619740d1": {
+      "source": "guidelines/AUA-SUFU-2024-overactive-bladder-guideline-unabridged.pdf",
+      "locator": "PDF p. 27",
+      "firstSix": "Clinicians should use antimuscarinic medications with",
+      "sha256": "f01546d785c633b166778a997a988c00c8fa6766c7ea53d387460e73ca37f250"
+    },
+    "question/mcq-7674096b2cdddec3b3ef7909/option/3@23cf2b9bb6869f0ddb762a35bbfa6216d8e86efb1d9b89c1fce873f4ba82a8e8": {
+      "source": "Hazzard 8e",
+      "locator": "p. 714",
+      "firstSix": "Duloxetine a drug approved for depression",
+      "sha256": "c1652881b94879f13f8fc6b05f2b51e2c8bc40232ddf68bb7187efb6a8bd4c92"
+    },
+    "question/mcq-7674096b2cdddec3b3ef7909/trap@1be401a55bc191c7a8efb8981b0dff8db8a97c4ffc253867e95569c842a9d29e": {
+      "source": "guidelines/AUA-SUFU-2024-overactive-bladder-guideline-unabridged.pdf",
+      "locator": "PDF p. 27",
+      "firstSix": "Based on these drug characteristics it",
+      "sha256": "cacaffc7246cf0498fe6a32a5bb62d1bccc7c59902d73979e80422ce7888001f"
+    },
+    "question/mcq-b929b3d7a73967a0c1a1d05c/opening@783958ea7dba5ef560cf2dbaf6ecde45a8a0322965e04c69b9a087654e4d8e36": {
+      "source": "guidelines/AUA-SUFU-2024-overactive-bladder-guideline-unabridged.pdf",
+      "locator": "PDF p. 16",
+      "firstSix": "Potential issues would include mesh erosion",
+      "sha256": "035643a5ef237628d30d95772601e4cce91f17fbfcdd788735baf64bec57bd71"
+    },
+    "question/mcq-b929b3d7a73967a0c1a1d05c/opening@8353664f368b2eb95ffa79fdbd573d76c59e0dd80d1e8affe132fda6bdc9017f": {
+      "source": "guidelines/NICE-NG123-2019-urinary-incontinence-prolapse-women-recommendations.html",
+      "locator": "section: 1.3.20",
+      "firstSix": "In women with urinary incontinence indications",
+      "sha256": "9e3f6d2f3adece42c3ddcea01c392eef860448b7d75207b482b17723b9291c7f"
+    },
+    "question/mcq-b929b3d7a73967a0c1a1d05c/option/0@f1394fc884e501f20aed6824064354ec2901eba1bda7f007114b2e4f4df32de0": {
+      "source": "guidelines/AUA-SUFU-2024-overactive-bladder-guideline-unabridged.pdf",
+      "locator": "PDF p. 16",
+      "firstSix": "Potential issues would include mesh erosion",
+      "sha256": "035643a5ef237628d30d95772601e4cce91f17fbfcdd788735baf64bec57bd71"
+    },
+    "question/mcq-b929b3d7a73967a0c1a1d05c/option/1@43db740ba864c6b7a37a892d9d5a75cd900dccca197045b294957fa570b15abe": {
+      "source": "guidelines/AUA-SUFU-2024-overactive-bladder-guideline-unabridged.pdf",
+      "locator": "PDF p. 15",
+      "firstSix": "Clinicians may obtain a post-void residual",
+      "sha256": "425c1f867e85b2c9018df6a98ba0794d585933da927169717aef93dc93cb6938"
+    },
+    "question/mcq-b929b3d7a73967a0c1a1d05c/option/2@8012c2711cbb600e7838ec2638796e656a93e215884d34a4bcdfdfeeafcb842d": {
+      "source": "Hazzard 8e",
+      "locator": "p. 708",
+      "firstSix": "Two or more symptomatic episodes in",
+      "sha256": "02f2efe978f11e5d51aa8fd304c77b8538da797bab9a2dff736cdd393b8a353b"
+    },
+    "question/mcq-b929b3d7a73967a0c1a1d05c/option/2@8e89c2c5db81bf9eb68797e747bd603d0c96369611767a24f927593b7f9a5636": {
+      "source": "guidelines/NICE-NG123-2019-urinary-incontinence-prolapse-women-recommendations.html",
+      "locator": "section: 1.3.20",
+      "firstSix": "In women with urinary incontinence indications",
+      "sha256": "9e3f6d2f3adece42c3ddcea01c392eef860448b7d75207b482b17723b9291c7f"
+    },
+    "question/mcq-b929b3d7a73967a0c1a1d05c/option/3@0f7fc3c377d63c688af4dcc89d3d32d88c5113786f301bd956316a0d3e925faf": {
+      "source": "guidelines/NICE-NG123-2019-urinary-incontinence-prolapse-women-recommendations.html",
+      "locator": "section: 1.3.20",
+      "firstSix": "In women with urinary incontinence indications",
+      "sha256": "9e3f6d2f3adece42c3ddcea01c392eef860448b7d75207b482b17723b9291c7f"
+    },
+    "question/mcq-b929b3d7a73967a0c1a1d05c/trap@94101205d26663b727043ad2098fad18103d4ddc9bfd14668e613a2d993d519b": {
+      "source": "guidelines/NICE-NG123-2019-urinary-incontinence-prolapse-women-recommendations.html",
+      "locator": "section: 1.3.20",
+      "firstSix": "In women with urinary incontinence indications",
+      "sha256": "9e3f6d2f3adece42c3ddcea01c392eef860448b7d75207b482b17723b9291c7f"
     }
   },
   "corrections": {
@@ -108061,7 +108055,7 @@
     },
     "question/mcq-4a67daf896618faf079e1cb0": {
       "issue": "cover-13/clinical-decision-mcq-4a67daf896618faf079e1cb0",
-      "change": "f979a5a24d59ed0cd994fd76901238197e186b908cb2fd59aeb5abc2cf6f9d7e"
+      "change": "271c90267aa3035f3d1df61d0bd5a8bb444fb18e44697d44eb9857fd4033d56f"
     },
     "question/mcq-4c163dcfdbc593e097a17817": {
       "issue": "cover-13/clinical-decision-mcq-4c163dcfdbc593e097a17817",
@@ -117941,7 +117935,7 @@
     },
     "question/mcq-8ef998b3c87a0ca6df11d3e1": {
       "issue": "cover-13/clinical-decision-mcq-8ef998b3c87a0ca6df11d3e1",
-      "change": "882a7b641dc4ddf932fa90810d20814de64417bafe431f4fa10e0760247714b4"
+      "change": "9cad4f86b7c7aefbadf7c5712a911734ae123eed3b9a82d8373e4e6be7f8c83c"
     },
     "question/mcq-b2e7909ca027f47ca334c142": {
       "issue": "cover-13/clinical-decision-mcq-b2e7909ca027f47ca334c142",
