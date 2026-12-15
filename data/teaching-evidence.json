@@ -2724,12 +2724,6 @@
       "sha256": "08b26de01bf2e933babf46e4dedefe3c761ccd7a0af495a34f7e46097629ba5f",
       "source": "Hazzard 8e"
     },
-    "question/mcq-4d65090c76e08c93f66e2753/option/2@1fd1c6ffbde87a5c00455a826eb2e2b087b5d97d0b1cd8361fb9fd0d79362038": {
-      "firstSix": "While cognitive screeners such as the",
-      "locator": "p. 867",
-      "sha256": "35348cefe15f72df7884e1c29653d9820830fc410eb3fb96fff55a16a3e0707f",
-      "source": "Hazzard 8e"
-    },
     "question/mcq-4df23ccce54417cd14df5f8a/option/0@3571cd61ff8361506b3034e5deacb0c8c0a46fc3c18117e44d894821d3c48494": {
       "firstSix": "The most popular deep heating modality",
       "locator": "p. 826",
@@ -2891,12 +2885,6 @@
       "locator": "section: TABLE 6",
       "sha256": "d77e39cc530adec8e3c176c6210e7eba6e0bfc57e70a76881428ec9164d5d014",
       "source": "guidelines/PMC12478568-AGS-Beers-2023-fulltext.txt"
-    },
-    "question/mcq-8064586f416183c775fe30ca/option/1@3fc10b5dcb5af028a67a5147e7547473dc3d7d2d1b6b66e6a66ec74941c40e21": {
-      "firstSix": "Dementia with Lewy bodies Current consensus",
-      "locator": "p. 871",
-      "sha256": "eb16a25250ce0e2cca699b2d0bb4c2e9802ea402322aaee99f65741ca4da6191",
-      "source": "Hazzard 8e"
     },
     "question/mcq-83997f722dc1b9394be0face/option/0@051367a8e15a4bc5a70274b2e657b4b030ebe6cdf7141ae721b745593d6dab8e": {
       "firstSix": "TABLE 58-4 DIFFERENTIAL DIAGNOSIS OF ALTERED",
@@ -29865,36 +29853,6 @@
       "sha256": "c123c929253177b64225e9b3a2f3b0872b5d6652e339e691cdb763882f6e08d7",
       "source": "Harrison 22e"
     },
-    "question/mcq-b4fa6fc48457f06a9a03ab39/option/0@bd1bdcbb6ce349f8651f322ce3b7b9bdb9fb48104dd2464b5825b4691f2ee34d": {
-      "firstSix": "Overall there is little evidence that",
-      "locator": "p. 860",
-      "sha256": "f1f2341b7e438301ec727ed4c1afe01fa32e6bbdb803fbf735f4b268a2a80b5a",
-      "source": "Hazzard 8e"
-    },
-    "question/mcq-b4fa6fc48457f06a9a03ab39/option/1@0ac514138c63cd5c9422e097a2fde8df20e9015ac090db4bd972d3c3db168fac": {
-      "firstSix": "A largescale clinical trial however showed",
-      "locator": "p. 860",
-      "sha256": "13a88f00fa4c9d9e41e715a020524cb59814a1e5d26dab780c4cff639cd99d11",
-      "source": "Hazzard 8e"
-    },
-    "question/mcq-b4fa6fc48457f06a9a03ab39/option/1@90aa11b98a74ee2389e1c0929e0ecba8b75d9b867c6d98d2e2ba05901e9f93df": {
-      "firstSix": "Although these results appear promising additional",
-      "locator": "p. 861",
-      "sha256": "3fd986c80f167d2e28f849f29db394208046dd4c29fa54d6b9001be0bc8bab48",
-      "source": "Hazzard 8e"
-    },
-    "question/mcq-b4fa6fc48457f06a9a03ab39/option/2@b6c07708b5300891f3848b96156f1b095ca33d4d0df09ae927287cc55a980218": {
-      "firstSix": "Although these results appear promising additional",
-      "locator": "p. 861",
-      "sha256": "3fd986c80f167d2e28f849f29db394208046dd4c29fa54d6b9001be0bc8bab48",
-      "source": "Hazzard 8e"
-    },
-    "question/mcq-b4fa6fc48457f06a9a03ab39/option/3@172d19514e7f2188c03adb560f71cd162700ab012827baffb655357d10585b61": {
-      "firstSix": "A largescale clinical trial however showed",
-      "locator": "p. 860",
-      "sha256": "13a88f00fa4c9d9e41e715a020524cb59814a1e5d26dab780c4cff639cd99d11",
-      "source": "Hazzard 8e"
-    },
     "question/mcq-b9958855fd9b78d4dab401c2/option/0@7042172272dac333d76b57c0ed771b4547effd082da602ce4a6ae732fc89438b": {
       "firstSix": "Older adults taking daily benzodiazepines for",
       "locator": "p. 1065",
@@ -31995,42 +31953,6 @@
       "sha256": "a4cc6ce2e7bce4e7a2bc7ff5199ba4ec620c064b603a8600b2b3f8c208a69a2e",
       "source": "Hazzard 8e"
     },
-    "question/mcq-f165dca9c56a9bbc8b8e7b4c/opening@42249af75003185ce6b4c49d1d0a7a69aa282800b38c205497170ceac9b19e10": {
-      "firstSix": "Because of the heterogeneity inherent to",
-      "locator": "p. 869",
-      "sha256": "bb04e36e74af01a23922eb65ab74d9e2bbc76ba6842c8920af95dc983d0cb4d3",
-      "source": "Hazzard 8e"
-    },
-    "question/mcq-f165dca9c56a9bbc8b8e7b4c/option/0@9e2a67d8b186601c0d0843f6e95ed9c4e80bc4f8bc614214eeef4a2968fccf7c": {
-      "firstSix": "Longitudinal research suggests that 80 of",
-      "locator": "p. 869",
-      "sha256": "a34686becd1c184f2093b9a0d97afcdd5f17bce5f50234adda520d43de0f72e6",
-      "source": "Hazzard 8e"
-    },
-    "question/mcq-f165dca9c56a9bbc8b8e7b4c/option/1@4b9ce1129d93e6ff32ad123930df1a7b03d14a12014150b6c7abf00972f5beeb": {
-      "firstSix": "Progression to AD is also thought",
-      "locator": "p. 869",
-      "sha256": "6729bb6eeb53736d07a75dd25ea5d1bad7811432d04b3d6c77c3be4414e4514b",
-      "source": "Hazzard 8e"
-    },
-    "question/mcq-f165dca9c56a9bbc8b8e7b4c/option/2@21fc59f2f8461b0d4a3107b8003d75b7ab1f9c6baa69fafc9b43f139e03a15f5": {
-      "firstSix": "On these types of assessments scores",
-      "locator": "p. 869",
-      "sha256": "fefc7bab7647f85a0ed221ba36d331f065f937b0189f3296f488c3c72636eae2",
-      "source": "Hazzard 8e"
-    },
-    "question/mcq-f165dca9c56a9bbc8b8e7b4c/option/3@416f751682e62b447e60f1b10a28ac4de8df0939754e524bc612f91c4e0bcdde": {
-      "firstSix": "For instance one set of proposed",
-      "locator": "p. 869",
-      "sha256": "3d3f01da17f28b8c1a67e5814aeaa9f2ac851d220c1c82f0dadd9206e0ae34fa",
-      "source": "Hazzard 8e"
-    },
-    "question/mcq-f165dca9c56a9bbc8b8e7b4c/trap@8082fc6a52f000cdeb0d37dc0a79695557950feb7bca056f06cd05405b7ef5f2": {
-      "firstSix": "In contrast a comprehensive neuropsychological evaluation",
-      "locator": "p. 869",
-      "sha256": "ee3dfb90558b1c9c2619cae27160ba42d820db027f7a8fd49e12dfc58a361557",
-      "source": "Hazzard 8e"
-    },
     "question/mcq-f1931fa1acbe4ffa8a3899eb/opening@1bf951f5b8d9075b4b0973dee238b1992414e4f35c65384e0a2eadf3f4d15a15": {
       "firstSix": "BADLs refer to self-care tasks such",
       "locator": "p. 123",
@@ -33031,30 +32953,6 @@
       "firstSix": "In patients with fasting triglycerides 500",
       "locator": "p. 1572",
       "sha256": "ed020ca98b3a51888e4bb13db261658fdaa5ab5a182b323db6c1966e6950d955",
-      "source": "Hazzard 8e"
-    },
-    "question/mcq-a5d2c920f5d5cc17b96e37ab/option/0@65c0c8f0b6589cd91310803d4a305f2f0478cd9ce869fb094bb7aa176d6566e9": {
-      "firstSix": "A patient with PD who develops",
-      "locator": "p. 870",
-      "sha256": "0b93cfe0b3242557d40a505deddcc4e28caf1cb78d31567840e7a45a9548f52a",
-      "source": "Hazzard 8e"
-    },
-    "question/mcq-a5d2c920f5d5cc17b96e37ab/option/1@7b3582e6107a2aace488730db9fa7ea2ae5df61bb6aad04dde4063b0bd0f823a": {
-      "firstSix": "Cognitive deficits often emerge early during",
-      "locator": "p. 870",
-      "sha256": "5e60671b4ec3bf7cddb8b8d00331caf5fd5bb8547d66c3ab4d9e6395416ff12c",
-      "source": "Hazzard 8e"
-    },
-    "question/mcq-a5d2c920f5d5cc17b96e37ab/option/2@3dbc3ee4be1edc24361e6aabd82dac8292c1fc4f2eafe1471ceaf822455781bf": {
-      "firstSix": "A patient with PD who develops",
-      "locator": "p. 870",
-      "sha256": "0b93cfe0b3242557d40a505deddcc4e28caf1cb78d31567840e7a45a9548f52a",
-      "source": "Hazzard 8e"
-    },
-    "question/mcq-a5d2c920f5d5cc17b96e37ab/option/3@ee5f538be1934ce774b0dec70e52576658419690ca15058dd273edd9fee812e3": {
-      "firstSix": "Current Movement Disorder Society task force",
-      "locator": "p. 870",
-      "sha256": "43f80fe0b50977c4e113f2eaca9037519117458585eed4c10c19cbc5ff110d7d",
       "source": "Hazzard 8e"
     },
     "question/mcq-a783600c347387919b4a077a/option/0@2711fb36bccb9d83e7cf39e7fbd832f9066e64a2a5b664e6c5871506b4b2d7a7": {
@@ -57953,42 +57851,6 @@
       "firstSix": "TABLE 98-1 DRUGS THAT AFFECT THYROID",
       "sha256": "e960daac4674807595a7a5b070e9ee4e09662658a9a2ab66aeb836a4a086fd74"
     },
-    "question/mcq-ce4ac02790d86396214cba3b/option/0@eeca64b7e7869450cd5286ddce6d50b1254a5ed42126bb876834f9b285d8aa7a": {
-      "source": "Hazzard 8e",
-      "locator": "p. 997",
-      "firstSix": "Currently there are no neuroimaging laboratory",
-      "sha256": "c0f4b2d167028fb9967586bfcd20a70dd64885445638490ef68623b5b7b481a5"
-    },
-    "question/mcq-ce4ac02790d86396214cba3b/option/1@e788fdbba6790b4877d53f331f427f440c37e8a539558950f98b11edb15d6d25": {
-      "source": "Hazzard 8e",
-      "locator": "p. 997",
-      "firstSix": "In CTE the pathological diagnosis is",
-      "sha256": "6301c871acc9fc1b9503562cf28f786a7df90e0d6e9fb556a0d8110ce7e4808a"
-    },
-    "question/mcq-ce4ac02790d86396214cba3b/option/2@5979613c2d96ea0c6d66b761e0c26f7f89187d1e6b934732dc04770e402c95fe": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1000",
-      "firstSix": "Each patient should undergo neuropsychological testing",
-      "sha256": "bf28f30597cf17a9d5d23ac6dc335862023a0e8233957ba95a2065807bddb1f3"
-    },
-    "question/mcq-ce4ac02790d86396214cba3b/option/2@67f14d6085aa3b5876d15cd4b31702b2168a4e130490ee843e6660fbff46f8d5": {
-      "source": "Hazzard 8e",
-      "locator": "p. 997",
-      "firstSix": "Currently there are no neuroimaging laboratory",
-      "sha256": "c0f4b2d167028fb9967586bfcd20a70dd64885445638490ef68623b5b7b481a5"
-    },
-    "question/mcq-ce4ac02790d86396214cba3b/option/3@6b09382376d61f585dc35ca5a1862558021a8d370fbbfeef314389d40357dd92": {
-      "source": "Hazzard 8e",
-      "locator": "p. 997",
-      "firstSix": "CTE is associated with exposure to",
-      "sha256": "5c1b9603130ce5d7a5b14e00499f823e2b0e5fb9e7a3035481bba3270702bf3e"
-    },
-    "question/mcq-ce4ac02790d86396214cba3b/option/3@e754f88e6ad678a8380d9467863b765db09fc44b84fda411f9adc4bba9a208ba": {
-      "source": "Hazzard 8e",
-      "locator": "p. 997",
-      "firstSix": "Chronic traumatic encephalopathy CTE is diagnosed",
-      "sha256": "af0bc65aec97512fb72b70d57bbede9385e27f00720cb691bcca912607ea727d"
-    },
     "question/mcq-cfd98ef908bbf2b458fbb15a/option/2@839a27e2af3ba956103b063c14d362204696d2463aaf5a2a2bde10e40440a03c": {
       "firstSix": "Instead of tall right precordial R",
       "locator": "p. 1871",
@@ -60137,42 +59999,6 @@
       "sha256": "ddb279b40e39280c00a7f7f964bccb622d5a2ff6d934e1a45c70427b53ebcbce",
       "source": "Hazzard 8e"
     },
-    "question/mcq-1366c27da2065fdc22719654/opening@77874f75f8a5202cc2580324976bbacbe46048d2bec7631568329f52db9dc203": {
-      "firstSix": "A core feature of the disorder",
-      "locator": "p. 874",
-      "sha256": "52c1eb1cd46e0955b7331528408049b8a47dc5ede36ae65156a275b697315a63",
-      "source": "Hazzard 8e"
-    },
-    "question/mcq-1366c27da2065fdc22719654/option/0@a5345baa5731fafe68cc0b3e4199a7de611843ec6e8612c39633237f1e144b79": {
-      "firstSix": "Dementia with Lewy bodies Current consensus",
-      "locator": "p. 871",
-      "sha256": "eb16a25250ce0e2cca699b2d0bb4c2e9802ea402322aaee99f65741ca4da6191",
-      "source": "Hazzard 8e"
-    },
-    "question/mcq-1366c27da2065fdc22719654/option/1@7aa9be0393a887406881eedafc890aefcc860014e7bf4dbd2ce74ffecd6947bb": {
-      "firstSix": "The FTD-MND syndrome is typically characterized",
-      "locator": "p. 874",
-      "sha256": "38428a5034e8b2372dec625f49b18def7abdb671a36fc8a66b80714e3b53f340",
-      "source": "Hazzard 8e"
-    },
-    "question/mcq-1366c27da2065fdc22719654/option/2@7d73f16058d6a1c5192d994f2d35c30209636361b2d5bb54c36c486d0d6b3bef": {
-      "firstSix": "A core feature of the disorder",
-      "locator": "p. 874",
-      "sha256": "52c1eb1cd46e0955b7331528408049b8a47dc5ede36ae65156a275b697315a63",
-      "source": "Hazzard 8e"
-    },
-    "question/mcq-1366c27da2065fdc22719654/option/3@6bc62452edb606c80f6b14c6e669bd887e955d041d32cc5f4e56801177f9a9f1": {
-      "firstSix": "Unilateral apraxia most commonly ideomotor is",
-      "locator": "p. 874",
-      "sha256": "4326463d1304146eaef369524c19118f0d9ed295fe01fa23a8b2a451866fcbd6",
-      "source": "Hazzard 8e"
-    },
-    "question/mcq-1366c27da2065fdc22719654/trap@9fb5a1d53475e2d0d71edfadc21852c1558efeff4a2c25347de9dbe372b84b2c": {
-      "firstSix": "CBS is characterized by progressive asymmetric",
-      "locator": "p. 874",
-      "sha256": "b842f19958b9fd084cb5ce6ef58d81a954ff0cf4c1921b379d590908bebe8c0b",
-      "source": "Hazzard 8e"
-    },
     "question/mcq-1448379aa35df4aff96cc1e9/opening@651509cf6e0ec9f0369dc56f9dfb9dfdaeb3cc9cb4c2cfe6c56a2184c0db2d61": {
       "firstSix": "The incidence of a major adverse",
       "locator": "section: Abstract",
@@ -61997,42 +61823,6 @@
       "sha256": "edc7b8dd79df0fbd5b8cf7fcc9495439fb0e79d35f0d2b9c402042a9a08f0096",
       "source": "Hazzard 8e"
     },
-    "question/mcq-5668992c9f4a4271fe188616/opening@bcc85e5d9b29c905b39ed5a3a7ded8907fdfcb342e2e86127b1a45446b1f9729": {
-      "firstSix": "Of the above different Aβ species",
-      "locator": "p. 840",
-      "sha256": "f6f62f514353feb3d050acd27b0a0e80f9fe24799529149069e9239b0aa28d24",
-      "source": "Hazzard 8e"
-    },
-    "question/mcq-5668992c9f4a4271fe188616/option/0@41811f48d5015fa2dcda86f6729bd1c19914eb9e91a181e70b656a1b92fb0386": {
-      "firstSix": "Of the above different Aβ species",
-      "locator": "p. 840",
-      "sha256": "f6f62f514353feb3d050acd27b0a0e80f9fe24799529149069e9239b0aa28d24",
-      "source": "Hazzard 8e"
-    },
-    "question/mcq-5668992c9f4a4271fe188616/option/1@063b6ccae5e303f356d5ed708b3bf00fe91fe5f6bcde1e76f2d9b6d9504ca12d": {
-      "firstSix": "Of the above different Aβ species",
-      "locator": "p. 840",
-      "sha256": "f6f62f514353feb3d050acd27b0a0e80f9fe24799529149069e9239b0aa28d24",
-      "source": "Hazzard 8e"
-    },
-    "question/mcq-5668992c9f4a4271fe188616/option/2@07e3653f35ba0ad623a3f1954efe293830babc82acff90511609649bb1a54df8": {
-      "firstSix": "Of the above different Aβ species",
-      "locator": "p. 840",
-      "sha256": "f6f62f514353feb3d050acd27b0a0e80f9fe24799529149069e9239b0aa28d24",
-      "source": "Hazzard 8e"
-    },
-    "question/mcq-5668992c9f4a4271fe188616/option/3@e222ea394d83f1a83aca5a7a443a9110a851235186b45c807edcce70456c5e19": {
-      "firstSix": "Of the above different Aβ species",
-      "locator": "p. 840",
-      "sha256": "f6f62f514353feb3d050acd27b0a0e80f9fe24799529149069e9239b0aa28d24",
-      "source": "Hazzard 8e"
-    },
-    "question/mcq-5668992c9f4a4271fe188616/trap@179f169af41d3ad4070783eab7bafc229370d9f99f610217decadbd36a7723e2": {
-      "firstSix": "Of the above different Aβ species",
-      "locator": "p. 840",
-      "sha256": "f6f62f514353feb3d050acd27b0a0e80f9fe24799529149069e9239b0aa28d24",
-      "source": "Hazzard 8e"
-    },
     "question/mcq-56d38475d68f403bcc1a94a3/opening@88a8df6d0762ecb846b916b4ddfd61e6e65461d307c11b863c01532e84d9b062": {
       "firstSix": "In patients with noncardiac chest pain",
       "locator": "p. 1317",
@@ -62103,48 +61893,6 @@
       "firstSix": "The rate of development of these",
       "locator": "p. 1153",
       "sha256": "de930dd175b3cc0ed3a839f5faace07d3a502029607ddf20ea0a966367f7f42c",
-      "source": "Hazzard 8e"
-    },
-    "question/mcq-59eb38c248c46eabe923b021/opening@7a121e1b497b7879cee7a405cb2466ba4819c887bcccd8e6eb86f4e3d782b61c": {
-      "firstSix": "In addition to the phosphorylation status",
-      "locator": "p. 839",
-      "sha256": "4ab3a3592aeccdeba33588809b946b6283e84b3fbacdbec8576aeee31834e4f2",
-      "source": "Hazzard 8e"
-    },
-    "question/mcq-59eb38c248c46eabe923b021/opening@85b422963a3a0ad13dfdb713733d77bc8e1ae49c9248e192599c570829440ff9": {
-      "firstSix": "As a result hyperphosphorylated tau proteins",
-      "locator": "p. 839",
-      "sha256": "061cd45c720c3791788e5bbe00beaa93a28336b8f86edf135bcd54ede439432f",
-      "source": "Hazzard 8e"
-    },
-    "question/mcq-59eb38c248c46eabe923b021/option/0@932730f630c4254c9b64e5874e556ede5c1d0563e2830fda30ef3b2cbaad8aeb": {
-      "firstSix": "Aβ aggregates are organized as fibrils",
-      "locator": "p. 840",
-      "sha256": "52d4a8b599197a10bfb078e0d86ba1bf9fa1af0b6b5a7d170d9cf932905abb6f",
-      "source": "Hazzard 8e"
-    },
-    "question/mcq-59eb38c248c46eabe923b021/option/1@44cc6900aa5ce78a75a8724b1debf8161771a97d1e45dc40fc6129b0354edda5": {
-      "firstSix": "For example neurons express several microtubule-associated",
-      "locator": "p. 839",
-      "sha256": "c2391e4228fc726fad54f275d1e7d96febc57b451f4ceadb78b4eda4936fe1df",
-      "source": "Hazzard 8e"
-    },
-    "question/mcq-59eb38c248c46eabe923b021/option/2@eb869864717ef17b5a1a6d09d62473801dd433959b392740e8cfbd45532f19a1": {
-      "firstSix": "As a result hyperphosphorylated tau proteins",
-      "locator": "p. 839",
-      "sha256": "061cd45c720c3791788e5bbe00beaa93a28336b8f86edf135bcd54ede439432f",
-      "source": "Hazzard 8e"
-    },
-    "question/mcq-59eb38c248c46eabe923b021/option/3@97951974ff7afc17a5aef526544f4c9af18c47822840bbbaa13c824362a8ffbf": {
-      "firstSix": "A consistent feature of brain aging",
-      "locator": "p. 839",
-      "sha256": "d9f7831eeaadb1723d66c96c4b905ba75286144597863902a6b113abacb31323",
-      "source": "Hazzard 8e"
-    },
-    "question/mcq-59eb38c248c46eabe923b021/trap@91580ea31b8e7b48cf384e36601174ff7a48f3974e21288cbef68d606df820d5": {
-      "firstSix": "For example neurons express several microtubule-associated",
-      "locator": "p. 839",
-      "sha256": "c2391e4228fc726fad54f275d1e7d96febc57b451f4ceadb78b4eda4936fe1df",
       "source": "Hazzard 8e"
     },
     "question/mcq-5aca2351516a23f4ec4d5484/opening@12778358e78bb8b83b5c5d39fb4e760740c36b3624156c1b44063ffcb451c92b": {
@@ -62663,42 +62411,6 @@
       "sha256": "a78d4d043cce78f810be0bee19e3a0e62cc7d414f45cf2486c0309c6f1f758a9",
       "source": "Hazzard 8e"
     },
-    "question/mcq-6e23758a7adc54e35a06ebd1/opening@3dfad2e7d68886c035d4c0d3335a05d35c500d611a6ed132cfddaded5c19fff0": {
-      "firstSix": "Unlike persistent alcohol dementia Korsakoff patients",
-      "locator": "p. 875",
-      "sha256": "49975b4349352f946d7719fc8430cbad7ca6490d90a1fb709e296af30369824b",
-      "source": "Hazzard 8e"
-    },
-    "question/mcq-6e23758a7adc54e35a06ebd1/option/0@345485e388d95b8042ab531684f9479153a1b436bcda1a273146fdaf872e0026": {
-      "firstSix": "Perseveration and confabulation are common indicators",
-      "locator": "p. 875",
-      "sha256": "f4990598af00c4491dc513ad78fb9d1cca6ce81d3010c8e6d9ad820619dba5a6",
-      "source": "Hazzard 8e"
-    },
-    "question/mcq-6e23758a7adc54e35a06ebd1/option/1@344e535c05e149a3fd51f284afdddad7a14448cd8a4b7c98507bcba079c17c14": {
-      "firstSix": "As with persistent alcohol dementia executive",
-      "locator": "p. 875",
-      "sha256": "c07925b461b31da0692708ef2360a4f67342b00e321d1dff157d5b99c8a126b7",
-      "source": "Hazzard 8e"
-    },
-    "question/mcq-6e23758a7adc54e35a06ebd1/option/2@d33591f3f3cb03b45c35d2a1a246ef212847e2ba3e2f4728bd791a9da0ebd39a": {
-      "firstSix": "Memory problems in particular anterograde amnesia",
-      "locator": "p. 875",
-      "sha256": "09a4f136ca931e1ca367b42cf362f11bca750bfa72f6cd5670bf8ed9e7ccca98",
-      "source": "Hazzard 8e"
-    },
-    "question/mcq-6e23758a7adc54e35a06ebd1/option/3@bce61397cb4b7fb9e0d28eb6f3f7df852a67125b4d3d2f201a033a3b8cd2e5fa": {
-      "firstSix": "Unlike persistent alcohol dementia Korsakoff patients",
-      "locator": "p. 875",
-      "sha256": "49975b4349352f946d7719fc8430cbad7ca6490d90a1fb709e296af30369824b",
-      "source": "Hazzard 8e"
-    },
-    "question/mcq-6e23758a7adc54e35a06ebd1/trap@d078f65d7e317d4e84a1c56ccaaf44345959d56ab51a520215b58ed2214e66b1": {
-      "firstSix": "Perseveration and confabulation are common indicators",
-      "locator": "p. 875",
-      "sha256": "f4990598af00c4491dc513ad78fb9d1cca6ce81d3010c8e6d9ad820619dba5a6",
-      "source": "Hazzard 8e"
-    },
     "question/mcq-72095c898a683d869eca5473/opening@2f05e27691919ec58a3bb7546f85307e8b3dd9363d1f0c1223c37c2ceb6fcf89": {
       "firstSix": "In 32 of cases myositis was",
       "locator": "p. 1599",
@@ -63069,42 +62781,6 @@
       "firstSix": "In patients with risk factors empiric",
       "locator": "p. 1689",
       "sha256": "ef6891f8e10c210db228db5ba8979852f6b06c9be5a5eb09eade91def61461b7",
-      "source": "Hazzard 8e"
-    },
-    "question/mcq-7ff5e87e900c75388d3c70d9/opening@f29835046885da5530ff7863a17b4997ac1037789e519ff570d4676cb3677d44": {
-      "firstSix": "Not surprisingly those with SNAP and",
-      "locator": "p. 875",
-      "sha256": "0b9c7dd4c4cb6c2b5cf3befca1ea77d8b2c88bb337e8739676acf492569f2f65",
-      "source": "Hazzard 8e"
-    },
-    "question/mcq-7ff5e87e900c75388d3c70d9/option/0@0024d3e47cb821df1627b0ab0aba63f1704db1b7e44cd777c85db32de583d4b7": {
-      "firstSix": "No definitive cognitive phenotype has been",
-      "locator": "p. 875",
-      "sha256": "88e55f01ae631fae0bb9789b9ee0090bc8c028ba9fdf4a1972e94df404be3b5c",
-      "source": "Hazzard 8e"
-    },
-    "question/mcq-7ff5e87e900c75388d3c70d9/option/1@7c6ab202c23543a64b9f89ea131aa169298da4e26063e7a26b4c0e67b453f7b7": {
-      "firstSix": "Not surprisingly those with SNAP and",
-      "locator": "p. 875",
-      "sha256": "0b9c7dd4c4cb6c2b5cf3befca1ea77d8b2c88bb337e8739676acf492569f2f65",
-      "source": "Hazzard 8e"
-    },
-    "question/mcq-7ff5e87e900c75388d3c70d9/option/2@2e6af0707ec786d2ce5f8838344a552112bb41b27716206bc087d50d5a562dca": {
-      "firstSix": "The data is mixed on the",
-      "locator": "p. 875",
-      "sha256": "328d8acca6b2d6da691636efc7150a713272aa0b4fab5a3ffdbd826935e5a80f",
-      "source": "Hazzard 8e"
-    },
-    "question/mcq-7ff5e87e900c75388d3c70d9/option/3@b6ccceb237f9ca139dfd36988bdd0d4b472ca18e10ff7659fff23b0035583f1a": {
-      "firstSix": "The data is mixed on the",
-      "locator": "p. 875",
-      "sha256": "328d8acca6b2d6da691636efc7150a713272aa0b4fab5a3ffdbd826935e5a80f",
-      "source": "Hazzard 8e"
-    },
-    "question/mcq-7ff5e87e900c75388d3c70d9/trap@895a97358e23e41b8ad6b1be84c6adc6f8665878ff8c80d517374a75d10f01e3": {
-      "firstSix": "The data is mixed on the",
-      "locator": "p. 875",
-      "sha256": "328d8acca6b2d6da691636efc7150a713272aa0b4fab5a3ffdbd826935e5a80f",
       "source": "Hazzard 8e"
     },
     "question/mcq-82d4df7e4d93fbfb6cffce2a/opening@a93025eab66ec9102694d15b93a1f21307127c33f56678b7247e13e11f93288b": {
@@ -64722,42 +64398,6 @@
       "sha256": "aa71fa61c9cf86e262a7788e793d11fe9847c8c3cd0b39d88346e9332b6f009c",
       "source": "Hazzard 8e"
     },
-    "question/mcq-b75876f6594beb483f5f5e32/opening@087ec22451a9d2f448c3ca400cf1221b2339a66340b895100075498298352522": {
-      "firstSix": "FTLD-Motor Neuron Disease Frontotemporal dementia with",
-      "locator": "p. 874",
-      "sha256": "278ece67c279cd41e7e7a0ea8c163eddd95439e3c8fead3c8e7aca772ba35dfe",
-      "source": "Hazzard 8e"
-    },
-    "question/mcq-b75876f6594beb483f5f5e32/option/0@6b7d3633a6168bdea4800cb8d87fff76679abd91740ee64a81ffd94bd09498d7": {
-      "firstSix": "FTLD-Motor Neuron Disease Frontotemporal dementia with",
-      "locator": "p. 874",
-      "sha256": "278ece67c279cd41e7e7a0ea8c163eddd95439e3c8fead3c8e7aca772ba35dfe",
-      "source": "Hazzard 8e"
-    },
-    "question/mcq-b75876f6594beb483f5f5e32/option/1@2880c9b1686cfc9b6eb3164308e0290ff524422d05e54591a24dc0939ca95785": {
-      "firstSix": "FTLD-Motor Neuron Disease Frontotemporal dementia with",
-      "locator": "p. 874",
-      "sha256": "278ece67c279cd41e7e7a0ea8c163eddd95439e3c8fead3c8e7aca772ba35dfe",
-      "source": "Hazzard 8e"
-    },
-    "question/mcq-b75876f6594beb483f5f5e32/option/2@de3ec2efbcc1190cb5016c7583686df585f7c014a351d037cf0db9299ccbeb9a": {
-      "firstSix": "FTLD-Motor Neuron Disease Frontotemporal dementia with",
-      "locator": "p. 874",
-      "sha256": "278ece67c279cd41e7e7a0ea8c163eddd95439e3c8fead3c8e7aca772ba35dfe",
-      "source": "Hazzard 8e"
-    },
-    "question/mcq-b75876f6594beb483f5f5e32/option/3@9cd6bf9f0856b3b9a7aa714752c23644ea85114ed8932241f6023a8e25695c30": {
-      "firstSix": "FTLD-Motor Neuron Disease Frontotemporal dementia with",
-      "locator": "p. 874",
-      "sha256": "278ece67c279cd41e7e7a0ea8c163eddd95439e3c8fead3c8e7aca772ba35dfe",
-      "source": "Hazzard 8e"
-    },
-    "question/mcq-b75876f6594beb483f5f5e32/trap@fb27193d35108d00d4e3064c8c704c978541925fcf09d49bdf51271b06703696": {
-      "firstSix": "FTLD-Motor Neuron Disease Frontotemporal dementia with",
-      "locator": "p. 874",
-      "sha256": "278ece67c279cd41e7e7a0ea8c163eddd95439e3c8fead3c8e7aca772ba35dfe",
-      "source": "Hazzard 8e"
-    },
     "question/mcq-b877b108904a8f858b22a076/opening@e944884e5a692cd4a14d733f0d7a4013481d6a5c88902cc528c32b25fa2db830": {
       "firstSix": "In older patients with significant functional",
       "locator": "p. 1685",
@@ -65178,42 +64818,6 @@
       "sha256": "5807acf00d2796cb43ab830e9e790be13e18ea158e891c76905ea1f44ba50220",
       "source": "Hazzard 8e"
     },
-    "question/mcq-c4f45ba0125c755ad95a4b8a/opening@e3955be7172f71b2d2bdb65c24dbc6490a15dae17e70e2af988e8277f44ac308": {
-      "firstSix": "The synaptic loss and the number/distribution",
-      "locator": "p. 840",
-      "sha256": "576b24b9cf41dc0d8dbfe3e7fec5720805e82e5dff0edc6b9770da84b4e630d4",
-      "source": "Hazzard 8e"
-    },
-    "question/mcq-c4f45ba0125c755ad95a4b8a/option/0@b5e7359bc50d11c047e2776e380a34f66439b9fd8010fa3ab3b11ae8628bda16": {
-      "firstSix": "A consistent feature of brain aging",
-      "locator": "p. 839",
-      "sha256": "d9f7831eeaadb1723d66c96c4b905ba75286144597863902a6b113abacb31323",
-      "source": "Hazzard 8e"
-    },
-    "question/mcq-c4f45ba0125c755ad95a4b8a/option/1@0bfb4cbac99f33aea162b15f79278bd5e62a8dbcc1ed82dd547b943bcf2de507": {
-      "firstSix": "Although still under debate it is",
-      "locator": "p. 840",
-      "sha256": "25f58d188a164aba7238155824d10a6b8fce4052a8cf643b4af4bee6e85162e9",
-      "source": "Hazzard 8e"
-    },
-    "question/mcq-c4f45ba0125c755ad95a4b8a/option/2@620d47fc4306e352e673c74ed9c537f928cc878af53fc7352f1eff6f0dae8192": {
-      "firstSix": "Atrophied cerebellum is also noticeable",
-      "locator": "p. 837",
-      "sha256": "be310f567b561ee56bb3c989ffec9d4857f8dd3e86fff103e843913395614f7b",
-      "source": "Hazzard 8e"
-    },
-    "question/mcq-c4f45ba0125c755ad95a4b8a/option/3@232676c03f04375048bb0e6216b31006db4cc22e6982664a2a07101483450b80": {
-      "firstSix": "Indeed the neuronal/synaptic loss of the",
-      "locator": "p. 840",
-      "sha256": "870a9c86ba2f82d8abd1650b7859f2487acde23dc5cf3353fe515aabafbfa18f",
-      "source": "Hazzard 8e"
-    },
-    "question/mcq-c4f45ba0125c755ad95a4b8a/trap@cbbbb31416842a2a70452be52e1d945a6e16b995693e13a0bac0901901b1fc4d": {
-      "firstSix": "Although still under debate it is",
-      "locator": "p. 840",
-      "sha256": "25f58d188a164aba7238155824d10a6b8fce4052a8cf643b4af4bee6e85162e9",
-      "source": "Hazzard 8e"
-    },
     "question/mcq-c55bf217022d2261a5544f7e/opening@21ae4f1487b976dca9016b5ff6b9df32652e72b286b883fcf1691708beaa5fd4": {
       "firstSix": "For adults with newly diagnosed primary",
       "locator": "p. 1514",
@@ -65254,42 +64858,6 @@
       "firstSix": "For adults with newly diagnosed primary",
       "locator": "p. 1514",
       "sha256": "a3059540d43d021f184fac11411a22559755d3a346c09083e0d5da16b14a57fc",
-      "source": "Hazzard 8e"
-    },
-    "question/mcq-c775f4a6b0a67768a1e99c64/opening@04720f4204f246fee45269818ed1563e965ed21d6d9372a729a4a82f901b0985": {
-      "firstSix": "Dementia with Lewy bodies Current consensus",
-      "locator": "p. 871",
-      "sha256": "eb16a25250ce0e2cca699b2d0bb4c2e9802ea402322aaee99f65741ca4da6191",
-      "source": "Hazzard 8e"
-    },
-    "question/mcq-c775f4a6b0a67768a1e99c64/option/0@0445a879a233fef2bb46d3f8b02418439ca8eafd4220a711fcb37e99c187f6d6": {
-      "firstSix": "Dementia with Lewy bodies Current consensus",
-      "locator": "p. 871",
-      "sha256": "eb16a25250ce0e2cca699b2d0bb4c2e9802ea402322aaee99f65741ca4da6191",
-      "source": "Hazzard 8e"
-    },
-    "question/mcq-c775f4a6b0a67768a1e99c64/option/1@8a8e1334351ec1df2d94f860776ed3ac1463397cbd9c4e2e37c3c4edd32ad3d2": {
-      "firstSix": "In DLB patients have more difficulty",
-      "locator": "p. 871",
-      "sha256": "3b80c6e3bc83823a30449f4d8cc26ae7753372d10208ca494cbc19c503c9faa0",
-      "source": "Hazzard 8e"
-    },
-    "question/mcq-c775f4a6b0a67768a1e99c64/option/2@92efdae71a25d4f2e2609575a4875042a83196193645eb876f3d08733a168b63": {
-      "firstSix": "It is thus unsurprising that among",
-      "locator": "p. 871",
-      "sha256": "ff66e20c4c3ec18a29dc118186e294e932dc1c9595f0b1123e04c7832384b6bc",
-      "source": "Hazzard 8e"
-    },
-    "question/mcq-c775f4a6b0a67768a1e99c64/option/3@d7a25ff68fccdb9d313fc6e5afa2252f7d2cccc010857e48a364edb444e89fd0": {
-      "firstSix": "Dementia with Lewy bodies Current consensus",
-      "locator": "p. 871",
-      "sha256": "eb16a25250ce0e2cca699b2d0bb4c2e9802ea402322aaee99f65741ca4da6191",
-      "source": "Hazzard 8e"
-    },
-    "question/mcq-c775f4a6b0a67768a1e99c64/trap@bf8b6f8bc3895571d0529459ee5bdcee4cfc5766a96a03225ea2e678f1adceaa": {
-      "firstSix": "Dementia with Lewy bodies Current consensus",
-      "locator": "p. 871",
-      "sha256": "eb16a25250ce0e2cca699b2d0bb4c2e9802ea402322aaee99f65741ca4da6191",
       "source": "Hazzard 8e"
     },
     "question/mcq-cac62ce10f741134936725a9/opening@1e3e557c4c15f9de2325f7916f225d12459ea1126a3654c400538b82ea973364": {
@@ -65758,42 +65326,6 @@
       "firstSix": "In contrast to infants who shed",
       "locator": "p. 1737",
       "sha256": "ce3ea51985c382fe9e2593ea18bfd8ccd97ede16a2c43e0c474dca8c29498fdd",
-      "source": "Hazzard 8e"
-    },
-    "question/mcq-e4c58541f823384b6cf465b6/opening@f9436c5f186325ed5e5d6bbbf9f8dfd812ec44004a86e2046224d857d44ce2bd": {
-      "firstSix": "Indeed the Aβ42/Aβ40 ratio shows higher",
-      "locator": "p. 850",
-      "sha256": "b9e13269ac1d898c92b75d16d62bfe27844cc59c892688af427cfd930b511645",
-      "source": "Hazzard 8e"
-    },
-    "question/mcq-e4c58541f823384b6cf465b6/option/0@e3ba9439355f7e46ddcc1a8cd0f2d0b363ba5beef2a925496f0c582f35f70850": {
-      "firstSix": "As such it is not surprising",
-      "locator": "p. 850",
-      "sha256": "cba839e2c9705b0ba6a392766bac7fbe9337352cae3610c765435f40d53dc5f7",
-      "source": "Hazzard 8e"
-    },
-    "question/mcq-e4c58541f823384b6cf465b6/option/1@69a898f4345a328890b8829c638a1c0b4149a7dfdb29693af595866b8ad39395": {
-      "firstSix": "The predicting power of measuring CSF",
-      "locator": "p. 850",
-      "sha256": "bb287ebd03b3c177530d980aaa8fcfd5bf363b720dfa2ddc5d1d42286a738dcf",
-      "source": "Hazzard 8e"
-    },
-    "question/mcq-e4c58541f823384b6cf465b6/option/2@437d039362c4a81048ff60214fe235c2fa9c034019aca5310d82db6683370890": {
-      "firstSix": "Both are cytosolic proteins and therefore",
-      "locator": "p. 850",
-      "sha256": "8844fe6da37c43bbf6365ec273313654a8ab5baee19d992537782e1f9c517ed7",
-      "source": "Hazzard 8e"
-    },
-    "question/mcq-e4c58541f823384b6cf465b6/option/3@80c0d23304c97c6cfeff14559b69df8a929ae7473e9237914ed5c67243c1b19a": {
-      "firstSix": "Indeed decreased CSF Aβ42 levels are",
-      "locator": "p. 850",
-      "sha256": "f0a0678e372b5b08ef9125929f072dc59757f8c2722d6448a0ab0bef3034810f",
-      "source": "Hazzard 8e"
-    },
-    "question/mcq-e4c58541f823384b6cf465b6/trap@a45363b25537152b67e2af2972d1629c5b6a2809c42bc1a2decf8b5589f25f71": {
-      "firstSix": "Indeed decreased CSF Aβ42 levels are",
-      "locator": "p. 850",
-      "sha256": "f0a0678e372b5b08ef9125929f072dc59757f8c2722d6448a0ab0bef3034810f",
       "source": "Hazzard 8e"
     },
     "question/mcq-e86d5e8ed80323a6edb5e6c6/opening@41d30480840dc00328afbd19f2883cdb40a8765bde2689a68da767291e85eb73": {
@@ -66858,24 +66390,6 @@
       "sha256": "8ebb74aaf95e472badf5d211e5659771e24810c3b1774bda610ec4dba96a3268",
       "source": "exam-cited/Dementia - Vascular dementia VasCog-2 criteria 2025.pdf"
     },
-    "question/mcq-0376e747a6acc4e87fb7d8ea/option/0@b9f4658d8dbb1ba29b0fdbc7f63ef804e56cb3f285ae9f3753cd9b80b79e422e": {
-      "firstSix": "B The cognitive deficits in isolation",
-      "locator": "PDF p. 4",
-      "sha256": "da5ce985ceebe6bf7c5f84ee76ef7fa4c28f1d4c6f2c0d8322c1f6739de25803",
-      "source": "exam-cited/Dementia - Vascular dementia VasCog-2 criteria 2025.pdf"
-    },
-    "question/mcq-0376e747a6acc4e87fb7d8ea/option/1@ec46eab4c5b9a942b37f497fc1999e272aa34ef463c191bbe7094a280a270bda": {
-      "firstSix": "In the exclusion criteria major depression",
-      "locator": "PDF p. 4",
-      "sha256": "c5cfbd15cd8ed0f91e36a7105bbc90d2255aa28736d29f49ba9c6c7ac8a0bad8",
-      "source": "exam-cited/Dementia - Vascular dementia VasCog-2 criteria 2025.pdf"
-    },
-    "question/mcq-0376e747a6acc4e87fb7d8ea/option/2@bf06189b6635f5477d6c8a0fb459228dbf7e4141e6c34dd44e732ff8426f487f": {
-      "firstSix": "VCID with contribution from depression Associated",
-      "locator": "PDF p. 6",
-      "sha256": "8ebb74aaf95e472badf5d211e5659771e24810c3b1774bda610ec4dba96a3268",
-      "source": "exam-cited/Dementia - Vascular dementia VasCog-2 criteria 2025.pdf"
-    },
     "question/mcq-0376e747a6acc4e87fb7d8ea/option/3@649d9dbd51fd83ad1f0d4d7259e3d82e3a32ca41b33e746ee498b868cca8077b": {
       "firstSix": "Insidious early onset of cognitive perceptual",
       "locator": "PDF p. 5",
@@ -67398,60 +66912,6 @@
       "sha256": "4404beb60e4c5392da8da9b1f38d1555e8a804fcd97f3fdb3048bcde0d7fe564",
       "source": "exam-cited/Hypertension - Time to benefit of intensive BP 2022 (corrected).xml"
     },
-    "question/mcq-229bda334363647ed0270231/key-note@b2bcb91777c3c05bf99c3e869808297c800d6ddd0c62a286534c4b8ac424422f": {
-      "firstSix": "The AT N framework would enrich",
-      "locator": "p. 909",
-      "sha256": "a723fefdbfacc278bd487b6a033c6d19867ae1fea7860e8a7f08a09daf251764",
-      "source": "Hazzard 8e"
-    },
-    "question/mcq-229bda334363647ed0270231/key-note@c1abac599324471865b599be1a91b0a241a6dc23c634fc6ba0da7075ec91c76d": {
-      "firstSix": "Demonstration of efficacy on clinical parameters",
-      "locator": "PDF p. 4",
-      "sha256": "f10ce7535d312eb0ca03cff5ef2adfb64315875d5f0615c4d616433a65e017d0",
-      "source": "exam-cited/Dementia - Alzheimer IWG criteria 2024.pdf"
-    },
-    "question/mcq-229bda334363647ed0270231/opening@0e9378e78f0f275d7663e4a75286e7a5e8e96012d84cc371b32dfe17cd304ca7": {
-      "firstSix": "Demonstration of efficacy on clinical parameters",
-      "locator": "PDF p. 4",
-      "sha256": "f10ce7535d312eb0ca03cff5ef2adfb64315875d5f0615c4d616433a65e017d0",
-      "source": "exam-cited/Dementia - Alzheimer IWG criteria 2024.pdf"
-    },
-    "question/mcq-229bda334363647ed0270231/opening@b83b412d7f40ef1c36b2ddb694a1cc96fcf1439765621438888db543a738b8a8": {
-      "firstSix": "With currently available data the biomarker",
-      "locator": "PDF p. 3",
-      "sha256": "8c1c4790dd8653054fc687193eb59fc5005bbee6e5261a0ce849800731d946c0",
-      "source": "exam-cited/Dementia - Alzheimer IWG criteria 2024.pdf"
-    },
-    "question/mcq-229bda334363647ed0270231/option/0@c19a81cb8940818e99712f16e5175385e21275fd031ddf3a1c8a599fb390e4df": {
-      "firstSix": "The resulting psychological and societal consequences",
-      "locator": "PDF p. 4",
-      "sha256": "ed0ce4e7715e4de22062e151c0c6f4f4e52eb5f834997e3af062bdc5aa216938",
-      "source": "exam-cited/Dementia - Alzheimer IWG criteria 2024.pdf"
-    },
-    "question/mcq-229bda334363647ed0270231/option/1@b44d6e50ef5109ed8790b3b827086e427accb613b2e7d678f2538dc1e3919e81": {
-      "firstSix": "Future research should study cognitively normal",
-      "locator": "PDF p. 5",
-      "sha256": "7eb4bb5363e4e0105e48bfea46a74091d9cb850bba123236aa8979794b6d7364",
-      "source": "exam-cited/Dementia - Alzheimer IWG criteria 2024.pdf"
-    },
-    "question/mcq-229bda334363647ed0270231/option/2@39c88ead6f4af91c4b70590a88d5835b38dcc02e72221e86ad2a80cab5eea383": {
-      "firstSix": "Sporadic AD pathology biomarker changes genetic",
-      "locator": "PDF p. 3",
-      "sha256": "fe819c14c4fc24aa623be9df4c5ffb1eb506183dbeec622161ebf9802c02d4de",
-      "source": "exam-cited/Dementia - Alzheimer IWG criteria 2024.pdf"
-    },
-    "question/mcq-229bda334363647ed0270231/option/3@453be2777afdec9ededa42c2c10665c48095cf9edd582c2e013952f2e150b212": {
-      "firstSix": "This includes the prodromal mild cognitive",
-      "locator": "PDF p. 3",
-      "sha256": "3da967cf136bb897668cfdf7c2998aa39d72aa185f1ab87aaae2cbbff7bd444d",
-      "source": "exam-cited/Dementia - Alzheimer IWG criteria 2024.pdf"
-    },
-    "question/mcq-229bda334363647ed0270231/trap@eaa0f9aeb46eb510bd10e6985934edb3f9102811c84b3aa7d7e7a82edc110924": {
-      "firstSix": "Biomarkers cannot be primary end points",
-      "locator": "PDF p. 4",
-      "sha256": "7bf8f2be8933b70344e53551aceb461bcca0e04bc9452e6bacba5895a6c39306",
-      "source": "exam-cited/Dementia - Alzheimer IWG criteria 2024.pdf"
-    },
     "question/mcq-232e51e59fb72017078c355d/opening@b6e30ee41bc85699e7ea0cb8380c982ed9986e8dbbf0111a619f2c58a9db1f6c": {
       "firstSix": "Highly penetrant autosomal dominant genetic variations",
       "locator": "PDF p. 3",
@@ -67462,30 +66922,6 @@
       "firstSix": "With currently available data the biomarker",
       "locator": "PDF p. 3",
       "sha256": "8c1c4790dd8653054fc687193eb59fc5005bbee6e5261a0ce849800731d946c0",
-      "source": "exam-cited/Dementia - Alzheimer IWG criteria 2024.pdf"
-    },
-    "question/mcq-232e51e59fb72017078c355d/option/0@0942fab8c2bd2aee022a85f9279f1d81a350a7d492afb35f53dee6dc5aa518b8": {
-      "firstSix": "Refers to cognitively normal individuals with",
-      "locator": "PDF p. 3",
-      "sha256": "2b25a3189c18d60ce3a44046797ea3b444339bbc5311d5230b4f1e89aac776d8",
-      "source": "exam-cited/Dementia - Alzheimer IWG criteria 2024.pdf"
-    },
-    "question/mcq-232e51e59fb72017078c355d/option/0@50ec40c6db618d96489046663646e98fe3639c3af65991a253f88ddd59125a4f": {
-      "firstSix": "It further implies that brain amyloidosis",
-      "locator": "PDF p. 4",
-      "sha256": "e40316014accf7fb33e403a6ad8df54898e1345fca88fdf859be1bfa6f7153ca",
-      "source": "exam-cited/Dementia - Alzheimer IWG criteria 2024.pdf"
-    },
-    "question/mcq-232e51e59fb72017078c355d/option/1@19a68eac0a0a1efcf297f5a2771e3c629cb542ade7517bdee7aeab3a9bd0d50f": {
-      "firstSix": "This includes the prodromal mild cognitive",
-      "locator": "PDF p. 3",
-      "sha256": "3da967cf136bb897668cfdf7c2998aa39d72aa185f1ab87aaae2cbbff7bd444d",
-      "source": "exam-cited/Dementia - Alzheimer IWG criteria 2024.pdf"
-    },
-    "question/mcq-232e51e59fb72017078c355d/option/2@48fb1425bee7c256f8f407221304caf43f6a28065902509fef1ff128c65ae56c": {
-      "firstSix": "Sporadic AD pathology biomarker changes genetic",
-      "locator": "PDF p. 3",
-      "sha256": "fe819c14c4fc24aa623be9df4c5ffb1eb506183dbeec622161ebf9802c02d4de",
       "source": "exam-cited/Dementia - Alzheimer IWG criteria 2024.pdf"
     },
     "question/mcq-232e51e59fb72017078c355d/option/3@4be20c697bed4dcefdc2be4e5c1a6f8effa52610c2daca54d834af210c24cfeb": {
@@ -68190,18 +67626,6 @@
       "sha256": "588d3b6e7ad0370df50f3bec4929a594b5dc2d108eaab853d0d7dea57e2e7eac",
       "source": "exam-cited/Dementia - Alzheimer IWG criteria 2024.pdf"
     },
-    "question/mcq-432bcc8980b51ee0fb1d9e38/option/1@e191c79a7b017d796beb95ad2dff12ca7fa8aca3a18bd2e11b70d1029cae800b": {
-      "firstSix": "This includes the prodromal mild cognitive",
-      "locator": "PDF p. 3",
-      "sha256": "3da967cf136bb897668cfdf7c2998aa39d72aa185f1ab87aaae2cbbff7bd444d",
-      "source": "exam-cited/Dementia - Alzheimer IWG criteria 2024.pdf"
-    },
-    "question/mcq-432bcc8980b51ee0fb1d9e38/option/2@3b34e96453c1a960ed6b5d3d5c3efd73bfcd9aa66f472c4bfe722122ae33f1f8": {
-      "firstSix": "Biomarker investigations in cognitively normal individuals",
-      "locator": "PDF p. 5",
-      "sha256": "b0cdf7eafbd65364d118a99f27e7da92dbb970195f3d4c946b04f3512826c077",
-      "source": "exam-cited/Dementia - Alzheimer IWG criteria 2024.pdf"
-    },
     "question/mcq-432bcc8980b51ee0fb1d9e38/option/3@e7c65f6ccba1b51c538b883b4b5d87ce20b9b51dee6df5423e8c42ae6c6d27c5": {
       "firstSix": "With currently available data the biomarker",
       "locator": "PDF p. 3",
@@ -68298,24 +67722,6 @@
       "sha256": "067a02d986988f0266c9d242ed9d084ed9a1841bede6dd5e93d7dd4fc3c8f71b",
       "source": "exam-cited/Dementia - Alzheimer IWG criteria 2024.pdf"
     },
-    "question/mcq-494eb038903a01561a5e6383/option/0@0e35b8c3d4775191c6634373b493c02e21d84b465fb0fea75d77b73111ae8f43": {
-      "firstSix": "This includes the prodromal mild cognitive",
-      "locator": "PDF p. 3",
-      "sha256": "3da967cf136bb897668cfdf7c2998aa39d72aa185f1ab87aaae2cbbff7bd444d",
-      "source": "exam-cited/Dementia - Alzheimer IWG criteria 2024.pdf"
-    },
-    "question/mcq-494eb038903a01561a5e6383/option/0@d7dd5ae916b79f18f17abf73668384b52e4e81e8024bbb6e87334d400596fdfb": {
-      "firstSix": "Specific clinical phenotypes common amnestic syndrome",
-      "locator": "PDF p. 3",
-      "sha256": "b87f2be0c3f1742aa1c71e6fc66be49b4176a649c42744caecc552d4dc7fbb17",
-      "source": "exam-cited/Dementia - Alzheimer IWG criteria 2024.pdf"
-    },
-    "question/mcq-494eb038903a01561a5e6383/option/1@23cb54b67a4eeea126f8173b8b8e87ff92231415313577633feb13f5aba245b9": {
-      "firstSix": "This includes the prodromal mild cognitive",
-      "locator": "PDF p. 3",
-      "sha256": "3da967cf136bb897668cfdf7c2998aa39d72aa185f1ab87aaae2cbbff7bd444d",
-      "source": "exam-cited/Dementia - Alzheimer IWG criteria 2024.pdf"
-    },
     "question/mcq-494eb038903a01561a5e6383/option/2@56714914f33f87566fb571ec70e3b9ca2a8cd3d4965c613ad6cdbd71f7d996b5": {
       "firstSix": "The inherent logic of the new",
       "locator": "PDF p. 2",
@@ -68392,36 +67798,6 @@
       "firstSix": "B The cognitive deficits in isolation",
       "locator": "PDF p. 4",
       "sha256": "da5ce985ceebe6bf7c5f84ee76ef7fa4c28f1d4c6f2c0d8322c1f6739de25803",
-      "source": "exam-cited/Dementia - Vascular dementia VasCog-2 criteria 2025.pdf"
-    },
-    "question/mcq-4de6d9948dbcc3a296da4e47/option/0@46f450839404baadfcdd91b22ac21c925163b6b2741e81d5d9647ade635941dd": {
-      "firstSix": "B The cognitive deficits are not",
-      "locator": "PDF p. 4",
-      "sha256": "dd5fd2d4f83b2854a913668347605f97e40cd3a1b42125866b0a60e89153e4fe",
-      "source": "exam-cited/Dementia - Vascular dementia VasCog-2 criteria 2025.pdf"
-    },
-    "question/mcq-4de6d9948dbcc3a296da4e47/option/0@4e7bef88276e69580e66d2cb0b9c789682c4cd7696bb2bb00a7f659eb612b906": {
-      "firstSix": "Guidance The test performance is typically",
-      "locator": "PDF p. 4",
-      "sha256": "f9ecdc6a0b5f853c85d527a023bf0b8a70e9d6206919701e5e11790ee11c22f1",
-      "source": "exam-cited/Dementia - Vascular dementia VasCog-2 criteria 2025.pdf"
-    },
-    "question/mcq-4de6d9948dbcc3a296da4e47/option/1@de574da92d5680153b1cccd1c302360905ad6fb46848f21324ac94b4b96a0ce7": {
-      "firstSix": "Clinical criteria for VCID are met",
-      "locator": "PDF p. 6",
-      "sha256": "a476e21c1a6ee222e8edd78869591424f7410abc91945b0317bd75e532c000f0",
-      "source": "exam-cited/Dementia - Vascular dementia VasCog-2 criteria 2025.pdf"
-    },
-    "question/mcq-4de6d9948dbcc3a296da4e47/option/2@a77c88648f7559a87ea1cbc67251f58f952a6d24ab2a5f512c4f6fab065f2503": {
-      "firstSix": "B The cognitive deficits in isolation",
-      "locator": "PDF p. 4",
-      "sha256": "da5ce985ceebe6bf7c5f84ee76ef7fa4c28f1d4c6f2c0d8322c1f6739de25803",
-      "source": "exam-cited/Dementia - Vascular dementia VasCog-2 criteria 2025.pdf"
-    },
-    "question/mcq-4de6d9948dbcc3a296da4e47/option/3@d795af36630847d8991cebec72d63182aed841905dc7759ffec36cd2e083046c": {
-      "firstSix": "Does not satisfy criteria for mild",
-      "locator": "PDF p. 6",
-      "sha256": "91a5a7d86bb9f065290d5412da53b3d2fb011e7ff4cac0d47c31bdd46968e97c",
       "source": "exam-cited/Dementia - Vascular dementia VasCog-2 criteria 2025.pdf"
     },
     "question/mcq-4de6d9948dbcc3a296da4e47/trap@550eace49fbb6e171cccf48715c4726542838238b26d4dded8153f3d7caadd56": {
@@ -68754,18 +68130,6 @@
       "sha256": "1efba60c5fddea55b48432e4142216a23a0286370bd67d47fa0ff731c851612a",
       "source": "exam-cited/Dementia - Vascular dementia VasCog-2 criteria 2025.pdf"
     },
-    "question/mcq-5bfe846441430bd41da27788/option/1@efc9959a30415df6cb5cd7b8bb5a32717515f52d062a7e35a78831c6dd168290": {
-      "firstSix": "Multiple lacunes 2 outside the brainstem",
-      "locator": "PDF p. 5",
-      "sha256": "0234c4db2a5861d9dfa28db4ba60d0ad3598b36377fd26800bdf1ee4af09251d",
-      "source": "exam-cited/Dementia - Vascular dementia VasCog-2 criteria 2025.pdf"
-    },
-    "question/mcq-5bfe846441430bd41da27788/option/2@bd0ccb9fc7eef675bd9d0cec94b3feac7824ceeac3acd343d51bcf6af430c8f6": {
-      "firstSix": "Multiple lacunes 2 outside the brainstem",
-      "locator": "PDF p. 5",
-      "sha256": "0234c4db2a5861d9dfa28db4ba60d0ad3598b36377fd26800bdf1ee4af09251d",
-      "source": "exam-cited/Dementia - Vascular dementia VasCog-2 criteria 2025.pdf"
-    },
     "question/mcq-5bfe846441430bd41da27788/option/3@e4d1edde4462b8165a9ce3248c888b11b687cda2e64d711d78a4aa8ac3d0a435": {
       "firstSix": "Guidance Onset is abrupt and cognitive",
       "locator": "PDF p. 5",
@@ -68815,18 +68179,6 @@
       "source": "exam-cited/Hypertension - Time to benefit of intensive BP 2022 (corrected).xml"
     },
     "question/mcq-5c650a3255159a1babc42ccf/opening@79143872e08b505769cd15d674f13f02e41f5ac5137e4e86092f543a07a7efed": {
-      "firstSix": "The presence of an autosomal mutation",
-      "locator": "PDF p. 5",
-      "sha256": "cf85be12e8996f4e3c20a97223efe593f403b9b250fd259f68688d67ebef1761",
-      "source": "exam-cited/Dementia - Vascular dementia VasCog-2 criteria 2025.pdf"
-    },
-    "question/mcq-5c650a3255159a1babc42ccf/option/0@036d7c50126397e5747f01c0ece479031ebd9b1a1afc809625899884b1f76619": {
-      "firstSix": "The presence of biomarkers of dementia",
-      "locator": "PDF p. 5",
-      "sha256": "bace0687dea8ccb47cbd11219e8524516f12733a5decf64c817491074d2cdd7e",
-      "source": "exam-cited/Dementia - Vascular dementia VasCog-2 criteria 2025.pdf"
-    },
-    "question/mcq-5c650a3255159a1babc42ccf/option/1@61fac5012119576d077597af5e002cb17bae16f519cab317a3aa0abb6e7fa148": {
       "firstSix": "The presence of an autosomal mutation",
       "locator": "PDF p. 5",
       "sha256": "cf85be12e8996f4e3c20a97223efe593f403b9b250fd259f68688d67ebef1761",
@@ -69067,12 +68419,6 @@
       "source": "exam-cited/Dementia - Vascular dementia VasCog-2 criteria 2025.pdf"
     },
     "question/mcq-64f1451ca05f716a54ecf7ae/option/3@f99f15851dad5aab8587470d193e71747c41514af1a3e56daaba0a06bc84b58c": {
-      "firstSix": "Both clinical and genetic evidence of",
-      "locator": "PDF p. 6",
-      "sha256": "6dcfef50d5ce11f14f1118a4deac42cc3fb3fe2079e49b0a09d9920311c36236",
-      "source": "exam-cited/Dementia - Vascular dementia VasCog-2 criteria 2025.pdf"
-    },
-    "question/mcq-64f1451ca05f716a54ecf7ae/trap@c11fffbfbdbeccba62a20c0ec5ad26d832fab016c2e2e353d00895a9d862017d": {
       "firstSix": "Both clinical and genetic evidence of",
       "locator": "PDF p. 6",
       "sha256": "6dcfef50d5ce11f14f1118a4deac42cc3fb3fe2079e49b0a09d9920311c36236",
@@ -69420,24 +68766,6 @@
       "sha256": "a3e63d261eb7b7f4fabdb5c5848b471122e501f9b12f1b3beaeed7717b1e0a95",
       "source": "exam-cited/Dementia - Vascular dementia VasCog-2 criteria 2025.pdf"
     },
-    "question/mcq-74d2ba0bd4e5d0a997ad3533/option/0@7ce2fdbedfe35bb354364df58b39332e8dc6ada632d66002ef95808594de52f8": {
-      "firstSix": "This includes learning and memory a",
-      "locator": "PDF p. 6",
-      "sha256": "a3e63d261eb7b7f4fabdb5c5848b471122e501f9b12f1b3beaeed7717b1e0a95",
-      "source": "exam-cited/Dementia - Vascular dementia VasCog-2 criteria 2025.pdf"
-    },
-    "question/mcq-74d2ba0bd4e5d0a997ad3533/option/1@4568226d0ec83812d109e969e8f2ab45456c11bd7a7c2b348c01fd30cf5ee813": {
-      "firstSix": "This includes learning and memory a",
-      "locator": "PDF p. 6",
-      "sha256": "a3e63d261eb7b7f4fabdb5c5848b471122e501f9b12f1b3beaeed7717b1e0a95",
-      "source": "exam-cited/Dementia - Vascular dementia VasCog-2 criteria 2025.pdf"
-    },
-    "question/mcq-74d2ba0bd4e5d0a997ad3533/option/2@9ff78a1a9f4e044cbcd767ca3a827b374a5d96007fbf462fabedf29e87573337": {
-      "firstSix": "This includes learning and memory a",
-      "locator": "PDF p. 6",
-      "sha256": "a3e63d261eb7b7f4fabdb5c5848b471122e501f9b12f1b3beaeed7717b1e0a95",
-      "source": "exam-cited/Dementia - Vascular dementia VasCog-2 criteria 2025.pdf"
-    },
     "question/mcq-74d2ba0bd4e5d0a997ad3533/option/3@ce53f0d2a29bd7ce3af739b99cfc96f14065bcaa9af5aa9962287a0fa10259a4": {
       "firstSix": "This includes learning and memory a",
       "locator": "PDF p. 6",
@@ -69457,24 +68785,6 @@
       "source": "exam-cited/Dementia - Vascular dementia VasCog-2 criteria 2025.pdf"
     },
     "question/mcq-752de967e3f2e04e4bc03c12/opening@2f2bda5f5915aeec173073e7ab61291d078af4c9e356d5b1ec6792d04738d518": {
-      "firstSix": "Language Object naming word finding fluency",
-      "locator": "PDF p. 4",
-      "sha256": "eb65f6c530cf441deac63bc132b1067abfc629ba0eced191ae6e66f81fc23f97",
-      "source": "exam-cited/Dementia - Vascular dementia VasCog-2 criteria 2025.pdf"
-    },
-    "question/mcq-752de967e3f2e04e4bc03c12/option/0@5ab87867c0a6bd58efbaa465d15b65778bdfa8188ec49fd042942640d832f981": {
-      "firstSix": "Social cognition Recognition of emotions theory",
-      "locator": "PDF p. 4",
-      "sha256": "82dae8deec64d9c3aa171cc0418ef290162430595196a7c1ee36bff77169471d",
-      "source": "exam-cited/Dementia - Vascular dementia VasCog-2 criteria 2025.pdf"
-    },
-    "question/mcq-752de967e3f2e04e4bc03c12/option/1@83e4a265963af9a167b2614f5e3e0887ac0092e93c5ae5e717e081982daca7f8": {
-      "firstSix": "Executive function Planning decision-making working memory",
-      "locator": "PDF p. 4",
-      "sha256": "761b5ec389e273ea837abb3742fd71ac740dfc46e49de8889c270c5d742aa032",
-      "source": "exam-cited/Dementia - Vascular dementia VasCog-2 criteria 2025.pdf"
-    },
-    "question/mcq-752de967e3f2e04e4bc03c12/option/2@9110685e058abd3476e54aa8f1d4185df5a6b106155d2b3901903d0fe0f48ac7": {
       "firstSix": "Language Object naming word finding fluency",
       "locator": "PDF p. 4",
       "sha256": "eb65f6c530cf441deac63bc132b1067abfc629ba0eced191ae6e66f81fc23f97",
@@ -69888,18 +69198,6 @@
       "sha256": "932311369f8c5805974be191a93c58c7c36fc4e89569334923b0d855669d8959",
       "source": "exam-cited/Dementia - Vascular dementia VasCog-2 criteria 2025.pdf"
     },
-    "question/mcq-90067097ec7b2645a9419da4/option/2@36068712e72aeff96c8940f66bbfe717072eda6f200f31421c3c8312712fdb11": {
-      "firstSix": "Multiple strokes may be associated with",
-      "locator": "PDF p. 5",
-      "sha256": "734830dc20c71150ff39bc432aaab7c80b99f65a7c7af84668c1f90a51f20f07",
-      "source": "exam-cited/Dementia - Vascular dementia VasCog-2 criteria 2025.pdf"
-    },
-    "question/mcq-90067097ec7b2645a9419da4/option/3@43a969386edba07db3a9cac9640d311dacdbb6e5003751c493e71bea35b2e04a": {
-      "firstSix": "Guidance Onset is abrupt and cognitive",
-      "locator": "PDF p. 5",
-      "sha256": "763a3bf59893aea6cb6bcf73ac807ab6100896575ed610c28cac4ce61fbe173b",
-      "source": "exam-cited/Dementia - Vascular dementia VasCog-2 criteria 2025.pdf"
-    },
     "question/mcq-90067097ec7b2645a9419da4/trap@b2b03c065b51deba0dc6a05d2fed3e7fb9b43ae5127d29d398248dbf5ecee65a": {
       "firstSix": "Consequently the beyond 3 months guidance",
       "locator": "PDF p. 3",
@@ -70036,36 +69334,6 @@
       "firstSix": "Guidance The test performance is typically",
       "locator": "PDF p. 4",
       "sha256": "f9ecdc6a0b5f853c85d527a023bf0b8a70e9d6206919701e5e11790ee11c22f1",
-      "source": "exam-cited/Dementia - Vascular dementia VasCog-2 criteria 2025.pdf"
-    },
-    "question/mcq-9ca5cbaa265a3805e0e05017/option/0@161850aef7aa7ab37dd24b0d224e337179a1cadfffb1fad3c28be42e3e4581ef": {
-      "firstSix": "B The cognitive deficits are not",
-      "locator": "PDF p. 4",
-      "sha256": "dd5fd2d4f83b2854a913668347605f97e40cd3a1b42125866b0a60e89153e4fe",
-      "source": "exam-cited/Dementia - Vascular dementia VasCog-2 criteria 2025.pdf"
-    },
-    "question/mcq-9ca5cbaa265a3805e0e05017/option/1@edd55f00ca9d7e78f5e4a37b5b924f479d5a8e6588b0c33a12a1fec7bfa9d7d5": {
-      "firstSix": "a The equivalent clinical evaluation should",
-      "locator": "PDF p. 4",
-      "sha256": "bb8d6155be1f3d671b01befb33196e13b6481a1e115d1b81db055da009f60cec",
-      "source": "exam-cited/Dementia - Vascular dementia VasCog-2 criteria 2025.pdf"
-    },
-    "question/mcq-9ca5cbaa265a3805e0e05017/option/2@c738dea3646ef5530da5e66549b3066798aecc089e20d8cdd1adaceecd46e3b8": {
-      "firstSix": "B The cognitive deficits in isolation",
-      "locator": "PDF p. 4",
-      "sha256": "da5ce985ceebe6bf7c5f84ee76ef7fa4c28f1d4c6f2c0d8322c1f6739de25803",
-      "source": "exam-cited/Dementia - Vascular dementia VasCog-2 criteria 2025.pdf"
-    },
-    "question/mcq-9ca5cbaa265a3805e0e05017/option/3@9df74f6afc56d0c29df539df8d9ca0ed1a26ab903e15ab881e3b76076db5c31e": {
-      "firstSix": "Guidance The test performance is typically",
-      "locator": "PDF p. 4",
-      "sha256": "f9ecdc6a0b5f853c85d527a023bf0b8a70e9d6206919701e5e11790ee11c22f1",
-      "source": "exam-cited/Dementia - Vascular dementia VasCog-2 criteria 2025.pdf"
-    },
-    "question/mcq-9ca5cbaa265a3805e0e05017/trap@9e65f186b186c3b6026e36d91bafccdde092fdbaba2d1e5e2b090a5ed760033c": {
-      "firstSix": "b Appropriate norms should include where",
-      "locator": "PDF p. 4",
-      "sha256": "94c69dfd2eb0bdb602ac9b1caeba1b41288f297db48e228be769d7373490f617",
       "source": "exam-cited/Dementia - Vascular dementia VasCog-2 criteria 2025.pdf"
     },
     "question/mcq-9cf0208915c85de257609aea/opening@d80601593fd9ff40599159be716b3efa7347818bb60b14c304ec3e51672edd23": {
@@ -71160,18 +70428,6 @@
       "sha256": "a476e21c1a6ee222e8edd78869591424f7410abc91945b0317bd75e532c000f0",
       "source": "exam-cited/Dementia - Vascular dementia VasCog-2 criteria 2025.pdf"
     },
-    "question/mcq-cce424708f549f2899a22939/option/2@e906f3e6221d920156129297dc90d46e3a236333e88df4f10029d243ae735b73": {
-      "firstSix": "Multiple or Mixed Causation Multifactorial or",
-      "locator": "PDF p. 6",
-      "sha256": "4105d18e8dd8058aecfc69e4884c2476e831a04cd62ab732e58510923a318e06",
-      "source": "exam-cited/Dementia - Vascular dementia VasCog-2 criteria 2025.pdf"
-    },
-    "question/mcq-cce424708f549f2899a22939/option/3@1c85e36e3d5adb429a38d4f71cb6738551233cc61b85c2d8c4146c6438089849": {
-      "firstSix": "Multiple or Mixed Causation Multifactorial or",
-      "locator": "PDF p. 6",
-      "sha256": "4105d18e8dd8058aecfc69e4884c2476e831a04cd62ab732e58510923a318e06",
-      "source": "exam-cited/Dementia - Vascular dementia VasCog-2 criteria 2025.pdf"
-    },
     "question/mcq-cce424708f549f2899a22939/trap@3a9791eec085804b153b23711a807456e7b885c069ee289fd680d7a766c0c8af": {
       "firstSix": "Previous subtyping of VCID such as",
       "locator": "PDF p. 7",
@@ -71250,24 +70506,6 @@
       "sha256": "2192b2d3baf90c01b24b0b4d4ce44ef8fa7cf08fad0117fd1d621ffd24b728c3",
       "source": "exam-cited/Dementia - Alzheimer IWG criteria 2024.pdf"
     },
-    "question/mcq-d8f17719b6f86881747faa74/option/1@be5581a74e21db3e792f91b6fb720c939c8947a0d920a2eb1c9dea2588bdfb17": {
-      "firstSix": "Last the potential for diagnostic error",
-      "locator": "PDF p. 4",
-      "sha256": "8077ba271018257ec984edb665c661e8231cf7294774d58fa3a3ae6b982a91ac",
-      "source": "exam-cited/Dementia - Alzheimer IWG criteria 2024.pdf"
-    },
-    "question/mcq-d8f17719b6f86881747faa74/option/2@5cead2fa9bd31f1a3f889484e8c44437fe8f9ba1d48c2f054a2fcab24779545e": {
-      "firstSix": "Differentiating Diagnostic Approaches to Alzheimer Disease",
-      "locator": "PDF p. 4",
-      "sha256": "6768fbcdbf0fad6aad0fcf7cb722b080153d37ca8022f433202a9ef7568c434e",
-      "source": "exam-cited/Dementia - Alzheimer IWG criteria 2024.pdf"
-    },
-    "question/mcq-d8f17719b6f86881747faa74/option/2@d0ac2b7555086c37a0efed57cb1df126c57cc93ba4659d88792f22a587b3fa37": {
-      "firstSix": "With currently available data the biomarker",
-      "locator": "PDF p. 3",
-      "sha256": "8c1c4790dd8653054fc687193eb59fc5005bbee6e5261a0ce849800731d946c0",
-      "source": "exam-cited/Dementia - Alzheimer IWG criteria 2024.pdf"
-    },
     "question/mcq-d8f17719b6f86881747faa74/option/3@83e5718bb8087ac1c5d91db42c60bf77c3a5520e60400f0a3e3fc409b80c4393": {
       "firstSix": "Sporadic AD pathology biomarker changes genetic",
       "locator": "PDF p. 3",
@@ -71321,42 +70559,6 @@
       "locator": "PDF p. 5",
       "sha256": "dab79b75dca6258fe7e16457f8c23c51e1e852eaa2c0936ae63f48c149cfadda",
       "source": "exam-cited/Hip fracture - Management NEJM 2017.pdf"
-    },
-    "question/mcq-dc2493ff6fb55cbf9a4036c6/opening@e183977a117e37779ae67cdd3c6ecf6b86df7071d24852b0593bcd56bb27a113": {
-      "firstSix": "Indeed the lifetime risk of AD",
-      "locator": "PDF p. 3",
-      "sha256": "b4e47ad3079b020f8706e0e50a6e43988da5f9f1acf05cd86df994e979f939dc",
-      "source": "exam-cited/Dementia - Alzheimer IWG criteria 2024.pdf"
-    },
-    "question/mcq-dc2493ff6fb55cbf9a4036c6/option/0@85120ce7b195cc56e42861243018f3a53a8987aa236925564623639b805e9935": {
-      "firstSix": "Indeed the lifetime risk of AD",
-      "locator": "PDF p. 3",
-      "sha256": "b4e47ad3079b020f8706e0e50a6e43988da5f9f1acf05cd86df994e979f939dc",
-      "source": "exam-cited/Dementia - Alzheimer IWG criteria 2024.pdf"
-    },
-    "question/mcq-dc2493ff6fb55cbf9a4036c6/option/1@c7b2257ef162a953c785accd3050ca15b9cab775ee78a62e8b794f6f1d0a7fd3": {
-      "firstSix": "Indeed the lifetime risk of AD",
-      "locator": "PDF p. 3",
-      "sha256": "b4e47ad3079b020f8706e0e50a6e43988da5f9f1acf05cd86df994e979f939dc",
-      "source": "exam-cited/Dementia - Alzheimer IWG criteria 2024.pdf"
-    },
-    "question/mcq-dc2493ff6fb55cbf9a4036c6/option/2@040834ca9f24a026af419a344c1dc634eab3e21e07565ff48f3e6201a887e75f": {
-      "firstSix": "Indeed the lifetime risk of AD",
-      "locator": "PDF p. 3",
-      "sha256": "b4e47ad3079b020f8706e0e50a6e43988da5f9f1acf05cd86df994e979f939dc",
-      "source": "exam-cited/Dementia - Alzheimer IWG criteria 2024.pdf"
-    },
-    "question/mcq-dc2493ff6fb55cbf9a4036c6/option/3@fef249ce42280b0d8ae1ae8c4a3239b84036db7fee03c49c597de25005a68e75": {
-      "firstSix": "Indeed the lifetime risk of AD",
-      "locator": "PDF p. 3",
-      "sha256": "b4e47ad3079b020f8706e0e50a6e43988da5f9f1acf05cd86df994e979f939dc",
-      "source": "exam-cited/Dementia - Alzheimer IWG criteria 2024.pdf"
-    },
-    "question/mcq-dc2493ff6fb55cbf9a4036c6/trap@22be18f6a642eb41ff2cce8ef68d55d6d20c30aec721a0dccd1fcb93eed9e94a": {
-      "firstSix": "Indeed the lifetime risk of AD",
-      "locator": "PDF p. 3",
-      "sha256": "b4e47ad3079b020f8706e0e50a6e43988da5f9f1acf05cd86df994e979f939dc",
-      "source": "exam-cited/Dementia - Alzheimer IWG criteria 2024.pdf"
     },
     "question/mcq-de98b5852454cfa92dc30d29/key-note@b27d281aabee25e925248d00049f7f78696ef9f1bdc9584d687d6625144200a4": {
       "firstSix": "TABLE 59-6 CSF BIOMARKERS OF ALZHEIMER",
@@ -71668,18 +70870,6 @@
       "firstSix": "It further implies that brain amyloidosis",
       "locator": "PDF p. 4",
       "sha256": "e40316014accf7fb33e403a6ad8df54898e1345fca88fdf859be1bfa6f7153ca",
-      "source": "exam-cited/Dementia - Alzheimer IWG criteria 2024.pdf"
-    },
-    "question/mcq-e3372496d06da5ca31254755/option/2@fcd55d91623d355551203ab0168ca5e5f1cd51873cf2b5ac7843e367b7a4fe2e": {
-      "firstSix": "With currently available data the biomarker",
-      "locator": "PDF p. 3",
-      "sha256": "8c1c4790dd8653054fc687193eb59fc5005bbee6e5261a0ce849800731d946c0",
-      "source": "exam-cited/Dementia - Alzheimer IWG criteria 2024.pdf"
-    },
-    "question/mcq-e3372496d06da5ca31254755/option/3@e0a5498992aefdebc8001090f97e76955727de40a6314cd4f59c9599996e8637": {
-      "firstSix": "Sporadic AD pathology biomarker changes genetic",
-      "locator": "PDF p. 3",
-      "sha256": "fe819c14c4fc24aa623be9df4c5ffb1eb506183dbeec622161ebf9802c02d4de",
       "source": "exam-cited/Dementia - Alzheimer IWG criteria 2024.pdf"
     },
     "question/mcq-e3372496d06da5ca31254755/trap@3db99048bbd0c5a4a013c0593bb6b9e1cc01cbdca79dfcd753b597c73a2ec779": {
@@ -72023,42 +71213,6 @@
       "locator": "PDF p. 1",
       "sha256": "5781de6091cabf50c8de7cf3d13bc4f2a542f7024e2a387b4c86dfbc01591517",
       "source": "exam-cited/Medications - Choosing Wisely AGS 2014.pdf"
-    },
-    "question/mcq-f40b5e9cc34157632e3a7428/opening@463fa702e900c36ebf61c271694bd325b47bdfc94a4e8af8636489c42d6f0dbe": {
-      "firstSix": "Indeed the lifetime risk of AD",
-      "locator": "PDF p. 3",
-      "sha256": "b4e47ad3079b020f8706e0e50a6e43988da5f9f1acf05cd86df994e979f939dc",
-      "source": "exam-cited/Dementia - Alzheimer IWG criteria 2024.pdf"
-    },
-    "question/mcq-f40b5e9cc34157632e3a7428/option/0@ec0a41352ec739fd5c0bd680936372e9397981a92dd89e3bbf2974df1c63a288": {
-      "firstSix": "Indeed the lifetime risk of AD",
-      "locator": "PDF p. 3",
-      "sha256": "b4e47ad3079b020f8706e0e50a6e43988da5f9f1acf05cd86df994e979f939dc",
-      "source": "exam-cited/Dementia - Alzheimer IWG criteria 2024.pdf"
-    },
-    "question/mcq-f40b5e9cc34157632e3a7428/option/1@3656aa327c95d0c1c164268a4f750f2ba0285f2096a5fb54e89ef3cb02191051": {
-      "firstSix": "Indeed the lifetime risk of AD",
-      "locator": "PDF p. 3",
-      "sha256": "b4e47ad3079b020f8706e0e50a6e43988da5f9f1acf05cd86df994e979f939dc",
-      "source": "exam-cited/Dementia - Alzheimer IWG criteria 2024.pdf"
-    },
-    "question/mcq-f40b5e9cc34157632e3a7428/option/2@9f70c66d06ac06326f598e7bac047f2a243648bdb76a3d3fa8eca870e213b4e7": {
-      "firstSix": "Indeed the lifetime risk of AD",
-      "locator": "PDF p. 3",
-      "sha256": "b4e47ad3079b020f8706e0e50a6e43988da5f9f1acf05cd86df994e979f939dc",
-      "source": "exam-cited/Dementia - Alzheimer IWG criteria 2024.pdf"
-    },
-    "question/mcq-f40b5e9cc34157632e3a7428/option/3@f99bb5a59d468066fc74417019e3c7dca5922d3b8870a4bc0227132258cff7f1": {
-      "firstSix": "Indeed the lifetime risk of AD",
-      "locator": "PDF p. 3",
-      "sha256": "b4e47ad3079b020f8706e0e50a6e43988da5f9f1acf05cd86df994e979f939dc",
-      "source": "exam-cited/Dementia - Alzheimer IWG criteria 2024.pdf"
-    },
-    "question/mcq-f40b5e9cc34157632e3a7428/trap@7d65ae288fa4c6763b9ad9cee070e8e525c1e5b78b45f1054e9778e9fd96e9b9": {
-      "firstSix": "Indeed the lifetime risk of AD",
-      "locator": "PDF p. 3",
-      "sha256": "b4e47ad3079b020f8706e0e50a6e43988da5f9f1acf05cd86df994e979f939dc",
-      "source": "exam-cited/Dementia - Alzheimer IWG criteria 2024.pdf"
     },
     "question/mcq-f4e4911bec5767706d5b8a2f/opening@e0b294e341f73739ad2e9289ad2e9a2a8f5d4990531507b663d03d390b87ac80": {
       "firstSix": "Trail Making Test B 25 Time",
@@ -79458,6 +78612,24 @@
       "firstSix": "Cognitive rehabilitation Identifying functional goals that",
       "sha256": "10ed0d6c0dbd31a0bab2dfa695bae92c8bc8398fe6e924c2be07daacf169ab54"
     },
+    "question/mcq-0376e747a6acc4e87fb7d8ea/option/0@bf06189b6635f5477d6c8a0fb459228dbf7e4141e6c34dd44e732ff8426f487f": {
+      "source": "exam-cited/Dementia - Vascular dementia VasCog-2 criteria 2025.pdf",
+      "locator": "PDF p. 6",
+      "firstSix": "VCID with contribution from depression Associated",
+      "sha256": "8ebb74aaf95e472badf5d211e5659771e24810c3b1774bda610ec4dba96a3268"
+    },
+    "question/mcq-0376e747a6acc4e87fb7d8ea/option/1@b9f4658d8dbb1ba29b0fdbc7f63ef804e56cb3f285ae9f3753cd9b80b79e422e": {
+      "source": "exam-cited/Dementia - Vascular dementia VasCog-2 criteria 2025.pdf",
+      "locator": "PDF p. 4",
+      "firstSix": "B The cognitive deficits in isolation",
+      "sha256": "da5ce985ceebe6bf7c5f84ee76ef7fa4c28f1d4c6f2c0d8322c1f6739de25803"
+    },
+    "question/mcq-0376e747a6acc4e87fb7d8ea/option/2@ec46eab4c5b9a942b37f497fc1999e272aa34ef463c191bbe7094a280a270bda": {
+      "source": "exam-cited/Dementia - Vascular dementia VasCog-2 criteria 2025.pdf",
+      "locator": "PDF p. 4",
+      "firstSix": "In the exclusion criteria major depression",
+      "sha256": "c5cfbd15cd8ed0f91e36a7105bbc90d2255aa28736d29f49ba9c6c7ac8a0bad8"
+    },
     "question/mcq-03a616b77bce4eefed0cfdba/opening@d552b91fa8b999a2160132c55c5c52ee108d774ba400d0b8a8079bc1ad1ccf34": {
       "source": "guidelines/NICE-NG97-2018-dementia-assessment-management-support.pdf",
       "locator": "PDF p. 37",
@@ -79547,6 +78719,60 @@
       "locator": "section: RECOMMENDATIONS",
       "firstSix": "The key recommendations in this Clinical",
       "sha256": "8554d3e3a57f09c634f5495dabe88aca76804c2187b48855c1d9b000bb0e98a6"
+    },
+    "question/mcq-05ab1b928c4a878b4b1e41f6/key-note@8ac765024e7be988d4e2d9ac7725dcdc3086c2c2cd09212717f050a1bcde4c37": {
+      "source": "guidelines/PubMed-40820608-Badr-2025-AASM-central-sleep-apnea-treatment-guideline-abstract.txt",
+      "locator": "section: RECOMMENDATIONS",
+      "firstSix": "Treatment with adaptive servo-ventilation in patients",
+      "sha256": "7a7b0029c19ce665c552f834d6f9f1bbd87b3089839be86139a22ee7b1fb5a0d"
+    },
+    "question/mcq-05ab1b928c4a878b4b1e41f6/key-note@8bc61cb7ff5b887fca9eb4acc0fdcc765db0546388b547f9885316c21946ea76": {
+      "source": "Hazzard 8e",
+      "locator": "p. 649",
+      "firstSix": "Therefore ASV is generally not recommended",
+      "sha256": "d2c874e59ec9d6f603db7c5a839df6f3f9836cff8177bc0347e0c10591484426"
+    },
+    "question/mcq-05ab1b928c4a878b4b1e41f6/opening@096016c16cabb55fcd714a2af5c6629cc217c5078ba6d197ef7bd5fbb09e4381": {
+      "source": "guidelines/PubMed-40820608-Badr-2025-AASM-central-sleep-apnea-treatment-guideline-abstract.txt",
+      "locator": "section: RECOMMENDATIONS",
+      "firstSix": "Treatment with adaptive servo-ventilation in patients",
+      "sha256": "7a7b0029c19ce665c552f834d6f9f1bbd87b3089839be86139a22ee7b1fb5a0d"
+    },
+    "question/mcq-05ab1b928c4a878b4b1e41f6/opening@54013e70af54f304bf7413d9be722117daeb22ca016bbbc159cb31ed33ace5ac": {
+      "source": "Hazzard 8e",
+      "locator": "p. 644",
+      "firstSix": "On the other hand if there",
+      "sha256": "faa8d7baad120d47f172e20eda6023367e531021c696c04bb8abf69a37ba0b56"
+    },
+    "question/mcq-05ab1b928c4a878b4b1e41f6/option/0@cfb4815eaed4a6532e2a0f25933ab8819a0b7c8e4cfeeddf6f405175f24e67de": {
+      "source": "Hazzard 8e",
+      "locator": "p. 649",
+      "firstSix": "There is evidence that patients who",
+      "sha256": "90c4cc17a55933e6de9c0f1a98f39ee0048048f26e0c16ad3c59e1bfa7c21f46"
+    },
+    "question/mcq-05ab1b928c4a878b4b1e41f6/option/1@a1f0d8d8a17613e603b71ee48cb6aeb403c7a6bf972622c3df67a8732f2f9643": {
+      "source": "guidelines/PubMed-40820608-Badr-2025-AASM-central-sleep-apnea-treatment-guideline-abstract.txt",
+      "locator": "section: RECOMMENDATIONS",
+      "firstSix": "Treatment with adaptive servo-ventilation in patients",
+      "sha256": "7a7b0029c19ce665c552f834d6f9f1bbd87b3089839be86139a22ee7b1fb5a0d"
+    },
+    "question/mcq-05ab1b928c4a878b4b1e41f6/option/2@45a8399738b506e4b466c7507a95a7e976f6fd7417cefac0d7a4452913717540": {
+      "source": "guidelines/PubMed-40820608-Badr-2025-AASM-central-sleep-apnea-treatment-guideline-abstract.txt",
+      "locator": "section: RECOMMENDATIONS",
+      "firstSix": "The AASM suggests against the use",
+      "sha256": "08c88bc69768af188b2519475417a402d8c1b2dda00ff0232fcd4f98c87c519f"
+    },
+    "question/mcq-05ab1b928c4a878b4b1e41f6/option/3@4e0f71750b232b1160c2a2fddef6793f676a2a0329a445ba1589099c5370c368": {
+      "source": "Hazzard 8e",
+      "locator": "p. 649",
+      "firstSix": "Dental devices that move the jaw",
+      "sha256": "c3e305d076be896ca22ff16c96cf1049e643ff4414eb073e7280daf06f4ef371"
+    },
+    "question/mcq-05ab1b928c4a878b4b1e41f6/trap@ca4815609a226ff9d02bbcfb4903d7b65534869c2cc609187e7b57c3344ba26a": {
+      "source": "guidelines/PubMed-40820608-Badr-2025-AASM-central-sleep-apnea-treatment-guideline-abstract.txt",
+      "locator": "section: RECOMMENDATIONS",
+      "firstSix": "The AASM suggests against the use",
+      "sha256": "08c88bc69768af188b2519475417a402d8c1b2dda00ff0232fcd4f98c87c519f"
     },
     "question/mcq-06f30c939a733cf53bdaa2b1/opening@23f53ef4d0c69e2ed8acf13f79d07c828d17ebdae1b42e2dc3f8edf596c2926e": {
       "source": "Hazzard 8e",
@@ -80004,6 +79230,60 @@
       "firstSix": "Available at https www.alz.org/media/Documents/npiq questionnaire.pdf NPI",
       "sha256": "f8befc4458dcaf16bb62fbfb603b373664a8c665c03895f15b56dcd9e3045b38"
     },
+    "question/mcq-1274723adbeb0ca0c00911ee/opening@87827db6af034f33dcc6f22a5c4c15330b43b233875b5acde8aefa78c5ae7a8c": {
+      "source": "guidelines/PMC5496518-McKeith-2017-DLB-fourth-consensus-fulltext.xml",
+      "locator": "section: Indicative biomarkers.",
+      "firstSix": "Normal DAT uptake may be reported",
+      "sha256": "5726d16d03411f221b2dbf55ccde17b82e3e0f150fff200a3ede41989921a87a"
+    },
+    "question/mcq-1274723adbeb0ca0c00911ee/opening@e26b0a9195db1b4457b8ea2207c70f6641f1a7a0d5f11d005bb54694d2fcc701": {
+      "source": "Hazzard 8e",
+      "locator": "p. 871",
+      "firstSix": "Dementia with Lewy bodies Current consensus",
+      "sha256": "eb16a25250ce0e2cca699b2d0bb4c2e9802ea402322aaee99f65741ca4da6191"
+    },
+    "question/mcq-1274723adbeb0ca0c00911ee/option/0@e2c1f9d56e5bc6becf65149038bc68e7286c86df519e7131c9117f5a525c26f1": {
+      "source": "Hazzard 8e",
+      "locator": "p. 871",
+      "firstSix": "Dementia with Lewy bodies Current consensus",
+      "sha256": "eb16a25250ce0e2cca699b2d0bb4c2e9802ea402322aaee99f65741ca4da6191"
+    },
+    "question/mcq-1274723adbeb0ca0c00911ee/option/1@c2371795b9303a4f891e53ad95733c3e0aac84b4b3cb7a8309cd3e49e4cc42c9": {
+      "source": "guidelines/PMC5496518-McKeith-2017-DLB-fourth-consensus-fulltext.xml",
+      "locator": "section: Indicative biomarkers.",
+      "firstSix": "Normal DAT uptake may be reported",
+      "sha256": "5726d16d03411f221b2dbf55ccde17b82e3e0f150fff200a3ede41989921a87a"
+    },
+    "question/mcq-1274723adbeb0ca0c00911ee/option/2@2ba6e5c31d8ef5c19adcc430a22bbbaf21d68a33167f0643411fcc4019c223e5": {
+      "source": "Hazzard 8e",
+      "locator": "p. 871",
+      "firstSix": "Dementia with Lewy bodies Current consensus",
+      "sha256": "eb16a25250ce0e2cca699b2d0bb4c2e9802ea402322aaee99f65741ca4da6191"
+    },
+    "question/mcq-1274723adbeb0ca0c00911ee/option/2@d059a14cd97e8fc663bd42f9d4c008ac63f98655bf07c0795a70763de5073b03": {
+      "source": "Hazzard 8e",
+      "locator": "p. 871",
+      "firstSix": "In DLB patients have more difficulty",
+      "sha256": "3b80c6e3bc83823a30449f4d8cc26ae7753372d10208ca494cbc19c503c9faa0"
+    },
+    "question/mcq-1274723adbeb0ca0c00911ee/option/3@4144d11aa0355069c4c553013e607da01b3710dd1d9d3cd109c9f739f0494a3a": {
+      "source": "Hazzard 8e",
+      "locator": "p. 871",
+      "firstSix": "The presence of visual hallucinations in",
+      "sha256": "91c3d1b6904aa0c7baa098f4b665c5c4ee5f1faa535a2c93b257b0a204a6a972"
+    },
+    "question/mcq-1274723adbeb0ca0c00911ee/option/3@43d4dff0eceeed970fe7196e6e7bd60814d702274eed947b80e63399e0056aa3": {
+      "source": "Hazzard 8e",
+      "locator": "p. 868",
+      "firstSix": "More severe psychotic symptoms such as",
+      "sha256": "f9ef96710929d033e3ecf53280eff913b4923f31294728de73143f77d4eebed1"
+    },
+    "question/mcq-1274723adbeb0ca0c00911ee/trap@e9eb40c0a63a95ca64012a3dc4a1dd106e2183fc8b1760de3e5c5e9866fa5c16": {
+      "source": "guidelines/PMC5496518-McKeith-2017-DLB-fourth-consensus-fulltext.xml",
+      "locator": "section: Indicative biomarkers.",
+      "firstSix": "Normal DAT uptake may be reported",
+      "sha256": "5726d16d03411f221b2dbf55ccde17b82e3e0f150fff200a3ede41989921a87a"
+    },
     "question/mcq-128e49cd60a18dd603a134ce/opening@7a0df816b743aa8898e847f7b41cf748b6a70364132162d7a8aee20e78ef37fa": {
       "source": "guidelines/PMC10069183-Alamowitch-2023-ESO-tenecteplase-AIS-guideline-fulltext.html",
       "locator": "section: Abstract",
@@ -80045,6 +79325,54 @@
       "locator": "p. 3441",
       "firstSix": "The plasminogen activator tenecteplase 0.25 mg/kg",
       "sha256": "95d86cde8811ec6d87e3b641994df99e8aebf2ed8bd970582ea6401faf9491e9"
+    },
+    "question/mcq-1366c27da2065fdc22719654/opening@84f03b6c07b9c33f507fd0a20e344ffb697167a2e06d68e41f6cbf247c955bb2": {
+      "source": "Hazzard 8e",
+      "locator": "p. 874",
+      "firstSix": "Patients also present with postural instability",
+      "sha256": "0fee61af79205d1a0b1fe662b6dd9bff4ddd5ac26a17a1f4fe026f6c9ff999ec"
+    },
+    "question/mcq-1366c27da2065fdc22719654/opening@e38c01e2521c54759af0d528af479474eae1036500231f2aa3e383b7913f88e1": {
+      "source": "Hazzard 8e",
+      "locator": "p. 874",
+      "firstSix": "A core feature of the disorder",
+      "sha256": "52c1eb1cd46e0955b7331528408049b8a47dc5ede36ae65156a275b697315a63"
+    },
+    "question/mcq-1366c27da2065fdc22719654/option/0@30f581728c8d67731d951c4e34b9125fc0f7f85a6437bae1f58c164085ee22e1": {
+      "source": "Hazzard 8e",
+      "locator": "p. 871",
+      "firstSix": "Dementia with Lewy bodies Current consensus",
+      "sha256": "eb16a25250ce0e2cca699b2d0bb4c2e9802ea402322aaee99f65741ca4da6191"
+    },
+    "question/mcq-1366c27da2065fdc22719654/option/1@5171f1882704c315bb766003930b1e9dff05e669e0d8f16547c5f9a4d8a0df18": {
+      "source": "Hazzard 8e",
+      "locator": "p. 874",
+      "firstSix": "A core feature of the disorder",
+      "sha256": "52c1eb1cd46e0955b7331528408049b8a47dc5ede36ae65156a275b697315a63"
+    },
+    "question/mcq-1366c27da2065fdc22719654/option/2@3ca35223f359b5bfa424cc764d3eb93979dc9c076f37de4c07291e127beaba42": {
+      "source": "Hazzard 8e",
+      "locator": "p. 874",
+      "firstSix": "The FTD-MND syndrome is typically characterized",
+      "sha256": "38428a5034e8b2372dec625f49b18def7abdb671a36fc8a66b80714e3b53f340"
+    },
+    "question/mcq-1366c27da2065fdc22719654/option/3@839e21263002fc3673dabddf15419d882ce48f3ceaebfd5a022694c0babf86e1": {
+      "source": "Hazzard 8e",
+      "locator": "p. 874",
+      "firstSix": "CBS is characterized by progressive asymmetric",
+      "sha256": "b842f19958b9fd084cb5ce6ef58d81a954ff0cf4c1921b379d590908bebe8c0b"
+    },
+    "question/mcq-1366c27da2065fdc22719654/option/3@d87d866ed5e14ee869a2dbe7d900d08625bc97439a0787a59fe140d999e7a865": {
+      "source": "Hazzard 8e",
+      "locator": "p. 874",
+      "firstSix": "Unilateral apraxia most commonly ideomotor is",
+      "sha256": "4326463d1304146eaef369524c19118f0d9ed295fe01fa23a8b2a451866fcbd6"
+    },
+    "question/mcq-1366c27da2065fdc22719654/trap@9ae0d24da72985bb41e9f5695796bdef29bab25997608a1c2d45f1b8132cf252": {
+      "source": "Hazzard 8e",
+      "locator": "p. 874",
+      "firstSix": "CBS is characterized by progressive asymmetric",
+      "sha256": "b842f19958b9fd084cb5ce6ef58d81a954ff0cf4c1921b379d590908bebe8c0b"
     },
     "question/mcq-15ea94d16929e03b4b264647/opening@1eacc803d56fd0bf1c936d0272e77a187a5012f6d5280740c3ab40d1f9ba7efe": {
       "source": "guidelines/PMC8802736-CCCDTD5-deprescribing-2022-fulltext.xml",
@@ -80730,6 +80058,48 @@
       "firstSix": "Providing 30 to 35 kcal/kg of",
       "sha256": "950116a40dd8a7228e559f0509cece04030615de3edb46f1736ec3897251b74a"
     },
+    "question/mcq-229bda334363647ed0270231/opening@2e5cb6b0885f498b9ccd4f17976885c6f1e19157896d9f844599c49b048cf4fd": {
+      "source": "exam-cited/Dementia - Alzheimer IWG criteria 2024.pdf",
+      "locator": "PDF p. 3",
+      "firstSix": "This includes the prodromal mild cognitive",
+      "sha256": "3da967cf136bb897668cfdf7c2998aa39d72aa185f1ab87aaae2cbbff7bd444d"
+    },
+    "question/mcq-229bda334363647ed0270231/opening@c37a914940ab004f96aa93be1c60c3464a9c73fc2e7ce9c2849e9f1da9aaf089": {
+      "source": "exam-cited/Dementia - Alzheimer IWG criteria 2024.pdf",
+      "locator": "PDF p. 3",
+      "firstSix": "With currently available data the biomarker",
+      "sha256": "8c1c4790dd8653054fc687193eb59fc5005bbee6e5261a0ce849800731d946c0"
+    },
+    "question/mcq-229bda334363647ed0270231/option/0@8d79a54ad8643b9340f1c0b9d8fd44aa09d336e7d4c3f71202414a8af86c8b4d": {
+      "source": "exam-cited/Dementia - Alzheimer IWG criteria 2024.pdf",
+      "locator": "PDF p. 3",
+      "firstSix": "Sporadic AD pathology biomarker changes genetic",
+      "sha256": "fe819c14c4fc24aa623be9df4c5ffb1eb506183dbeec622161ebf9802c02d4de"
+    },
+    "question/mcq-229bda334363647ed0270231/option/1@d5c71556bf03bae087bb3ea2cca4396e6d3d371d7b71671e677f6275866c40a1": {
+      "source": "exam-cited/Dementia - Alzheimer IWG criteria 2024.pdf",
+      "locator": "PDF p. 3",
+      "firstSix": "With currently available data the biomarker",
+      "sha256": "8c1c4790dd8653054fc687193eb59fc5005bbee6e5261a0ce849800731d946c0"
+    },
+    "question/mcq-229bda334363647ed0270231/option/2@8ec1ff112feabe3b222d332aa4ed819415b7c771c7fe6403d798f1ea8b20840a": {
+      "source": "exam-cited/Dementia - Alzheimer IWG criteria 2024.pdf",
+      "locator": "PDF p. 3",
+      "firstSix": "This includes the prodromal mild cognitive",
+      "sha256": "3da967cf136bb897668cfdf7c2998aa39d72aa185f1ab87aaae2cbbff7bd444d"
+    },
+    "question/mcq-229bda334363647ed0270231/option/3@b5950184b774efb413c52415def5e5338745a4b24ef395bd6a050ed1c80c83e6": {
+      "source": "exam-cited/Dementia - Alzheimer IWG criteria 2024.pdf",
+      "locator": "PDF p. 3",
+      "firstSix": "With currently available data the biomarker",
+      "sha256": "8c1c4790dd8653054fc687193eb59fc5005bbee6e5261a0ce849800731d946c0"
+    },
+    "question/mcq-229bda334363647ed0270231/trap@13c6e30c4f672574bc25fea29f2816b58d3f9d2b8599d4e2ab3f50cb4691a41b": {
+      "source": "exam-cited/Dementia - Alzheimer IWG criteria 2024.pdf",
+      "locator": "PDF p. 3",
+      "firstSix": "Sporadic AD pathology biomarker changes genetic",
+      "sha256": "fe819c14c4fc24aa623be9df4c5ffb1eb506183dbeec622161ebf9802c02d4de"
+    },
     "question/mcq-231153cff5b5f6797587385c/opening@bb77e3418a8baf7f2b7abb4da23e36fe92b972abfa1cfdcd4c06ba48aeb1ccff": {
       "source": "guidelines/PMC3312027-Albert-2011-NIA-AA-MCI-due-to-AD-criteria-fulltext.xml",
       "locator": "section: 2.2. Cognitive characteristics of MCI",
@@ -80771,6 +80141,30 @@
       "locator": "section: 2.2. Cognitive characteristics of MCI",
       "firstSix": "These include executive functions e.g set-shifting",
       "sha256": "703d1460c7334492c356ef8c7e0b5b590597eb3d3272c9973929ea22d42d8001"
+    },
+    "question/mcq-232e51e59fb72017078c355d/option/0@19a68eac0a0a1efcf297f5a2771e3c629cb542ade7517bdee7aeab3a9bd0d50f": {
+      "source": "exam-cited/Dementia - Alzheimer IWG criteria 2024.pdf",
+      "locator": "PDF p. 3",
+      "firstSix": "This includes the prodromal mild cognitive",
+      "sha256": "3da967cf136bb897668cfdf7c2998aa39d72aa185f1ab87aaae2cbbff7bd444d"
+    },
+    "question/mcq-232e51e59fb72017078c355d/option/1@48fb1425bee7c256f8f407221304caf43f6a28065902509fef1ff128c65ae56c": {
+      "source": "exam-cited/Dementia - Alzheimer IWG criteria 2024.pdf",
+      "locator": "PDF p. 3",
+      "firstSix": "Sporadic AD pathology biomarker changes genetic",
+      "sha256": "fe819c14c4fc24aa623be9df4c5ffb1eb506183dbeec622161ebf9802c02d4de"
+    },
+    "question/mcq-232e51e59fb72017078c355d/option/2@0942fab8c2bd2aee022a85f9279f1d81a350a7d492afb35f53dee6dc5aa518b8": {
+      "source": "exam-cited/Dementia - Alzheimer IWG criteria 2024.pdf",
+      "locator": "PDF p. 3",
+      "firstSix": "Refers to cognitively normal individuals with",
+      "sha256": "2b25a3189c18d60ce3a44046797ea3b444339bbc5311d5230b4f1e89aac776d8"
+    },
+    "question/mcq-232e51e59fb72017078c355d/option/2@50ec40c6db618d96489046663646e98fe3639c3af65991a253f88ddd59125a4f": {
+      "source": "exam-cited/Dementia - Alzheimer IWG criteria 2024.pdf",
+      "locator": "PDF p. 4",
+      "firstSix": "It further implies that brain amyloidosis",
+      "sha256": "e40316014accf7fb33e403a6ad8df54898e1345fca88fdf859be1bfa6f7153ca"
     },
     "question/mcq-238976b0d84f94072a9bf892/opening@05a93c01c6e26cfa55c75998bab9213362a06374493fcf7b749d8f49ff7726a1": {
       "source": "Hazzard 8e",
@@ -81804,6 +81198,18 @@
       "firstSix": "Clinicians should routinely inquire about a",
       "sha256": "67922e71b6dbb690e810f8dd29c17a116a32781d1c41504d46b2c3765ae458f1"
     },
+    "question/mcq-432bcc8980b51ee0fb1d9e38/option/1@3b34e96453c1a960ed6b5d3d5c3efd73bfcd9aa66f472c4bfe722122ae33f1f8": {
+      "source": "exam-cited/Dementia - Alzheimer IWG criteria 2024.pdf",
+      "locator": "PDF p. 5",
+      "firstSix": "Biomarker investigations in cognitively normal individuals",
+      "sha256": "b0cdf7eafbd65364d118a99f27e7da92dbb970195f3d4c946b04f3512826c077"
+    },
+    "question/mcq-432bcc8980b51ee0fb1d9e38/option/2@e191c79a7b017d796beb95ad2dff12ca7fa8aca3a18bd2e11b70d1029cae800b": {
+      "source": "exam-cited/Dementia - Alzheimer IWG criteria 2024.pdf",
+      "locator": "PDF p. 3",
+      "firstSix": "This includes the prodromal mild cognitive",
+      "sha256": "3da967cf136bb897668cfdf7c2998aa39d72aa185f1ab87aaae2cbbff7bd444d"
+    },
     "question/mcq-4394b21f800c800b96ce6ab1/opening@eed19a0a48bf001d68876e031f1162c0bc19518e24a19db40232ebf0dc899a18": {
       "source": "guidelines/PMC7719906-Bull-2020-WHO-physical-activity-sedentary-behaviour-guidelines-fulltext.xml",
       "locator": "section: Recommendations for older adults (65 years and above)",
@@ -82020,6 +81426,24 @@
       "firstSix": "When closely scrutinized poor scores on",
       "sha256": "5c4f3f0b950f0ea605db9098533f7a79da7aa3bd1362e99ec0d906634d0e55f1"
     },
+    "question/mcq-494eb038903a01561a5e6383/option/0@23cb54b67a4eeea126f8173b8b8e87ff92231415313577633feb13f5aba245b9": {
+      "source": "exam-cited/Dementia - Alzheimer IWG criteria 2024.pdf",
+      "locator": "PDF p. 3",
+      "firstSix": "This includes the prodromal mild cognitive",
+      "sha256": "3da967cf136bb897668cfdf7c2998aa39d72aa185f1ab87aaae2cbbff7bd444d"
+    },
+    "question/mcq-494eb038903a01561a5e6383/option/1@0e35b8c3d4775191c6634373b493c02e21d84b465fb0fea75d77b73111ae8f43": {
+      "source": "exam-cited/Dementia - Alzheimer IWG criteria 2024.pdf",
+      "locator": "PDF p. 3",
+      "firstSix": "This includes the prodromal mild cognitive",
+      "sha256": "3da967cf136bb897668cfdf7c2998aa39d72aa185f1ab87aaae2cbbff7bd444d"
+    },
+    "question/mcq-494eb038903a01561a5e6383/option/1@d7dd5ae916b79f18f17abf73668384b52e4e81e8024bbb6e87334d400596fdfb": {
+      "source": "exam-cited/Dementia - Alzheimer IWG criteria 2024.pdf",
+      "locator": "PDF p. 3",
+      "firstSix": "Specific clinical phenotypes common amnestic syndrome",
+      "sha256": "b87f2be0c3f1742aa1c71e6fc66be49b4176a649c42744caecc552d4dc7fbb17"
+    },
     "question/mcq-49e04701128c9e324744461e/opening@0acbd7a357958ae54362d1ee690a95553173d87a6d8694f8519885c7b6c62ada": {
       "source": "guidelines/PMC11403384-WHS-pressure-ulcer-guidelines-2023-update-fulltext.xml",
       "locator": "section: WOUND BED PREPARATION",
@@ -82116,6 +81540,78 @@
       "firstSix": "Persons older than 65 years admitted",
       "sha256": "f376ade7fc8c1e052fd6170fe6e6d299d1de7ac869978daac50ed48cd43aa743"
     },
+    "question/mcq-4d65090c76e08c93f66e2753/opening@311fb646428d89424ba51e876d1bd2d8a6146cad98191c28287f3553b767307c": {
+      "source": "guidelines/PMC11561078-PD-cognition-guideline-2024-fulltext.xml",
+      "locator": "section: Assessment of cognitive impairment",
+      "firstSix": "Corrections for age education and if",
+      "sha256": "948ff2044d3a1ea83c32c547112c63b893427d2b0bff2e54d0cd41b652017d39"
+    },
+    "question/mcq-4d65090c76e08c93f66e2753/opening@578a75691c2290ae5a862193f1744f08a07c46a53994d3291500b0e2971172d1": {
+      "source": "guidelines/PMC11561078-PD-cognition-guideline-2024-fulltext.xml",
+      "locator": "section: Assessment of cognitive impairment",
+      "firstSix": "Corrections for age education and if",
+      "sha256": "948ff2044d3a1ea83c32c547112c63b893427d2b0bff2e54d0cd41b652017d39"
+    },
+    "question/mcq-4d65090c76e08c93f66e2753/option/0@0b9cdefd00780e54fc2827c8f34f56c2cfd362a7d9ebb0854fb519cbdc3579ac": {
+      "source": "guidelines/PMC5496518-McKeith-2017-DLB-fourth-consensus-fulltext.xml",
+      "locator": "section: Clinical features.",
+      "firstSix": "The spatial and perceptual difficulties of",
+      "sha256": "6737968197e1380bb6cd77cdfb83b2b6e793ef7b107c2b88854bc554079ddb49"
+    },
+    "question/mcq-4d65090c76e08c93f66e2753/option/1@1729cfc33c29217d89ba92dad4b9decd6fd9c61da281482965a13d0f1153d75b": {
+      "source": "guidelines/PMC5496518-McKeith-2017-DLB-fourth-consensus-fulltext.xml",
+      "locator": "section: Clinical features.",
+      "firstSix": "The spatial and perceptual difficulties of",
+      "sha256": "6737968197e1380bb6cd77cdfb83b2b6e793ef7b107c2b88854bc554079ddb49"
+    },
+    "question/mcq-4d65090c76e08c93f66e2753/option/2@05b1857af2c2a390567e30ad89dcec67b0fab1df4c6eddab6cd3ea6fc11f8ff5": {
+      "source": "guidelines/PMC5496518-McKeith-2017-DLB-fourth-consensus-fulltext.xml",
+      "locator": "section: Clinical features.",
+      "firstSix": "Disproportionate attentional executive function and visual",
+      "sha256": "dc2e7e5f970fa9f3fb1405575fea0c492110b2197e5f40cb5fca6cd3bc1828d2"
+    },
+    "question/mcq-4d65090c76e08c93f66e2753/option/3@ff3805779f2299b8e0a66a7e5de862ec23afe7abb6f67a95f511ee1d8c9c00db": {
+      "source": "guidelines/PMC5496518-McKeith-2017-DLB-fourth-consensus-fulltext.xml",
+      "locator": "section: Clinical features.",
+      "firstSix": "The spatial and perceptual difficulties of",
+      "sha256": "6737968197e1380bb6cd77cdfb83b2b6e793ef7b107c2b88854bc554079ddb49"
+    },
+    "question/mcq-4d65090c76e08c93f66e2753/trap@235dca542fcb834668e4bef9c7e83935332f7e071f664ea17a439c306bdc8b88": {
+      "source": "guidelines/PMC5496518-McKeith-2017-DLB-fourth-consensus-fulltext.xml",
+      "locator": "section: Clinical features.",
+      "firstSix": "The spatial and perceptual difficulties of",
+      "sha256": "6737968197e1380bb6cd77cdfb83b2b6e793ef7b107c2b88854bc554079ddb49"
+    },
+    "question/mcq-4de6d9948dbcc3a296da4e47/option/0@de574da92d5680153b1cccd1c302360905ad6fb46848f21324ac94b4b96a0ce7": {
+      "source": "exam-cited/Dementia - Vascular dementia VasCog-2 criteria 2025.pdf",
+      "locator": "PDF p. 6",
+      "firstSix": "Clinical criteria for VCID are met",
+      "sha256": "a476e21c1a6ee222e8edd78869591424f7410abc91945b0317bd75e532c000f0"
+    },
+    "question/mcq-4de6d9948dbcc3a296da4e47/option/1@a77c88648f7559a87ea1cbc67251f58f952a6d24ab2a5f512c4f6fab065f2503": {
+      "source": "exam-cited/Dementia - Vascular dementia VasCog-2 criteria 2025.pdf",
+      "locator": "PDF p. 4",
+      "firstSix": "B The cognitive deficits in isolation",
+      "sha256": "da5ce985ceebe6bf7c5f84ee76ef7fa4c28f1d4c6f2c0d8322c1f6739de25803"
+    },
+    "question/mcq-4de6d9948dbcc3a296da4e47/option/2@d795af36630847d8991cebec72d63182aed841905dc7759ffec36cd2e083046c": {
+      "source": "exam-cited/Dementia - Vascular dementia VasCog-2 criteria 2025.pdf",
+      "locator": "PDF p. 6",
+      "firstSix": "Does not satisfy criteria for mild",
+      "sha256": "91a5a7d86bb9f065290d5412da53b3d2fb011e7ff4cac0d47c31bdd46968e97c"
+    },
+    "question/mcq-4de6d9948dbcc3a296da4e47/option/3@46f450839404baadfcdd91b22ac21c925163b6b2741e81d5d9647ade635941dd": {
+      "source": "exam-cited/Dementia - Vascular dementia VasCog-2 criteria 2025.pdf",
+      "locator": "PDF p. 4",
+      "firstSix": "B The cognitive deficits are not",
+      "sha256": "dd5fd2d4f83b2854a913668347605f97e40cd3a1b42125866b0a60e89153e4fe"
+    },
+    "question/mcq-4de6d9948dbcc3a296da4e47/option/3@4e7bef88276e69580e66d2cb0b9c789682c4cd7696bb2bb00a7f659eb612b906": {
+      "source": "exam-cited/Dementia - Vascular dementia VasCog-2 criteria 2025.pdf",
+      "locator": "PDF p. 4",
+      "firstSix": "Guidance The test performance is typically",
+      "sha256": "f9ecdc6a0b5f853c85d527a023bf0b8a70e9d6206919701e5e11790ee11c22f1"
+    },
     "question/mcq-542eb20ceaf650cfd003d162/opening@28468c47c78887b6be056f6395ee4b87886efb35b9726507722761ac988d40a5": {
       "source": "guidelines/APA-2016-antipsychotics-dementia-guideline-fulltext.pdf",
       "locator": "PDF p. 27",
@@ -82164,6 +81660,90 @@
       "firstSix": "When patients are being treated for",
       "sha256": "6bd16e8ab5b39e12ee4e6d6cd12236237b5c188517bd94d7044c02d354c7a14a"
     },
+    "question/mcq-5668992c9f4a4271fe188616/opening@e3d42853d3463af1cba78779f4404d407c9718797ce9f3d254b44dbdd234ad17": {
+      "source": "Hazzard 8e",
+      "locator": "p. 840",
+      "firstSix": "Of the above different Aβ species",
+      "sha256": "f6f62f514353feb3d050acd27b0a0e80f9fe24799529149069e9239b0aa28d24"
+    },
+    "question/mcq-5668992c9f4a4271fe188616/opening@f975c7f8ca959b138447e23c9c324064186e20e83fb935fb3aeeaec09c40a31c": {
+      "source": "Hazzard 8e",
+      "locator": "p. 898",
+      "firstSix": "Sporadic CAA is observed in 80",
+      "sha256": "8ef589b67ae6dc7e83d2cb44361c7330398276d76d879bf0b707969bb0714087"
+    },
+    "question/mcq-5668992c9f4a4271fe188616/option/0@9911a01b74ee880875f75e53c2d126a2dc1986af144e2b3d32ef5e43c76e465c": {
+      "source": "Hazzard 8e",
+      "locator": "p. 840",
+      "firstSix": "Of the above different Aβ species",
+      "sha256": "f6f62f514353feb3d050acd27b0a0e80f9fe24799529149069e9239b0aa28d24"
+    },
+    "question/mcq-5668992c9f4a4271fe188616/option/1@f4baa325db09672af35ef4f099b5506a7bd5710b0bd0656e414ce2d6bf341760": {
+      "source": "Hazzard 8e",
+      "locator": "p. 840",
+      "firstSix": "Of the above different Aβ species",
+      "sha256": "f6f62f514353feb3d050acd27b0a0e80f9fe24799529149069e9239b0aa28d24"
+    },
+    "question/mcq-5668992c9f4a4271fe188616/option/2@aed8c0b514087911ffdeadaa31c54579a62c6d5968e3ac6f4804884dae9cef92": {
+      "source": "Hazzard 8e",
+      "locator": "p. 840",
+      "firstSix": "Of the above different Aβ species",
+      "sha256": "f6f62f514353feb3d050acd27b0a0e80f9fe24799529149069e9239b0aa28d24"
+    },
+    "question/mcq-5668992c9f4a4271fe188616/option/3@a9f5d3ed38a6a756a4aeb648fbd20f8cd4edadf91065acff93a35c52c3b35f11": {
+      "source": "Hazzard 8e",
+      "locator": "p. 898",
+      "firstSix": "Cerebral amyloid angiopathy CAA frequently co-occurs",
+      "sha256": "f609d36b73bb0af5c9118e9729a9072c61211d4b0d83131f385a645aef32a4c1"
+    },
+    "question/mcq-5668992c9f4a4271fe188616/trap@95575164d6a6bf639d5b8a500cbeff7e00d818ba8a0788c3b12eb7d81c9d88af": {
+      "source": "Hazzard 8e",
+      "locator": "p. 840",
+      "firstSix": "Of the above different Aβ species",
+      "sha256": "f6f62f514353feb3d050acd27b0a0e80f9fe24799529149069e9239b0aa28d24"
+    },
+    "question/mcq-59eb38c248c46eabe923b021/opening@a81939be7b55fe53784bf746dd0b87213af0399b9db2a235135f8a6400c8ec90": {
+      "source": "Hazzard 8e",
+      "locator": "p. 839",
+      "firstSix": "In addition to the phosphorylation status",
+      "sha256": "4ab3a3592aeccdeba33588809b946b6283e84b3fbacdbec8576aeee31834e4f2"
+    },
+    "question/mcq-59eb38c248c46eabe923b021/opening@cf6426da92c3c21cf0c3758d8899d44546e4f952b746352d647a9033525bb400": {
+      "source": "Hazzard 8e",
+      "locator": "p. 839",
+      "firstSix": "As a result hyperphosphorylated tau proteins",
+      "sha256": "061cd45c720c3791788e5bbe00beaa93a28336b8f86edf135bcd54ede439432f"
+    },
+    "question/mcq-59eb38c248c46eabe923b021/option/0@a424dd0df0761b45da12055ff407b879071fa8757ea2c0ba6276dee922f1ead9": {
+      "source": "Hazzard 8e",
+      "locator": "p. 839",
+      "firstSix": "As a result hyperphosphorylated tau proteins",
+      "sha256": "061cd45c720c3791788e5bbe00beaa93a28336b8f86edf135bcd54ede439432f"
+    },
+    "question/mcq-59eb38c248c46eabe923b021/option/1@f89ef9b1b6a707663698a310e266cfc377d7a1bb7af5dfc46c4ff82f2ad5df0c": {
+      "source": "Hazzard 8e",
+      "locator": "p. 840",
+      "firstSix": "Aβ aggregates are organized as fibrils",
+      "sha256": "52d4a8b599197a10bfb078e0d86ba1bf9fa1af0b6b5a7d170d9cf932905abb6f"
+    },
+    "question/mcq-59eb38c248c46eabe923b021/option/2@06c377c3f1413644d5d2b50707a03e6637f32211091d8ce1128aaa2d288c1068": {
+      "source": "Hazzard 8e",
+      "locator": "p. 839",
+      "firstSix": "For example neurons express several microtubule-associated",
+      "sha256": "c2391e4228fc726fad54f275d1e7d96febc57b451f4ceadb78b4eda4936fe1df"
+    },
+    "question/mcq-59eb38c248c46eabe923b021/option/3@5828f47fa6a498592efca5705abeb2ea85d67664972f5e6d863d5b5b3df3035d": {
+      "source": "Hazzard 8e",
+      "locator": "p. 839",
+      "firstSix": "A consistent feature of brain aging",
+      "sha256": "d9f7831eeaadb1723d66c96c4b905ba75286144597863902a6b113abacb31323"
+    },
+    "question/mcq-59eb38c248c46eabe923b021/trap@d2cf84cc456d2e51f3cdc63072c5a57b66acaaddc391052e4e7e37227dcc382c": {
+      "source": "Hazzard 8e",
+      "locator": "p. 839",
+      "firstSix": "For example neurons express several microtubule-associated",
+      "sha256": "c2391e4228fc726fad54f275d1e7d96febc57b451f4ceadb78b4eda4936fe1df"
+    },
     "question/mcq-5aeaddbf5094f41e25dc455f/opening@267227f6604eab1071b90e351f8ecf4f10ed250db033f16ee01877511f24493f": {
       "source": "guidelines/PMC11403384-WHS-pressure-ulcer-guidelines-2023-update-fulltext.xml",
       "locator": "section: INFECTION",
@@ -82205,6 +81785,30 @@
       "locator": "section: INFECTION",
       "firstSix": "STAT Guideline 3.6 Obtain bacterial balance",
       "sha256": "ef73ed0b7fea7b5dee72aa185f0ac119bf0d5ac40a080b0538f703992b5a1ddf"
+    },
+    "question/mcq-5bfe846441430bd41da27788/option/1@bd0ccb9fc7eef675bd9d0cec94b3feac7824ceeac3acd343d51bcf6af430c8f6": {
+      "source": "exam-cited/Dementia - Vascular dementia VasCog-2 criteria 2025.pdf",
+      "locator": "PDF p. 5",
+      "firstSix": "Multiple lacunes 2 outside the brainstem",
+      "sha256": "0234c4db2a5861d9dfa28db4ba60d0ad3598b36377fd26800bdf1ee4af09251d"
+    },
+    "question/mcq-5bfe846441430bd41da27788/option/2@efc9959a30415df6cb5cd7b8bb5a32717515f52d062a7e35a78831c6dd168290": {
+      "source": "exam-cited/Dementia - Vascular dementia VasCog-2 criteria 2025.pdf",
+      "locator": "PDF p. 5",
+      "firstSix": "Multiple lacunes 2 outside the brainstem",
+      "sha256": "0234c4db2a5861d9dfa28db4ba60d0ad3598b36377fd26800bdf1ee4af09251d"
+    },
+    "question/mcq-5c650a3255159a1babc42ccf/option/0@61fac5012119576d077597af5e002cb17bae16f519cab317a3aa0abb6e7fa148": {
+      "source": "exam-cited/Dementia - Vascular dementia VasCog-2 criteria 2025.pdf",
+      "locator": "PDF p. 5",
+      "firstSix": "The presence of an autosomal mutation",
+      "sha256": "cf85be12e8996f4e3c20a97223efe593f403b9b250fd259f68688d67ebef1761"
+    },
+    "question/mcq-5c650a3255159a1babc42ccf/option/1@036d7c50126397e5747f01c0ece479031ebd9b1a1afc809625899884b1f76619": {
+      "source": "exam-cited/Dementia - Vascular dementia VasCog-2 criteria 2025.pdf",
+      "locator": "PDF p. 5",
+      "firstSix": "The presence of biomarkers of dementia",
+      "sha256": "bace0687dea8ccb47cbd11219e8524516f12733a5decf64c817491074d2cdd7e"
     },
     "question/mcq-5e4d7a03b9fecb19946ba0df/opening@da52b98ac4aac2adf60ee7a75abb3b38540d288f6406fe0d07371208c1eb5216": {
       "source": "exam-cited/Diabetes - ADA Older Adults 2026 (NEWEST).pdf",
@@ -82548,6 +82152,60 @@
       "firstSix": "However unlike genetic mutations associated with",
       "sha256": "6d9fd228a2eefc969fb2fadf95153a40b98359a2388a3d0860b4bc85b8e0684b"
     },
+    "question/mcq-64f1451ca05f716a54ecf7ae/trap@46da50554245721f2941afe31913c487da75fb75ccdaf3c022f00bd880c90048": {
+      "source": "exam-cited/Dementia - Vascular dementia VasCog-2 criteria 2025.pdf",
+      "locator": "PDF p. 6",
+      "firstSix": "Both clinical and genetic evidence of",
+      "sha256": "6dcfef50d5ce11f14f1118a4deac42cc3fb3fe2079e49b0a09d9920311c36236"
+    },
+    "question/mcq-6b29551f166fec779e4a82df/opening@0c87e314cf387d83354db50fd1dc1178fc0a6d5288b76df5c2798f776d999d3a": {
+      "source": "guidelines/Memory-Impairment-Screen-scoring-Alzheimers-Association.pdf",
+      "locator": "PDF p. 1",
+      "firstSix": "Give a category cue and ask",
+      "sha256": "b613d29661789ae96389e988a365137a827a300090706b18d11a0e40cabab63b"
+    },
+    "question/mcq-6b29551f166fec779e4a82df/opening@55f0cd70bc4f741291236c4af2a91a8dd7f019ae0e6d96b4c43ebd3ec8122eb1": {
+      "source": "Hazzard 8e",
+      "locator": "p. 122",
+      "firstSix": "Insensitive to mild cognitive impairment Memory",
+      "sha256": "41db5d561514526ff80af0c74ae054c2329bd7391ba8511edbfd1f5834e41006"
+    },
+    "question/mcq-6b29551f166fec779e4a82df/option/0@642c3e78f36e71d756ea23e92d9c8cf69b0ebfe9401bc1c4b6ead7fa47b31542": {
+      "source": "guidelines/Memory-Impairment-Screen-scoring-Alzheimers-Association.pdf",
+      "locator": "PDF p. 1",
+      "firstSix": "Give a category cue and ask",
+      "sha256": "b613d29661789ae96389e988a365137a827a300090706b18d11a0e40cabab63b"
+    },
+    "question/mcq-6b29551f166fec779e4a82df/option/0@da1a39397a1133c824258c243c75b40218a0a26ea9934bde12b54911536b3fdf": {
+      "source": "Hazzard 8e",
+      "locator": "p. 122",
+      "firstSix": "Insensitive to mild cognitive impairment Memory",
+      "sha256": "41db5d561514526ff80af0c74ae054c2329bd7391ba8511edbfd1f5834e41006"
+    },
+    "question/mcq-6b29551f166fec779e4a82df/option/1@141fb4a7a4e9b37a4062ade5567f7c0e0fbfa025782d92cb44238f8ad2867d1f": {
+      "source": "Hazzard 8e",
+      "locator": "p. 122",
+      "firstSix": "Requires in-person administration because of clock",
+      "sha256": "6c7660aa2e5af18fe3ea64f85a92d631b043ebc51ac6f09bd94d5293dc4cc9ca"
+    },
+    "question/mcq-6b29551f166fec779e4a82df/option/2@75327e4e50f5647def4f9ca131ef0c5d6543e843a9ded51d0a6ea5cd950d8021": {
+      "source": "Hazzard 8e",
+      "locator": "p. 122",
+      "firstSix": "Requires in-person administration because of clock",
+      "sha256": "6c7660aa2e5af18fe3ea64f85a92d631b043ebc51ac6f09bd94d5293dc4cc9ca"
+    },
+    "question/mcq-6b29551f166fec779e4a82df/option/3@bd1f211dab3bd4c03f61c00123e317d96c3ec579d903bd205a24971a6cde4008": {
+      "source": "Hazzard 8e",
+      "locator": "p. 122",
+      "firstSix": "Does not test executive function or",
+      "sha256": "9c2a2e8aec4739eb1a07349837f9c3f62e0ead6de62310a54267e049046182c7"
+    },
+    "question/mcq-6b29551f166fec779e4a82df/trap@c0ec6d00d60a2da91ac1d0ddc911fa2eeb4bd344a7e3a49c2f701c0dbedb49ab": {
+      "source": "Hazzard 8e",
+      "locator": "p. 122",
+      "firstSix": "Requires in-person administration because of clock",
+      "sha256": "6c7660aa2e5af18fe3ea64f85a92d631b043ebc51ac6f09bd94d5293dc4cc9ca"
+    },
     "question/mcq-6b9e4ede159317599df8678f/opening@4e9092779f8d85e61625260ea26835ebc066bff117e44ac9bdc8b40164ca2eac": {
       "source": "guidelines/PMC8802736-CCCDTD5-deprescribing-2022-fulltext.xml",
       "locator": "section: RESULTS",
@@ -82842,6 +82500,42 @@
       "firstSix": "Table 13.2 Framework for considering treatment",
       "sha256": "9fa2c3b755926517a2f9ce331f1c5a0120e1e6c3b9af357e28028d9b28bf5500"
     },
+    "question/mcq-6e23758a7adc54e35a06ebd1/opening@358a4f34fa2ad5dec167df2b1264a2a6a5d40813de9aa0595b9a52b3752ffd1a": {
+      "source": "Hazzard 8e",
+      "locator": "p. 875",
+      "firstSix": "Unlike persistent alcohol dementia Korsakoff patients",
+      "sha256": "49975b4349352f946d7719fc8430cbad7ca6490d90a1fb709e296af30369824b"
+    },
+    "question/mcq-6e23758a7adc54e35a06ebd1/option/0@d5dd87c43efdafbeb5fe33fc0edd00f390044e9665b68f6b8fbdfb5d5702597e": {
+      "source": "Hazzard 8e",
+      "locator": "p. 875",
+      "firstSix": "Perseveration and confabulation are common indicators",
+      "sha256": "f4990598af00c4491dc513ad78fb9d1cca6ce81d3010c8e6d9ad820619dba5a6"
+    },
+    "question/mcq-6e23758a7adc54e35a06ebd1/option/1@7d82654b9d98d2d354bc2c06e0d932f678cd5755f434655405483c0f9c5a1b65": {
+      "source": "Hazzard 8e",
+      "locator": "p. 875",
+      "firstSix": "As with persistent alcohol dementia executive",
+      "sha256": "c07925b461b31da0692708ef2360a4f67342b00e321d1dff157d5b99c8a126b7"
+    },
+    "question/mcq-6e23758a7adc54e35a06ebd1/option/2@adcfaf3ca4f3994e8de38fa34450d2159807e4e95ae924ab4d72b13ac1cc1900": {
+      "source": "Hazzard 8e",
+      "locator": "p. 875",
+      "firstSix": "Memory problems in particular anterograde amnesia",
+      "sha256": "09a4f136ca931e1ca367b42cf362f11bca750bfa72f6cd5670bf8ed9e7ccca98"
+    },
+    "question/mcq-6e23758a7adc54e35a06ebd1/option/3@d26fb8ae1c09079d9133563bb01fbda84339242c2b634a0dda6bc6949e8ef375": {
+      "source": "Hazzard 8e",
+      "locator": "p. 875",
+      "firstSix": "Unlike persistent alcohol dementia Korsakoff patients",
+      "sha256": "49975b4349352f946d7719fc8430cbad7ca6490d90a1fb709e296af30369824b"
+    },
+    "question/mcq-6e23758a7adc54e35a06ebd1/trap@f0eebe864457980776731a8913314c22f9bcafed0f3ac109dec40ea1b8c7fa04": {
+      "source": "Hazzard 8e",
+      "locator": "p. 875",
+      "firstSix": "Perseveration and confabulation are common indicators",
+      "sha256": "f4990598af00c4491dc513ad78fb9d1cca6ce81d3010c8e6d9ad820619dba5a6"
+    },
     "question/mcq-717f7c02f5ae5ffcf92f0b9e/opening@2e9b09f69b43e8f431176888a84f043e93fc5e9b6ffa2dac5f4b71bf1ad8f05f": {
       "source": "Hazzard 8e",
       "locator": "p. 695",
@@ -82902,6 +82596,72 @@
       "firstSix": "Tissue biopsy or quantitative swab technique",
       "sha256": "4691f87392165054f6bb0f5ca4d709e8bce7fbe78225b0ef50c8274157cd42c8"
     },
+    "question/mcq-7253f4193a13a93ec62d783f/opening@15358e99001e420caef3f68c1cbc07d5bd7cdffd93957435b2bad64594a69ec2": {
+      "source": "guidelines/PMC3170532-Rascovsky-2011-bvFTD-international-consensus-criteria-fulltext.html",
+      "locator": "section: Table 3.",
+      "firstSix": "A Meets criteria for possible bvFTD",
+      "sha256": "7fd9dfdcb5f5bdcbb080c9594fa61d138ab259ad084a39c83dc7910a9869ff38"
+    },
+    "question/mcq-7253f4193a13a93ec62d783f/opening@2693c9fc82c8065a248b2fb937ab615051ac13747725cea6a6aaceb986ab6d8a": {
+      "source": "guidelines/PMC3170532-Rascovsky-2011-bvFTD-international-consensus-criteria-fulltext.html",
+      "locator": "section: Table 3.",
+      "firstSix": "Possible bvFTD Three of the following",
+      "sha256": "65e6ffb98667c5d2ada6b2db8820c4f1549464ff02278fe69f2fb0614523c86e"
+    },
+    "question/mcq-7253f4193a13a93ec62d783f/option/0@f6eed2ebf1f5bb39ed66eee48397cffa88ff3d211cbe2cbae6c5c506f74dfd10": {
+      "source": "guidelines/PMC3170532-Rascovsky-2011-bvFTD-international-consensus-criteria-fulltext.html",
+      "locator": "section: Table 3.",
+      "firstSix": "A Meets criteria for possible bvFTD",
+      "sha256": "7fd9dfdcb5f5bdcbb080c9594fa61d138ab259ad084a39c83dc7910a9869ff38"
+    },
+    "question/mcq-7253f4193a13a93ec62d783f/option/1@6392b482cfb83b28a263c1e46ebdfe7027567096fe04ad80a7ff576fae6fd76a": {
+      "source": "guidelines/PMC3170532-Rascovsky-2011-bvFTD-international-consensus-criteria-fulltext.html",
+      "locator": "section: Table 3.",
+      "firstSix": "A Meets criteria for possible or",
+      "sha256": "c3009fae6191e29e9978a61d86ef6e2d62ec2dbf6c1f00a47e927add53b3c49d"
+    },
+    "question/mcq-7253f4193a13a93ec62d783f/option/2@b24b17210f2aabe3cf6090030dabe46754509d15eefcfd5626cf4ac7d6f18721": {
+      "source": "Hazzard 8e",
+      "locator": "p. 873",
+      "firstSix": "Unfortunately cognitive screeners such as the",
+      "sha256": "494a8377386f3e26a9215283e95eef8dc2c54ccbef62f5cfdf2fd1a9d2da0ff6"
+    },
+    "question/mcq-7253f4193a13a93ec62d783f/option/3@3b1723c137a349c43f4369116dd849b212e46203a00a0898892b6b9a11d27682": {
+      "source": "guidelines/PMC3170532-Rascovsky-2011-bvFTD-international-consensus-criteria-fulltext.html",
+      "locator": "section: Table 3.",
+      "firstSix": "A Meets criteria for possible bvFTD",
+      "sha256": "7fd9dfdcb5f5bdcbb080c9594fa61d138ab259ad084a39c83dc7910a9869ff38"
+    },
+    "question/mcq-7253f4193a13a93ec62d783f/option/3@ac79b34d682f65762b220ae27668ccfddacb59848ef056c5d9b3f93424e418a0": {
+      "source": "Hazzard 8e",
+      "locator": "p. 873",
+      "firstSix": "This variant most often presents initially",
+      "sha256": "fdc37c3887d5669587b0528e1a07aae0511fcc2be92d44cede56ed6745b03561"
+    },
+    "question/mcq-7253f4193a13a93ec62d783f/trap@76accf5cf52a78e80c0cbe51fe8cea083cb5930a22e6687cd9d288652ce6bf0b": {
+      "source": "guidelines/PMC3170532-Rascovsky-2011-bvFTD-international-consensus-criteria-fulltext.html",
+      "locator": "section: Table 3.",
+      "firstSix": "A Meets criteria for possible bvFTD",
+      "sha256": "7fd9dfdcb5f5bdcbb080c9594fa61d138ab259ad084a39c83dc7910a9869ff38"
+    },
+    "question/mcq-74d2ba0bd4e5d0a997ad3533/option/0@4568226d0ec83812d109e969e8f2ab45456c11bd7a7c2b348c01fd30cf5ee813": {
+      "source": "exam-cited/Dementia - Vascular dementia VasCog-2 criteria 2025.pdf",
+      "locator": "PDF p. 6",
+      "firstSix": "This includes learning and memory a",
+      "sha256": "a3e63d261eb7b7f4fabdb5c5848b471122e501f9b12f1b3beaeed7717b1e0a95"
+    },
+    "question/mcq-74d2ba0bd4e5d0a997ad3533/option/1@9ff78a1a9f4e044cbcd767ca3a827b374a5d96007fbf462fabedf29e87573337": {
+      "source": "exam-cited/Dementia - Vascular dementia VasCog-2 criteria 2025.pdf",
+      "locator": "PDF p. 6",
+      "firstSix": "This includes learning and memory a",
+      "sha256": "a3e63d261eb7b7f4fabdb5c5848b471122e501f9b12f1b3beaeed7717b1e0a95"
+    },
+    "question/mcq-74d2ba0bd4e5d0a997ad3533/option/2@7ce2fdbedfe35bb354364df58b39332e8dc6ada632d66002ef95808594de52f8": {
+      "source": "exam-cited/Dementia - Vascular dementia VasCog-2 criteria 2025.pdf",
+      "locator": "PDF p. 6",
+      "firstSix": "This includes learning and memory a",
+      "sha256": "a3e63d261eb7b7f4fabdb5c5848b471122e501f9b12f1b3beaeed7717b1e0a95"
+    },
     "question/mcq-75197ece65eb85212a855619/opening@00ec7ecbfdacaf1a56bf5555fc9c479049272d5d017477ac1425ed4f56a39796": {
       "source": "guidelines/FDA-label-Clozaril-clozapine-HLS-2025-openFDA.json",
       "locator": "section: dosage_and_administration",
@@ -82943,6 +82703,24 @@
       "locator": "section: dosage_and_administration",
       "firstSix": "No dosage modification continue treatment Three",
       "sha256": "2345f4630c18134f72064f41b456680dbe9ffeec97481564b75a611f06070eac"
+    },
+    "question/mcq-752de967e3f2e04e4bc03c12/option/0@9110685e058abd3476e54aa8f1d4185df5a6b106155d2b3901903d0fe0f48ac7": {
+      "source": "exam-cited/Dementia - Vascular dementia VasCog-2 criteria 2025.pdf",
+      "locator": "PDF p. 4",
+      "firstSix": "Language Object naming word finding fluency",
+      "sha256": "eb65f6c530cf441deac63bc132b1067abfc629ba0eced191ae6e66f81fc23f97"
+    },
+    "question/mcq-752de967e3f2e04e4bc03c12/option/1@5ab87867c0a6bd58efbaa465d15b65778bdfa8188ec49fd042942640d832f981": {
+      "source": "exam-cited/Dementia - Vascular dementia VasCog-2 criteria 2025.pdf",
+      "locator": "PDF p. 4",
+      "firstSix": "Social cognition Recognition of emotions theory",
+      "sha256": "82dae8deec64d9c3aa171cc0418ef290162430595196a7c1ee36bff77169471d"
+    },
+    "question/mcq-752de967e3f2e04e4bc03c12/option/2@83e4a265963af9a167b2614f5e3e0887ac0092e93c5ae5e717e081982daca7f8": {
+      "source": "exam-cited/Dementia - Vascular dementia VasCog-2 criteria 2025.pdf",
+      "locator": "PDF p. 4",
+      "firstSix": "Executive function Planning decision-making working memory",
+      "sha256": "761b5ec389e273ea837abb3742fd71ac740dfc46e49de8889c270c5d742aa032"
     },
     "question/mcq-75a210c0bb3af94cbc0b1761/opening@455c3e896bccde8989f3497de8de989c6d93f7c277c50fbeeae8ecc02f58de8b": {
       "source": "Hazzard 8e",
@@ -83094,6 +82872,42 @@
       "firstSix": "They maintain their level of function",
       "sha256": "5822e7f0be69de1f0b5f34113d31a251361400be00784b8d6a6eafafa1ed6820"
     },
+    "question/mcq-7c82a270f6c106f4b2a35abf/opening@1a53ae5e81048aae3d2e32fc0cd5f712f83533a8330810770d57e961d5d4b83c": {
+      "source": "articles/4_AA-revised-criteria-AD_Alz-Dement-2024_PMC11350039.xml",
+      "locator": "section: Numeric clinical staging",
+      "firstSix": "Stage 1 Asymptomatic biomarker evidence only",
+      "sha256": "22ba5d65369a0c5d3775c4f9c47eb70d66c3ad2f7fca7008c180385732eec1af"
+    },
+    "question/mcq-7c82a270f6c106f4b2a35abf/option/0@cf2a79c944f3b36ad36f0bc8a285b812aef5ff3ee7beb3208060d441d36a97f4": {
+      "source": "articles/4_AA-revised-criteria-AD_Alz-Dement-2024_PMC11350039.xml",
+      "locator": "section: Numeric clinical staging",
+      "firstSix": "Stage 2 Transitional decline mild detectable",
+      "sha256": "3102699b860422ddc0b351464b8fc07a9df8eefc3a80945619441bcbea4dd6b7"
+    },
+    "question/mcq-7c82a270f6c106f4b2a35abf/option/1@12536e1267d87946de1971fa9d92fdfdd0a68b3484c6ae2e8c8bffab4b3850c4": {
+      "source": "articles/4_AA-revised-criteria-AD_Alz-Dement-2024_PMC11350039.xml",
+      "locator": "section: Numeric clinical staging",
+      "firstSix": "Stage 2 Transitional decline mild detectable",
+      "sha256": "3102699b860422ddc0b351464b8fc07a9df8eefc3a80945619441bcbea4dd6b7"
+    },
+    "question/mcq-7c82a270f6c106f4b2a35abf/option/2@0885474881fd9018e71b38664091daee09d6baa5037e9232445b7a2cbbb845cf": {
+      "source": "articles/4_AA-revised-criteria-AD_Alz-Dement-2024_PMC11350039.xml",
+      "locator": "section: Numeric clinical staging",
+      "firstSix": "Stage 1 Asymptomatic biomarker evidence only",
+      "sha256": "22ba5d65369a0c5d3775c4f9c47eb70d66c3ad2f7fca7008c180385732eec1af"
+    },
+    "question/mcq-7c82a270f6c106f4b2a35abf/option/3@34b8bdc8d004ec2b6b0be9f4a34cc57bcf6ddec4f9d48d17fed51f1285771158": {
+      "source": "articles/4_AA-revised-criteria-AD_Alz-Dement-2024_PMC11350039.xml",
+      "locator": "section: Numeric clinical staging",
+      "firstSix": "Stage 4 Dementia with mild functional",
+      "sha256": "ff89a49b3f8a9ebc5b22a5f012a9705677dcff51f98e820b5373bb0fffd19dc3"
+    },
+    "question/mcq-7c82a270f6c106f4b2a35abf/trap@1451106ff9672d99d98192b1e90b448baf1ba888670f2f040a5b81456dbeeb8b": {
+      "source": "articles/4_AA-revised-criteria-AD_Alz-Dement-2024_PMC11350039.xml",
+      "locator": "section: Numeric clinical staging",
+      "firstSix": "Stage 2 Transitional decline mild detectable",
+      "sha256": "3102699b860422ddc0b351464b8fc07a9df8eefc3a80945619441bcbea4dd6b7"
+    },
     "question/mcq-7f8621126e4a6083e90ac5fc/opening@010381caba3f02d0cfa931c647b5a60a3bead13ad6968403fa634c22cd9d13df": {
       "source": "guidelines/PMC3312027-Albert-2011-NIA-AA-MCI-due-to-AD-criteria-fulltext.xml",
       "locator": "section: 2.2. Cognitive characteristics of MCI",
@@ -83135,6 +82949,42 @@
       "locator": "section: 2.2. Cognitive characteristics of MCI",
       "firstSix": "These include executive functions e.g set-shifting",
       "sha256": "703d1460c7334492c356ef8c7e0b5b590597eb3d3272c9973929ea22d42d8001"
+    },
+    "question/mcq-7ff5e87e900c75388d3c70d9/opening@54b2d9cc0f04c0e1d8de97aa020d3722270bde89b9f4f9745dfe147208c05219": {
+      "source": "Hazzard 8e",
+      "locator": "p. 875",
+      "firstSix": "Not surprisingly those with SNAP and",
+      "sha256": "0b9c7dd4c4cb6c2b5cf3befca1ea77d8b2c88bb337e8739676acf492569f2f65"
+    },
+    "question/mcq-7ff5e87e900c75388d3c70d9/option/0@c8bd19293a50a9ef32fc4f5e4ab664830297df7d87b9e596d1574521ce66aad2": {
+      "source": "Hazzard 8e",
+      "locator": "p. 875",
+      "firstSix": "Not surprisingly those with SNAP and",
+      "sha256": "0b9c7dd4c4cb6c2b5cf3befca1ea77d8b2c88bb337e8739676acf492569f2f65"
+    },
+    "question/mcq-7ff5e87e900c75388d3c70d9/option/1@4ab2172f015d548e31d84c38038b2930e2a13f8f81e42f0a32eb11c089d230d7": {
+      "source": "Hazzard 8e",
+      "locator": "p. 875",
+      "firstSix": "No definitive cognitive phenotype has been",
+      "sha256": "88e55f01ae631fae0bb9789b9ee0090bc8c028ba9fdf4a1972e94df404be3b5c"
+    },
+    "question/mcq-7ff5e87e900c75388d3c70d9/option/2@604096a7c10d1503d6df1c810f3a589b3e892a4aa3553af753ba635f32fb1bbe": {
+      "source": "Hazzard 8e",
+      "locator": "p. 875",
+      "firstSix": "The data is mixed on the",
+      "sha256": "328d8acca6b2d6da691636efc7150a713272aa0b4fab5a3ffdbd826935e5a80f"
+    },
+    "question/mcq-7ff5e87e900c75388d3c70d9/option/3@fe358659ec57a0b7b99e1ad8bfb6ac22737413a5b7239a536149a8030ad196e6": {
+      "source": "Hazzard 8e",
+      "locator": "p. 875",
+      "firstSix": "The data is mixed on the",
+      "sha256": "328d8acca6b2d6da691636efc7150a713272aa0b4fab5a3ffdbd826935e5a80f"
+    },
+    "question/mcq-7ff5e87e900c75388d3c70d9/trap@99bf10b5947142e35b7c42d2c9fe6cc221bb89862f062a9a40ce8c7cf1dce2a5": {
+      "source": "Hazzard 8e",
+      "locator": "p. 875",
+      "firstSix": "The data is mixed on the",
+      "sha256": "328d8acca6b2d6da691636efc7150a713272aa0b4fab5a3ffdbd826935e5a80f"
     },
     "question/mcq-7ff91cbaabdeca004df817ed/opening@759b03fbd2b25ad0d0a4870a192173ae5aefe19633fdf600b0f214e60695a2e0": {
       "source": "guidelines/FDA-label-galantamine-ER-capsules-BryantRanch-2025-openFDA.json",
@@ -83238,6 +83088,48 @@
       "firstSix": "Recommendation 2 For individuals taking a",
       "sha256": "97866ef4eb381accdce2af1f3135c6e855c520ff398e040103d3742a00f9917b"
     },
+    "question/mcq-8064586f416183c775fe30ca/opening@b32fcec96c19b9e4a9fde380d4fadea2fd3df3784d67d534303a6b220c0b0464": {
+      "source": "guidelines/PMC5496518-McKeith-2017-DLB-fourth-consensus-fulltext.xml",
+      "locator": "section: Clinical features.",
+      "firstSix": "Dementia defined as a progressive cognitive",
+      "sha256": "dffd4217f0a09ee043513d843f32f5c7028e9c30c9f250a2279dc48a0729070e"
+    },
+    "question/mcq-8064586f416183c775fe30ca/opening@c50f167a7605927e62be9037b2e59e3d2a9f3216044f9dd25d780522edf2696e": {
+      "source": "Hazzard 8e",
+      "locator": "p. 871",
+      "firstSix": "Dementia with Lewy bodies Current consensus",
+      "sha256": "eb16a25250ce0e2cca699b2d0bb4c2e9802ea402322aaee99f65741ca4da6191"
+    },
+    "question/mcq-8064586f416183c775fe30ca/option/0@dc2d3a3097dc0ced566ec7dd0cd88ed4a5a57459cec2c2a0297840bb957778ea": {
+      "source": "guidelines/PMC5496518-McKeith-2017-DLB-fourth-consensus-fulltext.xml",
+      "locator": "section: Indicative biomarkers.",
+      "firstSix": "If one or more of these",
+      "sha256": "90a0963d30b4553e136a0f2e762c26c5dd5450ca7c06bc3f05906752ecf5ff11"
+    },
+    "question/mcq-8064586f416183c775fe30ca/option/1@3f6dab0df5986ada4bebfbd885fae5d4508188c03741c409245e86c16ac66a89": {
+      "source": "Hazzard 8e",
+      "locator": "p. 871",
+      "firstSix": "Memory impairments although not necessary for",
+      "sha256": "e730ba391b6ccb57da1adbfa3cc944cc72ddb1e30385a1ac390bebd0f2850538"
+    },
+    "question/mcq-8064586f416183c775fe30ca/option/2@595bf61bfa8eccc45c0bfebe66d6456cd7f5ab6bc1632f05f88f4dcb57a404f8": {
+      "source": "guidelines/PMC5496518-McKeith-2017-DLB-fourth-consensus-fulltext.xml",
+      "locator": "section: Clinical features.",
+      "firstSix": "Dementia defined as a progressive cognitive",
+      "sha256": "dffd4217f0a09ee043513d843f32f5c7028e9c30c9f250a2279dc48a0729070e"
+    },
+    "question/mcq-8064586f416183c775fe30ca/option/3@e157e4b4b577201e6e31dc178401621cee21c20e31b5c23f237403369f6889b7": {
+      "source": "guidelines/PMC5496518-McKeith-2017-DLB-fourth-consensus-fulltext.xml",
+      "locator": "section: Clinical features.",
+      "firstSix": "No DLB-specific assessment batteries have been",
+      "sha256": "74cb8a24d04765c4079bf6ba1ed1535cd144b8330f4c12aba527a921265900b2"
+    },
+    "question/mcq-8064586f416183c775fe30ca/trap@5d08128ee9699c5d1d28a9a4cc1097d0f3c9aa35c9c97051581968140deb9eb6": {
+      "source": "guidelines/PMC5496518-McKeith-2017-DLB-fourth-consensus-fulltext.xml",
+      "locator": "section: Clinical features.",
+      "firstSix": "Dementia defined as a progressive cognitive",
+      "sha256": "dffd4217f0a09ee043513d843f32f5c7028e9c30c9f250a2279dc48a0729070e"
+    },
     "question/mcq-80f164b47a6cb8c4a9f846ca/opening@8152bdb11fff6d50df75483f57296b5463132fe005a08232a5dd3e2c05f1c73d": {
       "source": "guidelines/PMC13664287-NPI-caregiver-distress-fulltext.html",
       "locator": "section: 2.2. Measures",
@@ -83285,6 +83177,48 @@
       "locator": "section: 2.2. Measures",
       "firstSix": "For each domain the domain score",
       "sha256": "43fe496d56218dd7bdc399224916a3a6dc9886fedaf9a8ee76dbbdafd02e3750"
+    },
+    "question/mcq-817fa9806edbdabac94edf80/opening@4994771d0caa2a058103fa369586dd51d8d9a371a6d7ee02112bbc40164debc3": {
+      "source": "Hazzard 8e",
+      "locator": "p. 176",
+      "firstSix": "Screening for depression is recommended annually",
+      "sha256": "16ffb22bd2838f50bd2c1cba9b4c18f53b4fbe49d93c3d8ccc0b098f06943206"
+    },
+    "question/mcq-817fa9806edbdabac94edf80/opening@4ee946460aea5b6ce9fa712f70bf44632a52a2f3dfca59c1ae78fb7e90e5cf8e": {
+      "source": "guidelines/PHQ-instruction-manual-Pfizer-phqscreeners.pdf",
+      "locator": "PDF p. 2",
+      "firstSix": "For the ultra-brief measures PHQ-2 and",
+      "sha256": "caf6f10e161aa008339153b75c907e19e91700b878bc1385f099559178845144"
+    },
+    "question/mcq-817fa9806edbdabac94edf80/option/0@c87314d8fdd5de74b1d2935cff56af67f89b40bdebfdc0bdc0d10af0d18669ff": {
+      "source": "Hazzard 8e",
+      "locator": "p. 176",
+      "firstSix": "Screening for depression is recommended annually",
+      "sha256": "16ffb22bd2838f50bd2c1cba9b4c18f53b4fbe49d93c3d8ccc0b098f06943206"
+    },
+    "question/mcq-817fa9806edbdabac94edf80/option/1@5c19dcd577e632fa7bdfe9eb070e16ec409f997e6c2a1a519bb766122ff4d36c": {
+      "source": "Hazzard 8e",
+      "locator": "p. 176",
+      "firstSix": "The older adult may also describe",
+      "sha256": "b57a571f0244eabe5eb41b4346139727a04a2daaf981ba20abdcf9ade490ccf4"
+    },
+    "question/mcq-817fa9806edbdabac94edf80/option/2@41f423f248d1e9030f42ee3181beadf3b20d1dc6ef88928168889663a46c9ed0": {
+      "source": "guidelines/PHQ-instruction-manual-Pfizer-phqscreeners.pdf",
+      "locator": "PDF p. 2",
+      "firstSix": "For the ultra-brief measures PHQ-2 and",
+      "sha256": "caf6f10e161aa008339153b75c907e19e91700b878bc1385f099559178845144"
+    },
+    "question/mcq-817fa9806edbdabac94edf80/option/3@5be52f011ffe7250fc2daedca71b428a7a76847707e9e8c37f736f20e817e6c8": {
+      "source": "guidelines/PHQ-instruction-manual-Pfizer-phqscreeners.pdf",
+      "locator": "PDF p. 2",
+      "firstSix": "For the ultra-brief measures PHQ-2 and",
+      "sha256": "caf6f10e161aa008339153b75c907e19e91700b878bc1385f099559178845144"
+    },
+    "question/mcq-817fa9806edbdabac94edf80/trap@dcb141bc61970361e8902b0fdfbe64bf0c55a5d0cfe033a464fb18455eb3a322": {
+      "source": "Hazzard 8e",
+      "locator": "p. 176",
+      "firstSix": "Screening for depression is recommended annually",
+      "sha256": "16ffb22bd2838f50bd2c1cba9b4c18f53b4fbe49d93c3d8ccc0b098f06943206"
     },
     "question/mcq-88c4378e0c63d9e3a8f15e19/opening@462401e5f94e95aae749ac9f650a09ed8c3698650607f76c294542a505619426": {
       "source": "guidelines/eScholarship-1zd719dv-Postuma-2015-MDS-PD-clinical-diagnostic-criteria-fulltext.pdf",
@@ -83585,6 +83519,18 @@
       "locator": "section: dosage_and_administration",
       "firstSix": "A minimum of 1 week of",
       "sha256": "c0db90cd25dbe7318b3c5a988f9044bc104dd332bca796470917505ef24147bb"
+    },
+    "question/mcq-90067097ec7b2645a9419da4/option/2@43a969386edba07db3a9cac9640d311dacdbb6e5003751c493e71bea35b2e04a": {
+      "source": "exam-cited/Dementia - Vascular dementia VasCog-2 criteria 2025.pdf",
+      "locator": "PDF p. 5",
+      "firstSix": "Guidance Onset is abrupt and cognitive",
+      "sha256": "763a3bf59893aea6cb6bcf73ac807ab6100896575ed610c28cac4ce61fbe173b"
+    },
+    "question/mcq-90067097ec7b2645a9419da4/option/3@36068712e72aeff96c8940f66bbfe717072eda6f200f31421c3c8312712fdb11": {
+      "source": "exam-cited/Dementia - Vascular dementia VasCog-2 criteria 2025.pdf",
+      "locator": "PDF p. 5",
+      "firstSix": "Multiple strokes may be associated with",
+      "sha256": "734830dc20c71150ff39bc432aaab7c80b99f65a7c7af84668c1f90a51f20f07"
     },
     "question/mcq-906dd2b6568804b1e8cc6b83/opening@32363c9bc6ea71cf75a5d4df8243c8ac499ba0bfa268b56c2a05198118cb4a7c": {
       "source": "guidelines/PMC3268003-Montine-AD-neuropathology-2012-fulltext.xml",
@@ -84006,6 +83952,36 @@
       "firstSix": "Central nervous system Antidepressants with strong",
       "sha256": "db67364dc54ff6e9e46ec5247314ccea269935a73f4ed38bd2eb19f91266e2d7"
     },
+    "question/mcq-9ca5cbaa265a3805e0e05017/option/0@9df74f6afc56d0c29df539df8d9ca0ed1a26ab903e15ab881e3b76076db5c31e": {
+      "source": "exam-cited/Dementia - Vascular dementia VasCog-2 criteria 2025.pdf",
+      "locator": "PDF p. 4",
+      "firstSix": "Guidance The test performance is typically",
+      "sha256": "f9ecdc6a0b5f853c85d527a023bf0b8a70e9d6206919701e5e11790ee11c22f1"
+    },
+    "question/mcq-9ca5cbaa265a3805e0e05017/option/1@161850aef7aa7ab37dd24b0d224e337179a1cadfffb1fad3c28be42e3e4581ef": {
+      "source": "exam-cited/Dementia - Vascular dementia VasCog-2 criteria 2025.pdf",
+      "locator": "PDF p. 4",
+      "firstSix": "B The cognitive deficits are not",
+      "sha256": "dd5fd2d4f83b2854a913668347605f97e40cd3a1b42125866b0a60e89153e4fe"
+    },
+    "question/mcq-9ca5cbaa265a3805e0e05017/option/2@edd55f00ca9d7e78f5e4a37b5b924f479d5a8e6588b0c33a12a1fec7bfa9d7d5": {
+      "source": "exam-cited/Dementia - Vascular dementia VasCog-2 criteria 2025.pdf",
+      "locator": "PDF p. 4",
+      "firstSix": "a The equivalent clinical evaluation should",
+      "sha256": "bb8d6155be1f3d671b01befb33196e13b6481a1e115d1b81db055da009f60cec"
+    },
+    "question/mcq-9ca5cbaa265a3805e0e05017/option/3@c738dea3646ef5530da5e66549b3066798aecc089e20d8cdd1adaceecd46e3b8": {
+      "source": "exam-cited/Dementia - Vascular dementia VasCog-2 criteria 2025.pdf",
+      "locator": "PDF p. 4",
+      "firstSix": "B The cognitive deficits in isolation",
+      "sha256": "da5ce985ceebe6bf7c5f84ee76ef7fa4c28f1d4c6f2c0d8322c1f6739de25803"
+    },
+    "question/mcq-9ca5cbaa265a3805e0e05017/trap@f97114d952c3104e50a5ce937236639c984c40f6d84d1a717dc0593a95ad53df": {
+      "source": "exam-cited/Dementia - Vascular dementia VasCog-2 criteria 2025.pdf",
+      "locator": "PDF p. 4",
+      "firstSix": "b Appropriate norms should include where",
+      "sha256": "94c69dfd2eb0bdb602ac9b1caeba1b41288f297db48e228be769d7373490f617"
+    },
     "question/mcq-9f63cc6cc65463643f15d415/opening@5b7a0655861a84292b1ff06eea529572cc5ad416e7c879a56b53d440ab8a2121": {
       "source": "guidelines/PMC11403384-WHS-pressure-ulcer-guidelines-2023-update-fulltext.xml",
       "locator": "section: SURGICAL TREATMENT",
@@ -84191,6 +84167,54 @@
       "locator": "section: History of mood and/or behavioral symptoms",
       "firstSix": "Each item rated 0 absent 1",
       "sha256": "864846b97831dc24f55502bc7445ade24ad5297bcb2c2d779d10191aec57a918"
+    },
+    "question/mcq-a5d2c920f5d5cc17b96e37ab/opening@8bb11d002da571e78623d96052bdd31a4cede925144b318042ceb69a04b6f89e": {
+      "source": "Hazzard 8e",
+      "locator": "p. 870",
+      "firstSix": "A patient with PD who develops",
+      "sha256": "0b93cfe0b3242557d40a505deddcc4e28caf1cb78d31567840e7a45a9548f52a"
+    },
+    "question/mcq-a5d2c920f5d5cc17b96e37ab/opening@a5c3caa450708a4ed9b40079eacf76f3250bf36b973d7bffb909b0c516d50e4c": {
+      "source": "Hazzard 8e",
+      "locator": "p. 870",
+      "firstSix": "Current Movement Disorder Society task force",
+      "sha256": "43f80fe0b50977c4e113f2eaca9037519117458585eed4c10c19cbc5ff110d7d"
+    },
+    "question/mcq-a5d2c920f5d5cc17b96e37ab/option/0@1cab9e4a1187a0f1de3cd5214c47874946646d0f0bb0e121b422e882823293b4": {
+      "source": "Hazzard 8e",
+      "locator": "p. 870",
+      "firstSix": "A patient with PD who develops",
+      "sha256": "0b93cfe0b3242557d40a505deddcc4e28caf1cb78d31567840e7a45a9548f52a"
+    },
+    "question/mcq-a5d2c920f5d5cc17b96e37ab/option/1@ecf23b86afc5742cff93a408c9c395462e47ba32579c7e7fc01dc289292892b4": {
+      "source": "Hazzard 8e",
+      "locator": "p. 870",
+      "firstSix": "PD-mild cognitive impairment PD-MCI similar to",
+      "sha256": "2efde53a09ca9f3af9171fef61b7637d650249cc3697518f3886b063f32309e4"
+    },
+    "question/mcq-a5d2c920f5d5cc17b96e37ab/option/2@76dd81ae27bc2d9dc98de195622aada6a9fc49ef0c0b69a1a2c5cb50b0bc991a": {
+      "source": "Hazzard 8e",
+      "locator": "p. 870",
+      "firstSix": "Current Movement Disorder Society task force",
+      "sha256": "43f80fe0b50977c4e113f2eaca9037519117458585eed4c10c19cbc5ff110d7d"
+    },
+    "question/mcq-a5d2c920f5d5cc17b96e37ab/option/3@60740a37b3acd0197b3760d5559e26cadc93bcfc658e62e23afaa1ec68f5f12d": {
+      "source": "Hazzard 8e",
+      "locator": "p. 867",
+      "firstSix": "On neuropsychological examination verbal and visual",
+      "sha256": "21390c3e0951d33399d5861ba46cdf60d50b5670e504385d9be2341e0a1ae3c9"
+    },
+    "question/mcq-a5d2c920f5d5cc17b96e37ab/option/3@c9403ecb4471e98ebe505dae25d56a51ae33b8f707840bd4a2a1525912100395": {
+      "source": "Hazzard 8e",
+      "locator": "p. 870",
+      "firstSix": "PDD is often characterized by worsening",
+      "sha256": "c32ec43de48ef8590b43f4ed735cd299634411a290d3bd690d4538b3714a56be"
+    },
+    "question/mcq-a5d2c920f5d5cc17b96e37ab/trap@1bbd9ac3cb892dcd6abaf2a04b12757516897ef1fe29971eb98d1cd055330397": {
+      "source": "Hazzard 8e",
+      "locator": "p. 870",
+      "firstSix": "A patient with PD who develops",
+      "sha256": "0b93cfe0b3242557d40a505deddcc4e28caf1cb78d31567840e7a45a9548f52a"
     },
     "question/mcq-a64c0e3f89d10e437b79fca0/opening@37e4717cc9fd02de827f0059325eff9546b7aa34fad690d21a0fd4ea1d492637": {
       "source": "law/חוק הכשרות המשפטית והאפוטרופסות, תשכ_ב-1962.pdf",
@@ -84528,6 +84552,54 @@
       "firstSix": "For descriptive purposes ZBI total scores",
       "sha256": "8840af4cc21542a83c0328257ed299043015c77ff73520bd211e91dc8837ef34"
     },
+    "question/mcq-b4fa6fc48457f06a9a03ab39/opening@508e33e7c3910cbdf858d23dfe92438a1e6f05b2127e6bbc4dfe8efc4cd5aa65": {
+      "source": "Hazzard 8e",
+      "locator": "p. 860",
+      "firstSix": "Overall there is little evidence that",
+      "sha256": "f1f2341b7e438301ec727ed4c1afe01fa32e6bbdb803fbf735f4b268a2a80b5a"
+    },
+    "question/mcq-b4fa6fc48457f06a9a03ab39/opening@6d7bb316dd03b7a769225ed1b3c3417ef4f6b02ebda079be26d24e753c769ad4": {
+      "source": "Hazzard 8e",
+      "locator": "p. 860",
+      "firstSix": "In addition although supplementation of vitamin",
+      "sha256": "c262ae31379a3666b9654f24faad1c967930d14ece82661803a6aaf62e50cc3b"
+    },
+    "question/mcq-b4fa6fc48457f06a9a03ab39/option/0@6e77364f3cc7296f659418c84a817f670606904e2332c2b92cdc236e73f07571": {
+      "source": "Hazzard 8e",
+      "locator": "p. 860",
+      "firstSix": "Nonetheless among older adults with cognitive",
+      "sha256": "14a5a2cd25da3cc73d49461b9d941ea7922f1ff54502cc92ead1732ee13d3a13"
+    },
+    "question/mcq-b4fa6fc48457f06a9a03ab39/option/1@482d8aebc935796e3500cb570797808444bc8899896e8f2c3d4bf2346497effa": {
+      "source": "Hazzard 8e",
+      "locator": "p. 860",
+      "firstSix": "Overall there is little evidence that",
+      "sha256": "f1f2341b7e438301ec727ed4c1afe01fa32e6bbdb803fbf735f4b268a2a80b5a"
+    },
+    "question/mcq-b4fa6fc48457f06a9a03ab39/option/2@f57bd066e106cedd61184d7811be5e335e1acf03bc1b77dd35f5314156569301": {
+      "source": "Hazzard 8e",
+      "locator": "p. 860",
+      "firstSix": "In addition although supplementation of vitamin",
+      "sha256": "c262ae31379a3666b9654f24faad1c967930d14ece82661803a6aaf62e50cc3b"
+    },
+    "question/mcq-b4fa6fc48457f06a9a03ab39/option/3@cc4aef7fc2763062ae56aa0374fe8c0cad45eeb339ab6af309b03c52362f9383": {
+      "source": "guidelines/NICE-NG97-2018-dementia-assessment-management-support.pdf",
+      "locator": "PDF p. 22",
+      "firstSix": "1.4.6 Do not offer ginseng vitamin",
+      "sha256": "5218bddb7698df9810e81fd2f5d2430a69688f3c9c2c01061251fc8fb41e239a"
+    },
+    "question/mcq-b4fa6fc48457f06a9a03ab39/trap@35285707115f1ad9d22ad93083d8b305fffb4c7904817e1ad6551e4616655906": {
+      "source": "guidelines/PubMed-24381967-Dysken-2014-JAMA-TEAM-AD-vitamin-E-memantine-abstract.txt",
+      "locator": "section: RESULTS",
+      "firstSix": "Over the mean SD follow-up of",
+      "sha256": "e0ff94f1417a5af9a9aea79944cd5ffb93f16b067574687b0e1d786cf7d55d73"
+    },
+    "question/mcq-b4fa6fc48457f06a9a03ab39/trap@9bcd992010d772433a90b3befc4ab50510a2715bb040830630bdaf509bcaf5fc": {
+      "source": "Hazzard 8e",
+      "locator": "p. 860",
+      "firstSix": "Overall there is little evidence that",
+      "sha256": "f1f2341b7e438301ec727ed4c1afe01fa32e6bbdb803fbf735f4b268a2a80b5a"
+    },
     "question/mcq-b56c5272ef1d1ca224d3f186/opening@62b94d5acf3926f1400d5b2b1d1b6e933cd9a24b02a91068904d1721c7fda03c": {
       "source": "Hazzard 8e",
       "locator": "p. 921",
@@ -84636,6 +84708,42 @@
       "firstSix": "50-1605A 1126 National Center 7272 Greenville",
       "sha256": "b56c3bc8ffb5413f5b3ca1b8c77fd8478e057d8cd3693a3635ed36588305abcd"
     },
+    "question/mcq-b6f19b0f1419e117adf922d8/opening@688cdb5a4dd3666b1cebedcdf1a4c675e65e50a438f89c63a2ae1280f674f86f": {
+      "source": "Hazzard 8e",
+      "locator": "p. 854",
+      "firstSix": "TABLE 57-1 COGNITIVE EFFECTS OF NORMAL",
+      "sha256": "e50505984260e944fcd82628b28c6197f7b3ae06dac1ef38bcfa9cc893f05080"
+    },
+    "question/mcq-b6f19b0f1419e117adf922d8/option/0@1ff3a53bb255cc84e8b7ab2cdecc06263bc2ef64e49525060dcc9d12c78bb891": {
+      "source": "Hazzard 8e",
+      "locator": "p. 854",
+      "firstSix": "TABLE 57-1 COGNITIVE EFFECTS OF NORMAL",
+      "sha256": "e50505984260e944fcd82628b28c6197f7b3ae06dac1ef38bcfa9cc893f05080"
+    },
+    "question/mcq-b6f19b0f1419e117adf922d8/option/1@469016c5a8230169e7a4d3a716386c7f7ca3f558e819e13252357863b1091a90": {
+      "source": "Hazzard 8e",
+      "locator": "p. 869",
+      "firstSix": "On these types of assessments scores",
+      "sha256": "fefc7bab7647f85a0ed221ba36d331f065f937b0189f3296f488c3c72636eae2"
+    },
+    "question/mcq-b6f19b0f1419e117adf922d8/option/2@376225f17447e9c8a472523876f830a0e82122f9c9fcfad866ce0a8105c6a5ad": {
+      "source": "Hazzard 8e",
+      "locator": "p. 862",
+      "firstSix": "The NIA/AA criteria for AD dementia",
+      "sha256": "34c1d33c1b3e598c0bc6ced76533ee1c47e561de83fe378f117cb0ef6121fba3"
+    },
+    "question/mcq-b6f19b0f1419e117adf922d8/option/3@82181574bd034262b4b3623513249e837328a95211489b2daebb8e8879d854c1": {
+      "source": "Hazzard 8e",
+      "locator": "p. 854",
+      "firstSix": "Thus it is important to assess",
+      "sha256": "c10537285f6cb43ef9958050f4dd85b9ed3fd47ab8f012fb20408d152abb8896"
+    },
+    "question/mcq-b6f19b0f1419e117adf922d8/trap@3c1875ca23cdc93d6aab8c302cb14e62a5c42d551317f9da5ba43d782489c791": {
+      "source": "Hazzard 8e",
+      "locator": "p. 869",
+      "firstSix": "On these types of assessments scores",
+      "sha256": "fefc7bab7647f85a0ed221ba36d331f065f937b0189f3296f488c3c72636eae2"
+    },
     "question/mcq-b73262804959fc6937caaaf4/opening@37f22eb803a177ae53272625fd25b459322fb480aa8cc854c44d9a5799ad0c5d": {
       "source": "Hazzard 8e",
       "locator": "p. 686",
@@ -84689,6 +84797,60 @@
       "locator": "p. 686",
       "firstSix": "The injury is not restaged unless",
       "sha256": "385a2aadd2f5f9155836650f033d0543307bbde9d1423a0a2bdfc4b65356c512"
+    },
+    "question/mcq-b75876f6594beb483f5f5e32/opening@b9c42934c192ac275fd181e2c54a102f2664e2a92b71d4676dc4d949da6b6b18": {
+      "source": "Hazzard 8e",
+      "locator": "p. 874",
+      "firstSix": "The FTD-MND syndrome is typically characterized",
+      "sha256": "38428a5034e8b2372dec625f49b18def7abdb671a36fc8a66b80714e3b53f340"
+    },
+    "question/mcq-b75876f6594beb483f5f5e32/opening@e72b721f737dd420450a50520c0ca71de470efbf88cb1440a3ab103fee8d1f6d": {
+      "source": "Hazzard 8e",
+      "locator": "p. 874",
+      "firstSix": "Early bulbar involvement can also lead",
+      "sha256": "99a6ad33d62033438c38ce007158ef849a53b46c93d2acf31f21f51aa134a408"
+    },
+    "question/mcq-b75876f6594beb483f5f5e32/option/0@d768c51d14485d6c579eeeb7dec6d69d40854e52a0280cfd316daf491b0e7c5d": {
+      "source": "Hazzard 8e",
+      "locator": "p. 874",
+      "firstSix": "CBS is characterized by progressive asymmetric",
+      "sha256": "b842f19958b9fd084cb5ce6ef58d81a954ff0cf4c1921b379d590908bebe8c0b"
+    },
+    "question/mcq-b75876f6594beb483f5f5e32/option/1@960ae423d41dae1a04452bce73eb722ce9af3886c2e40503b77e59ffb32068da": {
+      "source": "Hazzard 8e",
+      "locator": "p. 874",
+      "firstSix": "The FTD-MND syndrome is typically characterized",
+      "sha256": "38428a5034e8b2372dec625f49b18def7abdb671a36fc8a66b80714e3b53f340"
+    },
+    "question/mcq-b75876f6594beb483f5f5e32/option/2@2a514c9a6e14f99c7c1edde414373ad32b013128d049d8aee77919a6a6149398": {
+      "source": "Hazzard 8e",
+      "locator": "p. 874",
+      "firstSix": "A core feature of the disorder",
+      "sha256": "52c1eb1cd46e0955b7331528408049b8a47dc5ede36ae65156a275b697315a63"
+    },
+    "question/mcq-b75876f6594beb483f5f5e32/option/2@b0884ff54d3468b064199b28d046198fe988f331b1dc5a164269280d9b85dec6": {
+      "source": "Hazzard 8e",
+      "locator": "p. 874",
+      "firstSix": "Patients also present with postural instability",
+      "sha256": "0fee61af79205d1a0b1fe662b6dd9bff4ddd5ac26a17a1f4fe026f6c9ff999ec"
+    },
+    "question/mcq-b75876f6594beb483f5f5e32/option/3@bccd01ebd4928fa61f8c2205a7d6fc717ddaf16905680872725de8eda0f0a43a": {
+      "source": "Hazzard 8e",
+      "locator": "p. 873",
+      "firstSix": "Progressive Nonfluent/Agrammatic Aphasia Progressive nonfluent/agrammatic aphasia",
+      "sha256": "b65d0053669daafa9c6aab4a0ce56d6d0da387c1c170a39bbb232ac9243e9bc4"
+    },
+    "question/mcq-b75876f6594beb483f5f5e32/option/3@eca67e4cbbfc594959554889f31752b662886a7a6eacbdeaed7bda11f534c597": {
+      "source": "Hazzard 8e",
+      "locator": "p. 874",
+      "firstSix": "Early bulbar involvement can also lead",
+      "sha256": "99a6ad33d62033438c38ce007158ef849a53b46c93d2acf31f21f51aa134a408"
+    },
+    "question/mcq-b75876f6594beb483f5f5e32/trap@5bba9e5600330b331185c66b51ebfcd55295fb3a369c454e1da12fa751093662": {
+      "source": "Hazzard 8e",
+      "locator": "p. 874",
+      "firstSix": "Early bulbar involvement can also lead",
+      "sha256": "99a6ad33d62033438c38ce007158ef849a53b46c93d2acf31f21f51aa134a408"
     },
     "question/mcq-b9983e94a22844d943f2d0f4/opening@5075d28b7fbd84bdcecff827a84f0341958d03e0adc65b3e69c411fdaf35c0d8": {
       "source": "guidelines/FDA-label-Wellbutrin-XL-bupropion-Bausch-2026-openFDA.json",
@@ -85038,6 +85200,48 @@
       "firstSix": "The generation of Aβ from APP",
       "sha256": "53fa74207364f9286450917fb97f0d245af291e8327147ca514177f87ed79dd8"
     },
+    "question/mcq-c4f45ba0125c755ad95a4b8a/opening@16a8ef88b9578a0db72083c365907a8ea28f1b80ba6f80ba767fb794b5ae39b3": {
+      "source": "Hazzard 8e",
+      "locator": "p. 840",
+      "firstSix": "Indeed the neuronal/synaptic loss of the",
+      "sha256": "870a9c86ba2f82d8abd1650b7859f2487acde23dc5cf3353fe515aabafbfa18f"
+    },
+    "question/mcq-c4f45ba0125c755ad95a4b8a/opening@3653c904fba0047c8c3a4d6cd588de8cd8a287d92947bf8644ea7b36c354456e": {
+      "source": "Hazzard 8e",
+      "locator": "p. 840",
+      "firstSix": "The synaptic loss and the number/distribution",
+      "sha256": "576b24b9cf41dc0d8dbfe3e7fec5720805e82e5dff0edc6b9770da84b4e630d4"
+    },
+    "question/mcq-c4f45ba0125c755ad95a4b8a/option/0@53355a1b0697b5bdea5781dbc06245abfde57de7fadb9f0e7c6b3f643a2594d7": {
+      "source": "Hazzard 8e",
+      "locator": "p. 839",
+      "firstSix": "A consistent feature of brain aging",
+      "sha256": "d9f7831eeaadb1723d66c96c4b905ba75286144597863902a6b113abacb31323"
+    },
+    "question/mcq-c4f45ba0125c755ad95a4b8a/option/1@88afb68fdb716028ea4374ef909b955669517297ee1df94d8e893930a1aa40f4": {
+      "source": "Hazzard 8e",
+      "locator": "p. 840",
+      "firstSix": "Although still under debate it is",
+      "sha256": "25f58d188a164aba7238155824d10a6b8fce4052a8cf643b4af4bee6e85162e9"
+    },
+    "question/mcq-c4f45ba0125c755ad95a4b8a/option/2@fbd5ee7fe532cc6e20303df7beb3828265006cfb6b12990e685ca304ca82f8d2": {
+      "source": "Hazzard 8e",
+      "locator": "p. 837",
+      "firstSix": "Structural changes Figure 56-3 are diffuse",
+      "sha256": "a9285d4c75f0e19eac616c636999c6c8640e0bd99eb4ffdee89149cea0805019"
+    },
+    "question/mcq-c4f45ba0125c755ad95a4b8a/option/3@b8eb89a76af1e5ce9fdc63fd33c4a946ccb44ceed8218eaa8780aecf54768c09": {
+      "source": "Hazzard 8e",
+      "locator": "p. 840",
+      "firstSix": "Indeed the neuronal/synaptic loss of the",
+      "sha256": "870a9c86ba2f82d8abd1650b7859f2487acde23dc5cf3353fe515aabafbfa18f"
+    },
+    "question/mcq-c4f45ba0125c755ad95a4b8a/trap@a38580f645d51d5fabb1df191192de2d8c1706c3693baebefdaf9b24368f7627": {
+      "source": "Hazzard 8e",
+      "locator": "p. 840",
+      "firstSix": "Although still under debate it is",
+      "sha256": "25f58d188a164aba7238155824d10a6b8fce4052a8cf643b4af4bee6e85162e9"
+    },
     "question/mcq-c6c1e434afdb641736f42f77/opening@05220e073f2e4b52dfdf9c23c24b7cb60e9e97e301d82dc7fc06eec73aac75c8": {
       "source": "guidelines/PMC5516529-Hoglinger-2017-MDS-PSP-criteria-with-tables.html",
       "locator": "section: TABLE 4.",
@@ -85067,6 +85271,48 @@
       "locator": "section: TABLE 4.",
       "firstSix": "Postural instability P1 Repeated unprovoked falls",
       "sha256": "825ed73d342b09cba56686540facd910f7388b046e49ad16413679554579e174"
+    },
+    "question/mcq-c775f4a6b0a67768a1e99c64/opening@6478d4de56aea886f1a7a3a8175ed1a377391158b7adb7b0df4b134822cdedd2": {
+      "source": "guidelines/PMC5496518-McKeith-2017-DLB-fourth-consensus-fulltext.xml",
+      "locator": "section: REM sleep behavior disorder.",
+      "firstSix": "RBD is a parasomnia manifested by",
+      "sha256": "66cce2c683808e908d859fb4781a3583217c3ddbc769f2431252c38927a336dd"
+    },
+    "question/mcq-c775f4a6b0a67768a1e99c64/opening@ed23e7da707ff3226d741548e10e2eb2175d331822ed7bdac8c16f22af1b2c15": {
+      "source": "Hazzard 8e",
+      "locator": "p. 871",
+      "firstSix": "Dementia with Lewy bodies Current consensus",
+      "sha256": "eb16a25250ce0e2cca699b2d0bb4c2e9802ea402322aaee99f65741ca4da6191"
+    },
+    "question/mcq-c775f4a6b0a67768a1e99c64/option/0@ed5234308996cfde9ae1605c3155d4bb8882c9795905be8cd72cf041eb7d6f54": {
+      "source": "guidelines/PMC5496518-McKeith-2017-DLB-fourth-consensus-fulltext.xml",
+      "locator": "section: REM sleep behavior disorder.",
+      "firstSix": "It is particularly likely if dreams",
+      "sha256": "165c852c0c09c9ea78fbcaea85d659af66b918994bbe17536290102f4dfc4980"
+    },
+    "question/mcq-c775f4a6b0a67768a1e99c64/option/1@ce1c9de77ca28d2e13407c8d3c9921f28fc7ebfaa9b99b94b7f173c97e133e98": {
+      "source": "guidelines/PMC5496518-McKeith-2017-DLB-fourth-consensus-fulltext.xml",
+      "locator": "section: REM sleep behavior disorder.",
+      "firstSix": "It is particularly likely if dreams",
+      "sha256": "165c852c0c09c9ea78fbcaea85d659af66b918994bbe17536290102f4dfc4980"
+    },
+    "question/mcq-c775f4a6b0a67768a1e99c64/option/2@80d1e6bd69abc937e32711f9108fab8e2115027df060c84cef60541bde41d6b4": {
+      "source": "guidelines/PMC5496518-McKeith-2017-DLB-fourth-consensus-fulltext.xml",
+      "locator": "section: REM sleep behavior disorder.",
+      "firstSix": "It is particularly likely if dreams",
+      "sha256": "165c852c0c09c9ea78fbcaea85d659af66b918994bbe17536290102f4dfc4980"
+    },
+    "question/mcq-c775f4a6b0a67768a1e99c64/option/3@dee32eb821e2a6bc16999491b6a658ab40c684db2c11d4f275a078c717a53232": {
+      "source": "guidelines/PMC5496518-McKeith-2017-DLB-fourth-consensus-fulltext.xml",
+      "locator": "section: REM sleep behavior disorder.",
+      "firstSix": "RBD is a parasomnia manifested by",
+      "sha256": "66cce2c683808e908d859fb4781a3583217c3ddbc769f2431252c38927a336dd"
+    },
+    "question/mcq-c775f4a6b0a67768a1e99c64/trap@038c87a0786f6e8acf19d62c4c20a9a3989d36fab3f3b2df927414c41b9e22f5": {
+      "source": "guidelines/PMC5496518-McKeith-2017-DLB-fourth-consensus-fulltext.xml",
+      "locator": "section: REM sleep behavior disorder.",
+      "firstSix": "It is particularly likely if dreams",
+      "sha256": "165c852c0c09c9ea78fbcaea85d659af66b918994bbe17536290102f4dfc4980"
     },
     "question/mcq-c783fc21af0589c9f2673711/opening@0e15b5c02bb43d0f8d9bb57b476bf32ee58431126d9559e1dd9e0034f52533e1": {
       "source": "Hazzard 8e",
@@ -85175,6 +85421,60 @@
       "locator": "section: Indicative biomarkers.",
       "firstSix": "Probable DLB should not be diagnosed",
       "sha256": "ce71cb74dbd6fcbb4d2bbbf2fc22c361c6b84aa38d3c017475e45a4ba221cf8f"
+    },
+    "question/mcq-cce424708f549f2899a22939/option/2@1c85e36e3d5adb429a38d4f71cb6738551233cc61b85c2d8c4146c6438089849": {
+      "source": "exam-cited/Dementia - Vascular dementia VasCog-2 criteria 2025.pdf",
+      "locator": "PDF p. 6",
+      "firstSix": "Multiple or Mixed Causation Multifactorial or",
+      "sha256": "4105d18e8dd8058aecfc69e4884c2476e831a04cd62ab732e58510923a318e06"
+    },
+    "question/mcq-cce424708f549f2899a22939/option/3@e906f3e6221d920156129297dc90d46e3a236333e88df4f10029d243ae735b73": {
+      "source": "exam-cited/Dementia - Vascular dementia VasCog-2 criteria 2025.pdf",
+      "locator": "PDF p. 6",
+      "firstSix": "Multiple or Mixed Causation Multifactorial or",
+      "sha256": "4105d18e8dd8058aecfc69e4884c2476e831a04cd62ab732e58510923a318e06"
+    },
+    "question/mcq-ce4ac02790d86396214cba3b/opening@725aeffd785518df385be8a631d8ab1deacb4e88bfc6bf6cdf9bc737708eeabd": {
+      "source": "guidelines/PMC8166432-Katz-2021-NINDS-TES-consensus-criteria-fulltext.html",
+      "locator": "section: Figure 1. Stepwise Process for Using the NINDS Consensus Diagnostic Criteria for Traumatic Encephalopathy Syndrome.",
+      "firstSix": "Core clinical features table 2 requires",
+      "sha256": "b6a89a86afe14ba2341bbfb000a262c1364f8a9aa955ec553fe1caec7a2c3ace"
+    },
+    "question/mcq-ce4ac02790d86396214cba3b/opening@eb9a47bac7a2206e8819bb69c820d3280ee4288c2cd151c9a14339ffa99b04ac": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1000",
+      "firstSix": "Definitive diagnosis of CTE can only",
+      "sha256": "bfad1326d162753e70804786a42da97aa23e6120fddc6554797ef78baa34b64f"
+    },
+    "question/mcq-ce4ac02790d86396214cba3b/option/0@ed169a012c8ad22b29688b523e1983bc41124e0b359e4c0b114031c1bf75278f": {
+      "source": "guidelines/PMC8166432-Katz-2021-NINDS-TES-consensus-criteria-fulltext.html",
+      "locator": "section: Figure 1. Stepwise Process for Using the NINDS Consensus Diagnostic Criteria for Traumatic Encephalopathy Syndrome.",
+      "firstSix": "Comorbid diagnosis of another neurodegenerative disease",
+      "sha256": "c08c30eca533bc0fe492b9b84cfd1d28bf37dd4692c5b0a8829d569884d613af"
+    },
+    "question/mcq-ce4ac02790d86396214cba3b/option/1@3e2e1c6a38fcde432a47ddb40dc9f4d755a5f1f4905a980a6f95dfb067e2b8f6": {
+      "source": "guidelines/PMC8166432-Katz-2021-NINDS-TES-consensus-criteria-fulltext.html",
+      "locator": "section: Figure 1. Stepwise Process for Using the NINDS Consensus Diagnostic Criteria for Traumatic Encephalopathy Syndrome.",
+      "firstSix": "Core clinical features table 2 requires",
+      "sha256": "b6a89a86afe14ba2341bbfb000a262c1364f8a9aa955ec553fe1caec7a2c3ace"
+    },
+    "question/mcq-ce4ac02790d86396214cba3b/option/2@0f6d03f098dc661f14b115b7116c768155bc1c0bfb27b74e0b37f743752d35c9": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1000",
+      "firstSix": "Definitive diagnosis of CTE can only",
+      "sha256": "bfad1326d162753e70804786a42da97aa23e6120fddc6554797ef78baa34b64f"
+    },
+    "question/mcq-ce4ac02790d86396214cba3b/option/3@be43af3f918a2d96508bf8842ab574206d3f05af88265270a489340d99c6d29a": {
+      "source": "guidelines/PMC8166432-Katz-2021-NINDS-TES-consensus-criteria-fulltext.html",
+      "locator": "section: Figure 1. Stepwise Process for Using the NINDS Consensus Diagnostic Criteria for Traumatic Encephalopathy Syndrome.",
+      "firstSix": "For those meeting criteria for TES",
+      "sha256": "2aa7814065ab5fd6b36e40aac93bc7a917d54ac53e715e07702e64692a966066"
+    },
+    "question/mcq-ce4ac02790d86396214cba3b/trap@df921b8d2ae5e9e427a54c96b6668a4d7e3e7adf4ecd491ed1df600267c9d60f": {
+      "source": "guidelines/PMC8166432-Katz-2021-NINDS-TES-consensus-criteria-fulltext.html",
+      "locator": "section: Figure 1. Stepwise Process for Using the NINDS Consensus Diagnostic Criteria for Traumatic Encephalopathy Syndrome.",
+      "firstSix": "Core clinical features table 2 requires",
+      "sha256": "b6a89a86afe14ba2341bbfb000a262c1364f8a9aa955ec553fe1caec7a2c3ace"
     },
     "question/mcq-cffe10956485d34b0b9134a4/opening@944ff79bfeced3f547b0f0470db58b6b24af5925b5d30a9ed57db32572d4e188": {
       "source": "exam-cited/Stroke rehab handbook 2020 - 7 Depression and community.pdf",
@@ -85626,6 +85926,24 @@
       "firstSix": "Clarifier Supported by Tier 3B evidence",
       "sha256": "e6b1c66c0e4b886dfc71c3261b68d3489bd6d38da96a397ee5e182a653b6d6be"
     },
+    "question/mcq-d8f17719b6f86881747faa74/option/1@5cead2fa9bd31f1a3f889484e8c44437fe8f9ba1d48c2f054a2fcab24779545e": {
+      "source": "exam-cited/Dementia - Alzheimer IWG criteria 2024.pdf",
+      "locator": "PDF p. 4",
+      "firstSix": "Differentiating Diagnostic Approaches to Alzheimer Disease",
+      "sha256": "6768fbcdbf0fad6aad0fcf7cb722b080153d37ca8022f433202a9ef7568c434e"
+    },
+    "question/mcq-d8f17719b6f86881747faa74/option/1@d0ac2b7555086c37a0efed57cb1df126c57cc93ba4659d88792f22a587b3fa37": {
+      "source": "exam-cited/Dementia - Alzheimer IWG criteria 2024.pdf",
+      "locator": "PDF p. 3",
+      "firstSix": "With currently available data the biomarker",
+      "sha256": "8c1c4790dd8653054fc687193eb59fc5005bbee6e5261a0ce849800731d946c0"
+    },
+    "question/mcq-d8f17719b6f86881747faa74/option/2@be5581a74e21db3e792f91b6fb720c939c8947a0d920a2eb1c9dea2588bdfb17": {
+      "source": "exam-cited/Dementia - Alzheimer IWG criteria 2024.pdf",
+      "locator": "PDF p. 4",
+      "firstSix": "Last the potential for diagnostic error",
+      "sha256": "8077ba271018257ec984edb665c661e8231cf7294774d58fa3a3ae6b982a91ac"
+    },
     "question/mcq-d99f7cd7a21e8b1578796752/opening@67d9dd3b13d3e5b32bbfdd2b9bbc7424e0f758d9ea3d6acec6c56a53c1739d3d": {
       "source": "Hazzard 8e",
       "locator": "p. 645",
@@ -85811,6 +86129,54 @@
       "locator": "PDF p. 33",
       "firstSix": "Total PAF calculation We incorporated the",
       "sha256": "b95da215d8a935999bec0b8f87e436b43c5d4b1f74baf257da41d1bf53f0dfd4"
+    },
+    "question/mcq-dc2493ff6fb55cbf9a4036c6/opening@a0064f1790694cee7595255a65661195763cb14b4f00a0554d6d9b8bd95dab8b": {
+      "source": "Hazzard 8e",
+      "locator": "p. 987",
+      "firstSix": "These patients exhibit profound echoic memory",
+      "sha256": "d745fa023595c402b7f1f6dc850a867d427b4475396e0cebc3df7ac3ac065fc7"
+    },
+    "question/mcq-dc2493ff6fb55cbf9a4036c6/opening@e328dc13c21a3647b58911e7f9628bbc4bdbc84cff54613c08ef5a09c634cea7": {
+      "source": "exam-cited/Dementia - Alzheimer IWG criteria 2024.pdf",
+      "locator": "PDF p. 3",
+      "firstSix": "This includes the prodromal mild cognitive",
+      "sha256": "3da967cf136bb897668cfdf7c2998aa39d72aa185f1ab87aaae2cbbff7bd444d"
+    },
+    "question/mcq-dc2493ff6fb55cbf9a4036c6/option/0@cbc57ea08db31e6f15b8b37441cdf5c345702b6489a2d116dfd2e7a69a15f8ce": {
+      "source": "exam-cited/Dementia - Alzheimer IWG criteria 2024.pdf",
+      "locator": "PDF p. 3",
+      "firstSix": "This includes the prodromal mild cognitive",
+      "sha256": "3da967cf136bb897668cfdf7c2998aa39d72aa185f1ab87aaae2cbbff7bd444d"
+    },
+    "question/mcq-dc2493ff6fb55cbf9a4036c6/option/1@d710566863a16f06e220b8b0d33342732f682d317f69493253aadd7a44dbbb13": {
+      "source": "Hazzard 8e",
+      "locator": "p. 988",
+      "firstSix": "Approximately 20 show TDP pathology usually",
+      "sha256": "c5441ce82099d35caf76fd46c260dda16149ae4cb6867b129dde1def8280ee6a"
+    },
+    "question/mcq-dc2493ff6fb55cbf9a4036c6/option/2@65f0f50f14a2a362d0d193c6652c3d4b28dd8a96b238e71a58be7aa93df0219e": {
+      "source": "Hazzard 8e",
+      "locator": "p. 988",
+      "firstSix": "Nonfluent Variant Primary Progressive Aphasia Patients",
+      "sha256": "ccab07f662bcab7cedfbc034375c11137febefe19a018ecd2a71a8019ebe09a1"
+    },
+    "question/mcq-dc2493ff6fb55cbf9a4036c6/option/3@6def1e6d5c8dc91b771d1a7916148e9d47f4f2bfdb97b7c663a49a91d2288357": {
+      "source": "exam-cited/Dementia - Alzheimer IWG criteria 2024.pdf",
+      "locator": "PDF p. 3",
+      "firstSix": "This includes the prodromal mild cognitive",
+      "sha256": "3da967cf136bb897668cfdf7c2998aa39d72aa185f1ab87aaae2cbbff7bd444d"
+    },
+    "question/mcq-dc2493ff6fb55cbf9a4036c6/option/3@8bc20e11646394d0774e71a58d0849a60a20c2886b21f62d695a716df94d36b8": {
+      "source": "exam-cited/Dementia - Alzheimer IWG criteria 2024.pdf",
+      "locator": "PDF p. 3",
+      "firstSix": "Specific clinical phenotypes common amnestic syndrome",
+      "sha256": "b87f2be0c3f1742aa1c71e6fc66be49b4176a649c42744caecc552d4dc7fbb17"
+    },
+    "question/mcq-dc2493ff6fb55cbf9a4036c6/trap@df8ccf0dac24d3d41f7a7baecc1c83bb12962a25d05da828fe283c2c1a1decf4": {
+      "source": "exam-cited/Dementia - Alzheimer IWG criteria 2024.pdf",
+      "locator": "PDF p. 3",
+      "firstSix": "This includes the prodromal mild cognitive",
+      "sha256": "3da967cf136bb897668cfdf7c2998aa39d72aa185f1ab87aaae2cbbff7bd444d"
     },
     "question/mcq-dec78682e7000b9d0b50bb85/opening@99d98a1a7ed7e84a1983ea6d7ab3e67196924942f84e6bb132d8375da0ed73ac": {
       "source": "guidelines/FDA-label-Celexa-citalopram-Allergan-2023-openFDA.json",
@@ -86117,6 +86483,102 @@
       "locator": "PDF p. 13",
       "firstSix": "30-degree lateral positioning may not be",
       "sha256": "7f412a31976ef42de58ff5e1fb7dee94882e912121d721ef2cf18bbc42582d5f"
+    },
+    "question/mcq-e3372496d06da5ca31254755/option/2@e0a5498992aefdebc8001090f97e76955727de40a6314cd4f59c9599996e8637": {
+      "source": "exam-cited/Dementia - Alzheimer IWG criteria 2024.pdf",
+      "locator": "PDF p. 3",
+      "firstSix": "Sporadic AD pathology biomarker changes genetic",
+      "sha256": "fe819c14c4fc24aa623be9df4c5ffb1eb506183dbeec622161ebf9802c02d4de"
+    },
+    "question/mcq-e3372496d06da5ca31254755/option/3@fcd55d91623d355551203ab0168ca5e5f1cd51873cf2b5ac7843e367b7a4fe2e": {
+      "source": "exam-cited/Dementia - Alzheimer IWG criteria 2024.pdf",
+      "locator": "PDF p. 3",
+      "firstSix": "With currently available data the biomarker",
+      "sha256": "8c1c4790dd8653054fc687193eb59fc5005bbee6e5261a0ce849800731d946c0"
+    },
+    "question/mcq-e4b0d8550c98df03a4de5b37/opening@7a844bf8a0f5dd3e29fcc5cf19cf37e787023323ff30c72a8d051175f5ff86d3": {
+      "source": "guidelines/NICE-NG98-hearing-loss-recommendations-2026.html",
+      "locator": "section: 1.1.2",
+      "firstSix": "If the hearing loss worsened rapidly",
+      "sha256": "f150d03d714b435c0637fa5226470f54f1ce31a814139604e59a20864d50082e"
+    },
+    "question/mcq-e4b0d8550c98df03a4de5b37/opening@eb1ddbe11af2e06a34e293b09b60da7c6be2241192a78dc482cc7f80f6425ae6": {
+      "source": "guidelines/NICE-NG98-hearing-loss-recommendations-2026.html",
+      "locator": "section: 1.1.2",
+      "firstSix": "If the hearing loss worsened rapidly",
+      "sha256": "f150d03d714b435c0637fa5226470f54f1ce31a814139604e59a20864d50082e"
+    },
+    "question/mcq-e4b0d8550c98df03a4de5b37/option/0@0b006fe4882186195d0d6d4e3b96fb5f79cae42bb67a5ee803df57883f777b9d": {
+      "source": "guidelines/NICE-NG98-hearing-loss-recommendations-2026.html",
+      "locator": "section: 1.1.2",
+      "firstSix": "If the hearing loss developed suddenly",
+      "sha256": "78a6c297b6fc3888ec9e27513f046b40d454804fefcbc386d8794c4017577ac1"
+    },
+    "question/mcq-e4b0d8550c98df03a4de5b37/option/1@a17f42430aa08c737fff43756952326c44708788abcb36868f5809618a487ef2": {
+      "source": "guidelines/NICE-NG98-hearing-loss-recommendations-2026.html",
+      "locator": "section: 1.7.1",
+      "firstSix": "Offer adults with hearing aids a",
+      "sha256": "322ec4d629d485b5ce8e7a3e8f91e304d2cd16153f26196bde5e9d9f25f2b24d"
+    },
+    "question/mcq-e4b0d8550c98df03a4de5b37/option/2@ed4e867148e714936f9c293fe59faca20c63dfb5a3fcacb213b701aa8a4e12da": {
+      "source": "guidelines/NICE-NG98-hearing-loss-recommendations-2026.html",
+      "locator": "section: 1.1.9",
+      "firstSix": "Consider referring adults with diagnosed dementia",
+      "sha256": "ad16eeb791b3f62bbc6bc72e8b0c1e66e51adbf903ba3d7461efc928b01f6898"
+    },
+    "question/mcq-e4b0d8550c98df03a4de5b37/option/3@95ae15fd82bfd661ae3cbc07fb73f14cd053bb961b238609c92437435094423d": {
+      "source": "guidelines/NICE-NG98-hearing-loss-recommendations-2026.html",
+      "locator": "section: 1.1.2",
+      "firstSix": "If the hearing loss worsened rapidly",
+      "sha256": "f150d03d714b435c0637fa5226470f54f1ce31a814139604e59a20864d50082e"
+    },
+    "question/mcq-e4b0d8550c98df03a4de5b37/trap@f14a66d035719591988f4349c849e2683bcc5022e784ff79061660e5de69c1e5": {
+      "source": "guidelines/NICE-NG98-hearing-loss-recommendations-2026.html",
+      "locator": "section: 1.1.2",
+      "firstSix": "If the hearing loss developed suddenly",
+      "sha256": "78a6c297b6fc3888ec9e27513f046b40d454804fefcbc386d8794c4017577ac1"
+    },
+    "question/mcq-e4c58541f823384b6cf465b6/opening@c7f617f51b97b0bfe071386db9be0e6e0ca1d2c16273cce6dec982897ae7a9b5": {
+      "source": "Hazzard 8e",
+      "locator": "p. 850",
+      "firstSix": "Furthermore the CSF Aβ42/Aβ40 ratio appears",
+      "sha256": "130b7f21ffd5c9f3f603514b90617df7ce87bc3b86b2e71b6874ba9460fc1a2c"
+    },
+    "question/mcq-e4c58541f823384b6cf465b6/opening@db9150bf999864503a75e5f104d59ed8cbfbcfd3c53ae40d0b5ef46b7660e8c9": {
+      "source": "Hazzard 8e",
+      "locator": "p. 850",
+      "firstSix": "Indeed the Aβ42/Aβ40 ratio shows higher",
+      "sha256": "b9e13269ac1d898c92b75d16d62bfe27844cc59c892688af427cfd930b511645"
+    },
+    "question/mcq-e4c58541f823384b6cf465b6/option/0@afc074e33292a25e8027c32c1267566c18d13c832627fad851cb82fedf130eba": {
+      "source": "Hazzard 8e",
+      "locator": "p. 850",
+      "firstSix": "Although CSF levels of total tau",
+      "sha256": "80048eeee66f32c14ff450d01f442dc4c9173bbef7e2138feb9b2b4bb34325b5"
+    },
+    "question/mcq-e4c58541f823384b6cf465b6/option/1@67554bfa80ebbc4eaca4541649727769ae741b2c7e57baf3961accf9d4f0c350": {
+      "source": "Hazzard 8e",
+      "locator": "p. 850",
+      "firstSix": "The predicting power of measuring CSF",
+      "sha256": "bb287ebd03b3c177530d980aaa8fcfd5bf363b720dfa2ddc5d1d42286a738dcf"
+    },
+    "question/mcq-e4c58541f823384b6cf465b6/option/2@f27ca09934ea800378b115daa8f856327d2644a38fda489d7aba30d621fb1f93": {
+      "source": "Hazzard 8e",
+      "locator": "p. 850",
+      "firstSix": "Both are cytosolic proteins and therefore",
+      "sha256": "8844fe6da37c43bbf6365ec273313654a8ab5baee19d992537782e1f9c517ed7"
+    },
+    "question/mcq-e4c58541f823384b6cf465b6/option/3@34ac456e11bf5c9ba9ec2660ba44bade84d4beef1f390aa83c60a1c810da8e32": {
+      "source": "Hazzard 8e",
+      "locator": "p. 850",
+      "firstSix": "Indeed decreased CSF Aβ42 levels are",
+      "sha256": "f0a0678e372b5b08ef9125929f072dc59757f8c2722d6448a0ab0bef3034810f"
+    },
+    "question/mcq-e4c58541f823384b6cf465b6/trap@331b522a9828d822a7299f3b966e528a370d636e1b3fbb7eb9c6a11ecc685cf7": {
+      "source": "Hazzard 8e",
+      "locator": "p. 850",
+      "firstSix": "Indeed decreased CSF Aβ42 levels are",
+      "sha256": "f0a0678e372b5b08ef9125929f072dc59757f8c2722d6448a0ab0bef3034810f"
     },
     "question/mcq-e86c4148c805cb086285eed5/opening@c9d0547822c2666030faf139e50b57fd9308321420b583974892be5a307bfa3d": {
       "source": "guidelines/Spasovski-2014-EJE-hyponatraemia-guideline-fulltext.pdf",
@@ -86460,6 +86922,48 @@
       "firstSix": "Presence of red flags counterbalanced by",
       "sha256": "732449ba4ddd2ae9fed928de55370694244db65349f436b49adee2b1b478e288"
     },
+    "question/mcq-f165dca9c56a9bbc8b8e7b4c/opening@7133cdc68364103ea89343a4d623a2873d593419e33615f031c7bb251538c9c7": {
+      "source": "Hazzard 8e",
+      "locator": "p. 869",
+      "firstSix": "Serial neuropsychological assessments are also helpful",
+      "sha256": "eae467d96693ae020e1f94cc5d9731974551e5d20a530c3545dbc2849c9c8f6c"
+    },
+    "question/mcq-f165dca9c56a9bbc8b8e7b4c/opening@91680f8eb306be20f71ebe1bcd25067564c7dd7774802c4155da764f8113b3ba": {
+      "source": "Hazzard 8e",
+      "locator": "p. 869",
+      "firstSix": "Because of the heterogeneity inherent to",
+      "sha256": "bb04e36e74af01a23922eb65ab74d9e2bbc76ba6842c8920af95dc983d0cb4d3"
+    },
+    "question/mcq-f165dca9c56a9bbc8b8e7b4c/option/0@3366e2c2204d8be1a96a6ee647646c5aee0080e18070e5f3099c240f611c952a": {
+      "source": "Hazzard 8e",
+      "locator": "p. 869",
+      "firstSix": "While cognitive screeners can detect certain",
+      "sha256": "f95959ba836c8e4a9ee5e26cf6c01e1b7a5706b13db4d9a7b70fb0eeec33731d"
+    },
+    "question/mcq-f165dca9c56a9bbc8b8e7b4c/option/1@5663d998cd534f1ae8bc1e7932d2aa6a5ad026844ad58d1bb0e45a3a281a858b": {
+      "source": "Hazzard 8e",
+      "locator": "p. 869",
+      "firstSix": "In contrast a comprehensive neuropsychological evaluation",
+      "sha256": "ee3dfb90558b1c9c2619cae27160ba42d820db027f7a8fd49e12dfc58a361557"
+    },
+    "question/mcq-f165dca9c56a9bbc8b8e7b4c/option/2@ee39ea73cd00afa34592ffdd1a83f5c7221db70b6e4908667f0549bc5ad86b93": {
+      "source": "Hazzard 8e",
+      "locator": "p. 869",
+      "firstSix": "Progression to AD is also thought",
+      "sha256": "6729bb6eeb53736d07a75dd25ea5d1bad7811432d04b3d6c77c3be4414e4514b"
+    },
+    "question/mcq-f165dca9c56a9bbc8b8e7b4c/option/3@fad49cdb5502f7375a1b47837d1deabceade6bd54ae09f3d43cfdfe1ee9bf720": {
+      "source": "Hazzard 8e",
+      "locator": "p. 869",
+      "firstSix": "Studies have found that those from",
+      "sha256": "9356ae1d40928b4575a9327b699a74f0510c4e23973d41230d88640c05df611c"
+    },
+    "question/mcq-f165dca9c56a9bbc8b8e7b4c/trap@9779a7aa388e3006fffeb9e2187dc2d82b6ce8ced07c0ef30046c221a7d79288": {
+      "source": "Hazzard 8e",
+      "locator": "p. 869",
+      "firstSix": "While cognitive screeners can detect certain",
+      "sha256": "f95959ba836c8e4a9ee5e26cf6c01e1b7a5706b13db4d9a7b70fb0eeec33731d"
+    },
     "question/mcq-f1cc13450fbfa60b3cef2c3c/opening@164b59787090dabe3368d293108e426fca83e5c50b9e819cb8c535bf6ef49ebc": {
       "source": "Hazzard 8e",
       "locator": "p. 986",
@@ -86543,6 +87047,48 @@
       "locator": "p. 926",
       "firstSix": "TABLE 60-6 GENERAL BEHAVIORAL STRATEGIES FOR",
       "sha256": "37f96d7d9e6773156a9062ba08605d1e300eef0f9eac9887c2318154576ffacb"
+    },
+    "question/mcq-f40b5e9cc34157632e3a7428/opening@1ae132a42a0623d79e4e05bbe3c98cb82e4db43c33ee5e75916df39d0d962b06": {
+      "source": "exam-cited/Dementia - Alzheimer IWG criteria 2024.pdf",
+      "locator": "PDF p. 5",
+      "firstSix": "TheIWGdiscouragestheuseofbiomarkerinvestigationincognitively normal individuals with or without",
+      "sha256": "588d3b6e7ad0370df50f3bec4929a594b5dc2d108eaab853d0d7dea57e2e7eac"
+    },
+    "question/mcq-f40b5e9cc34157632e3a7428/opening@296398a43e4c9204af115000d4ace2286a0c8dd4fcc290f1b08e30c0d48215ca": {
+      "source": "exam-cited/Dementia - Alzheimer IWG criteria 2024.pdf",
+      "locator": "PDF p. 4",
+      "firstSix": "Last the potential for diagnostic error",
+      "sha256": "8077ba271018257ec984edb665c661e8231cf7294774d58fa3a3ae6b982a91ac"
+    },
+    "question/mcq-f40b5e9cc34157632e3a7428/option/0@8cf6af680fdf27108af3f6a090badb9cd72cd264d1337f7555cb709d48ae2d6a": {
+      "source": "exam-cited/Dementia - Alzheimer IWG criteria 2024.pdf",
+      "locator": "PDF p. 3",
+      "firstSix": "With currently available data the biomarker",
+      "sha256": "8c1c4790dd8653054fc687193eb59fc5005bbee6e5261a0ce849800731d946c0"
+    },
+    "question/mcq-f40b5e9cc34157632e3a7428/option/1@adc5b93bf59b3d2ad7dbb94b22fcc0f95a1e55af228b37735c3a36fc33ae15fd": {
+      "source": "exam-cited/Dementia - Alzheimer IWG criteria 2024.pdf",
+      "locator": "PDF p. 4",
+      "firstSix": "Last the potential for diagnostic error",
+      "sha256": "8077ba271018257ec984edb665c661e8231cf7294774d58fa3a3ae6b982a91ac"
+    },
+    "question/mcq-f40b5e9cc34157632e3a7428/option/2@8e067c7659b3c57cf04482ee11ceff88749bf03546ce6f7407ce0957d0213f2a": {
+      "source": "exam-cited/Dementia - Alzheimer IWG criteria 2024.pdf",
+      "locator": "PDF p. 3",
+      "firstSix": "This includes the prodromal mild cognitive",
+      "sha256": "3da967cf136bb897668cfdf7c2998aa39d72aa185f1ab87aaae2cbbff7bd444d"
+    },
+    "question/mcq-f40b5e9cc34157632e3a7428/option/3@8fdcf97ea0443e20d232eb43168357b1d09bb8b16663ad3e0cba441c93ae815e": {
+      "source": "exam-cited/Dementia - Alzheimer IWG criteria 2024.pdf",
+      "locator": "PDF p. 4",
+      "firstSix": "Last the potential for diagnostic error",
+      "sha256": "8077ba271018257ec984edb665c661e8231cf7294774d58fa3a3ae6b982a91ac"
+    },
+    "question/mcq-f40b5e9cc34157632e3a7428/trap@5bab134c4c5b7d588aa5f56feee282151fef57912c7acdf54d73988a892ef07b": {
+      "source": "exam-cited/Dementia - Alzheimer IWG criteria 2024.pdf",
+      "locator": "PDF p. 4",
+      "firstSix": "Last the potential for diagnostic error",
+      "sha256": "8077ba271018257ec984edb665c661e8231cf7294774d58fa3a3ae6b982a91ac"
     },
     "question/mcq-f7d0ce44633c1eb003b8e277/opening@15c4fce2c44bff6168685378ea9f3f81f9e59882ee003b4dd5dfef961641d692": {
       "source": "guidelines/IPIG-4th-ed-web-Seating-section.html",
@@ -88417,8 +88963,8 @@
       "issue": "depth-w15#46"
     },
     "question/mcq-4d65090c76e08c93f66e2753": {
-      "change": "20787e08193c8b3d17f52e88f4126053ebd3d186e638dd8d431f82dee85ab903",
-      "issue": "explain-q3#61"
+      "issue": "rewrite-5/duplicate-screening-decision",
+      "change": "25b9533f425f3a85fea824860574178147d0a0860e66e0d70b8ebce03b07c63f"
     },
     "question/mcq-4df23ccce54417cd14df5f8a": {
       "change": "53d7d7e89312df45974c1fa9fe090b4c1da2c8940044f384eaaea5516c28e768",
@@ -88549,8 +89095,8 @@
       "change": "d9b58772a473f355a93650b71323f4c5c9ae29d72d9564a969295e8e853e36ed"
     },
     "question/mcq-8064586f416183c775fe30ca": {
-      "change": "61cb3fa10a925ee314ef759b41beb662410c054430ce4b2885ef3ec604a986c2",
-      "issue": "explain-q3#62"
+      "issue": "rewrite-5/unconfirmed-dream-enactment",
+      "change": "407df13238ad409777258a13647049e6011fae1322ae229fef1123c534ddbd4f"
     },
     "question/mcq-80af17de0530297934e55de3": {
       "change": "92fea1289f29163f49b3ecf5e03afe42ca8bda82d41de27f7fe367fd80b2e6fa",
@@ -88669,8 +89215,8 @@
       "change": "2b8c1c215140683233ca5ba12c0f0a0a0d6483a9af54c2e4241a56ddf97bac1f"
     },
     "question/mcq-a5d2c920f5d5cc17b96e37ab": {
-      "change": "b1452ddda475e11d3f68fb790c4c2cd38c670f3cd6453374428944a8eb3b78d7",
-      "issue": "depth-w6#40"
+      "issue": "rewrite-5/parkinson-duration-recall",
+      "change": "16976abef7fcc2cb9bbfd8965b0dfa00bf5c7a5d16e37296df5f53ed3c3ad78c"
     },
     "question/mcq-a7ef58ae7e009a3a9ac61661": {
       "change": "9a0e51ab0b2be9648627dfb231414e1cf2a202bca7880a5dc669dd8b150f334d",
@@ -89765,8 +90311,8 @@
       "change": "e8f17095f3508915df12c40583d83389c0ed02789598452ad5fe7ca8cd8335e4"
     },
     "question/mcq-e4b0d8550c98df03a4de5b37": {
-      "change": "3f744b487d2c7b0b4eae837f6d24e2b94bdcf78eee5323ab31a72204a5173bf0",
-      "issue": "explain-p1#59"
+      "issue": "rewrite-5/supplements-cue",
+      "change": "94b30031bcf8812b86028ae0e24eed311c55a6f87d16aaf02801b2a966cd2735"
     },
     "question/mcq-e6d203726e35c79503309607": {
       "change": "53f2edd58c8096de7f22a9dc9b492772f2d3364e310b444050f65059b717930b",
@@ -94101,8 +94647,8 @@
       "issue": "depth-w4#20"
     },
     "question/mcq-b4fa6fc48457f06a9a03ab39": {
-      "change": "7016b435ff57cbc5fe6ba80b84fef17901017e132e2150b930e65aba9a3940db",
-      "issue": "depth-w4#40"
+      "issue": "rewrite-5/nutritional-treatment-inference",
+      "change": "a718c42647aac6e2b9b3bab2b061111eb2b4ef5ef414a47f5c7d09805157f193"
     },
     "question/mcq-c040b7a76725684cad927088": {
       "change": "76d931b9546be35916b779121a2fbd81a11d724d158707c69cf10ec00a11aa03",
@@ -94305,8 +94851,8 @@
       "issue": "depth-w5#25"
     },
     "question/mcq-f165dca9c56a9bbc8b8e7b4c": {
-      "change": "0fa11638f46bb4ee950c5ebe9f7fb4c38af3d646eea6715713ff970d0d05ebee",
-      "issue": "depth-w5#40"
+      "issue": "rewrite-5/reversion-obsolete-imaging",
+      "change": "eafbb4ff04daa69de188d638f35d19c95615170d71025caf6a0f5067d5065374"
     },
     "question/mcq-f1931fa1acbe4ffa8a3899eb": {
       "change": "8520a5d53af0ad9e27254cdbfb4d88f25f1bf12e5973d2df114dccb91297da36",
@@ -96897,8 +97443,8 @@
       "change": "8bff0843f6465757d5857237b5b46203485125f57f7c387a8da83327f7e8b6ed"
     },
     "question/mcq-ce4ac02790d86396214cba3b": {
-      "issue": "r5-held/FINDINGS.md#L47",
-      "change": "5c5e2f808d905a4d697b0c556d75e036c915d350e2575885fcad757d2d8a0656"
+      "issue": "rewrite-5/autopsy-recall",
+      "change": "bc757da269eba4d38310d9577970534304c52e9049862b11172258eae3dfd84d"
     },
     "question/mcq-cfd98ef908bbf2b458fbb15a": {
       "issue": "r5-held/line-26",
@@ -96944,6 +97490,10 @@
       "issue": "rewrite-3/practiced-goal-echo",
       "change": "9f9b15eaad2af12667697c651f7aae6d5c781c0427a6f2077b90db87f375aa5d"
     },
+    "question/mcq-0376e747a6acc4e87fb7d8ea": {
+      "issue": "rewrite-5/exam-case-focus",
+      "change": "d442c2d2468ee1795711ec075752330c2bd251b2f62da92f6c1e76b64fcd9cf0"
+    },
     "question/mcq-03a616b77bce4eefed0cfdba": {
       "issue": "rewrite-1/functional-goal",
       "change": "abfd88621f9a2629f8f6c8573935a5f0bdf4802cfc7199c413eff82bcf70ac44"
@@ -96951,6 +97501,10 @@
     "question/mcq-0483a63db9279ee11472c648": {
       "issue": "rewrite-1/outdated-diagnostic-scope",
       "change": "e0c7551c2fc76018e0d011bf838e43395d5339eb769e82e7e0629c6f67b0f601"
+    },
+    "question/mcq-05ab1b928c4a878b4b1e41f6": {
+      "issue": "rewrite-5/sleep-guidance-update",
+      "change": "dd70e6df4fd917accf447d4601cf6b13238ab3bf2412eefce130b8c448f2b3da"
     },
     "question/mcq-06f30c939a733cf53bdaa2b1": {
       "issue": "rewrite-4/mutation-clause-cue",
@@ -96980,6 +97534,14 @@
       "issue": "rewrite-4/prognosis-generalities",
       "change": "4c238e05ce188109654b84fdf5590db0f4afbcb036ab1a0a2b0debe9a0f81a83"
     },
+    "question/mcq-1274723adbeb0ca0c00911ee": {
+      "issue": "rewrite-5/early-hallucination-weak-foils",
+      "change": "3da3a6ace4495a3a2a4ddb5120c85d8b3f6b6a14939534c704c69369a26cfb65"
+    },
+    "question/mcq-1366c27da2065fdc22719654": {
+      "issue": "rewrite-5/supranuclear-palsy-long-stem",
+      "change": "e6453767d731a8f70322288882e924b98bc69e8aeba6b6a53021c537a339e484"
+    },
     "question/mcq-15ea94d16929e03b4b264647": {
       "issue": "rewrite-3/revised-diagnosis-deprescribing",
       "change": "d1886423b7aa6bd6f8c4147b31cfbee441f41b4f807abb0e45295b3ca0d7f545"
@@ -97004,9 +97566,17 @@
       "issue": "rewrite-3/timeline-giveaway",
       "change": "8ed2f9ba852ab4c12284c210fcb082c3de259b76b2e1bc696b0c3405550295f7"
     },
+    "question/mcq-229bda334363647ed0270231": {
+      "issue": "rewrite-5/exam-case-focus",
+      "change": "4d6ac5cb7f1941b8621ebec93f58e9f78f93bdb11e8c0d7fe840c79572521476"
+    },
     "question/mcq-231153cff5b5f6797587385c": {
       "issue": "rewrite-3/test-giveaway",
       "change": "bfe7aeefee227322f4c2dc44d9388347bfe5adc67f9652148305255dbd7d6144"
+    },
+    "question/mcq-232e51e59fb72017078c355d": {
+      "issue": "rewrite-5/exam-case-focus",
+      "change": "5b3caba79818ff0f1a650f75a4417697eba015db98d2aa55f2e386e2ed48d8cd"
     },
     "question/mcq-27e316127dcfe899105c52d9": {
       "issue": "rewrite-4/test-prognosis-pair",
@@ -97040,6 +97610,10 @@
       "issue": "rewrite-1/duplicated-renal-ceiling",
       "change": "741e7e8db584a8a24afa7fc50d4543adf8d7302c14c4c3819acdec4dc2a88af0"
     },
+    "question/mcq-432bcc8980b51ee0fb1d9e38": {
+      "issue": "rewrite-5/exam-case-focus",
+      "change": "ff37214c5ffc295588a4a846c839b5ec5506ff0182e03a4db490ebca8b9591ab"
+    },
     "question/mcq-44460bf756cebb943172c145": {
       "issue": "rewrite-4/proxy-medical-scope",
       "change": "7fed8bb612e2d8a242e91db5eb711c7e6d7ed4c2c332c8ecf0b9487828d91b02"
@@ -97052,13 +97626,41 @@
       "issue": "rewrite-4/cortical-bleed-cue",
       "change": "919ac13b61379feea3a7ffd4f9262cae5148e244ba09e48280981b333aa70a0b"
     },
+    "question/mcq-494eb038903a01561a5e6383": {
+      "issue": "rewrite-5/exam-case-focus",
+      "change": "30b7d739e2b70d81c4867bee955685c4f8f34424b7cd3b6003c5db4c590e2dad"
+    },
+    "question/mcq-4de6d9948dbcc3a296da4e47": {
+      "issue": "rewrite-5/exam-case-focus",
+      "change": "784c184c3c927fc5bc090057ddfbc677e6b3eeb93179919c4d9fc0e96a59aa0e"
+    },
     "question/mcq-542eb20ceaf650cfd003d162": {
       "issue": "rewrite-4/antipsychotic-outcome-recall",
       "change": "47bf0519b200f0f46422758452a34cc5b6de9575da43c650657c6216b7c7e78b"
     },
+    "question/mcq-5668992c9f4a4271fe188616": {
+      "issue": "rewrite-5/amyloid-distribution-recall",
+      "change": "d60271729f01396c43cc569edd0019a9d1183962d3b1241ac7c0c30227bedd67"
+    },
+    "question/mcq-59eb38c248c46eabe923b021": {
+      "issue": "rewrite-5/tau-mechanism-length",
+      "change": "ae9eda4742b4e1ba22ff80ff0a8f8aa43b64f19397a445f86fb755f8cfad04f1"
+    },
     "question/mcq-5aeaddbf5094f41e25dc455f": {
       "issue": "rewrite-2/closure-criterion-recall",
       "change": "69e98ecec64d70e5852c15d32ac966f72f4263a1e8d1d9c3832e3b40a5eecb82"
+    },
+    "question/mcq-5afc5713bd6ed39ad202af7a": {
+      "issue": "rewrite-5/exam-case-focus",
+      "change": "aaa96538e43af206ebcf5c6bc9dbafa81c48a316869f668be59d098a97628682"
+    },
+    "question/mcq-5bfe846441430bd41da27788": {
+      "issue": "rewrite-5/exam-case-focus",
+      "change": "5ffb6178b4c4d70945129dbd95a6650a68d90ad961a0e3897c66ab1b1ed86e8f"
+    },
+    "question/mcq-5c650a3255159a1babc42ccf": {
+      "issue": "rewrite-5/exam-case-focus",
+      "change": "79d28d8e43c39663455d9cbf75f0e57c66a2b8f7847210b0b6c0d8d6d82727ff"
     },
     "question/mcq-5f2781ab59d96166467022de": {
       "issue": "rewrite-1/clause-convergence",
@@ -97076,6 +97678,14 @@
       "issue": "rewrite-3/counseling-generic-distractors",
       "change": "c689ce4ee84afea294fea6e88a6211a24536eac0fca3d937b250414a42316215"
     },
+    "question/mcq-64f1451ca05f716a54ecf7ae": {
+      "issue": "rewrite-5/exam-case-focus",
+      "change": "4d2904ad25074d03a21419b4c413a2f6bbd6896db9ad2d0763386d82472e9c68"
+    },
+    "question/mcq-6b29551f166fec779e4a82df": {
+      "issue": "rewrite-5/screen-protocol",
+      "change": "4a94b7603c4d2a616cfa18e8a7b1f7c78cc13a04db77f9daeea0fc7a4855654b"
+    },
     "question/mcq-6b9e4ede159317599df8678f": {
       "issue": "rewrite-1/end-stage-deprescribing-cue",
       "change": "e51774e706ba8dcdd81f154b3ce1ba44cd9ef24611de52f859fbfb390f9f3902"
@@ -97088,17 +97698,45 @@
       "issue": "rewrite-3/interaction-motor-cue",
       "change": "2d0e46fc53a3b052074630dfa836ec37aa660f11220c02ab1575d855d8daa410"
     },
+    "question/mcq-6e23758a7adc54e35a06ebd1": {
+      "issue": "rewrite-5/alcohol-profile-long-choices",
+      "change": "83bab5f20dfb54c5257f6da41f3021e13ab849001648fea02ccc03dc92878d36"
+    },
+    "question/mcq-7253f4193a13a93ec62d783f": {
+      "issue": "rewrite-5/frontal-screening-stem-cue",
+      "change": "4156077f8358ad7420ba9e041e46f7681b379e5ebc1c0f779695a47b0b7723df"
+    },
+    "question/mcq-74d2ba0bd4e5d0a997ad3533": {
+      "issue": "rewrite-5/exam-case-focus",
+      "change": "175acb117b5c2ad5d74f75c7311e50f347d8c063b837319acc28c954b5573ef4"
+    },
+    "question/mcq-752de967e3f2e04e4bc03c12": {
+      "issue": "rewrite-5/exam-case-focus",
+      "change": "357f7146f6b4205e12d3d51776bec8f0b85d97fd624ee51ad5d5ccdf391cf65d"
+    },
     "question/mcq-79ebe6600cedbb9346542170": {
       "issue": "rewrite-4/orthostatic-cutoff-cue",
       "change": "6e87144bea2920976e2d4d481a6d211220944c168fab2f42e345f1b62780042b"
+    },
+    "question/mcq-7c82a270f6c106f4b2a35abf": {
+      "issue": "rewrite-5/asymptomatic-amyloid-cue",
+      "change": "1da1df3ccc3b8e6a8afb8e129fe914f306f200d9320bddd8da8615b5f24d5089"
     },
     "question/mcq-7f8621126e4a6083e90ac5fc": {
       "issue": "rewrite-3/subtype-convergence",
       "change": "9e6ee8170426627af1397e1bb37b63229ba74cb644a3fde91f4e5076a5cb7572"
     },
+    "question/mcq-7ff5e87e900c75388d3c70d9": {
+      "issue": "rewrite-5/biomarker-risk-verbose-options",
+      "change": "ad47335e9bf016429e9df6a4118f4213ac2fc81dbae23a8ce3c6a64de573ece9"
+    },
     "question/mcq-8023b573c83954b2aeddb570": {
       "issue": "rewrite-3/competing-withdrawal-indications",
       "change": "e2bac9763022c3064b2ca7e0e65916ffa8dfd520e76e6cab7c158589ce2330f7"
+    },
+    "question/mcq-817fa9806edbdabac94edf80": {
+      "issue": "rewrite-5/mentation-list",
+      "change": "12325bd4892f1dff0aa6dfadde57c412944770f9ffb956c0cf9cf6de11a7c6c0"
     },
     "question/mcq-899e2918beb1a16e3c52ab33": {
       "issue": "rewrite-3/structural-cue",
@@ -97107,6 +97745,10 @@
     "question/mcq-8adcaa1ba871bc09926a4df1": {
       "issue": "rewrite-3/exercise-cognitive-classification",
       "change": "8da56b663c4a64c79b637b06f47b56da330eb06bfeaac9f5589ee0646918a12e"
+    },
+    "question/mcq-90067097ec7b2645a9419da4": {
+      "issue": "rewrite-5/exam-case-focus",
+      "change": "2b10eef0c2387b039f2d21855177a0e87880b22dfe37078f75b96d19c04b7e40"
     },
     "question/mcq-906dd2b6568804b1e8cc6b83": {
       "issue": "rewrite-3/low-grade-giveaway",
@@ -97144,6 +97786,14 @@
       "issue": "rewrite-4/home-needs-study-recall",
       "change": "7ae6cef1f3bb51a1678e48c61c3321bee4391e0e42306f5c501773ada41cc218"
     },
+    "question/mcq-9bac631a9bb0795f3a41ddcd": {
+      "issue": "rewrite-5/exam-case-focus",
+      "change": "541d72e171850acef120239abeb224f145d307faf430c61dc6b74587953dd6af"
+    },
+    "question/mcq-9ca5cbaa265a3805e0e05017": {
+      "issue": "rewrite-5/exam-case-focus",
+      "change": "d1fe5bda8cb1b3ca7aa1a7a932d184f9f60299c445df41ae20f092d89ed9629c"
+    },
     "question/mcq-9f63cc6cc65463643f15d415": {
       "issue": "rewrite-2/flap-timing-cue",
       "change": "b40dd26cfe999e11fc38170cd154b6719df0481fbba39a697cd49b982a098ca0"
@@ -97168,6 +97818,14 @@
       "issue": "rewrite-4/ssri-dose-giveaway",
       "change": "6a28bc6c395bd302289064a797b54dbf15d2c3489891da49caebdce93ad46734"
     },
+    "question/mcq-b6f19b0f1419e117adf922d8": {
+      "issue": "rewrite-5/weak-executive-test-foils",
+      "change": "8c45df25e820d1ad2f8dc54f75712d4f1e4e8bde78bae0e277e1a6c96c531a3e"
+    },
+    "question/mcq-b75876f6594beb483f5f5e32": {
+      "issue": "rewrite-5/survival-interval-recall",
+      "change": "63894bf5a3b34ca60b5d803a6a0f113ffce1ad688e4c08449442f21fe387cfd0"
+    },
     "question/mcq-bb6e805087c5876543ba01e2": {
       "issue": "rewrite-4/hallucination-giveaway",
       "change": "9d8215290d44e43f2b87b952ef436bc22e4839463ea698139bfaba474913a5ed"
@@ -97176,13 +97834,25 @@
       "issue": "rewrite-4/pedigree-recall",
       "change": "8d7d98b9594b26b8f0815f4e12af421e7903c006c43233c7475cd58ca32cb618"
     },
+    "question/mcq-c4f45ba0125c755ad95a4b8a": {
+      "issue": "rewrite-5/plaque-count-comparison-length",
+      "change": "8c7589cd68fcfa17bef8ad7f20b874603f6215b520837359deac4ccb656d3594"
+    },
     "question/mcq-c6c1e434afdb641736f42f77": {
       "issue": "rewrite-4/exam-shape",
       "change": "faafd65281035cce3019dcf835e83416203ab2e494c5fd1fdad88cd7f819c5de"
     },
+    "question/mcq-c775f4a6b0a67768a1e99c64": {
+      "issue": "rewrite-5/distinguish-sleep-mimics",
+      "change": "1f2e43c6e5cfbdbd924bdce2925415875be5858924323d99b6352aab70efbbe0"
+    },
     "question/mcq-c783fc21af0589c9f2673711": {
       "issue": "rewrite-3/presenilin-clause-convergence",
       "change": "20b9acb211b69ed9881557db5566993517b4fbd88a89bb6cc2c827f47ecfbdda"
+    },
+    "question/mcq-cce424708f549f2899a22939": {
+      "issue": "rewrite-5/exam-case-focus",
+      "change": "07b3da744586a975d8798e48f2823d83a9a898302588cb2fa29df24f72274a1a"
     },
     "question/mcq-cffe10956485d34b0b9134a4": {
       "issue": "rewrite-1/fluoxetine-preloaded-harm",
@@ -97204,6 +97874,10 @@
       "issue": "rewrite-2/surface-mechanism-cue",
       "change": "f2ed37c44bf2c42768444455396da0ac635ae25a6723b3bf89a2a03c050b0937"
     },
+    "question/mcq-d8f17719b6f86881747faa74": {
+      "issue": "rewrite-5/exam-case-focus",
+      "change": "f1c5a6f96961bd1bc5bb2c91f4ae7968182ce29fb69a958d9e210d1c7eca5c15"
+    },
     "question/mcq-d99f7cd7a21e8b1578796752": {
       "issue": "rewrite-3/trial-endpoint-recall",
       "change": "cc51a08a11ac9b4c219f476442eb693e33092cf51a6306a34f533205f640ab0f"
@@ -97216,6 +97890,10 @@
       "issue": "rewrite-1/clause-convergence",
       "change": "c3a5380877302eb11da9e2da26a99198aaef424bac8be48d1d63ef2424b90218"
     },
+    "question/mcq-dc2493ff6fb55cbf9a4036c6": {
+      "issue": "rewrite-5/exam-case-focus",
+      "change": "0256275499f5d43771b0bcee4e830f8f828fe769f202791e4e8f774b567b425e"
+    },
     "question/mcq-dede90e54c1a02114e8bb1a8": {
       "issue": "rewrite-1/pain-scale-selection",
       "change": "c163e67242fbfb476dd05703e0755455cd423133d247f8a9ae593d2eda7650c5"
@@ -97223,6 +97901,14 @@
     "question/mcq-def61e8caade30d13b59cd2e": {
       "issue": "rewrite-4/craving-choice-cue",
       "change": "f4df96ced56ddbc44118605a57af94d333e434042cab7ebe5bee06fa3eebd592"
+    },
+    "question/mcq-e3372496d06da5ca31254755": {
+      "issue": "rewrite-5/exam-case-focus",
+      "change": "6954fba640be4ae894f281e067a79c9dbb90340df52f59e6556458355d89495f"
+    },
+    "question/mcq-e4c58541f823384b6cf465b6": {
+      "issue": "rewrite-5/fluid-marker-redundant-details",
+      "change": "8b80ab080562705746449658a41eba42e880b471bb6b6ec001ab37065ae824ec"
     },
     "question/mcq-e996e9c780915e57fd5153f7": {
       "issue": "rewrite-4/exam-shape",
@@ -97239,6 +97925,10 @@
     "question/mcq-f1cc13450fbfa60b3cef2c3c": {
       "issue": "rewrite-4/imaging-recall",
       "change": "62e592df6c4ba6252e7b371bf26621c4d574cf3b585b2282a46da76fa2c64e6c"
+    },
+    "question/mcq-f40b5e9cc34157632e3a7428": {
+      "issue": "rewrite-5/exam-case-focus",
+      "change": "6119d3803fd0f9fe725fa0be6f226c78ee278c2f085981a0d77564a0c4518a31"
     },
     "question/mcq-f7d0ce44633c1eb003b8e277": {
       "issue": "rewrite-2/repeated-angle-sequence",
