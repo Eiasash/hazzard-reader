@@ -62395,28 +62395,10 @@
       "sha256": "038724f36ff7874f5ffa4e0c742a3fd14e58de3ac7c30072f6d76ef9c08bb625",
       "source": "Hazzard 8e"
     },
-    "question/mcq-167c54147a59377a5c44e00a/option/0@66d081150a974eb265a42cc3fb748f99101e1d494c4e18d64f84d2cb9ae98744": {
-      "firstSix": "Systemic embolization 0.5 3.0",
-      "locator": "p. 1157",
-      "sha256": "b6ca97184e28bab174614e88c99c30814fe5e9d5be771732ceaee312dd6cdffa",
-      "source": "Hazzard 8e"
-    },
     "question/mcq-167c54147a59377a5c44e00a/option/1@d9a27342fb930767caeb10df27a40e45c71afb794d3abf4e3e8346d33c3e06d1": {
       "firstSix": "It is almost exclusively seen with",
       "locator": "p. 1158",
       "sha256": "038724f36ff7874f5ffa4e0c742a3fd14e58de3ac7c30072f6d76ef9c08bb625",
-      "source": "Hazzard 8e"
-    },
-    "question/mcq-167c54147a59377a5c44e00a/option/2@b628ed9421ebb54f49476a923ae2d88c7194c75fdd5fc4f62385a1d3546a017b": {
-      "firstSix": "Myocardial infarction 0.3 0.5",
-      "locator": "p. 1157",
-      "sha256": "21362b49f54c18a5d4ce85dccbdda25d02c120f94c460d342a88b9bdb2c11c05",
-      "source": "Hazzard 8e"
-    },
-    "question/mcq-167c54147a59377a5c44e00a/option/3@6d4b9b0bc0c6cff04b490c60cd28af764fbd0fd7a680d56d4c234e6310d0e784": {
-      "firstSix": "Left ventricular perforation 0.5 4.0",
-      "locator": "p. 1157",
-      "sha256": "4d568bb8b64fbff06cbe719f6f20f6df881662ade9e0f14171ca529f23eb7e8c",
       "source": "Hazzard 8e"
     },
     "question/mcq-167c54147a59377a5c44e00a/trap@a8a5002f7fa2932404a9b93d1c962406e0ce816d76ffe654dd3d0471f3d8fce9": {
@@ -64261,12 +64243,6 @@
       "sha256": "7d63c2174bf6574b2ea55e79c273eb03cd26e7ddd2287e69a317811dabf1f219",
       "source": "Hazzard 8e"
     },
-    "question/mcq-5aca2351516a23f4ec4d5484/option/2@c6dee012b2144503ebe056939381d62efae3e48f0077198832e17492cc059f04": {
-      "firstSix": "Patients with severe primary mitral regurgitation",
-      "locator": "p. 1159",
-      "sha256": "5ca6e215e8e943701437c5d46df1cdd55ebed2ff244c25f36a630246bfc8728d",
-      "source": "Hazzard 8e"
-    },
     "question/mcq-5aca2351516a23f4ec4d5484/option/3@2f454bfadedf272252ff2a631ca32a03a470553bac6adaa96166dafa1e050197": {
       "firstSix": "Patients with isolated posterior leaflet pathology",
       "locator": "p. 1159",
@@ -65654,12 +65630,6 @@
       "sha256": "52d5a704e13094b51b6fc4a828bb7d9810074def1bf4366b5692162037cf4bac",
       "source": "Hazzard 8e"
     },
-    "question/mcq-8fcd23af176e7bcdb7c86095/option/0@5d0cccc6e37271ca9a1b0937b23e9a9295fb7de6acb469bc8af4041a1e72cd60": {
-      "firstSix": "After the first 6 to 12",
-      "locator": "p. 1721",
-      "sha256": "d98a45c321306b8d6deb72989fd1c0cf5810f42448964d7388dc88974684dbeb",
-      "source": "Hazzard 8e"
-    },
     "question/mcq-8fcd23af176e7bcdb7c86095/option/1@4bdb9a99a255cab3ab47ef13b54f842fda37ff74beaf6bc37040a25661661db9": {
       "firstSix": "Older adults appear to adhere more",
       "locator": "p. 1721",
@@ -65901,12 +65871,6 @@
       "source": "Hazzard 8e"
     },
     "question/mcq-978889445ccf722b32023c22/option/3@68b65bc559a1108517a0597d663bb6a805a6877f7efb62f7fe9d620144e715de": {
-      "firstSix": "English 1 6-month ED returns Readmission",
-      "locator": "p. 217",
-      "sha256": "37d73bdc789498ec65070f7ee369e04b71ad6910dc4f1f469bfc30c542f4d68b",
-      "source": "Hazzard 8e"
-    },
-    "question/mcq-978889445ccf722b32023c22/trap@626118d1d4b704531eb209e56f1d33c0fc2782208fd83dd427b1ac1ce03351ec": {
       "firstSix": "English 1 6-month ED returns Readmission",
       "locator": "p. 217",
       "sha256": "37d73bdc789498ec65070f7ee369e04b71ad6910dc4f1f469bfc30c542f4d68b",
@@ -67113,12 +67077,6 @@
       "source": "Hazzard 8e"
     },
     "question/mcq-c0fb7c71c363397e743bad51/option/2@fa9f776ea11966f73eecdf270e34b662e6587efbb5c31cce2501e7f8068f5669": {
-      "firstSix": "To satisfactorily assess a person's true",
-      "locator": "p. 867",
-      "sha256": "7d0e74c164ed0da1662399d56e5409e4c846d0c306f1e45773a986bc5accbd46",
-      "source": "Hazzard 8e"
-    },
-    "question/mcq-c0fb7c71c363397e743bad51/option/3@2d512857133c1ff798fde70ea6d9b07c22fc393214700019b2fa3fe1409872cf": {
       "firstSix": "To satisfactorily assess a person's true",
       "locator": "p. 867",
       "sha256": "7d0e74c164ed0da1662399d56e5409e4c846d0c306f1e45773a986bc5accbd46",
@@ -68562,6 +68520,84 @@
       "firstSix": "Furthermore recent exercise training studies in",
       "locator": "p. 1123",
       "sha256": "41d4ab6f79fd5070d60f2593fc6c45dca2a67579a7df2dd0fb93d2e0f4bde981",
+      "source": "Hazzard 8e"
+    },
+    "question/mcq-5aca2351516a23f4ec4d5484/option/2@4df7aef595ef1cb73b6f660cc8be5859ec494a609b15ef3bcd513950e9dfc80b": {
+      "firstSix": "Patients with chronic moderate secondary mitral",
+      "locator": "p. 1159",
+      "sha256": "719c832adb39597b2923af52f87079b0ef6defd3e8f61835585253a68cae73bd",
+      "source": "Hazzard 8e"
+    },
+    "question/mcq-5aca2351516a23f4ec4d5484/option/2@90ff00ac8f808b1fd5c92240e9180c78b425f8b3538706c5f356d598e0795493": {
+      "firstSix": "Current data suggest that in patients",
+      "locator": "p. 1160",
+      "sha256": "1798703adaeaf3eaaa890fa9b3f9b09b57369fd45ac3b873f0aabb2d6a2a80bf",
+      "source": "Hazzard 8e"
+    },
+    "question/mcq-167c54147a59377a5c44e00a/option/0@5349da724f7a2ddaee4bf040682cc3f012a29f426cd5685e06b5bf862ee3ba99": {
+      "firstSix": "Systemic emboli occur in 20 of",
+      "locator": "p. 1157",
+      "sha256": "5693cb003ce1580dff120740a80b341b9395b10414fe32337c0ad007665576f8",
+      "source": "Hazzard 8e"
+    },
+    "question/mcq-167c54147a59377a5c44e00a/option/0@84a8462b1427ebceb8e7cc313ca41b231122eab38ddd64fe6e9b59bb779f0a3f": {
+      "firstSix": "It is almost exclusively seen with",
+      "locator": "p. 1158",
+      "sha256": "038724f36ff7874f5ffa4e0c742a3fd14e58de3ac7c30072f6d76ef9c08bb625",
+      "source": "Hazzard 8e"
+    },
+    "question/mcq-167c54147a59377a5c44e00a/option/2@0da13813b8c7f38a30bd4a024facbb3012aa594b58928a14995a8eeca9c60a92": {
+      "firstSix": "The surgical risk increases with decreased",
+      "locator": "p. 1158",
+      "sha256": "b7beae4931ef25a203e46ee315eaab30e05743bdf49e2a7e65321043d4525cc9",
+      "source": "Hazzard 8e"
+    },
+    "question/mcq-167c54147a59377a5c44e00a/option/2@c483d9be7a98699ce21a4083f48f856725b2134d2755be7dc116881779c8e86b": {
+      "firstSix": "Valve replacement is complex and often",
+      "locator": "p. 1158",
+      "sha256": "4931b94e9172b277a730a3028aa5bfdddd02e295ec83722529c44269f833b189",
+      "source": "Hazzard 8e"
+    },
+    "question/mcq-167c54147a59377a5c44e00a/option/3@44c5ba8ac05d19f522b2432240a46b6c9cfef480400b025bb6d51b011ca3acd0": {
+      "firstSix": "Left ventricular perforation 0.5 4.0",
+      "locator": "p. 1157",
+      "sha256": "4d568bb8b64fbff06cbe719f6f20f6df881662ade9e0f14171ca529f23eb7e8c",
+      "source": "Hazzard 8e"
+    },
+    "question/mcq-167c54147a59377a5c44e00a/option/3@b24eda4e5a4f6aafce79316490d286e352a7473e3b0074613fae10e0851e80b8": {
+      "firstSix": "It is almost exclusively seen with",
+      "locator": "p. 1158",
+      "sha256": "038724f36ff7874f5ffa4e0c742a3fd14e58de3ac7c30072f6d76ef9c08bb625",
+      "source": "Hazzard 8e"
+    },
+    "question/mcq-8fcd23af176e7bcdb7c86095/option/0@c6ce8f7c4bc155acf7bc85ca28f8909a3af369925be9b9549b36cc2d29f36d8a": {
+      "firstSix": "After the first 6 to 12",
+      "locator": "p. 1721",
+      "sha256": "d98a45c321306b8d6deb72989fd1c0cf5810f42448964d7388dc88974684dbeb",
+      "source": "Hazzard 8e"
+    },
+    "question/mcq-8fcd23af176e7bcdb7c86095/option/0@fcb288c47c109cd886845a5b8a1a79a62755a32ee7c4c3fd8bb91620d2e4d1d8": {
+      "firstSix": "After the first 6 to 12",
+      "locator": "p. 1721",
+      "sha256": "d98a45c321306b8d6deb72989fd1c0cf5810f42448964d7388dc88974684dbeb",
+      "source": "Hazzard 8e"
+    },
+    "question/mcq-978889445ccf722b32023c22/trap@5eee2a834e7698751a466a879925f772a82cc6c8358ec33a240dbb72b0b5339f": {
+      "firstSix": "English 1 6-month ED returns Readmission",
+      "locator": "p. 217",
+      "sha256": "37d73bdc789498ec65070f7ee369e04b71ad6910dc4f1f469bfc30c542f4d68b",
+      "source": "Hazzard 8e"
+    },
+    "question/mcq-c0fb7c71c363397e743bad51/option/3@676eecc4199af0417ff1e3541a44762a483fae4e34e33538e06590781361fe86": {
+      "firstSix": "In order to adequately evaluate short-term",
+      "locator": "p. 867",
+      "sha256": "419f220868019c9f8e87dd9ab180af59f2114081aa552d893cf0aa5391c9279b",
+      "source": "Hazzard 8e"
+    },
+    "question/mcq-c0fb7c71c363397e743bad51/option/3@2f768c989f0691dd96dd4caf2424f764ac9924d5821ee273fbeeaa8064f6075c": {
+      "firstSix": "To satisfactorily assess a person's true",
+      "locator": "p. 867",
+      "sha256": "7d0e74c164ed0da1662399d56e5409e4c846d0c306f1e45773a986bc5accbd46",
       "source": "Hazzard 8e"
     }
   },
