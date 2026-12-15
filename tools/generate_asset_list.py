@@ -86,8 +86,6 @@ paths.update(path.relative_to(ROOT).as_posix() for path in (ROOT / 'guide').glob
 from build_chapter_layout import build as build_chapter_layout
 paths.update(build_chapter_layout(manifest))
 paths.update(question_files)
-from generate_startup_data import generate as generate_startup_data
-generate_startup_data(ROOT,paths)
 paths.update({'js/question-data.js','data/verification-registry.json'})
 # Only the current chapter's stable highlight IDs are needed at startup.
 registry = json.loads((ROOT / 'data/mark-unit-registry.json').read_text(encoding='utf-8'))
@@ -147,6 +145,9 @@ manifest_path = ROOT / 'manifest.json'
 manifest_text = json.dumps(manifest, ensure_ascii=False, indent=2) + '\n'
 if manifest_text != manifest_path.read_text(encoding='utf-8'):
     manifest_path.write_text(manifest_text, encoding='utf-8', newline='\n')
+# Build the runtime projections after the canonical chapter metadata is final.
+from generate_startup_data import generate as generate_startup_data
+generate_startup_data(ROOT,paths)
 html = (ROOT / 'index.html').read_text(encoding='utf-8')
 paths.update(re.findall(r'<script\b[^>]*\bsrc="(js/[^"?#]+\.js)"', html, re.I))
 paths.add('js/reader-app.js')

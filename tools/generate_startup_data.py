@@ -88,12 +88,18 @@ def _extract_study_passages(src, manifest, toc_chapters, positions):
     return out
 
 
-def _reading_files(src, out, paths, catalog, collections, evidence):
+def _reading_files(src, out, paths, catalog, collections, evidence, manifest):
     def write(name, data):
         path = out / name
         path.parent.mkdir(parents=True, exist_ok=True)
         path.write_text(json.dumps(data, ensure_ascii=False, separators=(",", ":")) + "\n", encoding="utf-8", newline="\n")
         paths.add(name)
+
+    # Descriptions are for indexing and publishing. Every route uses the
+    # same chapter metadata and exam ranking without those long snippets.
+    write("data/reader-manifest.json", {**manifest, "chapters": [
+        {k: v for k, v in row.items() if k != "description"} for row in manifest["chapters"]
+    ]})
 
     # Reading needs Asked years and the special chapters' own tooltips, not the
     # Home statistics and the dictionary of all 108 chapters.
@@ -102,6 +108,34 @@ def _reading_files(src, out, paths, catalog, collections, evidence):
         "years": {qid: ref["sitting"][:4] for qid, ref in evidence["questions"].items()},
         "perChapter": {ch: defs for ch, defs in definitions.items() if not ch.isdigit()},
     })
+    # A Study page needs only its own definitions. Group adjacent chapters
+    # so a short reading session can reuse a single small request.
+    groups = {}
+    for chapter, entries in definitions.items():
+        if chapter.isdigit():
+            group = (int(chapter) - 1) // 8
+            groups.setdefault(group, {})[chapter] = entries
+    for group, entries in groups.items():
+        write(f"data/reader-abbreviations/{group}.json", {"perChapter": entries})
+
+    # A saved, filtered or mixed official question list needs the stems,
+    # without the options, answers and explanations for every paper it spans.
+    by_paper = {}
+    unnumbered = {}
+    for row in catalog:
+        if row["kind"] == "past":
+            qid = row["id"]
+            paper = row["t"].rsplit("-", 1)[0]
+            by_paper.setdefault(paper, {})[qid] = row["q"]
+            # Numbered chapters already carry the complete references.
+            # Other official questions share four small groups by ID.
+            if not str(row.get("studyChapter") or row["chapter"]).isdigit():
+                unnumbered.setdefault(int(qid[4], 16) // 4, {})[qid] = evidence["questions"][qid]
+    for group, refs in unnumbered.items():
+        write(f"data/reader-references/other-{group}.json", {"questions": refs})
+    for paper, stems in by_paper.items():
+        write(f"data/reader-stems/{paper}.json", stems)
+
     # Give special directories the same small stem projection as numbered chapters.
     for chapter, group in [("law", "israeliLawEthics"), ("articles", "suppliedArticles")]:
         members = set(collections[group]["ids"])
@@ -168,7 +202,6 @@ def generate(out, paths):
     (out / drug_lookup).parent.mkdir(parents=True, exist_ok=True)
     (out / drug_lookup).write_text(json.dumps(lookup, ensure_ascii=False, separators=(",", ":"))+"\n", encoding="utf-8", newline="\n")
     paths.add(drug_lookup)
-    home_file = "data/home-question-summary.json"
     catalog = json.loads((src / "data/mcq/catalog.json").read_text(encoding="utf-8"))
     evidence = json.loads((src / "data/mcq/exam-references.json").read_text(encoding="utf-8"))
     collections = json.loads((src / "data/mcq/collections.json").read_text(encoding="utf-8"))
@@ -189,7 +222,7 @@ def generate(out, paths):
         (out / aid_part).write_text(json.dumps(items, ensure_ascii=False, separators=(",", ":")) + "\n", encoding="utf-8", newline="\n")
         paths.add(aid_part)
     catalog = [dict(q, chapter=assignments[q["id"]][0], chapterTitle=assignments[q["id"]][1]) if q["id"] in assignments else q for q in catalog]
-    _reading_files(src, out, paths, catalog, collections, evidence)
+    _reading_files(src, out, paths, catalog, collections, evidence, manifest)
     positions = {q["id"]: i for i, q in enumerate(catalog)}
     chapters = {}
     for i, q in enumerate(catalog):
@@ -199,9 +232,11 @@ def generate(out, paths):
             chapters.setdefault(str(study_chapter), []).append(i)
     for chapter, record in evidence["study"].items():
         chapters[chapter] = list(dict.fromkeys(chapters.get(chapter, []) + [positions[k] for k in record["ids"] if k in positions]))
-    compact = {"questions": [[q["id"], 1 if q["kind"] == "past" else 0, q["accepted"], int(bool(q.get("retired"))) + 2 * int(bool(q.get("content_changed")))] for q in catalog],
-               "chapters": chapters, "sittings": {positions[k]: v["sitting"] for k, v in evidence["questions"].items() if k in positions},
-               "law": [positions[k] for k in collections["israeliLawEthics"]["ids"] if k in positions]}
+    compact = {
+        "chapters": chapters,
+        "sittings": {positions[k]: v["sitting"] for k, v in evidence["questions"].items() if k in positions},
+        "law": [positions[k] for k in collections["israeliLawEthics"]["ids"] if k in positions],
+    }
     for chapter, membership in evidence["study"].items():
         if not chapter.isdigit():
             continue
@@ -221,14 +256,22 @@ def generate(out, paths):
         (out / path).parent.mkdir(parents=True, exist_ok=True)
         (out / path).write_text(json.dumps(subset, ensure_ascii=False, separators=(",", ":")), encoding="utf-8", newline="\n")
         paths.add(path)
-    # The optional last column keeps the existing compact row layout for ordinary questions.
-    compact["statsRows"] = [
-        [q["topic"], q.get("topics"), q["t"], q["chapter"], q["sourceIndex"], q["c"], q["law"],
-         q.get("source"), q.get("mockEligible"),
-         ({k: v for k, v in q["sourceChecked"].items() if k == "changedAt"} if isinstance(q.get("sourceChecked"), dict) else None),
-         *([q["studyChapter"]] if "studyChapter" in q else [])]
-        for q in catalog
-    ]
+    # Home needs the score inputs only. The placement index serves actual
+    # study routes. Parallel columns compress repeated values and omit
+    # repeated JSON keys. A shared digest rejects mixed releases.
+    score = {
+        "questions": [[q["id"], q["kind"] == "past", q["accepted"],
+                       int(bool(q.get("retired"))) + 2 * int(bool(q.get("content_changed")))] for q in catalog],
+        "t": [q["t"] for q in catalog],
+        "c": [q["c"] for q in catalog],
+        "sourceChecked": [({k: v for k, v in q["sourceChecked"].items() if k == "changedAt"}
+                           if isinstance(q.get("sourceChecked"), dict) else None) for q in catalog],
+    }
+    compact["columns"] = {k: [q.get(k) for q in catalog] for k in
+                          ("topic", "topics", "chapter", "law", "source", "mockEligible", "studyChapter")}
+    # sourceIndex is consecutive except at gaps in the original import.
+    compact["sourceIndex"] = {i: q["sourceIndex"] for i, q in enumerate(catalog)
+                              if not i or q["sourceIndex"] != catalog[i - 1]["sourceIndex"] + 1}
     # The initial Bank list is small. Full-text search and deeper pages may request the full catalogue.
     served = [q for q in catalog if not q.get("retired")]
     official = sorted((q for q in served if q["kind"] == "past"), key=lambda q: q.get("examNumber", 0))
@@ -250,8 +293,7 @@ def generate(out, paths):
     compact["articles"] = [positions[k] for k in collections["suppliedArticles"]["ids"] if k in positions]
     # Share the official sitting directory with the chooser. Question bodies are
     # fetched only for the sitting the reader actually opens.
-    compact["officialSlots"] = [[i, q["t"], q["examNumber"]] for i, q in enumerate(catalog)
-                                if q["kind"] == "past" and q.get("examNumber")]
+    compact["examNumbers"] = [q.get("examNumber") if q["kind"] == "past" else None for q in catalog]
     sittings = {}
     for question in json.loads((src / "data/mcq/all.json").read_text(encoding="utf-8")):
         if question["kind"] == "past" and question.get("examNumber"):
@@ -277,10 +319,14 @@ def generate(out, paths):
     dates = {qid: dated[1] for qid, dated in dates.items()}
     unique_dates = sorted(set(dates.values()))
     date_id = {date: i for i, date in enumerate(unique_dates)}
-    compact["changeDates"] = unique_dates
-    compact["changes"] = [[positions.get(qid, qid), date_id[date]] for qid, date in dates.items()]
-    (out / home_file).write_text(json.dumps(compact,separators=(",",":")),encoding="utf-8",newline="\n")
-    paths.add(home_file)
+    score["changeDates"] = unique_dates
+    score["changed"] = [date_id.get(dates.get(q["id"])) for q in catalog]
+    score["former"] = [[qid, date_id[date]] for qid, date in dates.items() if qid not in positions]
+    pair = hashlib.sha256(json.dumps([score, compact], separators=(",", ":")).encode()).hexdigest()
+    for name, data in (("data/home-question-summary.json", score), ("data/reader-question-index.json", compact)):
+        data["pair"] = pair
+        (out / name).write_text(json.dumps(data, separators=(",", ":")), encoding="utf-8", newline=chr(10))
+        paths.add(name)
     generate_flashcard_data(src, out, paths)
 
 

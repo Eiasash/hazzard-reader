@@ -2,6 +2,13 @@
   "schema": 1,
   "releases": [
     {
+      "version": "v798",
+      "date": "2026-12-15",
+      "changes": [
+        "Read whole highlights and notes in your Notebook. Find them by chapter, colour or word. Reading boxes leave more room for text."
+      ]
+    },
+    {
       "version": "v797",
       "date": "2026-12-15",
       "changes": [

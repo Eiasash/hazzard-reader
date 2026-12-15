@@ -200,7 +200,10 @@ confirmSent.onclick=()=>{
   try{
     reader.mcq?.flushErrorRule?.();
     const failed=HazzardMCQ.failedErrorNoteIds;
-     if(failed.length&&!confirmed){confirmFailedNotes(send,failed);return}
+     if(failed.length&&!confirmed){
+       await Promise.all(['exam-evidence','question-data'].map(name=>HazzardLoadScript('js/'+name+'.js')));
+       confirmFailedNotes(send,failed);return;
+     }
     if(reader.mcq?.hasUnsaved)try{reader.mcq.save?.()}catch{}
     flushPendingNote();
     const notebook=downloadableNotebook(),at=Date.parse(notebook.exportedAt);

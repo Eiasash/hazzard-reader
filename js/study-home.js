@@ -39,35 +39,49 @@ window.HazzardStudyHome = (() => {
     }));
   }
 
-  let homeSummary;
+  let scoreLoad,studyLoad;
+  async function json(path){
+    const early=window.HazzardEarlyFetch?.get(path);
+    window.HazzardEarlyFetch?.delete(path);
+    const response=await (early||fetch(path));
+    if(!response.ok)throw Error('Question summary unavailable');
+    return response.json();
+  }
+  function score(){
+    return scoreLoad ||= Promise.all([json(window.HazzardHomeSummary),HazzardLoadScript('js/changed-questions.js')]).then(([data])=>{
+      const changes=[];
+      const catalog=data.questions.map(([id,past,accepted,flags],i)=>{
+        const row={id,kind:past?'past':'practice',accepted,retired:!!(flags&1),content_changed:!!(flags&2),t:data.t[i],c:data.c[i]};
+        if(data.sourceChecked[i])row.sourceChecked=data.sourceChecked[i];
+        if(data.changed[i]!=null)changes.push({id,changedAt:data.changeDates[data.changed[i]]});
+        return row;
+      });
+      for(const [id,date] of data.former)changes.push({id,changedAt:data.changeDates[date]});
+      return {catalog,changes:[...changes,...HazzardChanged.legacy()],pair:data.pair};
+    }).catch(error=>{scoreLoad=null;throw error;});
+  }
   function summary(){
-    return homeSummary ||= (window.HazzardEarlyFetch?.get(window.HazzardHomeSummary)||fetch(window.HazzardHomeSummary)).then(async response=>{
-      await HazzardLoadScript('js/changed-questions.js');
-      if(!response.ok)throw Error('Home data unavailable');
-      const data=await response.json();
-      const catalog=data.questions.map(([id,past,accepted,flags])=>({id,kind:past?'past':'practice',accepted,retired:!!(flags&1),content_changed:!!(flags&2)}));
-      if(data.statsRows)for(const [i,[topic,topics,t,chapter,sourceIndex,c,law,source,mockEligible,sourceChecked,studyChapter]] of data.statsRows.entries()){
-        const item=catalog[i];
-        Object.assign(item,{topic,t,chapter,sourceIndex,c,law});
-        if(topics)item.topics=topics;
-        if(source)item.source=source;
-        if(studyChapter!=null)item.studyChapter=studyChapter;
-        if(mockEligible!=null)item.mockEligible=mockEligible;
-        if(sourceChecked)item.sourceChecked=sourceChecked;
+    return studyLoad ||= Promise.all([score(),json('data/reader-question-index.json')]).then(([home,data])=>{
+      if(home.pair!==data.pair){scoreLoad=null;throw Error('The question indexes do not match. Reload the reader.');}
+      const {changes,catalog}=home,cols=data.columns;
+      let sourceIndex;
+      for(const [i,item] of catalog.entries()){
+        sourceIndex=data.sourceIndex[i]??sourceIndex+1;
+        Object.assign(item,{topic:cols.topic[i],chapter:cols.chapter[i],sourceIndex,law:cols.law[i]});
+        for(const key of ['topics','source','mockEligible','studyChapter'])if(cols[key][i]!=null)item[key]=cols[key][i];
+        if(data.examNumbers[i]!=null)item.examNumber=data.examNumbers[i];
       }
-      for(const [i,t,examNumber] of data.officialSlots||[])Object.assign(catalog[i],{t,examNumber});
       const ids=indexes=>indexes.map(i=>catalog[i].id);
       const currentChapters=Object.fromEntries(Object.entries(data.chapters).map(([key,indexes])=>[key,ids(indexes)]));
       const questions=Object.fromEntries(Object.entries(data.sittings).map(([i,sitting])=>[catalog[i].id,{sitting,number:catalog[i].examNumber}]));
-      const changes=data.changes.map(([id,date])=>({id:typeof id==='number'?catalog[id].id:id,changedAt:data.changeDates[date]}));
       const studyPassages={};
       for(const [ch,row] of Object.entries(data.studyPassages||{})){
         studyPassages[ch]={q:new Set(ids(row.q||[])),p:new Set(row.p||[])};
       }
       const review={catalog,toc:{chapters:data.toc},topics:data.topics,collections:{israeliLawEthics:{ids:ids(data.law)},suppliedArticles:{enabled:data.articleFilterEnabled,ids:ids(data.articles||[])},topicFallbacks:data.topicFallbacks||{}},
         evidence:{questions:{},currentChapters,study:Object.fromEntries((data.studyIds||[]).map(ch=>[ch,true])),studyPassages}};
-      return {catalog,review,changes:[...changes,...HazzardChanged.legacy()],evidence:{currentChapters,study:{},questions},law:ids(data.law),articles:ids(data.articles||[]),examShares:data.examShares||{},examShareOrder:data.examShareOrder||[]};
-    }).catch(error=>{window.HazzardEarlyFetch?.delete(window.HazzardHomeSummary);homeSummary=null;throw error;});
+      return {catalog,review,changes,evidence:{currentChapters,study:{},questions},law:ids(data.law),articles:ids(data.articles||[]),examShares:data.examShares||{},examShareOrder:data.examShareOrder||[]};
+    }).catch(error=>{studyLoad=null;throw error;});
   }
   function catalog(){return window.HazzardHomeSummary?summary().then(x=>x.catalog):HazzardQuestionData.catalog();}
   async function libraryStats(){
@@ -113,7 +127,7 @@ window.HazzardStudyHome = (() => {
     const host=element('homeScore'),ticket=++turn;
     placeCard(host);
     try{
-      const [data]=await Promise.all([summary(),HazzardMCQ.loadAliases(),HazzardLoadScript('js/stats.js')]);
+      const [data]=await Promise.all([score(),HazzardMCQ.loadAliases(),HazzardLoadScript('js/stats.js')]);
       if(ticket!==turn||element('desk').hidden)return;
       const model=HazzardStats.model({all:data.catalog,changes:data.changes});
       if(!model.ready)throw Error('Progress unavailable');

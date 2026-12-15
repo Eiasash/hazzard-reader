@@ -13,7 +13,7 @@
 #copy .clinical-sources>summary,#copy .read-references>summary {min-block-size:44px;cursor:pointer;align-content:center;color:var(--accent)}
 #copy .read-references {border-block:1px solid var(--rule);margin-block:1.5em .8em}
 #copy .read-references>summary h2 {font-size:var(--type-control);color:var(--accent)}
-#copy .read-inline-question {display:block;background:var(--surface);border:1px solid var(--rule);border-inline-start:3px solid var(--accent);border-radius:8px;padding:4px 12px;margin-block:1.1em}
+#copy .read-inline-question {display:block;background:var(--surface);border:1px solid var(--rule);border-inline-start:3px solid var(--accent);border-radius:8px;padding:4px var(--reading-inset);margin-block:1.1em}
 #copy .read-inline-question>summary {font-weight:600;min-block-size:44px;align-content:center}
 #copy .reader-plate,#copy figure:not(.point-rail) {margin:1.25em 0;padding:12px;background:var(--surface);border:1px solid var(--rule);border-radius:12px}
 #copy img {display:block;max-inline-size:100%;height:auto;margin-inline:auto}
@@ -110,7 +110,7 @@ body.finding.keyboard-open #reader {padding-top:104px}
   color:var(--accent);font:600 var(--type-label)/1.2 var(--ui);text-decoration:none;white-space:nowrap;
 }
 #chapterRows .library-row>.library-status {display:block;margin:1px 0 0;color:var(--muted);font:600 var(--type-small)/1.3 var(--ui);white-space:normal;overflow-wrap:break-word}
-#chapterRows .library-status:empty {display:none}
+#chapterRows .library-status:empty {display:block;min-block-size:1lh}
 #chapterRows .exam-count-list:not([hidden]) {display:block;width:100%;margin:3px 0}
 .exam-count-list .asked-sitting {display:grid;grid-template-columns:minmax(0,8.5em) minmax(0,1fr);align-items:center;gap:8px;padding:3px 0;border-block-start:1px solid var(--rule)}
 .exam-count-list .asked-sitting>strong {font:600 var(--type-label)/1.3 var(--ui);color:var(--ink)}
@@ -118,32 +118,14 @@ body.finding.keyboard-open #reader {padding-top:104px}
 #copy.drug-index .drug-entry {border:0;border-bottom:1px solid var(--rule);background:transparent;padding:.45em 0}
 #copy.drug-index .drug-entry>summary {display:flex;flex-direction:column;align-items:flex-start;gap:3px;font-size:var(--type-body);min-height:44px}
 /* Personal notes and Settings remain genuine reader data and controls. */
-#panel[data-primary=true] [data-pane=notebook] .nb-group,#panel[data-primary=true] [data-pane=tools] .settings-group {
+#panel[data-primary=true] [data-pane=tools] .settings-group {
   border:1px solid var(--rule);border-radius:8px;background:var(--surface);padding:0 12px;margin:8px 0;
 }
-#panel[data-primary=true] :is(.nb-group,.settings-group)>summary {color:var(--ink);font:600 var(--type-control)/1.4 var(--ui);min-height:48px;align-content:center;cursor:pointer}
-#panel [data-pane=notebook] .nb-item {border-block-end:1px solid var(--rule)}
+#panel[data-primary=true] .settings-group>summary {color:var(--ink);font:600 var(--type-control)/1.4 var(--ui);min-height:48px;align-content:center;cursor:pointer}
 #panel[open][data-primary=true] [data-pane=tools] .settings-appearance {display:grid;gap:9px;padding:14px;background:var(--surface);border:1px solid var(--rule);border-radius:12px}
 #panel [data-pane=tools] .settings-appearance h2 {font:600 var(--type-subhead)/1.3 var(--ui);margin:0}
-.notebook-empty {padding:16px;background:var(--surface);border:1px solid var(--rule);border-radius:12px}
-.notebook-empty h2:focus {outline:none}
-.notebook-empty h2 {font:600 var(--type-heading)/1.25 var(--ui);margin:0 0 8px}
-.notebook-empty a {display:inline-flex;align-items:center;min-height:44px;padding-inline-end:14px;color:var(--accent);font-weight:600}
 #copy .clinical-sources {margin:3px 0 0;border:0;background:transparent}
 #copy .clinical-sources a {margin-inline-end:.3em}
-
-#panel[data-primary=true] [data-pane=notebook] details.nb-group {margin:0;padding:0;border:0;border-radius:0;background:transparent;border-block-end:1px solid var(--rule)}
-#panel [data-pane=notebook] .nb-group>summary{
-  display:flex;align-items:center;gap:.55em;list-style:none;min-height:44px;margin:0;padding:5px 0;color:var(--ink);font:600 var(--type-control)/1.28 var(--ui);
-}
-#panel [data-pane=notebook] details>summary {display:flex;gap:.55em;align-items:center;list-style:none}
-#panel [data-pane=notebook] details>summary::marker {content:''}
-#panel [data-pane=notebook] details>summary::-webkit-details-marker {display:none}
-#panel .nb-reading-section {list-style:none;border:0;margin:0;padding:0}
-#panel .nb-reading-section :is(h3,h4) {margin:10px 0 2px;padding:2px 0;color:var(--muted);font:600 var(--type-small)/1.3 var(--ui)}
-#panel .nb-reading-section ul {list-style:none;margin:0;padding:0}
-body #panel[open][data-primary=true] > [data-pane=notebook]:not([hidden]) {padding-block-end:calc(var(--tabs-height) + 4px)}
-#panel [data-pane=notebook] #savedPlace {margin-block-end:0}
 
 #copy :is(.study-group,.study-test,.study-numbers,.chapter-exam-membership)>summary {display:flex;align-items:center;gap:.45em;list-style:none;min-block-size:44px;margin:0;padding:5px 0;line-height:1.22}
 #copy :is(.study-group,.study-test,.study-numbers,.chapter-exam-membership)>summary::-webkit-details-marker {display:none}
@@ -191,8 +173,7 @@ html:not([data-keyboard-navigation]) :is(#bookmark,.practice-due):focus {outline
 
 .sr-only,.reading-copy .caption-in-image:not(:has([data-marked])) {position:absolute!important;width:1px!important;height:1px!important;padding:0!important;margin:-1px!important;overflow:hidden!important;clip-path:inset(50%)!important;white-space:nowrap!important;border:0!important}
 .sim-tools {display:flex;gap:6px;flex-wrap:wrap;align-items:center}
-.sim-tools>button {white-space:nowrap}.nb-highlight{column-gap:12px}
-.nb-highlight-remove {border-inline-start:1px solid var(--rule)!important}
+.sim-tools>button {white-space:nowrap}
 #settingsOfflineStatus {margin-block-start:auto;padding-block:8px;border-top:1px solid var(--rule)}
 .stats-secondary {margin-block:8px;font-size:var(--type-small)}
 .stats-secondary>summary{cursor:pointer;min-height:44px;align-content:center}
@@ -201,30 +182,5 @@ html:not([data-keyboard-navigation]) :is(#bookmark,.practice-due):focus {outline
 #copy .chapter-exam-membership>ul{margin:2px 0 8px;padding-inline-start:1.25em}
 #copy.study-page>details.study-group:has(+h2),#copy.study-page>details.study-group:has(+h3),#copy.study-page>details.chapter-exam-membership:has(+h2),#copy.study-page>details.chapter-exam-membership:has(+h3){border-block-end:0;margin-block-end:0}
 #copy details.study-group+h2,#copy details.study-group+h3,#copy details.chapter-exam-membership+h2,#copy details.chapter-exam-membership+h3{margin-block-start:.6em}
-/* Notebook follows reading order, with a single list of chapters and sources. */
-#panel #notebookChapterList .nb-chapter {margin:0;padding:0;border:0;border-block-end:1px solid var(--rule);border-radius:0;background:transparent;box-shadow:none}
-#panel #notebookChapterList .nb-chapter-summary {display:grid;grid-template-columns:1fr auto;align-items:center;row-gap:1px;padding:9px 2px;list-style:none}
-#panel #notebookChapterList .nb-chapter-summary::-webkit-details-marker {display:none}
-#panel #notebookChapterList .nb-chapter-summary strong {font:600 var(--type-body)/1.35 var(--ui);min-width:0}
-#panel #notebookChapterList .nb-counts,#panel #notebookChapterList .nb-source {color:var(--muted);font-size:var(--type-small);line-height:1.35;text-align:start}
-#panel #notebookChapterList .nb-counts {grid-column:1}
-#panel #notebookChapterList .nb-section-title {font:600 var(--type-small)/1.35 var(--ui);margin:8px 0 3px;padding:0}
-#panel #notebookChapterList .nb-reading-section {padding:0;border:0;border-radius:0;background:transparent;box-shadow:none}
-#panel #notebookChapterList .nb-reading-section :is(h3,h4){font:400 var(--type-small)/1.35 var(--ui);margin:7px 0 1px;padding:0;color:var(--muted)}
-#panel #notebookChapterList .rows {margin:0;padding:0;list-style:none}
-#panel #notebookChapterList .nb-highlight,#panel #notebookChapterList .nb-place-row {display:grid;grid-template-columns:minmax(0,1fr) auto;align-items:start;gap:10px;padding:1px 0;background:transparent;border:0;border-block-end:1px solid var(--rule)}
-#panel #notebookChapterList .nb-quote,#panel #notebookChapterList .nb-question-open,#panel #notebookChapterList .nb-topic a {display:block;width:100%;min-width:0;min-height:44px;min-block-size:44px;align-content:center;padding:5px 1px;line-height:1.4;text-align:start;text-decoration:none;background:transparent;border:0;border-radius:0;overflow-wrap:anywhere;color:var(--ink)}
-#panel #notebookChapterList .nb-question-open,#panel #notebookChapterList .nb-topic a {color:var(--accent)}
-#panel #notebookChapterList .nb-quote>small,#panel #notebookChapterList .nb-question-open>*,#panel #notebookChapterList .nb-topic a>* {display:block}
-#panel #notebookChapterList .nb-answer-text {display:block;border:0;background:transparent;padding:0;color:inherit;text-align:start}
-#panel #notebookChapterList .nb-quote[dir=rtl],#panel #notebookChapterList .nb-answer-text[dir=rtl] {text-align:right}
-#panel #notebookChapterList .nb-highlight-remove {justify-self:end;min-width:44px;min-inline-size:44px;min-height:44px;min-block-size:44px;padding:0 7px;line-height:1.2;color:var(--muted);background:transparent;border:0!important}
-#panel #notebookChapterList .nb-question,#panel #notebookChapterList .nb-topic {display:block;margin:0;padding:0;border:0;border-block-end:1px solid var(--rule);background:transparent}
-#panel #notebookChapterList .nb-answer-rows {margin-inline-start:10px;padding-inline-start:7px;border-inline-start:2px solid var(--rule)}
-#panel #notebookChapterList .nb-answer-rows>li:last-child {border-block-end:0}
-#panel #notebookEmpty[hidden],#panel #notebookLoadNotice[hidden] {display:none}
-#panel #notebookChapterList .nb-quote {font-weight:400}
-#panel #notebookChapterList .nb-question-open {font-weight:400}
-#panel #notebookChapterList .nb-chapter-summary,#panel #notebookChapterList .nb-question-open {scroll-margin-block-start:64px}
 body:has(#mcqViewport[data-timed-exam]:not([hidden])) #chapterHeader #headerNotebook{display:none!important}
 .mcq-option-explanation .mcq-option-label,.mcq-option-explanation .mcq-option-lead,.mcq-option-explanation .mcq-option-rationale {display:block;text-align:start;unicode-bidi:plaintext;white-space:normal}
