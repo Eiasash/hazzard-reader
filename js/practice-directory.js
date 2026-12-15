@@ -204,6 +204,11 @@ window.HazzardPracticeDirectory = (() => {
     if(modes.some(([key])=>key===value.mode))return value.mode;
     return value.weak?'weak':value.saved?'saved':value.unansweredOnly?'unanswered':'all';
   }
+  // The directory count, the initial draw and later reconciliation use
+  // the same review policy. Only Saved includes scheduled reviews.
+  function openWork(mode){
+    return {retry:mode==='saved'||mode==='weak',allowDue:mode==='saved'};
+  }
   function modeControl(state,onChange,full){
     const group=element('div','choice-chips question-modes');
     group.setAttribute('role','group');group.setAttribute('aria-label','Show questions');
@@ -237,8 +242,15 @@ window.HazzardPracticeDirectory = (() => {
   // The Weak spots filter: the questions its topic rows offer to redo (HazzardStats.weakSpots).
   async function weakSpots(rows,state,members,answers){
     await HazzardLoadScript('js/stats.js');
-    const scope=selected(rows,{...state,mode:'all'},members,null,answers);
-    return HazzardStats.weakSpots(new Set(scope.map(q=>q.id)),state);
+    const pool=selected(rows,{...state,mode:'all',topics:[]},members,null,answers);
+    const selectedRows=topicRows(pool,state.topics,members);
+    return HazzardStats.weakSpots(new Set(selectedRows.map(q=>q.id)),state,new Set(pool.map(q=>q.id)));
+  }
+  function topicRows(pool,topics,members){
+    if(!topics?.length)return pool;
+    if(topics.includes(NO_TOPICS))return [];
+    const scopes=topics.map(id=>id.startsWith('ch:')?members?.get(id.slice(3)):Number(id));
+    return pool.filter(q=>scopes.some(scope=>typeof scope==='number'?HazzardMCQ.membership(q).includes(scope):scope?.has(q.id)));
   }
   function selected(rows,{kind='all',term='',track='all',sitting='',topics=[],mode},chapterMembers,showPool,answers,weakIds){
     let pool=matches(rows,kind,term);
@@ -248,10 +260,7 @@ window.HazzardPracticeDirectory = (() => {
     if(sitting)pool=pool.filter(q=>q.kind!=='past'||(/^\d{4}$/.test(sitting)?q.t.startsWith(sitting+'-'):q.t.replace(/-Basic$/,'-Subspec')===sitting));
     pool=HazzardMCQ.pick('menu',{rows:pool,unansweredOnly:mode==='unanswered',answers});
     showPool?.(pool);
-    if(topics.includes(NO_TOPICS))return [];
-    if(!topics.length)return pool;
-    const scopes=topics.map(id=>id.startsWith('ch:')?chapterMembers?.get(id.slice(3)):Number(id));
-    return pool.filter(q=>scopes.some(scope=>typeof scope==='number'?HazzardMCQ.membership(q).includes(scope):scope?.has(q.id)));
+    return topicRows(pool,topics,chapterMembers);
   }
   function chapterMembership(context){
     const map=new Map(Object.entries(context.evidence.currentChapters||{}).map(([id,ids])=>[id,new Set(ids)]));
@@ -263,12 +272,24 @@ window.HazzardPracticeDirectory = (() => {
     }
     return map;
   }
-  function topicOptions(rows,toc,members){
-    const ids=new Set(rows.map(q=>q.id));
+  function topicOptions(toc){
     return [
-      ...toc.map(c=>[String(c.chapter),'Chapter '+c.chapter+' · '+c.title]),
-      ['law','Israeli law'],['articles','Required articles']
-    ].map(([id,name])=>['ch:'+id,name,[...(members?.get(id)||[])].filter(q=>ids.has(q)).length]);
+      ...toc.map(c=>['ch:'+c.chapter,'Chapter '+c.chapter+' · '+c.title]),
+      ['ch:law','Israeli law'],['ch:articles','Required articles']
+    ];
+  }
+  // Chapter study sets can also include Harrison reviews, official questions
+  // taught in a second chapter, or required reading filed under another source.
+  function topicBreakdown(chapter,rows){
+    let own=0,harrison=0;
+    for(const q of rows){
+      if(String(q.chapter)===chapter)own++;
+      else if(/^ima-harrison-/.test(q.chapter))harrison++;
+    }
+    if(own===rows.length)return '';
+    const related=rows.length-own-harrison;
+    const source=chapter==='law'?'in law':chapter==='articles'?'in articles':'in chapter';
+    return [own&&own+' '+source,harrison&&harrison+' Harrison',related&&related+' related'].filter(Boolean).join(' · ');
   }
   function topicPicker(topics,state,onChange,members){
     const picker=element('div','directory-topics');
@@ -287,30 +308,40 @@ window.HazzardPracticeDirectory = (() => {
     actions.append(all,none,done);header.append(find,actions);
     const list=element('div','directory-topic-list sheet-list');
     const empty=element('p','directory-topic-empty','No matching topics.');empty.hidden=true;
-    const choices=topics.map(([id,name,count])=>{
-      const label=element('label'),checkbox=element('input'),text=element('bdi','',name),total=element('small','',String(count));
+    const choices=topics.map(([id,name])=>{
+      const label=element('label'),checkbox=element('input'),text=element('bdi','',name),total=element('small');
       checkbox.type='checkbox';checkbox.value=id;text.dir='auto';
-      label.append(checkbox,text,total);
+      const breakdown=element('span','sheet-detail');
+      breakdown.hidden=true;text.append(breakdown);
+      const mark=element('span','sheet-check');mark.innerHTML=HazzardIcon('check');
+      label.append(checkbox,mark,text,total);
       list.append(label);
       checkbox.onchange=()=>{
         const selected=state.topics.length?state.topics:topics.map(([key])=>key);
         const next=checkbox.checked?[...selected.filter(key=>key!==NO_TOPICS),id]:selected.filter(key=>key!==id);
         change(next);
       };
-      return {label,checkbox,id,name,total};
+      return {label,checkbox,id,name,total,breakdown};
     });
-    // Count the same search, sitting and sources as the results, before the topic restriction.
-    let pool=null;
+    let pool,weakScope;
     function showCounts(){
       if(!pool)return;
-      const ids=new Set(pool.map(q=>q.id));
-      for(const {id,total} of choices){
-        let n=0;
-        for(const q of members.get(id.slice(3))||[])if(ids.has(q))n++;
-        total.textContent=String(n);
+      const available=new Map(pool.map(q=>[q.id,q]));
+      for(const choice of choices){
+        const {id,total,breakdown}=choice,chapter=id.slice(3);
+        const ids=members.get(chapter)||new Set();
+        const matches=weakScope?weakScope(ids):Array.from(ids,key=>available.get(key)).filter(Boolean);
+        choice.count=matches.length;
+        total.textContent=String(choice.count);
+        breakdown.textContent=topicBreakdown(chapter,matches);
+        breakdown.hidden=!breakdown.textContent;
       }
+      findTopics();
     }
-    function showPool(rows){pool=rows;if(sheet.open)showCounts();}
+    function showPool(rows,preview){
+      pool=rows;weakScope=preview;
+      if(sheet.open)showCounts();
+    }
     function refresh(){
       const allSelected=!state.topics.length;
       const count=state.topics.length;
@@ -328,19 +359,19 @@ window.HazzardPracticeDirectory = (() => {
     function findTopics(){
       const term=find.value.trim().toLocaleLowerCase();
       let matches=0;
-      for(const {label,name} of choices){
-        label.hidden=Boolean(term)&&!name.toLocaleLowerCase().includes(term);
+      for(const {label,name,count,breakdown} of choices){
+        label.hidden=!count||Boolean(term)&&!(name+' '+breakdown.textContent).toLocaleLowerCase().includes(term);
         if(!label.hidden)matches++;
       }
-      empty.hidden=matches>0;list.scrollTop=0;
+      empty.hidden=matches>0;
     }
-    find.oninput=findTopics;
+    find.oninput=()=>{findTopics();list.scrollTop=0;};
     all.onclick=()=>{state.topics=[];refresh();onChange();};
     none.onclick=()=>change([]);
     done.onclick=()=>sheet.close();
     trigger.onclick=()=>{
-      find.value='';findTopics();showCounts();
-      const first=choices.find(c=>c.checkbox.checked);
+      find.value='';showCounts();list.scrollTop=0;
+      const first=choices.find(c=>!c.label.hidden&&c.checkbox.checked);
       HazzardControls.show(sheet,first?.label);
     };
     list.append(empty);sheet.append(header,list);picker.append(trigger,sheet);
@@ -491,7 +522,7 @@ window.HazzardPracticeDirectory = (() => {
       catch{if(ticket===drawTurn&&!signal.aborted){status.hidden=false;status.textContent='Weak spots could not load. Try again.';}return;}
       if(ticket!==drawTurn||signal.aborted)return;
       // The topic rows lead the Weak spots list, ready before the questions so nothing below them jumps.
-      const matches=selected(rows,selection,members,filters.showPool,answers,weak?.ids);
+      const matches=selected(rows,selection,members,pool=>filters.showPool?.(pool,weak?.preview),answers,weak?.ids);
       const prepare=async batch=>{
         if(batch.some(q=>q.q==null)){
           addStems(batch,await startStems());
@@ -531,13 +562,13 @@ window.HazzardPracticeDirectory = (() => {
         return;
       }
       // Saved and Weak spots start what is open to practise (HazzardMCQ.pick 'ready'): a miss, or a saved question due again.
-      const savedOnly=selection.mode==='saved',retry=savedOnly||selection.mode==='weak',number=n=>n.toLocaleString('en-US');
-      const open=selection.mode==='unanswered'?shown:retry?HazzardMCQ.pick('ready',{rows:shown,answers,allowDue:savedOnly}):HazzardMCQ.unanswered(shown,answers);
+      const {retry,allowDue}=openWork(selection.mode),number=n=>n.toLocaleString('en-US');
+      const open=selection.mode==='unanswered'?shown:retry?HazzardMCQ.pick('ready',{rows:shown,answers,allowDue}):HazzardMCQ.unanswered(shown,answers);
       start.href=setURL(!open.length);
       start.textContent=open.length?'Start questions':'All answered · Redo these';
       start.hidden=false;
       const countLabel=number(shown.length)+(shown.length===1?' question':' questions');
-      status.textContent=selection.mode==='unanswered'||!open.length?countLabel:retry?countLabel+' · '+number(open.length)+(savedOnly?' to practise now':' to redo'):
+      status.textContent=selection.mode==='unanswered'||!open.length?countLabel:retry?countLabel+' · '+number(open.length)+(allowDue?' to practise now':' to redo'):
         countLabel+' · '+(open.length===shown.length?'none answered yet':number(open.length)+' not answered yet');
     }
     function refresh(){
@@ -575,9 +606,9 @@ window.HazzardPracticeDirectory = (() => {
     const candidates=ordered(context.catalog.filter(m.servable()));
     const members=chapterMembership(context);
     return mount(bank.querySelector('[data-bank]'),candidates,{
-      chapter:'bank',topics:topicOptions(candidates,context.toc.chapters,members),
+      chapter:'bank',topics:topicOptions(context.toc.chapters),
       members,answers,saved:m.readSaved(),signal,scroller:host,timed:bank.querySelector('[data-timed-test]'),lists:true
     }).ready;
   }
-  return {ordered,matches,selected,weakSpots,mount,studySections,row,list,restoreFilters,filterState,writeFilters,chapterMembership,topicOptions,renderGroups,addStems,fullStems,startStems,prepareSearch,chapterIds};
+  return {ordered,matches,selected,openWork,weakSpots,mount,studySections,row,list,restoreFilters,filterState,writeFilters,chapterMembership,topicOptions,renderGroups,addStems,fullStems,startStems,prepareSearch,chapterIds};
 })();

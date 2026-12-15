@@ -75,6 +75,7 @@ window.HazzardPlan = (() => {
     if (due <= last) return due;
     return last > tomorrow ? last : tomorrow;
   }
+  const noteTag=note=>TAGS.find(([id])=>id===note?.tag)?.[1]||'';
   function errorFor(id) { const e = safeRead()?.errors[id]; return e && (e.tag || e.rule) ? e : null; }
   function errors() { const v = safeRead(); return v ? Object.entries(v.errors).filter(([, e]) => e.tag || e.rule).map(([id, e]) => ({id, ...e})).sort((a, b) => b.at - a.at) : []; }
   function setError(id, {tag, rule}) {
@@ -177,5 +178,5 @@ window.HazzardPlan = (() => {
   addEventListener('hazzard-storage-status', syncSettings);
   addEventListener('storage', event => { if (event.key === KEY || event.key === null) dispatchEvent(new Event('hazzard-plan-change')); });
   const clock = seconds => { const s = Math.max(0, Math.round(seconds)); const h = Math.floor(s / 3600), m = Math.floor(s % 3600 / 60), r = s % 60; return (h ? h + ':' + String(m).padStart(2, '0') : m) + ':' + String(r).padStart(2, '0'); };
-  return {KEY, TAGS, SUBSPEC_PACE, BASIC_PACE, empty, valid, canonical, merge, read, write, examDate, daysLeft, setExamDate, capDue, errorFor, errors, setError, timer, paperId, startTimer, pauseTimer, stopTimer, clock, daysBetween, bindSettings, syncSettings};
+  return {KEY, TAGS, noteTag, SUBSPEC_PACE, BASIC_PACE, empty, valid, canonical, merge, read, write, examDate, daysLeft, setExamDate, capDue, errorFor, errors, setError, timer, paperId, startTimer, pauseTimer, stopTimer, clock, daysBetween, bindSettings, syncSettings};
 })();

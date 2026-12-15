@@ -6562,12 +6562,6 @@
       "sha256": "5121011bd41206eac66e28658b372fc4db175de6763e36697933e20341e2d360",
       "source": "Hazzard 8e"
     },
-    "question/mcq-84d3d5742962924755e8f0b3/option/1@48394fbb0c14c55cec3aca7f0a60d47ccf809186ddfbd283dc0fc0cf6cd03138": {
-      "firstSix": "Hospitalizations for heart failure were reduced",
-      "locator": "p. 1188",
-      "sha256": "c2f6b9f65be7ff709dc4a41293aabdc697cc6f945f7c5044d43e84aaf901a1ab",
-      "source": "Hazzard 8e"
-    },
     "question/mcq-88049e9258702f86458e6b46/key-note@cd0d8dab58d7a5ffeda42a20c69cb62595d68814ace2aa9fcb0b48eb2c2a1f35": {
       "firstSix": "Screening for and treatment of ASB",
       "locator": "p. 1703",
@@ -7028,18 +7022,6 @@
       "firstSix": "On the other hand clinicians should",
       "locator": "p. 697",
       "sha256": "6b9dac28115230d84594a6dab0a70cc3f87119f535262513feefc63a273c9979",
-      "source": "Hazzard 8e"
-    },
-    "question/mcq-f3014e4124339403b1e47209/opening@76031281575277c8747ea6044fe34233e405f5a5a83e9cfd3f8dadfc96ad756c": {
-      "firstSix": "The criteria that should be met",
-      "locator": "p. 1687",
-      "sha256": "fd3f33a5bd2312a17fdcbeee6f92fcb86fd4e88dcaa158b71ce7bf537f1e9612",
-      "source": "Hazzard 8e"
-    },
-    "question/mcq-f3014e4124339403b1e47209/opening@b07d03a21f5096af78d1586966759acaef17b5cee2f4c53741236b431b94f228": {
-      "firstSix": "Switch From Intravenous to Oral Antibiotics",
-      "locator": "p. 1690",
-      "sha256": "0d307ae850e403bd09c9757a258b022fcf6ddebaec2e047124e658d7bfd10b0e",
       "source": "Hazzard 8e"
     },
     "question/mcq-f3014e4124339403b1e47209/trap@bd6290433a96559956092a5a5e86f668189700649132e382b2b46138cebfcee6": {
@@ -48591,12 +48573,6 @@
       "sha256": "1e80faaa2d26e2c004d1c530fad5b9f365cf0b796be0f3506c8df1494a41f149",
       "source": "Hazzard 8e"
     },
-    "question/mcq-72e3ae0b41e7da23ee8ad9df/opening@2dbe37c6b6516d48ba7a8f111f156e390525ea446420f3aa34d760226b1db0ca": {
-      "firstSix": "TABLE 81-1 RESPIRATORY IMPAIRMENTS OF THE",
-      "locator": "p. 1238",
-      "sha256": "a926dcf3ea8286483d8ea83b57f80dbc570842c5f84168c675de1ede5188f566",
-      "source": "Hazzard 8e"
-    },
     "question/mcq-72e3ae0b41e7da23ee8ad9df/option/0@6b7156aeab33f8a875bbdf753e4640fcd4a06dbc96225fa235b2b2fdb68cb483": {
       "firstSix": "Using these methods one can calculate",
       "locator": "p. 1231",
@@ -58704,12 +58680,6 @@
       "firstSix": "Risk is modifiable irrespective of APOE",
       "sha256": "b70660dda4e3603dbeab542c50526555a59f3114b995284f7a84e31f20aeb02a"
     },
-    "question/mcq-4bec111cf773419535c13cb7/opening@3ca09079e3451f722fc1ef690dd21a72fd9f22cc2fd1fb75440b164772a4b403": {
-      "firstSix": "Multicomponent interventions addressing several risk factors",
-      "locator": "PDF p. 5",
-      "sha256": "673a211857518ccaffb2e5712fe37380cc4b7e24d3f97208c6917854231976ff",
-      "source": "exam-cited/Dementia - Lancet Commission 2024 (NEWEST).pdf"
-    },
     "question/mcq-4bec111cf773419535c13cb7/option/0@13406348b616ab559fc8bfab33b7231c2624ea0a7b31602cb1600e8408332ee4": {
       "source": "exam-cited/Dementia - Lancet Commission 2024 (NEWEST).pdf",
       "locator": "PDF p. 21",
@@ -59490,18 +59460,6 @@
       "firstSix": "149א ב ג ד כל התשובות",
       "sha256": "853650a60bbdf548d968cc6d1727bb50ce62e2ad6e44585391efb5b1fd920f46"
     },
-    "question/mcq-8d11851067332e73d676c0a9/opening@12ba26d98a20a786a826534c4c8f84c716aa7532809ae1390172cf8a223e75c8": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1011",
-      "firstSix": "PHQ-9 Instructions for Use Using the",
-      "sha256": "549fa55728a76dfb2d6173ca0e536672051c00e5d8304377d1834fd2c868ce37"
-    },
-    "question/mcq-8d11851067332e73d676c0a9/opening@37fef008b37b667f31d435889d478f19d4308cba88be57fa0a7b52305d6a024a": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1011",
-      "firstSix": "plus question 2 mood with symptoms",
-      "sha256": "8ef180d9b576c076f072b878aaf1687fa623b3f016fa6f1433d9b739eef560ab"
-    },
     "question/mcq-8d11851067332e73d676c0a9/option/1@5a1eddc1e6d00a913c68907257685774d72384dc37eabb671cb2030b18d8f3c9": {
       "source": "Hazzard 8e",
       "locator": "p. 1011",
@@ -59525,18 +59483,6 @@
       "locator": "section: 6. Probable AD dementia with evidence of the AD pathophysiological process",
       "firstSix": "Biomarkers of brain amyloid-beta Aβ protein",
       "sha256": "7a8af994cd6131e4a5857036115cd325ef1c3e71602a55b3b265be5023eef0fd"
-    },
-    "question/mcq-92a6c079601ca0714a4342c5/opening@46b77f7015bfddfbeca80560087e2cfe7f58fd1fcb1fd138c04ed2fe6c5519fe": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1011",
-      "firstSix": "Add these together to calculate the",
-      "sha256": "cedee95ee7e103bf06fedd3379d2d97f594a4fd2f028912a272887a30c6e76da"
-    },
-    "question/mcq-92a6c079601ca0714a4342c5/opening@4adcb87cd32ce67d9aa1c825bde032277f09fbf1e2d007f0e9d0ae0948e37aea": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1011",
-      "firstSix": "plus question 2 mood with symptoms",
-      "sha256": "8ef180d9b576c076f072b878aaf1687fa623b3f016fa6f1433d9b739eef560ab"
     },
     "question/mcq-92a6c079601ca0714a4342c5/option/1@7334a70b2cd4a5bca1366fbb7edec39018d43675220818e4aa04f0e5e6fc107f": {
       "source": "subspecialty/2024a_key-after-appeal.pdf",
@@ -59682,18 +59628,6 @@
       "locator": "p. 2574",
       "firstSix": "In the presence of alarm features",
       "sha256": "9ed117b37580bc72fe2072f3548f8760f8ad401e3146101e8aa43498b392af55"
-    },
-    "question/mcq-9a09fc2b9a67a17116383026/opening@2c8cb268e5ae12f280c4de84a549ab0c793272bcffa4efb00c46471d58c73739": {
-      "source": "Harrison 22e",
-      "locator": "p. 310",
-      "firstSix": "When this strategy is unrevealing simple",
-      "sha256": "5f5454c972026cc48cae9e7c5c189fdf5d912ac86925faf2746858a3344d4ff9"
-    },
-    "question/mcq-9a09fc2b9a67a17116383026/opening@7a470fb75e69e1e4cf4937f675bcb61ef656c6a00f70cf25293c47edfe6e730e": {
-      "source": "Harrison 22e",
-      "locator": "p. 2571",
-      "firstSix": "TABLE 338-1 Rome IV Diagnostic Criteria",
-      "sha256": "d6ff3f1b588b060499016bf5c965addb785220b3f98945bdf91856653cbf46e3"
     },
     "question/mcq-9a09fc2b9a67a17116383026/option/2@88d5bbd6795b2ef1f7eecf54ede67334796860e27f57a4f9085a90df91d453a3": {
       "source": "Harrison 22e",
@@ -60156,18 +60090,6 @@
       "locator": "p. 1161",
       "firstSix": "Amoxicillin 2 g PO 1 h",
       "sha256": "d2f545bc9f99e44ab7d205450fe0da8e58fe1462e03c60cfbef21691f930a50f"
-    },
-    "question/mcq-de92a386e0ddf092e78f5d24/opening@194ce295d08ad2e135dc4c5744bb629de4197dc13aad01d4abfb2ec20c201a23": {
-      "source": "Harrison 22e",
-      "locator": "p. 1048",
-      "firstSix": "Clarithromycin or azithromycin 500 mg PO",
-      "sha256": "4ed1c28806d54e65e4c452c5adc6d204ebde8ac34000f903a8ece63506b3271f"
-    },
-    "question/mcq-de92a386e0ddf092e78f5d24/opening@374765a0ff38b3728fd93a5fface541b788b42812c178b9e260d4cd149bd6792": {
-      "source": "Harrison 22e",
-      "locator": "p. 1048",
-      "firstSix": "Consequently the American Heart Association now",
-      "sha256": "34e59521bf6bb3a790cb58e6c9dde68cd4f0a7d85aa6c9521a827f4ac78aefe1"
     },
     "question/mcq-de92a386e0ddf092e78f5d24/option/0@17df2cbfd3ad9f60463f8ff2e65d7d419149f6c9b4c7031113ce7dd963b50cd2": {
       "source": "guidelines/AHA-2026-prevention-of-infective-endocarditis-wallet-card.pdf",
@@ -83209,6 +83131,198 @@
       "locator": "section: 2. Criteria for all-cause dementia: Core clinical criteria",
       "sha256": "2d7f2356f1199aa580255b704f3a94441f2b9b5efa3d6c35bc36045e03518429",
       "source": "guidelines/PMC3312024-McKhann-2011-NIA-AA-dementia-due-to-AD-criteria-fulltext.xml"
+    },
+    "question/mcq-1b9947447ef263b529e44bd0/opening@366ebc8b10af91e0c023982138b261eb2234f435cda6203a4190c0ed0d790f25": {
+      "source": "guidelines/ADA-2020-Standards-section12-Older-Adults-DiabetesCare-43-S152.pdf",
+      "locator": "PDF p. 4",
+      "firstSix": "See Fig 9.1 for general recommendations",
+      "sha256": "c0c1787a11467fa4f4e9e66bbd3542ad1fa4fd504ed40295324c3d889b980b24"
+    },
+    "question/mcq-1b9947447ef263b529e44bd0/opening@6accebe4f84bdb61412ea7f25e00437e89ec4b250be873312a589aff7f5e0260": {
+      "source": "subspecialty/2020_key.pdf",
+      "locator": "PDF p. 2",
+      "firstSix": "62א",
+      "sha256": "2506c260650bfecb50a6ff08361f891045c6e026fc076754bb3b1bdc5f81104b"
+    },
+    "question/mcq-2248e492e6c2e7ba57331629/opening@4f741eb5927965df16426ed4b06b8723c08a7fb61d2e40d8a3a6eacf8897c4d6": {
+      "source": "basic/2022/key_after_appeal.pdf",
+      "locator": "PDF p. 3",
+      "firstSix": "95א ב",
+      "sha256": "c151a8a3eb7d286bc557ae2a19615baf32dbb3fccecbb7e36103abe84e82438d"
+    },
+    "question/mcq-2248e492e6c2e7ba57331629/opening@85f43c82c62aef6da872e07c6604d54d10d726df54423ec76af3079481a1049c": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1686",
+      "firstSix": "Systolic BP 90 mm Hg or",
+      "sha256": "4df14735906ef32b4e923e16fe39c716a5b46ad2e23fb1c573578385dc7b08c7"
+    },
+    "question/mcq-2fdd846e83242323d98210d5/opening@3d2da036475e726722943a88a5e2b40177f8548d7b87b757b6a2703f1443f60c": {
+      "source": "Hazzard 8e",
+      "locator": "p. 637",
+      "firstSix": "However a systematic review involving 25",
+      "sha256": "271c6b764995e8fe674ed72ec0c94c54b224234daa68ee6b7d0555fbc3903ddb"
+    },
+    "question/mcq-2fdd846e83242323d98210d5/opening@e6eb8c2088f4fe6dda53c4a77494a447dfdf66a38d14c519a993d75de80fcf6c": {
+      "source": "subspecialty/2026_key-after-appeal.pdf",
+      "locator": "PDF p. 1",
+      "firstSix": "2א ד",
+      "sha256": "71e833fd6c08ed29520aacb63e90e955956225df4ddd7699f9b34de56202b419"
+    },
+    "question/mcq-4bec111cf773419535c13cb7/opening@30363e1938a08eca35ccf880ec4df6aace1222450ce7e47229519fbd5441dea0": {
+      "source": "subspecialty/2025_key-after-appeal.pdf",
+      "locator": "PDF p. 2",
+      "firstSix": "61א",
+      "sha256": "9cfeab0402d6047cb0911d0e8c4d712968bf12853e7450a0acc8d328bb4be0b8"
+    },
+    "question/mcq-4bec111cf773419535c13cb7/opening@885c5e49d5ec428df2c35d313810122e0e07895bba0228182263e81ce164c46a": {
+      "source": "exam-cited/Dementia - Lancet Commission 2024 (NEWEST).pdf",
+      "locator": "PDF p. 5",
+      "firstSix": "Risk is modifiable irrespective of APOE",
+      "sha256": "b70660dda4e3603dbeab542c50526555a59f3114b995284f7a84e31f20aeb02a"
+    },
+    "question/mcq-615da4372f3d7cd89c632fe0/opening@52afbee21fa82aaaa00e540bc9cd677c548faca63f2f2b4f113ed1134d45ff5c": {
+      "source": "basic/2024-05/key_after_appeal.pdf",
+      "locator": "PDF p. 3",
+      "firstSix": "107ב",
+      "sha256": "8d4dd2a502a8b6202e12c24833fcfbf6d93a360b083b3dd7d002c287829f0206"
+    },
+    "question/mcq-615da4372f3d7cd89c632fe0/opening@7f3f4269d84c39e8079a6c4b3bcc7485400077e7732b67d9152a540e548c90c5": {
+      "source": "Harrison 22e",
+      "locator": "p. 2267",
+      "firstSix": "PF/serum protein 0.5 PF/serum LDH 0.6",
+      "sha256": "09490c8d408ba8a3209072e464ae63b82595d36c6f83f3662332aa8e9a9d3045"
+    },
+    "question/mcq-72e3ae0b41e7da23ee8ad9df/opening@0717ed2ae9b31286ca48d18b71bc671eaa06cc3a2c69aa1161d6aa01e335fb88": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1238",
+      "firstSix": "TABLE 81-1 RESPIRATORY IMPAIRMENTS OF THE",
+      "sha256": "a926dcf3ea8286483d8ea83b57f80dbc570842c5f84168c675de1ede5188f566"
+    },
+    "question/mcq-72e3ae0b41e7da23ee8ad9df/opening@5f6aab2a18a0d98e5a74043a068267644a88f9ef9905df44026422f3c846cdac": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1237",
+      "firstSix": "Collectively these respiratory impairments lead to",
+      "sha256": "7eaa740faf7f3394049aeadcf7060b403ba77da0e083379cd184d3e4c593bbd9"
+    },
+    "question/mcq-84d3d5742962924755e8f0b3/opening@43e684d8009cb6b94ef86d50fab98f0751ab8cb79a3417de404e8bc3ae7836bf": {
+      "source": "guidelines/PubMed-16864724-Ahmed-2006-ancillary-DIG-digoxin-diastolic-HF-abstract.txt",
+      "locator": "section: METHODS AND RESULTS",
+      "firstSix": "Use of digoxin was associated with",
+      "sha256": "ff523416973f2295c4f286cba0f2b898e62af94ee1a485e4661349f49cdb2227"
+    },
+    "question/mcq-84d3d5742962924755e8f0b3/opening@8e7d02579dc689c648556fa99e89a19459a4d3d74ae6a7cccdeae162d0617c2e": {
+      "source": "subspecialty/2022_key.pdf",
+      "locator": "PDF p. 1",
+      "firstSix": "1ב",
+      "sha256": "9774b1621ca24e6a06d8133148211ed64934edd3e71a603764d3011b514aa368"
+    },
+    "question/mcq-84d3d5742962924755e8f0b3/option/1@eb871cdda2fc57c2b7912c2c47b403c96d06b3d1cb18d0d96c1056c68ce7f5b3": {
+      "source": "guidelines/PubMed-16864724-Ahmed-2006-ancillary-DIG-digoxin-diastolic-HF-abstract.txt",
+      "locator": "section: METHODS AND RESULTS",
+      "firstSix": "Use of digoxin was associated with",
+      "sha256": "ff523416973f2295c4f286cba0f2b898e62af94ee1a485e4661349f49cdb2227"
+    },
+    "question/mcq-8d11851067332e73d676c0a9/opening@314df725dc400eafe92036fd7b12f8e43d60fa2fadf460275c5b08859d043b9c": {
+      "source": "subspecialty/2025_key-after-appeal.pdf",
+      "locator": "PDF p. 2",
+      "firstSix": "57ב ג",
+      "sha256": "d32afc947a8187e92eddb75a8243a11e31bbef6ba4b2b1f83ac07422c27a58df"
+    },
+    "question/mcq-8d11851067332e73d676c0a9/opening@8fe17cec3ac31dd551a14f2bc61bb4dc8ec4885aff111af971d3a50481683013": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1011",
+      "firstSix": "plus question 2 mood with symptoms",
+      "sha256": "8ef180d9b576c076f072b878aaf1687fa623b3f016fa6f1433d9b739eef560ab"
+    },
+    "question/mcq-92a6c079601ca0714a4342c5/opening@b00b7e8e7109d81bab044672961eecb57e4f5c2720b8bd2b37787920814072e0": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1011",
+      "firstSix": "plus question 2 mood with symptoms",
+      "sha256": "8ef180d9b576c076f072b878aaf1687fa623b3f016fa6f1433d9b739eef560ab"
+    },
+    "question/mcq-92a6c079601ca0714a4342c5/opening@ee5374ca06c2f48b4a6218c4333090e8c6fed0261b6eca11b1fd0d3ada7d8623": {
+      "source": "subspecialty/2024a_key-after-appeal.pdf",
+      "locator": "PDF p. 1",
+      "firstSix": "16ב ד",
+      "sha256": "0ad10e3a29c614c4c33cde0e8291c5f9fe7a021914595e78e91eb1cada8bbf82"
+    },
+    "question/mcq-9512d5398ddbd032e93d9aa1/opening@51bcbd22f6a654555c1a2a6f44dac297b6bcb4225d1a1f499fa1864c81091031": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1632",
+      "firstSix": "Lying supine flexion or squatting helps",
+      "sha256": "f7294ec0a57617c6ca4019756e68aec9fbd9b59a39550ea1aa70a6a3f0b31d80"
+    },
+    "question/mcq-9512d5398ddbd032e93d9aa1/opening@dd2320318525f0cc6f6441a5e6f1b5414fd6b1c46cad192b2dbdb4bf8b276a1e": {
+      "source": "subspecialty/2020_key.pdf",
+      "locator": "PDF p. 2",
+      "firstSix": "59ד",
+      "sha256": "3d1bfd48fbf2702725626179bc8a2ab5994b2d3f9d86977ef045d07a0467d7b7"
+    },
+    "question/mcq-9a09fc2b9a67a17116383026/opening@386792196bff878d4a47cb6cc072a6e0f72e7268e157074b790fa334f5db761f": {
+      "source": "Harrison 22e",
+      "locator": "p. 2571",
+      "firstSix": "TABLE 338-1 Rome IV Diagnostic Criteria",
+      "sha256": "d6ff3f1b588b060499016bf5c965addb785220b3f98945bdf91856653cbf46e3"
+    },
+    "question/mcq-9a09fc2b9a67a17116383026/opening@87ca8349aebf0502bbb2e5a1c6037833af70537523f9ecaa891403c4bffbae46": {
+      "source": "basic/2024-05/key_after_appeal.pdf",
+      "locator": "PDF p. 3",
+      "firstSix": "109א ג",
+      "sha256": "629f7cdbfe728bba078ad531e66f2dd339fcdbf4c378f6a8a269c2a6ee6735e3"
+    },
+    "question/mcq-be30faa89f4f223edef3ac59/opening@76e61a1e31d7fc7ae10c4c866712a51a856729af27310eb114b3d082bd19255c": {
+      "source": "subspecialty/2025_key-after-appeal.pdf",
+      "locator": "PDF p. 1",
+      "firstSix": "15ב",
+      "sha256": "354a34e6599e719fd1d906a267bec0e030ceaa7286fbdd7cec4d348a24a581fc"
+    },
+    "question/mcq-be30faa89f4f223edef3ac59/opening@948583633b0d13a2232fc27330d6cf10e354ec7beea9fe5c812fa5934c450a04": {
+      "source": "exam-cited/Dementia - Lecanemab trial NEJM 2023.pdf",
+      "locator": "PDF p. 1",
+      "firstSix": "The adjusted least-squares mean change from",
+      "sha256": "86c667e42a372a0a3265f2ad19ecfffc83472b1df5cb58eecae6df9f7a1d7b89"
+    },
+    "question/mcq-c659381a9b8442881efcb5a1/opening@4aceb9635cb019e29932dba69a7788d86cf1da9b8a365a1dba0ffcaa2700ffa9": {
+      "source": "subspecialty/2022_key.pdf",
+      "locator": "PDF p. 3",
+      "firstSix": "91ב ד",
+      "sha256": "b90e59fce536aeb846e435caf279c13cc3fd1ed864623908757953ffd5eb23c9"
+    },
+    "question/mcq-de92a386e0ddf092e78f5d24/opening@2507308f601eedccddde97ec183fb8d53d113ab1676fb36bcd9235ab7833dd9f": {
+      "source": "guidelines/AHA-2026-prevention-of-infective-endocarditis-wallet-card.pdf",
+      "locator": "PDF p. 2",
+      "firstSix": "50-1605A 1126 National Center 7272 Greenville",
+      "sha256": "b56c3bc8ffb5413f5b3ca1b8c77fd8478e057d8cd3693a3635ed36588305abcd"
+    },
+    "question/mcq-de92a386e0ddf092e78f5d24/opening@3d4e529cf0bf29482fc0beb1bb37d2cc7d544f619260b76fa91637964e387eae": {
+      "source": "basic/2025/key_after_appeal.pdf",
+      "locator": "PDF p. 4",
+      "firstSix": "134ב ג",
+      "sha256": "e970260b494428d14841808c8123b5a0cebb179951bf8f7c47986360857f0492"
+    },
+    "question/mcq-edd8a3bd4e1d30138e1e61de/opening@e685d1805ac12913bf022fcc1e8184070f64ba00db3aa6240d8a75779b32ea89": {
+      "source": "subspecialty/2024a_key-after-appeal.pdf",
+      "locator": "PDF p. 2",
+      "firstSix": "45א",
+      "sha256": "400d856de404d2f83f8f46a4049ff19916efa743871c90de06f9a45a1d777360"
+    },
+    "question/mcq-edd8a3bd4e1d30138e1e61de/opening@f35236996fe7facd09eb6e68cb6501a00f43385c476a361e5d2166197362d818": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1188",
+      "firstSix": "Over a median of 26.2 months",
+      "sha256": "a03eda3bb01812582a97b136d3802f5f1457de0230a28c5654a222e78cc5c666"
+    },
+    "question/mcq-f3014e4124339403b1e47209/opening@0040202ceeed3cfbd780e22059ed9d385046d4b66eaa6a6ba4914216d2c42da1": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1687",
+      "firstSix": "The criteria that should be met",
+      "sha256": "fd3f33a5bd2312a17fdcbeee6f92fcb86fd4e88dcaa158b71ce7bf537f1e9612"
+    },
+    "question/mcq-f3014e4124339403b1e47209/opening@c642525e5e1c0d80a6553c36d8098c6951567deb27bf9fbf9fd3084e618d57a2": {
+      "source": "basic/2022/key_after_appeal.pdf",
+      "locator": "PDF p. 1",
+      "firstSix": "32א ד",
+      "sha256": "8f110eb91de03a6f6a14e3a36325e101e11a135587651cc05246daadaf7199d6"
     }
   },
   "corrections": {
@@ -83249,8 +83363,8 @@
       "change": "2eb8930ad1214a007cd217d2c677b57db55ba531819c2fd5d2ac7ea5aca0eb74"
     },
     "question/mcq-2fdd846e83242323d98210d5": {
-      "issue": "r5-held/A4-28",
-      "change": "c730e6ef87c847cc6e2bc7cfcb0c0d175d0975474518c91d11bf1877696881a1"
+      "issue": "agy-v802#6",
+      "change": "2056b90df65cca42be1bc827669bcb74aa2854ea57da677b1e74182fc93b8be6"
     },
     "question/mcq-3877d8bf6c827ba155cc74d5": {
       "issue": "depth-d6#0",
@@ -83265,8 +83379,8 @@
       "issue": "explain-x4#8"
     },
     "question/mcq-4bec111cf773419535c13cb7": {
-      "issue": "r5-held/line-16",
-      "change": "62f3efe75fcdbadf67a8853c7d8913fe00a74b3c2f57ce49a143f9671f27ce42"
+      "issue": "agy-v802#6",
+      "change": "edc6001693a2734a7b611e5d38a463ee4774ba8bb6758892775e2d4060d296c1"
     },
     "question/mcq-50371b2acb85b22aca082547": {
       "change": "d134267b01d2aade7506db15c1d081b3b7d35d78aca915dc95f92e9a4f186c03",
@@ -83381,8 +83495,8 @@
       "change": "b8b7ce19941289ae9b010e43ce61439f552a47e083ce966c5545905159fbe1b4"
     },
     "question/mcq-be30faa89f4f223edef3ac59": {
-      "change": "d9663b5314eccb696d5ac40814b2d7016327a4f9212c58bb96446a7622d3e066",
-      "issue": "explain-x4#4"
+      "issue": "agy-v802#6",
+      "change": "c48c6c2fcdad87b12a1ea88a1e3378870bdee2e05842d66baa1a5c8955b9ae10"
     },
     "question/mcq-c6d5d418c0657e5ffa7923f3": {
       "change": "2a71bb7bcd7bf668d879143e9cbff074d1aeb841360113640c7ea652ff770506",
@@ -83537,8 +83651,8 @@
       "issue": "explain-x6#32"
     },
     "question/mcq-9a09fc2b9a67a17116383026": {
-      "issue": "r5-held/A4-5",
-      "change": "a44cd48572fd345cb40e95437121971bd24cac6320686ef881153fc2566349a8"
+      "issue": "agy-v802#6",
+      "change": "206472267feed6fba12797297266f6208ed142091c144395d308bf87c06a43ef"
     },
     "question/mcq-9f42d74bd26f15ffdb55fe39": {
       "change": "b029ea54ebcf07db450bcbea0e9e6d4d199512d9875f9729fd863498c6093a82",
@@ -86317,8 +86431,8 @@
       "issue": "explain-x2#10/explain-x2#11/explain-x2#12/explain-x2#13"
     },
     "question/mcq-1b9947447ef263b529e44bd0": {
-      "change": "992fa16446de55c7eeee0fc4c358c193e051bdff016400eae193c3586875a23c",
-      "issue": "explain-x1#19"
+      "issue": "agy-v802#6",
+      "change": "1306f7bc0aa062fd441f406681cc8b282ed1987726abc28a25a55653a6a959a3"
     },
     "question/mcq-1d7675d40164e88332093c6a": {
       "change": "7cce158f2dbf053f8c9aabf96dc6bc6cab35ad8b1a3f19c0d13be867b683bee6",
@@ -86333,8 +86447,8 @@
       "issue": "explain-x1#26/explain-x1#27"
     },
     "question/mcq-2248e492e6c2e7ba57331629": {
-      "issue": "r5-held/A4-18",
-      "change": "89b0de11c669bfbf7ef9b7d17ec6157e7d80e50bd20d3b028cb9e86ffd0420c6"
+      "issue": "agy-v802#6",
+      "change": "a5ee525d17f4fe1123665af24e4db1c1c93f86f6aa27d59235643c343dc0c1e4"
     },
     "question/mcq-337fb16dd9a502a6454e5030": {
       "change": "2e802763ae1f6bc333fddf0062c781cbd3983d8b71accc4e6ec0cf7157413b2a",
@@ -86469,8 +86583,8 @@
       "issue": "explain-x1#12"
     },
     "question/mcq-84d3d5742962924755e8f0b3": {
-      "change": "0c8452d226c276383840e59b7b467c5e43d2da3586b4e818d96abbdd06105550",
-      "issue": "explain-x2#14"
+      "issue": "agy-v802#6",
+      "change": "5e71429dc8d3fc75e2aa076fe6505dd9d03e4c5ae21b19fb79298f5054827c82"
     },
     "question/mcq-85190c8c8b3e355b84d145cd": {
       "change": "b12fe3181e7d079e6f6a966d158dbec4881ce0fb39350c594393df2138ca0386",
@@ -86557,8 +86671,8 @@
       "issue": "depth-w11#4"
     },
     "question/mcq-c659381a9b8442881efcb5a1": {
-      "issue": "r5-held/A4-21",
-      "change": "d4f39cce9229133421c9ec5b7432ad19558e8819c0407befafdc5d21a7806b7e"
+      "issue": "agy-v802#6",
+      "change": "dfe47b7bdf4d0ae888221b80b14d146ebfdef636de12740a43723caf9e63ac07"
     },
     "question/mcq-c69b8e39936a3e480b518b24": {
       "change": "d777263ffefe4d59b31d01a033ba2fc1042148f0f7acad82af9b3d15113f750e",
@@ -86625,8 +86739,8 @@
       "issue": "depth-w10#4"
     },
     "question/mcq-f3014e4124339403b1e47209": {
-      "issue": "r5-held/A4-19",
-      "change": "9de696a98a4d0aeaaa08355a40371a0c5715026b6273d7306eef04f8fa09deca"
+      "issue": "agy-v802#6",
+      "change": "356bcf071c48a5db9f643eef05e76b8be8ad8c7195cbfa90517d4bc9f93e6f71"
     },
     "question/mcq-f43f24aa5483c1c8750901a0": {
       "change": "fe1c668ffea8d680aaf90b6bdb207d824617e7764272e173f2d05ecb1f45063b",
@@ -89529,8 +89643,8 @@
       "change": "0aec3076c41abc784675b7872c369a329c4863409f7f92e80b93ce5aca76ff1b"
     },
     "question/mcq-de92a386e0ddf092e78f5d24": {
-      "issue": "r5-held/A4-3",
-      "change": "06e077cb2d9639386ed968b11f57ebc2904bbcf842fbe8712eea4b9ecf9cba78"
+      "issue": "agy-v802#6",
+      "change": "6eba685fb295308fb8381361a98f2d789b00098714daa4b74086d923b2883309"
     },
     "question/mcq-969d468917902ea022b54f50": {
       "issue": "depfix#19",
@@ -92021,8 +92135,8 @@
       "issue": "depth-w15#36"
     },
     "question/mcq-72e3ae0b41e7da23ee8ad9df": {
-      "change": "e2f953af85264e8a50c54232204e97222b3a3aaaee171a63faba31d0ad40fff0",
-      "issue": "depth-w15#14"
+      "issue": "agy-v802#6",
+      "change": "f252db2f7640a310732e821d691a28daa42c763a305f05adc7f9fa8c324c2010"
     },
     "question/mcq-7e4990226f4077abd0308485": {
       "change": "6daec49cad0ad7f026b6c4e69480d7868bf5fb596070c3005b0738d9dcc83e88",
@@ -93021,20 +93135,20 @@
       "change": "05232a2433fedddab79c1ce1afeea54b6efa4960e0c42e87193f1c3f302b0351"
     },
     "question/mcq-8d11851067332e73d676c0a9": {
-      "issue": "r5-held/A4-2",
-      "change": "44d3a8efd361c0e507d662f4ea400fcabd3e9fcf1b11d0c11642338dd9d7bce1"
+      "issue": "agy-v802#6",
+      "change": "39c6bba92b602fc933ca1f14c7b93e6af1be4a3b78d712657d736f6624ffb2e7"
     },
     "question/mcq-92a6c079601ca0714a4342c5": {
-      "issue": "r5-held/A4-1",
-      "change": "50a6b6e982ebbaca9da4c4b2f1aeaf0f629b22f4cc639f13cb81a4fc8f03d27b"
+      "issue": "agy-v802#6",
+      "change": "7b25121395ab11d25991f62b13e6f6d8d947e607764e12cea74eae728fcf6147"
     },
     "question/mcq-9435b8493727b44199216fb3": {
       "issue": "r5-held/FINDINGS.md#L48",
       "change": "9ca1926a579677a55de305c95a969f9f9e9941fbe9df2c32758c25ac12e3a372"
     },
     "question/mcq-9512d5398ddbd032e93d9aa1": {
-      "issue": "r5-held/line-5",
-      "change": "8a9801e671253033a0c1545a961ab9095afe78b0cc81395e418255eef8d2407b"
+      "issue": "agy-v802#6",
+      "change": "3addba372a2dbff22f7daef96b069b4eda377c8eb7fbd2cf990b376e8fd71dd9"
     },
     "question/mcq-a9564119e3f03b2dcc342926": {
       "issue": "r5-held/line-13",
@@ -93077,8 +93191,8 @@
       "change": "bdde970cfddf6e59cc1616b0877fac5e94c0dd143d156b98a8fa8cc93e26ced6"
     },
     "question/mcq-edd8a3bd4e1d30138e1e61de": {
-      "issue": "r5-held/A4-38",
-      "change": "68759d515333206357d1e030c8cc50e8157be30983c187675e4b6a05d8c536d8"
+      "issue": "agy-v802#6",
+      "change": "470786ef6a3a64049dec611d5fdb76ec8f8c1a3904c584abfb33f729d5afb0d9"
     },
     "question/pq-7b5c1dd727e2beae": {
       "issue": "r5-held/A6",
@@ -93091,6 +93205,10 @@
     "study/48s": {
       "issue": "agy-area6#2",
       "change": "4035f703e89d6d43963b96e2eb6e3c99ef927671bcac0cb6ae2bf9d7b4855e8c"
+    },
+    "question/mcq-615da4372f3d7cd89c632fe0": {
+      "issue": "agy-v802#6",
+      "change": "57191f8c914100b9a9aa62c96361f5ae61f24728b433ea198bcb89819ff862f8"
     }
   }
 }
