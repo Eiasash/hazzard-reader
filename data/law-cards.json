@@ -1356,7 +1356,7 @@
         },
         {
           "document": "11 Reportformformedical risktodriving.docx",
-          "locator": "טופס דיווח נלווה; לא שימש מקור לכלל רפואי בכרטיס",
+          "locator": "טבלת האבחנות בטופס הדיווח המדווח למרב״ד (מקור לסעיפים 12–16)",
           "via": "Supplied file inventory; no PDF page number"
         }
       ],
@@ -9228,7 +9228,7 @@
         },
         {
           "document": "Original Harrison citation; edition not confirmed",
-          "locator": "2023-Jun-Basic Q149: printed pages 2296 - not read."
+          "locator": "2023-Jun-Basic Q149: printed pages 2296, 2304 - not read."
         },
         {
           "document": "Original Harrison citation; edition not confirmed",
@@ -10126,7 +10126,7 @@
       "provenance": "Selected points from the assigned chapter.",
       "bullets": [
         "Fever raises the hypothalamic temperature set point. The patient can feel cold and shiver while core temperature is rising toward the new target. [p.134]",
-        "Hyperthermia raises body temperature without raising the set point. Antipyretics lower a fever by reducing prostaglandin E2 at the thermoregulatory center. [p.136]"
+        "Hyperthermia raises body temperature without raising the set point. Antipyretics lower a fever by reducing prostaglandin E2 at the thermoregulatory center. [pp.134, 136]"
       ],
       "sources": [
         {
@@ -10436,6 +10436,9 @@
         "sources": [
           {
             "document": "American Geriatrics Society Updated AGS Beers Criteria for Potentially Inappropriate Medication Use in Older Adults (JAGS), 2023"
+          },
+          {
+            "document": "American Geriatrics Society Alternatives to Selected Medications in the 2023 AGS Beers Criteria (JAGS), 2025"
           }
         ],
         "questions": [
@@ -10589,7 +10592,7 @@
             ],
             [
               "Skeletal muscle relaxants",
-              "Avoid for musculoskeletal complaints (incl. dialysis); excludes spasticity agents baclofen and tizanidine (also substantial harms)",
+              "Avoid for musculoskeletal complaints; excludes spasticity agents baclofen and tizanidine (also substantial harms)",
               "Anticholinergic effects, sedation, fracture risk, and questionable efficacy at tolerated doses",
               "Strong · moderate"
             ],

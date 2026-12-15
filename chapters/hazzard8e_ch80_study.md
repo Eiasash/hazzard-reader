@@ -295,11 +295,7 @@ Past-exam questions linked to this chapter (8):
 
 </details>
 
-<details class="study-self-check" data-check-key="80s:11"><summary>What are the main side effects of antifibrotic drugs for idiopathic pulmonary fibrosis?</summary>
-
-<strong>Antifibrotics frequently cause nausea, diarrhea, and discontinuation</strong>, requiring individualized therapy [<a href="?chapter=80#p1231">p. 1231</a>]. Per prescribing labels (not Hazzard), diarrhea is prominent with nintedanib and nausea/photosensitivity rash with pirfenidone.
-
-</details>
+<details class="study-self-check" data-check-key="80s:11"><summary>What are the main side effects of antifibrotic drugs for idiopathic pulmonary fibrosis?</summary>  <strong>Antifibrotics frequently cause nausea, diarrhea, and discontinuation</strong>, requiring individualized therapy [<a href="?chapter=80#p1231">p. 1231</a>]. Diarrhea is prominent with nintedanib and nausea/photosensitivity rash with pirfenidone.  </details>
 
 <details class="study-self-check" data-check-key="80s:12"><summary>Which pneumococcal vaccines does the chapter name for older patients, and what replaced them in current practice?</summary>
 

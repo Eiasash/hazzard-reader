@@ -402,11 +402,7 @@ No past-exam questions are currently linked to this chapter.
 
 </details>
 
-<details class="study-self-check" data-check-key="19s:16"><summary>Which low-value practices in older adults are highlighted by the American Geriatrics Society Choosing Wisely list?</summary>
-
-<strong>Do not recommend percutaneous feeding tubes in advanced dementia, and avoid non-metformin drugs to reach HbA1c &lt;7.5%</strong> [<a href="?chapter=19#p264">p. 264</a>]. Avoid benzodiazepines or other sedative-hypnotics as first choice for insomnia, agitation, or delirium, and avoid antimicrobials for asymptomatic bacteriuria [<a href="?chapter=19#p264">p. 264</a>]. Also avoid unreviewed drugs, prescription appetite stimulants, cholinesterase inhibitors without reassessment, unconsidered cancer screening, and physical restraints in delirium [<a href="?chapter=19#p264">p. 264</a>].
-
-</details>
+<details class="study-self-check" data-check-key="19s:16"><summary>Which low-value practices in older adults are highlighted by the American Geriatrics Society Choosing Wisely list?</summary>  <strong>Do not recommend percutaneous feeding tubes in advanced dementia, and avoid non-metformin drugs to reach HbA1c &lt;7.5% in most older adults</strong> [<a href="?chapter=19#p264">p. 264</a>]. Avoid benzodiazepines or other sedative-hypnotics as first choice for insomnia, agitation, or delirium, and avoid antimicrobials for asymptomatic bacteriuria [<a href="?chapter=19#p264">p. 264</a>]. Also avoid prescribing without a drug regimen review, prescription appetite stimulants, cholinesterase inhibitors without periodic reassessment, breast/colorectal/prostate/lung cancer screening without considering life expectancy and testing/overdiagnosis/overtreatment risks, and physical restraints in delirium [<a href="?chapter=19#p264">p. 264</a>].  </details>
 
 <details class="study-self-check" data-check-key="19s:17"><summary>How do care coordination and population health risk stratification work together in value-based care?</summary>
 

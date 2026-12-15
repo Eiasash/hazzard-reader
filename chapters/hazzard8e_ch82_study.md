@@ -486,11 +486,7 @@ Past-exam questions linked to this chapter (9):
 
 </details>
 
-<details class="study-self-check" data-check-key="82s:recall-9"><summary>What defines hypokalemia, what clinical and ECG findings does it produce, and what spot urine potassium suggests renal wasting?</summary>
-
-<strong>K &lt;3.5 mEq/L</strong> defines hypokalemia, which causes muscle weakness, intestinal ileus, arrhythmias, polyuria, and fatigue [<a href="?chapter=82#p1270">p. 1270</a>]. Spot urine K &gt;40 mEq/L suggests excessive renal losses [<a href="?chapter=82#p1270">p. 1270</a>]. Harrison notes ECG changes including broad flat T waves, ST depression, QT prolongation, and prominent U waves [pp. 356, 1874]. Hypomagnesemia frequently accompanies hypokalemia [<a href="?chapter=82#p1270">p. 1270</a>], and Harrison notes hypomagnesemic patients are refractory to K replacement without Mg repletion [p. 356].
-
-</details>
+<details class="study-self-check" data-check-key="82s:recall-9"><summary>What defines hypokalemia, what clinical and ECG findings does it produce, and what spot urine potassium suggests renal wasting?</summary>  <strong>K &lt;3.5 mEq/L</strong> defines hypokalemia, which causes muscle weakness, intestinal ileus, arrhythmias, polyuria, and fatigue [<a href="?chapter=82#p1270">p. 1270</a>]. Spot urine K &gt;40 mEq/L suggests excessive renal losses [<a href="?chapter=82#p1270">p. 1270</a>]. ECG changes include broad flat T waves, ST depression, QT prolongation, and prominent U waves (Harrison [pp. 356, 1874]). Hypomagnesemia frequently accompanies hypokalemia [<a href="?chapter=82#p1270">p. 1270</a>], and hypomagnesemic patients are refractory to K replacement without Mg repletion (Harrison [p. 356]).  </details>
 
 <details class="study-self-check" data-check-key="82s:recall-10"><summary>Which therapies can abruptly drop potassium in severely malnourished patients, why avoid dextrose IV fluids in severe hypokalemia, and what is the safest replacement approach?</summary>
 
@@ -504,11 +500,7 @@ Past-exam questions linked to this chapter (9):
 
 </details>
 
-<details class="study-self-check" data-check-key="82s:recall-12"><summary>What does calcium accomplish in severe hyperkalemia, and which treatment removes potassium rather than merely shifting it?</summary>
-
-<strong>Calcium stabilizes myocardium transiently without lowering K</strong>, insulin and β-agonists shift K intracellularly, and loop diuretics, exchange resins such as sodium polystyrene sulfonate, or dialysis remove it [<a href="?chapter=82#p1271">p. 1271</a>]. Patiromer and sodium zirconium cyclosilicate are potassium binders noted in Ham's.
-
-</details>
+<details class="study-self-check" data-check-key="82s:recall-12"><summary>What does calcium accomplish in severe hyperkalemia, and which treatment removes potassium rather than merely shifting it?</summary>  <strong>Calcium stabilizes myocardium transiently without lowering K</strong>, insulin and β-agonists shift K intracellularly, and loop diuretics, exchange resins such as sodium polystyrene sulfonate, or dialysis remove it [<a href="?chapter=82#p1271">p. 1271</a>]. Patiromer and sodium zirconium cyclosilicate are newer potassium binders.  </details>
 
 <details class="study-self-check" data-check-key="82s:recall-13"><summary>What drives age-related glomerulosclerosis microscopically, how do tubules and arterioles adapt, and why are older kidneys prone to emboli?</summary>
 

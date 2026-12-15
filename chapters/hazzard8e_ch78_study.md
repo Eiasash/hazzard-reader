@@ -427,11 +427,7 @@ Minimally invasive office ablation (sclerotherapy, chemical sealing, or thermal 
 
 </details>
 
-<details class="study-self-check" data-check-key="78s:recall-13"><summary>How do elective versus ruptured AAA operative mortality and EVAR versus open repair compare?</summary>
-
-<strong>Elective AAA repair mortality is ~1%–2% [<a href="?chapter=78#p1215">p. 1215</a>].</strong> <strong>Ruptured AAA mortality is 45%–50% (Harrison [p. 2169]).</strong> Endovascular repair lowers 30-day mortality [<a href="?chapter=78#p1215">p. 1215</a>]. Over 90% of patients are anatomically suitable and gain 6–8 weeks of pain-free recovery with similar long-term morbidity, mortality, and quality of life [<a href="?chapter=78#p1216">p. 1216</a>]; Hazzard prefers duplex follow-up whenever feasible [<a href="?chapter=78#p1215">p. 1215</a>].
-
-</details>
+<details class="study-self-check" data-check-key="78s:recall-13"><summary>How do elective versus ruptured AAA operative mortality and EVAR versus open repair compare?</summary>  <strong>Elective AAA repair mortality is ~1%–2% [<a href="?chapter=78#p1215">p. 1215</a>].</strong> <strong>Ruptured AAA mortality is 45%–50% (Harrison [p. 2169]).</strong> Endovascular repair lowers 30-day mortality [<a href="?chapter=78#p1215">p. 1215</a>]. Over 90% of patients are anatomically suitable and gain 6–8 weeks of pain-free recovery with similar long-term morbidity, mortality, and quality of life [<a href="?chapter=78#p1216">p. 1216</a>]; duplex ultrasound follow-up is preferred whenever feasible [<a href="?chapter=78#p1215">p. 1215</a>].  </details>
 
 <details class="study-self-check" data-check-key="78s:recall-14"><summary>What is the most common site of superficial venous reflux, and when is CT venography indicated?</summary>
 

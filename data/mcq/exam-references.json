@@ -8435,8 +8435,8 @@
       "sitting": "2024-May",
       "number": 15,
       "edition": 8,
-      "source": "refs_2024May_subspec.pdf",
-      "reference": "IMA: source unspecified (X)",
+      "source": "2024-05/references.pdf (Basic track Q15)",
+      "reference": "יפויי כוח · משרד הבריאות והאפוטרופוס הכללי, הפעלת ייפוי כוח מתמשך בבתי חולים במקרים דחופים, 07.08.2023",
       "questionRef": "IMA: source unspecified (X)",
       "status": "site-teaching",
       "reason": "A passage on this site teaches the answer. The official source gives no Hazzard 8e page.",
@@ -8450,7 +8450,7 @@
           "label": "משרד הבריאות והאפוטרופוס הכללי, 07.08.2023, עמ׳ 1–2"
         }
       ],
-      "referenceNote": "The published May 2024 row prints X. The 7 August 2023 urgent activation instructions are related teaching, not a printed attribution."
+      "referenceNote": "הזיהוי «יפויי כוח» מופיע בעמודה השלמה של מראה המקום במסלול הבסיס מאי 2024 (שאלה 15), התואמת להנחיית משרד הבריאות והאפוטרופוס הכללי מ־07.08.2023 (עמ׳ 1–2)."
     },
     "mcq-92a6c079601ca0714a4342c5": {
       "sitting": "2024-May",
@@ -11720,7 +11720,7 @@
       "number": 38,
       "edition": 8,
       "source": "refs_2024Sep_subspec.pdf",
-      "reference": "ייפוי כוח מתמשך בחולים במקרים דחופים 2023; חוק החולה הנוטה למות",
+      "reference": "הפעלת ייפוי כוח מתמשך בבית חולים במקרים דחופים 2023; חוק החולה הנוטה למות",
       "questionRef": "ייפוי כוח מתמשך בחולים במקרים דחופים 2023; חוק החולה הנוטה למות",
       "status": "site-teaching",
       "reason": "A passage on this site teaches the answer. The official source gives no Hazzard 8e page.",
@@ -12345,8 +12345,7 @@
       ],
       "chapters": [
         "59"
-      ],
-      "referenceNote": "Paper cites chapter 61 with pp.912-914 and Table 59-7; the verified table belongs to chapter 59."
+      ]
     },
     "mcq-6b8ad9219ef01f065f26f949": {
       "sitting": "2024-Sep",
@@ -12810,6 +12809,14 @@
       "tables": [],
       "chapters": [
         "46"
+      ],
+      "referenceNote": "Printed IMA citation p. 695 introduces the Debridement subsection, which continues onto p. 696 with the deciding debridement criteria.",
+      "supportPages": [
+        {
+          "page": 696,
+          "chapter": "46",
+          "available": true
+        }
       ]
     },
     "mcq-dac49a0a832949e5496bfde8": {
@@ -15001,7 +15008,14 @@
       "chapters": [
         "58"
       ],
-      "bankChapter": "58"
+      "bankChapter": "58",
+      "supportPages": [
+        {
+          "page": 890,
+          "chapter": "58",
+          "available": true
+        }
+      ]
     },
     "mcq-37b56e13ad45cb6e9d57eec9": {
       "sitting": "2026-Jun",
@@ -15120,7 +15134,7 @@
           "label": "שנתון ברוקדייל 2024, עמ׳ 132: תוחלת החיים בגיל 65"
         }
       ],
-      "referenceNote": "Brookdale yearbook: Brookdale statistical yearbook · p. 132. Examined on an earlier edition; figures may differ from the required 2024 edition."
+      "referenceNote": "Brookdale Statistical Yearbook 2024 (בני 65+ בישראל - 2024), p. 132 directly matches the examined life-expectancy figures."
     },
     "mcq-ec5cbb9f7b28b3e7733522d9": {
       "sitting": "2026-Jun",
@@ -16710,12 +16724,30 @@
           "page": 698,
           "chapter": "46",
           "available": true,
-          "anchor": "exam-mcq-bda874582d05d3ff86418724"
+          "citationOnly": true
         }
       ],
       "tables": [],
       "chapters": [
         "46"
+      ],
+      "referenceNote": "Printed IMA citation p. 698 covers Palliative Wound Care/Summary; deciding support-surface and distractor evidence appears on pp. 684, 692, and 695.",
+      "supportPages": [
+        {
+          "page": 684,
+          "chapter": "46",
+          "available": true
+        },
+        {
+          "page": 692,
+          "chapter": "46",
+          "available": true
+        },
+        {
+          "page": 695,
+          "chapter": "46",
+          "available": true
+        }
       ]
     },
     "mcq-65b34859cab672fc287d6c20": {
@@ -19175,12 +19207,13 @@
       "reference": "Harrison · ch. 66 · p. 449 · הריסון פרק 102 עמוד 765",
       "questionRef": "Harrison · ch. 66 · p. 449 · הריסון פרק 102 עמוד 765",
       "status": "harrison-22e",
-      "reason": "Harrison 22e Summary linked by official question ID.",
+      "reason": "Harrison 22e Summary that teaches the answer.",
       "pages": [],
       "tables": [],
       "chapters": [],
       "harrisonChapters": [
-        "66"
+        "66",
+        "102"
       ]
     },
     "mcq-76c6fc011173e3943b9fbd22": {
