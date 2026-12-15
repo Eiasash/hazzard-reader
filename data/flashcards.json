@@ -13666,7 +13666,7 @@
     "id": "ch57-study-recall-5",
     "chapter": "57",
     "front": "Across the dementias compared in Chapter 57, which two consistently impair recognition memory, and which one also impairs remote memory?",
-    "back": "Alzheimer and Wernicke–Korsakoff impair recognition; only Wernicke–Korsakoff impairs remote memory consistently, distinguishing them from dementias with preserved recognition. (p. 863)",
+    "back": "Alzheimer and Wernicke–Korsakoff impair recognition; only Wernicke–Korsakoff impairs remote memory consistently, distinguishing them from dementias with preserved recognition. [pp. 863, 865]",
     "questionIds": [],
     "recallKeys": [
       "57s:recall-5"
@@ -13692,7 +13692,7 @@
     "id": "ch57-study-recall-7",
     "chapter": "57",
     "front": "How does the 1-year rule separate Parkinson disease dementia from dementia with Lewy bodies, and what defines probable DLB?",
-    "back": "PDD: >1 year after parkinsonism; DLB: before/≤1 year; probable DLB needs dementia plus ≥2 core features or 1 plus ≥1 biomarker, never biomarkers alone. (p. 870)",
+    "back": "PDD: >1 year after parkinsonism; DLB: before/≤1 year; probable DLB needs dementia plus ≥2 core features or 1 plus ≥1 biomarker. [pp. 870–871]",
     "questionIds": [],
     "recallKeys": [
       "57s:recall-7"
@@ -14901,7 +14901,7 @@
     "id": "ch104-study-recall-1",
     "chapter": "104",
     "front": "What is the single most important risk factor for infection with age, when do vaccine responses and vaccine-preventable DALYs change, and what albumin level marks reduced outpatient vaccine response in Hazzard?",
-    "back": "Comorbid disease accumulation leads; vaccine responses wane by the 3rd–4th decade, DALYs surge near 70, albumin 3.0–3.5 g/dL reflects T-cell senescence or malnutrition. (p. 1667)",
+    "back": "Comorbid disease accumulation leads [p. 1667]. Vaccine responses wane as early as the third or fourth decade, and vaccine-preventable DALYs inflect around age 70 [p. 1668]. In outpatients, serum albumin 3.0–3.5 g/dL marks mild protein-energy malnutrition associated with reduced vaccine responses [p. 1668].",
     "questionIds": [],
     "recallKeys": [
       "104s:recall-1"
@@ -14992,7 +14992,7 @@
     "id": "ch104-study-recall-5",
     "chapter": "104",
     "front": "What is the empiric regimen for acute bacterial meningitis in older adults, how do IV and oral vancomycin differ in severe post-hospitalization pneumonia, and what principle drives prosthetic joint infection management?",
-    "back": "Meningitis: ampicillin, ceftriaxone, vancomycin (+dexamethasone); IV vancomycin covers lungs, oral stays colonic (zero lung activity); PJI: culture first, function (not age) guides therapy. (p. 1672)",
+    "back": "Meningitis: ampicillin, ceftriaxone, vancomycin (+dexamethasone) [p. 1672]. IV vancomycin covers serious lung/systemic MRSA infections, whereas oral vancomycin is not absorbed systemically and treats colonic CDI (Harrison [p. 1176]). PJI: empirical therapy is not recommended; culture first, and baseline function and long-term outcome (not age) guide therapy [pp. 1673–1674].",
     "questionIds": [],
     "recallKeys": [
       "104s:recall-5"
@@ -16123,7 +16123,7 @@
     "id": "ch77-study-recall-7",
     "chapter": "77",
     "front": "How do Mobitz type I, Mobitz type II, high-grade, and third-degree AV block differ on ECG, and which acquired blocks warrant permanent pacing?",
-    "back": "Mobitz I: lengthening PR; II: fixed PR; high-grade: ≥2 consecutive nonconducted Ps; third-degree: no AV conduction. Pace acquired nonreversible II, high-grade, third-degree (asystole risk). (p. 1198)",
+    "back": "Mobitz I: lengthening PR; II: fixed PR; high-grade: ≥2 consecutive nonconducted Ps; third-degree: no AV conduction. Pace acquired nonreversible II, high-grade, third-degree (asystole risk). [pp. 1198–1199]",
     "questionIds": [],
     "recallKeys": [
       "77s:recall-7"
@@ -16175,14 +16175,14 @@
     "id": "ch77-study-recall-11",
     "chapter": "77",
     "front": "What CHA₂DS₂-VASc thresholds trigger anticoagulation in men versus women, what is the maximum score, and which valve lesions require warfarin regardless of score?",
-    "back": "≥2 men, ≥3 women (max 9); warfarin for moderate-to-severe mitral stenosis or mechanical valves because DOACs carry excess thrombosis risk there. (p. 1202)",
+    "back": "≥2 men, ≥3 women; warfarin for moderate-to-severe mitral stenosis or mechanical valves (DOACs should not be used with mechanical valves) [p. 1203]. The maximum CHA₂DS₂-VASc score is 9 [p. 1202].",
     "questionIds": [],
     "recallKeys": [
       "77s:recall-11"
     ],
     "fromRecall": true,
-    "anchor": "p1202",
-    "page": 1202
+    "anchor": "p1203",
+    "page": 1203
   },
   {
     "id": "ch77-study-recall-12",
@@ -21488,7 +21488,7 @@
     "id": "ch78-study-recall-1",
     "chapter": "78",
     "front": "How does neurogenic claudication from spinal stenosis differ from vascular claudication?",
-    "back": "Neurogenic claudication varies in distance and eases sitting or leaning forward (relieves stenosis; 15 min–hours); fixed vascular (150–300 m) resolves standing ≤10 min. (p. 1210)",
+    "back": "Neurogenic claudication varies in distance and eases sitting or leaning forward (relieves stenosis; takes 15 min to hours to resolve) [p. 1210]. Vascular claudication starts after a fixed distance of two to three blocks [p. 1210]. Pain resolves within 10 min of ceasing activity [p. 1209].",
     "questionIds": [],
     "recallKeys": [
       "78s:recall-1"
@@ -21644,7 +21644,7 @@
     "id": "ch78-study-recall-13",
     "chapter": "78",
     "front": "How do elective versus ruptured AAA operative mortality and EVAR versus open repair compare?",
-    "back": "Elective mortality ~1%–2% vs 45%–50% ruptured; EVAR (>90% suitable) cuts 30-day mortality, gains 6–8-wk recovery (similar long-term survival and quality of life); Hazzard prefers duplex follow-up whenever feasible. (p. 1215; Harrison 22e, p. 2169 for the rupture figure)",
+    "back": "Elective AAA repair mortality is ~1%–2% [p. 1215]. Ruptured AAA mortality is 45%–50% (Harrison [p. 2169]). Endovascular repair lowers 30-day mortality [p. 1215]. Over 90% of patients are anatomically suitable and gain 6–8 weeks of pain-free recovery with similar long-term morbidity, mortality, and quality of life [p. 1216]; Hazzard prefers duplex follow-up whenever feasible [p. 1215].",
     "questionIds": [],
     "recallKeys": [
       "78s:recall-13"
@@ -21657,7 +21657,7 @@
     "id": "ch78-study-recall-14",
     "chapter": "78",
     "front": "What is the most common site of superficial venous reflux, and when is CT venography indicated?",
-    "back": "The saphenofemoral junction is most common; obtain CT venography for suspected proximal obstruction (May–Thurner syndrome or, more often in older adults, extrinsic tumor compression). (p. 1216)",
+    "back": "The saphenofemoral junction is the most common site of superficial valvular incompetence [p. 1216]; obtain CT venography for suspected proximal obstruction (May–Thurner syndrome or, more often in older adults, extrinsic tumor compression) [p. 1217].",
     "questionIds": [],
     "recallKeys": [
       "78s:recall-14"
@@ -24587,7 +24587,7 @@
     "id": "ch86-study-3",
     "chapter": "86",
     "front": "Which antibody supports primary biliary cholangitis in cholestatic liver disease, and what are the treatment priorities?",
-    "back": "AMA-M2 antibody; give UDCA, treat pruritus, replace fat-soluble vitamins (elafibranor or seladelpar second-line) to slow progression and prevent osteoporosis. (p. 1342)",
+    "back": "AMA-M2 antibody. Give UDCA, treat pruritus, and replace fat-soluble vitamins to prevent osteoporosis (obeticholic acid may be added in a small minority, though it exacerbates pruritus and is contraindicated in decompensated liver failure). [p. 1342]",
     "questionIds": [],
     "recallKeys": [
       "86s:3"
@@ -25445,14 +25445,14 @@
     "id": "ch10-study-9",
     "chapter": "10",
     "front": "Why ask a patient why they are making a choice in private when appropriate?",
-    "back": "To clarify values or detect coercion or undue influence; private questioning removes pressure, though interpretation depends on clinical circumstances. (p. 153)",
+    "back": "Asking why they are choosing as they are helps clarify inducements, though judging \"undue\" influence remains a clinical judgment. [p. 154]",
     "questionIds": [],
     "recallKeys": [
       "10s:9"
     ],
     "fromRecall": true,
-    "anchor": "p153",
-    "page": 153
+    "anchor": "p154",
+    "page": 154
   },
   {
     "id": "ch10-study-10",
@@ -25497,7 +25497,7 @@
     "id": "ch10-study-13",
     "chapter": "10",
     "front": "How should an uncertain period of incapacity be approached?",
-    "back": "Defer non-urgent choices or use an interim surrogate while treating reversible causes; follow prior wishes, or protect life and function if unknown. (p. 155)",
+    "back": "Seek an interim surrogate (informal, durable POA, or temporary guardian) while clarifying capacity prognosis; follow prior wishes, or protect life and function if unknown. [p. 155]",
     "questionIds": [],
     "recallKeys": [
       "10s:13"
@@ -28228,7 +28228,7 @@
     "id": "ch71-study-15",
     "chapter": "71",
     "front": "What belongs in closing a serious-illness conversation (Step 6) and in end-of-life preference discussions beyond resuscitation?",
-    "back": "Summarize, invite questions, arrange follow-up, reaffirm nonabandonment; explore hospitalization, priorities, and preferred death place with surrogates so nuances are understood. (p. 1092)",
+    "back": "Summarize decisions, invite questions, arrange follow-up, and reaffirm nonabandonment [p. 1092]. Also explore hospitalization, what matters most near death, and preferred place of death with surrogates present so nuances are understood [p. 1095].",
     "questionIds": [],
     "recallKeys": [
       "71s:15"

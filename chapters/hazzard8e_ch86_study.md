@@ -51,7 +51,7 @@ Treatment targets patients with NASH fibrosis. **Weight loss exceeding 10%** imp
 
 Simple NAFLD usually stays benign, whereas NASH can progress to cirrhosis, portal hypertension, liver failure, and **hepatocellular carcinoma (HCC)**. HCC occasionally arises even in noncirrhotic NASH, and NASH cirrhosis has become a major liver-transplant indication.
 
-> Current practice (not the book): NAFLD and NASH are now termed metabolic dysfunction-associated steatotic liver disease (MASLD) and steatohepatitis (MASH). MASLD with higher alcohol intake is termed metabolic dysfunction and alcohol-associated liver disease (MetALD). Statins are safe in MASLD, including compensated cirrhosis, and cut cardiovascular risk.
+> Current practice (not the book): NAFLD and NASH are now termed metabolic dysfunction-associated steatotic liver disease (MASLD) and steatohepatitis (MASH). MASLD with higher alcohol intake is termed metabolic dysfunction and alcohol-associated liver disease (MetALD). Statins are safe in MASLD, including compensated cirrhosis, and cut cardiovascular risk. <span class="study-source-link">— Harrison 22e, pp. 2700, 2702, 2707</span>
 
 ### Alcohol-associated liver disease and alcohol use disorder
 
@@ -88,7 +88,7 @@ Before chemotherapy or long-term immunosuppression, test for HBsAg and anti-HBc 
 
 Because vaccine seroconversion declines with age, older adults may require an **additional HBV vaccine dose**. Specialist care relies on quantitative HBV DNA to guide antiviral therapy (<a href="?chapter=86#book-table-86-4">Table 86-4</a>).
 
-> Current practice (not the book): First-line chronic HBV and prophylaxis options are entecavir, tenofovir disoproxil fumarate (TDF), and tenofovir alafenamide (TAF). Prefer TAF in renal or bone disease. Adefovir and telbivudine are no longer recommended.
+> Current practice (not the book): First-line chronic HBV and prophylaxis options are entecavir, tenofovir disoproxil fumarate (TDF), and tenofovir alafenamide (TAF). Prefer TAF in renal or bone disease. Adefovir and telbivudine are no longer recommended. <span class="study-source-link">— AGA HBV reactivation guideline, 2025; HBV reactivation guidelines review, 2025 (PMC12651630)</span>
 
 ### Hepatitis C
 
@@ -189,7 +189,7 @@ In Western Europe and North America, HCC typically arises in cirrhotic older adu
 
 **Age alone does not preclude HCC therapy.** Resection, transplantation, radiofrequency ablation (RFA), transarterial chemoembolization (TACE), yttrium-90 radioembolization, and systemic therapy appear to carry morbidity and mortality similar to those in younger patients. Carefully balance tumor control against liver failure in well-selected older adults.
 
-> Current practice (not the book): HCC surveillance excludes Child–Pugh class C non-transplant candidates and includes high-risk noncirrhotic HBV carriers. First-line unresectable therapy uses atezolizumab plus bevacizumab (after endoscopic variceal screening) or durvalumab plus tremelimumab.
+> Current practice (not the book): HCC surveillance excludes Child–Pugh class C non-transplant candidates and includes high-risk noncirrhotic HBV carriers. First-line unresectable therapy uses atezolizumab plus bevacizumab (after endoscopic variceal screening) or durvalumab plus tremelimumab. <span class="study-source-link">— AASLD hepatocellular carcinoma practice guidance, 2023</span>
 
 ### Cholangiocarcinoma and gallbladder cancer
 
@@ -256,7 +256,7 @@ no: Perform percutaneous cholecystostomy drainage as a bridge or definitive sour
 
 ### Anatomy and exocrine–endocrine regulation
 
-Common bile and main pancreatic ducts join at the duodenal papilla inside the pancreatic head (<a href="?chapter=86#book-figure-86-3">Figure 86-3</a>). Impacted gallstones therefore cause pancreatitis, and **pancreatic head tumors cause obstructive jaundice**. In contrast, body and tail tumors stay silent longer. Endocrine islets release insulin, glucagon, pancreatic polypeptide, and somatostatin; exocrine acini release enzymes and duct cells release bicarbonate.
+Common bile and main pancreatic ducts join at the duodenal papilla inside the pancreatic head (<a href="?chapter=86#book-figure-86-3">Figure 86-3</a>). Impacted gallstones therefore cause pancreatitis, and **pancreatic head tumors cause obstructive jaundice**. <span class="study-source-link">(p. 1349)</span> Endocrine islets release insulin, glucagon, pancreatic polypeptide, and somatostatin; exocrine acini release enzymes and duct cells release bicarbonate.
 
 Duodenal enterokinase converts inactive trypsinogen into **trypsin**, which activates other zymogens and autoactivates trypsinogen in the presence of calcium. Duodenal acid stimulates secretin to drive vagally mediated ductal bicarbonate output. Human pancreatic acini lack cholecystokinin (CCK) receptors. Duodenal protein instead raises cholecystokinin-releasing factor (CCK-RF) and CCK to trigger vagal enzyme release.
 
@@ -268,7 +268,7 @@ Maximal secretin- and CCK-stimulated juice volume rises until the fifth decade a
 
 Alcoholic pancreatitis occurs mainly in middle age. In contrast, gallstone pancreatitis and pancreatic adenocarcinoma rise with age, and incidental pancreatic lesions are now often found on imaging.
 
-<p class="section-sources">Sources: <a href="?chapter=86#p1347">Hazzard p. 1347–1348</a>; Saisho et al., Clin Anat, 2007</p>
+<p class="section-sources">Sources: <a href="?chapter=86#p1347">Hazzard p. 1347–1348</a>, <a href="?chapter=86#p1349">p. 1349</a> (pancreatic head tumors); Saisho et al., Clin Anat, 2007</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;q=mcq-7d142f5429d687f80e6f9eef">Asked 1x · 2022</a></p>
 
 ## Acute and chronic pancreatitis
@@ -285,9 +285,9 @@ Severity ranges from mild (no organ failure) to moderate (transient failure) and
 
 Hazzard advises bowel rest, IV fluids (when given within the first 72 hours of presentation, they can improve outcomes), and analgesia. In gallstone pancreatitis, reserve **urgent ERCP with sphincterotomy and stone extraction** for cholangitis or biliary obstruction. Do not perform urgent ERCP in routine uncomplicated disease. Provide a brief inpatient AUD intervention and addiction referral for alcohol-related AP.
 
-> Current practice (not the book): Use lactated Ringer's resuscitation (10 mL/kg bolus if hypovolemic, then 1.5 mL/kg/h) with volume reassessment. Start low-fat oral feeding within 24–48 hours in mild acute pancreatitis.
+> Current practice (not the book): Use lactated Ringer's resuscitation (10 mL/kg bolus if hypovolemic, then 1.5 mL/kg/h) with volume reassessment. Start low-fat oral feeding within 24–48 hours in mild acute pancreatitis. <span class="study-source-link">— ACG acute pancreatitis guideline, 2024; Harrison 22e, pp. 2747, 2749</span>
 
-> Current practice (not the book): Perform cholecystectomy before discharge for mild biliary pancreatitis. In stable pancreatic necrosis, delay intervention so collections mature rather than applying mild-disease timing to severe pancreatitis.
+> Current practice (not the book): Perform cholecystectomy before discharge for mild biliary pancreatitis. In stable pancreatic necrosis, delay intervention so collections mature rather than applying mild-disease timing to severe pancreatitis. <span class="study-source-link">— ACG acute pancreatitis guideline, 2024; Harrison 22e, p. 2750</span>
 
 Severe AP frequently requires intensive care unit (ICU) multiorgan support. **Prophylactic antibiotics are not indicated** for predicted severe AP or sterile necrosis. CT-proven infected necrosis warrants pancreatic-penetrating antibiotics like imipenem, diagnostic aspiration, and drainage or debridement. Pseudocysts occur in ~10% of cases and are drained (endoscopic cystogastrostomy, interventional radiology, or surgery) only if symptomatic.
 
@@ -319,7 +319,7 @@ Pancreatic adenocarcinoma carries a dismal prognosis, with little progress in mo
 
 Only **~15% lack vascular invasion or distant metastases** at diagnosis and qualify for resection, achieving ~20% 5-year survival. Staging with CT and EUS is therefore essential. Evaluate pancreatic neuroendocrine tumors with EUS and FNA, resecting appropriate lesions. Multiple endocrine neoplasia type 1 (MEN-1) is the exception, because its pancreatic lesions are often multifocal.
 
-> Current practice (not the book): About 500,000 people are diagnosed worldwide each year, and 90%–95% of tumors carry KRAS mutations. International consensus reserves annual MRI/MRCP or EUS surveillance for selected high-risk familial or germline-mutation cohorts.
+> Current practice (not the book): About 500,000 people are diagnosed worldwide each year, and 90%–95% of tumors carry KRAS mutations. International consensus reserves annual MRI/MRCP or EUS surveillance for selected high-risk familial or germline-mutation cohorts. <span class="study-source-link">— Harrison 22e, p. 671; CAPS pancreatic cancer surveillance consensus, 2020</span>
 
 ### Pancreatic cysts
 
@@ -420,7 +420,7 @@ Past-exam questions linked to this chapter (2): [December 2021 Q39](?chapter=ban
 
 <details class="study-self-check" data-check-key="86s:3"><summary>Which antibody supports primary biliary cholangitis in cholestatic liver disease, and what are the treatment priorities?</summary>
 
-<strong>AMA-M2 antibody; give UDCA, treat pruritus, replace fat-soluble vitamins</strong> (elafibranor or seladelpar second-line) to slow progression and prevent osteoporosis. (p. 1342)
+<strong>AMA-M2 antibody. Give UDCA, treat pruritus, and replace fat-soluble vitamins to prevent osteoporosis</strong> (obeticholic acid may be added in a small minority, though it exacerbates pruritus and is contraindicated in decompensated liver failure). [<a href="?chapter=86#p1342">p. 1342</a>]
 
 </details>
 
