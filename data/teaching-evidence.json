@@ -16266,12 +16266,6 @@
       "sha256": "637f08a050b8299e4d64f9306f9f7653dc5e8bd13f6780617935a9716b06695d",
       "source": "Harrison 22e"
     },
-    "flashcard/ch99-study-recall-9@124f8a4e9af0f834cf201f3e98367b5c6204cbc21550e50aeffcb5c04d65d8e0": {
-      "firstSix": "Table 13.2 Framework for considering treatment",
-      "locator": "PDF p. 8",
-      "sha256": "9fa2c3b755926517a2f9ce331f1c5a0120e1e6c3b9af357e28028d9b28bf5500",
-      "source": "guidelines/ADA-2026-S13-older-adults.pdf"
-    },
     "study/44s/sentence/950d5a9f3db81dd63077@950d5a9f3db81dd630771d5d589146e3664f9c4bbc4d70d3f43021536ac879fb": {
       "firstSix": "The use of adaptive servo-ventilation ASV",
       "locator": "PDF p. 68",
@@ -16452,12 +16446,6 @@
       "sha256": "55cace6a7937e04472075e13fff995c55bf9b1cf34177039768dab131a331db9",
       "source": "Hazzard 8e"
     },
-    "flashcard/ch49-study-recall-10@2d38db1a39ba5f7e6db5e3582370e6cb2b2f66a98d3a4256479370e0a4428579": {
-      "firstSix": "A higher incidence of atrial fibrillation",
-      "locator": "section: RESULTS",
-      "sha256": "bfa2b46070c9bcf8776fe8d4a5b4780909d95da62cf21cca0bd924aa911a2a24",
-      "source": "guidelines/PubMed-37326322-Lincoff-2023-TRAVERSE-testosterone-cardiovascular-safety-abstract.txt"
-    },
     "flashcard/ch49-study-recall-3@81a21b8e6c338f075daab1cbf7f0f1fd106a6fa6009c25bff947dee519dab2f3": {
       "firstSix": "The most widely used methods to",
       "locator": "p. 735",
@@ -16475,12 +16463,6 @@
       "locator": "p. 794",
       "sha256": "dd094d2f5cac79c5d115a297733fc02420893cb03bad59af95d5b8120c044fe5",
       "source": "Hazzard 8e"
-    },
-    "flashcard/ch53-study-recall-4@6b6ecd5a09158f957991f4c3d51fc34ded31a82756f6ec1c4c83cf1228570451": {
-      "firstSix": "CEPHALOMEDULLARY DEVICE STABLE INTERTROCHANTERIC FRACTURES In",
-      "locator": "PDF p. 8",
-      "sha256": "691e38accbedbc1b0c226f96ad71e019f10a97c993de76b6182379da318ed030",
-      "source": "guidelines/AAOS-2021-Management-of-Hip-Fractures-in-Older-Adults-CPG.pdf"
     },
     "flashcard/ch54-study-5@1a2d2612a5d4746c529a24c39f62bd553e287148089216cf85aff40b30eaf39a": {
       "firstSix": "Overall aerobic exercise training programs or",
@@ -17100,12 +17082,6 @@
       "firstSix": "Equally if not more important is",
       "sha256": "8c7ff33393e355371c67bbd10017fb460b7f6fb40f7a151fd7296a4233f9fc9c"
     },
-    "flashcard/ch77-study-recall-11@9895b4aa8374fabdea0121fd16d087e39ba976185fe226ee987947a295fc304e": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1203",
-      "firstSix": "TABLE 77-8 STROKE PREVENTION IN PATIENTS",
-      "sha256": "4442eebcc0098a43f5a3a786819a938ad4808180f70e5b136be826771f4d6626"
-    },
     "flashcard/ch78-study-recall-13@22f6f4c0765e1f0b65f0041924027ea05682f17a913a8c5210a03d81a4c10a48": {
       "source": "Harrison 22e",
       "locator": "p. 2169",
@@ -17525,12 +17501,6 @@
       "locator": "p. 1005",
       "sha256": "e10648b6eb66af450ff416c7a19f0d21411cd34fa7c6083ac9fad0e5d3556034",
       "source": "Harrison 22e"
-    },
-    "flashcard/ch21-study-15@b1e5b7c36062c4052aa332c6c7df0f2bc6bc495dad31f0a329768221a5a1863b": {
-      "firstSix": "Supporting patients in maintaining connections and",
-      "locator": "p. 299",
-      "sha256": "64e1f8cea5a40e3b28764d07a037a804414a39c6981b19ccca1234a6af635f36",
-      "source": "Hazzard 8e"
     },
     "flashcard/ch52-study-recall-12@2cfb21fc8bcab36882fa455248ff4c41b1120e61a652a47e91d5b7425c7df616": {
       "firstSix": "Using either a COX-2 selective inhibitor",
@@ -18144,18 +18114,6 @@
       "firstSix": "The limited evidence available to date",
       "sha256": "33afbc9ae93f31ce297388a980e10df9f5a1831df03c53a467aa10ecff6833d6"
     },
-    "flashcard/ch51-study-recall-14@2413b8f92848bd4e6c935eb4de615b5f5ed0b9984fa0282e352034b177267ea3": {
-      "source": "Hazzard 8e",
-      "locator": "p. 777",
-      "firstSix": "ONJ is defined as the presence",
-      "sha256": "4fc17c38c4e66bf3df0a6239b2140c66976305c738f26f1d4bc47aa24c2a3e8b"
-    },
-    "flashcard/ch51-study-recall-15@4d6b153cb838720358d6d7fb8bdb3ed2bdf3221839dd0942bd1252439ff04fec": {
-      "source": "Hazzard 8e",
-      "locator": "p. 778",
-      "firstSix": "All should be treated with a",
-      "sha256": "4ab2401322023dde4cae7e7763837947745e0eb71e79122a3000013fb5879a1d"
-    },
     "flashcard/ch51-study-recall-2@6c62c27658e84eb7907e4cf0aea2cd154225f2d1521ec15e425c9ff29eb5aa85": {
       "source": "Hazzard 8e",
       "locator": "p. 762",
@@ -18221,12 +18179,6 @@
       "locator": "p. 988",
       "firstSix": "be amenable to treatment with cholinesterase",
       "sha256": "9669c195516b6514d23aa7140e3b329fff511ec5518e9d17636693df6bfd2494"
-    },
-    "flashcard/ch87-study-recall-2@02db931a9c3a97a14e711ea2211b31776f916634f0179a67f5e4aa7ff8a4b78e": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1354",
-      "firstSix": "Self-Reported Constipation One older community-based study",
-      "sha256": "ec7eb2cb62027e8708a50ef26d335c21eae651c1fef2da5408ced266f1d0bf53"
     },
     "flashcard/ch87-study-recall-4@e736a440065a33097deffd740e928e482789baca4a8e012b9eda60205ca85c42": {
       "source": "Hazzard 8e",
@@ -18702,12 +18654,6 @@
       "firstSix": "inferior parietal hemorrhage with edema vein",
       "sha256": "e2e65c3e43fde5bdfbf5a57e9bfe1bc0ffff38dd12579094ced27c8a1016212e"
     },
-    "flashcard/ch15-study-recall-10@afcedc8346892cc1148d809043ad5a68b0d7d35ebf2b2b3b7a6204cb662f8f70": {
-      "source": "Hazzard 8e",
-      "locator": "p. 215",
-      "firstSix": "These factors include A osteoporosis fractures",
-      "sha256": "69c50305c26255e2fbd363d0a487aea49c9699be5471719cb11c44cbf5f266b0"
-    },
     "flashcard/ch62-study-recall-5@df5aee3afa799f38cf27439a4ce289e326b99302127070d2024e8b1607a439b3": {
       "source": "Hazzard 8e",
       "locator": "p. 960",
@@ -18803,12 +18749,6 @@
       "locator": "p. 752",
       "firstSix": "For nonambulatory patients assessments should focus",
       "sha256": "d77e4eaa6a9ddf00bfec7f9ee9a1921a43af54a91833172ca1e7112a2374e909"
-    },
-    "flashcard/ch55-study-recall-6@5379b38fa4ca20a300912738ca1ff71b6f876dd2b5c2bf58afaaace610e2b21d": {
-      "source": "Hazzard 8e",
-      "locator": "p. 826",
-      "firstSix": "Ultrasound should not be administered close",
-      "sha256": "0a339e994c3728440ad9abee488aca31691302d40304994d58b784749a177047"
     },
     "flashcard/ch59-study-recall-10@07170ff2318d0989573e101d80639b83029c661379b23f12f8c4e9691f160ed7": {
       "source": "Hazzard 8e",
@@ -18917,18 +18857,6 @@
       "locator": "p. 1153",
       "firstSix": "Transcatheter aortic valve replacement An alternative",
       "sha256": "63d44678159a7ae1103d540ba8edb34d0b7eefb0c9b6a97d593b504521373de2"
-    },
-    "flashcard/ch81-study-recall-16@33a296a9b0bdc5f4a3489d532119fa721b587b7bccc840730980f5c8281ce5fb": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1253",
-      "firstSix": "Significant localized deposition of ICSs occurs",
-      "sha256": "c02adad8d3ba4addc21c9e0aa1a8694236d1a22d52653697d654c5ed58ae3aa7"
-    },
-    "flashcard/ch88-study-recall-7@ccb8b0ecdf102cb97d4fd784c274a195cdfe9b5b5f18b3ba091f2e1b88272bcb": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1385",
-      "firstSix": "Among the findings to date are",
-      "sha256": "44778f60df9659b551a3d65a7b72d6c18038f498350f471cf8f12fff7e2c8e0f"
     },
     "flashcard/ch89-study-recall-11@0a313307cc624a2eeadd3716ef844c301a796aa3a0fc992aefe2d615fa16ed94": {
       "source": "guidelines/PubMed-33444080-Magnuson-2021-CARG-BC-abstract.txt",
@@ -23107,12 +23035,6 @@
       "sha256": "94bca47a18c4cdf86e821b08e74b70ed6eda5a00e0341704f215ffda55092ae6",
       "source": "guidelines/israel/MoH-2026-08-immunization-guide-influenza-vaccines-360-Hebrew.txt"
     },
-    "study/51s/row/1b429a495dd6b598aea3@580fb1cf91c3a17d645af7a3f5da160e8c38feb4fbabb47dcb876ecd16aaf529": {
-      "firstSix": "activity 70 mg weekly orally Men",
-      "locator": "p. 774",
-      "sha256": "9c1c639e7b4ca346510314e654b0ec2eba0ec8273db63055a94c17190ef84fd5",
-      "source": "Hazzard 8e"
-    },
     "study/59s/row/db498f269a2daf21246c@db498f269a2daf21246c7c943f659b96420ba58a2ad4cb772fc6739225737e0b": {
       "firstSix": "Pharmacy to assist with deprescribing and",
       "locator": "PDF p. 13",
@@ -23215,35 +23137,17 @@
       "firstSix": "Further investigations with a bone scan",
       "sha256": "75b50ba8c9eb2d5f3f7e8164f076fa22f51d69daa2387d92fb7dc43cb5189ed3"
     },
-    "flashcard/ch51-study-recall-2@1436b95076b74ea53340fd35f140a5f6c452757daf25a4859e6902911e01f124": {
-      "source": "Hazzard 8e",
-      "locator": "p. 764",
-      "firstSix": "Mature osteoblasts and osteocytes also produce",
-      "sha256": "5ea6b2f708c2068523b8df3ce96fdf522fdfe195a8c94d03bf24c95fbcb6dcad"
-    },
     "flashcard/ch52-study-recall-13@5b7f6f8f41b95c0c590f004f75ee3a2781869953b9b3bf44f9ed83ba4f9dff6f": {
       "firstSix": "Avoid in patients with other serotonergic",
       "locator": "p. 1061",
       "sha256": "8c2e6f4a018524bdbb58927a56a6612d4b5e690dd9f1b10c36dca190588113e8",
       "source": "Hazzard 8e"
     },
-    "study/55s/row/5b0ac4b1a1e24f54c443@1bea20e1df19b12013976de2b5e0e3d1fb4ba088b59fe53642c324298b21ffd9": {
-      "firstSix": "2021",
-      "locator": "PDF p. 1",
-      "sha256": "1bea20e1df19b12013976de2b5e0e3d1fb4ba088b59fe53642c324298b21ffd9",
-      "source": "subspecialty/2021_key.pdf"
-    },
     "study/55s/row/5b0ac4b1a1e24f54c443@1f4fbb2af1565feb1f91347e3ed9803a5e9875abfe66bdcd3806dffdeb382332": {
       "source": "exam-cited/Stroke rehab handbook 2020 - 2 Recovery and organized care.pdf",
       "locator": "PDF p. 13",
       "firstSix": "Each item is scored on a",
       "sha256": "3eb0505b936aecc58d3edebfa60368190d89d9bc29fd581cdde9da5942665d0c"
-    },
-    "study/55s/row/5b0ac4b1a1e24f54c443@b4a2661a70e217493701abfc15b37f707c9317f6f40af59e40fc6c08336f61cf": {
-      "source": "exam-cited/Stroke rehab handbook 2020 - 2 Recovery and organized care.pdf",
-      "locator": "PDF p. 13",
-      "firstSix": "A simple summed score of 18",
-      "sha256": "359ee7d26c2c2341f9df962e72278facb2d35bf559902600c6b3bf65b62b2d12"
     },
     "flashcard/ch45-epley-particles@6b1579c4729833cb7cdd28422dce4e6ec3fd2aef569db1e2f8eabc85e59d3550": {
       "source": "Hazzard 8e",
