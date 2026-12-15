@@ -7125,12 +7125,6 @@
       "firstSix": "Its dopaminergic actions make it a",
       "sha256": "091edfdc89510cd2cd363b2b80a39fe639d29b01a564f9c0f308116ff3f4c823"
     },
-    "question/mcq-3ed537d091c4ac13b638e895/option/3@41cdeb0290b53fef6059e32fe592c9e64b0d09df9477c79e5e55fc2d0feb60eb": {
-      "source": "Hazzard 8e",
-      "locator": "p. 944",
-      "firstSix": "Other problems more likely to occur",
-      "sha256": "4a50946672ab400877ec48b07ceb906079ee77585fdd9fce0ccb25574b09d027"
-    },
     "question/mcq-4022e7f03af5b3eaeb7ba769/opening@e5753f516ab2ee5f949aaded2828635adb507109bef373f94bcac1a4026b0e09": {
       "source": "guidelines/CDC-2025-Adult-Immunization-Schedule-Notes-page.html",
       "locator": "section: Administer recommended vaccines",
@@ -16446,22 +16440,10 @@
       "sha256": "55cace6a7937e04472075e13fff995c55bf9b1cf34177039768dab131a331db9",
       "source": "Hazzard 8e"
     },
-    "flashcard/ch49-study-recall-3@81a21b8e6c338f075daab1cbf7f0f1fd106a6fa6009c25bff947dee519dab2f3": {
-      "firstSix": "The most widely used methods to",
-      "locator": "p. 735",
-      "sha256": "94a6790750ec892fa779fee5eeae6fe277ba82e1548212a319703014baec73d1",
-      "source": "Hazzard 8e"
-    },
     "flashcard/ch49-study-recall-3@d1cf889f39df341ddf000163074641f900c1d7999bb4d7e552c85d2f0ab3b8c6": {
       "firstSix": "The recommended first parameter to be",
       "locator": "p. 734",
       "sha256": "b7b081161d0bcfbd77cbf917ed0e4f8d17fafe5cd8c269e717595359d2a8c1ee",
-      "source": "Hazzard 8e"
-    },
-    "flashcard/ch53-study-recall-1@515dacc40549e172a48aa361281f095ce4e39f540a0cba54b71a97ef89f72e3c": {
-      "firstSix": "the fracture itself is responsible for",
-      "locator": "p. 794",
-      "sha256": "dd094d2f5cac79c5d115a297733fc02420893cb03bad59af95d5b8120c044fe5",
       "source": "Hazzard 8e"
     },
     "flashcard/ch54-study-5@1a2d2612a5d4746c529a24c39f62bd553e287148089216cf85aff40b30eaf39a": {
@@ -16738,12 +16720,6 @@
       "firstSix": "In general the changes detected with",
       "locator": "p. 458",
       "sha256": "f186605a6ffd03f5130bfa2c29c4b4fd8f5aac124cf7a5aa1935e08011afa6be",
-      "source": "Hazzard 8e"
-    },
-    "study/49s/sentence/b71039d036613dfd649f@b71039d036613dfd649f73a0370c7b5c958d1ba8b9b9d08835505b299429fd7a": {
-      "firstSix": "DIFFERENTIAL DIAGNOSIS WITH CACHEXIA MALNUTRITION AND",
-      "locator": "p. 736",
-      "sha256": "c584b5a6cd411213e4859b8e94944d1355a02f9539823db29432d6b961c4e087",
       "source": "Hazzard 8e"
     },
     "study/54s/row/a0ee160f9ed19900e9a8@5a720152ed234e5820458f3a7b1da3626e50f7d3493b08fbef3ba86b0a1acefa": {
@@ -18114,18 +18090,6 @@
       "firstSix": "The limited evidence available to date",
       "sha256": "33afbc9ae93f31ce297388a980e10df9f5a1831df03c53a467aa10ecff6833d6"
     },
-    "flashcard/ch51-study-recall-2@6c62c27658e84eb7907e4cf0aea2cd154225f2d1521ec15e425c9ff29eb5aa85": {
-      "source": "Hazzard 8e",
-      "locator": "p. 762",
-      "firstSix": "In trabecular bone the erosion period",
-      "sha256": "10ecd0390e1e631859f5e3e206f34aa4325cf86f7935ee0207311d05f66ab8bf"
-    },
-    "flashcard/ch51-study-recall-2@be81f0c1cba956c11268eefa04dd3280783984ebd5c7aa20507c314a7f37fc77": {
-      "source": "Hazzard 8e",
-      "locator": "p. 762",
-      "firstSix": "In cortical bone the resorption period",
-      "sha256": "279bf3ea0eaf2a690b18e1f30c75877a0819784d8c069737de982db3b2de3ed5"
-    },
     "flashcard/ch63-study-recall-10@0b518deb8019e4d68d9b44631a242fc6168a147d089b054f94176a98e4c081d5": {
       "source": "Hazzard 8e",
       "locator": "p. 993",
@@ -18179,12 +18143,6 @@
       "locator": "p. 988",
       "firstSix": "be amenable to treatment with cholinesterase",
       "sha256": "9669c195516b6514d23aa7140e3b329fff511ec5518e9d17636693df6bfd2494"
-    },
-    "flashcard/ch87-study-recall-4@e736a440065a33097deffd740e928e482789baca4a8e012b9eda60205ca85c42": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1357",
-      "firstSix": "One study showed that rectal contractions",
-      "sha256": "06f50bab0eaf38dd0db91c2fa81a9c1fb69bbd8503664c523289c0f15b5b5bc7"
     },
     "study/106s/sentence/17e1d8fdeccf1231142d@17e1d8fdeccf1231142d2d0ff94467f687621c3716cc723ca06446fa74cf1a23": {
       "source": "guidelines/IDSA-2026-AMR-gram-negative-guidance-Tamma-CID.pdf",
@@ -19253,12 +19211,6 @@
       "locator": "PDF p. 59",
       "firstSix": "aInherited or acquired hypercoagulable state LV",
       "sha256": "a9a823c2fd9fd099aef9d5c31f0b6a76970fcb30ebe79e439d81e85281a570c8"
-    },
-    "study/88s/sentence/50d6aec8361ae0f4f505@50d6aec8361ae0f4f505efe9a3a158c427ff7bc7c2fc811434179b4203579690": {
-      "source": "Hazzard 8e",
-      "locator": "p. 161",
-      "firstSix": "For women who have a life",
-      "sha256": "4cc4bccdb25c4d1698b68261c8573c55a37388ce5e2555114faea1093e720402"
     },
     "study/89s/sentence/205c3bb031d65fbd88d0@205c3bb031d65fbd88d085e1d05e91b85417dd1683ec314d60eb2d1dd4fe1c46": {
       "source": "Hazzard 8e",
@@ -23143,23 +23095,11 @@
       "sha256": "8c2e6f4a018524bdbb58927a56a6612d4b5e690dd9f1b10c36dca190588113e8",
       "source": "Hazzard 8e"
     },
-    "study/55s/row/5b0ac4b1a1e24f54c443@1f4fbb2af1565feb1f91347e3ed9803a5e9875abfe66bdcd3806dffdeb382332": {
-      "source": "exam-cited/Stroke rehab handbook 2020 - 2 Recovery and organized care.pdf",
-      "locator": "PDF p. 13",
-      "firstSix": "Each item is scored on a",
-      "sha256": "3eb0505b936aecc58d3edebfa60368190d89d9bc29fd581cdde9da5942665d0c"
-    },
     "flashcard/ch45-epley-particles@6b1579c4729833cb7cdd28422dce4e6ec3fd2aef569db1e2f8eabc85e59d3550": {
       "source": "Hazzard 8e",
       "locator": "p. 676",
       "firstSix": "The patient should be told not",
       "sha256": "7eafde9d09cad51fefabac826627c6ebdc555e4094c105031f1fbb382b7129de"
-    },
-    "flashcard/ch87-study-recall-3@6fd4b1e8ece3f449baed0a6d07d10ea8b1d5dfc34267c2e25923cdf7f8c0c02d": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1357",
-      "firstSix": "Such a decrease in inhibitory nerve",
-      "sha256": "6b072c17dba4dd71cdc576837e9ccaf7ac53ed6fa2c0afd4132914ecd6fb0f8c"
     },
     "flashcard/ch89-study-recall-8@db56db243cf6f668c85da3ecfde2d3071d5d2eec10d2e22c5394a10881d1decc": {
       "source": "Hazzard 8e",
