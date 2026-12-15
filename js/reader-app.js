@@ -1098,12 +1098,16 @@ function syncMarkingUI(){
   if(markBar.hidden&&markBar._watcher){markBar._watcher.destroy();markBar._watcher=null;}
   document.body.classList.toggle('mark-bar-open',!markBar.hidden);
 }
+// Opening Questions directly mounts a chapter shell without the reading text.
+function chapterScreen(){
+  return currentView==='reader'&&(readingPage||!!copy.dataset.questionShell)&&!$('#statsViewport');
+}
 function syncTabs(){
   const pane=document.body.classList.contains('flashcards-open')?'flashcards':panel.open?panel.dataset.currentPane:null;
   const active=activeTab();
   syncTrailButtons();
   const modes=chapterHeader.querySelector('.chapter-switch');
-  const chapterView=(readingPage||!!copy.dataset.questionShell)&&currentView==='reader'&&!$('#statsViewport')&&modes.childElementCount>0;
+  const chapterView=chapterScreen()&&modes.childElementCount>0;
   modes.hidden=!chapterView||!!pane||!examBar.hidden;
   const questionSearch=$('#mcqViewport.is-directory [data-chapter-question-search]');
   if(questionSearch)$('#findToggle').setAttribute('aria-expanded',String(!questionSearch.hidden));
@@ -1157,7 +1161,7 @@ async function restoreLibrarySnapshot(libSnap,marksPromise){
 function activeTab(){
   const pane=document.body.classList.contains('flashcards-open')?'flashcards':panel.open?panel.dataset.currentPane:null;
   if((!pane||pane==='contents')&&currentView==='reader'&&['articles','drugs'].includes(cid)&&new URLSearchParams(location.search).get('via')==='practice')return 'practice';
-  return pane==='revision'?'chapters':pane&&pane!=='contents'?(['practice','syllabus','qbank','mock','missed','session','cram','flashcards'].includes(pane)?'practice':['notebook','backup'].includes(pane)?'notebook':pane==='whatsNew'?'home':pane==='tools'?'tools':'reading'):$('#statsViewport')?'practice':currentView==='library'||cid==='drugs'&&currentView==='reader'?'chapters':currentView==='desk'?'home':['mock','bank'].includes(cid)?'practice':readingPage?'chapters':'home';
+  return pane==='revision'?'chapters':pane&&pane!=='contents'?(['practice','syllabus','qbank','mock','missed','session','cram','flashcards'].includes(pane)?'practice':['notebook','backup'].includes(pane)?'notebook':pane==='whatsNew'?'home':pane==='tools'?'tools':'reading'):$('#statsViewport')?'practice':currentView==='library'||cid==='drugs'&&currentView==='reader'?'chapters':currentView==='desk'?'home':['mock','bank'].includes(cid)?'practice':chapterScreen()?'chapters':'home';
 }
 function tabVisitKey(){
   if(!panel.open&&!document.body.classList.contains('flashcards-open')&&currentView==='reader'&&cid==='drugs'&&activeTab()!=='practice')return 'drugs';
@@ -4448,7 +4452,10 @@ async function renderRoute(url,state,back,isCurrent,force,snap,superseded){
     if(!launchParams.has('home')){url.search='?home=1';launchParams=url.searchParams;history.replaceState(history.state,'',url);}
   }
   if(!launchParams.has('chapter')&&routeChapter==='bank'){url.searchParams.set('chapter','bank');history.replaceState(history.state,'',url);launchParams=url.searchParams;}
-  if(!opensOnHome&&!stats&&readingChapterId(routeChapter))lastChapterContext=baseChapterId(routeChapter);
+  // A direct Chapters visit can follow an unscrolled chapter with no saved place.
+  const from=tab==='chapters'&&!priorURL&&router.trail().previousURL;
+  const context=from?new URL(from,url).searchParams.get('chapter'):!opensOnHome&&!stats?routeChapter:null;
+  if(readingChapterId(context))lastChapterContext=baseChapterId(context);
   const screen=settings?tabDestinations.settings:tabDestinations[tab]||[opensOnHome?'desk':'reader',hub?'practice':null];
    currentMode=launchParams.get('view')==='questions'?'questions':/^(?:\d+s|laws|articles)$/.test(routeChapter)||harrisonLesson(routeChapter)?'study':'read';
   chapterHeader.classList.toggle('study-header',!opensOnHome&&!stats&&/^(?:\d+s?|laws?|articles)$/.test(routeChapter));

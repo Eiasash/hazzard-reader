@@ -485,7 +485,10 @@ window.HazzardPracticeDirectory = (() => {
     const groups=HazzardScreenResume.get('saved-questions')?.groups||{};
     const rememberGroups=()=>HazzardScreenResume.set('saved-questions',{groups});
     function remember(){
-      if(signal.aborted||!interacted)return;
+      if(signal.aborted)return;
+      // A directory can scroll without a tap, including mouse wheels and accessible scrolling.
+      if(scroller===host&&scroller.scrollTop!==(prior.scroll||0))interacted=true;
+      if(!interacted)return;
       const place={scroll:scroller.scrollTop,limit:results.querySelector('.directory-list')?.childElementCount||PAGE};
       // Restore the mode only on Back, never as the default for a new visit.
       const {mode,...defaults}=selection;
