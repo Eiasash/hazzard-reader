@@ -23570,18 +23570,6 @@
       "firstSix": "Proactive geriatric consultation has been demonstrated",
       "sha256": "9c2ee8e8673de991f3442e6a8d5537ee4f5a08c84240e616a6561014874f13a4"
     },
-    "flashcard/ch79-study-10@b188f42a2b5a07e337857681c19cf0d0965d1607235bee98134754aab693b079": {
-      "firstSix": "Among patients with acute myocardial infarction",
-      "locator": "section: CONCLUSIONS",
-      "sha256": "e82e50ecb7fc8fa8fc0f9d2e9b71f48458b073cb70b3e4cf5ab544d30a5d056e",
-      "source": "guidelines/PubMed-38587241-Yndigegn-2024-NEJM-REDUCE-AMI-beta-blockers-post-MI-preserved-EF-abstract.txt"
-    },
-    "flashcard/ch94-study-recall-14@f2cf6d41585ceb207a54967a3a38bdcf0396c67a649b45f7be9b409bd4feb13d": {
-      "firstSix": "In situations when oral iron does",
-      "locator": "p. 1480",
-      "sha256": "5b4e1c483cd2c23fb1b5454942d6c5431e37baf36930c2fd3d846ff6808fccf2",
-      "source": "Hazzard 8e"
-    },
     "flashcard/ch11-study-10@4716ae21642b89bf1f3941aa416138d5a16361953fe6b2a894be4a21b9cd06b8": {
       "firstSix": "According to the Advisory Committee for",
       "locator": "p. 1690",
@@ -23599,12 +23587,6 @@
       "locator": "p. 1005",
       "sha256": "e10648b6eb66af450ff416c7a19f0d21411cd34fa7c6083ac9fad0e5d3556034",
       "source": "Harrison 22e"
-    },
-    "flashcard/ch80-study-11@c33a9b39be996ec834dadf65bac24b566da214f619d636e3b92d9fc6b58de6fe": {
-      "firstSix": "6 ADVERSE REACTIONS The following adverse",
-      "locator": "section: results[0].adverse_reactions",
-      "sha256": "b896b3c0920b2e07efef59c3508009f6733ea6f59727a9baed61e1be17bd7c6e",
-      "source": "guidelines/FDA-label-pirfenidone-AvKARE-2026-openFDA.json"
     },
     "flashcard/ch91-study-11@3d9cd9865c44edccfb9240f9e9970799ab7756bebf334f50d4e5f3786016b377": {
       "firstSix": "Rarely lung cancer is diagnosed due",
@@ -23629,18 +23611,6 @@
       "locator": "p. 1427",
       "sha256": "653d5b84e3f9eec14762370b84661ea2b876d4f9c05956a8bd5bcc2a766f4222",
       "source": "Hazzard 8e"
-    },
-    "flashcard/ch83-study-recall-4@3ddcfd78646f536b3d8ba60f21c8013bbfcd0c3b29e6480d2e9463ec32df0787": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1280",
-      "firstSix": "Protein in the Diet In nondiabetic",
-      "sha256": "6a61dc1835211504fbd81df9593295e748aa0c377f529c08650b8110631b91ec"
-    },
-    "flashcard/ch73-study-recall-1@79867253ea1b8c68926e873be9b7a91917d7293a08b5df851266c4388e8f8a51": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1117",
-      "firstSix": "The number of pacemaker cells is",
-      "sha256": "34ac3baca5ed27ebccabec7a7d897fcaf7d2e69771198b813b1d9e38d65942ce"
     },
     "flashcard/ch15-study-recall-10@3b5de878a8a7aad9658901e7206892293ae735dc3addb8b6e71c90cbaef931ff": {
       "source": "Hazzard 8e",
