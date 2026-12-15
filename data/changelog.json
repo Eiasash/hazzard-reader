@@ -2,6 +2,13 @@
   "schema": 1,
   "releases": [
     {
+      "version": "v785",
+      "date": "2026-12-15",
+      "changes": [
+        "Source-checked fixes to law cards, medicine names, memory aids, key-number tables, table images and the chapter filing of past-exam questions"
+      ]
+    },
+    {
       "version": "v784",
       "date": "2026-12-15",
       "changes": [
