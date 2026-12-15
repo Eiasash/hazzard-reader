@@ -29305,8 +29305,8 @@
       "change": "5c3f1a9c1a2cb3da4311693e6b56aec974920127008b6199196f1abaff67b140"
     },
     "flashcard/ch15-cam-baseline": {
-      "issue": "r4-minor#14",
-      "change": "bd18ac5ab07299671e702218d41be055c6839b126488b2091d46574c23687dee"
+      "issue": "r2-fc#95",
+      "change": "529ee3a2facbe1ba76fc60e45a0137eb79e7dbdc493669cca9c2cf5996d4b69d"
     },
     "flashcard/ch15-equipped": {
       "issue": "r4-minor#16",
@@ -29517,8 +29517,8 @@
       "change": "3d2dfae93b290580cfe254494ee2ed591605cedbf494aa906345f9bc9d2fe8d6"
     },
     "flashcard/ch58-proactive-consultation": {
-      "issue": "r4-minor#4",
-      "change": "a410563d86b9d50c497fa50d908c02badd1aaec3426bbbe38515e6135761a276"
+      "issue": "r2-fc#17",
+      "change": "1d96ad0d6dcd985efa23e0328c0e862ecb9a9ffc8bab5c8e2cbadb644ea0b94f"
     },
     "flashcard/ch58-recognition-before-cause": {
       "issue": "r2-fc#12",
