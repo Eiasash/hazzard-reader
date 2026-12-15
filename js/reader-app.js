@@ -4515,7 +4515,7 @@ function goToPlace(p,exact=false){
     const href=location.href;
     return landOnMatch(el).then(()=>{
       if(location.href!==href||!el.isConnected)return;
-      landedScrollTop=readerScroll.scrollTop;
+      markReadingLanding();
       window.HazzardDebug?.expectScroll(readerScroll,landedScrollTop,'saved unit');
     });
   }else readerScroll.scrollTo(0,(p.ratio||0)*(readerScroll.scrollHeight-readerScroll.clientHeight));
@@ -4677,7 +4677,12 @@ function followScroll(scroller,root=false){
     clearTimeout(nativeScrollTimer);
     nativeScrollTimer=setTimeout(()=>{nativeScrollTouch=false;},450);
   }
-  if(delta>0&&!root&&now>scrollIntentUntil&&!touchActive&&!nativeScrollTouch&&(scroller!==readerScroll||now<landingUntil))return;
+  // A route can take several frames to align a saved passage. Its first
+  // scroll must not collapse the bars and signal a gesture to the next one.
+  if(!root&&now>scrollIntentUntil&&!touchActive&&!nativeScrollTouch){
+    if(scroller===readerScroll&&loadingRoute)return;
+    if(delta>0&&(scroller!==readerScroll||now<landingUntil))return;
+  }
   if(activeMark&&now<=scrollIntentUntil)dismissMarkBar();
   if(scroller.id==='mcqViewport'&&questionScreenOpen())return;
   if(y<=2){setHeaderHidden(false);postTouchUpTravel=0;return;}
