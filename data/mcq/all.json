@@ -123369,17 +123369,17 @@
     "kind": "practice",
     "q": "An 83-year-old with stable chronic obstructive pulmonary disease becomes breathless climbing stairs. During rehabilitation she pauses briefly, takes a steady nasal breath and then rushes air out before the next step. Which instruction best helps her release trapped air?",
     "o": [
-      "Exhale slowly through pursed lips",
       "Pause after inhaling before exhaling",
       "Prolong inspiration on each step",
-      "Use short forceful outward breaths"
+      "Use short forceful outward breaths",
+      "Exhale slowly through pursed lips"
     ],
-    "c": 0,
+    "c": 3,
     "accepted": [
-      0
+      3
     ],
     "t": "Hazzard",
-    "explanation": "**Prolonged expiration through pursed lips keeps the airways open longer. Practice breathing out more slowly and for longer than breathing in.**\n\n**A. Exhale slowly through pursed lips.** Narrowing the lip opening during a prolonged exhalation helps release trapped air and slows the breathing rate.\n**B. Pause after inhaling before exhaling.** A pause lengthens the breathing cycle without correcting her rushed expiration. The useful change is a longer breath out.\n**C. Prolong inspiration on each step.** She already takes a steady breath in. Extending inspiration further leaves too little emphasis on emptying the lungs.\n**D. Use short forceful outward breaths.** Rapid bursts shorten expiration. Gentle, sustained airflow through a small lip opening helps maintain airway patency.\n\nTrap: A pause after inhaling may slow the overall rhythm, but the airway benefit comes from prolonging expiration through pursed lips.\n\nReference · Hazzard 8e, Ch. 69, p. 1074 and American Lung Association, Learning to Live with COPD 2026, PDF pp. 10 and 47.",
+    "explanation": "**Prolonged expiration through pursed lips keeps the airways open longer. Practice breathing out more slowly and for longer than breathing in.**\n\n**A. Pause after inhaling before exhaling.** A pause lengthens the breathing cycle without correcting her rushed expiration. The useful change is a longer breath out.\n**B. Prolong inspiration on each step.** She already takes a steady breath in. Extending inspiration further leaves too little emphasis on emptying the lungs.\n**C. Use short forceful outward breaths.** Rapid bursts shorten expiration. Gentle, sustained airflow through a small lip opening helps maintain airway patency.\n**D. Exhale slowly through pursed lips.** Narrowing the lip opening during a prolonged exhalation helps release trapped air and slows the breathing rate.\n\nTrap: A pause after inhaling may slow the overall rhythm, but the airway benefit comes from prolonging expiration through pursed lips.\n\nReference · Hazzard 8e, Ch. 69, p. 1074 and American Lung Association, Learning to Live with COPD 2026, PDF pp. 10 and 47.",
     "ref": "Hazzard 8e, Ch. 69, p. 1074 and American Lung Association, Learning to Live with COPD 2026, PDF pp. 10 and 47",
     "images": [],
     "topic": 36,
@@ -123393,35 +123393,35 @@
       "outcome": "VERIFIED",
       "release": "practice-cover-8",
       "route": "practice-cover",
-      "changedAt": "2026-12-15T22:39:04+00:00"
+      "changedAt": "2026-12-15T23:14:45+00:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Exhale slowly through pursed lips.** Narrowing the lip opening during a prolonged exhalation helps release trapped air and slows the breathing rate."
-        }
-      ],
-      [
-        {
-          "prefix": "**",
-          "sourceLabel": "B",
           "body": ". Pause after inhaling before exhaling.** A pause lengthens the breathing cycle without correcting her rushed expiration. The useful change is a longer breath out."
         }
       ],
       [
         {
           "prefix": "**",
-          "sourceLabel": "C",
+          "sourceLabel": "B",
           "body": ". Prolong inspiration on each step.** She already takes a steady breath in. Extending inspiration further leaves too little emphasis on emptying the lungs."
         }
       ],
       [
         {
           "prefix": "**",
-          "sourceLabel": "D",
+          "sourceLabel": "C",
           "body": ". Use short forceful outward breaths.** Rapid bursts shorten expiration. Gentle, sustained airflow through a small lip opening helps maintain airway patency."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Exhale slowly through pursed lips.** Narrowing the lip opening during a prolonged exhalation helps release trapped air and slows the breathing rate."
         }
       ]
     ],
@@ -528514,17 +528514,17 @@
     "kind": "practice",
     "q": "A 74-year-old with early Parkinson disease walks farther after endurance training. His upper back remains rounded, and he increasingly struggles to look ahead while walking. Which additional rehabilitation goal most directly addresses both postural stability and the risk of restricted breathing?",
     "o": [
+      "Maintain spinal extension",
       "Increase shoulder elevation",
       "Improve rhythmic stepping",
-      "Increase ankle flexibility",
-      "Maintain spinal extension"
+      "Increase ankle flexibility"
     ],
-    "c": 3,
+    "c": 0,
     "accepted": [
-      3
+      0
     ],
     "t": "Hazzard",
-    "explanation": "**Progressive stooping can limit cervical and thoracic extension. Preserving this motion early helps protect respiratory capacity as well as gait and balance.**\n\n**A. Increase shoulder elevation.** Overhead reaching requires shoulder flexion and abduction. Improving that arc alone leaves the restriction associated with stooping unaddressed.\n**B. Improve rhythmic stepping.** Auditory pacing can improve gait and reduce freezing. It does not specifically preserve the spinal motion threatened by progressive stooping.\n**C. Increase ankle flexibility.** Ankle mobility supports standing balance but does not directly address the upper spinal restriction affecting breathing.\n**D. Maintain spinal extension.** Targeted flexibility work addresses the motion lost with a flexed posture. Maintaining extension helps limit both respiratory restriction and balance problems.\n\nTrap: Ankle flexibility is important for balance, but preserving spinal extension also addresses the respiratory consequence of a progressively flexed posture.\n\nReference · Hazzard 8e, Ch. 55, pp. 825, 831, 832.",
+    "explanation": "**Progressive stooping can limit cervical and thoracic extension. Preserving this motion early helps protect respiratory capacity as well as gait and balance.**\n\n**A. Maintain spinal extension.** Targeted flexibility work addresses the motion lost with a flexed posture. Maintaining extension helps limit both respiratory restriction and balance problems.\n**B. Increase shoulder elevation.** Overhead reaching requires shoulder flexion and abduction. Improving that arc alone leaves the restriction associated with stooping unaddressed.\n**C. Improve rhythmic stepping.** Auditory pacing can improve gait and reduce freezing. It does not specifically preserve the spinal motion threatened by progressive stooping.\n**D. Increase ankle flexibility.** Ankle mobility supports standing balance but does not directly address the upper spinal restriction affecting breathing.\n\nTrap: Ankle flexibility is important for balance, but preserving spinal extension also addresses the respiratory consequence of a progressively flexed posture.\n\nReference · Hazzard 8e, Ch. 55, pp. 825, 831, 832.",
     "ref": "Hazzard 8e, Ch. 55, pp. 825, 831, 832",
     "images": [],
     "topic": 36,
@@ -528542,28 +528542,28 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Increase shoulder elevation.** Overhead reaching requires shoulder flexion and abduction. Improving that arc alone leaves the restriction associated with stooping unaddressed."
+          "body": ". Maintain spinal extension.** Targeted flexibility work addresses the motion lost with a flexed posture. Maintaining extension helps limit both respiratory restriction and balance problems."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Improve rhythmic stepping.** Auditory pacing can improve gait and reduce freezing. It does not specifically preserve the spinal motion threatened by progressive stooping."
+          "body": ". Increase shoulder elevation.** Overhead reaching requires shoulder flexion and abduction. Improving that arc alone leaves the restriction associated with stooping unaddressed."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Increase ankle flexibility.** Ankle mobility supports standing balance but does not directly address the upper spinal restriction affecting breathing."
+          "body": ". Improve rhythmic stepping.** Auditory pacing can improve gait and reduce freezing. It does not specifically preserve the spinal motion threatened by progressive stooping."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Maintain spinal extension.** Targeted flexibility work addresses the motion lost with a flexed posture. Maintaining extension helps limit both respiratory restriction and balance problems."
+          "body": ". Increase ankle flexibility.** Ankle mobility supports standing balance but does not directly address the upper spinal restriction affecting breathing."
         }
       ]
     ],
