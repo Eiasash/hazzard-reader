@@ -246,7 +246,7 @@ No disease-modifying osteoarthritis drugs (DMOADs) are currently marketed. Bisph
 > Current practice (not the book): 2026 ACR retains duloxetine and conditionally recommends methotrexate for erosive hand OA. It recommends against other SNRIs, tricyclic antidepressants (TCAs), gabapentinoids, glucosamine, and chondroitin for all joints.
 
 ### Intra-articular injections
-**Intra-articular glucocorticoids** (methylprednisolone, triamcinolone) treat one or a few knee or hip joints that stay painful despite oral drugs. Hazzard indicates them for one or a few joints remaining painful despite oral therapy, especially knee or hip OA. Knee injections are clinic-based, whereas hip injections are often ultrasound- or fluoroscopy-guided. Relief typically lasts up to 2 months, and Hazzard limits injections to 3 per 6 months.
+**Intra-articular glucocorticoids** (methylprednisolone, triamcinolone) treat one or a few knee or hip joints that stay painful despite oral drugs. Knee injections are clinic-based, whereas hip injections are often ultrasound- or fluoroscopy-guided. Relief typically lasts up to 2 months, and Hazzard limits injections to 3 per 6 months.
 
 **Intra-articular hyaluronic acid** lacks clear benefit in bias-adjusted meta-analyses, especially in hip OA. Hazzard allows hyaluronic acid only as a last resort. Platelet-rich plasma (PRP) and mesenchymal stem cells (MSCs) are experimental, unapproved, and restricted to trials. The 2019 ACR/AF guideline (Figure 52-5) advises against PRP, MSCs, botulinum toxin, and prolotherapy.
 

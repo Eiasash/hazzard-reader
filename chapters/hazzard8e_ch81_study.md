@@ -432,7 +432,7 @@ Cover MRSA, *Pseudomonas*, and resistant gram-negatives in high-risk patients. R
 
 ### Oxygen, ventilation, discharge, and COVID-19
 
-Titrate oxygen to arterial oxygen saturation (SaO₂) >88% while watching for CO₂ retention. Harrison adds not to withhold oxygen needed to correct hypoxemia for fear of hypercapnia. Start NPPV for impending hypercapnic failure (less effective with pneumonia), and use high-flow nasal oxygen post-extubation.
+Titrate oxygen to arterial oxygen saturation (SaO₂) >88% while watching for CO₂ retention. A modest rise in arterial carbon dioxide should not deter giving the oxygen needed to correct hypoxemia. Start NPPV for impending hypercapnic failure (less effective with pneumonia), and use high-flow nasal oxygen post-extubation.
 
 Reserve intubation for severe failure aligned with care goals. Before discharge, arrange essential follow-up and transition steps:
 
@@ -503,7 +503,7 @@ Respiratory symptoms affect up to 98% of patients with advanced COPD. Yet measur
 
 Early trials support oral sustained-release **morphine 10 to 30 mg** for refractory dyspnea in opioid-naive patients. Nebulized morphine equals placebo, while intravenous or subcutaneous dosing replaces oral when swallowing fails. Titrate slowly against CO₂ retention and mortality risk, always pairing daily opioids with a laxative.
 
-Hazzard lists haloperidol for nausea and vomiting in advanced COPD. Treat pain with acetaminophen or nonsteroidal anti-inflammatory drugs (NSAIDs).
+Haloperidol treats nausea and vomiting in advanced COPD. Treat pain with acetaminophen or nonsteroidal anti-inflammatory drugs (NSAIDs).
 
 *Exam trap:* **Benzodiazepines do not reliably relieve dyspnea** and raise respiratory-failure risk alongside opioids. Reserve them and hypnotics (including Z-drugs: eszopiclone, zaleplon, zolpidem) for refractory anxiety or insomnia in advanced disease, with close monitoring. Prefer cognitive-behavioral therapy and relaxation techniques first.
 

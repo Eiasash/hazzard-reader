@@ -250,7 +250,7 @@ Long-term survival appears similar when surgery is deferred until progression, y
 
 **Metastatic disease requires both systemic and symptom control.** Metastatic breast cancer is incurable at any age, so treatment aims at palliation. Commonest recurrence sites are bone, soft tissue (skin and nodes), pleura, and lung.
 
-Median survival is about 2 to 7 years after recurrence is found. About 20% of hormone receptor-positive patients remain alive at 5 years. Harrison adds that survival is longer with ER-positive, nonvisceral disease following a long disease-free interval.
+Median survival is about 2 to 7 years after recurrence is found. About 20% of hormone receptor-positive patients remain alive at 5 years. Patients with ER-positive, nonvisceral disease after a long disease-free interval may survive for many years on serial therapies.
 
 Start hormone receptor-positive disease with endocrine therapy unless visceral disease threatens life or progresses rapidly. An aromatase inhibitor plus a CDK4/6 inhibitor appears effective and about as well tolerated as in younger patients. Monitor patients for cytopenias or diarrhea, and give HER2-directed therapy for HER2-positive disease.
 
@@ -287,13 +287,13 @@ no: Start systemic chemotherapy for visceral crisis, endocrine-refractory diseas
 
 <span data-exam-ids="mcq-6b33c388396f05e09b68141c" data-exam-read-page="1404" data-reader-metadata="exam"></span>
 
-**Cyclophosphamide causes cystitis, myelosuppression, and nausea and vomiting.** Harrison adds that its hepatic metabolite acrolein injures the bladder mucosa, causing chemical cystitis. Maintain excellent hydration during cyclophosphamide therapy. Methotrexate causes mucositis, renal injury, and occasional myelosuppression.
+**Cyclophosphamide causes cystitis, myelosuppression, and nausea and vomiting.** Its hepatic metabolite acrolein injures the bladder mucosa, causing chemical cystitis. Maintain excellent hydration during cyclophosphamide therapy. Methotrexate causes mucositis, renal injury, and occasional myelosuppression.
 
 Carboplatin and cisplatin both cause myelosuppression. Cisplatin also causes substantial nausea, vomiting, and nephrotoxicity.
 
 <span data-exam-ids="mcq-550fdfd2885a7718c788d9b9" data-exam-read-page="1404" data-reader-metadata="exam"></span>
 
-**Trastuzumab causes cardiomyopathy and infusion reactions.** Trastuzumab is a monoclonal antibody targeting HER2. The Herceptin prescribing information notes the highest incidence of cardiac dysfunction occurs when trastuzumab is administered with an anthracycline (which independently causes cardiomyopathy). Paclitaxel characteristically causes peripheral neuropathy, hypersensitivity reactions, and myelosuppression rather than left ventricular dysfunction.
+**Trastuzumab causes cardiomyopathy and infusion reactions.** Trastuzumab is a monoclonal antibody targeting HER2. The highest incidence of cardiac dysfunction occurs when trastuzumab is administered with an anthracycline (which independently causes cardiomyopathy). Paclitaxel characteristically causes peripheral neuropathy, hypersensitivity reactions, and myelosuppression rather than left ventricular dysfunction.
 
 > Current practice (not the book): Measure left ventricular ejection fraction before trastuzumab, every 3 months during therapy, and at completion. Withhold the drug for a significant decline — Herceptin (trastuzumab) prescribing information.
 
@@ -409,7 +409,7 @@ Most tumors are infiltrating ductal carcinomas, and 70% to 80% express ER. Stage
 | 18–24 mo | Usual disease control with primary endocrine therapy (40%–70% shrinkage) | — |
 | Every 1–2 yr | Follow-up mammography if life expectancy ≥5–10 yr | — |
 | Yearly | Gynecologic exam on tamoxifen with an intact uterus | — |
-| Cyclophosphamide | Causes myelosuppression, nausea/vomiting, and cystitis. Harrison adds acrolein-induced chemical cystitis requiring excellent hydration. Mesna may prevent severe cystitis. | 2025 |
+| Cyclophosphamide | Causes myelosuppression, nausea/vomiting, and cystitis. Its metabolite acrolein causes chemical cystitis, so maintain excellent hydration. Mesna may prevent severe cystitis. | 2025 |
 
 <p class="section-sources">Sources: <a href="?chapter=89#p1395">Hazzard pp. 1395–1406</a></p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-550fdfd2885a7718c788d9b9,mcq-6b33c388396f05e09b68141c,mcq-e761fdbaf9a3e692c91a5d37,mcq-754300e4e14e133ec8506c3d">Asked 4x · 2026, 2025, 2024, 2020</a></p>
@@ -467,13 +467,13 @@ Most tumors are infiltrating ductal carcinomas, and 70% to 80% express ER. Stage
 
 <details class="study-self-check" data-check-key="89s:recall-7"><summary>Apart from myelosuppression and nausea, which toxicity does cyclophosphamide cause?</summary>
 
-<strong>Cystitis</strong> is listed with cyclophosphamide (alongside myelosuppression and nausea/vomiting). Harrison adds that its metabolite acrolein causes chemical cystitis. Excellent hydration must be maintained during cyclophosphamide use. [<a href="?chapter=89#p1404">p. 1404</a>]
+<strong>Cystitis</strong> is listed with cyclophosphamide (alongside myelosuppression and nausea/vomiting). Its metabolite acrolein causes chemical cystitis. Excellent hydration must be maintained during cyclophosphamide use. [<a href="?chapter=89#p1404">p. 1404</a>]
 
 </details>
 
 <details class="study-self-check" data-check-key="89s:recall-8"><summary>What are the listed toxicities of trastuzumab, and how is the heart monitored?</summary>
 
-<strong>Cardiomyopathy and infusion reactions</strong> occur with trastuzumab. The Herceptin label notes the highest incidence of cardiac dysfunction occurs when given with an anthracycline. It recommends ejection fraction checks before starting and every 3 months. [<a href="?chapter=89#p1404">p. 1404</a>]
+<strong>Cardiomyopathy and infusion reactions</strong> occur with trastuzumab. The highest incidence of cardiac dysfunction occurs when it is given with an anthracycline. Check ejection fraction before starting and every 3 months. [<a href="?chapter=89#p1404">p. 1404</a>]
 
 </details>
 

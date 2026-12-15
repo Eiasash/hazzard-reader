@@ -176,7 +176,7 @@ A later study found longer overall survival with immediate treatment and more co
 - Spinal cord compression
 - Ureteral obstruction
 
-Hazzard cites earlier AUA guidance using a 5-year life expectancy threshold for watchful waiting. It recommended watchful waiting for low- or intermediate-risk men with 5 or more years remaining. It also advised it for asymptomatic high-risk men with 5 years or less remaining. In current EAU guidance, watchful waiting is standard when life expectancy is below 10 years and curative treatment would not be an option on progression.
+Earlier AUA guidance used a 5-year life expectancy threshold for watchful waiting. It recommended watchful waiting for low- or intermediate-risk men with 5 or more years remaining. It also advised it for asymptomatic high-risk men with 5 years or less remaining.
 
 > Current practice (not the book): Watchful waiting is the standard of care when life expectancy is under 10 years, judged by comorbidity as much as by age. Follow the patient until symptoms appear or are imminent, then treat to palliate — EAU prostate cancer guideline, 2026.
 
@@ -222,7 +222,7 @@ No definitive randomized trials prove one local modality superior. A 2991-patien
 | --- | --- | --- |
 | Radical prostatectomy | Single surgery; requires pelvic surgical fitness | Primary risk is urinary incontinence (varies by surgeon); impotence up to 50% |
 | External beam radiation therapy | Daily visits for 8 to 9 weeks (conventional) | Short-term bladder irritation, rare incontinence, bowel dysfunction, delayed impotence (up to 50%) |
-| Brachytherapy | Single procedure; prostate < 60 g. | Impotence up to 50%. Harrison: urinary frequency/urgency for several months. More complications after prior TURP. |
+| Brachytherapy | Single procedure; prostate < 60 g. | Impotence up to 50%. Urinary frequency/urgency for several months. More complications after prior TURP. |
 
 <p class="section-sources">Sources: <a href="?chapter=90#p1414">Hazzard p. 1414–1415</a>; Harrison 22e, p. 700 (brachytherapy)</p>
 

@@ -137,7 +137,7 @@ Table 61-7 (p. 947): nondopaminergic drugs by the symptom they treat.
 
 > **Note.** The psychosis row lists clozapine and quetiapine only. Pimavanserin 34 mg once daily is another option; unlike quetiapine, it has prospective clinical trial data supporting its efficacy for psychosis in PD (p. 946).
 
-<p class="section-sources">Sources: <a href="?chapter=61#p942">Hazzard p. 942</a>, <a href="?chapter=61#p945">pp. 945–948</a> (<a href="?chapter=61#book-table-61-7">Table 61-7</a>), <a href="?chapter=59#p912">Chapter 59 p. 912</a>; Ham's 8e, ch. 53, p. 583.</p>
+<p class="section-sources">Sources: <a href="?chapter=61#p942">Hazzard p. 942</a>, <a href="?chapter=61#p945">pp. 945–948</a> (<a href="?chapter=61#book-table-61-7">Table 61-7</a>), <a href="?chapter=59#p912">Chapter 59 p. 912</a>; Ham's 8e, ch. 53, pp. 584, 588.</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-c422e711b9b76e815a130a7a,mcq-dac49a0a832949e5496bfde8,mcq-d1250479506c48ee2bf3b920,mcq-fb38ffdddc5df94e127de7f1,mcq-b722617aa8858adb7209c45d">Asked 5x · 2026, 2024, 2022, 2021</a></p>
 
 ## Rehabilitation, gait, and continuing care

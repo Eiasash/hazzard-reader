@@ -533,7 +533,7 @@ In sarcopenia, training at **60% to 80% of one-repetition maximum (1RM)**, 2 to 
 
 | Measure | Value | Page / Asked |
 |---|---|---|
-| **Functional Independence Measure (FIM) structure & item reading** | 18 items (13 motor, 5 cognitive). Scored 1–7. Total 18–126. Motor subscale has 13 items. Level 5 = supervision/setup, 6 = modified independence. Motor 6 with problem solving 2 or memory 3 needs supervision. Walk/stairs 1 despite intact transfers/cognition points to non-weight-bearing. | [<a href="?chapter=50#p743">p. 743</a>]; <a href="?chapter=laws&amp;lawCard=ima-2026-15#law-card-ima-2026-15">IMA FIM</a>. · 2026. 2021 |
+| **Functional Independence Measure (FIM) structure & item reading** | 18 items (13 motor, 5 cognitive). Scored 1–7. Total 18–126. Level 5 = supervision/setup, 6 = modified independence. Motor 6 with problem solving 2 or memory 3 needs supervision. Walk/stairs 1 despite intact transfers/cognition points to non-weight-bearing. | <a href="?chapter=laws&amp;lawCard=ima-2026-15#law-card-ima-2026-15">IMA FIM</a>. · 2026. 2021 |
 | **Timed rise to standing** | 5 rises from sitting to standing; screens leg strength for ambulation and stairs | [p. 820](?chapter=55#p820) · 2026 |
 | **Posterolateral hip precautions** | May need to avoid hip flexion >90°, leg crossing, and inward/outward rotation for initial months; raised toilet seat | [p. 832](?chapter=55#p832) · 2024 |
 | **Hip surgery mobilization** | Surgery day or by postoperative day 1; weight bearing as tolerated when stable | [p. 832](?chapter=55#p832), [Ch. 53, p. 797](?chapter=53#p797) · 2023 |

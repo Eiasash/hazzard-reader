@@ -675,7 +675,7 @@ If positive clue: order thoracic/lumbar spine X-ray or DXA vertebral fracture as
 
 | Topic | Hazzard | Ham's |
 | --- | --- | --- |
-| **Risedronate renal cutoff** | Single cut-off: bisphosphonates contraindicated below eGFR 35 mL/min [p. 774]. | Specifically distinguishes **CrCl <30 mL/min** for **risedronate**. **CrCl <35 mL/min** applies to alendronate, ibandronate, and zoledronic acid |
+| **Risedronate renal cutoff** | Gives a renal limit for alendronate only: contraindicated below eGFR 35 mL/min [p. 774]. | Specifically distinguishes **CrCl <30 mL/min** for **risedronate**. **CrCl <35 mL/min** applies to alendronate, ibandronate, and zoledronic acid |
 | **Anabolic lifetime duration** | Lists 2-year limits separately for teriparatide and abaloparatide | Specifies a **2-year combined lifetime cap** inclusive of both teriparatide and abaloparatide; notes post-marketing surveillance found **no** increased human osteosarcoma and the boxed warning was removed (still use caution after external beam radiation) |
 
 - **Bisphosphonate trial evidence and administration:**
