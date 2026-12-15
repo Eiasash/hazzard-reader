@@ -283,7 +283,7 @@ DEFUSE 3 6 to 16 h mismatch (thrombectomy) | 41% | p. 969
 DEFUSE 3 6 to 16 h mismatch (medical control) | 15% | p. 969
 ```
 
-> Current practice (not the book): Consider thrombectomy for basilar artery occlusion with moderate to severe deficits and no extensive established infarction — ESO/ESMINT basilar guideline. Late-window assessment of suspected large-vessel occlusion requires prompt brain and vascular imaging with CT plus CTA or MRI plus MRA, with perfusion imaging as an adjunct if immediately available<span class="study-source-link"> — Gonzalez et al., 2026, recommendations 3.2 #8–9</span>.
+> Current practice (not the book): For basilar artery occlusion without extensive established infarction, ESO/ESMINT suggests thrombectomy plus best medical treatment for severe deficits (NIHSS 10 or more) and best medical treatment alone below 10. Late-window assessment of suspected large-vessel occlusion requires prompt brain and vascular imaging with CT plus CTA or MRI plus MRA, with perfusion imaging as an adjunct if immediately available<span class="study-source-link"> — Gonzalez et al., 2026, recommendations 3.2 #8–9</span>.
 
 In large hemispheric or cerebellar infarcts, cerebral edema can threaten life. For nondominant malignant MCA infarction, hemicraniectomy prevents severe dependency or death under age **60 years**. At age 61 or older, surgery increases survival without severe disability, though most survivors need bodily assistance. Decompressive posterior fossa craniectomy treats cerebellar infarcts >2 to 3 cm causing deterioration, brainstem compression, or hydrocephalus.
 
@@ -585,7 +585,7 @@ AD biomarkers include CSF or plasma amyloid-beta 42:40 (Aβ42:40) ratio, phospho
 | 12–14 h | Window during which acute ischemia may not appear on noncontrast computed tomography (CT) | — |
 | 50–325 mg/day | Aspirin dose for noncardioembolic stroke or TIA | — |
 | ≤2 wk | Carotid endarterectomy timing after a small stroke with symptomatic stenosis (defer after extensive stroke; for 50%–69%, withhold if life expectancy <5 y) | — |
-| Delayed post-SAH hydrocephalus | May require a ventriculoperitoneal shunt [<a href="?chapter=62#p978">p. 978</a>]. Acute hydrocephalus requires ventricular drainage. | <a class="exam-chip" href="?chapter=bank&amp;q=mcq-4521ba287fc28c4115f1d742">2023</a> |
+| Delayed post-SAH hydrocephalus | May require a ventriculoperitoneal shunt [<a href="?chapter=62#p978">p. 978</a>]. Acute hydrocephalus requires ventricular drainage. | <a class="exam-chip" href="?chapter=bank&amp;q=mcq-452a5972839367e2dbab3541">2023</a> |
 
 <p class="section-sources">Sources: <a href="?chapter=62#p953">Hazzard pp. 953–979</a>; Harrison 22e, p. 3414; Teasell et al., <em>Stroke Rehabilitation Clinician Handbook</em> (2020), Ch. 1, p. 6; Johnston et al., Lancet, 2007</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-08ad58cb588514eb5cb52bcb,mcq-a27bfbe9359d6d1da40dbdc6,mcq-5df16a1d0d61c7ad67f08df6,mcq-2bf17228f99344b4887b156b,mcq-f8e2b002ef51e8ed9620074a,mcq-de35ec8f8613614fad033467,mcq-ce5e6c2fec8b48bc7e0444b6,mcq-e093e5a4b6fbeef11a52e246,mcq-87d97d9a7a60602c31a10797,mcq-04094d640ab7256b38fe0c81,mcq-452a5972839367e2dbab3541,mcq-1c216c76c7ca78a420618afe,mcq-c659381a9b8442881efcb5a1,mcq-76c3fe4d0034388d48825975,mcq-b46cd8ffb128f21dac24b95e,mcq-0ed5d2ae800de06734a63b64,mcq-e6b1e9f6cadbead54a532673,mcq-fd265aa00a76f0d393b73d2a">Asked 18x · 2026, 2025, 2024, 2023, 2022, 2021</a></p>
