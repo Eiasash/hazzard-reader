@@ -526672,20 +526672,20 @@
     "id": "mcq-20aa9e61c557a58476dd4f69",
     "sourceIndex": 7512,
     "kind": "practice",
-    "q": "An 82-year-old uses a rocking knife independently after hand surgery but needs help opening milk cartons. He then eats and drinks safely unaided. Which change achieves modified independence for eating on the Functional Independence Measure?",
+    "q": "An 82-year-old with hand arthritis repeatedly spills soup as her fingers stiffen around the narrow utensil. She has steady wrists and lifts her cup easily. The bowl stays in place. Which adaptation best preserves self-feeding?",
     "o": [
-      "Have staff pour milk into an open glass",
-      "Open cartons himself and retain the knife",
-      "Use a regular knife after staff open cartons",
-      "Open cartons after a reminder from staff"
+      "A cup with two large handles",
+      "A spoon with a broad grip",
+      "A nonslip mat under the bowl",
+      "A modified high-sided dish"
     ],
     "c": 1,
     "accepted": [
       1
     ],
     "t": "Hazzard",
-    "explanation": "**Opening every container without help removes the setup requirement. Retaining the adaptive knife then places him at level 6.**\n\n**A. Have staff pour milk into an open glass.** Another person pouring liquids is still setup assistance even when he handles the rest.\n**B. Open cartons himself and retain the knife.** He would manage the meal without another person but still require adaptive equipment.\n**C. Use a regular knife after staff open cartons.** Removing the device does not eliminate the need for setup, which still scores 5.\n**D. Open cartons after a reminder from staff.** Verbal cueing keeps the score at 5 despite independent physical performance.\n\nTrap: Using a regular knife addresses the equipment issue, but the continued need for someone to open containers still determines the level.\n\nReference · Hazzard 8e, Ch. 55, p. 820 and Cournan, Rehabilitation Nursing 2011, p. 113 and Functional Independence Measure training manual 2012, Eating, PDF p. 49.",
-    "ref": "Hazzard 8e, Ch. 55, p. 820 and Cournan, Rehabilitation Nursing 2011, p. 113 and Functional Independence Measure training manual 2012, Eating, PDF p. 49",
+    "explanation": "**An enlarged utensil handle reduces the need to close painful fingers tightly. The wrist and dish are already stable.**\n\n**A. A cup with two large handles.** Extra handles help with lifting a drink, a task she already manages independently.\n**B. A spoon with a broad grip.** A wider handle reduces the finger flexion needed to keep hold of the utensil.\n**C. A nonslip mat under the bowl.** The mat prevents crockery from sliding, whereas the difficulty arises from maintaining her grasp.\n**D. A modified high-sided dish.** Changing the dish can assist feeding but leaves the painful utensil grip unchanged.\n\nTrap: A nonslip mat may help when soup spills, but it stabilizes the bowl while her difficulty is holding the spoon.\n\nReference · Hazzard 8e, Ch. 55, p. 829 and Royal Berkshire NHS, Household gadgets and adaptations, September 2024, p. 2.",
+    "ref": "Hazzard 8e, Ch. 55, p. 829 and Royal Berkshire NHS, Household gadgets and adaptations, September 2024, p. 2",
     "images": [],
     "topic": 36,
     "law": false,
@@ -526693,8 +526693,8 @@
     "chapterTitle": "Rehabilitation",
     "sourceType": "Hazzard practice",
     "sourceChecked": {
-      "source": "Hazzard 8e and Cournan",
-      "locator": "Ch. 55, p. 820 and Cournan, Rehabilitation Nursing 2011, p. 113 and Functional Independence Measure training manual 2012, Eating, PDF p. 49",
+      "source": "Hazzard 8e and Royal Berkshire NHS",
+      "locator": "Ch. 55, p. 829 and Royal Berkshire NHS, Household gadgets and adaptations, September 2024, p. 2",
       "outcome": "VERIFIED"
     },
     "optionRationales": [
@@ -526702,34 +526702,34 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Have staff pour milk into an open glass.** Another person pouring liquids is still setup assistance even when he handles the rest."
+          "body": ". A cup with two large handles.** Extra handles help with lifting a drink, a task she already manages independently."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Open cartons himself and retain the knife.** He would manage the meal without another person but still require adaptive equipment."
+          "body": ". A spoon with a broad grip.** A wider handle reduces the finger flexion needed to keep hold of the utensil."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Use a regular knife after staff open cartons.** Removing the device does not eliminate the need for setup, which still scores 5."
+          "body": ". A nonslip mat under the bowl.** The mat prevents crockery from sliding, whereas the difficulty arises from maintaining her grasp."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Open cartons after a reminder from staff.** Verbal cueing keeps the score at 5 despite independent physical performance."
+          "body": ". A modified high-sided dish.** Changing the dish can assist feeding but leaves the painful utensil grip unchanged."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Opening every container without help removes the setup requirement. Retaining the adaptive knife then places him at level 6.**\n"
+        "text": "**An enlarged utensil handle reduces the need to close painful fingers tightly. The wrist and dish are already stable.**\n"
       },
       {
         "options": [
@@ -526752,7 +526752,7 @@
         ]
       },
       {
-        "text": "\nTrap: Using a regular knife addresses the equipment issue, but the continued need for someone to open containers still determines the level.\n\nReference · Hazzard 8e, Ch. 55, p. 820 and Cournan, Rehabilitation Nursing 2011, p. 113 and Functional Independence Measure training manual 2012, Eating, PDF p. 49."
+        "text": "\nTrap: A nonslip mat may help when soup spills, but it stabilizes the bowl while her difficulty is holding the spoon.\n\nReference · Hazzard 8e, Ch. 55, p. 829 and Royal Berkshire NHS, Household gadgets and adaptations, September 2024, p. 2."
       }
     ]
   },
@@ -527376,20 +527376,20 @@
     "id": "mcq-fc511bfe562f1d8c86b43e3a",
     "sourceIndex": 7520,
     "kind": "practice",
-    "q": "A 79-year-old dressed unaided once in therapy last week. For 48 hours she has put on her clothes but needed someone to manage buttons and laces. Her daughter expects improvement at home. Which Barthel assessment best guides discharge planning?",
+    "q": "A 79-year-old recovering from stroke has adequate hand strength, attends to both sides and can fasten buttons when prompted. While dressing alone she loses track of what comes next and repeatedly starts over. Which intervention best addresses the barrier?",
     "o": [
-      "Rate anticipated performance at home",
-      "Record partial help with dressing",
-      "Classify dressing as fully dependent",
-      "Record independence based on therapy"
+      "Teach dressing with the stronger hand",
+      "Teach a predictable dressing sequence",
+      "Cue scanning toward the affected side",
+      "Provide a button hook and zipper pull"
     ],
     "c": 1,
     "accepted": [
       1
     ],
     "t": "Hazzard",
-    "explanation": "**Use actual performance over the past 24 to 48 hours. Someone who does at least half the task but needs help with fasteners is partly dependent for dressing.**\n\n**A. Rate anticipated performance at home.** The rating describes observed function and cannot assume improvement after discharge.\n**B. Record partial help with dressing.** She manages most of the task but needs help with fasteners, meeting the intermediate dressing criterion of 5 points.\n**C. Classify dressing as fully dependent.** Full dependence overlooks her ability to carry out more than half the dressing task herself.\n**D. Record independence based on therapy.** The earlier demonstration established capacity, but routine recent performance still involves another person.\n\nTrap: Recording independence based on therapy alone overlooks the continuing assistance needed during everyday dressing.\n\nReference · Hazzard 8e, Ch. 55, p. 820 and Catalan and Ignacio, Acta Med Philipp 2024, Appendix A, Barthel Index, Dressing and guidelines 1 to 7, PDF p. 10.",
-    "ref": "Hazzard 8e, Ch. 55, p. 820 and Catalan and Ignacio, Acta Med Philipp 2024, Appendix A, Barthel Index, Dressing and guidelines 1 to 7, PDF p. 10",
+    "explanation": "**A consistent dressing routine can compensate for difficulty planning or sustaining attention during a multistep activity. She can already perform the individual movements.**\n\n**A. Teach dressing with the stronger hand.** One-handed methods compensate for loss of limb function rather than difficulty organizing a task.\n**B. Teach a predictable dressing sequence.** Rehearsing the same order targets the breakdown between steps despite preserved physical skills.\n**C. Cue scanning toward the affected side.** Scanning addresses neglect, but she attends to both sides and loses track of the order of actions.\n**D. Provide a button hook and zipper pull.** Fastening aids help with manipulation, whereas she can manage the fasteners when prompted.\n\nTrap: A button hook looks useful because she needs prompting, but the cue tells her when to fasten the buttons rather than how to grasp them.\n\nReference · Hazzard 8e, Ch. 55, pp. 823, 829 and NICE NG236, Stroke rehabilitation in adults, recommendation 1.16.1, and Royal Berkshire NHS, Household gadgets and adaptations, September 2024, p. 2.",
+    "ref": "Hazzard 8e, Ch. 55, pp. 823, 829 and NICE NG236, Stroke rehabilitation in adults, recommendation 1.16.1, and Royal Berkshire NHS, Household gadgets and adaptations, September 2024, p. 2",
     "images": [],
     "topic": 36,
     "law": false,
@@ -527397,8 +527397,8 @@
     "chapterTitle": "Rehabilitation",
     "sourceType": "Hazzard practice",
     "sourceChecked": {
-      "source": "Hazzard 8e and Catalan and Ignacio",
-      "locator": "Ch. 55, p. 820 and Catalan and Ignacio, Acta Med Philipp 2024, Appendix A, Barthel Index, Dressing and guidelines 1 to 7, PDF p. 10",
+      "source": "Hazzard 8e and NICE NG236",
+      "locator": "Ch. 55, pp. 823, 829 and NICE NG236, Stroke rehabilitation in adults, recommendation 1.16.1, and Royal Berkshire NHS, Household gadgets and adaptations, September 2024, p. 2",
       "outcome": "VERIFIED"
     },
     "optionRationales": [
@@ -527406,34 +527406,34 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Rate anticipated performance at home.** The rating describes observed function and cannot assume improvement after discharge."
+          "body": ". Teach dressing with the stronger hand.** One-handed methods compensate for loss of limb function rather than difficulty organizing a task."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Record partial help with dressing.** She manages most of the task but needs help with fasteners, meeting the intermediate dressing criterion of 5 points."
+          "body": ". Teach a predictable dressing sequence.** Rehearsing the same order targets the breakdown between steps despite preserved physical skills."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Classify dressing as fully dependent.** Full dependence overlooks her ability to carry out more than half the dressing task herself."
+          "body": ". Cue scanning toward the affected side.** Scanning addresses neglect, but she attends to both sides and loses track of the order of actions."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Record independence based on therapy.** The earlier demonstration established capacity, but routine recent performance still involves another person."
+          "body": ". Provide a button hook and zipper pull.** Fastening aids help with manipulation, whereas she can manage the fasteners when prompted."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Use actual performance over the past 24 to 48 hours. Someone who does at least half the task but needs help with fasteners is partly dependent for dressing.**\n"
+        "text": "**A consistent dressing routine can compensate for difficulty planning or sustaining attention during a multistep activity. She can already perform the individual movements.**\n"
       },
       {
         "options": [
@@ -527456,7 +527456,7 @@
         ]
       },
       {
-        "text": "\nTrap: Recording independence based on therapy alone overlooks the continuing assistance needed during everyday dressing.\n\nReference · Hazzard 8e, Ch. 55, p. 820 and Catalan and Ignacio, Acta Med Philipp 2024, Appendix A, Barthel Index, Dressing and guidelines 1 to 7, PDF p. 10."
+        "text": "\nTrap: A button hook looks useful because she needs prompting, but the cue tells her when to fasten the buttons rather than how to grasp them.\n\nReference · Hazzard 8e, Ch. 55, pp. 823, 829 and NICE NG236, Stroke rehabilitation in adults, recommendation 1.16.1, and Royal Berkshire NHS, Household gadgets and adaptations, September 2024, p. 2."
       }
     ]
   },
@@ -527728,20 +527728,20 @@
     "id": "mcq-760761e4d09a369e81af56d9",
     "sourceIndex": 7524,
     "kind": "practice",
-    "q": "An 82-year-old walks independently in clinic but has rarely left home lately. Her daughter accompanied her to shops until six weeks ago. The family wants to know how reduced transport and personal help affect her everyday mobility. What should the team assess?",
+    "q": "A 78-year-old with stable chronic obstructive pulmonary disease has room-air saturation of 95% seated and 83% walking. Oxygen relieves breathlessness during supervised walks, but carrying a heavy cylinder prevents her from shopping. Which plan best supports community mobility?",
     "o": [
-      "Longest unaided distance in the corridor",
-      "Recent destinations, frequency and help",
-      "Farthest journey during the prior two months",
-      "Number of outings without details of help"
+      "Defer oxygen until resting levels fall",
+      "Try a more portable delivery system",
+      "Prescribe continuous oxygen at home",
+      "Retain the current cylinder outdoors"
     ],
     "c": 1,
     "accepted": [
       1
     ],
     "t": "Hazzard",
-    "explanation": "**Assess actual travel over the preceding four weeks, including frequency and assistance at each distance. Earlier outings may misrepresent current mobility.**\n\n**A. Longest unaided distance in the corridor.** A performance test cannot capture real-world restrictions caused by loss of help or transport.\n**B. Recent destinations, frequency and help.** Life-space assessment combines the distances reached, frequency of travel and reliance on equipment or personal assistance.\n**C. Farthest journey during the prior two months.** The longer interval includes assisted trips that ended before the usual four-week assessment window.\n**D. Number of outings without details of help.** Frequency matters but omitting support and distance misses important aspects of mobility outside the clinic.\n\nTrap: The farthest journey in two months may reflect an opportunity that disappeared before the current four-week window.\n\nReference · Hazzard 8e, Ch. 55, pp. 820, 821 and Sahoo et al. 2024, PMC11157764, The Life-space assessment.",
-    "ref": "Hazzard 8e, Ch. 55, pp. 820, 821 and Sahoo et al. 2024, PMC11157764, The Life-space assessment",
+    "explanation": "**A walking saturation at or below 88% supports considering ambulatory oxygen even with normal resting saturation. Choose equipment with the patient that meets her oxygen needs and is practical outdoors.**\n\n**A. Defer oxygen until resting levels fall.** The resting value of 95% does not exclude a separate indication based on severe exertional hypoxemia.\n**B. Try a more portable delivery system.** Her 83% nadir meets the exertional threshold and the observed benefit supports testing a more manageable device.\n**C. Prescribe continuous oxygen at home.** A walking nadir of 83% does not establish the chronic resting hypoxemia required for long-term oxygen therapy.\n**D. Retain the current cylinder outdoors.** The current equipment delivers oxygen but its weight prevents the activity that treatment is meant to support.\n\nTrap: Continuous oxygen at home would apply an exertional finding to the wrong setting and leave the practical outdoor barrier unresolved.\n\nReference · Hazzard 8e, Ch. 55, pp. 820, 829 and American Thoracic Society, Home Oxygen Therapy for Adults with Chronic Lung Disease 2020, PMC7667898, question 3.",
+    "ref": "Hazzard 8e, Ch. 55, pp. 820, 829 and American Thoracic Society, Home Oxygen Therapy for Adults with Chronic Lung Disease 2020, PMC7667898, question 3",
     "images": [],
     "topic": 36,
     "law": false,
@@ -527749,8 +527749,8 @@
     "chapterTitle": "Rehabilitation",
     "sourceType": "Hazzard practice",
     "sourceChecked": {
-      "source": "Hazzard 8e and Sahoo et al. 2024",
-      "locator": "Ch. 55, pp. 820, 821 and Sahoo et al. 2024, PMC11157764, The Life-space assessment",
+      "source": "Hazzard 8e and American Thoracic Society",
+      "locator": "Ch. 55, pp. 820, 829 and American Thoracic Society, Home Oxygen Therapy for Adults with Chronic Lung Disease 2020, PMC7667898, question 3",
       "outcome": "VERIFIED"
     },
     "optionRationales": [
@@ -527758,34 +527758,34 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Longest unaided distance in the corridor.** A performance test cannot capture real-world restrictions caused by loss of help or transport."
+          "body": ". Defer oxygen until resting levels fall.** The resting value of 95% does not exclude a separate indication based on severe exertional hypoxemia."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Recent destinations, frequency and help.** Life-space assessment combines the distances reached, frequency of travel and reliance on equipment or personal assistance."
+          "body": ". Try a more portable delivery system.** Her 83% nadir meets the exertional threshold and the observed benefit supports testing a more manageable device."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Farthest journey during the prior two months.** The longer interval includes assisted trips that ended before the usual four-week assessment window."
+          "body": ". Prescribe continuous oxygen at home.** A walking nadir of 83% does not establish the chronic resting hypoxemia required for long-term oxygen therapy."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Number of outings without details of help.** Frequency matters but omitting support and distance misses important aspects of mobility outside the clinic."
+          "body": ". Retain the current cylinder outdoors.** The current equipment delivers oxygen but its weight prevents the activity that treatment is meant to support."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Assess actual travel over the preceding four weeks, including frequency and assistance at each distance. Earlier outings may misrepresent current mobility.**\n"
+        "text": "**A walking saturation at or below 88% supports considering ambulatory oxygen even with normal resting saturation. Choose equipment with the patient that meets her oxygen needs and is practical outdoors.**\n"
       },
       {
         "options": [
@@ -527808,7 +527808,7 @@
         ]
       },
       {
-        "text": "\nTrap: The farthest journey in two months may reflect an opportunity that disappeared before the current four-week window.\n\nReference · Hazzard 8e, Ch. 55, pp. 820, 821 and Sahoo et al. 2024, PMC11157764, The Life-space assessment."
+        "text": "\nTrap: Continuous oxygen at home would apply an exertional finding to the wrong setting and leave the practical outdoor barrier unresolved.\n\nReference · Hazzard 8e, Ch. 55, pp. 820, 829 and American Thoracic Society, Home Oxygen Therapy for Adults with Chronic Lung Disease 2020, PMC7667898, question 3."
       }
     ]
   },
@@ -527904,20 +527904,20 @@
     "id": "mcq-5da0235cba48886d7405cb6c",
     "sourceIndex": 7526,
     "kind": "practice",
-    "q": "After rehabilitation an 81-year-old improves usual walking speed from 0.63 to 0.70 m/s and six-minute walking distance from 240 to 292 m under identical conditions. How should the team describe her gains using commonly applied meaningful-change benchmarks?",
+    "q": "An 81-year-old with stable chronic obstructive pulmonary disease walks comfortably after treadmill training but remains breathless washing her hair and putting dishes away. Her shoulders move fully without pain, yet repeated overhead tasks exhaust her. Which training target best addresses this limitation?",
     "o": [
-      "Distance alone improves substantially",
-      "Both measures show substantial gains",
-      "Both measures improve modestly",
-      "Distance improves with trivial speed gain"
+      "Strengthen arms with elastic bands",
+      "Increase the duration of treadmill walks",
+      "Add prolonged shoulder stretching",
+      "Progress resisted knee extension"
     ],
     "c": 0,
     "accepted": [
       0
     ],
     "t": "Hazzard",
-    "explanation": "**The 52 m distance gain reaches the approximate 50 m benchmark for substantial change. Speed improves by 0.07 m/s, exceeding the smaller benchmark but falling short of 0.10 m/s.**\n\n**A. Distance alone improves substantially.** The 52 m gain crosses 50 m and the 0.07 m/s increase falls between 0.05 and 0.10 m/s.\n**B. Both measures show substantial gains.** A gain of 0.05 m/s is a small meaningful change in speed, while the substantial benchmark is about 0.10 m/s.\n**C. Both measures improve modestly.** The distance gain exceeds the substantial 50 m benchmark as well as the smaller 20 m benchmark.\n**D. Distance improves with trivial speed gain.** Her speed gain exceeds the small meaningful threshold of about 0.05 m/s, making dismissal inappropriate.\n\nTrap: Calling the speed gain trivial overlooks the lower 0.05 m/s benchmark for a small meaningful change.\n\nReference · Hazzard 8e, Ch. 55, p. 820 and Perera et al., J Am Geriatr Soc 2006, PMID 16696738, Conclusion.",
-    "ref": "Hazzard 8e, Ch. 55, p. 820 and Perera et al., J Am Geriatr Soc 2006, PMID 16696738, Conclusion",
+    "explanation": "**Training the upper limbs against resistance can improve performance of activities such as grooming. Walking endurance and the ability to sustain arm work respond to different training tasks.**\n\n**A. Strengthen arms with elastic bands.** This trains the muscles used during unsupported reaching and can improve performance of daily activities.\n**B. Increase the duration of treadmill walks.** Further walking practice targets endurance she has regained without specifically strengthening her arms.\n**C. Add prolonged shoulder stretching.** Stretching targets restricted range, whereas she already reaches overhead fully and without pain.\n**D. Progress resisted knee extension.** Leg strengthening can help standing and mobility but does not directly train the muscles limiting grooming.\n\nTrap: Longer treadmill walks can improve general endurance while leaving the difficulty with repeated overhead work largely unchanged.\n\nReference · Hazzard 8e, Ch. 55, pp. 820, 825, 829 and Karagiannis et al., Upper limb exercise training and activities of daily living in patients with COPD, 2021, PMC7909992, Discussion.",
+    "ref": "Hazzard 8e, Ch. 55, pp. 820, 825, 829 and Karagiannis et al., Upper limb exercise training and activities of daily living in patients with COPD, 2021, PMC7909992, Discussion",
     "images": [],
     "topic": 36,
     "law": false,
@@ -527925,8 +527925,8 @@
     "chapterTitle": "Rehabilitation",
     "sourceType": "Hazzard practice",
     "sourceChecked": {
-      "source": "Hazzard 8e and Perera et al.",
-      "locator": "Ch. 55, p. 820 and Perera et al., J Am Geriatr Soc 2006, PMID 16696738, Conclusion",
+      "source": "Hazzard 8e and Karagiannis et al.",
+      "locator": "Ch. 55, pp. 820, 825, 829 and Karagiannis et al., Upper limb exercise training and activities of daily living in patients with COPD, 2021, PMC7909992, Discussion",
       "outcome": "VERIFIED"
     },
     "optionRationales": [
@@ -527934,34 +527934,34 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Distance alone improves substantially.** The 52 m gain crosses 50 m and the 0.07 m/s increase falls between 0.05 and 0.10 m/s."
+          "body": ". Strengthen arms with elastic bands.** This trains the muscles used during unsupported reaching and can improve performance of daily activities."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Both measures show substantial gains.** A gain of 0.05 m/s is a small meaningful change in speed, while the substantial benchmark is about 0.10 m/s."
+          "body": ". Increase the duration of treadmill walks.** Further walking practice targets endurance she has regained without specifically strengthening her arms."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Both measures improve modestly.** The distance gain exceeds the substantial 50 m benchmark as well as the smaller 20 m benchmark."
+          "body": ". Add prolonged shoulder stretching.** Stretching targets restricted range, whereas she already reaches overhead fully and without pain."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Distance improves with trivial speed gain.** Her speed gain exceeds the small meaningful threshold of about 0.05 m/s, making dismissal inappropriate."
+          "body": ". Progress resisted knee extension.** Leg strengthening can help standing and mobility but does not directly train the muscles limiting grooming."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**The 52 m distance gain reaches the approximate 50 m benchmark for substantial change. Speed improves by 0.07 m/s, exceeding the smaller benchmark but falling short of 0.10 m/s.**\n"
+        "text": "**Training the upper limbs against resistance can improve performance of activities such as grooming. Walking endurance and the ability to sustain arm work respond to different training tasks.**\n"
       },
       {
         "options": [
@@ -527984,7 +527984,7 @@
         ]
       },
       {
-        "text": "\nTrap: Calling the speed gain trivial overlooks the lower 0.05 m/s benchmark for a small meaningful change.\n\nReference · Hazzard 8e, Ch. 55, p. 820 and Perera et al., J Am Geriatr Soc 2006, PMID 16696738, Conclusion."
+        "text": "\nTrap: Longer treadmill walks can improve general endurance while leaving the difficulty with repeated overhead work largely unchanged.\n\nReference · Hazzard 8e, Ch. 55, pp. 820, 825, 829 and Karagiannis et al., Upper limb exercise training and activities of daily living in patients with COPD, 2021, PMC7909992, Discussion."
       }
     ]
   },
@@ -528960,20 +528960,20 @@
     "id": "mcq-96c6542f0ceaff50b3d58829",
     "sourceIndex": 7538,
     "kind": "practice",
-    "q": "A 74-year-old woman with residual leg weakness five months after stroke can visit a therapist before continuing at home. Her daughter asks about using mirror therapy to supplement walking practice. What should the clinician recommend?",
+    "q": "A 74-year-old three months after stroke can reach toward a cup but cannot actively extend her wrist or fingers. She follows instructions well. Her family proposes restraining the stronger hand during practice. Which approach best fits her current ability?",
     "o": [
-      "Replace walking practice with mirrors",
-      "Restrict mirror therapy to arm deficits",
-      "Delay treatment until the seventh month",
-      "Begin mirror practice under supervision"
+      "Substitute robotic arm sessions for practice",
+      "Replace active reaching with mental rehearsal",
+      "Restrain the stronger hand for training",
+      "Add mirrors to supervised task practice"
     ],
     "c": 3,
     "accepted": [
       3
     ],
     "t": "Hazzard",
-    "explanation": "**Mirror therapy can supplement rehabilitation for weakness of either limb. Start within 6 months and supervise initially.**\n\n**A. Replace walking practice with mirrors.** Mirror therapy is suggested as an adjunct to the rehabilitation program rather than a replacement.\n**B. Restrict mirror therapy to arm deficits.** The indication includes weakness of the lower limb as well as weakness of the arm.\n**C. Delay treatment until the seventh month.** The proposed delay would take her outside the recommended first 6 months after stroke.\n**D. Begin mirror practice under supervision.** Her lower limb weakness qualifies and month five remains within the 6-month starting window.\n\nTrap: Restricting mirror therapy to arm deficits overlooks a suitable lower limb indication within the starting window.\n\nReference · Hazzard 8e, Ch. 55, pp. 825, 831 and NICE NG236, recommendations 1.13.29 and 1.13.30.",
-    "ref": "Hazzard 8e, Ch. 55, pp. 825, 831 and NICE NG236, recommendations 1.13.29 and 1.13.30",
+    "explanation": "**She lacks the active wrist and finger extension required for constraint therapy. Supervised mirror practice can supplement task training while hand opening remains limited.**\n\n**A. Substitute robotic arm sessions for practice.** Robot-assisted arm training is discouraged. Repetitive practice of activities she can attempt remains appropriate.\n**B. Replace active reaching with mental rehearsal.** Motor imagery can supplement arm rehabilitation but should not displace movements she can already practice.\n**C. Restrain the stronger hand for training.** Constraint therapy requires active extension of at least 20 degrees at the wrist and 10 degrees at the fingers. Her ability to reach does not establish either movement.\n**D. Add mirrors to supervised task practice.** Mirror therapy can supplement practice for limb weakness when started within six months. Reaching exercises can continue despite limited hand opening.\n\nTrap: Restraining the stronger hand might encourage reaching, but absent active extension prevents the grasp and release practice required for constraint therapy.\n\nReference · Hazzard 8e, Ch. 55, pp. 825, 831 and NICE NG236, recommendations 1.13.18 to 1.13.20 and 1.13.29 to 1.13.30, and Canadian Stroke Best Practice Recommendations 2025, Part Two, PDF pp. 13–14.",
+    "ref": "Hazzard 8e, Ch. 55, pp. 825, 831 and NICE NG236, recommendations 1.13.18 to 1.13.20 and 1.13.29 to 1.13.30, and Canadian Stroke Best Practice Recommendations 2025, Part Two, PDF pp. 13–14",
     "images": [],
     "topic": 36,
     "law": false,
@@ -528982,7 +528982,7 @@
     "sourceType": "Hazzard practice",
     "sourceChecked": {
       "source": "Hazzard 8e and NICE NG236",
-      "locator": "Ch. 55, pp. 825, 831 and NICE NG236, recommendations 1.13.29 and 1.13.30",
+      "locator": "Ch. 55, pp. 825, 831 and NICE NG236, recommendations 1.13.18 to 1.13.20 and 1.13.29 to 1.13.30, and Canadian Stroke Best Practice Recommendations 2025, Part Two, PDF pp. 13–14",
       "outcome": "VERIFIED"
     },
     "optionRationales": [
@@ -528990,34 +528990,34 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Replace walking practice with mirrors.** Mirror therapy is suggested as an adjunct to the rehabilitation program rather than a replacement."
+          "body": ". Substitute robotic arm sessions for practice.** Robot-assisted arm training is discouraged. Repetitive practice of activities she can attempt remains appropriate."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Restrict mirror therapy to arm deficits.** The indication includes weakness of the lower limb as well as weakness of the arm."
+          "body": ". Replace active reaching with mental rehearsal.** Motor imagery can supplement arm rehabilitation but should not displace movements she can already practice."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Delay treatment until the seventh month.** The proposed delay would take her outside the recommended first 6 months after stroke."
+          "body": ". Restrain the stronger hand for training.** Constraint therapy requires active extension of at least 20 degrees at the wrist and 10 degrees at the fingers. Her ability to reach does not establish either movement."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Begin mirror practice under supervision.** Her lower limb weakness qualifies and month five remains within the 6-month starting window."
+          "body": ". Add mirrors to supervised task practice.** Mirror therapy can supplement practice for limb weakness when started within six months. Reaching exercises can continue despite limited hand opening."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Mirror therapy can supplement rehabilitation for weakness of either limb. Start within 6 months and supervise initially.**\n"
+        "text": "**She lacks the active wrist and finger extension required for constraint therapy. Supervised mirror practice can supplement task training while hand opening remains limited.**\n"
       },
       {
         "options": [
@@ -529040,7 +529040,7 @@
         ]
       },
       {
-        "text": "\nTrap: Restricting mirror therapy to arm deficits overlooks a suitable lower limb indication within the starting window.\n\nReference · Hazzard 8e, Ch. 55, pp. 825, 831 and NICE NG236, recommendations 1.13.29 and 1.13.30."
+        "text": "\nTrap: Restraining the stronger hand might encourage reaching, but absent active extension prevents the grasp and release practice required for constraint therapy.\n\nReference · Hazzard 8e, Ch. 55, pp. 825, 831 and NICE NG236, recommendations 1.13.18 to 1.13.20 and 1.13.29 to 1.13.30, and Canadian Stroke Best Practice Recommendations 2025, Part Two, PDF pp. 13–14."
       }
     ]
   },
@@ -529136,19 +529136,19 @@
     "id": "mcq-c677eb8db8473304e099a4d8",
     "sourceIndex": 7540,
     "kind": "practice",
-    "q": "An 82-year-old stroke survivor has a flaccid arm. At 85 degrees of passive shoulder abduction the scapula rotates upward but the humerus remains internally rotated. He is comfortable. What adjustment is needed before proceeding to 105 degrees?",
+    "q": "An 82-year-old wore a sling during the flaccid stage after stroke. He has regained voluntary elbow movement and is beginning to reach, but the sling remains on during walking. Staff can support the limb during transfers. Which change best protects recovery?",
     "o": [
-      "Increase scapular rotation alone",
-      "Continue if movement is painless",
-      "Externally rotate the upper limb",
-      "Return the upper arm to neutral"
+      "Keep the sling until strength is normal",
+      "Use overhead pulleys to restore motion",
+      "Withdraw the sling and assist transfers",
+      "Guide transfers by pulling on his wrist"
     ],
     "c": 2,
     "accepted": [
       2
     ],
     "t": "Hazzard",
-    "explanation": "**Passive abduction beyond 90 degrees requires both upward scapular rotation and external humeral rotation. The second condition is missing.**\n\n**A. Increase scapular rotation alone.** More upward rotation cannot substitute for the separate humeral requirement above 90 degrees.\n**B. Continue if movement is painless.** A pain-free arc does not remove the positioning requirement once abduction exceeds 90 degrees.\n**C. Externally rotate the upper limb.** The shoulder blade is already rotating upward, so external humeral rotation supplies the remaining protection.\n**D. Return the upper arm to neutral.** Neutral alignment is useful for supported rest, but higher passive abduction requires lateral rotation.\n\nTrap: Returning the upper arm to neutral borrows the resting position and misses the requirement for movement beyond 90 degrees.\n\nReference · Hazzard 8e, Ch. 55, p. 831 and Canadian Stroke Best Practice Recommendations 2025, Part Two, section 2.1, PDF p. 24.",
+    "explanation": "**Routine sling use after flaccidity resolves can restrict arm swing and promote contracture. Support the affected limb during transfers while allowing active use.**\n\n**A. Keep the sling until strength is normal.** Sling use is reserved for flaccidity when other support is unavailable. Full strength is not the criterion for discontinuation.\n**B. Use overhead pulleys to restore motion.** Overhead pulleys are discouraged for the affected shoulder. Appropriate positioning and supported movement help prevent complications.\n**C. Withdraw the sling and assist transfers.** He has regained movement and other support is available. Continued sling use can interfere with arm swing and functional recovery.\n**D. Guide transfers by pulling on his wrist.** Traction on the affected arm risks shoulder injury. Support the arm during transfers without using it to pull him upright.\n\nTrap: Keeping the sling until strength normalizes overlooks the risk of limiting active arm use and contributing to contracture after the flaccid phase.\n\nReference · Hazzard 8e, Ch. 55, p. 831 and Canadian Stroke Best Practice Recommendations 2025, Part Two, section 2.1, PDF p. 24.",
     "ref": "Hazzard 8e, Ch. 55, p. 831 and Canadian Stroke Best Practice Recommendations 2025, Part Two, section 2.1, PDF p. 24",
     "images": [],
     "topic": 36,
@@ -529166,34 +529166,34 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Increase scapular rotation alone.** More upward rotation cannot substitute for the separate humeral requirement above 90 degrees."
+          "body": ". Keep the sling until strength is normal.** Sling use is reserved for flaccidity when other support is unavailable. Full strength is not the criterion for discontinuation."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Continue if movement is painless.** A pain-free arc does not remove the positioning requirement once abduction exceeds 90 degrees."
+          "body": ". Use overhead pulleys to restore motion.** Overhead pulleys are discouraged for the affected shoulder. Appropriate positioning and supported movement help prevent complications."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Externally rotate the upper limb.** The shoulder blade is already rotating upward, so external humeral rotation supplies the remaining protection."
+          "body": ". Withdraw the sling and assist transfers.** He has regained movement and other support is available. Continued sling use can interfere with arm swing and functional recovery."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Return the upper arm to neutral.** Neutral alignment is useful for supported rest, but higher passive abduction requires lateral rotation."
+          "body": ". Guide transfers by pulling on his wrist.** Traction on the affected arm risks shoulder injury. Support the arm during transfers without using it to pull him upright."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Passive abduction beyond 90 degrees requires both upward scapular rotation and external humeral rotation. The second condition is missing.**\n"
+        "text": "**Routine sling use after flaccidity resolves can restrict arm swing and promote contracture. Support the affected limb during transfers while allowing active use.**\n"
       },
       {
         "options": [
@@ -529216,7 +529216,7 @@
         ]
       },
       {
-        "text": "\nTrap: Returning the upper arm to neutral borrows the resting position and misses the requirement for movement beyond 90 degrees.\n\nReference · Hazzard 8e, Ch. 55, p. 831 and Canadian Stroke Best Practice Recommendations 2025, Part Two, section 2.1, PDF p. 24."
+        "text": "\nTrap: Keeping the sling until strength normalizes overlooks the risk of limiting active arm use and contributing to contracture after the flaccid phase.\n\nReference · Hazzard 8e, Ch. 55, p. 831 and Canadian Stroke Best Practice Recommendations 2025, Part Two, section 2.1, PDF p. 24."
       }
     ]
   },
@@ -529576,20 +529576,20 @@
     "id": "mcq-2d619e53c8421324d0d3abdb",
     "sourceIndex": 7545,
     "kind": "practice",
-    "q": "A 72-year-old man after stroke drags his toes and his knee buckles when his heel lands. Which phases should trigger functional stimulation of the anterior tibialis and quadriceps, respectively?",
+    "q": "A 72-year-old walks short distances after stroke with a therapist supporting part of his weight. Leg strength has improved, but repeated pauses limit stepping practice. His next target is reaching the dining room. Which addition best builds walking endurance?",
     "o": [
-      "Push-off then mid-swing",
-      "Swing then heel strike",
-      "Swing then push-off",
-      "Heel strike then swing"
+      "Prioritize robotic gait training instead",
+      "Add treadmill walking with partial unloading",
+      "Await independent walking before progression",
+      "Increase isolated resistance training"
     ],
     "c": 1,
     "accepted": [
       1
     ],
     "t": "Hazzard",
-    "explanation": "**Activating the anterior tibialis during swing helps the toes clear the floor. Quadriceps activation at heel strike addresses knee collapse during loading.**\n\n**A. Push-off then mid-swing.** This schedule places quadriceps activation before loading and misses the critical instant of heel contact.\n**B. Swing then heel strike.** The first activation targets foot drop and the second supports the knee as weight transfers onto the limb.\n**C. Swing then push-off.** Foot clearance is addressed but knee support is required at heel strike rather than toe-off.\n**D. Heel strike then swing.** The muscle order is reversed and misses dorsiflexion when the toes need to clear the floor.\n\nTrap: Push-off then mid-swing places quadriceps activation too early to support the knee when the heel lands.\n\nReference · Hazzard 8e, Ch. 55, pp. 826, 831 and Canadian Stroke Best Practice Recommendations 2025, Part Two, section 4.1, and NICE NG236, recommendation 1.13.25.",
-    "ref": "Hazzard 8e, Ch. 55, pp. 826, 831 and Canadian Stroke Best Practice Recommendations 2025, Part Two, section 4.1, and NICE NG236, recommendation 1.13.25",
+    "explanation": "**Someone who can already walk with help can use a partially supported treadmill to increase stepping practice. Combine it with walking over ground as tolerated.**\n\n**A. Prioritize robotic gait training instead.** Conventional gait training remains appropriate for assisted walkers. Robotic equipment has no recommended advantage over conventional practice here.\n**B. Add treadmill walking with partial unloading.** Partial unloading permits more repeated steps. Assisted walkers can use this approach to build speed and endurance before achieving independence.\n**C. Await independent walking before progression.** Walking with assistance is sufficient for considering treadmill practice. Waiting for independence would delay training toward his goal.\n**D. Increase isolated resistance training.** Resistance work can improve strength, but the transfer to mobility is limited. He needs additional practice of walking itself.\n\nTrap: Waiting for independent walking before progression would delay practice, but a harness allows more repetitions while he still needs support.\n\nReference · Hazzard 8e, Ch. 55, pp. 825, 831 and NICE NG236, recommendations 1.13.20 to 1.13.24, and Canadian Stroke Best Practice Recommendations 2025, Part Two, section 4.1.",
+    "ref": "Hazzard 8e, Ch. 55, pp. 825, 831 and NICE NG236, recommendations 1.13.20 to 1.13.24, and Canadian Stroke Best Practice Recommendations 2025, Part Two, section 4.1",
     "images": [],
     "topic": 36,
     "law": false,
@@ -529597,8 +529597,8 @@
     "chapterTitle": "Rehabilitation",
     "sourceType": "Hazzard practice",
     "sourceChecked": {
-      "source": "Hazzard 8e and Canadian Stroke Best Practice Recommendations 2025",
-      "locator": "Ch. 55, pp. 826, 831 and Canadian Stroke Best Practice Recommendations 2025, Part Two, section 4.1, and NICE NG236, recommendation 1.13.25",
+      "source": "Hazzard 8e and NICE NG236",
+      "locator": "Ch. 55, pp. 825, 831 and NICE NG236, recommendations 1.13.20 to 1.13.24, and Canadian Stroke Best Practice Recommendations 2025, Part Two, section 4.1",
       "outcome": "VERIFIED"
     },
     "optionRationales": [
@@ -529606,34 +529606,34 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Push-off then mid-swing.** This schedule places quadriceps activation before loading and misses the critical instant of heel contact."
+          "body": ". Prioritize robotic gait training instead.** Conventional gait training remains appropriate for assisted walkers. Robotic equipment has no recommended advantage over conventional practice here."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Swing then heel strike.** The first activation targets foot drop and the second supports the knee as weight transfers onto the limb."
+          "body": ". Add treadmill walking with partial unloading.** Partial unloading permits more repeated steps. Assisted walkers can use this approach to build speed and endurance before achieving independence."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Swing then push-off.** Foot clearance is addressed but knee support is required at heel strike rather than toe-off."
+          "body": ". Await independent walking before progression.** Walking with assistance is sufficient for considering treadmill practice. Waiting for independence would delay training toward his goal."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Heel strike then swing.** The muscle order is reversed and misses dorsiflexion when the toes need to clear the floor."
+          "body": ". Increase isolated resistance training.** Resistance work can improve strength, but the transfer to mobility is limited. He needs additional practice of walking itself."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Activating the anterior tibialis during swing helps the toes clear the floor. Quadriceps activation at heel strike addresses knee collapse during loading.**\n"
+        "text": "**Someone who can already walk with help can use a partially supported treadmill to increase stepping practice. Combine it with walking over ground as tolerated.**\n"
       },
       {
         "options": [
@@ -529656,7 +529656,7 @@
         ]
       },
       {
-        "text": "\nTrap: Push-off then mid-swing places quadriceps activation too early to support the knee when the heel lands.\n\nReference · Hazzard 8e, Ch. 55, pp. 826, 831 and Canadian Stroke Best Practice Recommendations 2025, Part Two, section 4.1, and NICE NG236, recommendation 1.13.25."
+        "text": "\nTrap: Waiting for independent walking before progression would delay practice, but a harness allows more repetitions while he still needs support.\n\nReference · Hazzard 8e, Ch. 55, pp. 825, 831 and NICE NG236, recommendations 1.13.20 to 1.13.24, and Canadian Stroke Best Practice Recommendations 2025, Part Two, section 4.1."
       }
     ]
   },
@@ -529752,19 +529752,19 @@
     "id": "mcq-514731a41fb023c273884238",
     "sourceIndex": 7547,
     "kind": "practice",
-    "q": "A 74-year-old stroke survivor is medically stable. After a clinical assessment, his physiotherapist plans low-intensity aerobic exercise at 35% of predicted heart rate reserve. Which screening strategy fits that target?",
+    "q": "A 74-year-old is medically stable after stroke and cleared for seated cycling. His affected foot repeatedly slips from the pedal before he reaches the intended aerobic intensity. Standing exercise is unsafe. Which adjustment would best preserve the cardiovascular training target?",
     "o": [
-      "Consider a monitored submaximal test",
-      "Require a maximal effort before training",
-      "Monitor symptoms and pulse alone during testing",
-      "Use resting observations instead of exertion"
+      "Secure the foot and monitor effort",
+      "Replace cycling with isolated leg lifts",
+      "Postpone aerobic work until gait recovers",
+      "Use shorter bouts on the same cycle"
     ],
     "c": 0,
     "accepted": [
       0
     ],
     "t": "Hazzard",
-    "explanation": "**For planned light training below 40% of predicted heart rate reserve, a monitored submaximal exercise test can be considered. Track symptoms, pulse, pressure and perceived exertion.**\n\n**A. Consider a monitored submaximal test.** His intended intensity of 35% fits the light training criterion below 40% of predicted reserve.\n**B. Require a maximal effort before training.** A submaximal assessment can be considered for this light target below 40% of reserve.\n**C. Monitor symptoms and pulse alone during testing.** Blood pressure and perceived exertion are also part of the screening assessment.\n**D. Use resting observations instead of exertion.** Resting measurements cannot provide the clinical responses and perceived exertion observed during exercise screening.\n\nTrap: Requiring maximal effort before training overlooks the option of submaximal testing when the planned intensity is light.\n\nReference · Hazzard 8e, Ch. 55, pp. 824, 831 and Canadian Stroke Best Practice Recommendations 2025, Part Two, section 4.4, PDF pp. 41–42.",
+    "explanation": "**Hemiparesis can limit cycling mechanically before cardiovascular effort is sufficient. Securing the affected foot can permit continued cycling with monitoring of effort and vital signs.**\n\n**A. Secure the foot and monitor effort.** Stabilizing the foot can preserve the cycling movement. Monitor symptoms, perceived exertion, pulse and blood pressure as training progresses.\n**B. Replace cycling with isolated leg lifts.** Isolated resistance exercises build strength. They do not reproduce sustained aerobic work involving large muscle groups.\n**C. Postpone aerobic work until gait recovers.** Medical stability permits consideration of adapted aerobic training. Independent walking is unnecessary when supported cycling is feasible.\n**D. Use shorter bouts on the same cycle.** Short bouts can help limited endurance, but they leave the slipping foot unsupported. The problem appears before cardiovascular effort limits him.\n\nTrap: Shorter bouts help when endurance limits exercise, but the mechanical barrier to sustained pedaling persists.\n\nReference · Hazzard 8e, Ch. 55, pp. 824, 831 and Canadian Stroke Best Practice Recommendations 2025, Part Two, section 4.4, PDF pp. 41–42.",
     "ref": "Hazzard 8e, Ch. 55, pp. 824, 831 and Canadian Stroke Best Practice Recommendations 2025, Part Two, section 4.4, PDF pp. 41–42",
     "images": [],
     "topic": 36,
@@ -529782,34 +529782,34 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Consider a monitored submaximal test.** His intended intensity of 35% fits the light training criterion below 40% of predicted reserve."
+          "body": ". Secure the foot and monitor effort.** Stabilizing the foot can preserve the cycling movement. Monitor symptoms, perceived exertion, pulse and blood pressure as training progresses."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Require a maximal effort before training.** A submaximal assessment can be considered for this light target below 40% of reserve."
+          "body": ". Replace cycling with isolated leg lifts.** Isolated resistance exercises build strength. They do not reproduce sustained aerobic work involving large muscle groups."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Monitor symptoms and pulse alone during testing.** Blood pressure and perceived exertion are also part of the screening assessment."
+          "body": ". Postpone aerobic work until gait recovers.** Medical stability permits consideration of adapted aerobic training. Independent walking is unnecessary when supported cycling is feasible."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Use resting observations instead of exertion.** Resting measurements cannot provide the clinical responses and perceived exertion observed during exercise screening."
+          "body": ". Use shorter bouts on the same cycle.** Short bouts can help limited endurance, but they leave the slipping foot unsupported. The problem appears before cardiovascular effort limits him."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**For planned light training below 40% of predicted heart rate reserve, a monitored submaximal exercise test can be considered. Track symptoms, pulse, pressure and perceived exertion.**\n"
+        "text": "**Hemiparesis can limit cycling mechanically before cardiovascular effort is sufficient. Securing the affected foot can permit continued cycling with monitoring of effort and vital signs.**\n"
       },
       {
         "options": [
@@ -529832,7 +529832,7 @@
         ]
       },
       {
-        "text": "\nTrap: Requiring maximal effort before training overlooks the option of submaximal testing when the planned intensity is light.\n\nReference · Hazzard 8e, Ch. 55, pp. 824, 831 and Canadian Stroke Best Practice Recommendations 2025, Part Two, section 4.4, PDF pp. 41–42."
+        "text": "\nTrap: Shorter bouts help when endurance limits exercise, but the mechanical barrier to sustained pedaling persists.\n\nReference · Hazzard 8e, Ch. 55, pp. 824, 831 and Canadian Stroke Best Practice Recommendations 2025, Part Two, section 4.4, PDF pp. 41–42."
       }
     ]
   },
@@ -529840,19 +529840,19 @@
     "id": "mcq-cced8de75504ff464b30e5f6",
     "sourceIndex": 7548,
     "kind": "practice",
-    "q": "A 79-year-old woman with unsafe swallowing after stroke has received nasogastric feeding for 24 days. Two dislodgments interrupted nutrition. She wants restorative care and needs at least three more weeks of enteral support. Which statement supports offering gastrostomy now?",
+    "q": "A 79-year-old after stroke can safely swallow small supervised tastes but meets little of her nutritional needs by mouth. Repeated nasogastric tube dislodgment has interrupted feeding. The expected duration of tube support is several months. She wants restorative care. Which plan is appropriate?",
     "o": [
-      "The elapsed duration already qualifies",
-      "The projected total duration qualifies",
-      "The remaining duration alone qualifies",
-      "Unsafe swallowing determines access"
+      "Rely on supervised meals and supplements",
+      "Discuss gastrostomy and continue therapy",
+      "Continue nasal feeding until recovery",
+      "Suspend feeding during swallow therapy"
     ],
     "c": 1,
     "accepted": [
       1
     ],
     "t": "Hazzard",
-    "explanation": "**A projected enteral feeding requirement of 4 weeks or longer supports gastrostomy to reduce interruptions. The anticipated total duration already crosses that threshold.**\n\n**A. The elapsed duration already qualifies.** At 24 days she is still short of four weeks if only elapsed time is counted.\n**B. The projected total duration qualifies.** The 24 days already completed plus the additional three weeks exceed the threshold of 4 weeks.\n**C. The remaining duration alone qualifies.** Three additional weeks alone fall short of four weeks but the earlier treatment is also relevant.\n**D. Unsafe swallowing determines access.** Unsafe swallowing supports enteral nutrition while its expected duration guides the choice of access.\n\nTrap: The estimated remaining period of tube feeding is shorter than four weeks but excluding the time already treated understates the need.\n\nReference · Hazzard 8e, Ch. 55, pp. 823, 831 and Canadian Stroke Best Practice Recommendations 2025, Part Two, section 6.1, PDF p. 59.",
+    "explanation": "**Safe tastes do not establish adequate intake. Prolonged feeding needs and repeated interruptions favor gastrostomy while swallowing therapy continues.**\n\n**A. Rely on supervised meals and supplements.** Even safe oral intake can be inadequate for nutrition and hydration. She still requires enteral support.\n**B. Discuss gastrostomy and continue therapy.** When enteral feeding is expected for four weeks or longer, gastrostomy can reduce interruptions. Continue treatment and reassessment of swallowing.\n**C. Continue nasal feeding until recovery.** Nasogastric feeding can provide support, but repeated dislodgment undermines delivery. The expected duration exceeds the four-week criterion for considering gastrostomy.\n**D. Suspend feeding during swallow therapy.** Therapy can proceed alongside enteral nutrition. Withholding support would leave her nutritional needs unmet.\n\nTrap: Supervised meals may be safe in limited amounts, but safety with small tastes does not establish the capacity to meet daily nutritional needs.\n\nReference · Hazzard 8e, Ch. 55, pp. 823, 831 and Canadian Stroke Best Practice Recommendations 2025, Part Two, section 6.1, PDF p. 59.",
     "ref": "Hazzard 8e, Ch. 55, pp. 823, 831 and Canadian Stroke Best Practice Recommendations 2025, Part Two, section 6.1, PDF p. 59",
     "images": [],
     "topic": 36,
@@ -529870,34 +529870,34 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". The elapsed duration already qualifies.** At 24 days she is still short of four weeks if only elapsed time is counted."
+          "body": ". Rely on supervised meals and supplements.** Even safe oral intake can be inadequate for nutrition and hydration. She still requires enteral support."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". The projected total duration qualifies.** The 24 days already completed plus the additional three weeks exceed the threshold of 4 weeks."
+          "body": ". Discuss gastrostomy and continue therapy.** When enteral feeding is expected for four weeks or longer, gastrostomy can reduce interruptions. Continue treatment and reassessment of swallowing."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". The remaining duration alone qualifies.** Three additional weeks alone fall short of four weeks but the earlier treatment is also relevant."
+          "body": ". Continue nasal feeding until recovery.** Nasogastric feeding can provide support, but repeated dislodgment undermines delivery. The expected duration exceeds the four-week criterion for considering gastrostomy."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Unsafe swallowing determines access.** Unsafe swallowing supports enteral nutrition while its expected duration guides the choice of access."
+          "body": ". Suspend feeding during swallow therapy.** Therapy can proceed alongside enteral nutrition. Withholding support would leave her nutritional needs unmet."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**A projected enteral feeding requirement of 4 weeks or longer supports gastrostomy to reduce interruptions. The anticipated total duration already crosses that threshold.**\n"
+        "text": "**Safe tastes do not establish adequate intake. Prolonged feeding needs and repeated interruptions favor gastrostomy while swallowing therapy continues.**\n"
       },
       {
         "options": [
@@ -529920,7 +529920,7 @@
         ]
       },
       {
-        "text": "\nTrap: The estimated remaining period of tube feeding is shorter than four weeks but excluding the time already treated understates the need.\n\nReference · Hazzard 8e, Ch. 55, pp. 823, 831 and Canadian Stroke Best Practice Recommendations 2025, Part Two, section 6.1, PDF p. 59."
+        "text": "\nTrap: Supervised meals may be safe in limited amounts, but safety with small tastes does not establish the capacity to meet daily nutritional needs.\n\nReference · Hazzard 8e, Ch. 55, pp. 823, 831 and Canadian Stroke Best Practice Recommendations 2025, Part Two, section 6.1, PDF p. 59."
       }
     ]
   },
@@ -530016,20 +530016,20 @@
     "id": "mcq-1fbcb602f560b99a272348c4",
     "sourceIndex": 7550,
     "kind": "practice",
-    "q": "An 81-year-old stroke survivor can eat modified meals safely with a helper guiding her hand. She struggles to brush her teeth. Which plan reduces pneumonia risk while preserving participation?",
+    "q": "An 81-year-old undergoing stroke rehabilitation takes a modified diet. Despite careful positioning and assistance, repeated bedside assessments leave the team uncertain whether she protects her airway when drinking. She wants to progress to thinner liquids. What should guide that decision?",
     "o": [
-      "Guide feeding, assist brushing each evening",
-      "Guide feeding, assist brushing twice daily",
-      "Guide feeding, leave brushing unsupervised",
-      "Take over feeding, assist brushing twice daily"
+      "Select fluids from calorie intake alone",
+      "Arrange videofluoroscopy of swallowing",
+      "Intensify oral hygiene before advancing",
+      "Advance liquids with hand guidance"
     ],
     "c": 1,
     "accepted": [
       1
     ],
     "t": "Hazzard",
-    "explanation": "**Encourage assisted self-feeding when safe and arrange supervised oral hygiene at least twice daily. These measures address complementary aspects of aspiration risk.**\n\n**A. Guide feeding, assist brushing each evening.** Guided feeding is appropriate but once-daily cleaning is below the recommended frequency.\n**B. Guide feeding, assist brushing twice daily.** Guided self-feeding preserves participation. Assisted cleaning twice daily meets the oral care minimum.\n**C. Guide feeding, leave brushing unsupervised.** The frequency fits but her difficulty performing oral care calls for supervision or direct assistance.\n**D. Take over feeding, assist brushing twice daily.** The oral care schedule fits, but taking over each spoonful misses her demonstrated ability to contribute safely.\n\nTrap: Leaving brushing unsupervised preserves participation but overlooks her demonstrated difficulty with oral care.\n\nReference · Hazzard 8e, Ch. 55, pp. 823, 831 and Canadian Stroke Best Practice Recommendations 2025, Part Two, section 6, PDF pp. 59–60, and NICE NG236, recommendations 1.10.2 to 1.11.8.",
-    "ref": "Hazzard 8e, Ch. 55, pp. 823, 831 and Canadian Stroke Best Practice Recommendations 2025, Part Two, section 6, PDF pp. 59–60, and NICE NG236, recommendations 1.10.2 to 1.11.8",
+    "explanation": "**Uncertain airway protection despite bedside evaluation warrants instrumental swallowing assessment. The findings can guide safe changes in fluid consistency.**\n\n**A. Select fluids from calorie intake alone.** Meeting nutrition goals and ensuring swallowing safety are separate requirements. Intake records cannot establish airway protection.\n**B. Arrange videofluoroscopy of swallowing.** Direct assessment of swallowing can clarify airway protection and guide the choice of fluid consistency before advancing intake.\n**C. Intensify oral hygiene before advancing.** Oral care helps reduce pneumonia risk, but it cannot determine whether thinner liquids can be swallowed safely.\n**D. Advance liquids with hand guidance.** Guided feeding can encourage participation but does not resolve uncertainty about airway protection during swallowing.\n\nTrap: Hand guidance helps with feeding, but assistance with the cup cannot establish whether the airway is protected during swallowing.\n\nReference · Hazzard 8e, Ch. 55, pp. 823, 831 and Canadian Stroke Best Practice Recommendations 2025, Part Two, sections 6.1 to 6.3, PDF pp. 59–60, and NICE NG236, recommendations 1.11.4 to 1.11.8.",
+    "ref": "Hazzard 8e, Ch. 55, pp. 823, 831 and Canadian Stroke Best Practice Recommendations 2025, Part Two, sections 6.1 to 6.3, PDF pp. 59–60, and NICE NG236, recommendations 1.11.4 to 1.11.8",
     "images": [],
     "topic": 36,
     "law": false,
@@ -530038,7 +530038,7 @@
     "sourceType": "Hazzard practice",
     "sourceChecked": {
       "source": "Hazzard 8e and Canadian Stroke Best Practice Recommendations 2025",
-      "locator": "Ch. 55, pp. 823, 831 and Canadian Stroke Best Practice Recommendations 2025, Part Two, section 6, PDF pp. 59–60, and NICE NG236, recommendations 1.10.2 to 1.11.8",
+      "locator": "Ch. 55, pp. 823, 831 and Canadian Stroke Best Practice Recommendations 2025, Part Two, sections 6.1 to 6.3, PDF pp. 59–60, and NICE NG236, recommendations 1.11.4 to 1.11.8",
       "outcome": "VERIFIED"
     },
     "optionRationales": [
@@ -530046,34 +530046,34 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Guide feeding, assist brushing each evening.** Guided feeding is appropriate but once-daily cleaning is below the recommended frequency."
+          "body": ". Select fluids from calorie intake alone.** Meeting nutrition goals and ensuring swallowing safety are separate requirements. Intake records cannot establish airway protection."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Guide feeding, assist brushing twice daily.** Guided self-feeding preserves participation. Assisted cleaning twice daily meets the oral care minimum."
+          "body": ". Arrange videofluoroscopy of swallowing.** Direct assessment of swallowing can clarify airway protection and guide the choice of fluid consistency before advancing intake."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Guide feeding, leave brushing unsupervised.** The frequency fits but her difficulty performing oral care calls for supervision or direct assistance."
+          "body": ". Intensify oral hygiene before advancing.** Oral care helps reduce pneumonia risk, but it cannot determine whether thinner liquids can be swallowed safely."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Take over feeding, assist brushing twice daily.** The oral care schedule fits, but taking over each spoonful misses her demonstrated ability to contribute safely."
+          "body": ". Advance liquids with hand guidance.** Guided feeding can encourage participation but does not resolve uncertainty about airway protection during swallowing."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Encourage assisted self-feeding when safe and arrange supervised oral hygiene at least twice daily. These measures address complementary aspects of aspiration risk.**\n"
+        "text": "**Uncertain airway protection despite bedside evaluation warrants instrumental swallowing assessment. The findings can guide safe changes in fluid consistency.**\n"
       },
       {
         "options": [
@@ -530096,7 +530096,7 @@
         ]
       },
       {
-        "text": "\nTrap: Leaving brushing unsupervised preserves participation but overlooks her demonstrated difficulty with oral care.\n\nReference · Hazzard 8e, Ch. 55, pp. 823, 831 and Canadian Stroke Best Practice Recommendations 2025, Part Two, section 6, PDF pp. 59–60, and NICE NG236, recommendations 1.10.2 to 1.11.8."
+        "text": "\nTrap: Hand guidance helps with feeding, but assistance with the cup cannot establish whether the airway is protected during swallowing.\n\nReference · Hazzard 8e, Ch. 55, pp. 823, 831 and Canadian Stroke Best Practice Recommendations 2025, Part Two, sections 6.1 to 6.3, PDF pp. 59–60, and NICE NG236, recommendations 1.11.4 to 1.11.8."
       }
     ]
   },
@@ -530192,20 +530192,20 @@
     "id": "mcq-016ba95243f25437f3561de9",
     "sourceIndex": 7552,
     "kind": "practice",
-    "q": "A 76-year-old with painful left knee osteoarthritis needs intermittent unloading but can balance with one hand. Her stairs cannot accommodate a broad base. Which prescription best combines load transmission through the shaft with the correct hand?",
+    "q": "A 76-year-old with distal neuropathy sways when walking in dim light. Strength is normal, joints are painless and hand sensation is intact. During a supervised trial, even light contact of a straight cane with the floor steadies her. Which mechanism explains this benefit?",
     "o": [
-      "Right-sided offset cane",
-      "Right-sided broad quad cane",
-      "Left-sided offset cane",
-      "Right-sided straight cane"
+      "Added positional information through her hand",
+      "Restoration of position sense in the feet",
+      "Redistribution of load from an arthritic knee",
+      "Mechanical support for weak hip muscles"
     ],
     "c": 0,
     "accepted": [
       0
     ],
     "t": "Hazzard",
-    "explanation": "**An offset cane transmits load directly down its shaft. Holding it on the right helps unload the painful left knee.**\n\n**A. Right-sided offset cane.** The offset grip suits intermittent weight support and the contralateral hand unloads her left side.\n**B. Right-sided broad quad cane.** The wider base increases stability but all four tips must fit on a step for secure use.\n**C. Left-sided offset cane.** The handle suits intermittent loading but using the affected side can restrict normal hip and knee motion.\n**D. Right-sided straight cane.** The conventional curved grip places the line of loading behind the shaft, reducing support despite correct laterality.\n\nTrap: The left-sided offset cane looks mechanically supportive, but placing it beside the painful knee compromises the gait pattern.\n\nReference · Hazzard 8e, Ch. 55, pp. 827, 828 and Mobility Assistive Device Use in Older Adults, Am Fam Physician 2021, pp. 739–740 and Bradley and Hernandez, Am Fam Physician 2011, p. 406.",
-    "ref": "Hazzard 8e, Ch. 55, pp. 827, 828 and Mobility Assistive Device Use in Older Adults, Am Fam Physician 2021, pp. 739–740 and Bradley and Hernandez, Am Fam Physician 2011, p. 406",
+    "explanation": "**A cane can supply information about the ground through intact hand sensation. This sensory contribution helps compensate for reduced feedback from the feet.**\n\n**A. Added positional information through her hand.** Ground contact provides additional sensory information when input from the feet is impaired.\n**B. Restoration of position sense in the feet.** The cane supplies information through intact upper limb pathways while the distal sensory deficit persists.\n**C. Redistribution of load from an arthritic knee.** Unloading can relieve painful arthritis, but she has painless joints and benefits even with little weight on the cane.\n**D. Mechanical support for weak hip muscles.** A cane can compensate for weakness, but testing shows preserved strength and minimal loading already helps.\n\nTrap: Unloading an arthritic knee is a common reason to prescribe a cane, but light contact and distal sensory loss point to an additional sensory pathway.\n\nReference · Hazzard 8e, Ch. 55, p. 827 and Bradley and Hernandez, Geriatric Assistive Devices 2011, p. 405.",
+    "ref": "Hazzard 8e, Ch. 55, p. 827 and Bradley and Hernandez, Geriatric Assistive Devices 2011, p. 405",
     "images": [],
     "topic": 36,
     "law": false,
@@ -530213,8 +530213,8 @@
     "chapterTitle": "Rehabilitation",
     "sourceType": "Hazzard practice",
     "sourceChecked": {
-      "source": "Hazzard 8e and Mobility Assistive Device Use in Older Adults",
-      "locator": "Ch. 55, pp. 827, 828 and Mobility Assistive Device Use in Older Adults, Am Fam Physician 2021, pp. 739–740 and Bradley and Hernandez, Am Fam Physician 2011, p. 406",
+      "source": "Hazzard 8e and Bradley and Hernandez",
+      "locator": "Ch. 55, p. 827 and Bradley and Hernandez, Geriatric Assistive Devices 2011, p. 405",
       "outcome": "VERIFIED"
     },
     "optionRationales": [
@@ -530222,34 +530222,34 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Right-sided offset cane.** The offset grip suits intermittent weight support and the contralateral hand unloads her left side."
+          "body": ". Added positional information through her hand.** Ground contact provides additional sensory information when input from the feet is impaired."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Right-sided broad quad cane.** The wider base increases stability but all four tips must fit on a step for secure use."
+          "body": ". Restoration of position sense in the feet.** The cane supplies information through intact upper limb pathways while the distal sensory deficit persists."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Left-sided offset cane.** The handle suits intermittent loading but using the affected side can restrict normal hip and knee motion."
+          "body": ". Redistribution of load from an arthritic knee.** Unloading can relieve painful arthritis, but she has painless joints and benefits even with little weight on the cane."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Right-sided straight cane.** The conventional curved grip places the line of loading behind the shaft, reducing support despite correct laterality."
+          "body": ". Mechanical support for weak hip muscles.** A cane can compensate for weakness, but testing shows preserved strength and minimal loading already helps."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**An offset cane transmits load directly down its shaft. Holding it on the right helps unload the painful left knee.**\n"
+        "text": "**A cane can supply information about the ground through intact hand sensation. This sensory contribution helps compensate for reduced feedback from the feet.**\n"
       },
       {
         "options": [
@@ -530272,7 +530272,7 @@
         ]
       },
       {
-        "text": "\nTrap: The left-sided offset cane looks mechanically supportive, but placing it beside the painful knee compromises the gait pattern.\n\nReference · Hazzard 8e, Ch. 55, pp. 827, 828 and Mobility Assistive Device Use in Older Adults, Am Fam Physician 2021, pp. 739–740 and Bradley and Hernandez, Am Fam Physician 2011, p. 406."
+        "text": "\nTrap: Unloading an arthritic knee is a common reason to prescribe a cane, but light contact and distal sensory loss point to an additional sensory pathway.\n\nReference · Hazzard 8e, Ch. 55, p. 827 and Bradley and Hernandez, Geriatric Assistive Devices 2011, p. 405."
       }
     ]
   },
@@ -530280,20 +530280,20 @@
     "id": "mcq-36d1ab9f95bb5af2bb837f7a",
     "sourceIndex": 7553,
     "kind": "practice",
-    "q": "An 82-year-old rests her right hand on a cane for left hip pain. Standing upright, she finds the handle above her wrist crease and her elbow flexed 42 degrees. She advances the cane with her right leg. Which correction should the therapist teach?",
+    "q": "An 82-year-old with left hip arthritis holds a cane in her right hand. The grip reaches her wrist crease and her elbow bends comfortably. She advances the cane as her right foot swings forward and still has pain bearing weight. Which correction best improves support?",
     "o": [
-      "Keep the height, advance with the left leg",
-      "Lower it, advance with the right leg",
-      "Raise it, advance with the right leg",
-      "Lower it, advance with the left leg"
+      "Lower the handle below wrist level",
+      "Transfer the cane to her left hand",
+      "Use a wider base with the same timing",
+      "Move the cane with her left leg"
     ],
     "c": 3,
     "accepted": [
       3
     ],
     "t": "Hazzard",
-    "explanation": "**Lower the handle to wrist level for 20 to 30 degrees of elbow flexion. Advance the cane with the affected left leg.**\n\n**A. Keep the height, advance with the left leg.** The timing fits but the handle should reach the wrist crease with the arm hanging freely.\n**B. Lower it, advance with the right leg.** The lower grip corrects reach but the cane should accompany the painful limb, opposite the holding hand.\n**C. Raise it, advance with the right leg.** The grip already exceeds wrist height and further elevation would move away from the fitting target.\n**D. Lower it, advance with the left leg.** Elbow flexion of 42 degrees exceeds the usual 20 to 30 degrees. Moving the cane with the left leg permits unloading.\n\nTrap: Lowering the grip while advancing with the right leg corrects height but preserves the original timing error.\n\nReference · Hazzard 8e, Ch. 55, p. 827 and Mobility Assistive Device Use in Older Adults, Am Fam Physician 2021, pp. 739 and Bradley and Hernandez, Am Fam Physician 2011, pp. 409–410.",
-    "ref": "Hazzard 8e, Ch. 55, p. 827 and Mobility Assistive Device Use in Older Adults, Am Fam Physician 2021, pp. 739 and Bradley and Hernandez, Am Fam Physician 2011, pp. 409–410",
+    "explanation": "**The contralateral hand and handle height are appropriate. Change the timing so the cane advances with the painful leg and supports it during loading.**\n\n**A. Lower the handle below wrist level.** The handle is already at the wrist crease, and lowering it leaves her coordination error unchanged.\n**B. Transfer the cane to her left hand.** Holding it on the painful side can restrict hip and knee motion and create a bracing gait.\n**C. Use a wider base with the same timing.** A broader base can improve stability but still places support out of step with the painful limb.\n**D. Move the cane with her left leg.** Advancing with the affected leg places the cane for weight sharing as that limb takes her weight.\n\nTrap: A wider base offers stability, but it does not correct the timing that leaves the painful hip inadequately supported.\n\nReference · Hazzard 8e, Ch. 55, p. 827 and Mobility Assistive Device Use in Older Adults, American Family Physician 2021, p. 739.",
+    "ref": "Hazzard 8e, Ch. 55, p. 827 and Mobility Assistive Device Use in Older Adults, American Family Physician 2021, p. 739",
     "images": [],
     "topic": 36,
     "law": false,
@@ -530302,7 +530302,7 @@
     "sourceType": "Hazzard practice",
     "sourceChecked": {
       "source": "Hazzard 8e and Mobility Assistive Device Use in Older Adults",
-      "locator": "Ch. 55, p. 827 and Mobility Assistive Device Use in Older Adults, Am Fam Physician 2021, pp. 739 and Bradley and Hernandez, Am Fam Physician 2011, pp. 409–410",
+      "locator": "Ch. 55, p. 827 and Mobility Assistive Device Use in Older Adults, American Family Physician 2021, p. 739",
       "outcome": "VERIFIED"
     },
     "optionRationales": [
@@ -530310,34 +530310,34 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Keep the height, advance with the left leg.** The timing fits but the handle should reach the wrist crease with the arm hanging freely."
+          "body": ". Lower the handle below wrist level.** The handle is already at the wrist crease, and lowering it leaves her coordination error unchanged."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Lower it, advance with the right leg.** The lower grip corrects reach but the cane should accompany the painful limb, opposite the holding hand."
+          "body": ". Transfer the cane to her left hand.** Holding it on the painful side can restrict hip and knee motion and create a bracing gait."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Raise it, advance with the right leg.** The grip already exceeds wrist height and further elevation would move away from the fitting target."
+          "body": ". Use a wider base with the same timing.** A broader base can improve stability but still places support out of step with the painful limb."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Lower it, advance with the left leg.** Elbow flexion of 42 degrees exceeds the usual 20 to 30 degrees. Moving the cane with the left leg permits unloading."
+          "body": ". Move the cane with her left leg.** Advancing with the affected leg places the cane for weight sharing as that limb takes her weight."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Lower the handle to wrist level for 20 to 30 degrees of elbow flexion. Advance the cane with the affected left leg.**\n"
+        "text": "**The contralateral hand and handle height are appropriate. Change the timing so the cane advances with the painful leg and supports it during loading.**\n"
       },
       {
         "options": [
@@ -530360,7 +530360,7 @@
         ]
       },
       {
-        "text": "\nTrap: Lowering the grip while advancing with the right leg corrects height but preserves the original timing error.\n\nReference · Hazzard 8e, Ch. 55, p. 827 and Mobility Assistive Device Use in Older Adults, Am Fam Physician 2021, pp. 739 and Bradley and Hernandez, Am Fam Physician 2011, pp. 409–410."
+        "text": "\nTrap: A wider base offers stability, but it does not correct the timing that leaves the painful hip inadequately supported.\n\nReference · Hazzard 8e, Ch. 55, p. 827 and Mobility Assistive Device Use in Older Adults, American Family Physician 2021, p. 739."
       }
     ]
   },
@@ -530720,20 +530720,20 @@
     "id": "mcq-df952fcab79a2dcbf2140ddb",
     "sourceIndex": 7558,
     "kind": "practice",
-    "q": "Four patients aged 72 to 84 are due for their first walking session after uncomplicated primary knee replacement. Analgesia is adequate. Which booking combines the recommended early start with a clinical condition that permits learning and safe mobilization?",
+    "q": "An alert 77-year-old is stable after uncomplicated knee replacement this morning. Pain is controlled and assisted standing is permitted. She needs hands-on help to transfer and lives alone. Her family cannot come until tomorrow. How should this affect the timing of rehabilitation?",
     "o": [
-      "Stable and alert at 20 hours",
-      "Symptomatic hypotension at 18 hours",
-      "Stable and alert at 36 hours",
-      "Unable to follow cues at 12 hours"
+      "Start supervised ward therapy now",
+      "Wait for independent standing before gait work",
+      "Delay therapy until her family arrives",
+      "Begin at home after teaching her verbally"
     ],
     "c": 0,
     "accepted": [
       0
     ],
     "t": "Hazzard",
-    "explanation": "**Begin therapy within 24 hours when medically feasible. A stable, attentive patient at 20 hours can start without waiting another day.**\n\n**A. Stable and alert at 20 hours.** The patient is ready to participate within the first 24 hours after surgery.\n**B. Symptomatic hypotension at 18 hours.** Hemodynamic instability makes upright exercise unsafe despite being inside the 24-hour window.\n**C. Stable and alert at 36 hours.** A medically ready patient scheduled at 36 hours would miss the recommended early window.\n**D. Unable to follow cues at 12 hours.** The time is appropriate, but altered consciousness interfering with cooperation can delay walking practice.\n\nTrap: Starting at 12 hours looks attractive until the inability to follow instructions is considered alongside the early start goal.\n\nReference · Hazzard 8e, Ch. 55, pp. 821, 832 and Bove et al., Physical Therapy 2026, PMC13403188, Recommendations, Physical therapy initiation.",
-    "ref": "Hazzard 8e, Ch. 55, pp. 821, 832 and Bove et al., Physical Therapy 2026, PMC13403188, Recommendations, Physical therapy initiation",
+    "explanation": "**Begin supervised mobilization while she is medically ready. Readiness for therapy can precede readiness for discharge to an unsupported home.**\n\n**A. Start supervised ward therapy now.** She can begin supervised therapy within 24 hours while staff assess whether she can transfer safely at home.\n**B. Wait for independent standing before gait work.** Assisted mobilization can form part of early therapy while she recovers independence in transfers.\n**C. Delay therapy until her family arrives.** Home support influences discharge safety, but its temporary absence does not prevent supervised inpatient treatment.\n**D. Begin at home after teaching her verbally.** She still needs hands-on help to transfer, so verbal instructions do not establish safe independence.\n\nTrap: Delaying therapy until her family arrives confuses home support needs with readiness to begin rehabilitation on the ward.\n\nReference · Hazzard 8e, Ch. 55, pp. 821, 822, 832 and Bove et al., Physical Therapy 2026, Physical therapy initiation and postoperative setting.",
+    "ref": "Hazzard 8e, Ch. 55, pp. 821, 822, 832 and Bove et al., Physical Therapy 2026, Physical therapy initiation and postoperative setting",
     "images": [],
     "topic": 36,
     "law": false,
@@ -530742,7 +530742,7 @@
     "sourceType": "Hazzard practice",
     "sourceChecked": {
       "source": "Hazzard 8e and Bove et al.",
-      "locator": "Ch. 55, pp. 821, 832 and Bove et al., Physical Therapy 2026, PMC13403188, Recommendations, Physical therapy initiation",
+      "locator": "Ch. 55, pp. 821, 822, 832 and Bove et al., Physical Therapy 2026, Physical therapy initiation and postoperative setting",
       "outcome": "VERIFIED"
     },
     "optionRationales": [
@@ -530750,34 +530750,34 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Stable and alert at 20 hours.** The patient is ready to participate within the first 24 hours after surgery."
+          "body": ". Start supervised ward therapy now.** She can begin supervised therapy within 24 hours while staff assess whether she can transfer safely at home."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Symptomatic hypotension at 18 hours.** Hemodynamic instability makes upright exercise unsafe despite being inside the 24-hour window."
+          "body": ". Wait for independent standing before gait work.** Assisted mobilization can form part of early therapy while she recovers independence in transfers."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Stable and alert at 36 hours.** A medically ready patient scheduled at 36 hours would miss the recommended early window."
+          "body": ". Delay therapy until her family arrives.** Home support influences discharge safety, but its temporary absence does not prevent supervised inpatient treatment."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Unable to follow cues at 12 hours.** The time is appropriate, but altered consciousness interfering with cooperation can delay walking practice."
+          "body": ". Begin at home after teaching her verbally.** She still needs hands-on help to transfer, so verbal instructions do not establish safe independence."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Begin therapy within 24 hours when medically feasible. A stable, attentive patient at 20 hours can start without waiting another day.**\n"
+        "text": "**Begin supervised mobilization while she is medically ready. Readiness for therapy can precede readiness for discharge to an unsupported home.**\n"
       },
       {
         "options": [
@@ -530800,7 +530800,7 @@
         ]
       },
       {
-        "text": "\nTrap: Starting at 12 hours looks attractive until the inability to follow instructions is considered alongside the early start goal.\n\nReference · Hazzard 8e, Ch. 55, pp. 821, 832 and Bove et al., Physical Therapy 2026, PMC13403188, Recommendations, Physical therapy initiation."
+        "text": "\nTrap: Delaying therapy until her family arrives confuses home support needs with readiness to begin rehabilitation on the ward.\n\nReference · Hazzard 8e, Ch. 55, pp. 821, 822, 832 and Bove et al., Physical Therapy 2026, Physical therapy initiation and postoperative setting."
       }
     ]
   },
@@ -530984,20 +530984,20 @@
     "id": "mcq-507d1c9b35a247f0adda4e55",
     "sourceIndex": 7561,
     "kind": "practice",
-    "q": "A 79-year-old after knee replacement regains passive extension, but cannot straighten the knee against gravity. The knee buckles during supported walking despite good pain control. Which adjunctive prescription best targets the functional deficit?",
+    "q": "A 79-year-old recovering from uncomplicated knee replacement can flex the knee actively. The therapist obtains full passive range, but when seated he cannot straighten the knee completely against gravity. Pain is mild and the extensor mechanism is intact. Which adjunct best addresses the deficit?",
     "o": [
-      "Weekly quadriceps stimulation to tolerance",
-      "Daily ankle dorsiflexor stimulation",
-      "Daily quadriceps stimulation to tolerance",
-      "Daily sensory stimulation around the knee"
+      "Sensory stimulation around the knee",
+      "Bracing the knee in full extension",
+      "Motor stimulation of the quadriceps",
+      "Prolonged passive extension stretches"
     ],
     "c": 2,
     "accepted": [
       2
     ],
     "t": "Hazzard",
-    "explanation": "**Start quadriceps neuromuscular stimulation early, at least daily, at the highest intensity the patient tolerates. The aim is improved force generation and gait.**\n\n**A. Weekly quadriceps stimulation to tolerance.** The muscle and intensity fit, but weekly sessions fall short of at least daily treatment.\n**B. Daily ankle dorsiflexor stimulation.** Dorsiflexor activation addresses foot clearance during swing, whereas the observed failure concerns knee stability.\n**C. Daily quadriceps stimulation to tolerance.** Early motor stimulation at the highest tolerable intensity promotes quadriceps strength and walking performance.\n**D. Daily sensory stimulation around the knee.** Pain-directed sensory stimulation does not provide the targeted quadriceps recruitment needed for buckling.\n\nTrap: Daily sensory stimulation may ease pain around the knee but misses the weakness limiting safe walking.\n\nReference · Hazzard 8e, Ch. 55, pp. 826, 832 and Bove et al., Physical Therapy 2026, PMC13403188, Recommendations, Neuromuscular electrical stimulation.",
-    "ref": "Hazzard 8e, Ch. 55, pp. 826, 832 and Bove et al., Physical Therapy 2026, PMC13403188, Recommendations, Neuromuscular electrical stimulation",
+    "explanation": "**Full passive extension with incomplete active extension suggests impaired quadriceps recruitment. Neuromuscular stimulation can help activate the muscle during early rehabilitation.**\n\n**A. Sensory stimulation around the knee.** Sensory stimulation targets pain, whereas the limiting finding is failure to use the available movement.\n**B. Bracing the knee in full extension.** A brace can hold the joint in position but does not train the patient to generate extension force.\n**C. Motor stimulation of the quadriceps.** The active extension lag identifies a patient likely to benefit from assistance recruiting the quadriceps.\n**D. Prolonged passive extension stretches.** Stretching targets restricted motion, but the therapist already achieves full extension without resistance.\n\nTrap: Passive extension stretches address a fixed loss of motion, but here the missing range appears only during active effort.\n\nReference · Hazzard 8e, Ch. 55, pp. 825, 826, 832 and Bove et al., Physical Therapy 2026, Neuromuscular electrical stimulation interventions.",
+    "ref": "Hazzard 8e, Ch. 55, pp. 825, 826, 832 and Bove et al., Physical Therapy 2026, Neuromuscular electrical stimulation interventions",
     "images": [],
     "topic": 36,
     "law": false,
@@ -531006,7 +531006,7 @@
     "sourceType": "Hazzard practice",
     "sourceChecked": {
       "source": "Hazzard 8e and Bove et al.",
-      "locator": "Ch. 55, pp. 826, 832 and Bove et al., Physical Therapy 2026, PMC13403188, Recommendations, Neuromuscular electrical stimulation",
+      "locator": "Ch. 55, pp. 825, 826, 832 and Bove et al., Physical Therapy 2026, Neuromuscular electrical stimulation interventions",
       "outcome": "VERIFIED"
     },
     "optionRationales": [
@@ -531014,34 +531014,34 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Weekly quadriceps stimulation to tolerance.** The muscle and intensity fit, but weekly sessions fall short of at least daily treatment."
+          "body": ". Sensory stimulation around the knee.** Sensory stimulation targets pain, whereas the limiting finding is failure to use the available movement."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Daily ankle dorsiflexor stimulation.** Dorsiflexor activation addresses foot clearance during swing, whereas the observed failure concerns knee stability."
+          "body": ". Bracing the knee in full extension.** A brace can hold the joint in position but does not train the patient to generate extension force."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Daily quadriceps stimulation to tolerance.** Early motor stimulation at the highest tolerable intensity promotes quadriceps strength and walking performance."
+          "body": ". Motor stimulation of the quadriceps.** The active extension lag identifies a patient likely to benefit from assistance recruiting the quadriceps."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Daily sensory stimulation around the knee.** Pain-directed sensory stimulation does not provide the targeted quadriceps recruitment needed for buckling."
+          "body": ". Prolonged passive extension stretches.** Stretching targets restricted motion, but the therapist already achieves full extension without resistance."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Start quadriceps neuromuscular stimulation early, at least daily, at the highest intensity the patient tolerates. The aim is improved force generation and gait.**\n"
+        "text": "**Full passive extension with incomplete active extension suggests impaired quadriceps recruitment. Neuromuscular stimulation can help activate the muscle during early rehabilitation.**\n"
       },
       {
         "options": [
@@ -531064,7 +531064,7 @@
         ]
       },
       {
-        "text": "\nTrap: Daily sensory stimulation may ease pain around the knee but misses the weakness limiting safe walking.\n\nReference · Hazzard 8e, Ch. 55, pp. 826, 832 and Bove et al., Physical Therapy 2026, PMC13403188, Recommendations, Neuromuscular electrical stimulation."
+        "text": "\nTrap: Passive extension stretches address a fixed loss of motion, but here the missing range appears only during active effort.\n\nReference · Hazzard 8e, Ch. 55, pp. 825, 826, 832 and Bove et al., Physical Therapy 2026, Neuromuscular electrical stimulation interventions."
       }
     ]
   },
@@ -531424,20 +531424,20 @@
     "id": "mcq-ad66c0b4ca4ba80a8158d150",
     "sourceIndex": 7566,
     "kind": "practice",
-    "q": "A 76-year-old on a beta blocker begins monitored cardiac rehabilitation without a baseline exercise test. Pulse rises from 64 to 88 per minute. He reports effort of 9 on the 6 to 20 scale, with stable pressure and no symptoms. Which interpretation should guide workload?",
+    "q": "A 76-year-old on a beta blocker begins supervised rehabilitation after coronary stenting without a baseline exercise test. He tolerates short walks at the intended moderate effort, with stable blood pressure and rhythm. His duration goal remains distant. Which progression is most appropriate?",
     "o": [
-      "Beta blockade invalidates effort ratings",
-      "Low effort supports cautious progression",
-      "Heart rate alone defines adequate work",
-      "The pulse rise calls for a reduction"
+      "Keep sessions fixed on beta blockade",
+      "Extend time at the present intensity",
+      "Set intensity from peak pulse",
+      "Increase the incline before duration"
     ],
     "c": 1,
     "accepted": [
       1
     ],
     "t": "Hazzard",
-    "explanation": "**A pulse rise of 24 beats per minute meets the initial heart rate target, but perceived effort remains below 11. A small monitored increase in workload is reasonable.**\n\n**A. Beta blockade invalidates effort ratings.** Beta blockers may change perceived effort at a given workload, but ratings still help guide exercise prescription.\n**B. Low effort supports cautious progression.** The pulse rise lies within 20 to 30 beats per minute above rest. With no symptoms and effort below 11, adjust gradually toward an effort of 11 to 14.\n**C. Heart rate alone defines adequate work.** Meeting the pulse target can coexist with effort below the initial range of 11 to 14.\n**D. The pulse rise calls for a reduction.** A rise of 24 beats per minute falls inside the initial range and does not indicate excessive intensity here.\n\nTrap: Relying on heart rate alone would miss the low perceived effort despite a pulse rise within the usual initial range.\n\nReference · Hazzard 8e, Ch. 55, p. 830 and Mytinger et al., J Cardiovasc Dev Dis 2020, PMC7344739, section 2.",
-    "ref": "Hazzard 8e, Ch. 55, p. 830 and Mytinger et al., J Cardiovasc Dev Dis 2020, PMC7344739, section 2",
+    "explanation": "**Build walking time gradually at the current perceived effort. Increase intensity later once the planned duration is tolerated.**\n\n**A. Keep sessions fixed on beta blockade.** Perceived effort remains useful during beta blockade and can guide progression alongside symptoms and heart rate.\n**B. Extend time at the present intensity.** His present intensity is appropriate, so increasing time addresses the unmet endurance goal.\n**C. Set intensity from peak pulse.** Peak exercise values are unavailable, so a measured peak cannot guide this prescription.\n**D. Increase the incline before duration.** A steeper grade increases workload when the immediate priority is sustaining the current effort for longer.\n\nTrap: Increasing the incline can build fitness later, but his current limitation is sustaining an appropriate effort for the intended time.\n\nReference · Hazzard 8e, Ch. 55, p. 830 and Mytinger et al., J Cardiovasc Dev Dis 2020, PMC7344739, sections 2 and 3.",
+    "ref": "Hazzard 8e, Ch. 55, p. 830 and Mytinger et al., J Cardiovasc Dev Dis 2020, PMC7344739, sections 2 and 3",
     "images": [],
     "topic": 36,
     "law": false,
@@ -531446,7 +531446,7 @@
     "sourceType": "Hazzard practice",
     "sourceChecked": {
       "source": "Hazzard 8e and Mytinger et al.",
-      "locator": "Ch. 55, p. 830 and Mytinger et al., J Cardiovasc Dev Dis 2020, PMC7344739, section 2",
+      "locator": "Ch. 55, p. 830 and Mytinger et al., J Cardiovasc Dev Dis 2020, PMC7344739, sections 2 and 3",
       "outcome": "VERIFIED"
     },
     "optionRationales": [
@@ -531454,34 +531454,34 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Beta blockade invalidates effort ratings.** Beta blockers may change perceived effort at a given workload, but ratings still help guide exercise prescription."
+          "body": ". Keep sessions fixed on beta blockade.** Perceived effort remains useful during beta blockade and can guide progression alongside symptoms and heart rate."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Low effort supports cautious progression.** The pulse rise lies within 20 to 30 beats per minute above rest. With no symptoms and effort below 11, adjust gradually toward an effort of 11 to 14."
+          "body": ". Extend time at the present intensity.** His present intensity is appropriate, so increasing time addresses the unmet endurance goal."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Heart rate alone defines adequate work.** Meeting the pulse target can coexist with effort below the initial range of 11 to 14."
+          "body": ". Set intensity from peak pulse.** Peak exercise values are unavailable, so a measured peak cannot guide this prescription."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". The pulse rise calls for a reduction.** A rise of 24 beats per minute falls inside the initial range and does not indicate excessive intensity here."
+          "body": ". Increase the incline before duration.** A steeper grade increases workload when the immediate priority is sustaining the current effort for longer."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**A pulse rise of 24 beats per minute meets the initial heart rate target, but perceived effort remains below 11. A small monitored increase in workload is reasonable.**\n"
+        "text": "**Build walking time gradually at the current perceived effort. Increase intensity later once the planned duration is tolerated.**\n"
       },
       {
         "options": [
@@ -531504,7 +531504,7 @@
         ]
       },
       {
-        "text": "\nTrap: Relying on heart rate alone would miss the low perceived effort despite a pulse rise within the usual initial range.\n\nReference · Hazzard 8e, Ch. 55, p. 830 and Mytinger et al., J Cardiovasc Dev Dis 2020, PMC7344739, section 2."
+        "text": "\nTrap: Increasing the incline can build fitness later, but his current limitation is sustaining an appropriate effort for the intended time.\n\nReference · Hazzard 8e, Ch. 55, p. 830 and Mytinger et al., J Cardiovasc Dev Dis 2020, PMC7344739, sections 2 and 3."
       }
     ]
   },
@@ -531512,19 +531512,19 @@
     "id": "mcq-cb121eacb1385fa68b41bf8e",
     "sourceIndex": 7567,
     "kind": "practice",
-    "q": "During monitored cardiac rehabilitation a 73-year-old man develops new ischemic ST-segment depression of 1 mm at a pulse of 106 per minute. Mild angina appears at 114. After clinical evaluation he is cleared to resume below the ischemic threshold. Which pulse target best incorporates both observations?",
+    "q": "A 73-year-old in cardiac rehabilitation develops reproducible ischemic ST-segment depression of 2 mm before he feels any chest pressure. After evaluation he is cleared to resume supervised exercise. Which finding should determine his upper training limit?",
     "o": [
-      "106 beats per minute",
-      "114 beats per minute",
-      "96 beats per minute",
-      "104 beats per minute"
+      "His highest symptom-free workload",
+      "An age-predicted maximal pulse",
+      "Pulse at the first tracing change",
+      "Pulse at the first mild angina"
     ],
     "c": 2,
     "accepted": [
       2
     ],
     "t": "Hazzard",
-    "explanation": "**Use the earlier ischemic signal, then subtract 10 beats per minute. The resulting target is 96 despite the later onset of pain.**\n\n**A. 106 beats per minute.** The first electrical change identifies the boundary, whereas training requires a 10-beat margin below it.\n**B. 114 beats per minute.** This is the symptom threshold and exceeds the rate at the first qualifying electrical change.\n**C. 96 beats per minute.** The 1 mm change at 106 qualifies before symptoms, and the 10-beat margin gives 96.\n**D. 104 beats per minute.** This subtracts 10 from the angina rate of 114 and misses the earlier electrical evidence of ischemia.\n\nTrap: A target of 104 beats per minute seems conservative relative to pain onset but lies too close to the earlier electrical threshold.\n\nReference · Hazzard 8e, Ch. 55, p. 830 and Mytinger et al., J Cardiovasc Dev Dis 2020, PMC7344739, section 4.3.",
+    "explanation": "**Use the earlier electrical evidence of ischemia to set a safe exercise ceiling. The pulse target is 10 beats per minute below the heart rate at that first ischemic change.**\n\n**A. His highest symptom-free workload.** He remains free of chest pressure for part of the time that the tracing already shows ischemia.\n**B. An age-predicted maximal pulse.** A population estimate cannot account for the individual ischemic threshold documented during supervised exercise.\n**C. Pulse at the first tracing change.** Electrical ischemia precedes his symptoms and defines the threshold below which he should train.\n**D. Pulse at the first mild angina.** Using pain onset to set his limit would overlook the earlier interval of silent ischemia.\n\nTrap: Waiting for the first mild angina to define his limit overlooks ischemia already visible on the tracing.\n\nReference · Hazzard 8e, Ch. 55, p. 830 and Mytinger et al., J Cardiovasc Dev Dis 2020, PMC7344739, section 4.3.",
     "ref": "Hazzard 8e, Ch. 55, p. 830 and Mytinger et al., J Cardiovasc Dev Dis 2020, PMC7344739, section 4.3",
     "images": [],
     "topic": 36,
@@ -531542,34 +531542,34 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". 106 beats per minute.** The first electrical change identifies the boundary, whereas training requires a 10-beat margin below it."
+          "body": ". His highest symptom-free workload.** He remains free of chest pressure for part of the time that the tracing already shows ischemia."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". 114 beats per minute.** This is the symptom threshold and exceeds the rate at the first qualifying electrical change."
+          "body": ". An age-predicted maximal pulse.** A population estimate cannot account for the individual ischemic threshold documented during supervised exercise."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". 96 beats per minute.** The 1 mm change at 106 qualifies before symptoms, and the 10-beat margin gives 96."
+          "body": ". Pulse at the first tracing change.** Electrical ischemia precedes his symptoms and defines the threshold below which he should train."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". 104 beats per minute.** This subtracts 10 from the angina rate of 114 and misses the earlier electrical evidence of ischemia."
+          "body": ". Pulse at the first mild angina.** Using pain onset to set his limit would overlook the earlier interval of silent ischemia."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Use the earlier ischemic signal, then subtract 10 beats per minute. The resulting target is 96 despite the later onset of pain.**\n"
+        "text": "**Use the earlier electrical evidence of ischemia to set a safe exercise ceiling. The pulse target is 10 beats per minute below the heart rate at that first ischemic change.**\n"
       },
       {
         "options": [
@@ -531592,7 +531592,7 @@
         ]
       },
       {
-        "text": "\nTrap: A target of 104 beats per minute seems conservative relative to pain onset but lies too close to the earlier electrical threshold.\n\nReference · Hazzard 8e, Ch. 55, p. 830 and Mytinger et al., J Cardiovasc Dev Dis 2020, PMC7344739, section 4.3."
+        "text": "\nTrap: Waiting for the first mild angina to define his limit overlooks ischemia already visible on the tracing.\n\nReference · Hazzard 8e, Ch. 55, p. 830 and Mytinger et al., J Cardiovasc Dev Dis 2020, PMC7344739, section 4.3."
       }
     ]
   },
@@ -531864,19 +531864,19 @@
     "id": "mcq-7b34025aaf881ff35e4bd372",
     "sourceIndex": 7571,
     "kind": "practice",
-    "q": "A 75-year-old with pulmonary arterial hypertension is stable on optimized therapy. She had an exercise-related arrhythmia with presyncope last year. During today’s supervised walk her oxygen saturation falls to 89% without symptoms. Which training plan best accounts for both findings?",
+    "q": "A 75-year-old with pulmonary arterial hypertension is stable on optimized treatment. An exertional arrhythmia previously caused presyncope. She meets her oxygen target with a saturation of 95% during walking on prescribed oxygen. Which feature should guide selection of a rehabilitation program?",
     "o": [
-      "Use telemetry and accept 89% saturation",
-      "Consider telemetry and titrate oxygen",
-      "Pause training until oxygen is weaned",
-      "Use oxygen and monitor symptoms alone"
+      "Oximetry as the sole safety measure",
+      "Access to cardiac rhythm monitoring",
+      "Home exercise after oxygen withdrawal",
+      "Admission for inpatient training"
     ],
     "c": 1,
     "accepted": [
       1
     ],
     "t": "Hazzard",
-    "explanation": "**Prior arrhythmia favors consideration of telemetry. During exercise provide oxygen as needed to maintain saturation above 90%.**\n\n**A. Use telemetry and accept 89% saturation.** Telemetry addresses arrhythmia risk but leaves saturation below the target of more than 90%.\n**B. Consider telemetry and titrate oxygen.** Rhythm monitoring addresses the previous arrhythmia. The current 89% falls below the exercise target for pulmonary hypertension.\n**C. Pause training until oxygen is weaned.** Stable patients on optimized therapy can begin supervised training with supplemental oxygen when needed.\n**D. Use oxygen and monitor symptoms alone.** The oxygen intervention fits but previous exertional presyncope warrants close monitoring even in the absence of symptoms today.\n\nTrap: Accepting 89% saturation during monitored training misses the pulmonary hypertension exercise target even when the patient denies symptoms.\n\nReference · Hazzard 8e, Ch. 55, pp. 829, 830 and Rochester et al., Am J Respir Crit Care Med 2023, PMC10449064, question 4, Implementation considerations.",
+    "explanation": "**Correcting hypoxemia does not remove the risk associated with prior exertional arrhythmia. Choose supervised training with close observation and consider telemetry.**\n\n**A. Oximetry as the sole safety measure.** Oxygen saturation of 95% meets the exercise target above 90% but does not address the rhythm disturbance.\n**B. Access to cardiac rhythm monitoring.** Prior exertional presyncope warrants close monitoring even during exercise assessments, and her arrhythmia history favors telemetry.\n**C. Home exercise after oxygen withdrawal.** Clinically stable patients can train under supervision while using oxygen as needed during exercise.\n**D. Admission for inpatient training.** Hospital care may permit closer supervision, but the need for rhythm surveillance does not by itself mandate inpatient treatment.\n\nTrap: Relying on oximetry alone overlooks a prior arrhythmia that can recur even when oxygenation meets the exercise target.\n\nReference · Hazzard 8e, Ch. 55, pp. 829, 830 and Rochester et al., Am J Respir Crit Care Med 2023, PMC10449064, question 4, Implementation considerations.",
     "ref": "Hazzard 8e, Ch. 55, pp. 829, 830 and Rochester et al., Am J Respir Crit Care Med 2023, PMC10449064, question 4, Implementation considerations",
     "images": [],
     "topic": 36,
@@ -531894,34 +531894,34 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Use telemetry and accept 89% saturation.** Telemetry addresses arrhythmia risk but leaves saturation below the target of more than 90%."
+          "body": ". Oximetry as the sole safety measure.** Oxygen saturation of 95% meets the exercise target above 90% but does not address the rhythm disturbance."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Consider telemetry and titrate oxygen.** Rhythm monitoring addresses the previous arrhythmia. The current 89% falls below the exercise target for pulmonary hypertension."
+          "body": ". Access to cardiac rhythm monitoring.** Prior exertional presyncope warrants close monitoring even during exercise assessments, and her arrhythmia history favors telemetry."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Pause training until oxygen is weaned.** Stable patients on optimized therapy can begin supervised training with supplemental oxygen when needed."
+          "body": ". Home exercise after oxygen withdrawal.** Clinically stable patients can train under supervision while using oxygen as needed during exercise."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Use oxygen and monitor symptoms alone.** The oxygen intervention fits but previous exertional presyncope warrants close monitoring even in the absence of symptoms today."
+          "body": ". Admission for inpatient training.** Hospital care may permit closer supervision, but the need for rhythm surveillance does not by itself mandate inpatient treatment."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Prior arrhythmia favors consideration of telemetry. During exercise provide oxygen as needed to maintain saturation above 90%.**\n"
+        "text": "**Correcting hypoxemia does not remove the risk associated with prior exertional arrhythmia. Choose supervised training with close observation and consider telemetry.**\n"
       },
       {
         "options": [
@@ -531944,7 +531944,7 @@
         ]
       },
       {
-        "text": "\nTrap: Accepting 89% saturation during monitored training misses the pulmonary hypertension exercise target even when the patient denies symptoms.\n\nReference · Hazzard 8e, Ch. 55, pp. 829, 830 and Rochester et al., Am J Respir Crit Care Med 2023, PMC10449064, question 4, Implementation considerations."
+        "text": "\nTrap: Relying on oximetry alone overlooks a prior arrhythmia that can recur even when oxygenation meets the exercise target.\n\nReference · Hazzard 8e, Ch. 55, pp. 829, 830 and Rochester et al., Am J Respir Crit Care Med 2023, PMC10449064, question 4, Implementation considerations."
       }
     ]
   },
@@ -532040,20 +532040,20 @@
     "id": "mcq-2d03103be22d550a444387a1",
     "sourceIndex": 7573,
     "kind": "practice",
-    "q": "בת 79 לאחר אירוע מוחי, יציבה ומשתפת פעולה, מתאימה לשיקום ומעוניינת בו. ציון ברתל 15 מתוך 20. היא מוזנת בזונדה שאינה מפריעה לטיפול. בתה יכולה לסייע בבית וקיים מרכז יום מתאים. מהי מסגרת השיקום המתאימה לה?",
+    "q": "בת 79, יציבה לאחר אירוע מוחי. קודם נעזרה ברחצה. באשפוז התפתח פצע לחץ בעקב. היא מוזנת בזונדה ומשתתפת היטב בתרגול. בתה יכולה לטפל בה בבית. הקופה מציעה פיזיותרפיה, אך לא אישרה קבלה למרכז היחיד המציע גם את שיקום הבליעה הדרוש לה. מה הקריטריון המכריע בבחירת אשפוז שיקומי?",
     "o": [
-      "לשיקום יום בסיוע הבת",
-      "לשיקום בבית בליווי צוות",
-      "לאשפוז שיקומי בשלב הנוכחי",
-      "לאשפוז לאחר גמילה מהזונדה"
+      "הצורך הזמני בהזנה דרך זונדה",
+      "פצע הלחץ שהתפתח במהלך האשפוז",
+      "חוסר גישה לשיקום מתאים בקהילה",
+      "הצורך בעזרה ברחצה לפני האירוע"
     ],
     "c": 2,
     "accepted": [
       2
     ],
     "t": "Israeli law / MoH",
-    "explanation": "**לאחר אירוע מוחי ציון ברתל מתחת ל־16 הוא התוויה לשיקום באשפוז. הזנה בזונדה שאינה מפריעה לטיפול אינה סיבה לדחיית השיקום.**\n\n**א. לשיקום יום בסיוע הבת.** זמינות מרכז יום ועזרה מהבת אינן מבטלות את ההתוויה לאשפוז הנובעת מציון ברתל מתחת ל־16.\n**ב. לשיקום בבית בליווי צוות.** גם בהיעדר קושי סביבתי, די בחומרת הפגיעה התפקודית לאחר האירוע כדי להעדיף שיקום באשפוז.\n**ג. לאשפוז שיקומי בשלב הנוכחי.** הציון 15 נמוך מסף 16 ולכן חומרת הפגיעה מצדיקה אשפוז שיקומי גם בנוכחות תמיכה בבית.\n**ד. לאשפוז לאחר גמילה מהזונדה.** גמילה מהזונדה אינה תנאי להפניה כל עוד אפשר לבצע את הטיפול השיקומי במקביל להזנה.\n\nמלכודת: שיקום יום בסיוע הבת עשוי להתאים מבחינה סביבתית, אך הציון 15 נמוך מהסף הקובע את הצורך באשפוז לאחר אירוע מוחי.\n\nאסמכתא · משרד הבריאות, חוזר מינהל רפואה 4/2009, אמות מידה למתן טיפול שיקומי לקשישים, סעיפים 5.2, 5.3 ו־7.6, עמ׳ 4 ו־6.",
-    "ref": "משרד הבריאות, חוזר מינהל רפואה 4/2009, אמות מידה למתן טיפול שיקומי לקשישים, סעיפים 5.2, 5.3 ו־7.6, עמ׳ 4 ו־6",
+    "explanation": "**כאשר אי אפשר לקבל בקהילה את הטיפול השיקומי הנדרש, יש להפנות לשיקום באשפוז. גם מרכז מתאים אינו פתרון זמין אם לא אושרה קבלת המטופלת אליו.**\n\n**א. הצורך הזמני בהזנה דרך זונדה.** ההזנה אינה מפריעה לתרגול, ולכן עצם קיומה של הזונדה אינו מחייב אשפוז שיקומי.\n**ב. פצע הלחץ שהתפתח במהלך האשפוז.** פצע לחץ שאינו מפריע לביצוע הטיפול אינו מונע שיקום ואינו קובע כשלעצמו את המסגרת.\n**ג. חוסר גישה לשיקום מתאים בקהילה.** הפיזיותרפיה הזמינה אינה נותנת מענה לצורך בשיקום הבליעה, ולמרכז המציע את שניהם אין אישור קבלה.\n**ד. הצורך בעזרה ברחצה לפני האירוע.** מגבלה קודמת אינה פוסלת שיקום כאשר אפשר לשפר את התפקוד, ועזרת הבת זמינה בבית.\n\nמלכודת: הצורך הזמני בהזנה דרך זונדה אינו מחייב אשפוז כשלעצמו, כי המטופלת מתרגלת היטב למרות הזונדה.\n\nאסמכתא · משרד הבריאות, חוזר מינהל רפואה 4/2009, אמות מידה למתן טיפול שיקומי לקשישים, סעיפים 5.2, 5.3 ו־7.4, עמ׳ 4 ו־6.",
+    "ref": "משרד הבריאות, חוזר מינהל רפואה 4/2009, אמות מידה למתן טיפול שיקומי לקשישים, סעיפים 5.2, 5.3 ו־7.4, עמ׳ 4 ו־6",
     "images": [],
     "topic": 36,
     "law": true,
@@ -532062,7 +532062,7 @@
     "sourceType": "Hazzard practice",
     "sourceChecked": {
       "source": "משרד הבריאות",
-      "locator": "משרד הבריאות, חוזר מינהל רפואה 4/2009, אמות מידה למתן טיפול שיקומי לקשישים, סעיפים 5.2, 5.3 ו־7.6, עמ׳ 4 ו־6",
+      "locator": "משרד הבריאות, חוזר מינהל רפואה 4/2009, אמות מידה למתן טיפול שיקומי לקשישים, סעיפים 5.2, 5.3 ו־7.4, עמ׳ 4 ו־6",
       "outcome": "VERIFIED"
     },
     "optionRationales": [
@@ -532070,34 +532070,34 @@
         {
           "prefix": "**",
           "sourceLabel": "א",
-          "body": ". לשיקום יום בסיוע הבת.** זמינות מרכז יום ועזרה מהבת אינן מבטלות את ההתוויה לאשפוז הנובעת מציון ברתל מתחת ל־16."
+          "body": ". הצורך הזמני בהזנה דרך זונדה.** ההזנה אינה מפריעה לתרגול, ולכן עצם קיומה של הזונדה אינו מחייב אשפוז שיקומי."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "ב",
-          "body": ". לשיקום בבית בליווי צוות.** גם בהיעדר קושי סביבתי, די בחומרת הפגיעה התפקודית לאחר האירוע כדי להעדיף שיקום באשפוז."
+          "body": ". פצע הלחץ שהתפתח במהלך האשפוז.** פצע לחץ שאינו מפריע לביצוע הטיפול אינו מונע שיקום ואינו קובע כשלעצמו את המסגרת."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "ג",
-          "body": ". לאשפוז שיקומי בשלב הנוכחי.** הציון 15 נמוך מסף 16 ולכן חומרת הפגיעה מצדיקה אשפוז שיקומי גם בנוכחות תמיכה בבית."
+          "body": ". חוסר גישה לשיקום מתאים בקהילה.** הפיזיותרפיה הזמינה אינה נותנת מענה לצורך בשיקום הבליעה, ולמרכז המציע את שניהם אין אישור קבלה."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "ד",
-          "body": ". לאשפוז לאחר גמילה מהזונדה.** גמילה מהזונדה אינה תנאי להפניה כל עוד אפשר לבצע את הטיפול השיקומי במקביל להזנה."
+          "body": ". הצורך בעזרה ברחצה לפני האירוע.** מגבלה קודמת אינה פוסלת שיקום כאשר אפשר לשפר את התפקוד, ועזרת הבת זמינה בבית."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**לאחר אירוע מוחי ציון ברתל מתחת ל־16 הוא התוויה לשיקום באשפוז. הזנה בזונדה שאינה מפריעה לטיפול אינה סיבה לדחיית השיקום.**\n"
+        "text": "**כאשר אי אפשר לקבל בקהילה את הטיפול השיקומי הנדרש, יש להפנות לשיקום באשפוז. גם מרכז מתאים אינו פתרון זמין אם לא אושרה קבלת המטופלת אליו.**\n"
       },
       {
         "options": [
@@ -532120,7 +532120,7 @@
         ]
       },
       {
-        "text": "\nמלכודת: שיקום יום בסיוע הבת עשוי להתאים מבחינה סביבתית, אך הציון 15 נמוך מהסף הקובע את הצורך באשפוז לאחר אירוע מוחי.\n\nאסמכתא · משרד הבריאות, חוזר מינהל רפואה 4/2009, אמות מידה למתן טיפול שיקומי לקשישים, סעיפים 5.2, 5.3 ו־7.6, עמ׳ 4 ו־6."
+        "text": "\nמלכודת: הצורך הזמני בהזנה דרך זונדה אינו מחייב אשפוז כשלעצמו, כי המטופלת מתרגלת היטב למרות הזונדה.\n\nאסמכתא · משרד הבריאות, חוזר מינהל רפואה 4/2009, אמות מידה למתן טיפול שיקומי לקשישים, סעיפים 5.2, 5.3 ו־7.4, עמ׳ 4 ו־6."
       }
     ]
   },
