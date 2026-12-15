@@ -400,7 +400,11 @@ The phase III ESOGIA trial (Elderly Selection on Geriatric Index Assessment) stu
 
 </details>
 
-<details class="study-self-check" data-check-key="91s:6"><summary>What curative local option suits medically inoperable early NSCLC, and how did CALGB 140503 update surgery for small peripheral tumors?</summary>  <strong>SBRT achieves &gt;92% local control, 56%–60% 3-yr OS</strong>; lobectomy is standard over limited resection [<a href="?chapter=91#p1425">p. 1425</a>]. In current practice (NEJM), sublobar resection was noninferior to lobectomy for peripheral node-negative NSCLC ≤2 cm. Disease-free survival HR was 1.01.  </details>
+<details class="study-self-check" data-check-key="91s:6"><summary>What curative local option suits medically inoperable early NSCLC, and how did CALGB 140503 update surgery for small peripheral tumors?</summary>
+
+<strong>SBRT achieves &gt;92% local control, 56%–60% 3-yr OS</strong>; Hazzard prefers lobectomy over limited resection [<a href="?chapter=91#p1425">p. 1425</a>]. In current practice (NEJM), sublobar resection was noninferior to lobectomy for peripheral node-negative NSCLC ≤2 cm. Disease-free survival HR was 1.01.
+
+</details>
 
 <details class="study-self-check" data-check-key="91s:7"><summary>Which resected NSCLC group most benefits from adjuvant chemotherapy, how do delayed recovery and renal impairment affect it, and what did Lung ART show about PORT?</summary>
 
@@ -414,7 +418,11 @@ The phase III ESOGIA trial (Elderly Selection on Geriatric Index Assessment) stu
 
 </details>
 
-<details class="study-self-check" data-check-key="91s:9"><summary>Why is broad NGS molecular testing mandatory before starting therapy in NSCLC, and what are osimertinib's key trials and toxicities?</summary>  <strong>Matched targeted therapy gives better control, quality of life and PFS than chemotherapy</strong>; monitor pneumonitis, cardiomyopathy, and QTc [<a href="?chapter=91#p1427">pp. 1427–1428</a>]. FLAURA osimertinib improved OS (38.6 vs 31.8 mo) [<a href="?chapter=91#p1428">p. 1428</a>]. Earlier ADAURA analysis lacked OS benefit [<a href="?chapter=91#p1427">p. 1427</a>]. In current practice (ADAURA, NEJM), 5-year stage II–IIIA OS was 85% vs 73%.  </details>
+<details class="study-self-check" data-check-key="91s:9"><summary>Why is broad NGS molecular testing mandatory before starting therapy in NSCLC, and what are osimertinib's key trials and toxicities?</summary>
+
+<strong>Matched targeted therapy gives better control, quality of life and PFS than chemotherapy</strong>; monitor pneumonitis, cardiomyopathy, and QTc [<a href="?chapter=91#p1427">pp. 1427–1428</a>]. FLAURA osimertinib improved OS (38.6 vs 31.8 mo) [<a href="?chapter=91#p1428">p. 1428</a>]. Hazzard notes ADAURA lacked OS benefit [<a href="?chapter=91#p1427">p. 1427</a>]. In current practice (ADAURA, NEJM), 5-year stage II–IIIA OS was 85% vs 73%.
+
+</details>
 
 <details class="study-self-check" data-check-key="91s:10"><summary>How do PD-L1 TPS, histology, and age ≥70 shape first- and second-line therapy in driver-negative metastatic NSCLC?</summary>
 
@@ -422,7 +430,11 @@ The phase III ESOGIA trial (Elderly Selection on Geriatric Index Assessment) stu
 
 </details>
 
-<details class="study-self-check" data-check-key="91s:11"><summary>Which paraneoplastic syndromes distinguish SCLC from squamous cell carcinoma and adenocarcinoma, and how is LEMS distinguished from myasthenia gravis?</summary>  <strong>SCLC causes SIADH, Cushing, and LEMS; squamous cell carcinoma is linked to PTHrP hypercalcemia and adenocarcinoma to hypertrophic osteoarthropathy</strong> [<a href="?chapter=91#p1424">p. 1424</a>] (Harrison). LEMS shows 20–50 Hz CMAP increment (vs anti-AChR MG) and P/Q-type calcium channel antibodies with hyporeflexia and dry mouth (Harrison).  </details>
+<details class="study-self-check" data-check-key="91s:11"><summary>Which paraneoplastic syndromes distinguish SCLC from squamous cell carcinoma and adenocarcinoma, and how is LEMS distinguished from myasthenia gravis?</summary>
+
+<strong>SCLC causes SIADH, Cushing, and LEMS; Hazzard links osteoarthropathy and hypercalcemia in squamous cancer (see Book quirks)</strong> [<a href="?chapter=91#p1424">p. 1424</a>]. Squamous cancer causes PTHrP hypercalcemia and adenocarcinoma causes hypertrophic osteoarthropathy (Harrison). LEMS shows 20–50 Hz CMAP increment (vs anti-AChR MG) and P/Q-type calcium channel antibodies with hyporeflexia and dry mouth (Harrison).
+
+</details>
 
 <details class="study-self-check" data-check-key="91s:12"><summary>What is the standard treatment backbone for limited-stage versus extensive-stage SCLC, including ADRIATIC?</summary>
 

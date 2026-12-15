@@ -331,9 +331,17 @@ Table 59-7 (p. 912): indication, formulations, dose steps and adverse effects of
 
 </details>
 
-<details class="study-self-check" data-check-key="59s:recall-4"><summary>How much does Apolipoprotein E (APOE) ε4 raise Alzheimer disease risk, and when is genetic testing recommended?</summary>  <strong>~Fourfold (≥1 copy), ~12-fold (2).</strong> Avoid routine APOE ε4 testing; reserve PSEN1, PSEN2, and APP testing for specialists evaluating suspected familial AD. Current practice: APOE ε4 status guides anti-amyloid eligibility and counseling. [<a href="?chapter=59#p895">p. 895</a>, <a href="?chapter=59#p906">906</a>]  </details>
+<details class="study-self-check" data-check-key="59s:recall-4"><summary>How much does Apolipoprotein E (APOE) ε4 raise Alzheimer disease risk in Hazzard, and when is genetic testing recommended?</summary>
 
-<details class="study-self-check" data-check-key="59s:recall-5"><summary>What Alzheimer disease risk estimates are associated with midlife obesity, physical inactivity, traumatic brain injury, late-life depression, and low education?</summary>  <strong>Midlife obesity (RR 1.60) and physical inactivity (RR 1.82)</strong> raise AD risk. Late-life depression carries pooled OR 1.65. Moderate TBI raises risk twofold and severe TBI with LOC fourfold. Low education carries pooled RR 1.80. [<a href="?chapter=59#p896">p. 896</a>, <a href="?chapter=59#p897">897</a>]  </details>
+<strong>~Fourfold (≥1 copy), ~12-fold (2).</strong> Avoid routine APOE ε4 testing; reserve PSEN1, PSEN2, and APP testing for specialists evaluating suspected familial AD. Current practice: APOE ε4 status guides anti-amyloid eligibility and counseling. [<a href="?chapter=59#p895">p. 895</a>, <a href="?chapter=59#p906">906</a>]
+
+</details>
+
+<details class="study-self-check" data-check-key="59s:recall-5"><summary>What Alzheimer disease risk estimates does Hazzard report for midlife obesity, physical inactivity, traumatic brain injury, late-life depression, and low education?</summary>
+
+<strong>Midlife obesity (RR 1.60) and physical inactivity (RR 1.82)</strong> raise AD risk. Late-life depression carries pooled OR 1.65. Moderate TBI raises risk twofold and severe TBI with LOC fourfold. Low education carries pooled RR 1.80. [<a href="?chapter=59#p896">p. 896</a>, <a href="?chapter=59#p897">897</a>]
+
+</details>
 
 <details class="study-self-check" data-check-key="59s:recall-6"><summary>What are the three components of the 2012 NIA-AA neuropathologic ABC score, and how often does sporadic cerebral amyloid angiopathy co-occur with Alzheimer disease?</summary>
 
@@ -359,7 +367,11 @@ Table 59-7 (p. 912): indication, formulations, dose steps and adverse effects of
 
 </details>
 
-<details class="study-self-check" data-check-key="59s:recall-10"><summary>Which routine laboratory tests and brain imaging are recommended for a patient with documented cognitive impairment?</summary>  <strong>Obtain brain CT or MRI in documented cognitive impairment.</strong> Recommended labs include vitamin B12, folate, TSH, electrolytes, CBC, LFTs, and 25-OH vitamin D (plus HIV or syphilis if atypical or at-risk). Check thiamine (vitamin B1) for assumed heavy alcohol use. [<a href="?chapter=59#p903">p. 903</a>, <a href="?chapter=59#p906">906</a>]  </details>
+<details class="study-self-check" data-check-key="59s:recall-10"><summary>Which routine laboratory tests and brain imaging does Hazzard recommend for a patient with documented cognitive impairment?</summary>
+
+<strong>Obtain brain CT or MRI in documented cognitive impairment.</strong> Recommended labs include vitamin B12, folate, TSH, electrolytes, CBC, LFTs, and 25-OH vitamin D (plus HIV or syphilis if atypical or at-risk). Check thiamine (vitamin B1) for assumed heavy alcohol use. [<a href="?chapter=59#p903">p. 903</a>, <a href="?chapter=59#p906">906</a>]
+
+</details>
 
 <details class="study-self-check" data-check-key="59s:recall-11"><summary>What ARIA (amyloid-related imaging abnormality) rate was seen with high-dose aducanumab, and what fraction of those cases were symptomatic?</summary>
 
@@ -385,7 +397,11 @@ Table 59-7 (p. 912): indication, formulations, dose steps and adverse effects of
 
 </details>
 
-<details class="study-self-check" data-check-key="59s:recall-15"><summary>What did SPRINT-MIND show for intensive blood pressure control, and what are the clinical triggers for 24-hour supervision, stopping dementia drugs, and avoiding feeding tubes?</summary>  <strong>SBP &lt;120 vs &lt;140 mm Hg cut incident MCI by 19%.</strong> Arrange 24-hour supervision once patients cannot recognize what to do in emergencies. Consider stopping AChEIs or memantine when patients lose meaningful social interaction or self-care. Avoid feeding tubes (no survival, comfort, ulcer, infection, or aspiration benefit). [<a href="?chapter=59#p915">p. 915</a>, <a href="?chapter=59#p916">916</a>]  </details>
+<details class="study-self-check" data-check-key="59s:recall-15"><summary>What did SPRINT-MIND show for intensive blood pressure control, and what are Hazzard's triggers for 24-hour supervision, stopping dementia drugs, and avoiding feeding tubes?</summary>
+
+<strong>SBP &lt;120 vs &lt;140 mm Hg cut incident MCI by 19%.</strong> Arrange 24-hour supervision once patients cannot recognize what to do in emergencies. Consider stopping AChEIs or memantine when patients lose meaningful social interaction or self-care. Avoid feeding tubes (no survival, comfort, ulcer, infection, or aspiration benefit). [<a href="?chapter=59#p915">p. 915</a>, <a href="?chapter=59#p916">916</a>]
+
+</details>
 
 <div hidden data-study-flashcards data-reader-metadata="flashcards-entry"></div>
 
