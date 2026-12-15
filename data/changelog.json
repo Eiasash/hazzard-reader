@@ -2,6 +2,13 @@
   "schema": 1,
   "releases": [
     {
+      "version": "v805",
+      "date": "2026-12-16",
+      "changes": [
+        "146 practice questions on dementia and Parkinson disease rewritten and 27 new ones added, in the exam's short case format"
+      ]
+    },
+    {
       "version": "v804",
       "date": "2026-12-16",
       "changes": [
