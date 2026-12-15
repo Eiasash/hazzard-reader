@@ -11425,7 +11425,7 @@
       0
     ],
     "t": "2021-Dec-Subspec",
-    "explanation": "**Obesity can contribute to disability and urinary incontinence in older adults.**\n\n**A. סיכון מוגבר לאי שליטה על שתן.** Excess body weight can cause or aggravate leakage.\n**B. הסיכון לתמותה שלו גבוה משמעותית מאדם בגילו עם BMI-22.** Survival in older adults has a complex relationship to body mass. These two values do not establish a large difference.\n**C. סיכון מוגבר לאוסטאופורוזיס.** Greater weight can accompany higher bone density. Low bone density cannot be inferred from this measurement.\n**D. סיכון מוגבר לסרקופניה.** Low muscle mass can coexist with obesity, but it requires separate assessment.\n\nTrap: Sarcopenic obesity is a real phenotype, which can tempt a diagnosis based on weight alone.\n\nReference · Hazzard 8e, Ch. 30, pp. 412–413, Table 30-4.",
+    "explanation": "**Normal weight is a body mass index (BMI) between 19 and 25, overweight is 25 to below 30, and obesity is 30 or more.** Obesity can contribute to disability and urinary incontinence in older adults.\n\n**A. סיכון מוגבר לאי שליטה על שתן.** Excess body weight can cause or aggravate leakage.\n**B. הסיכון לתמותה שלו גבוה משמעותית מאדם בגילו עם BMI-22.** His body mass index of 30 meets the obesity threshold while that comparison value lies in the normal 19 to 25 range. Consistent higher mortality appears only below 19, and these values do not establish a large survival difference.\n**C. סיכון מוגבר לאוסטאופורוזיס.** Greater weight can accompany higher bone density. Low bone density cannot be inferred from this measurement.\n**D. סיכון מוגבר לסרקופניה.** Low muscle mass can coexist with obesity, but it requires separate assessment.\n\nTrap: Sarcopenic obesity is a real phenotype, which can tempt a diagnosis based on weight alone.\n\nReference · Hazzard 8e, Ch. 30, pp. 412–413, Table 30-4.",
     "ref": "Hazzard 7e · p. 493-495",
     "images": [],
     "topic": 9,
@@ -11457,7 +11457,7 @@
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". הסיכון לתמותה שלו גבוה משמעותית מאדם בגילו עם BMI-22.** Survival in older adults has a complex relationship to body mass. These two values do not establish a large difference."
+          "body": ". הסיכון לתמותה שלו גבוה משמעותית מאדם בגילו עם BMI-22.** His body mass index of 30 meets the obesity threshold while that comparison value lies in the normal 19 to 25 range. Consistent higher mortality appears only below 19, and these values do not establish a large survival difference."
         }
       ],
       [
@@ -11477,7 +11477,7 @@
     ],
     "explanationParts": [
       {
-        "text": "**Obesity can contribute to disability and urinary incontinence in older adults.**\n"
+        "text": "**Normal weight is a body mass index (BMI) between 19 and 25, overweight is 25 to below 30, and obesity is 30 or more.** Obesity can contribute to disability and urinary incontinence in older adults.\n"
       },
       {
         "options": [
@@ -30104,7 +30104,7 @@
       0
     ],
     "t": "Hazzard",
-    "explanation": "**Older adults start an immediate-release opioid at 25% to 50% of the younger-adult dose. Morphine is a poor choice when kidney function is low, because a neurotoxic metabolite builds up.**\n\n**A. Immediate-release oxycodone 2.5 mg every 4 to 6 hours.** The usual start is 5 to 10 mg, so 2.5 mg is a suitable reduction for his age and kidney function, and it can be titrated to comfort.\n**B. Immediate-release oxycodone 10 mg every 4 to 6 hours.** A dose of 10 mg is the top of the younger-adult starting range, and kidney impairment raises oxycodone levels by about half.\n**C. Immediate-release morphine 5 mg every 4 to 6 hours.** Morphine-3-glucuronide builds up at a clearance of 26 and causes myoclonus, allodynia and worse pain, a hazard that a lower dose does not remove.\n**D. Extended-release morphine tablets 15 mg every 12 hours.** Extended-release morphine is avoided in a patient who has never taken an opioid, and its metabolite also builds up at his clearance.\n\nTrap: Immediate-release morphine is tempting as the traditional drug for cancer pain, but its neurotoxic metabolite builds up at a clearance of 26.\n\nReference · Hazzard 8e, ch. 68, pp. 1060–1061, Table 68-6, and ch. 69, p. 1074; oxycodone prescribing information 2026, section 8.7.",
+    "explanation": "**Older adults start an immediate-release opioid at 25% to 50% of the younger-adult dose. Morphine is a poor choice when kidney function is low, because a neurotoxic metabolite builds up.**\n\n**A. Immediate-release oxycodone 2.5 mg every 4 to 6 hours.** At a creatinine clearance of 26 mL/min (below 60 mL/min), plasma oxycodone concentrations are about 50% higher, so half of 5 mg (2.5 mg) fits his age and kidney function. This starting dose can then be titrated to comfort.\n**B. Immediate-release oxycodone 10 mg every 4 to 6 hours.** The usual younger-adult starting range is 5 to 10 mg every 4 to 6 hours, making 10 mg the top end. Below a creatinine clearance of 60 mL/min, plasma oxycodone concentrations are approximately 50% higher than with normal renal function.\n**C. Immediate-release morphine 5 mg every 4 to 6 hours.** Morphine-3-glucuronide builds up at a clearance of 26 and causes myoclonus, allodynia and worse pain, a hazard that a lower dose does not remove.\n**D. Extended-release morphine tablets 15 mg every 12 hours.** Extended-release morphine is avoided in a patient who has never taken an opioid, and its metabolite also builds up at his clearance.\n\nTrap: Immediate-release morphine is tempting as the traditional drug for cancer pain, but its neurotoxic metabolite builds up at a clearance of 26.\n\nReference · Hazzard 8e, ch. 68, pp. 1060–1061, Table 68-6, and ch. 69, p. 1074; oxycodone prescribing information 2026, section 8.7.",
     "ref": "Hazzard 8e, ch. 68, pp. 1060–1061, Table 68-6, and ch. 69, p. 1074; oxycodone prescribing information 2026, section 8.7",
     "images": [],
     "topic": 28,
@@ -30125,14 +30125,14 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Immediate-release oxycodone 2.5 mg every 4 to 6 hours.** The usual start is 5 to 10 mg, so 2.5 mg is a suitable reduction for his age and kidney function, and it can be titrated to comfort."
+          "body": ". Immediate-release oxycodone 2.5 mg every 4 to 6 hours.** At a creatinine clearance of 26 mL/min (below 60 mL/min), plasma oxycodone concentrations are about 50% higher, so half of 5 mg (2.5 mg) fits his age and kidney function. This starting dose can then be titrated to comfort."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Immediate-release oxycodone 10 mg every 4 to 6 hours.** A dose of 10 mg is the top of the younger-adult starting range, and kidney impairment raises oxycodone levels by about half."
+          "body": ". Immediate-release oxycodone 10 mg every 4 to 6 hours.** The usual younger-adult starting range is 5 to 10 mg every 4 to 6 hours, making 10 mg the top end. Below a creatinine clearance of 60 mL/min, plasma oxycodone concentrations are approximately 50% higher than with normal renal function."
         }
       ],
       [
@@ -56917,7 +56917,7 @@
       0
     ],
     "t": "Hazzard",
-    "explanation": "**Watchful waiting suits a man with mild to moderate symptoms that do not trouble him, with regular follow-up and avoidance of cold tablets containing antihistamines or alpha-agonists, which can cause retention.** A score of 8 to 19 is moderate.\n\n**A. Follow-up, stopping both self-bought products.** Men with mild to moderate symptoms who are comfortable with follow-up suit watchful waiting, and the antihistamine cold tablets are stopped because they can cause urinary retention.\n**B. Saw palmetto daily, with a yearly symptom score.** Plant-extract trials are short and use unstandardized preparations, and a later randomized trial found saw palmetto no different from placebo, so it offers no proven protection.\n**C. Tamsulosin at night, to lower his risk of retention.** Alpha-blockers relieve symptoms but do not prevent urinary retention, and his symptoms do not bother him.\n**D. Finasteride daily, to lower his risk of retention.** Finasteride lowered retention most in men with prostates above 58 mL, whereas his measures 25 mL, so he would take a daily drug for little benefit.\n\nTrap: Tamsulosin at night tempts as protection against retention, but alpha-blockers do not prevent retention, whereas stopping antihistamine cold tablets removes a real cause.\n\nReference · Hazzard 8e, Ch. 38, pp. 559, 566–568.",
+    "explanation": "**Watchful waiting suits a man with mild to moderate symptoms that do not trouble him, with regular follow-up and avoidance of cold tablets containing antihistamines or alpha-agonists, which can cause retention.** Scores of 0 to 7 indicate mild symptoms, 8 to 19 moderate, and 20 to 35 severe.\n\n**A. Follow-up, stopping both self-bought products.** His International Prostate Symptom Score of 9 falls in the 8 to 19 moderate band for watchful waiting when symptoms are tolerable. The antihistamine cold tablets are stopped because they can cause urinary retention.\n**B. Saw palmetto daily, with a yearly symptom score.** Plant-extract trials are short and use unstandardized preparations, and a later randomized trial found saw palmetto no different from placebo, so it offers no proven protection.\n**C. Tamsulosin at night, to lower his risk of retention.** Alpha-blockers relieve symptoms but do not prevent urinary retention, and his symptoms do not bother him.\n**D. Finasteride daily, to lower his risk of retention.** Finasteride lowered retention most in men with prostates above 58 mL, whereas his measures 25 mL, so he would take a daily drug for little benefit.\n\nTrap: Tamsulosin at night tempts as protection against retention, but alpha-blockers do not prevent retention, whereas stopping antihistamine cold tablets removes a real cause.\n\nReference · Hazzard 8e, Ch. 38, pp. 559, 566–568.",
     "ref": "Hazzard 8e, Ch. 38, pp. 559, 566–568",
     "images": [],
     "topic": 50,
@@ -56939,7 +56939,7 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Follow-up, stopping both self-bought products.** Men with mild to moderate symptoms who are comfortable with follow-up suit watchful waiting, and the antihistamine cold tablets are stopped because they can cause urinary retention."
+          "body": ". Follow-up, stopping both self-bought products.** His International Prostate Symptom Score of 9 falls in the 8 to 19 moderate band for watchful waiting when symptoms are tolerable. The antihistamine cold tablets are stopped because they can cause urinary retention."
         }
       ],
       [
@@ -56966,7 +56966,7 @@
     ],
     "explanationParts": [
       {
-        "text": "**Watchful waiting suits a man with mild to moderate symptoms that do not trouble him, with regular follow-up and avoidance of cold tablets containing antihistamines or alpha-agonists, which can cause retention.** A score of 8 to 19 is moderate.\n"
+        "text": "**Watchful waiting suits a man with mild to moderate symptoms that do not trouble him, with regular follow-up and avoidance of cold tablets containing antihistamines or alpha-agonists, which can cause retention.** Scores of 0 to 7 indicate mild symptoms, 8 to 19 moderate, and 20 to 35 severe.\n"
       },
       {
         "options": [
@@ -83917,7 +83917,7 @@
       0
     ],
     "t": "Hazzard",
-    "explanation": "**The general adult maximum of acetaminophen is 4 g a day, but 3 g is the safer ceiling for long-term use in a frail older person, with regular liver tests.**\n\n**A. Up to 3 g a day, with regular liver tests.** Three grams a day is the safer ceiling when a frail 84-year-old takes the drug for a year. Regular liver tests can show harm early.\n**B. Up to 4 g a day, as her liver tests are normal.** Four grams a day is the general adult maximum, but taken daily for a year by a frail woman of 84 it leaves too little margin against liver damage. Normal tests today do not protect her later.\n**C. Up to 3 g a day, with liver tests if unwell.** The dose is suitable, but a year of daily use calls for planned liver tests. Waiting until she feels unwell could miss early liver damage.\n**D. Up to 2 g a day, with celecoxib 100 mg daily.** Celecoxib is an oral anti-inflammatory drug and can harm the kidneys, so it should be avoided at a creatinine clearance of 25. The lower acetaminophen dose does not make it safe.\n\nTrap: Up to 4 g a day is tempting because it is the general adult maximum, but a frail older person on long-term treatment is safer at 3 g.\n\nKey note: Hazzard attributes the 3 g/day limit to the Food and Drug Administration. In contrast, its pain chapter gives 4 g as the maximum total daily dose. It recommends a lower maximum for patients with hepatic impairment or a history of alcohol use, which she lacks. The American College of Rheumatology and Arthritis Foundation osteoarthritis guideline also recommends a maximum of 3 g daily.\n\nCurrent practice: The question assumes prolonged use. NICE NG226 (2022) reserves paracetamol for occasional short courses when other drug treatments are unsuitable or ineffective.\n\nReference · Hazzard 8e, Ch. 52, pp. 787–788, Ch. 68, pp. 1061–1062, Table 68-6. Food and Drug Administration, Acetaminophen, adult maximum in 24 hours. American College of Rheumatology and Arthritis Foundation, osteoarthritis guideline, 2019, acetaminophen. NICE NG226, section 1.4, 2022.",
+    "explanation": "**The general adult maximum of acetaminophen is 4 g a day, but 3 g is the safer ceiling for long-term use in a frail older person, with regular liver tests.**\n\n**A. Up to 3 g a day, with regular liver tests.** Three grams a day is the safer ceiling when a frail 84-year-old takes the drug for a year. Regular liver tests can show harm early.\n**B. Up to 4 g a day, as her liver tests are normal.** Four grams a day is the general adult maximum, but taken daily for a year by a frail woman of 84 it leaves too little margin against liver damage. Normal tests today do not protect her later.\n**C. Up to 3 g a day, with liver tests if unwell.** The dose is suitable, but a year of daily use calls for planned liver tests. Waiting until she feels unwell could miss early liver damage.\n**D. Up to 2 g a day, with celecoxib 100 mg daily.** Celecoxib is an oral anti-inflammatory drug and can harm the kidneys, so it should be avoided at a creatinine clearance of 25. Patients with chronic kidney disease and an estimated glomerular filtration rate below 30 mL/min should avoid nonsteroidal anti-inflammatory drugs.\n\nTrap: Up to 4 g a day is tempting because it is the general adult maximum, but a frail older person on long-term treatment is safer at 3 g.\n\nKey note: In Hazzard, the daily acetaminophen ceiling in osteoarthritis is 3 g. By contrast, 4 g is also listed as the general adult maximum total daily dose. It recommends a lower maximum for patients with hepatic impairment or a history of alcohol use, which she lacks. The American College of Rheumatology and Arthritis Foundation osteoarthritis guideline also recommends a maximum of 3 g daily.\n\nCurrent practice: The question assumes prolonged use. NICE NG226 (2022) reserves paracetamol for occasional short courses when other drug treatments are unsuitable or ineffective.\n\nReference · Hazzard 8e, Ch. 52, pp. 787–788, Ch. 68, pp. 1061–1062, Table 68-6. Food and Drug Administration, Acetaminophen, adult maximum in 24 hours. American College of Rheumatology and Arthritis Foundation, osteoarthritis guideline, 2019, acetaminophen. NICE NG226, section 1.4, 2022.",
     "ref": "Hazzard 8e, ch. 52, pp. 787, 788, and ch. 68, p. 1062",
     "images": [],
     "topic": 14,
@@ -83959,7 +83959,7 @@
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Up to 2 g a day, with celecoxib 100 mg daily.** Celecoxib is an oral anti-inflammatory drug and can harm the kidneys, so it should be avoided at a creatinine clearance of 25. The lower acetaminophen dose does not make it safe."
+          "body": ". Up to 2 g a day, with celecoxib 100 mg daily.** Celecoxib is an oral anti-inflammatory drug and can harm the kidneys, so it should be avoided at a creatinine clearance of 25. Patients with chronic kidney disease and an estimated glomerular filtration rate below 30 mL/min should avoid nonsteroidal anti-inflammatory drugs."
         }
       ]
     ],
@@ -83988,7 +83988,7 @@
         ]
       },
       {
-        "text": "\nTrap: Up to 4 g a day is tempting because it is the general adult maximum, but a frail older person on long-term treatment is safer at 3 g.\n\nKey note: Hazzard attributes the 3 g/day limit to the Food and Drug Administration. In contrast, its pain chapter gives 4 g as the maximum total daily dose. It recommends a lower maximum for patients with hepatic impairment or a history of alcohol use, which she lacks. The American College of Rheumatology and Arthritis Foundation osteoarthritis guideline also recommends a maximum of 3 g daily.\n\nCurrent practice: The question assumes prolonged use. NICE NG226 (2022) reserves paracetamol for occasional short courses when other drug treatments are unsuitable or ineffective.\n\nReference · Hazzard 8e, Ch. 52, pp. 787–788, Ch. 68, pp. 1061–1062, Table 68-6. Food and Drug Administration, Acetaminophen, adult maximum in 24 hours. American College of Rheumatology and Arthritis Foundation, osteoarthritis guideline, 2019, acetaminophen. NICE NG226, section 1.4, 2022."
+        "text": "\nTrap: Up to 4 g a day is tempting because it is the general adult maximum, but a frail older person on long-term treatment is safer at 3 g.\n\nKey note: In Hazzard, the daily acetaminophen ceiling in osteoarthritis is 3 g. By contrast, 4 g is also listed as the general adult maximum total daily dose. It recommends a lower maximum for patients with hepatic impairment or a history of alcohol use, which she lacks. The American College of Rheumatology and Arthritis Foundation osteoarthritis guideline also recommends a maximum of 3 g daily.\n\nCurrent practice: The question assumes prolonged use. NICE NG226 (2022) reserves paracetamol for occasional short courses when other drug treatments are unsuitable or ineffective.\n\nReference · Hazzard 8e, Ch. 52, pp. 787–788, Ch. 68, pp. 1061–1062, Table 68-6. Food and Drug Administration, Acetaminophen, adult maximum in 24 hours. American College of Rheumatology and Arthritis Foundation, osteoarthritis guideline, 2019, acetaminophen. NICE NG226, section 1.4, 2022."
       }
     ],
     "content_changed": true
@@ -109521,7 +109521,7 @@
       0
     ],
     "t": "AGS Beers 2023",
-    "explanation": "**Ciprofloxacin doses for common infections typically need reduction below a creatinine clearance of 30 mL/min, because of more seizures, confusion and tendon rupture.**\n\n**A. Reduce it to limit seizures and tendon harm.** Below 30 the dose is reduced, because seizures, confusion and tendon rupture become more likely.\n**B. Avoid it whenever clearance is below 50.** The recommendation is reduction below 30, rather than avoidance below 50.\n**C. Use the usual dose until clearance is below 15.** Reduction starts below 30, so waiting for 15 is too late.\n**D. Use the usual dose with liver checks.** Liver checks do not replace the dose reduction below 30.\n\nTrap: Avoiding it below 50 is tempting as caution, but ciprofloxacin is reduced below 30.\n\nReference · AGS Beers Criteria 2023, J Am Geriatr Soc 2023;71, Table 6.",
+    "explanation": "**Ciprofloxacin doses for common infections typically need reduction below a creatinine clearance of 30 mL/min, because of more seizures, confusion and tendon rupture.**\n\n**A. Reduce it to limit seizures and tendon harm.** His creatinine clearance of 24 mL/min is below the 30 mL/min threshold, so the dose is reduced. Seizures, confusion and tendon rupture become more likely above standard exposure at this clearance.\n**B. Avoid it whenever clearance is below 50.** The recommendation is reduction below 30, rather than avoidance below 50.\n**C. Use the usual dose until clearance is below 15.** Reduction starts below 30, so waiting for 15 is too late.\n**D. Use the usual dose with liver checks.** Liver checks do not replace the dose reduction below 30.\n\nTrap: Avoiding it below 50 is tempting as caution, but ciprofloxacin is reduced below 30.\n\nReference · AGS Beers Criteria 2023, J Am Geriatr Soc 2023;71, Table 6.",
     "ref": "AGS Beers Criteria 2023, J Am Geriatr Soc 2023;71, Table 6",
     "images": [],
     "topic": 8,
@@ -109542,7 +109542,7 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Reduce it to limit seizures and tendon harm.** Below 30 the dose is reduced, because seizures, confusion and tendon rupture become more likely."
+          "body": ". Reduce it to limit seizures and tendon harm.** His creatinine clearance of 24 mL/min is below the 30 mL/min threshold, so the dose is reduced. Seizures, confusion and tendon rupture become more likely above standard exposure at this clearance."
         }
       ],
       [
@@ -125495,7 +125495,7 @@
       1
     ],
     "t": "Hazzard",
-    "explanation": "**For acute simple cystitis, first-line treatment is nitrofurantoin 100 mg twice daily for 5 days or trimethoprim-sulfamethoxazole, and nitrofurantoin suits older adults with a clearance of 30 or more.**\n\n**A. Ciprofloxacin for 7 days.** Fluoroquinolones are second-line for simple cystitis because of resistance and side effects.\n**B. Nitrofurantoin for 5 days.** Nitrofurantoin is first-line, her isolate is susceptible, and her clearance of 42 allows it.\n**C. Trimethoprim-sulfamethoxazole.** It is first-line in general, but her isolate is resistant to it.\n**D. Amoxicillin–clavulanate.** Amoxicillin–clavulanate is second-line for simple cystitis, whereas nitrofurantoin is first-line.\n\nTrap: Ciprofloxacin is tempting because the isolate is susceptible, but fluoroquinolones are second-line for simple cystitis.\n\nReference · Hazzard 8e, ch. 106, p. 1708, Table 106-6.",
+    "explanation": "**For acute simple cystitis, first-line treatment is nitrofurantoin 100 mg twice daily for 5 days or trimethoprim-sulfamethoxazole, and nitrofurantoin suits older adults with a clearance of 30 or more.**\n\n**A. Ciprofloxacin for 7 days.** Fluoroquinolones are second-line for simple cystitis because of resistance and side effects.\n**B. Nitrofurantoin for 5 days.** Nitrofurantoin is first-line, her isolate is susceptible, and her clearance of 42 allows it. It is avoided below a creatinine clearance of 30 mL/min.\n**C. Trimethoprim-sulfamethoxazole.** It is first-line in general, but her isolate is resistant to it.\n**D. Amoxicillin–clavulanate.** Amoxicillin–clavulanate is second-line for simple cystitis, whereas nitrofurantoin is first-line.\n\nTrap: Ciprofloxacin is tempting because the isolate is susceptible, but fluoroquinolones are second-line for simple cystitis.\n\nReference · Hazzard 8e, ch. 106, p. 1708, Table 106-6.",
     "ref": "Hazzard 8e, ch. 106, p. 1708, Table 106-6",
     "images": [],
     "topic": 27,
@@ -125524,7 +125524,7 @@
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Nitrofurantoin for 5 days.** Nitrofurantoin is first-line, her isolate is susceptible, and her clearance of 42 allows it."
+          "body": ". Nitrofurantoin for 5 days.** Nitrofurantoin is first-line, her isolate is susceptible, and her clearance of 42 allows it. It is avoided below a creatinine clearance of 30 mL/min."
         }
       ],
       [
@@ -140445,7 +140445,7 @@
       2
     ],
     "t": "Hazzard",
-    "explanation": "**Topical lidocaine reduces nerve firing at the painful site, which suits localized postherpetic pain when falls, urinary symptoms or drug interactions make the oral drugs hazardous.**\n\n**A. Amitriptyline 10 mg at bedtime.** Amitriptyline has potent anticholinergic activity, which can cause urinary retention in a man whose stream is already slow, and it is avoided after a fall.\n**B. Pregabalin 25 mg at bedtime.** Pregabalin is in the same class as the gabapentin that made him drowsy and led to his fall, and reduced kidney function raises that risk.\n**C. Lidocaine 5% patch on the trunk.** His pain is confined to one dermatome, so a patch acts where it hurts, whereas oral drugs expose him to more drowsiness, falls and urinary retention.\n**D. Carbamazepine 200 mg twice daily.** Carbamazepine lowers apixaban levels, which weakens his stroke prevention, and it can also cause sedation and a low sodium.\n\nTrap: Pregabalin is tempting as an established drug for postherpetic pain, but it belongs to the class that has already made him drowsy and led to a fall.\n\nReference · Hazzard 8e, ch. 68, pp. 1063–1065, Table 68-8; American Geriatrics Society Alternatives to Beers Criteria Medications 2025, section 3.3; carbamazepine prescribing information 2026, section on drug interactions.",
+    "explanation": "**Topical lidocaine reduces nerve firing at the painful site, which suits localized postherpetic pain when falls, urinary symptoms or drug interactions make the oral drugs hazardous.**\n\n**A. Amitriptyline 10 mg at bedtime.** Amitriptyline has potent anticholinergic activity, which can cause urinary retention in a man whose stream is already slow, and it is avoided after a fall.\n**B. Pregabalin 25 mg at bedtime.** Pregabalin belongs to the same gabapentinoid class as gabapentin, which already caused him drowsiness and a fall. His creatinine clearance of 48 mL/min is below the 60 mL/min threshold where dose reduction is required for central nervous system adverse effects.\n**C. Lidocaine 5% patch on the trunk.** His pain is confined to one dermatome, so a patch acts where it hurts, whereas oral drugs expose him to more drowsiness, falls and urinary retention.\n**D. Carbamazepine 200 mg twice daily.** Carbamazepine lowers apixaban levels, which weakens his stroke prevention, and it can also cause sedation and a low sodium.\n\nTrap: Pregabalin is tempting as an established drug for postherpetic pain, but it belongs to the class that has already made him drowsy and led to a fall.\n\nReference · Hazzard 8e, ch. 68, pp. 1063–1065, Table 68-8; American Geriatrics Society Alternatives to Beers Criteria Medications 2025, section 3.3; carbamazepine prescribing information 2026, section on drug interactions.",
     "ref": "Hazzard 8e, ch. 68, pp. 1063–1065, Table 68-8; American Geriatrics Society Alternatives to Beers Criteria Medications 2025, section 3.3; carbamazepine prescribing information 2026, section on drug interactions",
     "images": [],
     "topic": 14,
@@ -140473,7 +140473,7 @@
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Pregabalin 25 mg at bedtime.** Pregabalin is in the same class as the gabapentin that made him drowsy and led to his fall, and reduced kidney function raises that risk."
+          "body": ". Pregabalin 25 mg at bedtime.** Pregabalin belongs to the same gabapentinoid class as gabapentin, which already caused him drowsiness and a fall. His creatinine clearance of 48 mL/min is below the 60 mL/min threshold where dose reduction is required for central nervous system adverse effects."
         }
       ],
       [
@@ -164904,7 +164904,7 @@
     ],
     "t": "Hazzard",
     "content_changed": true,
-    "explanation": "**Buprenorphine combined with naloxone suits a man who has injected his tablets, because the added naloxone discourages injection, and buprenorphine is likely safer than methadone when arrhythmia is a concern.** It starts at 4 mg/1 mg under the tongue once withdrawal is established, because an earlier dose can precipitate it, to a total of 8 mg/2 mg on the first day.\n\n**A. Daily supervised oral methadone.** Methadone prolongs the QT interval and carries a greater risk of respiratory depression and overdose than a partial agonist, so it is the less safe agonist with his electrocardiogram.\n**B. Sublingual buprenorphine with naloxone.** The added naloxone discourages the injecting he has done before, while the partial agonist treats his disorder with a ceiling effect on respiratory depression and likely less arrhythmia risk than methadone.\n**C. Sublingual buprenorphine without naloxone.** This is the same partial agonist, but without naloxone nothing in the tablet discourages him from dissolving and injecting it again.\n**D. Monthly injections of naltrexone.** Naltrexone requires that he is not taking opioids, because it precipitates withdrawal while they are still present, and he last used oxycodone only yesterday.\n\nTrap: Daily supervised oral methadone tempts because it may retain patients in treatment slightly better, but it prolongs the QT interval, whereas buprenorphine is likely safer with ventricular arrhythmias.\n\nReference · Hazzard 8e, Ch. 23, pp. 325–326, Table 23-4; Harrison 22e, Ch. 467, p. 3691.",
+    "explanation": "**Buprenorphine combined with naloxone suits a man who has injected his tablets, because the added naloxone discourages injection, and buprenorphine is likely safer than methadone when arrhythmia is a concern.** It starts at 4 mg/1 mg under the tongue once withdrawal is established, because an earlier dose can precipitate it, to a total of 8 mg/2 mg on the first day.\n\n**A. Daily supervised oral methadone.** Methadone prolongs the QT interval and carries a greater risk of respiratory depression and overdose than a partial agonist, so it is the less safe agonist with his electrocardiogram.\n**B. Sublingual buprenorphine with naloxone.** The added naloxone discourages the injecting he has done before, while the partial agonist treats his disorder with a ceiling effect on respiratory depression and likely less arrhythmia risk than methadone.\n**C. Sublingual buprenorphine without naloxone.** This is the same partial agonist, but without naloxone nothing in the tablet discourages him from dissolving and injecting it again.\n**D. Monthly injections of naltrexone.** Naltrexone precipitates severe opioid withdrawal if taken with opioids, so a patient must be opioid-free for 7 to 10 days. Because he used oxycodone only 24 hours ago, starting naltrexone now would trigger acute withdrawal.\n\nTrap: Daily supervised oral methadone tempts because it may retain patients in treatment slightly better, but it prolongs the QT interval, whereas buprenorphine is likely safer with ventricular arrhythmias.\n\nReference · Hazzard 8e, Ch. 23, pp. 325–326, Table 23-4; Harrison 22e, Ch. 467, p. 3691.",
     "ref": "Hazzard 8e, Ch. 23, pp. 325–326, Table 23-4; Harrison 22e, Ch. 467, p. 3691",
     "images": [],
     "topic": 28,
@@ -164946,7 +164946,7 @@
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Monthly injections of naltrexone.** Naltrexone requires that he is not taking opioids, because it precipitates withdrawal while they are still present, and he last used oxycodone only yesterday."
+          "body": ". Monthly injections of naltrexone.** Naltrexone precipitates severe opioid withdrawal if taken with opioids, so a patient must be opioid-free for 7 to 10 days. Because he used oxycodone only 24 hours ago, starting naltrexone now would trigger acute withdrawal."
         }
       ]
     ],
@@ -176433,7 +176433,7 @@
       3
     ],
     "t": "Hazzard",
-    "explanation": "**Unfractionated heparin suits renal insufficiency and high bleeding risk where rapid reversal may be needed; with a creatinine clearance of 12 mL/min, rivaroxaban and dabigatran are avoided.** It is given as an 80 U/kg bolus and an 18 U/kg/h infusion, checked every 6 hours until stable, and reversed with protamine.\n\n**A. Rivaroxaban 15 mg twice daily for 21 days, then 20 mg daily.** Rivaroxaban is avoided for venous thromboembolism treatment in severe kidney failure, and her creatinine clearance is below the avoidance cutoff for that use.\n**B. Dabigatran 150 mg twice daily after 5 days of parenteral therapy.** Dabigatran is avoided below a creatinine clearance of 30 mL/min and also needs 5 days of parenteral anticoagulation first.\n**C. Warfarin alone, started at once without a heparin overlap.** Warfarin has a delayed effect and is overlapped with a parenteral anticoagulant for at least 5 days and until the international normalized ratio exceeds 2.0 for 24 hours.\n**D. Intravenous unfractionated heparin, 80 U/kg bolus then 18 U/kg/h.** Intravenous unfractionated heparin suits renal insufficiency and recent bleeding, can be stopped and reversed with protamine, and is monitored every 6 hours until stable.\n\nTrap: Rivaroxaban tempts because it starts without a parenteral lead-in, but at a creatinine clearance of 12 mL/min it is avoided.\n\nCurrent practice (not the book): The rivaroxaban label now avoids it for venous thromboembolism treatment only below a creatinine clearance of 15 mL/min, where the exam edition sets the cutoff at 30 mL/min (Xarelto prescribing information, 2026).\n\nReference · Hazzard 8e, pp. 1520, 1522, Table 96-7; Xarelto prescribing information 2026, section 2.",
+    "explanation": "**Unfractionated heparin suits renal insufficiency and high bleeding risk where rapid reversal may be needed; with a creatinine clearance of 12 mL/min, rivaroxaban and dabigatran are avoided.** It is given as an 80 U/kg bolus and an 18 U/kg/h infusion, checked every 6 hours until stable, and reversed with protamine.\n\n**A. Rivaroxaban 15 mg twice daily for 21 days, then 20 mg daily.** Rivaroxaban is avoided for venous thromboembolism treatment below a creatinine clearance of 30 mL/min. Her clearance of 12 mL/min is even below the 15 mL/min prescribing cutoff.\n**B. Dabigatran 150 mg twice daily after 5 days of parenteral therapy.** Dabigatran is avoided below a creatinine clearance of 30 mL/min and also needs 5 days of parenteral anticoagulation first.\n**C. Warfarin alone, started at once without a heparin overlap.** Warfarin has a delayed effect and is overlapped with a parenteral anticoagulant for at least 5 days and until the international normalized ratio exceeds 2.0 for 24 hours.\n**D. Intravenous unfractionated heparin, 80 U/kg bolus then 18 U/kg/h.** Intravenous unfractionated heparin suits renal insufficiency and recent bleeding, can be stopped and reversed with protamine, and is monitored every 6 hours until stable.\n\nTrap: Rivaroxaban tempts because it starts without a parenteral lead-in, but at a creatinine clearance of 12 mL/min it is avoided.\n\nCurrent practice: Current prescribing information avoids rivaroxaban for venous thromboembolism treatment below a creatinine clearance of 15 mL/min. Earlier guidance used a 30 mL/min cutoff (Xarelto prescribing information). This reflects the 2026 update.\n\nReference · Hazzard 8e, pp. 1520, 1522, Table 96-7; Xarelto prescribing information 2026, section 2.",
     "ref": "Hazzard 8e, pp. 1520, 1522, Table 96-7; Xarelto prescribing information 2026, section 2",
     "images": [],
     "topic": 80,
@@ -176454,7 +176454,7 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Rivaroxaban 15 mg twice daily for 21 days, then 20 mg daily.** Rivaroxaban is avoided for venous thromboembolism treatment in severe kidney failure, and her creatinine clearance is below the avoidance cutoff for that use."
+          "body": ". Rivaroxaban 15 mg twice daily for 21 days, then 20 mg daily.** Rivaroxaban is avoided for venous thromboembolism treatment below a creatinine clearance of 30 mL/min. Her clearance of 12 mL/min is even below the 15 mL/min prescribing cutoff."
         }
       ],
       [
@@ -176504,7 +176504,7 @@
         ]
       },
       {
-        "text": "\nTrap: Rivaroxaban tempts because it starts without a parenteral lead-in, but at a creatinine clearance of 12 mL/min it is avoided.\n\nCurrent practice (not the book): The rivaroxaban label now avoids it for venous thromboembolism treatment only below a creatinine clearance of 15 mL/min, where the exam edition sets the cutoff at 30 mL/min (Xarelto prescribing information, 2026).\n\nReference · Hazzard 8e, pp. 1520, 1522, Table 96-7; Xarelto prescribing information 2026, section 2."
+        "text": "\nTrap: Rivaroxaban tempts because it starts without a parenteral lead-in, but at a creatinine clearance of 12 mL/min it is avoided.\n\nCurrent practice: Current prescribing information avoids rivaroxaban for venous thromboembolism treatment below a creatinine clearance of 15 mL/min. Earlier guidance used a 30 mL/min cutoff (Xarelto prescribing information). This reflects the 2026 update.\n\nReference · Hazzard 8e, pp. 1520, 1522, Table 96-7; Xarelto prescribing information 2026, section 2."
       }
     ],
     "content_changed": true
@@ -210670,7 +210670,7 @@
       1
     ],
     "t": "2024-May-Subspec",
-    "explanation": "**In a man with coronary disease, albuminuria and kidney impairment, a sodium–glucose cotransporter (SGLT-2) inhibitor adds cardiovascular protection and slows kidney disease with little risk of hypoglycemia.**\n\n**A. הפסקת ה- ATORVASTATIN מכיוון שמדובר במטופל מעל גיל 75.** Statins are indicated for nearly all older adults with diabetes and prior cardiovascular disease, so age above 75 is no reason to stop.\n**B. התחלת טיפול ב-EMPAGLIFLOZIN 10 mg (JARDIANCE).** Empagliflozin reduced cardiovascular events and slows chronic kidney disease, which fits his coronary disease and albuminuria.\n**C. הוספת אינסולין קצר טווח עם הארוחות.** Adding short-acting insulin raises the risk of hypoglycemia without the heart and kidney benefits of an SGLT-2 inhibitor.\n**D. הוספת טיפול ב- CLOPIDOGREL 75 mg.** Low-dose aspirin is already his secondary prevention, and adding clopidogrel brings bleeding risk without a stated indication.\n\nTrap: Mealtime insulin is tempting because his glycated hemoglobin is 8.2%, but it adds hypoglycemia risk, whereas empagliflozin protects heart and kidney.\n\nKey note: The chapter advises that these inhibitors may be best avoided at an estimated glomerular filtration rate of 30 to 60 until more data are available, whereas the credited answer starts empagliflozin at 40.\n\nReference · Hazzard 8e, ch. 99, pp. 1571, 1580, Tables 99-8 and 99-11.",
+    "explanation": "**In a man with coronary disease, albuminuria and kidney impairment, a sodium–glucose cotransporter (SGLT-2) inhibitor adds cardiovascular protection and slows kidney disease with little risk of hypoglycemia.**\n\n**A. הפסקת ה- ATORVASTATIN מכיוון שמדובר במטופל מעל גיל 75.** Statins are indicated for nearly all older adults with diabetes and prior cardiovascular disease, so age above 75 is no reason to stop.\n**B. התחלת טיפול ב-EMPAGLIFLOZIN 10 mg (JARDIANCE).** Empagliflozin reduced cardiovascular events and slows chronic kidney disease, which fits his coronary disease and albuminuria. It is contraindicated below an estimated glomerular filtration rate of 30 mL/min, so his value of 40 mL/min clears that cutoff.\n**C. הוספת אינסולין קצר טווח עם הארוחות.** Adding short-acting insulin raises the risk of hypoglycemia without the heart and kidney benefits of an SGLT-2 inhibitor.\n**D. הוספת טיפול ב- CLOPIDOGREL 75 mg.** Low-dose aspirin is already his secondary prevention, and adding clopidogrel brings bleeding risk without a stated indication.\n\nTrap: Mealtime insulin is tempting because his glycated hemoglobin is 8.2%, but it adds hypoglycemia risk, whereas empagliflozin protects heart and kidney.\n\nKey note: In Hazzard, sodium–glucose cotransporter inhibitors are described as best avoided at an estimated glomerular filtration rate of 30 to 60 mL/min pending more data, whereas his value is 40 mL/min. Current chronic kidney disease guidelines recommend initiating these inhibitors at 20 mL/min or above.\n\nReference · Hazzard 8e, ch. 99, pp. 1571, 1580, Tables 99-8 and 99-11.",
     "ref": "Hazzard 8e · p. 1580",
     "images": [],
     "topic": 22,
@@ -210736,7 +210736,7 @@
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". התחלת טיפול ב-EMPAGLIFLOZIN 10 mg (JARDIANCE).** Empagliflozin reduced cardiovascular events and slows chronic kidney disease, which fits his coronary disease and albuminuria."
+          "body": ". התחלת טיפול ב-EMPAGLIFLOZIN 10 mg (JARDIANCE).** Empagliflozin reduced cardiovascular events and slows chronic kidney disease, which fits his coronary disease and albuminuria. It is contraindicated below an estimated glomerular filtration rate of 30 mL/min, so his value of 40 mL/min clears that cutoff."
         }
       ],
       [
@@ -210779,7 +210779,7 @@
         ]
       },
       {
-        "text": "\nTrap: Mealtime insulin is tempting because his glycated hemoglobin is 8.2%, but it adds hypoglycemia risk, whereas empagliflozin protects heart and kidney.\n\nKey note: The chapter advises that these inhibitors may be best avoided at an estimated glomerular filtration rate of 30 to 60 until more data are available, whereas the credited answer starts empagliflozin at 40.\n\nReference · Hazzard 8e, ch. 99, pp. 1571, 1580, Tables 99-8 and 99-11."
+        "text": "\nTrap: Mealtime insulin is tempting because his glycated hemoglobin is 8.2%, but it adds hypoglycemia risk, whereas empagliflozin protects heart and kidney.\n\nKey note: In Hazzard, sodium–glucose cotransporter inhibitors are described as best avoided at an estimated glomerular filtration rate of 30 to 60 mL/min pending more data, whereas his value is 40 mL/min. Current chronic kidney disease guidelines recommend initiating these inhibitors at 20 mL/min or above.\n\nReference · Hazzard 8e, ch. 99, pp. 1571, 1580, Tables 99-8 and 99-11."
       }
     ]
   },
@@ -227078,7 +227078,7 @@
       3
     ],
     "t": "2026-Jun-Subspec",
-    "explanation": "**The Timed Up and Go (TUG) is recommended as a simple screen for who needs a balance and gait assessment, but its predictive value for falls in community dwellers is limited and no cut-point can be recommended.** Simple alternatives with good predictive accuracy include the Alternate Step Test, the Sit to Stand Test and the Short Physical Performance Battery.\n\n**A. זמן ביצוע גבוה מעיד באופן חד משמעי על סיכון גבוה לנפילות, שכן למבחן TUG יש ערך ניבוי גבוה.** A slow time flags her for a full assessment of balance and gait, which is the reason guidelines recommend the test as a simple screen.\n**B. מבחן TUG אינו מתאים להערכת סיכון לנפילות בקהילה ולכן אין להשתמש בו במקרה זה.** Best practice guidelines recommend the test for community dwellers as a simple screen for who needs a balance and gait assessment.\n**C. מבחן TUG בודק בעיקר כוח שרירי ירך ולכן אינו רלוונטי להערכת סיכון לנפילות.** The test times rising from a chair, walking 3 meters, turning, returning and sitting, and the quality of the walk and transfers is recorded, so it tests mobility and balance rather than thigh strength alone.\n**D. מבחן TUG מתאים כסקר ראשוני פשוט, אך ערכו הניבויי מוגבל ואין לו נקודת סף מוסכמת.** It is recommended as a simple screen, yet a review of 25 studies found limited predictive value in community dwellers and no cut-point that could be recommended.\n\nTrap: Discarding the test because its predictive value is limited tempts, but guidelines still recommend it as a simple screen for who needs a balance and gait assessment.\n\nKey note: The key accepts א, ד. An answer was added on appeal. The Timed Up and Go test helps identify patients who need a gait and balance assessment. A long time alone does not reliably predict a fall. The book calls its predictive value for falls in community dwellers limited, so a slow time is not unequivocal proof of high risk.\n\nReference · Hazzard 8e, Ch. 43, p. 637, Table 43-2.",
+    "explanation": "**The Timed Up and Go (TUG) is recommended as a simple screen for who needs a balance and gait assessment, but its predictive value for falls in community dwellers is limited and no cut-point can be recommended.** Simple alternatives with good predictive accuracy include the Alternate Step Test, the Sit to Stand Test and the Short Physical Performance Battery.\n\n**A. זמן ביצוע גבוה מעיד באופן חד משמעי על סיכון גבוה לנפילות, שכן למבחן TUG יש ערך ניבוי גבוה.** A slow time flags her for a full assessment of balance and gait, which is the reason guidelines recommend the test as a simple screen.\n**B. מבחן TUG אינו מתאים להערכת סיכון לנפילות בקהילה ולכן אין להשתמש בו במקרה זה.** Best practice guidelines recommend the test for community dwellers as a simple screen for who needs a balance and gait assessment.\n**C. מבחן TUG בודק בעיקר כוח שרירי ירך ולכן אינו רלוונטי להערכת סיכון לנפילות.** The test times rising from a chair, walking 3 meters, turning, returning and sitting, and the quality of the walk and transfers is recorded, so it tests mobility and balance rather than thigh strength alone.\n**D. מבחן TUG מתאים כסקר ראשוני פשוט, אך ערכו הניבויי מוגבל ואין לו נקודת סף מוסכמת.** It is recommended as a simple screen, yet a review of 25 studies found limited predictive value in community dwellers and no cut-point that could be recommended.\n\nTrap: Discarding the test because its predictive value is limited tempts, but guidelines still recommend it as a simple screen for who needs a balance and gait assessment.\n\nKey note: The key accepts א, ד. An answer was added on appeal. The Timed Up and Go test helps identify patients who need a gait and balance assessment. A long time alone does not reliably predict a fall, because its predictive value for falls in community dwellers is limited.\n\nReference · Hazzard 8e, Ch. 43, p. 637, Table 43-2.",
     "ref": "Hazzard 8e · p. 637",
     "images": [],
     "topic": 4,
@@ -227157,7 +227157,7 @@
         ]
       },
       {
-        "text": "\nTrap: Discarding the test because its predictive value is limited tempts, but guidelines still recommend it as a simple screen for who needs a balance and gait assessment.\n\nKey note: The key accepts א, ד. An answer was added on appeal. The Timed Up and Go test helps identify patients who need a gait and balance assessment. A long time alone does not reliably predict a fall. The book calls its predictive value for falls in community dwellers limited, so a slow time is not unequivocal proof of high risk.\n\nReference · Hazzard 8e, Ch. 43, p. 637, Table 43-2."
+        "text": "\nTrap: Discarding the test because its predictive value is limited tempts, but guidelines still recommend it as a simple screen for who needs a balance and gait assessment.\n\nKey note: The key accepts א, ד. An answer was added on appeal. The Timed Up and Go test helps identify patients who need a gait and balance assessment. A long time alone does not reliably predict a fall, because its predictive value for falls in community dwellers is limited.\n\nReference · Hazzard 8e, Ch. 43, p. 637, Table 43-2."
       }
     ]
   },
@@ -235609,7 +235609,7 @@
       3
     ],
     "t": "2026-Jun-Subspec",
-    "explanation": "**After recent C. difficile colitis, a patient who needs antibiotics benefits from vancomycin prophylaxis, which reduced recurrence to 4% from 26%.**\n\n**A. יש לתת טיפול מניעתי ב- VANCOMYCIN.** Vancomycin prophylaxis is effective in high-risk older adults who need another antibiotic course.\n**B. יש לבצע השתלת צואה.** Fecal microbiota transplantation is for refractory relapse, whereas she has no diarrhea.\n**C. יש לתת טיפול מניעתי ב- FLAGYL.** Metronidazole is no longer a first-line drug for this infection, whereas oral vancomycin is the drug shown to prevent recurrence.\n**D. לא מומלץ טיפול מניעתי.** Colitis a month ago and a new broad-spectrum antibiotic put her at high risk of recurrence. Secondary prophylaxis with vancomycin is optional, and may be considered for example in patients with multiple recurrent episodes who are not candidates for fecal microbiota therapy.\n\nTrap: Metronidazole is tempting as a C. difficile drug, but oral vancomycin is the drug shown to prevent recurrence.\n\nKey note: The key accepts א, ד. An answer was added on appeal. Recent colitis and another antibiotic course make oral vancomycin prophylaxis a reasonable consideration. It is optional even in high-risk patients, so withholding prophylaxis can also be justified.\n\nReference · Hazzard 8e, ch. 104, pp. 1672, 1675, Table 104-1; AGA Clinical Practice Update on Management of Clostridioides difficile Infection in Adults, Clin Gastroenterol Hepatol 2026;24(9):2359–2369, Best Practice Advice 9.",
+    "explanation": "**After recent Clostridioides difficile colitis, needing another antibiotic raises conflicting guidance between oral vancomycin prophylaxis and avoiding preventive vancomycin.**\n\n**A. יש לתת טיפול מניעתי ב- VANCOMYCIN.** Prophylactic oral vancomycin reduces recurrent Clostridioides difficile colitis to 4% from 26% in high-risk adults needing further antibiotics. That absolute reduction supports giving it after recent infection.\n**B. יש לבצע השתלת צואה.** Fecal microbiota transplantation is for refractory relapse, whereas she has no diarrhea.\n**C. יש לתת טיפול מניעתי ב- FLAGYL.** Metronidazole is no longer first-line therapy for this infection and does not prevent recurrence during another antibiotic course.\n**D. לא מומלץ טיפול מניעתי.** Routine oral vancomycin during systemic antibiotic therapy is discouraged because preventive benefit remains unproven. Prolonged low-dose suppressive vancomycin at 125 mg daily is reserved for multiple recurrences when microbiota therapy is unsuitable.\n\nTrap: Metronidazole is tempting as a C. difficile drug, but oral vancomycin is the drug shown to prevent recurrence.\n\nKey note: The key accepts א, ד. An answer was added on appeal. Observational data link prophylaxis after recent Clostridioides difficile infection to lower relapse, whereas newer gastroenterology guidance advises against routine vancomycin during systemic antibiotics.\n\nReference · Hazzard 8e, ch. 104, pp. 1672, 1675, Table 104-1; AGA Clinical Practice Update on Management of Clostridioides difficile Infection in Adults, Clin Gastroenterol Hepatol 2026;24(9):2359–2369, Best Practice Advice 9 and 12.",
     "ref": "Hazzard 8e · p. 1675",
     "images": [],
     "topic": 27,
@@ -235634,7 +235634,7 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". יש לתת טיפול מניעתי ב- VANCOMYCIN.** Vancomycin prophylaxis is effective in high-risk older adults who need another antibiotic course."
+          "body": ". יש לתת טיפול מניעתי ב- VANCOMYCIN.** Prophylactic oral vancomycin reduces recurrent Clostridioides difficile colitis to 4% from 26% in high-risk adults needing further antibiotics. That absolute reduction supports giving it after recent infection."
         }
       ],
       [
@@ -235648,20 +235648,20 @@
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". יש לתת טיפול מניעתי ב- FLAGYL.** Metronidazole is no longer a first-line drug for this infection, whereas oral vancomycin is the drug shown to prevent recurrence."
+          "body": ". יש לתת טיפול מניעתי ב- FLAGYL.** Metronidazole is no longer first-line therapy for this infection and does not prevent recurrence during another antibiotic course."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". לא מומלץ טיפול מניעתי.** Colitis a month ago and a new broad-spectrum antibiotic put her at high risk of recurrence. Secondary prophylaxis with vancomycin is optional, and may be considered for example in patients with multiple recurrent episodes who are not candidates for fecal microbiota therapy."
+          "body": ". לא מומלץ טיפול מניעתי.** Routine oral vancomycin during systemic antibiotic therapy is discouraged because preventive benefit remains unproven. Prolonged low-dose suppressive vancomycin at 125 mg daily is reserved for multiple recurrences when microbiota therapy is unsuitable."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**After recent C. difficile colitis, a patient who needs antibiotics benefits from vancomycin prophylaxis, which reduced recurrence to 4% from 26%.**\n"
+        "text": "**After recent Clostridioides difficile colitis, needing another antibiotic raises conflicting guidance between oral vancomycin prophylaxis and avoiding preventive vancomycin.**\n"
       },
       {
         "options": [
@@ -235684,7 +235684,7 @@
         ]
       },
       {
-        "text": "\nTrap: Metronidazole is tempting as a C. difficile drug, but oral vancomycin is the drug shown to prevent recurrence.\n\nKey note: The key accepts א, ד. An answer was added on appeal. Recent colitis and another antibiotic course make oral vancomycin prophylaxis a reasonable consideration. It is optional even in high-risk patients, so withholding prophylaxis can also be justified.\n\nReference · Hazzard 8e, ch. 104, pp. 1672, 1675, Table 104-1; AGA Clinical Practice Update on Management of Clostridioides difficile Infection in Adults, Clin Gastroenterol Hepatol 2026;24(9):2359–2369, Best Practice Advice 9."
+        "text": "\nTrap: Metronidazole is tempting as a C. difficile drug, but oral vancomycin is the drug shown to prevent recurrence.\n\nKey note: The key accepts א, ד. An answer was added on appeal. Observational data link prophylaxis after recent Clostridioides difficile infection to lower relapse, whereas newer gastroenterology guidance advises against routine vancomycin during systemic antibiotics.\n\nReference · Hazzard 8e, ch. 104, pp. 1672, 1675, Table 104-1; AGA Clinical Practice Update on Management of Clostridioides difficile Infection in Adults, Clin Gastroenterol Hepatol 2026;24(9):2359–2369, Best Practice Advice 9 and 12."
       }
     ]
   },
@@ -271574,7 +271574,7 @@
     "suppliedArticle": false,
     "explanationIncomplete": false,
     "images": [],
-    "explanation": "**A pH of 7.56 with bicarbonate of 33 indicates metabolic alkalosis. The carbon dioxide pressure of 38 mm Hg is lower than expected for compensation, suggesting concurrent respiratory alkalosis.**\n\n**A. חולה סוכרתי עם טיפול ב- METFORMIN מאושפז בטיפול נמרץ.** Metformin-associated lactic acidosis would lower bicarbonate, whereas the measured level is 33 mmol/L.\n**B. חולה עם צירוזיס לא מפוצה, ומיימת שמקבל אלדקטון.** Advanced liver disease can cause respiratory alkalosis. Diuretic-related chloride depletion can add metabolic alkalosis, although spironolactone alone is not the typical cause.\n**C. חולה עם COPD ואי ספיקת לב, שמקבל טיפול במשתנים.** Diuresis can increase bicarbonate. Chronic carbon dioxide retention from obstructive lung disease would raise the carbon dioxide pressure rather than explain this low relative value.\n**D. חולה עם דלקת ריאות שהונשם עקב בצקת ריאות.** Excess ventilation can cause respiratory alkalosis, but by itself it does not explain a bicarbonate level of 33 mmol/L.\n\nTrap: Mechanical ventilation can lower carbon dioxide, but an elevated bicarbonate suggests a second process.\n\nKey note: The key accepts א, ב, ג, ד. Question cancelled on appeal. Bicarbonate of 33 with carbon dioxide pressure of 38 mm Hg suggests metabolic and respiratory alkalosis together. Cirrhosis with ascites and diuretic use fits, but the blood gas does not identify a unique cause.\n\nReference · Harrison 22e, Ch. 58, p. 368, Table 58-2.",
+    "explanation": "**All four choices were credited when the question was cancelled; pH 7.56 with bicarbonate of 33 and carbon dioxide pressure of 38 mm Hg shows mixed metabolic and respiratory alkalosis.** In simple metabolic alkalosis, expected carbon dioxide pressure equals bicarbonate plus 15 or rises 0.75 mm Hg per mmol/L increase in bicarbonate. With bicarbonate of 33 mmol/L, expected carbon dioxide pressure is 33 plus 15, which equals 48 mm Hg, whereas 38 mm Hg is measured.\n\n**A. חולה סוכרתי עם טיפול ב- METFORMIN מאושפז בטיפול נמרץ.** Credited when the question was cancelled. Metformin-associated lactic acidosis produces high-anion-gap metabolic acidosis rather than metabolic alkalosis, though critically ill patients can develop superimposed respiratory alkalosis.\n**B. חולה עם צירוזיס לא מפוצה, ומיימת שמקבל אלדקטון.** Credited when the question was cancelled. End-stage liver disease with ascites drives respiratory alkalosis, whereas spironolactone alone is an aldosterone antagonist that does not cause chloride-depleting metabolic alkalosis (loop or thiazide diuretics do).\n**C. חולה עם COPD ואי ספיקת לב, שמקבל טיפול במשתנים.** Credited when the question was cancelled. Diuretics can cause chloride-depletion metabolic alkalosis, while chronic obstructive lung disease typically elevates carbon dioxide pressure rather than lowering it.\n**D. חולה עם דלקת ריאות שהונשם עקב בצקת ריאות.** Credited when the question was cancelled. Mechanical hyperventilation lowers carbon dioxide pressure to cause respiratory alkalosis, while pulmonary edema or other critical-care factors can coexist.\n\nTrap: Reading a carbon dioxide pressure of 38 mm Hg as adequate compensation tempts, because with bicarbonate of 33 mmol/L expected pressure is 48 mm Hg.\n\nKey note: The key accepts א, ב, ג, ד. Question cancelled on appeal. Cirrhosis with ascites receiving diuretics causes mixed metabolic and respiratory alkalosis, though spironolactone alone does not cause chloride-depleting metabolic alkalosis.\n\nReference · Harrison 22e, Ch. 58, pp. 367–368, Tables 58-1 and 58-2.",
     "label": "All answers accepted after appeal",
     "labTable": {
       "header": [
@@ -271621,34 +271621,34 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". חולה סוכרתי עם טיפול ב- METFORMIN מאושפז בטיפול נמרץ.** Metformin-associated lactic acidosis would lower bicarbonate, whereas the measured level is 33 mmol/L."
+          "body": ". חולה סוכרתי עם טיפול ב- METFORMIN מאושפז בטיפול נמרץ.** Credited when the question was cancelled. Metformin-associated lactic acidosis produces high-anion-gap metabolic acidosis rather than metabolic alkalosis, though critically ill patients can develop superimposed respiratory alkalosis."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". חולה עם צירוזיס לא מפוצה, ומיימת שמקבל אלדקטון.** Advanced liver disease can cause respiratory alkalosis. Diuretic-related chloride depletion can add metabolic alkalosis, although spironolactone alone is not the typical cause."
+          "body": ". חולה עם צירוזיס לא מפוצה, ומיימת שמקבל אלדקטון.** Credited when the question was cancelled. End-stage liver disease with ascites drives respiratory alkalosis, whereas spironolactone alone is an aldosterone antagonist that does not cause chloride-depleting metabolic alkalosis (loop or thiazide diuretics do)."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". חולה עם COPD ואי ספיקת לב, שמקבל טיפול במשתנים.** Diuresis can increase bicarbonate. Chronic carbon dioxide retention from obstructive lung disease would raise the carbon dioxide pressure rather than explain this low relative value."
+          "body": ". חולה עם COPD ואי ספיקת לב, שמקבל טיפול במשתנים.** Credited when the question was cancelled. Diuretics can cause chloride-depletion metabolic alkalosis, while chronic obstructive lung disease typically elevates carbon dioxide pressure rather than lowering it."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". חולה עם דלקת ריאות שהונשם עקב בצקת ריאות.** Excess ventilation can cause respiratory alkalosis, but by itself it does not explain a bicarbonate level of 33 mmol/L."
+          "body": ". חולה עם דלקת ריאות שהונשם עקב בצקת ריאות.** Credited when the question was cancelled. Mechanical hyperventilation lowers carbon dioxide pressure to cause respiratory alkalosis, while pulmonary edema or other critical-care factors can coexist."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**A pH of 7.56 with bicarbonate of 33 indicates metabolic alkalosis. The carbon dioxide pressure of 38 mm Hg is lower than expected for compensation, suggesting concurrent respiratory alkalosis.**\n"
+        "text": "**All four choices were credited when the question was cancelled; pH 7.56 with bicarbonate of 33 and carbon dioxide pressure of 38 mm Hg shows mixed metabolic and respiratory alkalosis.** In simple metabolic alkalosis, expected carbon dioxide pressure equals bicarbonate plus 15 or rises 0.75 mm Hg per mmol/L increase in bicarbonate. With bicarbonate of 33 mmol/L, expected carbon dioxide pressure is 33 plus 15, which equals 48 mm Hg, whereas 38 mm Hg is measured.\n"
       },
       {
         "options": [
@@ -271671,7 +271671,7 @@
         ]
       },
       {
-        "text": "\nTrap: Mechanical ventilation can lower carbon dioxide, but an elevated bicarbonate suggests a second process.\n\nKey note: The key accepts א, ב, ג, ד. Question cancelled on appeal. Bicarbonate of 33 with carbon dioxide pressure of 38 mm Hg suggests metabolic and respiratory alkalosis together. Cirrhosis with ascites and diuretic use fits, but the blood gas does not identify a unique cause.\n\nReference · Harrison 22e, Ch. 58, p. 368, Table 58-2."
+        "text": "\nTrap: Reading a carbon dioxide pressure of 38 mm Hg as adequate compensation tempts, because with bicarbonate of 33 mmol/L expected pressure is 48 mm Hg.\n\nKey note: The key accepts א, ב, ג, ד. Question cancelled on appeal. Cirrhosis with ascites receiving diuretics causes mixed metabolic and respiratory alkalosis, though spironolactone alone does not cause chloride-depleting metabolic alkalosis.\n\nReference · Harrison 22e, Ch. 58, pp. 367–368, Tables 58-1 and 58-2."
       }
     ]
   },
@@ -355633,7 +355633,7 @@
     "source": "harrison-rq",
     "sourceLine": "Harrison 22e review question · Harrison ch. 319, Approach to the Patient with Renal Disease or Urinary Tract Disease",
     "ref": "Harrison 22e review question · Harrison ch. 319, Approach to the Patient with Renal Disease or Urinary Tract Disease",
-    "explanation": "**In volume depletion the kidney filters less and also reabsorbs more urea along with water. Creatinine is not reabsorbed, so blood urea nitrogen rises out of proportion to it.** His ratio is 24, with low urine sodium and concentrated urine.\n\n**A. Decreased glomerular filtration with increased urea reabsorption.** A fall in filtration alone would raise urea nitrogen and creatinine in proportion. Extra urea reabsorption while the urine is being concentrated is what pushes the ratio above 20.\n**B. Intrinsic tubular damage causing impaired creatinine secretion.** Impaired creatinine secretion would raise creatinine and so lower the ratio. Urine that is concentrated, free of casts and low in sodium shows that his tubules still work.\n**C. Obstructive uropathy with back pressure on the kidneys.** Acute partial obstruction can mimic this pattern, but vomiting, hypotension and dry membranes already explain it, and nothing suggests blocked urine flow.\n**D. Reduced antidiuretic hormone activity.** Volume depletion raises antidiuretic hormone. High, not low, activity drives the reabsorption of water and urea and concentrates the urine.\n**E. Tubular necrosis causing sodium wasting.** Damaged tubules cannot reabsorb sodium well, so urine sodium would usually be higher. His value of 8 mEq/L shows avid sodium retention.\n\nTrap: Tubular necrosis tempts because prolonged underperfusion can progress to it, but his tubules still conserve sodium and concentrate the urine, and there are no casts.\n\nReference · Harrison 22e, Ch. 319, p. 2360; Ch. 321, pp. 2373, 2379–2381, Table 321-2; Ch. 331, p. 2455.",
+    "explanation": "**In volume depletion the kidney filters less and also reabsorbs more urea along with water. Creatinine is not reabsorbed, so blood urea nitrogen rises out of proportion to it.** His ratio is 24, with low urine sodium and concentrated urine.\n\n**A. Decreased glomerular filtration with increased urea reabsorption.** A fall in filtration alone would raise urea nitrogen and creatinine in proportion. Dividing his blood urea nitrogen of 48 mg/dL by creatinine of 2.0 mg/dL gives 24, above the 20 cutoff from extra urea reabsorption.\n**B. Intrinsic tubular damage causing impaired creatinine secretion.** Impaired creatinine secretion would raise creatinine and so lower the ratio. Urine that is concentrated, free of casts and low in sodium shows that his tubules still work.\n**C. Obstructive uropathy with back pressure on the kidneys.** Acute partial obstruction can mimic this pattern, but vomiting, hypotension and dry membranes already explain it, and nothing suggests blocked urine flow.\n**D. Reduced antidiuretic hormone activity.** Volume depletion raises antidiuretic hormone. High, not low, activity drives the reabsorption of water and urea and concentrates the urine.\n**E. Tubular necrosis causing sodium wasting.** Damaged tubules cannot reabsorb sodium well, so urine sodium would usually be higher. His value of 8 mEq/L shows avid sodium retention.\n\nTrap: Tubular necrosis tempts because prolonged underperfusion can progress to it, but his tubules still conserve sodium and concentrate the urine, and there are no casts.\n\nReference · Harrison 22e, Ch. 319, p. 2360; Ch. 321, pp. 2373, 2379–2381, Table 321-2; Ch. 331, p. 2455.",
     "images": [],
     "topic": 24,
     "law": false,
@@ -355650,7 +355650,7 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Decreased glomerular filtration with increased urea reabsorption.** A fall in filtration alone would raise urea nitrogen and creatinine in proportion. Extra urea reabsorption while the urine is being concentrated is what pushes the ratio above 20."
+          "body": ". Decreased glomerular filtration with increased urea reabsorption.** A fall in filtration alone would raise urea nitrogen and creatinine in proportion. Dividing his blood urea nitrogen of 48 mg/dL by creatinine of 2.0 mg/dL gives 24, above the 20 cutoff from extra urea reabsorption."
         }
       ],
       [
@@ -375507,7 +375507,7 @@
     "source": "harrison-rq",
     "sourceLine": "Harrison 22e review question · Harrison ch. 350, Acute Viral Hepatitis",
     "ref": "Harrison 22e review question · Harrison ch. 350, Acute Viral Hepatitis",
-    "explanation": "**Immunoglobulin M antibody to hepatitis B core antigen together with surface antigen means acute hepatitis B.** The e antigen adds that the virus is replicating and the patient is highly infectious.\n\n**A. Acute hepatitis A infection.** Acute hepatitis A is diagnosed by immunoglobulin M antibody to the virus during the illness, and his is negative. Immunoglobulin G is negative too, so he remains susceptible to it.\n**B. Acute hepatitis B infection.** Core antibody of the immunoglobulin M class predominates in the first 6 months after infection. Aminotransferases between 400 and 4000 IU/L and bilirubin between 5 and 20 mg/dL fit the acute icteric phase.\n**C. Acute hepatitis C infection.** Hepatitis C antibody stays positive after recovery and in chronic infection, so it does not date the illness. His past injection drug use and refusal as a blood donor 4 years ago suggest older infection; viral ribonucleic acid testing would show whether it is active.\n**D. Chronic hepatitis B infection.** Chronic hepatitis B shows surface antigen with immunoglobulin G core antibody and no immunoglobulin M. His pattern is the reverse.\n**E. Drug-induced hepatitis.** Drug injury is a presumptive diagnosis made after other causes are excluded, and his serology already gives a specific viral cause.\n\nTrap: Chronic hepatitis B infection tempts because he was refused as a blood donor 4 years ago, but chronic infection would show immunoglobulin G core antibody, and only immunoglobulin M is present.\n\nReference · Harrison 22e, Ch. 350, pp. 2644, 2646, 2656-2658, Table 350-6; Harrison 22e, Ch. 351, p. 2667.",
+    "explanation": "**Immunoglobulin M antibody to hepatitis B core antigen together with surface antigen means acute hepatitis B.** The e antigen adds that the virus is replicating and the patient is highly infectious.\n\n**A. Acute hepatitis A infection.** Acute hepatitis A is diagnosed by immunoglobulin M antibody to the virus during the illness, and his is negative. Immunoglobulin G is negative too, so he remains susceptible to it.\n**B. Acute hepatitis B infection.** His aminotransferases of 1232 and 1560 IU/L match the 400 to 4000 IU/L range of acute hepatitis B, where immunoglobulin M core antibody predominates. His total bilirubin of 13.4 mg/dL fits the 5 to 20 mg/dL acute icteric range.\n**C. Acute hepatitis C infection.** Hepatitis C antibody stays positive after recovery and in chronic infection, so it does not date the illness. His past injection drug use and refusal as a blood donor 4 years ago suggest older infection; viral ribonucleic acid testing would show whether it is active.\n**D. Chronic hepatitis B infection.** Chronic hepatitis B shows surface antigen with immunoglobulin G core antibody and no immunoglobulin M. His pattern is the reverse.\n**E. Drug-induced hepatitis.** Drug injury is a presumptive diagnosis made after other causes are excluded, and his serology already gives a specific viral cause.\n\nTrap: Chronic hepatitis B infection tempts because he was refused as a blood donor 4 years ago, but chronic infection would show immunoglobulin G core antibody, and only immunoglobulin M is present.\n\nReference · Harrison 22e, Ch. 350, pp. 2644, 2646, 2656-2658, Table 350-6; Harrison 22e, Ch. 351, p. 2667.",
     "images": [],
     "topic": 62,
     "law": false,
@@ -375531,7 +375531,7 @@
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Acute hepatitis B infection.** Core antibody of the immunoglobulin M class predominates in the first 6 months after infection. Aminotransferases between 400 and 4000 IU/L and bilirubin between 5 and 20 mg/dL fit the acute icteric phase."
+          "body": ". Acute hepatitis B infection.** His aminotransferases of 1232 and 1560 IU/L match the 400 to 4000 IU/L range of acute hepatitis B, where immunoglobulin M core antibody predominates. His total bilirubin of 13.4 mg/dL fits the 5 to 20 mg/dL acute icteric range."
         }
       ],
       [
@@ -442751,7 +442751,7 @@
     "source": "harrison-rq",
     "sourceLine": "Harrison 22e review question · Harrison ch. 309, Lung Transplantation",
     "ref": "Harrison 22e review question · Harrison ch. 309, Lung Transplantation",
-    "explanation": "**New diffuse infiltrates and poor oxygenation in the first days after a lung transplant, without infection or heart failure, are primary graft dysfunction.** The ratio of arterial oxygen pressure to inspired oxygen fraction is below 300. A ratio below 200 at 72 hours marks the severe form (grade 3).\n\n**A. Acute left heart failure from the stress of the transplant operation.** The echocardiogram shows normal left ventricular function. An even fluid balance, good urine output and no edema also argue against a cardiac cause.\n**B. Acute respiratory distress syndrome from an acute infection.** Infection is the other common cause of early trouble after transplant, and it is commonly bacterial. He is afebrile, and primary graft dysfunction gives the same picture without infection.\n**C. Drug reaction from induction immunosuppression.** Most early illness after a lung transplant comes from primary graft dysfunction or infection. Nothing in the case ties his decline to a drug dose.\n**D. Primary allograft dysfunction.** The donor lung is injured when its blood supply is cut off and then restored. Care is supportive, and most cases are mild and resolve.\n**E. Noncardiogenic pulmonary edema related to anesthesia during the surgery.** The injury here comes from ischemia and reperfusion of the graft and not from the anesthetic. Infiltrates that progress on day 2 in newly transplanted lungs fit that injury.\n\nTrap: Acute respiratory distress syndrome from an acute infection tempts because it also causes bilateral infiltrates with hypoxemia, but he has no fever and the graft itself is the likely site of injury.\n\nReference · Harrison 22e, Ch. 309, p. 2286; International Society for Heart and Lung Transplantation grading of 2016, as tabulated in Frontiers in Immunology, 2024.",
+    "explanation": "**New diffuse infiltrates and poor oxygenation in the first days after a lung transplant, without infection or heart failure, are primary graft dysfunction.** Diffuse infiltrates with a ratio above 300 still represent mild primary graft dysfunction, whereas a ratio below 300 indicates a higher grade. A ratio below 200 at 72 hours marks the severe form (grade 3).\n\n**A. Acute left heart failure from the stress of the transplant operation.** The echocardiogram shows normal left ventricular function. An even fluid balance, good urine output and no edema also argue against a cardiac cause.\n**B. Acute respiratory distress syndrome from an acute infection.** Infection is the other common cause of early trouble after transplant, and it is commonly bacterial. He is afebrile, and primary graft dysfunction gives the same picture without infection.\n**C. Drug reaction from induction immunosuppression.** Most early illness after a lung transplant comes from primary graft dysfunction or infection. Nothing in the case ties his decline to a drug dose.\n**D. Primary allograft dysfunction.** Ischemia-reperfusion injury causes infiltrates and lowers his ratio of arterial oxygen pressure to inspired oxygen fraction to 180, below the 300 cutoff separating mild dysfunction from higher grades. Care is supportive, and most cases are mild and resolve.\n**E. Noncardiogenic pulmonary edema related to anesthesia during the surgery.** The injury here comes from ischemia and reperfusion of the graft and not from the anesthetic. Infiltrates that progress on day 2 in newly transplanted lungs fit that injury.\n\nTrap: Acute respiratory distress syndrome from an acute infection tempts because it also causes bilateral infiltrates with hypoxemia, but he has no fever and the graft itself is the likely site of injury.\n\nReference · Harrison 22e, Ch. 309, p. 2286; International Society for Heart and Lung Transplantation grading of 2016, as tabulated in Frontiers in Immunology, 2024.",
     "images": [],
     "topic": 63,
     "law": false,
@@ -442789,7 +442789,7 @@
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Primary allograft dysfunction.** The donor lung is injured when its blood supply is cut off and then restored. Care is supportive, and most cases are mild and resolve."
+          "body": ". Primary allograft dysfunction.** Ischemia-reperfusion injury causes infiltrates and lowers his ratio of arterial oxygen pressure to inspired oxygen fraction to 180, below the 300 cutoff separating mild dysfunction from higher grades. Care is supportive, and most cases are mild and resolve."
         }
       ],
       [
@@ -442802,7 +442802,7 @@
     ],
     "explanationParts": [
       {
-        "text": "**New diffuse infiltrates and poor oxygenation in the first days after a lung transplant, without infection or heart failure, are primary graft dysfunction.** The ratio of arterial oxygen pressure to inspired oxygen fraction is below 300. A ratio below 200 at 72 hours marks the severe form (grade 3).\n"
+        "text": "**New diffuse infiltrates and poor oxygenation in the first days after a lung transplant, without infection or heart failure, are primary graft dysfunction.** Diffuse infiltrates with a ratio above 300 still represent mild primary graft dysfunction, whereas a ratio below 300 indicates a higher grade. A ratio below 200 at 72 hours marks the severe form (grade 3).\n"
       },
       {
         "options": [
@@ -447125,7 +447125,7 @@
     "source": "harrison-rq",
     "sourceLine": "Harrison 22e review question · Harrison ch. 39, Dyspnea",
     "ref": "Harrison 22e review question · Harrison ch. 39, Dyspnea",
-    "explanation": "**Gradual dyspnea, dry cough, basal crackles and clubbing with a restrictive pattern and low diffusing capacity point to interstitial lung disease, and high-resolution chest computed tomography is the standard initial test.** A total lung capacity below 80% of predicted defines restriction, and a low diffusing capacity places the problem in the lung tissue.\n\n**A. Bronchoscopy with transbronchial lung biopsy.** Samples taken through the bronchoscope are generally too small to diagnose most idiopathic interstitial pneumonias. They are more useful in granulomatous disease such as sarcoidosis or hypersensitivity pneumonitis.\n**B. Echocardiography.** Echocardiography assesses right and left heart function. His neck veins are not raised, he has no edema, and restriction with a low diffusing capacity indicates disease of the lung tissue.\n**C. High-resolution chest computed tomography.** This scan can be diagnostic for idiopathic pulmonary fibrosis in the right clinical setting and may spare the patient a lung biopsy. It also shows how extensive the disease is and where to biopsy if needed.\n**D. Nuclear medicine cardiac stress test.** Myocardial ischemia tends to cause acute, intermittent episodes of dyspnea. His breathlessness has progressed steadily for 6 months without chest pain, and ischemia does not explain clubbing or restriction.\n**E. Positron emission tomography scan.** This scan shows the metabolic activity of a lesion and helps separate malignancy from scar. It does not show the pattern of fibrosis that identifies an interstitial lung disease.\n\nTrap: Echocardiography tempts because he has coronary disease, atrial fibrillation and an apical murmur, but clubbing, restriction and a low diffusing capacity point to the lung and not the heart.\n\nReference · Harrison 22e, Chs. 39, 295 and 304, pp. 270, 2200–2201, 2260, 2262.",
+    "explanation": "**Gradual dyspnea, dry cough, basal crackles and clubbing with a restrictive pattern and low diffusing capacity point to interstitial lung disease, and high-resolution chest computed tomography is the standard initial test.** A total lung capacity below 80% of predicted defines restriction, and a low diffusing capacity places the problem in the lung tissue. A ratio of forced expiratory volume in 1 second to forced vital capacity below 70% defines airflow obstruction. His forced expiratory volume in 1 second to forced vital capacity ratio of 74% is above the 70% airflow obstruction cutoff. His total lung capacity of 68% is below the 80% restriction threshold, and his diffusing capacity is 62% of predicted.\n\n**A. Bronchoscopy with transbronchial lung biopsy.** Samples taken through the bronchoscope are generally too small to diagnose most idiopathic interstitial pneumonias. They are more useful in granulomatous disease such as sarcoidosis or hypersensitivity pneumonitis.\n**B. Echocardiography.** Echocardiography assesses right and left heart function. His neck veins are not raised, he has no edema, and restriction with a low diffusing capacity indicates disease of the lung tissue.\n**C. High-resolution chest computed tomography.** This scan can be diagnostic for idiopathic pulmonary fibrosis in the right clinical setting and may spare the patient a lung biopsy. It also shows how extensive the disease is and where to biopsy if needed.\n**D. Nuclear medicine cardiac stress test.** Myocardial ischemia tends to cause acute, intermittent episodes of dyspnea. His breathlessness has progressed steadily for 6 months without chest pain, and ischemia does not explain clubbing or restriction.\n**E. Positron emission tomography scan.** This scan shows the metabolic activity of a lesion and helps separate malignancy from scar. It does not show the pattern of fibrosis that identifies an interstitial lung disease.\n\nTrap: Echocardiography tempts because he has coronary disease, atrial fibrillation and an apical murmur, but clubbing, restriction and a low diffusing capacity point to the lung and not the heart.\n\nReference · Harrison 22e, Chs. 39, 295 and 304, pp. 270, 2200–2201, 2260, 2262.",
     "images": [],
     "topic": 63,
     "law": false,
@@ -447177,7 +447177,7 @@
     ],
     "explanationParts": [
       {
-        "text": "**Gradual dyspnea, dry cough, basal crackles and clubbing with a restrictive pattern and low diffusing capacity point to interstitial lung disease, and high-resolution chest computed tomography is the standard initial test.** A total lung capacity below 80% of predicted defines restriction, and a low diffusing capacity places the problem in the lung tissue.\n"
+        "text": "**Gradual dyspnea, dry cough, basal crackles and clubbing with a restrictive pattern and low diffusing capacity point to interstitial lung disease, and high-resolution chest computed tomography is the standard initial test.** A total lung capacity below 80% of predicted defines restriction, and a low diffusing capacity places the problem in the lung tissue. A ratio of forced expiratory volume in 1 second to forced vital capacity below 70% defines airflow obstruction. His forced expiratory volume in 1 second to forced vital capacity ratio of 74% is above the 70% airflow obstruction cutoff. His total lung capacity of 68% is below the 80% restriction threshold, and his diffusing capacity is 62% of predicted.\n"
       },
       {
         "options": [
@@ -465489,7 +465489,7 @@
     "source": "harrison-rq",
     "sourceLine": "Harrison 22e review question · Harrison ch. 298, Asthma",
     "ref": "Harrison 22e review question · Harrison ch. 298, Asthma",
-    "explanation": "**Needing a reliever more than twice a week means asthma is not controlled, and the next step is an inhaled corticosteroid.** It treats the airway inflammation and lowers the risk of exacerbations and death, which a short-acting bronchodilator alone does not.\n\n**A. Check a complete blood count with differential and an immunoglobulin E level.** Eosinophils and immunoglobulin E help select a biologic drug in severe asthma that persists despite inhaled corticosteroids. She has mild disease and has not yet taken one.\n**B. Obtain a chest radiograph to look for an acute infection.** Nothing suggests infection. She is comfortable, and the flare matches her spring allergies, a known cause of seasonal worsening.\n**C. Obtain a full set of pulmonary function tests including spirometry, lung volumes, and diffusing capacity.** Her diagnosis already rests on reversible obstruction. Lung volumes and diffusing capacity should be normal in uncomplicated asthma, so they would not change this step.\n**D. Start a leukotriene antagonist.** This is only an alternative at this step, mainly for patients worried about inhaled steroid side effects. Montelukast also carries a warning about suicidal ideation.\n**E. Start an inhaled corticosteroid.** This is first-line treatment for all persistent asthma. It can be taken as a low daily dose or, in mild disease, as needed together with a quick-acting bronchodilator.\n\nTrap: Starting a leukotriene antagonist tempts because it also eases allergic rhinitis, but it is the second choice to an inhaled corticosteroid at this step.\n\nReference · Harrison 22e, Ch. 298, pp. 2221–2226, Tables 298-4 and 298-5.",
+    "explanation": "**Needing a reliever more than twice a week means asthma is not controlled, and the next step is an inhaled corticosteroid.** It treats the airway inflammation and lowers the risk of exacerbations and death, which a short-acting bronchodilator alone does not.\n\n**A. Check a complete blood count with differential and an immunoglobulin E level.** Eosinophils and immunoglobulin E help select a biologic drug in severe asthma that persists despite inhaled corticosteroids. She has mild disease and has not yet taken one.\n**B. Obtain a chest radiograph to look for an acute infection.** Nothing suggests infection. She is comfortable, and the flare matches her spring allergies, a known cause of seasonal worsening.\n**C. Obtain a full set of pulmonary function tests including spirometry, lung volumes, and diffusing capacity.** Her diagnosis already rests on reversible obstruction. Lung volumes and diffusing capacity should be normal in uncomplicated asthma, so they would not change this step.\n**D. Start a leukotriene antagonist.** This is only an alternative at this step, mainly for patients worried about inhaled steroid side effects. Montelukast also carries a warning about suicidal ideation.\n**E. Start an inhaled corticosteroid.** Controlled asthma allows reliever use at most twice a week, whereas her use of 2 to 3 times per week shows loss of control. Inhaled corticosteroids are first-line therapy for persistent asthma and can be taken daily or as needed with a quick-acting bronchodilator.\n\nTrap: Starting a leukotriene antagonist tempts because it also eases allergic rhinitis, but it is the second choice to an inhaled corticosteroid at this step.\n\nReference · Harrison 22e, Ch. 298, pp. 2221–2226, Tables 298-4 and 298-5.",
     "images": [],
     "topic": 63,
     "law": false,
@@ -465535,7 +465535,7 @@
         {
           "prefix": "**",
           "sourceLabel": "E",
-          "body": ". Start an inhaled corticosteroid.** This is first-line treatment for all persistent asthma. It can be taken as a low daily dose or, in mild disease, as needed together with a quick-acting bronchodilator."
+          "body": ". Start an inhaled corticosteroid.** Controlled asthma allows reliever use at most twice a week, whereas her use of 2 to 3 times per week shows loss of control. Inhaled corticosteroids are first-line therapy for persistent asthma and can be taken daily or as needed with a quick-acting bronchodilator."
         }
       ]
     ],
