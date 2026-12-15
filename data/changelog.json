@@ -2,6 +2,13 @@
   "schema": 1,
   "releases": [
     {
+      "version": "v792",
+      "date": "2026-12-15",
+      "changes": [
+        "Questions screen: progress on top, one open list with Saved and Weak spots as filters, no duplicate boxes"
+      ]
+    },
+    {
       "version": "v791",
       "date": "2026-12-15",
       "changes": [
