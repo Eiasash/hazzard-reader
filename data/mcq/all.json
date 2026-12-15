@@ -8783,7 +8783,7 @@
       3
     ],
     "t": "2020-Subspec",
-    "explanation": "**Kidney function limits treatment of painful diabetic neuropathy. At a creatinine clearance of 25 mL/min, distinguish avoidance from dose reduction.**\n\n**A. DULOXETINE (CYMBALTA).** Avoid below a creatinine clearance of 30 mL/min because gastrointestinal adverse effects increase.\n**B. PREGABALIN (LYRICA).** Reduced clearance increases central adverse effects. Renal dosing and close monitoring are necessary.\n**C. מריחה מקומית של CAPSAICIN (ZOSTRIX ).** Local treatment can relieve neuropathic pain, although initial application may increase burning.\n**D. GABAPENTIN.** Impaired kidney function increases the risk of dizziness and confusion. Dose reduction is important.\n\nTrap: Renal impairment can make both gabapentinoids appear equivalent to duloxetine, but their renal prescribing recommendations differ.\n\nKey note: The key accepts א, ב, ג, ד. Question cancelled. At a creatinine clearance of 25 mL/min, avoid duloxetine. Gabapentin and pregabalin require reduced doses and monitoring. Topical capsaicin can cause local burning.\n\nReference · Hazzard 8e, Ch. 68, pp. 1063–1064, Table 68-8; AGS Beers Criteria 2023, Table 6, p. 2073.",
+    "explanation": "**Kidney function limits treatment of painful diabetic neuropathy, and at a creatinine clearance of 25 mL/min this question was cancelled with every option credited.** Avoid duloxetine below 30 mL/min, and reduce gabapentin and pregabalin doses below 60 mL/min.\n\n**A. DULOXETINE (CYMBALTA).** Avoid below a creatinine clearance of 30 mL/min because gastrointestinal adverse effects increase, making it unusable at 25 mL/min. All choices receive credit upon cancellation.\n**B. PREGABALIN (LYRICA).** Reduced clearance increases central adverse effects, so dose reduction is required below a creatinine clearance of 60 mL/min, with renal impairment also noted as a contraindication. All choices receive credit upon cancellation.\n**C. מריחה מקומית של CAPSAICIN (ZOSTRIX ).** Local treatment can relieve neuropathic pain without systemic renal clearance, although initial application may increase burning. It receives credit upon cancellation of the item.\n**D. GABAPENTIN.** Impaired kidney function increases dizziness and confusion, so dose reduction is required below a creatinine clearance of 60 mL/min, with renal impairment also noted as a contraindication. All choices receive credit upon cancellation.\n\nTrap: Renal impairment can make both gabapentinoids appear equivalent to duloxetine, yet their renal thresholds differ and overlap enough at 25 mL/min that the item was cancelled.\n\nKey note: The key accepts א, ב, ג, ד. Question cancelled. At a creatinine clearance of 25 mL/min, avoid duloxetine below 30 mL/min, while gabapentin and pregabalin require dose reduction below 60 mL/min. Topical capsaicin can cause local burning.\n\nReference · Hazzard 8e, Ch. 68, pp. 1063–1064, Table 68-8; AGS Beers Criteria 2023, Table 6, p. 2073.",
     "ref": "Hazzard 7e · p. 858-859",
     "images": [],
     "topic": 14,
@@ -8804,34 +8804,34 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". DULOXETINE (CYMBALTA).** Avoid below a creatinine clearance of 30 mL/min because gastrointestinal adverse effects increase."
+          "body": ". DULOXETINE (CYMBALTA).** Avoid below a creatinine clearance of 30 mL/min because gastrointestinal adverse effects increase, making it unusable at 25 mL/min. All choices receive credit upon cancellation."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". PREGABALIN (LYRICA).** Reduced clearance increases central adverse effects. Renal dosing and close monitoring are necessary."
+          "body": ". PREGABALIN (LYRICA).** Reduced clearance increases central adverse effects, so dose reduction is required below a creatinine clearance of 60 mL/min, with renal impairment also noted as a contraindication. All choices receive credit upon cancellation."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". מריחה מקומית של CAPSAICIN (ZOSTRIX ).** Local treatment can relieve neuropathic pain, although initial application may increase burning."
+          "body": ". מריחה מקומית של CAPSAICIN (ZOSTRIX ).** Local treatment can relieve neuropathic pain without systemic renal clearance, although initial application may increase burning. It receives credit upon cancellation of the item."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". GABAPENTIN.** Impaired kidney function increases the risk of dizziness and confusion. Dose reduction is important."
+          "body": ". GABAPENTIN.** Impaired kidney function increases dizziness and confusion, so dose reduction is required below a creatinine clearance of 60 mL/min, with renal impairment also noted as a contraindication. All choices receive credit upon cancellation."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Kidney function limits treatment of painful diabetic neuropathy. At a creatinine clearance of 25 mL/min, distinguish avoidance from dose reduction.**\n"
+        "text": "**Kidney function limits treatment of painful diabetic neuropathy, and at a creatinine clearance of 25 mL/min this question was cancelled with every option credited.** Avoid duloxetine below 30 mL/min, and reduce gabapentin and pregabalin doses below 60 mL/min.\n"
       },
       {
         "options": [
@@ -8854,7 +8854,7 @@
         ]
       },
       {
-        "text": "\nTrap: Renal impairment can make both gabapentinoids appear equivalent to duloxetine, but their renal prescribing recommendations differ.\n\nKey note: The key accepts א, ב, ג, ד. Question cancelled. At a creatinine clearance of 25 mL/min, avoid duloxetine. Gabapentin and pregabalin require reduced doses and monitoring. Topical capsaicin can cause local burning.\n\nReference · Hazzard 8e, Ch. 68, pp. 1063–1064, Table 68-8; AGS Beers Criteria 2023, Table 6, p. 2073."
+        "text": "\nTrap: Renal impairment can make both gabapentinoids appear equivalent to duloxetine, yet their renal thresholds differ and overlap enough at 25 mL/min that the item was cancelled.\n\nKey note: The key accepts א, ב, ג, ד. Question cancelled. At a creatinine clearance of 25 mL/min, avoid duloxetine below 30 mL/min, while gabapentin and pregabalin require dose reduction below 60 mL/min. Topical capsaicin can cause local burning.\n\nReference · Hazzard 8e, Ch. 68, pp. 1063–1064, Table 68-8; AGS Beers Criteria 2023, Table 6, p. 2073."
       }
     ]
   },
@@ -11800,7 +11800,7 @@
       0
     ],
     "t": "2021-Dec-Subspec",
-    "explanation": "**Her fall from 65 to 59 kg in a year is unintentional weight loss, a Fried criterion. Memory decline, fear of falling and unsteady gait are not among the five criteria.**\n\n**A. ירידה במשקל.** Her 6 kg loss in a year exceeds the threshold of about 4.5 kg, so it counts when the loss is unintentional.\n**B. ירידה בזיכרון לטווח קצר.** Memory is not scored, because the phenotype lacks a cognitive dimension, which is one of its recognized drawbacks.\n**C. פחד מנפילות.** Fear may keep her at home, but the activity criterion scores measured weekly energy expenditure, not the fear itself.\n**D. הליכה לא יציבה.** The slowness criterion is a walking time in the slowest 20% for sex and height, so unsteadiness or a cane alone does not count.\n\nTrap: Unsteady gait tempts because she now walks with a cane after a fall, but the gait criterion requires slow walking time, not instability.\n\nReference · Hazzard 8e, p. 620, Table 42-2.",
+    "explanation": "**Her fall from 65 to 59 kg in a year is unintentional weight loss, a Fried criterion. Memory decline, fear of falling and unsteady gait are not among the five criteria.**\n\n**A. ירידה במשקל.** Her 6 kg loss in a year exceeds the threshold of about 4.5 kg, so it counts when the loss is unintentional.\n**B. ירידה בזיכרון לטווח קצר.** Memory is not scored, because the phenotype lacks a cognitive dimension, which is one of its recognized drawbacks.\n**C. פחד מנפילות.** Fear may keep her at home, but the activity criterion scores measured weekly energy expenditure, not the fear itself. Low activity is below 270 kcal/week in women.\n**D. הליכה לא יציבה.** The slowness criterion is a walking time in the slowest 20% for sex and height, so unsteadiness or a cane alone does not count.\n\nTrap: Unsteady gait tempts because she now walks with a cane after a fall, but the gait criterion requires slow walking time, not instability.\n\nReference · Hazzard 8e, p. 620, Table 42-2.",
     "ref": "Hazzard 7e · p. 696 · Table 46-2",
     "images": [],
     "topic": 3,
@@ -11832,7 +11832,7 @@
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". פחד מנפילות.** Fear may keep her at home, but the activity criterion scores measured weekly energy expenditure, not the fear itself."
+          "body": ". פחד מנפילות.** Fear may keep her at home, but the activity criterion scores measured weekly energy expenditure, not the fear itself. Low activity is below 270 kcal/week in women."
         }
       ],
       [
@@ -42249,7 +42249,7 @@
       0
     ],
     "t": "Hazzard",
-    "explanation": "**Slowed central processing speed, shown by attention, Digit Symbol Substitution and Trail Making B tests, points to medications and brain disorders such as white matter disease, and is treated with medication changes, exercise and blood pressure control.** A usual gait speed below 1.0 m/s indicates risk of future disability.\n\n**A. Medication changes, exercise and blood pressure control.** Processing speed is his impaired domain, and its treatment is changing medications such as his oxybutynin and zolpidem, exercise and control of his untreated blood pressure.\n**B. A trial of anti-Parkinson medication for his slowed gait.** A trial of anti-Parkinson medication is for impaired righting reflexes, as in Parkinson disease, whereas his righting reflexes are brisk.\n**C. Haptic enhancement and new footwear for foot sensation.** Haptic enhancement and footwear treat peripheral neuropathy, whereas his monofilament and vibration sense are intact.\n**D. Strength training with bracing for leg weakness.** Exercise, bracing and medication adjustment treat muscle weakness, whereas his strength and chair rises are normal.\n\nTrap: A trial of anti-Parkinson medication tempts because slow gait suggests parkinsonism, but it is for impaired righting reflexes, which are brisk in him; his slow Trail Making B and white matter disease point to processing speed.\n\nReference · Hazzard 8e, pp. 744, 754, Table 50-8.",
+    "explanation": "**Slowed central processing speed, shown by attention, Digit Symbol Substitution and Trail Making B tests, points to medications and brain disorders such as white matter disease, and is treated with medication changes, exercise and blood pressure control.**\n\n**A. Medication changes, exercise and blood pressure control.** His gait speed fell 1.1 minus 0.7, or 0.4 m/s, putting him below the 1.0 m/s disability-risk cutoff and exceeding the 0.10 m/s substantial meaningful change. Processing speed is his impaired domain, treated by changing oxybutynin and zolpidem, adding exercise and controlling his untreated blood pressure.\n**B. A trial of anti-Parkinson medication for his slowed gait.** A trial of anti-Parkinson medication is for impaired righting reflexes, as in Parkinson disease, whereas his righting reflexes are brisk.\n**C. Haptic enhancement and new footwear for foot sensation.** Haptic enhancement and footwear treat peripheral neuropathy, whereas his monofilament and vibration sense are intact.\n**D. Strength training with bracing for leg weakness.** Exercise, bracing and medication adjustment treat muscle weakness, whereas his strength and chair rises are normal.\n\nTrap: A trial of anti-Parkinson medication tempts because slow gait suggests parkinsonism, but it is for impaired righting reflexes, which are brisk in him; his slow Trail Making B and white matter disease point to processing speed.\n\nReference · Hazzard 8e, pp. 744, 754, Table 50-8.",
     "ref": "Hazzard 8e, pp. 744, 754, Table 50-8",
     "images": [],
     "topic": 36,
@@ -42270,7 +42270,7 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Medication changes, exercise and blood pressure control.** Processing speed is his impaired domain, and its treatment is changing medications such as his oxybutynin and zolpidem, exercise and control of his untreated blood pressure."
+          "body": ". Medication changes, exercise and blood pressure control.** His gait speed fell 1.1 minus 0.7, or 0.4 m/s, putting him below the 1.0 m/s disability-risk cutoff and exceeding the 0.10 m/s substantial meaningful change. Processing speed is his impaired domain, treated by changing oxybutynin and zolpidem, adding exercise and controlling his untreated blood pressure."
         }
       ],
       [
@@ -42297,7 +42297,7 @@
     ],
     "explanationParts": [
       {
-        "text": "**Slowed central processing speed, shown by attention, Digit Symbol Substitution and Trail Making B tests, points to medications and brain disorders such as white matter disease, and is treated with medication changes, exercise and blood pressure control.** A usual gait speed below 1.0 m/s indicates risk of future disability.\n"
+        "text": "**Slowed central processing speed, shown by attention, Digit Symbol Substitution and Trail Making B tests, points to medications and brain disorders such as white matter disease, and is treated with medication changes, exercise and blood pressure control.**\n"
       },
       {
         "options": [
@@ -56547,7 +56547,7 @@
       0
     ],
     "t": "Hazzard",
-    "explanation": "**A score of 18 means moderate symptoms, and a selective alpha-1A blocker such as tamsulosin is preferred in older men because it causes less dizziness and hypotension than nonselective agents.** Alpha-blockers should not be the primary treatment for hypertension.\n\n**A. Tamsulosin.** Tamsulosin selectively blocks prostatic alpha-1A receptors and acts within 2 to 4 weeks, with less dizziness and hypotension than doxazosin or terazosin.\n**B. Doxazosin.** Doxazosin is nonselective and potentially inappropriate in older persons, and an alpha-blocker should not be used as primary treatment for hypertension.\n**C. Finasteride.** Finasteride is used for an enlarged prostate and takes 6 to 10 months to ease symptoms, whereas his bothersome symptoms call for faster relief.\n**D. Oxybutynin.** Antimuscarinics are offered for predominant storage symptoms, usually with an alpha-blocker, whereas his weak stream and hesitancy are voiding symptoms.\n\nTrap: Doxazosin tempts because one tablet might treat both his blood pressure and his prostate, but alpha-blockers should not be primary antihypertensives and nonselective agents cause more hypotension.\n\nReference · Hazzard 8e, Ch. 38, pp. 559, 564–566.",
+    "explanation": "**A score of 18 means moderate symptoms, and a selective alpha-1A blocker such as tamsulosin is preferred in older men because it causes less dizziness and hypotension than nonselective agents.** On the 0 to 35 index, scores of 0 to 7 indicate mild symptoms, 8 to 19 moderate, and 20 to 35 severe.\n\n**A. Tamsulosin.** Tamsulosin selectively blocks prostatic alpha-1A receptors and acts within 2 to 4 weeks, with less dizziness and hypotension than doxazosin or terazosin.\n**B. Doxazosin.** Doxazosin is nonselective and potentially inappropriate in older persons, and an alpha-blocker should not be used as primary treatment for hypertension.\n**C. Finasteride.** Finasteride is used for an enlarged prostate and takes 6 to 10 months to ease symptoms, whereas his bothersome symptoms call for faster relief.\n**D. Oxybutynin.** Antimuscarinics are offered for predominant storage symptoms, usually with an alpha-blocker, whereas his weak stream and hesitancy are voiding symptoms.\n\nTrap: Doxazosin tempts because one tablet might treat both his blood pressure and his prostate, but alpha-blockers should not be primary antihypertensives and nonselective agents cause more hypotension.\n\nReference · Hazzard 8e, Ch. 38, pp. 559, 564–566.",
     "ref": "Hazzard 8e, Ch. 38, pp. 559, 564–566",
     "images": [],
     "topic": 11,
@@ -56595,7 +56595,7 @@
     ],
     "explanationParts": [
       {
-        "text": "**A score of 18 means moderate symptoms, and a selective alpha-1A blocker such as tamsulosin is preferred in older men because it causes less dizziness and hypotension than nonselective agents.** Alpha-blockers should not be the primary treatment for hypertension.\n"
+        "text": "**A score of 18 means moderate symptoms, and a selective alpha-1A blocker such as tamsulosin is preferred in older men because it causes less dizziness and hypotension than nonselective agents.** On the 0 to 35 index, scores of 0 to 7 indicate mild symptoms, 8 to 19 moderate, and 20 to 35 severe.\n"
       },
       {
         "options": [
@@ -76777,7 +76777,7 @@
       0
     ],
     "t": "AGS Beers 2023",
-    "explanation": "**Nitrofurantoin is avoided with a creatinine clearance below 30 mL/min or for long-term suppression, because of pulmonary toxicity, hepatotoxicity and peripheral neuropathy.**\n\n**A. Stop it and plan a different approach.** Long-term suppression is itself a reason to avoid it, so prevention is reviewed.\n**B. Continue it, since clearance is above 30 mL/min.** Avoidance also applies to long-term suppression, whatever her clearance of 42.\n**C. Halve the dose and monitor liver and lungs.** A lower dose is still long-term suppression, which is the reason to avoid it.\n**D. Pause it, then restart daily suppression.** Restarting daily suppression continues the long-term use that is avoided.\n\nTrap: A clearance above 30 is tempting as meeting the kidney rule, but long-term suppression alone is enough.\n\nReference · Hazzard 8e, ch. 106, p. 1708; AGS Beers Criteria 2023, J Am Geriatr Soc 2023;71, Tables 2 and 6.",
+    "explanation": "**Nitrofurantoin is avoided with a creatinine clearance below 30 mL/min or for long-term suppression, because of pulmonary toxicity, hepatotoxicity and peripheral neuropathy.**\n\n**A. Stop it and plan a different approach.** Even though her clearance of 42 mL/min is above the 30 mL/min renal cutoff, long-term suppression is itself a reason to avoid nitrofurantoin.\n**B. Continue it, since clearance is above 30 mL/min.** Avoidance also applies to long-term suppression, whatever her clearance of 42.\n**C. Halve the dose and monitor liver and lungs.** A lower dose is still long-term suppression, which is the reason to avoid it.\n**D. Pause it, then restart daily suppression.** Restarting daily suppression continues the long-term use that is avoided.\n\nTrap: A clearance above 30 is tempting as meeting the kidney rule, but long-term suppression alone is enough.\n\nReference · Hazzard 8e, ch. 106, p. 1708; AGS Beers Criteria 2023, J Am Geriatr Soc 2023;71, Tables 2 and 6.",
     "ref": "Hazzard 8e, ch. 106, p. 1708; AGS Beers Criteria 2023, J Am Geriatr Soc 2023;71, Tables 2 and 6",
     "images": [],
     "topic": 8,
@@ -76798,7 +76798,7 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Stop it and plan a different approach.** Long-term suppression is itself a reason to avoid it, so prevention is reviewed."
+          "body": ". Stop it and plan a different approach.** Even though her clearance of 42 mL/min is above the 30 mL/min renal cutoff, long-term suppression is itself a reason to avoid nitrofurantoin."
         }
       ],
       [
@@ -90985,7 +90985,7 @@
       0
     ],
     "t": "Hazzard",
-    "explanation": "**For osteoarthritis, nondrug approaches come first and, when a drug is needed, acetaminophen is tried first, because anti-inflammatory drugs bring bleeding, kidney injury and heart failure risks.**\n\n**A. Switch naproxen to acetaminophen.** Acetaminophen is the safer first drug when one is needed, avoiding the kidney and heart risks.\n**B. Switch naproxen to oral celecoxib.** Cyclooxygenase-2 inhibitors are also avoided in symptomatic heart failure and below a clearance of 30.\n**C. Use scheduled oral tramadol daily.** Tramadol needs dose reduction below 30 and skips the safer first step.\n**D. Continue naproxen with stomach protection.** Stomach protection does not prevent fluid retention or kidney injury.\n\nTrap: Stomach protection is tempting as making naproxen safe, but it does not prevent kidney injury.\n\nReference · Hazzard 8e, ch. 22, p. 312; AGS Beers Criteria 2023, J Am Geriatr Soc 2023;71, Tables 3 and 6.",
+    "explanation": "**For osteoarthritis, nondrug approaches come first and, when a drug is needed, acetaminophen is tried first, because anti-inflammatory drugs bring bleeding, kidney injury and heart failure risks.**\n\n**A. Switch naproxen to acetaminophen.** Acetaminophen is the safer first drug when one is needed, avoiding the kidney and heart risks.\n**B. Switch naproxen to oral celecoxib.** Oral celecoxib is avoided in symptomatic heart failure, such as her ejection fraction of 35%. Her creatinine clearance of 28 mL/min is also below the 30 mL/min cutoff, raising acute kidney injury risk.\n**C. Use scheduled oral tramadol daily.** Tramadol requires dose reduction below a creatinine clearance of 30 mL/min, which applies at her clearance of 28 mL/min. It also skips acetaminophen, the safer first oral analgesic.\n**D. Continue naproxen with stomach protection.** Stomach protection does not prevent fluid retention or kidney injury.\n\nTrap: Stomach protection is tempting as making naproxen safe, but it does not prevent kidney injury.\n\nReference · Hazzard 8e, ch. 22, p. 312; AGS Beers Criteria 2023, J Am Geriatr Soc 2023;71, Tables 3 and 6.",
     "ref": "Hazzard 8e, ch. 22, p. 312; AGS Beers Criteria 2023, J Am Geriatr Soc 2023;71, Tables 3 and 6",
     "images": [],
     "topic": 8,
@@ -91013,14 +91013,14 @@
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Switch naproxen to oral celecoxib.** Cyclooxygenase-2 inhibitors are also avoided in symptomatic heart failure and below a clearance of 30."
+          "body": ". Switch naproxen to oral celecoxib.** Oral celecoxib is avoided in symptomatic heart failure, such as her ejection fraction of 35%. Her creatinine clearance of 28 mL/min is also below the 30 mL/min cutoff, raising acute kidney injury risk."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Use scheduled oral tramadol daily.** Tramadol needs dose reduction below 30 and skips the safer first step."
+          "body": ". Use scheduled oral tramadol daily.** Tramadol requires dose reduction below a creatinine clearance of 30 mL/min, which applies at her clearance of 28 mL/min. It also skips acetaminophen, the safer first oral analgesic."
         }
       ],
       [
@@ -94119,7 +94119,7 @@
       3
     ],
     "t": "Hazzard",
-    "explanation": "**Newer oral anticoagulants such as apixaban need no bridging because of short half-lives, and they are stopped 1 to 4 days before surgery depending on thrombosis risk, bleeding risk and renal function.**\n\n**A. Her hemoglobin and length of anticoagulation.** Hemoglobin and length of therapy do not set the interval, whereas thrombotic and bleeding risk do.\n**B. Time needed for heparin bridging.** These agents need no bridging, because their half-lives are short.\n**C. Her age and the operating list.** Age and scheduling do not set the interval, unlike thrombosis and bleeding risk.\n**D. Clot risk, bleeding risk and kidney function.** Orthopedic procedures such as hip replacement carry higher surgical bleeding risk. Her thrombosis risk, surgical bleeding risk and renal function together determine the hold of 1 to 4 days before surgery.\n\nTrap: Heparin bridging is tempting by analogy with warfarin, but apixaban needs none.\n\nReference · Hazzard 8e, ch. 27, p. 380; ACC/AHA/ACCP/HRS 2023 atrial fibrillation guideline.",
+    "explanation": "**Newer oral anticoagulants such as apixaban need no bridging because of short half-lives, and they are stopped 1 to 4 days before surgery depending on thrombosis risk, bleeding risk and renal function.**\n\n**A. Her hemoglobin and length of anticoagulation.** Hemoglobin and length of therapy do not set the interval, whereas thrombotic and bleeding risk do.\n**B. Time needed for heparin bridging.** These agents need no bridging, because their half-lives are short.\n**C. Her age and the operating list.** Age and scheduling do not set the interval, unlike thrombosis and bleeding risk.\n**D. Clot risk, bleeding risk and kidney function.** Orthopedic procedures such as hip replacement carry higher surgical bleeding risk, and thrombosis risk, bleeding risk and kidney function set the hold of 1 to 4 days. At her clearance of 45 mL/min, a 48-hour hold means 2 full days without apixaban before surgery.\n\nTrap: Heparin bridging is tempting by analogy with warfarin, but apixaban needs none.\n\nReference · Hazzard 8e, ch. 27, p. 380; ACC/AHA/ACCP/HRS 2023 atrial fibrillation guideline.",
     "ref": "Hazzard 8e, ch. 27, p. 380; ACC/AHA/ACCP/HRS 2023 atrial fibrillation guideline",
     "images": [],
     "topic": 38,
@@ -94161,7 +94161,7 @@
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Clot risk, bleeding risk and kidney function.** Orthopedic procedures such as hip replacement carry higher surgical bleeding risk. Her thrombosis risk, surgical bleeding risk and renal function together determine the hold of 1 to 4 days before surgery."
+          "body": ". Clot risk, bleeding risk and kidney function.** Orthopedic procedures such as hip replacement carry higher surgical bleeding risk, and thrombosis risk, bleeding risk and kidney function set the hold of 1 to 4 days. At her clearance of 45 mL/min, a 48-hour hold means 2 full days without apixaban before surgery."
         }
       ]
     ],
@@ -102505,7 +102505,7 @@
       0
     ],
     "t": "Hazzard",
-    "explanation": "**Levodopa is the most effective drug for Parkinson symptoms, and because dopamine agonists cause more hallucinations and confusion in older adults, levodopa is the safer choice after 70.**\n\n**A. Carbidopa-levodopa, started low and raised.** Levodopa is the most powerful drug and the safer one for cognition after 70, which matches his wish.\n**B. Pramipexole, to delay levodopa's motor complications.** Agonists cause fewer dyskinesias but more hallucinations and confusion in older adults, the risk he wants to avoid.\n**C. Rasagiline alone, as the main symptomatic drug.** Monoamine oxidase B inhibitors give only mild symptomatic benefit, too little for walking that limits him.\n**D. Trihexyphenidyl, as his tremor is the leading feature.** Antimuscarinics have limited efficacy and cause cognitive impairment and hallucinations, so they are avoided after 70.\n\nTrap: Pramipexole is tempting because agonists delay dyskinesias and wearing-off, but after 70 their risk of confusion makes levodopa safer.\n\nReference · Hazzard 8e, ch. 61, pp. 943–944, 946–947.",
+    "explanation": "**Levodopa is the most effective drug for Parkinson symptoms, and because dopamine agonists cause more hallucinations and confusion in older adults, levodopa is the safer choice after 70.**\n\n**A. Carbidopa-levodopa, started low and raised.** At age 76, older than 70 years, levodopa is safer for cognition than dopamine agonists and is the most powerful drug, matching his wish.\n**B. Pramipexole, to delay levodopa's motor complications.** Agonists cause fewer dyskinesias but more hallucinations and confusion in older adults, the risk he wants to avoid.\n**C. Rasagiline alone, as the main symptomatic drug.** Monoamine oxidase B inhibitors give only mild symptomatic benefit, too little for walking that limits him.\n**D. Trihexyphenidyl, as his tremor is the leading feature.** Antimuscarinics have limited efficacy and cause cognitive impairment and hallucinations, so they are avoided at age 76, older than 70.\n\nTrap: Pramipexole is tempting because agonists delay dyskinesias and wearing-off, but after 70 their risk of confusion makes levodopa safer.\n\nReference · Hazzard 8e, ch. 61, pp. 943–944, 946–947.",
     "ref": "Hazzard 8e, ch. 61, pp. 943–944, 946–947",
     "images": [],
     "topic": 40,
@@ -102526,7 +102526,7 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Carbidopa-levodopa, started low and raised.** Levodopa is the most powerful drug and the safer one for cognition after 70, which matches his wish."
+          "body": ". Carbidopa-levodopa, started low and raised.** At age 76, older than 70 years, levodopa is safer for cognition than dopamine agonists and is the most powerful drug, matching his wish."
         }
       ],
       [
@@ -102547,7 +102547,7 @@
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Trihexyphenidyl, as his tremor is the leading feature.** Antimuscarinics have limited efficacy and cause cognitive impairment and hallucinations, so they are avoided after 70."
+          "body": ". Trihexyphenidyl, as his tremor is the leading feature.** Antimuscarinics have limited efficacy and cause cognitive impairment and hallucinations, so they are avoided at age 76, older than 70."
         }
       ]
     ],
@@ -105460,7 +105460,7 @@
       1
     ],
     "t": "Hazzard",
-    "explanation": "**A score of 21 means severe symptoms, and plant extracts lack rigorous long-term evidence, so an alpha-blocker, the mainstay of medical treatment, is offered.**\n\n**A. Double the saw palmetto dose for another year.** Saw palmetto trials were short, used unstandardized preparations, and a randomized trial found no benefit over placebo, so a higher dose has no basis.\n**B. Offer tamsulosin in place of the plant remedy.** Alpha-blockers are the mainstay of medical treatment for prostatic symptoms, act within 2 to 4 weeks and work better in more severe symptoms.\n**C. Add beta-sitosterol to the saw palmetto.** Pooled results for beta-sitosterol came from small, heterogeneous trials, so adding it does not supply the proven benefit of medical therapy.\n**D. Refer for prostate surgery without a drug trial.** Surgery is considered for a score above 8 when appropriate medical management has failed or the man wishes to avoid daily medications, and he has had neither.\n\nTrap: Doubling the saw palmetto dose tempts because the remedy seemed harmless, but its trials were short and unstandardized and a randomized trial found no benefit over placebo.\n\nReference · Hazzard 8e, Ch. 38, pp. 559, 566, 568.",
+    "explanation": "**A score of 21 means severe symptoms, and plant extracts lack rigorous long-term evidence, so an alpha-blocker, the mainstay of medical treatment, is offered.** On the 0 to 35 index, scores of 0 to 7 indicate mild symptoms, 8 to 19 moderate, and 20 to 35 severe.\n\n**A. Double the saw palmetto dose for another year.** Saw palmetto trials were short, used unstandardized preparations, and a randomized trial found no benefit over placebo, so a higher dose has no basis.\n**B. Offer tamsulosin in place of the plant remedy.** Alpha-blockers are the mainstay of medical treatment for prostatic symptoms, act within 2 to 4 weeks and work better in more severe symptoms.\n**C. Add beta-sitosterol to the saw palmetto.** Pooled results for beta-sitosterol came from small, heterogeneous trials, so adding it does not supply the proven benefit of medical therapy.\n**D. Refer for prostate surgery without a drug trial.** Surgery is considered for a score above 8 when appropriate medical management has failed or the man wishes to avoid daily medications, and he has had neither.\n\nTrap: Doubling the saw palmetto dose tempts because the remedy seemed harmless, but its trials were short and unstandardized and a randomized trial found no benefit over placebo.\n\nReference · Hazzard 8e, Ch. 38, pp. 559, 566, 568.",
     "ref": "Hazzard 8e, Ch. 38, pp. 559, 566, 568",
     "images": [],
     "topic": 50,
@@ -105509,7 +105509,7 @@
     ],
     "explanationParts": [
       {
-        "text": "**A score of 21 means severe symptoms, and plant extracts lack rigorous long-term evidence, so an alpha-blocker, the mainstay of medical treatment, is offered.**\n"
+        "text": "**A score of 21 means severe symptoms, and plant extracts lack rigorous long-term evidence, so an alpha-blocker, the mainstay of medical treatment, is offered.** On the 0 to 35 index, scores of 0 to 7 indicate mild symptoms, 8 to 19 moderate, and 20 to 35 severe.\n"
       },
       {
         "options": [
@@ -110171,7 +110171,7 @@
       2
     ],
     "t": "AGS Beers 2023",
-    "explanation": "**Dry mouth, constipation, falls and a 5-point cognitive drop on oxybutynin point to muscarinic blockade, and oxybutynin has the best evidence for adverse cognitive effects among bladder antimuscarinics.** Cumulative exposure to anticholinergic drugs is associated with falls, delirium and dementia.\n\n**A. Stimulation of central serotonin receptors.** Oxybutynin is listed among the anticholinergic bladder antimuscarinics, not serotonergic drugs, and dry mouth and constipation are anticholinergic effects.\n**B. Blockade of central dopamine receptors.** Oxybutynin is a bladder antimuscarinic rather than a dopamine blocker, and its dry mouth and constipation reflect anticholinergic effects.\n**C. Blockade of muscarinic acetylcholine receptors.** Blocking muscarinic receptors causes confusion, dry mouth and constipation, and cumulative anticholinergic exposure is associated with falls, delirium and dementia.\n**D. Stimulation of muscarinic acetylcholine receptors.** Oxybutynin is an antimuscarinic, which blocks rather than stimulates muscarinic receptors, and blockade explains her dry mouth and constipation.\n\nTrap: Stimulation of muscarinic acetylcholine receptors tempts because the drug acts on those receptors, but oxybutynin blocks them, and blockade causes the dry mouth, constipation and confusion.\n\nReference · AGS Beers Criteria 2023, J Am Geriatr Soc 2023;71:2052–2081, Tables 2 and 7.",
+    "explanation": "**Dry mouth, constipation, falls and a 5-point cognitive drop on oxybutynin point to muscarinic blockade, and oxybutynin has the best evidence for adverse cognitive effects among bladder antimuscarinics.**\n\n**A. Stimulation of central serotonin receptors.** Oxybutynin is listed among the anticholinergic bladder antimuscarinics, not serotonergic drugs, and dry mouth and constipation are anticholinergic effects.\n**B. Blockade of central dopamine receptors.** Oxybutynin is a bladder antimuscarinic rather than a dopamine blocker, and its dry mouth and constipation reflect anticholinergic effects.\n**C. Blockade of muscarinic acetylcholine receptors.** Blocking muscarinic receptors causes confusion, dry mouth and constipation, and cumulative anticholinergic exposure is associated with falls, delirium and dementia. Her cognitive score fell 27 minus 22, or 5 points, on oxybutynin.\n**D. Stimulation of muscarinic acetylcholine receptors.** Oxybutynin is an antimuscarinic, which blocks rather than stimulates muscarinic receptors, and blockade explains her dry mouth and constipation.\n\nTrap: Stimulation of muscarinic acetylcholine receptors tempts because the drug acts on those receptors, but oxybutynin blocks them, and blockade causes the dry mouth, constipation and confusion.\n\nReference · AGS Beers Criteria 2023, J Am Geriatr Soc 2023;71:2052–2081, Tables 2 and 7.",
     "ref": "AGS Beers Criteria 2023, J Am Geriatr Soc 2023;71:2052–2081, Tables 2 and 7",
     "images": [],
     "topic": 4,
@@ -110206,7 +110206,7 @@
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Blockade of muscarinic acetylcholine receptors.** Blocking muscarinic receptors causes confusion, dry mouth and constipation, and cumulative anticholinergic exposure is associated with falls, delirium and dementia."
+          "body": ". Blockade of muscarinic acetylcholine receptors.** Blocking muscarinic receptors causes confusion, dry mouth and constipation, and cumulative anticholinergic exposure is associated with falls, delirium and dementia. Her cognitive score fell 27 minus 22, or 5 points, on oxybutynin."
         }
       ],
       [
@@ -110219,7 +110219,7 @@
     ],
     "explanationParts": [
       {
-        "text": "**Dry mouth, constipation, falls and a 5-point cognitive drop on oxybutynin point to muscarinic blockade, and oxybutynin has the best evidence for adverse cognitive effects among bladder antimuscarinics.** Cumulative exposure to anticholinergic drugs is associated with falls, delirium and dementia.\n"
+        "text": "**Dry mouth, constipation, falls and a 5-point cognitive drop on oxybutynin point to muscarinic blockade, and oxybutynin has the best evidence for adverse cognitive effects among bladder antimuscarinics.**\n"
       },
       {
         "options": [
@@ -117379,7 +117379,7 @@
       0
     ],
     "t": "Hazzard",
-    "explanation": "**Protecting sleep starts with the ward routine: move night-time checks and drugs, cut light and noise, and offer warm milk or herbal tea, relaxation music and a back massage.** The warm drink, music and back massage protocol cut sleeping-pill use from 54% to 31%. Rescheduling night-time care and reducing noise and light are separate measures.\n\n**A. Reschedule overnight checks and diuretics, quiet the ward, and provide warm milk or tea, relaxation music, and back massage.** Regrouping diuretic and vital-sign timing with noise reduction allows an uninterrupted period of sleep. The warm-drink, music and massage protocol cut hypnotic use from 54% to 31%.\n**B. Prescribe bedtime oral ramelteon to synchronize circadian receptors while keeping four-hour overnight vital-sign checks.** Ramelteon trials in delirium have given mixed results, and the 2025 psychiatric guideline suggests it not be used, while four-hourly night checks keep breaking her sleep.\n**C. Prescribe low-dose bedtime oral trazodone to consolidate slow-wave sleep while retaining midnight loop-diuretic dosing.** Adding a sedative trades a nondrug fix for psychoactive drug exposure, and the midnight diuretic that wakes her stays in place.\n**D. Prescribe bedtime oral melatonin with low-dose zolpidem rescue whenever hallway paging interrupts overnight sleep continuity.** The 2025 psychiatric guideline suggests melatonin not be used for delirium, and zolpidem induces or worsens it.\n\nTrap: Ramelteon is tempting as a hypnotic without anticholinergic activity, but its trials in delirium are mixed, and no drug removes the midnight diuretic and vital-sign awakenings.\n\nReference · Hazzard 8e, ch. 58, pp. 883, 888–889, Table 58-5; American Psychiatric Association, delirium practice guideline, 2025, guideline statements.",
+    "explanation": "**Protecting sleep starts with the ward routine: move night-time checks and drugs, cut light and noise, and offer warm milk or herbal tea, relaxation music and a back massage.** Rescheduling night-time care and reducing noise and light are separate measures.\n\n**A. Reschedule overnight checks and diuretics, quiet the ward, and provide warm milk or tea, relaxation music, and back massage.** Regrouping diuretic and vital-sign timing with noise reduction allows an uninterrupted period of sleep. The warm-drink, music and massage protocol cut hypnotic use from 54% to 31%.\n**B. Prescribe bedtime oral ramelteon to synchronize circadian receptors while keeping four-hour overnight vital-sign checks.** Ramelteon trials in delirium have given mixed results, and the 2025 psychiatric guideline suggests it not be used, while four-hourly night checks keep breaking her sleep.\n**C. Prescribe low-dose bedtime oral trazodone to consolidate slow-wave sleep while retaining midnight loop-diuretic dosing.** Adding a sedative trades a nondrug fix for psychoactive drug exposure, and the midnight diuretic that wakes her stays in place.\n**D. Prescribe bedtime oral melatonin with low-dose zolpidem rescue whenever hallway paging interrupts overnight sleep continuity.** The 2025 psychiatric guideline suggests melatonin not be used for delirium, and zolpidem induces or worsens it.\n\nTrap: Ramelteon is tempting as a hypnotic without anticholinergic activity, but its trials in delirium are mixed, and no drug removes the midnight diuretic and vital-sign awakenings.\n\nReference · Hazzard 8e, ch. 58, pp. 883, 888–889, Table 58-5; American Psychiatric Association, delirium practice guideline, 2025, guideline statements.",
     "ref": "Hazzard 8e, ch. 58, pp. 883, 888–889, Table 58-5; American Psychiatric Association, delirium practice guideline, 2025, guideline statements",
     "images": [],
     "topic": 5,
@@ -117427,7 +117427,7 @@
     ],
     "explanationParts": [
       {
-        "text": "**Protecting sleep starts with the ward routine: move night-time checks and drugs, cut light and noise, and offer warm milk or herbal tea, relaxation music and a back massage.** The warm drink, music and back massage protocol cut sleeping-pill use from 54% to 31%. Rescheduling night-time care and reducing noise and light are separate measures.\n"
+        "text": "**Protecting sleep starts with the ward routine: move night-time checks and drugs, cut light and noise, and offer warm milk or herbal tea, relaxation music and a back massage.** Rescheduling night-time care and reducing noise and light are separate measures.\n"
       },
       {
         "options": [
@@ -144869,7 +144869,7 @@
       2
     ],
     "t": "Hazzard",
-    "explanation": "**Empagliflozin and related drugs raise urine volume and sodium loss and can cause volume depletion, which may raise the risk of ketoacidosis, and significant ketonemia confirms ketoacidosis.**\n\n**A. Lactic acidosis from metformin, given the low glucose.** High serum ketones point to ketoacidosis, whereas lactic acidosis is not shown by ketones.\n**B. Starvation ketosis, which resolves with feeding.** A bicarbonate of 12 with an anion gap of 24 is far beyond simple fasting ketosis.\n**C. Ketoacidosis with volume loss on his newer drug.** Volume loss on empagliflozin with high ketones and a wide anion gap fits ketoacidosis. Ketoacidosis can occur with a serum glucose that is only minimally raised or even normal, so his glucose does not exclude it.\n**D. Hyperosmolar state from dehydration on furosemide.** A glucose of 190 mg/dL is far from hyperosmolar levels, and his acidosis is marked.\n\nTrap: Lactic acidosis from metformin is tempting because metformin is linked to it in acute illness, but the high ketones document ketoacidosis.\n\nReference · Hazzard 8e, ch. 99, pp. 1580, 1585; Harrison 22e, ch. 416, p. 3217.",
+    "explanation": "**Empagliflozin and related drugs raise urine volume and sodium loss and can cause volume depletion, which may raise the risk of ketoacidosis, and significant ketonemia confirms ketoacidosis.**\n\n**A. Lactic acidosis from metformin, given the low glucose.** High serum ketones point to ketoacidosis, whereas lactic acidosis is not shown by ketones.\n**B. Starvation ketosis, which resolves with feeding.** A bicarbonate of 12 with an anion gap of 24 is far beyond simple fasting ketosis. Diabetic ketoacidosis is characterized by metabolic acidosis with serum bicarbonate below 15 to 18 mmol/L and an increased anion gap.\n**C. Ketoacidosis with volume loss on his newer drug.** Volume loss on empagliflozin with high ketones and a wide anion gap fits ketoacidosis. Ketoacidosis can occur with a serum glucose that is only minimally raised or even normal, so his glucose does not exclude it.\n**D. Hyperosmolar state from dehydration on furosemide.** A glucose of 190 mg/dL is far from hyperosmolar levels, and his acidosis is marked. Hyperglycemic hyperosmolar state typically presents with glucose 600 to 1200 mg/dL, whereas euglycemic diabetic ketoacidosis presents at 100 to 250 mg/dL.\n\nTrap: Lactic acidosis from metformin is tempting because metformin is linked to it in acute illness, but the high ketones document ketoacidosis.\n\nReference · Hazzard 8e, ch. 99, pp. 1580, 1585; Harrison 22e, ch. 416, p. 3217.",
     "ref": "Hazzard 8e, ch. 99, pp. 1580, 1585; Harrison 22e, ch. 416, p. 3217",
     "images": [],
     "topic": 4,
@@ -144898,7 +144898,7 @@
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Starvation ketosis, which resolves with feeding.** A bicarbonate of 12 with an anion gap of 24 is far beyond simple fasting ketosis."
+          "body": ". Starvation ketosis, which resolves with feeding.** A bicarbonate of 12 with an anion gap of 24 is far beyond simple fasting ketosis. Diabetic ketoacidosis is characterized by metabolic acidosis with serum bicarbonate below 15 to 18 mmol/L and an increased anion gap."
         }
       ],
       [
@@ -144912,7 +144912,7 @@
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Hyperosmolar state from dehydration on furosemide.** A glucose of 190 mg/dL is far from hyperosmolar levels, and his acidosis is marked."
+          "body": ". Hyperosmolar state from dehydration on furosemide.** A glucose of 190 mg/dL is far from hyperosmolar levels, and his acidosis is marked. Hyperglycemic hyperosmolar state typically presents with glucose 600 to 1200 mg/dL, whereas euglycemic diabetic ketoacidosis presents at 100 to 250 mg/dL."
         }
       ]
     ],
@@ -161673,7 +161673,7 @@
       1
     ],
     "t": "Hazzard",
-    "explanation": "**Polyethylene glycol, half a sachet to 2 sachets daily, is the next step when constipation persists on senna and lactulose in a high-risk patient.** His renal impairment argues against regular magnesium and phosphate.\n\n**A. Regular magnesium hydroxide at bedtime.** Long-term magnesium hydroxide is contraindicated in chronic kidney disease, because hypermagnesemia can occur.\n**B. Regular polyethylene glycol each day.** His Parkinson disease puts him at high risk of impaction, and polyethylene glycol is more potent than the lactulose that has failed.\n**C. Regular phosphate enemas twice weekly.** Regular phosphate enemas are avoided in renal impairment, because dangerous hyperphosphatemia has been reported.\n**D. Regular docusate capsules twice daily.** Docusate has no effect on colonic motility and little or no laxative action, so it would add nothing to a regimen that has failed.\n\nTrap: Magnesium hydroxide is tempting as a cheap and fast-acting alternative, but long-term use is contraindicated with his reduced kidney function.\n\nReference · Hazzard 8e, ch. 87, pp. 1376, 1378, Table 87-11.",
+    "explanation": "**Polyethylene glycol is a more potent osmotic laxative when constipation persists on senna and lactulose in a high-risk patient.** His renal impairment argues against regular magnesium and phosphate.\n\n**A. Regular magnesium hydroxide at bedtime.** Long-term magnesium hydroxide is contraindicated in chronic kidney disease, such as his clearance of 38 mL/min, because hypermagnesemia can occur.\n**B. Regular polyethylene glycol each day.** His Parkinson disease puts him at high risk of impaction, and constipation persisted despite 3 senna tablets and 45 mL of lactulose, above the 30 mL starting dose. Polyethylene glycol, half a sachet to 2 sachets daily, is the next, more potent step.\n**C. Regular phosphate enemas twice weekly.** Regular phosphate enemas are avoided at his clearance of 38 mL/min because dangerous hyperphosphatemia has been reported.\n**D. Regular docusate capsules twice daily.** Docusate has no effect on colonic motility and little or no laxative action, so it would add nothing to a regimen that has failed.\n\nTrap: Magnesium hydroxide is tempting as a cheap and fast-acting alternative, but long-term use is contraindicated with his reduced kidney function.\n\nReference · Hazzard 8e, ch. 87, pp. 1376, 1378, Table 87-11.",
     "ref": "Hazzard 8e, ch. 87, pp. 1376, 1378, Table 87-11",
     "images": [],
     "topic": 12,
@@ -161694,21 +161694,21 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Regular magnesium hydroxide at bedtime.** Long-term magnesium hydroxide is contraindicated in chronic kidney disease, because hypermagnesemia can occur."
+          "body": ". Regular magnesium hydroxide at bedtime.** Long-term magnesium hydroxide is contraindicated in chronic kidney disease, such as his clearance of 38 mL/min, because hypermagnesemia can occur."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Regular polyethylene glycol each day.** His Parkinson disease puts him at high risk of impaction, and polyethylene glycol is more potent than the lactulose that has failed."
+          "body": ". Regular polyethylene glycol each day.** His Parkinson disease puts him at high risk of impaction, and constipation persisted despite 3 senna tablets and 45 mL of lactulose, above the 30 mL starting dose. Polyethylene glycol, half a sachet to 2 sachets daily, is the next, more potent step."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Regular phosphate enemas twice weekly.** Regular phosphate enemas are avoided in renal impairment, because dangerous hyperphosphatemia has been reported."
+          "body": ". Regular phosphate enemas twice weekly.** Regular phosphate enemas are avoided at his clearance of 38 mL/min because dangerous hyperphosphatemia has been reported."
         }
       ],
       [
@@ -161721,7 +161721,7 @@
     ],
     "explanationParts": [
       {
-        "text": "**Polyethylene glycol, half a sachet to 2 sachets daily, is the next step when constipation persists on senna and lactulose in a high-risk patient.** His renal impairment argues against regular magnesium and phosphate.\n"
+        "text": "**Polyethylene glycol is a more potent osmotic laxative when constipation persists on senna and lactulose in a high-risk patient.** His renal impairment argues against regular magnesium and phosphate.\n"
       },
       {
         "options": [
@@ -173115,7 +173115,7 @@
       3
     ],
     "t": "Hazzard",
-    "explanation": "**Heart failure, QT prolongation and thrombosis risk guide the first drug choice in chronic myeloid leukemia. Imatinib suits him because it has the longest safety record, and second-generation drugs have not improved overall survival.**\n\n**A. Dasatinib 100 mg once daily.** Dasatinib is linked with heart failure, pulmonary hypertension and, in 10 to 25% of patients at this dose, pleural effusion.\n**B. Nilotinib 300 mg twice daily.** Nilotinib is linked with heart failure, and cardiovascular complications reach 25 to 35% over 10 years. Tyrosine kinase inhibitors can also prolong the QT interval, which counts against nilotinib with his prolonged corrected QT interval.\n**C. Ponatinib 45 mg once daily.** Ponatinib is linked with heart failure and has the highest rate of arterial occlusion. It is for the T315I mutation or failure of at least two other inhibitors.\n**D. Imatinib 400 mg once daily.** Imatinib has the longest safety record and among the lowest rates of cardiovascular events. It can cause fluid retention, so his heart failure still needs monitoring.\n\nTrap: Nilotinib is tempting because second-generation drugs give faster and better responses, but it does not prolong overall survival and it causes more cardiovascular events than imatinib.\n\nReference · Hazzard 8e, ch. 95, p. 1490; Harrison 22e, pp. 568, 754, 839–841, Table 78-7.",
+    "explanation": "**Heart failure, QT prolongation and thrombosis risk guide the first drug choice in chronic myeloid leukemia. Imatinib suits him because it has the longest safety record, and second-generation drugs have not improved overall survival.**\n\n**A. Dasatinib 100 mg once daily.** Dasatinib is linked with heart failure, pulmonary hypertension and, in 10 to 25% of patients at this dose, pleural effusion.\n**B. Nilotinib 300 mg twice daily.** Nilotinib is linked with heart failure, relevant to his 35% ejection fraction, and cardiovascular complications reach 25 to 35% over 10 years. Tyrosine kinase inhibitors can also prolong the QT interval, which counts against nilotinib at his prolonged corrected QT interval of 490 ms.\n**C. Ponatinib 45 mg once daily.** Ponatinib is linked with heart failure and has the highest rate of arterial occlusion. It is for the T315I mutation or failure of at least two other inhibitors.\n**D. Imatinib 400 mg once daily.** Imatinib has the longest safety record and among the lowest rates of cardiovascular events. It can cause fluid retention, so his heart failure still needs monitoring.\n\nTrap: Nilotinib is tempting because second-generation drugs give faster and better responses, but it does not prolong overall survival and it causes more cardiovascular events than imatinib.\n\nReference · Hazzard 8e, ch. 95, p. 1490; Harrison 22e, pp. 568, 754, 839–841, Table 78-7.",
     "ref": "Hazzard 8e, ch. 95, p. 1490; Harrison 22e, pp. 568, 754, 839–841, Table 78-7",
     "images": [],
     "topic": 8,
@@ -173143,7 +173143,7 @@
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Nilotinib 300 mg twice daily.** Nilotinib is linked with heart failure, and cardiovascular complications reach 25 to 35% over 10 years. Tyrosine kinase inhibitors can also prolong the QT interval, which counts against nilotinib with his prolonged corrected QT interval."
+          "body": ". Nilotinib 300 mg twice daily.** Nilotinib is linked with heart failure, relevant to his 35% ejection fraction, and cardiovascular complications reach 25 to 35% over 10 years. Tyrosine kinase inhibitors can also prolong the QT interval, which counts against nilotinib at his prolonged corrected QT interval of 490 ms."
         }
       ],
       [
@@ -189255,7 +189255,7 @@
       1
     ],
     "t": "2022-Jun-Subspec",
-    "explanation": "**Dementia risk remains modifiable later in life. Helping this patient stop smoking is an appropriate preventive step even after years of exposure.**\n\n**A. תרגול קוגניטיבי יומיומי הוכח כמונע התקדמות MCI לדמנציה.** Better performance on a practiced task does not establish that training prevents mild cognitive impairment from progressing to dementia.\n**B. הפסקת עישון גם בגיל מאוחר יכולה להוריד את הסיכון לדמנציה.** Giving up tobacco can still reduce risk after midlife, making her daily cigarette use a practical treatment target.\n**C. טיפול תרופתי להשגת שינה איכותית יכול להוריד את הסיכון להתפתחות דמנציה.** Her insomnia warrants assessment, but improving sleep with medication has no established preventive effect on dementia.\n**D. לצורך \"ניטרול\" גורם הסיכון של שתית אלכוהול יש להפסיק לחלוטין את השתיה ולא רק להפחית כמויות.** Prevention advice emphasizes limiting high intake. It does not establish that only total abstinence can reduce risk.\n\nTrap: Memory practice seems closely matched to a cognitive complaint. A gain on a test and prevention of dementia are different outcomes.\n\nReference · Livingston et al., Lancet Commission 2020, PDF pp. 2, 6.",
+    "explanation": "**Dementia risk remains modifiable later in life. Helping this patient stop smoking is an appropriate preventive step even after years of exposure.**\n\n**A. תרגול קוגניטיבי יומיומי הוכח כמונע התקדמות MCI לדמנציה.** Better performance on a practiced task does not establish that training prevents mild cognitive impairment from progressing to dementia.\n**B. הפסקת עישון גם בגיל מאוחר יכולה להוריד את הסיכון לדמנציה.** Giving up tobacco can still reduce risk after midlife, making her daily cigarette use a practical treatment target.\n**C. טיפול תרופתי להשגת שינה איכותית יכול להוריד את הסיכון להתפתחות דמנציה.** Her insomnia warrants assessment, but improving sleep with medication has no established preventive effect on dementia.\n**D. לצורך \"ניטרול\" גורם הסיכון של שתית אלכוהול יש להפסיק לחלוטין את השתיה ולא רק להפחית כמויות.** Prevention advice is to limit alcohol use, because drinking more than 21 units weekly increases the risk of dementia. It does not establish that only total abstinence can reduce risk.\n\nTrap: Memory practice seems closely matched to a cognitive complaint. A gain on a test and prevention of dementia are different outcomes.\n\nReference · Livingston et al., Lancet Commission 2020, PDF pp. 2, 6.",
     "ref": "Dementia prevention, intervention, and care: 2020 report",
     "images": [],
     "topic": 6,
@@ -189294,7 +189294,7 @@
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". לצורך \"ניטרול\" גורם הסיכון של שתית אלכוהול יש להפסיק לחלוטין את השתיה ולא רק להפחית כמויות.** Prevention advice emphasizes limiting high intake. It does not establish that only total abstinence can reduce risk."
+          "body": ". לצורך \"ניטרול\" גורם הסיכון של שתית אלכוהול יש להפסיק לחלוטין את השתיה ולא רק להפחית כמויות.** Prevention advice is to limit alcohol use, because drinking more than 21 units weekly increases the risk of dementia. It does not establish that only total abstinence can reduce risk."
         }
       ]
     ],
@@ -204465,7 +204465,7 @@
       2
     ],
     "t": "2024-May-Subspec",
-    "explanation": "**Valvular atrial fibrillation, with moderate to severe mitral stenosis or a mechanical valve, takes warfarin regardless of the stroke score, with a target ratio of 2 to 3.**\n\n**A. טיפול אנטיקואגולנטי ב- ELIQUIS (APIXABAN) במינון של 5 מ״ג פעמיים ביום.** Direct oral anticoagulants are for nonvalvular fibrillation, whereas her mitral stenosis makes it valvular.\n**B. טיפול אנטיקואגולנטי ב- XARELTO (RIVAROXABAN) במינון של 15 מ״ג פעם ביום.** Rivaroxaban dosing applies to nonvalvular fibrillation, whereas hers is valvular.\n**C. טיפול אנטיקואגולנטי ב- COUMADIN (WARFARIN) ומעקב ערכי INR.** Warfarin with ratio monitoring is used because moderate mitral stenosis defines valvular fibrillation.\n**D. לאור CHA2DS2-VASc פחות מ- 3 מומלץ לא לתת טיפול אנטיקואגולנטי.** Valvular fibrillation is anticoagulated regardless of the stroke score, rather than withheld below a score of 3.\n\nTrap: Apixaban is tempting with her kidney function, but mitral stenosis makes this valvular fibrillation.\n\nReference · Hazzard 8e, ch. 77, p. 1203, Table 77-8.",
+    "explanation": "**Valvular atrial fibrillation, with moderate to severe mitral stenosis or a mechanical valve, takes warfarin regardless of the stroke score, with a target ratio of 2 to 3.**\n\n**A. טיפול אנטיקואגולנטי ב- ELIQUIS (APIXABAN) במינון של 5 מ״ג פעמיים ביום.** Direct oral anticoagulants are for nonvalvular fibrillation, whereas her moderate mitral stenosis makes hers valvular. Her filtration rate is 29 mL/min, and apixaban is reserved for nonvalvular fibrillation even below 15 mL/min, so warfarin is required.\n**B. טיפול אנטיקואגולנטי ב- XARELTO (RIVAROXABAN) במינון של 15 מ״ג פעם ביום.** Rivaroxaban 15 mg daily is the reduced dose for nonvalvular fibrillation at a clearance of 50 mL/min or below, matching her rate of 29 mL/min. Because moderate mitral stenosis defines valvular fibrillation, warfarin is required instead.\n**C. טיפול אנטיקואגולנטי ב- COUMADIN (WARFARIN) ומעקב ערכי INR.** Warfarin with ratio monitoring is used because moderate mitral stenosis defines valvular fibrillation.\n**D. לאור CHA2DS2-VASc פחות מ- 3 מומלץ לא לתת טיפול אנטיקואגולנטי.** Valvular fibrillation is anticoagulated regardless of the stroke score, and her score is 3 (1 point for hypertension, 1 for age 65 to 74 at 69, and 1 for female sex). That reaches the 3-point threshold for women even if her fibrillation were nonvalvular, whereas age 75 or older scores 2 points.\n\nTrap: Apixaban is tempting with her kidney function, but mitral stenosis makes this valvular fibrillation.\n\nReference · Hazzard 8e, ch. 77, pp. 1202–1203, Tables 77-7 and 77-8.",
     "ref": "Hazzard 8e · p. 1203 · Table 77-8",
     "images": [],
     "topic": 41,
@@ -204483,14 +204483,14 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". טיפול אנטיקואגולנטי ב- ELIQUIS (APIXABAN) במינון של 5 מ״ג פעמיים ביום.** Direct oral anticoagulants are for nonvalvular fibrillation, whereas her mitral stenosis makes it valvular."
+          "body": ". טיפול אנטיקואגולנטי ב- ELIQUIS (APIXABAN) במינון של 5 מ״ג פעמיים ביום.** Direct oral anticoagulants are for nonvalvular fibrillation, whereas her moderate mitral stenosis makes hers valvular. Her filtration rate is 29 mL/min, and apixaban is reserved for nonvalvular fibrillation even below 15 mL/min, so warfarin is required."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". טיפול אנטיקואגולנטי ב- XARELTO (RIVAROXABAN) במינון של 15 מ״ג פעם ביום.** Rivaroxaban dosing applies to nonvalvular fibrillation, whereas hers is valvular."
+          "body": ". טיפול אנטיקואגולנטי ב- XARELTO (RIVAROXABAN) במינון של 15 מ״ג פעם ביום.** Rivaroxaban 15 mg daily is the reduced dose for nonvalvular fibrillation at a clearance of 50 mL/min or below, matching her rate of 29 mL/min. Because moderate mitral stenosis defines valvular fibrillation, warfarin is required instead."
         }
       ],
       [
@@ -204504,7 +204504,7 @@
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". לאור CHA2DS2-VASc פחות מ- 3 מומלץ לא לתת טיפול אנטיקואגולנטי.** Valvular fibrillation is anticoagulated regardless of the stroke score, rather than withheld below a score of 3."
+          "body": ". לאור CHA2DS2-VASc פחות מ- 3 מומלץ לא לתת טיפול אנטיקואגולנטי.** Valvular fibrillation is anticoagulated regardless of the stroke score, and her score is 3 (1 point for hypertension, 1 for age 65 to 74 at 69, and 1 for female sex). That reaches the 3-point threshold for women even if her fibrillation were nonvalvular, whereas age 75 or older scores 2 points."
         }
       ]
     ],
@@ -204533,7 +204533,7 @@
         ]
       },
       {
-        "text": "\nTrap: Apixaban is tempting with her kidney function, but mitral stenosis makes this valvular fibrillation.\n\nReference · Hazzard 8e, ch. 77, p. 1203, Table 77-8."
+        "text": "\nTrap: Apixaban is tempting with her kidney function, but mitral stenosis makes this valvular fibrillation.\n\nReference · Hazzard 8e, ch. 77, pp. 1202–1203, Tables 77-7 and 77-8."
       }
     ]
   },
@@ -206285,7 +206285,7 @@
       1
     ],
     "t": "2024-May-Subspec",
-    "explanation": "**Respiratory syncytial virus (RSV) cannot be told apart from influenza with confidence, though its fever is typically less pronounced and its wheezing more pronounced; both circulate in winter.** Care for RSV is mainly supportive, while neuraminidase inhibitors act on influenza A and B.\n\n**A. לשניהם תסמינים דומים, אך חום אופייני יותר בשפעת.** The clinical features of RSV cannot definitively be distinguished from those of influenza, but fever is typically less pronounced in RSV.\n**B. RSV גורר פחות אשפוזים ביחס לשפעת.** Among healthy and high-risk older adults, RSV led to significantly lower rates of office visits than influenza, which required office visits in 42% of healthy and 60% of high-risk participants.\n**C. שפעת היא מחלה עונתית (חורף) וה- RSV לא.** Like influenza, RSV circulates during winter months in temperate climates, from about October until early spring, often before influenza epidemics.\n**D. טיפול ב- OSELTAMIVIR (TAMIFLU) יעיל בשניהם.** Oseltamivir is a neuraminidase inhibitor active against influenza A and B, whereas care for RSV is mainly supportive.\n\nTrap: Influenza being seasonal and RSV not tempts because RSV is known mainly from childhood bronchiolitis, but RSV also circulates in winter, often before influenza epidemics.\n\nKey note: The key accepts א, ב. An answer was added on appeal. Fever is typically more pronounced with influenza. However, Hazzard reports that RSV causes similar or higher hospitalization rates than influenza in older adults, contrary to the added answer.\n\nReference · Hazzard 8e, pp. 1736–1737.",
+    "explanation": "**Influenza and respiratory syncytial virus (RSV) overlap clinically and seasonally in older adults, though fever tends to be less pronounced in RSV.**\n\n**A. לשניהם תסמינים דומים, אך חום אופייני יותר בשפעת.** The clinical features of RSV cannot definitively be distinguished from those of influenza, but fever is typically less pronounced in RSV.\n**B. RSV גורר פחות אשפוזים ביחס לשפעת.** Among healthy and high-risk older adults, RSV led to significantly lower rates of office visits than influenza, which required office visits in 42% of healthy and 60% of high-risk participants.\n**C. שפעת היא מחלה עונתית (חורף) וה- RSV לא.** Like influenza, RSV circulates during winter months in temperate climates, from about October until early spring, often before influenza epidemics.\n**D. טיפול ב- OSELTAMIVIR (TAMIFLU) יעיל בשניהם.** Oseltamivir is a neuraminidase inhibitor active against influenza A and B, whereas care for RSV is mainly supportive.\n\nTrap: Influenza being seasonal and RSV not tempts because RSV is known mainly from childhood bronchiolitis, but RSV also circulates in winter, often before influenza epidemics.\n\nKey note: The key accepts א, ב. An answer was added on appeal. Office visits were lower for RSV than for influenza in community cohorts, whereas studies show RSV causes similar or higher hospitalization rates in older adults.\n\nReference · Hazzard 8e, pp. 1736–1737.",
     "ref": "Hazzard 8e · p. 1736-1737",
     "images": [],
     "topic": 27,
@@ -206341,7 +206341,7 @@
     ],
     "explanationParts": [
       {
-        "text": "**Respiratory syncytial virus (RSV) cannot be told apart from influenza with confidence, though its fever is typically less pronounced and its wheezing more pronounced; both circulate in winter.** Care for RSV is mainly supportive, while neuraminidase inhibitors act on influenza A and B.\n"
+        "text": "**Influenza and respiratory syncytial virus (RSV) overlap clinically and seasonally in older adults, though fever tends to be less pronounced in RSV.**\n"
       },
       {
         "options": [
@@ -206364,7 +206364,7 @@
         ]
       },
       {
-        "text": "\nTrap: Influenza being seasonal and RSV not tempts because RSV is known mainly from childhood bronchiolitis, but RSV also circulates in winter, often before influenza epidemics.\n\nKey note: The key accepts א, ב. An answer was added on appeal. Fever is typically more pronounced with influenza. However, Hazzard reports that RSV causes similar or higher hospitalization rates than influenza in older adults, contrary to the added answer.\n\nReference · Hazzard 8e, pp. 1736–1737."
+        "text": "\nTrap: Influenza being seasonal and RSV not tempts because RSV is known mainly from childhood bronchiolitis, but RSV also circulates in winter, often before influenza epidemics.\n\nKey note: The key accepts א, ב. An answer was added on appeal. Office visits were lower for RSV than for influenza in community cohorts, whereas studies show RSV causes similar or higher hospitalization rates in older adults.\n\nReference · Hazzard 8e, pp. 1736–1737."
       }
     ],
     "sourceOptionOrder": true
@@ -220356,7 +220356,7 @@
       3
     ],
     "t": "2024-Sep-Subspec",
-    "explanation": "**Ramipril and hydrochlorothiazide can each bring on drug-induced lupus with systemic features. Proton pump inhibitors such as omeprazole can induce subacute cutaneous lupus, a skin form.**\n\n**A. Omeprazole.** Omeprazole typically triggers subacute cutaneous lupus, a widespread scaly rash, rather than lupus with fever, joint pain and serositis.\n**B. Ramipril.** Angiotensin-converting enzyme inhibitors such as ramipril can cause drug-induced lupus, with fever, rash, joint pain and serositis.\n**C. Hydrochlorothiazide.** Hydrochlorothiazide can cause drug-induced lupus as well as subacute cutaneous lupus.\n**D. Aspirin.** Aspirin is not a known trigger of lupus, unlike the blood pressure drugs she takes.\n\nTrap: Hydrochlorothiazide is tempting as a harmless diuretic, but it can cause drug-induced lupus.\n\nKey note: The key accepts א, ד. An answer was added on appeal. Aspirin is the clearest exception. Harrison also lists proton pump inhibitors among the substances associated with drug-induced lupus. Omeprazole is associated mainly with subacute cutaneous lupus, which differs from systemic drug-induced lupus.\n\nReference · Harrison 22e, pp. 414, 2835; Harrison 22e, Ch. 382, p. 2940.",
+    "explanation": "**Ramipril and hydrochlorothiazide can each bring on drug-induced lupus with systemic features. Proton pump inhibitors such as omeprazole can induce subacute cutaneous lupus, a skin form.**\n\n**A. Omeprazole.** Omeprazole typically triggers subacute cutaneous lupus, a widespread scaly rash, rather than lupus with fever, joint pain and serositis.\n**B. Ramipril.** Angiotensin-converting enzyme inhibitors such as ramipril can cause drug-induced lupus, with fever, rash, joint pain and serositis.\n**C. Hydrochlorothiazide.** Hydrochlorothiazide can cause drug-induced lupus as well as subacute cutaneous lupus.\n**D. Aspirin.** Aspirin is not a known trigger of lupus, unlike the blood pressure drugs she takes.\n\nTrap: Hydrochlorothiazide is tempting as a harmless diuretic, but it can cause drug-induced lupus.\n\nKey note: The key accepts א, ד. An answer was added on appeal. Aspirin is the clearest exception, whereas proton pump inhibitors are also listed among triggers of drug-induced lupus even though omeprazole causes mainly subacute cutaneous lupus rather than systemic disease.\n\nReference · Harrison 22e, pp. 414, 2835; Harrison 22e, Ch. 382, p. 2940.",
     "ref": "Harrison · ch. 370 · p. 2847; Table 370-2 (Q97)",
     "images": [],
     "topic": 54,
@@ -220425,7 +220425,7 @@
         ]
       },
       {
-        "text": "\nTrap: Hydrochlorothiazide is tempting as a harmless diuretic, but it can cause drug-induced lupus.\n\nKey note: The key accepts א, ד. An answer was added on appeal. Aspirin is the clearest exception. Harrison also lists proton pump inhibitors among the substances associated with drug-induced lupus. Omeprazole is associated mainly with subacute cutaneous lupus, which differs from systemic drug-induced lupus.\n\nReference · Harrison 22e, pp. 414, 2835; Harrison 22e, Ch. 382, p. 2940."
+        "text": "\nTrap: Hydrochlorothiazide is tempting as a harmless diuretic, but it can cause drug-induced lupus.\n\nKey note: The key accepts א, ד. An answer was added on appeal. Aspirin is the clearest exception, whereas proton pump inhibitors are also listed among triggers of drug-induced lupus even though omeprazole causes mainly subacute cutaneous lupus rather than systemic disease.\n\nReference · Harrison 22e, pp. 414, 2835; Harrison 22e, Ch. 382, p. 2940."
       }
     ]
   },
@@ -231413,7 +231413,7 @@
       2
     ],
     "t": "2026-Jun-Subspec",
-    "explanation": "**In new amiodarone thyrotoxicosis, destructive thyroiditis and hormone overproduction can be hard to tell apart, so patients may start on both corticosteroids and methimazole, while a beta blocker controls the adrenergic symptoms.**\n\n**A. Corticosteroids.** Corticosteroids treat destructive thyroiditis acutely. This form arises from a direct toxic effect of amiodarone and can occur in a gland with no known disease, as here.\n**B. Methimazol.** Methimazole blocks hormone overproduction and does not treat destructive thyroiditis. It is still given at presentation because the two mechanisms can be difficult to tell apart then.\n**C. Beta blocker.** A beta blocker controls tachycardia and other adrenergic symptoms only and does not treat the gland itself.\n**D. Total thyroidectomy.** Thyroidectomy is the fastest route to normal thyroid function, but increased operative risk in older people reserves it for select cases.\n\nTrap: Total thyroidectomy is tempting as the fastest cure, but operative risk reserves it for select cases and drug treatment comes first.\n\nKey note: The key accepts א, ב, ג. An answer was added on appeal. Corticosteroids treat destructive thyroiditis and methimazole treats excess synthesis. Both may be needed when the mechanism is unclear. A beta blocker controls adrenergic symptoms.\n\nReference · Hazzard 8e, ch. 98, pp. 1547–1548, 1550.",
+    "explanation": "**In new amiodarone thyrotoxicosis, destructive thyroiditis and hormone overproduction can be hard to tell apart, so patients may start on both corticosteroids and methimazole, while a beta blocker controls the adrenergic symptoms.**\n\n**A. Corticosteroids.** Corticosteroids treat destructive thyroiditis acutely. This form arises from a direct toxic effect of amiodarone and can occur in a gland with no known disease, as here.\n**B. Methimazol.** Methimazole treats increased thyroid hormone production from underlying nodular disease or Graves disease and is given initially alongside corticosteroids because distinguishing the cause at presentation is difficult.\n**C. Beta blocker.** Beta-blocking drugs manage tachycardia and other hyperadrenergic symptoms from thyrotoxicosis of any etiology.\n**D. Total thyroidectomy.** Thyroidectomy is the fastest route to normal thyroid function, but increased operative risk in older people reserves it for select cases.\n\nTrap: Total thyroidectomy is tempting as the fastest cure, but operative risk reserves it for select cases and drug treatment comes first.\n\nKey note: The key accepts א, ב, ג. An answer was added on appeal. Corticosteroids treat destructive thyroiditis and methimazole treats excess synthesis. Both may be needed when the mechanism is unclear. A beta blocker controls adrenergic symptoms.\n\nReference · Hazzard 8e, ch. 98, pp. 1547–1548, 1550.",
     "ref": "Hazzard 8e · p. 1547",
     "images": [],
     "topic": 23,
@@ -231450,14 +231450,14 @@
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Methimazol.** Methimazole blocks hormone overproduction and does not treat destructive thyroiditis. It is still given at presentation because the two mechanisms can be difficult to tell apart then."
+          "body": ". Methimazol.** Methimazole treats increased thyroid hormone production from underlying nodular disease or Graves disease and is given initially alongside corticosteroids because distinguishing the cause at presentation is difficult."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Beta blocker.** A beta blocker controls tachycardia and other adrenergic symptoms only and does not treat the gland itself."
+          "body": ". Beta blocker.** Beta-blocking drugs manage tachycardia and other hyperadrenergic symptoms from thyrotoxicosis of any etiology."
         }
       ],
       [
@@ -231513,7 +231513,7 @@
       0
     ],
     "t": "2026-Jun-Subspec",
-    "explanation": "**Selective serotonin reuptake inhibitors such as sertraline are first-line therapy for late-life depression and are better tolerated than other classes, such as the tricyclics.** Sertraline starts at 25 mg daily, and sodium is checked because hyponatremia may occur.\n\n**A. Sertraline.** Major depression without psychosis calls for the first-line, well-tolerated class, and sertraline starts at 25 mg daily with sodium checked for hyponatremia.\n**B. Quentapine.** Quetiapine is an antipsychotic that causes sedation, orthostatic hypotension and weight gain and can prolong the QT interval, and he has no psychosis to treat.\n**C. Bopropion.** Bupropion has been effective in depressed older adults, but the first-line class for late-life depression is the selective serotonin reuptake inhibitors.\n**D. Amitriptyline.** Tricyclics carry a high risk of adverse events and anticholinergic activity that raises delirium risk, and amitriptyline is not one of the preferred tricyclics, nortriptyline and desipramine.\n\nTrap: Amitriptyline tempts because a tricyclic improved depressive symptoms in a trial, but tricyclics carry a high risk of adverse events and anticholinergic delirium risk, and amitriptyline is not a preferred tricyclic.\n\nReference · Hazzard 8e, pp. 922, 928–930, Tables 60-3, 60-8 and 60-9.",
+    "explanation": "**Selective serotonin reuptake inhibitors such as sertraline are first-line therapy for late-life depression and are better tolerated than other classes, such as the tricyclics.**\n\n**A. Sertraline.** Major depression without psychosis calls for the first-line, well-tolerated class, and sertraline starts at 25 mg daily with sodium checked for hyponatremia. His score of 17 is at least 10 (5 to 9 indicates mild depression, whereas 10 or higher typically correlates with clinical major depression).\n**B. Quentapine.** Quetiapine is an antipsychotic that causes sedation, orthostatic hypotension and weight gain and can prolong the QT interval, and he has no psychosis to treat.\n**C. Bopropion.** Bupropion has been effective in depressed older adults, but the first-line class for late-life depression is the selective serotonin reuptake inhibitors.\n**D. Amitriptyline.** Tricyclics carry a high risk of adverse events and anticholinergic activity that raises delirium risk, and amitriptyline is not one of the preferred tricyclics, nortriptyline and desipramine.\n\nTrap: Amitriptyline tempts because a tricyclic improved depressive symptoms in a trial, but tricyclics carry a high risk of adverse events and anticholinergic delirium risk, and amitriptyline is not a preferred tricyclic.\n\nReference · Hazzard 8e, Ch. 60, pp. 922, 928–930, Tables 60-3, 60-8 and 60-9; Ch. 65, p. 1012.",
     "ref": "Hazzard 8e · p. 929",
     "images": [],
     "topic": 7,
@@ -231539,7 +231539,7 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Sertraline.** Major depression without psychosis calls for the first-line, well-tolerated class, and sertraline starts at 25 mg daily with sodium checked for hyponatremia."
+          "body": ". Sertraline.** Major depression without psychosis calls for the first-line, well-tolerated class, and sertraline starts at 25 mg daily with sodium checked for hyponatremia. His score of 17 is at least 10 (5 to 9 indicates mild depression, whereas 10 or higher typically correlates with clinical major depression)."
         }
       ],
       [
@@ -231566,7 +231566,7 @@
     ],
     "explanationParts": [
       {
-        "text": "**Selective serotonin reuptake inhibitors such as sertraline are first-line therapy for late-life depression and are better tolerated than other classes, such as the tricyclics.** Sertraline starts at 25 mg daily, and sodium is checked because hyponatremia may occur.\n"
+        "text": "**Selective serotonin reuptake inhibitors such as sertraline are first-line therapy for late-life depression and are better tolerated than other classes, such as the tricyclics.**\n"
       },
       {
         "options": [
@@ -231589,7 +231589,7 @@
         ]
       },
       {
-        "text": "\nTrap: Amitriptyline tempts because a tricyclic improved depressive symptoms in a trial, but tricyclics carry a high risk of adverse events and anticholinergic delirium risk, and amitriptyline is not a preferred tricyclic.\n\nReference · Hazzard 8e, pp. 922, 928–930, Tables 60-3, 60-8 and 60-9."
+        "text": "\nTrap: Amitriptyline tempts because a tricyclic improved depressive symptoms in a trial, but tricyclics carry a high risk of adverse events and anticholinergic delirium risk, and amitriptyline is not a preferred tricyclic.\n\nReference · Hazzard 8e, Ch. 60, pp. 922, 928–930, Tables 60-3, 60-8 and 60-9; Ch. 65, p. 1012."
       }
     ]
   },
@@ -236152,7 +236152,7 @@
       1
     ],
     "t": "2025-Jun-Subspec",
-    "explanation": "**Muscle mass and creatinine production fall with age as filtration falls, so serum creatinine should stay fairly constant and a rise from 0.8 to 1.1 is taken seriously.**\n\n**A. יש התדרדרות טבעית בתפקוד הכלייתי עם הגיל, ולכן עליה קלה בקריאטינין אינה מצביעה על פתולוגיה כלייתית.** A creatinine rise should not be dismissed as aging, because falling muscle mass keeps creatinine stable.\n**B. למרות ירידה טבעית ב-GFR עם הגיל, יש גם ירידה במסת שריר ולכן קריאטינין היה אמור להישאר יציב ולא לעלות.** Most people lose about 10% of filtration per decade, yet creatinine stays steady, so a rise signals real loss.\n**C. ה-GFR בשאלה מחושב לפי נוסחת Cockcroft-Gault, ואילו על פי MDRD (Modification of Diet in Renal Disease ) הוא תקין ולכן לא תומך בפתולוגיה כלייתית.** The modification of diet formula was never validated in very old or frail people, and methods disagree in old age.\n**D. מדובר במחלת כליה כרונית (CKD) דרגה 2 לפי KDIGO ודרוש המשך מעקב עם איסוף שתן 24 שעות לחלבון.** An estimated filtration rate of 51 falls in stage 3A, from 45 to 59, rather than stage 2.\n\nTrap: Normal aging is tempting because filtration falls, but creatinine should stay constant.\n\nCurrent practice: The 2024 kidney guideline recommends a combined creatinine and cystatin C estimate when the creatinine estimate is less accurate and filtration affects decisions, and a measured clearance when more accuracy is needed (KDIGO CKD guideline, 2024, Recommendation 1.2.2.1 and Practice Point 1.2.2.2).\n\nReference · Hazzard 8e, ch. 82, pp. 1268–1269, Table 82-1.",
+    "explanation": "**Muscle mass and creatinine production fall with age as filtration falls, so serum creatinine should stay fairly constant and a rise from 0.8 to 1.1 is taken seriously.**\n\n**A. יש התדרדרות טבעית בתפקוד הכלייתי עם הגיל, ולכן עליה קלה בקריאטינין אינה מצביעה על פתולוגיה כלייתית.** A creatinine rise from 0.8 to 1.1 should not be dismissed as aging, because falling muscle mass keeps creatinine relatively constant.\n**B. למרות ירידה טבעית ב-GFR עם הגיל, יש גם ירידה במסת שריר ולכן קריאטינין היה אמור להישאר יציב ולא לעלות.** Most people lose about 10% of filtration per decade, yet creatinine stays steady, so a rise signals real loss.\n**C. ה-GFR בשאלה מחושב לפי נוסחת Cockcroft-Gault, ואילו על פי MDRD (Modification of Diet in Renal Disease ) הוא תקין ולכן לא תומך בפתולוגיה כלייתית.** The modification of diet formula was never validated in very old or frail people, and methods disagree in old age.\n**D. מדובר במחלת כליה כרונית (CKD) דרגה 2 לפי KDIGO ודרוש המשך מעקב עם איסוף שתן 24 שעות לחלבון.** An estimated filtration rate of 51 falls in stage 3A, from 45 to 59, rather than stage 2. Stage 2 is a mild reduction in filtration rate of 60 to 89.\n\nTrap: Normal aging is tempting because filtration falls, but creatinine should stay constant.\n\nCurrent practice: The 2024 kidney guideline recommends a combined creatinine and cystatin C estimate when the creatinine estimate is less accurate and filtration affects decisions, and a measured clearance when more accuracy is needed (KDIGO CKD guideline, 2024, Recommendation 1.2.2.1 and Practice Point 1.2.2.2).\n\nReference · Hazzard 8e, ch. 82, pp. 1268–1269, Table 82-1.",
     "ref": "Hazzard 8e · p. 1268-1269",
     "images": [],
     "topic": 73,
@@ -236170,7 +236170,7 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". יש התדרדרות טבעית בתפקוד הכלייתי עם הגיל, ולכן עליה קלה בקריאטינין אינה מצביעה על פתולוגיה כלייתית.** A creatinine rise should not be dismissed as aging, because falling muscle mass keeps creatinine stable."
+          "body": ". יש התדרדרות טבעית בתפקוד הכלייתי עם הגיל, ולכן עליה קלה בקריאטינין אינה מצביעה על פתולוגיה כלייתית.** A creatinine rise from 0.8 to 1.1 should not be dismissed as aging, because falling muscle mass keeps creatinine relatively constant."
         }
       ],
       [
@@ -236191,7 +236191,7 @@
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". מדובר במחלת כליה כרונית (CKD) דרגה 2 לפי KDIGO ודרוש המשך מעקב עם איסוף שתן 24 שעות לחלבון.** An estimated filtration rate of 51 falls in stage 3A, from 45 to 59, rather than stage 2."
+          "body": ". מדובר במחלת כליה כרונית (CKD) דרגה 2 לפי KDIGO ודרוש המשך מעקב עם איסוף שתן 24 שעות לחלבון.** An estimated filtration rate of 51 falls in stage 3A, from 45 to 59, rather than stage 2. Stage 2 is a mild reduction in filtration rate of 60 to 89."
         }
       ]
     ],
@@ -240283,7 +240283,7 @@
       2
     ],
     "t": "2025-Jun-Subspec",
-    "explanation": "**Her exhaustion and slow walking are reported and her weight is stable, so completing the Fried phenotype needs an objective measure of weakness: grip strength in the lowest 20% for sex and body mass index.** Low activity is scored from weekly energy expenditure, and falls and cognition are not criteria.\n\n**A. חישוב BMI.** Body mass index only sets the sex-specific cutoff against which grip strength is judged, so calculating it alone scores no criterion.\n**B. ביצוע שאלון תזונתי מפורט.** The weight criterion is unintentional loss of more than about 4.5 kg in the prior year, and her weight has stayed at 50 kg, so a nutrition questionnaire adds no criterion.\n**C. ביצוע מדידת HAND GRIP.** Grip strength in the lowest 20% for sex and body mass index defines the weakness criterion, and it is the measurement still missing among the options offered. Slowness is scored from a timed walk, with the slowest 20% for sex and height counting.\n**D. ביצוע MoCA.** The phenotype lacks a cognitive dimension, a recognized drawback of the model, so a cognitive screening test scores none of its five criteria.\n\nTrap: A cognitive or nutritional screen tempts because of her fatigue and falls, but the phenotype is purely physical, and with her weight stable the missing measurement is grip strength.\n\nReference · Hazzard 8e, pp. 619–620, Table 42-2.",
+    "explanation": "**Grip strength completes the weakness domain of the Fried physical frailty phenotype, where at least three of five criteria define frailty.** Reported exhaustion scores 1 criterion (1 to 2 criteria classify prefrailty), whereas self-reported slow walking still requires a timed walk; low activity uses weekly energy expenditure, and falls and cognition are not criteria.\n\n**A. חישוב BMI.** Body mass index only sets the sex-specific cutoff against which grip strength is judged, so calculating it alone scores no criterion.\n**B. ביצוע שאלון תזונתי מפורט.** The weight criterion is unintentional loss of more than about 4.5 kg in the prior year, and her weight has stayed at 50 kg, so a nutrition questionnaire adds no criterion.\n**C. ביצוע מדידת HAND GRIP.** Grip strength in the lowest 20% for sex and body mass index defines the weakness criterion, and it is the measurement still missing among the options offered. Slowness is scored from a timed walk, with the slowest 20% for sex and height counting.\n**D. ביצוע MoCA.** The phenotype lacks a cognitive dimension, a recognized drawback of the model, so a cognitive screening test scores none of its five criteria.\n\nTrap: A cognitive or nutritional screen tempts because of her fatigue and falls, but the phenotype is purely physical, and with her weight stable the missing measurement is grip strength.\n\nReference · Hazzard 8e, pp. 619–621, Tables 42-2 and 42-3.",
     "ref": "Hazzard 8e · p. 620 · Table 42-2",
     "images": [],
     "topic": 3,
@@ -240328,7 +240328,7 @@
     ],
     "explanationParts": [
       {
-        "text": "**Her exhaustion and slow walking are reported and her weight is stable, so completing the Fried phenotype needs an objective measure of weakness: grip strength in the lowest 20% for sex and body mass index.** Low activity is scored from weekly energy expenditure, and falls and cognition are not criteria.\n"
+        "text": "**Grip strength completes the weakness domain of the Fried physical frailty phenotype, where at least three of five criteria define frailty.** Reported exhaustion scores 1 criterion (1 to 2 criteria classify prefrailty), whereas self-reported slow walking still requires a timed walk; low activity uses weekly energy expenditure, and falls and cognition are not criteria.\n"
       },
       {
         "options": [
@@ -240351,7 +240351,7 @@
         ]
       },
       {
-        "text": "\nTrap: A cognitive or nutritional screen tempts because of her fatigue and falls, but the phenotype is purely physical, and with her weight stable the missing measurement is grip strength.\n\nReference · Hazzard 8e, pp. 619–620, Table 42-2."
+        "text": "\nTrap: A cognitive or nutritional screen tempts because of her fatigue and falls, but the phenotype is purely physical, and with her weight stable the missing measurement is grip strength.\n\nReference · Hazzard 8e, pp. 619–621, Tables 42-2 and 42-3."
       }
     ]
   },
@@ -244393,7 +244393,7 @@
       2
     ],
     "t": "2025-Jun-Subspec",
-    "explanation": "**Rapid eye movement (REM) sleep behavior disorder, the acting out of vivid dreams, points to an alpha-synuclein dementia such as dementia with Lewy bodies rather than Alzheimer disease.** It occurs in 85% of dementia with Lewy bodies and is uncommon in dementias without alpha-synuclein pathology.\n\n**A. ירידה של 3 נקודות במינימנטל בשנה.** A fall of 3 Mini-Mental State Examination points per year is typical for Alzheimer disease, whereas dementia with Lewy bodies commonly loses 4 to 5 points per year.\n**B. המטופל לא מסוגל לכתוב הודעות בטלפון הנייד בשנה האחרונה.** Losing a learned daily task such as texting reflects the functional impairment required for any dementia, so it does not separate Alzheimer disease from other causes.\n**C. הפרעות בשנת ה- REM.** Dream enactment occurs in 85% of dementia with Lewy bodies and 60% of multiple system atrophy but is uncommon in dementias without alpha-synuclein pathology.\n**D. קושי בשליפת מילים.** Word-finding difficulty fits Alzheimer disease too, because the logopenic variant of primary progressive aphasia, with impaired word retrieval, is usually due to Alzheimer pathology.\n\nTrap: Word retrieval difficulty tempts as a non-memory symptom, but the logopenic aphasia that causes it is usually a language presentation of Alzheimer disease.\n\nReference · Hazzard 8e, pp. 983, 984, 987.",
+    "explanation": "**Rapid eye movement (REM) sleep behavior disorder, the acting out of vivid dreams, points to an alpha-synuclein dementia such as dementia with Lewy bodies rather than Alzheimer disease.**\n\n**A. ירידה של 3 נקודות במינימנטל בשנה.** A fall of 3 Mini-Mental State Examination points per year is typical for Alzheimer disease, whereas dementia with Lewy bodies commonly loses 4 to 5 points per year.\n**B. המטופל לא מסוגל לכתוב הודעות בטלפון הנייד בשנה האחרונה.** Losing a learned daily task such as texting reflects the functional impairment required for any dementia, so it does not separate Alzheimer disease from other causes.\n**C. הפרעות בשנת ה- REM.** Dream enactment occurs in 85% of dementia with Lewy bodies and 60% of multiple system atrophy but is uncommon in dementias without alpha-synuclein pathology.\n**D. קושי בשליפת מילים.** Word-finding difficulty fits Alzheimer disease too, because the logopenic variant of primary progressive aphasia, with impaired word retrieval, is usually due to Alzheimer pathology.\n\nTrap: Word retrieval difficulty tempts as a non-memory symptom, but the logopenic aphasia that causes it is usually a language presentation of Alzheimer disease.\n\nReference · Hazzard 8e, pp. 983, 984, 987.",
     "ref": "Hazzard 8e · p. 981,984",
     "images": [],
     "topic": 6,
@@ -244438,7 +244438,7 @@
     ],
     "explanationParts": [
       {
-        "text": "**Rapid eye movement (REM) sleep behavior disorder, the acting out of vivid dreams, points to an alpha-synuclein dementia such as dementia with Lewy bodies rather than Alzheimer disease.** It occurs in 85% of dementia with Lewy bodies and is uncommon in dementias without alpha-synuclein pathology.\n"
+        "text": "**Rapid eye movement (REM) sleep behavior disorder, the acting out of vivid dreams, points to an alpha-synuclein dementia such as dementia with Lewy bodies rather than Alzheimer disease.**\n"
       },
       {
         "options": [
@@ -258889,7 +258889,7 @@
       3
     ],
     "t": "Hazzard",
-    "explanation": "**Vertebroplasty injects cement through a cannula, whereas kyphoplasty injects it into a balloon-created cavity.** Complications include cement leakage into the spinal canal or into veins with risk of pulmonary embolism.\n\n**A. Vertebroplasty first creates a cavity with a balloon.** The balloon cavity belongs to kyphoplasty, whereas vertebroplasty injects cement directly through a cannula.\n**B. Plain films best show whether the fracture is acute.** Magnetic resonance imaging gives more information on whether the fracture is acute, subacute or chronic.\n**C. About three quarters of such fractures follow falls.** Only a quarter of these fractures result from falls, whereas most follow routine bending or lifting, as hers did.\n**D. Cement leaking into veins risks pulmonary embolism.** Cement leaking into surrounding vessels risks pulmonary embolism, a complication to discuss before either procedure.\n\nTrap: A balloon in vertebroplasty is tempting because both procedures use cement, but the balloon cavity belongs to kyphoplasty.\n\nReference · Hazzard 8e, ch. 68, p. 1066.",
+    "explanation": "**Cement leakage during vertebroplasty or kyphoplasty into surrounding vascular structures risks pulmonary embolism, alongside leakage into the spinal canal.**\n\n**A. Vertebroplasty first creates a cavity with a balloon.** The balloon cavity belongs to kyphoplasty, whereas vertebroplasty injects cement directly through a cannula.\n**B. Plain films best show whether the fracture is acute.** Magnetic resonance imaging gives more information on whether the fracture is acute, subacute or chronic.\n**C. About three quarters of such fractures follow falls.** Only a quarter of these fractures result from falls, whereas most follow routine bending or lifting, as hers did.\n**D. Cement leaking into veins risks pulmonary embolism.** Cement leaking into surrounding vessels risks pulmonary embolism, a complication to discuss before either procedure.\n\nTrap: A balloon in vertebroplasty is tempting because both procedures use cement, but the balloon cavity belongs to kyphoplasty.\n\nReference · Hazzard 8e, ch. 68, p. 1066.",
     "ref": "Hazzard 8e, ch. 68, p. 1066",
     "images": [],
     "topic": 14,
@@ -258939,7 +258939,7 @@
     ],
     "explanationParts": [
       {
-        "text": "**Vertebroplasty injects cement through a cannula, whereas kyphoplasty injects it into a balloon-created cavity.** Complications include cement leakage into the spinal canal or into veins with risk of pulmonary embolism.\n"
+        "text": "**Cement leakage during vertebroplasty or kyphoplasty into surrounding vascular structures risks pulmonary embolism, alongside leakage into the spinal canal.**\n"
       },
       {
         "options": [
@@ -267877,7 +267877,7 @@
       2
     ],
     "t": "Hazzard",
-    "explanation": "**School-aged children introduce and transmit influenza into households and the community, so immunizing them may interrupt spread to older adults; the support is observational, and randomized trial evidence is limited.** Immunizing 86% of children in one community cut adult influenza by a third.\n\n**A. Children acquire and shed influenza less often than adults.** Children were about twice as likely as adults to acquire and shed influenza, which is why vaccinating them can protect others.\n**B. Randomized trials show children's vaccination protects older adults.** The support is observational, and randomized clinical trial evidence of immunizing children to protect older adults is limited.\n**C. Children bring influenza into households and the community.** School-aged children introduce and transmit influenza into households and the community, so immunizing them may interrupt spread to high-risk older adults.\n**D. Ending school vaccination in Japan left adult deaths unchanged.** In Japan, excess deaths rose rapidly after mass immunization of school children formally ended in 1994, which supports a herd effect.\n\nTrap: Randomized trials tempt as the expected basis for such a policy, but the support is observational, and trial evidence for protecting older adults is limited.\n\nReference · Hazzard 8e, p. 1736.",
+    "explanation": "**Vaccinating school-aged children is proposed to interrupt community influenza spread to vulnerable older adults.** Immunizing 86% of children in one community cut adult influenza by a third.\n\n**A. Children acquire and shed influenza less often than adults.** Children were about twice as likely as adults to acquire and shed influenza, which is why vaccinating them can protect others.\n**B. Randomized trials show children's vaccination protects older adults.** The support is observational, and randomized clinical trial evidence of immunizing children to protect older adults is limited.\n**C. Children bring influenza into households and the community.** School-aged children introduce and transmit influenza into households and the community, so immunizing them may interrupt spread to high-risk older adults.\n**D. Ending school vaccination in Japan left adult deaths unchanged.** In Japan, excess deaths rose rapidly after mass immunization of school children formally ended in 1994, which supports a herd effect.\n\nTrap: Randomized trials tempt as the expected basis for such a policy, but the support is observational, and trial evidence for protecting older adults is limited.\n\nReference · Hazzard 8e, p. 1736.",
     "ref": "Hazzard 8e, p. 1736",
     "images": [],
     "topic": 27,
@@ -267927,7 +267927,7 @@
     ],
     "explanationParts": [
       {
-        "text": "**School-aged children introduce and transmit influenza into households and the community, so immunizing them may interrupt spread to older adults; the support is observational, and randomized trial evidence is limited.** Immunizing 86% of children in one community cut adult influenza by a third.\n"
+        "text": "**Vaccinating school-aged children is proposed to interrupt community influenza spread to vulnerable older adults.** Immunizing 86% of children in one community cut adult influenza by a third.\n"
       },
       {
         "options": [
@@ -282271,7 +282271,7 @@
     "suppliedArticle": false,
     "explanationIncomplete": false,
     "images": [],
-    "explanation": "**When a patient with severe obstructive sleep apnea stops continuous positive airway pressure (CPAP) after only one week, the first step is expert adjustment of the device, with education and support.** Adherence to CPAP averages only 50 to 80 percent and improves when a skilled team treats the side effects and gives support. Oral appliances, airway surgery and stimulation of the hypoglossal nerve are options for patients who still cannot use it.\n\n**A. התייעצות מומחה להתאמת ה- CPAP.** CPAP has the strongest evidence, so it is worth rescuing. Heated humidification helps nasal congestion, a different mask helps claustrophobia, and a lower or bilevel pressure helps difficulty exhaling.\n**B. טיפול תרופתי ב- ZOPICLONE (NOCTURNO).** Zopiclone does not open the airway, and sedative-hypnotics should be avoided in most patients with moderate to severe sleep apnea. In older adults these drugs are also linked to falls, cognitive slowing and fractures.\n**C. טיפול תרופתי ב- CLONAZEPAM (CLONEX).** Clonazepam treats rapid eye movement sleep behavior disorder, not airway obstruction. As a benzodiazepine it is a sedative to avoid in severe sleep apnea, and it increases falls and confusion at night.\n**D. יעוץ אף אוזן גרון בשאלה של ניתוח.** Upper airway surgery works less well than CPAP, and the usual palate operation has limited effect in severe disease. Referral applies when CPAP still cannot be tolerated after expert adjustment; an oral appliance is another option at that stage.\n\nTrap: A sleeping pill such as zopiclone looks like a way to help him sleep with the mask, but sedative-hypnotics leave the obstruction untreated and should be avoided in severe sleep apnea.\n\nKey note: The key accepts א, ד. The original key already credited multiple answers. After a week of CPAP intolerance, review mask fit, pressure and comfort with a sleep specialist. Persistent intolerance can prompt a surgical consultation.\n\nReference · Harrison 22e, Ch. 308, pp. 2281–2282; Harrison 22e, Ch. 33, p. 218; Hazzard 8e, Ch. 44, pp. 649, 659.",
+    "explanation": "**When a patient with severe obstructive sleep apnea stops continuous positive airway pressure (CPAP) after only one week, the first step is expert adjustment of the device, with education and support.** Adherence to CPAP averages only 50 to 80 percent and improves when a skilled team treats the side effects and gives support. Oral appliances, airway surgery and stimulation of the hypoglossal nerve are options for patients who still cannot use it.\n\n**A. התייעצות מומחה להתאמת ה- CPAP.** CPAP has the strongest evidence, so it is worth rescuing. Heated humidification helps nasal congestion, a different mask helps claustrophobia, and a lower or bilevel pressure helps difficulty exhaling.\n**B. טיפול תרופתי ב- ZOPICLONE (NOCTURNO).** Zopiclone does not open the airway, and sedative-hypnotics should be avoided in most patients with moderate to severe sleep apnea. In older adults these drugs are also linked to falls, cognitive slowing and fractures.\n**C. טיפול תרופתי ב- CLONAZEPAM (CLONEX).** Clonazepam treats rapid eye movement sleep behavior disorder, not airway obstruction. As a benzodiazepine it is a sedative to avoid in severe sleep apnea, and it increases falls and confusion at night.\n**D. יעוץ אף אוזן גרון בשאלה של ניתוח.** Upper airway surgery is reserved for patients who cannot tolerate CPAP, and hypoglossal nerve neurostimulation is another surgical option when CPAP fails. Oral appliances are also used for patients who do not tolerate CPAP.\n\nTrap: A sleeping pill such as zopiclone looks like a way to help him sleep with the mask, but sedative-hypnotics leave the obstruction untreated and should be avoided in severe sleep apnea.\n\nKey note: The key accepts א, ד. The original key already credited multiple answers. After a week of CPAP intolerance, review mask fit, pressure and comfort with a sleep specialist. Upper airway surgery is less efficacious than CPAP. Standalone palate surgery often has limited efficacy in severe disease, so persistent intolerance may prompt multilevel surgical evaluation.\n\nReference · Harrison 22e, Ch. 308, pp. 2281–2282; Harrison 22e, Ch. 33, p. 218; Hazzard 8e, Ch. 44, pp. 649, 659.",
     "optionRationales": [
       [
         {
@@ -282298,7 +282298,7 @@
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". יעוץ אף אוזן גרון בשאלה של ניתוח.** Upper airway surgery works less well than CPAP, and the usual palate operation has limited effect in severe disease. Referral applies when CPAP still cannot be tolerated after expert adjustment; an oral appliance is another option at that stage."
+          "body": ". יעוץ אף אוזן גרון בשאלה של ניתוח.** Upper airway surgery is reserved for patients who cannot tolerate CPAP, and hypoglossal nerve neurostimulation is another surgical option when CPAP fails. Oral appliances are also used for patients who do not tolerate CPAP."
         }
       ]
     ],
@@ -282327,7 +282327,7 @@
         ]
       },
       {
-        "text": "\nTrap: A sleeping pill such as zopiclone looks like a way to help him sleep with the mask, but sedative-hypnotics leave the obstruction untreated and should be avoided in severe sleep apnea.\n\nKey note: The key accepts א, ד. The original key already credited multiple answers. After a week of CPAP intolerance, review mask fit, pressure and comfort with a sleep specialist. Persistent intolerance can prompt a surgical consultation.\n\nReference · Harrison 22e, Ch. 308, pp. 2281–2282; Harrison 22e, Ch. 33, p. 218; Hazzard 8e, Ch. 44, pp. 649, 659."
+        "text": "\nTrap: A sleeping pill such as zopiclone looks like a way to help him sleep with the mask, but sedative-hypnotics leave the obstruction untreated and should be avoided in severe sleep apnea.\n\nKey note: The key accepts א, ד. The original key already credited multiple answers. After a week of CPAP intolerance, review mask fit, pressure and comfort with a sleep specialist. Upper airway surgery is less efficacious than CPAP. Standalone palate surgery often has limited efficacy in severe disease, so persistent intolerance may prompt multilevel surgical evaluation.\n\nReference · Harrison 22e, Ch. 308, pp. 2281–2282; Harrison 22e, Ch. 33, p. 218; Hazzard 8e, Ch. 44, pp. 649, 659."
       }
     ]
   },
@@ -357407,7 +357407,7 @@
     "source": "harrison-rq",
     "sourceLine": "Harrison 22e review question · Harrison ch. 58, Acidosis and Alkalosis",
     "ref": "Harrison 22e review question · Harrison ch. 58, Acidosis and Alkalosis",
-    "explanation": "**Sjögren syndrome, hypokalemia and urine pH above 5.5 during normal-gap metabolic acidosis suggest distal renal tubular acidosis. The low urine sodium makes the urine anion gap less reliable.** The plasma anion gap is 12 mEq/L and the urine anion gap is positive at 13 mEq/L. Assess volume status and measure urine ammonium directly when available.\n\n**A. Chronic diarrheal bicarbonate loss.** Diarrhea can produce hypokalemic acidosis, usually with increased urinary ammonium excretion. Volume depletion can obscure that response when the urine sodium is very low.\n**B. Distal renal tubular acidosis.** Impaired distal acid secretion explains the relatively high urine pH despite low plasma bicarbonate. Sjögren syndrome can cause this acquired type 1 defect.\n**C. Proximal renal tubular acidosis.** In an isolated proximal defect the distal nephron can acidify urine once plasma bicarbonate has fallen below the reduced reabsorptive threshold.\n**D. Mixed renal tubular acidosis.** A combined defect would require evidence of proximal bicarbonate wasting as well. The available data favor isolated distal dysfunction.\n**E. Hyperkalemic renal tubular acidosis.** Type 4 disease usually causes potassium retention. A plasma potassium of 3.0 mEq/L points away from that mechanism.\n\nTrap: Chronic diarrheal bicarbonate loss also produces hypokalemia. A positive urine gap favors impaired acid excretion only if low sodium delivery and other confounders have been addressed.\n\nReference · Harrison 22e, Ch. 58, p. 372, Table 58-5; Ch. 328, p. 2438 · Yaxley and Pirrone, Review of the Diagnostic Evaluation of Renal Tubular Acidosis, 2016.",
+    "explanation": "**Sjögren syndrome, hypokalemia and urine pH above 5.5 during normal-gap metabolic acidosis suggest distal renal tubular acidosis. The low urine sodium makes the urine anion gap less reliable.** The plasma anion gap is 12 mEq/L and the urine anion gap is positive at 13 mEq/L. Assess volume status and measure urine ammonium directly when available.\n\n**A. Chronic diarrheal bicarbonate loss.** Diarrhea can produce hypokalemic acidosis, usually with increased urinary ammonium excretion. Volume depletion can obscure that response when the urine sodium is very low.\n**B. Distal renal tubular acidosis.** Urine sodium plus potassium (15 plus 10 equals 25 mEq/L) exceeds urine chloride (12 mEq/L), giving a positive urine gap alongside urine pH 6.0 (above 5.5) and a normal plasma gap (112 plus 15 equals 127 subtracted from 139). Impaired distal acid secretion in Sjögren syndrome causes this acquired type 1 defect.\n**C. Proximal renal tubular acidosis.** In an isolated proximal defect the distal nephron can acidify urine once plasma bicarbonate has fallen below the reduced reabsorptive threshold.\n**D. Mixed renal tubular acidosis.** A combined defect would require evidence of proximal bicarbonate wasting as well. The available data favor isolated distal dysfunction.\n**E. Hyperkalemic renal tubular acidosis.** Type 4 disease usually causes potassium retention. A plasma potassium of 3.0 mEq/L points away from that mechanism.\n\nTrap: Chronic diarrheal bicarbonate loss also produces hypokalemia. A positive urine gap favors impaired acid excretion only if low sodium delivery and other confounders have been addressed.\n\nReference · Harrison 22e, Ch. 58, p. 372, Table 58-5; Ch. 328, p. 2438 · Yaxley and Pirrone, Review of the Diagnostic Evaluation of Renal Tubular Acidosis, 2016.",
     "images": [],
     "topic": 60,
     "law": false,
@@ -357432,7 +357432,7 @@
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Distal renal tubular acidosis.** Impaired distal acid secretion explains the relatively high urine pH despite low plasma bicarbonate. Sjögren syndrome can cause this acquired type 1 defect."
+          "body": ". Distal renal tubular acidosis.** Urine sodium plus potassium (15 plus 10 equals 25 mEq/L) exceeds urine chloride (12 mEq/L), giving a positive urine gap alongside urine pH 6.0 (above 5.5) and a normal plasma gap (112 plus 15 equals 127 subtracted from 139). Impaired distal acid secretion in Sjögren syndrome causes this acquired type 1 defect."
         }
       ],
       [
@@ -437026,7 +437026,7 @@
     "source": "harrison-rq",
     "sourceLine": "Harrison 22e review question · Harrison ch. 455, Multiple Sclerosis",
     "ref": "Harrison 22e review question · Harrison ch. 455, Multiple Sclerosis",
-    "explanation": "**Cigarette smoking is an established environmental risk factor for multiple sclerosis. Her age and sex are also typical of the population in whom it presents.**\n\n**A. Onset at age 31 is unusually late for this disease.** Presentation in young adulthood is common. Her age is within the typical range for initial symptoms.\n**B. Female sex is associated with a lower incidence.** The sex distribution goes in the other direction. Women develop multiple sclerosis more often than men.\n**C. Infectious mononucleosis lowers subsequent risk.** Symptomatic Epstein–Barr virus infection is associated with increased susceptibility rather than protection.\n**D. Tobacco smoking is linked to increased risk.** Cigarette smoking is a recognized environmental risk factor. The association does not prove what caused disease in an individual patient.\n**E. Insulin pump use increases the risk of demyelination.** Some cohorts have found an association with type 1 diabetes. That observation does not implicate the insulin delivery device.\n\nTrap: Insulin pump use should not be blamed for demyelination. An association between two autoimmune conditions does not implicate their treatment.\n\nReference · Harrison 22e, Ch. 455, pp. 3577, 3581. Nielsen et al., Archives of Neurology 2006, Type 1 diabetes and multiple sclerosis, Danish population cohort.",
+    "explanation": "**Cigarette smoking is an established environmental risk factor for multiple sclerosis. Her age and sex are also typical of the population in whom it presents.**\n\n**A. Onset at age 31 is unusually late for this disease.** Presentation in young adulthood is common, with onset typically between 20 and 40 years, so age 31 falls within that range.\n**B. Female sex is associated with a lower incidence.** The sex distribution goes in the other direction. Women are affected approximately three times more often than men.\n**C. Infectious mononucleosis lowers subsequent risk.** Symptomatic Epstein–Barr virus infection is associated with increased susceptibility rather than protection.\n**D. Tobacco smoking is linked to increased risk.** Cigarette smoking is a recognized environmental risk factor. The association does not prove what caused disease in an individual patient.\n**E. Insulin pump use increases the risk of demyelination.** Some cohorts have found an association with type 1 diabetes. That observation does not implicate the insulin delivery device.\n\nTrap: Insulin pump use should not be blamed for demyelination. An association between two autoimmune conditions does not implicate their treatment.\n\nReference · Harrison 22e, Ch. 455, pp. 3577, 3581. Nielsen et al., Archives of Neurology 2006, Type 1 diabetes and multiple sclerosis, Danish population cohort.",
     "images": [],
     "topic": 64,
     "law": false,
@@ -437043,14 +437043,14 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Onset at age 31 is unusually late for this disease.** Presentation in young adulthood is common. Her age is within the typical range for initial symptoms."
+          "body": ". Onset at age 31 is unusually late for this disease.** Presentation in young adulthood is common, with onset typically between 20 and 40 years, so age 31 falls within that range."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Female sex is associated with a lower incidence.** The sex distribution goes in the other direction. Women develop multiple sclerosis more often than men."
+          "body": ". Female sex is associated with a lower incidence.** The sex distribution goes in the other direction. Women are affected approximately three times more often than men."
         }
       ],
       [
@@ -465066,7 +465066,7 @@
     "source": "harrison-rq",
     "sourceLine": "Harrison 22e review question · Harrison ch. 313, Mechanical Ventilatory Support",
     "ref": "Harrison 22e review question · Harrison ch. 313, Mechanical Ventilatory Support",
-    "explanation": "**A patient who passes a spontaneous breathing trial should be extubated, and one at high risk of failing should go straight onto noninvasive respiratory support.** He has four risk factors: age above 65, chronic obstructive pulmonary disease, heart failure and an admission severity score above 12.\n\n**A. Continue mechanical ventilation for 24 more hours.** He meets every readiness criterion and has passed the breathing trial, which carries a better than 70% chance of successful extubation. Waiting only prolongs ventilation and its complications.\n**B. Extubate without additional support.** Extubation is right, but high-risk patients moved straight to noninvasive support have significantly lower reintubation rates. Leaving it out ignores his risk factors.\n**C. Extubate and initiate noninvasive ventilation.** Starting support immediately after the tube comes out lowers the need to resume mechanical ventilation in patients like him. High-flow oxygen has similar efficacy, but it is not among the choices.\n**D. Increase PEEP prior to extubation.** Readiness calls for a positive end-expiratory pressure below 8 cmH₂O, and he is stable on 5. Raising it moves him away from extubation.\n**E. Perform tracheostomy.** He is awake with a strong cough and few secretions, and he has passed his trial. He can be extubated, so he does not need a surgical airway.\n\nTrap: Extubation without additional support tempts because he passed the breathing trial, but age, lung disease, heart failure and severity score all predict failure even after a successful trial.\n\nReference · Harrison 22e, Ch. 313, pp. 2308–2309.",
+    "explanation": "**A patient who passes a spontaneous breathing trial should be extubated, and one at high risk of failing should go straight onto noninvasive respiratory support.** He has risk factors for failing extubation: age 72 (above 65), chronic obstructive pulmonary disease, heart failure and an admission Acute Physiology and Chronic Health Evaluation II (APACHE II) score of 18 (above 12).\n\n**A. Continue mechanical ventilation for 24 more hours.** He meets every readiness criterion and has passed the breathing trial, which carries a better than 70% chance of successful extubation. Waiting only prolongs ventilation and its complications.\n**B. Extubate without additional support.** Extubation is right, but high-risk patients moved straight to noninvasive support have significantly lower reintubation rates. Leaving it out ignores his risk factors.\n**C. Extubate and initiate noninvasive ventilation.** Starting support immediately after the tube comes out lowers the need to resume mechanical ventilation in patients like him. High-flow oxygen has similar efficacy, but it is not among the choices.\n**D. Increase PEEP prior to extubation.** Readiness calls for a positive end-expiratory pressure below 8 cmH₂O, and he is stable on 5. Raising it moves him away from extubation.\n**E. Perform tracheostomy.** He is awake with a strong cough and few secretions, and he has passed his trial. He can be extubated, so he does not need a surgical airway.\n\nTrap: Extubation without additional support tempts because he passed the breathing trial, but age, lung disease, heart failure and severity score all predict failure even after a successful trial.\n\nReference · Harrison 22e, Ch. 313, pp. 2308–2309.",
     "images": [
       "data/mcq/images/3a10a1881b27c55801e7.jpg"
     ],
@@ -465120,7 +465120,7 @@
     ],
     "explanationParts": [
       {
-        "text": "**A patient who passes a spontaneous breathing trial should be extubated, and one at high risk of failing should go straight onto noninvasive respiratory support.** He has four risk factors: age above 65, chronic obstructive pulmonary disease, heart failure and an admission severity score above 12.\n"
+        "text": "**A patient who passes a spontaneous breathing trial should be extubated, and one at high risk of failing should go straight onto noninvasive respiratory support.** He has risk factors for failing extubation: age 72 (above 65), chronic obstructive pulmonary disease, heart failure and an admission Acute Physiology and Chronic Health Evaluation II (APACHE II) score of 18 (above 12).\n"
       },
       {
         "options": [
@@ -467655,7 +467655,7 @@
     "source": "harrison-rq",
     "sourceLine": "Harrison 22e review question · Harrison ch. 303, Chronic Obstructive Pulmonary Disease",
     "ref": "Harrison 22e review question · Harrison ch. 303, Chronic Obstructive Pulmonary Disease",
-    "explanation": "**Severe airflow obstruction at age 39 with panacinar emphysema worse in the lower lobes suggests α₁-antitrypsin deficiency, and the first test is the serum level.** Testing is advised for everyone with chronic obstructive pulmonary disease, and his age and scan pattern make it the priority here.\n\n**A. Careful environmental history to better understand possible exposure risk to airway irritants and toxins.** Dust, fumes and biomass smoke do matter and belong in the history. They do not account for this early, lower-lobe panacinar pattern, whereas cigarette smoke typically gives centrilobular disease in the upper lobes.\n**B. Genetic testing for cystic fibrosis.** Cystic fibrosis damages the lung through thick secretions and chronic infection, which lead to bronchiectasis. His scan shows emphysema, with no bronchiectasis reported.\n**C. Sputum culture to rule out atypical mycobacterial infection.** Atypical mycobacteria typically give bronchiectasis, small-airway nodules in a tree-in-bud pattern, or cavities. None of these is on his scan.\n**D. Testing for α₁-antitrypsin levels.** Panacinar, also called panlobular, emphysema with a lower-lobe preference is commonly seen in this deficiency. A low serum level is followed by typing of the protein to confirm it.\n**E. Ventilation-perfusion scanning to look for chronic thromboembolic disease.** This scan screens for chronic thromboembolic pulmonary hypertension in patients with unexplained pulmonary hypertension. His obstruction and emphysema already explain the dyspnea.\n\nTrap: A careful environmental history of irritants and toxins tempts because he smokes and exposures cause most of this disease, but the age and lower-lobe pattern point to an inherited cause with a simple blood test.\n\nReference · Harrison 22e, Chs. 185, 294, 302 and 303, pp. 1417, 2190, 2245, 2250, 2253, 2255.",
+    "explanation": "**Severe airflow obstruction at age 39 with panacinar emphysema worse in the lower lobes suggests α₁-antitrypsin deficiency, and the first test is the serum level.** Testing is advised for everyone with chronic obstructive pulmonary disease, and his age and scan pattern make it the priority here. A ratio below 0.7 with a predicted 1-second volume of 30% to below 50% defines severe obstruction, matching his 50% ratio and 45% volume.\n\n**A. Careful environmental history to better understand possible exposure risk to airway irritants and toxins.** Dust, fumes and biomass smoke do matter and belong in the history. They do not account for this early, lower-lobe panacinar pattern, whereas cigarette smoke typically gives centrilobular disease in the upper lobes.\n**B. Genetic testing for cystic fibrosis.** Cystic fibrosis damages the lung through thick secretions and chronic infection, which lead to bronchiectasis. His scan shows emphysema, with no bronchiectasis reported.\n**C. Sputum culture to rule out atypical mycobacterial infection.** Atypical mycobacteria typically give bronchiectasis, small-airway nodules in a tree-in-bud pattern, or cavities. None of these is on his scan.\n**D. Testing for α₁-antitrypsin levels.** Panacinar, also called panlobular, emphysema with a lower-lobe preference is commonly seen in this deficiency. A low serum level is followed by typing of the protein to confirm it.\n**E. Ventilation-perfusion scanning to look for chronic thromboembolic disease.** This scan screens for chronic thromboembolic pulmonary hypertension in patients with unexplained pulmonary hypertension. His obstruction and emphysema already explain the dyspnea.\n\nTrap: A careful environmental history of irritants and toxins tempts because he smokes and exposures cause most of this disease, but the age and lower-lobe pattern point to an inherited cause with a simple blood test.\n\nReference · Harrison 22e, Chs. 185, 294, 302 and 303, pp. 1417, 2190, 2245, 2250, 2253, 2255.",
     "images": [],
     "topic": 21,
     "law": false,
@@ -467707,7 +467707,7 @@
     ],
     "explanationParts": [
       {
-        "text": "**Severe airflow obstruction at age 39 with panacinar emphysema worse in the lower lobes suggests α₁-antitrypsin deficiency, and the first test is the serum level.** Testing is advised for everyone with chronic obstructive pulmonary disease, and his age and scan pattern make it the priority here.\n"
+        "text": "**Severe airflow obstruction at age 39 with panacinar emphysema worse in the lower lobes suggests α₁-antitrypsin deficiency, and the first test is the serum level.** Testing is advised for everyone with chronic obstructive pulmonary disease, and his age and scan pattern make it the priority here. A ratio below 0.7 with a predicted 1-second volume of 30% to below 50% defines severe obstruction, matching his 50% ratio and 45% volume.\n"
       },
       {
         "options": [
