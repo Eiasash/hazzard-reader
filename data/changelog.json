@@ -2,6 +2,13 @@
   "schema": 1,
   "releases": [
     {
+      "version": "v787",
+      "date": "2026-12-15",
+      "changes": [
+        "Source-checked corrections to nine Study pages and their self-check flashcards"
+      ]
+    },
+    {
       "version": "v786",
       "date": "2026-12-15",
       "changes": [
