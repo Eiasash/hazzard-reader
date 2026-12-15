@@ -16266,12 +16266,6 @@
       "sha256": "637f08a050b8299e4d64f9306f9f7653dc5e8bd13f6780617935a9716b06695d",
       "source": "Harrison 22e"
     },
-    "flashcard/ch99-study-recall-7@a6987ee894fd1c0f9294b0329aaf3d2de96a28165dc0d2f1190cfc8f64f3651c": {
-      "firstSix": "Overall onset of diabetes was delayed",
-      "locator": "p. 1566",
-      "sha256": "7b4db1bd0f330e4724d283cc093fb4dfff3e6b4538dc3f5dcd13cb2e34f54120",
-      "source": "Hazzard 8e"
-    },
     "flashcard/ch99-study-recall-7@bc5159fda1073afb5ebc7fa845c9adee49ba39a086a13dbbd34bade10ad30780": {
       "firstSix": "3 years of active treatment in",
       "locator": "p. 1566",
@@ -16506,12 +16500,6 @@
       "sha256": "bfa2b46070c9bcf8776fe8d4a5b4780909d95da62cf21cca0bd924aa911a2a24",
       "source": "guidelines/PubMed-37326322-Lincoff-2023-TRAVERSE-testosterone-cardiovascular-safety-abstract.txt"
     },
-    "flashcard/ch49-study-recall-15@d801ef400842ef1862b50115d6b2aae0d60e6fa84c4b037f8b012557e6e65d89": {
-      "firstSix": "Improvements gait speed over 0.1 m/s",
-      "locator": "p. 738",
-      "sha256": "a6964049bc636e536f392cdc8ebe1cf8ed07513d84627494c0d5a48dfa76affe",
-      "source": "Hazzard 8e"
-    },
     "flashcard/ch49-study-recall-3@148cbfb7aeac7329c4186a8710fbf782145ee5784021992c08967b822f1c14f7": {
       "firstSix": "Aging modifies the balance between muscle",
       "locator": "p. 734",
@@ -16547,12 +16535,6 @@
       "locator": "section: RESULTS",
       "sha256": "f203c18b6b956837e9f39280bf10026ca7db0f9f696d8448d8a704fb31d0504a",
       "source": "guidelines/PubMed-17878149-Lyles-2007-NEJM-HORIZON-RFT-zoledronic-acid-after-hip-fracture-abstract.txt"
-    },
-    "flashcard/ch53-study-recall-11@193221a9e01e51d768c8d411008edf2b6b405a68481649a8ffab1a1c89cb78b2": {
-      "firstSix": "If antiresorptive therapy is being considered",
-      "locator": "p. 798",
-      "sha256": "8570eace19c64a70bab256aeb1d4eb01aea24b9a85ad89374469b2e645d2000a",
-      "source": "Hazzard 8e"
     },
     "flashcard/ch53-study-recall-11@2558987033c46b582781fa76bdc4d59be8924ea7d023a1e0c965b0346cc4880f": {
       "firstSix": "The infusions were first administered within",
@@ -16895,12 +16877,6 @@
       "locator": "p. 734",
       "sha256": "d374268c4e1957781b5320ad8700d92c511e8fb6a3e52ccb3212c10092c4d0db",
       "source": "Hazzard 8e"
-    },
-    "study/53s/sentence/2b103e93b897a7943b0f@2b103e93b897a7943b0fbb00e57badde416746448deff5a6b530cc3288ebe1cf": {
-      "firstSix": "7.0AnestheticManagement of thePatient ReceivingApixaban 7.1 We",
-      "locator": "PDF p. 17",
-      "sha256": "6efa4f0cac2dbad639a9d323f1f393dcbc9a0197de21b45c61da802d521bd7a4",
-      "source": "guidelines/ASRA-2018-4th-ed-Horlocker-regional-anesthesia-antithrombotic-therapy-RAPM.pdf"
     },
     "study/53s/sentence/cdac80e0177bf3a2cd53@cdac80e0177bf3a2cd53b39e30bfee30dcc0e73e430a63a105fda98a9a79f863": {
       "firstSix": "orthopedic ward without geriatrics consultation did",
@@ -17250,12 +17226,6 @@
       "firstSix": "TABLE 77-8 STROKE PREVENTION IN PATIENTS",
       "sha256": "4442eebcc0098a43f5a3a786819a938ad4808180f70e5b136be826771f4d6626"
     },
-    "flashcard/ch77-study-recall-11@e6cbf18643b8bb36d80c5ff592ec7d12c6dc29bedc2d4004fb0d6934ddcc6887": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1202",
-      "firstSix": "Older patients A CHA2DS2-VASC SCORE AND",
-      "sha256": "031f6f75e2fe01a57e470f9ae15ca2f1d918933f11172c8470537948a4557aa6"
-    },
     "flashcard/ch78-study-recall-13@22f6f4c0765e1f0b65f0041924027ea05682f17a913a8c5210a03d81a4c10a48": {
       "source": "Harrison 22e",
       "locator": "p. 2169",
@@ -17423,12 +17393,6 @@
       "locator": "section: Abstract",
       "firstSix": "Progression of the neuropathologic burden leads",
       "sha256": "86eb6e538ea4a0ffd2d73ed0574c5612fb16385f392d8ffd9cd5dd4e6f6b2fa9"
-    },
-    "study/77s/sentence/3d0fd2045fa31a726895@3d0fd2045fa31a726895bb7745c1f68682a00cf2c501ddc13791f91e177c7b02": {
-      "source": "guidelines/PMC11957271-ESC-2025-conduction-system-pacing-consensus-Glikson-Europace-fulltext.xml",
-      "locator": "section: Conduction system pacing for atrioventricular block with left ventricular ejection fraction > 40%",
-      "firstSix": "As BiVP requires a more complex",
-      "sha256": "cfda2a406c360447742acee4adc66f66d97fe36b90fb52e02e95fe6de81e8716"
     },
     "study/77s/sentence/439212b13cb4957980c8@439212b13cb4957980c84104298dd5b8799a411a837e64057a12d608aabac263": {
       "source": "guidelines/PMC11095842-Joglar-2023-ACC-AHA-ACCP-HRS-AF-guideline-Circulation-fulltext.xml",
@@ -18366,12 +18330,6 @@
       "firstSix": "In cortical bone the resorption period",
       "sha256": "279bf3ea0eaf2a690b18e1f30c75877a0819784d8c069737de982db3b2de3ed5"
     },
-    "flashcard/ch51-study-recall-5@71f18d1f39c321b3ab7869d00eb158530cb9f28448d34e2560af8ddb56c63520": {
-      "source": "Hazzard 8e",
-      "locator": "p. 768",
-      "firstSix": "The overall risk of repeat fracture",
-      "sha256": "6afa5e5d0bb515a58200c1d8b72f9a292b9645cab37aa61499541e12adbbd9e0"
-    },
     "flashcard/ch51-study-recall-5@d93c2a98cfe06fd16ce1df97b70f32b79d7c013fa6fa9ea346cf81c2035d13dd": {
       "source": "Hazzard 8e",
       "locator": "p. 768",
@@ -18432,12 +18390,6 @@
       "firstSix": "be amenable to treatment with cholinesterase",
       "sha256": "9669c195516b6514d23aa7140e3b329fff511ec5518e9d17636693df6bfd2494"
     },
-    "flashcard/ch87-study-recall-13@71a8e463c68ba07d25b927d27b5723525c672f274b62ea6fdc4870e6c2cbf810": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1373",
-      "firstSix": "Ducolax 10 mg suppositories or 5",
-      "sha256": "3745cdf98caa4e34948e88f85fcbd7287782b1272e4e34c97bd05b18b6b8fa09"
-    },
     "flashcard/ch87-study-recall-13@f6a61556ed741671fd6cf2d56f27c2c145bcf19b0b99febdff14bd451ea84454": {
       "source": "Hazzard 8e",
       "locator": "p. 1374",
@@ -18479,12 +18431,6 @@
       "locator": "p. 1361",
       "firstSix": "A therapeutic intervention consisting of enemas",
       "sha256": "dc224e7a97dd3c0335833d8501105ae03b639403922a2aacda096f6d9d3582a9"
-    },
-    "flashcard/ch87-study-recall-7@8ec337248416909f5ba76e4f5c204e5acd96084b24ad333ca951e54aa037695d": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1364",
-      "firstSix": "Digital Rectal Examination Digital rectal examination",
-      "sha256": "8ec06e2541a1b698170c7c2f233e6891a2fac27773768ef615601fa988cd546b"
     },
     "study/106s/sentence/17e1d8fdeccf1231142d@17e1d8fdeccf1231142d2d0ff94467f687621c3716cc723ca06446fa74cf1a23": {
       "source": "guidelines/IDSA-2026-AMR-gram-negative-guidance-Tamma-CID.pdf",
@@ -18762,29 +18708,11 @@
       "firstSix": "Contraindications to VP and KP include",
       "sha256": "248d8b91288f878c83231dfbb8ae602a535f623ac13696127b73ac145ad1e1a0"
     },
-    "flashcard/ch68-study-recall-9@6c8114db58994a2ef6e037715d9af356fd1189726c0ad37d2c6fbec0a229d939": {
-      "source": "guidelines/PMC5847474-CPIC-2017-HLA-carbamazepine-oxcarbazepine-fulltext.xml",
-      "locator": "section: Abstract",
-      "firstSix": "The variant allele HLA-B 15 02",
-      "sha256": "b4377cf2afac185399178bf93d2d0397610e280cfd6cc16d0de1014001838fa2"
-    },
     "flashcard/ch68-study-recall-9@85fad18069823be447c8f50f4658aede035580ef2a9a9091008234420f9cb531": {
       "source": "guidelines/PMC5847474-CPIC-2017-HLA-carbamazepine-oxcarbazepine-fulltext.xml",
       "locator": "section: Abstract",
       "firstSix": "The variant allele HLA-A 31 01",
       "sha256": "992f4bc5ef1939ecb9a7b776b8910a918a194f1d1c08ad30d6611e8be90e6005"
-    },
-    "flashcard/ch68-study-recall-9@b5c2f8226b47b1c621d647d6ae1093bde11655ff9f8ee39e1e6304f58d4ac8ed": {
-      "source": "guidelines/PMC5847474-CPIC-2017-HLA-carbamazepine-oxcarbazepine-fulltext.xml",
-      "locator": "section: Abstract",
-      "firstSix": "The variant allele HLA-B 15 02",
-      "sha256": "b4377cf2afac185399178bf93d2d0397610e280cfd6cc16d0de1014001838fa2"
-    },
-    "flashcard/ch68-study-recall-9@cb389574886d58629bf6c26c7a33a49c33609106991c2c42554e21d35fb8ec8d": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1065",
-      "firstSix": "In addition patients with either a",
-      "sha256": "98f9714c0b03e944b8ad50e1130ebd0a5a14ad9b58c76dca2631eaffd3c050f9"
     },
     "flashcard/ch83-study-recall-4@23a89a2583d5e69735f0349a0c51f8bcf60409e94241e5f896fe7b84f66c79a1": {
       "source": "Hazzard 8e",
@@ -18870,12 +18798,6 @@
       "firstSix": "Prevalence and Impact Parkinson's disease PD",
       "sha256": "951c29897cc41a20bd24f0677eced94473104f3c2318464adb6ed09d93de3c90"
     },
-    "study/68s/sentence/2057266763dd055bebe2@2057266763dd055bebe2bd287df3bd010d028a02e5936cba130aaf7294ebb9ee": {
-      "source": "guidelines/PMC12478568-AGS-Beers-2023-fulltext.txt",
-      "locator": "section: TABLE 5",
-      "firstSix": "Avoid exceptions are when transitioning from",
-      "sha256": "1397225c3533024945614bf4575d76c8bfc634503efe345274217429efb13baa"
-    },
     "study/68s/sentence/b76d636d4e4ac15de75c@b76d636d4e4ac15de75ce6d1cfe066f2c1760091d04258268c91ba800888dbf8": {
       "source": "guidelines/BHOF-2022-Clinicians-Guide-osteoporosis.pdf",
       "locator": "PDF p. 36",
@@ -18887,12 +18809,6 @@
       "locator": "section: TABLE 3",
       "firstSix": "If one of the drugs must",
       "sha256": "88f50ce7238078f8e7687ceb746e64f2754bc9eee96d046771d4ebac6696097b"
-    },
-    "study/68s/sentence/fa9184212c7db35aa42e@fa9184212c7db35aa42eb327f09128fda112cf14a4f6d5681813dfe852f78b72": {
-      "source": "guidelines/PMC12478568-AGS-Beers-2023-fulltext.txt",
-      "locator": "section: TABLE 2",
-      "firstSix": "Avoid Moderate Strong Skeletal muscle relaxants",
-      "sha256": "61ac11295b47fe7048e0b6ce81e8c042ece417ace9618f6a112f18205e79a432"
     },
     "study/83s/sentence/5ccd1fcd06725ae7cac9@5ccd1fcd06725ae7cac96db289d269c87bd0506e941e10a75292d6ee6b31b6e4": {
       "source": "law/חוק החולה הנוטה למות, תשס_ו-2005.pdf",
@@ -19134,18 +19050,6 @@
       "firstSix": "For example going up and down",
       "sha256": "a34b8886b6c59856f6ebf29797302963183a90b397b0b22e94a8499f9d9fa2ce"
     },
-    "flashcard/ch55-study-recall-6@e297a3a643bc7886f948c2053d6f278b5c02939cbf3a8d1321d704458d0e924f": {
-      "source": "Hazzard 8e",
-      "locator": "p. 825",
-      "firstSix": "Reaching overhead requires 120 to 150",
-      "sha256": "5229fcd23c9118d4ca97c786419f85dc483ed18505a9b21017341d9aaa16a0da"
-    },
-    "flashcard/ch55-study-recall-9@f0a6686293b24ea10be5c839ab0b4c83d2567b4bfc3f88c60bdd204710d32267": {
-      "source": "Hazzard 8e",
-      "locator": "p. 828",
-      "firstSix": "Rollator or 4-wheeled walker Bilateral Allows",
-      "sha256": "7c303ab9cf8d2eff46148cf7819d76e84a4cab7bd3fde1b1804e354e7b38988d"
-    },
     "flashcard/ch59-study-recall-10@07170ff2318d0989573e101d80639b83029c661379b23f12f8c4e9691f160ed7": {
       "source": "Hazzard 8e",
       "locator": "p. 906",
@@ -19259,12 +19163,6 @@
       "locator": "p. 1253",
       "firstSix": "Significant localized deposition of ICSs occurs",
       "sha256": "c02adad8d3ba4addc21c9e0aa1a8694236d1a22d52653697d654c5ed58ae3aa7"
-    },
-    "flashcard/ch81-study-recall-16@3df3a51cfeee5afacfa864d4cab8b1c1d2eb9016f87807c24db490c95a0b064b": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1254",
-      "firstSix": "Importantly meta-analyses of RCT and a",
-      "sha256": "1ec6d85036aa4a24b29467708f3372f8398d7c61a3cafeed9071aa404987804c"
     },
     "flashcard/ch88-study-recall-11@72d4e205ae1f7df3f5b6bc1978b02b6901c9801cfa01176a4ea2cecf5064a27b": {
       "source": "Hazzard 8e",
@@ -19693,12 +19591,6 @@
       "sha256": "a9a823c2fd9fd099aef9d5c31f0b6a76970fcb30ebe79e439d81e85281a570c8"
     },
     "study/81s/row/9202e92ed1b594855711@19b75a118427c30a5a2c567734300a9ef6846cdcc2181dc63f773a8714b8fe20": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1263",
-      "firstSix": "Anorexia 67 Dietary counseling food fortification",
-      "sha256": "da93392bd96e3348f12f7215d0a541dc58600effd84391db49ad3389048328d6"
-    },
-    "study/81s/row/9202e92ed1b594855711@e1ca631f31e4bdd6f319d31ddc92e147bd6efea6d2b10d0275015b064818b79d": {
       "source": "Hazzard 8e",
       "locator": "p. 1263",
       "firstSix": "Anorexia 67 Dietary counseling food fortification",
@@ -23424,12 +23316,6 @@
       "locator": "p. 1048",
       "sha256": "4ed1c28806d54e65e4c452c5adc6d204ebde8ac34000f903a8ece63506b3271f",
       "source": "Harrison 22e"
-    },
-    "study/51s/row/1b429a495dd6b598aea3@34586d6bc694a1e7cfb610113e1643dd720fa6ef64637397a8dc0e10ac0d4f57": {
-      "source": "hams/Hams8e-ch52-Osteoporosis.pdf",
-      "locator": "PDF p. 7",
-      "firstSix": "Risedronate 35 mg Oral Weekly CrCl",
-      "sha256": "e8f6835bcb7da9cb35f76227118ad18efecb40f20d84ca2582108e04b9829103"
     },
     "study/89s/row/0f84f5d1cbbe6eb1b1cb@59634cd4876704cab2bc826ddbf8d14042968d8d1757a6b31c1f5de625c40986": {
       "source": "subspecialty/2025_key.pdf",
