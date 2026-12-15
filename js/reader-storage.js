@@ -510,6 +510,29 @@ window.HazzardStorage = (() => {
       tx.onabort=()=>{if(launchValue===value)launchValue=null;};
     }catch{/* The original local record remains available. */}
   }
+  // Android may roll back a valid localStorage write on force-stop. Only
+  // recover a later reading save confirmed by BOTH the durable launch row
+  // and the latest verified snapshot. Never replace a cleared notebook.
+  function recoverInterruptedReading(storage){
+    if(!installed||!launchValue||!storage?.[PLACE_KEY])return;
+    let screen;
+    try{screen=JSON.parse(launchValue);}catch{return;}
+    if(!Number.isFinite(screen?.placeAt)||typeof screen.url!=='string')return;
+    const chapter=new URLSearchParams(screen.url.split('#')[0]).get('chapter');
+    if(!readingChapterId(chapter))return;
+    const copy=JSON.parse(storage[PLACE_KEY]),place=copy.chapters?.[chapter];
+    if(place?.chapter!==chapter||place.at!==screen.placeAt||copy.last?.at!==place.at||
+       copy.last.chapter!==chapter||Math.round(place.readerY)!==screen.scroll)return;
+    const raw=localStorage.getItem(PLACE_KEY);
+    if(!validRaw(PLACE_KEY,raw))return;
+    const local=JSON.parse(raw),previous=local.chapters?.[chapter];
+    if(!previous||previous.at>=place.at||!local.last||local.last.at>=place.at)return;
+    const merged=mergePlaces(local,{chapters:{[chapter]:place},last:copy.last});
+    local.chapters[chapter]=merged.chapters[chapter];
+    local.last=merged.last;
+    validateNotebookValue(PLACE_KEY,local);
+    localStorage.setItem(PLACE_KEY,JSON.stringify(local));
+  }
   async function archiveRetired(previous={}){
     const active={};
     for(const key of retiredKeys){
@@ -639,6 +662,7 @@ window.HazzardStorage = (() => {
       practiceRecoveryReady=true;for(const key of practiceKeys)protect(key);
       await archiveRetired(latest?.storage);
       await recoverLocalPlace();
+      recoverInterruptedReading(latest?.storage);
       const restoredKeys=new Set();
       for(const key of [...unreadable.keys()]){
         if(highlightKey(key)&&await recoverLocalHighlight(key))restoredKeys.add(key);

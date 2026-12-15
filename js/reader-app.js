@@ -34,6 +34,7 @@ if(!location.search&&!location.hash){
   history.replaceState({...history.state,...saved},'',url);launchParams=url.searchParams;requestedChapter=url.searchParams.get('chapter');
 }
 const questionScroller=()=>document.querySelector('#statsViewport:not([hidden])')||document.querySelector('#mcqViewport:not([hidden])');
+let savedReadingScreen=launchScreen;
 function rememberScreen(){
   const host=questionScroller(),reading=document.querySelector('#readerScroll:has(#reader:not([hidden]))');
   const scroller=host||reading||document.scrollingElement;
@@ -41,6 +42,8 @@ function rememberScreen(){
   const url=location.search+location.hash,scroll=Math.round(scroller?.scrollTop||0);
   const kept=SCREEN_STATE.filter(k=>history.state?.[k]!=null);
   const record=kept.length?{url,scroll,state:Object.fromEntries(kept.map(k=>[k,history.state[k]]))}:{url,scroll};
+  if(reading&&!host&&savedReadingScreen?.url===url&&savedReadingScreen.scroll===scroll&&Number.isFinite(savedReadingScreen.placeAt))
+    record.placeAt=savedReadingScreen.placeAt;
   HazzardScreenResume.rememberScreen(record);
 }
 addEventListener('pagehide',rememberScreen);
@@ -1218,7 +1221,7 @@ function captureRouteSnapshot(explicitUrl){
     cid,
     mode:currentMode,
     windowY:window.scrollY,
-    readerY:$('#reader').hidden?0:readerScroll.scrollTop,
+    capturedAt:Date.now(),readerY:$('#reader').hidden?0:readerScroll.scrollTop,
     width:readerScroll.clientWidth,
     summaryMode:readingPage?copy.dataset.summaryMode:null,
     topBarHidden,
@@ -2500,7 +2503,12 @@ function renderedPlace(snippet){
   for(const row of copy.querySelectorAll(placeRows)){
     if(row.closest('[hidden]')||HazzardRevisionFocus.hides(row))continue;
     const u={id:null,text:row.textContent,parts:[row]};
-    if(placeSnippet(u)!==snippet)continue;
+    if(placeSnippet(u)!==snippet){
+      // Earlier table bars placed the three text nodes directly together.
+      if(!row.matches('.reading-table>summary'))continue;
+      const previous=[...row.querySelectorAll('.reading-table-kind,.reading-table-count,.reading-table-subject')].map(el=>el.textContent).join('');
+      if(placeSnippet({text:previous})!==snippet)continue;
+    }
     if(match)return null;
     match=u;
   }
@@ -2743,17 +2751,27 @@ function goToPlace(p,exact=false){
   if(el&&p.snippet&&(placeSnippet(target)!==p.snippet||
      p.chapter!==cid||savedPlaceMode(p)!==(p.readingLayout||'full')))exact=false;
   landingUntil=performance.now()+500;setHeaderHidden(exact&&p.topBarHidden===true);
-  if(exact&&p.readingAnchor&&restoreReadingReturn(p.readingAnchor))return;
   if(el?.closest('h1')){scrollReadingTo(0);landedScrollTop=0;return;}
-  for(let fold=el?.closest('details');fold;fold=fold.parentElement?.closest('details'))setReadingFold(fold,true);
+  // A saved table heading is outside the folded content. Keep its own fold.
+  const parent=el?.matches('summary')?el.parentElement.parentElement:el;
+  for(let fold=parent?.closest('details');fold;fold=fold.parentElement?.closest('details'))setReadingFold(fold,true);
   if(exact&&Number.isFinite(p.readerY)&&p.readerY>=0){
     readerScroll.scrollTop=p.readerY;
     window.HazzardDebug?.expectScroll(readerScroll,p.readerY,'saved place');
     landedScrollTop=readerScroll.scrollTop;
     const here=anchorUnit();
-    if(p.snippet&&here&&here.id===p.unit&&placeSnippet(here)===p.snippet)return;
+    // On the original layout use the exact saved pixels if the same
+    // passage still occupies them. A caret may fall on the preceding line.
+    const sameHeight=Math.abs(p.ratio*(readerScroll.scrollHeight-readerScroll.clientHeight)-p.readerY)<1;
+    const samePassage=here&&(here===target||p.snippet&&here.id===p.unit&&placeSnippet(here)===p.snippet);
+    if(samePassage&&(sameHeight||!p.readingAnchor))return;
   }
-  if(exact&&Number.isFinite(p.ratio)){
+  if(exact&&p.readingAnchor&&restoreReadingReturn(p.readingAnchor)){
+    holdReadingAnchor(lastReadingAnchor);
+    return;
+  }
+  // With a unit but no quote, a ratio cannot confirm the same passage.
+  if(exact&&Number.isFinite(p.ratio)&&(!el||p.snippet)){
     const targetY=p.ratio*(readerScroll.scrollHeight-readerScroll.clientHeight);
     readerScroll.scrollTo(0,targetY);
     window.HazzardDebug?.expectScroll(readerScroll,targetY,'saved ratio');
@@ -2800,6 +2818,12 @@ function rememberPlace(force=false){
   const saved=writeJSON(PLACE_KEY,all);
   if(!saved)flash('Reading position could not be saved. Keep this page open.',6000);
   else placeDirty=false;
+  if(saved&&readingPage&&userScrolled){
+    // Keep the existing device-only launch row in step with this actual
+    // scroll, including a kill before visibilitychange or pagehide.
+    savedReadingScreen={url:location.search+location.hash,scroll:Math.round(place.readerY),placeAt:place.at};
+    rememberScreen();
+  }
   let progressSaved=true;
   if(saved&&coordinateOnly(previous)&&HazzardScreenResume.get(landingKey()))HazzardScreenResume.set(landingKey(),null);
   if(readingPage){if(place.readingLayout!=='quick')progressSaved=rememberFurthest(place);refreshResume();}
@@ -3697,12 +3721,35 @@ function loadChapter(){
   }));
 }
 
- async function landAtRoute(url,state,back,snap=null,reload=false){
+function hasReadingPlace(place){
+  return !!(place?.unit||place?.snippet||place?.readingAnchor||place?.readerY>0||place?.ratio>0);
+}
+async function resumeReadingPlace(place){
+  restoreOpenDisclosures(copy,place.open||[],place.closed||[]);
+  if(hasReadingPlace(place)){
+    // On cold open the first font swap can move the saved line after
+    // it was measured. Wait only for an actual position restoration.
+    const article=copy,href=location.href;
+    await new Promise(requestAnimationFrame);
+    await document.fonts.ready;
+    if(article!==copy||location.href!==href)return;
+    await goToPlace(place,true);
+    if(readerScroll.scrollTop>0)showResumeNotice();
+  }else{scrollReadingTo(0);landedScrollTop=0;}
+}
+async function landAtRoute(url,state,back,snap=null,reload=false){
   const h=decodeURIComponent(url.hash.slice(1));let done=url.searchParams.get('chapterTop')==='1';
    if(cid==='drugs'&&(url.searchParams.get('drug')||url.searchParams.get('drugSearch')))done=true;
    if(copy.hasAttribute('data-citation-lesson'))done=true;
   const savedReaderY=Number.isFinite(snap?.readerY)&&snap?.cid===cid?snap.readerY:(Number.isFinite(state?.hazzardReaderY)?state.hazzardReaderY:null);
    const reloadReading=reload&&readingPage&&snap?.cid===cid&&snap.url===url.href&&snap.view==='reader'&&!snap.pane&&!snap.mcq;
+   // A renderer that was killed may have left the tab visit from an
+   // earlier scroll. A normal traversal still returns to its own entry.
+   if(reloadReading){
+     const latest=savedChapterPlace(url);
+     if(latest?.at>(snap.capturedAt||0)&&(!copy.dataset.summaryMode||savedPlaceMode(latest)===copy.dataset.summaryMode))
+       return resumeReadingPlace(latest);
+   }
    if(savedReaderY!==null&&(reloadReading||back&&(snap?.cid===cid||!state?.examReturn&&(!h||savedReaderY>0)))){
     const savedPlace=readJSON(PLACE_KEY,{}).chapters?.[cid];
     const backOpen=Array.isArray(snap?.openDetails)?snap.openDetails:(savedPlace?.open||null);
@@ -3814,11 +3861,8 @@ function loadChapter(){
         if(p.ratio>0){goToPlace(p,true);showResumeNotice();}
         else{scrollReadingTo(0);landedScrollTop=0;}
       }else{scrollReadingTo(0);landedScrollTop=0;}
-    }else if(p){
-      restoreOpenDisclosures(copy,p.open||[],p.closed||[]);
-      if(p.ratio>0||p.snippet){await goToPlace(p,true);if(readerScroll.scrollTop>0)showResumeNotice();}
-      else{scrollReadingTo(0);landedScrollTop=0;}
-    }else{
+    }else if(p)await resumeReadingPlace(p);
+    else{
       scrollReadingTo(0);landedScrollTop=0;
     }
   }
@@ -4261,7 +4305,7 @@ async function loadArticle(id,force,isCurrent,superseded){
     requestedChapter=id;chapterTitle=next.dataset.notLoaded?(next.querySelector('h1')?.textContent||'Chapter unavailable'):resolvedTitle;
     if(reading)lastChapterContext=baseChapterId(id);
     $('#penNumbers').setAttribute('aria-checked',String(numbering));
-    examIndex=-1;userScrolled=false;lastReaderY=0;lastReadingAnchor=null;
+    examIndex=-1;lastReaderY=0;lastReadingAnchor=null;
     scrollPositions.delete(readerScroll);findMatches=[];findIndex=-1;clearLanding();
     notebook?.invalidate();
      if(reusable)chapterInfo().querySelector('.chapter-info-body').replaceChildren(...(articleInfo.get(copy)||[]));
@@ -4341,17 +4385,21 @@ const HazzardRevisionFocus=window.HazzardRevisionFocus=(()=>{
      }
     // An explicit view wins (a Notebook link to a Revision highlight carries focus=revision).
     const forced=url.searchParams.get('focus');if(forced==='full')return false;if(forced==='revision')return true;
-    if(url.hash?.startsWith('#search-'))return readJSON(PLACE_KEY,{}).chapters?.[chapter]?.summaryMode!=='full';
-    if(url.hash&&!url.hash.startsWith('#bm-')||['studyQ','studyP','mark','find'].some(k=>url.searchParams.has(k)))return false;
     const place=readJSON(PLACE_KEY,{}).chapters?.[chapter];
+    // A direct Summary link has no tab click. Keep the last saved view
+    // unless the reader explicitly selected another one more recently.
+    const latest=hasReadingPlace(place)&&place.readingLayout&&place.at>(place.summaryModeAt||0);
+    const preferred=latest?savedPlaceMode(place):place?.summaryMode;
+    if(url.hash?.startsWith('#search-'))return preferred!=='full';
+    if(url.hash&&!url.hash.startsWith('#bm-')||['studyQ','studyP','mark','find'].some(k=>url.searchParams.has(k)))return false;
     // A deliberate view preference and the layout of the last saved sentence can differ.
     // Records from before Quick revision could be saved were captured in the full chapter.
     if(url.hash.startsWith('#bm-')){
       const entry=readJSON(BOOKMARK_KEY,[]).find(b=>b.chapter===chapter&&String(b.at)===url.hash.slice(4));
       if(entry)return savedPlaceMode(entry)==='quick';
     }
-    if(url.searchParams.has('resume')&&(place?.ratio>0||place?.snippet))return savedPlaceMode(place)==='quick';
-    return place?.summaryMode!=='full';
+    if(url.searchParams.has('resume')&&hasReadingPlace(place))return savedPlaceMode(place)==='quick';
+    return preferred!=='full';
   }
   document.addEventListener('click',event=>{
     const link=event.target.closest?.('a[data-summary-mode]');if(!link||event.button||event.ctrlKey||event.metaKey||event.shiftKey||event.altKey)return;
@@ -4368,7 +4416,7 @@ const HazzardRevisionFocus=window.HazzardRevisionFocus=(()=>{
 })();
 async function renderRoute(url,state,back,isCurrent,force,snap,superseded){
    window.HazzardDebug?.begin(url);
-   loadingRoute=true;scrollIntentUntil=0;cancelPlaceSave();
+   loadingRoute=true;scrollIntentUntil=0;cancelPlaceSave();userScrolled=false;placeDirty=false;
   try{
   const priorURL=activeURL;
   const activeSnap=snap||state?.hazzardSnapshot||null;

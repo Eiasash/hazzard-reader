@@ -1064,5 +1064,5 @@ window.HazzardReading = (() => {
     }
     cleanSourceGaps(copy);
   }
-  return {arrange,mode,finish,prepareBook,prepareLawSources,finishSources,cleanSourceGaps,sourceSections,sourceFooter,questionIds,asked,limitBold,disclosure};
+  return {arrange,mode,finish,prepareBook,prepareLawSources,finishSources,cleanSourceGaps,isSourceLine:text=>sourceLine.test(text),sourceSections,sourceFooter,questionIds,asked,limitBold,disclosure};
 })();

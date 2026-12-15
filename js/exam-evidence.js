@@ -885,6 +885,9 @@ window.HazzardEvidence = (() => {
   function resolveReferenceTarget(q,ref,tocChapters=[],practiceFallback=null){
     const parsed=parseHazzardReference(q?.explanation||'',tocChapters)||practiceFallback?.support||null;
     const hasNonHazzardRefLine=!parsed&&/^(?:Reference|\u05d0\u05e1\u05de\u05db\u05ea\u05d0)\s*\u00b7\s*/mu.test(q?.explanation||'');
+    // Retain the exam bibliography verbatim, but never turn a known
+    // citation-only page into a primary or additional reading destination.
+    const pages=(ref?.pages||[]).filter(p=>!p.citationOnly);
     const mkPageHref=p=>pageURL(p);
     const findIn=(list,pred)=>list?.find(p=>p.available&&pred(p))||null;
     // A related lesson can quote a Ministry circular or a yearbook. Only a
@@ -893,9 +896,9 @@ window.HazzardEvidence = (() => {
       const printed=tocChapters.some(c=>String(c.chapter)===String(t.chapter)&&c.start<=t.page&&t.page<=c.end);
       return {...t,available:true,page:printed?Number(t.page):0};
     });
-    const verifiedOn=pNum=>findIn(ref?.pages,p=>!p.citationOnly&&p.page===pNum)||findIn(ref?.supportPages,p=>p.page===pNum)
+    const verifiedOn=pNum=>findIn(pages,p=>p.page===pNum)||findIn(ref?.supportPages,p=>p.page===pNum)
       ||findIn(teaching,p=>p.page===pNum);
-    const verifiedInRange=(a,b)=>verifiedOn(a)||findIn(ref?.pages,p=>!p.citationOnly&&p.page>=a&&p.page<=b)||findIn(ref?.supportPages,p=>p.page>=a&&p.page<=b);
+    const verifiedInRange=(a,b)=>verifiedOn(a)||findIn(pages,p=>p.page>=a&&p.page<=b)||findIn(ref?.supportPages,p=>p.page>=a&&p.page<=b);
     let readHref='',readChapter='',readPage=0,readAnchor='',readLabel='',isBookPage=false,isChapterOnly=false,hasRelatedTeaching=false;
     const extraReadLinks=[],seenHref=new Set(),seenPage=new Set();
     const pushExtra=(href,label,kind,page=0)=>{
@@ -907,8 +910,8 @@ window.HazzardEvidence = (() => {
       // A checked practice locator or an anchored teaching passage identifies the deciding page.
       const inCitation=p=>parsed.pageSet.has(p.page);
       const preferred=(practiceFallback&&!practiceFallback.chapterStart&&inCitation(practiceFallback)?practiceFallback:null)
-        ||findIn(ref?.pages,p=>!p.citationOnly&&p.rangeText&&String(p.chapter)===String(q.chapter)&&inCitation(p))
-        ||findIn(ref?.pages,p=>!p.citationOnly&&p.passage&&inCitation(p))
+        ||findIn(pages,p=>p.rangeText&&String(p.chapter)===String(q.chapter)&&inCitation(p))
+        ||findIn(pages,p=>p.passage&&inCitation(p))
         ||findIn(ref?.supportPages,inCitation);
       const r0=parsed.ranges[0];
       const matched=preferred?(verifiedOn(preferred.page)||preferred):verifiedInRange(r0.start,r0.end);
@@ -941,7 +944,7 @@ window.HazzardEvidence = (() => {
         seenPage.add(sp.page);
         pushExtra(mkPageHref(sp),'Teaching passage · p. '+sp.page,'support',sp.page);
       }
-      for(const rp of ref?.pages||[]){
+      for(const rp of pages){
         if(!rp.available||parsed.pageSet.has(rp.page)||seenPage.has(rp.page))continue;
         seenPage.add(rp.page);
         pushExtra(mkPageHref(rp),'Official citation · p. '+rp.page,'official',rp.page);
@@ -959,7 +962,7 @@ window.HazzardEvidence = (() => {
       readLabel='Read chapter '+readChapter;
       isChapterOnly=true;
     }else{
-      const nonCit=!hasNonHazzardRefLine?findIn(ref?.pages,p=>!p.citationOnly):null;
+      const nonCit=!hasNonHazzardRefLine?findIn(pages,()=>true):null;
       const supp=!nonCit?findIn(ref?.supportPages,()=>true):null;
       const targetPage=nonCit||supp;
       if(targetPage){
@@ -985,14 +988,6 @@ window.HazzardEvidence = (() => {
         readHref=teachingURL(t);
         readLabel='Teaching passage · '+t.label;
         hasRelatedTeaching=true;
-      }else if(!hasNonHazzardRefLine&&findIn(ref?.pages,()=>true)){
-        const anyPage=findIn(ref?.pages,()=>true);
-        readChapter=String(anyPage.readerChapter||anyPage.chapter);
-        readPage=anyPage.page;
-        readAnchor=anyPage.anchor||('p'+anyPage.page);
-        readHref=mkPageHref(anyPage);
-        readLabel='Open book passage · p. '+readPage;
-        isBookPage=true;
       }else if(ref&&['title-8e','topic-8e','chapter-only'].includes(ref.status)&&ref.chapters?.[0]){
         readChapter=String(ref.chapters[0]);
         readHref='?chapter='+encodeURIComponent(readChapter)+'&examBack=1&chapterTop=1';
