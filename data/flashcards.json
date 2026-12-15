@@ -10578,7 +10578,7 @@
     "id": "ch42-study-recall-15",
     "chapter": "42",
     "front": "How does frailty affect postoperative risk and the timing and outcomes of dialysis initiation?",
-    "back": "Raises postoperative pneumonia, delirium, UTI, stay, institutional discharge, and mortality; drives earlier dialysis (higher eGFR) without survival/functional benefit, increasing hospitalization and death. (p. 627)",
+    "back": "Raises postoperative pneumonia, delirium, UTI, stay, institutional discharge, and mortality [p. 627]. Frail CKD patients start dialysis earlier (higher estimated GFR) without proven survival or functional benefit, while frailty in incident dialysis predicts higher hospitalization and death [p. 628].",
     "questionIds": [],
     "recallKeys": [
       "42s:recall-15"
@@ -15806,7 +15806,7 @@
     "id": "ch76-study-recall-5",
     "chapter": "76",
     "front": "How common is wild-type transthyretin cardiac amyloidosis in hospitalized older adults with thickened-wall HFpEF, what classic extracardiac clue points to it, and what did tafamidis achieve in ATTR-ACT?",
-    "back": "13% prevalence (wall >12 mm; bilateral carpal tunnel); tafamidis (80 mg meglumine, 61 mg free acid) cut mortality 29.5% vs 42.9%, CV hospitalizations 32%. (pp. 1171, 1188)",
+    "back": "13% prevalence in hospitalized HFpEF with wall thickness >12 mm [p. 1171]. Bilateral carpal tunnel syndrome is an extracardiac clue to transthyretin amyloidosis (Harrison [p. 2021]). In ATTR-ACT, tafamidis lowered all-cause mortality (29.5% vs 42.9%) and reduced cardiovascular hospitalizations by 32% [p. 1188]. Its bioequivalent daily doses are 80 mg tafamidis meglumine or 61 mg tafamidis free acid [p. 1188].",
     "questionIds": [],
     "recallKeys": [
       "76s:recall-5"
@@ -17332,7 +17332,7 @@
     "id": "ch73-study-recall-1",
     "chapter": "73",
     "front": "Which cardiac node suffers the largest age-related pacemaker-cell loss, and why must the quoted percentage be qualified?",
-    "back": "Sinoatrial (SA) node (75%–90% cell loss by age 70, replaced by fat); AV nodal loss is modest fibrosis, so SA figures never apply. (p. 1116)",
+    "back": "Sinoatrial (SA) node: 75% pacemaker-cell loss with fibrosis of the atrioventricular node and left anterior fascicle [p. 1116]. Narrative text states SA pacemaker cells fall 90% by age 70 (replaced by fat), with more modest losses at the AV node [p. 1117].",
     "questionIds": [],
     "recallKeys": [
       "73s:recall-1"
@@ -17345,7 +17345,7 @@
     "id": "ch73-study-recall-7",
     "chapter": "73",
     "front": "How does increased pulse-wave velocity alter reflected pressure waves, blood pressure slopes, and exercise modifiability?",
-    "back": "Reflected waves return in systole, widening pulse pressure (SBP rises post-midlife, DBP plateaus or falls); aerobic training raises VO₂max ≥15% and may lower stiffness. (pp. 1130–1131)",
+    "back": "Reflected pressure waves return while the aortic valve is still open, raising LV load [p. 1130]. Stiffer arteries raise systolic BP with little effect on diastolic BP (widening pulse pressure), and vigorous exercise training can lower arterial stiffness [p. 1131]. Exercise training can improve VO₂max by 15% or more [p. 1129].",
     "questionIds": [],
     "recallKeys": [
       "73s:recall-7"
@@ -17944,7 +17944,7 @@
     "id": "ch67-study-recall-13",
     "chapter": "67",
     "front": "By how much do clinicians tend to overestimate survival, and how does time to benefit guide preventive care?",
-    "back": "By a factor of 3 to 5; forgo interventions taking years to benefit when life expectancy is shorter, preventing immediate harms without benefit. (p. 1051)",
+    "back": "By a factor of 3 to 5 [p. 1051]. Forgo preventive interventions taking years to benefit when life expectancy is shorter, preventing immediate harms without benefit [p. 1050].",
     "questionIds": [],
     "recallKeys": [
       "67s:recall-13"
@@ -19597,7 +19597,7 @@
     "id": "ch74-study-recall-2",
     "chapter": "74",
     "front": "Which baseline ECG findings or history require stress imaging instead of exercise ECG alone, and when should repeat testing be avoided?",
-    "back": "Stress imaging for resting ST depression, LBBB, LVH-strain, paced rhythm, or prior PCI/CABG; avoid routine repeat <2y post-PCI or <5y post-CABG if stable. (p. 1138)",
+    "back": "Stress imaging for resting ST depression, LBBB, LVH-strain, or paced rhythm, and avoid routine repeat testing <2y post-PCI or <5y post-CABG if stable [p. 1138]. Stress imaging is also required over exercise ECG alone in patients with prior PCI or CABG [p. 1139].",
     "questionIds": [],
     "recallKeys": [
       "74s:recall-2"
@@ -21717,15 +21717,14 @@
     "id": "ch84-study-11",
     "chapter": "84",
     "front": "Which setting should raise suspicion for Ogilvie syndrome?",
-    "back": "Severe illness or pelvic/hip/knee/abdominal surgery causing acute distention without flatus or stool (e.g. stroke, MI, sepsis) in frail, constipated patients. (Ch. 87, p. 1362)",
+    "back": "Severe underlying illness (stroke, MI, sepsis) or abdominal or pelvic/hip/knee surgery causing acute distention without flatus or stool. [p. 1310]",
     "questionIds": [],
     "recallKeys": [
       "84s:11"
     ],
     "fromRecall": true,
-    "anchor": "p1362",
-    "page": 1362,
-    "readChapter": "87"
+    "anchor": "p1310",
+    "page": 1310
   },
   {
     "id": "ch84-study-12",
@@ -21744,15 +21743,14 @@
     "id": "ch84-study-13",
     "chapter": "84",
     "front": "What reversible causes should be addressed in acute pseudo-obstruction?",
-    "back": "Correct electrolyte deficits (potassium, magnesium), hypoxemia, hypovolemia, and ileus-inducing drugs, alongside bowel rest and IV hydration; most patients recover. (Ch. 87, p. 1362)",
+    "back": "Correct electrolyte imbalances, hypoxemia, hypovolemia, and ileus-exacerbating drugs, alongside bowel rest and IV hydration; most patients recover with conservative support. [p. 1311]",
     "questionIds": [],
     "recallKeys": [
       "84s:13"
     ],
     "fromRecall": true,
-    "anchor": "p1362",
-    "page": 1362,
-    "readChapter": "87"
+    "anchor": "p1311",
+    "page": 1311
   },
   {
     "id": "ch84-study-14",
@@ -21783,8 +21781,8 @@
   {
     "id": "ch84-study-16",
     "chapter": "84",
-    "front": "Which electrolyte disorder is named for a dilated colon after hip surgery, and why not hyponatremia?",
-    "back": "Hypokalemia blunts acetylcholine gut stimulation and slows transit (exclude in pseudo-obstruction/volvulus); hyponatremia is commoner postoperatively but only a secondary ileus cause. (Ch. 87, p. 1361)",
+    "front": "Which electrolyte disorder is named for a dilated colon after hip surgery, and why?",
+    "back": "Hypokalemia causes neuronal dysfunction that blunts acetylcholine stimulation of gut smooth muscle and slows transit, so it must be excluded in colonic pseudo-obstruction and sigmoid volvulus. [p. 1361]",
     "questionIds": [],
     "recallKeys": [
       "84s:16"
@@ -23735,7 +23733,7 @@
     "id": "ch72-study-recall-5",
     "chapter": "72",
     "front": "How do secular bioethics and Israeli law compare withholding and withdrawing life-prolonging treatment?",
-    "back": "Secular bioethics equates both; Israeli section 21 forbids stopping continuous treatment if fatal, yet allows withholding, not renewing cyclic care, and disabling ICD shocks. (p. 1103)",
+    "back": "Secular bioethics equates withholding and withdrawing care [p. 1103]. Israeli Dying Patient Law forbids stopping continuous life-sustaining treatment if fatal, yet allows withholding or not renewing cyclic treatment. Disabling future ICD shocks per patient wishes is permitted as cyclic treatment (Israeli Medical Association [p. 3]).",
     "questionIds": [],
     "recallKeys": [
       "72s:recall-5"
@@ -23761,7 +23759,7 @@
     "id": "ch72-study-recall-7",
     "chapter": "72",
     "front": "Under what four 2014 AAHPM conditions should palliative sedation be used, and on what three axes does it differ from euthanasia?",
-    "back": "Interdisciplinary evaluation, failed or futile non-sedating therapy, no expected life shortening, and symptom duration only; differs from euthanasia in intention, monitoring, and methods. (p. 1105)",
+    "back": "Interdisciplinary evaluation, failed or futile non-sedating therapy, no expected life shortening, and symptom duration only are the four 2014 AAHPM recommendations [p. 1105]. Palliative sedation differs from euthanasia in intention, monitoring, and methods [p. 1106].",
     "questionIds": [],
     "recallKeys": [
       "72s:recall-7"
@@ -23787,14 +23785,15 @@
     "id": "ch72-study-recall-9",
     "chapter": "72",
     "front": "What are the four elements of decision-specific capacity, and can a single cognitive cutoff score establish incapacity?",
-    "back": "Understanding, appreciation, reasoning, and expressing a choice; no single cognitive cutoff score establishes or rules out capacity, which remains decision-specific. (p. 1099)",
+    "back": "Understanding, appreciation, reasoning, and expressing a choice are the four elements of decision-specific capacity [p. 151]. No single cognitive cutoff score can determine capacity [p. 153].",
     "questionIds": [],
     "recallKeys": [
       "72s:recall-9"
     ],
     "fromRecall": true,
-    "anchor": "p1099",
-    "page": 1099
+    "anchor": "p151",
+    "page": 151,
+    "readChapter": "10"
   },
   {
     "id": "ch72-study-recall-10",
@@ -23840,15 +23839,14 @@
     "id": "ch72-study-recall-13",
     "chapter": "72",
     "front": "Can a surrogate or guardian consent to sexual relations on behalf of a nursing-home resident with dementia?",
-    "back": "No; sexual consent is partner-, act-, and time-specific, so surrogates cannot consent and assist only with open communication, safety, and privacy. (Ch. 37, p. 549)",
+    "back": "No—there are no surrogate decision-makers for sexual relations [p. 549]. Sexual consent in long-term care requires capacity evaluation, and involving surrogates is recommended for open communication, safety, and privacy [pp. 1108–1109].",
     "questionIds": [],
     "recallKeys": [
       "72s:recall-13"
     ],
     "fromRecall": true,
-    "anchor": "p549",
-    "page": 549,
-    "readChapter": "37"
+    "anchor": "p1108",
+    "page": 1108
   },
   {
     "id": "ch72-study-recall-14",
@@ -28808,7 +28806,7 @@
     "id": "ch18-study-7",
     "chapter": "18",
     "front": "What must accompany a pending laboratory test or held chronic medication on a safe discharge summary?",
-    "back": "Pending test or change rationale, start/stop dates, last dose, responsible reviewer, and contact—preventing missed results or dropped chronic therapy. (p. 253)",
+    "back": "Pending results, follow-up tests needed, medication rationale, start/stop dates, last dose, and managing-provider contacts—preventing missed results or dropped chronic therapy. [p. 253]",
     "questionIds": [],
     "recallKeys": [
       "18s:7"
@@ -28847,7 +28845,7 @@
     "id": "ch18-study-10",
     "chapter": "18",
     "front": "What do Coleman's CTI and Naylor's TCM share, and how do their delivery clinicians differ?",
-    "back": "Both combine prep, home visits, and coaching, cutting rehospitalizations ~1/3; TCM uses advanced practice nurses; CTI uses nurses, social workers, or community health workers. (p. 258)",
+    "back": "Both combine prep, home visits, and coaching, reducing rehospitalizations by about one-third (Hazzard states both use nurse practitioner home visits [p. 258]). TCM uses master's-prepared advanced practice nurses whereas CTI uses a transition coach, usually a nurse, social worker, or community health worker (Ham's [p. 81]).",
     "questionIds": [],
     "recallKeys": [
       "18s:10"

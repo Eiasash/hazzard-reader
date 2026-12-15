@@ -117,10 +117,10 @@ First exclude unstable angina before stress testing. Test choice depends on exer
 | Low pretest probability (≤20%) | Clinical follow-up or noncardiac workup | No risk factors, normal ECG, very atypical pain |
 | Intermediate probability (>20%–70%) | Noninvasive stress testing | Band with greatest diagnostic impact |
 | High pretest probability (>70%) | Consider direct angiography | If revascularization aligns with care goals |
-| Unable to exercise | Pharmacologic stress imaging | Dobutamine, adenosine, or dipyridamole; modified walking protocols if deconditioned |
+| Unable to exercise | Pharmacologic stress imaging | Dobutamine, adenosine, or dipyridamole |
 | Prior PCI or CABG (can exercise) | Exercise stress imaging | Nuclear myocardial perfusion imaging (MPI) or stress echocardiography |
 | Abnormal ECG (can exercise, no prior revascularization) | Exercise stress imaging | Baseline ST depression, left bundle branch block (LBBB), LVH with strain, or paced rhythm |
-| Normal ECG, can exercise, no prior revascularization | Standard exercise ECG first | Stress imaging or pharmacologic cardiac magnetic resonance (CMR) if higher likelihood |
+| Normal ECG, can exercise, no prior revascularization | Standard exercise ECG first | Modified slower walking protocols if deconditioned; stress imaging or pharmacologic cardiac magnetic resonance (CMR) if higher likelihood |
 
 **Algorithm — functional stress testing in stable coronary heart disease (pp. 1137–1138)**
 
@@ -265,7 +265,7 @@ When timely PCI is unavailable, fibrinolysis still saves lives. The Fibrinolytic
 - Head trauma.
 - Dementia (3-fold risk in one study).
 
-> Current practice (not the book): Radial access is the preferred approach. In STEMI with multivessel disease, complete revascularization is recommended at the index PCI or within 45 days; in cardiogenic shock, treat only the culprit artery at the index procedure. Intravascular imaging should be considered to guide PCI. Routine intra-aortic balloon pump is not recommended in shock, and the role of microaxial pumps is not well established. Shortening DAPT to 1 or 3–6 months, or de-escalating to clopidogrel, reduces bleeding — ESC acute coronary syndrome guideline, 2023.
+> Current practice (not the book): Radial access is the preferred approach. In STEMI with multivessel disease, complete revascularization is recommended at the index PCI or within 45 days; in cardiogenic shock, treat only the culprit artery at the index procedure. Intravascular imaging should be considered to guide PCI. Routine intra-aortic balloon pump is not recommended in shock, whereas temporary mechanical circulatory support with a microaxial flow pump should be considered in selected STEMI cardiogenic shock patients without hypoxic brain injury risk <span class="study-source-link">(ESC HF 2026; ACC/AHA ACS 2025)</span>. Shortening DAPT to 1 or 3–6 months, or de-escalating to clopidogrel, reduces bleeding — ESC acute coronary syndrome guideline, 2023.
 
 <p class="section-sources">Sources: <a href="?chapter=74#p1138">Hazzard p. 1138</a>, <a href="?chapter=74#p1143">pp. 1143–1146</a>; Italian Elderly ACS: Savonitto et al., <em>JACC Cardiovasc Interv</em> 2012.</p>
 
@@ -363,7 +363,7 @@ Inpatient palliative care use in acute MI rose from 0.2% (2002) to 3.0% (2016). 
 
 <details class="study-self-check" data-check-key="74s:recall-2"><summary>Which baseline ECG findings or history require stress imaging instead of exercise ECG alone, and when should repeat testing be avoided?</summary>
 
-<strong>Stress imaging for resting ST depression, LBBB, LVH-strain, paced rhythm, or prior PCI/CABG</strong>; avoid routine repeat &lt;2y post-PCI or &lt;5y post-CABG if stable. (<a href="?chapter=74#p1138">p. 1138</a>)
+<strong>Stress imaging for resting ST depression, LBBB, LVH-strain, or paced rhythm</strong>, and avoid routine repeat testing &lt;2y post-PCI or &lt;5y post-CABG if stable [<a href="?chapter=74#p1138">p. 1138</a>]. Stress imaging is also required over exercise ECG alone in patients with prior PCI or CABG [<a href="?chapter=74#p1139">p. 1139</a>].
 
 </details>
 
