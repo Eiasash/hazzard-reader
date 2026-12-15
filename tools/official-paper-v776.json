@@ -1463,14 +1463,16 @@
   },
   "mcq-541d754d4b0be259fbc19247": {
     "stored": {
+      "topic": 28,
       "chapter": "67",
       "chapterTitle": "PALLIATIVE CARE AND SPECIAL MANAGEMENT ISSUES"
     },
     "paper": {
+      "topic": 86,
       "chapter": "80",
       "chapterTitle": "Respiratory System and Selected Pulmonary Disorders"
     },
-    "basis": "The cited chapter is 80."
+    "basis": "Eias 15.12.2026 refile: 2022_refs.pdf p. 1 Q10 cites GRS Pulmonology Idiopathic Pulmonary Fibrosis; stem tests IPF pharmacotherapy (topic 86 Interstitial lung disease)."
   },
   "mcq-afc82d0e912ff00e3c80ab3e": {
     "stored": {
@@ -4213,5 +4215,14 @@
       "topic": 58
     },
     "basis": "Harrison tests clotting factors, the coagulation cascade or thromboembolic disease."
+  },
+  "mcq-eccca84830066af8dba63fda": {
+    "stored": {
+      "topic": 8
+    },
+    "paper": {
+      "topic": 5
+    },
+    "basis": "Eias 15.12.2026 refile: 2026_refs.pdf p. 2 Q58 cites Hazzard ch. 58 p. 889 (Delirium; Palliative and End-of-Life Care on p. 890), topic 5 Delirium."
   }
 }
