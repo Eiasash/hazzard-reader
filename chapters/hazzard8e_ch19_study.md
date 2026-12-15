@@ -320,7 +320,7 @@ Risk-adjustment algorithms typically incorporate age, sex, and documented chroni
 
 | Risk-adjustment limitation | Equity and integrity consequence |
 | --- | --- |
-| Unmeasured clinical complexity | Diagnostic codes miss frailty, functional impairment, and postdischarge access barriers, still penalizing complex panels. |
+| Unmeasured clinical complexity | Risk adjustment is imperfect, so providers treating more complex patients are still disproportionately penalized when models do not adequately account for higher care needs. |
 | Missing social risk factors | Growing evidence supports adjusting for factors such as socioeconomic status, provided remediable disparities are investigated rather than masked. |
 | Upcoding incentives | Tying payment and scores to coded severity tempts organizations to exaggerate illness on paper for higher pay or ratings. |
 
@@ -404,7 +404,7 @@ No past-exam questions are currently linked to this chapter.
 
 <details class="study-self-check" data-check-key="19s:16"><summary>Which low-value practices in older adults are highlighted by the American Geriatrics Society Choosing Wisely list?</summary>
 
-<strong>Avoid feeding tubes, antipsychotics, benzodiazepines, restraints, and non-metformin HbA1c &lt;7.5%</strong> (58 mmol/mol), asymptomatic bacteriuria treatment, appetite stimulants, and unreviewed drugs, preventing harm. (p. 264)
+<strong>Do not recommend percutaneous feeding tubes in advanced dementia, and avoid non-metformin drugs to reach HbA1c &lt;7.5%</strong> [<a href="?chapter=19#p264">p. 264</a>]. Avoid benzodiazepines or other sedative-hypnotics as first choice for insomnia, agitation, or delirium, and avoid antimicrobials for asymptomatic bacteriuria [<a href="?chapter=19#p264">p. 264</a>]. Also avoid unreviewed drugs, prescription appetite stimulants, cholinesterase inhibitors without reassessment, unconsidered cancer screening, and physical restraints in delirium [<a href="?chapter=19#p264">p. 264</a>].
 
 </details>
 
