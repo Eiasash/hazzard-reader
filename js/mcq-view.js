@@ -170,10 +170,11 @@ window.HazzardMCQView = function({chapter,viewport,readerScroll,onShow,onNotes,o
     const freshCollection=bankMode&&(params.has('openFilters')||params.has('startPractice'))&&!params.has('practiceResume')&&!location.hash&&!history.state?.mcqView&&!history.state?.hazzardTabReturn;
     const arrivalId=bankMode&&params.get('answerHighlight');
     const directoryPick=!mockMode&&!reviewMode&&params.get('from')==='questions'&&params.has('q');
-    // A practice set (Start questions, a chapter's Asked link, a Progress row, the weak-topic mix): built once per start
+    // A practice set (Start questions, a chapter's Asked link, a Weak spots topic row): built once per start
     // by the picker (HazzardMCQ.pick 'set': unanswered only, or Redo these; fresh order) and kept for this sitting in history.
     const practiceSetRun=!mockMode&&!reviewMode&&params.get('set')==='1';
-    let setPool=null,setAllAnswered=false;
+    // setOpenWork: the Saved and Weak spots filters start open work, as the Questions panel counts it.
+    let setPool=null,setAllAnswered=false,setOpenWork={};
     const browsing=!mockMode&&!reviewMode&&!conceptsMode&&!conceptCardId&&!params.has('q')&&!location.hash&&
       (params.has('browse')||!['session','sitting','practiceResume','openFilters','startPractice','focus','quick','saved','concepts','concept','today'].some(k=>params.has(k))&&
         (!bankMode||(!history.state?.mcqView?.id&&!history.state?.hazzardPracticeTab?.id&&!(history.state?.hazzardSnapshot?.mcq?.id&&!history.state?.hazzardSnapshot?.mcq?.browsing))));
@@ -1500,9 +1501,10 @@ window.HazzardMCQView = function({chapter,viewport,readerScroll,onShow,onNotes,o
            }else{
              const selection=directory.restoreFilters(chapter,params,directoryRun?HazzardScreenResume.get('questions:bank'):null);
              if(selection.term)await directory.prepareSearch(candidates,selection.term);
+             const weak=selection.weak?await directory.weakSpots():null;
              if(lifetime.signal.aborted)return;
-             const rows=directory.selected(candidates,selection,directoryMembers,null,answers);
-             if(directoryRun)setPool=rows;
+             const rows=directory.selected(candidates,selection,directoryMembers,null,answers,weak?.ids);
+             if(directoryRun){setPool=rows;setOpenWork={retry:selection.saved||selection.weak,allowDue:selection.saved};}
              else{directoryRows=rows;HazzardScreenResume.keep({directorySession:rows.map(q=>q.id)});}
            }
         }
@@ -1512,7 +1514,7 @@ window.HazzardMCQView = function({chapter,viewport,readerScroll,onShow,onNotes,o
           setPool ||= [...new Set(sessionIds||[])].map(id=>byId.get(currentId(id))).filter(serve);
           let built=history.state?.practiceSet;
           if(!built){
-            const set=pick('set',{rows:setPool,answers,weakDrill:params.has('weakDrill'),redo:params.get('redoSet')==='1',size:Number(params.get('setSize'))||0});
+            const set=pick('set',{rows:setPool,answers,...setOpenWork,weakDrill:params.has('weakDrill'),redo:params.get('redoSet')==='1',size:Number(params.get('setSize'))||0});
             built={ids:set.ids};
             HazzardScreenResume.keep({practiceSet:built});
           }
