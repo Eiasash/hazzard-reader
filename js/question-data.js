@@ -18,7 +18,8 @@ window.HazzardQuestionData = (() => {
     return assignment?{...q,chapter:assignment[0],chapterTitle:assignment[1]}:q;
   });}
   function readerRows(path){return Promise.all([json(path),assignments()]).then(([rows,chapters])=>placed(rows,chapters));}
-  // The two tracks share a date. Reuse any paper already opened in full.
+  // Chapter and sitting lists cache just the stems. Both tracks can also
+  // reuse a paper already opened in full.
   const sittings=new Map(),stems=new Map();
   const sittingKey=name=>name.replace(/-(?:Subspec|Basic)$/,'');
   function sittingStems(key){
@@ -30,6 +31,7 @@ window.HazzardQuestionData = (() => {
     }
     return stems.get(key);
   }
+  const chapterStems=chapter=>sittingStems('chapter-'+chapter);
   function sittingRows(name){
     const key=sittingKey(name);
     if(!sittings.has(key))sittings.set(key,readerRows('data/mcq/sittings/'+encodeURIComponent(key)+'.json')
@@ -116,5 +118,5 @@ window.HazzardQuestionData = (() => {
     }).catch(e=>{searchTextPromise=null;throw e;});
   }
   async function full(){return hydrate(await catalog());}
-  return {catalog,hydrate,ready,full,loadStems,loadSearchText,sittingKey,sittingRows,sittingStems};
+  return {catalog,hydrate,ready,full,loadStems,loadSearchText,sittingKey,sittingRows,sittingStems,chapterStems};
 })();
