@@ -256,7 +256,7 @@ AABB transfusion cutoff in general population | 7 | p. 1480
 
 > **Current practice (not the book):** AABB 2023 recommends <7 g/dL generally. Clinicians may choose <7.5 g/dL for cardiac surgery and <8 g/dL for orthopedic surgery or preexisting CVD. AABB 2025 conditionally suggests <10 g/dL in acute myocardial infarction (AMI) — Carson et al., JAMA, 2023; Pagano et al., Ann Intern Med, 2025.
 
-<p class="section-sources">Sources: <a href="?chapter=94#p1474">Hazzard p. 1474</a>, <a href="?chapter=94#p1479">1479</a>–<a href="?chapter=94#p1480">1480</a>; Harrison 22e pp. 450, 765, 789, 807; Halm et al. 2004; KDIGO 2026; IMA 2025; Carson et al., JAMA, 2023; Pagano et al., Ann Intern Med, 2025</p>
+<p class="section-sources">Sources: <a href="?chapter=94#p1474">Hazzard p. 1474</a>, <a href="?chapter=94#p1479">1479</a>–<a href="?chapter=94#p1480">1480</a>; Harrison 22e pp. 450, 765, 789, 807; Halm et al. 2004; KDIGO 2026; IMA 2025; Carson et al., JAMA, 2023; Pagano et al., Ann Intern Med, 2025; WHO 2024 haemoglobin cutoffs guideline</p>
 
 ## Book quirks
 
@@ -314,19 +314,19 @@ AABB transfusion cutoff in general population | 7 | p. 1480
 
 <details class="study-self-check" data-check-key="94s:recall-2"><summary>How do CHIP and CCUS differ under WHO 2022 criteria, and what are CHIP's age prevalence and top driver genes?</summary>
 
-<strong>CCUS adds persistent non-MDS cytopenia to CHIP</strong> (VAF ≥2%, ≥4% male X-linked; 15% 70s, 20% 90s; DNMT3A, TET2, ASXL1); most never progress. (<a href="?chapter=94#p1475">p. 1475</a>)
+<strong>CCUS adds persistent unexplained cytopenia to CHIP</strong> without meeting criteria for defined myeloid neoplasms (WHO 5th edition). WHO defines CHIP by myeloid-associated mutations at VAF ≥2% (≥4% for X-linked mutations in males). CHIP prevalence reaches 15% in the 70s and 20% in the 90s [<a href="?chapter=94#p1475">p. 1475</a>]. Common CHIP mutations involve DNMT3A, TET2, and ASXL1 [<a href="?chapter=94#p1475">p. 1475</a>]. Most CHIP does not evolve into MDS or AML [<a href="?chapter=94#p1476">p. 1476</a>].
 
 </details>
 
 <details class="study-self-check" data-check-key="94s:recall-3"><summary>Which intrinsic and bone marrow niche shifts drive HSC aging and myeloid skewing?</summary>
 
-<strong>CpG C→T drift, ROS, Wnt5a–Cdc42 loss, and sinusoidal shift</strong> age HSCs; marrow fat, β-adrenergic tone, and IL-1/IL-6 inflammaging skew toward myelopoiesis. (<a href="?chapter=94#p1476">p. 1476</a>)
+<strong>CpG C→T transitions, ROS accumulation, and Wnt5a–Cdc42 activation (loss of polarity)</strong> drive intrinsic HSC aging [<a href="?chapter=94#p1477">p. 1477</a>]. Aged HSCs shift to the sinusoidal niche alongside marrow adipogenesis and sympathetic adrenergic myeloid skewing [<a href="?chapter=94#p1479">p. 1479</a>]. Interleukin-1 induces myeloid skewing and IL-6 promotes thrombopoiesis during inflammaging [<a href="?chapter=94#p1479">p. 1479</a>].
 
 </details>
 
 <details class="study-self-check" data-check-key="94s:recall-4"><summary>Does normal aging lower hemoglobin, and how is unexplained anemia of the elderly (UAE) defined?</summary>
 
-<strong>No; aging spares hemoglobin</strong> (<13 g/dL men, <12 g/dL nonpregnant women). UAE (34%–44%) is strictly a diagnosis of exclusion, often reflecting blunted EPO. (<a href="?chapter=94#p1479">p. 1479</a>)
+<strong>No; aging spares hemoglobin</strong> (&lt;13 g/dL men, &lt;12 g/dL women) [<a href="?chapter=94#p1479">p. 1479</a>]. UAE (34%–44%) is a diagnosis of exclusion often linked to insufficient EPO [<a href="?chapter=94#p1480">p. 1480</a>].
 
 </details>
 
@@ -380,13 +380,13 @@ AABB transfusion cutoff in general population | 7 | p. 1480
 
 <details class="study-self-check" data-check-key="94s:recall-13"><summary>Which single-nucleotide mutation predominates in aging HSCs, and how does marrow niche localization shift with age?</summary>
 
-<strong>C→T (CpG→TpG) transitions predominate</strong> from 5-methylcytosine deamination, while aged HSCs migrate away from bone-surface periendosteal arteriolar niches toward sinusoidal niches. (<a href="?chapter=94#p1477">p. 1477</a>)
+<strong>C→T transitions at CpG dinucleotides predominate</strong> as single-nucleotide mutations in aging HSCs [<a href="?chapter=94#p1477">p. 1477</a>]. Aged HSCs migrate from the periendosteal arteriolar niche to the sinusoidal niche [<a href="?chapter=94#p1479">p. 1479</a>].
 
 </details>
 
 <details class="study-self-check" data-check-key="94s:recall-14"><summary>When should intravenous iron be avoided despite documented iron deficiency?</summary>
 
-Avoid intravenous iron <strong>during active infection</strong>, as exogenous iron promotes microbial growth and can worsen systemic infection. (<a href="?chapter=94#p1480">p. 1480</a>)
+Avoid intravenous iron <strong>during active infection</strong>, as the Israeli Medical Association guideline notes ongoing debate over infection risk with intravenous iron. Hazzard discusses intravenous iron when oral iron fails or is not tolerated [<a href="?chapter=94#p1480">p. 1480</a>].
 
 </details>
 

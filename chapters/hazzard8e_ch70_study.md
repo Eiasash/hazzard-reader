@@ -283,7 +283,7 @@ In Israel, end-of-life decisions follow the **Dying Patient Law (2005)**. The la
 
 <details class="study-self-check" data-check-key="70s:2"><summary>What domains belong in the initial assessment beyond bodily symptoms?</summary>
 
-<strong>Psychological/spiritual distress, function, cognition, caregiver strain, home environment, and goals</strong>, ensuring treatment aligns with patient values and support needs. (<a href="?chapter=70#p1077">p. 1077</a>)
+<strong>Symptom burden, psychological and spiritual distress, and patient and family well-being</strong> are core palliative goals [<a href="?chapter=70#p1077">p. 1077</a>]. Geriatric palliative care also addresses advance care planning, longitudinal care across settings, caregiver training, and functional assessment with home adjustments [<a href="?chapter=70#p1078">p. 1078</a>]. A complex home environment also triggers inpatient palliative consultation [<a href="?chapter=70#p1082">p. 1082</a>].
 
 </details>
 
@@ -361,7 +361,7 @@ In Israel, end-of-life decisions follow the **Dying Patient Law (2005)**. The la
 
 <details class="study-self-check" data-check-key="70s:15"><summary>What should be handed over when the place of care changes?</summary>
 
-<strong>Goals, resuscitation preferences, symptom/deprescribing plans, supports, crisis responder, and reassessment</strong>, preserving continuity and preventing unwanted interventions across care settings. (<a href="?chapter=70#p1078">p. 1078</a>)
+<strong>Advance care planning, goals of care, longitudinal tracking across settings, caregiver support, and functional/home adjustments</strong> support continuity [<a href="?chapter=70#p1078">p. 1078</a>]. Address polypharmacy and deprescribing as frailty advances [<a href="?chapter=70#p1080">p. 1080</a>], and ensure 24/7 access to a health care clinician to manage acute crises [<a href="?chapter=70#p1084">p. 1084</a>].
 
 </details>
 

@@ -128,7 +128,7 @@ Prospective cohorts suggest ~50% lower hip fracture risk in the top activity qui
 | --- | --- | --- |
 | Overall cancer (men) | ~30% lower risk (~20% with regular vigorous activity) | Observational cohorts consistently link activity to lower mortality |
 | Colon cancer | Relative risk 0.4–0.9 | Prediagnosis activity: −25% colon-cancer, −26% all-cause mortality; postdiagnosis: −24% to −39% all-cause mortality |
-| Breast cancer | **15%–20%** overall reduction (20%–80% postmenopausal) | Postdiagnosis exercise improves surgical, functional, and mood outcomes (50%–60% higher survivorship estimates) |
+| Breast cancer | **15%–20%** overall reduction. Postmenopausal risk drops 20%–80%. | Exercise is associated with better physical function and fewer treatment side effects |
 
 After cancer diagnosis, exercise is associated with better surgical outcomes, fewer treatment side effects, and better function and psychological health.
 
@@ -254,7 +254,7 @@ Prevent injury and recidivism: use warm-ups, slow progression, flexible time-bas
 - Hazzard p. 806 misprints "1970s" for the age decade of the 70s shown in Figure 54-1.
 - Figure 54-2 (p. 807) misprints the legend as "Study 1: Healthy adults," whereas the caption correctly labels healthy adults as Study 3.
 - Table 54-1 (p. 808) misprints the cross-reference for Osteoporosis as Chapter 52 instead of Chapter 51 and omits Chapter 101 (Rheumatoid Arthritis) under Arthritis.
-- Table 54-2 (p. 809) misprints "Reduced apolipoprotein A-I"; apolipoprotein A-I increases with aerobic training while apolipoprotein B decreases.
+- The exercise-training table prints "Reduced apolipoprotein A-I," whereas the chapter text describes improved lipid profiles (higher high-density lipoprotein cholesterol and lower triglycerides and very-low-density lipoprotein) in younger and middle-aged adults, noting data in older adults are lacking [<a href="?chapter=54#p808">pp. 808–809</a>].
 
 ## Key numbers
 
@@ -269,7 +269,7 @@ Prevent injury and recidivism: use warm-ups, slow progression, flexible time-bas
 | >20% per decade | Decline in peak oxygen consumption (VO₂peak) from the 70s onward | — |
 | ~30%–40% of peak | Muscle strength left by age 80; power appears to decline even faster | — |
 | 6%–30% (≥3 wk) | Maximal oxygen consumption (VO₂max) gain in previously sedentary healthy older adults; significant gains in as little as 3 weeks | — |
-| 4–10 mm Hg | Systolic blood pressure fall with moderate aerobic training in stage 1 hypertension (diastolic 3–8); resistance training about 3 | — |
+| 4–10 mm Hg | Systolic blood pressure fall with moderate aerobic training in stage 1 hypertension (diastolic 3–8). Progressive resistance training lowers systolic and diastolic pressure by ~3 mm Hg overall, with a smaller, nonsignificant effect in hypertensives. | — |
 | 15%–25% | VO₂max gain with training in cardiovascular disease | — |
 | 35% / 28% | Supervised aerobic training in chronic heart failure: lower mortality / fewer readmissions | — |
 | 1–50 min/week | Strength-training dose with the lowest cardiovascular mortality (curve may be J-shaped) | — |
@@ -316,7 +316,7 @@ Prevent injury and recidivism: use warm-ups, slow progression, flexible time-bas
 
 <details class="study-self-check" data-check-key="54s:5"><summary>What blood-pressure changes were described in stage 1 hypertension?</summary>
 
-<strong>BP falls 4–10 mm Hg systolic and 3–8 diastolic</strong> with moderate aerobic training regardless of age or sex; resistance training gives about 3 mm Hg. (p. 809)
+<strong>Moderate aerobic training lowers blood pressure by 4–10 mm Hg systolic and 3–8 mm Hg diastolic in stage 1 hypertension regardless of age or sex</strong> [<a href="?chapter=54#p809">p. 809</a>]. Progressive resistance training lowers systolic and diastolic pressure by 3 mm Hg overall [<a href="?chapter=54#p809">p. 809</a>]. However, the effect on systolic blood pressure over age 50 and in hypertensives is smaller and not significant [<a href="?chapter=54#p809">p. 809</a>].
 
 </details>
 
