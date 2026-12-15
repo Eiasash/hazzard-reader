@@ -2,6 +2,13 @@
   "schema": 1,
   "releases": [
     {
+      "version": "v786",
+      "date": "2026-12-15",
+      "changes": [
+        "Source-checked corrections to questions, Study pages and flashcards across many chapters"
+      ]
+    },
+    {
       "version": "v785",
       "date": "2026-12-15",
       "changes": [

@@ -166,7 +166,7 @@ In the right ventricle, myocyte loss lowers mass, while stiffer pulmonary arteri
 | :--- | :--- | :--- |
 | Resting LV systolic function | Preserved global LVEF, asynchronous relaxation | Regional wall-motion abnormalities |
 | Diastolic transmitral pattern | Delayed relaxation, S4 past age 75 | Pseudonormalized or restrictive filling |
-| Right ventricle | Lower mass and TAPSE, preserved EF | Right ventricular dilation or low EF |
+| Right ventricle | Lower mass and TAPSE, preserved EF | — |
 | Ectopy on testing | Benign APBs (88%) and exercise PVCs (>50%) | Sustained or ischemic arrhythmias |
 
 **Algorithm — separating normal cardiac aging from pathology on echo and stress testing (p. 1120–1124, 1127)**
@@ -388,7 +388,7 @@ Cardiovascular aging lowers the threshold for overt disorders even when some fin
 
 <details class="study-self-check" data-check-key="73s:recall-1"><summary>Which cardiac node suffers the largest age-related pacemaker-cell loss, and why must the quoted percentage be qualified?</summary>
 
-<strong>Sinoatrial (SA) node</strong> (75%–90% cell loss by age 70, replaced by fat); AV nodal loss is modest fibrosis, so SA figures never apply. (<a href="?chapter=73#p1116">p. 1116</a>)
+<strong>Sinoatrial (SA) node</strong>: 75% pacemaker-cell loss with fibrosis of the atrioventricular node and left anterior fascicle [<a href="?chapter=73#p1116">p. 1116</a>]. Narrative text states SA pacemaker cells fall 90% by age 70 (replaced by fat), with more modest losses at the AV node [<a href="?chapter=73#p1117">p. 1117</a>].
 
 </details>
 
@@ -424,7 +424,7 @@ Cardiovascular aging lowers the threshold for overt disorders even when some fin
 
 <details class="study-self-check" data-check-key="73s:recall-7"><summary>How does increased pulse-wave velocity alter reflected pressure waves, blood pressure slopes, and exercise modifiability?</summary>
 
-<strong>Reflected waves return in systole</strong>, widening pulse pressure (SBP rises post-midlife, DBP plateaus or falls); aerobic training raises VO₂max ≥15% and may lower stiffness. (<a href="?chapter=73#p1130">pp. 1130–1131</a>)
+<strong>Reflected pressure waves return while the aortic valve is still open</strong>, raising LV load [<a href="?chapter=73#p1130">p. 1130</a>]. Stiffer arteries raise systolic BP with little effect on diastolic BP (widening pulse pressure), and vigorous exercise training can lower arterial stiffness [<a href="?chapter=73#p1131">p. 1131</a>]. Exercise training can improve VO₂max by 15% or more [<a href="?chapter=73#p1129">p. 1129</a>].
 
 </details>
 

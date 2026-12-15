@@ -325,8 +325,8 @@ Deleting `AQP4` appears to impair Aβ clearance in mice, supporting this pathway
 Risk factors for cardiovascular disease, cancer, and diabetes overlap closely with risks for AD, Parkinson disease, and stroke. <a href="?chapter=56#book-table-56-4">Table 56-4</a> summarizes five core preventive strategies to protect the aging brain.
 
 - **Physical exercise:** Exercise improves cardiovascular function, reduces brain volume loss, and stimulates neurogenesis. In a randomized trial of 120 older adults, aerobic training grew anterior hippocampal volume by 2%. That gain reversed 1 to 2 years of loss, improved spatial memory, and tracked higher serum BDNF.
-- **Intellectual and outdoor activities:** These activities stimulate neurogenesis and synaptic plasticity while increasing brain capacity. They protect brain structure directly rather than merely relieving loneliness.
-- **Diet:** Modest calorie reduction and high fruit and vegetable intake, not high-protein diets, are associated with better brain health. Antiaging effects are associated with polyunsaturated and monounsaturated fatty acids, vitamins, phytochemicals, polyphenols, and antioxidants.
+- **Intellectual and outdoor activities:** These activities stimulate neurogenesis and synaptic plasticity while increasing brain capacity.
+- **Diet:** Modest calorie reduction and high fruit and vegetable intake are associated with better brain health. Antiaging effects are associated with polyunsaturated and monounsaturated fatty acids, vitamins, phytochemicals, polyphenols, and antioxidants.
 - **Correction of existing medical conditions:** Treating hypercholesterolemia, dyslipidemias, diabetes, and hypertension protects cerebrovascular and cognitive health alongside cardiovascular survival.
 - **Minimize environmental stressors:** Proneness to chronic stress associates with poor brain health.
 
@@ -524,7 +524,7 @@ Past-exam questions linked to this chapter (1): [2020 Q53](?chapter=bank&q=mcq-b
 
 <details class="study-self-check" data-check-key="56s:14"><summary>What brain-protective role does the chapter give intellectual and outdoor activities?</summary>
 
-<strong>They stimulate neurogenesis, synaptic plasticity, and brain capacity</strong>, supporting brain function directly rather than merely relieving loneliness. (pp. 848–849)
+<strong>They stimulate neurogenesis, synaptic plasticity, and brain capacity</strong> [<a href="?chapter=56#p848">p. 848</a>].
 
 </details>
 

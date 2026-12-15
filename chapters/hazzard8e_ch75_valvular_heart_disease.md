@@ -46,7 +46,7 @@ Aortic stenosis is present in 2% to 9% of older patients and is the leading clin
 - **Exam trap:** the grade alone does not decide valve replacement: once symptoms develop, survival falls and valve replacement is considered; an apparently asymptomatic patient with severe stenosis needs the absence of symptoms confirmed (stress echocardiography can help). The current guideline cut-offs differ slightly (see the Current practice line below).
 - **Memory hook:** severe aortic stenosis is the **1-4-40 rule**: area under **1** cm², jet over **4** m/s, gradient over **40** mm Hg.
 
-> Current practice (not the book): severe AS is velocity ≥4.0 m/s or mean gradient ≥40 mm Hg (valve area typically ≤1.0 cm²); moderate 3.0–3.9 m/s or 20–39 mm Hg; mild 2.0–2.9 m/s or <20 mm Hg — ACC/AHA valvular heart disease guideline, 2020, Table 13.
+> Current practice (not the book): severe AS is velocity ≥4.0 m/s or mean gradient ≥40 mm Hg (valve area typically ≤1.0 cm²); ESC/EACTS 2025 defines moderate AS as AVA 1.0–1.5 cm² or mean gradient 25–40 mm Hg (ACC/AHA 2020 uses 3.0–3.9 m/s or 20–39 mm Hg; mild 2.0–2.9 m/s or <20 mm Hg) — ESC/EACTS valvular heart disease guideline, 2025; ACC/AHA valvular heart disease guideline, 2020, Table 13.
 
 ### Pathophysiology
 
@@ -434,7 +434,7 @@ Operative mortality varies based on the procedure. Mitral valve repair is associ
 
 **Percutaneous options** Several percutaneous techniques for repair or replacement of the mitral valve are under investigation. Percutaneous approaches to the mitral repair include a clip that provides an edge-to-edge repair for both functional and organic mitral regurgitation. Other repair devices include a mitral annular constraint device placed into the coronary sinus and artificial cord implantation. There are several other repair devices as well as transcatheter valves that are at different phases of development that will broaden the armamentarium of treatment options available for the next generation of older patients.
 
-> Current practice (not the book): transcatheter edge-to-edge mitral repair is reasonable for severely symptomatic primary MR at high or prohibitive surgical risk and for selected secondary MR on optimal medical therapy — ACC/AHA valvular heart disease guideline, 2020.
+> Current practice (not the book): transcatheter edge-to-edge mitral repair (M-TEER) is recommended (Class I, A) to reduce HF hospitalizations and improve quality of life in selected symptomatic severe ventricular secondary MR (LVEF <50%) despite optimized GDMT/CRT, and should be considered (Class IIa, B) for anatomically suitable symptomatic severe primary MR at high surgical risk — ESC/EACTS valvular heart disease guideline, 2025; ACC/AHA valvular heart disease guideline, 2020.
 
 ## General Considerations
 
@@ -492,7 +492,7 @@ _Endocarditis prophylaxis is not required_
 
 - Physiologic pulmonary valve regurgitation with normal valvular apparatus
 
-> Current practice (not the book): dental prophylaxis only for prosthetic valves (including transcatheter valves and homografts), prosthetic valve-repair material, previous IE, specified congenital heart disease, and cardiac transplant with valve regurgitation from a structurally abnormal valve; bicuspid valve and mitral valve prolapse no longer qualify — AHA prevention of infective endocarditis wallet card, 2026.
+> Current practice (not the book): dental IE prophylaxis covers prosthetic valves (including transcatheter valves and homografts), prosthetic valve-repair material, previous IE, and specified congenital heart disease (ESC 2023 Class I also includes ventricular assist devices and the first 6 months after complete CHD repair with prosthetic material/device; AHA 2026 includes cardiac transplant with valve regurgitation from a structurally abnormal valve, while ESC 2023 rates heart transplant recipients Class IIb); bicuspid valve and mitral valve prolapse do not qualify — ESC infective endocarditis guideline, 2023; AHA prevention of infective endocarditis wallet card, 2026.
 
 Prior to any valve operation, all patients require dental clearance, and any potential infectious dental issues should be addressed prior to proceeding with surgery. When dental extractions are required, an interval of time is provided for recovery and to avoid bleeding before proceeding with surgery.
 
@@ -536,7 +536,7 @@ Within each class of valve, mechanical and bioprosthetic, there are numerous typ
 
 The choice of replacement valve is sometimes determined by the contraindication to anticoagulation (which would necessitate the implantation of a bioprosthetic valve). Otherwise, the choice resides with the patient. There are some data to suggest that the rate of bioprosthetic valve deterioration is attenuated in older patients, prompting many surgeons to recommend bioprosthetic aortic valves for patients older than 65 years and bioprosthetic mitral valves for patients older than 70 years. Valves such as On-X (Cryolife, Kennesaw, Georgia, USA) retain all the durability benefits of a mechanical valve while requiring considerably less anticoagulation (INR 1.5 to 2.0 with aspirin after 3 months).
 
-> Current practice (not the book): a bioprosthesis is reasonable above 65 years for mitral as well as aortic replacement — ACC/AHA valvular heart disease guideline, 2020.
+> Current practice (not the book): a bioprosthesis should be considered in patients aged >65 years for aortic replacement or >70 years for mitral replacement (matching the book; ACC/AHA 2020 uses >65 years for aortic and ≥65 years for mitral) — ESC/EACTS valvular heart disease guideline, 2025; ACC/AHA valvular heart disease guideline, 2020.
 
 Other indirect factors may impact the choice of valve: atrial fibrillation, multiple valve replacement, prior mechanical valve, prior cardiac surgery, and annulus size may argue in favor of a mechanical valve. Essentially, the risk of a mechanical valve is that of anticoagulation and embolization, while the risk of a bioprosthetic valve is that of valve failure and reoperation. In the end, the choice of valve—unless there are contraindications to anticoagulation—belongs to the patient, who ultimately must live with the perils of anticoagulation or the threat of reoperation.
 

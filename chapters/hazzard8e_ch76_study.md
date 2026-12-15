@@ -100,7 +100,7 @@ High-output heart failure is frequently missed in older adults. Five classic con
 - Arteriovenous (AV) shunting (such as a dialysis fistula)
 - Morbid obesity
 
-Malnutrition and loop diuretics deplete thiamine, and small trials suggest repletion improves HFrEF function. Replace thiamine when deficiency is suspected. However, routine testing or supplementation is not recommended.
+Thiamine (vitamin B1) deficiency is an uncommon high-output cause and precipitant of HF. Multivitamin or routine thiamine supplementation has not demonstrated benefit for HF outcomes and is not recommended beyond suspected deficiency <span class="study-source-link">(AHA/ACC/HFSA 2022)</span>.
 
 ### Precipitating factors and offending medications
 
@@ -182,7 +182,7 @@ A BNP below 100 pg/mL in a nonobese patient makes HF unlikely. Levels **rise wit
 
 ![Figure 76-6: B-type natriuretic peptide levels by age and sex in healthy volunteers (p. 1174)](hazzard8e_ch76_figure76-6.webp)
 
-> Current practice (not the book): The European Society of Cardiology (ESC) 2026 guideline sets age-adjusted outpatient NT-proBNP thresholds (≥125, ≥250, ≥500 pg/mL) and acute rule-out (<300 or BNP <100 pg/mL). Add baseline urine albumin-to-creatinine ratio (UACR), iron studies, and glycated hemoglobin.
+> Current practice (not the book): The European Society of Cardiology (ESC) 2026 guideline sets age-adjusted outpatient NT-proBNP thresholds (≥125, ≥250, ≥500 pg/mL) and acute rule-out (<300 or BNP <100 pg/mL). Add baseline urine albumin-to-creatinine ratio (UACR), iron studies, glycated hemoglobin, liver function tests, thyroid function, ECG, echocardiography, and chest X-ray <span class="study-source-link">(ESC 2026)</span>.
 
 ### Reduced versus preserved ejection fraction
 
@@ -237,7 +237,7 @@ HF care aims to improve quality of life (QoL), preserve independence, reduce exa
 
 Structured multidisciplinary care substantially improves these outcomes. Across 33 trials, programs cut HF readmissions by 42%, all-cause readmissions by 24%, and mortality by 20%. One designated provider should coordinate education, daily weights, medication simplification, and social support. Programs also add intensive follow-up, remote pulmonary artery pressure monitoring, palliative input, and 24-hour contact.
 
-Pneumonia, influenza, and severe acute respiratory syndrome coronavirus 2 (SARS-CoV-2) cause high morbidity in HF. Vaccines are safe and effective in older adults with HF: **influenza vaccination** is associated with lower HF mortality, and pneumococcal vaccination is also recommended. In a 5,129-patient trial, annual influenza vaccine did not cut overall study-period deaths. <span class="study-source-link">(IVVE; Loeb et al., 2022, not from Hazzard)</span> However, it lowered pneumonia, all-cause hospitalizations, and mortality during peak influenza season.
+Pneumonia, influenza, and severe acute respiratory syndrome coronavirus 2 (SARS-CoV-2) cause high morbidity in HF. Vaccines are safe and effective in older adults with HF: **influenza vaccination** is associated with lower HF mortality, and pneumococcal vaccination is also recommended. In a 5,129-patient trial, annual influenza vaccine did not cut overall study-period deaths. <span class="study-source-link">(IVVE; Loeb et al., 2022, not from Hazzard)</span> Overall it reduced pneumonia and all-cause hospitalizations (not death), and during peak influenza circulation it cut pneumonia, all-cause death, and cardiovascular death without significantly lowering all-cause hospitalizations.
 
 ![Table 76-8: Nonpharmacologic aspects of heart failure management (p. 1177)](hazzard8e_ch76_table76-8_p1177.webp)
 
@@ -342,7 +342,7 @@ Low doses targeting 0.5 to 0.9 ng/mL may be associated with better survival and 
 
 Ivabradine inhibits the sinoatrial *I*f current to cut HF admissions when sinus HR stays ≥70/min (EF ≤35%). Always optimize beta blockers first. Avoid nondihydropyridine CCBs (diltiazem, verapamil) because of negative inotropy. Long-acting dihydropyridines (amlodipine, felodipine) are neutral in HFrEF and may treat refractory angina.
 
-Routine warfarin or aspirin is unproven without AF, prior embolus, LV/LA thrombus, or rheumatic mitral disease. In WARCEF, patients over 60 gained no benefit from warfarin over aspirin, and warfarin caused more major bleeding. In symptomatic iron-deficient HFrEF, **intravenous ferric carboxymaltose or derisomaltose** improves symptoms and QoL and perhaps lowers HF hospitalizations (Harrison 22e). Oral iron is ineffective, and erythropoiesis-stimulating agents raise thrombosis risk.
+Routine warfarin is not recommended without AF, prior embolus, LV/LA thrombus, or rheumatic mitral disease, and aspirin's value is unestablished in older HF patients without established vascular disease or diabetes. In WARCEF, patients over 60 gained no benefit from warfarin over aspirin, and warfarin caused more major bleeding. In symptomatic iron-deficient HFrEF, **intravenous ferric carboxymaltose or derisomaltose** improves symptoms and QoL and perhaps lowers HF hospitalizations (Harrison 22e). Oral iron is ineffective, and erythropoiesis-stimulating agents raise thrombosis risk.
 
 > Current practice (not the book): ESC 2026 defines HF iron deficiency as transferrin saturation (TSAT) <20%. In LVEF <50%, intravenous iron is Class I for symptoms and Class IIa for hospitalizations.
 
@@ -405,7 +405,7 @@ Avoid routine beta blockers in HFpEF (EF ≥50%) because they worsen chronotropi
 
 **No HFpEF drug trial conclusively lowered all-cause mortality alone.** In Hazzard, only SGLT2 inhibitors showed major trial benefit, while other agents remain largely empiric.
 
-> Current practice (not the book): SGLT2 inhibitors (empagliflozin or dapagliflozin) are now Class I foundational therapy regardless of LVEF. MRAs (spironolactone or finerenone) share this Class I status in symptomatic HF.
+> Current practice (not the book): SGLT2 inhibitors (empagliflozin or dapagliflozin) are Class I foundational therapy regardless of LVEF <span class="study-source-link">(ESC 2026)</span>. Steroidal MRAs are Class I in HFrEF, whereas steroidal MRAs or nonsteroidal MRAs (finerenone) are Class I in symptomatic HFpEF <span class="study-source-link">(ESC 2026)</span>.
 
 **HFpEF drug trials, primary outcomes, and clinical role**
 
@@ -430,7 +430,7 @@ In ATTR-ACT, the TTR stabilizer tafamidis lowered all-cause mortality (29.5% ver
 
 Tafamidis meglumine 80 mg daily (four 20-mg capsules) and free acid 61 mg daily (one capsule) are bioequivalent. However, the two formulations are not milligram-substitutable.
 
-> Current practice (not the book): For NYHA I–III TTR cardiac amyloidosis, use stabilizers (tafamidis, acoramidis) or the silencer vutrisiran. Anticoagulate AF regardless of thromboembolic risk (CHA2DS2-VA) and avoid digoxin.
+> Current practice (not the book): For NYHA I–III TTR cardiac amyloidosis, use stabilizers (tafamidis, acoramidis) or the silencer vutrisiran. Anticoagulate AF regardless of thromboembolic risk (CHA2DS2-VA) and avoid digoxin <span class="study-source-link">(ESC 2026)</span>.
 
 <p class="section-sources">Sources: <a href="?chapter=76#p1184">Hazzard pp. 1184–1189</a> (<a href="?chapter=76#book-table-76-11">Table 76-11</a>)</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-edd8a3bd4e1d30138e1e61de,mcq-ad8f9b04acffdb6278c04c33,mcq-84d3d5742962924755e8f0b3">Asked 3x · 2024, 2022</a></p>
@@ -518,7 +518,7 @@ Sudden death can occur during compensated periods, so address resuscitation earl
 
 Preventing HF is essential given its poor survival. Blood pressure control lowers incident HF by **50% or more** across trials. The Hypertension in the Very Elderly Trial (HYVET) studied adults aged 80 or older. BP control cut incident HF by 64% in that group.
 
-The Systolic Blood Pressure Intervention Trial (SPRINT) tested intensive systolic BP control (<120 versus 140 mm Hg). Intensive lowering cut acute decompensated HF by 36%. However, this benefit attenuated after active trial treatment ended. Natriuretic-peptide-guided screening and lipid lowering further reduce incident HF, and smoking cessation and regular exercise likely do too.
+The Systolic Blood Pressure Intervention Trial (SPRINT) tested intensive systolic BP control (<120 versus 140 mm Hg). Intensive lowering cut acute decompensated HF by 36%. However, this benefit attenuated after active trial treatment ended <span class="study-source-link">(Current practice, not the book — Jaeger et al., JAMA Cardiol 2022)</span>. Natriuretic-peptide-guided screening and lipid lowering further reduce incident HF, and smoking cessation and regular exercise likely do too.
 
 <p class="section-sources">Sources: <a href="?chapter=76#p1190">Hazzard pp. 1190–1191</a></p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;q=mcq-df5594e108f43358e8380f42">Asked 1x · 2021</a></p>
@@ -651,7 +651,7 @@ The Systolic Blood Pressure Intervention Trial (SPRINT) tested intensive systoli
 
 <details class="study-self-check" data-check-key="76s:recall-5"><summary>How common is wild-type transthyretin cardiac amyloidosis in hospitalized older adults with thickened-wall HFpEF, what classic extracardiac clue points to it, and what did tafamidis achieve in ATTR-ACT?</summary>
 
-<strong>13% prevalence</strong> (wall >12 mm; bilateral carpal tunnel); tafamidis (80 mg meglumine, 61 mg free acid) cut mortality 29.5% vs 42.9%, CV hospitalizations 32%. (<a href="?chapter=76#p1171">pp. 1171, 1188</a>)
+<strong>13% prevalence</strong> in hospitalized HFpEF with wall thickness >12 mm [<a href="?chapter=76#p1171">p. 1171</a>]. Bilateral carpal tunnel syndrome is an extracardiac clue to transthyretin amyloidosis (Harrison [p. 2021]). In ATTR-ACT, tafamidis lowered all-cause mortality (29.5% vs 42.9%) and reduced cardiovascular hospitalizations by 32% [<a href="?chapter=76#p1188">p. 1188</a>]. Its bioequivalent daily doses are 80 mg tafamidis meglumine or 61 mg tafamidis free acid [<a href="?chapter=76#p1188">p. 1188</a>].
 
 </details>
 
@@ -890,7 +890,7 @@ no: Eligible to reduce HF hospitalization and CV death (benefit seen &gt;69 y; d
 | **First-line HFpEF pharmacotherapy** | Only SGLT2i showed clear trial benefit ("consider"); other drugs largely empiric | Initiate an **SGLT2i** (dapagliflozin or empagliflozin 10 mg) in all eligible HFpEF patients; if SGLT2i-intolerant, an **MRA** is reasonable to reduce HF hospitalizations |
 
 - **Finerenone (nonsteroidal MRA):** In FINEARTS-HF, finerenone reduced CV death and total (first and recurrent) HF events in HFmrEF/HFpEF across all age groups, including patients aged **≥80 years**. Hypotension, creatinine elevation, and hyperkalemia were more common than with placebo, but the excess risk did not vary by age.
-- **Incretin therapy in obese HFpEF:** **Semaglutide** (BMI ≥35 kg/m² trial) improved symptoms, exercise capacity, and weight loss, and **tirzepatide** lowered the composite of CV death or worsening HF and improved health status. However, older adults were underrepresented in these trials, and **gastrointestinal side effects** can be more pronounced in older patients—provoking dehydration, weakness, dizziness, and falls.
+- **Incretin therapy in obese HFpEF:** **Semaglutide** (BMI ≥30 kg/m² in STEP-HFpEF <span class="study-source-link">(Ham's p. 520 misprints ≥35 kg/m²)</span>) improved symptoms, exercise capacity, and weight loss, and **tirzepatide** lowered the composite of CV death or worsening HF and improved health status. However, older adults were underrepresented in these trials, and **gastrointestinal side effects** can be more pronounced in older patients—provoking dehydration, weakness, dizziness, and falls.
 - **Beta blockers, AF, and TZDs in HFpEF:** Beta blockers may be used for specific indications including prior MI (**for up to 3 years**), angina, or AF, while monitoring exercise tolerance for chronotropic incompetence. In permanent AF, target a resting rate near **80 bpm** and favor DOACs over warfarin. Avoid **thiazolidinediones** in NYHA class III–IV HF.
 - **HFmrEF (LVEF 41%–49%) and HFimpEF:** Patients at the lower end of HFmrEF appear to respond similarly to HFrEF; Ham's suggests **SGLT2i** for all HFmrEF patients plus **repeat LVEF assessment**. In **HFimpEF**, **continue GDMT** even if symptoms resolve to prevent relapse of LV dysfunction.
 

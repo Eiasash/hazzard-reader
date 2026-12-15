@@ -76,7 +76,7 @@ Age predicts overall survival, most strongly in lower-risk disease, but does not
 
 Functional measures add independent prognostic value beyond disease biology. In one prospective study of older adults treated nonintensively, assistance with activities of daily living (ADLs) and high fatigue independently predicted shorter survival. In another, instrumental ADL (IADL) dependence, cognitive impairment, or mobility limitation predicted early treatment discontinuation. The **Clinical Frailty Scale** ([Figure 8-2, p124](?chapter=8#book-figure-8-2)) and 42-item or 15-item deficit accumulation frailty indices (DAFI) predict survival.
 
-> Current practice (not the book): The molecular International Prognostic Scoring System (IPSS-M) adds somatic gene mutations to clinical and cytogenetic variables. It is emerging as standard MDS risk assessment.
+> Current practice (not the book): The molecular International Prognostic Scoring System (IPSS-M) adds somatic gene mutations to clinical and cytogenetic variables. In 2022, IPSS-M emerged as the current standard risk-assessment tool (Bernard et al.; Harrison) [p. 817].
 
 ### Risk-adapted management of MDS
 
@@ -109,7 +109,7 @@ Table 95-4 (p. 1486): treatment options in myelodysplastic syndromes by risk gro
 
 ![Table 95-4: Treatment options for older adults with MDS based on disease and patient characteristics (p. 1486)](hazzard8e_ch95_table-95-4_p1486.webp)
 
-<p class="section-sources">Sources: <a href="?chapter=95#p1483">Hazzard p. 1483–1486</a>; Greenberg et al. Blood 2012; Harrison 22e pp. 816–817</p>
+<p class="section-sources">Sources: <a href="?chapter=95#p1483">Hazzard p. 1483–1486</a>; Greenberg et al. Blood 2012; Bernard et al. NEJM Evidence 2022; Harrison 22e pp. 816–817</p>
 
 ## Acute myeloid leukemia and acute promyelocytic leukemia
 
@@ -137,7 +137,7 @@ Untreated or unresponsive AML may be rapidly fatal (median survival below 2 mont
 
 | Patient group | Recommended regimen | Key evidence and maintenance |
 |---|---|---|
-| Fit, minimal comorbidity | Anthracycline plus cytarabine (add midostaurin if *FLT3*-mutated) | Follow with oral azacitidine maintenance or reduced-intensity allogeneic HSCT |
+| Fit, minimal comorbidity (favorable/intermediate risk) | Anthracycline plus cytarabine. Add midostaurin if *FLT3*-mutated. | Oral azacitidine maintenance in remission if not an allogeneic HSCT candidate, or reduced-intensity allogeneic HSCT |
 | Secondary AML (aged 60–75 years) | Liposomal cytarabine–daunorubicin (CPX-351) | Improves overall survival over standard induction |
 | Unfit or aged ≥75 years | Azacitidine, decitabine, or low-dose cytarabine plus venetoclax. | Venetoclax plus azacitidine improved median overall survival from 9.6 to 14.7 months versus azacitidine alone |
 
@@ -166,7 +166,7 @@ no: Induce and consolidate with non-chemotherapy ATRA plus arsenic trioxide (ATO
 
 <div hidden data-study-aid="AML and APL management" data-reader-metadata="study-aid"></div>
 
-<p class="section-sources">Sources: <a href="?chapter=95#p1486">Hazzard p. 1486–1489</a>; DiNardo et al. NEJM 2020; Klepin et al. Blood 2013</p>
+<p class="section-sources">Sources: <a href="?chapter=95#p1486">Hazzard p. 1486–1489</a>; Harrison 22e p. 834 (APL differentiation syndrome); DiNardo et al. NEJM 2020; Klepin et al. Blood 2013</p>
 
 ## Chronic myelogenous leukemia
 
@@ -242,7 +242,7 @@ Autoimmune hemolytic anemia (**AIHA**) is the most common autoimmune cytopenia i
 
 **Recurrent infections are the leading cause of death in CLL.** Give pneumococcal, influenza, COVID-19, recombinant zoster, and respiratory syncytial virus (RSV) vaccines early while immunity remains intact. Always avoid live vaccines in patients with CLL. IVIG may benefit patients with recurrent bacterial infections and hypogammaglobulinemia.
 
-> Current practice (not the book): Second-generation Bruton tyrosine kinase inhibitors (acalabrutinib, zanubrutinib) cause less atrial fibrillation, hypertension, and bruising than ibrutinib. Noncovalent pirtobrutinib follows covalent inhibitors and venetoclax.
+> Current practice (not the book): Both acalabrutinib and zanubrutinib cause less atrial fibrillation than ibrutinib, while lower hypertension and bruising rates were shown for acalabrutinib and zanubrutinib had similar rates of other adverse events [p. 855]. Noncovalent pirtobrutinib follows covalent inhibitors and venetoclax.
 
 <div hidden data-study-aid="CLL staging and therapy" data-reader-metadata="study-aid"></div>
 
@@ -256,7 +256,7 @@ Table 95-6 (p. 1491): surface markers that separate chronic lymphocytic leukemia
 - Mantle cell lymphoma is also CD5 and CD43 positive but CD23 negative; confirm with cyclin D1 or t(11;14).
 - Hairy-cell leukemia: strongly CD103 positive, CD5 and CD23 negative. CD10 is negative in all five.
 
-<p class="section-sources">Sources: <a href="?chapter=95#p1490">Hazzard p. 1490–1492, 1497</a>; Harrison 22e pp. 853–855; ibrutinib (Imbruvica) US label</p>
+<p class="section-sources">Sources: <a href="?chapter=95#p1490">Hazzard p. 1490–1492, 1497</a>; Harrison 22e pp. 853–856; ibrutinib (Imbruvica) US label</p>
 
 ## Non-Hodgkin and Hodgkin lymphomas
 
@@ -281,7 +281,7 @@ Predisposing infectious and immune factors increase NHL risk. Key triggers inclu
 | Mantle cell lymphoma | `t(11;14)(q13;q32)` | *BCL-1* (*CCND1*) / *IGH* |
 | Mucosa-associated lymphoid tissue (MALT) | `t(11;18)(q21;q21)` | *API2* / *MALT1*; *BCL10/IGH* is `t(1;14)` |
 | Anaplastic large-cell lymphoma | `t(2;5)(p23;q35)` | *NPM1* / *ALK* |
-| Waldenström macroglobulinemia | `t(9;14)(p13;q32)` | *PAX5* / *IGH*; *MYD88* L265P in >90% |
+| Lymphoplasmacytoid lymphoma | `t(9;14)(p13;q32)` | *PAX5* / *IGH*. Waldenström macroglobulinemia is defined by *MYD88* L265P in >90% (Harrison) |
 | Double-hit diffuse large B-cell lymphoma | `t(14;18)` + `t(8;14)` | *BCL2* + *MYC* (~10% of cases; high CNS risk; one-third double expressers) |
 
 ### Staging, prognostic indices, and geriatric assessment
@@ -355,13 +355,13 @@ Table 95-11 (p. 1496): six lymphoma risk scores side by side, with the survival 
 
 *[sic — hemoglobin <12 g/dL (FLIPI) and <10.5 g/dL (IPS); IPI extranodal sites >1; IPS white cells ≥15,000/µL]*
 
-<p class="section-sources">Sources: <a href="?chapter=95#p1492">Hazzard p. 1492–1501</a>; Harrison 22e p. 865 (transformation rate)</p>
+<p class="section-sources">Sources: <a href="?chapter=95#p1492">Hazzard p. 1492–1501</a>; Harrison 22e pp. 865 (transformation rate), 893 (WM *MYD88* L265P)</p>
 
 ## Plasma cell disorders
 
 ### Monoclonal protein testing and IMWG diagnostic boundaries
 
-Plasma cell disorders produce a clonal **monoclonal protein (M-protein)**, most often an intact immunoglobulin. About 20% of myelomas produce light chains only, and rarely heavy chains only. Serum protein electrophoresis (SPEP) quantifies an M-spike but can miss light-chain myeloma. Low total protein with normal albumin on serum testing is a key clue to light-chain myeloma.
+Plasma cell disorders produce a clonal **monoclonal protein (M-protein)**, most often an intact immunoglobulin. About 20% of myelomas produce light chains only, and rarely heavy chains only. Serum protein electrophoresis (SPEP) quantifies an M-spike but can miss light-chain myeloma. Serum free light-chain assays and urine immunofixation detect light-chain myeloma when SPEP misses an M-spike.
 
 Serum immunofixation (SIFE) confirms protein clonality and immunoglobulin class. Obtain 24-hour urine electrophoresis and immunofixation because urine dipsticks miss Bence Jones protein. The serum free light chain (FLC) assay measures excess kappa or lambda chains. A normal κ/λ ratio is 0.26–1.65, and renal impairment raises both light-chain levels similarly.
 
@@ -439,7 +439,7 @@ Always type the amyloid deposit so transthyretin (ATTR) amyloidosis is not misse
 
 <div hidden data-study-aid="Myeloma therapy and amyloidosis" data-reader-metadata="study-aid"></div>
 
-<p class="section-sources">Sources: <a href="?chapter=95#p1501">Hazzard p. 1501–1506</a>; Harrison 22e pp. 883, 888–892, 3285; denosumab (Xgeva) US label</p>
+<p class="section-sources">Sources: <a href="?chapter=95#p1501">Hazzard p. 1501–1506</a>; Harrison 22e pp. 883, 888–893, 3285; denosumab (Xgeva) US label</p>
 
 ## Book quirks
 

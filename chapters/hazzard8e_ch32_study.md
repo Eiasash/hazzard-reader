@@ -247,7 +247,7 @@ Oral squamous cell carcinoma carries the highest morbidity and mortality among m
 
 **Early tumors are often painless**, underscoring the 2- to 3-week biopsy rule. Tumors frequently hide in the floor of mouth, soft palate, retromolar pad, and ventral or lateral tongue. Before cancer surgery, radiation, or chemotherapy, clear all focal dental infections. Counsel patients about mucositis, salivary hypofunction, immunosuppression, and osteoradionecrosis.
 
-<p class="section-sources">Sources: Hazzard 8e, <a href="?chapter=32#p459">pp. 459–461</a>; Harrison 22e, pp. 411–412 (pemphigoid); Kridin and Bergman, JAMA Dermatol 2019; Yarom et al., J Clin Oncol 2019; Anastasilakis et al., J Clin Endocrinol Metab 2022</p>
+<p class="section-sources">Sources: Hazzard 8e, <a href="?chapter=32#p459">pp. 459–461</a>; Harrison 22e, pp. 411–413 (pemphigoid); Kridin and Bergman, JAMA Dermatol 2019; Yarom et al., J Clin Oncol 2019; Anastasilakis et al., J Clin Endocrinol Metab 2022</p>
 
 ## Oral motor function and temporomandibular disorders
 
@@ -335,7 +335,7 @@ Schedule routine dental follow-up every 3 to 6 months, or annually for edentulou
 
 ## Book quirks
 
-- Table vs. text discrepancy (Hazzard pp. 453–454): the overview table lists taste as unaffected in healthy older adults, whereas the chapter text clarifies that objective testing shows modest, quality-specific taste declines.
+- Table vs. text discrepancy (Hazzard) [pp. 454, 458]: the overview table lists taste as unaffected in healthy older adults, whereas the chapter text clarifies that objective testing shows modest, quality-specific taste declines.
 - Printing ambiguity (Hazzard p. 461): prednisone for vesiculobullous oral lesions is printed as "12 tabs QOD (every other day) × 2 d, decreasing by 2 tabs every other day," where "× 2 d" conflicts with alternate-day dosing.
 - Table vs. text discrepancy (Hazzard pp. 465–466): the Delphi long-term care outcomes table lists thorough brushing once daily, whereas the chapter text specifies at least twice daily.
 

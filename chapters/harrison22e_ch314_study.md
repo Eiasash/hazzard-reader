@@ -72,13 +72,13 @@ A cardinal rule of shock management is to **initiate resuscitation simultaneousl
   - **Crystalloids** are the standard initial fluid; for suspected septic shock, the Surviving Sepsis Campaign recommends an initial minimum of **30 mL/kg**. Even selected cardiogenic shock patients may benefit from cautious volume after assessment.
   - **Blood products:** Give **packed RBCs** for ongoing hemorrhagic shock (plus **platelets and FFP** during massive transfusion to prevent dilutional coagulopathy). Even without hemorrhage, transfuse RBCs to protect CaO₂ if **Hb <7 g/dL**.
   - **Dynamic fluid-responsiveness tests:** **Passive leg raise (PLR)**—from 45° semirecumbent to horizontal torso with legs at 45°, assessing **CO or pulse pressure variation within 1 min** (do not rely on BP alone). In mechanically ventilated patients (volume-control mode, no arrhythmias or spontaneous pressure swings), **stroke volume variation >12%** indicates volume responsiveness (caveat: studied at larger tidal volumes). Reassess repeatedly—switch to volume removal if ARDS or renal failure supervenes.
-- **Vasopressors and inotropes (start ONLY after optimizing intravascular volume; p. 2315):**
+- **Vasopressors and inotropes (add when hypotension persists after volume optimization, except anaphylaxis where epinephrine is given at once with IV fluids [p. 2315]):**
 
 | Agent (p. 2315) | Receptor profile | Primary clinical role | Key caveats & adverse effects |
 | :--- | :--- | :--- | :--- |
 | **Norepinephrine** | Potent **α₁** (vasoconstriction) + **β₁** (inotropy/chronotropy) | **First-choice vasopressor in septic/distributive shock** | Restore intravascular volume first |
 | **Vasopressin** | Vasopressin receptors (reverses vasodilation, redistributes splanchnic flow) | **Safe second-line agent** added to norepinephrine in septic shock | No overall 28-day mortality reduction vs. norepinephrine alone (possible benefit in less severe subgroup) |
-| **Epinephrine** | Low dose: β-predominant; high dose: α₁ + β₁ | **First-line lifesaving agent in anaphylactic shock**; refractory shock | Tachyarrhythmia, myocardial ischemia, ↓splanchnic perfusion, pulmonary HTN, acidosis |
+| **Epinephrine** | Low dose: β-predominant; high dose: α + β | **First-line lifesaving agent in anaphylactic shock** | Tachyarrhythmia, myocardial ischemia, ↓splanchnic perfusion, pulmonary HTN, acidosis |
 | **Dopamine** | Dose-dependent dopaminergic / β / α | **NOT first-line** in distributive shock | No survival benefit, **increased arrhythmias**, and **increased mortality in cardiogenic shock** |
 | **Dobutamine** | Primarily **β₁** (↑inotropy) + **β₂** (vasodilation/↓afterload); minimal α | **First-line inotrope in cardiogenic shock**; pair with norepinephrine in **mixed distributive + cardiogenic shock** | β₂-mediated vasodilation can worsen hypotension if preload/SVR are low |
 
@@ -89,7 +89,7 @@ A cardinal rule of shock management is to **initiate resuscitation simultaneousl
   - *Hypovolemic (hemorrhage):* Trauma surgery or GI endoscopy/interventional radiology; stop anticoagulants; always hunt for **occult bleeding** (long-bone/hip fractures, retroperitoneum, GI tract).
   - *Obstructive:* **Tension PTX** -> immediate decompression; **proximal PE** -> evaluate for thrombolysis or surgical embolectomy; **ascending aortic dissection** -> urgent surgery.
 
-<div class="mistake-trap"><p><strong>Exam trap:</strong> In an anticoagulated older adult with HFrEF and β-blocker therapy who develops GI bleeding and hypotension (e.g., BP 80/40 mmHg, blunted HR 95/min, mildly dropped Hb), <strong>start IV crystalloid resuscitation immediately</strong> (plus RBCs for active hemorrhage and stop the anticoagulant)—do <strong>not</strong> start vasopressors before volume replacement, do <strong>not</strong> wait for SOFA/APACHE scores, and do <strong>not</strong> switch DOACs to LMWH (pp. 2312–2315).</p></div>
+<div class="mistake-trap"><p><strong>Exam trap:</strong> In hypovolemic shock from ongoing hemorrhage (e.g., GI bleeding in an anticoagulated patient), <strong>start IV volume resuscitation immediately</strong> and give packed RBCs—do <strong>not</strong> start vasopressors before intravascular volume status has been optimized [pp. 2314–2315].</p></div>
 
 <p class="section-sources">Sources: Harrison 22e, Ch. 314, pp. 2312, 2314–2315; Table 314-3.</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;q=mcq-b2378c344ed1bd7ea7a2ff1e">Asked 1x · 2025</a></p>

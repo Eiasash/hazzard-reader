@@ -440,7 +440,7 @@ Past-exam questions linked to this chapter (9):
 
 <details class="study-self-check" data-check-key="82s:recall-1"><summary>How do human kidneys differ from rat kidneys in mass changes with age, and which anatomic region loses the most volume?</summary>
 
-<strong>Human kidneys lose cortical mass after the fourth decade; rat kidneys grow lifelong</strong>, because volume loss relatively spares the medulla. (<a href="?chapter=82#p1267">p. 1267</a>)
+<strong>Rat kidneys gain weight lifelong, while human kidney mass peaks in the fourth decade and declines thereafter</strong> [<a href="?chapter=82#p1267">p. 1267</a>]. Most of the human decrease in weight and volume occurs in the cortex, with relative sparing of the medulla [<a href="?chapter=82#p1271">p. 1271</a>].
 
 </details>
 
@@ -458,7 +458,7 @@ Past-exam questions linked to this chapter (9):
 
 <details class="study-self-check" data-check-key="82s:recall-4"><summary>What is the main geriatric limitation of the original MDRD formula, and how does current guidance estimate GFR in frail or sarcopenic older adults?</summary>
 
-<strong>Original MDRD (ages 18–70) excluded frail older adults; use eGFRcr-cys</strong> or measured GFR in sarcopenia because creatinine-only eGFR is inaccurate for dosing. (<a href="?chapter=82#p1268">pp. 1268–1269</a>)
+<strong>Original MDRD was derived in volunteers aged 18–70. It has never been validated in very old or frail populations</strong> [<a href="?chapter=82#p1268">p. 1268</a>]. Cystatin C circumvents falling creatinine production with age [<a href="?chapter=82#p1269">p. 1269</a>]. A 24-hour urine creatinine clearance gives the most reliable results in older or frail patients [<a href="?chapter=82#p1269">p. 1269</a>]. KDIGO guidance supports combined creatinine–cystatin C eGFR or measured GFR when creatinine-only eGFR is inaccurate for dosing.
 
 </details>
 
@@ -488,7 +488,7 @@ Past-exam questions linked to this chapter (9):
 
 <details class="study-self-check" data-check-key="82s:recall-9"><summary>What defines hypokalemia, what clinical and ECG findings does it produce, and what spot urine potassium suggests renal wasting?</summary>
 
-<strong>K <3.5 mEq/L; weakness, ileus, arrhythmias, flat T, ST depression, U waves, urine K >40 mEq/L</strong>; replete magnesium because hypomagnesemia prevents correction. (<a href="?chapter=82#p1270">p. 1270</a>)
+<strong>K &lt;3.5 mEq/L</strong> defines hypokalemia, which causes muscle weakness, intestinal ileus, arrhythmias, polyuria, and fatigue [<a href="?chapter=82#p1270">p. 1270</a>]. Spot urine K &gt;40 mEq/L suggests excessive renal losses [<a href="?chapter=82#p1270">p. 1270</a>]. Harrison notes ECG changes including broad flat T waves, ST depression, QT prolongation, and prominent U waves [pp. 356, 1874]. Hypomagnesemia frequently accompanies hypokalemia [<a href="?chapter=82#p1270">p. 1270</a>], and Harrison notes hypomagnesemic patients are refractory to K replacement without Mg repletion [p. 356].
 
 </details>
 
@@ -506,13 +506,13 @@ Past-exam questions linked to this chapter (9):
 
 <details class="study-self-check" data-check-key="82s:recall-12"><summary>What does calcium accomplish in severe hyperkalemia, and which treatment removes potassium rather than merely shifting it?</summary>
 
-<strong>Calcium stabilizes myocardium transiently without lowering K; loop diuretics, patiromer, SZC, and dialysis remove it</strong>, whereas insulin and β-agonists only shift potassium intracellularly. (<a href="?chapter=82#p1271">p. 1271</a>)
+<strong>Calcium stabilizes myocardium transiently without lowering K</strong>, insulin and β-agonists shift K intracellularly, and loop diuretics, exchange resins such as sodium polystyrene sulfonate, or dialysis remove it [<a href="?chapter=82#p1271">p. 1271</a>]. Patiromer and sodium zirconium cyclosilicate are potassium binders noted in Ham's.
 
 </details>
 
 <details class="study-self-check" data-check-key="82s:recall-13"><summary>What drives age-related glomerulosclerosis microscopically, how do tubules and arterioles adapt, and why are older kidneys prone to emboli?</summary>
 
-<strong>Nondividing podocytes detach, causing glomerulosclerosis; tubules hypertrophy with diverticula, shunts preserve medullary flow</strong>, and one-fifth of cardiac output brings high embolic exposure. (<a href="?chapter=82#p1272">p. 1272</a>)
+<strong>Nondividing podocytes detach, causing glomerulosclerosis</strong>, while tubules hypertrophy with diverticula and shunts preserve medullary flow [<a href="?chapter=82#p1272">p. 1272</a>]. Because one-fifth of circulating volume passes through the kidney each minute, embolic exposure is high [<a href="?chapter=82#p1273">p. 1273</a>].
 
 </details>
 
@@ -524,7 +524,7 @@ Past-exam questions linked to this chapter (9):
 
 <details class="study-self-check" data-check-key="82s:recall-15"><summary>What mortality and cardiovascular risks accompany dialysis, what are the key pillars of kidney protection, and how do older-donor kidneys compare with staying on dialysis?</summary>
 
-<strong>Dialysis carries 4–5× mortality, 10× CV risk; use SBP <120 mm Hg, RAAS, SGLT2i, finerenone</strong> to preserve function; older-donor transplants beat dialysis. (<a href="?chapter=82#p1275">p. 1275</a>)
+<strong>Dialysis carries four to five times the mortality and 10 times the CV risk</strong> [<a href="?chapter=82#p1275">p. 1275</a>]. Preserve kidney function with systolic BP &lt;120 mm Hg [<a href="?chapter=82#p1275">p. 1275</a>]. Add an ACE inhibitor or ARB, and an SGLT2 inhibitor in diabetic kidney disease [<a href="?chapter=82#p1275">p. 1275</a>]. Finerenone also confers renal protection in diabetic kidney disease (KDIGO / Ham's). Older-donor kidney transplants still outperform staying on dialysis [<a href="?chapter=82#p1275">p. 1275</a>].
 
 </details>
 

@@ -42,7 +42,7 @@ Bacterial meningitis is an acute purulent infection of the subarachnoid space (S
 | :--- | :--- | :--- | :--- |
 | **Opening pressure** | **>180 mmH2O** (in 90%; 20% >400) | Normal or mildly elevated (**100–350 mmH2O**) | Elevated |
 | **White blood cells** | **10–10,000/μL**, **neutrophils predominate**. PMNs >100/μL in 90%. | **25–500/μL**, **lymphocytes** predominate (occasionally several thousand/μL, especially in LCMV/mumps). Exceeds **1000/μL** in 25% of mumps meningitis. Some LCMV cases exceed **1000/μL**. PMNs in **45% of WNV** (can persist a week or longer). | **10–500/μL**, **lymphocytic** pleocytosis |
-| **Red blood cells** | **Absent** in nontraumatic tap | Absent in nontraumatic tap | Absent in nontraumatic tap |
+| **Red blood cells** | **Absent** in nontraumatic tap | | |
 | **Glucose** | **<2.2 mmol/L (<40 mg/dL)** and/or **CSF/serum ratio <0.4** (~60%; <0.6 is low) | Typically **normal** (low in 10–30% of **mumps/LCMV**) | Decreased: **1.1–2.2 mmol/L (20–40 mg/dL)** |
 | **Protein** | **>0.45 g/L (>45 mg/dL)** (in 90%) | Normal or mildly elevated: **0.2–0.8 g/L (20–80 mg/dL)** | Markedly elevated: **1–5 g/L** |
 | **Microbiology / PCR** | **Gram stain >60%**, **culture >80%** (Table 143-2; >70% in text); multiplex PCR detects DNA | Gram stain negative; **CSF PCR** = procedure of choice (culture poor, 30–70%) | **Last tube / pellicle** AFB smear (10–40%); culture gold standard (~50%, 4–8 wk); Xpert MTB/RIF |
@@ -74,7 +74,7 @@ Bacterial meningitis is an acute purulent infection of the subarachnoid space (S
 
 | Pathogen (Table 143-3, pp. 1122–1123) | Definitive IV therapy & duration | Key clinical rules & prophylaxis |
 | :--- | :--- | :--- |
-| ***N. meningitidis*** | **Penicillin G** (20–24 million U/d q4h) or ampicillin if sensitive; **ceftriaxone/cefotaxime** if resistant (**7 days**) | **Chemoprophylaxis** for index case + **close contacts** (oropharyngeal secretion exposure: household, kissing, shared drinks/cigarettes, intubation; NOT brief casual contact): **rifampin 600 mg q12h × 2 d** (avoid in pregnancy), OR single-dose **azithromycin 500 mg PO**, OR **ceftriaxone 250 mg IM** |
+| ***N. meningitidis*** | **Penicillin G** (20–24 million U/d q4h) or ampicillin if sensitive; **ceftriaxone/cefotaxime** if resistant. Treat **7 days** | **Chemoprophylaxis** for index case + **close contacts** (household, kissing, sharing toys, beverages, or cigarettes [p. 1122]). **Rifampin 600 mg q12h × 2 d** (avoid in pregnancy). Or single-dose **azithromycin 500 mg PO** or **ceftriaxone 250 mg IM** |
 | ***S. pneumoniae*** | Penicillin MIC (μg/mL): <0.06 sensitive (Penicillin G), >0.12 resistant. Cephalosporin MIC (μg/mL): ≤0.5 sensitive (ceftriaxone/cefotaxime). Cephalosporin MIC (μg/mL): 1 intermediate, ≥2 resistant. **Cephalosporin MIC (μg/mL) >1: add vancomycin** (with ceftriaxone/cefotaxime/cefepime). Rifampin may be added for synergy (never monotherapy). IV course: **2 weeks**. | Perform **repeat LP at 24–36 h** to document CSF sterilization. Failure to sterilize = presumptive resistance. **Intraventricular** vancomycin is preferred over intrathecal |
 | ***L. monocytogenes*** | **Ampicillin (≥3 weeks)** + **gentamicin** (2 mg/kg load, then 7.5 mg/kg/d q8h) if critically ill | Penicillin allergy alternative: **TMP-SMX** (TMP 10–20 / SMX 50–100 mg/kg/d q6h) |
 | ***Staphylococci*** | MSSA: **nafcillin** (12 g/d q4h); MRSA / PCN allergy: **vancomycin** | Monitor CSF; if not sterile at **48 h** on IV vancomycin, add **intraventricular or intrathecal vancomycin 20 mg once daily** |
@@ -174,7 +174,7 @@ Immediate LP without CT/MRI is safe only if the patient is <strong>immunocompete
 
 <details class="study-self-check" data-check-key="h143:recall-4"><summary>Who needs meningococcal chemoprophylaxis, and what are the three adult regimens?</summary>
 
-<strong>The index case and close contacts with oropharyngeal secretion exposure</strong> (household members, kissing, sharing drinks/utensils/cigarettes, intubation—NOT casual brief contacts such as a 5-min taxi ride). Adult regimens: <strong>rifampin 600 mg q12h × 2 days</strong> (avoid in pregnancy), single-dose <strong>azithromycin 500 mg PO</strong>, or single-dose <strong>ceftriaxone 250 mg IM</strong>. (Harrison 22e, p. 1122)
+<strong>The index case and close contacts with oropharyngeal secretion exposure</strong> (household members, kissing, sharing toys, beverages, or cigarettes). Adult regimens: <strong>rifampin 600 mg q12h × 2 days</strong> (avoid in pregnancy), single-dose <strong>azithromycin 500 mg PO</strong>, or single-dose <strong>ceftriaxone 250 mg IM</strong>. [<a href="?chapter=H143#p1122">p. 1122</a>]
 
 </details>
 

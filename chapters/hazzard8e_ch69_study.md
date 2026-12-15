@@ -136,7 +136,7 @@ Several supplements and hormones have failed to relieve fatigue. Protein supplem
 
 ### Pharmacologic options and precautions
 
-**Avoid strongly anticholinergic antidepressants.** When depression contributes to fatigue, choose agents carefully for adverse-effect risk. The American Geriatrics Society (AGS) Beers Criteria warn against amitriptyline, nortriptyline, and paroxetine. Lifting energy at the cost of confusion or falls defeats the patient's goal.
+**Avoid strongly anticholinergic antidepressants.** When depression contributes to fatigue, choose agents carefully for adverse-effect risk. Strongly anticholinergic antidepressants listed by the American Geriatrics Society (AGS) Beers Criteria include examples such as amitriptyline, nortriptyline, and paroxetine. Lifting energy at the cost of confusion or falls defeats the patient's goal.
 
 **Psychostimulants should not be used in known cardiovascular disease or arrhythmias.** In palliative care, methylphenidate or modafinil may be considered, though no geriatric starting dose is given. Methylphenidate reduced fatigue in older men with prostate cancer aged 52 to 94. However, hypertension and tachycardia caused withdrawals.
 
@@ -152,7 +152,7 @@ no: Avoid psychostimulants, protein supplements, testosterone, and thyroid hormo
 
 > Current practice (not the book): For cancer-related fatigue, guidelines advise against L-carnitine, antidepressants, wakefulness agents such as modafinil, or routine psychostimulants. Offer exercise or cognitive behavioral therapy, and consider corticosteroids near end of life — American Society of Clinical Oncology–Society for Integrative Oncology guideline (Bower et al., J Clin Oncol), 2024.
 
-<p class="section-sources">Sources: <a href="?chapter=69#p1071">Hazzard p. 1071</a>, <a href="?chapter=69#p1073">1073</a></p>
+<p class="section-sources">Sources: <a href="?chapter=69#p1071">Hazzard p. 1071</a>, <a href="?chapter=69#p1073">1073</a>; AGS Beers Criteria, 2023</p>
 
 ## Evaluating breathlessness
 
@@ -275,11 +275,7 @@ Before proposing a drug or device, ask patients to rank survival, function, cogn
 
 **Priorities can shift overnight.** An 86-year-old man with advanced COPD wanted days with family without intubation or intensive care unit (ICU) care. He accepted BiPAP during diuresis and felt immediate relief. After seeing his family, he found the mask suffocating the next morning and asked to stop it.
 
-Clear goals guide both starting and stopping burdensome care. At follow-up, ask how symptoms affect daily life and comfort:
-
-- Dressing and speaking
-- Sleep and daytime drowsiness
-- Fear and caregiver strain
+Clear goals guide both starting and stopping burdensome care. Evaluate at regular intervals whether the management plan remains concordant with the patient's wishes [<a href="?chapter=69#p1075">p. 1075</a>].
 
 <p class="section-sources">Sources: <a href="?chapter=69#p1074">Hazzard p. 1074–1075</a>.</p>
 
@@ -456,7 +452,7 @@ Clear goals guide both starting and stopping burdensome care. At follow-up, ask 
 
 | Topic | Hazzard | Ham's |
 | --- | --- | --- |
-| **Fatigue pharmacotherapy** | Emphasizes multicomponent nonpharmacologic therapy; notes mixed evidence and cardiovascular restrictions for methylphenidate/modafinil (steroids not recommended in text) | Lists **methylphenidate** first-line and **steroids** second-line for fatigue in serious illness (Table 14.1), alongside nonpharmacologic care and treating underlying causes |
+| **Fatigue pharmacotherapy** | Emphasizes multicomponent nonpharmacologic therapy; notes mixed evidence and cardiovascular restrictions for methylphenidate/modafinil (steroids for fatigue are not discussed in Hazzard) | Lists **methylphenidate** first-line and **steroids** second-line for fatigue in serious illness (Table 14.1), alongside nonpharmacologic care and treating underlying causes |
 
 <p class="section-sources">Sources: Ham's 8e, p. 129</p>
 

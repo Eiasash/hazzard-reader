@@ -230,9 +230,9 @@ Many LGBT older adults sustain resilient informal caregiving networks of partner
 
 Older adults encounter human immunodeficiency virus and acquired immunodeficiency syndrome (**HIV/AIDS**) as patients or caregivers. Transmission risks match younger adults, with particularly high rates among LGBT older adults and marginalized transgender groups. Many newly diagnosed older adults are "late testers" who lived with undiagnosed HIV for years. Late diagnosis brings immediate medical and psychosocial challenges.
 
-Although older adults visit physicians frequently, they are **less likely to discuss sexual behavior** with clinicians. Never assume an older patient lacks sexual health needs or that family members know an HIV diagnosis. Social workers protect confidentiality, educate patients, and strengthen medical and informal care. They also coordinate respite, home health, hospice, counseling, and financial aid.
+Although older adults visit physicians frequently, they are **less likely to discuss sexual behavior** with clinicians. Because late-diagnosed older adults face immediate clinical challenges, clinicians should avoid overlooking sexual health in older patients. Social workers help identify older HIV/AIDS patients, educate patients, strengthen medical and informal care, and coordinate respite, home health, hospice, counseling, and financial aid.
 
-<p class="section-sources">Sources: <a href="?chapter=20#p281">Hazzard p. 281–283</a>; Harrison 22e, pp. 66–67</p>
+<p class="section-sources">Sources: <a href="?chapter=20#p281">Hazzard p. 281–283</a></p>
 
 ## Abuse, neglect, cognitive impairment, mental health, and substance misuse
 
@@ -333,8 +333,6 @@ Social workers identify concrete exposures and harms. They explore the pain, iso
 ## Evolving team-based care models
 
 Gerontologically trained social workers are integral to interprofessional geriatric care. They identify, evaluate, prioritize, and arrange support services. Integrated, value-based models include patient-centered medical homes and population health management. In these models, social workers address the **social determinants of health** that drive clinical needs and costs.
-
-Effective follow-up across every setting tests one practical outcome. Clinicians verify whether the patient can reach appointments, feel safe, obtain meals, or call someone in a crisis. Social workers then feed that practical result back to the care team.
 
 <p class="section-sources">Sources: <a href="?chapter=20#p285">Hazzard p. 285</a></p>
 

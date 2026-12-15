@@ -175,7 +175,7 @@ Unilateral ureteral obstruction rarely raises creatinine markedly without CKD or
 
 Older adults develop AKI chiefly from hypovolemia, sepsis, and drug toxicity. Common culprits are NSAIDs, diuretics, ACEIs, ARBs, and antibiotics. **NSAID use doubles AKI risk after age 65**. NSAIDs block afferent arteriolar dilation while ACEIs and ARBs remove efferent arteriolar constriction.
 
-> Current practice (not the book): <span id="ch83s-sglt2-aki" data-practice-ids="mcq-7e475d72d1c6b9b8c726614b" data-reader-metadata="exam"></span>SGLT2 inhibitors cause natriuresis **without raising AKI risk**; in trials they lowered it by 23%. Escitalopram, a selective serotonin reuptake inhibitor, is not a usual AKI culprit and does not impair renal hemodynamics. — KDIGO CKD guideline, 2024.
+> Current practice (not the book): <span id="ch83s-sglt2-aki" data-practice-ids="mcq-7e475d72d1c6b9b8c726614b" data-reader-metadata="exam"></span>SGLT2 inhibitors cause natriuresis **without raising AKI risk**; in trials they lowered it by 23%. — KDIGO CKD guideline, 2024.
 
 ATN follows tubular uptake of toxins like intravenous contrast, chemotherapy, or aminoglycosides. Pigment injury from hemoglobin or myoglobin after trauma, hemolysis, or prolonged seizures also causes ATN. **Tumor lysis syndrome** during lymphoma or leukemia therapy causes AKI with hyperkalemia, hyperphosphatemia, and hyperuricemia.
 
@@ -441,7 +441,7 @@ Rising parathyroid hormone (PTH) begins as early as GFR 40 mL/min. Disturbed ion
 
 However, older female dialysis patients have lower bone mineral content and bone width. Older patients suffer more **bone pain, pathologic fracture, and vascular or metastatic calcification**. Treat secondary hyperparathyroidism with low-phosphate diets and phosphate binders, adding calcimimetics or parathyroidectomy if refractory. Avoid alendronate below an eGFR of 35 mL/min, even after falls.
 
-When a dialysis patient develops acute or chronic crystal arthritis, ask specifically about **vitamin C (ascorbic acid)** supplements. Ascorbic acid metabolizes to oxalate, which uremia and dialysis clear poorly. This triggers synovial calcium oxalate crystal deposition, whereas sevelamer and lanthanum do not supply oxalate.
+When a dialysis patient develops acute or chronic crystal arthritis, ask specifically about **vitamin C (ascorbic acid)** supplements. Ascorbic acid metabolizes to oxalate, which uremia and dialysis clear poorly. This triggers synovial calcium oxalate crystal deposition.
 
 ### Cognition, nutrition, and frailty
 
@@ -554,7 +554,7 @@ no: Deliver comprehensive conservative kidney care with symptom relief and palli
 סעיף 21 אוסר להפסיק טיפול רציף בחולה הנוטה למות אם ההפסקה עלולה לגרום מוות, בין שהוא כשיר ובין שלא. לעומת זאת, סעיף 21 **מתיר להימנע מחידוש טיפול מחזורי** (כגון המודיאליזה), וכן מחידוש טיפול רציף שנפסק שלא במכוון או כדין, בכפוף לסעיפים 15–18.
 
 - **חולה נוטה למות בעל כשרות (סעיפים 5(א), 15):** מכבדים ישירות את רצונו המפורש שלא להאריך חיים, ללא צורך במיופה כוח. עם זאת, יש לעשות מאמץ סביר לשכנעו לקבל חמצן, מזון ונוזלים (גם מלאכותית), טיפולים שגרתיים וטיפול מקל.
-- **חולה נוטה למות שאינו כשיר בסבל משמעותי (סעיפים 5(ב)–(ג), 16):** כשנקבע רצון שלא להאריך חיים (הנחיות מקדימות, מיופה כוח, ועדה או רופא אחראי לפי עמדת קרוב), נמנעים מטיפולי הבעיה חשוכת המרפא. דיאליזה מנויה במפורש לצד החייאה, הנשמה, ניתוח, כימותרפיה והקרנות. מנגד, אין להימנע מטיפול נלווה, מטיפול מקל וממזון ונוזלים גם באופן מלאכותי, אלא בהוריית־נגד רפואית או כשנגרם סבל או נזק.
+- **חולה נוטה למות שאינו כשיר בסבל משמעותי (סעיפים 5(ב)–(ג), 16):** כשנקבע רצון שלא להאריך חיים (הנחיות מקדימות, מיופה כוח, ועדה או רופא אחראי לפי עמדת קרוב), נמנעים מטיפולי הבעיה חשוכת המרפא. דיאליזה מנויה במפורש לצד החייאה, הנשמה, ניתוח, כימותרפיה והקרנות. מנגד, אין להימנע מטיפול נלווה, מטיפול מקל וממזון ונוזלים גם באופן מלאכותי, ללא חריג בסעיף זה (ראו להלן לגבי נוזלים בשלב הסופי והנחיות הוועדה הארצית למזון ונוזלים).
 - **חולה בשלב סופי שאינו כשיר (תוחלת חיים עד שבועיים, סעיף 17):** בסבל משמעותי ובהיעדר רצון להארכת חיים נמנעים מכל טיפול, לרבות נלווה. חריג יחיד הוא מתן נוזלים (אף מלאכותית), שאין להימנע ממנו אלא אם הרופא האחראי קבע שנוזלים גורמים סבל או נזק.
 
 #### חובת הטיפול המקל, הנחיות מקדימות, ייפוי כוח ומחלוקות
@@ -587,7 +587,7 @@ no: Deliver comprehensive conservative kidney care with symptom relief and palli
 
 <details class="study-self-check" data-check-key="83s:recall-4"><summary>How does dietary protein restriction differ by CKD stage in Hazzard vs KDIGO 2024, and how is pre-dialysis hyperphosphatemia managed?</summary>
 
-<strong>Hazzard: 0.5–0.6 (0.3–0.4) g/kg/d in stages 4–5</strong> may reduce ESKD progression, requiring monitoring against malnutrition (KDIGO 2024: 0.8 in G3–G5); treat phosphate with diet, binders, calcitriol. (<a href="?chapter=83#p1280">p. 1280</a>)
+Hazzard notes low-protein diets do not appear to reduce ESKD progression in nondiabetic CKD stage 3 or lower [<a href="?chapter=83#p1280">p. 1280</a>]. In CKD stages 4–5, low-protein (0.5–0.6 g/kg/day) or very low-protein (0.3–0.4 g/kg/day) diets may reduce ESKD progression [<a href="?chapter=83#p1280">p. 1280</a>]. Regular monitoring is required to prevent malnourishment [<a href="?chapter=83#p1280">p. 1280</a>]. KDIGO suggests maintaining protein intake at 0.8 g/kg/day in adults with CKD G3–G5. Hyperphosphatemia is managed with a low-phosphate diet, adding oral phosphate binders if diet fails [<a href="?chapter=83#p1280">p. 1280</a>]. Active vitamin D analogs such as calcitriol are reserved with great care for elevated PTH unresponsive to vitamin D due to hypercalcemia and hyperphosphatemia risk [<a href="?chapter=83#p1280">p. 1280</a>].
 
 </details>
 

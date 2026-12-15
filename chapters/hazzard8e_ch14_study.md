@@ -426,7 +426,7 @@ Use <strong>MACE, ACE Consult Service, or ACE Tracker (with e-geriatrician)</str
 
 <details class="study-self-check" data-check-key="14s:12"><summary>Which three steps distinguish STEADI from generic advice to be careful?</summary>
 
-<strong>Screen for fall risk, assess modifiable contributors, and intervene directly</strong>, because screening alone without targeted risk intervention does not prevent falls. (p. 202)
+<strong>Screen for fall risk, assess modifiable contributors, and intervene directly</strong> as a coordinated approach shown to reduce falls [<a href="?chapter=14#p202">p. 202</a>].
 
 </details>
 

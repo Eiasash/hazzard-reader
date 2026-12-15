@@ -67,7 +67,7 @@ Core features are **acute onset (hours to days) with 24-hour fluctuation** (conf
 
 <div hidden data-study-aid="CAM criteria" data-reader-metadata="study-aid"></div>
 
-Simultaneously confirm delirium, hunt life-threatening triggers, and ensure safety. Stop psychoactives (taper regular benzodiazepines), treat continuous pain with **scheduled around-the-clock analgesia** plus rescues, and order a complete blood count, electrolytes, calcium and glucose, renal and liver panels, urinalysis and a search for occult infection (add thyroid tests, vitamin B12, cortisol, toxicology, ammonia, electrocardiogram, chest radiograph or arterial blood gas selectively). **Advanced tests (lumbar puncture [LP], brain CT/MRI, and EEG have low overall diagnostic yield and are probably indicated in <5%–10% of delirium cases, p. 885):**
+Simultaneously confirm delirium, hunt life-threatening triggers, and ensure safety. Stop or minimize psychoactives (taper regular benzodiazepines), and order a complete blood count, electrolytes, calcium and glucose, renal and liver panels, urinalysis and a search for occult infection (add thyroid tests, cyanocobalamin, cortisol, toxicology, ammonia, electrocardiogram, chest radiograph or arterial blood gas selectively). **Advanced tests (lumbar puncture [LP], brain CT/MRI, and EEG have low overall diagnostic yield and are probably indicated in <5%–10% of delirium cases, p. 885):**
 - **LP:** Febrile delirium with suspected meningitis/encephalitis (not systemic fever alone).
 - **Brain CT/MRI:** New focal neurologic signs (tremor/asterixis can be delirium itself), head trauma, or unexplained delirium.
 - **EEG:** Most commonly ordered to detect subclinical seizures or differentiate delirium from nonorganic psychiatric conditions (plays a limited role; 17% false-negative and 22% false-positive rates for distinguishing delirious from nondelirious patients, p. 885).
@@ -107,7 +107,7 @@ Figure 58-2 (p. 887): flowchart for suspected delirium, from baseline and screen
 
 **Primary prevention** (up to 50% preventable): the interdisciplinary **Hospital Elder Life Program (HELP)** targets 7 risk factors—cognition, immobility, psychoactives, sleep, vision, hearing, dehydration—and this targeted protocol cut delirium **40%** in a controlled trial (proactive hip-fracture geriatric consultation also cut it **40%** in a randomized trial).
 
-**Nonpharmacologic care is first-line** for every delirious patient: reorientation, glasses/hearing aids, early mobility, family presence/sitters, quiet rooms, and daily removal of unneeded catheters/lines (keep cardiac monitoring after myocardial infarction when indicated). Avoid physical restraints (in Israel, Circular 15/2009 permits restraint only as last resort, forbids it in competent objecting adults, caps orders at **8 hours**, requires department-head approval >24 hours, and mandates 2-hourly nursing checks). The 3-part **nonpharmacologic sleep protocol** (warm milk/herbal tea, relaxation music, back massage) cut hospital sleeping-pill use from **54% to 31%**.
+**Nonpharmacologic care is first-line** for every delirious patient: reorientation, glasses/hearing aids, early mobility, family presence/sitters, quiet rooms, and minimizing immobilizing equipment such as bladder catheters. Avoid physical restraints (in Israel, Circular 15/2009 permits restraint only as last resort, forbids it in competent objecting adults, caps orders at **8 hours**, requires department-head approval >24 hours, and mandates 2-hourly nursing checks). The 3-part **nonpharmacologic sleep protocol** (warm milk/herbal tea, relaxation music, back massage) cut hospital sleeping-pill use from **54% to 31%**.
 
 Table 58-5 (p. 888): what to do for each of the seven delirium risk factors.
 
@@ -118,7 +118,7 @@ Table 58-5 (p. 888): what to do for each of the seven delirium risk factors.
 
 ## Pharmacologic treatment
 
-Reserve drugs **strictly as last resort** for severe agitation threatening safety or vital therapies (not for hypoactive delirium, nighttime mumbling, or untreated pain). Trials show no consistent benefit of antipsychotics (including ICU haloperidol/ziprasidone) on duration, length of stay, or mortality; all carry increased **mortality in dementia** and should be avoided in Parkinson disease and Lewy body dementia (where clozapine/quetiapine carry lowest motor risk; clozapine risks agranulocytosis).
+Reserve drugs **strictly as last resort** when delirium symptoms would interrupt needed medical therapies or endanger the safety of the patient or others. Trials show no consistent benefit of antipsychotics (including ICU haloperidol/ziprasidone) on duration, length of stay, or mortality; all carry increased **mortality in dementia** and should be avoided in Parkinson disease and Lewy body dementia (where clozapine/quetiapine carry lowest motor risk; clozapine risks agranulocytosis).
 
 | Antipsychotic | Starting dose & titration | 24-hour max & key cautions |
 |---|---|---|
@@ -127,7 +127,7 @@ Reserve drugs **strictly as last resort** for severe agitation threatening safet
 | **Olanzapine** | 2.5 mg | **10 mg**/24 h max; weight gain, hyperglycemia |
 | **Risperidone** | 0.25–0.5 mg | **1.5 mg**/24 h max; EPS at higher doses |
 
-**Benzodiazepines** worsen delirium and are avoided except as **first-line for seizures or alcohol/drug withdrawal** (confirm last drink while excluding head injury) and refractory terminal agitation. In ventilated ICU patients, **dexmedetomidine** shortens delirium and ICU stay and helps haloperidol-resistant agitation (melatonin/ramelteon trials are mixed).
+**Benzodiazepines** worsen delirium and are avoided except as **treatment of choice for seizures or alcohol- and medication-related withdrawal syndromes** and refractory terminal agitation. In ventilated ICU patients, **dexmedetomidine** shortens delirium and ICU stay and helps haloperidol-resistant agitation (melatonin/ramelteon trials are mixed).
 
 > Current practice (not the book): The American Psychiatric Association (APA) limits antipsychotics to significant distress or risk of harm and advises against melatonin/ramelteon; the Society of Critical Care Medicine (SCCM) suggests dexmedetomidine over propofol for ICU sedation — APA delirium guideline, 2025; SCCM PADIS focused update, 2025.
 
@@ -179,7 +179,7 @@ Figure 58-2 (p. 887): the delirium work-up and treatment algorithm with starting
 
 ## Israeli context
 
-<p dir="rtl"><strong>מוסקול (Muscol):</strong> תכשיר ללא מרשם המכיל פרצטמול ו<strong>אורפנדרין</strong> (אנטיכולינרגי ומטשטש) — גורם דליריום ושקיעה בהכרה. <strong>במחלקה:</strong> משרד הבריאות ממליץ על CAM ובירור חמצון, כאב, עצירות ואצירת שתן; בדמנציה מתקדמת כאב מתבטא בצעקות, מיעוט אכילה או אפתיה, ואנטיפסיכוטי נשקל רק בסכנה, הפרעה לטיפול או הזיות הגורמות סבל.</p>
+<p dir="rtl"><strong>במחלקה:</strong> משרד הבריאות ממליץ על CAM ובירור חמצון, כאב, עצירות ואצירת שתן; בדמנציה מתקדמת כאב מתבטא בצעקות, מיעוט אכילה או אפתיה, ואנטיפסיכוטי נשקל רק בסכנה, הפרעה לטיפול או הזיות הגורמות סבל.</p>
 
 <p class="section-sources" dir="rtl">מקורות: <a href="https://me.health.gov.il/older-adult/keep-me-healthy/common-conditions/delirium/">משרד הבריאות, דליריום (9.10.2024)</a> · <a href="https://www.gov.il/BlobFolder/generalpage/delirium-guide/he/Delirium.pdf">עלון וולפסון</a> · <a href="https://www.ima.org.il/main/EditClinicalInstruction.aspx?ClinicalInstructionId=2706">הר״י, טיפול פליאטיבי בדמנציה (2026)</a></p>
 
@@ -191,13 +191,13 @@ Figure 58-2 (p. 887): the delirium work-up and treatment algorithm with starting
 
 <p class="study-question-row"><a href="?chapter=bank&amp;q=mcq-729fbafd5c19ea7d160566e7"><span>September 2024 Q6</span> Global EEG slowing</a> <a class="study-source-link" href="?chapter=58#p880" aria-label="exam reference, p880">p880</a></p>
 
-<p class="study-question-row"><a href="?chapter=bank&amp;q=mcq-6b6488b782c2b2fe03cb2ac8"><span>June 2025 Q33</span> Dopaminergic activity</a> <a class="study-source-link" href="?chapter=58#p880" aria-label="exam reference, p880">p880</a></p>
+<p class="study-question-row"><a href="?chapter=bank&amp;q=mcq-6b6488b782c2b2fe03cb2ac8"><span>June 2025 Q33</span> Dopaminergic activity</a> <a class="study-source-link" href="?chapter=58#p881" aria-label="exam reference, p881">p881</a></p>
 
 <p class="study-question-row"><a href="?chapter=bank&amp;q=mcq-b14f606286b7110d9c822ade"><span>June 2026 Q40</span> Subsequent cognitive decline</a> <a class="study-source-link" href="?chapter=58#p880" aria-label="exam reference, p880">p880</a></p>
 
 <details class="study-self-check" data-check-key="58s:recall-1"><summary>What are the characteristic EEG finding and neurotransmitter changes in delirium?</summary>
 
-<strong>Generalized slowing of cortical background (alpha) activity</strong> with elevated dopamine, reduced acetylcholine (or imbalance), and increased or decreased serotonin from global functional derangement. (<a href="?chapter=58#p880">p. 880</a>)
+<strong>Generalized slowing of cortical background (alpha) activity</strong> occurs on EEG [<a href="?chapter=58#p880">p. 880</a>]. Neurotransmitter abnormalities involve elevated dopamine, reduced acetylcholine (or imbalance), and increased or decreased serotonin [<a href="?chapter=58#p881">p. 881</a>].
 
 </details>
 

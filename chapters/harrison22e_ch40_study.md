@@ -39,7 +39,7 @@ In older adults, **impaired cough** drives retained secretions, aspiration, atel
 
 ## Chronic cough with a normal chest radiograph and symptom-based therapy
 
-Although **ACE inhibitors, postnasal drainage, GERD, and asthma** are classically cited as >90% of chronic cough with a normal chest radiograph, clinical experience shows many patients have **eosinophilic bronchitis** or **cough hypersensitivity syndrome**—so avoid premature diagnostic closure (p. 273).
+Although **ACE inhibitors, postnasal drainage, GERD, and asthma** are classically cited as >90% of chronic cough with a normal chest radiograph, clinical experience does not support that contention, and a distinct **cough hypersensitivity syndrome** has emerged [p. 273].
 
 | Cause with normal CXR (pp. 273–274) | Key mechanism & bedside clues | Diagnostic confirmation | First-line therapy |
 | :--- | :--- | :--- | :--- |

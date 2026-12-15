@@ -165,7 +165,7 @@ Immediate care removes excess clothing, cools the skin, and supports circulation
 
 Standing reduces venous return, normally offset by higher heart rate and vascular tone. Stiff ventricles or blunted baroreceptors reduce tolerance for meals, fluid loss, or vasodilators. Meals change blood pressure negligibly in most healthy older adults, yet frail patients may develop postprandial hypotension with confusion or syncope.
 
-Significant **orthostatic hypotension** is uncommon in healthy aging and warrants searching for drugs, depletion, or disease. Classic orthostatic hypotension is a sustained ≥20 mm Hg systolic or ≥10 mm Hg diastolic drop within 3 minutes of standing (Hazzard Table 77-1, p. 1193). In patients with supine hypertension, a ≥30 mm Hg systolic fall is commonly used to define orthostatic hypotension (2011 international consensus statement, as applied in Wieling et al., Lancet Neurol 2022).
+Significant **orthostatic hypotension** is uncommon in healthy aging and warrants searching for drugs, depletion, or disease. Classic orthostatic hypotension is a sustained ≥20 mm Hg systolic or ≥10 mm Hg diastolic drop within 3 min of standing (Hazzard Table 77-1) [<a href="?chapter=77#p1194">p. 1194</a>]. In patients with supine hypertension, a ≥30 mm Hg systolic fall is commonly used to define orthostatic hypotension (2011 international consensus statement, as applied in Wieling et al., Lancet Neurol 2022).
 
 > Current practice (not the book): Cool classic heatstroke with water spray, fans, and ice packs to neck, axillae, and groin. Stop at 38–39°C; ice-water immersion is best established for young exertional heatstroke — Harrison 22e, p. 3775, 2025.
 

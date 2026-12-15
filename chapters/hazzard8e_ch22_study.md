@@ -113,7 +113,7 @@ Long-term PPIs roughly **double the risk** of *Clostridioides difficile* and rai
 - Acute interstitial nephritis (AIN)
 - Clopidogrel inhibition via cytochrome P450 2C19 (CYP2C19)
 
-Meta-analyses show no rise in community-acquired pneumonia hospitalization, though Beers 2023 lists pneumonia and gastrointestinal malignancies. Worsening chronic obstructive pulmonary disease (COPD) is not a PPI harm. In most patients on twice-daily dosing, consider **stepping down** to once daily. Trial deprescribing when no definitive indication exists, warning of transient rebound acid.
+Meta-analyses show no rise in community-acquired pneumonia hospitalization, though Beers 2023 lists pneumonia and gastrointestinal malignancies. In most patients on twice-daily dosing, consider **stepping down** to once daily. Trial deprescribing when no definitive indication exists, warning of transient rebound acid.
 
 Continue long-term PPI therapy when a definitive high-risk indication exists. Key maintenance indications include:
 

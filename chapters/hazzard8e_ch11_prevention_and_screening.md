@@ -158,7 +158,7 @@ Although prostate-specific antigen (PSA) testing is frequently performed, there 
 
 and consideration of life expectancy (typically greater than 10–15 years), and recommend against screening in men older than 70 years old (see Table 11-1) *[sic — the book’s own Table 11-1, p162, gives ACS as men age 50 and older with life expectancy >10 y; the >10–15 y life expectancy is the AUA entry]*. The authors do not recommend routine screening for prostate cancer in older men based on the available evidence.
 
-> Current practice (not the book): Israel’s Ministry of Health advises against routine population PSA screening. A man and his physician can decide about testing in light of his personal and family history. <span class="inline-cite-group">(<a href="https://www.gov.il/BlobFolder/reports/prostate-cancer-2024/he/files_publications_units_ICDC_prostate-cancer-2024.pdf#page=3">MoH</a>)</span>
+> Current practice (not the book): Israel’s Ministry of Health prostate cancer report notes that the decision on PSA as a screening test rests on the man’s medical and family history as a shared decision with his physician (recommendations against routine population screening cited there come from bodies such as the USPSTF). <span class="inline-cite-group">(<a href="https://www.gov.il/BlobFolder/reports/prostate-cancer-2024/he/files_publications_units_ICDC_prostate-cancer-2024.pdf#page=3">MoH</a>)</span>
 
 ## TARGETING TREATMENT FOR ASYMPTOMATIC CHRONIC CONDITIONS
 

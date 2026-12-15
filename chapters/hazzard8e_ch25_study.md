@@ -109,7 +109,7 @@ Most clinical practice guidelines come from narrowly designed single-disease RCT
 
 In cardiovascular guidelines, fewer than **15%** of recommendations rest on the highest level of trial evidence. Complex geriatric decisions are often organized around the 5Ms of geriatrics:
 
-- Mentation
+- Mind
 - Medication
 - Mobility
 - Multicomplexity
@@ -126,7 +126,7 @@ yes: Prioritize short-term quality of life, urgent symptom control, advance care
 no: If multimorbidity, functional impairment, or high treatment burden is present, shift to goal-directed Patient Priorities Care to weigh trade-offs (p. 350); otherwise apply single-disease clinical practice guidelines with structured self-management support (p. 349)
 ```
 
-<p class="section-sources">Sources: <a href="?chapter=25#p349">Hazzard p. 349–350</a>; Harrison 22e, p. 29 (cardiovascular guideline evidence)</p>
+<p class="section-sources">Sources: <a href="?chapter=25#p349">Hazzard p. 349–350</a>; Harrison 22e, p. 29 (cardiovascular guideline evidence); Ham's 8e, ch. 7, p. 55 (5Ms)</p>
 
 ## Disease-specific self-management support
 
@@ -283,7 +283,7 @@ Higher treatment burden is associated with **poor medication adherence and morbi
 Inventory all four treatment-burden domains: self-management tasks, medications, appointments, and procedures (p. 355)
 Screen for cognitive or functional impairment and caregiver strain that reduce everyday capacity (p. 355)
 Does daily treatment complexity exceed patient and caregiver capacity (p. 355)?
-yes: Simplify regimens, reconcile conflicting specialist advice, and remove low-priority tasks to prevent nonadherence and harm (p. 355)
+yes: Simplify regimens, reconcile conflicting specialist advice, and remove low-priority tasks to prevent nonadherence and harm [p. 358]
 no: Maintain collaborative self-management support linked to the ambulatory care team (p. 349)
 ```
 
