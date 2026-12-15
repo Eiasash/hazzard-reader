@@ -690,7 +690,7 @@ Past-exam questions linked to this chapter (14):
 
 <details class="study-self-check" data-check-key="81s:recall-16"><summary>Which local and systemic adverse effects are linked to long-term inhaled corticosteroids, and how do falls and upper gastrointestinal bleeding fit?</summary>
 
-<strong>Local: dysphonia, candidiasis; systemic: skin bruising, cataracts, and falls (from bone/vision loss).</strong> Pneumonia increases 1.2–1.6-fold. Doses above 1000 µg/day fluticasone-equivalent accelerate bone loss. [<a href="?chapter=81#p1251">p. 1251</a>, <a href="?chapter=81#p1253">1253–1254</a>]
+<strong>Local: dysphonia, candidiasis; systemic: skin bruising, cataracts, and falls (from bone/vision loss).</strong> Pneumonia increases 1.2–1.6-fold. Doses above 1000 µg/day fluticasone-equivalent accelerate bone loss. Upper gastrointestinal bleeding is not a listed adverse effect [<a href="?chapter=81#p1251">p. 1251</a>, <a href="?chapter=81#p1253">1253–1254</a>].
 
 </details>
 

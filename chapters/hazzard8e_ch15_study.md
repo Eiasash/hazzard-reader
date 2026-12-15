@@ -487,7 +487,7 @@ Figure 15-2 (p. 211): the 4AT items with their points and score bands, and the R
 
 <details class="study-self-check" data-check-key="15s:recall-10"><summary>How do the three mechanisms of fall injury differ, and what cord syndrome results from cervical hyperextension?</summary>
 
-<strong>Predisposing risks, impaired protective responses, and injury-severity amplifiers</strong> drive fall risk, impact, and harm; Hazzard prints spinal cord contusion (anterior cord syndrome) with cervical stenosis and degenerative disc disease, whereas hyperextension classically causes central cord syndrome. [[pp. 215–216](?chapter=15#p215)]
+<strong>Predisposing risks, impaired protective responses, and injury-severity amplifiers</strong> drive fall risk, impact, and harm, with cervical spinal stenosis and degenerative disc disease amplifying spinal cord contusion [<a href="?chapter=15#p215">p. 215</a>]. In degenerative cervical spine disease, hyperextension injuries can compress the cord and cause central cord syndrome with arm weakness exceeding leg weakness.
 
 </details>
 

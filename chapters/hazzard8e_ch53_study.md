@@ -513,7 +513,7 @@ Advancing past level 2 requires walking 46 m or climbing 12 to 14 stairs. Level 
 
 <details class="study-self-check" data-check-key="53s:recall-4"><summary>How does fracture pattern guide surgical implant choice across Garden I–II, Garden III–IV, intertrochanteric, and subtrochanteric fractures?</summary>
 
-<strong>Nondisplaced femoral-neck fractures (Garden I–II) undergo internal fixation, whereas displaced fractures (Garden III–IV) usually receive arthroplasty</strong> (Bhandari &amp; Swiontkowski, NEJM) [<a href="?chapter=53#p794">p. 794</a>]. AAOS recommends cemented femoral stems for femoral-neck arthroplasty (AAOS). Stable intertrochanteric fractures receive a sliding hip screw or cephalomedullary device (AAOS). Unstable intertrochanteric, reverse-obliquity, and subtrochanteric fractures receive a cephalomedullary device (AAOS).
+<strong>Nondisplaced femoral-neck fractures undergo in situ fixation (or non–weight bearing), whereas displaced fractures usually receive arthroplasty [<a href="?chapter=53#p794">p. 794</a>].</strong> In the Garden classification, types I–II are nondisplaced or impacted and types III–IV are displaced. The American Academy of Orthopaedic Surgeons (AAOS) recommends cemented femoral stems for femoral-neck arthroplasty. Stable intertrochanteric fractures receive a sliding hip screw or cephalomedullary device. Unstable intertrochanteric, reverse-obliquity, and subtrochanteric fractures receive a cephalomedullary device.
 
 </details>
 

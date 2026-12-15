@@ -629,13 +629,13 @@ Table 87-9 (pp. 1373–1374): dose, side effects, onset and mechanism of every l
 
 <details class="study-self-check" data-check-key="87s:recall-3"><summary>Which age-related colonic structural, neural, and hormonal changes predispose older adults to constipation?</summary>
 
-<strong>Left-colonic collagen increases and inhibitory nerve input to the circular muscle declines with age [<a href="?chapter=87#p1356">pp. 1356–1357</a>].</strong> Individuals over age 60 have higher beta-endorphin binding in the gut wall, and circular-muscle decline occurs earlier in women [<a href="?chapter=87#p1357">p. 1357</a>].
+<strong>Left-colonic collagen increases and inhibitory nerve input to the circular smooth muscle declines with age [<a href="?chapter=87#p1356">pp. 1356–1357</a>].</strong> Individuals over age 60 have higher beta-endorphin binding in the gut wall [<a href="?chapter=87#p1357">p. 1357</a>]. This decline in inhibitory junction potentials occurs earlier in women than in men [<a href="?chapter=87#p1357">p. 1357</a>].
 
 </details>
 
 <details class="study-self-check" data-check-key="87s:recall-4"><summary>How do rectal dysmotility and pelvic floor dyssynergia differ mechanistically in an older adult who strains without leakage?</summary>
 
-<strong>Rectal dysmotility reduces contractions (14% after disimpaction) with higher compliance and blunted urge, while dyssynergia causes paradoxical contraction or failure to relax the pelvic floor and external anal sphincter [<a href="?chapter=87#p1357">p. 1357</a>].</strong> Anorectal manometry shows &lt;20% relaxation of resting anal sphincter pressure [<a href="?chapter=87#p1358">p. 1358</a>].
+<strong>Rectal dysmotility reduces contractions (elicited in only 14% with a history of rectal impaction) with higher compliance and blunted urge, while dyssynergia causes paradoxical contraction or failure to relax the pelvic floor and external anal sphincter [<a href="?chapter=87#p1357">p. 1357</a>].</strong> Anorectal manometry shows &lt;20% relaxation of resting anal sphincter pressure [<a href="?chapter=87#p1358">p. 1358</a>].
 
 </details>
 
@@ -687,9 +687,9 @@ Table 87-9 (pp. 1373–1374): dose, side effects, onset and mechanism of every l
 
 </details>
 
-<details class="study-self-check" data-check-key="87s:recall-13"><summary>Which laxative has the highest evidence grade in Hazzard, and what signature harms match senna, mineral oil, and bisacodyl?</summary>
+<details class="study-self-check" data-check-key="87s:recall-13"><summary>Which laxative has the highest evidence grade, and what signature harms match senna, mineral oil, and bisacodyl?</summary>
 
-<strong>PEG has Level 1 evidence [<a href="?chapter=87#p1372">p. 1372</a>].</strong> Lactulose and psyllium have Level 2 evidence [<a href="?chapter=87#p1372">p. 1372</a>]. Bisacodyl causes abdominal cramps and suppository rectal burning (electrolyte effect printed as hyperkalemia [sic]) [<a href="?chapter=87#p1373">p. 1373</a>]. Senna causes melanosis coli and mineral oil risks lipid pneumonia (avoid oral mineral oil per AGS Beers Criteria) [<a href="?chapter=87#p1374">p. 1374</a>].
+<strong>Polyethylene glycol (PEG) has Level 1 evidence [<a href="?chapter=87#p1372">p. 1372</a>].</strong> Lactulose and psyllium have Level 2 evidence [<a href="?chapter=87#p1372">p. 1372</a>]. Bisacodyl causes abdominal cramps, incontinence, and rectal burning with daily suppository use [<a href="?chapter=87#p1373">p. 1373</a>]. Senna causes melanosis coli, and oral mineral oil risks lipid pneumonia [<a href="?chapter=87#p1374">p. 1374</a>]. Avoid oral mineral oil in older adults because of aspiration risk (American Geriatrics Society Beers Criteria).
 
 </details>
 
@@ -701,7 +701,7 @@ Table 87-9 (pp. 1373–1374): dose, side effects, onset and mechanism of every l
 
 <details class="study-self-check" data-check-key="87s:recall-15"><summary>Which enemas and suppositories are safest or forbidden in older adults, and how is refractory opioid-induced constipation managed?</summary>
 
-<strong>Tap-water enemas are safest for regular use; avoid soapsuds enemas, and avoid regular phosphate enemas in CKD [<a href="?chapter=87#p1376">p. 1376</a>].</strong> Glycerin is the first-line suppository, followed by bisacodyl [<a href="?chapter=87#p1377">p. 1377</a>]. Refractory opioid-induced constipation adds PAMORAs (naldemedine, naloxegol, methylnaltrexone; alvimopan is used for postoperative ileus) [<a href="?chapter=87#p1378">p. 1378</a>].
+<strong>Tap-water enemas are safest for regular use; avoid soapsuds enemas, and avoid regular phosphate enemas in chronic kidney disease (CKD) [<a href="?chapter=87#p1376">p. 1376</a>].</strong> Glycerin is the first-line suppository, followed by bisacodyl [<a href="?chapter=87#p1377">p. 1377</a>]. Refractory opioid-induced constipation adds peripherally acting μ-opioid receptor antagonists (PAMORAs: naldemedine, naloxegol, alvimopan, and methylnaltrexone) [<a href="?chapter=87#p1378">p. 1378</a>].
 
 </details>
 
