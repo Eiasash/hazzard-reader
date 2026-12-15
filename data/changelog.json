@@ -2,6 +2,13 @@
   "schema": 1,
   "releases": [
     {
+      "version": "v795",
+      "date": "2026-12-15",
+      "changes": [
+        "Question filters take less space. Weak spots, Saved and timed tests follow your filters. Resume finds more saved passages, and Medicines opens faster."
+      ]
+    },
+    {
       "version": "v794",
       "date": "2026-12-15",
       "changes": [
