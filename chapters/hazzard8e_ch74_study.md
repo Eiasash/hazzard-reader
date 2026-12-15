@@ -171,7 +171,7 @@ During acute MI managed with PCI, pair **dual antiplatelet therapy (DAPT: aspiri
 
 In APPRAISE-2, apixaban 5 mg twice daily post-MI increased major bleeding without reducing ischemia. In COMPASS, rivaroxaban 2.5 mg twice daily plus aspirin in stable atherosclerotic cardiovascular disease (ASCVD) cut events. However, major bleeding also increased. Hazzard advises against oral anticoagulation for CHD alone without atrial fibrillation (AF) or deep vein thrombosis (DVT).
 
-> Current practice (not the book): Rivaroxaban 2.5 mg twice daily plus aspirin suits low-bleeding-risk chronic coronary disease. In AF >1 year post-PCI, rivaroxaban alone cuts bleeding versus adding an antiplatelet.
+> Current practice (not the book): Rivaroxaban 2.5 mg twice daily plus aspirin suits high-ischemic-risk chronic coronary disease without high bleeding risk — ESC chronic coronary syndromes guideline. In AF beyond 6 to 12 months post-PCI, full-dose oral anticoagulant monotherapy cuts bleeding and avoids excess mortality versus adding an antiplatelet — ESC chronic coronary syndromes guideline; EPIC-CAD; AQUATIC.
 
 ### Beta-blockers and renin-angiotensin-aldosterone system blockade
 
@@ -205,15 +205,15 @@ Older adults tolerate statins similarly to younger patients. In STOMP, high-dose
 | Bempedoic acid (180 mg daily) | Hepatic adenosine triphosphate (ATP) citrate lyase inhibitor; LDL-C 21 percentage points lower than placebo | Current practice: CLEAR Outcomes (statin intolerance) cut major adverse cardiovascular events 13% (hazard ratio [HR] 0.87); more gout and gallstones; avoid simvastatin >20 mg (Nissen, N Engl J Med 2023; Harrison 22e) |
 | Icosapent ethyl (2 g twice daily) | Purified eicosapentaenoic acid for raised triglycerides | Current practice: the only triglyceride-lowering drug shown to cut cardiovascular events on a statin; after ACS with triglycerides 1.5–5.6 mmol/L on a statin (Harrison 22e; ESC 2023) |
 
-> Current practice (not the book): After ACS, lower LDL-C to <1.4 mmol/L (<55 mg/dL) with a ≥50% fall from baseline (<1.0 mmol/L [<40 mg/dL] after a second event within 2 years). Add ezetimibe if the goal is missed on the maximum tolerated statin after 4–6 weeks, then a PCSK9 inhibitor — ESC acute coronary syndrome guideline, 2023.
+> Current practice (not the book): After ACS, lower LDL-C to <1.4 mmol/L (<55 mg/dL) with a ≥50% fall from baseline (<1.0 mmol/L [<40 mg/dL] after a second event within 2 years). Intensify lipid-lowering therapy during the index ACS hospitalization (or start high-intensity statin plus ezetimibe upfront if monotherapy will not reach goal), recheck LDL-C after 4–6 weeks, and escalate with non-statin therapy as needed — ESC/EAS dyslipidaemias focused update.
 
 ### Lifestyle and cardiac rehabilitation
 
 Older CHD patients carry higher baseline risk. Therefore, absolute prevention benefit rises and number needed to treat (NNT) falls. Control blood pressure and smoking across all ages. **Exercise has no upper age limit**, and cardiac rehabilitation helps establish a sustainable post-event routine.
 
-> Current practice (not the book): In Israel, physicians refer patients to approved institutes for intake, stress testing, and exercise or telerehabilitation. Teams give biweekly feedback and monitor blood pressure, glucose, and lipids.
+> Current practice (not the book): In Israel, physicians refer low-risk patients to approved institutes for intake, stress testing, and exercise or telerehabilitation — Israeli Ministry of Health telerehabilitation circular. Teams give biweekly feedback and monitor blood pressure, glucose, and lipids.
 
-<p class="section-sources">Sources: <a href="?chapter=74#p1139">Hazzard pp. 1139–1143</a>, <a href="?chapter=74#p1147">p. 1147</a>; doses: ESC acute coronary syndrome guideline (Byrne et al., <em>Eur Heart J</em> 2023) and enoxaparin EU summary of product characteristics; nonstatin rows: Harrison 22e pp. 2100, 3251, CLEAR Outcomes (Nissen et al., <em>N Engl J Med</em> 2023).</p>
+<p class="section-sources">Sources: <a href="?chapter=74#p1139">Hazzard pp. 1139–1143</a>, <a href="?chapter=74#p1147">p. 1147</a>; doses: ESC acute coronary syndrome guideline (Byrne et al., <em>Eur Heart J</em> 2023) and enoxaparin EU summary of product characteristics; ESC chronic coronary syndromes guideline (Vrints et al., <em>Eur Heart J</em> 2024); ESC/EAS dyslipidaemias focused update (Mach et al., <em>Eur Heart J</em> 2025); EPIC-CAD (<em>N Engl J Med</em> 2024); AQUATIC (<em>N Engl J Med</em> 2025); telerehabilitation: Israeli Ministry of Health Circular 11/2018; nonstatin rows: Harrison 22e pp. 2100, 3251, CLEAR Outcomes (Nissen et al., <em>N Engl J Med</em> 2023).</p>
 
 ## Catheterization and revascularization
 
@@ -265,9 +265,9 @@ When timely PCI is unavailable, fibrinolysis still saves lives. The Fibrinolytic
 - Head trauma.
 - Dementia (3-fold risk in one study).
 
-> Current practice (not the book): Radial access is the preferred approach. In STEMI with multivessel disease, complete revascularization is recommended at the index PCI or within 45 days; in cardiogenic shock, treat only the culprit artery at the index procedure. Intravascular imaging should be considered to guide PCI. Routine intra-aortic balloon pump is not recommended in shock, whereas temporary mechanical circulatory support with a microaxial flow pump should be considered in selected STEMI cardiogenic shock patients without hypoxic brain injury risk <span class="study-source-link">(ESC HF 2026; ACC/AHA ACS 2025)</span>. Shortening DAPT to 1 or 3–6 months, or de-escalating to clopidogrel, reduces bleeding — ESC acute coronary syndrome guideline, 2023.
+> Current practice (not the book): Radial access is the preferred approach. In STEMI with multivessel disease, complete revascularization is recommended at the index PCI or within 45 days; in cardiogenic shock, treat only the culprit artery at the index procedure. Intravascular imaging should be considered to guide PCI. Routine intra-aortic balloon pump is not recommended in shock, whereas temporary mechanical circulatory support with a microaxial flow pump should be considered in selected STEMI cardiogenic shock patients without hypoxic brain injury risk <span class="study-source-link">(ESC HF 2026; ACC/AHA ACS 2025)</span>. Shortening DAPT to 1 month (high bleeding risk) or 3–6 months (event-free without high ischemic risk), or de-escalating to clopidogrel after the initial month, reduces bleeding — ESC acute coronary syndrome guideline.
 
-<p class="section-sources">Sources: <a href="?chapter=74#p1138">Hazzard p. 1138</a>, <a href="?chapter=74#p1143">pp. 1143–1146</a>; Italian Elderly ACS: Savonitto et al., <em>JACC Cardiovasc Interv</em> 2012.</p>
+<p class="section-sources">Sources: <a href="?chapter=74#p1138">Hazzard p. 1138</a>, <a href="?chapter=74#p1143">pp. 1143–1146</a>; ESC acute coronary syndrome guideline, 2023; Italian Elderly ACS: Savonitto et al., <em>JACC Cardiovasc Interv</em> 2012.</p>
 
 ## Special considerations
 
