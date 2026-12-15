@@ -2598,12 +2598,6 @@
       "sha256": "3695f8e79bcd3bba5d4014080f0298d8e05125657d0b0ec4a9ed66f11dc6e2f0",
       "source": "Hazzard 8e"
     },
-    "question/mcq-1a5d9fad15c87c0f2916d2b8/option/3@8cfa69745edf92e663493464eced2f6b38cde74d45860a929b7efcf2b5bbadba": {
-      "firstSix": "TABLE 58-4 DIFFERENTIAL DIAGNOSIS OF ALTERED",
-      "locator": "p. 886",
-      "sha256": "d9ffefa4817792919a0e7d2e01b58dd93ad6995cce5eeb208c0efad1cf831699",
-      "source": "Hazzard 8e"
-    },
     "question/mcq-228cc867c0ebfb1bbd219b20/option/0@3ec9cf6236b46b37c896d4547e07165cdae1fdda33d8bca5f33d74407c24df1e": {
       "firstSix": "In linear mixed effects model analyses",
       "locator": "section: RESULTS",
@@ -2730,12 +2724,6 @@
       "sha256": "fd1471386133a292c5b1d0a20283fa76df2f5665f653241c4636f0df89634449",
       "source": "Hazzard 8e"
     },
-    "question/mcq-4062961e61fb6205290592dd/option/1@6f2d430f8a541b4cc6ade336f0de9aa169fee0a54413d898c64362334d4857c2": {
-      "firstSix": "Physicians must be cognizant that even",
-      "locator": "p. 890",
-      "sha256": "850a6a14a43396bed192566ede322bd208d623315f861a506a65174819a1878f",
-      "source": "Hazzard 8e"
-    },
     "question/mcq-4d65090c76e08c93f66e2753/option/2@1fd1c6ffbde87a5c00455a826eb2e2b087b5d97d0b1cd8361fb9fd0d79362038": {
       "firstSix": "While cognitive screeners such as the",
       "locator": "p. 867",
@@ -2814,18 +2802,6 @@
       "sha256": "a34ff8c12952e500052fa75774d455e51d17ed1b3ed274bf739cdf3026efe648",
       "source": "Hazzard 8e"
     },
-    "question/mcq-6ab5088fb1947e67e236a286/opening@3912e584a95f25aa664d56fec8f0d99d9a9b373800a89dd8a23bcfdc4f8f5c70": {
-      "firstSix": "Many trials examining the efficacy of",
-      "locator": "p. 889",
-      "sha256": "25d6cbb372ab3d1eda9d9648e18f289e7ae2100abb785e5f8e5da53e19c2144d",
-      "source": "Hazzard 8e"
-    },
-    "question/mcq-6ab5088fb1947e67e236a286/option/2@4eef989926e27918b9343aed7e43de3630febaf464f7b5255210c8934242fbd5": {
-      "firstSix": "Many trials examining the efficacy of",
-      "locator": "p. 889",
-      "sha256": "25d6cbb372ab3d1eda9d9648e18f289e7ae2100abb785e5f8e5da53e19c2144d",
-      "source": "Hazzard 8e"
-    },
     "question/mcq-75e38041467ddc34ddbfc115/key-note@ca8cf1a71548d0948293778ac7d38014b3c69e483b7994af21c7a8436d9854fc": {
       "firstSix": "Moderate Strong Duloxetine 30 Increased GI",
       "locator": "section: TABLE 6",
@@ -2884,18 +2860,6 @@
       "firstSix": "Dementia with Lewy bodies Current consensus",
       "locator": "p. 871",
       "sha256": "eb16a25250ce0e2cca699b2d0bb4c2e9802ea402322aaee99f65741ca4da6191",
-      "source": "Hazzard 8e"
-    },
-    "question/mcq-83997f722dc1b9394be0face/option/0@051367a8e15a4bc5a70274b2e657b4b030ebe6cdf7141ae721b745593d6dab8e": {
-      "firstSix": "TABLE 58-4 DIFFERENTIAL DIAGNOSIS OF ALTERED",
-      "locator": "p. 886",
-      "sha256": "d9ffefa4817792919a0e7d2e01b58dd93ad6995cce5eeb208c0efad1cf831699",
-      "source": "Hazzard 8e"
-    },
-    "question/mcq-83997f722dc1b9394be0face/option/0@56e872ed5e915ecb4ec9c09be910ac51c18650d52f26d68f80b27d37f40a62c8": {
-      "firstSix": "Although perceptual disturbances such as illusions",
-      "locator": "p. 886",
-      "sha256": "5231bf79b2e3432540a155b81cc8e0f792bd4f8e71b32f4dc52c509c5d22bc10",
       "source": "Hazzard 8e"
     },
     "question/mcq-842bf1469714cd818d12049a/option/0@989fbaa9da414746bb4df780194f9bc8f7f02e643dc54a52ab35ddca55de2157": {
@@ -2968,36 +2932,6 @@
       "firstSix": "In older patients with chronic medical",
       "locator": "p. 1102",
       "sha256": "da2e902f5196f83ef733fd3cc7151b11ea9771f32ea02c7d9469c9f163f712d3",
-      "source": "Hazzard 8e"
-    },
-    "question/mcq-9c8e1cf01c5a17bbddfa202f/option/0@1ab8e407db7ed8471b5800b341ebceace59c6bab2ff8f45808edd0279d9ce320": {
-      "firstSix": "5.2 Discontinuation of BRILINTA in Patients",
-      "locator": "section: warnings_and_cautions",
-      "sha256": "eed3a4fce28d59839163b500a7e6d1f20756cccf92f4206f061d71918e901bb9",
-      "source": "guidelines/FDA-label-Brilinta-ticagrelor-openFDA.json"
-    },
-    "question/mcq-9c8e1cf01c5a17bbddfa202f/option/0@96f1e86c546c5a08a762855a61b839c7e56f097bebcfd1cd9a5ad2f99d02ba49": {
-      "firstSix": "TABLE 58-2 MEDICATIONS ASSOCIATED WITH INDUCING",
-      "locator": "p. 883",
-      "sha256": "43eb166c9fea6b7988fd4d0cb4a298c228d3e9c693a677b3ea0b0155e66ed970",
-      "source": "Hazzard 8e"
-    },
-    "question/mcq-9c8e1cf01c5a17bbddfa202f/option/1@64b5d822092fef3cbfa7f3bf812b6340f1793f3e43725fb2b8d20c7ca3d8553c": {
-      "firstSix": "Nonbenzodiazepine benzodiazepine receptor agonist hypnotics including",
-      "locator": "p. 883",
-      "sha256": "05f9e18e28eed2fa4bd6500a0c0ae5d15897e6e19cd6a04f9b50c0ec4d179cd9",
-      "source": "Hazzard 8e"
-    },
-    "question/mcq-9c8e1cf01c5a17bbddfa202f/option/1@eb2e9a7620af19d7a428e7afeb27e9e57cf7fbdb19c8bd597b65d48e52e43324": {
-      "firstSix": "Any medications with known psychoactive effects",
-      "locator": "p. 885",
-      "sha256": "63d647b225be790eb7205e3a9fb9f08d06b6d61ee7d8a9182e1ca58a291ff48a",
-      "source": "Hazzard 8e"
-    },
-    "question/mcq-9c8e1cf01c5a17bbddfa202f/trap@3b781d79731f451d0fe8f60af2cde132b14055dccc6d40124bd43814309a1efb": {
-      "firstSix": "TABLE 58-2 MEDICATIONS ASSOCIATED WITH INDUCING",
-      "locator": "p. 883",
-      "sha256": "43eb166c9fea6b7988fd4d0cb4a298c228d3e9c693a677b3ea0b0155e66ed970",
       "source": "Hazzard 8e"
     },
     "question/mcq-9fe3a7a060ff40da4220ba8c/trap@336a70b9258309e9fa38e4c2cb9d6c87a47e8bb350cb70be5fa2a7e6d9cd4cf1": {
@@ -3084,24 +3018,6 @@
       "sha256": "d20c249f03824c7a8f2825e58d2ab5a772eb43bd0a5158065d2c2f0ee635782c",
       "source": "Hazzard 8e"
     },
-    "question/mcq-b4921993973602f5da0644cd/opening@18b63adcac4a3bb196fffdc05dc1c2ec12b44532826d77f813dc67ee9531e8e2": {
-      "firstSix": "Early recognition and volume repletion Data",
-      "locator": "p. 888",
-      "sha256": "b64af325067eb2c5007859ccad16a9aa4b68512bbc2695813cab825b90534de8",
-      "source": "Hazzard 8e"
-    },
-    "question/mcq-b4921993973602f5da0644cd/opening@c488f10fc2df33d5c2249c54cfe5aa569619a715dc25ce9896a7ecdf93f98d7f": {
-      "firstSix": "Physiologic Elevated BUN/creatinine ratio Elevated serum",
-      "locator": "p. 882",
-      "sha256": "d7765fa0e88d0e29fc2ec872ae1700af393503cc10c1ea67512da16bd9b140e2",
-      "source": "Hazzard 8e"
-    },
-    "question/mcq-b4921993973602f5da0644cd/trap@ff6975e7be3f6b55dcf02c812a447e5ac46bc8205c6840ce5e5d2b8466addfdc": {
-      "firstSix": "TABLE 321-2 Major Causes Clinical Features",
-      "locator": "p. 2379",
-      "sha256": "aa8b633b4d4b9755253d625a567752ffa39caf74c8289183969f502edba4aed0",
-      "source": "Harrison 22e"
-    },
     "question/mcq-b4b851368cfd1976c5e26f8c/option/3@243cb6a46054d62ca7969ca5433962e7bb76713b80395633d845ddd6c31fc38e": {
       "firstSix": "When kidney function is impaired exchange",
       "locator": "p. 1271",
@@ -3173,18 +3089,6 @@
       "locator": "p. 832",
       "sha256": "ee05e4b95ff460b027c45a5e4afb54ff02c245020b01eda986c131e8454da4cc",
       "source": "Hazzard 8e"
-    },
-    "question/mcq-bf6b65669c6fe9c597811d38/option/1@0bd66768536b6e24cea2441c4bfb78f0f791e595432c485fdb4e4dc85a1490e5": {
-      "firstSix": "If the patient cannot provide meaningful",
-      "locator": "section: Scoring each 4AT item",
-      "sha256": "71b03f24a48d8ead6e5e3c269a357c98ba2a8d901543e20eea49aadde8045415",
-      "source": "guidelines/4AT-user-guide-the4AT.html"
-    },
-    "question/mcq-bf6b65669c6fe9c597811d38/option/1@15ef5bc207133cfa091be8a9c527efc62e2bcb9d50673375ef94dcf6085c4b21": {
-      "firstSix": "A score of 4 or more",
-      "locator": "PDF p. 1",
-      "sha256": "b8d7c685271b567e8357a826215946edf268ca2218147f9da6ddea233870da44",
-      "source": "guidelines/4AT-English-test-sheet-v1.2-the4AT.pdf"
     },
     "question/mcq-c09945af9c96bebb1f738a78/opening@fdc8e6da3845e5f038c0475d3db819947a696164ddc7e75845be228ce0f7928f": {
       "firstSix": "Older patients report fewer typical symptoms",
@@ -3334,18 +3238,6 @@
       "firstSix": "A higher dose of levodopa may",
       "locator": "p. 945",
       "sha256": "0d6975644ab7b58071e980c5dc5d284c2aba9c6f81b444f08c7518cb28db0d29",
-      "source": "Hazzard 8e"
-    },
-    "question/mcq-e3f2ab93267eef5182037a65/option/1@15b7cc79b6dedccbce77f413c2320aee2662cde98918847d7568eb98060a33a4": {
-      "firstSix": "These two conditions can be differentiated",
-      "locator": "p. 885",
-      "sha256": "19720e064cc85dbd4beb3d3764fca5f0f16520e5cc067300d325af4fb7f1b8e5",
-      "source": "Hazzard 8e"
-    },
-    "question/mcq-e3f2ab93267eef5182037a65/option/1@d8d65e3b1a8c899eddfecbb68e8016d60c5a33de05addd397d25be5073898635": {
-      "firstSix": "Delirium symptoms generally persist for a",
-      "locator": "p. 884",
-      "sha256": "0e7c73f6cfbd42021eb9f0c18aa7a82e66a7faf46229ea5b2e2806a8c2141b49",
       "source": "Hazzard 8e"
     },
     "question/mcq-e5cc2cb095584f3c6b127a3d/option/2@366fa9bc315bdeb84c96ff57b08423a6fc78fdff43434428908213cc3fe5d2b6": {
@@ -19548,36 +19440,6 @@
       "firstSix": "TABLE 105-4 PROGNOSTIC SCALES CURB-65 A",
       "sha256": "579ab5b14d111855486242c7cd662da450e7b68c2976896d2d47d0c0ec97902f"
     },
-    "question/mcq-b4921993973602f5da0644cd/opening@505bbbd1b4b507b4e94cc102eecee3bc42bf990a0abc8e5b8e3dd86fa90ce36a": {
-      "source": "Harrison 22e",
-      "locator": "p. 2379",
-      "firstSix": "TABLE 321-2 Major Causes Clinical Features",
-      "sha256": "aa8b633b4d4b9755253d625a567752ffa39caf74c8289183969f502edba4aed0"
-    },
-    "question/mcq-b4921993973602f5da0644cd/opening@6cc207df841b6cc06125767e58d3513f220970989af89d9addb7c24a5fcf0285": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1222",
-      "firstSix": "The commonly used definition of postural",
-      "sha256": "1215d61fe1606fee5504951081b25cf541191694c91692ac0359cf9142f2f60d"
-    },
-    "question/mcq-b4921993973602f5da0644cd/option/2@7ca11660a5cbf35d93a21bc2edd6a8d3199daa2b0b55a6f23cb1ab4e87780aa8": {
-      "source": "Hazzard 8e",
-      "locator": "p. 888",
-      "firstSix": "Instruct staff in communication methods Dehydration",
-      "sha256": "9fffd3f3f203b0d877085f712dd79cc5210265c3ac80d889e3f2873348ef36e5"
-    },
-    "question/mcq-b4921993973602f5da0644cd/option/2@fea37231fe93d11458b88dcab619c97e1599fbd3668095711a3b6ad357d52443": {
-      "source": "Harrison 22e",
-      "locator": "p. 2379",
-      "firstSix": "TABLE 321-2 Major Causes Clinical Features",
-      "sha256": "aa8b633b4d4b9755253d625a567752ffa39caf74c8289183969f502edba4aed0"
-    },
-    "question/mcq-b4921993973602f5da0644cd/option/3@d50791684e2acf133b2edf9495437f03d2894bfdf3b73fb97b10d508336d63ff": {
-      "source": "Harrison 22e",
-      "locator": "p. 2379",
-      "firstSix": "TABLE 321-2 Major Causes Clinical Features",
-      "sha256": "aa8b633b4d4b9755253d625a567752ffa39caf74c8289183969f502edba4aed0"
-    },
     "question/mcq-bd220ca7ca24b1b0156ceadf/opening@1bbfcc0af6a5cc3c3bea972a1b7d160d0e6a781cf6daa70fbeed6ca0d4f694f5": {
       "source": "Hazzard 8e",
       "locator": "p. 1225",
@@ -25064,60 +24926,6 @@
       "sha256": "481ce626d73709af5eb95363c4d04648c3d4e2ffa4d73f076b789e6ecc28aa5f",
       "source": "Hazzard 8e"
     },
-    "question/mcq-cdc4bd32d78c4e6b173974fe/opening@dbed847ffe6294695ab0670f414e25e7149feecd25e2911d06f9c214cb34597d": {
-      "firstSix": "The most common culprit medications have",
-      "locator": "p. 882",
-      "sha256": "a6731f6c7253a69ca54d67b37744bab963c09acdb88cba50475787d307b3ce22",
-      "source": "Hazzard 8e"
-    },
-    "question/mcq-cdc4bd32d78c4e6b173974fe/option/0@41335866d4a935b50049e3c4a5c0389a2e0445de526830025dfaf308d7064b77": {
-      "firstSix": "Many trials examining the efficacy of",
-      "locator": "p. 889",
-      "sha256": "25d6cbb372ab3d1eda9d9648e18f289e7ae2100abb785e5f8e5da53e19c2144d",
-      "source": "Hazzard 8e"
-    },
-    "question/mcq-cdc4bd32d78c4e6b173974fe/option/0@55c7fba901a80500379615ee17353cba74007e069febfc6babaccd5840c98023": {
-      "firstSix": "contributors and 3 managing the symptoms",
-      "locator": "p. 885",
-      "sha256": "ecd75d35cd71fb17ba4244f72541547e99e7863b16f68b2da75f9842c9e95e46",
-      "source": "Hazzard 8e"
-    },
-    "question/mcq-cdc4bd32d78c4e6b173974fe/option/1@243ba7a46b2ede9735d16774d4096abfafca7af8808c96c798d8b5a63b58cf89": {
-      "firstSix": "Other Pharmacologic Approaches Benzodiazepines eg lorazepam",
-      "locator": "p. 889",
-      "sha256": "c7bcbd2dc9c39f3670f9cb5c8ee395b4689f894709da86d02ed7a0af62be6297",
-      "source": "Hazzard 8e"
-    },
-    "question/mcq-cdc4bd32d78c4e6b173974fe/option/2@7f739a25a1b4474972af2482e2b55591ca31cda61b34c91126f20b80b3c2bc1c": {
-      "firstSix": "Lumbar puncture with cerebrospinal fluid examination",
-      "locator": "p. 885",
-      "sha256": "1680ef2a0cb801b0d9c80b1e272b721ce9e33fe67fc96efe2c2984a7c0aad6ae",
-      "source": "Hazzard 8e"
-    },
-    "question/mcq-cdc4bd32d78c4e6b173974fe/option/2@f55709d7e8d2bce5ddee882bbc78661a04df3a232a0c8cd6e49eb11a4540e3d7": {
-      "firstSix": "Lumbar puncture with cerebrospinal fluid examination",
-      "locator": "p. 885",
-      "sha256": "1680ef2a0cb801b0d9c80b1e272b721ce9e33fe67fc96efe2c2984a7c0aad6ae",
-      "source": "Hazzard 8e"
-    },
-    "question/mcq-cdc4bd32d78c4e6b173974fe/option/3@3db444689fd7b4951c3f16acda53fb91c6523d57effccc141ba519678153949c": {
-      "firstSix": "Sedative-hypnotic drugs are associated with a",
-      "locator": "p. 882",
-      "sha256": "ed3e1d6cd96530e2eacc95d15998028187e4ac5f02bc52cae7566f5fb01d6ede",
-      "source": "Hazzard 8e"
-    },
-    "question/mcq-cdc4bd32d78c4e6b173974fe/option/3@9041e7390a7ec26278abf1ce7f0af0cf6e687adcd8f3c566c2c251750e00d4ce": {
-      "firstSix": "contributors and 3 managing the symptoms",
-      "locator": "p. 885",
-      "sha256": "ecd75d35cd71fb17ba4244f72541547e99e7863b16f68b2da75f9842c9e95e46",
-      "source": "Hazzard 8e"
-    },
-    "question/mcq-cdc4bd32d78c4e6b173974fe/trap@3c36a72b1ed3a8d4c1707a6848c35eda564b0b82016269ec7a7ea2d638080b57": {
-      "firstSix": "diseases involving the central nervous system",
-      "locator": "p. 882",
-      "sha256": "ca1649799d5ccb87e13e9f68512278c1550792c8f7871caa69f8fe9fbdca78a1",
-      "source": "Hazzard 8e"
-    },
     "question/mcq-cf36df531b34df478c92f653/opening@206905c6be97542f1fa1db417ffae39bde5c153b2f760118f90b7a580d3c5345": {
       "firstSix": "Based on current recommendations DVT prophylaxis",
       "locator": "p. 801",
@@ -26592,36 +26400,6 @@
       "firstSix": "However OH can usually be detected",
       "locator": "p. 672",
       "sha256": "511d0cf766e7b330b27cfb7b424acf05c7badf1259fe9aaf11c8ca020235ca60",
-      "source": "Hazzard 8e"
-    },
-    "question/mcq-7e829106d3fe239fb104491c/option/0@1f3877ebb10e9d1b1128bb395a22ab543b49ab5764d47d12a9bd61d90a0849f5": {
-      "firstSix": "Any medications with known psychoactive effects",
-      "locator": "p. 885",
-      "sha256": "63d647b225be790eb7205e3a9fb9f08d06b6d61ee7d8a9182e1ca58a291ff48a",
-      "source": "Hazzard 8e"
-    },
-    "question/mcq-7e829106d3fe239fb104491c/option/0@4c7183e45181fd35ea73489427baa5ddc4bab57ccc042886104be073689a9e58": {
-      "firstSix": "Precipitating factors for delirium in hospitalized",
-      "locator": "p. 882",
-      "sha256": "e778e3a4fab775782cd7040e3a2ea98f5f35d06eff7f0b1b3f57687502171b63",
-      "source": "Hazzard 8e"
-    },
-    "question/mcq-7e829106d3fe239fb104491c/option/1@50375fb447aa015d8404f7035baac50a894e582c06946c7f95b189d00f781359": {
-      "firstSix": "Drug Use and Delirium In 30",
-      "locator": "p. 882",
-      "sha256": "2edbde80eae85d5fbde5b7ca5cd41903a28f41c4f0de7b504c03c6dfc01fd612",
-      "source": "Hazzard 8e"
-    },
-    "question/mcq-7e829106d3fe239fb104491c/option/2@d99fb7c64d437a31ea122811d87d9ac71125f5cddbf6589382578f7d0b085fa0": {
-      "firstSix": "While medications often incite delirium they",
-      "locator": "p. 882",
-      "sha256": "f150589953e7aba6ffb9683bf82e3409637183c44aa18ae065cf9be3e6bf63e8",
-      "source": "Hazzard 8e"
-    },
-    "question/mcq-7e829106d3fe239fb104491c/option/3@5363a81d019d400558897929257bd85d54419e28ed4e8a92009d9d016a4228bb": {
-      "firstSix": "Because of pharmacodynamic and pharmacokinetic changes",
-      "locator": "p. 885",
-      "sha256": "04a1cdffba855a9af568d2590cfe162bcc5145f7232f95a888379597a226b638",
       "source": "Hazzard 8e"
     },
     "question/mcq-81f9e0b17aa417a3f66ef89b/option/0@36aa241942902e893050fd181871c8a8a67f7ec8893c8bea4abffa618e7bc31e": {
@@ -29631,30 +29409,6 @@
       "sha256": "1a0436a50466d9c2a936a56ccac81e5c8f1473b043cb5d6c7f07da3cea62223c",
       "source": "Hazzard 8e"
     },
-    "question/mcq-794282c10b77e5fd9c7d1b79/option/0@a7cc99d01e1322ca5a23113212c95c71c4ad265367b92d3768544db5c5682c68": {
-      "firstSix": "Their overall diagnostic yield is low",
-      "locator": "p. 885",
-      "sha256": "b5247fdc78c53ad8667ea6755700f923098fe144de2646983981ed6483682343",
-      "source": "Hazzard 8e"
-    },
-    "question/mcq-794282c10b77e5fd9c7d1b79/option/1@db8caf3f246d62c69a4866f9b25c17d0e79db8466d250f7891a6d5750d91f26e": {
-      "firstSix": "Brain imaging such as CT or",
-      "locator": "p. 885",
-      "sha256": "ac0f7afc14b7ba0a26d637e61fce99b06b5e2d6f2fa4973cc02565a40c76762c",
-      "source": "Hazzard 8e"
-    },
-    "question/mcq-794282c10b77e5fd9c7d1b79/option/2@edfef4c0a5d4c7f35542efdb8a5431904eb79e00b9261a25cfbf74f5130ba3d3": {
-      "firstSix": "Brain imaging such as CT or",
-      "locator": "p. 885",
-      "sha256": "ac0f7afc14b7ba0a26d637e61fce99b06b5e2d6f2fa4973cc02565a40c76762c",
-      "source": "Hazzard 8e"
-    },
-    "question/mcq-794282c10b77e5fd9c7d1b79/option/3@d0bf0fa712c18c794f54f38aedd9cc2f37f21fc5ad318a546a7195594f5a2c44": {
-      "firstSix": "Delirium is a clinical diagnosis relying",
-      "locator": "p. 885",
-      "sha256": "75873aa69ac2a5946eb040e88c072be736b235ce016737b1242e5956d442de39",
-      "source": "Hazzard 8e"
-    },
     "question/mcq-797161cb21a29097baed64f9/option/0@4bc2ac941f5b09c7581f03ac75ad0e678c57ed64a393cc15153a8ea0d39977f9": {
       "firstSix": "TABLE 47-5 BASIC TYPES AND CAUSES",
       "locator": "p. 704",
@@ -29797,48 +29551,6 @@
       "firstSix": "Guideline-driven therapy for CDI does not",
       "locator": "p. 1675",
       "sha256": "fd441a39c01205e4fbb587335a561830c6114f8dc6ddfc5d593385294d323ce3",
-      "source": "Hazzard 8e"
-    },
-    "question/mcq-96dc1672da29e913039241a6/option/0@1a98ee83502d7df5f99aa3ee688bcb78215df25afae34c1d70b4eb67ac5d6923": {
-      "firstSix": "Delirium symptoms generally persist for a",
-      "locator": "p. 884",
-      "sha256": "0e7c73f6cfbd42021eb9f0c18aa7a82e66a7faf46229ea5b2e2806a8c2141b49",
-      "source": "Hazzard 8e"
-    },
-    "question/mcq-96dc1672da29e913039241a6/option/0@adf8988f55d394ce87fcf7ebd53eb58f5b63d29a77a2cecda982e0ef5b1b58aa": {
-      "firstSix": "Prognosis Delirium is an important independent",
-      "locator": "p. 884",
-      "sha256": "954e6f54cd0b081e1b263b9efe3875a86a720e335fd29e0942c72bacda0cd9b6",
-      "source": "Hazzard 8e"
-    },
-    "question/mcq-96dc1672da29e913039241a6/option/1@63d868808d2a640eb805d60f5fbdf81b83f281ec0639b4b80a9aaa3c11bd836d": {
-      "firstSix": "Of those admitted to postacute care",
-      "locator": "p. 890",
-      "sha256": "c27a3211399291d881bed219d376582d120cfd6b88731e053d578d695edcf24b",
-      "source": "Hazzard 8e"
-    },
-    "question/mcq-96dc1672da29e913039241a6/option/1@fbae6f8921dee7ff104f14d001c0058c83902228b84353fa14ab1fb489de026a": {
-      "firstSix": "Persistence of delirium prevents functional recovery",
-      "locator": "p. 890",
-      "sha256": "6f08c2d221cadc4d947c6fcf43b1fd1a07569e5192baa5473652853c67042b03",
-      "source": "Hazzard 8e"
-    },
-    "question/mcq-96dc1672da29e913039241a6/option/2@f03a278cfca0ee3a0d4609abe9afa53cd265ddeafcf7681dbd00fe75236e2fc9": {
-      "firstSix": "Patients with delirium on admission to",
-      "locator": "p. 890",
-      "sha256": "4294202cdc9511f9384512d11eff1edd7a0e83f047f07396f5199a20593ee632",
-      "source": "Hazzard 8e"
-    },
-    "question/mcq-96dc1672da29e913039241a6/option/3@81147b4454d0c743c427e50c7303345efede45773b2d2d65c1dbf3bc64dbd4af": {
-      "firstSix": "Prior studies demonstrated that 16 of",
-      "locator": "p. 890",
-      "sha256": "97e0690328da25efb4d426f0ccc43ed0225bd216932b4dedcb17aa9b623aa50b",
-      "source": "Hazzard 8e"
-    },
-    "question/mcq-96dc1672da29e913039241a6/option/3@f4ebf953657ae4b16269bcef58e61179a394f6b22c40cefcae235c9a3a988723": {
-      "firstSix": "Patients with delirium on admission to",
-      "locator": "p. 890",
-      "sha256": "4294202cdc9511f9384512d11eff1edd7a0e83f047f07396f5199a20593ee632",
       "source": "Hazzard 8e"
     },
     "question/mcq-9ba43fc5295ca0daa28e5e91/option/0@b29430c1df7502f4a377a7ed180043a84a970f3a4373dff9c3be7848d6d6d944": {
@@ -30459,42 +30171,6 @@
       "sha256": "1c395e659be70c65369b305fac609ea7320036766888b6a4ca280ac1fce69311",
       "source": "exam-cited/Hip fracture - Management NEJM 2017.pdf"
     },
-    "question/mcq-06c4d31c3270ec735d9e25ac/opening@1a5d473e197e8e62bcbb5cb8f0b900591dd1c2820dff3072111064f0340fa698": {
-      "firstSix": "However they remain the treatment of",
-      "locator": "p. 889",
-      "sha256": "edb8f9f41b6c91a61ca348a4ee96ed9660fc221614c454da5d6b5072c4368207",
-      "source": "Hazzard 8e"
-    },
-    "question/mcq-06c4d31c3270ec735d9e25ac/option/0@b3fead2b5d8b94953a5a051d5b91659d0d32af216c332b21b4c66a71ea753e39": {
-      "firstSix": "Antipsychotics As a last resort antipsychotics",
-      "locator": "p. 889",
-      "sha256": "0c51965e9d0902201c18997752648c13dc8bf942cdccc6e7be12fad0ec6fbc9b",
-      "source": "Hazzard 8e"
-    },
-    "question/mcq-06c4d31c3270ec735d9e25ac/option/1@3c5aad5c5ab0f924e00c7f6488150266a8a171b61bce17c012d81835b459086b": {
-      "firstSix": "Clonidine an α2-agonist has been shown",
-      "locator": "p. 889",
-      "sha256": "251276c9d2ce790de2419731de959687a28a178ae93f1c3feeb428f286636a62",
-      "source": "Hazzard 8e"
-    },
-    "question/mcq-06c4d31c3270ec735d9e25ac/option/2@98e249ad641865333922932aef9b798c559046557487b5c4efeb423df8e1f384": {
-      "firstSix": "Other Pharmacologic Approaches Benzodiazepines eg lorazepam",
-      "locator": "p. 889",
-      "sha256": "c7bcbd2dc9c39f3670f9cb5c8ee395b4689f894709da86d02ed7a0af62be6297",
-      "source": "Hazzard 8e"
-    },
-    "question/mcq-06c4d31c3270ec735d9e25ac/option/3@97f72dca07e89ea080066288f82712ab211f0595404e230559c366b57cd1513e": {
-      "firstSix": "In randomized trials of melatonin and",
-      "locator": "p. 889",
-      "sha256": "594f3445e7e14872f96663ba6b36552e2bf590d5b0b14ba6013176e91e2d8d76",
-      "source": "Hazzard 8e"
-    },
-    "question/mcq-06c4d31c3270ec735d9e25ac/trap@3b0dc4ce74dd4f0f283e642ecbd94a396ec0751989483c208e1f00e791a19fd0": {
-      "firstSix": "Historical data including intercurrent illnesses recent",
-      "locator": "p. 885",
-      "sha256": "3199a1378b088433a5a863de37d1780e39bf00a7199c4ac6240c3d8f16a78572",
-      "source": "Hazzard 8e"
-    },
     "question/mcq-0a7d2295767fba949e6d8c2d/opening@874aef9f582e99d2b10d4e76a4f90da21a19660094a7172eea186bdf842e921f": {
       "firstSix": "As CVD prevention with statins especially",
       "locator": "p. 1571",
@@ -31033,42 +30709,6 @@
       "firstSix": "If the index of suspicion is",
       "locator": "p. 589",
       "sha256": "c06849fe70125a93a736f969bef6e6ef86ddd7c2f78607cbde0d48212180828c",
-      "source": "Hazzard 8e"
-    },
-    "question/mcq-5e435f15574910b998bfb83d/opening@c2761c87f7b8305925446de3283932d5ed2f670061918b4a1be1eb1b0d828bea": {
-      "firstSix": "A thorough history and physical examination",
-      "locator": "p. 885",
-      "sha256": "3fa0b69b4ffada8545a62d7ceddb9f816da5abddc5531acfd19bea9d92d1283c",
-      "source": "Hazzard 8e"
-    },
-    "question/mcq-5e435f15574910b998bfb83d/option/0@b015f288b245da45130b84f8acb7074e7c2139838ff81807f01251a8a5995cbf": {
-      "firstSix": "Because cognitive impairment may easily be",
-      "locator": "p. 885",
-      "sha256": "073b9b07e2627da2ce36c50f70abdbfc9ee9837ecea70149fdfbd8871f077737",
-      "source": "Hazzard 8e"
-    },
-    "question/mcq-5e435f15574910b998bfb83d/option/1@9750f2443310fd8b3d0d09203409576db77cbb8240bbae3fac9f440f107b625c": {
-      "firstSix": "Their overall diagnostic yield is low",
-      "locator": "p. 885",
-      "sha256": "b5247fdc78c53ad8667ea6755700f923098fe144de2646983981ed6483682343",
-      "source": "Hazzard 8e"
-    },
-    "question/mcq-5e435f15574910b998bfb83d/option/2@f3d7747f63a355ee07b2420702784d77f2fa7f6216cc1189c1c95921e9a39f64": {
-      "firstSix": "Lumbar puncture with cerebrospinal fluid examination",
-      "locator": "p. 885",
-      "sha256": "1680ef2a0cb801b0d9c80b1e272b721ce9e33fe67fc96efe2c2984a7c0aad6ae",
-      "source": "Hazzard 8e"
-    },
-    "question/mcq-5e435f15574910b998bfb83d/option/3@547fd1a29729ce3dad74a1505c817bf6dbbbf081e3226d6ec3a89c4c99c4129f": {
-      "firstSix": "EEG which has a falsenegative rate",
-      "locator": "p. 885",
-      "sha256": "f9b70d7d9feac1cd71be4a2f6c382bba33154088a3ab756a38f6c04d66f63aff",
-      "source": "Hazzard 8e"
-    },
-    "question/mcq-5e435f15574910b998bfb83d/trap@581462f0a6dac9b4d8c4fb70ea760ac3769f6ca3296b82e9d8aefacfd0662010": {
-      "firstSix": "Brain imaging such as CT or",
-      "locator": "p. 885",
-      "sha256": "ac0f7afc14b7ba0a26d637e61fce99b06b5e2d6f2fa4973cc02565a40c76762c",
       "source": "Hazzard 8e"
     },
     "question/mcq-5e8b2616064c7017b1a9e357/opening@91e8d0e00947565925e76ea45016777955eb9bbc6c43c3ab06a58c2a4c7e50d8": {
@@ -32587,24 +32227,6 @@
       "firstSix": "Pelvic floor muscle Kegel exercises are",
       "locator": "p. 709",
       "sha256": "d48d414f484d0dd60df1146e93f7810a8090ad8fdeaa872216a91e207596616a",
-      "source": "Hazzard 8e"
-    },
-    "question/mcq-1a5d9fad15c87c0f2916d2b8/option/0@b039a26be6c4f559708db62c750aa64619ef66090726c98d39a2abe0f050b79f": {
-      "firstSix": "Prior studies demonstrated that 16 of",
-      "locator": "p. 890",
-      "sha256": "97e0690328da25efb4d426f0ccc43ed0225bd216932b4dedcb17aa9b623aa50b",
-      "source": "Hazzard 8e"
-    },
-    "question/mcq-1a5d9fad15c87c0f2916d2b8/option/1@b88e81a17d221c333067d557c977f71ced1538e6c5e4c003883c55afb1de242d": {
-      "firstSix": "Antipsychotics As a last resort antipsychotics",
-      "locator": "p. 889",
-      "sha256": "0c51965e9d0902201c18997752648c13dc8bf942cdccc6e7be12fad0ec6fbc9b",
-      "source": "Hazzard 8e"
-    },
-    "question/mcq-1a5d9fad15c87c0f2916d2b8/option/2@34447409be29c298764ec226112afdec32399e893f069c83105363386e02afe4": {
-      "firstSix": "Patients with delirium on admission to",
-      "locator": "p. 890",
-      "sha256": "4294202cdc9511f9384512d11eff1edd7a0e83f047f07396f5199a20593ee632",
       "source": "Hazzard 8e"
     },
     "question/mcq-1ad50c81f4e5e743efca813b/option/0@f99e011cc80ab4d429e788a343b1416e5a80da374e8b24715ffdac3a5e04ff22": {
@@ -34697,42 +34319,6 @@
       "sha256": "9ce3a2fc96c8c4b119909c51c8ecc886dcb27f5b9e0b305cf39bc8d8cb4375ba",
       "source": "Hazzard 8e"
     },
-    "question/mcq-8a96f6dc4fc2a4b4a03b9cba/opening@9a4bab044c4a692361a03c734b4df25906c034e17e6ea0cdd6a13cec8fd72fee": {
-      "firstSix": "TABLE 58-5 DELIRIUM RISK FACTORS AND",
-      "locator": "p. 888",
-      "sha256": "6b22893bea28739139ad4a9c40a396532f91ba14eb9935787b4754fc42c8e369",
-      "source": "Hazzard 8e"
-    },
-    "question/mcq-8a96f6dc4fc2a4b4a03b9cba/option/0@06a6b0173472cf7e603d73019cc96682205c6ba1feb369ed95b05b9ef53578e0": {
-      "firstSix": "TABLE 58-5 DELIRIUM RISK FACTORS AND",
-      "locator": "p. 888",
-      "sha256": "6b22893bea28739139ad4a9c40a396532f91ba14eb9935787b4754fc42c8e369",
-      "source": "Hazzard 8e"
-    },
-    "question/mcq-8a96f6dc4fc2a4b4a03b9cba/option/1@dfda573e2cba275f47b44534dd46f9d0f603a6ad7d85ad6ac0a6401065a454fa": {
-      "firstSix": "Decreased mobility is strongly associated with",
-      "locator": "p. 882",
-      "sha256": "9f957ac6cf77c31ef5998627697c6b9404a3c6fdecde61b2f4cb1a26b210a400",
-      "source": "Hazzard 8e"
-    },
-    "question/mcq-8a96f6dc4fc2a4b4a03b9cba/option/2@36961bfb6f483107839a046a06d5b2830705d22a67146ab869ce6030969bc0cf": {
-      "firstSix": "Mobility and independence should be promoted",
-      "locator": "p. 888",
-      "sha256": "df6658fef8400adcdad4a5781dbb410ad561372e44990a2ece18354fd9c18f26",
-      "source": "Hazzard 8e"
-    },
-    "question/mcq-8a96f6dc4fc2a4b4a03b9cba/option/3@bf2eb84f903e877c95a700586d4494d6a1e6bbbdaf115d36651085ce05a240a4": {
-      "firstSix": "In selected cases such strategies must",
-      "locator": "p. 888",
-      "sha256": "d0242903df3a9d024d06f805f5d0662b3c3730701a8a28ae346d9fc36a292495",
-      "source": "Hazzard 8e"
-    },
-    "question/mcq-8a96f6dc4fc2a4b4a03b9cba/trap@24dbd7f1df76cdaffeb28fe5a183740d23fb91b05b93a6a46793bb711bde4bbf": {
-      "firstSix": "TABLE 58-5 DELIRIUM RISK FACTORS AND",
-      "locator": "p. 888",
-      "sha256": "6b22893bea28739139ad4a9c40a396532f91ba14eb9935787b4754fc42c8e369",
-      "source": "Hazzard 8e"
-    },
     "question/mcq-8e1b21ca4feeddbeacb05f58/opening@9fa69ffff40e6be2758fe0687c57ce1a7dd27f6f7b14aede43df8843549eab13": {
       "firstSix": "Both 0.03 and 0.08 topical capsaicin",
       "locator": "p. 787",
@@ -35897,30 +35483,6 @@
       "locator": "section: RESULTS",
       "sha256": "cdd22e892d5d0b1125d8b9b53b14c738cf6cf12f8b86812a8121bae0998a9b29",
       "source": "guidelines/PMC12478568-AGS-Beers-2023-fulltext.txt"
-    },
-    "question/mcq-43761011f77f560c94410e12/option/0@caa8dbd283cd9dfd257e31f7fe920a96d57357c074a3055cb7a6019887309fc9": {
-      "firstSix": "TABLE 58-4 DIFFERENTIAL DIAGNOSIS OF ALTERED",
-      "locator": "p. 886",
-      "sha256": "40bd47225540b078595442f956ede23a3916e0937f7a892d1d1da73f3661d27b",
-      "source": "Hazzard 8e"
-    },
-    "question/mcq-43761011f77f560c94410e12/option/1@cae1ee066f5228b468ccf2d173f51f6c0f02f3107c266a17433d726e63a0dab1": {
-      "firstSix": "TABLE 58-4 DIFFERENTIAL DIAGNOSIS OF ALTERED",
-      "locator": "p. 886",
-      "sha256": "40bd47225540b078595442f956ede23a3916e0937f7a892d1d1da73f3661d27b",
-      "source": "Hazzard 8e"
-    },
-    "question/mcq-43761011f77f560c94410e12/option/2@9497b3d171a8b8157f6d29c590abe16cc284ca4e35439a9d7d8491dc34b8425d": {
-      "firstSix": "Another key feature is the fluctuating",
-      "locator": "p. 883",
-      "sha256": "49ff13e1b2ac478971d5edc1a26a8138f6052981d67982a34d18dabac75ea480",
-      "source": "Hazzard 8e"
-    },
-    "question/mcq-43761011f77f560c94410e12/option/3@00912b634298e16c1dd65be0d4514622046c8d52fa63e3335f919c446d05fc62": {
-      "firstSix": "TABLE 58-4 DIFFERENTIAL DIAGNOSIS OF ALTERED",
-      "locator": "p. 886",
-      "sha256": "40bd47225540b078595442f956ede23a3916e0937f7a892d1d1da73f3661d27b",
-      "source": "Hazzard 8e"
     },
     "question/mcq-453eb1451ecfa285a10933de/option/0@811fe6406abcb2a115f6264c54b432bbfc67585cb47a1f7820f82fdff117d355": {
       "firstSix": "TABLE 98-8 FINE-NEEDLE ASPIRATION FNA OF",
@@ -37867,42 +37429,6 @@
       "firstSix": "The prevalence increases with age to",
       "locator": "p. 1553",
       "sha256": "ecfb5791cd087ca9e26d0130687dbe10741622cb99fdcd9026965561d7e46542",
-      "source": "Hazzard 8e"
-    },
-    "question/mcq-90b45cef87dd370bbec69f19/option/0@257f933978fca159fac2ad448a7a6027bf1842aef6f1dffefde161c94f82a80d": {
-      "firstSix": "Sedative-hypnotic drugs are associated with a",
-      "locator": "p. 882",
-      "sha256": "ed3e1d6cd96530e2eacc95d15998028187e4ac5f02bc52cae7566f5fb01d6ede",
-      "source": "Hazzard 8e"
-    },
-    "question/mcq-90b45cef87dd370bbec69f19/option/0@f693d4c567b28a2022049afd7eaaab57ebadfea49facdc8dae99128f19229a54": {
-      "firstSix": "Nonbenzodiazepine benzodiazepine receptor agonist hypnotics including",
-      "locator": "p. 883",
-      "sha256": "05f9e18e28eed2fa4bd6500a0c0ae5d15897e6e19cd6a04f9b50c0ec4d179cd9",
-      "source": "Hazzard 8e"
-    },
-    "question/mcq-90b45cef87dd370bbec69f19/option/1@63e20200578e45d5e15d25e8d4ff97ada2d38414269c8a6ec3dd657b1b20fdc5": {
-      "firstSix": "Sedative-hypnotic drugs are associated with a",
-      "locator": "p. 882",
-      "sha256": "ed3e1d6cd96530e2eacc95d15998028187e4ac5f02bc52cae7566f5fb01d6ede",
-      "source": "Hazzard 8e"
-    },
-    "question/mcq-90b45cef87dd370bbec69f19/option/2@cf1dde4348bcc74be05908afd94c62aae1163a2732eb1f9e846a00569f34cc54": {
-      "firstSix": "Drug Use and Delirium In 30",
-      "locator": "p. 882",
-      "sha256": "2edbde80eae85d5fbde5b7ca5cd41903a28f41c4f0de7b504c03c6dfc01fd612",
-      "source": "Hazzard 8e"
-    },
-    "question/mcq-90b45cef87dd370bbec69f19/option/2@f45fecdd1376e6fcf62edcf4bddeec948a00a71a7b34af1796243c289e983dca": {
-      "firstSix": "The nonpharmacologic sleep protocol includes three",
-      "locator": "p. 889",
-      "sha256": "6ef5cb73e8694fe6cfabe0c7b59e7c2b7c2758f14f500a835c7c288c8e38fc23",
-      "source": "Hazzard 8e"
-    },
-    "question/mcq-90b45cef87dd370bbec69f19/option/3@30e4a59e6047b5ba4aa4720132435c2e283f3f9df33fa12d6267c1503b74cb0f": {
-      "firstSix": "Any medications with known psychoactive effects",
-      "locator": "p. 885",
-      "sha256": "63d647b225be790eb7205e3a9fb9f08d06b6d61ee7d8a9182e1ca58a291ff48a",
       "source": "Hazzard 8e"
     },
     "question/mcq-96e73d093ad671f5ad7ae40e/option/0@560b64c57801eb80e6f94e31d8c8ee11953657a79ea3d2c458998584e1e25921": {
@@ -40131,30 +39657,6 @@
       "sha256": "e26bae0f43e834c132a73294b6e08a75ce3db4ec4be8cc4ab31ea5b5bb79ce89",
       "source": "Hazzard 8e"
     },
-    "question/mcq-d440772a30c5e7192e2dbdcb/option/0@3e6837a8f5d3c465ff85c86d953658a9304797486bdb3bb3846564e0fcffef9f": {
-      "firstSix": "Other Pharmacologic Approaches Benzodiazepines eg lorazepam",
-      "locator": "p. 889",
-      "sha256": "c7bcbd2dc9c39f3670f9cb5c8ee395b4689f894709da86d02ed7a0af62be6297",
-      "source": "Hazzard 8e"
-    },
-    "question/mcq-d440772a30c5e7192e2dbdcb/option/1@77b28270e9c1bfa7392813b56cac1870c9eeec9fd34887c04ca122ee6563d862": {
-      "firstSix": "Medications with potential for withdrawal should",
-      "locator": "p. 885",
-      "sha256": "e36fbce26300a4af31c729c759b4e69d59a3d52d884168236c01a717f2df5eeb",
-      "source": "Hazzard 8e"
-    },
-    "question/mcq-d440772a30c5e7192e2dbdcb/option/2@7ab5a368421f53284bb617a3fd315f5d82d10cfae93f928e451d2388df282523": {
-      "firstSix": "TABLE 58-5 DELIRIUM RISK FACTORS AND",
-      "locator": "p. 888",
-      "sha256": "6b22893bea28739139ad4a9c40a396532f91ba14eb9935787b4754fc42c8e369",
-      "source": "Hazzard 8e"
-    },
-    "question/mcq-d440772a30c5e7192e2dbdcb/option/3@71ef4192dbe101d3af1d35312e79a2598b4e66a1f83eaaa2be43fca7d1f33d93": {
-      "firstSix": "The recommended starting dose is 0.25",
-      "locator": "p. 889",
-      "sha256": "2d09416fbfd0ac7a4dd93132382b6d16d8f88c10761b2000a5f72c28469dd38e",
-      "source": "Hazzard 8e"
-    },
     "question/mcq-d59bcda0cc381a35cc3134db/option/0@03ccdc9db05c60c49b12302e12f3aea4f2154d0d569a1bbbfcdb3b8aa413874f": {
       "firstSix": "In contrast the blood supply to",
       "locator": "p. 794",
@@ -40982,42 +40484,6 @@
       "locator": "p. 348",
       "sha256": "c64d35c180121e9e5e8476c6d5c2202211f2f2e2548516519ffa221bfe5471f1",
       "source": "Harrison 22e"
-    },
-    "question/mcq-393f296fe6cc0969c6f03c73/opening@92bab5e2968e96af9dc6a88fc53b321d2356533df2506819919550638db3e485": {
-      "firstSix": "In all trials suggest that up",
-      "locator": "p. 887",
-      "sha256": "541a692007b3d0280d9ccc1be38744ea5d8eee9ef74896bbfe53027e34dc40cf",
-      "source": "Hazzard 8e"
-    },
-    "question/mcq-393f296fe6cc0969c6f03c73/option/0@cb8e75cf47e3ce953fd62c2ae23c9d880368e77f0f549373f10a6f23330a993e": {
-      "firstSix": "Early recognition and volume repletion Data",
-      "locator": "p. 888",
-      "sha256": "b64af325067eb2c5007859ccad16a9aa4b68512bbc2695813cab825b90534de8",
-      "source": "Hazzard 8e"
-    },
-    "question/mcq-393f296fe6cc0969c6f03c73/option/1@c97768ea431f13205181be893cf941879da004ffe7ee902ff32ca66c77a86775": {
-      "firstSix": "Instruct staff in communication methods Dehydration",
-      "locator": "p. 888",
-      "sha256": "9fffd3f3f203b0d877085f712dd79cc5210265c3ac80d889e3f2873348ef36e5",
-      "source": "Hazzard 8e"
-    },
-    "question/mcq-393f296fe6cc0969c6f03c73/option/2@1ea121e7b5113d79e509f74cc200a2b6a590bed7a37b6f3618adddc8d07f0202": {
-      "firstSix": "However prescribing any drug requires balancing",
-      "locator": "p. 888",
-      "sha256": "c0efc9e011428ac11f3b672955f4ceea838ccd14e3bc67d513dc78931066bd5b",
-      "source": "Hazzard 8e"
-    },
-    "question/mcq-393f296fe6cc0969c6f03c73/option/2@702fc2e54eb94f98b008e772fbe37425d6bb474fd6da64dfe3bb2c3530633f8c": {
-      "firstSix": "An environment with decreased noise allowing",
-      "locator": "p. 888",
-      "sha256": "2c95f49d35a1b9ba1c0f6da18078eff78840df3aebff3c5a84fdf76d014a5d5c",
-      "source": "Hazzard 8e"
-    },
-    "question/mcq-393f296fe6cc0969c6f03c73/option/3@e2f9447c9fc0caac1f3e6b0eeefb6bc6da00682ff810bf7e3fb4742b66534b9f": {
-      "firstSix": "Orienting communication including orientation board",
-      "locator": "p. 888",
-      "sha256": "34131ca324811505daafcbb94ae2be614f676fe5e7b93a79e183ffa80ce527a6",
-      "source": "Hazzard 8e"
     },
     "question/mcq-39946414e0773be4fb99f910/option/0@28c8c17b44be5ac4b378f5c491192d90be73abf3e2c0c07d40f6fe33d4a65afc": {
       "firstSix": "Notably as the light chains are",
@@ -46098,48 +45564,6 @@
       "sha256": "4d95e227ea7668af53e98db21b298804393fcc69d80db95f0aaad0831157c518",
       "source": "Hazzard 8e"
     },
-    "question/mcq-aaaff8a7e448bd8cbc4f3b98/option/0@6a72bd70151a6afe57b7de9f114c577c638bbe21a24bce001f76126e1faf3a74": {
-      "firstSix": "In the emergency department delirium is",
-      "locator": "p. 880",
-      "sha256": "fac5269b8e84fb5ee1096f8687577a4684617fea597a750124318cfdc8008d47",
-      "source": "Hazzard 8e"
-    },
-    "question/mcq-aaaff8a7e448bd8cbc4f3b98/option/0@dffe9ef9aa8aac55c3da527b3ce660e1b565677ae7da777b4c719539d96cefd8": {
-      "firstSix": "Delirium in the intensive care unit",
-      "locator": "p. 880",
-      "sha256": "4d6e907019a3ac97ac63aaf64597f9794a14991f0bf8be815a16529b09bdf18d",
-      "source": "Hazzard 8e"
-    },
-    "question/mcq-aaaff8a7e448bd8cbc4f3b98/option/1@230e1215833eb4dad351b14d01453a9a43f37c216d57bbe64e02436af895a97f": {
-      "firstSix": "Prognosis Delirium is an important independent",
-      "locator": "p. 884",
-      "sha256": "954e6f54cd0b081e1b263b9efe3875a86a720e335fd29e0942c72bacda0cd9b6",
-      "source": "Hazzard 8e"
-    },
-    "question/mcq-aaaff8a7e448bd8cbc4f3b98/option/2@3ffc393cd06a3468180f7a3bbebef984b3c330696714dc3bf43c596cd3f9e5be": {
-      "firstSix": "Delirium in the intensive care unit",
-      "locator": "p. 880",
-      "sha256": "4d6e907019a3ac97ac63aaf64597f9794a14991f0bf8be815a16529b09bdf18d",
-      "source": "Hazzard 8e"
-    },
-    "question/mcq-aaaff8a7e448bd8cbc4f3b98/option/2@e5101fc9f27189bd92ab04773bccf017d31523f84463249733b17ae0e6f5c048": {
-      "firstSix": "In the emergency department delirium is",
-      "locator": "p. 880",
-      "sha256": "fac5269b8e84fb5ee1096f8687577a4684617fea597a750124318cfdc8008d47",
-      "source": "Hazzard 8e"
-    },
-    "question/mcq-aaaff8a7e448bd8cbc4f3b98/option/3@1b305e408d59c5c48ca28556ddd910c34a222877c2c3f05e493bb27835b23b49": {
-      "firstSix": "Recognize that delirium is preventable in",
-      "locator": "p. 879",
-      "sha256": "e32f3bf4a5a492f9eba74096fd0a77342547b1cd8cbdd41c4756e097608ef6cf",
-      "source": "Hazzard 8e"
-    },
-    "question/mcq-aaaff8a7e448bd8cbc4f3b98/option/3@241172a0d694091a61ee80cd2d2641a77eccaf81f0a91ce97f566c29a1631ca3": {
-      "firstSix": "Recognize that delirium is preventable in",
-      "locator": "p. 879",
-      "sha256": "e32f3bf4a5a492f9eba74096fd0a77342547b1cd8cbdd41c4756e097608ef6cf",
-      "source": "Hazzard 8e"
-    },
     "question/mcq-b6dba79002ef943bf98178b8/option/0@22b31335fdfa57ef3a67f8fb47cc005ba7cf60734fe35ea3a6bff4c9dc457a0e": {
       "firstSix": "Table 46-2 presents general characteristics of",
       "locator": "p. 693",
@@ -47816,54 +47240,6 @@
       "locator": "p. 667",
       "sha256": "5db9db534a17d72b86a206b04a8f6d1195d100cc6bc4d24ab456faa09dd3b26e",
       "source": "Hazzard 8e"
-    },
-    "question/mcq-5147a78085d0ebd52ab07d45/opening@849c798ff20056bb38b0cc31198040344e3ad0c3598bcd3a0ec586eae64c1ec6": {
-      "firstSix": "Avoid Moderate Strong Opioids Gabapentin Pregabalin",
-      "locator": "PDF p. 19",
-      "sha256": "1a79a120f1f08b6c27b5265c4b29b786ab448be4041077a0984a7ea707e0a025",
-      "source": "articles/1_AGS-Beers-2023.pdf"
-    },
-    "question/mcq-5147a78085d0ebd52ab07d45/option/0@5c115a28d43147afab7e5d38d7990e89ab222d4b05e98a542672d624e97d62bf": {
-      "firstSix": "Abbreviations ARB angiotensin receptor blocker ARNI",
-      "locator": "PDF p. 27",
-      "sha256": "78fa3409b791f55de6539c4fec168574ffe2539cc955aef97c799a019c1f001c",
-      "source": "articles/1_AGS-Beers-2023.pdf"
-    },
-    "question/mcq-5147a78085d0ebd52ab07d45/option/0@763c167d495f06a4ae272d4149b3f0b459b56a16e1641120d402c0aa8b8d8cfd": {
-      "firstSix": "Gabapentin Neurontin",
-      "locator": "p. 1063",
-      "sha256": "1d3fca04004758a346b86e4e4b73a9ef0c410d60231d16ac929d46f94d5b7a3f",
-      "source": "Hazzard 8e"
-    },
-    "question/mcq-5147a78085d0ebd52ab07d45/option/1@309d7e2191519df4ac09ce0a25917c1342489aca4ca43cb96e6ff3cc3933b1d7": {
-      "firstSix": "Opioids avoid except for pain management",
-      "locator": "PDF p. 15",
-      "sha256": "eea06cb2efb325367c4fc236bd9c4824e6edd1e2bbf6dd83c2ca53d9e82379b7",
-      "source": "articles/1_AGS-Beers-2023.pdf"
-    },
-    "question/mcq-5147a78085d0ebd52ab07d45/option/1@3ed2b509ef628f9cd3e0772292adf7ba8a32b51975d24af266ac19282f1b08ce": {
-      "firstSix": "Beers Criteria AGS 2019 avoid use",
-      "locator": "p. 1063",
-      "sha256": "ed0245db8211dd0a6261c44b0ff54a99b12533bdbf6c9b370fca0a9ec7c8b1fa",
-      "source": "Hazzard 8e"
-    },
-    "question/mcq-5147a78085d0ebd52ab07d45/option/2@3f0fbe944c8b2ec8edbb48eb00fe0bc692a397e6caa480d4f170dec7b6a75fe3": {
-      "firstSix": "Nonbenzodiazepine benzodiazepine receptor agonist hypnotics Z-drugs",
-      "locator": "PDF p. 9",
-      "sha256": "b4de93e90cf3fa92b5e5a2bed5d7e7c814bab4502e8a0809d4bb15135f403252",
-      "source": "articles/1_AGS-Beers-2023.pdf"
-    },
-    "question/mcq-5147a78085d0ebd52ab07d45/option/3@4bb939b4b43a1e73e157a7f99f3877209ad832e2b76dd2f9e12adeb254597518": {
-      "firstSix": "The panel also deliberated about and",
-      "locator": "PDF p. 22",
-      "sha256": "7955d6b70306d819c0a12ce20877d2a282176ff7bae676f067768c4469e33c22",
-      "source": "articles/1_AGS-Beers-2023.pdf"
-    },
-    "question/mcq-5147a78085d0ebd52ab07d45/trap@3325bbf35e1ac04eb3d515032e1331e6888489c828df02cce54702dca0a1b6a0": {
-      "firstSix": "Independent of diagnosis or condition Table",
-      "locator": "PDF p. 24",
-      "sha256": "25a6c0bc7624346909714f68742d6b1682b0f84ebeb0b93c9a5e9595e818ca5e",
-      "source": "articles/1_AGS-Beers-2023.pdf"
     },
     "question/mcq-57c893ac288cd17663b1e3c3/opening@e4bbcbc1e847d19d7b66cb47f3fe008931a672f1abe6b074125c87888b9b6a7a": {
       "firstSix": "Muscle strength is traditionally graded using",
@@ -49555,30 +48931,6 @@
       "firstSix": "Finally in patients with abdominal distension",
       "locator": "p. 1365",
       "sha256": "f7b5795223d11a65601dc3c43502d1e4dcb37e040bc71529a89a114be164c73b",
-      "source": "Hazzard 8e"
-    },
-    "question/mcq-0f1e3e7869e11fc1cd38677a/option/0@1cf97867402deda1537f6f502ea2e62c9f06c3fe6174927c83f930e15af86bff": {
-      "firstSix": "The clinical end point should be",
-      "locator": "p. 889",
-      "sha256": "48e22500fa57bc167e9d6c9626f9ae14f7ea99ba7cceddcdcac87f098becd4ac",
-      "source": "Hazzard 8e"
-    },
-    "question/mcq-0f1e3e7869e11fc1cd38677a/option/1@492efad37c438c043a20f2ed2085961f4e0651f54f456f71a51a6c2a0cc5de0c": {
-      "firstSix": "The recommended starting dose is 0.25",
-      "locator": "p. 889",
-      "sha256": "2d09416fbfd0ac7a4dd93132382b6d16d8f88c10761b2000a5f72c28469dd38e",
-      "source": "Hazzard 8e"
-    },
-    "question/mcq-0f1e3e7869e11fc1cd38677a/option/2@9ca460913372e7d58e5f2716d5c33b6328918cca5506a526bf02c0b414cfb49e": {
-      "firstSix": "If proceeding with antipsychotic administration the",
-      "locator": "p. 889",
-      "sha256": "b94cae4c9db9ae024276a4a419f43da23059d7edccecc41c9cd1f190f541bce3",
-      "source": "Hazzard 8e"
-    },
-    "question/mcq-0f1e3e7869e11fc1cd38677a/option/3@0e1e9b2754c7378fcf9cdbf00416f8964eed2627a3c9149ba63f304a2cab3f8d": {
-      "firstSix": "Most older patients naïve to prior",
-      "locator": "p. 889",
-      "sha256": "19904de1ffd2bca00032bf8989522b01d93c23fe09ba6996cf3b33b3ec8619f9",
       "source": "Hazzard 8e"
     },
     "question/mcq-1524e05c07475dd26f840cbe/option/0@949d871bb06e5bc249879f07981b93decd026fd516de528309b4fa9339d7f820": {
@@ -55631,42 +54983,6 @@
       "sha256": "263ed1a51035882c41bbe31d524089b4c6d69cf48c36fa943dc489fddaff7eaa",
       "source": "Hazzard 8e"
     },
-    "question/mcq-e08615c0affc35e5eb50c977/opening@51970b529350a360daa6e84a6aa2fc678fc75dd826f317e47bc518cba63109fa": {
-      "firstSix": "These include strategies for reorientation and",
-      "locator": "p. 888",
-      "sha256": "656b61a8159ae61c4f0f3bced75c513ad667b73fd825832e44305b6477771e57",
-      "source": "Hazzard 8e"
-    },
-    "question/mcq-e08615c0affc35e5eb50c977/option/0@30440c1095dec6e5192cb043b26f01e0f40347e080713c8d20583d9f5369308d": {
-      "firstSix": "TABLE 58-5 DELIRIUM RISK FACTORS AND",
-      "locator": "p. 888",
-      "sha256": "6b22893bea28739139ad4a9c40a396532f91ba14eb9935787b4754fc42c8e369",
-      "source": "Hazzard 8e"
-    },
-    "question/mcq-e08615c0affc35e5eb50c977/option/1@f56798e39a1f66fa4876bff3a8f67e5bb24e046baab231e714b3ddd4b91b5317": {
-      "firstSix": "TABLE 58-5 DELIRIUM RISK FACTORS AND",
-      "locator": "p. 888",
-      "sha256": "6b22893bea28739139ad4a9c40a396532f91ba14eb9935787b4754fc42c8e369",
-      "source": "Hazzard 8e"
-    },
-    "question/mcq-e08615c0affc35e5eb50c977/option/2@965f3876c0b0080a1336f9b47add6c62e30c319ac428f5dc38bee95c7619e11b": {
-      "firstSix": "Mobility and independence should be promoted",
-      "locator": "p. 888",
-      "sha256": "df6658fef8400adcdad4a5781dbb410ad561372e44990a2ece18354fd9c18f26",
-      "source": "Hazzard 8e"
-    },
-    "question/mcq-e08615c0affc35e5eb50c977/option/2@ffae0d20da9010fd216dceae1d16ff52e779149d22acc8e1e2c11c963835beef": {
-      "firstSix": "Mobility and independence should be promoted",
-      "locator": "p. 888",
-      "sha256": "df6658fef8400adcdad4a5781dbb410ad561372e44990a2ece18354fd9c18f26",
-      "source": "Hazzard 8e"
-    },
-    "question/mcq-e08615c0affc35e5eb50c977/option/3@1cea4e1fcbb64b2e6f68e82a273b786008c60ccb2cd466093fbfc6985b36d4a7": {
-      "firstSix": "Other Pharmacologic Approaches Benzodiazepines eg lorazepam",
-      "locator": "p. 889",
-      "sha256": "c7bcbd2dc9c39f3670f9cb5c8ee395b4689f894709da86d02ed7a0af62be6297",
-      "source": "Hazzard 8e"
-    },
     "question/mcq-ea02383bbc4243f1efda6af0/opening@9b58197d3d393fb88c8486531a1d933c8d74f5baf1e1511fb3e86a3b7f0c5073": {
       "firstSix": "A PI should be surgically debrided",
       "locator": "p. 696",
@@ -55919,30 +55235,6 @@
       "locator": "p. 3063",
       "sha256": "595adf3023ca12f41b0989a6f6358adaa681e311debde1b153ac776c0a4206f9",
       "source": "Harrison 22e"
-    },
-    "question/mcq-067444b432d1ce3a5048282b/option/0@ec7cc3d9fbef76a885fe015d37e8980b61e69a7a20907277d572a190e3df60a9": {
-      "firstSix": "Alternatively an atypical antipsychotic may be",
-      "locator": "p. 889",
-      "sha256": "1ad0628f1d79b47c4c1a368b6a457b2b2ea4678379b09fdefe447b2c34cba1cf",
-      "source": "Hazzard 8e"
-    },
-    "question/mcq-067444b432d1ce3a5048282b/option/1@6d335d13f4fdd1cc4267344136e58f6ca473a36f84d6aaad47d5b4cfd3617f8b": {
-      "firstSix": "Other environmental interventions include limiting room",
-      "locator": "p. 888",
-      "sha256": "b546dbf72d09cec06aa6d98aa024cbe5a5530d25d5856daba7af8f1f80316a75",
-      "source": "Hazzard 8e"
-    },
-    "question/mcq-067444b432d1ce3a5048282b/option/2@f6ce772ab45f393c98c2276dfdddd5c9c2294f62f19c3b59b211317e1d9c814e": {
-      "firstSix": "Family involvement in nonpharmacologic management of",
-      "locator": "p. 888",
-      "sha256": "57539123284ac497f1883cd7fc2e7dd956546ae88178e3c1d804eb22b2fc31a6",
-      "source": "Hazzard 8e"
-    },
-    "question/mcq-067444b432d1ce3a5048282b/option/3@d29b08d96d579df64e2b5d679532657755e0a9aefbb3e9577676ba678eb217a6": {
-      "firstSix": "MANAGEMENT Overview The recommended management approach",
-      "locator": "p. 888",
-      "sha256": "352f9f0952bc5834ba5b0880d7c9fda6fcb5ce656411b685ed047cd4ae1ccada",
-      "source": "Hazzard 8e"
     },
     "question/mcq-06a6caa25a2e0ad69c95299b/option/0@8b94d89a73cc4103ffb2868350d4e371da3b7330b4306d6b2cb30258783cd15f": {
       "firstSix": "While the short-term cognitive effects of",
@@ -58476,30 +57768,6 @@
       "firstSix": "The hall mark of this PH",
       "sha256": "b510f1d4f9f0f3ad602819e1c8d6246c197ad67c4ef1b7d32489bec94220c7a9"
     },
-    "question/mcq-56773e414e88f3e9f98cd327/option/0@a02836dd9dea188b84de299ce7d425093f088d6c805afe13a5f771978bf2e82c": {
-      "source": "Hazzard 8e",
-      "locator": "p. 888",
-      "firstSix": "Scheduling of nighttime medications procedures and",
-      "sha256": "607aff6415d3f0fd1e5447481b222d022bf65c4e1085d89a023731477cebd14a"
-    },
-    "question/mcq-56773e414e88f3e9f98cd327/option/1@81999d617dcdff22734fa958348632037b383eead88022940f1092ad3cea1719": {
-      "source": "Hazzard 8e",
-      "locator": "p. 888",
-      "firstSix": "Other environmental interventions include limiting room",
-      "sha256": "b546dbf72d09cec06aa6d98aa024cbe5a5530d25d5856daba7af8f1f80316a75"
-    },
-    "question/mcq-56773e414e88f3e9f98cd327/option/2@f05f455bda190c923e41dd8c904e140bb6895c7a5ed37d3e36d04b2f1f8af7f8": {
-      "source": "Hazzard 8e",
-      "locator": "p. 889",
-      "firstSix": "In randomized trials of melatonin and",
-      "sha256": "594f3445e7e14872f96663ba6b36552e2bf590d5b0b14ba6013176e91e2d8d76"
-    },
-    "question/mcq-56773e414e88f3e9f98cd327/option/3@725d1ee3649bc226fc35087513f08e08c792c72e72061118f85e12f0148025fd": {
-      "source": "Hazzard 8e",
-      "locator": "p. 888",
-      "firstSix": "TABLE 58-5 DELIRIUM RISK FACTORS AND",
-      "sha256": "6b22893bea28739139ad4a9c40a396532f91ba14eb9935787b4754fc42c8e369"
-    },
     "question/mcq-5aff8ef3237b31ebc14818a4/option/0@c90fdc9fb5e4be0c927735b6e7e9214ec3f2a3fcd15208b965ddf734f840279d": {
       "firstSix": "Three of the most helpful clues",
       "locator": "p. 939",
@@ -58955,36 +58223,6 @@
       "locator": "p. 1668",
       "sha256": "803f388315fc5c53d179bd7eb0486e87de714b0fae6887da5aa1c325a1e5dce3",
       "source": "Hazzard 8e"
-    },
-    "question/mcq-84045a58c6dbb9d528a8b641/option/0@f6018ffcf1825857776b0726407dfd16ac7d83c330023ba83e982a66033139b5": {
-      "source": "Hazzard 8e",
-      "locator": "p. 889",
-      "firstSix": "The recommended starting dose is 0.25",
-      "sha256": "2d09416fbfd0ac7a4dd93132382b6d16d8f88c10761b2000a5f72c28469dd38e"
-    },
-    "question/mcq-84045a58c6dbb9d528a8b641/option/1@9751696601370c7140cc27e418a7da015251aec7206c674391a41652ddb2b311": {
-      "source": "Hazzard 8e",
-      "locator": "p. 888",
-      "firstSix": "TABLE 58-5 DELIRIUM RISK FACTORS AND",
-      "sha256": "6b22893bea28739139ad4a9c40a396532f91ba14eb9935787b4754fc42c8e369"
-    },
-    "question/mcq-84045a58c6dbb9d528a8b641/option/1@d8a9ef0f5e41fe1578ee29c95a5cca0cb866f1035226176beaf0d234a70913a0": {
-      "source": "Hazzard 8e",
-      "locator": "p. 888",
-      "firstSix": "In selected cases such strategies must",
-      "sha256": "d0242903df3a9d024d06f805f5d0662b3c3730701a8a28ae346d9fc36a292495"
-    },
-    "question/mcq-84045a58c6dbb9d528a8b641/option/2@34276b69319050a460f2c054911aa9c9a20ab1e2c2d2c5ebfbed32eb0421a7a1": {
-      "source": "Hazzard 8e",
-      "locator": "p. 889",
-      "firstSix": "Alternatively an atypical antipsychotic may be",
-      "sha256": "1ad0628f1d79b47c4c1a368b6a457b2b2ea4678379b09fdefe447b2c34cba1cf"
-    },
-    "question/mcq-84045a58c6dbb9d528a8b641/option/3@93d3df229cf8148c60a5e444a083a69e302612660db77a5a50402a1cbbf10e1e": {
-      "source": "Hazzard 8e",
-      "locator": "p. 889",
-      "firstSix": "Other Pharmacologic Approaches Benzodiazepines eg lorazepam",
-      "sha256": "c7bcbd2dc9c39f3670f9cb5c8ee395b4689f894709da86d02ed7a0af62be6297"
     },
     "question/mcq-86e71dd2f3bd67c3beac3b96/key-note@af7b1d61bf8b6801f223292dbe7d38b44bb508090c1745cc28724768e961d43e": {
       "source": "basic/2024-09/key.pdf",
@@ -87967,6 +87205,1704 @@
       "locator": "p. 881",
       "sha256": "40527f414578b9d9edb5b4ddeb9815343579c40c3bbcbdf983574a1094ed4f83",
       "source": "Hazzard 8e"
+    },
+    "question/mcq-6a5c61ca8d8c798f6a24f571/opening@a12907ce4124d7ecd8d5f581020a9357ff11b68690c44af6808fb9dc21d81f81": {
+      "firstSix": "Low Weak Recommendation 6.1 Quality of",
+      "locator": "section: Executive summary",
+      "sha256": "1f67f1cc432ef5d125b9d2bc1b0caac2959e2e6e08b6bf66d67792f2cf688d99",
+      "source": "guidelines/PMC10763721-Aldecoa-2024-ESAIC-postoperative-delirium-guideline-fulltext-BioC.json"
+    },
+    "question/mcq-6a5c61ca8d8c798f6a24f571/opening@96303495a1f27f467bc0f4d652d33eaf215a252b19bbb644d3f13a066fba5d7d": {
+      "firstSix": "The clinical end point should be",
+      "locator": "p. 889",
+      "sha256": "48e22500fa57bc167e9d6c9626f9ae14f7ea99ba7cceddcdcac87f098becd4ac",
+      "source": "Hazzard 8e"
+    },
+    "question/mcq-6a5c61ca8d8c798f6a24f571/trap@9e72d3c79934aefb3eecc785715434784e537ea0994019b74100a4607e855c41": {
+      "firstSix": "The clinical end point should be",
+      "locator": "p. 889",
+      "sha256": "48e22500fa57bc167e9d6c9626f9ae14f7ea99ba7cceddcdcac87f098becd4ac",
+      "source": "Hazzard 8e"
+    },
+    "question/mcq-6a5c61ca8d8c798f6a24f571/key-note@54298d8179bd460ff030d7f985a45e9630d6b11ba7ff79d5bf33b451147bce17": {
+      "firstSix": "Low Weak Recommendation 6.1 Quality of",
+      "locator": "section: Executive summary",
+      "sha256": "1f67f1cc432ef5d125b9d2bc1b0caac2959e2e6e08b6bf66d67792f2cf688d99",
+      "source": "guidelines/PMC10763721-Aldecoa-2024-ESAIC-postoperative-delirium-guideline-fulltext-BioC.json"
+    },
+    "question/mcq-6a5c61ca8d8c798f6a24f571/key-note@7b2ae22739898650dc0e4aef6eb8292983f0a66b9e8e62fdd6ee7c3a6402d8af": {
+      "firstSix": "A subsequent maintenance dose consisting of",
+      "locator": "p. 889",
+      "sha256": "9c6552f91652d8813925aba0221d52012dea338c3c873d4bed9de000280968b1",
+      "source": "Hazzard 8e"
+    },
+    "question/mcq-6a5c61ca8d8c798f6a24f571/option/3@86c1925bc6dd62683061909d0e8470e4e277fad55ffed1dbb098cf1d169cec81": {
+      "firstSix": "In selected cases such strategies must",
+      "locator": "p. 888",
+      "sha256": "d0242903df3a9d024d06f805f5d0662b3c3730701a8a28ae346d9fc36a292495",
+      "source": "Hazzard 8e"
+    },
+    "question/mcq-6a5c61ca8d8c798f6a24f571/option/0@8fb984acdb84302498845aecc2432b9120faf0834f6f08edec71c0ff5b30feec": {
+      "firstSix": "A subsequent maintenance dose consisting of",
+      "locator": "p. 889",
+      "sha256": "9c6552f91652d8813925aba0221d52012dea338c3c873d4bed9de000280968b1",
+      "source": "Hazzard 8e"
+    },
+    "question/mcq-6a5c61ca8d8c798f6a24f571/option/1@22c52a1250a08ecdc0fd8f55f3f719f06a4deff69dbbf519b12669f397fcec4c": {
+      "firstSix": "Most older patients naïve to prior",
+      "locator": "p. 889",
+      "sha256": "19904de1ffd2bca00032bf8989522b01d93c23fe09ba6996cf3b33b3ec8619f9",
+      "source": "Hazzard 8e"
+    },
+    "question/mcq-6a5c61ca8d8c798f6a24f571/option/2@61ace47ea0583f00bb95b46b4e98014b9ee74116505bc46d91c1b852c85133ed": {
+      "firstSix": "The clinical end point should be",
+      "locator": "p. 889",
+      "sha256": "48e22500fa57bc167e9d6c9626f9ae14f7ea99ba7cceddcdcac87f098becd4ac",
+      "source": "Hazzard 8e"
+    },
+    "question/mcq-84045a58c6dbb9d528a8b641/option/3@118fdd962017294eec67a65b3d0f3ab29cba30d3f700710dd254fcad9bb9b63c": {
+      "firstSix": "Other Pharmacologic Approaches Benzodiazepines eg lorazepam",
+      "locator": "p. 889",
+      "sha256": "c7bcbd2dc9c39f3670f9cb5c8ee395b4689f894709da86d02ed7a0af62be6297",
+      "source": "Hazzard 8e"
+    },
+    "question/mcq-84045a58c6dbb9d528a8b641/opening@9c57f4bfc8f33ed6cfb5140ffad3f13de6893c68df302d9c73caefc85f132bc8": {
+      "firstSix": "Ensure effective communication and reorientation for",
+      "locator": "section: 1.7.2",
+      "sha256": "bca19c8d7318034da9a79abb0ccb8fe27c1b3075eba286536b84bbd21fe55ebd",
+      "source": "guidelines/NICE-CG103-delirium-recommendations-2023-update.html"
+    },
+    "question/mcq-84045a58c6dbb9d528a8b641/opening@bf42d72887110d8e8c8e0ddf28cc0e1613e9cceaec1017f79891447ba7bde300": {
+      "firstSix": "If a person with delirium is",
+      "locator": "section: 1.7.4",
+      "sha256": "d6abc13ce0476765fbb95614080e8a41b2e7d7962a7b871d0fda286426945d83",
+      "source": "guidelines/NICE-CG103-delirium-recommendations-2023-update.html"
+    },
+    "question/mcq-84045a58c6dbb9d528a8b641/trap@94dfc5a841954e7c78abb980492317329bdfb91693fe96a02438b869543e0523": {
+      "firstSix": "If a person with delirium is",
+      "locator": "section: 1.7.3",
+      "sha256": "d593f06a2175b8ce4acec1c9e03ffaab613e4e22b9286899c7a3aab8281ba262",
+      "source": "guidelines/NICE-CG103-delirium-recommendations-2023-update.html"
+    },
+    "question/mcq-84045a58c6dbb9d528a8b641/option/1@0d40c42740df96eda3a5fb99bc428548310ad00362698d57190bb98e4ff69ae0": {
+      "firstSix": "If a person with delirium is",
+      "locator": "section: 1.7.4",
+      "sha256": "d6abc13ce0476765fbb95614080e8a41b2e7d7962a7b871d0fda286426945d83",
+      "source": "guidelines/NICE-CG103-delirium-recommendations-2023-update.html"
+    },
+    "question/mcq-84045a58c6dbb9d528a8b641/option/2@98152d7bf8b84d32b05fe3b1fc46f906ac6caadd11a3d0faf3359f1b2d59ce07": {
+      "firstSix": "In selected cases such strategies must",
+      "locator": "p. 888",
+      "sha256": "d0242903df3a9d024d06f805f5d0662b3c3730701a8a28ae346d9fc36a292495",
+      "source": "Hazzard 8e"
+    },
+    "question/mcq-84045a58c6dbb9d528a8b641/option/0@37ab65a1b80c6372d8c6bc273a95f1c4e239a48838a050d1ae68ca3118e52a98": {
+      "firstSix": "Overall data does not support the",
+      "locator": "p. 889",
+      "sha256": "870ba3b52ff0416dca78fe2fe7483b4a682810b9a18ecd65fe2eb31a6c465c36",
+      "source": "Hazzard 8e"
+    },
+    "question/mcq-5fe45d621ac7720d2b98a24b/trap@598d66ba2ba0c1de95d7c622896700ab2ea6d4a06aefb1eb9cf112b93a2901af": {
+      "firstSix": "Dosage Modification in Patients with Renal",
+      "locator": "section: results[0].dosage_and_administration",
+      "sha256": "63770b139b46f248b0e650d4c38e755090ef5c5831d555b409b798e8c4cd803e",
+      "source": "guidelines/FDA-label-tramadol-hydrochloride-tablets-Teva-2025-openFDA.json"
+    },
+    "question/mcq-5fe45d621ac7720d2b98a24b/option/0@bd56039ec8e81a14709a928c563e1facfc0114862009b55897b180b2ae5eb371": {
+      "firstSix": "Dosage Modification in Patients with Renal",
+      "locator": "section: results[0].dosage_and_administration",
+      "sha256": "63770b139b46f248b0e650d4c38e755090ef5c5831d555b409b798e8c4cd803e",
+      "source": "guidelines/FDA-label-tramadol-hydrochloride-tablets-Teva-2025-openFDA.json"
+    },
+    "question/mcq-5fe45d621ac7720d2b98a24b/opening@75ff4a1e6801700c9a82178ff3f37f00fa848eacdb0158730d6f2ed0fbc9c0f8": {
+      "firstSix": "Dosage Modification in Patients with Renal",
+      "locator": "section: results[0].dosage_and_administration",
+      "sha256": "63770b139b46f248b0e650d4c38e755090ef5c5831d555b409b798e8c4cd803e",
+      "source": "guidelines/FDA-label-tramadol-hydrochloride-tablets-Teva-2025-openFDA.json"
+    },
+    "question/mcq-5fe45d621ac7720d2b98a24b/opening@53b09fdc83835840d4f7d41ade0432641ab4d7d2f3777612532485b447f5f8df": {
+      "firstSix": "Dosage Modification in Patients with Renal",
+      "locator": "section: results[0].dosage_and_administration",
+      "sha256": "63770b139b46f248b0e650d4c38e755090ef5c5831d555b409b798e8c4cd803e",
+      "source": "guidelines/FDA-label-tramadol-hydrochloride-tablets-Teva-2025-openFDA.json"
+    },
+    "question/mcq-5fe45d621ac7720d2b98a24b/option/2@c277d32fef7f7ca52739bf8a1fdb3396f7ef659b87d07e2b21f0e40f1ba8f4c4": {
+      "firstSix": "Dosage Modification in Patients with Renal",
+      "locator": "section: results[0].dosage_and_administration",
+      "sha256": "63770b139b46f248b0e650d4c38e755090ef5c5831d555b409b798e8c4cd803e",
+      "source": "guidelines/FDA-label-tramadol-hydrochloride-tablets-Teva-2025-openFDA.json"
+    },
+    "question/mcq-5fe45d621ac7720d2b98a24b/option/3@9e5e2a5507edd0ada4fe85c5320f330fa8d216b11638f3d38684b4c1ad03bd73": {
+      "firstSix": "Dosage Modification in Patients with Renal",
+      "locator": "section: results[0].dosage_and_administration",
+      "sha256": "63770b139b46f248b0e650d4c38e755090ef5c5831d555b409b798e8c4cd803e",
+      "source": "guidelines/FDA-label-tramadol-hydrochloride-tablets-Teva-2025-openFDA.json"
+    },
+    "question/mcq-5fe45d621ac7720d2b98a24b/option/1@ca1ad938f04426e036cb5e744c3ba7d76cafef0f0f40cc15898aba0e1b73d095": {
+      "firstSix": "Dosage Modification in Patients with Renal",
+      "locator": "section: results[0].dosage_and_administration",
+      "sha256": "63770b139b46f248b0e650d4c38e755090ef5c5831d555b409b798e8c4cd803e",
+      "source": "guidelines/FDA-label-tramadol-hydrochloride-tablets-Teva-2025-openFDA.json"
+    },
+    "question/mcq-45b58f340222ad48c888ec10/option/2@9a51568b7a3090b7e24c2639b55c8e1715a5faf2b7a7ff22445efbd1bdca2b20": {
+      "firstSix": "Address immobility or limited mobility through",
+      "locator": "section: 1.4.8",
+      "sha256": "ebf972015a0482bf73600311bd2f208e3d5ff86e73eb72795db4be2af62516d7",
+      "source": "guidelines/NICE-CG103-delirium-recommendations-2023-update.html"
+    },
+    "question/mcq-45b58f340222ad48c888ec10/trap@e2c31fbc12928e0190ed8de30b9a5517b0ad6ff0419ba59e91c822d90c73edd0": {
+      "firstSix": "Address infection by looking for and",
+      "locator": "section: 1.4.7",
+      "sha256": "497ad8990ba39e857914e3107e493a99be225ae8d9833dea23140f6dddbac72e",
+      "source": "guidelines/NICE-CG103-delirium-recommendations-2023-update.html"
+    },
+    "question/mcq-45b58f340222ad48c888ec10/option/0@c9d8599833a5be5e1b07693ca6080e0b4fe88132caead29280f97cab8f5ac89e": {
+      "firstSix": "Promote good sleep patterns and sleep",
+      "locator": "section: 1.4.13",
+      "sha256": "66d6152afcd6b3c014bea14f902c4056bb2ed60f79f4788821788ee85dbc9d21",
+      "source": "guidelines/NICE-CG103-delirium-recommendations-2023-update.html"
+    },
+    "question/mcq-45b58f340222ad48c888ec10/opening@9be607a7729dd66b79766bccff04ec048365665b3f397d5775fe256472a77ee3": {
+      "firstSix": "TABLE 58-5 DELIRIUM RISK FACTORS AND",
+      "locator": "p. 888",
+      "sha256": "6b22893bea28739139ad4a9c40a396532f91ba14eb9935787b4754fc42c8e369",
+      "source": "Hazzard 8e"
+    },
+    "question/mcq-45b58f340222ad48c888ec10/opening@93195257b6d29fb084d6a829cc1aee15f1326961b440cbbb13890130a67ea867": {
+      "firstSix": "TABLE 58-5 DELIRIUM RISK FACTORS AND",
+      "locator": "p. 888",
+      "sha256": "6b22893bea28739139ad4a9c40a396532f91ba14eb9935787b4754fc42c8e369",
+      "source": "Hazzard 8e"
+    },
+    "question/mcq-45b58f340222ad48c888ec10/option/1@2cfbdd707f078d2f3cf68ded29ad28726b9e6eff83f9811710bb7dab38fc4f9f": {
+      "firstSix": "Promote good sleep patterns and sleep",
+      "locator": "section: 1.4.13",
+      "sha256": "66d6152afcd6b3c014bea14f902c4056bb2ed60f79f4788821788ee85dbc9d21",
+      "source": "guidelines/NICE-CG103-delirium-recommendations-2023-update.html"
+    },
+    "question/mcq-45b58f340222ad48c888ec10/option/3@710f6ad5f6a00e4a3bf060f5a6ae57c20cf4e0068015ab712f3d1cf282d949be": {
+      "firstSix": "Precipitating Factors Major precipitating factors identified",
+      "locator": "p. 882",
+      "sha256": "8c77e06e446421a988bd2e587b59c513b96cc9be77de847ad617788440c5b04a",
+      "source": "Hazzard 8e"
+    },
+    "question/mcq-83997f722dc1b9394be0face/trap@a818bdf3c941f23f92e372aa789450572c863cff85f8a1403069b48d55689553": {
+      "firstSix": "Lucid intervals are characteristic and the",
+      "locator": "p. 883",
+      "sha256": "0ed35f7a294ac190aecd9756f7f7427b8b309031f8ecbe4d42c35ad89d179883",
+      "source": "Hazzard 8e"
+    },
+    "question/mcq-83997f722dc1b9394be0face/option/2@4e70bc52fc7264158a72467cc953ba4aff7d6232f57d18262007e336fe4a66f8": {
+      "firstSix": "Inattention is manifested as difficulty focusing",
+      "locator": "p. 883",
+      "sha256": "454a5d4cad77f3bf37d7ffaa8241fae92ddd097023deb7edc9f5dc527da280af",
+      "source": "Hazzard 8e"
+    },
+    "question/mcq-83997f722dc1b9394be0face/option/3@205d14bbc6a76da8b9f76940eeb7d00e4d7e6366c8f6ba636209f5664ce74af9": {
+      "firstSix": "Another key feature is the fluctuating",
+      "locator": "p. 883",
+      "sha256": "49ff13e1b2ac478971d5edc1a26a8138f6052981d67982a34d18dabac75ea480",
+      "source": "Hazzard 8e"
+    },
+    "question/mcq-83997f722dc1b9394be0face/option/1@e4c16b0e6e7a4d540ce1da3def3bed106fa0b048f283e0f5387d97c0d66fb127": {
+      "firstSix": "TABLE 58-4 DIFFERENTIAL DIAGNOSIS OF ALTERED",
+      "locator": "p. 886",
+      "sha256": "40bd47225540b078595442f956ede23a3916e0937f7a892d1d1da73f3661d27b",
+      "source": "Hazzard 8e"
+    },
+    "question/mcq-83997f722dc1b9394be0face/option/0@605da3d836619824ea11a1afc078ea0ff3e9557e41cf767ad2e3aa1d2da85162": {
+      "firstSix": "TABLE 58-4 DIFFERENTIAL DIAGNOSIS OF ALTERED",
+      "locator": "p. 886",
+      "sha256": "40bd47225540b078595442f956ede23a3916e0937f7a892d1d1da73f3661d27b",
+      "source": "Hazzard 8e"
+    },
+    "question/mcq-83997f722dc1b9394be0face/opening@0bdfd30d379c0bc6edf25dabd28075ffcfb523f76d2874e0f51f8cc105555186": {
+      "firstSix": "TABLE 58-4 DIFFERENTIAL DIAGNOSIS OF ALTERED",
+      "locator": "p. 886",
+      "sha256": "40bd47225540b078595442f956ede23a3916e0937f7a892d1d1da73f3661d27b",
+      "source": "Hazzard 8e"
+    },
+    "question/mcq-83997f722dc1b9394be0face/opening@60a7a0ca31fc114034c650d39077e06204829c892579adfc3e0359c3183a0173": {
+      "firstSix": "PRESENTATION Cardinal Features Acute onset and",
+      "locator": "p. 883",
+      "sha256": "c65cb5e81e96cd0b0f99ba5e8e3246cbe905476e86ee3ab0906fde75d4aa0a36",
+      "source": "Hazzard 8e"
+    },
+    "question/mcq-cdc4bd32d78c4e6b173974fe/option/0@1bca44df93571086682f2b892b6db7801a4efd228cd383bf5da13e860861e9eb": {
+      "firstSix": "Anticholinergics including antihistamines antiparkinsonian agents skeletal",
+      "locator": "p. 883",
+      "sha256": "5494295bd9e4cae03ced0d9b2bf5c6c02d2af68d34739b6b7c04375d13cb6723",
+      "source": "Hazzard 8e"
+    },
+    "question/mcq-cdc4bd32d78c4e6b173974fe/option/2@b6ffdb8a37bda24e76c6162598895e97e4515baf84040db873d2ba5468b2cb32": {
+      "firstSix": "Lumbar puncture with cerebrospinal fluid examination",
+      "locator": "p. 885",
+      "sha256": "1680ef2a0cb801b0d9c80b1e272b721ce9e33fe67fc96efe2c2984a7c0aad6ae",
+      "source": "Hazzard 8e"
+    },
+    "question/mcq-cdc4bd32d78c4e6b173974fe/option/3@0dbb01c8afeaa6646d4c2bf2cd12cecf5c1ff0816259d8204456d663b8383580": {
+      "firstSix": "In selected cases such strategies must",
+      "locator": "p. 888",
+      "sha256": "d0242903df3a9d024d06f805f5d0662b3c3730701a8a28ae346d9fc36a292495",
+      "source": "Hazzard 8e"
+    },
+    "question/mcq-cdc4bd32d78c4e6b173974fe/opening@3a3f28c6ca14ce0fa44dfc64c32d17c3669c5eec43f48701ea4e835310024b5f": {
+      "firstSix": "Any medications with known psychoactive effects",
+      "locator": "p. 885",
+      "sha256": "63d647b225be790eb7205e3a9fb9f08d06b6d61ee7d8a9182e1ca58a291ff48a",
+      "source": "Hazzard 8e"
+    },
+    "question/mcq-cdc4bd32d78c4e6b173974fe/opening@9429a14f4243c023ab4e89ce8bb0b8f3232f246214e59b89d0220efec83cd8be": {
+      "firstSix": "Anticholinergics including antihistamines antiparkinsonian agents skeletal",
+      "locator": "p. 883",
+      "sha256": "5494295bd9e4cae03ced0d9b2bf5c6c02d2af68d34739b6b7c04375d13cb6723",
+      "source": "Hazzard 8e"
+    },
+    "question/mcq-cdc4bd32d78c4e6b173974fe/trap@4ee459a7b3b15a288343d824bda83f2ac4e1f9a1425c044239f622cb77cfba3d": {
+      "firstSix": "Anticholinergics including antihistamines antiparkinsonian agents skeletal",
+      "locator": "p. 883",
+      "sha256": "5494295bd9e4cae03ced0d9b2bf5c6c02d2af68d34739b6b7c04375d13cb6723",
+      "source": "Hazzard 8e"
+    },
+    "question/mcq-cdc4bd32d78c4e6b173974fe/option/1@c09ddc14ddcdd6f8780c4ce9b40391fb01b677920ccaa1438f112c0c61038e3d": {
+      "firstSix": "Anticholinergics including antihistamines antiparkinsonian agents skeletal",
+      "locator": "p. 883",
+      "sha256": "5494295bd9e4cae03ced0d9b2bf5c6c02d2af68d34739b6b7c04375d13cb6723",
+      "source": "Hazzard 8e"
+    },
+    "question/mcq-56773e414e88f3e9f98cd327/option/2@31e1c7c6aa6e162f4a9dcd57d83248eaf06cc8a9a49c603df2d59df2c323dffe": {
+      "firstSix": "In randomized trials of melatonin and",
+      "locator": "p. 889",
+      "sha256": "594f3445e7e14872f96663ba6b36552e2bf590d5b0b14ba6013176e91e2d8d76",
+      "source": "Hazzard 8e"
+    },
+    "question/mcq-56773e414e88f3e9f98cd327/option/0@a7e70d3b2c97f17b8fb568da643ba0edd3496b633215b0599ccb702ebb18720c": {
+      "firstSix": "Promote good sleep patterns and sleep",
+      "locator": "section: 1.4.13",
+      "sha256": "66d6152afcd6b3c014bea14f902c4056bb2ed60f79f4788821788ee85dbc9d21",
+      "source": "guidelines/NICE-CG103-delirium-recommendations-2023-update.html"
+    },
+    "question/mcq-56773e414e88f3e9f98cd327/option/1@63c2323b2c49a57b96712fc152fb7ad9bfec8091a8f62752fef39ec2b0de8283": {
+      "firstSix": "An environment with decreased noise allowing",
+      "locator": "p. 888",
+      "sha256": "2c95f49d35a1b9ba1c0f6da18078eff78840df3aebff3c5a84fdf76d014a5d5c",
+      "source": "Hazzard 8e"
+    },
+    "question/mcq-56773e414e88f3e9f98cd327/trap@17e6876dbb1bb43abe157c1937adcad67263f66e6c0119b5fcdb8f3887c0e619": {
+      "firstSix": "Promote good sleep patterns and sleep",
+      "locator": "section: 1.4.13",
+      "sha256": "66d6152afcd6b3c014bea14f902c4056bb2ed60f79f4788821788ee85dbc9d21",
+      "source": "guidelines/NICE-CG103-delirium-recommendations-2023-update.html"
+    },
+    "question/mcq-56773e414e88f3e9f98cd327/option/3@4e2a138eae669df6bf2a9124490a66e0d2d7810cb7e8fa8196aefcf4cd0519a5": {
+      "firstSix": "An environment with decreased noise allowing",
+      "locator": "p. 888",
+      "sha256": "2c95f49d35a1b9ba1c0f6da18078eff78840df3aebff3c5a84fdf76d014a5d5c",
+      "source": "Hazzard 8e"
+    },
+    "question/mcq-56773e414e88f3e9f98cd327/opening@56bf35fef8f039f05df20f970bd8dc0eb88eccf03e3d1f8569819c0c955afd67": {
+      "firstSix": "TABLE 58-5 DELIRIUM RISK FACTORS AND",
+      "locator": "p. 888",
+      "sha256": "6b22893bea28739139ad4a9c40a396532f91ba14eb9935787b4754fc42c8e369",
+      "source": "Hazzard 8e"
+    },
+    "question/mcq-56773e414e88f3e9f98cd327/opening@62a38cf916377cad8718455326e60ce4ac4d89e77d2cedefbc89896e0cc4864a": {
+      "firstSix": "TABLE 58-5 DELIRIUM RISK FACTORS AND",
+      "locator": "p. 888",
+      "sha256": "6b22893bea28739139ad4a9c40a396532f91ba14eb9935787b4754fc42c8e369",
+      "source": "Hazzard 8e"
+    },
+    "question/mcq-bf6b65669c6fe9c597811d38/trap@65cad036ebf7c72773a345c7355422023d5390ce4bffa8707a0fcec25662e980": {
+      "firstSix": "Confusion Assessment Method ICU version CAM-ICU",
+      "locator": "p. 884",
+      "sha256": "051b84cdeaaf7704f7ab8f387db0de4b92ea83f9f9f64193bbfc410835eaa6e0",
+      "source": "Hazzard 8e"
+    },
+    "question/mcq-bf6b65669c6fe9c597811d38/option/0@457a54ffa86d0abda18b54342916f46623c752e4a7281b6c2d82cb1955252e22": {
+      "firstSix": "If the assessment described in recommendation",
+      "locator": "section: 1.6.2",
+      "sha256": "6918c88877be76087c03260926906154b904521dee46c6d39333fa38b90e7873",
+      "source": "guidelines/NICE-CG103-delirium-recommendations-2023-update.html"
+    },
+    "question/mcq-bf6b65669c6fe9c597811d38/option/2@23ab69519d1b5a1a2af913d5457ebb9a927109ee33d6d3de0cab08920a0171ae": {
+      "firstSix": "Confusion Assessment Method ICU version CAM-ICU",
+      "locator": "p. 884",
+      "sha256": "051b84cdeaaf7704f7ab8f387db0de4b92ea83f9f9f64193bbfc410835eaa6e0",
+      "source": "Hazzard 8e"
+    },
+    "question/mcq-bf6b65669c6fe9c597811d38/option/1@4bcdbc9b4334a99a1165cf8fb46b3fd9d8154a5ee8416c8240dd28e431ea5bdc": {
+      "firstSix": "Confusion Assessment Method ICU version CAM-ICU",
+      "locator": "p. 884",
+      "sha256": "051b84cdeaaf7704f7ab8f387db0de4b92ea83f9f9f64193bbfc410835eaa6e0",
+      "source": "Hazzard 8e"
+    },
+    "question/mcq-bf6b65669c6fe9c597811d38/option/3@15c0d12124c5e1aab8d0bc25802c35eee56da48e1ba5969f55ee3a7e476acb25": {
+      "firstSix": "In critical care or in the",
+      "locator": "section: 1.6.1",
+      "sha256": "c72e2455d99149b73f35acfcfcb7b03c84b835a4a5d302eaf116ba59f489235c",
+      "source": "guidelines/NICE-CG103-delirium-recommendations-2023-update.html"
+    },
+    "question/mcq-bf6b65669c6fe9c597811d38/opening@0ddd97ff67dd6a94be25d3c452f22e1eb7909e976465b79eea27ac8094962dea": {
+      "firstSix": "In critical care or in the",
+      "locator": "section: 1.6.1",
+      "sha256": "c72e2455d99149b73f35acfcfcb7b03c84b835a4a5d302eaf116ba59f489235c",
+      "source": "guidelines/NICE-CG103-delirium-recommendations-2023-update.html"
+    },
+    "question/mcq-bf6b65669c6fe9c597811d38/opening@2977537d80d8c1d99dc7cc64d9dc67a7970bf08639775e95b304c9ae8737a777": {
+      "firstSix": "Confusion Assessment Method ICU version CAM-ICU",
+      "locator": "p. 884",
+      "sha256": "051b84cdeaaf7704f7ab8f387db0de4b92ea83f9f9f64193bbfc410835eaa6e0",
+      "source": "Hazzard 8e"
+    },
+    "question/mcq-46b4bcbe1d70cacda1c486d5/trap@376d0dd30434bf6f67d65a47d1952d2ce00189f40a936476e90457c6baa7c8ce": {
+      "firstSix": "NEURONTIN Dosage Based on Renal Function",
+      "locator": "section: results[0].dosage_and_administration",
+      "sha256": "4c1872e62c62fd9d14b43d80f4c67b7b61903e3eef63743331d6dd806c026628",
+      "source": "guidelines/FDA-label-Neurontin-gabapentin-ParkeDavisPfizer-2022-openFDA.json"
+    },
+    "question/mcq-46b4bcbe1d70cacda1c486d5/opening@2161f5dfd32f04f589aff2952852ad6130036f9e320df7e313f0fb7327630ec0": {
+      "firstSix": "NEURONTIN Dosage Based on Renal Function",
+      "locator": "section: results[0].dosage_and_administration",
+      "sha256": "4c1872e62c62fd9d14b43d80f4c67b7b61903e3eef63743331d6dd806c026628",
+      "source": "guidelines/FDA-label-Neurontin-gabapentin-ParkeDavisPfizer-2022-openFDA.json"
+    },
+    "question/mcq-46b4bcbe1d70cacda1c486d5/opening@d5a3fc780600189506f35870542d7b017d5f05fb351f59f89663fff6f3575bd0": {
+      "firstSix": "NEURONTIN Dosage Based on Renal Function",
+      "locator": "section: results[0].dosage_and_administration",
+      "sha256": "4c1872e62c62fd9d14b43d80f4c67b7b61903e3eef63743331d6dd806c026628",
+      "source": "guidelines/FDA-label-Neurontin-gabapentin-ParkeDavisPfizer-2022-openFDA.json"
+    },
+    "question/mcq-46b4bcbe1d70cacda1c486d5/option/0@88b9f847cad7db1a582c5628602618ea109c22d70c6ded7ccdc34fdc6a11ff2d": {
+      "firstSix": "NEURONTIN Dosage Based on Renal Function",
+      "locator": "section: results[0].dosage_and_administration",
+      "sha256": "4c1872e62c62fd9d14b43d80f4c67b7b61903e3eef63743331d6dd806c026628",
+      "source": "guidelines/FDA-label-Neurontin-gabapentin-ParkeDavisPfizer-2022-openFDA.json"
+    },
+    "question/mcq-46b4bcbe1d70cacda1c486d5/option/1@514c428b8e9af470de2b94bc9163aa781d43371732b76d5588e3af1314db0dcd": {
+      "firstSix": "NEURONTIN Dosage Based on Renal Function",
+      "locator": "section: results[0].dosage_and_administration",
+      "sha256": "4c1872e62c62fd9d14b43d80f4c67b7b61903e3eef63743331d6dd806c026628",
+      "source": "guidelines/FDA-label-Neurontin-gabapentin-ParkeDavisPfizer-2022-openFDA.json"
+    },
+    "question/mcq-46b4bcbe1d70cacda1c486d5/option/2@20b8ebc84216e6d85905093abc63a6906b3e71b1f6d9338b0e15443b6632e95d": {
+      "firstSix": "NEURONTIN Dosage Based on Renal Function",
+      "locator": "section: results[0].dosage_and_administration",
+      "sha256": "4c1872e62c62fd9d14b43d80f4c67b7b61903e3eef63743331d6dd806c026628",
+      "source": "guidelines/FDA-label-Neurontin-gabapentin-ParkeDavisPfizer-2022-openFDA.json"
+    },
+    "question/mcq-46b4bcbe1d70cacda1c486d5/option/3@1d8f19fc84972a8a8db22a9fb151dbb8b7fa8de144e365dbf8b0899c842acdff": {
+      "firstSix": "NEURONTIN Dosage Based on Renal Function",
+      "locator": "section: results[0].dosage_and_administration",
+      "sha256": "4c1872e62c62fd9d14b43d80f4c67b7b61903e3eef63743331d6dd806c026628",
+      "source": "guidelines/FDA-label-Neurontin-gabapentin-ParkeDavisPfizer-2022-openFDA.json"
+    },
+    "question/mcq-96dc1672da29e913039241a6/option/1@3de389099c4c60a9d198b9a32265409cd435438e8e686a3d147d0ee22bafe166": {
+      "firstSix": "Patients with delirium on admission to",
+      "locator": "p. 890",
+      "sha256": "4294202cdc9511f9384512d11eff1edd7a0e83f047f07396f5199a20593ee632",
+      "source": "Hazzard 8e"
+    },
+    "question/mcq-96dc1672da29e913039241a6/opening@e3ca2b9979cc821dc9fa1f29158813dda24f890c7231d9bd2b3765937560da8e": {
+      "firstSix": "Persistence of delirium prevents functional recovery",
+      "locator": "p. 890",
+      "sha256": "6f08c2d221cadc4d947c6fcf43b1fd1a07569e5192baa5473652853c67042b03",
+      "source": "Hazzard 8e"
+    },
+    "question/mcq-96dc1672da29e913039241a6/opening@7cbf42d39666282c596b882b3fc262920b93251f5faf08f28a2212f8676ab4fb": {
+      "firstSix": "Persistence of delirium prevents functional recovery",
+      "locator": "p. 890",
+      "sha256": "6f08c2d221cadc4d947c6fcf43b1fd1a07569e5192baa5473652853c67042b03",
+      "source": "Hazzard 8e"
+    },
+    "question/mcq-96dc1672da29e913039241a6/trap@39ee10337d7ffbfb7bf05edbc1a5bddbc8de33cfe2647f3a76129899f749f247": {
+      "firstSix": "Persistence of delirium prevents functional recovery",
+      "locator": "p. 890",
+      "sha256": "6f08c2d221cadc4d947c6fcf43b1fd1a07569e5192baa5473652853c67042b03",
+      "source": "Hazzard 8e"
+    },
+    "question/mcq-96dc1672da29e913039241a6/option/0@d11dadcd4e7105080fe51127a8f9331ddd16ea84a659afd7c7cee91fe97189ed": {
+      "firstSix": "For people in whom delirium does",
+      "locator": "section: 1.7.5",
+      "sha256": "0f33edaccbe2735362c581e6fcbb1da2d6a0836bf867320401e89cccfbccff29",
+      "source": "guidelines/NICE-CG103-delirium-recommendations-2023-update.html"
+    },
+    "question/mcq-96dc1672da29e913039241a6/option/3@91ecaa144ad7ad00665b5ff790c01352f7d7005c82c4e671eba81129d8c5029d": {
+      "firstSix": "Persistence of delirium prevents functional recovery",
+      "locator": "p. 890",
+      "sha256": "6f08c2d221cadc4d947c6fcf43b1fd1a07569e5192baa5473652853c67042b03",
+      "source": "Hazzard 8e"
+    },
+    "question/mcq-96dc1672da29e913039241a6/option/2@ecee04cac12cd34a46a7b19ce24c46b030d89d94fbd5e3053a8497c1e108df44": {
+      "firstSix": "Persistence of delirium prevents functional recovery",
+      "locator": "p. 890",
+      "sha256": "6f08c2d221cadc4d947c6fcf43b1fd1a07569e5192baa5473652853c67042b03",
+      "source": "Hazzard 8e"
+    },
+    "question/mcq-e3f2ab93267eef5182037a65/opening@22a1ac3977179cc1f4522eb224c025e9e3b2d0eba62d0b62435c25e80be26428": {
+      "firstSix": "In people diagnosed with delirium identify",
+      "locator": "section: 1.7.1",
+      "sha256": "67bf34f1b57242e742140c43cf4336baf4fe5b4fe4807dea838ba08cd6b37f08",
+      "source": "guidelines/NICE-CG103-delirium-recommendations-2023-update.html"
+    },
+    "question/mcq-e3f2ab93267eef5182037a65/opening@037d414a8d063ba97fb4f248130af19daefe2f5b3c1691857799172cc5db7a3e": {
+      "firstSix": "Precipitating Factors Major precipitating factors identified",
+      "locator": "p. 882",
+      "sha256": "8c77e06e446421a988bd2e587b59c513b96cc9be77de847ad617788440c5b04a",
+      "source": "Hazzard 8e"
+    },
+    "question/mcq-e3f2ab93267eef5182037a65/option/3@f45374719123090bcba2ab707f3e0db6d1383e70e0e598a0d916b44b890224b2": {
+      "firstSix": "For people in whom delirium does",
+      "locator": "section: 1.7.5",
+      "sha256": "0f33edaccbe2735362c581e6fcbb1da2d6a0836bf867320401e89cccfbccff29",
+      "source": "guidelines/NICE-CG103-delirium-recommendations-2023-update.html"
+    },
+    "question/mcq-e3f2ab93267eef5182037a65/option/2@f128a2e31257e6c4d61d90956c6571b4797d2b98169df595c8aea139915c1dc7": {
+      "firstSix": "Precipitating Factors Major precipitating factors identified",
+      "locator": "p. 882",
+      "sha256": "8c77e06e446421a988bd2e587b59c513b96cc9be77de847ad617788440c5b04a",
+      "source": "Hazzard 8e"
+    },
+    "question/mcq-e3f2ab93267eef5182037a65/option/0@3d2f94c93aed27ee6f1fe5fe1970d48366b860b13d3061f887e79f36f6bde018": {
+      "firstSix": "For people in whom delirium does",
+      "locator": "section: 1.7.5",
+      "sha256": "0f33edaccbe2735362c581e6fcbb1da2d6a0836bf867320401e89cccfbccff29",
+      "source": "guidelines/NICE-CG103-delirium-recommendations-2023-update.html"
+    },
+    "question/mcq-e3f2ab93267eef5182037a65/option/1@fa8e570caa1db9ab6e389b6e256f9fe8326d073e0d08afcf2ecffdc98f345120": {
+      "firstSix": "Brain imaging such as CT or",
+      "locator": "p. 885",
+      "sha256": "ac0f7afc14b7ba0a26d637e61fce99b06b5e2d6f2fa4973cc02565a40c76762c",
+      "source": "Hazzard 8e"
+    },
+    "question/mcq-e3f2ab93267eef5182037a65/trap@5d18a2db51c24cab8fafaeea6c9819e89a00d46b3f734c7e80aa7654955bb42f": {
+      "firstSix": "Brain imaging such as CT or",
+      "locator": "p. 885",
+      "sha256": "ac0f7afc14b7ba0a26d637e61fce99b06b5e2d6f2fa4973cc02565a40c76762c",
+      "source": "Hazzard 8e"
+    },
+    "question/mcq-5e435f15574910b998bfb83d/option/2@968d51e136ee083a7534a246a4379e096291ce3c8552956a9e408307525c2388": {
+      "firstSix": "Venous blood ammonia levels are not",
+      "locator": "section: Serum ammonia",
+      "sha256": "a1026a4cfed93c72a82a9e628728c527df312bd3d8bfce4de643c35e8990ba4f",
+      "source": "guidelines/PMC7160350-KASL-2020-cirrhosis-varices-HE-guideline-ClinMolHepatol-fulltext.xml"
+    },
+    "question/mcq-5e435f15574910b998bfb83d/trap@5d1bf92346b964320c2b5ff4fa7c7a1546bcc883b548a4135845d3e401409a31": {
+      "firstSix": "The venous blood ammonia level is",
+      "locator": "section: Serum ammonia",
+      "sha256": "88dd1f52d852f2eef6a6009af5db6a3cb989d1fb86a39e5c7954910303ce5593",
+      "source": "guidelines/PMC7160350-KASL-2020-cirrhosis-varices-HE-guideline-ClinMolHepatol-fulltext.xml"
+    },
+    "question/mcq-5e435f15574910b998bfb83d/opening@8c97c2ce25f77329a941edb9cbcdf3e8845b8763ac33f4faa6cc53949e0d2821": {
+      "firstSix": "If patients with suspected OHE have",
+      "locator": "section: Serum ammonia",
+      "sha256": "9c6e4d7721e203cf99d6fd913c315c521349d518e9c2b0ba96e178930b7e58aa",
+      "source": "guidelines/PMC7160350-KASL-2020-cirrhosis-varices-HE-guideline-ClinMolHepatol-fulltext.xml"
+    },
+    "question/mcq-5e435f15574910b998bfb83d/opening@4d4c1664a2487203eb4a6a541d3c8dbcd90b60670620e851af750c2257961dfe": {
+      "firstSix": "To confirm the diagnosis of OHE",
+      "locator": "section: Serum ammonia",
+      "sha256": "66cacc1525363230d12946bd5f4091aaecede43c26a9ada343c2c78d5b08fee3",
+      "source": "guidelines/PMC7160350-KASL-2020-cirrhosis-varices-HE-guideline-ClinMolHepatol-fulltext.xml"
+    },
+    "question/mcq-5e435f15574910b998bfb83d/option/0@63e5059798fe3a95dcd003259b4528890b567242ff3ed8c328db3958221862f7": {
+      "firstSix": "The venous blood ammonia level is",
+      "locator": "section: Serum ammonia",
+      "sha256": "88dd1f52d852f2eef6a6009af5db6a3cb989d1fb86a39e5c7954910303ce5593",
+      "source": "guidelines/PMC7160350-KASL-2020-cirrhosis-varices-HE-guideline-ClinMolHepatol-fulltext.xml"
+    },
+    "question/mcq-5e435f15574910b998bfb83d/option/3@bd47d94f98e7450f6ef54f9958dd7abfdafe937eac3297cf70029f03fded8fda": {
+      "firstSix": "To confirm the diagnosis of OHE",
+      "locator": "section: Serum ammonia",
+      "sha256": "66cacc1525363230d12946bd5f4091aaecede43c26a9ada343c2c78d5b08fee3",
+      "source": "guidelines/PMC7160350-KASL-2020-cirrhosis-varices-HE-guideline-ClinMolHepatol-fulltext.xml"
+    },
+    "question/mcq-5e435f15574910b998bfb83d/option/1@674dc63a477db41c5ceeeef61b28a4bb50a9c0492d1f81c4748aa7dbfc415181": {
+      "firstSix": "If patients with suspected OHE have",
+      "locator": "section: Serum ammonia",
+      "sha256": "9c6e4d7721e203cf99d6fd913c315c521349d518e9c2b0ba96e178930b7e58aa",
+      "source": "guidelines/PMC7160350-KASL-2020-cirrhosis-varices-HE-guideline-ClinMolHepatol-fulltext.xml"
+    },
+    "question/mcq-1a5d9fad15c87c0f2916d2b8/option/3@61302966e3ae7a79b62622a1062d0f8d0806e340d1b6c0ee9d8289100558c9ee": {
+      "firstSix": "Partial forms of delirium also adversely",
+      "locator": "p. 883",
+      "sha256": "6d90bef6dab87ca68f6103467ba73642e9b88203eae1142caf0f8adefe21323d",
+      "source": "Hazzard 8e"
+    },
+    "question/mcq-1a5d9fad15c87c0f2916d2b8/opening@9d8e53c67e68fb87883ac8911d6e967390d2361370d55c4acabf41ee02cbcca3": {
+      "firstSix": "Like the CAM algorithm a score",
+      "locator": "p. 884",
+      "sha256": "9ef073598f4bc077d48c9eceadee074644a0e0a306144fa458f9fb05fdc59436",
+      "source": "Hazzard 8e"
+    },
+    "question/mcq-1a5d9fad15c87c0f2916d2b8/opening@2f123808798acfa15d0cc005f7e4187eeca7d0a5b3fd484d932a243f9791230f": {
+      "firstSix": "Partial forms of delirium also adversely",
+      "locator": "p. 883",
+      "sha256": "6d90bef6dab87ca68f6103467ba73642e9b88203eae1142caf0f8adefe21323d",
+      "source": "Hazzard 8e"
+    },
+    "question/mcq-1a5d9fad15c87c0f2916d2b8/option/2@74c2652dab42fd7d952ecc321005dcfce7f66021c9674d7393b85027b0053d5f": {
+      "firstSix": "Recognition of partial or subsyndromal forms",
+      "locator": "p. 883",
+      "sha256": "de859922ae1d426b955930601638c9b2094c97928059f3d3c7b2a59058d0e06f",
+      "source": "Hazzard 8e"
+    },
+    "question/mcq-1a5d9fad15c87c0f2916d2b8/trap@3639a27f17debf320f93b9272a263b7d1b331bc93760c5ba5895611d70b65986": {
+      "firstSix": "Recognition of partial or subsyndromal forms",
+      "locator": "p. 883",
+      "sha256": "de859922ae1d426b955930601638c9b2094c97928059f3d3c7b2a59058d0e06f",
+      "source": "Hazzard 8e"
+    },
+    "question/mcq-1a5d9fad15c87c0f2916d2b8/option/1@703aa8c14eaa0a43bde8f28c722990d3ad907ad8eecb94b7aac82cfe11a4f6ea": {
+      "firstSix": "Acute alterations representing abrupt deteriorations in",
+      "locator": "p. 886",
+      "sha256": "dc6529041d5b46cadd2f1be98b6462f3e1e0faa4f7dbdc375cdc766d11d54c8c",
+      "source": "Hazzard 8e"
+    },
+    "question/mcq-1a5d9fad15c87c0f2916d2b8/option/0@89e71f129e5024821a9d0c964377cb5e8e32aeb5d06359df3803041fa6f98c25": {
+      "firstSix": "Like the CAM algorithm a score",
+      "locator": "p. 884",
+      "sha256": "9ef073598f4bc077d48c9eceadee074644a0e0a306144fa458f9fb05fdc59436",
+      "source": "Hazzard 8e"
+    },
+    "question/mcq-6ab5088fb1947e67e236a286/option/3@7d1f910334cee1c157af19c7e478dd0bb392b31b7f61e61fa57c947c0042de6e": {
+      "firstSix": "In selected cases such strategies must",
+      "locator": "p. 888",
+      "sha256": "d0242903df3a9d024d06f805f5d0662b3c3730701a8a28ae346d9fc36a292495",
+      "source": "Hazzard 8e"
+    },
+    "question/mcq-6ab5088fb1947e67e236a286/option/1@9ff9c6259c34d56fa3c318d3603a9474fdb2f9e3aa536b5cddbababc2fc36276": {
+      "firstSix": "If a person with delirium is",
+      "locator": "section: 1.7.4",
+      "sha256": "d6abc13ce0476765fbb95614080e8a41b2e7d7962a7b871d0fda286426945d83",
+      "source": "guidelines/NICE-CG103-delirium-recommendations-2023-update.html"
+    },
+    "question/mcq-6ab5088fb1947e67e236a286/opening@607d0a1f1d6bcae6fb34879ceb38eab75fc66b7c34e47e9c1d11eae314829f6f": {
+      "firstSix": "Many trials examining the efficacy of",
+      "locator": "p. 889",
+      "sha256": "25d6cbb372ab3d1eda9d9648e18f289e7ae2100abb785e5f8e5da53e19c2144d",
+      "source": "Hazzard 8e"
+    },
+    "question/mcq-6ab5088fb1947e67e236a286/opening@a7ec15a1f75fa9b11c874724deb4500460df95a2d1c63eadf16f9dcddd0ef318": {
+      "firstSix": "In selected cases such strategies must",
+      "locator": "p. 888",
+      "sha256": "d0242903df3a9d024d06f805f5d0662b3c3730701a8a28ae346d9fc36a292495",
+      "source": "Hazzard 8e"
+    },
+    "question/mcq-6ab5088fb1947e67e236a286/option/0@3c15bde177edc67537551e2071c2422cad7e10f6e2c3d601c9d8f0cef7e36599": {
+      "firstSix": "Many trials examining the efficacy of",
+      "locator": "p. 889",
+      "sha256": "25d6cbb372ab3d1eda9d9648e18f289e7ae2100abb785e5f8e5da53e19c2144d",
+      "source": "Hazzard 8e"
+    },
+    "question/mcq-6ab5088fb1947e67e236a286/option/2@dcdba0855fd90779c273be7a50bebb96f9d7eefe1773cfd19597392c35ca8a82": {
+      "firstSix": "Many trials examining the efficacy of",
+      "locator": "p. 889",
+      "sha256": "25d6cbb372ab3d1eda9d9648e18f289e7ae2100abb785e5f8e5da53e19c2144d",
+      "source": "Hazzard 8e"
+    },
+    "question/mcq-6ab5088fb1947e67e236a286/trap@c32cc901b1d739e1661030122cad434caba81d1ba3fa9c2846cbf7099427865f": {
+      "firstSix": "Start at the lowest clinically appropriate",
+      "locator": "section: 1.7.4",
+      "sha256": "8bf686df5159b3a9eb9c5365546e99b9a81f17efc2b0a057818cdc36780d30fd",
+      "source": "guidelines/NICE-CG103-delirium-recommendations-2023-update.html"
+    },
+    "question/mcq-8a96f6dc4fc2a4b4a03b9cba/option/1@5ae9fc061186d4dcd6df63d1966d2e8516d5b953702d677b97f94425aab8c74b": {
+      "firstSix": "Address immobility or limited mobility through",
+      "locator": "section: 1.4.8",
+      "sha256": "ebf972015a0482bf73600311bd2f208e3d5ff86e73eb72795db4be2af62516d7",
+      "source": "guidelines/NICE-CG103-delirium-recommendations-2023-update.html"
+    },
+    "question/mcq-8a96f6dc4fc2a4b4a03b9cba/trap@3f24781adf2ba873872239e022043052060d8a9934f29d461142148504541a8e": {
+      "firstSix": "Encourage all people including those unable",
+      "locator": "section: 1.4.8",
+      "sha256": "8060f01f0368fb26b69c88a07be94bb099310cd49850c5f32c00a7c63ff2a996",
+      "source": "guidelines/NICE-CG103-delirium-recommendations-2023-update.html"
+    },
+    "question/mcq-8a96f6dc4fc2a4b4a03b9cba/option/2@7fcc41c6844f9b0423e42ff3564be1645736617b5b36ab546fdb8820f6f10088": {
+      "firstSix": "Encourage all people including those unable",
+      "locator": "section: 1.4.8",
+      "sha256": "8060f01f0368fb26b69c88a07be94bb099310cd49850c5f32c00a7c63ff2a996",
+      "source": "guidelines/NICE-CG103-delirium-recommendations-2023-update.html"
+    },
+    "question/mcq-8a96f6dc4fc2a4b4a03b9cba/option/3@6c6b2a850b089fa9106b7245d05aaaa798b60c2a93793f0efd348836bb8ac03f": {
+      "firstSix": "Mobility and independence should be promoted",
+      "locator": "p. 888",
+      "sha256": "df6658fef8400adcdad4a5781dbb410ad561372e44990a2ece18354fd9c18f26",
+      "source": "Hazzard 8e"
+    },
+    "question/mcq-8a96f6dc4fc2a4b4a03b9cba/option/0@e23d5699b80007872e1006f7c1f5d24fda6c13b1f10a3aef5daa57ad7e21ba43": {
+      "firstSix": "Encourage all people including those unable",
+      "locator": "section: 1.4.8",
+      "sha256": "8060f01f0368fb26b69c88a07be94bb099310cd49850c5f32c00a7c63ff2a996",
+      "source": "guidelines/NICE-CG103-delirium-recommendations-2023-update.html"
+    },
+    "question/mcq-8a96f6dc4fc2a4b4a03b9cba/opening@782d52cf998ccc6ee82db42cd89616fdef9067f261b6028cd5c3aa561e2617c0": {
+      "firstSix": "TABLE 58-5 DELIRIUM RISK FACTORS AND",
+      "locator": "p. 888",
+      "sha256": "6b22893bea28739139ad4a9c40a396532f91ba14eb9935787b4754fc42c8e369",
+      "source": "Hazzard 8e"
+    },
+    "question/mcq-8a96f6dc4fc2a4b4a03b9cba/opening@8dd4c488c9412188f239465b15b2137f1df9c4f2681fc7aa3a892c79ef2bb69a": {
+      "firstSix": "Encourage all people including those unable",
+      "locator": "section: 1.4.8",
+      "sha256": "8060f01f0368fb26b69c88a07be94bb099310cd49850c5f32c00a7c63ff2a996",
+      "source": "guidelines/NICE-CG103-delirium-recommendations-2023-update.html"
+    },
+    "question/mcq-43761011f77f560c94410e12/option/2@b31d2bfc19c62945200effba5518bfca44e10c18b776bf88646a501310479503": {
+      "firstSix": "TABLE 58-4 DIFFERENTIAL DIAGNOSIS OF ALTERED",
+      "locator": "p. 886",
+      "sha256": "40bd47225540b078595442f956ede23a3916e0937f7a892d1d1da73f3661d27b",
+      "source": "Hazzard 8e"
+    },
+    "question/mcq-43761011f77f560c94410e12/trap@8603ef3770499287aa240fe959b74fb88b1727c3321170e53609b8cc6a192238": {
+      "firstSix": "TABLE 58-4 DIFFERENTIAL DIAGNOSIS OF ALTERED",
+      "locator": "p. 886",
+      "sha256": "40bd47225540b078595442f956ede23a3916e0937f7a892d1d1da73f3661d27b",
+      "source": "Hazzard 8e"
+    },
+    "question/mcq-43761011f77f560c94410e12/option/1@09733047bd224fb8ff4f4cdd297b47a881d962a546ee750ace57a24bdb769d59": {
+      "firstSix": "TABLE 58-4 DIFFERENTIAL DIAGNOSIS OF ALTERED",
+      "locator": "p. 886",
+      "sha256": "40bd47225540b078595442f956ede23a3916e0937f7a892d1d1da73f3661d27b",
+      "source": "Hazzard 8e"
+    },
+    "question/mcq-43761011f77f560c94410e12/opening@a8edfacfc1e5911937e7a04ff64d88303e32ed1573e6aae3f8525897fba37afb": {
+      "firstSix": "Inattention is manifested as difficulty focusing",
+      "locator": "p. 883",
+      "sha256": "454a5d4cad77f3bf37d7ffaa8241fae92ddd097023deb7edc9f5dc527da280af",
+      "source": "Hazzard 8e"
+    },
+    "question/mcq-43761011f77f560c94410e12/opening@4330cb02fa3473e84b8bcf932129bfb16c799a90f5d85ac1f4a2746a8480ebed": {
+      "firstSix": "TABLE 58-4 DIFFERENTIAL DIAGNOSIS OF ALTERED",
+      "locator": "p. 886",
+      "sha256": "40bd47225540b078595442f956ede23a3916e0937f7a892d1d1da73f3661d27b",
+      "source": "Hazzard 8e"
+    },
+    "question/mcq-43761011f77f560c94410e12/option/3@82649868932a6dabba6656dde5459607ca3d577a7cdd9865dfa59b4488fbcb96": {
+      "firstSix": "TABLE 58-4 DIFFERENTIAL DIAGNOSIS OF ALTERED",
+      "locator": "p. 886",
+      "sha256": "40bd47225540b078595442f956ede23a3916e0937f7a892d1d1da73f3661d27b",
+      "source": "Hazzard 8e"
+    },
+    "question/mcq-43761011f77f560c94410e12/option/0@6a9d9fa484f5a7c2f03915912114de909c156f649425d1fe2bca048a2dc45a3e": {
+      "firstSix": "TABLE 58-4 DIFFERENTIAL DIAGNOSIS OF ALTERED",
+      "locator": "p. 886",
+      "sha256": "40bd47225540b078595442f956ede23a3916e0937f7a892d1d1da73f3661d27b",
+      "source": "Hazzard 8e"
+    },
+    "question/mcq-90b45cef87dd370bbec69f19/opening@d4cf58cc7789ab94dd7aefa2828d5b2719ba954c26cbe6813dabae43e39c9421": {
+      "firstSix": "Any medications with known psychoactive effects",
+      "locator": "p. 885",
+      "sha256": "63d647b225be790eb7205e3a9fb9f08d06b6d61ee7d8a9182e1ca58a291ff48a",
+      "source": "Hazzard 8e"
+    },
+    "question/mcq-90b45cef87dd370bbec69f19/opening@fc6f77001dafb3d79ece68acab840d4e8d33f9de60f17029884aec01493e0697": {
+      "firstSix": "The nonpharmacologic sleep protocol includes three",
+      "locator": "p. 889",
+      "sha256": "6ef5cb73e8694fe6cfabe0c7b59e7c2b7c2758f14f500a835c7c288c8e38fc23",
+      "source": "Hazzard 8e"
+    },
+    "question/mcq-90b45cef87dd370bbec69f19/option/0@6e13c86793594f6c24792c1e4147c51640fa49864fbc89101f9e21cfb2b180e4": {
+      "firstSix": "Any medications with known psychoactive effects",
+      "locator": "p. 885",
+      "sha256": "63d647b225be790eb7205e3a9fb9f08d06b6d61ee7d8a9182e1ca58a291ff48a",
+      "source": "Hazzard 8e"
+    },
+    "question/mcq-90b45cef87dd370bbec69f19/trap@9209f49172ccc755f895892b9e25c9b70f99580e7c9d505bf2030a44240b1250": {
+      "firstSix": "Nonbenzodiazepine benzodiazepine receptor agonist hypnotics including",
+      "locator": "p. 883",
+      "sha256": "05f9e18e28eed2fa4bd6500a0c0ae5d15897e6e19cd6a04f9b50c0ec4d179cd9",
+      "source": "Hazzard 8e"
+    },
+    "question/mcq-90b45cef87dd370bbec69f19/option/1@2b9f231b5ff14df3517eaabff0dcd3c87e6cec9208ea39e1edf84df5c36493cf": {
+      "firstSix": "Nonbenzodiazepine benzodiazepine receptor agonist hypnotics including",
+      "locator": "p. 883",
+      "sha256": "05f9e18e28eed2fa4bd6500a0c0ae5d15897e6e19cd6a04f9b50c0ec4d179cd9",
+      "source": "Hazzard 8e"
+    },
+    "question/mcq-90b45cef87dd370bbec69f19/option/2@3c7cd8d848653a5892fac168550cdb7910f053e2239fe95d66aa07bc83346f6b": {
+      "firstSix": "Anticholinergics including antihistamines antiparkinsonian agents skeletal",
+      "locator": "p. 883",
+      "sha256": "5494295bd9e4cae03ced0d9b2bf5c6c02d2af68d34739b6b7c04375d13cb6723",
+      "source": "Hazzard 8e"
+    },
+    "question/mcq-90b45cef87dd370bbec69f19/option/3@e41a93eb3c871864f3a21eab30637d0a4203cbfa8c370e1ba1ca4d31210680de": {
+      "firstSix": "The nonpharmacologic sleep protocol includes three",
+      "locator": "p. 889",
+      "sha256": "6ef5cb73e8694fe6cfabe0c7b59e7c2b7c2758f14f500a835c7c288c8e38fc23",
+      "source": "Hazzard 8e"
+    },
+    "question/mcq-d440772a30c5e7192e2dbdcb/option/0@1e14dded7acac2cb99a4c6f826a844ed139a5b0894045cd25e2cd6d07a476f51": {
+      "firstSix": "See Appendix B for BZD dose",
+      "locator": "section: SUMMARY OF RECOMMENDATIONS",
+      "sha256": "cd6337cfbcd8e801b0385126e7333cb6ab4c64ff3070aa2d969fdfd905b4da2a",
+      "source": "guidelines/PMC12463801-ASAM-2025-JGIM-benzodiazepine-tapering-guideline-fulltext.xml"
+    },
+    "question/mcq-d440772a30c5e7192e2dbdcb/option/2@1a97245e68ae676433410f4633b5a3a4201b0c2128ddd5dfcec08e765cd1f9d9": {
+      "firstSix": "Medications with potential for withdrawal should",
+      "locator": "p. 885",
+      "sha256": "e36fbce26300a4af31c729c759b4e69d59a3d52d884168236c01a717f2df5eeb",
+      "source": "Hazzard 8e"
+    },
+    "question/mcq-d440772a30c5e7192e2dbdcb/option/1@d72ecd9ea9b005531085870dec0a70cf59d73f3e47ef786da384c7ee1345c73e": {
+      "firstSix": "See Appendix B for BZD dose",
+      "locator": "section: SUMMARY OF RECOMMENDATIONS",
+      "sha256": "cd6337cfbcd8e801b0385126e7333cb6ab4c64ff3070aa2d969fdfd905b4da2a",
+      "source": "guidelines/PMC12463801-ASAM-2025-JGIM-benzodiazepine-tapering-guideline-fulltext.xml"
+    },
+    "question/mcq-d440772a30c5e7192e2dbdcb/opening@1f7dfd30f95cd013da9e9e77ba95c317d76749f9f959d446aa6e47f7dbc34f87": {
+      "firstSix": "However clinicians should still base decisions",
+      "locator": "section: Older Adults",
+      "sha256": "b85449c0deac12bccbcfd4423ba6ce3cd1bc25a58ec9dc04cc0aacd5cfc25bb6",
+      "source": "guidelines/PMC12463801-ASAM-2025-JGIM-benzodiazepine-tapering-guideline-fulltext.xml"
+    },
+    "question/mcq-d440772a30c5e7192e2dbdcb/opening@281175c3f05255e87ff25024e0665d1e0f9563ef13424b6824397403d36005ba": {
+      "firstSix": "See Appendix B for BZD dose",
+      "locator": "section: SUMMARY OF RECOMMENDATIONS",
+      "sha256": "cd6337cfbcd8e801b0385126e7333cb6ab4c64ff3070aa2d969fdfd905b4da2a",
+      "source": "guidelines/PMC12463801-ASAM-2025-JGIM-benzodiazepine-tapering-guideline-fulltext.xml"
+    },
+    "question/mcq-d440772a30c5e7192e2dbdcb/trap@559dc265a1a6395bfe7a8b8ab7d5ed24a81cf725ee2fbb4a53e14af10f39bf49": {
+      "firstSix": "See Appendix B for BZD dose",
+      "locator": "section: SUMMARY OF RECOMMENDATIONS",
+      "sha256": "cd6337cfbcd8e801b0385126e7333cb6ab4c64ff3070aa2d969fdfd905b4da2a",
+      "source": "guidelines/PMC12463801-ASAM-2025-JGIM-benzodiazepine-tapering-guideline-fulltext.xml"
+    },
+    "question/mcq-d440772a30c5e7192e2dbdcb/option/3@8218965e280db4a2c656c250ae6620d1f8c9261006cbd7a9c32fec2b5946165d": {
+      "firstSix": "Other Pharmacologic Approaches Benzodiazepines eg lorazepam",
+      "locator": "p. 889",
+      "sha256": "c7bcbd2dc9c39f3670f9cb5c8ee395b4689f894709da86d02ed7a0af62be6297",
+      "source": "Hazzard 8e"
+    },
+    "question/mcq-393f296fe6cc0969c6f03c73/option/1@6b7448d8a739eeb1d07739e8d1785cd0a978dc68f810c4a1fc29162dbaea19cf": {
+      "firstSix": "Address cognitive impairment and/or disorientation by",
+      "locator": "section: 1.4.4",
+      "sha256": "a805eb979dafdfc482b198d7f1f101649f0b797acc331d91cda6ab83bcaf4e7d",
+      "source": "guidelines/NICE-CG103-delirium-recommendations-2023-update.html"
+    },
+    "question/mcq-393f296fe6cc0969c6f03c73/option/2@2a5d0d75a5e6584ce7255523e701c524fe1896232566ea90cf76c28395d485bc": {
+      "firstSix": "Address dehydration and/or constipation by ensuring",
+      "locator": "section: 1.4.5",
+      "sha256": "1db900c1b8577e49b1c63268b67b8a4a70eeb8f046184254bb66889d8c0d3070",
+      "source": "guidelines/NICE-CG103-delirium-recommendations-2023-update.html"
+    },
+    "question/mcq-393f296fe6cc0969c6f03c73/option/3@da5eb729438213f7638d03d7049ef5cd9c14d2a420749c69d0a33d0353b26441": {
+      "firstSix": "Address cognitive impairment and/or disorientation by",
+      "locator": "section: 1.4.4",
+      "sha256": "a805eb979dafdfc482b198d7f1f101649f0b797acc331d91cda6ab83bcaf4e7d",
+      "source": "guidelines/NICE-CG103-delirium-recommendations-2023-update.html"
+    },
+    "question/mcq-393f296fe6cc0969c6f03c73/opening@0851cf3862ba71ce1c6e70b538cc41ffc0cb59f445506e363e86ec59799104e8": {
+      "firstSix": "TABLE 58-5 DELIRIUM RISK FACTORS AND",
+      "locator": "p. 888",
+      "sha256": "6b22893bea28739139ad4a9c40a396532f91ba14eb9935787b4754fc42c8e369",
+      "source": "Hazzard 8e"
+    },
+    "question/mcq-393f296fe6cc0969c6f03c73/opening@22c04c392a4e8d3aedd20c86ef4de159d06f43b0ed00edb90608def50042e681": {
+      "firstSix": "Give a tailored multicomponent intervention package",
+      "locator": "section: 1.4.2",
+      "sha256": "879cf3a8032b4d2d149f9de9ebc4816a7e42f60c49146114ce95ef47523b0e58",
+      "source": "guidelines/NICE-CG103-delirium-recommendations-2023-update.html"
+    },
+    "question/mcq-393f296fe6cc0969c6f03c73/trap@f60d9b35a332221655d810a1f3a84c18600a5e5772b9e9fcc7b6bcd4b6637bea": {
+      "firstSix": "TABLE 58-5 DELIRIUM RISK FACTORS AND",
+      "locator": "p. 888",
+      "sha256": "6b22893bea28739139ad4a9c40a396532f91ba14eb9935787b4754fc42c8e369",
+      "source": "Hazzard 8e"
+    },
+    "question/mcq-393f296fe6cc0969c6f03c73/option/0@c386278a153a538c7220d518c90ae19a21449ae01f4f071b4d1bb992d3a7eb8a": {
+      "firstSix": "TABLE 58-5 DELIRIUM RISK FACTORS AND",
+      "locator": "p. 888",
+      "sha256": "6b22893bea28739139ad4a9c40a396532f91ba14eb9935787b4754fc42c8e369",
+      "source": "Hazzard 8e"
+    },
+    "question/mcq-693cebe2b3ad33a2cd684910/trap@d88f446241aad2a5ab9ecd91f04d3a9020b03c375fcc8aa90c86f7e2599010dd": {
+      "firstSix": "Remarks For the bacteriuric patient with",
+      "locator": "section: Recommendations (Abridged)",
+      "sha256": "bbcb55aed9652dc91b8366804fedadaae5b4fa6770d4659ab9447c382c838b85",
+      "source": "guidelines/IDSA-2019-asymptomatic-bacteriuria-guideline-page.html"
+    },
+    "question/mcq-693cebe2b3ad33a2cd684910/option/0@b8a505f533b7257e6e21e940f47ad36512c9ff70c1fd26425de2aaa2d44b1817": {
+      "firstSix": "Remarks For the bacteriuric patient with",
+      "locator": "section: Recommendations (Abridged)",
+      "sha256": "bbcb55aed9652dc91b8366804fedadaae5b4fa6770d4659ab9447c382c838b85",
+      "source": "guidelines/IDSA-2019-asymptomatic-bacteriuria-guideline-page.html"
+    },
+    "question/mcq-693cebe2b3ad33a2cd684910/option/1@90e997affdc4d471f4824f95b6fb7da39da472dbe04e426d8e5918ddc0bb1e0a": {
+      "firstSix": "In older patients with functional and/or",
+      "locator": "section: Recommendations (Abridged)",
+      "sha256": "865b1bdf937e58410388ebfc8b43f916d6cf5452b4fd0257a5dc3b4f328d7f98",
+      "source": "guidelines/IDSA-2019-asymptomatic-bacteriuria-guideline-page.html"
+    },
+    "question/mcq-693cebe2b3ad33a2cd684910/option/2@2437e96c56ae8b64521c699dbab75784a2042e760a3959424fe5e21a910b48f9": {
+      "firstSix": "Remarks For the bacteriuric patient with",
+      "locator": "section: Recommendations (Abridged)",
+      "sha256": "bbcb55aed9652dc91b8366804fedadaae5b4fa6770d4659ab9447c382c838b85",
+      "source": "guidelines/IDSA-2019-asymptomatic-bacteriuria-guideline-page.html"
+    },
+    "question/mcq-693cebe2b3ad33a2cd684910/option/3@8ed6c56d211c6f07655950443044dea1a718241113aaf069dea0e91400ec7b3c": {
+      "firstSix": "Remarks For the bacteriuric patient with",
+      "locator": "section: Recommendations (Abridged)",
+      "sha256": "bbcb55aed9652dc91b8366804fedadaae5b4fa6770d4659ab9447c382c838b85",
+      "source": "guidelines/IDSA-2019-asymptomatic-bacteriuria-guideline-page.html"
+    },
+    "question/mcq-693cebe2b3ad33a2cd684910/opening@410abd02dd5b046c91ffcae5ee0099703ff647a0a0eab8ab2448ae37d2f6fae0": {
+      "firstSix": "Remarks For the bacteriuric patient with",
+      "locator": "section: Recommendations (Abridged)",
+      "sha256": "bbcb55aed9652dc91b8366804fedadaae5b4fa6770d4659ab9447c382c838b85",
+      "source": "guidelines/IDSA-2019-asymptomatic-bacteriuria-guideline-page.html"
+    },
+    "question/mcq-693cebe2b3ad33a2cd684910/opening@4586b6512a835bd746a96f5e8e5eb1b1abfb86a76b690d513c091e6d1f46afb2": {
+      "firstSix": "Remarks For the bacteriuric patient with",
+      "locator": "section: Recommendations (Abridged)",
+      "sha256": "bbcb55aed9652dc91b8366804fedadaae5b4fa6770d4659ab9447c382c838b85",
+      "source": "guidelines/IDSA-2019-asymptomatic-bacteriuria-guideline-page.html"
+    },
+    "question/mcq-5065dcc7e7683c1906efe00c/option/0@1f9e115c40182e13d6bb5278e0e7bf160051b63c8e2a39d5dca9b595e6f1b681": {
+      "firstSix": "Precipitating Factors Major precipitating factors identified",
+      "locator": "p. 882",
+      "sha256": "8c77e06e446421a988bd2e587b59c513b96cc9be77de847ad617788440c5b04a",
+      "source": "Hazzard 8e"
+    },
+    "question/mcq-5065dcc7e7683c1906efe00c/option/3@3fca615230eb0670078abd6561ca229e8afa69325566addb00a64d71821e0533": {
+      "firstSix": "In addition alternative etiologies for delirium",
+      "locator": "p. 1703",
+      "sha256": "37393383a6aae057c2fb31b538e26da5abc03260776d01481ede15bb547e9360",
+      "source": "Hazzard 8e"
+    },
+    "question/mcq-5065dcc7e7683c1906efe00c/option/1@0810453afaad5f30e7108f5d2a121dfe26bbf69977b6e4a10c8ed777ac0e52b3": {
+      "firstSix": "Diagnosing and treating UTI with antibiotics",
+      "locator": "p. 1703",
+      "sha256": "7c70536845e9fba2e29145b3e218b24b5245f820ea4420eb48f0c02e86013b8a",
+      "source": "Hazzard 8e"
+    },
+    "question/mcq-5065dcc7e7683c1906efe00c/opening@0b4dffaa953369b095a6158f6d7dc83fef0893b68da0d14cd3ddf77def36a5c9": {
+      "firstSix": "In addition alternative etiologies for delirium",
+      "locator": "p. 1703",
+      "sha256": "37393383a6aae057c2fb31b538e26da5abc03260776d01481ede15bb547e9360",
+      "source": "Hazzard 8e"
+    },
+    "question/mcq-5065dcc7e7683c1906efe00c/opening@9fabbeb01530910d2c1407c6e38bfd44ed067d830b5eafeb517566bae4e9b653": {
+      "firstSix": "Precipitating Factors Major precipitating factors identified",
+      "locator": "p. 882",
+      "sha256": "8c77e06e446421a988bd2e587b59c513b96cc9be77de847ad617788440c5b04a",
+      "source": "Hazzard 8e"
+    },
+    "question/mcq-5065dcc7e7683c1906efe00c/trap@1dc15425e9c13574c85f3123ee32940a5763204a077a1c6b058a630f4f9117fb": {
+      "firstSix": "In addition alternative etiologies for delirium",
+      "locator": "p. 1703",
+      "sha256": "37393383a6aae057c2fb31b538e26da5abc03260776d01481ede15bb547e9360",
+      "source": "Hazzard 8e"
+    },
+    "question/mcq-5065dcc7e7683c1906efe00c/option/2@409af6db3a6dc706e5e4505deb2b04c5940a4a110f2e7e2322ad6676d2e98093": {
+      "firstSix": "For example a patient with high",
+      "locator": "p. 881",
+      "sha256": "df9ef0a8dbb94c7961fc6f515cf01d3df03c7cbb1835badba0e9d10961ca98c8",
+      "source": "Hazzard 8e"
+    },
+    "question/mcq-bee7c1523d9a4643959ac4bc/option/1@ffff8f7323edfc1e4a92c9c04a59e0f834c993e4c58f1478c1de1da416d848d5": {
+      "firstSix": "Antidepressants Amitriptyline Amoxapine Clomipramine Desipramine Doxepin",
+      "locator": "section: TABLE 7",
+      "sha256": "78ad471780b8df0c93706312ceeffd88539c614b0c6371fcae5e7071233f2809",
+      "source": "guidelines/PMC12478568-AGS-Beers-2023-fulltext.txt"
+    },
+    "question/mcq-bee7c1523d9a4643959ac4bc/opening@963d5579a3f9d192a004245082a59622d53112df3ad47298bdaca8bb51f98cc8": {
+      "firstSix": "Oxybutynin has the best evidence for",
+      "locator": "section: TABLE 7",
+      "sha256": "36ff8b5783e0c348fc981a09951ac000ab142f80f8cf94a8e49cd17013bb14e2",
+      "source": "guidelines/PMC12478568-AGS-Beers-2023-fulltext.txt"
+    },
+    "question/mcq-bee7c1523d9a4643959ac4bc/opening@95512885a3618fa09439cf52a36a599ab345bfbe5146d6cfe39aea6a7469a8f5": {
+      "firstSix": "In addition alternative etiologies for delirium",
+      "locator": "p. 1703",
+      "sha256": "37393383a6aae057c2fb31b538e26da5abc03260776d01481ede15bb547e9360",
+      "source": "Hazzard 8e"
+    },
+    "question/mcq-bee7c1523d9a4643959ac4bc/option/3@49a1b67fb609c953ace23f15c3b21d6bc1caa77b629a86ddcc8447b122648aa1": {
+      "firstSix": "Diagnosing and treating UTI with antibiotics",
+      "locator": "p. 1703",
+      "sha256": "7c70536845e9fba2e29145b3e218b24b5245f820ea4420eb48f0c02e86013b8a",
+      "source": "Hazzard 8e"
+    },
+    "question/mcq-bee7c1523d9a4643959ac4bc/option/2@cfe610e2f1c3a7fb3ab96a2b9f584c6fb54366abe39557219b3785c09264595d": {
+      "firstSix": "In selected cases such strategies must",
+      "locator": "p. 888",
+      "sha256": "d0242903df3a9d024d06f805f5d0662b3c3730701a8a28ae346d9fc36a292495",
+      "source": "Hazzard 8e"
+    },
+    "question/mcq-bee7c1523d9a4643959ac4bc/trap@fa12cad20ca29bf17775cd6e2c9f622774315e5c662cc7b7de616f6cf492e150": {
+      "firstSix": "Diagnosing and treating UTI with antibiotics",
+      "locator": "p. 1703",
+      "sha256": "7c70536845e9fba2e29145b3e218b24b5245f820ea4420eb48f0c02e86013b8a",
+      "source": "Hazzard 8e"
+    },
+    "question/mcq-bee7c1523d9a4643959ac4bc/option/0@babaa58c1784f62285ddea9950b0945ed2651f2229b973500a960a8c578921da": {
+      "firstSix": "Oxybutynin has the best evidence for",
+      "locator": "section: TABLE 7",
+      "sha256": "36ff8b5783e0c348fc981a09951ac000ab142f80f8cf94a8e49cd17013bb14e2",
+      "source": "guidelines/PMC12478568-AGS-Beers-2023-fulltext.txt"
+    },
+    "question/mcq-9c8e1cf01c5a17bbddfa202f/option/1@47d9d3c57523a34d2d0c84081b986a011af73ccdc67f195064023a39f161039a": {
+      "firstSix": "The most common culprit medications have",
+      "locator": "p. 882",
+      "sha256": "a6731f6c7253a69ca54d67b37744bab963c09acdb88cba50475787d307b3ce22",
+      "source": "Hazzard 8e"
+    },
+    "question/mcq-9c8e1cf01c5a17bbddfa202f/option/2@08bbbdfc9e7cc54dec2ca9566c8d019b2314188ca4719571e074ec97f234ad06": {
+      "firstSix": "Other Pharmacologic Approaches Benzodiazepines eg lorazepam",
+      "locator": "p. 889",
+      "sha256": "c7bcbd2dc9c39f3670f9cb5c8ee395b4689f894709da86d02ed7a0af62be6297",
+      "source": "Hazzard 8e"
+    },
+    "question/mcq-9c8e1cf01c5a17bbddfa202f/option/0@0b54e1774534887707ebb2971406d638bc4933a074b65e763eb1eab3cc114fe5": {
+      "firstSix": "5.2 Discontinuation of BRILINTA in Patients",
+      "locator": "section: results[0].warnings_and_cautions",
+      "sha256": "eed3a4fce28d59839163b500a7e6d1f20756cccf92f4206f061d71918e901bb9",
+      "source": "guidelines/FDA-label-Brilinta-ticagrelor-openFDA.json"
+    },
+    "question/mcq-9c8e1cf01c5a17bbddfa202f/opening@81a3f19a8193b56571e043d967cbe0b864ccf210b72341032b6b0bf767541df6": {
+      "firstSix": "5.2 Discontinuation of BRILINTA in Patients",
+      "locator": "section: results[0].warnings_and_cautions",
+      "sha256": "eed3a4fce28d59839163b500a7e6d1f20756cccf92f4206f061d71918e901bb9",
+      "source": "guidelines/FDA-label-Brilinta-ticagrelor-openFDA.json"
+    },
+    "question/mcq-9c8e1cf01c5a17bbddfa202f/opening@324023251aa15ebf2253db841007725bd3fcbb2f6bd79d4124d82e8ec9bf3b80": {
+      "firstSix": "Any medications with known psychoactive effects",
+      "locator": "p. 885",
+      "sha256": "63d647b225be790eb7205e3a9fb9f08d06b6d61ee7d8a9182e1ca58a291ff48a",
+      "source": "Hazzard 8e"
+    },
+    "question/mcq-9c8e1cf01c5a17bbddfa202f/option/3@4dfa3055c5a937a902284676f1e2ffc187178a1db5f1fb12087098288ba929df": {
+      "firstSix": "The most common culprit medications have",
+      "locator": "p. 882",
+      "sha256": "a6731f6c7253a69ca54d67b37744bab963c09acdb88cba50475787d307b3ce22",
+      "source": "Hazzard 8e"
+    },
+    "question/mcq-9c8e1cf01c5a17bbddfa202f/trap@17d2a49bbe00277230f5b2828aea5789879a4712e2b5442e2e533a0958786fea": {
+      "firstSix": "5.2 Discontinuation of BRILINTA in Patients",
+      "locator": "section: results[0].warnings_and_cautions",
+      "sha256": "eed3a4fce28d59839163b500a7e6d1f20756cccf92f4206f061d71918e901bb9",
+      "source": "guidelines/FDA-label-Brilinta-ticagrelor-openFDA.json"
+    },
+    "question/mcq-aaaff8a7e448bd8cbc4f3b98/opening@648db515d76add4d26cd0e6e5baadee6fe645ee4b0dda6d444f9a320cfc7df37": {
+      "firstSix": "Prognosis Delirium is an important independent",
+      "locator": "p. 884",
+      "sha256": "954e6f54cd0b081e1b263b9efe3875a86a720e335fd29e0942c72bacda0cd9b6",
+      "source": "Hazzard 8e"
+    },
+    "question/mcq-aaaff8a7e448bd8cbc4f3b98/opening@080c6d26a95195c71ff6733ded4906ba149915444d712ec1f0fc7a20d215f63b": {
+      "firstSix": "Lucid intervals are characteristic and the",
+      "locator": "p. 883",
+      "sha256": "0ed35f7a294ac190aecd9756f7f7427b8b309031f8ecbe4d42c35ad89d179883",
+      "source": "Hazzard 8e"
+    },
+    "question/mcq-aaaff8a7e448bd8cbc4f3b98/option/3@a9defe531ccebf0bf46d2121e5b0242e78e6e1ef61e5070a214435b8a8ed9a72": {
+      "firstSix": "Another key feature is the fluctuating",
+      "locator": "p. 883",
+      "sha256": "49ff13e1b2ac478971d5edc1a26a8138f6052981d67982a34d18dabac75ea480",
+      "source": "Hazzard 8e"
+    },
+    "question/mcq-aaaff8a7e448bd8cbc4f3b98/option/0@cfc249a57d5267965ee9abaf0dbd13e824caf23f4f798c3f352867b75f9d6a6a": {
+      "firstSix": "Offer information to people who are",
+      "locator": "section: 1.8.1",
+      "sha256": "3d0a94730c818f6f1fc1ac3f79ba77d7615b0239714fab049ba7ff6acb0e2f60",
+      "source": "guidelines/NICE-CG103-delirium-recommendations-2023-update.html"
+    },
+    "question/mcq-aaaff8a7e448bd8cbc4f3b98/option/1@0d28eb084a9c17f875624e13edc4d2334c3e99c657f00b13a79021be3d8db388": {
+      "firstSix": "In the emergency department delirium is",
+      "locator": "p. 880",
+      "sha256": "fac5269b8e84fb5ee1096f8687577a4684617fea597a750124318cfdc8008d47",
+      "source": "Hazzard 8e"
+    },
+    "question/mcq-aaaff8a7e448bd8cbc4f3b98/trap@513a61ee0318d72445caab69993cf0718d327bc906e5f34fabb4853f42d294e5": {
+      "firstSix": "Lucid intervals are characteristic and the",
+      "locator": "p. 883",
+      "sha256": "0ed35f7a294ac190aecd9756f7f7427b8b309031f8ecbe4d42c35ad89d179883",
+      "source": "Hazzard 8e"
+    },
+    "question/mcq-aaaff8a7e448bd8cbc4f3b98/option/2@cba6273acb7a3d69a4acf4ce727b0574cc5f8c7d7761425d4c622c0c680b9ca1": {
+      "firstSix": "Delirium often initiates a cascade of",
+      "locator": "p. 879",
+      "sha256": "7ed00f5bf271d9ae2d95fc89fd756e519ba7b82a8d6963ab8b33490fb6a836b8",
+      "source": "Hazzard 8e"
+    },
+    "question/mcq-5147a78085d0ebd52ab07d45/option/1@456be7bc073ef6cf4eb130b74f4a3f87add02cf74bafe8398fab415306342a05": {
+      "firstSix": "Moderate Strong Duloxetine 30 Increased GI",
+      "locator": "section: TABLE 6",
+      "sha256": "d77e39cc530adec8e3c176c6210e7eba6e0bfc57e70a76881428ec9164d5d014",
+      "source": "guidelines/PMC12478568-AGS-Beers-2023-fulltext.txt"
+    },
+    "question/mcq-5147a78085d0ebd52ab07d45/option/3@8c1cdaf8847c2cb8d939bb43c867e9a12e8a3503663d0c299bf03b380011c619": {
+      "firstSix": "The management of respiratory depression may",
+      "locator": "section: results[0].warnings_and_cautions",
+      "sha256": "042315fb6de475b4823c5617ad6cf2605607c81e94379de1cff96f7895fee86e",
+      "source": "guidelines/FDA-label-Neurontin-gabapentin-ParkeDavisPfizer-2022-openFDA.json"
+    },
+    "question/mcq-5147a78085d0ebd52ab07d45/option/0@d77d2a2d4a99c1d27dca1eb6abb444fd9b5ef8434cfa425731b9ae764a79ceb5": {
+      "firstSix": "Avoid Moderate Strong Opioids Gabapentin Pregabalin",
+      "locator": "section: TABLE 5",
+      "sha256": "8c0c8eda9f4688dc38d4c49992eca85fcc3062c1790a31786f95efcf313a826f",
+      "source": "guidelines/PMC12478568-AGS-Beers-2023-fulltext.txt"
+    },
+    "question/mcq-5147a78085d0ebd52ab07d45/option/0@61b49fababf3b4a76c356da33ca3badc7068328e26ab668e3a4925477609b604": {
+      "firstSix": "Moderate Strong Duloxetine 30 Increased GI",
+      "locator": "section: TABLE 6",
+      "sha256": "d77e39cc530adec8e3c176c6210e7eba6e0bfc57e70a76881428ec9164d5d014",
+      "source": "guidelines/PMC12478568-AGS-Beers-2023-fulltext.txt"
+    },
+    "question/mcq-5147a78085d0ebd52ab07d45/opening@ee9c305817a3f341829f34689bc40e545684202494d6dd7163f6a678701c14be": {
+      "firstSix": "Avoid Moderate Strong Opioids Gabapentin Pregabalin",
+      "locator": "section: TABLE 5",
+      "sha256": "8c0c8eda9f4688dc38d4c49992eca85fcc3062c1790a31786f95efcf313a826f",
+      "source": "guidelines/PMC12478568-AGS-Beers-2023-fulltext.txt"
+    },
+    "question/mcq-5147a78085d0ebd52ab07d45/opening@b0f454e9e37751991b48c9a4890c73414d0ccec4cd8d408d14fa0e931d27827a": {
+      "firstSix": "Moderate Strong Duloxetine 30 Increased GI",
+      "locator": "section: TABLE 6",
+      "sha256": "d77e39cc530adec8e3c176c6210e7eba6e0bfc57e70a76881428ec9164d5d014",
+      "source": "guidelines/PMC12478568-AGS-Beers-2023-fulltext.txt"
+    },
+    "question/mcq-5147a78085d0ebd52ab07d45/trap@c9b400b171549013943fe7fb768e9e64c7d63b81a8934fba557651c69483907b": {
+      "firstSix": "Avoid Moderate Strong Opioids Gabapentin Pregabalin",
+      "locator": "section: TABLE 5",
+      "sha256": "8c0c8eda9f4688dc38d4c49992eca85fcc3062c1790a31786f95efcf313a826f",
+      "source": "guidelines/PMC12478568-AGS-Beers-2023-fulltext.txt"
+    },
+    "question/mcq-5147a78085d0ebd52ab07d45/option/2@c8720436a1b03ae27da01729ad31ca9be67f90341c367d0d1bc4b03abf18bf2c": {
+      "firstSix": "Moderate Strong Duloxetine 30 Increased GI",
+      "locator": "section: TABLE 6",
+      "sha256": "d77e39cc530adec8e3c176c6210e7eba6e0bfc57e70a76881428ec9164d5d014",
+      "source": "guidelines/PMC12478568-AGS-Beers-2023-fulltext.txt"
+    },
+    "question/mcq-b4921993973602f5da0644cd/trap@47691c97269bbeab6bf371f7f9fe7604aa7612085a0bddc4cd364de9a1b29b04": {
+      "firstSix": "Address dehydration and/or constipation by ensuring",
+      "locator": "section: 1.4.5",
+      "sha256": "1db900c1b8577e49b1c63268b67b8a4a70eeb8f046184254bb66889d8c0d3070",
+      "source": "guidelines/NICE-CG103-delirium-recommendations-2023-update.html"
+    },
+    "question/mcq-b4921993973602f5da0644cd/opening@f6f6b559eea3f8c49abe4aea7a032d6b1a41fd2c945de744580062ee572ca6c0": {
+      "firstSix": "Orthostatic hypotension Orthostatic hypotension OH is",
+      "locator": "p. 667",
+      "sha256": "5db9db534a17d72b86a206b04a8f6d1195d100cc6bc4d24ab456faa09dd3b26e",
+      "source": "Hazzard 8e"
+    },
+    "question/mcq-b4921993973602f5da0644cd/opening@5d5fc1c7582c53aba929217f40434161a5bff0645d534a7ef22b309cd0274258": {
+      "firstSix": "Address dehydration and/or constipation by ensuring",
+      "locator": "section: 1.4.5",
+      "sha256": "1db900c1b8577e49b1c63268b67b8a4a70eeb8f046184254bb66889d8c0d3070",
+      "source": "guidelines/NICE-CG103-delirium-recommendations-2023-update.html"
+    },
+    "question/mcq-b4921993973602f5da0644cd/option/0@977b79a3803874f11cec15f46b6c556b9fd019284dea9994820dbe5f1c383250": {
+      "firstSix": "Address dehydration and/or constipation by ensuring",
+      "locator": "section: 1.4.5",
+      "sha256": "1db900c1b8577e49b1c63268b67b8a4a70eeb8f046184254bb66889d8c0d3070",
+      "source": "guidelines/NICE-CG103-delirium-recommendations-2023-update.html"
+    },
+    "question/mcq-b4921993973602f5da0644cd/option/2@898383201cea74f8603275882415dcfac78e4a5a07a7c603a2b4845c6141537d": {
+      "firstSix": "Hypotension with tachycardia and orthostatic hypotension",
+      "locator": "p. 589",
+      "sha256": "7e4db57b83a2386e4f7b6fbead980daf7e50579d03e10761859c458ef38f99a2",
+      "source": "Hazzard 8e"
+    },
+    "question/mcq-b4921993973602f5da0644cd/option/3@9b2d373a9ee4c8c7144cab693c137b01a15e4d16655278b25b3369e2ecc716ee": {
+      "firstSix": "Diuretics should be discontinued and their",
+      "locator": "p. 589",
+      "sha256": "b9ec2e14c0d0372c9ce189c375e12fb1b4d79730b637f70bb8f9635f39944e85",
+      "source": "Hazzard 8e"
+    },
+    "question/mcq-b4921993973602f5da0644cd/option/1@9f56364745f2e15362c116a4e50bab594bd2294df291f59b3955968aa458ada4": {
+      "firstSix": "Sodium Excess Peripheral and pulmonary edema",
+      "locator": "p. 589",
+      "sha256": "ec3afefd47d971451f0c68ae991636f44ed523ffda51238a539458137feffecd",
+      "source": "Hazzard 8e"
+    },
+    "question/mcq-86175617f99098e659f10da9/trap@03844e0177f24db3a5fb6005042f8baa60d6a94293a6ba2ea9debf4b863c9e84": {
+      "firstSix": "Clinicians should be aware that pulse",
+      "locator": "section: 1.3.28",
+      "sha256": "dd70509c1d01b91cfcdbeeac74615a437f48de8edd0827d9d7ea516c65717327",
+      "source": "guidelines/NICE-NG115-COPD-in-adults-recommendations.html"
+    },
+    "question/mcq-86175617f99098e659f10da9/opening@a9124dcdd3a1b772ca8a9a0a9aefe9ea445268f5179bf2959dc6aa2ca07054dc": {
+      "firstSix": "Clinicians should be aware that pulse",
+      "locator": "section: 1.3.28",
+      "sha256": "dd70509c1d01b91cfcdbeeac74615a437f48de8edd0827d9d7ea516c65717327",
+      "source": "guidelines/NICE-NG115-COPD-in-adults-recommendations.html"
+    },
+    "question/mcq-86175617f99098e659f10da9/opening@3e908e95bb1310aabf7cd4cc96d55cc20dc133dd440c6b778c059e1de7b9ac15": {
+      "firstSix": "Occult respiratory failure has emerged as",
+      "locator": "p. 882",
+      "sha256": "875ae95c99e2d3ae2a0abd92b52223db7f195fc2fe5086a7f427fd1e445403a1",
+      "source": "Hazzard 8e"
+    },
+    "question/mcq-86175617f99098e659f10da9/option/2@b51daf8a17ab921092827168015d46d97ea9934403caede2f90ab3674231e18c": {
+      "firstSix": "Measure arterial blood gases and note",
+      "locator": "section: 1.3.29",
+      "sha256": "83028aaaa86adbcde4d02c415c0fe73110a69fb75255eb8e1848a484d1f29957",
+      "source": "guidelines/NICE-NG115-COPD-in-adults-recommendations.html"
+    },
+    "question/mcq-86175617f99098e659f10da9/option/1@5898d49c39c1dcbe3fa42f42586b14410252b6fb7904d97d532d9069835ac632": {
+      "firstSix": "Brain imaging such as CT or",
+      "locator": "p. 885",
+      "sha256": "ac0f7afc14b7ba0a26d637e61fce99b06b5e2d6f2fa4973cc02565a40c76762c",
+      "source": "Hazzard 8e"
+    },
+    "question/mcq-86175617f99098e659f10da9/option/0@11d132a95530be682a1e55a7a0f4bddbccc54d5ae54f1526de346ad8074474fd": {
+      "firstSix": "Clinicians should be aware that pulse",
+      "locator": "section: 1.3.28",
+      "sha256": "dd70509c1d01b91cfcdbeeac74615a437f48de8edd0827d9d7ea516c65717327",
+      "source": "guidelines/NICE-NG115-COPD-in-adults-recommendations.html"
+    },
+    "question/mcq-86175617f99098e659f10da9/option/3@89595f40b4c54eadbae3fb6fedb31ba634bb2fc4a0f197d7020213c6fe698a66": {
+      "firstSix": "Occult respiratory failure has emerged as",
+      "locator": "p. 882",
+      "sha256": "875ae95c99e2d3ae2a0abd92b52223db7f195fc2fe5086a7f427fd1e445403a1",
+      "source": "Hazzard 8e"
+    },
+    "question/mcq-0f1e3e7869e11fc1cd38677a/option/2@e4fae25319122c112e0c3efce0085b7510bf9478b8c0b1387a93c3fdb424ae35": {
+      "firstSix": "The recommended starting dose is 0.25",
+      "locator": "p. 889",
+      "sha256": "2d09416fbfd0ac7a4dd93132382b6d16d8f88c10761b2000a5f72c28469dd38e",
+      "source": "Hazzard 8e"
+    },
+    "question/mcq-0f1e3e7869e11fc1cd38677a/option/2@e368fe4d3057081b2527a8698ff446c6d898b72642101a948f4ecc379d4635b1": {
+      "firstSix": "The dose may be repeated every",
+      "locator": "p. 889",
+      "sha256": "91cb10dcbd080e073053b8d64b4d4bc4fa2295091e71a47a4bcc66aceb753ba1",
+      "source": "Hazzard 8e"
+    },
+    "question/mcq-0f1e3e7869e11fc1cd38677a/option/1@229c65ec17fdc8a9494b2020d6f64f47304346273d85051c215dc7a91b40876f": {
+      "firstSix": "If proceeding with antipsychotic administration the",
+      "locator": "p. 889",
+      "sha256": "b94cae4c9db9ae024276a4a419f43da23059d7edccecc41c9cd1f190f541bce3",
+      "source": "Hazzard 8e"
+    },
+    "question/mcq-0f1e3e7869e11fc1cd38677a/option/3@22de80d41f17620d8f47ef7a9b7a737976e9bad1ffc0acde9e34f00e1013b16a": {
+      "firstSix": "The dose may be repeated every",
+      "locator": "p. 889",
+      "sha256": "91cb10dcbd080e073053b8d64b4d4bc4fa2295091e71a47a4bcc66aceb753ba1",
+      "source": "Hazzard 8e"
+    },
+    "question/mcq-0f1e3e7869e11fc1cd38677a/trap@10c06513f060e16fa1ee0952fb520cbdfea6b21cac7f02c22fbc004bc2fb99bc": {
+      "firstSix": "If proceeding with antipsychotic administration the",
+      "locator": "p. 889",
+      "sha256": "b94cae4c9db9ae024276a4a419f43da23059d7edccecc41c9cd1f190f541bce3",
+      "source": "Hazzard 8e"
+    },
+    "question/mcq-0f1e3e7869e11fc1cd38677a/opening@2f4bbb600f85b96d863f904ea81d3962f3ed7d2f2993fa73ead769cc89f0788d": {
+      "firstSix": "If proceeding with antipsychotic administration the",
+      "locator": "p. 889",
+      "sha256": "b94cae4c9db9ae024276a4a419f43da23059d7edccecc41c9cd1f190f541bce3",
+      "source": "Hazzard 8e"
+    },
+    "question/mcq-0f1e3e7869e11fc1cd38677a/opening@7083b7001afcafb0c70f5af031535481103f9a46994567016efacc064d5e3eef": {
+      "firstSix": "The recommended starting dose is 0.25",
+      "locator": "p. 889",
+      "sha256": "2d09416fbfd0ac7a4dd93132382b6d16d8f88c10761b2000a5f72c28469dd38e",
+      "source": "Hazzard 8e"
+    },
+    "question/mcq-0f1e3e7869e11fc1cd38677a/option/0@9c6e8835e1c7d12549aec0bc3ea8587e1afc5d9c521c6ad68968de0be8da9cc3": {
+      "firstSix": "Most older patients naïve to prior",
+      "locator": "p. 889",
+      "sha256": "19904de1ffd2bca00032bf8989522b01d93c23fe09ba6996cf3b33b3ec8619f9",
+      "source": "Hazzard 8e"
+    },
+    "question/mcq-00317118b566ed4ee84efb08/option/0@c3a9731c0dd4d9fc0f5bdbac7de6d1c16f1d6bc910350c66afd2eaca6052b383": {
+      "firstSix": "The etiology of delirium involves a",
+      "locator": "p. 881",
+      "sha256": "c0e256b32f175fbf99ee2c97bc1736dcac009802af940d84bcdb29d74861a712",
+      "source": "Hazzard 8e"
+    },
+    "question/mcq-00317118b566ed4ee84efb08/opening@25b1385a0379ec8e68e5a5c29440c815a36f46c02d9f05efd939f8859e454512": {
+      "firstSix": "The etiology of delirium involves a",
+      "locator": "p. 881",
+      "sha256": "c0e256b32f175fbf99ee2c97bc1736dcac009802af940d84bcdb29d74861a712",
+      "source": "Hazzard 8e"
+    },
+    "question/mcq-00317118b566ed4ee84efb08/opening@3cf54f84b510ca2b6cbee5f2f4561b73463f14dcecf5e1f59bb167072d8f9484": {
+      "firstSix": "TABLE 58-2 MEDICATIONS ASSOCIATED WITH INDUCING",
+      "locator": "p. 883",
+      "sha256": "02da3851af7ec63df422baaad27b0ce5b8060b890c6c061f28dd26d1d9430630",
+      "source": "Hazzard 8e"
+    },
+    "question/mcq-00317118b566ed4ee84efb08/option/2@270d0f2b8a0509972385d1fcd804b1ecda8b351d556de24bb6d7f355a6a754d8": {
+      "firstSix": "Medications with potential for withdrawal should",
+      "locator": "p. 885",
+      "sha256": "e36fbce26300a4af31c729c759b4e69d59a3d52d884168236c01a717f2df5eeb",
+      "source": "Hazzard 8e"
+    },
+    "question/mcq-00317118b566ed4ee84efb08/option/3@affb5510623128199a9da7948f46e404d467005bc59a34854d3288caa0081510": {
+      "firstSix": "Because of pharmacodynamic and pharmacokinetic changes",
+      "locator": "p. 885",
+      "sha256": "04a1cdffba855a9af568d2590cfe162bcc5145f7232f95a888379597a226b638",
+      "source": "Hazzard 8e"
+    },
+    "question/mcq-00317118b566ed4ee84efb08/trap@b72749dca60d655cdf92c85e82cf79432a956d6db69bfd44492f96443dc523c0": {
+      "firstSix": "Because of pharmacodynamic and pharmacokinetic changes",
+      "locator": "p. 885",
+      "sha256": "04a1cdffba855a9af568d2590cfe162bcc5145f7232f95a888379597a226b638",
+      "source": "Hazzard 8e"
+    },
+    "question/mcq-00317118b566ed4ee84efb08/option/1@dc515c2d39260928bccc1dcb1f79f7dc2e7f8ea1100ee45b6a6cfcd418031610": {
+      "firstSix": "Because of pharmacodynamic and pharmacokinetic changes",
+      "locator": "p. 885",
+      "sha256": "04a1cdffba855a9af568d2590cfe162bcc5145f7232f95a888379597a226b638",
+      "source": "Hazzard 8e"
+    },
+    "question/mcq-f6625a4a01d8ceb3e99e5c06/opening@9f57d5525e640a5cd2c6a390e38cc8d439840656b846d8a5b60f93aab5841e6e": {
+      "firstSix": "In asymptomatic patients with bladder volumes",
+      "locator": "section: Bladder Scanner Volumes to Catheterize",
+      "sha256": "11f002ed78f92e0b01c668c6af9bdd5f0ccb4945ae1f70149e53aaaef2c8c2c9",
+      "source": "guidelines/PMC11252892-2024-urinary-retention-algorithm-fulltext.xml"
+    },
+    "question/mcq-f6625a4a01d8ceb3e99e5c06/opening@6627df6a8fc0eea9747592433a912ce7d50d06e66bade271a5a1b06212d7a348": {
+      "firstSix": "Conversely using catheterization to evaluate symptomatic",
+      "locator": "section: Diagnosing UR",
+      "sha256": "bc5de191a71ccaee0881aad497053a1a31ac3184a3be4c79c3fa2020a4a6dec0",
+      "source": "guidelines/PMC11252892-2024-urinary-retention-algorithm-fulltext.xml"
+    },
+    "question/mcq-f6625a4a01d8ceb3e99e5c06/option/3@d028fe85ea383e3f505f324eaccb0b1e56cdb539f17c0191272c7bce8b3fb0c8": {
+      "firstSix": "Conversely using catheterization to evaluate symptomatic",
+      "locator": "section: Diagnosing UR",
+      "sha256": "bc5de191a71ccaee0881aad497053a1a31ac3184a3be4c79c3fa2020a4a6dec0",
+      "source": "guidelines/PMC11252892-2024-urinary-retention-algorithm-fulltext.xml"
+    },
+    "question/mcq-f6625a4a01d8ceb3e99e5c06/option/1@ea7548b56de261b5f182ad9ab9d1a79dba4162122006da8b7bff60cbd7af2938": {
+      "firstSix": "In asymptomatic patients with bladder volumes",
+      "locator": "section: Bladder Scanner Volumes to Catheterize",
+      "sha256": "11f002ed78f92e0b01c668c6af9bdd5f0ccb4945ae1f70149e53aaaef2c8c2c9",
+      "source": "guidelines/PMC11252892-2024-urinary-retention-algorithm-fulltext.xml"
+    },
+    "question/mcq-f6625a4a01d8ceb3e99e5c06/option/2@b65423456c985c4a95f824c88137b3c0eff30b37cb7b6381220c91f7d4339ddd": {
+      "firstSix": "Appropriateness Ratings for Treatment of Urinary",
+      "locator": "section: Bladder Scanner Volumes to Catheterize",
+      "sha256": "fbcd3791fd18f30645ada74c76bc70877a49e1be04df90b9a2d10c59602bc48e",
+      "source": "guidelines/PMC11252892-2024-urinary-retention-algorithm-fulltext.xml"
+    },
+    "question/mcq-f6625a4a01d8ceb3e99e5c06/trap@6b28f56eb085c328f5a63551631c22cda1608c4cb44a55ba18687e3e50aef7c0": {
+      "firstSix": "Appropriateness Ratings for Treatment of Urinary",
+      "locator": "section: Bladder Scanner Volumes to Catheterize",
+      "sha256": "fbcd3791fd18f30645ada74c76bc70877a49e1be04df90b9a2d10c59602bc48e",
+      "source": "guidelines/PMC11252892-2024-urinary-retention-algorithm-fulltext.xml"
+    },
+    "question/mcq-f6625a4a01d8ceb3e99e5c06/option/0@bdb21337aea6b3c31d306edfedf50239b64cfc66b7d6fe7b9e844ce17063a30a": {
+      "firstSix": "Appropriateness Ratings for Treatment of Urinary",
+      "locator": "section: Bladder Scanner Volumes to Catheterize",
+      "sha256": "fbcd3791fd18f30645ada74c76bc70877a49e1be04df90b9a2d10c59602bc48e",
+      "source": "guidelines/PMC11252892-2024-urinary-retention-algorithm-fulltext.xml"
+    },
+    "question/mcq-4062961e61fb6205290592dd/opening@b9741b8139f03550dbde8a4a8491e2cacffed654c209c091aaa4bf7954dc7885": {
+      "firstSix": "Address pain by assessing for pain",
+      "locator": "section: 1.4.9",
+      "sha256": "ad175a6156127d5d078fc255e57d5eca3744c6c1a134801398f164e9bfb6d83c",
+      "source": "guidelines/NICE-CG103-delirium-recommendations-2023-update.html"
+    },
+    "question/mcq-4062961e61fb6205290592dd/opening@4db9ac231fae3be944caa5783a3dfc284f8ef99f067a869d4af1f6ace7e5e6ec": {
+      "firstSix": "TABLE 97-9 PTH-DEPENDENT AND PTH-INDEPENDENT CAUSES",
+      "locator": "p. 1538",
+      "sha256": "0dec9ffde607f9453e103a124add801e016ea01660dd0173b0ba46056cc5462a",
+      "source": "Hazzard 8e"
+    },
+    "question/mcq-4062961e61fb6205290592dd/trap@b9c225f04370ab3bee2351d994a363efacce10578b7ab44d8e9237cd22fedbc7": {
+      "firstSix": "TABLE 97-9 PTH-DEPENDENT AND PTH-INDEPENDENT CAUSES",
+      "locator": "p. 1538",
+      "sha256": "0dec9ffde607f9453e103a124add801e016ea01660dd0173b0ba46056cc5462a",
+      "source": "Hazzard 8e"
+    },
+    "question/mcq-4062961e61fb6205290592dd/option/1@c4251de4d8ed59fbb811fd5b9a4bcdb2cae12ffc5e58b6a0ef5883b98d21d2d4": {
+      "firstSix": "A thorough history and physical examination",
+      "locator": "p. 885",
+      "sha256": "3fa0b69b4ffada8545a62d7ceddb9f816da5abddc5531acfd19bea9d92d1283c",
+      "source": "Hazzard 8e"
+    },
+    "question/mcq-4062961e61fb6205290592dd/option/2@b6629f1d1dc6e69a70f5009ada733013641815c7bd167796dc23682ffd96cd61": {
+      "firstSix": "Brain imaging such as CT or",
+      "locator": "p. 885",
+      "sha256": "ac0f7afc14b7ba0a26d637e61fce99b06b5e2d6f2fa4973cc02565a40c76762c",
+      "source": "Hazzard 8e"
+    },
+    "question/mcq-4062961e61fb6205290592dd/option/3@31a7ac30e774d2ed6a80e1e5b0019322ec3834a7f4f25485d70c4fe943ef2e73": {
+      "firstSix": "TABLE 97-9 PTH-DEPENDENT AND PTH-INDEPENDENT CAUSES",
+      "locator": "p. 1538",
+      "sha256": "0dec9ffde607f9453e103a124add801e016ea01660dd0173b0ba46056cc5462a",
+      "source": "Hazzard 8e"
+    },
+    "question/mcq-4062961e61fb6205290592dd/option/0@42e10e0763978de829194803475f0a38c692bb978371bc297ca911c7034eacde": {
+      "firstSix": "Physicians must be cognizant that even",
+      "locator": "p. 890",
+      "sha256": "850a6a14a43396bed192566ede322bd208d623315f861a506a65174819a1878f",
+      "source": "Hazzard 8e"
+    },
+    "question/mcq-e08615c0affc35e5eb50c977/option/3@3184dd7e1c91d244f9f6aa28fdcc7b37d4e9ff297e7b32824680c87c73b3a163": {
+      "firstSix": "Mobility and independence should be promoted",
+      "locator": "p. 888",
+      "sha256": "df6658fef8400adcdad4a5781dbb410ad561372e44990a2ece18354fd9c18f26",
+      "source": "Hazzard 8e"
+    },
+    "question/mcq-e08615c0affc35e5eb50c977/option/1@0a4b68370010177db17ba2a1c95309d8a1cd1bd9296da3804b7ecec958530baf": {
+      "firstSix": "These include strategies for reorientation and",
+      "locator": "p. 888",
+      "sha256": "656b61a8159ae61c4f0f3bced75c513ad667b73fd825832e44305b6477771e57",
+      "source": "Hazzard 8e"
+    },
+    "question/mcq-e08615c0affc35e5eb50c977/opening@4f1ad6f2d445a9f5255c38929f0b926ce4bf6c833a2cb07b3ce6b8b219c142c8": {
+      "firstSix": "Avoid moving people within and between",
+      "locator": "section: 1.4.1",
+      "sha256": "9abf0be9f567ebd17c461ccc297ff665cfbd340ef054a90e0fe8d5ea8a4a3b86",
+      "source": "guidelines/NICE-CG103-delirium-recommendations-2023-update.html"
+    },
+    "question/mcq-e08615c0affc35e5eb50c977/opening@b9fae71c0d43ea3a7fa1c745659f08adc49e4f84562cd8dfffc737aee278d7e3": {
+      "firstSix": "Avoid moving people within and between",
+      "locator": "section: 1.4.1",
+      "sha256": "9abf0be9f567ebd17c461ccc297ff665cfbd340ef054a90e0fe8d5ea8a4a3b86",
+      "source": "guidelines/NICE-CG103-delirium-recommendations-2023-update.html"
+    },
+    "question/mcq-e08615c0affc35e5eb50c977/option/2@13333819b408d2072fb342f46bb94714730c65e50618f7e6981729294cd43b88": {
+      "firstSix": "These include strategies for reorientation and",
+      "locator": "p. 888",
+      "sha256": "656b61a8159ae61c4f0f3bced75c513ad667b73fd825832e44305b6477771e57",
+      "source": "Hazzard 8e"
+    },
+    "question/mcq-e08615c0affc35e5eb50c977/option/0@8cb1b8a531c45d206e4c2d6064534d45be4810688f80455463ba75c73f46183b": {
+      "firstSix": "Avoid moving people within and between",
+      "locator": "section: 1.4.1",
+      "sha256": "9abf0be9f567ebd17c461ccc297ff665cfbd340ef054a90e0fe8d5ea8a4a3b86",
+      "source": "guidelines/NICE-CG103-delirium-recommendations-2023-update.html"
+    },
+    "question/mcq-e08615c0affc35e5eb50c977/trap@09df17d2754808c2166ea2e4b9f7ba0dc7f1d6919ae0f6e010d679c7f812888b": {
+      "firstSix": "Avoid moving people within and between",
+      "locator": "section: 1.4.1",
+      "sha256": "9abf0be9f567ebd17c461ccc297ff665cfbd340ef054a90e0fe8d5ea8a4a3b86",
+      "source": "guidelines/NICE-CG103-delirium-recommendations-2023-update.html"
+    },
+    "question/mcq-3ee13517fb25c7db1b3e744d/option/0@34e1fe2cf790b0b2405985e414bb436de89d042b5edf862c7e339cacdff28e01": {
+      "firstSix": "In selected cases such strategies must",
+      "locator": "p. 888",
+      "sha256": "d0242903df3a9d024d06f805f5d0662b3c3730701a8a28ae346d9fc36a292495",
+      "source": "Hazzard 8e"
+    },
+    "question/mcq-3ee13517fb25c7db1b3e744d/option/3@b459450951790e751e864c3e4d945d862f12f982f20ced77cc41dc69a63dfcaa": {
+      "firstSix": "The clinical team family and caregivers",
+      "locator": "p. 888",
+      "sha256": "cd8109e8959589da1687b25f244dc713196ffb09144e9a7ac2c37c991f6f4851",
+      "source": "Hazzard 8e"
+    },
+    "question/mcq-3ee13517fb25c7db1b3e744d/option/2@256a3308b8725095f1e5d825315d7488141bb0f0786753ab4c603b6e1eb05c68": {
+      "firstSix": "For patients with creatinine clearance 50",
+      "locator": "section: results[0].dosage_and_administration",
+      "sha256": "7ac6f5fb7c2d9b05774ccec15c39d06202fbad6922c77dfd4400289608c51388",
+      "source": "guidelines/FDA-label-levofloxacin-injection-Eugia-2024-openFDA.json"
+    },
+    "question/mcq-3ee13517fb25c7db1b3e744d/trap@4bad179cd6f7e9d97b04109408d8b22bf0453a47126241e73c5a24e3c27b407c": {
+      "firstSix": "If these reactions occur in patients",
+      "locator": "section: results[0].warnings_and_cautions",
+      "sha256": "a6fedcf9180e6ef37c2e56bd3c8a1f81d9a996446cb42f30e472278bca9e3ab9",
+      "source": "guidelines/FDA-label-levofloxacin-injection-Eugia-2024-openFDA.json"
+    },
+    "question/mcq-3ee13517fb25c7db1b3e744d/option/1@46b176ea317841e18afc29f879d89c0e0d37c87aab55e8878b4080d41bb31d11": {
+      "firstSix": "If these reactions occur in patients",
+      "locator": "section: results[0].warnings_and_cautions",
+      "sha256": "a6fedcf9180e6ef37c2e56bd3c8a1f81d9a996446cb42f30e472278bca9e3ab9",
+      "source": "guidelines/FDA-label-levofloxacin-injection-Eugia-2024-openFDA.json"
+    },
+    "question/mcq-3ee13517fb25c7db1b3e744d/opening@174ed9c3e78b6642991e2a8fc499b4c5060d4cab5d04cf520f63034a346be79d": {
+      "firstSix": "5.4 Central Nervous System Effects Psychiatric",
+      "locator": "section: results[0].warnings_and_cautions",
+      "sha256": "b4b807266065e8dab2ee7a4ba7186ba1abd604c1bcdd5ac2a36d3e58fd80e498",
+      "source": "guidelines/FDA-label-levofloxacin-injection-Eugia-2024-openFDA.json"
+    },
+    "question/mcq-3ee13517fb25c7db1b3e744d/opening@69a6a8d26815d2aaa82baf64ec9f0b5d56813c8c5b0e8ad341405dd1b4e124b1": {
+      "firstSix": "If these reactions occur in patients",
+      "locator": "section: results[0].warnings_and_cautions",
+      "sha256": "a6fedcf9180e6ef37c2e56bd3c8a1f81d9a996446cb42f30e472278bca9e3ab9",
+      "source": "guidelines/FDA-label-levofloxacin-injection-Eugia-2024-openFDA.json"
+    },
+    "question/mcq-067444b432d1ce3a5048282b/option/3@3f19745cadbd84d5274347d026d4c1cab4b7c35dfc1ff6911d25aa253f099376": {
+      "firstSix": "Other environmental interventions include limiting room",
+      "locator": "p. 888",
+      "sha256": "b546dbf72d09cec06aa6d98aa024cbe5a5530d25d5856daba7af8f1f80316a75",
+      "source": "Hazzard 8e"
+    },
+    "question/mcq-067444b432d1ce3a5048282b/option/2@4d2698ca49409e851b5cfda2df5dd55bacd8d87e6fb37b3f5149fb66cb31af1d": {
+      "firstSix": "Consider involving family friends and carers",
+      "locator": "section: 1.7.2",
+      "sha256": "3a65d35206162163a8288a27cce208430f22d16a0088fd7d2c651b6096c3bbb1",
+      "source": "guidelines/NICE-CG103-delirium-recommendations-2023-update.html"
+    },
+    "question/mcq-067444b432d1ce3a5048282b/option/0@7d6ee4b8edb866aeda9b244cb6570b6a9d121486a1c755cbad75855a340ed732": {
+      "firstSix": "Communication should incorporate repeated reorientation strategies",
+      "locator": "p. 888",
+      "sha256": "fbd10a24c2ef476c9e6eb3b8a7e8dfb3613447db6943548473685fe8c853e894",
+      "source": "Hazzard 8e"
+    },
+    "question/mcq-067444b432d1ce3a5048282b/opening@be9e529097f8168a737495c4cc00d71940d81eac9130b5fb6f25ceeb61cf2c0e": {
+      "firstSix": "Communication should incorporate repeated reorientation strategies",
+      "locator": "p. 888",
+      "sha256": "fbd10a24c2ef476c9e6eb3b8a7e8dfb3613447db6943548473685fe8c853e894",
+      "source": "Hazzard 8e"
+    },
+    "question/mcq-067444b432d1ce3a5048282b/opening@38e28faca9e0dfb4f4854565b27363ae2805b499cb372c3d5deee2ee7041ab90": {
+      "firstSix": "Orienting influences such as calendars clocks",
+      "locator": "p. 888",
+      "sha256": "fb6eab3b3f9b82d919d5045815d1d40bf398d6554d21a4105f73900847d7eb40",
+      "source": "Hazzard 8e"
+    },
+    "question/mcq-067444b432d1ce3a5048282b/trap@eebb6d40f6fb581595a0bf405167481639b95f4adf300e4396b9ecc380798fe1": {
+      "firstSix": "Communication should incorporate repeated reorientation strategies",
+      "locator": "p. 888",
+      "sha256": "fbd10a24c2ef476c9e6eb3b8a7e8dfb3613447db6943548473685fe8c853e894",
+      "source": "Hazzard 8e"
+    },
+    "question/mcq-067444b432d1ce3a5048282b/option/1@91b02ae2ee2d69e46fb21b7f64fcdc1b06dd28102d4f0ed8f629775b062969ec": {
+      "firstSix": "Orienting influences such as calendars clocks",
+      "locator": "p. 888",
+      "sha256": "fb6eab3b3f9b82d919d5045815d1d40bf398d6554d21a4105f73900847d7eb40",
+      "source": "Hazzard 8e"
+    },
+    "question/mcq-14048e7f3bac621d08d5fd03/option/3@8f69525a59361e8c61251727c7c59937a39b0329d0a1ba3fb468d30329b3efa8": {
+      "firstSix": "Lucid intervals are characteristic and the",
+      "locator": "p. 883",
+      "sha256": "0ed35f7a294ac190aecd9756f7f7427b8b309031f8ecbe4d42c35ad89d179883",
+      "source": "Hazzard 8e"
+    },
+    "question/mcq-14048e7f3bac621d08d5fd03/option/0@f5190c1fc0e8f819395a639715292d98557c68b1ebb280859b3d876192d7e881": {
+      "firstSix": "Delirium is a clinical diagnosis relying",
+      "locator": "p. 885",
+      "sha256": "75873aa69ac2a5946eb040e88c072be736b235ce016737b1242e5956d442de39",
+      "source": "Hazzard 8e"
+    },
+    "question/mcq-14048e7f3bac621d08d5fd03/trap@9b38f1212bb35309f48b766ae6202bd6a913c9b5717a8dea1052927ae5f380ef": {
+      "firstSix": "Lucid intervals are characteristic and the",
+      "locator": "p. 883",
+      "sha256": "0ed35f7a294ac190aecd9756f7f7427b8b309031f8ecbe4d42c35ad89d179883",
+      "source": "Hazzard 8e"
+    },
+    "question/mcq-14048e7f3bac621d08d5fd03/opening@1e9c246492f89410280ae13db461634640fa5da2b51597996fd6d20afe280d26": {
+      "firstSix": "Delirium is a clinical diagnosis relying",
+      "locator": "p. 885",
+      "sha256": "75873aa69ac2a5946eb040e88c072be736b235ce016737b1242e5956d442de39",
+      "source": "Hazzard 8e"
+    },
+    "question/mcq-14048e7f3bac621d08d5fd03/opening@041e2b209a02cbdd5f94718c5baf7261624abdecb9f5328a1a19979aada1cc19": {
+      "firstSix": "Additionally family-informed tools can be completed",
+      "locator": "p. 884",
+      "sha256": "7aec08319bf4a7a161225966f76c465c3733711339ceadfc7343f798a81b24d6",
+      "source": "Hazzard 8e"
+    },
+    "question/mcq-14048e7f3bac621d08d5fd03/option/2@679ffd04e23d560c416cb7434fc12203e35463aecf7eaad323b7791370d05ec5": {
+      "firstSix": "EEG which has a falsenegative rate",
+      "locator": "p. 885",
+      "sha256": "f9b70d7d9feac1cd71be4a2f6c382bba33154088a3ab756a38f6c04d66f63aff",
+      "source": "Hazzard 8e"
+    },
+    "question/mcq-14048e7f3bac621d08d5fd03/option/1@544f6920727cc5df099cf7ac675dae6ac11fca2195b9a4598af28a162684cfbf": {
+      "firstSix": "Additionally family-informed tools can be completed",
+      "locator": "p. 884",
+      "sha256": "7aec08319bf4a7a161225966f76c465c3733711339ceadfc7343f798a81b24d6",
+      "source": "Hazzard 8e"
+    },
+    "question/mcq-7e829106d3fe239fb104491c/trap@5f1cf3ce349484dae7d041b9be704879e6425acbd2912fd9c289dcf475705902": {
+      "firstSix": "Precipitating factors for delirium in hospitalized",
+      "locator": "p. 882",
+      "sha256": "e778e3a4fab775782cd7040e3a2ea98f5f35d06eff7f0b1b3f57687502171b63",
+      "source": "Hazzard 8e"
+    },
+    "question/mcq-7e829106d3fe239fb104491c/option/3@7e4e65c2609339951709558312e7562c7762ed45038564b2ce1791af1b6b7e17": {
+      "firstSix": "Precipitating factors for delirium in hospitalized",
+      "locator": "p. 882",
+      "sha256": "e778e3a4fab775782cd7040e3a2ea98f5f35d06eff7f0b1b3f57687502171b63",
+      "source": "Hazzard 8e"
+    },
+    "question/mcq-7e829106d3fe239fb104491c/opening@05d1c16555c319d71f0a3a7f48ba40ceb87b6c6e86f78c8c28c68a1142e282ae": {
+      "firstSix": "The most common culprit medications have",
+      "locator": "p. 882",
+      "sha256": "a6731f6c7253a69ca54d67b37744bab963c09acdb88cba50475787d307b3ce22",
+      "source": "Hazzard 8e"
+    },
+    "question/mcq-7e829106d3fe239fb104491c/opening@75561fd06daa086dc2370f5be89de3758f1c4f65812572280d28d2505cb995ae": {
+      "firstSix": "Precipitating factors for delirium in hospitalized",
+      "locator": "p. 882",
+      "sha256": "e778e3a4fab775782cd7040e3a2ea98f5f35d06eff7f0b1b3f57687502171b63",
+      "source": "Hazzard 8e"
+    },
+    "question/mcq-7e829106d3fe239fb104491c/option/1@1443e57e3e7c929408e80f017b1325e588d158f468e1741e5bbb67b2bf2e6dd9": {
+      "firstSix": "Because of pharmacodynamic and pharmacokinetic changes",
+      "locator": "p. 885",
+      "sha256": "04a1cdffba855a9af568d2590cfe162bcc5145f7232f95a888379597a226b638",
+      "source": "Hazzard 8e"
+    },
+    "question/mcq-7e829106d3fe239fb104491c/option/0@767b0a21118b739e0e5e2435962d2e5f1528a6e638f062f2de369017ac996012": {
+      "firstSix": "Antidepressants Amitriptyline Amoxapine Clomipramine Desipramine Doxepin",
+      "locator": "section: TABLE 7",
+      "sha256": "78ad471780b8df0c93706312ceeffd88539c614b0c6371fcae5e7071233f2809",
+      "source": "guidelines/PMC12478568-AGS-Beers-2023-fulltext.txt"
+    },
+    "question/mcq-7e829106d3fe239fb104491c/option/2@26b7f40d8701287aa0161d1f140839a9b448c3452b037f341ce04e3c6a298f1d": {
+      "firstSix": "Precipitating factors for delirium in hospitalized",
+      "locator": "p. 882",
+      "sha256": "e778e3a4fab775782cd7040e3a2ea98f5f35d06eff7f0b1b3f57687502171b63",
+      "source": "Hazzard 8e"
+    },
+    "question/mcq-9ea2f8a0c96c9f3eb7f2b802/option/0@366e851147281c93de3ddbf8a88d347ed8aadfb04d1e0c3a3d962d50a2b1689a": {
+      "firstSix": "TABLE 58-4 DIFFERENTIAL DIAGNOSIS OF ALTERED",
+      "locator": "p. 886",
+      "sha256": "40bd47225540b078595442f956ede23a3916e0937f7a892d1d1da73f3661d27b",
+      "source": "Hazzard 8e"
+    },
+    "question/mcq-9ea2f8a0c96c9f3eb7f2b802/option/1@fadae37490abf37fdb9d6e2cccc923e54fb21f06e0e23dc2fbc4e090eab57f03": {
+      "firstSix": "Lucid intervals are characteristic and the",
+      "locator": "p. 883",
+      "sha256": "0ed35f7a294ac190aecd9756f7f7427b8b309031f8ecbe4d42c35ad89d179883",
+      "source": "Hazzard 8e"
+    },
+    "question/mcq-9ea2f8a0c96c9f3eb7f2b802/option/2@8f869c165ad3f7bf4ceef9fda29cc487433d64304d1e3355378923f76dd9685c": {
+      "firstSix": "The first step in evaluation should",
+      "locator": "p. 885",
+      "sha256": "8bbbfb6c9a76ad9be940012375b2402db3eec662fa345d2d56172637ea24152d",
+      "source": "Hazzard 8e"
+    },
+    "question/mcq-9ea2f8a0c96c9f3eb7f2b802/option/3@0960327834eb2b9946542ddeb4ccda54c4fd865711a02eb0bcbae8fa6a2772cf": {
+      "firstSix": "Acute alterations representing abrupt deteriorations in",
+      "locator": "p. 886",
+      "sha256": "dc6529041d5b46cadd2f1be98b6462f3e1e0faa4f7dbdc375cdc766d11d54c8c",
+      "source": "Hazzard 8e"
+    },
+    "question/mcq-9ea2f8a0c96c9f3eb7f2b802/opening@af4a29c13d237f992969210a0f8f99a2f189e7206ed5d6ae770bca90ed549a13": {
+      "firstSix": "Acute alterations representing abrupt deteriorations in",
+      "locator": "p. 886",
+      "sha256": "dc6529041d5b46cadd2f1be98b6462f3e1e0faa4f7dbdc375cdc766d11d54c8c",
+      "source": "Hazzard 8e"
+    },
+    "question/mcq-9ea2f8a0c96c9f3eb7f2b802/opening@bfd6ec72cb9d95f4ff6715365981651bbc5bcd8ffe2690a435a56d3bef231728": {
+      "firstSix": "A targeted history focusing on baseline",
+      "locator": "p. 885",
+      "sha256": "aec75e8e11458060146caef3412f6e692dc70538ae7014935be7c54bb98ec570",
+      "source": "Hazzard 8e"
+    },
+    "question/mcq-9ea2f8a0c96c9f3eb7f2b802/trap@281131dd648d2b728071fd0f81e0041ca69badf1d457475aff5db90062eb6f4e": {
+      "firstSix": "Lucid intervals are characteristic and the",
+      "locator": "p. 883",
+      "sha256": "0ed35f7a294ac190aecd9756f7f7427b8b309031f8ecbe4d42c35ad89d179883",
+      "source": "Hazzard 8e"
+    },
+    "question/mcq-b5c7f56bdf42643d32830b5d/option/2@c04d95a8bf4ea88490eb7b7e93bdee55d4f9852328701f0b9b2ee5ebc4c7e5d7": {
+      "firstSix": "The CAM-S derived from the CAM",
+      "locator": "p. 884",
+      "sha256": "ab3c325ab363f6c2d6f476f043401433f09304b931631176370d424e784e0ba6",
+      "source": "Hazzard 8e"
+    },
+    "question/mcq-b5c7f56bdf42643d32830b5d/option/0@3b020cf52bb61e66f4011f09fcac5f41d2609d2a021acd3e8639a8fbdff9024d": {
+      "firstSix": "The CAM-S derived from the CAM",
+      "locator": "p. 884",
+      "sha256": "ab3c325ab363f6c2d6f476f043401433f09304b931631176370d424e784e0ba6",
+      "source": "Hazzard 8e"
+    },
+    "question/mcq-b5c7f56bdf42643d32830b5d/option/1@b199f855f000e8ee6f3a4a191f7c00584fcada8fa5913f41e00499e32f56f034": {
+      "firstSix": "The CAM-S derived from the CAM",
+      "locator": "p. 884",
+      "sha256": "ab3c325ab363f6c2d6f476f043401433f09304b931631176370d424e784e0ba6",
+      "source": "Hazzard 8e"
+    },
+    "question/mcq-b5c7f56bdf42643d32830b5d/opening@71229c05e91fe2b00abcea434981ecbd87df5c88317502352ad8006a6261df78": {
+      "firstSix": "Recognition of partial or subsyndromal forms",
+      "locator": "p. 883",
+      "sha256": "de859922ae1d426b955930601638c9b2094c97928059f3d3c7b2a59058d0e06f",
+      "source": "Hazzard 8e"
+    },
+    "question/mcq-b5c7f56bdf42643d32830b5d/opening@767b9aad8f385fbdceb3d06f2cd7ad7ed4e417c3cc9cbc9c06102ff971815226": {
+      "firstSix": "The CAM-S derived from the CAM",
+      "locator": "p. 884",
+      "sha256": "ab3c325ab363f6c2d6f476f043401433f09304b931631176370d424e784e0ba6",
+      "source": "Hazzard 8e"
+    },
+    "question/mcq-b5c7f56bdf42643d32830b5d/option/3@bdfe2fb7fab36fb1402b4b49b8a09937339404a11ca28c1688df38697b6df235": {
+      "firstSix": "Like the CAM algorithm a score",
+      "locator": "p. 884",
+      "sha256": "9ef073598f4bc077d48c9eceadee074644a0e0a306144fa458f9fb05fdc59436",
+      "source": "Hazzard 8e"
+    },
+    "question/mcq-b5c7f56bdf42643d32830b5d/trap@98b5eac74ce86181fae625f23124cff9afbdc8b7d24f0bf2df1e46e83b723b94": {
+      "firstSix": "The CAM-S derived from the CAM",
+      "locator": "p. 884",
+      "sha256": "ab3c325ab363f6c2d6f476f043401433f09304b931631176370d424e784e0ba6",
+      "source": "Hazzard 8e"
+    },
+    "question/mcq-794282c10b77e5fd9c7d1b79/option/3@6445685bf3da09d83ececaa03a6a20d7263611d638f03f043cc9118a2e971e5b": {
+      "firstSix": "Brain imaging such as CT or",
+      "locator": "p. 885",
+      "sha256": "ac0f7afc14b7ba0a26d637e61fce99b06b5e2d6f2fa4973cc02565a40c76762c",
+      "source": "Hazzard 8e"
+    },
+    "question/mcq-794282c10b77e5fd9c7d1b79/option/1@e1b1b31bd189e02949cf55fb3850040ef6f9760e7c5fc1968bcaa5374a915325": {
+      "firstSix": "EEG which has a falsenegative rate",
+      "locator": "p. 885",
+      "sha256": "f9b70d7d9feac1cd71be4a2f6c382bba33154088a3ab756a38f6c04d66f63aff",
+      "source": "Hazzard 8e"
+    },
+    "question/mcq-794282c10b77e5fd9c7d1b79/option/0@e862419bfba9ef27d75390976fa9077cb79f3bb1a3427108619b95908dd251f1": {
+      "firstSix": "Lumbar puncture with cerebrospinal fluid examination",
+      "locator": "p. 885",
+      "sha256": "1680ef2a0cb801b0d9c80b1e272b721ce9e33fe67fc96efe2c2984a7c0aad6ae",
+      "source": "Hazzard 8e"
+    },
+    "question/mcq-794282c10b77e5fd9c7d1b79/option/2@738f19cf60c173397552452bf09ee8f0d111dbb9d8b5e09f858affed0dc94408": {
+      "firstSix": "Brain imaging such as CT or",
+      "locator": "p. 885",
+      "sha256": "ac0f7afc14b7ba0a26d637e61fce99b06b5e2d6f2fa4973cc02565a40c76762c",
+      "source": "Hazzard 8e"
+    },
+    "question/mcq-794282c10b77e5fd9c7d1b79/opening@2c28092cb336dfdb3303c8ce1105a02a76294e3199cec9a85f824e9db7b852fe": {
+      "firstSix": "Brain imaging such as CT or",
+      "locator": "p. 885",
+      "sha256": "ac0f7afc14b7ba0a26d637e61fce99b06b5e2d6f2fa4973cc02565a40c76762c",
+      "source": "Hazzard 8e"
+    },
+    "question/mcq-794282c10b77e5fd9c7d1b79/trap@7b4d13ebad523f3f95431a619c41b19d8a4094fe4127191f62ad36e8e298e8fd": {
+      "firstSix": "Brain imaging such as CT or",
+      "locator": "p. 885",
+      "sha256": "ac0f7afc14b7ba0a26d637e61fce99b06b5e2d6f2fa4973cc02565a40c76762c",
+      "source": "Hazzard 8e"
+    },
+    "question/mcq-06c4d31c3270ec735d9e25ac/option/0@df965b82f005b1cd88b94ca76c64786c6cf280d555469cfb1363d3d3864f624b": {
+      "firstSix": "If symptoms persist or oral medication",
+      "locator": "section: 1.1.4.1",
+      "sha256": "ee88449d3de39c643ffbd91549436be4856c4bde9b20f3b67b545be79db745ad",
+      "source": "guidelines/NICE-CG100-alcohol-use-physical-complications-recommendations.html"
+    },
+    "question/mcq-06c4d31c3270ec735d9e25ac/option/1@bf4c3a742eb53f48c54ff99e5a6db3dea42f71a95f30360b9b680693f3d21c8d": {
+      "firstSix": "However they remain the treatment of",
+      "locator": "p. 889",
+      "sha256": "edb8f9f41b6c91a61ca348a4ee96ed9660fc221614c454da5d6b5072c4368207",
+      "source": "Hazzard 8e"
+    },
+    "question/mcq-06c4d31c3270ec735d9e25ac/opening@c7bec4294d852a398375b79b667f898575c9829bd2e27e333c2114b09d1aadc8": {
+      "firstSix": "However they remain the treatment of",
+      "locator": "p. 889",
+      "sha256": "edb8f9f41b6c91a61ca348a4ee96ed9660fc221614c454da5d6b5072c4368207",
+      "source": "Hazzard 8e"
+    },
+    "question/mcq-06c4d31c3270ec735d9e25ac/opening@5be144705fb655afd2e767e26ea71350f63e87851514f99b64d9b13b4bdb9547": {
+      "firstSix": "In people with delirium tremens offer",
+      "locator": "section: 1.1.4.1",
+      "sha256": "2375a76ddc80d03ff416666df77cd4a2b4947f852adc80ae635371eba6a78118",
+      "source": "guidelines/NICE-CG100-alcohol-use-physical-complications-recommendations.html"
+    },
+    "question/mcq-06c4d31c3270ec735d9e25ac/option/3@4f9140da38f8bece5179d2d879e0ec5e19d4fd82325d06388bebc1bcbc0da70f": {
+      "firstSix": "However they remain the treatment of",
+      "locator": "p. 889",
+      "sha256": "edb8f9f41b6c91a61ca348a4ee96ed9660fc221614c454da5d6b5072c4368207",
+      "source": "Hazzard 8e"
+    },
+    "question/mcq-06c4d31c3270ec735d9e25ac/trap@920f723dcafe9257763ba5d1505693f4b5cde19e48d7165fb311bbee1e654e70": {
+      "firstSix": "In people with delirium tremens offer",
+      "locator": "section: 1.1.4.1",
+      "sha256": "2375a76ddc80d03ff416666df77cd4a2b4947f852adc80ae635371eba6a78118",
+      "source": "guidelines/NICE-CG100-alcohol-use-physical-complications-recommendations.html"
+    },
+    "question/mcq-06c4d31c3270ec735d9e25ac/option/2@277520f75e078ea2185cdb0a9245a130755c65935fe8ed5fc4cc89c22a479cb9": {
+      "firstSix": "However they remain the treatment of",
+      "locator": "p. 889",
+      "sha256": "edb8f9f41b6c91a61ca348a4ee96ed9660fc221614c454da5d6b5072c4368207",
+      "source": "Hazzard 8e"
     }
   },
   "corrections": {
@@ -89175,8 +90111,8 @@
       "issue": "explain-q3#44"
     },
     "question/mcq-1a5d9fad15c87c0f2916d2b8": {
-      "change": "91084840846aa6fa9042984abd4dae6ac9805b71884e8f2aabbd079e9b747e92",
-      "issue": "depth-w6#41"
+      "issue": "cover-5/clinical-decision-mcq-1a5d9fad15c87c0f2916d2b8",
+      "change": "6b3e485bd586e7bb0886c4077f91f3b13bc422d93ce3423c259b64944aa40fd3"
     },
     "question/mcq-1a600327d37cdbbd4ebcf0e4": {
       "issue": "depth-d2#30",
@@ -89299,8 +90235,8 @@
       "issue": "explain-q4#23"
     },
     "question/mcq-4062961e61fb6205290592dd": {
-      "change": "1aad6ab732006dc6c3cf41541441bf6336484d95d51e13f99d1044ae51e20f2c",
-      "issue": "explain-q3#70"
+      "issue": "cover-5/clinical-decision-mcq-4062961e61fb6205290592dd",
+      "change": "0bdb1501cbbd70176ca757d780e58b563fb81edd8b9e5ba0f60ff4fd5c15c422"
     },
     "question/mcq-411da01898d72ad18483f50e": {
       "change": "4e5b3ffaa609c926614bb1d860a61cafa5b3e7fa77f3b999232e6b1eaf0c62f5",
@@ -89407,12 +90343,12 @@
       "issue": "depth-w18#43"
     },
     "question/mcq-693cebe2b3ad33a2cd684910": {
-      "change": "1bb682764e0842dd765e9c0b38e048a915cba9a528d4e2beb75914a39af9ded6",
-      "issue": "explain-q3#75"
+      "issue": "cover-5/clinical-decision-mcq-693cebe2b3ad33a2cd684910",
+      "change": "1a14694a3d9669f8347b2061ca527bfa16aceed0b12e9af187e5b80b464ab9fe"
     },
     "question/mcq-6ab5088fb1947e67e236a286": {
-      "change": "67744e0ffd2dc10cb52a5ddaf44695ebe27e949dc0cd561caca702fad9569cff",
-      "issue": "explain-q3#19"
+      "issue": "cover-5/clinical-decision-mcq-6ab5088fb1947e67e236a286",
+      "change": "4c0945661337a600311ac8e1a419c3d2d96dca3315b96319d1c236abdd252981"
     },
     "question/mcq-7075f28f69d5395b2656a308": {
       "change": "7e31b631762742d7f050a84cff6174051f66c9951c50cfbfb6bd14555d6bb489",
@@ -89451,8 +90387,8 @@
       "issue": "depth-w4#52"
     },
     "question/mcq-7e829106d3fe239fb104491c": {
-      "change": "1327c56fc56b398a7abeada0cba318b350fbe5e3b2e4a4d9acf2a46f39c499d5",
-      "issue": "depth-w2#42"
+      "issue": "cover-5/clinical-decision-mcq-7e829106d3fe239fb104491c",
+      "change": "f68f96490c7f4ab659552b0d3ed14c274a74c8abb9e64cdcc09552f07668ebf1"
     },
     "question/mcq-7ff91cbaabdeca004df817ed": {
       "change": "13768eb426b8c9f1e21a424137cfb1971b05a08435bbdc29de61e8bb9c6fb64c",
@@ -89479,8 +90415,8 @@
       "issue": "depth-w12#48"
     },
     "question/mcq-83997f722dc1b9394be0face": {
-      "change": "25ddb911aadafd31cf17bd1e09438d9f8b44aa3dd68cae0e8a1bceb1c4299ad0",
-      "issue": "explain-q3#81"
+      "issue": "cover-5/clinical-decision-mcq-83997f722dc1b9394be0face",
+      "change": "a8d735a7f66c1961e01a3a578a704a6a70a66f68aab4930a650d503b05956df7"
     },
     "question/mcq-842bf1469714cd818d12049a": {
       "change": "c0b946658734f564e464602cca9a60d7f381675af80b2a554f77bc8de3cb3c8b",
@@ -89559,8 +90495,8 @@
       "change": "d28e05c035509f728c9f2d72e6e4f501b8709e2f0d922aff96568c23fcf4af0c"
     },
     "question/mcq-9c8e1cf01c5a17bbddfa202f": {
-      "change": "f6ee443c5605ef2bccb06bf2c0e469c01e1da1e092cda6ea4023dfb500b882e1",
-      "issue": "explain-q3#87/explain-q3#88"
+      "issue": "cover-5/clinical-decision-mcq-9c8e1cf01c5a17bbddfa202f",
+      "change": "4c39b35a376059d3ef484b960e4cdc17adf91f362819f4e83dbba4ce53c79505"
     },
     "question/mcq-9eaebe462ab51346d0b6a674": {
       "issue": "cover-4/clinical-decision-mcq-9eaebe462ab51346d0b6a674",
@@ -89599,8 +90535,8 @@
       "issue": "depth-w18#50"
     },
     "question/mcq-aaaff8a7e448bd8cbc4f3b98": {
-      "change": "5560ed4da51b17ec2211c364cfa917b7791e52ebbf15f9cf568106263b1b1bd8",
-      "issue": "depth-w14#41"
+      "issue": "cover-5/clinical-decision-mcq-aaaff8a7e448bd8cbc4f3b98",
+      "change": "95e5a080be8e2f15c0771cdb1790c1b20374fb6b2f5afc605692d64abb65eea1"
     },
     "question/mcq-aab446babb95527aeafccf25": {
       "change": "fa4435d6ca6f261280e6aed0f29dece0f481fc67a37c364286c0111cc59a4192",
@@ -89643,8 +90579,8 @@
       "issue": "explain-q3#24/explain-q3#126"
     },
     "question/mcq-b4921993973602f5da0644cd": {
-      "change": "93a678644c400db66af56a2125064ecba8d295a843630f46c4ad449fac36fef6",
-      "issue": "agy-area6#8"
+      "issue": "cover-5/clinical-decision-mcq-b4921993973602f5da0644cd",
+      "change": "3e59cbb762986521df8b2fed4cf5c71a779fdc59fac11c8b0d60d5f6c97c7e9d"
     },
     "question/mcq-b4b851368cfd1976c5e26f8c": {
       "change": "a0c290f703dbc8c03fe16c7a7dbcbb219a99c10f5c0924f200399b4995c42a8a",
@@ -89691,16 +90627,16 @@
       "issue": "explain-q3#58"
     },
     "question/mcq-bee7c1523d9a4643959ac4bc": {
-      "change": "029da7ef14efa4d7c10828b5e6cf11b72b543e7b15cbcc0785373e589c29e1f7",
-      "issue": "explain-q3#95"
+      "issue": "cover-5/clinical-decision-mcq-bee7c1523d9a4643959ac4bc",
+      "change": "b0c1f1d146d63487cb732486db71ab2eabe1d741000364b22ec7b81003dd1f2b"
     },
     "question/mcq-bf0452e320c4e68ee22b4ff9": {
       "change": "85e8ac98f40f074b4398723977a720ed119f575341cb790b4d347592c0ca75ba",
       "issue": "depth-w13#38"
     },
     "question/mcq-bf6b65669c6fe9c597811d38": {
-      "change": "404dfd4cc0f12628d07eb19492b9cc0aad1d11d7ba6ae2aaa72b160ef5ccf14e",
-      "issue": "explain-q3#96"
+      "issue": "cover-5/clinical-decision-mcq-bf6b65669c6fe9c597811d38",
+      "change": "4e80406902bfbd80e71febda89eae131a7a516844e3f9912329bbffd71564dea"
     },
     "question/mcq-c09945af9c96bebb1f738a78": {
       "change": "59a38bd0788dc04bff1eaa6a9a65ff983a99607500e96639ad17528d890467b1",
@@ -89811,16 +90747,16 @@
       "issue": "explain-q3#128"
     },
     "question/mcq-e08615c0affc35e5eb50c977": {
-      "change": "144863cd11dbb79120e04e25073925a86cf6c0da6bdbc289241a8eae74e9e9e5",
-      "issue": "depth-w19#41"
+      "issue": "cover-5/clinical-decision-mcq-e08615c0affc35e5eb50c977",
+      "change": "e5ff98740b891b88273563071c5f27c060b3ecf8dee3cca78622c1dea9d3f7ef"
     },
     "question/mcq-e1691852021214f7e2fdb282": {
       "issue": "cover-4/clinical-decision-mcq-e1691852021214f7e2fdb282",
       "change": "b587bab4c9db68e15e66ff48b885961419c8b070450442879e200fbe9f437101"
     },
     "question/mcq-e3f2ab93267eef5182037a65": {
-      "change": "fb4812eb614b77e52556dbb0eb0aa780903d901cc23df7aa8b727160095a1764",
-      "issue": "explain-q3#103"
+      "issue": "cover-5/clinical-decision-mcq-e3f2ab93267eef5182037a65",
+      "change": "03e37f5a8a1efbcff2253c3b71e8b16a30bb703378b33ac443e110634bbbfe09"
     },
     "question/mcq-e5cc2cb095584f3c6b127a3d": {
       "change": "2b911e3bd3a4553006951c1a51be41d40fa8031455564154683eaa5345e5b842",
@@ -89887,8 +90823,8 @@
       "issue": "explain-q3#148"
     },
     "question/mcq-00317118b566ed4ee84efb08": {
-      "change": "31070c0e177ce7d08f749faa16288ea01056e78b42e8367d1227930ea484f40b",
-      "issue": "explain-p1#39"
+      "issue": "cover-5/clinical-decision-mcq-00317118b566ed4ee84efb08",
+      "change": "24c8344990b8a625e8bc613082e746e3a77e7aa0d2d9c2a290f58ad21de65e09"
     },
     "question/mcq-032a2c18787b874cc9ffbb4a": {
       "change": "6ef5de99c2b2ca52055888c30499a9ed4546794f0db1e941c13d9a7ee33a4f5f",
@@ -90147,8 +91083,8 @@
       "issue": "explain-p1#18"
     },
     "question/mcq-43761011f77f560c94410e12": {
-      "change": "ea7dc813c45d5a36c0fe0bb1fe34e9f33d3ed50630aafe078e18d48461a926b8",
-      "issue": "depth-w8#41"
+      "issue": "cover-5/clinical-decision-mcq-43761011f77f560c94410e12",
+      "change": "6159dd0e0e86f27c28ab1605e0820232d8688348ab0a5f0ac25eddd2b8f4ad1e"
     },
     "question/mcq-45fb2d23f4ada7929592ed6a": {
       "change": "8dcca307390ac005ef8cba5b7e7e1b46b74acb66adc71d3ce031823b8b47afc7",
@@ -94567,8 +95503,8 @@
       "issue": "depth-w1#38"
     },
     "question/mcq-cdc4bd32d78c4e6b173974fe": {
-      "change": "8d6dbe6016ccae1be172c6ffed9e6eca725f609971599a188eb6d56fe41c505e",
-      "issue": "depth-w1#41"
+      "issue": "cover-5/clinical-decision-mcq-cdc4bd32d78c4e6b173974fe",
+      "change": "403009a42165085afaab74ce525adb5f3d8f8bb0a2bc43432e21b30099533922"
     },
     "question/mcq-cf36df531b34df478c92f653": {
       "change": "84fbad9cf38ceb788b9c8428f18c85c24566cce779709f7a12d8c268019c89d4",
@@ -94979,8 +95915,8 @@
       "issue": "depth-w4#57"
     },
     "question/mcq-794282c10b77e5fd9c7d1b79": {
-      "change": "eb1d52ba17c095cedc147170e0f84e84606065da9f2f6407d49f3717b3cb7092",
-      "issue": "depth-w4#42"
+      "issue": "cover-5/clinical-decision-mcq-794282c10b77e5fd9c7d1b79",
+      "change": "47d9a35425f8fc3290c67c3c2dc9df6d8a9a3c2509a2c6374291e68b6d184040"
     },
     "question/mcq-8cee10b8506b4b71e789a92f": {
       "change": "2581b81bd2661ddb5a0f9c7c642f1c0ae9072055db61ef6bac3907abb460d6ad",
@@ -94991,8 +95927,8 @@
       "issue": "depth-w4#1"
     },
     "question/mcq-96dc1672da29e913039241a6": {
-      "change": "c79af57dcbdcc2e4e53d7ae484f80a095030ed6aca2b7d784455d9355e6a5eef",
-      "issue": "depth-w4#41"
+      "issue": "cover-5/clinical-decision-mcq-96dc1672da29e913039241a6",
+      "change": "8c161633f4365e599ed95ea0c6c8235717fd58c435428447d12a062a377fb478"
     },
     "question/mcq-9ba43fc5295ca0daa28e5e91": {
       "change": "6158607dde5e482979d700548ab3eea096c2143e229c9fcb2b03ac49777ae4b6",
@@ -95067,8 +96003,8 @@
       "issue": "depth-w5#7"
     },
     "question/mcq-06c4d31c3270ec735d9e25ac": {
-      "change": "0cafa057c9696e7c6c6aa4f29f658bf966ec4df7f531f46a4a9513e8fcaa3b23",
-      "issue": "depth-w5#42"
+      "issue": "cover-5/clinical-decision-mcq-06c4d31c3270ec735d9e25ac",
+      "change": "030434b7df6f53808edfb46ca46a32199a567f7ea438703b8b87441fb2a89608"
     },
     "question/mcq-0a7d2295767fba949e6d8c2d": {
       "change": "61065420a56497ca12b1875bc65724debf29076ff6009381afee2c6578646219",
@@ -95119,8 +96055,8 @@
       "issue": "depth-w5#31"
     },
     "question/mcq-5e435f15574910b998bfb83d": {
-      "change": "b1746ee757890c757beb230858cad0f1dda0fe072eed395f20d0cbbe7b8fd4f1",
-      "issue": "depth-w5#41"
+      "issue": "cover-5/clinical-decision-mcq-5e435f15574910b998bfb83d",
+      "change": "a26c0a689435b68d85acad0a2414c611f475f890e85e9328e37c3165994db894"
     },
     "question/mcq-5e8b2616064c7017b1a9e357": {
       "change": "48f26f4617114c91a59c7e0a7b1404b12349f70bdd60ed6e5cfddcc9db104284",
@@ -95491,8 +96427,8 @@
       "issue": "depth-w7#11"
     },
     "question/mcq-8a96f6dc4fc2a4b4a03b9cba": {
-      "change": "09df5958aae0ad5ce498d9839abd80219806ed7a0abad541400b3e573a8d5b48",
-      "issue": "depth-w7#41"
+      "issue": "cover-5/clinical-decision-mcq-8a96f6dc4fc2a4b4a03b9cba",
+      "change": "94d5eafc5112816285713e0773273f97c509760754ea68728f1123dbbe552e7e"
     },
     "question/mcq-8e1b21ca4feeddbeacb05f58": {
       "change": "98a222faef866ba40be37000af9e3f905b4cf527ada45717d3eece4892ba14a4",
@@ -95807,8 +96743,8 @@
       "issue": "depth-w9#56"
     },
     "question/mcq-90b45cef87dd370bbec69f19": {
-      "change": "ce88ef93996e00afbd0413255f75d29d5cb2c54d8b52c6d3d941bd935f8ac4be",
-      "issue": "depth-w9#41"
+      "issue": "cover-5/clinical-decision-mcq-90b45cef87dd370bbec69f19",
+      "change": "208918c94e257ef51093365a7aecd5ffd315a83291ff749c3abe27bb6cae95b2"
     },
     "question/mcq-96e73d093ad671f5ad7ae40e": {
       "change": "3af0e89aac708b8b6483bdf5a9160101b401013ba9afbf07934f8bfe1c88a991",
@@ -96059,8 +96995,8 @@
       "issue": "depth-w10#12"
     },
     "question/mcq-d440772a30c5e7192e2dbdcb": {
-      "change": "d0beea3aa695397d402977e0585990d2bd73e5347da8216e6d4ae5385aa8e08b",
-      "issue": "depth-w10#41"
+      "issue": "cover-5/clinical-decision-mcq-d440772a30c5e7192e2dbdcb",
+      "change": "5eb98416fe36b041cceba81e6ee01dcbaf83d52cc2e0d0573d615bc7783a91cf"
     },
     "question/mcq-d59bcda0cc381a35cc3134db": {
       "change": "1509a538d11061fbdf7c0093c7d24a9b119900975ea025e73a9ee1a25e2a49a5",
@@ -96127,8 +97063,8 @@
       "issue": "depth-w11#22"
     },
     "question/mcq-393f296fe6cc0969c6f03c73": {
-      "change": "95c9a0d3dda3c8e53921a46c1c00b56af5dcdcab451adb821188a613dca8ffa1",
-      "issue": "depth-w11#41"
+      "issue": "cover-5/clinical-decision-mcq-393f296fe6cc0969c6f03c73",
+      "change": "a07f0d7af3c1a8447ff73cba7d8521c3ab5cf7ef46ede38f13fb5aa2a1e9a5e0"
     },
     "question/mcq-39946414e0773be4fb99f910": {
       "change": "6e134a919bb73bb5e544f2b03801a8b09d9f575e9f474341170b0db6aa3635ac",
@@ -96751,8 +97687,8 @@
       "issue": "depth-w15#42"
     },
     "question/mcq-5147a78085d0ebd52ab07d45": {
-      "change": "ab225268d14996e0748ecea5af146df708e1e10664c1c9c68569c841a7617099",
-      "issue": "depth-w15#41"
+      "issue": "cover-5/clinical-decision-mcq-5147a78085d0ebd52ab07d45",
+      "change": "933ec77d43d956b2d9f4de2f7501b89554dba511abdd08d8e772bff772d2b8d8"
     },
     "question/mcq-57c893ac288cd17663b1e3c3": {
       "change": "aa1ec352d04ca52489863155e83849a68fdd44d5976013d7b99237f3cdc43e5d",
@@ -96863,8 +97799,8 @@
       "issue": "depth-w15#51"
     },
     "question/mcq-0f1e3e7869e11fc1cd38677a": {
-      "change": "1771874c2d19bf29c7f094888b905ae8e63e6a03088176e25dea35875d2269db",
-      "issue": "depth-w16#41"
+      "issue": "cover-5/clinical-decision-mcq-0f1e3e7869e11fc1cd38677a",
+      "change": "198da8726f007b8ef8b95090fda2791adce2309eaf167db618ac90087579dfc6"
     },
     "question/mcq-1524e05c07475dd26f840cbe": {
       "change": "63eb6ee0117f8ea2fb7d9b75a9a76387fe96dc980cea603331aad600db16d6d8",
@@ -97427,8 +98363,8 @@
       "issue": "depth-w19#59"
     },
     "question/mcq-067444b432d1ce3a5048282b": {
-      "change": "bd92dd77e63a9a18408946b483bb1e0354be80c50015153d1ee9f3fc61656d71",
-      "issue": "depth-w20#41"
+      "issue": "cover-5/clinical-decision-mcq-067444b432d1ce3a5048282b",
+      "change": "65f9c99d9c0733ba4d4144f00ca6c83bc59c522c24664ded5e9982a783ff4e29"
     },
     "question/mcq-06a6caa25a2e0ad69c95299b": {
       "change": "2b4ace3fc003eb8276899c67cfa17495447634869299f9a7487cc938ff3fd7c1",
@@ -97743,8 +98679,8 @@
       "change": "a20f7a1b2abcf8c87173792e899c2b56b68e8caa3ea5dc03a0943342df0a8e91"
     },
     "question/mcq-56773e414e88f3e9f98cd327": {
-      "issue": "r5-held/FINDINGS.md#L46",
-      "change": "a8d14e577254348e6e9b7b2e40ef610712519cf3b5755516e3137a99f34d04c5"
+      "issue": "cover-5/clinical-decision-mcq-56773e414e88f3e9f98cd327",
+      "change": "d38829d15f2a696d4dd67a3dd34b56ce2b61e6f011851f1f4022d36f89906dfd"
     },
     "question/mcq-5aff8ef3237b31ebc14818a4": {
       "issue": "r5-held/line-12",
@@ -97775,8 +98711,8 @@
       "change": "9562205ff00b0ee4016dfd28ef9a16cf59cb7780a3a8f339d212ce38093fafde"
     },
     "question/mcq-84045a58c6dbb9d528a8b641": {
-      "issue": "r5-held/FINDINGS.md#L45",
-      "change": "05232a2433fedddab79c1ce1afeea54b6efa4960e0c42e87193f1c3f302b0351"
+      "issue": "cover-5/clinical-decision-mcq-84045a58c6dbb9d528a8b641",
+      "change": "63df7de2d19b9c7fd17e9c61832cbf8db50a8132099adc30abe137b5d05793f6"
     },
     "question/mcq-8d11851067332e73d676c0a9": {
       "issue": "r5-held/A4-2",
@@ -97897,6 +98833,50 @@
     "question/mcq-79730f93e221f40840abb513": {
       "issue": "cover-4/clinical-decision-mcq-79730f93e221f40840abb513",
       "change": "51cdc8ba47aef1e90a1d9eef0b35f8a419f0269dee38465f0ec932a6c768a5e2"
+    },
+    "question/mcq-6a5c61ca8d8c798f6a24f571": {
+      "issue": "cover-5/clinical-decision-mcq-6a5c61ca8d8c798f6a24f571",
+      "change": "79229dfa671bebd7abfede96a9414c9e4afb6c23d39d0fef3020b4b92f50077f"
+    },
+    "question/mcq-5fe45d621ac7720d2b98a24b": {
+      "issue": "cover-5/clinical-decision-mcq-5fe45d621ac7720d2b98a24b",
+      "change": "4f09d05624cc679c89dfb747d50eae9d32358b112fc52d3678e71e6f3cc315cf"
+    },
+    "question/mcq-45b58f340222ad48c888ec10": {
+      "issue": "cover-5/clinical-decision-mcq-45b58f340222ad48c888ec10",
+      "change": "f7e8c91a864b79f7b94c554aaa06a6249a5d218981f6d66193e37a424c43756c"
+    },
+    "question/mcq-46b4bcbe1d70cacda1c486d5": {
+      "issue": "cover-5/clinical-decision-mcq-46b4bcbe1d70cacda1c486d5",
+      "change": "a688e7e45b06aacba46e0fb878f5e25a14cc47e9eedfc1b753d1dd5520a617b2"
+    },
+    "question/mcq-5065dcc7e7683c1906efe00c": {
+      "issue": "cover-5/clinical-decision-mcq-5065dcc7e7683c1906efe00c",
+      "change": "393ea0d3b0f10ad324a1329e91895eb61f8e5567bdd64c5aae7d9aa9cef400f5"
+    },
+    "question/mcq-86175617f99098e659f10da9": {
+      "issue": "cover-5/clinical-decision-mcq-86175617f99098e659f10da9",
+      "change": "d6bd2dfa9a2b5a2e7f8abd6873f042737e74ab988883cdc3046ed43994f26a72"
+    },
+    "question/mcq-f6625a4a01d8ceb3e99e5c06": {
+      "issue": "cover-5/clinical-decision-mcq-f6625a4a01d8ceb3e99e5c06",
+      "change": "84c1aa11ef17eac71b331cc730dc42affd39f078726ac44d2e808cc37a89f7b0"
+    },
+    "question/mcq-3ee13517fb25c7db1b3e744d": {
+      "issue": "cover-5/clinical-decision-mcq-3ee13517fb25c7db1b3e744d",
+      "change": "2e2fc46d95a2c9d65a6c8a5eff6859e929a5f0b5d09ddc66386d1f37e5cec2cc"
+    },
+    "question/mcq-14048e7f3bac621d08d5fd03": {
+      "issue": "cover-5/clinical-decision-mcq-14048e7f3bac621d08d5fd03",
+      "change": "8219348d265031de17a1bdeaab4f2474861eea6397732a8224e3565cb4f2f1ab"
+    },
+    "question/mcq-9ea2f8a0c96c9f3eb7f2b802": {
+      "issue": "cover-5/clinical-decision-mcq-9ea2f8a0c96c9f3eb7f2b802",
+      "change": "af0845159c444d574ea2983f3c27ed37c77687763335fdc12dc62c8e235d725f"
+    },
+    "question/mcq-b5c7f56bdf42643d32830b5d": {
+      "issue": "cover-5/clinical-decision-mcq-b5c7f56bdf42643d32830b5d",
+      "change": "9135e5b25d27e7b62e467ad19e4b2ee980e86ed06b2a62290a3b118b31badefe"
     }
   }
 }
