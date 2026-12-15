@@ -26,7 +26,8 @@ body:has(#panel[open][data-current-pane=contents]) #chapterHeader.study-header .
 body:has(#mcqViewport[data-timed-exam]:not([hidden])) #chapterHeader .chapter-heading {inset-inline:48px}
 body #chapterHeader #navBack:disabled {opacity:.35}
 body:not(.nav-page-open):not(.flashcards-open):not(.statistics-open) #chapterHeader.study-header:not([data-library=home]):not([data-library=chapters]):not([data-library=drugs]):has(.chapter-switch:not([hidden])) {
-  display:block!important; height:88px!important; padding:0!important;
+  /* The title and edge buttons sit in the first row. Let the tabs set the rest of the height. */
+  display:block!important;height:auto!important;padding:var(--header-row) 0 0!important;
 }
 body #chapterHeader .chapter-heading #chapterHeaderTitle {
   display:block; white-space:nowrap; text-overflow:ellipsis; text-align:center!important; padding:0!important;
@@ -42,7 +43,7 @@ body:not(.statistics-open) #chapterHeader.study-header #chapterSyllabus:not(:emp
 }
 body.reader-section-mode #chapterHeader #chapterHeaderTitle::before {content:none}
 body #chapterHeader.study-header nav.chapter-switch:not([hidden]) {
-  position:absolute; inset:var(--header-row) 0 0; width:100%; display:flex!important;
+  position:static;width:100%;padding:0;display:flex!important;
   align-items:stretch; justify-content:center; gap:clamp(2px,2vw,28px);
 }
 :root[data-text-size] body #chapterHeader.study-header nav.chapter-switch :is(a,button) {
@@ -182,8 +183,8 @@ body #panel [data-pane=whatsNew][hidden] {display:none}
      font:600 var(--type-small)/1.35 var(--ui);color:var(--muted);margin-block-end:var(--s1);
    }
    table.phone-records tr>.phone-record-group-repeat {display:none!important}
-   body :is(#reader,#mcqViewport,#tableViewer,#panel) table :is(td,th) :is(a,small,cite,.study-locator,.inline-cite-group) {
-     font-size:max(13px,.85em)!important;white-space:normal!important;overflow-wrap:anywhere;
+   body :is(#reader,#mcqViewport,#tableViewer,#panel) table :is(td,th) :is(a,small,cite) {
+     font-size:max(13px,.85em);white-space:normal!important;overflow-wrap:anywhere;
    }
    body :is(#reader,#mcqViewport,#tableViewer,#panel) table :is(img,svg) {max-inline-size:100%;block-size:auto}
  }

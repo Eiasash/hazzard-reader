@@ -175,7 +175,8 @@ window.HazzardTip = (id, label, text) => '<button type="button" class="tip" popo
   const needsQuestions=directory||query.get('practice')==='1'&&!query.has('panel')&&!window.HazzardTodayHint||
     query.get('tab')==='chapters'||query.get('tab')==='notebook'||
     query.has('q')||id==='bank'||id==='mock'||query.get('view')==='questions';
-  if(needsQuestions||isHome&&!query.has('panel'))urls.push('data/home-question-summary.json');
+  if(needsQuestions)urls.push('data/home-question-summary.json');
+  if(needsQuestions||isHome&&!query.has('panel'))urls.push('data/home-first.json');
   if(needsQuestions)urls.push('data/reader-question-index.json');
   if((id==='bank'&&!query.has('practiceResume')&&!query.has('review')&&!query.has('redo')&&!query.has('q')&&!query.has('concepts')&&!query.has('concept'))||query.get('view')==='questions')urls.push('data/mcq/directory-start.json');
   if(query.get('panel')==='revision'||query.get('panel')==='cram'){
@@ -189,7 +190,7 @@ window.HazzardTip = (id, label, text) => '<button type="button" class="tip" popo
     if(!url||early.has(url))return;
     // On Home, let the controls load before the score. A question route
     // needs the summary to open, so fetch it alongside that route's code.
-    const summary=url==='data/home-question-summary.json'||url==='data/reader-question-index.json';
+    const summary=url==='data/home-first.json'||url==='data/home-question-summary.json'||url==='data/reader-question-index.json';
     const get=()=>fetch(url,{priority:summary?'low':'auto'});
     const job=isHome&&summary&&document.readyState!=='complete'
       ?new Promise(resolve=>addEventListener('load',resolve,{once:true})).then(get):get();
@@ -215,10 +216,22 @@ window.HazzardTip = (id, label, text) => '<button type="button" class="tip" popo
         link.href='fonts/noto-sans-hebrew-hebrew-'+weight+'.woff2';document.head.append(link);
       }
     }
-    window.HazzardLoadScript('js/law-cards.js').catch(()=>{});
-    if(id!=='law'&&!query.has('lawCard'))start('data/reader-cards/'+id+'.json');
-    start('data/reader-index.json');
   }
+  const started=new Set();
+  window.HazzardStartRequiredReading=(chapter,params)=>{
+    if(started.has(chapter))return;
+    started.add(chapter);
+    window.HazzardLoadScript('js/law-cards.js').catch(()=>{});
+    if(chapter==='law')return;
+    start('data/reader-cards/'+chapter+'.json');
+    start('data/reader-index.json');
+    start('data/reader-references/'+(chapter==='laws'?'law':chapter)+'.json');
+    if(chapter==='articles'){
+      if(params.get('lawCard')?.startsWith('ima-harrison-'))start('data/reader-cards/harrison.json');
+      else start('data/reader-references/75.json');
+    }
+  };
+  if(requiredReading)HazzardStartRequiredReading(id,query);
   urls.forEach(start);
   window.HazzardManifest=early.get(routeIndex).then(response=>{
     if(!response.ok)throw Error('Chapter list unavailable');
@@ -250,7 +263,7 @@ window.HazzardTip = (id, label, text) => '<button type="button" class="tip" popo
 <!-- Portable reading specimen. Inline CSS and script; no runtime dependencies. -->
 <!-- The reading font is fetched with the page: when it arrived after the text, paragraphs re-wrapped and the page jumped. -->
 <link rel="preload" href="fonts/noto-sans-latin-400.woff2" as="font" type="font/woff2" crossorigin>
-<template id="readerBoot"><script src="js/reader-app.js?release=v798" integrity="sha256-pp1gXfwoR/ZDTvkz7cf4EKs2ODJ6Q9R6T/N+3N4Aygo="></script></template>
+<template id="readerBoot"><script src="js/reader-app.js?release=v800" integrity="sha256-YvhNP7DjqawVkCGaY0ZTjyOVf4qUw93OnEP3casZNx4="></script></template>
 <script>
 if(!new URLSearchParams(location.search).has('readerRetry')){
   const boot=document.querySelector('#readerBoot').content.firstElementChild;
@@ -282,6 +295,9 @@ if(!new URLSearchParams(location.search).has('readerRetry')){
 <script data-on-demand src="js/question-explanation.js"></script>
 <script data-on-demand src="js/answer-highlight-view.js"></script>
 <script data-on-demand src="js/reader-chapter.js"></script>
+<script data-on-demand src="js/reader-passages.js"></script>
+<script data-on-demand src="js/reader-media.js"></script>
+<script data-on-demand src="js/chapter-search.js"></script>
 <script data-on-demand src="js/reader-notebook.js"></script>
 <script data-on-demand src="js/reader-companion.js"></script>
 <script data-on-demand src="js/reader-backup.js"></script>
@@ -299,13 +315,13 @@ if(!new URLSearchParams(location.search).has('readerRetry')){
 <script data-on-demand src="js/study-page.js"></script>
 <script defer src="js/reader-storage.js"></script>
 <script defer src="js/settings-controls.js"></script>
-<script defer src="js/reader-whats-new.js"></script>
+<script data-on-demand src="js/reader-whats-new.js"></script>
 <script defer src="js/study-home.js"></script>
 <script data-on-demand src="js/changed-questions.js"></script>
 </template>
 <script>
 const readerModuleNames=Array.from(document.querySelector('#readerModules').content.querySelectorAll('script[defer]'),script=>script.getAttribute('src').slice(3,-3));
-const readerContentNames=['chapter-content','exam-evidence','reader-sections','reader-input'];
+const readerContentNames=['reader-media','reader-passages','chapter-content','exam-evidence','reader-sections','reader-input'];
 const readerAnswerNames=['marked.min','reader-markdown','reading-layout'];
 const readerBookNames=['reader-chapter',...readerAnswerNames,'study-page'];
 const readerQuestionNames=['question-data','question-explanation','answer-highlight-view','search-terms','question-search','practice-directory','mistake-cards','set-complete'];
@@ -329,13 +345,15 @@ const readerRouteNames=readerOpensQuestions?
   [...readerContentNames,...readerQuestionNames,...readerAnswerNames,'flashcard-reading','changed-questions',readerParams.get('simulation')==='1'?'exam-simulation':'mcq-view']:
   readerOpensBook?[...readerContentNames,...readerBookNames,'flashcard-reading','changed-questions',
     ...(/^(?:\d+s|laws|articles)$/.test(readerChapter)?['memory-aids','cram']:[])]:
-  readerOpensNotebook?['reader-notebook','exam-evidence','search-terms','changed-questions']:
-    readerChapter==='drugs'?['chapter-content','exam-evidence','search-terms','drug-index']:[];
+  readerOpensNotebook?['reader-notebook','reader-media','reader-passages','exam-evidence','search-terms','changed-questions']:
+    readerChapter==='drugs'?['reader-media','reader-passages','chapter-content','exam-evidence','search-terms','drug-index']:[];
 const readerNeedsStats=readerDirectory||readerParams.has('today')||readerTab==='chapters';
 const startup=new Set([...readerModuleNames,...readerRouteNames]);
 if(readerNeedsStats)for(const name of ['stats','changed-questions'])startup.add(name);
 if(readerDirectory)for(const name of ['question-data','chapter-content','search-terms','practice-directory','exam-evidence','mistake-cards'])startup.add(name);
+if(readerTab==='chapters')startup.add('chapter-search');
 if(readerTab==='settings')for(const name of ['reader-backup','chapter-content'])startup.add(name);
+if(readerParams.get('home')==='1'||!readerParams.size)startup.add('reader-whats-new');
 if(readerTab==='flashcards')for(const name of ['chapter-content','flashcard-reading','set-complete','flashcards'])startup.add(name);
 for(const name of startup){
   const preload=document.createElement('link');
@@ -929,7 +947,7 @@ body:has(#reader:not([hidden])):not(:has(#panel[open],#statsViewport)) #chapterH
   <form class="settings-exam-date" novalidate><label for="examDateInput">Exam date</label><small id="examDatePurpose" class="exam-date-purpose">Sets your daily study pace.</small><input id="examDateInput" type="text" inputmode="numeric" autocomplete="off" maxlength="10" placeholder="DD/MM/YYYY" aria-describedby="examDateNote examDatePurpose"><button type="button" id="examDateClear" class="quiet" hidden>Clear</button><p class="meta" id="examDateNote"></p><button type="submit" id="examDateSave" class="primary" hidden>Save</button></form>
 
 
-<div id="releaseStatus" hidden></div><section id="readerDebug" class="settings-group" hidden><small id="settingsVersion">Version v798</small></section>
+<div id="releaseStatus" hidden></div><section id="readerDebug" class="settings-group" hidden><small id="settingsVersion">Version v800</small></section>
 
 <p id="offlineReady" class="meta" role="status" hidden></p>
 

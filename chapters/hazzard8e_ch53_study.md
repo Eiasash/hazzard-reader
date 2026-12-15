@@ -383,15 +383,17 @@ Across care settings, the geriatrician's priorities evolve by stage. Match clini
 - **Rehabilitation:** Manage pain, depression, nutrition, constipation, and skin integrity. Prevent falls and prepare a safe home discharge.
 - **Primary care:** Sustain fall prevention and home safety. Verify recovery milestones, confirm pain resolution, and maintain long-term exercise.
 
-### Functional Independence Measure (FIM) in inpatient rehabilitation
+### Inpatient Functional Independence Measure (FIM) scoring (Cournan 2011 and IRF-PAI 2012)
 
 The Barthel Index has 10 items scored 0 to 100 and captures what a patient can do. By contrast, the **Functional Independence Measure (FIM)** measures actual burden of care across shifts.
 
 FIM contains 18 items scored 1 to 7, giving a total range of 18 to 126. It splits into 13 motor items (13 to 91) and 5 cognitive items (5 to 35). Always interpret motor and cognitive subscores separately. High motor scores with poor problem solving or memory still require supervision for safety.
 
+**Hazzard Table 50-2** compares mobility measures. Its FIM row prints **0–7** per item. [<a href="?chapter=50#p743">p. 743</a>]
+
 FIM outperforms the Barthel and Katz indices in responsiveness and shows high interrater reliability across disciplines. It predicts length of stay and care hours. Caregiver proxies agree less closely on cognitive than motor items.
 
-**Functional Independence Measure scores and scoring pitfalls**
+**Functional Independence Measure scores in inpatient rehabilitation (IRF-PAI manual, external)**
 
 | FIM score | Patient effort | Clinical meaning and scoring pitfall |
 |---|---|---|
@@ -401,19 +403,19 @@ FIM outperforms the Barthel and Katz indices in responsiveness and shows high in
 | **4** | ≥75% | Minimal contact assistance |
 | **3** | 50%–74% | Moderate assistance |
 | **2** | 25%–49% | Maximal assistance (walking <46 m or <12 stairs caps score at 2) |
-| **1** | <25% | Total assistance (one nighttime spill drops bladder score to 1) |
+| **1** | <25% | Total assistance (patient performs under 25% of bladder tasks over 3 days) |
 
 **How to read FIM item scores (1–7)**
 
 - **No helper (6–7):** **7** = complete timely independence; **6** = modified independence (assistive device, extra time, or safety concern).
 - **Helper needed (1–5):** **5** = supervision/setup only (or independent household walk 15 m / 4–6 stairs); **4** = ≥75% effort (minimal contact); **3** = 50%–74% (moderate); **2** = 25%–49% (maximal); **1** = <25% (total).
-- **Exam traps:** FIM records the **lowest performance across shifts** — mandatory night fall supervision caps an independent walker at **5**, needing assistance for **<46 m or <12 stairs** caps locomotion at **2** (independent household mobility scores **5**), and one nighttime spill requiring total staff cleanup drops bladder to **1** (one spill alone scores **5**).
+- **Bladder management** uses the lower of the assistance and accident-frequency scores. One urinal spill in 7 days scores **5** for frequency, even at night.
 
-FIM records the lowest performance across shifts, creating important scoring traps. Mandatory nighttime supervision under fall-reduction policies artificially caps independent walkers at level 5.
+Mandatory nighttime supervision under fall-reduction policies artificially caps independent walkers at level 5.
 
 Advancing past level 2 requires walking 46 m or climbing 12 to 14 stairs. Level 5 locomotion means full-distance supervision or independent household mobility. Household mobility covers 15 m or 4 to 6 stairs. Always record concrete functional distances alongside FIM totals when comparing facilities.
 
-<p class="section-sources">Sources: <a href="?chapter=53#p799">Hazzard p. 799–802</a> · <a href="?chapter=53#book-figure-53-4">Figure 53-4</a> · <a href="?chapter=53#book-figure-53-5">Figure 53-5</a> · Cournan M, <em>Rehabil Nurs</em> 2011 (<a href="?chapter=laws&amp;lawCard=ima-2026-15#law-card-ima-2026-15">IMA card</a>) · <a href="?chapter=laws&amp;lawCard=ima-2026-03#law-card-ima-2026-03">Israeli MoH circular 4/2009</a> · <a href="?chapter=law#law-complex-nursing">MoH procedure 0.2.1 &amp; circular 4/2010</a> · Baumgarten, <em>J Am Geriatr Soc</em> 2009 · NICE NG89 2018 · FIM training manual (IRF-PAI) 2012</p>
+<p class="section-sources">Sources: <a href="?chapter=53#p799">Hazzard p. 799–802</a> · <a href="?chapter=53#book-figure-53-4">Figure 53-4</a> · <a href="?chapter=53#book-figure-53-5">Figure 53-5</a> · Cournan M, <em>Rehabil Nurs</em> 2011 (<a href="?chapter=laws&amp;lawCard=ima-2026-15#law-card-ima-2026-15">IMA card</a>) · <a href="?chapter=laws&amp;lawCard=ima-2026-03#law-card-ima-2026-03">Israeli MoH circular 4/2009</a> · <a href="?chapter=law#law-complex-nursing">MoH procedure 0.2.1 &amp; circular 4/2010</a> · Baumgarten, <em>J Am Geriatr Soc</em> 2009 · NICE NG89 2018 · FIM training manual (IRF-PAI) 2012, pp. III-25–28, III-41, III-45 · <a href="?chapter=50#p743">Ch. 50, p. 743</a> (Table 50-2)</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-72e468cf141dda15964157c9,mcq-a6c338a57828b765465f7cbf,mcq-6c76daed1c0fae0916954643,mcq-d77dd3b1ab1dbb492058f5df">Asked 4x · 2024, 2022, 2021</a></p>
 
 ## Book quirks

@@ -29,7 +29,7 @@ A designated caregiver may also face chronic illness. Imperfect home care may be
 
 ## How common it is and who is at risk
 
-**Mistreatment is common and largely hidden.** Cross-national studies report up to 10% of community older adults face mistreatment yearly. Smaller studies report rates near 50% in dementia. Most cases are psychological, financial, or neglect:
+**Mistreatment is common and largely hidden.** Hazzard reports annual mistreatment in up to **10%** of community-dwelling older adults. Smaller studies report rates near 50% in dementia. Most cases are psychological, financial, or neglect:
 
 - Psychological abuse: 4.6%–13%
 - Neglect: 5.1%–5.4%
@@ -47,7 +47,7 @@ Physical mistreatment (range 0.2-2.1%) | 2.1% | p. 720
 Sexual abuse (range 0.3-0.6%) | 0.6% | p. 720
 ```
 
-> **Current data: worldwide prevalence.** A 2017 meta-analysis of 52 community studies in 28 countries found 15.7% past-year prevalence. The 95% confidence interval was 12.8% to 19.3%. Subtypes were psychological 11.6%, financial 6.8%, neglect 4.2%, physical 2.6%, and sexual 0.9%.
+> **Worldwide community prevalence at age 60 or older (Yon and colleagues).** A 2017 meta-analysis of 52 community studies in 28 countries found 15.7% past-year prevalence. The 95% confidence interval was 12.8% to 19.3%. Subtypes were psychological 11.6%, financial 6.8%, neglect 4.2%, physical 2.6%, and sexual 0.9%.
 
 As few as 1 in 24 cases reaches authorities. Many victims endure abuse for years, and physicians file few reports. Victims often stay silent because of:
 

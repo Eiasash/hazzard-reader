@@ -39,7 +39,7 @@ window.HazzardStudyHome = (() => {
     }));
   }
 
-  let scoreLoad,studyLoad;
+  let firstLoad,scoreLoad,studyLoad;
   async function json(path){
     const early=window.HazzardEarlyFetch?.get(path);
     window.HazzardEarlyFetch?.delete(path);
@@ -47,13 +47,23 @@ window.HazzardStudyHome = (() => {
     if(!response.ok)throw Error('Question summary unavailable');
     return response.json();
   }
+  function scoreRow([id,past,accepted,flags],t,c){
+    return {id,kind:past?'past':'practice',accepted,retired:!!(flags&1),content_changed:!!(flags&2),t,c};
+  }
+  function firstScore(){
+    return firstLoad ||= Promise.all([json('data/home-first.json'),HazzardLoadScript('js/changed-questions.js')])
+      .then(([data])=>({pair:data.pair,catalog:data.past.map(row=>scoreRow(...row)),changes:[]}))
+      .catch(error=>{firstLoad=null;throw error;});
+  }
   function score(){
-    return scoreLoad ||= Promise.all([json(window.HazzardHomeSummary),HazzardLoadScript('js/changed-questions.js')]).then(([data])=>{
+    return scoreLoad ||= Promise.all([firstScore(),json(window.HazzardHomeSummary)]).then(([first,data])=>{
+      if(first.pair!==data.pair){firstLoad=null;throw Error('The score files do not match. Reload the reader.');}
       const changes=[];
-      const catalog=data.questions.map(([id,past,accepted,flags],i)=>{
-        const row={id,kind:past?'past':'practice',accepted,retired:!!(flags&1),content_changed:!!(flags&2),t:data.t[i],c:data.c[i]};
+      let past=0;
+      const catalog=data.questions.map((entry,i)=>{
+        const row=entry?scoreRow(entry,data.t[i],data.c[i]):first.catalog[past++];
         if(data.sourceChecked[i])row.sourceChecked=data.sourceChecked[i];
-        if(data.changed[i]!=null)changes.push({id,changedAt:data.changeDates[data.changed[i]]});
+        if(data.changed[i]!=null)changes.push({id:row.id,changedAt:data.changeDates[data.changed[i]]});
         return row;
       });
       for(const [id,date] of data.former)changes.push({id,changedAt:data.changeDates[date]});
@@ -62,7 +72,7 @@ window.HazzardStudyHome = (() => {
   }
   function summary(){
     return studyLoad ||= Promise.all([score(),json('data/reader-question-index.json')]).then(([home,data])=>{
-      if(home.pair!==data.pair){scoreLoad=null;throw Error('The question indexes do not match. Reload the reader.');}
+      if(home.pair!==data.pair){firstLoad=scoreLoad=null;throw Error('The question indexes do not match. Reload the reader.');}
       const {changes,catalog}=home,cols=data.columns;
       let sourceIndex;
       for(const [i,item] of catalog.entries()){
@@ -98,12 +108,12 @@ window.HazzardStudyHome = (() => {
     card ||= element('progressCard');
     if(card.parentNode!==host)host.prepend(card);
   }
-  function showProgress(host,model){
+  function showProgress(host,model,partial=false){
     placeCard(host);
     const {past,practice,today,coverage}=HazzardStats.progressCounts(model);
     const accuracy=HazzardStats.firstTry(past);
     meter('homeAnswered',past.answered,past.total);
-    meter('homePractice',practice.answered,practice.total);
+    if(!partial)meter('homePractice',practice.answered,practice.total);
     const caption=card.querySelector('.home-ring>span');
     caption.textContent='Right first time';
     element('homeFirstTry').textContent=accuracy.enough?accuracy.percent+'%':'–';
@@ -127,12 +137,18 @@ window.HazzardStudyHome = (() => {
     const host=element('homeScore'),ticket=++turn;
     placeCard(host);
     try{
-      const [data]=await Promise.all([score(),HazzardMCQ.loadAliases(),HazzardLoadScript('js/stats.js')]);
-      if(ticket!==turn||element('desk').hidden)return;
+      const partial=!scoreLoad;
+      const [data]=await Promise.all([partial?firstScore():score(),HazzardMCQ.loadAliases(),HazzardLoadScript('js/stats.js')]);
+      const current=()=>ticket===turn&&!element('desk').hidden&&card.parentNode===host;
+      if(!current())return;
       const model=HazzardStats.model({all:data.catalog,changes:data.changes});
       if(!model.ready)throw Error('Progress unavailable');
-      showProgress(host,model);
+      showProgress(host,model,partial);
       host.hidden=false;
+      if(partial){
+        const full=await score();
+        if(current())showProgress(host,HazzardStats.model({all:full.catalog,changes:full.changes},model.s));
+      }
     }catch{
       if(ticket===turn)host.hidden=true;
     }
