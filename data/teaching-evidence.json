@@ -23108,12 +23108,6 @@
       "firstSix": "The US Advisory Council on Immunization",
       "sha256": "83092090751b85b9d6ccb2aae0bfd1e8d74d8f10f08b67cd8675151acdbb37f4"
     },
-    "flashcard/ch11-study-9@6ebddacdd50e3a98b2b79f6f5f92f03ff8294d4a785e348eba50a09ba0e660be": {
-      "source": "Harrison 22e",
-      "locator": "p. 1005",
-      "firstSix": "Immunocompromised patients may need to receive",
-      "sha256": "e10648b6eb66af450ff416c7a19f0d21411cd34fa7c6083ac9fad0e5d3556034"
-    },
     "flashcard/ch15-equipped@c383ab842775dccdfda2c45aa2f5943bf1b22d385f8b7a166f4fb2aa4fcdbf37": {
       "source": "Hazzard 8e",
       "locator": "p. 218",
@@ -23467,12 +23461,6 @@
       "locator": "PDF p. 42",
       "firstSix": "www.kidney-international.org summary of recommendation statements and",
       "sha256": "cb47e295da4192b6e1dc490a38fe7de5ed042f90048f68e9b7eb3fdab0710ec1"
-    },
-    "flashcard/ch91-study-11@7f94dec8cad672c761b05847666ec1694dbdfd6ced87ad3aa6a3e770b34e349d": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1424",
-      "firstSix": "Rarely lung cancer is diagnosed due",
-      "sha256": "cad57abdb4c1b98422cecd17e93eed339bb89571de8fe93cd92053421a48b675"
     },
     "flashcard/ch91-study-6@8339d5ae1486b6ee984e5684b3ef26ce9721d4c205fe82734ff876223a85806f": {
       "source": "Hazzard 8e",
@@ -29989,12 +29977,12 @@
       "change": "08bb10a03c3151ab1d3f505ddf412417cd48772a0fbea195b1f8fe6b0b05b50c"
     },
     "flashcard/ch11-study-10": {
-      "issue": "r4-minor#44",
-      "change": "e688422bf7b55047ec8397968c60a1a2a4190d8c64b0e29747f5c10a4ba62cae"
+      "change": "92619a9beb4c0d0a71aa555e6f447068bd0e40bf97d580d209f14544efec7b92",
+      "issue": "r2-pg6#63"
     },
     "flashcard/ch11-study-9": {
-      "issue": "r4-minor#43",
-      "change": "d1b4070e1d21897c7f4360bafc77f69bc3c4131c841afce0619cd3a14916cd47"
+      "change": "4af9e7b6260976a713543e5ee6fb864d50e239e783a0962553d42e1cd034cf4f",
+      "issue": "r2-pg6#62"
     },
     "flashcard/ch52-study-recall-12": {
       "change": "e1a3840e10b27bd33f3f09deed6355f5c939eec52a40434e5f316d974297846a",
@@ -30057,8 +30045,8 @@
       "issue": "r2-pg6#28"
     },
     "flashcard/ch91-study-11": {
-      "issue": "r4-minor#50",
-      "change": "2694e05fa99ad297c66b0eb3fc76efd2492f91e7c2fbb6c95a3935f3495af3db"
+      "change": "7d8ca7099628fad5a6bf84822105f29afe7452b006f96152aa34998c4e1b0706",
+      "issue": "r2-pg6#29"
     },
     "flashcard/ch91-study-12": {
       "change": "a47e082d08845e19ef1ba1ccf83fb290c27fafe534fa8154e981c00cb7669c69",
@@ -30073,16 +30061,16 @@
       "issue": "r2-pg6#33/r2fix3"
     },
     "flashcard/ch91-study-6": {
-      "issue": "r4-minor#48",
-      "change": "233b8ef2fe9ab0702bf07f7f83006ef1e3dc41dd9ed903d320c504373d45b43b"
+      "change": "978489d530599931f551867d499854e723dcd608837d1aceb0eb35b13f33ca7f",
+      "issue": "r2-pg6#25"
     },
     "flashcard/ch91-study-8": {
       "change": "9d97c6fd66a1bf919fd3d0b6ab7a9dcbf79b84d4ad395f81fb842035944f7905",
       "issue": "r2-pg6#26"
     },
     "flashcard/ch91-study-9": {
-      "issue": "r4-minor#49",
-      "change": "2ecfff90d7ef166eb4a9523f325cff70d21e52f0e4734d4bdd267da8c03045d5"
+      "change": "8f485095f2d05480bcc814b8555753b6c5aeb34dfc080775cb118d2dbbc1b0a4",
+      "issue": "r2-pg6#27"
     },
     "study/13s": {
       "change": "d64c691ed07b3d265546c57da9f156e3f18e603bbdbd7e8c79910912532444e5",
@@ -30217,24 +30205,24 @@
       "change": "880ef4d5295b432b2fba191f2da5cf75738a8da87bc11da85e57ed7f57fd7b03"
     },
     "flashcard/ch59-study-recall-10": {
-      "issue": "r4-minor#29",
-      "change": "881d78ad876eebe8901802c97fcd083ba6150142139b14b3334d97418941625f"
+      "issue": "r2-pg1#60",
+      "change": "ff4ce571a81cd0961fbcef7ab72133670041f5a9d2bb412fffc38fbb89ad9c65"
     },
     "flashcard/ch59-study-recall-15": {
-      "issue": "r4-minor#30",
-      "change": "583383fec9124969dea4f031b645c3e9702818a650bdeb65aef56abb7fd24438"
+      "issue": "r2-pg1#61",
+      "change": "1c920960d9f0674796bb9be10d1ee41c73e59c54f374efbc68229fa63a1d55fa"
     },
     "flashcard/ch59-study-recall-3": {
       "issue": "r2-pg1#57",
       "change": "a720ee01195b7b2d21873737b5109964f0ec9c24000f192e503cf19a9fbfb573"
     },
     "flashcard/ch59-study-recall-4": {
-      "issue": "r4-minor#27",
-      "change": "e3e627f3cccf46a42f221586da433266072a8f28d1371daa247778071d3c1fca"
+      "issue": "r2-pg1#58",
+      "change": "6bfc0b5130339d9a1b837d265cfde9e334fac4cb3a4a2bef180d989d969b760d"
     },
     "flashcard/ch59-study-recall-5": {
-      "issue": "r4-minor#28",
-      "change": "bf896930b7feb360b5828fbb4b70f142f5a810fee63a7aad17ef1d78cb83600d"
+      "issue": "r2-pg1#59",
+      "change": "002add171eaf4181c5f82fc5976049f66f0c4a1f1ec95c1c5a81ffc8583b65d0"
     },
     "flashcard/ch75-study-recall-5": {
       "issue": "r4-minor#36",
