@@ -23449,18 +23449,6 @@
       "sha256": "d1465afc73b3a97c516cdbba7f3e8efe3c058ac7cd6d7d2f83772aae59449ffd",
       "source": "Hazzard 8e"
     },
-    "flashcard/ch51-study-recall-1@e5f9ea699fe85cf796926bba976e7c5e68efe7bb055b978e5fbfd9a4d358c1da": {
-      "source": "Hazzard 8e",
-      "locator": "p. 759",
-      "firstSix": "Greater than 50 of all hip",
-      "sha256": "3ac1cd4a831d1e313d6a4a3e67d8841438213d27b795c5c6886b39593b87bda8"
-    },
-    "flashcard/ch51-study-recall-2@1436b95076b74ea53340fd35f140a5f6c452757daf25a4859e6902911e01f124": {
-      "source": "Hazzard 8e",
-      "locator": "p. 764",
-      "firstSix": "Mature osteoblasts and osteocytes also produce",
-      "sha256": "5ea6b2f708c2068523b8df3ce96fdf522fdfe195a8c94d03bf24c95fbcb6dcad"
-    },
     "flashcard/ch53-study-recall-11@01a89dc23ae6de0079bba84e3bd28f829093b4abcc7cdf25d359022aadcac3fd": {
       "firstSix": "The rates of any new clinical",
       "locator": "section: RESULTS",
@@ -23604,12 +23592,6 @@
       "locator": "p. 828",
       "firstSix": "Rollator or 4-wheeled walker Bilateral Allows",
       "sha256": "7c303ab9cf8d2eff46148cf7819d76e84a4cab7bd3fde1b1804e354e7b38988d"
-    },
-    "flashcard/ch65-study-recall-11@e1d7e02e32d28f8b82f4a6257baaab44caa2d58ec8c4d0e6389c3e08e58e309c": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1015",
-      "firstSix": "More likely the patient receives more",
-      "sha256": "5d74bf3dc68714f9fc1e25d8e11ce02e9b8a19b649d28155461e74926a6e440f"
     },
     "flashcard/ch68-study-recall-14@773897091a6f4463a563c28b462c1cbb6b773aac8ebf2b4c06a7e9715af6088c": {
       "source": "Hazzard 8e",
@@ -23911,12 +23893,6 @@
       "firstSix": "Among the findings to date are",
       "sha256": "44778f60df9659b551a3d65a7b72d6c18038f498350f471cf8f12fff7e2c8e0f"
     },
-    "flashcard/ch99-study-recall-9@746b5602bf0dfb1e9e56ce20cd59aa0ae06455ad3b0009b3b6e6f974655dbcb9": {
-      "firstSix": "While the time frame of trials",
-      "locator": "PDF p. 9",
-      "sha256": "b9a5cffeb52a83b0cc5dc8edd6a65e5a4dda0a5ee44ed5776d571c5feee12644",
-      "source": "guidelines/ADA-2026-S13-older-adults.pdf"
-    },
     "study/49s/row/765d6c77954481a1e758@765d6c77954481a1e7584a5b2f675a932ce026483f6024f8a851fdb458d52ecd": {
       "firstSix": "DIFFERENTIAL DIAGNOSIS WITH CACHEXIA MALNUTRITION AND",
       "locator": "p. 736",
@@ -24126,12 +24102,6 @@
       "locator": "p. 161",
       "firstSix": "For women who have a life",
       "sha256": "4cc4bccdb25c4d1698b68261c8573c55a37388ce5e2555114faea1093e720402"
-    },
-    "study/99s/sentence/3fa5f27d83dc9ddb9e83@3fa5f27d83dc9ddb9e83d6300a526724f876b2fe63b4a85af1a09ef2cd21c5e9": {
-      "firstSix": "Until more evidence is available intake",
-      "locator": "PDF p. 4",
-      "sha256": "c34cc2ced67b389d5b633c2893ec556909a5637bf3c75a374dc1c1bb05c033cc",
-      "source": "guidelines/ESPEN-2022-practical-guideline-clinical-nutrition-hydration-geriatrics-Volkert-ClinNutr.pdf"
     },
     "study/51s/row/4ad9e27e6bd1c46da146@34586d6bc694a1e7cfb610113e1643dd720fa6ef64637397a8dc0e10ac0d4f57": {
       "source": "hams/Hams8e-ch52-Osteoporosis.pdf",
