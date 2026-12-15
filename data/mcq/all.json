@@ -516980,7 +516980,7 @@
       1
     ],
     "t": "Hazzard",
-    "explanation": "**Bilateral reticulation that persists when prone qualifies once it occupies at least 5% of a lung zone. The threshold uses a zone rather than the whole lung.**\n\n**A. Bilateral reticulation at 4% plus 3% isolated cysts.** Isolated nonemphysematous cysts cannot be added to the qualifying extent, leaving reticulation below 5%.\n**B. Bilateral reticulation at 5% persisting prone.** Persistence excludes a purely dependent change and the extent reaches the inclusive zonal threshold.\n**C. Unilateral reticulation at 9% persisting prone.** Even at 9%, this lacks bilateral involvement in a person without a high-risk family history.\n**D. Bilateral dependent haze at 8% clearing prone.** Disappearance with repositioning favors dependent atelectasis despite the extent on the initial scan.\n\nTrap: Adding the isolated cysts to the reticulation gives an apparent 7%, but the cysts do not count toward the zonal threshold.\n\nReference · Hazzard 8e, Ch. 80, pp. 1231, 1232 and Podolanczuk et al., Am J Respir Crit Care Med 2025, PMC12264694, Tables 1 and 2.",
+    "explanation": "**Bilateral reticulation that persists when prone qualifies once it occupies at least 5% of a lung zone. The threshold uses a zone rather than the whole lung.**\n\n**A. Bilateral reticulation at 4% plus 3% isolated cysts.** Isolated nonemphysematous cysts cannot be added to the qualifying extent, leaving reticulation below 5%.\n**B. Bilateral reticulation at 5% persisting prone.** Persistence when prone excludes a purely dependent change, and exactly 5% meets the zonal threshold.\n**C. Unilateral reticulation at 9% persisting prone.** Even at 9%, this lacks bilateral involvement in a person without a high-risk family history.\n**D. Bilateral dependent haze at 8% clearing prone.** Disappearance with repositioning favors dependent atelectasis despite the extent on the initial scan.\n\nTrap: Adding the isolated cysts to the reticulation gives an apparent 7%, but the cysts do not count toward the zonal threshold.\n\nReference · Hazzard 8e, Ch. 80, pp. 1231, 1232 and Podolanczuk et al., Am J Respir Crit Care Med 2025, PMC12264694, Tables 1 and 2.",
     "ref": "Hazzard 8e, Ch. 80, pp. 1231, 1232 and Podolanczuk et al., Am J Respir Crit Care Med 2025, PMC12264694, Tables 1 and 2",
     "images": [],
     "topic": 86,
@@ -517005,7 +517005,7 @@
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Bilateral reticulation at 5% persisting prone.** Persistence excludes a purely dependent change and the extent reaches the inclusive zonal threshold."
+          "body": ". Bilateral reticulation at 5% persisting prone.** Persistence when prone excludes a purely dependent change, and exactly 5% meets the zonal threshold."
         }
       ],
       [
@@ -517056,10 +517056,10 @@
     "id": "mcq-ad93287bdcd32bf43b9ba230",
     "sourceIndex": 7366,
     "kind": "practice",
-    "q": "A 76-year-old man has bilateral subpleural reticulation with traction bronchiectasis occupying 9% of each lower zone but 4% of total lung volume. The distribution is nonspecific. Lung function is normal and he is asymptomatic. At follow-up, which additional finding independently justifies reclassification from an interstitial abnormality to established disease?",
+    "q": "A 76-year-old man has bilateral nondependent reticulation with focal traction bronchiectasis, occupying 9% of each middle zone but 4% of total lung volume. Expert review finds no recognized pattern of interstitial disease. Lung function is normal and he is asymptomatic. At follow-up, which additional finding independently justifies reclassification from an interstitial abnormality to established disease?",
     "o": [
       "A new cough attributed to reflux",
-      "A stable 9% burden in each lower zone",
+      "A stable 9% burden in each middle zone",
       "Extension of fibrotic airway distortion",
       "A stable diffusion value at the lower limit"
     ],
@@ -517068,7 +517068,7 @@
       2
     ],
     "t": "Hazzard",
-    "explanation": "**Progressive fibrosis on serial imaging establishes interstitial lung disease even if involvement remains below 5% of total lung volume.**\n\n**A. A new cough attributed to reflux.** Cough qualifies when attributed to the interstitial process, whereas the clinician has identified another cause.\n**B. A stable 9% burden in each lower zone.** The 5% threshold for established fibrotic disease by extent alone uses total lung volume, currently only 4%.\n**C. Extension of fibrotic airway distortion.** Extension of traction into previously unaffected areas documents fibrotic progression, a separate imaging criterion.\n**D. A stable diffusion value at the lower limit.** The physiological criterion requires a result below the lower limit that is attributable to the interstitial process.\n\nTrap: The 9% burden in each lower zone clears a zonal threshold for an abnormality but cannot substitute for whole-lung extent.\n\nReference · Hazzard 8e, Ch. 80, pp. 1231, 1232 and Podolanczuk et al., Am J Respir Crit Care Med 2025, PMC12264694, Table 3.",
+    "explanation": "**Progressive fibrosis on serial imaging establishes interstitial lung disease even if involvement remains below 5% of total lung volume.**\n\n**A. A new cough attributed to reflux.** Cough qualifies when attributed to the interstitial process, whereas the clinician has identified another cause.\n**B. A stable 9% burden in each middle zone.** The 5% threshold for established fibrotic disease by extent alone uses total lung volume, currently only 4%.\n**C. Extension of fibrotic airway distortion.** Extension of traction into previously unaffected areas documents fibrotic progression, a separate imaging criterion.\n**D. A stable diffusion value at the lower limit.** The physiological criterion requires a result below the lower limit that is attributable to the interstitial process.\n\nTrap: The 9% burden in each middle zone clears a zonal threshold for an abnormality but cannot substitute for whole-lung extent.\n\nReference · Hazzard 8e, Ch. 80, pp. 1231, 1232 and Podolanczuk et al., Am J Respir Crit Care Med 2025, PMC12264694, Table 3.",
     "ref": "Hazzard 8e, Ch. 80, pp. 1231, 1232 and Podolanczuk et al., Am J Respir Crit Care Med 2025, PMC12264694, Table 3",
     "images": [],
     "topic": 86,
@@ -517093,7 +517093,7 @@
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". A stable 9% burden in each lower zone.** The 5% threshold for established fibrotic disease by extent alone uses total lung volume, currently only 4%."
+          "body": ". A stable 9% burden in each middle zone.** The 5% threshold for established fibrotic disease by extent alone uses total lung volume, currently only 4%."
         }
       ],
       [
@@ -517136,7 +517136,7 @@
         ]
       },
       {
-        "text": "\nTrap: The 9% burden in each lower zone clears a zonal threshold for an abnormality but cannot substitute for whole-lung extent.\n\nReference · Hazzard 8e, Ch. 80, pp. 1231, 1232 and Podolanczuk et al., Am J Respir Crit Care Med 2025, PMC12264694, Table 3."
+        "text": "\nTrap: The 9% burden in each middle zone clears a zonal threshold for an abnormality but cannot substitute for whole-lung extent.\n\nReference · Hazzard 8e, Ch. 80, pp. 1231, 1232 and Podolanczuk et al., Am J Respir Crit Care Med 2025, PMC12264694, Table 3."
       }
     ]
   },
@@ -517144,7 +517144,7 @@
     "id": "mcq-e300f84ec2ceed6c747316c4",
     "sourceIndex": 7367,
     "kind": "practice",
-    "q": "A 79-year-old man and his sister both have fibrotic interstitial lung disease. His asymptomatic 53-year-old daughter has normal spirometry and has never smoked. She has read that screening decisions differ when there is just one affected relative in the family. Which initial assessment should she discuss with the pulmonary clinic?",
+    "q": "A 79-year-old man and his sister both have fibrotic interstitial lung disease. His asymptomatic 53-year-old daughter has normal spirometry and has never smoked. Which initial assessment should she discuss with the pulmonary clinic?",
     "o": [
       "Arrange computed tomography of the chest",
       "Check telomere length before deciding on imaging",
@@ -517156,7 +517156,7 @@
       0
     ],
     "t": "Hazzard",
-    "explanation": "**The affected siblings meet the definition of familial pulmonary fibrosis. At 53, the daughter is a first-degree relative above the suggested screening age of 50.**\n\n**A. Arrange computed tomography of the chest.** Two genetically related siblings have fibrotic lung disease and she is a first-degree relative of one of them.\n**B. Check telomere length before deciding on imaging.** Telomere length is not recommended as the initial gate to imaging in relatives aged 50 or older.\n**C. Test for a mucin gene risk variant before imaging.** A common mucin gene variant is not required to qualify for imaging when the pedigree meets familial criteria.\n**D. Defer until a second first-degree relative is affected.** The affected relatives can be first- or second-degree relatives of each other. Her father and aunt are siblings.\n\nTrap: Deferring until a second first-degree relative is affected applies the family relationship test to the daughter twice.\n\nReference · Hazzard 8e, Ch. 80, p. 1231 and Podolanczuk et al., Am J Respir Crit Care Med 2025, PMC12264694, recommendations 3a to 5.",
+    "explanation": "**The affected siblings meet the definition of familial pulmonary fibrosis. At 53, the daughter is a first-degree relative above the suggested screening age of 50.**\n\n**A. Arrange computed tomography of the chest.** Two affected siblings establish familial disease. The daughter has an affected parent and exceeds the screening threshold of 50 years.\n**B. Check telomere length before deciding on imaging.** For first-degree relatives aged 50 or older, telomere testing should not determine whether imaging goes ahead.\n**C. Test for a mucin gene risk variant before imaging.** A common mucin gene variant is not required to qualify for imaging when the pedigree meets familial criteria.\n**D. Defer until a second first-degree relative is affected.** The affected relatives can be first- or second-degree relatives of each other. Her father and aunt are siblings.\n\nTrap: Deferring until a second first-degree relative is affected applies the family relationship test to the daughter twice.\n\nReference · Hazzard 8e, Ch. 80, p. 1231 and Podolanczuk et al., Am J Respir Crit Care Med 2025, PMC12264694, recommendations 3a to 5.",
     "ref": "Hazzard 8e, Ch. 80, p. 1231 and Podolanczuk et al., Am J Respir Crit Care Med 2025, PMC12264694, recommendations 3a to 5",
     "images": [],
     "topic": 86,
@@ -517174,14 +517174,14 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Arrange computed tomography of the chest.** Two genetically related siblings have fibrotic lung disease and she is a first-degree relative of one of them."
+          "body": ". Arrange computed tomography of the chest.** Two affected siblings establish familial disease. The daughter has an affected parent and exceeds the screening threshold of 50 years."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Check telomere length before deciding on imaging.** Telomere length is not recommended as the initial gate to imaging in relatives aged 50 or older."
+          "body": ". Check telomere length before deciding on imaging.** For first-degree relatives aged 50 or older, telomere testing should not determine whether imaging goes ahead."
         }
       ],
       [
@@ -517244,7 +517244,7 @@
       3
     ],
     "t": "Hazzard",
-    "explanation": "**Mild traction changes in four lobes support the diagnosis in a woman over 60. The lingula counts as a separate lobe for this criterion.**\n\n**A. Extent of reticular abnormality.** At age 71 she meets the age component but 28% falls short of the requirement for more than 30% reticulation.\n**B. Differential cell count on lavage.** Increased neutrophils or absence of lymphocytosis would support the diagnosis, whereas the opposite pattern is present.\n**C. Outcome of the specialist discussion.** The group must reach a confident diagnosis for its conclusion to count as independent support.\n**D. Lobar distribution of airway changes.** The lingula brings the count to four lobes, enough for mild traction changes at her age.\n\nTrap: The extent of reticular abnormality is close to the cutoff, but age over 70 does not compensate for involvement below 30%.\n\nReference · Hazzard 8e, Ch. 80, pp. 1231, 1232 and Raghu et al., Am J Respir Crit Care Med 2022, PMC9851481, Table 3 and Figure 9.",
+    "explanation": "**Mild traction changes in four lobes support the diagnosis in a woman over 60. The lingula counts as a separate lobe for this criterion.**\n\n**A. Extent of reticular abnormality.** At age 71 she meets the age component but 28% falls short of the requirement for more than 30% reticulation.\n**B. Differential cell count on lavage.** Increased neutrophils or absence of lymphocytosis would support the diagnosis, whereas the opposite pattern is present.\n**C. Outcome of the specialist discussion.** The group must reach a confident diagnosis for its conclusion to count as independent support.\n**D. Lobar distribution of airway changes.** The lingula brings the count to four lobes, meeting the mild traction threshold for women over 60.\n\nTrap: The extent of reticular abnormality is close to the cutoff, but age over 70 does not compensate for involvement below 30%.\n\nReference · Hazzard 8e, Ch. 80, pp. 1231, 1232 and Raghu et al., Am J Respir Crit Care Med 2022, PMC9851481, Table 3 and Figure 9.",
     "ref": "Hazzard 8e, Ch. 80, pp. 1231, 1232 and Raghu et al., Am J Respir Crit Care Med 2022, PMC9851481, Table 3 and Figure 9",
     "images": [],
     "topic": 86,
@@ -517283,7 +517283,7 @@
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Lobar distribution of airway changes.** The lingula brings the count to four lobes, enough for mild traction changes at her age."
+          "body": ". Lobar distribution of airway changes.** The lingula brings the count to four lobes, meeting the mild traction threshold for women over 60."
         }
       ]
     ],
@@ -517496,7 +517496,7 @@
     "id": "mcq-817faa3df3ca5d866dddbcdb",
     "sourceIndex": 7371,
     "kind": "practice",
-    "q": "A 72-year-old man has progressive dry cough, restrictive lung physiology and extensive mosaic attenuation with centrilobular micronodules on chest tomography. An exposure search is inconclusive. Cryobiopsy shows patchy fibrosis and fibroblast foci without a competing histologic feature. The sample cannot establish peripheral predominance or architectural destruction. Which assessment of idiopathic pulmonary fibrosis best integrates the two investigations?",
+    "q": "A 72-year-old man has progressive dry cough, restrictive lung physiology and extensive mosaic attenuation with profuse centrilobular micronodules on chest tomography. An exposure search is inconclusive. Cryobiopsy shows patchy fibrosis and fibroblast foci without a competing histologic feature. The sample cannot establish peripheral predominance or architectural destruction. Which assessment of idiopathic pulmonary fibrosis best integrates the two investigations?",
     "o": [
       "Probable on both tissue and imaging",
       "Indeterminate from the discordant studies",
@@ -517584,7 +517584,7 @@
     "id": "mcq-5a40c67e5a832a8e31e326f5",
     "sourceIndex": 7372,
     "kind": "practice",
-    "q": "A 73-year-old woman with fibrotic hypersensitivity pneumonitis reports worsening breathlessness over 10 months without another explanation. Forced vital capacity falls from 74% to 70% of predicted and hemoglobin-adjusted diffusion capacity from 62% to 53%. A scan shows new fine reticulation. Which domains count toward progressive pulmonary fibrosis under the one-year framework?",
+    "q": "A 73-year-old woman with fibrotic hypersensitivity pneumonitis reports worsening breathlessness over 10 months without another explanation. Forced vital capacity falls from 74% to 70% of predicted and hemoglobin-adjusted diffusion capacity from 62% to 53%. A scan during the same 10 months shows new fine reticulation. Which domains count toward progressive pulmonary fibrosis under the one-year framework?",
     "o": [
       "Each of the three domains",
       "Symptoms plus imaging",
@@ -517596,7 +517596,7 @@
       1
     ],
     "t": "Hazzard",
-    "explanation": "**Symptoms and imaging meet the two-domain requirement. The absolute physiological declines are too small, despite larger proportional changes.**\n\n**A. Each of the three domains.** Both physiological losses fall below their thresholds, leaving two qualifying domains.\n**B. Symptoms plus imaging.** Unexplained worsening dyspnea counts independently of the new fine reticulation, which supplies the imaging criterion.\n**C. Symptoms plus physiology.** The 4-point vital capacity fall misses the 5-point absolute threshold, and the diffusion change also falls short.\n**D. Imaging plus physiology.** Diffusion fell by 9 percentage points, below the 10-point absolute threshold despite exceeding a tenth of baseline.\n\nTrap: Counting each of the three domains would substitute the proportional falls for the required absolute changes in percent predicted.\n\nReference · Hazzard 8e, Ch. 80, pp. 1231, 1232 and Raghu et al., Am J Respir Crit Care Med 2022, PMC9851481, Table 4 and Physiological Criteria for PPF.",
+    "explanation": "**Symptoms and imaging meet the two-domain requirement. The absolute declines of 4 and 9 percentage points fall short of the respective 5- and 10-point thresholds.**\n\n**A. Each of the three domains.** Vital capacity falls 4 points against a 5-point threshold. Diffusion falls 9 points against a 10-point threshold, so physiology fails to qualify.\n**B. Symptoms plus imaging.** Unexplained worsening dyspnea and new fine reticulation are independent criteria within 10 months. The respective 4- and 9-point declines fall short of the 5- and 10-point thresholds.\n**C. Symptoms plus physiology.** The vital capacity drop of 4 points misses the 5-point threshold. The diffusion drop of 9 points misses the 10-point threshold.\n**D. Imaging plus physiology.** Diffusion fell by 9 percentage points, below the 10-point threshold despite exceeding a tenth of baseline. Vital capacity also fell by just 4 points against a 5-point requirement.\n\nTrap: Counting each of the three domains would substitute the proportional falls for the required absolute changes in percent predicted.\n\nReference · Hazzard 8e, Ch. 80, pp. 1231, 1232 and Raghu et al., Am J Respir Crit Care Med 2022, PMC9851481, Table 4 and Physiological Criteria for PPF.",
     "ref": "Hazzard 8e, Ch. 80, pp. 1231, 1232 and Raghu et al., Am J Respir Crit Care Med 2022, PMC9851481, Table 4 and Physiological Criteria for PPF",
     "images": [],
     "topic": 86,
@@ -517614,34 +517614,34 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Each of the three domains.** Both physiological losses fall below their thresholds, leaving two qualifying domains."
+          "body": ". Each of the three domains.** Vital capacity falls 4 points against a 5-point threshold. Diffusion falls 9 points against a 10-point threshold, so physiology fails to qualify."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Symptoms plus imaging.** Unexplained worsening dyspnea counts independently of the new fine reticulation, which supplies the imaging criterion."
+          "body": ". Symptoms plus imaging.** Unexplained worsening dyspnea and new fine reticulation are independent criteria within 10 months. The respective 4- and 9-point declines fall short of the 5- and 10-point thresholds."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Symptoms plus physiology.** The 4-point vital capacity fall misses the 5-point absolute threshold, and the diffusion change also falls short."
+          "body": ". Symptoms plus physiology.** The vital capacity drop of 4 points misses the 5-point threshold. The diffusion drop of 9 points misses the 10-point threshold."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Imaging plus physiology.** Diffusion fell by 9 percentage points, below the 10-point absolute threshold despite exceeding a tenth of baseline."
+          "body": ". Imaging plus physiology.** Diffusion fell by 9 percentage points, below the 10-point threshold despite exceeding a tenth of baseline. Vital capacity also fell by just 4 points against a 5-point requirement."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Symptoms and imaging meet the two-domain requirement. The absolute physiological declines are too small, despite larger proportional changes.**\n"
+        "text": "**Symptoms and imaging meet the two-domain requirement. The absolute declines of 4 and 9 percentage points fall short of the respective 5- and 10-point thresholds.**\n"
       },
       {
         "options": [
@@ -517684,7 +517684,7 @@
       2
     ],
     "t": "Hazzard",
-    "explanation": "**Both physiological thresholds are reached but together they provide one domain. New ground-glass opacity accompanied by traction bronchiectasis adds an imaging domain.**\n\n**A. A further fall in corrected gas transfer.** Another qualifying diffusion decrement remains within physiology even when vital capacity has also declined.\n**B. Greater lobar shrinkage documented 16 months ago.** Increased lobar volume loss is eligible, but the change must occur within the past year.\n**C. New haze with traction airway dilation.** Ground-glass change accompanied by new traction bronchiectasis qualifies as radiographic worsening.\n**D. New isolated haze with preserved airways.** The ground-glass criterion requires accompanying traction bronchiectasis, absent from this description.\n\nTrap: A further fall in corrected gas transfer cannot establish a second domain because the lung function changes count together.\n\nReference · Hazzard 8e, Ch. 80, pp. 1231, 1232 and Raghu et al., Am J Respir Crit Care Med 2022, PMC9851481, Table 4 and Physiological Criteria for PPF.",
+    "explanation": "**Falls of 5 points in vital capacity and 10 in corrected diffusion meet both physiological thresholds but constitute one domain. New ground-glass opacity with traction bronchiectasis adds the second.**\n\n**A. A further fall in corrected gas transfer.** The existing falls of 10 points in diffusion and 5 in vital capacity both qualify. Even a larger drop still counts within the single physiological domain.\n**B. Greater lobar shrinkage documented 16 months ago.** Increased lobar volume loss is eligible, but the change must occur within the past year.\n**C. New haze with traction airway dilation.** The 5-point vital capacity and 10-point diffusion losses already meet the physiological thresholds. New ground-glass change with traction bronchiectasis supplies a separate radiographic criterion.\n**D. New isolated haze with preserved airways.** The ground-glass criterion requires accompanying traction bronchiectasis, absent from this description.\n\nTrap: A further fall in corrected gas transfer cannot establish a second domain because the lung function changes count together.\n\nReference · Hazzard 8e, Ch. 80, pp. 1231, 1232 and Raghu et al., Am J Respir Crit Care Med 2022, PMC9851481, Table 4 and Physiological Criteria for PPF.",
     "ref": "Hazzard 8e, Ch. 80, pp. 1231, 1232 and Raghu et al., Am J Respir Crit Care Med 2022, PMC9851481, Table 4 and Physiological Criteria for PPF",
     "images": [],
     "topic": 86,
@@ -517702,7 +517702,7 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". A further fall in corrected gas transfer.** Another qualifying diffusion decrement remains within physiology even when vital capacity has also declined."
+          "body": ". A further fall in corrected gas transfer.** The existing falls of 10 points in diffusion and 5 in vital capacity both qualify. Even a larger drop still counts within the single physiological domain."
         }
       ],
       [
@@ -517716,7 +517716,7 @@
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". New haze with traction airway dilation.** Ground-glass change accompanied by new traction bronchiectasis qualifies as radiographic worsening."
+          "body": ". New haze with traction airway dilation.** The 5-point vital capacity and 10-point diffusion losses already meet the physiological thresholds. New ground-glass change with traction bronchiectasis supplies a separate radiographic criterion."
         }
       ],
       [
@@ -517729,7 +517729,7 @@
     ],
     "explanationParts": [
       {
-        "text": "**Both physiological thresholds are reached but together they provide one domain. New ground-glass opacity accompanied by traction bronchiectasis adds an imaging domain.**\n"
+        "text": "**Falls of 5 points in vital capacity and 10 in corrected diffusion meet both physiological thresholds but constitute one domain. New ground-glass opacity with traction bronchiectasis adds the second.**\n"
       },
       {
         "options": [
@@ -517860,7 +517860,7 @@
       3
     ],
     "t": "Hazzard",
-    "explanation": "**Worsening symptoms warrant high-resolution imaging to assess progression and competing causes. Defer repeat lung function testing until the infection resolves.**\n\n**A. Test lung function now and image if it has declined.** Suspected infection favors delaying function tests, and new dyspnea independently warrants imaging.\n**B. Repeat both at the first anniversary of the scan.** The 1 to 3 year imaging interval is for comparison with baseline and should not delay investigating new symptoms.\n**C. Arrange both tests at the next annual function review.** Monitoring every 6 to 12 months is for later stable disease. In the first 3 to 5 years the usual interval is 3 to 6 months.\n**D. Obtain imaging now and test function after recovery.** Worsening dyspnea merits repeat imaging even before the routine comparison interval. Infection can confound physiological assessment.\n\nTrap: Testing lung function now to decide whether to image would make the scan depend on a potentially misleading result during infection.\n\nReference · Hazzard 8e, Ch. 80, p. 1231 and Rodziewicz et al., Rheumatology 2026, PMC13773556, Monitoring of SARD-ILD.",
+    "explanation": "**Worsening symptoms warrant high-resolution imaging to assess progression and competing causes. Defer repeat lung function testing until the infection resolves.**\n\n**A. Test lung function now and image if it has declined.** Suspected infection favors delaying function tests, and new dyspnea independently warrants imaging.\n**B. Repeat both at the first anniversary of the scan.** The usual comparison scan at 1 to 3 years should not delay investigating new symptoms.\n**C. Arrange both tests at the next annual function review.** Monitoring every 6 to 12 months is for later stable disease. In the first 3 to 5 years the usual interval is 3 to 6 months.\n**D. Obtain imaging now and test function after recovery.** Worsening dyspnea merits repeat imaging even before the routine comparison interval. Infection can confound physiological assessment.\n\nTrap: Testing lung function now to decide whether to image would make the scan depend on a potentially misleading result during infection.\n\nReference · Hazzard 8e, Ch. 80, p. 1231 and Rodziewicz et al., Rheumatology 2026, PMC13773556, Monitoring of SARD-ILD.",
     "ref": "Hazzard 8e, Ch. 80, p. 1231 and Rodziewicz et al., Rheumatology 2026, PMC13773556, Monitoring of SARD-ILD",
     "images": [],
     "topic": 86,
@@ -517885,7 +517885,7 @@
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Repeat both at the first anniversary of the scan.** The 1 to 3 year imaging interval is for comparison with baseline and should not delay investigating new symptoms."
+          "body": ". Repeat both at the first anniversary of the scan.** The usual comparison scan at 1 to 3 years should not delay investigating new symptoms."
         }
       ],
       [
@@ -517948,7 +517948,7 @@
       3
     ],
     "t": "Hazzard",
-    "explanation": "**Early diffuse skin disease, raised inflammatory markers and topoisomerase antibodies support consideration of tocilizumab. This option remains relevant even with limited fibrosis.**\n\n**A. Start therapy with azathioprine.** This alternative is reserved for intolerance or contraindication to mycophenolate, neither established by a preference.\n**B. Start oral prednisolone at 15 mg daily.** Hypertension and proteinuria increase renal crisis risk. Doses above 10 mg daily are discouraged in this setting without rapid progression.\n**C. Arrange autologous stem cell treatment.** Even in selected early diffuse disease, diffusion below 40% of predicted rules out this approach.\n**D. Begin treatment with tocilizumab.** This combination identifies a group in which tocilizumab is a first-line alternative irrespective of disease extent.\n\nTrap: Oral prednisolone at 15 mg daily may seem modest, but it exceeds the advised ceiling for a patient at high risk of renal crisis.\n\nReference · Hazzard 8e, Ch. 80, p. 1231 and Rodziewicz et al., Rheumatology 2026, PMC13773556, Table 1 and Recommendations for immunosuppressive treatment in SSc-ILD.",
+    "explanation": "**Early diffuse skin disease, raised inflammatory markers and topoisomerase antibodies support consideration of tocilizumab. This option remains relevant even with limited fibrosis.**\n\n**A. Start therapy with azathioprine.** This alternative is reserved for intolerance or contraindication to mycophenolate, neither established by a preference.\n**B. Start oral prednisolone at 15 mg daily.** Hypertension and proteinuria increase renal crisis risk. Doses above 10 mg daily are discouraged in this setting without rapid progression.\n**C. Arrange autologous stem cell treatment.** Even in selected early diffuse disease, diffusion below 40% of predicted rules out this approach.\n**D. Begin treatment with tocilizumab.** Her early diffuse skin involvement, inflammation and topoisomerase antibodies favor this first-line alternative irrespective of lung disease extent.\n\nTrap: Oral prednisolone at 15 mg daily may seem modest, but it exceeds the advised ceiling for a patient at high risk of renal crisis.\n\nReference · Hazzard 8e, Ch. 80, p. 1231 and Rodziewicz et al., Rheumatology 2026, PMC13773556, Table 1 and Recommendations for immunosuppressive treatment in SSc-ILD.",
     "ref": "Hazzard 8e, Ch. 80, p. 1231 and Rodziewicz et al., Rheumatology 2026, PMC13773556, Table 1 and Recommendations for immunosuppressive treatment in SSc-ILD",
     "images": [],
     "topic": 86,
@@ -517987,7 +517987,7 @@
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Begin treatment with tocilizumab.** This combination identifies a group in which tocilizumab is a first-line alternative irrespective of disease extent."
+          "body": ". Begin treatment with tocilizumab.** Her early diffuse skin involvement, inflammation and topoisomerase antibodies favor this first-line alternative irrespective of lung disease extent."
         }
       ]
     ],
@@ -518036,7 +518036,7 @@
       2
     ],
     "t": "Hazzard",
-    "explanation": "**The diffusion threshold was 30% of predicted. The disease clock starts with the first manifestation other than Raynaud symptoms, so he remains within the duration limit.**\n\n**A. Spirometric volume result.** The forced vital capacity floor was 40% of predicted and his measurement is 41%.\n**B. Visible parenchymal burden.** A scan within 12 months showing at least 10% fibrosis qualified, including a value exactly at 10%.\n**C. Gas transfer measurement.** His value of 29% falls below the lower boundary of the 30% to 89% diffusion range.\n**D. Duration of systemic illness.** The interval since his first non-Raynaud manifestation is 6 years, within the requirement of less than 7 years.\n\nTrap: Duration of systemic illness appears excessive if counted from the onset of Raynaud symptoms instead of the first other manifestation.\n\nReference · Hazzard 8e, Ch. 80, p. 1231 and Ofev prescribing information, November 2025, section 14.3, systemic sclerosis-associated interstitial lung disease.",
+    "explanation": "**The diffusion threshold was 30% of predicted. The disease clock starts with the first manifestation other than Raynaud symptoms, so he remains within the duration limit.**\n\n**A. Spirometric volume result.** The forced vital capacity floor was 40% of predicted and his measurement is 41%.\n**B. Visible parenchymal burden.** A scan within 12 months showing at least 10% fibrosis qualified, including a value exactly at 10%.\n**C. Gas transfer measurement.** His value of 29% falls below the lower boundary of the 30% to 89% diffusion range.\n**D. Duration of systemic illness.** The interval since his first non-Raynaud manifestation is 6 years, within the requirement of less than 7 years.\n\nTrap: The apparent duration of systemic illness is 11 years, but the relevant interval of 6 years still falls below 7.\n\nReference · Hazzard 8e, Ch. 80, p. 1231 and Ofev prescribing information, November 2025, section 14.3, systemic sclerosis-associated interstitial lung disease.",
     "ref": "Hazzard 8e, Ch. 80, p. 1231 and Ofev prescribing information, November 2025, section 14.3, systemic sclerosis-associated interstitial lung disease",
     "images": [],
     "topic": 86,
@@ -518104,7 +518104,7 @@
         ]
       },
       {
-        "text": "\nTrap: Duration of systemic illness appears excessive if counted from the onset of Raynaud symptoms instead of the first other manifestation.\n\nReference · Hazzard 8e, Ch. 80, p. 1231 and Ofev prescribing information, November 2025, section 14.3, systemic sclerosis-associated interstitial lung disease."
+        "text": "\nTrap: The apparent duration of systemic illness is 11 years, but the relevant interval of 6 years still falls below 7.\n\nReference · Hazzard 8e, Ch. 80, p. 1231 and Ofev prescribing information, November 2025, section 14.3, systemic sclerosis-associated interstitial lung disease."
       }
     ]
   },
@@ -518124,7 +518124,7 @@
       2
     ],
     "t": "Hazzard",
-    "explanation": "**At a resting oxygen pressure of 56 to 59 mm Hg, hematocrit of at least 55% qualifies. The long-term prescription should cover at least 15 hours daily.**\n\n**A. 60 mm Hg and 57%.** Even a hematocrit of 57% cannot extend the pressure range beyond 59 mm Hg.\n**B. 58 mm Hg and 53%.** The pressure lies in the conditional band, but hematocrit of 53% fails the accompanying threshold.\n**C. 59 mm Hg and 55%.** At the top of the borderline pressure range, the hematocrit reaches the required 55%.\n**D. 56 mm Hg and 54%.** Without another qualifying feature, pressure must be 55 mm Hg or lower if hematocrit is below 55%.\n\nTrap: The pressure of 56 mm Hg is closest to the unconditional cutoff, but hematocrit of 54% still leaves that patient short.\n\nReference · Hazzard 8e, Ch. 80, p. 1231 and Jacobs et al., Am J Respir Crit Care Med 2020, PMC7667898, Summary of Recommendations and Question 4, Implementation considerations.",
+    "explanation": "**At a resting oxygen pressure of 56 to 59 mm Hg, hematocrit of at least 55% qualifies. The long-term prescription should cover at least 15 hours daily.**\n\n**A. 60 mm Hg and 57%.** Even a hematocrit of 57% cannot extend the pressure range beyond 59 mm Hg.\n**B. 58 mm Hg and 53%.** The pressure falls within 56 to 59 mm Hg, but hematocrit of 53% misses the 55% threshold.\n**C. 59 mm Hg and 55%.** At the top of the borderline pressure range, the hematocrit reaches the required 55%.\n**D. 56 mm Hg and 54%.** Without another qualifying feature, pressure must be 55 mm Hg or lower if hematocrit is below 55%.\n\nTrap: The pressure of 56 mm Hg is closest to the unconditional cutoff, but hematocrit of 54% still leaves that patient short.\n\nReference · Hazzard 8e, Ch. 80, p. 1231 and Jacobs et al., Am J Respir Crit Care Med 2020, PMC7667898, Summary of Recommendations and Question 4, Implementation considerations.",
     "ref": "Hazzard 8e, Ch. 80, p. 1231 and Jacobs et al., Am J Respir Crit Care Med 2020, PMC7667898, Summary of Recommendations and Question 4, Implementation considerations",
     "images": [],
     "topic": 86,
@@ -518149,7 +518149,7 @@
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". 58 mm Hg and 53%.** The pressure lies in the conditional band, but hematocrit of 53% fails the accompanying threshold."
+          "body": ". 58 mm Hg and 53%.** The pressure falls within 56 to 59 mm Hg, but hematocrit of 53% misses the 55% threshold."
         }
       ],
       [
@@ -518212,7 +518212,7 @@
       0
     ],
     "t": "Hazzard",
-    "explanation": "**The exertional saturation threshold includes 88%. Continuous flow must exceed 3 L/min during activity for the portable liquid oxygen recommendation.**\n\n**A. 88% and 4 L/min.** The nadir qualifies at 88% and the 4 L/min continuous requirement exceeds the equipment threshold.\n**B. 86% and 2 L/min.** The deepest desaturation still requires only 2 L/min for correction, below the high-flow criterion.\n**C. 89% and 5 L/min.** The high flow would qualify, but the nadir remains above the severe exertional threshold of 88%.\n**D. 87% and 3 L/min.** Severe desaturation is present, but exactly 3 L/min falls short of a requirement above 3 L/min.\n\nTrap: The 87% nadir supports ambulatory oxygen, but 3 L/min exactly does not meet the separate liquid oxygen criterion.\n\nReference · Hazzard 8e, Ch. 80, p. 1231 and Jacobs et al., Am J Respir Crit Care Med 2020, PMC7667898, Questions 5 and 6 and Summary of Recommendations.",
+    "explanation": "**The exertional saturation threshold includes 88%. Continuous flow must exceed 3 L/min during activity for the portable liquid oxygen recommendation.**\n\n**A. 88% and 4 L/min.** A nadir of 88% meets the severe exertional threshold. Continuous flow of 4 L/min exceeds the 3 L/min equipment threshold.\n**B. 86% and 2 L/min.** The deepest desaturation requires only 2 L/min, short of the requirement for more than 3 L/min.\n**C. 89% and 5 L/min.** The high flow would qualify, but the nadir remains above the severe exertional threshold of 88%.\n**D. 87% and 3 L/min.** Severe desaturation is present, but exactly 3 L/min falls short of a requirement above 3 L/min.\n\nTrap: The 87% nadir supports ambulatory oxygen, but 3 L/min exactly does not meet the separate liquid oxygen criterion.\n\nReference · Hazzard 8e, Ch. 80, p. 1231 and Jacobs et al., Am J Respir Crit Care Med 2020, PMC7667898, Questions 5 and 6 and Summary of Recommendations.",
     "ref": "Hazzard 8e, Ch. 80, p. 1231 and Jacobs et al., Am J Respir Crit Care Med 2020, PMC7667898, Questions 5 and 6 and Summary of Recommendations",
     "images": [],
     "topic": 86,
@@ -518230,14 +518230,14 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". 88% and 4 L/min.** The nadir qualifies at 88% and the 4 L/min continuous requirement exceeds the equipment threshold."
+          "body": ". 88% and 4 L/min.** A nadir of 88% meets the severe exertional threshold. Continuous flow of 4 L/min exceeds the 3 L/min equipment threshold."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". 86% and 2 L/min.** The deepest desaturation still requires only 2 L/min for correction, below the high-flow criterion."
+          "body": ". 86% and 2 L/min.** The deepest desaturation requires only 2 L/min, short of the requirement for more than 3 L/min."
         }
       ],
       [
@@ -518300,7 +518300,7 @@
       1
     ],
     "t": "Hazzard",
-    "explanation": "**A break of 14 days requires repeating the initial titration. Start with 267 mg per dose and increase to 534 mg per dose in the second week.**\n\n**A. 534 mg then 801 mg.** This skips the first titration week and brings the maintenance dose forward from day 15.\n**B. 267 mg then 534 mg.** The restart threshold includes 14 days. Days 1 through 7 use 267 mg and days 8 through 14 use 534 mg.\n**C. 801 mg then 801 mg.** Immediate resumption of the tolerated dose applies to interruptions shorter than 14 days.\n**D. 267 mg then 801 mg.** The first week is appropriate, but the second week requires the intermediate 534 mg dose.\n\nTrap: Restarting at 801 mg in both weeks overlooks that the shorter-interruption exception ends just before day 14.\n\nReference · Hazzard 8e, Ch. 80, p. 1231 and Pirfenidone capsules prescribing information, January 2026, sections 2.2 and 2.3, Table 1.",
+    "explanation": "**A break of 14 days requires repeating the initial titration. Start with 267 mg per dose and increase to 534 mg per dose in the second week.**\n\n**A. 534 mg then 801 mg.** Starting at 534 mg skips the first week of 267 mg doses and brings maintenance forward from day 15.\n**B. 267 mg then 534 mg.** The restart threshold includes 14 days. Days 1 through 7 use 267 mg and days 8 through 14 use 534 mg.\n**C. 801 mg then 801 mg.** Immediate resumption of the tolerated dose applies to interruptions shorter than 14 days.\n**D. 267 mg then 801 mg.** The first week is appropriate, but the second week requires the intermediate 534 mg dose.\n\nTrap: Restarting at 801 mg in both weeks overlooks that the shorter-interruption exception ends just before day 14.\n\nReference · Hazzard 8e, Ch. 80, p. 1231 and Pirfenidone capsules prescribing information, January 2026, sections 2.2 and 2.3, Table 1.",
     "ref": "Hazzard 8e, Ch. 80, p. 1231 and Pirfenidone capsules prescribing information, January 2026, sections 2.2 and 2.3, Table 1",
     "images": [],
     "topic": 86,
@@ -518318,7 +518318,7 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". 534 mg then 801 mg.** This skips the first titration week and brings the maintenance dose forward from day 15."
+          "body": ". 534 mg then 801 mg.** Starting at 534 mg skips the first week of 267 mg doses and brings maintenance forward from day 15."
         }
       ],
       [
@@ -518388,7 +518388,7 @@
       3
     ],
     "t": "Hazzard",
-    "explanation": "**High-dose ciprofloxacin increases pirfenidone exposure. Reduce each dose to 534 mg, equivalent to two capsules three times daily.**\n\n**A. Three capsules twice daily.** The daily total reaches 1,602 mg but the interaction regimen divides it into three doses of 534 mg.\n**B. Three capsules at each meal.** The usual 801 mg dose three times daily requires reduction with this antibiotic dose.\n**C. One capsule at each meal.** The lower 267 mg dose three times daily applies to stronger inhibitors such as fluvoxamine.\n**D. Two capsules at each meal.** Ciprofloxacin at 750 mg twice daily calls for 534 mg three times daily, totaling 1,602 mg per day.\n\nTrap: Three capsules twice daily gives the intended number of capsules per day but delivers them in two larger doses.\n\nReference · Hazzard 8e, Ch. 80, p. 1231 and Pirfenidone capsules prescribing information, January 2026, sections 2.2, 2.4 and 7.1.",
+    "explanation": "**High-dose ciprofloxacin increases pirfenidone exposure. Reduce each dose to 534 mg, equivalent to two capsules three times daily.**\n\n**A. Three capsules twice daily.** The daily total reaches 1,602 mg but the interaction regimen divides it into three doses of 534 mg.\n**B. Three capsules at each meal.** At 750 mg of ciprofloxacin twice daily, the usual 801 mg pirfenidone dose must fall to 534 mg.\n**C. One capsule at each meal.** The lower 267 mg dose three times daily applies to stronger inhibitors such as fluvoxamine.\n**D. Two capsules at each meal.** Ciprofloxacin at 750 mg twice daily calls for 534 mg three times daily, totaling 1,602 mg per day.\n\nTrap: Three capsules twice daily gives the intended number of capsules per day but delivers them in two larger doses.\n\nReference · Hazzard 8e, Ch. 80, p. 1231 and Pirfenidone capsules prescribing information, January 2026, sections 2.2, 2.4 and 7.1.",
     "ref": "Hazzard 8e, Ch. 80, p. 1231 and Pirfenidone capsules prescribing information, January 2026, sections 2.2, 2.4 and 7.1",
     "images": [],
     "topic": 86,
@@ -518413,7 +518413,7 @@
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Three capsules at each meal.** The usual 801 mg dose three times daily requires reduction with this antibiotic dose."
+          "body": ". Three capsules at each meal.** At 750 mg of ciprofloxacin twice daily, the usual 801 mg pirfenidone dose must fall to 534 mg."
         }
       ],
       [
@@ -518476,7 +518476,7 @@
       3
     ],
     "t": "Hazzard",
-    "explanation": "**An asymptomatic elevation above 3 but below 5 times the upper limit permits reintroduction at 100 mg twice daily after recovery. Later escalation depends on tolerance.**\n\n**A. Resume at 150 mg twice daily.** The full dose can be reconsidered after tolerating the reduced regimen, rather than on initial reintroduction.\n**B. Stop further treatment permanently.** Discontinuation is indicated above 5 times the upper limit or above 3 times with evidence of liver injury.\n**C. Resume at 150 mg once daily.** Dose reduction for this enzyme rise retains twice-daily administration at 100 mg each time.\n**D. Resume at 100 mg twice daily.** The 4.4-fold rise falls in the range allowing a lower restart dose once the enzyme reaches baseline.\n\nTrap: Resuming at 150 mg twice daily would skip the reduced-dose step despite complete biochemical recovery.\n\nReference · Hazzard 8e, Ch. 80, p. 1231 and Ofev prescribing information, November 2025, sections 2.2 to 2.4.",
+    "explanation": "**An asymptomatic elevation above 3 but below 5 times the upper limit permits reintroduction at 100 mg twice daily after recovery. Later escalation depends on tolerance.**\n\n**A. Resume at 150 mg twice daily.** Escalation to 150 mg twice daily can follow tolerance of 100 mg twice daily after reintroduction.\n**B. Stop further treatment permanently.** Discontinuation is indicated above 5 times the upper limit or above 3 times with evidence of liver injury.\n**C. Resume at 150 mg once daily.** Dose reduction for this enzyme rise retains twice-daily administration at 100 mg each time.\n**D. Resume at 100 mg twice daily.** Her peak was 4.4 times the upper limit, between 3 and 5 without symptoms. After normalization, restart at 100 mg twice daily.\n\nTrap: Resuming at 150 mg twice daily would skip the reduced-dose step despite complete biochemical recovery.\n\nReference · Hazzard 8e, Ch. 80, p. 1231 and Ofev prescribing information, November 2025, sections 2.2 to 2.4.",
     "ref": "Hazzard 8e, Ch. 80, p. 1231 and Ofev prescribing information, November 2025, sections 2.2 to 2.4",
     "images": [],
     "topic": 86,
@@ -518494,7 +518494,7 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Resume at 150 mg twice daily.** The full dose can be reconsidered after tolerating the reduced regimen, rather than on initial reintroduction."
+          "body": ". Resume at 150 mg twice daily.** Escalation to 150 mg twice daily can follow tolerance of 100 mg twice daily after reintroduction."
         }
       ],
       [
@@ -518515,7 +518515,7 @@
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Resume at 100 mg twice daily.** The 4.4-fold rise falls in the range allowing a lower restart dose once the enzyme reaches baseline."
+          "body": ". Resume at 100 mg twice daily.** Her peak was 4.4 times the upper limit, between 3 and 5 without symptoms. After normalization, restart at 100 mg twice daily."
         }
       ]
     ],
@@ -518564,7 +518564,7 @@
       1
     ],
     "t": "Hazzard",
-    "explanation": "**A filtration rate of 16 permits treatment without renal adjustment. With nintedanib in the background, intolerance allows reduction to 9 mg twice daily.**\n\n**A. Pirfenidone and filtration of 29.** The renal value itself permits treatment but concomitant pirfenidone requires retaining 18 mg twice daily.\n**B. Nintedanib and filtration of 16.** The renal recommendation includes rates down to 15. Nintedanib is outside the exceptions to reduction for intolerance.\n**C. Nintedanib and filtration of 14.** The rate is below 15, where nerandomilast use is discouraged even at a lower dose.\n**D. Pirfenidone and filtration of 61.** Pirfenidone lowers nerandomilast exposure and efficacy was not observed with 9 mg twice daily in this combination.\n\nTrap: Pirfenidone with filtration of 61 appears reassuring on renal grounds, but the drug combination precludes the proposed reduction.\n\nKey note: Hazzard lists nintedanib and pirfenidone as the principal antifibrotics. The newer prescribing information also describes nerandomilast for idiopathic pulmonary fibrosis.\n\nReference · Hazzard 8e, Ch. 80, p. 1231 and Jascayd prescribing information, August 2026, sections 2.1, 7.1, 8.6 and 14.1.",
+    "explanation": "**A filtration rate of 16 permits treatment without renal adjustment. With nintedanib in the background, intolerance allows reduction to 9 mg twice daily.**\n\n**A. Pirfenidone and filtration of 29.** The filtration rate of 29 exceeds the lower boundary of 15. With pirfenidone, the recommended dose remains 18 mg twice daily.\n**B. Nintedanib and filtration of 16.** A rate of 16 remains above the lower boundary of 15. With nintedanib, intolerance permits reduction to 9 mg twice daily.\n**C. Nintedanib and filtration of 14.** The rate of 14 is below 15, where nerandomilast use is discouraged even at a lower dose.\n**D. Pirfenidone and filtration of 61.** Pirfenidone lowers nerandomilast exposure and efficacy was not observed with 9 mg twice daily in this combination.\n\nTrap: Pirfenidone with filtration of 61 appears reassuring on renal grounds, but the drug combination precludes the proposed reduction.\n\nKey note: Hazzard lists nintedanib and pirfenidone as the principal antifibrotics. The newer prescribing information also describes nerandomilast for idiopathic pulmonary fibrosis.\n\nReference · Hazzard 8e, Ch. 80, p. 1231 and Jascayd prescribing information, August 2026, sections 2.1, 7.1, 8.6 and 14.1.",
     "ref": "Hazzard 8e, Ch. 80, p. 1231 and Jascayd prescribing information, August 2026, sections 2.1, 7.1, 8.6 and 14.1",
     "images": [],
     "topic": 86,
@@ -518582,21 +518582,21 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Pirfenidone and filtration of 29.** The renal value itself permits treatment but concomitant pirfenidone requires retaining 18 mg twice daily."
+          "body": ". Pirfenidone and filtration of 29.** The filtration rate of 29 exceeds the lower boundary of 15. With pirfenidone, the recommended dose remains 18 mg twice daily."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Nintedanib and filtration of 16.** The renal recommendation includes rates down to 15. Nintedanib is outside the exceptions to reduction for intolerance."
+          "body": ". Nintedanib and filtration of 16.** A rate of 16 remains above the lower boundary of 15. With nintedanib, intolerance permits reduction to 9 mg twice daily."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Nintedanib and filtration of 14.** The rate is below 15, where nerandomilast use is discouraged even at a lower dose."
+          "body": ". Nintedanib and filtration of 14.** The rate of 14 is below 15, where nerandomilast use is discouraged even at a lower dose."
         }
       ],
       [
@@ -518640,7 +518640,7 @@
     "id": "mcq-1668e79b464e07969a73ba7b",
     "sourceIndex": 7384,
     "kind": "practice",
-    "q": "A 75-year-old man with idiopathic pulmonary fibrosis has taken an unchanged nintedanib dose for 16 weeks. His forced vital capacity is 49% of predicted and hemoglobin-corrected diffusion capacity is 28%. He asks about adding nerandomilast 18 mg twice daily. He considers an average preservation of at least 60 mL of forced vital capacity at 52 weeks worthwhile even without fewer acute respiratory events. Which conclusion best fits the enrollment criteria and the adjusted point estimates from both analyses of the phase 3 comparison?",
+    "q": "A 75-year-old man with idiopathic pulmonary fibrosis has taken an unchanged nintedanib dose for 16 weeks. His forced vital capacity is 49% of predicted and hemoglobin-corrected diffusion capacity is 28%. He meets the other eligibility criteria and asks about adding nerandomilast 18 mg twice daily. He considers an average preservation of at least 60 mL of forced vital capacity at 52 weeks worthwhile even without fewer acute respiratory events. Which conclusion best fits the enrollment criteria and the adjusted point estimates from both analyses of the phase 3 comparison?",
     "o": [
       "Eligible profile with benefit above his target",
       "Eligible profile with benefit below his target",
@@ -518652,7 +518652,7 @@
       0
     ],
     "t": "Hazzard",
-    "explanation": "**Both lung measurements and the duration of background therapy meet entry criteria. At 18 mg, both estimates of preserved volume exceed his 60 mL target.**\n\n**A. Eligible profile with benefit above his target.** One analysis estimated 68.8 mL of benefit, with a 95% confidence interval of 30.3 to 107.4 mL. The mortality-adjusted comparison estimated 64 mL, with a 95% interval of 25 to 102 mL.\n**B. Eligible profile with benefit below his target.** The 9 mg dose gave a difference of 44.9 mL in one analysis. The parallel estimate of 48 mL also concerns the lower dose.\n**C. Too little time at a stable background dose.** Unchanged treatment for at least 12 weeks was required and his dose has been stable for 16 weeks.\n**D. Outside the range for baseline gas transfer.** The corrected diffusion floor was 25% and forced vital capacity had to reach 45%, both below his measurements.\n\nTrap: The estimates below his target come from the lower dose. The 18 mg estimate can exceed 60 mL without establishing a significant reduction in exacerbation, respiratory admission or death combined.\n\nKey note: Hazzard describes nintedanib and pirfenidone. More recent trial evidence supports an additional option for slowing loss of lung volume.\n\nReference · Hazzard 8e, Ch. 80, p. 1231 and Jascayd prescribing information, August 2026, section 14.1, FIBRONEER-IPF and Richeldi et al., N Engl J Med 2025, PMID 40387033, Results.",
+    "explanation": "**Both lung measurements and the duration of background therapy meet entry criteria. At 18 mg, both estimates of preserved volume exceed his 60 mL target.**\n\n**A. Eligible profile with benefit above his target.** One analysis estimated 68.8 mL of benefit, with a 95% confidence interval of 30.3 to 107.4 mL. The mortality-adjusted comparison estimated 64 mL, with a 95% interval of 25 to 102 mL.\n**B. Eligible profile with benefit below his target.** The 9 mg dose gave a difference of 44.9 mL in one analysis. The parallel estimate of 48 mL also concerns the lower dose.\n**C. Too little time at a stable background dose.** Unchanged treatment for at least 12 weeks was required and his dose has been stable for 16 weeks.\n**D. Outside the range for baseline gas transfer.** The corrected diffusion floor was 25% and forced vital capacity had to reach 45%, both below his measurements.\n\nTrap: The estimates below his target come from the lower dose. At 18 mg the composite of exacerbation, respiratory admission or death showed no significant benefit, with a hazard ratio of 1.17.\n\nKey note: Hazzard describes nintedanib and pirfenidone. More recent trial evidence supports an additional option for slowing loss of lung volume.\n\nReference · Hazzard 8e, Ch. 80, p. 1231 and Jascayd prescribing information, August 2026, section 14.1, FIBRONEER-IPF and Richeldi et al., N Engl J Med 2025, PMID 40387033, Results.",
     "ref": "Hazzard 8e, Ch. 80, p. 1231 and Jascayd prescribing information, August 2026, section 14.1, FIBRONEER-IPF and Richeldi et al., N Engl J Med 2025, PMID 40387033, Results",
     "images": [],
     "topic": 86,
@@ -518720,7 +518720,7 @@
         ]
       },
       {
-        "text": "\nTrap: The estimates below his target come from the lower dose. The 18 mg estimate can exceed 60 mL without establishing a significant reduction in exacerbation, respiratory admission or death combined.\n\nKey note: Hazzard describes nintedanib and pirfenidone. More recent trial evidence supports an additional option for slowing loss of lung volume.\n\nReference · Hazzard 8e, Ch. 80, p. 1231 and Jascayd prescribing information, August 2026, section 14.1, FIBRONEER-IPF and Richeldi et al., N Engl J Med 2025, PMID 40387033, Results."
+        "text": "\nTrap: The estimates below his target come from the lower dose. At 18 mg the composite of exacerbation, respiratory admission or death showed no significant benefit, with a hazard ratio of 1.17.\n\nKey note: Hazzard describes nintedanib and pirfenidone. More recent trial evidence supports an additional option for slowing loss of lung volume.\n\nReference · Hazzard 8e, Ch. 80, p. 1231 and Jascayd prescribing information, August 2026, section 14.1, FIBRONEER-IPF and Richeldi et al., N Engl J Med 2025, PMID 40387033, Results."
       }
     ]
   },
@@ -518740,7 +518740,7 @@
       3
     ],
     "t": "Hazzard",
-    "explanation": "**The female multiplier of 0.85 lowers her weight-based creatinine clearance from 40 to 34 mL/min. The infusion is contraindicated below 35 mL/min.**\n\n**A. 40 mL/min, give the dose.** The result of 40 mL/min omits the multiplier of 0.85 required for women.\n**B. 42.5 mL/min, give the dose.** Using her former weight of 60 kg overestimates clearance because the calculation requires actual body weight before each dose.\n**C. 29 mL/min, defer the dose.** Multiplying the corrected value of 34 by 0.85 again applies the sex adjustment twice.\n**D. 34 mL/min, defer the dose.** Her adjusted clearance is below 35 mL/min, which precludes this infusion despite the reassuring laboratory estimate.\n\nTrap: The estimate of 40 mL/min would permit treatment, but it stops before the adjustment that moves her below the safety threshold.\n\nReference · Hazzard 8e, Ch. 82, p. 1268 and Aclasta product information, European Medicines Agency, sections 4.2 and 4.4.",
+    "explanation": "**The female multiplier of 0.85 lowers her weight-based creatinine clearance from 40 to 34 mL/min. The infusion is contraindicated below 35 mL/min.**\n\n**A. 40 mL/min, give the dose.** The result of 40 mL/min omits the multiplier of 0.85 required for women.\n**B. 42.5 mL/min, give the dose.** Using her former weight of 60 kg overestimates clearance because the calculation requires actual body weight before each dose.\n**C. 29 mL/min, defer the dose.** Multiplying the corrected value of 34 by 0.85 again applies the sex adjustment twice.\n**D. 34 mL/min, defer the dose.** Her clearance of 34 mL/min falls just below the 35 mL/min cutoff, precluding the infusion despite the higher laboratory estimate.\n\nTrap: The estimate of 40 mL/min would permit treatment, but it stops before the adjustment that moves her below the safety threshold.\n\nReference · Hazzard 8e, Ch. 82, p. 1268 and Aclasta product information, European Medicines Agency, sections 4.2 and 4.4.",
     "ref": "Hazzard 8e, Ch. 82, p. 1268 and Aclasta product information, European Medicines Agency, sections 4.2 and 4.4",
     "images": [],
     "topic": 73,
@@ -518779,7 +518779,7 @@
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". 34 mL/min, defer the dose.** Her adjusted clearance is below 35 mL/min, which precludes this infusion despite the reassuring laboratory estimate."
+          "body": ". 34 mL/min, defer the dose.** Her clearance of 34 mL/min falls just below the 35 mL/min cutoff, precluding the infusion despite the higher laboratory estimate."
         }
       ]
     ],
@@ -518828,7 +518828,7 @@
       1
     ],
     "t": "Hazzard",
-    "explanation": "**Multiply the indexed rate by actual body surface area and divide by 1.73. Her absolute filtration rate is approximately 40 mL/min, placing her below the dosing boundary.**\n\n**A. About 30 mL/min.** Dividing by 1.73 alone omits the multiplication by her actual surface area of 1.33 m².\n**B. About 40 mL/min.** Her surface area is below the reference of 1.73 m², so removing standardization lowers the value used for dosing.\n**C. About 52 mL/min.** This is the reported rate per 1.73 m² and would place her above the threshold despite her smaller body size.\n**D. About 68 mL/min.** Inverting the surface area ratio raises the estimate when her small body size calls for a reduction.\n\nTrap: About 52 mL/min is tempting because it matches the displayed number, but the prescription requires an absolute rate.\n\nReference · Hazzard 8e, Ch. 82, pp. 1268, 1269 and KDIGO 2024 Chronic Kidney Disease guideline, Practice Point 4.2.4, PDF p. 134.",
+    "explanation": "**Multiply the indexed rate by actual body surface area and divide by 1.73. Her absolute filtration rate is approximately 40 mL/min, placing her below the dosing boundary.**\n\n**A. About 30 mL/min.** Dividing by 1.73 alone omits the multiplication by her actual surface area of 1.33 m².\n**B. About 40 mL/min.** Multiplying 52 by 1.33 and dividing by 1.73 gives about 40 mL/min, below the 45 mL/min dose boundary.\n**C. About 52 mL/min.** This is the reported rate per 1.73 m² and would place her above the threshold despite her smaller body size.\n**D. About 68 mL/min.** Inverting the surface area ratio raises the estimate when her small body size calls for a reduction.\n\nTrap: About 52 mL/min is tempting because it matches the displayed number, but the prescription requires an absolute rate.\n\nReference · Hazzard 8e, Ch. 82, pp. 1268, 1269 and KDIGO 2024 Chronic Kidney Disease guideline, Practice Point 4.2.4, PDF p. 134.",
     "ref": "Hazzard 8e, Ch. 82, pp. 1268, 1269 and KDIGO 2024 Chronic Kidney Disease guideline, Practice Point 4.2.4, PDF p. 134",
     "images": [],
     "topic": 73,
@@ -518853,7 +518853,7 @@
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". About 40 mL/min.** Her surface area is below the reference of 1.73 m², so removing standardization lowers the value used for dosing."
+          "body": ". About 40 mL/min.** Multiplying 52 by 1.33 and dividing by 1.73 gives about 40 mL/min, below the 45 mL/min dose boundary."
         }
       ],
       [
@@ -518916,7 +518916,7 @@
       2
     ],
     "t": "Hazzard",
-    "explanation": "**Allow at least 12 hours after cooked meat or fish before measuring creatinine. The evening meal moves the earliest suitable repeat to 08:00.**\n\n**A. At 04:00.** Eight hours exceeds the usual time to peak effect but falls short of the recommended 12-hour interval.\n**B. At 06:00.** The overnight interval is 10 hours, still 2 hours short of the wait after eating fish.\n**C. At 08:00.** This allows the full 12 hours after the evening meal, which can also increase circulating creatinine.\n**D. At 10:00.** Fourteen hours would suffice but extends the wait beyond the first suitable appointment.\n\nTrap: The 06:00 appointment follows an overnight fast, but it still falls short of 12 hours after dinner.\n\nReference · Hazzard 8e, Ch. 82, p. 1268 and KDIGO 2024 Chronic Kidney Disease guideline, Practice Points 1.2.2.4 and 1.2.2.5, PDF p. 67.",
+    "explanation": "**Allow at least 12 hours after cooked meat or fish before measuring creatinine. The evening meal moves the earliest suitable repeat to 08:00.**\n\n**A. At 04:00.** An interval of 8 hours exceeds the reported peak at 2 to 4 hours. It falls short of the recommended wait of 12 hours.\n**B. At 06:00.** The overnight interval is 10 hours, still 2 hours short of the wait after eating fish.\n**C. At 08:00.** This allows the full 12 hours after the evening meal, which can also increase circulating creatinine.\n**D. At 10:00.** Fourteen hours would suffice but extends the wait beyond the first suitable appointment.\n\nTrap: The 06:00 appointment follows an overnight fast, but it still falls short of 12 hours after dinner.\n\nReference · Hazzard 8e, Ch. 82, p. 1268 and KDIGO 2024 Chronic Kidney Disease guideline, Practice Points 1.2.2.4 and 1.2.2.5, PDF p. 67.",
     "ref": "Hazzard 8e, Ch. 82, p. 1268 and KDIGO 2024 Chronic Kidney Disease guideline, Practice Points 1.2.2.4 and 1.2.2.5, PDF p. 67",
     "images": [],
     "topic": 73,
@@ -518934,7 +518934,7 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". At 04:00.** Eight hours exceeds the usual time to peak effect but falls short of the recommended 12-hour interval."
+          "body": ". At 04:00.** An interval of 8 hours exceeds the reported peak at 2 to 4 hours. It falls short of the recommended wait of 12 hours."
         }
       ],
       [
@@ -519268,7 +519268,7 @@
       3
     ],
     "t": "Hazzard",
-    "explanation": "**Use the combined estimate when the two markers disagree without a dominant confounder. Persistent filtration of 47 with albumin ratios below 30 mg/g places her in category G3a A1.**\n\n**A. G2 with normal to mild albuminuria.** The creatinine estimate exceeds 60 but the combined estimate has remained below that boundary for more than 3 months.\n**B. G3a with moderately raised albuminuria.** The filtration band fits, but even the higher urine ratio of 27 mg/g falls below 30 mg/g.\n**C. G3b with normal to mild albuminuria.** The isolated cystatin C value of 36 lies in the 30 to 44 band but does not take precedence over the combined estimate.\n**D. G3a with normal to mild albuminuria.** The combined value lies in the 45 to 59 band. Both ratios are below the threshold of 30 mg/g for moderately increased albuminuria.\n\nTrap: Moderately raised albuminuria looks plausible alongside impaired filtration, but the two abnormalities are classified separately.\n\nReference · Hazzard 8e, Ch. 82, p. 1269 and KDIGO 2024 Chronic Kidney Disease guideline, Tables 1 to 3 and recommendation 1.1.2.1, PDF pp. 22, 32, 34 and 68.",
+    "explanation": "**Use the combined estimate when the two markers disagree without a dominant confounder. Persistent filtration of 47 with albumin ratios below 30 mg/g places her in category G3a A1.**\n\n**A. G2 with normal to mild albuminuria.** The creatinine estimate exceeds 60 but the combined estimate has remained below that boundary for more than 3 months.\n**B. G3a with moderately raised albuminuria.** The filtration band fits, but even the higher urine ratio of 27 mg/g falls below 30 mg/g.\n**C. G3b with normal to mild albuminuria.** The isolated cystatin C value of 36 lies in the 30 to 44 band but does not take precedence over the combined estimate.\n**D. G3a with normal to mild albuminuria.** The combined value of 47 lies in the 45 to 59 band. Both ratios are below the threshold of 30 mg/g for moderately increased albuminuria.\n\nTrap: Moderately raised albuminuria looks plausible alongside impaired filtration, but the two abnormalities are classified separately.\n\nReference · Hazzard 8e, Ch. 82, p. 1269 and KDIGO 2024 Chronic Kidney Disease guideline, Tables 1 to 3 and recommendation 1.1.2.1, PDF pp. 22, 32, 34 and 68.",
     "ref": "Hazzard 8e, Ch. 82, p. 1269 and KDIGO 2024 Chronic Kidney Disease guideline, Tables 1 to 3 and recommendation 1.1.2.1, PDF pp. 22, 32, 34 and 68",
     "images": [],
     "topic": 73,
@@ -519307,7 +519307,7 @@
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". G3a with normal to mild albuminuria.** The combined value lies in the 45 to 59 band. Both ratios are below the threshold of 30 mg/g for moderately increased albuminuria."
+          "body": ". G3a with normal to mild albuminuria.** The combined value of 47 lies in the 45 to 59 band. Both ratios are below the threshold of 30 mg/g for moderately increased albuminuria."
         }
       ]
     ],
@@ -519356,7 +519356,7 @@
       1
     ],
     "t": "Hazzard",
-    "explanation": "**Kidney shrinkage with cortical thinning can provide evidence of chronicity. An isolated filtration estimate below 60 is otherwise insufficient to establish the required duration of at least 3 months.**\n\n**A. A urine albumin ratio of 26 mg/g last year.** The earlier specimen was below 30 mg/g and provides no previous evidence of abnormal albumin loss.\n**B. Bilateral small kidneys with thin cortices.** The combination supplies structural evidence of longstanding loss of kidney tissue even at an initial visit.\n**C. An outside filtration result of 58 last month.** Two results below 60 separated by only a month do not by themselves establish persistence for 3 months.\n**D. An outside filtration result of 64 last year.** An isolated value of 64 without another marker of kidney damage cannot establish prior disease.\n\nTrap: The outside filtration result of 58 looks confirmatory, but the interval of one month is too short to prove chronicity by timing alone.\n\nReference · Hazzard 8e, Ch. 82, pp. 1269, 1271 and KDIGO 2024 Chronic Kidney Disease guideline, Tables 1 and 2 and Practice Points 1.1.3.1 and 1.1.3.2.",
+    "explanation": "**Kidney shrinkage with cortical thinning can provide evidence of chronicity. An isolated filtration estimate below 60 is otherwise insufficient to establish the required duration of at least 3 months.**\n\n**A. A urine albumin ratio of 26 mg/g last year.** The earlier specimen was below 30 mg/g and provides no previous evidence of abnormal albumin loss.\n**B. Bilateral small kidneys with thin cortices.** The combination supplies structural evidence of longstanding loss of kidney tissue even at an initial visit.\n**C. An outside filtration result of 58 last month.** Two results below 60 separated by only a month do not by themselves establish persistence for 3 months.\n**D. An outside filtration result of 64 last year.** An isolated value of 64 without another marker of kidney damage cannot establish prior disease.\n\nTrap: The outside filtration result of 58 looks confirmatory, but one month falls short of the required 3 months.\n\nReference · Hazzard 8e, Ch. 82, pp. 1269, 1271 and KDIGO 2024 Chronic Kidney Disease guideline, Tables 1 and 2 and Practice Points 1.1.3.1 and 1.1.3.2.",
     "ref": "Hazzard 8e, Ch. 82, pp. 1269, 1271 and KDIGO 2024 Chronic Kidney Disease guideline, Tables 1 and 2 and Practice Points 1.1.3.1 and 1.1.3.2",
     "images": [],
     "topic": 73,
@@ -519424,7 +519424,7 @@
         ]
       },
       {
-        "text": "\nTrap: The outside filtration result of 58 looks confirmatory, but the interval of one month is too short to prove chronicity by timing alone.\n\nReference · Hazzard 8e, Ch. 82, pp. 1269, 1271 and KDIGO 2024 Chronic Kidney Disease guideline, Tables 1 and 2 and Practice Points 1.1.3.1 and 1.1.3.2."
+        "text": "\nTrap: The outside filtration result of 58 looks confirmatory, but one month falls short of the required 3 months.\n\nReference · Hazzard 8e, Ch. 82, pp. 1269, 1271 and KDIGO 2024 Chronic Kidney Disease guideline, Tables 1 and 2 and Practice Points 1.1.3.1 and 1.1.3.2."
       }
     ]
   },
@@ -519620,7 +519620,7 @@
       1
     ],
     "t": "Hazzard",
-    "explanation": "**Cortical loss predominates while the medulla is relatively spared. The pattern that retains the original medullary volume localizes the entire measured loss to cortex.**\n\n**A. Cortex 168 mL, medulla 72 mL.** Both compartments shrink by the same proportion, missing the relative preservation of the medulla.\n**B. Cortex 150 mL, medulla 90 mL.** The cortex accounts for the full 60 mL decline and the medullary volume is preserved.\n**C. Cortex 180 mL, medulla 60 mL.** Equal absolute losses would remove a larger fraction of the initially smaller medullary compartment.\n**D. Cortex 210 mL, medulla 30 mL.** This pattern preserves cortical volume and assigns all 60 mL of loss to the less affected compartment.\n\nTrap: The distribution of 168 mL and 72 mL preserves the original proportions, but renal aging changes the relative sizes of the two compartments.\n\nReference · Hazzard 8e, Ch. 82, pp. 1271, 1272 and Aging Biomarker Consortium, A framework of biomarkers for renal aging 2026, PMC13521335, Reduction in renal volume and weight.",
+    "explanation": "**Cortical loss predominates while the medulla is relatively spared. The pattern that retains the original medullary volume localizes the entire measured loss to cortex.**\n\n**A. Cortex 168 mL, medulla 72 mL.** Both compartments shrink by the same proportion, missing the relative preservation of the medulla.\n**B. Cortex 150 mL, medulla 90 mL.** The initial cortex contained 210 mL and the medulla 90 mL. Subtracting the 60 mL loss from cortex alone leaves 150 mL.\n**C. Cortex 180 mL, medulla 60 mL.** Equal absolute losses would remove a larger fraction of the initially smaller medullary compartment.\n**D. Cortex 210 mL, medulla 30 mL.** This pattern preserves cortical volume and assigns all 60 mL of loss to the less affected compartment.\n\nTrap: The distribution of 168 mL and 72 mL preserves the original proportions, but renal aging changes the relative sizes of the two compartments.\n\nReference · Hazzard 8e, Ch. 82, pp. 1271, 1272 and Aging Biomarker Consortium, A framework of biomarkers for renal aging 2026, PMC13521335, Reduction in renal volume and weight.",
     "ref": "Hazzard 8e, Ch. 82, pp. 1271, 1272 and Aging Biomarker Consortium, A framework of biomarkers for renal aging 2026, PMC13521335, Reduction in renal volume and weight",
     "images": [],
     "topic": 73,
@@ -519645,7 +519645,7 @@
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Cortex 150 mL, medulla 90 mL.** The cortex accounts for the full 60 mL decline and the medullary volume is preserved."
+          "body": ". Cortex 150 mL, medulla 90 mL.** The initial cortex contained 210 mL and the medulla 90 mL. Subtracting the 60 mL loss from cortex alone leaves 150 mL."
         }
       ],
       [
@@ -519784,19 +519784,19 @@
     "id": "mcq-46bb414460c9431d45edb263",
     "sourceIndex": 7397,
     "kind": "practice",
-    "q": "A 79-year-old man with long-standing hypertension has normal blood electrolytes and stable weight on his usual diet. During a monitored dietary assessment he takes longer than younger participants to reduce daily urinary sodium after an abrupt reduction in salt intake. Which response on returning to a high salt intake would support a loss of renal reserve affecting adjustment in both directions?",
+    "q": "A 79-year-old man with hypertension maintains normal balance on 120 mmol of sodium daily. In a supervised assessment his intake drops to 80 mmol for a day and later rises from baseline to 160 mmol for a separate day. Each phase begins after reestablishing balance and nonrenal losses are negligible. Which urinary sodium results, in mmol per day after restriction and after loading respectively, best illustrate the characteristic loss of renal reserve?",
     "o": [
-      "Prompt excretion with stable weight",
-      "Delayed conservation with ongoing weight loss",
-      "Delayed excretion with a gain in weight",
-      "Exaggerated excretion with a fall in weight"
+      "First 80 then 145",
+      "First 55 then 185",
+      "First 105 then 135",
+      "First 115 then 160"
     ],
     "c": 2,
     "accepted": [
       2
     ],
     "t": "Hazzard",
-    "explanation": "**Reduced reserve can delay conservation during restriction and excretion after loading. Sodium retention and transient weight gain after the load would support this pattern.**\n\n**A. Prompt excretion with stable weight.** This pattern would indicate effective handling of the load despite impaired conservation during restriction.\n**B. Delayed conservation with ongoing weight loss.** Failure to conserve sodium describes the restriction phase and does not identify impaired disposal of the new load.\n**C. Delayed excretion with a gain in weight.** Slow removal of the added sodium retains water even when baseline balance was normal.\n**D. Exaggerated excretion with a fall in weight.** The predicted defect after loading is insufficient excretion, whereas this response implies net loss.\n\nTrap: Prompt excretion with stable weight would preserve the response to loading. A normal baseline does not establish that reserve.\n\nReference · Hazzard 8e, Ch. 82, pp. 1267, 1268 and Aging Biomarker Consortium, A framework of biomarkers for renal aging 2026, PMC13521335, Decline in renal tubular function.",
+    "explanation": "**Aging can delay sodium conservation during restriction and impair excretion during loading. Excreting 105 then 135 produces a deficit of 25 mmol followed by retention of 25 mmol in the separate challenges.**\n\n**A. First 80 then 145.** Excretion of 80 exactly matches the restricted intake, so only disposal of the added load is impaired.\n**B. First 55 then 185.** Excretion below 80 during restriction and above 160 after loading indicates excessive responses in the opposite directions.\n**C. First 105 then 135.** Output remains above the reduced intake of 80 and below the increased intake of 160, demonstrating delayed adjustment in each phase.\n**D. First 115 then 160.** The initial loss fits impaired conservation, but excretion of 160 matches the full increased intake.\n\nTrap: The pair 115 then 160 demonstrates difficulty conserving sodium, but the high intake is matched without retention.\n\nReference · Hazzard 8e, Ch. 82, pp. 1267, 1268 and Aging Biomarker Consortium, A framework of biomarkers for renal aging 2026, PMC13521335, Decline in renal tubular function.",
     "ref": "Hazzard 8e, Ch. 82, pp. 1267, 1268 and Aging Biomarker Consortium, A framework of biomarkers for renal aging 2026, PMC13521335, Decline in renal tubular function",
     "images": [],
     "topic": 73,
@@ -519814,34 +519814,34 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Prompt excretion with stable weight.** This pattern would indicate effective handling of the load despite impaired conservation during restriction."
+          "body": ". First 80 then 145.** Excretion of 80 exactly matches the restricted intake, so only disposal of the added load is impaired."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Delayed conservation with ongoing weight loss.** Failure to conserve sodium describes the restriction phase and does not identify impaired disposal of the new load."
+          "body": ". First 55 then 185.** Excretion below 80 during restriction and above 160 after loading indicates excessive responses in the opposite directions."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Delayed excretion with a gain in weight.** Slow removal of the added sodium retains water even when baseline balance was normal."
+          "body": ". First 105 then 135.** Output remains above the reduced intake of 80 and below the increased intake of 160, demonstrating delayed adjustment in each phase."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Exaggerated excretion with a fall in weight.** The predicted defect after loading is insufficient excretion, whereas this response implies net loss."
+          "body": ". First 115 then 160.** The initial loss fits impaired conservation, but excretion of 160 matches the full increased intake."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Reduced reserve can delay conservation during restriction and excretion after loading. Sodium retention and transient weight gain after the load would support this pattern.**\n"
+        "text": "**Aging can delay sodium conservation during restriction and impair excretion during loading. Excreting 105 then 135 produces a deficit of 25 mmol followed by retention of 25 mmol in the separate challenges.**\n"
       },
       {
         "options": [
@@ -519864,7 +519864,7 @@
         ]
       },
       {
-        "text": "\nTrap: Prompt excretion with stable weight would preserve the response to loading. A normal baseline does not establish that reserve.\n\nReference · Hazzard 8e, Ch. 82, pp. 1267, 1268 and Aging Biomarker Consortium, A framework of biomarkers for renal aging 2026, PMC13521335, Decline in renal tubular function."
+        "text": "\nTrap: The pair 115 then 160 demonstrates difficulty conserving sodium, but the high intake is matched without retention.\n\nReference · Hazzard 8e, Ch. 82, pp. 1267, 1268 and Aging Biomarker Consortium, A framework of biomarkers for renal aging 2026, PMC13521335, Decline in renal tubular function."
       }
     ]
   },
@@ -519872,7 +519872,7 @@
     "id": "mcq-f1317eb8b3a57ddd6f5cb3a1",
     "sourceIndex": 7398,
     "kind": "practice",
-    "q": "A healthy 68-year-old candidate for living kidney donation has an acceptable measured filtration rate. The right kidney measures 10.6 cm and the left 11.6 cm. Their volumes are 141 and 153 mL, respectively. A radionuclide study attributes 44% of total function to the right side and 56% to the left. Both kidneys are surgically suitable. Which finding should guide side selection?",
+    "q": "A healthy 68-year-old candidate for living kidney donation has an acceptable measured filtration rate. The right kidney measures 10.6 cm and the left 11.6 cm. Their volumes are 141 and 153 mL, respectively. A radionuclide study attributes 44% of total function to the right side and 56% to the left. Both kidneys are surgically suitable. Which finding crosses the usual asymmetry threshold and favors the stated choice of kidney for donation?",
     "o": [
       "The functional split favors right donation",
       "The length difference favors right donation",
@@ -519884,7 +519884,7 @@
       0
     ],
     "t": "Hazzard",
-    "explanation": "**The 12 percentage point functional difference exceeds the usual 10-point criterion. Donating the right kidney would preserve the better functioning organ for the donor.**\n\n**A. The functional split favors right donation.** The right contribution is below 45% and the left exceeds 55%, favoring removal of the less functional kidney.\n**B. The length difference favors right donation.** The difference of 1.0 cm falls short of the usual size asymmetry criterion of more than 1.1 cm.\n**C. The functional split favors left donation.** The left contributes 56%, so choosing it would deprive the donor of the better functioning organ.\n**D. The volume difference favors right donation.** The 12 mL difference is below the illustrative threshold of more than 15 mL for volume asymmetry.\n\nTrap: The volume difference points in the same direction as the function study but does not cross its own threshold.\n\nReference · Hazzard 8e, Ch. 82, pp. 1268, 1275 and KDIGO Clinical Practice Guideline on the Evaluation and Care of Living Kidney Donors 2017, Single Kidney GFR.",
+    "explanation": "**The 12 percentage point functional difference exceeds the usual 10-point criterion. Donating the right kidney would preserve the better functioning organ for the donor.**\n\n**A. The functional split favors right donation.** The right contribution is below 45% and the left exceeds 55%, favoring removal of the less functional kidney.\n**B. The length difference favors right donation.** The difference of 1.0 cm falls short of the usual size asymmetry criterion of more than 1.1 cm.\n**C. The functional split favors left donation.** The left contributes 56%, so choosing it would deprive the donor of the better functioning organ.\n**D. The volume difference favors right donation.** The 12 mL difference is below the illustrative threshold of more than 15 mL for volume asymmetry.\n\nTrap: The volume difference points in the same direction as the function study, but the 12 mL gap falls below 15 mL.\n\nReference · Hazzard 8e, Ch. 82, pp. 1268, 1275 and KDIGO Clinical Practice Guideline on the Evaluation and Care of Living Kidney Donors 2017, Single Kidney GFR.",
     "ref": "Hazzard 8e, Ch. 82, pp. 1268, 1275 and KDIGO Clinical Practice Guideline on the Evaluation and Care of Living Kidney Donors 2017, Single Kidney GFR",
     "images": [],
     "topic": 73,
@@ -519952,7 +519952,7 @@
         ]
       },
       {
-        "text": "\nTrap: The volume difference points in the same direction as the function study but does not cross its own threshold.\n\nReference · Hazzard 8e, Ch. 82, pp. 1268, 1275 and KDIGO Clinical Practice Guideline on the Evaluation and Care of Living Kidney Donors 2017, Single Kidney GFR."
+        "text": "\nTrap: The volume difference points in the same direction as the function study, but the 12 mL gap falls below 15 mL.\n\nReference · Hazzard 8e, Ch. 82, pp. 1268, 1275 and KDIGO Clinical Practice Guideline on the Evaluation and Care of Living Kidney Donors 2017, Single Kidney GFR."
       }
     ]
   },
@@ -519960,19 +519960,19 @@
     "id": "mcq-a149a2f7332586282ef5e0d8",
     "sourceIndex": 7399,
     "kind": "practice",
-    "q": "A 67-year-old woman had a measured filtration rate of 100 mL/min/1.73 m² before donating one kidney. At her one-year review, the rate is 68 and repeated testing shows normal albumin excretion. Her family expects a loss equal to the fraction of renal mass removed. Which average postdonation value best illustrates the physiological adjustment underlying her result?",
+    "q": "A healthy 67-year-old woman has been accepted for living kidney donation. Measured filtration is 90 mL/min/1.73 m² with equal contributions from each side. Her family expects a lasting loss equal to the fraction of renal mass removed. Which one-year estimate is closest to the expected average after physiological adaptation?",
     "o": [
-      "About 90 mL/min/1.73 m²",
-      "About 70 mL/min/1.73 m²",
-      "About 50 mL/min/1.73 m²",
-      "About 30 mL/min/1.73 m²"
+      "About 81 mL/min/1.73 m²",
+      "About 63 mL/min/1.73 m²",
+      "About 45 mL/min/1.73 m²",
+      "About 27 mL/min/1.73 m²"
     ],
     "c": 1,
     "accepted": [
       1
     ],
     "t": "Hazzard",
-    "explanation": "**Compensatory hyperfiltration limits the net reduction to about 30% despite the loss of approximately half the kidney mass. Her value of 68 is near the expected average of 70.**\n\n**A. About 90 mL/min/1.73 m².** The threshold of 90 mL/min/1.73 m² concerns predonation assessment and exceeds the usual value after adaptation from this baseline.\n**B. About 70 mL/min/1.73 m².** A fall of about 30% from 100 leaves roughly 70 after increased filtration in the remaining nephrons.\n**C. About 50 mL/min/1.73 m².** A 50% fall equates the amount of removed tissue with functional loss and overlooks compensation.\n**D. About 30 mL/min/1.73 m².** The average reduction is about 30% of baseline, whereas the question asks for the function remaining.\n\nTrap: About 50 mL/min/1.73 m² assumes the remaining kidney continues to filter at its previous rate.\n\nReference · Hazzard 8e, Ch. 82, pp. 1274, 1275 and KDIGO Clinical Practice Guideline on the Evaluation and Care of Living Kidney Donors 2017, GFR after Kidney Donation.",
+    "explanation": "**Compensatory hyperfiltration limits the net reduction to about 30% despite the loss of approximately half the kidney mass. From a baseline of 90, the resulting estimate is 63 mL/min/1.73 m².**\n\n**A. About 81 mL/min/1.73 m².** A decline of just 10% would imply substantially greater compensation than the usual reduction of 25% to 40%.\n**B. About 63 mL/min/1.73 m².** Increased filtration in the remaining nephrons leaves roughly 70% of the original 90 mL/min/1.73 m².\n**C. About 45 mL/min/1.73 m².** A 50% fall equates the amount of removed tissue with functional loss and overlooks compensation.\n**D. About 27 mL/min/1.73 m².** This value represents the expected loss of 30% from 90, whereas the question asks for the function remaining.\n\nTrap: About 45 mL/min/1.73 m² assumes the remaining kidney continues to filter at its previous rate.\n\nReference · Hazzard 8e, Ch. 82, pp. 1274, 1275 and KDIGO Clinical Practice Guideline on the Evaluation and Care of Living Kidney Donors 2017, GFR after Kidney Donation.",
     "ref": "Hazzard 8e, Ch. 82, pp. 1274, 1275 and KDIGO Clinical Practice Guideline on the Evaluation and Care of Living Kidney Donors 2017, GFR after Kidney Donation",
     "images": [],
     "topic": 73,
@@ -519990,34 +519990,34 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". About 90 mL/min/1.73 m².** The threshold of 90 mL/min/1.73 m² concerns predonation assessment and exceeds the usual value after adaptation from this baseline."
+          "body": ". About 81 mL/min/1.73 m².** A decline of just 10% would imply substantially greater compensation than the usual reduction of 25% to 40%."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". About 70 mL/min/1.73 m².** A fall of about 30% from 100 leaves roughly 70 after increased filtration in the remaining nephrons."
+          "body": ". About 63 mL/min/1.73 m².** Increased filtration in the remaining nephrons leaves roughly 70% of the original 90 mL/min/1.73 m²."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". About 50 mL/min/1.73 m².** A 50% fall equates the amount of removed tissue with functional loss and overlooks compensation."
+          "body": ". About 45 mL/min/1.73 m².** A 50% fall equates the amount of removed tissue with functional loss and overlooks compensation."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". About 30 mL/min/1.73 m².** The average reduction is about 30% of baseline, whereas the question asks for the function remaining."
+          "body": ". About 27 mL/min/1.73 m².** This value represents the expected loss of 30% from 90, whereas the question asks for the function remaining."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Compensatory hyperfiltration limits the net reduction to about 30% despite the loss of approximately half the kidney mass. Her value of 68 is near the expected average of 70.**\n"
+        "text": "**Compensatory hyperfiltration limits the net reduction to about 30% despite the loss of approximately half the kidney mass. From a baseline of 90, the resulting estimate is 63 mL/min/1.73 m².**\n"
       },
       {
         "options": [
@@ -520040,7 +520040,7 @@
         ]
       },
       {
-        "text": "\nTrap: About 50 mL/min/1.73 m² assumes the remaining kidney continues to filter at its previous rate.\n\nReference · Hazzard 8e, Ch. 82, pp. 1274, 1275 and KDIGO Clinical Practice Guideline on the Evaluation and Care of Living Kidney Donors 2017, GFR after Kidney Donation."
+        "text": "\nTrap: About 45 mL/min/1.73 m² assumes the remaining kidney continues to filter at its previous rate.\n\nReference · Hazzard 8e, Ch. 82, pp. 1274, 1275 and KDIGO Clinical Practice Guideline on the Evaluation and Care of Living Kidney Donors 2017, GFR after Kidney Donation."
       }
     ]
   },
@@ -520048,7 +520048,7 @@
     "id": "mcq-e2a58375f4d065a4914f4a17",
     "sourceIndex": 7400,
     "kind": "practice",
-    "q": "A 73-year-old woman with preserved filtration has a urine albumin to creatinine ratio of 36 mg/g on an afternoon sample after a strenuous exercise class. A week later, a reagent strip for total protein is negative on dilute urine. She can bring a specimen from home. Which next test best resolves the discrepancy before attributing it to aging?",
+    "q": "A 73-year-old woman with preserved filtration has a urine albumin to creatinine ratio of 36 mg/g on an afternoon sample after a strenuous exercise class. A week later, a reagent strip for total protein is negative on dilute urine. She can bring a specimen from home. Which next test best distinguishes persistent albumin loss from a transient elevation?",
     "o": [
       "Quantitative albumin ratio on waking",
       "Morning albumin concentration alone",
