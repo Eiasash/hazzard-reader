@@ -694,7 +694,7 @@ Table 99-6 (p. 1571): the three health groups with their criteria, and fasting, 
 
 <details class="study-self-check" data-check-key="99s:recall-7"><summary>In the Diabetes Prevention Program, how did intensive lifestyle intervention compare with metformin in participants older than 60 years?</summary>
 
-<strong>Lifestyle outperformed metformin in older adults</strong>: achieving 5%–7% weight loss reduced diabetes progression [<a href="?chapter=99#p1565">p. 1565</a>]. Over 3 years, lifestyle cut progression over 70% after age 60 [<a href="?chapter=99#p1566">p. 1566</a>]. Protection persisted during 15 years of follow-up [<a href="?chapter=99#p1566">p. 1566</a>]. Onset was delayed ~4 years compared with placebo, boosting insulin sensitivity [<a href="?chapter=99#p1566">p. 1566</a>].
+<strong>Lifestyle outperformed metformin in older adults</strong>: achieving 5%–7% weight loss reduced diabetes progression [<a href="?chapter=99#p1565">p. 1565</a>]. Over 3 years, lifestyle cut progression over 70% after age 60 [<a href="?chapter=99#p1566">p. 1566</a>]. Protection persisted during 15 years of follow-up [<a href="?chapter=99#p1566">p. 1566</a>]. Onset was delayed ~4 years compared with placebo [<a href="?chapter=99#p1566">p. 1566</a>].
 
 </details>
 

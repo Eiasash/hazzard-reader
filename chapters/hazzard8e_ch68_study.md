@@ -583,7 +583,7 @@ Table 68-3 (p. 1059): format, strengths and limits of each pain intensity scale,
 
 <details class="study-self-check" data-check-key="68s:recall-5"><summary>Which unidimensional pain scale should be avoided in older adults, and which work in cognitive impairment?</summary>
 
-<strong>Avoid Visual Analog Scale; use IPT or CAS</strong> (both need vision), or a nonverbal observational scale [<a href="?chapter=68#p1059">p. 1059</a>]. PAINAD is named for severe dementia [<a href="?chapter=67#p1048">p. 1048</a>].
+<strong>Avoid the Visual Analog Scale; use the Iowa Pain Thermometer (IPT) or Colored Analog Scale (CAS), both requiring visual acuity [<a href="?chapter=68#p1059">p. 1059</a>].</strong> When patients cannot answer pain questions, use a nonverbal observational pain scale [<a href="?chapter=68#p1058">p. 1058</a>]. The Pain Assessment in Advanced Dementia (PAINAD) scale is useful in severe dementia [<a href="?chapter=67#p1048">p. 1048</a>].
 
 </details>
 

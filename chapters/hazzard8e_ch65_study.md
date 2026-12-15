@@ -200,7 +200,7 @@ Figure 65-3 (p. 1013): the suicide risk checklist, with the scores that trigger 
 
 <details class="study-self-check" data-check-key="65s:recall-11"><summary>How long do most antidepressants take for measurable effect, why does slow up-titration help, and which side effect do patients most often withhold?</summary>
 
-<strong>Effect takes 6–8 weeks; slow titration boosts adherence; sexual dysfunction is withheld</strong> because personalized attention and fewer side effects prevent unannounced stopping. [[pp. 1014–1015](?chapter=65#p1014)]
+<strong>Antidepressants typically take 6 to 8 weeks for a measurable effect [<a href="?chapter=65#p1014">p. 1014</a>].</strong> Slow up-titration improves adherence through more personalized attention and fewer side effects [<a href="?chapter=65#p1015">p. 1015</a>]. Patients are reluctant to report side effects—especially sexual dysfunction—unless asked, and may simply stop the medication instead [<a href="?chapter=65#p1015">p. 1015</a>].
 
 </details>
 

@@ -513,7 +513,7 @@ Related organ-specific oncology past-exam questions:
 
 <details class="study-self-check" data-check-key="88s:recall-10"><summary>What cut-offs define a positive brief CGA screen on G8, GFI, and VES-13, and what did GAP70+ and GAIN prove about acting on CGA results?</summary>
 
-<strong>G8 ≤14/17, GFI ≥4/15, VES-13 ≥3/10</strong> [<a href="?chapter=88#p1389">p. 1389</a>]. In Mohile's trial, CGA-guided recommendations gave an absolute 20% reduction in toxicity [<a href="?chapter=88#p1388">p. 1388</a>]. In Li's GAIN trial, a multidisciplinary CGA-guided intervention cut chemotherapy toxicity by 10% [<a href="?chapter=88#p1388">p. 1388</a>].
+<strong>G8 ≤14/17, Groningen Frailty Indicator (GFI) ≥4/15, and Vulnerable Elders Survey 13 (VES-13) ≥3/10 [<a href="?chapter=88#p1389">p. 1389</a>].</strong> In Mohile et al., comprehensive geriatric assessment (CGA)-guided management reduced grade 3–5 toxic effects (51% vs 71%). In GAIN (Li et al.), multidisciplinary CGA-driven intervention reduced grade 3 or higher chemotherapy toxicity (50.5% vs 60.6%; 10.1% reduction).
 
 </details>
 

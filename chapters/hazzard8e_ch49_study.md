@@ -515,7 +515,7 @@ Substantial clinical improvement is a **gait-speed gain of 0.1 m/s or more**. A 
 
 <details class="study-self-check" data-check-key="49s:recall-10"><summary>What is the status of pharmacotherapy for sarcopenia, and what did TRAVERSE find for testosterone?</summary>
 
-<strong>No pharmacologic agent is currently approved for sarcopenia</strong> [<a href="?chapter=49#p737">p. 737</a>]. Testosterone may increase muscle mass in men with low serum testosterone (<200–300 ng/dL), without clear functional benefit [<a href="?chapter=49#p737">p. 737</a>]. Current practice (not Hazzard): in TRAVERSE, testosterone was noninferior to placebo for major cardiac events (Lincoff et al., NEJM). Higher atrial fibrillation, acute kidney injury, and pulmonary embolism occurred with testosterone (Lincoff et al., NEJM).
+<strong>No pharmacologic agent is currently approved for sarcopenia</strong> [<a href="?chapter=49#p737">p. 737</a>]. Testosterone may increase muscle mass in men with low serum testosterone (&lt;200–300 ng/dL), without clear functional benefit [<a href="?chapter=49#p737">pp. 737–738</a>]. In the TRAVERSE trial, testosterone was noninferior to placebo for major adverse cardiac events. Higher atrial fibrillation, acute kidney injury, and pulmonary embolism occurred with testosterone.
 
 </details>
 
