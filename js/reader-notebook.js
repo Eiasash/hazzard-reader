@@ -680,7 +680,8 @@ function applyNotebookSearch(){
   }
     const jump=document.createElement('select');
     jump.setAttribute('aria-label','Jump to chapter in notebook results');
-    jump.add(new Option('Jump to chapter',''));
+    const prompt=new Option('Jump to chapter','');
+    prompt.hidden=true;jump.add(prompt);
     for(const {section,title,count} of chapters.values()){
       title.append(' · '+count+(count===1?' match':' matches'));
       jump.add(new Option(title.textContent,section.id));

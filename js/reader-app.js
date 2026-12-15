@@ -332,6 +332,10 @@ $('#chapterSortChoices').onclick=async event=>{
 let copy=$('#copy'),chapterTitle='Home',cid='home';
 const panel=$('#panel'),fab=$('#readerTools');
 const appTabs=$('#appTabs');
+appTabs.addEventListener('click',()=>{
+  if(zoom.open)closeZoom(true);
+  if(tableDialog?.open)tableDialog.close();
+},true);
 const tabIcon=path=>'<svg viewBox="0 0 24 24" aria-hidden="true">'+path+'</svg>';
 for(const link of appTabs.querySelectorAll('a')){
   const button=document.createElement('button');button.type='button';Object.assign(button.dataset,link.dataset);
@@ -827,7 +831,6 @@ function measureViewport(){
     const property='--vv-'+name,pixels=value+'px';
     if(root.style.getPropertyValue(property)!==pixels)root.style.setProperty(property,pixels);
   }
-  if(panel.open&&panel.dataset.primary!=='true'){const r=panel.getBoundingClientRect(),panelW=r.width/zoomFactor,panelH=r.height/zoomFactor,tabs=appTabs.getBoundingClientRect().height/zoomFactor;panel.style.setProperty('--sheet-left',(left+(width-panelW)/2)+'px');panel.style.setProperty('--sheet-top',Math.max(top,top+height-tabs-panelH)+'px')}
 }
 let focusAfterPanelClose=null;
 function setUnderlyingInert(value,modalSheet=false){
@@ -963,6 +966,7 @@ function displayPane(name,snap=null){
     if(panel.open&&panel.dataset.currentPane==='cram')return HazzardCram.render(pane,snap?.cram||(new URL(location.href).searchParams.has('resume')?savedCramPlace():null));
   });
   const primary=name!=='contents';panel.dataset.primary=String(primary);
+  panel.classList.toggle('list-sheet',!primary);
   const modalContents=!primary&&matchMedia('(max-width:1179px)').matches;
   if(primary){delete chapterHeader.dataset.library;libraryHeader.hidden=true;}
   panel.removeAttribute('role');
@@ -2956,63 +2960,9 @@ function paintFlashcardMarks(root){
     if(HazzardFlashcardReading.hasHighlight(linkedCardId(kind,id),records))n.dataset.hasFlashcard='';
   }
 }
-function syncCardButton(kind,id){
-  const button=$('#markAddCard'),added=HazzardFlashcardReading.hasHighlight(linkedCardId(kind,id));
-  button.disabled=added;button.lastElementChild.textContent=added?'Added':'Flashcard';button.setAttribute('aria-label',added?'Added to flashcards':'Add to flashcards');
-}
-function flashcardPassageSource(parts,mark){
-  const source={prefix:mark.prefix||'',suffix:mark.suffix||''};
-  if(!parts.length)return source;
-  const index=bookTextIndex(),span=document.createRange();
-  span.setStartBefore(parts[0]);span.setEndAfter(parts.at(-1));
-  const {start,end}=bookOffsets(index,span);
-  const quote=rangeQuote(index,start,end);
-  if(quote){
-    source.unit=index.nodes[start].parentElement.closest('[data-unit]')?.dataset.unit;
-    source.start=start;
-    if(quote.text===mark.text.trim()){
-      source.prefix=quote.prefix;source.suffix=quote.suffix;
-    }
-  }
-  if(cid==='articles'&&copy.dataset.lawSource)source.lawCard=copy.dataset.lawSource;
-  return source;
-}
-async function addMarkCard(){
-  const active=activeMark;if(!active)return;
-  const {kind,id,mark}=active,key=linkedCardId(kind,id);
-  const parts=kind==='answer'?[...document.querySelectorAll('.mcq-explanation [data-answer-highlight="'+CSS.escape(id)+'"]')]:unitParts(id);
-  const node=parts[0],block=node?.closest('p,li,td,th,blockquote'),text=mark.text.trim();
-  if(!text)return;
-  let chapter=baseChapterId(cid),readChapter=cid,page='',questionId=null;
-  let source=notebookTitle(chapter),anchor='hl-'+id;
-  if(kind==='answer'){
-    questionId=mark.questionId;anchor=id;readChapter='bank';
-    const q=(await loadNotebookChunks([questionId])).get(questionId);
-    chapter=String(q?.chapter||'bank');
-    source=[q?.chapter?notebookTitle(chapter):'Question bank',q?HazzardMCQ.sourceLabel(q):'Question'].join(' · ');
-    page=String(q?.officialReference?.pages?.[0]?.page||HazzardEvidence.parseHazzardReference(q?.explanation)?.firstPage||'')||String(q?.sourceChecked?.locator||q?.ref||'').match(/\bpp?\.\s*(\d+(?:\s*[–-]\s*\d+)?)/i)?.[1]||'';
-  }else if(/^\d+$/.test(cid)){
-    page=[...copy.querySelectorAll('.pg[data-page]')].filter(p=>p===node||(node&&p.compareDocumentPosition(node)&Node.DOCUMENT_POSITION_FOLLOWING)).at(-1)?.dataset.page||'';
-  }else{
-    const cite=node?.closest('a[href*="#p"]')||block?.querySelector('a[href*="#p"]');
-    page=cite?.hash.match(/^#p(\d+)$/)?.[1]||'';
-  }
-  if(activeMark!==active)return;
-  const bold=parts.flatMap(p=>[p.closest('strong,b'),...p.querySelectorAll('strong,b')]).filter(Boolean)
-    .map(n=>n.textContent.trim()).find(t=>t&&text.includes(t)&&t.length<text.length);
-  const number=text.match(/(?<![\p{L}\p{N}])\d+(?:[.,]\d+)*(?:[–-]\d+(?:\.\d+)?)?%?(?![\p{L}\p{N}])/u);
-  const term=bold||number?.[0],front=term?text.replace(term,'_____'):'Recall this passage: '+text;
-  const sourceLabel=source+' · '+(page?'p. '+page:'No printed page cited');
-  const passage={front,back:text,chapter,readChapter,sourceLabel,page,anchor,questionId};
-  if(kind!=='answer')passage.source=flashcardPassageSource(parts,mark);
-  await HazzardFlashcardReading.addHighlight(key,passage);
-  if(activeMark===active){syncCardButton(kind,id);positionMarkBar();}
-}
-$('#markAddCard').onclick=()=>addMarkCard().catch(error=>flash(error.message,6000));
 function refreshCardMarks(){
   if(!window.HazzardFlashcardReading)return;
   paintFlashcardMarks(copy);paintFlashcardMarks(document.querySelector('.mcq-explanation'));
-  if(activeMark)syncCardButton(activeMark.kind,activeMark.id);
 }
 addEventListener('hazzard-flashcards-change',refreshCardMarks);
 addEventListener('storage',e=>{if(e.key===HazzardFlashcardStore.KEY)refreshCardMarks();});
@@ -3027,7 +2977,6 @@ function showMark(kind,id,mark){
   $('#pointChip span').textContent=mark.number?'Unnumber':'Number';
   $('#pointChip').setAttribute('aria-pressed',String(!!mark.number));
   $('#pointRestart').hidden=!mark.number;
-  syncCardButton(kind,id);
   selectInk(erasing?'erase':mark.colour);
   const draft=noteDrafts.get([readEditableStore(kind,id).storageKey,kind,id].join('|'));
   const note=draft?.note ?? mark.note ?? '';
@@ -3148,26 +3097,22 @@ function modifyMark(fields){
     if(before&&!Object.hasOwn(fields,'colour'))offerMarkUndo(undoBookChange(before,saved),'Numbering changed',true);
   }catch(e){flash(e.message,6000);closeMark();}
 }
-// One row: a swatch per highlight colour, then the red underline; Erase and the other rare options open from the dots.
 function selectInk(value){for(const b of $$('#highlightEditor [data-ink]'))b.setAttribute('aria-pressed',String(b.dataset.ink===value));}
 for(const value of [...markColours.filter(c=>c!=='green'),...markColours.filter(c=>c==='green')]){
   const b=document.createElement('button'),text=value==='green'?colourLabel(value):colourLabel(value)+' highlight';
   b.type='button';b.dataset.ink=value;b.title=text;b.setAttribute('aria-label',text);b.setAttribute('aria-pressed','false');
-  if(value==='green')b.innerHTML=HazzardIcon('underline');else b.style.setProperty('--swatch','var(--hl-'+value+')');
-  if(value==='green'){
-    b.append(document.createTextNode('Underline'));
-    $('#markMoreList').append(b);
-    b.onclick=()=>chooseInk(value);
-  }else $('#inkStyle').append(b);
+  if(value==='green')b.innerHTML=HazzardIcon('underline')+'<span>Underline</span>';
+  else b.style.setProperty('--swatch','var(--hl-'+value+')');
+  $('#inkStyle').append(b);
 }
 function showMarkMore(open){$('#markMoreList').hidden=!open;$('#markMore').setAttribute('aria-expanded',String(open));}
-const paletteToggle=$('#markMore');
- paletteToggle.innerHTML=HazzardIcon('marker')+'<span>More</span>';
- paletteToggle.title='More highlight actions';paletteToggle.setAttribute('aria-label',paletteToggle.title);
-$('#markDelete').before(paletteToggle,$('#markNoteToggle'));
-$('#markDelete').append('Remove');
-$('#markMoreList').prepend($('#inkStyle'));
-$('#markMore').onclick=()=>{showMarkMore($('#markMoreList').hidden);positionMarkBar();};
+for(const [id,icon,label] of [['markMore','sliders','More'],['markNoteToggle','note','Note'],['markDelete','trash','Remove']]){
+  document.getElementById(id).innerHTML=HazzardIcon(icon)+'<span>'+label+'</span>';
+}
+$('#markMore').onclick=()=>{
+  noteField.hidden=true;
+  showMarkMore($('#markMoreList').hidden);positionMarkBar();
+};
 $('#markErase').onclick=()=>chooseInk('erase');
 $('#inkStyle').onclick=event=>{
   const b=event.target.closest('[data-ink]');
@@ -3185,7 +3130,11 @@ function chooseInk(next){
   else if(activeMark)selectInk(activeMark.mark.colour);
 }
 selectInk(colour);$('#penNumbers').setAttribute('aria-checked',String(numbering));
-$('#markNoteToggle').onclick=()=>{noteField.hidden=!noteField.hidden;positionMarkBar();if(!noteField.hidden)noteField.focus();};
+$('#markNoteToggle').onclick=()=>{
+  noteField.hidden=!noteField.hidden;
+  if(!noteField.hidden)showMarkMore(false);
+  positionMarkBar();if(!noteField.hidden)noteField.focus();
+};
 $('#pointChip').onclick=()=>{if(activeMark)modifyMark({number:activeMark.mark.number?null:1});};
 $('#pointRestart').onclick=()=>{
   if(!activeMark||!activeMark.mark.number)return;
@@ -3328,7 +3277,7 @@ addEventListener('storage',e=>{
 });
 addEventListener('hazzard-highlight-recovered',e=>{if(e.detail===highlightStorageKey)resyncHighlights(false)});
 // ---------- images: tap or double-tap to open a zoomable view ----------
- const zoom=document.createElement('dialog');zoom.id='imageZoom';zoom.setAttribute('aria-label','Zoomed figure');zoom.dataset.readerMetadata='zoom';zoom.innerHTML='<div class="zoom-stage"></div><div class="zoom-bar"><strong class="zoom-title" dir="auto" hidden></strong><span class="table-zoom-controls"><button type="button" class="zoom-fit">Fit</button><button type="button" class="zoom-actual">Actual size</button><button type="button" class="zoom-out" aria-label="Zoom out">−</button><button type="button" class="zoom-in" aria-label="Zoom in">+</button></span><button type="button" class="zoom-close">Close</button></div><p class="zoom-caption" dir="auto"></p>';document.body.append(zoom);
+ const zoom=document.createElement('dialog');zoom.id='imageZoom';zoom.setAttribute('aria-label','Zoomed figure');zoom.dataset.readerMetadata='zoom';zoom.innerHTML='<div class="zoom-stage"></div><div class="zoom-bar action-bar"><strong class="zoom-title" dir="auto" hidden></strong><span class="table-zoom-controls action-bar"><button type="button" class="zoom-fit">Fit</button><button type="button" class="zoom-actual">Actual size</button><button type="button" class="zoom-out" aria-label="Zoom out">−</button><button type="button" class="zoom-in" aria-label="Zoom in">+</button></span><button type="button" class="zoom-close">Close</button></div><p class="zoom-caption" dir="auto"></p>';document.body.append(zoom);
 // zoomEntry: the URL of the same-URL history entry the viewer pushed (Back closes it); zoomEntryClosing: Close took it off.
 let zs={scale:1,x:0,y:0,base:1},zEl=null,zoomPlace=null,printedZoomId=null,zoomEntry=null,zoomEntryClosing=false;const zPtr=new Map();let zLastTap={t:0,x:0,y:0},zPrev=null;
 function zApply(){
@@ -3399,7 +3348,7 @@ function openZoom(src){
   if(src.tagName.toLowerCase()==='img'){loadReadingImage(src);zEl=new Image();zEl.src=src.currentSrc||src.src;zEl.alt=src.alt||'';zEl._w=src.naturalWidth||Number(src.getAttribute('width'))||src.width;zEl._h=src.naturalHeight||Number(src.getAttribute('height'))||src.height}
   else{const r=src.getBoundingClientRect();zEl=src.cloneNode(true);zEl.setAttribute('aria-label',label);zEl.removeAttribute('aria-haspopup');zEl.setAttribute('width',r.width);zEl.setAttribute('height',r.height);zEl._w=r.width;zEl._h=r.height}
   zLastTap.t=0;zEl.setAttribute('class','zoom-img');zEl.removeAttribute('tabindex');zEl.removeAttribute('role');zEl.removeAttribute('data-unit');zEl.removeAttribute('data-marked');zEl.style.width=zEl._w+'px';zEl.style.height=zEl._h+'px';stage.append(zEl);
-   zoom.showModal();
+   HazzardControls.viewer(zoom);
    zFit();
    if(isTable){
      const saved=history.state?.printedZoom;
@@ -3884,7 +3833,7 @@ function showTable(table){
    tablePlace=captureViewerPlace();
   if(!tableDialog){
      tableDialog=document.createElement('dialog');tableDialog.id='tableViewer';
-     tableDialog.innerHTML='<header><strong dir="auto" id="tableViewerTitle">Table</strong><div class="table-toolbar" dir="ltr"><div class="table-views" role="group" aria-label="Table layout"><button type="button" data-layout="cards">Cards</button><button type="button" data-layout="grid">Grid</button></div><span class="table-zoom-controls"><button type="button" class="table-fit">Fit</button><button type="button" data-zoom="out" aria-label="Zoom out">−</button><button type="button" data-zoom="in" aria-label="Zoom in">+</button></span><button type="button" class="table-close">Close</button></div><small id="tableScrollCue" class="table-scroll-cue" hidden>Scroll sideways for more columns</small></header><div class="table-scroll" tabindex="0" aria-describedby="tableScrollCue"></div>';
+     tableDialog.innerHTML='<header><strong dir="auto" id="tableViewerTitle">Table</strong><div class="table-toolbar action-bar" dir="ltr"><div class="table-views choice-chips" role="group" aria-label="Table layout"><button type="button" data-layout="cards">Cards</button><button type="button" data-layout="grid">Grid</button></div><span class="table-zoom-controls action-bar"><button type="button" class="table-fit">Fit</button><button type="button" data-zoom="out" aria-label="Zoom out">−</button><button type="button" data-zoom="in" aria-label="Zoom in">+</button></span><button type="button" class="table-close">Close</button></div><small id="tableScrollCue" class="table-scroll-cue" hidden>Scroll sideways for more columns</small></header><div class="table-scroll" tabindex="0" aria-describedby="tableScrollCue"></div>';
      tableDialog.querySelector('.table-close').onclick=()=>tableDialog.close();
      tableDialog.querySelector('.table-fit').onclick=()=>{resizeTable(tableFit);rememberTable();};
      for(const button of tableDialog.querySelectorAll('.table-views button'))button.onclick=()=>{setTableLayout(button.dataset.layout);rememberTable();};
@@ -3930,7 +3879,7 @@ function showTable(table){
    head.querySelector('strong').textContent=viewerTableTitle(table);
    tableDialog.setAttribute('aria-label',viewerTableTitle(table,true));
    if(record)head.querySelector('.table-close').before(tableBookmarkButton(record,tableDialog.lang==='he'));
-  stage.replaceChildren(enlarged);if(!tableDialog.open)tableDialog.showModal();
+  stage.replaceChildren(enlarged);if(!tableDialog.open)HazzardControls.viewer(tableDialog);
    const activeTableURL=new URL(location.href);
    const visit=history.state?.tableVisit?.url===activeTableURL.href?history.state.tableVisit:
      activeTableURL.searchParams.has('table')||activeTableURL.searchParams.has('savedTable')?HazzardScreenResume.get(tableResumeKey(activeTableURL)):null;
@@ -4596,7 +4545,7 @@ function setHeaderHidden(topHidden){
   // would invalidate body:has() rules and restyle the whole chapter during a swipe.
   chapterHeader.classList.toggle('is-collapsed',topHidden);
   // Only these controls move. A body class restyles the open book on a swipe.
-  for(const node of [$('#mcqViewport'),findBar,bottomSlot,$('#fastScroll'),$('#chapterCompanion'),$('#readerSectionOutline')]){
+  for(const node of [$('#mcqViewport'),findBar,$('#fastScroll'),$('#chapterCompanion'),$('#readerSectionOutline')]){
     node?.classList.toggle('bars-hidden',topHidden);
   }
 }

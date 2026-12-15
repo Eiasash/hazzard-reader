@@ -156,7 +156,7 @@ def steps(page, url):
     page.locator('.directory-start:visible').wait_for()
     assert only.get_attribute('aria-pressed')=='true'
     yield ('Find questions you haven’t answered',
-           'In Practice, tap Questions & progress. The question list is open under your score. Choose past exams, practice questions or both. You can narrow the list by topic, track or exam sitting. Tap Not answered yet, then Start questions.',
+           'In Practice, tap Questions & progress. The question list is open under your score. Choose past exams, practice questions or both. You can narrow the list by topic, track or exam sitting. Tap Not answered, then Start questions. Saved and Weak spots each show a separate list.',
            HEIGHT, [only, control('.directory-start')])
 
     go('?chapter=bank&q=mcq-6a7579842d9fd2be047cd3ef')
@@ -199,7 +199,7 @@ def steps(page, url):
     weak=control('#questions [data-filter-list=weak]')
     assert weak.get_attribute('aria-pressed')=='true'
     yield ('Practise your weak spots',
-           'In Questions & progress, tap Weak spots. It shows up to five topics where mistakes could cost you the most marks. Tap a topic to retry its questions, or tap Start questions to retry them all. All topics shows the full list.',
+           'In Questions & progress, tap Weak spots. It shows up to five topics where mistakes could cost you the most marks. Tap a topic to retry its questions, or tap Start questions to retry them all. All topics keeps that order. Only rows with misses open a retry.',
            HEIGHT, [weak, control('#questions .directory-weak .topic-performance-row')])
 
     go('?stats=1')
@@ -288,7 +288,7 @@ def steps(page, url):
     marked = control('#copy :is([data-marked],[data-range]):visible')
     page.locator('#highlightEditor').wait_for()
     yield ('Highlight a passage',
-           'Hold a word, drag across the passage and lift your finger. Tap the highlight to add a note or remove it. More lets you change the colour, number the mark or make a flashcard.',
+           'Hold a word, drag across the passage and lift your finger. Tap the highlight to add a note or remove it. Tap More to change the colour, underline or number the mark.',
            (38,HEIGHT), [marked])
 
     go('?tab=notebook')
@@ -397,13 +397,7 @@ figure{position:relative;margin:0 0 8px;border:1px solid var(--rule);border-radi
 img{display:block;width:100%;height:auto}
  :root[data-theme=dark] .guide-light,:root:not([data-theme=dark]) .guide-dark{display:none}
  section[id] {scroll-margin-block-start:76px}
- #guideSections {position:fixed;inset:auto 0 0;margin:0 auto;width:min(100%,500px);max-width:none;
-   max-height:min(70dvh,560px);padding:0 12px 12px;background:var(--surface);color:var(--ink);border:1px solid var(--rule);
-   border-radius:12px 12px 0 0}
- #guideSections::backdrop {background:rgb(0 0 0 / .45)}
- #guideSections header {position:sticky;top:0;display:flex;align-items:center;justify-content:space-between;background:var(--surface)}
- #guideSections button,#guideSectionsButton {min-height:44px;color:var(--accent);background:transparent;border:0;font:600 var(--type-label)/1.2 var(--ui)}
- #guideSections a {text-decoration:none}
+ #guideSectionsButton {min-height:44px;color:var(--accent);background:transparent;border:0;font:600 var(--type-label)/1.2 var(--ui)}
   #chapterHeader {display:flex;align-items:center;justify-content:space-between;gap:6px;padding-inline-end:10px}
   .reader-standalone #chapterHeader .nav-page-title {position:static;flex:1;height:auto}
   .reader-standalone #chapterHeader h1 {font-size:var(--type-control)}
@@ -412,12 +406,14 @@ img{display:block;width:100%;height:auto}
 <link rel="stylesheet" href="css/reader-chrome.css">
 <link rel="stylesheet" href="css/reader-sections.css">
 <link rel="stylesheet" href="css/content-blocks.css">
+<link rel="stylesheet" href="css/reader-controls.css">
+<script defer src="js/reader-controls.js"></script>
 <script defer src="js/reading-companion.js"></script>
 <script src="js/standalone-display.js"></script>
 </head><body class="reader-standalone">
 <header id="chapterHeader"><a id="navBack" href="./?home=1" aria-label="Back to Home"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m15 4-8 8 8 8"/></svg></a><div class="nav-page-title"><h1>Reader guide</h1></div><button type="button" id="guideSectionsButton" aria-label="Sections" title="Sections" aria-haspopup="dialog" aria-controls="guideSections"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 6h11M9 12h11M9 18h11M4 6h.01M4 12h.01M4 18h.01"/></svg></button></header>
 <main class="guide-content">%(steps)s</main>
-<dialog id="guideSections" aria-labelledby="guideSectionsTitle"><header><h2 id="guideSectionsTitle">Sections</h2><form method="dialog"><button>Close</button></form></header><ol class="section-picker-list">%(contents)s</ol></dialog>
+<ol hidden id="guideSectionsList" class="section-picker-list sheet-list">%(contents)s</ol>
 <div id="bottomSlot"><nav id="appTabs" aria-label="Main navigation">
 <a href="./?home=1" aria-current="page"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m3 10 9-7 9 7M5 9v12h14V9M10 21v-7h4v7"/></svg><span>Home</span></a>
 <a href="./?tab=chapters"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 4h7l2 2 2-2h7v15h-7l-2 2-2-2H3zM12 6v15"/></svg><span>Chapters</span></a>
