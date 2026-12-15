@@ -77,6 +77,8 @@ no: Discordant results: repeat whichever test exceeded the diagnostic threshold 
 
 ## Epidemiology and complication burden
 
+![Table 99-15: Risk factors for hypoglycemia in older diabetic patients (p. 1584)](hazzard8e_ch99_table99-15_p1584.webp)
+
 ### Mortality and vascular amplification
 
 Diabetes roughly **doubles all-cause mortality** compared with age-matched adults without diabetes. Global prevalence continues rising as populations age and cardiovascular survival improves. Baseline vascular and organ disease peaks in late life, so modest relative rises create large absolute burdens.
@@ -334,7 +336,7 @@ Diabetic neuropathy involves both somatic and autonomic nerves. Watch closely fo
 
 Hazzard lists **pregabalin, gabapentin, and duloxetine** as initial pain therapy. Amitriptyline, venlafaxine, tramadol, and topical capsaicin are probably effective, while lidocaine patch is possibly effective.
 
-> Current practice (not the book): Initial pain options include gabapentinoids and serotonin-norepinephrine reuptake inhibitors. NICE guidance offers amitriptyline, duloxetine, gabapentin, or pregabalin initially, advises against starting sodium channel blockers in non-specialist settings, and reserves tramadol for acute rescue only, whereas ADA guidance includes sodium channel blockers first-line and advises against tramadol.
+> Current practice (not the book): Initial pain options include gabapentinoids and serotonin-norepinephrine reuptake inhibitors. Tricyclic antidepressants and sodium channel blockers also work; avoid opioids and tramadol.
 
 Table 99-7 (p. 1572): cardiovascular risk factors in older adults with diabetes, beyond fasting glucose, including age-related heart and artery changes.
 
@@ -360,7 +362,7 @@ Table 99-7 (p. 1572): cardiovascular risk factors in older adults with diabetes,
 | Age-related change: arterial system | Stiffening of the aorta and carotid arteries |
 | Age-related change: arterial system | Endothelial dysfunction |
 
-<p class="section-sources">Sources: <a href="?chapter=99#p1570">Hazzard pp. 1570–1574</a> (<a href="?chapter=99#book-table-99-7">Table 99-7</a>, <a href="?chapter=99#book-table-99-8">Table 99-8</a>, <a href="?chapter=99#book-figure-99-8">Figure 99-8</a>); NICE CG173; ADA Standards of Care 2026, sections 10, 12 and 13</p>
+<p class="section-sources">Sources: <a href="?chapter=99#p1570">Hazzard pp. 1570–1574</a> (<a href="?chapter=99#book-table-99-7">Table 99-7</a>, <a href="?chapter=99#book-table-99-8">Table 99-8</a>, <a href="?chapter=99#book-figure-99-8">Figure 99-8</a>); ADA Standards of Care 2026, sections 10, 12 and 13</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-2d103bb25f66fd57f375f554,mcq-d3d6c26e0d495cd5b61653e7,mcq-2816a676311ac49e2dafcfb5">Asked 3x · 2026, 2025, 2024</a></p>
 
 ## Monitoring, exercise, and nutrition
@@ -396,9 +398,9 @@ Keep **carbohydrate meal timing** consistent on insulin, add omega-3 fats, and l
 | Resistance and balance | Resistance ≥2 times/week + balance | Adapt for neuropathy, foot ulcers, and joints |
 | Weight and nutrition | 5%–7% loss if healthier overweight/obese | Never restrict calories in frail or poor health |
 
-> Current practice (not the book): Ensure at least 1.0 g/kg daily of protein in all older adults, especially frail or multimorbid patients at risk of malnutrition (ESPEN geriatrics nutrition guideline). Pair nutrition with aerobic, weight-bearing, and resistance training.
+> Current practice (not the book): Eat ≥0.8 g/kg/day of protein, or higher to restore lean mass. Pair nutrition with aerobic, weight-bearing, and resistance training.
 
-<p class="section-sources">Sources: <a href="?chapter=99#p1574">Hazzard pp. 1574–1576</a> (<a href="?chapter=99#book-table-99-9">Table 99-9</a>, <a href="?chapter=99#book-table-99-10">Table 99-10</a>); ESPEN 2022 geriatrics nutrition guideline; ADA Standards of Care 2026, sections 10 and 13</p>
+<p class="section-sources">Sources: <a href="?chapter=99#p1574">Hazzard pp. 1574–1576</a> (<a href="?chapter=99#book-table-99-9">Table 99-9</a>, <a href="?chapter=99#book-table-99-10">Table 99-10</a>); ADA Standards of Care 2026, sections 10 and 13</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;q=mcq-00447e6d3dddf948ba023322">Asked 1x · 2026</a></p>
 
 ## Glucose-lowering medications and insulin therapy
@@ -498,8 +500,6 @@ Because **the kidney partly clears insulin** and sulfonylureas, renal insufficie
 - **Organ failure:** impaired renal drug clearance and severe liver failure limiting glucose output.
 - **Sensory and physical barriers:** poor vision or hearing, cognitive decline, and reduced dexterity or mobility.
 - **Behavioral triggers:** poor or irregular nutrition, alcohol, sedatives, and polypharmacy.
-
-![Table 99-15: Risk factors for hypoglycemia in older diabetic patients (p. 1584)](hazzard8e_ch99_table99-15_p1584.webp)
 
 > Current practice (not the book): Classify hypoglycemia as Level 1 (54 to <70 mg/dL) and Level 2 (<54 mg/dL). Level 3 is a severe event requiring assistance regardless of glucose.
 
@@ -694,7 +694,7 @@ Table 99-6 (p. 1571): the three health groups with their criteria, and fasting, 
 
 <details class="study-self-check" data-check-key="99s:recall-7"><summary>In the Diabetes Prevention Program, how did intensive lifestyle intervention compare with metformin in participants older than 60 years?</summary>
 
-<strong>Lifestyle outperformed metformin in older adults</strong>: achieving 5%–7% weight loss reduced diabetes progression [<a href="?chapter=99#p1565">p. 1565</a>]. Over 3 years, lifestyle cut progression over 70% after age 60 [<a href="?chapter=99#p1566">p. 1566</a>]. Protection persisted during 15 years of follow-up [<a href="?chapter=99#p1566">p. 1566</a>]. Onset was delayed ~4 years compared with placebo [<a href="?chapter=99#p1566">p. 1566</a>].
+<strong>Lifestyle outperformed metformin after 60</strong>: 5%–7% weight loss cut diabetes over 70% (3 years) and delayed onset ~4 years (15 years), boosting insulin sensitivity. (<a href="?chapter=99#p1565">p. 1565</a>)
 
 </details>
 
@@ -706,7 +706,7 @@ Table 99-6 (p. 1571): the three health groups with their criteria, and fasting, 
 
 <details class="study-self-check" data-check-key="99s:recall-9"><summary>Why are statins recommended for most older adults with diabetes, and how has the blood pressure target shifted in ADA 2026?</summary>
 
-<strong>Statins benefit within 1–2 years</strong> unless end-stage [<a href="?chapter=99#p1571">p. 1571</a>]. Current guidance estimates statin time to benefit at 2.5 years. Hazzard targets BP &lt;140/90 mm Hg in most older adults [<a href="?chapter=99#p1572">p. 1572</a>]. High-risk patients may consider a 130/80 mm Hg target [<a href="?chapter=99#p1572">p. 1572</a>]. Current practice targets BP &lt;130/80 mm Hg for healthy and complex/intermediate groups when safe, reducing vascular events.
+<strong>Statins benefit within 1–2 years</strong> (2.5y, ADA 2026) unless end-stage; BP target tightened from &lt;140/90 to &lt;130/80 mm Hg when safe, reducing vascular events. (<a href="?chapter=99#p1571">p. 1571</a>)
 
 </details>
 

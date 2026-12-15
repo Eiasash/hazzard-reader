@@ -12900,7 +12900,7 @@
     "id": "ch99-study-recall-7",
     "chapter": "99",
     "front": "In the Diabetes Prevention Program, how did intensive lifestyle intervention compare with metformin in participants older than 60 years?",
-    "back": "Lifestyle outperformed metformin in older adults: achieving 5%–7% weight loss reduced diabetes progression [p. 1565]. Over 3 years, lifestyle cut progression over 70% after age 60 [p. 1566]. Protection persisted during 15 years of follow-up [p. 1566]. Onset was delayed ~4 years compared with placebo [p. 1566].",
+    "back": "Lifestyle outperformed metformin after 60: 5%–7% weight loss cut diabetes over 70% (3 years) and delayed onset ~4 years (15 years), boosting insulin sensitivity. (p. 1565)",
     "questionIds": [],
     "recallKeys": [
       "99s:recall-7"
@@ -12926,7 +12926,7 @@
     "id": "ch99-study-recall-9",
     "chapter": "99",
     "front": "Why are statins recommended for most older adults with diabetes, and how has the blood pressure target shifted in ADA 2026?",
-    "back": "Statins benefit within 1–2 years unless end-stage [p. 1571]. Current guidance estimates statin time to benefit at 2.5 years. Hazzard targets BP <140/90 mm Hg in most older adults [p. 1572]. High-risk patients may consider a 130/80 mm Hg target [p. 1572]. Current practice targets BP <130/80 mm Hg for healthy and complex/intermediate groups when safe, reducing vascular events.",
+    "back": "Statins benefit within 1–2 years (2.5y, ADA 2026) unless end-stage; BP target tightened from <140/90 to <130/80 mm Hg when safe, reducing vascular events. (p. 1571)",
     "questionIds": [],
     "recallKeys": [
       "99s:recall-9"
@@ -13213,20 +13213,20 @@
     "id": "ch51-study-recall-1",
     "chapter": "51",
     "front": "How does the WHO classify DXA T-scores, why is the T-score (not Z-score) used in older adults, and what share of hip fractures occur above the osteoporosis threshold?",
-    "back": "World Health Organization (WHO) dual-energy x-ray absorptiometry (DXA) T-score categories: normal >−1, osteopenia ≤−1 but >−2.5, osteoporosis ≤−2.5, and severe osteoporosis ≤−2.5 plus a fragility fracture [p. 760]. WHO criteria use T-scores referenced to young-adult peak bone mineral density (BMD) [p. 759]. Z-scores instead compare results with an age- and sex-matched reference population. Greater than 50% of all hip fractures occur at T-scores better than −2.5 [p. 759].",
+    "back": "Normal ≥−1.0, osteopenia <−1.0 to >−2.5, osteoporosis ≤−2.5 (severe adds fragility fracture); young-adult T-scores expose age-related loss, yet >50% of hip fractures occur >−2.5. (p. 759)",
     "questionIds": [],
     "recallKeys": [
       "51s:recall-1"
     ],
     "fromRecall": true,
-    "anchor": "p760",
-    "page": 760
+    "anchor": "p759",
+    "page": 759
   },
   {
     "id": "ch51-study-recall-2",
     "chapter": "51",
     "front": "How long do cortical and trabecular resorption and a full bone remodeling cycle last, and how do RANKL, osteoprotegerin, and sclerostin regulate bone cells?",
-    "back": "Resorption lasts ~30 days in cortical bone [p. 762]. Trabecular resorption lasts ~43 days [p. 762]. The full remodeling cycle lasts 6–9 months [p. 763]. RANKL activates osteoclasts (blocked by the osteoprotegerin decoy receptor) [p. 764]. Sclerostin inhibits Wnt osteoblast formation [p. 762].",
+    "back": "~30 days cortical, 43 trabecular resorption; 6–9 months remodeling; RANKL drives osteoclasts (blocked by OPG decoy), while sclerostin inhibits Wnt osteoblast formation. (p. 762)",
     "questionIds": [],
     "recallKeys": [
       "51s:recall-2"
@@ -13265,7 +13265,7 @@
     "id": "ch51-study-recall-5",
     "chapter": "51",
     "front": "Which fragility fractures trigger osteoporosis pharmacotherapy without requiring a DXA scan first, and what is the first-year repeat fracture risk?",
-    "back": "Wrist, vertebral, or hip fragility fractures warrant therapy without BMD testing [p. 768]. Overall repeat fracture risk within the first year is 20% [p. 768].",
+    "back": "Hip, vertebral, or wrist fragility fractures warrant therapy without DXA (or osteopenic pelvis, proximal humerus) because first-year repeat fracture risk is 20%. (p. 768)",
     "questionIds": [],
     "recallKeys": [
       "51s:recall-5"
@@ -13382,20 +13382,20 @@
     "id": "ch51-study-recall-14",
     "chapter": "51",
     "front": "How is osteonecrosis of the jaw defined, and how do you recognize and evaluate a suspected atypical femoral fracture?",
-    "back": "ONJ is exposed, necrotic maxillofacial bone that does not heal within 8 weeks [p. 777]. AFFs are transverse/short oblique lateral subtrochanteric or diaphyseal stress fractures with cortical thickening [p. 777]. Evaluate thigh or groin pain with an X-ray [p. 776]. A bone scan or MRI may be needed [p. 776].",
+    "back": "ONJ: exposed necrotic jawbone unhealed ≥8 weeks; AFF: lateral transverse subtrochanteric/diaphyseal stress fracture (cortical thickening); evaluate thigh/groin pain with bilateral femur X-rays (then MRI). (p. 776)",
     "questionIds": [],
     "recallKeys": [
       "51s:recall-14"
     ],
     "fromRecall": true,
-    "anchor": "p777",
-    "page": 777
+    "anchor": "p776",
+    "page": 776
   },
   {
     "id": "ch51-study-recall-15",
     "chapter": "51",
     "front": "When is a bisphosphonate drug holiday considered, and what are Hazzard's vitamin D repletion thresholds and first-line drugs in nursing homes?",
-    "back": "Consider a bisphosphonate holiday after 3–5 years in low- or moderate-risk patients [p. 777]. Nursing-home residents should receive ≥800 IU/day vitamin D plus 1,200 mg/day calcium [p. 778]. If 25(OH) vitamin D is ≤50 nmol/L, start 2,000 IU/day [p. 778]. If ≤30 nmol/L, give a 50,000 IU loading dose then 3,000–4,000 IU/day [p. 778]. Bisphosphonates are first-line, with IV dosing improving adherence [p. 778].",
+    "back": "Holiday at 3–5 yr (low/moderate risk); nursing homes: ≥800 IU D, 1,200 mg Ca (≤50 nmol/L→2,000; ≤30→50,000 load, 3,000–4,000), bisphosphonates first-line (IV aids adherence). (p. 777)",
     "questionIds": [],
     "recallKeys": [
       "51s:recall-15"
@@ -15475,7 +15475,7 @@
     "id": "ch65-study-recall-2",
     "chapter": "65",
     "front": "Which two core features distinguish geriatric depression when unmet basic needs dominate the presentation?",
-    "back": "Anhedonia (lost interest/pleasure) and hopelessness erode motivation, though urgent safety or physiological deficits (food, shelter, critical medicines) usually outweigh treating depression alone. [pp. 1008–1009]",
+    "back": "Anhedonia (lost interest/pleasure) and hopelessness erode motivation, though urgent safety or physiological deficits (food, shelter, critical medicines) usually outweigh treating depression alone. (p. 1008)",
     "questionIds": [],
     "recallKeys": [
       "65s:recall-2"
@@ -15501,14 +15501,14 @@
     "id": "ch65-study-recall-4",
     "chapter": "65",
     "front": "How do Patient Health Questionnaire-9 (PHQ-9) severity bands and diagnostic counting rules differ, and what defines probable dysthymia?",
-    "back": "0–4, 5–9, ≥10 grade severity; diagnosis counts items 1–8 ≥2, item 9 ≥1, item 10 impairment; dysthymia needs 3–4 symptoms including item 2 (2 years). [pp. 1011–1012]",
+    "back": "0–4, 5–9, ≥10 grade severity; diagnosis counts items 1–8 ≥2, item 9 ≥1, item 10 impairment; dysthymia needs 3–4 symptoms including item 2 (2 years). (p. 1010)",
     "questionIds": [],
     "recallKeys": [
       "65s:recall-4"
     ],
     "fromRecall": true,
-    "anchor": "p1011",
-    "page": 1011
+    "anchor": "p1010",
+    "page": 1010
   },
   {
     "id": "ch65-study-recall-5",
@@ -15579,7 +15579,7 @@
     "id": "ch65-study-recall-10",
     "chapter": "65",
     "front": "Why does Hazzard advise against antidepressants for minor/subsyndromal depression or routinely in dementia?",
-    "back": "Evidence shows no benefit in minor depression and questionable efficacy generally in dementia; favor nonpharmacologic care, watchful waiting, and caregiver support, reserving trials for comorbid major depression and discontinuing if no measurable benefit. [pp. 1012, 1015]",
+    "back": "Evidence shows no benefit in minor depression and questionable efficacy generally in dementia; favor nonpharmacologic care, watchful waiting, and caregiver support, reserving trials for comorbid major depression and discontinuing if no measurable benefit. (p. 1012)",
     "questionIds": [],
     "recallKeys": [
       "65s:recall-10"
@@ -15592,7 +15592,7 @@
     "id": "ch65-study-recall-11",
     "chapter": "65",
     "front": "How long do most antidepressants take for measurable effect, why does slow up-titration help, and which side effect do patients most often withhold?",
-    "back": "Antidepressants typically take 6 to 8 weeks for a measurable effect [p. 1014]. Slow up-titration improves adherence through more personalized attention and fewer side effects [p. 1015]. Patients are reluctant to report side effects—especially sexual dysfunction—unless asked, and may simply stop the medication instead [p. 1015].",
+    "back": "Effect takes 6–8 weeks; slow titration boosts adherence; sexual dysfunction is withheld because personalized attention and fewer side effects prevent unannounced stopping. (p. 1014)",
     "questionIds": [],
     "recallKeys": [
       "65s:recall-11"
@@ -15605,7 +15605,7 @@
     "id": "ch65-study-recall-12",
     "chapter": "65",
     "front": "What are the typical SSRI/SNRI discontinuation symptoms, and why is distinguishing them from relapse critical?",
-    "back": "Flu-like/GI symptoms, dizziness/vertigo, sweating, chills, insomnia, vivid dreams, depressed mood, numbness, shock-like sensations; misreading them as relapse causes unnecessary tests, ineffective therapy, and higher costs. [pp. 1015–1016]",
+    "back": "Flu-like/GI symptoms, dizziness/vertigo, sweating, chills, insomnia, vivid dreams, depressed mood, numbness, shock-like sensations; misreading them as relapse causes unnecessary tests, ineffective therapy, and higher costs. (p. 1015)",
     "questionIds": [],
     "recallKeys": [
       "65s:recall-12"
@@ -15631,7 +15631,7 @@
     "id": "ch65-study-recall-14",
     "chapter": "65",
     "front": "What four elements are the minimum suicide risk assessment in depressed older adults, and which findings signal especially high immediate risk?",
-    "back": "Assess suicidal thoughts, intent, plans, and lethal means; a rehearsed or near-action plan (especially with a firearm) and command hallucinations signal especially high risk, while uncontrolled pain is a suicide risk factor (especially in older men). [pp. 1008, 1018]",
+    "back": "Assess suicidal thoughts, intent, plans, and lethal means; rehearsed plans, firearms, uncontrolled pain (older men), or command hallucinations signal urgent risk (means removal/hospitalization). (p. 1008)",
     "questionIds": [],
     "recallKeys": [
       "65s:recall-14"
@@ -15644,7 +15644,7 @@
     "id": "ch65-study-recall-15",
     "chapter": "65",
     "front": "When should older adults be referred to general versus geriatric psychiatry, and what nonpharmacologic care helps in long-term care?",
-    "back": "General: non-response, worsening, ECT, augmentation; geriatric: medical complexity, cognitive impairment, bipolar, psychosis. In long-term care, use choices, quiet, socialization, caregiver support, and reminiscence therapy first. [pp. 1018–1019]",
+    "back": "General: non-response, worsening, ECT, augmentation; geriatric: medical complexity, cognitive impairment, bipolar, psychosis. In long-term care, use choices, quiet, socialization, caregiver support, and reminiscence therapy first. (p. 1018)",
     "questionIds": [],
     "recallKeys": [
       "65s:recall-15"
@@ -30553,20 +30553,20 @@
     "id": "ch21-study-15",
     "chapter": "21",
     "front": "Why must clinicians separate subjective loneliness from living alone or raw contact frequency?",
-    "back": "Living alone or raw contact frequency does not prevent subjective loneliness: in Israel, 86.8% of adults aged 65+ have friends to meet or talk with by phone (2020–2022 Central Bureau of Statistics Social Survey). Yet 26.6% of Israelis aged 65+ still feel lonely occasionally or often (2022–2024 Central Bureau of Statistics Social Survey). Support patients in maintaining connections and healthy behaviors [p. 299].",
+    "back": "Cohabitation or frequent contact does not prevent subjective loneliness (26.6% of Israelis aged 65+ feel lonely, Brookdale 2025); ask if relationships feel meaningful and address hearing or mobility barriers. (pp. 298–300)",
     "questionIds": [],
     "recallKeys": [
       "21s:15"
     ],
     "fromRecall": true,
-    "anchor": "p299",
-    "page": 299
+    "anchor": "p298",
+    "page": 298
   },
   {
     "id": "ch21-study-16",
     "chapter": "21",
     "front": "How do informal advance care planning conversations differ from completed legal documents?",
-    "back": "Informal talks share preferences; legal documents formalize directives and surrogates; encourage and facilitate both discussions and documentation, and remind patients to review plans regularly [pp. 294–295].",
+    "back": "Informal talks share preferences; legal documents formalize directives and surrogates, so facilitate both because barriers stall completion and surrogates must locate documents. (pp. 294–295)",
     "questionIds": [],
     "recallKeys": [
       "21s:16"
