@@ -18102,6 +18102,24 @@
       "locator": "p. 1048",
       "sha256": "4ed1c28806d54e65e4c452c5adc6d204ebde8ac34000f903a8ece63506b3271f",
       "source": "Harrison 22e"
+    },
+    "study/54s/sentence/7794e8007ce179891d16@7794e8007ce179891d160aa9366f9c8a4717c2813efa2b1b64ecd2bdb5afabd5": {
+      "source": "Harrison 22e",
+      "locator": "p. 3206",
+      "firstSix": "To avoid exercise-related hyper or hypoglycemia",
+      "sha256": "66ba3bd05aa29d7185558c42ea464e750e056595a2429e18f37c85436d3a1220"
+    },
+    "study/55s/sentence/4bf4d50b141bbb932044@4bf4d50b141bbb932044598f24d892ef6000edce0c9d9bda58506b458da2bd73": {
+      "source": "guidelines/MoH-MR-04-2009-geriatric-rehabilitation-circular-Hebrew.pdf",
+      "locator": "PDF p. 4",
+      "firstSix": "5.3 JJמצביםJשאינםJמונעיםJואינםJJדוחיםJטיפולJשיקומי א.JJ פצעJלחץJJאשרJלאJמונעJאתJביצועJטיפולJשיקומיJאיננוJמהווהJהתוויתJנגד להפניהJלמסגרתJשיקומית",
+      "sha256": "8674781637d480038204e2a36402fd3ff7c0cde38e6585bd30a9d352113d2114"
+    },
+    "study/60s/sentence/e90cfdefe0fe9e5eaf81@e90cfdefe0fe9e5eaf81360165cb24c378b351ba2274c93d4a74195d97fde71f": {
+      "source": "exam-cited/Medications - Beers Criteria 2019 (old, replaced by 2023).pdf",
+      "locator": "PDF p. 13",
+      "firstSix": "Use with caution in adults 75",
+      "sha256": "d69e9fbdf9511d7c7f4281c4819ac5c29ab28cc3143037c68475b414f343d007"
     }
   },
   "corrections": {
@@ -21778,8 +21796,8 @@
       "change": "a9fc6efee92ec2f350d2a8f86b8e4e671f32bc60a7f7cc0b2493e11795ab53cf"
     },
     "study/55s": {
-      "issue": "numbers-n1#3/35/36/37/38/39/40/112/113/114",
-      "change": "36615eef8f3e53c3a7199e1618f0f44e151588adae131adb77f50ea083b778c5"
+      "issue": "r3-mem#6",
+      "change": "17c16151d0b61a719e92862057c891f844209e884d01acf9bf53c2a19ba0826f"
     },
     "study/58s": {
       "issue": "numbers-n1#41/42/116/117",
@@ -22506,8 +22524,8 @@
       "change": "0a2bc4464766279924389beb4d1e8d3968bcf62994106358bfa66347e586590f"
     },
     "study/54s": {
-      "issue": "numbers-n3#67/68/69/70/71",
-      "change": "9a48b5f281748565fe527b2d2d8ccd9bcd45904b8df39402f2e6ea8fd1fb80f8"
+      "issue": "r3-mem#4",
+      "change": "6479a6e0c311edaf446589588957428bbacb89c38c4019950e802568ee5ea0ca"
     },
     "study/57s": {
       "issue": "numbers-n3#72/73/74/75/76",
@@ -23216,6 +23234,10 @@
     "question/pq-eac16bcf27d327fc": {
       "issue": "depfix#22",
       "change": "0a910edb95d1660e4bc3f7c174a03d58a7ec851102b4ea25a6b35fdba2ca9360"
+    },
+    "study/60s": {
+      "issue": "r3-mem#0",
+      "change": "930ef3506c817ce4a5594008b398c2c37e4ebff8f393ebda41031b0e837a51a6"
     }
   }
 }
