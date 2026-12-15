@@ -174,14 +174,14 @@ window.HazzardMCQView = function({chapter,viewport,readerScroll,onShow,onNotes,o
     // by the picker (HazzardMCQ.pick 'set': unanswered only, or Redo these; fresh order) and kept for this sitting in history.
     const practiceSetRun=!mockMode&&!reviewMode&&params.get('set')==='1';
     // setOpenWork: the Saved and Weak spots filters start open work, as the Questions panel counts it.
-    let setPool=null,setAllAnswered=false,setOpenWork={};
+    let setPool=null,setAllAnswered=false,setOpenWork={allowDue:false};
     const browsing=!mockMode&&!reviewMode&&!conceptsMode&&!conceptCardId&&!params.has('q')&&!location.hash&&
       (params.has('browse')||!['session','sitting','practiceResume','openFilters','startPractice','focus','quick','saved','concepts','concept','today'].some(k=>params.has(k))&&
         (!bankMode||(!history.state?.mcqView?.id&&!history.state?.hazzardPracticeTab?.id&&!(history.state?.hazzardSnapshot?.mcq?.id&&!history.state?.hazzardSnapshot?.mcq?.browsing))));
      let directoryRows=null,directoryRemember,directoryMembers;
     function directoryURL(){
       const url=new URL(location.href);
-      for(const key of ['q','from','set','redoSet','practiceResume','openFilters','startPractice','answerHighlight','focus','quick','session','sitting','saved','concepts','concept','today'])url.searchParams.delete(key);
+      for(const key of ['q','from','set','redoSet','practiceResume','openFilters','startPractice','answerHighlight','errorNote','focus','quick','session','sitting','saved','concepts','concept','today'])url.searchParams.delete(key);
       url.searchParams.set('browse','1');url.hash='';
       if(bankMode)HazzardRouter.canonical(url);
       return url.search+url.hash;
@@ -203,7 +203,7 @@ window.HazzardMCQView = function({chapter,viewport,readerScroll,onShow,onNotes,o
       if(!freshSitting()||params.get('redoSet')==='1'||setAllAnswered)return;
       const list=visible(),pending=list.filter(q=>!retryAnswers.has(q.id));
       if(!pending.length)return;
-      const ready=new Set(pick('ready',{rows:pending,answers,allowDue:savedOnly}).map(q=>q.id));
+      const ready=new Set(pick('ready',{rows:pending,answers,allowDue:savedOnly||setOpenWork.allowDue}).map(q=>q.id));
       if(ready.size===pending.length)return;
       const at=list[position]?.id;
       for(const q of pending)if(!ready.has(q.id))clearedSlots.add(q.id);
@@ -1494,7 +1494,7 @@ window.HazzardMCQView = function({chapter,viewport,readerScroll,onShow,onNotes,o
           if(lifetime.signal.aborted)return;
           if(browsing){
             loaded=true;host.classList.add('is-directory');onHeader?.(bankMode?'Questions':null,!bankMode&&candidates.length>0);
-             directoryRemember=directory.mount(host,candidates,{chapter,topics:bankMode?directory.topicOptions(candidates,bookChapters,directoryMembers):[],members:directoryMembers,answers,saved:readSaved(),signal:lifetime.signal});
+             directoryRemember=directory.mount(host,candidates,{chapter,topics:bankMode?directory.topicOptions(bookChapters):[],members:directoryMembers,answers,saved:readSaved(),signal:lifetime.signal});
              search.restore();return;
            }
            const prior=directoryPick?history.state?.directorySession:null;
@@ -1507,7 +1507,7 @@ window.HazzardMCQView = function({chapter,viewport,readerScroll,onShow,onNotes,o
              const weak=selection.mode==='weak'?await directory.weakSpots(candidates,selection,directoryMembers,answers):null;
              if(lifetime.signal.aborted)return;
              const rows=directory.selected(candidates,selection,directoryMembers,null,answers,weak?.ids);
-             if(directoryRun){setPool=rows;setOpenWork={retry:selection.mode==='saved'||selection.mode==='weak',allowDue:selection.mode==='saved'};}
+             if(directoryRun){setPool=rows;setOpenWork=directory.openWork(selection.mode);}
              else{directoryRows=rows;HazzardScreenResume.keep({directorySession:rows.map(q=>q.id)});}
            }
         }
