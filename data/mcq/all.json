@@ -2824,7 +2824,7 @@
       1
     ],
     "t": "2020-Subspec",
-    "explanation": "**A displaced femoral-neck fracture in an older walker usually calls for prompt joint replacement. The aim is to restore mobility close to the previous level.**\n\n**A. רדוקציה של השבר בחדר ניתוח והשכבה עם מתיחה ל- 3 שבועות.** Nonoperative management with prolonged bed rest carried a 3.8 times higher risk of death at 30 days, with 73% absolute mortality, compared with early mobilization.\n**B. ניתוח arthroplasty, תוך עד 48 שעות מהנפילה, וניוד מוקדם.** Displacement threatens the lateral circumflex femoral artery supplying the femoral head, risking avascular necrosis and nonunion. Arthroplasty is preferred at age 65 or older and lowers reoperation risk with a relative risk of 0.23, performed within 48 hours.\n**C. בשל מגבלת ניידות מלפני הנפילה מומלץ להימנע מניתוח, מומלצת פיזיותרפיה וניוד מוקדם ככל האפשר.** Nonoperative care carried four times the 1-year mortality and three times the 2-year mortality compared with surgery, and his preoperative walker use supports restoring mobility.\n**D. ניתוח מיסמור תוך לשדי (intramedullary nails).** Intramedullary nails are standard for unstable intertrochanteric and subtrochanteric fractures, where they lower nonunion and reoperation rates. His fracture lies at the femoral neck, where joint replacement avoids reliance on bone healing.\n\nTrap: A walker and residual weakness can suggest little prospect of recovery. Walking with assistance was still useful function worth preserving.\n\nReference · Bhandari and Swiontkowski, Management of Acute Hip Fracture, NEJM 2017, PDF pp. 2, 5, 7–8.",
+    "explanation": "**A displaced femoral-neck fracture in an older walker usually calls for prompt joint replacement. The aim is to restore mobility close to the previous level.**\n\n**A. רדוקציה של השבר בחדר ניתוח והשכבה עם מתיחה ל- 3 שבועות.** Nonoperative management with prolonged bed rest carried a 3.8 times higher risk of death at 30 days, with 73% absolute mortality, compared with early mobilization.\n**B. ניתוח arthroplasty, תוך עד 48 שעות מהנפילה, וניוד מוקדם.** Displacement threatens the lateral circumflex femoral artery supplying the femoral head, risking avascular necrosis and nonunion. Arthroplasty is preferred at age 65 or older and lowers reoperation risk with a relative risk of 0.23, performed within 48 hours.\n**C. בשל מגבלת ניידות מלפני הנפילה מומלץ להימנע מניתוח, מומלצת פיזיותרפיה וניוד מוקדם ככל האפשר.** Nonoperative care carried four times the 1-year mortality and three times the 2-year mortality compared with surgery, and his preoperative walker use supports restoring mobility.\n**D. ניתוח מיסמור תוך לשדי (intramedullary nails).** Intramedullary nails are standard for unstable intertrochanteric and subtrochanteric fractures. His fracture lies at the femoral neck, where joint replacement avoids reliance on bone healing.\n\nTrap: A walker and residual weakness can suggest little prospect of recovery. Walking with assistance was still useful function worth preserving.\n\nReference · Bhandari and Swiontkowski, Management of Acute Hip Fracture, NEJM 2017, PDF pp. 2, 5, 7–8.",
     "ref": "Management of Acute Hip Fracture",
     "images": [
       "data/mcq/images/3e5e9b0b2804efc3be1e.png"
@@ -2865,7 +2865,7 @@
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". ניתוח מיסמור תוך לשדי (intramedullary nails).** Intramedullary nails are standard for unstable intertrochanteric and subtrochanteric fractures, where they lower nonunion and reoperation rates. His fracture lies at the femoral neck, where joint replacement avoids reliance on bone healing."
+          "body": ". ניתוח מיסמור תוך לשדי (intramedullary nails).** Intramedullary nails are standard for unstable intertrochanteric and subtrochanteric fractures. His fracture lies at the femoral neck, where joint replacement avoids reliance on bone healing."
         }
       ]
     ],
@@ -12066,7 +12066,7 @@
       2
     ],
     "t": "2021-Dec-Subspec",
-    "explanation": "**Undernutrition can impair vaccine responses even before nutritional deficits become severe.**\n\n**A. חסר ויטמין B12 גורם לירידה בתגובה לחיסון ל- pneumococcus.** Older patients with a low vitamin B12 level made weaker antibodies to the pneumococcal polysaccharide vaccine than matched patients with a normal level, independent of age.\n**B. עליה ביצור IL2 מתאי T גורמת לירידה בתגובה שלהם.** Intestinal immunity shifts with aging through decreased interleukin-2 release and reduced T-cell immunity. Decreases in naive T-cell subsets reduce diversity in the T-cell pool and impair responses to specific antigen, rather than excess cytokine stimulation.\n**C. בירידה ברמת אלבומין מתחת ל-3 גרם/ד\"ל מתחילים לראות ירידה בתגובה לחיסונים.** In older outpatients, reduced vaccine responses occur with mild protein-energy malnutrition at serum albumin of 3.0 to 3.5 g/dL, before falling below 3 g/dL. Protein-energy malnutrition affects 30% to 60% of older hospitalized adults and raises infection and mortality risk.\n**D. עודף ויטמין D מעלה סיכון לזיהומים בדרכי הנשימה.** Vitamin D deficiency, rather than excess, is linked to infection risk including tuberculosis and Clostridioides difficile.\n\nTrap: Vitamin D excess is tempting because vitamin D is linked to infection risk, but deficiency rather than excess carries that link.\n\nKey note: The key accepts א, ג. The published key gives credit for multiple answers. Low vitamin B12 has been linked to a weaker pneumococcal antibody response. Vaccine responses can already decline at an albumin of 3.0 to 3.5 g/dL, before it falls below 3.\n\nReference · Hazzard 8e, pp. 1301, 1668. Fata et al., Ann Intern Med 1996;124:299–304.",
+    "explanation": "**Undernutrition can impair vaccine responses even before nutritional deficits become severe.**\n\n**A. חסר ויטמין B12 גורם לירידה בתגובה לחיסון ל- pneumococcus.** Older patients with a low vitamin B12 level made weaker antibodies to the pneumococcal polysaccharide vaccine than matched patients with a normal level, independent of age.\n**B. עליה ביצור IL2 מתאי T גורמת לירידה בתגובה שלהם.** Intestinal immunity shifts with aging through decreased interleukin-2 release and reduced T-cell immunity.\n**C. בירידה ברמת אלבומין מתחת ל-3 גרם/ד\"ל מתחילים לראות ירידה בתגובה לחיסונים.** In older outpatients, reduced vaccine responses occur with mild protein-energy malnutrition at serum albumin of 3.0 to 3.5 g/dL, before falling below 3 g/dL.\n**D. עודף ויטמין D מעלה סיכון לזיהומים בדרכי הנשימה.** Vitamin D deficiency, rather than excess, is linked to infection risk.\n\nTrap: Vitamin D excess is tempting because vitamin D is linked to infection risk, but deficiency rather than excess carries that link.\n\nKey note: The key accepts א, ג. The published key gives credit for multiple answers. Low vitamin B12 has been linked to a weaker pneumococcal antibody response. Vaccine responses can already decline at an albumin of 3.0 to 3.5 g/dL, before it falls below 3.\n\nReference · Hazzard 8e, pp. 1301, 1668. Fata et al., Ann Intern Med 1996;124:299–304.",
     "ref": "Hazzard 7e · p. 1943-1945",
     "images": [],
     "topic": 27,
@@ -12103,21 +12103,21 @@
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". עליה ביצור IL2 מתאי T גורמת לירידה בתגובה שלהם.** Intestinal immunity shifts with aging through decreased interleukin-2 release and reduced T-cell immunity. Decreases in naive T-cell subsets reduce diversity in the T-cell pool and impair responses to specific antigen, rather than excess cytokine stimulation."
+          "body": ". עליה ביצור IL2 מתאי T גורמת לירידה בתגובה שלהם.** Intestinal immunity shifts with aging through decreased interleukin-2 release and reduced T-cell immunity."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". בירידה ברמת אלבומין מתחת ל-3 גרם/ד\"ל מתחילים לראות ירידה בתגובה לחיסונים.** In older outpatients, reduced vaccine responses occur with mild protein-energy malnutrition at serum albumin of 3.0 to 3.5 g/dL, before falling below 3 g/dL. Protein-energy malnutrition affects 30% to 60% of older hospitalized adults and raises infection and mortality risk."
+          "body": ". בירידה ברמת אלבומין מתחת ל-3 גרם/ד\"ל מתחילים לראות ירידה בתגובה לחיסונים.** In older outpatients, reduced vaccine responses occur with mild protein-energy malnutrition at serum albumin of 3.0 to 3.5 g/dL, before falling below 3 g/dL."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". עודף ויטמין D מעלה סיכון לזיהומים בדרכי הנשימה.** Vitamin D deficiency, rather than excess, is linked to infection risk including tuberculosis and Clostridioides difficile."
+          "body": ". עודף ויטמין D מעלה סיכון לזיהומים בדרכי הנשימה.** Vitamin D deficiency, rather than excess, is linked to infection risk."
         }
       ]
     ],
@@ -13876,7 +13876,7 @@
       2
     ],
     "t": "2021-Dec-Subspec",
-    "explanation": "**Insulin is partly cleared by the kidney, so reduced renal clearance prolongs its action and raises the risk of hypoglycemia, which aging compounds by blunting glucagon and beta-adrenergic responses.**\n\n**A. ספיגה מואצת של פחמימות במעי.** Hypoglycemia risk rises with poor or irregular meals that deplete liver and muscle glycogen stores, whereas faster carbohydrate absorption raises rather than lowers blood glucose.\n**B. תפקוד beta adrenergic receptor מוגבר.** Aging decreases beta-adrenergic receptor function, weakening the sympathoadrenal catecholamine response that rapidly restores blood glucose.\n**C. ירידה בפינוי אינסולין בכליה.** Because the kidney partly clears exogenous insulin, reduced renal clearance prolongs its glucose-lowering action and often requires substantial dose reductions.\n**D. עליה בהפרשת גלוקגון.** Normal aging blunts glucagon secretion during hypoglycemia and type 2 diabetes impairs it further, removing a key hormonal defense against low glucose.\n\nTrap: Increased glucagon secretion is tempting as a hormone change with age, but glucagon responses fall with age, whereas reduced insulin clearance prolongs insulin action.\n\nReference · Hazzard 8e, ch. 99, p. 1584, Table 99-15.",
+    "explanation": "**Insulin is partly cleared by the kidney, so reduced renal clearance prolongs its action and raises the risk of hypoglycemia, which aging compounds by blunting glucagon and beta-adrenergic responses.**\n\n**A. ספיגה מואצת של פחמימות במעי.** Faster carbohydrate absorption raises rather than lowers blood glucose.\n**B. תפקוד beta adrenergic receptor מוגבר.** Aging decreases beta-adrenergic receptor function, weakening the sympathoadrenal catecholamine response that rapidly restores blood glucose.\n**C. ירידה בפינוי אינסולין בכליה.** Because the kidney partly clears exogenous insulin, reduced renal clearance prolongs its glucose-lowering action and often requires substantial dose reductions.\n**D. עליה בהפרשת גלוקגון.** Normal aging blunts glucagon secretion during hypoglycemia, removing a key hormonal defense against low glucose.\n\nTrap: Increased glucagon secretion is tempting as a hormone change with age, but glucagon responses fall with age, whereas reduced insulin clearance prolongs insulin action.\n\nReference · Hazzard 8e, ch. 99, p. 1584, Table 99-15.",
     "ref": "Hazzard 7e · p. 1663-1664",
     "images": [],
     "topic": 22,
@@ -13899,7 +13899,7 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". ספיגה מואצת של פחמימות במעי.** Hypoglycemia risk rises with poor or irregular meals that deplete liver and muscle glycogen stores, whereas faster carbohydrate absorption raises rather than lowers blood glucose."
+          "body": ". ספיגה מואצת של פחמימות במעי.** Faster carbohydrate absorption raises rather than lowers blood glucose."
         }
       ],
       [
@@ -13920,7 +13920,7 @@
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". עליה בהפרשת גלוקגון.** Normal aging blunts glucagon secretion during hypoglycemia and type 2 diabetes impairs it further, removing a key hormonal defense against low glucose."
+          "body": ". עליה בהפרשת גלוקגון.** Normal aging blunts glucagon secretion during hypoglycemia, removing a key hormonal defense against low glucose."
         }
       ]
     ],
@@ -15641,7 +15641,7 @@
       2
     ],
     "t": "Hazzard",
-    "explanation": "**Instrumental activities of daily living are the tasks of keeping an independent household, such as shopping, meal preparation, driving and handling finances, whereas basic activities are self-care tasks she still manages.** Advanced activities cover societal, community and family roles.\n\n**A. Basic activities of daily living.** Basic activities of daily living encompass fundamental self-care—bathing, dressing, toileting, continence, grooming, feeding, and transferring—all of which she still performs independently.\n**B. Advanced activities of daily living.** Advanced activities of daily living assess societal, community, family, and recreational roles to detect earlier change, whereas her new deficits involve household management.\n**C. Instrumental activities of daily living.** Maintaining an independent household requires shopping, cooking, driving or transit use, housework, medications, and finances, and losing these skills marks early functional disability.\n**D. Physical performance on observed testing.** Observed physical performance tests time or watch task execution to refine prognosis, rather than classifying the household domain she has lost.\n\nTrap: Basic activities of daily living tempt because her decline followed a hospital stay, but she manages her self-care; her losses are household tasks.\n\nReference · Hazzard 8e, ch. 8, p. 123.",
+    "explanation": "**Instrumental activities of daily living are the tasks of keeping an independent household, such as shopping, meal preparation, driving and handling finances, whereas basic activities are self-care tasks she still manages.**\n\n**A. Basic activities of daily living.** Basic activities of daily living encompass fundamental self-care—bathing, dressing, toileting, continence, grooming, feeding, and transferring—all of which she still performs independently.\n**B. Advanced activities of daily living.** Advanced activities of daily living assess societal, community, family, and recreational roles to detect earlier change, whereas her new deficits involve household management.\n**C. Instrumental activities of daily living.** Maintaining an independent household requires shopping, cooking, driving or transit use, housework, medications, and finances, and losing these skills marks early functional disability.\n**D. Physical performance on observed testing.** Observed physical performance tests time or watch task execution to refine prognosis, rather than classifying the household domain she has lost.\n\nTrap: Basic activities of daily living tempt because her decline followed a hospital stay, but she manages her self-care; her losses are household tasks.\n\nReference · Hazzard 8e, ch. 8, p. 123.",
     "ref": "Hazzard 8e, ch. 8, p. 123",
     "images": [],
     "topic": 2,
@@ -15689,7 +15689,7 @@
     ],
     "explanationParts": [
       {
-        "text": "**Instrumental activities of daily living are the tasks of keeping an independent household, such as shopping, meal preparation, driving and handling finances, whereas basic activities are self-care tasks she still manages.** Advanced activities cover societal, community and family roles.\n"
+        "text": "**Instrumental activities of daily living are the tasks of keeping an independent household, such as shopping, meal preparation, driving and handling finances, whereas basic activities are self-care tasks she still manages.**\n"
       },
       {
         "options": [
@@ -26961,7 +26961,7 @@
       1
     ],
     "t": "Hazzard",
-    "explanation": "**Topical anti-inflammatory gels are first-line drug therapy for hand osteoarthritis before oral agents, whereas capsaicin has not shown clear efficacy in the hand.**\n\n**A. Oral ibuprofen as initial systemic anti-inflammatory therapy.** Oral nonsteroidal anti-inflammatory drugs such as ibuprofen are reserved after topical therapy fails or for widespread joints because they raise peptic ulcer, renal, and cardiovascular risks.\n**B. Topical diclofenac sodium gel applied to the affected joints.** Topical diclofenac gel is first-line pharmacologic therapy for hand, knee, and foot osteoarthritis, relieving local pain with a high safety margin and minimal systemic absorption.\n**C. Topical capsaicin cream applied to the affected finger joints.** Topical capsaicin relieves knee and foot pain, but its efficacy in hand osteoarthritis is unproven and application on fingers carries a high risk of eye contamination.\n**D. Oral glucosamine sulfate as disease-modifying hand therapy.** Low-bias trials show glucosamine is no better than placebo, guidelines recommend against it, and no disease-modifying osteoarthritis drug is currently approved.\n\nTrap: Capsaicin is tempting as another topical cream, but it carries eye risk in the hand.\n\nReference · Hazzard 8e, ch. 52, pp. 787–788.",
+    "explanation": "**Topical anti-inflammatory gels are first-line drug therapy for hand osteoarthritis before oral agents, whereas capsaicin has not shown clear efficacy in the hand.**\n\n**A. Oral ibuprofen as initial systemic anti-inflammatory therapy.** Oral nonsteroidal anti-inflammatory drugs such as ibuprofen are reserved after topical therapy fails or for widespread joints because they raise peptic ulcer, renal, and cardiovascular risks.\n**B. Topical diclofenac sodium gel applied to the affected joints.** Topical diclofenac gel is first-line pharmacologic therapy for hand, knee, and foot osteoarthritis, relieving local pain with a high safety margin and minimal systemic absorption.\n**C. Topical capsaicin cream applied to the affected finger joints.** Topical capsaicin relieves knee and foot pain, but its efficacy in hand osteoarthritis is unproven and application on fingers carries a high risk of eye contamination.\n**D. Oral glucosamine sulfate as disease-modifying hand therapy.** Glucosamine is no better than placebo, and no disease-modifying osteoarthritis drug is currently approved.\n\nTrap: Capsaicin is tempting as another topical cream, but it carries eye risk in the hand.\n\nReference · Hazzard 8e, ch. 52, pp. 787–788.",
     "ref": "Hazzard 8e, ch. 52, pp. 787–788",
     "images": [],
     "topic": 16,
@@ -27003,7 +27003,7 @@
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Oral glucosamine sulfate as disease-modifying hand therapy.** Low-bias trials show glucosamine is no better than placebo, guidelines recommend against it, and no disease-modifying osteoarthritis drug is currently approved."
+          "body": ". Oral glucosamine sulfate as disease-modifying hand therapy.** Glucosamine is no better than placebo, and no disease-modifying osteoarthritis drug is currently approved."
         }
       ]
     ],
@@ -31678,7 +31678,7 @@
       2
     ],
     "t": "Hazzard",
-    "explanation": "**Perioperative neurocognitive disorders include delayed neurocognitive recovery, cognitive decline up to 30 days after surgery, and postoperative neurocognitive disorder, decline persisting or diagnosed up to 12 months after.** Normal attention and no fluctuation argue against delirium.\n\n**A. A neurocognitive disorder present before surgery.** Preexisting neurocognitive disorders such as mild cognitive impairment or dementia are already established before surgery, whereas her cognition was documented as normal preoperatively.\n**B. Delirium developing during postoperative recovery.** Postoperative delirium occurs in 13% of orthopedic surgical patients with acute fluctuating inattention and disorganized thinking, both of which are absent here.\n**C. Delayed neurocognitive recovery after surgery.** New cognitive decline emerging up to 30 days postoperatively without delirium defines delayed neurocognitive recovery, aligning with mild cognitive impairment rather than persistent 12-month postoperative disorder.\n**D. Emergence delirium on waking from anesthesia.** Emergence delirium appears immediately on waking from anesthesia and resolves quickly, contrasting with persistent learning and memory decline one week after surgery.\n\nTrap: Postoperative delirium tempts because it is common after hip surgery, but her attention is intact and nothing fluctuates.\n\nReference · Hazzard 8e, p. 389.",
+    "explanation": "**Perioperative neurocognitive disorders include delayed neurocognitive recovery, cognitive decline up to 30 days after surgery, and postoperative neurocognitive disorder, decline persisting or diagnosed up to 12 months after.**\n\n**A. A neurocognitive disorder present before surgery.** Preexisting neurocognitive disorders such as mild cognitive impairment or dementia are already established before surgery, whereas her cognition was documented as normal preoperatively.\n**B. Delirium developing during postoperative recovery.** Postoperative delirium occurs with acute fluctuating inattention and disorganized thinking, both of which are absent here.\n**C. Delayed neurocognitive recovery after surgery.** New cognitive decline emerging up to 30 days postoperatively without delirium defines delayed neurocognitive recovery.\n**D. Emergence delirium on waking from anesthesia.** Emergence delirium appears immediately on waking from anesthesia and resolves quickly, contrasting with persistent learning and memory decline one week after surgery.\n\nTrap: Postoperative delirium tempts because it is common after hip surgery, but her attention is intact and nothing fluctuates.\n\nReference · Hazzard 8e, p. 389.",
     "ref": "Hazzard Ch 28 — ANESTHESIA",
     "images": [],
     "topic": 38,
@@ -31707,14 +31707,14 @@
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Delirium developing during postoperative recovery.** Postoperative delirium occurs in 13% of orthopedic surgical patients with acute fluctuating inattention and disorganized thinking, both of which are absent here."
+          "body": ". Delirium developing during postoperative recovery.** Postoperative delirium occurs with acute fluctuating inattention and disorganized thinking, both of which are absent here."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Delayed neurocognitive recovery after surgery.** New cognitive decline emerging up to 30 days postoperatively without delirium defines delayed neurocognitive recovery, aligning with mild cognitive impairment rather than persistent 12-month postoperative disorder."
+          "body": ". Delayed neurocognitive recovery after surgery.** New cognitive decline emerging up to 30 days postoperatively without delirium defines delayed neurocognitive recovery."
         }
       ],
       [
@@ -31727,7 +31727,7 @@
     ],
     "explanationParts": [
       {
-        "text": "**Perioperative neurocognitive disorders include delayed neurocognitive recovery, cognitive decline up to 30 days after surgery, and postoperative neurocognitive disorder, decline persisting or diagnosed up to 12 months after.** Normal attention and no fluctuation argue against delirium.\n"
+        "text": "**Perioperative neurocognitive disorders include delayed neurocognitive recovery, cognitive decline up to 30 days after surgery, and postoperative neurocognitive disorder, decline persisting or diagnosed up to 12 months after.**\n"
       },
       {
         "options": [
@@ -36011,7 +36011,7 @@
       2
     ],
     "t": "Hazzard",
-    "explanation": "**Moist wound healing re-epithelializes wounds up to 40% faster than leaving them open to air.** Hydrocolloid and foam dressings improve stage 2 healing and are changed every 3 to 5 days.\n\n**A. Dry gauze changed once a day, to cut the pain.** Clinical trials favor moist dressings over any dry gauze because gauze sticks to the wound bed and strips away newly healed tissue on removal.\n**B. Wet-to-moist gauze changed three times a day.** Wet-to-moist gauze is mechanical debridement that traumatizes new granulation and epithelial tissue, causes pain, increases labor time, and is not recommended in guidelines.\n**C. A foam or hydrocolloid changed every few days.** Controlled trials show semi-occlusive hydrocolloid and foam dressings improve stage 2 healing when changed every 3 to 5 days, allowing wound fluid to support epithelial migration.\n**D. Leaving the wound open to air to form a scab.** Wounds left open to air dry out and re-epithelialize slower than moist wounds, delaying closure of a shallow dermal defect.\n\nTrap: Wet-to-moist gauze is tempting as a gentler version of the same dressing, but gauze debridement removes viable tissue and is not recommended.\n\nReference · Hazzard 8e, ch. 46, pp. 692, 693, 696.",
+    "explanation": "**Moist wound healing re-epithelializes wounds up to 40% faster than leaving them open to air.**\n\n**A. Dry gauze changed once a day, to cut the pain.** Gauze sticks to the wound bed and strips away newly healed tissue on removal.\n**B. Wet-to-moist gauze changed three times a day.** Wet-to-moist gauze is mechanical debridement that traumatizes new granulation and epithelial tissue.\n**C. A foam or hydrocolloid changed every few days.** Semi-occlusive hydrocolloid and foam dressings improve stage 2 healing when changed every 3 to 5 days, allowing wound fluid to support epithelial migration.\n**D. Leaving the wound open to air to form a scab.** Wounds left open to air dry out and re-epithelialize slower than moist wounds, delaying closure of a shallow dermal defect.\n\nTrap: Wet-to-moist gauze is tempting as a gentler version of the same dressing, but gauze debridement removes viable tissue and is not recommended.\n\nReference · Hazzard 8e, ch. 46, pp. 692, 693, 696.",
     "ref": "Hazzard 8e, ch. 46, pp. 692, 693, 696",
     "images": [],
     "topic": 10,
@@ -36032,21 +36032,21 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Dry gauze changed once a day, to cut the pain.** Clinical trials favor moist dressings over any dry gauze because gauze sticks to the wound bed and strips away newly healed tissue on removal."
+          "body": ". Dry gauze changed once a day, to cut the pain.** Gauze sticks to the wound bed and strips away newly healed tissue on removal."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Wet-to-moist gauze changed three times a day.** Wet-to-moist gauze is mechanical debridement that traumatizes new granulation and epithelial tissue, causes pain, increases labor time, and is not recommended in guidelines."
+          "body": ". Wet-to-moist gauze changed three times a day.** Wet-to-moist gauze is mechanical debridement that traumatizes new granulation and epithelial tissue."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". A foam or hydrocolloid changed every few days.** Controlled trials show semi-occlusive hydrocolloid and foam dressings improve stage 2 healing when changed every 3 to 5 days, allowing wound fluid to support epithelial migration."
+          "body": ". A foam or hydrocolloid changed every few days.** Semi-occlusive hydrocolloid and foam dressings improve stage 2 healing when changed every 3 to 5 days, allowing wound fluid to support epithelial migration."
         }
       ],
       [
@@ -36059,7 +36059,7 @@
     ],
     "explanationParts": [
       {
-        "text": "**Moist wound healing re-epithelializes wounds up to 40% faster than leaving them open to air.** Hydrocolloid and foam dressings improve stage 2 healing and are changed every 3 to 5 days.\n"
+        "text": "**Moist wound healing re-epithelializes wounds up to 40% faster than leaving them open to air.**\n"
       },
       {
         "options": [
@@ -36195,7 +36195,7 @@
       1
     ],
     "t": "Hazzard",
-    "explanation": "**In ambulant older people who drink enough, a bulk laxative such as psyllium 1 to 3 times daily comes first.** Senna at bedtime is added if symptoms persist.\n\n**A. Daily senna combined with lactulose.** Senna combined with sorbitol or lactulose 30 mL daily is the starting regimen for high-risk patients—bedridden adults, neurologic disease, or prior fecal impaction—rather than active outpatients.\n**B. Daily psyllium as a bulk laxative.** Psyllium increases stool frequency by a mean of 1.4 bowel movements weekly and softens stool safely when fluid intake is adequate, avoiding impaction risk.\n**C. Daily oil-retention rectal enemas.** Daily oil-retention enemas are reserved for colonic fecal impaction with clinical or radiologic obstruction before starting oral laxatives.\n**D. Regular rectal glycerin suppositories.** Regular glycerin suppositories treat rectal outlet delay with retained rectal stool, whereas his rectal examination is unremarkable.\n\nTrap: Senna with lactulose is tempting as a standard regimen, but it is for high-risk patients, whereas he starts on a bulk laxative.\n\nReference · Hazzard 8e, ch. 87, pp. 1375, 1378, Table 87-11.",
+    "explanation": "**In ambulant older people who drink enough, a bulk laxative such as psyllium 1 to 3 times daily comes first.**\n\n**A. Daily senna combined with lactulose.** Senna combined with sorbitol or lactulose 30 mL daily is the starting regimen for high-risk patients—bedridden adults, neurologic disease, or prior fecal impaction—rather than active outpatients.\n**B. Daily psyllium as a bulk laxative.** Psyllium increases stool frequency by a mean of 1.4 bowel movements weekly and softens stool safely when fluid intake is adequate, avoiding impaction risk.\n**C. Daily oil-retention rectal enemas.** Daily oil-retention enemas are reserved for colonic fecal impaction with clinical or radiologic obstruction before starting oral laxatives.\n**D. Regular rectal glycerin suppositories.** Regular glycerin suppositories treat rectal outlet delay with retained rectal stool, whereas his rectal examination is unremarkable.\n\nTrap: Senna with lactulose is tempting as a standard regimen, but it is for high-risk patients, whereas he starts on a bulk laxative.\n\nReference · Hazzard 8e, ch. 87, pp. 1375, 1378, Table 87-11.",
     "ref": "Hazzard 8e, ch. 87, p. 1378, Table 87-11",
     "images": [],
     "topic": 12,
@@ -36244,7 +36244,7 @@
     ],
     "explanationParts": [
       {
-        "text": "**In ambulant older people who drink enough, a bulk laxative such as psyllium 1 to 3 times daily comes first.** Senna at bedtime is added if symptoms persist.\n"
+        "text": "**In ambulant older people who drink enough, a bulk laxative such as psyllium 1 to 3 times daily comes first.**\n"
       },
       {
         "options": [
@@ -37485,7 +37485,7 @@
       0
     ],
     "t": "Hazzard",
-    "explanation": "**Patients with restless legs syndrome should have serum ferritin measured to rule out iron deficiency, and iron is given if ferritin is below 75 mcg/L.**\n\n**A. Serum ferritin level.** Defective iron homeostasis disrupts dopamine signaling, so measuring serum ferritin identifies treatable iron deficiency even when hemoglobin is normal. Severe symptoms with malabsorption may even warrant intravenous iron below 300 mcg/L.\n**B. Thyroid function tests.** Thyroid abnormalities do not drive this circadian, movement-relieved sensory urge, unlike chronic renal failure, iron deficiency, and antidepressant or antihistamine exposure.\n**C. Glycated hemoglobin level.** Although peripheral neuropathy commonly coexists and can mimic restless legs, evening worsening at rest and relief with walking distinguish restless legs syndrome.\n**D. Morning cortisol level.** Morning cortisol testing plays no role in evaluating sensorimotor restlessness or guiding dopaminergic or calcium-channel ligand therapy.\n\nTrap: Glycated hemoglobin is tempting because neuropathy can mimic restless legs, but evening onset and relief with walking make restless legs more likely, and ferritin is what decides on iron treatment.\n\nReference · Hazzard 8e, ch. 44, pp. 651–652.",
+    "explanation": "**Patients with restless legs syndrome should have serum ferritin measured to rule out iron deficiency, and iron is given if ferritin is below 75 mcg/L.**\n\n**A. Serum ferritin level.** Defective iron homeostasis disrupts dopamine signaling, so measuring serum ferritin identifies treatable iron deficiency even when hemoglobin is normal.\n**B. Thyroid function tests.** Thyroid abnormalities do not drive this circadian, movement-relieved sensory urge, unlike chronic renal failure, iron deficiency, and antidepressant or antihistamine exposure.\n**C. Glycated hemoglobin level.** Although peripheral neuropathy commonly coexists and can mimic restless legs, evening worsening at rest and relief with walking distinguish restless legs syndrome.\n**D. Morning cortisol level.** Morning cortisol testing plays no role in evaluating sensorimotor restlessness or guiding dopaminergic or calcium-channel ligand therapy.\n\nTrap: Glycated hemoglobin is tempting because neuropathy can mimic restless legs, but evening onset and relief with walking make restless legs more likely, and ferritin is what decides on iron treatment.\n\nReference · Hazzard 8e, ch. 44, pp. 651–652.",
     "ref": "Hazzard 8e, ch. 44, pp. 651–652",
     "images": [],
     "topic": 13,
@@ -37506,7 +37506,7 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Serum ferritin level.** Defective iron homeostasis disrupts dopamine signaling, so measuring serum ferritin identifies treatable iron deficiency even when hemoglobin is normal. Severe symptoms with malabsorption may even warrant intravenous iron below 300 mcg/L."
+          "body": ". Serum ferritin level.** Defective iron homeostasis disrupts dopamine signaling, so measuring serum ferritin identifies treatable iron deficiency even when hemoglobin is normal."
         }
       ],
       [
@@ -69218,7 +69218,7 @@
       3
     ],
     "t": "AGS Beers 2023",
-    "explanation": "**First-generation antihistamines such as diphenhydramine are highly anticholinergic, with clearance reduced in advanced age, so confusion, dry mouth and constipation follow.**\n\n**A. Peripheral beta-receptor blockade.** Beta-receptor blockade does not produce dry mouth, constipation, and anticholinergic confusion, whereas diphenhydramine carries strong anticholinergic properties with reduced clearance in advanced age.\n**B. Cholinesterase inhibition.** Cholinesterase inhibition raises acetylcholine levels to counter dementia, whereas oral diphenhydramine blocks muscarinic receptors and cumulatively increases delirium, falls, and dementia risk.\n**C. Central alpha-2 receptor stimulation.** Central alpha-2 receptor stimulation lowers sympathetic outflow rather than causing anticholinergic toxidrome, whereas diphenhydramine is a strong Beers-listed anticholinergic to avoid for insomnia.\n**D. Strong anticholinergic activity.** Diphenhydramine combines strong anticholinergic activity with reduced age-related clearance and hypnotic tolerance, directly driving confusion, dry mouth, constipation, and delirium risk.\n\nTrap: Cholinesterase inhibition is tempting as an acetylcholine effect, but it is the opposite action.\n\nReference · AGS Beers Criteria 2023, J Am Geriatr Soc 2023;71, Tables 2 and 7.",
+    "explanation": "**First-generation antihistamines such as diphenhydramine are highly anticholinergic, with clearance reduced in advanced age, so confusion, dry mouth and constipation follow.**\n\n**A. Peripheral beta-receptor blockade.** Beta-receptor blockade does not produce dry mouth, constipation, and anticholinergic confusion.\n**B. Cholinesterase inhibition.** Cholinesterase inhibition raises acetylcholine levels to counter dementia, whereas oral diphenhydramine blocks muscarinic receptors and cumulatively increases delirium, falls, and dementia risk.\n**C. Central alpha-2 receptor stimulation.** Central alpha-2 receptor stimulation lowers sympathetic outflow rather than causing anticholinergic toxidrome.\n**D. Strong anticholinergic activity.** Diphenhydramine combines strong anticholinergic activity with reduced age-related clearance and hypnotic tolerance, directly driving confusion, dry mouth, constipation, and delirium risk.\n\nTrap: Cholinesterase inhibition is tempting as an acetylcholine effect, but it is the opposite action.\n\nReference · AGS Beers Criteria 2023, J Am Geriatr Soc 2023;71, Tables 2 and 7.",
     "ref": "AGS Beers Criteria 2023, J Am Geriatr Soc 2023;71, Tables 2 and 7",
     "images": [],
     "topic": 8,
@@ -69239,7 +69239,7 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Peripheral beta-receptor blockade.** Beta-receptor blockade does not produce dry mouth, constipation, and anticholinergic confusion, whereas diphenhydramine carries strong anticholinergic properties with reduced clearance in advanced age."
+          "body": ". Peripheral beta-receptor blockade.** Beta-receptor blockade does not produce dry mouth, constipation, and anticholinergic confusion."
         }
       ],
       [
@@ -69253,7 +69253,7 @@
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Central alpha-2 receptor stimulation.** Central alpha-2 receptor stimulation lowers sympathetic outflow rather than causing anticholinergic toxidrome, whereas diphenhydramine is a strong Beers-listed anticholinergic to avoid for insomnia."
+          "body": ". Central alpha-2 receptor stimulation.** Central alpha-2 receptor stimulation lowers sympathetic outflow rather than causing anticholinergic toxidrome."
         }
       ],
       [
@@ -78981,7 +78981,7 @@
       2
     ],
     "t": "Hazzard",
-    "explanation": "**Low serum osmolality with inappropriately concentrated urine and no sign of volume loss or overload is euvolemic hyponatremia; the syndrome of inappropriate antidiuretic hormone secretion (SIADH), which SSRIs can cause, is the most common cause of hyponatremia in older adults.** Normal thyroid and adrenal tests make the euvolemic causes hypothyroidism and primary adrenal insufficiency unlikely.\n\n**A. Hypervolemic, from unrecognized heart failure.** Hypervolemic hyponatremia from heart failure or cirrhosis presents with peripheral or pulmonary edema and often hypertension, none of which are present.\n**B. Hypovolemic, from renal salt wasting.** Hypovolemic hyponatremia shows low blood pressure, orthostatic drops, weight loss, and low urine sodium below 20 to 40 mEq/L, contrasting with his stable pressure and urine sodium of 52 mEq/L.\n**C. Euvolemic, from excess antidiuretic hormone.** Normal volume status, low serum osmolality, and concentrated urine after starting sertraline fit drug-induced syndrome of inappropriate antidiuretic hormone secretion, the leading cause in older adults.\n**D. Pseudohyponatremia from raised serum lipids.** Pseudohyponatremia from hyperlipidemia or paraproteinemia keeps measured serum osmolality normal, whereas his measured serum osmolality is low at 256 mOsm/kg.\n\nTrap: Hypovolemic hyponatremia from renal salt wasting tempts because his urine sodium is high, but he has no orthostasis or weight loss; euvolemia with concentrated urine after sertraline fits SIADH.\n\nReference · Hazzard 8e, pp. 586–587, Table 39-7.",
+    "explanation": "**Low serum osmolality with inappropriately concentrated urine and no sign of volume loss or overload is euvolemic hyponatremia; the syndrome of inappropriate antidiuretic hormone secretion (SIADH), which SSRIs can cause, is the most common cause of hyponatremia in older adults.**\n\n**A. Hypervolemic, from unrecognized heart failure.** Hypervolemic hyponatremia from heart failure or cirrhosis presents with peripheral or pulmonary edema and often hypertension, none of which are present.\n**B. Hypovolemic, from renal salt wasting.** Hypovolemic hyponatremia shows low blood pressure, orthostatic drops, weight loss, and low urine sodium below 20 to 40 mEq/L, contrasting with his stable pressure and urine sodium of 52 mEq/L.\n**C. Euvolemic, from excess antidiuretic hormone.** Normal volume status, low serum osmolality, and concentrated urine after starting sertraline fit drug-induced syndrome of inappropriate antidiuretic hormone secretion.\n**D. Pseudohyponatremia from raised serum lipids.** Pseudohyponatremia from hyperlipidemia or paraproteinemia keeps measured serum osmolality normal, whereas his measured serum osmolality is low at 256 mOsm/kg.\n\nTrap: Hypovolemic hyponatremia from renal salt wasting tempts because his urine sodium is high, but he has no orthostasis or weight loss; euvolemia with concentrated urine after sertraline fits SIADH.\n\nReference · Hazzard 8e, pp. 586–587, Table 39-7.",
     "ref": "Hazzard 8e, pp. 586–587, Table 39-7",
     "images": [],
     "topic": 8,
@@ -79016,7 +79016,7 @@
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Euvolemic, from excess antidiuretic hormone.** Normal volume status, low serum osmolality, and concentrated urine after starting sertraline fit drug-induced syndrome of inappropriate antidiuretic hormone secretion, the leading cause in older adults."
+          "body": ". Euvolemic, from excess antidiuretic hormone.** Normal volume status, low serum osmolality, and concentrated urine after starting sertraline fit drug-induced syndrome of inappropriate antidiuretic hormone secretion."
         }
       ],
       [
@@ -79029,7 +79029,7 @@
     ],
     "explanationParts": [
       {
-        "text": "**Low serum osmolality with inappropriately concentrated urine and no sign of volume loss or overload is euvolemic hyponatremia; the syndrome of inappropriate antidiuretic hormone secretion (SIADH), which SSRIs can cause, is the most common cause of hyponatremia in older adults.** Normal thyroid and adrenal tests make the euvolemic causes hypothyroidism and primary adrenal insufficiency unlikely.\n"
+        "text": "**Low serum osmolality with inappropriately concentrated urine and no sign of volume loss or overload is euvolemic hyponatremia; the syndrome of inappropriate antidiuretic hormone secretion (SIADH), which SSRIs can cause, is the most common cause of hyponatremia in older adults.**\n"
       },
       {
         "options": [
@@ -103242,7 +103242,7 @@
       2
     ],
     "t": "Hazzard",
-    "explanation": "**For incontinence with a high residual, intermittent catheterization is used when practical; a chronic indwelling catheter is for retention that cannot be managed practically with intermittent catheterization.** At home the catheter should be kept clean but not necessarily sterile. In studies largely among younger paraplegic patients, intermittent catheterization reduced the risk of symptomatic infection compared with chronic catheterization.\n\n**A. An external condom catheter attached to a leg bag.** External condom catheters are restricted to dependent men without retention and raise symptomatic infection risk over pads while leaving a 500 mL bladder unemptied.\n**B. Chronic indwelling catheterization, changed monthly.** Chronic indwelling catheters carry the highest complication rates—chronic bacteriuria, bladder stones, periurethral abscesses, urethral erosion, and bladder cancer—and routine monthly changes lack evidence.\n**C. Clean intermittent catheterization by his wife.** Intermittent straight catheterization two to four or more times daily uses clean home technique and lowers symptomatic infection risk compared with chronic catheters. It keeps residual urine volumes below roughly 300 to 400 mL.\n**D. A suprapubic catheter placed by a urologist.** A chronic suprapubic catheter remains an indwelling device reserved for retention that cannot be practically managed with intermittent catheterization.\n\nTrap: The condom catheter tempts as the least invasive device, but external catheters are only for men without retention; it would leave his 500 mL bladder full.\n\nReference · Hazzard 8e, pp. 709, 715, Tables 47-9 and 47-13.",
+    "explanation": "**For incontinence with a high residual, intermittent catheterization is used when practical; a chronic indwelling catheter is for retention that cannot be managed practically with intermittent catheterization.**\n\n**A. An external condom catheter attached to a leg bag.** External condom catheters are restricted to dependent men without retention and raise symptomatic infection risk over pads while leaving a 500 mL bladder unemptied.\n**B. Chronic indwelling catheterization, changed monthly.** Chronic indwelling catheters carry the highest complication rates and routine monthly changes lack evidence.\n**C. Clean intermittent catheterization by his wife.** Intermittent straight catheterization two to four or more times daily uses clean home technique and lowers symptomatic infection risk compared with chronic catheters. It keeps residual urine volumes below roughly 300 to 400 mL.\n**D. A suprapubic catheter placed by a urologist.** A chronic suprapubic catheter remains an indwelling device reserved for retention that cannot be practically managed with intermittent catheterization.\n\nTrap: The condom catheter tempts as the least invasive device, but external catheters are only for men without retention; it would leave his 500 mL bladder full.\n\nReference · Hazzard 8e, pp. 709, 715, Tables 47-9 and 47-13.",
     "ref": "Hazzard 8e, pp. 709, 715, Tables 47-9 and 47-13",
     "images": [],
     "topic": 11,
@@ -103271,7 +103271,7 @@
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Chronic indwelling catheterization, changed monthly.** Chronic indwelling catheters carry the highest complication rates—chronic bacteriuria, bladder stones, periurethral abscesses, urethral erosion, and bladder cancer—and routine monthly changes lack evidence."
+          "body": ". Chronic indwelling catheterization, changed monthly.** Chronic indwelling catheters carry the highest complication rates and routine monthly changes lack evidence."
         }
       ],
       [
@@ -103291,7 +103291,7 @@
     ],
     "explanationParts": [
       {
-        "text": "**For incontinence with a high residual, intermittent catheterization is used when practical; a chronic indwelling catheter is for retention that cannot be managed practically with intermittent catheterization.** At home the catheter should be kept clean but not necessarily sterile. In studies largely among younger paraplegic patients, intermittent catheterization reduced the risk of symptomatic infection compared with chronic catheterization.\n"
+        "text": "**For incontinence with a high residual, intermittent catheterization is used when practical; a chronic indwelling catheter is for retention that cannot be managed practically with intermittent catheterization.**\n"
       },
       {
         "options": [
@@ -108411,7 +108411,7 @@
       2
     ],
     "t": "Hazzard",
-    "explanation": "**Stopping medicines starts from what matters most to the patient. He values easy breathing and time at home, so the first to go is a drug that only prevents distant events.**\n\n**A. Furosemide.** Loop diuretics such as furosemide are the most effective class for relieving pulmonary congestion, edema, and dyspnea, directly supporting his priority of breathing easily at home.\n**B. Bisoprolol.** Bisoprolol is one of three trial-proven beta-blockers that improve left ventricular function and reduce mortality and hospitalizations in reduced ejection fraction heart failure. Benefit persisted similarly in older participants, including those older than 85 years.\n**C. Atorvastatin.** For primary prevention in adults aged 50 to 75, statin therapy requires at least 2.5 years to prevent a single major vascular event per 100 patients and offers no symptom relief.\n**D. Levothyroxine.** Overt hypothyroidism causes fatigue and weakness in more than 50% of older adults, so stopping levothyroxine would worsen daily symptoms that impair comfort at home.\n\nTrap: Furosemide is tempting because it disturbs the day with trips to the toilet, but it is the drug that keeps his breathing easy.\n\nReference · Hazzard 8e, ch. 22, pp. 307, 313; ch. 74, p. 1142; ch. 76, pp. 1179, 1182; ch. 98, p. 1551.",
+    "explanation": "**Stopping medicines starts from what matters most to the patient. He values easy breathing and time at home, so the first to go is a drug that only prevents distant events.**\n\n**A. Furosemide.** Loop diuretics such as furosemide are the most effective class for relieving pulmonary congestion, edema, and dyspnea, directly supporting his priority of breathing easily at home.\n**B. Bisoprolol.** Bisoprolol is one of three trial-proven beta-blockers that improve left ventricular function and reduce mortality and hospitalizations in reduced ejection fraction heart failure.\n**C. Atorvastatin.** For primary prevention in adults aged 50 to 75, statin therapy requires at least 2.5 years to prevent a single major vascular event per 100 patients and offers no symptom relief.\n**D. Levothyroxine.** Overt hypothyroidism causes fatigue and weakness in more than 50% of older adults, so stopping levothyroxine would worsen daily symptoms that impair comfort at home.\n\nTrap: Furosemide is tempting because it disturbs the day with trips to the toilet, but it is the drug that keeps his breathing easy.\n\nReference · Hazzard 8e, ch. 22, pp. 307, 313; ch. 74, p. 1142; ch. 76, pp. 1179, 1182; ch. 98, p. 1551.",
     "ref": "Hazzard 8e, ch. 22, pp. 307, 313; ch. 74, p. 1142; ch. 76, pp. 1179, 1182; ch. 98, p. 1551",
     "images": [],
     "topic": 8,
@@ -108439,7 +108439,7 @@
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Bisoprolol.** Bisoprolol is one of three trial-proven beta-blockers that improve left ventricular function and reduce mortality and hospitalizations in reduced ejection fraction heart failure. Benefit persisted similarly in older participants, including those older than 85 years."
+          "body": ". Bisoprolol.** Bisoprolol is one of three trial-proven beta-blockers that improve left ventricular function and reduce mortality and hospitalizations in reduced ejection fraction heart failure."
         }
       ],
       [
@@ -125403,7 +125403,7 @@
       3
     ],
     "t": "AGS Beers 2023",
-    "explanation": "**Bladder antimuscarinics can worsen confusion and falls in dementia. Prompted voiding suits a man who cannot learn new skills, because a caregiver gives the cues and no drug is needed.**\n\n**A. Switch it to extended-release tolterodine.** Tolterodine in any formulation sits on the Beers strong-anticholinergic list, and bladder antimuscarinics increase delirium risk and carry a 50% relative increase in dementia odds.\n**B. Switch it to mirabegron once a day.** Mirabegron avoids anticholinergic cognitive effects, but beta-3 agonists can raise blood pressure and must not be used when hypertension is uncontrolled.\n**C. Stop it and teach him bladder training.** Bladder training combines pelvic muscle exercises, urge suppression, and bladder diaries, requiring adequate cognition and motivation absent in moderate Alzheimer disease.\n**D. Stop it and start prompted voiding.** Stopping oxybutynin removes the bladder antimuscarinic with the strongest evidence for adverse cognitive effects, while daytime prompted voiding every 2 hours helps 25% to 40% of impaired residents.\n\nTrap: Mirabegron is tempting because it is not anticholinergic, but his blood pressure of 186/98 is uncontrolled.\n\nReference · Hazzard 8e, ch. 47, pp. 710–714; AGS Beers Criteria 2023, J Am Geriatr Soc 2023;71, Tables 3 and 7.",
+    "explanation": "**Bladder antimuscarinics can worsen confusion and falls in dementia. Prompted voiding suits a man who cannot learn new skills, because a caregiver gives the cues and no drug is needed.**\n\n**A. Switch it to extended-release tolterodine.** Bladder antimuscarinics increase delirium risk and carry a 50% relative increase in dementia odds.\n**B. Switch it to mirabegron once a day.** Mirabegron avoids anticholinergic cognitive effects, but beta-3 agonists can raise blood pressure and must not be used when hypertension is uncontrolled.\n**C. Stop it and teach him bladder training.** Bladder training combines pelvic muscle exercises, urge suppression, and bladder diaries, requiring adequate cognition and motivation absent in moderate Alzheimer disease.\n**D. Stop it and start prompted voiding.** Stopping oxybutynin removes the bladder antimuscarinic with the strongest evidence for adverse cognitive effects, while daytime prompted voiding every 2 hours helps 25% to 40% of impaired residents.\n\nTrap: Mirabegron is tempting because it is not anticholinergic, but his blood pressure of 186/98 is uncontrolled.\n\nReference · Hazzard 8e, ch. 47, pp. 710–714; AGS Beers Criteria 2023, J Am Geriatr Soc 2023;71, Tables 3 and 7.",
     "ref": "Hazzard 8e, ch. 47, pp. 710–714; AGS Beers Criteria 2023, J Am Geriatr Soc 2023;71, Tables 3 and 7",
     "images": [],
     "topic": 8,
@@ -125424,7 +125424,7 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Switch it to extended-release tolterodine.** Tolterodine in any formulation sits on the Beers strong-anticholinergic list, and bladder antimuscarinics increase delirium risk and carry a 50% relative increase in dementia odds."
+          "body": ". Switch it to extended-release tolterodine.** Bladder antimuscarinics increase delirium risk and carry a 50% relative increase in dementia odds."
         }
       ],
       [
@@ -126788,7 +126788,7 @@
       1
     ],
     "t": "Hazzard",
-    "explanation": "**Nonpharmacologic care is the treatment for every delirious patient, and a drug is added only when symptoms interrupt needed therapy or endanger the patient or others.** Hallucinations in a calm, cooperative patient meet neither condition.\n\n**A. Haloperidol 0.25 mg by mouth at bedtime, repeated every 30 minutes if needed.** Haloperidol starting at 0.25 mg every 30 minutes is reserved as a last resort for dangerous agitation, and carries extrapyramidal toxicity, prolonged delirium, and increased dementia mortality.\n**B. No drug; glasses and hearing aid, a clock, family nearby and quiet nights.** Sensory aids, orienting clocks, family presence, and uninterrupted nighttime sleep address reversible triggers directly and cut sleeping medication use from 54% to 31% without prolonging confusion.\n**C. Quetiapine 12.5 mg by mouth each evening, within a 25 mg daily maximum.** Quetiapine 12.5 mg with a 25 mg daily limit matches the geriatric starting dose, yet trials show atypical antipsychotics do not reduce delirium duration, severity, or mortality.\n**D. Lorazepam 0.5 mg by mouth at bedtime to settle the hallucinations and sleep.** Benzodiazepines such as lorazepam are avoided first-line outside alcohol or drug withdrawal and seizures because they oversedate and worsen acute mental status.\n\nTrap: Quetiapine 12.5 mg in the evening tempts because the dose matches the low starting dose for older patients, but a correct dose does not create an indication when he is calm and endangers no one.\n\nReference · Hazzard 8e, ch. 58, pp. 888–889.",
+    "explanation": "**Nonpharmacologic care is the treatment for every delirious patient, and a drug is added only when symptoms interrupt needed therapy or endanger the patient or others.**\n\n**A. Haloperidol 0.25 mg by mouth at bedtime, repeated every 30 minutes if needed.** Haloperidol starting at 0.25 mg every 30 minutes is reserved as a last resort for dangerous agitation, and carries extrapyramidal toxicity, prolonged delirium, and increased dementia mortality.\n**B. No drug; glasses and hearing aid, a clock, family nearby and quiet nights.** Sensory aids, orienting clocks, family presence, and uninterrupted nighttime sleep address reversible triggers directly and cut sleeping medication use from 54% to 31% without prolonging confusion.\n**C. Quetiapine 12.5 mg by mouth each evening, within a 25 mg daily maximum.** Quetiapine 12.5 mg with a 25 mg daily limit matches the geriatric starting dose, yet atypical antipsychotics do not reduce delirium duration, severity, or mortality.\n**D. Lorazepam 0.5 mg by mouth at bedtime to settle the hallucinations and sleep.** Benzodiazepines such as lorazepam are avoided first-line outside alcohol or drug withdrawal and seizures because they oversedate and worsen acute mental status.\n\nTrap: Quetiapine 12.5 mg in the evening tempts because the dose matches the low starting dose for older patients, but a correct dose does not create an indication when he is calm and endangers no one.\n\nReference · Hazzard 8e, ch. 58, pp. 888–889.",
     "ref": "Hazzard 8e, ch. 58, pp. 888–889",
     "images": [],
     "topic": 5,
@@ -126823,7 +126823,7 @@
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Quetiapine 12.5 mg by mouth each evening, within a 25 mg daily maximum.** Quetiapine 12.5 mg with a 25 mg daily limit matches the geriatric starting dose, yet trials show atypical antipsychotics do not reduce delirium duration, severity, or mortality."
+          "body": ". Quetiapine 12.5 mg by mouth each evening, within a 25 mg daily maximum.** Quetiapine 12.5 mg with a 25 mg daily limit matches the geriatric starting dose, yet atypical antipsychotics do not reduce delirium duration, severity, or mortality."
         }
       ],
       [
@@ -126836,7 +126836,7 @@
     ],
     "explanationParts": [
       {
-        "text": "**Nonpharmacologic care is the treatment for every delirious patient, and a drug is added only when symptoms interrupt needed therapy or endanger the patient or others.** Hallucinations in a calm, cooperative patient meet neither condition.\n"
+        "text": "**Nonpharmacologic care is the treatment for every delirious patient, and a drug is added only when symptoms interrupt needed therapy or endanger the patient or others.**\n"
       },
       {
         "options": [
@@ -127435,7 +127435,7 @@
       0
     ],
     "t": "Hazzard",
-    "explanation": "**Patients with dementia with Lewy bodies and Parkinson disease are extremely sensitive to extrapyramidal side effects of antipsychotics, except clozapine; haloperidol carries a high risk of extrapyramidal symptoms.** Clozapine and quetiapine are less likely to worsen parkinsonism.\n\n**A. Extrapyramidal sensitivity; clozapine or quetiapine if one is needed.** Patients with Lewy body dementia have extreme neuroleptic sensitivity; if psychosis treatment is unavoidable, quetiapine or clozapine—with weekly blood counts for agranulocytosis—is least likely to worsen parkinsonism.\n**B. Cholinergic excess from his donepezil; stop the donepezil instead.** Sudden rigidity, unresponsiveness, and drooling after haloperidol represent acute extrapyramidal neuroleptic sensitivity rather than donepezil cholinergic excess.\n**C. Serotonin excess from haloperidol; give an antiserotonergic drug.** Haloperidol causes potent dopamine blockade with high risk of extrapyramidal symptoms, dystonia, and neuroleptic malignant syndrome rather than serotonin excess.\n**D. Extrapyramidal sensitivity; risperidone, a newer drug, if one is needed.** Risperidone causes dose-dependent extrapyramidal symptoms, tardive dyskinesia, and cerebrovascular risk even at 0.25 to 1 mg daily, making quetiapine or clozapine safer options.\n\nTrap: Choosing risperidone, a newer drug, tempts, but its extrapyramidal effects are dose-dependent; in Lewy body disease clozapine or quetiapine are least likely to worsen parkinsonism.\n\nReference · Hazzard 8e, pp. 928–929, Table 60-8.",
+    "explanation": "**Patients with dementia with Lewy bodies and Parkinson disease are extremely sensitive to extrapyramidal side effects of antipsychotics, except clozapine; haloperidol carries a high risk of extrapyramidal symptoms.**\n\n**A. Extrapyramidal sensitivity; clozapine or quetiapine if one is needed.** Patients with Lewy body dementia have extreme neuroleptic sensitivity; if psychosis treatment is unavoidable, quetiapine or clozapine is least likely to worsen parkinsonism.\n**B. Cholinergic excess from his donepezil; stop the donepezil instead.** Sudden rigidity, unresponsiveness, and drooling after haloperidol represent acute extrapyramidal neuroleptic sensitivity rather than donepezil cholinergic excess.\n**C. Serotonin excess from haloperidol; give an antiserotonergic drug.** Haloperidol causes potent dopamine blockade with high risk of extrapyramidal symptoms, dystonia, and neuroleptic malignant syndrome rather than serotonin excess.\n**D. Extrapyramidal sensitivity; risperidone, a newer drug, if one is needed.** Risperidone causes dose-dependent extrapyramidal symptoms, tardive dyskinesia, and cerebrovascular risk even at 0.25 to 1 mg daily, making quetiapine or clozapine safer options.\n\nTrap: Choosing risperidone, a newer drug, tempts, but its extrapyramidal effects are dose-dependent; in Lewy body disease clozapine or quetiapine are least likely to worsen parkinsonism.\n\nReference · Hazzard 8e, pp. 928–929, Table 60-8.",
     "ref": "Hazzard 8e, pp. 928–929, Table 60-8",
     "images": [],
     "topic": 6,
@@ -127456,7 +127456,7 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Extrapyramidal sensitivity; clozapine or quetiapine if one is needed.** Patients with Lewy body dementia have extreme neuroleptic sensitivity; if psychosis treatment is unavoidable, quetiapine or clozapine—with weekly blood counts for agranulocytosis—is least likely to worsen parkinsonism."
+          "body": ". Extrapyramidal sensitivity; clozapine or quetiapine if one is needed.** Patients with Lewy body dementia have extreme neuroleptic sensitivity; if psychosis treatment is unavoidable, quetiapine or clozapine is least likely to worsen parkinsonism."
         }
       ],
       [
@@ -127483,7 +127483,7 @@
     ],
     "explanationParts": [
       {
-        "text": "**Patients with dementia with Lewy bodies and Parkinson disease are extremely sensitive to extrapyramidal side effects of antipsychotics, except clozapine; haloperidol carries a high risk of extrapyramidal symptoms.** Clozapine and quetiapine are less likely to worsen parkinsonism.\n"
+        "text": "**Patients with dementia with Lewy bodies and Parkinson disease are extremely sensitive to extrapyramidal side effects of antipsychotics, except clozapine; haloperidol carries a high risk of extrapyramidal symptoms.**\n"
       },
       {
         "options": [
@@ -144501,7 +144501,7 @@
       1
     ],
     "t": "Hazzard",
-    "explanation": "**A suicide risk assessment identifies suicidal ideation and intent with risk and protective factors; after ideation, ask about plans, their lethality and steps taken, such as stockpiling medications.** Uncontrolled pain and living alone are risk factors, giving away belongings is a worrisome preparation, and asking does not increase suicidal ideation.\n\n**A. Gait, transfers and the help needed at home.** Mobility and home-support checks fail to address the acute self-harm crisis signaled by his suicidal threat, uncontrolled pain, isolation, and giving away belongings.\n**B. Suicidal ideation, intent, plans and means.** Direct questioning about current ideation, intent, plan lethality, and preparatory steps guides removal of lethal means and emergency mental health care without increasing suicidal ideation.\n**C. Orientation, recall and capacity for finances.** Cognitive screening cannot measure suicidal intent, whereas direct inquiry into thoughts, plans, and preparations determines acute risk.\n**D. Appetite, weight trend and daily intake.** Nutritional assessment tracks cancer cachexia, not the immediate mortality risk from his expressed wish to end his life.\n\nTrap: Orientation and capacity testing tempts as a way to judge whether he means it, but suicide risk is assessed by asking directly about ideation, intent, plans and means.\n\nReference · Hazzard 8e, ch. 66, pp. 1029–1030.",
+    "explanation": "**A suicide risk assessment identifies suicidal ideation and intent with risk and protective factors; after ideation, ask about plans, their lethality and steps taken, such as stockpiling medications.**\n\n**A. Gait, transfers and the help needed at home.** Mobility and home-support checks fail to address the acute self-harm crisis signaled by his suicidal threat, uncontrolled pain, isolation, and giving away belongings.\n**B. Suicidal ideation, intent, plans and means.** Direct questioning about current ideation, intent, plan lethality, and preparatory steps guides removal of lethal means and emergency mental health care without increasing suicidal ideation.\n**C. Orientation, recall and capacity for finances.** Cognitive screening cannot measure suicidal intent, whereas direct inquiry into thoughts, plans, and preparations determines acute risk.\n**D. Appetite, weight trend and daily intake.** Nutritional assessment tracks cancer cachexia, not the immediate mortality risk from his expressed wish to end his life.\n\nTrap: Orientation and capacity testing tempts as a way to judge whether he means it, but suicide risk is assessed by asking directly about ideation, intent, plans and means.\n\nReference · Hazzard 8e, ch. 66, pp. 1029–1030.",
     "ref": "Hazzard 8e, ch. 66, pp. 1029–1030",
     "images": [],
     "topic": 28,
@@ -144549,7 +144549,7 @@
     ],
     "explanationParts": [
       {
-        "text": "**A suicide risk assessment identifies suicidal ideation and intent with risk and protective factors; after ideation, ask about plans, their lethality and steps taken, such as stockpiling medications.** Uncontrolled pain and living alone are risk factors, giving away belongings is a worrisome preparation, and asking does not increase suicidal ideation.\n"
+        "text": "**A suicide risk assessment identifies suicidal ideation and intent with risk and protective factors; after ideation, ask about plans, their lethality and steps taken, such as stockpiling medications.**\n"
       },
       {
         "options": [
@@ -155776,7 +155776,7 @@
       0
     ],
     "t": "Hazzard",
-    "explanation": "**Cognitive impairment leads to uncoordinated \"press and breathe\" use and nonadherence, so nebulizers often replace handheld inhalers, with help for setup and cleaning.**\n\n**A. Switch to nebulized therapy with help for setup and cleaning.** A nebulizer bypasses multi-step handheld coordination when cognition is impaired, provided family or caregivers assist with power setup, maintenance, and cleaning.\n**B. Escalate handheld inhaler dosing and add a second daily device.** Escalating handheld doses or adding another inhaler worsens regimen complexity and nonadherence, which already affects 50% to 60% of chronic obstructive pulmonary disease patients.\n**C. Substitute once-daily oral roflumilast for her inhaled regimen.** Roflumilast is a daily oral phosphodiesterase-4 inhibitor added for chronic bronchitis exacerbations with forced expiratory volume below 50% predicted rather than replacing bronchodilators. Side effects including nausea, diarrhea, and weight loss occur more often at age 65 or older.\n**D. Substitute oral theophylline to bypass handheld coordination.** Theophylline is usually discouraged due to weak bronchodilation, a narrow 8 to 12 mcg/mL target range, drug interactions, and risks of tremor, tachyarrhythmia, and seizures.\n\nTrap: Oral roflumilast is tempting as avoiding inhalers, but it adds to bronchodilators, whereas a nebulizer solves her technique problem.\n\nReference · Hazzard 8e, ch. 81, pp. 1254–1255.",
+    "explanation": "**Cognitive impairment leads to uncoordinated \"press and breathe\" use and nonadherence, so nebulizers often replace handheld inhalers, with help for setup and cleaning.**\n\n**A. Switch to nebulized therapy with help for setup and cleaning.** A nebulizer bypasses multi-step handheld coordination when cognition is impaired, provided family or caregivers assist with power setup, maintenance, and cleaning.\n**B. Escalate handheld inhaler dosing and add a second daily device.** Escalating handheld doses or adding another inhaler worsens regimen complexity and nonadherence.\n**C. Substitute once-daily oral roflumilast for her inhaled regimen.** Roflumilast is a daily oral phosphodiesterase-4 inhibitor added for chronic bronchitis exacerbations with forced expiratory volume below 50% predicted rather than replacing bronchodilators.\n**D. Substitute oral theophylline to bypass handheld coordination.** Theophylline is usually discouraged due to weak bronchodilation, a narrow 8 to 12 mcg/mL target range, drug interactions, and risks of tremor, tachyarrhythmia, and seizures.\n\nTrap: Oral roflumilast is tempting as avoiding inhalers, but it adds to bronchodilators, whereas a nebulizer solves her technique problem.\n\nReference · Hazzard 8e, ch. 81, pp. 1254–1255.",
     "ref": "Hazzard 8e, ch. 81, pp. 1254–1255",
     "images": [],
     "topic": 21,
@@ -155806,14 +155806,14 @@
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Escalate handheld inhaler dosing and add a second daily device.** Escalating handheld doses or adding another inhaler worsens regimen complexity and nonadherence, which already affects 50% to 60% of chronic obstructive pulmonary disease patients."
+          "body": ". Escalate handheld inhaler dosing and add a second daily device.** Escalating handheld doses or adding another inhaler worsens regimen complexity and nonadherence."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Substitute once-daily oral roflumilast for her inhaled regimen.** Roflumilast is a daily oral phosphodiesterase-4 inhibitor added for chronic bronchitis exacerbations with forced expiratory volume below 50% predicted rather than replacing bronchodilators. Side effects including nausea, diarrhea, and weight loss occur more often at age 65 or older."
+          "body": ". Substitute once-daily oral roflumilast for her inhaled regimen.** Roflumilast is a daily oral phosphodiesterase-4 inhibitor added for chronic bronchitis exacerbations with forced expiratory volume below 50% predicted rather than replacing bronchodilators."
         }
       ],
       [
@@ -161301,7 +161301,7 @@
       0
     ],
     "t": "Hazzard",
-    "explanation": "**Once the dilated colon of acute pseudo-obstruction has settled, polyethylene glycol lowers the chance of a recurrence that needs stronger treatment.** A cecal diameter of 10 cm or more supports the diagnosis.\n\n**A. Start polyethylene glycol orally daily.** After decompression and electrolyte correction settle acute pseudo-obstruction, daily oral polyethylene glycol prevents recurrence requiring escalation. Its hyperosmolar action sustains evacuation without dehydration or hemodynamic shifts.\n**B. Start magnesium citrate solution daily.** Magnesium citrate induces brisk catharsis with fluid and electrolyte losses and is avoided in older adults because it can promote colonic pseudo-obstruction.\n**C. Give a single dose of neostigmine today.** Neostigmine is indicated while colonic dilatation persists without cardiac contraindications, whereas his abdomen is soft and dilatation has resolved.\n**D. Resume docusate capsules twice daily.** Docusate sodium has no effect on colonic motility even at 300 mg/day and proved inferior to psyllium, leaving constipation undertreated.\n\nTrap: Magnesium citrate is tempting as a strong laxative to keep the colon empty, but it can promote the same pseudo-obstruction he has just recovered from.\n\nReference · Hazzard 8e, ch. 87, pp. 1362, 1375–1376.",
+    "explanation": "**Once the dilated colon of acute pseudo-obstruction has settled, polyethylene glycol lowers the chance of a recurrence that needs stronger treatment.**\n\n**A. Start polyethylene glycol orally daily.** After decompression and electrolyte correction settle acute pseudo-obstruction, daily oral polyethylene glycol prevents recurrence requiring escalation.\n**B. Start magnesium citrate solution daily.** Magnesium citrate induces brisk catharsis with fluid and electrolyte losses and is avoided in older adults because it can promote colonic pseudo-obstruction.\n**C. Give a single dose of neostigmine today.** Neostigmine is indicated while colonic dilatation persists without cardiac contraindications, whereas his abdomen is soft and dilatation has resolved.\n**D. Resume docusate capsules twice daily.** Docusate sodium has no effect on colonic motility even at 300 mg/day and proved inferior to psyllium, leaving constipation undertreated.\n\nTrap: Magnesium citrate is tempting as a strong laxative to keep the colon empty, but it can promote the same pseudo-obstruction he has just recovered from.\n\nReference · Hazzard 8e, ch. 87, pp. 1362, 1375–1376.",
     "ref": "Hazzard 8e, ch. 87, pp. 1362, 1375–1376",
     "images": [],
     "topic": 12,
@@ -161323,7 +161323,7 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Start polyethylene glycol orally daily.** After decompression and electrolyte correction settle acute pseudo-obstruction, daily oral polyethylene glycol prevents recurrence requiring escalation. Its hyperosmolar action sustains evacuation without dehydration or hemodynamic shifts."
+          "body": ". Start polyethylene glycol orally daily.** After decompression and electrolyte correction settle acute pseudo-obstruction, daily oral polyethylene glycol prevents recurrence requiring escalation."
         }
       ],
       [
@@ -161350,7 +161350,7 @@
     ],
     "explanationParts": [
       {
-        "text": "**Once the dilated colon of acute pseudo-obstruction has settled, polyethylene glycol lowers the chance of a recurrence that needs stronger treatment.** A cecal diameter of 10 cm or more supports the diagnosis.\n"
+        "text": "**Once the dilated colon of acute pseudo-obstruction has settled, polyethylene glycol lowers the chance of a recurrence that needs stronger treatment.**\n"
       },
       {
         "options": [
@@ -170427,7 +170427,7 @@
       3
     ],
     "t": "Hazzard",
-    "explanation": "**Rapid growth over 4 to 6 weeks into a flesh-colored nodule with a central hyperkeratotic crater marks a keratoacanthoma; it may involute, but its course is difficult to predict, so excision is often recommended.** Keratoacanthoma is the squamous cell carcinoma subtype of most consequence.\n\n**A. Observe it, as most such nodules regress within 6 months.** Although some lesions involute spontaneously, leaving an unpredictable squamous cell carcinoma subtype untreated risks deep dermal invasion and regional nodal metastasis.\n**B. Apply imiquimod, as topical therapy clears most such nodules.** Topical imiquimod stimulates local toll-like receptor immunity for widespread actinic keratoses or low-risk superficial basal cell carcinoma over 16 weeks, not deep crateriform nodules.\n**C. Freeze it, as a superficial lesion clears with liquid nitrogen.** Liquid nitrogen cryotherapy at minus 196 degrees Celsius targets isolated actinic keratoses, whereas suspicious nodular lesions require biopsy or complete surgical excision.\n**D. Excise it, as its course cannot be predicted at this stage.** Because rapid growth over 4 to 6 weeks into a 1.5 cm crateriform nodule carries unpredictable malignant potential, complete surgical excision secures both histology and definitive cure.\n\nTrap: Observing it for regression tempts because keratoacanthomas can involute, but which ones will is unpredictable, so excision is advised.\n\nReference · Hazzard 8e, pp. 1459–1461.",
+    "explanation": "**Rapid growth over 4 to 6 weeks into a flesh-colored nodule with a central hyperkeratotic crater marks a keratoacanthoma; it may involute, but its course is difficult to predict, so excision is often recommended.**\n\n**A. Observe it, as most such nodules regress within 6 months.** Although some lesions involute spontaneously, leaving an unpredictable squamous cell carcinoma subtype untreated risks deep dermal invasion and regional nodal metastasis.\n**B. Apply imiquimod, as topical therapy clears most such nodules.** Topical imiquimod stimulates local toll-like receptor immunity for widespread actinic keratoses or low-risk superficial basal cell carcinoma over 16 weeks, not deep crateriform nodules.\n**C. Freeze it, as a superficial lesion clears with liquid nitrogen.** Liquid nitrogen cryotherapy at minus 196 degrees Celsius targets isolated actinic keratoses, whereas suspicious nodular lesions require biopsy or complete surgical excision.\n**D. Excise it, as its course cannot be predicted at this stage.** Because rapid growth over 4 to 6 weeks into a 1.5 cm crateriform nodule carries unpredictable malignant potential, complete surgical excision secures both histology and definitive cure.\n\nTrap: Observing it for regression tempts because keratoacanthomas can involute, but which ones will is unpredictable, so excision is advised.\n\nReference · Hazzard 8e, pp. 1459–1461.",
     "ref": "Hazzard 8e, pp. 1459–1461",
     "images": [],
     "topic": 26,
@@ -170475,7 +170475,7 @@
     ],
     "explanationParts": [
       {
-        "text": "**Rapid growth over 4 to 6 weeks into a flesh-colored nodule with a central hyperkeratotic crater marks a keratoacanthoma; it may involute, but its course is difficult to predict, so excision is often recommended.** Keratoacanthoma is the squamous cell carcinoma subtype of most consequence.\n"
+        "text": "**Rapid growth over 4 to 6 weeks into a flesh-colored nodule with a central hyperkeratotic crater marks a keratoacanthoma; it may involute, but its course is difficult to predict, so excision is often recommended.**\n"
       },
       {
         "options": [
@@ -172467,7 +172467,7 @@
       2
     ],
     "t": "Hazzard",
-    "explanation": "**Family involvement is critical in nonpharmacologic management of delirium and has been shown to reduce length of stay and ease family members' anxiety.** Familiar people and objects from home, such as photographs, support repeated reorientation.\n\n**A. Start quetiapine 12.5 mg at night and titrate it for the wandering.** Quetiapine 12.5 mg is reserved as a last resort when agitation threatens safety or essential therapies, and antipsychotics carry a dementia mortality warning and may prolong delirium.\n**B. Ask her daughter to keep visits short, and keep the room dim by day.** Dimming the room by day blurs circadian cues when low-level lighting belongs at night, while restricting daughter visits removes the strongest reorienting support.\n**C. Ask her daughter to stay, bring photographs, and help reorient her.** Family presence, familiar photographs, clear communication, and repeated reorientation form the core of nonpharmacologic delirium care and shorten hospital length of stay.\n**D. Raise her donepezil dose and repeat bedside cognitive tests daily.** Escalating donepezil does not treat acute pneumonia-triggered delirium, and daily cognitive testing neither calms agitation nor restores orientation.\n\nTrap: Keeping visits short to reduce stimulation tempts because she seems overwhelmed, but family involvement is critical in delirium care and shortens the hospital stay.\n\nReference · Hazzard 8e, pp. 888–889.",
+    "explanation": "**Family involvement is critical in nonpharmacologic management of delirium and has been shown to reduce length of stay and ease family members' anxiety.**\n\n**A. Start quetiapine 12.5 mg at night and titrate it for the wandering.** Quetiapine 12.5 mg is reserved as a last resort when agitation threatens safety or essential therapies, and antipsychotics carry a dementia mortality warning and may prolong delirium.\n**B. Ask her daughter to keep visits short, and keep the room dim by day.** Dimming the room by day blurs circadian cues when low-level lighting belongs at night, while restricting daughter visits removes the strongest reorienting support.\n**C. Ask her daughter to stay, bring photographs, and help reorient her.** Family presence, familiar photographs, clear communication, and repeated reorientation form the core of nonpharmacologic delirium care and shorten hospital length of stay.\n**D. Raise her donepezil dose and repeat bedside cognitive tests daily.** Escalating donepezil does not treat acute pneumonia-triggered delirium, and daily cognitive testing neither calms agitation nor restores orientation.\n\nTrap: Keeping visits short to reduce stimulation tempts because she seems overwhelmed, but family involvement is critical in delirium care and shortens the hospital stay.\n\nReference · Hazzard 8e, pp. 888–889.",
     "ref": "Hazzard 8e, pp. 888–889",
     "images": [],
     "topic": 5,
@@ -172516,7 +172516,7 @@
     ],
     "explanationParts": [
       {
-        "text": "**Family involvement is critical in nonpharmacologic management of delirium and has been shown to reduce length of stay and ease family members' anxiety.** Familiar people and objects from home, such as photographs, support repeated reorientation.\n"
+        "text": "**Family involvement is critical in nonpharmacologic management of delirium and has been shown to reduce length of stay and ease family members' anxiety.**\n"
       },
       {
         "options": [
@@ -208134,7 +208134,7 @@
       2
     ],
     "t": "2024-May-Subspec",
-    "explanation": "**Levodopa is the most effective drug for Parkinson symptoms, and it is safer than dopamine agonists in people older than 70.**\n\n**A. AMANTADINE.** Amantadine is an adjunct acting on dopamine release and glutamate receptors that helps about two-thirds of patients, yet older adults tolerate it poorly due to confusion and visual hallucinations.\n**B. PRAMIPEXOLE.** Pramipexole carries lower antiparkinsonian potency than levodopa and causes more hallucinations, confusion, daytime sleepiness, and impulse control disorders, making levodopa safer after age 70.\n**C. LEVODOPA.** Levodopa with a peripheral decarboxylase inhibitor is the strongest oral agent for tremor and quality of life while avoiding the neuropsychiatric toxicity of agonists at age 78.\n**D. ENTACAPONE.** Entacapone is a short-acting catechol-O-methyltransferase inhibitor taken alongside each levodopa dose to prolong its effect, so it cannot be started as monotherapy.\n\nTrap: Pramipexole is tempting because agonists delay dyskinesias, but at 78 they bring more hallucinations and confusion, whereas levodopa is safer.\n\nReference · Hazzard 8e, ch. 61, pp. 943–944.",
+    "explanation": "**Levodopa is the most effective drug for Parkinson symptoms, and it is safer than dopamine agonists in people older than 70.**\n\n**A. AMANTADINE.** Amantadine is an adjunct acting on dopamine release and glutamate receptors, yet older adults tolerate it poorly due to confusion and visual hallucinations.\n**B. PRAMIPEXOLE.** Pramipexole carries lower antiparkinsonian potency than levodopa and causes more hallucinations, confusion, daytime sleepiness, and impulse control disorders, making levodopa safer after age 70.\n**C. LEVODOPA.** Levodopa with a peripheral decarboxylase inhibitor is the strongest oral agent for tremor and quality of life while avoiding the neuropsychiatric toxicity of agonists at age 78.\n**D. ENTACAPONE.** Entacapone is a short-acting catechol-O-methyltransferase inhibitor taken alongside each levodopa dose to prolong its effect, so it cannot be started as monotherapy.\n\nTrap: Pramipexole is tempting because agonists delay dyskinesias, but at 78 they bring more hallucinations and confusion, whereas levodopa is safer.\n\nReference · Hazzard 8e, ch. 61, pp. 943–944.",
     "ref": "Hazzard 8e · p. 943",
     "images": [],
     "topic": 40,
@@ -208152,7 +208152,7 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". AMANTADINE.** Amantadine is an adjunct acting on dopamine release and glutamate receptors that helps about two-thirds of patients, yet older adults tolerate it poorly due to confusion and visual hallucinations."
+          "body": ". AMANTADINE.** Amantadine is an adjunct acting on dopamine release and glutamate receptors, yet older adults tolerate it poorly due to confusion and visual hallucinations."
         }
       ],
       [
@@ -214663,7 +214663,7 @@
       2
     ],
     "t": "2024-Sep-Subspec",
-    "explanation": "**Rapid eye movement sleep behavior disorder is dream enactment with loss of normal atonia, and up to 90% of patients develop a synucleinopathy such as Parkinson disease within 10 to 15 years.**\n\n**A. המצב שכיח בנשים וקשור בהזדקנות תקינה.** This syndrome is male-predominant and usually begins after age 50, rather than representing normal aging in women. Its prevalence is around 1% older than age 40 and around 2% older than age 60, linked to neurologic disorders.\n**B. המצב קשור בדום נשימה בשינה ויש לשקול שימוש ב- CPAP.** Sleep-disordered breathing can cause similar symptoms that resolve with therapy, whereas dream enactment reflects lost muscle atonia during sleep. Episodes typically start at least 90 minutes after sleep onset and often cause sleep-related injury.\n**C. מצב זה יכול להקדים הופעה של מחלת פרקינסון.** Aggregates of alpha-synuclein affect brainstem regions controlling sleep atonia, making dream enactment an early manifestation of Parkinson disease or dementia with Lewy bodies.\n**D. מדובר בהפרעת התנהגות על רקע דמנציה ויש צורך בטיפול אנטיפסיכוטי.** Episodes reflect lost sleep atonia rather than dementia-related agitation, so antipsychotics are not indicated. Melatonin is the first choice because avoiding benzodiazepines reduces injuries and falls in older patients.\n\nTrap: Sleep apnea is tempting because it can mimic the episodes, but violent dream enactment points to a synucleinopathy.\n\nReference · Hazzard 8e, ch. 44, pp. 654–655, Figure 44-8.",
+    "explanation": "**Rapid eye movement sleep behavior disorder is dream enactment with loss of normal atonia, and up to 90% of patients develop a synucleinopathy such as Parkinson disease within 10 to 15 years.**\n\n**A. המצב שכיח בנשים וקשור בהזדקנות תקינה.** This syndrome is male-predominant and usually begins after age 50, rather than representing normal aging in women.\n**B. המצב קשור בדום נשימה בשינה ויש לשקול שימוש ב- CPAP.** Sleep-disordered breathing can cause similar symptoms that resolve with therapy, whereas dream enactment reflects lost muscle atonia during sleep.\n**C. מצב זה יכול להקדים הופעה של מחלת פרקינסון.** Aggregates of alpha-synuclein affect brainstem regions controlling sleep atonia, making dream enactment an early manifestation of Parkinson disease or dementia with Lewy bodies.\n**D. מדובר בהפרעת התנהגות על רקע דמנציה ויש צורך בטיפול אנטיפסיכוטי.** Episodes reflect lost sleep atonia rather than dementia-related agitation, so antipsychotics are not indicated.\n\nTrap: Sleep apnea is tempting because it can mimic the episodes, but violent dream enactment points to a synucleinopathy.\n\nReference · Hazzard 8e, ch. 44, pp. 654–655, Figure 44-8.",
     "ref": "Hazzard 8e · p. 653-654",
     "images": [],
     "topic": 13,
@@ -214689,14 +214689,14 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". המצב שכיח בנשים וקשור בהזדקנות תקינה.** This syndrome is male-predominant and usually begins after age 50, rather than representing normal aging in women. Its prevalence is around 1% older than age 40 and around 2% older than age 60, linked to neurologic disorders."
+          "body": ". המצב שכיח בנשים וקשור בהזדקנות תקינה.** This syndrome is male-predominant and usually begins after age 50, rather than representing normal aging in women."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". המצב קשור בדום נשימה בשינה ויש לשקול שימוש ב- CPAP.** Sleep-disordered breathing can cause similar symptoms that resolve with therapy, whereas dream enactment reflects lost muscle atonia during sleep. Episodes typically start at least 90 minutes after sleep onset and often cause sleep-related injury."
+          "body": ". המצב קשור בדום נשימה בשינה ויש לשקול שימוש ב- CPAP.** Sleep-disordered breathing can cause similar symptoms that resolve with therapy, whereas dream enactment reflects lost muscle atonia during sleep."
         }
       ],
       [
@@ -214710,7 +214710,7 @@
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". מדובר בהפרעת התנהגות על רקע דמנציה ויש צורך בטיפול אנטיפסיכוטי.** Episodes reflect lost sleep atonia rather than dementia-related agitation, so antipsychotics are not indicated. Melatonin is the first choice because avoiding benzodiazepines reduces injuries and falls in older patients."
+          "body": ". מדובר בהפרעת התנהגות על רקע דמנציה ויש צורך בטיפול אנטיפסיכוטי.** Episodes reflect lost sleep atonia rather than dementia-related agitation, so antipsychotics are not indicated."
         }
       ]
     ],
@@ -227532,7 +227532,7 @@
       3
     ],
     "t": "2026-Jun-Subspec",
-    "explanation": "**Surgical or sharp debridement is recommended for extensive necrosis or when a clean wound bed is needed quickly.** Debridement removes dead tissue, lowers infection risk and promotes granulation when perfusion is adequate.\n\n**A. מכנית.** Wet-to-dry mechanical debridement removes viable tissue alongside devitalized tissue, traumatizes new granulation and epithelial tissue, causes pain, and is not recommended in clinical practice guidelines.\n**B. אנזימטית.** Enzymatic ointments such as collagenase are slower than sharp debridement and suit stagnant wounds without acute infection, whereas advancing erythema and rising inflammatory markers demand rapid surgical control.\n**C. אוטוליטית.** Autolytic debridement uses endogenous macrophages and proteolytic enzymes under occlusive dressings, making it the slowest method and contraindicated with extensive necrotic tissue or untreated infection.\n**D. כירורגית.** Surgical excision with a scalpel or scissors is the fastest method and is indicated for extensive necrosis and advancing cellulitis. Cutting into viable tissue also stimulates bleeding and endogenous growth factors to promote granulation.\n\nTrap: Autolytic and enzymatic methods are tempting as gentler options, but they suit stagnant wounds without acute infection, whereas extensive necrosis needs surgery.\n\nReference · Hazzard 8e, ch. 46, pp. 695–696.",
+    "explanation": "**Surgical or sharp debridement is recommended for extensive necrosis or when a clean wound bed is needed quickly.**\n\n**A. מכנית.** Wet-to-dry mechanical debridement removes viable tissue alongside devitalized tissue and traumatizes new granulation and epithelial tissue.\n**B. אנזימטית.** Enzymatic ointments such as collagenase are slower than sharp debridement and suit stagnant wounds without acute infection, whereas advancing erythema and rising inflammatory markers demand rapid surgical control.\n**C. אוטוליטית.** Autolytic debridement uses endogenous macrophages and proteolytic enzymes under occlusive dressings, making it the slowest method and contraindicated with extensive necrotic tissue or untreated infection.\n**D. כירורגית.** Surgical excision with a scalpel or scissors is the fastest method and is indicated for extensive necrosis and advancing cellulitis.\n\nTrap: Autolytic and enzymatic methods are tempting as gentler options, but they suit stagnant wounds without acute infection, whereas extensive necrosis needs surgery.\n\nReference · Hazzard 8e, ch. 46, pp. 695–696.",
     "ref": "Hazzard 8e · ch. 46 · p. 695",
     "images": [
       "data/mcq/images/geri_2026_q7.webp"
@@ -227552,7 +227552,7 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". מכנית.** Wet-to-dry mechanical debridement removes viable tissue alongside devitalized tissue, traumatizes new granulation and epithelial tissue, causes pain, and is not recommended in clinical practice guidelines."
+          "body": ". מכנית.** Wet-to-dry mechanical debridement removes viable tissue alongside devitalized tissue and traumatizes new granulation and epithelial tissue."
         }
       ],
       [
@@ -227573,13 +227573,13 @@
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". כירורגית.** Surgical excision with a scalpel or scissors is the fastest method and is indicated for extensive necrosis and advancing cellulitis. Cutting into viable tissue also stimulates bleeding and endogenous growth factors to promote granulation."
+          "body": ". כירורגית.** Surgical excision with a scalpel or scissors is the fastest method and is indicated for extensive necrosis and advancing cellulitis."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Surgical or sharp debridement is recommended for extensive necrosis or when a clean wound bed is needed quickly.** Debridement removes dead tissue, lowers infection risk and promotes granulation when perfusion is adequate.\n"
+        "text": "**Surgical or sharp debridement is recommended for extensive necrosis or when a clean wound bed is needed quickly.**\n"
       },
       {
         "options": [
@@ -233840,7 +233840,7 @@
       3
     ],
     "t": "2026-Jun-Subspec",
-    "explanation": "**Older dialysis patients have more pathologic fractures, vascular or metastatic calcification and bone pain than younger patients.**\n\n**A. ההיפרפוספטמיה חמורה יותר בגיל מבוגר.** No age difference in hyperphosphatemia has been found between older and younger dialysis patients, even though calcium and phosphate levels strongly relate to vascular calcification.\n**B. הנזק בעצם Renal Osteodystrophy קשה יותר בגיל צעיר.** The severity of renal osteodystrophy shows no age difference on dialysis, even though secondary hyperparathyroidism develops early once glomerular filtration falls to 40 mL/min.\n**C. רמות 1,25 Dihydroxy Vitamin D בדם גבוהות יותר בגיל צעיר.** Plasma 1,25-dihydroxyvitamin D concentrations do not correlate with age in kidney failure, so younger dialysis patients do not maintain higher levels.\n**D. כאב בעצמות שכיח יותר בגיל מבוגר.** Older female dialysis patients have lower bone mineral content and bone width than younger duration-matched patients, driving higher rates of bone pain, pathologic fractures, and vascular calcification.\n\nTrap: Worse hyperphosphatemia is tempting as an age effect, but no difference has been found.\n\nReference · Hazzard 8e, ch. 83, p. 1295.",
+    "explanation": "**Older dialysis patients have more pathologic fractures, vascular or metastatic calcification and bone pain than younger patients.**\n\n**A. ההיפרפוספטמיה חמורה יותר בגיל מבוגר.** No age difference in hyperphosphatemia has been found between older and younger dialysis patients.\n**B. הנזק בעצם Renal Osteodystrophy קשה יותר בגיל צעיר.** The severity of renal osteodystrophy shows no age difference on dialysis, even though secondary hyperparathyroidism develops early once glomerular filtration falls to 40 mL/min.\n**C. רמות 1,25 Dihydroxy Vitamin D בדם גבוהות יותר בגיל צעיר.** Plasma 1,25-dihydroxyvitamin D concentrations do not correlate with age in kidney failure, so younger dialysis patients do not maintain higher levels.\n**D. כאב בעצמות שכיח יותר בגיל מבוגר.** Older female dialysis patients have lower bone mineral content and bone width than younger duration-matched patients, driving higher rates of bone pain, pathologic fractures, and vascular calcification.\n\nTrap: Worse hyperphosphatemia is tempting as an age effect, but no difference has been found.\n\nReference · Hazzard 8e, ch. 83, p. 1295.",
     "ref": "Hazzard 8e · p. 1295",
     "images": [],
     "topic": 24,
@@ -233858,7 +233858,7 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". ההיפרפוספטמיה חמורה יותר בגיל מבוגר.** No age difference in hyperphosphatemia has been found between older and younger dialysis patients, even though calcium and phosphate levels strongly relate to vascular calcification."
+          "body": ". ההיפרפוספטמיה חמורה יותר בגיל מבוגר.** No age difference in hyperphosphatemia has been found between older and younger dialysis patients."
         }
       ],
       [
@@ -248954,7 +248954,7 @@
       1
     ],
     "t": "Hazzard",
-    "explanation": "**When prolonged pressure is relieved, reperfused tissue releases oxygen free radicals that cause new endothelial damage.** Inflammation and edema can precede visible breakdown by 2 to 7 days.\n\n**A. Pressure damage stops once the load is removed.** Deep muscle sustains irreversible deformation injury first while overlying lower-demand skin breaks down days later, and reperfusion adds further injury after pressure ends.\n**B. Reperfusion releases radicals that add injury.** Sudden re-oxygenation of ischemic tissue releases superoxide anions, hydroxyl radicals, and hydrogen peroxide that damage vascular endothelium. Inflammatory changes with tissue edema can also precede visible skin breakdown by 2 to 7 days.\n**C. Friction from the bedsheets caused the new damage.** Friction is a superficial force that injures only the upper epidermal layers, causing hyperkeratosis rather than deep pressure necrosis.\n**D. The redness reflects a new infection in the skin.** Purple or maroon intact skin roughly 48 hours after prolonged immobilization is classic for deep tissue pressure injury from muscle cell death rather than skin infection.\n\nTrap: Friction from the bedsheets is tempting as a cause of new damage in bed, but friction is superficial, whereas the deep damage evolves through reperfusion.\n\nReference · Hazzard 8e, ch. 46, pp. 681, 686.",
+    "explanation": "**When prolonged pressure is relieved, reperfused tissue releases oxygen free radicals that cause new endothelial damage.**\n\n**A. Pressure damage stops once the load is removed.** Deep muscle sustains irreversible deformation injury first while overlying lower-demand skin breaks down days later, and reperfusion adds further injury after pressure ends.\n**B. Reperfusion releases radicals that add injury.** Sudden re-oxygenation of ischemic tissue releases superoxide anions, hydroxyl radicals, and hydrogen peroxide that damage vascular endothelium. Inflammatory changes with tissue edema can also precede visible skin breakdown by 2 to 7 days.\n**C. Friction from the bedsheets caused the new damage.** Friction is a superficial force that injures only the upper epidermal layers, causing hyperkeratosis rather than deep pressure necrosis.\n**D. The redness reflects a new infection in the skin.** Purple or maroon intact skin roughly 48 hours after prolonged immobilization is classic for deep tissue pressure injury from muscle cell death rather than skin infection.\n\nTrap: Friction from the bedsheets is tempting as a cause of new damage in bed, but friction is superficial, whereas the deep damage evolves through reperfusion.\n\nReference · Hazzard 8e, ch. 46, pp. 681, 686.",
     "ref": "Hazzard 8e, ch. 46, pp. 681, 686",
     "images": [],
     "topic": 10,
@@ -249004,7 +249004,7 @@
     ],
     "explanationParts": [
       {
-        "text": "**When prolonged pressure is relieved, reperfused tissue releases oxygen free radicals that cause new endothelial damage.** Inflammation and edema can precede visible breakdown by 2 to 7 days.\n"
+        "text": "**When prolonged pressure is relieved, reperfused tissue releases oxygen free radicals that cause new endothelial damage.**\n"
       },
       {
         "options": [
@@ -260097,7 +260097,7 @@
       2
     ],
     "t": "Hazzard",
-    "explanation": "**Starting the angiotensin receptor–neprilysin inhibitor at least 36 hours after the last angiotensin-converting enzyme (ACE) inhibitor dose is meant to lower the risk of angioedema, which the combination can cause.** Rises in creatinine and potassium are less frequent with it than with an ACE inhibitor, whereas hypotension is more common.\n\n**A. Rise in serum potassium.** Elevations in serum potassium were actually less frequent with sacubitril/valsartan than with enalapril, so the 36-hour washout does not address hyperkalemia.\n**B. Persistent dry cough.** Dry hacking cough prompts discontinuation in 5% to 10% of chronic angiotensin-converting enzyme inhibitor users due to bradykinin, which switching off the inhibitor avoids, whereas the delay targets angioedema.\n**C. Angioedema of the face.** Sacubitril blocks neprilysin breakdown of vasoactive peptides, so overlapping it with residual angiotensin-converting enzyme inhibition compounds angioedema risk unless a 36-hour washout clears the enzyme inhibitor.\n**D. Rise in serum creatinine.** Creatinine elevation occurred less often with sacubitril/valsartan than with an angiotensin-converting enzyme inhibitor, whereas systemic hypotension is more frequent.\n\nTrap: Persistent dry cough tempts because it is the familiar ACE inhibitor problem, but the washout before the first dose targets angioedema.\n\nReference · Hazzard 8e, p. 1180.",
+    "explanation": "**Starting the angiotensin receptor–neprilysin inhibitor at least 36 hours after the last angiotensin-converting enzyme (ACE) inhibitor dose is meant to lower the risk of angioedema, which the combination can cause.**\n\n**A. Rise in serum potassium.** Elevations in serum potassium were actually less frequent with sacubitril/valsartan than with enalapril, so the 36-hour washout does not address hyperkalemia.\n**B. Persistent dry cough.** Dry hacking cough prompts discontinuation in 5% to 10% of chronic angiotensin-converting enzyme inhibitor users due to bradykinin, which switching off the inhibitor avoids, whereas the delay targets angioedema.\n**C. Angioedema of the face.** Sacubitril blocks neprilysin breakdown of vasoactive peptides, so overlapping it with residual angiotensin-converting enzyme inhibition compounds angioedema risk unless a 36-hour washout clears the enzyme inhibitor.\n**D. Rise in serum creatinine.** Creatinine elevation occurred less often with sacubitril/valsartan than with an angiotensin-converting enzyme inhibitor, whereas systemic hypotension is more frequent.\n\nTrap: Persistent dry cough tempts because it is the familiar ACE inhibitor problem, but the washout before the first dose targets angioedema.\n\nReference · Hazzard 8e, p. 1180.",
     "ref": "Hazzard 8e, p. 1180",
     "images": [],
     "topic": 18,
@@ -260139,7 +260139,7 @@
     ],
     "explanationParts": [
       {
-        "text": "**Starting the angiotensin receptor–neprilysin inhibitor at least 36 hours after the last angiotensin-converting enzyme (ACE) inhibitor dose is meant to lower the risk of angioedema, which the combination can cause.** Rises in creatinine and potassium are less frequent with it than with an ACE inhibitor, whereas hypotension is more common.\n"
+        "text": "**Starting the angiotensin receptor–neprilysin inhibitor at least 36 hours after the last angiotensin-converting enzyme (ACE) inhibitor dose is meant to lower the risk of angioedema, which the combination can cause.**\n"
       },
       {
         "options": [
@@ -264967,7 +264967,7 @@
       3
     ],
     "t": "Hazzard",
-    "explanation": "**Hematocrit is measured at baseline, 3 to 6 months after starting and then yearly, and the dose is reduced or stopped only above 54%.**\n\n**A. Reduce the dose until it falls below 50%.** A hematocrit above 50 is a pretreatment caution alongside elevated prostate antigen or untreated sleep apnea, whereas once therapy starts the reduction threshold is 54%.\n**B. Switch to a long-acting injection.** Long-acting injectable testosterone undecanoate and pellets cannot be withdrawn quickly if erythrocytosis develops, so short-acting gels or esters are favored in older men.\n**C. Stop testosterone until the hematocrit normalizes.** Temporary discontinuation is triggered if hematocrit exceeds 54%, not at 52%. Patients who develop erythrocytosis should be evaluated for hypoxic disorders such as obstructive sleep apnea or chronic lung disease.\n**D. Continue and recheck the hematocrit in a year.** At 9 months with clinical improvement and hematocrit 52% below the 54% threshold, transdermal gel continues safely with annual hematocrit monitoring.\n\nTrap: Reducing below 50% is tempting because 50 is a testosterone number, but it is the pretreatment caution.\n\nReference · Hazzard 8e, ch. 97, pp. 1526, 1534–1536.",
+    "explanation": "**Hematocrit is measured at baseline, 3 to 6 months after starting and then yearly, and the dose is reduced or stopped only above 54%.**\n\n**A. Reduce the dose until it falls below 50%.** A hematocrit above 50 is a pretreatment caution alongside elevated prostate antigen or untreated sleep apnea, whereas once therapy starts the reduction threshold is 54%.\n**B. Switch to a long-acting injection.** Long-acting injectable testosterone undecanoate and pellets cannot be withdrawn quickly if erythrocytosis develops, so short-acting gels or esters are favored in older men.\n**C. Stop testosterone until the hematocrit normalizes.** Temporary discontinuation is triggered if hematocrit exceeds 54%, not at 52%.\n**D. Continue and recheck the hematocrit in a year.** At 9 months with clinical improvement and hematocrit 52% below the 54% threshold, transdermal gel continues safely with annual hematocrit monitoring.\n\nTrap: Reducing below 50% is tempting because 50 is a testosterone number, but it is the pretreatment caution.\n\nReference · Hazzard 8e, ch. 97, pp. 1526, 1534–1536.",
     "ref": "Hazzard 8e, ch. 97, pp. 1526, 1534–1536",
     "images": [],
     "topic": 43,
@@ -265004,7 +265004,7 @@
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Stop testosterone until the hematocrit normalizes.** Temporary discontinuation is triggered if hematocrit exceeds 54%, not at 52%. Patients who develop erythrocytosis should be evaluated for hypoxic disorders such as obstructive sleep apnea or chronic lung disease."
+          "body": ". Stop testosterone until the hematocrit normalizes.** Temporary discontinuation is triggered if hematocrit exceeds 54%, not at 52%."
         }
       ],
       [
@@ -265533,7 +265533,7 @@
       1
     ],
     "t": "Hazzard",
-    "explanation": "**Thyroid hormone without hydrocortisone can precipitate adrenal crisis, so serum is drawn for cortisol and intravenous hydrocortisone started before levothyroxine 200 to 400 µg.**\n\n**A. Starting IV hydrocortisone before the cortisol result is back.** Because profound hypothyroidism may mask impaired adrenal reserve, drawing baseline serum cortisol and starting intravenous hydrocortisone immediately before results return is required practice.\n**B. Starting thyroid hormone before hydrocortisone has been given.** Administering thyroid hormone before intravenous hydrocortisone when adrenal reserve may be impaired risks precipitating life-threatening adrenal crisis.\n**C. Giving an initial levothyroxine dose of 200 to 400 µg.** An initial dose of 200 to 400 µg of levothyroxine is recommended in myxedema coma. Rapid-acting triiodothyronine carries acute cardiac risk and is generally discouraged in older adults.\n**D. Stopping hydrocortisone once the cortisol level proves adequate.** Hydrocortisone can be safely discontinued once the drawn serum cortisol proves adequate, while sedatives should be avoided due to slowed drug metabolism.\n\nTrap: Starting hydrocortisone before the result is tempting as the error, but it is correct practice, whereas thyroid hormone first risks crisis.\n\nReference · Hazzard 8e, ch. 98, p. 1553.",
+    "explanation": "**Thyroid hormone without hydrocortisone can precipitate adrenal crisis, so serum is drawn for cortisol and intravenous hydrocortisone started before levothyroxine 200 to 400 µg.**\n\n**A. Starting IV hydrocortisone before the cortisol result is back.** Because profound hypothyroidism may mask impaired adrenal reserve, drawing baseline serum cortisol and starting intravenous hydrocortisone immediately before results return is required practice.\n**B. Starting thyroid hormone before hydrocortisone has been given.** Administering thyroid hormone before intravenous hydrocortisone when adrenal reserve may be impaired risks precipitating life-threatening adrenal crisis.\n**C. Giving an initial levothyroxine dose of 200 to 400 µg.** An initial dose of 200 to 400 µg of levothyroxine is recommended in myxedema coma.\n**D. Stopping hydrocortisone once the cortisol level proves adequate.** Hydrocortisone can be safely discontinued once the drawn serum cortisol proves adequate.\n\nTrap: Starting hydrocortisone before the result is tempting as the error, but it is correct practice, whereas thyroid hormone first risks crisis.\n\nReference · Hazzard 8e, ch. 98, p. 1553.",
     "ref": "Hazzard 8e, ch. 98, p. 1553",
     "images": [],
     "topic": 23,
@@ -265562,14 +265562,14 @@
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Giving an initial levothyroxine dose of 200 to 400 µg.** An initial dose of 200 to 400 µg of levothyroxine is recommended in myxedema coma. Rapid-acting triiodothyronine carries acute cardiac risk and is generally discouraged in older adults."
+          "body": ". Giving an initial levothyroxine dose of 200 to 400 µg.** An initial dose of 200 to 400 µg of levothyroxine is recommended in myxedema coma."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Stopping hydrocortisone once the cortisol level proves adequate.** Hydrocortisone can be safely discontinued once the drawn serum cortisol proves adequate, while sedatives should be avoided due to slowed drug metabolism."
+          "body": ". Stopping hydrocortisone once the cortisol level proves adequate.** Hydrocortisone can be safely discontinued once the drawn serum cortisol proves adequate."
         }
       ]
     ],
@@ -268168,7 +268168,7 @@
     "suppliedArticle": false,
     "explanationIncomplete": false,
     "images": [],
-    "explanation": "**Loss of splenic filtration impairs clearance of antibody-coated encapsulated bacteria.** Howell-Jolly bodies after emergency abdominal surgery suggest loss of splenic function. The risk of severe infection is greatest in the first 3 years after splenectomy.\n\n**A. ירידה בייצור נויטרופילים.** After splenectomy, blood cell counts and lineage survival usually normalize within 2 to 3 weeks, whereas Howell-Jolly erythrocyte nuclear remnants signal absent splenic pitting rather than neutropenia.\n**B. פגיעה בסילוק של Opsonized Encapsulated Bacteria.** Splenic loss impairs clearance of opsonized encapsulated bacteria such as Streptococcus pneumoniae and disrupts capsular polysaccharide antibody responses, with 50% to 80% case fatality in pneumococcal sepsis.\n**C. פגיעה בתפקוד המשלים.** Howell-Jolly bodies point directly to lost splenic filtration after emergency trauma surgery rather than an isolated complement pathway defect.\n**D. ירידה בפעילות תאי Natural Killer.** Natural killer cells defend against viral infections, whereas patients without a spleen face no increased viral risk and instead succumb to encapsulated bacterial sepsis.\n\nTrap: Ignoring Howell-Jolly bodies after trauma surgery misses asplenia causing fulminant pneumococcal sepsis.\n\nReference · Harrison 22e, ch. 70, p. 482; ch. 151, p. 1190; Hazzard 8e, ch. 105, p. 1680.",
+    "explanation": "**Loss of splenic filtration impairs clearance of antibody-coated encapsulated bacteria.**\n\n**A. ירידה בייצור נויטרופילים.** After splenectomy, blood cell counts and lineage survival usually normalize within 2 to 3 weeks, whereas Howell-Jolly erythrocyte nuclear remnants signal absent splenic pitting rather than neutropenia.\n**B. פגיעה בסילוק של Opsonized Encapsulated Bacteria.** Splenic loss impairs clearance of opsonized encapsulated bacteria such as Streptococcus pneumoniae and disrupts capsular polysaccharide antibody responses, with 50% to 80% case fatality in pneumococcal sepsis.\n**C. פגיעה בתפקוד המשלים.** Howell-Jolly bodies point directly to lost splenic filtration after emergency trauma surgery rather than an isolated complement pathway defect.\n**D. ירידה בפעילות תאי Natural Killer.** Natural killer cells defend against viral infections, whereas patients without a spleen face no increased viral risk and instead succumb to encapsulated bacterial sepsis.\n\nTrap: Ignoring Howell-Jolly bodies after trauma surgery misses asplenia causing fulminant pneumococcal sepsis.\n\nReference · Harrison 22e, ch. 70, p. 482; ch. 151, p. 1190; Hazzard 8e, ch. 105, p. 1680.",
     "optionRationales": [
       [
         {
@@ -268201,7 +268201,7 @@
     ],
     "explanationParts": [
       {
-        "text": "**Loss of splenic filtration impairs clearance of antibody-coated encapsulated bacteria.** Howell-Jolly bodies after emergency abdominal surgery suggest loss of splenic function. The risk of severe infection is greatest in the first 3 years after splenectomy.\n"
+        "text": "**Loss of splenic filtration impairs clearance of antibody-coated encapsulated bacteria.**\n"
       },
       {
         "options": [
@@ -270844,7 +270844,7 @@
     "images": [],
     "edition": 8,
     "readerReference": "Hazzard 8e · ch. 80 · pp. 1232-1233",
-    "explanation": "**Nintedanib slows the decline in lung function in idiopathic pulmonary fibrosis, whereas chronic steroids are not the basis of treatment for this primarily fibrotic disease.**\n\n**A. טיפול כרוני בסטרואידים הוכח כמפחית תמותה בשל עיכוב התהליך הדלקתי.** Idiopathic pulmonary fibrosis is primarily a fibrotic rather than inflammatory disease, so chronic steroids and immunosuppressants are not the basis of treatment.\n**B. טיפול אנטיביוטי מניעתי מפחית החמרות חריפות ומשפר הישרדות.** Infections can trigger life-threatening flares of inflammation and scarring, but preventive antibiotics do not halt fibrotic progression in a disease with median survival of only a few years.\n**C. טיפול ב- Nintedanib מאט את קצב הירידה בתפקודי הריאה.** Nintedanib and pirfenidone are antifibrotic drugs that slow the progression of restrictive lung decline, though they do not reverse established scarring and commonly cause nausea or diarrhea.\n**D. טיפול בחמצן קבוע הוכח כמפחית תמותה.** Supplemental oxygen corrects hypoxia when present, but it neither modifies underlying parenchymal fibrosis nor alters progressive decline.\n\nTrap: Long-term steroids are tempting as anti-inflammatory treatment, but the disease is primarily fibrotic.\n\nReference · Hazzard 8e, ch. 80, pp. 1229, 1231.",
+    "explanation": "**Nintedanib slows the decline in lung function in idiopathic pulmonary fibrosis, whereas chronic steroids are not the basis of treatment for this primarily fibrotic disease.**\n\n**A. טיפול כרוני בסטרואידים הוכח כמפחית תמותה בשל עיכוב התהליך הדלקתי.** Idiopathic pulmonary fibrosis is primarily a fibrotic rather than inflammatory disease, so chronic steroids and immunosuppressants are not the basis of treatment.\n**B. טיפול אנטיביוטי מניעתי מפחית החמרות חריפות ומשפר הישרדות.** Infections can trigger life-threatening flares of inflammation and scarring, but preventive antibiotics do not halt fibrotic progression.\n**C. טיפול ב- Nintedanib מאט את קצב הירידה בתפקודי הריאה.** Nintedanib and pirfenidone are antifibrotic drugs that slow the progression of restrictive lung decline, though they do not reverse established scarring.\n**D. טיפול בחמצן קבוע הוכח כמפחית תמותה.** Supplemental oxygen corrects hypoxia when present, but it neither modifies underlying parenchymal fibrosis nor alters progressive decline.\n\nTrap: Long-term steroids are tempting as anti-inflammatory treatment, but the disease is primarily fibrotic.\n\nReference · Hazzard 8e, ch. 80, pp. 1229, 1231.",
     "optionRationales": [
       [
         {
@@ -270857,14 +270857,14 @@
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". טיפול אנטיביוטי מניעתי מפחית החמרות חריפות ומשפר הישרדות.** Infections can trigger life-threatening flares of inflammation and scarring, but preventive antibiotics do not halt fibrotic progression in a disease with median survival of only a few years."
+          "body": ". טיפול אנטיביוטי מניעתי מפחית החמרות חריפות ומשפר הישרדות.** Infections can trigger life-threatening flares of inflammation and scarring, but preventive antibiotics do not halt fibrotic progression."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". טיפול ב- Nintedanib מאט את קצב הירידה בתפקודי הריאה.** Nintedanib and pirfenidone are antifibrotic drugs that slow the progression of restrictive lung decline, though they do not reverse established scarring and commonly cause nausea or diarrhea."
+          "body": ". טיפול ב- Nintedanib מאט את קצב הירידה בתפקודי הריאה.** Nintedanib and pirfenidone are antifibrotic drugs that slow the progression of restrictive lung decline, though they do not reverse established scarring."
         }
       ],
       [
@@ -272158,7 +272158,7 @@
     "explanationIncomplete": false,
     "images": [],
     "edition": 8,
-    "explanation": "**Breast cancer agents carry distinct organ toxicities across endocrine, cytotoxic, and HER2-targeted classes, with cardiomyopathy standing out as a major hazard of trastuzumab.**\n\n**A. CYCLOPHOSPHAMIDE: תסמונת יד-רגל (HAND- FOOT SYNDROME).** Hand-foot syndrome occurs with capecitabine and tucatinib, whereas cyclophosphamide is an alkylating agent causing myelosuppression, nausea and vomiting, and cystitis.\n**B. PACLITAXEL (TAXOL): ירידה בתפקוד חדר שמאלי.** Paclitaxel causes myelosuppression, hypersensitivity reactions, neuropathy, and arthralgia, whereas reduced left ventricular function occurs with lapatinib and pertuzumab.\n**C. TRASTUZUMAB (HERCEPTIN): קרדיומיופתיה.** Trastuzumab targets the HER2 receptor and carries major toxicities of cardiomyopathy and infusion reactions, unlike ado-trastuzumab emtansine which causes transaminitis and thrombocytopenia.\n**D. LETROZOLE (FEMARA): דכוי מח עצם.** Letrozole is an aromatase inhibitor causing hot flashes, arthralgias, and bone mineral density loss, whereas cytotoxic chemotherapy drives higher myelosuppression in older adults due to reduced marrow reserve.\n\nTrap: Paclitaxel (Taxol) with reduced left ventricular function tempts because several HER2-targeted drugs lower left ventricular function, but paclitaxel's own toxicities are myelosuppression, neuropathy and hypersensitivity reactions.\n\nReference · Hazzard 8e, ch. 89, p. 1404, Table 89-4.",
+    "explanation": "**Breast cancer agents carry distinct organ toxicities across endocrine, cytotoxic, and HER2-targeted classes, with cardiomyopathy standing out as a major hazard of trastuzumab.**\n\n**A. CYCLOPHOSPHAMIDE: תסמונת יד-רגל (HAND- FOOT SYNDROME).** Hand-foot syndrome occurs with capecitabine and tucatinib, whereas cyclophosphamide is an alkylating agent causing myelosuppression, nausea and vomiting, and cystitis.\n**B. PACLITAXEL (TAXOL): ירידה בתפקוד חדר שמאלי.** Paclitaxel causes myelosuppression, hypersensitivity reactions, neuropathy, and arthralgia, whereas reduced left ventricular function occurs with lapatinib and pertuzumab.\n**C. TRASTUZUMAB (HERCEPTIN): קרדיומיופתיה.** Trastuzumab targets the HER2 receptor and carries major toxicities of cardiomyopathy and infusion reactions.\n**D. LETROZOLE (FEMARA): דכוי מח עצם.** Letrozole is an aromatase inhibitor causing hot flashes, arthralgias, and bone mineral density loss, whereas cytotoxic chemotherapy drives higher myelosuppression in older adults due to reduced marrow reserve.\n\nTrap: Paclitaxel (Taxol) with reduced left ventricular function tempts because several HER2-targeted drugs lower left ventricular function, but paclitaxel's own toxicities are myelosuppression, neuropathy and hypersensitivity reactions.\n\nReference · Hazzard 8e, ch. 89, p. 1404, Table 89-4.",
     "optionRationales": [
       [
         {
@@ -272178,7 +272178,7 @@
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". TRASTUZUMAB (HERCEPTIN): קרדיומיופתיה.** Trastuzumab targets the HER2 receptor and carries major toxicities of cardiomyopathy and infusion reactions, unlike ado-trastuzumab emtansine which causes transaminitis and thrombocytopenia."
+          "body": ". TRASTUZUMAB (HERCEPTIN): קרדיומיופתיה.** Trastuzumab targets the HER2 receptor and carries major toxicities of cardiomyopathy and infusion reactions."
         }
       ],
       [
@@ -354706,7 +354706,7 @@
     "source": "harrison-rq",
     "sourceLine": "Harrison 22e review question · Harrison ch. 402, Sex Development",
     "ref": "Harrison 22e review question · Harrison ch. 402, Sex Development",
-    "explanation": "**Raised 17-hydroxyprogesterone in a virilized 46,XX newborn indicates 21-hydroxylase deficiency, which can cause salt wasting with hyponatremia.** A salt-wasting crisis usually appears between 5 and 21 days of life.\n\n**A. High cortisol.** CYP21A2 mutations cause 90% to 95% of congenital adrenal hyperplasia and block 21-hydroxylase cortisol synthesis, raising pituitary corticotropin and shunting precursors into adrenal androgens rather than raising cortisol.\n**B. Hyperglycemia.** Glucocorticoid deficiency impairs glucose maintenance and predisposes newborns to hypoglycemia rather than hyperglycemia, so acute crisis care requires correcting hypoglycemia.\n**C. Hypernatremia.** Impaired aldosterone and cortisol secretion causes renal salt wasting, raising renin and driving hyponatremia alongside hyperkalemia in 40% of primary adrenal insufficiency rather than hypernatremia.\n**D. Hyponatremia.** Combined aldosterone and cortisol output loss leads to hyponatremia—present in 80% of primary adrenal insufficiency—while enzyme deficiency shunts precursors into androgens. A life-threatening salt-wasting crisis usually appears between 5 and 21 days of life and demands urgent fluids and hydrocortisone.\n\nTrap: Hypernatremia tempts because this is a disorder of adrenal salt control, but the missing mineralocorticoid leads to salt loss and a low sodium.\n\nReference · Harrison 22e, Ch. 398, pp. 3067, 3071, Table 398-10; Harrison 22e, Ch. 402, p. 3101.",
+    "explanation": "**Raised 17-hydroxyprogesterone in a virilized 46,XX newborn indicates 21-hydroxylase deficiency, which can cause salt wasting with hyponatremia.**\n\n**A. High cortisol.** CYP21A2 mutations cause 90% to 95% of congenital adrenal hyperplasia and block 21-hydroxylase cortisol synthesis, raising pituitary corticotropin and shunting precursors into adrenal androgens rather than raising cortisol.\n**B. Hyperglycemia.** Glucocorticoid deficiency impairs glucose maintenance and predisposes newborns to hypoglycemia rather than hyperglycemia, so acute crisis care requires correcting hypoglycemia.\n**C. Hypernatremia.** Impaired aldosterone and cortisol secretion causes renal salt wasting, raising renin and driving hyponatremia alongside hyperkalemia in 40% of primary adrenal insufficiency rather than hypernatremia.\n**D. Hyponatremia.** Combined aldosterone and cortisol output loss leads to hyponatremia while enzyme deficiency shunts precursors into androgens. A life-threatening salt-wasting crisis usually appears between 5 and 21 days of life and demands urgent fluids and hydrocortisone.\n\nTrap: Hypernatremia tempts because this is a disorder of adrenal salt control, but the missing mineralocorticoid leads to salt loss and a low sodium.\n\nReference · Harrison 22e, Ch. 398, pp. 3067, 3071, Table 398-10; Harrison 22e, Ch. 402, p. 3101.",
     "images": [],
     "topic": 59,
     "law": false,
@@ -354744,13 +354744,13 @@
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Hyponatremia.** Combined aldosterone and cortisol output loss leads to hyponatremia—present in 80% of primary adrenal insufficiency—while enzyme deficiency shunts precursors into androgens. A life-threatening salt-wasting crisis usually appears between 5 and 21 days of life and demands urgent fluids and hydrocortisone."
+          "body": ". Hyponatremia.** Combined aldosterone and cortisol output loss leads to hyponatremia while enzyme deficiency shunts precursors into androgens. A life-threatening salt-wasting crisis usually appears between 5 and 21 days of life and demands urgent fluids and hydrocortisone."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Raised 17-hydroxyprogesterone in a virilized 46,XX newborn indicates 21-hydroxylase deficiency, which can cause salt wasting with hyponatremia.** A salt-wasting crisis usually appears between 5 and 21 days of life.\n"
+        "text": "**Raised 17-hydroxyprogesterone in a virilized 46,XX newborn indicates 21-hydroxylase deficiency, which can cause salt wasting with hyponatremia.**\n"
       },
       {
         "options": [
@@ -398773,7 +398773,7 @@
     "source": "harrison-rq",
     "sourceLine": "Harrison 22e review question · Harrison ch. 146, Infectious Complications of Bites",
     "ref": "Harrison 22e review question · Harrison ch. 146, Infectious Complications of Bites",
-    "explanation": "**Ampicillin with sulbactam provides broad coverage for an infected human bite.** The wound may contain streptococci, staphylococci, Eikenella and oral anaerobes.\n\n**A. Ciprofloxacin monotherapy.** Ciprofloxacin covers gram-negative organisms, but lacks reliable anaerobic activity and must be paired with metronidazole or clindamycin rather than used as monotherapy.\n**B. Cefazolin monotherapy.** First-generation cephalosporins such as cefazolin miss beta-lactamase-producing oral anaerobes—present in 50% of human-bite infections—and Eikenella corrodens is resistant to them in vitro.\n**C. Ampicillin–sulbactam.** Ampicillin-sulbactam covers viridans streptococci, Staphylococcus aureus, Eikenella corrodens, and beta-lactamase-producing anaerobes across human-bite wounds.\n**D. Clindamycin monotherapy.** Clindamycin covers many anaerobes and gram-positive cocci, yet Eikenella corrodens is resistant to clindamycin in vitro, leaving a critical human-bite coverage gap.\n\nTrap: Clindamycin monotherapy may look adequate because it covers anaerobes, but Eikenella can survive that treatment.\n\nReference · Harrison 22e, Ch. 146, pp. 1144–1145, Table 146-1. Infectious Diseases Society of America, skin and soft tissue infections guideline, 2014, section XII.",
+    "explanation": "**Ampicillin with sulbactam provides broad coverage for an infected human bite.**\n\n**A. Ciprofloxacin monotherapy.** Ciprofloxacin covers gram-negative organisms, but lacks reliable anaerobic activity and must be paired with metronidazole or clindamycin rather than used as monotherapy.\n**B. Cefazolin monotherapy.** First-generation cephalosporins such as cefazolin miss beta-lactamase-producing oral anaerobes—present in 50% of human-bite infections—and Eikenella corrodens is resistant to them in vitro.\n**C. Ampicillin–sulbactam.** Ampicillin-sulbactam covers viridans streptococci, Staphylococcus aureus, Eikenella corrodens, and beta-lactamase-producing anaerobes across human-bite wounds.\n**D. Clindamycin monotherapy.** Clindamycin covers many anaerobes and gram-positive cocci, yet Eikenella corrodens is resistant to clindamycin in vitro, leaving a critical human-bite coverage gap.\n\nTrap: Clindamycin monotherapy may look adequate because it covers anaerobes, but Eikenella can survive that treatment.\n\nReference · Harrison 22e, Ch. 146, pp. 1144–1145, Table 146-1. Infectious Diseases Society of America, skin and soft tissue infections guideline, 2014, section XII.",
     "images": [],
     "topic": 27,
     "law": false,
@@ -398817,7 +398817,7 @@
     ],
     "explanationParts": [
       {
-        "text": "**Ampicillin with sulbactam provides broad coverage for an infected human bite.** The wound may contain streptococci, staphylococci, Eikenella and oral anaerobes.\n"
+        "text": "**Ampicillin with sulbactam provides broad coverage for an infected human bite.**\n"
       },
       {
         "options": [
