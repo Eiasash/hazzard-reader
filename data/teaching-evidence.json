@@ -82266,6 +82266,90 @@
       "firstSix": "It may be further aggravated by",
       "sha256": "f4961da92cbc2e9c0a9172cf80df5aad657d574cd367a2c149d6804331777bef"
     },
+    "question/mcq-049b9ddc025b8cdb42f9eb0c/opening@0807701acb555532af9d85e8dd5589745e573ec6f6eff57c620d9c7459867176": {
+      "source": "guidelines/PMC11157782-Parkinson-guideline-2024-fulltext.xml",
+      "locator": "section: Activating procedures",
+      "firstSix": "Occupational therapy should be prescribed for",
+      "sha256": "dd33d59b68b78b2678627ed3b5eb847005856df123b2432d92b9c6722a6df9fa"
+    },
+    "question/mcq-049b9ddc025b8cdb42f9eb0c/option/0@bbbd9c1f192beb4ed78110c760737fa661e32cb0b1bf75ca7daf606a9b79a7c4": {
+      "source": "guidelines/PMC11157782-Parkinson-guideline-2024-fulltext.xml",
+      "locator": "section: Activating procedures",
+      "firstSix": "Occupational therapy should be prescribed for",
+      "sha256": "dd33d59b68b78b2678627ed3b5eb847005856df123b2432d92b9c6722a6df9fa"
+    },
+    "question/mcq-049b9ddc025b8cdb42f9eb0c/option/1@07939765fd1b4fed7fd5f6f089e99ff8e9efa222f2a0bed1e33f247725d56a4f": {
+      "source": "Hazzard 8e",
+      "locator": "p. 945",
+      "firstSix": "A higher dose of levodopa may",
+      "sha256": "0d6975644ab7b58071e980c5dc5d284c2aba9c6f81b444f08c7518cb28db0d29"
+    },
+    "question/mcq-049b9ddc025b8cdb42f9eb0c/option/2@2f541c2f62df205e2be6c66a3b34f6de6f201ba597ccc77916cccc79f7b8a9c4": {
+      "source": "Hazzard 8e",
+      "locator": "p. 947",
+      "firstSix": "For this reason antimuscarinics should be",
+      "sha256": "0f070b447cf85d8d86ad5809ff2f1a4dba01752090ae9f115ccdbf419b75e13d"
+    },
+    "question/mcq-049b9ddc025b8cdb42f9eb0c/option/3@64e8113a1383b1aba92eafc4444b9ab710ee94747459bef1be74e6c313d11a9e": {
+      "source": "Hazzard 8e",
+      "locator": "p. 949",
+      "firstSix": "DBS surgery is typically indicated for",
+      "sha256": "bfeaf8eb14f9595a8a4df5fe55735f4d83843cffa09a901b58f0cb746e04349e"
+    },
+    "question/mcq-049b9ddc025b8cdb42f9eb0c/trap@25e2916046cf70756ce331e206df1829a66c978afa6a9c23e0ab92f7f78715a7": {
+      "source": "Hazzard 8e",
+      "locator": "p. 945",
+      "firstSix": "A higher dose of levodopa may",
+      "sha256": "0d6975644ab7b58071e980c5dc5d284c2aba9c6f81b444f08c7518cb28db0d29"
+    },
+    "question/mcq-04c0b93c708b6a1b6016d089/opening@201220ab5ea5eb6b86781a37c2240b4408a13c9e4d41334bb74c9222e2d8b4bc": {
+      "source": "Hazzard 8e",
+      "locator": "p. 949",
+      "firstSix": "DBS typically has little effect on",
+      "sha256": "35f51050587974174a7d5579206ac8fa9702d9f3b8e79bb23399e565352042c8"
+    },
+    "question/mcq-04c0b93c708b6a1b6016d089/option/0@69c869f793b1edfc7db89d6b1fb80cad2c89c66b6ee9314bfccd4c57ff0b3e32": {
+      "source": "Hazzard 8e",
+      "locator": "p. 949",
+      "firstSix": "DBS typically has little effect on",
+      "sha256": "35f51050587974174a7d5579206ac8fa9702d9f3b8e79bb23399e565352042c8"
+    },
+    "question/mcq-04c0b93c708b6a1b6016d089/option/0@de86e5e14c8ea474a1ffad031ae6899d3fd4eede5892f4423a1fb0158c4a8cc6": {
+      "source": "Hazzard 8e",
+      "locator": "p. 945",
+      "firstSix": "Behavioral sensory offs can consist of",
+      "sha256": "6cd7a15d2abba0b099faafd522ff5050d6df74069fe15d17490990560139950e"
+    },
+    "question/mcq-04c0b93c708b6a1b6016d089/option/1@538f3315a67628395d232955cc92515d67a1bd55c3796e3d6685b53abfc2ac46": {
+      "source": "Hazzard 8e",
+      "locator": "p. 949",
+      "firstSix": "With the exception of tremor motor",
+      "sha256": "4654d634c0188a0e5ce459869b2387e09bad926a15facfcc3e8a27d98bfb60d8"
+    },
+    "question/mcq-04c0b93c708b6a1b6016d089/option/2@701ae6665595b69288a3357de75c3465830539a80b899f21b393e21ceb81d0c7": {
+      "source": "Hazzard 8e",
+      "locator": "p. 949",
+      "firstSix": "Patients with significant speech gait depression",
+      "sha256": "f78f715391397f89429a11528ca0f887b4e0b073c9ebfaed8a75795046196a2d"
+    },
+    "question/mcq-04c0b93c708b6a1b6016d089/option/3@8cceee8a0da1bcc15c5963fb28cf07109899cf1455272feaaa1ab98639e30f79": {
+      "source": "Hazzard 8e",
+      "locator": "p. 949",
+      "firstSix": "DBS typically has little effect on",
+      "sha256": "35f51050587974174a7d5579206ac8fa9702d9f3b8e79bb23399e565352042c8"
+    },
+    "question/mcq-04c0b93c708b6a1b6016d089/option/3@9d38c469609e87be345d5200618594d5036d29b36c490d6ddcaa5b7866241030": {
+      "source": "Hazzard 8e",
+      "locator": "p. 947",
+      "firstSix": "Dopaminergic therapy probably has little or",
+      "sha256": "ffa4c1dfc5fd34a08c4660bc6702c89be2a0b3bdbee129dc29c0e496570d0712"
+    },
+    "question/mcq-04c0b93c708b6a1b6016d089/trap@dff021e540abeb6882bcc6420e40d84c9273428cf09fec68e8161f0ee3e3889c": {
+      "source": "Hazzard 8e",
+      "locator": "p. 949",
+      "firstSix": "With the exception of tremor motor",
+      "sha256": "4654d634c0188a0e5ce459869b2387e09bad926a15facfcc3e8a27d98bfb60d8"
+    },
     "question/mcq-05ab1b928c4a878b4b1e41f6/key-note@8ac765024e7be988d4e2d9ac7725dcdc3086c2c2cd09212717f050a1bcde4c37": {
       "source": "guidelines/PubMed-40820608-Badr-2025-AASM-central-sleep-apnea-treatment-guideline-abstract.txt",
       "locator": "section: RECOMMENDATIONS",
@@ -83040,6 +83124,54 @@
       "firstSix": "Symptoms of delirium often involve profound",
       "sha256": "f4f881867f4976d7f266d5b08c496767c00d39e0a348efb3eda832294774234d"
     },
+    "question/mcq-17f09ffd3c364a6152215ab7/opening@307d2a93a2164973192df90a977ce5cb431ca06ea2e812f7f818de88435b13d4": {
+      "source": "guidelines/PMC11561078-PD-cognition-guideline-2024-fulltext.xml",
+      "locator": "section: Questions to be asked when obtaining a patient’s medical history to assess affective disorders",
+      "firstSix": "In a recognizable clinical off-status medication",
+      "sha256": "4526fe6ddb5ab94cb798d5c6bce53350d868fdbc78c25dfb9db5e0d4c8e19890"
+    },
+    "question/mcq-17f09ffd3c364a6152215ab7/opening@d0e55e4588696e15665f629de6749bd71d6e70b64f02c36b1cd8acea18949dd0": {
+      "source": "guidelines/PMC11561078-PD-cognition-guideline-2024-fulltext.xml",
+      "locator": "section: Questions to be asked when obtaining a patient’s medical history to assess affective disorders",
+      "firstSix": "In a recognizable clinical off-status medication",
+      "sha256": "4526fe6ddb5ab94cb798d5c6bce53350d868fdbc78c25dfb9db5e0d4c8e19890"
+    },
+    "question/mcq-17f09ffd3c364a6152215ab7/option/0@5fb054a2a899cc29eae783f673cf401d88a6e1c2c4ce48c66cc023692fe73659": {
+      "source": "guidelines/PMC11561078-PD-cognition-guideline-2024-fulltext.xml",
+      "locator": "section: Questions to be asked when obtaining a patient’s medical history to assess affective disorders",
+      "firstSix": "In a recognizable clinical off-status medication",
+      "sha256": "4526fe6ddb5ab94cb798d5c6bce53350d868fdbc78c25dfb9db5e0d4c8e19890"
+    },
+    "question/mcq-17f09ffd3c364a6152215ab7/option/0@fca6c45fc068b5e0b26197d5e875f4065af0bbcffb33b5c66dbfe3a58a69378b": {
+      "source": "guidelines/PMC11561078-PD-cognition-guideline-2024-fulltext.xml",
+      "locator": "section: Questions to be asked when obtaining a patient’s medical history to assess affective disorders",
+      "firstSix": "When obtaining a medical history patients",
+      "sha256": "e2064abe0670f51bec2f9b5b334e1741f64dee90cb0970bf47b5dd380c3260ee"
+    },
+    "question/mcq-17f09ffd3c364a6152215ab7/option/1@5049894144ad051523457fc4cc7aeda5f424af9cd941a87ef37ec5819d0a8645": {
+      "source": "guidelines/PMC11561078-PD-cognition-guideline-2024-fulltext.xml",
+      "locator": "section: Questions to be asked when obtaining a patient’s medical history to assess affective disorders",
+      "firstSix": "Notably depression cannot be diagnosed solely",
+      "sha256": "e030c11d2172e4e1ac18bbd080076700396a387431dde22eab3862bac385bdc1"
+    },
+    "question/mcq-17f09ffd3c364a6152215ab7/option/2@760d49fa690426fd2aa393eb112ed5318f7291bcc10407ec440376d10fd98cc7": {
+      "source": "guidelines/PMC11561078-PD-cognition-guideline-2024-fulltext.xml",
+      "locator": "section: Questions to be asked when obtaining a patient’s medical history to assess affective disorders",
+      "firstSix": "Off-periods can also be associated with",
+      "sha256": "14a36ac8550b426567c99afcaef4d58d23f4ada2a9d171418ba4625b15ff1a98"
+    },
+    "question/mcq-17f09ffd3c364a6152215ab7/option/3@09cbb456a267360751b11dda571a9f1ee3aac8861ddf6786707fcddca53fe053": {
+      "source": "guidelines/PMC11561078-PD-cognition-guideline-2024-fulltext.xml",
+      "locator": "section: Questions to be asked when obtaining a patient’s medical history to assess affective disorders",
+      "firstSix": "An external medical history can provide",
+      "sha256": "d62db597a3382787774c6d853d2b417ad67b6cbc58aa1182330e67e376b224d0"
+    },
+    "question/mcq-17f09ffd3c364a6152215ab7/trap@a16305505d8d41d8ce09550063a3a569e6868dbcb9d8cb54cdb5e166cd8cc1e8": {
+      "source": "guidelines/PMC11561078-PD-cognition-guideline-2024-fulltext.xml",
+      "locator": "section: Questions to be asked when obtaining a patient’s medical history to assess affective disorders",
+      "firstSix": "Off-periods can also be associated with",
+      "sha256": "14a36ac8550b426567c99afcaef4d58d23f4ada2a9d171418ba4625b15ff1a98"
+    },
     "question/mcq-19cb2ed05f8aa844824c810d/opening@2ae1122b2c29d38e547c0dc7099fc32aca46e2815cf0a9280f096523932b0ee7": {
       "source": "Hazzard 8e",
       "locator": "p. 992",
@@ -83208,6 +83340,54 @@
       "firstSix": "RECOMMENDATION 18 If diagnostic uncertainty still",
       "sha256": "222166d7ddd22c0bf76185f0a57d1e97d54d7b4bc5e4c04cbfcf5d6804c40b53"
     },
+    "question/mcq-214447d92b5fd3a1ce1f161c/opening@61cc03fb81fbd4c4729b1cad809538b26f90655623feb31ac39e0da22d27ec07": {
+      "source": "guidelines/PMC11157782-Parkinson-guideline-2024-fulltext.xml",
+      "locator": "section: Akinetic crisis and withdrawal syndromes",
+      "firstSix": "In patients with severe protracted dopamine",
+      "sha256": "fc3db37c499a09c3523b5c99df0ade6dd86d1ba242a9568fb8f447b3be336413"
+    },
+    "question/mcq-214447d92b5fd3a1ce1f161c/opening@fa423c12643b5678c7ef061a8ab70585768ca91a7d6d11872977a528414333f1": {
+      "source": "guidelines/PMC11157782-Parkinson-guideline-2024-fulltext.xml",
+      "locator": "section: Impulse control disorders",
+      "firstSix": "If adverse effects of dopamine agonists",
+      "sha256": "aa0bbd4d2c9240ffab5e3ea2838455da5ba35fd2604138dec64ee290a5c7f88e"
+    },
+    "question/mcq-214447d92b5fd3a1ce1f161c/option/0@ce43f556f7fee3ddee3f980bead0b4bdcc2750b86abaea3cfab3e7415faed306": {
+      "source": "guidelines/PMC11157782-Parkinson-guideline-2024-fulltext.xml",
+      "locator": "section: Impulse control disorders",
+      "firstSix": "Gradual reduction of dopamine agonists is",
+      "sha256": "0e34730695a2aee9081fdc435f9ba40e97dea545f441dee1bba97f5dc7564b9e"
+    },
+    "question/mcq-214447d92b5fd3a1ce1f161c/option/1@9366177a7fd74926ede7a8d1dac76e6a9dc3ccc500f0663017754889ad449462": {
+      "source": "Hazzard 8e",
+      "locator": "p. 945",
+      "firstSix": "A higher dose of levodopa may",
+      "sha256": "0d6975644ab7b58071e980c5dc5d284c2aba9c6f81b444f08c7518cb28db0d29"
+    },
+    "question/mcq-214447d92b5fd3a1ce1f161c/option/2@4e6307471dd1c310fdca2e38e8da05098011d010a5f29028ecee5612fd744ddd": {
+      "source": "guidelines/PMC11588934-PD-delirium-psychosis-2024-fulltext.xml",
+      "locator": "section: The efficacy of reducing DA doses or even omitting DAs for ICD therapy",
+      "firstSix": "If discontinuation is unsuccessful for example",
+      "sha256": "07d674a487f7ec560e0aa41eca531c5bb128c2ad4602bf7defc5a4dd864174ce"
+    },
+    "question/mcq-214447d92b5fd3a1ce1f161c/option/2@5497ee7ffee03c129627b2c9c700563f7518ab3fde79e52ff643589a848fae2a": {
+      "source": "guidelines/PMC11157782-Parkinson-guideline-2024-fulltext.xml",
+      "locator": "section: Akinetic crisis and withdrawal syndromes",
+      "firstSix": "In patients with severe protracted dopamine",
+      "sha256": "fc3db37c499a09c3523b5c99df0ade6dd86d1ba242a9568fb8f447b3be336413"
+    },
+    "question/mcq-214447d92b5fd3a1ce1f161c/option/3@05c8eec3a1fbc8cbd3b64af82fa82de615a829d8f00d4a1c9c371a49c35a09b1": {
+      "source": "guidelines/PMC11157782-Parkinson-guideline-2024-fulltext.xml",
+      "locator": "section: Impulse control disorders",
+      "firstSix": "Cognitive behavioral therapy may be used",
+      "sha256": "4d60536ad4a948d594809ba57b68626963354c9f4d2f208ed4bf36445c355c2b"
+    },
+    "question/mcq-214447d92b5fd3a1ce1f161c/trap@faf37e85d53b5e3ea47e077d3e4ed3dd587239b2fdc2a59e77a989fafd5971a8": {
+      "source": "guidelines/PMC11157782-Parkinson-guideline-2024-fulltext.xml",
+      "locator": "section: Impulse control disorders",
+      "firstSix": "If adverse effects of dopamine agonists",
+      "sha256": "aa0bbd4d2c9240ffab5e3ea2838455da5ba35fd2604138dec64ee290a5c7f88e"
+    },
     "question/mcq-221d562c5778790dfd5d51c6/opening@8a0bd4d3c243385892c16a6e7dea013a9f611a54a940aa9004877a06c6daaac8": {
       "source": "Hazzard 8e",
       "locator": "p. 906",
@@ -83261,6 +83441,48 @@
       "locator": "p. 906",
       "firstSix": "MRI can provide more information if",
       "sha256": "d993e91010192adbd70629131914d70d2016ee1deb353877b3179e823bd1e84a"
+    },
+    "question/mcq-22486e780d7f2a66a6643d66/opening@90bdbd1e06d3a9876274cf77ece4c8dfcb2fff203413b01b26da2d84d4a9d055": {
+      "source": "guidelines/PMC9321158-Wenning-2022-MDS-MSA-diagnostic-criteria-fulltext.xml",
+      "locator": "section: MDS Diagnostic Criteria for MSA",
+      "firstSix": "Exclusion criteria for all categories if",
+      "sha256": "693a6a015c2cc5d5bc451757b4df66bed1b307721f8f7011bafdde823aa260d0"
+    },
+    "question/mcq-22486e780d7f2a66a6643d66/opening@9bae7edb1de18549e584eb41e7baa211632c36040b6d1a2a86852578debf396e": {
+      "source": "guidelines/PMC9321158-Wenning-2022-MDS-MSA-diagnostic-criteria-fulltext.xml",
+      "locator": "section: MDS Diagnostic Criteria for MSA",
+      "firstSix": "Exclusion criteria for all categories if",
+      "sha256": "693a6a015c2cc5d5bc451757b4df66bed1b307721f8f7011bafdde823aa260d0"
+    },
+    "question/mcq-22486e780d7f2a66a6643d66/option/0@96e942f1e78d9725762057c34e177c66780582a5730891f21a6e38b5f15e3ccc": {
+      "source": "guidelines/PMC9321158-Wenning-2022-MDS-MSA-diagnostic-criteria-fulltext.xml",
+      "locator": "section: MDS Diagnostic Criteria for MSA",
+      "firstSix": "Medications affecting noradrenaline transporter and vesicular",
+      "sha256": "206a9b7e8ade02df9e6b5c8aafd9d5fc1504a9019bf44486c028b3e6b77d4dd0"
+    },
+    "question/mcq-22486e780d7f2a66a6643d66/option/1@6a76cfab12b9e3bcd64b9935d0088295692350b43e495281263fb5e4d9eaf501": {
+      "source": "Hazzard 8e",
+      "locator": "p. 986",
+      "firstSix": "As with other synucleinopathies RBD is",
+      "sha256": "43e4f4c4305895c904f57df4c53963345b49e7a5e3274579c6162e648eddcfbd"
+    },
+    "question/mcq-22486e780d7f2a66a6643d66/option/2@a7b75b37f3aa903156c18e9d53b27f004a864414df8569bf1982cccfe11778ef": {
+      "source": "guidelines/PMC9321158-Wenning-2022-MDS-MSA-diagnostic-criteria-fulltext.xml",
+      "locator": "section: MDS Diagnostic Criteria for MSA",
+      "firstSix": "Exclusion criteria for all categories if",
+      "sha256": "693a6a015c2cc5d5bc451757b4df66bed1b307721f8f7011bafdde823aa260d0"
+    },
+    "question/mcq-22486e780d7f2a66a6643d66/option/3@b7a996b697e41807a4b1d3726ff9150a1b2c8e27cddfea88228a52a37fe5523f": {
+      "source": "guidelines/PMC9321158-Wenning-2022-MDS-MSA-diagnostic-criteria-fulltext.xml",
+      "locator": "section: MDS Diagnostic Criteria for MSA",
+      "firstSix": "Supportive non motor features StridorHigh pitched",
+      "sha256": "ec894c8604de1ab4b3f1dd7ecfbab11e7c1fcd36d596f72f782b836677a56424"
+    },
+    "question/mcq-22486e780d7f2a66a6643d66/trap@ebf859f0fffb398b4334bf282b8c3e8378f19da3db6ab6f7cb123759129793d5": {
+      "source": "guidelines/PMC9321158-Wenning-2022-MDS-MSA-diagnostic-criteria-fulltext.xml",
+      "locator": "section: MDS Diagnostic Criteria for MSA",
+      "firstSix": "Medications affecting noradrenaline transporter and vesicular",
+      "sha256": "206a9b7e8ade02df9e6b5c8aafd9d5fc1504a9019bf44486c028b3e6b77d4dd0"
     },
     "question/mcq-229bda334363647ed0270231/opening@2e5cb6b0885f498b9ccd4f17976885c6f1e19157896d9f844599c49b048cf4fd": {
       "source": "exam-cited/Dementia - Alzheimer IWG criteria 2024.pdf",
@@ -83370,6 +83592,54 @@
       "firstSix": "It further implies that brain amyloidosis",
       "sha256": "e40316014accf7fb33e403a6ad8df54898e1345fca88fdf859be1bfa6f7153ca"
     },
+    "question/mcq-252987fa80b3a45ea037b3f0/opening@01d9dd3668d72d287f611bab65acc7854ef4bf618006777fc1d1b469ad1f5d86": {
+      "source": "guidelines/PMC11561004-PD-motor-guideline-2024-fulltext.xml",
+      "locator": "section: How effective are intermittent apomorphine administrations compared to standard levodopa in the treatment of PD patients with fluctuations?",
+      "firstSix": "The effect with apomorphine occurred significantly",
+      "sha256": "9e2f9268fae203d54868d838b0d9815c2c24a08efe080023f1a7369156e82ce6"
+    },
+    "question/mcq-252987fa80b3a45ea037b3f0/opening@3a6ae7959bb1c211bedebb790e976cea219f5f35c613db2bc471e4145e51ffd5": {
+      "source": "guidelines/PMC11561004-PD-motor-guideline-2024-fulltext.xml",
+      "locator": "section: How effective are intermittent apomorphine administrations compared to standard levodopa in the treatment of PD patients with fluctuations?",
+      "firstSix": "The effect with apomorphine occurred significantly",
+      "sha256": "9e2f9268fae203d54868d838b0d9815c2c24a08efe080023f1a7369156e82ce6"
+    },
+    "question/mcq-252987fa80b3a45ea037b3f0/option/0@3a497ab2b189e39e76ef954422ed8a0bdd97977d6780a5f9ee765351c193a503": {
+      "source": "guidelines/PMC13506391-Parkinson-diagnosis-clinical-guidelines-2026-fulltext.xml",
+      "locator": "section: Apomorphine subcutaneous (SC)",
+      "firstSix": "7.3.2 Apomorphine is a potent dopamine",
+      "sha256": "d25609eeb9f6cfae7e130949934f13131355f6ebc394403fe2f338b3af6d9dd2"
+    },
+    "question/mcq-252987fa80b3a45ea037b3f0/option/1@298a6247438d1ec116c448d1122bcea6daa0c37aef569a0b69a0244e2d7d406e": {
+      "source": "guidelines/PMC11561004-PD-motor-guideline-2024-fulltext.xml",
+      "locator": "section: How effective is rapidly dissolving levodopa compared to standard-release levodopa in the treatment of PD patients with fluctuations?",
+      "firstSix": "Therefore the recommendations are based on",
+      "sha256": "a3fa985776bfbfa0e6ec6c0214a7f35247302201b835ad5e7259f1b732e3c64b"
+    },
+    "question/mcq-252987fa80b3a45ea037b3f0/option/1@38c600bc8c649094d172aecea35a14f703856de73984dfae7f20e7264904b5d1": {
+      "source": "Hazzard 8e",
+      "locator": "p. 943",
+      "firstSix": "A version of carbidopa/levodopa that dissolves",
+      "sha256": "699869974e1153a1a6c41bf525d5194d980f83fa346f84f4317416274139e716"
+    },
+    "question/mcq-252987fa80b3a45ea037b3f0/option/2@aa4c0236cd3ee6579253039fdf6efea8a2f50c6575fc95ded50ccade1a51a6ed": {
+      "source": "Hazzard 8e",
+      "locator": "p. 945",
+      "firstSix": "It may start working within 10",
+      "sha256": "418c271cca74a3430a3effb1a02541aca09983acdf5ac853983b6806769068a5"
+    },
+    "question/mcq-252987fa80b3a45ea037b3f0/option/3@88a897b243c672f126f29dbc5a5cf45084049e3ea89be4e98fae026dc9b74363": {
+      "source": "guidelines/PMC13506391-Parkinson-diagnosis-clinical-guidelines-2026-fulltext.xml",
+      "locator": "section: Apomorphine subcutaneous (SC)",
+      "firstSix": "It can be used in two",
+      "sha256": "05b5b45ec7da6e1a350649332c934b66f8e7585a1f5c2e376ddd798be83294aa"
+    },
+    "question/mcq-252987fa80b3a45ea037b3f0/trap@96273b876dd29975d1ca154b406829717684260916558d67b5b15f4e95f32ba0": {
+      "source": "Hazzard 8e",
+      "locator": "p. 943",
+      "firstSix": "A version of carbidopa/levodopa that dissolves",
+      "sha256": "699869974e1153a1a6c41bf525d5194d980f83fa346f84f4317416274139e716"
+    },
     "question/mcq-27e316127dcfe899105c52d9/opening@385813f14d28d26eecb68aa4cd23c8dd6cc796b099a9ab356cc9ae5f51935171": {
       "source": "guidelines/PMC9120398-Turner-2022-PractNeurol-Gold-Coast-ALS-criteria-Box1-fulltext.html",
       "locator": "section: Box 1.",
@@ -83411,6 +83681,48 @@
       "locator": "section: Box 1.",
       "firstSix": "Lower motor neurone dysfunction in a",
       "sha256": "220c3f20c75e5dd28f0d25e88c3e6ea45250e385b776f6d9d315577faf8d4730"
+    },
+    "question/mcq-290c43cf994ada46465582fd/opening@04b3e23d94f9ab31ad851578a0783b1e20efa172e3333478c558aa0b0cafd115": {
+      "source": "Hazzard 8e",
+      "locator": "p. 946",
+      "firstSix": "Depending on their distribution within the",
+      "sha256": "2d06047a336874a486f4033c19803211f130477a3458fc3362f8b6c5cb748266"
+    },
+    "question/mcq-290c43cf994ada46465582fd/opening@3b90a79302f950f861d0ff836f38ccf7cb290f5fab406dceba7adbfa0af574e3": {
+      "source": "Hazzard 8e",
+      "locator": "p. 946",
+      "firstSix": "This treatment can be associated with",
+      "sha256": "930ddbd5a142e2d24a8a4cb08f0fd133b6366bf03bee1ac26fe57be8a7275ccf"
+    },
+    "question/mcq-290c43cf994ada46465582fd/option/0@dc9f6cbd5a0971616364b4d857c41705336723e3e3335d84ef185e9672399cc8": {
+      "source": "Hazzard 8e",
+      "locator": "p. 946",
+      "firstSix": "This treatment can be associated with",
+      "sha256": "930ddbd5a142e2d24a8a4cb08f0fd133b6366bf03bee1ac26fe57be8a7275ccf"
+    },
+    "question/mcq-290c43cf994ada46465582fd/option/1@f25ebd2ff9179a0418b95113a33f4fa1d4fa9c2e10cc74ab2a0405e929aa4205": {
+      "source": "Hazzard 8e",
+      "locator": "p. 946",
+      "firstSix": "Diphasic dyskinesias are dyskinesias that occur",
+      "sha256": "9a1b25a9ab80390da103c19ea028946891a7e9818835e9f3750dd23dc36ec94f"
+    },
+    "question/mcq-290c43cf994ada46465582fd/option/2@54c9880c3ab3d9be86860e7e352c3e0df3d95ff5d6bad3c32ffc112729a95bfc": {
+      "source": "Hazzard 8e",
+      "locator": "p. 946",
+      "firstSix": "Depending on their distribution within the",
+      "sha256": "2d06047a336874a486f4033c19803211f130477a3458fc3362f8b6c5cb748266"
+    },
+    "question/mcq-290c43cf994ada46465582fd/option/3@2c63a6d447a8b8668bdcc7fc962b2d24939da10d25d79000ea40a0d03a4bf2f6": {
+      "source": "Hazzard 8e",
+      "locator": "p. 946",
+      "firstSix": "In the absence of so-called early",
+      "sha256": "525eb422433590ff5fa5bbd5a29e92b06505877f9d4fc96a5469442459dcc8d5"
+    },
+    "question/mcq-290c43cf994ada46465582fd/trap@eac2f16762023c8a52df5132f69ea2aa94419b7166a2f935c31508b575be581d": {
+      "source": "Hazzard 8e",
+      "locator": "p. 946",
+      "firstSix": "Depending on their distribution within the",
+      "sha256": "2d06047a336874a486f4033c19803211f130477a3458fc3362f8b6c5cb748266"
     },
     "question/mcq-29374aa399111adecb2de4f4/opening@4a1d99f8be01e3994822db3cf47b9d42b88655889eb56c401c1da8fc0788b210": {
       "source": "Hazzard 8e",
@@ -83651,6 +83963,90 @@
       "locator": "section: Numeric clinical staging",
       "firstSix": "Stage 4 Dementia with mild functional",
       "sha256": "ff89a49b3f8a9ebc5b22a5f012a9705677dcff51f98e820b5373bb0fffd19dc3"
+    },
+    "question/mcq-2b9faca41266fa8637eb4145/opening@413a837090bda5cbebcf0379f6f3c34d071947e0f0fa1c18ce5bcbfa0c0c19d7": {
+      "source": "Hazzard 8e",
+      "locator": "p. 946",
+      "firstSix": "In the absence of so-called early",
+      "sha256": "525eb422433590ff5fa5bbd5a29e92b06505877f9d4fc96a5469442459dcc8d5"
+    },
+    "question/mcq-2b9faca41266fa8637eb4145/opening@6e290a725c6401c2c478c6cbf6b7f8405b6eb7da32ffd8ad2b64fb045bf2640f": {
+      "source": "guidelines/PMC11561004-PD-motor-guideline-2024-fulltext.xml",
+      "locator": "section: How effective is rapidly dissolving levodopa compared to standard-release levodopa in the treatment of PD patients with fluctuations?",
+      "firstSix": "Therefore the recommendations are based on",
+      "sha256": "a3fa985776bfbfa0e6ec6c0214a7f35247302201b835ad5e7259f1b732e3c64b"
+    },
+    "question/mcq-2b9faca41266fa8637eb4145/option/0@cda4c80691f441208edba57d9960c1d2d89dc5adcb24ffd52fac77a13f62aaac": {
+      "source": "Hazzard 8e",
+      "locator": "p. 946",
+      "firstSix": "Reducing the individual dosage can resolve",
+      "sha256": "a958c65e7895547c9943192ae046eb441863f52ecf9d446f617972420be1d448"
+    },
+    "question/mcq-2b9faca41266fa8637eb4145/option/1@777de5b317e8bc815ca0370cb1498de1695eaea9aa99f3ee8525961dae8e441a": {
+      "source": "Hazzard 8e",
+      "locator": "p. 946",
+      "firstSix": "An alternative approach is to add",
+      "sha256": "b89fed80f33d76c41549e481993173b809caf222cb06a77019ec2a71f8ff0b85"
+    },
+    "question/mcq-2b9faca41266fa8637eb4145/option/2@40783693d42d7ae394fbf7e3d882f46b1771920c66edd93efba55aebb82c6046": {
+      "source": "Hazzard 8e",
+      "locator": "p. 945",
+      "firstSix": "For those patients who have offs",
+      "sha256": "346981c16e4d38ec2a57b25a3771789b0a944b31d70a9dedb3a89b8b29aace93"
+    },
+    "question/mcq-2b9faca41266fa8637eb4145/option/3@7b6b5cf83f6fe75100cb1c574da275cdbc4312e9ba04f4f2cff1395da8ff61fc": {
+      "source": "guidelines/PMC11561004-PD-motor-guideline-2024-fulltext.xml",
+      "locator": "section: How effective is rapidly dissolving levodopa compared to standard-release levodopa in the treatment of PD patients with fluctuations?",
+      "firstSix": "Therefore the recommendations are based on",
+      "sha256": "a3fa985776bfbfa0e6ec6c0214a7f35247302201b835ad5e7259f1b732e3c64b"
+    },
+    "question/mcq-2b9faca41266fa8637eb4145/trap@c633381a1a4af181eb370554e4fc5205a0c5e1ccbbb6f899b0d7aed7891549dd": {
+      "source": "Hazzard 8e",
+      "locator": "p. 946",
+      "firstSix": "Peak-dose dyskinesias occur when the plasma",
+      "sha256": "2e8bb8fb3faedfc9e75aaedbb16fba786108427a8b43a5cf514e8f3ddc13e20b"
+    },
+    "question/mcq-2bc8f21f12f9228d04184c44/opening@115633a2c1d67d78a6e99b3544af1d2094b48554befff94dd3cc3ab7fe46f11e": {
+      "source": "guidelines/PMC10024337-2022-orthostatic-hypotension-review-fulltext.xml",
+      "locator": "section: Active bedside standing test",
+      "firstSix": "Delayed blood pressure recovery can be",
+      "sha256": "8562e29d03df7e73ef4b3ce4abd1a0552167eb5f0e0fd41d89f073555f1873fd"
+    },
+    "question/mcq-2bc8f21f12f9228d04184c44/opening@88c6e62b9f32f015b8ebb0ce58bccf1aa3b757dc76af7c45b17483494702ec3f": {
+      "source": "guidelines/PMC10024337-2022-orthostatic-hypotension-review-fulltext.xml",
+      "locator": "section: Active bedside standing test",
+      "firstSix": "Delayed blood pressure recovery can be",
+      "sha256": "8562e29d03df7e73ef4b3ce4abd1a0552167eb5f0e0fd41d89f073555f1873fd"
+    },
+    "question/mcq-2bc8f21f12f9228d04184c44/option/0@c540851a03fff6c7fd1d4baf720c62f1d6d81c0c14ad0ebaa99b0f1f96274f89": {
+      "source": "guidelines/PMC10024337-2022-orthostatic-hypotension-review-fulltext.xml",
+      "locator": "section: Active bedside standing test",
+      "firstSix": "Delayed blood pressure recovery can be",
+      "sha256": "8562e29d03df7e73ef4b3ce4abd1a0552167eb5f0e0fd41d89f073555f1873fd"
+    },
+    "question/mcq-2bc8f21f12f9228d04184c44/option/1@100eb39c23ecd6286ee9e44fd10644c2284f370141643be35ccea6895198b869": {
+      "source": "guidelines/PMC10024337-2022-orthostatic-hypotension-review-fulltext.xml",
+      "locator": "section: Active bedside standing test",
+      "firstSix": "If bedside screening does not show",
+      "sha256": "aadc2dc256e62bfb9eb4ed74aad532f0639cf791c58a21d839f1f9d7cc7b7605"
+    },
+    "question/mcq-2bc8f21f12f9228d04184c44/option/2@c640923f6df0fd75dba1c5cde8dead6989a3d4ff5e777c52504d6c14bf11eee0": {
+      "source": "guidelines/PMC10024337-2022-orthostatic-hypotension-review-fulltext.xml",
+      "locator": "section: Active bedside standing test",
+      "firstSix": "For convenience sitting-to-standing rather than lying-to-standing",
+      "sha256": "c1d27dbd22cfd04b75c440ad279a83c54c0ba3b61a83e20e3fc76f5111033745"
+    },
+    "question/mcq-2bc8f21f12f9228d04184c44/option/3@4f6ffc69f077cc3e072b29397961b4ef6d031bcf327ac60182665085366f511e": {
+      "source": "guidelines/PMC10024337-2022-orthostatic-hypotension-review-fulltext.xml",
+      "locator": "section: Active bedside standing test",
+      "firstSix": "Intermittent blood pressure measurements might not",
+      "sha256": "dd428e4040b2c9bfc806e8c53df7b2e47a85604c4196dacf4bcee41f8a640a3e"
+    },
+    "question/mcq-2bc8f21f12f9228d04184c44/trap@90accf8bca500e56b7a30489eae64d5b93c7ce1b8b28e7cbda3c667fc00da022": {
+      "source": "guidelines/PMC10024337-2022-orthostatic-hypotension-review-fulltext.xml",
+      "locator": "section: Active bedside standing test",
+      "firstSix": "Delayed blood pressure recovery can be",
+      "sha256": "8562e29d03df7e73ef4b3ce4abd1a0552167eb5f0e0fd41d89f073555f1873fd"
     },
     "question/mcq-2bf2b1712cd89c87cea24969/opening@1004ccb7292822e56511168d6e20ee8884822868c74f29e83c13d5310561d110": {
       "source": "Hazzard 8e",
@@ -84144,6 +84540,42 @@
       "firstSix": "Third from a neuropathologic perspective A",
       "sha256": "93306df25d07b727179aa5190ff04efc03d3baafc1b3653e153c73a7e860a68d"
     },
+    "question/mcq-39ed22fff0edfe32241fb20b/opening@92ddeeb49a983e3a75831b46158c5f1f58fa93110a47dfd57eda3d8026845cda": {
+      "source": "guidelines/PMC5516529-Hoglinger-2017-MDS-PSP-criteria-with-tables.html",
+      "locator": "section: TABLE 1.",
+      "firstSix": "Basic features B1 Mandatory inclusion criteria",
+      "sha256": "c6037dad70e0408e0bb90e63fcbbd11725d72cece577d7805924f8f6ce97f02e"
+    },
+    "question/mcq-39ed22fff0edfe32241fb20b/option/0@5fe37024f82f16ac5cffeca19d638c48325f31ed96b372a9b43fcee7ff7eda18": {
+      "source": "Hazzard 8e",
+      "locator": "p. 992",
+      "firstSix": "While vertical gaze palsy can be",
+      "sha256": "d9f2caab3d70eab79f15712b8cf50624662e1f8eee65c686734b33de08d56827"
+    },
+    "question/mcq-39ed22fff0edfe32241fb20b/option/1@31770224dc6c29c2f89478bdf60fca62a797420725892ba44e0d15c4e56ae5fd": {
+      "source": "guidelines/PMC5516529-Hoglinger-2017-MDS-PSP-criteria-with-tables.html",
+      "locator": "section: TABLE 4.",
+      "firstSix": "Imaging findings IF1 Predominant midbrain atrophy",
+      "sha256": "1701a15d51a295b4113e7e37c70bc78a8f8c7448e2412551bcffefa578b3073e"
+    },
+    "question/mcq-39ed22fff0edfe32241fb20b/option/2@4c16ec9de3a37534540ab951c7467f664968a2bcc0a0e490cec478333fa46323": {
+      "source": "guidelines/PMC5516529-Hoglinger-2017-MDS-PSP-criteria-with-tables.html",
+      "locator": "section: TABLE 1.",
+      "firstSix": "Basic features B1 Mandatory inclusion criteria",
+      "sha256": "c6037dad70e0408e0bb90e63fcbbd11725d72cece577d7805924f8f6ce97f02e"
+    },
+    "question/mcq-39ed22fff0edfe32241fb20b/option/3@8e1f0f5282915218dafdb45575695b9050e41beda1cdbabb0821094f9d101e9a": {
+      "source": "guidelines/PMC5516529-Hoglinger-2017-MDS-PSP-criteria-with-tables.html",
+      "locator": "section: TABLE 1.",
+      "firstSix": "Basic features B1 Mandatory inclusion criteria",
+      "sha256": "c6037dad70e0408e0bb90e63fcbbd11725d72cece577d7805924f8f6ce97f02e"
+    },
+    "question/mcq-39ed22fff0edfe32241fb20b/trap@56d29fd9926c296bf822ffdbba4a2ab4260addadaf9505b586cbdfd1299163a4": {
+      "source": "guidelines/PMC5516529-Hoglinger-2017-MDS-PSP-criteria-with-tables.html",
+      "locator": "section: TABLE 4.",
+      "firstSix": "Imaging findings IF1 Predominant midbrain atrophy",
+      "sha256": "1701a15d51a295b4113e7e37c70bc78a8f8c7448e2412551bcffefa578b3073e"
+    },
     "question/mcq-39f1922a636abdbff1124e6e/option/2@da3370ab10118f1e715df7687a2f2209727f003dc4a3a49278892fef88a22a41": {
       "source": "Hazzard 8e",
       "locator": "p. 992",
@@ -84203,6 +84635,66 @@
       "locator": "section: Question 4: how effective is the acute levodopa test or an apomorphine test compared to long-term clinical follow-up for diagnosing PD?",
       "firstSix": "It revealed no superiority of acute",
       "sha256": "8d9d8cd4b54f419d2d0299d6fa3f6dcc073309f45dbfb33d3841fa24be697a96"
+    },
+    "question/mcq-3e17551c9e002f5e0f1e7837/opening@78f17fe05c42eda6b543abf44daa7e844cb1bb8421499a8829a39929c8e1690a": {
+      "source": "Hazzard 8e",
+      "locator": "p. 946",
+      "firstSix": "As mentioned previously the reason clozapine",
+      "sha256": "0bea6371e3ebe166c6a8a3201747e45c1492ce3634c365dfa46015224dee298b"
+    },
+    "question/mcq-3e17551c9e002f5e0f1e7837/opening@7a9c49d07046bb393c1d13101e8a0f6e17e0e5a080f26c3047eb5ea9e184af71": {
+      "source": "guidelines/PMC11561004-PD-motor-guideline-2024-fulltext.xml",
+      "locator": "section: How effective and safe are beta-blockers, primidone, or clozapine compared to placebo for the treatment of tremor in PD?",
+      "firstSix": "A limiting factor for the use",
+      "sha256": "de9c1649366a09b7f0603d89d6d84a0b89f56a878ec6ff7c39031cb77de52dc7"
+    },
+    "question/mcq-3e17551c9e002f5e0f1e7837/option/0@2f905185221ecf716ceecf96a4eef8bce9f85a12eb675e6058d0338f815a2f6b": {
+      "source": "guidelines/PMC11561004-PD-motor-guideline-2024-fulltext.xml",
+      "locator": "section: How effective and safe are beta-blockers, primidone, or clozapine compared to placebo for the treatment of tremor in PD?",
+      "firstSix": "A limiting factor for the use",
+      "sha256": "de9c1649366a09b7f0603d89d6d84a0b89f56a878ec6ff7c39031cb77de52dc7"
+    },
+    "question/mcq-3e17551c9e002f5e0f1e7837/option/0@d0a8e6c9821ded191df896a011ede0dcadc0768023341b52af37452654ea815d": {
+      "source": "guidelines/PMC11561004-PD-motor-guideline-2024-fulltext.xml",
+      "locator": "section: How effective and safe are beta-blockers, primidone, or clozapine compared to placebo for the treatment of tremor in PD?",
+      "firstSix": "Background Beta-blockers and primidone have been",
+      "sha256": "0a51a76506f05ae95beb84979d6d0849f38635ad73965e33186b1283af475bda"
+    },
+    "question/mcq-3e17551c9e002f5e0f1e7837/option/1@5d5704dda21f9f88ae5fd111ed6339db83f1d8501a41fa65a46cfbd98dd68133": {
+      "source": "guidelines/PMC11561004-PD-motor-guideline-2024-fulltext.xml",
+      "locator": "section: How effective and safe are beta-blockers, primidone, or clozapine compared to placebo for the treatment of tremor in PD?",
+      "firstSix": "However the high frequency of a",
+      "sha256": "502a2025bd3aaf8a72f02d346c22dbdd33533904314e42aa0b8cde9fbbf66a68"
+    },
+    "question/mcq-3e17551c9e002f5e0f1e7837/option/2@2a8fc6d090ca7a675fce06cdc08ffe8b1fe5fa66838887d6a8be5f964b4c9f10": {
+      "source": "Hazzard 8e",
+      "locator": "p. 947",
+      "firstSix": "For this reason antimuscarinics should be",
+      "sha256": "0f070b447cf85d8d86ad5809ff2f1a4dba01752090ae9f115ccdbf419b75e13d"
+    },
+    "question/mcq-3e17551c9e002f5e0f1e7837/option/2@7d246641ab5cb3e7dffe7b9f1e60758434403ca1debd02c9f24e424257844f5b": {
+      "source": "guidelines/PMC11561004-PD-motor-guideline-2024-fulltext.xml",
+      "locator": "section: How effective are anticholinergics compared to placebo for treating tremor in PD?",
+      "firstSix": "Anticholinergics should not be used in",
+      "sha256": "2ec4e76815c99e8842c0e6dd8a248c1d22f5ac6c96e44d1b9d83a457a353a531"
+    },
+    "question/mcq-3e17551c9e002f5e0f1e7837/option/3@0a81e0c4554ab3dd16f133aeea1b2816b596c232f6394f330f99bbde1b6af4f6": {
+      "source": "guidelines/PMC11561004-PD-motor-guideline-2024-fulltext.xml",
+      "locator": "section: How effective and safe are beta-blockers, primidone, or clozapine compared to placebo for the treatment of tremor in PD?",
+      "firstSix": "A limiting factor for the use",
+      "sha256": "de9c1649366a09b7f0603d89d6d84a0b89f56a878ec6ff7c39031cb77de52dc7"
+    },
+    "question/mcq-3e17551c9e002f5e0f1e7837/option/3@40f3db165b2ca0f68dddc18b2135389fa1f01b5d0fdc5bab48e83a331d6f7ffd": {
+      "source": "guidelines/PMC11561004-PD-motor-guideline-2024-fulltext.xml",
+      "locator": "section: How effective and safe are beta-blockers, primidone, or clozapine compared to placebo for the treatment of tremor in PD?",
+      "firstSix": "Clozapine leads to a significant improvement",
+      "sha256": "6824e8a3dd2a08d7d6ceeb8d790de82ce2e774710aab9b310751260ec03b290c"
+    },
+    "question/mcq-3e17551c9e002f5e0f1e7837/trap@e37d49e642222eeafe9d431c47b57ef82a2d914a07873cb720848568b84bedad": {
+      "source": "guidelines/PMC11561004-PD-motor-guideline-2024-fulltext.xml",
+      "locator": "section: How effective and safe are beta-blockers, primidone, or clozapine compared to placebo for the treatment of tremor in PD?",
+      "firstSix": "The data on primidone for the",
+      "sha256": "07dc984d1c1853ac44141a78202fb99c561cc9c050e91d7665556d4fca6e001d"
     },
     "question/mcq-3ee9dd8a7e99399e659ce3f4/opening@11bed660a1c77ecc48ce6cc2591142d847f6899c2b20e24f9dde53d89db634a7": {
       "source": "guidelines/PMC9321158-Wenning-2022-MDS-MSA-diagnostic-criteria-fulltext.xml",
@@ -84930,6 +85422,48 @@
       "firstSix": "On neuropsychological examination verbal and visual",
       "sha256": "21390c3e0951d33399d5861ba46cdf60d50b5670e504385d9be2341e0a1ae3c9"
     },
+    "question/mcq-4ddb6f1e084bf59c888d1663/opening@2f157b86c8c8db25ee035eee878a6d157ae45b6f68acfd687a35635588c38f50": {
+      "source": "guidelines/PMC5516529-Hoglinger-2017-MDS-PSP-criteria-with-tables.html",
+      "locator": "section: TABLE 4.",
+      "firstSix": "Akinesia A1 Progressive gait freezing within",
+      "sha256": "0777a3c260d795707b6159a8205287441fce21f50c5fecaeeb667310fd5811d5"
+    },
+    "question/mcq-4ddb6f1e084bf59c888d1663/opening@43709eaf971f3472eb95c60fe30bf0c5947e077bd461ad5a1fd31b433890d328": {
+      "source": "guidelines/PMC5516529-Hoglinger-2017-MDS-PSP-criteria-with-tables.html",
+      "locator": "section: TABLE 5.",
+      "firstSix": "PSP-RS A1 PSP with progressive gait",
+      "sha256": "726adda57fb26e8432521db28d67cfd9b37beeda0587e9f6fb45c0ac2debf2dc"
+    },
+    "question/mcq-4ddb6f1e084bf59c888d1663/option/0@a64c1001357a51a3e2b0b33e575eb7d3b5758bc468cdbf230cc976c559976628": {
+      "source": "guidelines/PMC5516529-Hoglinger-2017-MDS-PSP-criteria-with-tables.html",
+      "locator": "section: TABLE 5.",
+      "firstSix": "PSP Probable PSP Highly specific but",
+      "sha256": "09d0c10f5e8d217368dba7e471a25687594b2e56331f6ffdfbcfa7bc76ad768a"
+    },
+    "question/mcq-4ddb6f1e084bf59c888d1663/option/1@12c88ca609dcd34148c2612f522bd0a5930d43c47d7bfdadccfeb3b10c6d0be5": {
+      "source": "guidelines/PMC5516529-Hoglinger-2017-MDS-PSP-criteria-with-tables.html",
+      "locator": "section: TABLE 5.",
+      "firstSix": "PSP-RS A1 PSP with progressive gait",
+      "sha256": "726adda57fb26e8432521db28d67cfd9b37beeda0587e9f6fb45c0ac2debf2dc"
+    },
+    "question/mcq-4ddb6f1e084bf59c888d1663/option/2@d56d39356f898a021b63f3e4272dba4a3d59ed1b6448469d062db80f6517f0cb": {
+      "source": "Hazzard 8e",
+      "locator": "p. 940",
+      "firstSix": "TABLE 61-3 CRITERIA TO EXCLUDE THE",
+      "sha256": "e1b1cdf8584784c77479d1800329cc7ca1965508c4b44c2f34bf993b1af71084"
+    },
+    "question/mcq-4ddb6f1e084bf59c888d1663/option/3@147f5c56c0cc724121055ea4c41c6d16432d13eaa7e1ad979d1d48ab0ae4b3db": {
+      "source": "guidelines/PMC13812215-Parkinsonism-bedside-exam-2026-fulltext.xml",
+      "locator": "section: Vascular Parkinsonism",
+      "firstSix": "Vascular parkinsonism describes a syndrome of",
+      "sha256": "b4d1e90f86f0f8074092aa6b140e96177ddc2ab4c9e5e6e1d4dba3969b26d755"
+    },
+    "question/mcq-4ddb6f1e084bf59c888d1663/trap@45471653d78c5b0bb4d7bc3d11ab2ace90a75621739a96263b4c3f1caf83c5ee": {
+      "source": "guidelines/PMC5516529-Hoglinger-2017-MDS-PSP-criteria-with-tables.html",
+      "locator": "section: TABLE 5.",
+      "firstSix": "PSP Probable PSP Highly specific but",
+      "sha256": "09d0c10f5e8d217368dba7e471a25687594b2e56331f6ffdfbcfa7bc76ad768a"
+    },
     "question/mcq-4de6d9948dbcc3a296da4e47/option/0@de574da92d5680153b1cccd1c302360905ad6fb46848f21324ac94b4b96a0ce7": {
       "source": "exam-cited/Dementia - Vascular dementia VasCog-2 criteria 2025.pdf",
       "locator": "PDF p. 6",
@@ -85230,6 +85764,54 @@
       "firstSix": "46 For instance when treating nausea",
       "sha256": "048518e3b13ae05711560655f70ac275d92c8ea0a04520e32520b9e892cf3d85"
     },
+    "question/mcq-57d364e0820b25ee86c9c306/opening@413a5268f41f1614b1f1e88d627aa129a088111e00fd9c72aac510c63d98570a": {
+      "source": "guidelines/PMC11588934-PD-delirium-psychosis-2024-fulltext.xml",
+      "locator": "section: Which tests are suitable for the assessment of impulse control disorders in patients with PD compared to PD patients without impulse control disorders?",
+      "firstSix": "As ICD can occur at any",
+      "sha256": "505907c29f5b5b2f4fa2daa566f60504014e9da16a64a4505042b42b8032bb27"
+    },
+    "question/mcq-57d364e0820b25ee86c9c306/opening@6a96d1dc05d284a6790316c56af45aa61b5ef1ebc031bff9ae8829a286a70a45": {
+      "source": "guidelines/PMC11588934-PD-delirium-psychosis-2024-fulltext.xml",
+      "locator": "section: Which tests are suitable for the assessment of impulse control disorders in patients with PD compared to PD patients without impulse control disorders?",
+      "firstSix": "This is because ICD are not",
+      "sha256": "551b8d8ad55a52c0ca568bd25cbafca732e047defbfd2f6eed69166fe046c000"
+    },
+    "question/mcq-57d364e0820b25ee86c9c306/option/0@cec7ca4d9f322e8b88821f24addd63b77d8e830dcfa88debdab757ad3b25518c": {
+      "source": "guidelines/PMC11588934-PD-delirium-psychosis-2024-fulltext.xml",
+      "locator": "section: Which tests are suitable for the assessment of impulse control disorders in patients with PD compared to PD patients without impulse control disorders?",
+      "firstSix": "As ICD can occur at any",
+      "sha256": "505907c29f5b5b2f4fa2daa566f60504014e9da16a64a4505042b42b8032bb27"
+    },
+    "question/mcq-57d364e0820b25ee86c9c306/option/1@879264a99167e6549cce2cec8ccb38433053f1720294c53a305d118e8bc5dcff": {
+      "source": "guidelines/PMC11588934-PD-delirium-psychosis-2024-fulltext.xml",
+      "locator": "section: Which tests are suitable for the assessment of impulse control disorders in patients with PD compared to PD patients without impulse control disorders?",
+      "firstSix": "This is because ICD are not",
+      "sha256": "551b8d8ad55a52c0ca568bd25cbafca732e047defbfd2f6eed69166fe046c000"
+    },
+    "question/mcq-57d364e0820b25ee86c9c306/option/2@6a5d0090f1c036b33841130d888bd4865970a96a8dbd23109442e90687393793": {
+      "source": "guidelines/PMC11588934-PD-delirium-psychosis-2024-fulltext.xml",
+      "locator": "section: Which tests are suitable for the assessment of impulse control disorders in patients with PD compared to PD patients without impulse control disorders?",
+      "firstSix": "Therefore an external history is recommended",
+      "sha256": "e46138ff79eacf3cc470fd6d7bd9e11d1ad29a77b233ca8cbd4237df0abcc882"
+    },
+    "question/mcq-57d364e0820b25ee86c9c306/option/2@fe1a6092266e654c801cd5fc93e5790ae4cd99f03cd50c6906c1dd23922b0325": {
+      "source": "guidelines/PMC11588934-PD-delirium-psychosis-2024-fulltext.xml",
+      "locator": "section: Impulse control disorders",
+      "firstSix": "The gaming behaviour is uncontrollable for",
+      "sha256": "90d0d7f8e516799a7a1ef4c7758398721075c9495d3e0e7a607582946aad83c8"
+    },
+    "question/mcq-57d364e0820b25ee86c9c306/option/3@5a6bdaf9a5d6b2d5c70ad37e71ed4422a0584918824f6d819bd49e29c1407728": {
+      "source": "guidelines/PMC11588934-PD-delirium-psychosis-2024-fulltext.xml",
+      "locator": "section: Impulse control disorders",
+      "firstSix": "DDS is characterised by inappropriate use",
+      "sha256": "7c706f09b4e3a691c3a800c40e5a194b7af6c94a8f0c65176c5399b85f6a8cf5"
+    },
+    "question/mcq-57d364e0820b25ee86c9c306/trap@785d0e74363593fdbad56177e702112c0c9f230189d85954ae4a8c64ca9f0fc2": {
+      "source": "guidelines/PMC11588934-PD-delirium-psychosis-2024-fulltext.xml",
+      "locator": "section: Which tests are suitable for the assessment of impulse control disorders in patients with PD compared to PD patients without impulse control disorders?",
+      "firstSix": "As ICD can occur at any",
+      "sha256": "505907c29f5b5b2f4fa2daa566f60504014e9da16a64a4505042b42b8032bb27"
+    },
     "question/mcq-59eb38c248c46eabe923b021/opening@a81939be7b55fe53784bf746dd0b87213af0399b9db2a235135f8a6400c8ec90": {
       "source": "Hazzard 8e",
       "locator": "p. 839",
@@ -85410,6 +85992,90 @@
       "firstSix": "The presence of biomarkers of dementia",
       "sha256": "bace0687dea8ccb47cbd11219e8524516f12733a5decf64c817491074d2cdd7e"
     },
+    "question/mcq-5ca7c1b21ebdab91a9ead1aa/opening@3881b23014402415f3fa6e28d608f0b93e0114eca2c7660d2f1ff3d7e48532f4": {
+      "source": "guidelines/PMC11157782-Parkinson-guideline-2024-fulltext.xml",
+      "locator": "section: Differential indication of invasive procedures",
+      "firstSix": "Consideration for invasive procedures should be",
+      "sha256": "d04a44d3f599d1c22b14408edca9829d9db906a9860e237317af4431ef53ea74"
+    },
+    "question/mcq-5ca7c1b21ebdab91a9ead1aa/opening@9a6a933e66261c02395fce9e30bafb41706b5498c3d4792791295bd4d33074a1": {
+      "source": "guidelines/PMC13506391-Parkinson-diagnosis-clinical-guidelines-2026-fulltext.xml",
+      "locator": "section: Identifying candidates—the 5-2-1 rule",
+      "firstSix": "Any patient meeting one or more",
+      "sha256": "91c9ea7eafa144fd2fd05e5488491f27dc5deff7749bc80149fcc33f0175f6e4"
+    },
+    "question/mcq-5ca7c1b21ebdab91a9ead1aa/option/0@a289d855792bbc3005f6b0b9b5d9589e5f3e916f889fd6c577564c67a2f9f49d": {
+      "source": "guidelines/PMC11157782-Parkinson-guideline-2024-fulltext.xml",
+      "locator": "section: Differential indication of invasive procedures",
+      "firstSix": "Consideration for invasive procedures should be",
+      "sha256": "d04a44d3f599d1c22b14408edca9829d9db906a9860e237317af4431ef53ea74"
+    },
+    "question/mcq-5ca7c1b21ebdab91a9ead1aa/option/1@1906765ba58e1d01252b5e644aa3a81fdbcaf17bb29b830f96b906821d06888c": {
+      "source": "guidelines/PMC11157782-Parkinson-guideline-2024-fulltext.xml",
+      "locator": "section: Differential indication of invasive procedures",
+      "firstSix": "Consideration for invasive procedures should be",
+      "sha256": "d04a44d3f599d1c22b14408edca9829d9db906a9860e237317af4431ef53ea74"
+    },
+    "question/mcq-5ca7c1b21ebdab91a9ead1aa/option/2@2ea8d5700a891e9d8e84db1c39258cebe02c3fa06621d407ae2417d7d3141071": {
+      "source": "guidelines/PMC11157782-Parkinson-guideline-2024-fulltext.xml",
+      "locator": "section: Differential indication of invasive procedures",
+      "firstSix": "Consideration for invasive procedures should be",
+      "sha256": "d04a44d3f599d1c22b14408edca9829d9db906a9860e237317af4431ef53ea74"
+    },
+    "question/mcq-5ca7c1b21ebdab91a9ead1aa/option/3@9091ab68ca0af716fe65f28c251b21907850e08567a297695588b14e4aaf8f96": {
+      "source": "guidelines/PMC11157782-Parkinson-guideline-2024-fulltext.xml",
+      "locator": "section: Differential indication of invasive procedures",
+      "firstSix": "The decision for a specific procedure",
+      "sha256": "71f88158a4d4ce2b6d1b1cd05bf9b64037e24e4cb89e845bd89f68c832711045"
+    },
+    "question/mcq-5ca7c1b21ebdab91a9ead1aa/trap@5fb7dd9ec4bf16e09e7cc7fa9da2a33df66864b1fd31c091dd58fcd1dd09a569": {
+      "source": "guidelines/PMC13506391-Parkinson-diagnosis-clinical-guidelines-2026-fulltext.xml",
+      "locator": "section: Identifying candidates—the 5-2-1 rule",
+      "firstSix": "Any patient meeting one or more",
+      "sha256": "91c9ea7eafa144fd2fd05e5488491f27dc5deff7749bc80149fcc33f0175f6e4"
+    },
+    "question/mcq-5d7d63932952dab96628cb99/opening@97878f85a3d0aba88a1803991a092a1de8bf0a2576322e9b6cd6c34ae2c99a57": {
+      "source": "guidelines/PMC11561004-PD-motor-guideline-2024-fulltext.xml",
+      "locator": "section: How effective are dopaminergic and non-dopaminergic substances compared to placebo for the treatment of freezing of gait in PD?",
+      "firstSix": "Levodopa is superior to dopamine agonists",
+      "sha256": "aee6c572b62832365cd292623325575dd711c40a9c8e8f68f033edf69409cb93"
+    },
+    "question/mcq-5d7d63932952dab96628cb99/opening@b4bd1c75886ae1fd0e54b674142e16622a59ddd5c27b248f6a6ba8b3b3eb11f8": {
+      "source": "guidelines/PMC11561004-PD-motor-guideline-2024-fulltext.xml",
+      "locator": "section: How effective are dopaminergic and non-dopaminergic substances compared to placebo for the treatment of freezing of gait in PD?",
+      "firstSix": "Background Freezing of Gait FoG is",
+      "sha256": "e6e6df363eeac12da2528e63a88219a7a93e58bbe0f03d591cc969f4e30258ba"
+    },
+    "question/mcq-5d7d63932952dab96628cb99/option/0@71911c43da5e52b5f641d978444a125218b97e2f1547c8a31670914360272058": {
+      "source": "guidelines/PMC11561004-PD-motor-guideline-2024-fulltext.xml",
+      "locator": "section: How effective are dopaminergic and non-dopaminergic substances compared to placebo for the treatment of freezing of gait in PD?",
+      "firstSix": "Levodopa is superior to dopamine agonists",
+      "sha256": "aee6c572b62832365cd292623325575dd711c40a9c8e8f68f033edf69409cb93"
+    },
+    "question/mcq-5d7d63932952dab96628cb99/option/1@ff6738a15c95d655b075c8ebcefbf380b95eab42f3d563e262f0fd98a1f58a6b": {
+      "source": "guidelines/PMC11561004-PD-motor-guideline-2024-fulltext.xml",
+      "locator": "section: How effective are dopaminergic and non-dopaminergic substances compared to placebo for the treatment of freezing of gait in PD?",
+      "firstSix": "Levodopa is superior to dopamine agonists",
+      "sha256": "aee6c572b62832365cd292623325575dd711c40a9c8e8f68f033edf69409cb93"
+    },
+    "question/mcq-5d7d63932952dab96628cb99/option/2@b4e9a2d3a356e4d034b67d8898b11839daff10f836242c999b9d5291e0b2f326": {
+      "source": "Hazzard 8e",
+      "locator": "p. 947",
+      "firstSix": "Furthermore exposure to antimuscarinic drugs has",
+      "sha256": "b42b7af7a1ac056e55a5b704b22b55d5beb8785d30363c77024a513557737834"
+    },
+    "question/mcq-5d7d63932952dab96628cb99/option/3@add2fc9135105dbf840ee52ae5cfe12573f609fa737c303621111bcfea472eda": {
+      "source": "guidelines/PMC11561004-PD-motor-guideline-2024-fulltext.xml",
+      "locator": "section: How effective are dopaminergic and non-dopaminergic substances compared to placebo for the treatment of freezing of gait in PD?",
+      "firstSix": "Adenosine receptor blockers such as caffeine",
+      "sha256": "8c8b30cc0b0e8cff020fced8504e03cc8536cbcd5186e2765092a3ed9ab3d617"
+    },
+    "question/mcq-5d7d63932952dab96628cb99/trap@641064c0dd89427f6c365505838e2c42ae76254d412b2db57ebabf40e6ca5f47": {
+      "source": "guidelines/PMC11561004-PD-motor-guideline-2024-fulltext.xml",
+      "locator": "section: How effective are dopaminergic and non-dopaminergic substances compared to placebo for the treatment of freezing of gait in PD?",
+      "firstSix": "Levodopa is superior to dopamine agonists",
+      "sha256": "aee6c572b62832365cd292623325575dd711c40a9c8e8f68f033edf69409cb93"
+    },
     "question/mcq-62f9aef30b1d0e735705013e/opening@6298a71610bca3ac8daf92e351636b55257712e374d1ccdf82a3e222785f04fb": {
       "source": "guidelines/eScholarship-1zd719dv-Postuma-2015-MDS-PD-clinical-diagnostic-criteria-fulltext.pdf",
       "locator": "PDF p. 8",
@@ -85547,6 +86213,54 @@
       "locator": "PDF p. 6",
       "firstSix": "The patient or caregiver reports bilateral",
       "sha256": "9017358d4dbb12d5b8cbb96c2722287948b55e382d89d174e3114666a85f72dc"
+    },
+    "question/mcq-6b0b9b6e4ed6f44799910233/opening@e900358d591d0170eef852e980b0ec4d62047d958969454624f04833e0de86f9": {
+      "source": "guidelines/PMC11561078-PD-cognition-guideline-2024-fulltext.xml",
+      "locator": "section: Physical training to treat Parkinson’s disease mild cognitive impairment",
+      "firstSix": "Additionally no differentiation regarding the type",
+      "sha256": "1355e9c444cc549a2712c799604e584b91dc6fcec41e2193061cd3a4e8153b59"
+    },
+    "question/mcq-6b0b9b6e4ed6f44799910233/opening@ef40c23ae507a1f88d8506569cb0e406ff7f54210f29156ca766dcd848f805ce": {
+      "source": "Hazzard 8e",
+      "locator": "p. 870",
+      "firstSix": "PD-mild cognitive impairment PD-MCI similar to",
+      "sha256": "2efde53a09ca9f3af9171fef61b7637d650249cc3697518f3886b063f32309e4"
+    },
+    "question/mcq-6b0b9b6e4ed6f44799910233/option/0@6692666c5f3d41846daaea24f33849b7a719ce310b458cdfbd878dcc8e0b5e54": {
+      "source": "guidelines/PMC11561078-PD-cognition-guideline-2024-fulltext.xml",
+      "locator": "section: Physical training to treat Parkinson’s disease mild cognitive impairment",
+      "firstSix": "Additionally no differentiation regarding the type",
+      "sha256": "1355e9c444cc549a2712c799604e584b91dc6fcec41e2193061cd3a4e8153b59"
+    },
+    "question/mcq-6b0b9b6e4ed6f44799910233/option/1@a9c2f40e49dc460c939a50cf41474bfd087acd01af2775ad05a1d031928a18ca": {
+      "source": "guidelines/PMC11561078-PD-cognition-guideline-2024-fulltext.xml",
+      "locator": "section: Physical training to treat Parkinson’s disease mild cognitive impairment",
+      "firstSix": "Additionally no differentiation regarding the type",
+      "sha256": "1355e9c444cc549a2712c799604e584b91dc6fcec41e2193061cd3a4e8153b59"
+    },
+    "question/mcq-6b0b9b6e4ed6f44799910233/option/2@183937dd24b6ab9c471de95ecedb5c0ea53e504d5548d28ec6b93e5bac34f9f5": {
+      "source": "guidelines/PMC11561078-PD-cognition-guideline-2024-fulltext.xml",
+      "locator": "section: Physical training to treat Parkinson’s disease mild cognitive impairment",
+      "firstSix": "Additionally no differentiation regarding the type",
+      "sha256": "1355e9c444cc549a2712c799604e584b91dc6fcec41e2193061cd3a4e8153b59"
+    },
+    "question/mcq-6b0b9b6e4ed6f44799910233/option/2@c04600b2fc20da54f68f45e321008790e52e5e082a0496af55c58359a34225d0": {
+      "source": "Hazzard 8e",
+      "locator": "p. 948",
+      "firstSix": "Stretching exercises may help to compensate",
+      "sha256": "42efcdbab9041c4620d2eb02ac77870461d93135575cf998abcfec092777c894"
+    },
+    "question/mcq-6b0b9b6e4ed6f44799910233/option/3@8fbea538b13aff2741eefff59c89fed7c6e77ae8dfc7475471d9d07e96bd0ba6": {
+      "source": "guidelines/PMC11561078-PD-cognition-guideline-2024-fulltext.xml",
+      "locator": "section: Physical training to treat Parkinson’s disease mild cognitive impairment",
+      "firstSix": "Additionally no differentiation regarding the type",
+      "sha256": "1355e9c444cc549a2712c799604e584b91dc6fcec41e2193061cd3a4e8153b59"
+    },
+    "question/mcq-6b0b9b6e4ed6f44799910233/trap@d91d71549d88ea5a06cf3f2bba08e515ccb60f709afe0e9a4206d5f5bea7a73c": {
+      "source": "guidelines/PMC11561078-PD-cognition-guideline-2024-fulltext.xml",
+      "locator": "section: Physical training to treat Parkinson’s disease mild cognitive impairment",
+      "firstSix": "Additionally no differentiation regarding the type",
+      "sha256": "1355e9c444cc549a2712c799604e584b91dc6fcec41e2193061cd3a4e8153b59"
     },
     "question/mcq-6b29551f166fec779e4a82df/opening@3e44f4ae89d506c72c4e9830e3fa7a2ae4e307ee81d0ed8a4a536b8bbdddb107": {
       "source": "Hazzard 8e",
@@ -86418,6 +87132,60 @@
       "firstSix": "Stage 2 Transitional decline mild detectable",
       "sha256": "3102699b860422ddc0b351464b8fc07a9df8eefc3a80945619441bcbea4dd6b7"
     },
+    "question/mcq-7d51b68442cb67468a8f5a03/key-note@122a50b3e8527eb8ad94322a4773c3d44694e48b5b2db4b502caedf8f4398d14": {
+      "source": "guidelines/PMC11157782-Parkinson-guideline-2024-fulltext.xml",
+      "locator": "section: Activating procedures",
+      "firstSix": "Physiotherapy should be carried out for",
+      "sha256": "e7644a63483f4eea7d68a8286ceba739b890cb0bd66e356e0079e7d93ad5183e"
+    },
+    "question/mcq-7d51b68442cb67468a8f5a03/key-note@e6296474810b641c2c7c24f17d7a18d3bd87b7e34655cc3b6d9d28eb266edbaf": {
+      "source": "Hazzard 8e",
+      "locator": "p. 831",
+      "firstSix": "Parkinsonism At this time there are",
+      "sha256": "ec57be81e42c843a245d4283657da5cd84acc8e80191b2c167872e1230e29f92"
+    },
+    "question/mcq-7d51b68442cb67468a8f5a03/opening@3afce2f6e131b735163fbf1df1711dea20850904319881e09c2e5bae33439bb9": {
+      "source": "guidelines/PMC11157782-Parkinson-guideline-2024-fulltext.xml",
+      "locator": "section: Activating procedures",
+      "firstSix": "If this intensity cannot be maintained",
+      "sha256": "6928ffb1f06abbb31d54039073588e4023ec35c078e638087ea809acb592c21c"
+    },
+    "question/mcq-7d51b68442cb67468a8f5a03/opening@de79ad644257ec99c731de3e1c70bbf1703c9b70acb9bf3169b824c648da44f0": {
+      "source": "guidelines/PMC11157782-Parkinson-guideline-2024-fulltext.xml",
+      "locator": "section: Activating procedures",
+      "firstSix": "Physiotherapy should be carried out for",
+      "sha256": "e7644a63483f4eea7d68a8286ceba739b890cb0bd66e356e0079e7d93ad5183e"
+    },
+    "question/mcq-7d51b68442cb67468a8f5a03/option/0@e6d534da582cff5aeb1ffe05244cae433ae9c0530142f238f46dd8776864687b": {
+      "source": "guidelines/PMC11157782-Parkinson-guideline-2024-fulltext.xml",
+      "locator": "section: Activating procedures",
+      "firstSix": "Physiotherapy should be carried out for",
+      "sha256": "e7644a63483f4eea7d68a8286ceba739b890cb0bd66e356e0079e7d93ad5183e"
+    },
+    "question/mcq-7d51b68442cb67468a8f5a03/option/1@5af66860372348af579f9a876369f4eba033e081c2083235e24f4d4b77bba394": {
+      "source": "guidelines/PMC11157782-Parkinson-guideline-2024-fulltext.xml",
+      "locator": "section: Activating procedures",
+      "firstSix": "Physiotherapy should be geared towards the",
+      "sha256": "ff131aac3b09d451fad7b42a8d7bc8ddfa5a49126214df65207b1448b237875e"
+    },
+    "question/mcq-7d51b68442cb67468a8f5a03/option/2@1a165356c0444f8d160bbfb02fed11457b8c3919c539baaee004fd04dcd47016": {
+      "source": "guidelines/PMC11157782-Parkinson-guideline-2024-fulltext.xml",
+      "locator": "section: Activating procedures",
+      "firstSix": "If this intensity cannot be maintained",
+      "sha256": "6928ffb1f06abbb31d54039073588e4023ec35c078e638087ea809acb592c21c"
+    },
+    "question/mcq-7d51b68442cb67468a8f5a03/option/3@deb4339e93b99b560f1121d4294fefa394ad5b27e19f8c8f88fdc7b9ccf57e14": {
+      "source": "guidelines/PMC11157782-Parkinson-guideline-2024-fulltext.xml",
+      "locator": "section: Activating procedures",
+      "firstSix": "If this intensity cannot be maintained",
+      "sha256": "6928ffb1f06abbb31d54039073588e4023ec35c078e638087ea809acb592c21c"
+    },
+    "question/mcq-7d51b68442cb67468a8f5a03/trap@e0265700b7b27d146c6716a2825e4e276f1bf0b741d76b7eb9b2b9e9f3158bea": {
+      "source": "guidelines/PMC11157782-Parkinson-guideline-2024-fulltext.xml",
+      "locator": "section: Activating procedures",
+      "firstSix": "Physiotherapy should be carried out for",
+      "sha256": "e7644a63483f4eea7d68a8286ceba739b890cb0bd66e356e0079e7d93ad5183e"
+    },
     "question/mcq-7e402e62e766c4a7a7a59955/opening@46116c91ad8739be754bafe15ce03fc3d8b76a7bfa7bc4d04dedda0dc9332278": {
       "source": "Hazzard 8e",
       "locator": "p. 943",
@@ -86585,6 +87353,54 @@
       "locator": "section: Clinical features.",
       "firstSix": "Dementia defined as a progressive cognitive",
       "sha256": "dffd4217f0a09ee043513d843f32f5c7028e9c30c9f250a2279dc48a0729070e"
+    },
+    "question/mcq-80ef1fd3c6fbf84af6254951/opening@788b9621ce273d5c335ccfad4bf660189ded3cd93868a80fafea1b312cba9314": {
+      "source": "Hazzard 8e",
+      "locator": "p. 945",
+      "firstSix": "Adenosine A2A receptors are expressed in",
+      "sha256": "7ae1f73c1ae71f58eabc6beaa546bda7fdeb98bd16e5f55e108a5c17c9e6a99e"
+    },
+    "question/mcq-80ef1fd3c6fbf84af6254951/opening@df58107859cca67b89a7481995ea0d0e9dbc743ec9a08f024310ce0c8baa24ca": {
+      "source": "Hazzard 8e",
+      "locator": "p. 945",
+      "firstSix": "Istradefylline is a once-daily medication used",
+      "sha256": "01830dca01fa567deefdd47f59c22ad76ecc296c7d7e637fd1f95fe8f2f194d2"
+    },
+    "question/mcq-80ef1fd3c6fbf84af6254951/option/0@7bdfdbd83d908f317e7b02c58d9c2fab9d84cf49295d3b0db751d2448410b2fe": {
+      "source": "Hazzard 8e",
+      "locator": "p. 944",
+      "firstSix": "Other problems more likely to occur",
+      "sha256": "4a50946672ab400877ec48b07ceb906079ee77585fdd9fce0ccb25574b09d027"
+    },
+    "question/mcq-80ef1fd3c6fbf84af6254951/option/1@b5ece774fea2fc491734fe833562b0c5552b278dfe232cb114d9847739a2ccb5": {
+      "source": "Hazzard 8e",
+      "locator": "p. 945",
+      "firstSix": "Once daily dosing is now possible",
+      "sha256": "b8470fc0e00f35999e25d1ce2a27c2adb38dcca3ec26bf42f4bd6171f61a5ac0"
+    },
+    "question/mcq-80ef1fd3c6fbf84af6254951/option/2@7e346fac3c0deb6d4652a33d720f05ba23dab7ece7e27e3fb82b6619dfc3cdf2": {
+      "source": "Hazzard 8e",
+      "locator": "p. 944",
+      "firstSix": "Monoamine oxidase type B MAO-B inhibitors",
+      "sha256": "778ffc0af0165d6896e9ade9f5705d193dee5071ab3186cefedd9d4f234655b4"
+    },
+    "question/mcq-80ef1fd3c6fbf84af6254951/option/3@cdbc62ed7aac2fab683bc6025c7dde6ec80f7a2a8d781048ab59a8b779ab5e9a": {
+      "source": "Hazzard 8e",
+      "locator": "p. 945",
+      "firstSix": "Istradefylline is a once-daily medication used",
+      "sha256": "01830dca01fa567deefdd47f59c22ad76ecc296c7d7e637fd1f95fe8f2f194d2"
+    },
+    "question/mcq-80ef1fd3c6fbf84af6254951/trap@06233cf9661bc97a720d4993c53e4ca01a03cb9e854ef1eb50ee8bfe2d878f9e": {
+      "source": "Hazzard 8e",
+      "locator": "p. 944",
+      "firstSix": "Other problems more likely to occur",
+      "sha256": "4a50946672ab400877ec48b07ceb906079ee77585fdd9fce0ccb25574b09d027"
+    },
+    "question/mcq-80ef1fd3c6fbf84af6254951/trap@b14a770ead09dfe797124c94f51b980dd4eff30393d8c241edb951a3520f1ce7": {
+      "source": "Hazzard 8e",
+      "locator": "p. 944",
+      "firstSix": "Slow-release preparations of ropinirole and pramipexole",
+      "sha256": "869009e9a0e7843203e5a48340805edf031b1bbaffb73105f2d1ed6da82c349e"
     },
     "question/mcq-817fa9806edbdabac94edf80/opening@4994771d0caa2a058103fa369586dd51d8d9a371a6d7ee02112bbc40164debc3": {
       "source": "Hazzard 8e",
@@ -86814,6 +87630,102 @@
       "firstSix": "If the daughter after judicious counseling",
       "sha256": "259e840b3f6e61317056160f2e596d18d0dca918dea9b49612fc774449324a3b"
     },
+    "question/mcq-8b2e95d188a5ddb36e006c25/opening@1cf60baa983149c02279f40812f7b05a0cfeee4896af72e99fee34f007d22acc": {
+      "source": "guidelines/PMC11157782-Parkinson-guideline-2024-fulltext.xml",
+      "locator": "section: Impulse control disorders",
+      "firstSix": "Cognitive behavioral therapy may be used",
+      "sha256": "4d60536ad4a948d594809ba57b68626963354c9f4d2f208ed4bf36445c355c2b"
+    },
+    "question/mcq-8b2e95d188a5ddb36e006c25/opening@ea5e0ae270d7fe618d53bd22460555c80afe41fe1fb1ebc2507a128d791de2a2": {
+      "source": "guidelines/PMC11157782-Parkinson-guideline-2024-fulltext.xml",
+      "locator": "section: Impulse control disorders",
+      "firstSix": "Gradual reduction of dopamine agonists is",
+      "sha256": "0e34730695a2aee9081fdc435f9ba40e97dea545f441dee1bba97f5dc7564b9e"
+    },
+    "question/mcq-8b2e95d188a5ddb36e006c25/option/0@f66b84bbb4f3a0853f3f360dd1685dc2464ef7e3dd7f529ef2b23529ce6de837": {
+      "source": "guidelines/PMC11157782-Parkinson-guideline-2024-fulltext.xml",
+      "locator": "section: Impulse control disorders",
+      "firstSix": "Cognitive behavioral therapy may be used",
+      "sha256": "4d60536ad4a948d594809ba57b68626963354c9f4d2f208ed4bf36445c355c2b"
+    },
+    "question/mcq-8b2e95d188a5ddb36e006c25/option/1@395d27ab3f6e3871d2af3a57806da2b107c2d32bec4ffef462b806388dbbd153": {
+      "source": "guidelines/PMC11588934-PD-delirium-psychosis-2024-fulltext.xml",
+      "locator": "section: What is new in the 2023 guideline?",
+      "firstSix": "We recommend a gradual doses reduction",
+      "sha256": "b304b0f54131ed07a2d57fd74f215772f1a5e2f9051d888b24997ad5a378c15d"
+    },
+    "question/mcq-8b2e95d188a5ddb36e006c25/option/2@5030398ad94c8ecf7c835043972f7a1b5242357055c1d14cb39be96d47b6ccaf": {
+      "source": "guidelines/PMC11157782-Parkinson-guideline-2024-fulltext.xml",
+      "locator": "section: Impulse control disorders",
+      "firstSix": "For patients with an indication for",
+      "sha256": "23201b40f846a1483fa229ac25748ebd9bc0a1d04310dc3abfac5d3a46e3d857"
+    },
+    "question/mcq-8b2e95d188a5ddb36e006c25/option/3@54de56e9acdff471fca8cf44e5530cb15dbb626350f0a7b4be442d897c0d4e59": {
+      "source": "guidelines/PMC11157782-Parkinson-guideline-2024-fulltext.xml",
+      "locator": "section: Impulse control disorders",
+      "firstSix": "Bilateral STN-DBS is an effective therapy",
+      "sha256": "588f6ae17c4a30bb91f90ffa8d1813a50fd3903b3b48075eece989825d197f3b"
+    },
+    "question/mcq-8b2e95d188a5ddb36e006c25/trap@a93b7e9dc92e9800cea57c468a84c832d44f2daac8afa05a884d147ce0242416": {
+      "source": "guidelines/PMC11588934-PD-delirium-psychosis-2024-fulltext.xml",
+      "locator": "section: What is new in the 2023 guideline?",
+      "firstSix": "We recommend a gradual doses reduction",
+      "sha256": "b304b0f54131ed07a2d57fd74f215772f1a5e2f9051d888b24997ad5a378c15d"
+    },
+    "question/mcq-8e607b36e41b0f10a3b439f2/opening@5c88a00c7780298fb7adba384ab5f63e55baa1abb0561f7a7f0da54837debc5a": {
+      "source": "Hazzard 8e",
+      "locator": "p. 449",
+      "firstSix": "It is being used with increased",
+      "sha256": "b235b0af012ad73bb7dfb1b59afba42d36f3f5baa18b4fd4b1b89b46ea4fe2f1"
+    },
+    "question/mcq-8e607b36e41b0f10a3b439f2/opening@bd362d7c1cee787c3e4b1f69d00f97abcc42982067f2cecb9529473c684c76c7": {
+      "source": "guidelines/PMC12839495-PD-hospital-care-review-fulltext.xml",
+      "locator": "section: Dysphagia",
+      "firstSix": "One screening tool the Gugging Swallowing",
+      "sha256": "85c14fe5300d2fcd77ff5233592dd21cb13fe1e9a42b6d76150c8b0428d50749"
+    },
+    "question/mcq-8e607b36e41b0f10a3b439f2/option/0@8edd223ce0ebc80239ce1c1f41af7029e2a68818539c29c08124e368308a8b6c": {
+      "source": "guidelines/PMC12839495-PD-hospital-care-review-fulltext.xml",
+      "locator": "section: Dysphagia",
+      "firstSix": "13 64 While a video fluoroscopic",
+      "sha256": "a018ca6261805dbe03a3f809d87882319169aa1535ed52cc7418f0ba2ab49810"
+    },
+    "question/mcq-8e607b36e41b0f10a3b439f2/option/0@b6ce25d98c9ae5b280c22cc7ce6fbf705afdfc020be43e9cc39ef28a8d73a825": {
+      "source": "Hazzard 8e",
+      "locator": "p. 449",
+      "firstSix": "It is being used with increased",
+      "sha256": "b235b0af012ad73bb7dfb1b59afba42d36f3f5baa18b4fd4b1b89b46ea4fe2f1"
+    },
+    "question/mcq-8e607b36e41b0f10a3b439f2/option/1@6c83cc576f22604ad3112adce1e6b843b28accdbda6dc4a492df2441e2d949fa": {
+      "source": "guidelines/PMC12839495-PD-hospital-care-review-fulltext.xml",
+      "locator": "section: Dysphagia",
+      "firstSix": "One screening tool the Gugging Swallowing",
+      "sha256": "85c14fe5300d2fcd77ff5233592dd21cb13fe1e9a42b6d76150c8b0428d50749"
+    },
+    "question/mcq-8e607b36e41b0f10a3b439f2/option/2@2e159192ae0504c9deead74c196ef06bafde48e8ded08817c456bb0edf4b5c25": {
+      "source": "guidelines/PMC12839495-PD-hospital-care-review-fulltext.xml",
+      "locator": "section: Dysphagia",
+      "firstSix": "65 While no other dysphagia screening",
+      "sha256": "3ea79cedc5aabcba34eb91b089a38d619db9efd213689b6b6e8e068f282fc847"
+    },
+    "question/mcq-8e607b36e41b0f10a3b439f2/option/2@f1aa2a4e16cf486fe00da4ad499b974b18c751fee0480290109bda97d51aaa77": {
+      "source": "Hazzard 8e",
+      "locator": "p. 449",
+      "firstSix": "It combines the traditional endoscopic examination",
+      "sha256": "01d44fa5b01585e0a6c9baf54e945c83f93e9ecea77e73d2769f70d3cda99777"
+    },
+    "question/mcq-8e607b36e41b0f10a3b439f2/option/3@2414b461b3d76739f4ddaea46fb65f825cbe09c9afa462a22b49d210bf512337": {
+      "source": "Hazzard 8e",
+      "locator": "p. 449",
+      "firstSix": "It combines the traditional endoscopic examination",
+      "sha256": "01d44fa5b01585e0a6c9baf54e945c83f93e9ecea77e73d2769f70d3cda99777"
+    },
+    "question/mcq-8e607b36e41b0f10a3b439f2/trap@e1c14d1348aab47a8501d3f88a01aae125947bd77e104c11c6c8a30285d948ce": {
+      "source": "Hazzard 8e",
+      "locator": "p. 449",
+      "firstSix": "It is being used with increased",
+      "sha256": "b235b0af012ad73bb7dfb1b59afba42d36f3f5baa18b4fd4b1b89b46ea4fe2f1"
+    },
     "question/mcq-8fe4362fa229e996c0ea7164/opening@046ce1d7361d176cbbb274fc0c0fc8dd4564fb795b9d58ae67946baf976dce31": {
       "source": "guidelines/PubMed-18580131-Warden-2003-PAINAD-scale-abstract.xml",
       "locator": "section: Abstract",
@@ -87030,6 +87942,60 @@
       "firstSix": "Definition of Cardinal Parkinsonism Manifestations Examination",
       "sha256": "ccca5539acaa549cd2cc9ff8b073a8c6e94346c4fc4f45158ab22b34bd75f1ea"
     },
+    "question/mcq-959ef926c69993fddf35e106/key-note@c13357bdcf5c24d0b8b28725084d3940a917d4f8d1db48f1a45ad61cba59ad9e": {
+      "source": "guidelines/PMC5496518-McKeith-2017-DLB-fourth-consensus-fulltext.xml",
+      "locator": "section: Indicative biomarkers.",
+      "firstSix": "If one or more of these",
+      "sha256": "90a0963d30b4553e136a0f2e762c26c5dd5450ca7c06bc3f05906752ecf5ff11"
+    },
+    "question/mcq-959ef926c69993fddf35e106/key-note@f7a2e04e793c933459ef432638513786f93e3326048dc825aa306e859d3da75a": {
+      "source": "Hazzard 8e",
+      "locator": "p. 984",
+      "firstSix": "TABLE 63-3 MCKEITH CRITERIA FOR DLBa",
+      "sha256": "355c9ae835afc99591838eba2c6d8a7b75177da37866b1397e52c733c147bd3c"
+    },
+    "question/mcq-959ef926c69993fddf35e106/opening@0da997cc99258e5e607334462a2daec88d894cbdbe06f6be8c1b3bba848e56f2": {
+      "source": "guidelines/PMC5496518-McKeith-2017-DLB-fourth-consensus-fulltext.xml",
+      "locator": "section: Indicative biomarkers.",
+      "firstSix": "Clinicians should carefully interpret MIBG results",
+      "sha256": "cbc78b2b57937cdd910288575e2ddb277b0fcd2ca6e50870562d748275369d97"
+    },
+    "question/mcq-959ef926c69993fddf35e106/opening@c6bbca31ae3d6edc2caa07ccaa3fc69b70e7d74b7c1b404e7212c38f5277ba8e": {
+      "source": "guidelines/PMC5496518-McKeith-2017-DLB-fourth-consensus-fulltext.xml",
+      "locator": "section: Indicative biomarkers.",
+      "firstSix": "Clinicians should carefully interpret MIBG results",
+      "sha256": "cbc78b2b57937cdd910288575e2ddb277b0fcd2ca6e50870562d748275369d97"
+    },
+    "question/mcq-959ef926c69993fddf35e106/option/0@32feedf07ac6755007640fcbdf67c4d131418b7ce335f917c0364abb9b7ed23b": {
+      "source": "guidelines/PMC5496518-McKeith-2017-DLB-fourth-consensus-fulltext.xml",
+      "locator": "section: Indicative biomarkers.",
+      "firstSix": "Clinicians should carefully interpret MIBG results",
+      "sha256": "cbc78b2b57937cdd910288575e2ddb277b0fcd2ca6e50870562d748275369d97"
+    },
+    "question/mcq-959ef926c69993fddf35e106/option/1@1406284c714792170e6f4bd4956dcc7473fe3c86dd5f2216bcf863938f8b93eb": {
+      "source": "guidelines/PMC5496518-McKeith-2017-DLB-fourth-consensus-fulltext.xml",
+      "locator": "section: Indicative biomarkers.",
+      "firstSix": "If one or more of these",
+      "sha256": "90a0963d30b4553e136a0f2e762c26c5dd5450ca7c06bc3f05906752ecf5ff11"
+    },
+    "question/mcq-959ef926c69993fddf35e106/option/2@48edcff361e4da6acfc9d1223edb823c5a3be64e46e45a7c7c44b3dc7f09d4f3": {
+      "source": "Hazzard 8e",
+      "locator": "p. 984",
+      "firstSix": "Structural magnetic resonance imaging MRI often",
+      "sha256": "8d088d0b7244c99bbec215b927ded98002ec142a70b116960a94d2b8a6feaf61"
+    },
+    "question/mcq-959ef926c69993fddf35e106/option/3@526692b8cdfecf562c7f1561606bd8a0d506e3950b707ba57450d76c8224f453": {
+      "source": "guidelines/PMC5496518-McKeith-2017-DLB-fourth-consensus-fulltext.xml",
+      "locator": "section: Indicative biomarkers.",
+      "firstSix": "Reduced uptake on metaiodobenzylguanidine myocardial scintigraphy.123Iodine-MIBG",
+      "sha256": "1878bd52c7035d17973e347e128322d100a20486411decf4f7cbfe3f4ad06540"
+    },
+    "question/mcq-959ef926c69993fddf35e106/trap@c9280f935d811c034bd50eeb282a60c0b4cab0b97fc69359ab9ffc10a40433ff": {
+      "source": "guidelines/PMC5496518-McKeith-2017-DLB-fourth-consensus-fulltext.xml",
+      "locator": "section: Indicative biomarkers.",
+      "firstSix": "Clinicians should carefully interpret MIBG results",
+      "sha256": "cbc78b2b57937cdd910288575e2ddb277b0fcd2ca6e50870562d748275369d97"
+    },
     "question/mcq-974196f3bcdd34eefee5e9fb/opening@54f72865a0c465d75fbab39d6a7658a2979df45eb9687e32ef5442bbe0c8a8ae": {
       "source": "guidelines/PMC5516529-Hoglinger-2017-MDS-PSP-criteria-with-tables.html",
       "locator": "section: TABLE 4.",
@@ -87107,6 +88073,96 @@
       "locator": "PDF p. 20",
       "firstSix": "1.3 Care coordination 1.3.1 Provide people",
       "sha256": "9dbd0838895e1073d7d4aa617073504cabff83f7416133bfafe6c61fad43de6c"
+    },
+    "question/mcq-9955dc1ef5bea3bc1ba87a79/opening@7c8ec750af9e330ef6ae1e38abdfb4e89dc62ea3bda2617ebcfc0e6720374be1": {
+      "source": "Hazzard 8e",
+      "locator": "p. 668",
+      "firstSix": "Postprandial hypotension PPH PPH an often",
+      "sha256": "2a7e3640a9da0668a4bf114b41ca4448a36ee6dad8c276523df112cc5fe206fd"
+    },
+    "question/mcq-9955dc1ef5bea3bc1ba87a79/opening@9292391a685e1e2eeb9894f26f2bc28e1721045e1509225a13f7fbf39a345813": {
+      "source": "Hazzard 8e",
+      "locator": "p. 675",
+      "firstSix": "For PPH antihypertensive medications should be",
+      "sha256": "4d22ef49e4b57e90f454aa18bdf2cb9f15d037e72d287b1eafea62e51e9d42f4"
+    },
+    "question/mcq-9955dc1ef5bea3bc1ba87a79/option/0@1ef7018c448e6acca520defb5df0f754ab3b07896106fcf0a2239fe759f38732": {
+      "source": "guidelines/PMC10024337-2022-orthostatic-hypotension-review-fulltext.xml",
+      "locator": "section: Eating frequent small meals and decreasing alcohol intake",
+      "firstSix": "Postprandial hypotension is defined as a",
+      "sha256": "7202357a544566cc418d5d3313d0aca275acfd687c840cdb70b8e5addd6d4c3e"
+    },
+    "question/mcq-9955dc1ef5bea3bc1ba87a79/option/1@bc4ccd644cbb9d918a4201b8a162f6b23b304ff191b6fb0a302c936d15b28ff2": {
+      "source": "Hazzard 8e",
+      "locator": "p. 675",
+      "firstSix": "The treatment of OH and postprandial",
+      "sha256": "4022bc42bcea1cc8f5fad4d8da958c7934bcc06476edca7c5ad42469da2266dd"
+    },
+    "question/mcq-9955dc1ef5bea3bc1ba87a79/option/1@e81c08da352130207c8b2fc98f9e9a747dac839b21b9fd207c633c3beb78996a": {
+      "source": "Hazzard 8e",
+      "locator": "p. 675",
+      "firstSix": "Pharmacologic treatment for severe forms of",
+      "sha256": "d23fce90b0ab72587d861e20ed1f7327b4f4572ba3a93586cc9c956877d59e24"
+    },
+    "question/mcq-9955dc1ef5bea3bc1ba87a79/option/2@1ea0b3a2eabd411db51c53ee3286afe01676f8dde8a0bd65d438e2454b9e6e86": {
+      "source": "Hazzard 8e",
+      "locator": "p. 675",
+      "firstSix": "For PPH antihypertensive medications should be",
+      "sha256": "4d22ef49e4b57e90f454aa18bdf2cb9f15d037e72d287b1eafea62e51e9d42f4"
+    },
+    "question/mcq-9955dc1ef5bea3bc1ba87a79/option/3@6f84cbf6132c763cbcfefa0ed132fb6104f15c52c6e225f9482addc12e81b10f": {
+      "source": "guidelines/PMC11157782-Parkinson-guideline-2024-fulltext.xml",
+      "locator": "section: Orthostatic hypotension",
+      "firstSix": "For drug therapy of nocturnal recumbent",
+      "sha256": "857d3e611488a0c6e2adb39ea4ca0135670e62336385f5de4804cd8e64297655"
+    },
+    "question/mcq-9955dc1ef5bea3bc1ba87a79/trap@51b0a6d3b989295cdbefcbc5354e434415829ddbbdbc0418730606504278e1a3": {
+      "source": "guidelines/PMC10024337-2022-orthostatic-hypotension-review-fulltext.xml",
+      "locator": "section: Eating frequent small meals and decreasing alcohol intake",
+      "firstSix": "Postprandial hypotension is defined as a",
+      "sha256": "7202357a544566cc418d5d3313d0aca275acfd687c840cdb70b8e5addd6d4c3e"
+    },
+    "question/mcq-995f55c14ef22074fd3c91a8/opening@d462cc533dabfbd0b07afc7e58f0655651323b786ad2959f15ffcd8b988e5ff4": {
+      "source": "Hazzard 8e",
+      "locator": "p. 992",
+      "firstSix": "Concurrent cortical sensory loss is seen",
+      "sha256": "137ccd3eb1ddd83036c902d60a91ae53e5b62dd3555962b99b6f1912d0d829a7"
+    },
+    "question/mcq-995f55c14ef22074fd3c91a8/opening@f28d2451df309cf70a5e4123033f0e719d6404fda1416a5a5ee6a0511c599db3": {
+      "source": "Hazzard 8e",
+      "locator": "p. 992",
+      "firstSix": "Concurrent cortical sensory loss is seen",
+      "sha256": "137ccd3eb1ddd83036c902d60a91ae53e5b62dd3555962b99b6f1912d0d829a7"
+    },
+    "question/mcq-995f55c14ef22074fd3c91a8/option/0@f071f42b1746161612383a12a2495420bbe52d35be757dfdfb446a3736c8f3ec": {
+      "source": "Hazzard 8e",
+      "locator": "p. 992",
+      "firstSix": "This is identified by testing for",
+      "sha256": "f4ddffec73ae9769753441d576dcfe8e67b487fa4b9f5b63e05e975073573429"
+    },
+    "question/mcq-995f55c14ef22074fd3c91a8/option/1@bea32d4f245cb1a62123b1dd065bde30e6254b1945a9da611f526dd177d9c83e": {
+      "source": "guidelines/PMC5516529-Hoglinger-2017-MDS-PSP-criteria-with-tables.html",
+      "locator": "section: TABLE 4.",
+      "firstSix": "Limb myoclonus",
+      "sha256": "6595eb9615403d52922200af63dffa70cf2d849ab4c16608f9ab6de7ce9aad58"
+    },
+    "question/mcq-995f55c14ef22074fd3c91a8/option/2@87f4088dc1c958e5f5a71de3b9d31bba2ab2b02a2462c6d1f0d7d7cd1990844e": {
+      "source": "guidelines/PMC5516529-Hoglinger-2017-MDS-PSP-criteria-with-tables.html",
+      "locator": "section: TABLE 4.",
+      "firstSix": "Cortical signs Orobuccal or limb apraxia",
+      "sha256": "5924d02db5affd7483aab5e0cabeeff21c1c80a9b586d8eb463541fd9ea7a4f8"
+    },
+    "question/mcq-995f55c14ef22074fd3c91a8/option/3@ebb22e9f288da49f029e7fc26f33c0bcea31dd0a4adbe1314389ee984dbbd0fb": {
+      "source": "Hazzard 8e",
+      "locator": "p. 992",
+      "firstSix": "Concurrent cortical sensory loss is seen",
+      "sha256": "137ccd3eb1ddd83036c902d60a91ae53e5b62dd3555962b99b6f1912d0d829a7"
+    },
+    "question/mcq-995f55c14ef22074fd3c91a8/trap@4473e84f219687d85f56cc739fd497973140bc229b0905a4a4583ad7c4388c79": {
+      "source": "Hazzard 8e",
+      "locator": "p. 992",
+      "firstSix": "Concurrent cortical sensory loss is seen",
+      "sha256": "137ccd3eb1ddd83036c902d60a91ae53e5b62dd3555962b99b6f1912d0d829a7"
     },
     "question/mcq-99e871e034eb992ca64c5fff/opening@bf800560f49c3352fc6e5e42061186c4ba2c91a81d89ea2445b98ec9216ec4ba": {
       "source": "guidelines/PMC11588934-PD-delirium-psychosis-2024-fulltext.xml",
@@ -87198,6 +88254,48 @@
       "firstSix": "However the absence of RBD does",
       "sha256": "bf9a0e9c3c4251e1cf82658dc55cdf2b6a688a2c4691244bdf05468210fd47e8"
     },
+    "question/mcq-9bfe80e67f293bb875043c76/opening@71dce113f7623b707fe1ed692e332438f58f90733d1be2af0d1a53b80aa26146": {
+      "source": "guidelines/PMC12839495-PD-hospital-care-review-fulltext.xml",
+      "locator": "section: Medication Timing",
+      "firstSix": "29 Errors or unavailability can arise",
+      "sha256": "08a6ec9b01a1871b02af3d8a8fd6e61773e3d443e7b59eba116bf14b74f79c25"
+    },
+    "question/mcq-9bfe80e67f293bb875043c76/opening@981e11349bd3719e80f266dfd41af0766a67a95eb3aacac9eaa2abba7794c079": {
+      "source": "guidelines/PMC12839495-PD-hospital-care-review-fulltext.xml",
+      "locator": "section: Medication Timing",
+      "firstSix": "41 Optimally formulation changes should be",
+      "sha256": "bf9c62dcfa070153075bb32b2a2ca0a460ded4452fe33f39e2c46aaed09d3b35"
+    },
+    "question/mcq-9bfe80e67f293bb875043c76/option/0@80997e51d6460f999e5e6920db8546aadcb275613d2c4892afd2b47123bbabdb": {
+      "source": "guidelines/PMC12839495-PD-hospital-care-review-fulltext.xml",
+      "locator": "section: Medication Timing",
+      "firstSix": "29 Errors or unavailability can arise",
+      "sha256": "08a6ec9b01a1871b02af3d8a8fd6e61773e3d443e7b59eba116bf14b74f79c25"
+    },
+    "question/mcq-9bfe80e67f293bb875043c76/option/1@f9a33fd2674eff302980e2691b8045020a6b690e3e5e6bfa3920e894156b0c1a": {
+      "source": "guidelines/PMC12839495-PD-hospital-care-review-fulltext.xml",
+      "locator": "section: Medication Timing",
+      "firstSix": "41 Optimally formulation changes should be",
+      "sha256": "bf9c62dcfa070153075bb32b2a2ca0a460ded4452fe33f39e2c46aaed09d3b35"
+    },
+    "question/mcq-9bfe80e67f293bb875043c76/option/2@8454ec9d5e9f9dbc35cf6dac4dd817d175f27445c34ceb1f578d4b5664caed77": {
+      "source": "Hazzard 8e",
+      "locator": "p. 945",
+      "firstSix": "These include Rytary a capsule that",
+      "sha256": "df04ba060441eab867c00cdf7d6bb62a4c391a2c7589f8d2819eb5b0ef292551"
+    },
+    "question/mcq-9bfe80e67f293bb875043c76/option/3@e70c313215ee3bfb1b1a1fd388e1ff170559b52b02572a4000534f9de6fd2a37": {
+      "source": "guidelines/PMC12839495-PD-hospital-care-review-fulltext.xml",
+      "locator": "section: Medication Timing",
+      "firstSix": "25 Setting specific medication administration times",
+      "sha256": "b2d6471c4fdca12459186b0d6b95b6b052dfc801b10a394f33eb8cbfad807426"
+    },
+    "question/mcq-9bfe80e67f293bb875043c76/trap@93ea1dce462c3ae8387e72eef11610c01a198930617fa5f36bb0d7653450deac": {
+      "source": "Hazzard 8e",
+      "locator": "p. 945",
+      "firstSix": "Rytary and Sinemet make use of",
+      "sha256": "8db3a2805c35926e7a6f971a1c7ca71a5515a3226679b93556fb5a121604817b"
+    },
     "question/mcq-9ca5cbaa265a3805e0e05017/option/0@9df74f6afc56d0c29df539df8d9ca0ed1a26ab903e15ab881e3b76076db5c31e": {
       "source": "exam-cited/Dementia - Vascular dementia VasCog-2 criteria 2025.pdf",
       "locator": "PDF p. 4",
@@ -87227,6 +88325,60 @@
       "locator": "PDF p. 4",
       "firstSix": "b Appropriate norms should include where",
       "sha256": "94c69dfd2eb0bdb602ac9b1caeba1b41288f297db48e228be769d7373490f617"
+    },
+    "question/mcq-9cbd6145f964c94777a7e400/opening@43215f7db60fbe8c103a93aeeaf54379b8628079fc7edc8ca8f7ffc5b8011164": {
+      "source": "Hazzard 8e",
+      "locator": "p. 950",
+      "firstSix": "Discussing goals of care with patients",
+      "sha256": "91db8cfed3247f334204a1971c9f8f33c94f8d156c7470b960518ef680acfb75"
+    },
+    "question/mcq-9cbd6145f964c94777a7e400/opening@b5316d52b49a5e81bcc2d3e365212c39783fa8f40c496626445fa2ebe2ea54e8": {
+      "source": "Hazzard 8e",
+      "locator": "p. 950",
+      "firstSix": "This is particularly helpful for later-stage",
+      "sha256": "2711a1b0e0addb486f88fc965662afb7bb9a18482134df833d8a0f74e0300e3b"
+    },
+    "question/mcq-9cbd6145f964c94777a7e400/option/0@5043e09bc1d73c9d52131773566350cae01c5aa774bf44b6ac31c36c8aa5ed0d": {
+      "source": "Hazzard 8e",
+      "locator": "p. 939",
+      "firstSix": "Axial motor features including hypophonia dysphagia",
+      "sha256": "697bb09318808a02779a781b21097ad873d1c1d7bbf64dd09e3fadf1c7e071f7"
+    },
+    "question/mcq-9cbd6145f964c94777a7e400/option/1@e09376ef9678f0a9ceacc91ce6ee0dc8eca977c19b588a144a92a86ca18d0566": {
+      "source": "Hazzard 8e",
+      "locator": "p. 949",
+      "firstSix": "With the exception of tremor motor",
+      "sha256": "4654d634c0188a0e5ce459869b2387e09bad926a15facfcc3e8a27d98bfb60d8"
+    },
+    "question/mcq-9cbd6145f964c94777a7e400/option/2@027af0439cd641e1f976d7022e0bf76fbb3a257b2043e83c902bf7c23cbdd63b": {
+      "source": "Hazzard 8e",
+      "locator": "p. 950",
+      "firstSix": "Progressive dysphagia can be seen in",
+      "sha256": "76df613c791243303dd2bb71de474c3b3bffc3989e43a162b1d3e1d31e7a9473"
+    },
+    "question/mcq-9cbd6145f964c94777a7e400/option/2@6238babd2fa8bde02a8fe51734ea08301b229dfaede27a77f99ad8ca4b1ffacc": {
+      "source": "guidelines/PMC11157782-Parkinson-guideline-2024-fulltext.xml",
+      "locator": "section: Care concepts",
+      "firstSix": "Palliative care principles should ensure access",
+      "sha256": "a25da1148f4f0451b5b806e608a8c0868155f2b32a82c8076453a7b4ca99fcf7"
+    },
+    "question/mcq-9cbd6145f964c94777a7e400/option/3@68228b2eccaab1b8cfe63aeb161981f5a87e661ab2bf985d1f11cf48be3a68d5": {
+      "source": "guidelines/PMC11157782-Parkinson-guideline-2024-fulltext.xml",
+      "locator": "section: Dysarthria/Dysphagia",
+      "firstSix": "Patients with PD-related swallowing disorders should",
+      "sha256": "ff0df788d9decd0f32479488ea2fa99ff4d29bb30f7e8b215ab4fbc0257cd963"
+    },
+    "question/mcq-9cbd6145f964c94777a7e400/option/3@692de3658d0d4b18392cc36b6d976d4cb9e26b75843eabdc3f53ab2d979053c0": {
+      "source": "Hazzard 8e",
+      "locator": "p. 950",
+      "firstSix": "Discussing goals of care with patients",
+      "sha256": "91db8cfed3247f334204a1971c9f8f33c94f8d156c7470b960518ef680acfb75"
+    },
+    "question/mcq-9cbd6145f964c94777a7e400/trap@3a4751631fcc0009d0916791fe8692b8d66f3ab31ac4b578114b4ba3b649b810": {
+      "source": "Hazzard 8e",
+      "locator": "p. 939",
+      "firstSix": "Axial motor features including hypophonia dysphagia",
+      "sha256": "697bb09318808a02779a781b21097ad873d1c1d7bbf64dd09e3fadf1c7e071f7"
     },
     "question/mcq-9d9d7f8a0956c47eb1fefc54/opening@0754b819a6eb525e8e158fdde7a28d11fc48bb592fb1a66e87592a2220fdeb9b": {
       "source": "guidelines/PMC7669601-psychosis-neurocognitive-criteria-fulltext.html",
@@ -87455,6 +88607,48 @@
       "locator": "section: Core clinical features.",
       "firstSix": "Assessment scales for characterizing and quantifying",
       "sha256": "1c552170143713d3b0fe460e0ea740fcbd1561ed58fc9501983dc96b76a13990"
+    },
+    "question/mcq-a1d9848c4b75328485f810e5/opening@b88441a1fb80f7d68904dd9f073e27f34b63f903375a06ef0f5af85f09cd99f6": {
+      "source": "guidelines/PMC13812215-Parkinsonism-bedside-exam-2026-fulltext.xml",
+      "locator": "section: Dopamine Transporter Single-photon Emission Computed Tomography (DAT-SPECT)",
+      "firstSix": "Of the atypical parkinsonian syndromes CBS",
+      "sha256": "1119d66fa96ce2c35b808de2d5f5f89515480d40c9f0a7686fdd8878772ec9bf"
+    },
+    "question/mcq-a1d9848c4b75328485f810e5/opening@c2f1be88bb81b3a688bdbc9a97c66c3a846db163df218d6459cb3ffeb043ef33": {
+      "source": "guidelines/PMC13812215-Parkinsonism-bedside-exam-2026-fulltext.xml",
+      "locator": "section: Dopamine Transporter Single-photon Emission Computed Tomography (DAT-SPECT)",
+      "firstSix": "Of the atypical parkinsonian syndromes CBS",
+      "sha256": "1119d66fa96ce2c35b808de2d5f5f89515480d40c9f0a7686fdd8878772ec9bf"
+    },
+    "question/mcq-a1d9848c4b75328485f810e5/option/0@d9bd4eb2ec7932daed2956930021c0f787b4a712d6080de9c72c2337abd3dab2": {
+      "source": "guidelines/eScholarship-1zd719dv-Postuma-2015-MDS-PD-clinical-diagnostic-criteria-fulltext.pdf",
+      "locator": "PDF p. 8",
+      "firstSix": "Normal functional neuroimaging of the presynaptic",
+      "sha256": "b02c231ac0e9b804f6ee4d903f531487c95bb08b0a4c78f161def9b089b1c9b8"
+    },
+    "question/mcq-a1d9848c4b75328485f810e5/option/1@603254d304d82e58b741ac0d03a3eb5e3868ad312c6053e2a9942214fec14ee0": {
+      "source": "guidelines/PMC13812215-Parkinsonism-bedside-exam-2026-fulltext.xml",
+      "locator": "section: Dopamine Transporter Single-photon Emission Computed Tomography (DAT-SPECT)",
+      "firstSix": "Of the atypical parkinsonian syndromes CBS",
+      "sha256": "1119d66fa96ce2c35b808de2d5f5f89515480d40c9f0a7686fdd8878772ec9bf"
+    },
+    "question/mcq-a1d9848c4b75328485f810e5/option/2@23788830f09684467d6a16c34b7569686bec62c4b9165dd5c88cc1f54ed5af37": {
+      "source": "guidelines/PMC13812215-Parkinsonism-bedside-exam-2026-fulltext.xml",
+      "locator": "section: Dopamine Transporter Single-photon Emission Computed Tomography (DAT-SPECT)",
+      "firstSix": "In non-neurodegenerative disorders such as essential",
+      "sha256": "8b2c2b253dc1f25d0c688f1ca10aeea29c607516e5e78376a6f788632ba34cbf"
+    },
+    "question/mcq-a1d9848c4b75328485f810e5/option/3@940718d678a102bfe769179c1773ba9c4d58a013a6a3a18bb0f4b5b6835416e2": {
+      "source": "Hazzard 8e",
+      "locator": "p. 943",
+      "firstSix": "Clinically defined CBS is associated with",
+      "sha256": "b3aea1f56b3900cdc225f3f8c0a300fa3eb1dbdcdcf5fd38447fe524fe5312ca"
+    },
+    "question/mcq-a1d9848c4b75328485f810e5/trap@29d631b975230163d9b74c1ab5220d355a89bae0ee4a9656239a79e4811f79d3": {
+      "source": "guidelines/PMC13812215-Parkinsonism-bedside-exam-2026-fulltext.xml",
+      "locator": "section: Dopamine Transporter Single-photon Emission Computed Tomography (DAT-SPECT)",
+      "firstSix": "Of the atypical parkinsonian syndromes CBS",
+      "sha256": "1119d66fa96ce2c35b808de2d5f5f89515480d40c9f0a7686fdd8878772ec9bf"
     },
     "question/mcq-a2b1bfdffef59b162a8dbd0c/opening@3d879c9721eb32873912bbcb43dbd1bb1849dffa9b67815f3c57615127e96528": {
       "source": "guidelines/PMC11561078-PD-cognition-guideline-2024-fulltext.xml",
@@ -87719,6 +88913,48 @@
       "locator": "p. 930",
       "firstSix": "However a more recent randomized placebo-controlled",
       "sha256": "5663b3ad9e59b859b8c639aa55f1550b6ba7157efd30f9ed86f5d54cba5196f5"
+    },
+    "question/mcq-a8b4dccfd6b03571d018bba8/opening@0f7ee785ac906700554e7c13d6fd3e9802ebf08bc8ee1245df2a197ea3a8e93d": {
+      "source": "Hazzard 8e",
+      "locator": "p. 944",
+      "firstSix": "The ergot compounds of pergolide bromocriptine",
+      "sha256": "ef856f789ac2fc326d5dfb308d5d2192f93c63e94a379e49cba64b96b9eb03cc"
+    },
+    "question/mcq-a8b4dccfd6b03571d018bba8/opening@2cd925e65abab229478d295b0e88adc5e757472cf9b222e0d1b451f401b8b234": {
+      "source": "Hazzard 8e",
+      "locator": "p. 944",
+      "firstSix": "The ergot compounds of pergolide bromocriptine",
+      "sha256": "ef856f789ac2fc326d5dfb308d5d2192f93c63e94a379e49cba64b96b9eb03cc"
+    },
+    "question/mcq-a8b4dccfd6b03571d018bba8/option/0@31bc9b412ff46011edaa3a0ce5e8e8dae580841505100821f54896648b82169f": {
+      "source": "guidelines/PMC11157782-Parkinson-guideline-2024-fulltext.xml",
+      "locator": "section: Pharmacotherapeutic options",
+      "firstSix": "Non-ergoline dopamine agonists Pramipexole Ropinirole Piribedil",
+      "sha256": "a6357694303118f39fee96a3386a266749455fe2cbdd01339816b039953e8014"
+    },
+    "question/mcq-a8b4dccfd6b03571d018bba8/option/1@0177da2913c036d839a7011dc27726a2451c7c2825611fae33f227e673a461a0": {
+      "source": "Hazzard 8e",
+      "locator": "p. 944",
+      "firstSix": "The ergot compounds of pergolide bromocriptine",
+      "sha256": "ef856f789ac2fc326d5dfb308d5d2192f93c63e94a379e49cba64b96b9eb03cc"
+    },
+    "question/mcq-a8b4dccfd6b03571d018bba8/option/2@fcb368d39107d4ce056ef6ed5e3475d10a567956f4b29ccc9f686c187cb09957": {
+      "source": "guidelines/PMC11561004-PD-motor-guideline-2024-fulltext.xml",
+      "locator": "section: What influences the prioritization of different dopamine agonists for individual patients?",
+      "firstSix": "Background Non-ergoline dopamine agonists such as",
+      "sha256": "43edcf1d5413294c336e697f5dea3853550afd23e6b572b34ca9188af6616f5d"
+    },
+    "question/mcq-a8b4dccfd6b03571d018bba8/option/3@b3715eef52e68002a2b731f6e6380067dae2df2dfdf8bf27c07f0cb9ca1ea433": {
+      "source": "guidelines/PMC11561004-PD-motor-guideline-2024-fulltext.xml",
+      "locator": "section: How effective is the additional administration of COMT inhibitors compared to placebo in the treatment of PD patients with motor fluctuations, and what are the differences in terms of safety and tolerability among the approved COMT inhibitors for the treatment of PD patients with fluctuations?",
+      "firstSix": "The safety profile of entacapone is",
+      "sha256": "186490f346aebc2e6d0f5ede531930f2fb9d82fdf244c2d743086dc755bf200c"
+    },
+    "question/mcq-a8b4dccfd6b03571d018bba8/trap@e2488dcd2c2ace1e2ee501e981a38466de7387294cb79398d649740c5d5219ce": {
+      "source": "guidelines/PMC11561004-PD-motor-guideline-2024-fulltext.xml",
+      "locator": "section: What influences the prioritization of different dopamine agonists for individual patients?",
+      "firstSix": "Dose adjustment is not required for",
+      "sha256": "23d176d9d5bfd4a9d8059f34b209f1a9ca26fa1751910fbf5fe2cb05db6b5002"
     },
     "question/mcq-aab446babb95527aeafccf25/opening@543d8ac81c3e4a758dcf985a3bd11d876b44fc81e525d4a7640dfbb8e34a6c72": {
       "source": "guidelines/PMC11157782-Parkinson-guideline-2024-fulltext.xml",
@@ -88230,6 +89466,48 @@
       "firstSix": "Early bulbar involvement can also lead",
       "sha256": "99a6ad33d62033438c38ce007158ef849a53b46c93d2acf31f21f51aa134a408"
     },
+    "question/mcq-ba5fb949a34bf322e4fee662/opening@9286da878d2751df9b11290e0e57bbfd874c388480b1b55ef078ab6eae653d9f": {
+      "source": "Hazzard 8e",
+      "locator": "p. 944",
+      "firstSix": "Another advantage of rotigotine is the",
+      "sha256": "ab57d20f3066ae6311c9b4f5e26eb256c5b39aa8ea5c9d673137498ad2bf56e7"
+    },
+    "question/mcq-ba5fb949a34bf322e4fee662/opening@d3e36b31486214aefabc36ae405b5a48147a1921eaaf03ab81590e0a73585972": {
+      "source": "guidelines/PMC11561004-PD-motor-guideline-2024-fulltext.xml",
+      "locator": "section: How should pharmacotherapy for PD be safely and effectively adjusted perioperatively?",
+      "firstSix": "For patients who have not received",
+      "sha256": "f9d0fe95af4e27dca3432659e0ddc06dc1247316a4f982e05e24c958b2b9c6f4"
+    },
+    "question/mcq-ba5fb949a34bf322e4fee662/option/0@dcc7cdfac45a01d946f8ebc703f8eb1aeb5ee93a94567fd0fef3754e80bbce32": {
+      "source": "Hazzard 8e",
+      "locator": "p. 943",
+      "firstSix": "A version of carbidopa/levodopa that dissolves",
+      "sha256": "699869974e1153a1a6c41bf525d5194d980f83fa346f84f4317416274139e716"
+    },
+    "question/mcq-ba5fb949a34bf322e4fee662/option/1@f9cc9c11f9ae70430296f7070dd7744fa76af9867810f0195e69e93ed3803934": {
+      "source": "Hazzard 8e",
+      "locator": "p. 945",
+      "firstSix": "A short-acting formulation of levodopa delivered",
+      "sha256": "fafc92a22705275976144694bf5e65556226145346613d4c197d6320c54e5059"
+    },
+    "question/mcq-ba5fb949a34bf322e4fee662/option/2@070a663eb564a4c61f1e43a9227ea8f8c984a549f85d84c111e6206621c66e1f": {
+      "source": "guidelines/PMC11561004-PD-motor-guideline-2024-fulltext.xml",
+      "locator": "section: How should pharmacotherapy for PD be safely and effectively adjusted perioperatively?",
+      "firstSix": "For patients who have not received",
+      "sha256": "f9d0fe95af4e27dca3432659e0ddc06dc1247316a4f982e05e24c958b2b9c6f4"
+    },
+    "question/mcq-ba5fb949a34bf322e4fee662/option/3@0996d72f4f4fa370244ffe0f23494bca73857f129d9e1e641de4e861d4f9180d": {
+      "source": "guidelines/PMC11561004-PD-motor-guideline-2024-fulltext.xml",
+      "locator": "section: How should pharmacotherapy for PD be safely and effectively adjusted perioperatively?",
+      "firstSix": "Levodopa if oral administration of medication",
+      "sha256": "38b46e114ad02becdd0e0ea39a1ac4c6add506255fc918f751958181bb496610"
+    },
+    "question/mcq-ba5fb949a34bf322e4fee662/trap@323ff07b35f8b09e8d35cc449860424cdeca8c1ece124e1ea126a73505b6d0ac": {
+      "source": "Hazzard 8e",
+      "locator": "p. 943",
+      "firstSix": "A version of carbidopa/levodopa that dissolves",
+      "sha256": "699869974e1153a1a6c41bf525d5194d980f83fa346f84f4317416274139e716"
+    },
     "question/mcq-ba641966004d4a2428a8feea/opening@b0f0c0779f285efc797982ab5f26e3a325c21376fc031a45fff54b0465480ed7": {
       "source": "guidelines/EMA-Leqembi-product-information-2026.pdf",
       "locator": "PDF p. 6",
@@ -88277,6 +89555,48 @@
       "locator": "PDF p. 3",
       "firstSix": "Obtain an MRI prior to the",
       "sha256": "d1ca571e9b543b515f4ce7c25067e19c3666ee801be28a98e7bbf6fdef47181c"
+    },
+    "question/mcq-ba8f51660d4d7900efcf1227/opening@34ccaffc5c0cb9c7178d996548c52b49866c00049dbf85b05372574fe9c8a198": {
+      "source": "guidelines/PMC5516529-Hoglinger-2017-MDS-PSP-criteria-with-tables.html",
+      "locator": "section: TABLE 5.",
+      "firstSix": "PSP-PGF O1 or O2 C1 PSP",
+      "sha256": "a159ecd49d67df4f56ca226cf7bca0c5c9f2f638f03c23ac0bdb20f31ffa8bc7"
+    },
+    "question/mcq-ba8f51660d4d7900efcf1227/opening@e29ebab88069e8249d0d36931aeee8c9c62a74ed0968aecdedc46ed10bfea8a3": {
+      "source": "guidelines/PMC5516529-Hoglinger-2017-MDS-PSP-criteria-with-tables.html",
+      "locator": "section: TABLE 4.",
+      "firstSix": "Progressive apraxia of speech AOS Effortful",
+      "sha256": "9d18517ffd294b55c6c59512098c1846eadea1888885f0f026b8a6b8c9c70edc"
+    },
+    "question/mcq-ba8f51660d4d7900efcf1227/option/0@391a32e32048de6adbc7cb404058262635bc32ec69e32189d4f1c2b45dca0615": {
+      "source": "guidelines/PMC5516529-Hoglinger-2017-MDS-PSP-criteria-with-tables.html",
+      "locator": "section: TABLE 5.",
+      "firstSix": "PSP-PGF O1 or O2 C1 PSP",
+      "sha256": "a159ecd49d67df4f56ca226cf7bca0c5c9f2f638f03c23ac0bdb20f31ffa8bc7"
+    },
+    "question/mcq-ba8f51660d4d7900efcf1227/option/1@a17008bbabcb17a4e55b5f05efcae23aa68a35d18f5880f4fecdb82869ede2cf": {
+      "source": "guidelines/PMC3059138-Gorno-Tempini-2011-PPA-classification-criteria-fulltext.html",
+      "locator": "section: Logopenic variant PPA (also known as logopenic progressive aphasia or as logopenic PPA).",
+      "firstSix": "The sound substitutions that result in",
+      "sha256": "207c96e7944796650614a1857b4b07f65527cc5ff7455b10ca859c4e997b3012"
+    },
+    "question/mcq-ba8f51660d4d7900efcf1227/option/2@569cc7b2bf05e1c94cf6e4da588604d2579ee4204de2163acd63aaa8be46e5da": {
+      "source": "guidelines/PMC3059138-Gorno-Tempini-2011-PPA-classification-criteria-fulltext.html",
+      "locator": "section: Semantic variant PPA (also known as semantic dementia, or as PPA-semantic).",
+      "firstSix": "In the current guidelines anomia and",
+      "sha256": "b7a2e04f9487ad15d19392101bb4e3ce52c540198be8b9878a574483ca955544"
+    },
+    "question/mcq-ba8f51660d4d7900efcf1227/option/3@98598294015d6360287faa991951805ee077ac0dce126ab55477a1ab64abcdab": {
+      "source": "guidelines/PMC5516529-Hoglinger-2017-MDS-PSP-criteria-with-tables.html",
+      "locator": "section: TABLE 5.",
+      "firstSix": "PSP Probable PSP Highly specific but",
+      "sha256": "09d0c10f5e8d217368dba7e471a25687594b2e56331f6ffdfbcfa7bc76ad768a"
+    },
+    "question/mcq-ba8f51660d4d7900efcf1227/trap@bb5c2d79e99d52662957e51aa48d788fca298e2cf8aa18af9d349d65bdfabc07": {
+      "source": "guidelines/PMC3059138-Gorno-Tempini-2011-PPA-classification-criteria-fulltext.html",
+      "locator": "section: Logopenic variant PPA (also known as logopenic progressive aphasia or as logopenic PPA).",
+      "firstSix": "The sound substitutions that result in",
+      "sha256": "207c96e7944796650614a1857b4b07f65527cc5ff7455b10ca859c4e997b3012"
     },
     "question/mcq-bb429b587f28624d8687f636/opening@74e197f6a534b1dcffec1775113eef036ddef580baa8a6dd4bb1ae7615f0f2e1": {
       "source": "guidelines/PMC10024337-2022-orthostatic-hypotension-review-fulltext.xml",
@@ -88626,6 +89946,48 @@
       "firstSix": "The diagnosis of probable RBD should",
       "sha256": "7edc93105f88e906f375120417a6e99d91056b7cd2ab2aa05faab7db82b6b649"
     },
+    "question/mcq-bee9ce43729c66ea79be0a0b/opening@517dd704c993387b16837df5d45e69ed8c2583512e3c2a9da9e5160f0d7a244a": {
+      "source": "guidelines/PMC11157782-Parkinson-guideline-2024-fulltext.xml",
+      "locator": "section: Driving ability",
+      "firstSix": "Patients should refrain from driving for",
+      "sha256": "fd9b0e9f2b4c3758b716e538df9a58d779685f17e976be063ab56c7eeea416fc"
+    },
+    "question/mcq-bee9ce43729c66ea79be0a0b/opening@7d17ae2426a63009fed1b582196e18a1aef54a975fdf40a3aeaca0b58e9a4184": {
+      "source": "guidelines/PMC11157782-Parkinson-guideline-2024-fulltext.xml",
+      "locator": "section: Driving ability",
+      "firstSix": "Lack of driving capability is presumed",
+      "sha256": "a35f0f9c7fe4ca6dc3ecd3e313f65e3c472271a4c3b2703fe78d508b0dbed88a"
+    },
+    "question/mcq-bee9ce43729c66ea79be0a0b/option/0@859374a12a6e2c90dab450d90413965b2087ca7786410b8d43624484f69ace2f": {
+      "source": "guidelines/PMC11157782-Parkinson-guideline-2024-fulltext.xml",
+      "locator": "section: Driving ability",
+      "firstSix": "Patients should refrain from driving for",
+      "sha256": "fd9b0e9f2b4c3758b716e538df9a58d779685f17e976be063ab56c7eeea416fc"
+    },
+    "question/mcq-bee9ce43729c66ea79be0a0b/option/1@9c1d053cde5d0bedae4852fd3bf90922e202de1f1adef5bab9f8c8775c65d546": {
+      "source": "guidelines/PMC11157782-Parkinson-guideline-2024-fulltext.xml",
+      "locator": "section: Driving ability",
+      "firstSix": "Lack of driving capability is presumed",
+      "sha256": "a35f0f9c7fe4ca6dc3ecd3e313f65e3c472271a4c3b2703fe78d508b0dbed88a"
+    },
+    "question/mcq-bee9ce43729c66ea79be0a0b/option/2@fa153828c3c3bb3183e8225b76d73dc0ba94907aaab1e1eeaf71a50e8e155cb0": {
+      "source": "guidelines/PMC11157782-Parkinson-guideline-2024-fulltext.xml",
+      "locator": "section: Driving ability",
+      "firstSix": "PD patients undergoing driving assessments should",
+      "sha256": "6608aadff7a7df126e362ec63fa0fe78df9fd5495e23cdc518a70b8bb2d7d16a"
+    },
+    "question/mcq-bee9ce43729c66ea79be0a0b/option/3@48da215b97f84e3b1b7573dbf3287dfd2c0d706d86735f45b62cbbbef0db8184": {
+      "source": "guidelines/PMC11157782-Parkinson-guideline-2024-fulltext.xml",
+      "locator": "section: Driving ability",
+      "firstSix": "Group 1 driving licenses e.g for",
+      "sha256": "45fddd0bbcae780222e90ccb1df3d09cd3c425fbd4452372a8e225c891e8a7df"
+    },
+    "question/mcq-bee9ce43729c66ea79be0a0b/trap@442f1abb637c6963dc1531fd31f715aecc24f87dad98fb4024481efeaf93d5b3": {
+      "source": "guidelines/PMC11157782-Parkinson-guideline-2024-fulltext.xml",
+      "locator": "section: Driving ability",
+      "firstSix": "Lack of driving capability is presumed",
+      "sha256": "a35f0f9c7fe4ca6dc3ecd3e313f65e3c472271a4c3b2703fe78d508b0dbed88a"
+    },
     "question/mcq-bfcde876757289eb2b428339/opening@0c591a64a2a6c7945ea9b0d278112234d4e96f379f05b56d07291745980f2b1c": {
       "source": "Hazzard 8e",
       "locator": "p. 870",
@@ -88800,6 +90162,42 @@
       "firstSix": "In 2011 a mutation in the",
       "sha256": "7be6f0faaf28b7c03b3cf7e1952ab74f5fdbe38451f7fa94b9ae8cf71c51fc06"
     },
+    "question/mcq-c24a61c457cab7227b2f02dd/opening@0cce62ec8439166ed1c91294e58b658355172bd7adbf2c1604897c050800deec": {
+      "source": "guidelines/PMC9321158-Wenning-2022-MDS-MSA-diagnostic-criteria-fulltext.xml",
+      "locator": "section: MDS Diagnostic Criteria for MSA",
+      "firstSix": "Rate of progression is rapid in",
+      "sha256": "939ce09d8f006286f440f791c68d91cda2ff45a225f76f3b2851e1c4ffc53567"
+    },
+    "question/mcq-c24a61c457cab7227b2f02dd/option/0@87083323bf94bbfc4f04f9d5af734b2ebb2b580b050d0561fa144806b2354eb8": {
+      "source": "guidelines/PMC13812215-Parkinsonism-bedside-exam-2026-fulltext.xml",
+      "locator": "section: Parkinson’s Disease",
+      "firstSix": "In PD parkinsonism is typically unilateral",
+      "sha256": "18d2a5387b36989405d73338028fc26945b28e0b50e0af1ae7acea1e9ef89996"
+    },
+    "question/mcq-c24a61c457cab7227b2f02dd/option/1@e5a485e7a807bd397450d1990345ea55bec6ace98e7125b82eb53d16f61b9fc4": {
+      "source": "guidelines/PMC11341009-atypical-parkinsonism-algorithm-2024-fulltext.xml",
+      "locator": "section: Motor Features",
+      "firstSix": "CBS strongly tends to have a",
+      "sha256": "c6560d050e7eab7da856cb31a658f15c3d03bdf9a6aea7624ee83324192aa07c"
+    },
+    "question/mcq-c24a61c457cab7227b2f02dd/option/2@25c49bd9a98336a6e1796438b50264bfea50e99edb13adce5952c6d7af916a45": {
+      "source": "Hazzard 8e",
+      "locator": "p. 943",
+      "firstSix": "PSP tends to present in the",
+      "sha256": "1a0d1e7e007388279f843d8f0dcf2f58e8820177f412ef652ed5bd51e4f4eeda"
+    },
+    "question/mcq-c24a61c457cab7227b2f02dd/option/3@809d2e5356bcd1d57e55704fc96e92cb65ff3d27360de50aa9502ccfb1153b1d": {
+      "source": "guidelines/PMC11341009-atypical-parkinsonism-algorithm-2024-fulltext.xml",
+      "locator": "section: Motor Features",
+      "firstSix": "Levodopa-induced dyskinesia is far less common",
+      "sha256": "d0b7fdbc2499831f02b1ab6cdfbe09c0eecd1e08ec2f4b752aeab16e01801835"
+    },
+    "question/mcq-c24a61c457cab7227b2f02dd/trap@489369aa74cc408bcbd04aa9b53e9bf0a5d43d6afdc0beb1ec0f8fc55318ad0e": {
+      "source": "guidelines/PMC11341009-atypical-parkinsonism-algorithm-2024-fulltext.xml",
+      "locator": "section: Motor Features",
+      "firstSix": "Levodopa-induced dyskinesia is far less common",
+      "sha256": "d0b7fdbc2499831f02b1ab6cdfbe09c0eecd1e08ec2f4b752aeab16e01801835"
+    },
     "question/mcq-c3955a9efbae24e17cea0b9b/option/1@68ac1a7d64d846da8764df0c2fb46616324d49e3cf23367b17e486896ed7fd71": {
       "source": "articles/4_AA-revised-criteria-AD_Alz-Dement-2024_PMC11350039.xml",
       "locator": "section: Numeric clinical staging",
@@ -88865,6 +90263,66 @@
       "locator": "PDF p. 7",
       "firstSix": "Because ARIA-E can cause focal neurologic",
       "sha256": "122b9c22d6d5d185894287947405479dc8a08357d30a63499e19421ea2c66585"
+    },
+    "question/mcq-c3b956f6f3a70dd997486623/opening@c29cfe7fb9c09aac8a784111c19ab1e0c4142ff9b5fd3db82cdf24761a58f56c": {
+      "source": "guidelines/PMC11157782-Parkinson-guideline-2024-fulltext.xml",
+      "locator": "section: Therapy of dyskinesias",
+      "firstSix": "Safinamide may be considered for the",
+      "sha256": "5c1f8d60494d6b254845c2e1a3af1b881ac15d1a47f426f094d423ba821fa154"
+    },
+    "question/mcq-c3b956f6f3a70dd997486623/opening@cf4ad1b4f683be5f78b40dad07a7d76577ebdbbaf005277b379718438fe28264": {
+      "source": "guidelines/PMC11561004-PD-motor-guideline-2024-fulltext.xml",
+      "locator": "section: What influences the prioritization of individual MAO-B-inhibitors for individual patients?",
+      "firstSix": "Safinamide is approved only in combination",
+      "sha256": "b44c6a20d95dd8b43be68f40d248df1a5b4b70a4c47b021a0c9a207cb3c26657"
+    },
+    "question/mcq-c3b956f6f3a70dd997486623/option/0@21b4eb9c7db3d7ca17c1a6d7fa10413f386aef9381d3cedcab0464f2dd0f3002": {
+      "source": "Hazzard 8e",
+      "locator": "p. 945",
+      "firstSix": "Because of the short half-life of",
+      "sha256": "33d3f7cc2708ef408b124ae05e93cb249c18215dba102065e7ca8c5e7c8c89b3"
+    },
+    "question/mcq-c3b956f6f3a70dd997486623/option/0@ba57ad743106609fb7679d401c25559a599e2969caedc9774cdb13e7f6f5ac4e": {
+      "source": "guidelines/PMC11561004-PD-motor-guideline-2024-fulltext.xml",
+      "locator": "section: How effective is the additional administration of COMT inhibitors or dopamine agonists compared to placebo in the treatment of patients with advanced PD with dyskinesias?",
+      "firstSix": "Results There is insufficient evidence to",
+      "sha256": "b597e58cd689a42e2f9aeff7cf423af92e64311c72d6369f42bbcc9cea5bb65a"
+    },
+    "question/mcq-c3b956f6f3a70dd997486623/option/1@8dfc8785d5ff35992815b48ed6f39dd1569667d5c88a764c97d7a2c712047997": {
+      "source": "guidelines/PMC11561004-PD-motor-guideline-2024-fulltext.xml",
+      "locator": "section: How effective is the additional administration of MAO-B-inhibitors compared to placebo in the treatment of patients with advanced PD with dyskinesias?",
+      "firstSix": "In the group of PD patients",
+      "sha256": "60ce76fbe49f5082114c62d3b5e8065e4f78d1114f60a58a0c63ac1c7e2ced67"
+    },
+    "question/mcq-c3b956f6f3a70dd997486623/option/2@25d2294d3649b2984ba0b5056888702bd74623528119775f20d200f2193d5d01": {
+      "source": "guidelines/PMC11561004-PD-motor-guideline-2024-fulltext.xml",
+      "locator": "section: How effective is the additional administration of COMT inhibitors or dopamine agonists compared to placebo in the treatment of patients with advanced PD with dyskinesias?",
+      "firstSix": "Results There is insufficient evidence to",
+      "sha256": "b597e58cd689a42e2f9aeff7cf423af92e64311c72d6369f42bbcc9cea5bb65a"
+    },
+    "question/mcq-c3b956f6f3a70dd997486623/option/2@70dd6ea359b787bbc7f9deb085089e697f2ec2bb3b2e0c8713904c8d0ed1aca8": {
+      "source": "Hazzard 8e",
+      "locator": "p. 945",
+      "firstSix": "The addition of a dopamine agonist",
+      "sha256": "dca80ec390c929d77c5d8f154c98047dbaa68cc6cf7ca3582fd0be2584348eec"
+    },
+    "question/mcq-c3b956f6f3a70dd997486623/option/3@3f901500271e9ad0845cf12c1861cbe9dedc56b8b117230509cd4c6bae8bed71": {
+      "source": "guidelines/PMC11561004-PD-motor-guideline-2024-fulltext.xml",
+      "locator": "section: How effective is the additional administration of MAO-B-inhibitors compared to placebo in the treatment of patients with advanced PD with dyskinesias?",
+      "firstSix": "In the group of PD patients",
+      "sha256": "60ce76fbe49f5082114c62d3b5e8065e4f78d1114f60a58a0c63ac1c7e2ced67"
+    },
+    "question/mcq-c3b956f6f3a70dd997486623/option/3@3f9f3687e036a7b1f99b317e5ed8e19801a05e8c56d0ed8289f92c02057a2c4d": {
+      "source": "Hazzard 8e",
+      "locator": "p. 945",
+      "firstSix": "Treatment of wearing-off The wearing-off phenomenon",
+      "sha256": "e8345c3ec7a49f9a001e46426e6b96eaedf62ba5e7064eabd3ee3e602fb5cd6e"
+    },
+    "question/mcq-c3b956f6f3a70dd997486623/trap@69b08122788f5e717a127211c59513d3633c343b200cb60feef2ad50947cd674": {
+      "source": "Hazzard 8e",
+      "locator": "p. 944",
+      "firstSix": "levodopa's efficacy it can increase dyskinesias",
+      "sha256": "7a93287f385d3930df82e917ad0f2ae47e360aa8b69f8b6b415e0b3442065001"
     },
     "question/mcq-c4f45ba0125c755ad95a4b8a/opening@16a8ef88b9578a0db72083c365907a8ea28f1b80ba6f80ba767fb794b5ae39b3": {
       "source": "Hazzard 8e",
@@ -89039,6 +90497,60 @@
       "locator": "section: REM sleep behavior disorder.",
       "firstSix": "It is particularly likely if dreams",
       "sha256": "165c852c0c09c9ea78fbcaea85d659af66b918994bbe17536290102f4dfc4980"
+    },
+    "question/mcq-c9a9d1df3f121ce45b0c8b27/key-note@dbed29a299ac950d5fee892f7d3aaaef2f6c1b04b9a709a37b21aa9629c93fa4": {
+      "source": "guidelines/PMC9321158-Wenning-2022-MDS-MSA-diagnostic-criteria-fulltext.xml",
+      "locator": "section: MDS Diagnostic Criteria for MSA",
+      "firstSix": "Medications affecting noradrenaline transporter and vesicular",
+      "sha256": "206a9b7e8ade02df9e6b5c8aafd9d5fc1504a9019bf44486c028b3e6b77d4dd0"
+    },
+    "question/mcq-c9a9d1df3f121ce45b0c8b27/key-note@e1b4f0d8d97b24e8023f1837aff41ebc1e5fc7557cb70e9e157ae40ac9878b73": {
+      "source": "Hazzard 8e",
+      "locator": "p. 986",
+      "firstSix": "The current consensus criteria for MSA",
+      "sha256": "85396c71474a0d2f97a2aa592a0b8c1bdab4e1427afb30af7e4458254c58fc42"
+    },
+    "question/mcq-c9a9d1df3f121ce45b0c8b27/opening@7f4dbf34652968810c290e20ee7a8a963e2da86c552224838acd448a5fcb3605": {
+      "source": "Hazzard 8e",
+      "locator": "p. 986",
+      "firstSix": "The pattern of cognitive impairment is",
+      "sha256": "7f3568bfd8dc5235b49c2c7d69f95fb61102558e44db073239c5be1fe20ec998"
+    },
+    "question/mcq-c9a9d1df3f121ce45b0c8b27/opening@d234fd6dabbe85510670c3df9dd3bcaa5e832f35a8c466ec696a4dae53b869a3": {
+      "source": "guidelines/PMC9321158-Wenning-2022-MDS-MSA-diagnostic-criteria-fulltext.xml",
+      "locator": "section: MDS Diagnostic Criteria for MSA",
+      "firstSix": "Medications affecting noradrenaline transporter and vesicular",
+      "sha256": "206a9b7e8ade02df9e6b5c8aafd9d5fc1504a9019bf44486c028b3e6b77d4dd0"
+    },
+    "question/mcq-c9a9d1df3f121ce45b0c8b27/option/0@10637a3a96cb2eb8729fef45d6ec7f0a0317d8e15aa9772ef8435c967a4eff6d": {
+      "source": "Hazzard 8e",
+      "locator": "p. 986",
+      "firstSix": "There is emerging evidence of higher",
+      "sha256": "40dffc77dda004435d2659126c112c7adf4d3f7a4de6294eac7ae3293025b4f0"
+    },
+    "question/mcq-c9a9d1df3f121ce45b0c8b27/option/1@6954bed2217e8a4dc7961dc7d254b32a85305f60a2f13d47f6c69331c7e452a4": {
+      "source": "guidelines/PMC9321158-Wenning-2022-MDS-MSA-diagnostic-criteria-fulltext.xml",
+      "locator": "section: MDS Diagnostic Criteria for MSA",
+      "firstSix": "Medications affecting noradrenaline transporter and vesicular",
+      "sha256": "206a9b7e8ade02df9e6b5c8aafd9d5fc1504a9019bf44486c028b3e6b77d4dd0"
+    },
+    "question/mcq-c9a9d1df3f121ce45b0c8b27/option/2@78e24de9a3fdc0be2fd89bbce9492e4db9be2fdd16d0861a73031b3da9d299fa": {
+      "source": "Hazzard 8e",
+      "locator": "p. 986",
+      "firstSix": "The pattern of cognitive impairment is",
+      "sha256": "7f3568bfd8dc5235b49c2c7d69f95fb61102558e44db073239c5be1fe20ec998"
+    },
+    "question/mcq-c9a9d1df3f121ce45b0c8b27/option/3@6572cb3f3a7fe466186fe830ceecb71c70455ce0766ea0c090b56cb23fa0fc4f": {
+      "source": "Hazzard 8e",
+      "locator": "p. 983",
+      "firstSix": "When REM behavior occurs in association",
+      "sha256": "9cf6e0808cb9ada74a27b62e7eaa53c4d591395c2be08424e2241d04ff679ef4"
+    },
+    "question/mcq-c9a9d1df3f121ce45b0c8b27/trap@2227255043811a084ed2c2dcb04039186c3409c6c4b95daed97aa7823ef6b871": {
+      "source": "guidelines/PMC9321158-Wenning-2022-MDS-MSA-diagnostic-criteria-fulltext.xml",
+      "locator": "section: MDS Diagnostic Criteria for MSA",
+      "firstSix": "Medications affecting noradrenaline transporter and vesicular",
+      "sha256": "206a9b7e8ade02df9e6b5c8aafd9d5fc1504a9019bf44486c028b3e6b77d4dd0"
     },
     "question/mcq-ca08a3220f2e79399b482d19/opening@acd6b1aaee39850c05888de926bf80cc66a8355305dcb4b84806d1e1c3417359": {
       "source": "guidelines/NICE-NG97-2018-dementia-assessment-management-support.pdf",
@@ -89490,6 +91002,48 @@
       "firstSix": "Significant ADL impairment associated with worsening",
       "sha256": "5fbfdc840af7bf5cb4083803be70b10e655cc1e5f98f964b7e2c820630c9e84c"
     },
+    "question/mcq-d2137cb3869e71e13496e662/opening@1f9d4a25d90a6871563b74a643f71c6861dca49de0dabc245950cbf1fb88815b": {
+      "source": "guidelines/FDA-label-Wellbutrin-XL-bupropion-Bausch-2026-openFDA.json",
+      "locator": "section: drug_interactions",
+      "firstSix": "CNS toxicity has been reported when",
+      "sha256": "c827fc8278f6782d714318024ef3a526c7c4562eff4e32fad219909fe9ca7486"
+    },
+    "question/mcq-d2137cb3869e71e13496e662/opening@9a31b071ad72120a41df2c15023848eb64e8d2826ae483b0439ef0063226f4ad": {
+      "source": "guidelines/FDA-label-Wellbutrin-XL-bupropion-Bausch-2026-openFDA.json",
+      "locator": "section: drug_interactions",
+      "firstSix": "Adverse reactions have included restlessness agitation",
+      "sha256": "bfd6b6487539f8bffb7973cce5dfec6eb3be3029e81a504e6654ce519ffd0517"
+    },
+    "question/mcq-d2137cb3869e71e13496e662/option/0@728e88c9b735e83a257f1dbb9a9833c155067aae4401ab4d5ee2cbc2ab74ba8b": {
+      "source": "Hazzard 8e",
+      "locator": "p. 945",
+      "firstSix": "Behavioral sensory offs can consist of",
+      "sha256": "6cd7a15d2abba0b099faafd522ff5050d6df74069fe15d17490990560139950e"
+    },
+    "question/mcq-d2137cb3869e71e13496e662/option/1@97f016921100fe6e40b82a7615287ab0b1b3a297c8eeb7464114f122097e3ad4": {
+      "source": "guidelines/FDA-label-Wellbutrin-XL-bupropion-Bausch-2026-openFDA.json",
+      "locator": "section: drug_interactions",
+      "firstSix": "It is presumed that the toxicity",
+      "sha256": "dc9db0206895573ad730db9cfdcdc248dc893b5596ae3102f0850b6c0afd7013"
+    },
+    "question/mcq-d2137cb3869e71e13496e662/option/2@0218838fb9304533ef88735a4c481c1b9302f5f901299019aba516df9394aa63": {
+      "source": "Hazzard 8e",
+      "locator": "p. 946",
+      "firstSix": "Diphasic dyskinesias are dyskinesias that occur",
+      "sha256": "9a1b25a9ab80390da103c19ea028946891a7e9818835e9f3750dd23dc36ec94f"
+    },
+    "question/mcq-d2137cb3869e71e13496e662/option/3@b0e68e326e4f4a9d3a394f11bac8b9030b2266cfa8946897f8637b50ea58d145": {
+      "source": "Hazzard 8e",
+      "locator": "p. 948",
+      "firstSix": "Orthostatic hypotension is common in PD",
+      "sha256": "4dfd2f563885a92f185a0d926ee4cc9476b6921a8ee9811ad9741009540ff8d1"
+    },
+    "question/mcq-d2137cb3869e71e13496e662/trap@86aa4c3e1f129cd509b587ed581a6e0dde00e5b32357d9681d3dbf3048645b23": {
+      "source": "Hazzard 8e",
+      "locator": "p. 945",
+      "firstSix": "Behavioral or sensory offs can also",
+      "sha256": "73abd01ced3af02239ee794de50a45e2454e6fe9a5b06c54e6d8e712344c5c3e"
+    },
     "question/mcq-d231028640e60e85e399886e/opening@c174d4f9ed25131a80e7a74b98637a9d62e68d87d365ff8c9d6b1168d0488dc1": {
       "source": "Hazzard 8e",
       "locator": "p. 987",
@@ -89531,6 +91085,48 @@
       "locator": "section: Nonfluent/agrammatic variant PPA (also known as progressive nonfluent aphasia and as PPA-agrammatic).",
       "firstSix": "Imaging abnormalities in the left posterior",
       "sha256": "76ea27a74b541e93547b7f9020d1cac5444beca9aced02bea499a5c0bac80f12"
+    },
+    "question/mcq-d2f7cd7d933478d402ba758b/opening@e95cacba443200cfc67c631c332c660085404c4b18e9a7d56189dfb98011efb9": {
+      "source": "guidelines/PMC9321158-Wenning-2022-MDS-MSA-diagnostic-criteria-fulltext.xml",
+      "locator": "section: Clinically Probable MSA",
+      "firstSix": "When associated with at least one",
+      "sha256": "b92a49a15c241aecc1e51e4c6b84313b8b3bebfbcf1d86d130876eff5914e3d6"
+    },
+    "question/mcq-d2f7cd7d933478d402ba758b/opening@f7bb68764661a746b2a0c3f4557a2deffa78672f8bf37c2965e48e67ccc7f8c6": {
+      "source": "guidelines/PMC9321158-Wenning-2022-MDS-MSA-diagnostic-criteria-fulltext.xml",
+      "locator": "section: Clinically Probable MSA",
+      "firstSix": "A diagnosis of clinically probable MSA",
+      "sha256": "44a4acbf3c12a5255359e3453213f6cb9bd2618b3b47da43467f0c8664c31695"
+    },
+    "question/mcq-d2f7cd7d933478d402ba758b/option/0@699df6922860a1c5071dc03911645f23f7fef55cfbb4a078ce6887a73967553c": {
+      "source": "guidelines/PMC9321158-Wenning-2022-MDS-MSA-diagnostic-criteria-fulltext.xml",
+      "locator": "section: Clinically Established MSA",
+      "firstSix": "The diagnosis of clinically established MSA",
+      "sha256": "e52e85b3b7f6fe17632fc774b21da593ceb7087d1c9a7916a19164be7f9bacd6"
+    },
+    "question/mcq-d2f7cd7d933478d402ba758b/option/1@cda26ff7be46471bc1ca1cfc1d41e27f2570dbc0f569e0b5f06ffb98c820c709": {
+      "source": "guidelines/PMC9321158-Wenning-2022-MDS-MSA-diagnostic-criteria-fulltext.xml",
+      "locator": "section: Clinically Probable MSA",
+      "firstSix": "A diagnosis of clinically probable MSA",
+      "sha256": "44a4acbf3c12a5255359e3453213f6cb9bd2618b3b47da43467f0c8664c31695"
+    },
+    "question/mcq-d2f7cd7d933478d402ba758b/option/2@dc76c0cfe265df2725a270ac676b3b25408f6916e1d8bea443ac88f6adaec952": {
+      "source": "guidelines/PMC9321158-Wenning-2022-MDS-MSA-diagnostic-criteria-fulltext.xml",
+      "locator": "section: Clinically Probable MSA",
+      "firstSix": "A diagnosis of clinically probable MSA",
+      "sha256": "44a4acbf3c12a5255359e3453213f6cb9bd2618b3b47da43467f0c8664c31695"
+    },
+    "question/mcq-d2f7cd7d933478d402ba758b/option/3@677015c107f10b7b95d3b680213c41fa29a637034f28b7d549bef7b50a1b2d12": {
+      "source": "guidelines/PMC9321158-Wenning-2022-MDS-MSA-diagnostic-criteria-fulltext.xml",
+      "locator": "section: MDS Diagnostic Criteria for MSA",
+      "firstSix": "Supportive non motor features StridorHigh pitched",
+      "sha256": "ec894c8604de1ab4b3f1dd7ecfbab11e7c1fcd36d596f72f782b836677a56424"
+    },
+    "question/mcq-d2f7cd7d933478d402ba758b/trap@ea4de1895055ee3730672a060ded3f93289fc982806b7e5c3269bd5c8daffca5": {
+      "source": "guidelines/PMC9321158-Wenning-2022-MDS-MSA-diagnostic-criteria-fulltext.xml",
+      "locator": "section: Clinically Established MSA",
+      "firstSix": "The diagnosis of clinically established MSA",
+      "sha256": "e52e85b3b7f6fe17632fc774b21da593ceb7087d1c9a7916a19164be7f9bacd6"
     },
     "question/mcq-d470730d53d9dc2d11e6c3fb/opening@7d7028a4c1a79e6e500f95a6c3f611e6b73aa1dff1c290cc59c29406f354dc3f": {
       "source": "Hazzard 8e",
@@ -89873,6 +91469,42 @@
       "locator": "PDF p. 3",
       "firstSix": "This includes the prodromal mild cognitive",
       "sha256": "3da967cf136bb897668cfdf7c2998aa39d72aa185f1ab87aaae2cbbff7bd444d"
+    },
+    "question/mcq-dd1332efa9d3953d5ae7851a/opening@42d774f93e3d7d68f6a0e9a37c383df9115cda8bae9a16beac35e093a4d5d690": {
+      "source": "Hazzard 8e",
+      "locator": "p. 993",
+      "firstSix": "Such clinical symptoms include oculomotor features",
+      "sha256": "49dc85827428da0871107cc53af60e32f3470869bbac10017e05a3145c3d8c0b"
+    },
+    "question/mcq-dd1332efa9d3953d5ae7851a/option/0@5c21c042da22bb3a8cd39ece1c76aa9d8949903f475c91b71491355e6b0e51d2": {
+      "source": "Hazzard 8e",
+      "locator": "p. 993",
+      "firstSix": "Such clinical symptoms include oculomotor features",
+      "sha256": "49dc85827428da0871107cc53af60e32f3470869bbac10017e05a3145c3d8c0b"
+    },
+    "question/mcq-dd1332efa9d3953d5ae7851a/option/1@cb355e811ba2ad45c310b3320c3e5b70f0523dc762c447e86d36a558d48956c0": {
+      "source": "Hazzard 8e",
+      "locator": "p. 985",
+      "firstSix": "Multiple System Atrophy MSA is a",
+      "sha256": "5732209229b7ba028923b7baf310d9a1270f50e8049c465fe9920ce90b15b3fa"
+    },
+    "question/mcq-dd1332efa9d3953d5ae7851a/option/2@8a56bcab93f836cbe68a229ee0ffaa5f66b1ddd8f7fba2f06f4484ad521f17a6": {
+      "source": "Hazzard 8e",
+      "locator": "p. 993",
+      "firstSix": "Such clinical symptoms include oculomotor features",
+      "sha256": "49dc85827428da0871107cc53af60e32f3470869bbac10017e05a3145c3d8c0b"
+    },
+    "question/mcq-dd1332efa9d3953d5ae7851a/option/3@2b01ee6c6a2f4a5ee2c4f833030a6d3f0bf51051199f1dc49f493e929fbfa343": {
+      "source": "Hazzard 8e",
+      "locator": "p. 992",
+      "firstSix": "Eye movement abnormalities are the hallmark",
+      "sha256": "80524b01342f4d2b88d8b446f2ae7ed2a78685f9183f20938cc257fbe2462840"
+    },
+    "question/mcq-dd1332efa9d3953d5ae7851a/trap@8ed3814e025d49374541e4656b5842131cab74065d6919463769dbd4a8238e9c": {
+      "source": "Hazzard 8e",
+      "locator": "p. 985",
+      "firstSix": "Multiple System Atrophy MSA is a",
+      "sha256": "5732209229b7ba028923b7baf310d9a1270f50e8049c465fe9920ce90b15b3fa"
     },
     "question/mcq-de98b5852454cfa92dc30d29/opening@1a6611e6580fefa3d861c34ae737109e0f16d996d0185053eff169c6015311ef": {
       "source": "articles/4_AA-revised-criteria-AD_Alz-Dement-2024_PMC11350039.xml",
@@ -90317,6 +91949,66 @@
       "locator": "p. 992",
       "firstSix": "Prevention of falls is critical but",
       "sha256": "e402664a427aebf9db39a092a6bbbcdeb9e82e5c093844436aaf5e919b2d741d"
+    },
+    "question/mcq-eac0f02677e2874611baa511/opening@151ab4d19e74342c931db63b66d200d71a3b0c1265200f8c63f22c4509203429": {
+      "source": "guidelines/PMC11561004-PD-motor-guideline-2024-fulltext.xml",
+      "locator": "section: What influences the prioritization of individual COMT inhibitors for individual patients?",
+      "firstSix": "Opicapone is administered once daily in",
+      "sha256": "ed0e1b6e7d408b014fbdaea6c44063702d7ed760d84cf2ac81c77e816e064cd0"
+    },
+    "question/mcq-eac0f02677e2874611baa511/opening@184767aa5f45c19148e3388abd37ca96c17f984b5415ea3253319959d74225ae": {
+      "source": "Hazzard 8e",
+      "locator": "p. 945",
+      "firstSix": "Once daily dosing is now possible",
+      "sha256": "b8470fc0e00f35999e25d1ce2a27c2adb38dcca3ec26bf42f4bd6171f61a5ac0"
+    },
+    "question/mcq-eac0f02677e2874611baa511/option/0@1b430642d05fd5ac769e4a704db7de3b90fba07111a11455bd17ec1eca65f5c9": {
+      "source": "guidelines/PMC11561004-PD-motor-guideline-2024-fulltext.xml",
+      "locator": "section: What influences the prioritization of different dopamine agonists for individual patients?",
+      "firstSix": "Pramipexole and ropinirole are also available",
+      "sha256": "57c44a17c37f5e58f0a0db5534d92e9499eb7dbf02acf259c4e2e3641ca98bdf"
+    },
+    "question/mcq-eac0f02677e2874611baa511/option/0@b3317393f81ffc0ccc99ace150a5043b42d7ed323b5f980f7f57404f27ddb52d": {
+      "source": "guidelines/PMC11561004-PD-motor-guideline-2024-fulltext.xml",
+      "locator": "section: What influences the prioritization of different dopamine agonists for individual patients?",
+      "firstSix": "Background Non-ergoline dopamine agonists such as",
+      "sha256": "43edcf1d5413294c336e697f5dea3853550afd23e6b572b34ca9188af6616f5d"
+    },
+    "question/mcq-eac0f02677e2874611baa511/option/1@9fb60633e35b066dbf6d712ec9061b5ee17419db3a2fd7410f2fdac41fe0a12d": {
+      "source": "guidelines/PMC11561004-PD-motor-guideline-2024-fulltext.xml",
+      "locator": "section: What influences the prioritization of individual COMT inhibitors for individual patients?",
+      "firstSix": "All COMT inhibitors are effective in",
+      "sha256": "2040e414067e9013befecd4a080038654424ddbf8321a28e51a716392dd7fb7f"
+    },
+    "question/mcq-eac0f02677e2874611baa511/option/1@d216bd9980834c5ff2aa00e290ecad27fc71ac2d8a8ca44cd95655bebff1ff6d": {
+      "source": "guidelines/PMC13506391-Parkinson-diagnosis-clinical-guidelines-2026-fulltext.xml",
+      "locator": "section: Managing motor fluctuations—a stepwise/multi-layered strategy",
+      "firstSix": "Rasagiline 1 mg OD is an",
+      "sha256": "d147836f69203aa7f8b015d72c0b4e25a5fa7df9e9f9caedf8b56deaebd43405"
+    },
+    "question/mcq-eac0f02677e2874611baa511/option/2@4aff2d8f18fb3798acf37b325df34e00f4a27e14fc29a37d785e9ffd33ca5432": {
+      "source": "Hazzard 8e",
+      "locator": "p. 944",
+      "firstSix": "Tolcapone 100 and 200-mg tablets is",
+      "sha256": "48d425fa5997a54eb0dae79e77161bf41356e18b83e7e6b5a9e5c0cd6fd9a4c1"
+    },
+    "question/mcq-eac0f02677e2874611baa511/option/2@bea07b251312d85c585d0263a0d91958ca140a1419c8e7a0fd1308d5df35a6da": {
+      "source": "guidelines/PMC11561004-PD-motor-guideline-2024-fulltext.xml",
+      "locator": "section: What influences the prioritization of individual COMT inhibitors for individual patients?",
+      "firstSix": "All COMT inhibitors are effective in",
+      "sha256": "2040e414067e9013befecd4a080038654424ddbf8321a28e51a716392dd7fb7f"
+    },
+    "question/mcq-eac0f02677e2874611baa511/option/3@dfc6af127ece94f7bdfaf52b1c2e855ba9f4f04bd58c45219db4390f900ab96b": {
+      "source": "Hazzard 8e",
+      "locator": "p. 944",
+      "firstSix": "Monoamine oxidase type B MAO-B inhibitors",
+      "sha256": "778ffc0af0165d6896e9ade9f5705d193dee5071ab3186cefedd9d4f234655b4"
+    },
+    "question/mcq-eac0f02677e2874611baa511/trap@270fd14c0518c3ae27991c8b6ffefebf0f3c9a8e9a2c20dd1011fd12bab4b6bc": {
+      "source": "Hazzard 8e",
+      "locator": "p. 944",
+      "firstSix": "Tolcapone 100 and 200-mg tablets is",
+      "sha256": "48d425fa5997a54eb0dae79e77161bf41356e18b83e7e6b5a9e5c0cd6fd9a4c1"
     },
     "question/mcq-ecca9426b723e22c342da97e/opening@30ea704f2e6e39f12dc09635e184a873dd6afa170f6ee6986d8fab9d62c1aa78": {
       "source": "Hazzard 8e",
@@ -90768,6 +92460,48 @@
       "firstSix": "Last the potential for diagnostic error",
       "sha256": "8077ba271018257ec984edb665c661e8231cf7294774d58fa3a3ae6b982a91ac"
     },
+    "question/mcq-f6553076861d31c331326ffb/opening@6abbfe0e0af9714cb6bf7cfaf03ec3ad6dab6bf76ef4c25bedd89018bfe867c5": {
+      "source": "guidelines/PMC5496518-McKeith-2017-DLB-fourth-consensus-fulltext.xml",
+      "locator": "section: Motor symptoms.",
+      "firstSix": "Parkinsonism is often less responsive to",
+      "sha256": "2ed480222b15041ee57b8da5e8b1eeecdf671321353588b02456f40bf48b403b"
+    },
+    "question/mcq-f6553076861d31c331326ffb/opening@d72f09a84201cc74ddeb64d3e241afff37c2e6888285baae2dbbe30ac00cec8a": {
+      "source": "Hazzard 8e",
+      "locator": "p. 984",
+      "firstSix": "Symptomatic treatment with levodopa can be",
+      "sha256": "87047787f6e8756315c196b35f02a164b1b1f83b6b07ef23dbcd32ef36057aff"
+    },
+    "question/mcq-f6553076861d31c331326ffb/option/0@87799c6bd52f8c180ecda704a793802af7a2ab5a0971d9bbed45fbeea8abfb07": {
+      "source": "Hazzard 8e",
+      "locator": "p. 944",
+      "firstSix": "Dopamine agonists are more likely than",
+      "sha256": "952e4b53dfd566177cf4fb9560ebfe21eae4fd8c46f8f3e6c2d26125d6836e57"
+    },
+    "question/mcq-f6553076861d31c331326ffb/option/1@9f9a6fc3bd56fe01851c31bbd3e63724ee0dc2e908186dfb5cc6f0910b855602": {
+      "source": "guidelines/PMC5496518-McKeith-2017-DLB-fourth-consensus-fulltext.xml",
+      "locator": "section: Motor symptoms.",
+      "firstSix": "Parkinsonism is often less responsive to",
+      "sha256": "2ed480222b15041ee57b8da5e8b1eeecdf671321353588b02456f40bf48b403b"
+    },
+    "question/mcq-f6553076861d31c331326ffb/option/2@b74e2985ee37bc88bf59fd0bf08504906f6136d27e1c90dfe9c75bceed3e168d": {
+      "source": "Hazzard 8e",
+      "locator": "p. 984",
+      "firstSix": "Patients should be advised to avoid",
+      "sha256": "b64bb93f5cd1443426af2eb41008c4d7f2c8570f3b4b865bfd85cee3bd89806e"
+    },
+    "question/mcq-f6553076861d31c331326ffb/option/3@ae073eb4e24d7c14e7ec590c9639c08c47a6c2b8415002e91f4361f440a728bb": {
+      "source": "Hazzard 8e",
+      "locator": "p. 984",
+      "firstSix": "Often this results in responses that",
+      "sha256": "e05f9b39349fa62c46af791428db7c95438fd704c5587bfda988448de427afdf"
+    },
+    "question/mcq-f6553076861d31c331326ffb/trap@ec47feaacb142263245c07fa0ad2a77d6936f90564903ba620dc2e96d7575fe7": {
+      "source": "Hazzard 8e",
+      "locator": "p. 944",
+      "firstSix": "Dopamine agonists are more likely than",
+      "sha256": "952e4b53dfd566177cf4fb9560ebfe21eae4fd8c46f8f3e6c2d26125d6836e57"
+    },
     "question/mcq-f66aaf2eca8cf506cc5f0163/opening@aaf61d137d9e0bcea4490a5faeb3dd1b0a7fcdab67d5e015febe57015c6934ce": {
       "source": "guidelines/NICE-NG97-2018-dementia-assessment-management-support.pdf",
       "locator": "PDF p. 17",
@@ -91055,6 +92789,42 @@
       "locator": "section: Pharmacological management of orthostatic hypotension",
       "firstSix": "The pressor response to droxidopa depends",
       "sha256": "8e391d67741536da1a09059552190bb4b0ae5c227b817ec8a608f811e4fbe7d7"
+    },
+    "question/mcq-fec5d20d48759b45264c4f9f/opening@a78d6af733e7a2f02f5bab25338034e33cb7400876553c80fa8c1fdc476cb603": {
+      "source": "guidelines/PMC5516529-Hoglinger-2017-MDS-PSP-criteria-with-tables.html",
+      "locator": "section: TABLE 4.",
+      "firstSix": "50 Eyelid opening apraxia is an",
+      "sha256": "4d98388a4e1c523ec579c2d809decf3376d8e1667bbcaf57528ce7b69d20b943"
+    },
+    "question/mcq-fec5d20d48759b45264c4f9f/option/0@0bcedeab5115147b781b981268b199d1174f789edbcc5c8a688827673452dad5": {
+      "source": "guidelines/PMC5516529-Hoglinger-2017-MDS-PSP-criteria-with-tables.html",
+      "locator": "section: TABLE 4.",
+      "firstSix": "50 Eyelid opening apraxia is an",
+      "sha256": "4d98388a4e1c523ec579c2d809decf3376d8e1667bbcaf57528ce7b69d20b943"
+    },
+    "question/mcq-fec5d20d48759b45264c4f9f/option/1@4449d98d54aaf53fe3f17c454f1f6c96402ba0d0a46e23362ff13492a65f76b0": {
+      "source": "guidelines/PMC5516529-Hoglinger-2017-MDS-PSP-criteria-with-tables.html",
+      "locator": "section: TABLE 4.",
+      "firstSix": "50 Eyelid opening apraxia is an",
+      "sha256": "4d98388a4e1c523ec579c2d809decf3376d8e1667bbcaf57528ce7b69d20b943"
+    },
+    "question/mcq-fec5d20d48759b45264c4f9f/option/2@f475c6fd0dd293db91c1355a858da4ba4fb375ba13fd76a9a3a5d2545ffd1861": {
+      "source": "guidelines/PMC5516529-Hoglinger-2017-MDS-PSP-criteria-with-tables.html",
+      "locator": "section: TABLE 4.",
+      "firstSix": "Operationalized definitions of core clinical features",
+      "sha256": "3bff129766df8fb21658ec564b59899a2056ad33c075bb403479cfd354376e23"
+    },
+    "question/mcq-fec5d20d48759b45264c4f9f/option/3@ab8eb411919f3689e9242e3a489511298017d1ad96fe978e2d08e26170dc785a": {
+      "source": "guidelines/PMC5516529-Hoglinger-2017-MDS-PSP-criteria-with-tables.html",
+      "locator": "section: TABLE 4.",
+      "firstSix": "O2 Slow velocity of vertical saccades",
+      "sha256": "1e86450093d2b5f7ce28b7c6896e8bb141bc77c451345b295dc4a2e24650620f"
+    },
+    "question/mcq-fec5d20d48759b45264c4f9f/trap@c549c6eb1a5f56c6421437a6bbc33a9381f3f6c871aa2fb26a9be9f7cebc1b6e": {
+      "source": "guidelines/PMC5516529-Hoglinger-2017-MDS-PSP-criteria-with-tables.html",
+      "locator": "section: TABLE 4.",
+      "firstSix": "50 Eyelid opening apraxia is an",
+      "sha256": "4d98388a4e1c523ec579c2d809decf3376d8e1667bbcaf57528ce7b69d20b943"
     },
     "question/mcq-fed6f1d217902c34dafe6e04/opening@12a296b49e24b75b9f8a3a2dad2bb60d43f64bb7f690242221ab358edb91451e": {
       "source": "guidelines/PMC3170532-Rascovsky-2011-bvFTD-international-consensus-criteria-fulltext.html",
