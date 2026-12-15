@@ -432,7 +432,7 @@ The phase III ESOGIA trial (Elderly Selection on Geriatric Index Assessment) stu
 
 <details class="study-self-check" data-check-key="91s:13"><summary>When can carboplatin replace cisplatin in SCLC, what guides PCI in older adults, and how is relapsed SCLC treated?</summary>
 
-<strong>Substitute carboplatin if cisplatin-intolerant</strong>; LS-SCLC PCI (+5.4% 3y OS) risks MCI neurotoxicity; relapse >3 mo reuses platinum; after platinum failure tarlatamab beat chemotherapy (DeLLphi-304: 13.6 vs 8.3 mo). (<a href="?chapter=91#p1431">p. 1431</a>)
+<strong>Substitute carboplatin if cisplatin is poorly tolerated</strong> [<a href="?chapter=91#p1431">p. 1431</a>]. For limited-stage disease, weigh the 5.4% gain in 3-year survival with PCI against cognitive toxicity [<a href="?chapter=91#p1432">p. 1432</a>]. Consider platinum again for relapse more than 3 months after chemotherapy [<a href="?chapter=91#p1432">p. 1432</a>]. Current practice (<a href="https://pubmed.ncbi.nlm.nih.gov/40454646/">NEJM 2025</a>). After platinum progression, tarlatamab improved survival over chemotherapy in DeLLphi-304. Median survival was 13.6 versus 8.3 months.
 
 </details>
 

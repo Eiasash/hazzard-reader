@@ -433,7 +433,7 @@ When levels are below 20 ng/mL and the patient has, or is at risk for, osteoporo
 
 | Clinical status | 25-hydroxyvitamin D | Hazzard treatment regimen |
 |---|---|---|
-| Mild-to-moderate deficiency | 15 to 20 ng/mL | Vitamin D2 or D3 800 to 1,000 international units (IU) daily |
+| Mild-to-moderate deficiency | Deficiency is below 30 ng/mL. Mild-to-moderate cases can have levels as low as 15 to 20 ng/mL. | Vitamin D2 or D3 800 to 1,000 international units (IU) daily |
 | Severe deficiency | Below 15 ng/mL (or <20 with high risk) | D3 2,000 IU/day (6–12 mo), or D2 50,000 IU/wk (8–12 wk) then 800–1,000 IU/day |
 | Toxicity threshold | Early >90 ng/mL, severe >150 ng/mL | Safe upper limit 4,000 IU daily, hypercalciuria first |
 

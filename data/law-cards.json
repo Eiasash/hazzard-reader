@@ -23,7 +23,6 @@
           "sitting": "2020",
           "number": 64,
           "reference": "חוק החולה הנוטה למות",
-          "stem": "בן 68, חולה דיאליזה הסובל מקרצינומה של הריאה הוגדר על ידי האונקולוג כחולה הנוטה למות. הוא ללא חסר קוגניטיבי והוגדר כשיר לקבל החלטות. לאחרונה הביע רצונו שלא להאריך את חייו באמצעים מלאכותיים לרבות הפסקת טיפולי הדיאליזה. איזה מהבאים נכון בנוגע לתגובה הנדרשת לבקשתו של החולה?",
           "basis": "Stem explicitly describes a dying patient with capacity refusing dialysis."
         },
         {
@@ -31,7 +30,6 @@
           "sitting": "2026-Jun",
           "number": 95,
           "reference": "חוק החולה הנוטה למות — סעיף 15",
-          "stem": "בן 88 הסובל מסרטן גרורתי הוגדר כחולה הנוטה למות .הוא מתמצא היטב ומוגדר ככשיר .הוא מסרב להמשיך טיפול כימותרפי ,לקחת תרופות קבועות ,לאכול ולשתות. מה מותר ומה אסור בטיפול על פי חוק החולה הנוטה למות?",
           "basis": "Official reference explicitly cites סעיף 15."
         }
       ],
@@ -58,7 +56,6 @@
           "sitting": "2026-Jun",
           "number": 93,
           "reference": "חוק החולה הנוטה למות — סעיף 17",
-          "stem": "בן 94 הסובל מדמנציה מתקדמת מאושפז עקב דלקת ריאות .הוא מקבל קו שלישי של טיפול אנטיביוטי ללא שיפור ,פיתח אי ספיקה כלייתית והוגדר כחולה הנוטה למות במצב סופי .החולה מעורפל הכרה ,לא אוכל ולא שותה. מה הטיפול המתאים לפי חוק החולה הנוטה למות?",
           "basis": "Official reference explicitly cites סעיף 17."
         }
       ],
@@ -104,7 +101,6 @@
           "sitting": "2020",
           "number": 61,
           "reference": "ייפוי כוח מתמשך (חוק הכשרות המשפטית והאפוטרופסות) וחוק החולה הנוטה למות",
-          "stem": "בת 79 ,ברקע סוכרת קלה ויתר לחץ דם , מתעניינת במתן ייפוי כוח לבנה. איזה מהבאים נכון בנוגע לאפשרות לחתום על ייפוי כוח?",
           "basis": "Official reference names enduring POA; stem asks about signing a power of attorney."
         },
         {
@@ -112,7 +108,6 @@
           "sitting": "2020",
           "number": 66,
           "reference": "ייפוי כוח מתמשך — חוק הכשרות המשפטית והאפוטרופסות",
-          "stem": "באיזה מהמצבים הבאים יופעל מיופה כוח של אדם שחתם על ייפוי כוח מתמשך רפואי?",
           "basis": "Stem explicitly asks when an enduring medical proxy is activated."
         },
         {
@@ -120,7 +115,6 @@
           "sitting": "2021-Dec",
           "number": 22,
           "reference": "ייפוי כוח מתמשך — חוק הכשרות המשפטית והאפוטרופסות",
-          "stem": "באילו מהמצבים הבאים יופעל מיופה כוח של אדם שחתם על ייפוי כוח מתמשך רפואי",
           "basis": "Stem explicitly asks when an enduring medical proxy is activated."
         },
         {
@@ -128,7 +122,6 @@
           "sitting": "2022-Jun",
           "number": 5,
           "reference": "חוק הכשרות המשפטית והאפוטרופסות",
-          "stem": "בן 82, ברקע יל״ד מאוזן תרופתית. מאושפז בטיפול נמרץ בשל ספסיס על רקע דלקת ריאות. הוא מונשם, לאחר שלושה ניסיונות גמילה שלא צלחו. מעוניינים להתקדם לביצוע טרכאוסטומיה. המטופל אינו מסוגל להביע דעתו, אך יש ברשותו מספר מסמכים משפטיים שכולם תקינים ובתוקף. מה סוג המסמך שיש להפעיל במצבו הנוכחי?",
           "basis": "Stem asks which valid legal document to activate for an incapacitated patient needing tracheostomy; official reference is the Legal Capacity Act."
         },
         {
@@ -136,7 +129,6 @@
           "sitting": "2024-May",
           "number": 15,
           "reference": "IMA: source unspecified (X); Earlier bank attribution (not printed in the IMA row; unverified): משרד הבריאות — הפעלת ייפוי כוח מתמשך לצורך טיפול רפואי דחוף",
-          "stem": "בן 76 , הופנה למיון עקב ירידה במצב ההכרה. אובחן דימום סובדורלי. הומלץ לבצע .ניקוז דחוף. ילדיו דיווחו שאביהם חתם על ייפוי כוח מתמשך ומינה אותם כמיופי כוח מה הפעולה הנדרשת כעת?",
           "basis": "Stem explicitly identifies enduring POA and asks the next action for urgent treatment."
         },
         {
@@ -144,7 +136,6 @@
           "sitting": "2024-Sep",
           "number": 38,
           "reference": "ייפוי כוח מתמשך בחולים במקרים דחופים 2023; חוק החולה הנוטה למות",
-          "stem": "בן 86, סובל מדמנציה בדרגת חומרה בינונית, עד לאחרונה פקד מועדון יום. מתקבל למיון עם כיב איסכמי ברגל ימין. הותחל טיפול באנטיביוטיקה תוך ורידית וזקוק לכריתה של הגפה בימים הקרובים. למטופל הנחיות מקדימות לפי חוק החולה הנוטה למות ויפויי כח מתמשך אשר לא הופעל. הצוות מתרשם כי אינו כשיר לתת הסכמה מדעת. כיצד מקבלים הסכמה לניתוח במקרה זה?",
           "basis": "Stem explicitly contrasts unactivated enduring POA and Dying Patient Act instructions for surgical consent."
         },
         {
@@ -152,7 +143,6 @@
           "sitting": "2026-Jun",
           "number": 46,
           "reference": "חוזר משרד הבריאות — הפעלת ייפוי כוח מתמשך",
-          "stem": "בן 78, אושפז בשל דלקת בדרכי השתן והחמרה בתפקודי הכליות .במהלך האשפוז נפל ,נחבל בראשו ואובחן עם דימום סוב-דוראלי .הומלץ על ביצוע פעולה כירורגית לניקוז למחרת בבוקר. למטופל ייפוי כוח מתמשך לאשתו .לצורך הפעולה מי אמור לחתום?",
           "basis": "Stem explicitly identifies enduring POA and asks who signs for treatment."
         },
         {
@@ -194,7 +184,6 @@
           "sitting": "2026-Jun",
           "number": 89,
           "reference": "קבלת החלטות נתמכת — חוק הכשרות המשפטית והאפוטרופסות; section not specified in IMA list",
-          "stem": "בן 77, מונה כתומך החלטות בעבור אחיו בן ה .81 -אחיו סובל מדמנציה ואינו מסוגל כיום לקבל החלטות בעבור עצמו .מה הוא רשאי לעשות בתור תומך החלטות?",
           "basis": "Official reference names supported decision-making; stem asks what the appointed supporter may do."
         }
       ],
@@ -234,7 +223,6 @@
           "sitting": "2020",
           "number": 27,
           "reference": "משרד הבריאות: בחירת מוסד האשפוז המתאים לקשיש",
-          "stem": "בת 78 ,סובלת מסוכרת לא מאוזנת, ירידה בשמיעה, ופרפור עליות. היא מתגוררת בביתה לבדה, ולאחרונה אובחנה כסובלת מדמנציה. לאחרונה אירעו מספר אירועים: השכנים מצאו אותה משוטטת ברחוב ולא מוצאת את ביתה, הוזמן מכבי אש עקב שריפה שפרצה בדירה מסיר שנשאר על האש. בביקור בית של הרווחה מתברר שלא התרחצה ולא החליפה בגדים זמן ממושך ואכלה מזון מקולקל. הוחלט להעביר אותה למסגרת מוסדית. מה הסטטוס התפקודי של אישה זו?",
           "basis": "Stem asks functional placement status for a wandering patient with dementia and impaired self-care."
         },
         {
@@ -242,7 +230,6 @@
           "sitting": "2022-Jun",
           "number": 8,
           "reference": "משרד הבריאות — בחירת מוסד האשפוז המתאים לקשיש",
-          "stem": "בן 80 , המוכר כסובל מדמנציה, אושפז במחלקה פנימית. הוא עבר אבחון גריאטרי בקהילה לפני חודש. נמצאMMSE 18/30 , והוזמן גריאטר כדי להגדירו כ\"תשוש נפש\" לצורך סידור .מוסדי ?\"באיזה מצב ניתן להגדיר את המטופל כ\"תשוש נפש?",
           "basis": "Stem explicitly asks when a patient can be defined as תשוש נפש for placement."
         },
         {
@@ -250,7 +237,6 @@
           "sitting": "2022-Jun",
           "number": 98,
           "reference": "משרד הבריאות — בחירת מוסד האשפוז המתאים לקשיש",
-          "stem": "מי מהחולים הבאים מתאים לאשפוז במחלקה לסיעוד מורכב?",
           "basis": "Stem explicitly asks who fits complex nursing hospitalization."
         },
         {
@@ -258,7 +244,6 @@
           "sitting": "2023-Jun",
           "number": 14,
           "reference": "בחירת מוסד האשפוז המתאים לקשיש",
-          "stem": "בן 88 ., מזה שנתיים מרותק למיטה, עד לאשפוז הנוכחי התגורר בביתו עם עובד זר אושפז עקב דליריום, אצירת שתן וזיהום בדרכי השתן. במהלך האשפוז פיתח פצע לחץ. בסיום האשפוז .הוחלט שישתחרר למסגרת מוסדית מה השיקול הנכון בהתאמת המסגרת המוסדית?",
           "basis": "Stem asks placement after pressure injury in a bedbound patient."
         },
         {
@@ -266,7 +251,6 @@
           "sitting": "2024-May",
           "number": 76,
           "reference": "IMA: source unspecified (X); Earlier bank attribution (not printed in the IMA row; unverified): משרד הבריאות — בחירת מוסד האשפוז המתאים לקשיש",
-          "stem": "בן 75 , לוקה בפרקינסון מזה 10 שנים, נפילות חוזרות. עד לפני 10 חודשים התגורר לבד בביתו והתהלך עם הליכון גלגלים. עבר למסגרת מחלקה סיעודית לפני כ- 8 חודשים לאחר .נפילה ושבר פרק ירך מימין במחלקה היה רוב הזמן בכיסא גלגלים .והתהלך הליכה טיפולית בליווי ועזר במעברים לפני כחצי שנה נפל בבית האבות ושבר פרק ירך שמאל. במהלך הפוסט- ניתוחי פיתח פצע לחץ דרגה 3 בסקרום ועבר למסגרת סיעוד מורכב. בהדרגה הפצע בשיפור כעת שטחי והוא מתרגל במחלקה הליכה בעזרת הפיזיותרפיסט ועוזר במעברים . מה המסגרת המתאימה להמשך הטיפול?",
           "basis": "Stem compares nursing and complex nursing status after pressure-wound improvement."
         },
         {
@@ -274,7 +258,6 @@
           "sitting": "2024-Sep",
           "number": 58,
           "reference": "חוזר משרד הבריאות — קביעת סטטוס",
-          "stem": "בן 77, נושא טרכאוסטום, לאחר גמילה מהנשמה ממושכת, ללא צורך בסקשיין. עבר שיקום וכעת זקוק לעזרה ברחצה ובלבוש, הולך עם הליכון בעזרת מטפל מספר צעדים, אינו שולט על סוגר השתן. איזו מסגרת מתאימה להמשך טיפול בו?",
           "basis": "Stem asks placement after rehab for a patient with tracheostomy and functional dependence."
         },
         {
@@ -282,7 +265,6 @@
           "sitting": "2025-Jun",
           "number": 13,
           "reference": "משרד הבריאות — קביעת סטטוס ובחירת מוסד אשפוז מתאים",
-          "stem": "בן 65 , גרוש, ערירי, גר לבד. רקע של שימוש מוגבר באלכוהול. אושפז בפנימית לאחר שנמצא ברחוב עם היפותרמיה. בקבלתו למיון מוזנח, מלוכלך, עם פצעים מרובים ברגליים. במהלך האשפוז יוצא לעשן בחצר וחוזר למחלקה. נפל פעם אחת במחלקה, ללא חבלות משמעותיות. הפצעים ברגליים על רקע אי ספיקת לב ורידית ובצקת. רובם שטחיים אולם יש 2 פצעים עמוקים מכוסים רקמת פיברין. לאחר התייצבות מצבו עו\"ס מתרשמת שאינו יכול לחזור לגור לבד והמחלקה מזמינה ייעוץ גריאטרי לצורך הגדרה מוסדית. בשיחה המטופל מתמצא בסיטואציה ומסכים לעבור למסגרת מוסדית. האחי .ות מדווחות כי הוא שולט על סוגרים, זקוק לעזרה קלה ברחצה ולבוש פלג גוף תחתון מתהלך במחלקה?. הומלץ על הליכון אך לרוב לא משתמש. מה ההגדרה התפקודית המתאימה",
           "basis": "Stem asks functional classification for institutional placement."
         },
         {
@@ -290,7 +272,6 @@
           "sitting": "2025-Jun",
           "number": 80,
           "reference": "משרד הבריאות — קביעת סטטוס ובחירת מוסד אשפוז מתאים (IMA class: חוק)",
-          "stem": "בן 88, ערירי. מאושפז כחודש במחלקה פנימית בשל זיהום בקורונה שהסתבך. טרם האשפוז גר בביתו בגפו, נעזר במטפלת מטעם חוק סיעוד (עזרה ב-IADL וברחצה). כעת מועמד לשחרור, אחרי גמילה מהנשמה, עם פצעי לחץ דרגה 3 בסקרום ובטרוכנטר. זקוק לעזרה מלאה בכל התפקודים כולל האכלה, אינו שולט על סוגר השתן, נעזר באמצעי ספיגה. עירני, מבצע הוראות פשוטות, קם בעזרה של 2 מטפלים והולך עם הליכון אמות 3 מטרים בעזרה רבה. כיצד יש להגדיר את הסטטוס של המטופל ולאן יש להפנותו?",
           "basis": "Stem asks functional classification/placement in a dependent patient with grade 3 pressure wounds."
         },
         {
@@ -298,7 +279,6 @@
           "sitting": "2026-Jun",
           "number": 96,
           "reference": "משרד הבריאות — קביעת סטטוס ובחירת מוסד האשפוז המתאים לקשיש",
-          "stem": "בן 76, נמצא בשיקום בשל ירידה תפקודית ,לאחר אשפוז של חודש בטיפול נמרץ בשל אי ספיקת כליות חדה חדשה ותחילת טיפול דיאליזה ,ופצע לחץ דרגה 4 בעכוז. לאחר כחודשיים שיקום ,בהחלטת צוות רב מקצועי הוחלט על תום שיקום. מבחינה רפואית עדיין נזקק לדיאליזה 3 פעמים בשבוע ,פצע לחץ בעכוז דרגה .2 באבחונים קוגניטיבים -משתף פעולה ,מתמצא ,אבחון 29,/30 MMSEאבחון .27/30 MOCA מבחינה תפקודית -מתהלך במחלקה עם הליכון ללא השגחה .מחוץ למבנה נזקק להשגחה .עצמאי במעברים .שולט על סוגרים ,נזקק לעזרה ברחצה ,עצמאי בהלבשה .נזקק לעזרה בניקיונות ,בישולים מורכבים ,קניות ,עצמאי בניהול תרופות ,כספים ,והכנת ארוחה קלה. המטופל מעוניין בסידור מוסדי .מה הסטטוס התפקודי של המטופל ולאן ישתחרר המטופל?",
           "basis": "Stem explicitly asks functional status/placement at the end of rehabilitation. Link concerns definitions, not an unlocated transfer procedure."
         }
       ],
@@ -328,7 +308,6 @@
           "sitting": "2020",
           "number": 79,
           "reference": "קביעת הסטטוס של חולה לצורך העברתו למסגרת אשפוז אחרת",
-          "stem": "מחלקה פנימית מבקשת ייעוץ גריאטרי על מנת להגדיר את מצבו של חולה כסיעודי, לצורך קביעת זכאות רפואית ל״קוד״ של משרד הבריאות. מה תהיה ההמלצה?",
           "basis": "Stem explicitly asks about defining nursing status for medical eligibility for a MoH code; matches classification in 01-09, סעיף 3.3. Official reference does not name the circular number."
         },
         {
@@ -336,7 +315,6 @@
           "sitting": "2021-Dec",
           "number": 42,
           "reference": "קביעת הסטטוס של חולה לצורך העברתו",
-          "stem": "מחלקה פנימית מבקשתיעוץ גריאטרי על מנת להגדיר מצבו של חולה כסיעודי, לצורך קביעת זכאות רפואית ל״קוד״ של משרד הבריאות. מה תהיה המלצתך?",
           "basis": "Stem explicitly asks about defining nursing status for medical eligibility for a MoH code; matches classification in 01-09, סעיף 3.3. Official reference does not name the circular number."
         }
       ],
@@ -484,7 +462,6 @@
           "sitting": "2024-Sep",
           "number": 58,
           "reference": "חוזר משרד הבריאות — קביעת סטטוס",
-          "stem": "בן 77, נושא טרכאוסטום, לאחר גמילה מהנשמה ממושכת, ללא צורך בסקשיין. עבר שיקום וכעת זקוק לעזרה ברחצה ובלבוש, הולך עם הליכון בעזרת מטפל מספר צעדים, אינו שולט על סוגר השתן. איזו מסגרת מתאימה להמשך טיפול בו?",
           "basis": "Stem asks placement after rehab for a patient with tracheostomy and functional dependence."
         }
       ],
@@ -1051,7 +1028,6 @@
           "sitting": "2022-Jun",
           "number": 5,
           "reference": "חוק הכשרות המשפטית והאפוטרופסות",
-          "stem": "בן 82, ברקע יל״ד מאוזן תרופתית. מאושפז בטיפול נמרץ בשל ספסיס על רקע דלקת ריאות. הוא מונשם, לאחר שלושה ניסיונות גמילה שלא צלחו. מעוניינים להתקדם לביצוע טרכאוסטומיה. המטופל אינו מסוגל להביע דעתו, אך יש ברשותו מספר מסמכים משפטיים שכולם תקינים ובתוקף. מה סוג המסמך שיש להפעיל במצבו הנוכחי?",
           "basis": "Stem asks which valid legal document to activate for an incapacitated patient needing tracheostomy; official reference is the Legal Capacity Act."
         },
         {
@@ -1059,7 +1035,6 @@
           "sitting": "2024-Sep",
           "number": 38,
           "reference": "ייפוי כוח מתמשך בחולים במקרים דחופים 2023; חוק החולה הנוטה למות",
-          "stem": "בן 86, סובל מדמנציה בדרגת חומרה בינונית, עד לאחרונה פקד מועדון יום. מתקבל למיון עם כיב איסכמי ברגל ימין. הותחל טיפול באנטיביוטיקה תוך ורידית וזקוק לכריתה של הגפה בימים הקרובים. למטופל הנחיות מקדימות לפי חוק החולה הנוטה למות ויפויי כח מתמשך אשר לא הופעל. הצוות מתרשם כי אינו כשיר לתת הסכמה מדעת. כיצד מקבלים הסכמה לניתוח במקרה זה?",
           "basis": "Stem explicitly contrasts unactivated enduring POA and Dying Patient Act instructions for surgical consent."
         },
         {
@@ -5529,7 +5504,7 @@
       "provenance": "Original summaries from visually read rendered pages of the supplied local edition; coverage is limited to the cited questions.",
       "bullets": [
         "Colorectal screening modalities differ in sensitivity, burden, false positives and the need for follow-up colonoscopy; a digital rectal examination is not an effective colorectal-cancer screening test. [Harrison 22e, p517]",
-        "At expert centres, CT colonography has sensitivity for polyps >6 mm comparable to colonoscopy; this statement is size- and setting-specific, not equivalence for every lesion. [Harrison 22e, p518]",
+        "At expert centres, CT colonography appears to have sensitivity for polyps ≥6 mm comparable to colonoscopy. [Harrison 22e, p518]",
         "CT colonography frequently detects extracolonic abnormalities of uncertain importance, reported in about 5%-37%, which can trigger further investigations; cumulative radiation from repeat screening is another concern. [Harrison 22e, p518]"
       ],
       "sources": [
@@ -10492,460 +10467,6 @@
           }
         ],
         "articleItem": 1,
-        "table": {
-          "headers": [
-            "Drug or class",
-            "Recommendation",
-            "Why",
-            "Strength/quality"
-          ],
-          "rows": [
-            [
-              "Antipsychotics (1st & 2nd generation)",
-              "Avoid except schizophrenia, bipolar disorder, Parkinson psychosis, adjunctive MDD, or short-term antiemetic; for dementia BPSD or delirium, try non-drug care first unless substantial danger and taper periodically",
-              "Increases stroke, cognitive decline, and mortality risk in older adults",
-              "Strong · moderate"
-            ],
-            [
-              "Z-drugs",
-              "Avoid",
-              "Minimal sleep gain with benzodiazepine-like delirium, falls, fractures, and crashes",
-              "Strong · moderate"
-            ],
-            [
-              "Benzodiazepines (incl. clonazepam)",
-              "Avoid except selected uses (seizures, REM sleep disorder, withdrawal, severe anxiety, periprocedural)",
-              "Increased sensitivity, dependence, cognitive impairment, delirium, falls, fractures, and crashes",
-              "Strong · moderate"
-            ],
-            [
-              "Paroxetine",
-              "Avoid",
-              "Strongly anticholinergic, sedating, and causes orthostatic hypotension",
-              "Strong · high"
-            ],
-            [
-              "Proton-pump inhibitors (scheduled)",
-              "Avoid >8 wk unless high bleeding risk, erosive/Barrett's esophagitis, hypersecretory disorder, or demonstrated maintenance need",
-              "Increases C. difficile infection, pneumonia, GI malignancy, bone loss, and fractures",
-              "Strong · high (C. difficile/fractures), moderate (pneumonia/GI malignancy)"
-            ],
-            [
-              "Warfarin (nonvalvular AF or VTE)",
-              "Avoid starting if suitable DOAC exists; continue if INR well-controlled without adverse effects",
-              "Higher major and intracranial bleeding risk than DOACs with similar or lower efficacy",
-              "Strong · high"
-            ],
-            [
-              "Rivaroxaban (long-term AF/VTE)",
-              "Avoid for long-term AF/VTE vs safer DOACs; dose DOACs by kidney function, indication, weight",
-              "Higher major and GI bleeding risk than apixaban and other DOACs",
-              "Strong · moderate"
-            ],
-            [
-              "Clonidine",
-              "Avoid as first-line or routine hypertension therapy",
-              "High CNS adverse effects, bradycardia, and orthostatic hypotension risk",
-              "Strong · low"
-            ],
-            [
-              "Insomnia alternatives",
-              "Assess causes and use CBT-I first; consider low-dose doxepin, ramelteon, or orexin antagonist",
-              "Safer short-term options after CBT-I; melatonin lacks strong benefit and FDA oversight",
-              "Alternatives"
-            ],
-            [
-              "Sulfonylureas",
-              "Avoid 1st/2nd-line unless major barriers prevent safer agents; prefer glipizide over glyburide/glimepiride",
-              "Higher risk of hypoglycemia (especially long-acting), cardiovascular events, and mortality",
-              "Strong · high (hypoglycemia), moderate (CV/mortality), low (CV death/stroke)"
-            ],
-            [
-              "Dextromethorphan/quinidine",
-              "Avoid in heart failure; use with caution otherwise",
-              "Heart failure concern; limited behavioural dementia benefit outside pseudobulbar affect, falls, and drug interactions",
-              "Strong · low–moderate"
-            ],
-            [
-              "Opioids (delirium)",
-              "Avoid in delirium or high risk; minimize using validated pain assessment and multimodal care",
-              "Induces or worsens delirium in high-risk older adults",
-              "Strong · moderate"
-            ],
-            [
-              "Anticholinergics (falls/fractures)",
-              "Avoid after falls/fractures unless no safer option; cut CNS drugs and reduce fall risk",
-              "Causes ataxia, impaired psychomotor function, syncope, and recurrent falls",
-              "Strong · high"
-            ],
-            [
-              "Estrogen (systemic oral/transdermal)",
-              "Do not start; consider deprescribing existing systemic therapy",
-              "Breast and endometrial cancer risk plus stroke, thrombosis, heart disease, and dementia",
-              "Strong · high"
-            ],
-            [
-              "Estrogen (low-dose vaginal)",
-              "Acceptable for dyspareunia, recurrent lower UTIs, or vaginal symptoms; after breast cancer, discuss if nonhormonal fails",
-              "Safe and effective locally with minimal systemic exposure",
-              "Weak · moderate"
-            ],
-            [
-              "Skeletal muscle relaxants",
-              "Avoid for musculoskeletal complaints; excludes spasticity agents baclofen and tizanidine (also substantial harms)",
-              "Anticholinergic effects, sedation, fracture risk, and questionable efficacy at tolerated doses",
-              "Strong · moderate"
-            ],
-            [
-              "Baclofen",
-              "Avoid if eGFR <60 mL/min/1.73 m² (incl. dialysis); if unavoidable, lowest dose and monitor CNS toxicity",
-              "Increased risk of encephalopathy requiring hospitalization and CNS toxicity",
-              "Strong · moderate"
-            ],
-            [
-              "Mirtazapine, SNRIs, SSRIs, TCAs, carbamazepine, oxcarbazepine, antipsychotics, diuretics, tramadol",
-              "Use with caution; monitor sodium closely at initiation and dose changes",
-              "May cause or exacerbate SIADH and hyponatremia",
-              "Strong · moderate"
-            ],
-            [
-              "≥3 CNS-active drugs (antiepileptics/gabapentinoids, TCAs/SSRIs/SNRIs, antipsychotics, benzodiazepines, Z-drugs, opioids, skeletal muscle relaxants)",
-              "Avoid ≥3 concurrently; minimize total CNS-active drugs",
-              "Increased risk of falls and fractures with ≥3 concurrent CNS drugs",
-              "Strong · high"
-            ],
-            [
-              "Aspirin (primary CV prevention)",
-              "Avoid initiating; consider deprescribing (indicated for secondary CV prevention)",
-              "Markedly higher major bleeding risk without net primary prevention benefit",
-              "Strong · high"
-            ],
-            [
-              "Non-selective peripheral alpha-1 blockers (doxazosin, prazosin, terazosin)",
-              "Avoid as antihypertensives",
-              "High risk of orthostatic hypotension; safer, superior alternatives exist",
-              "Strong · moderate"
-            ],
-            [
-              "Immediate-release nifedipine",
-              "Avoid",
-              "Causes hypotension and may precipitate myocardial ischemia",
-              "Strong · high"
-            ],
-            [
-              "Amiodarone",
-              "Avoid as first-line therapy for AF unless heart failure or substantial LVH",
-              "Greater systemic toxicities than other atrial fibrillation antiarrhythmics",
-              "Strong · high"
-            ],
-            [
-              "Dronedarone",
-              "Avoid in permanent AF or severe/recently decompensated HF; caution in mild HFrEF",
-              "Worse outcomes and increased mortality in permanent AF or heart failure",
-              "Strong · high"
-            ],
-            [
-              "Digoxin",
-              "Avoid as first-line for AF or HF; if used, avoid >0.125 mg/day (caution stopping in HFrEF)",
-              "Safer alternatives exist; higher doses add toxicity without benefit, especially in CKD",
-              "Strong · low (AF/HF), moderate (>0.125 mg/day)"
-            ],
-            [
-              "1st-gen antihistamines (diphenhydramine, hydroxyzine, chlorpheniramine, promethazine, meclizine)",
-              "Avoid (diphenhydramine acceptable for acute severe allergic reactions)",
-              "Anticholinergic effects, reduced clearance with age, hypnotic tolerance, falls, delirium, and dementia",
-              "Strong · moderate"
-            ],
-            [
-              "Anticholinergic antidepressants (amitriptyline, amoxapine, clomipramine, desipramine, imipramine, nortriptyline, paroxetine, doxepin >6 mg/day)",
-              "Avoid (low-dose doxepin ≤6 mg/day has placebo-like safety)",
-              "Highly anticholinergic, sedating, and causes orthostatic hypotension",
-              "Strong · high"
-            ],
-            [
-              "Benztropine, trihexyphenidyl",
-              "Avoid for preventing or treating antipsychotic extrapyramidal symptoms",
-              "High anticholinergic load; not recommended for prevention or treatment of antipsychotic extrapyramidal symptoms and inferior in Parkinson disease",
-              "Strong · moderate"
-            ],
-            [
-              "Sliding-scale insulin",
-              "Avoid short/rapid-acting insulin alone without basal/long-acting insulin in any setting",
-              "Increases hypoglycemia risk without improving glycemic control",
-              "Strong · moderate"
-            ],
-            [
-              "Megestrol",
-              "Avoid",
-              "Minimal weight gain with increased thrombosis and possible mortality risk",
-              "Strong · moderate"
-            ],
-            [
-              "Metoclopramide",
-              "Avoid unless gastroparesis ≤12 wk (rare exceptions)",
-              "Causes extrapyramidal effects and tardive dyskinesia, especially in frail older adults",
-              "Strong · moderate"
-            ],
-            [
-              "Oral mineral oil",
-              "Avoid",
-              "Risk of aspiration and adverse effects; safer alternatives available",
-              "Strong · moderate"
-            ],
-            [
-              "Desmopressin",
-              "Avoid for nocturia or nocturnal polyuria",
-              "High risk of hyponatremia; safer alternatives available",
-              "Strong · moderate"
-            ],
-            [
-              "Androgens",
-              "Avoid unless confirmed symptomatic hypogonadism",
-              "Potential cardiac problems and risks in men with prostate cancer",
-              "Weak · moderate"
-            ],
-            [
-              "Nitrofurantoin",
-              "Avoid if CrCl <30 mL/min or for long-term suppression",
-              "Pulmonary toxicity, hepatotoxicity, and peripheral neuropathy, especially with long-term use",
-              "Strong · low"
-            ],
-            [
-              "Oral non-COX-2-selective NSAIDs",
-              "Avoid chronic use (or short-term with steroids/antithrombotics) unless alternatives fail + PPI/misoprostol (reduces not eliminates risk)",
-              "GI ulcers, bleeding (worse >75 yr, steroids, antithrombotics), high blood pressure, kidney injury",
-              "Strong · moderate"
-            ],
-            [
-              "Indomethacin, ketorolac",
-              "Avoid (oral and parenteral ketorolac)",
-              "GI bleeding, peptic ulcers, acute kidney injury; indomethacin adds high CNS toxicity",
-              "Strong · moderate"
-            ],
-            [
-              "Meperidine",
-              "Avoid",
-              "Ineffective at usual oral doses; higher neurotoxicity and delirium risk than other opioids",
-              "Strong · moderate"
-            ],
-            [
-              "Heart failure: NSAIDs, COX-2 inhibitors, pioglitazone, dronedarone",
-              "Use with caution if asymptomatic; avoid if symptomatic",
-              "Fluid retention and HF exacerbation (NSAIDs, COX-2 inhibitors, pioglitazone); increased mortality (dronedarone)",
-              "Strong · low (COX-2 inhibitors), moderate (NSAIDs), high (dronedarone, pioglitazone)"
-            ],
-            [
-              "Syncope: AChEIs, non-selective alpha-1 blockers, tertiary TCAs, chlorpromazine, olanzapine",
-              "Avoid AChEIs in bradycardic syncope; avoid others in orthostatic syncope",
-              "AChEIs cause bradycardia; alpha-1 blockers, tertiary TCAs, chlorpromazine, and olanzapine cause orthostasis",
-              "Strong (AChEIs, tertiary TCAs) / Weak (alpha-1 blockers, antipsychotics) · high"
-            ],
-            [
-              "Parkinson disease: metoclopramide, prochlorperazine, promethazine, antipsychotics",
-              "Avoid all listed except clozapine, pimavanserin, and quetiapine",
-              "Dopamine-receptor antagonism worsens parkinsonian symptoms",
-              "Strong · moderate"
-            ],
-            [
-              "Gastric or duodenal ulcer history: aspirin, non-COX-2-selective NSAIDs",
-              "Avoid unless alternatives fail and patient takes a gastroprotective agent (PPI or misoprostol)",
-              "May exacerbate existing ulcers or cause new peptic ulceration",
-              "Strong · moderate"
-            ],
-            [
-              "Urinary incontinence (women): non-selective alpha-1 blockers, oral/transdermal estrogen",
-              "Avoid in women (intravaginal estrogen excluded)",
-              "Alpha-1 blockers worsen incontinence; systemic estrogen lacks efficacy",
-              "Strong · moderate (alpha-1 blockers), high (estrogen)"
-            ],
-            [
-              "LUTS or BPH (men): strongly anticholinergic drugs",
-              "Avoid in men except urinary-incontinence antimuscarinics",
-              "Decreases urinary flow and may cause urinary retention",
-              "Strong · moderate"
-            ],
-            [
-              "Delirium or high delirium risk: anticholinergics, benzodiazepines, Z-drugs, H2RAs, corticosteroids, antipsychotics",
-              "Avoid (steroids lowest/shortest if needed; antipsychotics last resort for substantial harm)",
-              "Potential to induce or worsen delirium",
-              "Strong · low (H2RAs), moderate (others)"
-            ],
-            [
-              "Dementia or cognitive impairment: anticholinergics, benzodiazepines, Z-drugs, antipsychotics",
-              "Avoid (antipsychotics chronic or persistent as-needed unless non-drug fails and substantial harm)",
-              "Adverse CNS effects; antipsychotics increase stroke, cognitive decline, and mortality",
-              "Strong · moderate"
-            ],
-            [
-              "Falls/fractures: SNRIs, SSRIs, TCAs, antiepileptics, opioids",
-              "Avoid unless no safer option (except antiepileptics for seizures/mood; opioids for severe acute pain)",
-              "Causes ataxia, impaired psychomotor function, syncope, and recurrent falls",
-              "Strong · moderate (antidepressants, opioids), high (antiepileptics)"
-            ],
-            [
-              "Falls/fractures: antipsychotics, benzodiazepines, Z-drugs",
-              "Avoid unless no safer option (short-acting benzodiazepines are not safer)",
-              "Causes ataxia, impaired psychomotor function, syncope, and recurrent falls",
-              "Strong · high"
-            ],
-            [
-              "Dabigatran",
-              "Use with caution vs apixaban/other DOACs for long-term nonvalvular AF or VTE",
-              "Higher GI bleeding than warfarin and higher major/GI bleeding than apixaban",
-              "Strong · moderate"
-            ],
-            [
-              "Prasugrel, ticagrelor",
-              "Use with caution, especially ≥75 yr (consider prasugrel 5 mg from age 75)",
-              "More major bleeding than clopidogrel, especially at age ≥75 years",
-              "Strong · moderate"
-            ],
-            [
-              "SGLT2 inhibitors",
-              "Use with caution and monitor early during treatment",
-              "Increases urogenital infections (women 1st month) and euglycemic diabetic ketoacidosis",
-              "Weak · moderate"
-            ],
-            [
-              "TMP-SMX + ACEi/ARB/ARNI",
-              "Use with caution when CrCl is decreased",
-              "Increased hyperkalemia risk with decreased creatinine clearance",
-              "Strong · low"
-            ],
-            [
-              "Opioids + benzodiazepines",
-              "Avoid concurrent use",
-              "Increased risk of overdose, respiratory depression, and fatal adverse events",
-              "Strong · moderate"
-            ],
-            [
-              "Opioids + gabapentin or pregabalin",
-              "Avoid unless transitioning to gabapentinoid or reducing opioid dose (use caution)",
-              "Severe sedation, respiratory depression, and death risk",
-              "Strong · moderate"
-            ],
-            [
-              ">1 anticholinergic drug",
-              "Avoid concurrent use; minimize total anticholinergic drugs",
-              "Cumulative anticholinergic load increases cognitive decline, delirium, falls, and fractures",
-              "Strong · moderate"
-            ],
-            [
-              "≥2 RAS inhibitors or RASi + K-sparing diuretic",
-              "Avoid routine concurrent use in CKD stage 3a or higher",
-              "Increased risk of hyperkalemia",
-              "Strong · moderate"
-            ],
-            [
-              "Lithium + ACEi/ARB/ARNI or loop diuretic",
-              "Avoid concurrent use; if used together, monitor lithium levels",
-              "Increased risk of lithium toxicity",
-              "Strong · moderate"
-            ],
-            [
-              "Non-selective alpha-1 blockers + loop diuretics",
-              "Avoid in older women unless conditions warrant both drugs",
-              "Increased risk of urinary incontinence in older women",
-              "Strong · moderate"
-            ],
-            [
-              "Phenytoin + TMP-SMX",
-              "Avoid concurrent use",
-              "Increased risk of phenytoin toxicity",
-              "Strong · moderate"
-            ],
-            [
-              "Theophylline + cimetidine or ciprofloxacin",
-              "Avoid concurrent use",
-              "Increased risk of theophylline toxicity",
-              "Strong · moderate"
-            ],
-            [
-              "Warfarin + amiodarone, ciprofloxacin, macrolides (not azithromycin), TMP-SMX, SSRIs",
-              "Avoid concurrent use when possible; if used together, monitor INR closely",
-              "Increased risk of bleeding",
-              "Strong · moderate"
-            ],
-            [
-              "Nitrofurantoin, dabigatran, fondaparinux, amiloride, spironolactone, triamterene, duloxetine, NSAIDs, probenecid",
-              "Avoid if CrCl <30 mL/min",
-              "Toxicity, bleeding, hyperkalemia, kidney injury (NSAIDs), GI intolerance (duloxetine), or lost efficacy (probenecid)",
-              "Strong (Weak for duloxetine) · moderate (low for nitrofurantoin)"
-            ],
-            [
-              "Trimethoprim-sulfamethoxazole (kidney)",
-              "Reduce dose if CrCl 15–29 mL/min; avoid if CrCl <15 mL/min",
-              "Worsening kidney function and hyperkalemia, especially with ACEi, ARB, or ARNI",
-              "Strong · moderate"
-            ],
-            [
-              "Rivaroxaban (kidney)",
-              "Reduce dose per label if CrCl 15–50 mL/min; avoid if CrCl <15 mL/min",
-              "Lack of efficacy or safety data at CrCl <15 mL/min (limited at 15–30)",
-              "Strong · moderate"
-            ],
-            [
-              "Edoxaban (kidney)",
-              "Reduce dose if CrCl 15–50 mL/min; avoid if CrCl <15 or >95 mL/min",
-              "Lack of efficacy or safety evidence below CrCl 30 mL/min (avoid >95 mL/min)",
-              "Strong · moderate"
-            ],
-            [
-              "Enoxaparin (kidney)",
-              "Reduce dose if CrCl <30 mL/min",
-              "Increased risk of bleeding from reduced renal clearance",
-              "Strong · moderate"
-            ],
-            [
-              "Ciprofloxacin (kidney)",
-              "Reduce common-infection doses if CrCl <30 mL/min",
-              "Increased risk of CNS effects (seizures, confusion) and tendon rupture",
-              "Strong · moderate"
-            ],
-            [
-              "Gabapentin, pregabalin (kidney)",
-              "Reduce dose if CrCl <60 mL/min",
-              "Accumulation causes CNS adverse effects",
-              "Strong · moderate"
-            ],
-            [
-              "Levetiracetam (kidney)",
-              "Reduce dose if CrCl ≤80 mL/min",
-              "Accumulation causes CNS adverse effects",
-              "Strong · moderate"
-            ],
-            [
-              "Tramadol (kidney)",
-              "At CrCl <30 mL/min, reduce immediate-release dose and avoid extended-release",
-              "Accumulation causes CNS adverse effects",
-              "Weak · low"
-            ],
-            [
-              "Cimetidine, famotidine, nizatidine (kidney)",
-              "Reduce dose if CrCl <50 mL/min",
-              "Increased risk of mental status changes",
-              "Strong · moderate"
-            ],
-            [
-              "Colchicine (kidney)",
-              "Reduce dose and monitor if CrCl <30 mL/min",
-              "Increased gastrointestinal, neuromuscular, and bone marrow toxicity",
-              "Strong · moderate"
-            ],
-            [
-              "Dofetilide (kidney)",
-              "Reduce dose if CrCl 20–59 mL/min; avoid if CrCl <20 mL/min",
-              "QTc prolongation and torsades de pointes",
-              "Strong · moderate"
-            ],
-            [
-              "Apixaban (kidney)",
-              "Removed from Beers kidney-function table (2023)",
-              "Emerging evidence and clinical experience support safe use at lower renal function",
-              "Removed"
-            ]
-          ]
-        },
         "studyTitle": "AGS Beers Criteria 2023: key exam points"
       },
       {
@@ -11018,7 +10539,7 @@
         "direction": "ltr",
         "bullets": [
           "Modifiable risk model: Lancet 2024 adds high LDL cholesterol and untreated vision loss to the earlier 12 risk factors, bringing the combined population-attributable fraction across 14 factors to about 45%—a population model of potentially modifiable risk, not a demonstrated >60% reduction from an intervention.",
-          "Hearing loss carries the largest modifiable share of dementia risk among midlife factors: a 7% weighted population-attributable fraction in Lancet 2024 (compared with about 3% for traumatic brain injury, 2% for hypertension, and 1% for obesity—population fractions, not individual probabilities). The June 2023 exam asked exactly this.",
+          "Hearing loss and high LDL cholesterol tie for the largest midlife share of potentially preventable dementia cases when rounded. Each has a weighted population-attributable fraction of about 7%.",
           "Hearing aids: the commission recommends making hearing aids accessible to reduce dementia risk (tested in December 2021). In the ACHIEVE trial, hearing intervention showed no overall 3-year cognitive benefit across all participants, but the higher-risk ARIC subgroup had less cognitive decline—so observational associations with lower dementia risk should be distinguished from trial-proven prevention.",
           "Smoking cessation lowers dementia risk compared with continuing to smoke, even when started later in life (tested in June 2022), although age-specific effects vary; Lancet 2024 classifies smoking as a midlife risk factor and encourages cessation.",
           "Hypertension treatment: treating hypertension across midlife is recommended to prevent or reduce dementia risk (tested in June 2023); two meta-analyses of randomized trials found protective effects on cognition or dementia, while a shorter-duration analysis did not establish an effect on dementia incidence.",

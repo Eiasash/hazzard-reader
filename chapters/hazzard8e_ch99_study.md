@@ -39,7 +39,7 @@ Standard diagnostic cutoffs apply unchanged at every age because they predict mi
 - **Prediabetes band:** A1C **5.7%–6.4%**, FPG **100–125 mg/dL**, or 2-h OGTT **140–199 mg/dL**.
 - **Geriatric exam trap:** **A1C identifies the fewest older adults** with diabetes and is falsely lowered by shortened red blood cell (RBC) survival (blood loss, hemolysis, hemoglobinopathies, severe liver or kidney disease) — use glucose testing directly when RBC turnover is altered.
 
-> Current practice (not the book): A random plasma glucose ≥200 mg/dL with classic hyperglycemic symptoms or crisis also establishes diabetes. Otherwise, confirm using two abnormal results from one or two tests.
+> Current practice (not the book): A random plasma glucose ≥200 mg/dL with classic hyperglycemic symptoms or crisis also establishes diabetes. Otherwise, confirm using two abnormal results from one or two tests<span class="study-source-link"> — ADA Standards of Care 2026, recommendations 2.1a–b</span>.
 
 The three tests reflect distinct physiology and often disagree in late life. **A1C identifies the fewest older adults** with diabetes. Impaired fasting glucose (IFG) misses many people with impaired glucose tolerance (IGT) on an OGTT. It also misses isolated postchallenge hyperglycemia (IPH).
 
@@ -181,13 +181,13 @@ Keep a low threshold for stress testing because silent ischemia is frequent. Ass
 - **Preventive health:** bone density and age-appropriate cancer screening.
 - **Self-care and support:** medications, vision, hearing, oral health, diet, and diabetes knowledge.
 
-> Current practice (not the book): Organize care around the 4Ms framework: Mentation, Medications, Mobility, and What Matters Most. Screen annually for geriatric syndromes, hypoglycemia, and polypharmacy.
+> Current practice (not the book): Organize care around the 4Ms framework: Mentation, Medications, Mobility, and What Matters Most. Screen annually for geriatric syndromes, hypoglycemia, and polypharmacy<span class="study-source-link"> — Institute for Healthcare Improvement 4Ms framework and ADA Standards of Care 2026, recommendation 13.2</span>.
 
 ### Cognition, function, and mood
 
 Diabetes roughly doubles the risk of Alzheimer disease and vascular dementia, and mild cognitive impairment (MCI) is common. Testing often uncovers **frontal-lobe executive dysfunction**, impairing attention, planning, organization, reasoning, and problem solving. These deficits disrupt dosing and hypoglycemia treatment, raising severe lows and dementia risk. Hazzard cites cognitive screening at diagnosis, annually if borderline, and every 2 to 3 years if normal.
 
-> Current practice (not the book): Screen adults aged ≥65 for cognitive impairment at the initial visit, annually, and as appropriate.
+> Current practice (not the book): Screen adults aged ≥65 for cognitive impairment at the initial visit, annually, and as appropriate<span class="study-source-link"> — ADA Standards of Care 2026, recommendation 13.3</span>.
 
 Assess five **activities of daily living (ADLs)**, five instrumental ADLs (IADLs), and diabetes self-care tasks. Depression is twice as common in diabetes and worsens mortality. It raised T2D incidence up to 60% in one meta-analysis. Never skip cognitive screening merely because a patient seems independent.
 
@@ -257,7 +257,7 @@ All glucose values in the table above are in mg/dL, and shared decision-making m
 
 ### ADA 2026 and exam-edition targets
 
-> Current practice (not the book): Lower blood pressure below 130/80 mm Hg for healthy and intermediate groups when safely achievable. Add continuous glucose monitoring (CGM) time-in-range goals (≥70% healthy, ≥50% intermediate) and avoid A1C reliance in poor health.
+> Current practice (not the book): Lower blood pressure below 130/80 mm Hg for healthy and intermediate groups when safely achievable. Add continuous glucose monitoring (CGM) time-in-range goals (≥70% healthy, ≥50% intermediate) and avoid A1C reliance in poor health<span class="study-source-link"> — ADA Standards of Care 2026, Table 13.2. For Israeli age-specific BP targets see Lipids, blood pressure, and aspirin below (IMA 2026, pp. 3, 8)</span>.
 
 **ADA 2026 glycemic, blood pressure, and CGM goals**
 
@@ -274,7 +274,7 @@ All glucose values in the table above are in mg/dL, and shared decision-making m
 
 Exam editions: the prior ADA older-adult table had healthy A1C <7.0–7.5% and BP <140/90 (healthy and intermediate), with BP <150/90 for very complex or poor health (see Sources for edition years).
 
-> Current practice (not the book): Postacute rehabilitation targets glucose 100–200 mg/dL rather than A1C.
+> Current practice (not the book): Postacute rehabilitation targets glucose 100–200 mg/dL rather than A1C<span class="study-source-link"> — ADA Standards of Care 2026, Table 13.3</span>.
 
 ```chart
 type: bar
@@ -313,7 +313,7 @@ Lowering very high systolic blood pressure (SBP) reduces cardiovascular risk. AC
 
 > Current practice (not the book): Target BP <130/80 mm Hg if tolerated (<140/90 in poor health). In Israel, the hypertension and geriatrics societies also aim for <130/80 mm Hg at ages 65–79 (not below 120/60) and a systolic of about 140 from age 80 (130–139 if tolerated), individualized in frailty. In BPROAD, SBP <120 vs <140 lowered major events (hazard ratio 0.79) with more hypotension and hyperkalemia — Israeli Medical Association position paper on hypertension in older adults, 2026; BPROAD, New England Journal of Medicine, 2025.
 
-> Current practice (not the book): Estimated statin time to benefit is 2.5 years. For fasting triglycerides ≥500 mg/dL, evaluate secondary causes and consider drug treatment to lower pancreatitis risk.
+> Current practice (not the book): Estimated statin time to benefit is 2.5 years<span class="study-source-link"> — Yourman et al., JAMA Internal Medicine 2021, and ADA Standards of Care 2026, section 13</span>. ESC/EAS calls for pancreatitis prevention when triglycerides exceed 10 mmol/L (880 mg/dL). Pancreatitis can occur even at 5–10 mmol/L (440–880 mg/dL)<span class="study-source-link"> — ESC/EAS dyslipidaemia guideline 2019, section 9.1.4.1</span>. For fasting triglycerides ≥500 mg/dL, evaluate secondary causes and consider drug treatment to lower pancreatitis risk<span class="study-source-link"> — ADA Standards of Care 2026, recommendation 10.29</span>.
 
 ### Microvascular complications
 
@@ -334,7 +334,7 @@ Diabetic neuropathy involves both somatic and autonomic nerves. Watch closely fo
 
 Hazzard lists **pregabalin, gabapentin, and duloxetine** as initial pain therapy. Amitriptyline, venlafaxine, tramadol, and topical capsaicin are probably effective, while lidocaine patch is possibly effective.
 
-> Current practice (not the book): Initial pain options include gabapentinoids and serotonin-norepinephrine reuptake inhibitors. NICE guidance offers amitriptyline, duloxetine, gabapentin, or pregabalin initially, advises against starting sodium channel blockers in non-specialist settings, and reserves tramadol for acute rescue only, whereas ADA guidance includes sodium channel blockers first-line and advises against tramadol.
+> Current practice (not the book): NICE offers amitriptyline, duloxetine, gabapentin or pregabalin initially and reserves tramadol for acute rescue. In nonspecialist care, avoid starting lacosamide, lamotrigine or oxcarbazepine without specialist advice. ADA lists sodium channel blockers among initial treatments for painful diabetic neuropathy and states that opioids, including tramadol and tapentadol, should not be used except in rare circumstances<span class="study-source-link"> — NICE CG173 recommendations 1.1.8–12 and ADA Standards of Care 2026, recommendation 12.22</span>.
 
 Table 99-7 (p. 1572): cardiovascular risk factors in older adults with diabetes, beyond fasting glucose, including age-related heart and artery changes.
 
@@ -369,13 +369,13 @@ Table 99-7 (p. 1572): cardiovascular risk factors in older adults with diabetes,
 
 Mortality and A1C follow a **U-shaped curve**, with lowest risk between 6% and 9%. Measure A1C at least twice yearly when at target, and more often after changes. Periodic self-monitoring of blood glucose (SMBG) or CGM detects swings and hypoglycemia missed by A1C. Routinely assess hand arthritis, impaired vision, and cognition that hinder home testing or treating lows.
 
-> Current practice (not the book): Offer CGM to older adults with T1D or insulin-treated T2D to reduce hypoglycemia. Consider automated insulin delivery (AID) or connected pens based on ability and support.
+> Current practice (not the book): Offer CGM to older adults with T1D or insulin-treated T2D to reduce hypoglycemia. Consider automated insulin delivery (AID) or connected pens based on ability and support<span class="study-source-link"> — ADA Standards of Care 2026, recommendations 13.5–6</span>.
 
 ### Physical activity prescription
 
 The ADA advises at least **150 minutes per week** of moderate aerobic activity across ≥3 days. Allow ≤2 consecutive rest days, and add twice-weekly resistance plus flexibility and balance work. Low-intensity activity below 50% maximal oxygen uptake (VO₂max) may improve glucose tolerance when done longer. Tailor exercise to neuropathy, foot lesions, joints, and hypoglycemia; check stress testing before vigorous programs.
 
-> Current practice (not the book): Routine coronary testing is not recommended for asymptomatic adults whose cardiovascular risk factors are treated.
+> Current practice (not the book): Routine coronary testing is not recommended for asymptomatic adults whose cardiovascular risk factors are treated<span class="study-source-link"> — ESC cardiovascular disease in diabetes guideline 2023, pp. 41–42 of the PDF, and ADA Standards of Care 2026, recommendation 10.37a</span>.
 
 ### Obesity and geriatric nutrition
 
@@ -396,7 +396,7 @@ Keep **carbohydrate meal timing** consistent on insulin, add omega-3 fats, and l
 | Resistance and balance | Resistance ≥2 times/week + balance | Adapt for neuropathy, foot ulcers, and joints |
 | Weight and nutrition | 5%–7% loss if healthier overweight/obese | Never restrict calories in frail or poor health |
 
-> Current practice (not the book): Ensure at least 1.0 g/kg daily of protein in all older adults, especially frail or multimorbid patients at risk of malnutrition (ESPEN geriatrics nutrition guideline). Pair nutrition with aerobic, weight-bearing, and resistance training.
+> Current practice (not the book): Ensure at least 1.0 g/kg daily of protein in all older adults, especially frail or multimorbid patients at risk of malnutrition (ESPEN geriatrics nutrition guideline). Pair nutrition with aerobic, weight-bearing, and resistance training<span class="study-source-link"> — ESPEN geriatrics nutrition guideline 2022 and ADA Standards of Care 2026, recommendation 13.11</span>.
 
 <p class="section-sources">Sources: <a href="?chapter=99#p1574">Hazzard pp. 1574–1576</a> (<a href="?chapter=99#book-table-99-9">Table 99-9</a>, <a href="?chapter=99#book-table-99-10">Table 99-10</a>); ESPEN 2022 geriatrics nutrition guideline; ADA Standards of Care 2026, sections 10 and 13</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;q=mcq-00447e6d3dddf948ba023322">Asked 1x · 2026</a></p>
@@ -437,11 +437,11 @@ Avoid **glyburide** and all sulfonylureas in renal or liver failure, watching th
 
 > Current practice (not the book): Include an SGLT-2 inhibitor or GLP-1 agonist with proven benefit in atherosclerotic cardiovascular disease (ASCVD) or CKD, and an SGLT-2 inhibitor in HF. Start SGLT-2 inhibitors at eGFR ≥20 mL/min/1.73 m² and continue until kidney failure; withhold 3–4 days before elective surgery — American Diabetes Association (ADA) Standards of Care in Diabetes, sections 10, 11 and 16, 2026.
 
-> Current practice (not the book): Consider finerenone, a nonsteroidal mineralocorticoid receptor antagonist, for albuminuria on maximum tolerated ACE inhibitor or ARB doses (eGFR ≥25), checking potassium 1 month after starting.
+> Current practice (not the book): Consider finerenone, a nonsteroidal mineralocorticoid receptor antagonist, for albuminuria on maximum tolerated ACE inhibitor or ARB doses (eGFR ≥25), checking potassium 1 month after starting<span class="study-source-link"> — KDIGO CKD guideline 2024, Figure 26, and ADA Standards of Care 2026, recommendation 11.8</span>.
 
-> Current practice (not the book): Metformin is contraindicated at eGFR <30, is not started below 45, and needs its benefit reassessed when eGFR falls below 45; monitor eGFR, and check vitamin B12 yearly after more than 4 years of use.
+> Current practice (not the book): Metformin is contraindicated below eGFR 30, and FDA guidance advises against starting it below 45, with reassessment if eGFR falls below 45<span class="study-source-link"> — ADA Standards of Care 2026, section 11</span>. European product information allows a reduced dose at GFR 30–44<span class="study-source-link"> — EMA metformin referral, Annex III, section 4.2</span>. Monitor vitamin B12 yearly after more than 4 years of metformin use<span class="study-source-link"> — ADA Standards of Care 2026, section 13</span>.
 
-> Current practice (not the book): Tirzepatide, a dual glucose-dependent insulinotropic polypeptide (GIP) and GLP-1 agonist, or a GLP-1 agonist with proven benefit, belongs in the plan for obesity with symptomatic heart failure with preserved ejection fraction (HFpEF).
+> Current practice (not the book): For adults with type 2 diabetes, obesity and symptomatic heart failure with preserved ejection fraction (HFpEF), include a dual GIP/GLP-1 receptor agonist or a GLP-1 receptor agonist with demonstrated heart failure benefit. ESC advises considering semaglutide or tirzepatide in symptomatic heart failure with LVEF ≥45% and BMI ≥30 kg/m² regardless of diabetes status<span class="study-source-link"> — ESC heart failure guideline 2026, section 10, and ADA Standards of Care 2026, recommendation 10.44d</span>.
 
 ### Insulin kinetics, initiation, and simplification
 
@@ -468,7 +468,7 @@ Total daily needs run 0.5–1.0 units/kg in thin T1D up to 1.0–2.0 units/kg in
 
 Routine follow-up every 1 to 3 months checks logs, lows, cognition, function, weight, BP, A1C, and electrolytes. Never withhold therapy for **symptomatic hyperglycemia** (polydipsia, weight loss, A1C 11%) due to age or dementia. Starting once-daily basal insulin relieves symptoms safely without complex sliding scales.
 
-> Current practice (not the book): Move basal doses to morning (target 90–150 mg/dL) and convert premix to 70% morning basal. Stop prandial doses ≤10 units (halve >10) with noninsulin drugs.
+> Current practice (not the book): When simplifying insulin in type 2 diabetes, convert premix to morning basal insulin at 70% of the total premixed dose. Individualize the fasting target of 90–150 mg/dL. Stop prandial doses of 10 units or less and halve higher doses, tapering as noninsulin therapy increases<span class="study-source-link"> — ADA Standards of Care 2026, Figure 13.3</span>.
 
 **Basal insulin initiation and titration flow**
 
@@ -501,7 +501,7 @@ Because **the kidney partly clears insulin** and sulfonylureas, renal insufficie
 
 ![Table 99-15: Risk factors for hypoglycemia in older diabetic patients (p. 1584)](hazzard8e_ch99_table99-15_p1584.webp)
 
-> Current practice (not the book): Classify hypoglycemia as Level 1 (54 to <70 mg/dL) and Level 2 (<54 mg/dL). Level 3 is a severe event requiring assistance regardless of glucose.
+> Current practice (not the book): Classify hypoglycemia as Level 1 (54 to <70 mg/dL) and Level 2 (<54 mg/dL). Level 3 is a severe event requiring assistance regardless of glucose<span class="study-source-link"> — ADA Standards of Care 2026, Table 6.4</span>.
 
 ### Diabetic ketoacidosis versus hyperosmolar hyperglycemic state
 
@@ -535,7 +535,7 @@ Avoid restrictive low-salt or low-cholesterol diets that drive weight loss and m
 - Dysphagia or poor dentition
 - Restrictive diets or occult infection
 
-> Current practice (not the book): Give rapid-acting (not short-acting) postmeal insulin in long-term care and keep T1D basal insulin. Target 100–200 mg/dL in postacute rehabilitation.
+> Current practice (not the book): When food intake is unpredictable in long-term care, consider rapid-acting insulin immediately after eating to match the amount consumed. Continue basal insulin in type 1 diabetes even if meals are missed. Target 100–200 mg/dL in postacute rehabilitation<span class="study-source-link"> — ADA Standards of Care 2026, section 13 and Table 13.3</span>.
 
 ### Palliative and end-of-life care
 
@@ -730,7 +730,7 @@ Table 99-6 (p. 1571): the three health groups with their criteria, and fasting, 
 
 <details class="study-self-check" data-check-key="99s:recall-13"><summary>How does the ADA 2026 insulin simplification algorithm handle morning basal insulin, premixed insulin, and prandial doses ≤10 units versus above 10 units?</summary>
 
-<strong>Morning basal (90–150 mg/dL)</strong>, premixed to 70% TDD; stop prandial ≤10 U (noninsulin; metformin if eGFR ≥45), halve/taper &gt;10 U, avoid bedtime, preventing hypoglycemia. (<a href="?chapter=99#p1581">p. 1581</a>)
+Long-acting analogs can provide once-daily basal insulin [<a href="?chapter=99#p1581">p. 1581</a>]. <strong>ADA Figure 13.3</strong> guides simplification in older adults. Move basal insulin to the morning, aiming for fasting glucose of 90–150 mg/dL as appropriate. Use 70% of the total premixed dose as morning basal insulin. Stop prandial doses of 10 units or less and halve higher doses. Taper prandial insulin as noninsulin therapy increases. Consider metformin if eGFR is at least 45 mL/min/1.73 m². Avoid rapid- or short-acting insulin at bedtime.
 
 </details>
 

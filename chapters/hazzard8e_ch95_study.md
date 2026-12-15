@@ -395,7 +395,7 @@ Serum immunofixation (SIFE) confirms protein clonality and immunoglobulin class.
 
 ```flow
 Monoclonal protein found (SPEP, immunofixation, 24-h urine, or serum free light chains): evaluate for attributable CRAB end-organ damage and bone marrow plasma cells (pp. 1501, 1503)
-Attributable CRAB damage OR ≥60% clonal marrow plasma cells present (p. 1503)?
+(≥10% clonal marrow plasma cells or a biopsy-proven plasmacytoma) PLUS (attributable CRAB damage or any SLiM biomarker listed above)?
 yes: Active multiple myeloma requiring systemic therapy, bone protection, and infection prophylaxis (p. 1504)
 no: If serum M-protein <30 g/L and marrow <10% classify as MGUS (monitor every 6–12 mo), if ≥30 g/L, urine ≥500 mg/24 h, or marrow 10%–<60% classify as smoldering myeloma (monitor every 3–6 mo) (p. 1503)
 ```
@@ -439,7 +439,7 @@ Use mass spectrometry to type the amyloid deposit and distinguish light-chain di
 
 <div hidden data-study-aid="Myeloma therapy and amyloidosis" data-reader-metadata="study-aid"></div>
 
-<p class="section-sources">Sources: <a href="?chapter=95#p1501">Hazzard p. 1501–1506</a>; Harrison 22e pp. 883, 888–893, 895–898 (amyloid typing), 3285; denosumab (Xgeva) US label and EMA SmPC; EHA-EMN multiple myeloma guidelines, 2025; EMA Darzalex SmPC, p. 34</p>
+<p class="section-sources">Sources: <a href="?chapter=95#p1501">Hazzard p. 1501–1506</a>; <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC5505575/">Revised IMWG criteria, Table 1</a>; Harrison 22e pp. 883, 888–893, 895–898 (amyloid typing), 3285; denosumab (Xgeva) US label and EMA SmPC; EHA-EMN multiple myeloma guidelines, 2025; EMA Darzalex SmPC, p. 34</p>
 
 ## Book quirks
 
