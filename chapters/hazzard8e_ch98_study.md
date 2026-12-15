@@ -308,7 +308,7 @@ yes: Obtain radionuclide scan; hot nodules rarely harbor cancer and skip FNA (p.
 no: Perform ultrasound-guided FNA if nodule meets size and risk criteria -> if FNA is benign or nodule is below threshold, repeat ultrasound at 12–18 mo then every 2–5 yr, stopping repeat FNA after two benign aspirates without compressive mass effect (pp. 1555–1556)
 ```
 
-<p class="section-sources">Sources: <a href="?chapter=98#p1554">Hazzard p. 1554–1556</a>, <a href="?chapter=98#book-table-98-8">Table 98-8</a>, <a href="?chapter=98#book-figure-98-5">Figure 98-5</a>; ETA thyroid nodule guideline (Durante et al., <em>Eur Thyroid J</em> 2023;12:e230067); ATA 2015 (high suspicion &lt;12 mo, low-intermediate 12–24 mo, very low ≥24 mo); NICE guideline NG230 (2022, recs 1.3.1, 1.3.4, 1.4.1–1.4.5); ATA 2025 (≤2 cm lobectomy)</p>
+<p class="section-sources">Sources: <a href="?chapter=98#p1554">Hazzard p. 1554–1556</a>, <a href="?chapter=98#book-table-98-8">Table 98-8</a>, <a href="?chapter=98#book-figure-98-5">Figure 98-5</a>; ETA thyroid nodule guideline (Durante et al., <em>Eur Thyroid J</em> 2023;12:e230067); ATA 2015 (high suspicion &lt;12 mo, low-intermediate 12–24 mo, very low ≥24 mo); NICE guideline NG230 (2022, recs 1.3.1, 1.3.4, 1.4.1–1.4.5); ATA 2025 (<2 cm lobectomy)</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-6593d3a8fd894eded1a95488,mcq-453eb1451ecfa285a10933de">Asked 2x · 2025, 2021</a></p>
 
 ## Book quirks

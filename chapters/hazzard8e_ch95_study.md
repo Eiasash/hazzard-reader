@@ -95,7 +95,7 @@ Supportive care uses red-cell transfusions, platelet transfusions, and prompt an
 
 **Azacitidine** is the hypomethylating agent with proven survival benefit. Compared with placebo or supportive care, it improves overall survival, quality of life, and time to AML progression. Decitabine reduces transfusions and symptoms without definitive randomized survival benefit. Allogeneic transplantation remains limited by high morbidity and mortality.
 
-> Current practice (not the book): Luspatercept is first-line in erythropoiesis-stimulating agent–naive transfusion-dependent lower-risk MDS (60% vs 35% transfusion independence vs epoetin alfa) — Della Porta et al., Lancet Haematol; EMA Reblozyl SmPC. Oral decitabine–cedazuridine and ivosidenib (*IDH1*-mutated) are US FDA-approved for MDS, whereas EMA approves them only for AML (Inaqovi; Tibsovo SmPCs).
+> Current practice (not the book): Luspatercept is first-line in erythropoiesis-stimulating agent–naive transfusion-dependent lower-risk MDS (59% vs 31% transfusion independence vs epoetin alfa). Oral decitabine–cedazuridine and ivosidenib (*IDH1*-mutated) are also used.
 
 <div hidden data-study-aid="MDS scoring and therapy" data-reader-metadata="study-aid"></div>
 
@@ -109,7 +109,7 @@ Table 95-4 (p. 1486): treatment options in myelodysplastic syndromes by risk gro
 
 ![Table 95-4: Treatment options for older adults with MDS based on disease and patient characteristics (p. 1486)](hazzard8e_ch95_table-95-4_p1486.webp)
 
-<p class="section-sources">Sources: <a href="?chapter=95#p1483">Hazzard p. 1483–1486</a>; Greenberg et al. Blood 2012; Bernard et al. NEJM Evidence 2022; Della Porta et al., <em>Lancet Haematol</em> 2024; EMA Reblozyl, Inaqovi, and Tibsovo SmPCs; Harrison 22e pp. 816–818</p>
+<p class="section-sources">Sources: <a href="?chapter=95#p1483">Hazzard p. 1483–1486</a>; Greenberg et al. Blood 2012; Bernard et al. NEJM Evidence 2022; Harrison 22e pp. 816–817</p>
 
 ## Acute myeloid leukemia and acute promyelocytic leukemia
 
@@ -145,7 +145,7 @@ Pretreatment geriatric assessment predicts outcomes across treatment intensities
 
 A Modified Mini-Mental State Examination (3MS) score below 77 independently predicted worse overall survival. A Short Physical Performance Battery (SPPB) score below 9 also predicted worse overall survival. In less intensive therapy, ADL dependence and comorbidity burden predict survival.
 
-> Current practice (not the book): Targeted oral therapies expand mutated AML options, including *FLT3*, *IDH1*, *IDH2*, and menin inhibitors. Examples include EMA-approved gilteritinib, quizartinib, and ivosidenib (with azacitidine for unfit *IDH1*-mutated AML), plus FDA-approved olutasidenib, enasidenib, and revumenib — ELN AML recommendations; EMA SmPCs.
+> Current practice (not the book): Targeted oral therapies expand mutated AML options, including *FLT3*, *IDH1*, *IDH2*, and menin inhibitors. Examples include gilteritinib, quizartinib, ivosidenib, olutasidenib, enasidenib, and revumenib; *IDH1/2* inhibitors suit unfit older adults.
 
 ### Acute promyelocytic leukemia (APL) emergency
 
@@ -166,7 +166,7 @@ no: Induce and consolidate with non-chemotherapy ATRA plus arsenic trioxide (ATO
 
 <div hidden data-study-aid="AML and APL management" data-reader-metadata="study-aid"></div>
 
-<p class="section-sources">Sources: <a href="?chapter=95#p1486">Hazzard p. 1486–1489</a>; Harrison 22e pp. 833–834 (APL differentiation syndrome, AML targeted therapy); DiNardo et al. NEJM 2020; Klepin et al. Blood 2013; ELN AML recommendations (Döhner et al., <em>Blood</em> 2022); EMA SmPCs (Xospata, Vanflyta, Tibsovo); FDA labels (olutasidenib, enasidenib, revumenib)</p>
+<p class="section-sources">Sources: <a href="?chapter=95#p1486">Hazzard p. 1486–1489</a>; Harrison 22e p. 834 (APL differentiation syndrome); DiNardo et al. NEJM 2020; Klepin et al. Blood 2013</p>
 
 ## Chronic myelogenous leukemia
 
@@ -242,7 +242,7 @@ Autoimmune hemolytic anemia (**AIHA**) is the most common autoimmune cytopenia i
 
 **Recurrent infections are the leading cause of death in CLL.** Give pneumococcal, influenza, COVID-19, recombinant zoster, and respiratory syncytial virus (RSV) vaccines early while immunity remains intact. Always avoid live vaccines in patients with CLL. IVIG may benefit patients with recurrent bacterial infections and hypogammaglobulinemia.
 
-> Current practice (not the book): Both acalabrutinib and zanubrutinib cause less atrial fibrillation than ibrutinib, while lower hypertension and bruising rates were shown for acalabrutinib and zanubrutinib had similar rates of other adverse events [p. 855]. Noncovalent pirtobrutinib is EMA-approved as monotherapy for adult CLL (including post-covalent BTK inhibitor without requiring prior venetoclax) — EMA Jaypirca SmPC.
+> Current practice (not the book): Both acalabrutinib and zanubrutinib cause less atrial fibrillation than ibrutinib, while lower hypertension and bruising rates were shown for acalabrutinib and zanubrutinib had similar rates of other adverse events [p. 855]. Noncovalent pirtobrutinib follows covalent inhibitors and venetoclax.
 
 <div hidden data-study-aid="CLL staging and therapy" data-reader-metadata="study-aid"></div>
 
@@ -256,7 +256,7 @@ Table 95-6 (p. 1491): surface markers that separate chronic lymphocytic leukemia
 - Mantle cell lymphoma is also CD5 and CD43 positive but CD23 negative; confirm with cyclin D1 or t(11;14).
 - Hairy-cell leukemia: strongly CD103 positive, CD5 and CD23 negative. CD10 is negative in all five.
 
-<p class="section-sources">Sources: <a href="?chapter=95#p1490">Hazzard p. 1490–1492, 1497</a>; Harrison 22e pp. 853–856; ibrutinib (Imbruvica) US label; ESMO CLL interim update (<em>Ann Oncol</em> 2024); EMA SmPCs (Calquence, Brukinsa, Jaypirca)</p>
+<p class="section-sources">Sources: <a href="?chapter=95#p1490">Hazzard p. 1490–1492, 1497</a>; Harrison 22e pp. 853–856; ibrutinib (Imbruvica) US label</p>
 
 ## Non-Hodgkin and Hodgkin lymphomas
 
@@ -335,7 +335,7 @@ Histologic transformation to DLBCL occurs in up to 50% overall (~3% per year), r
 
 **Hodgkin lymphoma** shows a bimodal age distribution (20s–30s and 60s–70s; median 39 years) with CD15+, CD30+ Reed-Sternberg cells. Outcomes are poorer at age 60 years or older. Drop bleomycin after 2 cycles of ABVD (doxorubicin, bleomycin, vinblastine, dacarbazine) in older adults with stage I–IIA disease. This prevents pulmonary toxicity, while advanced-stage (III/IV) disease uses ABVD or brentuximab vedotin plus AVD.
 
-> Current practice (not the book): Polatuzumab frontline therapy, second-line CAR-T, and bispecific antibodies expand diffuse large B-cell lymphoma options. Idelalisib remains EMA-authorized in Europe for follicular lymphoma refractory to two prior lines, although this class was withdrawn by the FDA for follicular lymphoma — EMA Zydelig SmPC. Nivolumab–AVD outperforms brentuximab–AVD in advanced Hodgkin lymphoma — Herrera et al., N Engl J Med; EMA Polivy SmPC.
+> Current practice (not the book): Polatuzumab frontline therapy, second-line CAR-T, and bispecific antibodies expand diffuse large B-cell lymphoma options. Phosphoinositide 3-kinase inhibitors are withdrawn in follicular lymphoma. Nivolumab–AVD outperforms brentuximab–AVD in advanced Hodgkin lymphoma.
 
 <div hidden data-study-aid="DLBCL follicular Hodgkin therapy" data-reader-metadata="study-aid"></div>
 
@@ -355,7 +355,7 @@ Table 95-11 (p. 1496): six lymphoma risk scores side by side, with the survival 
 
 *[sic — hemoglobin <12 g/dL (FLIPI) and <10.5 g/dL (IPS); IPI extranodal sites >1; IPS white cells ≥15,000/µL]*
 
-<p class="section-sources">Sources: <a href="?chapter=95#p1492">Hazzard p. 1492–1501</a>; Harrison 22e pp. 864–865 (transformation rate, US PI3K withdrawal), 893 (WM *MYD88* L265P); ESMO 2025 Lymphomas CPG; SWOG S1826 (Herrera et al., <em>N Engl J Med</em> 2024); EMA SmPCs (Polivy, Zydelig, Zynlonta)</p>
+<p class="section-sources">Sources: <a href="?chapter=95#p1492">Hazzard p. 1492–1501</a>; Harrison 22e pp. 865 (transformation rate), 893 (WM *MYD88* L265P)</p>
 
 ## Plasma cell disorders
 
@@ -425,7 +425,7 @@ The R-ISS incorporates serum albumin, β2-microglobulin, LDH, and high-risk cyto
 
 Administer conjugate pneumococcal, annual influenza, and COVID-19 vaccines to all patients with multiple myeloma. Give **acyclovir or valacyclovir** prophylaxis with bortezomib or anti-CD38 antibodies to prevent herpes zoster.
 
-> Current practice (not the book): Creatinine clearance below 30 mL/min or dialysis increases severe denosumab-induced hypocalcemia risk. Correct hypocalcemia beforehand, supplement calcium and vitamin D, and monitor calcium early — EMA Xgeva (denosumab) SmPC.
+> Current practice (not the book): Creatinine clearance below 30 mL/min or dialysis increases severe denosumab-induced hypocalcemia risk. Correct hypocalcemia beforehand, supplement calcium and vitamin D, and monitor calcium early.
 
 ### Solitary plasmacytoma and primary (AL) amyloidosis
 
@@ -435,11 +435,11 @@ Primary amyloid light-chain (**AL**) amyloidosis coexists with multiple myeloma 
 
 Always type the amyloid deposit so transthyretin (ATTR) amyloidosis is not missed. Stage AL amyloidosis using N-terminal pro–B-type natriuretic peptide (NT-proBNP), troponin-T, and FLCs. Median survival spans from under 6 months in severe cardiac disease to ~8 years without high-risk markers.
 
-> Current practice (not the book): Four-drug anti-CD38 induction, B-cell maturation antigen CAR-T, and bispecific antibodies expand myeloma therapy. Mass spectrometry types amyloid, and daratumumab plus cyclophosphamide–bortezomib–dexamethasone is frontline for AL amyloidosis — EHA-EMN myeloma guideline; EHA-ISA AL amyloidosis guideline; EMA Darzalex SmPC.
+> Current practice (not the book): Four-drug anti-CD38 induction, B-cell maturation antigen CAR-T, and bispecific antibodies expand myeloma therapy. Mass spectrometry types amyloid, and daratumumab plus cyclophosphamide–bortezomib–dexamethasone is frontline for AL amyloidosis.
 
 <div hidden data-study-aid="Myeloma therapy and amyloidosis" data-reader-metadata="study-aid"></div>
 
-<p class="section-sources">Sources: <a href="?chapter=95#p1501">Hazzard p. 1501–1506</a>; Harrison 22e pp. 883, 888–893, 3285; denosumab (Xgeva) US label and EMA SmPC; EHA-EMN multiple myeloma guidelines, 2025; EHA-ISA AL amyloidosis guidelines, 2022; EMA Darzalex SmPC</p>
+<p class="section-sources">Sources: <a href="?chapter=95#p1501">Hazzard p. 1501–1506</a>; Harrison 22e pp. 883, 888–893, 3285; denosumab (Xgeva) US label</p>
 
 ## Book quirks
 

@@ -214,7 +214,7 @@ Apply the **CONSIDER** checklist before initiating biologic therapy. It structur
 
 **Cardiovascular disease** is the leading cause of death in autoimmune disorders. Myocardial infarction prognosis in RA resembles diabetes. Prevent osteoporosis with calcium, vitamin D, and antiresorptives. Smoking cessation is associated with lower RA activity and may delay seropositive RA.
 
-> Current practice (not the book): Routinely assess fracture risk in adults aged ≥50 years or younger adults with increased fracture risk starting oral glucocorticoids for ≥3 months — European Calcified Tissue Society (ECTS) glucocorticoid-induced osteoporosis guideline.
+> Current practice (not the book): Assess fracture risk in anyone taking glucocorticoids **≥2.5 mg/day for more than 3 months** — American College of Rheumatology glucocorticoid-induced osteoporosis guideline, 2022.
 
 ### Glucocorticoids and immunizations
 
@@ -240,7 +240,7 @@ Vaccinate ideally before DMARDs or biologics, especially rituximab. Active RA, b
 
 > Current practice (not the book): Israel's Ministry of Health offers the two-dose recombinant zoster vaccine from age 18 to immunosuppressed adults; the label spaces the doses 2 to 6 months apart — Ministry of Health shingles vaccine page; Shingrix FDA label, 2026.
 
-<p class="section-sources">Sources: <a href="?chapter=101#p1613">Hazzard pp. 1613–1619</a>; <a href="?chapter=101#book-table-101-4">Table 101-4</a>; <a href="?chapter=101#book-table-101-5">Table 101-5</a>; <a href="?chapter=101#book-table-101-6">Table 101-6</a>; George et al. Ann Intern Med 2020; tocilizumab bowel perforation: <a href="https://www.ema.europa.eu/en/medicines/human/EPAR/roactemra">RoActemra product information</a>; methotrexate kidney limit: <a href="https://www.ema.europa.eu/en/medicines/human/EPAR/nordimet">Nordimet product information, European Medicines Agency</a>; European Calcified Tissue Society (ECTS) glucocorticoid-induced osteoporosis guideline (Paccou et al., <em>Eur J Endocrinol</em> 2024); EULAR RA recommendations, 2025 update; Ministry of Health pneumococcal guide 2025 and shingles vaccine page; <a href="https://www.ema.europa.eu/en/medicines/human/EPAR/xeljanz">Xeljanz product information, European Medicines Agency</a>; <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC4081542/">American College of Rheumatology recommendations (Singh et al.)</a>.</p>
+<p class="section-sources">Sources: <a href="?chapter=101#p1613">Hazzard pp. 1613–1619</a>; <a href="?chapter=101#book-table-101-4">Table 101-4</a>; <a href="?chapter=101#book-table-101-5">Table 101-5</a>; <a href="?chapter=101#book-table-101-6">Table 101-6</a>; George et al. Ann Intern Med 2020; tocilizumab bowel perforation: <a href="https://www.ema.europa.eu/en/medicines/human/EPAR/roactemra">RoActemra product information</a>; methotrexate kidney limit: <a href="https://www.ema.europa.eu/en/medicines/human/EPAR/nordimet">Nordimet product information, European Medicines Agency</a>; ACR glucocorticoid-induced osteoporosis guideline 2022; EULAR RA recommendations, 2025 update; Ministry of Health pneumococcal guide 2025 and shingles vaccine page; <a href="https://www.ema.europa.eu/en/medicines/human/EPAR/xeljanz">Xeljanz product information, European Medicines Agency</a>; <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC4081542/">American College of Rheumatology recommendations (Singh et al.)</a>.</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-089f5e7bee6ff0439beb7058,mcq-1e0a386f06ead1859e01f5c4">Asked 2x · 2024</a></p>
 
 ## Systemic lupus erythematosus and late-onset lupus
@@ -294,7 +294,7 @@ Overall cancer risk may be lower in LOL, except for non-Hodgkin lymphoma (NHL). 
 - **Voclosporin:** oral calcineurin inhibitor for lupus nephritis.
 - **Anifrolumab:** anti-type I interferon receptor therapy for extrarenal SLE.
 
-> Current practice (not the book): Give hydroxychloroquine 5 mg/kg actual body weight daily to all patients with lupus and keep maintenance glucocorticoids ≤5 mg/day or off. For active lupus nephritis, anchor on glucocorticoids with mycophenolate or low-dose intravenous cyclophosphamide, and consider early combination with belimumab, obinutuzumab, or a calcineurin inhibitor — EULAR lupus nephritis recommendations (Fanouriakis et al.).
+> Current practice (not the book): Give hydroxychloroquine 5 mg/kg actual body weight daily to all patients with lupus and keep maintenance glucocorticoids ≤5 mg/day or off. For active lupus nephritis, anchor on glucocorticoids with mycophenolate or low-dose intravenous cyclophosphamide, and consider adding belimumab or a calcineurin inhibitor — EULAR SLE recommendations (Fanouriakis et al.), 2024.
 
 Table 101-7 (p. 1620): the items of the 2019 lupus classification criteria, starting with the antinuclear antibody (ANA) titer needed for entry.
 
@@ -318,7 +318,7 @@ _ANA, antinuclear antibody; dsDNA, double-stranded deoxyribonucleic acid; Sm, Sm
 
 > Current practice (not the book): classification needs ANA ≥1:80 plus ≥10 weighted points with ≥1 clinical criterion; neuropsychiatric includes delirium; serositis does not include peritonitis — Aringer et al., 2019.
 
-<p class="section-sources">Sources: <a href="?chapter=101#p1619">Hazzard pp. 1619–1622</a>; <a href="?chapter=101#book-table-101-7">Table 101-7</a>; <a href="?chapter=101#book-table-101-8">Table 101-8</a>; <a href="?chapter=101#book-figure-101-4">Figure 101-4</a>; EULAR/ACR SLE criteria 2019; EULAR SLE recommendations 2024; EULAR lupus nephritis update (Fanouriakis et al., <em>Ann Rheum Dis</em> 2026)</p>
+<p class="section-sources">Sources: <a href="?chapter=101#p1619">Hazzard pp. 1619–1622</a>; <a href="?chapter=101#book-table-101-7">Table 101-7</a>; <a href="?chapter=101#book-table-101-8">Table 101-8</a>; <a href="?chapter=101#book-figure-101-4">Figure 101-4</a>; EULAR/ACR SLE criteria 2019; EULAR SLE recommendations 2024</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;q=mcq-5bd556826b1d81bb1416aceb">Asked 1x · 2023</a></p>
 
 ## Sjögren syndrome

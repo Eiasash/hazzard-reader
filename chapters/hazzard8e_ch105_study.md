@@ -95,7 +95,7 @@ Hazzard defines **hospital-acquired pneumonia (HAP)** by timing relative to admi
 
 ![Table 105-1: Specific risk factors for hospital-acquired pneumonia (p. 1681)](hazzard8e_ch105_table105-1_p1681.webp)
 
-> Current practice (not the book): Hospital-acquired pneumonia requires onset 48 hours or more after admission without prior incubation. Recent hospital discharge alone does not qualify — ERS/ESICM/ESCMID/ALAT HAP/VAP guideline; IDSA/ATS HAP/VAP guideline.
+> Current practice (not the book): Hospital-acquired pneumonia requires onset 48 hours or more after admission without prior incubation. Recent hospital discharge alone does not qualify.
 
 Hazzard defines health care–associated pneumonia (HCAP) by meeting at least one of six criteria. Up to 50% of emergency pneumonia patients meet HCAP criteria, yet only 10% to 30% carry resistant organisms. The six criteria are:
 
@@ -106,7 +106,7 @@ Hazzard defines health care–associated pneumonia (HCAP) by meeting at least on
 - Home wound care
 - Family member carrying a multidrug-resistant (MDR) pathogen
 
-> Current practice (not the book): The health care–associated pneumonia category is retired — ATS/IDSA CAP guideline; ERS/ESICM/ESCMID/ALAT sCAP guideline. Cover MRSA or Pseudomonas empirically only with locally validated risks: prior respiratory isolation of that organism, or, in severe illness, hospitalization with parenteral antibiotics within 90 days.
+> Current practice (not the book): The health care–associated pneumonia category is retired. Cover MRSA or Pseudomonas empirically only with locally validated risks: prior respiratory isolation of that organism, or, in severe illness, hospitalization with parenteral antibiotics within 90 days.
 
 ### Individual multidrug-resistance and pathogen-specific risks
 
@@ -138,7 +138,7 @@ Six clinical and baseline risk factors define the Ewig and Brito–Niederman cri
 
 Two exam traps appear often in resistant-pathogen questions. First, chronic hemodialysis within 30 days qualifies for Hazzard’s HCAP criteria without recent hospitalization. Second, severe COPD with **FEV₁ below 35%** predicted signals *Pseudomonas aeruginosa* risk, not mild COPD alone.
 
-<p class="section-sources">Sources: <a href="?chapter=105#p1681">Hazzard pp. 1681–1684</a> · <a href="?chapter=105#book-table-105-1">Table 105-1</a> · <a href="?chapter=105#book-table-105-2">Table 105-2</a> · <a href="?chapter=105#book-table-105-3">Table 105-3</a> · <a href="?chapter=105#book-figure-105-1">Figure 105-1</a> · <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC6812437/">ATS/IDSA CAP 2019</a> · IDSA/ATS HAP/VAP guideline, 2016 · ERS/ESICM/ESCMID/ALAT HAP/VAP 2017 (PMC12489817) · ERS/ESICM/ESCMID/ALAT sCAP 2023 (PMC10069946)</p>
+<p class="section-sources">Sources: <a href="?chapter=105#p1681">Hazzard pp. 1681–1684</a> · <a href="?chapter=105#book-table-105-1">Table 105-1</a> · <a href="?chapter=105#book-table-105-2">Table 105-2</a> · <a href="?chapter=105#book-table-105-3">Table 105-3</a> · <a href="?chapter=105#book-figure-105-1">Figure 105-1</a> · <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC6812437/">ATS/IDSA CAP 2019</a> · IDSA/ATS HAP/VAP guideline, 2016</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-58ac2b29058e672521531e55,mcq-3877d8bf6c827ba155cc74d5,mcq-5d2910508d3a03b9779ece99">Asked 3x · 2024, 2021</a></p>
 
 ## Clinical presentation, microbiologic diagnosis, and severity stratification
@@ -156,7 +156,7 @@ Physical examination alone is insensitive. Obtain chest radiography in every sus
 
 Reserve computed tomography (CT) for unclear radiographs or nonresponse. Use bedside ultrasound to evaluate effusions and guide thoracentesis.
 
-> Current practice (not the book): Lung ultrasound is conditionally suggested as an acceptable alternative to chest radiography where clinician expertise exists — ATS CAP guideline update.
+> Current practice (not the book): Lung ultrasound is conditionally suggested as an acceptable alternative to chest radiography where clinician expertise exists.
 
 ### Biomarkers and microbiologic workup
 
@@ -166,14 +166,14 @@ A **serum lactate of 2 mmol/L or higher** predicts 30-day mortality. Mid-regiona
 
 Hazzard favors blood cultures for all older pneumonia patients because atypical presentations are common. Adequate sputum is obtained in about one-third of patients. A clean, high-quality Gram stain helps exclude *Staphylococcus aureus*, *Klebsiella pneumoniae*, and *Pseudomonas aeruginosa*.
 
-> Current practice (not the book): Guidelines reserve routine blood cultures in pneumonia for severe illness or resistant pathogens — ATS/IDSA CAP guideline; ERS/ESICM/ESCMID/ALAT sCAP guideline.
+> Current practice (not the book): Guidelines reserve routine blood cultures in pneumonia for severe illness or resistant pathogens.
 
 Urinary antigens and viral panels complement cultures. Pneumococcal urinary antigen resists prior antibiotics or vaccination, with >60% sensitivity and >90% specificity. However, it remains positive for up to 3 months. Additional rapid diagnostic pearls include:
 
 - *Legionella* urinary antigen detects only *Legionella pneumophila* serogroup I (>90% sensitivity)
 - Viral panels guide epidemiology and antivirals, though limited breadth reduces sensitivity
 
-> Current practice (not the book): With a positive virus test, guidelines conditionally suggest withholding antibacterials in healthy immunocompetent outpatients — ATS CAP guideline update. Prescribe them for inpatients or comorbid outpatients with community-acquired pneumonia.
+> Current practice (not the book): With a positive virus test, guidelines advise withholding antibacterials in healthy immunocompetent outpatients. Prescribe them for inpatients or comorbid outpatients with community-acquired pneumonia.
 
 ### Severity stratification and site of care
 
@@ -215,7 +215,7 @@ Useful frailty screens include Identification of Seniors at Risk (ISAR) and the 
 - Oral intolerance or radiographic complications
 - Worsening baseline illness or isolation needs
 
-> Current practice (not the book): Pair clinical judgment with a validated prediction rule for admission decisions — ATS/IDSA CAP guideline; ERS/ESCMID LRTI guideline. Prefer the Pneumonia Severity Index over CURB-65.
+> Current practice (not the book): Pair clinical judgment with a validated prediction rule for admission decisions. Prefer the Pneumonia Severity Index over CURB-65.
 
 Exam traps cluster around CURB-65 and SCAP scoring. **Diastolic blood pressure 60 mm Hg or lower** scores 1 point even when systolic pressure exceeds 90 mm Hg. Age alone (score 1) does not require admission. In SCAP, arterial pH below 7.30 (13 points) carries the highest single weight.
 
@@ -245,7 +245,7 @@ Table 105-7 (p. 1687): major and minor ATS/IDSA criteria for intensive care admi
 
 ![Table 105-7: Prognostic scales: American Thoracic Society/Infectious Diseases Society of America (ATS/IDSA) criteria (p. 1687)](hazzard8e_ch105_table105-7_p1687.webp)
 
-<p class="section-sources">Sources: <a href="?chapter=105#p1683">Hazzard pp. 1683–1687</a> · <a href="?chapter=105#book-table-105-4">Table 105-4</a> · <a href="?chapter=105#book-table-105-5">Table 105-5</a> · <a href="?chapter=105#book-table-105-6">Table 105-6</a> · <a href="?chapter=105#book-table-105-7">Table 105-7</a> · <a href="?chapter=105#book-figure-105-2">Figure 105-2</a> · <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC6812437/">ATS/IDSA CAP 2019</a> · ATS CAP guideline update (Jones et al., <em>Am J Respir Crit Care Med</em> 2026 [2025 update]) · ERS/ESICM/ESCMID/ALAT sCAP 2023 (PMC10069946) · ERS/ESCMID LRTI 2011 (PMC7128977)</p>
+<p class="section-sources">Sources: <a href="?chapter=105#p1683">Hazzard pp. 1683–1687</a> · <a href="?chapter=105#book-table-105-4">Table 105-4</a> · <a href="?chapter=105#book-table-105-5">Table 105-5</a> · <a href="?chapter=105#book-table-105-6">Table 105-6</a> · <a href="?chapter=105#book-table-105-7">Table 105-7</a> · <a href="?chapter=105#book-figure-105-2">Figure 105-2</a> · <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC6812437/">ATS/IDSA CAP 2019</a></p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-227a6daa38612e9f01223419,mcq-d9bbf859bdecffecf6be2702,mcq-a755639ae8845f1d1ee36a9e,mcq-2248e492e6c2e7ba57331629,mcq-ffcc81375b777601f194e52e,mcq-c982624ebb3a0cc1c5b9af74">Asked 6x · 2026, 2024, 2023, 2022, 2021, 2020</a></p>
 
 ## Antimicrobial management, duration, treatment failure, and discharge readiness
@@ -272,9 +272,9 @@ Non-frail patients without resistance risks receive standard adult regimens. Mil
 | Directed: ESBL *Enterobacteriaceae* | Ertapenem | Suspect after recent hospitalization or prior antibiotics |
 | Directed: MRSA or anaerobes | Linezolid or vancomycin (MRSA), or ertapenem, amoxicillin-clavulanate, or ceftriaxone plus clindamycin | Consider local susceptibility patterns |
 
-> Current practice (not the book): Healthy outpatients receive amoxicillin, doxycycline, or a macrolide where resistance is below 25%. Comorbid outpatients or nonsevere inpatients receive a β-lactam plus macrolide or doxycycline, or a respiratory fluoroquinolone — ATS/IDSA CAP guideline; ERS/ESCMID LRTI guideline.
+> Current practice (not the book): Healthy outpatients receive amoxicillin, doxycycline, or a macrolide where resistance is below 25%. Comorbid outpatients or nonsevere inpatients receive a β-lactam plus macrolide or doxycycline, or a respiratory fluoroquinolone.
 
-> Current practice (not the book): Guidelines suggest corticosteroids in severe non-influenza pneumonia and recommend against them in nonsevere cases — ATS/IDSA CAP guideline; ERS/ESICM/ESCMID/ALAT sCAP guideline. Avoid routine anaerobic coverage for aspiration unless lung abscess or empyema is suspected.
+> Current practice (not the book): Guidelines suggest corticosteroids in severe non-influenza pneumonia and recommend against them in nonsevere cases. Avoid routine anaerobic coverage for aspiration unless lung abscess or empyema is suspected.
 
 ### Timing, renal dosing, and resistant-pathogen updates
 
@@ -286,9 +286,9 @@ Adjust doses for body mass index (BMI), renal function, and drug interactions wi
 
 ![Table 105-11: Dosage of the main antibiotics used in pneumonia (p. 1689)](hazzard8e_ch105_table105-11_p1689.webp)
 
-> Current practice (not the book): For non-urinary ESBL infections, prefer a carbapenem and avoid piperacillin-tazobactam or cefepime. Use meropenem or imipenem if critically ill or hypoalbuminemic (European guidance permits piperacillin-tazobactam, amoxicillin-clavulanate, or a quinolone for low-risk non-severe ESBL infection) — IDSA AMR guidance; ESCMID MDR-GNB guideline. For susceptible Pseudomonas, prefer one non-carbapenem β-lactam.
+> Current practice (not the book): For non-urinary ESBL infections, prefer a carbapenem and avoid piperacillin-tazobactam or cefepime. Use meropenem or imipenem if critically ill. For susceptible Pseudomonas, prefer one non-carbapenem β-lactam.
 
-> Current practice (not the book): Empirically cover Pseudomonas aeruginosa and gram-negative bacilli in every hospital-acquired pneumonia case. Add MRSA coverage only when resistance or mortality risk exists — ERS/ESICM/ESCMID/ALAT HAP/VAP guideline; IDSA/ATS HAP/VAP guideline.
+> Current practice (not the book): Empirically cover Pseudomonas aeruginosa and gram-negative bacilli in every hospital-acquired pneumonia case. Add MRSA coverage only when resistance or mortality risk exists.
 
 ### Oral switch, duration, and treatment failure
 
@@ -298,7 +298,7 @@ Switch to oral therapy once stable to shorten hospitalization without worse outc
 - Fever past 72 hours or more than one instability sign
 - Inadequate initial therapy or complications
 
-> Current practice (not the book): Once stable, treat immunocompetent adults with CAP for under 5 days (minimum 3 days) in nonsevere disease — ATS CAP guideline update. Give at least 5 days for severe CAP — ATS CAP guideline update.
+> Current practice (not the book): Once stable, treat immunocompetent adults for under 5 days (minimum 3 days) in nonsevere pneumonia. Give at least 5 days for severe pneumonia.
 
 Most patients stabilize in 3 to 4 days, or up to 7 days if frail. **Treatment failure** carries fivefold higher mortality. It means no stability by 3 to 4 days, or deterioration, respiratory failure, or shock within 72 hours. Re-evaluate failure for:
 
@@ -334,7 +334,7 @@ yes: Switch IV to oral and treat 5-7 days (extend if Legionella, MRSA, resistant
 no: Treatment failure (5× mortality): broaden therapy, re-image, and check comorbidities, pulmonary embolism, or TB (p. 1690)
 ```
 
-<p class="section-sources">Sources: <a href="?chapter=105#p1687">Hazzard pp. 1687–1690</a> · <a href="?chapter=105#book-table-105-8">Table 105-8</a> · <a href="?chapter=105#book-table-105-9">Table 105-9</a> · <a href="?chapter=105#book-table-105-10">Table 105-10</a> · <a href="?chapter=105#book-table-105-11">Table 105-11</a> · <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC6812437/">ATS/IDSA CAP 2019</a> · ATS CAP guideline, 2025 (and 2026 update) · ERS/ESCMID LRTI 2011 (up to 7–8 d, PMC7128977) · IDSA/ATS HAP/VAP 2016 and ERS HAP/VAP 2017 (PMC12489817) · ERS sCAP 2023 (PMC10069946) · IDSA AMR 2026 · ESCMID MDR-GNB 2022 (PMC12295917) · Harrison 22e p. 1309 (Pseudomonas)</p>
+<p class="section-sources">Sources: <a href="?chapter=105#p1687">Hazzard pp. 1687–1690</a> · <a href="?chapter=105#book-table-105-8">Table 105-8</a> · <a href="?chapter=105#book-table-105-9">Table 105-9</a> · <a href="?chapter=105#book-table-105-10">Table 105-10</a> · <a href="?chapter=105#book-table-105-11">Table 105-11</a> · <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC6812437/">ATS/IDSA CAP 2019</a> · ATS CAP guideline, 2025</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-dd3ca4e7f3e974c9a3ac3e3f,mcq-f3014e4124339403b1e47209,mcq-f547478edb34790220a0c2ec">Asked 3x · 2026, 2022</a></p>
 
 ## Prevention of pneumonia and aspiration
@@ -454,7 +454,7 @@ Extend continuation to 7 months (9 months total) if pyrazinamide is omitted. Als
 
 In untreated HIV coinfection, time antiretroviral therapy (ART) by CD4 count and site. Start ART within 2 weeks if CD4 is below 50 cells/µL without central nervous system (CNS) TB. Start at 8 to 12 weeks if CD4 is 50 cells/µL or higher, or if CNS TB exists. Substitute rifabutin for rifampin when using protease inhibitors.
 
-> Current practice (not the book): International guidelines conditionally recommend a 4-month regimen of isoniazid, rifapentine, moxifloxacin, and pyrazinamide — ATS/CDC/ERS/IDSA tuberculosis guideline. It applies to eligible patients aged 12 and older with drug-susceptible pulmonary tuberculosis — ATS/CDC/ERS/IDSA tuberculosis guideline.
+> Current practice (not the book): International guidelines conditionally recommend a 4-month regimen of isoniazid, rifapentine, moxifloxacin, and pyrazinamide. It applies to eligible patients aged 12 and older with drug-susceptible pulmonary tuberculosis.
 
 ![Table 105-12: Treatment of pulmonary tuberculosis (p. 1695)](hazzard8e_ch105_table105-12_p1695.webp)
 
@@ -470,7 +470,7 @@ In untreated HIV coinfection, time antiretroviral therapy (ART) by CD4 count and
 | No hepatotoxic drugs tolerated | Ethambutol, levofloxacin or moxifloxacin, and second-line drugs | At least 18 to 24 months |
 | Multidrug-resistant TB | 4 or 5 active drugs guided by susceptibility testing | 18 to 24 months in Hazzard |
 
-> Current practice (not the book): A 6-month all-oral regimen treats multidrug- or rifampin-resistant pulmonary TB from age 14 — ATS/CDC/ERS/IDSA tuberculosis guideline. Combine all-oral bedaquiline, pretomanid, linezolid, and moxifloxacin — ATS/CDC/ERS/IDSA tuberculosis guideline. Omit moxifloxacin if fluoroquinolone resistance exists; this replaces 18-to-24-month courses.
+> Current practice (not the book): A 6-month all-oral regimen treats multidrug- or rifampin-resistant pulmonary TB from age 14. Combine all-oral bedaquiline, pretomanid, linezolid, and moxifloxacin. Omit moxifloxacin if fluoroquinolone resistance exists; this replaces 18-to-24-month courses.
 
 ### Monitoring hepatotoxicity
 
