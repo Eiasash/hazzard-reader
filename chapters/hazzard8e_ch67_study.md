@@ -419,7 +419,7 @@ Noisy respiratory secretions near death ("death rattle") can distress families b
 
 <details class="study-self-check" data-check-key="67s:recall-13"><summary>By how much do clinicians tend to overestimate survival, and how does time to benefit guide preventive care?</summary>
 
-<strong>By a factor of 3 to 5</strong>; forgo interventions taking years to benefit when life expectancy is shorter, preventing immediate harms without benefit. (<a href="?chapter=67#p1051">p. 1051</a>)
+<strong>By a factor of 3 to 5</strong> [<a href="?chapter=67#p1051">p. 1051</a>]. Forgo preventive interventions taking years to benefit when life expectancy is shorter, preventing immediate harms without benefit [<a href="?chapter=67#p1050">p. 1050</a>].
 
 </details>
 

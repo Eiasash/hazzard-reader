@@ -378,7 +378,7 @@ An arm's-length **hospital triage team**—ideally an intensivist, geriatrician,
 
 <details class="study-self-check" data-check-key="72s:recall-5"><summary>How do secular bioethics and Israeli law compare withholding and withdrawing life-prolonging treatment?</summary>
 
-<strong>Secular bioethics equates both; Israeli section 21 forbids stopping continuous treatment</strong> if fatal, yet allows withholding, not renewing cyclic care, and disabling ICD shocks. (<a href="?chapter=72#p1103">p. 1103</a>)
+<strong>Secular bioethics equates withholding and withdrawing care</strong> [<a href="?chapter=72#p1103">p. 1103</a>]. Israeli Dying Patient Law forbids stopping continuous life-sustaining treatment if fatal, yet allows withholding or not renewing cyclic treatment. Disabling future ICD shocks per patient wishes is permitted as cyclic treatment (Israeli Medical Association [p. 3]).
 
 </details>
 
@@ -394,7 +394,7 @@ In <strong>secular bioethics</strong>, withholding and withdrawing are <strong>e
 
 <details class="study-self-check" data-check-key="72s:recall-7"><summary>Under what four 2014 AAHPM conditions should palliative sedation be used, and on what three axes does it differ from euthanasia?</summary>
 
-<strong>Interdisciplinary evaluation, failed or futile non-sedating therapy, no expected life shortening, and symptom duration only</strong>; differs from euthanasia in intention, monitoring, and methods. (<a href="?chapter=72#p1105">p. 1105</a>)
+<strong>Interdisciplinary evaluation, failed or futile non-sedating therapy, no expected life shortening, and symptom duration only</strong> are the four 2014 AAHPM recommendations [<a href="?chapter=72#p1105">p. 1105</a>]. Palliative sedation differs from euthanasia in intention, monitoring, and methods [<a href="?chapter=72#p1106">p. 1106</a>].
 
 </details>
 
@@ -406,7 +406,7 @@ In <strong>secular bioethics</strong>, withholding and withdrawing are <strong>e
 
 <details class="study-self-check" data-check-key="72s:recall-9"><summary>What are the four elements of decision-specific capacity, and can a single cognitive cutoff score establish incapacity?</summary>
 
-<strong>Understanding, appreciation, reasoning, and expressing a choice</strong>; no single cognitive cutoff score establishes or rules out capacity, which remains decision-specific. (<a href="?chapter=72#p1099">p. 1099</a>)
+<strong>Understanding, appreciation, reasoning, and expressing a choice</strong> are the four elements of decision-specific capacity [<a href="?chapter=10#p151">p. 151</a>]. No single cognitive cutoff score can determine capacity [<a href="?chapter=10#p153">p. 153</a>].
 
 </details>
 
@@ -430,7 +430,7 @@ In <strong>secular bioethics</strong>, withholding and withdrawing are <strong>e
 
 <details class="study-self-check" data-check-key="72s:recall-13"><summary>Can a surrogate or guardian consent to sexual relations on behalf of a nursing-home resident with dementia?</summary>
 
-<strong>No</strong>; sexual consent is partner-, act-, and time-specific, so surrogates cannot consent and assist only with open communication, safety, and privacy. (<a href="?chapter=37#p549">Ch. 37, p. 549</a>)
+<strong>No</strong>—there are no surrogate decision-makers for sexual relations [<a href="?chapter=37#p549">p. 549</a>]. Sexual consent in long-term care requires capacity evaluation, and involving surrogates is recommended for open communication, safety, and privacy [<a href="?chapter=72#p1108">pp. 1108–1109</a>].
 
 </details>
 

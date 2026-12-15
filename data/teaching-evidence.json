@@ -20976,6 +20976,498 @@
       "locator": "p. 311",
       "firstSix": "Patients suspected of having IBS should",
       "sha256": "eae3129cc47598de2bbce011de2eed894f9d17ec1e86ac333a2adceac1381db1"
+    },
+    "flashcard/ch18-study-10@3b1e665351bed2d3c393faf30db90ea22361aae76565deefc8d84aa88fa3950d": {
+      "source": "Hazzard 8e",
+      "locator": "p. 258",
+      "firstSix": "These interventions reduce rehospitalizations by about",
+      "sha256": "780bd7d5606ee0a7d60a1ffbf2608b216cb164e612011e119a4950d0f2e3bf55"
+    },
+    "flashcard/ch18-study-10@78863101945f653ba7e78fcefa9ad78cbad54223282f8010d24ac78f55bda673": {
+      "source": "hams/Hams8e-ch09-Hospital-Care.pdf",
+      "locator": "PDF p. 14",
+      "firstSix": "The designated transition coach who is",
+      "sha256": "359661452cb5cc335095b2fbd4e0840204c62595d1c074cdf49fb0847097c91e"
+    },
+    "flashcard/ch18-study-7@0da4c9c9dd74694d431288fe63c4e4c7d7b737c11c2eabb5e0d095ea7c7f726e": {
+      "source": "Hazzard 8e",
+      "locator": "p. 253",
+      "firstSix": "In addition to poor communication between",
+      "sha256": "c3e2e65b3b02b355910bbd7d1edd303a66a7b06fbfa8fc1e8681878580ef8a5f"
+    },
+    "flashcard/ch42-study-recall-15@600cab493293dbf803281afb401dcbc62d4125b29dab1aec6f8842a6f1d3573a": {
+      "source": "Hazzard 8e",
+      "locator": "p. 627",
+      "firstSix": "Frailty status identifies individuals who are",
+      "sha256": "0a9a430a03b1a1af9207b2698a7e95d958c643d85946f9a2a2efca23117832bb"
+    },
+    "flashcard/ch42-study-recall-15@9878e9a93641dbbe4d4b66603284ffeb51cc3ea8a6dc493e83a5dee0df6c4599": {
+      "source": "Hazzard 8e",
+      "locator": "p. 628",
+      "firstSix": "Frail patients are started on dialysis",
+      "sha256": "be9af66aa838942cb3dff06a4c0866684a193727f1812b55c5b80380d458a0e1"
+    },
+    "flashcard/ch67-study-recall-13@7bac104dab089b848b9692d1499b812bcbc90e3c33d37fdb7635e77e662dd4dd": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1050",
+      "firstSix": "For frail older adults whose life",
+      "sha256": "4806ecc07b3cbfcb1399eb51c645ef16630cfab004a31ac05f5cad1f83dabaee"
+    },
+    "flashcard/ch67-study-recall-13@7e81e6a5d848f4574ee2bf940902b190ec2c72dd844628cdb0fb2d84b4078655": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1051",
+      "firstSix": "While prognostication based on clinician judgment",
+      "sha256": "ea9f48cbbe4e049d97fe8adc4328765b5cc88bb5baab31146e6c3d809497f2e4"
+    },
+    "flashcard/ch72-study-recall-13@1d637ee76f4959111da1ec916d0aa0cf7897bf63b62ce42b3ee8224bf30e9847": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1108",
+      "firstSix": "Involving the residents surrogate decision-makers is",
+      "sha256": "d95628942a0a1be6d6c91ac5a210cd0aaac99fdaea0cd9f5ed832d3bcbb62a2f"
+    },
+    "flashcard/ch72-study-recall-13@fd6bc96478c640708f1efb6c4cba85e3f238ab10cc0e202a07eead8db08a1e0d": {
+      "source": "Hazzard 8e",
+      "locator": "p. 549",
+      "firstSix": "There are no surrogate decision makers",
+      "sha256": "2d2fc5565b69ca710e8536d4fdb7b6fb77a5a424a951002ea2b4bb6f9b5712ff"
+    },
+    "flashcard/ch72-study-recall-5@2ea56eebcb5017215bf51d9f89a97404215dca0d4da3f1572b79b81083bc8f56": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1103",
+      "firstSix": "At the same time it is",
+      "sha256": "b693857535e8072a0703287ca1060fe91ba4fa4595197c6c8dfd5bebc950ec8f"
+    },
+    "flashcard/ch72-study-recall-5@4c2fbd74624c1901fa7333ebb2cdf9940b276bff43feae7828e6bdb3f57a1a8f": {
+      "source": "required-reading/gov-site-items/A_dying-patient-law_nevo-consolidated.htm",
+      "locator": "section: איסור הפסקת טיפול רפואי רציף",
+      "firstSix": "אין בהוראות חוק זה כדי להתיר",
+      "sha256": "56f0e336f3a1371efa28498a38921c6c65d2160e93e0f7273c726f8be91d8875"
+    },
+    "flashcard/ch72-study-recall-5@50cd9dc5557adc69a874f8d27fd4dcf504090defda870feb64d8827364fbcacf": {
+      "source": "guidelines/IMA-2020-position-paper-ICD-deactivation-Ne158_Defibrillator.pdf",
+      "locator": "PDF p. 3",
+      "firstSix": "מחדשICD-ניתן להפעיל את ה שכן פעולת",
+      "sha256": "27ae0c23d40235ac851eaaba0f540f776341be7defd8c9c76e02fef7f7eb1854"
+    },
+    "flashcard/ch72-study-recall-7@32767a3c470fa2936a345aa3843ceaddb967a86cb5cd38777b45345294f7623f": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1105",
+      "firstSix": "The recommendations on palliative sedation from",
+      "sha256": "1ff2b138fd7e2a559e860179e52421e3d861a44b67706af6ce13190a69872555"
+    },
+    "flashcard/ch72-study-recall-7@f9d54bd4b364455a9bd6af1813afb0cb390d81acf4515cbc310ad05806d06c88": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1106",
+      "firstSix": "The ethical distinction between palliative sedation",
+      "sha256": "9099c420b7bf33ddcb6e1f0de8d46d6e7b80aff977df84c7c6adfbb17495ee15"
+    },
+    "flashcard/ch72-study-recall-9@987788a7df91d432b06ad58332c6ecb14e512dc620343b1dacbb84ee8cb8fdf9": {
+      "source": "Hazzard 8e",
+      "locator": "p. 151",
+      "firstSix": "There are four necessary elements to",
+      "sha256": "e3be7e20621a2fac062415508a3c6b9157276da3c49f9974d6e1539fef844382"
+    },
+    "flashcard/ch72-study-recall-9@fe6d8ef067973e40b77805c729d0f760e2bc920296ef345327f4c507fff821a0": {
+      "source": "Hazzard 8e",
+      "locator": "p. 153",
+      "firstSix": "Traditional Mental Status Tools Tools commonly",
+      "sha256": "f3685035eb7b9612266a88f62559eac8721ff60f1f401485f9043f0de6d0bb63"
+    },
+    "flashcard/ch73-study-recall-1@79867253ea1b8c68926e873be9b7a91917d7293a08b5df851266c4388e8f8a51": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1117",
+      "firstSix": "The number of pacemaker cells is",
+      "sha256": "34ac3baca5ed27ebccabec7a7d897fcaf7d2e69771198b813b1d9e38d65942ce"
+    },
+    "flashcard/ch73-study-recall-1@b8907239d42fa8657a270fa4ed4cd2b15b779e5fbad30a2c6e09aa1c1985b322": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1116",
+      "firstSix": "Conduction system fibrosis and loss of",
+      "sha256": "1d21d9a9d23bd68c7001e2a70c12f7a19f3996a3a8d7b9517129b7bba64c978c"
+    },
+    "flashcard/ch73-study-recall-7@2d1a31be3f7f36c1afc2b373c74ab6b7a8c815800bc2a1255649533496e284ab": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1129",
+      "firstSix": "Their results confirmed the findings of",
+      "sha256": "a0fbc8d801a947d501c2320a95a67a78d890c13e95f64facebc7b650beea0968"
+    },
+    "flashcard/ch73-study-recall-7@959f656b9dff39864ee13f524a32477ec4dadb22894442624adc74af56cad07f": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1131",
+      "firstSix": "The net result of these changes",
+      "sha256": "cd4a67920ee21a25d5ed3c0bb7bd3d6de7d49d4ad43b0d24ddda8dd20c4e1949"
+    },
+    "flashcard/ch73-study-recall-7@eeb09e93cb7394d4427c20d96df3a95838045338cbb522ab9ffa49bf081651bb": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1131",
+      "firstSix": "With aging and arterial stiffening PWV",
+      "sha256": "b185f23047ee0e091d187840d648681077ea88e787ab84d08d250dccce799760"
+    },
+    "flashcard/ch74-study-recall-2@9b8bcc7fb1066ba6a2235790d5b7090886c957f854a87d69d476982b85eddb9b": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1138",
+      "firstSix": "Guidelines advise against repeat testing within",
+      "sha256": "4c8a8b97b788e13cba0ae65c0984e181f0adf0797f48a070b563b830d60c7509"
+    },
+    "flashcard/ch74-study-recall-2@bc20dde224caefaac093517a92d7ff7988cfa69853883de9fd4057b4373721fb": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1139",
+      "firstSix": "No Low-to-intermediate likelihood IHD Intermediate-to-high likelihood",
+      "sha256": "e0509ea594310c8bbc27904932a499081ca2d2286e8c78219e91d54914b95496"
+    },
+    "flashcard/ch76-study-recall-5@156dc950170bf09012e78676f387b9dd20ce34ce1137b15f0f64feb405d95a5b": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1188",
+      "firstSix": "Tafamidis has two formulations tafamidis meglumine",
+      "sha256": "408cc36a5e7875677de93fdfe06f315c3761f063d40b8ebf1a25b30ab1e6fc2f"
+    },
+    "flashcard/ch76-study-recall-5@5d0a7e491c7b586d00ffeaab790bac917dc20194347b0981699ec1502e5f1638": {
+      "source": "Harrison 22e",
+      "locator": "p. 2021",
+      "firstSix": "Macroglossia or periorbital bruising if present",
+      "sha256": "0bdd808709693c8c58700bc1172dbfb1dbfa56451d151551bd473c098984a050"
+    },
+    "flashcard/ch76-study-recall-5@8e5f66f5933e092bdafce2978edb22b367cb2c3a9af9963413dda0f320e80784": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1171",
+      "firstSix": "Wild-type transthyretin amyloidosis has been found",
+      "sha256": "03427524cdbe4bb4016f6a8a1bc275bd64dd68d2319425ac119ceb616a435a32"
+    },
+    "flashcard/ch76-study-recall-5@b3626cc54860e6f436b0ecf13ed9321c55b749c61ddd1ebbd280dd48790f7cc8": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1188",
+      "firstSix": "Other agents For patients diagnosed with",
+      "sha256": "d8800895d8a6482c2be061255228479842195ce3b5a4a2ec971706eba095a8ed"
+    },
+    "flashcard/ch84-study-11@feada1a77aa623cd808a515d1d4daadd10d6049005fa050e377fedc6fa348a37": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1310",
+      "firstSix": "The presentation of acute colonic pseudoobstruction",
+      "sha256": "c376fb363e5a1c28f0f39eb5745ac49bfe7bf4b906eedb87bd97057e83559c2c"
+    },
+    "flashcard/ch84-study-13@9d470ef6f4238d9628b2315868b961fc5c60b304de953bdfe2a30ea31c353ceb": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1311",
+      "firstSix": "Management Initial management of acute colonic",
+      "sha256": "1f6138a78e6925fe3eed50e4e1b03b3cd7d8e957c4fa5816eb07d53bda3565f0"
+    },
+    "flashcard/ch84-study-16@3fe1906687fa4c885b615732999b60f35bb7b98450ffe90591f5d724df856689": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1361",
+      "firstSix": "Metabolic Disorders Hypokalemia produces neuronal dysfunction",
+      "sha256": "d50662505cbac08028f2a428fc6eec1dfa730f84d7dfe564606147f946e4c46c"
+    },
+    "flashcard/ch84-study-16@6178d40916b60f8462a5251668c4d945ae0f8fadeaa8d0aa7332621422e52689": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1310",
+      "firstSix": "It is most common in older",
+      "sha256": "a987c122e78388532d797956cf53bf827b1529723276f9649f45d8b5b75291d9"
+    },
+    "study/42s/row/c706b28876be4a3f5760@c706b28876be4a3f5760226094a161e5cb3c9bb91eb79ccb66e1d038bb5f1229": {
+      "source": "Hazzard 8e",
+      "locator": "p. 617",
+      "firstSix": "The published report from the conference",
+      "sha256": "7d78131f6c85cf0c2dfbce4d7c143af898c1765b02fbb193d24345fd74d61894"
+    },
+    "study/73s/row/04620a554fa9b7cb6322@04620a554fa9b7cb6322b3a7c7435797b249b6ca8d44d64cb32c0d30482bab7d": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1124",
+      "firstSix": "In human cohort studies cross-sectional comparison",
+      "sha256": "784c83e57fe435e3b773b65cd1c5d38a6f730f6d6072fd143537207f840d1f73"
+    },
+    "study/74s/row/a3cf3de8f3a9d5351dc6@a3cf3de8f3a9d5351dc60e57e5b79b4f07f741697757edf9325ed530ea7db030": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1139",
+      "firstSix": "No Low-to-intermediate likelihood IHD Intermediate-to-high likelihood",
+      "sha256": "e0509ea594310c8bbc27904932a499081ca2d2286e8c78219e91d54914b95496"
+    },
+    "study/74s/row/d1d973944d6e10b3c664@d1d973944d6e10b3c6649dae9ddfb28cd4e7b2e33840ad68809abf4684307f8f": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1138",
+      "firstSix": "Alternatively for patients who cannot exercise",
+      "sha256": "5664db7d609662db57b08ecd0887b1c0fcc62a8fba6a5a07682edeae40b7e403"
+    },
+    "study/74s/sentence/064cd3d22ed9a1812921@064cd3d22ed9a181292154b429c28a8f5f5b0e9185b8953fff071e960d208ab5": {
+      "source": "guidelines/ESC-ehag100-EurHeartJ.pdf",
+      "locator": "PDF p. 51",
+      "firstSix": "Despite the mortality benefit observed in",
+      "sha256": "0e5abe714b017d64a1e24a9e9bf359d00e6e895e9b3a73867718cf99c3ebe6e0"
+    },
+    "study/76s/sentence/0163799fc36749bb4fb3@0163799fc36749bb4fb3f6203599b734d8f3fe78b1f3c97da2a71676065420b4": {
+      "source": "guidelines/ESC-ehag100-EurHeartJ.pdf",
+      "locator": "PDF p. 37",
+      "firstSix": "Recommendation Table 5 Recommendations for pharmacological",
+      "sha256": "b6421d215a9555ec1f2a9fb5e364a08fa6a3fe5b0fd45eef32edbe9499c98212"
+    },
+    "study/76s/sentence/17c85550a1c394965d27@7fce4990286132baa64edb6758ba1d0fbaa9c73c1e53fa2972c183fb22db29f1": {
+      "source": "guidelines/ESC-ehag100-EurHeartJ.pdf",
+      "locator": "PDF p. 65",
+      "firstSix": "There is no evidence that the",
+      "sha256": "65ce31c150194f760efee220f156f66dfe4623c0f8ebbee9c4e2a0408fc83902"
+    },
+    "study/76s/sentence/2f2d9672f0ae281191b7@2f2d9672f0ae281191b706c230a69b792139a27365cc0085d7e0e0a905577c67": {
+      "source": "guidelines/ESC-ehag100-EurHeartJ.pdf",
+      "locator": "PDF p. 23",
+      "firstSix": "aFull blood count kidney function electrolytes",
+      "sha256": "1196f855d5baa526b184ac7a9d2f324008aea30294fb4eb01d28215e11a361cd"
+    },
+    "study/76s/sentence/68d878287390ab630266@68d878287390ab630266bc8e8168cbc5d176d13bf8342c49eb9a044d77198ed6": {
+      "source": "guidelines/AHA-ACC-HFSA-2022-heart-failure-guideline-Heidenreich-fulltext.pdf",
+      "locator": "PDF p. 31",
+      "firstSix": "For patients with stage C HF",
+      "sha256": "09fb6d86032159f07b37ede66a3bbbbabceb4919bbe10bf640a0a1db434b12bd"
+    },
+    "study/76s/sentence/73756e989b87dcc2f7c5@73756e989b87dcc2f7c5bb7f3215b5ac7bfc2517b8455d9aa917f032ffbcf984": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1171",
+      "firstSix": "TABLE 76-3 COMMON ETIOLOGIES OF HEART",
+      "sha256": "d367c2445eebd4975fbfba3bda1b37b829e5b027ca7dcc126dec275b9aabd1f3"
+    },
+    "study/76s/sentence/9376e2ed9faed07e8a3c@9376e2ed9faed07e8a3ca1b672b2896823e8bc50ea4eb0b8dd08d5964fbd816b": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1184",
+      "firstSix": "As noted previously additional study is",
+      "sha256": "6709d6df55e5737aa6d3c71f07943867ee5d9557906a1e7d1439ff9c1b49ff07"
+    },
+    "study/76s/sentence/a8b859b838c02b5ac00e@a8b859b838c02b5ac00e1695e8386207957b6156cd9785d3e797bd414daa80ce": {
+      "source": "guidelines/ESC-ehag100-EurHeartJ.pdf",
+      "locator": "PDF p. 37",
+      "firstSix": "Recommendation Table 5 Recommendations for pharmacological",
+      "sha256": "b6421d215a9555ec1f2a9fb5e364a08fa6a3fe5b0fd45eef32edbe9499c98212"
+    },
+    "study/76s/sentence/e45642a9dec80a1dfc31@e45642a9dec80a1dfc317e7ad4b4a3fd9b654a44471092bfb1956aae340cf02d": {
+      "source": "guidelines/PubMed-36400089-Loeb-2022-IVVE-influenza-vaccine-HF-abstract.txt",
+      "locator": "section: FINDINGS",
+      "firstSix": "In a prespecified analysis in which",
+      "sha256": "0de876e52305ab2680fe3f053ee84208eddf569d8564d5fba494bbd419cfb505"
+    },
+    "study/76s/sentence/ec0c2f98f93962d16e49@ec0c2f98f93962d16e4958708c247211804b42b72e67a4bff1d2f3b780fa0286": {
+      "source": "guidelines/ESC-ehag100-EurHeartJ.pdf",
+      "locator": "PDF p. 77",
+      "firstSix": "In patients with CA and AF",
+      "sha256": "a07969e1c189a283a8f9eb4f7a2e52965504331e906144729bdaabaac6616878"
+    },
+    "study/76s/sentence/f109c90d923e3f5ae32b@f109c90d923e3f5ae32b5ba2853870e538b2a867f97e45877e3e2af536fad09f": {
+      "source": "guidelines/PubMed-39819096-SPRINT-MIND-2025-Neurology-extended-followup-and-36223105-Jaeger-2022-JAMACardiol-SPRINT-longer-term-mortality-abstracts.txt",
+      "locator": "section: CONCLUSIONS AND RELEVANCE",
+      "firstSix": "The beneficial effect of intensive treatment",
+      "sha256": "c25dc2176a98b2a2afbb457f1cece2703e64a4f7169dfb43d4165e58a93d146a"
+    },
+    "study/84s/sentence/01c2a9d2f6a21aac8f82@01c2a9d2f6a21aac8f82fa3b9f7e6465a694077e6b64ad1505973cce3a1bbbbd": {
+      "source": "guidelines/ASGE-2020-ACPO-volvulus-guideline-Naveed-GIE-fulltext.pdf",
+      "locator": "PDF p. 6",
+      "firstSix": "For patients with ACPO who are",
+      "sha256": "cd909af369523602dbe05866590df0c413e372bc01d1a95dcd9f4c0f91d50b58"
+    },
+    "study/84s/sentence/12b7291d7d19a6571514@ecf91eddc43f0a6a0d224b6db4173e76687082b894033b26776b0f2936c3789f": {
+      "source": "guidelines/PMC7878331-Peery-2021-AGA-CPU-diverticulitis-fulltext.json",
+      "locator": "section: BEST PRACTICE ADVICE 7:",
+      "firstSix": "Antibiotic treatment is advised in patients",
+      "sha256": "062a1f917bf3f29e6530a8e95eab5da6bd159155403b9680b1a21d3aa0a256f0"
+    },
+    "study/84s/sentence/1781e91a1d0e230b8450@1781e91a1d0e230b845038afe7f8c6c77e17f742714de92e6e87c5ec20695a4e": {
+      "source": "Harrison 22e",
+      "locator": "p. 318",
+      "firstSix": "Patients with Heydes syndrome bleeding vascular",
+      "sha256": "516075c9f7a055d1f26df89d61efdff58f1e0edffb9661636c454190fd5c59ea"
+    },
+    "study/84s/sentence/17a97c562c4bfa8f1365@17a97c562c4bfa8f1365c5918cb8bde82388bdcc4999a47587f126be23be5508": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1304",
+      "firstSix": "While there is no evidence that",
+      "sha256": "7d040f7ec3314ecf3542bfa0d67c9a6e3265dd5d643c152f8801dcf3e8443685"
+    },
+    "study/84s/sentence/26a74fbe454e9649543b@26a74fbe454e9649543b34b0cc673f06fd06888db9cd6b61bda62256a9009879": {
+      "source": "guidelines/IDSA-SHEA-2021-CDI-focused-update-Johnson-idsociety-fulltext.html",
+      "locator": "section: III. In Patients With a CDI Episode, Should Bezlotoxumab Be Used as a Co-intervention Along With Standard-of-Care Antibiotics Rather Than Standard-of-Care Antibiotics Alone?",
+      "firstSix": "Recommendation I For patients with a",
+      "sha256": "b88e276156f7a227e7fb953b0b0139d4f4958bdc9df29e286cd912c47548cd27"
+    },
+    "study/84s/sentence/2bc841592f25a2647fc6@2bc841592f25a2647fc65a1f3d0dc78863db34fae001bc0aba46e3737d0a84dd": {
+      "source": "Harrison 22e",
+      "locator": "p. 318",
+      "firstSix": "Bleeding from colonic vascular ectasias may",
+      "sha256": "7438a0c3f8e40d5b687b67d770aef05673865ca042ac54457c9dc31be50ecf64"
+    },
+    "study/84s/sentence/3d8305844538a4e821bf@3d8305844538a4e821bf5b81c1ebd74157ab5e2cb5242e33108cf723247cf4f5": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1313",
+      "firstSix": "If a patient has a positive",
+      "sha256": "25c54303a12c0db03be6b9de0b6dafa9b2c9af798b5d7cc76546da1e98bedae2"
+    },
+    "study/84s/sentence/4962ca762d56fafb5f2d@4962ca762d56fafb5f2d3593f6cabe024f30fb7ca1dc992f7cbdd508f57cd6f0": {
+      "source": "guidelines/FDA-CDER-discontinued-biologic-products-list-2026-11.pdf",
+      "locator": "PDF p. 132",
+      "firstSix": "CDER Discontinued Biologic Product List Applicant/License",
+      "sha256": "42998a5567dadace3a28c894ab7d5e45b510b2b2ccece440fedc49305346f10a"
+    },
+    "study/84s/sentence/506855056f42efd8e2c2@506855056f42efd8e2c244a377daea8cc21745548067ed613c03b4a09cbb0825": {
+      "source": "guidelines/PubMed-42383946-AGA-2026-CPU-Cdifficile-adults-abstract.txt",
+      "locator": "section: BEST PRACTICE ADVICE 7",
+      "firstSix": "BEST PRACTICE ADVICE 11 Multi-dose fecal",
+      "sha256": "65385a913d0e5d0a5d6573a32a7196a60e576ae8079420303c8d12d9a23b7782"
+    },
+    "study/84s/sentence/51cb63e951ce811edac3@51cb63e951ce811edac3432c33479bbdddc880cacce9132330f827bdf33c9231": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1305",
+      "firstSix": "Probiotic agents such as Lactobacillus GG",
+      "sha256": "b560b91de44614080fdd7321b1693e7bb273764c944cf391518aeaa8f190551d"
+    },
+    "study/84s/sentence/5b3f7618388f34dc29ce@5b3f7618388f34dc29cee42dbe64a9cd27c3984b475f5916f1f5ea5ce1309307": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1309",
+      "firstSix": "The diagnosis is often overlooked due",
+      "sha256": "00f2196122f9ad8425a9d61501e0f4df96db620830fe281344405149b8b8fcf8"
+    },
+    "study/84s/sentence/74ab28aa3d420117b775@74ab28aa3d420117b775cc7a81b9c556b1e96a8419f11b92d447732ef80416d8": {
+      "source": "guidelines/PMC7878331-Peery-2021-AGA-CPU-diverticulitis-fulltext.json",
+      "locator": "section: BEST PRACTICE ADVICE 3:",
+      "firstSix": "Based on this evidence colonoscopy is",
+      "sha256": "1d18f308df987263d390e785e4aec9a9c1f194d0916d5aa654a92bb31afef108"
+    },
+    "study/84s/sentence/9559ab11742aff01fb91@9559ab11742aff01fb911ff299d76d51160c3c9954e65934db218a98215b6f11": {
+      "source": "guidelines/PubMed-42383946-AGA-2026-CPU-Cdifficile-adults-abstract.txt",
+      "locator": "section: PRACTICE ADVICE 4",
+      "firstSix": "BEST PRACTICE ADVICE 6 Following treatment",
+      "sha256": "53d64ddb897b7602f408c81395003c381d6b4bbda07508670a497ff883103478"
+    },
+    "study/84s/sentence/d7340fccd89fc228df6a@d7340fccd89fc228df6a7a929c0f8a935ece355bcaaacd37f355f4fac4e4f932": {
+      "source": "guidelines/PubMed-42383946-AGA-2026-CPU-Cdifficile-adults-abstract.txt",
+      "locator": "section: BEST PRACTICE ADVICE 7",
+      "firstSix": "BEST PRACTICE ADVICE 10 Fulminant C",
+      "sha256": "16e68b69ebdcb30ae2e58ec06b4e4b0d07c88c983d2b094d91f573581d5d38a1"
+    },
+    "study/84s/sentence/ea5244c0627d3053be70@ea5244c0627d3053be70685f88ce2c920ddb226d78057c769d9a7ae59728e600": {
+      "source": "guidelines/PubMed-42383946-AGA-2026-CPU-Cdifficile-adults-abstract.txt",
+      "locator": "section: BEST PRACTICE ADVICE 7",
+      "firstSix": "First C difficile infection recurrence second",
+      "sha256": "77b0760fe58edeebd90748a1d326b6fefabab196a4d4535484e467bf1ba42761"
+    },
+    "study/84s/sentence/f89d1d162793641e6b2e@f89d1d162793641e6b2e3ee9758b8cbae4c90a8449d666d0440023d6a09930f6": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1306",
+      "firstSix": "It is important to exclude infectious",
+      "sha256": "fad14b54fe3d64df182ee3e9016ad467524d6601ffc2a59a6e7555e0a5cd709a"
+    },
+    "study/84s/sentence/ff52b7bb7dfbb8b6cac4@ff52b7bb7dfbb8b6cac4c590fa2962cb8e34f7efb7b4030ef5b4faf6f559b6a6": {
+      "source": "guidelines/PMC7878331-Peery-2021-AGA-CPU-diverticulitis-fulltext.json",
+      "locator": "section: BEST PRACTICE ADVICE 10:",
+      "firstSix": "Nut corn and popcorn consumption is",
+      "sha256": "88596a607911e6a5e2783f6e811134147f5cda13b0ec7ac1f8a6922cb2c575ff"
+    },
+    "study/H133s/row/78e075129783439908a0@00d46d71df7eb0921a87706742d768846a26ad2db8095d070ff126f85a36230b": {
+      "source": "Harrison 22e",
+      "locator": "p. 1045",
+      "firstSix": "Pending the availability of diagnostic data",
+      "sha256": "dd2e6d5b1734c77249f25b2ef49a0edb6a9b9f2ba7e3bafc8c319d45ce2cc5e2"
+    },
+    "study/H133s/row/78e075129783439908a0@06fc051736e2208274bbc11eb4c707cd9215aa6480434c483d0b3c7d58bbc7cc": {
+      "source": "Harrison 22e",
+      "locator": "p. 1045",
+      "firstSix": "Pending the availability of diagnostic data",
+      "sha256": "dd2e6d5b1734c77249f25b2ef49a0edb6a9b9f2ba7e3bafc8c319d45ce2cc5e2"
+    },
+    "study/H133s/row/78e075129783439908a0@207f532cd84d425c891629747e861787b0051e900316ddf6c3439c12ee267a74": {
+      "source": "Harrison 22e",
+      "locator": "p. 1045",
+      "firstSix": "Pending the availability of diagnostic data",
+      "sha256": "dd2e6d5b1734c77249f25b2ef49a0edb6a9b9f2ba7e3bafc8c319d45ce2cc5e2"
+    },
+    "study/H133s/row/78e075129783439908a0@45ae9f4e00a78be52c41f2a84db04af7e5d0289a89342291460a5c2b28ba484a": {
+      "source": "Harrison 22e",
+      "locator": "p. 1045",
+      "firstSix": "Treatment with vancomycin plus gentamicin or",
+      "sha256": "512c3bca25468450f348c2fb25bb099cf336f0f7afba310f713c0ec471854dd6"
+    },
+    "study/H133s/row/78e075129783439908a0@bb7c6f05e44772f730209f7c4781624400d3495a7670224f7350744c7a61d271": {
+      "source": "Harrison 22e",
+      "locator": "p. 1045",
+      "firstSix": "TAVR-PVE The vast majority of these",
+      "sha256": "28a393c04ce1737235a8c77a0b2083a315119201ce817e8d25e41557f4979f91"
+    },
+    "study/H133s/row/78e075129783439908a0@d689d9949f6a04e73b0fe4020068fdad311ee6a236055f2be788fc74fb1d6fea": {
+      "source": "Harrison 22e",
+      "locator": "p. 1045",
+      "firstSix": "For blood culture-pending PVE vancomycin gentamicin",
+      "sha256": "3d177b8b5c94a9d24103e9b8e52ab32a236fe69fe97dbb1e0847c6937ab0e46a"
+    },
+    "study/H133s/sentence/910c229124396bdb064b@910c229124396bdb064b08060ad8351bfa15200b7bce3315ce7369f56d847f91": {
+      "source": "Harrison 22e",
+      "locator": "p. 1045",
+      "firstSix": "Pending the availability of diagnostic data",
+      "sha256": "dd2e6d5b1734c77249f25b2ef49a0edb6a9b9f2ba7e3bafc8c319d45ce2cc5e2"
+    },
+    "study/H133s/sentence/9a6258b0f2cd076bf896@9a6258b0f2cd076bf896c48d0b994b9551ab3868c52422e9da2e43730561798a": {
+      "source": "Harrison 22e",
+      "locator": "p. 1045",
+      "firstSix": "Pending the availability of diagnostic data",
+      "sha256": "dd2e6d5b1734c77249f25b2ef49a0edb6a9b9f2ba7e3bafc8c319d45ce2cc5e2"
+    },
+    "study/H316s/sentence/12a3dc803f7d17f7818d@12a3dc803f7d17f7818d773febcbf76aa39404694276b9a57eccb740ad7b8ed4": {
+      "source": "Harrison 22e",
+      "locator": "p. 2324",
+      "firstSix": "The in hospital mortality rates range",
+      "sha256": "6b253e26bb66acf078df791750fd2ba36724bfdd31eb84d8b36202d0f58164be"
+    },
+    "study/H316s/sentence/1439f42b07e6e33528cc@1439f42b07e6e33528cccdec33dcfb17ffa12bef5b512aa6d9a9fb12b64a9ca8": {
+      "source": "Harrison 22e",
+      "locator": "p. 2330",
+      "firstSix": "SUPPORT OF OXYGENATION AND VENTILATION Patients",
+      "sha256": "b3a4f3341be607266a4b235632e0dbbc116fe97e7e0fd1bff6ab9b22644c27a2"
+    },
+    "study/H316s/sentence/288d2c9ffad91ad363dc@288d2c9ffad91ad363dc4025b6d457109527e8d92b763ed3b96b23bb296fb435": {
+      "source": "Harrison 22e",
+      "locator": "p. 2326",
+      "firstSix": "PAC hemodynamic data can confirm the",
+      "sha256": "3ea0d49f687a77a00f86f02173dc730f381615a5fbdd803d7d2914b046b7aeff"
+    },
+    "study/H316s/sentence/8cb07a12cccfd67cc5cc@8cb07a12cccfd67cc5cc97b6deaba2f6a8d430bad54b4b543f8244a058aefacd": {
+      "source": "Harrison 22e",
+      "locator": "p. 2330",
+      "firstSix": "Simultaneously conditions that fre quently complicate",
+      "sha256": "ae59dcc9b24521007cdb63d55e23d24835582c4d072627aa8cf38ae69218127b"
+    },
+    "study/H355s/sentence/0872fe79cea76ed43569@0872fe79cea76ed435690eed978db71d5d463f4a67d9dfaa80049c75d1887d5d": {
+      "source": "Harrison 22e",
+      "locator": "p. 2716",
+      "firstSix": "In patients with cirrhosis encephalopathy is",
+      "sha256": "6ef4207a1a2b67032a1e56b2b20712ba64c0d227f4a91aea22899a3699d32448"
+    },
+    "study/H355s/sentence/3e745a18b9bfb700e721@3e745a18b9bfb700e721e48fdca5be241d00e39fc8dd7a588949be307658a679": {
+      "source": "Harrison 22e",
+      "locator": "p. 2714",
+      "firstSix": "E PORTAL HYPERTENSIVE GASTROPATHY Portal hypertensive",
+      "sha256": "d26ba78fa7cebe9c5afc4daa952371e5cbc335988c3e4e5f4567a0e1a7df6526"
+    },
+    "study/H355s/sentence/e793509a5512968bb72f@e793509a5512968bb72f1548e3afd02ed9e33d9c6e91771d6aaf726e0e1589b5": {
+      "source": "Harrison 22e",
+      "locator": "p. 2714",
+      "firstSix": "Encephalopathy can occur in as many",
+      "sha256": "cf15afc9f0040c4008b505c23f80f3c9617a6cf30851b331092a679f232df093"
+    },
+    "study/H379s/sentence/4e15e7d25119cf528b9f@4e15e7d25119cf528b9f0da362b1e1ccf3cef06e27654aae6980a6fd967f8d5b": {
+      "source": "Harrison 22e",
+      "locator": "p. 2925",
+      "firstSix": "advanced disease and airflow obstruction can",
+      "sha256": "aec660425624fd1e42e5f6ad069814e4d42e4d9b2a313a054d5734381b617519"
+    },
+    "study/H384s/row/3accd7fec4d43eb75f32@3accd7fec4d43eb75f32a6b7c0e4d8d3b97615c69813f7ac77e3df361f4022bc": {
+      "source": "Harrison 22e",
+      "locator": "p. 2959",
+      "firstSix": "Glucocorticoids given orally e.g prednisone 30-50",
+      "sha256": "ec42079e091fa46e6ecd38f2720a5df19d3a097271bbf731d88acac2fda364be"
+    },
+    "study/H384s/sentence/26cd5954baac7731d285@26cd5954baac7731d28558d29ddd1bb558318b16fe4ab2a64983e64c7f6bd20c": {
+      "source": "Harrison 22e",
+      "locator": "p. 2960",
+      "firstSix": "CALCIUM PYROPHOSPHATE DEPOSITION DISEASE CPP deposition",
+      "sha256": "76460bacd677c79c8af6ce46a14f4b72b088c53b9cc3b05c18dd91924eefe16d"
+    },
+    "study/H384s/sentence/76a1ee96667e01b21a0d@76a1ee96667e01b21a0daa489096930f19dca7a9d7291f21509a2ec3b9b3509e": {
+      "source": "Harrison 22e",
+      "locator": "p. 2961",
+      "firstSix": "In as many as 50 of",
+      "sha256": "e331648a50f4efac1ac8ed03d0d546ea644eecc28abaafdea382f03ebfb8a33f"
     }
   },
   "corrections": {
@@ -24672,12 +25164,12 @@
       "change": "45ffe1cbc5882332ab14f8973bcee06da893fa1fbd335277a83242c5ab515f69"
     },
     "study/73s": {
-      "issue": "numbers-n1#5/55/56/124/125",
-      "change": "482ca49b46f72a48c08959bcf03bba3e5102603b663975b37a7785feb1dbb291"
+      "issue": "r2-pg3#48",
+      "change": "0439318788a8919b1559461fe8bd5f41c520fc527641d10de4cab7b3ef876d28"
     },
     "study/76s": {
-      "issue": "numbers-n1#57/58/59/60/127/128/129/130",
-      "change": "6fa856974dbacb4f03b473e28cc6b24521c94e805dc00836f7fdc544173f33b6"
+      "issue": "r2-pg3#29/30/31/32/33/34/35/36/38",
+      "change": "c0b5b58a8b958662e836225fe843c0940525f2da4279e591ca7c2a466b1e5798"
     },
     "study/79s": {
       "change": "5de961b41af1bf49681b2a1c042dea15a141f11f13c809d2ec957300c7f4448e",
@@ -24708,8 +25200,8 @@
       "issue": "r2-pg4#84/r2-pg4#85"
     },
     "study/H133s": {
-      "issue": "numbers-n1#8/9/10",
-      "change": "176666282cea777e65ebb6a9be2ebcaf30955e500920e0b2986a56a1167b9992"
+      "issue": "r2-pg3#84",
+      "change": "d82ac3cd1c7e4d3520900876e75b9187972315f29ed7229a1cfb1f6db5f41d3f"
     },
     "study/H143s": {
       "change": "f112b1d8a90b920554ed7bcfaf2f0a8d3e6d8ce32ca6f98dc6d670aaca3b492d",
@@ -24732,16 +25224,16 @@
       "change": "786afa07b5f932d9985cd6eebcf33159e339bf6568116932782b0046ca515cab"
     },
     "study/H316s": {
-      "issue": "numbers-n1#13/169/170/171",
-      "change": "7e7e0c24e181d7d5a042fde94d5e39c3e5beda6a55c6ed27682bfc4a1f672b8e"
+      "issue": "r2-pg3#85/86",
+      "change": "ce00390870d0699dcc0cdfef0e8c0504ebb67018397ceea62002780c0ae8ef72"
     },
     "study/H322s": {
       "change": "907894e42fd0846fe77b3ca36ebdc4962ea9e188060a6ebe9e4ab8eb48424674",
       "issue": "r2-pg6#87/88"
     },
     "study/H379s": {
-      "issue": "numbers-n1#97/174",
-      "change": "c8a6546fe6f439930ab8281be57cca2619d1a100b0ad6b332b70e7ae60d20fc8"
+      "issue": "r2-pg3#95",
+      "change": "91b907e25bdebff70553e8ff942269919da7727163579021f8d8920c0cb7c438"
     },
     "study/H436s": {
       "issue": "r2-pg8#96",
@@ -25012,8 +25504,8 @@
       "issue": "numbers-n2#119"
     },
     "study/74s": {
-      "change": "51d6d6b6d13052e560e20093d632bba257d613081e8b4f0bc1a845755f0a6f9a",
-      "issue": "numbers-n2#120"
+      "issue": "r2-pg3#43/45",
+      "change": "e03b51f91edc83c43e8c4d969b48cdf60856065f8958213bc7cd6fc17d714c4f"
     },
     "study/77s": {
       "issue": "r2-pg5#2/54/55/56/58/59",
@@ -25068,8 +25560,8 @@
       "issue": "numbers-n2#153"
     },
     "study/H355s": {
-      "change": "f3c0e5df3533f7405b1a29c7501ff7dec92793b1c4ed9987c16894d2e422f40a",
-      "issue": "numbers-n2#9/148"
+      "issue": "r2-pg3#80/81",
+      "change": "06ec4f676c54e0d5d5336a239516012bdca9a5cbaaa09c1137b86ea3410261ed"
     },
     "study/H382s": {
       "change": "dca1f8a7e4b939163b97da6f4999437aea56c32e0bb9610e1a36c1f1647bd5cd",
@@ -25368,8 +25860,8 @@
       "change": "5f33f776f77e0bdda7ace1b5c3a8f762928128456b11c299a6165af3c90bb3f5"
     },
     "study/42s": {
-      "issue": "numbers-n3#35/36/37",
-      "change": "0f1fc831de68f608c4328eb71e2a41ae5e309fe767835092bd527004e2316a99"
+      "issue": "r2-pg3#77",
+      "change": "db34c47864f740d116c80b22c38ac871efc3e210251cb8b97a56f56bc2be9c9a"
     },
     "study/45s": {
       "issue": "numbers-n3#38/39/40/41/42/43/44/45/46/47/48/49/50",
@@ -25408,8 +25900,8 @@
       "change": "84cc8303d9e767b6f8d75653adff4265984a4174e72a54ac66421b257726c947"
     },
     "study/84s": {
-      "issue": "numbers-n3#114/115/116/117/118/119/120",
-      "change": "fa9d33016cf120e0154d14dc977bbd0ad5e4e33d167593d72014a93dd5861ae0"
+      "issue": "r2-pg3#4/5/7/8/9/10/11/12/13/17/18/19/20/21/22/23/24",
+      "change": "ffd40e3c5261fec4ea635941706b0bcddd523a6e872f7f0b1fbb13632cdcdd97"
     },
     "study/87s": {
       "issue": "r2-pg7#13/14/15/16/23",
@@ -25468,8 +25960,8 @@
       "change": "d87258cecda4febb1b09980fb28ca990e7d053543100ebb9ec86ae7ae29a053d"
     },
     "study/H384s": {
-      "issue": "numbers-n3#177/178",
-      "change": "da51566941a45f808d37b3b2edf26697be4afadbb98b7a5a1266fb42c942af8e"
+      "issue": "r2-pg3#70/71/72/73",
+      "change": "ec8b19c06cc9a1353619677705f794ef6a9f9bd034bbbe5f1967054ac74c6b1d"
     },
     "study/H39s": {
       "issue": "numbers-n3#198/199/200/201",
@@ -26826,6 +27318,66 @@
     "study/89s": {
       "issue": "r2-pg1#28/29/30/31/32/34",
       "change": "3a4bb932b33fab79d5e9b8b3ab89f5a653d7b58904b3cb280af2dbf988c7aa47"
+    },
+    "flashcard/ch18-study-10": {
+      "issue": "r2-pg3#88",
+      "change": "1f765cdaa7d3e0d2cb242d479ed0f9b1cd9d0b184517819c4b0c5f020c57618b"
+    },
+    "flashcard/ch18-study-7": {
+      "issue": "r2-pg3#87",
+      "change": "dfb27d7cb4fc3faa70da0f0971f79cdd0a964b43310e809a7b38ae3036ca0fac"
+    },
+    "flashcard/ch42-study-recall-15": {
+      "issue": "r2-pg3#76",
+      "change": "932bfab4ee137d75994a3c82a7b67fe21d6467da1c4c188e2d720889a9e6aea7"
+    },
+    "flashcard/ch67-study-recall-13": {
+      "issue": "r2-pg3#90",
+      "change": "a20e2fd7c3a533eaccff31bfcd35c9bec871fd62a14c1f0c2431c3f7a22cf4fb"
+    },
+    "flashcard/ch72-study-recall-13": {
+      "issue": "r2-pg3#68",
+      "change": "558ffb74204e45e987302df934704f7edc9a4b9d30d32757c91b25cf02f32ed2"
+    },
+    "flashcard/ch72-study-recall-5": {
+      "issue": "r2-pg3#65",
+      "change": "aa69972da52b151d89ec0f49c35665ea9e03cc7373750a855b5e0dd006584dae"
+    },
+    "flashcard/ch72-study-recall-7": {
+      "issue": "r2-pg3#66",
+      "change": "795843d1000a1c535722282d4fa834c87a6b8d0f342c924584ab4a4ab8925ec3"
+    },
+    "flashcard/ch72-study-recall-9": {
+      "issue": "r2-pg3#67",
+      "change": "818154d241ea0a6b67ec7e9a3d7ae802d4a4bd745b7c1cb1f4bdec0d4b6fddad"
+    },
+    "flashcard/ch73-study-recall-1": {
+      "issue": "r2-pg3#50",
+      "change": "2021a33323497b1c0d74180e8746cc30484b48c8eab71567493997a3689d0fba"
+    },
+    "flashcard/ch73-study-recall-7": {
+      "issue": "r2-pg3#55",
+      "change": "76653dfa7e337a87253f3159ce7cb5a84563c7dd457bb54e79f6c31fbbeff259"
+    },
+    "flashcard/ch74-study-recall-2": {
+      "issue": "r2-pg3#46",
+      "change": "764529933a1180eeaa1fe2c601097bb4da8ad2211ea6a71c7419f344bcd98f73"
+    },
+    "flashcard/ch76-study-recall-5": {
+      "issue": "r2-pg3#37",
+      "change": "01c65c6f8d85bca49c77287170a5a7ec22368985442053f290fc8e2245e8a3b8"
+    },
+    "flashcard/ch84-study-11": {
+      "issue": "r2-pg3#25",
+      "change": "c0906277d952fe8a48fe5657ccf6de65a66ee9a3433941492df5430cf9d6bbef"
+    },
+    "flashcard/ch84-study-13": {
+      "issue": "r2-pg3#26",
+      "change": "c7daafa7e8fbf0aaab6d6b16d21c663759b2f8d334855864798ac6719b697763"
+    },
+    "flashcard/ch84-study-16": {
+      "issue": "r2-pg3#27",
+      "change": "883c7866ee71a86562941d08a23941b10419ab5e1149621c5bcf50f4faa143f2"
     }
   }
 }
