@@ -8499,7 +8499,7 @@
       3
     ],
     "t": "2020-Subspec",
-    "explanation": "**Functional vulnerability after emergency care is multidimensional. A living arrangement or a medication count alone cannot predict an individual outcome.**\n\n**A. מטופל שגר לבד.** Check whether help is available and whether the patient manages daily activities independently.\n**B. דיכאון.** Mood symptoms can increase vulnerability. Assess mood alongside cognition and function.\n**C. טיפול ביותר מ- 5 תרופות.** Review drug effects and interactions. A count does not identify which exposures impair function.\n**D. מטופל שנזקק לטיפול של עובד זר.** Premorbid functional dependence is among the questions in a screening tool for older emergency patients at risk of adverse outcomes. These outcomes include a clinically significant decrease in functional status.\n\nTrap: Living alone can sound equivalent to having no support, yet the two circumstances can differ substantially.\n\nKey note: The key accepts א, ב, ג, ד. Question cancelled. Living alone does not establish social isolation. Available help, baseline function, mood and medication effects all matter, so the history does not identify a clear exception.\n\nReference · Hazzard 8e, Ch. 15, pp. 209, 214, 217; McCusker J et al., ISAR screening tool, J Am Geriatr Soc 1999;47:1229–1237.",
+    "explanation": "**This question was cancelled and all four options receive credit because no single vulnerability factor is an absolute exception; post-discharge decline reflects multiple interacting domains.**\n\n**A. מטופל שגר לבד.** Credit is awarded because the question was cancelled, and social isolation is a recognized emergency-department vulnerability domain. Living alone warrants checking whether practical help is actually available and whether daily activities are independent.\n**B. דיכאון.** Credit is awarded because the question was cancelled, and emotional status is a core domain linked to adverse post-emergency outcomes. Screening for depression alongside cognition helps identify patients at higher risk of functional decline.\n**C. טיפול ביותר מ- 5 תרופות.** Credit is awarded because the question was cancelled, and polypharmacy is an established geriatric emergency risk domain. Medication review targets high-risk exposures and interactions rather than relying on an isolated drug count.\n**D. מטופל שנזקק לטיפול של עובד זר.** Credit is awarded because the question was cancelled, and premorbid functional dependence is a core item in emergency screening tools for functional decline.\n\nTrap: Living alone can sound equivalent to having no support, yet the two circumstances can differ substantially.\n\nKey note: The key accepts א, ב, ג, ד. Question cancelled. Living alone does not establish social isolation. Available help, baseline function, mood and medication effects all matter, so the history does not identify a clear exception.\n\nReference · Hazzard 8e, Ch. 15, pp. 209, 214, 217; McCusker J et al., ISAR screening tool, J Am Geriatr Soc 1999;47:1229–1237.",
     "ref": "Hazzard 7e · p. 259",
     "images": [],
     "topic": 39,
@@ -8520,34 +8520,34 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". מטופל שגר לבד.** Check whether help is available and whether the patient manages daily activities independently."
+          "body": ". מטופל שגר לבד.** Credit is awarded because the question was cancelled, and social isolation is a recognized emergency-department vulnerability domain. Living alone warrants checking whether practical help is actually available and whether daily activities are independent."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". דיכאון.** Mood symptoms can increase vulnerability. Assess mood alongside cognition and function."
+          "body": ". דיכאון.** Credit is awarded because the question was cancelled, and emotional status is a core domain linked to adverse post-emergency outcomes. Screening for depression alongside cognition helps identify patients at higher risk of functional decline."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". טיפול ביותר מ- 5 תרופות.** Review drug effects and interactions. A count does not identify which exposures impair function."
+          "body": ". טיפול ביותר מ- 5 תרופות.** Credit is awarded because the question was cancelled, and polypharmacy is an established geriatric emergency risk domain. Medication review targets high-risk exposures and interactions rather than relying on an isolated drug count."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". מטופל שנזקק לטיפול של עובד זר.** Premorbid functional dependence is among the questions in a screening tool for older emergency patients at risk of adverse outcomes. These outcomes include a clinically significant decrease in functional status."
+          "body": ". מטופל שנזקק לטיפול של עובד זר.** Credit is awarded because the question was cancelled, and premorbid functional dependence is a core item in emergency screening tools for functional decline."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Functional vulnerability after emergency care is multidimensional. A living arrangement or a medication count alone cannot predict an individual outcome.**\n"
+        "text": "**This question was cancelled and all four options receive credit because no single vulnerability factor is an absolute exception; post-discharge decline reflects multiple interacting domains.**\n"
       },
       {
         "options": [
@@ -9331,7 +9331,7 @@
       0
     ],
     "t": "2021-Dec-Subspec",
-    "explanation": "**A meta-analysis of 18 studies linked orthogeriatric collaboration with lower in-hospital mortality, lower long-term mortality and a shorter length of stay.**\n\n**A. השירות משפר הישרדות חולים באשפוז.** In-hospital mortality was lower with orthogeriatric collaboration across 18 pooled studies.\n**B. השירות מפחית הערבויות ניתוחיות.** The majority of patients with a hip fracture still undergo surgical repair. Orthogeriatric collaboration was associated with reduced in-hospital mortality, reduced long-term mortality and reduced length of stay.\n**C. השירות מאריך את משך האשפוז.** Length of stay was shorter rather than longer with collaboration.\n**D. השירות לא משפיע על תמותה לטווח ארוך.** Long-term mortality was also lower, so the benefit extends beyond the admission.\n\nTrap: A longer stay is tempting because another team joins, but pooled studies found shorter stays.\n\nReference · Hazzard 8e, ch. 53, pp. 796–797.",
+    "explanation": "**A meta-analysis of 18 studies linked orthogeriatric collaboration with lower in-hospital mortality, lower long-term mortality and a shorter length of stay.**\n\n**A. השירות משפר הישרדות חולים באשפוז.** Geriatric comanagement lowers in-hospital mortality by optimizing medical stabilization before surgery and monitoring closely for lethal postoperative complications such as pneumonia and pulmonary embolism.\n**B. השירות מפחית הערבויות ניתוחיות.** Most patients with a hip fracture still undergo surgical repair because surgery provides better anatomic alignment and likelihood of ambulation.\n**C. השירות מאריך את משך האשפוז.** Comanagement shortens rather than lengthens hospital stay by coordinating perioperative stabilization, medication reconciliation, and early discharge planning.\n**D. השירות לא משפיע על תמותה לטווח ארוך.** Survival gains extend beyond the index admission, with lower long-term mortality across pooled studies.\n\nTrap: A longer stay is tempting because another team joins, but pooled studies found shorter stays.\n\nReference · Hazzard 8e, ch. 53, pp. 796–797.",
     "ref": "Hazzard 7e · p. 1830",
     "images": [],
     "topic": 48,
@@ -9355,28 +9355,28 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". השירות משפר הישרדות חולים באשפוז.** In-hospital mortality was lower with orthogeriatric collaboration across 18 pooled studies."
+          "body": ". השירות משפר הישרדות חולים באשפוז.** Geriatric comanagement lowers in-hospital mortality by optimizing medical stabilization before surgery and monitoring closely for lethal postoperative complications such as pneumonia and pulmonary embolism."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". השירות מפחית הערבויות ניתוחיות.** The majority of patients with a hip fracture still undergo surgical repair. Orthogeriatric collaboration was associated with reduced in-hospital mortality, reduced long-term mortality and reduced length of stay."
+          "body": ". השירות מפחית הערבויות ניתוחיות.** Most patients with a hip fracture still undergo surgical repair because surgery provides better anatomic alignment and likelihood of ambulation."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". השירות מאריך את משך האשפוז.** Length of stay was shorter rather than longer with collaboration."
+          "body": ". השירות מאריך את משך האשפוז.** Comanagement shortens rather than lengthens hospital stay by coordinating perioperative stabilization, medication reconciliation, and early discharge planning."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". השירות לא משפיע על תמותה לטווח ארוך.** Long-term mortality was also lower, so the benefit extends beyond the admission."
+          "body": ". השירות לא משפיע על תמותה לטווח ארוך.** Survival gains extend beyond the index admission, with lower long-term mortality across pooled studies."
         }
       ]
     ],
@@ -11520,7 +11520,7 @@
       2
     ],
     "t": "2021-Dec-Subspec",
-    "explanation": "**Antipsychotic use in dementia carries increased mortality and cardiovascular risk.**\n\n**A. QUETIAPINE (SEROQUEL) מגביר רעד ונוקשות ברוב החולים.** Sedation and postural hypotension are typical concerns. Severe motor effects are more characteristic of haloperidol.\n**B. HALOPERIDOL מעלה סיכון לפקקת ורידים עמוקה.** This is not the characteristic safety signal distinguishing haloperidol. Movement disorders and increased mortality are important concerns.\n**C. טיפול אנטי פסיכוטי מעלה תמותה מסיבות קרדיווסקולרית.** Cardiovascular and cerebrovascular events accompany the increased risk of death with antipsychotics in dementia.\n**D. הסיכון של טיפול אנטי פסיכוטי הוא אידיוסינקרטי ואינו תלוי במינון.** Mortality risk appears dose-related and is highest soon after treatment begins.\n\nTrap: Motor toxicity is familiar with haloperidol, but attributing frequent severe rigidity to quetiapine confuses drug profiles.\n\nReference · Hazzard 8e, Ch. 60, pp. 927–928, Table 60-8.",
+    "explanation": "**Antipsychotic use in dementia carries increased mortality and cardiovascular risk.**\n\n**A. QUETIAPINE (SEROQUEL) מגביר רעד ונוקשות ברוב החולים.** Quetiapine mainly causes sedation, orthostatic hypotension, and metabolic effects at doses of 12.5 to 150 mg daily. Along with clozapine, it is least likely to worsen parkinsonian motor symptoms, unlike haloperidol.\n**B. HALOPERIDOL מעלה סיכון לפקקת ורידים עמוקה.** Haloperidol carries a high risk of extrapyramidal symptoms, including parkinsonism, tardive dyskinesia, akathisia, and dystonia, plus sedation, orthostatic hypotension, and seizures, rather than deep vein thrombosis.\n**C. טיפול אנטי פסיכוטי מעלה תמותה מסיבות קרדיווסקולרית.** Antipsychotics in dementia carry a black-box warning for increased mortality, cerebrovascular and cardiovascular events, and QT-interval prolongation.\n**D. הסיכון של טיפול אנטי פסיכוטי הוא אידיוסינקרטי ואינו תלוי במינון.** Mortality risk with antipsychotics appears dose-dependent and is highest shortly after initiation rather than being idiosyncratic.\n\nTrap: Motor toxicity is familiar with haloperidol, but attributing frequent severe rigidity to quetiapine confuses drug profiles.\n\nReference · Hazzard 8e, Ch. 60, pp. 927–928, Table 60-8.",
     "ref": "Hazzard 7e · p. 963",
     "images": [],
     "topic": 49,
@@ -11546,28 +11546,28 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". QUETIAPINE (SEROQUEL) מגביר רעד ונוקשות ברוב החולים.** Sedation and postural hypotension are typical concerns. Severe motor effects are more characteristic of haloperidol."
+          "body": ". QUETIAPINE (SEROQUEL) מגביר רעד ונוקשות ברוב החולים.** Quetiapine mainly causes sedation, orthostatic hypotension, and metabolic effects at doses of 12.5 to 150 mg daily. Along with clozapine, it is least likely to worsen parkinsonian motor symptoms, unlike haloperidol."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". HALOPERIDOL מעלה סיכון לפקקת ורידים עמוקה.** This is not the characteristic safety signal distinguishing haloperidol. Movement disorders and increased mortality are important concerns."
+          "body": ". HALOPERIDOL מעלה סיכון לפקקת ורידים עמוקה.** Haloperidol carries a high risk of extrapyramidal symptoms, including parkinsonism, tardive dyskinesia, akathisia, and dystonia, plus sedation, orthostatic hypotension, and seizures, rather than deep vein thrombosis."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". טיפול אנטי פסיכוטי מעלה תמותה מסיבות קרדיווסקולרית.** Cardiovascular and cerebrovascular events accompany the increased risk of death with antipsychotics in dementia."
+          "body": ". טיפול אנטי פסיכוטי מעלה תמותה מסיבות קרדיווסקולרית.** Antipsychotics in dementia carry a black-box warning for increased mortality, cerebrovascular and cardiovascular events, and QT-interval prolongation."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". הסיכון של טיפול אנטי פסיכוטי הוא אידיוסינקרטי ואינו תלוי במינון.** Mortality risk appears dose-related and is highest soon after treatment begins."
+          "body": ". הסיכון של טיפול אנטי פסיכוטי הוא אידיוסינקרטי ואינו תלוי במינון.** Mortality risk with antipsychotics appears dose-dependent and is highest shortly after initiation rather than being idiosyncratic."
         }
       ]
     ],
@@ -13687,7 +13687,7 @@
       3
     ],
     "t": "2021-Dec-Subspec",
-    "explanation": "**Depression in patients with cancer correlates strongly with pain severity.** Depression affects 17% to 25% of cancer patients, especially those with lung cancer, advanced disease, or poor function. Clinicians should exclude reversible causes like thyroid, vitamin B12, calcium, and liver abnormalities first.\n\n**A. דיכאון בחולי סרטן שכיח יותר בגברים.** Among patients with cancer, those at greatest risk of depression include unmarried men and women with severe illness, rather than men overall.\n**B. דיכאון יכול להיות תופעת לוואי שכיחה של טיפול ב- ACE INHIBITORS.** Late-life depressive triggers include beta-blockers, reserpine, and clonidine rather than angiotensin-converting enzyme inhibitors.\n**C. דיכאון משני לשבר בצוואר הירך נוטה להמשיך לטווח ארוך.** Depressive symptoms after hip fracture typically resolve within two months with peak recovery by four.\n**D. דיכאון בחולי סרטן נמצא בקורלציה עם חומרת הכאב.** Pain severity links strongly with cancer depression and raises suicidal ideation.\n\nTrap: Depression after a hip fracture sounds likely to last, given the lasting loss of function, but depressive symptoms usually resolve within about 2 months and reach their best recovery by about 4 months.\n\nReference · Hazzard 8e, pp. 136, 799–801, 1018, 1392, Table 9-2. Harrison 22e, pp. 3664–3665.",
+    "explanation": "**Depression in patients with cancer correlates strongly with pain severity.**\n\n**A. דיכאון בחולי סרטן שכיח יותר בגברים.** Risk of depression in cancer is highest among unmarried men, women with severe illness, patients with lung cancer, and those with advanced disease or poor performance status, rather than men overall.\n**B. דיכאון יכול להיות תופעת לוואי שכיחה של טיפול ב- ACE INHIBITORS.** Medication triggers of late-life depression specifically include beta-blockers, reserpine, and clonidine, rather than angiotensin-converting enzyme inhibitors.\n**C. דיכאון משני לשבר בצוואר הירך נוטה להמשיך לטווח ארוך.** Depressive symptoms after hip fracture may last up to 6 months, but they typically resolve within about 2 months and peak in recovery by 4 months.\n**D. דיכאון בחולי סרטן נמצא בקורלציה עם חומרת הכאב.** Depression affects 17% to 25% of cancer patients and correlates strongly with pain severity.\n\nTrap: Depression after a hip fracture sounds likely to last, given the lasting loss of function, but depressive symptoms usually resolve within about 2 months and reach their best recovery by about 4 months.\n\nReference · Hazzard 8e, pp. 136, 799–801, 1018, 1392, Table 9-2. Harrison 22e, pp. 3664–3665.",
     "ref": "Hazzard 7e · p. 1831,1438,1439",
     "images": [],
     "topic": 7,
@@ -13710,34 +13710,34 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". דיכאון בחולי סרטן שכיח יותר בגברים.** Among patients with cancer, those at greatest risk of depression include unmarried men and women with severe illness, rather than men overall."
+          "body": ". דיכאון בחולי סרטן שכיח יותר בגברים.** Risk of depression in cancer is highest among unmarried men, women with severe illness, patients with lung cancer, and those with advanced disease or poor performance status, rather than men overall."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". דיכאון יכול להיות תופעת לוואי שכיחה של טיפול ב- ACE INHIBITORS.** Late-life depressive triggers include beta-blockers, reserpine, and clonidine rather than angiotensin-converting enzyme inhibitors."
+          "body": ". דיכאון יכול להיות תופעת לוואי שכיחה של טיפול ב- ACE INHIBITORS.** Medication triggers of late-life depression specifically include beta-blockers, reserpine, and clonidine, rather than angiotensin-converting enzyme inhibitors."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". דיכאון משני לשבר בצוואר הירך נוטה להמשיך לטווח ארוך.** Depressive symptoms after hip fracture typically resolve within two months with peak recovery by four."
+          "body": ". דיכאון משני לשבר בצוואר הירך נוטה להמשיך לטווח ארוך.** Depressive symptoms after hip fracture may last up to 6 months, but they typically resolve within about 2 months and peak in recovery by 4 months."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". דיכאון בחולי סרטן נמצא בקורלציה עם חומרת הכאב.** Pain severity links strongly with cancer depression and raises suicidal ideation."
+          "body": ". דיכאון בחולי סרטן נמצא בקורלציה עם חומרת הכאב.** Depression affects 17% to 25% of cancer patients and correlates strongly with pain severity."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Depression in patients with cancer correlates strongly with pain severity.** Depression affects 17% to 25% of cancer patients, especially those with lung cancer, advanced disease, or poor function. Clinicians should exclude reversible causes like thyroid, vitamin B12, calcium, and liver abnormalities first.\n"
+        "text": "**Depression in patients with cancer correlates strongly with pain severity.**\n"
       },
       {
         "options": [
@@ -19062,7 +19062,7 @@
       2
     ],
     "t": "Hazzard",
-    "explanation": "**Thyroid-stimulating hormone (TSH) rises gradually with age without change in free T4, and in a disease-free population the upper limit is 3.6 mIU/L at 20 to 29 years but 7.5 mIU/L at 80 and older.**\n\n**A. Use an upper TSH limit lower than that for younger adults.** The upper limit rises rather than falls with age, so a lower cutoff would overcall disease.\n**B. Treat the value as establishing overt thyroid deficiency.** Overt hypothyroidism needs a high TSH with low free T4, whereas his free T4 is normal.\n**C. Allow for an upper TSH limit that rises with advancing age.** His TSH of 6.5 falls within the range seen in healthy people over 80.\n**D. Treat any value above the young-adult range as needing replacement.** Applying young-adult limits would label normal aging as disease and prompt needless treatment.\n\nTrap: Treating any value above the young-adult range is tempting as standard, but TSH rises with healthy aging, so the limit rises.\n\nReference · Hazzard 8e, ch. 98, pp. 1546, 1554.",
+    "explanation": "**Thyroid-stimulating hormone (TSH) rises gradually with age without change in free T4, and in a disease-free population the upper limit is 3.6 mIU/L at 20 to 29 years but 7.5 mIU/L at 80 and older.**\n\n**A. Use an upper TSH limit lower than that for younger adults.** The upper limit of normal thyroid-stimulating hormone rises rather than falls with healthy aging, from 3.6 mIU/L at ages 20 to 29 to 7.5 mIU/L at age 80 and older.\n**B. Treat the value as establishing overt thyroid deficiency.** Overt hypothyroidism requires both an elevated thyroid-stimulating hormone level and a low free thyroxine level. Because his free thyroxine is normal, his panel does not establish overt thyroid deficiency.\n**C. Allow for an upper TSH limit that rises with advancing age.** In disease-free populations aged 80 and older, the 95% reference upper limit for thyroid-stimulating hormone reaches 7.5 mIU/L without a fall in free thyroxine. His value of 6.5 mIU/L falls within this age-adjusted normal range.\n**D. Treat any value above the young-adult range as needing replacement.** Treating mild subclinical elevations using young-adult cutoffs (3.6 mIU/L) labels normal aging as disease and invites overtreatment. Even in adults 65 and older with subclinical hypothyroidism, levothyroxine is not recommended at thyroid-stimulating hormone levels of 4.5 to 6.9 mIU/L.\n\nTrap: Treating any value above the young-adult range is tempting as standard, but TSH rises with healthy aging, so the limit rises.\n\nReference · Hazzard 8e, ch. 98, pp. 1546, 1554.",
     "ref": "Hazzard 8e, ch. 98, pp. 1546, 1554",
     "images": [],
     "topic": 23,
@@ -19083,28 +19083,28 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Use an upper TSH limit lower than that for younger adults.** The upper limit rises rather than falls with age, so a lower cutoff would overcall disease."
+          "body": ". Use an upper TSH limit lower than that for younger adults.** The upper limit of normal thyroid-stimulating hormone rises rather than falls with healthy aging, from 3.6 mIU/L at ages 20 to 29 to 7.5 mIU/L at age 80 and older."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Treat the value as establishing overt thyroid deficiency.** Overt hypothyroidism needs a high TSH with low free T4, whereas his free T4 is normal."
+          "body": ". Treat the value as establishing overt thyroid deficiency.** Overt hypothyroidism requires both an elevated thyroid-stimulating hormone level and a low free thyroxine level. Because his free thyroxine is normal, his panel does not establish overt thyroid deficiency."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Allow for an upper TSH limit that rises with advancing age.** His TSH of 6.5 falls within the range seen in healthy people over 80."
+          "body": ". Allow for an upper TSH limit that rises with advancing age.** In disease-free populations aged 80 and older, the 95% reference upper limit for thyroid-stimulating hormone reaches 7.5 mIU/L without a fall in free thyroxine. His value of 6.5 mIU/L falls within this age-adjusted normal range."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Treat any value above the young-adult range as needing replacement.** Applying young-adult limits would label normal aging as disease and prompt needless treatment."
+          "body": ". Treat any value above the young-adult range as needing replacement.** Treating mild subclinical elevations using young-adult cutoffs (3.6 mIU/L) labels normal aging as disease and invites overtreatment. Even in adults 65 and older with subclinical hypothyroidism, levothyroxine is not recommended at thyroid-stimulating hormone levels of 4.5 to 6.9 mIU/L."
         }
       ]
     ],
@@ -22086,7 +22086,7 @@
       2
     ],
     "t": "2021-Dec-Subspec",
-    "explanation": "**A cognitive screening score gains clinical meaning when compared with prior abilities and daily performance.**\n\n**A. רגישים באבחנה של ירידה קוגניטיבית בחולים עם תפקוד קוגניטיבי בסיסי גבוה.** A substantial decline from a high starting level can leave a seemingly adequate score.\n**B. לרוב יצביעו על ירידה קוגניטיבית אמתית גם בחולים עם רמת השכלה נמוכה.** Educational opportunity affects expected performance and can make a low score misleading.\n**C. דורשים השוואה לתפקוד קוגניטיבי קודם לצורך החלטה על המשמעות הקלינית שלהם.** Previous abilities, occupational demands and an informant’s account establish whether there has been meaningful change.\n**D. מדויקים לצורך הערכת כשירות.** Understanding a particular decision needs a separate assessment.\n\nTrap: A score in the usual range can be falsely reassuring in someone who previously functioned at a very high level.\n\nReference · Hazzard 8e, Ch. 59, pp. 895, 904, 906, 916.",
+    "explanation": "**A cognitive screening score gains clinical meaning when compared with prior abilities and daily performance.**\n\n**A. רגישים באבחנה של ירידה קוגניטיבית בחולים עם תפקוד קוגניטיבי בסיסי גבוה.** Adults with high baseline cognitive reserve can still score in the normal range on brief screeners despite clear functional decline.\n**B. לרוב יצביעו על ירידה קוגניטיבית אמתית גם בחולים עם רמת השכלה נמוכה.** Low educational attainment or learning disabilities can produce low screening scores that do not reflect true decline in daily function.\n**C. דורשים השוואה לתפקוד קוגניטיבי קודם לצורך החלטה על המשמעות הקלינית שלהם.** Determining clinical significance requires comparing current performance against prior intellectual, occupational, and household functioning.\n**D. מדויקים לצורך הערכת כשירות.** Brief cognitive screeners do not establish decision-making capacity for a specific medical or legal choice.\n\nTrap: A score in the usual range can be falsely reassuring in someone who previously functioned at a very high level.\n\nReference · Hazzard 8e, Ch. 59, pp. 895, 904, 906, 916.",
     "ref": "Hazzard 7e · p. 999-1000",
     "images": [],
     "topic": 6,
@@ -22104,28 +22104,28 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". רגישים באבחנה של ירידה קוגניטיבית בחולים עם תפקוד קוגניטיבי בסיסי גבוה.** A substantial decline from a high starting level can leave a seemingly adequate score."
+          "body": ". רגישים באבחנה של ירידה קוגניטיבית בחולים עם תפקוד קוגניטיבי בסיסי גבוה.** Adults with high baseline cognitive reserve can still score in the normal range on brief screeners despite clear functional decline."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". לרוב יצביעו על ירידה קוגניטיבית אמתית גם בחולים עם רמת השכלה נמוכה.** Educational opportunity affects expected performance and can make a low score misleading."
+          "body": ". לרוב יצביעו על ירידה קוגניטיבית אמתית גם בחולים עם רמת השכלה נמוכה.** Low educational attainment or learning disabilities can produce low screening scores that do not reflect true decline in daily function."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". דורשים השוואה לתפקוד קוגניטיבי קודם לצורך החלטה על המשמעות הקלינית שלהם.** Previous abilities, occupational demands and an informant’s account establish whether there has been meaningful change."
+          "body": ". דורשים השוואה לתפקוד קוגניטיבי קודם לצורך החלטה על המשמעות הקלינית שלהם.** Determining clinical significance requires comparing current performance against prior intellectual, occupational, and household functioning."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". מדויקים לצורך הערכת כשירות.** Understanding a particular decision needs a separate assessment."
+          "body": ". מדויקים לצורך הערכת כשירות.** Brief cognitive screeners do not establish decision-making capacity for a specific medical or legal choice."
         }
       ]
     ],
@@ -36565,7 +36565,7 @@
       0
     ],
     "t": "Hazzard",
-    "explanation": "**A firm, large rectal impaction is removed manually before any enema or suppository, with local anesthetic gel if needed.** Her incontinence is likely overflow around the impaction.\n\n**A. Manually evacuate before inserting an enema or suppository.** Manual evacuation comes before enemas or suppositories when the rectal impaction is firm and large.\n**B. Insert a soapsuds enema before attempting to remove the impaction.** Soapsuds enemas should never be given to older patients, and no enema precedes manual evacuation here.\n**C. Insert a suppository before attempting to remove the impacted stool.** Suppositories are inserted after manual evacuation rather than before it in a firm, large impaction.\n**D. Begin oral docusate and await passage of the impacted stool.** Docusate has little or no laxative action, so waiting on it leaves the impaction in place.\n\nTrap: A soapsuds enema is tempting to soften the mass, but soapsuds enemas are never given to older patients, whereas manual evacuation comes first.\n\nReference · Hazzard 8e, ch. 87, p. 1376.",
+    "explanation": "**A firm, large rectal impaction is removed manually before any enema or suppository, with local anesthetic gel if needed.**\n\n**A. Manually evacuate before inserting an enema or suppository.** A firm, large rectal impaction must be evacuated manually first, using local anesthetic gel if needed to reduce discomfort. Clearing the mass relieves overflow fecal incontinence and lets subsequent enemas or suppositories act effectively.\n**B. Insert a soapsuds enema before attempting to remove the impaction.** Soapsuds enemas should never be administered to older patients because of mucosal injury risk. Moreover, no enema is given before manually evacuating a firm, large rectal impaction.\n**C. Insert a suppository before attempting to remove the impacted stool.** Rectal suppositories cannot bypass or soften a firm, large fecal mass and are reserved until after manual evacuation.\n**D. Begin oral docusate and await passage of the impacted stool.** Docusate sodium has no effect on colonic motility even at 300 mg/day and provides little or no laxative action.\n\nTrap: A soapsuds enema is tempting to soften the mass, but soapsuds enemas are never given to older patients, whereas manual evacuation comes first.\n\nReference · Hazzard 8e, ch. 87, p. 1376.",
     "ref": "Hazzard 8e, ch. 87, p. 1376",
     "images": [],
     "topic": 12,
@@ -36586,34 +36586,34 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Manually evacuate before inserting an enema or suppository.** Manual evacuation comes before enemas or suppositories when the rectal impaction is firm and large."
+          "body": ". Manually evacuate before inserting an enema or suppository.** A firm, large rectal impaction must be evacuated manually first, using local anesthetic gel if needed to reduce discomfort. Clearing the mass relieves overflow fecal incontinence and lets subsequent enemas or suppositories act effectively."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Insert a soapsuds enema before attempting to remove the impaction.** Soapsuds enemas should never be given to older patients, and no enema precedes manual evacuation here."
+          "body": ". Insert a soapsuds enema before attempting to remove the impaction.** Soapsuds enemas should never be administered to older patients because of mucosal injury risk. Moreover, no enema is given before manually evacuating a firm, large rectal impaction."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Insert a suppository before attempting to remove the impacted stool.** Suppositories are inserted after manual evacuation rather than before it in a firm, large impaction."
+          "body": ". Insert a suppository before attempting to remove the impacted stool.** Rectal suppositories cannot bypass or soften a firm, large fecal mass and are reserved until after manual evacuation."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Begin oral docusate and await passage of the impacted stool.** Docusate has little or no laxative action, so waiting on it leaves the impaction in place."
+          "body": ". Begin oral docusate and await passage of the impacted stool.** Docusate sodium has no effect on colonic motility even at 300 mg/day and provides little or no laxative action."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**A firm, large rectal impaction is removed manually before any enema or suppository, with local anesthetic gel if needed.** Her incontinence is likely overflow around the impaction.\n"
+        "text": "**A firm, large rectal impaction is removed manually before any enema or suppository, with local anesthetic gel if needed.**\n"
       },
       {
         "options": [
@@ -77330,7 +77330,7 @@
       1
     ],
     "t": "AGS Beers 2023",
-    "explanation": "**Amitriptyline is avoided because it is highly anticholinergic, sedating and causes orthostatic hypotension, and only doxepin at 6 mg a day or less has a placebo-like safety profile.**\n\n**A. Continue it and lower the lisinopril instead.** Tricyclics cause orthostatic hypotension themselves, so lowering lisinopril leaves the cause in place.\n**B. Review it for stopping and taper off.** Stopping the tricyclic addresses her falls, forgetfulness and postural drop.\n**C. Reduce it to 25 mg, a placebo-like dose.** The placebo-like exception applies to doxepin at 6 mg a day or less, rather than amitriptyline.\n**D. Switch it to paroxetine at bedtime.** Paroxetine is also strongly anticholinergic, so the switch keeps the problem rather than solving it.\n\nTrap: 25 mg as a placebo-like dose is tempting, but that exception is for doxepin at 6 mg or less.\n\nReference · AGS Beers Criteria 2023, J Am Geriatr Soc 2023;71, Tables 2 and 7.",
+    "explanation": "**Amitriptyline is avoided because it is highly anticholinergic, sedating and causes orthostatic hypotension, and only doxepin at 6 mg a day or less has a placebo-like safety profile.**\n\n**A. Continue it and lower the lisinopril instead.** Tricyclic antidepressants such as amitriptyline are highly anticholinergic, sedating, and cause orthostatic hypotension directly. Lowering lisinopril leaves the culprit drug in place while worsening blood pressure control.\n**B. Review it for stopping and taper off.** Amitriptyline is strongly recommended to avoid in older adults because its anticholinergic, sedating, and orthostatic effects explain her falls, forgetfulness, and postural blood pressure drop.\n**C. Reduce it to 25 mg, a placebo-like dose.** The placebo-like safety profile applies only to low-dose doxepin at 6 mg per day or less, not to amitriptyline. Cutting amitriptyline from 50 mg to 25 mg leaves substantial anticholinergic and sedative toxicity.\n**D. Switch it to paroxetine at bedtime.** Paroxetine is also classified among antidepressants with strong anticholinergic activity that should be avoided in older adults.\n\nTrap: 25 mg as a placebo-like dose is tempting, but that exception is for doxepin at 6 mg or less.\n\nReference · AGS Beers Criteria 2023, J Am Geriatr Soc 2023;71, Tables 2 and 7.",
     "ref": "AGS Beers Criteria 2023, J Am Geriatr Soc 2023;71, Tables 2 and 7",
     "images": [],
     "topic": 8,
@@ -77351,28 +77351,28 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Continue it and lower the lisinopril instead.** Tricyclics cause orthostatic hypotension themselves, so lowering lisinopril leaves the cause in place."
+          "body": ". Continue it and lower the lisinopril instead.** Tricyclic antidepressants such as amitriptyline are highly anticholinergic, sedating, and cause orthostatic hypotension directly. Lowering lisinopril leaves the culprit drug in place while worsening blood pressure control."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Review it for stopping and taper off.** Stopping the tricyclic addresses her falls, forgetfulness and postural drop."
+          "body": ". Review it for stopping and taper off.** Amitriptyline is strongly recommended to avoid in older adults because its anticholinergic, sedating, and orthostatic effects explain her falls, forgetfulness, and postural blood pressure drop."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Reduce it to 25 mg, a placebo-like dose.** The placebo-like exception applies to doxepin at 6 mg a day or less, rather than amitriptyline."
+          "body": ". Reduce it to 25 mg, a placebo-like dose.** The placebo-like safety profile applies only to low-dose doxepin at 6 mg per day or less, not to amitriptyline. Cutting amitriptyline from 50 mg to 25 mg leaves substantial anticholinergic and sedative toxicity."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Switch it to paroxetine at bedtime.** Paroxetine is also strongly anticholinergic, so the switch keeps the problem rather than solving it."
+          "body": ". Switch it to paroxetine at bedtime.** Paroxetine is also classified among antidepressants with strong anticholinergic activity that should be avoided in older adults."
         }
       ]
     ],
@@ -82441,7 +82441,7 @@
       3
     ],
     "t": "Hazzard",
-    "explanation": "**Multimodal analgesia spares opioids with acetaminophen, anti-inflammatory drugs or regional anesthesia, whereas benzodiazepines are not combined with opioids.**\n\n**A. Add clonazepam and consider an appropriate regional technique.** Benzodiazepines and opioids should not be taken together, because of sedation, confusion and falls.\n**B. Add methocarbamol and consider an appropriate regional technique.** Muscle relaxants carry sedation and anticholinergic effects, and methocarbamol has limited efficacy at tolerated doses.\n**C. Add amitriptyline and consider an appropriate regional technique.** Its potent anticholinergic activity can cause confusion, which matters in her cognitive impairment.\n**D. Add acetaminophen and consider an appropriate regional technique.** Acetaminophen adds analgesia without sedation, and with a regional technique it reduces the oxycodone she needs.\n\nTrap: Amitriptyline is a recognized coanalgesic, but its anticholinergic effects worsen cognition, whereas acetaminophen spares opioids safely.\n\nReference · Hazzard 8e, ch. 68, pp. 1062, 1064–1065, Table 68-8.",
+    "explanation": "**Multimodal analgesia spares opioids with acetaminophen, anti-inflammatory drugs or regional anesthesia, whereas benzodiazepines are not combined with opioids.**\n\n**A. Add clonazepam and consider an appropriate regional technique.** Combining benzodiazepines such as clonazepam with opioids like oxycodone is avoided because concomitant central nervous system depression causes sedation, confusion, falls, and respiratory depression.\n**B. Add methocarbamol and consider an appropriate regional technique.** Centrally acting skeletal muscle relaxants such as methocarbamol are avoided in older adults because they have limited efficacy at tolerated doses and cause sedation and anticholinergic effects.\n**C. Add amitriptyline and consider an appropriate regional technique.** Tricyclic antidepressants such as amitriptyline carry potent anticholinergic activity that precipitates memory impairment, confusion, and hallucinations, especially with her mild cognitive impairment.\n**D. Add acetaminophen and consider an appropriate regional technique.** Acetaminophen provides opioid-sparing analgesia at 500 to 1000 mg every 6 hours without adding sedation or anticholinergic confusion. Without liver disease, the maximum total daily dose is 4000 mg, and pairing it with a regional technique reduces oxycodone exposure.\n\nTrap: Amitriptyline is a recognized coanalgesic, but its anticholinergic effects worsen cognition, whereas acetaminophen spares opioids safely.\n\nReference · Hazzard 8e, ch. 68, pp. 1062, 1064–1065, Table 68-8.",
     "ref": "Hazzard 8e, ch. 68, pp. 1062, 1064–1065, Table 68-8",
     "images": [],
     "topic": 14,
@@ -82462,28 +82462,28 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Add clonazepam and consider an appropriate regional technique.** Benzodiazepines and opioids should not be taken together, because of sedation, confusion and falls."
+          "body": ". Add clonazepam and consider an appropriate regional technique.** Combining benzodiazepines such as clonazepam with opioids like oxycodone is avoided because concomitant central nervous system depression causes sedation, confusion, falls, and respiratory depression."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Add methocarbamol and consider an appropriate regional technique.** Muscle relaxants carry sedation and anticholinergic effects, and methocarbamol has limited efficacy at tolerated doses."
+          "body": ". Add methocarbamol and consider an appropriate regional technique.** Centrally acting skeletal muscle relaxants such as methocarbamol are avoided in older adults because they have limited efficacy at tolerated doses and cause sedation and anticholinergic effects."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Add amitriptyline and consider an appropriate regional technique.** Its potent anticholinergic activity can cause confusion, which matters in her cognitive impairment."
+          "body": ". Add amitriptyline and consider an appropriate regional technique.** Tricyclic antidepressants such as amitriptyline carry potent anticholinergic activity that precipitates memory impairment, confusion, and hallucinations, especially with her mild cognitive impairment."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Add acetaminophen and consider an appropriate regional technique.** Acetaminophen adds analgesia without sedation, and with a regional technique it reduces the oxycodone she needs."
+          "body": ". Add acetaminophen and consider an appropriate regional technique.** Acetaminophen provides opioid-sparing analgesia at 500 to 1000 mg every 6 hours without adding sedation or anticholinergic confusion. Without liver disease, the maximum total daily dose is 4000 mg, and pairing it with a regional technique reduces oxycodone exposure."
         }
       ]
     ],
@@ -85944,7 +85944,7 @@
       1
     ],
     "t": "Hazzard",
-    "explanation": "**Diphenhydramine should not be a primary insomnia treatment in older patients, because tolerance develops rapidly, its long half-life causes next-day sedation and it can cause delirium and decreased cognition.**\n\n**A. Raise the dose to overcome tolerance.** A higher dose adds anticholinergic harm to her cognition while tolerance continues to develop.\n**B. Stop it as a primary insomnia treatment.** Diphenhydramine should not be a primary insomnia treatment in older patients, so stopping removes a reversible cause.\n**C. Continue it, since tolerance develops slowly.** Tolerance to its sedation develops rapidly rather than slowly, so it will not keep working.\n**D. Take it earlier to avoid the hangover.** Taking it earlier does not remove its long half-life or its cognitive effects.\n\nTrap: Taking it earlier is tempting as a timing fix, but its long half-life and cognitive effects remain, so it is stopped.\n\nReference · Hazzard 8e, ch. 44, p. 661.",
+    "explanation": "**Diphenhydramine should not be a primary insomnia treatment in older patients, because tolerance develops rapidly, its long half-life causes next-day sedation and it can cause delirium and decreased cognition.**\n\n**A. Raise the dose to overcome tolerance.** Raising the dose adds anticholinergic toxicity—including delirium, decreased cognition, dry mouth, urinary retention, and constipation—while tolerance continues to develop.\n**B. Stop it as a primary insomnia treatment.** Diphenhydramine should not be used as a primary insomnia treatment in older adults because potent antihistaminergic effects lose sleep efficacy quickly while impairing cognition. Stopping it removes a reversible cause of daytime sedation and offers a chance to start first-line cognitive behavioral therapy.\n**C. Continue it, since tolerance develops slowly.** Tolerance to the sedating effect of diphenhydramine develops rapidly rather than slowly, so continuing it fails to maintain sleep benefit.\n**D. Take it earlier to avoid the hangover.** Taking diphenhydramine earlier in the evening does not eliminate next-day sedation because its half-life is prolonged in older adults.\n\nTrap: Taking it earlier is tempting as a timing fix, but its long half-life and cognitive effects remain, so it is stopped.\n\nReference · Hazzard 8e, ch. 44, p. 661.",
     "ref": "Hazzard 8e, ch. 44, p. 661",
     "images": [],
     "topic": 8,
@@ -85965,28 +85965,28 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Raise the dose to overcome tolerance.** A higher dose adds anticholinergic harm to her cognition while tolerance continues to develop."
+          "body": ". Raise the dose to overcome tolerance.** Raising the dose adds anticholinergic toxicity—including delirium, decreased cognition, dry mouth, urinary retention, and constipation—while tolerance continues to develop."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Stop it as a primary insomnia treatment.** Diphenhydramine should not be a primary insomnia treatment in older patients, so stopping removes a reversible cause."
+          "body": ". Stop it as a primary insomnia treatment.** Diphenhydramine should not be used as a primary insomnia treatment in older adults because potent antihistaminergic effects lose sleep efficacy quickly while impairing cognition. Stopping it removes a reversible cause of daytime sedation and offers a chance to start first-line cognitive behavioral therapy."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Continue it, since tolerance develops slowly.** Tolerance to its sedation develops rapidly rather than slowly, so it will not keep working."
+          "body": ". Continue it, since tolerance develops slowly.** Tolerance to the sedating effect of diphenhydramine develops rapidly rather than slowly, so continuing it fails to maintain sleep benefit."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Take it earlier to avoid the hangover.** Taking it earlier does not remove its long half-life or its cognitive effects."
+          "body": ". Take it earlier to avoid the hangover.** Taking diphenhydramine earlier in the evening does not eliminate next-day sedation because its half-life is prolonged in older adults."
         }
       ]
     ],
@@ -91262,7 +91262,7 @@
       2
     ],
     "t": "Hazzard",
-    "explanation": "**Any 2 of age 80 or older, weight under 60 kg and creatinine of 1.5 mg/dL or more lower apixaban to 2.5 mg, still taken twice daily.**\n\n**A. Continue 5 mg twice daily because weight above 60 kg blocks reduction.** A normal weight fails one criterion, but age and creatinine still make 2.\n**B. Continue 5 mg twice daily because reduction needs 3 criteria.** Two criteria are enough, rather than all 3.\n**C. Reduce to 2.5 mg twice daily because age and creatinine qualify.** His age of 81 and creatinine of 1.9 meet 2 criteria.\n**D. Reduce to 2.5 mg once daily because age and creatinine qualify.** The reduced dose is 2.5 mg twice daily, rather than once.\n\nTrap: Keeping 5 mg because his weight is normal is tempting, but any 2 criteria are enough.\n\nReference · Hazzard 8e, ch. 77, p. 1205, Table 77-9.",
+    "explanation": "**Any 2 of age 80 or older, weight under 60 kg and creatinine of 1.5 mg/dL or more lower apixaban to 2.5 mg, still taken twice daily.**\n\n**A. Continue 5 mg twice daily because weight above 60 kg blocks reduction.** A body weight of 72 kg does not meet the below 60 kg criterion, so weight alone does not trigger reduction. However, only two of the three criteria are needed, and his age and creatinine qualify.\n**B. Continue 5 mg twice daily because reduction needs 3 criteria.** Dose reduction of apixaban requires meeting at least two of the three criteria, not all three.\n**C. Reduce to 2.5 mg twice daily because age and creatinine qualify.** Apixaban is reduced from 5 mg to 2.5 mg twice daily when at least two criteria are met: age 80 or older, body weight under 60 kg, or serum creatinine 1.5 mg/dL or higher. His age of 81 years and creatinine of 1.9 mg/dL satisfy two criteria.\n**D. Reduce to 2.5 mg once daily because age and creatinine qualify.** The reduced apixaban regimen remains twice daily at 2.5 mg rather than once daily. Once-daily dosing under-anticoagulates and loses stroke protection.\n\nTrap: Keeping 5 mg because his weight is normal is tempting, but any 2 criteria are enough.\n\nReference · Hazzard 8e, ch. 77, p. 1205, Table 77-9.",
     "ref": "Hazzard 8e, ch. 77, p. 1205, Table 77-9",
     "images": [],
     "topic": 41,
@@ -91283,28 +91283,28 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Continue 5 mg twice daily because weight above 60 kg blocks reduction.** A normal weight fails one criterion, but age and creatinine still make 2."
+          "body": ". Continue 5 mg twice daily because weight above 60 kg blocks reduction.** A body weight of 72 kg does not meet the below 60 kg criterion, so weight alone does not trigger reduction. However, only two of the three criteria are needed, and his age and creatinine qualify."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Continue 5 mg twice daily because reduction needs 3 criteria.** Two criteria are enough, rather than all 3."
+          "body": ". Continue 5 mg twice daily because reduction needs 3 criteria.** Dose reduction of apixaban requires meeting at least two of the three criteria, not all three."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Reduce to 2.5 mg twice daily because age and creatinine qualify.** His age of 81 and creatinine of 1.9 meet 2 criteria."
+          "body": ". Reduce to 2.5 mg twice daily because age and creatinine qualify.** Apixaban is reduced from 5 mg to 2.5 mg twice daily when at least two criteria are met: age 80 or older, body weight under 60 kg, or serum creatinine 1.5 mg/dL or higher. His age of 81 years and creatinine of 1.9 mg/dL satisfy two criteria."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Reduce to 2.5 mg once daily because age and creatinine qualify.** The reduced dose is 2.5 mg twice daily, rather than once."
+          "body": ". Reduce to 2.5 mg once daily because age and creatinine qualify.** The reduced apixaban regimen remains twice daily at 2.5 mg rather than once daily. Once-daily dosing under-anticoagulates and loses stroke protection."
         }
       ]
     ],
@@ -113397,7 +113397,7 @@
       0
     ],
     "t": "Hazzard",
-    "explanation": "**For postprandial hypotension, a fall of 20 mm Hg or more within 2 hours, drugs are given between meals and small frequent protein and fat meals, walking after meals and cold meals may help.**\n\n**A. Small, frequent, higher-protein meals.** Small meals limit the pooling of blood in the splanchnic circulation after eating, so more blood returns to the heart and the pressure falls less.\n**B. Taking antihypertensives with meals.** Antihypertensives are given between meals rather than with them.\n**C. Sitting for long periods after eating.** Prolonged sitting reduces preload and should be avoided.\n**D. Warm rather than cold meals.** Cold rather than warm meals may help, so warm meals are the wrong way round.\n\nTrap: Warm meals are tempting as comforting, but cold rather than warm meals may help.\n\nReference · Hazzard 8e, ch. 45, pp. 668, 675.",
+    "explanation": "**For postprandial hypotension, a fall of 20 mm Hg or more within 2 hours, drugs are given between meals and small frequent protein and fat meals, walking after meals and cold meals may help.**\n\n**A. Small, frequent, higher-protein meals.** Her 28 mm Hg systolic drop 1 hour after lunch exceeds the postprandial hypotension threshold of at least 20 mm Hg within 2 hours of a meal. Smaller, frequent meals high in protein and fat blunt splanchnic blood pooling and gut-peptide vasodilation.\n**B. Taking antihypertensives with meals.** Antihypertensive drugs should be given between meals rather than with meals in postprandial hypotension. Dosing them alongside food compounds postmeal vasodilatory drops in systolic pressure.\n**C. Sitting for long periods after eating.** Prolonged sitting after eating reduces cardiac preload and worsens hypotension, so it should be avoided.\n**D. Warm rather than cold meals.** Cold rather than warm meals may reduce postprandial blood pressure drops, whereas warm meals worsen splanchnic vasodilation.\n\nTrap: Warm meals are tempting as comforting, but cold rather than warm meals may help.\n\nReference · Hazzard 8e, ch. 45, pp. 668, 675.",
     "ref": "Hazzard 8e, ch. 45, pp. 668, 675",
     "images": [],
     "topic": 4,
@@ -113421,28 +113421,28 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Small, frequent, higher-protein meals.** Small meals limit the pooling of blood in the splanchnic circulation after eating, so more blood returns to the heart and the pressure falls less."
+          "body": ". Small, frequent, higher-protein meals.** Her 28 mm Hg systolic drop 1 hour after lunch exceeds the postprandial hypotension threshold of at least 20 mm Hg within 2 hours of a meal. Smaller, frequent meals high in protein and fat blunt splanchnic blood pooling and gut-peptide vasodilation."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Taking antihypertensives with meals.** Antihypertensives are given between meals rather than with them."
+          "body": ". Taking antihypertensives with meals.** Antihypertensive drugs should be given between meals rather than with meals in postprandial hypotension. Dosing them alongside food compounds postmeal vasodilatory drops in systolic pressure."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Sitting for long periods after eating.** Prolonged sitting reduces preload and should be avoided."
+          "body": ". Sitting for long periods after eating.** Prolonged sitting after eating reduces cardiac preload and worsens hypotension, so it should be avoided."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Warm rather than cold meals.** Cold rather than warm meals may help, so warm meals are the wrong way round."
+          "body": ". Warm rather than cold meals.** Cold rather than warm meals may reduce postprandial blood pressure drops, whereas warm meals worsen splanchnic vasodilation."
         }
       ]
     ],
@@ -117099,7 +117099,7 @@
       0
     ],
     "t": "Hazzard",
-    "explanation": "**Resistance exercise is the cornerstone of sarcopenia treatment and adequate protein supports it, whereas no drugs are approved and hormone trials have been negative.**\n\n**A. Resistance exercise with nutritional and protein support.** Exercise is the cornerstone, and protein intake of 1 to 1.5 g/kg supports it.\n**B. Daily aerobic walking as the principal exercise intervention.** Walking will not have an impact on sarcopenia, unlike resistance exercise.\n**C. Growth hormone treatment to restore muscle strength and function.** Growth hormone trials were negative, and no drug is approved, unlike the proven value of exercise.\n**D. Vitamin D supplementation as the principal sarcopenia treatment.** Vitamin D has not improved muscle function, except possibly in severe deficiency.\n\nTrap: Vitamin D is tempting with weight loss, but it does not treat sarcopenia.\n\nReference · Hazzard 8e, ch. 49, p. 737.",
+    "explanation": "**Resistance exercise is the cornerstone of sarcopenia treatment and adequate protein supports it, whereas no drugs are approved and hormone trials have been negative.**\n\n**A. Resistance exercise with nutritional and protein support.** Supervised resistance exercise targeting upper and lower extremities at least twice weekly is the cornerstone of sarcopenia therapy, with objective gains requiring roughly 3 months. Protein targets of 1 to 1.2 g per kg of body weight daily in healthy older adults, and up to 1.5 g in disease, support muscle recovery.\n**B. Daily aerobic walking as the principal exercise intervention.** Usual cardiovascular exercise such as walking, swimming, dancing, or bicycling improves fitness but has no impact on sarcopenia itself.\n**C. Growth hormone treatment to restore muscle strength and function.** Growth hormone, testosterone, and other hormone trials have been negative for functional improvement in sarcopenia, and no pharmacologic therapy is approved.\n**D. Vitamin D supplementation as the principal sarcopenia treatment.** Vitamin D supplementation has not been shown to improve muscle function in sarcopenia overall. Benefit on muscle function is limited to patients with severe vitamin D deficiency.\n\nTrap: Vitamin D is tempting with weight loss, but it does not treat sarcopenia.\n\nReference · Hazzard 8e, ch. 49, p. 737.",
     "ref": "Hazzard 8e, ch. 49, p. 737",
     "images": [],
     "topic": 3,
@@ -117123,28 +117123,28 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Resistance exercise with nutritional and protein support.** Exercise is the cornerstone, and protein intake of 1 to 1.5 g/kg supports it."
+          "body": ". Resistance exercise with nutritional and protein support.** Supervised resistance exercise targeting upper and lower extremities at least twice weekly is the cornerstone of sarcopenia therapy, with objective gains requiring roughly 3 months. Protein targets of 1 to 1.2 g per kg of body weight daily in healthy older adults, and up to 1.5 g in disease, support muscle recovery."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Daily aerobic walking as the principal exercise intervention.** Walking will not have an impact on sarcopenia, unlike resistance exercise."
+          "body": ". Daily aerobic walking as the principal exercise intervention.** Usual cardiovascular exercise such as walking, swimming, dancing, or bicycling improves fitness but has no impact on sarcopenia itself."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Growth hormone treatment to restore muscle strength and function.** Growth hormone trials were negative, and no drug is approved, unlike the proven value of exercise."
+          "body": ". Growth hormone treatment to restore muscle strength and function.** Growth hormone, testosterone, and other hormone trials have been negative for functional improvement in sarcopenia, and no pharmacologic therapy is approved."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Vitamin D supplementation as the principal sarcopenia treatment.** Vitamin D has not improved muscle function, except possibly in severe deficiency."
+          "body": ". Vitamin D supplementation as the principal sarcopenia treatment.** Vitamin D supplementation has not been shown to improve muscle function in sarcopenia overall. Benefit on muscle function is limited to patients with severe vitamin D deficiency."
         }
       ]
     ],
@@ -119231,7 +119231,7 @@
       2
     ],
     "t": "Hazzard",
-    "explanation": "**Knee-extensor weakness raises the risk of knee osteoarthritis and its progression, and therapy with strengthening and neuromuscular training improves symptoms in two-thirds with advanced disease.**\n\n**A. Electrical nerve stimulation applied around the knee joint.** Electrical nerve stimulation is strongly recommended against for knee osteoarthritis, unlike strengthening and neuromuscular training.\n**B. Laterally wedged insoles for daily walking.** Wedged insoles have not shown clear benefit and are recommended against for the knee.\n**C. Supervised strengthening and neuromuscular training.** Strengthening and neuromuscular training improve symptoms in two-thirds of patients with advanced knee disease.\n**D. Arthroscopic debridement with joint lavage.** Most studies found debridement no better than placebo, so it is not recommended.\n\nTrap: Wedged insoles are tempting as a simple aid, but they have not shown clear benefit.\n\nReference · Hazzard 8e, ch. 52, pp. 780, 784, 786, 789, Figure 52-5.",
+    "explanation": "**Knee-extensor weakness raises the risk of knee osteoarthritis and its progression, and therapy with strengthening and neuromuscular training improves symptoms in two-thirds with advanced disease.**\n\n**A. Electrical nerve stimulation applied around the knee joint.** Transcutaneous electrical nerve stimulation is strongly recommended against for knee and hip osteoarthritis. It does not address her quadriceps weakness or functional joint instability.\n**B. Laterally wedged insoles for daily walking.** Medially and laterally wedged insoles are conditionally recommended against for knee osteoarthritis because trials have not shown clear efficacy or symptom benefit.\n**C. Supervised strengthening and neuromuscular training.** In advanced knee osteoarthritis, supervised physical therapy begins with mobilization and isometric quadriceps exercises, such as chair leg extensions and wall sits, before progressing to isotonic squats, wall slides, and leg presses. Pairing quadriceps strengthening with balance and neuromuscular exercises reduces arthritis-related symptoms and disability while improving joint stability.\n**D. Arthroscopic debridement with joint lavage.** Arthroscopic debridement and joint lavage show no superiority over placebo in most studies for knee osteoarthritis symptoms.\n\nTrap: Wedged insoles are tempting as a simple aid, but they have not shown clear benefit.\n\nReference · Hazzard 8e, ch. 52, pp. 780, 784, 786, 789, Figure 52-5.",
     "ref": "Hazzard 8e, ch. 52, pp. 780, 784, 786, 789, Figure 52-5",
     "images": [],
     "topic": 4,
@@ -119252,28 +119252,28 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Electrical nerve stimulation applied around the knee joint.** Electrical nerve stimulation is strongly recommended against for knee osteoarthritis, unlike strengthening and neuromuscular training."
+          "body": ". Electrical nerve stimulation applied around the knee joint.** Transcutaneous electrical nerve stimulation is strongly recommended against for knee and hip osteoarthritis. It does not address her quadriceps weakness or functional joint instability."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Laterally wedged insoles for daily walking.** Wedged insoles have not shown clear benefit and are recommended against for the knee."
+          "body": ". Laterally wedged insoles for daily walking.** Medially and laterally wedged insoles are conditionally recommended against for knee osteoarthritis because trials have not shown clear efficacy or symptom benefit."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Supervised strengthening and neuromuscular training.** Strengthening and neuromuscular training improve symptoms in two-thirds of patients with advanced knee disease."
+          "body": ". Supervised strengthening and neuromuscular training.** In advanced knee osteoarthritis, supervised physical therapy begins with mobilization and isometric quadriceps exercises, such as chair leg extensions and wall sits, before progressing to isotonic squats, wall slides, and leg presses. Pairing quadriceps strengthening with balance and neuromuscular exercises reduces arthritis-related symptoms and disability while improving joint stability."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Arthroscopic debridement with joint lavage.** Most studies found debridement no better than placebo, so it is not recommended."
+          "body": ". Arthroscopic debridement with joint lavage.** Arthroscopic debridement and joint lavage show no superiority over placebo in most studies for knee osteoarthritis symptoms."
         }
       ]
     ],
@@ -130855,7 +130855,7 @@
       3
     ],
     "t": "Hazzard",
-    "explanation": "**Amantadine reduces levodopa-induced dyskinesia through its antiglutamate action, but it can cause livedo reticularis, ankle edema, visual hallucinations and confusion.**\n\n**A. Entacapone, the inhibitor given with each levodopa dose.** Entacapone prolongs levodopa and can increase dyskinesia, whereas livedo reticularis is not one of its effects.\n**B. Rasagiline, the enzyme inhibitor for his off periods.** Rasagiline mildly potentiates levodopa, whereas livedo reticularis is not an effect of it.\n**C. Ropinirole, the dopamine agonist for his motor symptoms.** Agonists cause hallucinations and ankle edema, but the net-like leg mottling does not come from them.\n**D. Amantadine, the glutamate blocker added last.** Livedo reticularis with ankle edema, hallucinations and confusion is the typical adverse profile of amantadine.\n\nTrap: Ropinirole is tempting because agonists cause hallucinations and ankle edema, but the livedo reticularis points to amantadine.\n\nReference · Hazzard 8e, ch. 61, pp. 943–945.",
+    "explanation": "**Amantadine reduces levodopa-induced dyskinesia through its antiglutamate action, but it can cause livedo reticularis, ankle edema, visual hallucinations and confusion.**\n\n**A. Entacapone, the inhibitor given with each levodopa dose.** Entacapone inhibits catechol-O-methyltransferase to extend levodopa half-life and reduce off time, which can worsen peak-dose dyskinesia. It does not cause livedo reticularis or significant ankle edema.\n**B. Rasagiline, the enzyme inhibitor for his off periods.** Rasagiline inhibits monoamine oxidase type B to mildly potentiate levodopa and shorten daily off periods. It does not produce livedo reticularis or peripheral leg edema.\n**C. Ropinirole, the dopamine agonist for his motor symptoms.** Dopamine agonists such as ropinirole cause hallucinations, confusion, and ankle edema more often than levodopa. However, agonists do not produce purplish net-like livedo reticularis.\n**D. Amantadine, the glutamate blocker added last.** Amantadine blocks glutamate N-methyl-D-aspartate receptors at antidyskinetic doses of 300 to 400 mg daily to suppress levodopa-induced dyskinesia. Older adults frequently tolerate it poorly because it causes livedo reticularis, ankle edema, visual hallucinations, and confusion.\n\nTrap: Ropinirole is tempting because agonists cause hallucinations and ankle edema, but the livedo reticularis points to amantadine.\n\nReference · Hazzard 8e, ch. 61, pp. 943–945.",
     "ref": "Hazzard 8e, ch. 61, pp. 943–945",
     "images": [],
     "topic": 40,
@@ -130876,28 +130876,28 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Entacapone, the inhibitor given with each levodopa dose.** Entacapone prolongs levodopa and can increase dyskinesia, whereas livedo reticularis is not one of its effects."
+          "body": ". Entacapone, the inhibitor given with each levodopa dose.** Entacapone inhibits catechol-O-methyltransferase to extend levodopa half-life and reduce off time, which can worsen peak-dose dyskinesia. It does not cause livedo reticularis or significant ankle edema."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Rasagiline, the enzyme inhibitor for his off periods.** Rasagiline mildly potentiates levodopa, whereas livedo reticularis is not an effect of it."
+          "body": ". Rasagiline, the enzyme inhibitor for his off periods.** Rasagiline inhibits monoamine oxidase type B to mildly potentiate levodopa and shorten daily off periods. It does not produce livedo reticularis or peripheral leg edema."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Ropinirole, the dopamine agonist for his motor symptoms.** Agonists cause hallucinations and ankle edema, but the net-like leg mottling does not come from them."
+          "body": ". Ropinirole, the dopamine agonist for his motor symptoms.** Dopamine agonists such as ropinirole cause hallucinations, confusion, and ankle edema more often than levodopa. However, agonists do not produce purplish net-like livedo reticularis."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Amantadine, the glutamate blocker added last.** Livedo reticularis with ankle edema, hallucinations and confusion is the typical adverse profile of amantadine."
+          "body": ". Amantadine, the glutamate blocker added last.** Amantadine blocks glutamate N-methyl-D-aspartate receptors at antidyskinetic doses of 300 to 400 mg daily to suppress levodopa-induced dyskinesia. Older adults frequently tolerate it poorly because it causes livedo reticularis, ankle edema, visual hallucinations, and confusion."
         }
       ]
     ],
@@ -135746,7 +135746,7 @@
       2
     ],
     "t": "AGS Beers 2023",
-    "explanation": "**Lithium with angiotensin-converting enzyme inhibitors, receptor blockers or neprilysin inhibitors, and lithium with loop diuretics, both increase the risk of lithium toxicity, so they are avoided or levels are monitored.**\n\n**A. Faster lithium loss needing a higher dose.** The risk is toxicity from higher levels, rather than loss of lithium effect.\n**B. High potassium with chronic kidney disease present.** High potassium follows renin-angiotensin blockers with potassium-sparing drugs, rather than lithium pairings.\n**C. Lithium toxicity needing avoidance or levels.** Both pairings raise lithium toward toxicity, so they are avoided or used with level checks.\n**D. Urinary incontinence in older women.** Incontinence follows alpha-1 blockers with loop diuretics in women, rather than lithium pairings.\n\nTrap: High potassium is tempting as the familiar blocker interaction, but the lithium danger is toxicity.\n\nReference · AGS Beers Criteria 2023, J Am Geriatr Soc 2023;71, Table 5.",
+    "explanation": "**Renin-angiotensin system blockers and loop diuretics share a strong interaction warning with lithium because both raise the risk of lithium toxicity.**\n\n**A. Faster lithium loss needing a higher dose.** Both renin-angiotensin system blockers and loop diuretics reduce lithium clearance and elevate serum levels rather than accelerating lithium loss.\n**B. High potassium with chronic kidney disease present.** Hyperkalemia is the shared interaction when two renin-angiotensin system inhibitors or a renin-angiotensin blocker plus a potassium-sparing diuretic are combined in stage 3a or higher chronic kidney disease.\n**C. Lithium toxicity needing avoidance or levels.** Co-prescribing lithium with angiotensin-converting enzyme inhibitors, receptor blockers, neprilysin inhibitors, or loop diuretics reduces renal lithium clearance and raises serum lithium levels. Because toxicity risk increases markedly with either pairing, both combinations carry a strong recommendation to avoid or monitor lithium concentrations closely.\n**D. Urinary incontinence in older women.** Urinary incontinence in older women is the shared interaction of nonselective peripheral alpha-1 blockers combined with loop diuretics.\n\nTrap: High potassium is tempting as the familiar blocker interaction, but the lithium danger is toxicity.\n\nReference · AGS Beers Criteria 2023, J Am Geriatr Soc 2023;71, Table 5.",
     "ref": "AGS Beers Criteria 2023, J Am Geriatr Soc 2023;71, Table 5",
     "images": [],
     "topic": 8,
@@ -135767,34 +135767,34 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Faster lithium loss needing a higher dose.** The risk is toxicity from higher levels, rather than loss of lithium effect."
+          "body": ". Faster lithium loss needing a higher dose.** Both renin-angiotensin system blockers and loop diuretics reduce lithium clearance and elevate serum levels rather than accelerating lithium loss."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". High potassium with chronic kidney disease present.** High potassium follows renin-angiotensin blockers with potassium-sparing drugs, rather than lithium pairings."
+          "body": ". High potassium with chronic kidney disease present.** Hyperkalemia is the shared interaction when two renin-angiotensin system inhibitors or a renin-angiotensin blocker plus a potassium-sparing diuretic are combined in stage 3a or higher chronic kidney disease."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Lithium toxicity needing avoidance or levels.** Both pairings raise lithium toward toxicity, so they are avoided or used with level checks."
+          "body": ". Lithium toxicity needing avoidance or levels.** Co-prescribing lithium with angiotensin-converting enzyme inhibitors, receptor blockers, neprilysin inhibitors, or loop diuretics reduces renal lithium clearance and raises serum lithium levels. Because toxicity risk increases markedly with either pairing, both combinations carry a strong recommendation to avoid or monitor lithium concentrations closely."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Urinary incontinence in older women.** Incontinence follows alpha-1 blockers with loop diuretics in women, rather than lithium pairings."
+          "body": ". Urinary incontinence in older women.** Urinary incontinence in older women is the shared interaction of nonselective peripheral alpha-1 blockers combined with loop diuretics."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Lithium with angiotensin-converting enzyme inhibitors, receptor blockers or neprilysin inhibitors, and lithium with loop diuretics, both increase the risk of lithium toxicity, so they are avoided or levels are monitored.**\n"
+        "text": "**Renin-angiotensin system blockers and loop diuretics share a strong interaction warning with lithium because both raise the risk of lithium toxicity.**\n"
       },
       {
         "options": [
@@ -149024,7 +149024,7 @@
       3
     ],
     "t": "Hazzard",
-    "explanation": "**Beta-blockers can interfere with counterregulation of hypoglycemia, so after a heart attack the beta-blocker stays and insulin or sulfonylureas are replaced by other drugs where possible.**\n\n**A. Stop metoprolol, as it masks and prolongs lows.** Beta-blockers have substantial benefit after myocardial infarction, so the glucose drugs change instead.\n**B. Keep her current drugs, as beta-blockers do not affect lows.** Beta-blockers can interfere with counterregulation of lows, so the current combination carries risk.\n**C. Keep metoprolol and raise glipizide to spare insulin.** A sulfonylurea with a beta-blocker is the combination to avoid, so raising it adds risk.\n**D. Keep metoprolol; move to drugs with low hypoglycemia risk.** Other glucose-lowering drugs are used where possible to avoid combining insulin or a sulfonylurea with the beta-blocker.\n\nTrap: Masked and prolonged lows are tempting reasons to stop metoprolol, but its benefit after infarction is substantial, whereas the glucose drugs can change.\n\nReference · Hazzard 8e, ch. 99, p. 1584.",
+    "explanation": "**Beta-blockers can interfere with counterregulation of hypoglycemia, so after a heart attack the beta-blocker stays and insulin or sulfonylureas are replaced by other drugs where possible.**\n\n**A. Stop metoprolol, as it masks and prolongs lows.** Stopping metoprolol would forfeit its substantial post-myocardial infarction survival and cardioprotective benefit. Instead, the glucose-lowering regimen is adjusted to avoid hypoglycemia-prone drugs.\n**B. Keep her current drugs, as beta-blockers do not affect lows.** Beta-blockers interfere with sympathoadrenal catecholamine counterregulation during hypoglycemia, while aging and type 2 diabetes already blunt protective glucagon and growth hormone responses.\n**C. Keep metoprolol and raise glipizide to spare insulin.** Combining a sulfonylurea such as glipizide or insulin with a beta-blocker is the high-risk pairing to avoid because emergency visits for hypoglycemia are nearly three times higher at age 75 and older.\n**D. Keep metoprolol; move to drugs with low hypoglycemia risk.** Given the strong cardiovascular benefit of metoprolol after myocardial infarction, the beta-blocker stays while insulin or sulfonylureas are replaced by agents with low hypoglycemia risk where possible.\n\nTrap: Masked and prolonged lows are tempting reasons to stop metoprolol, but its benefit after infarction is substantial, whereas the glucose drugs can change.\n\nReference · Hazzard 8e, ch. 99, p. 1584.",
     "ref": "Hazzard 8e, ch. 99, p. 1584",
     "images": [],
     "topic": 8,
@@ -149045,28 +149045,28 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Stop metoprolol, as it masks and prolongs lows.** Beta-blockers have substantial benefit after myocardial infarction, so the glucose drugs change instead."
+          "body": ". Stop metoprolol, as it masks and prolongs lows.** Stopping metoprolol would forfeit its substantial post-myocardial infarction survival and cardioprotective benefit. Instead, the glucose-lowering regimen is adjusted to avoid hypoglycemia-prone drugs."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Keep her current drugs, as beta-blockers do not affect lows.** Beta-blockers can interfere with counterregulation of lows, so the current combination carries risk."
+          "body": ". Keep her current drugs, as beta-blockers do not affect lows.** Beta-blockers interfere with sympathoadrenal catecholamine counterregulation during hypoglycemia, while aging and type 2 diabetes already blunt protective glucagon and growth hormone responses."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Keep metoprolol and raise glipizide to spare insulin.** A sulfonylurea with a beta-blocker is the combination to avoid, so raising it adds risk."
+          "body": ". Keep metoprolol and raise glipizide to spare insulin.** Combining a sulfonylurea such as glipizide or insulin with a beta-blocker is the high-risk pairing to avoid because emergency visits for hypoglycemia are nearly three times higher at age 75 and older."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Keep metoprolol; move to drugs with low hypoglycemia risk.** Other glucose-lowering drugs are used where possible to avoid combining insulin or a sulfonylurea with the beta-blocker."
+          "body": ". Keep metoprolol; move to drugs with low hypoglycemia risk.** Given the strong cardiovascular benefit of metoprolol after myocardial infarction, the beta-blocker stays while insulin or sulfonylureas are replaced by agents with low hypoglycemia risk where possible."
         }
       ]
     ],
@@ -152431,7 +152431,7 @@
       0
     ],
     "t": "Hazzard",
-    "explanation": "**Empirical therapy of prosthetic device infection is not recommended unless there is an overt justification such as sepsis, because a stable patient has time for cultures off antibiotics.**\n\n**A. Obtain cultures off antibiotics and base therapy on the results.** In a stable patient there is almost always time to obtain cultures and base treatment on them.\n**B. Obtain cultures and start empirical vancomycin plus a carbapenem.** Vancomycin with a carbapenem is for the rare prosthetic infection with sepsis.\n**C. Start empirical antistaphylococcal therapy to cover skin flora.** Staphylococci predominate, but empirical therapy spoils the cultures that should guide treatment, rather than helping.\n**D. Begin oral suppressive antibiotics while planning joint removal.** Long-term suppression follows aspiration and intravenous antibiotics only when cure is not the goal.\n\nTrap: Antistaphylococcal cover is tempting because staphylococci predominate, but cultures come first.\n\nReference · Hazzard 8e, ch. 104, pp. 1673–1674, Table 104-1.",
+    "explanation": "**Empirical therapy of prosthetic device infection is not recommended unless there is an overt justification such as sepsis, because a stable patient has time for cultures off antibiotics.**\n\n**A. Obtain cultures off antibiotics and base therapy on the results.** Because his blood pressure, lactate, and temperature indicate a clinically stable prosthetic joint infection without sepsis, cultures should be obtained off antibiotics first. Basing therapy on culture data avoids missing nonstaphylococcal pathogens such as gastrointestinal or genitourinary bacteremia.\n**B. Obtain cultures and start empirical vancomycin plus a carbapenem.** Empirical vancomycin plus a carbapenem or piperacillin-tazobactam is reserved for the rare prosthetic joint infection presenting with sepsis.\n**C. Start empirical antistaphylococcal therapy to cover skin flora.** Although skin staphylococci predominate in prosthetic joint infections, starting empirical antistaphylococcal therapy compromises culture sensitivity.\n**D. Begin oral suppressive antibiotics while planning joint removal.** Long-term oral antibiotic suppression after aspiration and intravenous therapy is used only when cure is unachievable due to limited ambulation, high surgical risk, or short life expectancy.\n\nTrap: Antistaphylococcal cover is tempting because staphylococci predominate, but cultures come first.\n\nReference · Hazzard 8e, ch. 104, pp. 1673–1674, Table 104-1.",
     "ref": "Hazzard 8e, ch. 104, pp. 1673–1674, Table 104-1",
     "images": [],
     "topic": 27,
@@ -152452,28 +152452,28 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Obtain cultures off antibiotics and base therapy on the results.** In a stable patient there is almost always time to obtain cultures and base treatment on them."
+          "body": ". Obtain cultures off antibiotics and base therapy on the results.** Because his blood pressure, lactate, and temperature indicate a clinically stable prosthetic joint infection without sepsis, cultures should be obtained off antibiotics first. Basing therapy on culture data avoids missing nonstaphylococcal pathogens such as gastrointestinal or genitourinary bacteremia."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Obtain cultures and start empirical vancomycin plus a carbapenem.** Vancomycin with a carbapenem is for the rare prosthetic infection with sepsis."
+          "body": ". Obtain cultures and start empirical vancomycin plus a carbapenem.** Empirical vancomycin plus a carbapenem or piperacillin-tazobactam is reserved for the rare prosthetic joint infection presenting with sepsis."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Start empirical antistaphylococcal therapy to cover skin flora.** Staphylococci predominate, but empirical therapy spoils the cultures that should guide treatment, rather than helping."
+          "body": ". Start empirical antistaphylococcal therapy to cover skin flora.** Although skin staphylococci predominate in prosthetic joint infections, starting empirical antistaphylococcal therapy compromises culture sensitivity."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Begin oral suppressive antibiotics while planning joint removal.** Long-term suppression follows aspiration and intravenous antibiotics only when cure is not the goal."
+          "body": ". Begin oral suppressive antibiotics while planning joint removal.** Long-term oral antibiotic suppression after aspiration and intravenous therapy is used only when cure is unachievable due to limited ambulation, high surgical risk, or short life expectancy."
         }
       ]
     ],
@@ -161579,7 +161579,7 @@
       0
     ],
     "t": "Hazzard",
-    "explanation": "**Liquid stool leaking around hard rectal stool is overflow incontinence from impaction.** A firm, large rectal impaction is evacuated manually before enemas or suppositories, and the rest of the clearance and a maintenance regimen are then tailored to the patient.\n\n**A. Evacuate the rectum manually, then tailor clearance.** Manual disimpaction removes the cause of the overflow; enemas or suppositories and a bowel regimen follow as needed.\n**B. Replace docusate with bisacodyl suppositories alone.** Suppositories are inserted after manual evacuation of a firm, large impaction, not as a stand-alone first step.\n**C. Add dietary fiber and continue the docusate.** Fiber prevents constipation but does not clear an existing impaction, and docusate has little or no laxative action.\n**D. Increase the docusate dose and monitor frequency.** Docusate has no effect on colonic motility even at 300 mg/day.\n\nTrap: Bisacodyl suppositories alone tempt as a direct rectal treatment, but they follow manual evacuation of a firm, large impaction.\n\nReference · Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 87, pp. 1363, 1376, 1379, Figure 87-6",
+    "explanation": "**Liquid stool leaking around hard rectal stool is overflow incontinence from impaction. A firm, large rectal impaction is evacuated manually before enemas or suppositories.**\n\n**A. Evacuate the rectum manually, then tailor clearance.** Liquid stool leaking around a large hard rectal mass is overflow incontinence from impaction, requiring manual disimpaction first with local anesthetic gel if needed. Once evacuated, enemas or suppositories and a tailored maintenance bowel regimen prevent recurrence.\n**B. Replace docusate with bisacodyl suppositories alone.** Suppositories are inserted only after manual evacuation of a firm, large rectal impaction rather than as a stand-alone initial step.\n**C. Add dietary fiber and continue the docusate.** Dietary fiber helps prevent chronic constipation in mobile patients with adequate fluid intake, but adding fiber will not clear an established fecal impaction. Continuing docusate also adds no effective laxative action.\n**D. Increase the docusate dose and monitor frequency.** Her current docusate dose of 100 mg twice daily totals 200 mg daily, yet docusate has no effect on colonic motility even at 300 mg per day.\n\nTrap: Bisacodyl suppositories alone tempt as a direct rectal treatment, but they follow manual evacuation of a firm, large impaction.\n\nReference · Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 87, pp. 1363, 1376, 1379, Figure 87-6",
     "ref": "Hazzard 8e · pp. 1378–1379, Table 87-11 and Figure 87-6",
     "images": [],
     "topic": 12,
@@ -161602,34 +161602,34 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Evacuate the rectum manually, then tailor clearance.** Manual disimpaction removes the cause of the overflow; enemas or suppositories and a bowel regimen follow as needed."
+          "body": ". Evacuate the rectum manually, then tailor clearance.** Liquid stool leaking around a large hard rectal mass is overflow incontinence from impaction, requiring manual disimpaction first with local anesthetic gel if needed. Once evacuated, enemas or suppositories and a tailored maintenance bowel regimen prevent recurrence."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Replace docusate with bisacodyl suppositories alone.** Suppositories are inserted after manual evacuation of a firm, large impaction, not as a stand-alone first step."
+          "body": ". Replace docusate with bisacodyl suppositories alone.** Suppositories are inserted only after manual evacuation of a firm, large rectal impaction rather than as a stand-alone initial step."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Add dietary fiber and continue the docusate.** Fiber prevents constipation but does not clear an existing impaction, and docusate has little or no laxative action."
+          "body": ". Add dietary fiber and continue the docusate.** Dietary fiber helps prevent chronic constipation in mobile patients with adequate fluid intake, but adding fiber will not clear an established fecal impaction. Continuing docusate also adds no effective laxative action."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Increase the docusate dose and monitor frequency.** Docusate has no effect on colonic motility even at 300 mg/day."
+          "body": ". Increase the docusate dose and monitor frequency.** Her current docusate dose of 100 mg twice daily totals 200 mg daily, yet docusate has no effect on colonic motility even at 300 mg per day."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Liquid stool leaking around hard rectal stool is overflow incontinence from impaction.** A firm, large rectal impaction is evacuated manually before enemas or suppositories, and the rest of the clearance and a maintenance regimen are then tailored to the patient.\n"
+        "text": "**Liquid stool leaking around hard rectal stool is overflow incontinence from impaction. A firm, large rectal impaction is evacuated manually before enemas or suppositories.**\n"
       },
       {
         "options": [
@@ -176617,7 +176617,7 @@
       3
     ],
     "t": "Hazzard",
-    "explanation": "**Influenza predisposes to Streptococcus pneumoniae or Staphylococcus aureus infection, most often bacterial pneumonia, and secondary bacterial pneumonia can follow apparent recovery with a return of fever and pulmonary symptoms.** Pneumococcus causes 20% to 65% of pneumonias overall.\n\n**A. Escherichia coli and Enterococcus faecalis.** Enteric gram-negative bacilli such as Escherichia coli lead in hospital-acquired pneumonia, whereas influenza predisposes to pneumococcus and Staphylococcus aureus.\n**B. Pseudomonas aeruginosa and Klebsiella pneumoniae.** Pseudomonas and Klebsiella are leading causes of hospital-acquired pneumonia, not the bacteria that influenza predisposes to.\n**C. Mycoplasma pneumoniae and Chlamydophila pneumoniae.** Atypical organisms such as Mycoplasma and Chlamydophila become less frequent with age, and they are not the bacteria influenza predisposes to.\n**D. Streptococcus pneumoniae and Staphylococcus aureus.** Influenza predisposes to these two organisms, and her fever returning after initial recovery fits a secondary bacterial pneumonia.\n\nTrap: Mycoplasma and Chlamydophila tempt as respiratory organisms, but atypical organisms become less frequent with age, and influenza predisposes to pneumococcus and Staphylococcus aureus.\n\nReference · Hazzard 8e, pp. 1681, 1734; Harrison 22e, p. 1547.",
+    "explanation": "**Influenza predisposes to Streptococcus pneumoniae or Staphylococcus aureus infection, most often bacterial pneumonia, and secondary bacterial pneumonia can follow apparent recovery with a return of fever and pulmonary symptoms.**\n\n**A. Escherichia coli and Enterococcus faecalis.** Enteric gram-negative bacilli such as Escherichia coli are leading causes of hospital-acquired pneumonia developing more than 48 hours after admission or within 10 to 14 days of discharge. They are not the typical organisms complicating influenza recovery.\n**B. Pseudomonas aeruginosa and Klebsiella pneumoniae.** Pseudomonas aeruginosa and Klebsiella pneumoniae predominate in hospital-acquired pneumonia, especially with late-onset stay beyond 5 days or multidrug-resistant risk factors. Post-influenza pneumonia instead requires gram-positive coverage for Streptococcus pneumoniae and Staphylococcus aureus.\n**C. Mycoplasma pneumoniae and Chlamydophila pneumoniae.** Atypical organisms such as Mycoplasma pneumoniae and Chlamydophila pneumoniae decrease in frequency with advancing age. Moreover, they do not explain biphasic secondary bacterial pneumonia after influenza.\n**D. Streptococcus pneumoniae and Staphylococcus aureus.** Influenza damages respiratory epithelium and destroys ciliary clearance, predisposing to secondary bacterial pneumonia with Streptococcus pneumoniae or Staphylococcus aureus. Her biphasic fever recurrence on day 6 with a new lobar infiltrate fits this complication.\n\nTrap: Mycoplasma and Chlamydophila tempt as respiratory organisms, but atypical organisms become less frequent with age, and influenza predisposes to pneumococcus and Staphylococcus aureus.\n\nReference · Hazzard 8e, pp. 1681, 1734; Harrison 22e, p. 1547.",
     "ref": "Hazzard 8e, pp. 1681, 1734; Harrison 22e, p. 1547",
     "images": [],
     "topic": 27,
@@ -176639,34 +176639,34 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Escherichia coli and Enterococcus faecalis.** Enteric gram-negative bacilli such as Escherichia coli lead in hospital-acquired pneumonia, whereas influenza predisposes to pneumococcus and Staphylococcus aureus."
+          "body": ". Escherichia coli and Enterococcus faecalis.** Enteric gram-negative bacilli such as Escherichia coli are leading causes of hospital-acquired pneumonia developing more than 48 hours after admission or within 10 to 14 days of discharge. They are not the typical organisms complicating influenza recovery."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Pseudomonas aeruginosa and Klebsiella pneumoniae.** Pseudomonas and Klebsiella are leading causes of hospital-acquired pneumonia, not the bacteria that influenza predisposes to."
+          "body": ". Pseudomonas aeruginosa and Klebsiella pneumoniae.** Pseudomonas aeruginosa and Klebsiella pneumoniae predominate in hospital-acquired pneumonia, especially with late-onset stay beyond 5 days or multidrug-resistant risk factors. Post-influenza pneumonia instead requires gram-positive coverage for Streptococcus pneumoniae and Staphylococcus aureus."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Mycoplasma pneumoniae and Chlamydophila pneumoniae.** Atypical organisms such as Mycoplasma and Chlamydophila become less frequent with age, and they are not the bacteria influenza predisposes to."
+          "body": ". Mycoplasma pneumoniae and Chlamydophila pneumoniae.** Atypical organisms such as Mycoplasma pneumoniae and Chlamydophila pneumoniae decrease in frequency with advancing age. Moreover, they do not explain biphasic secondary bacterial pneumonia after influenza."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Streptococcus pneumoniae and Staphylococcus aureus.** Influenza predisposes to these two organisms, and her fever returning after initial recovery fits a secondary bacterial pneumonia."
+          "body": ". Streptococcus pneumoniae and Staphylococcus aureus.** Influenza damages respiratory epithelium and destroys ciliary clearance, predisposing to secondary bacterial pneumonia with Streptococcus pneumoniae or Staphylococcus aureus. Her biphasic fever recurrence on day 6 with a new lobar infiltrate fits this complication."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Influenza predisposes to Streptococcus pneumoniae or Staphylococcus aureus infection, most often bacterial pneumonia, and secondary bacterial pneumonia can follow apparent recovery with a return of fever and pulmonary symptoms.** Pneumococcus causes 20% to 65% of pneumonias overall.\n"
+        "text": "**Influenza predisposes to Streptococcus pneumoniae or Staphylococcus aureus infection, most often bacterial pneumonia, and secondary bacterial pneumonia can follow apparent recovery with a return of fever and pulmonary symptoms.**\n"
       },
       {
         "options": [
@@ -179569,7 +179569,7 @@
       1
     ],
     "t": "2021-Dec-Subspec",
-    "explanation": "**Negative antinuclear antibodies are compatible with polymyalgia rheumatica. No single laboratory result confirms it.**\n\n**A. rheumatoid factor חיובי.** This raises the possibility of late-onset rheumatoid arthritis.\n**B. ANA שלילי.** This is the usual pattern, although a negative result cannot confirm the diagnosis.\n**C. ב- EMG סימנים אופייניים של inflammatory myopathy.** Such changes are unusual and warrant evaluation for a primary muscle disorder.\n**D. אנמיה מיקרוציטית.** The associated anemia is typically normocytic and normochromic.\n\nTrap: Inflammatory muscle findings sound plausible in a painful girdle syndrome but should prompt consideration of myopathy.\n\nReference · Hazzard 8e, Ch. 100, p. 1601.",
+    "explanation": "**Negative antinuclear antibodies are compatible with polymyalgia rheumatica. No single laboratory result confirms it.**\n\n**A. rheumatoid factor חיובי.** Rheumatoid factor is typically negative in polymyalgia rheumatica, so a positive result raises suspicion for late-onset rheumatoid arthritis.\n**B. ANA שלילי.** Antinuclear antibody testing is negative in polymyalgia rheumatica and fits the clinical diagnosis alongside elevated acute-phase reactants.\n**C. ב- EMG סימנים אופייניים של inflammatory myopathy.** Electromyographic signs of inflammatory myopathy occur only rarely here and do not establish the diagnosis. Instead, they prompt exclusion of a primary muscle disorder, whereas creatine kinase levels remain normal in polymyalgia rheumatica.\n**D. אנמיה מיקרוציטית.** Active polymyalgia rheumatica causes normochromic, normocytic anemia in two-thirds of patients rather than microcytosis. His mean corpuscular volume of 65 is microcytic and argues against attributing the anemia to this condition.\n\nTrap: Inflammatory muscle findings sound plausible in a painful girdle syndrome but should prompt consideration of myopathy.\n\nReference · Hazzard 8e, Ch. 100, p. 1601.",
     "ref": "Hazzard 7e · p. 1849-1850",
     "images": [],
     "topic": 54,
@@ -179592,28 +179592,28 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". rheumatoid factor חיובי.** This raises the possibility of late-onset rheumatoid arthritis."
+          "body": ". rheumatoid factor חיובי.** Rheumatoid factor is typically negative in polymyalgia rheumatica, so a positive result raises suspicion for late-onset rheumatoid arthritis."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". ANA שלילי.** This is the usual pattern, although a negative result cannot confirm the diagnosis."
+          "body": ". ANA שלילי.** Antinuclear antibody testing is negative in polymyalgia rheumatica and fits the clinical diagnosis alongside elevated acute-phase reactants."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". ב- EMG סימנים אופייניים של inflammatory myopathy.** Such changes are unusual and warrant evaluation for a primary muscle disorder."
+          "body": ". ב- EMG סימנים אופייניים של inflammatory myopathy.** Electromyographic signs of inflammatory myopathy occur only rarely here and do not establish the diagnosis. Instead, they prompt exclusion of a primary muscle disorder, whereas creatine kinase levels remain normal in polymyalgia rheumatica."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". אנמיה מיקרוציטית.** The associated anemia is typically normocytic and normochromic."
+          "body": ". אנמיה מיקרוציטית.** Active polymyalgia rheumatica causes normochromic, normocytic anemia in two-thirds of patients rather than microcytosis. His mean corpuscular volume of 65 is microcytic and argues against attributing the anemia to this condition."
         }
       ]
     ],
@@ -180786,7 +180786,7 @@
       2
     ],
     "t": "2021-Dec-Subspec",
-    "explanation": "**Long-term proton pump inhibitor use has been associated with hip, wrist and spine fractures, especially with multiple daily doses and prolonged therapy.**\n\n**A. עליה בסיכון לטרנספורמציה נאופלסטית של Barrett esophagus.** No evidence shows more neoplastic change in Barrett esophagus, and observational data suggest lower risk.\n**B. עליה בספיגה של מגנזיום.** Long-term use is linked to magnesium deficiency, rather than increased absorption.\n**C. עליה בשכיחות שברי צוואר ירך.** Hip, wrist and spine fractures are associated with long-term use, especially at multiple daily doses.\n**D. עליה בתחלואה בשפעת.** The recognized infectious harms of antisecretory drugs involve lower gastrointestinal tract infections, mainly Salmonella species and Clostridium difficile. Its long-term harms include fractures, vitamin B12 deficiency and magnesium deficiency.\n\nTrap: Increased magnesium absorption is tempting because magnesium does change, but long-term use lowers it.\n\nReference · Hazzard 8e, ch. 85, pp. 1322–1323.",
+    "explanation": "**Long-term proton pump inhibitor use has been associated with hip, wrist and spine fractures, especially with multiple daily doses and prolonged therapy.**\n\n**A. עליה בסיכון לטרנספורמציה נאופלסטית של Barrett esophagus.** No evidence links long-term proton pump inhibitor therapy to higher neoplastic transformation in Barrett esophagus. Instead, a meta-analysis of observational studies found reduced risk of esophageal adenocarcinoma or high-grade dysplasia.\n**B. עליה בספיגה של מגנזיום.** Long-term therapy is linked to subclinical magnesium deficiency rather than increased absorption, prompting recommendations to monitor serum magnesium.\n**C. עליה בשכיחות שברי צוואר ירך.** Hypochlorhydria impairs calcium absorption and proton pump inhibitors also inhibit osteoclastic vacuolar proton pumps, altering bone remodeling. Fracture risk at the hip, wrist, and spine rises particularly with multiple daily doses and therapy lasting 1 year or longer.\n**D. עליה בתחלואה בשפעת.** Meta-analyses show no increased hospitalization risk for community-acquired pneumonia with long-term antisecretory therapy, and influenza is not a recognized harm. Instead, lower-gastrointestinal bacterial infections rise, with a threefold higher risk of bacterial diarrhea (mainly Salmonella) and double the risk of Clostridioides difficile.\n\nTrap: Increased magnesium absorption is tempting because magnesium does change, but long-term use lowers it.\n\nReference · Hazzard 8e, ch. 85, pp. 1322–1323.",
     "ref": "Hazzard 7e · p. 1366-1367",
     "images": [],
     "topic": 8,
@@ -180809,28 +180809,28 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". עליה בסיכון לטרנספורמציה נאופלסטית של Barrett esophagus.** No evidence shows more neoplastic change in Barrett esophagus, and observational data suggest lower risk."
+          "body": ". עליה בסיכון לטרנספורמציה נאופלסטית של Barrett esophagus.** No evidence links long-term proton pump inhibitor therapy to higher neoplastic transformation in Barrett esophagus. Instead, a meta-analysis of observational studies found reduced risk of esophageal adenocarcinoma or high-grade dysplasia."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". עליה בספיגה של מגנזיום.** Long-term use is linked to magnesium deficiency, rather than increased absorption."
+          "body": ". עליה בספיגה של מגנזיום.** Long-term therapy is linked to subclinical magnesium deficiency rather than increased absorption, prompting recommendations to monitor serum magnesium."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". עליה בשכיחות שברי צוואר ירך.** Hip, wrist and spine fractures are associated with long-term use, especially at multiple daily doses."
+          "body": ". עליה בשכיחות שברי צוואר ירך.** Hypochlorhydria impairs calcium absorption and proton pump inhibitors also inhibit osteoclastic vacuolar proton pumps, altering bone remodeling. Fracture risk at the hip, wrist, and spine rises particularly with multiple daily doses and therapy lasting 1 year or longer."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". עליה בתחלואה בשפעת.** The recognized infectious harms of antisecretory drugs involve lower gastrointestinal tract infections, mainly Salmonella species and Clostridium difficile. Its long-term harms include fractures, vitamin B12 deficiency and magnesium deficiency."
+          "body": ". עליה בתחלואה בשפעת.** Meta-analyses show no increased hospitalization risk for community-acquired pneumonia with long-term antisecretory therapy, and influenza is not a recognized harm. Instead, lower-gastrointestinal bacterial infections rise, with a threefold higher risk of bacterial diarrhea (mainly Salmonella) and double the risk of Clostridioides difficile."
         }
       ]
     ],
@@ -187340,7 +187340,7 @@
       2
     ],
     "t": "2022-Jun-Subspec",
-    "explanation": "**Advanced dementia and dependence for basic care place this patient in the very complex health group. The 2020 targets allow higher glucose to limit hypoglycemia and treatment burden.**\n\n**A. סוכר בצום 90-130 מ\"ג/ד\"ל, יעד המוגלובין מסוכר מתחת ל- 7.5%.** These targets suit people with intact cognition and function and few chronic conditions.\n**B. סוכר בצום 90-150 מ\"ג/ד\"ל, יעד המוגלובין מסוכר מתחת ל- 8.0%.** The intermediate group includes mild to moderate cognitive impairment or dependence in instrumental activities.\n**C. סוכר בצום 100-180 מ\"ג/ד\"ל, יעד המוגלובין מסוכר מתחת ל- 8.5%.** Moderate to severe cognitive impairment or dependence in at least two basic activities supports this wider fasting range and glycated hemoglobin ceiling.\n**D. סוכר בצום 100-220 מ\"ג/ד\"ל, יעד המוגלובין מסוכרר מתחת ל- 9.5%.** Both upper limits are excessive. Sustained hyperglycemia can cause dehydration and acute complications.\n\nTrap: The many chronic illnesses suggest the intermediate group until the extent of help with basic activities is considered.\n\nReference · American Diabetes Association, Standards of Medical Care in Diabetes 2020, p. S155, Table 12.1.",
+    "explanation": "**Advanced dementia and dependence for basic care place this patient in the very complex health group. The 2020 targets allow higher glucose to limit hypoglycemia and treatment burden.**\n\n**A. סוכר בצום 90-130 מ\"ג/ד\"ל, יעד המוגלובין מסוכר מתחת ל- 7.5%.** Fasting glucose of 90 to 130 mg/dL and glycated hemoglobin below 7.5% apply to healthy older adults with few chronic illnesses, intact cognition and function, and longer remaining life expectancy. His advanced dementia and functional dependence preclude strict targets.\n**B. סוכר בצום 90-150 מ\"ג/ד\"ל, יעד המוגלובין מסוכר מתחת ל- 8.0%.** A fasting range of 90 to 150 mg/dL and glycated hemoglobin below 8.0% fit the complex/intermediate group with multiple chronic illnesses, two or more instrumental activity impairments, or mild-to-moderate cognitive impairment. Advanced dementia and basic-care dependence place him in a higher tier.\n**C. סוכר בצום 100-180 מ\"ג/ד\"ל, יעד המוגלובין מסוכר מתחת ל- 8.5%.** Moderate-to-severe cognitive impairment or two or more basic-activity dependencies define the very complex/poor-health tier because limited life expectancy makes strict control uncertain. This tier targets fasting glucose of 100 to 180 mg/dL and glycated hemoglobin below 8.5%.\n**D. סוכר בצום 100-220 מ\"ג/ד\"ל, יעד המוגלובין מסוכרר מתחת ל- 9.5%.** Glycated hemoglobin ceilings above 8.5% are not recommended because they expose patients to frequent hyperglycemia. Sustained high glucose precipitates glycosuria, dehydration, hyperglycemic hyperosmolar syndrome, and poor wound healing.\n\nTrap: The many chronic illnesses suggest the intermediate group until the extent of help with basic activities is considered.\n\nReference · American Diabetes Association, Standards of Medical Care in Diabetes 2020, p. S155, Table 12.1.",
     "ref": "Older Adults: Standards of Medical Care in Diabetes",
     "images": [],
     "topic": 22,
@@ -187358,28 +187358,28 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". סוכר בצום 90-130 מ\"ג/ד\"ל, יעד המוגלובין מסוכר מתחת ל- 7.5%.** These targets suit people with intact cognition and function and few chronic conditions."
+          "body": ". סוכר בצום 90-130 מ\"ג/ד\"ל, יעד המוגלובין מסוכר מתחת ל- 7.5%.** Fasting glucose of 90 to 130 mg/dL and glycated hemoglobin below 7.5% apply to healthy older adults with few chronic illnesses, intact cognition and function, and longer remaining life expectancy. His advanced dementia and functional dependence preclude strict targets."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". סוכר בצום 90-150 מ\"ג/ד\"ל, יעד המוגלובין מסוכר מתחת ל- 8.0%.** The intermediate group includes mild to moderate cognitive impairment or dependence in instrumental activities."
+          "body": ". סוכר בצום 90-150 מ\"ג/ד\"ל, יעד המוגלובין מסוכר מתחת ל- 8.0%.** A fasting range of 90 to 150 mg/dL and glycated hemoglobin below 8.0% fit the complex/intermediate group with multiple chronic illnesses, two or more instrumental activity impairments, or mild-to-moderate cognitive impairment. Advanced dementia and basic-care dependence place him in a higher tier."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". סוכר בצום 100-180 מ\"ג/ד\"ל, יעד המוגלובין מסוכר מתחת ל- 8.5%.** Moderate to severe cognitive impairment or dependence in at least two basic activities supports this wider fasting range and glycated hemoglobin ceiling."
+          "body": ". סוכר בצום 100-180 מ\"ג/ד\"ל, יעד המוגלובין מסוכר מתחת ל- 8.5%.** Moderate-to-severe cognitive impairment or two or more basic-activity dependencies define the very complex/poor-health tier because limited life expectancy makes strict control uncertain. This tier targets fasting glucose of 100 to 180 mg/dL and glycated hemoglobin below 8.5%."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". סוכר בצום 100-220 מ\"ג/ד\"ל, יעד המוגלובין מסוכרר מתחת ל- 9.5%.** Both upper limits are excessive. Sustained hyperglycemia can cause dehydration and acute complications."
+          "body": ". סוכר בצום 100-220 מ\"ג/ד\"ל, יעד המוגלובין מסוכרר מתחת ל- 9.5%.** Glycated hemoglobin ceilings above 8.5% are not recommended because they expose patients to frequent hyperglycemia. Sustained high glucose precipitates glycosuria, dehydration, hyperglycemic hyperosmolar syndrome, and poor wound healing."
         }
       ]
     ],
@@ -211782,7 +211782,7 @@
       2
     ],
     "t": "2024-Sep-Subspec",
-    "explanation": "**Beta-blockers and non-dihydropyridine calcium channel blockers are first-line for rate control, and rapid up-titration or higher doses can cause hypotension and impaired conduction.**\n\n**A. הטיפול ב- DIGOXIN מועדף לחולים עם אי ספיקת כליות.** Digoxin needs caution with unstable renal function because of its narrow therapeutic index.\n**B. טיפול בחוסמי סידן מקבוצת dihydropyridine מהווה קו ראשון בטיפול.** The first-line calcium channel blockers are the non-dihydropyridine agents, rather than dihydropyridines.\n**C. הטיפול בחוסמי בטא יכול לגרום להפרעות הולכה.** Rapid titration or high doses of beta-blockers can impair conduction.\n**D. טיפול בחוסמי סידן מסוג non-dihydropyridine מועדף לחולים עם אי ספיקת לב.** Calcium channel blockers are related to higher mortality with an ejection fraction below 40%.\n\nTrap: Non-dihydropyridines tempt in heart failure because they are first-line agents for rate control in general. With an ejection fraction below 40% they carry higher mortality.\n\nReference · Hazzard 8e, ch. 77, p. 1201.",
+    "explanation": "**Beta-blockers and non-dihydropyridine calcium channel blockers are first-line for rate control, and rapid up-titration or higher doses can cause hypotension and impaired conduction.**\n\n**A. הטיפול ב- DIGOXIN מועדף לחולים עם אי ספיקת כליות.** Digoxin is less effective for rate control than beta-blockers or calcium channel blockers and requires particular caution in unstable renal function. Because of its narrow therapeutic index, impaired renal clearance increases toxicity risk.\n**B. טיפול בחוסמי סידן מקבוצת dihydropyridine מהווה קו ראשון בטיפול.** First-line calcium channel blockers for rate control are non-dihydropyridine agents, which slow atrioventricular nodal conduction. Dihydropyridines do not slow nodal conduction and are not used for ventricular rate control.\n**C. הטיפול בחוסמי בטא יכול לגרום להפרעות הולכה.** Beta-blockers slow atrioventricular nodal conduction. Rapid up-titration or higher doses can precipitate hypotension, impaired conduction, or blunted baroreceptor reflexes.\n**D. טיפול בחוסמי סידן מסוג non-dihydropyridine מועדף לחולים עם אי ספיקת לב.** Non-dihydropyridine calcium channel blockers are associated with higher mortality when the left ventricular ejection fraction is below 40%.\n\nTrap: Non-dihydropyridines tempt in heart failure because they are first-line agents for rate control in general. With an ejection fraction below 40% they carry higher mortality.\n\nReference · Hazzard 8e, ch. 77, p. 1201.",
     "ref": "Hazzard 8e · p. 1201",
     "images": [],
     "topic": 41,
@@ -211808,28 +211808,28 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". הטיפול ב- DIGOXIN מועדף לחולים עם אי ספיקת כליות.** Digoxin needs caution with unstable renal function because of its narrow therapeutic index."
+          "body": ". הטיפול ב- DIGOXIN מועדף לחולים עם אי ספיקת כליות.** Digoxin is less effective for rate control than beta-blockers or calcium channel blockers and requires particular caution in unstable renal function. Because of its narrow therapeutic index, impaired renal clearance increases toxicity risk."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". טיפול בחוסמי סידן מקבוצת dihydropyridine מהווה קו ראשון בטיפול.** The first-line calcium channel blockers are the non-dihydropyridine agents, rather than dihydropyridines."
+          "body": ". טיפול בחוסמי סידן מקבוצת dihydropyridine מהווה קו ראשון בטיפול.** First-line calcium channel blockers for rate control are non-dihydropyridine agents, which slow atrioventricular nodal conduction. Dihydropyridines do not slow nodal conduction and are not used for ventricular rate control."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". הטיפול בחוסמי בטא יכול לגרום להפרעות הולכה.** Rapid titration or high doses of beta-blockers can impair conduction."
+          "body": ". הטיפול בחוסמי בטא יכול לגרום להפרעות הולכה.** Beta-blockers slow atrioventricular nodal conduction. Rapid up-titration or higher doses can precipitate hypotension, impaired conduction, or blunted baroreceptor reflexes."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". טיפול בחוסמי סידן מסוג non-dihydropyridine מועדף לחולים עם אי ספיקת לב.** Calcium channel blockers are related to higher mortality with an ejection fraction below 40%."
+          "body": ". טיפול בחוסמי סידן מסוג non-dihydropyridine מועדף לחולים עם אי ספיקת לב.** Non-dihydropyridine calcium channel blockers are associated with higher mortality when the left ventricular ejection fraction is below 40%."
         }
       ]
     ],
@@ -216964,7 +216964,7 @@
       1
     ],
     "t": "2024-Sep-Subspec",
-    "explanation": "**Pesticides, industrial solvents and heavy metals such as manganese have been associated with a higher risk of Parkinson disease, whereas smoking and coffee are linked to lower risk.**\n\n**A. עישון סיגריות.** Cigarette smoking has a consistent inverse relationship with the risk of Parkinson disease.\n**B. חשיפה למתכות כבדות כמו מנגנז.** Heavy metals, including manganese, have been associated with a higher risk of incident Parkinson disease.\n**C. שתיית קפה מעל 5 כוסות ליום.** Caffeinated coffee consumption is consistently associated with a lower risk of Parkinson disease.\n**D. מגדר נשי.** Parkinson disease is about 1.5 times more common in men than in women.\n\nTrap: Smoking is tempting as a general risk factor, but it is consistently associated with lower risk, whereas manganese raises it.\n\nReference · Hazzard 8e, ch. 61, pp. 936–937.",
+    "explanation": "**Pesticides, industrial solvents and heavy metals such as manganese have been associated with a higher risk of Parkinson disease, whereas smoking and coffee are linked to lower risk.**\n\n**A. עישון סיגריות.** Cigarette smoking consistently shows an inverse relationship with Parkinson disease risk rather than increasing it.\n**B. חשיפה למתכות כבדות כמו מנגנז.** Environmental toxins such as heavy metals including manganese, industrial solvents, and pesticides are associated with higher risk of Parkinson disease.\n**C. שתיית קפה מעל 5 כוסות ליום.** Caffeinated coffee consumption is consistently associated with lower rather than higher risk of Parkinson disease.\n**D. מגדר נשי.** Parkinson disease is about 1.5 times more common in men than in women, reflecting biological susceptibility differences.\n\nTrap: Smoking is tempting as a general risk factor, but it is consistently associated with lower risk, whereas manganese raises it.\n\nReference · Hazzard 8e, ch. 61, pp. 936–937.",
     "ref": "Hazzard 8e · p. 936",
     "images": [],
     "topic": 40,
@@ -216982,28 +216982,28 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". עישון סיגריות.** Cigarette smoking has a consistent inverse relationship with the risk of Parkinson disease."
+          "body": ". עישון סיגריות.** Cigarette smoking consistently shows an inverse relationship with Parkinson disease risk rather than increasing it."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". חשיפה למתכות כבדות כמו מנגנז.** Heavy metals, including manganese, have been associated with a higher risk of incident Parkinson disease."
+          "body": ". חשיפה למתכות כבדות כמו מנגנז.** Environmental toxins such as heavy metals including manganese, industrial solvents, and pesticides are associated with higher risk of Parkinson disease."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". שתיית קפה מעל 5 כוסות ליום.** Caffeinated coffee consumption is consistently associated with a lower risk of Parkinson disease."
+          "body": ". שתיית קפה מעל 5 כוסות ליום.** Caffeinated coffee consumption is consistently associated with lower rather than higher risk of Parkinson disease."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". מגדר נשי.** Parkinson disease is about 1.5 times more common in men than in women."
+          "body": ". מגדר נשי.** Parkinson disease is about 1.5 times more common in men than in women, reflecting biological susceptibility differences."
         }
       ]
     ],
@@ -233929,7 +233929,7 @@
       2
     ],
     "t": "2026-Jun-Subspec",
-    "explanation": "**In nursing home residents with dementia, the most promising approaches to poor sleep are increased daytime light exposure, nighttime melatonin and acupressure, whereas most drugs are relatively contraindicated.**\n\n**A. C-PAP.** Positive airway pressure treats diagnosed sleep-disordered breathing, which has not been shown here.\n**B. Cognitive Behavioural Treatment.** Dementia can impair participation in cognitive behavioral therapy, so caregiver-based programs are used instead.\n**C. חשיפה לאור בשעות היום.** Increased daytime light exposure is among the most promising approaches in nursing home patients.\n**D. Z-Drugs.** Most pharmacologic therapies for insomnia are relatively contraindicated in significant dementia.\n\nTrap: Z-drugs are tempting for quick sleep, but drugs are relatively contraindicated in dementia, whereas daytime light helps.\n\nReference · Hazzard 8e, ch. 44, p. 663, Table 44-9.",
+    "explanation": "**In nursing home residents with dementia, the most promising approaches to poor sleep are increased daytime light exposure, nighttime melatonin and acupressure, whereas most drugs are relatively contraindicated.**\n\n**A. C-PAP.** Continuous positive airway pressure treats diagnosed sleep-disordered breathing, which is not established here, and severe dementia impairs the ability to use it.\n**B. Cognitive Behavioural Treatment.** Moderate to severe dementia limits a patient's ability to participate in cognitive behavioral therapy for insomnia. Behavioral insomnia programs in dementia instead rely on caregiver involvement alongside structured sleep hygiene.\n**C. חשיפה לאור בשעות היום.** Bright daytime lighting combined with dark nighttime rooms supports circadian sleep-wake rhythms in nursing home residents. Alongside nighttime melatonin and acupressure, increased daytime light exposure is one of the most promising interventions here.\n**D. Z-Drugs.** Most pharmacologic insomnia drugs are relatively contraindicated in significant dementia because of adverse cognitive and sedation risks.\n\nTrap: Z-drugs are tempting for quick sleep, but drugs are relatively contraindicated in dementia, whereas daytime light helps.\n\nReference · Hazzard 8e, ch. 44, p. 663, Table 44-9.",
     "ref": "Hazzard 8e · p. 662-663",
     "images": [],
     "topic": 13,
@@ -233947,28 +233947,28 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". C-PAP.** Positive airway pressure treats diagnosed sleep-disordered breathing, which has not been shown here."
+          "body": ". C-PAP.** Continuous positive airway pressure treats diagnosed sleep-disordered breathing, which is not established here, and severe dementia impairs the ability to use it."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Cognitive Behavioural Treatment.** Dementia can impair participation in cognitive behavioral therapy, so caregiver-based programs are used instead."
+          "body": ". Cognitive Behavioural Treatment.** Moderate to severe dementia limits a patient's ability to participate in cognitive behavioral therapy for insomnia. Behavioral insomnia programs in dementia instead rely on caregiver involvement alongside structured sleep hygiene."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". חשיפה לאור בשעות היום.** Increased daytime light exposure is among the most promising approaches in nursing home patients."
+          "body": ". חשיפה לאור בשעות היום.** Bright daytime lighting combined with dark nighttime rooms supports circadian sleep-wake rhythms in nursing home residents. Alongside nighttime melatonin and acupressure, increased daytime light exposure is one of the most promising interventions here."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Z-Drugs.** Most pharmacologic therapies for insomnia are relatively contraindicated in significant dementia."
+          "body": ". Z-Drugs.** Most pharmacologic insomnia drugs are relatively contraindicated in significant dementia because of adverse cognitive and sedation risks."
         }
       ]
     ],
@@ -234194,7 +234194,7 @@
       3
     ],
     "t": "2026-Jun-Subspec",
-    "explanation": "**Unlike in young adults, autoimmune disease is a more frequent cause of fever of unknown origin after 60, accounting for nearly 1 in every 4 cases.**\n\n**A. בזקנים FUO מוגדר כבר לאחר שבוע של חום ללא סיבה.** The definition needs fever above 38.3°C for at least 3 weeks, with 1 week of evaluation.\n**B. בזקנים מעל 50% מהסיבות ל- FUO הן מחלות ממאירות.** Neoplastic disease accounts for about 20%, rather than over half.\n**C. בזקנים ובצעירים אחת הסיבות השכיחות היא SLE- systemic lupus erythematosus.** Lupus leads in young adults but is essentially absent in older cohorts.\n**D. בזקנים שכיחות גבוהה יותר למחלות אוטואימוניות כסיבה ל- FUO.** Giant cell arteritis and polyarteritis nodosa make autoimmune causes more frequent after 60.\n\nTrap: One week is tempting as the definition, but 1 week is the evaluation and fever needs 3 weeks.\n\nReference · Hazzard 8e, ch. 104, p. 1675, Table 104-2.",
+    "explanation": "**Unlike in young adults, autoimmune disease is a more frequent cause of fever of unknown origin after 60, accounting for nearly 1 in every 4 cases.**\n\n**A. בזקנים FUO מוגדר כבר לאחר שבוע של חום ללא סיבה.** Fever of unknown origin is defined as a temperature above 38.3°C for at least 3 weeks that remains undiagnosed after 1 week of medical evaluation.\n**B. בזקנים מעל 50% מהסיבות ל- FUO הן מחלות ממאירות.** Malignancy accounts for about 19% to 20% of cases in older cohorts, mainly lymphoma and leukemia, rather than over half.\n**C. בזקנים ובצעירים אחת הסיבות השכיחות היא SLE- systemic lupus erythematosus.** Systemic lupus erythematosus leads among autoimmune causes in young adults but is essentially absent in older cohorts. After age 60, giant cell arteritis and polyarteritis nodosa take its place.\n**D. בזקנים שכיחות גבוהה יותר למחלות אוטואימוניות כסיבה ל- FUO.** Inflammatory disorders cause 28% of older-adult cases, led by temporal arteritis with polymyalgia rheumatica at 19% and polyarteritis nodosa at 6%.\n\nTrap: One week is tempting as the definition, but 1 week is the evaluation and fever needs 3 weeks.\n\nReference · Hazzard 8e, ch. 104, p. 1675, Table 104-2.",
     "ref": "Hazzard 8e · p. 1675-1676",
     "images": [],
     "topic": 27,
@@ -234212,28 +234212,28 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". בזקנים FUO מוגדר כבר לאחר שבוע של חום ללא סיבה.** The definition needs fever above 38.3°C for at least 3 weeks, with 1 week of evaluation."
+          "body": ". בזקנים FUO מוגדר כבר לאחר שבוע של חום ללא סיבה.** Fever of unknown origin is defined as a temperature above 38.3°C for at least 3 weeks that remains undiagnosed after 1 week of medical evaluation."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". בזקנים מעל 50% מהסיבות ל- FUO הן מחלות ממאירות.** Neoplastic disease accounts for about 20%, rather than over half."
+          "body": ". בזקנים מעל 50% מהסיבות ל- FUO הן מחלות ממאירות.** Malignancy accounts for about 19% to 20% of cases in older cohorts, mainly lymphoma and leukemia, rather than over half."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". בזקנים ובצעירים אחת הסיבות השכיחות היא SLE- systemic lupus erythematosus.** Lupus leads in young adults but is essentially absent in older cohorts."
+          "body": ". בזקנים ובצעירים אחת הסיבות השכיחות היא SLE- systemic lupus erythematosus.** Systemic lupus erythematosus leads among autoimmune causes in young adults but is essentially absent in older cohorts. After age 60, giant cell arteritis and polyarteritis nodosa take its place."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". בזקנים שכיחות גבוהה יותר למחלות אוטואימוניות כסיבה ל- FUO.** Giant cell arteritis and polyarteritis nodosa make autoimmune causes more frequent after 60."
+          "body": ". בזקנים שכיחות גבוהה יותר למחלות אוטואימוניות כסיבה ל- FUO.** Inflammatory disorders cause 28% of older-adult cases, led by temporal arteritis with polymyalgia rheumatica at 19% and polyarteritis nodosa at 6%."
         }
       ]
     ],
@@ -238770,7 +238770,7 @@
       1
     ],
     "t": "2025-Jun-Subspec",
-    "explanation": "**Corticobasal syndrome brings progressive, asymmetric tremor, incoordination, rigidity and myoclonus, often with alien limb and unilateral apraxia, and it may slow verbal fluency.**\n\n**A. דמנציה מסוג Lewy Body.** Dementia with Lewy bodies needs dementia with core features such as fluctuations or visual hallucinations rather than asymmetric limb signs.\n**B. תסמונת Corticobasal.** Asymmetric rigidity, myoclonus and incoordination followed by slowed fluency fit corticobasal syndrome, a tau disorder.\n**C. Primary Progressive Aphasia.** Primary progressive aphasia needs prominent language dysfunction first with other domains spared, whereas her limb signs came first.\n**D. מחלה על שם Creutzfeldt – Jacob.** Prion disease causes a profound dementia within months rather than two years of asymmetric limb signs.\n\nTrap: Primary progressive aphasia is tempting because her speech is slowing, but asymmetric limb signs came first, whereas aphasia must lead.\n\nReference · Hazzard 8e, ch. 57, pp. 873–874.",
+    "explanation": "**Corticobasal syndrome brings progressive, asymmetric tremor, incoordination, rigidity and myoclonus, often with alien limb and unilateral apraxia, and it may slow verbal fluency.**\n\n**A. דמנציה מסוג Lewy Body.** Probable dementia with Lewy bodies requires dementia plus at least two core features, such as fluctuating cognition, recurrent visual hallucinations, rapid eye movement sleep behavior disorder, or parkinsonism. It does not begin with unilateral myoclonus and dystonia.\n**B. תסמונת Corticobasal.** Corticobasal syndrome typically begins in the early sixties and reflects underlying corticobasal degeneration with abnormal tau deposition and focal asymmetric frontoparietal atrophy. Unlike Alzheimer disease, episodic memory is usually spared early on, whereas slowed verbal fluency, executive dysfunction, and asymmetric apraxic signs dominate.\n**C. Primary Progressive Aphasia.** Primary progressive aphasia presents in the fifth or sixth decade with prominent early language dysfunction while nonlinguistic cognitive and behavioral functions remain intact. Here, asymmetric motor limb deficits preceded her fluency decline by two years.\n**D. מחלה על שם Creutzfeldt – Jacob.** Prion diseases such as Creutzfeldt-Jakob disease begin with vague cognitive and psychiatric symptoms and progress to profound dementia within months. Early focal asymmetric limb signs over two years argue against a rapid prion encephalopathy.\n\nTrap: Primary progressive aphasia is tempting because her speech is slowing, but asymmetric limb signs came first, whereas aphasia must lead.\n\nReference · Hazzard 8e, ch. 57, pp. 871, 873–874, 876.",
     "ref": "Hazzard 8e · p. 874",
     "images": [],
     "topic": 6,
@@ -238788,28 +238788,28 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". דמנציה מסוג Lewy Body.** Dementia with Lewy bodies needs dementia with core features such as fluctuations or visual hallucinations rather than asymmetric limb signs."
+          "body": ". דמנציה מסוג Lewy Body.** Probable dementia with Lewy bodies requires dementia plus at least two core features, such as fluctuating cognition, recurrent visual hallucinations, rapid eye movement sleep behavior disorder, or parkinsonism. It does not begin with unilateral myoclonus and dystonia."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". תסמונת Corticobasal.** Asymmetric rigidity, myoclonus and incoordination followed by slowed fluency fit corticobasal syndrome, a tau disorder."
+          "body": ". תסמונת Corticobasal.** Corticobasal syndrome typically begins in the early sixties and reflects underlying corticobasal degeneration with abnormal tau deposition and focal asymmetric frontoparietal atrophy. Unlike Alzheimer disease, episodic memory is usually spared early on, whereas slowed verbal fluency, executive dysfunction, and asymmetric apraxic signs dominate."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Primary Progressive Aphasia.** Primary progressive aphasia needs prominent language dysfunction first with other domains spared, whereas her limb signs came first."
+          "body": ". Primary Progressive Aphasia.** Primary progressive aphasia presents in the fifth or sixth decade with prominent early language dysfunction while nonlinguistic cognitive and behavioral functions remain intact. Here, asymmetric motor limb deficits preceded her fluency decline by two years."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". מחלה על שם Creutzfeldt – Jacob.** Prion disease causes a profound dementia within months rather than two years of asymmetric limb signs."
+          "body": ". מחלה על שם Creutzfeldt – Jacob.** Prion diseases such as Creutzfeldt-Jakob disease begin with vague cognitive and psychiatric symptoms and progress to profound dementia within months. Early focal asymmetric limb signs over two years argue against a rapid prion encephalopathy."
         }
       ]
     ],
@@ -238838,7 +238838,7 @@
         ]
       },
       {
-        "text": "\nTrap: Primary progressive aphasia is tempting because her speech is slowing, but asymmetric limb signs came first, whereas aphasia must lead.\n\nReference · Hazzard 8e, ch. 57, pp. 873–874."
+        "text": "\nTrap: Primary progressive aphasia is tempting because her speech is slowing, but asymmetric limb signs came first, whereas aphasia must lead.\n\nReference · Hazzard 8e, ch. 57, pp. 871, 873–874, 876."
       }
     ]
   },
@@ -243687,7 +243687,7 @@
       2
     ],
     "t": "2025-Jun-Subspec",
-    "explanation": "**Intermittent catheterization reduces symptomatic infection compared with chronic indwelling catheters in neurogenic retention, keeping residual volumes below about 300 to 400 mL.**\n\n**A. מתן טיפול אנטיביוטי מונע.** Chronically catheterized residents should not be treated with continuous prophylaxis, so a standing preventive antibiotic is the wrong step for him.\n**B. לקיחת תרבית שתן שגרתית אחת לחודש ומתן טיפול לפי הצורך.** Chronic catheters raise the incidence of chronic bacteriuria, so monthly cultures detect colonization that needs no treatment without symptoms.\n**C. ביצוע צנתור לסירוגין Intermittent Catheterization.** Clean intermittent catheterization two to four or more times daily reduced symptomatic infection compared with chronic catheterization in paraplegic patients.\n**D. החלפת צנתר שלפוחית שתן לפחות אחת לחודש.** Catheters are not changed at arbitrary fixed intervals, because routine changing has not been shown to help.\n\nTrap: Regular catheter changes sound hygienic, but fixed-interval changes are not recommended, and intermittent catheterization avoids an indwelling tube.\n\nReference · Hazzard 8e, ch. 16, p. 232, Table 16-6; ch. 47, pp. 715–716, Table 47-14.",
+    "explanation": "**Intermittent catheterization reduces symptomatic infection compared with chronic indwelling catheters in neurogenic retention, keeping residual volumes below about 300 to 400 mL.**\n\n**A. מתן טיפול אנטיביוטי מונע.** Continuous antimicrobial prophylaxis should not be given to chronically catheterized patients because it promotes resistance without preventing symptomatic infection.\n**B. לקיחת תרבית שתן שגרתית אחת לחודש ומתן טיפול לפי הצורך.** Chronic catheterization causes chronic bacteriuria, so monthly surveillance cultures detect asymptomatic colonization that should not be treated.\n**C. ביצוע צנתור לסירוגין Intermittent Catheterization.** Clean intermittent straight catheterization two to four or more times daily is practical for patients or caregivers depending on residual urine volumes. Studies largely in paraplegic patients show this technique reduces symptomatic infection risk compared with chronic indwelling catheterization.\n**D. החלפת צנתר שלפוחית שתן לפחות אחת לחודש.** Routine catheter changes at arbitrary fixed intervals are not recommended because evidence shows no benefit.\n\nTrap: Regular catheter changes sound hygienic, but fixed-interval changes are not recommended, and intermittent catheterization avoids an indwelling tube.\n\nReference · Hazzard 8e, ch. 16, p. 232, Table 16-6; ch. 47, pp. 715–716, Table 47-14.",
     "ref": "Hazzard 8e · p. 232,715-716 · Table 16-6",
     "images": [],
     "topic": 11,
@@ -243705,28 +243705,28 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". מתן טיפול אנטיביוטי מונע.** Chronically catheterized residents should not be treated with continuous prophylaxis, so a standing preventive antibiotic is the wrong step for him."
+          "body": ". מתן טיפול אנטיביוטי מונע.** Continuous antimicrobial prophylaxis should not be given to chronically catheterized patients because it promotes resistance without preventing symptomatic infection."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". לקיחת תרבית שתן שגרתית אחת לחודש ומתן טיפול לפי הצורך.** Chronic catheters raise the incidence of chronic bacteriuria, so monthly cultures detect colonization that needs no treatment without symptoms."
+          "body": ". לקיחת תרבית שתן שגרתית אחת לחודש ומתן טיפול לפי הצורך.** Chronic catheterization causes chronic bacteriuria, so monthly surveillance cultures detect asymptomatic colonization that should not be treated."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". ביצוע צנתור לסירוגין Intermittent Catheterization.** Clean intermittent catheterization two to four or more times daily reduced symptomatic infection compared with chronic catheterization in paraplegic patients."
+          "body": ". ביצוע צנתור לסירוגין Intermittent Catheterization.** Clean intermittent straight catheterization two to four or more times daily is practical for patients or caregivers depending on residual urine volumes. Studies largely in paraplegic patients show this technique reduces symptomatic infection risk compared with chronic indwelling catheterization."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". החלפת צנתר שלפוחית שתן לפחות אחת לחודש.** Catheters are not changed at arbitrary fixed intervals, because routine changing has not been shown to help."
+          "body": ". החלפת צנתר שלפוחית שתן לפחות אחת לחודש.** Routine catheter changes at arbitrary fixed intervals are not recommended because evidence shows no benefit."
         }
       ]
     ],
@@ -272431,40 +272431,40 @@
     "suppliedArticle": false,
     "explanationIncomplete": false,
     "images": [],
-    "explanation": "**Gentamicin is not a routine component of initial therapy for suspected community-acquired bacterial meningitis in this 78-year-old.** The regimen must include coverage for Listeria as well as common bacterial causes.\n\n**A. Ceftriaxone.** High-dose ceftriaxone penetrates cerebrospinal fluid reliably to treat meningococci and most pneumococcal strains.\n**B. Ampicillin.** Ampicillin adds coverage for Listeria in an older adult because cephalosporins lack reliable activity against this organism.\n**C. Vancomycin.** Vancomycin is a standard part of the empirical regimen, because it adds coverage for resistant pneumococci.\n**D. Gentamycin.** Gentamicin does not replace ampicillin for Listeria coverage and is absent from the standard empiric regimen.\n\nTrap: Ceftriaxone lacks reliable activity against Listeria, but it remains important for pneumococcal and meningococcal coverage. Ampicillin fills the gap.\n\nReference · Harrison 22e, Ch. 127, p. 991, Table 127-1; Ch. 143, p. 1122. World Health Organization meningitis guideline, 2025, empiric antibiotics.",
+    "explanation": "**Gentamicin is not a routine component of initial therapy for suspected community-acquired bacterial meningitis in this 78-year-old.**\n\n**A. Ceftriaxone.** Ceftriaxone at 2 g every 12 hours provides reliable cerebrospinal fluid penetration for Neisseria meningitidis, Haemophilus influenzae, and susceptible Streptococcus pneumoniae.\n**B. Ampicillin.** Ampicillin at 2 g every 4 hours is required to cover Listeria monocytogenes in adults older than 50 years because cephalosporins lack reliable activity against this organism.\n**C. Vancomycin.** Vancomycin at 15 mg/kg every 12 hours is included empirically in adults to cover penicillin- and cephalosporin-resistant Streptococcus pneumoniae.\n**D. Gentamycin.** Gentamicin is absent from standard initial empirical therapy for community-acquired bacterial meningitis because ceftriaxone, vancomycin, and ampicillin already cover the expected pathogens. In meningitis, gentamicin is reserved as an adjunct to ampicillin specifically for confirmed Listeria monocytogenes.\n\nTrap: Ceftriaxone lacks reliable activity against Listeria, but it remains important for pneumococcal and meningococcal coverage. Ampicillin fills the gap.\n\nReference · Harrison 22e, Ch. 127, p. 991, Table 127-1; Ch. 143, p. 1122. World Health Organization meningitis guideline, 2025, empiric antibiotics.",
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Ceftriaxone.** High-dose ceftriaxone penetrates cerebrospinal fluid reliably to treat meningococci and most pneumococcal strains."
+          "body": ". Ceftriaxone.** Ceftriaxone at 2 g every 12 hours provides reliable cerebrospinal fluid penetration for Neisseria meningitidis, Haemophilus influenzae, and susceptible Streptococcus pneumoniae."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Ampicillin.** Ampicillin adds coverage for Listeria in an older adult because cephalosporins lack reliable activity against this organism."
+          "body": ". Ampicillin.** Ampicillin at 2 g every 4 hours is required to cover Listeria monocytogenes in adults older than 50 years because cephalosporins lack reliable activity against this organism."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Vancomycin.** Vancomycin is a standard part of the empirical regimen, because it adds coverage for resistant pneumococci."
+          "body": ". Vancomycin.** Vancomycin at 15 mg/kg every 12 hours is included empirically in adults to cover penicillin- and cephalosporin-resistant Streptococcus pneumoniae."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Gentamycin.** Gentamicin does not replace ampicillin for Listeria coverage and is absent from the standard empiric regimen."
+          "body": ". Gentamycin.** Gentamicin is absent from standard initial empirical therapy for community-acquired bacterial meningitis because ceftriaxone, vancomycin, and ampicillin already cover the expected pathogens. In meningitis, gentamicin is reserved as an adjunct to ampicillin specifically for confirmed Listeria monocytogenes."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Gentamicin is not a routine component of initial therapy for suspected community-acquired bacterial meningitis in this 78-year-old.** The regimen must include coverage for Listeria as well as common bacterial causes.\n"
+        "text": "**Gentamicin is not a routine component of initial therapy for suspected community-acquired bacterial meningitis in this 78-year-old.**\n"
       },
       {
         "options": [
@@ -272521,40 +272521,40 @@
     "suppliedArticle": false,
     "explanationIncomplete": false,
     "images": [],
-    "explanation": "**Metastatic epidural cord compression often causes pain that worsens when lying flat.** Relief in that position is therefore the least typical history among these choices.\n\n**A. כאב מוקל בשכיבה.** Recumbency can relieve mechanical pain, whereas pain from epidural metastases may get worse when the patient lies down.\n**B. כאב מחמיר בשיעול או התעטשות.** Coughing, sneezing, and Valsalva maneuvers raise intraspinal pressure and classically aggravate epidural tumor compression pain.\n**C. כאב מקרין ליד השמאלית בלבד.** Cervical radicular compression commonly produces unilateral arm pain rather than bilateral thoracic band-like pain.\n**D. תחושת חשמל לאורך עמוד השדרה בהטיית הצוואר לאחור.** Lhermitte sign causes electric spine shocks during cervical flexion or extension in cord compression.\n\nTrap: Expecting bilateral symptoms can obscure unilateral radicular pain in cervical cord compression.\n\nReference · Harrison 22e, Ch. 80, pp. 588–589.",
+    "explanation": "**Metastatic epidural cord compression often causes pain that worsens when lying flat.**\n\n**A. כאב מוקל בשכיבה.** Vertebral pain from epidural metastasis typically worsens when the patient lies supine, differentiating it from mechanical disk disease, which improves with recumbency.\n**B. כאב מחמיר בשיעול או התעטשות.** Coughing, sneezing, movement, and Valsalva maneuvers raise intraspinal pressure and classically aggravate epidural tumor compression pain.\n**C. כאב מקרין ליד השמאלית בלבד.** Cervical or lumbosacral radicular pain from cord compression may be unilateral or bilateral, typically radiating down the arm in cervical disease.\n**D. תחושת חשמל לאורך עמוד השדרה בהטיית הצוואר לאחור.** Lhermitte sign is a tingling or electric sensation radiating down the back and limbs during neck flexion or extension and can be an early marker of cervical cord compression.\n\nTrap: Expecting bilateral symptoms can obscure unilateral radicular pain in cervical cord compression.\n\nReference · Harrison 22e, Ch. 80, pp. 588–589.",
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". כאב מוקל בשכיבה.** Recumbency can relieve mechanical pain, whereas pain from epidural metastases may get worse when the patient lies down."
+          "body": ". כאב מוקל בשכיבה.** Vertebral pain from epidural metastasis typically worsens when the patient lies supine, differentiating it from mechanical disk disease, which improves with recumbency."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". כאב מחמיר בשיעול או התעטשות.** Coughing, sneezing, and Valsalva maneuvers raise intraspinal pressure and classically aggravate epidural tumor compression pain."
+          "body": ". כאב מחמיר בשיעול או התעטשות.** Coughing, sneezing, movement, and Valsalva maneuvers raise intraspinal pressure and classically aggravate epidural tumor compression pain."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". כאב מקרין ליד השמאלית בלבד.** Cervical radicular compression commonly produces unilateral arm pain rather than bilateral thoracic band-like pain."
+          "body": ". כאב מקרין ליד השמאלית בלבד.** Cervical or lumbosacral radicular pain from cord compression may be unilateral or bilateral, typically radiating down the arm in cervical disease."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". תחושת חשמל לאורך עמוד השדרה בהטיית הצוואר לאחור.** Lhermitte sign causes electric spine shocks during cervical flexion or extension in cord compression."
+          "body": ". תחושת חשמל לאורך עמוד השדרה בהטיית הצוואר לאחור.** Lhermitte sign is a tingling or electric sensation radiating down the back and limbs during neck flexion or extension and can be an early marker of cervical cord compression."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Metastatic epidural cord compression often causes pain that worsens when lying flat.** Relief in that position is therefore the least typical history among these choices.\n"
+        "text": "**Metastatic epidural cord compression often causes pain that worsens when lying flat.**\n"
       },
       {
         "options": [
@@ -274657,34 +274657,34 @@
     "explanationIncomplete": false,
     "images": [],
     "edition": 8,
-    "explanation": "**Urine calcium above 400 mg in 24 hours marks nephrolithiasis risk and is a renal indication for parathyroidectomy in primary hyperparathyroidism.**\n\n**A. צפיפות עצם עם T- Score פחות ממינוס 1.** The skeletal threshold is a T-score below −2.5 at any site, so mild bone loss does not meet the criterion.\n**B. Calcium Score גבוה ב- CT קורונרים.** Coronary calcification is not among the indications, which are calcium level, skeletal and renal.\n**C. איסוף שתן לסידן מעל 400 מ\"ג ל- 24 שעות.** Urine calcium above 400 mg a day is a renal indication, as is a creatinine clearance below 60 mL/min.\n**D. סימני Chvostek Sign ו- Trousseau Sign.** These signs show low calcium, whereas primary hyperparathyroidism raises it.\n\nTrap: A T-score below −1 is tempting as low bone density, but the threshold is −2.5.\n\nReference · Hazzard 8e, ch. 97, p. 1539, Table 97-10.",
+    "explanation": "**Urine calcium above 400 mg in 24 hours marks nephrolithiasis risk and is a renal indication for parathyroidectomy in primary hyperparathyroidism.**\n\n**A. צפיפות עצם עם T- Score פחות ממינוס 1.** The skeletal threshold for parathyroidectomy is a T-score below −2.5 at the lumbar spine, total hip, femoral neck, or radius, or a vertebral compression fracture. A T-score below −1 reflects mild bone loss and does not qualify.\n**B. Calcium Score גבוה ב- CT קורונרים.** Coronary calcification is not a surgical indication; the criteria cover serum calcium above 1 mg/dL above the upper normal limit, skeletal loss, and renal involvement.\n**C. איסוף שתן לסידן מעל 400 מ\"ג ל- 24 שעות.** Twenty-four-hour urine calcium above 400 mg signals nephrolithiasis risk and is an established renal indication for surgery.\n**D. סימני Chvostek Sign ו- Trousseau Sign.** Chvostek and Trousseau signs reflect neuromuscular irritability from hypocalcemia, such as after parathyroid injury or severe vitamin D deficiency. Primary hyperparathyroidism raises rather than lowers serum calcium.\n\nTrap: A T-score below −1 is tempting as low bone density, but the threshold is −2.5.\n\nReference · Hazzard 8e, ch. 97, p. 1539, Table 97-10.",
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". צפיפות עצם עם T- Score פחות ממינוס 1.** The skeletal threshold is a T-score below −2.5 at any site, so mild bone loss does not meet the criterion."
+          "body": ". צפיפות עצם עם T- Score פחות ממינוס 1.** The skeletal threshold for parathyroidectomy is a T-score below −2.5 at the lumbar spine, total hip, femoral neck, or radius, or a vertebral compression fracture. A T-score below −1 reflects mild bone loss and does not qualify."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Calcium Score גבוה ב- CT קורונרים.** Coronary calcification is not among the indications, which are calcium level, skeletal and renal."
+          "body": ". Calcium Score גבוה ב- CT קורונרים.** Coronary calcification is not a surgical indication; the criteria cover serum calcium above 1 mg/dL above the upper normal limit, skeletal loss, and renal involvement."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". איסוף שתן לסידן מעל 400 מ\"ג ל- 24 שעות.** Urine calcium above 400 mg a day is a renal indication, as is a creatinine clearance below 60 mL/min."
+          "body": ". איסוף שתן לסידן מעל 400 מ\"ג ל- 24 שעות.** Twenty-four-hour urine calcium above 400 mg signals nephrolithiasis risk and is an established renal indication for surgery."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". סימני Chvostek Sign ו- Trousseau Sign.** These signs show low calcium, whereas primary hyperparathyroidism raises it."
+          "body": ". סימני Chvostek Sign ו- Trousseau Sign.** Chvostek and Trousseau signs reflect neuromuscular irritability from hypocalcemia, such as after parathyroid injury or severe vitamin D deficiency. Primary hyperparathyroidism raises rather than lowers serum calcium."
         }
       ]
     ],
@@ -303329,7 +303329,7 @@
       1
     ],
     "t": "Harrison 22e",
-    "explanation": "**Pulmonary hypertension from left heart disease is treated by optimizing heart failure therapy.** Elevated wedge pressure with low pulmonary vascular resistance defines isolated postcapillary pulmonary hypertension. Pulmonary arterial hypertension vasodilators offer no proven benefit and risk pulmonary edema in HFpEF.\n\n**A. Start sildenafil to lower her pulmonary artery pressure.** Sildenafil targets precapillary pulmonary arterial hypertension and can worsen congestion in left heart disease.\n**B. Optimize heart-failure therapy: diuretic, SGLT2 inhibitor, less salt.** Lowering left atrial pressure with diuretics, sodium restriction, and an SGLT2 inhibitor treats HFpEF.\n**C. Vasoreactivity testing, then a calcium-channel blocker if responsive.** Acute vasoreactivity testing identifies calcium-channel blocker responders only in precapillary pulmonary arterial hypertension.\n**D. Ventilation-perfusion scan to look for chronic thromboembolism.** Ventilation-perfusion scanning evaluates precapillary thromboembolic disease, where pulmonary wedge pressure stays normal. Elevated wedge pressure and dilated left atrium already identify left heart disease.\n\nTrap: Pulmonary vasodilators can harm patients whose pulmonary hypertension reflects elevated left atrial pressure.\n\nReference · Harrison 22e, Ch. 294, pp. 2185, 2190–2192, 2195–2196.",
+    "explanation": "**Pulmonary hypertension from left heart disease is treated by optimizing heart failure therapy.**\n\n**A. Start sildenafil to lower her pulmonary artery pressure.** Sildenafil and other pulmonary arterial hypertension vasodilators treat precapillary pulmonary arterial hypertension and offer no proven benefit in left heart disease. In heart failure with preserved ejection fraction, they risk acute pulmonary edema by increasing left ventricular filling.\n**B. Optimize heart-failure therapy: diuretic, SGLT2 inhibitor, less salt.** Her mean pulmonary artery pressure of 34 mmHg, pulmonary artery wedge pressure of 22 mmHg (above 15 mmHg), and pulmonary vascular resistance of 1.8 Wood units (below 2.0 Wood units) define isolated postcapillary pulmonary hypertension from heart failure with preserved ejection fraction. Optimizing diuretics, sodium and fluid restriction, and sodium-glucose cotransporter-2 therapy lowers left atrial pressure.\n**C. Vasoreactivity testing, then a calcium-channel blocker if responsive.** Acute vasoreactivity testing is reserved for idiopathic, heritable, or drug-induced pulmonary arterial hypertension to identify calcium-channel blocker responders. It does not apply to postcapillary pulmonary hypertension from left heart disease.\n**D. Ventilation-perfusion scan to look for chronic thromboembolism.** Ventilation-perfusion scanning screens for chronic thromboembolic pulmonary hypertension, a precapillary disorder where pulmonary artery wedge pressure stays below 15 mmHg. Her elevated wedge pressure of 22 mmHg, ejection fraction of 62%, and dilated left atrium already identify left heart disease.\n\nTrap: Pulmonary vasodilators can harm patients whose pulmonary hypertension reflects elevated left atrial pressure.\n\nReference · Harrison 22e, Ch. 294, pp. 2185, 2190–2192, 2195–2196.",
     "ref": "Harrison 22e Ch 294 · pp. 2185, 2190–2192, 2195–2196",
     "images": [],
     "topic": 63,
@@ -303351,34 +303351,34 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Start sildenafil to lower her pulmonary artery pressure.** Sildenafil targets precapillary pulmonary arterial hypertension and can worsen congestion in left heart disease."
+          "body": ". Start sildenafil to lower her pulmonary artery pressure.** Sildenafil and other pulmonary arterial hypertension vasodilators treat precapillary pulmonary arterial hypertension and offer no proven benefit in left heart disease. In heart failure with preserved ejection fraction, they risk acute pulmonary edema by increasing left ventricular filling."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Optimize heart-failure therapy: diuretic, SGLT2 inhibitor, less salt.** Lowering left atrial pressure with diuretics, sodium restriction, and an SGLT2 inhibitor treats HFpEF."
+          "body": ". Optimize heart-failure therapy: diuretic, SGLT2 inhibitor, less salt.** Her mean pulmonary artery pressure of 34 mmHg, pulmonary artery wedge pressure of 22 mmHg (above 15 mmHg), and pulmonary vascular resistance of 1.8 Wood units (below 2.0 Wood units) define isolated postcapillary pulmonary hypertension from heart failure with preserved ejection fraction. Optimizing diuretics, sodium and fluid restriction, and sodium-glucose cotransporter-2 therapy lowers left atrial pressure."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Vasoreactivity testing, then a calcium-channel blocker if responsive.** Acute vasoreactivity testing identifies calcium-channel blocker responders only in precapillary pulmonary arterial hypertension."
+          "body": ". Vasoreactivity testing, then a calcium-channel blocker if responsive.** Acute vasoreactivity testing is reserved for idiopathic, heritable, or drug-induced pulmonary arterial hypertension to identify calcium-channel blocker responders. It does not apply to postcapillary pulmonary hypertension from left heart disease."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Ventilation-perfusion scan to look for chronic thromboembolism.** Ventilation-perfusion scanning evaluates precapillary thromboembolic disease, where pulmonary wedge pressure stays normal. Elevated wedge pressure and dilated left atrium already identify left heart disease."
+          "body": ". Ventilation-perfusion scan to look for chronic thromboembolism.** Ventilation-perfusion scanning screens for chronic thromboembolic pulmonary hypertension, a precapillary disorder where pulmonary artery wedge pressure stays below 15 mmHg. Her elevated wedge pressure of 22 mmHg, ejection fraction of 62%, and dilated left atrium already identify left heart disease."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Pulmonary hypertension from left heart disease is treated by optimizing heart failure therapy.** Elevated wedge pressure with low pulmonary vascular resistance defines isolated postcapillary pulmonary hypertension. Pulmonary arterial hypertension vasodilators offer no proven benefit and risk pulmonary edema in HFpEF.\n"
+        "text": "**Pulmonary hypertension from left heart disease is treated by optimizing heart failure therapy.**\n"
       },
       {
         "options": [
@@ -371456,7 +371456,7 @@
     "source": "harrison-rq",
     "sourceLine": "Harrison 22e review question · Harrison ch. 418, Hypoglycemia",
     "ref": "Harrison 22e review question · Harrison ch. 418, Hypoglycemia",
-    "explanation": "**Hyperinsulinemic hypoglycemia is diagnosed by measuring plasma glucose, insulin, C-peptide and proinsulin, and screening for oral hypoglycemic agents, during an episode of hypoglycemia; the values need not be high, only inappropriately high for the low glucose.** Factitious hypoglycemia from surreptitious insulin or a secretagogue is most common among health care workers.\n\n**A. Insulin and glucose after an overnight fast.** Values taken when she is well cannot show inappropriate insulin during hypoglycemia.\n**B. Insulin, glucose and C-peptide after fasting.** The right analytes, but they are informative only when measured during an episode.\n**C. Insulin, glucose and C-peptide during an episode.** Sampling during hypoglycemia shows whether insulin and C-peptide fail to fall as they should.\n**D. Morning plasma cortisol level.** Cortisol deficiency is a cause in ill or medicated people; she is otherwise well, and her episodes occur only at work.\n\nTrap: Insulin, glucose and C-peptide after fasting tempt as the right tests, but they are informative only when drawn during an episode.\n\nReference · Harrison 22e, Ch. 418, pp. 3231, 3235.",
+    "explanation": "**Hyperinsulinemic hypoglycemia is diagnosed by measuring plasma glucose, insulin, C-peptide and proinsulin, and screening for oral hypoglycemic agents, during an episode of hypoglycemia; the values need not be high, only inappropriately high for the low glucose.**\n\n**A. Insulin and glucose after an overnight fast.** Measuring insulin and glucose after an overnight fast when she is normoglycemic cannot demonstrate failure of insulin suppression. Moreover, C-peptide and oral secretagogue screening are also needed to distinguish exogenous insulin from endogenous hyperinsulinism or sulfonylurea use.\n**B. Insulin, glucose and C-peptide after fasting.** Glucose, insulin, and C-peptide are the core diagnostic analytes, but fasting values obtained while euglycemic are non-diagnostic. Sampling must occur during documented symptomatic hypoglycemia when plasma glucose is below 55 mg/dL.\n**C. Insulin, glucose and C-peptide during an episode.** Sampling during a symptomatic episode (such as her plasma glucose of 50 mg/dL) tests whether insulin, C-peptide, and proinsulin remain inappropriately elevated for low glucose. Pairing these with an oral hypoglycemic screen distinguishes surreptitious secretagogue use from exogenous insulin, which suppresses C-peptide.\n**D. Morning plasma cortisol level.** Cortisol and growth hormone deficiency only cause hypoglycemia in ill, malnourished, or hypopituitary patients after prolonged fasting beyond roughly 4 hours, playing no role against acute hypoglycemia. She is an otherwise well health care worker whose episodes occur exclusively at work.\n\nTrap: Insulin, glucose and C-peptide after fasting tempt as the right tests, but they are informative only when drawn during an episode.\n\nReference · Harrison 22e, Ch. 418, pp. 3231, 3235.",
     "images": [],
     "topic": 22,
     "law": false,
@@ -371473,34 +371473,34 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Insulin and glucose after an overnight fast.** Values taken when she is well cannot show inappropriate insulin during hypoglycemia."
+          "body": ". Insulin and glucose after an overnight fast.** Measuring insulin and glucose after an overnight fast when she is normoglycemic cannot demonstrate failure of insulin suppression. Moreover, C-peptide and oral secretagogue screening are also needed to distinguish exogenous insulin from endogenous hyperinsulinism or sulfonylurea use."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Insulin, glucose and C-peptide after fasting.** The right analytes, but they are informative only when measured during an episode."
+          "body": ". Insulin, glucose and C-peptide after fasting.** Glucose, insulin, and C-peptide are the core diagnostic analytes, but fasting values obtained while euglycemic are non-diagnostic. Sampling must occur during documented symptomatic hypoglycemia when plasma glucose is below 55 mg/dL."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Insulin, glucose and C-peptide during an episode.** Sampling during hypoglycemia shows whether insulin and C-peptide fail to fall as they should."
+          "body": ". Insulin, glucose and C-peptide during an episode.** Sampling during a symptomatic episode (such as her plasma glucose of 50 mg/dL) tests whether insulin, C-peptide, and proinsulin remain inappropriately elevated for low glucose. Pairing these with an oral hypoglycemic screen distinguishes surreptitious secretagogue use from exogenous insulin, which suppresses C-peptide."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Morning plasma cortisol level.** Cortisol deficiency is a cause in ill or medicated people; she is otherwise well, and her episodes occur only at work."
+          "body": ". Morning plasma cortisol level.** Cortisol and growth hormone deficiency only cause hypoglycemia in ill, malnourished, or hypopituitary patients after prolonged fasting beyond roughly 4 hours, playing no role against acute hypoglycemia. She is an otherwise well health care worker whose episodes occur exclusively at work."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Hyperinsulinemic hypoglycemia is diagnosed by measuring plasma glucose, insulin, C-peptide and proinsulin, and screening for oral hypoglycemic agents, during an episode of hypoglycemia; the values need not be high, only inappropriately high for the low glucose.** Factitious hypoglycemia from surreptitious insulin or a secretagogue is most common among health care workers.\n"
+        "text": "**Hyperinsulinemic hypoglycemia is diagnosed by measuring plasma glucose, insulin, C-peptide and proinsulin, and screening for oral hypoglycemic agents, during an episode of hypoglycemia; the values need not be high, only inappropriately high for the low glucose.**\n"
       },
       {
         "options": [
