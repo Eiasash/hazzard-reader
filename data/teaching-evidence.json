@@ -12,18 +12,6 @@
       "firstSix": "Influenza and pneumococcal vaccines should be",
       "sha256": "85baa8afc2f4b33ce9c59f9c01a21378376f149426e39375bda93c3d7a6f086c"
     },
-    "question/mcq-10163f2b99f5abe875d7d917/opening@e2857c6602f77e12bc5e80d91bae4709df88d75b7415c60570cdf34dd02e74f2": {
-      "source": "Hazzard 8e",
-      "locator": "p. 388",
-      "firstSix": "Because many older adults are taking",
-      "sha256": "18043e40adbcca9fb718760f4c726e1b56e442cc1d2b6c3fbe74168801ff968b"
-    },
-    "question/mcq-10163f2b99f5abe875d7d917/option/2@c2d8215bfe9036ee2ec3ea3d4d66c3e6ee688b9703be114910838e36298bb30d": {
-      "source": "Hazzard 8e",
-      "locator": "p. 384",
-      "firstSix": "When either general or neuraxial anesthesia",
-      "sha256": "b6af06bc4355ddad3e4c539d0f944f56d33d96429822fb29d6d7079ce1780ecb"
-    },
     "question/mcq-10163f2b99f5abe875d7d917/trap@bf089558341fce7b93ec19f298262d6d10f5420799987a329ddba8be4d755fdc": {
       "source": "Hazzard 8e",
       "locator": "p. 388",
@@ -59,12 +47,6 @@
       "locator": "p. 936",
       "firstSix": "The median age of onset is",
       "sha256": "f5eb1f62de93d51d5d4846216eff1a989286bade96fb72421b10ce0bcd7be992"
-    },
-    "question/mcq-17e66840ae11bd49e4b668cf/option/3@a1c6c9a8af0b870824e4c3e312bbef7aaad5f64c8af6522765c57b01f7baae42": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1064",
-      "firstSix": "These medications have a high risk",
-      "sha256": "ad311aceae276329f304c0e142b2f78f4e87b06ab7ec3318fa8dce3f9a7efead"
     },
     "question/mcq-17e66840ae11bd49e4b668cf/trap@237107fb80956df52aac8d712d8ab36734306095de39fca3dc5c855ddfe2155b": {
       "source": "Hazzard 8e",
@@ -125,12 +107,6 @@
       "locator": "p. 637",
       "firstSix": "Best practice guidelines recommend the Timed",
       "sha256": "227e13924a999fe8541d31f9479f5252fa1f081e0a35e31188c9504b77eb16ef"
-    },
-    "question/mcq-3877d8bf6c827ba155cc74d5/trap@1f7229790a8a43cd3426d916b1fba79ef243417016026af6509a44f85f71f62b": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1688",
-      "firstSix": "TABLE 105-9 DIRECTED ANTIBIOTIC TREATMENT IN",
-      "sha256": "483a242931d83fbe3af6b794b853ed9ee1ab9d53bb1af7f63c87a064d26395f8"
     },
     "question/mcq-3e85381471c86c4427c12e34/opening@73441f23bb6849bd4d18b989a423adab54582920c973019cf9e99600a460f0db": {
       "source": "Hazzard 8e",
@@ -282,12 +258,6 @@
       "firstSix": "Although sympathetic outflow is greater with",
       "sha256": "20c1e68346b092140591d0298df191662c8a200bf9be1506f03a9ec5fb48c9e1"
     },
-    "question/mcq-63bf3798074f1dec36283b45/option/1@afe0567e3e331b2f6c42c8696f8db43bbb0793c167e061e402f1fe45228c1bda": {
-      "source": "articles/1_AGS-Beers-2023.pdf",
-      "locator": "PDF p. 17",
-      "firstSix": "Antidepressants selected Mirtazipine SNRIs SSRIs TCAs",
-      "sha256": "48a814e2be17f0dc9dd587a68d049b6ee1d4fac856978ada03e502ba4e3d9e84"
-    },
     "question/mcq-65f1b2348078e99a77093d23/opening@68943e92d1273e7a59c0c2465055a42b70e688eec0daba8b931630cb3259e528": {
       "source": "Hazzard 8e",
       "locator": "p. 1180",
@@ -389,12 +359,6 @@
       "locator": "p. 232",
       "firstSix": "TABLE 16-6 SCREENING HEALTH MAINTENANCE AND",
       "sha256": "9e2a1b52ed5297c23846f1857996ae3906a5f65a86f25123d192f0dd633a4f64"
-    },
-    "question/mcq-92095288eae48f2eb7420b46/option/3@cbab9a08897518dfc4f1658cd8096ccf34da0f2843e4ac405c68aeb8841afe5c": {
-      "source": "Harrison 22e",
-      "locator": "p. 2181",
-      "firstSix": "Graduated compression stockings of 30-40 mmHg",
-      "sha256": "c1ff59ebbc0aa1454587042c2a54510b2d120a313439f26c9c7c5afe12b4d1bc"
     },
     "question/mcq-92095288eae48f2eb7420b46/trap@72e7d638309d9de2a5cb4e7c0a65d04d5fea0d0957775ceb772a7e9e584b2723": {
       "source": "Hazzard 8e",
@@ -515,12 +479,6 @@
       "locator": "PDF p. 9",
       "firstSix": "Therefore in a right hemisphere middle",
       "sha256": "9d1d80ecf8a95f9294e8975babe25fc57f08b9b9fb7d4f9996572ea75194045c"
-    },
-    "question/mcq-db9b505b636e803c1bb580ce/opening@22b8298782ab313569d1f1ee848c4441be132b64019b711b34b113c4dcf97a72": {
-      "source": "Hazzard 8e",
-      "locator": "p. 489",
-      "firstSix": "Diabetes mellitus and cardiovascular disease two",
-      "sha256": "fcbf67f5043f9e3b913b90adaf99371fbcd7f25c01e41ad3a99450b06413093f"
     },
     "question/mcq-db9b505b636e803c1bb580ce/option/3@555886dc3f5305a2dfded9be4bcd690af4f48c35e3a6910954d99181dbb98b72": {
       "source": "exam-cited/Hearing - Age-related hearing loss NEJM 2024.pdf",
@@ -810,18 +768,6 @@
       "firstSix": "The minimum effective dose from a",
       "sha256": "afac24954cba96031eec5bfac0d5c43e18211c661d455c9f8678e1b93f54d12f"
     },
-    "question/mcq-7593edb2a1e3694c0322514e/opening@5d1c5c126bf01309e8f22059a252fa8561272ff87317b153421f44064a0f30af": {
-      "source": "Harrison 22e",
-      "locator": "p. 126",
-      "firstSix": "TABLE 18-4 Red Flag Symptoms and",
-      "sha256": "9c9f3c2b5acca6f07634b666092a290d2cbc1c3f5fa2a566609aec36b1a63e30"
-    },
-    "question/mcq-7593edb2a1e3694c0322514e/option/2@905a23e3fd91e8b79f58de59dc72d0d7b205aa5444d34b78744f9e89b3ce19c3": {
-      "source": "Harrison 22e",
-      "locator": "p. 120",
-      "firstSix": "Neurogenic claudication which has a sensitivity",
-      "sha256": "9a3d34fc8c90567e69a779f8ac97cfc489c3a2add5f05842c11cd67598820732"
-    },
     "question/mcq-7593edb2a1e3694c0322514e/trap@205b2e08dc97f4b3c6c96a74795121503b506d255b5bab0d6c38e3e7f41310ab": {
       "source": "Harrison 22e",
       "locator": "p. 126",
@@ -1043,12 +989,6 @@
       "locator": "p. 2053",
       "firstSix": "In patients with acute severe MR",
       "sha256": "045a3249fd2a7263de874f8b8067d1dc03d68fde79557da4db1a73f4710a10a9"
-    },
-    "question/mcq-edb56cc276c9ff8b92f5efb3/opening@769565db7bbdd87912203da7ebd289332bb651ff990cad0acc6f3b555ff41489": {
-      "source": "Harrison 22e",
-      "locator": "p. 2377",
-      "firstSix": "Aminoglycosides and amphotericin B both cause",
-      "sha256": "7ed3c1310800403d70ab2012d38c7b65b7460076a910f17023669ce812e2ab34"
     },
     "question/mcq-f32d9fb1734647649c885c9b/key-note@7e99c51139374b068e29fabffae0ffac599571e7b4b52cbba3d26f5a80437aba": {
       "source": "Harrison 22e",
@@ -2868,12 +2808,6 @@
       "firstSix": "When feasible stopping the medication switching",
       "sha256": "0b3082feadf81ea2ca9a8b7fbcfbae4d08110876a4caed5338b0201a51c38901"
     },
-    "question/mcq-e745d36d822fbba49f2bc43c/option/3@65cb097d22f6e63b0dc1a520086c3a8c9ba5e3c891d64d1478a149aeae7d6c48": {
-      "source": "guidelines/PMC11095842-Joglar-2023-ACC-AHA-ACCP-HRS-AF-guideline-Circulation-fulltext.xml",
-      "locator": "section: Periprocedural Management",
-      "firstSix": "Higher bleeding risk surgeries include intra-abdominal",
-      "sha256": "7ef4d0e29eb8515ea8baa75a0beace270a93c9111cfa88a7802e9bc839d5c243"
-    },
     "question/mcq-e98497a1250e0ae6cd89ec5b/option/1@20aa379f800d796132f9d74eda6c7a1f824d2f8bfbdc87a72d435431def3335d": {
       "source": "Hazzard 8e",
       "locator": "p. 582",
@@ -3443,12 +3377,6 @@
       "locator": "p. 1225",
       "firstSix": "However these side effects are quite",
       "sha256": "6ee96ca201bf96b40c0c726e9266109d641ee24f827bcedea5637a86539f1a14"
-    },
-    "question/mcq-4f5d5e1faeb9ad4a1e952c6c/option/3@f62838f6328a751bf00d0fd5363fe53731f440fd6684e12273417d01f83ff8fb": {
-      "source": "Hazzard 8e",
-      "locator": "p. 788",
-      "firstSix": "Patients with cardiovascular disease are also",
-      "sha256": "b7a26303fde90e561da2335c7c4928c24e724a55d6a72cc866dfe5bc8c6e42dc"
     },
     "question/mcq-5247ac9361ebd454c1b5a0c4/option/2@0b38e77752245dc1e0b4b05ca84c95c9b2a7ac94009c32c224da66bc3cd4522c": {
       "source": "guidelines/Precedex-dexmedetomidine-FDA-label-2026.pdf",
