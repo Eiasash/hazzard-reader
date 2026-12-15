@@ -218,7 +218,7 @@ no: Eugonadal man, testosterone does NOT improve libido, activity, or ED, treat 
 
 > Current practice (not the book): In TRAVERSE, men with hypogonadism and cardiovascular disease or high cardiovascular risk had similar rates of major cardiovascular events with testosterone and placebo (**7.0% vs 7.3%**). The testosterone group had more atrial fibrillation, acute kidney injury, pulmonary embolism and clinical fractures (fracture hazard ratio 1.43). Desire and activity improved, but erections did not — Lincoff et al., 2023, Pencina et al., 2024, and Snyder et al., 2024.
 
-<p class="section-sources">Sources: <a href="?chapter=37#p551">Hazzard p. 551–553</a>; <a href="?chapter=44#p647">Ch. 44 p. 647</a>; <a href="?chapter=97#p1534">Ch. 97 p. 1534</a>; <a href="https://www.maccabi4u.co.il/maccabi_circles/longevity/testosterone/">Maccabi, low testosterone (2026)</a>; <a href="https://uroweb.org/guidelines/sexual-and-reproductive-health/chapter/male-hypogonadism">EAU, male hypogonadism, Table 3.4 (2026)</a>; <a href="https://pubmed.ncbi.nlm.nih.gov/38231621/">TRAVERSE fracture substudy (2024)</a></p>
+<p class="section-sources">Sources: <a href="?chapter=37#p551">Hazzard p. 551–553</a>; <a href="?chapter=97#p1534">Ch. 97 p. 1534</a>; <a href="https://www.maccabi4u.co.il/maccabi_circles/longevity/testosterone/">Maccabi, low testosterone (2026)</a>; <a href="https://uroweb.org/guidelines/sexual-and-reproductive-health/chapter/male-hypogonadism">EAU, male hypogonadism, Table 3.4 (2026)</a>; <a href="https://pubmed.ncbi.nlm.nih.gov/38231621/">TRAVERSE fracture substudy (2024)</a></p>
 
 ## Book quirks
 

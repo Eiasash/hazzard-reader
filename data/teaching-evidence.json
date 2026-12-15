@@ -13912,12 +13912,6 @@
       "firstSix": "eocccccce Reccccccce Age 60 years Menopause",
       "sha256": "c288138ec618a7e0f1cc2de2230fbbe32a1624b590f479e8a38dda390d303d92"
     },
-    "study/36s/sentence/cef1427dbb6e3feaae11@cef1427dbb6e3feaae11d7e228bc4a89db5f0850c9e14b1f942af504280800aa": {
-      "source": "Harrison 22e",
-      "locator": "p. 712",
-      "firstSix": "For women with evidence of functional",
-      "sha256": "b91f344a86b365bf6bb1bcfe7a48c28581d9bff8270feac0543c1b4fb0062494"
-    },
     "study/42s/row/8d987de33a9096323eda@023a31b98dd02811e125172293054a03a2064911617ed83fce73ef5259a0a5da": {
       "source": "Hazzard 8e",
       "locator": "p. 621",
@@ -15431,6 +15425,108 @@
       "locator": "p. 590",
       "firstSix": "Separation surgery is the circumferential excision",
       "sha256": "73f3b50923a662addf9c993f9bcfafedb1573b98ac368badbb45362c6af1537c"
+    },
+    "flashcard/ch15-study-recall-10@afcedc8346892cc1148d809043ad5a68b0d7d35ebf2b2b3b7a6204cb662f8f70": {
+      "source": "Hazzard 8e",
+      "locator": "p. 215",
+      "firstSix": "These factors include A osteoporosis fractures",
+      "sha256": "69c50305c26255e2fbd363d0a487aea49c9699be5471719cb11c44cbf5f266b0"
+    },
+    "flashcard/ch62-study-recall-5@df5aee3afa799f38cf27439a4ce289e326b99302127070d2024e8b1607a439b3": {
+      "source": "Hazzard 8e",
+      "locator": "p. 960",
+      "firstSix": "Branch occlusions cause third nerve palsy",
+      "sha256": "dea83673722a4fdfcfe0d86cf2f14f5851e7fd19c5f6b8c8ebf5288090c96965"
+    },
+    "flashcard/ch65-study-recall-14@210ddd3c98e25a19e85106c7a8f313a94045aa57705734f91ea17f6290446d6e": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1018",
+      "firstSix": "If patients indicate that they have",
+      "sha256": "20e5319e51f84cd3cca0eadd44c8203151ceda461294a799382ba23df7110d99"
+    },
+    "flashcard/ch66-study-12@eaebbc2565736fca4b3e317e5253522e618d512d685c6c71c2409fbdf1a2b1a2": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1034",
+      "firstSix": "Benzodiazepines are also to be used",
+      "sha256": "cc202873190aaa5fbdfe95feddc85f3332518212048608452147aa3cbf9400c9"
+    },
+    "flashcard/ch66-study-5@3d180cdd7fd049c253f781b3cffde97768271efa14495cf2bcd34243762c7757": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1030",
+      "firstSix": "Management and Treatment of Suicidal Patients",
+      "sha256": "9a7fc09fc73e78a596ed121fb931273a116d72d219c4e98817a643ce223ae738"
+    },
+    "study/105s/sentence/1f35176ea937ed1ac149@1f35176ea937ed1ac149dfe4b88e7c6c17e15d3f5b6039249e3c9c567f0ea5ce": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1696",
+      "firstSix": "For patients who require a regimen",
+      "sha256": "e115d93d454cf498b5dfdca336ce3c41e9ce41808ec5e0bf25cc7e1b97834b77"
+    },
+    "study/36s/sentence/ccbc74f47550bd6ba9ee@ccbc74f47550bd6ba9ee10351a9b3b9f4314a1c9bf6d792c8115683232e1771f": {
+      "source": "Harrison 22e",
+      "locator": "p. 712",
+      "firstSix": "For women with evidence of functional",
+      "sha256": "b91f344a86b365bf6bb1bcfe7a48c28581d9bff8270feac0543c1b4fb0062494"
+    },
+    "study/62s/sentence/2ff16c40bac7f602fa92@2ff16c40bac7f602fa922f4dfa744e5fa60aaef5996d1ea57948750d7a46cdf1": {
+      "source": "Hazzard 8e",
+      "locator": "p. 962",
+      "firstSix": "Other causes of cerebral infarction Although",
+      "sha256": "b3e864f26cfa537f816729278e06a50e5da6d01a1b36350422601a569d285665"
+    },
+    "study/62s/sentence/d71ff6f0dc04fb1ad6cd@d71ff6f0dc04fb1ad6cdbb0ed7bda35cd78eb6cb5e462c1c715faae6ba807d52": {
+      "source": "Hazzard 8e",
+      "locator": "p. 964",
+      "firstSix": "Acquired hypercoagulable states mainly with the",
+      "sha256": "08354ac5db52d4f2cb59ab9143206b4e4fbed2340d9ed2bffb95444a4af98a26"
+    },
+    "study/65s/sentence/d8686500979042d01985@d8686500979042d019851d05e356975b3c871bd7769c22a7d8ed2210d29715d7": {
+      "source": "guidelines/PubMed-36867173-Lenze-2023-OPTIMUM-augmentation-vs-switch-geriatric-TRD-abstract.txt",
+      "locator": "section: CONCLUSIONS",
+      "firstSix": "In older adults with treatment-resistant depression",
+      "sha256": "f6616df410680f247b0ab444d3e4b47ab6b69110353b00db15bcf4f86893a528"
+    },
+    "study/66s/sentence/d220737409c3d8495ef6@d220737409c3d8495ef6196cb1513057d39c5d7bcceaa127bf1984d3784efe20": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1038",
+      "firstSix": "The evaluation and treatment of benzodiazepine",
+      "sha256": "3df8b9ad22240d71babdd851b9972342cd76521542c3a07a4a191d8540dd7b55"
+    },
+    "study/66s/sentence/f5296fc25b2e373801f6@f5296fc25b2e373801f62c059e4ce2d12a2370a927a3f043ad94e19189d78c6b": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1034",
+      "firstSix": "The cornerstone of pharmacological treatment is",
+      "sha256": "3c1fac792044a3c07f48d29fe6b85014ba1920ee202498d2332a2f8b86ed12f8"
+    },
+    "study/98s/sentence/0dd08375994fd3a75f74@0dd08375994fd3a75f74ecc884a9ad817bfdcb929563c3e337c24787aefd7304": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1556",
+      "firstSix": "For patients with tumors of 1",
+      "sha256": "10df4c9a3a1bb4f86489d3a4be20126e518477d4ddd25812ad41450ca9d71541"
+    },
+    "study/98s/sentence/45091efe9f9e2568320b@45091efe9f9e2568320b65b0909308d7c996d6355a916b3d06644ae12902592a": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1556",
+      "firstSix": "Since TSH has a trophic effect",
+      "sha256": "3ae4c60ae078089d4f65095f01613c9bf1106f981255fcc8685121648bd5e606"
+    },
+    "study/98s/sentence/9c3e81205837e6ec1852@9c3e81205837e6ec185256aea9df5505b94a6263329c17ee05cf729e13e124c2": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1549",
+      "firstSix": "Of the 19 signs examined the",
+      "sha256": "c40e8f636675439eed3d7a1684afafe6d1b8599b072df3f46298fef8d42263b8"
+    },
+    "study/H142s/sentence/f0d7f229d9c641e01003@f0d7f229d9c641e010032f06faa2f797efb38c48c81fc1137ca2b442432e6fd5": {
+      "source": "Harrison 22e",
+      "locator": "p. 1114",
+      "firstSix": "NMDA receptor antibodies have been reported",
+      "sha256": "e37094442f800ff82fc071b612277013a54a68a7a3b30b1c0a5de0483a36e72c"
+    },
+    "study/H438s/sentence/ba2e1f7b6bbec1ab10df@ba2e1f7b6bbec1ab10dff8d4bc3739c170370ec53be792d7996c6b2cf87638a2": {
+      "source": "Harrison 22e",
+      "locator": "p. 3441",
+      "firstSix": "Suboccipital decompression is recommended in patients",
+      "sha256": "681e75f6ab04e097a528d4c7bc72a69db5e6c4dcf5675d2fce407cf2382fbfd5"
     }
   },
   "corrections": {
@@ -19451,12 +19547,12 @@
       "issue": "numbers-n2#38/41/42/106/107"
     },
     "study/62s": {
-      "change": "fc6c47b5fdf4bfb71d1de754679f554a6aa525dda177689f626baf12e3748b7f",
-      "issue": "numbers-n2#3/43/44/45/46/108/111/112"
+      "issue": "r2-pg9#27/29/30/31/32",
+      "change": "d434e193434cf45a699d6631f3f7a7303560fe389ca88e0135463354532326e2"
     },
     "study/65s": {
-      "change": "ec66d2b2d9a7cd32f5d187fa5c213ebc2695269ebcf35ff896df5f81eb327e44",
-      "issue": "numbers-n2#4/49/51/52"
+      "issue": "r2-pg9#34/35/36/37/39/40/41/42/43",
+      "change": "b3145b15b45432dbc51379a90f02432b89b432c25597c1f9f14470d60775b0a5"
     },
     "study/68s": {
       "change": "82dfe5d3d161fd98be4cff3b22c2765ee9acb80ab5e4e8b7da40b64e799cbc25",
@@ -19499,8 +19595,8 @@
       "issue": "numbers-n2#131"
     },
     "study/98s": {
-      "change": "98d99fe46002e96ee79e0613aa23430f3fe0912da78b1135958a44b10d01739e",
-      "issue": "numbers-n2#132"
+      "issue": "r2-pg9#56/57/58",
+      "change": "46a9038acb2726ed0982426729eb04099f15180689a9f9ba43abf9cea78c16fc"
     },
     "study/H14s": {
       "change": "7d052edb03a3b748ebec30e2e68c41a3f4393176b061ca68f69b8dca42c96a4a",
@@ -19783,8 +19879,8 @@
       "change": "c457d548d5ac2ebae33910a442c05b3a535d6167c796f44fc58d8998883e730f"
     },
     "study/105s": {
-      "issue": "numbers-n3#161/162/163/164/165/166",
-      "change": "564b1aea413bc04eb93f3a8e6741723a0376dd4447f6d7dc04319a35472db8ec"
+      "issue": "r2-pg9#0",
+      "change": "a0543da985c86618d432270690180b605d42cf66baea5b8bfe8be1d4dd4f4ddc"
     },
     "study/108s": {
       "issue": "numbers-n3#167/168",
@@ -19795,8 +19891,8 @@
       "change": "2c6c6a0180c6efb6142d9d124177018c9b2a0646bd94a772532e44f91c192232"
     },
     "study/15s": {
-      "issue": "numbers-n3#6/7/8",
-      "change": "3235f6708a21b769a497416ccdac03cbec197af5c559df14a791561ef8066876"
+      "issue": "r2-pg9#79/81",
+      "change": "c27a433dea46e30bfc1ed379341119e88c858f801ff757878a48cb847cf27eae"
     },
     "study/18s": {
       "issue": "numbers-n3#9/10/11/12",
@@ -19819,8 +19915,8 @@
       "change": "c7a5b7a4e47447a78c097e0132433ddb368c7c3b6514f072be870331df3576f9"
     },
     "study/36s": {
-      "issue": "numbers-n3#31/32/33/34",
-      "change": "e510ab08ec7a6658696fcc40de895440c3f01c724ff3a0bb5f577dcd5e6ecc57"
+      "issue": "r2-pg9#67/69",
+      "change": "5f33f776f77e0bdda7ace1b5c3a8f762928128456b11c299a6165af3c90bb3f5"
     },
     "study/42s": {
       "issue": "numbers-n3#35/36/37",
@@ -19843,8 +19939,8 @@
       "change": "09d9caf030838743138ec98f1da40a95ab49df42faae706245ea17d1ec5084e6"
     },
     "study/66s": {
-      "issue": "numbers-n3#84/85/86/87/88/89/90",
-      "change": "4eae0e289fc939cfa26e2749c20ae0b18b878275bb910edd67ac57e598385ac8"
+      "issue": "r2-pg9#60/61/62/63/64",
+      "change": "da3aa946672daf0a03aee27c5996ead282d6fcce52671e04f4e16ff6ea2327e9"
     },
     "study/69s": {
       "issue": "numbers-n3#91/92/93/94/95",
@@ -19895,8 +19991,8 @@
       "change": "32ef12fd413f0bb8e9858019a92998dbdac0c7619d848dcb29e4936c28e3eb94"
     },
     "study/H142s": {
-      "issue": "numbers-n3#182",
-      "change": "713332eeb5185afaebc04725a95fb04b13f9807aeeef657f0d81fcf0ed3211e4"
+      "issue": "r2-pg9#94",
+      "change": "f7d3a1fcfa6058876122935107d1797dd0c0e076cac2b9a594f586cba9bcee2e"
     },
     "study/H15s": {
       "issue": "numbers-n3#192",
@@ -19949,6 +20045,74 @@
     "study/H80s": {
       "issue": "numbers-n3#174/175/176",
       "change": "419d32c64de6c42e5a7878273d65a42ac7b5f10a5b5aec52ba6a78c85ef2f40e"
+    },
+    "flashcard/ch15-study-recall-10": {
+      "issue": "r2-pg9#81",
+      "change": "e3aaf6677b49c8f1b2f12fd1f9584b5618fbbbd2708660141b51a960e93f22b3"
+    },
+    "flashcard/ch62-study-clinical-dwi": {
+      "issue": "r2-pg9#29",
+      "change": "65d9c0fdc38ed612d8dba8fc700cf9b0107e951fe152e3e94825f2f2b6f2a24e"
+    },
+    "flashcard/ch62-study-recall-14": {
+      "issue": "r2-pg9#32",
+      "change": "b4ab014b5830596e9da1f545c6cf27df3f2c31db8510b464c9c50c9a451662e3"
+    },
+    "flashcard/ch62-study-recall-3": {
+      "issue": "r2-pg9#30",
+      "change": "8276684d06e6c348da0d48778ba3c30c17f22c9324ec9c46f6d883d8facc0a7d"
+    },
+    "flashcard/ch62-study-recall-5": {
+      "issue": "r2-pg9#31",
+      "change": "6a91d62c2b42718b8879ddcc3b36341717ba7e21a71e056cdd86849afa7c3708"
+    },
+    "flashcard/ch65-study-recall-10": {
+      "issue": "r2-pg9#39",
+      "change": "5a9113e197809c7da5faed1333e72dcc8483ad1627b3d597964ac4b0b5eee199"
+    },
+    "flashcard/ch65-study-recall-11": {
+      "issue": "r2-pg9#40",
+      "change": "fe572d8f76c9c2bf1f1524fb1201d4f36dbce76bcc3cf23f1e679b180c63d668"
+    },
+    "flashcard/ch65-study-recall-12": {
+      "issue": "r2-pg9#41",
+      "change": "13b3768d4eec6d73ba85081ccb6e6870a97054dbf649616c69da31e6bd4fc09c"
+    },
+    "flashcard/ch65-study-recall-14": {
+      "issue": "r2-pg9#42",
+      "change": "4c7cc81a2a738add13c3e55d79987ff601c6154c0547b734b1da8cf32cf6d2ea"
+    },
+    "flashcard/ch65-study-recall-15": {
+      "issue": "r2-pg9#43",
+      "change": "4ce299a2ae56f449affff056bab1bfa8dd2b98ddfaa02c45febf620585486b2e"
+    },
+    "flashcard/ch65-study-recall-2": {
+      "issue": "r2-pg9#36",
+      "change": "075f6121297524b3278c88b40c88f75d667e905ea4400f7da0885cc2f53750e8"
+    },
+    "flashcard/ch65-study-recall-4": {
+      "issue": "r2-pg9#37",
+      "change": "e7513c72cdca2a4551ca366918d23cbef758a237835c4403a8b59f21b8c19673"
+    },
+    "flashcard/ch66-study-12": {
+      "issue": "r2-pg9#64",
+      "change": "fba1fd9624839d6abba89622e929d99a30d09a2fc7e8c66517ccdd84306d6af4"
+    },
+    "flashcard/ch66-study-5": {
+      "issue": "r2-pg9#63",
+      "change": "331fed531ee0d7de4a8ee77b4d592ef5220aeb654fbc3159a01a2c0c56878e0b"
+    },
+    "flashcard/ch9-study-18": {
+      "issue": "r2-pg9#47",
+      "change": "68c3e5ef089a13b76d770b5c621c66ee42d8eac88b7462d631c3d13f447eb9b5"
+    },
+    "flashcard/ch9-study-5b": {
+      "issue": "r2-pg9#51",
+      "change": "14ba9a620d9814cd2e94bba666581d551175c50951ee9f7250a34a79e908a957"
+    },
+    "study/H438s": {
+      "issue": "r2-pg9#95",
+      "change": "c3034064487f7597a84bc5b3616bd8e12c39f916d5077c5eeb024a1963efb961"
     }
   }
 }
