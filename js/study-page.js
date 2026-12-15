@@ -182,7 +182,7 @@ window.HazzardStudyPage = (() => {
   // any self-test sections. Moved at display time, after highlight units were registered
   // in source order, so saved marks keep their ids and the chapter files keep their sentences.
   const TRAILING='.chapter-nav,.memory-aids,#memory-aids,[data-reader-metadata="memory-aids"],.study-cram,.endcap,script,template';
-  const SECTION_END='h2,details.study-group,details.study-test,details.study-numbers,details.chapter-exam-membership,.study-flashcards,[data-study-flashcards],'+TRAILING;
+  const SECTION_END='h2,.law-lessons,details.study-group,details.study-test,details.study-numbers,details.chapter-exam-membership,.study-flashcards,[data-study-flashcards],'+TRAILING;
   const EXAM_LIST_TITLES=new Set(['past exam questions','exam questions','past-paper questions on this chapter']);
   const TEST_TITLES=new Set(['test yourself','recall drill','recall']);
   function israelHeading(el){
@@ -318,6 +318,34 @@ window.HazzardStudyPage = (() => {
       }
     }
   }
+  // Required articles and their exam notes share the syllabus numbering.
+  // Join the existing nodes only after the source-order marks are attached.
+  function joinArticles(copy){
+    if(copy.hasAttribute('data-citation-lesson'))return;
+    const cards=copy.querySelector(':scope > .law-lessons');
+    if(!cards)return;
+    const headings=[...copy.querySelectorAll(':scope > h2')];
+    const test=headings.find(testYourselfHeading);
+    if(!test)return;
+    for(const card of cards.querySelectorAll(':scope > .law-lesson[data-article-item]')){
+      const i=Number(card.dataset.articleItem)-1,heading=headings[i],end=headings[i+1];
+      const extra=card.querySelector(':scope > h2');
+      if(!heading||!end||!extra||heading===test)continue;
+      // Keep both link targets and the original words for saved selections.
+      // Without a saved mark, only the primary article title is visible.
+      const previous=document.createElement('div'),title=document.createElement('strong');
+      previous.id=extra.id;
+      if(extra.dataset.unit)title.dataset.unit=extra.dataset.unit;
+      title.hidden=!extra.querySelector('[data-marked]')&&!extra.matches('[data-marked]');
+      title.append(...extra.childNodes);previous.append(title);extra.replaceWith(previous);
+      const body=document.createDocumentFragment();
+      for(let n=heading;n&&n!==end;){
+        const next=n.nextSibling;body.append(n);n=next;
+      }
+      card.prepend(body);
+    }
+  }
+
   function mount(copy, chapter) {
     if (!copy || !/^(?:\d+s|laws|articles)$/.test(String(chapter)) || copy.dataset.notLoaded || copy.classList.contains('study-page')) return;
     if(/^\d+s$/.test(String(chapter)))applyTopicOrder(copy,chapter);
@@ -339,7 +367,11 @@ window.HazzardStudyPage = (() => {
       mergeRepeats(copy);
     }
     if(/^\d+s$/.test(String(chapter))){moveIsraelLast(copy);groupTested(copy);}
-    else if(String(chapter)==='laws'){moveSectionsLast(copy,el=>el.matches('.study-flashcards,[data-study-flashcards]'));moveSectionsLast(copy,testYourselfHeading);}
+    else{
+      if(chapter==='articles')joinArticles(copy);
+      moveSectionsLast(copy,el=>el.matches('.study-flashcards,[data-study-flashcards]'));
+      moveSectionsLast(copy,testYourselfHeading);
+    }
     tagPageCitations(copy);
       if (location.hash === '#chapter-cram' && !copy.querySelector('#chapter-cram')) {
         const numbers = copy.querySelector('#study-key-numbers');

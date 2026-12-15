@@ -229,11 +229,7 @@ window.HazzardDrugs = (() => {
       function renderPassageItem(p) {
         const row = el('li'), link = el('a', locationLabel(p)); link.href = passageURL(p);
         row.append(link);
-        let excerpt=p.excerpt||'';
-        const heading=p.section?.trim();
-        if(heading&&excerpt.startsWith(heading)&&/^\s+\S/.test(excerpt.slice(heading.length))){
-          excerpt=excerpt.slice(heading.length).trimStart();
-        }
+        const excerpt=p.excerpt||'';
         if(p.sourceLocator){
           if(excerpt)row.append(el('blockquote',excerpt,'drug-excerpt content-note'));
           else if(!p.pageArt?.length)row.append(el('small','Mention on the printed page'));
@@ -354,8 +350,14 @@ window.HazzardDrugs = (() => {
       function brandRows(brands){
         const list=el('ul');
         for(const brand of brands){
-           const row=el('li'),link=el('a',brand.name);link.dataset.standaloneLink='';link.href=brand.sourceUrl;if(/^https?:\/\//i.test(brand.sourceUrl||'')){link.target='_blank';link.rel='noopener noreferrer';}
-          if(brand.hebrewName)link.append(' ·\u00a0',el('bdi',brand.hebrewName)); // the dot never ends a line on its own
+          const row=el('li'),link=el('a','','drug-brand-name');
+          link.dataset.standaloneLink='';link.href=brand.sourceUrl;
+          if(/^https?:\/\//i.test(brand.sourceUrl||'')){link.target='_blank';link.rel='noopener noreferrer';}
+          link.append(el('bdi',brand.name));
+          if(brand.hebrewName){
+            const hebrew=el('bdi',brand.hebrewName);
+            hebrew.dir='rtl';hebrew.lang='he';link.append(' ',hebrew);
+          }
           row.append(link);
           if(brand.registrations?.length>1){
             const details=el('details'),registrations=el('ul');

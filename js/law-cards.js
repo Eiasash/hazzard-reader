@@ -259,6 +259,7 @@ window.HazzardLawCards = (() => {
   }
   function lesson(card,layout,isClinical=false){
     const section=document.createElement('section');section.id='law-card-'+card.id;section.className='law-lesson';
+    if(card.articleItem)section.dataset.articleItem=card.articleItem;
     const heading=document.createElement('h2');cardText(heading,card.studyTitle||card.title,layout);section.append(heading);
     const list=document.createElement('ul');for(const text of new Set(card.bullets)){
       if(!text.trim())continue;
@@ -333,6 +334,12 @@ window.HazzardLawCards = (() => {
     }
     return cachedArticleCorpus.clinical.some(t=>t.includes(q))&&!cachedArticleCorpus.law.some(t=>t.includes(q));
   }
+  function containsQuote(card,quote){
+    return (card.studyTitle||card.title).includes(quote)||card.bullets?.some(text=>{
+      const plain=text.replace(/<\/?cite\b[^>]*>/g,'');
+      return plain.includes(quote)||formatBulletPart(plain,true).includes(quote);
+    });
+  }
   async function decorate(copy,selected='',saved={},assignedHarrison=[]){
     const cid=copy.dataset.chapterId;
     if((cid!=='laws'&&cid!=='articles')||copy.querySelector('.law-lessons'))return;
@@ -344,7 +351,17 @@ window.HazzardLawCards = (() => {
       }
     }
     const quotes=[...Object.values(saved?.ranges||{}),...Object.values(saved?.marks||{})].map(m=>m.text?.trim()).filter(Boolean);
-    const data=await (cid==='articles'&&(selected||quotes.length)?read():readingCards(cid));
+    let data=await readingCards(cid);
+    if(cid==='articles'&&!data.cards.length){
+      // Opening an ordinary article with highlights needs only this page.
+      // Older notebooks can also point to a Harrison lesson on this route.
+      const pageText=copy.textContent;
+      const missing=quotes.some(q=>!pageText.includes(q)&&!data.articles.cards.some(card=>containsQuote(card,q)));
+      if(selected.startsWith('ima-harrison-')||missing){
+        const extra=await readingCards('harrison');
+        data={...data,cards:extra.cards,layout:{...data.layout,...extra.layout}};
+      }
+    }
     const articleSet=new Set(data.articles.cards),all=[...data.cards,...data.articles.cards],byId=new Map(all.map(c=>[c.id,c]));
     let requested=byId.get(selected);if(requested?.companionOf)requested=byId.get(requested.companionOf);
     const clinical=c=>isHarrisonCard(c)||!!c.articleItem||articleSet.has(c);
@@ -364,7 +381,7 @@ window.HazzardLawCards = (() => {
         if(!teaches(card))continue;
         const isH=isHarrisonCard(card);
         const show=focus?card.id===focus.id:!isH;
-        if(!show&&!quotes.some(q=>card.bullets.some(t=>t.replace(/<\/?cite\b[^>]*>/g,'').includes(q)||formatBulletPart(t.replace(/<\/?cite\b[^>]*>/g,''),true).includes(q))))continue;
+        if(!show&&!quotes.some(q=>containsQuote(card,q)))continue;
         const section=lesson(card,data.layout,true);section.hidden=!show;
         for(const alias of all.filter(c=>c.companionOf===card.id)){const spot=document.createElement('span');spot.id='law-card-'+alias.id;spot.dataset.readerMetadata='alias';section.prepend(spot);}
         wrap.append(section);
@@ -404,5 +421,5 @@ window.HazzardLawCards = (() => {
     });
   }
 
-  return {searchHarrison, decorate, questionLinks, isolateLocators, matchesClinicalText};
+  return {readingCards, searchHarrison, decorate, questionLinks, isolateLocators, matchesClinicalText};
 })();
