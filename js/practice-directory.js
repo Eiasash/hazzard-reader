@@ -509,6 +509,8 @@ window.HazzardPracticeDirectory = (() => {
       results.classList.remove('question-sittings');
       if(!shown.length){
         start.removeAttribute('href');
+        // The topic panel already explains that there are no open misses.
+        status.hidden=!!weakTopics.querySelector('.weak-empty');
         results.replaceChildren();return;
       }
       const limit=refreshPlace?.limit||(ticket===1&&Number.isInteger(prior.limit)?Math.max(PAGE,prior.limit):PAGE);
