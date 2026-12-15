@@ -24812,12 +24812,6 @@
       "sha256": "04b99090dad6545964591dfb4f71e2057406fc27273f43c0701bc7821ae9ac35",
       "source": "Hazzard 8e"
     },
-    "question/mcq-10163f2b99f5abe875d7d917/opening@9a3fa621a35b02f80d4825a8fdef354a9cfe232f596628391333f5e0d8f44a22": {
-      "firstSix": "In a 2018 systematic review and",
-      "locator": "p. 388",
-      "sha256": "f80bd1c5bbd65ffa8713435aa177504dd8a0e62e046edc6ac7d549e82efb1cb2",
-      "source": "Hazzard 8e"
-    },
     "question/mcq-10163f2b99f5abe875d7d917/opening@e2857c6602f77e12bc5e80d91bae4709df88d75b7415c60570cdf34dd02e74f2": {
       "firstSix": "Because many older adults are taking",
       "locator": "p. 388",
@@ -26276,12 +26270,6 @@
       "sha256": "30946aee750f03033f2c5f89323a133d26d60d0d32f9bcd1c78531f7d21fcefb",
       "source": "Hazzard 8e"
     },
-    "question/mcq-7444d692ff82667f2d542ca2/option/0@2a74be1b69d8d38e69f18c1dddab4281f584911957ef2633066d2dd4298826ec": {
-      "firstSix": "In particular the phenotype of frailty",
-      "locator": "p. 619",
-      "sha256": "f9bef6b6a3e799cd51cc840325b72226a2254c6d375ed3701bb524fff97c5224",
-      "source": "Hazzard 8e"
-    },
     "question/mcq-755606bb446afd8eb85ee844/opening@a98176cc3ab741c8cc4dc5a63adb525918a916d1ec651b846f60f4c59fae77d2": {
       "firstSix": "The most common cause of Cushing",
       "locator": "p. 1526",
@@ -26328,12 +26316,6 @@
       "firstSix": "Neurogenic claudication which has a sensitivity",
       "locator": "p. 120",
       "sha256": "9a3d34fc8c90567e69a779f8ac97cfc489c3a2add5f05842c11cd67598820732",
-      "source": "Harrison 22e"
-    },
-    "question/mcq-7593edb2a1e3694c0322514e/opening@5d1c5c126bf01309e8f22059a252fa8561272ff87317b153421f44064a0f30af": {
-      "firstSix": "TABLE 18-4 Red Flag Symptoms and",
-      "locator": "p. 126",
-      "sha256": "9c9f3c2b5acca6f07634b666092a290d2cbc1c3f5fa2a566609aec36b1a63e30",
       "source": "Harrison 22e"
     },
     "question/mcq-7593edb2a1e3694c0322514e/option/1@f9d08d221400a768e74c21d7132aef8306aa46b5872ba59bc967d2f8843fd4eb": {
@@ -26604,12 +26586,6 @@
       "firstSix": "Universal design in small portable electronic",
       "locator": "p. 481",
       "sha256": "bac60780a28e302f1b35dd5ac67ac09b0dd79b967040151b7caa4afa5c506042",
-      "source": "Hazzard 8e"
-    },
-    "question/mcq-92095288eae48f2eb7420b46/option/3@5c40f5150f28df7dfea2c3ef656d59d5475e442d040040a03aa6a03742fd18ed": {
-      "firstSix": "A vascular assessment prior to debridement",
-      "locator": "p. 696",
-      "sha256": "3750447a30fa30530b0e509ba228e36ef4b33a4e0cc15ce43fad0a5bde82133c",
       "source": "Hazzard 8e"
     },
     "question/mcq-963812e713694ce3d74a4909/opening@c07b582317a1fed904197c97250ee375b266c3e884fb2865ea205539b5eefc0f": {
@@ -27380,12 +27356,6 @@
       "sha256": "bd100a9d78aea39e47ac36c7981dd4908481e4f72b1eba4500e829df8b399b18",
       "source": "Hazzard 8e"
     },
-    "question/mcq-e745d36d822fbba49f2bc43c/option/3@e01c31d51bc859af24a645075538dfa740cbb4829548ee52b930f360bfb3d591": {
-      "firstSix": "These medications can be discontinued 1",
-      "locator": "p. 380",
-      "sha256": "541a47be535e6bac0dd206bc7714c9ad1f89cdbdb879ef9b32e33c9d443ed106",
-      "source": "Hazzard 8e"
-    },
     "question/mcq-e8b485ecde3675dc9786a734/opening@dc33de6629da7fbe6c62afd83f21cf4397cc9992bad060f7d6d71604b315c5a7": {
       "firstSix": "Similarly in inflammation high hepcidin levels",
       "locator": "p. 764",
@@ -27660,12 +27630,6 @@
       "firstSix": "In some persons TST reactivity wanes",
       "locator": "p. 1401",
       "sha256": "e69527ffc1ada6a76f01c40ddb2843d1a411dc10e0b8215149a8d62f0bbe04b3",
-      "source": "Harrison 22e"
-    },
-    "study/102s/sentence/f7855183ebc6f006c3f1@f7855183ebc6f006c3f120fb77f88eab03d1afdfd7e6130eae0c10c9797f683b": {
-      "firstSix": "Stenosis may be central 10 mm",
-      "locator": "p. 120",
-      "sha256": "7fa7494deceaa0e59833cdf3da9ef76e98b1bbe65fb3d18fd34a7c9932498410",
       "source": "Harrison 22e"
     },
     "study/104s/sentence/10473fb0da7a045b498b@10473fb0da7a045b498b182ec41b98ea6f040fe592a23c7e6648e55a89cc7dce": {
