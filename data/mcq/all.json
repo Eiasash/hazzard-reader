@@ -256255,20 +256255,20 @@
     "id": "mcq-f165dca9c56a9bbc8b8e7b4c",
     "sourceIndex": 4769,
     "kind": "practice",
-    "q": "A 72-year-old retired professor previously had mild cognitive impairment involving learning and planning. After 2 years he scores within age and education norms and manages his finances. Which statement best guides follow-up?",
+    "q": "A 72-year-old retired professor returned to normal test ranges after mild cognitive impairment affecting learning and planning. Two years later his wife notices repeated questions. He still manages his finances. Several previous assessments are available. Which comparison best detects renewed loss of ability?",
     "o": [
-      "A normal brief screen settles the issue",
-      "His own baseline still matters",
-      "Prior planning deficits lower his risk",
-      "His education argues against reversion"
+      "Matched peer percentiles",
+      "Earlier screening totals",
+      "Prior scores by domain",
+      "Daily activity ratings"
     ],
-    "c": 1,
+    "c": 2,
     "accepted": [
-      1
+      2
     ],
     "t": "Hazzard",
-    "explanation": "**Performance can return to normal after mild cognitive impairment. Serial assessment remains useful for identifying further change.**\n\n**A. A normal brief screen settles the issue.** Brief screening is less sensitive to mild impairment in highly educated patients, so it could miss renewed decline.\n**B. His own baseline still matters.** A highly educated person can lose substantial ground relative to his own baseline despite apparently normal scores.\n**C. Prior planning deficits lower his risk.** The original combination of memory and executive deficits increases concern about progression relative to isolated memory difficulty.\n**D. His education argues against reversion.** Reversion occurs more often among people with higher education, so normal scores need not invalidate the original findings.\n\nTrap: A normal brief screen can miss subtle impairment when baseline ability was high.\n\nReference · Hazzard 8e, ch. 57, p. 869, and ch. 59, p. 906.",
-    "ref": "Hazzard 8e, ch. 57, p. 869, and ch. 59, p. 906",
+    "explanation": "**Scores can return to the normal range after mild cognitive impairment. In a person with high prior ability, comparison with earlier detailed assessments can reveal subtle decline.**\n\n**A. Matched peer percentiles.** Adjusted norms help interpret current performance, but even an average score may represent a decline from his previous level.\n**B. Earlier screening totals.** Repeated screening is convenient, but global screens can miss mild impairment in highly educated people.\n**C. Prior scores by domain.** Comparing his own learning and executive performance across visits can reveal a fall that population norms obscure.\n**D. Daily activity ratings.** Preserved independence helps distinguish mild impairment from dementia, but it can coexist with falling test performance.\n\nTrap: Percentiles among peers matched for education are useful, but cannot show how much his own performance has changed.\n\nReference · Hazzard 8e, ch. 57, p. 869, and ch. 59, pp. 906–907.",
+    "ref": "Hazzard 8e, ch. 57, p. 869, and ch. 59, pp. 906–907",
     "images": [],
     "topic": 6,
     "law": false,
@@ -256278,46 +256278,46 @@
     "source": "drill",
     "drillNumber": 9,
     "sourceChecked": {
-      "release": "practice-rewrite-5",
+      "release": "practice-rewrite-blind2",
       "route": "practice-rewrite",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 57",
-      "locator": "Hazzard 8e, ch. 57, p. 869, and ch. 59, p. 906",
+      "locator": "Hazzard 8e, ch. 57, p. 869, and ch. 59, pp. 906–907",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-15T22:03:55+00:00"
+      "changedAt": "2026-12-15T23:33:24+00:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". A normal brief screen settles the issue.** Brief screening is less sensitive to mild impairment in highly educated patients, so it could miss renewed decline."
+          "body": ". Matched peer percentiles.** Adjusted norms help interpret current performance, but even an average score may represent a decline from his previous level."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". His own baseline still matters.** A highly educated person can lose substantial ground relative to his own baseline despite apparently normal scores."
+          "body": ". Earlier screening totals.** Repeated screening is convenient, but global screens can miss mild impairment in highly educated people."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Prior planning deficits lower his risk.** The original combination of memory and executive deficits increases concern about progression relative to isolated memory difficulty."
+          "body": ". Prior scores by domain.** Comparing his own learning and executive performance across visits can reveal a fall that population norms obscure."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". His education argues against reversion.** Reversion occurs more often among people with higher education, so normal scores need not invalidate the original findings."
+          "body": ". Daily activity ratings.** Preserved independence helps distinguish mild impairment from dementia, but it can coexist with falling test performance."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Performance can return to normal after mild cognitive impairment. Serial assessment remains useful for identifying further change.**\n"
+        "text": "**Scores can return to the normal range after mild cognitive impairment. In a person with high prior ability, comparison with earlier detailed assessments can reveal subtle decline.**\n"
       },
       {
         "options": [
@@ -256340,7 +256340,7 @@
         ]
       },
       {
-        "text": "\nTrap: A normal brief screen can miss subtle impairment when baseline ability was high.\n\nReference · Hazzard 8e, ch. 57, p. 869, and ch. 59, p. 906."
+        "text": "\nTrap: Percentiles among peers matched for education are useful, but cannot show how much his own performance has changed.\n\nReference · Hazzard 8e, ch. 57, p. 869, and ch. 59, pp. 906–907."
       }
     ],
     "content_changed": true
@@ -499433,20 +499433,20 @@
     "id": "mcq-762a15507d39a77c3ab01c33",
     "sourceIndex": 7163,
     "kind": "practice",
-    "q": "A 71-year-old developed chills, myalgia and transient hypertension during his first lecanemab infusion. Examination showed normal oxygenation, clear lungs and normal lips and tongue. Symptoms resolved after slowing the infusion. He carries one apolipoprotein E epsilon 4 allele. Which statement best guides the next visit?",
+    "q": "A 71-year-old receiving lecanemab for the first time develops chills, diffuse aches and transient hypertension. Oxygenation, airway and neurological examination remain normal. Symptoms clear when administration slows. He feels well at review. Which change best addresses the episode at his second visit?",
     "o": [
-      "The episode establishes hypersensitivity",
-      "His genotype predicts more infusion reactions",
-      "His age warrants a lower maintenance dose",
-      "Preinfusion acetaminophen is reasonable"
+      "Add antipyretic premedication",
+      "Extend the treatment interval",
+      "Reduce the weight-based dose",
+      "Obtain an additional brain scan"
     ],
-    "c": 3,
+    "c": 0,
     "accepted": [
-      3
+      0
     ],
     "t": "van Dyck et al., Lecanemab in Early Alzheimer’s Disease, New England Journal of Medicine 2023",
-    "explanation": "**The episode fits an infusion reaction. Preventive medication can be considered before the next dose.**\n\n**A. The episode establishes hypersensitivity.** Angioedema or bronchospasm would raise concern for hypersensitivity. Chills and transient hypertension fit an ordinary infusion reaction.\n**B. His genotype predicts more infusion reactions.** Genotype affects the risk of brain imaging abnormalities. Infusion reactions occurred at similar rates across genotypes.\n**C. His age warrants a lower maintenance dose.** Age over 65 does not require a specific dose reduction. Standard dosing remains 10 mg/kg every 2 weeks.\n**D. Preinfusion acetaminophen is reasonable.** For a prior infusion reaction, an antipyretic before subsequent infusions is among the available preventive measures.\n\nTrap: The genotype predicts imaging risk, but infusion reactions occurred at similar rates across genotypes.\n\nReference · Van Dyck et al., Lecanemab in Early Alzheimer’s Disease, N Engl J Med 2023, pp. 17–19, Safety and Table 3. European product information for Leqembi 2026, sections 4.2, 4.4 and 4.8, pp. 3–7, 11.",
-    "ref": "Van Dyck et al., Lecanemab in Early Alzheimer’s Disease, N Engl J Med 2023, pp. 17–19, Safety and Table 3. European product information for Leqembi 2026, sections 4.2, 4.4 and 4.8, pp. 3–7, 11",
+    "explanation": "**This pattern fits a mild infusion reaction. An antipyretic may be given before the next infusion to reduce the chance of recurrence.**\n\n**A. Add antipyretic premedication.** Acetaminophen before treatment is an option after an episode with these transient systemic symptoms.\n**B. Extend the treatment interval.** The initial regimen is given every 2 weeks, and a mild reaction does not call for spacing doses further apart.\n**C. Reduce the weight-based dose.** The recommended dose is 10 mg/kg. Slowing the infusion to manage symptoms is distinct from reducing the amount delivered.\n**D. Obtain an additional brain scan.** An unscheduled magnetic resonance scan is indicated for suspected amyloid-related imaging abnormalities. Headache, confusion or visual changes would raise that concern more than isolated chills and aches.\n\nTrap: Reducing the weight-based dose can sound like the successful change made during treatment, but the team changed the rate of delivery.\n\nReference · Van Dyck et al., Lecanemab in Early Alzheimer's Disease, New England Journal of Medicine 2023, pp. 17–18, Safety and Table 3. European product information for Leqembi 2026, sections 4.2, 4.4 and 4.8, pp. 3, 5, 7 and 11.",
+    "ref": "Van Dyck et al., Lecanemab in Early Alzheimer's Disease, New England Journal of Medicine 2023, pp. 17–18, Safety and Table 3. European product information for Leqembi 2026, sections 4.2, 4.4 and 4.8, pp. 3, 5, 7 and 11",
     "images": [],
     "topic": 6,
     "law": false,
@@ -499456,46 +499456,46 @@
     "bookChapter": "articles",
     "suppliedArticle": true,
     "sourceChecked": {
-      "release": "practice-rewrite-6",
+      "release": "practice-rewrite-blind2",
       "route": "practice-rewrite",
-      "source": "Van Dyck et al.",
-      "locator": "Van Dyck et al., Lecanemab in Early Alzheimer’s Disease, N Engl J Med 2023, pp. 17–19, Safety and Table 3. European product information for Leqembi 2026, sections 4.2, 4.4 and 4.8, pp. 3–7, 11",
+      "source": "van Dyck et al., Lecanemab in Early Alzheimer’s Disease, New England Journal of Medicine 2023",
+      "locator": "Van Dyck et al., Lecanemab in Early Alzheimer's Disease, New England Journal of Medicine 2023, pp. 17–18, Safety and Table 3. European product information for Leqembi 2026, sections 4.2, 4.4 and 4.8, pp. 3, 5, 7 and 11",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-15T22:11:46+00:00"
+      "changedAt": "2026-12-15T23:33:24+00:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". The episode establishes hypersensitivity.** Angioedema or bronchospasm would raise concern for hypersensitivity. Chills and transient hypertension fit an ordinary infusion reaction."
+          "body": ". Add antipyretic premedication.** Acetaminophen before treatment is an option after an episode with these transient systemic symptoms."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". His genotype predicts more infusion reactions.** Genotype affects the risk of brain imaging abnormalities. Infusion reactions occurred at similar rates across genotypes."
+          "body": ". Extend the treatment interval.** The initial regimen is given every 2 weeks, and a mild reaction does not call for spacing doses further apart."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". His age warrants a lower maintenance dose.** Age over 65 does not require a specific dose reduction. Standard dosing remains 10 mg/kg every 2 weeks."
+          "body": ". Reduce the weight-based dose.** The recommended dose is 10 mg/kg. Slowing the infusion to manage symptoms is distinct from reducing the amount delivered."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Preinfusion acetaminophen is reasonable.** For a prior infusion reaction, an antipyretic before subsequent infusions is among the available preventive measures."
+          "body": ". Obtain an additional brain scan.** An unscheduled magnetic resonance scan is indicated for suspected amyloid-related imaging abnormalities. Headache, confusion or visual changes would raise that concern more than isolated chills and aches."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**The episode fits an infusion reaction. Preventive medication can be considered before the next dose.**\n"
+        "text": "**This pattern fits a mild infusion reaction. An antipyretic may be given before the next infusion to reduce the chance of recurrence.**\n"
       },
       {
         "options": [
@@ -499518,7 +499518,7 @@
         ]
       },
       {
-        "text": "\nTrap: The genotype predicts imaging risk, but infusion reactions occurred at similar rates across genotypes.\n\nReference · Van Dyck et al., Lecanemab in Early Alzheimer’s Disease, N Engl J Med 2023, pp. 17–19, Safety and Table 3. European product information for Leqembi 2026, sections 4.2, 4.4 and 4.8, pp. 3–7, 11."
+        "text": "\nTrap: Reducing the weight-based dose can sound like the successful change made during treatment, but the team changed the rate of delivery.\n\nReference · Van Dyck et al., Lecanemab in Early Alzheimer's Disease, New England Journal of Medicine 2023, pp. 17–18, Safety and Table 3. European product information for Leqembi 2026, sections 4.2, 4.4 and 4.8, pp. 3, 5, 7 and 11."
       }
     ],
     "content_changed": true
@@ -517927,20 +517927,20 @@
     "id": "mcq-d470730d53d9dc2d11e6c3fb",
     "sourceIndex": 12004,
     "kind": "practice",
-    "q": "A 75-year-old man first became depressed after bereavement. Sleep and mood normalize with treatment. Over 9 months his family sees worsening initiation, and repeat testing confirms declining learning. He still manages bills accurately with extra time. Which statement best guides follow-up?",
+    "q": "A 75-year-old's first depressive episode followed bereavement. His sadness, insomnia and loss of pleasure resolved. Over 9 months he initiates fewer activities and repeated testing shows worsening acquisition of new information, now below age norms. He handles all affairs accurately using reminders. Which working diagnosis fits?",
     "o": [
-      "Serial assessment remains indicated",
-      "Poor initiation establishes recurrent depression",
-      "Bereavement explains the later deterioration",
-      "Slower bill payment establishes dementia"
+      "Recurrent major depressive episode",
+      "Amnestic mild cognitive impairment",
+      "Mild dementia of Alzheimer type",
+      "Subjective cognitive decline"
     ],
-    "c": 0,
+    "c": 1,
     "accepted": [
-      0
+      1
     ],
     "t": "Hazzard",
-    "explanation": "**Late-onset depression can precede a progressive cognitive disorder. Serial objective assessment remains important even after mood improves.**\n\n**A. Serial assessment remains indicated.** Persistent decline despite mood recovery warrants continued assessment for a neurodegenerative process.\n**B. Poor initiation establishes recurrent depression.** Reduced initiation can accompany early dementia even without the central affective disturbance of major depression.\n**C. Bereavement explains the later deterioration.** A stressful event supports the original mood diagnosis. It does not preclude a concurrent cognitive disorder.\n**D. Slower bill payment establishes dementia.** Additional effort on complex tasks is compatible with mild impairment while the patient remains independent.\n\nTrap: Poor initiation resembles recurrent depression, but it also occurs with cognitive decline in the absence of sustained low mood.\n\nReference · Hazzard 8e, ch. 57, pp. 861, 869 and ch. 59, pp. 905, 907.",
-    "ref": "Hazzard 8e, ch. 57, pp. 861, 869 and ch. 59, pp. 905, 907",
+    "explanation": "**Late-onset depression can precede neurodegeneration. Objective memory decline with preserved independence supports mild cognitive impairment and warrants follow-up.**\n\n**A. Recurrent major depressive episode.** Poor initiation can accompany depression, but it persists here without the earlier affective and sleep disturbance.\n**B. Amnestic mild cognitive impairment.** Impaired learning indicates an episodic memory deficit. He compensates with reminders and still completes his usual tasks independently.\n**C. Mild dementia of Alzheimer type.** Worsening acquisition raises concern about progression, yet he has retained his functional independence.\n**D. Subjective cognitive decline.** An informant's concern could precede measurable loss, but repeated assessment now documents a deficit.\n\nTrap: Recurrent depression is tempting when initiative fades, but the return of pleasure alongside worsening learning separates motivation from mood.\n\nReference · Hazzard 8e, ch. 57, pp. 861, 868–869, and ch. 59, pp. 905, 907.",
+    "ref": "Hazzard 8e, ch. 57, pp. 861, 868–869, and ch. 59, pp. 905, 907",
     "images": [],
     "topic": 6,
     "law": false,
@@ -517952,34 +517952,34 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Serial assessment remains indicated.** Persistent decline despite mood recovery warrants continued assessment for a neurodegenerative process."
+          "body": ". Recurrent major depressive episode.** Poor initiation can accompany depression, but it persists here without the earlier affective and sleep disturbance."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Poor initiation establishes recurrent depression.** Reduced initiation can accompany early dementia even without the central affective disturbance of major depression."
+          "body": ". Amnestic mild cognitive impairment.** Impaired learning indicates an episodic memory deficit. He compensates with reminders and still completes his usual tasks independently."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Bereavement explains the later deterioration.** A stressful event supports the original mood diagnosis. It does not preclude a concurrent cognitive disorder."
+          "body": ". Mild dementia of Alzheimer type.** Worsening acquisition raises concern about progression, yet he has retained his functional independence."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Slower bill payment establishes dementia.** Additional effort on complex tasks is compatible with mild impairment while the patient remains independent."
+          "body": ". Subjective cognitive decline.** An informant's concern could precede measurable loss, but repeated assessment now documents a deficit."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Late-onset depression can precede a progressive cognitive disorder. Serial objective assessment remains important even after mood improves.**\n"
+        "text": "**Late-onset depression can precede neurodegeneration. Objective memory decline with preserved independence supports mild cognitive impairment and warrants follow-up.**\n"
       },
       {
         "options": [
@@ -518002,14 +518002,18 @@
         ]
       },
       {
-        "text": "\nTrap: Poor initiation resembles recurrent depression, but it also occurs with cognitive decline in the absence of sustained low mood.\n\nReference · Hazzard 8e, ch. 57, pp. 861, 869 and ch. 59, pp. 905, 907."
+        "text": "\nTrap: Recurrent depression is tempting when initiative fades, but the return of pleasure alongside worsening learning separates motivation from mood.\n\nReference · Hazzard 8e, ch. 57, pp. 861, 868–869, and ch. 59, pp. 905, 907."
       }
     ],
     "sourceChecked": {
+      "release": "practice-rewrite-blind2",
+      "route": "practice-rewrite",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 57",
-      "locator": "Hazzard 8e, ch. 57, pp. 861, 869 and ch. 59, pp. 905, 907",
-      "outcome": "VERIFIED"
-    }
+      "locator": "Hazzard 8e, ch. 57, pp. 861, 868–869, and ch. 59, pp. 905, 907",
+      "outcome": "VERIFIED",
+      "changedAt": "2026-12-15T23:33:24+00:00"
+    },
+    "content_changed": true
   },
   {
     "id": "mcq-43b588efee960c25bf9923bb",

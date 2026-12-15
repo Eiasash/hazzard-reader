@@ -82560,66 +82560,6 @@
       "firstSix": "Language Object naming word finding fluency",
       "sha256": "eb65f6c530cf441deac63bc132b1067abfc629ba0eced191ae6e66f81fc23f97"
     },
-    "question/mcq-762a15507d39a77c3ab01c33/opening@6a4eb4958e28858877c744752ee750e476eb3246d083a80b7ef008a318afaced": {
-      "source": "guidelines/EMA-Leqembi-product-information-2026.pdf",
-      "locator": "PDF p. 11",
-      "firstSix": "Symptoms of infusion-related reactions include fever",
-      "sha256": "c82e5f0102c86bcae982ee3493e4e5849687947de13abfa1e38c40a55af2010d"
-    },
-    "question/mcq-762a15507d39a77c3ab01c33/opening@991bb42ae6c55870531c16544d1bf1edcb3e339e17ff07923e0db63c67577724": {
-      "source": "guidelines/EMA-Leqembi-product-information-2026.pdf",
-      "locator": "PDF p. 7",
-      "firstSix": "Prophylactic treatment with antihistamines acetaminophen nonsteroidal",
-      "sha256": "061592ed4eaadfda946ea9c26a6e66e1673e66f4cfdaa3981700f416e60577d4"
-    },
-    "question/mcq-762a15507d39a77c3ab01c33/option/0@c18368a85328f6305511061a82a9ce72388b6daa818f676512400cfe99a614a6": {
-      "source": "guidelines/EMA-Leqembi-product-information-2026.pdf",
-      "locator": "PDF p. 11",
-      "firstSix": "Symptoms of infusion-related reactions include fever",
-      "sha256": "c82e5f0102c86bcae982ee3493e4e5849687947de13abfa1e38c40a55af2010d"
-    },
-    "question/mcq-762a15507d39a77c3ab01c33/option/0@c2d18d11d21fa9e853606020b80802197bb8571019cdf77b2cd3c46b424cc24f": {
-      "source": "guidelines/EMA-Leqembi-product-information-2026.pdf",
-      "locator": "PDF p. 5",
-      "firstSix": "Hypersensitivity reactions Hypersensitivity reactions including angioedema",
-      "sha256": "4afdabeeb54c6fcedd22af3cb65012329c94008e8cb25d8c4c74a2304dc540ba"
-    },
-    "question/mcq-762a15507d39a77c3ab01c33/option/1@0a86cee88e5dde2427c26abd2e33172b6d7b64fedfefb19fcc69d6fb2376a6cb": {
-      "source": "guidelines/EMA-Leqembi-product-information-2026.pdf",
-      "locator": "PDF p. 11",
-      "firstSix": "The incidence of infusion-related reactions was",
-      "sha256": "56d57f4b1fd9a12543dbcfdf0e11c7d0876526e7cdc53fce9c0006daf122e24d"
-    },
-    "question/mcq-762a15507d39a77c3ab01c33/option/1@11075261dc6490c50855c13b7e5c0ecb08779f49cf6fd4688aad80d8c4a2b955": {
-      "source": "guidelines/EMA-Leqembi-product-information-2026.pdf",
-      "locator": "PDF p. 6",
-      "firstSix": "ApoE ε4 Carrier Status and Risk",
-      "sha256": "abb4765b4815040c8989c2f9c741d79f64f704941739ff4c2cb396ca7034765c"
-    },
-    "question/mcq-762a15507d39a77c3ab01c33/option/2@06eb3a7201b0a1be155d79d65694f5318c76f42cb49b3773fc98691b1fde5ad7": {
-      "source": "guidelines/EMA-Leqembi-product-information-2026.pdf",
-      "locator": "PDF p. 4",
-      "firstSix": "Special populations Elderly No dose adjustment",
-      "sha256": "59321330731ea11d3a6b2c70ae107b5a4a7326cb05a8c42a861fd34f4c9ad2d8"
-    },
-    "question/mcq-762a15507d39a77c3ab01c33/option/2@d559da10422793624da3646cecc76184ec7e0dd0a081b8e9ed9c7a2e9ff0a000": {
-      "source": "guidelines/EMA-Leqembi-product-information-2026.pdf",
-      "locator": "PDF p. 3",
-      "firstSix": "Posology The recommended dose of lecanemab",
-      "sha256": "61c12915cbb01195402d419c74f6ba6edb4cf7376f10073e91a5702502314e56"
-    },
-    "question/mcq-762a15507d39a77c3ab01c33/option/3@99e16f2cdc34447241fb88acf8065841eae36f8b019468f3514732486f8dd18b": {
-      "source": "guidelines/EMA-Leqembi-product-information-2026.pdf",
-      "locator": "PDF p. 7",
-      "firstSix": "Prophylactic treatment with antihistamines acetaminophen nonsteroidal",
-      "sha256": "061592ed4eaadfda946ea9c26a6e66e1673e66f4cfdaa3981700f416e60577d4"
-    },
-    "question/mcq-762a15507d39a77c3ab01c33/trap@3b6a8512538028c482b7aa49aac550da87dea75696c702c5eaedb34540b41a87": {
-      "source": "guidelines/EMA-Leqembi-product-information-2026.pdf",
-      "locator": "PDF p. 11",
-      "firstSix": "The incidence of infusion-related reactions was",
-      "sha256": "56d57f4b1fd9a12543dbcfdf0e11c7d0876526e7cdc53fce9c0006daf122e24d"
-    },
     "question/mcq-76a99f041bf9e4f8719355c1/opening@a84f426b876ecfc6091208c4442d3849c7b0fde144a58b78f6979710f6098501": {
       "source": "guidelines/EMA-Leqembi-product-information-2026.pdf",
       "locator": "PDF p. 2",
@@ -85284,54 +85224,6 @@
       "firstSix": "Imaging abnormalities in the left posterior",
       "sha256": "76ea27a74b541e93547b7f9020d1cac5444beca9aced02bea499a5c0bac80f12"
     },
-    "question/mcq-d470730d53d9dc2d11e6c3fb/opening@7d7028a4c1a79e6e500f95a6c3f611e6b73aa1dff1c290cc59c29406f354dc3f": {
-      "source": "Hazzard 8e",
-      "locator": "p. 861",
-      "firstSix": "Depressive symptoms may thus represent a",
-      "sha256": "c3fe6d0ffa6230c563ff165c6f844b65f4d5633bfb1b229db4f2e390f8cc468d"
-    },
-    "question/mcq-d470730d53d9dc2d11e6c3fb/opening@eca18dc606c644bb8b69bf535806556e43db23ac6f9c00193960caaa6d458fac": {
-      "source": "Hazzard 8e",
-      "locator": "p. 869",
-      "firstSix": "Serial neuropsychological assessments are also helpful",
-      "sha256": "eae467d96693ae020e1f94cc5d9731974551e5d20a530c3545dbc2849c9c8f6c"
-    },
-    "question/mcq-d470730d53d9dc2d11e6c3fb/option/0@db3e3a1ee16feccf827fb09101d13b88d1fa737bb602d17be37881ac0e44cdd2": {
-      "source": "Hazzard 8e",
-      "locator": "p. 861",
-      "firstSix": "Continued monitoring of the cognitive status",
-      "sha256": "808d48e9140e46e01087d8dac0e347e813126b691c5e32100ca6728ab89a13fb"
-    },
-    "question/mcq-d470730d53d9dc2d11e6c3fb/option/1@905a4bfd95e07eb1f5276100c6c4223b78e4a1c6662d341e067399b65b4b6992": {
-      "source": "Hazzard 8e",
-      "locator": "p. 861",
-      "firstSix": "For example major depressive disorder is",
-      "sha256": "a14bb2864e8488643a2305fe8cfb77df68a24bdfb313f089e1477e62acc2ffba"
-    },
-    "question/mcq-d470730d53d9dc2d11e6c3fb/option/2@287b504a1aa6e17e196d5c8a6ed15c432188e04d3f03657debc133bc4ec7a739": {
-      "source": "Hazzard 8e",
-      "locator": "p. 905",
-      "firstSix": "Depression may be a prodromal syndrome",
-      "sha256": "e1e59acfbe95d68ba5a1a35c3b58787875fac7c2dbe6c9c64921f838768c6dca"
-    },
-    "question/mcq-d470730d53d9dc2d11e6c3fb/option/2@c572889fc0561d9fa88d7cc21fd480b1f364c82ad49c3047f864cb3def382efd": {
-      "source": "Hazzard 8e",
-      "locator": "p. 861",
-      "firstSix": "Factors that are useful in discriminating",
-      "sha256": "cc47deeadb214c6d503d57e91a1fc21363d59dda2b3af4e73134928cae48e9b7"
-    },
-    "question/mcq-d470730d53d9dc2d11e6c3fb/option/3@2a0b877a617cf02fcd1adfb393ad7bede89ce1cb5a82a74b1e2ab52fd03a452c": {
-      "source": "Hazzard 8e",
-      "locator": "p. 869",
-      "firstSix": "education 3 preserved independence in functional",
-      "sha256": "a54b3e1fa553fdaa5d12f7b199bcf5a4631b6bd5caaa4aa0fa4ff9bc3a97992a"
-    },
-    "question/mcq-d470730d53d9dc2d11e6c3fb/trap@be8cb6ba85be39aef4d2bb21dd818c095026b643eae588e4ea8b1a15af68d4ac": {
-      "source": "Hazzard 8e",
-      "locator": "p. 861",
-      "firstSix": "For example major depressive disorder is",
-      "sha256": "a14bb2864e8488643a2305fe8cfb77df68a24bdfb313f089e1477e62acc2ffba"
-    },
     "question/mcq-d4e9d290fa4b5a771020595c/opening@74496015fbad203c0b6d3f54ef9c257b555a6196dbf580f0a2bea43de15c3611": {
       "source": "Hazzard 8e",
       "locator": "p. 867",
@@ -86171,48 +86063,6 @@
       "locator": "section: Psychosis",
       "firstSix": "Implementation of general therapeutic measures such",
       "sha256": "e4d4c98f1dcd4b4a750a160618535fb5cd8556369e06d880275746dc0e4f712e"
-    },
-    "question/mcq-f165dca9c56a9bbc8b8e7b4c/opening@7133cdc68364103ea89343a4d623a2873d593419e33615f031c7bb251538c9c7": {
-      "source": "Hazzard 8e",
-      "locator": "p. 869",
-      "firstSix": "Serial neuropsychological assessments are also helpful",
-      "sha256": "eae467d96693ae020e1f94cc5d9731974551e5d20a530c3545dbc2849c9c8f6c"
-    },
-    "question/mcq-f165dca9c56a9bbc8b8e7b4c/opening@91680f8eb306be20f71ebe1bcd25067564c7dd7774802c4155da764f8113b3ba": {
-      "source": "Hazzard 8e",
-      "locator": "p. 869",
-      "firstSix": "Because of the heterogeneity inherent to",
-      "sha256": "bb04e36e74af01a23922eb65ab74d9e2bbc76ba6842c8920af95dc983d0cb4d3"
-    },
-    "question/mcq-f165dca9c56a9bbc8b8e7b4c/option/0@3366e2c2204d8be1a96a6ee647646c5aee0080e18070e5f3099c240f611c952a": {
-      "source": "Hazzard 8e",
-      "locator": "p. 869",
-      "firstSix": "While cognitive screeners can detect certain",
-      "sha256": "f95959ba836c8e4a9ee5e26cf6c01e1b7a5706b13db4d9a7b70fb0eeec33731d"
-    },
-    "question/mcq-f165dca9c56a9bbc8b8e7b4c/option/1@5663d998cd534f1ae8bc1e7932d2aa6a5ad026844ad58d1bb0e45a3a281a858b": {
-      "source": "Hazzard 8e",
-      "locator": "p. 869",
-      "firstSix": "In contrast a comprehensive neuropsychological evaluation",
-      "sha256": "ee3dfb90558b1c9c2619cae27160ba42d820db027f7a8fd49e12dfc58a361557"
-    },
-    "question/mcq-f165dca9c56a9bbc8b8e7b4c/option/2@ee39ea73cd00afa34592ffdd1a83f5c7221db70b6e4908667f0549bc5ad86b93": {
-      "source": "Hazzard 8e",
-      "locator": "p. 869",
-      "firstSix": "Progression to AD is also thought",
-      "sha256": "6729bb6eeb53736d07a75dd25ea5d1bad7811432d04b3d6c77c3be4414e4514b"
-    },
-    "question/mcq-f165dca9c56a9bbc8b8e7b4c/option/3@fad49cdb5502f7375a1b47837d1deabceade6bd54ae09f3d43cfdfe1ee9bf720": {
-      "source": "Hazzard 8e",
-      "locator": "p. 869",
-      "firstSix": "Studies have found that those from",
-      "sha256": "9356ae1d40928b4575a9327b699a74f0510c4e23973d41230d88640c05df611c"
-    },
-    "question/mcq-f165dca9c56a9bbc8b8e7b4c/trap@9779a7aa388e3006fffeb9e2187dc2d82b6ce8ced07c0ef30046c221a7d79288": {
-      "source": "Hazzard 8e",
-      "locator": "p. 869",
-      "firstSix": "While cognitive screeners can detect certain",
-      "sha256": "f95959ba836c8e4a9ee5e26cf6c01e1b7a5706b13db4d9a7b70fb0eeec33731d"
     },
     "question/mcq-f1cc13450fbfa60b3cef2c3c/opening@164b59787090dabe3368d293108e426fca83e5c50b9e819cb8c535bf6ef49ebc": {
       "source": "Hazzard 8e",
@@ -95160,6 +95010,60 @@
       "firstSix": "Someone can be surrounded by family",
       "sha256": "66db0333ad255e2cdb0ab18de731e90011ac70f1b9dbf012f282c855853bc2e2"
     },
+    "question/mcq-762a15507d39a77c3ab01c33/opening@a0701ef3f9f9cc54dbcc5dfcbad3f97bb10ffc471614eb33d9750eeca105dbc0": {
+      "source": "guidelines/EMA-Leqembi-product-information-2026.pdf",
+      "locator": "PDF p. 11",
+      "firstSix": "Symptoms of infusion-related reactions include fever",
+      "sha256": "c82e5f0102c86bcae982ee3493e4e5849687947de13abfa1e38c40a55af2010d"
+    },
+    "question/mcq-762a15507d39a77c3ab01c33/opening@e62ff657addd33e77d7da2b16ce68a1df45316c1f1f5586325f8dd717da9e32d": {
+      "source": "guidelines/EMA-Leqembi-product-information-2026.pdf",
+      "locator": "PDF p. 7",
+      "firstSix": "Prophylactic treatment with antihistamines acetaminophen nonsteroidal",
+      "sha256": "061592ed4eaadfda946ea9c26a6e66e1673e66f4cfdaa3981700f416e60577d4"
+    },
+    "question/mcq-762a15507d39a77c3ab01c33/option/0@27dfe30fd106b1dfbfb1a06e995be0c221611a1239072f6dc0b9509421662d29": {
+      "source": "guidelines/EMA-Leqembi-product-information-2026.pdf",
+      "locator": "PDF p. 7",
+      "firstSix": "Prophylactic treatment with antihistamines acetaminophen nonsteroidal",
+      "sha256": "061592ed4eaadfda946ea9c26a6e66e1673e66f4cfdaa3981700f416e60577d4"
+    },
+    "question/mcq-762a15507d39a77c3ab01c33/option/1@2e248f93b6cd3b6047381b33d64f9b86c11e9915726979743e5af31cb57cca8b": {
+      "source": "guidelines/EMA-Leqembi-product-information-2026.pdf",
+      "locator": "PDF p. 3",
+      "firstSix": "Posology The recommended dose of lecanemab",
+      "sha256": "61c12915cbb01195402d419c74f6ba6edb4cf7376f10073e91a5702502314e56"
+    },
+    "question/mcq-762a15507d39a77c3ab01c33/option/2@00b29191ce1704bb66c14f9c3a29b23cb0ac2c00c50c2575f64987bed6dce210": {
+      "source": "guidelines/EMA-Leqembi-product-information-2026.pdf",
+      "locator": "PDF p. 3",
+      "firstSix": "Posology The recommended dose of lecanemab",
+      "sha256": "61c12915cbb01195402d419c74f6ba6edb4cf7376f10073e91a5702502314e56"
+    },
+    "question/mcq-762a15507d39a77c3ab01c33/option/2@0d72c70fbcda1ae39c94f16fa61b9360cf619fb15848d6ad294038533e368bac": {
+      "source": "guidelines/EMA-Leqembi-product-information-2026.pdf",
+      "locator": "PDF p. 7",
+      "firstSix": "In the event of an infusion-related",
+      "sha256": "242d61011f1a95fe71aec41bfffadf915004f0d63010ae0cc287f35ae896bd87"
+    },
+    "question/mcq-762a15507d39a77c3ab01c33/option/3@cd310b53e482a089ab7641e97fd261d0f0ef6c2de0330565c007c141e993ed0c": {
+      "source": "guidelines/EMA-Leqembi-product-information-2026.pdf",
+      "locator": "PDF p. 3",
+      "firstSix": "If a patient experiences symptoms suggestive",
+      "sha256": "81e2027f785a6fd28b2bba2ccf43c2bc3247cd737616f0bba3882ad88df321f9"
+    },
+    "question/mcq-762a15507d39a77c3ab01c33/option/3@fb4216765c389957d68577af6c860c39ec4a6a2e58bff037576d4e6376906db2": {
+      "source": "guidelines/EMA-Leqembi-product-information-2026.pdf",
+      "locator": "PDF p. 5",
+      "firstSix": "When present reported symptoms associated with",
+      "sha256": "55973a783c2a30259928c4b447db95817effaaf01873c9974636dd287f8d0583"
+    },
+    "question/mcq-762a15507d39a77c3ab01c33/trap@4079d19fba6ffa9b85e0710a15ff28bdb0636d046d1f4b5aaa9330c89489f8af": {
+      "source": "guidelines/EMA-Leqembi-product-information-2026.pdf",
+      "locator": "PDF p. 7",
+      "firstSix": "In the event of an infusion-related",
+      "sha256": "242d61011f1a95fe71aec41bfffadf915004f0d63010ae0cc287f35ae896bd87"
+    },
     "question/mcq-77bcd87b785d748aac8f7aac/opening@290316d4ff8acf6307f8d39094770ae528ce99a0ceb05466aed3e2e9e0cb5a95": {
       "source": "guidelines/PMC11351064-CANMAT-depression-fulltext.html",
       "locator": "section: Q.3.j. What are the Safety Concerns and Drug Interactions With Antidepressants?",
@@ -100320,6 +100224,54 @@
       "firstSix": "The diagnosis of clinically established MSA",
       "sha256": "e52e85b3b7f6fe17632fc774b21da593ceb7087d1c9a7916a19164be7f9bacd6"
     },
+    "question/mcq-d470730d53d9dc2d11e6c3fb/opening@145e6585906d9e348a11f99504a3e2c6f66fbbcc297e9c55249601cd5dd554e7": {
+      "source": "Hazzard 8e",
+      "locator": "p. 907",
+      "firstSix": "They maintain their level of function",
+      "sha256": "5822e7f0be69de1f0b5f34113d31a251361400be00784b8d6a6eafafa1ed6820"
+    },
+    "question/mcq-d470730d53d9dc2d11e6c3fb/opening@87d5eed0b090e28938b41eafa8632e32dce5b19deb8ff03226bccef9a6f79cd8": {
+      "source": "Hazzard 8e",
+      "locator": "p. 861",
+      "firstSix": "Depressive symptoms may thus represent a",
+      "sha256": "c3fe6d0ffa6230c563ff165c6f844b65f4d5633bfb1b229db4f2e390f8cc468d"
+    },
+    "question/mcq-d470730d53d9dc2d11e6c3fb/option/0@a2aec18015ad1110621edbbbf696296ad4a48ecd47f31c3d103011fa55b3d1b6": {
+      "source": "Hazzard 8e",
+      "locator": "p. 861",
+      "firstSix": "For example major depressive disorder is",
+      "sha256": "a14bb2864e8488643a2305fe8cfb77df68a24bdfb313f089e1477e62acc2ffba"
+    },
+    "question/mcq-d470730d53d9dc2d11e6c3fb/option/1@281bca3ed75c8b7a8cfa777a751f34dc9cf9ec7460161ad112ebc520a003b1a9": {
+      "source": "Hazzard 8e",
+      "locator": "p. 907",
+      "firstSix": "Individuals with MCI may present with",
+      "sha256": "95043ae357ee03e21b91db9a28e6ed2120cc89a4a0d2f982c5a708ad3f968d9b"
+    },
+    "question/mcq-d470730d53d9dc2d11e6c3fb/option/1@83d8e3bf9e6a3f9972a3e3c21d213e8982cbeeef0d5978e96fcc4ea3216dd18e": {
+      "source": "Hazzard 8e",
+      "locator": "p. 869",
+      "firstSix": "As is the pattern with AD",
+      "sha256": "0c90076be4196fb99226095032abcfe8371c44eb320713df5f26a1fd8581d821"
+    },
+    "question/mcq-d470730d53d9dc2d11e6c3fb/option/2@3126e607c803b88afa762a67cb2354413949e7064b9f0c5b5784d08e9e767403": {
+      "source": "Hazzard 8e",
+      "locator": "p. 907",
+      "firstSix": "Once an individual's cognitive impairment progresses",
+      "sha256": "c7d1befcd81124b0abcffc3c9dde32bf20e3e99b6b05c31e23fea4ad9801b43b"
+    },
+    "question/mcq-d470730d53d9dc2d11e6c3fb/option/3@635342347a875c5165c7626dc82b390b9e2de8349bb78d9553a4612a85e4534b": {
+      "source": "Hazzard 8e",
+      "locator": "p. 907",
+      "firstSix": "Once a person with SCD develops",
+      "sha256": "5f1063cd41fcfff43842296c82faeb708d957f8560d87cd5f4354bc9b550c064"
+    },
+    "question/mcq-d470730d53d9dc2d11e6c3fb/trap@10c268d72ff0959b7f7b4f1f51c55b52113fbd82ff738f487a7e296cde0e37fa": {
+      "source": "Hazzard 8e",
+      "locator": "p. 905",
+      "firstSix": "In such patients it is important",
+      "sha256": "e55ee0dd971b6d228e6e8787de7895bf6e2103b97c2667b6c169f606b241b40f"
+    },
     "question/mcq-d4f9fb4ac2bb3bf0034cc1e4/opening@2c20037344bf46551c03a11fd974c32d6a0f736b7d760ac6d2719a3dad6c31c4": {
       "source": "guidelines/IPIG-4th-ed-web-Seating-section.html",
       "locator": "section: Individuals with a pressure injury",
@@ -102005,6 +101957,48 @@
       "locator": "p. 1187",
       "firstSix": "However nitrates also have the potential",
       "sha256": "5bbd48ee7943e065571e26c8bdb494295b776d0c35efe2946a6246653793c45e"
+    },
+    "question/mcq-f165dca9c56a9bbc8b8e7b4c/opening@34061b3aa56167fd687706a11e8c71ead8abd778201df215940c5ea9441cb908": {
+      "source": "Hazzard 8e",
+      "locator": "p. 869",
+      "firstSix": "Because of the heterogeneity inherent to",
+      "sha256": "bb04e36e74af01a23922eb65ab74d9e2bbc76ba6842c8920af95dc983d0cb4d3"
+    },
+    "question/mcq-f165dca9c56a9bbc8b8e7b4c/opening@36c17d2c437a0a1f01ef4d4c99631c2045173a253c8626ae3080a57b3d8d5925": {
+      "source": "Hazzard 8e",
+      "locator": "p. 869",
+      "firstSix": "In contrast a comprehensive neuropsychological evaluation",
+      "sha256": "ee3dfb90558b1c9c2619cae27160ba42d820db027f7a8fd49e12dfc58a361557"
+    },
+    "question/mcq-f165dca9c56a9bbc8b8e7b4c/option/0@0dd8de3004539e3522dabc6c9e9a936c477aed38306928913a4b3a3dc63e6e52": {
+      "source": "Hazzard 8e",
+      "locator": "p. 906",
+      "firstSix": "Thus it is critical to use",
+      "sha256": "10d4e3f4690162f021fbf97df8bf19e7c1508f752a57da8c3c0a6e1c20b94e63"
+    },
+    "question/mcq-f165dca9c56a9bbc8b8e7b4c/option/1@e01b560e1f01a19b729e519db24e9e3155057f1ded971f7e6049e7957d0e152f": {
+      "source": "Hazzard 8e",
+      "locator": "p. 869",
+      "firstSix": "While cognitive screeners can detect certain",
+      "sha256": "f95959ba836c8e4a9ee5e26cf6c01e1b7a5706b13db4d9a7b70fb0eeec33731d"
+    },
+    "question/mcq-f165dca9c56a9bbc8b8e7b4c/option/2@9b13ff226431ec11043d479ec0f39a1565b43fba5ad57b58d1d12fca47e70158": {
+      "source": "Hazzard 8e",
+      "locator": "p. 869",
+      "firstSix": "Serial neuropsychological assessments are also helpful",
+      "sha256": "eae467d96693ae020e1f94cc5d9731974551e5d20a530c3545dbc2849c9c8f6c"
+    },
+    "question/mcq-f165dca9c56a9bbc8b8e7b4c/option/3@f5db14fcbe12f01097ce6ed449b6852991fa409a98e37bc95b4f2256ca383f5c": {
+      "source": "Hazzard 8e",
+      "locator": "p. 907",
+      "firstSix": "They maintain their level of function",
+      "sha256": "5822e7f0be69de1f0b5f34113d31a251361400be00784b8d6a6eafafa1ed6820"
+    },
+    "question/mcq-f165dca9c56a9bbc8b8e7b4c/trap@77f867a8f772f2539b583e1b84b98ae5fa2ff297d7355b6bc52c87278f415057": {
+      "source": "Hazzard 8e",
+      "locator": "p. 869",
+      "firstSix": "In contrast a comprehensive neuropsychological evaluation",
+      "sha256": "ee3dfb90558b1c9c2619cae27160ba42d820db027f7a8fd49e12dfc58a361557"
     },
     "question/mcq-f1c3a5bc15d26f12564b740c/opening@09125546029c725ec43b8f01f5877e316c07d25b0d7de020bbc08b72c0b21dda": {
       "source": "guidelines/FDA-label-Reglan-metoclopramide-tablets-openFDA.json",
@@ -110109,8 +110103,8 @@
       "issue": "depth-w5#25"
     },
     "question/mcq-f165dca9c56a9bbc8b8e7b4c": {
-      "issue": "rewrite-5/reversion-obsolete-imaging",
-      "change": "eafbb4ff04daa69de188d638f35d19c95615170d71025caf6a0f5067d5065374"
+      "issue": "rewrite-901/cognitive-reserve-and-reversion",
+      "change": "d6b897de528d6f20f906dc14aae9b43b8a4249f41f6f0526cc8bb9682542aec1"
     },
     "question/mcq-f1931fa1acbe4ffa8a3899eb": {
       "change": "8520a5d53af0ad9e27254cdbfb4d88f25f1bf12e5973d2df114dccb91297da36",
@@ -113137,8 +113131,8 @@
       "change": "7dedc1838092641a06af9f1a0c480f3f2983fff18300ea0e351e912801d47cf6"
     },
     "question/mcq-762a15507d39a77c3ab01c33": {
-      "issue": "rewrite-6/infusion-safety",
-      "change": "a19fc8a971e14dfd8eb66addd2fb5846a42cb5a57eadbba6739aceaef313c4ff"
+      "issue": "rewrite-901/infusion-reaction-management",
+      "change": "074c5077022af11d92380fd58d7d238b0c8c5b301c1ecd0e3bf40d3abd1fbec1"
     },
     "question/mcq-76a99f041bf9e4f8719355c1": {
       "issue": "rewrite-6/biomarker-counseling",
@@ -113647,6 +113641,10 @@
     "question/mcq-d0f16c346bd60cca46f1f29f": {
       "issue": "rewrite-900/masked-asymmetry",
       "change": "4ac1bee207159d3ec723c7bd4a064ce85d036f654bb1287f09b7029dd5e94c8c"
+    },
+    "question/mcq-d470730d53d9dc2d11e6c3fb": {
+      "issue": "rewrite-901/loss-of-initiative",
+      "change": "fe3954d1e338f678c8e57ae1f1f858d1a8a35bdae2f049a04d71f4a1228fde21"
     },
     "question/mcq-d8bc8ca89e3dd8c1f8871ea6": {
       "issue": "rewrite-13/health-anxiety-differential",
