@@ -68599,6 +68599,276 @@
       "locator": "p. 867",
       "sha256": "7d0e74c164ed0da1662399d56e5409e4c846d0c306f1e45773a986bc5accbd46",
       "source": "Hazzard 8e"
+    },
+    "study/50s/sentence/4dd1010a1582b3f852c4@4dd1010a1582b3f852c499d2e307f8f430d14c99e245cff56a0d733c299af4dc": {
+      "source": "Hazzard 8e",
+      "locator": "p. 746",
+      "firstSix": "In a pooled analysis of over",
+      "sha256": "c1dbbdb4a12d8ece8c1b389287135a30e1f375eabf04aa7a4ad1620955a6327a"
+    },
+    "study/50s/sentence/d8dd631b790279133c97@d8dd631b790279133c97cb81ec3a02bde0486d70f173259d7599270d00ccbcb2": {
+      "source": "guidelines/PubMed-21205966-Studenski-2011-JAMA-gait-speed-survival-abstract.txt",
+      "locator": "section: RESULTS",
+      "firstSix": "Gait speed was associated with survival",
+      "sha256": "d522ec65c4b45143f4a782efd934ac946c7f4e68b6b7c2a09aa4c95920afb231"
+    },
+    "study/53s/row/ea2862324b0aff2471ce@ea2862324b0aff2471ce47a50a645b49a920ac331eadf3d1d358fa56146e1bff": {
+      "source": "guidelines/CMS-IRF-PAI-Training-Manual-2012-FIM.pdf",
+      "locator": "PDF p. 63",
+      "firstSix": "1 Total Assistance Patient performs less",
+      "sha256": "fca1a219065696ce58aca214a669dfc5dbbd702e527b1acddb89d1e6ebd04e00"
+    },
+    "study/53s/sentence/163c228462393d369f5a@163c228462393d369f5afb8982e99d2755f9135e5b10dcdefffbd63c236d2d80": {
+      "source": "guidelines/CMS-IRF-PAI-Training-Manual-2012-FIM.pdf",
+      "locator": "PDF p. 65",
+      "firstSix": "Scoring Item 39G Bladder Enter into",
+      "sha256": "7c5c5f41bf228d6e26d809cc236f2743154f0bf693eb7b9fa20605fc4cb0d2d8"
+    },
+    "study/53s/sentence/1da8dfaa047fea4f405c@1da8dfaa047fea4f405c17dce82ad64d7992d103cfe0af18e9c990b36d5334cb": {
+      "source": "Hazzard 8e",
+      "locator": "p. 743",
+      "firstSix": "TABLE 50-2 INSTRUMENTS USED TO SCREEN",
+      "sha256": "8ef7662707331ebe32a2319c6fb85c9b977713de586812a994ea7f581c1295f2"
+    },
+    "study/53s/sentence/48892f87cfb18ebf3224@48892f87cfb18ebf32240f49e35c1d9fbec3cbf6304c5f825286f3955621f19e": {
+      "source": "Hazzard 8e",
+      "locator": "p. 743",
+      "firstSix": "Minimal clinically important difference 9.8 points",
+      "sha256": "083be07194bd21358d6dfc3dcc12b107c28c70b0a43e71bfd642e9f13b1596ba"
+    },
+    "study/53s/sentence/931bf916745f70c46042@931bf916745f70c4604266b32b7761f7fa534471b56a4ae416306b2682cb5ba2": {
+      "source": "exam-cited/Rehab - FIM in inpatient rehab 2011.pdf",
+      "locator": "PDF p. 2",
+      "firstSix": "In 1996 Version 5 of the",
+      "sha256": "1c07bdf5951c7e569a443a8b4d4e659e367c01e1d6c9e11c474a3a3e434d453e"
+    },
+    "study/53s/sentence/be19b3594c39a01fbcc2@be19b3594c39a01fbcc2d9a73cc5845bd93b98059f6377405dec336e5af99a2e": {
+      "source": "guidelines/CMS-IRF-PAI-Training-Manual-2012-FIM.pdf",
+      "locator": "PDF p. 65",
+      "firstSix": "HELPER 5 One 1 bladder accident",
+      "sha256": "434be4b59f7a73e9c084f8585e90be4e269cf1fb4b14f1524898fc2b52ccd357"
+    },
+    "study/55s/sentence/0d1646cc53e0317fbb60@0d1646cc53e0317fbb609324f52bfc49274f4322f4279bfc8a4e4362469cef80": {
+      "source": "guidelines/CMS-IRF-PAI-Training-Manual-2012-FIM.pdf",
+      "locator": "PDF p. 65",
+      "firstSix": "HELPER 5 One 1 bladder accident",
+      "sha256": "434be4b59f7a73e9c084f8585e90be4e269cf1fb4b14f1524898fc2b52ccd357"
+    },
+    "study/55s/sentence/163c228462393d369f5a@163c228462393d369f5afb8982e99d2755f9135e5b10dcdefffbd63c236d2d80": {
+      "source": "guidelines/CMS-IRF-PAI-Training-Manual-2012-FIM.pdf",
+      "locator": "PDF p. 65",
+      "firstSix": "Scoring Item 39G Bladder Enter into",
+      "sha256": "7c5c5f41bf228d6e26d809cc236f2743154f0bf693eb7b9fa20605fc4cb0d2d8"
+    },
+    "study/55s/sentence/16c35e528739e43ddd49@16c35e528739e43ddd49390594d74bf5fc2f9623807c2e5aeb8340400dfbd887": {
+      "source": "exam-cited/Stroke rehab handbook 2020 - 1 Clinical consequences.pdf",
+      "locator": "PDF p. 17",
+      "firstSix": "17 of 27 www.ebrsr.com Classic Brainstem",
+      "sha256": "6e6c5455d1a75add7e47eee6b97d7fcb5a18a386832eec21a9297f4656d4f25b"
+    },
+    "study/55s/sentence/1da8dfaa047fea4f405c@1da8dfaa047fea4f405c17dce82ad64d7992d103cfe0af18e9c990b36d5334cb": {
+      "source": "Hazzard 8e",
+      "locator": "p. 743",
+      "firstSix": "TABLE 50-2 INSTRUMENTS USED TO SCREEN",
+      "sha256": "8ef7662707331ebe32a2319c6fb85c9b977713de586812a994ea7f581c1295f2"
+    },
+    "study/55s/sentence/2669ec5f6fd40c518d12@2669ec5f6fd40c518d12ad9cea2bc6cc9f5ce4aeacce42f0e7b0d48cc7d08ea5": {
+      "source": "guidelines/CMS-IRF-PAI-Training-Manual-2012-FIM.pdf",
+      "locator": "PDF p. 65",
+      "firstSix": "Scoring Item 39G Bladder Enter into",
+      "sha256": "7c5c5f41bf228d6e26d809cc236f2743154f0bf693eb7b9fa20605fc4cb0d2d8"
+    },
+    "study/55s/sentence/48892f87cfb18ebf3224@48892f87cfb18ebf32240f49e35c1d9fbec3cbf6304c5f825286f3955621f19e": {
+      "source": "Hazzard 8e",
+      "locator": "p. 743",
+      "firstSix": "Minimal clinically important difference 9.8 points",
+      "sha256": "083be07194bd21358d6dfc3dcc12b107c28c70b0a43e71bfd642e9f13b1596ba"
+    },
+    "study/55s/sentence/48ee4d1e01806bba42c0@48ee4d1e01806bba42c0a2b28f76e2abacef644b730da89235614b050af0035a": {
+      "source": "exam-cited/Stroke rehab handbook 2020 - 1 Clinical consequences.pdf",
+      "locator": "PDF p. 9",
+      "firstSix": "USN is more common in patients",
+      "sha256": "4641ff3e0622dbdcb9751de7b376567ea5fabb85595943d6b0ee9728f0c5116d"
+    },
+    "study/55s/sentence/50041eefd936fa2d9598@50041eefd936fa2d959838a2adb3eeb4511b1242740e4543413866ed888fb8ca": {
+      "source": "exam-cited/Rehab - FIM in inpatient rehab 2011.pdf",
+      "locator": "PDF p. 5",
+      "firstSix": "This policy would lower the FIM",
+      "sha256": "23ed89f3060978217a6f89bd070aa458e3d0c5f0d8721109feea1702d879ce67"
+    },
+    "study/55s/sentence/5c77ffc8313d7c14aaea@5c77ffc8313d7c14aaea1d387dc288306b696a84e775bba384dcd893b5d76998": {
+      "source": "guidelines/CMS-IRF-PAI-Training-Manual-2012-FIM.pdf",
+      "locator": "PDF p. 63",
+      "firstSix": "1 Total Assistance Patient performs less",
+      "sha256": "fca1a219065696ce58aca214a669dfc5dbbd702e527b1acddb89d1e6ebd04e00"
+    },
+    "study/55s/sentence/62a6c864373c9296ff22@62a6c864373c9296ff22c90d20df610dc62c54e37637c5dc9e7aa0f196030db9": {
+      "source": "exam-cited/Rehab - FIM in inpatient rehab 2011.pdf",
+      "locator": "PDF p. 2",
+      "firstSix": "The Barthel Index Mahoney Barthel 1965",
+      "sha256": "f161b6b8af5893dd142e744d196cf8fce76e42ee7b1b1a8b0ea337cf89210321"
+    },
+    "study/55s/sentence/64b1f02ee9228ec0ecbc@64b1f02ee9228ec0ecbc68b89dbeb2a0da86cfeafd55437e115b233ceed4c3a4": {
+      "source": "exam-cited/Stroke rehab handbook 2020 - 3 Lower extremity and mobility.pdf",
+      "locator": "PDF p. 2",
+      "firstSix": "Stroke Rehabilitation Clinician Handbook 2020 Stroke",
+      "sha256": "d56e5eb15181d6be0f58b8a08309639a41137cb0f50b23b3942463fc874024a0"
+    },
+    "study/55s/sentence/6ac65016350c2a8f41ab@6ac65016350c2a8f41ab2319d61fadac7c27e3fdfe3962088aec5da390a86f4a": {
+      "source": "exam-cited/Stroke rehab handbook 2020 - 2 Recovery and organized care.pdf",
+      "locator": "PDF p. 2",
+      "firstSix": "Recovery of tasks or activities often",
+      "sha256": "38851a6125b8e59fe5102ccf54e46b70537fa8873af83f22ae1aaf99af4c4590"
+    },
+    "study/55s/sentence/7b2923f2e850cb7d615e@7b2923f2e850cb7d615e544d1df1602b105f50a757c4dbb38f1b6f39250d63a3": {
+      "source": "guidelines/CMS-IRF-PAI-Training-Manual-2012-FIM.pdf",
+      "locator": "PDF p. 83",
+      "firstSix": "1 Total Assistance The patient performs",
+      "sha256": "e7b74a00834a25fb3cd02e558c8ee7c96315d1891cc1e5d5a415a43e1cbb6e8f"
+    },
+    "study/55s/sentence/8d60427f2f2d92c24c05@8d60427f2f2d92c24c05d630000fb2538f761a4ae8d286c223db7985e879a735": {
+      "source": "exam-cited/Stroke rehab handbook 2020 - 1 Clinical consequences.pdf",
+      "locator": "PDF p. 6",
+      "firstSix": "1.2.2 Middle Cerebral Artery MCA Cortical",
+      "sha256": "f90cb76e62b06e0e98101bded60161951a0274db6e850a9a8a7e1a724940d528"
+    },
+    "study/55s/sentence/9781aeac7ada3db88c74@9781aeac7ada3db88c7488ffeae4813d268337ef1479cfcb8b93e19e551b12c5": {
+      "source": "guidelines/CMS-IRF-PAI-Training-Manual-2012-FIM.pdf",
+      "locator": "PDF p. 63",
+      "firstSix": "1 Total Assistance Patient performs less",
+      "sha256": "fca1a219065696ce58aca214a669dfc5dbbd702e527b1acddb89d1e6ebd04e00"
+    },
+    "study/55s/sentence/b0f8261cf4ddea18d697@b0f8261cf4ddea18d697aea7aade81155ce49791f8b2ee804594010472695caa": {
+      "source": "exam-cited/Stroke rehab handbook 2020 - 3 Lower extremity and mobility.pdf",
+      "locator": "PDF p. 2",
+      "firstSix": "2 of 71 www.ebrsr.com 3.1 Motor",
+      "sha256": "399fbfba0e29ceaa488d7f5d74ce722d3aec564f2c191d869e0418326cb910cd"
+    },
+    "study/55s/sentence/b8361bdc086d032eb2a3@b8361bdc086d032eb2a38273e2feda9c8a0c2f9ed6fe73275d3e6054ddde9835": {
+      "source": "exam-cited/Stroke rehab handbook 2020 - 1 Clinical consequences.pdf",
+      "locator": "PDF p. 11",
+      "firstSix": "Therefore 97 of the population has",
+      "sha256": "3e97b5cc0a0ec5b22a4e411f893a8518a10a4e19061c933eb8f22e3a64a6ef4d"
+    },
+    "study/55s/sentence/ba8d5750402e0ceadcd5@ba8d5750402e0ceadcd50d1b079130c6062345e086c6d18c0b24c6097f2ed3b1": {
+      "source": "subspecialty/2021_paper.pdf",
+      "locator": "PDF p. 23",
+      "firstSix": "בן84 סובל מדמנציה אושפז במחלקת שיקום",
+      "sha256": "b46145f6c064c2706fbac515ab5d290b190322dd97ecc42be385610e07cb7108"
+    },
+    "study/55s/sentence/be19b3594c39a01fbcc2@be19b3594c39a01fbcc2d9a73cc5845bd93b98059f6377405dec336e5af99a2e": {
+      "source": "guidelines/CMS-IRF-PAI-Training-Manual-2012-FIM.pdf",
+      "locator": "PDF p. 65",
+      "firstSix": "HELPER 5 One 1 bladder accident",
+      "sha256": "434be4b59f7a73e9c084f8585e90be4e269cf1fb4b14f1524898fc2b52ccd357"
+    },
+    "study/55s/sentence/d88279d6d73fd2649ddc@d88279d6d73fd2649ddc317617c4abb464aac02b464caa62b8ef7f355daacafb": {
+      "source": "exam-cited/Stroke rehab handbook 2020 - 7 Depression and community.pdf",
+      "locator": "PDF p. 15",
+      "firstSix": "Stroke Rehabilitation Clinician Handbook 2020 Stroke",
+      "sha256": "d56e5eb15181d6be0f58b8a08309639a41137cb0f50b23b3942463fc874024a0"
+    },
+    "study/55s/sentence/fc0bbdffdfadd1dcd7d4@fc0bbdffdfadd1dcd7d4b58e022d9e49dd1fe3a9e046087eb02ea88a4ac7f818": {
+      "source": "exam-cited/Stroke rehab handbook 2020 - 3 Lower extremity and mobility.pdf",
+      "locator": "PDF p. 3",
+      "firstSix": "Non-ambulant patients who regained sitting balance",
+      "sha256": "32b1c4e58e567384e748d4c9083b39f5e59d199f408d3b5e5f4cce74c4053f4c"
+    },
+    "study/59s/sentence/01f2d399e1527ed0863b@01f2d399e1527ed0863bd5ca713c6a25b35b61028da3e30f06d64bb7cb20aa23": {
+      "source": "guidelines/PMC4539157-Mitchell-2015-NEJM-advanced-dementia-clinical-practice-fulltext.xml",
+      "locator": "section: The Clinical Problem",
+      "firstSix": "Estimating life expectancy in cases of",
+      "sha256": "e1f13502cbbdfcb2a68cb8325ba01e0c386e5e45801e91531e2035629deaeffb"
+    },
+    "study/59s/sentence/159ddafd61dc69b15c36@159ddafd61dc69b15c360fc27374a1df2e9b08bec053a520b9a2131b92bd2ecb": {
+      "source": "guidelines/PMC4539157-Mitchell-2015-NEJM-advanced-dementia-clinical-practice-fulltext.xml",
+      "locator": "section: The Clinical Problem",
+      "firstSix": "In patients with advanced dementia the",
+      "sha256": "da37e514b4d4986849f713e391ddd78455ddeaac6af3519101361e1352d90d27"
+    },
+    "study/59s/sentence/25b18b0e6fe54a54d9e5@25b18b0e6fe54a54d9e53f0cbd4718591769d0051e6f21952738b6a56d7cdd48": {
+      "source": "guidelines/PMC4539157-Mitchell-2015-NEJM-advanced-dementia-clinical-practice-fulltext.xml",
+      "locator": "section: Infections",
+      "firstSix": "Infections are very common in patients",
+      "sha256": "ffc57189d7e7a292e5ff048c2d91bda263e6016ea991710eb3c92e76090178ad"
+    },
+    "study/59s/sentence/2859655dfbd00446427a@2859655dfbd00446427ae99648b5a3a5f6705c62e2c6daaddbc432e925ca582b": {
+      "source": "guidelines/PMC4539157-Mitchell-2015-NEJM-advanced-dementia-clinical-practice-fulltext.xml",
+      "locator": "section: Infections",
+      "firstSix": "Infections are very common in patients",
+      "sha256": "ffc57189d7e7a292e5ff048c2d91bda263e6016ea991710eb3c92e76090178ad"
+    },
+    "study/59s/sentence/2d78dacad7ae0838d799@2d78dacad7ae0838d799ca267e55fcb0d4f57025da4b370043f78f9e42adff75": {
+      "source": "guidelines/PMC4539157-Mitchell-2015-NEJM-advanced-dementia-clinical-practice-fulltext.xml",
+      "locator": "section: Infections",
+      "firstSix": "In the CASCADE study patients with",
+      "sha256": "916ea64ca24c96337a663aec12da6ba48fff5f0e181e04bb49ae16f09539aa0c"
+    },
+    "study/59s/sentence/8b4298bc1cf65ae8a1e3@8b4298bc1cf65ae8a1e31ea997ba9e832ae2ae856bb9e6e15511210d99b3a342": {
+      "source": "guidelines/PMC4539157-Mitchell-2015-NEJM-advanced-dementia-clinical-practice-fulltext.xml",
+      "locator": "section: The Clinical Problem",
+      "firstSix": "The clinical course of advanced dementia",
+      "sha256": "068e7b7dea983148f7d39f0f4f80b5492413019a1297fde5b90786b7aa93d6bc"
+    },
+    "study/59s/sentence/91fe097399be153c93e9@91fe097399be153c93e91473576f977acfc9e5311899a927884c8a8b4371461d": {
+      "source": "guidelines/PMC4539157-Mitchell-2015-NEJM-advanced-dementia-clinical-practice-fulltext.xml",
+      "locator": "section: Infections",
+      "firstSix": "In SPREAD 67 of nursing home",
+      "sha256": "2ea5cf3da4e60238fc4bcbfa78e788bd4395aaf0a16cfc87ed93f00640b37a4c"
+    },
+    "study/59s/sentence/d2234d563f929b7a9500@d2234d563f929b7a95002dc0c07fc964f7b97ba92899d6f8dfc36a93fb25b0c6": {
+      "source": "Hazzard 8e",
+      "locator": "p. 901",
+      "firstSix": "The median survival period from the",
+      "sha256": "14f1f1eacf20ceb3d5b1a01e09838b24b7c497fb96872f3da7c6a12fbd41f141"
+    },
+    "study/59s/sentence/d54c1c866da10a0cf5ee@d54c1c866da10a0cf5ee898e315487936ffce55b87f3b01a19fa547522396b41": {
+      "source": "guidelines/PMC4539157-Mitchell-2015-NEJM-advanced-dementia-clinical-practice-fulltext.xml",
+      "locator": "section: Infections",
+      "firstSix": "In SPREAD 75 of suspected infections",
+      "sha256": "4368f7a9eca6b5f4344ec0e3cb5daf1e377c50c646f719df7bf30174f073630a"
+    },
+    "study/59s/sentence/dab515baf597cd6771fa@dab515baf597cd6771fa3df09e237715e43c6f40d0bf4af5ee944f76878dba67": {
+      "source": "guidelines/PMC4539157-Mitchell-2015-NEJM-advanced-dementia-clinical-practice-fulltext.xml",
+      "locator": "section: The Clinical Problem",
+      "firstSix": "In patients with advanced dementia the",
+      "sha256": "da37e514b4d4986849f713e391ddd78455ddeaac6af3519101361e1352d90d27"
+    },
+    "study/59s/sentence/fe899febe227a5258a01@fe899febe227a5258a01a678d8d7fb989c51f29ee291e703d835994fb774623d": {
+      "source": "guidelines/PMC4539157-Mitchell-2015-NEJM-advanced-dementia-clinical-practice-fulltext.xml",
+      "locator": "section: The Clinical Problem",
+      "firstSix": "The most common clinical complications were",
+      "sha256": "297c3b30ce1927c13754c5ef0ed2b2a25de0334d26e78bdea6a4e9abe02ee67d"
+    },
+    "study/20s/sentence/651bc5461f0bee7a7535@651bc5461f0bee7a75350de3bb85d43f033115150c8f9fd31a1e70ffdb8db349": {
+      "source": "Hazzard 8e",
+      "locator": "p. 720",
+      "firstSix": "Recent prevalence studies conducted in different",
+      "sha256": "27c12227223202c66cbb4fc5e9627b716fc7f0e9eb182fe09d73404cd76ef404"
+    },
+    "study/48s/sentence/281c971968eea31e613c@281c971968eea31e613c3d9dd3a8128f1535cac5f0349f49e27d76cea743d98e": {
+      "source": "guidelines/PubMed-28104184-Yon-2017-elder-abuse-prevalence-community-meta-analysis-abstract.txt",
+      "locator": "section: METHODS",
+      "firstSix": "Studies reporting estimates of past-year abuse",
+      "sha256": "19c88404cbfb33e12a57c71ddba873974da3ffeba616324756ac61c0aa896251"
+    },
+    "study/48s/sentence/8502e165fe4fc02fe041@8502e165fe4fc02fe041e56a6143dce5c21e06faf7cea08f31c03a39d767f01a": {
+      "source": "Hazzard 8e",
+      "locator": "p. 720",
+      "firstSix": "Recent prevalence studies conducted in different",
+      "sha256": "27c12227223202c66cbb4fc5e9627b716fc7f0e9eb182fe09d73404cd76ef404"
+    },
+    "study/84s/sentence/79ace6406bf92091c969@79ace6406bf92091c969b2f6219bf0be144923fa897759b48a35355df68a1adc": {
+      "source": "guidelines/ACG-2015-colon-ischemia-guideline-summary-Brandt.pdf",
+      "locator": "PDF p. 7",
+      "firstSix": "Classification of disease severity and management",
+      "sha256": "abbf0d9cf1bae90fc082c8141e49613ffe814922d30b225eab8ef6c775c492f5"
+    },
+    "study/84s/sentence/f7bde7e7c78b62e8b636@f7bde7e7c78b62e8b636eebeb20f963020056cb754bdccb736b4df9438520f7a": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1311",
+      "firstSix": "TABLE 84-13 CLASSIFI CATION OF COLON",
+      "sha256": "d87d81c29d8a174c481b85dcae9baedc3a2a273e12c96eb406da004c48ef649b"
     }
   },
   "corrections": {
@@ -70275,8 +70545,8 @@
       "issue": "explain-q3#24/explain-q3#126"
     },
     "question/mcq-b4921993973602f5da0644cd": {
-      "issue": "depth-d5#31",
-      "change": "d95ec4012f7d63080a2694eabf86024e232b7bfc969f1ec927af2b0e56326e3c"
+      "change": "93a678644c400db66af56a2125064ecba8d295a843630f46c4ad449fac36fef6",
+      "issue": "agy-area6#8"
     },
     "question/mcq-b4b851368cfd1976c5e26f8c": {
       "change": "a0c290f703dbc8c03fe16c7a7dbcbb219a99c10f5c0924f200399b4995c42a8a",
@@ -72275,8 +72545,8 @@
       "change": "a6f9d7228687dc1d43b2244774d2884838b61ac7870c08483f260fbac08c8362"
     },
     "study/55s": {
-      "issue": "r2-pg1#39/40/41/r2fix/r2fix/r2fix2",
-      "change": "e091a94a1a482b4a98c737a2f76e1b5bcd7bf6ebcb565eea33a1ee9ebb94829a"
+      "issue": "agy-area6#1-2",
+      "change": "c382ff1d628a501c74ac707b4229795e6cd6bc85b165f8a14930740458583b4f"
     },
     "study/58s": {
       "change": "29eaf292ca39c2604c8501b2bd6f338f33a6adc6969ac3f16810cf52f1330786",
@@ -72567,8 +72837,8 @@
       "change": "9682ee7853321e2699b418dc24e659fe75c39a00a147a3681518f64b71f1c9e2"
     },
     "study/20s": {
-      "issue": "r2-pg5#88/89",
-      "change": "3b0204213407c04d8ff8426b80ed253fb788e9e0e7a689c46620d3f908cd3936"
+      "issue": "agy-area6#2",
+      "change": "3af4698e957e50dedd1a471ed19b1fcfab20c21d1a92bc7f2867c940fb7dd8cd"
     },
     "study/23s": {
       "issue": "r4-guide#120",
@@ -72611,12 +72881,12 @@
       "change": "c6aba4760dfbba329e72035f275ab78db2dcf6946fb68637804971829e8672c0"
     },
     "study/53s": {
-      "issue": "r2-pg4#48/r2-pg4#49/r2-pg4#50",
-      "change": "508ab680aa6fe817ac23f4dbe536b7cb1e97b479b524a54ae16c38ca8dec2e86"
+      "issue": "agy-area6#1",
+      "change": "e384281ef71380582c7981cd24f3c618357f9cc2154a73e6536f8bdb4ec69077"
     },
     "study/59s": {
-      "issue": "r4-guide.9",
-      "change": "b6c52460eac0762d058ab598c97c2242954817502533ce9b81c1f099b43c5479"
+      "issue": "agy-area6#2",
+      "change": "2fff95f5e77dc416b61cd2b11c4ca4596dddc54eecb717808e37a5761d12d659"
     },
     "study/62s": {
       "issue": "r5-follow.7",
@@ -73031,8 +73301,8 @@
       "change": "63d6a16459bc83d45d203d0f5941706a3433b93a4f0b913074a2f180b055c837"
     },
     "study/84s": {
-      "issue": "r4-guide#50/r4-guide#51/r4-guide#52",
-      "change": "9621ae01d6bd28cce7f88ae75ec1e8a76e687ffea5fffbcc092197f905e5d2cc"
+      "issue": "agy-area6#2",
+      "change": "d1899db1d4c42bc7237b630c1a07c6b3b6f8d38a8d344817ab28a8fd622c65b2"
     },
     "study/87s": {
       "issue": "r2-pg7#13/14/15/16/23/r4-guide#93/r4-guide#94/r4-guide#95/r4-guide#96/r4-guide#97/r4-guide#98/r4-guide#99/r4-guide#100",
@@ -78477,6 +78747,10 @@
     "study/H285s": {
       "issue": "r4-guide#160",
       "change": "ecf76d8a03ed5d33453a371f9ef551159272850afae81ab54a2358586f475f6b"
+    },
+    "study/48s": {
+      "issue": "agy-area6#2",
+      "change": "4035f703e89d6d43963b96e2eb6e3c99ef927671bcac0cb6ae2bf9d7b4855e8c"
     }
   }
 }

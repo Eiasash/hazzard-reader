@@ -145,12 +145,13 @@ def _reading_files(src, out, paths, catalog, collections, evidence, manifest):
         write(f"data/reader-references/{chapter}.json", {"directoryStems": stems,
               "study": {chapter: {"ids": list(official)}}, "questions": official})
 
-    # Keep aliases in source order. Harrison citation and saved-quote routes
-    # still read the complete collection, including its hidden lessons.
+    # Keep companion links in source order. A historical Harrison quote may
+    # need its own lesson, without the Hebrew law and article collections.
     cards = json.loads((src / "data/law-cards.json").read_bytes())
     layout = json.loads((src / "data/law-card-layout.json").read_bytes())
-    for chapter, entries in [("laws", cards["cards"]), ("articles", cards["articles"]["cards"])]:
-        rows = [row for row in entries if not row["id"].startswith("ima-harrison-")]
+    for chapter in ("laws", "articles", "harrison"):
+        entries = cards["articles"]["cards"] if chapter == "articles" else cards["cards"]
+        rows = [row for row in entries if row["id"].startswith("ima-harrison-") == (chapter == "harrison")]
         strings = set()
         def collect(value):
             if isinstance(value, str):
@@ -160,7 +161,7 @@ def _reading_files(src, out, paths, catalog, collections, evidence, manifest):
                     collect(item)
         collect(rows)
         write(f"data/reader-cards/{chapter}.json", {
-            "cards": rows if chapter == "laws" else [],
+            "cards": rows if chapter != "articles" else [],
             "articles": {"cards": rows if chapter == "articles" else []},
             "layout": {key: runs for key, runs in layout.items() if key in strings},
         })
@@ -323,7 +324,17 @@ def generate(out, paths):
     score["changed"] = [date_id.get(dates.get(q["id"])) for q in catalog]
     score["former"] = [[qid, date_id[date]] for qid, date in dates.items() if qid not in positions]
     pair = hashlib.sha256(json.dumps([score, compact], separators=(",", ":")).encode()).hexdigest()
-    for name, data in (("data/home-question-summary.json", score), ("data/reader-question-index.json", compact)):
+    # The ring and first meter use official papers only. Keep each record in
+    # one file. Empty slots in the full sequence preserve the bank order.
+    past = []
+    for index, question in enumerate(score["questions"]):
+        if question[1]:
+            past.append([question, score["t"][index], score["c"][index]])
+            score["questions"][index] = None
+            score["t"][index] = score["c"][index] = None
+    for name, data in (("data/home-first.json", {"past": past}),
+                       ("data/home-question-summary.json", score),
+                       ("data/reader-question-index.json", compact)):
         data["pair"] = pair
         (out / name).write_text(json.dumps(data, separators=(",", ":")), encoding="utf-8", newline=chr(10))
         paths.add(name)
