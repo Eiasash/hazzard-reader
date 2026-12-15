@@ -2,6 +2,13 @@
   "schema": 1,
   "releases": [
     {
+      "version": "v790",
+      "date": "2026-12-15",
+      "changes": [
+        "Deeper explanations for about a thousand questions, each answer choice with its clinical reason and the page it comes from"
+      ]
+    },
+    {
       "version": "v789",
       "date": "2026-12-15",
       "changes": [
