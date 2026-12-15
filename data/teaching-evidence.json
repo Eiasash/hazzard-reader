@@ -24,12 +24,6 @@
       "sha256": "8f400d348f8095a1ece546d4577393146fc8f9ec2d7a8da466b956c0007833a9",
       "source": "subspecialty/2026_paper.pdf"
     },
-    "question/mcq-10f0de0773043fed8129feaf/option/2@f3ee479a5b02fa99d1b9c2b3f2d39206b3c49b87c238b453c1ae3427ef95a129": {
-      "firstSix": "It most often develops in the",
-      "locator": "p. 2974",
-      "sha256": "4cf4f4726ae7d5b0346aae6258ec4af0ee51682d7a319e86a7f7f9520981fdaa",
-      "source": "Harrison 22e"
-    },
     "question/mcq-127a926990dd25ce35544cb7/trap@1d9c71a2e002bccc0fcfbc7612b2b58a144e264a433e8cdd83d453be9c3424d1": {
       "firstSix": "Possible predictors for dementia in Parkinson",
       "locator": "p. 985",
@@ -126,12 +120,6 @@
       "sha256": "7f830aba9fe170adce39eed9b1c33e76f8b0b56fb12ac370253e19ba3029dd87",
       "source": "Hazzard 8e"
     },
-    "question/mcq-4bec111cf773419535c13cb7/opening@1e69fc5e3d992857298236eb0557f8004a3e3fac47ae5ccba3d359969eb6c724": {
-      "firstSix": "Risk is modifiable irrespective of APOE",
-      "locator": "PDF p. 5",
-      "sha256": "b70660dda4e3603dbeab542c50526555a59f3114b995284f7a84e31f20aeb02a",
-      "source": "guidelines/Livingston-2024-Lancet-dementia-commission-accepted-manuscript-UCL.pdf"
-    },
     "question/mcq-4bec111cf773419535c13cb7/opening@b016741102e516282387bb8e3109ec8efa8aecb8ca711c196991ff5523526cc8": {
       "firstSix": "14 risk factors account for nearly",
       "locator": "PDF p. 4",
@@ -142,12 +130,6 @@
       "firstSix": "However long-term use may be associated",
       "locator": "p. 777",
       "sha256": "9520ce7a6603127478fa2966e4eb4f3f11a100d2f67d833d9690ec384d1fa628",
-      "source": "Hazzard 8e"
-    },
-    "question/mcq-50371b2acb85b22aca082547/option/0@462c6d59db0ec852a5f0001ab2e6b2d0c388b6450be29fff7631474795ca1336": {
-      "firstSix": "OSTEONECROSIS OF THE JAW AND ATYPICAL",
-      "locator": "p. 777",
-      "sha256": "cbcbdca7938f77c3612eaa8fed2defdac69c8f433af2fa7b8acabb0468d4d964",
       "source": "Hazzard 8e"
     },
     "question/mcq-50371b2acb85b22aca082547/option/0@5b5afda34900725510b8fe24a76ca748afaa24cd481975660288858e2d42102c": {
@@ -450,12 +432,6 @@
       "sha256": "ad311aceae276329f304c0e142b2f78f4e87b06ab7ec3318fa8dce3f9a7efead",
       "source": "Hazzard 8e"
     },
-    "question/mcq-c6d5d418c0657e5ffa7923f3/trap@740f925d07e524e0f8f8b5f01072bfed4674bd50ae1ad792416bc1927c9362d0": {
-      "firstSix": "Despite their efficacy at low doses",
-      "locator": "p. 1064",
-      "sha256": "f3b66324c72e714dde7e97cf1a6b0e2b3a2a826de39ca96fdec41582c3e6c05b",
-      "source": "Hazzard 8e"
-    },
     "question/mcq-ce5e6c2fec8b48bc7e0444b6/option/3@9a53571278e24b894d7fa910a691f4afba0636edf2b08650a479e1f822b7644f": {
       "firstSix": "Clinical signs and symptoms include aphasia",
       "locator": "PDF p. 11",
@@ -653,12 +629,6 @@
       "locator": "PDF p. 46",
       "sha256": "a53670d69a097b087c7f9e87ddb9455616f41f3d51ff1790b76f82c66903dd64",
       "source": "basic/2022/questions.pdf"
-    },
-    "question/mcq-46adf59b2d4bb0b09587a2b3/option/2@a301c438497dd443a0f38b62d60e82c4818174f4837e8eb2d0281cd1029e11e4": {
-      "firstSix": "TABLE 17-2 Headache Symptoms That Suggest",
-      "locator": "p. 114",
-      "sha256": "084d61b32cfe0e21ee2dba422eec725e703f1f09029948207c107ddbd4806e64",
-      "source": "Harrison 22e"
     },
     "question/mcq-474c586de9e8dcfbda4ad496/option/0@ef9d95862f3f9f0e29ca8463bef5061e3b063ba6678591c183b7dd93cb870e6a": {
       "firstSix": "Bone mineral density by DXA T-score",
@@ -1950,12 +1920,6 @@
       "sha256": "f8e423f5c3be7136ec5eeaf19bf6c016d4dbfc55236dceceeac5f2db6c72f810",
       "source": "Hazzard 8e"
     },
-    "question/mcq-7d4645410e0b849f2f5dcc11/opening@13e1375ed75a11a03f3c2b8f3ff9711b21e1d6f415c62688467756e4cc9022ff": {
-      "firstSix": "Beta-3agonists could potentially lead to elevated",
-      "locator": "p. 714",
-      "sha256": "53f4e940c62c51d7b323530a253b9ff7cee18418cc00ebe0d9037af70c161f91",
-      "source": "Hazzard 8e"
-    },
     "question/mcq-7df5e60ef29f2d2f8e77c991/option/1@c77f6511c5e7059da325eebee4555f6d47391bbd5f8a29884782e0cd034aa183": {
       "firstSix": "Syncope may be precipitated by mechanical",
       "locator": "p. 669",
@@ -2086,12 +2050,6 @@
       "firstSix": "Bladder relaxants may rarely precipitate urinary",
       "locator": "p. 714",
       "sha256": "aa31dd5746b0f2b10dd379ef694f055dca2ff853ead8b336d35b5aaa98cfb0cd",
-      "source": "Hazzard 8e"
-    },
-    "question/mcq-8ba021289aab0877428a7f10/option/0@22eec76c7c7e1b9e818d1c72a9a24e2deb814bbbc4cc7653f4099fbf1566c139": {
-      "firstSix": "Protein intake is key to muscle",
-      "locator": "p. 737",
-      "sha256": "06610a5984059f3beed4513b48c78c5b4aff0b029073d9df13183dc765fe3efe",
       "source": "Hazzard 8e"
     },
     "question/mcq-8ba021289aab0877428a7f10/trap@ffb6fb855243a9935beb2cf397e8fe6620b76b662d7a2d8fa9501afac312a144": {
@@ -2946,12 +2904,6 @@
       "sha256": "6e50ff2b94283f8d36c53519320a82693fcff9a357c6f690e2790d1439b52ab6",
       "source": "Hazzard 8e"
     },
-    "question/mcq-000e3bc2c71fd81d1d8a9358/option/3@dca20fe396292ac72b2f751c84f4c3466d040bd12f3fc1bf17d99df3abe8a05a": {
-      "firstSix": "The antifracture effect declines to pretreatment",
-      "locator": "p. 776",
-      "sha256": "1a538b20fff9dab9a9e00af3a57aac961cd57cc94570e171506421a7f10322aa",
-      "source": "Hazzard 8e"
-    },
     "question/mcq-014bc0a93fc69d315ebcbd66/option/0@1e1f1ae56f2d847dacd4f31d8cf9a4fea41f5f13bbb5683caf5d6f7ed220ea45": {
       "firstSix": "In this situation the practitioner should",
       "locator": "section: Note: what if there is no informant history, or the informant history may not be reliable?",
@@ -3232,12 +3184,6 @@
       "firstSix": "AChEIs have not been shown to",
       "locator": "p. 911",
       "sha256": "3e55c08f04c9300592da150b579b310f8e7ed99c576b2ab58168b1460124e0f5",
-      "source": "Hazzard 8e"
-    },
-    "question/mcq-403e694b6080f71c890858b4/option/3@18e738a976d35c97e9a1d34b4c0f567da896f95c360582594ded06154bd1eb18": {
-      "firstSix": "Memantine Namenda is an FDA-approved medication",
-      "locator": "p. 911",
-      "sha256": "a023df8ef582f65e9d3b312b80ffeeaf5d8bce428a2f82753eade452534f75ca",
       "source": "Hazzard 8e"
     },
     "question/mcq-403e694b6080f71c890858b4/trap@6bcd32eb5628dc6c9018724502968e4c7cb15a73b5ecac13c06cf6174fc391c4": {
@@ -3706,12 +3652,6 @@
       "firstSix": "To treat sarcopenia both lower and",
       "locator": "p. 737",
       "sha256": "5e54b9d59c3616595d6f705bcfc92573e981b1fb67ca76ecd8dff8deeb5f0f28",
-      "source": "Hazzard 8e"
-    },
-    "question/mcq-a5d2c920f5d5cc17b96e37ab/opening@2fe3430809a694d3ff49fa90ad3ffe7151da4fdcfd07cb0e537cb450582a1ee3": {
-      "firstSix": "Of these nonmotor symptoms cognitive dysfunction",
-      "locator": "p. 870",
-      "sha256": "722498ec7271c27f254cb56b71fb6e13f926ad4cb72ad55058ac2de9c980a90a",
       "source": "Hazzard 8e"
     },
     "question/mcq-a7ef58ae7e009a3a9ac61661/option/0@59cb505e208a3e4c625df0bfed654b8ba549ac0ba418e9308e013416d9505c2c": {
@@ -4398,12 +4338,6 @@
       "sha256": "3ffdbba8457b072ce343257b795bb176efb6bd599b09ede81aec3afa5cdcbdf5",
       "source": "law/חוק החולה הנוטה למות, תשס_ו-2005.pdf"
     },
-    "question/mcq-180ae8517c7788df09cb3019/option/3@c1f8a2af3c1266114deb3e4985f47920f47530c2ef8558d276525e9dfaa6f408": {
-      "firstSix": "Monoclonal Gammopathy of Undetermined Significance Definition",
-      "locator": "p. 1501",
-      "sha256": "b79db4bcda1d5f4d4212241eb04ee38d31c33ba7de0970842d3f9a18f37db7d2",
-      "source": "Hazzard 8e"
-    },
     "question/mcq-1904407ac923c5e35093bc75/trap@e9185c7984dddfab15c0a6c8f982233ca1128bd0575b9265a6db74120220d4d0": {
       "firstSix": "Stage 4 Full-thickness loss of skin",
       "locator": "p. 686",
@@ -4876,12 +4810,6 @@
       "sha256": "dcd3c2444956cb6ca11c5f338456c762945c85f2e8c846a9a1239796d0988027",
       "source": "guidelines/Israel-Penal-Law-1977-consolidated-nevo-version-2026-07-02.htm"
     },
-    "question/mcq-53d73bf4c0a4e3dc615c8cd4/option/1@a5919503fbdadde3644970e57e8cb2be69c431e9e2d736eb35700a6b64524c10": {
-      "firstSix": "Gastrointestinal side effects diarrhea and abdominal",
-      "locator": "p. 1577",
-      "sha256": "bac973bcd89cb156673676d2e662353a17869d3cf9af2bb3b492078ffe400f8d",
-      "source": "Hazzard 8e"
-    },
     "question/mcq-53d73bf4c0a4e3dc615c8cd4/trap@bcef59719279cfb1f51e35f394517ef2522bd7d03f79cec64d4f99626be433e2": {
       "firstSix": "Gastrointestinal side effects diarrhea and abdominal",
       "locator": "p. 1577",
@@ -5200,12 +5128,6 @@
       "locator": "PDF p. 3",
       "sha256": "caa11004c9fa7f2690846ca093fb5059d86523cf7c6241d0e27bca44500bb677",
       "source": "required-reading/2MedicalDirectorCircular.pdf"
-    },
-    "question/mcq-93c05af150003f9fa72f29f6/opening@e46dd33531c0b87df20b2b8d21f568dd025c4c51c7a5c01864e89c442ed59454": {
-      "firstSix": "13 על אף הוראות סעיף 15",
-      "locator": "PDF p. 15",
-      "sha256": "39175d21fb9c95468f2b1192e15fb36c39bc612826eab02815894119eb2ce5e0",
-      "source": "law/חוק זכויות החולה, תשנ_ו-1996.pdf"
     },
     "question/mcq-944856ded0c76511b507a98f/option/0@a48af8c65a6364bdf9d3e9929bc2ded6a36d8f10cc403a1596dfeba63f9cdb72": {
       "firstSix": "A patient with a score of",
@@ -5560,12 +5482,6 @@
       "firstSix": "Docetaxel is the first chemotherapeutic agent",
       "locator": "p. 1418",
       "sha256": "b170df6243701ffca5f60b22d41117cd70083a94d6bb180197d7248faa4883cf",
-      "source": "Hazzard 8e"
-    },
-    "question/mcq-e0bdc251ee2d28c1c47b0686/option/2@8d813af33c54d2dcb6c3dcdc8a297ae1e9225c377fc6b089d6ddd2de9a56db30": {
-      "firstSix": "Beta-3agonists could potentially lead to elevated",
-      "locator": "p. 714",
-      "sha256": "53f4e940c62c51d7b323530a253b9ff7cee18418cc00ebe0d9037af70c161f91",
       "source": "Hazzard 8e"
     },
     "question/mcq-e0ce5bb1476d0756e84c5f83/option/0@9caec8b7bf61762ce87ed2cd954797e9688ed6b7212c6c5cd26b0da63f09f89f": {
@@ -7372,12 +7288,6 @@
       "sha256": "c2f6b9f65be7ff709dc4a41293aabdc697cc6f945f7c5044d43e84aaf901a1ab",
       "source": "Hazzard 8e"
     },
-    "question/mcq-85190c8c8b3e355b84d145cd/option/1@0f930b12147473e1b454ec07796c7c53879584f794a0fd6ae878a7bcea55c9da": {
-      "firstSix": "In these patients aspirin should be",
-      "locator": "p. 2112",
-      "sha256": "51941f1475cd2036f937db9ef8faae7f6b6df7bd0890e71293b485586b3fe636",
-      "source": "Harrison 22e"
-    },
     "question/mcq-863c990591ff2eedbfe5e922/option/1@1ffd3c473063d18facf1d7b8cf730dbf50c02569d0a0aa0911dcd02927d34b8b": {
       "firstSix": "A systematic review and meta-analysis of",
       "locator": "p. 796",
@@ -7583,12 +7493,6 @@
       "source": "Hazzard 8e"
     },
     "question/mcq-bec9f7bc700b6732cb9a08cd/opening@abcd811a6b6dbcc6980c7a19adf40d7bc3c808f8771f109fd1abb4ade0e92c12": {
-      "firstSix": "TABLE 44-3 EFFECT OF COMMON DRUGS",
-      "locator": "p. 658",
-      "sha256": "dbe59ee4db5579ee3ea65308d70f45159700bcbe1937c03f4f1af71aefb8fae3",
-      "source": "Hazzard 8e"
-    },
-    "question/mcq-bec9f7bc700b6732cb9a08cd/option/2@a76ca4cde61ec9aa8903d9e67b226abd290d12bdcf7adc2029c39d7e59fdf609": {
       "firstSix": "TABLE 44-3 EFFECT OF COMMON DRUGS",
       "locator": "p. 658",
       "sha256": "dbe59ee4db5579ee3ea65308d70f45159700bcbe1937c03f4f1af71aefb8fae3",
