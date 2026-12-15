@@ -101,7 +101,7 @@ A 2014 review of 35 studies across 15 countries quantified **vaccine effectivene
 | **MF59-adjuvanted inactivated** | Standard antigen plus MF59 adjuvant | Higher immunogenicity; observationally associated with fewer influenza, pneumonia, and cardiovascular hospitalizations |
 | **Recombinant vaccine** | Recombinant hemagglutinin | Hazzard: "shows promise"; one trial (Dunkle 2017) cut RT-PCR-confirmed **influenza-like illness (ILI)** by **30%** vs standard dose in adults ≥50 years |
 
-> Current practice (not the book): Israel uses trivalent seasonal influenza vaccines and vaccinates everyone aged 6 months or older unless contraindicated. Any available vaccine suited to age and medical history may be used; high-dose vaccine is licensed from age 60, but only from age 65 has it been shown to reduce illness, hospitalization, complications, and death compared with standard dose — Ministry of Health immunization guide: influenza vaccines.
+> Current practice (not the book): Israel uses trivalent seasonal influenza vaccines and vaccinates everyone aged 6 months or older unless contraindicated. Any available vaccine suited to age and medical history may be used; high-dose vaccine is licensed from age 60, but only from age 65 has it been shown to reduce illness, hospitalization, complications, and death compared with standard dose — Ministry of Health immunization guide: influenza vaccines<span class="study-source-link"> (<a href="https://www.gov.il/BlobFolder/policy/influenza/he/files_publications_units_epidemiology_vaccine_guidelines_360_Influenza.pdf">August 2026</a>)</span>.
 
 ### Long-term care outbreaks and community transmission
 

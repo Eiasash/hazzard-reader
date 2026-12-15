@@ -61,7 +61,7 @@ Israel Ministry of Health (`MoH`) institutions held 21,492 supervised beds at th
 | **Chronic Ventilated** (מונשם כרוני) | Prolonged mechanical ventilation via tracheostomy after at least 1 month in a general hospital and at least 3 failed weaning attempts | Prolonged mechanical ventilation ward |
 | **Mentally Disabled** (נכה נפש) | Daily-living disability from chronic psychiatric illness (e.g. schizophrenia) with intact basic ADLs and instrumental ADL (`IADL`) or sheltered-work support | Mental-health community rehabilitation basket; not geriatric wards |
 
-**How to read the Israeli care classifications for older adults**
+<p id="care-classification" data-content-block="how-to-read"><strong>How to read the Israeli care classifications for older adults</strong></p>
 
 - **What it is for:** the categories that decide which framework and ward an older adult enters in Israel and who funds it; the geriatrician defines the category and the district geriatrician approves it.
 - **The categories:** frail: partial help with basic daily activities, still mobile, continent and oriented (Ministry of Welfare framework); nursing: chronic illness needing prolonged medical follow-up plus bed- or wheelchair-bound state, incontinence or severe gait difficulty (nursing ward); mentally frail: walking but with severe decline in memory, orientation and intellect, needing full help with daily activities and 24-hour supervision (dedicated ward); complex nursing: a permanent nursing or mentally frail baseline plus one of seven high-burden conditions (for example tracheostomy, noninvasive ventilation, stage 3–4 pressure injury).

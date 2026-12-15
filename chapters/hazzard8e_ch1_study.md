@@ -55,7 +55,7 @@ In rhesus monkeys, reduced food intake delays many aging and disease indices. Ho
 
 In humans, dietary restriction (DR) strongly improves blood pressure, lipids, and cardiovascular risk. Whether DR without malnutrition extends human lifespan remains unknown, although population studies suggest benefit. **Current data do not justify prescribing food or protein restriction** to older patients for longevity.
 
-> **Current practice (not the book):** The Comprehensive Assessment of Long-Term Effects of Reducing Intake of Energy (CALERIE) trial reached 11.9% calorie restriction over 2 years (target 25%). It improved cardiometabolic risk factors in average-weight adults without measuring survival. — Harrison 22e, p. 3875, 2025.
+> **Current practice (not the book):** The Comprehensive Assessment of Long-Term Effects of Reducing Intake of Energy (CALERIE) trial reached 11.9% calorie restriction over 2 years (target 25%). It improved cardiometabolic risk factors in average-weight adults without measuring survival<span class="study-source-link"> (Harrison 22e, p. 3874, 2025)</span>.
 
 ### Proposed mechanisms
 
@@ -251,7 +251,7 @@ Canagliflozin, males median only | 14% | p. 17
 
 Rapamycin, acarbose, 17-α-estradiol, and low-methionine diets all extend mouse lifespan even when started well into the second third of life. Because ITP mice rarely develop diabetes and die mostly of cancer, acarbose and canagliflozin highlight transient glucose surges in aging. In older humans, pharmacologic mTOR inhibition improved influenza vaccine responses.
 
-> **Current practice (not the book):** Rapamycin's human use is limited by immunosuppression, impaired wound healing, proteinuria, and hypercholesterolemia, metformin and spermidine remain under study, and no drug is proven to slow human aging. — Harrison 22e, pp. 3872, 3876, 2025.
+> **Current practice (not the book):** Rapamycin’s potential for extending human lifespan is likely to be limited by immunosuppression, impaired wound healing, proteinuria and hypercholesterolemia, while metformin and spermidine remain under study<span class="study-source-link"> (Harrison 22e, p. 3875, 2025)</span>.
 
 <p class="section-sources">Sources: <a href="?chapter=1#p17">Hazzard pp. 17–19</a>, <a href="?chapter=1#p21">21</a></p>
 

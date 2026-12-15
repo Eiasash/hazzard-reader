@@ -375,7 +375,7 @@ Near the end of life, **active nonintervention** can reasonably be considered fo
 
 <details class="study-self-check" data-check-key="93s:recall-7"><summary>Which features distinguish Merkel cell carcinoma from low-risk basal cell carcinoma, and when is active nonintervention versus palliative surgery appropriate near the end of life?</summary>
 
-<strong>MCC is a rapid (3-month) red-purple MCPyV nodule</strong> (≥15%–20% nodal spread; 51% vs 14% 5-year overall survival); at end-of-life, observe asymptomatic BCC, excise painful/bleeding/malodorous lesions. (<a href="?chapter=93#p1469">p. 1469</a>)
+<strong>Merkel cell carcinoma (MCC) often appears as a red-purple nodule growing rapidly over 3 months</strong> [<a href="?chapter=93#p1469">p. 1469</a>]. Merkel cell polyomavirus infection is a risk factor [<a href="?chapter=93#p1469">p. 1469</a>]. Five-year survival is 51% with localized disease and 14% with distant metastases [<a href="?chapter=93#p1469">p. 1469</a>]. Even small tumors carry at least a 15%–20% risk of occult nodal spread [<a href="?chapter=93#p1470">p. 1470</a>]. Near the end of life, consider active nonintervention for asymptomatic skin cancers that are not high risk and palliative surgery for lesions causing significant pain, bleeding or odor. [<a href="?chapter=93#p1471">p. 1471</a>]
 
 </details>
 

@@ -419,7 +419,6 @@ Calorie restriction and appropriate health care are also suggested strategies. A
 
 ## Israeli context
 
-בסוף 2025 חיו בישראל כ־**1.317 מיליון** בני 65 ומעלה, שהם **13.3%** מהאוכלוסייה. [למ״ס, 2026](https://www.cbs.gov.il/he/mediarelease/DocLib/2026/344/11_26_344b.pdf#page=4)
 
 בשנים 2022–2024 **26.6%** מבני 65 ומעלה דיווחו על בדידות לעיתים קרובות או לפעמים. שאלו על תחושת הבדידות גם כאשר אדם מתגורר עם אחרים. [ברוקדייל, 2025, לוח 3.39](https://brookdale.jdc.org.il/wp-content/uploads/2025/12/Chapter3_2025-1.pdf)
 
