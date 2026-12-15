@@ -79,14 +79,13 @@ The Israeli Ministry of Health (MoH) list of periodic checks for older adults do
 
 > Current practice (not the book): Offer risk-adapted PSA testing only to well-informed men expected to live at least 15 years: from 50, from 45 with a family history or African descent, and from 40 with a BRCA2 mutation. Retest every 2 years if PSA is above 1 ng/mL at 40 or above 2 ng/mL at 60; otherwise wait up to 8 years — European Association of Urology (EAU) prostate cancer guideline, 2026. The 2023 American guideline screens every 2 to 4 years at ages 50–69, from 40–45 in high-risk men.
 
-**Screening requires an active discussion of health and treatment goals.** Tell men with a life expectancy below 10 to 15 years that screening may offer no benefit. Encourage screening in younger African-American men, men with a family history, and BRCA2 carriers. Before ordering a test, confirm whether the man would accept a biopsy or curative therapy.
+**Screening requires an active discussion of health and treatment goals.** Tell men with a life expectancy below 10 to 15 years that screening may offer no benefit. Encourage screening in younger African-American men, men with a family history, and BRCA2 carriers. Engage in an active discussion taking overall health and treatment preferences into account.
 
 Screening age limits never apply to symptomatic patients. Check PSA as part of the initial evaluation of any man with these findings, because hormonal therapy can bring significant improvement:
 
 - Bone pain
 - Hypercalcemia
 - Symptomatic pelvic lymphadenopathy
-- New neurologic signs (possible spinal cord compression from metastases)
 - An abnormal prostate examination
 
 <p class="section-sources">Sources: <a href="?chapter=90#p1411">Hazzard p. 1411–1412</a>, <a href="?chapter=90#p1416">p. 1416</a></p>
@@ -177,7 +176,7 @@ A later study found longer overall survival with immediate treatment and more co
 - Spinal cord compression
 - Ureteral obstruction
 
-Hazzard cites earlier AUA guidance using a 5-year life expectancy threshold for watchful waiting. It recommended watchful waiting for low- or intermediate-risk men with 5 or more years remaining. It also advised it for asymptomatic high-risk men with 5 years or less remaining. Repeat biopsies make little sense if a patient would decline curative therapy.
+Hazzard cites earlier AUA guidance using a 5-year life expectancy threshold for watchful waiting. It recommended watchful waiting for low- or intermediate-risk men with 5 or more years remaining. It also advised it for asymptomatic high-risk men with 5 years or less remaining. In current EAU guidance, watchful waiting is standard when life expectancy is below 10 years and curative treatment would not be an option on progression.
 
 > Current practice (not the book): Watchful waiting is the standard of care when life expectancy is under 10 years, judged by comorbidity as much as by age. Follow the patient until symptoms appear or are imminent, then treat to palliate — EAU prostate cancer guideline, 2026.
 
@@ -223,9 +222,9 @@ No definitive randomized trials prove one local modality superior. A 2991-patien
 | --- | --- | --- |
 | Radical prostatectomy | Single surgery; requires pelvic surgical fitness | Primary risk is urinary incontinence (varies by surgeon); impotence up to 50% |
 | External beam radiation therapy | Daily visits for 8 to 9 weeks (conventional) | Short-term bladder irritation, rare incontinence, bowel dysfunction, delayed impotence (up to 50%) |
-| Brachytherapy | Single procedure under general anesthesia; prostate < 60 g | Months of urinary frequency/urgency; more complications after prior TURP; impotence up to 50% |
+| Brachytherapy | Single procedure; prostate < 60 g. | Impotence up to 50%. Harrison: urinary frequency/urgency for several months. More complications after prior TURP. |
 
-<p class="section-sources">Sources: <a href="?chapter=90#p1414">Hazzard p. 1414–1415</a></p>
+<p class="section-sources">Sources: <a href="?chapter=90#p1414">Hazzard p. 1414–1415</a>; Harrison 22e, p. 700 (brachytherapy)</p>
 
 ## Primary androgen deprivation and adjuvant therapy
 
@@ -461,7 +460,7 @@ Systemic radioisotopes palliate widespread painful bone metastases refractory to
 
 <details class="study-self-check" data-check-key="90s:2"><summary>What information should influence the decision to investigate a possible localized tumor?</summary>
 
-Weigh <strong>life expectancy, comorbidities, tumor risk, and patient preferences</strong>, alongside how diagnosis and treatment affect baseline quality of life. (<a href="?chapter=90#p1409">p. 1409</a>)
+Weigh <strong>life expectancy, comorbidities, tumor risk, and patient preferences</strong>, alongside how diagnosis and treatment affect baseline quality of life. [<a href="?chapter=90#p1412">p. 1412</a>]
 
 </details>
 

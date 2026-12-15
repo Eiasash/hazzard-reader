@@ -11533,7 +11533,7 @@
     "id": "ch55-study-recall-6",
     "chapter": "55",
     "front": "What knee and shoulder range-of-motion thresholds are required for reciprocal stairs and overhead reach, and what are key contraindications to ultrasound, cryotherapy, and TENS?",
-    "back": "Reciprocal stairs need ≥90° knee flexion; overhead reach 120°–150° shoulder flexion/abduction. Avoid ultrasound (brain/eyes/gonads/pacemakers/arthroplasties), cryotherapy (ischemia/Raynaud/cold/sensory loss), TENS (pacemakers/defibrillators/sensory-cognitive loss), keeping heat-intolerance pools <32.2°C. (p. 825)",
+    "back": "Reciprocal stairs need ≥90° knee flexion. Overhead reach needs 120°–150° shoulder flexion/abduction. Avoid ultrasound (brain/eyes/gonads/pacemakers/arthroplasties), cryotherapy (ischemia/Raynaud/cold/sensory loss), and TENS (pacemakers/defibrillators/sensory-cognitive loss). [p. 825, 826]",
     "questionIds": [],
     "recallKeys": [
       "55s:recall-6"
@@ -11572,7 +11572,7 @@
     "id": "ch55-study-recall-9",
     "chapter": "55",
     "front": "Match the clinical scenario to the best walker: unilateral amputee before prosthesis, Parkinson disease with freezing, and pulmonary fibrosis with exertional dyspnea.",
-    "back": "Amputee (non-weight-bearing): 4-point pick-up; Parkinson: 2-wheeled rolling; dyspnea: 4-wheeled rollator—2 wheels smooth gait stably, and rollators provide a resting seat (needing hand-brake coordination). (p. 827)",
+    "back": "Amputee (non-weight-bearing): standard pick-up; Parkinson: two-wheeled rolling. Dyspnea (cardiopulmonary): 4-wheeled rollator—rollators provide a resting seat and need hand-brake coordination, while rolling walkers smooth gait. [p. 827, 828]",
     "questionIds": [],
     "recallKeys": [
       "55s:recall-9"
@@ -11585,7 +11585,7 @@
     "id": "ch55-study-recall-10",
     "chapter": "55",
     "front": "Why are fixed wheelchair footrests discouraged, and which patients may benefit from a power wheelchair versus a scooter?",
-    "back": "Fixed footrests risk falls (use removable armrests/footrests); power wheelchairs need safe cognition without arm function (SCI/MS/ALS/multiple amputations), whereas scooters need arm control (cardiopulmonary disease). (p. 827)",
+    "back": "Fixed footrests risk falls (use removable armrests/footrests). Power wheelchairs need safe cognition without arm function (SCI/MS/ALS/multiple amputations), whereas scooters need arm control (cardiopulmonary disease). [p. 827, 828]",
     "questionIds": [],
     "recallKeys": [
       "55s:recall-10"
@@ -11637,14 +11637,15 @@
     "id": "ch55-study-recall-14",
     "chapter": "55",
     "front": "How do ACA, MCA, and lower-pontine strokes differ clinically, and what defines apraxia?",
-    "back": "ACA: leg>arm (abulia, incontinence); MCA: face/arm>leg (aphasia/left neglect); lower-pontine: crossed CN VI (Raymond)/VII (Millard-Gubler). Apraxia impairs learned purposeful movement despite intact strength/sensation/coordination/comprehension. (p. 831)",
+    "back": "ACA: leg>arm (abulia, incontinence); MCA: face/arm>leg (aphasia/left neglect); lower-pontine: crossed CN VI (Raymond)/VII (Millard-Gubler). Apraxia impairs learned purposeful movement despite intact strength/sensation/coordination/comprehension (Stroke Rehabilitation Clinician Handbook; praxis note [p. 955]).",
     "questionIds": [],
     "recallKeys": [
       "55s:recall-14"
     ],
     "fromRecall": true,
-    "anchor": "p831",
-    "page": 831
+    "anchor": "p955",
+    "page": 955,
+    "readChapter": "62"
   },
   {
     "id": "ch55-study-recall-15",
@@ -11884,7 +11885,7 @@
     "id": "ch59-study-recall-3",
     "chapter": "59",
     "front": "How strongly does the APOE (apolipoprotein E) ε4 allele increase Alzheimer disease risk, and is it necessary or sufficient for diagnosis?",
-    "back": "~Fourfold (≥1 copy), 12-fold (2); neither necessary nor sufficient; it modifies risk dose-dependently, whereas ε2 is protective. (p. 895)",
+    "back": "~Fourfold (≥1 copy), 12-fold (2); neither necessary nor sufficient; APOE ε4 modifies risk dose-dependently. By contrast, the ε2 allele confers protection. [p. 895, 898]",
     "questionIds": [],
     "recallKeys": [
       "59s:recall-3"
@@ -11897,7 +11898,7 @@
     "id": "ch59-study-recall-4",
     "chapter": "59",
     "front": "How much does Apolipoprotein E (APOE) ε4 raise Alzheimer disease risk in Hazzard, and when is genetic testing recommended?",
-    "back": "~4-fold (≥1 copy), ~12-fold (2); avoid routine testing; use APOE ε4 for anti-amyloid counseling and specialist PSEN1/PSEN2/APP for familial disease. (p. 895)",
+    "back": "~Fourfold (≥1 copy), ~12-fold (2). Avoid routine APOE ε4 testing; reserve PSEN1, PSEN2, and APP testing for specialists evaluating suspected familial AD. Current practice: APOE ε4 status guides anti-amyloid eligibility and counseling. [p. 895, 906]",
     "questionIds": [],
     "recallKeys": [
       "59s:recall-4"
@@ -11910,7 +11911,7 @@
     "id": "ch59-study-recall-5",
     "chapter": "59",
     "front": "What Alzheimer disease risk estimates does Hazzard report for midlife obesity, physical inactivity, traumatic brain injury, late-life depression, and low education?",
-    "back": "RR 1.60 midlife obesity, 1.82 inactivity, 1.80 low education; OR 1.65 late-life depression; 2-fold moderate, 4-fold severe TBI (LOC); all heighten AD vulnerability. (p. 896)",
+    "back": "Midlife obesity (RR 1.60) and physical inactivity (RR 1.82) raise AD risk. Late-life depression carries pooled OR 1.65. Moderate TBI raises risk twofold and severe TBI with LOC fourfold. Low education carries pooled RR 1.80. [p. 896, 897]",
     "questionIds": [],
     "recallKeys": [
       "59s:recall-5"
@@ -11975,7 +11976,7 @@
     "id": "ch59-study-recall-10",
     "chapter": "59",
     "front": "Which routine laboratory tests and brain imaging does Hazzard recommend for a patient with documented cognitive impairment?",
-    "back": "B12, folate, TSH, 25-OH-D, CBC, BMP, LFTs, and brain CT/MRI; add HIV/syphilis if atypical/at-risk and thiamine for heavy alcohol to exclude reversible causes. (p. 903)",
+    "back": "Obtain brain CT or MRI in documented cognitive impairment. Recommended labs include vitamin B12, folate, TSH, electrolytes, CBC, LFTs, and 25-OH vitamin D (plus HIV or syphilis if atypical or at-risk). Check thiamine (vitamin B1) for assumed heavy alcohol use. [p. 903, 906]",
     "questionIds": [],
     "recallKeys": [
       "59s:recall-10"
@@ -12040,7 +12041,7 @@
     "id": "ch59-study-recall-15",
     "chapter": "59",
     "front": "What did SPRINT-MIND show for intensive blood pressure control, and what are Hazzard's triggers for 24-hour supervision, stopping dementia drugs, and avoiding feeding tubes?",
-    "back": "SBP <120 vs <140 cut MCI 19%; 24h care if unsafe in emergencies; stop drugs without social/self-care; avoid feeding tubes (no survival/comfort/infection/aspiration benefit). (p. 915)",
+    "back": "SBP <120 vs <140 mm Hg cut incident MCI by 19%. Arrange 24-hour supervision once patients cannot recognize what to do in emergencies. Consider stopping AChEIs or memantine when patients lose meaningful social interaction or self-care. Avoid feeding tubes (no survival, comfort, ulcer, infection, or aspiration benefit). [p. 915, 916]",
     "questionIds": [],
     "recallKeys": [
       "59s:recall-15"
@@ -14160,7 +14161,7 @@
     "id": "ch81-study-recall-16",
     "chapter": "81",
     "front": "Which local and systemic adverse effects are linked to long-term inhaled corticosteroids, and how do falls and upper gastrointestinal bleeding fit?",
-    "back": "Local: dysphonia, candidiasis; systemic: pneumonia (1.2–1.6-fold), bruising, cataracts, bone loss (above 1000 µg/day fluticasone-equivalent); falls rise indirectly (bone/vision); upper GI bleeding is unrelated. (pp. 1251, 1253–1254)",
+    "back": "Local: dysphonia, candidiasis; systemic: skin bruising, cataracts, and falls (from bone/vision loss). Pneumonia increases 1.2–1.6-fold. Doses above 1000 µg/day fluticasone-equivalent accelerate bone loss. [p. 1251, 1253–1254]",
     "questionIds": [],
     "recallKeys": [
       "81s:recall-16"
@@ -15707,7 +15708,7 @@
     "id": "ch75-study-recall-5",
     "chapter": "75",
     "front": "How do TAVR and SAVR complications differ, and which patient factors favor SAVR, TAVR, or palliative care?",
-    "back": "TAVR lowers stroke/bleeding/AF, raises pacemaker/PVL/vascular risk; longer survival/concomitant surgery favors SAVR, organ comorbidity/chest radiation favors TAVR, <1-year survival or severe frailty/dementia favors palliation. (p. 1151)",
+    "back": "TAVR lowers stroke/bleeding/AF, raises pacemaker/PVL/vascular risk; longer survival/concomitant surgery favors SAVR, organ comorbidity/chest radiation favors TAVR. Survival <1 year or severe frailty/dementia favors palliation. [p. 1151, 1153]",
     "questionIds": [],
     "recallKeys": [
       "75s:recall-5"
@@ -16513,7 +16514,7 @@
     "id": "ch88-study-recall-7",
     "chapter": "88",
     "front": "Which biological features drive the poorer prognosis of acute myelogenous leukemia (AML) in older adults?",
-    "back": "Poor karyotypes (5q−, 7q−), prior MDS, MDR1, and ras/src/TNF activation cause intrinsic chemoresistance, reduced cytarabine/daunorubicin blast apoptosis, and poor induction tolerance. (p. 1385)",
+    "back": "Poor karyotypes (5q−, 7q−), prior MDS, intrinsic resistance proteins, and reduced cytarabine/daunorubicin blast apoptosis characterize older AML. Worse survival may be driven in part by increased ras, src, and TNF pathway expression. [p. 1385, 1386]",
     "questionIds": [],
     "recallKeys": [
       "88s:recall-7"
@@ -16552,27 +16553,27 @@
     "id": "ch88-study-recall-10",
     "chapter": "88",
     "front": "What cut-offs define a positive brief CGA screen on G8, GFI, and VES-13, and what did GAP70+ and GAIN prove about acting on CGA results?",
-    "back": "G8 ≤14/17, GFI ≥4/15, VES-13 ≥3/10; acting cuts toxicity: GAP70+ (51% vs 71%) and GAIN (50.5% vs 60.6%) cut grade ≥3 harm. (p. 1389)",
+    "back": "G8 ≤14/17, GFI ≥4/15, VES-13 ≥3/10. Acting on CGA cuts grade 3–5 toxicity (Mohile: 51% vs 71%). Hazzard cites a 20% absolute toxicity reduction in that trial. GAIN (Li) cut grade ≥3 toxicity (50.5% vs 60.6%; 10.1% drop). [p. 1388, 1389]",
     "questionIds": [],
     "recallKeys": [
       "88s:recall-10"
     ],
     "fromRecall": true,
-    "anchor": "p1389",
-    "page": 1389
+    "anchor": "p1388",
+    "page": 1388
   },
   {
     "id": "ch88-study-recall-11",
     "chapter": "88",
     "front": "How should renally cleared cytotoxics be dosed in older adults, how much may radiation affect normal tissue, and what cognitive counseling is required before prostate ADT?",
-    "back": "Dose by CrCl, +10%–15% radiation effect, record baseline ADT cognition, because declining lean mass skews creatinine and ADT causes memory decline. (p. 1390)",
+    "back": "Dose renally cleared drugs by CrCl and counsel on memory decline with ADT, because declining lean mass skews creatinine and memory decline is common. Normal-tissue radiation effects may increase by 10% to 15%. [p. 1389, 1390]",
     "questionIds": [],
     "recallKeys": [
       "88s:recall-11"
     ],
     "fromRecall": true,
-    "anchor": "p1390",
-    "page": 1390
+    "anchor": "p1389",
+    "page": 1389
   },
   {
     "id": "ch88-study-recall-12",
@@ -18742,7 +18743,7 @@
     "id": "ch50-study-12",
     "chapter": "50",
     "front": "What should be assessed first when a patient arrives in a wheelchair?",
-    "back": "Screen bed mobility, chair transfers, and assisted standing or walking (e.g. HABAM), then identify barriers to guide restoration versus compensation. (p. 751)",
+    "back": "Screen ability to stand or walk with assistance. For nonambulatory patients, focus on bed mobility, transfers, and the Hierarchical Assessment of Balance and Mobility (HABAM) to guide restoration versus compensation. [p. 751, 752]",
     "questionIds": [],
     "recallKeys": [
       "50s:12"
@@ -19952,7 +19953,7 @@
     "id": "ch89-study-recall-7",
     "chapter": "89",
     "front": "Apart from myelosuppression and nausea, which toxicity does cyclophosphamide cause?",
-    "back": "Cystitis (sometimes hemorrhagic), caused by its metabolite acrolein, so hydration must be maintained. (p. 1404)",
+    "back": "Cystitis is listed with cyclophosphamide (alongside myelosuppression and nausea/vomiting). Harrison adds that its metabolite acrolein causes chemical cystitis. Excellent hydration must be maintained during cyclophosphamide use. [p. 1404]",
     "questionIds": [],
     "recallKeys": [
       "89s:recall-7"
@@ -19965,7 +19966,7 @@
     "id": "ch89-study-recall-8",
     "chapter": "89",
     "front": "What are the listed toxicities of trastuzumab, and how is the heart monitored?",
-    "back": "Cardiomyopathy and infusion reactions; cardiac toxicity is commonest after anthracyclines; the label adds ejection fraction checks before starting and every 3 months. (p. 1404)",
+    "back": "Cardiomyopathy and infusion reactions occur with trastuzumab. The Herceptin label notes the highest incidence of cardiac dysfunction occurs when given with an anthracycline. It recommends ejection fraction checks before starting and every 3 months. [p. 1404]",
     "questionIds": [],
     "recallKeys": [
       "89s:recall-8"
@@ -19978,7 +19979,7 @@
     "id": "ch89-study-recall-9",
     "chapter": "89",
     "front": "How do the side effects of aromatase inhibitors and tamoxifen differ?",
-    "back": "Aromatase inhibitors cause arthralgias and bone density loss; tamoxifen causes vaginal effects, rare thrombosis, and endometrial hyperplasia/carcinoma (both: hot flashes; assess baseline fracture risk). (p. 1404)",
+    "back": "Aromatase inhibitors cause arthralgias and bone density loss; tamoxifen causes vaginal effects, rare thrombosis, and endometrial hyperplasia/carcinoma (both cause hot flashes). [p. 1404] Assess baseline fracture risk and advise exercise, calcium, and vitamin D with aromatase inhibitors. [p. 1390]",
     "questionIds": [],
     "recallKeys": [
       "89s:recall-9"
@@ -20004,14 +20005,14 @@
     "id": "ch89-study-recall-11",
     "chapter": "89",
     "front": "Which two CARG-BC predictors carry the most points, and what totals define low, intermediate and high risk?",
-    "back": "Planned treatment >3 months and ≥1 fall in 6 months (4 points each); anthracycline adds 1. Age ≥65: low 0–5, intermediate 6–11, high ≥12. (p. 1402)",
+    "back": "Planned treatment >3 months (4 points) and anthracycline (1 point) contribute alongside falls. One or more falls (≥1) add 4 points. At age ≥65, total score stratifies toxicity risk. Low is 0–5, intermediate 6–11, and high ≥12. [p. 1403]",
     "questionIds": [],
     "recallKeys": [
       "89s:recall-11"
     ],
     "fromRecall": true,
-    "anchor": "p1402",
-    "page": 1402
+    "anchor": "p1403",
+    "page": 1403
   },
   {
     "id": "ch89-study-recall-12",
@@ -22152,14 +22153,14 @@
     "id": "ch90-study-2",
     "chapter": "90",
     "front": "What information should influence the decision to investigate a possible localized tumor?",
-    "back": "Weigh life expectancy, comorbidities, tumor risk, and patient preferences, alongside how diagnosis and treatment affect baseline quality of life. (p. 1409)",
+    "back": "Weigh life expectancy, comorbidities, tumor risk, and patient preferences, alongside how diagnosis and treatment affect baseline quality of life. [p. 1412]",
     "questionIds": [],
     "recallKeys": [
       "90s:2"
     ],
     "fromRecall": true,
-    "anchor": "p1409",
-    "page": 1409
+    "anchor": "p1412",
+    "page": 1412
   },
   {
     "id": "ch90-study-3",

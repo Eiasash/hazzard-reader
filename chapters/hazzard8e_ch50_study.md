@@ -325,7 +325,7 @@ Level-matched clinical scales identify rehabilitation targets and track progress
 
 ### Biomechanical gait clues and organ-system differential
 
-Match specific gait abnormalities to plausible causes before prescribing an orthosis or exercise program. Careful observation often localizes the weak muscle group or sensory deficit.
+Match specific gait abnormalities to plausible causes before prescribing an orthosis or exercise program. Gait abnormalities only sometimes suggest a specific impairment or disease and are more often nonspecific yet amenable to direct rehabilitation.
 
 **Gait abnormality observations and their likely biomechanical causes**
 
@@ -397,7 +397,7 @@ Determine care level and setting, and implement a mobilization plan. Train famil
 
 | Number | What it means | Asked? |
 | --- | --- | --- |
-| TUG 25 s (>20 s) | Timed Up and Go (TUG) past the 20-s community threshold: predicts mobility disability; 20–30 s warrants evaluation | 2025 |
+| TUG 25 seconds. | Timed Up and Go (TUG) past the <20-s community threshold and below the >30-s assistance level. | 2025 |
 | TUG <10 s / <20 s / >30 s | Normal / able to move in the community / needs help (rise, walk 3 m, turn, return, sit) | 2025 |
 | SPPB 0–12 | Short Physical Performance Battery (SPPB: 4-m walk, 5 chair rises, 3 balance stances) grades sarcopenia | 2024 |
 | 30 s; <2 min | Bedside screen (NEJM 2021): 30-second chair stand, 4-stage balance, 4-m gait speed, each under 2 min | 2023 |
@@ -500,7 +500,7 @@ Determine care level and setting, and implement a mobilization plan. Train famil
 
 <details class="study-self-check" data-check-key="50s:12"><summary>What should be assessed first when a patient arrives in a wheelchair?</summary>
 
-<strong>Screen bed mobility, chair transfers, and assisted standing or walking</strong> (e.g. HABAM), then identify barriers to guide restoration versus compensation. (<a href="?chapter=50#p751">p. 751</a>)
+<strong>Screen ability to stand or walk with assistance.</strong> For nonambulatory patients, focus on bed mobility, transfers, and the Hierarchical Assessment of Balance and Mobility (HABAM) to guide restoration versus compensation. [<a href="?chapter=50#p751">p. 751</a>, <a href="?chapter=50#p752">752</a>]
 
 </details>
 

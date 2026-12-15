@@ -20004,6 +20004,978 @@
       "locator": "p. 3441",
       "firstSix": "Suboccipital decompression is recommended in patients",
       "sha256": "681e75f6ab04e097a528d4c7bc72a69db5e6c4dcf5675d2fce407cf2382fbfd5"
+    },
+    "study/104s/sentence/10473fb0da7a045b498b@10473fb0da7a045b498b182ec41b98ea6f040fe592a23c7e6648e55a89cc7dce": {
+      "firstSix": "FUO was originally defined by Petersdorf",
+      "locator": "p. 149",
+      "sha256": "2e8e49db9d37daf018f15212e789b32f57407ed1c4c04778441401ba6d8ea17d",
+      "source": "Harrison 22e"
+    },
+    "study/102s/sentence/f7855183ebc6f006c3f1@f7855183ebc6f006c3f120fb77f88eab03d1afdfd7e6130eae0c10c9797f683b": {
+      "source": "Harrison 22e",
+      "locator": "p. 120",
+      "firstSix": "Stenosis may be central 10 mm",
+      "sha256": "7fa7494deceaa0e59833cdf3da9ef76e98b1bbe65fb3d18fd34a7c9932498410"
+    },
+    "study/27s/sentence/a27857d643e794976922@a27857d643e794976922f519a45038d2d048517b7df52cef9f1199a8cf63a462": {
+      "source": "guidelines/PMC13411747-2026-JCDD-perioperative-ischemic-workup-2024-AHA-ACC-review-fulltext.xml",
+      "locator": "section: 4.3. Beta-Blockers & ACE Inhibitors",
+      "firstSix": "Currently it is recommended that renin",
+      "sha256": "f8b7ac804ebae1c0369242271d27f28a57be71afb557183c95153315f679e422"
+    },
+    "study/36s/sentence/cef1427dbb6e3feaae11@cef1427dbb6e3feaae11d7e228bc4a89db5f0850c9e14b1f942af504280800aa": {
+      "source": "Harrison 22e",
+      "locator": "p. 712",
+      "firstSix": "For women with evidence of functional",
+      "sha256": "b91f344a86b365bf6bb1bcfe7a48c28581d9bff8270feac0543c1b4fb0062494"
+    },
+    "flashcard/ch50-study-12@0c574d9c37d5da2c6d645e6667ce726921737801323d4d23374238de391bb3f9": {
+      "source": "Hazzard 8e",
+      "locator": "p. 751",
+      "firstSix": "For the person who presents in",
+      "sha256": "760d6a39366345ee773036b061c9482c1678d2d5e2f7b7c61e7b802fbc9dd541"
+    },
+    "flashcard/ch50-study-12@7574f814a2f10e72c71afcee732ecbf3085279284d8eac9c72c0996b7496fc17": {
+      "source": "Hazzard 8e",
+      "locator": "p. 752",
+      "firstSix": "For nonambulatory patients assessments should focus",
+      "sha256": "d77e4eaa6a9ddf00bfec7f9ee9a1921a43af54a91833172ca1e7112a2374e909"
+    },
+    "flashcard/ch55-study-recall-10@1057fbfcd756bb91fc45a1031157a8891acf307b83d98b4fb6698e0778276da5": {
+      "source": "Hazzard 8e",
+      "locator": "p. 827",
+      "firstSix": "Removable arm rests and foot rests",
+      "sha256": "23b624e177b4473f82414e8ec15b591b7e6f4155534f8283f9a0f1d37998a8ad"
+    },
+    "flashcard/ch55-study-recall-10@e0a0148b92cb854ed59ceef43f4667cde0bf04c9e81a1b36e65e026b4c38a03f": {
+      "source": "Hazzard 8e",
+      "locator": "p. 828",
+      "firstSix": "Rollator or 4-wheeled walker Bilateral Allows",
+      "sha256": "7c303ab9cf8d2eff46148cf7819d76e84a4cab7bd3fde1b1804e354e7b38988d"
+    },
+    "flashcard/ch55-study-recall-14@44f1f9e67c644b5d70b93e4574f1a4590608305e211594c6f2092220d92ef641": {
+      "source": "exam-cited/Stroke rehab handbook 2020 - 1 Clinical consequences.pdf",
+      "locator": "PDF p. 15",
+      "firstSix": "1.4.2 Apraxias Apraxia is a disorder",
+      "sha256": "3d80a51f6f6b22497f42908d86d2a3a90d255b82b98d821be53ce5ac055f072c"
+    },
+    "flashcard/ch55-study-recall-6@5379b38fa4ca20a300912738ca1ff71b6f876dd2b5c2bf58afaaace610e2b21d": {
+      "source": "Hazzard 8e",
+      "locator": "p. 826",
+      "firstSix": "Ultrasound should not be administered close",
+      "sha256": "0a339e994c3728440ad9abee488aca31691302d40304994d58b784749a177047"
+    },
+    "flashcard/ch55-study-recall-6@bf3015c72a0c6f790cfb08b763437962cdef894013d8d2add0eb413c59ed3c5c": {
+      "source": "Hazzard 8e",
+      "locator": "p. 825",
+      "firstSix": "For example going up and down",
+      "sha256": "a34b8886b6c59856f6ebf29797302963183a90b397b0b22e94a8499f9d9fa2ce"
+    },
+    "flashcard/ch55-study-recall-6@e297a3a643bc7886f948c2053d6f278b5c02939cbf3a8d1321d704458d0e924f": {
+      "source": "Hazzard 8e",
+      "locator": "p. 825",
+      "firstSix": "Reaching overhead requires 120 to 150",
+      "sha256": "5229fcd23c9118d4ca97c786419f85dc483ed18505a9b21017341d9aaa16a0da"
+    },
+    "flashcard/ch55-study-recall-9@6d063b6235cae4fb9f2130b13993747c8a93fae22f607a1ef74c1f73549c4a56": {
+      "source": "Hazzard 8e",
+      "locator": "p. 828",
+      "firstSix": "TABLE 55-5 KEY FEATURES AND CLINICAL",
+      "sha256": "db89db41851939a4e3d213abdec5b613cfd3709e7b27f97437f208c437587460"
+    },
+    "flashcard/ch55-study-recall-9@f0a6686293b24ea10be5c839ab0b4c83d2567b4bfc3f88c60bdd204710d32267": {
+      "source": "Hazzard 8e",
+      "locator": "p. 828",
+      "firstSix": "Rollator or 4-wheeled walker Bilateral Allows",
+      "sha256": "7c303ab9cf8d2eff46148cf7819d76e84a4cab7bd3fde1b1804e354e7b38988d"
+    },
+    "flashcard/ch59-study-recall-10@07170ff2318d0989573e101d80639b83029c661379b23f12f8c4e9691f160ed7": {
+      "source": "Hazzard 8e",
+      "locator": "p. 906",
+      "firstSix": "Recommended laboratory tests include vitamin B12",
+      "sha256": "cba5956fb0ac75a76c16dde08ed2b600a0aac08706e2a0dead6e841a03e9b279"
+    },
+    "flashcard/ch59-study-recall-10@18d1f8633cdd28314050b68efab0e8c5e3ea80af116df5d3f6856963eb6cf7ca": {
+      "source": "Hazzard 8e",
+      "locator": "p. 906",
+      "firstSix": "In patients with documented cognitive impairment",
+      "sha256": "5c321f7591c727d527b987a8c208cbd41c8905e74534b49e3adee56780a8c915"
+    },
+    "flashcard/ch59-study-recall-10@af1aaf80b24497211ae99b4655e76a1be2602b069f32472f3d80d83bfed84b90": {
+      "source": "Hazzard 8e",
+      "locator": "p. 906",
+      "firstSix": "In patients with assumed heavy alcohol",
+      "sha256": "c0eea63435e7c9cb0b5cb6269b31cf07ece50e322b2651d0679eb7850fb17fb2"
+    },
+    "flashcard/ch59-study-recall-15@363348cd385dcfc2d99e03366f0821c643b84c6b8b90d73a80af7ea0530ce251": {
+      "source": "Hazzard 8e",
+      "locator": "p. 916",
+      "firstSix": "When patients are at a stage",
+      "sha256": "d672a83c56772a1f3503a21a23c8dbf156eff4067274d210641a2fb92cff4d2b"
+    },
+    "flashcard/ch59-study-recall-15@4675c021d0923792c072b1f7f70dc465b43c45cf40f61d4be65110569500cb5e": {
+      "source": "Hazzard 8e",
+      "locator": "p. 916",
+      "firstSix": "Feeding tubes are not recommended in",
+      "sha256": "f504b3f27cc042093eba648a051052aeee3560269e6121557bd07f15f37c89e4"
+    },
+    "flashcard/ch59-study-recall-15@956b56047de08b67844706355e2371fd2296a544d627c03a1bee278501e61f0c": {
+      "source": "Hazzard 8e",
+      "locator": "p. 915",
+      "firstSix": "PREVENTION The Systolic Blood Pressure Intervention",
+      "sha256": "969bbf5d5cbc4a5370c62ab2c948086cbba6f66e176f90385bdc380ba01e836e"
+    },
+    "flashcard/ch59-study-recall-15@9da3c6461237e274eef8d84efb759d6425788795e2880fb7c9f13d698b5adcac": {
+      "source": "Hazzard 8e",
+      "locator": "p. 916",
+      "firstSix": "Once patients can no longer identify",
+      "sha256": "dfe06ad69608e38402d996ee0c030173e5b27b56f5a340afbfcc4d93669ed284"
+    },
+    "flashcard/ch59-study-recall-3@5fb683dd16a94ef3e20cbe7f67d621e8b4572d3fefc1ca15d8cd1a6f5f987e9d": {
+      "source": "Hazzard 8e",
+      "locator": "p. 895",
+      "firstSix": "Of the three allelic forms ε2",
+      "sha256": "64fbbb79807d06f9c908eba290b64de517a576d2d43e1d6492534a94210e09d0"
+    },
+    "flashcard/ch59-study-recall-3@7d36790a48e47c3b95f618cfbebcbb75733a5e7a19568bfb007be3fa2a9e764f": {
+      "source": "Hazzard 8e",
+      "locator": "p. 898",
+      "firstSix": "The inheritance of the ε4 allele",
+      "sha256": "fbd31f5ca4390a1ce5b6abd90e50eb7cd694d1503b427c8793f9d0abedb9bb4a"
+    },
+    "flashcard/ch59-study-recall-4@228d6b75923e2fbcd84619dfb1b22bfc9bc9cd08bed8eb8a7d3c497c876a68c7": {
+      "source": "Hazzard 8e",
+      "locator": "p. 895",
+      "firstSix": "Of the three allelic forms ε2",
+      "sha256": "64fbbb79807d06f9c908eba290b64de517a576d2d43e1d6492534a94210e09d0"
+    },
+    "flashcard/ch59-study-recall-4@4d003f79d58ec14ee8b0d08096bd44f96b6af02f6f950613cb827119605bdb88": {
+      "source": "Hazzard 8e",
+      "locator": "p. 906",
+      "firstSix": "Testing for PSEN1 PSEN2 or APP",
+      "sha256": "b6b74d2193f6c3bad4dded6bcd818a769c02006540f4840d1f39e8ff293ee32b"
+    },
+    "flashcard/ch59-study-recall-4@f489c3df5c9186d0bf576f5c6739a08fec60fc6d6357381e1a1b0ceaf5e49edd": {
+      "source": "guidelines/EMA-EPAR-Leqembi-lecanemab-medicine-overview-page-2026.html",
+      "locator": "section: Therapeutic indication",
+      "firstSix": "Leqembi is indicated for the treatment",
+      "sha256": "19e2bb90631657eed999e77f4335b855d0458da9b48a733d9f7d4fdb6ab72a0c"
+    },
+    "flashcard/ch59-study-recall-5@6d8b626b7143409b422feca98c092a281d15500faf5391ea4ba0de0c594e511a": {
+      "source": "Hazzard 8e",
+      "locator": "p. 896",
+      "firstSix": "Compared to controls World War II",
+      "sha256": "3415fe6f79f01560b2f162d6ce021ff7ce6fa9363c8ef6547166d0c985b075b1"
+    },
+    "flashcard/ch59-study-recall-5@8f342dce1e0d6fb1254ef273a7449346271b00b0f820aa56fadcf4288b777347": {
+      "source": "Hazzard 8e",
+      "locator": "p. 897",
+      "firstSix": "In a meta-analysis of 13 cohort",
+      "sha256": "a26c5464537629b02a0c6f53a7dd561f30fb8e1f068ff3ea1e00052b66e6e7b2"
+    },
+    "flashcard/ch59-study-recall-5@b3721e4ec89663b4f441b452b7a97adceea805b478ff23e8d8b50601ed4c48a2": {
+      "source": "Hazzard 8e",
+      "locator": "p. 896",
+      "firstSix": "Findings of a meta-analysis involving over",
+      "sha256": "18dfb8c1824f770cbf9403719a66479bb42055fe83542967026430a386d6b457"
+    },
+    "flashcard/ch59-study-recall-5@ea73ff60a1bd3a3cba6b1a9e0868bd947636f59b7596f404c4ef5b8ea88e7f00": {
+      "source": "Hazzard 8e",
+      "locator": "p. 896",
+      "firstSix": "Midlife obesity RR 1.60 95 CI",
+      "sha256": "e4404560980646e85bb3b493baabbc9acf91e71c36759d398ac7b17e66dde03e"
+    },
+    "flashcard/ch75-study-recall-5@2539b334117a87ebcca20faf12b552f8c8660c74982f81edb92cdc91c747234d": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1151",
+      "firstSix": "Therefore medical management is palliative and",
+      "sha256": "c81c2650ebee3c3d2be40a4df0f3255efc96ecf34f3beb59662126003c4aef64"
+    },
+    "flashcard/ch75-study-recall-5@55ab56330eddeb9e25a81204edd615487cdc4844959c8f5184e19a4a7c5cffbf": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1153",
+      "firstSix": "Transcatheter aortic valve replacement An alternative",
+      "sha256": "63d44678159a7ae1103d540ba8edb34d0b7eefb0c9b6a97d593b504521373de2"
+    },
+    "flashcard/ch81-study-recall-16@33a296a9b0bdc5f4a3489d532119fa721b587b7bccc840730980f5c8281ce5fb": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1253",
+      "firstSix": "Significant localized deposition of ICSs occurs",
+      "sha256": "c02adad8d3ba4addc21c9e0aa1a8694236d1a22d52653697d654c5ed58ae3aa7"
+    },
+    "flashcard/ch81-study-recall-16@3df3a51cfeee5afacfa864d4cab8b1c1d2eb9016f87807c24db490c95a0b064b": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1254",
+      "firstSix": "Importantly meta-analyses of RCT and a",
+      "sha256": "1ec6d85036aa4a24b29467708f3372f8398d7c61a3cafeed9071aa404987804c"
+    },
+    "flashcard/ch81-study-recall-16@e68d92417686b9b711b8533a0cc7b325be392084ecaeae6c2f81d428ef3757b7": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1253",
+      "firstSix": "While studies examining the impact of",
+      "sha256": "e96118d8c7f8d7e727043a9c6f70ddc918855ab872eae2d8055beaefbfc57186",
+      "conversions": [
+        {
+          "from": "1000 mcg/day",
+          "to": "1000 μg/day"
+        }
+      ]
+    },
+    "flashcard/ch88-study-recall-10@31ee51abf03867ae1f8f23cb8f474f1cdd507ef63a9c5139b62feeba1693206e": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1388",
+      "firstSix": "Findings revealed that the intervention arm",
+      "sha256": "91c0873887b2d395a0c3edb63f2e75f696aa7cd72b3bbb1a2cd55354c572f2b1"
+    },
+    "flashcard/ch88-study-recall-10@aa555452410be049e347436cb8dfc3ec54380814880213fe8fa886087d880d1f": {
+      "source": "guidelines/PubMed-34591080-Li-2021-GAIN-JAMAOncol-abstract.txt",
+      "locator": "section: RESULTS",
+      "firstSix": "Incidence of grade 3 or higher",
+      "sha256": "d92295b11bff4442b8742f5efcdf73ec9afaaa390fa06fa0d40682ece2f8a780"
+    },
+    "flashcard/ch88-study-recall-10@c8d0bb1aa9895162b81dac6989b90488cb5bbad8aa46fd5ee4553aaf5b2b4b14": {
+      "source": "guidelines/PubMed-34741815-Mohile-2021-GAP70-Lancet-abstract.txt",
+      "locator": "section: FINDINGS",
+      "firstSix": "A lower proportion of patients in",
+      "sha256": "9f05f1b20b17b47cb1a395ed3f7e4751031a24e36d9b8321f18ee36785f29854"
+    },
+    "flashcard/ch88-study-recall-10@f47ce9c11523054ae72818d1bc4319bf0457b020e9c227fb6ea97803f800f5ee": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1389",
+      "firstSix": "TABLE 88-2 COMPARISONS OF VARIOUS SCREENING",
+      "sha256": "43444ee7454478c738f9326594917dcc78ef1b24b3ff933b8fa6aeccfd2cd37e"
+    },
+    "flashcard/ch88-study-recall-11@72d4e205ae1f7df3f5b6bc1978b02b6901c9801cfa01176a4ea2cecf5064a27b": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1390",
+      "firstSix": "Also there is a decrease in",
+      "sha256": "3510fc2d71e5a712705d9569c50634047177ba6225eaa94e486e8646ecb5eb91"
+    },
+    "flashcard/ch88-study-recall-11@7f64f4de2a70c06a949cb919e1bb9d35b4899781c15e5772a4354f18fb5fa85a": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1389",
+      "firstSix": "It is crucial to monitor older",
+      "sha256": "c5df07209cac3d1872d3ae76d64109e450290021407dcd8bc6af57f5af51d58c"
+    },
+    "flashcard/ch88-study-recall-7@c822983a7381e40928a6b09f9f856565f1f0ddac0eba0ef925874e7e43ff3387": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1386",
+      "firstSix": "Gene-expression studies have demonstrated that older",
+      "sha256": "3242cc17dd10a5715817ad209b89ef92f6d93308ce724f026505c137e6f4926d"
+    },
+    "flashcard/ch88-study-recall-7@ccb8b0ecdf102cb97d4fd784c274a195cdfe9b5b5f18b3ba091f2e1b88272bcb": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1385",
+      "firstSix": "Among the findings to date are",
+      "sha256": "44778f60df9659b551a3d65a7b72d6c18038f498350f471cf8f12fff7e2c8e0f"
+    },
+    "flashcard/ch89-study-recall-11@0a313307cc624a2eeadd3716ef844c301a796aa3a0fc992aefe2d615fa16ed94": {
+      "source": "guidelines/PubMed-33444080-Magnuson-2021-CARG-BC-abstract.txt",
+      "locator": "section: RESULTS",
+      "firstSix": "Eight independent predictors were identified each",
+      "sha256": "36dd3a7b02365b153364ae84b2ca83911d497508bd82d5ed37fb4fa6ab4118b9"
+    },
+    "flashcard/ch89-study-recall-11@21dc1684e88a72b3d65ee9a1165eea67ef340c7a45353d1c5c2c1f93bbd32415": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1403",
+      "firstSix": "Each patient's total CARG-BC score can",
+      "sha256": "d82c64f6f2feab07b81e81cba77790941ce58358b6d0261a4d033c5e975ac8d5"
+    },
+    "flashcard/ch89-study-recall-11@481290a261ef8c08f69510e03d607a3727733fd9aab482f8b6d124fcf7b63342": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1403",
+      "firstSix": "The total CARG-BC risk score is",
+      "sha256": "d9146ecd0a0bce6b51e60a400985df4fee65e7d9fcf760ef90f2f2d25c1aca40"
+    },
+    "flashcard/ch89-study-recall-11@a1dd955614971ac82adf2320090e3de806ce753e18331501487ead60d3515631": {
+      "source": "guidelines/PubMed-33444080-Magnuson-2021-CARG-BC-abstract.txt",
+      "locator": "section: RESULTS",
+      "firstSix": "Eight independent predictors were identified each",
+      "sha256": "36dd3a7b02365b153364ae84b2ca83911d497508bd82d5ed37fb4fa6ab4118b9"
+    },
+    "flashcard/ch89-study-recall-7@954f8a055772940eceafc0e4f658eba779420b640b7f4450ab2a6b207655dfeb": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1404",
+      "firstSix": "TABLE 89-4 ENDOCRINE AND CYTOTOXIC AGENTS",
+      "sha256": "b6d9154c3e33273af9e88bcc02d9491035b437cd0fe9ae4dfe9b98609cbb5ac6"
+    },
+    "flashcard/ch89-study-recall-7@974800df0498aad31937f2dd345b8e7fa33d8c0df33968e31cab12776f0a7855": {
+      "source": "Harrison 22e",
+      "locator": "p. 563",
+      "firstSix": "The latter causes chemical cystitis therefore",
+      "sha256": "2152ca37afed073af5209ff9c5ca6b5f95395a7aef8f8190fdac930ea83801c2"
+    },
+    "flashcard/ch89-study-recall-7@fe2830d3b90c9e5e9e2eb8ca9275cbe3209c592ebfdecd2c6ffbf8b6cdfcd69b": {
+      "source": "Harrison 22e",
+      "locator": "p. 563",
+      "firstSix": "The latter causes chemical cystitis therefore",
+      "sha256": "2152ca37afed073af5209ff9c5ca6b5f95395a7aef8f8190fdac930ea83801c2"
+    },
+    "flashcard/ch89-study-recall-8@0e94f8ab681a850d3c9555224c4156249c47596046c0dabd0b30c0ac574409b4": {
+      "source": "guidelines/FDA-label-Herceptin-trastuzumab-Genentech-openFDA.json",
+      "locator": "section: warnings_and_cautions",
+      "firstSix": "The highest absolute incidence occurs when",
+      "sha256": "7c18c2c834c8cb0405ccbf43da09089404e88e86fc16e82f6f8a5ce89be9225b"
+    },
+    "flashcard/ch89-study-recall-8@8fdfdc5417fdf6a638fc97cb10c2e20f9ce4eb919496894b7db3b0ba75268cf4": {
+      "source": "guidelines/FDA-label-Herceptin-trastuzumab-Genentech-openFDA.json",
+      "locator": "section: warnings_and_cautions",
+      "firstSix": "The following schedule is recommended Baseline",
+      "sha256": "326f4d31378eeeb61b1a68818fdfae80e85f3ba3632b550bf6e27da7fc1638c0"
+    },
+    "flashcard/ch89-study-recall-8@b0cbe40c238cb7b756ea74995318e834e57a97541e0a65f2892a6f22e2d5da0f": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1404",
+      "firstSix": "TABLE 89-4 ENDOCRINE AND CYTOTOXIC AGENTS",
+      "sha256": "b6d9154c3e33273af9e88bcc02d9491035b437cd0fe9ae4dfe9b98609cbb5ac6"
+    },
+    "flashcard/ch89-study-recall-9@41a4260e89e254142603f18f5e7d716846290c72722f683755c5fc891f9f3430": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1404",
+      "firstSix": "TABLE 89-4 ENDOCRINE AND CYTOTOXIC AGENTS",
+      "sha256": "b6d9154c3e33273af9e88bcc02d9491035b437cd0fe9ae4dfe9b98609cbb5ac6"
+    },
+    "flashcard/ch89-study-recall-9@9da7feafa4a453aca62faab61046a576adc77b75b9530d3058795309f4c05789": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1390",
+      "firstSix": "On the other hand because of",
+      "sha256": "5a213b96e3e3195e916394d32d50b14510da4f6773a6455de901c4ef0d73c058"
+    },
+    "study/35s/row/5e7f8f4218c19ff61fe2@6865463dcd745f6f4ddb8f5a29b04bf97647cecab482c17b02081b11bc398bd5": {
+      "source": "guidelines/FDA-label-Intrarosa-prasterone-Millicent-2026-openFDA.json",
+      "locator": "section: warnings_and_cautions",
+      "firstSix": "INTRAROSA has not been studied in",
+      "sha256": "bddb36b56f98105d4a96d3f2e410923382607a19e5c3b7d2bcd63c2448dea000"
+    },
+    "study/35s/row/5e7f8f4218c19ff61fe2@6eeb42a2134852b8e92019bca4f2b171c9532466d8a34c1c75dadec6707d734d": {
+      "source": "hams/Hams8e-ch28-Genitourinary-Disorders-in-Older-Men-and-Sexual-Health-in-Ol.pdf",
+      "locator": "p. 292",
+      "firstSix": "Ospemifene like tamoxifen is a selective",
+      "sha256": "b18be9551db1d55c1b664d5b667d05f6c72eb44ccbb0cfd3c9f997a6bbf39684"
+    },
+    "study/35s/row/5e7f8f4218c19ff61fe2@89f1bef765ba18781d4bd1c262a376fdf76402c8e1a3a2403eaf1fcdbd631361": {
+      "source": "Hazzard 8e",
+      "locator": "p. 534",
+      "firstSix": "It is effective for vulvovaginal atrophy",
+      "sha256": "b1092b4b6f88e1153f713196de6415ab31637e00abd7565da46d3eccf0bb8952"
+    },
+    "study/35s/row/5e7f8f4218c19ff61fe2@b9de613132cc10d572070f7ea47ddc90960360df164b6be336656041d311a60a": {
+      "source": "Hazzard 8e",
+      "locator": "p. 535",
+      "firstSix": "dehydroepiandrosterone other SERMs testosterone are promising",
+      "sha256": "9099d09657ea562aa9cf00de01179505ad9f5e6e4fb44d8ecec7325c225af962"
+    },
+    "study/35s/row/5e7f8f4218c19ff61fe2@cb2fc05ac94711269c9cb38ce09624c6f8a54ce8503bb2de746988aa45b2bba5": {
+      "source": "guidelines/FDA-label-Osphena-ospemifene-Duchesnay-2026-openFDA.json",
+      "locator": "section: warnings_and_cautions",
+      "firstSix": "5 WARNINGS AND PRECAUTIONS Venous Thromboembolism",
+      "sha256": "78c6735fc573915f4139e4b7938e46229531c7fcff419fb42fedbdfaef1c0dd8"
+    },
+    "study/35s/row/d9529bf49633e9eeda59@054638a324b4976355ed5033be831e1b49aade9cb8eac240390224043d216cd6": {
+      "source": "hams/Hams8e-ch28-Genitourinary-Disorders-in-Older-Men-and-Sexual-Health-in-Ol.pdf",
+      "locator": "p. 292",
+      "firstSix": "However if testosterone is prescribed for",
+      "sha256": "e4711cc27ed2aea22aebf63f928f33880573d9005c4a3c434dc24e3b72a00420"
+    },
+    "study/35s/row/d9529bf49633e9eeda59@652aeab6521f8eb2fb72ae22b0b5f01822f34dc22cbede41c1b0dc3482f93007": {
+      "source": "guidelines/PMC6821450-Davis-2019-Global-Consensus-testosterone-women-fulltext.xml",
+      "locator": "section: III. Clinical care of postmenopausal women",
+      "firstSix": "12 Recommendations regarding current testosterone therapy",
+      "sha256": "6bfd45749f0e3afa8cf6655a5c0fbf639f093b59d6b4b4f8b5a95a82af0f770a"
+    },
+    "study/35s/row/d9529bf49633e9eeda59@e2243289f00472dc0d6095e4b33df4a7759dd237f12d3115df6bb3a20e43b370": {
+      "source": "Hazzard 8e",
+      "locator": "p. 513",
+      "firstSix": "In the 2019 Global Consensus Position",
+      "sha256": "510a4b8ace4ff164f55cfa7c708644ab4690fbcaaf8f77bf5a56dd921590fb58"
+    },
+    "study/35s/row/d9529bf49633e9eeda59@eed5532f488b12907e241d54e0e47561090a531e727758b828afc58c297a5b57": {
+      "source": "hams/Hams8e-ch28-Genitourinary-Disorders-in-Older-Men-and-Sexual-Health-in-Ol.pdf",
+      "locator": "p. 292",
+      "firstSix": "The Global Consensus Position Statement on",
+      "sha256": "e1ec55fdba6f85d7bd9b534ab29086b88342381d39277e61fdf45bdcdce3ba80"
+    },
+    "study/38s/sentence/e48b0ae778190701fe52@e48b0ae778190701fe52f8b6cbfae2d1ff2d2a5cb0061f3b124e2b9b18ebf5b6": {
+      "source": "guidelines/PubMed-37706750-Sandhu-2024-AUA-BPH-guideline-amendment-2023-abstract.txt",
+      "locator": "section: RESULTS",
+      "firstSix": "In addition statements on transurethral needle",
+      "sha256": "4594d7d86a7db662a0fcd210b8b35bebb5c0edad8bf6f3d4592c6cb0cf02aa69"
+    },
+    "study/39s/sentence/7a4bbbc9f7ea21bf5a63@7a4bbbc9f7ea21bf5a6354f50572411feccb87fa2c3ad6065d4578d928bdf362": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1194",
+      "firstSix": "TABLE 77-1 TYPES OF ORTHOSTATIC HYPOTENSION",
+      "sha256": "0dcdfe0294f99de64545ba5acc5ce38173ab03fd37b60089ed0fe0b8d359c65f"
+    },
+    "study/50s/row/bc2fb66368e033221dd5@3beac65d21de6f52da2cbc5ae0f83ce5c1fd7e810b4a4f8e7027e39c96a45e96": {
+      "source": "Hazzard 8e",
+      "locator": "p. 744",
+      "firstSix": "TABLE 50-2 INSTRUMENTS USED TO SCREEN",
+      "sha256": "968c923b57960d7befc52e8d46e34468b32ed323284a6737c8c9ddd2ab7315d0"
+    },
+    "study/50s/row/bc2fb66368e033221dd5@59634cd4876704cab2bc826ddbf8d14042968d8d1757a6b31c1f5de625c40986": {
+      "source": "subspecialty/2025_key.pdf",
+      "locator": "PDF p. 1",
+      "firstSix": "2025",
+      "sha256": "b2b2f104d32c638903e151a9b20d6e27b41d8c0c84cf8458738f83ca2f1dd744"
+    },
+    "study/50s/row/bc2fb66368e033221dd5@c6ce0cc122136786f2aedfe4f589afa58ef44fa9e04c668335a5c62fe5e4e43c": {
+      "source": "Hazzard 8e",
+      "locator": "p. 744",
+      "firstSix": "TABLE 50-2 INSTRUMENTS USED TO SCREEN",
+      "sha256": "968c923b57960d7befc52e8d46e34468b32ed323284a6737c8c9ddd2ab7315d0"
+    },
+    "study/50s/sentence/dd5ef7bde7484c1e5f9e@dd5ef7bde7484c1e5f9ee5ca9018fa9ad79d5c51cad07c340f748a268c1897b3": {
+      "source": "Hazzard 8e",
+      "locator": "p. 752",
+      "firstSix": "More often the abnormality is nonspecific",
+      "sha256": "b3f4c07b9ff415fb6000c961c465ccc94f5faab5ce15bf8146eceb0051746f6d"
+    },
+    "study/55s/row/6536528f932e75b2b577@1a017f83c8180effcd9a2e09a1e3d59e17fb73998a90aadc0ee89162fad7f2f4": {
+      "source": "exam-cited/Stroke rehab handbook 2020 - 2 Recovery and organized care.pdf",
+      "locator": "PDF p. 12",
+      "firstSix": "Functional Independence Measure FIM FIM is",
+      "sha256": "a9ab913a9633a8afa593c858aae4893add8e008a19d1689d7e2b3861f5fcdd44"
+    },
+    "study/55s/row/6536528f932e75b2b577@1bea20e1df19b12013976de2b5e0e3d1fb4ba088b59fe53642c324298b21ffd9": {
+      "source": "subspecialty/2021_key.pdf",
+      "locator": "PDF p. 1",
+      "firstSix": "2021",
+      "sha256": "1bea20e1df19b12013976de2b5e0e3d1fb4ba088b59fe53642c324298b21ffd9"
+    },
+    "study/55s/row/6536528f932e75b2b577@1f4fbb2af1565feb1f91347e3ed9803a5e9875abfe66bdcd3806dffdeb382332": {
+      "source": "exam-cited/Stroke rehab handbook 2020 - 2 Recovery and organized care.pdf",
+      "locator": "PDF p. 13",
+      "firstSix": "Each item is scored on a",
+      "sha256": "3eb0505b936aecc58d3edebfa60368190d89d9bc29fd581cdde9da5942665d0c"
+    },
+    "study/55s/row/6536528f932e75b2b577@3081afe2dfa74d6efa571ec0b98d7f93f71a45bfb2e706de5b9baf8733477fc3": {
+      "source": "subspecialty/2026_album.pdf",
+      "locator": "PDF p. 4",
+      "firstSix": "תחתון 3 5 הגיינת סוגרים 3",
+      "sha256": "ceaca30d6b4ed75612113e875053cb8d43397820a1ce8d2388f242b64b70b741"
+    },
+    "study/55s/row/6536528f932e75b2b577@31972d5296d69740c0d2c1fe88f728e70c1c869be2f4fed6c94aab89955fa736": {
+      "source": "exam-cited/Rehab - FIM in inpatient rehab 2011.pdf",
+      "locator": "PDF p. 1",
+      "firstSix": "Rehabilitation Nursing Vol 36 No 3",
+      "sha256": "1d4e87ca8919121ace180477a44f12ba99402be116611cebc5fd62231563df6d"
+    },
+    "study/55s/row/6536528f932e75b2b577@34ca61697eefbfcd3d9e6502c5767eb3e77fe2a740d1ce2712d5a15305776e33": {
+      "source": "exam-cited/Stroke rehab handbook 2020 - 2 Recovery and organized care.pdf",
+      "locator": "PDF p. 12",
+      "firstSix": "Functional Independence Measure FIM FIM is",
+      "sha256": "a9ab913a9633a8afa593c858aae4893add8e008a19d1689d7e2b3861f5fcdd44"
+    },
+    "study/55s/row/6536528f932e75b2b577@433ed1f81c046eb1528856ec1feea268807f3ea58c83a3a56a2276829603557d": {
+      "source": "guidelines/CMS-IRF-PAI-Training-Manual-2012-FIM.pdf",
+      "locator": "PDF p. 48",
+      "firstSix": "Start No SCORE 7 No SCORE",
+      "sha256": "898afd2b5ee2cef6e93ed7f665ea783296f3e377b2862d3a9df78155b9cdff7a"
+    },
+    "study/55s/row/6536528f932e75b2b577@b1f7662cbb1052686405232bc3d9506b0ba381266b99168f11285c48ab5b41b9": {
+      "source": "subspecialty/2026_key.pdf",
+      "locator": "PDF p. 1",
+      "firstSix": "2026",
+      "sha256": "158a323a7ba44870f23d96f1516dd70aa48e9a72db4ebb026b0a89e212a208ab"
+    },
+    "study/55s/row/6536528f932e75b2b577@b4a2661a70e217493701abfc15b37f707c9317f6f40af59e40fc6c08336f61cf": {
+      "source": "exam-cited/Stroke rehab handbook 2020 - 2 Recovery and organized care.pdf",
+      "locator": "PDF p. 13",
+      "firstSix": "A simple summed score of 18",
+      "sha256": "359ee7d26c2c2341f9df962e72278facb2d35bf559902600c6b3bf65b62b2d12"
+    },
+    "study/55s/row/6536528f932e75b2b577@fea7743b46bd871cf1a73ff1e99541cf83248fe08d0c54718c8b07421a18e322": {
+      "source": "subspecialty/2021_paper.pdf",
+      "locator": "PDF p. 23",
+      "firstSix": "בן84 סובל מדמנציה אושפז במחלקת שיקום",
+      "sha256": "b46145f6c064c2706fbac515ab5d290b190322dd97ecc42be385610e07cb7108"
+    },
+    "study/55s/sentence/345e44110d0636a026f1@345e44110d0636a026f1819ffec060d54595fdd49110f8c38e4b86a42e2ff049": {
+      "source": "Hazzard 8e",
+      "locator": "p. 822",
+      "firstSix": "After a stroke patients who are",
+      "sha256": "a20d9694df4f0c35da3c49b407a919040e55040b757b00d6975191c13a079a86"
+    },
+    "study/59s/row/804f600a67f889c228f6@804f600a67f889c228f6a20d2c411b8726e869f61fc7011e1657cf8f454b88d4": {
+      "source": "hams/Hams8e-ch17-Alzheimer-s-Disease-and-Other-Dementias.pdf",
+      "locator": "PDF p. 13",
+      "firstSix": "Specialty referrals psychiatry dementia care clinics",
+      "sha256": "a3946e99bfb76c656657ae403e1fafcfe65dc4ae4a929880a21e3302a37b927f"
+    },
+    "study/75s/diagram/87654a54b6f7744836f3@9ba3a65d56dc0728a54877552ab8b7be132d587326f26dee74b844e80b74e9e3": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1151",
+      "firstSix": "Monitoring by echocardiography should include annual",
+      "sha256": "c8354e658f9d2be68fac8c96f118ee3ce298085998c8739768edc7bc94043f53"
+    },
+    "study/75s/diagram/87654a54b6f7744836f3@e76c646d3d9c62ff28a6e342714894f9132804f9da18fc08a192a86ba5d2d105": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1152",
+      "firstSix": "Asymptomatic patients with severe aortic stenosis",
+      "sha256": "c82ba52aebfd652df90052ddabf3216866e278db725f0e661a8652ea4f6c2b0e"
+    },
+    "study/75s/row/418d4a2284e3c2417d25@2b7b7aef51917ffd5fe40afd006fafeff7e4a43cc991ee86afd1e306b14ee20b": {
+      "source": "guidelines/ESC-EACTS-2025-valvular-heart-disease-guideline-Praz-EurHeartJ-46-4635.pdf",
+      "locator": "PDF p. 62",
+      "firstSix": "Recommendation Table 16 Recommendations for the",
+      "sha256": "bb4b57a98d7ef6a25e1f089c245a903e63da5099eb0d5b42ffc3ef83c181af61"
+    },
+    "study/75s/row/418d4a2284e3c2417d25@b5f11c228a1b2474d9858e870dd81892d686613e591ba50b3693b4336b3bfcd0": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1161",
+      "firstSix": "TABLE 75-15 ANTICOAGULATION FOR PROSTHETIC VALVES",
+      "sha256": "74f607fc790692b181f5a80778ca8000935437359078765561cef81398fcf545"
+    },
+    "study/75s/row/418d4a2284e3c2417d25@d2205ef20d2f50f96f0d60f07a16f09da43b53d52de36258d57d95e767ea2092": {
+      "source": "guidelines/ACC-AHA-2020-valvular-heart-disease-guideline-Otto-Circulation-143-e72.pdf",
+      "locator": "PDF p. 71",
+      "firstSix": "For patients with a bioprosthetic SAVR",
+      "sha256": "cfed54698af3298ad049379a2a7ff5731f18c5b9fa4519506010cb136ee43f3c"
+    },
+    "study/75s/row/46c03c0729b6a7361f3c@1cb1393821531d3d68005040d161a83cd41ac38e73c9258bc6efcf705d871e66": {
+      "source": "guidelines/ACC-AHA-2020-valvular-heart-disease-guideline-Otto-Circulation-143-e72.pdf",
+      "locator": "PDF p. 71",
+      "firstSix": "For patients with a mechanical mitral",
+      "sha256": "e5ec293dcdddbeb4fb9f1e9b08fc46ceee61bac12ebcbeb5ff11dccee3a80252"
+    },
+    "study/75s/row/46c03c0729b6a7361f3c@8a2200f3e5404ce8bc22e80b2204b1332a8cb231e210732517d41f57db2c1869": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1161",
+      "firstSix": "TABLE 75-15 ANTICOAGULATION FOR PROSTHETIC VALVES",
+      "sha256": "74f607fc790692b181f5a80778ca8000935437359078765561cef81398fcf545"
+    },
+    "study/75s/row/46c03c0729b6a7361f3c@fc11da29319340887096bf137d89a73858820a1b307c9393f87aeaa3b4ea63fc": {
+      "source": "guidelines/ESC-EACTS-2025-valvular-heart-disease-guideline-Praz-EurHeartJ-46-4635.pdf",
+      "locator": "PDF p. 59",
+      "firstSix": "Table 10 International normalized ratio targets",
+      "sha256": "e9bf71f93faf03fe0c599aabc6c380840804e566178a6f4fcd1131bc8e622f39"
+    },
+    "study/75s/row/bb1a6b6573ca37d74523@6251f8b1d9ad8823add009c1e1153b727a8bf605549fbf691bed096456f33767": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1161",
+      "firstSix": "TABLE 75-15 ANTICOAGULATION FOR PROSTHETIC VALVES",
+      "sha256": "74f607fc790692b181f5a80778ca8000935437359078765561cef81398fcf545"
+    },
+    "study/75s/row/bb1a6b6573ca37d74523@bd456c334d4acd2be2c530675fc771c41005fd7876876da2fb6d34e71ce638ac": {
+      "source": "guidelines/ACC-AHA-2020-valvular-heart-disease-guideline-Otto-Circulation-143-e72.pdf",
+      "locator": "PDF p. 71",
+      "firstSix": "For patients with a mechanical AVR",
+      "sha256": "461ff3d3dde63935c59cb5750655a9e9e27136098ff9971c1e64808854fb50ae"
+    },
+    "study/75s/row/cf452c5f5db33e40ac77@7cd484e08576c402e310a2b9bc23cc47c6b54ef6461934d3da720df0121927d5": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1161",
+      "firstSix": "TABLE 75-15 ANTICOAGULATION FOR PROSTHETIC VALVES",
+      "sha256": "74f607fc790692b181f5a80778ca8000935437359078765561cef81398fcf545"
+    },
+    "study/75s/row/cf452c5f5db33e40ac77@fbc187bce0898ec7d152878be6a38ce5ec00966119e52aa0109cf8aaf0eabfba": {
+      "source": "guidelines/ACC-AHA-2020-valvular-heart-disease-guideline-Otto-Circulation-143-e72.pdf",
+      "locator": "PDF p. 71",
+      "firstSix": "For patients with a mechanical bileaflet",
+      "sha256": "d7d1d525f4ca5e95b24c17c80f8475675d0add491fb68b5350c9caf0e28b5f14"
+    },
+    "study/75s/row/e68b298957198beacbe4@02a1fde56c2d5ad18ab82af52772d00d60e876b6ac8da4449ae4cb95983a0b43": {
+      "source": "guidelines/ACC-AHA-2020-valvular-heart-disease-guideline-Otto-Circulation-143-e72.pdf",
+      "locator": "PDF p. 71",
+      "firstSix": "For patients with a mechanical On-X",
+      "sha256": "41d89724a213432c88b441ecedc9171a11905805fbfbd3c7df1216799503c66e"
+    },
+    "study/75s/row/e68b298957198beacbe4@1a6d4d1ab558dcaea04b913d228ff9a89618f0890b765c3b2a596ba59151af45": {
+      "source": "guidelines/ACC-AHA-2020-valvular-heart-disease-guideline-Otto-Circulation-143-e72.pdf",
+      "locator": "PDF p. 73",
+      "firstSix": "For a mechanical On-X AVR and",
+      "sha256": "177c7d8629bc6459c1df2839e49160274a66c7233f4c1de8e4a5cbc486d34f26"
+    },
+    "study/75s/row/e68b298957198beacbe4@5e774865a86214ca0ba6771b18815f0f2956655c5a5a0d8167d76319ee1b854f": {
+      "source": "guidelines/ESC-EACTS-2025-valvular-heart-disease-guideline-Praz-EurHeartJ-46-4635.pdf",
+      "locator": "PDF p. 59",
+      "firstSix": "bIn patients at very high thrombotic",
+      "sha256": "2e1f2acf0ad8f444d4bd15af44677db78ebfe50c9eaa7a55d00bc6c343db3e11"
+    },
+    "study/75s/row/fb4913ec36861af6c4bc@4e04941682f0cdf769bb1d78f728e1882be2ae1141203a837b789db52629b434": {
+      "source": "guidelines/ACC-AHA-2020-valvular-heart-disease-guideline-Otto-Circulation-143-e72.pdf",
+      "locator": "PDF p. 72",
+      "firstSix": "In patients with a current-generation mechanical",
+      "sha256": "c68bbc971ef555f17b6f8e7fdc84984b4d4171c4fe4c869269a4a8850bfd51d4"
+    },
+    "study/75s/row/fb4913ec36861af6c4bc@7fb7eef2a027416f2d1a37b98a4030f17c403fa3f348d991286c12d444b2d187": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1161",
+      "firstSix": "TABLE 75-15 ANTICOAGULATION FOR PROSTHETIC VALVES",
+      "sha256": "74f607fc790692b181f5a80778ca8000935437359078765561cef81398fcf545"
+    },
+    "study/75s/row/fb4913ec36861af6c4bc@85b90d82f15c2b185d467f1bc5200a6b243ab17571abeafb911b36e7da2ca745": {
+      "source": "guidelines/ACC-AHA-2020-valvular-heart-disease-guideline-Otto-Circulation-143-e72.pdf",
+      "locator": "PDF p. 100",
+      "firstSix": "For pregnant women with mechanical prostheses",
+      "sha256": "8eaa72a895825d9c192b2d6366a0eb00353f0e16a182ea23e452f0ef70192a61"
+    },
+    "study/75s/row/fb4913ec36861af6c4bc@a6f76b019cebd60aadcdfeacc608f05b5826b8599023d6f5eee0e849232c6afd": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1149",
+      "firstSix": "However challenges remain as to patient",
+      "sha256": "79af38c97eaab88fad0064a4e33e92b854034ddfd2e8dd0572b38cfbf7c03d99"
+    },
+    "study/75s/row/fb4913ec36861af6c4bc@b55cef4f52b2d4fb771165b5eef5820cb60b0355493b67a26c7014ae025ad69a": {
+      "source": "guidelines/ESC-EACTS-2025-valvular-heart-disease-guideline-Praz-EurHeartJ-46-4635.pdf",
+      "locator": "PDF p. 8",
+      "firstSix": "The recommendations concerning the use of",
+      "sha256": "e062e25e430f2467218e3addac9ab62f0a93324a3f77f0ae986bd730c5da3215"
+    },
+    "study/75s/row/fb4913ec36861af6c4bc@c265f55217989118475edc07ed2eb383365d460a2dbad917970a01a9b4b47d23": {
+      "source": "guidelines/AHA-2026-prevention-of-infective-endocarditis-wallet-card.pdf",
+      "locator": "PDF p. 2",
+      "firstSix": "2025 ACC/AHA/HRS/ISACHD/SCAI Guideline for the Management",
+      "sha256": "da72f123a09f4b0faec74e5d3fbd12aaf8a62ee4e4e2f6279b9b958eda956491"
+    },
+    "study/75s/sentence/110468d73648c62d25bd@110468d73648c62d25bd0d273357924bfaf255131461b3320a54fc880cc5ec90": {
+      "source": "guidelines/ESC-EACTS-2025-valvular-heart-disease-guideline-Praz-EurHeartJ-46-4635.pdf",
+      "locator": "PDF p. 36",
+      "firstSix": "Recommendation Table 4 Recommendations on indications",
+      "sha256": "485a5f50fc79d5687bf186b16d3739ff1b06e86657380bf88441a7eadd0ee7bc"
+    },
+    "study/75s/sentence/1d4227998e50d76e34ef@1d4227998e50d76e34efe14d57758a8246eb33511ee8df42f1fb4463da0964ed": {
+      "source": "guidelines/ESC-EACTS-2025-valvular-heart-disease-guideline-Praz-EurHeartJ-46-4635.pdf",
+      "locator": "PDF p. 59",
+      "firstSix": "Randomized controlled trials and a meta-analysis",
+      "sha256": "2e690eb365797e2b7d119f9ea3f0733f1c6a12383463e36743f86da07d3d0c33"
+    },
+    "study/75s/sentence/2b19aa5eee4ebc609349@2b19aa5eee4ebc6093492fccd1ee3731116793049081d20cbef46adec088ede9": {
+      "source": "guidelines/ESC-EACTS-2025-valvular-heart-disease-guideline-Praz-EurHeartJ-46-4635.pdf",
+      "locator": "PDF p. 28",
+      "firstSix": "IIb B Continued TAVI may be",
+      "sha256": "90b66930da281d990951846235dec1d3aa64b561777dfdb0b7256b5c4d07c02f"
+    },
+    "study/75s/sentence/3024df931f4e2e74b4ba@0ea91ed38f79138305599c5404340537c835383bd54ee44e6a8e8b0506cc7471": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1150",
+      "firstSix": "TABLE 75-1 ECHOCARDIOGRAPHIC FINDINGS IN AORTIC",
+      "sha256": "d92d93b791f2a5a285ec0ab44c6d5eeed22aa1edb53422ae87fe049a5678b1df"
+    },
+    "study/75s/sentence/3438b01f90e5a0a19a54@3438b01f90e5a0a19a54b10f268e6d665f850be421d858b98b522d60d15c3c0d": {
+      "source": "guidelines/ACC-AHA-2020-valvular-heart-disease-guideline-Otto-Circulation-143-e72.pdf",
+      "locator": "PDF p. 77",
+      "firstSix": "The findings suggested that patients on",
+      "sha256": "9fa9570d23693bb71062be123a7ccc7f0fbf63c5cf0ad81554b64d3073351345"
+    },
+    "study/75s/sentence/467983f665ae6a17d224@467983f665ae6a17d224d75dfa0f5803bd41e8fd5a6e474e36181ed09232408e": {
+      "source": "guidelines/ESC-EACTS-2025-valvular-heart-disease-guideline-Praz-EurHeartJ-46-4635.pdf",
+      "locator": "PDF p. 62",
+      "firstSix": "Vitamin K antagonist treatment for 3",
+      "sha256": "9c467c5bcdfaf02b62fa1e726a9e63bbf494eeb631917d61885d0f77af357db3"
+    },
+    "study/75s/sentence/495634e39863da6c80c9@495634e39863da6c80c9488301c49e46ed6b149714861218de327c79539a2af4": {
+      "source": "guidelines/AHA-2026-prevention-of-infective-endocarditis-wallet-card.pdf",
+      "locator": "PDF p. 2",
+      "firstSix": "50-1605A 1126 National Center 7272 Greenville",
+      "sha256": "b56c3bc8ffb5413f5b3ca1b8c77fd8478e057d8cd3693a3635ed36588305abcd"
+    },
+    "study/75s/sentence/4971f587aef9b442597f@4971f587aef9b442597f470037a89d6de05b433061f15c435436d7f248667efa": {
+      "source": "guidelines/ACC-AHA-2020-valvular-heart-disease-guideline-Otto-Circulation-143-e72.pdf",
+      "locator": "PDF p. 75",
+      "firstSix": "For patients with mechanical heart valves",
+      "sha256": "44ddd347ee31815811cd46017ee62aea3499734a2de6ede70a90ba424fd4cdbb"
+    },
+    "study/75s/sentence/4c380a5e6a2587172e81@14def3ee6ad334cb1800c078d5bbaa6da3dc467db553a66c5e10ffa267812773": {
+      "source": "guidelines/ESC-EACTS-2025-valvular-heart-disease-guideline-Praz-EurHeartJ-46-4635.pdf",
+      "locator": "PDF p. 46",
+      "firstSix": "In general indication for intervention should",
+      "sha256": "92f93e1284acd6edd325f012a3dcd3cc9076a69a88f7734c24f1947d617b2594"
+    },
+    "study/75s/sentence/4fc267fa6a00f570ba2c@9b8ed373e267363129a6321c3a8ca0d9617e01fca3c30ec0c19f561199ce4b16": {
+      "source": "guidelines/ACC-AHA-2020-valvular-heart-disease-guideline-Otto-Circulation-143-e72.pdf",
+      "locator": "PDF p. 20",
+      "firstSix": "Stages of AS Stage Definition Valve",
+      "sha256": "a69f5d20a8d519e9b904dd52ef0d863a42a16567ba151f4b2a0fa4ae33f5e2eb"
+    },
+    "study/75s/sentence/51bbcad108528f408615@51bbcad108528f4086159660c9de0942cb1b5d5d81ef0b8abbfd8ea756c2a7d7": {
+      "source": "guidelines/ACC-AHA-2020-valvular-heart-disease-guideline-Otto-Circulation-143-e72.pdf",
+      "locator": "PDF p. 42",
+      "firstSix": "Stages of MS Stage Definition Valve",
+      "sha256": "63795c9480c9178e99d83ce341880c2dbab04bcb303c4875c6f206f23381a657"
+    },
+    "study/75s/sentence/53e2ba33a0aa8e95c820@53e2ba33a0aa8e95c8207a41fc81e0ddc7deea16035a4ce6b34b47dbf56b3ee4": {
+      "source": "guidelines/PubMed-38321820-Thyregod-2024-NOTION-10-year-outcomes-abstract.txt",
+      "locator": "section: RESULTS",
+      "firstSix": "After 10 years the risk of",
+      "sha256": "f7299989e8a05d042bb74cfa8f6f98a6c809e7673c65ddd95559da59ecdd082c"
+    },
+    "study/75s/sentence/777a273c8993b52c8873@777a273c8993b52c8873a59acdbc5a2bd5208220b80281cd223563ae732f878e": {
+      "source": "guidelines/AHA-2026-prevention-of-infective-endocarditis-wallet-card.pdf",
+      "locator": "PDF p. 2",
+      "firstSix": "50-1605A 1126 National Center 7272 Greenville",
+      "sha256": "b56c3bc8ffb5413f5b3ca1b8c77fd8478e057d8cd3693a3635ed36588305abcd"
+    },
+    "study/75s/sentence/7bffd9defcc70e7fd09c@7bffd9defcc70e7fd09cb433c4e4c4eea55614f4ada34ccfd97b3df6c6f1daab": {
+      "source": "guidelines/ESC-EACTS-2025-valvular-heart-disease-guideline-Praz-EurHeartJ-46-4635.pdf",
+      "locator": "PDF p. 41",
+      "firstSix": "I B MV surgery should be",
+      "sha256": "5ea91d5ce1de2f0291722a2cb5c806039fa681aa9cc91269049b5f5e225c4a08"
+    },
+    "study/75s/sentence/7d06c55f2735c80b66e6@7d06c55f2735c80b66e6ce267cab83e59da99118e068fdd2854c676435c0ee80": {
+      "source": "guidelines/ACC-AHA-2020-valvular-heart-disease-guideline-Otto-Circulation-143-e72.pdf",
+      "locator": "PDF p. 20",
+      "firstSix": "Stages of AS Stage Definition Valve",
+      "sha256": "a69f5d20a8d519e9b904dd52ef0d863a42a16567ba151f4b2a0fa4ae33f5e2eb"
+    },
+    "study/75s/sentence/836d42ad19ec49214a66@836d42ad19ec49214a6623fb1beed6a46da1e3e8f3e5f8954dc4504cfb54759e": {
+      "source": "guidelines/ESC-EACTS-2025-valvular-heart-disease-guideline-Praz-EurHeartJ-46-4635.pdf",
+      "locator": "PDF p. 60",
+      "firstSix": "Recommendation Table 15 Recommendations for the",
+      "sha256": "b3a4bbac43ed536f9dd18d9514bbb55ad110fd15a2c2d12e8df8abfe56f7a5ee"
+    },
+    "study/75s/sentence/8c4fd168dc42fbe1bec7@8c4fd168dc42fbe1bec7c9895fde2c3240a603e86dc2e0b618e7ae4c9c5f5a9f": {
+      "source": "guidelines/ACC-AHA-2020-valvular-heart-disease-guideline-Otto-Circulation-143-e72.pdf",
+      "locator": "PDF p. 36",
+      "firstSix": "In patients with isolated severe AR",
+      "sha256": "157c72372cb8a365dcb15916d232586627721fc5eabf4f7ac9f873b0d5c70fec"
+    },
+    "study/75s/sentence/976f4ad9efea13cf464f@976f4ad9efea13cf464fc4bc84290ac9c403a58530ad67b7c288bb59b35d1a59": {
+      "source": "guidelines/ESC-EACTS-2025-valvular-heart-disease-guideline-Praz-EurHeartJ-46-4635.pdf",
+      "locator": "PDF p. 57",
+      "firstSix": "I C A BHV is recommended",
+      "sha256": "7c1e3162f8f4609c27705a11a54741a325b7eef57d842d749ee896f24dac1e58"
+    },
+    "study/75s/sentence/b1e712c9289262d10bc2@b1e712c9289262d10bc2a11b55d7c953099bea45f310336306c23ff387d86ef7": {
+      "source": "guidelines/ACC-AHA-2020-valvular-heart-disease-guideline-Otto-Circulation-143-e72.pdf",
+      "locator": "PDF p. 69",
+      "firstSix": "Selected Factors That May Impact Shared",
+      "sha256": "6d1a64d3e1aa3bc84e385ec8583fd8ddd7ea869aaa74c951cf4f15fba1478668"
+    },
+    "study/75s/sentence/b4f80b443e6126d7ab5a@b4f80b443e6126d7ab5a823a4f4cd5fd68691bd52fa590fe1690e97f30ad4fd6": {
+      "source": "guidelines/ESC-EACTS-2025-valvular-heart-disease-guideline-Praz-EurHeartJ-46-4635.pdf",
+      "locator": "PDF p. 62",
+      "firstSix": "IIb C Transcatheter aortic valve implantation",
+      "sha256": "6c717c6df5963b478f7e67fbe0a94cb98498c8c119ddcea8212d98f3445bd8ce"
+    },
+    "study/75s/sentence/b58f5cb9c9f3a288178f@b58f5cb9c9f3a288178fc5d67df8a2d0791a9a62ff05882c6b0a19578285afdd": {
+      "source": "guidelines/AHA-2026-prevention-of-infective-endocarditis-wallet-card.pdf",
+      "locator": "PDF p. 2",
+      "firstSix": "50-1605A 1126 National Center 7272 Greenville",
+      "sha256": "b56c3bc8ffb5413f5b3ca1b8c77fd8478e057d8cd3693a3635ed36588305abcd"
+    },
+    "study/75s/sentence/c3643de45285b9184427@c3643de45285b91844279a41f530d5d4e2be8153036c2f497938b9e999514b3c": {
+      "source": "guidelines/ESC-EACTS-2025-valvular-heart-disease-guideline-Praz-EurHeartJ-46-4635.pdf",
+      "locator": "PDF p. 60",
+      "firstSix": "Recommendation Table 15 Recommendations for the",
+      "sha256": "b3a4bbac43ed536f9dd18d9514bbb55ad110fd15a2c2d12e8df8abfe56f7a5ee"
+    },
+    "study/75s/sentence/cc8be391f6c7b645185b@cc8be391f6c7b645185ba736decae2b9aeb57ec72c39c444573ca638488cf248": {
+      "source": "guidelines/ESC-EACTS-2025-valvular-heart-disease-guideline-Praz-EurHeartJ-46-4635.pdf",
+      "locator": "PDF p. 33",
+      "firstSix": "Meta-analyses of RCTs show a risk",
+      "sha256": "df98f3d2c3880c35ad0e7c5bcbf9f3bfbe47f6ffd27178fb6e153fc07804bef9"
+    },
+    "study/75s/sentence/cd99d5a14f2f6dd38c30@cd99d5a14f2f6dd38c304f8c3b0419e3f718c78adef8732381c5a313182532df": {
+      "source": "guidelines/ESC-EACTS-2025-valvular-heart-disease-guideline-Praz-EurHeartJ-46-4635.pdf",
+      "locator": "PDF p. 59",
+      "firstSix": "aInherited or acquired hypercoagulable state LV",
+      "sha256": "a9a823c2fd9fd099aef9d5c31f0b6a76970fcb30ebe79e439d81e85281a570c8"
+    },
+    "study/81s/row/9202e92ed1b594855711@19b75a118427c30a5a2c567734300a9ef6846cdcc2181dc63f773a8714b8fe20": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1263",
+      "firstSix": "Anorexia 67 Dietary counseling food fortification",
+      "sha256": "da93392bd96e3348f12f7215d0a541dc58600effd84391db49ad3389048328d6"
+    },
+    "study/81s/row/9202e92ed1b594855711@e1ca631f31e4bdd6f319d31ddc92e147bd6efea6d2b10d0275015b064818b79d": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1263",
+      "firstSix": "Anorexia 67 Dietary counseling food fortification",
+      "sha256": "da93392bd96e3348f12f7215d0a541dc58600effd84391db49ad3389048328d6"
+    },
+    "study/81s/sentence/47a8fc9424675d10cd3e@47a8fc9424675d10cd3e75a7dd60cfe58c6a10d8612e066c4197ce4a13dc9e6f": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1263",
+      "firstSix": "Anorexia 67 Dietary counseling food fortification",
+      "sha256": "da93392bd96e3348f12f7215d0a541dc58600effd84391db49ad3389048328d6"
+    },
+    "study/81s/sentence/6a8f9616dbbe1e80d7cc@6a8f9616dbbe1e80d7ccd11414556d43bc2649251c20a2c0faf37e47bbb7389b": {
+      "source": "Harrison 22e",
+      "locator": "p. 2259",
+      "firstSix": "This should not deter practitioners from",
+      "sha256": "fd2fa0e93452922a370cc7d09a931742fd337482a81996a7faf411768bc211d0"
+    },
+    "study/88s/row/532e75c0945806af1e3e@455493c3b13e448a96dc14d5bb0197929b042c267909b6f818bd6599253698ad": {
+      "source": "Harrison 22e",
+      "locator": "p. 642",
+      "firstSix": "Risk factors for adenocarcinoma include chronic",
+      "sha256": "d50157d5f5f210f80327b28ce6a5368578469219735c597b8a0cc02287c44d64"
+    },
+    "study/88s/row/532e75c0945806af1e3e@713d0a9d0dd0295e34a199d4240c64fe1c7f79e255ae1bd0c026864d202e2100": {
+      "source": "Harrison 22e",
+      "locator": "p. 642",
+      "firstSix": "The most established high-risk factors for",
+      "sha256": "f425da3444f74795c50e56fc5850538384a37e0ff715e6b8c19a0e38187c7ea5"
+    },
+    "study/88s/row/a4aee044fcd0dad50bd5@1085ce7b488bd2341a6885a101f317960236d7c8f5d3a89f970b8616c2653b96": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1391",
+      "firstSix": "Corticosteroids are a useful adjunct to",
+      "sha256": "032b131b20ed19f8a039af6cc43c80254ca8106c6e1d80f4c02dc66b61115cf6"
+    },
+    "study/88s/row/a4aee044fcd0dad50bd5@670fb4fe57a0f1a9bd11adbaee0e4ff3b261a8d0df1f746489a84c93aab962d4": {
+      "source": "subspecialty/2024a_key.pdf",
+      "locator": "PDF p. 1",
+      "firstSix": "2024",
+      "sha256": "6557739a67283a8de383fc5c0997fbec7c5721a46f28f3235fc9607598d9016b"
+    },
+    "study/88s/row/c9c2a15b7b028360a121@c9c2a15b7b028360a12179fc9a2da111b520743170167d4abc977dd91ab5e77f": {
+      "source": "Hazzard 8e",
+      "locator": "p. 164",
+      "firstSix": "The USPSTF and American Cancer Society",
+      "sha256": "a737ac09df11ae8d2da34ef7f7e70b20e17c73dca9efec38cfea45f3f0657e32"
+    },
+    "study/88s/sentence/50d6aec8361ae0f4f505@50d6aec8361ae0f4f505efe9a3a158c427ff7bc7c2fc811434179b4203579690": {
+      "source": "Hazzard 8e",
+      "locator": "p. 161",
+      "firstSix": "For women who have a life",
+      "sha256": "4cc4bccdb25c4d1698b68261c8573c55a37388ce5e2555114faea1093e720402"
+    },
+    "study/89s/row/bf189ee9c75715565aa9@59634cd4876704cab2bc826ddbf8d14042968d8d1757a6b31c1f5de625c40986": {
+      "source": "subspecialty/2025_key.pdf",
+      "locator": "PDF p. 1",
+      "firstSix": "2025",
+      "sha256": "b2b2f104d32c638903e151a9b20d6e27b41d8c0c84cf8458738f83ca2f1dd744"
+    },
+    "study/89s/row/bf189ee9c75715565aa9@ddc1ea7c50d3cf961a8dd3e522e4e2b6d0c6b489d20bbf8ba008cc653c1a03a6": {
+      "source": "Harrison 22e",
+      "locator": "p. 563",
+      "firstSix": "The latter causes chemical cystitis therefore",
+      "sha256": "2152ca37afed073af5209ff9c5ca6b5f95395a7aef8f8190fdac930ea83801c2"
+    },
+    "study/89s/row/bf189ee9c75715565aa9@e73ef48f840f1d9559a7ac78d5cc34a9eb7638d0d7ddbec2d8d3c2fbf1249941": {
+      "source": "Harrison 22e",
+      "locator": "p. 563",
+      "firstSix": "If severe the cystitis may be",
+      "sha256": "617b982efeedb52103552fff5edb278c67403f3831f00d98b02fb4ecb9728e39"
+    },
+    "study/89s/row/bf189ee9c75715565aa9@f3d543161415838049a663b09690226e68779fcf1172dd87ddd0ddb44a7583e3": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1404",
+      "firstSix": "TABLE 89-4 ENDOCRINE AND CYTOTOXIC AGENTS",
+      "sha256": "b6d9154c3e33273af9e88bcc02d9491035b437cd0fe9ae4dfe9b98609cbb5ac6"
+    },
+    "study/89s/sentence/0ef8e3fe71664a0db4a9@0ef8e3fe71664a0db4a9b9f1b30eca05303818d1334e150c622df784c324d328": {
+      "source": "Harrison 22e",
+      "locator": "p. 639",
+      "firstSix": "Some patients with favorable characteristics such",
+      "sha256": "5cc4398bbbd5b93c0c61441b0404f1ebe808055123891b8e83e8b79baf175ed6"
+    },
+    "study/89s/sentence/1bd01edaf405ec7985ac@1bd01edaf405ec7985acdfb4caf38c60652c4b1a01c4dbdfe87c6f3b29bb2fa3": {
+      "source": "Harrison 22e",
+      "locator": "p. 563",
+      "firstSix": "The latter causes chemical cystitis therefore",
+      "sha256": "2152ca37afed073af5209ff9c5ca6b5f95395a7aef8f8190fdac930ea83801c2"
+    },
+    "study/89s/sentence/205c3bb031d65fbd88d0@205c3bb031d65fbd88d085e1d05e91b85417dd1683ec314d60eb2d1dd4fe1c46": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1406",
+      "firstSix": "Patients felt to be at risk",
+      "sha256": "71e832cd30063b875d1eae5f2ecd8b3979cb10f796f836c2f4b14ca6975f1c2c"
+    },
+    "study/89s/sentence/57d61f7a91f07388184a@57d61f7a91f07388184a965cf3fad7765108836ddefc0690044a18ad68b8e14c": {
+      "source": "guidelines/FDA-label-Herceptin-trastuzumab-Genentech-openFDA.json",
+      "locator": "section: warnings_and_cautions",
+      "firstSix": "The highest absolute incidence occurs when",
+      "sha256": "7c18c2c834c8cb0405ccbf43da09089404e88e86fc16e82f6f8a5ce89be9225b"
+    },
+    "study/89s/sentence/706749f16aa6208522f0@706749f16aa6208522f0c0e1a3af2cb8c4afb9022ce655a95df7f6104f64f83e": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1404",
+      "firstSix": "TABLE 89-4 ENDOCRINE AND CYTOTOXIC AGENTS",
+      "sha256": "b6d9154c3e33273af9e88bcc02d9491035b437cd0fe9ae4dfe9b98609cbb5ac6"
+    },
+    "study/89s/sentence/97a630017935ee768782@97a630017935ee768782f1a115d767a642738594719fe0408761b3feb50ba8c5": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1404",
+      "firstSix": "TABLE 89-4 ENDOCRINE AND CYTOTOXIC AGENTS",
+      "sha256": "b6d9154c3e33273af9e88bcc02d9491035b437cd0fe9ae4dfe9b98609cbb5ac6"
+    },
+    "study/89s/sentence/f808a95e33713ccdf569@f808a95e33713ccdf56938c8bf358b98a3e6bea661869556462c2ee89cc6533a": {
+      "source": "Harrison 22e",
+      "locator": "p. 563",
+      "firstSix": "The latter causes chemical cystitis therefore",
+      "sha256": "2152ca37afed073af5209ff9c5ca6b5f95395a7aef8f8190fdac930ea83801c2"
+    },
+    "study/89s/sentence/fd6656fe3443e0565879@fd6656fe3443e056587954f5ab1bbbdbe53aff74360d088390e023314162be4b": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1406",
+      "firstSix": "Barriers to the treatment of breast",
+      "sha256": "84738a8809a57e0ad97b8a5971555950e4d4257fe3018ca9974731a396bc7699"
+    },
+    "study/90s/row/45ab5db80e0513c0d32c@4253d6d61bd3edb9b2fddd6a4d6357a82092d961d74f07743e85d56181795ea7": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1415",
+      "firstSix": "Prostate brachytherapy as monotherapy is indicated",
+      "sha256": "fd02c72e58831705a3cb3707b6bb67e246b22fcb7520d26146a5009ca705debb"
+    },
+    "study/90s/row/45ab5db80e0513c0d32c@bddc5d538f4863d1d902183d71999743ca5f923f63bb7bfc935c442f0b1e84cd": {
+      "source": "Harrison 22e",
+      "locator": "p. 700",
+      "firstSix": "Brachytherapy is well tolerated although most",
+      "sha256": "0c1f1148fecd73ffaf8989d32b05c0dda37e7f7cfce8dba74e9909830d006e7f"
+    },
+    "study/90s/row/45ab5db80e0513c0d32c@db8653a34d8ceb3cbdfa9bcf456e540a228101196483ba1ed8338203b739b247": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1415",
+      "firstSix": "Impotence occurs in as many as",
+      "sha256": "0ede2d456d7d5fe4a95acf419178035fa9ae07b03fc491797aaee2bda5ecdcb9"
+    },
+    "study/90s/row/45ab5db80e0513c0d32c@f6ee570ea3fdd03f36743c6e3f156630fc69c56004f702377cbb4c870a1809a8": {
+      "source": "Harrison 22e",
+      "locator": "p. 700",
+      "firstSix": "Higher complication rates are observed in",
+      "sha256": "894260071f662ebcb9a1a37825e5ae2501aad8347934c0363abc344957a14e56"
+    },
+    "study/90s/sentence/7d822056c2b29397a621@7d822056c2b29397a621c97d32712525ec2ab520c98d3da1c325742dd42e33ae": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1411",
+      "firstSix": "In the absence of definitive data",
+      "sha256": "66e97034939c4cf2df17fad28954ced045cfa8303db39a5d565bb7270a656115"
+    },
+    "study/90s/sentence/941ed2889064f17c9cc0@941ed2889064f17c9cc0fb2e2090c0a7b82aa843b61e8a1ebc987de3038949f4": {
+      "source": "guidelines/EAU-2026-prostate-cancer-ch6-treatment-web.html",
+      "locator": "section: 6.3.1.a. Watchful waiting",
+      "firstSix": "For patients with a life expectancy",
+      "sha256": "c1ffaba3f522bef3793941a12c6997f0fbf23af331ebbddb705a257e2be48ca2"
+    },
+    "study/H286s/sentence/5dfbc5c5b09aa378f1fa@5dfbc5c5b09aa378f1fa84a39470cec95c1670cd10499813fb61ecdeabb6693b": {
+      "source": "Harrison 22e",
+      "locator": "p. 2125",
+      "firstSix": "The appropriate duration of therapy is",
+      "sha256": "954fa0a960fdf4c4a02902eb6ff4fc35c8a35be34d0c76c691bad0ecdb944641"
+    },
+    "study/H286s/sentence/ea331c01b0198d5538e2@ea331c01b0198d5538e2ec88b8c5c4c1e69960a5668cc3b44d471d1321a38905": {
+      "source": "Harrison 22e",
+      "locator": "p. 2125",
+      "firstSix": "The appropriate duration of therapy is",
+      "sha256": "954fa0a960fdf4c4a02902eb6ff4fc35c8a35be34d0c76c691bad0ecdb944641"
+    },
+    "study/H286s/sentence/f90eee0edb872df1c3b8@f90eee0edb872df1c3b8d236cf7702bed0743eb971c201194a7351b67ab12448": {
+      "source": "Harrison 22e",
+      "locator": "p. 2123",
+      "firstSix": "Therapy consists of volume expansion to",
+      "sha256": "11e9d6fad9c52406c5bbc5ad23f6f2a9652d3eac645049c461b08a82c751006e"
+    },
+    "study/H49s/sentence/0391dbdcc475ce75ae61@0391dbdcc475ce75ae61e1e3170283aa3c3032d659e2f7da404d7f2df1cb9e04": {
+      "source": "Harrison 22e",
+      "locator": "p. 311",
+      "firstSix": "Patients suspected of having IBS should",
+      "sha256": "eae3129cc47598de2bbce011de2eed894f9d17ec1e86ac333a2adceac1381db1"
+    },
+    "study/H49s/sentence/2df65682c51fee4ba730@2df65682c51fee4ba73093d2f10f585cf5c731d501be3a7918cf42b566b01538": {
+      "source": "Harrison 22e",
+      "locator": "p. 306",
+      "firstSix": "TABLE 49-2 Association Between Pathobiology of",
+      "sha256": "90c2a25ce2bbdb825680f89def856ec14aee8a2d59906da9facd126cf37a0b8b"
+    },
+    "study/H49s/sentence/f7e3a5018d6fb3ee3877@f7e3a5018d6fb3ee3877221696b6a9849a27bdc009daa3ac58269dbf56ad932b": {
+      "source": "Harrison 22e",
+      "locator": "p. 311",
+      "firstSix": "Patients suspected of having IBS should",
+      "sha256": "eae3129cc47598de2bbce011de2eed894f9d17ec1e86ac333a2adceac1381db1"
     }
   },
   "corrections": {
@@ -23680,8 +24652,8 @@
       "issue": "r2-pg6#65/66/67/68/69/70"
     },
     "study/55s": {
-      "issue": "numbers-n1#3/35/36/37/38/39/40/112/113/114",
-      "change": "36615eef8f3e53c3a7199e1618f0f44e151588adae131adb77f50ea083b778c5"
+      "issue": "r2-pg1#39/40/41",
+      "change": "0f3f5efa2248eb9162905da1a80c47b7459b88990ae5cc48139d3eaa89ff926b"
     },
     "study/58s": {
       "change": "29eaf292ca39c2604c8501b2bd6f338f33a6adc6969ac3f16810cf52f1330786",
@@ -23720,8 +24692,8 @@
       "change": "b0cc5ea24a45fba37b67c0e3e079f32e06f08a35d0bf55edadb316c5b6948917"
     },
     "study/88s": {
-      "issue": "numbers-n1#140",
-      "change": "8ec745ec09f3a620e2b1a6486bda417aea3747762aaace5d13dd8762ef522d54"
+      "issue": "r2-pg1#48/49/50/51",
+      "change": "c7ce694c12337d01d1f976f665b447a70038997176cf066e07a8989ac32c4c49"
     },
     "study/94s": {
       "issue": "numbers-n1#75/76/141/142",
@@ -23992,12 +24964,12 @@
       "issue": "r2-pg4#74/r2-pg4#75"
     },
     "study/35s": {
-      "change": "8ce0f7c462117eeabe35f96e15dac496144890f2098ad183ac7257b9b7a0eff3",
-      "issue": "numbers-n2#23/94"
+      "issue": "r2-pg1#89/90",
+      "change": "f03789a069a63703a4966b0d5f47d19db6bb7c702729a53bdb211af19faa1e84"
     },
     "study/38s": {
-      "change": "e7d22d9cb9f8ca9783aee6a7eb334a4272c71c1da582cbf938c8eceff1b66698",
-      "issue": "numbers-n2#95"
+      "issue": "r2-pg1#92",
+      "change": "f611bf30b6b26fc3b5ca6bd2f1f34621f26e208f673fa03690a5faf6d00274b8"
     },
     "study/41s": {
       "change": "33e718ec5605f46406655f1fdb2b4e8ec1287ebe62c638474129960f2f1d6c3d",
@@ -24012,16 +24984,16 @@
       "issue": "numbers-n2#29/99/100/101"
     },
     "study/50s": {
-      "change": "3a463474c59d4692c3cad1814b26bde083bb885ed21e57ab165d08aa1e2d2db6",
-      "issue": "numbers-n2#30/31/102"
+      "issue": "r2-pg1#80/81",
+      "change": "c6aba4760dfbba329e72035f275ab78db2dcf6946fb68637804971829e8672c0"
     },
     "study/53s": {
       "change": "508ab680aa6fe817ac23f4dbe536b7cb1e97b479b524a54ae16c38ca8dec2e86",
       "issue": "r2-pg4#48/r2-pg4#49/r2-pg4#50"
     },
     "study/59s": {
-      "change": "9a09df15e259acefd5282a6d4ccab46999b3a5fafe3af5057c12ae93c78bc3d0",
-      "issue": "numbers-n2#38/41/42/106/107"
+      "issue": "r2-pg1#62",
+      "change": "f20baa8f80af7ac88e2a9ef0fadcdb362d998876959cf31d9270e15094b16ff0"
     },
     "study/62s": {
       "issue": "r2-pg9#27/29/30/31/32",
@@ -24084,8 +25056,8 @@
       "issue": "numbers-n2#154"
     },
     "study/H286s": {
-      "change": "92b004c5d451f7d19db86c41127984f5c4125becdba36de91f9273f1552b8bf5",
-      "issue": "numbers-n2#8"
+      "issue": "r2-pg1#85/86",
+      "change": "9814e18549fca770bdc538b785c84a39e9afe9110009e5dbe0c193e2ef46c739"
     },
     "study/H30s": {
       "change": "c963e755da342d89e578b7a924ee2086c53112694414080fca2eb81d042b0c8d",
@@ -24424,16 +25396,16 @@
       "issue": "r2-pg4#81/r2-pg4#82/r2-pg4#83"
     },
     "study/75s": {
-      "issue": "numbers-n3#98/99/100/101/102/103",
-      "change": "82ac61ec5ec649cbf93841f333f48143596e251347a2bd5473d9c33af4a8f945"
+      "issue": "r2-pg1#0/1/2/5/6/7/10/11/12/13/14/17/18/19/20/21/22/23/24/25",
+      "change": "c3902fbb2fc8201ae56328e6829a0902214904f933ba2faf02053e36df53e454"
     },
     "study/78s": {
       "issue": "numbers-n3#105/106/107",
       "change": "51510d8f31685d4fca05549b6639de663283ea3ce1336de505d1c554ac7e9128"
     },
     "study/81s": {
-      "issue": "numbers-n3#108/109/110/111/112/113",
-      "change": "1df454e526046d9b2b091cd8a5d2cff27f657ccd6b73023a49686608861ce313"
+      "issue": "r2-pg1#69/70/71/72",
+      "change": "84cc8303d9e767b6f8d75653adff4265984a4174e72a54ac66421b257726c947"
     },
     "study/84s": {
       "issue": "numbers-n3#114/115/116/117/118/119/120",
@@ -24444,8 +25416,8 @@
       "change": "df1b8531ea97e6b71d6ff1cf8a82d5fb5197aeffbac98808d8191e38dd79880f"
     },
     "study/90s": {
-      "issue": "numbers-n3#131/132/133/134",
-      "change": "d7b19fe67807679bdc35825e203c7530ee2365ef70b252ea5bfda9b9a749cd40"
+      "issue": "r2-pg1#64/65/66/67",
+      "change": "365bf01cb6168d0e89a4f10753b747d7677d8054d64c00e223bc411b61446585"
     },
     "study/93s": {
       "issue": "numbers-n3#135/136/137/138/139",
@@ -24508,8 +25480,8 @@
       "change": "a1b4b0c6741a8f5a9651ad9a1402d7d9e088b0a263b51d19816350d6bc317709"
     },
     "study/H49s": {
-      "issue": "numbers-n3#190/191",
-      "change": "09e4fca175e06718656ba6825a25e68bfcb4b9249f254c05ab3104a561b36333"
+      "issue": "r2-pg1#87/88",
+      "change": "e40f6915caf551e4467e759b034cd79ae573c2922701c9c87a4a952ca09e517b"
     },
     "study/H58s": {
       "issue": "numbers-n3#179/180",
@@ -25766,6 +26738,94 @@
     "study/H438s": {
       "issue": "r2-pg9#95",
       "change": "c3034064487f7597a84bc5b3616bd8e12c39f916d5077c5eeb024a1963efb961"
+    },
+    "flashcard/ch50-study-12": {
+      "issue": "r2-pg1#82",
+      "change": "880ef4d5295b432b2fba191f2da5cf75738a8da87bc11da85e57ed7f57fd7b03"
+    },
+    "flashcard/ch55-study-recall-10": {
+      "issue": "r2-pg1#44",
+      "change": "9d0a8a8b654557e210e4cca77e94026fe520ddbfd38a1bb8721707fefd288352"
+    },
+    "flashcard/ch55-study-recall-14": {
+      "issue": "r2-pg1#45",
+      "change": "43aa1a9edaee4c31e9404e1a45cffdde9d79c4c8ba9305136b802d99d41ad4bc"
+    },
+    "flashcard/ch55-study-recall-6": {
+      "issue": "r2-pg1#42",
+      "change": "aa8a2d054da983ce003fb469113b2544d8b519105d0b71f6ddbf344402452bcd"
+    },
+    "flashcard/ch55-study-recall-9": {
+      "issue": "r2-pg1#43",
+      "change": "13107e49446a5ee8f4d57bd3614d667570e0fe9d975fd0c535c5b06573611a36"
+    },
+    "flashcard/ch59-study-recall-10": {
+      "issue": "r2-pg1#60",
+      "change": "ff4ce571a81cd0961fbcef7ab72133670041f5a9d2bb412fffc38fbb89ad9c65"
+    },
+    "flashcard/ch59-study-recall-15": {
+      "issue": "r2-pg1#61",
+      "change": "1c920960d9f0674796bb9be10d1ee41c73e59c54f374efbc68229fa63a1d55fa"
+    },
+    "flashcard/ch59-study-recall-3": {
+      "issue": "r2-pg1#57",
+      "change": "a720ee01195b7b2d21873737b5109964f0ec9c24000f192e503cf19a9fbfb573"
+    },
+    "flashcard/ch59-study-recall-4": {
+      "issue": "r2-pg1#58",
+      "change": "6bfc0b5130339d9a1b837d265cfde9e334fac4cb3a4a2bef180d989d969b760d"
+    },
+    "flashcard/ch59-study-recall-5": {
+      "issue": "r2-pg1#59",
+      "change": "002add171eaf4181c5f82fc5976049f66f0c4a1f1ec95c1c5a81ffc8583b65d0"
+    },
+    "flashcard/ch75-study-recall-5": {
+      "issue": "r2-pg1#26",
+      "change": "fc6ee3dcf07d18ecb6a7c9b65384a677f408231c06f8f2e2e32fdf96910742c8"
+    },
+    "flashcard/ch81-study-recall-16": {
+      "issue": "r2-pg1#73",
+      "change": "dc71c90e3aaaacea3aa580eeb2d1685aa5d067be0226025d9e8447f346fc64f6"
+    },
+    "flashcard/ch88-study-recall-10": {
+      "issue": "r2-pg1#53",
+      "change": "578e4f3f484fbccc4220548ea1eb21ab1852e4c9b99b8454d22b34b6bbc32fcd"
+    },
+    "flashcard/ch88-study-recall-11": {
+      "issue": "r2-pg1#54/55",
+      "change": "a93633871fba884224c3f650ae45c81f4ec02c8c662db512987debde27fca9fd"
+    },
+    "flashcard/ch88-study-recall-7": {
+      "issue": "r2-pg1#52",
+      "change": "3479ba971b2318577fdab65febe2e1dd894ccd560548842796247e11f5f12c3a"
+    },
+    "flashcard/ch89-study-recall-11": {
+      "issue": "r2-pg1#38",
+      "change": "aa8509a9e06a94748bc1aff1da4aae7a776bcc1411e761820120fe607f552dde"
+    },
+    "flashcard/ch89-study-recall-7": {
+      "issue": "r2-pg1#35",
+      "change": "cf72e5cbe6e34f276ee3d4367243cdca92391f5c78f532e13f4f23d8687d0422"
+    },
+    "flashcard/ch89-study-recall-8": {
+      "issue": "r2-pg1#36",
+      "change": "0fd95ed97d235e458953e51d9b868d99553200137ad1058fa965075ee51cdf31"
+    },
+    "flashcard/ch89-study-recall-9": {
+      "issue": "r2-pg1#37",
+      "change": "85f1998d87a9b18daa39e2bd00190f6de6738ae31cbca167b2a2183736a693a1"
+    },
+    "flashcard/ch90-study-2": {
+      "issue": "r2-pg1#68",
+      "change": "6eaf95c9629036eecad4534a262bc336c096a2c0321e2900571a0b8d032717ff"
+    },
+    "study/39s": {
+      "issue": "r2-pg1#97",
+      "change": "6c56de1a7922a37ba5cbb3fcf830234d56e57692b31e5d29de9a572ea0860b93"
+    },
+    "study/89s": {
+      "issue": "r2-pg1#28/29/30/31/32/34",
+      "change": "3a4bb932b33fab79d5e9b8b3ab89f5a653d7b58904b3cb280af2dbf988c7aa47"
     }
   }
 }
