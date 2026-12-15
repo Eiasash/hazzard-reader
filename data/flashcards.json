@@ -12274,7 +12274,7 @@
     "id": "ch61-study-recall-3",
     "chapter": "61",
     "front": "How does nigrostriatal terminal loss in Parkinson disease differ from normal aging, and what do Braak stages 1–2, 3, and 5–6 represent?",
-    "back": "PD loses >60%–80% posterior-dorsal putamen terminals (aging: 0.5%–1%/yr diffuse); ascending Braak spread hits medulla/olfactory (1–2, premotor), nigra (3, motor), cortex (5–6, dementia). (p. 938)",
+    "back": "PD loses >60%–80% posterior-dorsal putamen terminals [p. 938]. Normal aging loses 0.5%–1% per year [p. 938]. Ascending Braak spread hits medulla/olfactory (stages 1–2, premotor) [p. 939]. Braak stage 3 involves the nigra (motor) [p. 939]. Cortical stages 5–6 correspond with cognitive impairment and dementia [p. 939].",
     "questionIds": [],
     "recallKeys": [
       "61s:recall-3"
@@ -12313,14 +12313,14 @@
     "id": "ch61-study-recall-6",
     "chapter": "61",
     "front": "What can dopamine transporter single-photon emission computed tomography (DaT SPECT) distinguish, and what can it not distinguish?",
-    "back": "DaT SPECT separates PD from essential tremor and drug-induced parkinsonism, not from PSP, MSA, or DLB, because all neurodegenerative parkinsonisms reduce striatal uptake. (p. 940)",
+    "back": "DaT SPECT separates PD from essential tremor and drug-induced parkinsonism [p. 941]. It does not separate PD from PSP, MSA, or DLB because all neurodegenerative parkinsonisms reduce striatal uptake [p. 940].",
     "questionIds": [],
     "recallKeys": [
       "61s:recall-6"
     ],
     "fromRecall": true,
-    "anchor": "p940",
-    "page": 940
+    "anchor": "p941",
+    "page": 941
   },
   {
     "id": "ch61-study-recall-7",
@@ -12352,20 +12352,20 @@
     "id": "ch61-study-recall-9",
     "chapter": "61",
     "front": "Why does Hazzard favor levodopa over dopamine agonists after age 70, and which adverse effects are more common with dopamine agonists?",
-    "back": "Levodopa is preferred over agonists after age 70 because agonists cause more hallucinations, confusion, psychosis, sleep attacks, somnolence, ankle edema, and impulse control disorders. (p. 943)",
+    "back": "Levodopa is preferred over agonists after age 70 because agonists cause more hallucinations, confusion, psychosis, sleep attacks, somnolence, ankle edema, and impulse control disorders [p. 944].",
     "questionIds": [],
     "recallKeys": [
       "61s:recall-9"
     ],
     "fromRecall": true,
-    "anchor": "p943",
-    "page": 943
+    "anchor": "p944",
+    "page": 944
   },
   {
     "id": "ch61-study-recall-10",
     "chapter": "61",
     "front": "How is levodopa wearing-off defined and treated, and how does management differ for peak-dose versus diphasic dyskinesia?",
-    "back": "Wearing-off (<6-hour dose) needs shorter intervals, entacapone 200 mg/MAO-B inhibitors, or duodenal infusion (≥6 doses); peak-dose dyskinesia needs lower doses/amantadine, unlike start/end leg diphasic. (p. 944)",
+    "back": "Wearing-off (<6-hour levodopa effect) needs shorter intervals or MAO-B inhibitors [p. 944]. Entacapone 200 mg can be taken with each levodopa dose [p. 944]. Refractory patients needing six or more doses may use duodenal infusion or DBS [p. 945]. Peak-dose dyskinesia improves with lower doses or adding amantadine, unlike start- and end-of-dose diphasic dyskinesia [p. 946].",
     "questionIds": [],
     "recallKeys": [
       "61s:recall-10"
@@ -12391,14 +12391,14 @@
     "id": "ch61-study-recall-12",
     "chapter": "61",
     "front": "Why should antimuscarinics be avoided after age 70, and what is the geriatric safety caveat for antidyskinetic amantadine?",
-    "back": "Avoid antimuscarinics >70 (cognition, hallucinations, gait freezing); renally cleared amantadine (300–400 mg/day) causes confusion, hallucinations, livedo, and edema, requiring ≥65 and renal dose reduction. [pp. 944, 947]",
+    "back": "Avoid antimuscarinics >70 (cognition, hallucinations, gait freezing) [p. 947]. Amantadine (300–400 mg/day) is often poorly tolerated in older adults due to mental adverse effects [p. 944].",
     "questionIds": [],
     "recallKeys": [
       "61s:recall-12"
     ],
     "fromRecall": true,
-    "anchor": "p944",
-    "page": 944
+    "anchor": "p947",
+    "page": 947
   },
   {
     "id": "ch61-study-recall-13",
@@ -13835,7 +13835,7 @@
     "id": "ch68-study-recall-5",
     "chapter": "68",
     "front": "Which unidimensional pain scale should be avoided in older adults, and which work in cognitive impairment?",
-    "back": "Avoid Visual Analog Scale; use IPT or CAS (both need vision), or PAINAD in severe dementia, because VAS has high failure rates. (p. 1059)",
+    "back": "Avoid Visual Analog Scale; use IPT or CAS (both need vision), or a nonverbal observational scale [p. 1059]. PAINAD is named for severe dementia [p. 1048].",
     "questionIds": [],
     "recallKeys": [
       "68s:recall-5"
@@ -13887,7 +13887,7 @@
     "id": "ch68-study-recall-9",
     "chapter": "68",
     "front": "Which two HLA (human leukocyte antigen) alleles should prompt genotype screening before starting carbamazepine, and why?",
-    "back": "HLA-B15:02 and HLA-A31:01: HLA-B15:02 predicts SJS/TEN (East, Southeast, South Asian; also oxcarbazepine), while HLA-A31:01 predicts broader carbamazepine hypersensitivity across ancestries. (p. 1065)",
+    "back": "Hazzard notes patients with either HLA-B1502 or HLA-A3101 (most common in South Asian ancestry) are at risk for severe skin reactions, so genotype screening may be indicated [p. 1065]. Per CPIC, HLA-B15:02 is strongly associated with greater SJS/TEN risk in patients treated with carbamazepine or oxcarbazepine. HLA-A31:01 is associated with greater risk of maculopapular exanthema, DRESS, and SJS/TEN with carbamazepine.",
     "questionIds": [],
     "recallKeys": [
       "68s:recall-9"
@@ -13952,7 +13952,7 @@
     "id": "ch68-study-recall-14",
     "chapter": "68",
     "front": "What response threshold supports radiofrequency denervation for facet or sacroiliac pain, and when is vertebral augmentation contraindicated?",
-    "back": "80% diagnostic-block pain relief supports denervation; vertebral augmentation is contraindicated with coagulopathy/anticoagulants, retropulsed burst fractures, or >66% height loss, and not routinely supported. (p. 1066)",
+    "back": "80% diagnostic-block pain relief supports denervation [p. 1066]. Vertebral augmentation is contraindicated with coagulopathy/anticoagulants, retropulsed burst fractures, or >66% height loss [p. 1066].",
     "questionIds": [],
     "recallKeys": [
       "68s:recall-14"
@@ -16279,7 +16279,7 @@
     "id": "ch83-study-recall-4",
     "chapter": "83",
     "front": "How does dietary protein restriction differ by CKD stage in Hazzard vs KDIGO 2024, and how is pre-dialysis hyperphosphatemia managed?",
-    "back": "Hazzard: 0.5–0.6 (0.3–0.4) g/kg/d in stages 4–5 may reduce ESKD progression, requiring monitoring against malnutrition (KDIGO 2024: 0.8 in G3–G5); treat phosphate with diet, binders, calcitriol. (p. 1280)",
+    "back": "Hazzard notes low-protein diets do not appear to reduce ESKD progression in nondiabetic CKD stage 3 or lower [p. 1280]. In CKD stages 4–5, low-protein (0.5–0.6 g/kg/day) or very low-protein (0.3–0.4 g/kg/day) diets may reduce ESKD progression [p. 1280]. Regular monitoring is required to prevent malnourishment [p. 1280]. KDIGO suggests maintaining protein intake at 0.8 g/kg/day in adults with CKD G3–G5. Hyperphosphatemia is managed with a low-phosphate diet, adding oral phosphate binders if diet fails [p. 1280]. Active vitamin D analogs such as calcitriol are reserved with great care for elevated PTH unresponsive to vitamin D due to hypercalcemia and hyperphosphatemia risk [p. 1280].",
     "questionIds": [],
     "recallKeys": [
       "83s:recall-4"

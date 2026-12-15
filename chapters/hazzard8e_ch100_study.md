@@ -330,7 +330,7 @@ The **1990 ACR criteria** (94% sensitivity, 91% specificity) classify GCA when a
 - Westergren ESR 50 mm/h or higher
 - Abnormal artery biopsy
 
-> Current practice (not the book): 2022 ACR/EULAR criteria require age ≥50 and ≥6 points. Biopsy or ultrasound halo scores +5; ESR ≥50 mm/h, CRP ≥10 mg/L, or sudden vision loss scores +3. Clinical or imaging items add +2.
+> Current practice (not the book): 2022 ACR/EULAR criteria require age ≥50 and ≥6 points. Biopsy or ultrasound halo scores +5; ESR ≥50 mm/h or CRP ≥10 mg/L (+3) and sudden visual loss (+3) are separate criteria. Clinical or imaging items add +2.
 
 ### Treatment and steroid-sparing therapy
 
@@ -364,7 +364,7 @@ Table 100-4 (p. 1604): how much each symptom, alone or combined, raises or lower
 
 ![Table 100-4: Likelihood ratios for single symptoms and in combination for giant cell arteritis (p. 1604)](hazzard8e_ch100_table-100-4_p1604.webp)
 
-<p class="section-sources">Sources: <a href="?chapter=100#p1603">Hazzard p. 1603–1606</a></p>
+<p class="section-sources">Sources: <a href="?chapter=100#p1603">Hazzard p. 1603–1606</a>; Ponte et al., <em>Ann Rheum Dis</em> 2022 (2022 ACR/EULAR GCA criteria)</p>
 
 ## Book quirks
 
@@ -536,13 +536,13 @@ Table 100-4 (p. 1604): how much each symptom, alone or combined, raises or lower
 | --- | --- | --- |
 | **Initial prednisone dose** | **12.5–25 mg/day** (lowest effective dose) | **15–20 mg/day** (or equivalent), tailored to relapse risk and comorbidities |
 | **Taper monitoring** | Guide by clinical symptoms rather than ESR alone | Individualize taper using symptoms, **ESR/CRP levels**, and steroid adverse effects |
-| **Biologic steroid-sparing therapy** | Not in Hazzard textbook text (added in current practice note) | **Sarilumab** (IL-6 blocker) approved for relapsing/refractory PMR or patients unsuitable for steroids |
+| **Biologic steroid-sparing therapy** | Discusses unapproved **tocilizumab** (IL-6 inhibitor) only case by case as second-line immunosuppression [<a href="?chapter=100#p1602">p. 1602</a>]; sarilumab not covered | **Sarilumab** (IL-6 blocker) approved for relapsing/refractory PMR or patients unsuitable for steroids |
 
 - **Imaging confirmation and prognosis:** Plain radiographs are normal in PMR, but **ultrasound and/or MRI** are increasingly used to support the diagnosis, most characteristically demonstrating **bilateral subacromial-subdeltoid bursitis** and **bilateral biceps tenosynovitis**. Overall life expectancy in PMR is essentially identical to the general population.
 - **Relapse predictors:** Higher relapse risk is associated with **female sex**, **elevated ESR (>40 mm/h)**, and **peripheral inflammatory arthritis**.
 - **Bone protection and steroid-sparing options:** Consider osteoporosis prophylaxis whenever prednisone is expected to be **≥7.5 mg/day for ≥3 months**. Before **sarilumab** was approved for refractory or relapsing PMR, **methotrexate** was the main steroid-sparing option, though efficacy data are heterogeneous.
 
-<p class="section-sources">Sources: Ham's 8e, pp. 422–425, 427</p>
+<p class="section-sources">Sources: <a href="?chapter=100#p1602">Hazzard p. 1602</a>; Ham's 8e, pp. 422–425, 427</p>
 
 ### Giant cell arteritis
 
