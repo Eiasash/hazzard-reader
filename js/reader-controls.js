@@ -1,0 +1,80 @@
+/* A list sits above the tab bar. Keep its current row visible without scrolling the page behind it. */
+window.HazzardControls=(()=>{
+  function reveal(sheet,current){
+    requestAnimationFrame(()=>{
+      if(!sheet.open&&!sheet.matches(':popover-open'))return;
+      let row=current||sheet.querySelector('[aria-current]:not([aria-current=false])');
+      if(!row?.getClientRects().length)row=row?.closest('.section-group')?.querySelector('.section-group-head');
+      const list=sheet.querySelector('.sheet-list:not([hidden])');
+      if(!row||!list?.contains(row))return;
+      const r=row.getBoundingClientRect(),b=list.getBoundingClientRect();
+      if(r.top<b.top||r.bottom>b.bottom)list.scrollTop+=r.top-b.top-(b.height-r.height)/2;
+    });
+  }
+  function sheet(title,name='',dialog=document.createElement('dialog')){
+    const header=document.createElement('header');
+    const heading=document.createElement('strong'),close=document.createElement('button');
+    dialog.classList.add('list-sheet');if(name)dialog.classList.add(name);
+    dialog.setAttribute('aria-label',title);
+    if(dialog.localName==='dialog')dialog.setAttribute('closedby','any');
+    header.className='sheet-head';heading.textContent=title;
+    close.type='button';close.dataset.close='';close.className='sheet-close';
+    close.setAttribute('aria-label','Close');close.textContent='×';
+    if(dialog.hasAttribute('popover')){
+      close.setAttribute('popovertarget',dialog.id);close.setAttribute('popovertargetaction','hide');
+      if(dialog.lang==='he')close.setAttribute('aria-label','סגירה');
+    }else close.onclick=()=>dialog.close();
+    header.append(heading,close);dialog.prepend(header);
+    return dialog;
+  }
+  function show(dialog,current){
+    if(!dialog.open)dialog.show();
+    reveal(dialog,current);
+  }
+  // Retain the native value, option semantics and keyboard shortcuts.
+  // A tap or Open key uses the same list as the chapter and question menus.
+  function choose(select){
+    if(select.disabled||!select.options.length)return;
+    const title=select.getAttribute('aria-label')||'Choose';
+    const dialog=sheet(title,'reader-options'),list=document.createElement('div');
+    select.focus({preventScroll:true});
+    list.className='sheet-list';
+    for(const option of select.options){
+      if(option.hidden)continue;
+      const row=document.createElement('button');
+      row.type='button';row.className='sheet-row';row.dir='auto';
+      row.textContent=option.text;row.disabled=option.disabled;
+      if(option.selected)row.setAttribute('aria-current','true');
+      row.onclick=()=>{
+        dialog.close();
+        select.selectedIndex=option.index;
+        select.dispatchEvent(new Event('change',{bubbles:true}));
+      };
+      list.append(row);
+    }
+    dialog.append(list);document.body.append(dialog);
+    dialog.onclose=()=>{
+      if(document.activeElement===document.body&&select.isConnected)select.focus({preventScroll:true});
+      dialog.remove();
+    };
+    show(dialog);
+  }
+  for(const type of ['mousedown','click','keydown'])document.addEventListener(type,e=>{
+    const select=e.target.closest?.('select:not([multiple])');
+    if(!select||select.size>1||e.defaultPrevented)return;
+    if(type==='keydown'&&!(e.key==='Enter'||e.key===' '||e.key==='F4'||e.altKey&&e.key==='ArrowDown'))return;
+    if(type!=='keydown'&&e.button!==0)return;
+    e.preventDefault();
+    if(type!=='mousedown')choose(select);
+  });
+  document.addEventListener('click',event=>{
+    if(event.target.closest?.('#appTabs'))for(const d of document.querySelectorAll('dialog[open].list-sheet:not(#panel)'))d.close();
+  },true);
+  // Keep the tab strip operable under the two reading viewers. Their own
+  // Close and cancel handlers still restore the exact reading position.
+  function viewer(dialog){
+    dialog.setAttribute('closedby','closerequest');
+    dialog.show();
+  }
+  return {sheet,show,reveal,viewer};
+})();

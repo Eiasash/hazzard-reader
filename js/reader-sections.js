@@ -236,7 +236,7 @@ window.HazzardSections = (() => {
       const item = existing.get(row.heading.id) || document.createElement('li');
       const button = item.querySelector('button') || document.createElement('button');
       const name = document.createElement('bdi');
-      name.textContent = row.title;
+      name.textContent = row.heading.id==='hams-8e'?"Ham's":row.title;
       const isHe = copyLang === 'he' || /^[^A-Za-z]*[\u05d0-\u05ea]/.test(row.title);
       button.type = 'button';
       button.dir = isHe ? 'rtl' : 'auto';
@@ -275,7 +275,7 @@ window.HazzardSections = (() => {
         kid.button.removeAttribute('dir');
         nested.append(kid.item);
       }
-      head.append(toggle, button);
+      head.append(button, toggle);
       item.className = 'section-group';
       item.dataset.groupKey = key;
       item.replaceChildren(head, nested);
@@ -495,7 +495,7 @@ window.HazzardSections = (() => {
         if(item.top<=scrollY+lead)leading=item.row;
         break;
       }
-      const selected=leading||previous,active=selected?selected.title:'In this chapter';
+      const selected=leading||previous||cachedOffsets[0]?.row,active=selected?selected.title:'In this chapter';
       const headingId=selected?.heading?.id||null;
       if(headingId!==activeHeadingId)markActiveButtons(headingId);
       const description='Sections · '+active;
@@ -518,12 +518,10 @@ window.HazzardSections = (() => {
       const syncOnSheetOpen = () => {
         const openNow = !!panelEl?.open && panelEl.dataset.currentPane === 'contents';
         if (openNow && !wasContentsOpen) {
-          queue();
+          invalidate();
+          update();
           applyGroups(picker);
-          requestAnimationFrame(() => {
-            const activeBtn = picker.querySelector('.reader-section-link.is-active');
-            if (activeBtn) activeBtn.scrollIntoView({block: 'nearest'});
-          });
+          HazzardControls.reveal(panelEl);
         }
         wasContentsOpen = openNow;
       };

@@ -89,18 +89,6 @@ body :is(#reader #copy,#panel #cramBody,#panel #revisionCards,#tableViewer)
   padding-inline:4px;min-inline-size:44px!important;min-block-size:44px!important;
   font:500 var(--type-small)/1.4 var(--ui)!important;text-decoration:underline;text-underline-offset:.16em;
 }
-body :is(#reader #copy,#panel #cramBody,#panel #revisionCards,#tableViewer)
-  :is(a.reading-asked,.exam-evidence>button.exam-count-toggle) {
-  display:inline-flex;align-items:center;justify-content:center;vertical-align:middle;box-sizing:border-box;
-  min-inline-size:var(--tap-min,44px)!important;min-block-size:var(--tap-min,44px)!important;
-  width:auto;height:auto;margin:0;margin-inline-start:.35em;padding:0 .45em;
-  border:solid transparent;border-width:10px 0;border-radius:12px/22px;background:var(--soft) padding-box;
-  color:var(--muted);font:500 var(--type-small)/1.35 var(--ui)!important;text-decoration:none;white-space:nowrap;
-}
-body :is(#reader #copy,#panel #cramBody,#panel #revisionCards,#tableViewer)
-  :is(a.reading-asked,.exam-evidence>button.exam-count-toggle):is(:hover,:focus-visible) {
-  text-decoration:underline;text-underline-offset:.16em;
-}
 body :is(#reader #copy,#mcqViewport,#tableViewer) :is(h1,h2,h3,h4,h5,h6,th,td) .study-abbr {font:inherit!important}
 body #reader #copy [data-repeated-table-title]:not(:has([data-mark-key])) {display:none}
 
@@ -142,22 +130,6 @@ body #panel[open][data-primary=true][data-current-pane=tools] [data-pane=tools]
   align-items:center;
   min-block-size:44px;
   color:var(--accent);
-}
-/* One quiet switch for every choice group: plain words, the chosen one bold and underlined. */
-.choice-chips,
-#panel .settings-controls :is(#sizeChoices,#themeChoices,#fontChoices) {
-  display:flex;flex-wrap:wrap;align-items:center;gap:2px 10px;padding:0;border:0;border-radius:0;background:none;
-}
-body :is(#mcqViewport,#statsViewport,#reader,#library,#flashcardView,#panel)
-  :is(.choice-chips,.sim-nav-filters,.collection-head nav,#sizeChoices,#fontChoices,#themeChoices) :is(button,a) {
-  box-sizing:border-box;flex:0 0 auto;inline-size:auto;max-inline-size:100%;min-inline-size:var(--tap-min,44px)!important;
-  min-block-size:var(--tap-min,44px)!important;min-height:0;padding:0 6px;border:0;border-radius:0;
-  background:none;box-shadow:none;color:var(--muted);font:400 var(--type-control)/1.2 var(--ui);
-  white-space:nowrap;overflow-wrap:normal;word-break:normal;
-}
-body :is(#mcqViewport,#statsViewport,#reader,#library,#flashcardView,#panel)
-  :is(.choice-chips,.sim-nav-filters,.collection-head nav,#sizeChoices,#fontChoices,#themeChoices) :is(button,a):is([aria-pressed=true],[aria-current=page],[aria-expanded=true]) {
-  background:none!important;color:var(--ink)!important;font-weight:700;box-shadow:inset 0 -2px currentColor!important;
 }
 body #panel .settings-row:is(a,button),
 body #reader .reading-finished .reading-end-link {
