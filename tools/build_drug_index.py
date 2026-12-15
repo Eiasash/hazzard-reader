@@ -522,6 +522,24 @@ def display_quote(item,text):
     return text
 
 
+def display_passage(text, section=None):
+    """Remove the heading run into a sentence by the page text layer."""
+    # Subheadings can differ from the parent section, including short forms
+    # and multi-word names. Keep the sentence's spelling and punctuation.
+    duplicate=re.match(r'^(.+?)\s+(?=\1\b)',text,re.I)
+    if duplicate:
+        return text[duplicate.end():]
+    # A section already appears above the excerpt. Keep it if it also
+    # supplies the opening subject of the sentence.
+    if section and text.startswith(section+' '):
+        body=text[len(section):].lstrip()
+        if body.startswith('· '):
+            return body[2:]
+        if body[:1].isupper():
+            return body
+    return text
+
+
 def quote_key(source):
     return blake2s(json.dumps([source['chapter'],source['page'],source['quote']],
                               ensure_ascii=False).encode(),digest_size=10).hexdigest()
@@ -988,8 +1006,10 @@ def build(destination=None, audit=None, book=None):
                 if read['kind']=='chapter':
                     complete=whole_passage(excerpt,read['chapter'],read['page'],passage['sourceType'])
                     if complete:
-                        if complete!=excerpt and 'target'in passage:passage['target'].setdefault('excerpt',excerpt)
-                        passage['excerpt']=complete
+                        passage['excerpt']=display_passage(complete, passage['section'])
+                        # Link offsets point into the original page, including its heading.
+                        if passage['excerpt']!=excerpt and 'target' in passage:
+                            passage['target'].setdefault('excerpt',excerpt)
                     else:
                         passage['sourceLocator']=True
                         plates=page_art.get((read['chapter'],read['page']),[])
@@ -1038,7 +1058,8 @@ def build(destination=None, audit=None, book=None):
                 passage.pop('target',None)
                 raw_tnum=table['table'].split('_table')[-1].split('_')[0]
                 passage['section']='Table '+('59-7' if raw_tnum.lower()=='59-x' else raw_tnum)
-                passage['sourceType']='table';passage['excerpt']=table['entries'][item['name']]
+                passage['sourceType']='table'
+                passage['excerpt']=display_passage(table['entries'][item['name']],passage['section'])
                 passage['sourceLocator']=True;passage['pageArt']=[table['table']]
                 if passage['chapter'] not in selected:selected[passage['chapter']]=passage
                 else:passage['_duplicateTableRow']=True
@@ -1053,7 +1074,7 @@ def build(destination=None, audit=None, book=None):
                     evidence_errors.append((item['name'],source['page'],source['quote'],'printed quote not verified'))
                     continue
                 sources.append({'chapter':source['chapter'],'page':source['page'],'anchor':anchors.get((source['chapter'],source['page']),''),
-                                'quote':display_quote(item,verified or clean(source['quote'])),**({'image':image} if image else {})})
+                                'quote':display_passage(display_quote(item,verified or clean(source['quote']))),**({'image':image} if image else {})})
                 continue
             needle=norm(clean(source['quote']))
             found=[b for b in by_chapter[source['chapter']] if needle in b['normalized'] and b['kind']=='chapter']
@@ -1065,7 +1086,7 @@ def build(destination=None, audit=None, book=None):
             b=found[0]
             page=source.get('page',b['page'])
             verified=checked_quote(b['text'],source['quote']) or clean(source['quote'])
-            sources.append({'chapter':source['chapter'],'anchor':anchors.get((source['chapter'],page),''),'page':page,'quote':display_quote(item,verified),
+            sources.append({'chapter':source['chapter'],'anchor':anchors.get((source['chapter'],page),''),'page':page,'quote':display_passage(display_quote(item,verified)),
                             **({'image':b['image']} if b.get('image') else {})})
         bank_sources=[]
         stale_practice_sources=[]

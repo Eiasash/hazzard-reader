@@ -208,7 +208,6 @@ button.tip:active{background:var(--tint)}
 /* Dark phone settings need readable captions even at the smallest text size. */
 :root[data-theme=dark] {
   --chrome:max(13px,calc(var(--type-body) * .8));
-  --citation-size:max(13px,.65em);
 }
 :root[data-theme=dark] :is(.meta,.eyebrow,.book-caption,.sim-meta,.mcq-source-row,figcaption) {
   font-weight:400;
@@ -218,10 +217,6 @@ button.tip:active{background:var(--tint)}
   .memory-aid-source,.chapter-byline,.source-line,.law-source-questions-line,.drug-row-caption,
   .drug-class,.drug-body small,.drug-entry>summary small,#drugStatus
 ) {font-weight:400}
-:root[data-theme=dark] :is(#copy,#cramBody,#revisionCards,#mcqViewport) :is(
-  .inline-cite-group,.study-source-cite,.memory-aid-source,.study-tested-line
-) :is(a[href],.study-source-cite,.cite-token) {font-size:inherit}
-
 :root[data-theme=dark] :is(#library #chapterRows .chapter-p005-note,#panel .meta,
   #copy .read-editorial-notes,#panel .cram-rank) {
   font-weight:400!important;

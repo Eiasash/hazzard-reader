@@ -39,7 +39,7 @@
 @media (width < 700px) {
   :root {--fs:.8125}
   :root[data-text-size=medium]{--fs:.9375}
-  :root[data-text-size=large]{--fs:1.0625}
+  :root[data-text-size=large]{--fs:1.125;--reading-leading:1.5;--reading-gutter:16px}
 }
 body,input,select,textarea,button,table{font-family:var(--ui)}
 /* No pull-to-refresh: an accidental pull never reloads a question set or wipes a note being typed. */

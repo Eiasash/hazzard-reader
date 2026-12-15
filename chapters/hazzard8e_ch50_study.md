@@ -164,7 +164,11 @@ Over the past decade, basic mobility disability declined in adults aged >85. Art
 
 Difficulty walking 2 km or climbing one flight of stairs doubles 8-year mortality. Mortality risk rises even further with physical inactivity. Even without self-reported limits, gait speed `<1.0 m/s` increases mortality risk.
 
-A `0.1 m/s` decline over 1 year doubles 5-year mortality. Conversely, a `0.1 m/s` improvement over 1 year lowers 8-year mortality by 40%. In a pooled analysis of 34,485 community-dwelling older adults, each `0.1 m/s` faster gait was associated with 12% lower mortality (hazard ratio [HR] 0.88).
+A `0.1 m/s` decline over 1 year doubles 5-year mortality. Conversely, a `0.1 m/s` improvement over 1 year lowers 8-year mortality by 40%.
+
+Hazzard reports **13% lower mortality** for each 0.1 m/s faster gait. [<a href="?chapter=50#p746">p. 746</a>]
+
+**Studenski and colleagues (JAMA, external).** In a pooled analysis of 34,485 community-dwelling older adults, each `0.1 m/s` faster gait was associated with 12% lower mortality (hazard ratio [HR] 0.88).
 
 Poor performance in nondisabled adults >70 predicts incident activities of daily living (ADLs) and mobility disability. It also predicts nursing home placement and doubles 4-year hospitalization risk, mainly for:
 

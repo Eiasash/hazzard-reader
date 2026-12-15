@@ -36,8 +36,11 @@ ROOT = Path(__file__).resolve().parents[1]
 REPO = os.environ.get("HAZZARD_CHAPTERS") or str(ROOT / "chapters")
 
 
+MANIFEST = json.loads((ROOT / "manifest.json").read_text(encoding="utf-8"))
+
+
 def load_chapters():
-    manifest = json.loads((ROOT / "manifest.json").read_text(encoding="utf-8"))
+    manifest = MANIFEST
     by_num = {str(c["number"]): c["file"] for c in manifest["chapters"] if c.get("file")}
     pairs = []
     for c in manifest["chapters"]:
@@ -88,6 +91,29 @@ def page_buckets(src_text):
         buckets.setdefault(page, "")
         buckets[page] += src_text[start:end]
     return buckets
+
+PRINTED_LINK = re.compile(r"\?chapter=(\d+)#p(\d+)\b")
+
+
+def check_printed_links():
+    """A cross-chapter citation must land on an actual printed anchor in its destination."""
+    files = {str(c["number"]): c["file"] for c in MANIFEST["chapters"] if c.get("file")}
+    pages = {num: set(PAGE_ANCHOR_RE.findall((Path(REPO) / filename).read_text(encoding="utf-8")))
+             for num, filename in files.items() if num.isdigit()}
+    checked, broken = 0, []
+    for filename in files.values():
+        path = Path(REPO) / filename
+        if not path.is_file():
+            broken.append(f"{filename}: missing source")
+            continue
+        for line_no, line in enumerate(path.read_text(encoding="utf-8").splitlines(), 1):
+            for match in PRINTED_LINK.finditer(line):
+                chapter, page = match.groups()
+                checked += 1
+                if page not in pages.get(chapter, ()):
+                    broken.append(f"{filename}:{line_no}: no printed page at {match[0]}")
+    return checked, broken
+
 
 def normalize_num(tok):
     return tok.replace(",", "")
@@ -176,6 +202,10 @@ def check_chapter(num, src_file, study_file):
     return {"chapter": num, "checked": checked, "misses": misses, "n_misses": len(misses)}
 
 if __name__ == "__main__":
+    links, broken = check_printed_links()
+    print(f"Printed page links: {links} checked, {len(broken)} missing")
+    for error in broken:
+        print(error)
     results = [check_chapter(*c) for c in CHAPTERS]
     total_checked = sum(r.get("checked", 0) for r in results)
     total_misses = sum(r.get("n_misses", 0) for r in results)
@@ -189,3 +219,6 @@ if __name__ == "__main__":
         for miss in r["misses"]:
             print(f"    MISS: bold={miss['bold']!r} cited_page=p{miss['cited_page']} numbers={miss['numbers']}")
     json.dump(results, open(os.path.join(os.path.dirname(__file__), "verify_results.json"), "w", encoding="utf-8"), indent=2)
+    if broken or any(r.get("error") for r in results):
+        sys.exit("Printed page links or source files FAIL")
+    print("Printed page links PASS")

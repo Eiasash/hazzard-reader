@@ -38,7 +38,7 @@ body #panel[open][data-primary=true] > [data-pane=notebook]:not([hidden]) {paddi
   & .nb-list {list-style:none;margin:0;padding:0}
   & .nb-list>li {margin:0;padding:0;list-style:none}
   & .nb-list>li+li {border-top:var(--nb-rule)}
-  & .nb-item {display:grid;grid-template-columns:minmax(0,1fr) 36px;align-items:start;gap:2px;padding:9px 0}
+  & .nb-item {display:grid;grid-template-columns:minmax(0,1fr) var(--tap-min);align-items:start;gap:2px;padding:9px 0}
   & .nb-highlight {border-left:4px solid var(--nb-colour,var(--rule));padding-left:10px;padding-block:0;margin-block:10px}
   & .nb-item .nb-link {
     box-sizing:border-box;display:block;min-inline-size:0;min-block-size:36px;
@@ -52,9 +52,7 @@ body #panel[open][data-primary=true] > [data-pane=notebook]:not([hidden]) {paddi
   & .nb-typed-note {color:var(--accent);white-space:pre-line;margin-top:4px}
   & .nb-source {color:var(--muted);font-size:var(--type-label);margin-block-end:3px}
   & .nb-row-actions {
-    --control-hit-height:36px;--control-hit-width:36px;display:grid;place-items:center;
-    box-sizing:border-box;inline-size:36px;min-inline-size:36px;block-size:36px;
-    min-block-size:36px;padding:0;border:0;background:none;color:var(--muted);
+    display:grid;place-items:center;box-sizing:border-box;padding:0;border:0;background:none;color:var(--muted);
   }
   & .nb-row-actions .ic {height:17px;width:17px}
   & .nb-row-actions:is(:hover,:focus-visible) {background:var(--soft);color:var(--accent)}

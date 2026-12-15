@@ -10758,29 +10758,6 @@
           }
         ],
         "revisionGroup": "Recovery, rehabilitation and complications"
-      },
-      {
-        "title": "Barthel vs FIM",
-        "mnemonic": "Barthel = Body can do; FIM = Family burden of care.",
-        "page": "Cournan 2011, pp. 111–117",
-        "groups": [
-          {
-            "title": "",
-            "items": [
-              "Exam link (2021): read motor and cognitive subscores separately; transfers at 6 with problem solving at 2 still need supervision.",
-              "Trap: FIM scores the lowest performance across shifts; one bladder accident alone scores 5, but total staff cleanup scores 1."
-            ]
-          }
-        ],
-        "source": "Cournan M, Rehabil Nurs 2011; FIM training manual 2012",
-        "tested": [
-          {
-            "sitting": "2021-Dec",
-            "number": 56,
-            "questionId": "mcq-d77dd3b1ab1dbb492058f5df"
-          }
-        ],
-        "revisionGroup": "Recovery, rehabilitation and complications"
       }
     ],
     "54s": [
@@ -10965,11 +10942,13 @@
             "title": "",
             "items": [
               "Exam link (2020): the Barthel Index cannot show the supervision a patient needs; the Functional Independence Measure (FIM) scores it.",
-              "Scores that move without the patient changing: a night no-lift supervision policy drops an independent patient to 5; one urine spill before discharge leaves bladder at 1; fewer than 4 stairs scores 1."
+              "A transfer score of 6 with problem solving at 2 still calls for supervision.",
+              "Night supervision can cap walking at 5. Fewer than 4 stairs scores 1.",
+              "For bladder management, use the lower of the assistance and accident scores. One spill in 7 days scores 5 for frequency. Doing less than 25% of bladder tasks over 3 days scores 1 for assistance."
             ]
           }
         ],
-        "source": "Cournan M. Rehabil Nurs. 2011;36(3):111–117; FIM training manual (IRF-PAI), 2012.",
+        "source": "Cournan, Rehabil Nurs 2011, pp. 112–115. IRF-PAI training manual 2012, pp. III-25–28, III-41 and III-45.",
         "tested": [
           {
             "sitting": "2026-Jun",

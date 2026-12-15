@@ -5,8 +5,8 @@ window.HazzardCreateNotebook=reader=>{
     chapterHeader,chapterMarkUnits,colourLabel,loadNotebookChunks,macroYield,markColours,matchUnitEntries,
     notebookBaseChapter,notebookElement:el,notebookQuestionGroup,notebookStatus,notebookTitle,
     paintTableBookmarks,panel,readingJSON,registerUnits,removals,resolveRangeInIndex,
-    resyncHighlights,router,scrollPositions,showTable,smoothPageMarkers,
-    syncBookmark,tableById,tableDisplayTitle,viewport,writeHighlights,writeJSON}=reader;
+    resyncHighlights,router,scrollPositions,smoothPageMarkers,
+    syncBookmark,tableDisplayTitle,viewport,writeHighlights,writeJSON}=reader;
   const pane=$('[data-pane="notebook"]'),host=$('#notebookChapterList'),search=$('#notebookSearch'),
     colours=$('#notebookColour'),modes=$('#notebookFilters'),status=$('#notebookSearchStatus'),
     empty=$('#notebookEmpty'),notice=$('#notebookLoadNotice'),undo=$('#notebookUndo');
@@ -360,18 +360,9 @@ window.HazzardCreateNotebook=reader=>{
     if(event.button!==0||event.metaKey||event.ctrlKey||event.shiftKey||event.altKey)return;
     event.preventDefault();
     rememberNotebookRow(row,r);
-    if(r.kind==='table'){
-      const bm=r.item,chapter=new URLSearchParams(bm.route).get('chapter');
-      if(chapter==='bank'||HazzardStorage.readingChapterId(chapter)){
-        const url=new URL('?'+bm.route+'#table-at-'+bm.tableId,location.href);
-        router.go(url.href).then(()=>{
-          if(location.href!==url.href)return;
-          const table=tableById(reader.mcq?.active?$('#mcqViewport'):reader.copy,bm.tableId);
-          if(!table)return;
-          if(table.matches('img'))reader.openZoom(table);else showTable(table);
-        });
-      }else router.go(href,{state:{fromTableNotebook:true}});
-    }else router.go(href);
+    // A saved table already has a viewer route. Keep its one parent entry,
+    // including the row and filter, for Back, Close and Forward.
+    router.go(href,r.kind==='table'?{state:{fromTableNotebook:true}}:{});
   }
 
   function changed(){

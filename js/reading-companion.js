@@ -2,6 +2,7 @@
 window.HazzardRouter=(()=>{
   let activate,leave,capture,tail=Promise.resolve(),generation=0,traversing=false,failedURL='';
   let rendering=false,supersedeLoad;
+  const summaryOnly=new Set();
   const TRAIL_KEY='hazzard-nav-trail:'+location.pathname;
   const MAX_ENTRIES=100;
   function makeId(){return 't'+Date.now().toString(36)+Math.random().toString(36).slice(2,7);}
@@ -37,6 +38,15 @@ window.HazzardRouter=(()=>{
       if(url.searchParams.get('queue')==='today')url.searchParams.delete('queue');
     }
     const params=url.searchParams;
+    const chapter=params.get('chapter');
+    if(summaryOnly.has(chapter))params.set('chapter',chapter+'s');
+    // Old bookmarks used an intermediate chapter stop before the viewer.
+    const legacyTable=chapter&&/^#table-at-([\w-]+)$/.exec(url.hash);
+    if(legacyTable&&!params.has('table')&&!params.has('printedTable')){
+      params.set('savedTable',legacyTable[1]);
+      url.hash='';
+    }
+    if(!params.size&&['#flags','#missed','#changed'].includes(url.hash))params.set('chapter','bank');
     if(params.get('chapter')==='bank'){
       params.delete('redo');
       if(!params.has('q')&&!params.has('session')){
@@ -292,7 +302,9 @@ window.HazzardRouter=(()=>{
     traversing=true;
     history.forward();
   }
-  function start(onRoute,onLeave,onCapture,resumeParent){
+  function start(onRoute,onLeave,onCapture,resumeParent,chapters=[]){
+    const ids=new Set(chapters.map(c=>String(c.number)));
+    for(const id of ids)if(/^H\d+s$/.test(id)&&!ids.has(id.slice(0,-1)))summaryOnly.add(id.slice(0,-1));
     activate=onRoute;leave=onLeave;capture=onCapture;
     ensureInitialEntry();
     // A new browser process can restore a deep screen without its Back trail.
