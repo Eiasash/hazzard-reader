@@ -59,9 +59,9 @@ Overscreening causes net harm from diagnostic cascades and overtreatment. Offer 
 | Breast | Biennial mammography at ages **50–74** for average-risk women |
 | Colorectal | Annual fecal occult blood testing (FOBT) from age **50 to 75**; refer positive tests for colonoscopy |
 | Lung | Low-dose computed tomography (LDCT) for high-risk current and former heavy smokers: in the health basket at ages 65–74 from September 2025, expanding to **60–74** in 2026 |
-| Prostate | No routine population PSA screening; discuss individual and family risk, potential benefit, and biopsy or overtreatment harms before testing |
+| Prostate (book guidance, not Israeli MoH) | Discuss PSA screening individually at ages 55–69 with life expectancy >10–15 years; avoid routine screening >70 years |
 
-Sources: MoH older-adult periodic checkups page (2026); TIGAR pilot report, Lung Cancer 2026.
+Sources: MoH older-adult periodic checkups page (2026); TIGAR pilot report, Lung Cancer 2026; Hazzard Ch. 11 p. 164 (prostate).
 
 ### Initial presentation and diagnostic delay
 
@@ -82,7 +82,7 @@ Stage at presentation shows no uniform direction across malignancies. Likewise, 
 | Thyroid cancer | Appears more aggressive partly because **anaplastic carcinoma** forms a larger share |
 | Breast, uterine, and cervical cancers | Breast tumors are more often **estrogen receptor (ER)-positive** with slower doubling times, yet survival is lower; uterine and cervical cancers may present later |
 | Prostate cancer | Undisputed risk factors are older age, African-American race, and positive **family history** |
-| Esophageal cancer | Adenocarcinoma arises from chronic reflux via **Barrett esophagus**; alcohol and tobacco drive squamous cell carcinoma |
+| Esophageal cancer (Harrison) | Adenocarcinoma arises from chronic reflux esophagitis via **Barrett esophagus**. Alcohol and tobacco drive squamous cell carcinoma. |
 
 **Acute myelogenous leukemia (AML)** carries a much poorer prognosis in older adults. Lower tolerance for induction chemotherapy pairs with intrinsically chemoresistant leukemia biology:
 
@@ -94,7 +94,7 @@ Stage at presentation shows no uniform direction across malignancies. Likewise, 
 
 Animal models reflect this heterogeneous biology. Aged hosts can sometimes slow tumor growth. One proposed mechanism is reduced secretion of tumor-enhancing angiogenesis factor by aged immune cells.
 
-<p class="section-sources">Sources: <a href="?chapter=88#p1384">Hazzard pp1384–1386</a>; <a href="?chapter=11#p158">Ch. 11 pp158–164</a>; <a href="?chapter=90#p1409">Ch. 90 p1409</a>; <a href="?chapter=92#p1449">Ch. 92 p1449</a>; <a href="?chapter=95#p1488">Ch. 95 p1488</a></p>
+<p class="section-sources">Sources: <a href="?chapter=88#p1384">Hazzard pp1384–1386</a>; <a href="?chapter=11#p158">Ch. 11 pp158–164</a>; <a href="?chapter=90#p1409">Ch. 90 p1409</a>; <a href="?chapter=92#p1449">Ch. 92 p1449</a>; <a href="?chapter=95#p1488">Ch. 95 p1488</a>; Harrison 22e, p. 642 (esophageal cancer)</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-68050a5cca6b5c86ca5a1754,mcq-ad6d7a87fc32ca548731a09f,mcq-7edac86c45eaf0d742915980,mcq-b6010174acb8db2434926ba0">Asked 4x · 2025, 2022, 2021, 2020</a></p>
 
 ## Geriatric assessment, toxicity prediction, and interventions
@@ -428,14 +428,13 @@ Caregivers are often older themselves. Nearly **40%** report comorbidities and f
 | 1 in 3 | Hospitalized older patients dying in severe pain (HELP study) | — |
 | 40%–90% / 19%–80% | Cancer fatigue prevalence: during treatment vs post-treatment | — |
 | Nearly 40% | Older cancer caregivers with comorbidities and fair/poor health | — |
-| Haloperidol (D₂) | Non-obstructive cancer nausea refractory to ondansetron and metoclopramide | 2024 |
 
 <p class="section-sources">Sources: <a href="?chapter=88#p1381">Hazzard pp. 1381–1393</a>; <a href="?chapter=11#p158">Ch. 11</a>; <a href="?chapter=90#p1409">Ch. 90</a>; Harrison 22e, pp. 642, 695, 702</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-1d48795cfd7c82a0d2603459,mcq-68050a5cca6b5c86ca5a1754,mcq-3f018bbcbb31f1f29b15dfb4,mcq-765f7737231c2578f2a85a38,mcq-6ae30a391bf09c01f274cc21,mcq-ad6d7a87fc32ca548731a09f,mcq-7edac86c45eaf0d742915980,mcq-b6010174acb8db2434926ba0">Asked 8x · 2025, 2024, 2022, 2021, 2020</a></p>
 
 ## Israeli context
 
-<p dir="rtl"><strong>סקר סרטן בישראל.</strong> לנשים בסיכון ממוצע מוצעת ממוגרפיה אחת לשנתיים בגילים 50–74. בבחירת הבדיקה יש לשקול את הזמן הצפוי עד לתועלת, את מצבה הבריאותי ואת העדפותיה של המטופלת. <a href="https://me.health.gov.il/older-adult/services-rights/benefits-and-eligibilities/checkups/">משרד הבריאות</a></p>
+<p dir="rtl"><strong>סקר סרטן בישראל.</strong> לנשים בסיכון ממוצע מוצעת ממוגרפיה אחת לשנתיים בגילים 50–74. לפי הספר (שיקולי מניעה וסקר), בבחירת הבדיקה יש לשקול את הזמן הצפוי עד לתועלת, את מצבה הבריאותי ואת העדפותיה של המטופלת. <a href="https://me.health.gov.il/older-adult/services-rights/benefits-and-eligibilities/checkups/">משרד הבריאות</a></p>
 
 <p dir="rtl"><strong>הפניה להערכה גריאטרית מקיפה בישראל.</strong> משרד הבריאות מציין שנפילות חוזרות, ירידה תפקודית חדשה ולא מוסברת, נטילה קבועה של שש תרופות או יותר ואשפוזים חוזרים הם בין המצבים המצדיקים הערכה גריאטרית מקיפה. ההערכה כוללת תפקוד יומיומי, קוגניציה, תזונה, מצב חברתי ונפשי וסקירת תרופות. השירות כלול בסל הבריאות ובאחריות קופות החולים, וניתן לקבל הפניה מרופא המשפחה. <a href="https://me.health.gov.il/older-adult/keep-me-healthy/common-conditions/geriatric-consultation/">משרד הבריאות</a>, ״ייעוץ רפואי גריאטרי״, סעיף ״הערכה גריאטרית מקיפה״, 18.12.2023.</p>
 
@@ -496,7 +495,7 @@ Related organ-specific oncology past-exam questions:
 
 <details class="study-self-check" data-check-key="88s:recall-7"><summary>Which biological features drive the poorer prognosis of acute myelogenous leukemia (AML) in older adults?</summary>
 
-<strong>Poor karyotypes (5q−, 7q−), prior MDS, MDR1, and ras/src/TNF activation</strong> cause intrinsic chemoresistance, reduced cytarabine/daunorubicin blast apoptosis, and poor induction tolerance. (<a href="?chapter=88#p1385">p. 1385</a>)
+<strong>Poor karyotypes (5q−, 7q−), prior MDS, intrinsic resistance proteins, and reduced cytarabine/daunorubicin blast apoptosis</strong> characterize older AML. Worse survival may be driven in part by increased ras, src, and TNF pathway expression. [<a href="?chapter=88#p1385">p. 1385</a>, <a href="?chapter=88#p1386">1386</a>]
 
 </details>
 
@@ -514,13 +513,13 @@ Related organ-specific oncology past-exam questions:
 
 <details class="study-self-check" data-check-key="88s:recall-10"><summary>What cut-offs define a positive brief CGA screen on G8, GFI, and VES-13, and what did GAP70+ and GAIN prove about acting on CGA results?</summary>
 
-<strong>G8 ≤14/17, GFI ≥4/15, VES-13 ≥3/10; acting cuts toxicity:</strong> GAP70+ (51% vs 71%) and GAIN (50.5% vs 60.6%) cut grade ≥3 harm. (<a href="?chapter=88#p1389">p. 1389</a>)
+<strong>G8 ≤14/17, Groningen Frailty Indicator (GFI) ≥4/15, and Vulnerable Elders Survey 13 (VES-13) ≥3/10 [<a href="?chapter=88#p1389">p. 1389</a>].</strong> In Mohile et al., comprehensive geriatric assessment (CGA)-guided management reduced grade 3–5 toxic effects (51% vs 71%). In GAIN (Li et al.), multidisciplinary CGA-driven intervention reduced grade 3 or higher chemotherapy toxicity (50.5% vs 60.6%; 10.1% reduction).
 
 </details>
 
 <details class="study-self-check" data-check-key="88s:recall-11"><summary>How should renally cleared cytotoxics be dosed in older adults, how much may radiation affect normal tissue, and what cognitive counseling is required before prostate ADT?</summary>
 
-<strong>Dose by CrCl, +10%–15% radiation effect, record baseline ADT cognition,</strong> because declining lean mass skews creatinine and ADT causes memory decline. (<a href="?chapter=88#p1390">p. 1390</a>)
+<strong>Dose renally cleared drugs by CrCl and counsel on memory decline with ADT,</strong> because declining lean mass skews creatinine and memory decline is common. Normal-tissue radiation effects may increase by 10% to 15%. [<a href="?chapter=88#p1389">p. 1389</a>, <a href="?chapter=88#p1390">1390</a>]
 
 </details>
 
