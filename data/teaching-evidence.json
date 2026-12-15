@@ -7131,12 +7131,6 @@
       "firstSix": "Other problems more likely to occur",
       "sha256": "4a50946672ab400877ec48b07ceb906079ee77585fdd9fce0ccb25574b09d027"
     },
-    "question/mcq-3ed537d091c4ac13b638e895/option/3@a49539c204f3d51d52ead6871f985733c60cb94ccc5a22fe233bc40eb43d5302": {
-      "source": "Hazzard 8e",
-      "locator": "p. 944",
-      "firstSix": "Monoamine oxidase type B MAO-B inhibitors",
-      "sha256": "778ffc0af0165d6896e9ade9f5705d193dee5071ab3186cefedd9d4f234655b4"
-    },
     "question/mcq-4022e7f03af5b3eaeb7ba769/opening@e5753f516ab2ee5f949aaded2828635adb507109bef373f94bcac1a4026b0e09": {
       "source": "guidelines/CDC-2025-Adult-Immunization-Schedule-Notes-page.html",
       "locator": "section: Administer recommended vaccines",
@@ -16302,12 +16296,6 @@
       "sha256": "e5472e232984a7ccbfdd509c4d43c741c1a0758741ceaa6e028335b42608b0ef",
       "source": "Hazzard 8e"
     },
-    "flashcard/ch99-study-recall-9@658dab340a515724b3334358b5db592e1d7af1493e29ae6c5c37b92e2667d409": {
-      "firstSix": "Conversely some high-risk patients eg previous",
-      "locator": "p. 1572",
-      "sha256": "1ccf0d12183d978abebc028e86870750f46af3b687f1f73e5792a4e37123e79d",
-      "source": "Hazzard 8e"
-    },
     "flashcard/ch99-study-recall-9@746b5602bf0dfb1e9e56ce20cd59aa0ae06455ad3b0009b3b6e6f974655dbcb9": {
       "firstSix": "While the time frame of trials",
       "locator": "PDF p. 9",
@@ -16524,12 +16512,6 @@
       "sha256": "a6964049bc636e536f392cdc8ebe1cf8ed07513d84627494c0d5a48dfa76affe",
       "source": "Hazzard 8e"
     },
-    "flashcard/ch49-study-recall-15@f0151cf092bf49c404e63d7bbac6e383415ac3f0b10e63e0d7a2c2c5cdc5dd1d": {
-      "firstSix": "TABLE 50-2 INSTRUMENTS USED TO SCREEN",
-      "locator": "p. 744",
-      "sha256": "968c923b57960d7befc52e8d46e34468b32ed323284a6737c8c9ddd2ab7315d0",
-      "source": "Hazzard 8e"
-    },
     "flashcard/ch49-study-recall-3@148cbfb7aeac7329c4186a8710fbf782145ee5784021992c08967b822f1c14f7": {
       "firstSix": "Aging modifies the balance between muscle",
       "locator": "p. 734",
@@ -16558,12 +16540,6 @@
       "firstSix": "A score of 4 or greater",
       "locator": "p. 771",
       "sha256": "956318d9e39ff7887922a0e58c00fb566ac45d64d37192078aa05f8f34daee91",
-      "source": "Hazzard 8e"
-    },
-    "flashcard/ch49-study-recall-5@f50095cb2836a7cb7061819f09920717ca09ad9a15caf40acfbf427f5f085167": {
-      "firstSix": "Finally the SARC-F questionnaire Strength Assistance",
-      "locator": "p. 771",
-      "sha256": "d1465afc73b3a97c516cdbba7f3e8efe3c058ac7cd6d7d2f83772aae59449ffd",
       "source": "Hazzard 8e"
     },
     "flashcard/ch53-study-recall-11@01a89dc23ae6de0079bba84e3bd28f829093b4abcc7cdf25d359022aadcac3fd": {
@@ -17459,12 +17435,6 @@
       "locator": "section: Chronic Kidney Disease (CKD)/Kidney Failure",
       "firstSix": "For patients with AF at elevated",
       "sha256": "ebbc3335a51657c6d0160824ca469eec9d9885af3a907bc5012e8e444910c92c"
-    },
-    "study/77s/sentence/ab3e25528a804d8093c0@ab3e25528a804d8093c0e74254ac51a69250f6e11d7db13f4b774c1c9b677586": {
-      "source": "guidelines/PMC11095842-Joglar-2023-ACC-AHA-ACCP-HRS-AF-guideline-Circulation-fulltext.xml",
-      "locator": "section: PREVENTION OF THROMBOEMBOLISM",
-      "firstSix": "For patients with ICH deemed at",
-      "sha256": "1bd3eff60f713ada017d0df2152c9ece3e320ab1cc6ba291c2d44deab1faf13d"
     },
     "study/77s/sentence/b8e8c38cf315b2161c41@b8e8c38cf315b2161c418c66cc55c24c1c95d7438ab5cd1424133069b3cde49e": {
       "source": "Hazzard 8e",
@@ -18486,29 +18456,11 @@
       "firstSix": "Self-Reported Constipation One older community-based study",
       "sha256": "ec7eb2cb62027e8708a50ef26d335c21eae651c1fef2da5408ced266f1d0bf53"
     },
-    "flashcard/ch87-study-recall-2@0e56991a79fdfb4aaa5e4eedcb6505a98c91b2f5eb393a951894638fd6abc411": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1354",
-      "firstSix": "and found a prevalence of 26",
-      "sha256": "2ddc4f37db361a5ac292f8fa3dd6af22e7feeb5a90a48019d3485be50e0dce05"
-    },
-    "flashcard/ch87-study-recall-2@93c69e39bdbc8755ad0356eac7ccbff19988dd60a7e5256b3f08aa2d8473da60": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1355",
-      "firstSix": "The preponderance of women over men",
-      "sha256": "7905efbb922056244d592a47644fcfefde5c9429e664617d2a75ee72373734d6"
-    },
     "flashcard/ch87-study-recall-3@d6a424fd4f60c9fe0313cf335cba79ab9ce2dccf47ee40f9d41ef0772df40625": {
       "source": "Hazzard 8e",
       "locator": "p. 1357",
       "firstSix": "Individuals older than age 60 have",
       "sha256": "e21efd1d74dab9f2c9352c8de9f4044f1833984d2960801beede02fcf6e265c1"
-    },
-    "flashcard/ch87-study-recall-4@84ac87d454441ec5ff39bc8ec5504935cb11ad184b346bf3e7ff4bb258ada79d": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1358",
-      "firstSix": "20 relaxation of resting anal sphincter",
-      "sha256": "a38313fd374963b033e7a9d413eb5a862c8012398ad13e93dcdc756195aac151"
     },
     "flashcard/ch87-study-recall-4@e736a440065a33097deffd740e928e482789baca4a8e012b9eda60205ca85c42": {
       "source": "Hazzard 8e",
@@ -18527,12 +18479,6 @@
       "locator": "p. 1361",
       "firstSix": "A therapeutic intervention consisting of enemas",
       "sha256": "dc224e7a97dd3c0335833d8501105ae03b639403922a2aacda096f6d9d3582a9"
-    },
-    "flashcard/ch87-study-recall-7@4e64ee7b834fba6ccae806e863619e216e09d7cc2d1e170ad2356c66f819eb55": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1361",
-      "firstSix": "In one study overflow continuous fecal",
-      "sha256": "dac21bc7a170d0d4b9982aa43dcb01eb9600d9d0535c7c8c341be9a7f800bf24"
     },
     "flashcard/ch87-study-recall-7@8ec337248416909f5ba76e4f5c204e5acd96084b24ad333ca951e54aa037695d": {
       "source": "Hazzard 8e",
@@ -18635,12 +18581,6 @@
       "locator": "p. 1357",
       "firstSix": "This is caused by paradoxical contraction",
       "sha256": "58e3f84e58ced8e0b340c4b08a81bd93754b67f98acf2def26ddf75ab988a734"
-    },
-    "study/87s/sentence/eaed3fe50875da402a1b@eaed3fe50875da402a1b06e9d3b0a551960a1e692265d051925212b66c4eda3d": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1373",
-      "firstSix": "Golytely 8-32 oz once daily",
-      "sha256": "7fbe420da109c95df919196a9df6d9a2328c05a6b1d64c649e872bba3055c35c"
     },
     "study/H102s/sentence/36a875cf450b0b20308d@36a875cf450b0b20308df3951ea39b2df72a209feb488fae6ec833799da7bc29": {
       "source": "Harrison 22e",
@@ -18822,18 +18762,6 @@
       "firstSix": "Contraindications to VP and KP include",
       "sha256": "248d8b91288f878c83231dfbb8ae602a535f623ac13696127b73ac145ad1e1a0"
     },
-    "flashcard/ch68-study-recall-14@9611d96efe4fd4d2450f18b3b560edc88a075e02b5f09cacfcbe5552e3b1dabc": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1066",
-      "firstSix": "In addition an 80 reduction in",
-      "sha256": "3a580b6240f0aa24e83f80229b87de570e1583393dbd2a928d6e928348becceb"
-    },
-    "flashcard/ch68-study-recall-5@94e2f23c0f9a32748911dd10edd2346da3278c3120feb0ba895929372f1bd298": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1059",
-      "firstSix": "Vertical orientation preferred over horizontal Visual",
-      "sha256": "2c8fa21dcca2f0e56319b450d5b0e08afa78b2344e9a6b5c136bf7929ab40622"
-    },
     "flashcard/ch68-study-recall-9@6c8114db58994a2ef6e037715d9af356fd1189726c0ad37d2c6fbec0a229d939": {
       "source": "guidelines/PMC5847474-CPIC-2017-HLA-carbamazepine-oxcarbazepine-fulltext.xml",
       "locator": "section: Abstract",
@@ -18947,12 +18875,6 @@
       "locator": "section: TABLE 5",
       "firstSix": "Avoid exceptions are when transitioning from",
       "sha256": "1397225c3533024945614bf4575d76c8bfc634503efe345274217429efb13baa"
-    },
-    "study/68s/sentence/2f8d42afb6d7bc18ec5d@2f8d42afb6d7bc18ec5dd56571698919cf87490681c319ddf11b1fad73c3346e": {
-      "source": "guidelines/PMC12478568-AGS-Beers-2023-fulltext.txt",
-      "locator": "section: TABLE 4",
-      "firstSix": "Moderate Strong Antidepressants selected Mirtazipine SNRIs",
-      "sha256": "a1fd6344fbe2ba64c73007a42eb784b8777daba014f28fd0616bdaf4a3863c15"
     },
     "study/68s/sentence/b76d636d4e4ac15de75c@b76d636d4e4ac15de75ce6d1cfe066f2c1760091d04258268c91ba800888dbf8": {
       "source": "guidelines/BHOF-2022-Clinicians-Guide-osteoporosis.pdf",
@@ -19109,12 +19031,6 @@
       "locator": "p. 960",
       "firstSix": "Branch occlusions cause third nerve palsy",
       "sha256": "dea83673722a4fdfcfe0d86cf2f14f5851e7fd19c5f6b8c8ebf5288090c96965"
-    },
-    "flashcard/ch65-study-recall-14@210ddd3c98e25a19e85106c7a8f313a94045aa57705734f91ea17f6290446d6e": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1018",
-      "firstSix": "If patients indicate that they have",
-      "sha256": "20e5319e51f84cd3cca0eadd44c8203151ceda461294a799382ba23df7110d99"
     },
     "flashcard/ch66-study-12@eaebbc2565736fca4b3e317e5253522e618d512d685c6c71c2409fbdf1a2b1a2": {
       "source": "Hazzard 8e",
@@ -19349,18 +19265,6 @@
       "locator": "p. 1254",
       "firstSix": "Importantly meta-analyses of RCT and a",
       "sha256": "1ec6d85036aa4a24b29467708f3372f8398d7c61a3cafeed9071aa404987804c"
-    },
-    "flashcard/ch81-study-recall-16@e68d92417686b9b711b8533a0cc7b325be392084ecaeae6c2f81d428ef3757b7": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1253",
-      "firstSix": "While studies examining the impact of",
-      "sha256": "e96118d8c7f8d7e727043a9c6f70ddc918855ab872eae2d8055beaefbfc57186",
-      "conversions": [
-        {
-          "from": "1000 mcg/day",
-          "to": "1000 μg/day"
-        }
-      ]
     },
     "flashcard/ch88-study-recall-11@72d4e205ae1f7df3f5b6bc1978b02b6901c9801cfa01176a4ea2cecf5064a27b": {
       "source": "Hazzard 8e",
@@ -23611,12 +23515,6 @@
       "sha256": "784c83e57fe435e3b773b65cd1c5d38a6f730f6d6072fd143537207f840d1f73",
       "source": "Hazzard 8e"
     },
-    "study/81s/sentence/9a6f6ba7718584fc9c75@9a6f6ba7718584fc9c75fd20a206edf282134cd56eedf172c2ab74ab624551c2": {
-      "firstSix": "Anorexia 67 Dietary counseling food fortification",
-      "locator": "p. 1263",
-      "sha256": "da93392bd96e3348f12f7215d0a541dc58600effd84391db49ad3389048328d6",
-      "source": "Hazzard 8e"
-    },
     "study/89s/row/0f84f5d1cbbe6eb1b1cb@1da8e9b5fec43017ad10362b6b4cfea46c6cdfb815fe041c4306130a6af2659f": {
       "firstSix": "The latter causes chemical cystitis therefore",
       "locator": "p. 563",
@@ -23701,12 +23599,6 @@
       "sha256": "5a97af87d02e6aed105080b7e9c68f943632ddc96960b1bb892cb6b2fa807e85",
       "source": "Harrison 22e"
     },
-    "flashcard/ch51-study-recall-14@4895c762a4d8ab9076a4eef8482f23fe2cff49b1bf4d2a93f7bd7aa7728a03f9": {
-      "source": "Hazzard 8e",
-      "locator": "p. 776",
-      "firstSix": "The risk of AFF increases with",
-      "sha256": "92e3c27d3318b49697ae3ec18e4ae2f48aaeeb36252539c60bab1483e1e85f1d"
-    },
     "flashcard/ch51-study-recall-14@f5dd9973b740396e45417430d0ec5e8493d44cac84e6d81b940c18d245ee280e": {
       "source": "Hazzard 8e",
       "locator": "p. 776",
@@ -23724,12 +23616,6 @@
       "locator": "p. 1061",
       "sha256": "8c2e6f4a018524bdbb58927a56a6612d4b5e690dd9f1b10c36dca190588113e8",
       "source": "Hazzard 8e"
-    },
-    "flashcard/ch55-study-recall-14@cf0eebd7703f6857eaefbc112604ea64659a03253a92cbb566b004144c72908c": {
-      "source": "exam-cited/Stroke rehab handbook 2020 - 1 Clinical consequences.pdf",
-      "locator": "PDF p. 15",
-      "firstSix": "1.4.2 Apraxias Apraxia is a disorder",
-      "sha256": "3d80a51f6f6b22497f42908d86d2a3a90d255b82b98d821be53ce5ac055f072c"
     },
     "study/55s/row/5b0ac4b1a1e24f54c443@1a017f83c8180effcd9a2e09a1e3d59e17fb73998a90aadc0ee89162fad7f2f4": {
       "source": "exam-cited/Stroke rehab handbook 2020 - 2 Recovery and organized care.pdf",
