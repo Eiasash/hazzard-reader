@@ -3456,24 +3456,6 @@
       "sha256": "ea9f48cbbe4e049d97fe8adc4328765b5cc88bb5baab31146e6c3d809497f2e4",
       "source": "Hazzard 8e"
     },
-    "question/mcq-fc12427d6072e3e6343cc8e5/key-note@09f92c73ffc1fde3ddf3bbcc61370cf32ccee75ca1459054131454f53cea86e8": {
-      "firstSix": "Mirtazapine 7.5 30 45 Dry mouth",
-      "locator": "p. 929",
-      "sha256": "804293f1d1b210e5fb1e128aeb8fba06114954c81007ee69770b438533916758",
-      "source": "Hazzard 8e"
-    },
-    "question/mcq-fc12427d6072e3e6343cc8e5/key-note@e01da20f4cfd41ca6352299d6c6487f87df979e89fb7f4a8075c2534c659df2a": {
-      "firstSix": "Moderate Strong Antidepressants selected Mirtazipine SNRIs",
-      "locator": "section: TABLE 4",
-      "sha256": "a1fd6344fbe2ba64c73007a42eb784b8777daba014f28fd0616bdaf4a3863c15",
-      "source": "guidelines/PMC12478568-AGS-Beers-2023-fulltext.txt"
-    },
-    "question/mcq-fc12427d6072e3e6343cc8e5/trap@5ee96cfe2c83d430ff3d04e0ddd2ead25432890d1b039ff9a8b8c732876a14f7": {
-      "firstSix": "Mirtazapine 7.5 30 45 Dry mouth",
-      "locator": "p. 929",
-      "sha256": "804293f1d1b210e5fb1e128aeb8fba06114954c81007ee69770b438533916758",
-      "source": "Hazzard 8e"
-    },
     "question/mcq-fc5a641d1fd67fa6d3d259a4/option/1@09b539e720340491a4ca3a58f53a501d8f7a5034b6132d06a07e475e2a5c4c98": {
       "firstSix": "Any medications with known psychoactive effects",
       "locator": "p. 885",
@@ -18611,12 +18593,6 @@
       "locator": "p. 1268",
       "firstSix": "The bulk of the population loses",
       "sha256": "6e882fd053a183e02d3572a4bccb32a4242f7e29a8ffe7efed5d69f435e16a42"
-    },
-    "question/mcq-c8c88cc2225f0a98231bf72c/option/0@fb4a96227a6ec57b0a02dfe2bdc0965993904f01babc870ecc78dfcebe0ed254": {
-      "source": "guidelines/PubMed-11556941-Kroenke-2001-PHQ-9-validity-abstract.txt",
-      "locator": "section: RESULTS",
-      "firstSix": "PHQ-9 scores of 5 10 15",
-      "sha256": "1d12a05674549ce42368e31447f50dc18aabad29cd33387bbc858ef44ef457a5"
     },
     "question/mcq-ca7894e74a8f6a63b5660d9e/option/0@e237643553b4b5f7e5e7eac621bd22a146f7a162b43d3b932ede5f5860b612e8": {
       "source": "guidelines/FDA-label-tramadol-hydrochloride-tablets-Teva-2025-openFDA.json",
@@ -50473,48 +50449,6 @@
       "sha256": "6cdd4cce19e56a70ba2f27796ba355295c9b49c5585eb1e801e64f31fe91bb7f",
       "source": "Hazzard 8e"
     },
-    "question/mcq-fc12427d6072e3e6343cc8e5/option/0@2e4d80a0785bfb665d2dd46fb480c002bdcb089eb44d6454cd28a2c44267df8b": {
-      "firstSix": "Mirtazapine 7.5 30 45 Dry mouth",
-      "locator": "p. 929",
-      "sha256": "804293f1d1b210e5fb1e128aeb8fba06114954c81007ee69770b438533916758",
-      "source": "Hazzard 8e"
-    },
-    "question/mcq-fc12427d6072e3e6343cc8e5/option/0@cbce727e2ca4c7df5f16f56eecbebc6120bac96e5e5b961586443783b1cd4e76": {
-      "firstSix": "Mirtazapine 7.5 30 45 Dry mouth",
-      "locator": "p. 929",
-      "sha256": "804293f1d1b210e5fb1e128aeb8fba06114954c81007ee69770b438533916758",
-      "source": "Hazzard 8e"
-    },
-    "question/mcq-fc12427d6072e3e6343cc8e5/option/1@1d27a19827b03853ccd9a445a363dc1e3d3446ca26e94accd6bd42888d1f941c": {
-      "firstSix": "Serotonin norepinephrine reuptake inhibitors Serotonin norepinephrine",
-      "locator": "p. 930",
-      "sha256": "2020cb3620f94032651739c9fc3f538ea797859ebc10d73ecdb63dc9535e512f",
-      "source": "Hazzard 8e"
-    },
-    "question/mcq-fc12427d6072e3e6343cc8e5/option/1@af44be0b92f6bd74e3abeb92bf0a28ed6e7a6e76f90917293bf418118cccec51": {
-      "firstSix": "Buproprion should be avoided in individuals",
-      "locator": "p. 930",
-      "sha256": "5471fe8c1a43ed81b2311236750562f2584784eb855fa10004053061ac48062c",
-      "source": "Hazzard 8e"
-    },
-    "question/mcq-fc12427d6072e3e6343cc8e5/option/2@79764d4570edb1ad22a0f29f3aa696e794d1879018259b6a6b75662725f3c02d": {
-      "firstSix": "Mirtazapine 7.5 30 45 Dry mouth",
-      "locator": "p. 929",
-      "sha256": "804293f1d1b210e5fb1e128aeb8fba06114954c81007ee69770b438533916758",
-      "source": "Hazzard 8e"
-    },
-    "question/mcq-fc12427d6072e3e6343cc8e5/option/3@167a1d962b57d36757578fe7cf02daf6b44be3089bfc0ad8646e12091673b618": {
-      "firstSix": "Desipramine 10 25 50 150 Therapeutic",
-      "locator": "p. 929",
-      "sha256": "3c5d7ed433a3ff3cd0c210c04259f0bb85fd62c2b3f81398afd964d891cb6b24",
-      "source": "Hazzard 8e"
-    },
-    "question/mcq-fc12427d6072e3e6343cc8e5/option/3@cc55d170421c31094308089ff751d75cbbb9316f8506e1a4e1fe93a1586d983d": {
-      "firstSix": "Desipramine 10 25 50 150 Therapeutic",
-      "locator": "p. 929",
-      "sha256": "3c5d7ed433a3ff3cd0c210c04259f0bb85fd62c2b3f81398afd964d891cb6b24",
-      "source": "Hazzard 8e"
-    },
     "question/mcq-000e3bc2c71fd81d1d8a9358/option/0@95fc86fbc0af90b5bcd678b9c438fa86e5edcb79b707cbaf1b0295dbfd31abcb": {
       "firstSix": "Intermittent doses of teriparatide 20 mcg/d",
       "locator": "p. 776",
@@ -69588,48 +69522,6 @@
       "sha256": "065adda4912217531abfbb37d880fb74aad0a323234fb1b37da9c7dbcd776c1d",
       "source": "guidelines/PMC10175862-Yun-2023-hypernatremia-fulltext.xml"
     },
-    "question/mcq-0af171c94d8cf5fc85b42dba/opening@8d3d1912bc2e6ef5ab83e70faa13b96989eea9f3b2af612c6c43b852f55f93bf": {
-      "firstSix": "Three or more of the following",
-      "locator": "section: 17. NIMH Provisional Diagnostic Criteria for Depression of AD",
-      "sha256": "db322cabca5fb587f5cface1684fcac6e081236c75e62e438bf7d733c30fb6bc",
-      "source": "guidelines/PMC10363282-dementia-guidelines-tables-fulltext.html"
-    },
-    "question/mcq-0af171c94d8cf5fc85b42dba/opening@ed52725c8d57805e6c3845d194fdb92396858af3d1868043fda5ccf1719e8888": {
-      "firstSix": "Three or more of the following",
-      "locator": "section: 17. NIMH Provisional Diagnostic Criteria for Depression of AD",
-      "sha256": "db322cabca5fb587f5cface1684fcac6e081236c75e62e438bf7d733c30fb6bc",
-      "source": "guidelines/PMC10363282-dementia-guidelines-tables-fulltext.html"
-    },
-    "question/mcq-0af171c94d8cf5fc85b42dba/option/0@0bd29a486e58a4e81949bb524acddf003195d9e5094c9d0e9acd9faa11fd09b3": {
-      "firstSix": "Three or more of the following",
-      "locator": "section: 17. NIMH Provisional Diagnostic Criteria for Depression of AD",
-      "sha256": "db322cabca5fb587f5cface1684fcac6e081236c75e62e438bf7d733c30fb6bc",
-      "source": "guidelines/PMC10363282-dementia-guidelines-tables-fulltext.html"
-    },
-    "question/mcq-0af171c94d8cf5fc85b42dba/option/1@9bc43323de43ba04af853f4d80d5d43a7c7e6350a7ed3c1db2857f9b45beaa40": {
-      "firstSix": "Three or more of the following",
-      "locator": "section: 17. NIMH Provisional Diagnostic Criteria for Depression of AD",
-      "sha256": "db322cabca5fb587f5cface1684fcac6e081236c75e62e438bf7d733c30fb6bc",
-      "source": "guidelines/PMC10363282-dementia-guidelines-tables-fulltext.html"
-    },
-    "question/mcq-0af171c94d8cf5fc85b42dba/option/2@de28358e820cf2b09ff9b2149d8f76ee9a9b86f549768d360bebb24bfb8a2d32": {
-      "firstSix": "Three or more of the following",
-      "locator": "section: 17. NIMH Provisional Diagnostic Criteria for Depression of AD",
-      "sha256": "db322cabca5fb587f5cface1684fcac6e081236c75e62e438bf7d733c30fb6bc",
-      "source": "guidelines/PMC10363282-dementia-guidelines-tables-fulltext.html"
-    },
-    "question/mcq-0af171c94d8cf5fc85b42dba/option/3@5614908339155e219af2acae2db00d678846b5cb2acab467ff124fc6ed58df92": {
-      "firstSix": "Three or more of the following",
-      "locator": "section: 17. NIMH Provisional Diagnostic Criteria for Depression of AD",
-      "sha256": "db322cabca5fb587f5cface1684fcac6e081236c75e62e438bf7d733c30fb6bc",
-      "source": "guidelines/PMC10363282-dementia-guidelines-tables-fulltext.html"
-    },
-    "question/mcq-0af171c94d8cf5fc85b42dba/trap@ed9f3c92d79d7d9648bfed0778e13ec19b7b61d451073319411b08b564611b64": {
-      "firstSix": "Three or more of the following",
-      "locator": "section: 17. NIMH Provisional Diagnostic Criteria for Depression of AD",
-      "sha256": "db322cabca5fb587f5cface1684fcac6e081236c75e62e438bf7d733c30fb6bc",
-      "source": "guidelines/PMC10363282-dementia-guidelines-tables-fulltext.html"
-    },
     "question/mcq-0b42c26088729d1e1829b430/opening@60cc128d31534556a935a2876cea28f2c6af4600d316db69e34347bbd82a4ccd": {
       "firstSix": "The assessment of 24 h urinary",
       "locator": "section: 8. Differential Diagnoses",
@@ -87168,6 +87060,48 @@
       "firstSix": "Impulsive rash or careless actions B",
       "sha256": "4e363f6d05f5916a7855afadc1b20ec39c41626f056110a0142cc056955baa39"
     },
+    "question/mcq-020258394fbf005c90b207f0/opening@1fd342bbcaf8ebf04d95593b5d1af8cf0981fc3a89b36863d803c2b84fc33f9b": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1549",
+      "firstSix": "TABLE 98-2 CLINICAL FEATURES OF HYPERTHYROIDISM",
+      "sha256": "46d183d9a51ef04c1168be76b23092a2d9eddbadf0188b85df45ec1fcb9be2ae"
+    },
+    "question/mcq-020258394fbf005c90b207f0/opening@ac9558b84acb5ea0a78d1b24b59dd370160414aa53e61780cfa1f4e720a034ca": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1549",
+      "firstSix": "TABLE 98-2 CLINICAL FEATURES OF HYPERTHYROIDISM",
+      "sha256": "46d183d9a51ef04c1168be76b23092a2d9eddbadf0188b85df45ec1fcb9be2ae"
+    },
+    "question/mcq-020258394fbf005c90b207f0/option/0@33b33f239184afb612f6199af62b8180dae027c5f0df917896c6c649a9af1a43": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1551",
+      "firstSix": "TABLE 98-4 CLINICAL FEATURES OF HYPOTHYROIDISM",
+      "sha256": "977ac05cc66c7355ca9915905977de874933c101f04b8e7d4e8661c698da407f"
+    },
+    "question/mcq-020258394fbf005c90b207f0/option/1@91e5c688c21cb6dca2d15ce7bdfc3f43ee3b487910667d9aeda44450579310de": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1549",
+      "firstSix": "TABLE 98-2 CLINICAL FEATURES OF HYPERTHYROIDISM",
+      "sha256": "46d183d9a51ef04c1168be76b23092a2d9eddbadf0188b85df45ec1fcb9be2ae"
+    },
+    "question/mcq-020258394fbf005c90b207f0/option/2@4f23c5617c30da41f0f2d886933bbeb60acd7b2cedd02054b576f4adb52b56fb": {
+      "source": "guidelines/PMC11351064-CANMAT-depression-fulltext.html",
+      "locator": "section: Figure 1.1.",
+      "firstSix": "Although there is little direct evidence",
+      "sha256": "1de9791711047c89db377f1f391d2769c8b1b3a0d850b78e0ef60b043149eb64"
+    },
+    "question/mcq-020258394fbf005c90b207f0/option/3@b9b9f2f0d2877b1852f3959d21ada9089446aaa6e98137d82b2ad3bcd532b0e9": {
+      "source": "guidelines/PMC11351064-CANMAT-depression-fulltext.html",
+      "locator": "section: Q.7.a. What Contributes to a Poor Response to Treatment?",
+      "firstSix": "For example undiagnosed sleep apnea may",
+      "sha256": "c5ad4cc9c6aec2ca9da0c268c4c61c15477726da67b6b8bf5dfe48b1e8b10f9d"
+    },
+    "question/mcq-020258394fbf005c90b207f0/trap@7b4ed49cd09bf28cdab8f83432a509f173a502f5bef6c6f34871594cc115d75a": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1551",
+      "firstSix": "TABLE 98-4 CLINICAL FEATURES OF HYPOTHYROIDISM",
+      "sha256": "977ac05cc66c7355ca9915905977de874933c101f04b8e7d4e8661c698da407f"
+    },
     "question/mcq-0205b1818b1d0b15aa65d501/opening@de004db8f2a7be4c003e74c47a8f7836a0e2a76f2e53bc96fb75b9631bbdd5b1": {
       "source": "guidelines/IWGDF-IDSA-2023-diabetes-related-foot-infection-guideline.pdf",
       "locator": "PDF p. 5",
@@ -87414,6 +87348,54 @@
       "firstSix": "One review of nine RCTs rated",
       "sha256": "c427b1119f2f4153ecdf912da8f3b0891fb12b32b2025a6830146c0cdd1ec6ab"
     },
+    "question/mcq-07fe2e1a5ab3a4dfc9a75e19/opening@894d6598556d00477d3bb7f79f7c5cd4df1427b81930fc038891ef1862ce5883": {
+      "source": "Hazzard 8e",
+      "locator": "p. 422",
+      "firstSix": "Besides choking or coughing while eating",
+      "sha256": "e7e25359104c5ca34971b57ee64bb096f23711438dd0f75cd42ac504ea890ff3"
+    },
+    "question/mcq-07fe2e1a5ab3a4dfc9a75e19/opening@a90d7eedc200e0659413a134794617242cac961562a87d3617c9768e50033f02": {
+      "source": "Hazzard 8e",
+      "locator": "p. 422",
+      "firstSix": "A weight loss of 5 or",
+      "sha256": "4833dcfc0cb92030375c406be3935a945143b8db96e7710662edc2921af73809"
+    },
+    "question/mcq-07fe2e1a5ab3a4dfc9a75e19/option/0@8fe32d5c9297d5bad36a33f1a9a0908d7eabc2378dcba179886e4c018520007c": {
+      "source": "Hazzard 8e",
+      "locator": "p. 429",
+      "firstSix": "Mirtazapine leads to more weight gain",
+      "sha256": "c825d1ab2f469ffe159020f7975d709cfe14db9a975feb155f847eadb921f3f6"
+    },
+    "question/mcq-07fe2e1a5ab3a4dfc9a75e19/option/1@2d742c3995ab12f2b313470a575fc31f84557990418c8eca62c2db8e5c8f437f": {
+      "source": "Hazzard 8e",
+      "locator": "p. 422",
+      "firstSix": "Any drug that is being taken",
+      "sha256": "8b59cc0b2e454e8704b4040b48680ec271defd69b6ce1ddad0c7e36616803045"
+    },
+    "question/mcq-07fe2e1a5ab3a4dfc9a75e19/option/1@ffad8170bc48c8b126cb1977ff7773bbb7248680fdd06e057372390fd925a929": {
+      "source": "Hazzard 8e",
+      "locator": "p. 422",
+      "firstSix": "Besides choking or coughing while eating",
+      "sha256": "e7e25359104c5ca34971b57ee64bb096f23711438dd0f75cd42ac504ea890ff3"
+    },
+    "question/mcq-07fe2e1a5ab3a4dfc9a75e19/option/2@b0b55eb34f10e06a728b5674a2ee62260bec51b77f4ca1434c8503412430523c": {
+      "source": "Hazzard 8e",
+      "locator": "p. 422",
+      "firstSix": "A weight loss of 5 or",
+      "sha256": "4833dcfc0cb92030375c406be3935a945143b8db96e7710662edc2921af73809"
+    },
+    "question/mcq-07fe2e1a5ab3a4dfc9a75e19/option/3@aea6747172c30c00c604c209c253551364fda4438a4dfb319fec0915276633c1": {
+      "source": "Hazzard 8e",
+      "locator": "p. 448",
+      "firstSix": "Most commonly the speech language pathologist",
+      "sha256": "beda1f0d16ccb5b725fd8be598a8e74b6d3d55121ed662a473dfabeaad1080d5"
+    },
+    "question/mcq-07fe2e1a5ab3a4dfc9a75e19/trap@0dcfbe7f3e693b4708b0fe034917b50a5bedcba62a9f92164df4e3c51fa0035a": {
+      "source": "Hazzard 8e",
+      "locator": "p. 429",
+      "firstSix": "Mirtazapine leads to more weight gain",
+      "sha256": "c825d1ab2f469ffe159020f7975d709cfe14db9a975feb155f847eadb921f3f6"
+    },
     "question/mcq-08180ce1951d787e895cecee/opening@550ac61e2f1440063a2b153ed1a135e0cf6ab04fab2b5ecc7ebffb2a4c60c554": {
       "source": "Hazzard 8e",
       "locator": "p. 696",
@@ -87599,6 +87581,90 @@
       "locator": "section: Discussion",
       "firstSix": "Therefore we were not sure whether",
       "sha256": "64b01e2b8f9ee84695241f6c55cc106cd263271d78b1ac41192e540b19f0418b"
+    },
+    "question/mcq-0af171c94d8cf5fc85b42dba/opening@2914e10a621f0f8ecd0450e8452764928542bd35e717c56ed6e626593e0e394f": {
+      "source": "guidelines/PMC10363282-dementia-guidelines-tables-fulltext.html",
+      "locator": "section: 17. NIMH Provisional Diagnostic Criteria for Depression of AD",
+      "firstSix": "Three or more of the following",
+      "sha256": "db322cabca5fb587f5cface1684fcac6e081236c75e62e438bf7d733c30fb6bc"
+    },
+    "question/mcq-0af171c94d8cf5fc85b42dba/opening@50ff931807bbfa6769e65703e6cb8732e295251f4f854f21ff9d5779f76d8d5c": {
+      "source": "guidelines/PMC10363282-dementia-guidelines-tables-fulltext.html",
+      "locator": "section: 17. NIMH Provisional Diagnostic Criteria for Depression of AD",
+      "firstSix": "Three or more of the following",
+      "sha256": "db322cabca5fb587f5cface1684fcac6e081236c75e62e438bf7d733c30fb6bc"
+    },
+    "question/mcq-0af171c94d8cf5fc85b42dba/option/0@a20c6fdbe945e9b034a4ee855acc9c252458730da8a7cdb9c19f42be3fe301b5": {
+      "source": "Hazzard 8e",
+      "locator": "p. 923",
+      "firstSix": "Depressive symptoms of poor concentration memory",
+      "sha256": "6b377f601212bcfd9845c8098f88237f32926eaa6ed6e6d24bdeacdd5bf357df"
+    },
+    "question/mcq-0af171c94d8cf5fc85b42dba/option/1@fd55ee76a41d61eee0312f076b2a83a586355e5ea56b8c9c6a722f62a878af61": {
+      "source": "Hazzard 8e",
+      "locator": "p. 923",
+      "firstSix": "Delirium has a wide range of",
+      "sha256": "a348f95ceea1bc50c1f0bb75604253e6999c0112ca3ca1f4c837dff67bd064c8"
+    },
+    "question/mcq-0af171c94d8cf5fc85b42dba/option/2@8d087e15c58f3cefe6617e5f7d57db3184ca0d7f70a9652eba247a8c18c27e24": {
+      "source": "guidelines/PMC10363282-dementia-guidelines-tables-fulltext.html",
+      "locator": "section: 17. NIMH Provisional Diagnostic Criteria for Depression of AD",
+      "firstSix": "Three or more of the following",
+      "sha256": "db322cabca5fb587f5cface1684fcac6e081236c75e62e438bf7d733c30fb6bc"
+    },
+    "question/mcq-0af171c94d8cf5fc85b42dba/option/3@b3227278fb1f65b304c0851f5f41171bf54df52fec0f74f74f96a48e5d6eaf3e": {
+      "source": "guidelines/PHQ-instruction-manual-Pfizer-phqscreeners.pdf",
+      "locator": "PDF p. 4",
+      "firstSix": "Major Depressive Syndrome if 2a or",
+      "sha256": "11a207d9a825796c1a5c4cbfc19de0b0993052e69ee5e8d9a23635747edf42a2"
+    },
+    "question/mcq-0af171c94d8cf5fc85b42dba/trap@eceaa41d53f3db9af68c17233954b27cb0710c3988f270e96b725c6267e4f2cd": {
+      "source": "Hazzard 8e",
+      "locator": "p. 923",
+      "firstSix": "For example depression in dementia is",
+      "sha256": "5aac26411151bd2fc9115d7002a96d8d6f736b66f8e56e77f54ab6d94ea85ecf"
+    },
+    "question/mcq-0ccb63b2ae3d5fe7b83bb2d4/opening@21fd5360e9f659b2b3cbe9ad106ab2bffbf79f5e8a65a96e2eeea2eb03963e97": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1016",
+      "firstSix": "In this background the only settings",
+      "sha256": "d07aeee204fe20c6f853fc18a3edf57e27a12956fdda91c2894d7641e25b762f"
+    },
+    "question/mcq-0ccb63b2ae3d5fe7b83bb2d4/opening@d813b73ed77de048c2da3fe5fa7d346ab6836296d2e83adbdb35a09b464a2e71": {
+      "source": "guidelines/PMC11351064-CANMAT-depression-fulltext.html",
+      "locator": "section: Q.3.j. What are the Safety Concerns and Drug Interactions With Antidepressants?",
+      "firstSix": "Combining SSRIs with nonsteroidal anti-inflammatory drugs",
+      "sha256": "1a5477b258a1a2a7028e3e7e7a875cf7c251109ff5f93bc0224bf47649a821cb"
+    },
+    "question/mcq-0ccb63b2ae3d5fe7b83bb2d4/option/0@9a1b4916f9e2a2516ceb81ae15602e0cf7947ab168438ca40cf270c35ac6e5de": {
+      "source": "guidelines/PMC11351064-CANMAT-depression-fulltext.html",
+      "locator": "section: Q.3.j. What are the Safety Concerns and Drug Interactions With Antidepressants?",
+      "firstSix": "SNRIs can cause increases in blood",
+      "sha256": "34e5ce28736c4e15d86a21972cdbfebc353e3d8e7a2da0f532694001523e8baa"
+    },
+    "question/mcq-0ccb63b2ae3d5fe7b83bb2d4/option/1@e36aa49afbc91bd9ddaeeb93bed2f8a252a193681cb3a57a4baadca89aed091a": {
+      "source": "guidelines/PMC11351064-CANMAT-depression-fulltext.html",
+      "locator": "section: Q.3.j. What are the Safety Concerns and Drug Interactions With Antidepressants?",
+      "firstSix": "Combining SSRIs with nonsteroidal anti-inflammatory drugs",
+      "sha256": "1a5477b258a1a2a7028e3e7e7a875cf7c251109ff5f93bc0224bf47649a821cb"
+    },
+    "question/mcq-0ccb63b2ae3d5fe7b83bb2d4/option/2@319e9b8bc35a22e57ffa2019cec4c587f40e8c04a5cbd4b2d6837357998b973e": {
+      "source": "guidelines/PMC11351064-CANMAT-depression-fulltext.html",
+      "locator": "section: Q.3.j. What are the Safety Concerns and Drug Interactions With Antidepressants?",
+      "firstSix": "Combining SSRIs with nonsteroidal anti-inflammatory drugs",
+      "sha256": "1a5477b258a1a2a7028e3e7e7a875cf7c251109ff5f93bc0224bf47649a821cb"
+    },
+    "question/mcq-0ccb63b2ae3d5fe7b83bb2d4/option/3@ea14211b36f1b4edba31786345464c4c5cb0ed2c2ee5784d74dc75bb56500f35": {
+      "source": "guidelines/FDA-label-trazodone-hydrochloride-tablets-2026-openFDA.json",
+      "locator": "section: warnings_and_cautions",
+      "firstSix": "Increased Risk of Bleeding Concomitant use",
+      "sha256": "de172d67e3a292c93355d19064a981d311432ad19322ca0d34cbabc9bcef29df"
+    },
+    "question/mcq-0ccb63b2ae3d5fe7b83bb2d4/trap@fa63bcb5c72d88a42d008d4f7ddc994e7bb27f3ff484d62a8a5db427d177d269": {
+      "source": "guidelines/PMC11351064-CANMAT-depression-fulltext.html",
+      "locator": "section: Q.3.j. What are the Safety Concerns and Drug Interactions With Antidepressants?",
+      "firstSix": "SNRIs can cause increases in blood",
+      "sha256": "34e5ce28736c4e15d86a21972cdbfebc353e3d8e7a2da0f532694001523e8baa"
     },
     "question/mcq-0d39df9d30c25db0caf64053/opening@00459c4a84eb436ee1d59f0dcb249d7f368946ccef893839575c3fc6d3741bd9": {
       "source": "Hazzard 8e",
@@ -87858,6 +87924,48 @@
       "firstSix": "1.7.12 Do not routinely offer antidepressants",
       "sha256": "ed826742ddec0ce42e0ad3130ee6d29fbcfc656e7425d30abb8ba3a433296887"
     },
+    "question/mcq-18886f370d65f0a16761b09f/opening@5a5dcb640040b26bdc70869bbb9cb84be4eff815abe76165388cdda83c07b914": {
+      "source": "guidelines/FDA-label-Rexulti-brexpiprazole-2026-openFDA.json",
+      "locator": "section: warnings_and_cautions",
+      "firstSix": "Other compulsive urges reported less frequently",
+      "sha256": "28427133b2f0b2f16fe0fe62bf009a394a951899657364925f94cb9af4730c9c"
+    },
+    "question/mcq-18886f370d65f0a16761b09f/opening@d4c074e7e1b83449ca4e7ad31bb74917f7f2c886919b74d73d6a2db08125a703": {
+      "source": "guidelines/FDA-label-Rexulti-brexpiprazole-2026-openFDA.json",
+      "locator": "section: warnings_and_cautions",
+      "firstSix": "Consider dose reduction or stopping the",
+      "sha256": "281b569c42e575ae05ab34214098143755a02179285ed414cc4f69693210362c"
+    },
+    "question/mcq-18886f370d65f0a16761b09f/option/0@56b18c0623c5a79f86c426e0fff71cb984eb524d44d9ac2fc2886010b98a1a5e": {
+      "source": "guidelines/PMC11351064-CANMAT-depression-fulltext.html",
+      "locator": "section: Serotonin-Dopamine Activity Modulators (Low-Dose Atypical Antipsychotics)",
+      "firstSix": "Common side effects with aripiprazole and",
+      "sha256": "ff8b21a09acce198d6f79e9efaf8da664f64a222ab959fda6e65f0475eaf47f7"
+    },
+    "question/mcq-18886f370d65f0a16761b09f/option/1@0acc5e33ba6b05e0a768fd6cd96c17cbb58b5e2a3a36e7e24e5f90054f6fd149": {
+      "source": "guidelines/NICE-NG222-2022-depression-in-adults-full-recommendations.html",
+      "locator": "section: 1.2.7",
+      "firstSix": "Discuss with the person how the",
+      "sha256": "9188da171c84351c8abfb934803453d3e3d32ed713f5ab4ec00c428681ad3433"
+    },
+    "question/mcq-18886f370d65f0a16761b09f/option/2@d051a0376b1affc128e913c468111bb26c57a0197a44d048bf5bed1ac8ede8a0": {
+      "source": "guidelines/FDA-label-Rexulti-brexpiprazole-2026-openFDA.json",
+      "locator": "section: warnings_and_cautions",
+      "firstSix": "Because patients may not recognize these",
+      "sha256": "46f679b386df708c52c46175b3cdd93d41841e1083988fc8e9001f96689d4bc0"
+    },
+    "question/mcq-18886f370d65f0a16761b09f/option/3@c73a8f3d5cd172ea8cea3d8a1e47ba0f5fc8c8c0bf052f0f8db1bfa7d06033ec": {
+      "source": "guidelines/FDA-label-Rexulti-brexpiprazole-2026-openFDA.json",
+      "locator": "section: warnings_and_cautions",
+      "firstSix": "Other compulsive urges reported less frequently",
+      "sha256": "28427133b2f0b2f16fe0fe62bf009a394a951899657364925f94cb9af4730c9c"
+    },
+    "question/mcq-18886f370d65f0a16761b09f/trap@ec0e6f229ab66ae867b0c4cbf18d2986c13b7788be388743a478c8024f3f732f": {
+      "source": "guidelines/FDA-label-Rexulti-brexpiprazole-2026-openFDA.json",
+      "locator": "section: warnings_and_cautions",
+      "firstSix": "Because patients may not recognize these",
+      "sha256": "46f679b386df708c52c46175b3cdd93d41841e1083988fc8e9001f96689d4bc0"
+    },
     "question/mcq-1943e9855f21858f55a7695f/opening@36fe9c48e0d67397a848e6a2cd94aabaf87b8745f3ab7f2c07621515982d336b": {
       "source": "guidelines/PMC11351064-CANMAT-depression-fulltext.html",
       "locator": "section: Q.5.b. What are Operational Definitions for Improvement, Response, and Remission?",
@@ -87905,6 +88013,42 @@
       "locator": "section: Q.7.a. What Contributes to a Poor Response to Treatment?",
       "firstSix": "For example undiagnosed sleep apnea may",
       "sha256": "c5ad4cc9c6aec2ca9da0c268c4c61c15477726da67b6b8bf5dfe48b1e8b10f9d"
+    },
+    "question/mcq-1a2a9050f1fd186c671da7c8/opening@b134aa68f701884586fb9f1862298dd1fdecfce75ba9119652c8dd17a08ef945": {
+      "source": "guidelines/NICE-NG222-2022-depression-in-adults-full-recommendations.html",
+      "locator": "section: 1.5.3",
+      "firstSix": "Only offer it if that is",
+      "sha256": "9eb7d470ce2e841de0ca3d960ab3b4f8df3be60bc1063ee79bce53399787faa4"
+    },
+    "question/mcq-1a2a9050f1fd186c671da7c8/option/0@2c249ecd1105866e0543bd85ad399508c4fc8abb5324fcd9692a63309547331a": {
+      "source": "guidelines/NICE-NG222-2022-depression-in-adults-full-recommendations.html",
+      "locator": "section: 1.5.2",
+      "firstSix": "Discuss treatment options with people with",
+      "sha256": "e5e0e70ad1a9aa12da1a9b6270651bb0e1aa68d83203eb7053d283b8cf716580"
+    },
+    "question/mcq-1a2a9050f1fd186c671da7c8/option/1@c06beba1c9d83f3bf944dc1e3cb73f0f848f903068daeab6c68323dc2457f232": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1015",
+      "firstSix": "Antidepressants treat major not minor depression",
+      "sha256": "7a0d1a2cd0cd9570f57ffe178906487f28dd3410cb541ab8e57c765d593c10bd"
+    },
+    "question/mcq-1a2a9050f1fd186c671da7c8/option/2@082f422b82058ce1203d75cacc7ac73a739cafd07458c44b672c54881a1087bb": {
+      "source": "guidelines/PMC11351064-CANMAT-depression-fulltext.html",
+      "locator": "section: Table 3.1.",
+      "firstSix": "In severe cases of MDE with",
+      "sha256": "954a2baaaca9e959ca7e5b203cc219abf2355e0db6b607da51335562121407e6"
+    },
+    "question/mcq-1a2a9050f1fd186c671da7c8/option/3@372776c5f1fd74eb76b4ed224f05e27b14fb41c87850e260515950418a162d14": {
+      "source": "guidelines/PMC11351064-CANMAT-depression-fulltext.html",
+      "locator": "section: Table 3.1.",
+      "firstSix": "1 Open in a new tab",
+      "sha256": "52a03e48f98fe6abf3de828240ef5140326c769819a04b79e846899313833eff"
+    },
+    "question/mcq-1a2a9050f1fd186c671da7c8/trap@b3cdb8134d3a13ba9ecb019d5cdec7fbc11942adf48b54a9d795a3b60cf8d2ec": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1015",
+      "firstSix": "Antidepressants treat major not minor depression",
+      "sha256": "7a0d1a2cd0cd9570f57ffe178906487f28dd3410cb541ab8e57c765d593c10bd"
     },
     "question/mcq-1a600327d37cdbbd4ebcf0e4/opening@6067f19bb0e89bb07da36eb0fce3abd1a5145c179c936d46b1e39ea59d4eb6d5": {
       "source": "Hazzard 8e",
@@ -88169,6 +88313,60 @@
       "locator": "section: SURGICAL TREATMENT",
       "firstSix": "Level III no change Principle Tissue",
       "sha256": "8ca8fb59e758224d6110d1b2fd11098a2b786fe1a85a146cc69a23877a3347ef"
+    },
+    "question/mcq-1df325ff4c186be6e976cada/opening@6f5b9c8b37efb0221a2ba8c379452b3ef765d6db91bf05606811768145f6814a": {
+      "source": "guidelines/PMC11351064-CANMAT-depression-fulltext.html",
+      "locator": "section: Q.3.j. What are the Safety Concerns and Drug Interactions With Antidepressants?",
+      "firstSix": "Agomelatine bupropion duloxetine and nefazodone are",
+      "sha256": "c936ba2638cd898e7407d18cd0d7a1cd6a1e708d734ebcf3aa187040d07c21dc"
+    },
+    "question/mcq-1df325ff4c186be6e976cada/opening@f52b4f6bedc2cdcc2dcfa09e7ab0f907a8c82d2b40ad9a22fd0cf9d8a618b119": {
+      "source": "guidelines/FDA-label-escitalopram-oral-solution-Chartwell-2025-openFDA.json",
+      "locator": "section: dosage_and_administration",
+      "firstSix": "2.5 Recommended Dosage for Specific Populations",
+      "sha256": "bc6301fdfbc442ae204f8f2ac5d04e72cb2220b4c72c966baac8649f7b25d41d"
+    },
+    "question/mcq-1df325ff4c186be6e976cada/option/0@0bb42fe3af8c5fb15ece6084c956405fc467c65fe01cad82abb0b524dafdc64d": {
+      "source": "guidelines/PMC11351064-CANMAT-depression-fulltext.html",
+      "locator": "section: Q.3.j. What are the Safety Concerns and Drug Interactions With Antidepressants?",
+      "firstSix": "Agomelatine bupropion duloxetine and nefazodone are",
+      "sha256": "c936ba2638cd898e7407d18cd0d7a1cd6a1e708d734ebcf3aa187040d07c21dc"
+    },
+    "question/mcq-1df325ff4c186be6e976cada/option/0@7eff50f1d167672a1cb4040b372676ca32a1b30dfd01df46495051893f567f37": {
+      "source": "guidelines/PMC10885705-TRD-older-adults-fulltext.html",
+      "locator": "section: Table 1.",
+      "firstSix": "Medication Starting Daily Dose Target Daily",
+      "sha256": "b07b2ee11fee917d835daed7bc85990e3ec57e00052b145673c805364cf038b8"
+    },
+    "question/mcq-1df325ff4c186be6e976cada/option/1@1085eda78538eece3bae0b9be88d664abc751c60bcdf41a042cd7c6f64f28937": {
+      "source": "guidelines/PMC11351064-CANMAT-depression-fulltext.html",
+      "locator": "section: Q.3.j. What are the Safety Concerns and Drug Interactions With Antidepressants?",
+      "firstSix": "Agomelatine bupropion duloxetine and nefazodone are",
+      "sha256": "c936ba2638cd898e7407d18cd0d7a1cd6a1e708d734ebcf3aa187040d07c21dc"
+    },
+    "question/mcq-1df325ff4c186be6e976cada/option/2@87d1a06af8a97a7ea66fc9efe7b4d33ceb778d296095063c0342ee4d7c9e0dcd": {
+      "source": "guidelines/PMC11351064-CANMAT-depression-fulltext.html",
+      "locator": "section: Q.3.j. What are the Safety Concerns and Drug Interactions With Antidepressants?",
+      "firstSix": "Agomelatine bupropion duloxetine and nefazodone are",
+      "sha256": "c936ba2638cd898e7407d18cd0d7a1cd6a1e708d734ebcf3aa187040d07c21dc"
+    },
+    "question/mcq-1df325ff4c186be6e976cada/option/2@be44ea44ab8d90b3739c4d5112a503d05a5472755c61aac58b0596902175a7aa": {
+      "source": "guidelines/PMC10885705-TRD-older-adults-fulltext.html",
+      "locator": "section: Table 2.",
+      "firstSix": "45 For patients in an anergic",
+      "sha256": "743c109cf19163a2017bba8d1b393ca046feb0d68e77fc94549869b51e3874ca"
+    },
+    "question/mcq-1df325ff4c186be6e976cada/option/3@0036feb4ec78897db3e1413bcb14fff760fd9ab4366a089f1134c966f1c20bd8": {
+      "source": "guidelines/PMC11351064-CANMAT-depression-fulltext.html",
+      "locator": "section: Q.3.j. What are the Safety Concerns and Drug Interactions With Antidepressants?",
+      "firstSix": "Agomelatine bupropion duloxetine and nefazodone are",
+      "sha256": "c936ba2638cd898e7407d18cd0d7a1cd6a1e708d734ebcf3aa187040d07c21dc"
+    },
+    "question/mcq-1df325ff4c186be6e976cada/trap@62513e29b03b34e49adc95de719ae0d263942de727360b1d5feba37a0289c67e": {
+      "source": "guidelines/PMC11351064-CANMAT-depression-fulltext.html",
+      "locator": "section: Q.3.j. What are the Safety Concerns and Drug Interactions With Antidepressants?",
+      "firstSix": "Agomelatine bupropion duloxetine and nefazodone are",
+      "sha256": "c936ba2638cd898e7407d18cd0d7a1cd6a1e708d734ebcf3aa187040d07c21dc"
     },
     "question/mcq-1e2a01386401e5c12b7b51af/opening@0ed07309ecafc8b34e0be3c78e6d4f7625c0487839dd878fea66abccbaed2436": {
       "source": "guidelines/NICE-NG222-2022-depression-in-adults-full-recommendations.html",
@@ -88830,6 +89028,48 @@
       "firstSix": "Lithium when combined with either nortriptyline",
       "sha256": "ecb61646106e1e81994629161993c6e1a55741b349c7ef3980f08cb6ffe2ce3b"
     },
+    "question/mcq-26492f4aaff827305fe130b1/opening@8e24bc698eceb65c95d7d39cb8eadeb70d3f5ccd68f84e9db1bdde5a15f7ed56": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1008",
+      "firstSix": "These especially in combination erode motivation",
+      "sha256": "039905c3c1b48e9c6e1ca6a2dcf67b46721907e45eb686aede939f071c7eab40"
+    },
+    "question/mcq-26492f4aaff827305fe130b1/opening@94ad02fde6fb13364e2f035a8ea03b425414a2c5ab2569a657799743699eb270": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1008",
+      "firstSix": "These especially in combination erode motivation",
+      "sha256": "039905c3c1b48e9c6e1ca6a2dcf67b46721907e45eb686aede939f071c7eab40"
+    },
+    "question/mcq-26492f4aaff827305fe130b1/option/0@2acb63474975743f05ef86c7de33978a89a046240cb36f3d18ccdcc8f360f38e": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1009",
+      "firstSix": "Some forms of social isolation such",
+      "sha256": "956c395c6bf9c445684f145d5055f787da6c97d6d7a81d843544d12e0dc56973"
+    },
+    "question/mcq-26492f4aaff827305fe130b1/option/1@ff2fa0842d695da9845ce4106e3f8f91ecc85df45403f4b74068b1b43dd07ddc": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1008",
+      "firstSix": "Starting with basic physiological needs eg",
+      "sha256": "cf6f1fa642915e14dc44be9f34b2d42eacf91ea4f5f3f11a442f020eb6b6b8e2"
+    },
+    "question/mcq-26492f4aaff827305fe130b1/option/2@319a264057c7e9614a0754bcbd9b2762f6c9722d16781d11bd43624af10865ee": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1008",
+      "firstSix": "In these situations anhedonia and hopelessness",
+      "sha256": "68dda804ef292c080a74027ffc7c9181594ceaadbf2cc67356e372d28605d131"
+    },
+    "question/mcq-26492f4aaff827305fe130b1/option/3@87d9efb750f8681d3e64468c432f9d3bc1ed8b88b9cfff7866ed28807a2723d4": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1025",
+      "firstSix": "They help characterize the type and",
+      "sha256": "1a78417f424c78abf9a9a576290c1422a49a7a6cd720c8c0f7d218cc95773b42"
+    },
+    "question/mcq-26492f4aaff827305fe130b1/trap@2b9b941e39ff9183440c71c7499e9bf6006f2a18a6e862b2874aaf09f2a49d19": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1009",
+      "firstSix": "Some forms of social isolation such",
+      "sha256": "956c395c6bf9c445684f145d5055f787da6c97d6d7a81d843544d12e0dc56973"
+    },
     "question/mcq-290c43cf994ada46465582fd/opening@04b3e23d94f9ab31ad851578a0783b1e20efa172e3333478c558aa0b0cafd115": {
       "source": "Hazzard 8e",
       "locator": "p. 946",
@@ -89268,6 +89508,42 @@
       "firstSix": "For non-pharmacological treatment of nocturia patients",
       "sha256": "f1ef9b6d302b78ad52b79a8e1765a5bb4109adc0c61dda9596c064ef49f44be4"
     },
+    "question/mcq-2f3521ffb3d82879cd5af8d1/opening@b603faba860057b8c5437f8681ae13bb657cfbac9700648cdb221d5580e34e9d": {
+      "source": "guidelines/PMC11351064-CANMAT-depression-fulltext.html",
+      "locator": "section: Figure 1.1.",
+      "firstSix": "Neuroimaging should be considered in the",
+      "sha256": "5d22b5d2082dada0e022b155e72d0939edb29d2f73eeeba374f91c26473509c8"
+    },
+    "question/mcq-2f3521ffb3d82879cd5af8d1/option/0@094975cde3804ce721a15c7fe0690a53a587675c1100488df4b195928b463637": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1025",
+      "firstSix": "For example brain imaging whether obtained",
+      "sha256": "26fe6997ee9a183c1b4748e5d5fff050420149fca0ea8e548b398dbdeed0b7dc"
+    },
+    "question/mcq-2f3521ffb3d82879cd5af8d1/option/1@27a96ce4c881bb03b3f373c8854b6925d4de77ba7f2f896543e77fcd008b426a": {
+      "source": "guidelines/PMC11351064-CANMAT-depression-fulltext.html",
+      "locator": "section: Figure 1.1.",
+      "firstSix": "Similarly there is no supportive evidence",
+      "sha256": "b996b56afa1cd6ef828c197366e1ec5d67bc590741d007b7f3aa0e113d228c11"
+    },
+    "question/mcq-2f3521ffb3d82879cd5af8d1/option/2@8ea004803043933d59ab802a7f6d9bbe461d8de2004158cde0db500c81654b7a": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1026",
+      "firstSix": "Other diagnostic tests and emerging methods",
+      "sha256": "a494da28f6e0e8bb7174a2902a0eadad1e55534c329e8933b65435e498b78656"
+    },
+    "question/mcq-2f3521ffb3d82879cd5af8d1/option/3@64b8872cea57c8bab33a516591434ccb0cf2479b578b42ba98c3782555a65e79": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1026",
+      "firstSix": "Other diagnostic tests and emerging methods",
+      "sha256": "a494da28f6e0e8bb7174a2902a0eadad1e55534c329e8933b65435e498b78656"
+    },
+    "question/mcq-2f3521ffb3d82879cd5af8d1/trap@c48e63be35de8dc1a59437e5343a2e489818f727bc76d4dfb92e357c54680007": {
+      "source": "guidelines/PMC11351064-CANMAT-depression-fulltext.html",
+      "locator": "section: Figure 1.1.",
+      "firstSix": "In addition neuroimaging may be recommended",
+      "sha256": "09072210755cafc974e02754282a5f7ea0ba16b15fc5e99b93357b41e9f28d1a"
+    },
     "question/mcq-3072ad7010f3bd40020ec654/opening@d0aadfdbf57c6e52225e3ecd5381fd3759beb614d8f2d1b463281ead129853b8": {
       "source": "Hazzard 8e",
       "locator": "p. 684",
@@ -89357,6 +89633,54 @@
       "locator": "p. 1016",
       "firstSix": "If withdrawal symptoms happen even with",
       "sha256": "561777fd4f2450aacb82bf77ec36893808a38ea13c042456adadc8dc93e69e11"
+    },
+    "question/mcq-32daa20d2b8170e6c34a875f/opening@b6be877ae877b5f238c11f10fa39e1d44d233fbaaebe073265b23f64df05d752": {
+      "source": "guidelines/FDA-label-Cymbalta-duloxetine-Lilly-2023.pdf",
+      "locator": "PDF p. 4",
+      "firstSix": "There is no evidence that dosages",
+      "sha256": "7365301f6823e299ae3311aae85cf42bfabaa9840a25fa6318f8a8aa162a463f"
+    },
+    "question/mcq-32daa20d2b8170e6c34a875f/opening@bf430642dc0363fbb601f0e73fa83ed944f7301e751618687881395106fd70a6": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1647",
+      "firstSix": "FDA guidelines caution against prescribing continuing",
+      "sha256": "14c4a384b0e7d6d52e3f1c138a5ce4de86abd09ca5fbdb4d3039b9952a766c62"
+    },
+    "question/mcq-32daa20d2b8170e6c34a875f/option/0@1e0d8ab4c4ee6532ef423e490ae906dbe1296a1966e5cb3ea9664159b9143d77": {
+      "source": "guidelines/FDA-label-Cymbalta-duloxetine-Lilly-2023.pdf",
+      "locator": "PDF p. 4",
+      "firstSix": "There is no evidence that dosages",
+      "sha256": "7365301f6823e299ae3311aae85cf42bfabaa9840a25fa6318f8a8aa162a463f"
+    },
+    "question/mcq-32daa20d2b8170e6c34a875f/option/1@b0f60948525c93e7dc2390e78307e035205866913a75c5fde5f2372991f64866": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1647",
+      "firstSix": "FDA guidelines caution against prescribing continuing",
+      "sha256": "14c4a384b0e7d6d52e3f1c138a5ce4de86abd09ca5fbdb4d3039b9952a766c62"
+    },
+    "question/mcq-32daa20d2b8170e6c34a875f/option/2@5a924619daf8d9c4b8c45eb38079322422273a92f9268703e9caf2c4c02185fd": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1653",
+      "firstSix": "TABLE 103-7 SUMMARY COMPARISON OF FDA-APPROVED",
+      "sha256": "472b4c1bf462c93e89f1b565b421acede749a91d813d411a62a675ec508bf550"
+    },
+    "question/mcq-32daa20d2b8170e6c34a875f/option/3@afcf67614af8818bc8d70a214f93d0ef085a697244bea443d619a56928a66ebc": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1647",
+      "firstSix": "Compared to duloxetine milnacipran is a",
+      "sha256": "881201d7c0badbfd6ddf828c7e8986f25d266772e815ea86ac840e096a892fc6"
+    },
+    "question/mcq-32daa20d2b8170e6c34a875f/trap@3cd65adb858549e871a53043dc037ac7a9635307c5ae1667c2d527354e77d7fb": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1647",
+      "firstSix": "FDA guidelines caution against prescribing continuing",
+      "sha256": "14c4a384b0e7d6d52e3f1c138a5ce4de86abd09ca5fbdb4d3039b9952a766c62"
+    },
+    "question/mcq-32daa20d2b8170e6c34a875f/trap@9c79bfeea7fc7d0f8b67ed77e958fd06c00e81d4433cb42b62cc9b10176777d6": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1647",
+      "firstSix": "Secondary tricyclic amines desipramine and nortriptyline",
+      "sha256": "bdcc5218c65487eed44d7deb42143d28104ac22533c46023dc8ee402c43e3d71"
     },
     "question/mcq-32dcdaa3fb20b8370e0e5930/opening@4e99ed67e9d56a9aeb936bd985c16fb91f5547aca9765d43625dcea754be3513": {
       "source": "guidelines/PMC11351064-CANMAT-depression-fulltext.html",
@@ -89766,6 +90090,48 @@
       "firstSix": "Imaging findings IF1 Predominant midbrain atrophy",
       "sha256": "1701a15d51a295b4113e7e37c70bc78a8f8c7448e2412551bcffefa578b3073e"
     },
+    "question/mcq-3d61a14b4b507a2f39b1f914/opening@213c987e912a6f8ca2e785faf2388a09b67b1a851bd7bc0bdfe5a8f74fc3ba3e": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1037",
+      "firstSix": "Collateral information from family members or",
+      "sha256": "5bcb8b593c201dbee3d4faa4217614ed8ae208ac327ae29091a7c4d39166f816"
+    },
+    "question/mcq-3d61a14b4b507a2f39b1f914/opening@66740c6bec607d3be1c4b304016ce8d30abf216b35286dea57bf15f078b8d713": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1037",
+      "firstSix": "Isolated often binge drinking episodes can",
+      "sha256": "96bf789901791018f85d9f002980560f5c1d84a2a4406bbd4a391058a54cb117"
+    },
+    "question/mcq-3d61a14b4b507a2f39b1f914/option/0@3370de95cee203a8b99e80286bcaf702c3816fe161a5b0f473038305db208f18": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1037",
+      "firstSix": "After chronic use elevated carbohydrate-deficient transferase",
+      "sha256": "82d5acd2b6fc4778a73cc172d0a868efbfd1cd222956cf32abde6923846c77a1"
+    },
+    "question/mcq-3d61a14b4b507a2f39b1f914/option/1@5c14d4755db137a64bd1db9a60c0bef3cf7eed54ef5491f80319777b0500832c": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1037",
+      "firstSix": "Two 10-item questionnaires that have been",
+      "sha256": "8bba6a315141e9cc6cd585cf0a40ae80e32dcbbace0054953d030ef7371e91ca"
+    },
+    "question/mcq-3d61a14b4b507a2f39b1f914/option/2@753a77ada8acc8d2d475467bf8092e4953e4680a1c01386b504066babd03be14": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1025",
+      "firstSix": "They help characterize the type and",
+      "sha256": "1a78417f424c78abf9a9a576290c1422a49a7a6cd720c8c0f7d218cc95773b42"
+    },
+    "question/mcq-3d61a14b4b507a2f39b1f914/option/3@c31d108e5d794ffec9d1a15c4bee78650ba685889b156bd94009ba9243e5a746": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1037",
+      "firstSix": "Collateral information from family members or",
+      "sha256": "5bcb8b593c201dbee3d4faa4217614ed8ae208ac327ae29091a7c4d39166f816"
+    },
+    "question/mcq-3d61a14b4b507a2f39b1f914/trap@97a49cf62fbf7d60dba1bcc3245376fb95a6952da4ba91bafc025c935498bcbb": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1037",
+      "firstSix": "Collateral information from family members or",
+      "sha256": "5bcb8b593c201dbee3d4faa4217614ed8ae208ac327ae29091a7c4d39166f816"
+    },
     "question/mcq-3e17551c9e002f5e0f1e7837/opening@78f17fe05c42eda6b543abf44daa7e844cb1bb8421499a8829a39929c8e1690a": {
       "source": "Hazzard 8e",
       "locator": "p. 946",
@@ -89826,6 +90192,54 @@
       "firstSix": "The data on primidone for the",
       "sha256": "07dc984d1c1853ac44141a78202fb99c561cc9c050e91d7665556d4fca6e001d"
     },
+    "question/mcq-4130caecc91ecec539928996/opening@2751f6f9c9b49144588b8883b83738b18e767e605f958ce9c57e2808cfe74639": {
+      "source": "guidelines/FDA-label-Pamelor-nortriptyline-SpecGx-2024-openFDA.json",
+      "locator": "section: drug_interactions",
+      "firstSix": "Furthermore whenever one of these other",
+      "sha256": "d179de521fb3cf843088cec73db8eb81422397968709ec77abdf40ed0abcfe9b"
+    },
+    "question/mcq-4130caecc91ecec539928996/opening@76d99f2d0c26b08825ee150520fc88a113ac035fa615fbe9ba7a98009a1f44d5": {
+      "source": "guidelines/PMC10885705-TRD-older-adults-fulltext.html",
+      "locator": "section: Table 1.",
+      "firstSix": "Medication Starting Daily Dose Target Daily",
+      "sha256": "b07b2ee11fee917d835daed7bc85990e3ec57e00052b145673c805364cf038b8"
+    },
+    "question/mcq-4130caecc91ecec539928996/option/0@885a4509967c41319d462e1984fd926f8efd594ae88f67b80fd913b12f613758": {
+      "source": "guidelines/PMC10885705-TRD-older-adults-fulltext.html",
+      "locator": "section: Table 1.",
+      "firstSix": "Medication Starting Daily Dose Target Daily",
+      "sha256": "b07b2ee11fee917d835daed7bc85990e3ec57e00052b145673c805364cf038b8"
+    },
+    "question/mcq-4130caecc91ecec539928996/option/1@2ed30f6a2746fe67013f2a8a1af83f78a0cecd9c7e7814aa979cc87feb0ed993": {
+      "source": "guidelines/FDA-label-Pamelor-nortriptyline-SpecGx-2024-openFDA.json",
+      "locator": "section: drug_interactions",
+      "firstSix": "Concomitant use of tricyclic antidepressants with",
+      "sha256": "0fefa63aeb249ec0935762b2b2a1f44fc9f4aa81b43868b13968972f700a685a"
+    },
+    "question/mcq-4130caecc91ecec539928996/option/2@b5cff68b97045fc5f5a70679f0578a6b668418601e5374ee7758baef2186a942": {
+      "source": "guidelines/PMC10885705-TRD-older-adults-fulltext.html",
+      "locator": "section: Table 1.",
+      "firstSix": "Medication Starting Daily Dose Target Daily",
+      "sha256": "b07b2ee11fee917d835daed7bc85990e3ec57e00052b145673c805364cf038b8"
+    },
+    "question/mcq-4130caecc91ecec539928996/option/3@3d94afb8a5aeb3fd3fd604c7bf8c68647624248326d5e6c93969867ef2f5749c": {
+      "source": "guidelines/FDA-label-Wellbutrin-XL-bupropion-Bausch-2026-openFDA.json",
+      "locator": "section: drug_interactions",
+      "firstSix": "Such drugs include certain antidepressants e.g",
+      "sha256": "5419dbb2fa5012b5229a5deb2c74c20f098a6396072f1361de5ef78c810da02b"
+    },
+    "question/mcq-4130caecc91ecec539928996/option/3@c4b6a97f9f94fbb21ec8a88955ec4b2a7c7a27b68480d45b7fa888dc54ee709e": {
+      "source": "guidelines/FDA-label-Pamelor-nortriptyline-SpecGx-2024-openFDA.json",
+      "locator": "section: drug_interactions",
+      "firstSix": "Furthermore whenever one of these other",
+      "sha256": "d179de521fb3cf843088cec73db8eb81422397968709ec77abdf40ed0abcfe9b"
+    },
+    "question/mcq-4130caecc91ecec539928996/trap@00ebb8dbaf57572ef8347254cfbed5f1e52df221f5af20b283845d54de3704a4": {
+      "source": "guidelines/FDA-label-Pamelor-nortriptyline-SpecGx-2024-openFDA.json",
+      "locator": "section: drug_interactions",
+      "firstSix": "Furthermore whenever one of these other",
+      "sha256": "d179de521fb3cf843088cec73db8eb81422397968709ec77abdf40ed0abcfe9b"
+    },
     "question/mcq-41711ac46fd9a482ffa6139f/opening@08396458d7c18ac4d86b4a285055886546f45fae102f72f3792bfd6c3d97f614": {
       "source": "guidelines/PMC11351064-CANMAT-depression-fulltext.html",
       "locator": "section: Serotonin-Dopamine Activity Modulators (Low-Dose Atypical Antipsychotics)",
@@ -89868,6 +90282,48 @@
       "firstSix": "Some agents with Level 1 evidence",
       "sha256": "6789d21b2a77074c84559d5ec9603c63c87db2cba77cdf5659565b85485dd46d"
     },
+    "question/mcq-417c50d8e439e3719d4900eb/opening@25e19d708054741f23d4e042b26ba726a3a00ef9a5045bb3bf30217ab97d5b8f": {
+      "source": "guidelines/FDA-label-Prozac-fluoxetine-Dista-2026-openFDA.json",
+      "locator": "section: contraindications",
+      "firstSix": "Do not use thioridazine within 5",
+      "sha256": "7c1f5ea7715e88bbd12b354764e4d1ff346a1c4d68951d9ee320a5724cf94cb8"
+    },
+    "question/mcq-417c50d8e439e3719d4900eb/opening@f2f3d716b8da6e72d8b974312df44ff05b9ce9e94ccab0e372c1cc1aa373da63": {
+      "source": "guidelines/PMC11351064-CANMAT-depression-fulltext.html",
+      "locator": "section: Q.7.d. When and how Should Antidepressants be Switched?",
+      "firstSix": "Switching to MAOIs requires at least",
+      "sha256": "d5471ea62c358c3d0bf340d0a2816eae19c7e36f6d6e92312c622edca9a2bf7d"
+    },
+    "question/mcq-417c50d8e439e3719d4900eb/option/0@0080bc1f22f75ff7673369459d3ad735d3b899c830f716906e9ae4a799d93876": {
+      "source": "guidelines/FDA-label-escitalopram-oral-solution-Chartwell-2025-openFDA.json",
+      "locator": "section: contraindications",
+      "firstSix": "4 CONTRAINDICATIONS Escitalopram is contraindicated in",
+      "sha256": "52b6e969385981a06e013752312f0605d6a85421725cf67ae901a89a04e8ba96"
+    },
+    "question/mcq-417c50d8e439e3719d4900eb/option/1@4a820fb2c27949dc7e9883fe448152cfe0d45c689d30c593132bec4559aa5298": {
+      "source": "guidelines/FDA-label-Pamelor-nortriptyline-SpecGx-2024-openFDA.json",
+      "locator": "section: contraindications",
+      "firstSix": "CONTRAINDICATIONS Monoamine Oxidase Inhibitors MAOIs The",
+      "sha256": "010621f43ae4eecd1980e1372a24b24df40afccf0d3f8687dd73d581cffe8986"
+    },
+    "question/mcq-417c50d8e439e3719d4900eb/option/2@329f82e6c7e3b323b6bc51ec60ba063ab12cef00aacb04086d503027952fbc91": {
+      "source": "guidelines/FDA-label-Wellbutrin-XL-bupropion-Bausch-2026-openFDA.json",
+      "locator": "section: drug_interactions",
+      "firstSix": "Conversely at least 14 days should",
+      "sha256": "183c98d4e6eeb13084f6f493e315802fda85b896e749876407357981db2902c9"
+    },
+    "question/mcq-417c50d8e439e3719d4900eb/option/3@1914e319c05897e46345ac20cfca2f5a391d8f40dd4f1d3c5dcccd7a37a8e29a": {
+      "source": "guidelines/FDA-label-Prozac-fluoxetine-Dista-2026-openFDA.json",
+      "locator": "section: dosage_and_administration",
+      "firstSix": "Conversely at least 5 weeks should",
+      "sha256": "efa4d23ace2d3ce1bf7bde3505718f0761ff3bce2bdac08de1c011653f1e8c4f"
+    },
+    "question/mcq-417c50d8e439e3719d4900eb/trap@cb2e74f2cc6d3a9ffd6e1ca387f458089834e49618606f976b09846434179de0": {
+      "source": "guidelines/FDA-label-Pamelor-nortriptyline-SpecGx-2024-openFDA.json",
+      "locator": "section: contraindications",
+      "firstSix": "CONTRAINDICATIONS Monoamine Oxidase Inhibitors MAOIs The",
+      "sha256": "010621f43ae4eecd1980e1372a24b24df40afccf0d3f8687dd73d581cffe8986"
+    },
     "question/mcq-4293bc4cf7ea2b3fc5d2e92f/opening@3b554d67604f38bbfbbe343e80072b94dc77bb69459cc288eeb9b7ee681d29fb": {
       "source": "guidelines/eScholarship-1zd719dv-Postuma-2015-MDS-PD-clinical-diagnostic-criteria-fulltext.pdf",
       "locator": "PDF p. 5",
@@ -89909,6 +90365,48 @@
       "locator": "PDF p. 5",
       "firstSix": "Although the cogwheel phenomenon is often",
       "sha256": "e26724640f431f1fdb3c188b9e301366e4c44899699d5afc281a71c8d1a9e601"
+    },
+    "question/mcq-43a1ec1081865e82416395c5/opening@8beede4e4d2f458f75cf5be0e00e2ca81be0d57ccceffeaa3730fdac251f5fbf": {
+      "source": "guidelines/PMC10885705-TRD-older-adults-fulltext.html",
+      "locator": "section: Table 1.",
+      "firstSix": "Medication Starting Daily Dose Target Daily",
+      "sha256": "b07b2ee11fee917d835daed7bc85990e3ec57e00052b145673c805364cf038b8"
+    },
+    "question/mcq-43a1ec1081865e82416395c5/opening@dc3fbe7fc3825319d2e6b5f6374929845b125a633a36c0a95de7d53ba0f2df42": {
+      "source": "guidelines/FDA-label-Wellbutrin-XL-bupropion-Bausch-2026-openFDA.json",
+      "locator": "section: warnings_and_cautions",
+      "firstSix": "Discontinue Wellbutrin XL and do not",
+      "sha256": "bf0c7e41b6da94381a5e190802e8c41efd37b206a957b9bb62e10e13fb633318"
+    },
+    "question/mcq-43a1ec1081865e82416395c5/option/0@3927098c045d3f903f2c9ce1f9e56c097910e0b508444455a29812e91156abd6": {
+      "source": "guidelines/FDA-label-Wellbutrin-XL-bupropion-Bausch-2026-openFDA.json",
+      "locator": "section: warnings_and_cautions",
+      "firstSix": "Discontinue Wellbutrin XL and do not",
+      "sha256": "bf0c7e41b6da94381a5e190802e8c41efd37b206a957b9bb62e10e13fb633318"
+    },
+    "question/mcq-43a1ec1081865e82416395c5/option/1@af89c4450e58550255ff0b28100bd61696af86a1f3852d8aa3a07d2d7b052305": {
+      "source": "guidelines/FDA-label-Pamelor-nortriptyline-SpecGx-2024-openFDA.json",
+      "locator": "section: contraindications",
+      "firstSix": "Myocardial Infarction Pamelor is contraindicated during",
+      "sha256": "979b8ca98dc357908eadfefaa82a612cac095064b47377dd07315aa1327592a7"
+    },
+    "question/mcq-43a1ec1081865e82416395c5/option/2@ef50f94fe8e76c1df0f0a0a52a949ca4ce5cf47b4fc2410414abc7a3ea53c352": {
+      "source": "guidelines/PMC10885705-TRD-older-adults-fulltext.html",
+      "locator": "section: Table 1.",
+      "firstSix": "Medication Starting Daily Dose Target Daily",
+      "sha256": "b07b2ee11fee917d835daed7bc85990e3ec57e00052b145673c805364cf038b8"
+    },
+    "question/mcq-43a1ec1081865e82416395c5/option/3@1b57faaea01b33a33c0152d410aa3ccf96f7477520a7e8b818178d3de970d9ea": {
+      "source": "guidelines/FDA-label-Celexa-citalopram-Allergan-2023-openFDA.json",
+      "locator": "section: warnings_and_cautions",
+      "firstSix": "CELEXA should be avoided in patients",
+      "sha256": "ca7a32e17258a2b290914af4322cf1ccdbf832dd487b9061fcf08faf148b829c"
+    },
+    "question/mcq-43a1ec1081865e82416395c5/trap@7365840c65a330bb91df0ae9b6365f515d158142a09b464934951bcb4ebfac71": {
+      "source": "guidelines/FDA-label-Wellbutrin-XL-bupropion-Bausch-2026-openFDA.json",
+      "locator": "section: warnings_and_cautions",
+      "firstSix": "The following conditions can also increase",
+      "sha256": "275c57762f082c83db27a2dff158a448bd65211a91f137204b669fe13f91d509"
     },
     "question/mcq-44107c26dcdf331dfecf57de/opening@86db85e4c101223f1b4a94a77a489cdf775c85366097f70f557a8767795435a4": {
       "source": "Hazzard 8e",
@@ -90131,6 +90629,90 @@
       "locator": "PDF p. 3",
       "firstSix": "Evidence Behind Preventive Measures for Cognitive",
       "sha256": "6032b0d30b3e9e8e8366661bdcd9a387b25ecc1831f7b20853bd3eea1f2cbe4e"
+    },
+    "question/mcq-4acca828c6c0c0e4ee310c67/opening@a54c36bce7e75a83c0553b0a995422da8db3d57c4b79afb6268196beef2d0a1a": {
+      "source": "guidelines/NICE-NG222-2022-depression-in-adults-full-recommendations.html",
+      "locator": "section: 1.16.9",
+      "firstSix": "Deliver multidisciplinary care plans for people",
+      "sha256": "d94342820afd219d3218446078a5fc82dd14c9da242fcaa9e8747cdad5961eed"
+    },
+    "question/mcq-4acca828c6c0c0e4ee310c67/opening@d040942b0f431ea776f3f4d0c6619d7db9e688791e4461e6e35b027bb8c99000": {
+      "source": "guidelines/NICE-NG222-2022-depression-in-adults-full-recommendations.html",
+      "locator": "section: 1.16.9",
+      "firstSix": "Deliver multidisciplinary care plans for people",
+      "sha256": "d94342820afd219d3218446078a5fc82dd14c9da242fcaa9e8747cdad5961eed"
+    },
+    "question/mcq-4acca828c6c0c0e4ee310c67/option/0@5d10dbb20a4b67a756ed75b3cb41ccefc594cde107ef1bd4fcfbcb6405d44d22": {
+      "source": "guidelines/NICE-NG222-2022-depression-in-adults-full-recommendations.html",
+      "locator": "section: 1.16.9",
+      "firstSix": "Deliver multidisciplinary care plans for people",
+      "sha256": "d94342820afd219d3218446078a5fc82dd14c9da242fcaa9e8747cdad5961eed"
+    },
+    "question/mcq-4acca828c6c0c0e4ee310c67/option/1@5a513282ce81c9b278781f6287523833b622d6ef46ac1d5f97b0a1c0687a21a0": {
+      "source": "guidelines/NICE-NG222-2022-depression-in-adults-full-recommendations.html",
+      "locator": "section: 1.3.2",
+      "firstSix": "Help build a trusting relationship with",
+      "sha256": "536e25da09db4f1e7f2f40a9d16e9e05d0c6884e8e4dd76c0b57d96a8b71052f"
+    },
+    "question/mcq-4acca828c6c0c0e4ee310c67/option/2@6efbc197615ffd3287842db27d734ee59757b6dee90c4656b895daeaa3a8aee4": {
+      "source": "guidelines/PMC11351064-CANMAT-depression-fulltext.html",
+      "locator": "section: Q.5.a. What is Measurement-Based Care?",
+      "firstSix": "Practically MBC in psychiatry comprises 3",
+      "sha256": "a77d3d73b1bad628fdee19fba2535f810071bd3928ffc7906785a7a222f6336e"
+    },
+    "question/mcq-4acca828c6c0c0e4ee310c67/option/3@f20613508298d600edd86dfd903c2513c2aad2c722816df3d1bdaf5ab7c32e1e": {
+      "source": "guidelines/NICE-NG222-2022-depression-in-adults-full-recommendations.html",
+      "locator": "section: 1.16.9",
+      "firstSix": "Deliver multidisciplinary care plans for people",
+      "sha256": "d94342820afd219d3218446078a5fc82dd14c9da242fcaa9e8747cdad5961eed"
+    },
+    "question/mcq-4acca828c6c0c0e4ee310c67/trap@386f786897f268a43b963e7a4873e6b0a638b3b80014eb4fb83f7c760bd0ddc1": {
+      "source": "guidelines/NICE-NG222-2022-depression-in-adults-full-recommendations.html",
+      "locator": "section: 1.3.2",
+      "firstSix": "Help build a trusting relationship with",
+      "sha256": "536e25da09db4f1e7f2f40a9d16e9e05d0c6884e8e4dd76c0b57d96a8b71052f"
+    },
+    "question/mcq-4b20db3139e84fcad438c0cf/opening@4ab06c08702d6877a10c7dd7c54eb13cdc875ee107130ac2a063d9a406286e86": {
+      "source": "guidelines/FDA-label-EffexorXR-venlafaxine-Viatris-2023-openFDA.txt",
+      "locator": "section: WARNING",
+      "firstSix": "5.3 Elevated Blood Pressure In controlled",
+      "sha256": "27e5917306603defc779c0dfc151611c50d7ac902eabf2bd179aac1ad766a05a"
+    },
+    "question/mcq-4b20db3139e84fcad438c0cf/opening@6f1fa0dca777130f236db57cbf4874f480aeb137274552ea20c7c81347d8d22f": {
+      "source": "guidelines/FDA-label-EffexorXR-venlafaxine-Viatris-2023-openFDA.txt",
+      "locator": "section: WARNING",
+      "firstSix": "Consider dose reduction or discontinuation of",
+      "sha256": "5c846f4f3673c1aca87767673c652fa3aa35c055c6894dcb8d4c3006b8eaf2e9"
+    },
+    "question/mcq-4b20db3139e84fcad438c0cf/option/0@980ab2ab2cde347cac833ca2d09cd76dc1d546c75b9b201b06c35a285e732f42": {
+      "source": "guidelines/FDA-label-EffexorXR-venlafaxine-Viatris-2023-openFDA.txt",
+      "locator": "section: WARNING",
+      "firstSix": "Consider dose reduction or discontinuation of",
+      "sha256": "5c846f4f3673c1aca87767673c652fa3aa35c055c6894dcb8d4c3006b8eaf2e9"
+    },
+    "question/mcq-4b20db3139e84fcad438c0cf/option/1@a6ec85efd0e245dbd9e1f9baa53b4fa13fa6563a1b991e28ad94ede188b4a60c": {
+      "source": "guidelines/NICE-NG222-2022-depression-in-adults-full-recommendations.html",
+      "locator": "section: 1.9.5",
+      "firstSix": "For example by increasing the dose",
+      "sha256": "4182e260221fbc642ca5b3e703de1e4e23065aadfa70bb015e692c49cec86bb5"
+    },
+    "question/mcq-4b20db3139e84fcad438c0cf/option/2@b6d6f8597a3b4e02ad08c5831037eec523d5acf2bb03fc9e6ffb739a67bc1a02": {
+      "source": "guidelines/PMC11351064-CANMAT-depression-fulltext.html",
+      "locator": "section: Q.3.j. What are the Safety Concerns and Drug Interactions With Antidepressants?",
+      "firstSix": "SNRIs can cause increases in blood",
+      "sha256": "34e5ce28736c4e15d86a21972cdbfebc353e3d8e7a2da0f532694001523e8baa"
+    },
+    "question/mcq-4b20db3139e84fcad438c0cf/option/3@f442b6936422047c677d4f482b8a37651219e34e1aedfea56978e87b30a1965b": {
+      "source": "guidelines/FDA-label-EffexorXR-venlafaxine-Viatris-2023-openFDA.txt",
+      "locator": "section: WARNING",
+      "firstSix": "Discontinuation Syndrome Taper dose and monitor",
+      "sha256": "895ba1aaf2d8d940583f1a72270b36cf57200639aa67f6a4ec10f364866724a9"
+    },
+    "question/mcq-4b20db3139e84fcad438c0cf/trap@5021bb332b5f6befbcf94970287c54e6fb2d1a04cc2afe26fdd9826dba62d7b8": {
+      "source": "Hazzard 8e",
+      "locator": "p. 929",
+      "firstSix": "Desvenlafaxine 50 100 Dizziness dry mouth",
+      "sha256": "e06a3f45d4bc128ac9e5a8796e67ea1ae0dcd52c9a6607f44b484269ec17b931"
     },
     "question/mcq-4bee25b18e6fe3dde6fca6d6/opening@2f5641251710632d8ba622988493bbec588fb78c192383dbe510cd6245eb9879": {
       "source": "articles/4_AA-revised-criteria-AD_Alz-Dement-2024_PMC11350039.xml",
@@ -90384,6 +90966,48 @@
       "firstSix": "However the absorption of extended-release levodopa",
       "sha256": "762b2fcf9e043ee70af1d17bb9568584a9f072617af58b140cda5aa5737a4608"
     },
+    "question/mcq-50266cbf40beafbf9ed6f412/opening@397c9c73832a6c70ee2e24a58c25c9d455540e8d518184a1a8413b34d3955cf4": {
+      "source": "guidelines/FDA-label-Eliquis-apixaban-openFDA-2026.json",
+      "locator": "section: drug_interactions",
+      "firstSix": "John's wort because such drugs will",
+      "sha256": "d7dd610e764cfe18cbbdd9d6c1e39af9e113f3072f5a6d16130e85c9f73dee35"
+    },
+    "question/mcq-50266cbf40beafbf9ed6f412/opening@f9320eb937c28c2a7b3a7a9637c7ce53208829f29bba1bafc542352c9f02b8ee": {
+      "source": "guidelines/FDA-label-Eliquis-apixaban-openFDA-2026.json",
+      "locator": "section: drug_interactions",
+      "firstSix": "Inducers of CYP3A4 and P-gp decrease",
+      "sha256": "8d6e53992ed69edefd8af328017ba945ec4b88e03b25f4545b86215fa7bd75bb"
+    },
+    "question/mcq-50266cbf40beafbf9ed6f412/option/0@4029c6964f32f6edcfa30c26e8853661ccabc44a3781f3539a81dd9afc994161": {
+      "source": "guidelines/FDA-label-Eliquis-apixaban-openFDA-2026.json",
+      "locator": "section: drug_interactions",
+      "firstSix": "7.2 12.3 7.1 Combined P-gp and",
+      "sha256": "604c8e0c190a997dbf826d3298be044e13bc0943939fc1b4fce83d1992a0430a"
+    },
+    "question/mcq-50266cbf40beafbf9ed6f412/option/1@94f2d1992f74b892d07d966791bf1e198b8e67fa40e42edd93b6beae6a73e088": {
+      "source": "guidelines/NICE-NG222-2022-depression-in-adults-full-recommendations.html",
+      "locator": "section: 1.4.38",
+      "firstSix": "Although there is evidence that St",
+      "sha256": "da0c0e3b1ad14c6614f690d0469a67df8f9bc17eca26001e47ddce96441ca53f"
+    },
+    "question/mcq-50266cbf40beafbf9ed6f412/option/2@555a810ff4ad17bcaec4327a9f3d4bc3afcc272207465a63e827d4bf507f7e77": {
+      "source": "guidelines/FDA-label-Eliquis-apixaban-openFDA-2026.json",
+      "locator": "section: drug_interactions",
+      "firstSix": "2.5 7.1 12.3 Simultaneous use of",
+      "sha256": "f31f0a0c874d4a99883f5ea258e4bbe390376cfae390f354c0991b4a5e0b6cbb"
+    },
+    "question/mcq-50266cbf40beafbf9ed6f412/option/3@f4345c20ad687960cfa696d0e0f4f50d00bf1a4d1117758895ca39cddde4b9b2": {
+      "source": "guidelines/FDA-label-escitalopram-oral-solution-Chartwell-2025-openFDA.json",
+      "locator": "section: warnings_and_cautions",
+      "firstSix": "Inform patients about the increased risk",
+      "sha256": "7fb3696743d58f86711c012ed1f4945ec7f866747a1bd26f1e20996bd476f875"
+    },
+    "question/mcq-50266cbf40beafbf9ed6f412/trap@2cfcbc85828e193c232de8c480ae9fe5e7c6fe64978fe6017ca72abfaa5cc452": {
+      "source": "guidelines/FDA-label-Eliquis-apixaban-openFDA-2026.json",
+      "locator": "section: drug_interactions",
+      "firstSix": "7.2 12.3 7.1 Combined P-gp and",
+      "sha256": "604c8e0c190a997dbf826d3298be044e13bc0943939fc1b4fce83d1992a0430a"
+    },
     "question/mcq-51b0504c81f09a84645a6645/opening@12ab6a8210d075d7ad1bbe44aa36f94c8cb0d4cb51bfb16e84cc1919fd442960": {
       "source": "exam-cited/Dementia - Lancet Commission 2024 (NEWEST).pdf",
       "locator": "PDF p. 23",
@@ -90467,6 +91091,48 @@
       "locator": "section: MEASUREMENTS AND MAIN RESULTS",
       "firstSix": "The CAM algorithm for diagnosis of",
       "sha256": "a403efd3f2289535038ee0fc452ea1356020eadff21f501c93782d981e792298"
+    },
+    "question/mcq-54168cc408cf0015226b2fea/opening@98360522a277ac4479e1d55bd8f1f03a49b00f0a1fc16231e4bc846f55dab2a3": {
+      "source": "guidelines/NICE-NG222-2022-depression-in-adults-full-recommendations.html",
+      "locator": "section: Chronic depressive symptoms",
+      "firstSix": "People with chronic depressive symptoms includes",
+      "sha256": "7f1baf02f2b28740f2de976dfc7da600ce07dc5732416b261dec735eee6f887a"
+    },
+    "question/mcq-54168cc408cf0015226b2fea/opening@a55180444790858e47eef3317524b557c92b0dcea80ef6f19c2ab96edf3bb75c": {
+      "source": "guidelines/NICE-NG222-2022-depression-in-adults-full-recommendations.html",
+      "locator": "section: 1.10.7",
+      "firstSix": "For people with chronic depressive symptoms",
+      "sha256": "2bd562af8e383eeb1735ea2aab95c1efbab2d567420057b1bd922dc1661514c0"
+    },
+    "question/mcq-54168cc408cf0015226b2fea/option/0@e2713c0f6fb47b6b2dc692f60eb8ee453fbad0e76b2dd5130e17767d2d6f0e83": {
+      "source": "guidelines/NICE-NG222-2022-depression-in-adults-full-recommendations.html",
+      "locator": "section: 1.10.7",
+      "firstSix": "For people with chronic depressive symptoms",
+      "sha256": "2bd562af8e383eeb1735ea2aab95c1efbab2d567420057b1bd922dc1661514c0"
+    },
+    "question/mcq-54168cc408cf0015226b2fea/option/1@263e4db396d2c155ccbcda55cbe61cac2e655f36fbad3593e850396b3d40e142": {
+      "source": "guidelines/NICE-NG222-2022-depression-in-adults-full-recommendations.html",
+      "locator": "section: 1.10.3",
+      "firstSix": "For people with chronic depressive symptoms",
+      "sha256": "a5bd458caa24c6ba8cddb7395add4defd4c6f503251b64251c2c429c7c3d3c3e"
+    },
+    "question/mcq-54168cc408cf0015226b2fea/option/2@8c9f2a95a6bcbb58b2bbf0ac62215917bafadc6af374e4d21ffaefd1c48fb8dd": {
+      "source": "guidelines/NICE-NG222-2022-depression-in-adults-full-recommendations.html",
+      "locator": "section: 1.8.7",
+      "firstSix": "Relapse prevention components of psychological interventions",
+      "sha256": "cda1bc07b36853331d1feeec1de61139ef52d468399ce7e62e008bd8f5402694"
+    },
+    "question/mcq-54168cc408cf0015226b2fea/option/3@bfb57cc70b9bfaa111a0503c688eed527cdbf865815b57dc3451e0abca2be5e1": {
+      "source": "guidelines/NICE-NG222-2022-depression-in-adults-full-recommendations.html",
+      "locator": "section: 1.10.7",
+      "firstSix": "For people with chronic depressive symptoms",
+      "sha256": "2bd562af8e383eeb1735ea2aab95c1efbab2d567420057b1bd922dc1661514c0"
+    },
+    "question/mcq-54168cc408cf0015226b2fea/trap@104c0d4a49564e0b9ff56720ba9c1028935966dd716bb670688a9ff66bd39efe": {
+      "source": "guidelines/NICE-NG222-2022-depression-in-adults-full-recommendations.html",
+      "locator": "section: 1.10.7",
+      "firstSix": "For people with chronic depressive symptoms",
+      "sha256": "2bd562af8e383eeb1735ea2aab95c1efbab2d567420057b1bd922dc1661514c0"
     },
     "question/mcq-57578f5c2331e3aeadd8f3df/opening@51c1bb843154be139ab5bbe367b1e42812f2cfdee472c00521b4ad0dd8b67653": {
       "source": "guidelines/FDA-label-ondansetron-hydrochloride-IV-openFDA.json",
@@ -90852,6 +91518,48 @@
       "firstSix": "The group receiving mirtazapine experienced increased",
       "sha256": "08243c7938599449280853d6211ea29ead8460c116edf1a48a685a57b4a1e70d"
     },
+    "question/mcq-5d00397b907cd81e511c9466/opening@be4ae61c5304cdf3ef01f49fe185b29fd0ce4b345dd1ee99265b9a41b223e593": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1012",
+      "firstSix": "Scores of 5 to 9 indicate",
+      "sha256": "88f24a11dccca4583108df5722065ec2f0b88cc4c862a8a93894478b731075cb"
+    },
+    "question/mcq-5d00397b907cd81e511c9466/opening@c31e99e7c8e3fdfef7d16c316f04fc20491573a1411675544c4d3f4658aa18f4": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1011",
+      "firstSix": "plus question 2 mood with symptoms",
+      "sha256": "8ef180d9b576c076f072b878aaf1687fa623b3f016fa6f1433d9b739eef560ab"
+    },
+    "question/mcq-5d00397b907cd81e511c9466/option/0@ac1847a47cb924528bcfd5d0c3a358a119e244336c194ac7ea95abea71d3688e": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1011",
+      "firstSix": "plus question 2 mood with symptoms",
+      "sha256": "8ef180d9b576c076f072b878aaf1687fa623b3f016fa6f1433d9b739eef560ab"
+    },
+    "question/mcq-5d00397b907cd81e511c9466/option/1@2ee6c6361f96b523a5aa32d279650543f934b88dd425d81fa475334ba73ffba5": {
+      "source": "guidelines/PMC11351064-CANMAT-depression-fulltext.html",
+      "locator": "section: Q.1.c. What Screening Tools can be Used?",
+      "firstSix": "While the use of screening questionnaires",
+      "sha256": "46f7bcc62ff2477a053ef7384e8a6d5df61dc0981138b2aa294985bb285ba04e"
+    },
+    "question/mcq-5d00397b907cd81e511c9466/option/2@315715d7d4120a68d0c8ba2c740f71f9a38bb88515b1cd542ff47823102109d3": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1392",
+      "firstSix": "The etiology of fatigue is multifold",
+      "sha256": "7bd1eb35ef215fc999da883dbf6d3f70cfedd741e89613632dfa7dc30a196510"
+    },
+    "question/mcq-5d00397b907cd81e511c9466/option/3@65822505d513fd444fa8b0f176b1881db1263d39941946d4acd15fc46c29dc58": {
+      "source": "guidelines/PMC11351064-CANMAT-depression-fulltext.html",
+      "locator": "section: Q.3.n. How are Comorbid Conditions Managed?",
+      "firstSix": "The bidirectional nature of the relationships",
+      "sha256": "f89df4aa84c86d6ad39ee1e153d837de4edb8668c3c5d43cd3e1c2b91392f8c3"
+    },
+    "question/mcq-5d00397b907cd81e511c9466/trap@d27c6c05fdf870b36ed35e57288a05c507ea1f4558ece983ff9db792cfc68dce": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1012",
+      "firstSix": "Scores of 5 to 9 indicate",
+      "sha256": "88f24a11dccca4583108df5722065ec2f0b88cc4c862a8a93894478b731075cb"
+    },
     "question/mcq-5d7d63932952dab96628cb99/opening@97878f85a3d0aba88a1803991a092a1de8bf0a2576322e9b6cd6c34ae2c99a57": {
       "source": "guidelines/PMC11561004-PD-motor-guideline-2024-fulltext.xml",
       "locator": "section: How effective are dopaminergic and non-dopaminergic substances compared to placebo for the treatment of freezing of gait in PD?",
@@ -91079,6 +91787,48 @@
       "locator": "section: PALLIATIVE WOUND CARE FOR SERIOUSLY ILL PATIENTS WITH PRESSURE ULCERS",
       "firstSix": "STAT Guideline 8.7 Alternative routes of",
       "sha256": "1520d5f516536e3cf7f3bcde7635b6f4c7d3f2042c7f589de0cf37ec7293efcd"
+    },
+    "question/mcq-6112dd6b32f410e6f4b6fedc/opening@27341af3da9528b332bc31ae670d8434893892ad1941a9476aab873ecd66a42d": {
+      "source": "guidelines/FDA-label-lithium-carbonate-AmericanHealthPackaging-2026-openFDA.json",
+      "locator": "section: dosage_and_administration",
+      "firstSix": "Lithium is not recommended for use",
+      "sha256": "e610b8fe74d7984947bed5c12e497f970f1be73a94f75e74f32933b9f4b3d776"
+    },
+    "question/mcq-6112dd6b32f410e6f4b6fedc/opening@8a281481a4dcaba3ee3f4d4af3eac0545dc1c3d8e60c328279be82f43d64fd51": {
+      "source": "guidelines/FDA-label-lithium-carbonate-AmericanHealthPackaging-2026-openFDA.json",
+      "locator": "section: use_in_specific_populations",
+      "firstSix": "8.6 Renal Impairment As lithium is",
+      "sha256": "6cd3f8c09314448c33729235bb5a2c943e66317929126e0d9ca6fb4e450c6287"
+    },
+    "question/mcq-6112dd6b32f410e6f4b6fedc/option/0@52daf7ed3a5e41f4aef53e5cd4234af266f51fc4a8a7d3fefc0fe54f0e874317": {
+      "source": "guidelines/FDA-label-lithium-carbonate-AmericanHealthPackaging-2026-openFDA.json",
+      "locator": "section: warnings_and_cautions",
+      "firstSix": "Where hypothyroidism exists careful monitoring of",
+      "sha256": "5230ac3bf46d86d9a18b991367998ae38706d37a4a86e3690f3f730766fc8245"
+    },
+    "question/mcq-6112dd6b32f410e6f4b6fedc/option/1@bc89d846ba98652df2958c51acbeea9828cdfc9e4a7af83fe57e98315663d895": {
+      "source": "guidelines/NICE-NG222-2022-depression-in-adults-full-recommendations.html",
+      "locator": "section: 1.4.30",
+      "firstSix": "Consider electrocardiogram ECG monitoring in people",
+      "sha256": "afdd1e468d93f01ad96492a49581d849d19aee8a37e4445079aa516e5a62d71c"
+    },
+    "question/mcq-6112dd6b32f410e6f4b6fedc/option/2@0847270568170d79452cda56a92827dba78525b03dc3b363220176345130e441": {
+      "source": "guidelines/FDA-label-lithium-carbonate-AmericanHealthPackaging-2026-openFDA.json",
+      "locator": "section: dosage_and_administration",
+      "firstSix": "2.5 Dosage Adjustments for Patients with",
+      "sha256": "dcd4d8657286efcb20e273a907379fe5b980d6f8476d6526ea9de7b7cf7b6333"
+    },
+    "question/mcq-6112dd6b32f410e6f4b6fedc/option/3@6cf1faac56b6ef6d97fa10cc90b976dc5b0e4de4d045b67b25db476debffae10": {
+      "source": "guidelines/NICE-NG222-2022-depression-in-adults-full-recommendations.html",
+      "locator": "section: 1.4.28",
+      "firstSix": "Determine the dose of lithium according",
+      "sha256": "2ce677135566c015766eede318aa6e5d72ae447bd3d590037973aeedc80356cd"
+    },
+    "question/mcq-6112dd6b32f410e6f4b6fedc/trap@6dfa624d0d6bbec903161bd58b355daf7f8f28e2dd28d08479e19d70cb3958fe": {
+      "source": "guidelines/FDA-label-lithium-carbonate-AmericanHealthPackaging-2026-openFDA.json",
+      "locator": "section: warnings_and_cautions",
+      "firstSix": "Where hypothyroidism occurs during lithium stabilization",
+      "sha256": "096fb99b34c9e256bd6a37044a7e1110316d13c8d85a9d68aaab54775ac4e825"
     },
     "question/mcq-616924f78920339a5d333846/opening@59085c8c27f7357fd631c510835ff9eaf17a2d49e631923a219fa600601fd97f": {
       "source": "guidelines/NICE-CG124-hip-fracture-management-2023-recommendations.html",
@@ -91704,6 +92454,48 @@
       "firstSix": "Someone can be surrounded by family",
       "sha256": "66db0333ad255e2cdb0ab18de731e90011ac70f1b9dbf012f282c855853bc2e2"
     },
+    "question/mcq-77bcd87b785d748aac8f7aac/opening@290316d4ff8acf6307f8d39094770ae528ce99a0ceb05466aed3e2e9e0cb5a95": {
+      "source": "guidelines/PMC11351064-CANMAT-depression-fulltext.html",
+      "locator": "section: Q.3.j. What are the Safety Concerns and Drug Interactions With Antidepressants?",
+      "firstSix": "In addition concurrent use of SSRIs",
+      "sha256": "deb767b1959b78a87e5dd3c308558d0686bade6354a4ee202c599a7662deb296"
+    },
+    "question/mcq-77bcd87b785d748aac8f7aac/opening@469cc5fd7b9a30718a2ed38eac375d70338df77457699f55b3fc030755d71aae": {
+      "source": "guidelines/FDA-label-escitalopram-oral-solution-Chartwell-2025-openFDA.json",
+      "locator": "section: warnings_and_cautions",
+      "firstSix": "Signs and symptoms of hyponatremia include",
+      "sha256": "dd8d6f668fb0a61df3f240a0a9ed73831977622eeea925ef6b060e81753f2d49"
+    },
+    "question/mcq-77bcd87b785d748aac8f7aac/option/0@4ae8b3030fa5649be766ed1d461baecab10b5d04734ad323b71600b90a1cd990": {
+      "source": "guidelines/PMC11351064-CANMAT-depression-fulltext.html",
+      "locator": "section: Q.5.d. What Laboratory Tests Should be Monitored During Treatment?",
+      "firstSix": "For instance liver function tests should",
+      "sha256": "5265760959a4186aa2c32cdcbb5fe9f081118c67c9c1622ba43439823f36c00c"
+    },
+    "question/mcq-77bcd87b785d748aac8f7aac/option/1@b87adf4d0a5e7f431d79d454d4a94f0c3c3d3e60a1d7762c5a53462d53f92e36": {
+      "source": "guidelines/FDA-label-escitalopram-oral-solution-Chartwell-2025-openFDA.json",
+      "locator": "section: warnings_and_cautions",
+      "firstSix": "Consider discontinuation of escitalopram in patients",
+      "sha256": "8f1e5c46385f7443f27010dcc1fbc2e2656b8249a571048bebf3bbfcfd505ce6"
+    },
+    "question/mcq-77bcd87b785d748aac8f7aac/option/2@3dc27735f7b1a4ed264707d9f43bb69a9c60a956f76a15476ce4dc406a568c14": {
+      "source": "guidelines/PMC11351064-CANMAT-depression-fulltext.html",
+      "locator": "section: Q.5.b. What are Operational Definitions for Improvement, Response, and Remission?",
+      "firstSix": "For example a total score of",
+      "sha256": "7d761752baafa244df6ebd55e14ba46734cb590e81bdf57e25ae0ea7cf471616"
+    },
+    "question/mcq-77bcd87b785d748aac8f7aac/option/3@cb3c83eb2896d2e44809e25f5fea0e38b9b84ea260058e379ec3f062c8e5e080": {
+      "source": "guidelines/PMC10885705-TRD-older-adults-fulltext.html",
+      "locator": "section: Table 1.",
+      "firstSix": "Medication Starting Daily Dose Target Daily",
+      "sha256": "b07b2ee11fee917d835daed7bc85990e3ec57e00052b145673c805364cf038b8"
+    },
+    "question/mcq-77bcd87b785d748aac8f7aac/trap@0412a54c98073315742e9bb5129ca8a1671bf8cd545048f78d6675d176abf388": {
+      "source": "guidelines/FDA-label-escitalopram-oral-solution-Chartwell-2025-openFDA.json",
+      "locator": "section: warnings_and_cautions",
+      "firstSix": "Signs and symptoms of hyponatremia include",
+      "sha256": "dd8d6f668fb0a61df3f240a0a9ed73831977622eeea925ef6b060e81753f2d49"
+    },
     "question/mcq-77c4a82edbf85f5c796aa57f/opening@7794e5eb852d8a0521e94f62c623d92ad45c62e88b3ed3b9aeb4019a579e6e25": {
       "source": "Hazzard 8e",
       "locator": "p. 948",
@@ -91751,6 +92543,54 @@
       "locator": "p. 948",
       "firstSix": "For those who have bloating because",
       "sha256": "751935c94ec4a9e8beb41a066297e8f2d13b323ca2b552a26ce5a7b5dfc016c7"
+    },
+    "question/mcq-781aaa771c70df96b31d2ee9/opening@0ad97f915ec2a698b86faab0b6f7b1f41240f52bd11ce674284c314474d663a8": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1552",
+      "firstSix": "The smallest available doses 25 and",
+      "sha256": "02d3de24ee0fb1a9ad748a1f4d0d44f4d367eb32d1b387ecfa1e2b4a06f007f7"
+    },
+    "question/mcq-781aaa771c70df96b31d2ee9/opening@2bfc47c0137159f9f0afdb15e075aa6af9e54ab0db5246900f611f5fe7abc353": {
+      "source": "guidelines/FDA-label-lithium-carbonate-AmericanHealthPackaging-2026-openFDA.json",
+      "locator": "section: warnings_and_cautions",
+      "firstSix": "Where hypothyroidism occurs during lithium stabilization",
+      "sha256": "096fb99b34c9e256bd6a37044a7e1110316d13c8d85a9d68aaab54775ac4e825"
+    },
+    "question/mcq-781aaa771c70df96b31d2ee9/option/0@48d42abed3547846d1652a16d09f275090b033d476e4ebef7f9ac63d18fe7e15": {
+      "source": "guidelines/PMC10885705-TRD-older-adults-fulltext.html",
+      "locator": "section: Table 2.",
+      "firstSix": "21 Lithium Low-dose lithium targeting blood",
+      "sha256": "c4441df52fa799d7d9f4909d7052f8857cc48ed8d647c35d5eedc4a2bab0e244"
+    },
+    "question/mcq-781aaa771c70df96b31d2ee9/option/1@1fe082c2886b5fd5ac2e031adcf8d4ece6e0d6e05cbe2dfa3858002f7581f569": {
+      "source": "guidelines/FDA-label-lithium-carbonate-AmericanHealthPackaging-2026-openFDA.json",
+      "locator": "section: warnings_and_cautions",
+      "firstSix": "Where hypothyroidism occurs during lithium stabilization",
+      "sha256": "096fb99b34c9e256bd6a37044a7e1110316d13c8d85a9d68aaab54775ac4e825"
+    },
+    "question/mcq-781aaa771c70df96b31d2ee9/option/1@9f10629d935e97922c563ccf430d482d40523198b40c65e08ea90291348b324d": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1552",
+      "firstSix": "In patients aged 65 or older",
+      "sha256": "b78891fefbc285f40c2a809b66e89ec504fd19d7629a84585517553c09831331"
+    },
+    "question/mcq-781aaa771c70df96b31d2ee9/option/2@16d6c6d1b138933fb470814b40bb36cec12e57baf45ee82bd8cecc02a0bf6e41": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1552",
+      "firstSix": "T3 or dessicated thyroid hormones should",
+      "sha256": "7930bb08278e41866169fa54078c2574c5750b5120d00233213c21061fb48af3"
+    },
+    "question/mcq-781aaa771c70df96b31d2ee9/option/3@a3aea4072c981bc858dc4186e2f213f860b1353113b7b1ebfb95b1ef64ed53bd": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1553",
+      "firstSix": "Subclinical hypothyroidism Subclinical hypothyroidism is defined",
+      "sha256": "22a53ad63c9bf31ec752da78359a23d1e83423b1b65072f71234ba052a53fff7"
+    },
+    "question/mcq-781aaa771c70df96b31d2ee9/trap@3982ccd39482a472bf8df5fadb5acc621fc73c767be61027370dd55ff1ea5293": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1552",
+      "firstSix": "T3 or dessicated thyroid hormones should",
+      "sha256": "7930bb08278e41866169fa54078c2574c5750b5120d00233213c21061fb48af3"
     },
     "question/mcq-782d8b9278c74d4866e31ebb/opening@d3c05020f88d2a33453ca1608ee62d634477b7031702523b5ebd4607ff28bc59": {
       "source": "guidelines/FDA-label-Wellbutrin-XL-bupropion-Bausch-2026-openFDA.json",
@@ -92070,6 +92910,42 @@
       "firstSix": "Domperidone is a peripherally active dopamine",
       "sha256": "148a844c8d0ac9b69dcd6f6aedc97294d75957090d0bb68b933ad30054460e7e"
     },
+    "question/mcq-7f0e3394c8114ffa0e829255/opening@c3a82e1ea6f0975b1a4423d3a2f976976ae15c29b7517134bef4bffc50ef5458": {
+      "source": "guidelines/NICE-NG222-2022-depression-in-adults-full-recommendations.html",
+      "locator": "section: 1.11.3",
+      "firstSix": "When delivering antidepressant medication in combination",
+      "sha256": "1e43341d605145cf7abb0043c445eb6f38f972ad78a30a67eeb77ec9ea22d269"
+    },
+    "question/mcq-7f0e3394c8114ffa0e829255/option/0@3b77dde78cb4a86eb5e2da1457442b7b4ccdf26eb0cf82eb72f8fa6eb577c90b": {
+      "source": "guidelines/NICE-NG222-2022-depression-in-adults-full-recommendations.html",
+      "locator": "section: 1.11.3",
+      "firstSix": "When delivering antidepressant medication in combination",
+      "sha256": "1e43341d605145cf7abb0043c445eb6f38f972ad78a30a67eeb77ec9ea22d269"
+    },
+    "question/mcq-7f0e3394c8114ffa0e829255/option/1@fc020d00141b5ebbb198287f97e7969bbee234ebb504c60a3ed4e5da573f982a": {
+      "source": "guidelines/PMC11351064-CANMAT-depression-fulltext.html",
+      "locator": "section: Q.1.d. What Factors are Important in Assessment and Diagnosis?",
+      "firstSix": "A comprehensive assessment should assess emotional",
+      "sha256": "79f547752c56f2049137a0ef91f81e3c1f6700b80cbd1835006a550ce9079600"
+    },
+    "question/mcq-7f0e3394c8114ffa0e829255/option/2@c0fcb6cd4328342536da2fc0b88f5b9ec9133c8edc090d5aba99f2db1b9d70e3": {
+      "source": "guidelines/PMC11351064-CANMAT-depression-fulltext.html",
+      "locator": "section: Q.2.b. Why is Symptom Remission Important?",
+      "firstSix": "However in defining remission and recovery",
+      "sha256": "0fc91ff3b856538d55f7417d1e781da175fda6bba31afec1445b6bd15eac4a9b"
+    },
+    "question/mcq-7f0e3394c8114ffa0e829255/option/3@ac3082a7f957b9885ce3842d57247532d65e3ec285a50dd916e592be3cab6b2c": {
+      "source": "guidelines/PMC11351064-CANMAT-depression-fulltext.html",
+      "locator": "section: Q.5.b. What are Operational Definitions for Improvement, Response, and Remission?",
+      "firstSix": "Studies show that clinicians and patients",
+      "sha256": "692768a63ef26703337adebbbcc9641836445d5d729a194b30d6d1f4a869a43b"
+    },
+    "question/mcq-7f0e3394c8114ffa0e829255/trap@1216041cb44bfc41c89d2428e363bb133ee26cebad0d5c99dc710285c414ede1": {
+      "source": "guidelines/PMC11351064-CANMAT-depression-fulltext.html",
+      "locator": "section: Q.1.d. What Factors are Important in Assessment and Diagnosis?",
+      "firstSix": "A comprehensive assessment should assess emotional",
+      "sha256": "79f547752c56f2049137a0ef91f81e3c1f6700b80cbd1835006a550ce9079600"
+    },
     "question/mcq-7f78a0078b0df8fd599d2b8c/opening@8ac626c969e880d6dad452e19bbe3ccaefb41660057f6c5aa3cc69b4de0a851b": {
       "source": "guidelines/eScholarship-1zd719dv-Postuma-2015-MDS-PD-clinical-diagnostic-criteria-fulltext.pdf",
       "locator": "PDF p. 8",
@@ -92159,6 +93035,48 @@
       "locator": "p. 944",
       "firstSix": "Slow-release preparations of ropinirole and pramipexole",
       "sha256": "869009e9a0e7843203e5a48340805edf031b1bbaffb73105f2d1ed6da82c349e"
+    },
+    "question/mcq-81af95e1ceb6a8e0affeffde/opening@0006d784dcb1fefa1a4a2f6f1ddd79cee771f14193bb98226e93ee3cad0d805b": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1032",
+      "firstSix": "Anxiogenic medications include anesthetics and analgesics",
+      "sha256": "291169570339dba954bddd81f9af63e5ec7e78b2d58f689b467387b27986130e"
+    },
+    "question/mcq-81af95e1ceb6a8e0affeffde/opening@f510afd5cd5e03940ca902265fc60263da93a6f703ce8b276bea7aa9378d5500": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1032",
+      "firstSix": "To accurately make this diagnosis and",
+      "sha256": "7db76a8f552177d0023a48c0b2a31b05a30a2a24171a55c5b21f2ebacbe3ff7e"
+    },
+    "question/mcq-81af95e1ceb6a8e0affeffde/option/0@2823cc297a7c4a22095657bcbda246dea9c3b6a8593ab86fa5729bedbab90f50": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1032",
+      "firstSix": "The substance may or may not",
+      "sha256": "ae5728ccd85307a97d4d63eae330afb7ee3deaa570a295c2985033a0592275d6"
+    },
+    "question/mcq-81af95e1ceb6a8e0affeffde/option/1@5174dd7d110ff624a41c5a5400b7c059d08245799dbf17f30d4617d8412db9cc": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1032",
+      "firstSix": "If the symptoms of anxiety are",
+      "sha256": "737289e445c3de19b0b95cb4674601876f976dc38c1a569b4760b86b65c23b02"
+    },
+    "question/mcq-81af95e1ceb6a8e0affeffde/option/2@5b2e0d74970f4f35be0d7dee0ada7167e4790eec4cc4f904c68d6b23b841969b": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1032",
+      "firstSix": "In some individuals anxiety may be",
+      "sha256": "ae73c0361e88cb14783e25bf01524b593ba13717f0040877accd46b35730a7d8"
+    },
+    "question/mcq-81af95e1ceb6a8e0affeffde/option/3@9b074dc19cf75ef3bdb67b8f9ef030039961804176ef26774e43dd8f4567787a": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1032",
+      "firstSix": "The core feature is excessive uncontrollable",
+      "sha256": "7587681e21bf3b5e31b08b3f8e1fe7181bdcb4fb8e147fb81c302d81f59fa646"
+    },
+    "question/mcq-81af95e1ceb6a8e0affeffde/trap@528b0d648be84a25340580ad606d8d62c01ff8b3369778c81ea667148a58f7cd": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1032",
+      "firstSix": "If the symptoms of anxiety are",
+      "sha256": "737289e445c3de19b0b95cb4674601876f976dc38c1a569b4760b86b65c23b02"
     },
     "question/mcq-85986952168024a2fc642cbe/opening@b9535cb4e60c8fa57b6010483958935759d66050966d63c5107168a0b8fb6349": {
       "source": "guidelines/NICE-NG222-2022-depression-in-adults-full-recommendations.html",
@@ -92430,6 +93348,48 @@
       "firstSix": "Motor complications wearing-off and dyskinesia are",
       "sha256": "08257c8d25d0cde260060a3caeb25422bdc85d883a3dc57f80e40d1a184266d6"
     },
+    "question/mcq-8a34fe394596831581c11c9e/opening@565229c2f313e7251c9123feb70fb6280bec4a5cc2691bb181a004bd184e2d95": {
+      "source": "guidelines/NICE-NG222-2022-depression-in-adults-full-recommendations.html",
+      "locator": "section: 1.2.13",
+      "firstSix": "When depression is accompanied by symptoms",
+      "sha256": "dd62edc10df59c8020011638673a4d96d4fb8db283ea70f06b883815722fdde5"
+    },
+    "question/mcq-8a34fe394596831581c11c9e/opening@6d5905d3eafa73632d9260bfc25e58248434328df80476a26e77e355526e1289": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1032",
+      "firstSix": "Fortunately in many cases when depression",
+      "sha256": "a2f4de31f0f52a234a93a597a97a1700bc7d3a7ea7a3e03ddcc9ea85db904774"
+    },
+    "question/mcq-8a34fe394596831581c11c9e/option/0@a11956b66db8cf1bdd6f66fc3ee48610f5f4cea28116ef9807c3cc0dfdd3efbd": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1032",
+      "firstSix": "In some individuals anxiety may be",
+      "sha256": "ae73c0361e88cb14783e25bf01524b593ba13717f0040877accd46b35730a7d8"
+    },
+    "question/mcq-8a34fe394596831581c11c9e/option/1@8e3b1a57c0ea0dc2a5772e52599148751b61456bba8a19fa7ae5c4d775e6f3b4": {
+      "source": "guidelines/NICE-NG222-2022-depression-in-adults-full-recommendations.html",
+      "locator": "section: 1.2.13",
+      "firstSix": "When the person has an anxiety",
+      "sha256": "77a634b8de4211cca29dd149813c3fb9c25aedad9f007878354f745f84b4b88f"
+    },
+    "question/mcq-8a34fe394596831581c11c9e/option/2@682c606e19c4f4a2113ddd930ebcab1543db4dbb2e9ae2eba15c9363ca73329e": {
+      "source": "guidelines/PMC11351064-CANMAT-depression-fulltext.html",
+      "locator": "section: Q.3.g. How do DSM-5-TR Specifiers and Symptom Dimensions Influence Medication Selection?",
+      "firstSix": "However there is no evidence for",
+      "sha256": "25da655ddbc75af1c43cb47e178c8ba335cf2f2bdc02b68057e15f73886c6161"
+    },
+    "question/mcq-8a34fe394596831581c11c9e/option/3@128c012e451329cecbc0f253e8bcce439ce371213ac8f837ea821c549283c098": {
+      "source": "guidelines/PMC11351064-CANMAT-depression-fulltext.html",
+      "locator": "section: Q.3.g. How do DSM-5-TR Specifiers and Symptom Dimensions Influence Medication Selection?",
+      "firstSix": "Similarly the DSM-5-TR specifier with anxious",
+      "sha256": "7694aa9b0f85d0c92ffd651cc3b3cc96ef63fec1cc7250397a968cd6c6c23341"
+    },
+    "question/mcq-8a34fe394596831581c11c9e/trap@3d7c14d221332a5f1bc41d1dd34a77bec5acd9d500b5e7257e32f27bd28e850a": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1032",
+      "firstSix": "The core feature is excessive uncontrollable",
+      "sha256": "7587681e21bf3b5e31b08b3f8e1fe7181bdcb4fb8e147fb81c302d81f59fa646"
+    },
     "question/mcq-8b2e95d188a5ddb36e006c25/opening@1cf60baa983149c02279f40812f7b05a0cfeee4896af72e99fee34f007d22acc": {
       "source": "guidelines/PMC11157782-Parkinson-guideline-2024-fulltext.xml",
       "locator": "section: Impulse control disorders",
@@ -92561,6 +93521,48 @@
       "locator": "p. 685",
       "firstSix": "Deep tissue PI is almost always",
       "sha256": "6dd665a07bf291388e02aed39aa0bace3f5aedc4cfba171a0f7906897d9f4961"
+    },
+    "question/mcq-8d1ecd42f10e87fffb66206e/opening@e775085a001c12ab6db6f81dbddd18b8400fa1b8a91ccba2d941a2e60b39688f": {
+      "source": "guidelines/PMC11351064-CANMAT-depression-fulltext.html",
+      "locator": "section: Q.3.k. Can Pharmacogenetic Testing Inform Medication Selection?",
+      "firstSix": "Hence CANMAT does not recommend the",
+      "sha256": "58bacd54d1eb5e1ed499cf33c336af50c5ccfb8a03968a37bdae67671e244136"
+    },
+    "question/mcq-8d1ecd42f10e87fffb66206e/opening@ff5b04d51e8de167b97025a7a878e8dc3830ae63e318a7032a0002e5a9067a16": {
+      "source": "guidelines/PMC11351064-CANMAT-depression-fulltext.html",
+      "locator": "section: Q.3.a. How is the Initial Treatment Selected?",
+      "firstSix": "CANMAT recommendations are based primarily on",
+      "sha256": "278944a51224a380f8e3fa20cb2a3dffdcf24de30fa2d7d69f8ff0f269ff2355"
+    },
+    "question/mcq-8d1ecd42f10e87fffb66206e/option/0@286e54612913a15496e72ef29c272314317c43003879bd45a4e4997abda9b08f": {
+      "source": "guidelines/PMC11351064-CANMAT-depression-fulltext.html",
+      "locator": "section: Q.3.a. How is the Initial Treatment Selected?",
+      "firstSix": "CANMAT recommendations are based primarily on",
+      "sha256": "278944a51224a380f8e3fa20cb2a3dffdcf24de30fa2d7d69f8ff0f269ff2355"
+    },
+    "question/mcq-8d1ecd42f10e87fffb66206e/option/1@4116b98f0f3314cee929042b1b89a331e765f69f3bb28cc08d44575cf85f1df4": {
+      "source": "guidelines/PMC11351064-CANMAT-depression-fulltext.html",
+      "locator": "section: Q.3.k. Can Pharmacogenetic Testing Inform Medication Selection?",
+      "firstSix": "Hence CANMAT does not recommend the",
+      "sha256": "58bacd54d1eb5e1ed499cf33c336af50c5ccfb8a03968a37bdae67671e244136"
+    },
+    "question/mcq-8d1ecd42f10e87fffb66206e/option/2@c202d9f17ee2cb566c895308f6267f209d1e4f4264593cb5a600b2e949c3ebcf": {
+      "source": "guidelines/PMC11351064-CANMAT-depression-fulltext.html",
+      "locator": "section: Q.3.l. Can Other Biomarkers Inform Treatment Selection?",
+      "firstSix": "Because of the small effect size",
+      "sha256": "f83eba29a93499aaa5ec60e4e469efc9b1791a16c64bb6ff1dd8bb1084cd5313"
+    },
+    "question/mcq-8d1ecd42f10e87fffb66206e/option/3@505571c2ac74d5f01cb08818ee341b5bc83bac69f8de1982200576bb99a0e6f6": {
+      "source": "guidelines/PMC11351064-CANMAT-depression-fulltext.html",
+      "locator": "section: Q.3.g. How do DSM-5-TR Specifiers and Symptom Dimensions Influence Medication Selection?",
+      "firstSix": "In the CANMAT 2016 guidelines the",
+      "sha256": "a6c7ec447c2ec877c4faf904d17c62da0975aed05027f98b091508adc7b92139"
+    },
+    "question/mcq-8d1ecd42f10e87fffb66206e/trap@cf59529d15f0348db53ebe96281802dbec74160a6023491693fe436136393858": {
+      "source": "guidelines/PMC11351064-CANMAT-depression-fulltext.html",
+      "locator": "section: Q.3.k. Can Pharmacogenetic Testing Inform Medication Selection?",
+      "firstSix": "Hence CANMAT does not recommend the",
+      "sha256": "58bacd54d1eb5e1ed499cf33c336af50c5ccfb8a03968a37bdae67671e244136"
     },
     "question/mcq-8d774248eb010d21dd2abaad/opening@062f720b83cae3772e5df9b55df87e4c6b01d28380468b5a457e31ed85ec121b": {
       "source": "guidelines/APA-2016-Reus-AmJPsychiatry-antipsychotics-dementia-fulltext-2.pdf",
@@ -92807,6 +93809,48 @@
       "locator": "p. 1014",
       "firstSix": "It involves coordination between the patient",
       "sha256": "0aea7793522796bf6a17dadecdd49ef7b80326b89f075bb3d5151b7c53a7fe6f"
+    },
+    "question/mcq-945d43cb41f6e652de056a32/opening@84e6fae98229eda490a78b61620e89fd3ddc9eee3006e61a3226db2bae0929be": {
+      "source": "guidelines/PMC11351064-CANMAT-depression-fulltext.html",
+      "locator": "section: Table 3.1.",
+      "firstSix": "In severe cases of MDE with",
+      "sha256": "954a2baaaca9e959ca7e5b203cc219abf2355e0db6b607da51335562121407e6"
+    },
+    "question/mcq-945d43cb41f6e652de056a32/opening@f2738c7147141bd8af29092556fc34805ba22cc449d495b159bca888980f7b57": {
+      "source": "guidelines/PMC11351064-CANMAT-depression-fulltext.html",
+      "locator": "section: Table 3.1.",
+      "firstSix": "In severe cases of MDE with",
+      "sha256": "954a2baaaca9e959ca7e5b203cc219abf2355e0db6b607da51335562121407e6"
+    },
+    "question/mcq-945d43cb41f6e652de056a32/option/0@4e10aa8a714f5aa02057294b0d3e7d7c80d2b558fc02abbeb0defdc758f2de75": {
+      "source": "guidelines/PMC11351064-CANMAT-depression-fulltext.html",
+      "locator": "section: Table 3.1.",
+      "firstSix": "For MDE of moderate severity with",
+      "sha256": "756fd85a9f3ef739c6f77fcd061515aa2e7977fa46c68bc87169fb4590d0b627"
+    },
+    "question/mcq-945d43cb41f6e652de056a32/option/1@cc9f304e26f31fef889687e9ec006ace3f3e4ed743cb01ba917368a911b9e123": {
+      "source": "guidelines/PMC11351064-CANMAT-depression-fulltext.html",
+      "locator": "section: Table 3.1.",
+      "firstSix": "For severe MDE with psychotic symptoms",
+      "sha256": "8127bdcb2c13339af63f77ca4c9f6ddb629e90b5af79de356f02ddbd4a90460a"
+    },
+    "question/mcq-945d43cb41f6e652de056a32/option/2@0893468b1a01444698fb41dee58cf0e612a96bf731eabdd0dd0bf70f32821a06": {
+      "source": "guidelines/PMC11351064-CANMAT-depression-fulltext.html",
+      "locator": "section: Table 3.1.",
+      "firstSix": "In the most severe MDEs and/or",
+      "sha256": "ebb9ea471861f91d97dc9358e512bc31317ed42182ff55c08256fde3aef39672"
+    },
+    "question/mcq-945d43cb41f6e652de056a32/option/3@2c2ff23efe4166c9a6f1fd0ba6d7b7f062a18cb8fed1608315e2c8b147dc78e9": {
+      "source": "guidelines/PMC11351064-CANMAT-depression-fulltext.html",
+      "locator": "section: Table 3.1.",
+      "firstSix": "In severe cases of MDE with",
+      "sha256": "954a2baaaca9e959ca7e5b203cc219abf2355e0db6b607da51335562121407e6"
+    },
+    "question/mcq-945d43cb41f6e652de056a32/trap@2e4abb4c989e0c268111d3c76ef147c0d672c06e933a0b20ad006c80b4befa63": {
+      "source": "guidelines/PMC11351064-CANMAT-depression-fulltext.html",
+      "locator": "section: Table 3.1.",
+      "firstSix": "In severe cases of MDE with",
+      "sha256": "954a2baaaca9e959ca7e5b203cc219abf2355e0db6b607da51335562121407e6"
     },
     "question/mcq-94d8d083a8c02aada8820fe9/opening@065b9b135fcfd840feb2c3e1a76e85d0ea2570d66aa0d08cce2618fe45425cb3": {
       "source": "guidelines/PMC9523684-World-Falls-Guidelines-2022-AgeAgeing-fulltext.xml",
@@ -93456,6 +94500,48 @@
       "firstSix": "Of the atypical parkinsonian syndromes CBS",
       "sha256": "1119d66fa96ce2c35b808de2d5f5f89515480d40c9f0a7686fdd8878772ec9bf"
     },
+    "question/mcq-a33b7846f99d7b682c17aa6d/opening@0c43ce1ed035ca99dac9f1e94b96db9fd6e1515bc101ed92fd0a216a92a5ca87": {
+      "source": "guidelines/NICE-NG222-2022-depression-in-adults-full-recommendations.html",
+      "locator": "section: 1.2.5",
+      "firstSix": "If a person has language or",
+      "sha256": "30d0cb1d054c2a88e54ad011a23d6926f408f818dc01b1571d6ae731e3a4eabb"
+    },
+    "question/mcq-a33b7846f99d7b682c17aa6d/opening@6296934ac1847c27ff06e8778d350086f62eddc105412baa85907cc217fb214f": {
+      "source": "guidelines/NICE-NG222-2022-depression-in-adults-full-recommendations.html",
+      "locator": "section: 1.2.5",
+      "firstSix": "If a person has language or",
+      "sha256": "30d0cb1d054c2a88e54ad011a23d6926f408f818dc01b1571d6ae731e3a4eabb"
+    },
+    "question/mcq-a33b7846f99d7b682c17aa6d/option/0@d2f0c3180bea552d7c413c139bc0654acae4eecc6b95a54fee5dbac7488563db": {
+      "source": "guidelines/PMC11351064-CANMAT-depression-fulltext.html",
+      "locator": "section: Q.1.d. What Factors are Important in Assessment and Diagnosis?",
+      "firstSix": "A comprehensive assessment should assess emotional",
+      "sha256": "79f547752c56f2049137a0ef91f81e3c1f6700b80cbd1835006a550ce9079600"
+    },
+    "question/mcq-a33b7846f99d7b682c17aa6d/option/1@562f35dc9d286b05b035f86007dd8d8f678b6b03f133def883c10f86b096cb0c": {
+      "source": "guidelines/NICE-NG222-2022-depression-in-adults-full-recommendations.html",
+      "locator": "section: 1.2.5",
+      "firstSix": "If a person has language or",
+      "sha256": "30d0cb1d054c2a88e54ad011a23d6926f408f818dc01b1571d6ae731e3a4eabb"
+    },
+    "question/mcq-a33b7846f99d7b682c17aa6d/option/2@61c6f7a4fb5424a687901822506768324a229d0a2d1ee1df369c0a9ad40f38e0": {
+      "source": "guidelines/NICE-NG222-2022-depression-in-adults-full-recommendations.html",
+      "locator": "section: 1.2.6",
+      "firstSix": "Also take into account both the",
+      "sha256": "404178cc7e21ac4c6ec70f164a24aa7abf5166887e0a5ab65706a79bea4869ac"
+    },
+    "question/mcq-a33b7846f99d7b682c17aa6d/option/3@a358ebad6fe550307b1c8f0ff310f75007901ad80dfa81d731a95ab3047bb23c": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1017",
+      "firstSix": "People with depression are often slow",
+      "sha256": "23ac0c6bc785592bee5da878ea1d05241221dd1c8626d9090a1769ede672cfcd"
+    },
+    "question/mcq-a33b7846f99d7b682c17aa6d/trap@ea046b2df76772a177cfbec6544508c320735e65e78b6e21e07dc4fa38740c89": {
+      "source": "guidelines/NICE-NG222-2022-depression-in-adults-full-recommendations.html",
+      "locator": "section: 1.2.5",
+      "firstSix": "If a person has language or",
+      "sha256": "30d0cb1d054c2a88e54ad011a23d6926f408f818dc01b1571d6ae731e3a4eabb"
+    },
     "question/mcq-a380308d781b2062cec6dbec/opening@1ee2ef9f38b9a2e9c90ca9858cbacb936b060522295ca21746f774fcabc5ab70": {
       "source": "guidelines/PMC11561004-PD-motor-guideline-2024-fulltext.xml",
       "locator": "section: What influences the prioritization of different dopamine agonists for individual patients?",
@@ -93623,6 +94709,168 @@
       "locator": "section: What influences the prioritization of different dopamine agonists for individual patients?",
       "firstSix": "Dose adjustment is not required for",
       "sha256": "23d176d9d5bfd4a9d8059f34b209f1a9ca26fa1751910fbf5fe2cb05db6b5002"
+    },
+    "question/mcq-a9d55c3ebcac7bc63887daf4/opening@02773e930400a95f227d3031eddfea5bbd205221f1637366dce80d78e67d1f06": {
+      "source": "guidelines/FDA-label-varenicline-tartrate-2026-openFDA.json",
+      "locator": "section: warnings_and_cautions",
+      "firstSix": "However some of these adverse events",
+      "sha256": "94a3f9afde2fd30d3fd3d3f84ce2ebeb5df4a8d8d754042d072645a8411cf0f6"
+    },
+    "question/mcq-a9d55c3ebcac7bc63887daf4/opening@c4d1493e868448aa99c546df5f265c326dfcce4ff73e9465357614563e7c8093": {
+      "source": "guidelines/FDA-label-varenicline-tartrate-2026-openFDA.json",
+      "locator": "section: warnings_and_cautions",
+      "firstSix": "Advise patients and caregivers that the",
+      "sha256": "0030c371e812f2258b9ddbfa692077d796a84590c487e679db39be0943e713f2"
+    },
+    "question/mcq-a9d55c3ebcac7bc63887daf4/option/0@7000bb43ea542025cc87cf96535ff273dac59208bb0aa01c4897dd7220156ac6": {
+      "source": "guidelines/FDA-label-varenicline-tartrate-2026-openFDA.json",
+      "locator": "section: warnings_and_cautions",
+      "firstSix": "Some patients who stopped smoking may",
+      "sha256": "434d70a853919812da0417ddd73028a6d307e6afa327075e568a22310c579f63"
+    },
+    "question/mcq-a9d55c3ebcac7bc63887daf4/option/1@cf5d314c216259395ec9708777b8336719516ee520ea75791790c70316502b10": {
+      "source": "guidelines/FDA-label-varenicline-tartrate-2026-openFDA.json",
+      "locator": "section: warnings_and_cautions",
+      "firstSix": "Dose reduction may be helpful",
+      "sha256": "07b058731a25a7dece1b78ac7fc71ceec7d2354689a73cf62bb409107463c617"
+    },
+    "question/mcq-a9d55c3ebcac7bc63887daf4/option/2@db563398afdadb78aa26c53227a1ada33573f3ef3880e17600ce6423b10780de": {
+      "source": "guidelines/PMC11351064-CANMAT-depression-fulltext.html",
+      "locator": "section: Figure 1.1.",
+      "firstSix": "Given the close relationships between MDD",
+      "sha256": "5fe7ede9caf50d7364068bb253b3cc7c5e95ec2010a498b5e66a621daa4e79e7"
+    },
+    "question/mcq-a9d55c3ebcac7bc63887daf4/option/3@3d1160bc7dd9ed586d4ca40bf07893e2570122664dc32cf23cd234cb093b5997": {
+      "source": "guidelines/FDA-label-varenicline-tartrate-2026-openFDA.json",
+      "locator": "section: warnings_and_cautions",
+      "firstSix": "Advise patients and caregivers that the",
+      "sha256": "0030c371e812f2258b9ddbfa692077d796a84590c487e679db39be0943e713f2"
+    },
+    "question/mcq-a9d55c3ebcac7bc63887daf4/trap@1f5d3b7fb6349660a4753ac0b8596a1733e18b50a6129a67e7c17327f5ba17db": {
+      "source": "guidelines/FDA-label-varenicline-tartrate-2026-openFDA.json",
+      "locator": "section: warnings_and_cautions",
+      "firstSix": "Some patients who stopped smoking may",
+      "sha256": "434d70a853919812da0417ddd73028a6d307e6afa327075e568a22310c579f63"
+    },
+    "question/mcq-ac8e5de5cb0fd4c6ba85f75e/opening@43e9c8572993b33ae01f34fd72e8e2e3b884d6d7afc1049134b74e747aa8dd30": {
+      "source": "guidelines/NICE-NG222-2022-depression-in-adults-full-recommendations.html",
+      "locator": "section: 1.4.18",
+      "firstSix": "When reducing a person's dose of",
+      "sha256": "993ea130f57f63f45c3559562e2d655f4208ef51f6db511582a66e02011dc4f9"
+    },
+    "question/mcq-ac8e5de5cb0fd4c6ba85f75e/opening@7ec923ef7fbb720356569b4371b90f1603e02dd62ee2a04aad5ba1e9979a1ee1": {
+      "source": "guidelines/PMC11351064-CANMAT-depression-fulltext.html",
+      "locator": "section: Q.7.d. When and how Should Antidepressants be Switched?",
+      "firstSix": "If there is less urgency for",
+      "sha256": "2458d16d1d43810afe9a7b256e72031f8c42d3fc24bf95d4c40bf5641b163f40"
+    },
+    "question/mcq-ac8e5de5cb0fd4c6ba85f75e/option/0@a79656355d230d9eaf81fd53c0b0d36a7e43a599a18962b9d6eb7b28bc3f9801": {
+      "source": "guidelines/PMC11351064-CANMAT-depression-fulltext.html",
+      "locator": "section: Q.7.d. When and how Should Antidepressants be Switched?",
+      "firstSix": "For most situations given the low",
+      "sha256": "bf58b8c7223df2e14828a31517757f6faf0c5732d963ccac065b0cb4a3487395"
+    },
+    "question/mcq-ac8e5de5cb0fd4c6ba85f75e/option/1@b6964ff985c3dd02cc2f99a76db0a971d51244e43a7c66d597363492752d8574": {
+      "source": "guidelines/NICE-NG222-2022-depression-in-adults-full-recommendations.html",
+      "locator": "section: 1.4.18",
+      "firstSix": "When reducing a person's dose of",
+      "sha256": "993ea130f57f63f45c3559562e2d655f4208ef51f6db511582a66e02011dc4f9"
+    },
+    "question/mcq-ac8e5de5cb0fd4c6ba85f75e/option/2@8e14397128f7b9ab7832880718d4d5d198db0ae0e3b820bad0d4c23ce55d0781": {
+      "source": "guidelines/NICE-NG222-2022-depression-in-adults-full-recommendations.html",
+      "locator": "section: 1.4.16",
+      "firstSix": "When stopping a person's antidepressant medication",
+      "sha256": "4a6caeb05f6d6cf8d40978bff0bcac1ef890f97c411d2a9962d16e1bd67a49a2"
+    },
+    "question/mcq-ac8e5de5cb0fd4c6ba85f75e/option/3@32c29cebfd2ac4ac01de7d2ade3a4248e776516e1c7a95746e4fb7328eed2af6": {
+      "source": "guidelines/PMC11351064-CANMAT-depression-fulltext.html",
+      "locator": "section: Q.7.d. When and how Should Antidepressants be Switched?",
+      "firstSix": "If there is less urgency for",
+      "sha256": "2458d16d1d43810afe9a7b256e72031f8c42d3fc24bf95d4c40bf5641b163f40"
+    },
+    "question/mcq-ac8e5de5cb0fd4c6ba85f75e/trap@08dc22d93020bb3b766611df6bcd543ea0a979d996981e20e5e2847009cc9ac4": {
+      "source": "guidelines/PMC11351064-CANMAT-depression-fulltext.html",
+      "locator": "section: Q.7.d. When and how Should Antidepressants be Switched?",
+      "firstSix": "If there is less urgency for",
+      "sha256": "2458d16d1d43810afe9a7b256e72031f8c42d3fc24bf95d4c40bf5641b163f40"
+    },
+    "question/mcq-ae86b347f3e0b410ccbd4ae6/opening@85926fb3bd1620a41a95e7fe393657e49ffdc90a98e9ec99b3d78d57f8c5c312": {
+      "source": "Hazzard 8e",
+      "locator": "p. 176",
+      "firstSix": "There are several types of depression",
+      "sha256": "9db7a43f01757e09f8d92c916d104c9e5a18903bf6a647619445b93caed960d7"
+    },
+    "question/mcq-ae86b347f3e0b410ccbd4ae6/option/0@db1d48cce63f1b55650208589c1b1c713a37c8bdaab28d3e2da710aeb5819dd8": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1015",
+      "firstSix": "Persistent depressive disorder dysthymia involves long-term",
+      "sha256": "e082b525dcec51a7537da4925500c5b1fe77cf462ab455aab4826430c179537f"
+    },
+    "question/mcq-ae86b347f3e0b410ccbd4ae6/option/1@30a4ea83d2815c204274708bbca82c62f4dc3361f20bd5baff1cca8805623472": {
+      "source": "guidelines/PHQ-instruction-manual-Pfizer-phqscreeners.pdf",
+      "locator": "PDF p. 4",
+      "firstSix": "Major Depressive Syndrome if 2a or",
+      "sha256": "11a207d9a825796c1a5c4cbfc19de0b0993052e69ee5e8d9a23635747edf42a2"
+    },
+    "question/mcq-ae86b347f3e0b410ccbd4ae6/option/2@11760d08545402a72a480b1c3171249084b707122cbe6981c38709d47ed272f6": {
+      "source": "Hazzard 8e",
+      "locator": "p. 176",
+      "firstSix": "There are several types of depression",
+      "sha256": "9db7a43f01757e09f8d92c916d104c9e5a18903bf6a647619445b93caed960d7"
+    },
+    "question/mcq-ae86b347f3e0b410ccbd4ae6/option/3@e845407d8a93a587a2fdf643fed046c4c26ea0ab7265daa094c132eef16a426e": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1032",
+      "firstSix": "The core feature is excessive uncontrollable",
+      "sha256": "7587681e21bf3b5e31b08b3f8e1fe7181bdcb4fb8e147fb81c302d81f59fa646"
+    },
+    "question/mcq-ae86b347f3e0b410ccbd4ae6/trap@d19583b38cff3e441119bf831ce106ab529cb6f6ec1b81acfa0a7e35946d7ca1": {
+      "source": "Hazzard 8e",
+      "locator": "p. 176",
+      "firstSix": "There are several types of depression",
+      "sha256": "9db7a43f01757e09f8d92c916d104c9e5a18903bf6a647619445b93caed960d7"
+    },
+    "question/mcq-af3f64fefd2acdcfbe6967c6/opening@6d0452ab85a5a26be79645bdba5549d1d3ec0df3a99c6fdd6cfa66f2b95cda44": {
+      "source": "guidelines/NICE-NG222-2022-depression-in-adults-full-recommendations.html",
+      "locator": "section: 1.2.7",
+      "firstSix": "Discuss with the person how the",
+      "sha256": "9188da171c84351c8abfb934803453d3e3d32ed713f5ab4ec00c428681ad3433"
+    },
+    "question/mcq-af3f64fefd2acdcfbe6967c6/opening@cfe63c1ee72b482d1934ea65c8772206ddb1053fb460905fa28c63ea1977f704": {
+      "source": "guidelines/PMC11351064-CANMAT-depression-fulltext.html",
+      "locator": "section: Q.7.c. How are Strategies Sequenced When There is a Poor Response to an Initial Antidepressant Treatment?",
+      "firstSix": "The first steps in the assessment",
+      "sha256": "08dfde0c77ba86eefbb2b8229a065c8f5b79ab68004a214b55bc4de2b15058fa"
+    },
+    "question/mcq-af3f64fefd2acdcfbe6967c6/option/0@34183e11f1a1e31beeeb4fcb676fc4307223b8cb88389114f3aa540839280bc3": {
+      "source": "guidelines/PMC11351064-CANMAT-depression-fulltext.html",
+      "locator": "section: Q.7.e. What are the Benefits and Drawbacks of Adding an Adjunctive Medication?",
+      "firstSix": "These benefits are especially helpful when",
+      "sha256": "2e9468e23b7b9936bea6d56c7ecb7f1279d1cc453b7d8e5751e415f26b3871b6"
+    },
+    "question/mcq-af3f64fefd2acdcfbe6967c6/option/1@a6d57dafb67c3b284fcba7d52544b2fb6a9d69cbd3cffa0c3c63665499bd8084": {
+      "source": "guidelines/NICE-NG222-2022-depression-in-adults-full-recommendations.html",
+      "locator": "section: 1.2.7",
+      "firstSix": "Discuss with the person how the",
+      "sha256": "9188da171c84351c8abfb934803453d3e3d32ed713f5ab4ec00c428681ad3433"
+    },
+    "question/mcq-af3f64fefd2acdcfbe6967c6/option/2@5d8a12d17ad8073822bfc7eadb45fa495aac14e7a167ec582d7f3d82c9a816c2": {
+      "source": "guidelines/PMC11351064-CANMAT-depression-fulltext.html",
+      "locator": "section: Q.7.c. How are Strategies Sequenced When There is a Poor Response to an Initial Antidepressant Treatment?",
+      "firstSix": "Pharmacogenetic testing may be helpful to",
+      "sha256": "040a0e014c91eaaa8477d6f4c97519f432c429ac1e859587b3301331f5263611"
+    },
+    "question/mcq-af3f64fefd2acdcfbe6967c6/option/3@85ec21fb787c7a9b5d7e6bb2d2223e24b198395fb77ad509c1aff994f22fb501": {
+      "source": "guidelines/FDA-label-escitalopram-oral-solution-Chartwell-2025-openFDA.json",
+      "locator": "section: warnings_and_cautions",
+      "firstSix": "5.5 Activation of Mania or Hypomania",
+      "sha256": "cbadd3936e378d08d38dea3f6c166ba53ceb912fcd2b83428ffdf07307e780c2"
+    },
+    "question/mcq-af3f64fefd2acdcfbe6967c6/trap@ad998e85cb9283b8ee8b9b15ae4924e18211e82ed31244100580c3b63618e1f0": {
+      "source": "guidelines/FDA-label-escitalopram-oral-solution-Chartwell-2025-openFDA.json",
+      "locator": "section: warnings_and_cautions",
+      "firstSix": "5.5 Activation of Mania or Hypomania",
+      "sha256": "cbadd3936e378d08d38dea3f6c166ba53ceb912fcd2b83428ffdf07307e780c2"
     },
     "question/mcq-b26344f229381990700e0919/opening@4a399b0fba2859549331d30973e2bf8efb36fe52de0ac8556c0f2f6782d93a00": {
       "source": "Hazzard 8e",
@@ -93965,6 +95213,48 @@
       "locator": "section: Logopenic variant PPA (also known as logopenic progressive aphasia or as logopenic PPA).",
       "firstSix": "The sound substitutions that result in",
       "sha256": "207c96e7944796650614a1857b4b07f65527cc5ff7455b10ca859c4e997b3012"
+    },
+    "question/mcq-bc856cbb1d7e88c01309fc85/opening@b4bd8cb506b234a9c6359a273f6771f5ffeda829f28f8963085da0d88afb9ec6": {
+      "source": "guidelines/FDA-label-Wellbutrin-XL-bupropion-Bausch-2026-openFDA.json",
+      "locator": "section: drug_interactions",
+      "firstSix": "Such drugs include certain antidepressants e.g",
+      "sha256": "5419dbb2fa5012b5229a5deb2c74c20f098a6396072f1361de5ef78c810da02b"
+    },
+    "question/mcq-bc856cbb1d7e88c01309fc85/opening@b727c7c425ec96f3a2b26f658810465054314f3c849810a807029c287eff3a80": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1179",
+      "firstSix": "Contraindications to the use of β-blockers",
+      "sha256": "bd11a5be26f48174cd4bc3bcec8468a8003053261be18842122d5f430c8e8f3d"
+    },
+    "question/mcq-bc856cbb1d7e88c01309fc85/option/0@c2b27d1d1ccfee6552329e5e8874fdefc910301a0e7a177fe9ea2f887e61f9df": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1193",
+      "firstSix": "Age-related changes throughout the heart and",
+      "sha256": "b46a01987167ea44c742581f50aeb2b1ee4f72017116c2a75bc1a024ffcafc36"
+    },
+    "question/mcq-bc856cbb1d7e88c01309fc85/option/1@0c57a8cfda17c71d4d8a508957a0f2cc41998b751081c6b35e3dc23b87c8e7b2": {
+      "source": "guidelines/FDA-label-Wellbutrin-XL-bupropion-Bausch-2026-openFDA.json",
+      "locator": "section: drug_interactions",
+      "firstSix": "When used concomitantly with Wellbutrin XL",
+      "sha256": "c9215ad396abaf6f044ec64d07056f565cdb919de36cdf0b3c28e152386c19b8"
+    },
+    "question/mcq-bc856cbb1d7e88c01309fc85/option/2@97a8ace4e1dbd6b3e7b4683294fee08dfa72c2157d3c222b6550b5e5965cb54c": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1194",
+      "firstSix": "The pathophysiology of VVS results from",
+      "sha256": "92056655032c0242818bb4d8b467b14542250fb85d0515d30e5e5248346ec5fb"
+    },
+    "question/mcq-bc856cbb1d7e88c01309fc85/option/3@1a1c8f525535b124be8b19e2bd363305672c99002f05251c1760dffc40937d91": {
+      "source": "guidelines/PMC10885705-TRD-older-adults-fulltext.html",
+      "locator": "section: Table 2.",
+      "firstSix": "45 For patients in an anergic",
+      "sha256": "743c109cf19163a2017bba8d1b393ca046feb0d68e77fc94549869b51e3874ca"
+    },
+    "question/mcq-bc856cbb1d7e88c01309fc85/trap@f0b3cff815887d5274f05d2c92d6c496ea216acd08822850da92058355e8a7dc": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1193",
+      "firstSix": "Age-related changes throughout the heart and",
+      "sha256": "b46a01987167ea44c742581f50aeb2b1ee4f72017116c2a75bc1a024ffcafc36"
     },
     "question/mcq-bcad2ae9ed5d8f6005ec7700/opening@8dec61b766d201a95fe0ee607e35761e74ec509af7bef0b09e0676c5fd1e93a6": {
       "source": "guidelines/PMC11157782-Parkinson-guideline-2024-fulltext.xml",
@@ -94362,6 +95652,60 @@
       "firstSix": "o Follow-up with a more comprehensive",
       "sha256": "b34a91973ffe3996943ccdd8b77a0f1723f1d5a88c91e637994033b7459e6231"
     },
+    "question/mcq-c8c88cc2225f0a98231bf72c/opening@4fe7408026edf608b39d8f71919ab6b8effc2e37f222b29f584a99f3015ffca0": {
+      "source": "Hazzard 8e",
+      "locator": "p. 929",
+      "firstSix": "Paroxetine CR 10 12.5 40 50",
+      "sha256": "25453686afefeec2673f5f7dc7a5f84b94ab69728257c413df42f17990fe07fc"
+    },
+    "question/mcq-c8c88cc2225f0a98231bf72c/opening@6b75ab5e7b4b8b7c0f36e252e40b1a9c0087e2bdc1f5e9b5f3e48f958e9b5aea": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1392",
+      "firstSix": "For depression treatment selective serotonin reuptake",
+      "sha256": "90c7e9559f6b3b1622d59745eb1b548eea2133d5b6de5b370d255b23d54ce704"
+    },
+    "question/mcq-c8c88cc2225f0a98231bf72c/option/0@00528cb0e186f12d445ccd89ebbdc1fb934eb2c9a39776dc59beb7b098b0abe8": {
+      "source": "Hazzard 8e",
+      "locator": "p. 929",
+      "firstSix": "Sertraline 25 200 GI distress sexual",
+      "sha256": "cfe5cd9e970e996f5ae3ebbb14758f183a4b00aeec91f3332c5ca866a7da9f34"
+    },
+    "question/mcq-c8c88cc2225f0a98231bf72c/option/1@fb9aefffb95f7b9a09abd6bb1039b3a8cb3b5d8a13d53ffa35a5d65e77c19254": {
+      "source": "articles/1_AGS-Beers-2023.pdf",
+      "locator": "PDF p. 8",
+      "firstSix": "Central nervous system Antidepressants with strong",
+      "sha256": "db67364dc54ff6e9e46ec5247314ccea269935a73f4ed38bd2eb19f91266e2d7"
+    },
+    "question/mcq-c8c88cc2225f0a98231bf72c/option/2@ec87bba450910c778d5f242ea7fbb54cdfc07b56f104771b90b9c21bc5a2a745": {
+      "source": "Hazzard 8e",
+      "locator": "p. 929",
+      "firstSix": "Nortriptyline 10 25 75 150 Therapeutic",
+      "sha256": "ef21cb04eb1dab54e830950428f247c72db557bdb1777c09570404d04528f110"
+    },
+    "question/mcq-c8c88cc2225f0a98231bf72c/option/2@ee64ee8ad81ddbdf69f65078b3dab02794a6bb2935117ec64cbc12a3d7f1a793": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1392",
+      "firstSix": "Nortriptyline or desipramine are used as",
+      "sha256": "2015621ac9e23a1b6aa6a28cf10e945dfb16dbcd430848cce149c2d7a0b4831f"
+    },
+    "question/mcq-c8c88cc2225f0a98231bf72c/option/3@3095072d05945f796ebbab6b83f877452ddc7ef6034a802919cf5e1e23bb379b": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1392",
+      "firstSix": "Venlafaxine mirtazapine and bupropion are considered",
+      "sha256": "5e96cfdcf1d5cb773b25d56fcc1832e9363715622dc83d3cef70f02a30e3bbd2"
+    },
+    "question/mcq-c8c88cc2225f0a98231bf72c/option/3@d7091b9295fbeabfdf9b78fd473325171d5c7745ccfe8b65bf5fa20d4eb4be14": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1392",
+      "firstSix": "However for patients with cancer mirtazapine",
+      "sha256": "91e69e5690c6e7661158e59acf7e2b2312fa1a2c5827a287dcf86e64075c416e"
+    },
+    "question/mcq-c8c88cc2225f0a98231bf72c/trap@2a5ab1b08316cc7220011d0d3b5d8a60bbb356b6934ceef40fe65403182234b1": {
+      "source": "articles/1_AGS-Beers-2023.pdf",
+      "locator": "PDF p. 8",
+      "firstSix": "Central nervous system Antidepressants with strong",
+      "sha256": "db67364dc54ff6e9e46ec5247314ccea269935a73f4ed38bd2eb19f91266e2d7"
+    },
     "question/mcq-c9a9d1df3f121ce45b0c8b27/key-note@dbed29a299ac950d5fee892f7d3aaaef2f6c1b04b9a709a37b21aa9629c93fa4": {
       "source": "guidelines/PMC9321158-Wenning-2022-MDS-MSA-diagnostic-criteria-fulltext.xml",
       "locator": "section: MDS Diagnostic Criteria for MSA",
@@ -94415,6 +95759,42 @@
       "locator": "section: MDS Diagnostic Criteria for MSA",
       "firstSix": "Medications affecting noradrenaline transporter and vesicular",
       "sha256": "206a9b7e8ade02df9e6b5c8aafd9d5fc1504a9019bf44486c028b3e6b77d4dd0"
+    },
+    "question/mcq-c9d739e83acf9ba260ecbaa8/opening@e11ea9984c508d61dc5a3fac1a3c6ff78448d57d31babae930ddbd239ec421d2": {
+      "source": "guidelines/FDA-label-Celexa-citalopram-Allergan-2023-openFDA.json",
+      "locator": "section: warnings_and_cautions",
+      "firstSix": "Discontinue CELEXA in patients who are",
+      "sha256": "535f3b1460a159a2b5a95d627b79931b78c6ebdb4a9069731b9420bf8860dae7"
+    },
+    "question/mcq-c9d739e83acf9ba260ecbaa8/option/0@657116b06b7a929789c8e3877832e7a7ed2b9d55fc965ce49f6eda0068525a67": {
+      "source": "guidelines/FDA-label-Celexa-citalopram-Allergan-2023-openFDA.json",
+      "locator": "section: warnings_and_cautions",
+      "firstSix": "Discontinue CELEXA in patients who are",
+      "sha256": "535f3b1460a159a2b5a95d627b79931b78c6ebdb4a9069731b9420bf8860dae7"
+    },
+    "question/mcq-c9d739e83acf9ba260ecbaa8/option/1@04f2dec45e032671295b66696b7a4b106808819fd1ee0fe9fadf6e03a09b262d": {
+      "source": "guidelines/PMC10885705-TRD-older-adults-fulltext.html",
+      "locator": "section: Table 1.",
+      "firstSix": "Medication Starting Daily Dose Target Daily",
+      "sha256": "b07b2ee11fee917d835daed7bc85990e3ec57e00052b145673c805364cf038b8"
+    },
+    "question/mcq-c9d739e83acf9ba260ecbaa8/option/2@0b4125553c660a39179966c9352c289e3fb204a81038c80de2750954784bf430": {
+      "source": "guidelines/FDA-label-Celexa-citalopram-Allergan-2023-openFDA.json",
+      "locator": "section: warnings_and_cautions",
+      "firstSix": "Hypokalemia and/or hypomagnesemia may increase the",
+      "sha256": "a44b390432a8a6db2055756166e9c819238b2531c243752ae61411c257fd568e"
+    },
+    "question/mcq-c9d739e83acf9ba260ecbaa8/option/3@c722eee9030a477cf4f5c8aec317dfc550dba01992bcebb7ad0a8d798b123c42": {
+      "source": "guidelines/FDA-label-Celexa-citalopram-Allergan-2023-openFDA.json",
+      "locator": "section: warnings_and_cautions",
+      "firstSix": "Discontinue CELEXA in patients who are",
+      "sha256": "535f3b1460a159a2b5a95d627b79931b78c6ebdb4a9069731b9420bf8860dae7"
+    },
+    "question/mcq-c9d739e83acf9ba260ecbaa8/trap@c6d6fff9f0cf6d750f5943f7059c6e3ad35d01759ce553c358569f43be02fc81": {
+      "source": "guidelines/FDA-label-Celexa-citalopram-Allergan-2023-openFDA.json",
+      "locator": "section: warnings_and_cautions",
+      "firstSix": "Discontinue CELEXA in patients who are",
+      "sha256": "535f3b1460a159a2b5a95d627b79931b78c6ebdb4a9069731b9420bf8860dae7"
     },
     "question/mcq-cbb92b4c983130f916a8b7f9/opening@351f3f7a0d96aa3b2bb2eb478f4c7c1c4dec5c1de9e75a1f5f6e913ff61bfedc": {
       "source": "Hazzard 8e",
@@ -94986,6 +96366,48 @@
       "firstSix": "Moderate depression in PD patients can",
       "sha256": "f03b42822dc325686d111ba71004e3dc1e45499eb55ca4fbf27880b4432e10b1"
     },
+    "question/mcq-d8bc8ca89e3dd8c1f8871ea6/opening@db9bf4462a332e1dd568838795f240426bd57cead1d9187d381b5131ad4ab1db": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1033",
+      "firstSix": "Illness anxiety disorder previously referred to",
+      "sha256": "c19187845df4dd24cdc34738266317f5b87bc08fa39644e2001954d070ae7331"
+    },
+    "question/mcq-d8bc8ca89e3dd8c1f8871ea6/opening@ee870737c7353f9f320b6e8bb4a3bdd926700874574bde95d8a21d734f7aeb68": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1033",
+      "firstSix": "Individuals are often unconvinced by their",
+      "sha256": "5f1b38fdbf1470be3a1c2f65e6a652e743138300446fee98a86f42ea56efd7e9"
+    },
+    "question/mcq-d8bc8ca89e3dd8c1f8871ea6/option/0@28e9ca1d2e40054e7b71875d208e39f4856beea3cb719f59130f87ec2e28ca8c": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1032",
+      "firstSix": "The core feature is excessive uncontrollable",
+      "sha256": "7587681e21bf3b5e31b08b3f8e1fe7181bdcb4fb8e147fb81c302d81f59fa646"
+    },
+    "question/mcq-d8bc8ca89e3dd8c1f8871ea6/option/1@dca5e07237043366c5ee8ebf5e2fe26085628c989f201e68eb5c64d303b1c122": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1033",
+      "firstSix": "An individual who suffers repeat panic",
+      "sha256": "09fa86cbf89c778784290cabf886533d177ebdd0c4a553836ed200a91eecba92"
+    },
+    "question/mcq-d8bc8ca89e3dd8c1f8871ea6/option/2@6c81fae7b75ba65e98ca7abaf87ddebcc3313ee55dce49efb5b0a297db7b9d03": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1033",
+      "firstSix": "Illness anxiety disorder previously referred to",
+      "sha256": "c19187845df4dd24cdc34738266317f5b87bc08fa39644e2001954d070ae7331"
+    },
+    "question/mcq-d8bc8ca89e3dd8c1f8871ea6/option/3@72c1bed9d69fa38ac14d0b5cf563ae7e5c30592d5f2f6151aad43ad7cfb6da6f": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1008",
+      "firstSix": "Two core features of geriatric depression",
+      "sha256": "8d611a77b9b8320889cf75e55202289d3bab4df74cb530bf1bda7268b25432b3"
+    },
+    "question/mcq-d8bc8ca89e3dd8c1f8871ea6/trap@f84180f91738f265eb78988071285be9752f8f0c06b89ebbd70971483ab1c245": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1033",
+      "firstSix": "An individual who suffers repeat panic",
+      "sha256": "09fa86cbf89c778784290cabf886533d177ebdd0c4a553836ed200a91eecba92"
+    },
     "question/mcq-d8de7b7c18ffae65534274bf/opening@2cae788bc8831dae8ff40add7db5cbb0efb18c479111d9ac430eb323aadde964": {
       "source": "Hazzard 8e",
       "locator": "p. 689",
@@ -95250,6 +96672,48 @@
       "firstSix": "An alien limb phenomenon sometimes occurs",
       "sha256": "fd113ac1c173419a80c21db3b74831e3aa57779d2ea531cce353418abccb2f21"
     },
+    "question/mcq-de34c0dd55678ccf1f166e61/opening@8269d1ad924409ff336866645f106aedc9a0b31c83b7940530f602479919fbe6": {
+      "source": "guidelines/FDA-label-Prozac-fluoxetine-Dista-2026-openFDA.json",
+      "locator": "section: dosage_and_administration",
+      "firstSix": "If acceptable alternatives to linezolid or",
+      "sha256": "3b4959e9aabf1382a3845847ee155c416e65520c52e82931c8c79f47cdaaf667"
+    },
+    "question/mcq-de34c0dd55678ccf1f166e61/opening@c9094fb8570cdb906684b932d28f9f5a08e87cdc467fd969cb6107dc8bbb0035": {
+      "source": "guidelines/FDA-label-Prozac-fluoxetine-Dista-2026-openFDA.json",
+      "locator": "section: dosage_and_administration",
+      "firstSix": "The patient should be monitored for",
+      "sha256": "26a80e2655e25624ef80a766a6af5cf885dce279cb40f0f0dd0394cc5aaf017a"
+    },
+    "question/mcq-de34c0dd55678ccf1f166e61/option/0@e4de122fcbbbd1603f5c6f7e8a39f66a41ac77287c7648f578eb18d964b60d73": {
+      "source": "guidelines/NICE-NG222-2022-depression-in-adults-full-recommendations.html",
+      "locator": "section: 1.4.18",
+      "firstSix": "When reducing a person's dose of",
+      "sha256": "993ea130f57f63f45c3559562e2d655f4208ef51f6db511582a66e02011dc4f9"
+    },
+    "question/mcq-de34c0dd55678ccf1f166e61/option/1@5cafaf77e56e14aeaa57884b19b5e34fe80c821dec50b07bb781f6bdfb645b46": {
+      "source": "guidelines/FDA-label-Prozac-fluoxetine-Dista-2026-openFDA.json",
+      "locator": "section: dosage_and_administration",
+      "firstSix": "If acceptable alternatives to linezolid or",
+      "sha256": "3b4959e9aabf1382a3845847ee155c416e65520c52e82931c8c79f47cdaaf667"
+    },
+    "question/mcq-de34c0dd55678ccf1f166e61/option/2@3e06cbf3b03285e13d51b0ac9c4c2c5905710ad73e3c1e10f464338ebf9f7434": {
+      "source": "guidelines/FDA-label-Prozac-fluoxetine-Dista-2026-openFDA.json",
+      "locator": "section: contraindications",
+      "firstSix": "Starting PROZAC in a patient who",
+      "sha256": "c4cfcf8076aa9a7cb3ec42cd82204bddac48a0e6a216c9e49c6817353d1c811a"
+    },
+    "question/mcq-de34c0dd55678ccf1f166e61/option/3@28960fba01d99910b42b2feb6a1621f02508fa77f97b19d8a372df34650b9ba7": {
+      "source": "guidelines/FDA-label-escitalopram-oral-solution-Chartwell-2025-openFDA.json",
+      "locator": "section: contraindications",
+      "firstSix": "Starting escitalopram in a patient who",
+      "sha256": "48f85fc4ab944dee4651a69a69ebbafe36512c32c49dbe841946720d488be5f2"
+    },
+    "question/mcq-de34c0dd55678ccf1f166e61/trap@a895c97944060f58dc9e3857d8bc33e71c9370cfc18ac48d6f46e6e3072725c1": {
+      "source": "guidelines/FDA-label-Prozac-fluoxetine-Dista-2026-openFDA.json",
+      "locator": "section: dosage_and_administration",
+      "firstSix": "The patient should be monitored for",
+      "sha256": "26a80e2655e25624ef80a766a6af5cf885dce279cb40f0f0dd0394cc5aaf017a"
+    },
     "question/mcq-ded2cf582b13dbcd1f961240/opening@182cc06dd47ef35e441a26594190c3a3326317a09b987df8e3d3fa5c6738eec9": {
       "source": "exam-cited/Dementia - Agitation algorithm IPA 2023.xml",
       "locator": "section: Integrating Pharmacologic Interventions into the Agitation Assessment and Management Algorithm",
@@ -95436,6 +96900,96 @@
       "firstSix": "Trochanteric PI occurs in patients with",
       "sha256": "1a9e62daf8ffd73426f1326291b295b0d64bc42024dcc950640f0749d7bf3ded"
     },
+    "question/mcq-e3d10a857e07527d2c01f50a/opening@63ebdbdda864b824c9306f9128c774bd2097e982f56e65ebdabe8d9b527f7667": {
+      "source": "guidelines/PMC11351064-CANMAT-depression-fulltext.html",
+      "locator": "section: Q.4.c. What is the Difference Between Guided and Unguided DHIs?",
+      "firstSix": "Guidance can be synchronous advice is",
+      "sha256": "02f22254da738a4deebd6df4ba1cb14f3ab0f884effe185e1a9dce26f5abf17a"
+    },
+    "question/mcq-e3d10a857e07527d2c01f50a/opening@86353d065a7b4ea302c35446f5e5edf685e831471c5f0985bb321c7003d6f3b9": {
+      "source": "guidelines/PMC11351064-CANMAT-depression-fulltext.html",
+      "locator": "section: Table 3.1.",
+      "firstSix": "Finally exercise certain CAM treatments and",
+      "sha256": "041daac7340bc9c20d21e4cbbcc3647126733e0afbd58969b7fe7d5054b0076b"
+    },
+    "question/mcq-e3d10a857e07527d2c01f50a/option/0@0c29b49a40a863d9ec643623b2a9111afc3162b77a89cdd9f87839a7fc12defc": {
+      "source": "guidelines/PMC11351064-CANMAT-depression-fulltext.html",
+      "locator": "section: Q.4.e. What are Examples of Unguided (Self-Directed) DHIs?",
+      "firstSix": "Given the low level of evidence",
+      "sha256": "be624130000e3cdad19df3c5dbc307a30aed1751378dadc5dff425102f276514"
+    },
+    "question/mcq-e3d10a857e07527d2c01f50a/option/1@4e54bbc256b88767bab985c0a90afeff8b03b15324e30bddfbe4b2cdbd50b6ef": {
+      "source": "guidelines/PMC11351064-CANMAT-depression-fulltext.html",
+      "locator": "section: Q.4.e. What are Examples of Unguided (Self-Directed) DHIs?",
+      "firstSix": "Hence there is currently insufficient evidence",
+      "sha256": "78b1ca50d354ef61df20acdcccb2a97fde61c0789c1498a02d499bd362337ec2"
+    },
+    "question/mcq-e3d10a857e07527d2c01f50a/option/2@a9981df25e7de568c4ba1912d2f1d0a696f949052444eb0a4e012b635308936c": {
+      "source": "guidelines/PMC11351064-CANMAT-depression-fulltext.html",
+      "locator": "section: Q.4.c. What is the Difference Between Guided and Unguided DHIs?",
+      "firstSix": "Guides are often helpful to motivate",
+      "sha256": "bd8625358cf477929eeb1805bd097ee67b2aee399ca9687d601a5be2fd155ce0"
+    },
+    "question/mcq-e3d10a857e07527d2c01f50a/option/3@7f044f709327d8ef5411c53d3fc0cdd7c9d69e5d4df199740bd9f90029fa3ffd": {
+      "source": "guidelines/PMC11351064-CANMAT-depression-fulltext.html",
+      "locator": "section: Q.4.c. What is the Difference Between Guided and Unguided DHIs?",
+      "firstSix": "Guides may be clinically trained e.g",
+      "sha256": "21014b11cd3070e04b2f5053160c2e4023ea4dd4c07c7c8db072de4f18115e06"
+    },
+    "question/mcq-e3d10a857e07527d2c01f50a/trap@29a9a94b92673526b6792227d786c751347726c8294726a18dfd0ba712e56ec7": {
+      "source": "guidelines/PMC11351064-CANMAT-depression-fulltext.html",
+      "locator": "section: Q.4.c. What is the Difference Between Guided and Unguided DHIs?",
+      "firstSix": "Guidance can be synchronous advice is",
+      "sha256": "02f22254da738a4deebd6df4ba1cb14f3ab0f884effe185e1a9dce26f5abf17a"
+    },
+    "question/mcq-e5b9ffb2406faf2e6f3ce650/opening@1687c5669069ee30620ab63402a850afb255ee42805b3e12acf09ce8025f0b46": {
+      "source": "guidelines/PMC10885705-TRD-older-adults-fulltext.html",
+      "locator": "section: Table 2.",
+      "firstSix": "Second-generation antidepressants Certain non-SSRI and non-SNRI",
+      "sha256": "b52f5e954a5ec4087c7e994d6d70084b2b368938942fad0c99cbac3797a7c709"
+    },
+    "question/mcq-e5b9ffb2406faf2e6f3ce650/opening@d6d0bb80c48f1037304de2705c74d3e0b07c429ea0920c6a6e484b2a435f36a3": {
+      "source": "guidelines/PMC11351064-CANMAT-depression-fulltext.html",
+      "locator": "section: Q.7.e. What are the Benefits and Drawbacks of Adding an Adjunctive Medication?",
+      "firstSix": "These benefits are especially helpful when",
+      "sha256": "2e9468e23b7b9936bea6d56c7ecb7f1279d1cc453b7d8e5751e415f26b3871b6"
+    },
+    "question/mcq-e5b9ffb2406faf2e6f3ce650/option/0@45ebe84dc322eec4f6c68c891a85cdd481d0b876b4eb67ea05cbf673c415effb": {
+      "source": "guidelines/PMC10885705-TRD-older-adults-fulltext.html",
+      "locator": "section: Table 2.",
+      "firstSix": "7 Insomnia diminished appetite or weight",
+      "sha256": "ce55c164f5c7178aead65594567401d41d6f8fddac5d756ba54261e28b0bb5da"
+    },
+    "question/mcq-e5b9ffb2406faf2e6f3ce650/option/1@ba86e1970d9e307a9909e55fba341bf65826e1c5a592dcf7fd0624b32eb100b2": {
+      "source": "guidelines/PMC11351064-CANMAT-depression-fulltext.html",
+      "locator": "section: Serotonin-Dopamine Activity Modulators (Low-Dose Atypical Antipsychotics)",
+      "firstSix": "Some agents with Level 1 evidence",
+      "sha256": "6789d21b2a77074c84559d5ec9603c63c87db2cba77cdf5659565b85485dd46d"
+    },
+    "question/mcq-e5b9ffb2406faf2e6f3ce650/option/2@1259ffe0052edbaa6b760a8bdb2aae2b366bfc32ee7d52da5bd4d3b9db4884f9": {
+      "source": "guidelines/FDA-label-Wellbutrin-XL-bupropion-Bausch-2026-openFDA.json",
+      "locator": "section: dosage_and_administration",
+      "firstSix": "2.2 Dosage for Major Depressive Disorder",
+      "sha256": "cc555ac737d11ad2cb80a443bf9d5ef992d5e4f604b1096c6431fbed956e7f53"
+    },
+    "question/mcq-e5b9ffb2406faf2e6f3ce650/option/2@c8540f1eb5c972a07027719e00ecfb52435b4bbf07f79c2aa3e5867eec10aa58": {
+      "source": "guidelines/PMC10885705-TRD-older-adults-fulltext.html",
+      "locator": "section: Table 2.",
+      "firstSix": "Second-generation antidepressants Certain non-SSRI and non-SNRI",
+      "sha256": "b52f5e954a5ec4087c7e994d6d70084b2b368938942fad0c99cbac3797a7c709"
+    },
+    "question/mcq-e5b9ffb2406faf2e6f3ce650/option/3@94b57dc9d95c634863d6a10b8cadf6e62d0bf9394559ac208496fde53c3dfedd": {
+      "source": "guidelines/PMC10885705-TRD-older-adults-fulltext.html",
+      "locator": "section: Table 2.",
+      "firstSix": "21 Lithium Low-dose lithium targeting blood",
+      "sha256": "c4441df52fa799d7d9f4909d7052f8857cc48ed8d647c35d5eedc4a2bab0e244"
+    },
+    "question/mcq-e5b9ffb2406faf2e6f3ce650/trap@181b0117d1572fc8df9562f93a85d0dc113dae9ea1e0c3deab0d068cdf07b651": {
+      "source": "guidelines/PMC10885705-TRD-older-adults-fulltext.html",
+      "locator": "section: Table 2.",
+      "firstSix": "7 Insomnia diminished appetite or weight",
+      "sha256": "ce55c164f5c7178aead65594567401d41d6f8fddac5d756ba54261e28b0bb5da"
+    },
     "question/mcq-e99c70e470ddb1d38dea9c3e/opening@1c82892ca1ebd954eab624bb15e33d37f461b243b65af3cc83afe67273131ed9": {
       "source": "guidelines/PMC11403384-WHS-pressure-ulcer-guidelines-2023-update-fulltext.xml",
       "locator": "section: SURGICAL TREATMENT",
@@ -95579,6 +97133,42 @@
       "locator": "section: 1.2.10",
       "firstSix": "Check if they have any of",
       "sha256": "2ac9899887a48d647144c7d4e0bfed94129356b73f953a21db95de32626a0c50"
+    },
+    "question/mcq-ec8eea2639d6069c39c80b1e/opening@234af03bf3f4f35bc0a8b4713ff9e393d125fb4ce940662cba6eef8c0fa97279": {
+      "source": "guidelines/PMC11351064-CANMAT-depression-fulltext.html",
+      "locator": "section: Q.7.b. What is the Difference Between Treatment-Resistant Depression and Difficult-to-Treat Depression?",
+      "firstSix": "In the DTD model the therapeutic",
+      "sha256": "514db9a18db82cd3b903e71afaa46f49aaf513d7f6a907fc9e1c95c26627171e"
+    },
+    "question/mcq-ec8eea2639d6069c39c80b1e/option/0@ecfd67694a96982b3c6e98cb3bfc32f3986f853e5ceccd93e772332a96753788": {
+      "source": "guidelines/PMC11351064-CANMAT-depression-fulltext.html",
+      "locator": "section: Q.5.b. What are Operational Definitions for Improvement, Response, and Remission?",
+      "firstSix": "For example a total score of",
+      "sha256": "7d761752baafa244df6ebd55e14ba46734cb590e81bdf57e25ae0ea7cf471616"
+    },
+    "question/mcq-ec8eea2639d6069c39c80b1e/option/1@c116f738710d9af14d33b1bd0e07a4631154a33b0ce341cda31e9cc5449bcffb": {
+      "source": "guidelines/PMC11351064-CANMAT-depression-fulltext.html",
+      "locator": "section: Q.7.e. What are the Benefits and Drawbacks of Adding an Adjunctive Medication?",
+      "firstSix": "Furthermore using multiple medications may contribute",
+      "sha256": "6f600a48c3859e419d131b071e2ea6dd6276925d32cb7436ae5d3bba291d8307"
+    },
+    "question/mcq-ec8eea2639d6069c39c80b1e/option/2@28adc95859e3772d96493c17c4811445a681df6f2b9eed4f780108e42d5a41dc": {
+      "source": "guidelines/PMC11351064-CANMAT-depression-fulltext.html",
+      "locator": "section: Q.7.e. What are the Benefits and Drawbacks of Adding an Adjunctive Medication?",
+      "firstSix": "These benefits are especially helpful when",
+      "sha256": "2e9468e23b7b9936bea6d56c7ecb7f1279d1cc453b7d8e5751e415f26b3871b6"
+    },
+    "question/mcq-ec8eea2639d6069c39c80b1e/option/3@37ea0956c7c3c8431d5eed4daa542cfb2225e7ff6001e2d312505131df0af615": {
+      "source": "guidelines/PMC11351064-CANMAT-depression-fulltext.html",
+      "locator": "section: Q.7.b. What is the Difference Between Treatment-Resistant Depression and Difficult-to-Treat Depression?",
+      "firstSix": "In the DTD model the therapeutic",
+      "sha256": "514db9a18db82cd3b903e71afaa46f49aaf513d7f6a907fc9e1c95c26627171e"
+    },
+    "question/mcq-ec8eea2639d6069c39c80b1e/trap@98f35b8c64f929d15e7aae6340e75a6c5b9daf2bb8b295dc3c9d9b11885fee04": {
+      "source": "guidelines/PMC11351064-CANMAT-depression-fulltext.html",
+      "locator": "section: Q.7.b. What is the Difference Between Treatment-Resistant Depression and Difficult-to-Treat Depression?",
+      "firstSix": "In the DTD model the therapeutic",
+      "sha256": "514db9a18db82cd3b903e71afaa46f49aaf513d7f6a907fc9e1c95c26627171e"
     },
     "question/mcq-f0667686cfb0ca76d89a2b4b/opening@8cb20a51d2d43fe10863657a2d354258dde5e5fdd4ee941b463b1cd40f194dfa": {
       "source": "guidelines/PMC10024337-2022-orthostatic-hypotension-review-fulltext.xml",
@@ -95951,6 +97541,216 @@
       "locator": "p. 1460",
       "firstSix": "Lesions that are more likely to",
       "sha256": "8cb3910c59a32b2eb47b9a60b1f31b6603b00b93620dcced5b40d34d728176f7"
+    },
+    "question/mcq-f834266bdafd4971a15c4aa2/opening@2ddcf856fb9258a8609bfa953d4ab32980d6f50be43ee6c04cea59babf811f21": {
+      "source": "Hazzard 8e",
+      "locator": "p. 929",
+      "firstSix": "Mirtazapine 7.5 30 45 Dry mouth",
+      "sha256": "30946aee750f03033f2c5f89323a133d26d60d0d32f9bcd1c78531f7d21fcefb"
+    },
+    "question/mcq-f834266bdafd4971a15c4aa2/opening@5ae2e8d6ef27d1ea1a4597434d3de6529ca4611e087322659ad0be43ff0c8ef0": {
+      "source": "guidelines/PMC11351064-CANMAT-depression-fulltext.html",
+      "locator": "section: Figure 1.1.",
+      "firstSix": "For instance ECG should be considered",
+      "sha256": "c81c413b3fcc7cd5fe9ced8627373bc881e2bff4dfcac08f08cf6cb84af64491"
+    },
+    "question/mcq-f834266bdafd4971a15c4aa2/option/0@ab77c0b8288b398ed79cdd112507cd6d9ae57be774c00e8a67a0aace696919c6": {
+      "source": "guidelines/PMC11351064-CANMAT-depression-fulltext.html",
+      "locator": "section: Figure 1.1.",
+      "firstSix": "Although there is little direct evidence",
+      "sha256": "1de9791711047c89db377f1f391d2769c8b1b3a0d850b78e0ef60b043149eb64"
+    },
+    "question/mcq-f834266bdafd4971a15c4aa2/option/1@ff165f57927bf9411247639a92cf59496057739a20e67b105507d10118d4de0f": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1123",
+      "firstSix": "The age-related changes in diastolic LV",
+      "sha256": "6778c30ab60cd40d1e7c19d33819a7612cdf4d67ee146c9621196e1c84aa706c"
+    },
+    "question/mcq-f834266bdafd4971a15c4aa2/option/2@8e9a4424031823c1779d5a6de71ccb200cf4dd32e10d4cef4f02e4404b4387be": {
+      "source": "guidelines/PMC11351064-CANMAT-depression-fulltext.html",
+      "locator": "section: Figure 1.1.",
+      "firstSix": "For instance ECG should be considered",
+      "sha256": "c81c413b3fcc7cd5fe9ced8627373bc881e2bff4dfcac08f08cf6cb84af64491"
+    },
+    "question/mcq-f834266bdafd4971a15c4aa2/option/3@1d6a73069379fc16b1d0cb1b2a0a3c407762913ce89e82bac840db9da4a54ca6": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1122",
+      "firstSix": "In highly screened older adults to",
+      "sha256": "a5c727b54fe2a1426a5b55182fc1e37fab63da03606a063d843c31711e190902"
+    },
+    "question/mcq-f834266bdafd4971a15c4aa2/trap@a6716795b4064d83ace03d34b09a7725c36ef693162f9d10fae0eeb4b75f3902": {
+      "source": "guidelines/PMC11351064-CANMAT-depression-fulltext.html",
+      "locator": "section: Figure 1.1.",
+      "firstSix": "Although there is little direct evidence",
+      "sha256": "1de9791711047c89db377f1f391d2769c8b1b3a0d850b78e0ef60b043149eb64"
+    },
+    "question/mcq-f8babb999c9059c73fd6734a/opening@b8464b6d8b224bc0baef966abf313c2d31d46b37511837a7cb987baf54c7b3e8": {
+      "source": "guidelines/PMC3855369-Shear-2013-CurrPsychiatryRep-bereavement-complicated-grief-older-adults-fulltext.xml",
+      "locator": "section: COMPLICATED GRIEF TREATMENT",
+      "firstSix": "CGT seeks to address these complications",
+      "sha256": "3e706d1dd93ce0b95e0065babf092fd119415ff130bd509e8ca0d992ca394fe7"
+    },
+    "question/mcq-f8babb999c9059c73fd6734a/opening@f134133139d6f30de21fdb1cd3b7074c9f759d0fb98e55ca6fed8a62bf777c52": {
+      "source": "guidelines/PMC3855369-Shear-2013-CurrPsychiatryRep-bereavement-complicated-grief-older-adults-fulltext.xml",
+      "locator": "section: COMPLICATED GRIEF IN OLDER ADULTS",
+      "firstSix": "However CG has been found to",
+      "sha256": "765a1d3c8e76f33640d10d36e09aff5848511d8845bf513945d64868f7119131"
+    },
+    "question/mcq-f8babb999c9059c73fd6734a/option/0@b9b55e39960535cd47fb1be56c78ea7b8d1ab7c515e04b6c2c62f38e57822d20": {
+      "source": "guidelines/PMC3855369-Shear-2013-CurrPsychiatryRep-bereavement-complicated-grief-older-adults-fulltext.xml",
+      "locator": "section: COMPLICATED GRIEF TREATMENT",
+      "firstSix": "Funded by the National Institute of",
+      "sha256": "8fe7dd3785305600e3ee5dac8d4da5a7cf24378aeee1eac87ca889434db40ff5"
+    },
+    "question/mcq-f8babb999c9059c73fd6734a/option/1@c4e799588d49a0c0343f9957148050764344a4963d7306099831eb9a92d6f13e": {
+      "source": "guidelines/PMC3855369-Shear-2013-CurrPsychiatryRep-bereavement-complicated-grief-older-adults-fulltext.xml",
+      "locator": "section: COMPLICATED GRIEF TREATMENT",
+      "firstSix": "To meet this need we developed",
+      "sha256": "0ee1357c62c4d77a0b8a879b9cae3e1d65e0b3201851bb3f480c228e7520fa9b"
+    },
+    "question/mcq-f8babb999c9059c73fd6734a/option/2@652cd4d62e43ecd685b36b5504918141f245aa1a45eef823ea1343150376093c": {
+      "source": "guidelines/PMC3855369-Shear-2013-CurrPsychiatryRep-bereavement-complicated-grief-older-adults-fulltext.xml",
+      "locator": "section: COMPLICATED GRIEF TREATMENT",
+      "firstSix": "Pasternak et al 71 and Reynolds",
+      "sha256": "5c2941c13fb42b3e338513a0f6e34331e522543c52d8782363ba5ce615f3fb15"
+    },
+    "question/mcq-f8babb999c9059c73fd6734a/option/3@16dbfe569f290c9eee7f9f6ef4438231240b2588cf309479fcdf940d457bec3c": {
+      "source": "guidelines/PMC3855369-Shear-2013-CurrPsychiatryRep-bereavement-complicated-grief-older-adults-fulltext.xml",
+      "locator": "section: COMPLICATED GRIEF TREATMENT",
+      "firstSix": "In a smaller study conducted at",
+      "sha256": "f2c1f7a5994b92fee248b259a90cbf084c9444c1a69ceede53628c4a17c612bd"
+    },
+    "question/mcq-f8babb999c9059c73fd6734a/trap@07f61cf350ea384185ad90bd0ce9c709df46bd453a7f691f646261e61fad5ef6": {
+      "source": "guidelines/PMC3855369-Shear-2013-CurrPsychiatryRep-bereavement-complicated-grief-older-adults-fulltext.xml",
+      "locator": "section: COMPLICATED GRIEF TREATMENT",
+      "firstSix": "Funded by the National Institute of",
+      "sha256": "8fe7dd3785305600e3ee5dac8d4da5a7cf24378aeee1eac87ca889434db40ff5"
+    },
+    "question/mcq-fa5101711f10f297a625ec0b/opening@c81a5035ddbe4657be620f7d231efee9f3e74ea9b2649b15232bc3fc00b10f28": {
+      "source": "guidelines/PMC11351064-CANMAT-depression-fulltext.html",
+      "locator": "section: Q.3.h. Are Antidepressants Associated With an Increased Risk of Suicide?",
+      "firstSix": "CANMAT recommends routine monitoring of suicide",
+      "sha256": "27f8f4fee552bc1b32a2d8b4156c79cc2c73500ea87188b0e38d820a579d866d"
+    },
+    "question/mcq-fa5101711f10f297a625ec0b/option/0@87fc2b6f971586290d2d0bc31d054da16ed1e860ed16c57c59601fb73d8737a4": {
+      "source": "guidelines/PMC11351064-CANMAT-depression-fulltext.html",
+      "locator": "section: Table 2.2.",
+      "firstSix": "The month after both initiating and",
+      "sha256": "2ae70a5a3c6b409a262e3ffb59c23ac2248da5e6d509367681ba86fe24643dc5"
+    },
+    "question/mcq-fa5101711f10f297a625ec0b/option/1@b69b508c4e11452234c720cbeabad7f2b59dd037e1b2ceab7703f4637b7c0fa3": {
+      "source": "guidelines/NICE-NG222-2022-depression-in-adults-full-recommendations.html",
+      "locator": "section: 1.2.8",
+      "firstSix": "Always ask people with depression directly",
+      "sha256": "013c96fc2dd8302d39ad39a9a8ebf17bf0204cc1123f439d4a67c681cc889842"
+    },
+    "question/mcq-fa5101711f10f297a625ec0b/option/2@696c5bc38f93a18800cc0feb5e5be02c71be113e040268fd2594531bdd447ae2": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1016",
+      "firstSix": "In this background the only settings",
+      "sha256": "d07aeee204fe20c6f853fc18a3edf57e27a12956fdda91c2894d7641e25b762f"
+    },
+    "question/mcq-fa5101711f10f297a625ec0b/option/3@0a68c16fc2654d8828c392769cc92c648ddf4e8def966689b4a84f90268817f0": {
+      "source": "guidelines/NICE-NG222-2022-depression-in-adults-full-recommendations.html",
+      "locator": "section: 1.2.9",
+      "firstSix": "If a person with depression presents",
+      "sha256": "eff6cc05e5cfa0bdeb07560c72d5a3a7c8a19f38b1fe77a80fc0d4d5a5120802"
+    },
+    "question/mcq-fa5101711f10f297a625ec0b/trap@ba5c5de0348028658612c78e41183f283160fdd95e755c4b5f205214382808cb": {
+      "source": "guidelines/PMC11351064-CANMAT-depression-fulltext.html",
+      "locator": "section: Q.3.h. Are Antidepressants Associated With an Increased Risk of Suicide?",
+      "firstSix": "The month after discontinuing an antidepressant",
+      "sha256": "4942230441ad0982ad11e47c8ab99b76c0115a0877f66cd2b9d02e21a377368b"
+    },
+    "question/mcq-fade1a61d5f2a1f635c4c14b/opening@8ca50e163a43a97c369ed1e371fae80442d8331b3590f4edfdfcfe5a9ef25f75": {
+      "source": "guidelines/NICE-NG222-2022-depression-in-adults-full-recommendations.html",
+      "locator": "section: 1.12.5",
+      "firstSix": "The decision about if and when",
+      "sha256": "4edbeb67a87015f2cc217711492b9c8b40380fce2cb7ac15dc93d4068d88c9e0"
+    },
+    "question/mcq-fade1a61d5f2a1f635c4c14b/opening@8ffb987f6c1a6da003ae4d439d97f03c5f6b95313fa3841baab1d129c1192462": {
+      "source": "guidelines/NICE-NG222-2022-depression-in-adults-full-recommendations.html",
+      "locator": "section: 1.12.5",
+      "firstSix": "Consider continuing antipsychotic medication for people",
+      "sha256": "d04184b7b49b00a66ce5c902f68d4e4d412fc07314d9d037e061a43d42a8ee2d"
+    },
+    "question/mcq-fade1a61d5f2a1f635c4c14b/option/0@900503df9be1f81d0de22df5bb3bae1b3d00264c54aa4709320ab33afb0c290c": {
+      "source": "guidelines/NICE-NG222-2022-depression-in-adults-full-recommendations.html",
+      "locator": "section: 1.12.3",
+      "firstSix": "If a person with depression with",
+      "sha256": "272fe75786b09ca4b336de98c7c085b8ad491fb0f17e3e15223e09f7b2d935c5"
+    },
+    "question/mcq-fade1a61d5f2a1f635c4c14b/option/1@0c6c2cf906404aa09c0bde5aaad9efe811f267c2af2d8f000293ad839d3ec215": {
+      "source": "guidelines/NICE-NG222-2022-depression-in-adults-full-recommendations.html",
+      "locator": "section: 1.12.2",
+      "firstSix": "Consider combination treatment for people with",
+      "sha256": "298155721ecaeaec4509fb89526efa6c4bb0bff030cbbb0a522f5346c0f17f9b"
+    },
+    "question/mcq-fade1a61d5f2a1f635c4c14b/option/2@3c283391d4406fc70617d71ad3febd4eb8f08fa4b7628211f91836ed034eca17": {
+      "source": "guidelines/NICE-NG222-2022-depression-in-adults-full-recommendations.html",
+      "locator": "section: 1.12.5",
+      "firstSix": "Consider continuing antipsychotic medication for people",
+      "sha256": "d04184b7b49b00a66ce5c902f68d4e4d412fc07314d9d037e061a43d42a8ee2d"
+    },
+    "question/mcq-fade1a61d5f2a1f635c4c14b/option/2@d54cb89e0287267c0641b08e44c5abf17c950ad45caa87ad10820683748a1584": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1028",
+      "firstSix": "In patients who have been stably",
+      "sha256": "12f0ea16198f1b462f7766c2334c426fc7220210f95c3c1fc2453044f84cb719"
+    },
+    "question/mcq-fade1a61d5f2a1f635c4c14b/option/3@e507f1b50b98fa9d7f5b88c7ee5d04084c1cc2a8cacd1b5d3ca48c4fc353b0e0": {
+      "source": "guidelines/NICE-NG222-2022-depression-in-adults-full-recommendations.html",
+      "locator": "section: 1.12.5",
+      "firstSix": "Consider continuing antipsychotic medication for people",
+      "sha256": "d04184b7b49b00a66ce5c902f68d4e4d412fc07314d9d037e061a43d42a8ee2d"
+    },
+    "question/mcq-fade1a61d5f2a1f635c4c14b/trap@43757e1bc5ad6738b4ecc438e0e05173d4029ab87c7c14bf50f98252276baf13": {
+      "source": "guidelines/NICE-NG222-2022-depression-in-adults-full-recommendations.html",
+      "locator": "section: 1.12.5",
+      "firstSix": "Consider continuing antipsychotic medication for people",
+      "sha256": "d04184b7b49b00a66ce5c902f68d4e4d412fc07314d9d037e061a43d42a8ee2d"
+    },
+    "question/mcq-fc12427d6072e3e6343cc8e5/opening@2be43eb151db3657e37f4b5b14d3f7fbadeeb5a40afc6909d0ad5c589eb9a4d2": {
+      "source": "Hazzard 8e",
+      "locator": "p. 929",
+      "firstSix": "Mirtazapine 7.5 30 45 Dry mouth",
+      "sha256": "30946aee750f03033f2c5f89323a133d26d60d0d32f9bcd1c78531f7d21fcefb"
+    },
+    "question/mcq-fc12427d6072e3e6343cc8e5/option/0@5dd8036e32fd4ee62bf604aa5c8c8d0cea6e051b57f434cb6e36f373a9ce08c2": {
+      "source": "Hazzard 8e",
+      "locator": "p. 929",
+      "firstSix": "Desvenlafaxine 50 100 Dizziness dry mouth",
+      "sha256": "e06a3f45d4bc128ac9e5a8796e67ea1ae0dcd52c9a6607f44b484269ec17b931"
+    },
+    "question/mcq-fc12427d6072e3e6343cc8e5/option/1@0a0bef70b2ea5fbe6c26b0328089331c509311644ee0ef5b5f4c528a4a22c22c": {
+      "source": "guidelines/FDA-label-Remeron-mirtazapine-Organon-2025-openFDA.txt",
+      "locator": "section: WARNING",
+      "firstSix": "5.10 Elevated Cholesterol/Triglycerides Has been reported",
+      "sha256": "79e27f5a0a084e463eef9c408b226af0c4a7d3e9cc70e24a2d557c4b016424ae"
+    },
+    "question/mcq-fc12427d6072e3e6343cc8e5/option/1@148f15b866f4daf3e4ab704a3e4dad663ee872ca3293ea9e42a38f87dc849d33": {
+      "source": "Hazzard 8e",
+      "locator": "p. 930",
+      "firstSix": "Mirtazapine can be sedating at lower",
+      "sha256": "23f1b8d24b49a38926e5cf79d0af5d385fddf9b721c654ec9356590034e5cee6"
+    },
+    "question/mcq-fc12427d6072e3e6343cc8e5/option/2@190b166f75862c01af60f32c93103b4d773d000ed10bf82f4adc394fe707cbfd": {
+      "source": "Hazzard 8e",
+      "locator": "p. 929",
+      "firstSix": "Venlafaxine IR 37.5 25 50 225",
+      "sha256": "0a63a90a8691c696a2c0be982f61586aee64cacd9c18696c3f3d8d6855a08331"
+    },
+    "question/mcq-fc12427d6072e3e6343cc8e5/option/3@b304c003aa19d141fcd858d56f78eb98ed52328d2eaa0b53d26c8b541b7c0524": {
+      "source": "Hazzard 8e",
+      "locator": "p. 929",
+      "firstSix": "Sertraline 25 200 GI distress sexual",
+      "sha256": "cfe5cd9e970e996f5ae3ebbb14758f183a4b00aeec91f3332c5ca866a7da9f34"
+    },
+    "question/mcq-fc12427d6072e3e6343cc8e5/trap@46f4e52a9fa4423d6044f2ce028b6503da172eaa18a39c6b0104efce032612bd": {
+      "source": "Hazzard 8e",
+      "locator": "p. 929",
+      "firstSix": "Desvenlafaxine 50 100 Dizziness dry mouth",
+      "sha256": "e06a3f45d4bc128ac9e5a8796e67ea1ae0dcd52c9a6607f44b484269ec17b931"
     },
     "question/mcq-fec5d20d48759b45264c4f9f/opening@a78d6af733e7a2f02f5bab25338034e33cb7400876553c80fa8c1fdc476cb603": {
       "source": "guidelines/PMC5516529-Hoglinger-2017-MDS-PSP-criteria-with-tables.html",
@@ -97887,8 +99687,8 @@
       "issue": "explain-q4#20"
     },
     "question/mcq-fc12427d6072e3e6343cc8e5": {
-      "change": "ca7e01ec9bd74d48f2097257cd706873604b189060c1b133d261b803e6253526",
-      "issue": "depth-w17#43"
+      "issue": "rewrite-13/metabolic-adverse-effects",
+      "change": "ef3feb62040eefeb9abf0e96af89c725898ef93a2b29f789547170f20f03b947"
     },
     "question/mcq-fc59e1c845ad86538bd2a048": {
       "issue": "rewrite-7/stimulation-goals",
@@ -101855,8 +103655,8 @@
       "change": "288b8d1b3b77db57b21f3ffc6e8f84ba5331e14714efe956eaca581d6ab13b9b"
     },
     "question/mcq-c8c88cc2225f0a98231bf72c": {
-      "issue": "depth-d2#41",
-      "change": "b7f457f99bec81d16a423814465b76e5697f34f55a2d4f01d2302741becf9f54"
+      "issue": "rewrite-13/depression-cancer-cardiac",
+      "change": "1bf67fa3dbd79a91d620d66c4cbbb8b458820c45f29c544c1533e5c5f1138c0f"
     },
     "question/mcq-ca7894e74a8f6a63b5660d9e": {
       "issue": "depth-d2#36",
@@ -106474,9 +108274,17 @@
       "issue": "rewrite-12/target-wake-time",
       "change": "3e5fba6059c48ff0cc53d27c4ad4e4a88fa083f98403cd470921a6234ce04148"
     },
+    "question/mcq-07fe2e1a5ab3a4dfc9a75e19": {
+      "issue": "rewrite-13/mood-versus-intake",
+      "change": "0a0002801eec8363815857e409491efd96879ef5fa8761eeea2c830fee59400f"
+    },
     "question/mcq-096dbcbc56e225b6e08d0da6": {
       "issue": "rewrite-12/prognosis-and-prescribing",
       "change": "13132672c8a106a9ff5c34da5284cc619625345aafdec2434da7ed55d0bc9f98"
+    },
+    "question/mcq-0af171c94d8cf5fc85b42dba": {
+      "issue": "rewrite-13/depression-underrecognition",
+      "change": "deda56adb8a33640e046bfb2ed9b18c64cc23fe4a9a2009e8c0ec34a95d4651f"
     },
     "question/mcq-0d39df9d30c25db0caf64053": {
       "issue": "rewrite-11/active-monitoring",
@@ -106525,6 +108333,10 @@
     "question/mcq-318700fbbbe8272f4f342004": {
       "issue": "rewrite-11/severe-discontinuation",
       "change": "056cb1f1686aeb4668f6d10d55955bbdd405677b53e69c51f5f10adfd9939c58"
+    },
+    "question/mcq-32daa20d2b8170e6c34a875f": {
+      "issue": "rewrite-13/overlapping-pain-and-mood",
+      "change": "48a151a7ecedb27a9f96eff1db2bff35deafb4135e94799a038bffba51338a8a"
     },
     "question/mcq-32dcdaa3fb20b8370e0e5930": {
       "issue": "rewrite-11/cognitive-outcomes",
@@ -106646,6 +108458,10 @@
       "issue": "rewrite-11/fluoxetine-high-dose",
       "change": "8391c91b1ca55ed70d759d1bae4b3aa3ca23b3fa909ad5a68cbc1dbfb1b06033"
     },
+    "question/mcq-ae86b347f3e0b410ccbd4ae6": {
+      "issue": "rewrite-13/chronic-mood-decision",
+      "change": "5e1da08c18061f9839e8809e03e20062cd29d3dfcb62deba96716b0eef5ee8ab"
+    },
     "question/mcq-b6e64b3fab0929e225111d7b": {
       "issue": "rewrite-11/psychotherapy-delivery",
       "change": "6c1d1f50c49279358adab064df9a70b3c17c9ec627d7f52fa95b668d7ed96251"
@@ -106661,6 +108477,10 @@
     "question/mcq-d0f16c346bd60cca46f1f29f": {
       "issue": "rewrite-900/masked-asymmetry",
       "change": "4ac1bee207159d3ec723c7bd4a064ce85d036f654bb1287f09b7029dd5e94c8c"
+    },
+    "question/mcq-d8bc8ca89e3dd8c1f8871ea6": {
+      "issue": "rewrite-13/health-anxiety-differential",
+      "change": "b2976be0c7c2555ba91fb17449b22e4ddcf38a1d86919a105fb37e9951b3eb85"
     },
     "question/mcq-db35f41289e8ea16b14f500e": {
       "issue": "rewrite-11/recurrent-episode-maintenance",
@@ -106689,6 +108509,14 @@
     "question/mcq-f64dabba6322ececa983c15f": {
       "issue": "rewrite-12/preventive-care-priorities",
       "change": "8ee28233e72cb170f7d994f5fdd880a2773f47981948004102d48a68c4d87dad"
+    },
+    "question/mcq-f8babb999c9059c73fd6734a": {
+      "issue": "rewrite-13/grief-treatment",
+      "change": "47097a09a1bbd1f356ce493293191b5d5995e6056d4ce665da21b32abe1435c8"
+    },
+    "question/mcq-fade1a61d5f2a1f635c4c14b": {
+      "issue": "rewrite-13/psychotic-depression-remission",
+      "change": "2391569d7602371630c4c59e0ac462570f8f2795383a02452161d6c99e10f199"
     }
   }
 }
