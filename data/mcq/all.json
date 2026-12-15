@@ -523827,5 +523827,3173 @@
         "text": "\nTrap: Resuming her former unsupervised regimen follows the signal of deterioration but reinstates the hazard that prompted withdrawal.\n\nReference · Hazzard 8e, Ch. 59, pp. 911, 916 and Herrmann et al., Alzheimers Dement 2022, PMC8802736, recommendations 4, 6 and 8."
       }
     ]
+  },
+  {
+    "id": "mcq-0f5980839fdcf9136b86fb63",
+    "sourceIndex": 7443,
+    "kind": "practice",
+    "q": "A 78-year-old woman with dementia has recurrent falls, marked constipation and a fixed belief that her husband has been replaced by an impostor. Her only hallucinations are voices. Attention remains steady, sleep history is unremarkable and examination shows normal movement and tone. Striatal dopamine transporter uptake and cardiac sympathetic tracer uptake are both reduced without identified confounders. Which level of certainty meets the clinical criteria for dementia with Lewy bodies?",
+    "o": [
+      "Probable disease on the two scans",
+      "Probable disease on the reported voices",
+      "Possible disease on biomarker evidence",
+      "Below threshold without parkinsonism"
+    ],
+    "c": 2,
+    "accepted": [
+      2
+    ],
+    "t": "Hazzard",
+    "explanation": "**Two indicative biomarkers in a person with dementia but no core clinical feature support possible disease. Biomarkers alone cannot establish probable disease.**\n\n**A. Probable disease on the two scans.** A probable diagnosis by the biomarker route also requires at least one core clinical feature.\n**B. Probable disease on the reported voices.** Auditory hallucinations are supportive, whereas the core hallucination criterion concerns recurrent well-formed visual experiences.\n**C. Possible disease on biomarker evidence.** Even two indicative abnormalities without a core clinical feature leave her in the possible category.\n**D. Below threshold without parkinsonism.** Parkinsonism is a core feature, but an indicative biomarker with dementia suffices for possible disease even without it.\n\nTrap: Probable disease on the two scans would give independent investigations the same diagnostic weight as two core clinical features.\n\nKey note: Hazzard lists reduced cardiac tracer uptake as supportive. The revised criteria instead classify it as indicative, while retaining the need for a core feature for probable disease.\n\nReference · Hazzard 8e, Ch. 63, pp. 983, 984 and McKeith et al., Neurology 2017, PMC5496518, Indicative biomarkers, and Erskine and Taylor 2025, PMC12220670, Table 1.",
+    "ref": "Hazzard 8e, Ch. 63, pp. 983, 984 and McKeith et al., Neurology 2017, PMC5496518, Indicative biomarkers, and Erskine and Taylor 2025, PMC12220670, Table 1",
+    "images": [],
+    "topic": 6,
+    "law": false,
+    "chapter": "63",
+    "chapterTitle": "Other Neurodegenerative Disorders",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Hazzard 8e and McKeith et al.",
+      "locator": "Ch. 63, pp. 983, 984 and McKeith et al., Neurology 2017, PMC5496518, Indicative biomarkers, and Erskine and Taylor 2025, PMC12220670, Table 1",
+      "outcome": "VERIFIED"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Probable disease on the two scans.** A probable diagnosis by the biomarker route also requires at least one core clinical feature."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Probable disease on the reported voices.** Auditory hallucinations are supportive, whereas the core hallucination criterion concerns recurrent well-formed visual experiences."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Possible disease on biomarker evidence.** Even two indicative abnormalities without a core clinical feature leave her in the possible category."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Below threshold without parkinsonism.** Parkinsonism is a core feature, but an indicative biomarker with dementia suffices for possible disease even without it."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**Two indicative biomarkers in a person with dementia but no core clinical feature support possible disease. Biomarkers alone cannot establish probable disease.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Probable disease on the two scans would give independent investigations the same diagnostic weight as two core clinical features.\n\nKey note: Hazzard lists reduced cardiac tracer uptake as supportive. The revised criteria instead classify it as indicative, while retaining the need for a core feature for probable disease.\n\nReference · Hazzard 8e, Ch. 63, pp. 983, 984 and McKeith et al., Neurology 2017, PMC5496518, Indicative biomarkers, and Erskine and Taylor 2025, PMC12220670, Table 1."
+      }
+    ]
+  },
+  {
+    "id": "mcq-53d8f08da3906e365c714b11",
+    "sourceIndex": 7444,
+    "kind": "practice",
+    "q": "A 76-year-old man with early dementia repeatedly describes children playing in an empty room and sometimes recognizes that they are unreal. His wife reports good days and bad days but is unsure what changes. There is no acute illness. Without additional imaging, which history would most strongly establish a second core feature of dementia with Lewy bodies?",
+    "o": [
+      "Intermittent staring with garbled replies",
+      "Repeated sightings of unfamiliar animals",
+      "Recurrent calls from an unseen child",
+      "Persistent sleepiness throughout each day"
+    ],
+    "c": 0,
+    "accepted": [
+      0
+    ],
+    "t": "Hazzard",
+    "explanation": "**Recurrent formed visions count even when insight varies. Spontaneous episodes of altered attention and arousal would establish the second core feature.**\n\n**A. Intermittent staring with garbled replies.** Episodes of staring and disorganized speech help distinguish early cognitive fluctuations from nonspecific variation.\n**B. Repeated sightings of unfamiliar animals.** Additional formed images reinforce the same hallucination domain already represented by the children.\n**C. Recurrent calls from an unseen child.** Hearing a voice is a nonvisual symptom and does not contribute a second core feature.\n**D. Persistent sleepiness throughout each day.** Sustained hypersomnia is supportive but does not establish variation in attention or alertness.\n\nTrap: Repeated sightings of unfamiliar animals strengthen the history of visual hallucinations but do not supply another core feature.\n\nReference · Hazzard 8e, Ch. 63, pp. 983, 984 and McKeith et al., Neurology 2017, PMC5496518, Fluctuation and Visual hallucinations, and Erskine and Taylor 2025, PMC12220670, Table 1.",
+    "ref": "Hazzard 8e, Ch. 63, pp. 983, 984 and McKeith et al., Neurology 2017, PMC5496518, Fluctuation and Visual hallucinations, and Erskine and Taylor 2025, PMC12220670, Table 1",
+    "images": [],
+    "topic": 6,
+    "law": false,
+    "chapter": "63",
+    "chapterTitle": "Other Neurodegenerative Disorders",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Hazzard 8e and McKeith et al.",
+      "locator": "Ch. 63, pp. 983, 984 and McKeith et al., Neurology 2017, PMC5496518, Fluctuation and Visual hallucinations, and Erskine and Taylor 2025, PMC12220670, Table 1",
+      "outcome": "VERIFIED"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Intermittent staring with garbled replies.** Episodes of staring and disorganized speech help distinguish early cognitive fluctuations from nonspecific variation."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Repeated sightings of unfamiliar animals.** Additional formed images reinforce the same hallucination domain already represented by the children."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Recurrent calls from an unseen child.** Hearing a voice is a nonvisual symptom and does not contribute a second core feature."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Persistent sleepiness throughout each day.** Sustained hypersomnia is supportive but does not establish variation in attention or alertness."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**Recurrent formed visions count even when insight varies. Spontaneous episodes of altered attention and arousal would establish the second core feature.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Repeated sightings of unfamiliar animals strengthen the history of visual hallucinations but do not supply another core feature.\n\nReference · Hazzard 8e, Ch. 63, pp. 983, 984 and McKeith et al., Neurology 2017, PMC5496518, Fluctuation and Visual hallucinations, and Erskine and Taylor 2025, PMC12220670, Table 1."
+      }
+    ]
+  },
+  {
+    "id": "mcq-ca7871b01105256774cba859",
+    "sourceIndex": 7445,
+    "kind": "practice",
+    "q": "A 79-year-old woman with progressive loss of visuospatial function and independence used to kick her husband while dreaming of being chased. The episodes have become infrequent. A sleep specialist excludes breathing-related arousals and periodic limb movements. Polysomnography shows persistent muscle activity during rapid eye movement sleep. Her attention is stable, motor examination is normal and she has never reported visions. Which diagnostic threshold for dementia with Lewy bodies does this combination reach?",
+    "o": [
+      "Probable disease on paired observations",
+      "Possible disease pending a motor sign",
+      "Unclassified until episodes become frequent",
+      "Possible disease from an isolated biomarker"
+    ],
+    "c": 0,
+    "accepted": [
+      0
+    ],
+    "t": "Hazzard",
+    "explanation": "**A credible history of dream enactment and documented loss of normal muscle silence during rapid eye movement sleep together support probable dementia with Lewy bodies. The likelihood of a synucleinopathy is at least 90%.**\n\n**A. Probable disease on paired observations.** The history is a core feature and the physiological finding is an indicative biomarker, even when episodes are now rare.\n**B. Possible disease pending a motor sign.** The paired sleep findings can establish probable disease without further motor or visual features.\n**C. Unclassified until episodes become frequent.** Dream enactment may become less vigorous or quiescent as the disease evolves without losing its diagnostic relevance.\n**D. Possible disease from an isolated biomarker.** The recorded muscle activity accompanies a convincing history of recurrent dream enactment, so the biomarker is not isolated.\n\nTrap: Possible disease from an isolated biomarker overlooks the separate clinical evidence supplied by her bed partner.\n\nKey note: Hazzard’s table lists dream enactment as suggestive. The revised criteria instead count it as core and laboratory confirmation of lost muscle atonia as indicative.\n\nReference · Hazzard 8e, Ch. 63, pp. 983, 984 and McKeith et al., Neurology 2017, PMC5496518, REM sleep behavior disorder and PSG confirmation of REM sleep without atonia.",
+    "ref": "Hazzard 8e, Ch. 63, pp. 983, 984 and McKeith et al., Neurology 2017, PMC5496518, REM sleep behavior disorder and PSG confirmation of REM sleep without atonia",
+    "images": [],
+    "topic": 6,
+    "law": false,
+    "chapter": "63",
+    "chapterTitle": "Other Neurodegenerative Disorders",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Hazzard 8e and McKeith et al.",
+      "locator": "Ch. 63, pp. 983, 984 and McKeith et al., Neurology 2017, PMC5496518, REM sleep behavior disorder and PSG confirmation of REM sleep without atonia",
+      "outcome": "VERIFIED"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Probable disease on paired observations.** The history is a core feature and the physiological finding is an indicative biomarker, even when episodes are now rare."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Possible disease pending a motor sign.** The paired sleep findings can establish probable disease without further motor or visual features."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Unclassified until episodes become frequent.** Dream enactment may become less vigorous or quiescent as the disease evolves without losing its diagnostic relevance."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Possible disease from an isolated biomarker.** The recorded muscle activity accompanies a convincing history of recurrent dream enactment, so the biomarker is not isolated."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**A credible history of dream enactment and documented loss of normal muscle silence during rapid eye movement sleep together support probable dementia with Lewy bodies. The likelihood of a synucleinopathy is at least 90%.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Possible disease from an isolated biomarker overlooks the separate clinical evidence supplied by her bed partner.\n\nKey note: Hazzard’s table lists dream enactment as suggestive. The revised criteria instead count it as core and laboratory confirmation of lost muscle atonia as indicative.\n\nReference · Hazzard 8e, Ch. 63, pp. 983, 984 and McKeith et al., Neurology 2017, PMC5496518, REM sleep behavior disorder and PSG confirmation of REM sleep without atonia."
+      }
+    ]
+  },
+  {
+    "id": "mcq-705a7dd63bd2b53167291138",
+    "sourceIndex": 7446,
+    "kind": "practice",
+    "q": "An 82-year-old woman with dementia has had recurrent formed visual hallucinations and documented fluctuations in attention since the first year. Her memory has deteriorated substantially and imaging now shows pronounced hippocampal atrophy. Striatal dopamine transporter uptake is normal. Her daughter asks whether the new investigations change the explanation for the illness or its likely course. Which interpretation is best supported?",
+    "o": [
+      "Downgrade the syndrome to possible disease",
+      "Consider mixed disease and faster decline",
+      "Favor isolated Alzheimer disease on imaging",
+      "Favor pure Lewy pathology on structural imaging"
+    ],
+    "c": 1,
+    "accepted": [
+      1
+    ],
+    "t": "Hazzard",
+    "explanation": "**Two early core features still support Lewy body dementia. Marked medial temporal atrophy suggests additional Alzheimer pathology and a potentially faster course.**\n\n**A. Downgrade the syndrome to possible disease.** The two independent core features suffice for probable disease even without an indicative scan.\n**B. Consider mixed disease and faster decline.** Pronounced hippocampal loss in a Lewy body syndrome can signal additional Alzheimer changes and a less favorable trajectory.\n**C. Favor isolated Alzheimer disease on imaging.** A normal transporter scan can occur even in pathologically confirmed Lewy body disease.\n**D. Favor pure Lewy pathology on structural imaging.** Relative preservation of medial temporal structures is more typical than the marked loss observed here.\n\nTrap: Isolated Alzheimer disease on imaging would overlook both the early clinical pattern and the limits of a normal transporter study.\n\nReference · Hazzard 8e, Ch. 63, pp. 983, 984 and McKeith et al., Neurology 2017, PMC5496518, Reduced dopamine transporter uptake and Relative preservation of medial temporal lobe structures.",
+    "ref": "Hazzard 8e, Ch. 63, pp. 983, 984 and McKeith et al., Neurology 2017, PMC5496518, Reduced dopamine transporter uptake and Relative preservation of medial temporal lobe structures",
+    "images": [],
+    "topic": 6,
+    "law": false,
+    "chapter": "63",
+    "chapterTitle": "Other Neurodegenerative Disorders",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Hazzard 8e and McKeith et al.",
+      "locator": "Ch. 63, pp. 983, 984 and McKeith et al., Neurology 2017, PMC5496518, Reduced dopamine transporter uptake and Relative preservation of medial temporal lobe structures",
+      "outcome": "VERIFIED"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Downgrade the syndrome to possible disease.** The two independent core features suffice for probable disease even without an indicative scan."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Consider mixed disease and faster decline.** Pronounced hippocampal loss in a Lewy body syndrome can signal additional Alzheimer changes and a less favorable trajectory."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Favor isolated Alzheimer disease on imaging.** A normal transporter scan can occur even in pathologically confirmed Lewy body disease."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Favor pure Lewy pathology on structural imaging.** Relative preservation of medial temporal structures is more typical than the marked loss observed here."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**Two early core features still support Lewy body dementia. Marked medial temporal atrophy suggests additional Alzheimer pathology and a potentially faster course.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Isolated Alzheimer disease on imaging would overlook both the early clinical pattern and the limits of a normal transporter study.\n\nReference · Hazzard 8e, Ch. 63, pp. 983, 984 and McKeith et al., Neurology 2017, PMC5496518, Reduced dopamine transporter uptake and Relative preservation of medial temporal lobe structures."
+      }
+    ]
+  },
+  {
+    "id": "mcq-9db5505a98b0c7907a908379",
+    "sourceIndex": 7447,
+    "kind": "practice",
+    "q": "A 68-year-old man develops progressively inappropriate behavior over four years. In the first year he repeatedly told offensive jokes in public, lost table manners and made reckless purchases. In the second year he developed a persistent craving for sweets and began binge eating. At month 43 he lost interest in his usual activities. Neuropsychological testing is normal. How many independent symptom domains count toward possible behavioral variant frontotemporal dementia using the first three years to define early change?",
+    "o": [
+      "4 domains",
+      "5 domains",
+      "3 domains",
+      "2 domains"
+    ],
+    "c": 3,
+    "accepted": [
+      3
+    ],
+    "t": "Hazzard",
+    "explanation": "**Disinhibition and dietary change contribute two domains. The later loss of interest falls outside the early window, leaving him below the 3-domain threshold.**\n\n**A. 4 domains.** Counting each of the three disinhibited behaviors separately inflates the count because they are alternatives within one domain.\n**B. 5 domains.** Neither the three disinhibited behaviors nor the two dietary manifestations score separately within their respective domains.\n**C. 3 domains.** Apathy could add a third domain if early, but it appeared at month 43 beyond the first 3 years.\n**D. 2 domains.** The social and financial behaviors cluster under disinhibition and both eating changes count under a single dietary criterion.\n\nTrap: A total of 3 domains would be plausible if the apathy had begun within the early window, but it emerged after the third year.\n\nReference · Hazzard 8e, Ch. 63, p. 989 and Rascovsky et al., Brain 2011, PMC3170532, Table 3 and Appendix 1.",
+    "ref": "Hazzard 8e, Ch. 63, p. 989 and Rascovsky et al., Brain 2011, PMC3170532, Table 3 and Appendix 1",
+    "images": [],
+    "topic": 6,
+    "law": false,
+    "chapter": "63",
+    "chapterTitle": "Other Neurodegenerative Disorders",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Hazzard 8e and Rascovsky et al.",
+      "locator": "Ch. 63, p. 989 and Rascovsky et al., Brain 2011, PMC3170532, Table 3 and Appendix 1",
+      "outcome": "VERIFIED"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". 4 domains.** Counting each of the three disinhibited behaviors separately inflates the count because they are alternatives within one domain."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". 5 domains.** Neither the three disinhibited behaviors nor the two dietary manifestations score separately within their respective domains."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". 3 domains.** Apathy could add a third domain if early, but it appeared at month 43 beyond the first 3 years."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". 2 domains.** The social and financial behaviors cluster under disinhibition and both eating changes count under a single dietary criterion."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**Disinhibition and dietary change contribute two domains. The later loss of interest falls outside the early window, leaving him below the 3-domain threshold.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: A total of 3 domains would be plausible if the apathy had begun within the early window, but it emerged after the third year.\n\nReference · Hazzard 8e, Ch. 63, p. 989 and Rascovsky et al., Brain 2011, PMC3170532, Table 3 and Appendix 1."
+      }
+    ]
+  },
+  {
+    "id": "mcq-b6931bbcf22032132037ce77",
+    "sourceIndex": 7448,
+    "kind": "practice",
+    "q": "A 67-year-old woman has two years of progressive loss of empathy, repetitive rituals and impulsive public behavior. Her family reports major functional decline. Imaging shows a markedly atrophic left frontal lobe with relative preservation of the right. Her mother had similar behavioral changes. Which further finding would establish the highest level of diagnostic certainty for this behavioral syndrome during life?",
+    "o": [
+      "Progression to bilateral frontal atrophy",
+      "A disease-causing progranulin variant",
+      "A second affected first-degree relative",
+      "Anterior temporal hypometabolism"
+    ],
+    "c": 1,
+    "accepted": [
+      1
+    ],
+    "t": "Hazzard",
+    "explanation": "**A verified pathogenic progranulin mutation together with a qualifying behavioral syndrome establishes definite frontotemporal lobar degeneration. Marked asymmetry can accompany this genetic form.**\n\n**A. Progression to bilateral frontal atrophy.** More extensive atrophy still supplies imaging evidence and cannot replace pathology or a verified genetic cause.\n**B. A disease-causing progranulin variant.** The clinical syndrome plus a known pathogenic mutation meets the definite category even without tissue confirmation.\n**C. A second affected first-degree relative.** A stronger pedigree increases suspicion but does not demonstrate a pathogenic mutation in this patient.\n**D. Anterior temporal hypometabolism.** Regional metabolic loss supports the probable category and does not identify a causal mutation or supply histology.\n\nTrap: Progression to bilateral frontal atrophy may look more typical, but marked asymmetry can itself accompany progranulin disease.\n\nReference · Hazzard 8e, Ch. 63, pp. 989, 990 and Rascovsky et al., Brain 2011, PMC3170532, Table 3 and Appendix 1, Presence of a known pathogenic mutation.",
+    "ref": "Hazzard 8e, Ch. 63, pp. 989, 990 and Rascovsky et al., Brain 2011, PMC3170532, Table 3 and Appendix 1, Presence of a known pathogenic mutation",
+    "images": [],
+    "topic": 6,
+    "law": false,
+    "chapter": "63",
+    "chapterTitle": "Other Neurodegenerative Disorders",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Hazzard 8e and Rascovsky et al.",
+      "locator": "Ch. 63, pp. 989, 990 and Rascovsky et al., Brain 2011, PMC3170532, Table 3 and Appendix 1, Presence of a known pathogenic mutation",
+      "outcome": "VERIFIED"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Progression to bilateral frontal atrophy.** More extensive atrophy still supplies imaging evidence and cannot replace pathology or a verified genetic cause."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". A disease-causing progranulin variant.** The clinical syndrome plus a known pathogenic mutation meets the definite category even without tissue confirmation."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". A second affected first-degree relative.** A stronger pedigree increases suspicion but does not demonstrate a pathogenic mutation in this patient."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Anterior temporal hypometabolism.** Regional metabolic loss supports the probable category and does not identify a causal mutation or supply histology."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**A verified pathogenic progranulin mutation together with a qualifying behavioral syndrome establishes definite frontotemporal lobar degeneration. Marked asymmetry can accompany this genetic form.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Progression to bilateral frontal atrophy may look more typical, but marked asymmetry can itself accompany progranulin disease.\n\nReference · Hazzard 8e, Ch. 63, pp. 989, 990 and Rascovsky et al., Brain 2011, PMC3170532, Table 3 and Appendix 1, Presence of a known pathogenic mutation."
+      }
+    ]
+  },
+  {
+    "id": "mcq-a7634c2ff6c96a572f659423",
+    "sourceIndex": 7449,
+    "kind": "practice",
+    "q": "A 71-year-old man has two persistent early behavioral changes, apathy and loss of empathy. His family reports progressive decline over two years. He performs poorly on planning and verbal generation tests. All impaired test scores fall equally far below the age-adjusted mean. Which additional test profile would supply the third domain under the strict cognitive criterion for behavioral variant frontotemporal dementia?",
+    "o": [
+      "Preserved event recall and spatial construction",
+      "Preserved event recall with equally poor spatial skills",
+      "Poor recall alongside preserved spatial construction",
+      "Poor event recall alongside poor spatial construction"
+    ],
+    "c": 0,
+    "accepted": [
+      0
+    ],
+    "t": "Hazzard",
+    "explanation": "**The executive deficit counts as a domain when episodic memory and visuospatial abilities are both relatively spared. An isolated executive score cannot establish the full profile.**\n\n**A. Preserved event recall and spatial construction.** Both comparison domains are relatively spared, allowing the executive findings to count alongside the two behavioral changes.\n**B. Preserved event recall with equally poor spatial skills.** Spatial performance as poor as executive performance fails the relative visuospatial sparing requirement.\n**C. Poor recall alongside preserved spatial construction.** Episodic memory must be relatively preserved as well as visuospatial ability for the strict criterion.\n**D. Poor event recall alongside poor spatial construction.** Additional deficits in both comparison domains weaken the required contrast with executive impairment.\n\nTrap: Preserved event recall with equally poor spatial skills satisfies the memory requirement but misses the separate visuospatial condition.\n\nReference · Hazzard 8e, Ch. 63, p. 989 and Rascovsky et al., Brain 2011, PMC3170532, Table 3, and Piguet et al., 2025, PMC12358242, Cognitive criterion variability.",
+    "ref": "Hazzard 8e, Ch. 63, p. 989 and Rascovsky et al., Brain 2011, PMC3170532, Table 3, and Piguet et al., 2025, PMC12358242, Cognitive criterion variability",
+    "images": [],
+    "topic": 6,
+    "law": false,
+    "chapter": "63",
+    "chapterTitle": "Other Neurodegenerative Disorders",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Hazzard 8e and Rascovsky et al.",
+      "locator": "Ch. 63, p. 989 and Rascovsky et al., Brain 2011, PMC3170532, Table 3, and Piguet et al., 2025, PMC12358242, Cognitive criterion variability",
+      "outcome": "VERIFIED"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Preserved event recall and spatial construction.** Both comparison domains are relatively spared, allowing the executive findings to count alongside the two behavioral changes."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Preserved event recall with equally poor spatial skills.** Spatial performance as poor as executive performance fails the relative visuospatial sparing requirement."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Poor recall alongside preserved spatial construction.** Episodic memory must be relatively preserved as well as visuospatial ability for the strict criterion."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Poor event recall alongside poor spatial construction.** Additional deficits in both comparison domains weaken the required contrast with executive impairment."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**The executive deficit counts as a domain when episodic memory and visuospatial abilities are both relatively spared. An isolated executive score cannot establish the full profile.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Preserved event recall with equally poor spatial skills satisfies the memory requirement but misses the separate visuospatial condition.\n\nReference · Hazzard 8e, Ch. 63, p. 989 and Rascovsky et al., Brain 2011, PMC3170532, Table 3, and Piguet et al., 2025, PMC12358242, Cognitive criterion variability."
+      }
+    ]
+  },
+  {
+    "id": "mcq-f05fc2bc946aeb3d5b29ad18",
+    "sourceIndex": 7450,
+    "kind": "practice",
+    "q": "A 73-year-old woman has become hesitant in conversation over three years. Her trouble with telephone calls predates any need for help with household tasks. She understands single words and recognizes objects correctly but sometimes misinterprets entire sentences. The examiner suspects a grammatical comprehension deficit rather than a reduced capacity to hold a string of sounds. Which pattern would best support that distinction?",
+    "o": [
+      "Inconsistent sounds in longer words",
+      "Errors on equally long passive clauses",
+      "Breakdown as simple sentences lengthen",
+      "Loss of meaning for infrequent nouns"
+    ],
+    "c": 1,
+    "accepted": [
+      1
+    ],
+    "t": "Hazzard",
+    "explanation": "**Failure on complex grammar despite matched sentence length favors the nonfluent variant. A length effect with preserved grammar favors a logopenic syndrome.**\n\n**A. Inconsistent sounds in longer words.** Errors on multisyllabic words can reflect speech apraxia, which tests production rather than comprehension.\n**B. Errors on equally long passive clauses.** Holding length constant isolates syntactic complexity, which particularly affects comprehension in the nonfluent variant.\n**C. Breakdown as simple sentences lengthen.** A length-dependent deficit points toward limited phonological storage rather than a primary problem with syntax.\n**D. Loss of meaning for infrequent nouns.** Poor understanding of individual low-frequency words is a core semantic deficit and does not isolate grammatical processing.\n\nTrap: Inconsistent sounds in longer words can accompany the same syndrome but do not demonstrate a deficit in understanding grammar.\n\nReference · Hazzard 8e, Ch. 63, pp. 987, 988 and Gorno-Tempini et al., Neurology 2011, PMC3059138, Nonfluent variant and Logopenic variant, and Belder et al., PMC10827918, Core syndromes.",
+    "ref": "Hazzard 8e, Ch. 63, pp. 987, 988 and Gorno-Tempini et al., Neurology 2011, PMC3059138, Nonfluent variant and Logopenic variant, and Belder et al., PMC10827918, Core syndromes",
+    "images": [],
+    "topic": 6,
+    "law": false,
+    "chapter": "63",
+    "chapterTitle": "Other Neurodegenerative Disorders",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Hazzard 8e and Gorno-Tempini et al.",
+      "locator": "Ch. 63, pp. 987, 988 and Gorno-Tempini et al., Neurology 2011, PMC3059138, Nonfluent variant and Logopenic variant, and Belder et al., PMC10827918, Core syndromes",
+      "outcome": "VERIFIED"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Inconsistent sounds in longer words.** Errors on multisyllabic words can reflect speech apraxia, which tests production rather than comprehension."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Errors on equally long passive clauses.** Holding length constant isolates syntactic complexity, which particularly affects comprehension in the nonfluent variant."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Breakdown as simple sentences lengthen.** A length-dependent deficit points toward limited phonological storage rather than a primary problem with syntax."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Loss of meaning for infrequent nouns.** Poor understanding of individual low-frequency words is a core semantic deficit and does not isolate grammatical processing."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**Failure on complex grammar despite matched sentence length favors the nonfluent variant. A length effect with preserved grammar favors a logopenic syndrome.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Inconsistent sounds in longer words can accompany the same syndrome but do not demonstrate a deficit in understanding grammar.\n\nReference · Hazzard 8e, Ch. 63, pp. 987, 988 and Gorno-Tempini et al., Neurology 2011, PMC3059138, Nonfluent variant and Logopenic variant, and Belder et al., PMC10827918, Core syndromes."
+      }
+    ]
+  },
+  {
+    "id": "mcq-a21b888f15afb742472d5004",
+    "sourceIndex": 7451,
+    "kind": "practice",
+    "q": "A 69-year-old woman has progressive difficulty naming less familiar objects over 30 months. She repeats sentences accurately and speaks fluently. When looking at household implements she calls each one a thing. The examiner wants to distinguish impaired conceptual knowledge from difficulty retrieving the spoken label. Which additional finding most directly establishes loss of meaning beyond language?",
+    "o": [
+      "Difficulty defining uncommon spoken nouns",
+      "Reading irregular words by usual sound rules",
+      "Failure to identify tools by touch and sight",
+      "Substituting a category for a specific name"
+    ],
+    "c": 2,
+    "accepted": [
+      2
+    ],
+    "t": "Hazzard",
+    "explanation": "**Failure to demonstrate an object's use across different sensory presentations points to degradation of the concept itself. This pattern supports semantic variant primary progressive aphasia.**\n\n**A. Difficulty defining uncommon spoken nouns.** This would establish impaired single-word comprehension but would still test meaning through language.\n**B. Reading irregular words by usual sound rules.** Surface dyslexia supports the semantic variant but remains a written language finding.\n**C. Failure to identify tools by touch and sight.** Poor recognition across modalities indicates broader loss of object knowledge despite fluent speech.\n**D. Substituting a category for a specific name.** This is a characteristic naming error, but it does not establish impaired recognition outside language.\n\nTrap: Difficulty defining uncommon spoken nouns is a core feature of the syndrome, but the question concerns knowledge accessed through other senses.\n\nReference · Hazzard 8e, Ch. 63, p. 988 and Gorno-Tempini et al., Neurology 2011, PMC3059138, Semantic variant, and Belder et al., PMC10827918, Making the diagnosis.",
+    "ref": "Hazzard 8e, Ch. 63, p. 988 and Gorno-Tempini et al., Neurology 2011, PMC3059138, Semantic variant, and Belder et al., PMC10827918, Making the diagnosis",
+    "images": [],
+    "topic": 6,
+    "law": false,
+    "chapter": "63",
+    "chapterTitle": "Other Neurodegenerative Disorders",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Hazzard 8e and Gorno-Tempini et al.",
+      "locator": "Ch. 63, p. 988 and Gorno-Tempini et al., Neurology 2011, PMC3059138, Semantic variant, and Belder et al., PMC10827918, Making the diagnosis",
+      "outcome": "VERIFIED"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Difficulty defining uncommon spoken nouns.** This would establish impaired single-word comprehension but would still test meaning through language."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Reading irregular words by usual sound rules.** Surface dyslexia supports the semantic variant but remains a written language finding."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Failure to identify tools by touch and sight.** Poor recognition across modalities indicates broader loss of object knowledge despite fluent speech."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Substituting a category for a specific name.** This is a characteristic naming error, but it does not establish impaired recognition outside language."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**Failure to demonstrate an object's use across different sensory presentations points to degradation of the concept itself. This pattern supports semantic variant primary progressive aphasia.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Difficulty defining uncommon spoken nouns is a core feature of the syndrome, but the question concerns knowledge accessed through other senses.\n\nReference · Hazzard 8e, Ch. 63, p. 988 and Gorno-Tempini et al., Neurology 2011, PMC3059138, Semantic variant, and Belder et al., PMC10827918, Making the diagnosis."
+      }
+    ]
+  },
+  {
+    "id": "mcq-386edba9319be2be58bedf98",
+    "sourceIndex": 7452,
+    "kind": "practice",
+    "q": "A 71-year-old man has lost fluency over 3 years while continuing to manage his finances. He understands individual words and identifies their referents. His speech contains inconsistent distortions, and written descriptions repeatedly omit articles and verbs. He wants to participate in a familiar conversation with his grandson each evening. Which targeted approach has evidence for improving the two affected aspects of his speech?",
+    "o": [
+      "Practice retaining progressively longer phrases",
+      "Practice retrieval of low-frequency picture names",
+      "Prepare a communication booklet for family visits",
+      "Rehearse a tailored script with his relative"
+    ],
+    "c": 3,
+    "accepted": [
+      3
+    ],
+    "t": "Hazzard",
+    "explanation": "**The articulatory and grammatical errors suggest the nonfluent variant of progressive aphasia. Practicing a personally relevant conversational script can improve both fluency and grammar.**\n\n**A. Practice retaining progressively longer phrases.** Limited sound storage with impaired phrase repetition characterizes the logopenic pattern, whereas his writing reveals grammatical loss.\n**B. Practice retrieval of low-frequency picture names.** Naming work can improve communication but targets lexical retrieval rather than his paired production deficits.\n**C. Prepare a communication booklet for family visits.** A booklet can support participation but compensates for impaired expression rather than training fluency and grammar.\n**D. Rehearse a tailored script with his relative.** Script training targets fluency and grammar in the nonfluent syndrome while engaging a familiar partner.\n\nTrap: Retrieval of low-frequency picture names is a legitimate therapy target, but it misses the evidence for improving grammatical speech in this presentation.\n\nReference · Hazzard 8e, Ch. 63, pp. 987, 988 and Gorno-Tempini et al., Neurology 2011, PMC3059138, Nonfluent and Logopenic variants, and Belder et al., PMC10827918, Non-pharmacological strategies.",
+    "ref": "Hazzard 8e, Ch. 63, pp. 987, 988 and Gorno-Tempini et al., Neurology 2011, PMC3059138, Nonfluent and Logopenic variants, and Belder et al., PMC10827918, Non-pharmacological strategies",
+    "images": [],
+    "topic": 6,
+    "law": false,
+    "chapter": "63",
+    "chapterTitle": "Other Neurodegenerative Disorders",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Hazzard 8e and Gorno-Tempini et al.",
+      "locator": "Ch. 63, pp. 987, 988 and Gorno-Tempini et al., Neurology 2011, PMC3059138, Nonfluent and Logopenic variants, and Belder et al., PMC10827918, Non-pharmacological strategies",
+      "outcome": "VERIFIED"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Practice retaining progressively longer phrases.** Limited sound storage with impaired phrase repetition characterizes the logopenic pattern, whereas his writing reveals grammatical loss."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Practice retrieval of low-frequency picture names.** Naming work can improve communication but targets lexical retrieval rather than his paired production deficits."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Prepare a communication booklet for family visits.** A booklet can support participation but compensates for impaired expression rather than training fluency and grammar."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Rehearse a tailored script with his relative.** Script training targets fluency and grammar in the nonfluent syndrome while engaging a familiar partner."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**The articulatory and grammatical errors suggest the nonfluent variant of progressive aphasia. Practicing a personally relevant conversational script can improve both fluency and grammar.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Retrieval of low-frequency picture names is a legitimate therapy target, but it misses the evidence for improving grammatical speech in this presentation.\n\nReference · Hazzard 8e, Ch. 63, pp. 987, 988 and Gorno-Tempini et al., Neurology 2011, PMC3059138, Nonfluent and Logopenic variants, and Belder et al., PMC10827918, Non-pharmacological strategies."
+      }
+    ]
+  },
+  {
+    "id": "mcq-579b44ab6f771438b307c1cf",
+    "sourceIndex": 7453,
+    "kind": "practice",
+    "q": "A 78-year-old man with progressive cognitive slowing and a short, shuffling gait becomes unstable when turning. He is continent. Imaging shows enlarged ventricles and Sylvian fissures with tight sulci over the high convexities. Cerebrospinal fluid opening pressure is 200 mm of water and composition is normal. Repeated assessments after lumbar drainage show no improvement. Other causes of the findings have been excluded. Which classification of idiopathic normal pressure hydrocephalus fits?",
+    "o": [
+      "Below the minimum symptom requirement",
+      "Possible pending a response to drainage",
+      "Definite by the ventricular configuration",
+      "Probable by the anatomical pattern"
+    ],
+    "c": 3,
+    "accepted": [
+      3
+    ],
+    "t": "Hazzard",
+    "explanation": "**The gait and imaging combination qualifies for probable disease at an opening pressure of 200 mm of water. A positive drainage response is an alternative qualifying feature.**\n\n**A. Below the minimum symptom requirement.** Possible disease requires more than one component of the triad, so cognition and gait suffice despite continence.\n**B. Possible pending a response to drainage.** The characteristic high-convexity narrowing with this gait permits probable classification despite the drainage result.\n**C. Definite by the ventricular configuration.** Definite disease requires objective improvement after shunt surgery, beyond the diagnostic imaging pattern.\n**D. Probable by the anatomical pattern.** He has two components of the triad. The pressure meets the inclusive ceiling of 200 mm of water and the composition is normal.\n\nTrap: Possible pending a response to drainage overlooks the separate qualifying route through characteristic imaging and gait.\n\nReference · Hazzard 8e, Ch. 59, pp. 903, 906 and Nakajima et al., Neurol Med Chir 2021, PMC7905302, Diagnostic criteria for possible, probable and definite idiopathic normal pressure hydrocephalus.",
+    "ref": "Hazzard 8e, Ch. 59, pp. 903, 906 and Nakajima et al., Neurol Med Chir 2021, PMC7905302, Diagnostic criteria for possible, probable and definite idiopathic normal pressure hydrocephalus",
+    "images": [],
+    "topic": 6,
+    "law": false,
+    "chapter": "59",
+    "chapterTitle": "Dementia Including Alzheimer Disease",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Hazzard 8e and Nakajima et al.",
+      "locator": "Ch. 59, pp. 903, 906 and Nakajima et al., Neurol Med Chir 2021, PMC7905302, Diagnostic criteria for possible, probable and definite idiopathic normal pressure hydrocephalus",
+      "outcome": "VERIFIED"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Below the minimum symptom requirement.** Possible disease requires more than one component of the triad, so cognition and gait suffice despite continence."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Possible pending a response to drainage.** The characteristic high-convexity narrowing with this gait permits probable classification despite the drainage result."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Definite by the ventricular configuration.** Definite disease requires objective improvement after shunt surgery, beyond the diagnostic imaging pattern."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Probable by the anatomical pattern.** He has two components of the triad. The pressure meets the inclusive ceiling of 200 mm of water and the composition is normal."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**The gait and imaging combination qualifies for probable disease at an opening pressure of 200 mm of water. A positive drainage response is an alternative qualifying feature.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Possible pending a response to drainage overlooks the separate qualifying route through characteristic imaging and gait.\n\nReference · Hazzard 8e, Ch. 59, pp. 903, 906 and Nakajima et al., Neurol Med Chir 2021, PMC7905302, Diagnostic criteria for possible, probable and definite idiopathic normal pressure hydrocephalus."
+      }
+    ]
+  },
+  {
+    "id": "mcq-177ab9afdcbb122af446a88a",
+    "sourceIndex": 7454,
+    "kind": "practice",
+    "q": "A 79-year-old woman with slowing of thought and increasing difficulty turning has a conventional Evans index of 0.29. The neuroradiologist reports a callosal angle of 91 degrees, a vertical Evans index of 0.42 and brain-to-ventricle ratios of 1.02 at the anterior commissure and 1.48 at the posterior commissure. Which measurement crosses a supportive imaging cutoff for possible normal pressure hydrocephalus despite the conventional index?",
+    "o": [
+      "The first brain-to-ventricle ratio",
+      "The second brain-to-ventricle ratio",
+      "The angle between the ventricles",
+      "The vertical expansion of the horns"
+    ],
+    "c": 1,
+    "accepted": [
+      1
+    ],
+    "t": "Hazzard",
+    "explanation": "**The posterior brain-to-ventricle ratio of 1.48 is below its 1.5 cutoff. This provides support even when the conventional Evans index is below 0.3.**\n\n**A. The first brain-to-ventricle ratio.** The anterior threshold is below 1.0 rather than below 1.5, so 1.02 misses it.\n**B. The second brain-to-ventricle ratio.** At the posterior commissure the ratio must be below 1.5, which her value of 1.48 satisfies.\n**C. The angle between the ventricles.** The supportive angle is below 90 degrees, whereas this study gives 91 degrees.\n**D. The vertical expansion of the horns.** The vertical measurement must exceed 0.42 and equality falls just short.\n\nTrap: The vertical expansion of the horns sits precisely at 0.42, but that boundary must be exceeded to count.\n\nReference · Hazzard 8e, Ch. 59, pp. 903, 906 and Nakajima et al., Neurol Med Chir 2021, PMC7905302, Shape and size of the cerebral ventricles and cerebral sulci, Figures 4 and 5.",
+    "ref": "Hazzard 8e, Ch. 59, pp. 903, 906 and Nakajima et al., Neurol Med Chir 2021, PMC7905302, Shape and size of the cerebral ventricles and cerebral sulci, Figures 4 and 5",
+    "images": [],
+    "topic": 6,
+    "law": false,
+    "chapter": "59",
+    "chapterTitle": "Dementia Including Alzheimer Disease",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Hazzard 8e and Nakajima et al.",
+      "locator": "Ch. 59, pp. 903, 906 and Nakajima et al., Neurol Med Chir 2021, PMC7905302, Shape and size of the cerebral ventricles and cerebral sulci, Figures 4 and 5",
+      "outcome": "VERIFIED"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". The first brain-to-ventricle ratio.** The anterior threshold is below 1.0 rather than below 1.5, so 1.02 misses it."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". The second brain-to-ventricle ratio.** At the posterior commissure the ratio must be below 1.5, which her value of 1.48 satisfies."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". The angle between the ventricles.** The supportive angle is below 90 degrees, whereas this study gives 91 degrees."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". The vertical expansion of the horns.** The vertical measurement must exceed 0.42 and equality falls just short."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**The posterior brain-to-ventricle ratio of 1.48 is below its 1.5 cutoff. This provides support even when the conventional Evans index is below 0.3.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: The vertical expansion of the horns sits precisely at 0.42, but that boundary must be exceeded to count.\n\nReference · Hazzard 8e, Ch. 59, pp. 903, 906 and Nakajima et al., Neurol Med Chir 2021, PMC7905302, Shape and size of the cerebral ventricles and cerebral sulci, Figures 4 and 5."
+      }
+    ]
+  },
+  {
+    "id": "mcq-4f808d3bf1c63eff20c7e14f",
+    "sourceIndex": 7455,
+    "kind": "practice",
+    "q": "A 79-year-old man with idiopathic normal pressure hydrocephalus returns for follow-up. He needs a walking frame but moves around his apartment without another person's help. Cognitive decline has made him dependent outside home, yet he manages household activities independently. He has urgency every afternoon and occasional wetting at night, with no daytime leakage. What total should be recorded on the three-domain hydrocephalus grading scale?",
+    "o": [
+      "8 points",
+      "6 points",
+      "7 points",
+      "9 points"
+    ],
+    "c": 2,
+    "accepted": [
+      2
+    ],
+    "t": "Hazzard",
+    "explanation": "**Walking with a frame scores 3, dependence confined to activities outside home scores 2 and occasional nighttime wetting scores 2. The total is 7.**\n\n**A. 8 points.** Daytime urgency is distinct from daytime leakage, which would raise the urinary grade to 3.\n**B. 6 points.** Counting urgency alone gives 1 urinary point but overlooks actual wetting on some nights, which merits 2.\n**C. 7 points.** The walking frame earns 3 points despite independent use. His cognition and continence contribute 2 points each.\n**D. 9 points.** Assigning 3 points across all domains would require both partial dependence at home and occasional daytime incontinence.\n\nTrap: The 8 points suggested by daytime urgency overlook the distinction between urgency and incontinence at that time of day.\n\nReference · Hazzard 8e, Ch. 59, pp. 903, 906 and Nakajima et al., Neurol Med Chir 2021, PMC7905302, Table 2, p. 72 and section on grading.",
+    "ref": "Hazzard 8e, Ch. 59, pp. 903, 906 and Nakajima et al., Neurol Med Chir 2021, PMC7905302, Table 2, p. 72 and section on grading",
+    "images": [],
+    "topic": 6,
+    "law": false,
+    "chapter": "59",
+    "chapterTitle": "Dementia Including Alzheimer Disease",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Hazzard 8e and Nakajima et al.",
+      "locator": "Ch. 59, pp. 903, 906 and Nakajima et al., Neurol Med Chir 2021, PMC7905302, Table 2, p. 72 and section on grading",
+      "outcome": "VERIFIED"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". 8 points.** Daytime urgency is distinct from daytime leakage, which would raise the urinary grade to 3."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". 6 points.** Counting urgency alone gives 1 urinary point but overlooks actual wetting on some nights, which merits 2."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". 7 points.** The walking frame earns 3 points despite independent use. His cognition and continence contribute 2 points each."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". 9 points.** Assigning 3 points across all domains would require both partial dependence at home and occasional daytime incontinence."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**Walking with a frame scores 3, dependence confined to activities outside home scores 2 and occasional nighttime wetting scores 2. The total is 7.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: The 8 points suggested by daytime urgency overlook the distinction between urgency and incontinence at that time of day.\n\nReference · Hazzard 8e, Ch. 59, pp. 903, 906 and Nakajima et al., Neurol Med Chir 2021, PMC7905302, Table 2, p. 72 and section on grading."
+      }
+    ]
+  },
+  {
+    "id": "mcq-086c767be96c97342c49f60a",
+    "sourceIndex": 7456,
+    "kind": "practice",
+    "q": "A 77-year-old woman with a short broad-based gait, enlarged ventricles and urinary urgency is being assessed before cerebrospinal fluid drainage. She is oriented, has poor free recall but recognizes most targets, and works very slowly on attention tasks. Her brief mental status score is near normal. Which testing strategy best follows the deficits expected to change while limiting practice effects on repeat assessment?",
+    "o": [
+      "Timed symbol coding and repeated recall words",
+      "Orientation accuracy and repeated recall words",
+      "Recognition accuracy and alternate recall words",
+      "Timed symbol coding and alternate recall words"
+    ],
+    "c": 3,
+    "accepted": [
+      3
+    ],
+    "t": "Hazzard",
+    "explanation": "**Early hydrocephalus often impairs psychomotor speed and attention more than recognition. Add a timed coding task and vary the words used during serial recall testing.**\n\n**A. Timed symbol coding and repeated recall words.** The speed measure is appropriate, but repeating the same three words may obscure change because memory is relatively preserved.\n**B. Orientation accuracy and repeated recall words.** Orientation is relatively preserved in this pattern and the unchanged word set adds a risk of familiarity.\n**C. Recognition accuracy and alternate recall words.** Recognition may remain relatively intact despite impaired free recall, leaving the pronounced slowing poorly sampled.\n**D. Timed symbol coding and alternate recall words.** Coding measures slowed processing. Changing the word set on closely spaced assessments limits familiarity with the material.\n\nTrap: Timed symbol coding with repeated recall words captures the slowing but sacrifices the recommended change of memory stimuli.\n\nReference · Hazzard 8e, Ch. 59, pp. 903, 906 and Nakajima et al., Neurol Med Chir 2021, PMC7905302, Chapter 1, Characteristics and evaluation of cognitive impairment.",
+    "ref": "Hazzard 8e, Ch. 59, pp. 903, 906 and Nakajima et al., Neurol Med Chir 2021, PMC7905302, Chapter 1, Characteristics and evaluation of cognitive impairment",
+    "images": [],
+    "topic": 6,
+    "law": false,
+    "chapter": "59",
+    "chapterTitle": "Dementia Including Alzheimer Disease",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Hazzard 8e and Nakajima et al.",
+      "locator": "Ch. 59, pp. 903, 906 and Nakajima et al., Neurol Med Chir 2021, PMC7905302, Chapter 1, Characteristics and evaluation of cognitive impairment",
+      "outcome": "VERIFIED"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Timed symbol coding and repeated recall words.** The speed measure is appropriate, but repeating the same three words may obscure change because memory is relatively preserved."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Orientation accuracy and repeated recall words.** Orientation is relatively preserved in this pattern and the unchanged word set adds a risk of familiarity."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Recognition accuracy and alternate recall words.** Recognition may remain relatively intact despite impaired free recall, leaving the pronounced slowing poorly sampled."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Timed symbol coding and alternate recall words.** Coding measures slowed processing. Changing the word set on closely spaced assessments limits familiarity with the material."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**Early hydrocephalus often impairs psychomotor speed and attention more than recognition. Add a timed coding task and vary the words used during serial recall testing.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Timed symbol coding with repeated recall words captures the slowing but sacrifices the recommended change of memory stimuli.\n\nReference · Hazzard 8e, Ch. 59, pp. 903, 906 and Nakajima et al., Neurol Med Chir 2021, PMC7905302, Chapter 1, Characteristics and evaluation of cognitive impairment."
+      }
+    ]
+  },
+  {
+    "id": "mcq-992c2a2712495ae539f93120",
+    "sourceIndex": 7457,
+    "kind": "practice",
+    "q": "A 71-year-old man has rapidly progressive dementia over 5 months with myoclonus and cerebellar ataxia. Routine investigations have found no alternative diagnosis. His electroencephalogram lacks typical periodic complexes and cerebrospinal fluid testing is pending. The neuroradiologist reviews four proposed descriptions of restricted diffusion. Which distribution would supply the imaging criterion for probable sporadic Creutzfeldt-Jakob disease?",
+    "o": [
+      "Temporal and occipital cortex",
+      "Frontal and parietal cortex",
+      "Thalamus and occipital cortex",
+      "Insula and temporal cortex"
+    ],
+    "c": 0,
+    "accepted": [
+      0
+    ],
+    "t": "Hazzard",
+    "explanation": "**The cortical route requires involvement of at least two qualifying regions among the temporal, parietal and occipital cortices. A temporal and occipital combination meets that requirement.**\n\n**A. Temporal and occipital cortex.** Both sites qualify, supplying the imaging requirement alongside two clinical feature groups.\n**B. Frontal and parietal cortex.** Parietal involvement counts but frontal involvement does not supply the second eligible region.\n**C. Thalamus and occipital cortex.** The occipital region counts once and thalamic involvement cannot substitute for a caudate or putaminal abnormality.\n**D. Insula and temporal cortex.** The temporal finding qualifies, whereas the insular finding falls outside the specified cortical regions.\n\nTrap: Frontal and parietal cortex represent two anatomical regions, but only the parietal finding belongs to the qualifying cortical list.\n\nReference · Hazzard 8e, Ch. 59, pp. 903, 906 and Clinical Overview of Creutzfeldt-Jakob Disease, 2026, Probable sporadic disease, and Shimamura et al., 2025, PMC11900056, section 4.9.",
+    "ref": "Hazzard 8e, Ch. 59, pp. 903, 906 and Clinical Overview of Creutzfeldt-Jakob Disease, 2026, Probable sporadic disease, and Shimamura et al., 2025, PMC11900056, section 4.9",
+    "images": [],
+    "topic": 6,
+    "law": false,
+    "chapter": "59",
+    "chapterTitle": "Dementia Including Alzheimer Disease",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Hazzard 8e and Clinical Overview of Creutzfeldt-Jakob Disease",
+      "locator": "Ch. 59, pp. 903, 906 and Clinical Overview of Creutzfeldt-Jakob Disease, 2026, Probable sporadic disease, and Shimamura et al., 2025, PMC11900056, section 4.9",
+      "outcome": "VERIFIED"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Temporal and occipital cortex.** Both sites qualify, supplying the imaging requirement alongside two clinical feature groups."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Frontal and parietal cortex.** Parietal involvement counts but frontal involvement does not supply the second eligible region."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Thalamus and occipital cortex.** The occipital region counts once and thalamic involvement cannot substitute for a caudate or putaminal abnormality."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Insula and temporal cortex.** The temporal finding qualifies, whereas the insular finding falls outside the specified cortical regions."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**The cortical route requires involvement of at least two qualifying regions among the temporal, parietal and occipital cortices. A temporal and occipital combination meets that requirement.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Frontal and parietal cortex represent two anatomical regions, but only the parietal finding belongs to the qualifying cortical list.\n\nReference · Hazzard 8e, Ch. 59, pp. 903, 906 and Clinical Overview of Creutzfeldt-Jakob Disease, 2026, Probable sporadic disease, and Shimamura et al., 2025, PMC11900056, section 4.9."
+      }
+    ]
+  },
+  {
+    "id": "mcq-5629f6fa1ac7912ea247dd64",
+    "sourceIndex": 7458,
+    "kind": "practice",
+    "q": "A 69-year-old woman has rapidly progressive dementia, visual dysfunction and cerebellar ataxia over 4 months. Routine investigations disclose no competing explanation. The electroencephalogram shows typical periodic sharp wave complexes and the prion seeding assay is negative. Which new observation would complete the required clinical feature count for probable sporadic Creutzfeldt-Jakob disease?",
+    "o": [
+      "Brief involuntary muscle jerks",
+      "Increasing limb incoordination",
+      "Positive spinal fluid protein 14-3-3",
+      "New restricted diffusion in the caudate"
+    ],
+    "c": 0,
+    "accepted": [
+      0
+    ],
+    "t": "Hazzard",
+    "explanation": "**Visual and cerebellar findings occupy one clinical group. New myoclonus provides the second group needed alongside the typical electrical findings.**\n\n**A. Brief involuntary muscle jerks.** Myoclonus adds a distinct clinical category and brings the total to two.\n**B. Increasing limb incoordination.** The worsening cerebellar deficit remains within the group that already includes visual dysfunction.\n**C. Positive spinal fluid protein 14-3-3.** At 4 months the protein result can supply laboratory support but would leave the clinical count unchanged.\n**D. New restricted diffusion in the caudate.** Caudate involvement can meet a laboratory criterion, but a qualifying investigation is already available.\n\nTrap: Increasing limb incoordination can look like a second feature if visual and cerebellar manifestations are counted separately.\n\nReference · Hazzard 8e, Ch. 59, pp. 903, 906 and Clinical Overview of Creutzfeldt-Jakob Disease, 2026, Possible and Probable sporadic disease, and Shimamura et al., 2025, PMC11900056, section 4.9.",
+    "ref": "Hazzard 8e, Ch. 59, pp. 903, 906 and Clinical Overview of Creutzfeldt-Jakob Disease, 2026, Possible and Probable sporadic disease, and Shimamura et al., 2025, PMC11900056, section 4.9",
+    "images": [],
+    "topic": 6,
+    "law": false,
+    "chapter": "59",
+    "chapterTitle": "Dementia Including Alzheimer Disease",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Hazzard 8e and Clinical Overview of Creutzfeldt-Jakob Disease",
+      "locator": "Ch. 59, pp. 903, 906 and Clinical Overview of Creutzfeldt-Jakob Disease, 2026, Possible and Probable sporadic disease, and Shimamura et al., 2025, PMC11900056, section 4.9",
+      "outcome": "VERIFIED"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Brief involuntary muscle jerks.** Myoclonus adds a distinct clinical category and brings the total to two."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Increasing limb incoordination.** The worsening cerebellar deficit remains within the group that already includes visual dysfunction."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Positive spinal fluid protein 14-3-3.** At 4 months the protein result can supply laboratory support but would leave the clinical count unchanged."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". New restricted diffusion in the caudate.** Caudate involvement can meet a laboratory criterion, but a qualifying investigation is already available."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**Visual and cerebellar findings occupy one clinical group. New myoclonus provides the second group needed alongside the typical electrical findings.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Increasing limb incoordination can look like a second feature if visual and cerebellar manifestations are counted separately.\n\nReference · Hazzard 8e, Ch. 59, pp. 903, 906 and Clinical Overview of Creutzfeldt-Jakob Disease, 2026, Possible and Probable sporadic disease, and Shimamura et al., 2025, PMC11900056, section 4.9."
+      }
+    ]
+  },
+  {
+    "id": "mcq-453679806d37805bba8efac6",
+    "sourceIndex": 7459,
+    "kind": "practice",
+    "q": "A 75-year-old man develops a progressive neuropsychiatric syndrome with impaired planning and striking behavioral change over 7 weeks. Examination shows isolated myoclonus. Brain diffusion imaging and electroencephalography are nondiagnostic. A reference laboratory reports positive real-time quaking-induced conversion in cerebrospinal fluid. Routine testing identifies no alternative cause and exposure and family histories are unremarkable. Which classification of sporadic Creutzfeldt-Jakob disease applies?",
+    "o": [
+      "Possible pending another clinical feature",
+      "Probable by the seeding assay",
+      "Definite by laboratory confirmation",
+      "Unclassified until typical imaging emerges"
+    ],
+    "c": 1,
+    "accepted": [
+      1
+    ],
+    "t": "Hazzard",
+    "explanation": "**A positive prion seeding assay with a neuropsychiatric syndrome establishes probable disease through an independent diagnostic route. It does not require two clinical feature groups.**\n\n**A. Possible pending another clinical feature.** Two clinical groups are unnecessary for the seeding route and a qualifying positive result takes him beyond possible disease.\n**B. Probable by the seeding assay.** The positive cerebrospinal fluid result supports probable disease despite the isolated motor manifestation.\n**C. Definite by laboratory confirmation.** Definite classification requires pathological or equivalent tissue evidence beyond the fluid seeding result.\n**D. Unclassified until typical imaging emerges.** A qualifying seeding result does not require confirmatory cortical or striatal imaging abnormalities.\n\nTrap: Definite by laboratory confirmation overstates what the highly specific fluid result establishes within the clinical classification.\n\nReference · Hazzard 8e, Ch. 59, pp. 903, 906 and Clinical Overview of Creutzfeldt-Jakob Disease, 2026, Definite, Probable and Possible sporadic disease, and Shimamura et al., 2025, PMC11900056, section 2.3.",
+    "ref": "Hazzard 8e, Ch. 59, pp. 903, 906 and Clinical Overview of Creutzfeldt-Jakob Disease, 2026, Definite, Probable and Possible sporadic disease, and Shimamura et al., 2025, PMC11900056, section 2.3",
+    "images": [],
+    "topic": 6,
+    "law": false,
+    "chapter": "59",
+    "chapterTitle": "Dementia Including Alzheimer Disease",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Hazzard 8e and Clinical Overview of Creutzfeldt-Jakob Disease",
+      "locator": "Ch. 59, pp. 903, 906 and Clinical Overview of Creutzfeldt-Jakob Disease, 2026, Definite, Probable and Possible sporadic disease, and Shimamura et al., 2025, PMC11900056, section 2.3",
+      "outcome": "VERIFIED"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Possible pending another clinical feature.** Two clinical groups are unnecessary for the seeding route and a qualifying positive result takes him beyond possible disease."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Probable by the seeding assay.** The positive cerebrospinal fluid result supports probable disease despite the isolated motor manifestation."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Definite by laboratory confirmation.** Definite classification requires pathological or equivalent tissue evidence beyond the fluid seeding result."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Unclassified until typical imaging emerges.** A qualifying seeding result does not require confirmatory cortical or striatal imaging abnormalities."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**A positive prion seeding assay with a neuropsychiatric syndrome establishes probable disease through an independent diagnostic route. It does not require two clinical feature groups.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Definite by laboratory confirmation overstates what the highly specific fluid result establishes within the clinical classification.\n\nReference · Hazzard 8e, Ch. 59, pp. 903, 906 and Clinical Overview of Creutzfeldt-Jakob Disease, 2026, Definite, Probable and Possible sporadic disease, and Shimamura et al., 2025, PMC11900056, section 2.3."
+      }
+    ]
+  },
+  {
+    "id": "mcq-226aee09796bb09f8942d954",
+    "sourceIndex": 7460,
+    "kind": "practice",
+    "q": "An 81-year-old man with progressive cognitive impairment has one strictly lobar microbleed in isolation. Alternative causes have been excluded. Magnetic resonance imaging shows 20 enlarged perivascular spaces in each centrum semiovale, 24 in the basal ganglia, 11 small subcortical white matter bright spots distributed bilaterally and 14 periventricular lesions. Which additional finding qualifies him for probable cerebral amyloid angiopathy?",
+    "o": [
+      "The periventricular lesions",
+      "The basal ganglia spaces",
+      "The centrum semiovale spaces",
+      "The multispot pattern"
+    ],
+    "c": 3,
+    "accepted": [
+      3
+    ],
+    "t": "Hazzard",
+    "explanation": "**A strictly lobar hemorrhagic lesion plus an eligible white matter marker supports probable disease. Eleven subcortical spots exceed the required count of 10.**\n\n**A. The periventricular lesions.** The count of 14 is adequate numerically but periventricular lesions are excluded from the multispot pattern.\n**B. The basal ganglia spaces.** The count of 24 exceeds the numerical cutoff but this location does not qualify.\n**C. The centrum semiovale spaces.** The count must exceed 20 within a hemisphere and pooling the two sides is inappropriate.\n**D. The multispot pattern.** More than 10 qualifying subcortical lesions meet the multispot criterion and he has 11.\n\nTrap: The centrum semiovale spaces are in the correct location, but exactly 20 per side falls short of the strict threshold.\n\nReference · Hazzard 8e, Ch. 59, p. 898 and Jensen-Kondering et al., Biomolecules 2024, PMC11592298, Table 1 and sections 5.2.1 and 5.2.2.",
+    "ref": "Hazzard 8e, Ch. 59, p. 898 and Jensen-Kondering et al., Biomolecules 2024, PMC11592298, Table 1 and sections 5.2.1 and 5.2.2",
+    "images": [],
+    "topic": 6,
+    "law": false,
+    "chapter": "59",
+    "chapterTitle": "Dementia Including Alzheimer Disease",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Hazzard 8e and Jensen-Kondering et al.",
+      "locator": "Ch. 59, p. 898 and Jensen-Kondering et al., Biomolecules 2024, PMC11592298, Table 1 and sections 5.2.1 and 5.2.2",
+      "outcome": "VERIFIED"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". The periventricular lesions.** The count of 14 is adequate numerically but periventricular lesions are excluded from the multispot pattern."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". The basal ganglia spaces.** The count of 24 exceeds the numerical cutoff but this location does not qualify."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". The centrum semiovale spaces.** The count must exceed 20 within a hemisphere and pooling the two sides is inappropriate."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". The multispot pattern.** More than 10 qualifying subcortical lesions meet the multispot criterion and he has 11."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**A strictly lobar hemorrhagic lesion plus an eligible white matter marker supports probable disease. Eleven subcortical spots exceed the required count of 10.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: The centrum semiovale spaces are in the correct location, but exactly 20 per side falls short of the strict threshold.\n\nReference · Hazzard 8e, Ch. 59, p. 898 and Jensen-Kondering et al., Biomolecules 2024, PMC11592298, Table 1 and sections 5.2.1 and 5.2.2."
+      }
+    ]
+  },
+  {
+    "id": "mcq-98018d519949d1ec5b3fc824",
+    "sourceIndex": 7461,
+    "kind": "practice",
+    "q": "An 80-year-old woman with dementia has two lobar microbleeds, 13 bilateral subcortical white matter spots and superficial siderosis affecting four cortical sulci. A second reader confirms an additional deep microbleed in the thalamus. There is no tissue specimen. Which noninvasive classification of cerebral amyloid angiopathy fits the findings?",
+    "o": [
+      "Possible by the white matter pattern",
+      "Probable by the two lobar lesions",
+      "Outside both diagnostic categories",
+      "Definite by disseminated siderosis"
+    ],
+    "c": 2,
+    "accepted": [
+      2
+    ],
+    "t": "Hazzard",
+    "explanation": "**The deep hemorrhagic lesion prevents both possible and probable imaging classifications. A mixed distribution can still reflect underlying amyloid angiopathy.**\n\n**A. Possible by the white matter pattern.** Her 13 subcortical spots exceed the cutoff of 10. A deep microbleed still precludes the possible category.\n**B. Probable by the two lobar lesions.** The two strictly lobar findings meet the count but cannot overcome the additional deep microbleed.\n**C. Outside both diagnostic categories.** The thalamic microbleed violates the requirement for absence of deep hemorrhagic lesions in either category.\n**D. Definite by disseminated siderosis.** Four affected sulci indicate disseminated siderosis. Definite disease requires postmortem examination.\n\nTrap: Probable by the two lobar lesions ignores a separate restriction on the location of every additional hemorrhagic finding.\n\nReference · Hazzard 8e, Ch. 59, p. 898 and Jensen-Kondering et al., Biomolecules 2024, PMC11592298, Table 1 and sections 5.1.2 and 5.2.2.",
+    "ref": "Hazzard 8e, Ch. 59, p. 898 and Jensen-Kondering et al., Biomolecules 2024, PMC11592298, Table 1 and sections 5.1.2 and 5.2.2",
+    "images": [],
+    "topic": 6,
+    "law": false,
+    "chapter": "59",
+    "chapterTitle": "Dementia Including Alzheimer Disease",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Hazzard 8e and Jensen-Kondering et al.",
+      "locator": "Ch. 59, p. 898 and Jensen-Kondering et al., Biomolecules 2024, PMC11592298, Table 1 and sections 5.1.2 and 5.2.2",
+      "outcome": "VERIFIED"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Possible by the white matter pattern.** Her 13 subcortical spots exceed the cutoff of 10. A deep microbleed still precludes the possible category."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Probable by the two lobar lesions.** The two strictly lobar findings meet the count but cannot overcome the additional deep microbleed."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Outside both diagnostic categories.** The thalamic microbleed violates the requirement for absence of deep hemorrhagic lesions in either category."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Definite by disseminated siderosis.** Four affected sulci indicate disseminated siderosis. Definite disease requires postmortem examination."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**The deep hemorrhagic lesion prevents both possible and probable imaging classifications. A mixed distribution can still reflect underlying amyloid angiopathy.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Probable by the two lobar lesions ignores a separate restriction on the location of every additional hemorrhagic finding.\n\nReference · Hazzard 8e, Ch. 59, p. 898 and Jensen-Kondering et al., Biomolecules 2024, PMC11592298, Table 1 and sections 5.1.2 and 5.2.2."
+      }
+    ]
+  },
+  {
+    "id": "mcq-e40f5c1c965325073d4fe994",
+    "sourceIndex": 7462,
+    "kind": "practice",
+    "q": "A 79-year-old woman in the emergency department has fever and a new cough. Pneumonia is suspected but the chest film is pending. She breathes 20 times per minute and had a transient ischemic attack last year. She managed her own finances before this illness. There is no history of dementia or evidence of intracranial bleeding. Which Kennedy delirium risk score should guide her assessment?",
+    "o": [
+      "5 points",
+      "6 points",
+      "3 points",
+      "7 points"
+    ],
+    "c": 0,
+    "accepted": [
+      0
+    ],
+    "t": "Hazzard",
+    "explanation": "**The age band adds 1 point, suspected infection adds 2 and the prior transient ischemic attack adds 2. A total of 5 reaches the high-risk category.**\n\n**A. 5 points.** An ischemic attack counts even without residual disability and infection need only be suspected, bringing the total to 5.\n**B. 6 points.** Age 79 still earns 1 point, with the increase to 2 points occurring at age 80.\n**C. 3 points.** The prior transient ischemic attack carries 2 points just like a completed ischemic stroke.\n**D. 7 points.** The extra 2 respiratory points require more than 20 breaths per minute, whereas her rate is exactly 20.\n\nTrap: A total of 3 points can result from waiting for radiographic confirmation, but suspected infection already carries 2 points.\n\nReference · Hazzard 8e, Ch. 58, p. 882 and Bartolacci et al., 2025, PMC12584036, Table 1 and Lee et al., Geriatric Emergency Department Guidelines 2.0, PMC12875304, question 1.",
+    "ref": "Hazzard 8e, Ch. 58, p. 882 and Bartolacci et al., 2025, PMC12584036, Table 1 and Lee et al., Geriatric Emergency Department Guidelines 2.0, PMC12875304, question 1",
+    "images": [],
+    "topic": 5,
+    "law": false,
+    "chapter": "58",
+    "chapterTitle": "Delirium",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Hazzard 8e and Bartolacci et al.",
+      "locator": "Ch. 58, p. 882 and Bartolacci et al., 2025, PMC12584036, Table 1 and Lee et al., Geriatric Emergency Department Guidelines 2.0, PMC12875304, question 1",
+      "outcome": "VERIFIED"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". 5 points.** An ischemic attack counts even without residual disability and infection need only be suspected, bringing the total to 5."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". 6 points.** Age 79 still earns 1 point, with the increase to 2 points occurring at age 80."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". 3 points.** The prior transient ischemic attack carries 2 points just like a completed ischemic stroke."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". 7 points.** The extra 2 respiratory points require more than 20 breaths per minute, whereas her rate is exactly 20."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**The age band adds 1 point, suspected infection adds 2 and the prior transient ischemic attack adds 2. A total of 5 reaches the high-risk category.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: A total of 3 points can result from waiting for radiographic confirmation, but suspected infection already carries 2 points.\n\nReference · Hazzard 8e, Ch. 58, p. 882 and Bartolacci et al., 2025, PMC12584036, Table 1 and Lee et al., Geriatric Emergency Department Guidelines 2.0, PMC12875304, question 1."
+      }
+    ]
+  },
+  {
+    "id": "mcq-acd1b0ef4d06ba20514ed65a",
+    "sourceIndex": 7463,
+    "kind": "practice",
+    "q": "Four older adults are medically stable on arrival in the emergency department. Hearing is intact and dementia is absent unless listed. The unit uses the three-factor Delirium Risk Score to identify a low-risk group. Daily function is graded on the six-point Katz index, with higher scores indicating greater independence. Which profile belongs in that group?",
+    "o": [
+      "Age 72, Katz 4, intact cognition",
+      "Age 74, Katz 6, mild dementia",
+      "Age 87, Katz 5, prior stroke",
+      "Age 81, Katz 5, hearing loss"
+    ],
+    "c": 2,
+    "accepted": [
+      2
+    ],
+    "t": "Hazzard",
+    "explanation": "**A score of zero places the patient in the low-risk category. Dependence scores a point at a Katz index of 4 or lower, so a value of 5 can still qualify if the other factors are absent.**\n\n**A. Age 72, Katz 4, intact cognition.** A Katz index of exactly 4 reaches the inclusive dependence threshold and contributes 1 point.\n**B. Age 74, Katz 6, mild dementia.** Dementia contributes 1 point even in a patient with full independence in basic activities.\n**C. Age 87, Katz 5, prior stroke.** Prior stroke and advanced age can matter clinically, but neither contributes to this particular three-factor score and a Katz value of 5 earns zero.\n**D. Age 81, Katz 5, hearing loss.** Hearing impairment earns a point independently of the functional threshold of 4 or lower.\n\nTrap: The 72-year-old with intact cognition seems reassuring, but a Katz index of 4 alone precludes the zero-point category.\n\nReference · Hazzard 8e, Ch. 58, pp. 882, 884 and Lee et al., Geriatric Emergency Department Guidelines 2.0, PMC12875304, question 1, Table 2.",
+    "ref": "Hazzard 8e, Ch. 58, pp. 882, 884 and Lee et al., Geriatric Emergency Department Guidelines 2.0, PMC12875304, question 1, Table 2",
+    "images": [],
+    "topic": 5,
+    "law": false,
+    "chapter": "58",
+    "chapterTitle": "Delirium",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Hazzard 8e and Lee et al.",
+      "locator": "Ch. 58, pp. 882, 884 and Lee et al., Geriatric Emergency Department Guidelines 2.0, PMC12875304, question 1, Table 2",
+      "outcome": "VERIFIED"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Age 72, Katz 4, intact cognition.** A Katz index of exactly 4 reaches the inclusive dependence threshold and contributes 1 point."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Age 74, Katz 6, mild dementia.** Dementia contributes 1 point even in a patient with full independence in basic activities."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Age 87, Katz 5, prior stroke.** Prior stroke and advanced age can matter clinically, but neither contributes to this particular three-factor score and a Katz value of 5 earns zero."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Age 81, Katz 5, hearing loss.** Hearing impairment earns a point independently of the functional threshold of 4 or lower."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**A score of zero places the patient in the low-risk category. Dependence scores a point at a Katz index of 4 or lower, so a value of 5 can still qualify if the other factors are absent.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: The 72-year-old with intact cognition seems reassuring, but a Katz index of 4 alone precludes the zero-point category.\n\nReference · Hazzard 8e, Ch. 58, pp. 882, 884 and Lee et al., Geriatric Emergency Department Guidelines 2.0, PMC12875304, question 1, Table 2."
+      }
+    ]
+  },
+  {
+    "id": "mcq-ff146b6af50b6dbcd7bff417",
+    "sourceIndex": 7464,
+    "kind": "practice",
+    "q": "An 82-year-old man arrives by ambulance with weakness. The nurse assigns Emergency Severity Index level 3. Oxygen saturation is 91%, blood pressure 111/76 mm Hg and respiratory rate 24 per minute. Fall screening identifies altered elimination with intact orientation. He has a seizure disorder. There is no complaint or observation of altered mental status. Which total should be used on the Recognizing Delirium in Emergency Medicine score?",
+    "o": [
+      "12 points",
+      "15 points",
+      "18 points",
+      "14 points"
+    ],
+    "c": 0,
+    "accepted": [
+      0
+    ],
+    "t": "Hazzard",
+    "explanation": "**The positive findings contribute 15 points before a 3-point deduction for triage level. The final score of 12 reaches the high-risk cutoff of 11.**\n\n**A. 12 points.** Ambulance arrival adds 1, low oxygen saturation 2, altered elimination 8 and seizures 4. Triage level 3 subtracts 3.\n**B. 15 points.** This omits the 3-point deduction that starts at Emergency Severity Index level 3.\n**C. 18 points.** An additional 6 points would require a rate above 24 breaths per minute, whereas the measured rate is 24.\n**D. 14 points.** A systolic pressure below 111 mm Hg adds 2 points, but a reading of exactly 111 misses that cutoff.\n\nTrap: A total of 15 points counts every positive feature but misses the subtraction for the triage category.\n\nReference · Hazzard 8e, Ch. 58, pp. 882, 884 and Lee et al., Geriatric Emergency Department Guidelines 2.0, PMC12875304, question 1, Table 2 and Bartolacci et al., 2025, PMC12584036, Table 1.",
+    "ref": "Hazzard 8e, Ch. 58, pp. 882, 884 and Lee et al., Geriatric Emergency Department Guidelines 2.0, PMC12875304, question 1, Table 2 and Bartolacci et al., 2025, PMC12584036, Table 1",
+    "images": [],
+    "topic": 5,
+    "law": false,
+    "chapter": "58",
+    "chapterTitle": "Delirium",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Hazzard 8e and Lee et al.",
+      "locator": "Ch. 58, pp. 882, 884 and Lee et al., Geriatric Emergency Department Guidelines 2.0, PMC12875304, question 1, Table 2 and Bartolacci et al., 2025, PMC12584036, Table 1",
+      "outcome": "VERIFIED"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". 12 points.** Ambulance arrival adds 1, low oxygen saturation 2, altered elimination 8 and seizures 4. Triage level 3 subtracts 3."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". 15 points.** This omits the 3-point deduction that starts at Emergency Severity Index level 3."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". 18 points.** An additional 6 points would require a rate above 24 breaths per minute, whereas the measured rate is 24."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". 14 points.** A systolic pressure below 111 mm Hg adds 2 points, but a reading of exactly 111 misses that cutoff."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**The positive findings contribute 15 points before a 3-point deduction for triage level. The final score of 12 reaches the high-risk cutoff of 11.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: A total of 15 points counts every positive feature but misses the subtraction for the triage category.\n\nReference · Hazzard 8e, Ch. 58, pp. 882, 884 and Lee et al., Geriatric Emergency Department Guidelines 2.0, PMC12875304, question 1, Table 2 and Bartolacci et al., 2025, PMC12584036, Table 1."
+      }
+    ]
+  },
+  {
+    "id": "mcq-bafdb875e6c80131462c2934",
+    "sourceIndex": 7465,
+    "kind": "practice",
+    "q": "An emergency observation unit uses a Zucchelli score of at least 4 to flag delirium risk. Four patients aged 68 to 82 have normal hearing. Their only other relevant findings are listed below. Which patient reaches the threshold for targeted assessment?",
+    "o": [
+      "Age 68, dementia and full nursing dependence",
+      "Age 74, dementia and prior ischemic stroke",
+      "Age 72, dementia and chronic sedative use",
+      "Age 82, chronic sedative use and dependency"
+    ],
+    "c": 2,
+    "accepted": [
+      2
+    ],
+    "t": "Hazzard",
+    "explanation": "**Dementia and chronic psychotropic treatment together contribute 4 points. An older person taking a psychotropic drug without dementia or hearing loss reaches only 3.**\n\n**A. Age 68, dementia and full nursing dependence.** Even severe dependence does not increase the fixed 3 points for dementia in this four-factor tool.\n**B. Age 74, dementia and prior ischemic stroke.** Age points start at 75 and prior stroke belongs to another prediction rule, leaving 3 points.\n**C. Age 72, dementia and chronic sedative use.** The medication point adds to the 3 points for dementia, reaching 4 despite age below 75.\n**D. Age 82, chronic sedative use and dependency.** Age contributes 2 and the drug adds 1. Functional dependence adds no points on this particular scale.\n\nTrap: The patient aged 82 has three apparent risks, but dependency belongs to a different instrument and his total remains 3.\n\nReference · Hazzard 8e, Ch. 58, p. 882 and Lee et al., Geriatric Emergency Department Guidelines 2.0, PMC12875304, question 1, recommendation 2 and Table 2.",
+    "ref": "Hazzard 8e, Ch. 58, p. 882 and Lee et al., Geriatric Emergency Department Guidelines 2.0, PMC12875304, question 1, recommendation 2 and Table 2",
+    "images": [],
+    "topic": 5,
+    "law": false,
+    "chapter": "58",
+    "chapterTitle": "Delirium",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Hazzard 8e and Lee et al.",
+      "locator": "Ch. 58, p. 882 and Lee et al., Geriatric Emergency Department Guidelines 2.0, PMC12875304, question 1, recommendation 2 and Table 2",
+      "outcome": "VERIFIED"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Age 68, dementia and full nursing dependence.** Even severe dependence does not increase the fixed 3 points for dementia in this four-factor tool."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Age 74, dementia and prior ischemic stroke.** Age points start at 75 and prior stroke belongs to another prediction rule, leaving 3 points."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Age 72, dementia and chronic sedative use.** The medication point adds to the 3 points for dementia, reaching 4 despite age below 75."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Age 82, chronic sedative use and dependency.** Age contributes 2 and the drug adds 1. Functional dependence adds no points on this particular scale."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**Dementia and chronic psychotropic treatment together contribute 4 points. An older person taking a psychotropic drug without dementia or hearing loss reaches only 3.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: The patient aged 82 has three apparent risks, but dependency belongs to a different instrument and his total remains 3.\n\nReference · Hazzard 8e, Ch. 58, p. 882 and Lee et al., Geriatric Emergency Department Guidelines 2.0, PMC12875304, question 1, recommendation 2 and Table 2."
+      }
+    ]
+  },
+  {
+    "id": "mcq-ead8a74df472eccb9938c6a4",
+    "sourceIndex": 7466,
+    "kind": "practice",
+    "q": "A 76-year-old woman attends preoperative assessment for elective abdominal surgery. The anesthetist assigns physical status class 2. Her Charlson Comorbidity Index is 1, Mini-Mental State Examination score is 24 and she needs hearing aids. Alongside a comprehensive geriatric assessment, which finding meets an additional criterion beyond age in the four-factor preoperative delirium risk assessment?",
+    "o": [
+      "Need for hearing support",
+      "Physical status category",
+      "Chronic disease burden",
+      "Cognitive test result"
+    ],
+    "c": 3,
+    "accepted": [
+      3
+    ],
+    "t": "Hazzard",
+    "explanation": "**A Mini-Mental State Examination score below 25 meets the cognitive criterion. Hearing loss remains relevant to the broader assessment.**\n\n**A. Need for hearing support.** Hearing impairment is a general vulnerability, but it is separate from the four specified preoperative factors.\n**B. Physical status category.** Class 2 is at the boundary and the anesthetic risk criterion requires a class above 2.\n**C. Chronic disease burden.** A Charlson index of 1 falls below even the lower proposed boundary of 2.\n**D. Cognitive test result.** Her result of 24 is below the preoperative cutoff of 25, even though it is close to it.\n\nTrap: Physical status class 2 can appear sufficient when read beside the comorbidity threshold, but physical status must exceed 2.\n\nReference · Hazzard 8e, Ch. 58, pp. 882, 889 and Aldecoa et al., Eur J Anaesthesiol 2024, PMC10763721, Executive summary, recommendation 2.1.",
+    "ref": "Hazzard 8e, Ch. 58, pp. 882, 889 and Aldecoa et al., Eur J Anaesthesiol 2024, PMC10763721, Executive summary, recommendation 2.1",
+    "images": [],
+    "topic": 5,
+    "law": false,
+    "chapter": "58",
+    "chapterTitle": "Delirium",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Hazzard 8e and Aldecoa et al.",
+      "locator": "Ch. 58, pp. 882, 889 and Aldecoa et al., Eur J Anaesthesiol 2024, PMC10763721, Executive summary, recommendation 2.1",
+      "outcome": "VERIFIED"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Need for hearing support.** Hearing impairment is a general vulnerability, but it is separate from the four specified preoperative factors."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Physical status category.** Class 2 is at the boundary and the anesthetic risk criterion requires a class above 2."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Chronic disease burden.** A Charlson index of 1 falls below even the lower proposed boundary of 2."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Cognitive test result.** Her result of 24 is below the preoperative cutoff of 25, even though it is close to it."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**A Mini-Mental State Examination score below 25 meets the cognitive criterion. Hearing loss remains relevant to the broader assessment.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Physical status class 2 can appear sufficient when read beside the comorbidity threshold, but physical status must exceed 2.\n\nReference · Hazzard 8e, Ch. 58, pp. 882, 889 and Aldecoa et al., Eur J Anaesthesiol 2024, PMC10763721, Executive summary, recommendation 2.1."
+      }
+    ]
+  },
+  {
+    "id": "mcq-48875537fbe99de97c281719",
+    "sourceIndex": 7467,
+    "kind": "practice",
+    "q": "A 78-year-old inpatient has both an abrupt mental change and marked fluctuations. The examiner records marked inattention, mild disorganized thinking and uncertain alteration of consciousness. Disorientation and sleep disruption are marked. Which short-form Confusion Assessment Method severity total should be entered for this examination?",
+    "o": [
+      "5 points",
+      "6 points",
+      "8 points",
+      "4 points"
+    ],
+    "c": 3,
+    "accepted": [
+      3
+    ],
+    "t": "Hazzard",
+    "explanation": "**Acute onset and fluctuation share a single point. Marked inattention adds 2 and mild thought disorder adds 1, giving 4 points.**\n\n**A. 5 points.** Scoring acute onset and fluctuation separately would add a second point to a single binary feature.\n**B. 6 points.** Marked disorientation would add 2 on the long form but is outside the short form.\n**C. 8 points.** Including both disorientation and sleep disruption adds 4 inappropriate points and exceeds the short-form maximum of 7.\n**D. 4 points.** The three definite short-form findings contribute 1, 2 and 1 point respectively. An uncertain rating adds nothing.\n\nTrap: A score of 5 points seems plausible if marked fluctuation receives the same weight as marked inattention, but fluctuation is scored only for presence.\n\nReference · Hazzard 8e, Ch. 58, pp. 884, 885 and Inouye et al., Ann Intern Med 2014, PMC4038434, Development and Scoring of the CAM-S.",
+    "ref": "Hazzard 8e, Ch. 58, pp. 884, 885 and Inouye et al., Ann Intern Med 2014, PMC4038434, Development and Scoring of the CAM-S",
+    "images": [],
+    "topic": 5,
+    "law": false,
+    "chapter": "58",
+    "chapterTitle": "Delirium",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Hazzard 8e and Inouye et al.",
+      "locator": "Ch. 58, pp. 884, 885 and Inouye et al., Ann Intern Med 2014, PMC4038434, Development and Scoring of the CAM-S",
+      "outcome": "VERIFIED"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". 5 points.** Scoring acute onset and fluctuation separately would add a second point to a single binary feature."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". 6 points.** Marked disorientation would add 2 on the long form but is outside the short form."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". 8 points.** Including both disorientation and sleep disruption adds 4 inappropriate points and exceeds the short-form maximum of 7."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". 4 points.** The three definite short-form findings contribute 1, 2 and 1 point respectively. An uncertain rating adds nothing."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**Acute onset and fluctuation share a single point. Marked inattention adds 2 and mild thought disorder adds 1, giving 4 points.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: A score of 5 points seems plausible if marked fluctuation receives the same weight as marked inattention, but fluctuation is scored only for presence.\n\nReference · Hazzard 8e, Ch. 58, pp. 884, 885 and Inouye et al., Ann Intern Med 2014, PMC4038434, Development and Scoring of the CAM-S."
+      }
+    ]
+  },
+  {
+    "id": "mcq-b4731f2ca7d0a7f7298aa4d2",
+    "sourceIndex": 7468,
+    "kind": "practice",
+    "q": "An 85-year-old with delirium has a short-form Confusion Assessment Method severity score of 4 this morning and 3 tonight. Among the six additional long-form domains, morning ratings show marked disorientation, mild memory loss and mild perceptual disturbance. Tonight she has mild disorientation, mild memory loss, marked psychomotor slowing and marked sleep disruption. All unlisted domains are absent. How has her long-form score changed from morning to evening?",
+    "o": [
+      "Increased by 1 point",
+      "Decreased by 1 point",
+      "Increased by 2 points",
+      "Decreased by 3 points"
+    ],
+    "c": 0,
+    "accepted": [
+      0
+    ],
+    "t": "Hazzard",
+    "explanation": "**The long form includes slowing and sleep disruption. The total rises from 8 to 9 despite improvement on the shorter measure.**\n\n**A. Increased by 1 point.** The additional domains contribute 4 in the morning and 6 tonight, outweighing the short-form decrease of 1.\n**B. Decreased by 1 point.** This follows the short form alone and misses the increased contribution from the additional domains.\n**C. Increased by 2 points.** The additional domains rise by 2 but the core features have improved by 1 over the same interval.\n**D. Decreased by 3 points.** Omitting slowing and sleep disruption from the evening assessment removes 4 points from the long form.\n\nTrap: An increase of 2 points captures the additional domains but neglects the change in the four original features.\n\nReference · Hazzard 8e, Ch. 58, pp. 884, 885 and Inouye et al., Ann Intern Med 2014, PMC4038434, Development and Scoring of the CAM-S.",
+    "ref": "Hazzard 8e, Ch. 58, pp. 884, 885 and Inouye et al., Ann Intern Med 2014, PMC4038434, Development and Scoring of the CAM-S",
+    "images": [],
+    "topic": 5,
+    "law": false,
+    "chapter": "58",
+    "chapterTitle": "Delirium",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Hazzard 8e and Inouye et al.",
+      "locator": "Ch. 58, pp. 884, 885 and Inouye et al., Ann Intern Med 2014, PMC4038434, Development and Scoring of the CAM-S",
+      "outcome": "VERIFIED"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Increased by 1 point.** The additional domains contribute 4 in the morning and 6 tonight, outweighing the short-form decrease of 1."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Decreased by 1 point.** This follows the short form alone and misses the increased contribution from the additional domains."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Increased by 2 points.** The additional domains rise by 2 but the core features have improved by 1 over the same interval."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Decreased by 3 points.** Omitting slowing and sleep disruption from the evening assessment removes 4 points from the long form."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**The long form includes slowing and sleep disruption. The total rises from 8 to 9 despite improvement on the shorter measure.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: An increase of 2 points captures the additional domains but neglects the change in the four original features.\n\nReference · Hazzard 8e, Ch. 58, pp. 884, 885 and Inouye et al., Ann Intern Med 2014, PMC4038434, Development and Scoring of the CAM-S."
+      }
+    ]
+  },
+  {
+    "id": "mcq-d52082618bfb246088e15ac0",
+    "sourceIndex": 7469,
+    "kind": "practice",
+    "q": "A ward nurse has completed the first three items of the four-item delirium assessment in an 86-year-old woman. The subtotal is 1. Her husband brings a diary recording four distinct episodes of abnormal mental function. She now looks well. Which entry independently raises her total above the threshold for possible delirium?",
+    "o": [
+      "New visual hallucinations 2 days ago, resolved 30 hours ago",
+      "New disorientation 4 days ago, resolved 26 hours ago",
+      "New paranoia 13 days ago, last evident 22 hours ago",
+      "Persistent memory loss for 19 days, unchanged today"
+    ],
+    "c": 2,
+    "accepted": [
+      2
+    ],
+    "t": "Hazzard",
+    "explanation": "**A significant mental change must have arisen within the past two weeks and been evident in the past 24 hours. The recent paranoid episode adds 4 points, raising the score to 5.**\n\n**A. New visual hallucinations 2 days ago, resolved 30 hours ago.** The perceptual disturbance is relevant, but it ended more than 24 hours before assessment.\n**B. New disorientation 4 days ago, resolved 26 hours ago.** Recent onset qualifies, but the last evidence of disorientation falls outside the required 24 hours.\n**C. New paranoia 13 days ago, last evident 22 hours ago.** Onset falls within 2 weeks and the last manifestation is within 24 hours, so both timing requirements are met.\n**D. Persistent memory loss for 19 days, unchanged today.** The symptom was evident today, but its onset preceded the 2-week window and it has remained stable.\n\nTrap: The disorientation that resolved 26 hours ago began more recently than the paranoia. Its last occurrence still misses the 24-hour cutoff.\n\nReference · Hazzard 8e, Ch. 58, pp. 884, 885 and 4AT version 1.2, scoring sheet, PDF p. 1 and 4AT user guide, Scoring each 4AT item.",
+    "ref": "Hazzard 8e, Ch. 58, pp. 884, 885 and 4AT version 1.2, scoring sheet, PDF p. 1 and 4AT user guide, Scoring each 4AT item",
+    "images": [],
+    "topic": 5,
+    "law": false,
+    "chapter": "58",
+    "chapterTitle": "Delirium",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Hazzard 8e and 4AT version 1.2",
+      "locator": "Ch. 58, pp. 884, 885 and 4AT version 1.2, scoring sheet, PDF p. 1 and 4AT user guide, Scoring each 4AT item",
+      "outcome": "VERIFIED"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". New visual hallucinations 2 days ago, resolved 30 hours ago.** The perceptual disturbance is relevant, but it ended more than 24 hours before assessment."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". New disorientation 4 days ago, resolved 26 hours ago.** Recent onset qualifies, but the last evidence of disorientation falls outside the required 24 hours."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". New paranoia 13 days ago, last evident 22 hours ago.** Onset falls within 2 weeks and the last manifestation is within 24 hours, so both timing requirements are met."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Persistent memory loss for 19 days, unchanged today.** The symptom was evident today, but its onset preceded the 2-week window and it has remained stable."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**A significant mental change must have arisen within the past two weeks and been evident in the past 24 hours. The recent paranoid episode adds 4 points, raising the score to 5.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: The disorientation that resolved 26 hours ago began more recently than the paranoia. Its last occurrence still misses the 24-hour cutoff.\n\nReference · Hazzard 8e, Ch. 58, pp. 884, 885 and 4AT version 1.2, scoring sheet, PDF p. 1 and 4AT user guide, Scoring each 4AT item."
+      }
+    ]
+  },
+  {
+    "id": "mcq-4022c78e3e41ac1ccbf02121",
+    "sourceIndex": 7470,
+    "kind": "practice",
+    "q": "A care home resident aged 88 with severe dementia is assessed after transfer to hospital. He is normally alert but cannot give meaningful answers or attempt months backwards even with hearing aids and prompts. Two long-standing carers confirm this is his baseline and describe no fluctuation. Which score and interpretation best guide further assessment on the four-item delirium screen?",
+    "o": [
+      "Score 3, classify as cognitive impairment",
+      "Score 4, compare serial observations",
+      "Score 8, attribute the deficit to arousal",
+      "Score 4, confirm superimposed delirium"
+    ],
+    "c": 1,
+    "accepted": [
+      1
+    ],
+    "t": "Hazzard",
+    "explanation": "**The untestable orientation and attention tasks contribute 2 points each. A total of 4 warrants clinical assessment, with reduced specificity in severe dementia.**\n\n**A. Score 3, classify as cognitive impairment.** The 1-point attention rating fits refusal or an incomplete start, whereas inability to engage earns 2 points.\n**B. Score 4, compare serial observations.** The cognitive items can reach 4 at baseline in severe dementia, making further observation and collateral history particularly valuable.\n**C. Score 8, attribute the deficit to arousal.** Inability to answer can reflect advanced dementia despite preserved alertness, so the extra 4 arousal points are unwarranted.\n**D. Score 4, confirm superimposed delirium.** The positive threshold of 4 identifies possible delirium and cannot by itself establish an acute disorder.\n\nTrap: Confirming superimposed delirium from a score of 4 overlooks the full contribution that untestable cognitive tasks can make at baseline.\n\nReference · Hazzard 8e, Ch. 58, pp. 883, 884, 885 and 4AT user guide, Scoring each 4AT item and 4AT scoring in patients with severe dementia.",
+    "ref": "Hazzard 8e, Ch. 58, pp. 883, 884, 885 and 4AT user guide, Scoring each 4AT item and 4AT scoring in patients with severe dementia",
+    "images": [],
+    "topic": 5,
+    "law": false,
+    "chapter": "58",
+    "chapterTitle": "Delirium",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Hazzard 8e and 4AT user guide",
+      "locator": "Ch. 58, pp. 883, 884, 885 and 4AT user guide, Scoring each 4AT item and 4AT scoring in patients with severe dementia",
+      "outcome": "VERIFIED"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Score 3, classify as cognitive impairment.** The 1-point attention rating fits refusal or an incomplete start, whereas inability to engage earns 2 points."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Score 4, compare serial observations.** The cognitive items can reach 4 at baseline in severe dementia, making further observation and collateral history particularly valuable."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Score 8, attribute the deficit to arousal.** Inability to answer can reflect advanced dementia despite preserved alertness, so the extra 4 arousal points are unwarranted."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Score 4, confirm superimposed delirium.** The positive threshold of 4 identifies possible delirium and cannot by itself establish an acute disorder."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**The untestable orientation and attention tasks contribute 2 points each. A total of 4 warrants clinical assessment, with reduced specificity in severe dementia.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Confirming superimposed delirium from a score of 4 overlooks the full contribution that untestable cognitive tasks can make at baseline.\n\nReference · Hazzard 8e, Ch. 58, pp. 883, 884, 885 and 4AT user guide, Scoring each 4AT item and 4AT scoring in patients with severe dementia."
+      }
+    ]
+  },
+  {
+    "id": "mcq-ad9d2e19e915ca6d2baba2e1",
+    "sourceIndex": 7471,
+    "kind": "practice",
+    "q": "A 76-year-old man with mild dementia remains intubated after surgery. His Richmond Agitation-Sedation Scale score was minus 4 at dawn, minus 3 at noon and minus 2 this evening. He can follow simple nonverbal instructions when awake. When should the intensive care version of the Confusion Assessment Method first be attempted?",
+    "o": [
+      "At the evening examination",
+      "At the midday examination",
+      "After removal of the airway tube",
+      "At the early morning examination"
+    ],
+    "c": 1,
+    "accepted": [
+      1
+    ],
+    "t": "Hazzard",
+    "explanation": "**The arousal threshold is a score above minus 4. At noon he first reaches minus 3 and intubation does not preclude testing.**\n\n**A. At the evening examination.** Waiting for minus 2 would unnecessarily exclude the earlier eligible assessment at minus 3.\n**B. At the midday examination.** Moderate sedation at minus 3 still permits assessment using a tool designed for patients unable to speak.\n**C. After removal of the airway tube.** An endotracheal tube prevents a spoken response but the intensive care assessment accommodates nonverbal testing.\n**D. At the early morning examination.** A score of minus 4 indicates arousal too low for valid delirium assessment.\n\nTrap: The evening examination offers better arousal, but minus 3 already permits an attempt while the patient remains intubated.\n\nReference · Hazzard 8e, Ch. 58, p. 884 and Seo et al., Acute Crit Care 2022, PMC8918705, Assessment and outcomes and Girard et al., Crit Care 2008, PMC2391269, Diagnosis of delirium in the intensive care unit.",
+    "ref": "Hazzard 8e, Ch. 58, p. 884 and Seo et al., Acute Crit Care 2022, PMC8918705, Assessment and outcomes and Girard et al., Crit Care 2008, PMC2391269, Diagnosis of delirium in the intensive care unit",
+    "images": [],
+    "topic": 5,
+    "law": false,
+    "chapter": "58",
+    "chapterTitle": "Delirium",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Hazzard 8e and Seo et al.",
+      "locator": "Ch. 58, p. 884 and Seo et al., Acute Crit Care 2022, PMC8918705, Assessment and outcomes and Girard et al., Crit Care 2008, PMC2391269, Diagnosis of delirium in the intensive care unit",
+      "outcome": "VERIFIED"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". At the evening examination.** Waiting for minus 2 would unnecessarily exclude the earlier eligible assessment at minus 3."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". At the midday examination.** Moderate sedation at minus 3 still permits assessment using a tool designed for patients unable to speak."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". After removal of the airway tube.** An endotracheal tube prevents a spoken response but the intensive care assessment accommodates nonverbal testing."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". At the early morning examination.** A score of minus 4 indicates arousal too low for valid delirium assessment."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**The arousal threshold is a score above minus 4. At noon he first reaches minus 3 and intubation does not preclude testing.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: The evening examination offers better arousal, but minus 3 already permits an attempt while the patient remains intubated.\n\nReference · Hazzard 8e, Ch. 58, p. 884 and Seo et al., Acute Crit Care 2022, PMC8918705, Assessment and outcomes and Girard et al., Crit Care 2008, PMC2391269, Diagnosis of delirium in the intensive care unit."
+      }
+    ]
+  },
+  {
+    "id": "mcq-95530000686c8cf8a5f66cab",
+    "sourceIndex": 7472,
+    "kind": "practice",
+    "q": "Four patients aged 72 to 86 in the emergency department have an acute change from baseline. Each completes the same intensive care Confusion Assessment Method tasks. The first count gives errors on the letter attention test, the second errors across four reasoning questions and a command, and the last value is the Richmond Agitation-Sedation Scale rating. Which set makes the assessment positive?",
+    "o": [
+      "4 errors, 1 error, zero",
+      "2 errors, 3 errors, minus 1",
+      "2 errors, 2 errors, plus 1",
+      "3 errors, 2 errors, zero"
+    ],
+    "c": 3,
+    "accepted": [
+      3
+    ],
+    "t": "Hazzard",
+    "explanation": "**Inattention requires at least 3 errors. With normal arousal, 2 or more reasoning and command errors provide the additional required feature.**\n\n**A. 4 errors, 1 error, zero.** Inattention is present, but a single thinking error falls below 2 and the arousal score is normal.\n**B. 2 errors, 3 errors, minus 1.** Abnormal arousal and impaired thinking cannot replace the mandatory 3 attention errors.\n**C. 2 errors, 2 errors, plus 1.** The thinking threshold is met and arousal differs from zero, but only 2 attention errors are present.\n**D. 3 errors, 2 errors, zero.** The attention and thinking counts both reach their thresholds, so acute change completes the algorithm despite normal arousal.\n\nTrap: The profile with 4 errors on attention looks compelling, but normal arousal and a single reasoning error leave the algorithm incomplete.\n\nReference · Hazzard 8e, Ch. 58, p. 884 and Han et al., Validation of the Confusion Assessment Method for the Intensive Care Unit in Older Emergency Department Patients, PMC4034173, Measurements.",
+    "ref": "Hazzard 8e, Ch. 58, p. 884 and Han et al., Validation of the Confusion Assessment Method for the Intensive Care Unit in Older Emergency Department Patients, PMC4034173, Measurements",
+    "images": [],
+    "topic": 5,
+    "law": false,
+    "chapter": "58",
+    "chapterTitle": "Delirium",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Hazzard 8e and Han et al.",
+      "locator": "Ch. 58, p. 884 and Han et al., Validation of the Confusion Assessment Method for the Intensive Care Unit in Older Emergency Department Patients, PMC4034173, Measurements",
+      "outcome": "VERIFIED"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". 4 errors, 1 error, zero.** Inattention is present, but a single thinking error falls below 2 and the arousal score is normal."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". 2 errors, 3 errors, minus 1.** Abnormal arousal and impaired thinking cannot replace the mandatory 3 attention errors."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". 2 errors, 2 errors, plus 1.** The thinking threshold is met and arousal differs from zero, but only 2 attention errors are present."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". 3 errors, 2 errors, zero.** The attention and thinking counts both reach their thresholds, so acute change completes the algorithm despite normal arousal."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**Inattention requires at least 3 errors. With normal arousal, 2 or more reasoning and command errors provide the additional required feature.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: The profile with 4 errors on attention looks compelling, but normal arousal and a single reasoning error leave the algorithm incomplete.\n\nReference · Hazzard 8e, Ch. 58, p. 884 and Han et al., Validation of the Confusion Assessment Method for the Intensive Care Unit in Older Emergency Department Patients, PMC4034173, Measurements."
+      }
+    ]
+  },
+  {
+    "id": "mcq-89c172a5d9b365e50108842e",
+    "sourceIndex": 7473,
+    "kind": "practice",
+    "q": "A 78-year-old intensive care patient has shown normal arousal whenever awake over the past 24 hours. He has had intermittent periods of distractibility and disorientation to both time and place, with normal intervals. He saw insects on the wall and believed staff were poisoning him. He slept 5 uninterrupted hours overnight and stayed awake by day. Motor activity, speech and mood remained appropriate. Which total should be recorded on the eight-item Intensive Care Delirium Screening Checklist before diagnostic assessment?",
+    "o": [
+      "3 points",
+      "4 points",
+      "5 points",
+      "6 points"
+    ],
+    "c": 1,
+    "accepted": [
+      1
+    ],
+    "t": "Hazzard",
+    "explanation": "**Inattention, disorientation, perceptual or delusional disturbance and fluctuation each score once. The total of 4 reaches the positive screening threshold.**\n\n**A. 3 points.** Periods of normal behavior between symptomatic episodes contribute a separate point for fluctuation over 24 hours.\n**B. 4 points.** The 3 affected symptom domains plus fluctuation give 4 points even with normal wakefulness.\n**C. 5 points.** Being disoriented to both time and place still contributes 1 point for the disorientation domain.\n**D. 6 points.** Hallucinations and delusions share a domain, as do errors of time and place, so counting each separately adds 2 extra points.\n\nTrap: A score of 3 points counts the symptom domains but misses fluctuation as an independent checklist item.\n\nReference · Hazzard 8e, Ch. 58, p. 884 and Seo et al., Acute Crit Care 2022, PMC8918705, Assessment and outcomes and Girard et al., Crit Care 2008, PMC2391269, Table 2.",
+    "ref": "Hazzard 8e, Ch. 58, p. 884 and Seo et al., Acute Crit Care 2022, PMC8918705, Assessment and outcomes and Girard et al., Crit Care 2008, PMC2391269, Table 2",
+    "images": [],
+    "topic": 5,
+    "law": false,
+    "chapter": "58",
+    "chapterTitle": "Delirium",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Hazzard 8e and Seo et al.",
+      "locator": "Ch. 58, p. 884 and Seo et al., Acute Crit Care 2022, PMC8918705, Assessment and outcomes and Girard et al., Crit Care 2008, PMC2391269, Table 2",
+      "outcome": "VERIFIED"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". 3 points.** Periods of normal behavior between symptomatic episodes contribute a separate point for fluctuation over 24 hours."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". 4 points.** The 3 affected symptom domains plus fluctuation give 4 points even with normal wakefulness."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". 5 points.** Being disoriented to both time and place still contributes 1 point for the disorientation domain."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". 6 points.** Hallucinations and delusions share a domain, as do errors of time and place, so counting each separately adds 2 extra points."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**Inattention, disorientation, perceptual or delusional disturbance and fluctuation each score once. The total of 4 reaches the positive screening threshold.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: A score of 3 points counts the symptom domains but misses fluctuation as an independent checklist item.\n\nReference · Hazzard 8e, Ch. 58, p. 884 and Seo et al., Acute Crit Care 2022, PMC8918705, Assessment and outcomes and Girard et al., Crit Care 2008, PMC2391269, Table 2."
+      }
+    ]
+  },
+  {
+    "id": "mcq-b7b84d76c0e9c14a188e8538",
+    "sourceIndex": 7474,
+    "kind": "practice",
+    "q": "An 82-year-old man with established delirium after ischemic stroke is assessed at noon. He wandered and was restless until 08:00 yesterday, 28 hours ago, with neither feature since. This morning he was slow to act, spoke much less than usual and appeared listless. He was briefly irritable at breakfast but remained still. Which classification fits the 11-item Delirium Motor Subtype Scale today?",
+    "o": [
+      "Mixed motor pattern",
+      "Hyperactive pattern",
+      "Hypoactive pattern",
+      "No motor subtype"
+    ],
+    "c": 2,
+    "accepted": [
+      2
+    ],
+    "t": "Hazzard",
+    "explanation": "**Reduced activity speed, sparse speech and listlessness satisfy the hypoactive threshold. The restless wandering ended more than 24 hours before assessment.**\n\n**A. Mixed motor pattern.** The two activating features ended 28 hours earlier and therefore cannot establish a second subtype in the current window.\n**B. Hyperactive pattern.** Irritability alone supplies neither the required pair nor a listed activating feature on this instrument.\n**C. Hypoactive pattern.** Three qualifying features occurred in the preceding 24 hours, exceeding the minimum of two for this subtype.\n**D. No motor subtype.** A patient need not show reduced alertness when at least two other hypoactive features are present.\n\nTrap: A mixed motor pattern describes the admission more broadly, but it combines observations from outside and inside the scoring window.\n\nReference · Hazzard 8e, Ch. 58, p. 883 and Yang et al., Outcome Differences by Delirium Motor Subtype in Patients with Ischemic Stroke, PMC6877462, Assessment tools and Kim et al., PMC5795032, Assessment tools.",
+    "ref": "Hazzard 8e, Ch. 58, p. 883 and Yang et al., Outcome Differences by Delirium Motor Subtype in Patients with Ischemic Stroke, PMC6877462, Assessment tools and Kim et al., PMC5795032, Assessment tools",
+    "images": [],
+    "topic": 5,
+    "law": false,
+    "chapter": "58",
+    "chapterTitle": "Delirium",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Hazzard 8e and Yang et al.",
+      "locator": "Ch. 58, p. 883 and Yang et al., Outcome Differences by Delirium Motor Subtype in Patients with Ischemic Stroke, PMC6877462, Assessment tools and Kim et al., PMC5795032, Assessment tools",
+      "outcome": "VERIFIED"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Mixed motor pattern.** The two activating features ended 28 hours earlier and therefore cannot establish a second subtype in the current window."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Hyperactive pattern.** Irritability alone supplies neither the required pair nor a listed activating feature on this instrument."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Hypoactive pattern.** Three qualifying features occurred in the preceding 24 hours, exceeding the minimum of two for this subtype."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". No motor subtype.** A patient need not show reduced alertness when at least two other hypoactive features are present."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**Reduced activity speed, sparse speech and listlessness satisfy the hypoactive threshold. The restless wandering ended more than 24 hours before assessment.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: A mixed motor pattern describes the admission more broadly, but it combines observations from outside and inside the scoring window.\n\nReference · Hazzard 8e, Ch. 58, p. 883 and Yang et al., Outcome Differences by Delirium Motor Subtype in Patients with Ischemic Stroke, PMC6877462, Assessment tools and Kim et al., PMC5795032, Assessment tools."
+      }
+    ]
+  },
+  {
+    "id": "mcq-6ffdfbc1080a97a1c8e25e2f",
+    "sourceIndex": 7475,
+    "kind": "practice",
+    "q": "A 74-year-old inpatient is followed with the 1998 revision of the Delirium Rating Scale. Yesterday the 13 severity items totaled 18 and the three diagnostic items added 3. Today the full score is 20 including 5 diagnostic points. The motor agitation and motor retardation items today are rated 1 and 2. Which change in symptom severity and motor classification should the clinician record?",
+    "o": [
+      "Decrease of 3, mixed pattern",
+      "Decrease of 1, mixed pattern",
+      "Decrease of 3, hypoactive pattern",
+      "Increase of 2, hypoactive pattern"
+    ],
+    "c": 0,
+    "accepted": [
+      0
+    ],
+    "t": "Hazzard",
+    "explanation": "**The severity subtotal falls from 18 to 15. Both motor items are positive, so the subtype is mixed despite a higher rating for slowing.**\n\n**A. Decrease of 3, mixed pattern.** Subtracting the 5 diagnostic points leaves 15. Ratings of 1 and 2 satisfy the paired motor criterion.\n**B. Decrease of 1, mixed pattern.** The full score falls from 21 to 20, whereas the requested severity subtotal excludes the three diagnostic items.\n**C. Decrease of 3, hypoactive pattern.** The change in severity is correct, but isolated hypoactivity requires an agitation score of zero.\n**D. Increase of 2, hypoactive pattern.** The increase of 2 belongs to the diagnostic component and a positive agitation item rules out isolated slowing.\n\nTrap: A decrease of 1 with a mixed pattern uses the full totals, obscuring the larger change in the symptom component.\n\nReference · Hazzard 8e, Ch. 58, pp. 883, 884 and Kim et al., Validation of the Korean Version of the Delirium Motor Subtype Scale, PMC5795032, Assessment tools and Yang et al., PMC6877462, Assessment tools.",
+    "ref": "Hazzard 8e, Ch. 58, pp. 883, 884 and Kim et al., Validation of the Korean Version of the Delirium Motor Subtype Scale, PMC5795032, Assessment tools and Yang et al., PMC6877462, Assessment tools",
+    "images": [],
+    "topic": 5,
+    "law": false,
+    "chapter": "58",
+    "chapterTitle": "Delirium",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Hazzard 8e and Kim et al.",
+      "locator": "Ch. 58, pp. 883, 884 and Kim et al., Validation of the Korean Version of the Delirium Motor Subtype Scale, PMC5795032, Assessment tools and Yang et al., PMC6877462, Assessment tools",
+      "outcome": "VERIFIED"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Decrease of 3, mixed pattern.** Subtracting the 5 diagnostic points leaves 15. Ratings of 1 and 2 satisfy the paired motor criterion."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Decrease of 1, mixed pattern.** The full score falls from 21 to 20, whereas the requested severity subtotal excludes the three diagnostic items."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Decrease of 3, hypoactive pattern.** The change in severity is correct, but isolated hypoactivity requires an agitation score of zero."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Increase of 2, hypoactive pattern.** The increase of 2 belongs to the diagnostic component and a positive agitation item rules out isolated slowing."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**The severity subtotal falls from 18 to 15. Both motor items are positive, so the subtype is mixed despite a higher rating for slowing.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: A decrease of 1 with a mixed pattern uses the full totals, obscuring the larger change in the symptom component.\n\nReference · Hazzard 8e, Ch. 58, pp. 883, 884 and Kim et al., Validation of the Korean Version of the Delirium Motor Subtype Scale, PMC5795032, Assessment tools and Yang et al., PMC6877462, Assessment tools."
+      }
+    ]
+  },
+  {
+    "id": "mcq-f0fdfeb53196caf16d94f6d1",
+    "sourceIndex": 7476,
+    "kind": "practice",
+    "q": "An alert 79-year-old woman is disoriented to the date and recalls one of three words. The ward documents abrupt onset with fluctuation and disorganized thinking. She hears clearly and the team uses digit span to establish the remaining mandatory feature of the Confusion Assessment Method. Which maximal forward and backward lengths, respectively, supply that feature?",
+    "o": [
+      "Five forward, four backward",
+      "Five forward, three backward",
+      "Six forward, three backward",
+      "Five forward, two backward"
+    ],
+    "c": 3,
+    "accepted": [
+      3
+    ],
+    "t": "Hazzard",
+    "explanation": "**Inattention is mandatory. Failure to repeat five digits forward or three backward supports it even when the span in the other direction is preserved.**\n\n**A. Five forward, four backward.** Date and recall errors cannot substitute for inattention when both span thresholds are met.\n**B. Five forward, three backward.** Both spans meet the thresholds exactly, so this result supplies no additional evidence of inattention.\n**C. Six forward, three backward.** Three backward suffices even when the forward span is longer than the minimum of five.\n**D. Five forward, two backward.** The forward span reaches five but the backward span falls short of three, providing evidence of inattention.\n\nTrap: Five forward and three backward looks marginal but meets both thresholds, leaving a required diagnostic feature unconfirmed.\n\nReference · Hazzard 8e, Ch. 58, pp. 884, 885 and Yang et al., Outcome Differences by Delirium Motor Subtype in Patients with Ischemic Stroke, PMC6877462, Assessment tools.",
+    "ref": "Hazzard 8e, Ch. 58, pp. 884, 885 and Yang et al., Outcome Differences by Delirium Motor Subtype in Patients with Ischemic Stroke, PMC6877462, Assessment tools",
+    "images": [],
+    "topic": 5,
+    "law": false,
+    "chapter": "58",
+    "chapterTitle": "Delirium",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Hazzard 8e and Yang et al.",
+      "locator": "Ch. 58, pp. 884, 885 and Yang et al., Outcome Differences by Delirium Motor Subtype in Patients with Ischemic Stroke, PMC6877462, Assessment tools",
+      "outcome": "VERIFIED"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Five forward, four backward.** Date and recall errors cannot substitute for inattention when both span thresholds are met."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Five forward, three backward.** Both spans meet the thresholds exactly, so this result supplies no additional evidence of inattention."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Six forward, three backward.** Three backward suffices even when the forward span is longer than the minimum of five."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Five forward, two backward.** The forward span reaches five but the backward span falls short of three, providing evidence of inattention."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**Inattention is mandatory. Failure to repeat five digits forward or three backward supports it even when the span in the other direction is preserved.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Five forward and three backward looks marginal but meets both thresholds, leaving a required diagnostic feature unconfirmed.\n\nReference · Hazzard 8e, Ch. 58, pp. 884, 885 and Yang et al., Outcome Differences by Delirium Motor Subtype in Patients with Ischemic Stroke, PMC6877462, Assessment tools."
+      }
+    ]
+  },
+  {
+    "id": "mcq-dc5e56c7d334b19a12b59481",
+    "sourceIndex": 7477,
+    "kind": "practice",
+    "q": "A 79-year-old woman with dementia has a negative delirium screen in surgical recovery. The following afternoon on the orthopedic ward she speaks less, loses track of simple instructions and leaves lunch untouched. Her daughter says she was animated and feeding herself this morning. Which assessment plan fits the change in presentation and setting?",
+    "o": [
+      "Repeat the intensive care checklist now",
+      "Arrange a formal dementia staging visit first",
+      "Use the ward four-item screen now",
+      "Repeat the ward screen at the next daily round"
+    ],
+    "c": 2,
+    "accepted": [
+      2
+    ],
+    "t": "Hazzard",
+    "explanation": "**New withdrawal and reduced concentration warrant assessment for hypoactive delirium now. Use the four-item delirium assessment on the ward and obtain a clinical diagnosis if it is positive.**\n\n**A. Repeat the intensive care checklist now.** The setting-specific recommendation for that instrument applies to recovery rooms and critical care, whereas she has moved to a general ward.\n**B. Arrange a formal dementia staging visit first.** With new fluctuation over hours, possible delirium takes priority over staging the underlying cognitive disorder.\n**C. Use the ward four-item screen now.** The new changes are indicators despite a reassuring recovery-room result. A positive ward screen still needs clinical confirmation.\n**D. Repeat the ward screen at the next daily round.** Daily observation is the minimum surveillance schedule, but a new change already warrants assessment.\n\nTrap: Repeating the intensive care checklist offers continuity with postoperative recovery, but instrument choice follows the current care setting.\n\nReference · Hazzard 8e, Ch. 58, pp. 883, 884, 885 and NICE CG103, updated 2023, recommendations 1.3.1, 1.3.2, 1.5.1 and 1.6.1 to 1.6.3.",
+    "ref": "Hazzard 8e, Ch. 58, pp. 883, 884, 885 and NICE CG103, updated 2023, recommendations 1.3.1, 1.3.2, 1.5.1 and 1.6.1 to 1.6.3",
+    "images": [],
+    "topic": 5,
+    "law": false,
+    "chapter": "58",
+    "chapterTitle": "Delirium",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Hazzard 8e and NICE CG103",
+      "locator": "Ch. 58, pp. 883, 884, 885 and NICE CG103, updated 2023, recommendations 1.3.1, 1.3.2, 1.5.1 and 1.6.1 to 1.6.3",
+      "outcome": "VERIFIED"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Repeat the intensive care checklist now.** The setting-specific recommendation for that instrument applies to recovery rooms and critical care, whereas she has moved to a general ward."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Arrange a formal dementia staging visit first.** With new fluctuation over hours, possible delirium takes priority over staging the underlying cognitive disorder."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Use the ward four-item screen now.** The new changes are indicators despite a reassuring recovery-room result. A positive ward screen still needs clinical confirmation."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Repeat the ward screen at the next daily round.** Daily observation is the minimum surveillance schedule, but a new change already warrants assessment."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**New withdrawal and reduced concentration warrant assessment for hypoactive delirium now. Use the four-item delirium assessment on the ward and obtain a clinical diagnosis if it is positive.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Repeating the intensive care checklist offers continuity with postoperative recovery, but instrument choice follows the current care setting.\n\nReference · Hazzard 8e, Ch. 58, pp. 883, 884, 885 and NICE CG103, updated 2023, recommendations 1.3.1, 1.3.2, 1.5.1 and 1.6.1 to 1.6.3."
+      }
+    ]
+  },
+  {
+    "id": "mcq-007e2eb2035ebca8845945d8",
+    "sourceIndex": 7478,
+    "kind": "practice",
+    "q": "A 79-year-old man in intensive care was alert before a witnessed convulsion. Motor activity ended at 14:00. He clearly began to awaken at 14:07 but remains intermittently unresponsive at 14:34. A colleague attributes the confusion to medication or postictal delirium. Which interpretation of the recovery timeline best guides investigation for ongoing electrical seizures?",
+    "o": [
+      "Defer until 30 minutes after initial improvement",
+      "Monitor because impairment persists",
+      "Monitor because awakening began late",
+      "Defer because improvement began promptly"
+    ],
+    "c": 1,
+    "accepted": [
+      1
+    ],
+    "t": "Hazzard",
+    "explanation": "**Early improvement satisfies the first recovery check, but consciousness remains impaired beyond 30 minutes. Continuous electroencephalography merits consideration now.**\n\n**A. Defer until 30 minutes after initial improvement.** The 30-minute interval runs from cessation of overt seizure activity, which occurred at 14:00.\n**B. Monitor because impairment persists.** Some recovery occurred by 7 minutes, yet residual impairment at 34 minutes independently crosses the 30-minute threshold.\n**C. Monitor because awakening began late.** Initial improvement was apparent before 10 minutes, so the early recovery criterion was satisfied.\n**D. Defer because improvement began promptly.** Improvement within 10 minutes does not cancel the separate concern about impaired consciousness beyond 30 minutes.\n\nTrap: Deferring until 30 minutes after initial improvement resets the clock at 14:07 and delays investigation despite persistent impairment.\n\nReference · Hazzard 8e, Ch. 58, p. 885 and Herman et al., Consensus Statement on Continuous EEG, Part I, PMC4435533, section III A, persistently abnormal mental status.",
+    "ref": "Hazzard 8e, Ch. 58, p. 885 and Herman et al., Consensus Statement on Continuous EEG, Part I, PMC4435533, section III A, persistently abnormal mental status",
+    "images": [],
+    "topic": 5,
+    "law": false,
+    "chapter": "58",
+    "chapterTitle": "Delirium",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Hazzard 8e and Herman et al.",
+      "locator": "Ch. 58, p. 885 and Herman et al., Consensus Statement on Continuous EEG, Part I, PMC4435533, section III A, persistently abnormal mental status",
+      "outcome": "VERIFIED"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Defer until 30 minutes after initial improvement.** The 30-minute interval runs from cessation of overt seizure activity, which occurred at 14:00."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Monitor because impairment persists.** Some recovery occurred by 7 minutes, yet residual impairment at 34 minutes independently crosses the 30-minute threshold."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Monitor because awakening began late.** Initial improvement was apparent before 10 minutes, so the early recovery criterion was satisfied."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Defer because improvement began promptly.** Improvement within 10 minutes does not cancel the separate concern about impaired consciousness beyond 30 minutes."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**Early improvement satisfies the first recovery check, but consciousness remains impaired beyond 30 minutes. Continuous electroencephalography merits consideration now.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Deferring until 30 minutes after initial improvement resets the clock at 14:07 and delays investigation despite persistent impairment.\n\nReference · Hazzard 8e, Ch. 58, p. 885 and Herman et al., Consensus Statement on Continuous EEG, Part I, PMC4435533, section III A, persistently abnormal mental status."
+      }
+    ]
   }
 ]
