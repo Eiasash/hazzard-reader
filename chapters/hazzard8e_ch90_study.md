@@ -98,7 +98,7 @@ When total PSA is 4 to 10 ng/mL, a lower free-to-total PSA ratio points toward c
 
 An abnormal PSA or DRE leads to a transrectal or transperineal ultrasound-guided biopsy of 6 to 12 cores. Multiparametric magnetic resonance imaging (mpMRI) offers pooled sensitivity above 0.90 and specificity above 0.35. Targeted biopsy uses cognitive, fusion, or in-bore guidance on suspicious lesions. It detects 20% to 30% more cancers in biopsy-naive men.
 
-> Current practice (not the book): Obtain a prostate mpMRI before biopsy in most men, and perform an extended 12-core biopsy alongside targeted sampling — Harrison 22e, p. 697, 2025.
+> Current practice (not the book): Obtain prostate mpMRI before biopsy, combine targeted biopsy with perilesional sampling when positive, and consider omitting biopsy when MRI is negative with low clinical suspicion — European Association of Urology prostate cancer guideline.
 
 **Gleason grading sums the two most prevalent histologic patterns, scored 1 to 5.** Because the primary pattern drives prognosis, 3 + 4 carries a better outlook than 4 + 3. Both patterns total 7, yet prognosis differs. Hazzard lists total scores from 2 to 10, with 10 most aggressive.
 
@@ -163,7 +163,7 @@ yes: Offer active surveillance (scheduled PSA, DRE, and repeat biopsy for curati
 no: Intermediate- to very-high-risk disease, stage appropriately and treat with RP (life expectancy >10 y) or EBRT plus ADT (4 to 6 mo intermediate, 2 to 3 y high risk); consider watchful waiting in asymptomatic high-risk men only if life expectancy ≤5 y (p. 1414)
 ```
 
-<p class="section-sources">Sources: <a href="?chapter=90#p1412">Hazzard p. 1412–1416</a></p>
+<p class="section-sources">Sources: <a href="?chapter=90#p1412">Hazzard p. 1412–1416</a>; European Association of Urology (EAU) prostate cancer guideline, 2026; Harrison 22e, p. 697</p>
 
 ## Observation: watchful waiting and active surveillance
 

@@ -2,6 +2,13 @@
   "schema": 1,
   "releases": [
     {
+      "version": "v789",
+      "date": "2026-12-15",
+      "changes": [
+        "Study pages now quote the newest guidelines correctly, checked line by line against the guideline texts"
+      ]
+    },
+    {
       "version": "v788",
       "date": "2026-12-15",
       "changes": [

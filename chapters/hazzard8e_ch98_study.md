@@ -158,7 +158,7 @@ Onset is insidious with multisystem slowing, while classic symptoms diminish in 
 
 Lifelong **levothyroxine** monotherapy replaces T4 safely, whereas T3 or desiccated thyroid risks cardiac toxicity. In patients aged 65 or older with cardiac disease, Hazzard starts 25- or 50-μg tablets. Recheck TSH at 6 weeks, or 7 to 8 weeks in older adults. Titrate by up to 25 μg initially, switching to 12-μg steps above 75 to 100 μg.
 
-> Current practice (not the book): The American Thyroid Association (ATA) 2014 starts 12.5 to 25 μg/day in known coronary artery disease (CAD), and many experts also start low and go slow in older patients.
+> Current practice (not the book): Consider starting levothyroxine at 25 to 50 μg/day with titration for adults aged 65 and over and adults with a history of cardiovascular disease (ATA starts lower in known CAD) — NICE thyroid disease guideline.
 
 Target TSH toward the upper limit of normal, up to **4 to 6 mU/L** above age 80. Full replacement stays under 1.6 μg/kg/day orally, or 75% by intravenous (IV) route, checked annually once stable. Up to 40% of older adults taking replacement may have a low TSH from overtreatment, risking AF and bone loss.
 
@@ -219,7 +219,7 @@ yes: stop hydrocortisone while continuing levothyroxine and supportive care (p. 
 no: continue hydrocortisone alongside levothyroxine replacement (p. 1553)
 ```
 
-<p class="section-sources">Sources: <a href="?chapter=98#p1545">Hazzard p. 1545</a>, <a href="?chapter=98#p1548">p. 1548–1554</a>, <a href="?chapter=98#book-figure-98-3">Figure 98-3</a>, <a href="?chapter=98#book-figure-98-4">Figure 98-4</a>, <a href="?chapter=98#book-table-98-2">Table 98-2</a>, <a href="?chapter=98#book-table-98-3">Table 98-3</a>, <a href="?chapter=98#book-table-98-4">Table 98-4</a>, <a href="?chapter=98#book-table-98-5">Table 98-5</a>, <a href="?chapter=98#book-table-98-6">Table 98-6</a>, <a href="?chapter=98#book-table-98-7">Table 98-7</a></p>
+<p class="section-sources">Sources: <a href="?chapter=98#p1545">Hazzard p. 1545</a>, <a href="?chapter=98#p1548">p. 1548–1554</a>, <a href="?chapter=98#book-figure-98-3">Figure 98-3</a>, <a href="?chapter=98#book-figure-98-4">Figure 98-4</a>, <a href="?chapter=98#book-table-98-2">Table 98-2</a>, <a href="?chapter=98#book-table-98-3">Table 98-3</a>, <a href="?chapter=98#book-table-98-4">Table 98-4</a>, <a href="?chapter=98#book-table-98-5">Table 98-5</a>, <a href="?chapter=98#book-table-98-6">Table 98-6</a>, <a href="?chapter=98#book-table-98-7">Table 98-7</a>; NICE guideline NG145 (2023, rec 1.3.7); ATA hypothyroidism guideline (2014, 12.5–25 μg/day in CAD)</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-b2542a05496f3c5c65789a5f,mcq-a9564119e3f03b2dcc342926,mcq-73208d3bcb5312abed0b44aa,mcq-7f4a3ed0b5c9a81e1780006a,mcq-766aecb1c1359ae07b51af4b">Asked 5x · 2025, 2024, 2023, 2020</a></p>
 
 ## Nodular thyroid disease and thyroid cancer
@@ -268,7 +268,7 @@ Atypia of undetermined significance (AUS) warrants repeat FNA or messenger RNA (
 
 Benign nodules do not turn malignant, though false-negative aspirates occur. Hazzard repeats ultrasound at 12 to 18 months and then every 2 to 5 years. Repeat FNA for growth or suspicious changes, and a nodule with **two benign aspirates** needs no further aspiration. Large nodules still require monitoring for pressure symptoms.
 
-> Current practice (not the book): American Thyroid Association (ATA) 2015 times repeat ultrasound by suspicion risk. High suspicion needs biopsy within 12 months. Low-intermediate waits 12 to 24 months; very low waits ≥24 months.
+> Current practice (not the book): European Thyroid Association (ETA) guidelines time ultrasound and repeat FNA by EU-TIRADS and Bethesda cytology class. For benign Bethesda II cytology, re-evaluate EU-TIRADS 3 (>20 mm) and 4 (>15 mm) in 3 to 5 years, and repeat FNA for EU-TIRADS 5 (>10 mm). American Thyroid Association (ATA) guidance similarly scales ultrasound intervals to sonographic suspicion risk — ETA thyroid nodule guideline; ATA guideline.
 
 Large, often substernal goiters can narrow the trachea, causing dyspnea or wheezing. Esophageal compression from a large goiter produces dysphagia. Evaluate with neck computed tomography (CT), flow-volume loop, and barium swallow. **Surgery for mass effect** may be indicated even when the goiter is benign.
 
@@ -280,7 +280,7 @@ Thyroid cancer incidence rises with age, peaking at ages 65 to 69. Tumors arise 
 
 **Surgery** by an experienced surgeon is primary therapy for differentiated cancer at any age. Hazzard offers lobectomy for 1 to 4 cm tumors without extrathyroidal extension and without lymph node involvement. High-risk cases receive high-dose levothyroxine to suppress TSH (with β-blockers and bisphosphonates mitigating cardiac and bone adverse effects), while low-risk disease targets the lower half of the normal TSH range. Radioactive iodine ablates residual disease in selected cases (recombinant TSH allows scanning without withdrawal hypothyroidism), and multitargeted kinase inhibitors treat radioiodine-refractory metastases.
 
-> Current practice (not the book): ATA 2025 favors lobectomy for localized cancer ≤2 cm, optionally >2 to 4 cm. Selected papillary cancer ≤1 cm allows active surveillance. Individualize TSH suppression, and avoid long-term suppression in low- or intermediate-risk disease without biochemical or structural recurrence.
+> Current practice (not the book): NICE recommends hemithyroidectomy or total thyroidectomy for differentiated thyroid tumors larger than 1 cm or multifocal disease, whereas ATA favors lobectomy for localized disease — NICE thyroid cancer guideline. Consider hemithyroidectomy or active surveillance for a solitary microcarcinoma (T1a) without nodal involvement. Individualize TSH suppression, and avoid long-term suppression in low- or intermediate-risk disease without biochemical or structural recurrence.
 
 ### Medullary, anaplastic, and thyroid lymphoma
 
@@ -308,7 +308,7 @@ yes: Obtain radionuclide scan; hot nodules rarely harbor cancer and skip FNA (p.
 no: Perform ultrasound-guided FNA if nodule meets size and risk criteria -> if FNA is benign or nodule is below threshold, repeat ultrasound at 12–18 mo then every 2–5 yr, stopping repeat FNA after two benign aspirates without compressive mass effect (pp. 1555–1556)
 ```
 
-<p class="section-sources">Sources: <a href="?chapter=98#p1554">Hazzard p. 1554–1556</a>, <a href="?chapter=98#book-table-98-8">Table 98-8</a>, <a href="?chapter=98#book-figure-98-5">Figure 98-5</a></p>
+<p class="section-sources">Sources: <a href="?chapter=98#p1554">Hazzard p. 1554–1556</a>, <a href="?chapter=98#book-table-98-8">Table 98-8</a>, <a href="?chapter=98#book-figure-98-5">Figure 98-5</a>; ETA thyroid nodule guideline (Durante et al., <em>Eur Thyroid J</em> 2023;12:e230067); ATA 2015 (high suspicion &lt;12 mo, low-intermediate 12–24 mo, very low ≥24 mo); NICE guideline NG230 (2022, recs 1.3.1, 1.3.4, 1.4.1–1.4.5); ATA 2025 (<2 cm lobectomy)</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-6593d3a8fd894eded1a95488,mcq-453eb1451ecfa285a10933de">Asked 2x · 2025, 2021</a></p>
 
 ## Book quirks
