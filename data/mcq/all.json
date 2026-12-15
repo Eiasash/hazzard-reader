@@ -528515,5 +528515,3701 @@
         "text": "\nTrap: Ankle flexibility is important for balance, but preserving spinal extension also addresses the respiratory consequence of a progressively flexed posture.\n\nReference · Hazzard 8e, Ch. 55, pp. 825, 831, 832."
       }
     ]
+  },
+  {
+    "id": "mcq-8bf5088e3cff9a4bbf36946f",
+    "sourceIndex": 7533,
+    "kind": "practice",
+    "q": "An 80-year-old stroke survivor cannot open her affected hand for washing. Her nails press into the palm despite daily exercises. Her daughter can help with personal care. Which advice about splinting applies?",
+    "o": [
+      "Palm hygiene is a valid splinting goal",
+      "Splints should replace daily exercises",
+      "Fitting should await active extension",
+      "A comfortable fit removes review needs"
+    ],
+    "c": 0,
+    "accepted": [
+      0
+    ],
+    "t": "Hazzard",
+    "explanation": "**An individualized splint can improve access to the palm and comfort. Arrange professional fitting, planned review and caregiver training in skin checks.**\n\n**A. Palm hygiene is a valid splinting goal.** Opening the palm for care is an appropriate goal even when voluntary finger movement is limited.\n**B. Splints should replace daily exercises.** A splint can help prevent complications but isolated routine splinting is inadequate treatment for spasticity.\n**C. Fitting should await active extension.** Immobility from weakness or increased tone can itself justify consideration of a splint.\n**D. A comfortable fit removes review needs.** Professional fitting does not replace planned review and surveillance for skin breakdown.\n\nTrap: Waiting for active extension misses a practical reason for splinting while the hand remains difficult to open.\n\nReference · Hazzard 8e, Ch. 55, pp. 825, 831 and NICE NG236, recommendations 1.13.10 to 1.13.13, and Canadian Stroke Best Practice Recommendations 2025, Part Two, section 3.1.",
+    "ref": "Hazzard 8e, Ch. 55, pp. 825, 831 and NICE NG236, recommendations 1.13.10 to 1.13.13, and Canadian Stroke Best Practice Recommendations 2025, Part Two, section 3.1",
+    "images": [],
+    "topic": 36,
+    "law": false,
+    "chapter": "55",
+    "chapterTitle": "Rehabilitation",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Hazzard 8e and NICE NG236",
+      "locator": "Ch. 55, pp. 825, 831 and NICE NG236, recommendations 1.13.10 to 1.13.13, and Canadian Stroke Best Practice Recommendations 2025, Part Two, section 3.1",
+      "outcome": "VERIFIED"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Palm hygiene is a valid splinting goal.** Opening the palm for care is an appropriate goal even when voluntary finger movement is limited."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Splints should replace daily exercises.** A splint can help prevent complications but isolated routine splinting is inadequate treatment for spasticity."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Fitting should await active extension.** Immobility from weakness or increased tone can itself justify consideration of a splint."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". A comfortable fit removes review needs.** Professional fitting does not replace planned review and surveillance for skin breakdown."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**An individualized splint can improve access to the palm and comfort. Arrange professional fitting, planned review and caregiver training in skin checks.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Waiting for active extension misses a practical reason for splinting while the hand remains difficult to open.\n\nReference · Hazzard 8e, Ch. 55, pp. 825, 831 and NICE NG236, recommendations 1.13.10 to 1.13.13, and Canadian Stroke Best Practice Recommendations 2025, Part Two, section 3.1."
+      }
+    ]
+  },
+  {
+    "id": "mcq-323ef1237565dcd7dcf22b46",
+    "sourceIndex": 7534,
+    "kind": "practice",
+    "q": "At his six-month stroke review a 74-year-old man still struggles to find words and cannot explain his care preferences. His speech therapy ended three months ago. He uses a tablet independently. Which statement best guides follow-up?",
+    "o": [
+      "Specialist reassessment is appropriate",
+      "Review should wait until the annual visit",
+      "Tablet use makes reassessment unnecessary",
+      "Care decisions should pass to his family"
+    ],
+    "c": 0,
+    "accepted": [
+      0
+    ],
+    "t": "Hazzard",
+    "explanation": "**Persistent communication difficulty at the six-month review warrants renewed specialist assessment. Tailored technology may support communication and participation in care decisions.**\n\n**A. Specialist reassessment is appropriate.** Persistent difficulty at 6 months warrants referral back and treatment if further benefit is possible.\n**B. Review should wait until the annual visit.** The 6-month review is already an appropriate occasion to act on persistent symptoms.\n**C. Tablet use makes reassessment unnecessary.** A device may support treatment but does not establish which communication aid or training would help.\n**D. Care decisions should pass to his family.** Language impairment calls for support to express preferences before assuming he cannot participate.\n\nTrap: Waiting until the annual visit would miss the opportunity to address persistent communication difficulty at six months.\n\nReference · Hazzard 8e, Ch. 55, pp. 823, 831 and NICE NG236, recommendations 1.12.7 to 1.12.13.",
+    "ref": "Hazzard 8e, Ch. 55, pp. 823, 831 and NICE NG236, recommendations 1.12.7 to 1.12.13",
+    "images": [],
+    "topic": 36,
+    "law": false,
+    "chapter": "55",
+    "chapterTitle": "Rehabilitation",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Hazzard 8e and NICE NG236",
+      "locator": "Ch. 55, pp. 823, 831 and NICE NG236, recommendations 1.12.7 to 1.12.13",
+      "outcome": "VERIFIED"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Specialist reassessment is appropriate.** Persistent difficulty at 6 months warrants referral back and treatment if further benefit is possible."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Review should wait until the annual visit.** The 6-month review is already an appropriate occasion to act on persistent symptoms."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Tablet use makes reassessment unnecessary.** A device may support treatment but does not establish which communication aid or training would help."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Care decisions should pass to his family.** Language impairment calls for support to express preferences before assuming he cannot participate."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**Persistent communication difficulty at the six-month review warrants renewed specialist assessment. Tailored technology may support communication and participation in care decisions.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Waiting until the annual visit would miss the opportunity to address persistent communication difficulty at six months.\n\nReference · Hazzard 8e, Ch. 55, pp. 823, 831 and NICE NG236, recommendations 1.12.7 to 1.12.13."
+      }
+    ]
+  },
+  {
+    "id": "mcq-ea9ade2bca7270bf429f110d",
+    "sourceIndex": 7535,
+    "kind": "practice",
+    "q": "An 81-year-old woman after stroke needs her daughter's help transferring to a chair and preparing meals. A home visit confirms safety. Community stroke therapists can match inpatient support starting tomorrow. Which statement about early supported discharge applies?",
+    "o": [
+      "Her daughter can replace skilled visits",
+      "Independent meal preparation is needed",
+      "She needs independent transfers first",
+      "She qualifies with unchanged therapy"
+    ],
+    "c": 3,
+    "accepted": [
+      3
+    ],
+    "t": "Hazzard",
+    "explanation": "**Assisted bed-to-chair transfer is sufficient for early supported discharge in a safe environment. Specialist rehabilitation should continue without delay at the inpatient intensity.**\n\n**A. Her daughter can replace skilled visits.** Family assistance makes transfers feasible but does not replace any of the planned specialist therapy.\n**B. Independent meal preparation is needed.** Meal preparation can help determine whether a home visit is needed, and the visit has already confirmed safety.\n**C. She needs independent transfers first.** Transfer with assistance is acceptable when appropriate help is reliably available in a safe home.\n**D. She qualifies with unchanged therapy.** The safe transfer arrangements and immediate access to equivalent skilled therapy satisfy both parts of the pathway.\n\nTrap: Waiting until she prepares a meal independently confuses a reason to omit a home visit with a condition for discharge.\n\nReference · Hazzard 8e, Ch. 55, pp. 822, 831 and NICE NG236, Stroke rehabilitation in adults, recommendations 1.1.9, 1.1.10 and 1.1.13.",
+    "ref": "Hazzard 8e, Ch. 55, pp. 822, 831 and NICE NG236, Stroke rehabilitation in adults, recommendations 1.1.9, 1.1.10 and 1.1.13",
+    "images": [],
+    "topic": 36,
+    "law": false,
+    "chapter": "55",
+    "chapterTitle": "Rehabilitation",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Hazzard 8e and NICE NG236",
+      "locator": "Ch. 55, pp. 822, 831 and NICE NG236, Stroke rehabilitation in adults, recommendations 1.1.9, 1.1.10 and 1.1.13",
+      "outcome": "VERIFIED"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Her daughter can replace skilled visits.** Family assistance makes transfers feasible but does not replace any of the planned specialist therapy."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Independent meal preparation is needed.** Meal preparation can help determine whether a home visit is needed, and the visit has already confirmed safety."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". She needs independent transfers first.** Transfer with assistance is acceptable when appropriate help is reliably available in a safe home."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". She qualifies with unchanged therapy.** The safe transfer arrangements and immediate access to equivalent skilled therapy satisfy both parts of the pathway."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**Assisted bed-to-chair transfer is sufficient for early supported discharge in a safe environment. Specialist rehabilitation should continue without delay at the inpatient intensity.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Waiting until she prepares a meal independently confuses a reason to omit a home visit with a condition for discharge.\n\nReference · Hazzard 8e, Ch. 55, pp. 822, 831 and NICE NG236, Stroke rehabilitation in adults, recommendations 1.1.9, 1.1.10 and 1.1.13."
+      }
+    ]
+  },
+  {
+    "id": "mcq-d610cab663179720b481290d",
+    "sourceIndex": 7536,
+    "kind": "practice",
+    "q": "A 76-year-old stroke survivor with aphasia and fatigue manages three brief daily sessions but becomes exhausted beyond 90 minutes. Medical issues are stable and he agrees to continue. Which adjustment best maintains rehabilitation while respecting his tolerance?",
+    "o": [
+      "Use five shorter treatment days each week",
+      "Postpone therapy until endurance improves",
+      "Concentrate therapy into three days",
+      "Extend each day to the full three hours"
+    ],
+    "c": 0,
+    "accepted": [
+      0
+    ],
+    "t": "Hazzard",
+    "explanation": "**If the usual 3 hours daily are not feasible, continue offering needed therapies on at least 5 days each week. Adapt session length and timing to fatigue.**\n\n**A. Use five shorter treatment days each week.** His limited endurance calls for shorter visits while preserving access on at least 5 days.\n**B. Postpone therapy until endurance improves.** Inability to tolerate 3 hours does not justify interrupting all the therapy he currently tolerates.\n**C. Concentrate therapy into three days.** Reducing the number of days to three misses the minimum frequency even when total hours are reduced.\n**D. Extend each day to the full three hours.** The usual daily target must be individualized when fatigue prevents meaningful participation.\n\nTrap: Concentrating therapy into three days confuses tolerance of shorter sessions with the frequency of treatment offered.\n\nReference · Hazzard 8e, Ch. 55, p. 831 and NICE NG236, recommendations 1.2.15 to 1.2.20.",
+    "ref": "Hazzard 8e, Ch. 55, p. 831 and NICE NG236, recommendations 1.2.15 to 1.2.20",
+    "images": [],
+    "topic": 36,
+    "law": false,
+    "chapter": "55",
+    "chapterTitle": "Rehabilitation",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Hazzard 8e and NICE NG236",
+      "locator": "Ch. 55, p. 831 and NICE NG236, recommendations 1.2.15 to 1.2.20",
+      "outcome": "VERIFIED"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Use five shorter treatment days each week.** His limited endurance calls for shorter visits while preserving access on at least 5 days."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Postpone therapy until endurance improves.** Inability to tolerate 3 hours does not justify interrupting all the therapy he currently tolerates."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Concentrate therapy into three days.** Reducing the number of days to three misses the minimum frequency even when total hours are reduced."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Extend each day to the full three hours.** The usual daily target must be individualized when fatigue prevents meaningful participation."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**If the usual 3 hours daily are not feasible, continue offering needed therapies on at least 5 days each week. Adapt session length and timing to fatigue.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Concentrating therapy into three days confuses tolerance of shorter sessions with the frequency of treatment offered.\n\nReference · Hazzard 8e, Ch. 55, p. 831 and NICE NG236, recommendations 1.2.15 to 1.2.20."
+      }
+    ]
+  },
+  {
+    "id": "mcq-a299dfa1a095d02fd7fee969",
+    "sourceIndex": 7537,
+    "kind": "practice",
+    "q": "A 79-year-old man after right hemisphere stroke misses his left sleeve and strikes left doorframes. Visual fields are intact. A colored line at the left page edge improves target cancellation. Which strategy best transfers this response to dressing?",
+    "o": [
+      "Apply a translucent patch during practice",
+      "Cue scanning toward the neglected side",
+      "Rehearse steps using a memory diary",
+      "Begin exercises for visual field loss"
+    ],
+    "c": 1,
+    "accepted": [
+      1
+    ],
+    "t": "Hazzard",
+    "explanation": "**Omissions across personal and surrounding space with intact fields suggest visual inattention. Practice scanning toward the missed side during the activities themselves.**\n\n**A. Apply a translucent patch during practice.** Patching targets diplopia, whereas he consistently misses one side across several tasks.\n**B. Cue scanning toward the neglected side.** The cue that improved cancellation can guide a deliberate search for the missed sleeve during repeated dressing practice.\n**C. Rehearse steps using a memory diary.** A diary supports recall of a sequence, whereas his omissions follow one side of space across unrelated activities.\n**D. Begin exercises for visual field loss.** The indication is persistent hemianopia, whereas testing demonstrated intact fields in this patient.\n\nTrap: Eye movement therapy for field loss addresses a different visual deficit despite the similar complaint of missing objects.\n\nReference · Hazzard 8e, Ch. 55, pp. 825, 831 and NICE NG236, Stroke rehabilitation in adults, recommendations 1.5.3 to 1.5.6 and 1.8.2, and Canadian Stroke Best Practice Recommendations 2025, Part Two, section 8.",
+    "ref": "Hazzard 8e, Ch. 55, pp. 825, 831 and NICE NG236, Stroke rehabilitation in adults, recommendations 1.5.3 to 1.5.6 and 1.8.2, and Canadian Stroke Best Practice Recommendations 2025, Part Two, section 8",
+    "images": [],
+    "topic": 36,
+    "law": false,
+    "chapter": "55",
+    "chapterTitle": "Rehabilitation",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Hazzard 8e and NICE NG236",
+      "locator": "Ch. 55, pp. 825, 831 and NICE NG236, Stroke rehabilitation in adults, recommendations 1.5.3 to 1.5.6 and 1.8.2, and Canadian Stroke Best Practice Recommendations 2025, Part Two, section 8",
+      "outcome": "VERIFIED"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Apply a translucent patch during practice.** Patching targets diplopia, whereas he consistently misses one side across several tasks."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Cue scanning toward the neglected side.** The cue that improved cancellation can guide a deliberate search for the missed sleeve during repeated dressing practice."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Rehearse steps using a memory diary.** A diary supports recall of a sequence, whereas his omissions follow one side of space across unrelated activities."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Begin exercises for visual field loss.** The indication is persistent hemianopia, whereas testing demonstrated intact fields in this patient."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**Omissions across personal and surrounding space with intact fields suggest visual inattention. Practice scanning toward the missed side during the activities themselves.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Eye movement therapy for field loss addresses a different visual deficit despite the similar complaint of missing objects.\n\nReference · Hazzard 8e, Ch. 55, pp. 825, 831 and NICE NG236, Stroke rehabilitation in adults, recommendations 1.5.3 to 1.5.6 and 1.8.2, and Canadian Stroke Best Practice Recommendations 2025, Part Two, section 8."
+      }
+    ]
+  },
+  {
+    "id": "mcq-96c6542f0ceaff50b3d58829",
+    "sourceIndex": 7538,
+    "kind": "practice",
+    "q": "A 74-year-old woman with residual leg weakness five months after stroke can visit a therapist before continuing at home. Her daughter asks about using mirror therapy to supplement walking practice. What should the clinician recommend?",
+    "o": [
+      "Replace walking practice with mirrors",
+      "Restrict mirror therapy to arm deficits",
+      "Delay treatment until the seventh month",
+      "Begin mirror practice under supervision"
+    ],
+    "c": 3,
+    "accepted": [
+      3
+    ],
+    "t": "Hazzard",
+    "explanation": "**Mirror therapy can supplement rehabilitation for weakness of either limb. Start within 6 months and supervise initially.**\n\n**A. Replace walking practice with mirrors.** Mirror therapy is suggested as an adjunct to the rehabilitation program rather than a replacement.\n**B. Restrict mirror therapy to arm deficits.** The indication includes weakness of the lower limb as well as weakness of the arm.\n**C. Delay treatment until the seventh month.** The proposed delay would take her outside the recommended first 6 months after stroke.\n**D. Begin mirror practice under supervision.** Her lower limb weakness qualifies and month five remains within the 6-month starting window.\n\nTrap: Restricting mirror therapy to arm deficits overlooks a suitable lower limb indication within the starting window.\n\nReference · Hazzard 8e, Ch. 55, pp. 825, 831 and NICE NG236, recommendations 1.13.29 and 1.13.30.",
+    "ref": "Hazzard 8e, Ch. 55, pp. 825, 831 and NICE NG236, recommendations 1.13.29 and 1.13.30",
+    "images": [],
+    "topic": 36,
+    "law": false,
+    "chapter": "55",
+    "chapterTitle": "Rehabilitation",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Hazzard 8e and NICE NG236",
+      "locator": "Ch. 55, pp. 825, 831 and NICE NG236, recommendations 1.13.29 and 1.13.30",
+      "outcome": "VERIFIED"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Replace walking practice with mirrors.** Mirror therapy is suggested as an adjunct to the rehabilitation program rather than a replacement."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Restrict mirror therapy to arm deficits.** The indication includes weakness of the lower limb as well as weakness of the arm."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Delay treatment until the seventh month.** The proposed delay would take her outside the recommended first 6 months after stroke."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Begin mirror practice under supervision.** Her lower limb weakness qualifies and month five remains within the 6-month starting window."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**Mirror therapy can supplement rehabilitation for weakness of either limb. Start within 6 months and supervise initially.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Restricting mirror therapy to arm deficits overlooks a suitable lower limb indication within the starting window.\n\nReference · Hazzard 8e, Ch. 55, pp. 825, 831 and NICE NG236, recommendations 1.13.29 and 1.13.30."
+      }
+    ]
+  },
+  {
+    "id": "mcq-092b01622f9cfa79a6df814e",
+    "sourceIndex": 7539,
+    "kind": "practice",
+    "q": "After stroke a 71-year-old woman could contract her wrist extensors but not overcome resistance. Supervised electrical stimulation with grasp training improved strength. She can practice releasing a cup with help but cannot drink independently. Which interpretation applies?",
+    "o": [
+      "Voluntary contraction ends the trial",
+      "The combined trial merits continuation",
+      "Stimulation should replace task practice",
+      "Independent drinking is needed first"
+    ],
+    "c": 1,
+    "accepted": [
+      1
+    ],
+    "t": "Hazzard",
+    "explanation": "**Improvement in both strength and the ability to practice a functional task supports continuing the trial. Independent completion of the task is unnecessary at this stage.**\n\n**A. Voluntary contraction ends the trial.** A contraction without effective movement against resistance was the reason to consider the trial initially.\n**B. The combined trial merits continuation.** The increased force and new ability to rehearse cup release satisfy both continuation criteria.\n**C. Stimulation should replace task practice.** Stimulation for upper limb recovery is recommended in combination with functional training.\n**D. Independent drinking is needed first.** The functional criterion concerns improved ability to practice, which she has already demonstrated with assistance.\n\nTrap: Stopping stimulation until she can drink unaided sets a higher threshold than the required gain in task practice.\n\nReference · Hazzard 8e, Ch. 55, pp. 826, 831 and NICE NG236, Stroke rehabilitation in adults, recommendations 1.13.14 to 1.13.17, and Canadian Stroke Best Practice Recommendations 2025, Part Two, PDF p. 13.",
+    "ref": "Hazzard 8e, Ch. 55, pp. 826, 831 and NICE NG236, Stroke rehabilitation in adults, recommendations 1.13.14 to 1.13.17, and Canadian Stroke Best Practice Recommendations 2025, Part Two, PDF p. 13",
+    "images": [],
+    "topic": 36,
+    "law": false,
+    "chapter": "55",
+    "chapterTitle": "Rehabilitation",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Hazzard 8e and NICE NG236",
+      "locator": "Ch. 55, pp. 826, 831 and NICE NG236, Stroke rehabilitation in adults, recommendations 1.13.14 to 1.13.17, and Canadian Stroke Best Practice Recommendations 2025, Part Two, PDF p. 13",
+      "outcome": "VERIFIED"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Voluntary contraction ends the trial.** A contraction without effective movement against resistance was the reason to consider the trial initially."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". The combined trial merits continuation.** The increased force and new ability to rehearse cup release satisfy both continuation criteria."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Stimulation should replace task practice.** Stimulation for upper limb recovery is recommended in combination with functional training."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Independent drinking is needed first.** The functional criterion concerns improved ability to practice, which she has already demonstrated with assistance."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**Improvement in both strength and the ability to practice a functional task supports continuing the trial. Independent completion of the task is unnecessary at this stage.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Stopping stimulation until she can drink unaided sets a higher threshold than the required gain in task practice.\n\nReference · Hazzard 8e, Ch. 55, pp. 826, 831 and NICE NG236, Stroke rehabilitation in adults, recommendations 1.13.14 to 1.13.17, and Canadian Stroke Best Practice Recommendations 2025, Part Two, PDF p. 13."
+      }
+    ]
+  },
+  {
+    "id": "mcq-c677eb8db8473304e099a4d8",
+    "sourceIndex": 7540,
+    "kind": "practice",
+    "q": "An 82-year-old stroke survivor has a flaccid arm. At 85 degrees of passive shoulder abduction the scapula rotates upward but the humerus remains internally rotated. He is comfortable. What adjustment is needed before proceeding to 105 degrees?",
+    "o": [
+      "Increase scapular rotation alone",
+      "Continue if movement is painless",
+      "Externally rotate the upper limb",
+      "Return the upper arm to neutral"
+    ],
+    "c": 2,
+    "accepted": [
+      2
+    ],
+    "t": "Hazzard",
+    "explanation": "**Passive abduction beyond 90 degrees requires both upward scapular rotation and external humeral rotation. The second condition is missing.**\n\n**A. Increase scapular rotation alone.** More upward rotation cannot substitute for the separate humeral requirement above 90 degrees.\n**B. Continue if movement is painless.** A pain-free arc does not remove the positioning requirement once abduction exceeds 90 degrees.\n**C. Externally rotate the upper limb.** The shoulder blade is already rotating upward, so external humeral rotation supplies the remaining protection.\n**D. Return the upper arm to neutral.** Neutral alignment is useful for supported rest, but higher passive abduction requires lateral rotation.\n\nTrap: Returning the upper arm to neutral borrows the resting position and misses the requirement for movement beyond 90 degrees.\n\nReference · Hazzard 8e, Ch. 55, p. 831 and Canadian Stroke Best Practice Recommendations 2025, Part Two, section 2.1, PDF p. 24.",
+    "ref": "Hazzard 8e, Ch. 55, p. 831 and Canadian Stroke Best Practice Recommendations 2025, Part Two, section 2.1, PDF p. 24",
+    "images": [],
+    "topic": 36,
+    "law": false,
+    "chapter": "55",
+    "chapterTitle": "Rehabilitation",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Hazzard 8e and Canadian Stroke Best Practice Recommendations 2025",
+      "locator": "Ch. 55, p. 831 and Canadian Stroke Best Practice Recommendations 2025, Part Two, section 2.1, PDF p. 24",
+      "outcome": "VERIFIED"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Increase scapular rotation alone.** More upward rotation cannot substitute for the separate humeral requirement above 90 degrees."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Continue if movement is painless.** A pain-free arc does not remove the positioning requirement once abduction exceeds 90 degrees."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Externally rotate the upper limb.** The shoulder blade is already rotating upward, so external humeral rotation supplies the remaining protection."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Return the upper arm to neutral.** Neutral alignment is useful for supported rest, but higher passive abduction requires lateral rotation."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**Passive abduction beyond 90 degrees requires both upward scapular rotation and external humeral rotation. The second condition is missing.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Returning the upper arm to neutral borrows the resting position and misses the requirement for movement beyond 90 degrees.\n\nReference · Hazzard 8e, Ch. 55, p. 831 and Canadian Stroke Best Practice Recommendations 2025, Part Two, section 2.1, PDF p. 24."
+      }
+    ]
+  },
+  {
+    "id": "mcq-358204ced562a87cc3b81820",
+    "sourceIndex": 7541,
+    "kind": "practice",
+    "q": "After stroke a 79-year-old woman has regained voluntary shoulder movement. Alignment and tone are normal. Elevation is painful and ultrasonography shows an inflamed subacromial bursa. Which local treatment most directly targets the cause?",
+    "o": [
+      "Stimulation for flaccid weakness",
+      "Orthosis for joint separation",
+      "Steroid beneath the acromion",
+      "Intramuscular botulinum toxin"
+    ],
+    "c": 2,
+    "accepted": [
+      2
+    ],
+    "t": "Hazzard",
+    "explanation": "**Bursal inflammation makes a subacromial corticosteroid injection a targeted option. Treatments for flaccid subluxation or spasticity have different indications.**\n\n**A. Stimulation for flaccid weakness.** Voluntary movement has returned, so the specific indication of absent activation with low tone no longer applies.\n**B. Orthosis for joint separation.** Orthotic support addresses subluxation in the flaccid stage and the joint is aligned here.\n**C. Steroid beneath the acromion.** The scan localizes the abnormality to the bursa, a specific indication for considering this injection.\n**D. Intramuscular botulinum toxin.** Chemodenervation targets pain attributed to spasticity, which is unsupported by the tone examination.\n\nTrap: Botulinum toxin in the shoulder muscles may relieve pain from spasticity but does not target the demonstrated bursal inflammation.\n\nReference · Hazzard 8e, Ch. 55, p. 831 and Canadian Stroke Best Practice Recommendations 2025, Part Two, sections 2.1 and 2.3, PDF pp. 24 and 25.",
+    "ref": "Hazzard 8e, Ch. 55, p. 831 and Canadian Stroke Best Practice Recommendations 2025, Part Two, sections 2.1 and 2.3, PDF pp. 24 and 25",
+    "images": [],
+    "topic": 36,
+    "law": false,
+    "chapter": "55",
+    "chapterTitle": "Rehabilitation",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Hazzard 8e and Canadian Stroke Best Practice Recommendations 2025",
+      "locator": "Ch. 55, p. 831 and Canadian Stroke Best Practice Recommendations 2025, Part Two, sections 2.1 and 2.3, PDF pp. 24 and 25",
+      "outcome": "VERIFIED"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Stimulation for flaccid weakness.** Voluntary movement has returned, so the specific indication of absent activation with low tone no longer applies."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Orthosis for joint separation.** Orthotic support addresses subluxation in the flaccid stage and the joint is aligned here."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Steroid beneath the acromion.** The scan localizes the abnormality to the bursa, a specific indication for considering this injection."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Intramuscular botulinum toxin.** Chemodenervation targets pain attributed to spasticity, which is unsupported by the tone examination."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**Bursal inflammation makes a subacromial corticosteroid injection a targeted option. Treatments for flaccid subluxation or spasticity have different indications.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Botulinum toxin in the shoulder muscles may relieve pain from spasticity but does not target the demonstrated bursal inflammation.\n\nReference · Hazzard 8e, Ch. 55, p. 831 and Canadian Stroke Best Practice Recommendations 2025, Part Two, sections 2.1 and 2.3, PDF pp. 24 and 25."
+      }
+    ]
+  },
+  {
+    "id": "mcq-436c899e3720649337c99663",
+    "sourceIndex": 7542,
+    "kind": "practice",
+    "q": "A 76-year-old woman develops burning hand pain after stroke. Light touch hurts, the hand is swollen and warm, sweating is asymmetric and finger mobility is declining. Trauma and other local causes are excluded. Corticosteroids are safe for her. What is the best next step?",
+    "o": [
+      "Inject the shoulder bursa locally",
+      "Use elevation for dependent edema",
+      "Start gabapentin for central pain",
+      "Assess for early oral steroids"
+    ],
+    "c": 3,
+    "accepted": [
+      3
+    ],
+    "t": "Hazzard",
+    "explanation": "**Allodynia with temperature, sweating, swelling and movement abnormalities suggests complex regional pain syndrome. Early specialist assessment for a tapering oral corticosteroid course is appropriate.**\n\n**A. Inject the shoulder bursa locally.** Subacromial injection targets local bursal or cuff pathology and would miss the hand's autonomic changes.\n**B. Use elevation for dependent edema.** Elevation can help edema but does not account for the abnormal sweating and marked touch sensitivity.\n**C. Start gabapentin for central pain.** Burning pain fits a central syndrome but that diagnosis requires excluding other causes including the regional process suggested here.\n**D. Assess for early oral steroids.** The sensory, vascular and motor findings extend beyond simple edema and justify considering a short systemic course.\n\nTrap: Gabapentin for central poststroke pain is attractive because of the burning quality, but the regional temperature and sweating changes alter the diagnosis.\n\nReference · Hazzard 8e, Ch. 55, p. 831 and Canadian Stroke Best Practice Recommendations 2025, Part Two, sections 2.2 to 2.5 and 9, PDF pp. 25, 26 and 78.",
+    "ref": "Hazzard 8e, Ch. 55, p. 831 and Canadian Stroke Best Practice Recommendations 2025, Part Two, sections 2.2 to 2.5 and 9, PDF pp. 25, 26 and 78",
+    "images": [],
+    "topic": 36,
+    "law": false,
+    "chapter": "55",
+    "chapterTitle": "Rehabilitation",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Hazzard 8e and Canadian Stroke Best Practice Recommendations 2025",
+      "locator": "Ch. 55, p. 831 and Canadian Stroke Best Practice Recommendations 2025, Part Two, sections 2.2 to 2.5 and 9, PDF pp. 25, 26 and 78",
+      "outcome": "VERIFIED"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Inject the shoulder bursa locally.** Subacromial injection targets local bursal or cuff pathology and would miss the hand's autonomic changes."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Use elevation for dependent edema.** Elevation can help edema but does not account for the abnormal sweating and marked touch sensitivity."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Start gabapentin for central pain.** Burning pain fits a central syndrome but that diagnosis requires excluding other causes including the regional process suggested here."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Assess for early oral steroids.** The sensory, vascular and motor findings extend beyond simple edema and justify considering a short systemic course."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**Allodynia with temperature, sweating, swelling and movement abnormalities suggests complex regional pain syndrome. Early specialist assessment for a tapering oral corticosteroid course is appropriate.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Gabapentin for central poststroke pain is attractive because of the burning quality, but the regional temperature and sweating changes alter the diagnosis.\n\nReference · Hazzard 8e, Ch. 55, p. 831 and Canadian Stroke Best Practice Recommendations 2025, Part Two, sections 2.2 to 2.5 and 9, PDF pp. 25, 26 and 78."
+      }
+    ]
+  },
+  {
+    "id": "mcq-0c7572bec4ab66d8216e7a24",
+    "sourceIndex": 7543,
+    "kind": "practice",
+    "q": "A 74-year-old stroke survivor regained access to his palm for washing after botulinum toxin injections for focal flexor spasticity. Ten weeks later hygiene is becoming difficult again. Which advice applies at this visit?",
+    "o": [
+      "Retreatment should await three months",
+      "Recurrent tightness warrants reinjection now",
+      "Loss of benefit establishes treatment failure",
+      "Oral baclofen is preferred for focal disease"
+    ],
+    "c": 0,
+    "accepted": [
+      0
+    ],
+    "t": "Hazzard",
+    "explanation": "**The prior functional benefit supports considering another injection, but intervals should be at least 3 months. Review positioning and stretching while waiting.**\n\n**A. Retreatment should await three months.** The response supports retreatment once the 3-month minimum interval has elapsed.\n**B. Recurrent tightness warrants reinjection now.** The return of symptoms at 10 weeks does not shorten the minimum 3-month interval.\n**C. Loss of benefit establishes treatment failure.** Temporary benefit that achieved a hygiene goal differs from failure to respond to treatment.\n**D. Oral baclofen is preferred for focal disease.** Oral therapy is more applicable to generalized spasticity and can cause fatigue or drowsiness.\n\nTrap: Recurrent tightness warrants review, but reinjection now would shorten the recommended interval.\n\nReference · Hazzard 8e, Ch. 55, p. 831 and NICE NG236, recommendations 1.15.2 to 1.15.8, and Canadian Stroke Best Practice Recommendations 2025, Part Two, section 3.1.",
+    "ref": "Hazzard 8e, Ch. 55, p. 831 and NICE NG236, recommendations 1.15.2 to 1.15.8, and Canadian Stroke Best Practice Recommendations 2025, Part Two, section 3.1",
+    "images": [],
+    "topic": 36,
+    "law": false,
+    "chapter": "55",
+    "chapterTitle": "Rehabilitation",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Hazzard 8e and NICE NG236",
+      "locator": "Ch. 55, p. 831 and NICE NG236, recommendations 1.15.2 to 1.15.8, and Canadian Stroke Best Practice Recommendations 2025, Part Two, section 3.1",
+      "outcome": "VERIFIED"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Retreatment should await three months.** The response supports retreatment once the 3-month minimum interval has elapsed."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Recurrent tightness warrants reinjection now.** The return of symptoms at 10 weeks does not shorten the minimum 3-month interval."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Loss of benefit establishes treatment failure.** Temporary benefit that achieved a hygiene goal differs from failure to respond to treatment."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Oral baclofen is preferred for focal disease.** Oral therapy is more applicable to generalized spasticity and can cause fatigue or drowsiness."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**The prior functional benefit supports considering another injection, but intervals should be at least 3 months. Review positioning and stretching while waiting.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Recurrent tightness warrants review, but reinjection now would shorten the recommended interval.\n\nReference · Hazzard 8e, Ch. 55, p. 831 and NICE NG236, recommendations 1.15.2 to 1.15.8, and Canadian Stroke Best Practice Recommendations 2025, Part Two, section 3.1."
+      }
+    ]
+  },
+  {
+    "id": "mcq-488332877112c75a8b857221",
+    "sourceIndex": 7544,
+    "kind": "practice",
+    "q": "A 78-year-old man after stroke relies on knee extensor tone during transfers. Painful constipation accompanied a recent increase in tone. He is sleepy on oral antispastic therapy. Which interpretation should guide management?",
+    "o": [
+      "Pump therapy is indicated now",
+      "Higher oral dosing takes priority",
+      "A bowel trigger merits attention",
+      "Normalizing tone should help standing"
+    ],
+    "c": 2,
+    "accepted": [
+      2
+    ],
+    "t": "Hazzard",
+    "explanation": "**Constipation can aggravate spasticity and extensor tone can assist weight bearing. Address the trigger and reassess transfers before escalating treatment.**\n\n**A. Pump therapy is indicated now.** Pump therapy is reserved for severe chronic refractory spasticity, whereas this change is recent and has a reversible trigger.\n**B. Higher oral dosing takes priority.** Additional systemic treatment risks worsening the drowsiness that already complicates his rehabilitation.\n**C. A bowel trigger merits attention.** Removing a noxious stimulus may relieve the new increase while preserving a useful contribution to transfers.\n**D. Normalizing tone should help standing.** Weakening the muscles whose tone supports standing may undermine his ability to bear weight.\n\nTrap: Injecting the knee extensors to normalize tone could improve the examination while worsening the transfer that matters to him.\n\nReference · Hazzard 8e, Ch. 55, p. 831 and Canadian Stroke Best Practice Recommendations 2025, Part Two, sections 3.0 to 3.2, PDF pp. 32 and 33.",
+    "ref": "Hazzard 8e, Ch. 55, p. 831 and Canadian Stroke Best Practice Recommendations 2025, Part Two, sections 3.0 to 3.2, PDF pp. 32 and 33",
+    "images": [],
+    "topic": 36,
+    "law": false,
+    "chapter": "55",
+    "chapterTitle": "Rehabilitation",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Hazzard 8e and Canadian Stroke Best Practice Recommendations 2025",
+      "locator": "Ch. 55, p. 831 and Canadian Stroke Best Practice Recommendations 2025, Part Two, sections 3.0 to 3.2, PDF pp. 32 and 33",
+      "outcome": "VERIFIED"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Pump therapy is indicated now.** Pump therapy is reserved for severe chronic refractory spasticity, whereas this change is recent and has a reversible trigger."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Higher oral dosing takes priority.** Additional systemic treatment risks worsening the drowsiness that already complicates his rehabilitation."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". A bowel trigger merits attention.** Removing a noxious stimulus may relieve the new increase while preserving a useful contribution to transfers."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Normalizing tone should help standing.** Weakening the muscles whose tone supports standing may undermine his ability to bear weight."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**Constipation can aggravate spasticity and extensor tone can assist weight bearing. Address the trigger and reassess transfers before escalating treatment.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Injecting the knee extensors to normalize tone could improve the examination while worsening the transfer that matters to him.\n\nReference · Hazzard 8e, Ch. 55, p. 831 and Canadian Stroke Best Practice Recommendations 2025, Part Two, sections 3.0 to 3.2, PDF pp. 32 and 33."
+      }
+    ]
+  },
+  {
+    "id": "mcq-2d619e53c8421324d0d3abdb",
+    "sourceIndex": 7545,
+    "kind": "practice",
+    "q": "A 72-year-old man after stroke drags his toes and his knee buckles when his heel lands. Which phases should trigger functional stimulation of the anterior tibialis and quadriceps, respectively?",
+    "o": [
+      "Push-off then mid-swing",
+      "Swing then heel strike",
+      "Swing then push-off",
+      "Heel strike then swing"
+    ],
+    "c": 1,
+    "accepted": [
+      1
+    ],
+    "t": "Hazzard",
+    "explanation": "**Activating the anterior tibialis during swing helps the toes clear the floor. Quadriceps activation at heel strike addresses knee collapse during loading.**\n\n**A. Push-off then mid-swing.** This schedule places quadriceps activation before loading and misses the critical instant of heel contact.\n**B. Swing then heel strike.** The first activation targets foot drop and the second supports the knee as weight transfers onto the limb.\n**C. Swing then push-off.** Foot clearance is addressed but knee support is required at heel strike rather than toe-off.\n**D. Heel strike then swing.** The muscle order is reversed and misses dorsiflexion when the toes need to clear the floor.\n\nTrap: Push-off then mid-swing places quadriceps activation too early to support the knee when the heel lands.\n\nReference · Hazzard 8e, Ch. 55, pp. 826, 831 and Canadian Stroke Best Practice Recommendations 2025, Part Two, section 4.1, and NICE NG236, recommendation 1.13.25.",
+    "ref": "Hazzard 8e, Ch. 55, pp. 826, 831 and Canadian Stroke Best Practice Recommendations 2025, Part Two, section 4.1, and NICE NG236, recommendation 1.13.25",
+    "images": [],
+    "topic": 36,
+    "law": false,
+    "chapter": "55",
+    "chapterTitle": "Rehabilitation",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Hazzard 8e and Canadian Stroke Best Practice Recommendations 2025",
+      "locator": "Ch. 55, pp. 826, 831 and Canadian Stroke Best Practice Recommendations 2025, Part Two, section 4.1, and NICE NG236, recommendation 1.13.25",
+      "outcome": "VERIFIED"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Push-off then mid-swing.** This schedule places quadriceps activation before loading and misses the critical instant of heel contact."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Swing then heel strike.** The first activation targets foot drop and the second supports the knee as weight transfers onto the limb."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Swing then push-off.** Foot clearance is addressed but knee support is required at heel strike rather than toe-off."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Heel strike then swing.** The muscle order is reversed and misses dorsiflexion when the toes need to clear the floor."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**Activating the anterior tibialis during swing helps the toes clear the floor. Quadriceps activation at heel strike addresses knee collapse during loading.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Push-off then mid-swing places quadriceps activation too early to support the knee when the heel lands.\n\nReference · Hazzard 8e, Ch. 55, pp. 826, 831 and Canadian Stroke Best Practice Recommendations 2025, Part Two, section 4.1, and NICE NG236, recommendation 1.13.25."
+      }
+    ]
+  },
+  {
+    "id": "mcq-7c0c0d3de4d83e9a34879740",
+    "sourceIndex": 7546,
+    "kind": "practice",
+    "q": "A 77-year-old woman after stroke clears her toes but her knee hyperextends during loading. A brace improves walking speed and comfort. Hand weakness prevents independent fitting. Her husband can help daily. Which statement applies?",
+    "o": [
+      "Toe drag is a prerequisite",
+      "Training a helper permits use",
+      "Resting alignment establishes efficacy",
+      "Independent application is required"
+    ],
+    "c": 1,
+    "accepted": [
+      1
+    ],
+    "t": "Hazzard",
+    "explanation": "**Failure of stance control can justify an ankle–foot orthosis even when swing clearance is intact. Reliable help with fitting can compensate for hand weakness.**\n\n**A. Toe drag is a prerequisite.** Failure of knee control during stance is a separate indication from impaired swing clearance.\n**B. Training a helper permits use.** Available help permits application and follow-up should assess comfort, speed and ease of walking.\n**C. Resting alignment establishes efficacy.** The key functional outcomes include walking speed and ease as well as comfort during use.\n**D. Independent application is required.** Independent fitting is unnecessary when the required assistance can be provided reliably.\n\nTrap: Reserving the brace for toe drag overlooks the separate indication of knee hyperextension during loading.\n\nReference · Hazzard 8e, Ch. 55, pp. 825, 826 and NICE NG236, Stroke rehabilitation in adults, recommendations 1.13.25 to 1.13.28, and Canadian Stroke Best Practice Recommendations 2025, Part Two, section 4.1.",
+    "ref": "Hazzard 8e, Ch. 55, pp. 825, 826 and NICE NG236, Stroke rehabilitation in adults, recommendations 1.13.25 to 1.13.28, and Canadian Stroke Best Practice Recommendations 2025, Part Two, section 4.1",
+    "images": [],
+    "topic": 36,
+    "law": false,
+    "chapter": "55",
+    "chapterTitle": "Rehabilitation",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Hazzard 8e and NICE NG236",
+      "locator": "Ch. 55, pp. 825, 826 and NICE NG236, Stroke rehabilitation in adults, recommendations 1.13.25 to 1.13.28, and Canadian Stroke Best Practice Recommendations 2025, Part Two, section 4.1",
+      "outcome": "VERIFIED"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Toe drag is a prerequisite.** Failure of knee control during stance is a separate indication from impaired swing clearance."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Training a helper permits use.** Available help permits application and follow-up should assess comfort, speed and ease of walking."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Resting alignment establishes efficacy.** The key functional outcomes include walking speed and ease as well as comfort during use."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Independent application is required.** Independent fitting is unnecessary when the required assistance can be provided reliably."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**Failure of stance control can justify an ankle–foot orthosis even when swing clearance is intact. Reliable help with fitting can compensate for hand weakness.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Reserving the brace for toe drag overlooks the separate indication of knee hyperextension during loading.\n\nReference · Hazzard 8e, Ch. 55, pp. 825, 826 and NICE NG236, Stroke rehabilitation in adults, recommendations 1.13.25 to 1.13.28, and Canadian Stroke Best Practice Recommendations 2025, Part Two, section 4.1."
+      }
+    ]
+  },
+  {
+    "id": "mcq-514731a41fb023c273884238",
+    "sourceIndex": 7547,
+    "kind": "practice",
+    "q": "A 74-year-old stroke survivor is medically stable. After a clinical assessment, his physiotherapist plans low-intensity aerobic exercise at 35% of predicted heart rate reserve. Which screening strategy fits that target?",
+    "o": [
+      "Consider a monitored submaximal test",
+      "Require a maximal effort before training",
+      "Monitor symptoms and pulse alone during testing",
+      "Use resting observations instead of exertion"
+    ],
+    "c": 0,
+    "accepted": [
+      0
+    ],
+    "t": "Hazzard",
+    "explanation": "**For planned light training below 40% of predicted heart rate reserve, a monitored submaximal exercise test can be considered. Track symptoms, pulse, pressure and perceived exertion.**\n\n**A. Consider a monitored submaximal test.** His intended intensity of 35% fits the light training criterion below 40% of predicted reserve.\n**B. Require a maximal effort before training.** A submaximal assessment can be considered for this light target below 40% of reserve.\n**C. Monitor symptoms and pulse alone during testing.** Blood pressure and perceived exertion are also part of the screening assessment.\n**D. Use resting observations instead of exertion.** Resting measurements cannot provide the clinical responses and perceived exertion observed during exercise screening.\n\nTrap: Requiring maximal effort before training overlooks the option of submaximal testing when the planned intensity is light.\n\nReference · Hazzard 8e, Ch. 55, pp. 824, 831 and Canadian Stroke Best Practice Recommendations 2025, Part Two, section 4.4, PDF pp. 41–42.",
+    "ref": "Hazzard 8e, Ch. 55, pp. 824, 831 and Canadian Stroke Best Practice Recommendations 2025, Part Two, section 4.4, PDF pp. 41–42",
+    "images": [],
+    "topic": 36,
+    "law": false,
+    "chapter": "55",
+    "chapterTitle": "Rehabilitation",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Hazzard 8e and Canadian Stroke Best Practice Recommendations 2025",
+      "locator": "Ch. 55, pp. 824, 831 and Canadian Stroke Best Practice Recommendations 2025, Part Two, section 4.4, PDF pp. 41–42",
+      "outcome": "VERIFIED"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Consider a monitored submaximal test.** His intended intensity of 35% fits the light training criterion below 40% of predicted reserve."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Require a maximal effort before training.** A submaximal assessment can be considered for this light target below 40% of reserve."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Monitor symptoms and pulse alone during testing.** Blood pressure and perceived exertion are also part of the screening assessment."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Use resting observations instead of exertion.** Resting measurements cannot provide the clinical responses and perceived exertion observed during exercise screening."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**For planned light training below 40% of predicted heart rate reserve, a monitored submaximal exercise test can be considered. Track symptoms, pulse, pressure and perceived exertion.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Requiring maximal effort before training overlooks the option of submaximal testing when the planned intensity is light.\n\nReference · Hazzard 8e, Ch. 55, pp. 824, 831 and Canadian Stroke Best Practice Recommendations 2025, Part Two, section 4.4, PDF pp. 41–42."
+      }
+    ]
+  },
+  {
+    "id": "mcq-cced8de75504ff464b30e5f6",
+    "sourceIndex": 7548,
+    "kind": "practice",
+    "q": "A 79-year-old woman with unsafe swallowing after stroke has received nasogastric feeding for 24 days. Two dislodgments interrupted nutrition. She wants restorative care and needs at least three more weeks of enteral support. Which statement supports offering gastrostomy now?",
+    "o": [
+      "The elapsed duration already qualifies",
+      "The projected total duration qualifies",
+      "The remaining duration alone qualifies",
+      "Unsafe swallowing determines access"
+    ],
+    "c": 1,
+    "accepted": [
+      1
+    ],
+    "t": "Hazzard",
+    "explanation": "**A projected enteral feeding requirement of 4 weeks or longer supports gastrostomy to reduce interruptions. The anticipated total duration already crosses that threshold.**\n\n**A. The elapsed duration already qualifies.** At 24 days she is still short of four weeks if only elapsed time is counted.\n**B. The projected total duration qualifies.** The 24 days already completed plus the additional three weeks exceed the threshold of 4 weeks.\n**C. The remaining duration alone qualifies.** Three additional weeks alone fall short of four weeks but the earlier treatment is also relevant.\n**D. Unsafe swallowing determines access.** Unsafe swallowing supports enteral nutrition while its expected duration guides the choice of access.\n\nTrap: The estimated remaining period of tube feeding is shorter than four weeks but excluding the time already treated understates the need.\n\nReference · Hazzard 8e, Ch. 55, pp. 823, 831 and Canadian Stroke Best Practice Recommendations 2025, Part Two, section 6.1, PDF p. 59.",
+    "ref": "Hazzard 8e, Ch. 55, pp. 823, 831 and Canadian Stroke Best Practice Recommendations 2025, Part Two, section 6.1, PDF p. 59",
+    "images": [],
+    "topic": 36,
+    "law": false,
+    "chapter": "55",
+    "chapterTitle": "Rehabilitation",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Hazzard 8e and Canadian Stroke Best Practice Recommendations 2025",
+      "locator": "Ch. 55, pp. 823, 831 and Canadian Stroke Best Practice Recommendations 2025, Part Two, section 6.1, PDF p. 59",
+      "outcome": "VERIFIED"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". The elapsed duration already qualifies.** At 24 days she is still short of four weeks if only elapsed time is counted."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". The projected total duration qualifies.** The 24 days already completed plus the additional three weeks exceed the threshold of 4 weeks."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". The remaining duration alone qualifies.** Three additional weeks alone fall short of four weeks but the earlier treatment is also relevant."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Unsafe swallowing determines access.** Unsafe swallowing supports enteral nutrition while its expected duration guides the choice of access."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**A projected enteral feeding requirement of 4 weeks or longer supports gastrostomy to reduce interruptions. The anticipated total duration already crosses that threshold.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: The estimated remaining period of tube feeding is shorter than four weeks but excluding the time already treated understates the need.\n\nReference · Hazzard 8e, Ch. 55, pp. 823, 831 and Canadian Stroke Best Practice Recommendations 2025, Part Two, section 6.1, PDF p. 59."
+      }
+    ]
+  },
+  {
+    "id": "mcq-64db346929919698e69ae1c1",
+    "sourceIndex": 7549,
+    "kind": "practice",
+    "q": "A 76-year-old man after stroke can take a modified diet but repeatedly coughs when swallowing tablets. Some prescriptions are temporary and others remain essential. The team is reassessing swallowing. How should medication administration change now?",
+    "o": [
+      "Withhold tablets until swallowing improves",
+      "Convert each prescription to a liquid first",
+      "Continue tablets alongside the modified diet",
+      "Review necessity and adapt ongoing treatment"
+    ],
+    "c": 3,
+    "accepted": [
+      3
+    ],
+    "t": "Hazzard",
+    "explanation": "**Review whether each medicine remains necessary. For essential treatment, change the formulation or route when tablets cannot be swallowed safely.**\n\n**A. Withhold tablets until swallowing improves.** Delaying essential treatment misses the opportunity to change route while swallowing is reassessed.\n**B. Convert each prescription to a liquid first.** This bypasses the initial review of whether each medicine is needed and assumes the same formulation suits every drug.\n**C. Continue tablets alongside the modified diet.** Tolerance of modified meals does not establish that swallowing tablets is safe.\n**D. Review necessity and adapt ongoing treatment.** The swallowing problem requires a suitable formulation or alternative route for medicines still needed.\n\nTrap: Converting each prescription to a liquid first changes formulation but omits the prior decision about continued need.\n\nReference · Hazzard 8e, Ch. 55, pp. 823, 831 and NICE NG236, recommendations 1.11.3, 1.11.4 and 1.11.8.",
+    "ref": "Hazzard 8e, Ch. 55, pp. 823, 831 and NICE NG236, recommendations 1.11.3, 1.11.4 and 1.11.8",
+    "images": [],
+    "topic": 36,
+    "law": false,
+    "chapter": "55",
+    "chapterTitle": "Rehabilitation",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Hazzard 8e and NICE NG236",
+      "locator": "Ch. 55, pp. 823, 831 and NICE NG236, recommendations 1.11.3, 1.11.4 and 1.11.8",
+      "outcome": "VERIFIED"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Withhold tablets until swallowing improves.** Delaying essential treatment misses the opportunity to change route while swallowing is reassessed."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Convert each prescription to a liquid first.** This bypasses the initial review of whether each medicine is needed and assumes the same formulation suits every drug."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Continue tablets alongside the modified diet.** Tolerance of modified meals does not establish that swallowing tablets is safe."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Review necessity and adapt ongoing treatment.** The swallowing problem requires a suitable formulation or alternative route for medicines still needed."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**Review whether each medicine remains necessary. For essential treatment, change the formulation or route when tablets cannot be swallowed safely.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Converting each prescription to a liquid first changes formulation but omits the prior decision about continued need.\n\nReference · Hazzard 8e, Ch. 55, pp. 823, 831 and NICE NG236, recommendations 1.11.3, 1.11.4 and 1.11.8."
+      }
+    ]
+  },
+  {
+    "id": "mcq-1fbcb602f560b99a272348c4",
+    "sourceIndex": 7550,
+    "kind": "practice",
+    "q": "An 81-year-old stroke survivor can eat modified meals safely with a helper guiding her hand. She struggles to brush her teeth. Which plan reduces pneumonia risk while preserving participation?",
+    "o": [
+      "Guide feeding, assist brushing each evening",
+      "Guide feeding, assist brushing twice daily",
+      "Guide feeding, leave brushing unsupervised",
+      "Take over feeding, assist brushing twice daily"
+    ],
+    "c": 1,
+    "accepted": [
+      1
+    ],
+    "t": "Hazzard",
+    "explanation": "**Encourage assisted self-feeding when safe and arrange supervised oral hygiene at least twice daily. These measures address complementary aspects of aspiration risk.**\n\n**A. Guide feeding, assist brushing each evening.** Guided feeding is appropriate but once-daily cleaning is below the recommended frequency.\n**B. Guide feeding, assist brushing twice daily.** Guided self-feeding preserves participation. Assisted cleaning twice daily meets the oral care minimum.\n**C. Guide feeding, leave brushing unsupervised.** The frequency fits but her difficulty performing oral care calls for supervision or direct assistance.\n**D. Take over feeding, assist brushing twice daily.** The oral care schedule fits, but taking over each spoonful misses her demonstrated ability to contribute safely.\n\nTrap: Leaving brushing unsupervised preserves participation but overlooks her demonstrated difficulty with oral care.\n\nReference · Hazzard 8e, Ch. 55, pp. 823, 831 and Canadian Stroke Best Practice Recommendations 2025, Part Two, section 6, PDF pp. 59–60, and NICE NG236, recommendations 1.10.2 to 1.11.8.",
+    "ref": "Hazzard 8e, Ch. 55, pp. 823, 831 and Canadian Stroke Best Practice Recommendations 2025, Part Two, section 6, PDF pp. 59–60, and NICE NG236, recommendations 1.10.2 to 1.11.8",
+    "images": [],
+    "topic": 36,
+    "law": false,
+    "chapter": "55",
+    "chapterTitle": "Rehabilitation",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Hazzard 8e and Canadian Stroke Best Practice Recommendations 2025",
+      "locator": "Ch. 55, pp. 823, 831 and Canadian Stroke Best Practice Recommendations 2025, Part Two, section 6, PDF pp. 59–60, and NICE NG236, recommendations 1.10.2 to 1.11.8",
+      "outcome": "VERIFIED"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Guide feeding, assist brushing each evening.** Guided feeding is appropriate but once-daily cleaning is below the recommended frequency."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Guide feeding, assist brushing twice daily.** Guided self-feeding preserves participation. Assisted cleaning twice daily meets the oral care minimum."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Guide feeding, leave brushing unsupervised.** The frequency fits but her difficulty performing oral care calls for supervision or direct assistance."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Take over feeding, assist brushing twice daily.** The oral care schedule fits, but taking over each spoonful misses her demonstrated ability to contribute safely."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**Encourage assisted self-feeding when safe and arrange supervised oral hygiene at least twice daily. These measures address complementary aspects of aspiration risk.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Leaving brushing unsupervised preserves participation but overlooks her demonstrated difficulty with oral care.\n\nReference · Hazzard 8e, Ch. 55, pp. 823, 831 and Canadian Stroke Best Practice Recommendations 2025, Part Two, section 6, PDF pp. 59–60, and NICE NG236, recommendations 1.10.2 to 1.11.8."
+      }
+    ]
+  },
+  {
+    "id": "mcq-072b59baab204ab328efd569",
+    "sourceIndex": 7551,
+    "kind": "practice",
+    "q": "An 80-year-old stroke survivor has frequent small voids, hesitancy and leakage. Two scans confirm substantial residual urine after voiding. Constipation has persisted for 18 days. Infection is unlikely. Which step addresses a reversible contributor before treating frequency?",
+    "o": [
+      "Restore continuous drainage",
+      "Start an anticholinergic",
+      "Use scheduled toileting alone",
+      "Check for fecal impaction"
+    ],
+    "c": 3,
+    "accepted": [
+      3
+    ],
+    "t": "Hazzard",
+    "explanation": "**Retention can present with leakage after stroke. Assess for stool impaction and arrange individualized bowel management because the constipation has persisted beyond two weeks.**\n\n**A. Restore continuous drainage.** Routine indwelling catheterization carries infection risk and would not address the suspected bowel contributor.\n**B. Start an anticholinergic.** Urgency treatment would bypass the demonstrated emptying problem and the search for an aggravating factor.\n**C. Use scheduled toileting alone.** Timed voiding can reduce incontinence episodes but does not evaluate the repeated evidence of retention.\n**D. Check for fecal impaction.** Retention warrants a search for constipation or impaction. At 18 days his symptoms also meet the threshold for a structured bowel assessment.\n\nTrap: Scheduled toileting may improve access to care, but substantial residuals require assessment of emptying and its aggravating factors.\n\nReference · Hazzard 8e, Ch. 55, p. 831 and Canadian Stroke Best Practice Recommendations 2025, Part Two, sections 10.1.2 and 10.2.2, PDF pp. 82–83.",
+    "ref": "Hazzard 8e, Ch. 55, p. 831 and Canadian Stroke Best Practice Recommendations 2025, Part Two, sections 10.1.2 and 10.2.2, PDF pp. 82–83",
+    "images": [],
+    "topic": 36,
+    "law": false,
+    "chapter": "55",
+    "chapterTitle": "Rehabilitation",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Hazzard 8e and Canadian Stroke Best Practice Recommendations 2025",
+      "locator": "Ch. 55, p. 831 and Canadian Stroke Best Practice Recommendations 2025, Part Two, sections 10.1.2 and 10.2.2, PDF pp. 82–83",
+      "outcome": "VERIFIED"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Restore continuous drainage.** Routine indwelling catheterization carries infection risk and would not address the suspected bowel contributor."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Start an anticholinergic.** Urgency treatment would bypass the demonstrated emptying problem and the search for an aggravating factor."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Use scheduled toileting alone.** Timed voiding can reduce incontinence episodes but does not evaluate the repeated evidence of retention."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Check for fecal impaction.** Retention warrants a search for constipation or impaction. At 18 days his symptoms also meet the threshold for a structured bowel assessment."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**Retention can present with leakage after stroke. Assess for stool impaction and arrange individualized bowel management because the constipation has persisted beyond two weeks.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Scheduled toileting may improve access to care, but substantial residuals require assessment of emptying and its aggravating factors.\n\nReference · Hazzard 8e, Ch. 55, p. 831 and Canadian Stroke Best Practice Recommendations 2025, Part Two, sections 10.1.2 and 10.2.2, PDF pp. 82–83."
+      }
+    ]
+  },
+  {
+    "id": "mcq-016ba95243f25437f3561de9",
+    "sourceIndex": 7552,
+    "kind": "practice",
+    "q": "A 76-year-old with painful left knee osteoarthritis needs intermittent unloading but can balance with one hand. Her stairs cannot accommodate a broad base. Which prescription best combines load transmission through the shaft with the correct hand?",
+    "o": [
+      "Right-sided offset cane",
+      "Right-sided broad quad cane",
+      "Left-sided offset cane",
+      "Right-sided straight cane"
+    ],
+    "c": 0,
+    "accepted": [
+      0
+    ],
+    "t": "Hazzard",
+    "explanation": "**An offset cane transmits load directly down its shaft. Holding it on the right helps unload the painful left knee.**\n\n**A. Right-sided offset cane.** The offset grip suits intermittent weight support and the contralateral hand unloads her left side.\n**B. Right-sided broad quad cane.** The wider base increases stability but all four tips must fit on a step for secure use.\n**C. Left-sided offset cane.** The handle suits intermittent loading but using the affected side can restrict normal hip and knee motion.\n**D. Right-sided straight cane.** The conventional curved grip places the line of loading behind the shaft, reducing support despite correct laterality.\n\nTrap: The left-sided offset cane looks mechanically supportive, but placing it beside the painful knee compromises the gait pattern.\n\nReference · Hazzard 8e, Ch. 55, pp. 827, 828 and Mobility Assistive Device Use in Older Adults, Am Fam Physician 2021, pp. 739–740 and Bradley and Hernandez, Am Fam Physician 2011, p. 406.",
+    "ref": "Hazzard 8e, Ch. 55, pp. 827, 828 and Mobility Assistive Device Use in Older Adults, Am Fam Physician 2021, pp. 739–740 and Bradley and Hernandez, Am Fam Physician 2011, p. 406",
+    "images": [],
+    "topic": 36,
+    "law": false,
+    "chapter": "55",
+    "chapterTitle": "Rehabilitation",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Hazzard 8e and Mobility Assistive Device Use in Older Adults",
+      "locator": "Ch. 55, pp. 827, 828 and Mobility Assistive Device Use in Older Adults, Am Fam Physician 2021, pp. 739–740 and Bradley and Hernandez, Am Fam Physician 2011, p. 406",
+      "outcome": "VERIFIED"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Right-sided offset cane.** The offset grip suits intermittent weight support and the contralateral hand unloads her left side."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Right-sided broad quad cane.** The wider base increases stability but all four tips must fit on a step for secure use."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Left-sided offset cane.** The handle suits intermittent loading but using the affected side can restrict normal hip and knee motion."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Right-sided straight cane.** The conventional curved grip places the line of loading behind the shaft, reducing support despite correct laterality."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**An offset cane transmits load directly down its shaft. Holding it on the right helps unload the painful left knee.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: The left-sided offset cane looks mechanically supportive, but placing it beside the painful knee compromises the gait pattern.\n\nReference · Hazzard 8e, Ch. 55, pp. 827, 828 and Mobility Assistive Device Use in Older Adults, Am Fam Physician 2021, pp. 739–740 and Bradley and Hernandez, Am Fam Physician 2011, p. 406."
+      }
+    ]
+  },
+  {
+    "id": "mcq-36d1ab9f95bb5af2bb837f7a",
+    "sourceIndex": 7553,
+    "kind": "practice",
+    "q": "An 82-year-old rests her right hand on a cane for left hip pain. Standing upright, she finds the handle above her wrist crease and her elbow flexed 42 degrees. She advances the cane with her right leg. Which correction should the therapist teach?",
+    "o": [
+      "Keep the height, advance with the left leg",
+      "Lower it, advance with the right leg",
+      "Raise it, advance with the right leg",
+      "Lower it, advance with the left leg"
+    ],
+    "c": 3,
+    "accepted": [
+      3
+    ],
+    "t": "Hazzard",
+    "explanation": "**Lower the handle to wrist level for 20 to 30 degrees of elbow flexion. Advance the cane with the affected left leg.**\n\n**A. Keep the height, advance with the left leg.** The timing fits but the handle should reach the wrist crease with the arm hanging freely.\n**B. Lower it, advance with the right leg.** The lower grip corrects reach but the cane should accompany the painful limb, opposite the holding hand.\n**C. Raise it, advance with the right leg.** The grip already exceeds wrist height and further elevation would move away from the fitting target.\n**D. Lower it, advance with the left leg.** Elbow flexion of 42 degrees exceeds the usual 20 to 30 degrees. Moving the cane with the left leg permits unloading.\n\nTrap: Lowering the grip while advancing with the right leg corrects height but preserves the original timing error.\n\nReference · Hazzard 8e, Ch. 55, p. 827 and Mobility Assistive Device Use in Older Adults, Am Fam Physician 2021, pp. 739 and Bradley and Hernandez, Am Fam Physician 2011, pp. 409–410.",
+    "ref": "Hazzard 8e, Ch. 55, p. 827 and Mobility Assistive Device Use in Older Adults, Am Fam Physician 2021, pp. 739 and Bradley and Hernandez, Am Fam Physician 2011, pp. 409–410",
+    "images": [],
+    "topic": 36,
+    "law": false,
+    "chapter": "55",
+    "chapterTitle": "Rehabilitation",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Hazzard 8e and Mobility Assistive Device Use in Older Adults",
+      "locator": "Ch. 55, p. 827 and Mobility Assistive Device Use in Older Adults, Am Fam Physician 2021, pp. 739 and Bradley and Hernandez, Am Fam Physician 2011, pp. 409–410",
+      "outcome": "VERIFIED"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Keep the height, advance with the left leg.** The timing fits but the handle should reach the wrist crease with the arm hanging freely."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Lower it, advance with the right leg.** The lower grip corrects reach but the cane should accompany the painful limb, opposite the holding hand."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Raise it, advance with the right leg.** The grip already exceeds wrist height and further elevation would move away from the fitting target."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Lower it, advance with the left leg.** Elbow flexion of 42 degrees exceeds the usual 20 to 30 degrees. Moving the cane with the left leg permits unloading."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**Lower the handle to wrist level for 20 to 30 degrees of elbow flexion. Advance the cane with the affected left leg.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Lowering the grip while advancing with the right leg corrects height but preserves the original timing error.\n\nReference · Hazzard 8e, Ch. 55, p. 827 and Mobility Assistive Device Use in Older Adults, Am Fam Physician 2021, pp. 739 and Bradley and Hernandez, Am Fam Physician 2011, pp. 409–410."
+      }
+    ]
+  },
+  {
+    "id": "mcq-cf33ef540c389efb2677b710",
+    "sourceIndex": 7554,
+    "kind": "practice",
+    "q": "A 70-year-old woman with painful rheumatoid wrists needs bilateral support while walking. She can bear weight through both elbows but cannot sustain hand loading. She is coordinated and has demonstrated safe use of crutches under supervision. Which adaptation best preserves walking?",
+    "o": [
+      "Padded axillary crutches",
+      "Paired offset canes",
+      "Cuffed forearm crutches",
+      "Padded platform crutches"
+    ],
+    "c": 3,
+    "accepted": [
+      3
+    ],
+    "t": "Hazzard",
+    "explanation": "**A horizontal forearm platform accepts load through the forearm. A cuff alone still leaves a weight-bearing handgrip.**\n\n**A. Padded axillary crutches.** Padding does not make the axilla a safe weight-bearing point because pressure can injure local nerves.\n**B. Paired offset canes.** The offset design directs force through each shaft but still requires weight through the hands.\n**C. Cuffed forearm crutches.** The cuff secures the device when the hand is released, but walking loads the handpiece.\n**D. Padded platform crutches.** A horizontal support lets her transmit weight through the forearms despite the painful grip.\n\nTrap: Cuffed forearm crutches sound suitable because they encircle the forearms, but the handpieces still transmit weight.\n\nReference · Hazzard 8e, Ch. 55, pp. 827, 828 and Mobility Assistive Device Use in Older Adults, Am Fam Physician 2021, pp. 740–742 and Bradley and Hernandez, Am Fam Physician 2011, pp. 408–410.",
+    "ref": "Hazzard 8e, Ch. 55, pp. 827, 828 and Mobility Assistive Device Use in Older Adults, Am Fam Physician 2021, pp. 740–742 and Bradley and Hernandez, Am Fam Physician 2011, pp. 408–410",
+    "images": [],
+    "topic": 36,
+    "law": false,
+    "chapter": "55",
+    "chapterTitle": "Rehabilitation",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Hazzard 8e and Mobility Assistive Device Use in Older Adults",
+      "locator": "Ch. 55, pp. 827, 828 and Mobility Assistive Device Use in Older Adults, Am Fam Physician 2021, pp. 740–742 and Bradley and Hernandez, Am Fam Physician 2011, pp. 408–410",
+      "outcome": "VERIFIED"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Padded axillary crutches.** Padding does not make the axilla a safe weight-bearing point because pressure can injure local nerves."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Paired offset canes.** The offset design directs force through each shaft but still requires weight through the hands."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Cuffed forearm crutches.** The cuff secures the device when the hand is released, but walking loads the handpiece."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Padded platform crutches.** A horizontal support lets her transmit weight through the forearms despite the painful grip."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**A horizontal forearm platform accepts load through the forearm. A cuff alone still leaves a weight-bearing handgrip.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Cuffed forearm crutches sound suitable because they encircle the forearms, but the handpieces still transmit weight.\n\nReference · Hazzard 8e, Ch. 55, pp. 827, 828 and Mobility Assistive Device Use in Older Adults, Am Fam Physician 2021, pp. 740–742 and Bradley and Hernandez, Am Fam Physician 2011, pp. 408–410."
+      }
+    ]
+  },
+  {
+    "id": "mcq-31d18de0c1bfdd53fc7c4ca3",
+    "sourceIndex": 7555,
+    "kind": "practice",
+    "q": "An 81-year-old with bilateral leg weakness bears most of her weight but intermittently needs both arms for balance. She cannot repeatedly lift a frame. During turns she forgets to engage hand brakes. Which aid best addresses both limitations?",
+    "o": [
+      "A four-wheel rollator",
+      "A fixed pick-up frame",
+      "A wide quadripod cane",
+      "A two-wheel walker"
+    ],
+    "c": 3,
+    "accepted": [
+      3
+    ],
+    "t": "Hazzard",
+    "explanation": "**Front wheels permit advancement without lifting the frame. Rear tips provide friction without requiring deliberate braking.**\n\n**A. A four-wheel rollator.** Four wheels ease propulsion but failure to operate the brakes can let the frame roll away.\n**B. A fixed pick-up frame.** This provides stability but requires repeated lifting at each step, beyond her demonstrated capacity.\n**C. A wide quadripod cane.** The broad base increases stability but still offers unilateral support when she needs both arms.\n**D. A two-wheel walker.** The front wheels compensate for weak lifting and rear friction helps limit forward sliding.\n\nTrap: A four-wheel rollator eliminates lifting, but the brake errors make that advantage insufficient for safe use.\n\nReference · Hazzard 8e, Ch. 55, pp. 827, 828 and Mobility Assistive Device Use in Older Adults, Am Fam Physician 2021, pp. 740–743 and Bradley and Hernandez, Am Fam Physician 2011, p. 409.",
+    "ref": "Hazzard 8e, Ch. 55, pp. 827, 828 and Mobility Assistive Device Use in Older Adults, Am Fam Physician 2021, pp. 740–743 and Bradley and Hernandez, Am Fam Physician 2011, p. 409",
+    "images": [],
+    "topic": 36,
+    "law": false,
+    "chapter": "55",
+    "chapterTitle": "Rehabilitation",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Hazzard 8e and Mobility Assistive Device Use in Older Adults",
+      "locator": "Ch. 55, pp. 827, 828 and Mobility Assistive Device Use in Older Adults, Am Fam Physician 2021, pp. 740–743 and Bradley and Hernandez, Am Fam Physician 2011, p. 409",
+      "outcome": "VERIFIED"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". A four-wheel rollator.** Four wheels ease propulsion but failure to operate the brakes can let the frame roll away."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". A fixed pick-up frame.** This provides stability but requires repeated lifting at each step, beyond her demonstrated capacity."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". A wide quadripod cane.** The broad base increases stability but still offers unilateral support when she needs both arms."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". A two-wheel walker.** The front wheels compensate for weak lifting and rear friction helps limit forward sliding."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**Front wheels permit advancement without lifting the frame. Rear tips provide friction without requiring deliberate braking.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: A four-wheel rollator eliminates lifting, but the brake errors make that advantage insufficient for safe use.\n\nReference · Hazzard 8e, Ch. 55, pp. 827, 828 and Mobility Assistive Device Use in Older Adults, Am Fam Physician 2021, pp. 740–743 and Bradley and Hernandez, Am Fam Physician 2011, p. 409."
+      }
+    ]
+  },
+  {
+    "id": "mcq-ff1bb9a8fb50801f49be7e43",
+    "sourceIndex": 7556,
+    "kind": "practice",
+    "q": "A 79-year-old wheelchair user has good trunk control. Since changing chairs he struggles to propel himself because the high back limits arm movement. His feet catch on fixed supports during transfers. Which modification best preserves independence?",
+    "o": [
+      "Lower back, detachable footrests",
+      "Transport chair, folding footrests",
+      "Current back, removable footrests",
+      "Lower back, fixed footrests"
+    ],
+    "c": 0,
+    "accepted": [
+      0
+    ],
+    "t": "Hazzard",
+    "explanation": "**An excessively high back can impede propulsion. A lower supportive back and removable footrests address both the propulsion problem and the transfer hazard.**\n\n**A. Lower back, detachable footrests.** A lower back frees movement while his trunk control permits less support. Removing the footrests clears the transfer path.\n**B. Transport chair, folding footrests.** A transport chair can simplify travel but requires another person to propel it.\n**C. Current back, removable footrests.** Clearing the supports helps transfers, but the current high back would still hinder independent propulsion.\n**D. Lower back, fixed footrests.** This helps self-propulsion but leaves the fixed supports that contribute to falls during transfers.\n\nTrap: A lower back with fixed footrests addresses the arm restriction but leaves a separate hazard when standing.\n\nReference · Hazzard 8e, Ch. 55, pp. 827, 828 and Mobility Assistive Device Use in Older Adults, Am Fam Physician 2021, pp. 743–744.",
+    "ref": "Hazzard 8e, Ch. 55, pp. 827, 828 and Mobility Assistive Device Use in Older Adults, Am Fam Physician 2021, pp. 743–744",
+    "images": [],
+    "topic": 36,
+    "law": false,
+    "chapter": "55",
+    "chapterTitle": "Rehabilitation",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Hazzard 8e and Mobility Assistive Device Use in Older Adults",
+      "locator": "Ch. 55, pp. 827, 828 and Mobility Assistive Device Use in Older Adults, Am Fam Physician 2021, pp. 743–744",
+      "outcome": "VERIFIED"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Lower back, detachable footrests.** A lower back frees movement while his trunk control permits less support. Removing the footrests clears the transfer path."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Transport chair, folding footrests.** A transport chair can simplify travel but requires another person to propel it."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Current back, removable footrests.** Clearing the supports helps transfers, but the current high back would still hinder independent propulsion."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Lower back, fixed footrests.** This helps self-propulsion but leaves the fixed supports that contribute to falls during transfers."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**An excessively high back can impede propulsion. A lower supportive back and removable footrests address both the propulsion problem and the transfer hazard.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: A lower back with fixed footrests addresses the arm restriction but leaves a separate hazard when standing.\n\nReference · Hazzard 8e, Ch. 55, pp. 827, 828 and Mobility Assistive Device Use in Older Adults, Am Fam Physician 2021, pp. 743–744."
+      }
+    ]
+  },
+  {
+    "id": "mcq-27d8627caf39680c0159582d",
+    "sourceIndex": 7557,
+    "kind": "practice",
+    "q": "A 78-year-old with stable cardiopulmonary disease walks safely within her home but cannot finish shopping. She has insufficient endurance to propel a wheelchair, lacks a regular companion and demonstrates safe use of powered controls. Which plan best balances independence with preservation of mobility?",
+    "o": [
+      "Powered chair for extended trips",
+      "Self-propelled chair for outings",
+      "Powered chair for indoor walking",
+      "Transport chair for longer trips"
+    ],
+    "c": 0,
+    "accepted": [
+      0
+    ],
+    "t": "Hazzard",
+    "explanation": "**Powered mobility can restore independent community access. Continuing safe household walking limits the loss of strength associated with unnecessary chair use.**\n\n**A. Powered chair for extended trips.** Powered propulsion compensates for limited endurance while preserving opportunities to walk at home.\n**B. Self-propelled chair for outings.** Manual propulsion can cost more energy than walking and exceeds her demonstrated endurance.\n**C. Powered chair for indoor walking.** Replacing safe household walking can reduce strength and endurance, increasing her subsequent risk of falling.\n**D. Transport chair for longer trips.** Small transport wheels facilitate travel but leave her dependent on someone else to push the chair.\n\nTrap: A self-propelled chair looks like an energy-saving alternative, but upper-body propulsion can require more energy than walking.\n\nReference · Hazzard 8e, Ch. 55, pp. 827, 828 and Mobility Assistive Device Use in Older Adults, Am Fam Physician 2021, pp. 743–744.",
+    "ref": "Hazzard 8e, Ch. 55, pp. 827, 828 and Mobility Assistive Device Use in Older Adults, Am Fam Physician 2021, pp. 743–744",
+    "images": [],
+    "topic": 36,
+    "law": false,
+    "chapter": "55",
+    "chapterTitle": "Rehabilitation",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Hazzard 8e and Mobility Assistive Device Use in Older Adults",
+      "locator": "Ch. 55, pp. 827, 828 and Mobility Assistive Device Use in Older Adults, Am Fam Physician 2021, pp. 743–744",
+      "outcome": "VERIFIED"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Powered chair for extended trips.** Powered propulsion compensates for limited endurance while preserving opportunities to walk at home."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Self-propelled chair for outings.** Manual propulsion can cost more energy than walking and exceeds her demonstrated endurance."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Powered chair for indoor walking.** Replacing safe household walking can reduce strength and endurance, increasing her subsequent risk of falling."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Transport chair for longer trips.** Small transport wheels facilitate travel but leave her dependent on someone else to push the chair."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**Powered mobility can restore independent community access. Continuing safe household walking limits the loss of strength associated with unnecessary chair use.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: A self-propelled chair looks like an energy-saving alternative, but upper-body propulsion can require more energy than walking.\n\nReference · Hazzard 8e, Ch. 55, pp. 827, 828 and Mobility Assistive Device Use in Older Adults, Am Fam Physician 2021, pp. 743–744."
+      }
+    ]
+  },
+  {
+    "id": "mcq-df952fcab79a2dcbf2140ddb",
+    "sourceIndex": 7558,
+    "kind": "practice",
+    "q": "Four patients aged 72 to 84 are due for their first walking session after uncomplicated primary knee replacement. Analgesia is adequate. Which booking combines the recommended early start with a clinical condition that permits learning and safe mobilization?",
+    "o": [
+      "Stable and alert at 20 hours",
+      "Symptomatic hypotension at 18 hours",
+      "Stable and alert at 36 hours",
+      "Unable to follow cues at 12 hours"
+    ],
+    "c": 0,
+    "accepted": [
+      0
+    ],
+    "t": "Hazzard",
+    "explanation": "**Begin therapy within 24 hours when medically feasible. A stable, attentive patient at 20 hours can start without waiting another day.**\n\n**A. Stable and alert at 20 hours.** The patient is ready to participate within the first 24 hours after surgery.\n**B. Symptomatic hypotension at 18 hours.** Hemodynamic instability makes upright exercise unsafe despite being inside the 24-hour window.\n**C. Stable and alert at 36 hours.** A medically ready patient scheduled at 36 hours would miss the recommended early window.\n**D. Unable to follow cues at 12 hours.** The time is appropriate, but altered consciousness interfering with cooperation can delay walking practice.\n\nTrap: Starting at 12 hours looks attractive until the inability to follow instructions is considered alongside the early start goal.\n\nReference · Hazzard 8e, Ch. 55, pp. 821, 832 and Bove et al., Physical Therapy 2026, PMC13403188, Recommendations, Physical therapy initiation.",
+    "ref": "Hazzard 8e, Ch. 55, pp. 821, 832 and Bove et al., Physical Therapy 2026, PMC13403188, Recommendations, Physical therapy initiation",
+    "images": [],
+    "topic": 36,
+    "law": false,
+    "chapter": "55",
+    "chapterTitle": "Rehabilitation",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Hazzard 8e and Bove et al.",
+      "locator": "Ch. 55, pp. 821, 832 and Bove et al., Physical Therapy 2026, PMC13403188, Recommendations, Physical therapy initiation",
+      "outcome": "VERIFIED"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Stable and alert at 20 hours.** The patient is ready to participate within the first 24 hours after surgery."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Symptomatic hypotension at 18 hours.** Hemodynamic instability makes upright exercise unsafe despite being inside the 24-hour window."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Stable and alert at 36 hours.** A medically ready patient scheduled at 36 hours would miss the recommended early window."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Unable to follow cues at 12 hours.** The time is appropriate, but altered consciousness interfering with cooperation can delay walking practice."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**Begin therapy within 24 hours when medically feasible. A stable, attentive patient at 20 hours can start without waiting another day.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Starting at 12 hours looks attractive until the inability to follow instructions is considered alongside the early start goal.\n\nReference · Hazzard 8e, Ch. 55, pp. 821, 832 and Bove et al., Physical Therapy 2026, PMC13403188, Recommendations, Physical therapy initiation."
+      }
+    ]
+  },
+  {
+    "id": "mcq-166be3b73db14d0ce72d24ad",
+    "sourceIndex": 7559,
+    "kind": "practice",
+    "q": "A 74-year-old woman has expected swelling 24 hours after uncomplicated knee replacement. Sensation and perfusion are intact. She tolerates a supported bend of the knee between walks. Which approach should the team teach to limit swelling during this early period?",
+    "o": [
+      "Elevation with local moist heat",
+      "Routine manual lymphatic drainage",
+      "Continuous passive knee movement",
+      "Cool and elevate with knee flexed"
+    ],
+    "c": 3,
+    "accepted": [
+      3
+    ],
+    "t": "Hazzard",
+    "explanation": "**Combine local cooling with elevation in comfortable knee flexion. Positioning benefits are most apparent in the first 72 hours.**\n\n**A. Elevation with local moist heat.** Elevation helps, but heat increases blood flow and can increase edema during this early period.\n**B. Routine manual lymphatic drainage.** Evidence does not support routine use of lymphatic drainage for expected swelling after uncomplicated replacement.\n**C. Continuous passive knee movement.** Passive motion devices have no established routine role in reducing postoperative swelling after knee replacement.\n**D. Cool and elevate with knee flexed.** Elevate the limb with the knee flexed, typically 30 to 90 degrees, and apply cooling suited to the patient.\n\nTrap: Continuous passive movement can look useful for clearing edema, but cooling and positioning have stronger support for early swelling control.\n\nReference · Hazzard 8e, Ch. 55, pp. 826, 832 and Bove et al., Physical Therapy 2026, PMC13403188, Swelling and edema recommendations A to C.",
+    "ref": "Hazzard 8e, Ch. 55, pp. 826, 832 and Bove et al., Physical Therapy 2026, PMC13403188, Swelling and edema recommendations A to C",
+    "images": [],
+    "topic": 36,
+    "law": false,
+    "chapter": "55",
+    "chapterTitle": "Rehabilitation",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Hazzard 8e and Bove et al.",
+      "locator": "Ch. 55, pp. 826, 832 and Bove et al., Physical Therapy 2026, PMC13403188, Swelling and edema recommendations A to C",
+      "outcome": "VERIFIED"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Elevation with local moist heat.** Elevation helps, but heat increases blood flow and can increase edema during this early period."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Routine manual lymphatic drainage.** Evidence does not support routine use of lymphatic drainage for expected swelling after uncomplicated replacement."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Continuous passive knee movement.** Passive motion devices have no established routine role in reducing postoperative swelling after knee replacement."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Cool and elevate with knee flexed.** Elevate the limb with the knee flexed, typically 30 to 90 degrees, and apply cooling suited to the patient."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**Combine local cooling with elevation in comfortable knee flexion. Positioning benefits are most apparent in the first 72 hours.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Continuous passive movement can look useful for clearing edema, but cooling and positioning have stronger support for early swelling control.\n\nReference · Hazzard 8e, Ch. 55, pp. 826, 832 and Bove et al., Physical Therapy 2026, PMC13403188, Swelling and edema recommendations A to C."
+      }
+    ]
+  },
+  {
+    "id": "mcq-f8a109b26a7876499628988a",
+    "sourceIndex": 7560,
+    "kind": "practice",
+    "q": "An 80-year-old can initiate knee flexion after primary uncomplicated replacement but cannot complete the available arc independently. He wants to rent a machine to move the knee continuously. Which explanation best guides early therapy?",
+    "o": [
+      "A continuous motion machine should lead",
+      "A brace should replace assisted exercise",
+      "Assistance extends active practice",
+      "Manual mobilization replaces active work"
+    ],
+    "c": 2,
+    "accepted": [
+      2
+    ],
+    "t": "Hazzard",
+    "explanation": "**Combine active effort with assistance and passive movement as needed. Routine machine-driven continuous passive motion offers no established advantage after uncomplicated primary replacement.**\n\n**A. A continuous motion machine should lead.** Uncomplicated primary replacement is specifically the setting in which continuous passive motion is discouraged.\n**B. A brace should replace assisted exercise.** Routine early bracing has not shown meaningful additional motion gains after uncomplicated replacement.\n**C. Assistance extends active practice.** Active-assisted exercise bridges the gap between his voluntary movement and the available range.\n**D. Manual mobilization replaces active work.** Manual therapy may augment exercise, but using it alone would omit the prescribed active component.\n\nTrap: A continuous motion machine appears to provide the missing assistance, but repeated passive cycling differs from helping him finish movements he initiates.\n\nReference · Hazzard 8e, Ch. 55, p. 832 and Bove et al., Physical Therapy 2026, PMC13403188, Recommendations, Range of motion recommendations A to D.",
+    "ref": "Hazzard 8e, Ch. 55, p. 832 and Bove et al., Physical Therapy 2026, PMC13403188, Recommendations, Range of motion recommendations A to D",
+    "images": [],
+    "topic": 36,
+    "law": false,
+    "chapter": "55",
+    "chapterTitle": "Rehabilitation",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Hazzard 8e and Bove et al.",
+      "locator": "Ch. 55, p. 832 and Bove et al., Physical Therapy 2026, PMC13403188, Recommendations, Range of motion recommendations A to D",
+      "outcome": "VERIFIED"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". A continuous motion machine should lead.** Uncomplicated primary replacement is specifically the setting in which continuous passive motion is discouraged."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". A brace should replace assisted exercise.** Routine early bracing has not shown meaningful additional motion gains after uncomplicated replacement."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Assistance extends active practice.** Active-assisted exercise bridges the gap between his voluntary movement and the available range."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Manual mobilization replaces active work.** Manual therapy may augment exercise, but using it alone would omit the prescribed active component."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**Combine active effort with assistance and passive movement as needed. Routine machine-driven continuous passive motion offers no established advantage after uncomplicated primary replacement.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: A continuous motion machine appears to provide the missing assistance, but repeated passive cycling differs from helping him finish movements he initiates.\n\nReference · Hazzard 8e, Ch. 55, p. 832 and Bove et al., Physical Therapy 2026, PMC13403188, Recommendations, Range of motion recommendations A to D."
+      }
+    ]
+  },
+  {
+    "id": "mcq-507d1c9b35a247f0adda4e55",
+    "sourceIndex": 7561,
+    "kind": "practice",
+    "q": "A 79-year-old after knee replacement regains passive extension, but cannot straighten the knee against gravity. The knee buckles during supported walking despite good pain control. Which adjunctive prescription best targets the functional deficit?",
+    "o": [
+      "Weekly quadriceps stimulation to tolerance",
+      "Daily ankle dorsiflexor stimulation",
+      "Daily quadriceps stimulation to tolerance",
+      "Daily sensory stimulation around the knee"
+    ],
+    "c": 2,
+    "accepted": [
+      2
+    ],
+    "t": "Hazzard",
+    "explanation": "**Start quadriceps neuromuscular stimulation early, at least daily, at the highest intensity the patient tolerates. The aim is improved force generation and gait.**\n\n**A. Weekly quadriceps stimulation to tolerance.** The muscle and intensity fit, but weekly sessions fall short of at least daily treatment.\n**B. Daily ankle dorsiflexor stimulation.** Dorsiflexor activation addresses foot clearance during swing, whereas the observed failure concerns knee stability.\n**C. Daily quadriceps stimulation to tolerance.** Early motor stimulation at the highest tolerable intensity promotes quadriceps strength and walking performance.\n**D. Daily sensory stimulation around the knee.** Pain-directed sensory stimulation does not provide the targeted quadriceps recruitment needed for buckling.\n\nTrap: Daily sensory stimulation may ease pain around the knee but misses the weakness limiting safe walking.\n\nReference · Hazzard 8e, Ch. 55, pp. 826, 832 and Bove et al., Physical Therapy 2026, PMC13403188, Recommendations, Neuromuscular electrical stimulation.",
+    "ref": "Hazzard 8e, Ch. 55, pp. 826, 832 and Bove et al., Physical Therapy 2026, PMC13403188, Recommendations, Neuromuscular electrical stimulation",
+    "images": [],
+    "topic": 36,
+    "law": false,
+    "chapter": "55",
+    "chapterTitle": "Rehabilitation",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Hazzard 8e and Bove et al.",
+      "locator": "Ch. 55, pp. 826, 832 and Bove et al., Physical Therapy 2026, PMC13403188, Recommendations, Neuromuscular electrical stimulation",
+      "outcome": "VERIFIED"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Weekly quadriceps stimulation to tolerance.** The muscle and intensity fit, but weekly sessions fall short of at least daily treatment."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Daily ankle dorsiflexor stimulation.** Dorsiflexor activation addresses foot clearance during swing, whereas the observed failure concerns knee stability."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Daily quadriceps stimulation to tolerance.** Early motor stimulation at the highest tolerable intensity promotes quadriceps strength and walking performance."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Daily sensory stimulation around the knee.** Pain-directed sensory stimulation does not provide the targeted quadriceps recruitment needed for buckling."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**Start quadriceps neuromuscular stimulation early, at least daily, at the highest intensity the patient tolerates. The aim is improved force generation and gait.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Daily sensory stimulation may ease pain around the knee but misses the weakness limiting safe walking.\n\nReference · Hazzard 8e, Ch. 55, pp. 826, 832 and Bove et al., Physical Therapy 2026, PMC13403188, Recommendations, Neuromuscular electrical stimulation."
+      }
+    ]
+  },
+  {
+    "id": "mcq-d7854e1f1c675c355ac2cd01",
+    "sourceIndex": 7562,
+    "kind": "practice",
+    "q": "A 73-year-old advances resistance training after an uncomplicated knee replacement. Following the last increase she has prolonged soreness, more swelling and less knee flexion. Infection and mechanical complications are excluded. She shifts weight onto the other leg when rising. Which adjustment fits both findings?",
+    "o": [
+      "Keep loading and cue transfers",
+      "Reduce load and coach symmetry",
+      "Increase load and train balance",
+      "Pause active work until discharge"
+    ],
+    "c": 1,
+    "accepted": [
+      1
+    ],
+    "t": "Hazzard",
+    "explanation": "**Reduce the excessive training load and use movement feedback to address asymmetric loading. Further progression should reflect pain, swelling and movement recovery.**\n\n**A. Keep loading and cue transfers.** Feedback fits the transfer problem but ignores the swelling and prolonged soreness after progression.\n**B. Reduce load and coach symmetry.** The prolonged response warrants adjusting intensity. Feedback during chair rises can address the observed movement pattern.\n**C. Increase load and train balance.** Balance work is useful but another increase risks further aggravating swelling and loss of motion.\n**D. Pause active work until discharge.** She needs an adjustment to progressive exercise rather than removal of the active component after complications have been excluded.\n\nTrap: Cueing transfers while keeping the same loading addresses the visible compensation but misses the poor response to the preceding dose.\n\nReference · Hazzard 8e, Ch. 55, p. 832 and Bove et al., Physical Therapy 2026, PMC13403188, Recommendations, Strength training and Movement pattern retraining.",
+    "ref": "Hazzard 8e, Ch. 55, p. 832 and Bove et al., Physical Therapy 2026, PMC13403188, Recommendations, Strength training and Movement pattern retraining",
+    "images": [],
+    "topic": 36,
+    "law": false,
+    "chapter": "55",
+    "chapterTitle": "Rehabilitation",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Hazzard 8e and Bove et al.",
+      "locator": "Ch. 55, p. 832 and Bove et al., Physical Therapy 2026, PMC13403188, Recommendations, Strength training and Movement pattern retraining",
+      "outcome": "VERIFIED"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Keep loading and cue transfers.** Feedback fits the transfer problem but ignores the swelling and prolonged soreness after progression."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Reduce load and coach symmetry.** The prolonged response warrants adjusting intensity. Feedback during chair rises can address the observed movement pattern."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Increase load and train balance.** Balance work is useful but another increase risks further aggravating swelling and loss of motion."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Pause active work until discharge.** She needs an adjustment to progressive exercise rather than removal of the active component after complications have been excluded."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**Reduce the excessive training load and use movement feedback to address asymmetric loading. Further progression should reflect pain, swelling and movement recovery.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Cueing transfers while keeping the same loading addresses the visible compensation but misses the poor response to the preceding dose.\n\nReference · Hazzard 8e, Ch. 55, p. 832 and Bove et al., Physical Therapy 2026, PMC13403188, Recommendations, Strength training and Movement pattern retraining."
+      }
+    ]
+  },
+  {
+    "id": "mcq-c1454028afa47679d1b90d96",
+    "sourceIndex": 7563,
+    "kind": "practice",
+    "q": "A 74-year-old man with stable claudication can no longer reach the local pharmacy. He has no rest pain or tissue loss. Transport prevents supervised attendance, but he has a telephone and step counter. Which initial referral best addresses the walking limitation?",
+    "o": [
+      "Immediate referral for revascularization",
+      "Walking below the first hint of discomfort",
+      "Self-directed walks whenever convenient",
+      "Home walking with scheduled coaching"
+    ],
+    "c": 3,
+    "accepted": [
+      3
+    ],
+    "t": "Hazzard",
+    "explanation": "**Offer structured community exercise with behavioral support when supervised attendance is impractical. Tracking activity and coaching distinguish the program from general walking advice.**\n\n**A. Immediate referral for revascularization.** Limiting claudication warrants structured exercise as an initial option in the absence of limb threat.\n**B. Walking below the first hint of discomfort.** The benefit of deliberately avoiding moderate ischemic symptoms during walking remains uncertain.\n**C. Self-directed walks whenever convenient.** Unstructured advice lacks the coaching and follow-up that help sustain an effective community program.\n**D. Home walking with scheduled coaching.** A structured home program with goal review and activity tracking can improve walking and daily function.\n\nTrap: Self-directed walks sound practical, but the missing component is structured support to progress and sustain the training.\n\nReference · Hazzard 8e, Ch. 55, p. 830 and Gornik et al., Circulation 2024, PMC12782132, section 6, Exercise Therapy for Peripheral Artery Disease.",
+    "ref": "Hazzard 8e, Ch. 55, p. 830 and Gornik et al., Circulation 2024, PMC12782132, section 6, Exercise Therapy for Peripheral Artery Disease",
+    "images": [],
+    "topic": 36,
+    "law": false,
+    "chapter": "55",
+    "chapterTitle": "Rehabilitation",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Hazzard 8e and Gornik et al.",
+      "locator": "Ch. 55, p. 830 and Gornik et al., Circulation 2024, PMC12782132, section 6, Exercise Therapy for Peripheral Artery Disease",
+      "outcome": "VERIFIED"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Immediate referral for revascularization.** Limiting claudication warrants structured exercise as an initial option in the absence of limb threat."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Walking below the first hint of discomfort.** The benefit of deliberately avoiding moderate ischemic symptoms during walking remains uncertain."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Self-directed walks whenever convenient.** Unstructured advice lacks the coaching and follow-up that help sustain an effective community program."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Home walking with scheduled coaching.** A structured home program with goal review and activity tracking can improve walking and daily function."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**Offer structured community exercise with behavioral support when supervised attendance is impractical. Tracking activity and coaching distinguish the program from general walking advice.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Self-directed walks sound practical, but the missing component is structured support to progress and sustain the training.\n\nReference · Hazzard 8e, Ch. 55, p. 830 and Gornik et al., Circulation 2024, PMC12782132, section 6, Exercise Therapy for Peripheral Artery Disease."
+      }
+    ]
+  },
+  {
+    "id": "mcq-26b316cf31246cfdd5bc251a",
+    "sourceIndex": 7564,
+    "kind": "practice",
+    "q": "An 81-year-old woman has calf claudication and advanced knee osteoarthritis. Weight-bearing pain stops treadmill sessions before exertional calf discomfort develops. Her arms are strong and cardiopulmonary assessment permits exercise. Which intervention has evidence for improving walking performance despite this limitation?",
+    "o": [
+      "Treadmill sessions below knee pain onset",
+      "Brief walks at self-selected intervals",
+      "Structured upper-limb cycling",
+      "Isolated quadriceps strengthening"
+    ],
+    "c": 2,
+    "accepted": [
+      2
+    ],
+    "t": "Hazzard",
+    "explanation": "**Structured arm ergometry can improve walking performance in symptomatic peripheral arterial disease even when joint pain prevents adequate walking sessions.**\n\n**A. Treadmill sessions below knee pain onset.** She stops before a useful claudication stimulus, and restricting the workload further compounds that problem.\n**B. Brief walks at self-selected intervals.** General unstructured walking advice has uncertain effectiveness and leaves the same joint limitation in place.\n**C. Structured upper-limb cycling.** Arm ergometry is a supported nonwalking option when weight-bearing joint disease limits treadmill use.\n**D. Isolated quadriceps strengthening.** Strength work can help the knee, but it has less support than structured aerobic alternatives for this vascular walking goal.\n\nTrap: Treadmill sessions below knee pain onset preserve the familiar modality but may never reach a useful training load.\n\nReference · Hazzard 8e, Ch. 55, p. 830 and Gornik et al., Circulation 2024, PMC12782132, section 6, Exercise Therapy for Peripheral Artery Disease.",
+    "ref": "Hazzard 8e, Ch. 55, p. 830 and Gornik et al., Circulation 2024, PMC12782132, section 6, Exercise Therapy for Peripheral Artery Disease",
+    "images": [],
+    "topic": 36,
+    "law": false,
+    "chapter": "55",
+    "chapterTitle": "Rehabilitation",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Hazzard 8e and Gornik et al.",
+      "locator": "Ch. 55, p. 830 and Gornik et al., Circulation 2024, PMC12782132, section 6, Exercise Therapy for Peripheral Artery Disease",
+      "outcome": "VERIFIED"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Treadmill sessions below knee pain onset.** She stops before a useful claudication stimulus, and restricting the workload further compounds that problem."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Brief walks at self-selected intervals.** General unstructured walking advice has uncertain effectiveness and leaves the same joint limitation in place."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Structured upper-limb cycling.** Arm ergometry is a supported nonwalking option when weight-bearing joint disease limits treadmill use."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Isolated quadriceps strengthening.** Strength work can help the knee, but it has less support than structured aerobic alternatives for this vascular walking goal."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**Structured arm ergometry can improve walking performance in symptomatic peripheral arterial disease even when joint pain prevents adequate walking sessions.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Treadmill sessions below knee pain onset preserve the familiar modality but may never reach a useful training load.\n\nReference · Hazzard 8e, Ch. 55, p. 830 and Gornik et al., Circulation 2024, PMC12782132, section 6, Exercise Therapy for Peripheral Artery Disease."
+      }
+    ]
+  },
+  {
+    "id": "mcq-e3aa38fced2626387035ae86",
+    "sourceIndex": 7565,
+    "kind": "practice",
+    "q": "A 73-year-old man with chronic symptomatic peripheral arterial disease resumes supervised walking after successful revascularization. He now walks farther before calf discomfort, yet repeat flow measurements show little change during training. Which interpretation should guide his rehabilitation?",
+    "o": [
+      "Successful intervention replaces training",
+      "The findings fit muscular adaptation",
+      "Strength alone best preserves the gain",
+      "Absent flow improvement implies failure"
+    ],
+    "c": 1,
+    "accepted": [
+      1
+    ],
+    "t": "Hazzard",
+    "explanation": "**Walking performance can improve through skeletal muscle adaptation even without a measurable increase in blood flow. Supervised training remains useful after revascularization.**\n\n**A. Successful intervention replaces training.** Supervised exercise after revascularization can further improve walking and quality of life.\n**B. The findings fit muscular adaptation.** Training improves strength and endurance, and additional macrovascular flow is unnecessary for a functional gain.\n**C. Strength alone best preserves the gain.** For walking distance, intermittent treadmill training has stronger support than isolated strengthening.\n**D. Absent flow improvement implies failure.** Measured blood flow can remain unchanged despite meaningful improvement in walking performance.\n\nTrap: Absent flow improvement looks disappointing, but the patient has improved on the functional outcome targeted by training.\n\nReference · Hazzard 8e, Ch. 55, p. 830 and Gornik et al., Circulation 2024, PMC12782132, section 6, Exercise Therapy for Peripheral Artery Disease.",
+    "ref": "Hazzard 8e, Ch. 55, p. 830 and Gornik et al., Circulation 2024, PMC12782132, section 6, Exercise Therapy for Peripheral Artery Disease",
+    "images": [],
+    "topic": 36,
+    "law": false,
+    "chapter": "55",
+    "chapterTitle": "Rehabilitation",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Hazzard 8e and Gornik et al.",
+      "locator": "Ch. 55, p. 830 and Gornik et al., Circulation 2024, PMC12782132, section 6, Exercise Therapy for Peripheral Artery Disease",
+      "outcome": "VERIFIED"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Successful intervention replaces training.** Supervised exercise after revascularization can further improve walking and quality of life."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". The findings fit muscular adaptation.** Training improves strength and endurance, and additional macrovascular flow is unnecessary for a functional gain."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Strength alone best preserves the gain.** For walking distance, intermittent treadmill training has stronger support than isolated strengthening."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Absent flow improvement implies failure.** Measured blood flow can remain unchanged despite meaningful improvement in walking performance."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**Walking performance can improve through skeletal muscle adaptation even without a measurable increase in blood flow. Supervised training remains useful after revascularization.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Absent flow improvement looks disappointing, but the patient has improved on the functional outcome targeted by training.\n\nReference · Hazzard 8e, Ch. 55, p. 830 and Gornik et al., Circulation 2024, PMC12782132, section 6, Exercise Therapy for Peripheral Artery Disease."
+      }
+    ]
+  },
+  {
+    "id": "mcq-ad66c0b4ca4ba80a8158d150",
+    "sourceIndex": 7566,
+    "kind": "practice",
+    "q": "A 76-year-old on a beta blocker begins monitored cardiac rehabilitation without a baseline exercise test. Pulse rises from 64 to 88 per minute. He reports effort of 9 on the 6 to 20 scale, with stable pressure and no symptoms. Which interpretation should guide workload?",
+    "o": [
+      "Beta blockade invalidates effort ratings",
+      "Low effort supports cautious progression",
+      "Heart rate alone defines adequate work",
+      "The pulse rise calls for a reduction"
+    ],
+    "c": 1,
+    "accepted": [
+      1
+    ],
+    "t": "Hazzard",
+    "explanation": "**A pulse rise of 24 beats per minute meets the initial heart rate target, but perceived effort remains below 11. A small monitored increase in workload is reasonable.**\n\n**A. Beta blockade invalidates effort ratings.** Beta blockers may change perceived effort at a given workload, but ratings still help guide exercise prescription.\n**B. Low effort supports cautious progression.** The pulse rise lies within 20 to 30 beats per minute above rest. With no symptoms and effort below 11, adjust gradually toward an effort of 11 to 14.\n**C. Heart rate alone defines adequate work.** Meeting the pulse target can coexist with effort below the initial range of 11 to 14.\n**D. The pulse rise calls for a reduction.** A rise of 24 beats per minute falls inside the initial range and does not indicate excessive intensity here.\n\nTrap: Relying on heart rate alone would miss the low perceived effort despite a pulse rise within the usual initial range.\n\nReference · Hazzard 8e, Ch. 55, p. 830 and Mytinger et al., J Cardiovasc Dev Dis 2020, PMC7344739, section 2.",
+    "ref": "Hazzard 8e, Ch. 55, p. 830 and Mytinger et al., J Cardiovasc Dev Dis 2020, PMC7344739, section 2",
+    "images": [],
+    "topic": 36,
+    "law": false,
+    "chapter": "55",
+    "chapterTitle": "Rehabilitation",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Hazzard 8e and Mytinger et al.",
+      "locator": "Ch. 55, p. 830 and Mytinger et al., J Cardiovasc Dev Dis 2020, PMC7344739, section 2",
+      "outcome": "VERIFIED"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Beta blockade invalidates effort ratings.** Beta blockers may change perceived effort at a given workload, but ratings still help guide exercise prescription."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Low effort supports cautious progression.** The pulse rise lies within 20 to 30 beats per minute above rest. With no symptoms and effort below 11, adjust gradually toward an effort of 11 to 14."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Heart rate alone defines adequate work.** Meeting the pulse target can coexist with effort below the initial range of 11 to 14."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". The pulse rise calls for a reduction.** A rise of 24 beats per minute falls inside the initial range and does not indicate excessive intensity here."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**A pulse rise of 24 beats per minute meets the initial heart rate target, but perceived effort remains below 11. A small monitored increase in workload is reasonable.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Relying on heart rate alone would miss the low perceived effort despite a pulse rise within the usual initial range.\n\nReference · Hazzard 8e, Ch. 55, p. 830 and Mytinger et al., J Cardiovasc Dev Dis 2020, PMC7344739, section 2."
+      }
+    ]
+  },
+  {
+    "id": "mcq-cb121eacb1385fa68b41bf8e",
+    "sourceIndex": 7567,
+    "kind": "practice",
+    "q": "During monitored cardiac rehabilitation a 73-year-old man develops new ischemic ST-segment depression of 1 mm at a pulse of 106 per minute. Mild angina appears at 114. After clinical evaluation he is cleared to resume below the ischemic threshold. Which pulse target best incorporates both observations?",
+    "o": [
+      "106 beats per minute",
+      "114 beats per minute",
+      "96 beats per minute",
+      "104 beats per minute"
+    ],
+    "c": 2,
+    "accepted": [
+      2
+    ],
+    "t": "Hazzard",
+    "explanation": "**Use the earlier ischemic signal, then subtract 10 beats per minute. The resulting target is 96 despite the later onset of pain.**\n\n**A. 106 beats per minute.** The first electrical change identifies the boundary, whereas training requires a 10-beat margin below it.\n**B. 114 beats per minute.** This is the symptom threshold and exceeds the rate at the first qualifying electrical change.\n**C. 96 beats per minute.** The 1 mm change at 106 qualifies before symptoms, and the 10-beat margin gives 96.\n**D. 104 beats per minute.** This subtracts 10 from the angina rate of 114 and misses the earlier electrical evidence of ischemia.\n\nTrap: A target of 104 beats per minute seems conservative relative to pain onset but lies too close to the earlier electrical threshold.\n\nReference · Hazzard 8e, Ch. 55, p. 830 and Mytinger et al., J Cardiovasc Dev Dis 2020, PMC7344739, section 4.3.",
+    "ref": "Hazzard 8e, Ch. 55, p. 830 and Mytinger et al., J Cardiovasc Dev Dis 2020, PMC7344739, section 4.3",
+    "images": [],
+    "topic": 36,
+    "law": false,
+    "chapter": "55",
+    "chapterTitle": "Rehabilitation",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Hazzard 8e and Mytinger et al.",
+      "locator": "Ch. 55, p. 830 and Mytinger et al., J Cardiovasc Dev Dis 2020, PMC7344739, section 4.3",
+      "outcome": "VERIFIED"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". 106 beats per minute.** The first electrical change identifies the boundary, whereas training requires a 10-beat margin below it."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". 114 beats per minute.** This is the symptom threshold and exceeds the rate at the first qualifying electrical change."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". 96 beats per minute.** The 1 mm change at 106 qualifies before symptoms, and the 10-beat margin gives 96."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". 104 beats per minute.** This subtracts 10 from the angina rate of 114 and misses the earlier electrical evidence of ischemia."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**Use the earlier ischemic signal, then subtract 10 beats per minute. The resulting target is 96 despite the later onset of pain.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: A target of 104 beats per minute seems conservative relative to pain onset but lies too close to the earlier electrical threshold.\n\nReference · Hazzard 8e, Ch. 55, p. 830 and Mytinger et al., J Cardiovasc Dev Dis 2020, PMC7344739, section 4.3."
+      }
+    ]
+  },
+  {
+    "id": "mcq-81265cda2f8c398c594ff012",
+    "sourceIndex": 7568,
+    "kind": "practice",
+    "q": "A 77-year-old woman starts cardiac rehabilitation without a baseline exercise test. At the same workload and pulse as last session her perceived effort rises from 12 to 16 on the 6 to 20 scale. She has completed just 8 minutes toward her 20-minute goal. What comes first?",
+    "o": [
+      "Repeat the workload until the time goal",
+      "Extend the session by 3 minutes",
+      "Check for symptoms and fatigue",
+      "Increase intensity toward the pulse goal"
+    ],
+    "c": 2,
+    "accepted": [
+      2
+    ],
+    "t": "Hazzard",
+    "explanation": "**Unexpectedly increased perceived exertion at an unchanged workload calls for immediate assessment of fatigue and symptoms before progression.**\n\n**A. Repeat the workload until the time goal.** Completing the planned duration should not precede evaluation of a new discrepancy in perceived exertion.\n**B. Extend the session by 3 minutes.** An increase of 1 to 5 minutes is reasonable during tolerated training at an effort of 11 to 14.\n**C. Check for symptoms and fatigue.** An effort of 16 exceeds the early 11 to 14 range and has risen without a corresponding workload increase.\n**D. Increase intensity toward the pulse goal.** The higher effort already calls for assessment even though the measured pulse has not changed.\n\nTrap: Extending by 3 minutes fits the usual progression step but overlooks the requirement that effort remain within its target range.\n\nReference · Hazzard 8e, Ch. 55, p. 830 and Mytinger et al., J Cardiovasc Dev Dis 2020, PMC7344739, sections 2 and 3.",
+    "ref": "Hazzard 8e, Ch. 55, p. 830 and Mytinger et al., J Cardiovasc Dev Dis 2020, PMC7344739, sections 2 and 3",
+    "images": [],
+    "topic": 36,
+    "law": false,
+    "chapter": "55",
+    "chapterTitle": "Rehabilitation",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Hazzard 8e and Mytinger et al.",
+      "locator": "Ch. 55, p. 830 and Mytinger et al., J Cardiovasc Dev Dis 2020, PMC7344739, sections 2 and 3",
+      "outcome": "VERIFIED"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Repeat the workload until the time goal.** Completing the planned duration should not precede evaluation of a new discrepancy in perceived exertion."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Extend the session by 3 minutes.** An increase of 1 to 5 minutes is reasonable during tolerated training at an effort of 11 to 14."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Check for symptoms and fatigue.** An effort of 16 exceeds the early 11 to 14 range and has risen without a corresponding workload increase."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Increase intensity toward the pulse goal.** The higher effort already calls for assessment even though the measured pulse has not changed."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**Unexpectedly increased perceived exertion at an unchanged workload calls for immediate assessment of fatigue and symptoms before progression.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Extending by 3 minutes fits the usual progression step but overlooks the requirement that effort remain within its target range.\n\nReference · Hazzard 8e, Ch. 55, p. 830 and Mytinger et al., J Cardiovasc Dev Dis 2020, PMC7344739, sections 2 and 3."
+      }
+    ]
+  },
+  {
+    "id": "mcq-ff580d2ff2cd289c6a718412",
+    "sourceIndex": 7569,
+    "kind": "practice",
+    "q": "A 78-year-old man begins supervised exercise at a resting pressure of 142/76 mm Hg. With increasing workload systolic pressure first reaches 158, then falls to 129. He denies angina. Which interpretation should guide the next exercise decision?",
+    "o": [
+      "The below-baseline fall is concerning",
+      "Chest discomfort would be needed as well",
+      "Values above 100 still permit progression",
+      "The early rise makes the response reassuring"
+    ],
+    "c": 0,
+    "accepted": [
+      0
+    ],
+    "t": "Hazzard",
+    "explanation": "**A systolic decline exceeding 10 mm Hg below baseline as workload rises warrants evaluation. The final measurement is 13 mm Hg below his resting pressure.**\n\n**A. The below-baseline fall is concerning.** The pressure dropped from a resting 142 to 129 despite increased workload, crossing the 10 mm Hg criterion.\n**B. Chest discomfort would be needed as well.** A fall of more than 10 mm Hg below baseline during increasing work itself warrants evaluation for ischemia.\n**C. Values above 100 still permit progression.** The trigger depends on the fall relative to baseline, even when absolute pressure remains above 100.\n**D. The early rise makes the response reassuring.** Reaching 158 earlier does not offset the subsequent decline below the resting pressure.\n\nTrap: The early rise can appear reassuring, but the later systolic value is more than 10 mm Hg below rest while demand is rising.\n\nReference · Hazzard 8e, Ch. 55, p. 830 and Mytinger et al., J Cardiovasc Dev Dis 2020, PMC7344739, sections 2 and 3.",
+    "ref": "Hazzard 8e, Ch. 55, p. 830 and Mytinger et al., J Cardiovasc Dev Dis 2020, PMC7344739, sections 2 and 3",
+    "images": [],
+    "topic": 36,
+    "law": false,
+    "chapter": "55",
+    "chapterTitle": "Rehabilitation",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Hazzard 8e and Mytinger et al.",
+      "locator": "Ch. 55, p. 830 and Mytinger et al., J Cardiovasc Dev Dis 2020, PMC7344739, sections 2 and 3",
+      "outcome": "VERIFIED"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". The below-baseline fall is concerning.** The pressure dropped from a resting 142 to 129 despite increased workload, crossing the 10 mm Hg criterion."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Chest discomfort would be needed as well.** A fall of more than 10 mm Hg below baseline during increasing work itself warrants evaluation for ischemia."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Values above 100 still permit progression.** The trigger depends on the fall relative to baseline, even when absolute pressure remains above 100."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". The early rise makes the response reassuring.** Reaching 158 earlier does not offset the subsequent decline below the resting pressure."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**A systolic decline exceeding 10 mm Hg below baseline as workload rises warrants evaluation. The final measurement is 13 mm Hg below his resting pressure.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: The early rise can appear reassuring, but the later systolic value is more than 10 mm Hg below rest while demand is rising.\n\nReference · Hazzard 8e, Ch. 55, p. 830 and Mytinger et al., J Cardiovasc Dev Dis 2020, PMC7344739, sections 2 and 3."
+      }
+    ]
+  },
+  {
+    "id": "mcq-b5b99a3479fad89725e0ec1e",
+    "sourceIndex": 7570,
+    "kind": "practice",
+    "q": "A 77-year-old declined pulmonary rehabilitation at discharge after an exacerbation of chronic obstructive pulmonary disease. Six weeks later he is stable on optimized inhalers but avoids stairs. Spirometry shows only mild airflow obstruction. Which advice best addresses the referral?",
+    "o": [
+      "Greater obstruction is needed for benefit",
+      "Referral should await a further admission",
+      "He should be offered rehabilitation again",
+      "Rehabilitation required an early start"
+    ],
+    "c": 2,
+    "accepted": [
+      2
+    ],
+    "t": "Hazzard",
+    "explanation": "**Offer rehabilitation again once stable. The early postdischarge opportunity has passed, but mild airflow limitation does not exclude benefit.**\n\n**A. Greater obstruction is needed for benefit.** Mild spirometric disease does not exclude a meaningful response to rehabilitation in a functionally limited patient.\n**B. Referral should await a further admission.** Stable outpatients can benefit independently of a new exacerbation requiring hospital care.\n**C. He should be offered rehabilitation again.** A patient who declined the early offer should receive another opportunity once clinically stable.\n**D. Rehabilitation required an early start.** The first 3 weeks after discharge are an opportunity for early intervention, not a deadline for future referral.\n\nTrap: Greater obstruction may look like a prerequisite, but the functional limitation warrants attention even with mild spirometric disease.\n\nReference · Hazzard 8e, Ch. 55, pp. 829, 830 and Rochester et al., Am J Respir Crit Care Med 2023, PMC10449064, questions 1 and 2.",
+    "ref": "Hazzard 8e, Ch. 55, pp. 829, 830 and Rochester et al., Am J Respir Crit Care Med 2023, PMC10449064, questions 1 and 2",
+    "images": [],
+    "topic": 36,
+    "law": false,
+    "chapter": "55",
+    "chapterTitle": "Rehabilitation",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Hazzard 8e and Rochester et al.",
+      "locator": "Ch. 55, pp. 829, 830 and Rochester et al., Am J Respir Crit Care Med 2023, PMC10449064, questions 1 and 2",
+      "outcome": "VERIFIED"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Greater obstruction is needed for benefit.** Mild spirometric disease does not exclude a meaningful response to rehabilitation in a functionally limited patient."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Referral should await a further admission.** Stable outpatients can benefit independently of a new exacerbation requiring hospital care."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". He should be offered rehabilitation again.** A patient who declined the early offer should receive another opportunity once clinically stable."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Rehabilitation required an early start.** The first 3 weeks after discharge are an opportunity for early intervention, not a deadline for future referral."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**Offer rehabilitation again once stable. The early postdischarge opportunity has passed, but mild airflow limitation does not exclude benefit.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Greater obstruction may look like a prerequisite, but the functional limitation warrants attention even with mild spirometric disease.\n\nReference · Hazzard 8e, Ch. 55, pp. 829, 830 and Rochester et al., Am J Respir Crit Care Med 2023, PMC10449064, questions 1 and 2."
+      }
+    ]
+  },
+  {
+    "id": "mcq-7b34025aaf881ff35e4bd372",
+    "sourceIndex": 7571,
+    "kind": "practice",
+    "q": "A 75-year-old with pulmonary arterial hypertension is stable on optimized therapy. She had an exercise-related arrhythmia with presyncope last year. During today’s supervised walk her oxygen saturation falls to 89% without symptoms. Which training plan best accounts for both findings?",
+    "o": [
+      "Use telemetry and accept 89% saturation",
+      "Consider telemetry and titrate oxygen",
+      "Pause training until oxygen is weaned",
+      "Use oxygen and monitor symptoms alone"
+    ],
+    "c": 1,
+    "accepted": [
+      1
+    ],
+    "t": "Hazzard",
+    "explanation": "**Prior arrhythmia favors consideration of telemetry. During exercise provide oxygen as needed to maintain saturation above 90%.**\n\n**A. Use telemetry and accept 89% saturation.** Telemetry addresses arrhythmia risk but leaves saturation below the target of more than 90%.\n**B. Consider telemetry and titrate oxygen.** Rhythm monitoring addresses the previous arrhythmia. The current 89% falls below the exercise target for pulmonary hypertension.\n**C. Pause training until oxygen is weaned.** Stable patients on optimized therapy can begin supervised training with supplemental oxygen when needed.\n**D. Use oxygen and monitor symptoms alone.** The oxygen intervention fits but previous exertional presyncope warrants close monitoring even in the absence of symptoms today.\n\nTrap: Accepting 89% saturation during monitored training misses the pulmonary hypertension exercise target even when the patient denies symptoms.\n\nReference · Hazzard 8e, Ch. 55, pp. 829, 830 and Rochester et al., Am J Respir Crit Care Med 2023, PMC10449064, question 4, Implementation considerations.",
+    "ref": "Hazzard 8e, Ch. 55, pp. 829, 830 and Rochester et al., Am J Respir Crit Care Med 2023, PMC10449064, question 4, Implementation considerations",
+    "images": [],
+    "topic": 36,
+    "law": false,
+    "chapter": "55",
+    "chapterTitle": "Rehabilitation",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Hazzard 8e and Rochester et al.",
+      "locator": "Ch. 55, pp. 829, 830 and Rochester et al., Am J Respir Crit Care Med 2023, PMC10449064, question 4, Implementation considerations",
+      "outcome": "VERIFIED"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Use telemetry and accept 89% saturation.** Telemetry addresses arrhythmia risk but leaves saturation below the target of more than 90%."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Consider telemetry and titrate oxygen.** Rhythm monitoring addresses the previous arrhythmia. The current 89% falls below the exercise target for pulmonary hypertension."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Pause training until oxygen is weaned.** Stable patients on optimized therapy can begin supervised training with supplemental oxygen when needed."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Use oxygen and monitor symptoms alone.** The oxygen intervention fits but previous exertional presyncope warrants close monitoring even in the absence of symptoms today."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**Prior arrhythmia favors consideration of telemetry. During exercise provide oxygen as needed to maintain saturation above 90%.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Accepting 89% saturation during monitored training misses the pulmonary hypertension exercise target even when the patient denies symptoms.\n\nReference · Hazzard 8e, Ch. 55, pp. 829, 830 and Rochester et al., Am J Respir Crit Care Med 2023, PMC10449064, question 4, Implementation considerations."
+      }
+    ]
+  },
+  {
+    "id": "mcq-192bd428f710a6512c6e3fe5",
+    "sourceIndex": 7572,
+    "kind": "practice",
+    "q": "An 80-year-old with chronic obstructive pulmonary disease completes pulmonary rehabilitation. She follows her home plan safely, prefers walking locally and finds travel exhausting. Her daughter believes attending a maintenance class is essential to preserve the gains. Which counseling best fits?",
+    "o": [
+      "Monthly supervision is the preferred minimum",
+      "Maintenance classes offer proven superiority",
+      "Her independent program is reasonable",
+      "Activity should resume when symptoms recur"
+    ],
+    "c": 2,
+    "accepted": [
+      2
+    ],
+    "t": "Hazzard",
+    "explanation": "**Regular exercise should continue. Supervised maintenance and usual care with independent activity are both reasonable after pulmonary rehabilitation.**\n\n**A. Monthly supervision is the preferred minimum.** The optimal supervision frequency remains uncertain, so a fixed monthly minimum lacks support.\n**B. Maintenance classes offer proven superiority.** Evidence does not show a consistent advantage sufficient to require a supervised maintenance program.\n**C. Her independent program is reasonable.** Her demonstrated ability, travel burden and preference support ongoing exercise without compulsory supervised maintenance.\n**D. Activity should resume when symptoms recur.** Regular activity is recommended after rehabilitation even while the initial benefit persists.\n\nTrap: Maintenance classes may suit patients who need ongoing supervision, but the available evidence allows a safe independent program here.\n\nReference · Hazzard 8e, Ch. 55, pp. 829, 832 and Rochester et al., Am J Respir Crit Care Med 2023, PMC10449064, question 6, Implementation considerations.",
+    "ref": "Hazzard 8e, Ch. 55, pp. 829, 832 and Rochester et al., Am J Respir Crit Care Med 2023, PMC10449064, question 6, Implementation considerations",
+    "images": [],
+    "topic": 36,
+    "law": false,
+    "chapter": "55",
+    "chapterTitle": "Rehabilitation",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Hazzard 8e and Rochester et al.",
+      "locator": "Ch. 55, pp. 829, 832 and Rochester et al., Am J Respir Crit Care Med 2023, PMC10449064, question 6, Implementation considerations",
+      "outcome": "VERIFIED"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Monthly supervision is the preferred minimum.** The optimal supervision frequency remains uncertain, so a fixed monthly minimum lacks support."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Maintenance classes offer proven superiority.** Evidence does not show a consistent advantage sufficient to require a supervised maintenance program."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Her independent program is reasonable.** Her demonstrated ability, travel burden and preference support ongoing exercise without compulsory supervised maintenance."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Activity should resume when symptoms recur.** Regular activity is recommended after rehabilitation even while the initial benefit persists."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**Regular exercise should continue. Supervised maintenance and usual care with independent activity are both reasonable after pulmonary rehabilitation.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Maintenance classes may suit patients who need ongoing supervision, but the available evidence allows a safe independent program here.\n\nReference · Hazzard 8e, Ch. 55, pp. 829, 832 and Rochester et al., Am J Respir Crit Care Med 2023, PMC10449064, question 6, Implementation considerations."
+      }
+    ]
+  },
+  {
+    "id": "mcq-2d03103be22d550a444387a1",
+    "sourceIndex": 7573,
+    "kind": "practice",
+    "q": "בת 79 לאחר אירוע מוחי, יציבה ומשתפת פעולה, מתאימה לשיקום ומעוניינת בו. ציון ברתל 15 מתוך 20. היא מוזנת בזונדה שאינה מפריעה לטיפול. בתה יכולה לסייע בבית וקיים מרכז יום מתאים. מהי מסגרת השיקום המתאימה לה?",
+    "o": [
+      "לשיקום יום בסיוע הבת",
+      "לשיקום בבית בליווי צוות",
+      "לאשפוז שיקומי בשלב הנוכחי",
+      "לאשפוז לאחר גמילה מהזונדה"
+    ],
+    "c": 2,
+    "accepted": [
+      2
+    ],
+    "t": "Israeli law / MoH",
+    "explanation": "**לאחר אירוע מוחי ציון ברתל מתחת ל־16 הוא התוויה לשיקום באשפוז. הזנה בזונדה שאינה מפריעה לטיפול אינה סיבה לדחיית השיקום.**\n\n**א. לשיקום יום בסיוע הבת.** זמינות מרכז יום ועזרה מהבת אינן מבטלות את ההתוויה לאשפוז הנובעת מציון ברתל מתחת ל־16.\n**ב. לשיקום בבית בליווי צוות.** גם בהיעדר קושי סביבתי, די בחומרת הפגיעה התפקודית לאחר האירוע כדי להעדיף שיקום באשפוז.\n**ג. לאשפוז שיקומי בשלב הנוכחי.** הציון 15 נמוך מסף 16 ולכן חומרת הפגיעה מצדיקה אשפוז שיקומי גם בנוכחות תמיכה בבית.\n**ד. לאשפוז לאחר גמילה מהזונדה.** גמילה מהזונדה אינה תנאי להפניה כל עוד אפשר לבצע את הטיפול השיקומי במקביל להזנה.\n\nמלכודת: שיקום יום בסיוע הבת עשוי להתאים מבחינה סביבתית, אך הציון 15 נמוך מהסף הקובע את הצורך באשפוז לאחר אירוע מוחי.\n\nאסמכתא · משרד הבריאות, חוזר מינהל רפואה 4/2009, אמות מידה למתן טיפול שיקומי לקשישים, סעיפים 5.2, 5.3 ו־7.6, עמ׳ 4 ו־6.",
+    "ref": "משרד הבריאות, חוזר מינהל רפואה 4/2009, אמות מידה למתן טיפול שיקומי לקשישים, סעיפים 5.2, 5.3 ו־7.6, עמ׳ 4 ו־6",
+    "images": [],
+    "topic": 36,
+    "law": true,
+    "chapter": "law",
+    "chapterTitle": "Israel Law & Brookdale Data",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "משרד הבריאות",
+      "locator": "משרד הבריאות, חוזר מינהל רפואה 4/2009, אמות מידה למתן טיפול שיקומי לקשישים, סעיפים 5.2, 5.3 ו־7.6, עמ׳ 4 ו־6",
+      "outcome": "VERIFIED"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "א",
+          "body": ". לשיקום יום בסיוע הבת.** זמינות מרכז יום ועזרה מהבת אינן מבטלות את ההתוויה לאשפוז הנובעת מציון ברתל מתחת ל־16."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "ב",
+          "body": ". לשיקום בבית בליווי צוות.** גם בהיעדר קושי סביבתי, די בחומרת הפגיעה התפקודית לאחר האירוע כדי להעדיף שיקום באשפוז."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "ג",
+          "body": ". לאשפוז שיקומי בשלב הנוכחי.** הציון 15 נמוך מסף 16 ולכן חומרת הפגיעה מצדיקה אשפוז שיקומי גם בנוכחות תמיכה בבית."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "ד",
+          "body": ". לאשפוז לאחר גמילה מהזונדה.** גמילה מהזונדה אינה תנאי להפניה כל עוד אפשר לבצע את הטיפול השיקומי במקביל להזנה."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**לאחר אירוע מוחי ציון ברתל מתחת ל־16 הוא התוויה לשיקום באשפוז. הזנה בזונדה שאינה מפריעה לטיפול אינה סיבה לדחיית השיקום.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nמלכודת: שיקום יום בסיוע הבת עשוי להתאים מבחינה סביבתית, אך הציון 15 נמוך מהסף הקובע את הצורך באשפוז לאחר אירוע מוחי.\n\nאסמכתא · משרד הבריאות, חוזר מינהל רפואה 4/2009, אמות מידה למתן טיפול שיקומי לקשישים, סעיפים 5.2, 5.3 ו־7.6, עמ׳ 4 ו־6."
+      }
+    ]
+  },
+  {
+    "id": "mcq-bfac50d2cb35fd308df41bc7",
+    "sourceIndex": 7574,
+    "kind": "practice",
+    "q": "בן 82 לאחר קיבוע שבר בקרסול, יציב ומסוגל לתרגל מעברים. האורתופד אסר דריכה זמנית. המטופל בחר בכתב בשיקום ביתי והצוות וידא שכל צרכיו יקבלו מענה מיטבי בבית. מה נדרש מהגורם המפנה?",
+    "o": [
+      "לדחות את תחילת השיקום עד לדריכה",
+      "להמתין להערכת המעקב של רופא המשפחה",
+      "להפנות לאשפוז חרף בחירת המטופל",
+      "לבדוק את התאמת הטיפול מדי שבוע"
+    ],
+    "c": 3,
+    "accepted": [
+      3
+    ],
+    "t": "Israeli law / MoH",
+    "explanation": "**הגבלת דריכה מצדיקה בדרך כלל שיקום באשפוז. כשהמטופל בחר בכתב בשיקום בקהילה למרות ההתוויה לאשפוז, על המפנה לוודא לפחות אחת לשבוע שהמענה מספק.**\n\n**א. לדחות את תחילת השיקום עד לדריכה.** אפשר לתרגל מעברים גם בהגבלת דריכה, ולכן אין הצדקה לדחות את השיקום עד לחידוש הדריכה.\n**ב. להמתין להערכת המעקב של רופא המשפחה.** ההערכה בידי רופא המשפחה שישה חודשים לאחר סיום השיקום אינה מחליפה את המעקב השבועי של המפנה במהלכו.\n**ג. להפנות לאשפוז חרף בחירת המטופל.** אפשר לחרוג מההתוויה לאשפוז כשניתנה הסכמה לשיקום בקהילה והשירותים נותנים מענה מיטבי.\n**ד. לבדוק את התאמת הטיפול מדי שבוע.** הסכמה בכתב ומענה מיטבי מאפשרים שיקום ביתי, אך המפנה נדרש לעקוב אחריו לפחות אחת לשבוע.\n\nמלכודת: הפניה לאשפוז מתאימה לרבים ממעוכבי הדריכה, אך כאן מתקיימים התנאים לשיקום בקהילה עם מעקב של המפנה.\n\nאסמכתא · משרד הבריאות, חוזר מינהל רפואה 4/2009, אמות מידה למתן טיפול שיקומי לקשישים, סעיפים 5.3, 7.5, 10.4 ו־12.1, עמ׳ 4, 6 ו־8.",
+    "ref": "משרד הבריאות, חוזר מינהל רפואה 4/2009, אמות מידה למתן טיפול שיקומי לקשישים, סעיפים 5.3, 7.5, 10.4 ו־12.1, עמ׳ 4, 6 ו־8",
+    "images": [],
+    "topic": 36,
+    "law": true,
+    "chapter": "law",
+    "chapterTitle": "Israel Law & Brookdale Data",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "משרד הבריאות",
+      "locator": "משרד הבריאות, חוזר מינהל רפואה 4/2009, אמות מידה למתן טיפול שיקומי לקשישים, סעיפים 5.3, 7.5, 10.4 ו־12.1, עמ׳ 4, 6 ו־8",
+      "outcome": "VERIFIED"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "א",
+          "body": ". לדחות את תחילת השיקום עד לדריכה.** אפשר לתרגל מעברים גם בהגבלת דריכה, ולכן אין הצדקה לדחות את השיקום עד לחידוש הדריכה."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "ב",
+          "body": ". להמתין להערכת המעקב של רופא המשפחה.** ההערכה בידי רופא המשפחה שישה חודשים לאחר סיום השיקום אינה מחליפה את המעקב השבועי של המפנה במהלכו."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "ג",
+          "body": ". להפנות לאשפוז חרף בחירת המטופל.** אפשר לחרוג מההתוויה לאשפוז כשניתנה הסכמה לשיקום בקהילה והשירותים נותנים מענה מיטבי."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "ד",
+          "body": ". לבדוק את התאמת הטיפול מדי שבוע.** הסכמה בכתב ומענה מיטבי מאפשרים שיקום ביתי, אך המפנה נדרש לעקוב אחריו לפחות אחת לשבוע."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**הגבלת דריכה מצדיקה בדרך כלל שיקום באשפוז. כשהמטופל בחר בכתב בשיקום בקהילה למרות ההתוויה לאשפוז, על המפנה לוודא לפחות אחת לשבוע שהמענה מספק.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nמלכודת: הפניה לאשפוז מתאימה לרבים ממעוכבי הדריכה, אך כאן מתקיימים התנאים לשיקום בקהילה עם מעקב של המפנה.\n\nאסמכתא · משרד הבריאות, חוזר מינהל רפואה 4/2009, אמות מידה למתן טיפול שיקומי לקשישים, סעיפים 5.3, 7.5, 10.4 ו־12.1, עמ׳ 4, 6 ו־8."
+      }
+    ]
   }
 ]
