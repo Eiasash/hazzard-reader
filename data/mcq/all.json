@@ -7662,7 +7662,7 @@
       3
     ],
     "t": "2020-Subspec",
-    "explanation": "**Cholinesterase inhibitors can cause bradycardia, atrioventricular nodal block and syncope, adverse effects that would trigger deprescribing.**\n\n**A. RAMIPRIL (TRITACE).** Ramipril is an angiotensin-converting enzyme inhibitor that lowers systemic blood pressure and can cause orthostasis, without slowing atrioventricular nodal conduction.\n**B. LERCANIDIPINE ( VASODIP).** Lercanidipine is a dihydropyridine calcium channel blocker without cholinergic activity, so it does not cause the bradycardia or atrioventricular nodal block seen with cholinesterase inhibitors.\n**C. MEMANTIN ( MEMOX).** Memantine is an uncompetitive N-methyl-D-aspartate (NMDA) receptor antagonist rather than a cholinergic enhancer, so it does not slow cardiac conduction. It serves as first-line therapy when cholinesterase inhibitors cause bradycardia.\n**D. DONEPEZIL ( MEMORIT).** Donepezil enhances cholinergic activity, which can provoke vagotonic bradycardia, atrioventricular nodal block, and syncope that prompt stopping the drug.\n\nTrap: MEMANTIN is tempting as the other dementia drug, but it is the alternative when bradycardia occurs.\n\nReference · Hazzard 8e, ch. 59, p. 911.",
+    "explanation": "**Cholinesterase inhibitors can cause bradycardia, atrioventricular nodal block and syncope, adverse effects that would trigger deprescribing.**\n\n**A. RAMIPRIL (TRITACE).** Ramipril is an angiotensin-converting enzyme inhibitor that lowers systemic blood pressure without slowing atrioventricular nodal conduction.\n**B. LERCANIDIPINE ( VASODIP).** Lercanidipine is a dihydropyridine calcium channel blocker without cholinergic activity, so it does not cause the bradycardia or atrioventricular nodal block seen with cholinesterase inhibitors.\n**C. MEMANTIN ( MEMOX).** Memantine is an uncompetitive N-methyl-D-aspartate (NMDA) receptor antagonist rather than a cholinergic enhancer, so it does not slow cardiac conduction.\n**D. DONEPEZIL ( MEMORIT).** Donepezil enhances cholinergic activity, which can provoke vagotonic bradycardia, atrioventricular nodal block, and syncope that prompt stopping the drug.\n\nTrap: MEMANTIN is tempting as the other dementia drug, but it is the alternative when bradycardia occurs.\n\nReference · Hazzard 8e, ch. 59, p. 911.",
     "ref": "Hazzard 7e · p. 1008-1010 · Table 66-6",
     "images": [
       "data/mcq/images/b0d6385e35d82f9b3b46.png"
@@ -7682,7 +7682,7 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". RAMIPRIL (TRITACE).** Ramipril is an angiotensin-converting enzyme inhibitor that lowers systemic blood pressure and can cause orthostasis, without slowing atrioventricular nodal conduction."
+          "body": ". RAMIPRIL (TRITACE).** Ramipril is an angiotensin-converting enzyme inhibitor that lowers systemic blood pressure without slowing atrioventricular nodal conduction."
         }
       ],
       [
@@ -7696,7 +7696,7 @@
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". MEMANTIN ( MEMOX).** Memantine is an uncompetitive N-methyl-D-aspartate (NMDA) receptor antagonist rather than a cholinergic enhancer, so it does not slow cardiac conduction. It serves as first-line therapy when cholinesterase inhibitors cause bradycardia."
+          "body": ". MEMANTIN ( MEMOX).** Memantine is an uncompetitive N-methyl-D-aspartate (NMDA) receptor antagonist rather than a cholinergic enhancer, so it does not slow cardiac conduction."
         }
       ],
       [
@@ -37209,7 +37209,7 @@
       3
     ],
     "t": "Hazzard",
-    "explanation": "**Apneas last at least 10 seconds, and persistent respiratory effort classifies them as obstructive, from anatomic upper-airway obstruction.** Central events lack the signal to breathe.\n\n**A. Bronchospasm despite respiratory effort.** Obstructive events stem from anatomic upper-airway narrowing or inadequate neuromuscular tone, not lower-airway bronchospasm.\n**B. Airway obstruction with no respiratory drive.** Mixed sleep-disordered breathing combines central and obstructive components, whereas his chest and abdominal belts move continuously throughout each 20-second pause.\n**C. An open airway with no respiratory drive.** Failure of the respiratory control center to signal breathing defines central sleep apnea, which stops chest and abdominal belt effort along with airflow.\n**D. Upper-airway obstruction despite effort.** His 20-second pauses exceed the at-least-10-second apnea threshold, and ongoing chest and abdominal effort against a collapsed upper airway confirms obstructive apnea.\n\nTrap: Airway obstruction with no respiratory drive is tempting because obstruction is right, but his effort continues.\n\nReference · Hazzard 8e, ch. 44, pp. 644–646, Figure 44-2.",
+    "explanation": "**Apneas last at least 10 seconds, and persistent respiratory effort classifies them as obstructive, from anatomic upper-airway obstruction.**\n\n**A. Bronchospasm despite respiratory effort.** Obstructive events stem from anatomic upper-airway narrowing or inadequate neuromuscular tone, not lower-airway bronchospasm.\n**B. Airway obstruction with no respiratory drive.** Mixed sleep-disordered breathing combines central and obstructive components, whereas his chest and abdominal belts move continuously throughout each 20-second pause.\n**C. An open airway with no respiratory drive.** Failure of the respiratory control center to signal breathing defines central sleep apnea, which stops chest and abdominal belt effort along with airflow.\n**D. Upper-airway obstruction despite effort.** His 20-second pauses exceed the at-least-10-second apnea threshold, and ongoing chest and abdominal effort against a collapsed upper airway confirms obstructive apnea.\n\nTrap: Airway obstruction with no respiratory drive is tempting because obstruction is right, but his effort continues.\n\nReference · Hazzard 8e, ch. 44, pp. 644–646, Figure 44-2.",
     "ref": "Hazzard 8e, ch. 44, pp. 644–646, Figure 44-2",
     "images": [],
     "topic": 13,
@@ -37257,7 +37257,7 @@
     ],
     "explanationParts": [
       {
-        "text": "**Apneas last at least 10 seconds, and persistent respiratory effort classifies them as obstructive, from anatomic upper-airway obstruction.** Central events lack the signal to breathe.\n"
+        "text": "**Apneas last at least 10 seconds, and persistent respiratory effort classifies them as obstructive, from anatomic upper-airway obstruction.**\n"
       },
       {
         "options": [
@@ -48491,7 +48491,7 @@
       1
     ],
     "t": "Hazzard",
-    "explanation": "**Resistance exercise has compelling evidence for improving muscle function and mass in sarcopenia, started under an expert, at least twice a week, with gains after about 3 months.**\n\n**A. A regular aerobic walking program as the principal exercise modality.** Cardiovascular exercises such as walking, swimming, and bicycling improve endurance but do not treat sarcopenia without resistance training.\n**B. A regular resistance exercise program started with expert supervision.** Weights or elastic bands targeting upper and lower extremities at least twice weekly under initial expert supervision build strength and power while preventing injury.\n**C. Daily vitamin D supplementation for muscle function without deficiency.** Vitamin D may improve muscle function only in severe vitamin D deficiency. Nutritional support instead emphasizes raising protein intake to 1 to 1.2 g per kg daily (up to 1.5 g per kg in disease).\n**D. Scheduled growth hormone therapy to increase skeletal muscle mass.** Trials of growth hormone, combined estrogen-progesterone, and dehydroepiandrosterone yielded negative results, and no medication is approved for sarcopenia.\n\nTrap: Aerobic walking is tempting as usual advice, but it does not treat sarcopenia.\n\nReference · Hazzard 8e, ch. 49, p. 737.",
+    "explanation": "**Resistance exercise has compelling evidence for improving muscle function and mass in sarcopenia, started under an expert, at least twice a week, with gains after about 3 months.**\n\n**A. A regular aerobic walking program as the principal exercise modality.** Cardiovascular exercises such as walking, swimming, and bicycling improve endurance but do not treat sarcopenia without resistance training.\n**B. A regular resistance exercise program started with expert supervision.** Weights or elastic bands targeting upper and lower extremities at least twice weekly under initial expert supervision build strength and power while preventing injury.\n**C. Daily vitamin D supplementation for muscle function without deficiency.** Vitamin D may improve muscle function only in severe vitamin D deficiency.\n**D. Scheduled growth hormone therapy to increase skeletal muscle mass.** Trials of growth hormone, combined estrogen-progesterone, and dehydroepiandrosterone yielded negative results, and no medication is approved for sarcopenia.\n\nTrap: Aerobic walking is tempting as usual advice, but it does not treat sarcopenia.\n\nReference · Hazzard 8e, ch. 49, p. 737.",
     "ref": "Hazzard 8e, ch. 49, p. 737",
     "images": [],
     "topic": 3,
@@ -48529,7 +48529,7 @@
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Daily vitamin D supplementation for muscle function without deficiency.** Vitamin D may improve muscle function only in severe vitamin D deficiency. Nutritional support instead emphasizes raising protein intake to 1 to 1.2 g per kg daily (up to 1.5 g per kg in disease)."
+          "body": ". Daily vitamin D supplementation for muscle function without deficiency.** Vitamin D may improve muscle function only in severe vitamin D deficiency."
         }
       ],
       [
@@ -106386,7 +106386,7 @@
       2
     ],
     "t": "Hazzard",
-    "explanation": "**Most SSRIs, SNRIs, and mirtazapine can be tapered over 2 to 4 weeks, but tricyclics require several months; fluoxetine, with its long half-life, needs no taper and can smooth the last stage of withdrawal from other drugs.**\n\n**A. Over 2 to 4 weeks, as for most SSRIs and SNRIs.** Tapering over 2 to 4 weeks fits selective serotonin reuptake inhibitors, serotonin-norepinephrine reuptake inhibitors, and mirtazapine, whereas tricyclics require several months to avoid discontinuation distress.\n**B. At once, as a single episode needs no taper.** Stopping nortriptyline abruptly risks distressing withdrawal symptoms that can mimic depressive relapse, even though a single remitted episode warrants planned discontinuation.\n**C. Over several months, as tricyclics need a long taper.** Nortriptyline is a tricyclic, and tricyclics require a taper over several months. Stopping is reasonable because his single episode of depression leaves little need for a perpetual maintenance medication.\n**D. With a single fluoxetine 20 mg dose in place of a taper.** A single 20 mg dose of long-acting fluoxetine is reserved to smooth withdrawal symptoms if they persist despite a long taper, not to replace tapering.\n\nTrap: A taper over 2 to 4 weeks tempts as the usual antidepressant taper, but that applies to SSRIs, SNRIs, and mirtazapine; tricyclics need several months.\n\nReference · Hazzard 8e, pp. 1016–1017.",
+    "explanation": "**Most SSRIs, SNRIs, and mirtazapine can be tapered over 2 to 4 weeks, but tricyclics require several months; fluoxetine, with its long half-life, needs no taper and can smooth the last stage of withdrawal from other drugs.**\n\n**A. Over 2 to 4 weeks, as for most SSRIs and SNRIs.** Tapering over 2 to 4 weeks fits selective serotonin reuptake inhibitors, serotonin-norepinephrine reuptake inhibitors, and mirtazapine, whereas tricyclics require several months to avoid discontinuation distress.\n**B. At once, as a single episode needs no taper.** Stopping nortriptyline abruptly risks distressing withdrawal symptoms that can mimic depressive relapse, even though a single remitted episode warrants planned discontinuation.\n**C. Over several months, as tricyclics need a long taper.** Nortriptyline is a tricyclic, and tricyclics require a taper over several months.\n**D. With a single fluoxetine 20 mg dose in place of a taper.** A single 20 mg dose of long-acting fluoxetine is reserved to smooth withdrawal symptoms if they persist despite a long taper, not to replace tapering.\n\nTrap: A taper over 2 to 4 weeks tempts as the usual antidepressant taper, but that applies to SSRIs, SNRIs, and mirtazapine; tricyclics need several months.\n\nReference · Hazzard 8e, pp. 1016–1017.",
     "ref": "Hazzard 8e, pp. 1016–1017",
     "images": [],
     "topic": 4,
@@ -106421,7 +106421,7 @@
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Over several months, as tricyclics need a long taper.** Nortriptyline is a tricyclic, and tricyclics require a taper over several months. Stopping is reasonable because his single episode of depression leaves little need for a perpetual maintenance medication."
+          "body": ". Over several months, as tricyclics need a long taper.** Nortriptyline is a tricyclic, and tricyclics require a taper over several months."
         }
       ],
       [
@@ -112844,7 +112844,7 @@
       2
     ],
     "t": "Hazzard",
-    "explanation": "**Patients with late-stage Parkinson disease who are confined to a wheelchair or cannot perform daily activities often benefit from palliative care consultation.** Clonazepam has cognitive side effects.\n\n**A. Raise clonazepam to 2 mg, the top of its usual range.** Clonazepam already worsened his confusion and also carries risks of falls, rebound anxiety, and dependence, so escalating toward 2 mg is unsafe.\n**B. Use soft restraints during sleep to prevent injuries.** Physical restraints worsen agitation, delirium, and injury rather than safely managing dream enactment, which instead calls for removing bedroom hazards or placing mattresses on the floor.\n**C. Ask palliative care to help set his goals.** Wheelchair confinement, full daily-activity dependence, and refractory symptoms in late-stage Parkinson disease warrant palliative consultation to align goals of care and caregiver support.\n**D. Add quetiapine at bedtime and keep the clonazepam.** Low-dose quetiapine treats levodopa-induced psychosis or nocturnal behavioral disturbance rather than rapid eye movement sleep behavior disorder, and keeping clonazepam perpetuates confusion.\n\nTrap: Raising clonazepam to 2 mg is tempting because it is within the usual range, but it is already confusing him, whereas palliative care helps set goals.\n\nReference · Hazzard 8e, ch. 61, pp. 947, 950.",
+    "explanation": "**Patients with late-stage Parkinson disease who are confined to a wheelchair or cannot perform daily activities often benefit from palliative care consultation.**\n\n**A. Raise clonazepam to 2 mg, the top of its usual range.** Clonazepam already worsened his confusion and also carries risks of falls, rebound anxiety, and dependence, so escalating toward 2 mg is unsafe.\n**B. Use soft restraints during sleep to prevent injuries.** Physical restraints worsen agitation, delirium, and injury rather than safely managing dream enactment, which instead calls for removing bedroom hazards or placing mattresses on the floor.\n**C. Ask palliative care to help set his goals.** Wheelchair confinement, full daily-activity dependence, and refractory symptoms in late-stage Parkinson disease warrant palliative consultation to align goals of care and caregiver support.\n**D. Add quetiapine at bedtime and keep the clonazepam.** Low-dose quetiapine treats levodopa-induced psychosis or nocturnal behavioral disturbance rather than rapid eye movement sleep behavior disorder, and keeping clonazepam perpetuates confusion.\n\nTrap: Raising clonazepam to 2 mg is tempting because it is within the usual range, but it is already confusing him, whereas palliative care helps set goals.\n\nReference · Hazzard 8e, ch. 61, pp. 947, 950.",
     "ref": "Hazzard 8e, ch. 61, pp. 947, 950",
     "images": [],
     "topic": 40,
@@ -112892,7 +112892,7 @@
     ],
     "explanationParts": [
       {
-        "text": "**Patients with late-stage Parkinson disease who are confined to a wheelchair or cannot perform daily activities often benefit from palliative care consultation.** Clonazepam has cognitive side effects.\n"
+        "text": "**Patients with late-stage Parkinson disease who are confined to a wheelchair or cannot perform daily activities often benefit from palliative care consultation.**\n"
       },
       {
         "options": [
@@ -125680,7 +125680,7 @@
       1
     ],
     "t": "Hazzard",
-    "explanation": "**For a person overwhelmed by tasks, break each task into very simple steps, give one- or two-step commands, offer no more than two choices, and remove unnecessary items.** Medication is not the first response.\n\n**A. Give the full plan more slowly so that she understands it.** Explaining an entire bath routine at once overwhelms working memory in moderate Alzheimer disease regardless of pace; tasks should be broken into simple steps with simple verbal commands.\n**B. One instruction at a time, with no more than two choices offered.** Using single-step verbal commands, removing extra toiletries, and keeping a predictable routine ease her disorientation after moving to a smaller bathroom.\n**C. Let her choose freely among her six toiletries to keep her in control.** Presenting six toiletries simultaneously creates task overwhelm; unnecessary items should be removed and at most two simple choices offered.\n**D. Lorazepam half an hour before each bath to ease the anxiety.** Benzodiazepines are avoided in dementia because their cognitive and deliriogenic effects raise the risk of falls and fractures.\n\nTrap: Letting her choose freely among all her toiletries tempts as respecting her control, but too many choices overwhelm her; no more than two at a time are offered.\n\nReference · Hazzard 8e, pp. 925–926, 931, Table 60-6.",
+    "explanation": "**For a person overwhelmed by tasks, break each task into very simple steps, give one- or two-step commands, offer no more than two choices, and remove unnecessary items.**\n\n**A. Give the full plan more slowly so that she understands it.** Explaining an entire bath routine at once overwhelms working memory in moderate Alzheimer disease regardless of pace; tasks should be broken into simple steps with simple verbal commands.\n**B. One instruction at a time, with no more than two choices offered.** Using single-step verbal commands, removing extra toiletries, and keeping a predictable routine ease her disorientation after moving to a smaller bathroom.\n**C. Let her choose freely among her six toiletries to keep her in control.** Presenting six toiletries simultaneously creates task overwhelm; unnecessary items should be removed and at most two simple choices offered.\n**D. Lorazepam half an hour before each bath to ease the anxiety.** Benzodiazepines are avoided in dementia because their cognitive and deliriogenic effects raise the risk of falls and fractures.\n\nTrap: Letting her choose freely among all her toiletries tempts as respecting her control, but too many choices overwhelm her; no more than two at a time are offered.\n\nReference · Hazzard 8e, pp. 925–926, 931, Table 60-6.",
     "ref": "Hazzard 8e, pp. 925–926, 931, Table 60-6",
     "images": [],
     "topic": 6,
@@ -125731,7 +125731,7 @@
     ],
     "explanationParts": [
       {
-        "text": "**For a person overwhelmed by tasks, break each task into very simple steps, give one- or two-step commands, offer no more than two choices, and remove unnecessary items.** Medication is not the first response.\n"
+        "text": "**For a person overwhelmed by tasks, break each task into very simple steps, give one- or two-step commands, offer no more than two choices, and remove unnecessary items.**\n"
       },
       {
         "options": [
@@ -147181,7 +147181,7 @@
       0
     ],
     "t": "Hazzard",
-    "explanation": "**Medical therapy is the accepted first-line treatment for renal artery stenosis, and a trial of 947 patients found no benefit from revascularization over medical management.**\n\n**A. Continue medical therapy without stenting.** At 138/78 mm Hg, intensive blood pressure, antiplatelet, lipid, and glucose control is preferred because the 947-patient trial showed no benefit from revascularization over medical management. Patients assigned to stenting had similar primary composite outcomes after a median follow-up of 3.6 years.\n**B. Stenting to reduce cardiovascular events.** Randomized revascularization trials and meta-analyses demonstrated similar composite cardiovascular and renal event rates whether patients received stenting or medical therapy alone.\n**C. Stenting so the filtration rate improves.** With unilateral stenosis and moderately reduced filtration (her rate is 41 mL/min), renal revascularization usually does not improve kidney function, unlike selected bilateral disease.\n**D. Stopping lisinopril to protect the kidney.** Angiotensin-converting enzyme inhibitors improve blood pressure control in renal artery stenosis and are tolerated by many patients without acute filtration decline.\n\nTrap: Stenting to improve filtration is tempting as saving the kidney, but with unilateral stenosis it usually does not.\n\nReference · Hazzard 8e, ch. 83, pp. 1288–1289.",
+    "explanation": "**Medical therapy is the accepted first-line treatment for renal artery stenosis, and a trial of 947 patients found no benefit from revascularization over medical management.**\n\n**A. Continue medical therapy without stenting.** At 138/78 mm Hg, intensive blood pressure, antiplatelet, lipid, and glucose control is preferred because the 947-patient trial showed no benefit from revascularization over medical management.\n**B. Stenting to reduce cardiovascular events.** Randomized revascularization trials and meta-analyses demonstrated similar composite cardiovascular and renal event rates whether patients received stenting or medical therapy alone.\n**C. Stenting so the filtration rate improves.** With unilateral stenosis and moderately reduced filtration (her rate is 41 mL/min), renal revascularization usually does not improve kidney function, unlike selected bilateral disease.\n**D. Stopping lisinopril to protect the kidney.** Angiotensin-converting enzyme inhibitors improve blood pressure control in renal artery stenosis and are tolerated by many patients without acute filtration decline.\n\nTrap: Stenting to improve filtration is tempting as saving the kidney, but with unilateral stenosis it usually does not.\n\nReference · Hazzard 8e, ch. 83, pp. 1288–1289.",
     "ref": "Hazzard 8e, ch. 83, pp. 1288–1289",
     "images": [],
     "topic": 19,
@@ -147202,7 +147202,7 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Continue medical therapy without stenting.** At 138/78 mm Hg, intensive blood pressure, antiplatelet, lipid, and glucose control is preferred because the 947-patient trial showed no benefit from revascularization over medical management. Patients assigned to stenting had similar primary composite outcomes after a median follow-up of 3.6 years."
+          "body": ". Continue medical therapy without stenting.** At 138/78 mm Hg, intensive blood pressure, antiplatelet, lipid, and glucose control is preferred because the 947-patient trial showed no benefit from revascularization over medical management."
         }
       ],
       [
@@ -160657,7 +160657,7 @@
       0
     ],
     "t": "Hazzard",
-    "explanation": "**A firm, large rectal impaction is evacuated manually before enemas or suppositories, using local anesthetic gel if needed, and a regimen to prevent recurrence follows.**\n\n**A. Perform gentle manual evacuation of the rectum.** Manual evacuation (with local anesthetic gel if needed) clears the firm rectal mass first, followed by hyperosmolar laxatives or enemas to prevent recurrence.\n**B. Give an oil-retention enema before evacuation.** Arachis oil retention enemas loosen colonic impactions, whereas a firm rectal impaction is removed manually first.\n**C. Start oral docusate before attempting removal.** Oral docusate has no effect on colonic motility even at 300 mg/day, risking undertreatment of his 12-day impaction. It also proved inferior to psyllium for softening stools and increasing bowel frequency.\n**D. Give a soapsuds enema before attempting removal.** Soapsuds enemas should never be given to older patients, because they damage the rectal mucosa.\n\nTrap: An oil-retention enema is tempting as gentle softening, but a firm, large rectal impaction is removed manually before enemas.\n\nReference · Hazzard 8e, ch. 87, p. 1376.",
+    "explanation": "**A firm, large rectal impaction is evacuated manually before enemas or suppositories, using local anesthetic gel if needed, and a regimen to prevent recurrence follows.**\n\n**A. Perform gentle manual evacuation of the rectum.** Manual evacuation (with local anesthetic gel if needed) clears the firm rectal mass first, followed by hyperosmolar laxatives or enemas to prevent recurrence.\n**B. Give an oil-retention enema before evacuation.** Arachis oil retention enemas loosen colonic impactions, whereas a firm rectal impaction is removed manually first.\n**C. Start oral docusate before attempting removal.** Oral docusate has no effect on colonic motility even at 300 mg/day, risking undertreatment of his 12-day impaction.\n**D. Give a soapsuds enema before attempting removal.** Soapsuds enemas should never be given to older patients, because they damage the rectal mucosa.\n\nTrap: An oil-retention enema is tempting as gentle softening, but a firm, large rectal impaction is removed manually before enemas.\n\nReference · Hazzard 8e, ch. 87, p. 1376.",
     "ref": "Hazzard 8e, ch. 87, p. 1376",
     "images": [],
     "topic": 8,
@@ -160692,7 +160692,7 @@
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Start oral docusate before attempting removal.** Oral docusate has no effect on colonic motility even at 300 mg/day, risking undertreatment of his 12-day impaction. It also proved inferior to psyllium for softening stools and increasing bowel frequency."
+          "body": ". Start oral docusate before attempting removal.** Oral docusate has no effect on colonic motility even at 300 mg/day, risking undertreatment of his 12-day impaction."
         }
       ],
       [
@@ -179662,7 +179662,7 @@
       2
     ],
     "t": "2021-Dec-Subspec",
-    "explanation": "**Preoperative creatinine above 2 mg/dL is a Revised Cardiac Risk Index predictor, and his measured creatinine of 2.2 mg/dL confirms chronic renal insufficiency.**\n\n**A. נוכחות טרום סוכרת.** The Revised Cardiac Risk Index counts diabetes only when treated with insulin, so a glucose of 117 mg/dL with prediabetes does not qualify.\n**B. Mild Mitral regurgitation.** Mild mitral regurgitation is not a clinical risk factor on the Revised Cardiac Risk Index, unlike heart failure or ischemic heart disease. Severe symptomatic valve disease would raise a different concern.\n**C. קריאטינין >2.** Serum creatinine above 2 mg/dL enters the cardiac risk score for major adverse events. In established chronic kidney disease, reduced muscle mass can mask filtration loss, making 2.2 mg/dL clinically significant.\n**D. פתולוגיה בבדיקת אק\"ג.** The risk index counts pathological Q waves or active myocardial ischemia on an electrocardiogram, not an isolated right bundle branch block.\n\nTrap: An abnormal electrocardiogram finding tempts because ischemic changes raise risk, yet an isolated right bundle branch block does not predict major cardiac events.\n\nReference · Hazzard 8e, pp. 376, 380. Harrison 22e, pp. 3906–3907, Table 492-2.",
+    "explanation": "**Preoperative creatinine above 2 mg/dL is a Revised Cardiac Risk Index predictor, and his measured creatinine of 2.2 mg/dL confirms chronic renal insufficiency.**\n\n**A. נוכחות טרום סוכרת.** The Revised Cardiac Risk Index counts diabetes only when treated with insulin, so a glucose of 117 mg/dL with prediabetes does not qualify.\n**B. Mild Mitral regurgitation.** Mild mitral regurgitation is not a clinical risk factor on the Revised Cardiac Risk Index, unlike heart failure or ischemic heart disease.\n**C. קריאטינין >2.** Serum creatinine above 2 mg/dL enters the cardiac risk score for major adverse events. In established chronic kidney disease, reduced muscle mass can mask filtration loss, making 2.2 mg/dL clinically significant.\n**D. פתולוגיה בבדיקת אק\"ג.** The risk index counts pathological Q waves or active myocardial ischemia on an electrocardiogram, not an isolated right bundle branch block.\n\nTrap: An abnormal electrocardiogram finding tempts because ischemic changes raise risk, yet an isolated right bundle branch block does not predict major cardiac events.\n\nReference · Hazzard 8e, pp. 376, 380. Harrison 22e, pp. 3906–3907, Table 492-2.",
     "ref": "Hazzard 7e · p. 456-458",
     "images": [],
     "topic": 38,
@@ -179729,7 +179729,7 @@
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Mild Mitral regurgitation.** Mild mitral regurgitation is not a clinical risk factor on the Revised Cardiac Risk Index, unlike heart failure or ischemic heart disease. Severe symptomatic valve disease would raise a different concern."
+          "body": ". Mild Mitral regurgitation.** Mild mitral regurgitation is not a clinical risk factor on the Revised Cardiac Risk Index, unlike heart failure or ischemic heart disease."
         }
       ],
       [
@@ -186224,7 +186224,7 @@
       1
     ],
     "t": "2022-Jun-Subspec",
-    "explanation": "**Beta-blockers such as bisoprolol can have an alerting effect and disturb sleep, whereas enalapril, valsartan and doxazosin are antihypertensives, a class that is sedating.** Calcium channel blockers can also be alerting.\n\n**A. ENALAPRIL.** Enalapril is an angiotensin-converting enzyme inhibitor, and antihypertensives are classified as sedating rather than alerting.\n**B. BISOPROLOL ( קרדילוק).** Bisoprolol is a beta-blocker, and beta-blockers are classified as alerting medications that can disturb sleep.\n**C. VALSARTAN (דיובן).** Valsartan is an angiotensin receptor blocker, and antihypertensives are classified as sedating rather than alerting.\n**D. DOXAZOCIN ( קדקס).** Doxazosin is an alpha-adrenergic blocker that lowers blood pressure and causes postural hypotension and dizziness rather than alerting insomnia.\n\nTrap: Doxazosin is tempting because it is often taken at bedtime, but its main problem is postural hypotension rather than insomnia.\n\nReference · Hazzard 8e, ch. 44, p. 658, Table 44-3, and ch. 47, p. 713.",
+    "explanation": "**Beta-blockers such as bisoprolol can have an alerting effect and disturb sleep, whereas enalapril, valsartan and doxazosin are antihypertensives, a class that is sedating.**\n\n**A. ENALAPRIL.** Enalapril is an angiotensin-converting enzyme inhibitor, and antihypertensives are classified as sedating rather than alerting.\n**B. BISOPROLOL ( קרדילוק).** Bisoprolol is a beta-blocker, and beta-blockers are classified as alerting medications that can disturb sleep.\n**C. VALSARTAN (דיובן).** Valsartan is an angiotensin receptor blocker, and antihypertensives are classified as sedating rather than alerting.\n**D. DOXAZOCIN ( קדקס).** Doxazosin is an alpha-adrenergic blocker that lowers blood pressure and causes postural hypotension and dizziness rather than alerting insomnia.\n\nTrap: Doxazosin is tempting because it is often taken at bedtime, but its main problem is postural hypotension rather than insomnia.\n\nReference · Hazzard 8e, ch. 44, p. 658, Table 44-3, and ch. 47, p. 713.",
     "ref": "Hazzard 7e · p. 747",
     "images": [],
     "topic": 13,
@@ -186273,7 +186273,7 @@
     ],
     "explanationParts": [
       {
-        "text": "**Beta-blockers such as bisoprolol can have an alerting effect and disturb sleep, whereas enalapril, valsartan and doxazosin are antihypertensives, a class that is sedating.** Calcium channel blockers can also be alerting.\n"
+        "text": "**Beta-blockers such as bisoprolol can have an alerting effect and disturb sleep, whereas enalapril, valsartan and doxazosin are antihypertensives, a class that is sedating.**\n"
       },
       {
         "options": [
@@ -192056,7 +192056,7 @@
       2
     ],
     "t": "2022-Jun-Subspec",
-    "explanation": "**The core features of dementia with Lewy bodies are parkinsonism, cognitive fluctuations, rapid eye movement sleep behavior disorder and recurrent visual hallucinations.** Systematized delusions are not among them.\n\n**A. פלקטואציות בערנות ובריכוז.** Cognitive fluctuations with prominent variations in attention and alertness are a core feature and can swing screening scores by up to 50% from day to day.\n**B. הזיות ויזואליות חוזרות.** Recurrent well-formed visual hallucinations occur early in about two-thirds of patients, linked to temporal Lewy bodies and marked acetylcholine deficits.\n**C. מחשבות שווא סיסטמיות.** Systematized delusions are classified as a supportive feature rather than a core feature and cannot establish probable dementia with Lewy bodies without core features.\n**D. פרקינסוניזם ספונטאני.** Spontaneous parkinsonism is a core feature occurring in up to 70% of patients, typically bilateral rigidity and bradykinesia with less tremor.\n\nTrap: Delusions sound typical of a psychotic dementia, but the four core features are parkinsonism, fluctuations, dream enactment and visual hallucinations.\n\nReference · Hazzard 8e, ch. 61, p. 942, and ch. 63, pp. 983–984, Table 63-3.",
+    "explanation": "**The core features of dementia with Lewy bodies are parkinsonism, cognitive fluctuations, rapid eye movement sleep behavior disorder and recurrent visual hallucinations.**\n\n**A. פלקטואציות בערנות ובריכוז.** Cognitive fluctuations with prominent variations in attention and alertness are a core feature and can swing screening scores by up to 50% from day to day.\n**B. הזיות ויזואליות חוזרות.** Recurrent well-formed visual hallucinations occur early in about two-thirds of patients, linked to temporal Lewy bodies and marked acetylcholine deficits.\n**C. מחשבות שווא סיסטמיות.** Systematized delusions are classified as a supportive feature rather than a core feature and cannot establish probable dementia with Lewy bodies without core features.\n**D. פרקינסוניזם ספונטאני.** Spontaneous parkinsonism is a core feature occurring in up to 70% of patients, typically bilateral rigidity and bradykinesia with less tremor.\n\nTrap: Delusions sound typical of a psychotic dementia, but the four core features are parkinsonism, fluctuations, dream enactment and visual hallucinations.\n\nReference · Hazzard 8e, ch. 61, p. 942, and ch. 63, pp. 983–984, Table 63-3.",
     "ref": "Hazzard 7e · p. 1034 · Table 68-3",
     "images": [],
     "topic": 6,
@@ -192105,7 +192105,7 @@
     ],
     "explanationParts": [
       {
-        "text": "**The core features of dementia with Lewy bodies are parkinsonism, cognitive fluctuations, rapid eye movement sleep behavior disorder and recurrent visual hallucinations.** Systematized delusions are not among them.\n"
+        "text": "**The core features of dementia with Lewy bodies are parkinsonism, cognitive fluctuations, rapid eye movement sleep behavior disorder and recurrent visual hallucinations.**\n"
       },
       {
         "options": [
@@ -206678,7 +206678,7 @@
       0
     ],
     "t": "2024-May-Subspec",
-    "explanation": "**Low-dose gabapentin reduces uremic pruritus in patients on hemodialysis, alongside more dialysis, treatment of anemia and iron deficiency, a low phosphate and skin care.**\n\n**A. GABAPENTIN במינון נמוך.** Itching affects up to 40% of patients with kidney failure, and low-dose gabapentin eases uremic pruritus on hemodialysis while avoiding standard doses that accumulate in renal failure.\n**B. CALCILESS ( POTASSIUM & SODIUM PHOSPHATE ).** Managing uremic itch requires maintaining a low serum phosphate, whereas a phosphate supplement raises phosphate and can worsen pruritus.\n**C. CIPRALEX (ESCITALOPRAM).** Escitalopram is a selective serotonin reuptake inhibitor without an established role in uremic pruritus, unlike dialysis optimization, low serum phosphate, skin moisturizing, and low-dose gabapentin.\n**D. LYCLEAR CREAM (PERMETHRIN ).** Permethrin eradicates scabies mites, whereas uremic pruritus in hemodialysis stems from kidney failure, xerosis, and metabolic disturbances.\n\nTrap: A phosphate supplement is tempting as a mineral fix, but itch management keeps phosphate low.\n\nKey note: Table 28-4 advises avoiding gabapentin in end-stage renal disease, whereas the credited answer gives low-dose gabapentin on hemodialysis.\n\nReference · Hazzard 8e, ch. 28, p. 392, and ch. 83, p. 1296.",
+    "explanation": "**Low-dose gabapentin reduces uremic pruritus in patients on hemodialysis, alongside more dialysis, treatment of anemia and iron deficiency, a low phosphate and skin care.**\n\n**A. GABAPENTIN במינון נמוך.** Low-dose gabapentin eases uremic pruritus on hemodialysis while avoiding standard doses that accumulate in renal failure.\n**B. CALCILESS ( POTASSIUM & SODIUM PHOSPHATE ).** Managing uremic itch requires maintaining a low serum phosphate, whereas a phosphate supplement raises phosphate and can worsen pruritus.\n**C. CIPRALEX (ESCITALOPRAM).** Escitalopram is a selective serotonin reuptake inhibitor without an established role in uremic pruritus, unlike dialysis optimization, low serum phosphate, skin moisturizing, and low-dose gabapentin.\n**D. LYCLEAR CREAM (PERMETHRIN ).** Permethrin eradicates scabies mites, whereas uremic pruritus in hemodialysis stems from kidney failure, xerosis, and metabolic disturbances.\n\nTrap: A phosphate supplement is tempting as a mineral fix, but itch management keeps phosphate low.\n\nKey note: Table 28-4 advises avoiding gabapentin in end-stage renal disease, whereas the credited answer gives low-dose gabapentin on hemodialysis.\n\nReference · Hazzard 8e, ch. 28, p. 392, and ch. 83, p. 1296.",
     "ref": "Hazzard 8e · p. 1296",
     "images": [],
     "topic": 24,
@@ -206696,7 +206696,7 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". GABAPENTIN במינון נמוך.** Itching affects up to 40% of patients with kidney failure, and low-dose gabapentin eases uremic pruritus on hemodialysis while avoiding standard doses that accumulate in renal failure."
+          "body": ". GABAPENTIN במינון נמוך.** Low-dose gabapentin eases uremic pruritus on hemodialysis while avoiding standard doses that accumulate in renal failure."
         }
       ],
       [
@@ -215296,7 +215296,7 @@
       2
     ],
     "t": "2024-Sep-Subspec",
-    "explanation": "**Moderate-to-excessive alcohol use is an established risk factor for breast cancer, alongside early menarche, late menopause, a first birth after age 30, obesity and high endogenous hormone levels.** Most of these factors raise risk between 1.1 and more than 4 times that of the general population.\n\n**A. וסת ראשונה בגיל מאוחר.** The risk factor is early menarche, which lengthens lifetime estrogen exposure; a late first period shortens it.\n**B. לידות מרובות.** The reproductive risk factor is a late first birth after age 30, not having many children.\n**C. שתיית אלכוהול.** Moderate-to-excessive alcohol use is an established modifiable breast cancer risk factor, sitting in the 1.1 to more than 4 times relative risk range.\n**D. תת משקל.** Obesity and postmenopausal hormone exposure raise breast cancer risk, whereas low body weight is not an established risk factor.\n\nTrap: Late menarche tempts because the age at menarche matters, but it is early menarche that raises risk by lengthening estrogen exposure.\n\nReference · Hazzard 8e, p. 1396.",
+    "explanation": "**Moderate-to-excessive alcohol use is an established risk factor for breast cancer, alongside early menarche, late menopause, a first birth after age 30, obesity and high endogenous hormone levels.**\n\n**A. וסת ראשונה בגיל מאוחר.** The risk factor is early menarche, which lengthens lifetime estrogen exposure; a late first period shortens it.\n**B. לידות מרובות.** The reproductive risk factor is a late first birth after age 30, not having many children.\n**C. שתיית אלכוהול.** Moderate-to-excessive alcohol use is an established modifiable breast cancer risk factor, sitting in the 1.1 to more than 4 times relative risk range.\n**D. תת משקל.** Obesity and postmenopausal hormone exposure raise breast cancer risk, whereas low body weight is not an established risk factor.\n\nTrap: Late menarche tempts because the age at menarche matters, but it is early menarche that raises risk by lengthening estrogen exposure.\n\nReference · Hazzard 8e, p. 1396.",
     "ref": "Hazzard 8e · p. 1396",
     "images": [],
     "topic": 26,
@@ -215349,7 +215349,7 @@
     ],
     "explanationParts": [
       {
-        "text": "**Moderate-to-excessive alcohol use is an established risk factor for breast cancer, alongside early menarche, late menopause, a first birth after age 30, obesity and high endogenous hormone levels.** Most of these factors raise risk between 1.1 and more than 4 times that of the general population.\n"
+        "text": "**Moderate-to-excessive alcohol use is an established risk factor for breast cancer, alongside early menarche, late menopause, a first birth after age 30, obesity and high endogenous hormone levels.**\n"
       },
       {
         "options": [
@@ -269367,7 +269367,7 @@
     "suppliedArticle": false,
     "explanationIncomplete": false,
     "images": [],
-    "explanation": "**Flexion of both elbows with leg extension classically suggests injury above the midbrain on both sides.** Preserved pupillary responses support this interpretation. Posturing alone cannot localize a lesion precisely in a person with coma.\n\n**A. חוט שדרה צווארי.** Cervical spinal cord injury causes tetraplegia and sensory deficits rather than coma with flexor posturing.\n**B. דו צדדי מעל Midbrain.** Bilateral lesions rostral to the midbrain produce elbow and wrist flexion while leaving midbrain and third cranial nerve pupillary light reflexes intact.\n**C. ב-Pons תחתון.** Lower pontine lesions caudal to the midbrain cause elbow and wrist extension with pronation, pinpoint pupils below 1 mm, and absent reflex eye movements.\n**D. באונה פרונטלית.** Unilateral frontal lesions cause abulia or gaze deviation rather than coma with bilateral decorticate posturing.\n\nTrap: Lower pontine injury favors an extensor response, whereas the elbows here flex. The posture is a clue to the level of injury, not proof of it.\n\nReference · Harrison 22e, ch. 30, pp. 187, 189–190.",
+    "explanation": "**Flexion of both elbows with leg extension classically suggests injury above the midbrain on both sides.**\n\n**A. חוט שדרה צווארי.** Cervical spinal cord injury causes tetraplegia and sensory deficits rather than coma with flexor posturing.\n**B. דו צדדי מעל Midbrain.** Bilateral lesions rostral to the midbrain produce elbow and wrist flexion while leaving midbrain and third cranial nerve pupillary light reflexes intact.\n**C. ב-Pons תחתון.** Lower pontine lesions caudal to the midbrain cause elbow and wrist extension with pronation, pinpoint pupils below 1 mm, and absent reflex eye movements.\n**D. באונה פרונטלית.** Unilateral frontal lesions cause abulia or gaze deviation rather than coma with bilateral decorticate posturing.\n\nTrap: Lower pontine injury favors an extensor response, whereas the elbows here flex. The posture is a clue to the level of injury, not proof of it.\n\nReference · Harrison 22e, ch. 30, pp. 187, 189–190.",
     "optionRationales": [
       [
         {
@@ -269400,7 +269400,7 @@
     ],
     "explanationParts": [
       {
-        "text": "**Flexion of both elbows with leg extension classically suggests injury above the midbrain on both sides.** Preserved pupillary responses support this interpretation. Posturing alone cannot localize a lesion precisely in a person with coma.\n"
+        "text": "**Flexion of both elbows with leg extension classically suggests injury above the midbrain on both sides.**\n"
       },
       {
         "options": [
@@ -291103,7 +291103,7 @@
     "suppliedArticle": false,
     "explanationIncomplete": false,
     "images": [],
-    "explanation": "**Post-infarction papillary muscle rupture causes acute pulmonary edema, hypotension, and cardiogenic shock.** A new short early systolic murmur on day 3 after myocardial infarction signals acute severe mitral regurgitation. Abrupt regurgitation into a noncompliant left atrium spikes pulmonary venous pressure and cuts off the murmur before S2.\n\n**A. עליה משמעותית בלחץ הדם.** Massive regurgitation into an unprepared left atrium cuts forward stroke volume, so systemic arterial pressure falls with a narrow pulse pressure rather than rising.\n**B. בצקת ריאות.** After myocardial infarction (within 2-7 days of presentation, when papillary muscle rupture occurs), sudden volume overload into a noncompliant left atrium spikes pulmonary venous pressure and causes acute pulmonary edema.\n**C. דופק לא סדיר.** Atrial fibrillation classically accompanies chronic mitral regurgitation with longstanding left atrial dilation.\n**D. קול רביעי.** A fourth heart sound is often audible in acute severe mitral regurgitation when the patient is in sinus rhythm. Acute severe mitral regurgitation from papillary muscle rupture is often signaled by chest pain, hypotension and pulmonary edema.\n\nTrap: Expecting a rise in blood pressure is the error: in acute severe mitral regurgitation the arterial pressure may be reduced, with a narrow pulse pressure.\n\nKey note: The key gives pulmonary edema, but Harrison also states that a fourth heart sound is often audible in acute severe mitral regurgitation when the patient is in sinus rhythm.\n\nReference · Hazzard 8e, ch. 75, p. 1158. Harrison 22e, ch. 44, p. 284, Table 44-1; ch. 275, p. 2053.",
+    "explanation": "**Post-infarction papillary muscle rupture causes acute pulmonary edema, hypotension, and cardiogenic shock.**\n\n**A. עליה משמעותית בלחץ הדם.** Massive regurgitation into an unprepared left atrium cuts forward stroke volume, so systemic arterial pressure falls with a narrow pulse pressure rather than rising.\n**B. בצקת ריאות.** After myocardial infarction (within 2-7 days of presentation, when papillary muscle rupture occurs), sudden volume overload into a noncompliant left atrium spikes pulmonary venous pressure and causes acute pulmonary edema.\n**C. דופק לא סדיר.** Atrial fibrillation classically accompanies chronic mitral regurgitation with longstanding left atrial dilation.\n**D. קול רביעי.** A fourth heart sound is often audible in acute severe mitral regurgitation when the patient is in sinus rhythm.\n\nTrap: Expecting a rise in blood pressure is the error: in acute severe mitral regurgitation the arterial pressure may be reduced, with a narrow pulse pressure.\n\nKey note: The key gives pulmonary edema, but Harrison also states that a fourth heart sound is often audible in acute severe mitral regurgitation when the patient is in sinus rhythm.\n\nReference · Hazzard 8e, ch. 75, p. 1158. Harrison 22e, ch. 44, p. 284, Table 44-1; ch. 275, p. 2053.",
     "optionRationales": [
       [
         {
@@ -291130,13 +291130,13 @@
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". קול רביעי.** A fourth heart sound is often audible in acute severe mitral regurgitation when the patient is in sinus rhythm. Acute severe mitral regurgitation from papillary muscle rupture is often signaled by chest pain, hypotension and pulmonary edema."
+          "body": ". קול רביעי.** A fourth heart sound is often audible in acute severe mitral regurgitation when the patient is in sinus rhythm."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Post-infarction papillary muscle rupture causes acute pulmonary edema, hypotension, and cardiogenic shock.** A new short early systolic murmur on day 3 after myocardial infarction signals acute severe mitral regurgitation. Abrupt regurgitation into a noncompliant left atrium spikes pulmonary venous pressure and cuts off the murmur before S2.\n"
+        "text": "**Post-infarction papillary muscle rupture causes acute pulmonary edema, hypotension, and cardiogenic shock.**\n"
       },
       {
         "options": [
