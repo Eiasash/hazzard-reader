@@ -2,6 +2,13 @@
   "schema": 1,
   "releases": [
     {
+      "version": "v826",
+      "date": "2026-12-16",
+      "changes": [
+        "109 hidden practice questions on cancer care, kidney disease, blood disorders, arthritis and emergency care return after a fresh check; 16 were rewritten."
+      ]
+    },
+    {
       "version": "v825",
       "date": "2026-12-16",
       "changes": [
