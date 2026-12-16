@@ -69,7 +69,7 @@ For a file, give its exact relative name under `guidelines/`, `law/`, `law-sourc
 2. **Stem without its deciding fact.** Remove the one fact the key turns on. If the key is still the only sensible answer, that fact is not doing the work and the item fails.
 3. **Near-miss.** For each distractor, write the single change to the stem that would make it the key. A distractor with no such change is dead and is replaced. That change is what its option block teaches.
 
-**Read. Form giveaways found in release reads (16.12.2026).** These passed the screens above and were caught only by a reader, about one item in three in the batches read that night. The release reader marks each one MUST FIX.
+**Read. Form giveaways found in release reads (16.12.2026).** These pass the screens above and are caught only by a reader. The release reader marks each one MUST FIX.
 
 | Giveaway | Bad | Good |
 |---|---|---|
