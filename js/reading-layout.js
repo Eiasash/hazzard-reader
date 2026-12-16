@@ -842,6 +842,16 @@ window.HazzardReading = (() => {
       (frame?.matches('.reading-table-frame')?frame:host).append(link);return;
     }
   }
+  // dir=auto skips children with their own direction, including every source link.
+  // Read the assembled row itself so its separators follow the citation order.
+  function arrangeSources(fold){
+    const {textDir,formatSourceItem}=HazzardChapterContent;
+    const direction=node=>textDir(clean(node.textContent));
+    fold.dir=direction(fold);
+    fold.firstElementChild.dir=fold.dir;
+    for(const row of fold.querySelectorAll(':scope > div:not([popover])'))row.dir=direction(row);
+    for(const item of fold.querySelectorAll('.source-item'))formatSourceItem(item);
+  }
   function separateSourceItems(row){
     let previous=false,separators=[];
     for(const node of [...row.childNodes]){
@@ -941,7 +951,7 @@ window.HazzardReading = (() => {
       .filter(fold=>!fold.closest('[hidden]'));
     const references=sourceFooter(pages,new Map(),false);
     const final=references.querySelector('details')||disclosure('Sources','reading-sources');
-    final.classList.add('chapter-sources');final.dataset.readerMetadata='chapter-sources';final.dir='ltr';
+    final.classList.add('chapter-sources');final.dataset.readerMetadata='chapter-sources';
     if(copy.dataset.readingArranged)final.dataset.readingFullOnly='1';
     const seen=new Set(),hams={pages:new Map(),locators:new Set(),cited:false};
     collectHamsSources(final,hams);
@@ -954,14 +964,14 @@ window.HazzardReading = (() => {
         const id=JSON.stringify([key,hrefs]);
         if(!seen.has(id)){
           seen.add(id);
-          const row=document.createElement('div');row.dir='auto';row.append(...entries);
+          const row=document.createElement('div');row.append(...entries);
           separateSourceItems(row);final.append(row);
         }
       }
       fold.hidden=true;
     }
     if(hams.cited){
-      const row=document.createElement('div');row.dir='ltr';
+      const row=document.createElement('div');
       const label="Ham's 8e"+(hams.pages.size?', '+hamsPageLabel(hams.pages):'');
       row.append(meta('span','source-item',label));
       for(const locator of hams.locators)row.append(' · ',meta('span','source-item',locator));
@@ -1060,6 +1070,7 @@ window.HazzardReading = (() => {
         if(available.length)replacement.setAttribute('aria-label',label+' · Open page '+available[0].textContent);
         button.replaceWith(replacement);box.remove();
       }
+      arrangeSources(final);
       copy.append(final);
     }
     cleanSourceGaps(copy);

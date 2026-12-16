@@ -162,6 +162,55 @@ def _reading_files(src, catalog, collections, evidence, manifest, write):
         })
 
 
+
+def _search_parts(src, catalog, write):
+    """Project the checked chapter index and actual question fields into fetchable groups.
+
+    A whole-word hit must contain the query's contiguous letter/digit runs.
+    The reader checks the original text for every suggested group, including
+    punctuation, Unicode boundaries, aliases and multi-word combinations.
+    """
+    reading = json.loads((src / "data/search-index.json").read_bytes())
+    options = json.loads((src / "data/mcq/search-options.json").read_bytes())
+    parts = {}
+    for page in reading:
+        chapter = page[0]
+        number = re.fullmatch(r"(\d+)s?", chapter)
+        name = int(number[1]) // 3 if number else chapter
+        if chapter.startswith("H"):
+            name = "H" + str(int(chapter[1:-1]) // 100)
+        parts.setdefault(name, []).append(page)
+
+    tokens = re.compile(r"[0-9a-z_\u05d0-\u05ea]+")
+    # Removing printed-page labels in cleanSearchSnippet can join two runs.
+    page_label = re.compile(r"\(\s*(?:printed\s+|pp?\.?\s*)\d+(?:(?:\s*[-\u2013\u2014,]\s*)(?:pp?\.?\s*)?\d+)*\s*\)", re.I)
+
+    def emit(folder, groups, texts):
+        counts = {}
+        for index, group in enumerate(groups):
+            write(f"{folder}/{index}.json", group)
+            for text in texts(group):
+                for word in tokens.findall(text.lower()):
+                    counts.setdefault(word, Counter())[index] += 1
+        buckets = [{} for _ in range(16)]
+        for word, counter in sorted(counts.items()):
+            key = (ord(word[0]) + ord(word[-1]) + len(word)) % len(buckets)
+            buckets[key][word] = [index for index, _ in counter.most_common()]
+        for i, entries in enumerate(buckets):
+            write(f"{folder}/terms-{i}.json", entries)
+        write(f"{folder}/parts.json", {"count": len(groups), "buckets": len(buckets)})
+
+    def question_text(group):
+        for item, choices in group:
+            if choices is not None:
+                for value in [item["q"], *choices, item["id"]]:
+                    yield page_label.sub("", value)
+
+    emit("data/search", list(parts.values()), lambda group: (block for _, blocks, *_ in group for block in blocks))
+    questions = [[item, options.get(item["id"])] for item in catalog]
+    emit("data/mcq/search", [questions[i:i + 256] for i in range(0, len(questions), 256)], question_text)
+
+
 def generate(out, paths):
     if __package__:
         from .generate_question_data import clean_question
@@ -231,6 +280,7 @@ def generate(out, paths):
         paths.add(name)
 
     _reading_files(src, catalog, collections, evidence, manifest, write)
+    _search_parts(src, catalog, write)
     positions = {q["id"]: i for i, q in enumerate(catalog)}
     chapters = {}
     for i, q in enumerate(catalog):

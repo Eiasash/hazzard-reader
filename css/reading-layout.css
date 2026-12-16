@@ -115,6 +115,11 @@ body #reader #copy .reading-sources .reading-page-trigger,#panel .reading-source
   font:inherit;background:none;border:0;color:var(--accent);text-decoration:underline;text-underline-offset:.15em;box-shadow:none;cursor:pointer
 }
 .reading-sources .reading-page-range {white-space:nowrap}
+/* Move a citation as a unit. Only a citation wider than the column wraps internally. */
+.reading-sources .source-aside {
+  display:inline-block;inline-size:max-content;max-inline-size:100%;
+  white-space:normal;overflow-wrap:anywhere;vertical-align:top;
+}
 
 /* Shared reading tables and book crops, including study summaries and feedback. */
 :is(#copy[data-summary-mode],#tableViewer) tbody tr>:first-child {font-weight:600}

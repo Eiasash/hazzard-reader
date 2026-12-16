@@ -735,7 +735,7 @@ window.HazzardEvidence = (() => {
       // A named work can follow a locator with "and" or just a comma.
       // Keep joined book locators and plain section titles in the same span.
       if((ch===','||ch===' ')&&/\d[a-z]?$/i.test(rest.slice(start,i))){
-        const join=rest.slice(i).match(/^(?:,\s*(?:and\s+)?|\s+and\s+)(?=\p{Lu})/u);
+        const join=rest.slice(i).match(/^(?:,\s*(?:and\s+)?|\s+and\s+)(?=\p{Lu}|\d+[-\u2013]?\p{L})/u);
         if(join){
           const next=rest.slice(i+join[0].length);
           const bookPart=/^(?:Hazzard|Ch(?:apter)?s?|Tables?|Fig(?:ure)?s?|Box(?:es)?|Sections?|pp?|Pages?|Printed|AccessMedicine)\b/i;
@@ -864,7 +864,9 @@ window.HazzardEvidence = (() => {
     }
     const stripped=clause.replace(/\b(?:Tables?|Fig(?:ure)?s?\.?|Box|Ch(?:apter)?\.?|\u05e4\u05e8\u05e7|\u05d8\u05d1\u05dc\u05d4|\u05d0\u05d9\u05d5\u05e8)\s*\d+(?:\s*[-–]\s*\d+[a-z]?)?(?:\s*(?:,|and|&)\s*\d+(?:\s*[-–]\s*\d+[a-z]?))*/gi,' ');
     const ranges=[],pageSet=new Set();
-    const pageListRe=new RegExp(String.raw`(?:\bpp?\.?\s*(?=\d)|\bpages?\s+(?=\d)|\u05e2\u05de[\u05f3']?\s*(?=\d)|\u05e2\u05de\u05d5\u05d3(?:\u05d9\u05dd)?\s+(?=\d))((?:`+HazzardChapterContent.PAGE_LIST+String.raw`)(?:\s+and\s+\d+(?:\s*[\u2013-]\s*\d+)?)?)`,'giu');
+    // Both sides of "and" require complete page numbers. A digit in a tool name belongs to that name.
+    const pages=HazzardChapterContent.PAGE_LIST;
+    const pageListRe=new RegExp(String.raw`(?:\bpp?\.?\s*(?=\d)|\bpages?\s+(?=\d)|\u05e2\u05de[\u05f3']?\s*(?=\d)|\u05e2\u05de\u05d5\u05d3(?:\u05d9\u05dd)?\s+(?=\d))(${pages}(?:\s+and\s+${pages})?)`,'giu');
     const chapterFor=p=>{const entry=tocChapters.find(c=>Number(c.start)<=p&&p<=Number(c.end));return entry?String(entry.chapter):null;};
     // AccessMedicine numbers restart in every chapter PDF. Only a separately identified printed page
     // can index the reader. Keep the named chapters and objects even when there is no printed page.
