@@ -165,13 +165,15 @@ function applyLayout(article,layout){
   }
 }
 // Isolate the Hebrew label with its number, including when a link supplies the number.
-function formatHebrewReferences(block){
+function formatHebrewReferences(block,sourceLine=false){
   if(!isProseNode(block))return;
   const number=String.raw`(?:(?<![A-Za-z\u05d0-\u05ea\d])[+−])?\d+(?:,\d{3})*(?:[./]\d+(?:,\d{3})*)*[%‰]?(?:[–—־-]\d+(?:,\d{3})*(?:[./]\d+(?:,\d{3})*)*[%‰]?)*\+?`;
   const label=String.raw`(?:סעיפ(?:ים|י)?|סעיף|נוהל|חוזר|עמוד(?:ים)?|עמ[׳']|מיום|פרק)`;
   const subclause=String.raw`\((?:\d+|[א-ת]{1,3})\)`;
   const locator=label+'[ \\t]+(?:'+number+'(?:[א-ת]{0,2}(?:'+subclause+')*)?|[א-ת](?=[ ,.;]|$))';
-  const pattern=new RegExp(locator+'(?:,[ \\t]*'+locator+')*','gu');
+  // Source lists also group the enclosing citation, including nested legal subclauses.
+  const aside=sourceLine?/(?<![\p{L}\d])\((?:[^()\n]|\([^()\n]*\))*\)/u.source+'|':'';
+  const pattern=new RegExp(aside+locator+'(?:,[ \\t]*'+locator+')*','gu');
   const source=block.textContent;
   for(const hit of [...source.matchAll(pattern)].reverse()){
     const walker=document.createTreeWalker(block,NodeFilter.SHOW_TEXT);
@@ -186,7 +188,8 @@ function formatHebrewReferences(block){
     // Keep the label inside a single citation. Lifting one end past its link
     // would turn the unwrapped remainder into a second keyboard stop.
     const link=first[0].parentElement.closest('a[href]');
-    const boundary=link&&block.contains(link)&&link.contains(last[0])?link:block;
+    const insideLink=link&&block.contains(link)&&link.contains(last[0]);
+    const boundary=insideLink?link:block;
     const range=document.createRange();range.setStart(...first);range.setEnd(...last);
     for(let edge of ['start','end']){
       let node=edge==='start'?first[0]:last[0];
@@ -196,10 +199,14 @@ function formatHebrewReferences(block){
     }
     // A range between two sources may cover only the tail of the first.
     // Preserve both destinations instead of splitting either citation.
-    if(boundary===block&&[range.startContainer,range.endContainer].some(node=>
+    if(!insideLink&&[range.startContainer,range.endContainer].some(node=>
       (node.nodeType===3?node.parentElement:node).closest('a[href]')))continue;
     if(!isProseRange(range))continue;
-    const group=document.createElement('bdi');group.dir='rtl';group.lang='he';group.className='he-locator';
+    const group=document.createElement('bdi'),parenthesis=hit[0].startsWith('(');
+    // In a Hebrew list, a legal section number still reads from the section sign onward.
+    group.dir=/^\(\s*\u00a7/u.test(hit[0])?'ltr':textDir(hit[0]);
+    if(group.dir==='rtl')group.lang='he';
+    group.className=parenthesis?'source-aside':'he-locator';
     group.append(range.extractContents());range.insertNode(group);
     const nums=proseWalker(group),nodes=[];
     while(nums.nextNode())if(!nums.currentNode.parentElement.closest('bdi[dir=ltr],[data-bidi-edge=both]'))nodes.push(nums.currentNode);
@@ -228,6 +235,13 @@ function formatHebrewReferences(block){
     }
     if(last){frag.append(node.data.slice(last));node.replaceWith(frag);}
   }
+}
+// A mixed source list can have both English and Hebrew entries. Group
+// parenthetical locators before the reader registers their highlight units.
+function formatSourceItem(item){
+  if(!/[\u05d0-\u05ea]/u.test(item.textContent)&&!item.closest('[dir=rtl]'))return;
+  item.dir=textDir(item.textContent);
+  formatHebrewReferences(item,true);
 }
 function placeExamQuestions(copy,exam){
   if(!exam)return;
@@ -871,6 +885,6 @@ function decorateBlocks(root){
   }
   markTraps(root);
 }
-  return {nonProseSelector,isProseNode,isProseRange,proseWalker,formatHebrewReferences,tidyBrackets,isolateMixedText,renderMarkdown,prepareMarkdown,smoothPageMarkers,searchText,searchBlocks,textKey,applyLayout,formatReadEndMatter,placeOpeningPage,presentChapter,headingLabel,wrapInlineCitations,isCitationAside,withoutCitationAsides,PAGE_LIST,
+  return {nonProseSelector,isProseNode,isProseRange,proseWalker,formatHebrewReferences,formatSourceItem,tidyBrackets,isolateMixedText,renderMarkdown,prepareMarkdown,smoothPageMarkers,searchText,searchBlocks,textKey,applyLayout,formatReadEndMatter,placeOpeningPage,presentChapter,headingLabel,wrapInlineCitations,isCitationAside,withoutCitationAsides,PAGE_LIST,
     BLOCK_LABEL,PRACTICE_LABEL,blockLead,textDir,disclosure,practiceFold,sourceText,foldPractice,decorateBlocks};
 })();

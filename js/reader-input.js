@@ -1,7 +1,6 @@
 function browserSelectsReaderText(){return document.documentElement.classList.contains('browser-text-selection');}
-// Fold headers are controls (a tap opens the fold), except a memory hook's header line (title and mnemonic): a hold
-// highlights it like any other Revision line; a plain tap still opens the fold.
-const FOLD_HEADER='summary:not(.memory-hook > summary)';
+// Real caption text and memory hooks support a hold to mark and a tap to expand.
+const FOLD_HEADER='summary:not(.memory-hook > summary,.reading-table-title:not([data-reader-metadata]))';
 /* Finger strokes use Android's touch stream. A swipe before the hold belongs
    to the browser. Once the hold wins, preview and save share the same Range. */
 function isReaderControl(target){
