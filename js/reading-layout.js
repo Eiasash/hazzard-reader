@@ -125,8 +125,9 @@ window.HazzardReading = (() => {
   const hamsEdition=/^\(?(?:From\s+)?Ham['’]s\s+8e\b(?:,\s*|\s+)?/i;
   const hamsCitation=new RegExp(String.raw`^\(?(?:From\s+)?Ham['’]s\s+8e(?:,\s*|\s+\(?)(?:pp?\.)\s+(${hamsRange}(?:,\s*${hamsRange})*)\)*$`,'i');
   function addSource(sources,text,href){
+    // A printed-page mark lists as its page ("[p. 1152]" as "p. 1152"), so it joins the same page cited without brackets.
     text=clean(text).replace(/^(?:(?:Sources?|References?|מקור(?:ות)?)\s*:\s*|From\s+(?=Ham['’]s))/iu,'')
-      .replace(/^[\s,;·:.]+|[\s,;·:.]+$/g,'');
+      .replace(/\[\s*(pp?\.\s*\d[^\]]*?)\s*\]/gu,'$1').replace(/^[\s,;·:.]+|[\s,;·:.]+$/g,'');
     if(!/[\p{L}\p{N}]/u.test(text))return;
     const match=href?.match(/[?&]chapter=(\d+)#p(\d+)$/);
     if(match){

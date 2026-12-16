@@ -207,6 +207,7 @@ for(const block of reader.copy.querySelectorAll(':is(li,p,td,th,dd):has(a[href])
  if(/^laws?$/.test(reader.cid))HazzardReading.prepareLawSources(reader.copy,registerLayoutPart);
  HazzardReading.arrange(reader.copy,reader.cid,registerLayoutPart);
  if(/^\d+$/.test(reader.cid))HazzardReading.prepareBook(reader.copy,reader.cid);
+ HazzardChapterContent.sizePageMarks(reader.copy,{book:/^\d+$/.test(reader.cid)});
 // Some saved text only has its final whitespace once page markers and source notes move: the same restore match
 // runs again on the arranged page.
 if(reader.unplacedRanges.length||reader.highlightHistory.length){

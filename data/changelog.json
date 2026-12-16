@@ -2,6 +2,17 @@
   "schema": 1,
   "releases": [
     {
+      "version": "v825",
+      "date": "2026-12-16",
+      "changes": [
+        "Topics now cover every question: questions filed under Harrison have their own Harrison topics, and one tap on a topic from All topics chooses it.",
+        "A full past paper you sit from now on keeps its answers, so an earlier result reopens with Review answers, Practice missed and Score by chapter.",
+        "After a review set with mistakes, Review mistakes comes first.",
+        "Leftover printed page marks such as [p. 12] no longer interrupt the reading text: they move to the page's Sources like its other page references.",
+        "Flashcards with nothing left due offer All cards and show when the next cards are due."
+      ]
+    },
+    {
       "version": "v824",
       "date": "2026-12-16",
       "changes": [
