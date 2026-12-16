@@ -487795,15 +487795,15 @@
     "o": [
       "Edoxaban 30 mg once daily",
       "Edoxaban 60 mg once daily",
-      "Rivaroxaban 20 mg once daily",
-      "Rivaroxaban 15 mg once daily"
+      "Rivaroxaban 20 mg daily",
+      "Rivaroxaban 15 mg daily"
     ],
     "c": 0,
     "accepted": [
       0
     ],
     "t": "Hazzard",
-    "explanation": "**For venous thromboembolism, edoxaban follows parenteral treatment and is reduced to 30 mg daily at a creatinine clearance of 15 to 50 mL/min.**\n\n**A. Edoxaban 30 mg once daily.** He has completed the 5-day lead-in and his clearance falls within the renal dose reduction band.\n**B. Edoxaban 60 mg once daily.** This is the usual dose after parenteral therapy, but his clearance of 38 mL/min requires a reduction.\n**C. Rivaroxaban 20 mg once daily.** The 20 mg daily regimen follows 21 days of rivaroxaban at 15 mg twice daily.\n**D. Rivaroxaban 15 mg once daily.** A 15 mg dose is used twice daily during initial treatment, followed by 20 mg daily.\n\nTrap: Edoxaban 60 mg once daily accounts for the completed lead-in but misses the renal adjustment.\n\nReference · Hazzard 8e, ch. 96, p. 1520.",
+    "explanation": "**For venous thromboembolism, edoxaban follows parenteral treatment and is reduced to 30 mg daily at a creatinine clearance of 15 to 50 mL/min.**\n\n**A. Edoxaban 30 mg once daily.** He has completed the 5-day lead-in and his clearance falls within the renal dose reduction band.\n**B. Edoxaban 60 mg once daily.** This is the usual dose after parenteral therapy, but his clearance of 38 mL/min requires a reduction.\n**C. Rivaroxaban 20 mg daily.** The 20 mg daily regimen follows 21 days of rivaroxaban at 15 mg twice daily.\n**D. Rivaroxaban 15 mg daily.** A 15 mg dose is used twice daily during initial treatment, followed by 20 mg daily.\n\nTrap: Edoxaban 60 mg once daily accounts for the completed lead-in but misses the renal adjustment.\n\nReference · Hazzard 8e, ch. 96, p. 1520.",
     "ref": "Hazzard 8e, ch. 96, p. 1520",
     "images": [],
     "topic": 80,
@@ -487812,12 +487812,12 @@
     "chapterTitle": "Coagulation Disorders",
     "sourceType": "Hazzard practice",
     "sourceChecked": {
-      "release": "practice-laneC-8",
+      "release": "practice-laneC-8b",
       "route": "practice-laneC",
       "source": "Hazzard 8e",
       "locator": "ch. 96, p. 1520",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-16T07:46:03+00:00"
+      "changedAt": "2026-12-16T07:47:54+00:00"
     },
     "optionRationales": [
       [
@@ -487838,14 +487838,14 @@
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Rivaroxaban 20 mg once daily.** The 20 mg daily regimen follows 21 days of rivaroxaban at 15 mg twice daily."
+          "body": ". Rivaroxaban 20 mg daily.** The 20 mg daily regimen follows 21 days of rivaroxaban at 15 mg twice daily."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Rivaroxaban 15 mg once daily.** A 15 mg dose is used twice daily during initial treatment, followed by 20 mg daily."
+          "body": ". Rivaroxaban 15 mg daily.** A 15 mg dose is used twice daily during initial treatment, followed by 20 mg daily."
         }
       ]
     ],
