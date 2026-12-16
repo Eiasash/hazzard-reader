@@ -1,4 +1,4 @@
-const CACHE_VERSION = 'v807';
+const CACHE_VERSION = 'v808';
 const freshLoader = !self.registration && new URL(self.location.href).searchParams.get('fresh') === '1';
 // Older registrations revalidate sw.js but can reuse HTTP-cached imports.
 // The versioned URL also works on the first upgrade from those registrations.
@@ -375,7 +375,8 @@ self.addEventListener('install', event => {
       await self.skipWaiting();
     }
   })().catch(async e=>{
-    const nextVersion=self.registration.active&&await replacementVersion(e);
+    // A new release can displace the first install too, before there is an active worker.
+    const nextVersion=await replacementVersion(e);
     if(nextVersion){
       await trace('install superseded',{...failureDetails(e),nextVersion});
       await notifyPages({type:'HAZZARD_RELEASE_CHANGED',nextVersion});

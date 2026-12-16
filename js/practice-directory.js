@@ -25,7 +25,7 @@ window.HazzardPracticeDirectory = (() => {
     if(query.chapter){settledChapterIds.set(query.chapter,await chapterIds(query.chapter));return;}
     if(!query.text)return;
     const myPrep=++prepSerial;
-    optionsRequest ||= fetch('data/mcq/search-options.json').then(r=>{if(!r.ok)throw Error('Question options unavailable');return r.json();})
+    optionsRequest ||= HazzardQuestionData.searchOptions()
       .then(data=>{optionText=data;}).catch(error=>{optionsRequest=null;throw error;});
     await Promise.all([fullStems(rows),optionsRequest]);
     if(myPrep!==prepSerial)return;
