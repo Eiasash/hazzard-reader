@@ -105786,9 +105786,7 @@
         "text": "\nTrap: As-needed haloperidol tempts as the usual drug for agitated delirium, but the abrupt stop of her long-term nightly benzodiazepine makes this withdrawal, which haloperidol does not treat.\n\nReference · Hazzard 8e, ch. 58, pp. 881, 889; Girard et al., N Engl J Med 2018;379:2506–2516, abstract; AGS postoperative delirium guideline, J Am Geriatr Soc 2015;63(1):142–150, recommendation XI."
       }
     ],
-    "content_changed": true,
-    "retired": true,
-    "retiredReason": "An ICU trial-outcome question with three drug starts against a single nondrug key. mcq-7e4f6a10d55bb6470b52ab88 compares actual indications for treating delirium."
+    "content_changed": true
   },
   {
     "id": "mcq-9ecf51d06a3112706076a3e5",
