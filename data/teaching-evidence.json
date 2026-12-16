@@ -153524,10 +153524,6 @@
       "issue": "rewrite-25/persistent-shock-with-anatomical-focus",
       "change": "c0997572990aa360a8377f1d0b766b64342f5a08a4fcaf9b911aed4ea1597860"
     },
-    "question/mcq-be03ba703e3a60cec057cf6b": {
-      "issue": "lane-A/over-coverage-infections",
-      "change": "d84fe9b40a43f43d106150a3b920b7acc92958a6d7f8efecec06b931e8c17d56"
-    },
     "question/mcq-bf3a6328dc3a0e59bfbdabb4": {
       "issue": "rewrite-25/fever-without-cranial-symptoms",
       "change": "b183ab07047dcd9d5539488044ba1c313215ed01ce9f00fafa177b0239112028"

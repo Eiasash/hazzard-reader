@@ -175530,9 +175530,7 @@
         "text": "\nTrap: Fluid restriction tempts as the reflex treatment of hyponatremia, but his weight loss, orthostatic fall and low urine sodium show hypovolemia, which needs 0.9% saline.\n\nReference · Hazzard 8e, pp. 587–588, Table 39-7."
       }
     ],
-    "content_changed": true,
-    "retired": true,
-    "retiredReason": "The tested decision is fluid replacement in hypovolemic hyponatremia. The vignette does not establish an infection."
+    "content_changed": true
   },
   {
     "id": "mcq-816a79a1791517b190352ff2",
