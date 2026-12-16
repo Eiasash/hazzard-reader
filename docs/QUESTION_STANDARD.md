@@ -63,7 +63,7 @@ For a file, give its exact relative name under `guidelines/`, `law/`, `law-sourc
 | Only the key explains itself | `mcq-0af80d9e5951ed14752b3789` gives its own reason after “as”. `mcq-52919ee9b949f047034c8ca0` uses “since”. Compare `mcq-38291965ee27947e59371896`, where every choice gives a reason. |
 | Only distractors use absolutes | In `mcq-075934150905206a93ff7f1d`, “regardless” singles out a wrong answer. The parallel schedules above avoid this cue. |
 
-**Read. The blind test (Eias, 16.12.2026).** The writer runs three passes on every item before a batch is posted, and redrafts any item that fails one.
+**Read. The blind test (Eias, 16.12.2026).** The writer runs three passes on every item before a batch is posted, and redrafts any item that fails one. Passes 1 and 2 are solved by someone who has not seen the key or the explanation, such as a helper given only the choices and then the stem without its deciding fact; the item fails when that solver finds the key. An item a fix pass changes goes through all three passes again before the fix is posted.
 
 1. **Choices alone.** Cover the stem. If one choice stands out by form, certainty, length, category or wording, the item fails.
 2. **Stem without its deciding fact.** Remove the one fact the key turns on. If the key is still the only sensible answer, that fact is not doing the work and the item fails.
