@@ -234,7 +234,7 @@ Noninvasive lentigo maligna has nonsurgical options when surgery is unsuitable. 
 **How to read melanoma Breslow excision margins and SLNB cutoffs**
 
 - **Margin ladder (NCCN; Harrison 22e, p. 603):** **in situ** = 0.5–1.0 cm; **≤1.0 mm** = 1 cm; **>1.0–2.0 mm** = 1–2 cm; **>2.0 mm** = 2 cm (never do a superficial shave biopsy, which destroys Breslow staging).
-- **Sentinel lymph node biopsy (SLNB) thresholds:** **recommend** it for melanoma **>1.0 mm** or an ulcerated T1 tumor (AJCC 8th T1b: 0.8–1.0 mm, or <0.8 mm with ulceration); consider it at 5%–10% nodal risk, such as **0.75–1.0 mm**; omit it below **0.75 mm** without high-risk features (NCCN; Harrison 22e, p. 603). Hazzard's older criteria: consider SLNB for stage IB with depth >1 mm or 0.76–1.0 mm plus a high-risk feature, and for stage II; not for stage 0 or ≤0.75 mm stage IA–IB (p. 1468).
+- **Sentinel lymph node biopsy (SLNB) thresholds:** **recommend** it for melanoma **>1.0 mm** (T2) or an ulcerated T1 tumor (T1b); consider it at 5%–10% nodal risk, such as **0.75–1.0 mm**; omit it at or below **0.75 mm** without high-risk features (NCCN; Harrison [p. 603]). Hazzard's older criteria: consider SLNB for stage IB with depth >1 mm or 0.76–1.0 mm plus a high-risk feature, and for stage II; not for stage 0 or ≤0.75 mm stage IA–IB (p. 1468).
 
 Radiolabeled colloid and blue dye locate the **sentinel lymph node (SLN)** during wide excision. Sentinel lymph node biopsy (SLNB) carries 5%–10% complications (infection, seroma, lymphedema) yet remains appropriate in fit adults aged ≥75. Hazzard cites older AJCC 7th-edition criteria (>1 mm, or 0.76–1.0 mm with high-risk features). It also cites routine completion lymph node dissection (CLND).
 
