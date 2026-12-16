@@ -19416,9 +19416,7 @@
         "text": "\nTrap: A sustained rise in hepatic transferrin tempts as an iron-handling change, but the next-day fall in absorption follows the hepcidin rise that lasts up to 24 hours.\n\nReference · Hazzard 8e, ch. 94, p. 1480."
       }
     ],
-    "content_changed": true,
-    "retired": true,
-    "retiredReason": "Hepcidin mechanism duplicates the retained oral iron regimen."
+    "content_changed": true
   },
   {
     "id": "mcq-c5e2114b2aaf5c32a2fcfe2c",
@@ -30007,9 +30005,7 @@
         "text": "\nTrap: About 10 to 14 months tempts because it matches the oncologist's impression, but clinician estimates usually run 3 to 5 times too long.\n\nReference · Hazzard 8e, p. 1051."
       }
     ],
-    "content_changed": true,
-    "retired": true,
-    "retiredReason": "Single survival estimate from a prior series, weaker than individualized prognosis discussion."
+    "content_changed": true
   },
   {
     "id": "mcq-138f1df2e5be3c80cb55da87",
@@ -80490,9 +80486,7 @@
         "text": "\nTrap: Waiting for the final week tempts because hospice is pictured as care for the last days, but the best outcomes come with more than 30 days of enrollment.\n\nReference · Hazzard 8e, pp. 1045–1047."
       }
     ],
-    "content_changed": true,
-    "retired": true,
-    "retiredReason": "The key depends on achieving an enrollment duration, not a care decision."
+    "content_changed": true
   },
   {
     "id": "mcq-68c7370f41d2701114888f14",
@@ -104763,9 +104757,7 @@
         "text": "\nTrap: The monthly catheter change is tempting because it is common practice, but fixed-interval changes are not recommended, whereas a closed system is replaced when broken.\n\nReference · Hazzard 8e, ch. 47, pp. 715–716, Table 47-14."
       }
     ],
-    "content_changed": true,
-    "retired": true,
-    "retiredReason": "Catheter system maintenance is a technical decision rather than a palliative goal."
+    "content_changed": true
   },
   {
     "id": "mcq-cd622a8eb755e967e6603da4",
@@ -148049,9 +148041,7 @@
         "text": "\nTrap: Creatinine clearance is tempting because it guides the dose of the other direct oral anticoagulants, but apixaban uses the serum creatinine.\n\nReference · Hazzard 8e, ch. 77, pp. 1202–1203, 1205, Tables 77-8 and 77-9."
       }
     ],
-    "content_changed": true,
-    "retired": true,
-    "retiredReason": "Duplicates the atrial fibrillation dose-reduction cases."
+    "content_changed": true
   },
   {
     "id": "mcq-edabde6a768fcad04a392998",
@@ -258782,9 +258772,7 @@
       "locator": "pp. 1050–1051",
       "outcome": "VERIFIED",
       "changedAt": "2026-12-13T23:56:58+02:00"
-    },
-    "retired": true,
-    "retiredReason": "The answer is a ratio of observed to predicted survival."
+    }
   },
   {
     "id": "mcq-af1c88c8c99826135bc03eb4",
@@ -299368,9 +299356,7 @@
       {
         "text": "\nTrap: Reducing the dose cannot stop immune neutropenia, which requires permanent drug withdrawal.\n\nReference · Harrison 22e, Ch. 67, pp. 456–457."
       }
-    ],
-    "retired": true,
-    "retiredReason": "The isolated neutrophil decline after ceftriaxone tests drug-induced neutropenia. The red cell count is unaffected."
+    ]
   },
   {
     "id": "mcq-a42ac982e83380e4b9345aeb",
@@ -318353,9 +318339,7 @@
       }
     ],
     "stemImageCount": 0,
-    "studyChapter": "75",
-    "retired": true,
-    "retiredReason": "The figure labels mitral regurgitation and shows its axillary radiation, directly supplying the keyed pairing."
+    "studyChapter": "75"
   },
   {
     "id": "pq-5bae6aba82ad33a9",
@@ -344329,9 +344313,7 @@
         "text": "\nTrap: Intravenous adenosine tempts because it ends most regular narrow-complex tachycardias promptly, but this rhythm is irregular and preexcited, and blocking the node can speed it up.\n\nReference · Harrison 22e, Ch. 256, pp. 1941–1943; Ch. 252, p. 1929; Ch. 259, p. 1958."
       }
     ],
-    "studyChapter": "77",
-    "retired": true,
-    "retiredReason": "The preexcited atrial fibrillation diagnosis is given directly and urgent cardioversion adds less discrimination than interpreting the retained preexcitation tracing."
+    "studyChapter": "77"
   },
   {
     "id": "pq-4062fbb9566c6677",
@@ -346867,9 +346849,7 @@
         "text": "\nTrap: Dual-chamber pacemaker implantation tempts because symptomatic bradycardia is a pacing indication, but that applies after reversible causes are removed, and his beta blocker has not yet been stopped.\n\nReference · Harrison 22e, Ch. 251, pp. 1920–1922, 1924, Table 251-1."
       }
     ],
-    "studyChapter": "77",
-    "retired": true,
-    "retiredReason": "Metoprolol-associated symptomatic bradycardia repeats the retained chapter 77 case linking rapid dose escalation to loss of postural compensation."
+    "studyChapter": "77"
   },
   {
     "id": "pq-39563719af5b0d55",
@@ -390170,9 +390150,7 @@
       "changedAt": "2026-12-14T14:32:12+02:00",
       "outcome": "VERIFIED"
     },
-    "studyChapter": "104",
-    "retired": true,
-    "retiredReason": "This inflammatory rash has less infection content than the retained neutropenic rash case."
+    "studyChapter": "104"
   },
   {
     "id": "pq-cf9aa48ddbc968f4",
@@ -404920,9 +404898,7 @@
         "text": "\nTrap: Thoracentesis tempts because an air-fluid level with pleuritic pain can mean empyema, but the scan places the fluid within the lung.\n\nReference · Harrison 22e, Ch. 132, pp. 1034, 1035, 1036; Ch. 149, pp. 1173, 1175."
       }
     ],
-    "studyChapter": "104",
-    "retired": true,
-    "retiredReason": "The retained lung abscess case already tests the initial antibiotic choice."
+    "studyChapter": "104"
   },
   {
     "id": "pq-0a78f3b885bb9abb",
@@ -422595,9 +422571,7 @@
         "text": "\nTrap: The isoniazid and rifampin regimen tempts because a cavity with a positive acid-fast stain suggests tuberculosis, but branching, beaded gram-positive filaments are the signature of Nocardia.\n\nReference · Harrison 22e, Ch. 179, pp. 1358-1360, 1362 (Figure 179-1, Table 179-1); Ch. 183, p. 1380; Ch. 149, p. 1175; Ch. 132, p. 1036."
       }
     ],
-    "studyChapter": "104",
-    "retired": true,
-    "retiredReason": "The paired transplant image emphasizes one antimicrobial in a rare infection and depends on specialist visual recognition."
+    "studyChapter": "104"
   },
   {
     "id": "pq-8a2a34de7e46413a",
@@ -424216,9 +424190,7 @@
         "text": "\nTrap: Trichinella spiralis tempts because undercooked pork is its best-known source, but it gives muscle pain and periorbital swelling, not an inflamed terminal ileum with adenitis.\n\nReference · Harrison 22e, Ch. 176, pp. 1347-1348; Ch. 139, p. 1082; Ch. 166, p. 1285; Ch. 138, p. 1080; Ch. 238, pp. 1810-1811."
       }
     ],
-    "studyChapter": "104",
-    "retired": true,
-    "retiredReason": "The young adult enteric diagnosis duplicates the earlier student presentation."
+    "studyChapter": "104"
   },
   {
     "id": "pq-a8444ab94f203c08",
@@ -428154,9 +428126,7 @@
         "text": "\nTrap: The claim that he is not colonized tempts because he is a healthy volunteer without symptoms, but most carriers have no illness, and labeled carbon dioxide in his breath proves that the bacterium is there.\n\nReference · Harrison 22e, Ch. 168, pp. 1298–1301."
       }
     ],
-    "studyChapter": "85",
-    "retired": true,
-    "retiredReason": "The gastric research vignette repeats the earlier diagnostic interpretation."
+    "studyChapter": "85"
   },
   {
     "id": "pq-cfae4d2ecc264566",
@@ -431862,9 +431832,7 @@
         "text": "\nTrap: Supportive care alone tempts because there is no specific antiviral, but vitamin A improves outcome and should be added for every child with measles.\n\nReference · Harrison 22e, Ch. 211, pp. 1641, 1642."
       }
     ],
-    "studyChapter": "104",
-    "retired": true,
-    "retiredReason": "The childhood measles treatment case has a near-identical duplicate."
+    "studyChapter": "104"
   },
   {
     "id": "pq-258fcc4f19f82522",
