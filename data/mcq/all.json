@@ -22711,7 +22711,9 @@
         "text": "\nTrap: Formal neuropsychological testing tempts because a score of 19 looks low, but no single cut-off score determines capacity, and an interview showing the four abilities suffices.\n\nReference · Hazzard 8e, Ch. 10, pp. 152–154, Table 10-1."
       }
     ],
-    "content_changed": true
+    "content_changed": true,
+    "retired": true,
+    "retiredReason": "The diagnosis and screening score compete with documented understanding. The retained capacity and appreciation cases apply that distinction."
   },
   {
     "id": "mcq-297de37cd362f188128ff70f",
@@ -22896,7 +22898,9 @@
         "text": "\nמלכודת: את התועלת והסיכונים בלי לציין שהשיטה חדשה מפתה כדי לא להעמיס, אך היות הטיפול חדשני הוא אחד מ־5 הרכיבים שנמסרים לו לפני ההחלטה.\n\nאסמכתא · חוק זכויות החולה, התשנ״ו–1996, סעיף 13(ב)–(ג), עמ׳ 8."
       }
     ],
-    "content_changed": true
+    "content_changed": true,
+    "retired": true,
+    "retiredReason": "Disclosure of an innovative method is tested again in the retained valve case, where it is the central issue."
   },
   {
     "id": "mcq-52800532ecec81ea317c0bbf",
@@ -24747,7 +24751,9 @@
       }
     ],
     "sourceOptionOrder": true,
-    "content_changed": true
+    "content_changed": true,
+    "retired": true,
+    "retiredReason": "The need for practical help in Parkinson disease is stated directly. The retained limited appointment case tests a communication barrier without assuming incapacity."
   },
   {
     "id": "mcq-0d6283b336c45ebe8a92dd4b",
@@ -27688,7 +27694,9 @@
         "text": "\nמלכודת: ציון המבחן הקוגניטיבי ביחס לסף מקובל מפתה כמדד אובייקטיבי, אך הכשרות נבחנת ביכולתה להבין את הטיפול הזה ולהחליט עליו מתוך שיקול דעת ורצון חופשי.\n\nאסמכתא · חוק החולה הנוטה למות, התשס״ו–2005, סעיפים 6 ו־7, עמ׳ 6."
       }
     ],
-    "content_changed": true
+    "content_changed": true,
+    "retired": true,
+    "retiredReason": "Refusal after a diagnosis of terminal illness is better tested in the retained refusal and surrogate cases than by listing capacity domains."
   },
   {
     "id": "mcq-a365d0ba98cfed40e81b4f77",
@@ -30928,7 +30936,9 @@
         "text": "\nמלכודת: בבוקר הניתוח בשיחה מפורטת לפני החתימה מפתה כדי שיזכור את הפרטים, אך המידע נמסר מוקדם ככל האפשר, ו־4 שבועות מאפשרים הסבר מותאם בקצב שלו.\n\nאסמכתא · חוק זכויות החולה, התשנ״ו–1996, סעיף 13(ב)–(ג), עמ׳ 8."
       }
     ],
-    "content_changed": true
+    "content_changed": true,
+    "retired": true,
+    "retiredReason": "Timing of routine disclosure for elective surgery is covered by the more discriminating consent case with poor comprehension."
   },
   {
     "id": "mcq-f2ef0faf15b866f4af4989df",
@@ -31020,7 +31030,9 @@
         "text": "\nמלכודת: לבחור עבורה בחלופה הבטוחה ולהסביר לה מדוע מפתה כהגנה עליה, אך זו החלטה בשמה, ותומך בקבלת החלטות אינו מקבל החלטות בשם האדם שהוא מסייע לו.\n\nאסמכתא · חוק הכשרות המשפטית והאפוטרופסות, התשכ״ב–1962, סעיפים 33א(א)(3) ו־67ב(א)–(ג), עמ׳ 44–45, 61–62."
       }
     ],
-    "content_changed": true
+    "content_changed": true,
+    "retired": true,
+    "retiredReason": "The reverse mortgage case repeats the scope of a supporter in the medicines and bills case, with a purely financial application."
   },
   {
     "id": "mcq-ae981a6eee9eea1d1890d2af",
@@ -31296,7 +31308,9 @@
       "outcome": "VERIFIED",
       "changedAt": "2026-12-13T23:20:09+00:00"
     },
-    "content_changed": true
+    "content_changed": true,
+    "retired": true,
+    "retiredReason": "An open-ended duration question repeats validity and cancellation without a present medical decision."
   },
   {
     "id": "mcq-3149978808b821bcc43a230e",
@@ -32411,7 +32425,9 @@
         "text": "\nTrap: Treating the refusal as evidence of incapacity tempts because the surgeon calls it irrational, but reasoning is judged within her own frame of reference, not by agreement with medical advice.\n\nReference · Hazzard 8e, Ch. 10, pp. 151–152, 154."
       }
     ],
-    "content_changed": true
+    "content_changed": true,
+    "retired": true,
+    "retiredReason": "Repeats competent refusal despite a low cognitive screening score, with little difference among the incorrect actions."
   },
   {
     "id": "mcq-9ed22b7ade1cc183850a9d59",
@@ -34341,7 +34357,9 @@
       }
     ],
     "sourceOptionOrder": true,
-    "content_changed": true
+    "content_changed": true,
+    "retired": true,
+    "retiredReason": "The stem spells out supported decision making. A retained case requires applying the limits of that role."
   },
   {
     "id": "mcq-335b993e94e42f98c779df5a",
@@ -34433,7 +34451,9 @@
         "text": "\nמלכודת: חוות דעת של פסיכיאטר על כשירותו מפתה כי מדובר בהחלטה על כשירות, אך תעודה של מומחה בגריאטריה מספיקה, והמסמך החסר הוא הדו״ח הסוציאלי.\n\nאסמכתא · משרד הבריאות, חוזר מנהל רפואה 10/2006: מינוי אפוטרופוס על גופו של אדם ו/או רכושו במסגרת אשפוז ממושך, סעיפים 6, 9.3–9.3.5 ונספח 2, עמ׳ 2, 4–5, 12."
       }
     ],
-    "content_changed": true
+    "content_changed": true,
+    "retired": true,
+    "retiredReason": "Asks for a missing attachment after listing other documents. The retained certificate case tests who can assess the patient."
   },
   {
     "id": "mcq-757eda5993f1c185ec226e12",
@@ -39871,7 +39891,9 @@
         "text": "\nמלכודת: הזמנת פסיכיאטר מפתה, כי יש דמנציה, ציון נמוך ושיחה ראשונה מבולבלת. אבל אחרי שההסבר הותאם לשמיעתה היא הסבירה את הסכנה ואת בחירתה, ולכן אין ספק שדורש יועץ נוסף.\n\nאסמכתא · חוק זכויות החולה, התשנ״ו–1996, סעיפים 13(א) ו־14א(א)(2), (ב), עמ׳ 8–9; משרד הבריאות, מקבל החלטות זמני לעניינים רפואיים (15.2.2024), סעיף 4(א), עמ׳ 1."
       }
     ],
-    "content_changed": true
+    "content_changed": true,
+    "retired": true,
+    "retiredReason": "The retained Parkinson case tests refusal despite a court appointment. This refusal case adds mainly another screening score."
   },
   {
     "id": "mcq-0a21c6fe1fb50c9e77e60589",
@@ -40147,7 +40169,9 @@
         "text": "\nמלכודת: חתימת אשתו על ההסכמה מפתה, כי היא הקרובה ביותר והזמן קצר. אבל בלי מינוי אין לה סמכות להחליט במקומו, והאישור הדחוף דרך העובד הסוציאלי נועד בדיוק למצב הזה.\n\nאסמכתא · חוק זכויות החולה, התשנ״ו–1996, סעיפים 13(א), 14א(א)–(ב), (ד) ו־14ב(א), עמ׳ 8–12."
       }
     ],
-    "content_changed": true
+    "content_changed": true,
+    "retired": true,
+    "retiredReason": "Urgent temporary decision makers are tested with the criteria and family order in the Guardianship set."
   },
   {
     "id": "mcq-a123634fe43e01ca9d3ed602",
@@ -40325,26 +40349,28 @@
         "text": "\nמלכודת: השארת המינון כדי לא לסכן את חייה מפתה כחובה לשמור על חיים, אך הרופא האחראי חייב להקל על הכאב גם במחיר סיכון סביר לחייה.\n\nאסמכתא · חוק החולה הנוטה למות, התשס״ו–2005, סעיפים 6, 19 ו־23(א), עמ׳ 6, 11–12."
       }
     ],
-    "content_changed": true
+    "content_changed": true,
+    "retired": true,
+    "retiredReason": "Same titration of analgesia in a terminal patient with metastatic cancer as the retained pain case."
   },
   {
     "id": "mcq-506721f729c67997bb5b959b",
     "sourceIndex": 581,
     "kind": "practice",
-    "q": "בן 80 שנקבע כחולה הנוטה למות שאינו בעל כשרות וסובל סבל משמעותי סירב בהנחיותיו להנשמה. בנו הודיע שבכוונתו לפנות לוועדה המוסדית במחלוקת על תחולתן. בכל הפסקה בין סבבי הטיפול במסכה הוא מידרדר מיד למצב מסכן חיים. מה יורה הרופא האחראי כעת?",
+    "q": "בן 80 עם מחלת נוירון מוטורי מתקדמת, שנקבע כחולה הנוטה למות ואינו בעל כשרות, מפתח כשל נשימתי עם פחמן דו־חמצני של 78 מילימטר כספית. בתו מציגה מכתב שבו ביקש בעבר שלא יחברו אותו למכונת הנשמה, ובנו מודיע שיפנה עוד היום לוועדה המוסדית. אפשר לתת לו הנשמה לא פולשנית במסכה לסירוגין, בהפסקות מתוכננות. מה נדרש מהרופא האחראי עד ההכרעה?",
     "o": [
-      "לקצר את ההפסקות בין הסבבים",
-      "להמשיך בסבבים במתכונת הנוכחית",
-      "לממש את ההנחיה להימנעות מהנשמה",
-      "להתחיל בתמיכה נשימתית רציפה"
+      "להימנע מכל הנשמה, לפי המכתב שהציגה הבת",
+      "לחבר להנשמה פולשנית רציפה דרך טובוס, עד שהוועדה תכריע",
+      "להמתין עם כל טיפול נשימתי, עד שהוועדה תכריע",
+      "לתת הנשמה לא פולשנית במחזורים, עד שהוועדה תכריע"
     ],
     "c": 3,
     "accepted": [
       3
     ],
     "t": "Israeli law / MoH",
-    "explanation": "**כשהרופא יודע על מחלוקת ועל כוונה לפנות לוועדה, עליו לשמור על חיי החולה. העדיפות לטיפול שאינו רציף מותנית ביכולת לשמור כך על חייו.**\n\n**א. לקצר את ההפסקות בין הסבבים.** קיצור ההפסקות היה מתאים אילו סכנת החיים הופיעה רק לקראת סופן. כאן הסכנה מתעוררת מיד עם כל הפסקה.\n**ב. להמשיך בסבבים במתכונת הנוכחית.** אילו הספיקו הסבבים לשמירת חייו היה צריך להעדיף אותם, אך מצבו מידרדר בין הסבבים.\n**ג. לממש את ההנחיה להימנעות מהנשמה.** הוראה ברורה וישימה עשויה להנחות את הטיפול לאחר יישוב המחלוקת. כעת חלה חובת שמירת החיים.\n**ד. להתחיל בתמיכה נשימתית רציפה.** כבר נמסרה כוונה לפנות לוועדה והחלופה בהפסקות אינה מאפשרת לשמור על חייו.\n\nמלכודת: המשך בסבבי טיפול היה עדיף אילו שמר על חיי החולה. אין להמתין להגשת הפנייה בפועל כדי לקיים את החובה.\n\nאסמכתא · חוק החולה הנוטה למות, התשס״ו–2005, סעיפים 3, 16, 21, 22 ו־47(א), עמ׳ 3, 10, 12 ו־24.",
-    "ref": "חוק החולה הנוטה למות, התשס״ו–2005, סעיפים 3, 16, 21, 22 ו־47(א), עמ׳ 3, 10, 12 ו־24",
+    "explanation": "**כשנודע לרופא האחראי על מחלוקת ועל פנייה, או כוונה לפנות, לוועדה מוסדית, עליו לפעול כך שחיי החולה יימשכו, ואם אפשר באמצעות טיפול שאינו רציף.** הפסקת טיפול רציף העלולה להביא למוות אסורה, ואילו הימנעות מחידוש טיפול מחזורי מותרת.\n\n**א. להימנע מכל הנשמה, לפי המכתב שהציגה הבת.** כל עוד המחלוקת על רצונו תלויה בוועדה המוסדית, החובה היא לאפשר את המשך חייו, ולא להכריע לבד לפי מכתב שבני המשפחה חלוקים עליו.\n**ב. לחבר להנשמה פולשנית רציפה דרך טובוס, עד שהוועדה תכריע.** הנשמה רציפה שתחובר לא תוכל להיות מופסקת אם הוועדה תכריע להימנע מהארכת חייו, ולכן כשיש אפשרות לטיפול שאינו רציף, חובה לבחור בו.\n**ג. להמתין עם כל טיפול נשימתי, עד שהוועדה תכריע.** המתנה בלי טיפול נשימתי בכשל נשימתי עלולה להביא למותו לפני ההכרעה, ואילו החובה היא לפעול באופן שיאפשר את המשך חייו.\n**ד. לתת הנשמה לא פולשנית במחזורים, עד שהוועדה תכריע.** הנשמה לא פולשנית בהפסקות מתוכננות היא טיפול מחזורי, שמותר להימנע מחידושו אם הוועדה תכריע כך, ולכן היא שומרת על חייו בלי ליצור טיפול רציף שאסור להפסיק.\n\nמלכודת: חיבור להנשמה פולשנית רציפה מפתה כי הוא שומר על חייו בוודאות, אך טיפול רציף שהתחיל אסור להפסיק גם אם הוועדה תכריע להימנע מהארכת חייו.\n\nאסמכתא · חוק החולה הנוטה למות, התשס״ו–2005, סעיפים 3, 21 ו־22, עמ׳ 3, 12.",
+    "ref": "חוק החולה הנוטה למות, התשס״ו–2005, סעיפים 3, 21 ו־22, עמ׳ 3, 12",
     "images": [],
     "topic": 29,
     "law": true,
@@ -40352,46 +40378,46 @@
     "chapterTitle": "Israeli law & ethics",
     "sourceType": "Hazzard practice",
     "sourceChecked": {
-      "source": "חוק החולה הנוטה למות",
-      "locator": "חוק החולה הנוטה למות, התשס״ו–2005, סעיפים 3, 16, 21, 22 ו־47(א), עמ׳ 3, 10, 12 ו־24",
+      "release": "v757",
+      "route": "fix78-harden",
+      "source": "חוק החולה הנוטה למות, התשס״ו–2005",
+      "locator": "סעיפים 3, 21 ו־22, עמ׳ 3, 12",
       "outcome": "VERIFIED",
-      "release": "practice-cover-30",
-      "route": "practice-cover",
-      "changedAt": "2026-12-16T08:27:15+00:00"
+      "changedAt": "2026-12-14T01:56:47+02:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "א",
-          "body": ". לקצר את ההפסקות בין הסבבים.** קיצור ההפסקות היה מתאים אילו סכנת החיים הופיעה רק לקראת סופן. כאן הסכנה מתעוררת מיד עם כל הפסקה."
+          "body": ". להימנע מכל הנשמה, לפי המכתב שהציגה הבת.** כל עוד המחלוקת על רצונו תלויה בוועדה המוסדית, החובה היא לאפשר את המשך חייו, ולא להכריע לבד לפי מכתב שבני המשפחה חלוקים עליו."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "ב",
-          "body": ". להמשיך בסבבים במתכונת הנוכחית.** אילו הספיקו הסבבים לשמירת חייו היה צריך להעדיף אותם, אך מצבו מידרדר בין הסבבים."
+          "body": ". לחבר להנשמה פולשנית רציפה דרך טובוס, עד שהוועדה תכריע.** הנשמה רציפה שתחובר לא תוכל להיות מופסקת אם הוועדה תכריע להימנע מהארכת חייו, ולכן כשיש אפשרות לטיפול שאינו רציף, חובה לבחור בו."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "ג",
-          "body": ". לממש את ההנחיה להימנעות מהנשמה.** הוראה ברורה וישימה עשויה להנחות את הטיפול לאחר יישוב המחלוקת. כעת חלה חובת שמירת החיים."
+          "body": ". להמתין עם כל טיפול נשימתי, עד שהוועדה תכריע.** המתנה בלי טיפול נשימתי בכשל נשימתי עלולה להביא למותו לפני ההכרעה, ואילו החובה היא לפעול באופן שיאפשר את המשך חייו."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "ד",
-          "body": ". להתחיל בתמיכה נשימתית רציפה.** כבר נמסרה כוונה לפנות לוועדה והחלופה בהפסקות אינה מאפשרת לשמור על חייו."
+          "body": ". לתת הנשמה לא פולשנית במחזורים, עד שהוועדה תכריע.** הנשמה לא פולשנית בהפסקות מתוכננות היא טיפול מחזורי, שמותר להימנע מחידושו אם הוועדה תכריע כך, ולכן היא שומרת על חייו בלי ליצור טיפול רציף שאסור להפסיק."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**כשהרופא יודע על מחלוקת ועל כוונה לפנות לוועדה, עליו לשמור על חיי החולה. העדיפות לטיפול שאינו רציף מותנית ביכולת לשמור כך על חייו.**\n"
+        "text": "**כשנודע לרופא האחראי על מחלוקת ועל פנייה, או כוונה לפנות, לוועדה מוסדית, עליו לפעול כך שחיי החולה יימשכו, ואם אפשר באמצעות טיפול שאינו רציף.** הפסקת טיפול רציף העלולה להביא למוות אסורה, ואילו הימנעות מחידוש טיפול מחזורי מותרת.\n"
       },
       {
         "options": [
@@ -40414,7 +40440,7 @@
         ]
       },
       {
-        "text": "\nמלכודת: המשך בסבבי טיפול היה עדיף אילו שמר על חיי החולה. אין להמתין להגשת הפנייה בפועל כדי לקיים את החובה.\n\nאסמכתא · חוק החולה הנוטה למות, התשס״ו–2005, סעיפים 3, 16, 21, 22 ו־47(א), עמ׳ 3, 10, 12 ו־24."
+        "text": "\nמלכודת: חיבור להנשמה פולשנית רציפה מפתה כי הוא שומר על חייו בוודאות, אך טיפול רציף שהתחיל אסור להפסיק גם אם הוועדה תכריע להימנע מהארכת חייו.\n\nאסמכתא · חוק החולה הנוטה למות, התשס״ו–2005, סעיפים 3, 21 ו־22, עמ׳ 3, 12."
       }
     ],
     "content_changed": true
@@ -42521,7 +42547,9 @@
         "text": "\nמלכודת: מינוי הבן משחדל האב להבין מפתה כי נראה שאדם שאינו מבין זקוק לאפוטרופוס, אך דווקא אז נכנס לתוקף ייפוי הכוח שבחר מראש, והוא חוסם מינוי אפוטרופוס בלי פגיעה של ממש.\n\nאסמכתא · חוק הכשרות המשפטית והאפוטרופסות, התשכ״ב–1962, סעיפים 32ב(א), 32יט(א), 32כח(ב) ו־33א(א), (ג), עמ׳ 14, 32, 37, 44–45."
       }
     ],
-    "content_changed": true
+    "content_changed": true,
+    "retired": true,
+    "retiredReason": "The competing request by two siblings adds little to the existing less restrictive alternative and property cases."
   },
   {
     "id": "mcq-5dc3628b27aba20802051836",
@@ -42791,7 +42819,9 @@
         "text": "\nמלכודת: צו של בית המשפט מפתה כי מינוי מי שיפעל בשם אדם אחר נשמע כעניין שיפוטי, אך ייפוי כוח מתמשך נכנס לתוקף בהצהרה לאפוטרופוס הכללי, והוא מוסר את האישור בלי פנייה לבית המשפט.\n\nאסמכתא · חוק הכשרות המשפטית והאפוטרופסות, התשכ״ב–1962, סעיפים 32יח(ד) ו־32יט(א)(1)–(2), (ג), עמ׳ 32–33; משרד המשפטים, האפוטרופוס הכללי: הודעה על כניסה לתוקף של ייפוי כוח מתמשך (דף שירות), משך הטיפול."
       }
     ],
-    "content_changed": true
+    "content_changed": true,
+    "retired": true,
+    "retiredReason": "Asks which certificate the bank needs once the activation steps have been spelled out. Activation itself remains covered."
   },
   {
     "id": "mcq-8f3d01f4ba2bf67b814c2d3b",
@@ -42883,7 +42913,9 @@
         "text": "\nמלכודת: מינוי במשותף עם בנה מפתה כי בנה קרוב שלה, אך המגבלה נבדקת לגבי כל מיופה כוח בנפרד, והשכן עצמו אינו קרוב שלה.\n\nאסמכתא · חוק הכשרות המשפטית והאפוטרופסות, התשכ״ב–1962, סעיפים 32ב(א), 32ג(ב), 32ד ו־32ה, עמ׳ 14–15; האפוטרופוס הכללי, עריכה והפקדה של ייפוי כוח מתמשך (דף מידע), מי יכול לערוך ייפוי כוח מתמשך."
       }
     ],
-    "content_changed": true
+    "content_changed": true,
+    "retired": true,
+    "retiredReason": "The limit on unrelated appointments mainly tests registration of a financial representative. Prefer the medical appointment and activation cases."
   },
   {
     "id": "mcq-78b26021e830fa359de80e66",
@@ -43238,7 +43270,9 @@
         "text": "\nמלכודת: הסכמה בכתב של הבת לניתוח מפתה, כי היא כבר חתמה והעובדת הסוציאלית תומכת בה. אבל מה שחתמה עליו הוא נכונות לשמש בתפקיד, והסמכות להסכים תתחיל כשהאישור יינתן.\n\nאסמכתא · חוק זכויות החולה, התשנ״ו–1996, סעיפים 14א(א)–(ב), (ד) ו־15(2), עמ׳ 9–11, 15; משרד הבריאות, מקבל החלטות זמני לעניינים רפואיים (15.2.2024), סעיף 4(ו)–(ז), עמ׳ 2."
       }
     ],
-    "content_changed": true
+    "content_changed": true,
+    "retired": true,
+    "retiredReason": "The stem lists all agreed conditions, leaving a signature as the only possible next step."
   },
   {
     "id": "mcq-3f72a8fb278ef7298db5ee05",
@@ -47371,7 +47405,9 @@
         "text": "\nTrap: Using the family's request as the main criterion tempts because they are present and insistent, but his known wish not to be kept alive by machines takes precedence.\n\nReference · Hazzard 8e, ch. 72, pp. 1098, 1102–1103."
       }
     ],
-    "content_changed": true
+    "content_changed": true,
+    "retired": true,
+    "retiredReason": "Connecting interventions to values is tested more concretely by the retained article and competing priorities cases."
   },
   {
     "id": "mcq-b4162fe068fdbf70334af071",
@@ -47463,7 +47499,9 @@
         "text": "\nמלכודת: תופעות הלוואי של הטיפול מפתות כי הן הסיכון המוחשי ביותר, אך המידע נדרש גם על סיכויי הטיפול, על חלופות ועל היעדר טיפול.\n\nאסמכתא · חוק זכויות החולה, התשנ״ו–1996, סעיף 13(ב), עמ׳ 8."
       }
     ],
-    "content_changed": true
+    "content_changed": true,
+    "retired": true,
+    "retiredReason": "Asks for the remaining information after giving disclosure steps. Keep the case where the consent form precedes understanding."
   },
   {
     "id": "mcq-ed1df343a04cfc1858a506b1",
@@ -47739,7 +47777,9 @@
         "text": "\nמלכודת: התמקדות בניתוח המומלץ מפתה, כי היא מקצרת הסבר שהציף אותו. אבל היא משמיטה דווקא את החלופה שלא הבין, ובלי להשוות בין השתיים הבחירה שלו אינה מדעת.\n\nאסמכתא · חוק זכויות החולה, התשנ״ו–1996, סעיף 13(א)–(ג), עמ׳ 8."
       }
     ],
-    "content_changed": true
+    "content_changed": true,
+    "retired": true,
+    "retiredReason": "The valve case on disclosure and the case on accessible communication already test the approaches offered here."
   },
   {
     "id": "mcq-2add56eb54fd861e25cbd62c",
@@ -48774,19 +48814,19 @@
     "id": "mcq-8ba021289aab0877428a7f10",
     "sourceIndex": 673,
     "kind": "practice",
-    "q": "An otherwise healthy 76-year-old man with sarcopenia starts resistance training. After 12 weeks his grip strength has risen from 21 to 25 kg on repeat testing. Lean mass is unchanged. He walks at 1.1 m/s and eats 1.2 g/kg of protein daily. Which statement fits?",
+    "q": "An otherwise healthy 76-year-old man with sarcopenia completes 12 weeks of resistance training. His grip strength rises from 21 to 25 kg on repeat testing, while lean mass is unchanged. He walks at 1.1 m/s and eats 1.2 g/kg of protein daily. Which statement applies to him?",
     "o": [
-      "Protein intake warrants supplements",
-      "The gain fits neural adaptation",
-      "Walking speed indicates severe disease",
-      "There has been muscle enlargement"
+      "His protein intake needs supplements",
+      "His gait speed marks severe disease",
+      "His gain reflects muscle enlargement",
+      "His grip falls below the cutoff"
     ],
-    "c": 1,
+    "c": 3,
     "accepted": [
-      1
+      3
     ],
     "t": "Hazzard",
-    "explanation": "**Early strength gains can reflect neural adaptation before measurable muscle enlargement.**\n\n**A. Protein intake warrants supplements.** Supplementation helps when usual food cannot meet protein requirements. He already reaches the upper end of the usual healthy older adult range of 1 to 1.2 g/kg daily.\n**B. The gain fits neural adaptation.** Training can improve force production without comparable growth in muscle size, particularly early in the program.\n**C. Walking speed indicates severe disease.** With confirmed sarcopenia, gait speed of 0.8 m/s or below supports severe disease. His measured speed is 1.1 m/s.\n**D. There has been muscle enlargement.** A rise in measured muscle mass would support hypertrophy as a major contributor. The repeated measurement is unchanged.\n\nTrap: Muscle enlargement is a familiar response to training, but neural adaptation can explain the rise in grip strength despite unchanged lean mass.\n\nReference · Hazzard 8e, Ch. 49, pp. 734, 735, 737 and Izquierdo et al., Global consensus on exercise recommendations for older adults 2025, Exercise to maintain or increase muscle mass and strength, and Cruz-Jentoft et al. 2019, Table 3.",
+    "explanation": "**For men, grip strength below 27 kg defines low muscle strength. At 25 kg he has improved but still falls below that cutoff.**\n\n**A. His protein intake needs supplements.** Supplements help when usual food cannot meet the protein target. He already eats 1.2 g/kg daily, the upper end of the 1 to 1.2 g/kg advised for healthy older adults.\n**B. His gait speed marks severe disease.** Severe sarcopenia requires gait speed of 0.8 m/s or below in a person with confirmed sarcopenia. He walks at 1.1 m/s.\n**C. His gain reflects muscle enlargement.** A rise in measured lean mass would show hypertrophy. His lean mass is unchanged, so the early gain reflects neural adaptation in how the muscle is recruited.\n**D. His grip falls below the cutoff.** Grip of 25 kg is still under the 27 kg cutoff for men, so low strength persists despite a 4 kg gain. Training should continue rather than be judged complete.\n\nTrap: His gain reflects muscle enlargement is the familiar training effect, but his lean mass is unchanged after 12 weeks, so the rise comes from neural adaptation.\n\nReference · Hazzard 8e, Ch. 49, pp. 734, 735, 737 and Izquierdo et al., Global consensus on exercise recommendations for older adults 2025, Exercise to maintain or increase muscle mass and strength, and Cruz-Jentoft et al. 2019, Table 3.",
     "ref": "Hazzard 8e, Ch. 49, pp. 734, 735, 737 and Izquierdo et al., Global consensus on exercise recommendations for older adults 2025, Exercise to maintain or increase muscle mass and strength, and Cruz-Jentoft et al. 2019, Table 3",
     "images": [],
     "topic": 47,
@@ -48796,46 +48836,46 @@
     "sourceType": "Hazzard practice",
     "topics": [],
     "sourceChecked": {
-      "source": "Hazzard 8e and Izquierdo et al.",
-      "locator": "Ch. 49, pp. 734, 735, 737 and Izquierdo et al., Global consensus on exercise recommendations for older adults 2025, Exercise to maintain or increase muscle mass and strength, and Cruz-Jentoft et al. 2019, Table 3",
+      "source": "Hazzard 8e",
+      "locator": "Hazzard 8e, Ch. 49, pp. 734, 735, 737 and Izquierdo et al., Global consensus on exercise recommendations for older adults 2025, Exercise to maintain or increase muscle mass and strength, and Cruz-Jentoft et al. 2019, Table 3",
       "outcome": "VERIFIED",
-      "release": "practice-cover-28",
+      "release": "practice-cover-B8",
       "route": "practice-cover",
-      "changedAt": "2026-12-16T08:39:21+00:00"
+      "changedAt": "2026-12-16T08:55:39+00:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Protein intake warrants supplements.** Supplementation helps when usual food cannot meet protein requirements. He already reaches the upper end of the usual healthy older adult range of 1 to 1.2 g/kg daily."
+          "body": ". His protein intake needs supplements.** Supplements help when usual food cannot meet the protein target. He already eats 1.2 g/kg daily, the upper end of the 1 to 1.2 g/kg advised for healthy older adults."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". The gain fits neural adaptation.** Training can improve force production without comparable growth in muscle size, particularly early in the program."
+          "body": ". His gait speed marks severe disease.** Severe sarcopenia requires gait speed of 0.8 m/s or below in a person with confirmed sarcopenia. He walks at 1.1 m/s."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Walking speed indicates severe disease.** With confirmed sarcopenia, gait speed of 0.8 m/s or below supports severe disease. His measured speed is 1.1 m/s."
+          "body": ". His gain reflects muscle enlargement.** A rise in measured lean mass would show hypertrophy. His lean mass is unchanged, so the early gain reflects neural adaptation in how the muscle is recruited."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". There has been muscle enlargement.** A rise in measured muscle mass would support hypertrophy as a major contributor. The repeated measurement is unchanged."
+          "body": ". His grip falls below the cutoff.** Grip of 25 kg is still under the 27 kg cutoff for men, so low strength persists despite a 4 kg gain. Training should continue rather than be judged complete."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Early strength gains can reflect neural adaptation before measurable muscle enlargement.**\n"
+        "text": "**For men, grip strength below 27 kg defines low muscle strength. At 25 kg he has improved but still falls below that cutoff.**\n"
       },
       {
         "options": [
@@ -48858,7 +48898,7 @@
         ]
       },
       {
-        "text": "\nTrap: Muscle enlargement is a familiar response to training, but neural adaptation can explain the rise in grip strength despite unchanged lean mass.\n\nReference · Hazzard 8e, Ch. 49, pp. 734, 735, 737 and Izquierdo et al., Global consensus on exercise recommendations for older adults 2025, Exercise to maintain or increase muscle mass and strength, and Cruz-Jentoft et al. 2019, Table 3."
+        "text": "\nTrap: His gain reflects muscle enlargement is the familiar training effect, but his lean mass is unchanged after 12 weeks, so the rise comes from neural adaptation.\n\nReference · Hazzard 8e, Ch. 49, pp. 734, 735, 737 and Izquierdo et al., Global consensus on exercise recommendations for older adults 2025, Exercise to maintain or increase muscle mass and strength, and Cruz-Jentoft et al. 2019, Table 3."
       }
     ],
     "content_changed": true
@@ -54690,7 +54730,9 @@
         "text": "\nמלכודת: בחירה עבורה של החלופה שנראית לו מתאימה מפתה כי התומך מכיר אותה היטב, אך תומך בקבלת החלטות אינו מחליט בשמה.\n\nאסמכתא · חוק הכשרות המשפטית והאפוטרופסות, התשכ״ב–1962, סעיף 67ב(א)(2), (ג)–(ד), עמ׳ 61–62; משרד המשפטים, האפוטרופוס הכללי, תיאור תפקיד התומכת והתומך בקבלת החלטות ומתן כלים מעשיים לתהליך, עמ׳ 31."
       }
     ],
-    "content_changed": true
+    "content_changed": true,
+    "retired": true,
+    "retiredReason": "Scope of supported decision making is retained in Guardianship, with a direct implication for treatment."
   },
   {
     "id": "mcq-e8482e204c5ed512bec605e9",
@@ -70435,7 +70477,9 @@
         "text": "\nTrap: Transferring authority to his daughter on the test score tempts as objective, but no single cut-off score determines capacity for a specific decision.\n\nReference · Hazzard 8e, Ch. 10, pp. 151–154."
       }
     ],
-    "content_changed": true
+    "content_changed": true,
+    "retired": true,
+    "retiredReason": "Repeated decision-specific capacity question. Retain the distinct cases on intimate relationships and choice of treatment."
   },
   {
     "id": "mcq-837f9818968d2dc7da0bc96e",
@@ -71172,7 +71216,9 @@
       "locator": "סעיפים 13(א)–(ב), 14(ב), 14א(א)(2) ו־15(2) ותוספת ראשונה, עמ׳ 8–9, 15, 28; חוק החולה הנוטה למות, התשס״ו–2005, סעיפים 31 ו־33(א), עמ׳ 16",
       "outcome": "VERIFIED",
       "changedAt": "2026-12-14T00:31:59+00:00"
-    }
+    },
+    "retired": true,
+    "retiredReason": "Repeats a capacitated patient choosing the extent of participation in care planning. The retained private disclosure conversation distinguishes that choice."
   },
   {
     "id": "mcq-a4ba25826c14557932e374a7",
@@ -72464,7 +72510,9 @@
       "outcome": "VERIFIED",
       "changedAt": "2026-12-13T23:56:58+02:00"
     },
-    "content_changed": true
+    "content_changed": true,
+    "retired": true,
+    "retiredReason": "Another informed refusal with a general comfort plan. The dialysis refusal case tests the specific discontinuation decision."
   },
   {
     "id": "mcq-220259a17e8cb2c80db75649",
@@ -74033,7 +74081,9 @@
         "text": "\nמלכודת: פחות אירועי שאיפה בהזנה בצינור מפתה כי זה מה שהבן מבקש למנוע, אך לא נמצא הבדל בסיבוכים, כולל שאיפות, בין הזנה בצינור להאכלה זהירה דרך הפה.\n\nאסמכתא · משרד הבריאות, המלצות מותב הוועדה הארצית לחוק החולה הנוטה למות: PEG לחולה עם קיהיון שהוא נוטה למות (11.8.16), פרק ב׳ סעיפים 7–8 ו־11, עמ׳ 3–4."
       }
     ],
-    "content_changed": true
+    "content_changed": true,
+    "retired": true,
+    "retiredReason": "Repeats the claim about survival and aspiration with tube feeding across the bank. Keep the case where an acute illness changes timing."
   },
   {
     "id": "mcq-d1830362e9bdad5c32cb478e",
@@ -75143,7 +75193,9 @@
       }
     ],
     "sourceOptionOrder": true,
-    "content_changed": true
+    "content_changed": true,
+    "retired": true,
+    "retiredReason": "The criterion for understanding a document is restated in the stem. Retain the clinical case on execution of a medical power of attorney."
   },
   {
     "id": "mcq-45fb2d23f4ada7929592ed6a",
@@ -76622,7 +76674,9 @@
         "text": "\nTrap: Recommending a do-not-resuscitate order tempts given his frailty and slow response, but recommendations should follow an understanding of his values, which the team has not yet explored.\n\nReference · Hazzard 8e, ch. 72, pp. 1102–1103."
       }
     ],
-    "content_changed": true
+    "content_changed": true,
+    "retired": true,
+    "retiredReason": "The key asks an exploratory question while alternatives choose a course. The retained discussion case also tests eliciting goals."
   },
   {
     "id": "mcq-12201a8c68b6de2900b0bfbd",
@@ -84242,7 +84296,9 @@
         "text": "\nTrap: Enrolling her in home hospice today tempts because she wants to avoid hospital, but such a change first needs a goals conversation that includes her daughter, often over several discussions.\n\nReference · Hazzard 8e, pp. 1090–1091, 1093."
       }
     ],
-    "content_changed": true
+    "content_changed": true,
+    "retired": true,
+    "retiredReason": "The broad goals meeting is the only option involving all parties. A retained case asks about a concrete device decision."
   },
   {
     "id": "mcq-aa6c57fcd2fef9ded318785f",
@@ -84983,7 +85039,9 @@
         "text": "\nמלכודת: זונדה זמנית עד שהבליעה תשתפר מפתה כצעד זהיר והפיך אחרי דלקת הריאות; אך היא אוכלת דייסה כשמאכילים אותה לאט, ודרך הפה, עם הערכת בליעה ותזונה, מועדפת על כל צינור.\n\nאסמכתא · משרד הבריאות, המלצות מותב הוועדה הארצית לחוק החולה הנוטה למות: PEG לחולה עם קיהיון שהוא נוטה למות (11.8.16), פרק א׳ סעיף 5, עמ׳ 2; פרק ב׳ סעיפים 3–5, עמ׳ 3; החלטות ו׳ ו־ח׳, עמ׳ 5–6."
       }
     ],
-    "content_changed": true
+    "content_changed": true,
+    "retired": true,
+    "retiredReason": "Swallowing and nutritional evaluation before altering feeding is covered by Nutrition and the retained acute illness case."
   },
   {
     "id": "mcq-8aaf6fa6c6b21f08a1583c47",
@@ -87290,7 +87348,9 @@
         "text": "\nמלכודת: הפסקת ההאכלה בשל איכות חייו הירודה מפתה, כי נראה שכך מכבדים את מה שהיה רוצה; אך שיפוט איכות חיים בגלל מצב קוגניטיבי אינו היתר חוקי להימנע ממזון ונוזלים, ורק הוריית נגד רפואית מתירה זאת.\n\nאסמכתא · משרד הבריאות, המלצות מותב הוועדה הארצית לחוק החולה הנוטה למות: PEG לחולה עם קיהיון שהוא נוטה למות (11.8.16), פרק א׳ סעיף 1, עמ׳ 1; החלטות ג׳–ה׳, עמ׳ 5."
       }
     ],
-    "content_changed": true
+    "content_changed": true,
+    "retired": true,
+    "retiredReason": "Identifying the entire multidisciplinary team adds little to the retained individual feeding decisions."
   },
   {
     "id": "mcq-0fb9bd3ad0d3997b5d1cdce4",
@@ -92455,7 +92515,9 @@
         "text": "\nמלכודת: המלצה על המועמד המתאים לשמש אפוטרופוס מפתה, כי הרופא מכיר את המטופלת ואת משפחתה; אך ההמלצה על המועמד נכללת בדוח הסוציאלי, והתעודה הרפואית עוסקת בקוגניציה, בתובנה ובתקופת המינוי.\n\nאסמכתא · משרד הבריאות, חוזר מנהל רפואה 10/2006: מינוי אפוטרופוס על גופו של אדם ו/או רכושו במסגרת אשפוז ממושך, סעיפים 9.3, 9.3.1, 9.3.2 ו־9.3.4, נספחים 2 ו־4, עמ׳ 4–5, 12, 15."
       }
     ],
-    "content_changed": true
+    "content_changed": true,
+    "retired": true,
+    "retiredReason": "The question asks what is missing from the certificate after listing completed fields. Keep specialist eligibility in a clinical case."
   },
   {
     "id": "mcq-2d0c6eea65796f2e5232dbac",
@@ -92639,7 +92701,9 @@
         "text": "\nמלכודת: הטיפול שהאפוטרופוס היה בוחר לעצמו מפתה, כי הוא זה שמקבל את ההחלטה; אך עליו לפעול לשמירת עניינה ולא לפי השקפתו, וכאן המבחן הוא טובתה תוך התחשבות ברצונה הנוכחי.\n\nאסמכתא · חוק הכשרות המשפטית והאפוטרופסות, התשכ״ב–1962, סעיפים 67ד(א), 67ה(ז) ו־67ו(ב)(1)–(3), עמ׳ 65–67."
       }
     ],
-    "content_changed": true
+    "content_changed": true,
+    "retired": true,
+    "retiredReason": "Duplicates the hierarchy of the patient’s known wishes and best interests in the ethics cases. Keep supported participation when ability returns."
   },
   {
     "id": "mcq-3c86544c1ed49aa9fd400e79",
@@ -92732,7 +92796,9 @@
         "text": "\nמלכודת: אפוטרופוס לעניין מסוים של העברות כספים מפתה כצעד מצומצם, אך גם מינוי צר מעביר את ההחלטה לאחר; כשהוא מסוגל להחליט עם תמיכה, נבחן קודם תומך בקבלת החלטות.\n\nאסמכתא · חוק הכשרות המשפטית והאפוטרופסות, התשכ״ב–1962, סעיפים 33א(א)(3), (ה)–(ו), 67ב(א), (ג)–(ד) ו־68(א), עמ׳ 44–46, 61–62, 68–69."
       }
     ],
-    "content_changed": true
+    "content_changed": true,
+    "retired": true,
+    "retiredReason": "Repeats appointment of a supporter in a financial case. The medication and bills vignette tests what the supporter can actually do."
   },
   {
     "id": "mcq-394b09b012e422c737c9189f",
@@ -92916,7 +92982,9 @@
         "text": "\nמלכודת: הצהרת הבת לאפוטרופוס הכללי מפתה, כי היא אכן שלב בכניסת ייפוי הכוח לתוקף; אך היא נמסרת אחרי שנקבע שאינו מבין, ואסור שייפוי הכוח ייכנס לתוקף לפי החלטת מיופה הכוח בלבד.\n\nאסמכתא · חוק הכשרות המשפטית והאפוטרופסות, התשכ״ב–1962, סעיפים 32א (מסוגל להבין בדבר), 32יט(א) ו־(ג), עמ׳ 14, 32–33."
       }
     ],
-    "content_changed": true
+    "content_changed": true,
+    "retired": true,
+    "retiredReason": "The default activation assessment overlaps the retained case on an expressly chosen clinician and how that choice affects activation."
   },
   {
     "id": "mcq-9a2fa2ba637c9c957af57b07",
@@ -93008,7 +93076,9 @@
       {
         "text": "\nמלכודת: אפוטרופוס זמני לעניין התרומות מפתה כצעד מצומצם וקצר, אך גם הוא מחליט במקומה; כשהיא מבינה ומשתפת פעולה, הגבלה בהסכמתה משיגה את המטרה בדרך המגבילה פחות.\n\nאסמכתא · חוק הכשרות המשפטית והאפוטרופסות, התשכ״ב–1962, סעיפים 33א(א)–(ב) ו־68(א), עמ׳ 44–45, 68–69."
       }
-    ]
+    ],
+    "retired": true,
+    "retiredReason": "Setting a donation limit with a daughter is a practical budgeting choice with several defensible alternatives."
   },
   {
     "id": "mcq-8acdb2f245dc87771bb60339",
@@ -93193,7 +93263,9 @@
       }
     ],
     "sourceOptionOrder": true,
-    "content_changed": true
+    "content_changed": true,
+    "retired": true,
+    "retiredReason": "Another financial support appointment with the necessary verbal reasoning supplied in the stem."
   },
   {
     "id": "mcq-d07111d2a0a1a26bceefc98a",
@@ -93379,7 +93451,9 @@
         "text": "\nמלכודת: שכל ילד מכריע בחלקו מפתה כפשרה בין האחים, אך פעולה על דעת עצמו מותרת רק בעניין שאינו סובל דיחוי; כאן העניין סובל דיחוי, ולכן מכריע בית המשפט.\n\nאסמכתא · חוק הכשרות המשפטית והאפוטרופסות, התשכ״ב–1962, סעיפים 32א (עניינים אישיים), 32ד ו־46, עמ׳ 14–15, 51."
       }
     ],
-    "content_changed": true
+    "content_changed": true,
+    "retired": true,
+    "retiredReason": "Recall of the adjudicator for disagreement between two agents, without enough of a clinical decision to distinguish it from the other court cases."
   },
   {
     "id": "mcq-dbdd11fd5961536392a92cb1",
@@ -93471,7 +93545,9 @@
       "outcome": "VERIFIED",
       "changedAt": "2026-12-13T21:58:12+00:00"
     },
-    "content_changed": true
+    "content_changed": true,
+    "retired": true,
+    "retiredReason": "The sole lack-of-understanding choice identifies the key immediately. The retained residence decision also tests appreciation of consequences."
   },
   {
     "id": "mcq-6ee4de838c92f50dd07e0d72",
@@ -93655,7 +93731,9 @@
         "text": "\nמלכודת: שני רופאים מומחים הקובעים שאינה מסוגלת להבין מפתים כבקרה מחמירה על החלטה משמעותית; אך די בחוות דעת של רופא מומחה אחד, והתנאי החסר הוא היעדר התנגדות שלה לבן.\n\nאסמכתא · חוק זכויות החולה, התשנ״ו–1996, סעיפים 14א(א)–(ג) ו־14ב(א), עמ׳ 9–10, 12."
       }
     ],
-    "content_changed": true
+    "content_changed": true,
+    "retired": true,
+    "retiredReason": "Lists the conditions for a temporary decision maker and asks what remains. The retained urgent procedure cases test the decision itself."
   },
   {
     "id": "mcq-696bb6e291a3192c80d204a4",
@@ -94764,7 +94842,9 @@
         "text": "\nמלכודת: הסתמכות על מה שאשתו מוסרת על רצונו מפתה כי היא מכירה אותו היטב, אך הצהרת אדם קרוב נשקלת רק בהיעדר הנחיות מקדימות, מיופה כוח והחלטת ועדה, ולכן קודם מחפשים אותם.\n\nאסמכתא · חוק החולה הנוטה למות, התשס״ו–2005, סעיפים 4, 5(ב)–(ג), 8(א) ו־9, עמ׳ 5–7."
       }
     ],
-    "content_changed": true
+    "content_changed": true,
+    "retired": true,
+    "retiredReason": "Duplicates the duty to look for prior directives when wishes are uncertain."
   },
   {
     "id": "mcq-2a937050d9430d7a30da21d6",
@@ -105221,7 +105301,9 @@
         "text": "\nמלכודת: החלטה לפי המלצת האורולוג מפתה כי המומחה מכיר את הניתוח; אך ההמלצה היא רק חלק מהמידע, וההחלטה של המטופל לאחר שקיבל את כל המידע הרפואי הדרוש.\n\nאסמכתא · חוק זכויות החולה, התשנ״ו–1996, סעיפים 13(א)–(ב) ו־14(ב) והתוספת הראשונה, עמ׳ 8–9, 27."
       }
     ],
-    "content_changed": true
+    "content_changed": true,
+    "retired": true,
+    "retiredReason": "Another list of standard consent elements. Retain the distinct points about innovation, comprehension and accommodation."
   },
   {
     "id": "mcq-4fa7e0b40b9d31b0d449a8e6",
@@ -118364,16 +118446,16 @@
     "q": "A 74-year-old with metastatic lung cancer has resumed walking after a short admission. He continues to lose weight and muscle despite documented adequate intake. His C-reactive protein remains markedly elevated. Which mechanism best explains the trajectory?",
     "o": [
       "Disuse during admission dominates",
-      "Primary sarcopenia drives decline",
+      "Inflammation drives tissue loss",
       "Food intake falls short of needs",
-      "Inflammation drives tissue loss"
+      "Primary sarcopenia drives decline"
     ],
-    "c": 3,
+    "c": 1,
     "accepted": [
-      3
+      1
     ],
     "t": "Hazzard",
-    "explanation": "**The combination of wasting and persistent inflammation suggests cancer cachexia. Inflammatory mediators accelerate muscle breakdown even when dietary intake meets estimated requirements.**\n\n**A. Disuse during admission dominates.** Persistent immobility would favor disuse as a major driver. The decline continues after he resumes walking.\n**B. Primary sarcopenia drives decline.** Slow decline over years without a specific precipitant would favor primary sarcopenia. Active malignancy with inflammation offers a stronger explanation.\n**C. Food intake falls short of needs.** An unrecognized shortfall in meals or supplements would support underfeeding. His intake has been checked against requirements.\n**D. Inflammation drives tissue loss.** Cytokines can impair protein synthesis and increase breakdown independently of intake. This explains continued wasting during nutritional support.\n\nTrap: Disuse during admission may contribute to weakness. The continuing inflammatory state points to active catabolism from the malignancy.\n\nReference · Hazzard 8e, Ch. 49, pp. 733, 736 and Hazzard 8e, Ch. 30, p. 408, and Cruz-Jentoft et al. 2019, Primary and secondary sarcopenia.",
+    "explanation": "**The combination of wasting and persistent inflammation suggests cancer cachexia. Inflammatory mediators accelerate muscle breakdown even when dietary intake meets estimated requirements.**\n\n**A. Disuse during admission dominates.** Persistent immobility would favor disuse as a major driver. The decline continues after he resumes walking.\n**B. Inflammation drives tissue loss.** Cytokines can impair protein synthesis and increase breakdown independently of intake. This explains continued wasting during nutritional support.\n**C. Food intake falls short of needs.** An unrecognized shortfall in meals or supplements would support underfeeding. His intake has been checked against requirements.\n**D. Primary sarcopenia drives decline.** Slow decline over years without a specific precipitant would favor primary sarcopenia. Active malignancy with inflammation offers a stronger explanation.\n\nTrap: Disuse during admission may contribute to weakness. The continuing inflammatory state points to active catabolism from the malignancy.\n\nReference · Hazzard 8e, Ch. 49, pp. 733, 736 and Hazzard 8e, Ch. 30, p. 408, and Cruz-Jentoft et al. 2019, Primary and secondary sarcopenia.",
     "ref": "Hazzard 8e, Ch. 49, pp. 733, 736 and Hazzard 8e, Ch. 30, p. 408, and Cruz-Jentoft et al. 2019, Primary and secondary sarcopenia",
     "images": [],
     "topic": 47,
@@ -118401,7 +118483,7 @@
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Primary sarcopenia drives decline.** Slow decline over years without a specific precipitant would favor primary sarcopenia. Active malignancy with inflammation offers a stronger explanation."
+          "body": ". Inflammation drives tissue loss.** Cytokines can impair protein synthesis and increase breakdown independently of intake. This explains continued wasting during nutritional support."
         }
       ],
       [
@@ -118415,7 +118497,7 @@
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Inflammation drives tissue loss.** Cytokines can impair protein synthesis and increase breakdown independently of intake. This explains continued wasting during nutritional support."
+          "body": ". Primary sarcopenia drives decline.** Slow decline over years without a specific precipitant would favor primary sarcopenia. Active malignancy with inflammation offers a stronger explanation."
         }
       ]
     ],
@@ -124079,7 +124161,9 @@
         "text": "\nמלכודת: בחירת אשתו, המטפלת העיקרית שמכירה את מצבו, מפתה כי היא נושאת בעול הטיפול; אך בגיר המסוגל להבין בענייניו הרפואיים מחליט בעצמו, וטיפול בלי הסכמתו מותר רק במצבים שהחוק קובע.\n\nאסמכתא · חוק זכויות החולה, התשנ״ו–1996, סעיפים 13(א)–(ב) ו־15, עמ׳ 8, 15–16."
       }
     ],
-    "content_changed": true
+    "content_changed": true,
+    "retired": true,
+    "retiredReason": "Repeats a capable patient making a decision despite family pressure. Retain the patient whose ability is questioned after a court order."
   },
   {
     "id": "mcq-87d329c905cb99a4f4653c4b",
@@ -127968,7 +128052,9 @@
       "outcome": "VERIFIED",
       "changedAt": "2026-12-12T21:48:52+00:00"
     },
-    "content_changed": true
+    "content_changed": true,
+    "retired": true,
+    "retiredReason": "Earlier discussion of prognosis and treatment choices is tested with a more concrete disclosure conflict in the pancreatic cancer case."
   },
   {
     "id": "mcq-0255d1badba8f77e3345832c",
@@ -130468,7 +130554,9 @@
         "text": "\nמלכודת: עמדת בנה כקרוב מדרגה ראשונה מפתה, כי הקרבה המשפחתית שלו ישירה יותר; אך אדם קרוב נקבע גם לפי היכרות מקשר רצוף ומתמשך, וזו של אחייניתה, והבן אינו חולק עליה.\n\nאסמכתא · חוק החולה הנוטה למות, התשס״ו–2005, סעיפים 3 (אדם קרוב), 4–5, 8(א) ו־47(א), עמ׳ 1, 5–6, 24."
       }
     ],
-    "content_changed": true
+    "content_changed": true,
+    "retired": true,
+    "retiredReason": "A relative reporting the patient’s wishes overlaps the retained case distinguishing a close person from formal kinship."
   },
   {
     "id": "mcq-652379db9f9efb1ec8394da7",
@@ -138245,20 +138333,20 @@
     "id": "mcq-454342f7a604a563273fa8fb",
     "sourceIndex": 1641,
     "kind": "practice",
-    "q": "A 91-year-old with advanced Parkinson disease has recurrent aspiration. His son has accurately described the prognosis and his father's prior wish to avoid tubes. Hearing how eating may change, he begins to cry and says, “I feel like I'm abandoning him.” Which response fits next?",
+    "q": "A 91-year-old man with advanced Parkinson disease, dysphagia and recurrent aspiration pneumonia comes with his son for a goals-of-care meeting. He has lost 7 kg in 3 months, sleeps 18 hours a day and needs full help with dressing, bathing and eating. His son insists on a percutaneous endoscopic gastrostomy tube, saying, \"I cannot let Dad starve.\" The patient once said he wanted to avoid tubes and machines. Which response best opens the conversation?",
     "o": [
-      "What do you understand so far?",
-      "May I suggest a way to proceed?",
-      "What is hardest for you right now?",
-      "What mattered most to your father?"
+      "Let us review feeding-tube outcomes and then ask what you expect from treatment.",
+      "Let us finalize the plan from his previous wishes and then discuss your concerns.",
+      "Let us decide about tube placement and then discuss his goals and preferences.",
+      "Let us review your understanding of his illness and then explore his care goals."
     ],
-    "c": 2,
+    "c": 3,
     "accepted": [
-      2
+      3
     ],
     "t": "Hazzard",
-    "explanation": "**Strong emotion can interrupt a goals-of-care conversation. Acknowledge the distress and allow a pause before exploring choices or offering recommendations.**\n\n**A. What do you understand so far?.** Checking understanding helps when the illness trajectory remains unclear, whereas he has already explained it accurately.\n**B. May I suggest a way to proceed?.** A recommendation may be useful when he is ready to consider options, but the immediate need is to acknowledge distress.\n**C. What is hardest for you right now?.** This invites him to describe his distress before the conversation returns to feeding decisions.\n**D. What mattered most to your father?.** Exploring priorities helps when they are uncertain, but he has just described his father's prior wishes.\n\nTrap: Asking what mattered most to his father is central to planning, but moving directly to that question risks overlooking the emotion he has expressed.\n\nReference · Hazzard 8e, Ch. 67, pp. 1051–1053 and Hazzard 8e, p. 1102, Table 72-3.",
-    "ref": "Hazzard 8e, Ch. 67, pp. 1051–1053 and Hazzard 8e, p. 1102, Table 72-3",
+    "explanation": "**A difficult goals-of-care conversation opens by asking what the family understands about the illness and whether they are ready to talk; the patient's goals then form the basis of any recommendation.** Empathic statements that name the emotion help when fear drives the request.\n\n**A. Let us review feeding-tube outcomes and then ask what you expect from treatment.** Feeding-tube facts come after exploring understanding, since information is tailored to what the family already understands and wants to know.\n**B. Let us finalize the plan from his previous wishes and then discuss your concerns.** His earlier wishes matter, but finalizing a plan before engaging his son skips the understanding and alignment steps that let a recommendation follow from shared goals.\n**C. Let us decide about tube placement and then discuss his goals and preferences.** Deciding about the tube before discussing goals reverses the order, since the patient's goals are the foundation of the recommendation.\n**D. Let us review your understanding of his illness and then explore his care goals.** Asking first what his son understands about the illness, then exploring his father's goals, builds the base for any recommendation about the tube.\n\nTrap: Finalizing the plan from his earlier wishes tempts because those wishes are known, but the conversation opens with the son's understanding before goals and decisions.\n\nReference · Hazzard 8e, pp. 1051–1053, Table 67-5.",
+    "ref": "Hazzard 8e, pp. 1051–1053, Table 67-5",
     "images": [],
     "topic": 29,
     "law": false,
@@ -138266,46 +138354,46 @@
     "chapterTitle": "PALLIATIVE CARE AND SPECIAL MANAGEMENT ISSUES",
     "sourceType": "Hazzard practice",
     "sourceChecked": {
-      "source": "Hazzard 8e and Hazzard 8e",
-      "locator": "Ch. 67, pp. 1051–1053 and Hazzard 8e, p. 1102, Table 72-3",
+      "release": "v736",
+      "route": "fix78-harden",
+      "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 67",
+      "locator": "pp. 1051–1053, Table 67-5",
       "outcome": "VERIFIED",
-      "release": "practice-cover-30",
-      "route": "practice-cover",
-      "changedAt": "2026-12-16T06:06:23+00:00"
+      "changedAt": "2026-12-13T23:56:58+02:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". What do you understand so far?.** Checking understanding helps when the illness trajectory remains unclear, whereas he has already explained it accurately."
+          "body": ". Let us review feeding-tube outcomes and then ask what you expect from treatment.** Feeding-tube facts come after exploring understanding, since information is tailored to what the family already understands and wants to know."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". May I suggest a way to proceed?.** A recommendation may be useful when he is ready to consider options, but the immediate need is to acknowledge distress."
+          "body": ". Let us finalize the plan from his previous wishes and then discuss your concerns.** His earlier wishes matter, but finalizing a plan before engaging his son skips the understanding and alignment steps that let a recommendation follow from shared goals."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". What is hardest for you right now?.** This invites him to describe his distress before the conversation returns to feeding decisions."
+          "body": ". Let us decide about tube placement and then discuss his goals and preferences.** Deciding about the tube before discussing goals reverses the order, since the patient's goals are the foundation of the recommendation."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". What mattered most to your father?.** Exploring priorities helps when they are uncertain, but he has just described his father's prior wishes."
+          "body": ". Let us review your understanding of his illness and then explore his care goals.** Asking first what his son understands about the illness, then exploring his father's goals, builds the base for any recommendation about the tube."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Strong emotion can interrupt a goals-of-care conversation. Acknowledge the distress and allow a pause before exploring choices or offering recommendations.**\n"
+        "text": "**A difficult goals-of-care conversation opens by asking what the family understands about the illness and whether they are ready to talk; the patient's goals then form the basis of any recommendation.** Empathic statements that name the emotion help when fear drives the request.\n"
       },
       {
         "options": [
@@ -138328,7 +138416,7 @@
         ]
       },
       {
-        "text": "\nTrap: Asking what mattered most to his father is central to planning, but moving directly to that question risks overlooking the emotion he has expressed.\n\nReference · Hazzard 8e, Ch. 67, pp. 1051–1053 and Hazzard 8e, p. 1102, Table 72-3."
+        "text": "\nTrap: Finalizing the plan from his earlier wishes tempts because those wishes are known, but the conversation opens with the son's understanding before goals and decisions.\n\nReference · Hazzard 8e, pp. 1051–1053, Table 67-5."
       }
     ],
     "content_changed": true
@@ -139264,20 +139352,20 @@
     "id": "mcq-cf2296433b6043956dd542b9",
     "sourceIndex": 1652,
     "kind": "practice",
-    "q": "בת 88 עם קיהיון שנקבעה כחולה הנוטה למות הוזנה בזונדה בזמן דלקת ריאות. לאחר שהחלימה נוסו במחלקה תוכניות האכלה ידנית בטוחות לבליעה. התזונאית קבעה צריכה יומית מזערית של 1,300 קק״ל ו־1,500 מ״ל. בבית אפשר להקדיש להאכלה שעתיים ביום במצטבר. איזו תוכנית יומית תאפשר שחרור בלי זונדה?",
+    "q": "בת 88 עם קיהיון מתקדם, שנקבעה כחולה הנוטה למות, מאושפזת זה יומיים בשל דלקת ריאות, עם חום של 38.6 מעלות ולחץ דם נמוך. היא כמעט אינה אוכלת. משפחתה מבקשת להתקין לה פיום קיבה \"כל עוד היא כאן\", כפי שהותקן לקרוב אחר עם קיהיון. מה הצעד המתאים?",
     "o": [
-      "1,290 קק״ל ו־1,620 מ״ל ב־105 דקות",
-      "1,480 קק״ל ו־1,460 מ״ל ב־110 דקות",
-      "1,370 קק״ל ו־1,580 מ״ל ב־115 דקות",
-      "1,390 קק״ל ו־1,540 מ״ל ב־125 דקות"
+      "פיום קיבה עכשיו, כל עוד היא מאושפזת",
+      "ויתור על הזנה מלאכותית בשל שלב הקיהיון",
+      "זונדה קבועה, כדי לחסוך ממנה פעולה כירורגית",
+      "דחיית ההחלטה עד שתחלים מהמחלה החריפה"
     ],
-    "c": 2,
+    "c": 3,
     "accepted": [
-      2
+      3
     ],
     "t": "Israeli law / MoH",
-    "explanation": "**האכלה דרך הפה עדיפה כשאפשר לספק בבטחה את צורכי המזון והנוזלים של המטופלת. לקראת השחרור יש לוודא שגם בבית יהיה מי שיוכל להאכילה בקצב הדרוש.**\n\n**א. 1,290 קק״ל ו־1,620 מ״ל ב־105 דקות.** אפשר להשלים את ההאכלה בזמן הזמין, אך 1,290 קק״ל אינן מגיעות ליעד האישי של 1,300 קק״ל.\n**ב. 1,480 קק״ל ו־1,460 מ״ל ב־110 דקות.** הארוחות מספקות די אנרגיה, אך 1,460 מ״ל הם פחות מהיעד היומי של 1,500 מ״ל.\n**ג. 1,370 קק״ל ו־1,580 מ״ל ב־115 דקות.** התוכנית מספקת יותר מ־1,300 קק״ל ומ־1,500 מ״ל ליום. גם בבית אפשר להקדיש לה את מלוא 115 הדקות הדרושות.\n**ד. 1,390 קק״ל ו־1,540 מ״ל ב־125 דקות.** היעדים התזונתיים מושגים במחלקה, אך בבית מוקצות להאכלה שעתיים ביום. תוכנית שדורשת 125 דקות חורגת מהזמן הזמין להאכלה סבלנית.\n\nמלכודת: התוכנית המספקת 1,390 קק״ל ב־125 דקות מכסה גם את צורכי הנוזלים, אך בבית אין די זמן להשלים אותה בקצב שנבדק במחלקה.\n\nאסמכתא · משרד הבריאות, המלצות מותב הוועדה הארצית לחוק החולה הנוטה למות בנושא הזנת חולה עם קיהיון, 11.8.2016, החלטות ד׳–ט׳, עמ׳ 5–6.",
-    "ref": "משרד הבריאות, המלצות מותב הוועדה הארצית לחוק החולה הנוטה למות בנושא הזנת חולה עם קיהיון, 11.8.2016, החלטות ד׳–ט׳, עמ׳ 5–6",
+    "explanation": "**בחולה עם קיהיון הנוטה למות אין להתקין פיום קיבה בזמן מחלה חריפה, כי הוכח שהדבר מסכן את חייה; את ההחלטה דוחים לזמן קצר עד לבירור מצבה, ובינתיים מקפידים על מניעת התייבשות.** ההחלטה על דרך ההזנה רפואית ואישית, לפי מצבה, מקום שהייתה וצרכיה, ומה שהתאים לקרוב אחר אינו קובע בעבורה.\n\n**א. פיום קיבה עכשיו, כל עוד היא מאושפזת.** אין להתקין פיום קיבה בחולה עם קיהיון הנוטה למות כשהיא במחלה חריפה, כי הוכח שהדבר מסכן את חייה; האשפוז כשלעצמו אינו עילה לפעולה עכשיו.\n**ב. ויתור על הזנה מלאכותית בשל שלב הקיהיון.** אין היתר חוקי להימנע ממזון ונוזלים בגלל שיפוט איכות חייה לפי מצבה הקוגניטיבי; הימנעות מותרת רק בהוריית נגד רפואית ברורה.\n**ג. זונדה קבועה, כדי לחסוך ממנה פעולה כירורגית.** אין להשתמש בזונדה כתחליף קבוע בגלל אי הנוחות המשמעותית והסיבוכים; שימוש זמני וקצר בה עד החלטה אחרת נקבע בשיקול רפואי פרטני.\n**ד. דחיית ההחלטה עד שתחלים מהמחלה החריפה.** בזמן דלקת ריאות עם חום ולחץ דם נמוך אין להתקין פיום קיבה, ולכן דוחים את ההחלטה לזמן קצר עד לבירור מצבה, ובתקופת ההמתנה מקפידים על מניעת התייבשות.\n\nמלכודת: פיום קיבה עכשיו, כל עוד היא מאושפזת, מפתה כי נראה שכך נחסך אשפוז נוסף; אך בזמן מחלה חריפה הפעולה מסכנת את חייה, ולכן דוחים את ההחלטה ומונעים בינתיים התייבשות.\n\nאסמכתא · משרד הבריאות, המלצות מותב הוועדה הארצית לחוק החולה הנוטה למות: PEG לחולה עם קיהיון שהוא נוטה למות (11.8.16), החלטות ג׳–ה׳ ו־ח׳–ט׳, עמ׳ 5–6.",
+    "ref": "משרד הבריאות, המלצות מותב הוועדה הארצית לחוק החולה הנוטה למות: PEG לחולה עם קיהיון שהוא נוטה למות (11.8.16), החלטות ג׳–ה׳ ו־ח׳–ט׳, עמ׳ 5–6",
     "images": [],
     "topic": 29,
     "law": true,
@@ -139285,46 +139373,46 @@
     "chapterTitle": "Israeli law & ethics",
     "sourceType": "Hazzard practice",
     "sourceChecked": {
-      "source": "משרד הבריאות",
-      "locator": "משרד הבריאות, המלצות מותב הוועדה הארצית לחוק החולה הנוטה למות בנושא הזנת חולה עם קיהיון, 11.8.2016, החלטות ד׳–ט׳, עמ׳ 5–6",
+      "release": "v740",
+      "route": "fix78-harden",
+      "source": "משרד הבריאות, המלצות מותב הוועדה הארצית לחוק החולה הנוטה למות: PEG לחולה עם קיהיון שהוא נוטה למות (11.8.16)",
+      "locator": "החלטות ג׳–ה׳ ו־ח׳–ט׳, עמ׳ 5–6",
       "outcome": "VERIFIED",
-      "release": "practice-cover-30",
-      "route": "practice-cover",
-      "changedAt": "2026-12-16T08:27:15+00:00"
+      "changedAt": "2026-12-13T22:40:00+00:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "א",
-          "body": ". 1,290 קק״ל ו־1,620 מ״ל ב־105 דקות.** אפשר להשלים את ההאכלה בזמן הזמין, אך 1,290 קק״ל אינן מגיעות ליעד האישי של 1,300 קק״ל."
+          "body": ". פיום קיבה עכשיו, כל עוד היא מאושפזת.** אין להתקין פיום קיבה בחולה עם קיהיון הנוטה למות כשהיא במחלה חריפה, כי הוכח שהדבר מסכן את חייה; האשפוז כשלעצמו אינו עילה לפעולה עכשיו."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "ב",
-          "body": ". 1,480 קק״ל ו־1,460 מ״ל ב־110 דקות.** הארוחות מספקות די אנרגיה, אך 1,460 מ״ל הם פחות מהיעד היומי של 1,500 מ״ל."
+          "body": ". ויתור על הזנה מלאכותית בשל שלב הקיהיון.** אין היתר חוקי להימנע ממזון ונוזלים בגלל שיפוט איכות חייה לפי מצבה הקוגניטיבי; הימנעות מותרת רק בהוריית נגד רפואית ברורה."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "ג",
-          "body": ". 1,370 קק״ל ו־1,580 מ״ל ב־115 דקות.** התוכנית מספקת יותר מ־1,300 קק״ל ומ־1,500 מ״ל ליום. גם בבית אפשר להקדיש לה את מלוא 115 הדקות הדרושות."
+          "body": ". זונדה קבועה, כדי לחסוך ממנה פעולה כירורגית.** אין להשתמש בזונדה כתחליף קבוע בגלל אי הנוחות המשמעותית והסיבוכים; שימוש זמני וקצר בה עד החלטה אחרת נקבע בשיקול רפואי פרטני."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "ד",
-          "body": ". 1,390 קק״ל ו־1,540 מ״ל ב־125 דקות.** היעדים התזונתיים מושגים במחלקה, אך בבית מוקצות להאכלה שעתיים ביום. תוכנית שדורשת 125 דקות חורגת מהזמן הזמין להאכלה סבלנית."
+          "body": ". דחיית ההחלטה עד שתחלים מהמחלה החריפה.** בזמן דלקת ריאות עם חום ולחץ דם נמוך אין להתקין פיום קיבה, ולכן דוחים את ההחלטה לזמן קצר עד לבירור מצבה, ובתקופת ההמתנה מקפידים על מניעת התייבשות."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**האכלה דרך הפה עדיפה כשאפשר לספק בבטחה את צורכי המזון והנוזלים של המטופלת. לקראת השחרור יש לוודא שגם בבית יהיה מי שיוכל להאכילה בקצב הדרוש.**\n"
+        "text": "**בחולה עם קיהיון הנוטה למות אין להתקין פיום קיבה בזמן מחלה חריפה, כי הוכח שהדבר מסכן את חייה; את ההחלטה דוחים לזמן קצר עד לבירור מצבה, ובינתיים מקפידים על מניעת התייבשות.** ההחלטה על דרך ההזנה רפואית ואישית, לפי מצבה, מקום שהייתה וצרכיה, ומה שהתאים לקרוב אחר אינו קובע בעבורה.\n"
       },
       {
         "options": [
@@ -139347,7 +139435,7 @@
         ]
       },
       {
-        "text": "\nמלכודת: התוכנית המספקת 1,390 קק״ל ב־125 דקות מכסה גם את צורכי הנוזלים, אך בבית אין די זמן להשלים אותה בקצב שנבדק במחלקה.\n\nאסמכתא · משרד הבריאות, המלצות מותב הוועדה הארצית לחוק החולה הנוטה למות בנושא הזנת חולה עם קיהיון, 11.8.2016, החלטות ד׳–ט׳, עמ׳ 5–6."
+        "text": "\nמלכודת: פיום קיבה עכשיו, כל עוד היא מאושפזת, מפתה כי נראה שכך נחסך אשפוז נוסף; אך בזמן מחלה חריפה הפעולה מסכנת את חייה, ולכן דוחים את ההחלטה ומונעים בינתיים התייבשות.\n\nאסמכתא · משרד הבריאות, המלצות מותב הוועדה הארצית לחוק החולה הנוטה למות: PEG לחולה עם קיהיון שהוא נוטה למות (11.8.16), החלטות ג׳–ה׳ ו־ח׳–ט׳, עמ׳ 5–6."
       }
     ],
     "content_changed": true
@@ -141565,7 +141653,9 @@
       }
     ],
     "sourceOptionOrder": true,
-    "content_changed": true
+    "content_changed": true,
+    "retired": true,
+    "retiredReason": "Repeated long-term tube route choice in dementia. Keep the acute illness exception in Ethics and the separate nutrition decision."
   },
   {
     "id": "mcq-a68d5083701ee07b1ff1d1f7",
@@ -142490,7 +142580,9 @@
         "text": "\nמלכודת: קיום הטיפול הבא כי הוא מציל חיים מפתה, כי הימנעות ממנו תביא למותה; אך החוק אוסר רק הפסקת טיפול רציף, ומתיר להימנע מחידוש טיפול מחזורי, וכשאינה רוצה שחייה יוארכו יש לכבד את רצונה.\n\nאסמכתא · חוק החולה הנוטה למות, התשס״ו–2005, סעיפים 3 (טיפול רפואי מחזורי), 5(א), 15(א), 21 ו־47(א), עמ׳ 3, 5, 10, 12, 24."
       }
     ],
-    "content_changed": true
+    "content_changed": true,
+    "retired": true,
+    "retiredReason": "Nonrenewal of dialysis is already tested against a continuous therapy in the retained case."
   },
   {
     "id": "mcq-37e29b5360fa61e9a8319888",
@@ -143415,7 +143507,9 @@
         "text": "\nמלכודת: החלטת הצוות על המסגרת והצגתה לו מפתה, כי רק לפני יומיים חלף הדליריום; אך הוא מבין את האפשרויות, ולכן מוסרים לו מידע מלא ומקבלים את הסכמתו לכל מרכיב בשיקום.\n\nאסמכתא · משרד הבריאות, חוזר מינהל רפואה 4/2009: אמות מידה למתן טיפול שיקומי לקשישים, סעיפים 4.3, 5.4 ו־6.4, עמ׳ 3–5."
       }
     ],
-    "content_changed": true
+    "content_changed": true,
+    "retired": true,
+    "retiredReason": "Routine participation in rehabilitation repeats the task-specific consent decision without an additional clinical conflict."
   },
   {
     "id": "mcq-399586152fcafcb04023daa5",
@@ -143875,7 +143969,9 @@
         "text": "\nמלכודת: פיום קיבה שיפחית שאיפות מפתה, כי זו בדיוק תקוות המשפחה, אך לא נמצא הבדל בשאיפות בין הדרכים, וצינור הזנה הוא עצמו גורם סיכון לשאיפה.\n\nאסמכתא · משרד הבריאות, המלצות מותב הוועדה הארצית לחוק החולה הנוטה למות: PEG לחולה עם קיהיון שהוא נוטה למות (11.8.16), פרק ב׳ סעיפים 7–8 ו־10–11 והחלטה ח׳, עמ׳ 3–4, 6; Hazzard 8e, Ch. 31, pp. 444, 451."
       }
     ],
-    "content_changed": true
+    "content_changed": true,
+    "retired": true,
+    "retiredReason": "Another question on aspiration rates with feeding tubes, duplicating the same teaching in the wider bank."
   },
   {
     "id": "mcq-c0ba94d8ea28f7d8b14e89bb",
@@ -144245,7 +144341,9 @@
         "text": "\nמלכודת: לדחות את השיחה עד שהדליריום יחלוף מפתה כזהירות, אך היא מסוגלת להחליט כבר עכשיו, והמידע נמסר מוקדם ככל האפשר כדי שתבחר מרצון.\n\nאסמכתא · חוק זכויות החולה, התשנ״ו–1996, סעיפים 13(א)–(ד) ו־15(2), עמ׳ 8, 15."
       }
     ],
-    "content_changed": true
+    "content_changed": true,
+    "retired": true,
+    "retiredReason": "Postdelirium participation repeats restored decision-making after temporary incapacity in Guardianship."
   },
   {
     "id": "mcq-b20c0d1afd5559f8f18fad34",
@@ -144893,7 +144991,9 @@
       {
         "text": "\nTrap: Letting the oncologist decide tempts as expert-led care, but the recommendation rests on her own goals, which asking what matters most draws out.\n\nReference · Hazzard 8e, pp. 1045, 1047, 1049, 1052–1053, Table 67-5."
       }
-    ]
+    ],
+    "retired": true,
+    "retiredReason": "Overlaps the retained priorities case and the required reading on discussing treatment burdens."
   },
   {
     "id": "mcq-03a616b77bce4eefed0cfdba",
@@ -145262,7 +145362,9 @@
         "text": "\nמלכודת: להחתים אותה כעת ולהסביר את הסיכונים בבוקר הניתוח נשמע מתחשב בבלבולה, אך הסיכונים חייבים להימסר לפני ההחלטה, ויש די זמן להסבר בשלבים.\n\nאסמכתא · חוק זכויות החולה, התשנ״ו–1996, סעיף 13(ב)–(ג), עמ׳ 8; חוק הכשרות המשפטית והאפוטרופסות, התשכ״ב–1962, סעיף 33א(א)(3), (ב), עמ׳ 44–45."
       }
     ],
-    "content_changed": true
+    "content_changed": true,
+    "retired": true,
+    "retiredReason": "Another elective disclosure vignette with a screening score and an answer combining pace and comprehension."
   },
   {
     "id": "mcq-ac637cbe5f26dc8819470129",
@@ -145446,7 +145548,9 @@
         "text": "\nTrap: Sitagliptin is tempting because gliptins passed their outcome trials, but those trials showed safety, whereas semaglutide showed benefit.\n\nReference · Hazzard 8e, ch. 99, pp. 1570–1571, 1580."
       }
     ],
-    "content_changed": true
+    "content_changed": true,
+    "retired": true,
+    "retiredReason": "Diabetes drug selection is the decisive fact. There is no independent ethical issue to resolve."
   },
   {
     "id": "mcq-d63e66fd99b2a7f0122cc185",
@@ -145631,7 +145735,9 @@
       "outcome": "VERIFIED",
       "changedAt": "2026-12-12T23:04:50+02:00"
     },
-    "content_changed": true
+    "content_changed": true,
+    "retired": true,
+    "retiredReason": "The repeated capacity question is less specific than the retained case testing appreciation of actual risk."
   },
   {
     "id": "mcq-c7e08acbbbbdc53454d1acb6",
@@ -145815,7 +145921,9 @@
         "text": "\nTrap: Starting preventive antibiotics promptly tempts because delirium episodes distress her, but the decision first weighs benefits against burdens such as resistant organisms with her surrogate.\n\nReference · Hazzard 8e, ch. 72, pp. 1102–1103."
       }
     ],
-    "content_changed": true
+    "content_changed": true,
+    "retired": true,
+    "retiredReason": "Generic discussion of treatment benefits and burdens duplicates the required article case."
   },
   {
     "id": "mcq-7f43c3a4534f9c7a3a4dde05",
@@ -145908,7 +146016,9 @@
       {
         "text": "\nמלכודת: לפנות לוועדת האתיקה לאישור טיפול בניגוד לרצונו מפתה כדרך חוקית, אך היא נדרשת רק בסכנה חמורה ובטיפול דחוף, והוא יציב ויש לו חלופה.\n\nאסמכתא · חוק זכויות החולה, התשנ״ו–1996, סעיפים 13, 15(2) ו־17(א), עמ׳ 8, 15, 17."
       }
-    ]
+    ],
+    "retired": true,
+    "retiredReason": "Again the patient understands the consequences of refusing treatment. The retained urgent refusal has an explicit legal conflict."
   },
   {
     "id": "mcq-035772140143b94b98a3cfcc",
@@ -146094,7 +146204,9 @@
         "text": "\nמלכודת: לשמור אותן ברשומה האישית של הרופא האחראי מפתה כשמירה בטוחה, אך תרשומת אישית אינה חלק מהרשומה הרפואית, ולכן ההנחיות אינן נגישות לצוות.\n\nאסמכתא · חוק החולה הנוטה למות, התשס״ו–2005, סעיפים 9(2), 10(א), 34(א), 35 ו־47(א), עמ׳ 7–8, 17–18, 24; חוק זכויות החולה, התשנ״ו–1996, סעיף 17(א), עמ׳ 17."
       }
     ],
-    "content_changed": true
+    "content_changed": true,
+    "retired": true,
+    "retiredReason": "Filing a directive after finding it is secondary to the retained decision about retrieving and applying the patient’s instructions."
   },
   {
     "id": "mcq-1dd920617995a1a6862791a7",
@@ -146278,7 +146390,9 @@
       "locator": "סעיפים 13(ג), 14א(א)–(ג), (ו) ו־14ב(א), עמ׳ 8–12",
       "outcome": "VERIFIED",
       "changedAt": "2026-12-13T23:55:00+00:00"
-    }
+    },
+    "retired": true,
+    "retiredReason": "Duplicates temporary decision maker approval in the urgent care cases under Guardianship."
   },
   {
     "id": "mcq-ee71416e707d0535be5626cd",
@@ -150069,7 +150183,9 @@
         "text": "\nמלכודת: ההסכמה המשתמעת מהטיפול הדחוף מפתה כהמשך טבעי, אך חריג החירום חל רק כשאי אפשר לקבל הסכמה, וכעת הוא צלול ויכול להסכים בעצמו.\n\nאסמכתא · חוק זכויות החולה, התשנ״ו–1996, סעיפים 13, 14(ב), 14(ד) ו־15(3) ותוספת ראשונה, עמ׳ 8–9, 15, 27–28."
       }
     ],
-    "content_changed": true
+    "content_changed": true,
+    "retired": true,
+    "retiredReason": "The general consent explanation repeats the urgent procedure and refusal cases without a distinct limiting condition."
   },
   {
     "id": "mcq-4fdd5fdf5c49f8ed80df1462",
@@ -156649,7 +156765,9 @@
         "text": "\nמלכודת: להפנות את המחלוקת מיד לוועדה המוסדית מפתה כי הקרובים חלוקים, אך קודם הרופא האחראי חייב לאסוף נתונים ומסמכים ולבדוק במאגר אם נתן הנחיות מקדימות או מינה מיופה כוח.\n\nאסמכתא · חוק החולה הנוטה למות, התשס״ו–2005, סעיפים 3, 8(א), 9 ו־47(א), עמ׳ 2, 6–7, 24."
       }
     ],
-    "content_changed": true
+    "content_changed": true,
+    "retired": true,
+    "retiredReason": "Another search for prior wishes and records. The register and close-person cases cover that sequence."
   },
   {
     "id": "mcq-b270acb89ad159b7e92dcf32",
@@ -164971,7 +165089,9 @@
       "locator": "ch. 72, p. 1097; ch. 10, pp. 151–152",
       "outcome": "VERIFIED",
       "changedAt": "2026-12-13T21:44:33+00:00"
-    }
+    },
+    "retired": true,
+    "retiredReason": "This treatment refusal overlaps the oncology disclosure and dialysis refusal cases with the same autonomy principle."
   },
   {
     "id": "mcq-dda4ca9c5b00d7a7d07cb6da",
@@ -168106,7 +168226,9 @@
         "text": "\nTrap: Single-agent docetaxel tempts as the standard second-line option, but a recommendation made before her hopes and limits are known can follow her daughter's request rather than her own goals.\n\nReference · Hazzard 8e, ch. 72, p. 1103."
       }
     ],
-    "content_changed": true
+    "content_changed": true,
+    "retired": true,
+    "retiredReason": "The exploratory goals conversation repeats the retained advanced illness article case."
   },
   {
     "id": "mcq-da4dfe2f450f264127e265a2",
@@ -168198,7 +168320,9 @@
         "text": "\nמלכודת: ציון נמוך במבחן הסקר מפתה כמדד אובייקטיבי, אך המבחן הוא הבנה, החלטה ומתן הסכמה לגבי הטיפול בהינתן התאמות נגישות, והשיחה הראשונה נערכה בלי מכשיר השמיעה.\n\nאסמכתא · חוק זכויות החולה, התשנ״ו–1996, סעיף 14א(א)(2) ו־(ו), עמ׳ 9, 11."
       }
     ],
-    "content_changed": true
+    "content_changed": true,
+    "retired": true,
+    "retiredReason": "Repeated assessment after adapting communication is already addressed by the retained case on inconsistent responses."
   },
   {
     "id": "mcq-8940c3c4fa0b96a0958bc7df",
@@ -170414,7 +170538,9 @@
       }
     ],
     "sourceOptionOrder": true,
-    "content_changed": true
+    "content_changed": true,
+    "retired": true,
+    "retiredReason": "The surrogate acting on an earlier capable preference duplicates the retained pneumonia decision."
   },
   {
     "id": "mcq-65173f8bbd967b7c74a9f44f",
@@ -183621,7 +183747,9 @@
       {
         "text": "\nמלכודת: חוות דעת של רופא המחלקה שהיא אינה מבינה בדבר מפתה כהוכחה מספקת, אך היא תנאי אחד בלבד, והבת מוסמכת לפעול רק אחרי אישור ההפקדה והאישור על קבלת ההודעה על הכניסה לתוקף.\n\nאסמכתא · חוק הכשרות המשפטית והאפוטרופסות, התשכ״ב–1962, סעיפים 32י, 32יג(ט), 32יז(א) ו־32יט(א), (ד), עמ׳ 25, 27, 30, 32–33."
       }
-    ]
+    ],
+    "retired": true,
+    "retiredReason": "Another proof-of-activation document question. Retain the cases on activation, deposit and the special validity period."
   },
   {
     "id": "mcq-308fd50fb061d108ca145814",
@@ -255299,20 +255427,20 @@
     "id": "mcq-c51ca824dc562703670a0b4d",
     "sourceIndex": 4755,
     "kind": "practice",
-    "q": "An 83-year-old after hip fracture repair takes regular paracetamol. She is comfortable between sessions, but pain interrupts each attempt to rise from the chair. A small dose of immediate-release oxycodone given afterward restores comfort without drowsiness. Which change best supports rehabilitation?",
+    "q": "An 83-year-old woman had hip fracture repair yesterday after a femoral nerve block placed in the emergency department. She is alert and starts physical therapy this afternoon. Which analgesic plan is appropriate?",
     "o": [
-      "Rely on paracetamol alone",
-      "Add a neuropathic analgesic",
-      "Schedule oxycodone regularly",
-      "Give rescue before transfers"
+      "Scheduled intravenous opioids for 2 days, then oral doses as needed",
+      "Analgesics as needed, relying on the block for early pain",
+      "Scheduled oral analgesia from day 1, plus a dose before therapy",
+      "Opioids titrated to rest pain, reduced on therapy days"
     ],
-    "c": 3,
+    "c": 2,
     "accepted": [
-      3
+      2
     ],
     "t": "Hazzard",
-    "explanation": "**Match short-acting rescue analgesia to the painful activity. This preserves relief during transfers while reducing unnecessary opioid exposure during comfortable periods.**\n\n**A. Rely on paracetamol alone.** Paracetamol could suffice if she tolerated transfers comfortably, but pain during practice still needs attention.\n**B. Add a neuropathic analgesic.** A painful sensory neuropathy might justify an adjuvant, but her pain occurs during mechanical loading.\n**C. Schedule oxycodone regularly.** Regular dosing can suit continuous pain. She tolerates the rescue dose but is comfortable between sessions, so she needs extra relief during transfers.\n**D. Give rescue before transfers.** She has predictable incident pain, so an individualized dose ahead of movement better fits her needs than exposure throughout the day.\n\nTrap: Scheduled oxycodone helps persistent pain, but her current pattern favors targeting episodes associated with rehabilitation.\n\nReference · Hazzard 8e, Ch. 53, p. 797 and Hazzard 8e, Ch. 68, pp. 1056, 1061–1062, 1064, and NICE CG124, recommendations 1.3.7–1.3.9.",
-    "ref": "Hazzard 8e, Ch. 53, p. 797 and Hazzard 8e, Ch. 68, pp. 1056, 1061–1062, 1064, and NICE CG124, recommendations 1.3.7–1.3.9",
+    "explanation": "**The preoperative nerve block often helps postoperative pain, so intravenous pain medicine is not required, and the regimen gives sustained relief and anticipates pain with therapy.**\n\n**A. Scheduled intravenous opioids for 2 days, then oral doses as needed.** A preoperative femoral nerve block controls early postoperative pain well enough that routine intravenous opioids are unnecessary and only add delirium-provoking sedation.\n**B. Analgesics as needed, relying on the block for early pain.** Waiting for as-needed requests leaves breakthrough pain gaps once the regional nerve block wears off, delaying same-day or day 1 mobilization.\n**C. Scheduled oral analgesia from day 1, plus a dose before therapy.** Sustained oral analgesia started on day 1 with an anticipatory dose before physical therapy minimizes sedation and maximizes mobilization to reduce delirium, pneumonia, thromboembolism, and pressure ulcers.\n**D. Opioids titrated to rest pain, reduced on therapy days.** Physical therapy creates predictable episodic pain surges, so analgesia must anticipate therapy rather than decrease on therapy days.\n\nTrap: Relying on the block is tempting at first, but it leaves gaps when the block wears off.\n\nReference · Hazzard 8e, ch. 53, p. 797.",
+    "ref": "Hazzard 8e, ch. 53, p. 797",
     "images": [],
     "topic": 48,
     "law": false,
@@ -255326,34 +255454,34 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Rely on paracetamol alone.** Paracetamol could suffice if she tolerated transfers comfortably, but pain during practice still needs attention."
+          "body": ". Scheduled intravenous opioids for 2 days, then oral doses as needed.** A preoperative femoral nerve block controls early postoperative pain well enough that routine intravenous opioids are unnecessary and only add delirium-provoking sedation."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Add a neuropathic analgesic.** A painful sensory neuropathy might justify an adjuvant, but her pain occurs during mechanical loading."
+          "body": ". Analgesics as needed, relying on the block for early pain.** Waiting for as-needed requests leaves breakthrough pain gaps once the regional nerve block wears off, delaying same-day or day 1 mobilization."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Schedule oxycodone regularly.** Regular dosing can suit continuous pain. She tolerates the rescue dose but is comfortable between sessions, so she needs extra relief during transfers."
+          "body": ". Scheduled oral analgesia from day 1, plus a dose before therapy.** Sustained oral analgesia started on day 1 with an anticipatory dose before physical therapy minimizes sedation and maximizes mobilization to reduce delirium, pneumonia, thromboembolism, and pressure ulcers."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Give rescue before transfers.** She has predictable incident pain, so an individualized dose ahead of movement better fits her needs than exposure throughout the day."
+          "body": ". Opioids titrated to rest pain, reduced on therapy days.** Physical therapy creates predictable episodic pain surges, so analgesia must anticipate therapy rather than decrease on therapy days."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Match short-acting rescue analgesia to the painful activity. This preserves relief during transfers while reducing unnecessary opioid exposure during comfortable periods.**\n"
+        "text": "**The preoperative nerve block often helps postoperative pain, so intravenous pain medicine is not required, and the regimen gives sustained relief and anticipates pain with therapy.**\n"
       },
       {
         "options": [
@@ -255376,16 +255504,16 @@
         ]
       },
       {
-        "text": "\nTrap: Scheduled oxycodone helps persistent pain, but her current pattern favors targeting episodes associated with rehabilitation.\n\nReference · Hazzard 8e, Ch. 53, p. 797 and Hazzard 8e, Ch. 68, pp. 1056, 1061–1062, 1064, and NICE CG124, recommendations 1.3.7–1.3.9."
+        "text": "\nTrap: Relying on the block is tempting at first, but it leaves gaps when the block wears off.\n\nReference · Hazzard 8e, ch. 53, p. 797."
       }
     ],
     "sourceChecked": {
-      "source": "Hazzard 8e and Hazzard 8e",
-      "locator": "Ch. 53, p. 797 and Hazzard 8e, Ch. 68, pp. 1056, 1061–1062, 1064, and NICE CG124, recommendations 1.3.7–1.3.9",
+      "release": "v749",
+      "route": "fix78-harden",
+      "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 53",
+      "locator": "ch. 53, p. 797",
       "outcome": "VERIFIED",
-      "release": "practice-cover-27",
-      "route": "practice-cover",
-      "changedAt": "2026-12-16T04:59:35+00:00"
+      "changedAt": "2026-12-14T00:02:02+00:00"
     },
     "content_changed": true
   },
@@ -255393,20 +255521,20 @@
     "id": "mcq-0a63208e45116303a0b0cff2",
     "sourceIndex": 4756,
     "kind": "practice",
-    "q": "After a low-trauma hip fracture an 84-year-old woman reports months of diffuse bone pain and difficulty rising. Corrected calcium is low, alkaline phosphatase and parathyroid hormone are elevated, and 25-hydroxyvitamin D is 9 ng/mL. Which disorder deserves attention before a bisphosphonate is given?",
+    "q": "An 84-year-old woman is on day 4 after repair of a hip fracture from a fall at home. She also has an old vertebral compression fracture. Creatinine clearance is 58 mL/min, corrected calcium is 8.7 mg/dL and 25-hydroxyvitamin D is 9 ng/mL. She swallows well and can sit upright for an hour. How should prevention of another fracture be arranged?",
     "o": [
-      "Nutritional osteomalacia",
-      "Postmenopausal osteoporosis",
-      "Paget disease of bone",
-      "Primary hyperparathyroidism"
+      "Replete vitamin D first, then start weekly alendronate",
+      "Start weekly alendronate at discharge with daily vitamin D",
+      "Start vitamin D and alendronate once radiographs show union",
+      "Give daily vitamin D and calcium as her long-term treatment"
     ],
     "c": 0,
     "accepted": [
       0
     ],
     "t": "Hazzard",
-    "explanation": "**At 9 ng/mL, vitamin D deficiency with hypocalcemia and secondary hyperparathyroidism suggests impaired bone mineralization. Osteomalacia can account for the diffuse bone pain, weakness and fracture.**\n\n**A. Nutritional osteomalacia.** The low calcium and severe deficiency support osteomalacia. Correct vitamin D deficiency before bisphosphonate therapy.\n**B. Postmenopausal osteoporosis.** Osteoporosis can coexist and explain fracture susceptibility, but alone it explains the mineral abnormalities and diffuse pain poorly.\n**C. Paget disease of bone.** Paget disease can raise alkaline phosphatase but more typically produces focal remodeling and enlargement of affected bones.\n**D. Primary hyperparathyroidism.** An elevated parathyroid hormone with hypercalcemia would suggest autonomous secretion, whereas her calcium is low.\n\nTrap: An elevated parathyroid hormone can suggest primary hyperparathyroidism, but a low calcium level points to a compensatory response.\n\nReference · Hazzard 8e, Ch. 53, pp. 796, 798 and Hazzard 8e, Ch. 51, p. 769, Ch. 97, pp. 1537, 1539–1542, and NOGG 2024, section 6.",
-    "ref": "Hazzard 8e, Ch. 53, pp. 796, 798 and Hazzard 8e, Ch. 51, p. 769, Ch. 97, pp. 1537, 1539–1542, and NOGG 2024, section 6",
+    "explanation": "**Drug treatment to prevent another fracture should be considered after a hip fracture, and vitamin D deficiency is repleted before a bisphosphonate is started.** Her 25-hydroxyvitamin D level of 9 ng/mL is below the 12 ng/mL (30 nmol/L) deficiency cut-off. Individuals with levels of 30 nmol/L or less should start a 50,000 international unit loading dose followed by 3,000 to 4,000 international units daily.\n\n**A. Replete vitamin D first, then start weekly alendronate.** Her level of 9 ng/mL falls below the 12 ng/mL (30 nmol/L) deficiency threshold, so repletion comes first. Her creatinine clearance of 58 mL/min clears the 35 mL/min floor for alendronate, which follows because a hip and a vertebral fracture put her at high risk of another.\n**B. Start weekly alendronate at discharge with daily vitamin D.** This would suit a patient whose vitamin D is already replete. At 9 ng/mL she should be repleted before the first bisphosphonate dose rather than alongside it.\n**C. Start vitamin D and alendronate once radiographs show union.** Waiting for union leaves the deficiency untreated while it weakens bone and muscle and adds to her risk of falls. Repletion can begin now, in the hospital.\n**D. Give daily vitamin D and calcium as her long-term treatment.** Vitamin D and calcium support drug treatment but do not replace it in osteoporosis that needs a drug. Two fragility fractures place her in that group.\n\nTrap: Starting alendronate at discharge with vitamin D is tempting because it avoids delay, but a level of 9 ng/mL is repleted first.\n\nReference · Hazzard 8e, ch. 53, pp. 796, 798; ch. 51, pp. 772, 774, 778; Harrison 22e, Ch. 423, p. 3295.",
+    "ref": "Hazzard 8e, ch. 53, pp. 796, 798; ch. 51, p. 772",
     "images": [],
     "topic": 48,
     "law": false,
@@ -255420,34 +255548,34 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Nutritional osteomalacia.** The low calcium and severe deficiency support osteomalacia. Correct vitamin D deficiency before bisphosphonate therapy."
+          "body": ". Replete vitamin D first, then start weekly alendronate.** Her level of 9 ng/mL falls below the 12 ng/mL (30 nmol/L) deficiency threshold, so repletion comes first. Her creatinine clearance of 58 mL/min clears the 35 mL/min floor for alendronate, which follows because a hip and a vertebral fracture put her at high risk of another."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Postmenopausal osteoporosis.** Osteoporosis can coexist and explain fracture susceptibility, but alone it explains the mineral abnormalities and diffuse pain poorly."
+          "body": ". Start weekly alendronate at discharge with daily vitamin D.** This would suit a patient whose vitamin D is already replete. At 9 ng/mL she should be repleted before the first bisphosphonate dose rather than alongside it."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Paget disease of bone.** Paget disease can raise alkaline phosphatase but more typically produces focal remodeling and enlargement of affected bones."
+          "body": ". Start vitamin D and alendronate once radiographs show union.** Waiting for union leaves the deficiency untreated while it weakens bone and muscle and adds to her risk of falls. Repletion can begin now, in the hospital."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Primary hyperparathyroidism.** An elevated parathyroid hormone with hypercalcemia would suggest autonomous secretion, whereas her calcium is low."
+          "body": ". Give daily vitamin D and calcium as her long-term treatment.** Vitamin D and calcium support drug treatment but do not replace it in osteoporosis that needs a drug. Two fragility fractures place her in that group."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**At 9 ng/mL, vitamin D deficiency with hypocalcemia and secondary hyperparathyroidism suggests impaired bone mineralization. Osteomalacia can account for the diffuse bone pain, weakness and fracture.**\n"
+        "text": "**Drug treatment to prevent another fracture should be considered after a hip fracture, and vitamin D deficiency is repleted before a bisphosphonate is started.** Her 25-hydroxyvitamin D level of 9 ng/mL is below the 12 ng/mL (30 nmol/L) deficiency cut-off. Individuals with levels of 30 nmol/L or less should start a 50,000 international unit loading dose followed by 3,000 to 4,000 international units daily.\n"
       },
       {
         "options": [
@@ -255470,17 +255598,17 @@
         ]
       },
       {
-        "text": "\nTrap: An elevated parathyroid hormone can suggest primary hyperparathyroidism, but a low calcium level points to a compensatory response.\n\nReference · Hazzard 8e, Ch. 53, pp. 796, 798 and Hazzard 8e, Ch. 51, p. 769, Ch. 97, pp. 1537, 1539–1542, and NOGG 2024, section 6."
+        "text": "\nTrap: Starting alendronate at discharge with vitamin D is tempting because it avoids delay, but a level of 9 ng/mL is repleted first.\n\nReference · Hazzard 8e, ch. 53, pp. 796, 798; ch. 51, pp. 772, 774, 778; Harrison 22e, Ch. 423, p. 3295."
       }
     ],
     "sourceOptionOrder": true,
     "sourceChecked": {
-      "source": "Hazzard 8e and Hazzard 8e",
-      "locator": "Ch. 53, pp. 796, 798 and Hazzard 8e, Ch. 51, p. 769, Ch. 97, pp. 1537, 1539–1542, and NOGG 2024, section 6",
+      "release": "v675",
+      "route": "fix78-harden",
+      "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 53 and Ch. 51",
+      "locator": "ch. 53, pp. 796, 798; ch. 51, p. 772",
       "outcome": "VERIFIED",
-      "release": "practice-cover-27",
-      "route": "practice-cover",
-      "changedAt": "2026-12-16T04:59:35+00:00"
+      "changedAt": "2026-12-13T23:52:05+00:00"
     },
     "content_changed": true
   },
@@ -266639,7 +266767,7 @@
     "id": "mcq-945820b54e99f6c9d18f5934",
     "sourceIndex": 4876,
     "kind": "practice",
-    "q": "A 77-year-old man with diabetes reports bilateral thigh heaviness walking downhill. Treadmill testing reproduces it, but he cycles comfortably at comparable effort. His resting ankle-brachial index is 0.78. Vibration is reduced at the toes and hip rotation is restricted but painless. What most likely limits his walking?",
+    "q": "A 77-year-old man with diabetes reports bilateral thigh heaviness when walking, worst downhill. He cycles comfortably at comparable effort. His resting ankle-brachial index is 0.78. Vibration sense is reduced at the toes, and hip rotation is restricted but painless. What most likely limits his walking?",
     "o": [
       "Hip osteoarthritis",
       "Lumbar spinal stenosis",
@@ -266651,7 +266779,7 @@
       1
     ],
     "t": "Hazzard",
-    "explanation": "**Preserved cycling tolerance despite symptoms on the treadmill suggests neurogenic claudication from lumbar stenosis. The index of 0.78 also establishes arterial disease.**\n\n**A. Hip osteoarthritis.** Internal rotation that reproduces his usual pain would favor symptomatic arthritis. Rotation is restricted but painless here.\n**B. Lumbar spinal stenosis.** Walking downhill extends the spine and can worsen leg symptoms. Cycling flexes the spine, increasing canal diameter and explaining why he tolerates similar exertion.\n**C. Peripheral artery disease.** The index is abnormal at 0.90 or lower. If ischemia explained the walking limitation, similar effort on the bicycle would more often provoke symptoms too.\n**D. Diabetic polyneuropathy.** Reduced vibration at the toes suggests large-fiber involvement. This could explain imbalance but fits the postural pattern of thigh heaviness poorly.\n\nTrap: Peripheral artery disease is present at an index of 0.78, but the ability to sustain comparable exertion on a bicycle points to a second cause of his symptoms.\n\nReference · Hazzard 8e, Ch. 102, pp. 1632, 1634, 1636 and Hazzard 8e, Ch. 52, p. 782, Gornik et al., 2024 peripheral artery disease guideline, section 3.1, and American Diabetes Association Standards of Care 2026, section 12, Diabetic Peripheral Neuropathy.",
+    "explanation": "**Walking-induced leg symptoms that spare cycling at similar effort point to neurogenic claudication from lumbar stenosis, as flexion on the bicycle widens the canal. An index of 0.78 shows arterial disease but not this pattern.**\n\n**A. Hip osteoarthritis.** Hip arthritis would be the cause if internal rotation reproduced his usual groin or thigh pain. His rotation is restricted but painless, so the joint is not what stops him walking.\n**B. Lumbar spinal stenosis.** Downhill walking extends the lumbar spine and narrows the canal, while cycling keeps it flexed, so comparable exertion on the bicycle stays comfortable. That posture dependence is the signature of neurogenic claudication.\n**C. Peripheral artery disease.** An index of 0.90 or lower confirms arterial disease, but ischemic claudication follows muscle workload and would also appear on the bicycle at comparable effort. It would be the limiting cause if cycling provoked the same heaviness.\n**D. Diabetic polyneuropathy.** Reduced vibration at the toes shows length-dependent neuropathy, which causes numbness or burning in the feet that persists at rest, not exertional thigh heaviness that spares cycling. It would be the answer if his complaint were constant stocking-distribution sensory loss.\n\nTrap: Peripheral artery disease is present at an index of 0.78, but his comfort on the bicycle at comparable effort shows the walking limitation comes from the spine.\n\nReference · Hazzard 8e, Ch. 102, pp. 1632, 1634, 1636 and Hazzard 8e, Ch. 52, p. 782, Gornik et al., 2024 peripheral artery disease guideline, section 3.1, and American Diabetes Association Standards of Care 2026, section 12, Diabetic Peripheral Neuropathy.",
     "ref": "Hazzard 8e, Ch. 102, pp. 1632, 1634, 1636 and Hazzard 8e, Ch. 52, p. 782, Gornik et al., 2024 peripheral artery disease guideline, section 3.1, and American Diabetes Association Standards of Care 2026, section 12, Diabetic Peripheral Neuropathy",
     "images": [],
     "topic": 55,
@@ -266666,34 +266794,34 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Hip osteoarthritis.** Internal rotation that reproduces his usual pain would favor symptomatic arthritis. Rotation is restricted but painless here."
+          "body": ". Hip osteoarthritis.** Hip arthritis would be the cause if internal rotation reproduced his usual groin or thigh pain. His rotation is restricted but painless, so the joint is not what stops him walking."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Lumbar spinal stenosis.** Walking downhill extends the spine and can worsen leg symptoms. Cycling flexes the spine, increasing canal diameter and explaining why he tolerates similar exertion."
+          "body": ". Lumbar spinal stenosis.** Downhill walking extends the lumbar spine and narrows the canal, while cycling keeps it flexed, so comparable exertion on the bicycle stays comfortable. That posture dependence is the signature of neurogenic claudication."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Peripheral artery disease.** The index is abnormal at 0.90 or lower. If ischemia explained the walking limitation, similar effort on the bicycle would more often provoke symptoms too."
+          "body": ". Peripheral artery disease.** An index of 0.90 or lower confirms arterial disease, but ischemic claudication follows muscle workload and would also appear on the bicycle at comparable effort. It would be the limiting cause if cycling provoked the same heaviness."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Diabetic polyneuropathy.** Reduced vibration at the toes suggests large-fiber involvement. This could explain imbalance but fits the postural pattern of thigh heaviness poorly."
+          "body": ". Diabetic polyneuropathy.** Reduced vibration at the toes shows length-dependent neuropathy, which causes numbness or burning in the feet that persists at rest, not exertional thigh heaviness that spares cycling. It would be the answer if his complaint were constant stocking-distribution sensory loss."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Preserved cycling tolerance despite symptoms on the treadmill suggests neurogenic claudication from lumbar stenosis. The index of 0.78 also establishes arterial disease.**\n"
+        "text": "**Walking-induced leg symptoms that spare cycling at similar effort point to neurogenic claudication from lumbar stenosis, as flexion on the bicycle widens the canal. An index of 0.78 shows arterial disease but not this pattern.**\n"
       },
       {
         "options": [
@@ -266716,16 +266844,16 @@
         ]
       },
       {
-        "text": "\nTrap: Peripheral artery disease is present at an index of 0.78, but the ability to sustain comparable exertion on a bicycle points to a second cause of his symptoms.\n\nReference · Hazzard 8e, Ch. 102, pp. 1632, 1634, 1636 and Hazzard 8e, Ch. 52, p. 782, Gornik et al., 2024 peripheral artery disease guideline, section 3.1, and American Diabetes Association Standards of Care 2026, section 12, Diabetic Peripheral Neuropathy."
+        "text": "\nTrap: Peripheral artery disease is present at an index of 0.78, but his comfort on the bicycle at comparable effort shows the walking limitation comes from the spine.\n\nReference · Hazzard 8e, Ch. 102, pp. 1632, 1634, 1636 and Hazzard 8e, Ch. 52, p. 782, Gornik et al., 2024 peripheral artery disease guideline, section 3.1, and American Diabetes Association Standards of Care 2026, section 12, Diabetic Peripheral Neuropathy."
       }
     ],
     "sourceChecked": {
-      "source": "Hazzard 8e and Hazzard 8e",
-      "locator": "Ch. 102, pp. 1632, 1634, 1636 and Hazzard 8e, Ch. 52, p. 782, Gornik et al., 2024 peripheral artery disease guideline, section 3.1, and American Diabetes Association Standards of Care 2026, section 12, Diabetic Peripheral Neuropathy",
+      "source": "Hazzard 8e",
+      "locator": "Hazzard 8e, Ch. 102, pp. 1632, 1634, 1636 and Hazzard 8e, Ch. 52, p. 782, Gornik et al., 2024 peripheral artery disease guideline, section 3.1, and American Diabetes Association Standards of Care 2026, section 12, Diabetic Peripheral Neuropathy",
       "outcome": "VERIFIED",
-      "release": "practice-cover-27",
+      "release": "practice-cover-B8",
       "route": "practice-cover",
-      "changedAt": "2026-12-16T08:38:04+00:00"
+      "changedAt": "2026-12-16T08:55:39+00:00"
     },
     "content_changed": true
   },
@@ -498249,16 +498377,16 @@
     "q": "An 82-year-old with heart failure and diabetes fractures her hip this morning. Repair is planned within 24 hours. She has a new cough, crackles and oxygen saturation of 92%. Hemoglobin is 9.6 g/dL and glucose 168 mg/dL. Chest radiography shows focal lobar consolidation. Which treatment takes priority during stabilization?",
     "o": [
       "Transfuse red cells",
-      "Start antibiotics",
       "Give a loop diuretic",
+      "Start antibiotics",
       "Intensify insulin therapy"
     ],
-    "c": 1,
+    "c": 2,
     "accepted": [
-      1
+      2
     ],
     "t": "Management of Acute Hip Fracture, New England Journal of Medicine 2017",
-    "explanation": "**Treat the acute chest infection promptly while aiming for repair within 48 hours if medically feasible. Focal consolidation with a new cough favors pneumonia over fluid overload.**\n\n**A. Transfuse red cells.** A threshold of 8 g/dL can guide transfusion in stable orthopedic patients, and her hemoglobin is 9.6 g/dL.\n**B. Start antibiotics.** The symptoms and new lobar opacity support pneumonia, which requires treatment beyond routine surgical prophylaxis.\n**C. Give a loop diuretic.** Elevated venous pressure with diffuse congestion would favor diuresis, but crackles can accompany a focal infection.\n**D. Intensify insulin therapy.** Persistent readings of at least 180 mg/dL warrant intensification, whereas her reading is 168 mg/dL.\n\nTrap: Increasing diuresis is tempting in a patient with heart failure, but the distribution of the radiographic abnormality favors infection.\n\nReference · Management of Acute Hip Fracture, Bhandari and Swiontkowski, New England Journal of Medicine 2017, PDF pp. 5, 8, NICE CG124, recommendation 1.2.2, Hazzard 8e, pp. 1173, 1188, 1684, 1687, AABB 2023, recommendation 1, and ADA Standards of Care 2026, section 16, PDF p. 3.",
+    "explanation": "**Treat the acute chest infection promptly while aiming for repair within 48 hours if medically feasible. Focal consolidation with a new cough favors pneumonia over fluid overload.**\n\n**A. Transfuse red cells.** A threshold of 8 g/dL can guide transfusion in stable orthopedic patients, and her hemoglobin is 9.6 g/dL.\n**B. Give a loop diuretic.** Elevated venous pressure with diffuse congestion would favor diuresis, but crackles can accompany a focal infection.\n**C. Start antibiotics.** The symptoms and new lobar opacity support pneumonia, which requires treatment beyond routine surgical prophylaxis.\n**D. Intensify insulin therapy.** Persistent readings of at least 180 mg/dL warrant intensification, whereas her reading is 168 mg/dL.\n\nTrap: Increasing diuresis is tempting in a patient with heart failure, but the distribution of the radiographic abnormality favors infection.\n\nReference · Management of Acute Hip Fracture, Bhandari and Swiontkowski, New England Journal of Medicine 2017, PDF pp. 5, 8, NICE CG124, recommendation 1.2.2, Hazzard 8e, pp. 1173, 1188, 1684, 1687, AABB 2023, recommendation 1, and ADA Standards of Care 2026, section 16, PDF p. 3.",
     "ref": "Management of Acute Hip Fracture, Bhandari and Swiontkowski, New England Journal of Medicine 2017, PDF pp. 5, 8, NICE CG124, recommendation 1.2.2, Hazzard 8e, pp. 1173, 1188, 1684, 1687, AABB 2023, recommendation 1, and ADA Standards of Care 2026, section 16, PDF p. 3",
     "images": [],
     "topic": 48,
@@ -498288,14 +498416,14 @@
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Start antibiotics.** The symptoms and new lobar opacity support pneumonia, which requires treatment beyond routine surgical prophylaxis."
+          "body": ". Give a loop diuretic.** Elevated venous pressure with diffuse congestion would favor diuresis, but crackles can accompany a focal infection."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Give a loop diuretic.** Elevated venous pressure with diffuse congestion would favor diuresis, but crackles can accompany a focal infection."
+          "body": ". Start antibiotics.** The symptoms and new lobar opacity support pneumonia, which requires treatment beyond routine surgical prophylaxis."
         }
       ],
       [
@@ -523398,20 +523526,20 @@
     "id": "mcq-f889959e6d6d33ef99407c9e",
     "sourceIndex": 7376,
     "kind": "practice",
-    "q": "A 72-year-old woman with early diffuse cutaneous systemic sclerosis has slowly progressive inflammatory interstitial lung disease. C-reactive protein is elevated, anti-topoisomerase I antibodies are absent and fibrosis occupies 8% of the lungs. Prednisolone 12.5 mg daily has been proposed. Which initial regimen best fits her profile?",
+    "q": "A 67-year-old woman with early diffuse cutaneous systemic sclerosis has interstitial involvement on chest imaging, elevated inflammatory markers and antibodies to topoisomerase I. She has hypertension and proteinuria. Lung function is impaired but stable, with carbon monoxide diffusion at 38% of predicted. She prefers an alternative to mycophenolate. Which option is specifically supported as an initial treatment by her inflammatory and serologic profile?",
     "o": [
-      "Start nintedanib",
-      "Begin prednisolone",
-      "Use mycophenolate",
-      "Choose tocilizumab"
+      "Start therapy with azathioprine",
+      "Start oral prednisolone at 15 mg daily",
+      "Arrange autologous stem cell treatment",
+      "Begin treatment with tocilizumab"
     ],
-    "c": 2,
+    "c": 3,
     "accepted": [
-      2
+      3
     ],
     "t": "Hazzard",
-    "explanation": "**Mycophenolate is preferred first-line treatment for systemic sclerosis with interstitial lung disease. In patients at high risk of renal crisis, avoid prednisolone doses above 10 mg daily when possible.**\n\n**A. Start nintedanib.** This antifibrotic is an option for more extensive fibrosis. Her 8% involvement falls below the recommended minimum extent of 10%.\n**B. Begin prednisolone.** The proposed 12.5 mg daily exceeds the 10 mg caution threshold in this high-risk patient. Rapid pulmonary progression could justify higher doses after specialist assessment.\n**C. Use mycophenolate.** Her slowly progressive lung disease favors starting the preferred first-line immunosuppressant. Early diffuse skin involvement heightens concern for renal crisis with glucocorticoids.\n**D. Choose tocilizumab.** Early diffuse disease and raised inflammatory markers fit the profile for this first-line alternative. The additional criterion of anti-topoisomerase I positivity is missing.\n\nTrap: Tocilizumab is tempting because of the early skin disease and elevated inflammatory markers. The first-line profile also calls for anti-topoisomerase I antibodies.\n\nReference · Hazzard 8e, Ch. 80, p. 1231 and British Society for Rheumatology 2026, PMC13773556, Initial treatment, Recommendations for immunosuppressive treatment in systemic sclerosis and Recommendations for treatment of lung fibrosis in systemic sclerosis.",
-    "ref": "Hazzard 8e, Ch. 80, p. 1231 and British Society for Rheumatology 2026, PMC13773556, Initial treatment, Recommendations for immunosuppressive treatment in systemic sclerosis and Recommendations for treatment of lung fibrosis in systemic sclerosis",
+    "explanation": "**Early diffuse skin disease, raised inflammatory markers and topoisomerase antibodies support consideration of tocilizumab. This option remains relevant even with limited fibrosis.**\n\n**A. Start therapy with azathioprine.** This alternative is reserved for intolerance or contraindication to mycophenolate, neither established by a preference.\n**B. Start oral prednisolone at 15 mg daily.** Hypertension and proteinuria increase renal crisis risk. Doses above 10 mg daily are discouraged in this setting without rapid progression.\n**C. Arrange autologous stem cell treatment.** Even in selected early diffuse disease, diffusion below 40% of predicted rules out this approach.\n**D. Begin treatment with tocilizumab.** Her early diffuse skin involvement, inflammation and topoisomerase antibodies favor this first-line alternative irrespective of lung disease extent.\n\nTrap: Oral prednisolone at 15 mg daily may seem modest, but it exceeds the advised ceiling for a patient at high risk of renal crisis.\n\nReference · Hazzard 8e, Ch. 80, p. 1231 and Rodziewicz et al., Rheumatology 2026, PMC13773556, Table 1 and Recommendations for immunosuppressive treatment in SSc-ILD.",
+    "ref": "Hazzard 8e, Ch. 80, p. 1231 and Rodziewicz et al., Rheumatology 2026, PMC13773556, Table 1 and Recommendations for immunosuppressive treatment in SSc-ILD",
     "images": [],
     "topic": 86,
     "law": false,
@@ -523419,46 +523547,43 @@
     "chapterTitle": "Respiratory System and Selected Pulmonary Disorders",
     "sourceType": "Hazzard practice",
     "sourceChecked": {
-      "source": "Hazzard 8e and British Society for Rheumatology 2026",
-      "locator": "Ch. 80, p. 1231 and British Society for Rheumatology 2026, PMC13773556, Initial treatment, Recommendations for immunosuppressive treatment in systemic sclerosis and Recommendations for treatment of lung fibrosis in systemic sclerosis",
-      "outcome": "VERIFIED",
-      "release": "practice-cover-29",
-      "route": "practice-cover",
-      "changedAt": "2026-12-16T08:40:56+00:00"
+      "source": "Hazzard 8e and Rodziewicz et al.",
+      "locator": "Ch. 80, p. 1231 and Rodziewicz et al., Rheumatology 2026, PMC13773556, Table 1 and Recommendations for immunosuppressive treatment in SSc-ILD",
+      "outcome": "VERIFIED"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Start nintedanib.** This antifibrotic is an option for more extensive fibrosis. Her 8% involvement falls below the recommended minimum extent of 10%."
+          "body": ". Start therapy with azathioprine.** This alternative is reserved for intolerance or contraindication to mycophenolate, neither established by a preference."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Begin prednisolone.** The proposed 12.5 mg daily exceeds the 10 mg caution threshold in this high-risk patient. Rapid pulmonary progression could justify higher doses after specialist assessment."
+          "body": ". Start oral prednisolone at 15 mg daily.** Hypertension and proteinuria increase renal crisis risk. Doses above 10 mg daily are discouraged in this setting without rapid progression."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Use mycophenolate.** Her slowly progressive lung disease favors starting the preferred first-line immunosuppressant. Early diffuse skin involvement heightens concern for renal crisis with glucocorticoids."
+          "body": ". Arrange autologous stem cell treatment.** Even in selected early diffuse disease, diffusion below 40% of predicted rules out this approach."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Choose tocilizumab.** Early diffuse disease and raised inflammatory markers fit the profile for this first-line alternative. The additional criterion of anti-topoisomerase I positivity is missing."
+          "body": ". Begin treatment with tocilizumab.** Her early diffuse skin involvement, inflammation and topoisomerase antibodies favor this first-line alternative irrespective of lung disease extent."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Mycophenolate is preferred first-line treatment for systemic sclerosis with interstitial lung disease. In patients at high risk of renal crisis, avoid prednisolone doses above 10 mg daily when possible.**\n"
+        "text": "**Early diffuse skin disease, raised inflammatory markers and topoisomerase antibodies support consideration of tocilizumab. This option remains relevant even with limited fibrosis.**\n"
       },
       {
         "options": [
@@ -523481,10 +523606,9 @@
         ]
       },
       {
-        "text": "\nTrap: Tocilizumab is tempting because of the early skin disease and elevated inflammatory markers. The first-line profile also calls for anti-topoisomerase I antibodies.\n\nReference · Hazzard 8e, Ch. 80, p. 1231 and British Society for Rheumatology 2026, PMC13773556, Initial treatment, Recommendations for immunosuppressive treatment in systemic sclerosis and Recommendations for treatment of lung fibrosis in systemic sclerosis."
+        "text": "\nTrap: Oral prednisolone at 15 mg daily may seem modest, but it exceeds the advised ceiling for a patient at high risk of renal crisis.\n\nReference · Hazzard 8e, Ch. 80, p. 1231 and Rodziewicz et al., Rheumatology 2026, PMC13773556, Table 1 and Recommendations for immunosuppressive treatment in SSc-ILD."
       }
-    ],
-    "content_changed": true
+    ]
   },
   {
     "id": "mcq-780d7e4c73eba425ef38a1cb",
@@ -523766,20 +523890,20 @@
     "id": "mcq-6970135bbdf68abbad9622c5",
     "sourceIndex": 7380,
     "kind": "practice",
-    "q": "A 77-year-old taking pirfenidone for pulmonary fibrosis develops a rash on her forearms after gardening. Despite staying indoors the eruption spreads across her trunk. She now has painful mouth erosions. Which response is appropriate while arranging urgent assessment?",
+    "q": "A 77-year-old woman taking pirfenidone 801 mg three times daily for pulmonary fibrosis stopped it for a photosensitive rash on her forearms. When reviewed 17 days later, the rash has healed and she now uses sunscreen. How should pirfenidone be restarted?",
     "o": [
-      "Add protective clothing",
-      "Move doses to mealtimes",
-      "Reduce the maintenance dose",
-      "Interrupt treatment"
+      "Resume 801 mg three times daily",
+      "Hold at 534 mg three times daily",
+      "Switch to nintedanib instead",
+      "Repeat the two-week titration"
     ],
     "c": 3,
     "accepted": [
       3
     ],
     "t": "Hazzard",
-    "explanation": "**Interrupt pirfenidone while investigating a severe cutaneous drug reaction. New mucosal involvement and spread beyond exposed areas change the response to a rash initially attributed to sunlight.**\n\n**A. Add protective clothing.** Covering exposed skin helps prevent photosensitivity. It cannot account for or manage the new oral lesions and generalized eruption.\n**B. Move doses to mealtimes.** Taking pirfenidone with food is appropriate for tolerability. A change in meal timing would leave exposure in place during a potentially serious skin reaction.\n**C. Reduce the maintenance dose.** Dose reduction can help a troublesome photosensitivity reaction. Possible severe mucocutaneous toxicity calls for interruption during evaluation.\n**D. Interrupt treatment.** Suspected severe skin toxicity requires stopping exposure while the cause is established. Specialist skin assessment is indicated.\n\nTrap: Reducing the maintenance dose might suit troublesome photosensitivity after gardening. The oral erosions are the reason to interrupt treatment now.\n\nReference · Hazzard 8e, Ch. 80, p. 1231 and Pirfenidone prescribing information, sections 2.2 and 5.2–5.3.",
-    "ref": "Hazzard 8e, Ch. 80, p. 1231 and Pirfenidone prescribing information, sections 2.2 and 5.2–5.3",
+    "explanation": "**After an interruption of pirfenidone lasting 14 days or more, treatment restarts with the full two-week titration. Her 17-day break means the previous dose cannot simply be resumed.**\n\n**A. Resume 801 mg three times daily.** The previous full dose is resumed directly when the interruption lasted less than 14 days. At 17 days that shortcut no longer applies.\n**B. Hold at 534 mg three times daily.** A lower maintenance dose suits a rash that recurs once the full dose is reached again. Her rash has healed and has not yet been rechallenged.\n**C. Switch to nintedanib instead.** Stopping pirfenidone for good would fit a severe skin reaction such as blistering or mucosal erosions. A healed photosensitive rash on sun-exposed skin allows rechallenge with sun protection.\n**D. Repeat the two-week titration.** She stopped for 17 days, beyond the 14-day limit, so dosing restarts at 267 mg three times daily and builds to the full dose over two weeks. Sun protection continues throughout.\n\nTrap: Resume 801 mg three times daily is tempting because the rash has healed, but after 17 days off treatment the titration must start again.\n\nReference · Hazzard 8e, Ch. 80, p. 1231 and Pirfenidone prescribing information, sections 2.2–2.3 and 5.2–5.3.",
+    "ref": "Hazzard 8e, Ch. 80, p. 1231 and Pirfenidone prescribing information, sections 2.2–2.3 and 5.2–5.3",
     "images": [],
     "topic": 86,
     "law": false,
@@ -523787,46 +523911,46 @@
     "chapterTitle": "Respiratory System and Selected Pulmonary Disorders",
     "sourceType": "Hazzard practice",
     "sourceChecked": {
-      "source": "Hazzard 8e and Pirfenidone prescribing information",
-      "locator": "Ch. 80, p. 1231 and Pirfenidone prescribing information, sections 2.2 and 5.2–5.3",
+      "source": "Hazzard 8e",
+      "locator": "Hazzard 8e, Ch. 80, p. 1231 and Pirfenidone prescribing information, sections 2.2–2.3 and 5.2–5.3",
       "outcome": "VERIFIED",
-      "release": "practice-cover-29",
+      "release": "practice-cover-B8",
       "route": "practice-cover",
-      "changedAt": "2026-12-16T08:40:56+00:00"
+      "changedAt": "2026-12-16T08:55:39+00:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Add protective clothing.** Covering exposed skin helps prevent photosensitivity. It cannot account for or manage the new oral lesions and generalized eruption."
+          "body": ". Resume 801 mg three times daily.** The previous full dose is resumed directly when the interruption lasted less than 14 days. At 17 days that shortcut no longer applies."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Move doses to mealtimes.** Taking pirfenidone with food is appropriate for tolerability. A change in meal timing would leave exposure in place during a potentially serious skin reaction."
+          "body": ". Hold at 534 mg three times daily.** A lower maintenance dose suits a rash that recurs once the full dose is reached again. Her rash has healed and has not yet been rechallenged."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Reduce the maintenance dose.** Dose reduction can help a troublesome photosensitivity reaction. Possible severe mucocutaneous toxicity calls for interruption during evaluation."
+          "body": ". Switch to nintedanib instead.** Stopping pirfenidone for good would fit a severe skin reaction such as blistering or mucosal erosions. A healed photosensitive rash on sun-exposed skin allows rechallenge with sun protection."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Interrupt treatment.** Suspected severe skin toxicity requires stopping exposure while the cause is established. Specialist skin assessment is indicated."
+          "body": ". Repeat the two-week titration.** She stopped for 17 days, beyond the 14-day limit, so dosing restarts at 267 mg three times daily and builds to the full dose over two weeks. Sun protection continues throughout."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Interrupt pirfenidone while investigating a severe cutaneous drug reaction. New mucosal involvement and spread beyond exposed areas change the response to a rash initially attributed to sunlight.**\n"
+        "text": "**After an interruption of pirfenidone lasting 14 days or more, treatment restarts with the full two-week titration. Her 17-day break means the previous dose cannot simply be resumed.**\n"
       },
       {
         "options": [
@@ -523849,7 +523973,7 @@
         ]
       },
       {
-        "text": "\nTrap: Reducing the maintenance dose might suit troublesome photosensitivity after gardening. The oral erosions are the reason to interrupt treatment now.\n\nReference · Hazzard 8e, Ch. 80, p. 1231 and Pirfenidone prescribing information, sections 2.2 and 5.2–5.3."
+        "text": "\nTrap: Resume 801 mg three times daily is tempting because the rash has healed, but after 17 days off treatment the titration must start again.\n\nReference · Hazzard 8e, Ch. 80, p. 1231 and Pirfenidone prescribing information, sections 2.2–2.3 and 5.2–5.3."
       }
     ],
     "content_changed": true
@@ -525330,20 +525454,20 @@
     "id": "mcq-46bb414460c9431d45edb263",
     "sourceIndex": 7397,
     "kind": "practice",
-    "q": "A 79-year-old inpatient with chronic kidney disease and hypertension develops lightheadedness after cutting daily sodium from 120 to 80 mmol. First-day urinary sodium is 105 mmol. Serum sodium is normal and standardized seated pressure is 132/74 mm Hg. Which step should guide further blood pressure treatment?",
+    "q": "A 79-year-old man with hypertension maintains normal balance on 120 mmol of sodium daily. In a supervised assessment his intake drops to 80 mmol for a day and later rises from baseline to 160 mmol for a separate day. Each phase begins after reestablishing balance and nonrenal losses are negligible. Which urinary sodium results, in mmol per day after restriction and after loading respectively, best illustrate the characteristic loss of renal reserve?",
     "o": [
-      "Increase his antihypertensive dose",
-      "Investigate chronic renal salt wasting",
-      "Tighten dietary sodium restriction",
-      "Check orthostatic vital signs"
+      "First 80 then 145",
+      "First 55 then 185",
+      "First 105 then 135",
+      "First 115 then 160"
     ],
-    "c": 3,
+    "c": 2,
     "accepted": [
-      3
+      2
     ],
     "t": "Hazzard",
-    "explanation": "**Older kidneys may conserve sodium slowly after an abrupt dietary change. His first-day loss of 25 mmol calls for assessment of volume and standing pressure before intensifying treatment.**\n\n**A. Increase his antihypertensive dose.** The usual systolic target below 120 mm Hg applies when tolerated. His new symptoms during negative sodium balance make tolerance uncertain.\n**B. Investigate chronic renal salt wasting.** Persistent inappropriate sodium loss could suggest a tubular disorder. The first day after a reduction in intake is too early to distinguish that from delayed conservation.\n**C. Tighten dietary sodium restriction.** The usual dietary goal is below 90 mmol daily. His intake already meets it even though urinary excretion still exceeds it.\n**D. Check orthostatic vital signs.** Excretion still exceeds intake, so check for volume loss on examination. Symptomatic hypotension on standing would favor a less intensive pressure target.\n\nTrap: Increasing his antihypertensive dose based on a seated systolic pressure of 132 overlooks the sudden change in sodium balance and the need to check tolerance.\n\nReference · Hazzard 8e, Ch. 82, p. 1268 and Aging Biomarker Consortium 2026, A framework of biomarkers for renal aging, Decline in renal tubular function, KDIGO 2024 CKD guideline, recommendations 3.3.2.1 and 3.4.1 and practice point 3.4.1, and NICE CG174, recommendation 1.2.2.",
-    "ref": "Hazzard 8e, Ch. 82, p. 1268 and Aging Biomarker Consortium 2026, A framework of biomarkers for renal aging, Decline in renal tubular function, KDIGO 2024 CKD guideline, recommendations 3.3.2.1 and 3.4.1 and practice point 3.4.1, and NICE CG174, recommendation 1.2.2",
+    "explanation": "**Aging can delay sodium conservation during restriction and impair excretion during loading. Excreting 105 then 135 produces a deficit of 25 mmol followed by retention of 25 mmol in the separate challenges.**\n\n**A. First 80 then 145.** Excretion of 80 exactly matches the restricted intake, so only disposal of the added load is impaired.\n**B. First 55 then 185.** Excretion below 80 during restriction and above 160 after loading indicates excessive responses in the opposite directions.\n**C. First 105 then 135.** Output remains above the reduced intake of 80 and below the increased intake of 160, demonstrating delayed adjustment in each phase.\n**D. First 115 then 160.** The initial loss fits impaired conservation, but excretion of 160 matches the full increased intake.\n\nTrap: The pair 115 then 160 demonstrates difficulty conserving sodium, but the high intake is matched without retention.\n\nReference · Hazzard 8e, Ch. 82, pp. 1267, 1268 and Aging Biomarker Consortium, A framework of biomarkers for renal aging 2026, PMC13521335, Decline in renal tubular function.",
+    "ref": "Hazzard 8e, Ch. 82, pp. 1267, 1268 and Aging Biomarker Consortium, A framework of biomarkers for renal aging 2026, PMC13521335, Decline in renal tubular function",
     "images": [],
     "topic": 73,
     "law": false,
@@ -525351,46 +525475,43 @@
     "chapterTitle": "Aging of the Kidney",
     "sourceType": "Hazzard practice",
     "sourceChecked": {
-      "source": "Hazzard 8e and Aging Biomarker Consortium 2026",
-      "locator": "Ch. 82, p. 1268 and Aging Biomarker Consortium 2026, A framework of biomarkers for renal aging, Decline in renal tubular function, KDIGO 2024 CKD guideline, recommendations 3.3.2.1 and 3.4.1 and practice point 3.4.1, and NICE CG174, recommendation 1.2.2",
-      "outcome": "VERIFIED",
-      "release": "practice-cover-29",
-      "route": "practice-cover",
-      "changedAt": "2026-12-16T08:40:56+00:00"
+      "source": "Hazzard 8e and Aging Biomarker Consortium",
+      "locator": "Ch. 82, pp. 1267, 1268 and Aging Biomarker Consortium, A framework of biomarkers for renal aging 2026, PMC13521335, Decline in renal tubular function",
+      "outcome": "VERIFIED"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Increase his antihypertensive dose.** The usual systolic target below 120 mm Hg applies when tolerated. His new symptoms during negative sodium balance make tolerance uncertain."
+          "body": ". First 80 then 145.** Excretion of 80 exactly matches the restricted intake, so only disposal of the added load is impaired."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Investigate chronic renal salt wasting.** Persistent inappropriate sodium loss could suggest a tubular disorder. The first day after a reduction in intake is too early to distinguish that from delayed conservation."
+          "body": ". First 55 then 185.** Excretion below 80 during restriction and above 160 after loading indicates excessive responses in the opposite directions."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Tighten dietary sodium restriction.** The usual dietary goal is below 90 mmol daily. His intake already meets it even though urinary excretion still exceeds it."
+          "body": ". First 105 then 135.** Output remains above the reduced intake of 80 and below the increased intake of 160, demonstrating delayed adjustment in each phase."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Check orthostatic vital signs.** Excretion still exceeds intake, so check for volume loss on examination. Symptomatic hypotension on standing would favor a less intensive pressure target."
+          "body": ". First 115 then 160.** The initial loss fits impaired conservation, but excretion of 160 matches the full increased intake."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Older kidneys may conserve sodium slowly after an abrupt dietary change. His first-day loss of 25 mmol calls for assessment of volume and standing pressure before intensifying treatment.**\n"
+        "text": "**Aging can delay sodium conservation during restriction and impair excretion during loading. Excreting 105 then 135 produces a deficit of 25 mmol followed by retention of 25 mmol in the separate challenges.**\n"
       },
       {
         "options": [
@@ -525413,10 +525534,9 @@
         ]
       },
       {
-        "text": "\nTrap: Increasing his antihypertensive dose based on a seated systolic pressure of 132 overlooks the sudden change in sodium balance and the need to check tolerance.\n\nReference · Hazzard 8e, Ch. 82, p. 1268 and Aging Biomarker Consortium 2026, A framework of biomarkers for renal aging, Decline in renal tubular function, KDIGO 2024 CKD guideline, recommendations 3.3.2.1 and 3.4.1 and practice point 3.4.1, and NICE CG174, recommendation 1.2.2."
+        "text": "\nTrap: The pair 115 then 160 demonstrates difficulty conserving sodium, but the high intake is matched without retention.\n\nReference · Hazzard 8e, Ch. 82, pp. 1267, 1268 and Aging Biomarker Consortium, A framework of biomarkers for renal aging 2026, PMC13521335, Decline in renal tubular function."
       }
-    ],
-    "content_changed": true
+    ]
   },
   {
     "id": "mcq-f1317eb8b3a57ddd6f5cb3a1",
@@ -525514,20 +525634,20 @@
     "id": "mcq-a149a2f7332586282ef5e0d8",
     "sourceIndex": 7399,
     "kind": "practice",
-    "q": "A 67-year-old woman considering kidney donation has measured filtration of 94 mL/min per 1.73 m². Right and left kidneys measure 10.5 and 11.4 cm, with volumes of 142 and 154 mL. Radionuclide imaging assigns 44% of filtration to the right kidney. Which finding warrants discussion as abnormal?",
+    "q": "A healthy 67-year-old woman has been accepted for living kidney donation. Measured filtration is 90 mL/min/1.73 m² with equal contributions from each side. Her family expects a lasting loss equal to the fraction of renal mass removed. Which one-year estimate is closest to the expected average after physiological adaptation?",
     "o": [
-      "The difference in volume",
-      "The combined filtration",
-      "The functional split",
-      "The difference in length"
+      "About 81 mL/min/1.73 m²",
+      "About 63 mL/min/1.73 m²",
+      "About 45 mL/min/1.73 m²",
+      "About 27 mL/min/1.73 m²"
     ],
-    "c": 2,
+    "c": 1,
     "accepted": [
-      2
+      1
     ],
     "t": "Hazzard",
-    "explanation": "**A contribution below 45% from one kidney implies that the other supplies more than 55%. This functional asymmetry matters when counseling a donor about the kidney she would retain.**\n\n**A. The difference in volume.** The usual volume difference suggesting asymmetry exceeds 15 mL. Here it is 12 mL.\n**B. The combined filtration.** A total filtration rate of at least 90 mL/min per 1.73 m² is acceptable on this criterion. Her total of 94 does not exclude a disparity between kidneys.\n**C. The functional split.** The split is 44% versus 56%, beyond the usual 10-point difference. If donation proceeds, the preference is to leave the better functioning kidney with the donor.\n**D. The difference in length.** A difference greater than 1.1 cm suggests asymmetry. Her kidneys differ by 0.9 cm.\n\nTrap: The difference in volume favors the left kidney, but 12 mL falls short of the usual anatomical threshold. The functional split crosses its own threshold.\n\nReference · Hazzard 8e, Ch. 82, pp. 1274–1275 and KDIGO 2017 guideline on living kidney donors, chapter 5, recommendations 5.6–5.9 and Single Kidney GFR.",
-    "ref": "Hazzard 8e, Ch. 82, pp. 1274–1275 and KDIGO 2017 guideline on living kidney donors, chapter 5, recommendations 5.6–5.9 and Single Kidney GFR",
+    "explanation": "**Compensatory hyperfiltration limits the net reduction to about 30% despite the loss of approximately half the kidney mass. From a baseline of 90, the resulting estimate is 63 mL/min/1.73 m².**\n\n**A. About 81 mL/min/1.73 m².** A decline of just 10% would imply substantially greater compensation than the usual reduction of 25% to 40%.\n**B. About 63 mL/min/1.73 m².** Increased filtration in the remaining nephrons leaves roughly 70% of the original 90 mL/min/1.73 m².\n**C. About 45 mL/min/1.73 m².** A 50% fall equates the amount of removed tissue with functional loss and overlooks compensation.\n**D. About 27 mL/min/1.73 m².** This value represents the expected loss of 30% from 90, whereas the question asks for the function remaining.\n\nTrap: About 45 mL/min/1.73 m² assumes the remaining kidney continues to filter at its previous rate.\n\nReference · Hazzard 8e, Ch. 82, pp. 1274, 1275 and KDIGO Clinical Practice Guideline on the Evaluation and Care of Living Kidney Donors 2017, GFR after Kidney Donation.",
+    "ref": "Hazzard 8e, Ch. 82, pp. 1274, 1275 and KDIGO Clinical Practice Guideline on the Evaluation and Care of Living Kidney Donors 2017, GFR after Kidney Donation",
     "images": [],
     "topic": 73,
     "law": false,
@@ -525535,46 +525655,43 @@
     "chapterTitle": "Aging of the Kidney",
     "sourceType": "Hazzard practice",
     "sourceChecked": {
-      "source": "Hazzard 8e and KDIGO 2017 guideline on living kidney donors",
-      "locator": "Ch. 82, pp. 1274–1275 and KDIGO 2017 guideline on living kidney donors, chapter 5, recommendations 5.6–5.9 and Single Kidney GFR",
-      "outcome": "VERIFIED",
-      "release": "practice-cover-29",
-      "route": "practice-cover",
-      "changedAt": "2026-12-16T08:40:56+00:00"
+      "source": "Hazzard 8e and KDIGO Clinical Practice Guideline on the Evaluation and Care of Living Kidney Donors 2017",
+      "locator": "Ch. 82, pp. 1274, 1275 and KDIGO Clinical Practice Guideline on the Evaluation and Care of Living Kidney Donors 2017, GFR after Kidney Donation",
+      "outcome": "VERIFIED"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". The difference in volume.** The usual volume difference suggesting asymmetry exceeds 15 mL. Here it is 12 mL."
+          "body": ". About 81 mL/min/1.73 m².** A decline of just 10% would imply substantially greater compensation than the usual reduction of 25% to 40%."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". The combined filtration.** A total filtration rate of at least 90 mL/min per 1.73 m² is acceptable on this criterion. Her total of 94 does not exclude a disparity between kidneys."
+          "body": ". About 63 mL/min/1.73 m².** Increased filtration in the remaining nephrons leaves roughly 70% of the original 90 mL/min/1.73 m²."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". The functional split.** The split is 44% versus 56%, beyond the usual 10-point difference. If donation proceeds, the preference is to leave the better functioning kidney with the donor."
+          "body": ". About 45 mL/min/1.73 m².** A 50% fall equates the amount of removed tissue with functional loss and overlooks compensation."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". The difference in length.** A difference greater than 1.1 cm suggests asymmetry. Her kidneys differ by 0.9 cm."
+          "body": ". About 27 mL/min/1.73 m².** This value represents the expected loss of 30% from 90, whereas the question asks for the function remaining."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**A contribution below 45% from one kidney implies that the other supplies more than 55%. This functional asymmetry matters when counseling a donor about the kidney she would retain.**\n"
+        "text": "**Compensatory hyperfiltration limits the net reduction to about 30% despite the loss of approximately half the kidney mass. From a baseline of 90, the resulting estimate is 63 mL/min/1.73 m².**\n"
       },
       {
         "options": [
@@ -525597,10 +525714,9 @@
         ]
       },
       {
-        "text": "\nTrap: The difference in volume favors the left kidney, but 12 mL falls short of the usual anatomical threshold. The functional split crosses its own threshold.\n\nReference · Hazzard 8e, Ch. 82, pp. 1274–1275 and KDIGO 2017 guideline on living kidney donors, chapter 5, recommendations 5.6–5.9 and Single Kidney GFR."
+        "text": "\nTrap: About 45 mL/min/1.73 m² assumes the remaining kidney continues to filter at its previous rate.\n\nReference · Hazzard 8e, Ch. 82, pp. 1274, 1275 and KDIGO Clinical Practice Guideline on the Evaluation and Care of Living Kidney Donors 2017, GFR after Kidney Donation."
       }
-    ],
-    "content_changed": true
+    ]
   },
   {
     "id": "mcq-e2a58375f4d065a4914f4a17",
@@ -525608,17 +525724,17 @@
     "kind": "practice",
     "q": "A 73-year-old woman with preserved filtration has a urine albumin to creatinine ratio of 46 mg/g after an exercise class. A subsequent total protein strip on dilute urine is negative. Her weight and muscle mass are stable. Which test should come next?",
     "o": [
-      "First-morning albumin ratio",
-      "Urinary immunofixation test",
       "24-hour urine albumin assay",
+      "Urinary immunofixation test",
+      "First-morning albumin ratio",
       "Spot total protein ratio"
     ],
-    "c": 0,
+    "c": 2,
     "accepted": [
-      0
+      2
     ],
     "t": "Hazzard",
-    "explanation": "**Confirm a random ratio of at least 30 mg/g with a quantitative first-morning midstream sample. Exercise can transiently increase albumin excretion and a negative total protein strip can miss modest albuminuria.**\n\n**A. First-morning albumin ratio.** A resting morning sample reduces variability. Confirming a value of 46 mg/g requires a repeat ratio because it exceeds 30 mg/g.\n**B. Urinary immunofixation test.** This can identify monoclonal proteins when total protein loss is disproportionate to albumin loss. There is no evidence here of excess nonalbumin protein.\n**C. 24-hour urine albumin assay.** A supervised timed collection is useful with unusually low or high creatinine production. Her stable muscle mass favors a simpler confirmatory test.\n**D. Spot total protein ratio.** This can help quantify nonalbumin protein. Albumin measurement is more sensitive for the small glomerular leak suspected here.\n\nTrap: A spot total protein ratio corrects for dilution, but it can miss a small increase in albumin that a specific assay would detect.\n\nReference · Hazzard 8e, Ch. 82, p. 1269 and Kidney Disease: Improving Global Outcomes chronic kidney disease guideline 2024, practice points 1.3.1.1 to 1.3.1.3 and Tables 6 and 16.",
+    "explanation": "**Confirm a random ratio of at least 30 mg/g with a quantitative first-morning midstream sample. Exercise can transiently increase albumin excretion and a negative total protein strip can miss modest albuminuria.**\n\n**A. 24-hour urine albumin assay.** A supervised timed collection is useful with unusually low or high creatinine production. Her stable muscle mass favors a simpler confirmatory test.\n**B. Urinary immunofixation test.** This can identify monoclonal proteins when total protein loss is disproportionate to albumin loss. There is no evidence here of excess nonalbumin protein.\n**C. First-morning albumin ratio.** A resting morning sample reduces variability. Confirming a value of 46 mg/g requires a repeat ratio because it exceeds 30 mg/g.\n**D. Spot total protein ratio.** This can help quantify nonalbumin protein. Albumin measurement is more sensitive for the small glomerular leak suspected here.\n\nTrap: A spot total protein ratio corrects for dilution, but it can miss a small increase in albumin that a specific assay would detect.\n\nReference · Hazzard 8e, Ch. 82, p. 1269 and Kidney Disease: Improving Global Outcomes chronic kidney disease guideline 2024, practice points 1.3.1.1 to 1.3.1.3 and Tables 6 and 16.",
     "ref": "Hazzard 8e, Ch. 82, p. 1269 and Kidney Disease: Improving Global Outcomes chronic kidney disease guideline 2024, practice points 1.3.1.1 to 1.3.1.3 and Tables 6 and 16",
     "images": [],
     "topic": 73,
@@ -525639,7 +525755,7 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". First-morning albumin ratio.** A resting morning sample reduces variability. Confirming a value of 46 mg/g requires a repeat ratio because it exceeds 30 mg/g."
+          "body": ". 24-hour urine albumin assay.** A supervised timed collection is useful with unusually low or high creatinine production. Her stable muscle mass favors a simpler confirmatory test."
         }
       ],
       [
@@ -525653,7 +525769,7 @@
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". 24-hour urine albumin assay.** A supervised timed collection is useful with unusually low or high creatinine production. Her stable muscle mass favors a simpler confirmatory test."
+          "body": ". First-morning albumin ratio.** A resting morning sample reduces variability. Confirming a value of 46 mg/g requires a repeat ratio because it exceeds 30 mg/g."
         }
       ],
       [
@@ -586658,11 +586774,11 @@
     "id": "mcq-079f632fa35e9504ff8b3163",
     "sourceIndex": 12381,
     "kind": "practice",
-    "q": "A 77-year-old former smoker with degenerative scoliosis has bilateral leg heaviness on standing and walking despite rehabilitation. Radiographs show multilevel degeneration. Claustrophobia interrupted two attempts at magnetic resonance imaging. Which additional study would best guide the extent of lumbar decompression?",
+    "q": "A 77-year-old man with degenerative scoliosis has bilateral leg heaviness on standing and walking despite 3 months of rehabilitation, and decompression is planned. Standing radiographs show multilevel degeneration with no vertebral slip. Severe claustrophobia aborted two attempts at magnetic resonance imaging, the second under sedation. Which study should define the levels to decompress?",
     "o": [
-      "Lumbar flexion-extension films",
-      "Lower extremity electromyography",
-      "Ankle pressures after exercise",
+      "Lumbar magnetic resonance imaging",
+      "Lumbar flexion-extension radiographs",
+      "Noncontrast lumbar computed tomography",
       "Computed tomographic myelography"
     ],
     "c": 3,
@@ -586670,8 +586786,8 @@
       3
     ],
     "t": "Hazzard",
-    "explanation": "**Computed tomographic myelography can delineate stenosis in a deformed canal when magnetic resonance imaging cannot be completed. A contrast block can identify severe narrowing.**\n\n**A. Lumbar flexion-extension films.** These views help detect instability before surgery. They do not outline the space available to the nerves at each level.\n**B. Lower extremity electromyography.** Electrical testing can distinguish active denervation from chronic motor changes. It does not show the anatomical extent of canal narrowing.\n**C. Ankle pressures after exercise.** Exercise pressures help investigate suspected arterial disease when resting indices are normal or borderline. They cannot map sites of narrowing in the spinal canal.\n**D. Computed tomographic myelography.** The study can show where the central canal or neural foramina are compromised. It is especially useful here because of the scoliosis and intolerance of magnetic resonance imaging.\n\nTrap: Flexion-extension films help identify unstable segments, but the surgeon also needs to locate the sites of neural compression in this deformed spine.\n\nReference · Hazzard 8e, Ch. 102, pp. 1632, 1636–1637, 1639 and Gushcha et al., Acute Back Pain, World Federation of Neurosurgical Societies recommendations 2024, section 3.2.2, and Gornik et al., 2024 peripheral artery disease guideline, section 3.1.",
-    "ref": "Hazzard 8e, Ch. 102, pp. 1632, 1636–1637, 1639 and Gushcha et al., Acute Back Pain, World Federation of Neurosurgical Societies recommendations 2024, section 3.2.2, and Gornik et al., 2024 peripheral artery disease guideline, section 3.1",
+    "explanation": "**When magnetic resonance imaging cannot be completed, computed tomographic myelography is the study that shows neural compression level by level, and it outlines the canal best in a scoliotic, multilevel spine.**\n\n**A. Lumbar magnetic resonance imaging.** This is the preferred study for planning decompression and would be ordered if he could tolerate the scanner. Claustrophobia defeated it twice, even with sedation.\n**B. Lumbar flexion-extension radiographs.** Dynamic films look for abnormal motion and would be added if standing radiographs showed a degenerative slip, where instability may call for fusion. With no slip they add nothing to locating compression.\n**C. Noncontrast lumbar computed tomography.** Plain computed tomography shows bone well but outlines the thecal sac and nerve roots poorly in a rotated, multilevel deformity. It would be the fallback if intrathecal iodinated contrast were barred, for example after a previous severe reaction to it.\n**D. Computed tomographic myelography.** Intrathecal contrast outlines the thecal sac and roots, so the study shows where the central canal and foramina are compromised at each level. It suits him because the scanner failed twice and the scoliosis distorts the anatomy.\n\nTrap: Lumbar magnetic resonance imaging is the usual planning study, but two failed attempts, the second under sedation, leave computed tomographic myelography as the way to map his stenosis.\n\nReference · Hazzard 8e, Ch. 102, pp. 1632, 1636–1637, 1639 and Gushcha et al., Acute Back Pain, World Federation of Neurosurgical Societies recommendations 2024, section 3.2.2.",
+    "ref": "Hazzard 8e, Ch. 102, pp. 1632, 1636–1637, 1639 and Gushcha et al., Acute Back Pain, World Federation of Neurosurgical Societies recommendations 2024, section 3.2.2",
     "images": [],
     "topic": 55,
     "law": false,
@@ -586679,8 +586795,8 @@
     "chapterTitle": "Back Pain and Spinal Stenosis",
     "sourceType": "Hazzard practice",
     "sourceChecked": {
-      "source": "Hazzard 8e and Gushcha et al.",
-      "locator": "Ch. 102, pp. 1632, 1636–1637, 1639 and Gushcha et al., Acute Back Pain, World Federation of Neurosurgical Societies recommendations 2024, section 3.2.2, and Gornik et al., 2024 peripheral artery disease guideline, section 3.1",
+      "source": "Hazzard 8e",
+      "locator": "Hazzard 8e, Ch. 102, pp. 1632, 1636–1637, 1639 and Gushcha et al., Acute Back Pain, World Federation of Neurosurgical Societies recommendations 2024, section 3.2.2",
       "outcome": "VERIFIED"
     },
     "optionRationales": [
@@ -586688,34 +586804,34 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Lumbar flexion-extension films.** These views help detect instability before surgery. They do not outline the space available to the nerves at each level."
+          "body": ". Lumbar magnetic resonance imaging.** This is the preferred study for planning decompression and would be ordered if he could tolerate the scanner. Claustrophobia defeated it twice, even with sedation."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Lower extremity electromyography.** Electrical testing can distinguish active denervation from chronic motor changes. It does not show the anatomical extent of canal narrowing."
+          "body": ". Lumbar flexion-extension radiographs.** Dynamic films look for abnormal motion and would be added if standing radiographs showed a degenerative slip, where instability may call for fusion. With no slip they add nothing to locating compression."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Ankle pressures after exercise.** Exercise pressures help investigate suspected arterial disease when resting indices are normal or borderline. They cannot map sites of narrowing in the spinal canal."
+          "body": ". Noncontrast lumbar computed tomography.** Plain computed tomography shows bone well but outlines the thecal sac and nerve roots poorly in a rotated, multilevel deformity. It would be the fallback if intrathecal iodinated contrast were barred, for example after a previous severe reaction to it."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Computed tomographic myelography.** The study can show where the central canal or neural foramina are compromised. It is especially useful here because of the scoliosis and intolerance of magnetic resonance imaging."
+          "body": ". Computed tomographic myelography.** Intrathecal contrast outlines the thecal sac and roots, so the study shows where the central canal and foramina are compromised at each level. It suits him because the scanner failed twice and the scoliosis distorts the anatomy."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Computed tomographic myelography can delineate stenosis in a deformed canal when magnetic resonance imaging cannot be completed. A contrast block can identify severe narrowing.**\n"
+        "text": "**When magnetic resonance imaging cannot be completed, computed tomographic myelography is the study that shows neural compression level by level, and it outlines the canal best in a scoliotic, multilevel spine.**\n"
       },
       {
         "options": [
@@ -586738,7 +586854,7 @@
         ]
       },
       {
-        "text": "\nTrap: Flexion-extension films help identify unstable segments, but the surgeon also needs to locate the sites of neural compression in this deformed spine.\n\nReference · Hazzard 8e, Ch. 102, pp. 1632, 1636–1637, 1639 and Gushcha et al., Acute Back Pain, World Federation of Neurosurgical Societies recommendations 2024, section 3.2.2, and Gornik et al., 2024 peripheral artery disease guideline, section 3.1."
+        "text": "\nTrap: Lumbar magnetic resonance imaging is the usual planning study, but two failed attempts, the second under sedation, leave computed tomographic myelography as the way to map his stenosis.\n\nReference · Hazzard 8e, Ch. 102, pp. 1632, 1636–1637, 1639 and Gushcha et al., Acute Back Pain, World Federation of Neurosurgical Societies recommendations 2024, section 3.2.2."
       }
     ]
   },
@@ -589471,94 +589587,6 @@
     ]
   },
   {
-    "id": "mcq-9b55b93965293da51ba9a115",
-    "sourceIndex": 12413,
-    "kind": "practice",
-    "q": "After his wife died, a 79-year-old started eating at a day center five days a week. He knows everyone there and gets help with shopping, yet often feels left out. His daughter plans more visits. Which measure would best show whether the visits relieve his distress?",
-    "o": [
-      "A loneliness questionnaire",
-      "A weekly attendance record",
-      "A social network inventory",
-      "A diary of practical help"
-    ],
-    "c": 0,
-    "accepted": [
-      0
-    ],
-    "t": "Hazzard",
-    "explanation": "**Measure perceived loneliness directly. Contact with many people and frequent participation in group activities can coexist with a lack of meaningful connection.**\n\n**A. A loneliness questionnaire.** He feels excluded despite frequent contact. Asking how often he feels isolated can detect improvement even if his network stays the same size.\n**B. A weekly attendance record.** Attendance measures opportunities for interaction. It would document exposure to the program without determining whether he feels less alone.\n**C. A social network inventory.** This describes the sources of social ties and support. He already reports many contacts, which does not tell us whether those contacts feel adequate.\n**D. A diary of practical help.** This would show whether he receives more assistance with tasks such as shopping. The distress he describes persists despite that help.\n\nTrap: A social network inventory is useful for finding people who could help. It can miss the distress of having many acquaintances without a close relationship.\n\nReference · Hazzard 8e, Ch. 2, p. 44.",
-    "ref": "Hazzard 8e, Ch. 2, p. 44",
-    "images": [],
-    "topic": 1,
-    "law": false,
-    "chapter": "2",
-    "chapterTitle": "Demography and Epidemiology",
-    "sourceType": "Hazzard practice",
-    "sourceChecked": {
-      "source": "Hazzard 8e",
-      "locator": "Ch. 2, p. 44",
-      "outcome": "VERIFIED"
-    },
-    "optionRationales": [
-      [
-        {
-          "prefix": "**",
-          "sourceLabel": "A",
-          "body": ". A loneliness questionnaire.** He feels excluded despite frequent contact. Asking how often he feels isolated can detect improvement even if his network stays the same size."
-        }
-      ],
-      [
-        {
-          "prefix": "**",
-          "sourceLabel": "B",
-          "body": ". A weekly attendance record.** Attendance measures opportunities for interaction. It would document exposure to the program without determining whether he feels less alone."
-        }
-      ],
-      [
-        {
-          "prefix": "**",
-          "sourceLabel": "C",
-          "body": ". A social network inventory.** This describes the sources of social ties and support. He already reports many contacts, which does not tell us whether those contacts feel adequate."
-        }
-      ],
-      [
-        {
-          "prefix": "**",
-          "sourceLabel": "D",
-          "body": ". A diary of practical help.** This would show whether he receives more assistance with tasks such as shopping. The distress he describes persists despite that help."
-        }
-      ]
-    ],
-    "explanationParts": [
-      {
-        "text": "**Measure perceived loneliness directly. Contact with many people and frequent participation in group activities can coexist with a lack of meaningful connection.**\n"
-      },
-      {
-        "options": [
-          [
-            0,
-            0
-          ],
-          [
-            1,
-            0
-          ],
-          [
-            2,
-            0
-          ],
-          [
-            3,
-            0
-          ]
-        ]
-      },
-      {
-        "text": "\nTrap: A social network inventory is useful for finding people who could help. It can miss the distress of having many acquaintances without a close relationship.\n\nReference · Hazzard 8e, Ch. 2, p. 44."
-      }
-    ]
-  },
-  {
     "id": "mcq-0800b04c02118b4748444946",
     "sourceIndex": 12414,
     "kind": "practice",
@@ -589907,94 +589935,6 @@
       },
       {
         "text": "\nTrap: Maintenance dialysis can correct severe refractory acidosis, but persistent abnormalities after dietary treatment alone do not establish medical treatment failure.\n\nReference · Hazzard 8e, Ch. 82, pp. 1270, 1271 and Hazzard 8e, Ch. 83, p. 1283, KDIGO Chronic Kidney Disease Guideline 2024, practice points 3.10.1 and 3.10.2 and Table 41, and UK Kidney Association Hyperkalaemia Guideline 2026, sections 6.1 and 9.1."
-      }
-    ]
-  },
-  {
-    "id": "mcq-a906544e9f250d1e873a5621",
-    "sourceIndex": 12418,
-    "kind": "practice",
-    "q": "A 78-year-old Israeli outpatient with a remote nephrectomy had stable filtration of 54 mL/min/1.73 m² two weeks ago. He has since been admitted for rehabilitation and needs intravenous iodinated contrast. His medication list is empty and he remains stable. Which order is indicated for this scan?",
-    "o": [
-      "Arrange a nephrology consultation",
-      "Repeat creatinine before imaging",
-      "Give preventive intravenous saline",
-      "Recheck blood tests 48 hours later"
-    ],
-    "c": 1,
-    "accepted": [
-      1
-    ],
-    "t": "Hazzard",
-    "explanation": "**For an inpatient, assess kidney function within the three days before contrast. The result that would be valid for up to 3 months as an outpatient is now too old.**\n\n**A. Arrange a nephrology consultation.** A transplant recipient warrants consultation with the treating nephrologist. Prior nephrectomy does not carry that indication by itself.\n**B. Repeat creatinine before imaging.** Previous renal surgery warrants screening. Two weeks is longer than the three days allowed for an inpatient.\n**C. Give preventive intravenous saline.** Prophylaxis is reserved for higher risk, including acute kidney injury or filtration below 30 mL/min/1.73 m². His last value was 54 and he remains stable.\n**D. Recheck blood tests 48 hours later.** This follow-up is advised for patients receiving nephrotoxic drugs. He is taking none and the outstanding test is needed before contrast.\n\nTrap: Preventive intravenous saline may seem prudent with a solitary kidney. Risk assessment after nephrectomy follows the same principles as for two kidneys.\n\nReference · Hazzard 8e, Ch. 82, pp. 1270, 1275 and Israeli Medical Association, Iodinated Contrast in Patients with Kidney Disease 2023, pp. 6, 7, 9 and 11.",
-    "ref": "Hazzard 8e, Ch. 82, pp. 1270, 1275 and Israeli Medical Association, Iodinated Contrast in Patients with Kidney Disease 2023, pp. 6, 7, 9 and 11",
-    "images": [],
-    "topic": 73,
-    "law": false,
-    "chapter": "82",
-    "chapterTitle": "Aging of the Kidney",
-    "sourceType": "Hazzard practice",
-    "sourceChecked": {
-      "source": "Hazzard 8e and Israeli Medical Association",
-      "locator": "Ch. 82, pp. 1270, 1275 and Israeli Medical Association, Iodinated Contrast in Patients with Kidney Disease 2023, pp. 6, 7, 9 and 11",
-      "outcome": "VERIFIED"
-    },
-    "optionRationales": [
-      [
-        {
-          "prefix": "**",
-          "sourceLabel": "A",
-          "body": ". Arrange a nephrology consultation.** A transplant recipient warrants consultation with the treating nephrologist. Prior nephrectomy does not carry that indication by itself."
-        }
-      ],
-      [
-        {
-          "prefix": "**",
-          "sourceLabel": "B",
-          "body": ". Repeat creatinine before imaging.** Previous renal surgery warrants screening. Two weeks is longer than the three days allowed for an inpatient."
-        }
-      ],
-      [
-        {
-          "prefix": "**",
-          "sourceLabel": "C",
-          "body": ". Give preventive intravenous saline.** Prophylaxis is reserved for higher risk, including acute kidney injury or filtration below 30 mL/min/1.73 m². His last value was 54 and he remains stable."
-        }
-      ],
-      [
-        {
-          "prefix": "**",
-          "sourceLabel": "D",
-          "body": ". Recheck blood tests 48 hours later.** This follow-up is advised for patients receiving nephrotoxic drugs. He is taking none and the outstanding test is needed before contrast."
-        }
-      ]
-    ],
-    "explanationParts": [
-      {
-        "text": "**For an inpatient, assess kidney function within the three days before contrast. The result that would be valid for up to 3 months as an outpatient is now too old.**\n"
-      },
-      {
-        "options": [
-          [
-            0,
-            0
-          ],
-          [
-            1,
-            0
-          ],
-          [
-            2,
-            0
-          ],
-          [
-            3,
-            0
-          ]
-        ]
-      },
-      {
-        "text": "\nTrap: Preventive intravenous saline may seem prudent with a solitary kidney. Risk assessment after nephrectomy follows the same principles as for two kidneys.\n\nReference · Hazzard 8e, Ch. 82, pp. 1270, 1275 and Israeli Medical Association, Iodinated Contrast in Patients with Kidney Disease 2023, pp. 6, 7, 9 and 11."
       }
     ]
   },
