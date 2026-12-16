@@ -848,7 +848,7 @@ window.HazzardMCQView = function({chapter,viewport,readerScroll,onShow,onNotes,o
       return [from||(directoryRun||directoryPick?back('Questions',directoryURL()):null),practice()];
     }
 
-    let bodyTurn=0,paperConfirm=null;
+    let bodyTurn=0,paperConfirm=null,openingFailure;
     // Timed papers keep answers hidden until the paper ends; the clock lives in the study-plan store.
     function paperTimer(){
       if(!mockMode||!paper||paper.finished)return null;
@@ -1170,16 +1170,25 @@ window.HazzardMCQView = function({chapter,viewport,readerScroll,onShow,onNotes,o
         return;
       }
       pinnedQuestionId=q.id;
+      const answerActions=(nextDisabled,paperReview)=>'<div class="mcq-actions"><button class="mcq-pill" data-mcq="prev" '+(position===0?'disabled':'')+'>Prev</button><button class="mcq-pill" data-mcq="next" '+(nextDisabled?'disabled':'')+'>'+((mockMode||weakTopic)&&position===list.length-1?(paperReview?'Back to score':'Finish'):priorDay()?'Start today':'Next')+'</button></div>';
+      const opening=openingFailure;openingFailure=null;
       if(!HazzardQuestionData.ready(q)){
         // Hydrating the same question is still the same visit.
         if(previousQuestionId===q.id){displayedQuestionId=q.id;notes.dirty=failedEditor?.querySelector('[data-error-rule]')||null;}
         syncCompanionMetadata(null);
         content.innerHTML='<p role="status">Loading question...</p>';
         delete content.dataset.bankId;
-        HazzardQuestionData.hydrate([q]).then(()=>{if(turn===bodyTurn&&content.isConnected){render(true);if(restoringView)restoreScroll(resumePlace||viewState());}}).catch(error=>{
-          if(turn!==bodyTurn)return;
-          content.innerHTML='<p role="alert">'+escape(HazzardHealth.plain(error,'This question could not be opened. Reload the reader and try again.'))+'</p><button data-mcq="retry-body">Try again</button>';
-        });return;
+        const showFailure=error=>{
+          if(turn!==bodyTurn||!content.isConnected)return;
+          const inSet=list.length>1;
+          content.innerHTML=(inSet?'<h1 class="mcq-stem">Question '+(position+1)+' of '+list.length+'</h1>':'')+
+            '<p role="alert">'+escape(HazzardHealth.plain(error,'This question could not be opened.'))+'</p><button data-mcq="retry-body">Try again</button>'+
+            (inSet?answerActions(position===list.length-1,false):'');
+          if(inSet)mountQuestionControls(host);
+        };
+        if(opening?.id===q.id)showFailure(opening.error);
+        else HazzardQuestionData.hydrate([q]).then(()=>{if(turn===bodyTurn&&content.isConnected){render(true);if(restoringView)restoreScroll(resumePlace||viewState());}}).catch(showFailure);
+        return;
       }
       if(q.officialReference)evidence.questions[q.id]=q.officialReference;
       const targets=resolveReadingTargets(q);
@@ -1206,7 +1215,6 @@ window.HazzardMCQView = function({chapter,viewport,readerScroll,onShow,onNotes,o
         const nextDisabled=(!state.checked&&(reviewMode&&(!todayMode||bonusMode)||weakTopic&&position===list.length-1))||
           (!fixedPractice&&!mockMode&&nextPosition(list)<0);
       const answerOptions=()=>optionRowsHTML({q,order,accepted,pick:state.checked?state.selected:undefined,shown,locked:shown,crossed:i=>crossed.has(q.id,i)});
-      const answerActions=()=>'<div class="mcq-actions"><button class="mcq-pill" data-mcq="prev" '+(position===0?'disabled':'')+'>Prev</button><button class="mcq-pill" data-mcq="next" '+(nextDisabled?'disabled':'')+'>'+((mockMode||weakTopic)&&position===list.length-1?(paperReview?'Back to score':'Finish'):priorDay()?'Start today':'Next')+'</button></div>';
       const last=shown&&state.checked?lastTimes.get(q.id):null;
       const lastLine=last?'<p class="meta mcq-last-time" dir="ltr" lang="en">Last time: <bdi>'+(letters[order.indexOf(last.selected)]||'\u2014')+'</bdi> '+(accepted.includes(last.selected)?'\u2713':'\u2717')+' \u00b7 '+lastDay.format(last.at).replaceAll('/','.')+'</p>':'';
       // A list view shows the saved answer; Try again clears it for a new attempt.
@@ -1236,7 +1244,7 @@ window.HazzardMCQView = function({chapter,viewport,readerScroll,onShow,onNotes,o
        content.innerHTML=navigator+'<p class="meta mcq-topic-label"><span class="mcq-topic-text" dir="auto" title="'+escape(chapterLabel(q,chapterTitles)||topicLabel)+'">'+escape(topicLabel)+'</span></p><div class="mcq-stem mcq-mixed" tabindex="-1" dir="'+script.dir+'" lang="'+script.lang+'">'+stemHTML(q)+'</div>'+
         '<div class="mcq-confidence">'+revisionButtons(q)+'</div>'+revisionStatus()+
         questionImagesHTML(q)+
-          answerOptions()+answerActions()+answerFeedback+(!timedRun()?notes.html(q,atErrorNote(q)):'');
+          answerOptions()+answerActions(nextDisabled,paperReview)+answerFeedback+(!timedRun()?notes.html(q,atErrorNote(q)):'');
       }
       content.dataset.bankId=q.id;
       if(controller.active&&!host.hidden){
@@ -1622,7 +1630,14 @@ window.HazzardMCQView = function({chapter,viewport,readerScroll,onShow,onNotes,o
           host.innerHTML='<div class="mcq-page"><p>This question no longer matches the list.</p><a data-directory-back href="'+escape(directoryURL())+'">Return to questions</a></div>';return;
         }
         const first=target?items.find(q=>q.id===currentId(target)):visible()[position];
-        if(first&&!(mockMode&&building))await HazzardQuestionData.hydrate([first]);
+        if(first&&!(mockMode&&building)){
+          try{await HazzardQuestionData.hydrate([first]);}
+          catch(error){
+            if(first.retired||excluded(first.id)||hiddenTarget||visible().length<2)throw error;
+            // Keep the session open at this slot. Other questions can still be read.
+            openingFailure={id:first.id,error};
+          }
+        }
         loaded=true;restoringView=restored;search.restore();
         if(target && first?.retired){
           host.innerHTML='<div class="mcq-page" data-unavailable-question><h1>Retired practice question</h1><p role="note">This question has been retired.'+((()=>{try{return !!currentAnswers(readStore(false).answers)[currentId(first.id)];}catch{return true;}})()?' Your saved answers are kept.':'')+'</p><div class="mcq-stem" dir="auto">'+stemHTML(first)+'</div><a href="?chapter=bank">Open question bank</a></div>';

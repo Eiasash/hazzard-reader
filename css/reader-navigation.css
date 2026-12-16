@@ -222,14 +222,17 @@ body :is(#tableViewer,#reader #copy.reading-copy details.fit-cards) table.phone-
  .directory-sitting {justify-content:space-between;font:600 var(--filter-type)/1.3 var(--ui)}
  .directory-sitting select {min-inline-size:0;max-inline-size:70%}
  .test-length input {inline-size:5em}
- /* Sources fold: a link inside a line of text keeps the line's own height, font and spacing; its tap area reaches 44 px
-    through block padding, which an inline box does not add to the line. A row that is one link keeps a 44 px row. */
+ /* Each destination needs a real inline box. Padding on plain inline text can
+    overlap the line beside it and a minimum width would have no effect. */
  body #mcqViewport .mcq-explanation .answer-sources a[href] {
-   display:inline!important;min-inline-size:0;margin:0;padding-inline:0;padding-block:max(0px,calc((44px - 1lh) / 2));
-   font:inherit;vertical-align:baseline;overflow-wrap:anywhere;text-decoration:underline;text-underline-offset:.16em
+   --control-hit-width:var(--tap-min,44px);
+   display:inline-block!important;box-sizing:border-box;align-content:center;
+   min-inline-size:var(--control-hit-width);max-inline-size:100%;margin:0;padding:0;
+   font:inherit;vertical-align:middle;overflow-wrap:anywhere;text-decoration:underline;text-underline-offset:.16em;
+   &:is(.mcq-ref-page,.mcq-ref-links a) {text-align:end}
  }
  #mcqViewport .mcq-explanation .answer-sources .answer-source-link-row {display:flex;align-items:center;min-block-size:44px}
- #mcqViewport .mcq-explanation .answer-sources .answer-source-link-row > a[href] {padding-block:0;font:500 max(13px,var(--type-label))/1.4 var(--ui)}
+ #mcqViewport .mcq-explanation .answer-sources .answer-source-link-row > a[href] {font:500 max(13px,var(--type-label))/1.4 var(--ui)}
  #mcqViewport .notebook-arrival-fallback {outline:2px solid var(--accent);outline-offset:3px;border-radius:3px}
  .previous-test {margin-block:12px;padding:12px;border:1px solid var(--rule);border-radius:8px}
  .test-selection {color:var(--muted);font-size:var(--type-label)}

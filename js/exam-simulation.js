@@ -25,7 +25,7 @@ window.HazzardSimulation = (() => {
           await HazzardLoadScript('js/question-data.js');
           const rows=await HazzardQuestionData.sittingRows(sitting);
           for(const q of wanted){if(!rows.has(q.id))throw Error('Incomplete paper. Your attempt is saved.');Object.assign(q,rows.get(q.id));}
-        }else await HazzardQuestionData.hydrate(wanted);
+        }else await HazzardQuestionData.hydrate(wanted,{requireAll:true});
         readySittings.add(sitting);
       };
       sittingLoads.set(sitting,load().catch(e=>{sittingLoads.delete(sitting);throw e;}));
