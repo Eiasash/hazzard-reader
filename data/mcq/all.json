@@ -117828,20 +117828,20 @@
     "id": "mcq-326dd550869c47d2370c147d",
     "sourceIndex": 1422,
     "kind": "practice",
-    "q": "An 84-year-old man on a rehabilitation ward has lost 9 kg in 6 months with poor intake after a stroke, and he now has low muscle mass, a grip strength of 20 kg and slow gait. How is the relation between his malnutrition and his muscle findings best interpreted?",
+    "q": "An 84-year-old with sarcopenia attends resistance training after a stroke. A swallow assessment is normal. Despite dietitian-led meal changes he eats 0.6 g/kg of protein daily. His weight is stable and 25-hydroxyvitamin D is 70 nmol/L. Rising from a chair remains difficult. Which addition should the team prioritize?",
     "o": [
-      "Malnutrition has caused secondary sarcopenia",
-      "Malnutrition excludes a diagnosis of sarcopenia",
-      "Primary age-associated sarcopenia is confirmed",
-      "Inflammatory cachexia is the primary diagnosis"
+      "Oral nutritional supplements",
+      "Additional carbohydrate calories",
+      "Texture modification of meals",
+      "Vitamin D supplementation"
     ],
     "c": 0,
     "accepted": [
       0
     ],
     "t": "Hazzard",
-    "explanation": "**The global malnutrition definition has 3 phenotypic and 2 etiologic criteria, and when low mass and low function both occur in a malnourished patient, malnutrition has usually caused sarcopenia.**\n\n**A. Malnutrition has caused secondary sarcopenia.** When both low muscle mass and impaired strength or gait occur in a malnourished patient, malnutrition has usually caused secondary sarcopenia.\n**B. Malnutrition excludes a diagnosis of sarcopenia.** Malnutrition and sarcopenia frequently coexist rather than excluding each other, because reduced muscle mass is itself one of the three phenotypic malnutrition criteria.\n**C. Primary age-associated sarcopenia is confirmed.** Primary age-associated sarcopenia is diagnosed only when systematic evaluation reveals no evident underlying cause. Here his 9 kg post-stroke weight loss and poor oral intake identify a clear nutritional precipitant.\n**D. Inflammatory cachexia is the primary diagnosis.** Cachexia describes catabolic weight loss and muscle wasting driven by cancer, human immunodeficiency virus infection, or end-stage organ failure rather than post-stroke poor intake.\n\nTrap: Cachexia is tempting with weight and muscle loss, but it belongs to catabolic disease.\n\nReference · Hazzard 8e, ch. 49, p. 736.",
-    "ref": "Hazzard 8e, ch. 49, p. 736",
+    "explanation": "**Older adults with sarcopenia need at least 1.0 to 1.2 g/kg of protein daily. Intake of 0.6 g/kg despite dietary advice calls for a protein-rich oral supplement.**\n\n**A. Oral nutritional supplements.** A protein-rich supplement closes a gap that meal changes have not, supporting the muscle response to his training.\n**B. Additional carbohydrate calories.** Energy enrichment suits weight loss during training, but his weight is stable and the gap is protein.\n**C. Texture modification of meals.** A softer diet suits dysphagia after stroke, but his swallow assessment is normal and texture alone adds no protein.\n**D. Vitamin D supplementation.** Supplementing suits a level below about 50 nmol/L, whereas his 70 nmol/L is sufficient.\n\nTrap: Extra carbohydrate calories can support training, but they do not correct a protein intake of 0.6 g/kg with a stable weight.\n\nReference · Hazzard 8e, pp. 450, 735–737 and Dent et al., International Clinical Practice Guidelines for Sarcopenia 2018, Protein supplementation and calorie intake.",
+    "ref": "Hazzard 8e, pp. 450, 735–737 and Dent et al., International Clinical Practice Guidelines for Sarcopenia 2018, Protein supplementation and calorie intake",
     "images": [],
     "topic": 3,
     "law": false,
@@ -117852,46 +117852,46 @@
       47
     ],
     "sourceChecked": {
-      "release": "v750",
-      "route": "fix78-harden",
+      "release": "practice-rewrite-A4",
+      "route": "practice-rewrite",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 49",
-      "locator": "ch. 49, p. 736",
+      "locator": "Hazzard 8e, pp. 450, 735–737 and Dent et al., International Clinical Practice Guidelines for Sarcopenia 2018, Protein supplementation and calorie intake",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-14T00:04:00+00:00"
+      "changedAt": "2026-12-16T02:21:19+00:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Malnutrition has caused secondary sarcopenia.** When both low muscle mass and impaired strength or gait occur in a malnourished patient, malnutrition has usually caused secondary sarcopenia."
+          "body": ". Oral nutritional supplements.** A protein-rich supplement closes a gap that meal changes have not, supporting the muscle response to his training."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Malnutrition excludes a diagnosis of sarcopenia.** Malnutrition and sarcopenia frequently coexist rather than excluding each other, because reduced muscle mass is itself one of the three phenotypic malnutrition criteria."
+          "body": ". Additional carbohydrate calories.** Energy enrichment suits weight loss during training, but his weight is stable and the gap is protein."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Primary age-associated sarcopenia is confirmed.** Primary age-associated sarcopenia is diagnosed only when systematic evaluation reveals no evident underlying cause. Here his 9 kg post-stroke weight loss and poor oral intake identify a clear nutritional precipitant."
+          "body": ". Texture modification of meals.** A softer diet suits dysphagia after stroke, but his swallow assessment is normal and texture alone adds no protein."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Inflammatory cachexia is the primary diagnosis.** Cachexia describes catabolic weight loss and muscle wasting driven by cancer, human immunodeficiency virus infection, or end-stage organ failure rather than post-stroke poor intake."
+          "body": ". Vitamin D supplementation.** Supplementing suits a level below about 50 nmol/L, whereas his 70 nmol/L is sufficient."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**The global malnutrition definition has 3 phenotypic and 2 etiologic criteria, and when low mass and low function both occur in a malnourished patient, malnutrition has usually caused sarcopenia.**\n"
+        "text": "**Older adults with sarcopenia need at least 1.0 to 1.2 g/kg of protein daily. Intake of 0.6 g/kg despite dietary advice calls for a protein-rich oral supplement.**\n"
       },
       {
         "options": [
@@ -117914,7 +117914,7 @@
         ]
       },
       {
-        "text": "\nTrap: Cachexia is tempting with weight and muscle loss, but it belongs to catabolic disease.\n\nReference · Hazzard 8e, ch. 49, p. 736."
+        "text": "\nTrap: Extra carbohydrate calories can support training, but they do not correct a protein intake of 0.6 g/kg with a stable weight.\n\nReference · Hazzard 8e, pp. 450, 735–737 and Dent et al., International Clinical Practice Guidelines for Sarcopenia 2018, Protein supplementation and calorie intake."
       }
     ],
     "content_changed": true
@@ -123918,20 +123918,20 @@
     "id": "mcq-87d329c905cb99a4f4653c4b",
     "sourceIndex": 1488,
     "kind": "practice",
-    "q": "An 84-year-old woman is assessed before elective surgery. She has slowed noticeably over the past year and now needs her son to handle her finances, drive her to appointments and do the heavy housework, but she bathes, dresses and moves around indoors on her own. Which level of the Clinical Frailty Scale fits her?",
+    "q": "An 84-year-old with prefrailty reports slower recovery after surgery. She stands from an armless chair unaided, maintains tandem stance for 10 seconds and walks 10 m in 11 seconds. Rising, walking 3 m, turning, returning and sitting takes 17 seconds. Which finding should direct further mobility assessment?",
     "o": [
-      "Level 4, living with very mild frailty",
-      "Level 5, living with mild frailty",
-      "Level 6, living with moderate frailty",
-      "Level 7, living with severe frailty"
+      "Chair rise ability",
+      "Timed Up and Go",
+      "Straight gait speed",
+      "Static balance"
     ],
     "c": 1,
     "accepted": [
       1
     ],
     "t": "Hazzard",
-    "explanation": "**The Clinical Frailty Scale grades 9 levels; level 5, mild frailty, means more evident slowing with help needed for higher-order instrumental activities such as finances, transportation and heavy housework.**\n\n**A. Level 4, living with very mild frailty.** Level 4 (living with very mild frailty) describes people not yet dependent on others for daily help, whereas she depends on her son for finances, transport, and heavy housework.\n**B. Level 5, living with mild frailty.** Evident slowing with help needed for higher-order instrumental tasks (finances, transportation, heavy housework) while personal care remains independent defines level 5.\n**C. Level 6, living with moderate frailty.** Level 6 (living with moderate frailty) adds help with all outside activities and housekeeping plus bathing and cueing for dressing, whereas she bathes and dresses independently.\n**D. Level 7, living with severe frailty.** Level 7 (living with severe frailty) means complete dependence for personal care from physical or cognitive causes, which does not match her independent self-care.\n\nTrap: Level 6 tempts because she depends on her son for several outside tasks, but moderate frailty also brings help with bathing and keeping house, which she does not need.\n\nReference · Hazzard 8e, ch. 8, pp. 123–124, Figure 8-2.",
-    "ref": "Hazzard 8e, ch. 8, pp. 123–124, Figure 8-2",
+    "explanation": "**Her Timed Up and Go of 17 seconds exceeds the 12-second threshold for further evaluation and the 15-second cutoff for fall risk, while each separate component is normal.**\n\n**A. Chair rise ability.** Needing the hands to stand would suggest quadriceps weakness, whereas she stands unaided.\n**B. Timed Up and Go.** The full sequence takes 17 seconds, revealing a mobility limitation that timing straight walking alone misses.\n**C. Straight gait speed.** A speed below 0.8 m/s, more than 12.5 seconds over 10 m, would mark high fall risk, whereas her 11 seconds is about 0.9 m/s.\n**D. Static balance.** Loss of tandem stance before 10 seconds would raise concern, but she completes that interval.\n\nTrap: Straight gait speed can flag fall risk, but her 10 m walk at about 0.9 m/s is above the 0.8 m/s threshold.\n\nReference · Hazzard 8e, ch. 8, pp. 120–121, Balance and Gait Impairments, and ch. 42, pp. 617–618. Montero-Odasso et al., Age and Ageing 2022, Falls risk stratification and algorithm.",
+    "ref": "Hazzard 8e, ch. 8, pp. 120–121, Balance and Gait Impairments, and ch. 42, pp. 617–618. Montero-Odasso et al., Age and Ageing 2022, Falls risk stratification and algorithm",
     "images": [],
     "topic": 3,
     "law": false,
@@ -123939,46 +123939,46 @@
     "chapterTitle": "PRINCIPLES OF GERIATRIC ASSESSMENT",
     "sourceType": "Hazzard practice",
     "sourceChecked": {
-      "release": "v733",
-      "route": "fix78-harden",
+      "release": "practice-rewrite-A4",
+      "route": "practice-rewrite",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 8",
-      "locator": "ch. 8, pp. 123–124, Figure 8-2",
+      "locator": "Hazzard 8e, ch. 8, pp. 120–121, Balance and Gait Impairments, and ch. 42, pp. 617–618. Montero-Odasso et al., Age and Ageing 2022, Falls risk stratification and algorithm",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-13T21:44:33+00:00"
+      "changedAt": "2026-12-16T02:21:19+00:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Level 4, living with very mild frailty.** Level 4 (living with very mild frailty) describes people not yet dependent on others for daily help, whereas she depends on her son for finances, transport, and heavy housework."
+          "body": ". Chair rise ability.** Needing the hands to stand would suggest quadriceps weakness, whereas she stands unaided."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Level 5, living with mild frailty.** Evident slowing with help needed for higher-order instrumental tasks (finances, transportation, heavy housework) while personal care remains independent defines level 5."
+          "body": ". Timed Up and Go.** The full sequence takes 17 seconds, revealing a mobility limitation that timing straight walking alone misses."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Level 6, living with moderate frailty.** Level 6 (living with moderate frailty) adds help with all outside activities and housekeeping plus bathing and cueing for dressing, whereas she bathes and dresses independently."
+          "body": ". Straight gait speed.** A speed below 0.8 m/s, more than 12.5 seconds over 10 m, would mark high fall risk, whereas her 11 seconds is about 0.9 m/s."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Level 7, living with severe frailty.** Level 7 (living with severe frailty) means complete dependence for personal care from physical or cognitive causes, which does not match her independent self-care."
+          "body": ". Static balance.** Loss of tandem stance before 10 seconds would raise concern, but she completes that interval."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**The Clinical Frailty Scale grades 9 levels; level 5, mild frailty, means more evident slowing with help needed for higher-order instrumental activities such as finances, transportation and heavy housework.**\n"
+        "text": "**Her Timed Up and Go of 17 seconds exceeds the 12-second threshold for further evaluation and the 15-second cutoff for fall risk, while each separate component is normal.**\n"
       },
       {
         "options": [
@@ -124001,7 +124001,7 @@
         ]
       },
       {
-        "text": "\nTrap: Level 6 tempts because she depends on her son for several outside tasks, but moderate frailty also brings help with bathing and keeping house, which she does not need.\n\nReference · Hazzard 8e, ch. 8, pp. 123–124, Figure 8-2."
+        "text": "\nTrap: Straight gait speed can flag fall risk, but her 10 m walk at about 0.9 m/s is above the 0.8 m/s threshold.\n\nReference · Hazzard 8e, ch. 8, pp. 120–121, Balance and Gait Impairments, and ch. 42, pp. 617–618. Montero-Odasso et al., Age and Ageing 2022, Falls risk stratification and algorithm."
       }
     ],
     "content_changed": true
@@ -137037,20 +137037,20 @@
     "id": "mcq-940fd3f38c80a7b8f75ad22a",
     "sourceIndex": 1630,
     "kind": "practice",
-    "q": "A 72-year-old woman with major depression joins her primary care clinic's collaborative care program, with a care manager, her family physician prescribing, and a consulting psychiatrist. After 6 months her Patient Health Questionnaire-9 score has fallen from 18 to 12. She asks whether she is doing unusually badly. Which reply is most accurate?",
+    "q": "A 72-year-old woman in a collaborative care program has plateaued for 8 weeks despite an adequate antidepressant dose and the planned brief psychological intervention. Her suicide risk is low. She trusts her family physician and wants to stay in primary care. What is the next step?",
     "o": [
-      "Her course is unusual, as most patients remit by 6 months",
-      "Her course mirrors usual care, as the program adds little",
-      "She has responded, as her score has fallen by a third",
-      "Her course is common, as most do not respond by 6 months"
+      "Transfer care to a psychiatrist",
+      "Raise her at psychiatric case review",
+      "Continue the same plan for 4 more weeks",
+      "Add weekly psychotherapy sessions"
     ],
-    "c": 3,
+    "c": 1,
     "accepted": [
-      3
+      1
     ],
     "t": "Hazzard",
-    "explanation": "**In real-world collaborative care, fewer than half of older patients have a response, meaning a symptom score reduction of 50% or more, and fewer than a third remit by 6 months.** Collaborative care still gives substantially more improvement than usual care, and outcomes vary widely between clinics.\n\n**A. Her course is unusual, as most patients remit by 6 months.** Real-world remission at 6 months reached fewer than a third, well below trial rates, so most patients have not remitted by this point.\n**B. Her course mirrors usual care, as the program adds little.** Patients in collaborative care had a substantially greater likelihood of improvement than those in usual care, so the program does add benefit.\n**C. She has responded, as her score has fallen by a third.** Response means a reduction of 50% or more, and her fall from 18 to 12 is a reduction of one third, so she has improved without responding.\n**D. Her course is common, as most do not respond by 6 months.** Fewer than half respond and fewer than a third remit by 6 months, so her partial improvement without response is the common real-world course.\n\nTrap: Telling her that a score falling by a third is a response tempts because she clearly improved, but response requires a reduction of 50% or more, and fewer than half reach it by 6 months.\n\nReference · Hazzard 8e, pp. 1012, 1014.",
-    "ref": "Hazzard 8e, pp. 1012, 1014",
+    "explanation": "**In collaborative care, a care manager tracks progress and brings patients who are not improving to the consulting psychiatrist's case review. The family physician keeps prescribing and acts on the advice.**\n\n**A. Transfer care to a psychiatrist.** Transfer to specialist care fits high risk or a patient who wants it. Her suicide risk is low and she wants to stay with her family physician.\n**B. Raise her at psychiatric case review.** Her improvement has stalled, so the care manager brings her to the consulting psychiatrist's review, and the family physician changes treatment on that advice while she stays in primary care.\n**C. Continue the same plan for 4 more weeks.** Waiting fits a patient who is still improving on the current plan. Her improvement has stalled for 8 weeks, which is when the plan should change.\n**D. Add weekly psychotherapy sessions.** Further psychological treatment fits when it has not yet been tried. She has already had the planned brief intervention, and the stalled course needs medication advice.\n\nTrap: Transferring care to a psychiatrist is tempting for depression that is not improving, but in collaborative care the psychiatrist advises through case review, and she has no risk that needs transfer.\n\nReference · Hazzard 8e, ch. 65, p. 1014 and NICE NG222, Depression in adults, 2022, recommendation 1.16.7.",
+    "ref": "Hazzard 8e, ch. 65, p. 1014 and NICE NG222, Depression in adults, 2022, recommendation 1.16.7",
     "images": [],
     "topic": 7,
     "law": false,
@@ -137058,46 +137058,46 @@
     "chapterTitle": "Major Depression",
     "sourceType": "Hazzard practice",
     "sourceChecked": {
-      "release": "v711",
-      "route": "fix78-harden",
+      "release": "practice-rewrite-A4",
+      "route": "practice-rewrite",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 65",
-      "locator": "pp. 1012, 1014",
+      "locator": "Hazzard 8e, ch. 65, p. 1014 and NICE NG222, Depression in adults, 2022, recommendation 1.16.7",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-13T17:08:00+02:00"
+      "changedAt": "2026-12-16T02:21:19+00:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Her course is unusual, as most patients remit by 6 months.** Real-world remission at 6 months reached fewer than a third, well below trial rates, so most patients have not remitted by this point."
+          "body": ". Transfer care to a psychiatrist.** Transfer to specialist care fits high risk or a patient who wants it. Her suicide risk is low and she wants to stay with her family physician."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Her course mirrors usual care, as the program adds little.** Patients in collaborative care had a substantially greater likelihood of improvement than those in usual care, so the program does add benefit."
+          "body": ". Raise her at psychiatric case review.** Her improvement has stalled, so the care manager brings her to the consulting psychiatrist's review, and the family physician changes treatment on that advice while she stays in primary care."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". She has responded, as her score has fallen by a third.** Response means a reduction of 50% or more, and her fall from 18 to 12 is a reduction of one third, so she has improved without responding."
+          "body": ". Continue the same plan for 4 more weeks.** Waiting fits a patient who is still improving on the current plan. Her improvement has stalled for 8 weeks, which is when the plan should change."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Her course is common, as most do not respond by 6 months.** Fewer than half respond and fewer than a third remit by 6 months, so her partial improvement without response is the common real-world course."
+          "body": ". Add weekly psychotherapy sessions.** Further psychological treatment fits when it has not yet been tried. She has already had the planned brief intervention, and the stalled course needs medication advice."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**In real-world collaborative care, fewer than half of older patients have a response, meaning a symptom score reduction of 50% or more, and fewer than a third remit by 6 months.** Collaborative care still gives substantially more improvement than usual care, and outcomes vary widely between clinics.\n"
+        "text": "**In collaborative care, a care manager tracks progress and brings patients who are not improving to the consulting psychiatrist's case review. The family physician keeps prescribing and acts on the advice.**\n"
       },
       {
         "options": [
@@ -137120,7 +137120,7 @@
         ]
       },
       {
-        "text": "\nTrap: Telling her that a score falling by a third is a response tempts because she clearly improved, but response requires a reduction of 50% or more, and fewer than half reach it by 6 months.\n\nReference · Hazzard 8e, pp. 1012, 1014."
+        "text": "\nTrap: Transferring care to a psychiatrist is tempting for depression that is not improving, but in collaborative care the psychiatrist advises through case review, and she has no risk that needs transfer.\n\nReference · Hazzard 8e, ch. 65, p. 1014 and NICE NG222, Depression in adults, 2022, recommendation 1.16.7."
       }
     ],
     "content_changed": true
@@ -161212,20 +161212,20 @@
     "id": "mcq-c89cbd99f0f30325b1a3514f",
     "sourceIndex": 1894,
     "kind": "practice",
-    "q": "A 79-year-old nursing-home resident with advanced Parkinson disease and recurrent urinary tract infections has worsening constipation despite lactulose 30 mL daily. Her last bowel movement was five days ago, and she reports abdominal pain. Examination shows abdominal distension and a large, firm rectal fecal impaction. She takes carbidopa/levodopa, oxybutynin 5 mg twice daily, and prophylactic trimethoprim; creatinine clearance is 35 mL/min. What is the appropriate initial step to clear the rectal impaction?",
+    "q": "A 79-year-old woman with Parkinson disease was continent until a fecal impaction 2 weeks ago; her lactulose was then doubled. She now passes several unformed stools daily, with urgency and leakage. Examination and radiography show an empty rectum and colon. Anal squeeze is weak, unchanged from last year. Which best explains her new incontinence?",
     "o": [
-      "Manual evacuation before any other agent",
-      "Phosphate enemas before manual evacuation",
-      "Three days of oral polyethylene glycol first",
-      "Bisacodyl suppositories before manual removal"
+      "Excess stool softening",
+      "Blunted rectal sensation",
+      "Progressive sphincter weakness",
+      "Overflow around retained stool"
     ],
     "c": 0,
     "accepted": [
       0
     ],
     "t": "Hazzard",
-    "explanation": "**A firm, large rectal impaction is evacuated manually before enemas or suppositories.**\n\n**A. Manual evacuation before any other agent.** Manual evacuation comes before enemas or suppositories, using local anesthetic gel if needed.\n**B. Phosphate enemas before manual evacuation.** Enemas follow manual evacuation, and regular phosphate enemas risk hyperphosphatemia in renal impairment.\n**C. Three days of oral polyethylene glycol first.** In a trial of adults with fecal loading, 3 days of oral polyethylene glycol resolved impaction in 89% of patients. Even so, a firm, large rectal impaction is evacuated manually before enemas or suppositories, so manual evacuation, not the oral course, is the initial step here.\n**D. Bisacodyl suppositories before manual removal.** Suppositories, like enemas, are inserted after manual evacuation of a firm, large impaction.\n\nTrap: Phosphate enemas are tempting as the standard rectal treatment, but manual evacuation comes first, whereas phosphate risks hyperphosphatemia.\n\nReference · Hazzard 8e, ch. 87, pp. 1359, 1376, Table 87-5.",
-    "ref": "Hazzard 8e, ch. 87, pp. 1359, 1376, Table 87-5",
+    "explanation": "**A weak sphincter that was coping fails once stool turns loose. With no retained stool, her doubled lactulose has over-softened the stool and should be reduced before any further clearance.**\n\n**A. Excess stool softening.** Unformed stools after the lactulose was doubled overwhelm a weak sphincter that had held formed stool, giving urgency and leakage.\n**B. Blunted rectal sensation.** Poor rectal sensation causes passive leakage without warning, whereas she feels urgency. It would fit if stool escaped without her noticing.\n**C. Progressive sphincter weakness.** Her squeeze is as weak as last year, when she was continent, so it cannot by itself explain the new leakage. A squeeze clearly weaker than before would make this the answer.\n**D. Overflow around retained stool.** Overflow leakage needs stool still retained, and examination and radiography show an empty rectum and colon. It would be the answer if a loaded rectum or colon were found.\n\nTrap: Overflow around retained stool is tempting after a recent impaction, but examination and radiography show an empty rectum and colon.\n\nReference · Hazzard 8e, ch. 87, pp. 1357 and 1363–1365.",
+    "ref": "Hazzard 8e, ch. 87, pp. 1357 and 1363–1365",
     "images": [],
     "topic": 12,
     "law": false,
@@ -161233,46 +161233,46 @@
     "chapterTitle": "Constipation",
     "sourceType": "Hazzard practice",
     "sourceChecked": {
-      "release": "v755",
-      "route": "fix78-harden",
+      "release": "practice-rewrite-A4",
+      "route": "practice-rewrite",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 87",
-      "locator": "ch. 87, pp. 1359, 1376, Table 87-5",
+      "locator": "Hazzard 8e, ch. 87, pp. 1357 and 1363–1365",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-13T23:57:07+00:00"
+      "changedAt": "2026-12-16T02:21:19+00:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Manual evacuation before any other agent.** Manual evacuation comes before enemas or suppositories, using local anesthetic gel if needed."
+          "body": ". Excess stool softening.** Unformed stools after the lactulose was doubled overwhelm a weak sphincter that had held formed stool, giving urgency and leakage."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Phosphate enemas before manual evacuation.** Enemas follow manual evacuation, and regular phosphate enemas risk hyperphosphatemia in renal impairment."
+          "body": ". Blunted rectal sensation.** Poor rectal sensation causes passive leakage without warning, whereas she feels urgency. It would fit if stool escaped without her noticing."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Three days of oral polyethylene glycol first.** In a trial of adults with fecal loading, 3 days of oral polyethylene glycol resolved impaction in 89% of patients. Even so, a firm, large rectal impaction is evacuated manually before enemas or suppositories, so manual evacuation, not the oral course, is the initial step here."
+          "body": ". Progressive sphincter weakness.** Her squeeze is as weak as last year, when she was continent, so it cannot by itself explain the new leakage. A squeeze clearly weaker than before would make this the answer."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Bisacodyl suppositories before manual removal.** Suppositories, like enemas, are inserted after manual evacuation of a firm, large impaction."
+          "body": ". Overflow around retained stool.** Overflow leakage needs stool still retained, and examination and radiography show an empty rectum and colon. It would be the answer if a loaded rectum or colon were found."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**A firm, large rectal impaction is evacuated manually before enemas or suppositories.**\n"
+        "text": "**A weak sphincter that was coping fails once stool turns loose. With no retained stool, her doubled lactulose has over-softened the stool and should be reduced before any further clearance.**\n"
       },
       {
         "options": [
@@ -161295,7 +161295,7 @@
         ]
       },
       {
-        "text": "\nTrap: Phosphate enemas are tempting as the standard rectal treatment, but manual evacuation comes first, whereas phosphate risks hyperphosphatemia.\n\nReference · Hazzard 8e, ch. 87, pp. 1359, 1376, Table 87-5."
+        "text": "\nTrap: Overflow around retained stool is tempting after a recent impaction, but examination and radiography show an empty rectum and colon.\n\nReference · Hazzard 8e, ch. 87, pp. 1357 and 1363–1365."
       }
     ],
     "content_changed": true
@@ -161304,20 +161304,20 @@
     "id": "mcq-87d91efed73fcfa3f8b69c5f",
     "sourceIndex": 1895,
     "kind": "practice",
-    "q": "An 87-year-old man with vascular dementia and chronic constipation on docusate developed a distended, tympanitic abdomen in hospital. A radiograph showed a cecum 11 cm wide without mechanical obstruction. After 2 days of nothing by mouth, a flatus tube and potassium replacement, his abdomen is soft and the colon is no longer dilated. Which step now lowers the risk of another episode?",
+    "q": "An 87-year-old man developed acute colonic dilation after hip surgery, with a cecal diameter of 11 cm. Imaging excluded mechanical obstruction. Decompression has restored normal caliber, his abdomen is soft and he is eating. Which treatment fits his current stage of recovery?",
     "o": [
-      "Start polyethylene glycol orally daily",
-      "Start magnesium citrate solution daily",
-      "Give a single dose of neostigmine today",
-      "Resume docusate capsules twice daily"
+      "Intravenous neostigmine",
+      "Oral polyethylene glycol",
+      "Rectal tube drainage",
+      "Manual rectal evacuation"
     ],
-    "c": 0,
+    "c": 1,
     "accepted": [
-      0
+      1
     ],
     "t": "Hazzard",
-    "explanation": "**Once the dilated colon of acute pseudo-obstruction has settled, polyethylene glycol lowers the chance of a recurrence that needs stronger treatment.**\n\n**A. Start polyethylene glycol orally daily.** After decompression and electrolyte correction settle acute pseudo-obstruction, daily oral polyethylene glycol prevents recurrence requiring escalation.\n**B. Start magnesium citrate solution daily.** Magnesium citrate induces brisk catharsis with fluid and electrolyte losses and is avoided in older adults because it can promote colonic pseudo-obstruction.\n**C. Give a single dose of neostigmine today.** Neostigmine is indicated while colonic dilatation persists without cardiac contraindications, whereas his abdomen is soft and dilatation has resolved.\n**D. Resume docusate capsules twice daily.** Docusate sodium has no effect on colonic motility even at 300 mg/day and proved inferior to psyllium, leaving constipation undertreated.\n\nTrap: Magnesium citrate is tempting as a strong laxative to keep the colon empty, but it can promote the same pseudo-obstruction he has just recovered from.\n\nReference · Hazzard 8e, ch. 87, pp. 1362, 1375–1376.",
-    "ref": "Hazzard 8e, ch. 87, pp. 1362, 1375–1376",
+    "explanation": "**After successful decompression of acute colonic pseudo-obstruction, daily oral polyethylene glycol reduces recurrence. Neostigmine and tube decompression treat active dilation, which has now resolved.**\n\n**A. Intravenous neostigmine.** Neostigmine treats dilation that persists despite conservative care, with cardiac monitoring for bradycardia. It would be right if his cecum were still dilated, but his caliber is now normal.\n**B. Oral polyethylene glycol.** Normal caliber and resumed eating put him in the prevention phase after decompression, where daily polyethylene glycol lowers the chance of recurrence.\n**C. Rectal tube drainage.** A rectal tube belongs to the initial conservative care of active dilation. It would fit at presentation, but the dilation has resolved.\n**D. Manual rectal evacuation.** Manual removal treats a firm mass impacted in the rectum. It would be right if examination found impacted stool, but his problem was functional colonic dilation.\n\nTrap: Intravenous neostigmine is the familiar drug for colonic pseudo-obstruction, but it treats persistent dilation, and his has already resolved.\n\nReference · Hazzard 8e, ch. 87, pp. 1362 and 1376 and Naveed et al., Gastrointestinal Endoscopy 2020, PDF p. 5.",
+    "ref": "Hazzard 8e, ch. 87, pp. 1362 and 1376 and Naveed et al., Gastrointestinal Endoscopy 2020, PDF p. 5",
     "images": [],
     "topic": 12,
     "law": false,
@@ -161326,46 +161326,46 @@
     "sourceType": "Hazzard practice",
     "topics": [],
     "sourceChecked": {
-      "release": "v755",
-      "route": "fix78-harden",
+      "release": "practice-rewrite-A4",
+      "route": "practice-rewrite",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 87",
-      "locator": "ch. 87, pp. 1362, 1375–1376",
+      "locator": "Hazzard 8e, ch. 87, pp. 1362 and 1376 and Naveed et al., Gastrointestinal Endoscopy 2020, PDF p. 5",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-14T00:28:52+00:00"
+      "changedAt": "2026-12-16T02:21:19+00:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Start polyethylene glycol orally daily.** After decompression and electrolyte correction settle acute pseudo-obstruction, daily oral polyethylene glycol prevents recurrence requiring escalation."
+          "body": ". Intravenous neostigmine.** Neostigmine treats dilation that persists despite conservative care, with cardiac monitoring for bradycardia. It would be right if his cecum were still dilated, but his caliber is now normal."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Start magnesium citrate solution daily.** Magnesium citrate induces brisk catharsis with fluid and electrolyte losses and is avoided in older adults because it can promote colonic pseudo-obstruction."
+          "body": ". Oral polyethylene glycol.** Normal caliber and resumed eating put him in the prevention phase after decompression, where daily polyethylene glycol lowers the chance of recurrence."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Give a single dose of neostigmine today.** Neostigmine is indicated while colonic dilatation persists without cardiac contraindications, whereas his abdomen is soft and dilatation has resolved."
+          "body": ". Rectal tube drainage.** A rectal tube belongs to the initial conservative care of active dilation. It would fit at presentation, but the dilation has resolved."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Resume docusate capsules twice daily.** Docusate sodium has no effect on colonic motility even at 300 mg/day and proved inferior to psyllium, leaving constipation undertreated."
+          "body": ". Manual rectal evacuation.** Manual removal treats a firm mass impacted in the rectum. It would be right if examination found impacted stool, but his problem was functional colonic dilation."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Once the dilated colon of acute pseudo-obstruction has settled, polyethylene glycol lowers the chance of a recurrence that needs stronger treatment.**\n"
+        "text": "**After successful decompression of acute colonic pseudo-obstruction, daily oral polyethylene glycol reduces recurrence. Neostigmine and tube decompression treat active dilation, which has now resolved.**\n"
       },
       {
         "options": [
@@ -161388,7 +161388,7 @@
         ]
       },
       {
-        "text": "\nTrap: Magnesium citrate is tempting as a strong laxative to keep the colon empty, but it can promote the same pseudo-obstruction he has just recovered from.\n\nReference · Hazzard 8e, ch. 87, pp. 1362, 1375–1376."
+        "text": "\nTrap: Intravenous neostigmine is the familiar drug for colonic pseudo-obstruction, but it treats persistent dilation, and his has already resolved.\n\nReference · Hazzard 8e, ch. 87, pp. 1362 and 1376 and Naveed et al., Gastrointestinal Endoscopy 2020, PDF p. 5."
       }
     ],
     "content_changed": true
@@ -163061,20 +163061,20 @@
     "id": "mcq-72a136f4a9ba1ace859fd966",
     "sourceIndex": 1914,
     "kind": "practice",
-    "q": "An 82-year-old man with metastatic pancreatic cancer has lost 15% of his weight in 2 months and is about to start chemotherapy. Grip strength is 18 kg and gait speed 0.6 m/s. Which test estimates the muscle-mass component of a sarcopenia diagnosis?",
+    "q": "An 82-year-old man with sarcopenia and metastatic prostate cancer does chair rises and walking. A bone scan shows uptake in the right proximal femur and lumbar spine. Deep right thigh pain now starts as soon as he stands; leg strength and sensation are normal. Which change to his program takes priority pending urgent assessment?",
     "o": [
-      "Short Physical Performance Battery",
-      "Dual-energy x-ray absorptiometry",
-      "Five-repetition chair stand test",
-      "Timed Up and Go mobility test"
+      "Suspend spinal flexion",
+      "Suspend high-impact work",
+      "Suspend weight bearing",
+      "Suspend the whole program"
     ],
-    "c": 1,
+    "c": 2,
     "accepted": [
-      1
+      2
     ],
     "t": "Hazzard",
-    "explanation": "**Muscle mass in sarcopenia is estimated primarily by dual-energy x-ray absorptiometry, which has the widest evidence base and defines standard cutoffs.**\n\n**A. Short Physical Performance Battery.** The Short Physical Performance Battery combines gait speed, balance, and sit-to-stand to evaluate whole-body physical performance and severity rather than muscle mass.\n**B. Dual-energy x-ray absorptiometry.** Dual-energy x-ray absorptiometry measures appendicular lean mass adjusted for height, carries the widest evidence for cutoff definitions, and can assess bone mineral density simultaneously.\n**C. Five-repetition chair stand test.** The five-repetition chair-stand test serves as a proxy for muscle strength when no dynamometer is available, whereas his grip strength of 18 kg already falls below the 27 kg male cutoff.\n**D. Timed Up and Go mobility test.** The Timed Up and Go test measures physical performance (alongside his slow gait speed of 0.6 m/s, below the 0.8 m/s threshold) rather than skeletal muscle mass.\n\nTrap: The five-repetition chair-stand test tempts as a muscle test, yet it proxies muscle strength rather than measuring appendicular muscle mass.\n\nReference · Hazzard 8e, ch. 49, pp. 735–736.",
-    "ref": "Hazzard 8e, ch. 49, pp. 735–736",
+    "explanation": "**Pain that starts on loading a bone with metastatic uptake signals an impending pathological fracture. Weight bearing on that leg stops pending urgent imaging and orthopedic review.**\n\n**A. Suspend spinal flexion.** Loaded spinal flexion is restricted for a lumbar lesion with back pain on bending. His new pain is in the thigh on standing, so this would leave the femur loaded.\n**B. Suspend high-impact work.** Avoiding high-impact activity is the standing precaution for stable bone metastases. His pain starts with simple standing, a low-impact load, so this is not enough.\n**C. Suspend weight bearing.** Deep thigh pain as soon as he stands over a femoral lesion signals an impending fracture, so the leg is offloaded until radiographs and specialist review.\n**D. Suspend the whole program.** Stopping all exercise would be right with new leg weakness or numbness suggesting spinal cord compression. His strength and sensation are normal, so seated and upper-body work can continue.\n\nTrap: Suspend high-impact work is the usual bone metastasis precaution, but his pain starts on simply standing, which already loads the femur to the point of fracture risk.\n\nReference · Hazzard 8e, pp. 737, 824–825, 1416 and Campbell et al., JCO Oncology Practice 2022, Exercise Recommendation for People With Bone Metastases, recommendations 1 and 5.",
+    "ref": "Hazzard 8e, pp. 737, 824–825, 1416 and Campbell et al., JCO Oncology Practice 2022, Exercise Recommendation for People With Bone Metastases, recommendations 1 and 5",
     "images": [],
     "topic": 3,
     "law": false,
@@ -163085,46 +163085,46 @@
       47
     ],
     "sourceChecked": {
-      "release": "v750",
-      "route": "fix78-harden",
+      "release": "practice-rewrite-A4",
+      "route": "practice-rewrite",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 49",
-      "locator": "ch. 49, pp. 735–736",
+      "locator": "Hazzard 8e, pp. 737, 824–825, 1416 and Campbell et al., JCO Oncology Practice 2022, Exercise Recommendation for People With Bone Metastases, recommendations 1 and 5",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-14T00:04:00+00:00"
+      "changedAt": "2026-12-16T02:21:19+00:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Short Physical Performance Battery.** The Short Physical Performance Battery combines gait speed, balance, and sit-to-stand to evaluate whole-body physical performance and severity rather than muscle mass."
+          "body": ". Suspend spinal flexion.** Loaded spinal flexion is restricted for a lumbar lesion with back pain on bending. His new pain is in the thigh on standing, so this would leave the femur loaded."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Dual-energy x-ray absorptiometry.** Dual-energy x-ray absorptiometry measures appendicular lean mass adjusted for height, carries the widest evidence for cutoff definitions, and can assess bone mineral density simultaneously."
+          "body": ". Suspend high-impact work.** Avoiding high-impact activity is the standing precaution for stable bone metastases. His pain starts with simple standing, a low-impact load, so this is not enough."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Five-repetition chair stand test.** The five-repetition chair-stand test serves as a proxy for muscle strength when no dynamometer is available, whereas his grip strength of 18 kg already falls below the 27 kg male cutoff."
+          "body": ". Suspend weight bearing.** Deep thigh pain as soon as he stands over a femoral lesion signals an impending fracture, so the leg is offloaded until radiographs and specialist review."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Timed Up and Go mobility test.** The Timed Up and Go test measures physical performance (alongside his slow gait speed of 0.6 m/s, below the 0.8 m/s threshold) rather than skeletal muscle mass."
+          "body": ". Suspend the whole program.** Stopping all exercise would be right with new leg weakness or numbness suggesting spinal cord compression. His strength and sensation are normal, so seated and upper-body work can continue."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Muscle mass in sarcopenia is estimated primarily by dual-energy x-ray absorptiometry, which has the widest evidence base and defines standard cutoffs.**\n"
+        "text": "**Pain that starts on loading a bone with metastatic uptake signals an impending pathological fracture. Weight bearing on that leg stops pending urgent imaging and orthopedic review.**\n"
       },
       {
         "options": [
@@ -163147,7 +163147,7 @@
         ]
       },
       {
-        "text": "\nTrap: The five-repetition chair-stand test tempts as a muscle test, yet it proxies muscle strength rather than measuring appendicular muscle mass.\n\nReference · Hazzard 8e, ch. 49, pp. 735–736."
+        "text": "\nTrap: Suspend high-impact work is the usual bone metastasis precaution, but his pain starts on simply standing, which already loads the femur to the point of fracture risk.\n\nReference · Hazzard 8e, pp. 737, 824–825, 1416 and Campbell et al., JCO Oncology Practice 2022, Exercise Recommendation for People With Bone Metastases, recommendations 1 and 5."
       }
     ],
     "content_changed": true
@@ -261539,20 +261539,20 @@
     "id": "mcq-995c9f4b3aebdd750558e07c",
     "sourceIndex": 4825,
     "kind": "practice",
-    "q": "An 80-year-old man in the clinic has 1 bowel movement a day, as he always has, but his daughter says aging should bring fewer. He asks whether passing stool less often is a normal part of getting older. What should he be told?",
+    "q": "An 80-year-old man reports defecating only every 6 days, but his daughter, who lives with him, recalls him doing so several times each week. He cannot describe stool consistency or straining. Weight and blood counts are stable, colon screening is current, and abdominal and rectal examinations are normal. What is the next step?",
     "o": [
-      "Two or fewer bowel movements a week is normal in old age",
-      "Weekly frequency falls in step with self-reported constipation",
-      "Infrequent stools are the main reason for self-reported constipation",
-      "Weekly frequency is similar in older and younger adults"
+      "Start daily polyethylene glycol",
+      "Order abdominal radiography",
+      "Arrange a diagnostic colonoscopy",
+      "Keep a week-long bowel diary"
     ],
     "c": 3,
     "accepted": [
       3
     ],
     "t": "Hazzard",
-    "explanation": "**Bowel movement frequency does not change with age, and only 1% to 7% of younger and older people report two or fewer movements a week.**\n\n**A. Two or fewer bowel movements a week is normal in old age.** Two or fewer bowel movements a week are below the normal range and suggest slow-transit constipation rather than normal aging. Even among older adults complaining of constipation, fewer than 10% report two or fewer weekly movements.\n**B. Weekly frequency falls in step with self-reported constipation.** Self-reported constipation increases with age while weekly bowel frequency remains constant, showing that frequency and complaints do not move together.\n**C. Infrequent stools are the main reason for self-reported constipation.** Straining and hard stools drive self-reported constipation in 65% and 39% of older complainers rather than infrequent stools. More than 50% still move their bowels daily.\n**D. Weekly frequency is similar in older and younger adults.** Weekly bowel frequency is unchanged with age even after statistical adjustment for greater laxative use in older adults, making 1 daily bowel movement entirely normal.\n\nTrap: Two or fewer movements a week being normal is tempting as a common belief, but frequency does not change with age.\n\nReference · Hazzard 8e, ch. 87, p. 1355.",
-    "ref": "Hazzard 8e, ch. 87, p. 1355",
+    "explanation": "**When the reported stool pattern is unreliable, a prospective bowel diary comes before treatment or tests. A week of recorded passages, consistency and straining shows whether he is constipated at all, and of which type.**\n\n**A. Start daily polyethylene glycol.** An osmotic laxative is the usual first step once constipation is established. It would be right if he and his daughter agreed on infrequent hard stools, but their accounts conflict.\n**B. Order abdominal radiography.** A plain film helps when fecal loading is suspected despite an unhelpful rectal examination. His examinations are normal, so a film would not show how often he actually passes stool.\n**C. Arrange a diagnostic colonoscopy.** Colonoscopy is for alarm features such as weight loss, anemia or a new change in bowel habit. His weight and blood counts are stable and his screening is current.\n**D. Keep a week-long bowel diary.** His report of one movement in 6 days conflicts with his daughter's account, and he cannot describe stool form, so a contemporaneous record must establish the problem before treatment.\n\nTrap: Starting polyethylene glycol is the reflex for reported constipation, but his own report is contradicted by his daughter; treating an unconfirmed pattern risks loose stool and leakage.\n\nReference · Hazzard 8e, pp. 1355, 1363–1365, 1368 and Simrén et al., Current Gastroenterology Reports 2017, Functional constipation.",
+    "ref": "Hazzard 8e, pp. 1355, 1363–1365, 1368 and Simrén et al., Current Gastroenterology Reports 2017, Functional constipation",
     "images": [],
     "topic": 12,
     "law": false,
@@ -261566,34 +261566,34 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Two or fewer bowel movements a week is normal in old age.** Two or fewer bowel movements a week are below the normal range and suggest slow-transit constipation rather than normal aging. Even among older adults complaining of constipation, fewer than 10% report two or fewer weekly movements."
+          "body": ". Start daily polyethylene glycol.** An osmotic laxative is the usual first step once constipation is established. It would be right if he and his daughter agreed on infrequent hard stools, but their accounts conflict."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Weekly frequency falls in step with self-reported constipation.** Self-reported constipation increases with age while weekly bowel frequency remains constant, showing that frequency and complaints do not move together."
+          "body": ". Order abdominal radiography.** A plain film helps when fecal loading is suspected despite an unhelpful rectal examination. His examinations are normal, so a film would not show how often he actually passes stool."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Infrequent stools are the main reason for self-reported constipation.** Straining and hard stools drive self-reported constipation in 65% and 39% of older complainers rather than infrequent stools. More than 50% still move their bowels daily."
+          "body": ". Arrange a diagnostic colonoscopy.** Colonoscopy is for alarm features such as weight loss, anemia or a new change in bowel habit. His weight and blood counts are stable and his screening is current."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Weekly frequency is similar in older and younger adults.** Weekly bowel frequency is unchanged with age even after statistical adjustment for greater laxative use in older adults, making 1 daily bowel movement entirely normal."
+          "body": ". Keep a week-long bowel diary.** His report of one movement in 6 days conflicts with his daughter's account, and he cannot describe stool form, so a contemporaneous record must establish the problem before treatment."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Bowel movement frequency does not change with age, and only 1% to 7% of younger and older people report two or fewer movements a week.**\n"
+        "text": "**When the reported stool pattern is unreliable, a prospective bowel diary comes before treatment or tests. A week of recorded passages, consistency and straining shows whether he is constipated at all, and of which type.**\n"
       },
       {
         "options": [
@@ -261616,16 +261616,16 @@
         ]
       },
       {
-        "text": "\nTrap: Two or fewer movements a week being normal is tempting as a common belief, but frequency does not change with age.\n\nReference · Hazzard 8e, ch. 87, p. 1355."
+        "text": "\nTrap: Starting polyethylene glycol is the reflex for reported constipation, but his own report is contradicted by his daughter; treating an unconfirmed pattern risks loose stool and leakage.\n\nReference · Hazzard 8e, pp. 1355, 1363–1365, 1368 and Simrén et al., Current Gastroenterology Reports 2017, Functional constipation."
       }
     ],
     "sourceChecked": {
-      "release": "v755",
-      "route": "fix78-harden",
+      "release": "practice-rewrite-A4",
+      "route": "practice-rewrite",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 87",
-      "locator": "ch. 87, p. 1355",
+      "locator": "Hazzard 8e, pp. 1355, 1363–1365, 1368 and Simrén et al., Current Gastroenterology Reports 2017, Functional constipation",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-13T23:57:07+00:00"
+      "changedAt": "2026-12-16T02:21:19+00:00"
     },
     "content_changed": true
   },
@@ -509359,20 +509359,20 @@
     "id": "mcq-0af171c94d8cf5fc85b42dba",
     "sourceIndex": 7273,
     "kind": "practice",
-    "q": "An 83-year-old woman has had Alzheimer dementia for 3 years. Over the past 2 weeks she has become irritable, stopped visiting neighbors and lost her usual delight when her grandchildren arrive. These changes disrupt family care. She denies sadness. Her longstanding insomnia is unchanged, weight loss reflects documented swallowing difficulty and a spell of fatigue resolved 2 months ago. No delirium, drug effect or competing mood disorder is identified. How many symptoms count toward the provisional depression syndrome specific to Alzheimer disease?",
+    "q": "An 83-year-old woman with Alzheimer dementia has, for 3 weeks, been irritable and withdrawn and no longer enjoys family visits or her usual activities. She denies sadness. Attention is stable, medications are unchanged and medical assessment is unrevealing. Which diagnosis fits?",
     "o": [
-      "4 symptoms",
-      "2 symptoms",
-      "3 symptoms",
-      "5 symptoms"
+      "Apathy syndrome in Alzheimer disease",
+      "Delirium of the hypoactive subtype",
+      "Depression of Alzheimer disease",
+      "A major depressive episode"
     ],
     "c": 2,
     "accepted": [
       2
     ],
     "t": "Hazzard",
-    "explanation": "**Diminished pleasure, social withdrawal and irritability give three symptoms in the same 2 weeks. Loss of pleasure supplies the required mood feature despite absent sadness.**\n\n**A. 4 symptoms.** Longstanding sleep difficulty has not changed from baseline, and swallowing difficulty explains the weight loss.\n**B. 2 symptoms.** Requiring sadness overlooks the alternative core feature of reduced pleasure in social encounters.\n**C. 3 symptoms.** Reduced enjoyment qualifies alongside irritability and withdrawal even when she denies low mood.\n**D. 5 symptoms.** Fatigue outside the current fortnight cannot be added to symptoms that emerged together.\n\nTrap: Counting 4 symptoms by including insomnia overlooks the requirement for a change from prior functioning.\n\nReference · Hazzard 8e, Ch. 60, pp. 921, 923 and Schneider, Alzheimer’s and Dementia Guidelines and Tables, 2023, PMC10363282, section 17.",
-    "ref": "Hazzard 8e, Ch. 60, pp. 921, 923 and Schneider, Alzheimer’s and Dementia Guidelines and Tables, 2023, PMC10363282, section 17",
+    "explanation": "**In Alzheimer disease, depression needs at least 3 symptoms for 2 weeks, one of them depressed mood or reduced pleasure in social contact and activities. Her lost enjoyment supplies the core symptom although she denies sadness.**\n\n**A. Apathy syndrome in Alzheimer disease.** Apathy is loss of initiative and interest without the mood change. It would fit if she were simply passive, without irritability or lost pleasure in visits.\n**B. Delirium of the hypoactive subtype.** Hypoactive delirium is an acute disturbance of attention with a medical cause. It would fit if her attention fluctuated or a new drug or illness were found, but attention is stable and assessment unrevealing.\n**C. Depression of Alzheimer disease.** Lost pleasure, social withdrawal and irritability are 3 qualifying symptoms lasting 3 weeks, so she meets the dementia-specific criteria even without reported sadness.\n**D. A major depressive episode.** A major depressive episode needs 5 symptoms for 2 weeks, and irritability and withdrawal are not among them, so she has only 1. It would fit if she also had, for example, poor sleep, weight loss, guilt and slowing.\n\nTrap: Apathy syndrome in Alzheimer disease is the nearest miss because withdrawal looks like lost initiative, but her lost enjoyment and new irritability are mood symptoms that apathy does not explain.\n\nReference · Hazzard 8e, ch. 60, pp. 921, 923 and ch. 65, pp. 1010–1011. Olin et al., Am J Geriatr Psychiatry 2002, Provisional diagnostic criteria for depression of Alzheimer disease. Patient Health Questionnaire instruction manual, PDF p. 4.",
+    "ref": "Hazzard 8e, ch. 60, pp. 921, 923 and ch. 65, pp. 1010–1011. Olin et al., Am J Geriatr Psychiatry 2002, Provisional diagnostic criteria for depression of Alzheimer disease. Patient Health Questionnaire instruction manual, PDF p. 4",
     "images": [],
     "topic": 7,
     "law": false,
@@ -509380,43 +509380,46 @@
     "chapterTitle": "Behavioral Symptoms of Dementia and Psychoactive Drug Therapy",
     "sourceType": "Hazzard practice",
     "sourceChecked": {
-      "source": "Hazzard 8e and Schneider",
-      "locator": "Ch. 60, pp. 921, 923 and Schneider, Alzheimer’s and Dementia Guidelines and Tables, 2023, PMC10363282, section 17",
-      "outcome": "VERIFIED"
+      "release": "practice-rewrite-A4",
+      "route": "practice-rewrite",
+      "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 60",
+      "locator": "Hazzard 8e, ch. 60, pp. 921, 923 and ch. 65, pp. 1010–1011. Olin et al., Am J Geriatr Psychiatry 2002, Provisional diagnostic criteria for depression of Alzheimer disease. Patient Health Questionnaire instruction manual, PDF p. 4",
+      "outcome": "VERIFIED",
+      "changedAt": "2026-12-16T02:21:19+00:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". 4 symptoms.** Longstanding sleep difficulty has not changed from baseline, and swallowing difficulty explains the weight loss."
+          "body": ". Apathy syndrome in Alzheimer disease.** Apathy is loss of initiative and interest without the mood change. It would fit if she were simply passive, without irritability or lost pleasure in visits."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". 2 symptoms.** Requiring sadness overlooks the alternative core feature of reduced pleasure in social encounters."
+          "body": ". Delirium of the hypoactive subtype.** Hypoactive delirium is an acute disturbance of attention with a medical cause. It would fit if her attention fluctuated or a new drug or illness were found, but attention is stable and assessment unrevealing."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". 3 symptoms.** Reduced enjoyment qualifies alongside irritability and withdrawal even when she denies low mood."
+          "body": ". Depression of Alzheimer disease.** Lost pleasure, social withdrawal and irritability are 3 qualifying symptoms lasting 3 weeks, so she meets the dementia-specific criteria even without reported sadness."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". 5 symptoms.** Fatigue outside the current fortnight cannot be added to symptoms that emerged together."
+          "body": ". A major depressive episode.** A major depressive episode needs 5 symptoms for 2 weeks, and irritability and withdrawal are not among them, so she has only 1. It would fit if she also had, for example, poor sleep, weight loss, guilt and slowing."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Diminished pleasure, social withdrawal and irritability give three symptoms in the same 2 weeks. Loss of pleasure supplies the required mood feature despite absent sadness.**\n"
+        "text": "**In Alzheimer disease, depression needs at least 3 symptoms for 2 weeks, one of them depressed mood or reduced pleasure in social contact and activities. Her lost enjoyment supplies the core symptom although she denies sadness.**\n"
       },
       {
         "options": [
@@ -509439,9 +509442,10 @@
         ]
       },
       {
-        "text": "\nTrap: Counting 4 symptoms by including insomnia overlooks the requirement for a change from prior functioning.\n\nReference · Hazzard 8e, Ch. 60, pp. 921, 923 and Schneider, Alzheimer’s and Dementia Guidelines and Tables, 2023, PMC10363282, section 17."
+        "text": "\nTrap: Apathy syndrome in Alzheimer disease is the nearest miss because withdrawal looks like lost initiative, but her lost enjoyment and new irritability are mood symptoms that apathy does not explain.\n\nReference · Hazzard 8e, ch. 60, pp. 921, 923 and ch. 65, pp. 1010–1011. Olin et al., Am J Geriatr Psychiatry 2002, Provisional diagnostic criteria for depression of Alzheimer disease. Patient Health Questionnaire instruction manual, PDF p. 4."
       }
-    ]
+    ],
+    "content_changed": true
   },
   {
     "id": "mcq-cea88fa8dbef83e5cfb970fd",
@@ -510543,20 +510547,20 @@
     "id": "mcq-6552ce70d208a5a905621a72",
     "sourceIndex": 7286,
     "kind": "practice",
-    "q": "A 75-year-old woman with psychotic depression had little response to medication. She received 3 electroconvulsive treatments in her first inpatient week. Her delusions are starting to recede and she has tolerated treatment well. At transfer, her psychiatrist wants to reserve further appointments within both the usual acute frequency and total course length, with reassessment after each session. Which provisional schedule fits when the inpatient treatments are counted?",
+    "q": "A 79-year-old woman with severe depression has failed two adequate antidepressant trials and has lost 5 kg in a month, eating little. Her chart lists seizure therapy as ineffective, but she had two sessions before moving. She has no delusions. What is the next step?",
     "o": [
-      "Two times weekly for another five weeks",
-      "Three times weekly for three more weeks",
-      "Two times weekly for one more week",
-      "Four times weekly for one more week"
+      "Add lithium to her antidepressant",
+      "Switch to a third antidepressant",
+      "Add an antipsychotic to the regimen",
+      "Refer for electroconvulsive therapy"
     ],
-    "c": 1,
+    "c": 3,
     "accepted": [
-      1
+      3
     ],
     "t": "Hazzard",
-    "explanation": "**Three times weekly for three more weeks brings her to 12 treatments. The usual acute course comprises 6 to 12 treatments given 2 to 3 times weekly, adjusted to response and adverse effects.**\n\n**A. Two times weekly for another five weeks.** Ten more sessions would bring the total to 13, above the usual upper bound of 12 despite an appropriate frequency.\n**B. Three times weekly for three more weeks.** Nine more sessions bring the total to 12, within the usual 6 to 12 treatments at 2 to 3 times weekly.\n**C. Two times weekly for one more week.** The frequency fits, but adding two treatments brings her to five, below the usual lower bound of six.\n**D. Four times weekly for one more week.** The cumulative total of seven fits, but four times weekly exceeds the usual upper frequency of three times weekly.\n\nTrap: Two times weekly for another five weeks gives ten further appointments, but the three already delivered count toward the same acute course.\n\nKey note: Hazzard describes treatment three to six times weekly for 2 to 4 weeks. Current guidance instead describes two or three times weekly, usually for six to 12 treatments.\n\nReference · Hazzard 8e, Ch. 65, p. 1014 and American Psychiatric Association, What Is Electroconvulsive Therapy, 2026, What are the Steps Involved When Getting ECT.",
-    "ref": "Hazzard 8e, Ch. 65, p. 1014 and American Psychiatric Association, What Is Electroconvulsive Therapy, 2026, What are the Steps Involved When Getting ECT",
+    "explanation": "**Two sessions are far short of the usual 6 to 12-session acute course, so the earlier course was never an adequate trial. Severe depression with dangerous weight loss after two failed drug trials calls for electroconvulsive therapy.**\n\n**A. Add lithium to her antidepressant.** Lithium augmentation suits resistant depression when there is time for a slower response. It would be right if she were eating normally, but her rapid weight loss calls for a faster treatment.\n**B. Switch to a third antidepressant.** Switching to another antidepressant suits a single failed trial. She has already failed two adequate trials and needs a faster, more effective treatment.\n**C. Add an antipsychotic to the regimen.** Antipsychotic augmentation, like lithium, acts over weeks; an antipsychotic is first added when depression has psychotic features. It would be right if she had delusions, but she has none.\n**D. Refer for electroconvulsive therapy.** Her earlier course stopped after two sessions and proves nothing, and her severe depression with 5 kg lost in a month after two failed trials needs the fastest effective treatment.\n\nTrap: Augmenting with lithium is a standard next step after two failed antidepressants, but her 5 kg loss in a month makes the depression dangerous enough to need a rapid response.\n\nReference · Hazzard 8e, p. 1014, NICE NG222, recommendations 1.13.1–1.13.2 and 1.13.5 and Lam et al., Canadian Network for Mood and Anxiety Treatments 2023 update, Electroconvulsive therapy.",
+    "ref": "Hazzard 8e, p. 1014, NICE NG222, recommendations 1.13.1–1.13.2 and 1.13.5 and Lam et al., Canadian Network for Mood and Anxiety Treatments 2023 update, Electroconvulsive therapy",
     "images": [],
     "topic": 7,
     "law": false,
@@ -510564,43 +510568,46 @@
     "chapterTitle": "Major Depression",
     "sourceType": "Hazzard practice",
     "sourceChecked": {
-      "source": "Hazzard 8e and American Psychiatric Association",
-      "locator": "Ch. 65, p. 1014 and American Psychiatric Association, What Is Electroconvulsive Therapy, 2026, What are the Steps Involved When Getting ECT",
-      "outcome": "VERIFIED"
+      "release": "practice-rewrite-A4",
+      "route": "practice-rewrite",
+      "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 65",
+      "locator": "Hazzard 8e, p. 1014, NICE NG222, recommendations 1.13.1–1.13.2 and 1.13.5 and Lam et al., Canadian Network for Mood and Anxiety Treatments 2023 update, Electroconvulsive therapy",
+      "outcome": "VERIFIED",
+      "changedAt": "2026-12-16T02:21:19+00:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Two times weekly for another five weeks.** Ten more sessions would bring the total to 13, above the usual upper bound of 12 despite an appropriate frequency."
+          "body": ". Add lithium to her antidepressant.** Lithium augmentation suits resistant depression when there is time for a slower response. It would be right if she were eating normally, but her rapid weight loss calls for a faster treatment."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Three times weekly for three more weeks.** Nine more sessions bring the total to 12, within the usual 6 to 12 treatments at 2 to 3 times weekly."
+          "body": ". Switch to a third antidepressant.** Switching to another antidepressant suits a single failed trial. She has already failed two adequate trials and needs a faster, more effective treatment."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Two times weekly for one more week.** The frequency fits, but adding two treatments brings her to five, below the usual lower bound of six."
+          "body": ". Add an antipsychotic to the regimen.** Antipsychotic augmentation, like lithium, acts over weeks; an antipsychotic is first added when depression has psychotic features. It would be right if she had delusions, but she has none."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Four times weekly for one more week.** The cumulative total of seven fits, but four times weekly exceeds the usual upper frequency of three times weekly."
+          "body": ". Refer for electroconvulsive therapy.** Her earlier course stopped after two sessions and proves nothing, and her severe depression with 5 kg lost in a month after two failed trials needs the fastest effective treatment."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Three times weekly for three more weeks brings her to 12 treatments. The usual acute course comprises 6 to 12 treatments given 2 to 3 times weekly, adjusted to response and adverse effects.**\n"
+        "text": "**Two sessions are far short of the usual 6 to 12-session acute course, so the earlier course was never an adequate trial. Severe depression with dangerous weight loss after two failed drug trials calls for electroconvulsive therapy.**\n"
       },
       {
         "options": [
@@ -510623,9 +510630,10 @@
         ]
       },
       {
-        "text": "\nTrap: Two times weekly for another five weeks gives ten further appointments, but the three already delivered count toward the same acute course.\n\nKey note: Hazzard describes treatment three to six times weekly for 2 to 4 weeks. Current guidance instead describes two or three times weekly, usually for six to 12 treatments.\n\nReference · Hazzard 8e, Ch. 65, p. 1014 and American Psychiatric Association, What Is Electroconvulsive Therapy, 2026, What are the Steps Involved When Getting ECT."
+        "text": "\nTrap: Augmenting with lithium is a standard next step after two failed antidepressants, but her 5 kg loss in a month makes the depression dangerous enough to need a rapid response.\n\nReference · Hazzard 8e, p. 1014, NICE NG222, recommendations 1.13.1–1.13.2 and 1.13.5 and Lam et al., Canadian Network for Mood and Anxiety Treatments 2023 update, Electroconvulsive therapy."
       }
-    ]
+    ],
+    "content_changed": true
   },
   {
     "id": "mcq-44d79dcde76dfa086cc513c8",
@@ -543208,6 +543216,182 @@
     "sourceChecked": {
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 42",
       "locator": "Hazzard 8e, ch. 42, pp. 618 and 627 and ch. 55, p. 825. Montero-Odasso et al., Age and Ageing 2022, Gait and dual-task assessment. Izquierdo et al., Journal of Nutrition, Health and Aging 2025, sections 2.1, 2.2 and 4.1.4",
+      "outcome": "VERIFIED"
+    }
+  },
+  {
+    "id": "mcq-d57eb83bf016a04d4352491c",
+    "sourceIndex": 12138,
+    "kind": "practice",
+    "q": "A 77-year-old wheelchair user lost 8 kg during an illness. A hand's breadth separates each hip from the side guards, and his pelvis drifts to one side, with blanchable redness over that ischium. His cushion holds its set pressure without bottoming out, and he shifts his weight every 15 minutes. What is the next step?",
+    "o": [
+      "Switch to a narrower chair",
+      "Add tilt-in-space to the chair",
+      "Raise the cushion's inflation",
+      "Limit sitting to 1-hour periods"
+    ],
+    "c": 0,
+    "accepted": [
+      0
+    ],
+    "t": "Hazzard",
+    "explanation": "**A change in body size calls for refitting the seating. After an 8 kg loss, a seat too wide lets the pelvis drift sideways and concentrate load on one ischium.**\n\n**A. Switch to a narrower chair.** After an 8 kg loss, a hand's breadth beside each hip lets the pelvis drift and load one ischium, so a seat matched to his new width restores alignment.\n**B. Add tilt-in-space to the chair.** Tilt-in-space gives pressure relief to users who cannot shift their own weight. He shifts his weight every 15 minutes.\n**C. Raise the cushion's inflation.** More inflation fits a cushion that bottoms out on the hand check. His cushion holds its set pressure without bottoming out.\n**D. Limit sitting to 1-hour periods.** Limiting sitting time fits an established ischial pressure injury. His redness blanches, so no injury has formed yet.\n\nTrap: Raise the cushion's inflation tempts when ischial redness appears, but his cushion already holds its pressure; the chair no longer fits his smaller body.\n\nReference · Hazzard 8e, p. 684, Wound Healing Society guidelines 2023, section 1.9 and International Pressure Injury Guideline, 4th ed., Seating S2–S5.",
+    "ref": "Hazzard 8e, p. 684, Wound Healing Society guidelines 2023, section 1.9 and International Pressure Injury Guideline, 4th ed., Seating S2–S5",
+    "images": [],
+    "topic": 10,
+    "law": false,
+    "chapter": "46",
+    "chapterTitle": "Pressure Injuries",
+    "sourceType": "Hazzard practice",
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Switch to a narrower chair.** After an 8 kg loss, a hand's breadth beside each hip lets the pelvis drift and load one ischium, so a seat matched to his new width restores alignment."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Add tilt-in-space to the chair.** Tilt-in-space gives pressure relief to users who cannot shift their own weight. He shifts his weight every 15 minutes."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Raise the cushion's inflation.** More inflation fits a cushion that bottoms out on the hand check. His cushion holds its set pressure without bottoming out."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Limit sitting to 1-hour periods.** Limiting sitting time fits an established ischial pressure injury. His redness blanches, so no injury has formed yet."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**A change in body size calls for refitting the seating. After an 8 kg loss, a seat too wide lets the pelvis drift sideways and concentrate load on one ischium.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Raise the cushion's inflation tempts when ischial redness appears, but his cushion already holds its pressure; the chair no longer fits his smaller body.\n\nReference · Hazzard 8e, p. 684, Wound Healing Society guidelines 2023, section 1.9 and International Pressure Injury Guideline, 4th ed., Seating S2–S5."
+      }
+    ],
+    "sourceChecked": {
+      "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 46",
+      "locator": "Hazzard 8e, p. 684, Wound Healing Society guidelines 2023, section 1.9 and International Pressure Injury Guideline, 4th ed., Seating S2–S5",
+      "outcome": "VERIFIED"
+    }
+  },
+  {
+    "id": "mcq-f4f12ee003cab6e54ec1571c",
+    "sourceIndex": 12148,
+    "kind": "practice",
+    "q": "A 75-year-old woman with a deep ischial pressure injury takes oral supplements that meet her energy target, but protein is below 1.25 g/kg daily. During a febrile illness since discharge, her creatinine has doubled. What should come next?",
+    "o": [
+      "Raise protein to 1.5 g/kg daily",
+      "Raise energy to 35 kcal/kg daily",
+      "Repeat the kidney function tests",
+      "Check serum zinc before protein"
+    ],
+    "c": 2,
+    "accepted": [
+      2
+    ],
+    "t": "Hazzard",
+    "explanation": "**A pressure injury calls for 1.25 to 1.5 g/kg of protein daily, but kidney function determines whether that load is safe. A doubled creatinine is checked and its cause found before protein is raised.**\n\n**A. Raise protein to 1.5 g/kg daily.** The target suits a healing wound with stable kidney function. It would be right if her creatinine were at baseline, but it has doubled.\n**B. Raise energy to 35 kcal/kg daily.** Extra energy fits a patient below her energy target, because protein is then burned for fuel. She already meets her energy target.\n**C. Repeat the kidney function tests.** Her creatinine doubled during a febrile illness, so repeating creatinine and urea shows whether kidney function has recovered before the protein load rises.\n**D. Check serum zinc before protein.** Zinc is checked when deficiency is suspected, such as with dermatitis or poor taste. She has no such sign, and zinc says nothing about the safety of a protein load.\n\nTrap: Raising protein to 1.5 g/kg is tempting because her intake is below the wound-healing range, but her doubled creatinine must be reassessed first.\n\nReference · Hazzard 8e, ch. 46, pp. 685, 692. International Pressure Injury Guideline, 4th edition, Nutrition, Implementation considerations for supplementation. Wound Healing Society 2023 update, guidelines 2.1 and 2.4.",
+    "ref": "Hazzard 8e, ch. 46, pp. 685, 692. International Pressure Injury Guideline, 4th edition, Nutrition, Implementation considerations for supplementation. Wound Healing Society 2023 update, guidelines 2.1 and 2.4",
+    "images": [],
+    "topic": 10,
+    "law": false,
+    "chapter": "46",
+    "chapterTitle": "Pressure Injuries",
+    "sourceType": "Hazzard practice",
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Raise protein to 1.5 g/kg daily.** The target suits a healing wound with stable kidney function. It would be right if her creatinine were at baseline, but it has doubled."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Raise energy to 35 kcal/kg daily.** Extra energy fits a patient below her energy target, because protein is then burned for fuel. She already meets her energy target."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Repeat the kidney function tests.** Her creatinine doubled during a febrile illness, so repeating creatinine and urea shows whether kidney function has recovered before the protein load rises."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Check serum zinc before protein.** Zinc is checked when deficiency is suspected, such as with dermatitis or poor taste. She has no such sign, and zinc says nothing about the safety of a protein load."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**A pressure injury calls for 1.25 to 1.5 g/kg of protein daily, but kidney function determines whether that load is safe. A doubled creatinine is checked and its cause found before protein is raised.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Raising protein to 1.5 g/kg is tempting because her intake is below the wound-healing range, but her doubled creatinine must be reassessed first.\n\nReference · Hazzard 8e, ch. 46, pp. 685, 692. International Pressure Injury Guideline, 4th edition, Nutrition, Implementation considerations for supplementation. Wound Healing Society 2023 update, guidelines 2.1 and 2.4."
+      }
+    ],
+    "sourceChecked": {
+      "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 46",
+      "locator": "Hazzard 8e, ch. 46, pp. 685, 692. International Pressure Injury Guideline, 4th edition, Nutrition, Implementation considerations for supplementation. Wound Healing Society 2023 update, guidelines 2.1 and 2.4",
       "outcome": "VERIFIED"
     }
   }
