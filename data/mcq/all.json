@@ -483467,7 +483467,7 @@
     "id": "mcq-067b782148f32091ea2a73c0",
     "sourceIndex": 6985,
     "kind": "practice",
-    "q": "A 78-year-old man in the lung function laboratory reports difficulty breathing when flat. He has gained abdominal weight, his chest is clear and gas transfer is normal. On repeated measurements, forced vital capacity falls by 500 mL from a seated value of 2500 mL when he lies supine. The proportion exhaled in the first second is preserved in both positions. Which component of the respiratory system deserves targeted testing?",
+    "q": "A 78-year-old man reports breathlessness when lying flat. He has gained abdominal weight, his chest is clear and gas transfer is normal. Forced vital capacity falls by 500 mL from a seated 2500 mL when supine, with a preserved first-second fraction. Which component deserves targeted testing?",
     "o": [
       "Inspiratory muscle strength",
       "Pulmonary capillary reserve",
@@ -483488,9 +483488,12 @@
     "chapterTitle": "Respiratory System and Selected Pulmonary Disorders",
     "sourceType": "Hazzard practice",
     "sourceChecked": {
-      "source": "Hazzard 8e and Harrison 22e",
+      "release": "practice-laneC-6",
+      "route": "practice-laneC",
+      "source": "Hazzard 8e",
       "locator": "Ch. 80, pp. 1230, 1231 and Harrison 22e, p. 2207",
-      "outcome": "VERIFIED"
+      "outcome": "VERIFIED",
+      "changedAt": "2026-12-16T07:03:54+00:00"
     },
     "optionRationales": [
       [
@@ -483549,25 +483552,26 @@
       {
         "text": "\nTrap: Limited costal joint mobility might explain low volumes, but the usual fall on lying down is about 3% to 8%.\n\nReference · Hazzard 8e, Ch. 80, pp. 1230, 1231 and Harrison 22e, p. 2207."
       }
-    ]
+    ],
+    "content_changed": true
   },
   {
     "id": "mcq-6500b42a8365a4c34807214c",
     "sourceIndex": 6986,
     "kind": "practice",
-    "q": "An 81-year-old former smoker presents to the pulmonary clinic with breathlessness on hills and a clear chest on examination. The expiratory limb of the flow-volume loop is scooped. Forced vital capacity is 2.3 L, and the proportion exhaled in the first second is preserved. Body plethysmography shows a resting end-expiratory lung volume of 3.5 L, an expiratory reserve of 0.6 L and an inspiratory capacity of 1.7 L. The predicted total lung capacity is 5.2 L. Which mechanism best explains the low forced vital capacity?",
+    "q": "An 81-year-old former smoker breathless on hills has a scooped expiratory flow-volume loop. Forced vital capacity is 2.3 L with a preserved first-second fraction. Resting end-expiratory volume is 3.5 L, expiratory reserve 0.6 L and inspiratory capacity 1.7 L; predicted total capacity is 5.2 L. What explains the low vital capacity?",
     "o": [
       "Reduced thoracic expansion from skeletal aging",
+      "Airway obstruction masked by gas trapping",
       "Flow limitation in a fixed upper airway lesion",
-      "Restriction from interstitial scarring",
-      "Airway obstruction masked by gas trapping"
+      "Restriction from interstitial scarring"
     ],
-    "c": 3,
+    "c": 1,
     "accepted": [
-      3
+      1
     ],
     "t": "Hazzard",
-    "explanation": "**Air trapping reduces the volume available for forced expiration. Subtracting 0.6 L from 3.5 L leaves 2.9 L after maximal expiration.**\n\n**A. Reduced thoracic expansion from skeletal aging.** Chest wall stiffness can limit maximal inflation, but that volume is preserved in this patient.\n**B. Flow limitation in a fixed upper airway lesion.** A fixed narrowing tends to produce inspiratory or expiratory plateaus rather than this scooped contour.\n**C. Restriction from interstitial scarring.** True restriction requires a reduced total lung capacity, whereas his calculated capacity matches the predicted value.\n**D. Airway obstruction masked by gas trapping.** A high residual volume can reduce the denominator of the expiratory ratio enough to conceal obstruction.\n\nTrap: Restriction is tempting with a low forced vital capacity, but adding inspiratory capacity to the resting volume yields 5.2 L.\n\nReference · Hazzard 8e, Ch. 80, p. 1231 and Harrison 22e, pp. 2207, 2262.",
+    "explanation": "**Air trapping reduces the volume available for forced expiration. Subtracting 0.6 L from 3.5 L leaves 2.9 L after maximal expiration.**\n\n**A. Reduced thoracic expansion from skeletal aging.** Chest wall stiffness can limit maximal inflation, but that volume is preserved in this patient.\n**B. Airway obstruction masked by gas trapping.** A high residual volume can reduce the denominator of the expiratory ratio enough to conceal obstruction.\n**C. Flow limitation in a fixed upper airway lesion.** A fixed narrowing tends to produce inspiratory or expiratory plateaus rather than this scooped contour.\n**D. Restriction from interstitial scarring.** True restriction requires a reduced total lung capacity, whereas his calculated capacity matches the predicted value.\n\nTrap: Restriction is tempting with a low forced vital capacity, but adding inspiratory capacity to the resting volume yields 5.2 L.\n\nReference · Hazzard 8e, Ch. 80, p. 1231 and Harrison 22e, pp. 2207, 2262.",
     "ref": "Hazzard 8e, Ch. 80, p. 1231 and Harrison 22e, pp. 2207, 2262",
     "images": [],
     "topic": 72,
@@ -483576,9 +483580,12 @@
     "chapterTitle": "Respiratory System and Selected Pulmonary Disorders",
     "sourceType": "Hazzard practice",
     "sourceChecked": {
-      "source": "Hazzard 8e and Harrison 22e",
+      "release": "practice-laneC-6",
+      "route": "practice-laneC",
+      "source": "Hazzard 8e",
       "locator": "Ch. 80, p. 1231 and Harrison 22e, pp. 2207, 2262",
-      "outcome": "VERIFIED"
+      "outcome": "VERIFIED",
+      "changedAt": "2026-12-16T07:03:54+00:00"
     },
     "optionRationales": [
       [
@@ -483592,21 +483599,21 @@
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Flow limitation in a fixed upper airway lesion.** A fixed narrowing tends to produce inspiratory or expiratory plateaus rather than this scooped contour."
+          "body": ". Airway obstruction masked by gas trapping.** A high residual volume can reduce the denominator of the expiratory ratio enough to conceal obstruction."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Restriction from interstitial scarring.** True restriction requires a reduced total lung capacity, whereas his calculated capacity matches the predicted value."
+          "body": ". Flow limitation in a fixed upper airway lesion.** A fixed narrowing tends to produce inspiratory or expiratory plateaus rather than this scooped contour."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Airway obstruction masked by gas trapping.** A high residual volume can reduce the denominator of the expiratory ratio enough to conceal obstruction."
+          "body": ". Restriction from interstitial scarring.** True restriction requires a reduced total lung capacity, whereas his calculated capacity matches the predicted value."
         }
       ]
     ],
@@ -483637,7 +483644,8 @@
       {
         "text": "\nTrap: Restriction is tempting with a low forced vital capacity, but adding inspiratory capacity to the resting volume yields 5.2 L.\n\nReference · Hazzard 8e, Ch. 80, p. 1231 and Harrison 22e, pp. 2207, 2262."
       }
-    ]
+    ],
+    "content_changed": true
   },
   {
     "id": "mcq-82dfe27b41ae7c756d6e0cec",
@@ -483819,19 +483827,19 @@
     "id": "mcq-ae938939ee971c829e962b55",
     "sourceIndex": 6989,
     "kind": "practice",
-    "q": "An 83-year-old woman attending an osteoporosis clinic has lost 5 cm of height over several years. She has exertional breathlessness, a stooped posture and clear lungs. Serial measurements show falling total lung capacity with proportionate decreases in forced expiratory volume in the first second and forced vital capacity. Gas transfer remains appropriate for age. Which change has become dominant over the usual counterbalancing effect of reduced elastic recoil?",
+    "q": "An 83-year-old woman with osteoporosis has lost 5 cm of height and is breathless on exertion, with a stooped posture and clear lungs. Total lung capacity is falling, with proportionate falls in first-second volume and vital capacity and age-appropriate gas transfer. Which change now outweighs reduced elastic recoil?",
     "o": [
-      "A greater load on the expanding chest",
       "Progressive thickening of the bronchi",
       "Loss of the pulmonary vascular bed",
-      "More air left after forced expiration"
+      "More air left after forced expiration",
+      "A greater load on the expanding chest"
     ],
-    "c": 0,
+    "c": 3,
     "accepted": [
-      0
+      3
     ],
     "t": "Hazzard",
-    "explanation": "**Vertebral height loss and rib joint stiffness increase the work of expansion. The resulting reduction in maximal lung volume now predominates.**\n\n**A. A greater load on the expanding chest.** Loss of thoracic height and stiff rib articulations raise the force needed to expand the chest.\n**B. Progressive thickening of the bronchi.** Bronchial remodeling primarily alters expiratory flow rather than the dimensions of the thorax.\n**C. Loss of the pulmonary vascular bed.** Capillary loss would impair gas exchange more directly than it would limit maximal inflation.\n**D. More air left after forced expiration.** Air trapping can lower vital capacity but does not account for the reduction in maximal lung volume.\n\nTrap: More air left after forced expiration can explain falling vital capacity, but the additional fall in total capacity needs an explanation.\n\nReference · Hazzard 8e, Ch. 80, p. 1231.",
+    "explanation": "**Vertebral height loss and rib joint stiffness increase the work of expansion. The resulting reduction in maximal lung volume now predominates.**\n\n**A. Progressive thickening of the bronchi.** Bronchial remodeling primarily alters expiratory flow rather than the dimensions of the thorax.\n**B. Loss of the pulmonary vascular bed.** Capillary loss would impair gas exchange more directly than it would limit maximal inflation.\n**C. More air left after forced expiration.** Air trapping can lower vital capacity but does not account for the reduction in maximal lung volume.\n**D. A greater load on the expanding chest.** Loss of thoracic height and stiff rib articulations raise the force needed to expand the chest.\n\nTrap: More air left after forced expiration can explain falling vital capacity, but the additional fall in total capacity needs an explanation.\n\nReference · Hazzard 8e, Ch. 80, p. 1231.",
     "ref": "Hazzard 8e, Ch. 80, p. 1231",
     "images": [],
     "topic": 72,
@@ -483840,37 +483848,40 @@
     "chapterTitle": "Respiratory System and Selected Pulmonary Disorders",
     "sourceType": "Hazzard practice",
     "sourceChecked": {
+      "release": "practice-laneC-6",
+      "route": "practice-laneC",
       "source": "Hazzard 8e",
       "locator": "Ch. 80, p. 1231",
-      "outcome": "VERIFIED"
+      "outcome": "VERIFIED",
+      "changedAt": "2026-12-16T07:03:54+00:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". A greater load on the expanding chest.** Loss of thoracic height and stiff rib articulations raise the force needed to expand the chest."
-        }
-      ],
-      [
-        {
-          "prefix": "**",
-          "sourceLabel": "B",
           "body": ". Progressive thickening of the bronchi.** Bronchial remodeling primarily alters expiratory flow rather than the dimensions of the thorax."
         }
       ],
       [
         {
           "prefix": "**",
-          "sourceLabel": "C",
+          "sourceLabel": "B",
           "body": ". Loss of the pulmonary vascular bed.** Capillary loss would impair gas exchange more directly than it would limit maximal inflation."
         }
       ],
       [
         {
           "prefix": "**",
-          "sourceLabel": "D",
+          "sourceLabel": "C",
           "body": ". More air left after forced expiration.** Air trapping can lower vital capacity but does not account for the reduction in maximal lung volume."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". A greater load on the expanding chest.** Loss of thoracic height and stiff rib articulations raise the force needed to expand the chest."
         }
       ]
     ],
@@ -483901,7 +483912,8 @@
       {
         "text": "\nTrap: More air left after forced expiration can explain falling vital capacity, but the additional fall in total capacity needs an explanation.\n\nReference · Hazzard 8e, Ch. 80, p. 1231."
       }
-    ]
+    ],
+    "content_changed": true
   },
   {
     "id": "mcq-9ccce5d3c50c709719031840",
@@ -580556,6 +580568,1502 @@
     "sourceChecked": {
       "source": "Hazzard 8e",
       "locator": "ch. 45, p. 675",
+      "outcome": "VERIFIED"
+    }
+  },
+  {
+    "id": "mcq-ece7ef5ed3e7fd552372ff30",
+    "sourceIndex": 30105,
+    "kind": "practice",
+    "q": "A 79-year-old retired farmer has dozens of rough, gritty, scaly papules across his bald scalp, none thickened or indurated. He lives alone and can apply creams. Which treatment suits these lesions?",
+    "o": [
+      "Cryotherapy to each separate lesion",
+      "Biopsy of every lesion before treating",
+      "Topical fluorouracil to the whole area",
+      "Mohs surgery of the largest lesion"
+    ],
+    "c": 2,
+    "accepted": [
+      2
+    ],
+    "t": "Hazzard",
+    "explanation": "**Topical fluorouracil or imiquimod treats large areas with multiple actinic keratoses where localized cryotherapy is impractical. Cryotherapy is the gold standard for isolated lesions.**\n\n**A. Cryotherapy to each separate lesion.** Cryotherapy is the gold standard for isolated keratoses but impractical across dozens of lesions.\n**B. Biopsy of every lesion before treating.** Actinic keratoses are diagnosed clinically and need biopsy when thick, indurated or unresponsive to treatment.\n**C. Topical fluorouracil to the whole area.** Dozens of keratoses over the scalp call for field treatment, and fluorouracil is thought more effective than imiquimod.\n**D. Mohs surgery of the largest lesion.** Mohs surgery is reserved for high-risk keratinocyte carcinomas, not precancerous keratoses.\n\nTrap: Cryotherapy to each separate lesion is the standard for single keratoses, but dozens of lesions call for field therapy.\n\nReference · Hazzard 8e, ch. 93, pp. 1457 and 1460–1461.",
+    "ref": "Hazzard 8e, ch. 93, pp. 1457 and 1460–1461",
+    "images": [],
+    "topic": 74,
+    "law": false,
+    "chapter": "93",
+    "chapterTitle": "Skin Cancer",
+    "sourceType": "Hazzard practice",
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Cryotherapy to each separate lesion.** Cryotherapy is the gold standard for isolated keratoses but impractical across dozens of lesions."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Biopsy of every lesion before treating.** Actinic keratoses are diagnosed clinically and need biopsy when thick, indurated or unresponsive to treatment."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Topical fluorouracil to the whole area.** Dozens of keratoses over the scalp call for field treatment, and fluorouracil is thought more effective than imiquimod."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Mohs surgery of the largest lesion.** Mohs surgery is reserved for high-risk keratinocyte carcinomas, not precancerous keratoses."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**Topical fluorouracil or imiquimod treats large areas with multiple actinic keratoses where localized cryotherapy is impractical. Cryotherapy is the gold standard for isolated lesions.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Cryotherapy to each separate lesion is the standard for single keratoses, but dozens of lesions call for field therapy.\n\nReference · Hazzard 8e, ch. 93, pp. 1457 and 1460–1461."
+      }
+    ],
+    "sourceChecked": {
+      "source": "Hazzard 8e",
+      "locator": "ch. 93, pp. 1457 and 1460–1461",
+      "outcome": "VERIFIED"
+    }
+  },
+  {
+    "id": "mcq-9688671233a178e51dff13a2",
+    "sourceIndex": 30106,
+    "kind": "practice",
+    "q": "An 82-year-old woman has a 9 mm thick, indurated, crusted scaly lesion on the back of her hand among several flat keratoses. It has not cleared after two cryotherapy sessions. What should be done next?",
+    "o": [
+      "A third freeze-thaw cycle",
+      "Topical fluorouracil for 4 weeks",
+      "Biopsy to exclude carcinoma",
+      "Emollients and review in a year"
+    ],
+    "c": 2,
+    "accepted": [
+      2
+    ],
+    "t": "Hazzard",
+    "explanation": "**Actinic keratoses do not need biopsy, but a thick, indurated or treatment-resistant lesion should be biopsied to exclude keratinocyte carcinoma.**\n\n**A. A third freeze-thaw cycle.** Repeating cryotherapy ignores induration and treatment failure, which require a biopsy first.\n**B. Topical fluorouracil for 4 weeks.** Field therapy suits multiple flat keratoses, not an indurated lesion suspicious for carcinoma.\n**C. Biopsy to exclude carcinoma.** Thickness, induration and failure of cryotherapy are the features that call for biopsy to rule out keratinocyte carcinoma.\n**D. Emollients and review in a year.** Delay is unsafe, because squamous cell carcinoma, unlike a keratosis, can metastasize.\n\nTrap: A third freeze-thaw cycle seems a small step, but a thick lesion that resists treatment needs a biopsy.\n\nReference · Hazzard 8e, ch. 93, pp. 1457–1458.",
+    "ref": "Hazzard 8e, ch. 93, pp. 1457–1458",
+    "images": [],
+    "topic": 74,
+    "law": false,
+    "chapter": "93",
+    "chapterTitle": "Skin Cancer",
+    "sourceType": "Hazzard practice",
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". A third freeze-thaw cycle.** Repeating cryotherapy ignores induration and treatment failure, which require a biopsy first."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Topical fluorouracil for 4 weeks.** Field therapy suits multiple flat keratoses, not an indurated lesion suspicious for carcinoma."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Biopsy to exclude carcinoma.** Thickness, induration and failure of cryotherapy are the features that call for biopsy to rule out keratinocyte carcinoma."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Emollients and review in a year.** Delay is unsafe, because squamous cell carcinoma, unlike a keratosis, can metastasize."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**Actinic keratoses do not need biopsy, but a thick, indurated or treatment-resistant lesion should be biopsied to exclude keratinocyte carcinoma.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: A third freeze-thaw cycle seems a small step, but a thick lesion that resists treatment needs a biopsy.\n\nReference · Hazzard 8e, ch. 93, pp. 1457–1458."
+      }
+    ],
+    "sourceChecked": {
+      "source": "Hazzard 8e",
+      "locator": "ch. 93, pp. 1457–1458",
+      "outcome": "VERIFIED"
+    }
+  },
+  {
+    "id": "mcq-1e20f142e772ce8c1d16bad8",
+    "sourceIndex": 30107,
+    "kind": "practice",
+    "q": "A 78-year-old woman has a biopsy-proven nodular basal cell carcinoma measuring 7 mm on the side of her nose. She is otherwise healthy and wants definitive treatment. Which treatment is most appropriate?",
+    "o": [
+      "Mohs micrographic surgery",
+      "Topical imiquimod cream",
+      "Cryotherapy with liquid nitrogen",
+      "Electrodessication and curettage"
+    ],
+    "c": 0,
+    "accepted": [
+      0
+    ],
+    "t": "Hazzard",
+    "explanation": "**On the mask area of the face, a basal cell carcinoma larger than 5 mm is high risk. High-risk lesions are treated with Mohs surgery or excision with comprehensive margin control.**\n\n**A. Mohs micrographic surgery.** Her 7 mm nasal tumor exceeds the 5 mm high-risk size for the mask area, so margin-controlled Mohs surgery is preferred.\n**B. Topical imiquimod cream.** Topical imiquimod is used for select low-risk superficial basal cell carcinomas, not a high-risk nodular tumor.\n**C. Cryotherapy with liquid nitrogen.** Cryotherapy controls low-risk lesions, and control rates fall precipitously for high-risk tumors.\n**D. Electrodessication and curettage.** Curettage suits low-risk cancers in low-risk areas, whereas the nose is a high-risk location.\n\nTrap: Electrodessication and curettage is quick and effective for many basal cell carcinomas, but not on the high-risk nose.\n\nReference · Hazzard 8e, ch. 93, pp. 1460–1461, Table 93-2.",
+    "ref": "Hazzard 8e, ch. 93, pp. 1460–1461, Table 93-2",
+    "images": [],
+    "topic": 74,
+    "law": false,
+    "chapter": "93",
+    "chapterTitle": "Skin Cancer",
+    "sourceType": "Hazzard practice",
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Mohs micrographic surgery.** Her 7 mm nasal tumor exceeds the 5 mm high-risk size for the mask area, so margin-controlled Mohs surgery is preferred."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Topical imiquimod cream.** Topical imiquimod is used for select low-risk superficial basal cell carcinomas, not a high-risk nodular tumor."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Cryotherapy with liquid nitrogen.** Cryotherapy controls low-risk lesions, and control rates fall precipitously for high-risk tumors."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Electrodessication and curettage.** Curettage suits low-risk cancers in low-risk areas, whereas the nose is a high-risk location."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**On the mask area of the face, a basal cell carcinoma larger than 5 mm is high risk. High-risk lesions are treated with Mohs surgery or excision with comprehensive margin control.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Electrodessication and curettage is quick and effective for many basal cell carcinomas, but not on the high-risk nose.\n\nReference · Hazzard 8e, ch. 93, pp. 1460–1461, Table 93-2."
+      }
+    ],
+    "sourceChecked": {
+      "source": "Hazzard 8e",
+      "locator": "ch. 93, pp. 1460–1461, Table 93-2",
+      "outcome": "VERIFIED"
+    }
+  },
+  {
+    "id": "mcq-be362aea14cc4be68cd6ec99",
+    "sourceIndex": 30108,
+    "kind": "practice",
+    "q": "A 70-year-old man had a kidney transplant 12 years ago and takes three immunosuppressive drugs. He has darker skin and asks about skin cancer surveillance. Which statement applies to him?",
+    "o": [
+      "His drug burden raises his cancer risk",
+      "Darker skin makes skin cancer unlikely",
+      "Checks can be limited to exposed skin",
+      "Basal cell is his most common cancer"
+    ],
+    "c": 0,
+    "accepted": [
+      0
+    ],
+    "t": "Hazzard",
+    "explanation": "**Squamous cell carcinoma in transplant recipients rises with the intensity of immunosuppression. Recipients with skin of color often develop it on non-sun-exposed sites.**\n\n**A. His drug burden raises his cancer risk.** Cutaneous squamous cell carcinoma in transplant recipients rises with the number of immunosuppressive agents.\n**B. Darker skin makes skin cancer unlikely.** Transplant patients with skin of color also develop squamous cell carcinoma at high rates.\n**C. Checks can be limited to exposed skin.** Their lesions are more likely on non-sun-exposed sites, so a careful full skin examination is needed.\n**D. Basal cell is his most common cancer.** Squamous cell carcinoma is the commonest skin cancer in immunosuppressed organ transplant recipients.\n\nTrap: Darker skin makes skin cancer unlikely holds for the general population, but transplant recipients with skin of color still develop it at high rates.\n\nReference · Hazzard 8e, ch. 93, p. 1459.",
+    "ref": "Hazzard 8e, ch. 93, p. 1459",
+    "images": [],
+    "topic": 74,
+    "law": false,
+    "chapter": "93",
+    "chapterTitle": "Skin Cancer",
+    "sourceType": "Hazzard practice",
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". His drug burden raises his cancer risk.** Cutaneous squamous cell carcinoma in transplant recipients rises with the number of immunosuppressive agents."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Darker skin makes skin cancer unlikely.** Transplant patients with skin of color also develop squamous cell carcinoma at high rates."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Checks can be limited to exposed skin.** Their lesions are more likely on non-sun-exposed sites, so a careful full skin examination is needed."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Basal cell is his most common cancer.** Squamous cell carcinoma is the commonest skin cancer in immunosuppressed organ transplant recipients."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**Squamous cell carcinoma in transplant recipients rises with the intensity of immunosuppression. Recipients with skin of color often develop it on non-sun-exposed sites.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Darker skin makes skin cancer unlikely holds for the general population, but transplant recipients with skin of color still develop it at high rates.\n\nReference · Hazzard 8e, ch. 93, p. 1459."
+      }
+    ],
+    "sourceChecked": {
+      "source": "Hazzard 8e",
+      "locator": "ch. 93, p. 1459",
+      "outcome": "VERIFIED"
+    }
+  },
+  {
+    "id": "mcq-ba3a2df93a9016ee461f1166",
+    "sourceIndex": 30109,
+    "kind": "practice",
+    "q": "A 76-year-old man has a flesh-colored nodule with a central keratin-filled crater on his forearm that appeared and grew rapidly over 5 weeks. A biopsy suggests keratoacanthoma. What is the recommended management?",
+    "o": [
+      "Observation for involution",
+      "Topical imiquimod for 16 weeks",
+      "Liquid nitrogen cryotherapy",
+      "Excision of the lesion"
+    ],
+    "c": 3,
+    "accepted": [
+      3
+    ],
+    "t": "Hazzard",
+    "explanation": "**Keratoacanthoma grows rapidly over 4 to 6 weeks. Excision is often recommended because its course is difficult to predict.**\n\n**A. Observation for involution.** Spontaneous involution can occur, but the course is hard to predict, so waiting is not advised.\n**B. Topical imiquimod for 16 weeks.** Imiquimod regimens of 16 weeks treat actinic keratoses, not a rapidly growing keratoacanthoma.\n**C. Liquid nitrogen cryotherapy.** Cryotherapy is the gold standard for isolated actinic keratoses rather than a rapidly growing nodule of this subtype.\n**D. Excision of the lesion.** Although some keratoacanthomas involute, excision is advised because their clinical course is unpredictable.\n\nTrap: Observation for involution is tempting because some regress, but the course cannot be predicted, so excision is advised.\n\nReference · Hazzard 8e, ch. 93, pp. 1459–1461.",
+    "ref": "Hazzard 8e, ch. 93, pp. 1459–1461",
+    "images": [],
+    "topic": 74,
+    "law": false,
+    "chapter": "93",
+    "chapterTitle": "Skin Cancer",
+    "sourceType": "Hazzard practice",
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Observation for involution.** Spontaneous involution can occur, but the course is hard to predict, so waiting is not advised."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Topical imiquimod for 16 weeks.** Imiquimod regimens of 16 weeks treat actinic keratoses, not a rapidly growing keratoacanthoma."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Liquid nitrogen cryotherapy.** Cryotherapy is the gold standard for isolated actinic keratoses rather than a rapidly growing nodule of this subtype."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Excision of the lesion.** Although some keratoacanthomas involute, excision is advised because their clinical course is unpredictable."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**Keratoacanthoma grows rapidly over 4 to 6 weeks. Excision is often recommended because its course is difficult to predict.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Observation for involution is tempting because some regress, but the course cannot be predicted, so excision is advised.\n\nReference · Hazzard 8e, ch. 93, pp. 1459–1461."
+      }
+    ],
+    "sourceChecked": {
+      "source": "Hazzard 8e",
+      "locator": "ch. 93, pp. 1459–1461",
+      "outcome": "VERIFIED"
+    }
+  },
+  {
+    "id": "mcq-2bed66a9f4bd0f30edcd5889",
+    "sourceIndex": 30110,
+    "kind": "practice",
+    "q": "A 91-year-old woman with heart failure has a biopsy-proven squamous cell carcinoma on her lower lip. Surgery would leave a poor functional result, and her daughter can bring her to appointments once a week. Which treatment plan fits?",
+    "o": [
+      "Daily radiation for 4 to 5 weeks",
+      "Hypofractionated radiation once a week",
+      "Wide surgical excision of the lip",
+      "Topical fluorouracil once daily for 4 weeks"
+    ],
+    "c": 1,
+    "accepted": [
+      1
+    ],
+    "t": "Hazzard",
+    "explanation": "**Radiation is used when surgery would give a poor functional outcome. Hypofractionation suits older adults and can be given on alternating days or even once a week.**\n\n**A. Daily radiation for 4 to 5 weeks.** Daily courses of 4 to 5 weeks are used in younger patients to limit late effects, which matter less in older adults.\n**B. Hypofractionated radiation once a week.** Hypofractionated treatment reduces visits for frail patients and can be given weekly, fitting her caregiver's availability.\n**C. Wide surgical excision of the lip.** Surgery here would give a poor functional result, which is when radiation is preferred.\n**D. Topical fluorouracil once daily for 4 weeks.** Topical fluorouracil is used off-label for squamous cell carcinoma in situ, not for invasive tumors.\n\nTrap: Daily radiation for 4 to 5 weeks is the standard young-adult schedule, but older adults are treated with fewer, larger fractions.\n\nReference · Hazzard 8e, ch. 93, p. 1461.",
+    "ref": "Hazzard 8e, ch. 93, p. 1461",
+    "images": [],
+    "topic": 74,
+    "law": false,
+    "chapter": "93",
+    "chapterTitle": "Skin Cancer",
+    "sourceType": "Hazzard practice",
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Daily radiation for 4 to 5 weeks.** Daily courses of 4 to 5 weeks are used in younger patients to limit late effects, which matter less in older adults."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Hypofractionated radiation once a week.** Hypofractionated treatment reduces visits for frail patients and can be given weekly, fitting her caregiver's availability."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Wide surgical excision of the lip.** Surgery here would give a poor functional result, which is when radiation is preferred."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Topical fluorouracil once daily for 4 weeks.** Topical fluorouracil is used off-label for squamous cell carcinoma in situ, not for invasive tumors."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**Radiation is used when surgery would give a poor functional outcome. Hypofractionation suits older adults and can be given on alternating days or even once a week.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Daily radiation for 4 to 5 weeks is the standard young-adult schedule, but older adults are treated with fewer, larger fractions.\n\nReference · Hazzard 8e, ch. 93, p. 1461."
+      }
+    ],
+    "sourceChecked": {
+      "source": "Hazzard 8e",
+      "locator": "ch. 93, p. 1461",
+      "outcome": "VERIFIED"
+    }
+  },
+  {
+    "id": "mcq-0257a339bb0b5542b5eaab3d",
+    "sourceIndex": 30111,
+    "kind": "practice",
+    "q": "An 80-year-old man had a basal cell carcinoma excised with clear margins 1 year ago and has had squamous cell carcinoma before. He asks how often his skin should be checked. What should be advised?",
+    "o": [
+      "No checks unless the scar changes",
+      "A full skin check once a year",
+      "A check every 5 years for recurrence",
+      "Monthly visits for the first year"
+    ],
+    "c": 1,
+    "accepted": [
+      1
+    ],
+    "t": "Hazzard",
+    "explanation": "**The risk of a new primary skin cancer exceeds that of recurrence or metastasis. A skin check once a year is generally advised.**\n\n**A. No checks unless the scar changes.** New primary cancers can arise anywhere on sun-damaged skin, not only at the scar.\n**B. A full skin check once a year.** Yearly full skin examination covers the high risk of new primary tumors as well as late recurrence.\n**C. A check every 5 years for recurrence.** Recurrences often appear 5 years or more after treatment, but new primaries arise sooner and need yearly review.\n**D. Monthly visits for the first year.** Monthly visits exceed the generally advised yearly skin check.\n\nTrap: No checks unless the scar changes focuses on recurrence, but new primary cancers are the larger risk.\n\nReference · Hazzard 8e, ch. 93, p. 1458.",
+    "ref": "Hazzard 8e, ch. 93, p. 1458",
+    "images": [],
+    "topic": 74,
+    "law": false,
+    "chapter": "93",
+    "chapterTitle": "Skin Cancer",
+    "sourceType": "Hazzard practice",
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". No checks unless the scar changes.** New primary cancers can arise anywhere on sun-damaged skin, not only at the scar."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". A full skin check once a year.** Yearly full skin examination covers the high risk of new primary tumors as well as late recurrence."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". A check every 5 years for recurrence.** Recurrences often appear 5 years or more after treatment, but new primaries arise sooner and need yearly review."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Monthly visits for the first year.** Monthly visits exceed the generally advised yearly skin check."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**The risk of a new primary skin cancer exceeds that of recurrence or metastasis. A skin check once a year is generally advised.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: No checks unless the scar changes focuses on recurrence, but new primary cancers are the larger risk.\n\nReference · Hazzard 8e, ch. 93, p. 1458."
+      }
+    ],
+    "sourceChecked": {
+      "source": "Hazzard 8e",
+      "locator": "ch. 93, p. 1458",
+      "outcome": "VERIFIED"
+    }
+  },
+  {
+    "id": "mcq-13f30c54ab63d49ea532db5b",
+    "sourceIndex": 30112,
+    "kind": "practice",
+    "q": "An 82-year-old never-smoker without symptoms has spirometry before cataract surgery. The first-second volume to vital capacity ratio is 0.68, with a Z-score of −1.1, and total lung capacity is normal. The report suggests chronic obstructive pulmonary disease. How should the ratio be interpreted?",
+    "o": [
+      "Mild chronic obstructive disease",
+      "Early restrictive lung disease",
+      "Age-related airflow limitation",
+      "Asthma that needs inhaled steroids"
+    ],
+    "c": 2,
+    "accepted": [
+      2
+    ],
+    "t": "Hazzard",
+    "explanation": "**A ratio below 0.70 is often seen in healthy older never-smokers. Obstruction is defined by a Z-score below minus 1.64, which hers does not reach.**\n\n**A. Mild chronic obstructive disease.** The fixed ratio of 0.70 does not distinguish age-related airflow limitation from disease-related obstruction.\n**B. Early restrictive lung disease.** Total lung capacity stays relatively constant with aging, and hers is normal, so there is no restriction.\n**C. Age-related airflow limitation.** Her ratio of 0.68 with a Z-score of −1.1 lies above minus 1.64, so it reflects age-related airflow limitation.\n**D. Asthma that needs inhaled steroids.** A reduced ratio that is normal for age is not associated with respiratory symptoms, and she has none.\n\nTrap: Mild chronic obstructive disease follows the report, but a ratio of 0.68 is common in healthy never-smokers over 65.\n\nReference · Hazzard 8e, ch. 80, p. 1231; ch. 81, pp. 1236 and 1243.",
+    "ref": "Hazzard 8e, ch. 80, p. 1231; ch. 81, pp. 1236 and 1243",
+    "images": [],
+    "topic": 72,
+    "law": false,
+    "chapter": "80",
+    "chapterTitle": "Respiratory System and Selected Pulmonary Disorders",
+    "sourceType": "Hazzard practice",
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Mild chronic obstructive disease.** The fixed ratio of 0.70 does not distinguish age-related airflow limitation from disease-related obstruction."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Early restrictive lung disease.** Total lung capacity stays relatively constant with aging, and hers is normal, so there is no restriction."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Age-related airflow limitation.** Her ratio of 0.68 with a Z-score of −1.1 lies above minus 1.64, so it reflects age-related airflow limitation."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Asthma that needs inhaled steroids.** A reduced ratio that is normal for age is not associated with respiratory symptoms, and she has none."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**A ratio below 0.70 is often seen in healthy older never-smokers. Obstruction is defined by a Z-score below minus 1.64, which hers does not reach.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Mild chronic obstructive disease follows the report, but a ratio of 0.68 is common in healthy never-smokers over 65.\n\nReference · Hazzard 8e, ch. 80, p. 1231; ch. 81, pp. 1236 and 1243."
+      }
+    ],
+    "sourceChecked": {
+      "source": "Hazzard 8e",
+      "locator": "ch. 80, p. 1231; ch. 81, pp. 1236 and 1243",
+      "outcome": "VERIFIED"
+    }
+  },
+  {
+    "id": "mcq-1aa1c72fb1e52f02bb95e515",
+    "sourceIndex": 30113,
+    "kind": "practice",
+    "q": "An 85-year-old man with good exercise tolerance has lung function tests for a research study; he has never smoked. Spirometry and total lung capacity are normal for age, and diffusing capacity is mildly below young-adult values. There are no crackles. What best explains the low diffusing capacity?",
+    "o": [
+      "Early idiopathic pulmonary fibrosis",
+      "Loss of capillaries with aging",
+      "Weakness of the aging diaphragm",
+      "Loss of lung elastic recoil"
+    ],
+    "c": 1,
+    "accepted": [
+      1
+    ],
+    "t": "Hazzard",
+    "explanation": "**Diffusing capacity declines with aging because capillaries are lost and apical overinflation mismatches ventilation with basal perfusion.**\n\n**A. Early idiopathic pulmonary fibrosis.** Fibrosis would reduce total lung capacity as well as gas transfer, and he has normal capacity without crackles.\n**B. Loss of capillaries with aging.** Capillary destruction and ventilation-perfusion mismatch accumulate with age and lower diffusing capacity.\n**C. Weakness of the aging diaphragm.** Diaphragm weakness reduces maximal inspiration and vital capacity rather than gas transfer.\n**D. Loss of lung elastic recoil.** Loss of elastic recoil traps air and lowers vital capacity, while gas transfer falls through capillary loss.\n\nTrap: Early idiopathic pulmonary fibrosis worries clinicians, but normal lung capacity and no crackles fit age-related decline in gas transfer.\n\nReference · Hazzard 8e, ch. 80, p. 1231.",
+    "ref": "Hazzard 8e, ch. 80, p. 1231",
+    "images": [],
+    "topic": 72,
+    "law": false,
+    "chapter": "80",
+    "chapterTitle": "Respiratory System and Selected Pulmonary Disorders",
+    "sourceType": "Hazzard practice",
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Early idiopathic pulmonary fibrosis.** Fibrosis would reduce total lung capacity as well as gas transfer, and he has normal capacity without crackles."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Loss of capillaries with aging.** Capillary destruction and ventilation-perfusion mismatch accumulate with age and lower diffusing capacity."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Weakness of the aging diaphragm.** Diaphragm weakness reduces maximal inspiration and vital capacity rather than gas transfer."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Loss of lung elastic recoil.** Loss of elastic recoil traps air and lowers vital capacity, while gas transfer falls through capillary loss."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**Diffusing capacity declines with aging because capillaries are lost and apical overinflation mismatches ventilation with basal perfusion.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Early idiopathic pulmonary fibrosis worries clinicians, but normal lung capacity and no crackles fit age-related decline in gas transfer.\n\nReference · Hazzard 8e, ch. 80, p. 1231."
+      }
+    ],
+    "sourceChecked": {
+      "source": "Hazzard 8e",
+      "locator": "ch. 80, p. 1231",
+      "outcome": "VERIFIED"
+    }
+  },
+  {
+    "id": "mcq-a6230b4b327051be74bbb3d4",
+    "sourceIndex": 30114,
+    "kind": "practice",
+    "q": "A 78-year-old woman with age-related decline in lung function asks how to protect her lungs as she ages. She lives with her grandchildren, her oxygen saturation is normal and she has never smoked. Which statement about protecting her lungs applies?",
+    "o": [
+      "Vaccines lower her infection risk",
+      "Her response to new antigens rises",
+      "Oxygen helps even with normal saturation",
+      "Extra body weight protects her breathing"
+    ],
+    "c": 0,
+    "accepted": [
+      0
+    ],
+    "t": "Hazzard",
+    "explanation": "**Best practice for the aging lung includes vaccination against influenza, pneumococcus and coronavirus, because immune senescence weakens responses to new antigens.**\n\n**A. Vaccines lower her infection risk.** Older patients should receive influenza, pneumococcal and coronavirus vaccines to prevent lung infections.\n**B. Her response to new antigens rises.** The pool of naive T cells declines with age, leaving less capacity to respond to new antigens.\n**C. Oxygen helps even with normal saturation.** Oxygen supplementation belongs to best practice when the patient is hypoxic, which she is not.\n**D. Extra body weight protects her breathing.** Maintaining a healthy weight with little abdominal fat makes it easier for the diaphragm to work.\n\nTrap: Extra body weight protects her breathing sounds protective, but abdominal fat makes the diaphragm's work harder.\n\nReference · Hazzard 8e, ch. 80, pp. 1229–1230 and 1232.",
+    "ref": "Hazzard 8e, ch. 80, pp. 1229–1230 and 1232",
+    "images": [],
+    "topic": 72,
+    "law": false,
+    "chapter": "80",
+    "chapterTitle": "Respiratory System and Selected Pulmonary Disorders",
+    "sourceType": "Hazzard practice",
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Vaccines lower her infection risk.** Older patients should receive influenza, pneumococcal and coronavirus vaccines to prevent lung infections."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Her response to new antigens rises.** The pool of naive T cells declines with age, leaving less capacity to respond to new antigens."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Oxygen helps even with normal saturation.** Oxygen supplementation belongs to best practice when the patient is hypoxic, which she is not."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Extra body weight protects her breathing.** Maintaining a healthy weight with little abdominal fat makes it easier for the diaphragm to work."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**Best practice for the aging lung includes vaccination against influenza, pneumococcus and coronavirus, because immune senescence weakens responses to new antigens.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Extra body weight protects her breathing sounds protective, but abdominal fat makes the diaphragm's work harder.\n\nReference · Hazzard 8e, ch. 80, pp. 1229–1230 and 1232."
+      }
+    ],
+    "sourceChecked": {
+      "source": "Hazzard 8e",
+      "locator": "ch. 80, pp. 1229–1230 and 1232",
+      "outcome": "VERIFIED"
+    }
+  },
+  {
+    "id": "mcq-cf86d74fbe8d78a3c1edc512",
+    "sourceIndex": 30115,
+    "kind": "practice",
+    "q": "A 74-year-old man with truncal obesity has exertional breathlessness. He has never smoked. Lung function is normal for age apart from mildly reduced vital capacity, oxygen saturation is 96%, and echocardiography is normal. Which measure is most likely to help his breathing?",
+    "o": [
+      "Nocturnal oxygen supplementation therapy",
+      "Regular inhaled bronchodilators",
+      "Smoking cessation counseling",
+      "Losing abdominal fat by weight loss"
+    ],
+    "c": 3,
+    "accepted": [
+      3
+    ],
+    "t": "Hazzard",
+    "explanation": "**Truncal obesity increases the work of breathing, and minimizing abdominal fat makes it easier for the diaphragm to function.**\n\n**A. Nocturnal oxygen supplementation therapy.** Oxygen is recommended when patients are hypoxic, and his saturation is 96%.\n**B. Regular inhaled bronchodilators.** A ratio that is normal for age is not linked to respiratory symptoms, so bronchodilators target the wrong problem.\n**C. Smoking cessation counseling.** Avoiding tobacco is among the most important measures, but he has never smoked.\n**D. Losing abdominal fat by weight loss.** Reducing abdominal fat eases diaphragmatic work, which his mildly reduced vital capacity and normal heart suggest is limiting him.\n\nTrap: Regular inhaled bronchodilators target obstruction, but his limitation comes from abdominal fat loading the diaphragm.\n\nReference · Hazzard 8e, ch. 80, pp. 1229 and 1232; ch. 81, p. 1236.",
+    "ref": "Hazzard 8e, ch. 80, pp. 1229 and 1232; ch. 81, p. 1236",
+    "images": [],
+    "topic": 72,
+    "law": false,
+    "chapter": "80",
+    "chapterTitle": "Respiratory System and Selected Pulmonary Disorders",
+    "sourceType": "Hazzard practice",
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Nocturnal oxygen supplementation therapy.** Oxygen is recommended when patients are hypoxic, and his saturation is 96%."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Regular inhaled bronchodilators.** A ratio that is normal for age is not linked to respiratory symptoms, so bronchodilators target the wrong problem."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Smoking cessation counseling.** Avoiding tobacco is among the most important measures, but he has never smoked."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Losing abdominal fat by weight loss.** Reducing abdominal fat eases diaphragmatic work, which his mildly reduced vital capacity and normal heart suggest is limiting him."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**Truncal obesity increases the work of breathing, and minimizing abdominal fat makes it easier for the diaphragm to function.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Regular inhaled bronchodilators target obstruction, but his limitation comes from abdominal fat loading the diaphragm.\n\nReference · Hazzard 8e, ch. 80, pp. 1229 and 1232; ch. 81, p. 1236."
+      }
+    ],
+    "sourceChecked": {
+      "source": "Hazzard 8e",
+      "locator": "ch. 80, pp. 1229 and 1232; ch. 81, p. 1236",
+      "outcome": "VERIFIED"
+    }
+  },
+  {
+    "id": "mcq-bb4153bb9407eb0d352fbb01",
+    "sourceIndex": 30116,
+    "kind": "practice",
+    "q": "An 80-year-old woman with two osteoporotic vertebral fractures has lost 6 cm of height and is breathless climbing stairs. Lung parenchyma is normal on imaging, and spirometry shows mildly reduced volumes with normal saturation. Which measure best protects her respiratory function?",
+    "o": [
+      "Inhaled corticosteroid twice daily",
+      "Antiresorptive therapy for her bones",
+      "Supplemental oxygen during her exercise",
+      "Daily incentive spirometry alone"
+    ],
+    "c": 1,
+    "accepted": [
+      1
+    ],
+    "t": "Hazzard",
+    "explanation": "**Vertebral height loss and rib joint calcification raise the force needed to expand the chest. Osteoporotic vertebral fractures cause loss of chest wall height.**\n\n**A. Inhaled corticosteroid twice daily.** Inhaled steroids target the airways, whereas her chest wall is losing height.\n**B. Antiresorptive therapy for her bones.** Further vertebral fractures would reduce chest wall height and lung volume, so osteoporosis treatment protects her breathing.\n**C. Supplemental oxygen during her exercise.** Oxygen is indicated for hypoxia, which her normal saturation and lungs do not show.\n**D. Daily incentive spirometry alone.** Breathing exercises do not stop the vertebral collapse that is shrinking her chest.\n\nTrap: Supplemental oxygen during her exercise eases breathlessness, but she is not hypoxic and the problem is chest wall loss.\n\nReference · Hazzard 8e, ch. 80, pp. 1229 and 1231–1232.",
+    "ref": "Hazzard 8e, ch. 80, pp. 1229 and 1231–1232",
+    "images": [],
+    "topic": 72,
+    "law": false,
+    "chapter": "80",
+    "chapterTitle": "Respiratory System and Selected Pulmonary Disorders",
+    "sourceType": "Hazzard practice",
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Inhaled corticosteroid twice daily.** Inhaled steroids target the airways, whereas her chest wall is losing height."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Antiresorptive therapy for her bones.** Further vertebral fractures would reduce chest wall height and lung volume, so osteoporosis treatment protects her breathing."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Supplemental oxygen during her exercise.** Oxygen is indicated for hypoxia, which her normal saturation and lungs do not show."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Daily incentive spirometry alone.** Breathing exercises do not stop the vertebral collapse that is shrinking her chest."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**Vertebral height loss and rib joint calcification raise the force needed to expand the chest. Osteoporotic vertebral fractures cause loss of chest wall height.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Supplemental oxygen during her exercise eases breathlessness, but she is not hypoxic and the problem is chest wall loss.\n\nReference · Hazzard 8e, ch. 80, pp. 1229 and 1231–1232."
+      }
+    ],
+    "sourceChecked": {
+      "source": "Hazzard 8e",
+      "locator": "ch. 80, pp. 1229 and 1231–1232",
+      "outcome": "VERIFIED"
+    }
+  },
+  {
+    "id": "mcq-d490f92f9dd07f33046527c3",
+    "sourceIndex": 30117,
+    "kind": "practice",
+    "q": "A 72-year-old woman has smoked 30 cigarettes a day for 50 years. Her lung function has declined faster than expected for age, though she has few symptoms. She asks whether stopping now still matters. Which statement applies?",
+    "o": [
+      "Her loss is fixed and cannot change",
+      "Benefit needs symptoms to be present",
+      "Quitting now slows further loss",
+      "Pollution matters but tobacco does not"
+    ],
+    "c": 2,
+    "accepted": [
+      2
+    ],
+    "t": "Hazzard",
+    "explanation": "**After 50 years of smoking, avoiding tobacco still matters, because tobacco and air pollution cause damage that accelerates lung function decline.**\n\n**A. Her loss is fixed and cannot change.** Accumulated insults accelerate decline, so removing the insult changes the course of her lung function.\n**B. Benefit needs symptoms to be present.** Avoiding further damage to the lungs is key for patients at any age, with or without symptoms.\n**C. Quitting now slows further loss.** Tobacco triggers inflammation and direct damage that speed the age-related fall in lung function, so stopping helps at any age.\n**D. Pollution matters but tobacco does not.** Both tobacco and air pollution trigger proinflammatory damage that speeds lung aging.\n\nTrap: Her loss is fixed and cannot change sounds realistic at 72, but removing the insult slows the accelerated decline.\n\nReference · Hazzard 8e, ch. 80, pp. 1229 and 1232.",
+    "ref": "Hazzard 8e, ch. 80, pp. 1229 and 1232",
+    "images": [],
+    "topic": 72,
+    "law": false,
+    "chapter": "80",
+    "chapterTitle": "Respiratory System and Selected Pulmonary Disorders",
+    "sourceType": "Hazzard practice",
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Her loss is fixed and cannot change.** Accumulated insults accelerate decline, so removing the insult changes the course of her lung function."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Benefit needs symptoms to be present.** Avoiding further damage to the lungs is key for patients at any age, with or without symptoms."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Quitting now slows further loss.** Tobacco triggers inflammation and direct damage that speed the age-related fall in lung function, so stopping helps at any age."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Pollution matters but tobacco does not.** Both tobacco and air pollution trigger proinflammatory damage that speeds lung aging."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**After 50 years of smoking, avoiding tobacco still matters, because tobacco and air pollution cause damage that accelerates lung function decline.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Her loss is fixed and cannot change sounds realistic at 72, but removing the insult slows the accelerated decline.\n\nReference · Hazzard 8e, ch. 80, pp. 1229 and 1232."
+      }
+    ],
+    "sourceChecked": {
+      "source": "Hazzard 8e",
+      "locator": "ch. 80, pp. 1229 and 1232",
+      "outcome": "VERIFIED"
+    }
+  },
+  {
+    "id": "mcq-3aba93c29db34182c39cdd92",
+    "sourceIndex": 30118,
+    "kind": "practice",
+    "q": "An 84-year-old woman is admitted with coronavirus pneumonia (COVID-19) on day 6 of illness, with rising oxygen needs and bilateral infiltrates. Her family asks why older people fare worse. Which explanation applies to her?",
+    "o": [
+      "Stronger T-cell clearance of the virus",
+      "Faster viral clearance with age",
+      "Lower lung inflammation than young adults",
+      "Weak adaptive and strong innate responses"
+    ],
+    "c": 3,
+    "accepted": [
+      3
+    ],
+    "t": "Hazzard",
+    "explanation": "**In older patients reduced T and B cell responses limit viral clearance, while the innate system drives a proinflammatory state that can lead to lung failure.**\n\n**A. Stronger T-cell clearance of the virus.** The adaptive system has fewer T and B cells and responds less to specific antigens.\n**B. Faster viral clearance with age.** Reduced adaptive immunity limits viral clearance rather than speeding it.\n**C. Lower lung inflammation than young adults.** Older patients are particularly prone to the proinflammatory state that progresses to respiratory failure.\n**D. Weak adaptive and strong innate responses.** Failure of the adaptive response combined with a proinflammatory innate response drives overwhelming lung inflammation.\n\nTrap: Lower lung inflammation than young adults sounds plausible for a weaker immune system, but older patients mount a stronger innate inflammatory response.\n\nReference · Hazzard 8e, ch. 80, p. 1232.",
+    "ref": "Hazzard 8e, ch. 80, p. 1232",
+    "images": [],
+    "topic": 72,
+    "law": false,
+    "chapter": "80",
+    "chapterTitle": "Respiratory System and Selected Pulmonary Disorders",
+    "sourceType": "Hazzard practice",
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Stronger T-cell clearance of the virus.** The adaptive system has fewer T and B cells and responds less to specific antigens."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Faster viral clearance with age.** Reduced adaptive immunity limits viral clearance rather than speeding it."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Lower lung inflammation than young adults.** Older patients are particularly prone to the proinflammatory state that progresses to respiratory failure."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Weak adaptive and strong innate responses.** Failure of the adaptive response combined with a proinflammatory innate response drives overwhelming lung inflammation."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**In older patients reduced T and B cell responses limit viral clearance, while the innate system drives a proinflammatory state that can lead to lung failure.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Lower lung inflammation than young adults sounds plausible for a weaker immune system, but older patients mount a stronger innate inflammatory response.\n\nReference · Hazzard 8e, ch. 80, p. 1232."
+      }
+    ],
+    "sourceChecked": {
+      "source": "Hazzard 8e",
+      "locator": "ch. 80, p. 1232",
+      "outcome": "VERIFIED"
+    }
+  },
+  {
+    "id": "mcq-af54498ed8cec1ca8ab4d1db",
+    "sourceIndex": 30119,
+    "kind": "practice",
+    "q": "An 81-year-old never-smoker has lung function tests before hernia surgery. Residual volume is increased, total lung capacity is normal and vital capacity is mildly reduced. The surgeon asks whether this signals lung disease. Which age-related change best explains the higher residual volume?",
+    "o": [
+      "Weakness of the aging diaphragm",
+      "Loss of the pulmonary capillary bed",
+      "Calcified rib joints with stiff chest",
+      "Loss of elastic recoil in lung tissue"
+    ],
+    "c": 3,
+    "accepted": [
+      3
+    ],
+    "t": "Hazzard",
+    "explanation": "**With age, elastin gives way to stiffer collagen and lung elastic recoil falls. More air then remains after maximal exhalation, raising residual volume.**\n\n**A. Weakness of the aging diaphragm.** Diaphragm weakness reduces maximal inspiration and vital capacity rather than raising residual volume.\n**B. Loss of the pulmonary capillary bed.** Capillary loss lowers diffusing capacity, not the volume left after exhalation.\n**C. Calcified rib joints with stiff chest.** Rib joint calcification increases the force needed to expand the chest, acting on maximal inflation.\n**D. Loss of elastic recoil in lung tissue.** Reduced elasticity leaves more air in the lung at the end of maximal exhalation, the age-related rise in residual volume.\n\nTrap: Weakness of the aging diaphragm lowers vital capacity, but residual volume rises because recoil is lost.\n\nReference · Hazzard 8e, ch. 80, pp. 1230–1231.",
+    "ref": "Hazzard 8e, ch. 80, pp. 1230–1231",
+    "images": [],
+    "topic": 72,
+    "law": false,
+    "chapter": "80",
+    "chapterTitle": "Respiratory System and Selected Pulmonary Disorders",
+    "sourceType": "Hazzard practice",
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Weakness of the aging diaphragm.** Diaphragm weakness reduces maximal inspiration and vital capacity rather than raising residual volume."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Loss of the pulmonary capillary bed.** Capillary loss lowers diffusing capacity, not the volume left after exhalation."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Calcified rib joints with stiff chest.** Rib joint calcification increases the force needed to expand the chest, acting on maximal inflation."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Loss of elastic recoil in lung tissue.** Reduced elasticity leaves more air in the lung at the end of maximal exhalation, the age-related rise in residual volume."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**With age, elastin gives way to stiffer collagen and lung elastic recoil falls. More air then remains after maximal exhalation, raising residual volume.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Weakness of the aging diaphragm lowers vital capacity, but residual volume rises because recoil is lost.\n\nReference · Hazzard 8e, ch. 80, pp. 1230–1231."
+      }
+    ],
+    "sourceChecked": {
+      "source": "Hazzard 8e",
+      "locator": "ch. 80, pp. 1230–1231",
+      "outcome": "VERIFIED"
+    }
+  },
+  {
+    "id": "mcq-994c2413561bc1de271faa79",
+    "sourceIndex": 30120,
+    "kind": "practice",
+    "q": "An 83-year-old man with stable age-related lung changes asks for home oxygen because he feels tired. Resting oxygen saturation is 95% and remains 93% when walking. Which advice is appropriate?",
+    "o": [
+      "Home oxygen during sleep",
+      "Oxygen whenever he walks",
+      "No oxygen while he is not hypoxic",
+      "Continuous oxygen at 2 L/min daily"
+    ],
+    "c": 2,
+    "accepted": [
+      2
+    ],
+    "t": "Hazzard",
+    "explanation": "**Supplemental oxygen is part of best practice for older patients who are hypoxic. A resting saturation of 95% that stays at 93% on walking does not call for it.**\n\n**A. Home oxygen during sleep.** Night oxygen is indicated when hypoxia is documented, which it is not here.\n**B. Oxygen whenever he walks.** His saturation stays at 93% on walking, so exertional oxygen has no indication.\n**C. No oxygen while he is not hypoxic.** Oxygen belongs to best practice for hypoxic patients, and his saturations are normal at rest and on walking.\n**D. Continuous oxygen at 2 L/min daily.** Continuous flow at 2 L/min would treat hypoxia that he does not have.\n\nTrap: Oxygen whenever he walks seems harmless, but best practice links oxygen to hypoxia, and his walking saturation is 93%.\n\nReference · Hazzard 8e, ch. 80, p. 1229.",
+    "ref": "Hazzard 8e, ch. 80, p. 1229",
+    "images": [],
+    "topic": 72,
+    "law": false,
+    "chapter": "80",
+    "chapterTitle": "Respiratory System and Selected Pulmonary Disorders",
+    "sourceType": "Hazzard practice",
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Home oxygen during sleep.** Night oxygen is indicated when hypoxia is documented, which it is not here."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Oxygen whenever he walks.** His saturation stays at 93% on walking, so exertional oxygen has no indication."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". No oxygen while he is not hypoxic.** Oxygen belongs to best practice for hypoxic patients, and his saturations are normal at rest and on walking."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Continuous oxygen at 2 L/min daily.** Continuous flow at 2 L/min would treat hypoxia that he does not have."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**Supplemental oxygen is part of best practice for older patients who are hypoxic. A resting saturation of 95% that stays at 93% on walking does not call for it.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Oxygen whenever he walks seems harmless, but best practice links oxygen to hypoxia, and his walking saturation is 93%.\n\nReference · Hazzard 8e, ch. 80, p. 1229."
+      }
+    ],
+    "sourceChecked": {
+      "source": "Hazzard 8e",
+      "locator": "ch. 80, p. 1229",
+      "outcome": "VERIFIED"
+    }
+  },
+  {
+    "id": "mcq-55865337b496f04c652ddeb9",
+    "sourceIndex": 30121,
+    "kind": "practice",
+    "q": "A 77-year-old man has 18 months of progressive exertional breathlessness and fine bibasilar crackles. Total lung capacity is 70% and diffusing capacity 45% of predicted. His daughter says breathlessness is normal at his age. What should be done next?",
+    "o": [
+      "Computed tomography of the chest",
+      "Reassurance about normal lung aging",
+      "A trial of inhaled bronchodilators",
+      "Repeat lung function tests in a year"
+    ],
+    "c": 0,
+    "accepted": [
+      0
+    ],
+    "t": "Hazzard",
+    "explanation": "**Aging keeps total lung capacity relatively constant, so reduced capacity with low gas transfer, crackles and progressive dyspnea suggests fibrosis. Chest computed tomography is the most important diagnostic test.**\n\n**A. Computed tomography of the chest.** In an older patient with progressive exertional dyspnea and crackles, pulmonary fibrosis belongs in the differential, and imaging is central to diagnosis.\n**B. Reassurance about normal lung aging.** Total lung capacity remains relatively constant with healthy aging, so 70% is not explained by age.\n**C. A trial of inhaled bronchodilators.** Bronchodilators address airflow obstruction, whereas reduced lung capacity and gas transfer suggest fibrosis.\n**D. Repeat lung function tests in a year.** Waiting a year delays diagnosis of a steadily progressive disease with high mortality.\n\nTrap: Reassurance about normal lung aging echoes his daughter, but aging does not reduce total lung capacity to 70%.\n\nReference · Hazzard 8e, ch. 80, p. 1231.",
+    "ref": "Hazzard 8e, ch. 80, p. 1231",
+    "images": [],
+    "topic": 72,
+    "law": false,
+    "chapter": "80",
+    "chapterTitle": "Respiratory System and Selected Pulmonary Disorders",
+    "sourceType": "Hazzard practice",
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Computed tomography of the chest.** In an older patient with progressive exertional dyspnea and crackles, pulmonary fibrosis belongs in the differential, and imaging is central to diagnosis."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Reassurance about normal lung aging.** Total lung capacity remains relatively constant with healthy aging, so 70% is not explained by age."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". A trial of inhaled bronchodilators.** Bronchodilators address airflow obstruction, whereas reduced lung capacity and gas transfer suggest fibrosis."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Repeat lung function tests in a year.** Waiting a year delays diagnosis of a steadily progressive disease with high mortality."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**Aging keeps total lung capacity relatively constant, so reduced capacity with low gas transfer, crackles and progressive dyspnea suggests fibrosis. Chest computed tomography is the most important diagnostic test.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Reassurance about normal lung aging echoes his daughter, but aging does not reduce total lung capacity to 70%.\n\nReference · Hazzard 8e, ch. 80, p. 1231."
+      }
+    ],
+    "sourceChecked": {
+      "source": "Hazzard 8e",
+      "locator": "ch. 80, p. 1231",
       "outcome": "VERIFIED"
     }
   }
