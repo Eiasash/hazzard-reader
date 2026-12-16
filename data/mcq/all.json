@@ -18313,20 +18313,20 @@
     "id": "mcq-a132dcb6466e825db60524c4",
     "sourceIndex": 228,
     "kind": "practice",
-    "q": "A 70-year-old started a stimulant laxative with oxycodone for cancer pain. He previously required repeated disimpaction during immobility. His current diary records comfortable formed stool 3 times weekly. Examination shows a soft abdomen and empty rectum. Which maintenance prescription fits?",
+    "q": "A 70-year-old receiving escalating morphine for metastatic cancer remains constipated despite senna and lactulose. Examination and imaging exclude impaction and obstruction. He weighs 56 kg, with creatinine clearance 42 mL/min. Which initial subcutaneous methylnaltrexone dose fits this palliative indication?",
     "o": [
-      "Scheduled oral senna",
-      "Additional lactulose",
-      "Weekly tap water enemas",
-      "Glycerin suppositories"
+      "4 mg",
+      "6 mg",
+      "8 mg",
+      "12 mg"
     ],
     "c": 0,
     "accepted": [
       0
     ],
     "t": "Hazzard",
-    "explanation": "**Comfortable evacuation at least 3 times weekly meets the treatment goal. Continue effective regular prophylaxis during strong opioid treatment.**\n\n**A. Scheduled oral senna.** The existing regimen meets the frequency and comfort targets, so a daily movement is unnecessary.\n**B. Additional lactulose.** An osmotic addition fits persistent hard or uncomfortable stools, whereas he evacuates comfortably.\n**C. Weekly tap water enemas.** Impactions continuing despite oral and rectal treatment could justify regular enemas, but the impactions here preceded the current regimen.\n**D. Glycerin suppositories.** Persistent straining with delayed rectal evacuation would support a local agent, but he passes formed stools comfortably.\n\nTrap: Weekly tap water enemas can help repeated impactions despite treatment, but his earlier episodes preceded successful prophylaxis.\n\nReference · Hazzard 8e, ch. 87, pp. 1369, 1372, 1376, 1378–1379 and NICE CG140, recommendations 1.1.17–1.1.19.",
-    "ref": "Hazzard 8e, ch. 87, pp. 1369, 1372, 1376, 1378–1379 and NICE CG140, recommendations 1.1.17–1.1.19",
+    "explanation": "**A creatinine clearance below 60 mL/min requires renal dose adjustment. In advanced illness, a weight of 38 to under 62 kg then calls for 4 mg.**\n\n**A. 4 mg.** At 56 kg with reduced clearance he falls in the lower weight band of the renal dosing schedule.\n**B. 6 mg.** This would fit the same renal impairment at a weight of 62 to 114 kg, above his current weight.\n**C. 8 mg.** This is the standard dose for his weight with preserved kidney function, but it does not account for his clearance of 42 mL/min.\n**D. 12 mg.** Above 114 kg the renal regimen uses 0.075 mg/kg, which would yield 12 mg at 160 kg, far above his weight.\n\nTrap: The 8 mg dose matches his weight before renal adjustment, but his clearance is below 60 mL/min.\n\nReference · Hazzard 8e, ch. 87, pp. 1377–1378. Methylnaltrexone prescribing information, sections 1.2 and 2.3–2.4, Tables 1–2.",
+    "ref": "Hazzard 8e, ch. 87, pp. 1377–1378. Methylnaltrexone prescribing information, sections 1.2 and 2.3–2.4, Tables 1–2",
     "images": [],
     "topic": 12,
     "law": false,
@@ -18338,43 +18338,43 @@
       "release": "practice-rewrite-18",
       "route": "practice-rewrite",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 87",
-      "locator": "Hazzard 8e, ch. 87, pp. 1369, 1372, 1376, 1378–1379 and NICE CG140, recommendations 1.1.17–1.1.19",
+      "locator": "Hazzard 8e, ch. 87, pp. 1377–1378. Methylnaltrexone prescribing information, sections 1.2 and 2.3–2.4, Tables 1–2",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-16T00:32:00+00:00"
+      "changedAt": "2026-12-16T00:49:17+00:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Scheduled oral senna.** The existing regimen meets the frequency and comfort targets, so a daily movement is unnecessary."
+          "body": ". 4 mg.** At 56 kg with reduced clearance he falls in the lower weight band of the renal dosing schedule."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Additional lactulose.** An osmotic addition fits persistent hard or uncomfortable stools, whereas he evacuates comfortably."
+          "body": ". 6 mg.** This would fit the same renal impairment at a weight of 62 to 114 kg, above his current weight."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Weekly tap water enemas.** Impactions continuing despite oral and rectal treatment could justify regular enemas, but the impactions here preceded the current regimen."
+          "body": ". 8 mg.** This is the standard dose for his weight with preserved kidney function, but it does not account for his clearance of 42 mL/min."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Glycerin suppositories.** Persistent straining with delayed rectal evacuation would support a local agent, but he passes formed stools comfortably."
+          "body": ". 12 mg.** Above 114 kg the renal regimen uses 0.075 mg/kg, which would yield 12 mg at 160 kg, far above his weight."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Comfortable evacuation at least 3 times weekly meets the treatment goal. Continue effective regular prophylaxis during strong opioid treatment.**\n"
+        "text": "**A creatinine clearance below 60 mL/min requires renal dose adjustment. In advanced illness, a weight of 38 to under 62 kg then calls for 4 mg.**\n"
       },
       {
         "options": [
@@ -18397,7 +18397,7 @@
         ]
       },
       {
-        "text": "\nTrap: Weekly tap water enemas can help repeated impactions despite treatment, but his earlier episodes preceded successful prophylaxis.\n\nReference · Hazzard 8e, ch. 87, pp. 1369, 1372, 1376, 1378–1379 and NICE CG140, recommendations 1.1.17–1.1.19."
+        "text": "\nTrap: The 8 mg dose matches his weight before renal adjustment, but his clearance is below 60 mL/min.\n\nReference · Hazzard 8e, ch. 87, pp. 1377–1378. Methylnaltrexone prescribing information, sections 1.2 and 2.3–2.4, Tables 1–2."
       }
     ],
     "content_changed": true
@@ -35355,20 +35355,20 @@
     "id": "mcq-b908f69d4209b7df1626ff41",
     "sourceIndex": 527,
     "kind": "practice",
-    "q": "An 80-year-old with diabetes, obesity and physical frailty wants to visit neighbors again. Glycated hemoglobin is 7.4%. He rises from a chair using the armrests and turns steadily. On level ground he pauses repeatedly from fatigue despite stable cardiovascular findings. Which goal should guide his lifestyle program?",
+    "q": "An 80-year-old with diabetes, frailty and mild cognitive impairment manages personal care independently. Hemoglobin A1c is 7.8%. Glucose averages 146 mg/dL before breakfast and 96 mg/dL just before sleep, with 54% of readings between 70 and 180 mg/dL. Which measure misses its usual individualized goal?",
     "o": [
-      "Longer uninterrupted outings",
-      "Better lower limb strength",
-      "Intentional weight reduction",
-      "Lower average glucose"
+      "Bedtime glucose",
+      "Fasting glucose",
+      "Glycated hemoglobin",
+      "Time in range"
     ],
     "c": 0,
     "accepted": [
       0
     ],
     "t": "Hazzard",
-    "explanation": "**In diabetes with physical frailty, prioritize functional recovery. Limited endurance makes sustained walking the main target for this patient.**\n\n**A. Longer uninterrupted outings.** He completes the transfer and turn but needs repeated rests once moving, identifying endurance as the obstacle to visiting neighbors.\n**B. Better lower limb strength.** Dependence on another person for rising would shift priority to transfers, whereas he stands using the armrests.\n**C. Intentional weight reduction.** Weight loss can be an appropriate primary goal in a fit person with diabetes and obesity, whereas established frailty favors functional goals.\n**D. Lower average glucose.** A glycated hemoglobin of 7.4% is below the suggested target of 8% for many people with frailty, so tighter control is not the immediate priority.\n\nTrap: Lower limb strength is a tempting target because he pushes on the armrests, but he can already rise without another person.\n\nReference · Hazzard 8e, ch. 42, pp. 618, 628. American Diabetes Association, Older Adults 2026, recommendations 13.7b and 13.11–13.12. Izquierdo et al., J Nutr Health Aging 2025, section 2.1.",
-    "ref": "Hazzard 8e, ch. 42, pp. 618, 628. American Diabetes Association, Older Adults 2026, recommendations 13.7b and 13.11–13.12. Izquierdo et al., J Nutr Health Aging 2025, section 2.1",
+    "explanation": "**His mild cognitive impairment supports intermediate health targets. Bedtime glucose should generally be 100 to 180 mg/dL, so readings of 96 mg/dL warrant review.**\n\n**A. Bedtime glucose.** His value of 96 mg/dL is below the bedtime target even though it would fit the premeal range.\n**B. Fasting glucose.** This remains within the intermediate fasting range of 90 to 150 mg/dL.\n**C. Glycated hemoglobin.** This meets the suggested goal below 8% for his health category.\n**D. Time in range.** He exceeds the target of at least 50% of readings between 70 and 180 mg/dL.\n\nTrap: Fasting glucose of 146 mg/dL exceeds the healthier adult range of 80 to 130 mg/dL, but his functional and cognitive status calls for different goals.\n\nReference · Hazzard 8e, ch. 42, pp. 627–628. American Diabetes Association, Older Adults 2026, Table 13.2.",
+    "ref": "Hazzard 8e, ch. 42, pp. 627–628. American Diabetes Association, Older Adults 2026, Table 13.2",
     "images": [],
     "topic": 3,
     "law": false,
@@ -35380,43 +35380,43 @@
       "release": "practice-rewrite-17",
       "route": "practice-rewrite",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 42",
-      "locator": "Hazzard 8e, ch. 42, pp. 618, 628. American Diabetes Association, Older Adults 2026, recommendations 13.7b and 13.11–13.12. Izquierdo et al., J Nutr Health Aging 2025, section 2.1",
+      "locator": "Hazzard 8e, ch. 42, pp. 627–628. American Diabetes Association, Older Adults 2026, Table 13.2",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-16T00:28:16+00:00"
+      "changedAt": "2026-12-16T00:49:17+00:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Longer uninterrupted outings.** He completes the transfer and turn but needs repeated rests once moving, identifying endurance as the obstacle to visiting neighbors."
+          "body": ". Bedtime glucose.** His value of 96 mg/dL is below the bedtime target even though it would fit the premeal range."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Better lower limb strength.** Dependence on another person for rising would shift priority to transfers, whereas he stands using the armrests."
+          "body": ". Fasting glucose.** This remains within the intermediate fasting range of 90 to 150 mg/dL."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Intentional weight reduction.** Weight loss can be an appropriate primary goal in a fit person with diabetes and obesity, whereas established frailty favors functional goals."
+          "body": ". Glycated hemoglobin.** This meets the suggested goal below 8% for his health category."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Lower average glucose.** A glycated hemoglobin of 7.4% is below the suggested target of 8% for many people with frailty, so tighter control is not the immediate priority."
+          "body": ". Time in range.** He exceeds the target of at least 50% of readings between 70 and 180 mg/dL."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**In diabetes with physical frailty, prioritize functional recovery. Limited endurance makes sustained walking the main target for this patient.**\n"
+        "text": "**His mild cognitive impairment supports intermediate health targets. Bedtime glucose should generally be 100 to 180 mg/dL, so readings of 96 mg/dL warrant review.**\n"
       },
       {
         "options": [
@@ -35439,7 +35439,7 @@
         ]
       },
       {
-        "text": "\nTrap: Lower limb strength is a tempting target because he pushes on the armrests, but he can already rise without another person.\n\nReference · Hazzard 8e, ch. 42, pp. 618, 628. American Diabetes Association, Older Adults 2026, recommendations 13.7b and 13.11–13.12. Izquierdo et al., J Nutr Health Aging 2025, section 2.1."
+        "text": "\nTrap: Fasting glucose of 146 mg/dL exceeds the healthier adult range of 80 to 130 mg/dL, but his functional and cognitive status calls for different goals.\n\nReference · Hazzard 8e, ch. 42, pp. 627–628. American Diabetes Association, Older Adults 2026, Table 13.2."
       }
     ],
     "content_changed": true
@@ -36184,20 +36184,20 @@
     "id": "mcq-8ed6c384a6d2158995ac8e76",
     "sourceIndex": 536,
     "kind": "practice",
-    "q": "A 76-year-old with mild constipation drinks 2 L daily. On his first attempt at dietary treatment he added 25 g of fiber from bran overnight. Bloating and erratic stools prompted him to stop. Symptoms settled. How should he restart treatment?",
+    "q": "A 76-year-old man with constipation drinks 2 L daily. His usual diet supplies 12 g of fiber daily. He developed troublesome bloating after introducing bran and wants to try dietary treatment again. Which total daily intake best fits the initial adjustment?",
     "o": [
-      "Start low-dose psyllium",
-      "Substitute a nightly stimulant",
-      "Start scheduled suppositories",
-      "Give polyethylene glycol"
+      "16 g",
+      "20 g",
+      "24 g",
+      "30 g"
     ],
     "c": 0,
     "accepted": [
       0
     ],
     "t": "Hazzard",
-    "explanation": "**Begin with 3–4 g of additional fiber daily and increase gradually toward 20–35 g total. A sudden large increase can cause transient bloating.**\n\n**A. Start low-dose psyllium.** His intolerance followed an abrupt increase without a trial of slow introduction.\n**B. Substitute a nightly stimulant.** Senna is appropriate after persistent intolerance despite gradual introduction, which he has yet to try.\n**C. Start scheduled suppositories.** A rectal agent targets prolonged straining with outlet delay rather than bloating during dietary treatment.\n**D. Give polyethylene glycol.** Persistent symptoms after simpler measures would support an osmotic agent, but this attempt did not test gradual fiber introduction.\n\nTrap: Substituting a stimulant is reasonable for persistent bulk intolerance, but a sudden large increase can itself cause transient symptoms.\n\nReference · Hazzard 8e, ch. 87, pp. 1366, 1370, 1375–1377, 1379 and Chang et al., Gastroenterology 2023, Fiber and Polyethylene Glycol, recommendations 1–2.",
-    "ref": "Hazzard 8e, ch. 87, pp. 1366, 1370, 1375–1377, 1379 and Chang et al., Gastroenterology 2023, Fiber and Polyethylene Glycol, recommendations 1–2",
+    "explanation": "**Start with an additional 3 to 4 g of fiber daily. An initial total of 16 g allows gradual progression toward 20 to 35 g as tolerated.**\n\n**A. 16 g.** Adding 4 g to his habitual intake of 12 g fits the starting increment after previous intolerance.\n**B. 20 g.** This is the lower end of the eventual target and would suit someone already tolerating 16 g, but it doubles the usual starting increment here.\n**C. 24 g.** This would fit a further step after reaching 20 g, but would double his current intake in one step.\n**D. 30 g.** A patient already tolerating 26 g could reach this total with a modest increase, whereas his starting intake is substantially lower.\n\nTrap: An immediate target of 20 g reaches the usual range, but a large abrupt increase can provoke recurrent bloating.\n\nReference · Hazzard 8e, ch. 87, pp. 1366 and 1370. Chang et al., Gastroenterology 2023, Fiber supplementation.",
+    "ref": "Hazzard 8e, ch. 87, pp. 1366 and 1370. Chang et al., Gastroenterology 2023, Fiber supplementation",
     "images": [],
     "topic": 12,
     "law": false,
@@ -36209,43 +36209,43 @@
       "release": "practice-rewrite-18",
       "route": "practice-rewrite",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 87",
-      "locator": "Hazzard 8e, ch. 87, pp. 1366, 1370, 1375–1377, 1379 and Chang et al., Gastroenterology 2023, Fiber and Polyethylene Glycol, recommendations 1–2",
+      "locator": "Hazzard 8e, ch. 87, pp. 1366 and 1370. Chang et al., Gastroenterology 2023, Fiber supplementation",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-16T00:32:00+00:00"
+      "changedAt": "2026-12-16T00:49:17+00:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Start low-dose psyllium.** His intolerance followed an abrupt increase without a trial of slow introduction."
+          "body": ". 16 g.** Adding 4 g to his habitual intake of 12 g fits the starting increment after previous intolerance."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Substitute a nightly stimulant.** Senna is appropriate after persistent intolerance despite gradual introduction, which he has yet to try."
+          "body": ". 20 g.** This is the lower end of the eventual target and would suit someone already tolerating 16 g, but it doubles the usual starting increment here."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Start scheduled suppositories.** A rectal agent targets prolonged straining with outlet delay rather than bloating during dietary treatment."
+          "body": ". 24 g.** This would fit a further step after reaching 20 g, but would double his current intake in one step."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Give polyethylene glycol.** Persistent symptoms after simpler measures would support an osmotic agent, but this attempt did not test gradual fiber introduction."
+          "body": ". 30 g.** A patient already tolerating 26 g could reach this total with a modest increase, whereas his starting intake is substantially lower."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Begin with 3–4 g of additional fiber daily and increase gradually toward 20–35 g total. A sudden large increase can cause transient bloating.**\n"
+        "text": "**Start with an additional 3 to 4 g of fiber daily. An initial total of 16 g allows gradual progression toward 20 to 35 g as tolerated.**\n"
       },
       {
         "options": [
@@ -36268,7 +36268,7 @@
         ]
       },
       {
-        "text": "\nTrap: Substituting a stimulant is reasonable for persistent bulk intolerance, but a sudden large increase can itself cause transient symptoms.\n\nReference · Hazzard 8e, ch. 87, pp. 1366, 1370, 1375–1377, 1379 and Chang et al., Gastroenterology 2023, Fiber and Polyethylene Glycol, recommendations 1–2."
+        "text": "\nTrap: An immediate target of 20 g reaches the usual range, but a large abrupt increase can provoke recurrent bloating.\n\nReference · Hazzard 8e, ch. 87, pp. 1366 and 1370. Chang et al., Gastroenterology 2023, Fiber supplementation."
       }
     ],
     "content_changed": true
@@ -36369,20 +36369,20 @@
     "id": "mcq-3864f36f45040ed1b66400bd",
     "sourceIndex": 538,
     "kind": "practice",
-    "q": "An 81-year-old woman with chronic constipation has taken iron, calcium and amitriptyline at stable doses for years. Bowel symptoms intensified after verapamil was replaced by nifedipine. The clinician expected improvement after that substitution. Which prescription should be changed first?",
+    "q": "An 81-year-old develops severe constipation after several prescriptions change during rehabilitation. During evaluation of lightheadedness, electrocardiography shows new slowing of atrioventricular conduction. Which recently prescribed drug best explains the combined findings?",
     "o": [
-      "Her iron replacement",
-      "Her tricyclic medication",
-      "Her calcium tablets",
-      "Her antihypertensive"
+      "Amitriptyline",
+      "Iron sulfate",
+      "Oxycodone",
+      "Verapamil"
     ],
     "c": 3,
     "accepted": [
       3
     ],
     "t": "Hazzard",
-    "explanation": "**Verapamil and nifedipine both markedly inhibit lower bowel motility. Replace the calcium channel blocker with a different antihypertensive class.**\n\n**A. Her iron replacement.** Increasing the iron dose can aggravate bowel symptoms, but the amount has remained stable for years.\n**B. Her tricyclic medication.** A newly introduced tricyclic could impair motility, whereas its stable dose predates the deterioration.\n**C. Her calcium tablets.** Additional calcium can worsen constipation, but the unchanged exposure is less closely linked to her recent decline.\n**D. Her antihypertensive.** The most recent change retained a strong inhibitor of rectosigmoid motility, matching the timing of deterioration.\n\nTrap: The tricyclic can cause constipation, but the recent switch between two strongly constipating antihypertensives better explains the timing.\n\nReference · Hazzard 8e, ch. 87, pp. 1358–1359, 1363, 1379, Table 87-5 and Figure 87-6.",
-    "ref": "Hazzard 8e, ch. 87, pp. 1358–1359, 1363, 1379, Table 87-5 and Figure 87-6",
+    "explanation": "**Verapamil inhibits rectosigmoid smooth muscle activity. It also slows atrioventricular conduction, making it the likely contributor to both changes.**\n\n**A. Amitriptyline.** An anticholinergic pattern with dry mouth and tachycardia would favor this drug, whereas the new finding is delayed atrioventricular conduction.\n**B. Iron sulfate.** Escalation of ferrous sulfate above 325 mg daily can increase gastrointestinal toxicity, but it does not account for the new conduction pattern.\n**C. Oxycodone.** Constipation accompanied by sedation and respiratory depression would favor an opioid effect over a primary slowing of atrioventricular conduction.\n**D. Verapamil.** This calcium channel blocker can cause severe constipation, and the accompanying conduction delay helps distinguish it from the other constipating agents.\n\nTrap: Oxycodone often causes constipation, but the new conduction delay makes a rate-slowing calcium channel blocker a closer fit.\n\nReference · Hazzard 8e, ch. 87, pp. 1358–1359 and ch. 68, pp. 1060, 1064. Joglar et al., Circulation 2024, Specific Pharmacological Agents for Rate Control.",
+    "ref": "Hazzard 8e, ch. 87, pp. 1358–1359 and ch. 68, pp. 1060, 1064. Joglar et al., Circulation 2024, Specific Pharmacological Agents for Rate Control",
     "images": [],
     "topic": 12,
     "law": false,
@@ -36394,43 +36394,43 @@
       "release": "practice-rewrite-18",
       "route": "practice-rewrite",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 87",
-      "locator": "Hazzard 8e, ch. 87, pp. 1358–1359, 1363, 1379, Table 87-5 and Figure 87-6",
+      "locator": "Hazzard 8e, ch. 87, pp. 1358–1359 and ch. 68, pp. 1060, 1064. Joglar et al., Circulation 2024, Specific Pharmacological Agents for Rate Control",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-16T00:32:00+00:00"
+      "changedAt": "2026-12-16T00:49:17+00:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Her iron replacement.** Increasing the iron dose can aggravate bowel symptoms, but the amount has remained stable for years."
+          "body": ". Amitriptyline.** An anticholinergic pattern with dry mouth and tachycardia would favor this drug, whereas the new finding is delayed atrioventricular conduction."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Her tricyclic medication.** A newly introduced tricyclic could impair motility, whereas its stable dose predates the deterioration."
+          "body": ". Iron sulfate.** Escalation of ferrous sulfate above 325 mg daily can increase gastrointestinal toxicity, but it does not account for the new conduction pattern."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Her calcium tablets.** Additional calcium can worsen constipation, but the unchanged exposure is less closely linked to her recent decline."
+          "body": ". Oxycodone.** Constipation accompanied by sedation and respiratory depression would favor an opioid effect over a primary slowing of atrioventricular conduction."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Her antihypertensive.** The most recent change retained a strong inhibitor of rectosigmoid motility, matching the timing of deterioration."
+          "body": ". Verapamil.** This calcium channel blocker can cause severe constipation, and the accompanying conduction delay helps distinguish it from the other constipating agents."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Verapamil and nifedipine both markedly inhibit lower bowel motility. Replace the calcium channel blocker with a different antihypertensive class.**\n"
+        "text": "**Verapamil inhibits rectosigmoid smooth muscle activity. It also slows atrioventricular conduction, making it the likely contributor to both changes.**\n"
       },
       {
         "options": [
@@ -36453,7 +36453,7 @@
         ]
       },
       {
-        "text": "\nTrap: The tricyclic can cause constipation, but the recent switch between two strongly constipating antihypertensives better explains the timing.\n\nReference · Hazzard 8e, ch. 87, pp. 1358–1359, 1363, 1379, Table 87-5 and Figure 87-6."
+        "text": "\nTrap: Oxycodone often causes constipation, but the new conduction delay makes a rate-slowing calcium channel blocker a closer fit.\n\nReference · Hazzard 8e, ch. 87, pp. 1358–1359 and ch. 68, pp. 1060, 1064. Joglar et al., Circulation 2024, Specific Pharmacological Agents for Rate Control."
       }
     ],
     "content_changed": true
@@ -36554,19 +36554,19 @@
     "id": "mcq-a6c57fcadb249c4088bc78de",
     "sourceIndex": 540,
     "kind": "practice",
-    "q": "An 85-year-old with Parkinson disease and longstanding constipation develops obstipation and asymmetric distension after hip surgery. Potassium is 3.0 mmol/L. Radiography shows a giant coffee-bean loop projecting toward the upper abdomen. The rectal vault is empty. Which diagnosis should prompt urgent evaluation?",
+    "q": "An 85-year-old with Parkinson disease and chronic constipation develops obstipation after hip surgery. Potassium is 3.0 mmol/L. Radiography shows a single grossly dilated loop extending from the pelvis above the transverse colon, with its two limbs closely apposed. Which diagnosis warrants urgent evaluation?",
     "o": [
+      "Sigmoid colon volvulus",
       "Colonic pseudo-obstruction",
       "Proximal fecal impaction",
-      "Obstructing bowel tumor",
-      "Sigmoid colon volvulus"
+      "Obstructing bowel tumor"
     ],
-    "c": 3,
+    "c": 0,
     "accepted": [
-      3
+      0
     ],
     "t": "Hazzard",
-    "explanation": "**Constipation in Parkinson disease predisposes to sigmoid volvulus. A large coffee-bean loop favors torsion over postoperative pseudo-obstruction.**\n\n**A. Colonic pseudo-obstruction.** Postoperative immobility and hypokalemia fit, but diffuse dilation without a mechanical twist would be more characteristic.\n**B. Proximal fecal impaction.** A proximal impaction can leave the rectum empty, but imaging would show retained stool within the dilated colon.\n**C. Obstructing bowel tumor.** A focal neoplastic obstruction can mimic this illness, but the characteristic loop suggests torsion rather than a mass.\n**D. Sigmoid colon volvulus.** The configuration and upward projection of the dilated loop favor a twisted sigmoid segment.\n\nTrap: Colonic pseudo-obstruction is plausible after surgery, but hypokalemia also occurs with volvulus and the film favors torsion.\n\nReference · Hazzard 8e, ch. 87, pp. 1361–1362, 1365 and Tian et al., World J Emerg Surg 2023, recommendations 1–3.",
+    "explanation": "**Constipation in Parkinson disease predisposes to sigmoid volvulus. A single folded loop projecting into the upper abdomen favors torsion over postoperative pseudo-obstruction.**\n\n**A. Sigmoid colon volvulus.** The upward projection and closely apposed walls of the distended loop favor a twisted sigmoid segment.\n**B. Colonic pseudo-obstruction.** Postoperative immobility and hypokalemia fit, but generalized colonic dilation with a prominent cecum would be more characteristic.\n**C. Proximal fecal impaction.** Extensive retained stool within the dilated colon would support impaction rather than the single dominant gas-filled loop.\n**D. Obstructing bowel tumor.** A focal neoplastic obstruction can mimic this illness, but the configuration favors a twisted segment over a mass.\n\nTrap: Colonic pseudo-obstruction is plausible after surgery, but hypokalemia also occurs with volvulus and the film favors torsion.\n\nReference · Hazzard 8e, ch. 87, pp. 1361–1362, 1365 and Tian et al., World J Emerg Surg 2023, recommendations 1–3.",
     "ref": "Hazzard 8e, ch. 87, pp. 1361–1362, 1365 and Tian et al., World J Emerg Surg 2023, recommendations 1–3",
     "images": [],
     "topic": 12,
@@ -36580,41 +36580,41 @@
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 87",
       "locator": "Hazzard 8e, ch. 87, pp. 1361–1362, 1365 and Tian et al., World J Emerg Surg 2023, recommendations 1–3",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-16T00:32:00+00:00"
+      "changedAt": "2026-12-16T00:49:17+00:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Colonic pseudo-obstruction.** Postoperative immobility and hypokalemia fit, but diffuse dilation without a mechanical twist would be more characteristic."
+          "body": ". Sigmoid colon volvulus.** The upward projection and closely apposed walls of the distended loop favor a twisted sigmoid segment."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Proximal fecal impaction.** A proximal impaction can leave the rectum empty, but imaging would show retained stool within the dilated colon."
+          "body": ". Colonic pseudo-obstruction.** Postoperative immobility and hypokalemia fit, but generalized colonic dilation with a prominent cecum would be more characteristic."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Obstructing bowel tumor.** A focal neoplastic obstruction can mimic this illness, but the characteristic loop suggests torsion rather than a mass."
+          "body": ". Proximal fecal impaction.** Extensive retained stool within the dilated colon would support impaction rather than the single dominant gas-filled loop."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Sigmoid colon volvulus.** The configuration and upward projection of the dilated loop favor a twisted sigmoid segment."
+          "body": ". Obstructing bowel tumor.** A focal neoplastic obstruction can mimic this illness, but the configuration favors a twisted segment over a mass."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Constipation in Parkinson disease predisposes to sigmoid volvulus. A large coffee-bean loop favors torsion over postoperative pseudo-obstruction.**\n"
+        "text": "**Constipation in Parkinson disease predisposes to sigmoid volvulus. A single folded loop projecting into the upper abdomen favors torsion over postoperative pseudo-obstruction.**\n"
       },
       {
         "options": [
@@ -48293,20 +48293,20 @@
     "id": "mcq-f51c623cfb0ee12ae40816bd",
     "sourceIndex": 668,
     "kind": "practice",
-    "q": "A 75-year-old woman struggles to carry groceries. Grip is 14 kg, appendicular muscle mass indexed to height squared is 5.1 kg/m² and usual walking speed is 1.0 m/s. Which finding determines her current diagnosis after weakness is assessed?",
+    "q": "A 75-year-old woman with sarcopenia had grip strength of 14 kg, indexed appendicular lean mass of 5.1 kg/m² and usual gait speed of 0.97 m/s. She returns after two falls. Which follow-up result warrants reclassification as severe sarcopenia?",
     "o": [
-      "Slow gait indicates severe involvement",
-      "Low muscle quantity confirms sarcopenia",
-      "Preserved strength indicates isolated wasting",
-      "Muscle quantity remains above threshold"
+      "400 m completed in 5 minutes",
+      "Timed Up and Go in 22 seconds",
+      "Usual walking speed of 0.84 m/s",
+      "Short Physical Performance Battery of 9"
     ],
     "c": 1,
     "accepted": [
       1
     ],
     "t": "Hazzard",
-    "explanation": "**Grip below 16 kg indicates weakness. A muscle index below 5.5 kg/m² confirms sarcopenia in this woman despite preserved walking performance.**\n\n**A. Slow gait indicates severe involvement.** With weakness and low mass, walking at 0.8 m/s or less would indicate severe involvement. Her walking speed is higher.\n**B. Low muscle quantity confirms sarcopenia.** Her index of 5.1 kg/m² is low and provides confirmation after the grip finding.\n**C. Preserved strength indicates isolated wasting.** Her grip is below 16 kg, so the low tissue quantity is accompanied by loss of strength.\n**D. Muscle quantity remains above threshold.** A normal index would leave low grip without confirmation from muscle quantity, whereas her index is low.\n\nTrap: Slow gait would signal severe involvement, but 1.0 m/s exceeds that threshold even though carrying groceries is difficult.\n\nReference · Hazzard 8e, pp. 732, 735, Table 49-4 and Cruz-Jentoft et al., Age and Ageing 2019, Tables 1 and 3.",
-    "ref": "Hazzard 8e, pp. 732, 735, Table 49-4 and Cruz-Jentoft et al., Age and Ageing 2019, Tables 1 and 3",
+    "explanation": "**Severe sarcopenia requires poor physical performance in addition to weakness and low muscle quantity. A Timed Up and Go result of at least 20 seconds establishes that added deficit.**\n\n**A. 400 m completed in 5 minutes.** Inability to finish 400 m or taking at least 6 minutes indicates low performance, whereas 5 minutes does not.\n**B. Timed Up and Go in 22 seconds.** The result crosses the 20-second performance threshold. Her initial grip was already below 16 kg and her indexed lean mass below 5.5 kg/m².\n**C. Usual walking speed of 0.84 m/s.** Her slowing deserves attention, but the severity threshold for this measure is 0.8 m/s or less.\n**D. Short Physical Performance Battery of 9.** The battery identifies poor performance at 8 points or fewer, so a result of 9 remains above that threshold.\n\nTrap: Usual walking speed of 0.84 m/s represents a clinically important fall from baseline. It predicts risk even though the absolute value is above the threshold for severe disease.\n\nReference · Hazzard 8e, pp. 732, 735–736, Table 49-4 and Cruz-Jentoft et al., Age and Ageing 2019, Tables 1 and 3.",
+    "ref": "Hazzard 8e, pp. 732, 735–736, Table 49-4 and Cruz-Jentoft et al., Age and Ageing 2019, Tables 1 and 3",
     "images": [],
     "topic": 3,
     "law": false,
@@ -48320,43 +48320,43 @@
       "release": "practice-rewrite-18",
       "route": "practice-rewrite",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 49",
-      "locator": "Hazzard 8e, pp. 732, 735, Table 49-4 and Cruz-Jentoft et al., Age and Ageing 2019, Tables 1 and 3",
+      "locator": "Hazzard 8e, pp. 732, 735–736, Table 49-4 and Cruz-Jentoft et al., Age and Ageing 2019, Tables 1 and 3",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-16T00:32:00+00:00"
+      "changedAt": "2026-12-16T00:49:17+00:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Slow gait indicates severe involvement.** With weakness and low mass, walking at 0.8 m/s or less would indicate severe involvement. Her walking speed is higher."
+          "body": ". 400 m completed in 5 minutes.** Inability to finish 400 m or taking at least 6 minutes indicates low performance, whereas 5 minutes does not."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Low muscle quantity confirms sarcopenia.** Her index of 5.1 kg/m² is low and provides confirmation after the grip finding."
+          "body": ". Timed Up and Go in 22 seconds.** The result crosses the 20-second performance threshold. Her initial grip was already below 16 kg and her indexed lean mass below 5.5 kg/m²."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Preserved strength indicates isolated wasting.** Her grip is below 16 kg, so the low tissue quantity is accompanied by loss of strength."
+          "body": ". Usual walking speed of 0.84 m/s.** Her slowing deserves attention, but the severity threshold for this measure is 0.8 m/s or less."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Muscle quantity remains above threshold.** A normal index would leave low grip without confirmation from muscle quantity, whereas her index is low."
+          "body": ". Short Physical Performance Battery of 9.** The battery identifies poor performance at 8 points or fewer, so a result of 9 remains above that threshold."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Grip below 16 kg indicates weakness. A muscle index below 5.5 kg/m² confirms sarcopenia in this woman despite preserved walking performance.**\n"
+        "text": "**Severe sarcopenia requires poor physical performance in addition to weakness and low muscle quantity. A Timed Up and Go result of at least 20 seconds establishes that added deficit.**\n"
       },
       {
         "options": [
@@ -48379,7 +48379,7 @@
         ]
       },
       {
-        "text": "\nTrap: Slow gait would signal severe involvement, but 1.0 m/s exceeds that threshold even though carrying groceries is difficult.\n\nReference · Hazzard 8e, pp. 732, 735, Table 49-4 and Cruz-Jentoft et al., Age and Ageing 2019, Tables 1 and 3."
+        "text": "\nTrap: Usual walking speed of 0.84 m/s represents a clinically important fall from baseline. It predicts risk even though the absolute value is above the threshold for severe disease.\n\nReference · Hazzard 8e, pp. 732, 735–736, Table 49-4 and Cruz-Jentoft et al., Age and Ageing 2019, Tables 1 and 3."
       }
     ],
     "content_changed": true
@@ -48480,20 +48480,20 @@
     "id": "mcq-7d309c3a25c7a401a0757cfc",
     "sourceIndex": 670,
     "kind": "practice",
-    "q": "A 79-year-old with sarcopenia and osteoporosis is preparing for supervised resistance training. She had a low-trauma vertebral fracture last year. Standing blood pressure is stable, balance is steady and joint motion is full and painless. Which priority should shape her initial prescription?",
+    "q": "A 79-year-old undergoing rehabilitation for sarcopenia after an osteoporotic vertebral fracture walks with a frame. Her trunk bends progressively as she walks. Upright strengthening provokes focal pain despite analgesia. Which addition best addresses the postural problem now?",
     "o": [
-      "Limit stress on vulnerable bone",
-      "Start with prolonged flexibility work",
-      "Prioritize supported balance practice",
-      "Monitor for orthostatic intolerance"
+      "Supine back extensor exercises",
+      "Resisted repeated chair stands",
+      "Standing weight shifts",
+      "Shoulder mobility exercises"
     ],
     "c": 0,
     "accepted": [
       0
     ],
     "t": "Hazzard",
-    "explanation": "**Combined muscle and bone loss increases vulnerability. Modify resistance to avoid excessive stress at fragile skeletal sites.**\n\n**A. Limit stress on vulnerable bone.** The previous vertebral fracture makes the distribution of bone loss relevant when selecting safe resistance.\n**B. Start with prolonged flexibility work.** Restricted joint motion would justify stretching, whereas she moves through the available range without pain.\n**C. Prioritize supported balance practice.** Difficulty maintaining a stable stance would favor postural training, but her standing balance is preserved.\n**D. Monitor for orthostatic intolerance.** A symptomatic pressure fall would call for targeted postural monitoring, but her upright measurements remain stable.\n\nTrap: Supported balance practice can reduce instability, but it cannot substitute for modifying resistance when fracture risk is the concern.\n\nReference · Hazzard 8e, pp. 734, 737, 824–825 and Izquierdo et al., Journal of Nutrition, Health and Aging 2025, section 2.11.",
-    "ref": "Hazzard 8e, pp. 734, 737, 824–825 and Izquierdo et al., Journal of Nutrition, Health and Aging 2025, section 2.11",
+    "explanation": "**After a painful vertebral fracture, training the back extensors in an unloaded position can improve postural support with less stress on the spine.**\n\n**A. Supine back extensor exercises.** Back extensor strengthening is part of vertebral fracture rehabilitation. Starting supine accommodates the pain that prevents upright loading.\n**B. Resisted repeated chair stands.** These build transfer capacity, whereas her limitation appears as progressive trunk flexion during walking.\n**C. Standing weight shifts.** Weight transfer drills address instability as the center of gravity moves between feet, but her forward collapse reflects loss of postural endurance under load.\n**D. Shoulder mobility exercises.** Restricted shoulder motion interferes with overhead reach and would justify targeted flexibility work, but fails to explain the painful change in trunk position.\n\nTrap: Standing weight shifts can improve walking stability, but they reproduce the loading that already limits her training.\n\nReference · Hazzard 8e, pp. 737, 824–825, National Osteoporosis Guideline Group 2024, Section 8, p. 44 and Izquierdo et al., Journal of Nutrition, Health and Aging 2025, Progressive resistance training.",
+    "ref": "Hazzard 8e, pp. 737, 824–825, National Osteoporosis Guideline Group 2024, Section 8, p. 44 and Izquierdo et al., Journal of Nutrition, Health and Aging 2025, Progressive resistance training",
     "images": [],
     "topic": 3,
     "law": false,
@@ -48507,43 +48507,43 @@
       "release": "practice-rewrite-18",
       "route": "practice-rewrite",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 49",
-      "locator": "Hazzard 8e, pp. 734, 737, 824–825 and Izquierdo et al., Journal of Nutrition, Health and Aging 2025, section 2.11",
+      "locator": "Hazzard 8e, pp. 737, 824–825, National Osteoporosis Guideline Group 2024, Section 8, p. 44 and Izquierdo et al., Journal of Nutrition, Health and Aging 2025, Progressive resistance training",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-16T00:32:00+00:00"
+      "changedAt": "2026-12-16T00:49:17+00:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Limit stress on vulnerable bone.** The previous vertebral fracture makes the distribution of bone loss relevant when selecting safe resistance."
+          "body": ". Supine back extensor exercises.** Back extensor strengthening is part of vertebral fracture rehabilitation. Starting supine accommodates the pain that prevents upright loading."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Start with prolonged flexibility work.** Restricted joint motion would justify stretching, whereas she moves through the available range without pain."
+          "body": ". Resisted repeated chair stands.** These build transfer capacity, whereas her limitation appears as progressive trunk flexion during walking."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Prioritize supported balance practice.** Difficulty maintaining a stable stance would favor postural training, but her standing balance is preserved."
+          "body": ". Standing weight shifts.** Weight transfer drills address instability as the center of gravity moves between feet, but her forward collapse reflects loss of postural endurance under load."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Monitor for orthostatic intolerance.** A symptomatic pressure fall would call for targeted postural monitoring, but her upright measurements remain stable."
+          "body": ". Shoulder mobility exercises.** Restricted shoulder motion interferes with overhead reach and would justify targeted flexibility work, but fails to explain the painful change in trunk position."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Combined muscle and bone loss increases vulnerability. Modify resistance to avoid excessive stress at fragile skeletal sites.**\n"
+        "text": "**After a painful vertebral fracture, training the back extensors in an unloaded position can improve postural support with less stress on the spine.**\n"
       },
       {
         "options": [
@@ -48566,7 +48566,7 @@
         ]
       },
       {
-        "text": "\nTrap: Supported balance practice can reduce instability, but it cannot substitute for modifying resistance when fracture risk is the concern.\n\nReference · Hazzard 8e, pp. 734, 737, 824–825 and Izquierdo et al., Journal of Nutrition, Health and Aging 2025, section 2.11."
+        "text": "\nTrap: Standing weight shifts can improve walking stability, but they reproduce the loading that already limits her training.\n\nReference · Hazzard 8e, pp. 737, 824–825, National Osteoporosis Guideline Group 2024, Section 8, p. 44 and Izquierdo et al., Journal of Nutrition, Health and Aging 2025, Progressive resistance training."
       }
     ],
     "sourceOptionOrder": true,
@@ -48853,20 +48853,20 @@
     "id": "mcq-a68de385a542f021e5f4093e",
     "sourceIndex": 674,
     "kind": "practice",
-    "q": "An 80-year-old woman with increasing fatigue weighs the same as last year. Her waist has expanded, examination confirms excess adiposity and leg power has fallen. Grip is 14 kg. What investigation would distinguish muscle loss masked by weight stability from obesity with preserved muscle quantity?",
+    "q": "An 80-year-old woman with obesity struggles to carry shopping despite unchanged weight. Repeated grip strength is 14 kg. She previously fractured her wrist after a standing-height fall and has had no skeletal assessment. Which investigation best informs management of both risks?",
     "o": [
-      "Repeated unaided chair rise test",
+      "Bedside bioimpedance analysis",
       "Dual-energy X-ray absorptiometry",
-      "Usual walking speed assessment",
-      "Physical frailty assessment"
+      "Computed tomography of the trunk",
+      "Magnetic resonance of the thigh"
     ],
     "c": 1,
     "accepted": [
       1
     ],
     "t": "Hazzard",
-    "explanation": "**Stable weight can conceal muscle depletion when fat increases. Measure appendicular lean mass to investigate sarcopenic obesity.**\n\n**A. Repeated unaided chair rise test.** This estimates leg strength when grip is unreliable, whereas weakness has already been demonstrated.\n**B. Dual-energy X-ray absorptiometry.** This estimates muscle quantity directly enough to investigate whether the documented weakness accompanies reduced lean tissue.\n**C. Usual walking speed assessment.** Walking speed grades the functional impact of confirmed sarcopenia but does not establish whether lean tissue has declined.\n**D. Physical frailty assessment.** A broader assessment addresses vulnerability involving exhaustion and inactivity, whereas the immediate question concerns tissue quantity.\n\nTrap: Physical frailty assessment can miss the change in body composition if stable weight obscures concurrent muscle loss.\n\nReference · Hazzard 8e, pp. 619–620, 735–736 and Cruz-Jentoft et al., Age and Ageing 2019, Muscle quantity and Sarcopenic obesity.",
-    "ref": "Hazzard 8e, pp. 619–620, 735–736 and Cruz-Jentoft et al., Age and Ageing 2019, Muscle quantity and Sarcopenic obesity",
+    "explanation": "**Dual-energy X-ray absorptiometry can assess bone density and appendicular lean mass. A grip below 16 kg in a woman raises suspicion of sarcopenia even at a high body weight.**\n\n**A. Bedside bioimpedance analysis.** Portability favors this approach for a housebound patient, but an estimate of muscle mass leaves her fracture risk incompletely assessed.\n**B. Dual-energy X-ray absorptiometry.** Measuring lean tissue in the limbs can help confirm sarcopenia. The wrist fracture makes simultaneous evaluation for osteoporosis particularly valuable.\n**C. Computed tomography of the trunk.** Abdominal images taken for cancer care can reveal muscle depletion, but obtaining them solely for weakness misses the opportunity for standard bone density assessment.\n**D. Magnetic resonance of the thigh.** Imaging the thigh can reveal muscle inflammation when myositis is suspected, but it leaves the implications of her wrist fracture unresolved.\n\nTrap: Bedside bioimpedance analysis is a practical test for muscle loss, but her previous low-trauma fracture makes bone density relevant at the same visit.\n\nReference · Hazzard 8e, pp. 734–735, 1591, Table 49-4 and Cruz-Jentoft et al., Age and Ageing 2019, Muscle quantity and Table 3.",
+    "ref": "Hazzard 8e, pp. 734–735, 1591, Table 49-4 and Cruz-Jentoft et al., Age and Ageing 2019, Muscle quantity and Table 3",
     "images": [],
     "topic": 3,
     "law": false,
@@ -48880,43 +48880,43 @@
       "release": "practice-rewrite-18",
       "route": "practice-rewrite",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 49",
-      "locator": "Hazzard 8e, pp. 619–620, 735–736 and Cruz-Jentoft et al., Age and Ageing 2019, Muscle quantity and Sarcopenic obesity",
+      "locator": "Hazzard 8e, pp. 734–735, 1591, Table 49-4 and Cruz-Jentoft et al., Age and Ageing 2019, Muscle quantity and Table 3",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-16T00:32:00+00:00"
+      "changedAt": "2026-12-16T00:49:17+00:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Repeated unaided chair rise test.** This estimates leg strength when grip is unreliable, whereas weakness has already been demonstrated."
+          "body": ". Bedside bioimpedance analysis.** Portability favors this approach for a housebound patient, but an estimate of muscle mass leaves her fracture risk incompletely assessed."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Dual-energy X-ray absorptiometry.** This estimates muscle quantity directly enough to investigate whether the documented weakness accompanies reduced lean tissue."
+          "body": ". Dual-energy X-ray absorptiometry.** Measuring lean tissue in the limbs can help confirm sarcopenia. The wrist fracture makes simultaneous evaluation for osteoporosis particularly valuable."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Usual walking speed assessment.** Walking speed grades the functional impact of confirmed sarcopenia but does not establish whether lean tissue has declined."
+          "body": ". Computed tomography of the trunk.** Abdominal images taken for cancer care can reveal muscle depletion, but obtaining them solely for weakness misses the opportunity for standard bone density assessment."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Physical frailty assessment.** A broader assessment addresses vulnerability involving exhaustion and inactivity, whereas the immediate question concerns tissue quantity."
+          "body": ". Magnetic resonance of the thigh.** Imaging the thigh can reveal muscle inflammation when myositis is suspected, but it leaves the implications of her wrist fracture unresolved."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Stable weight can conceal muscle depletion when fat increases. Measure appendicular lean mass to investigate sarcopenic obesity.**\n"
+        "text": "**Dual-energy X-ray absorptiometry can assess bone density and appendicular lean mass. A grip below 16 kg in a woman raises suspicion of sarcopenia even at a high body weight.**\n"
       },
       {
         "options": [
@@ -48939,7 +48939,7 @@
         ]
       },
       {
-        "text": "\nTrap: Physical frailty assessment can miss the change in body composition if stable weight obscures concurrent muscle loss.\n\nReference · Hazzard 8e, pp. 619–620, 735–736 and Cruz-Jentoft et al., Age and Ageing 2019, Muscle quantity and Sarcopenic obesity."
+        "text": "\nTrap: Bedside bioimpedance analysis is a practical test for muscle loss, but her previous low-trauma fracture makes bone density relevant at the same visit.\n\nReference · Hazzard 8e, pp. 734–735, 1591, Table 49-4 and Cruz-Jentoft et al., Age and Ageing 2019, Muscle quantity and Table 3."
       }
     ],
     "content_changed": true
@@ -49323,20 +49323,20 @@
     "id": "mcq-d508d06fd10848c4c580797c",
     "sourceIndex": 679,
     "kind": "practice",
-    "q": "A 79-year-old with frailty lives alone. The pharmacy and grocer deliver weekly. She prepares a full meal and sorts tablets correctly during a home visit. After increasing paid help with bathing, her weight drops and several refills lapse. Which assessment best addresses both changes?",
+    "q": "A 79-year-old with frailty is hospitalized with pneumonia. After intravenous fluids her weight increases by 2 kg, yet albumin falls from 34 to 29 g/L. Her daughter has begun helping at meals. Which measurement should guide nutritional support during the next 48 hours?",
     "o": [
-      "Household finances",
-      "Manual dexterity",
-      "Transport availability",
-      "Regimen complexity"
+      "Calorie count",
+      "Weight trend",
+      "Serum albumin",
+      "Body mass index"
     ],
     "c": 0,
     "accepted": [
       0
     ],
     "t": "Hazzard",
-    "explanation": "**New care costs can displace spending on food and medicines. Paired weight loss and missed refills justify asking about financial strain.**\n\n**A. Household finances.** The added expense of personal assistance precedes both losses, while observed performance and delivery arrangements suggest preserved practical access.\n**B. Manual dexterity.** Difficulty opening packages could affect both nutrition and dosing, but direct observation shows she can handle food and tablets.\n**C. Transport availability.** Dependence on a driver would matter if suppliers required collection, whereas both deliver to her apartment.\n**D. Regimen complexity.** Scattered omissions after adding multiple administration times would support this explanation, but the loss of weight alongside missed refills suggests a broader barrier.\n\nTrap: Transport availability can limit shopping in frailty, but both suppliers already bring goods to her home.\n\nReference · Hazzard 8e, ch. 8, pp. 123–125, Economic Assessment, and ch. 22, p. 313. Dent et al., Journal of Nutrition, Health and Aging 2019, Recommendations for Management.",
-    "ref": "Hazzard 8e, ch. 8, pp. 123–125, Economic Assessment, and ch. 22, p. 313. Dent et al., Journal of Nutrition, Health and Aging 2019, Recommendations for Management",
+    "explanation": "**Acute illness can depress albumin independently of intake. Compare recorded consumption with estimated requirements to detect a nutritional shortfall during hospitalization.**\n\n**A. Calorie count.** Measurement during assisted meals shows whether oral intake meets her current requirements despite the fluid-related changes in weight.\n**B. Weight trend.** Serial weight is practical during stable outpatient follow-up, but fluid administration complicates the interpretation of her recent gain.\n**C. Serum albumin.** Albumin can provide baseline information when stable, but inflammation can cause an acute fall independently of nutritional depletion.\n**D. Body mass index.** This helps classify body size at baseline, but the current weight includes recent fluid gain and cannot establish intake over 48 hours.\n\nTrap: The weight trend looks reassuring, but a rise of 2 kg after intravenous fluids cannot establish whether food intake is adequate.\n\nReference · Hazzard 8e, ch. 8, pp. 119–120, Malnutrition and Weight Loss, and ch. 30, pp. 424–425, Assessment of Nutritional Status.",
+    "ref": "Hazzard 8e, ch. 8, pp. 119–120, Malnutrition and Weight Loss, and ch. 30, pp. 424–425, Assessment of Nutritional Status",
     "images": [],
     "topic": 3,
     "law": false,
@@ -49347,43 +49347,43 @@
       "release": "practice-rewrite-17",
       "route": "practice-rewrite",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 8",
-      "locator": "Hazzard 8e, ch. 8, pp. 123–125, Economic Assessment, and ch. 22, p. 313. Dent et al., Journal of Nutrition, Health and Aging 2019, Recommendations for Management",
+      "locator": "Hazzard 8e, ch. 8, pp. 119–120, Malnutrition and Weight Loss, and ch. 30, pp. 424–425, Assessment of Nutritional Status",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-16T00:28:16+00:00"
+      "changedAt": "2026-12-16T00:49:17+00:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Household finances.** The added expense of personal assistance precedes both losses, while observed performance and delivery arrangements suggest preserved practical access."
+          "body": ". Calorie count.** Measurement during assisted meals shows whether oral intake meets her current requirements despite the fluid-related changes in weight."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Manual dexterity.** Difficulty opening packages could affect both nutrition and dosing, but direct observation shows she can handle food and tablets."
+          "body": ". Weight trend.** Serial weight is practical during stable outpatient follow-up, but fluid administration complicates the interpretation of her recent gain."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Transport availability.** Dependence on a driver would matter if suppliers required collection, whereas both deliver to her apartment."
+          "body": ". Serum albumin.** Albumin can provide baseline information when stable, but inflammation can cause an acute fall independently of nutritional depletion."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Regimen complexity.** Scattered omissions after adding multiple administration times would support this explanation, but the loss of weight alongside missed refills suggests a broader barrier."
+          "body": ". Body mass index.** This helps classify body size at baseline, but the current weight includes recent fluid gain and cannot establish intake over 48 hours."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**New care costs can displace spending on food and medicines. Paired weight loss and missed refills justify asking about financial strain.**\n"
+        "text": "**Acute illness can depress albumin independently of intake. Compare recorded consumption with estimated requirements to detect a nutritional shortfall during hospitalization.**\n"
       },
       {
         "options": [
@@ -49406,7 +49406,7 @@
         ]
       },
       {
-        "text": "\nTrap: Transport availability can limit shopping in frailty, but both suppliers already bring goods to her home.\n\nReference · Hazzard 8e, ch. 8, pp. 123–125, Economic Assessment, and ch. 22, p. 313. Dent et al., Journal of Nutrition, Health and Aging 2019, Recommendations for Management."
+        "text": "\nTrap: The weight trend looks reassuring, but a rise of 2 kg after intravenous fluids cannot establish whether food intake is adequate.\n\nReference · Hazzard 8e, ch. 8, pp. 119–120, Malnutrition and Weight Loss, and ch. 30, pp. 424–425, Assessment of Nutritional Status."
       }
     ],
     "content_changed": true
@@ -81874,20 +81874,20 @@
     "id": "mcq-f1e5d16f6095d04ef348147c",
     "sourceIndex": 1032,
     "kind": "practice",
-    "q": "An 83-year-old on prolonged high-dose prednisone develops difficulty rising despite controlled inflammation. Grip and lean mass were normal 3 months ago and are now low. Hip weakness is painless, creatine kinase and vitamin D are normal. She remains active and well nourished. Which contributor is most likely?",
+    "q": "An 83-year-old taking prednisone for polymyalgia rheumatica has new difficulty rising and a waddling gait. She has lost thigh muscle and reports morning aching. She reports tenderness over the ribs and shins. Alkaline phosphatase is elevated. Which contributor to weakness should be investigated first?",
     "o": [
-      "Inactivity-related wasting",
-      "Undernutrition-related wasting",
-      "Vitamin D deficiency myopathy",
-      "Glucocorticoid myopathy"
+      "Glucocorticoid myopathy",
+      "Polymyalgia relapse",
+      "Autoimmune myositis",
+      "Osteomalacic myopathy"
     ],
     "c": 3,
     "accepted": [
       3
     ],
     "t": "Hazzard",
-    "explanation": "**New muscle loss within 6 months represents acute sarcopenia. Painless proximal weakness with normal creatine kinase during high-dose corticosteroid therapy suggests steroid myopathy.**\n\n**A. Inactivity-related wasting.** Prolonged bed rest can produce rapid muscle loss, but she remained mobile throughout treatment.\n**B. Undernutrition-related wasting.** Insufficient intake can reduce both strength and muscle quantity, whereas her nutritional status has remained adequate.\n**C. Vitamin D deficiency myopathy.** Severe deficiency can cause similar proximal weakness but is less likely with documented normal vitamin D status.\n**D. Glucocorticoid myopathy.** Prolonged high doses increase risk. Predominant hip weakness fits the typical distribution.\n\nTrap: Inactivity-related wasting is plausible after serious illness, but maintained activity and prolonged steroid exposure favor a medication effect.\n\nReference · Hazzard 8e, pp. 736, 1597 and Cruz-Jentoft et al., Age and Ageing 2019, Acute and chronic sarcopenia.",
-    "ref": "Hazzard 8e, pp. 736, 1597 and Cruz-Jentoft et al., Age and Ageing 2019, Acute and chronic sarcopenia",
+    "explanation": "**Osteomalacia can cause both bone tenderness and proximal muscle weakness. Involvement of the hip girdle can produce a waddling gait.**\n\n**A. Glucocorticoid myopathy.** Prednisone can weaken the hip girdle, but muscle atrophy alone does not account for tenderness at multiple bony sites.\n**B. Polymyalgia relapse.** Recurrence would favor shoulder and hip girdle pain with prolonged morning stiffness over tenderness along the ribs and shins.\n**C. Autoimmune myositis.** Symmetric proximal weakness can reflect muscle inflammation, but that pattern is more persuasive with elevated muscle enzymes than with evidence of skeletal disease.\n**D. Osteomalacic myopathy.** The raised alkaline phosphatase supports a disorder of bone mineralization in this setting. Vitamin D deficiency is a frequent cause in older people.\n\nTrap: Glucocorticoid myopathy explains difficulty rising, but tenderness over several bones shifts attention to defective mineralization.\n\nReference · Hazzard 8e, pp. 736–737, 1540, 1542, 1592, 1597, 1601 and Dent et al., International Clinical Practice Guidelines for Sarcopenia 2018, Vitamin D supplementation.",
+    "ref": "Hazzard 8e, pp. 736–737, 1540, 1542, 1592, 1597, 1601 and Dent et al., International Clinical Practice Guidelines for Sarcopenia 2018, Vitamin D supplementation",
     "images": [],
     "topic": 3,
     "law": false,
@@ -81901,43 +81901,43 @@
       "release": "practice-rewrite-18",
       "route": "practice-rewrite",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 49",
-      "locator": "Hazzard 8e, pp. 736, 1597 and Cruz-Jentoft et al., Age and Ageing 2019, Acute and chronic sarcopenia",
+      "locator": "Hazzard 8e, pp. 736–737, 1540, 1542, 1592, 1597, 1601 and Dent et al., International Clinical Practice Guidelines for Sarcopenia 2018, Vitamin D supplementation",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-16T00:32:00+00:00"
+      "changedAt": "2026-12-16T00:49:17+00:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Inactivity-related wasting.** Prolonged bed rest can produce rapid muscle loss, but she remained mobile throughout treatment."
+          "body": ". Glucocorticoid myopathy.** Prednisone can weaken the hip girdle, but muscle atrophy alone does not account for tenderness at multiple bony sites."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Undernutrition-related wasting.** Insufficient intake can reduce both strength and muscle quantity, whereas her nutritional status has remained adequate."
+          "body": ". Polymyalgia relapse.** Recurrence would favor shoulder and hip girdle pain with prolonged morning stiffness over tenderness along the ribs and shins."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Vitamin D deficiency myopathy.** Severe deficiency can cause similar proximal weakness but is less likely with documented normal vitamin D status."
+          "body": ". Autoimmune myositis.** Symmetric proximal weakness can reflect muscle inflammation, but that pattern is more persuasive with elevated muscle enzymes than with evidence of skeletal disease."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Glucocorticoid myopathy.** Prolonged high doses increase risk. Predominant hip weakness fits the typical distribution."
+          "body": ". Osteomalacic myopathy.** The raised alkaline phosphatase supports a disorder of bone mineralization in this setting. Vitamin D deficiency is a frequent cause in older people."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**New muscle loss within 6 months represents acute sarcopenia. Painless proximal weakness with normal creatine kinase during high-dose corticosteroid therapy suggests steroid myopathy.**\n"
+        "text": "**Osteomalacia can cause both bone tenderness and proximal muscle weakness. Involvement of the hip girdle can produce a waddling gait.**\n"
       },
       {
         "options": [
@@ -81960,7 +81960,7 @@
         ]
       },
       {
-        "text": "\nTrap: Inactivity-related wasting is plausible after serious illness, but maintained activity and prolonged steroid exposure favor a medication effect.\n\nReference · Hazzard 8e, pp. 736, 1597 and Cruz-Jentoft et al., Age and Ageing 2019, Acute and chronic sarcopenia."
+        "text": "\nTrap: Glucocorticoid myopathy explains difficulty rising, but tenderness over several bones shifts attention to defective mineralization.\n\nReference · Hazzard 8e, pp. 736–737, 1540, 1542, 1592, 1597, 1601 and Dent et al., International Clinical Practice Guidelines for Sarcopenia 2018, Vitamin D supplementation."
       }
     ],
     "content_changed": true
@@ -84642,20 +84642,20 @@
     "id": "mcq-a0f55cfbfc37629308eebbb8",
     "sourceIndex": 1062,
     "kind": "practice",
-    "q": "A 92-year-old with frailty completed initial therapy for sarcopenia. The therapist confirms safe independent performance. She attends clinic reliably but rarely completes sessions between appointments, saying the days feel empty since her husband died. Which arrangement best addresses the remaining barrier?",
+    "q": "A 92-year-old with sarcopenia trains on Monday and Tuesday afternoons. She completes all resistance exercises on Monday but struggles from the first set on Tuesday, with diffuse aching in the trained muscles. She recovers before the weekend. Which change best preserves the training benefit?",
     "o": [
-      "Individual instruction in technique",
-      "Assistance with travel arrangements",
-      "Independent practice with written guidance",
-      "Organized training with peers"
+      "Extend rest between exercise sets",
+      "Reduce the initial working weight",
+      "Arrange supervised group sessions",
+      "Leave one full day between visits"
     ],
     "c": 3,
     "accepted": [
       3
     ],
     "t": "Hazzard",
-    "explanation": "**Poor adherence despite reliable technique calls for participation support. Peer support can improve adherence when practice lapses outside supervised care.**\n\n**A. Individual instruction in technique.** Teaching takes priority when unsafe performance prevents independent exercise, whereas she performs the exercises safely.\n**B. Assistance with travel arrangements.** An unreliable ride can prevent regular therapy, whereas she attends clinic reliably and misses practice between visits.\n**C. Independent practice with written guidance.** Independent practice is reasonable once both technique and adherence are reliable, yet she misses most sessions alone.\n**D. Organized training with peers.** She has learned the movements, but isolation and missed practice between visits make group support relevant to adherence.\n\nTrap: Independent practice addresses access but leaves poor adherence unresolved despite her ability to follow the guide.\n\nReference · Hazzard 8e, p. 737 and Dent et al., International Clinical Practice Guidelines for Sarcopenia 2018, recommendation 3.",
-    "ref": "Hazzard 8e, p. 737 and Dent et al., International Clinical Practice Guidelines for Sarcopenia 2018, recommendation 3",
+    "explanation": "**Older adults may need longer recovery between resistance sessions. Allow at least one intervening day for muscle recovery.**\n\n**A. Extend rest between exercise sets.** Longer pauses help with fatigue accumulating during a session, whereas she struggles from the first set on the second day.\n**B. Reduce the initial working weight.** Excessive resistance would also interfere with her first session, which she completes before the delayed aching develops.\n**C. Arrange supervised group sessions.** Peer support can improve adherence when sessions are missed, whereas her difficulty arises during an attended session.\n**D. Leave one full day between visits.** Two sessions still meet the weekly minimum. Separating them lets the same muscle groups recover before the next session.\n\nTrap: Reducing the working weight is tempting, but delayed soreness can occur with an appropriate training load.\n\nReference · Hazzard 8e, pp. 737, 824 and Izquierdo et al., Journal of Nutrition, Health and Aging 2025, Progressive resistance training and Multicomponent training.",
+    "ref": "Hazzard 8e, pp. 737, 824 and Izquierdo et al., Journal of Nutrition, Health and Aging 2025, Progressive resistance training and Multicomponent training",
     "images": [],
     "topic": 3,
     "law": false,
@@ -84669,43 +84669,43 @@
       "release": "practice-rewrite-18",
       "route": "practice-rewrite",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 49",
-      "locator": "Hazzard 8e, p. 737 and Dent et al., International Clinical Practice Guidelines for Sarcopenia 2018, recommendation 3",
+      "locator": "Hazzard 8e, pp. 737, 824 and Izquierdo et al., Journal of Nutrition, Health and Aging 2025, Progressive resistance training and Multicomponent training",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-16T00:32:00+00:00"
+      "changedAt": "2026-12-16T00:49:17+00:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Individual instruction in technique.** Teaching takes priority when unsafe performance prevents independent exercise, whereas she performs the exercises safely."
+          "body": ". Extend rest between exercise sets.** Longer pauses help with fatigue accumulating during a session, whereas she struggles from the first set on the second day."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Assistance with travel arrangements.** An unreliable ride can prevent regular therapy, whereas she attends clinic reliably and misses practice between visits."
+          "body": ". Reduce the initial working weight.** Excessive resistance would also interfere with her first session, which she completes before the delayed aching develops."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Independent practice with written guidance.** Independent practice is reasonable once both technique and adherence are reliable, yet she misses most sessions alone."
+          "body": ". Arrange supervised group sessions.** Peer support can improve adherence when sessions are missed, whereas her difficulty arises during an attended session."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Organized training with peers.** She has learned the movements, but isolation and missed practice between visits make group support relevant to adherence."
+          "body": ". Leave one full day between visits.** Two sessions still meet the weekly minimum. Separating them lets the same muscle groups recover before the next session."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Poor adherence despite reliable technique calls for participation support. Peer support can improve adherence when practice lapses outside supervised care.**\n"
+        "text": "**Older adults may need longer recovery between resistance sessions. Allow at least one intervening day for muscle recovery.**\n"
       },
       {
         "options": [
@@ -84728,7 +84728,7 @@
         ]
       },
       {
-        "text": "\nTrap: Independent practice addresses access but leaves poor adherence unresolved despite her ability to follow the guide.\n\nReference · Hazzard 8e, p. 737 and Dent et al., International Clinical Practice Guidelines for Sarcopenia 2018, recommendation 3."
+        "text": "\nTrap: Reducing the working weight is tempting, but delayed soreness can occur with an appropriate training load.\n\nReference · Hazzard 8e, pp. 737, 824 and Izquierdo et al., Journal of Nutrition, Health and Aging 2025, Progressive resistance training and Multicomponent training."
       }
     ],
     "content_changed": true
@@ -88764,20 +88764,20 @@
     "id": "mcq-9ba43fc5295ca0daa28e5e91",
     "sourceIndex": 1107,
     "kind": "practice",
-    "q": "A 78-year-old woman with limited mobility takes senna with breakfast. She passes a comfortable formed stool most evenings but often soils herself waiting for transfer assistance. Her daughter reliably helps every morning. Rectal examination excludes impaction. Which prescription change fits her pattern?",
+    "q": "A 78-year-old with limited mobility has episodes of soiling while awaiting help with transfers. The team prescribes once-daily oral senna. A caregiver will be available from 05:45 to 10:15. Which administration time best aligns the expected bowel response with assistance?",
     "o": [
-      "Give the dose at bedtime",
-      "Add morning lactulose",
-      "Increase oral senna dose",
-      "Schedule regular enemas"
+      "06:00",
+      "12:00",
+      "18:00",
+      "22:00"
     ],
-    "c": 0,
+    "c": 3,
     "accepted": [
-      0
+      3
     ],
     "t": "Hazzard",
-    "explanation": "**Move senna to bedtime because its usual effect begins 8–12 hours later. This aligns evacuation with reliable morning assistance.**\n\n**A. Give the dose at bedtime.** Changing the dosing time preserves an effective stimulant regimen and shifts the expected response toward morning.\n**B. Add morning lactulose.** Additional softening helps persistent hard stools, whereas her stool is comfortable and greater softness risks leakage.\n**C. Increase oral senna dose.** A larger dose targets inadequate frequency, whereas she already evacuates on most evenings.\n**D. Schedule regular enemas.** Regular enemas help prevent recurrent impaction despite maintenance treatment, which does not explain her current leakage.\n\nTrap: Increasing the senna dose treats inadequate evacuation, but the relevant problem is when a helper is available.\n\nReference · Hazzard 8e, ch. 87, pp. 1357, 1372, 1376–1378 and NICE CG49, recommendation 1.7.6.",
-    "ref": "Hazzard 8e, ch. 87, pp. 1357, 1372, 1376–1378 and NICE CG49, recommendation 1.7.6",
+    "explanation": "**Senna usually acts after 8 to 12 hours. A dose at 22:00 places the expected response within her assisted toileting window.**\n\n**A. 06:00.** The expected response falls between 14:00 and 18:00, after the caregiver has left.\n**B. 12:00.** This would fit support from 20:00 until midnight rather than a morning visit.\n**C. 18:00.** This predicts an effect from 02:00 to 06:00, largely before help arrives.\n**D. 22:00.** The usual 8 to 12 hour delay places evacuation between 06:00 and 10:00 the following morning.\n\nTrap: An 18:00 dose seems close enough to bedtime, but most of its expected response window falls before 05:45.\n\nReference · Hazzard 8e, ch. 87, pp. 1372–1374, Table 87-9. NICE CG49, recommendation 1.7.6.",
+    "ref": "Hazzard 8e, ch. 87, pp. 1372–1374, Table 87-9. NICE CG49, recommendation 1.7.6",
     "images": [],
     "topic": 12,
     "law": false,
@@ -88788,43 +88788,43 @@
       "release": "practice-rewrite-18",
       "route": "practice-rewrite",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 87",
-      "locator": "Hazzard 8e, ch. 87, pp. 1357, 1372, 1376–1378 and NICE CG49, recommendation 1.7.6",
+      "locator": "Hazzard 8e, ch. 87, pp. 1372–1374, Table 87-9. NICE CG49, recommendation 1.7.6",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-16T00:32:00+00:00"
+      "changedAt": "2026-12-16T00:49:17+00:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Give the dose at bedtime.** Changing the dosing time preserves an effective stimulant regimen and shifts the expected response toward morning."
+          "body": ". 06:00.** The expected response falls between 14:00 and 18:00, after the caregiver has left."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Add morning lactulose.** Additional softening helps persistent hard stools, whereas her stool is comfortable and greater softness risks leakage."
+          "body": ". 12:00.** This would fit support from 20:00 until midnight rather than a morning visit."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Increase oral senna dose.** A larger dose targets inadequate frequency, whereas she already evacuates on most evenings."
+          "body": ". 18:00.** This predicts an effect from 02:00 to 06:00, largely before help arrives."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Schedule regular enemas.** Regular enemas help prevent recurrent impaction despite maintenance treatment, which does not explain her current leakage."
+          "body": ". 22:00.** The usual 8 to 12 hour delay places evacuation between 06:00 and 10:00 the following morning."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Move senna to bedtime because its usual effect begins 8–12 hours later. This aligns evacuation with reliable morning assistance.**\n"
+        "text": "**Senna usually acts after 8 to 12 hours. A dose at 22:00 places the expected response within her assisted toileting window.**\n"
       },
       {
         "options": [
@@ -88847,7 +88847,7 @@
         ]
       },
       {
-        "text": "\nTrap: Increasing the senna dose treats inadequate evacuation, but the relevant problem is when a helper is available.\n\nReference · Hazzard 8e, ch. 87, pp. 1357, 1372, 1376–1378 and NICE CG49, recommendation 1.7.6."
+        "text": "\nTrap: An 18:00 dose seems close enough to bedtime, but most of its expected response window falls before 05:45.\n\nReference · Hazzard 8e, ch. 87, pp. 1372–1374, Table 87-9. NICE CG49, recommendation 1.7.6."
       }
     ],
     "content_changed": true
@@ -110065,20 +110065,20 @@
     "id": "mcq-b483cc3cc1bc7c2cc97acf7c",
     "sourceIndex": 1338,
     "kind": "practice",
-    "q": "A 79-year-old with sarcopenia reports unchanged grip after 5 weeks of supervised resistance training. She completes upper and lower limb exercises twice weekly, with documented progression, stable weight and consistent attendance. Which explanation should guide counseling about the apparent lack of response?",
+    "q": "A frail 79-year-old taking repaglinide and metformin begins supervised strengthening for sarcopenia. She becomes unsteady near the end of two sessions. Glucose readings during symptoms are 58 and 62 mg/dL. She recovers after juice. Which adjustment best supports safe participation?",
     "o": [
-      "Insufficient elapsed time",
-      "Infrequent sessions",
-      "Inadequate supervision",
-      "Insufficient energy intake"
+      "Reduce the meglitinide dose",
+      "Decrease the biguanide dose",
+      "Lengthen rests between sets",
+      "Use lighter exercise resistance"
     ],
     "c": 0,
     "accepted": [
       0
     ],
     "t": "Hazzard",
-    "explanation": "**Objective gains often take about 3 months. Five weeks without improvement does not justify altering a tolerated program that meets training requirements.**\n\n**A. Insufficient elapsed time.** At 5 weeks she is still early in a program that typically requires about 3 months for measurable improvement.\n**B. Infrequent sessions.** An additional session would correct infrequent training, but she already attends twice weekly.\n**C. Inadequate supervision.** Beginning without professional instruction risks incorrect technique, but she is already supervised.\n**D. Insufficient energy intake.** Training can create an energy deficit, but there is no reported weight loss to support this explanation.\n\nTrap: Infrequent sessions can delay gains, but this program already trains both arms and legs twice weekly.\n\nReference · Hazzard 8e, p. 737 and Dent et al., International Clinical Practice Guidelines for Sarcopenia 2018, recommendation 3.",
-    "ref": "Hazzard 8e, p. 737 and Dent et al., International Clinical Practice Guidelines for Sarcopenia 2018, recommendation 3",
+    "explanation": "**Glucose below 70 mg/dL is clinically important during training. Increased activity can lower medication requirements, so repeated lows call for reducing the drug that drives insulin release.**\n\n**A. Reduce the meglitinide dose.** Repaglinide rapidly stimulates insulin secretion. Recurrent symptomatic lows favor dose reduction to allow strength training to proceed safely.\n**B. Decrease the biguanide dose.** Metformin merits review if gastrointestinal intolerance impairs intake. It has little intrinsic tendency to cause the observed hypoglycemia.\n**C. Lengthen rests between sets.** Accumulating muscular fatigue could justify more recovery time, but it does not explain the symptomatic glucose readings.\n**D. Use lighter exercise resistance.** A lighter load helps when poor movement control compromises exercise, whereas here the instability occurs with documented low glucose.\n\nTrap: Decreasing the biguanide dose might seem an easy adjustment, but it leaves the more likely cause of exercise-related hypoglycemia unchanged.\n\nKey note: Hazzard's overview limits significant hypoglycemia risk to insulin and sulfonylureas. Its drug table also identifies hypoglycemia with repaglinide. Current diabetes guidance explicitly includes meglitinides among agents that warrant dose reduction in patients at high risk.\n\nReference · Hazzard 8e, pp. 737, 824, 1576, 1578, 1580, Table 99-11 and American Diabetes Association, Diabetes Care 2026, Sections 6 and 13, Table 6.4 and recommendation 13.14a.",
+    "ref": "Hazzard 8e, pp. 737, 824, 1576, 1578, 1580, Table 99-11 and American Diabetes Association, Diabetes Care 2026, Sections 6 and 13, Table 6.4 and recommendation 13.14a",
     "images": [],
     "topic": 3,
     "law": false,
@@ -110092,43 +110092,43 @@
       "release": "practice-rewrite-18",
       "route": "practice-rewrite",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 49",
-      "locator": "Hazzard 8e, p. 737 and Dent et al., International Clinical Practice Guidelines for Sarcopenia 2018, recommendation 3",
+      "locator": "Hazzard 8e, pp. 737, 824, 1576, 1578, 1580, Table 99-11 and American Diabetes Association, Diabetes Care 2026, Sections 6 and 13, Table 6.4 and recommendation 13.14a",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-16T00:32:00+00:00"
+      "changedAt": "2026-12-16T00:49:17+00:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Insufficient elapsed time.** At 5 weeks she is still early in a program that typically requires about 3 months for measurable improvement."
+          "body": ". Reduce the meglitinide dose.** Repaglinide rapidly stimulates insulin secretion. Recurrent symptomatic lows favor dose reduction to allow strength training to proceed safely."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Infrequent sessions.** An additional session would correct infrequent training, but she already attends twice weekly."
+          "body": ". Decrease the biguanide dose.** Metformin merits review if gastrointestinal intolerance impairs intake. It has little intrinsic tendency to cause the observed hypoglycemia."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Inadequate supervision.** Beginning without professional instruction risks incorrect technique, but she is already supervised."
+          "body": ". Lengthen rests between sets.** Accumulating muscular fatigue could justify more recovery time, but it does not explain the symptomatic glucose readings."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Insufficient energy intake.** Training can create an energy deficit, but there is no reported weight loss to support this explanation."
+          "body": ". Use lighter exercise resistance.** A lighter load helps when poor movement control compromises exercise, whereas here the instability occurs with documented low glucose."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Objective gains often take about 3 months. Five weeks without improvement does not justify altering a tolerated program that meets training requirements.**\n"
+        "text": "**Glucose below 70 mg/dL is clinically important during training. Increased activity can lower medication requirements, so repeated lows call for reducing the drug that drives insulin release.**\n"
       },
       {
         "options": [
@@ -110151,7 +110151,7 @@
         ]
       },
       {
-        "text": "\nTrap: Infrequent sessions can delay gains, but this program already trains both arms and legs twice weekly.\n\nReference · Hazzard 8e, p. 737 and Dent et al., International Clinical Practice Guidelines for Sarcopenia 2018, recommendation 3."
+        "text": "\nTrap: Decreasing the biguanide dose might seem an easy adjustment, but it leaves the more likely cause of exercise-related hypoglycemia unchanged.\n\nKey note: Hazzard's overview limits significant hypoglycemia risk to insulin and sulfonylureas. Its drug table also identifies hypoglycemia with repaglinide. Current diabetes guidance explicitly includes meglitinides among agents that warrant dose reduction in patients at high risk.\n\nReference · Hazzard 8e, pp. 737, 824, 1576, 1578, 1580, Table 99-11 and American Diabetes Association, Diabetes Care 2026, Sections 6 and 13, Table 6.4 and recommendation 13.14a."
       }
     ],
     "content_changed": true
@@ -117828,20 +117828,20 @@
     "id": "mcq-326dd550869c47d2370c147d",
     "sourceIndex": 1422,
     "kind": "practice",
-    "q": "An 84-year-old regained independent walking after stroke. During the next 2 months he lost 7 kg despite a good appetite because swallowing difficulty prevented him finishing meals. Grip is 20 kg bilaterally and lean mass is low. Which contributor should guide management of his new weakness?",
+    "q": "An 84-year-old with frailty and sarcopenia attends resistance training after stroke. Grip remains 20 kg. Despite dietitian-led meal changes he consumes 0.6 g/kg of protein daily. His weight has stabilized but rising remains difficult. Which addition should the team prioritize?",
     "o": [
-      "Disuse after prolonged immobilization",
-      "Primary age-related muscle loss",
-      "Cachexia from advanced disease",
-      "Undernutrition from inadequate intake"
+      "Additional carbohydrate calories",
+      "Texture modification of meals",
+      "Vitamin D supplementation",
+      "Oral nutritional supplements"
     ],
     "c": 3,
     "accepted": [
       3
     ],
     "t": "Hazzard",
-    "explanation": "**Grip below 27 kg with low muscle quantity supports sarcopenia in this man. Restricted intake makes malnutrition a likely cause.**\n\n**A. Disuse after prolonged immobilization.** Continued bed confinement would support inactivity as the driver, whereas he regained independent walking before the decline.\n**B. Primary age-related muscle loss.** Primary sarcopenia develops gradually without a specific cause, unlike this decline after impaired swallowing.\n**C. Cachexia from advanced disease.** Advanced cancer or end-stage organ failure would support catabolic wasting, but the documented limitation is reduced intake.\n**D. Undernutrition from inadequate intake.** Difficulty eating limits nutrient delivery despite preserved appetite, explaining the wasting and loss of strength.\n\nTrap: Disuse after stroke is plausible, but the wasting progressed after walking returned and meals remained incomplete.\n\nReference · Hazzard 8e, pp. 735–736, Tables 49-4 and 49-5 and Cruz-Jentoft et al., Age and Ageing 2019, Primary and secondary sarcopenia.",
-    "ref": "Hazzard 8e, pp. 735–736, Tables 49-4 and 49-5 and Cruz-Jentoft et al., Age and Ageing 2019, Primary and secondary sarcopenia",
+    "explanation": "**A daily protein intake of 0.6 g/kg falls below even the 1–1.2 g/kg target for healthy older adults. Failure to reach that range through meals supports adding a protein-rich oral supplement.**\n\n**A. Additional carbohydrate calories.** Energy enrichment is appropriate when training increases energy expenditure beyond intake, but weight stabilization leaves the documented protein gap as the priority.\n**B. Texture modification of meals.** An assessed difficulty handling solid food could call for a softer diet, whereas changing texture alone does not raise protein content.\n**C. Vitamin D supplementation.** A severe deficiency could impair strength, but correcting it would still leave his dietary shortfall untreated.\n**D. Oral nutritional supplements.** Protein-rich supplements are reasonable for a persistent shortfall despite dietary intervention. Stable weight gives little reassurance about the supply of protein for muscle recovery.\n\nTrap: Additional carbohydrate calories could support exercise, but they cannot correct intake of only 0.6 g/kg of protein daily.\n\nReference · Hazzard 8e, pp. 450, 735–737 and Dent et al., International Clinical Practice Guidelines for Sarcopenia 2018, Protein supplementation and calorie intake.",
+    "ref": "Hazzard 8e, pp. 450, 735–737 and Dent et al., International Clinical Practice Guidelines for Sarcopenia 2018, Protein supplementation and calorie intake",
     "images": [],
     "topic": 3,
     "law": false,
@@ -117855,43 +117855,43 @@
       "release": "practice-rewrite-18",
       "route": "practice-rewrite",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 49",
-      "locator": "Hazzard 8e, pp. 735–736, Tables 49-4 and 49-5 and Cruz-Jentoft et al., Age and Ageing 2019, Primary and secondary sarcopenia",
+      "locator": "Hazzard 8e, pp. 450, 735–737 and Dent et al., International Clinical Practice Guidelines for Sarcopenia 2018, Protein supplementation and calorie intake",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-16T00:32:00+00:00"
+      "changedAt": "2026-12-16T00:49:17+00:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Disuse after prolonged immobilization.** Continued bed confinement would support inactivity as the driver, whereas he regained independent walking before the decline."
+          "body": ". Additional carbohydrate calories.** Energy enrichment is appropriate when training increases energy expenditure beyond intake, but weight stabilization leaves the documented protein gap as the priority."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Primary age-related muscle loss.** Primary sarcopenia develops gradually without a specific cause, unlike this decline after impaired swallowing."
+          "body": ". Texture modification of meals.** An assessed difficulty handling solid food could call for a softer diet, whereas changing texture alone does not raise protein content."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Cachexia from advanced disease.** Advanced cancer or end-stage organ failure would support catabolic wasting, but the documented limitation is reduced intake."
+          "body": ". Vitamin D supplementation.** A severe deficiency could impair strength, but correcting it would still leave his dietary shortfall untreated."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Undernutrition from inadequate intake.** Difficulty eating limits nutrient delivery despite preserved appetite, explaining the wasting and loss of strength."
+          "body": ". Oral nutritional supplements.** Protein-rich supplements are reasonable for a persistent shortfall despite dietary intervention. Stable weight gives little reassurance about the supply of protein for muscle recovery."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Grip below 27 kg with low muscle quantity supports sarcopenia in this man. Restricted intake makes malnutrition a likely cause.**\n"
+        "text": "**A daily protein intake of 0.6 g/kg falls below even the 1–1.2 g/kg target for healthy older adults. Failure to reach that range through meals supports adding a protein-rich oral supplement.**\n"
       },
       {
         "options": [
@@ -117914,7 +117914,7 @@
         ]
       },
       {
-        "text": "\nTrap: Disuse after stroke is plausible, but the wasting progressed after walking returned and meals remained incomplete.\n\nReference · Hazzard 8e, pp. 735–736, Tables 49-4 and 49-5 and Cruz-Jentoft et al., Age and Ageing 2019, Primary and secondary sarcopenia."
+        "text": "\nTrap: Additional carbohydrate calories could support exercise, but they cannot correct intake of only 0.6 g/kg of protein daily.\n\nReference · Hazzard 8e, pp. 450, 735–737 and Dent et al., International Clinical Practice Guidelines for Sarcopenia 2018, Protein supplementation and calorie intake."
       }
     ],
     "content_changed": true
@@ -123918,19 +123918,19 @@
     "id": "mcq-87d329c905cb99a4f4653c4b",
     "sourceIndex": 1488,
     "kind": "practice",
-    "q": "An 84-year-old with prefrailty reports slower recovery after surgery. She stands from an armless chair unaided, maintains tandem stance for 10 seconds and completes the 3 m rise, walk and return test in 11 seconds. She walks 10 m in 16 seconds. Which finding should direct further mobility assessment?",
+    "q": "An 84-year-old with prefrailty reports slower recovery after surgery. She stands from an armless chair unaided, maintains tandem stance for 10 seconds and walks 10 m in 11 seconds. Rising, walking 3 m, turning, returning and sitting takes 17 seconds. Which finding should direct further mobility assessment?",
     "o": [
-      "Chair rise task",
+      "Chair rise ability",
       "Static balance",
-      "Timed Up and Go",
-      "Gait velocity"
+      "Straight gait speed",
+      "Timed Up and Go"
     ],
     "c": 3,
     "accepted": [
       3
     ],
     "t": "Hazzard",
-    "explanation": "**A 10 m walk taking more than 13 seconds signals increased risk of recurrent falls. Her speed is also below 0.8 m/s.**\n\n**A. Chair rise task.** Needing the hands to stand would suggest quadriceps weakness, whereas she rises unaided.\n**B. Static balance.** Failure to sustain the tandem position would raise concern, but she completes the 10-second trial.\n**C. Timed Up and Go.** The Timed Up and Go would prompt further evaluation above 12 seconds, whereas she finishes in 11 seconds.\n**D. Gait velocity.** Taking 16 seconds to cover 10 m identifies slowness despite her performance on the shorter composite task.\n\nTrap: The Timed Up and Go samples rising and turning as well as walking, but here it is the longer walk that reveals slowness.\n\nReference · Hazzard 8e, ch. 8, pp. 120–121, Balance and Gait Impairments, and ch. 42, pp. 617–618. Montero-Odasso et al., Age and Ageing 2022, Falls risk stratification and algorithm.",
+    "explanation": "**The Timed Up and Go result of 17 seconds exceeds the 12-second threshold for further evaluation. It also exceeds the 15-second cutoff used for fall risk stratification.**\n\n**A. Chair rise ability.** Needing the hands to stand would suggest quadriceps weakness, whereas she stands unaided.\n**B. Static balance.** Loss of tandem stance before 10 seconds would raise concern, but she completes that interval.\n**C. Straight gait speed.** Taking more than 13 seconds to cover 10 m would signal recurrent fall risk, whereas she finishes in 11 seconds.\n**D. Timed Up and Go.** The full sequence takes 17 seconds, revealing a mobility limitation missed by timing straight walking alone.\n\nTrap: Straight gait speed can flag recurrent fall risk, but her isolated 10 m walk is faster than the risk threshold.\n\nReference · Hazzard 8e, ch. 8, pp. 120–121, Balance and Gait Impairments, and ch. 42, pp. 617–618. Montero-Odasso et al., Age and Ageing 2022, Falls risk stratification and algorithm.",
     "ref": "Hazzard 8e, ch. 8, pp. 120–121, Balance and Gait Impairments, and ch. 42, pp. 617–618. Montero-Odasso et al., Age and Ageing 2022, Falls risk stratification and algorithm",
     "images": [],
     "topic": 3,
@@ -123944,41 +123944,41 @@
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 8",
       "locator": "Hazzard 8e, ch. 8, pp. 120–121, Balance and Gait Impairments, and ch. 42, pp. 617–618. Montero-Odasso et al., Age and Ageing 2022, Falls risk stratification and algorithm",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-16T00:28:16+00:00"
+      "changedAt": "2026-12-16T00:49:17+00:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Chair rise task.** Needing the hands to stand would suggest quadriceps weakness, whereas she rises unaided."
+          "body": ". Chair rise ability.** Needing the hands to stand would suggest quadriceps weakness, whereas she stands unaided."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Static balance.** Failure to sustain the tandem position would raise concern, but she completes the 10-second trial."
+          "body": ". Static balance.** Loss of tandem stance before 10 seconds would raise concern, but she completes that interval."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Timed Up and Go.** The Timed Up and Go would prompt further evaluation above 12 seconds, whereas she finishes in 11 seconds."
+          "body": ". Straight gait speed.** Taking more than 13 seconds to cover 10 m would signal recurrent fall risk, whereas she finishes in 11 seconds."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Gait velocity.** Taking 16 seconds to cover 10 m identifies slowness despite her performance on the shorter composite task."
+          "body": ". Timed Up and Go.** The full sequence takes 17 seconds, revealing a mobility limitation missed by timing straight walking alone."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**A 10 m walk taking more than 13 seconds signals increased risk of recurrent falls. Her speed is also below 0.8 m/s.**\n"
+        "text": "**The Timed Up and Go result of 17 seconds exceeds the 12-second threshold for further evaluation. It also exceeds the 15-second cutoff used for fall risk stratification.**\n"
       },
       {
         "options": [
@@ -124001,7 +124001,7 @@
         ]
       },
       {
-        "text": "\nTrap: The Timed Up and Go samples rising and turning as well as walking, but here it is the longer walk that reveals slowness.\n\nReference · Hazzard 8e, ch. 8, pp. 120–121, Balance and Gait Impairments, and ch. 42, pp. 617–618. Montero-Odasso et al., Age and Ageing 2022, Falls risk stratification and algorithm."
+        "text": "\nTrap: Straight gait speed can flag recurrent fall risk, but her isolated 10 m walk is faster than the risk threshold.\n\nReference · Hazzard 8e, ch. 8, pp. 120–121, Balance and Gait Impairments, and ch. 42, pp. 617–618. Montero-Odasso et al., Age and Ageing 2022, Falls risk stratification and algorithm."
       }
     ],
     "content_changed": true
@@ -127241,20 +127241,20 @@
     "id": "mcq-ac463d5cca925f4ddacb4509",
     "sourceIndex": 1524,
     "kind": "practice",
-    "q": "A 78-year-old with mild Alzheimer dementia has completed a week on a prescribed restricted sleep window of 23:30–06:30. His caregiver's diary records 345 minutes asleep per 420 minutes in bed. He remains short of sleep but alert during the day. With rising fixed, which bedtime comes next?",
+    "q": "A 78-year-old with mild Alzheimer dementia has completed a week on a prescribed restricted sleep window of 23:30–06:30. His caregiver's diary records 375 minutes asleep per 420 minutes in bed. He still feels short of sleep. With rising fixed, which bedtime should be prescribed next?",
     "o": [
       "At 23:00",
       "At 23:15",
       "At 23:30",
-      "At 00:30"
+      "At 00:00"
     ],
     "c": 1,
     "accepted": [
       1
     ],
     "t": "Hazzard",
-    "explanation": "**Sleep efficiency is time asleep divided by time in bed. Once efficiency reaches 80% to 85%, advance the prescribed bedtime by 15 minutes.**\n\n**A. At 23:00.** That time would follow a further successful adjustment after another period of consolidation, not the first expansion from 23:30.\n**B. At 23:15.** The ratio of 345 to 420 falls within the expansion range, so the current 23:30 bedtime moves earlier by one increment.\n**C. At 23:30.** Retaining this schedule would fit inadequate consolidation, but the diary now meets the efficiency criterion for expansion.\n**D. At 00:30.** Adding 15 minutes to 345 minutes of sleep would set an initial 6-hour window ending at 06:30. He is already receiving a restricted schedule.\n\nTrap: At 00:30 the calculation would be correct for a first prescription, but this visit adjusts a window already in use.\n\nReference · Hazzard 8e, ch. 59, p. 915 and ch. 44, pp. 643, 662, Table 44-8. NICE guideline NG97, recommendation 1.7.14, p. 29.",
-    "ref": "Hazzard 8e, ch. 59, p. 915 and ch. 44, pp. 643, 662, Table 44-8. NICE guideline NG97, recommendation 1.7.14, p. 29",
+    "explanation": "**Sleep efficiency is time asleep divided by time in bed. Once sleep has consolidated to at least the 80% to 85% threshold, advance the prescribed bedtime by 15 minutes.**\n\n**A. At 23:00.** This would be the next step after a successful week at 23:15, but he has completed the week at 23:30.\n**B. At 23:15.** Sleeping 375 of 420 minutes puts him above 85% efficiency, so his current 23:30 bedtime moves earlier by one increment.\n**C. At 23:30.** Keeping the present window would suit inadequate consolidation, whereas his diary shows efficiency above 85% with ongoing need for more sleep.\n**D. At 00:00.** Adding 15 minutes to 375 minutes asleep would give an initial window of 390 minutes ending at 06:30. The patient already has an established prescription.\n\nTrap: At 00:00 the calculation would fit a first prescription, but this visit adjusts the current window after consolidation.\n\nReference · Hazzard 8e, ch. 59, p. 915, and ch. 44, pp. 643, 662, Table 44-8. NICE guideline NG97, recommendation 1.7.14, p. 29.",
+    "ref": "Hazzard 8e, ch. 59, p. 915, and ch. 44, pp. 643, 662, Table 44-8. NICE guideline NG97, recommendation 1.7.14, p. 29",
     "images": [],
     "topic": 6,
     "law": false,
@@ -127265,43 +127265,43 @@
       "release": "practice-rewrite-904",
       "route": "practice-rewrite",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 59",
-      "locator": "Hazzard 8e, ch. 59, p. 915 and ch. 44, pp. 643, 662, Table 44-8. NICE guideline NG97, recommendation 1.7.14, p. 29",
+      "locator": "Hazzard 8e, ch. 59, p. 915, and ch. 44, pp. 643, 662, Table 44-8. NICE guideline NG97, recommendation 1.7.14, p. 29",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-16T00:28:16+00:00"
+      "changedAt": "2026-12-16T00:49:17+00:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". At 23:00.** That time would follow a further successful adjustment after another period of consolidation, not the first expansion from 23:30."
+          "body": ". At 23:00.** This would be the next step after a successful week at 23:15, but he has completed the week at 23:30."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". At 23:15.** The ratio of 345 to 420 falls within the expansion range, so the current 23:30 bedtime moves earlier by one increment."
+          "body": ". At 23:15.** Sleeping 375 of 420 minutes puts him above 85% efficiency, so his current 23:30 bedtime moves earlier by one increment."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". At 23:30.** Retaining this schedule would fit inadequate consolidation, but the diary now meets the efficiency criterion for expansion."
+          "body": ". At 23:30.** Keeping the present window would suit inadequate consolidation, whereas his diary shows efficiency above 85% with ongoing need for more sleep."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". At 00:30.** Adding 15 minutes to 345 minutes of sleep would set an initial 6-hour window ending at 06:30. He is already receiving a restricted schedule."
+          "body": ". At 00:00.** Adding 15 minutes to 375 minutes asleep would give an initial window of 390 minutes ending at 06:30. The patient already has an established prescription."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Sleep efficiency is time asleep divided by time in bed. Once efficiency reaches 80% to 85%, advance the prescribed bedtime by 15 minutes.**\n"
+        "text": "**Sleep efficiency is time asleep divided by time in bed. Once sleep has consolidated to at least the 80% to 85% threshold, advance the prescribed bedtime by 15 minutes.**\n"
       },
       {
         "options": [
@@ -127324,7 +127324,7 @@
         ]
       },
       {
-        "text": "\nTrap: At 00:30 the calculation would be correct for a first prescription, but this visit adjusts a window already in use.\n\nReference · Hazzard 8e, ch. 59, p. 915 and ch. 44, pp. 643, 662, Table 44-8. NICE guideline NG97, recommendation 1.7.14, p. 29."
+        "text": "\nTrap: At 00:00 the calculation would fit a first prescription, but this visit adjusts the current window after consolidation.\n\nReference · Hazzard 8e, ch. 59, p. 915, and ch. 44, pp. 643, 662, Table 44-8. NICE guideline NG97, recommendation 1.7.14, p. 29."
       }
     ],
     "content_changed": true
@@ -149121,7 +149121,7 @@
     "id": "mcq-1a7e15032e5248a513a9e2a4",
     "sourceIndex": 1761,
     "kind": "practice",
-    "q": "An 84-year-old with heart failure records morning weights to guide an agreed rescue diuretic plan. Breathing and ankle swelling remain stable. Each interval starts at her usual weight and shows a uniform daily rise. Which diary entry meets the rapid-gain trigger for contacting her team?",
+    "q": "An 84-year-old with heart failure records morning weights. Her rescue plan specifies calling for an unexpected rise exceeding 2 kg within 3 days. Breathlessness and ankle swelling remain unchanged. Each entry describes a steady daily rise from stable weight. Which entry triggers the call?",
     "o": [
       "1.6 kg over 2 days",
       "2.3 kg over 3 days",
@@ -149133,7 +149133,7 @@
       1
     ],
     "t": "Hazzard",
-    "explanation": "**An unexpected gain of more than 2 kg within 3 days can trigger action even before breathlessness or edema increases.**\n\n**A. 1.6 kg over 2 days.** The rise is fast, but it has yet to exceed 2 kg. Continued gain on the next day could change the decision.\n**B. 2.3 kg over 3 days.** Her weight rose by more than 2 kg within the specified interval, so she should contact the team about the rescue plan.\n**C. 2.8 kg over 7 days.** The weekly total exceeds 2 kg, but with an even daily rise no 3-day segment reaches that amount.\n**D. 3.6 kg over 8 days.** This is the largest total gain, but its gradual accumulation does not meet the rapid-change criterion in the plan.\n\nTrap: A gain of 2.8 kg over 7 days looks actionable from the total alone, but the rise extends evenly across a week.\n\nReference · Hazzard 8e, ch. 76, p. 1177, Table 76-8, and McDonagh et al., European Heart Journal 2021, Table 12, p. 3635.",
+    "explanation": "**The action threshold applies to a 3-day interval. A gain of 2.3 kg during that interval qualifies even before breathlessness or edema increases.**\n\n**A. 1.6 kg over 2 days.** The pace is concerning, but her total gain so far is below 2 kg. A further gain of more than 0.4 kg the next day would change the decision.\n**B. 2.3 kg over 3 days.** The gain exceeds 2 kg within the specified period, so she should contact the team about the rescue plan.\n**C. 2.8 kg over 7 days.** The weekly total exceeds 2 kg, but the even daily rise means no 3-day segment reaches that amount.\n**D. 3.6 kg over 8 days.** This larger total would qualify if concentrated within 3 days, but the diary documents a gradual rise over 8 days.\n\nTrap: A gain of 2.8 kg over 7 days looks concerning in aggregate, but her written plan applies the threshold within 3 days.\n\nReference · Hazzard 8e, ch. 76, p. 1177, Table 76-8, and McDonagh et al., European Heart Journal 2021, Table 12, p. 3635.",
     "ref": "Hazzard 8e, ch. 76, p. 1177, Table 76-8, and McDonagh et al., European Heart Journal 2021, Table 12, p. 3635",
     "images": [],
     "topic": 18,
@@ -149147,41 +149147,41 @@
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 76",
       "locator": "Hazzard 8e, ch. 76, p. 1177, Table 76-8, and McDonagh et al., European Heart Journal 2021, Table 12, p. 3635",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-16T00:28:16+00:00"
+      "changedAt": "2026-12-16T00:49:17+00:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". 1.6 kg over 2 days.** The rise is fast, but it has yet to exceed 2 kg. Continued gain on the next day could change the decision."
+          "body": ". 1.6 kg over 2 days.** The pace is concerning, but her total gain so far is below 2 kg. A further gain of more than 0.4 kg the next day would change the decision."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". 2.3 kg over 3 days.** Her weight rose by more than 2 kg within the specified interval, so she should contact the team about the rescue plan."
+          "body": ". 2.3 kg over 3 days.** The gain exceeds 2 kg within the specified period, so she should contact the team about the rescue plan."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". 2.8 kg over 7 days.** The weekly total exceeds 2 kg, but with an even daily rise no 3-day segment reaches that amount."
+          "body": ". 2.8 kg over 7 days.** The weekly total exceeds 2 kg, but the even daily rise means no 3-day segment reaches that amount."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". 3.6 kg over 8 days.** This is the largest total gain, but its gradual accumulation does not meet the rapid-change criterion in the plan."
+          "body": ". 3.6 kg over 8 days.** This larger total would qualify if concentrated within 3 days, but the diary documents a gradual rise over 8 days."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**An unexpected gain of more than 2 kg within 3 days can trigger action even before breathlessness or edema increases.**\n"
+        "text": "**The action threshold applies to a 3-day interval. A gain of 2.3 kg during that interval qualifies even before breathlessness or edema increases.**\n"
       },
       {
         "options": [
@@ -149204,7 +149204,7 @@
         ]
       },
       {
-        "text": "\nTrap: A gain of 2.8 kg over 7 days looks actionable from the total alone, but the rise extends evenly across a week.\n\nReference · Hazzard 8e, ch. 76, p. 1177, Table 76-8, and McDonagh et al., European Heart Journal 2021, Table 12, p. 3635."
+        "text": "\nTrap: A gain of 2.8 kg over 7 days looks concerning in aggregate, but her written plan applies the threshold within 3 days.\n\nReference · Hazzard 8e, ch. 76, p. 1177, Table 76-8, and McDonagh et al., European Heart Journal 2021, Table 12, p. 3635."
       }
     ],
     "content_changed": true
@@ -163064,20 +163064,20 @@
     "id": "mcq-72a136f4a9ba1ace859fd966",
     "sourceIndex": 1914,
     "kind": "practice",
-    "q": "An 82-year-old man with pancreatic cancer and obesity has lost 8 kg despite persistent ankle edema. Grip is 18 kg. Abdominal computed tomography was completed yesterday for staging. Which approach best investigates muscle depletion while minimizing further testing before chemotherapy?",
+    "q": "An 82-year-old man with sarcopenia and metastatic prostate cancer is practicing chair rises and walking. His bone scan showed uptake near the right hip and lumbar spine. Deep thigh pain now starts as he stands. Which exercise restriction takes priority pending urgent assessment?",
     "o": [
-      "Order whole-body absorptiometry",
-      "Perform bedside bioimpedance analysis",
-      "Review lumbar area on existing images",
-      "Use calf circumference as a proxy"
+      "Avoid loaded spinal flexion",
+      "Shorten endurance intervals",
+      "Suspend weight bearing",
+      "Avoid unsupported standing"
     ],
     "c": 2,
     "accepted": [
       2
     ],
     "t": "Hazzard",
-    "explanation": "**An existing staging scan can provide an estimate of muscle quantity. Excess body weight can conceal reduced lean tissue.**\n\n**A. Order whole-body absorptiometry.** This is especially useful when bone density is also needed, but he already has suitable imaging for the muscle question.\n**B. Perform bedside bioimpedance analysis.** This portable alternative is useful without imaging, but altered hydration can distort estimates in a patient with edema.\n**C. Review lumbar area on existing images.** Abdominal imaging already obtained in oncology can provide evidence of low muscle quantity without another procedure.\n**D. Use calf circumference as a proxy.** Circumference is a fallback when better estimates are unavailable, whereas recent abdominal imaging is accessible.\n\nTrap: Bedside bioimpedance avoids another imaging visit but is sensitive to the fluid imbalance evident on examination.\n\nReference · Hazzard 8e, pp. 735–736 and Cruz-Jentoft et al., Age and Ageing 2019, Muscle quantity and Lumbar imaging.",
-    "ref": "Hazzard 8e, pp. 735–736 and Cruz-Jentoft et al., Age and Ageing 2019, Muscle quantity and Lumbar imaging",
+    "explanation": "**Pain on loading a bone with corresponding abnormal uptake raises concern for an impending pathological fracture. Stop weight bearing pending urgent assessment.**\n\n**A. Avoid loaded spinal flexion.** This precaution can protect a vulnerable spine, but it leaves the new weight-related thigh pain unaddressed.\n**B. Shorten endurance intervals.** Shorter sessions help with treatment-related fatigue, whereas pain begins with the first load before prolonged effort.\n**C. Suspend weight bearing.** Even assisted walking loads the threatened limb. Arrange prompt radiographs and specialist review before resuming these exercises.\n**D. Avoid unsupported standing.** Support reduces fall risk when instability is the main problem, but holding a rail still transmits force through the painful limb.\n\nTrap: Avoiding loaded spinal flexion is reasonable for the lumbar lesion, but the symptomatic site now at risk is the proximal femur.\n\nReference · Hazzard 8e, pp. 737, 824–825, 1416 and Campbell et al., JCO Oncology Practice 2022, Exercise Recommendation for People With Bone Metastases, recommendations 1 and 5.",
+    "ref": "Hazzard 8e, pp. 737, 824–825, 1416 and Campbell et al., JCO Oncology Practice 2022, Exercise Recommendation for People With Bone Metastases, recommendations 1 and 5",
     "images": [],
     "topic": 3,
     "law": false,
@@ -163091,43 +163091,43 @@
       "release": "practice-rewrite-18",
       "route": "practice-rewrite",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 49",
-      "locator": "Hazzard 8e, pp. 735–736 and Cruz-Jentoft et al., Age and Ageing 2019, Muscle quantity and Lumbar imaging",
+      "locator": "Hazzard 8e, pp. 737, 824–825, 1416 and Campbell et al., JCO Oncology Practice 2022, Exercise Recommendation for People With Bone Metastases, recommendations 1 and 5",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-16T00:32:00+00:00"
+      "changedAt": "2026-12-16T00:49:17+00:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Order whole-body absorptiometry.** This is especially useful when bone density is also needed, but he already has suitable imaging for the muscle question."
+          "body": ". Avoid loaded spinal flexion.** This precaution can protect a vulnerable spine, but it leaves the new weight-related thigh pain unaddressed."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Perform bedside bioimpedance analysis.** This portable alternative is useful without imaging, but altered hydration can distort estimates in a patient with edema."
+          "body": ". Shorten endurance intervals.** Shorter sessions help with treatment-related fatigue, whereas pain begins with the first load before prolonged effort."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Review lumbar area on existing images.** Abdominal imaging already obtained in oncology can provide evidence of low muscle quantity without another procedure."
+          "body": ". Suspend weight bearing.** Even assisted walking loads the threatened limb. Arrange prompt radiographs and specialist review before resuming these exercises."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Use calf circumference as a proxy.** Circumference is a fallback when better estimates are unavailable, whereas recent abdominal imaging is accessible."
+          "body": ". Avoid unsupported standing.** Support reduces fall risk when instability is the main problem, but holding a rail still transmits force through the painful limb."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**An existing staging scan can provide an estimate of muscle quantity. Excess body weight can conceal reduced lean tissue.**\n"
+        "text": "**Pain on loading a bone with corresponding abnormal uptake raises concern for an impending pathological fracture. Stop weight bearing pending urgent assessment.**\n"
       },
       {
         "options": [
@@ -163150,7 +163150,7 @@
         ]
       },
       {
-        "text": "\nTrap: Bedside bioimpedance avoids another imaging visit but is sensitive to the fluid imbalance evident on examination.\n\nReference · Hazzard 8e, pp. 735–736 and Cruz-Jentoft et al., Age and Ageing 2019, Muscle quantity and Lumbar imaging."
+        "text": "\nTrap: Avoiding loaded spinal flexion is reasonable for the lumbar lesion, but the symptomatic site now at risk is the proximal femur.\n\nReference · Hazzard 8e, pp. 737, 824–825, 1416 and Campbell et al., JCO Oncology Practice 2022, Exercise Recommendation for People With Bone Metastases, recommendations 1 and 5."
       }
     ],
     "content_changed": true
@@ -251704,20 +251704,20 @@
     "id": "mcq-e1c101998a9937cc6c4f62c5",
     "sourceIndex": 4720,
     "kind": "practice",
-    "q": "A 67-year-old with physical frailty reports missed tablets despite timely refills. She understands each indication and fills her organizer correctly. On home review, omissions cluster in the afternoon, when she takes separate doses from three prescribers. What intervention should the geriatrician prioritize?",
+    "q": "A 67-year-old resident with physical frailty wants to keep managing her medicines. Staff find repeated omissions from several prescriptions after a pharmacy change. Tablets remain under dented foil in several dated compartments. Which ability should be tested first?",
     "o": [
-      "Arrange prescription cost assistance",
-      "Consolidate compatible dosing times",
-      "Teach supervised organizer filling",
-      "Train a caregiver to administer doses"
+      "Prospective memory",
+      "Manual dexterity",
+      "Visual discrimination",
+      "Executive sequencing"
     ],
     "c": 1,
     "accepted": [
       1
     ],
     "t": "Hazzard",
-    "explanation": "**Complex dosing reduces adherence. Frailty management should address polypharmacy and simplify schedules when missed doses follow a particular pattern.**\n\n**A. Arrange prescription cost assistance.** Cost barriers commonly produce missed refills, whereas she obtains the prescribed supply on time.\n**B. Consolidate compatible dosing times.** Her ability to prepare medicines is intact, but multiple separately timed doses create avoidable opportunities for missed treatment.\n**C. Teach supervised organizer filling.** Supervised preparation helps when tablets are misplaced, but she already sorts them accurately.\n**D. Train a caregiver to administer doses.** Daily assistance addresses lost capacity for self-administration, whereas she understands and prepares the regimen correctly.\n\nTrap: Supervised organizer filling sounds useful, but the errors occur after correct preparation and cluster around a complex schedule.\n\nReference · Hazzard 8e, pp. 123–124, 313, 623, 626, Dent et al., Journal of Nutrition, Health and Aging 2019, recommendations 3–4 and NICE NG27, recommendation 1.5.34.",
-    "ref": "Hazzard 8e, pp. 123–124, 313, 623, 626, Dent et al., Journal of Nutrition, Health and Aging 2019, recommendations 3–4 and NICE NG27, recommendation 1.5.34",
+    "explanation": "**Medication self-administration requires adequate manual dexterity. Dented foil over unremoved tablets suggests difficulty extracting medication.**\n\n**A. Prospective memory.** Forgetting doses at predictable times across different packaging would favor impaired recall rather than a problem specific to one presentation.\n**B. Manual dexterity.** A practical trial of extracting tablets can reveal a physical barrier associated with frailty despite familiarity with the prescription.\n**C. Visual discrimination.** Confusion between similar-looking tablets or difficulty reading labels would favor impaired vision over the observed pattern of missed tablets.\n**D. Executive sequencing.** Errors following a multistep regimen across package types would point to executive dysfunction, whereas the foil shows attempts to remove the tablets.\n\nTrap: Prospective memory seems relevant when medicines are missed, but the dented foil suggests that she attempted to take the doses.\n\nReference · Hazzard 8e, ch. 42, pp. 618, 623, 626 and ch. 8, p. 123. NICE SC1, recommendation 1.13.2 and Dent et al., J Nutr Health Aging 2019, recommendation 3.",
+    "ref": "Hazzard 8e, ch. 42, pp. 618, 623, 626 and ch. 8, p. 123. NICE SC1, recommendation 1.13.2 and Dent et al., J Nutr Health Aging 2019, recommendation 3",
     "images": [],
     "topic": 3,
     "law": false,
@@ -251730,43 +251730,43 @@
       "release": "practice-rewrite-17",
       "route": "practice-rewrite",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 42",
-      "locator": "Hazzard 8e, pp. 123–124, 313, 623, 626, Dent et al., Journal of Nutrition, Health and Aging 2019, recommendations 3–4 and NICE NG27, recommendation 1.5.34",
+      "locator": "Hazzard 8e, ch. 42, pp. 618, 623, 626 and ch. 8, p. 123. NICE SC1, recommendation 1.13.2 and Dent et al., J Nutr Health Aging 2019, recommendation 3",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-16T00:28:16+00:00"
+      "changedAt": "2026-12-16T00:49:17+00:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Arrange prescription cost assistance.** Cost barriers commonly produce missed refills, whereas she obtains the prescribed supply on time."
+          "body": ". Prospective memory.** Forgetting doses at predictable times across different packaging would favor impaired recall rather than a problem specific to one presentation."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Consolidate compatible dosing times.** Her ability to prepare medicines is intact, but multiple separately timed doses create avoidable opportunities for missed treatment."
+          "body": ". Manual dexterity.** A practical trial of extracting tablets can reveal a physical barrier associated with frailty despite familiarity with the prescription."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Teach supervised organizer filling.** Supervised preparation helps when tablets are misplaced, but she already sorts them accurately."
+          "body": ". Visual discrimination.** Confusion between similar-looking tablets or difficulty reading labels would favor impaired vision over the observed pattern of missed tablets."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Train a caregiver to administer doses.** Daily assistance addresses lost capacity for self-administration, whereas she understands and prepares the regimen correctly."
+          "body": ". Executive sequencing.** Errors following a multistep regimen across package types would point to executive dysfunction, whereas the foil shows attempts to remove the tablets."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Complex dosing reduces adherence. Frailty management should address polypharmacy and simplify schedules when missed doses follow a particular pattern.**\n"
+        "text": "**Medication self-administration requires adequate manual dexterity. Dented foil over unremoved tablets suggests difficulty extracting medication.**\n"
       },
       {
         "options": [
@@ -251789,7 +251789,7 @@
         ]
       },
       {
-        "text": "\nTrap: Supervised organizer filling sounds useful, but the errors occur after correct preparation and cluster around a complex schedule.\n\nReference · Hazzard 8e, pp. 123–124, 313, 623, 626, Dent et al., Journal of Nutrition, Health and Aging 2019, recommendations 3–4 and NICE NG27, recommendation 1.5.34."
+        "text": "\nTrap: Prospective memory seems relevant when medicines are missed, but the dented foil suggests that she attempted to take the doses.\n\nReference · Hazzard 8e, ch. 42, pp. 618, 623, 626 and ch. 8, p. 123. NICE SC1, recommendation 1.13.2 and Dent et al., J Nutr Health Aging 2019, recommendation 3."
       }
     ],
     "content_changed": true
@@ -513365,20 +513365,20 @@
     "id": "mcq-644f0e046a4e607e878ab117",
     "sourceIndex": 7317,
     "kind": "practice",
-    "q": "A 68-year-old with progressive amnesia now needs help with finances. Her mother and grandfather developed dementia before age 60. A memory clinic is investigating the cause and considering lecanemab. Testing identifies one apolipoprotein E epsilon 4 allele. Which clinical question does this result directly inform?",
+    "q": "A 68-year-old with worsening amnesia needs help managing money. Her mother and grandfather developed dementia before age 60. At a memory clinic she asks about lecanemab. Which investigation most directly informs counseling about her susceptibility to treatment-related brain edema?",
     "o": [
-      "Evidence of a causal mutation",
-      "Presence of cerebral plaques",
-      "Pattern of neuronal dysfunction",
-      "Treatment complication risk"
+      "Familial dementia gene panel",
+      "Cerebral amyloid imaging",
+      "Brain glucose metabolism scan",
+      "Apolipoprotein E genotyping"
     ],
     "c": 3,
     "accepted": [
       3
     ],
     "t": "Hazzard",
-    "explanation": "**An epsilon 4 allele confers susceptibility rather than proving inherited Alzheimer disease. Genotype influences the risk of amyloid-related imaging abnormalities during treatment.**\n\n**A. Evidence of a causal mutation.** A pathogenic presenilin mutation would support a familial cause, but this allele does not meet that criterion.\n**B. Presence of cerebral plaques.** A positive amyloid scan would demonstrate current deposits, whereas the genetic result cannot confirm their presence.\n**C. Pattern of neuronal dysfunction.** Fluorodeoxyglucose imaging can localize impaired brain metabolism, whereas the allele gives no regional information.\n**D. Treatment complication risk.** This result informs counseling about the chance of new brain imaging abnormalities with amyloid-directed treatment.\n\nTrap: A causal mutation is plausible given early onset in successive generations, but the family pattern does not change the meaning of this allele.\n\nReference · Hazzard 8e, ch. 59, pp. 895, 898 and 906. Dickerson et al., Alzheimer's Association specialty evaluation guideline 2024, sections 2.8, 2.10 and 2.11, Box 2.",
-    "ref": "Hazzard 8e, ch. 59, pp. 895, 898 and 906. Dickerson et al., Alzheimer's Association specialty evaluation guideline 2024, sections 2.8, 2.10 and 2.11, Box 2",
+    "explanation": "**Apolipoprotein E genotype influences the risk of amyloid-related imaging abnormalities with amyloid-directed treatment. This use concerns treatment safety rather than diagnosing familial disease.**\n\n**A. Familial dementia gene panel.** The pedigree warrants specialist evaluation for causal mutations, but identifying an inherited cause addresses a different question from susceptibility to treatment complications.\n**B. Cerebral amyloid imaging.** A positive scan would document cerebral plaques for treatment selection, whereas the question concerns individual complication risk.\n**C. Brain glucose metabolism scan.** This can localize synaptic dysfunction when the underlying disorder is uncertain, whereas the concern here is treatment safety.\n**D. Apolipoprotein E genotyping.** People homozygous for epsilon 4 have the highest risk of edema during lecanemab therapy.\n\nTrap: A familial dementia gene panel is tempting given the pedigree, but a causative mutation and an allele that modifies treatment risk have different clinical uses.\n\nReference · Hazzard 8e, ch. 59, pp. 895, 898 and 906. Dickerson et al., Alzheimer's Association specialty evaluation guideline 2024, sections 2.8, 2.10 and 2.11, Box 2. Van Dyck et al., New England Journal of Medicine 2023, Table 3 and Discussion, PDF pp. 9–11.",
+    "ref": "Hazzard 8e, ch. 59, pp. 895, 898 and 906. Dickerson et al., Alzheimer's Association specialty evaluation guideline 2024, sections 2.8, 2.10 and 2.11, Box 2. Van Dyck et al., New England Journal of Medicine 2023, Table 3 and Discussion, PDF pp. 9–11",
     "images": [],
     "topic": 6,
     "law": false,
@@ -513389,43 +513389,43 @@
       "release": "practice-rewrite-904",
       "route": "practice-rewrite",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 59",
-      "locator": "Hazzard 8e, ch. 59, pp. 895, 898 and 906. Dickerson et al., Alzheimer's Association specialty evaluation guideline 2024, sections 2.8, 2.10 and 2.11, Box 2",
+      "locator": "Hazzard 8e, ch. 59, pp. 895, 898 and 906. Dickerson et al., Alzheimer's Association specialty evaluation guideline 2024, sections 2.8, 2.10 and 2.11, Box 2. Van Dyck et al., New England Journal of Medicine 2023, Table 3 and Discussion, PDF pp. 9–11",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-16T00:28:16+00:00"
+      "changedAt": "2026-12-16T00:49:17+00:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Evidence of a causal mutation.** A pathogenic presenilin mutation would support a familial cause, but this allele does not meet that criterion."
+          "body": ". Familial dementia gene panel.** The pedigree warrants specialist evaluation for causal mutations, but identifying an inherited cause addresses a different question from susceptibility to treatment complications."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Presence of cerebral plaques.** A positive amyloid scan would demonstrate current deposits, whereas the genetic result cannot confirm their presence."
+          "body": ". Cerebral amyloid imaging.** A positive scan would document cerebral plaques for treatment selection, whereas the question concerns individual complication risk."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Pattern of neuronal dysfunction.** Fluorodeoxyglucose imaging can localize impaired brain metabolism, whereas the allele gives no regional information."
+          "body": ". Brain glucose metabolism scan.** This can localize synaptic dysfunction when the underlying disorder is uncertain, whereas the concern here is treatment safety."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Treatment complication risk.** This result informs counseling about the chance of new brain imaging abnormalities with amyloid-directed treatment."
+          "body": ". Apolipoprotein E genotyping.** People homozygous for epsilon 4 have the highest risk of edema during lecanemab therapy."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**An epsilon 4 allele confers susceptibility rather than proving inherited Alzheimer disease. Genotype influences the risk of amyloid-related imaging abnormalities during treatment.**\n"
+        "text": "**Apolipoprotein E genotype influences the risk of amyloid-related imaging abnormalities with amyloid-directed treatment. This use concerns treatment safety rather than diagnosing familial disease.**\n"
       },
       {
         "options": [
@@ -513448,7 +513448,7 @@
         ]
       },
       {
-        "text": "\nTrap: A causal mutation is plausible given early onset in successive generations, but the family pattern does not change the meaning of this allele.\n\nReference · Hazzard 8e, ch. 59, pp. 895, 898 and 906. Dickerson et al., Alzheimer's Association specialty evaluation guideline 2024, sections 2.8, 2.10 and 2.11, Box 2."
+        "text": "\nTrap: A familial dementia gene panel is tempting given the pedigree, but a causative mutation and an allele that modifies treatment risk have different clinical uses.\n\nReference · Hazzard 8e, ch. 59, pp. 895, 898 and 906. Dickerson et al., Alzheimer's Association specialty evaluation guideline 2024, sections 2.8, 2.10 and 2.11, Box 2. Van Dyck et al., New England Journal of Medicine 2023, Table 3 and Discussion, PDF pp. 9–11."
       }
     ],
     "content_changed": true
@@ -515721,20 +515721,20 @@
     "id": "mcq-8adcaa1ba871bc09926a4df1",
     "sourceIndex": 7343,
     "kind": "practice",
-    "q": "A 79-year-old in rehabilitation has weak grip, slow gait and exhaustion. After pneumonia her attention stabilizes. She reports forgetfulness and testing shows improving memory still below age norms. Despite needing bathing help for shoulder pain, she still pays bills correctly using reminders. Which diagnosis best fits?",
+    "q": "A 79-year-old had weak grip, slow gait and exhaustion before admission. During recovery she reports improving forgetfulness. Formal memory testing is below age norms, but she still pays bills correctly using reminders. Neurologic evaluation is unrevealing. Which diagnosis best describes her presentation?",
     "o": [
-      "Cognitive frailty",
-      "Subjective decline",
-      "Early dementia",
-      "Persistent delirium"
+      "Cognitive frailty syndrome",
+      "Isolated mild cognitive impairment",
+      "Subjective cognitive decline",
+      "Dementia with mild dependence"
     ],
     "c": 0,
     "accepted": [
       0
     ],
     "t": "Hazzard",
-    "explanation": "**Three physical features meet the frailty threshold. Potentially reversible objective impairment without dementia in this setting fits cognitive frailty.**\n\n**A. Cognitive frailty.** Using reminders while independently completing financial tasks preserves cognitive independence despite physical assistance with bathing.\n**B. Subjective decline.** Normal testing despite reported forgetfulness would fit this category, whereas her testing still shows impairment.\n**C. Early dementia.** Needing someone to manage finances because of memory loss would signal cognitive dependence, but she completes payments herself.\n**D. Persistent delirium.** Continuing acute inattention after pneumonia would support delirium, whereas attention has stabilized and the residual deficit concerns memory.\n\nTrap: Early dementia may seem likely when bill payment requires reminders, but independent use of compensatory aids differs from needing another person.\n\nReference · Hazzard 8e, ch. 59, pp. 896 and 907, Table 59-2, and ch. 58, p. 883. Jack et al., Alzheimer's and Dementia 2024, Table 6. Izquierdo et al., Journal of Nutrition, Health and Aging 2025, section 4.1.4 and Montero-Odasso et al., Age and Ageing 2022, Assessment and algorithm flow.",
-    "ref": "Hazzard 8e, ch. 59, pp. 896 and 907, Table 59-2, and ch. 58, p. 883. Jack et al., Alzheimer's and Dementia 2024, Table 6. Izquierdo et al., Journal of Nutrition, Health and Aging 2025, section 4.1.4 and Montero-Odasso et al., Age and Ageing 2022, Assessment and algorithm flow",
+    "explanation": "**Cognitive frailty combines physical frailty with mild cognitive impairment and excludes dementia. Weakness, slowness and exhaustion meet the threshold of three physical features.**\n\n**A. Cognitive frailty syndrome.** Her physical deficits predated the cognitive change. Managing payments independently with reminders remains compatible with mild impairment.\n**B. Isolated mild cognitive impairment.** This would describe the cognitive profile in a physically robust patient, but it misses the established physical syndrome here.\n**C. Subjective cognitive decline.** Reported symptoms with preserved performance on testing would favor this diagnosis, whereas impairment is objectively present.\n**D. Dementia with mild dependence.** Cognitive errors requiring someone else to take over the finances would support this diagnosis, but she manages her payments independently.\n\nTrap: Isolated mild cognitive impairment would explain her test results, but it does not account for the preceding weakness, slow gait and exhaustion.\n\nReference · Hazzard 8e, ch. 59, pp. 896 and 907, Table 59-2 and ch. 42, p. 627. Jack et al., Alzheimer's and Dementia 2024, Table 6. Izquierdo et al., Journal of Nutrition, Health and Aging 2025, section 4.1.4 and Montero-Odasso et al., Age and Ageing 2022, Assessment and algorithm flow.",
+    "ref": "Hazzard 8e, ch. 59, pp. 896 and 907, Table 59-2 and ch. 42, p. 627. Jack et al., Alzheimer's and Dementia 2024, Table 6. Izquierdo et al., Journal of Nutrition, Health and Aging 2025, section 4.1.4 and Montero-Odasso et al., Age and Ageing 2022, Assessment and algorithm flow",
     "images": [],
     "topic": 6,
     "law": false,
@@ -515745,43 +515745,43 @@
       "release": "practice-rewrite-904",
       "route": "practice-rewrite",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 59",
-      "locator": "Hazzard 8e, ch. 59, pp. 896 and 907, Table 59-2, and ch. 58, p. 883. Jack et al., Alzheimer's and Dementia 2024, Table 6. Izquierdo et al., Journal of Nutrition, Health and Aging 2025, section 4.1.4 and Montero-Odasso et al., Age and Ageing 2022, Assessment and algorithm flow",
+      "locator": "Hazzard 8e, ch. 59, pp. 896 and 907, Table 59-2 and ch. 42, p. 627. Jack et al., Alzheimer's and Dementia 2024, Table 6. Izquierdo et al., Journal of Nutrition, Health and Aging 2025, section 4.1.4 and Montero-Odasso et al., Age and Ageing 2022, Assessment and algorithm flow",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-16T00:28:16+00:00"
+      "changedAt": "2026-12-16T00:49:17+00:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Cognitive frailty.** Using reminders while independently completing financial tasks preserves cognitive independence despite physical assistance with bathing."
+          "body": ". Cognitive frailty syndrome.** Her physical deficits predated the cognitive change. Managing payments independently with reminders remains compatible with mild impairment."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Subjective decline.** Normal testing despite reported forgetfulness would fit this category, whereas her testing still shows impairment."
+          "body": ". Isolated mild cognitive impairment.** This would describe the cognitive profile in a physically robust patient, but it misses the established physical syndrome here."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Early dementia.** Needing someone to manage finances because of memory loss would signal cognitive dependence, but she completes payments herself."
+          "body": ". Subjective cognitive decline.** Reported symptoms with preserved performance on testing would favor this diagnosis, whereas impairment is objectively present."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Persistent delirium.** Continuing acute inattention after pneumonia would support delirium, whereas attention has stabilized and the residual deficit concerns memory."
+          "body": ". Dementia with mild dependence.** Cognitive errors requiring someone else to take over the finances would support this diagnosis, but she manages her payments independently."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Three physical features meet the frailty threshold. Potentially reversible objective impairment without dementia in this setting fits cognitive frailty.**\n"
+        "text": "**Cognitive frailty combines physical frailty with mild cognitive impairment and excludes dementia. Weakness, slowness and exhaustion meet the threshold of three physical features.**\n"
       },
       {
         "options": [
@@ -515804,7 +515804,7 @@
         ]
       },
       {
-        "text": "\nTrap: Early dementia may seem likely when bill payment requires reminders, but independent use of compensatory aids differs from needing another person.\n\nReference · Hazzard 8e, ch. 59, pp. 896 and 907, Table 59-2, and ch. 58, p. 883. Jack et al., Alzheimer's and Dementia 2024, Table 6. Izquierdo et al., Journal of Nutrition, Health and Aging 2025, section 4.1.4 and Montero-Odasso et al., Age and Ageing 2022, Assessment and algorithm flow."
+        "text": "\nTrap: Isolated mild cognitive impairment would explain her test results, but it does not account for the preceding weakness, slow gait and exhaustion.\n\nReference · Hazzard 8e, ch. 59, pp. 896 and 907, Table 59-2 and ch. 42, p. 627. Jack et al., Alzheimer's and Dementia 2024, Table 6. Izquierdo et al., Journal of Nutrition, Health and Aging 2025, section 4.1.4 and Montero-Odasso et al., Age and Ageing 2022, Assessment and algorithm flow."
       }
     ],
     "content_changed": true
@@ -536185,20 +536185,20 @@
     "id": "mcq-132cf18f1b0acaa5173922fa",
     "sourceIndex": 12210,
     "kind": "practice",
-    "q": "A 78-year-old living alone has severe depression. Medically stable, he needs direct prompting for all meals and bedtime medicines. Nurses can visit each morning, intensive group care runs until 17:00 and supported lodging offers night supervision. Which referral best meets his needs?",
+    "q": "A 78-year-old with severe depression lives with his daughter. Despite intensive community treatment, repeated refusal of food and fluids has twice required intravenous rehydration. He is now medically stable and agrees to further treatment. Which setting best manages the current risk?",
     "o": [
-      "Mobile crisis nursing",
-      "Day hospital treatment",
-      "Crisis accommodation",
-      "Psychiatric admission"
+      "Crisis treatment at home",
+      "Psychiatric day hospital",
+      "Residential crisis house",
+      "Inpatient psychiatry"
     ],
     "c": 3,
     "accepted": [
       3
     ],
     "t": "Hazzard",
-    "explanation": "**Self-neglect warrants intensive treatment even after medical stabilization. Inpatient psychiatric care is appropriate when crisis services cannot provide the necessary supervision.**\n\n**A. Mobile crisis nursing.** A morning visit could suffice for difficulty initiating the day, but he also misses later meals and medication without help.\n**B. Day hospital treatment.** Supervised daytime care could cover a problem confined to daytime intake, but he also needs help after 17:00.\n**C. Crisis accommodation.** Overnight support would fit a risk confined to nighttime, but he also needs prompting at daytime meals.\n**D. Psychiatric admission.** He needs repeated support through the day and evening, beyond what any available community service provides.\n\nTrap: Crisis accommodation would cover bedtime medications, but he also needs direct supervision whenever he eats during the day.\n\nReference · Hazzard 8e, ch. 65, pp. 1008 and 1019. NICE guideline NG222, recommendations 1.16.10 and 1.16.12.",
-    "ref": "Hazzard 8e, ch. 65, pp. 1008 and 1019. NICE guideline NG222, recommendations 1.16.10 and 1.16.12",
+    "explanation": "**Depression causing refusal of essential fluids can be life-threatening. Inpatient treatment is indicated when intensive crisis care cannot maintain safety.**\n\n**A. Crisis treatment at home.** Home treatment can address self-neglect when carers can reliably maintain intake, but assistance has not prevented recurrent dehydration.\n**B. Psychiatric day hospital.** Intensive daytime treatment can fit someone who reliably maintains essential intake between sessions, whereas recurrent dehydration has complicated care between visits.\n**C. Residential crisis house.** A supervised residence could address risk arising from isolation, but the refusals occurred despite family support and required medical intervention.\n**D. Inpatient psychiatry.** Repeated need for intravenous rehydration despite intensive support demonstrates a need for close clinical supervision during treatment.\n\nTrap: Crisis treatment at home is a real option for serious self-neglect, but recurrent dehydration despite intensive help shows that it has not maintained safety.\n\nReference · Hazzard 8e, ch. 65, pp. 1008 and 1019. NICE NG222, recommendations 1.13.1, 1.16.10 and 1.16.12.",
+    "ref": "Hazzard 8e, ch. 65, pp. 1008 and 1019. NICE NG222, recommendations 1.13.1, 1.16.10 and 1.16.12",
     "images": [],
     "topic": 7,
     "law": false,
@@ -536210,34 +536210,34 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Mobile crisis nursing.** A morning visit could suffice for difficulty initiating the day, but he also misses later meals and medication without help."
+          "body": ". Crisis treatment at home.** Home treatment can address self-neglect when carers can reliably maintain intake, but assistance has not prevented recurrent dehydration."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Day hospital treatment.** Supervised daytime care could cover a problem confined to daytime intake, but he also needs help after 17:00."
+          "body": ". Psychiatric day hospital.** Intensive daytime treatment can fit someone who reliably maintains essential intake between sessions, whereas recurrent dehydration has complicated care between visits."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Crisis accommodation.** Overnight support would fit a risk confined to nighttime, but he also needs prompting at daytime meals."
+          "body": ". Residential crisis house.** A supervised residence could address risk arising from isolation, but the refusals occurred despite family support and required medical intervention."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Psychiatric admission.** He needs repeated support through the day and evening, beyond what any available community service provides."
+          "body": ". Inpatient psychiatry.** Repeated need for intravenous rehydration despite intensive support demonstrates a need for close clinical supervision during treatment."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Self-neglect warrants intensive treatment even after medical stabilization. Inpatient psychiatric care is appropriate when crisis services cannot provide the necessary supervision.**\n"
+        "text": "**Depression causing refusal of essential fluids can be life-threatening. Inpatient treatment is indicated when intensive crisis care cannot maintain safety.**\n"
       },
       {
         "options": [
@@ -536260,12 +536260,12 @@
         ]
       },
       {
-        "text": "\nTrap: Crisis accommodation would cover bedtime medications, but he also needs direct supervision whenever he eats during the day.\n\nReference · Hazzard 8e, ch. 65, pp. 1008 and 1019. NICE guideline NG222, recommendations 1.16.10 and 1.16.12."
+        "text": "\nTrap: Crisis treatment at home is a real option for serious self-neglect, but recurrent dehydration despite intensive help shows that it has not maintained safety.\n\nReference · Hazzard 8e, ch. 65, pp. 1008 and 1019. NICE NG222, recommendations 1.13.1, 1.16.10 and 1.16.12."
       }
     ],
     "sourceChecked": {
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 65",
-      "locator": "Hazzard 8e, ch. 65, pp. 1008 and 1019. NICE guideline NG222, recommendations 1.16.10 and 1.16.12",
+      "locator": "Hazzard 8e, ch. 65, pp. 1008 and 1019. NICE NG222, recommendations 1.13.1, 1.16.10 and 1.16.12",
       "outcome": "VERIFIED"
     }
   },
@@ -542265,20 +542265,20 @@
     "id": "mcq-3254a71314d6ba2bdffc5d95",
     "sourceIndex": 12279,
     "kind": "practice",
-    "q": "A frail 76-year-old preparing for elective surgery tolerates 5 metabolic equivalents. She has stable weight, normal cognitive screening and a negative fall history. She transfers, bathes, dresses and cooks unaided but recently became unable to shop for herself. Which evaluation should guide perioperative planning?",
+    "q": "A frail 76-year-old preparing for elective colectomy has lost 4% of her weight over the past six months. She lives alone but recently began sleeping in a recliner because her daughter must lift her out of bed. Which evaluation should follow this history?",
     "o": [
-      "Functional independence assessment",
-      "Detailed neurocognitive assessment",
-      "Formal nutritional assessment",
-      "Multifactorial falls assessment"
+      "Daily activity assessment",
+      "Nutritional risk workup",
+      "Neuropsychological testing",
+      "Falls risk investigation"
     ],
     "c": 0,
     "accepted": [
       0
     ],
     "t": "Hazzard",
-    "explanation": "**Capacity above 4 metabolic equivalents suggests at least moderate exercise tolerance. Loss of independent shopping still triggers a detailed review of basic and instrumental daily activities.**\n\n**A. Functional independence assessment.** Loss of one complex household skill can reveal support needs that affect care both before and after surgery.\n**B. Detailed neurocognitive assessment.** An unexpectedly poor cognitive screen would support deeper testing, but her new difficulty concerns daily function with preserved cognition.\n**C. Formal nutritional assessment.** Unintentional weight loss would prompt focused nutritional assessment, whereas her weight is stable.\n**D. Multifactorial falls assessment.** A preoperative fall would warrant a search for contributing factors, but she reports no falls.\n\nTrap: A detailed neurocognitive assessment may follow an abnormal screen, but the immediate indication here is the newly lost household skill.\n\nReference · Hazzard 8e, pp. 373–374, 627 and Mangano et al., Journal of Cardiovascular Development and Disease 2026, section 2.2.",
-    "ref": "Hazzard 8e, pp. 373–374, 627 and Mangano et al., Journal of Cardiovascular Development and Disease 2026, section 2.2",
+    "explanation": "**New dependence with bed transfers triggers detailed assessment of basic and instrumental activities. A 4% loss in six months is below the separate 10% preoperative weight-loss threshold.**\n\n**A. Daily activity assessment.** A change in sleeping arrangements conceals new dependence with bed transfers that may affect care after surgery.\n**B. Nutritional risk workup.** Weight loss exceeding 10% over six months would trigger further nutritional assessment, whereas the recorded loss is 4%.\n**C. Neuropsychological testing.** Unexpected difficulty on cognitive screening would justify detailed testing, but the reported problem is physical assistance with transfers.\n**D. Falls risk investigation.** A recent fall would trigger a review of contributing factors, whereas the report concerns inability to rise from bed.\n\nTrap: A nutritional risk workup is tempting with weight loss, but 4% over six months does not meet the preoperative escalation threshold.\n\nReference · Hazzard 8e, ch. 42, pp. 617 and 627 and ch. 27, pp. 373–374.",
+    "ref": "Hazzard 8e, ch. 42, pp. 617 and 627 and ch. 27, pp. 373–374",
     "images": [],
     "topic": 3,
     "law": false,
@@ -542290,34 +542290,34 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Functional independence assessment.** Loss of one complex household skill can reveal support needs that affect care both before and after surgery."
+          "body": ". Daily activity assessment.** A change in sleeping arrangements conceals new dependence with bed transfers that may affect care after surgery."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Detailed neurocognitive assessment.** An unexpectedly poor cognitive screen would support deeper testing, but her new difficulty concerns daily function with preserved cognition."
+          "body": ". Nutritional risk workup.** Weight loss exceeding 10% over six months would trigger further nutritional assessment, whereas the recorded loss is 4%."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Formal nutritional assessment.** Unintentional weight loss would prompt focused nutritional assessment, whereas her weight is stable."
+          "body": ". Neuropsychological testing.** Unexpected difficulty on cognitive screening would justify detailed testing, but the reported problem is physical assistance with transfers."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Multifactorial falls assessment.** A preoperative fall would warrant a search for contributing factors, but she reports no falls."
+          "body": ". Falls risk investigation.** A recent fall would trigger a review of contributing factors, whereas the report concerns inability to rise from bed."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Capacity above 4 metabolic equivalents suggests at least moderate exercise tolerance. Loss of independent shopping still triggers a detailed review of basic and instrumental daily activities.**\n"
+        "text": "**New dependence with bed transfers triggers detailed assessment of basic and instrumental activities. A 4% loss in six months is below the separate 10% preoperative weight-loss threshold.**\n"
       },
       {
         "options": [
@@ -542340,12 +542340,12 @@
         ]
       },
       {
-        "text": "\nTrap: A detailed neurocognitive assessment may follow an abnormal screen, but the immediate indication here is the newly lost household skill.\n\nReference · Hazzard 8e, pp. 373–374, 627 and Mangano et al., Journal of Cardiovascular Development and Disease 2026, section 2.2."
+        "text": "\nTrap: A nutritional risk workup is tempting with weight loss, but 4% over six months does not meet the preoperative escalation threshold.\n\nReference · Hazzard 8e, ch. 42, pp. 617 and 627 and ch. 27, pp. 373–374."
       }
     ],
     "sourceChecked": {
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 42",
-      "locator": "Hazzard 8e, pp. 373–374, 627 and Mangano et al., Journal of Cardiovascular Development and Disease 2026, section 2.2",
+      "locator": "Hazzard 8e, ch. 42, pp. 617 and 627 and ch. 27, pp. 373–374",
       "outcome": "VERIFIED"
     }
   },
@@ -542529,20 +542529,20 @@
     "id": "mcq-59618771f3998af274de02d0",
     "sourceIndex": 12282,
     "kind": "practice",
-    "q": "A frail 85-year-old recovering from pneumonia needs daytime assistance. Her husband, who previously helped, is unexpectedly hospitalized. Replacement carers cannot start until next week. She remains medically stable but is distressed by pressure to decide where she will live. Which discharge option meets her immediate needs?",
+    "q": "An 85-year-old with frailty is preparing for discharge after pneumonia. During admission she lost the ability to dress and transfer independently. With repeated practice she now rises using one helper instead of two. Which community service best addresses this trajectory?",
     "o": [
-      "Home rehabilitation with carers",
-      "Return to previous household support",
-      "Interim residential rehabilitation",
-      "Permanent supported accommodation"
+      "Hospital at home",
+      "Transitional care",
+      "Home rehabilitation",
+      "Preventive visiting"
     ],
     "c": 2,
     "accepted": [
       2
     ],
     "t": "Hazzard",
-    "explanation": "**Avoid requiring a long-term residential decision during a crisis. Temporary supported care allows time for recovery when essential help is unavailable.**\n\n**A. Home rehabilitation with carers.** A home package would support recovery once assistance is available, but it cannot cover her needs today.\n**B. Return to previous household support.** Her usual home arrangement depended on someone who is now unavailable to provide daytime assistance.\n**C. Interim residential rehabilitation.** The current gap in assistance makes a short supported stay appropriate while her future needs become clearer.\n**D. Permanent supported accommodation.** This could suit an informed preference after recovery, but pressure during a family crisis should not determine long-term residence.\n\nTrap: Home rehabilitation with carers is an attractive option, but the necessary support must be in place at discharge.\n\nReference · Hazzard 8e, pp. 124, 617, 626 and NICE NG27, recommendations 1.5.11, 1.5.18, 1.5.25 and 1.6.1.",
-    "ref": "Hazzard 8e, pp. 124, 617, 626 and NICE NG27, recommendations 1.5.11, 1.5.18, 1.5.25 and 1.6.1",
+    "explanation": "**Recoverable loss of daily skills after acute illness favors home rehabilitation. An interdisciplinary team can restore function while following medical problems.**\n\n**A. Hospital at home.** An ongoing acute illness needing hospital-level treatment could justify this service, whereas the current priority is rebuilding daily skills.\n**B. Transitional care.** Problems reconciling medicines or arranging follow-up across settings would favor this approach, but she needs repeated functional training.\n**C. Home rehabilitation.** Her improving transfer performance suggests that continued skilled practice could reduce dependence further.\n**D. Preventive visiting.** Visits to identify hidden risks suit emerging vulnerability, whereas the new dependence is already apparent and responding to practice.\n\nTrap: Transitional care supports patients leaving hospital, but coordination alone does not deliver the skilled practice her progress warrants.\n\nReference · Hazzard 8e, ch. 42, pp. 617 and 626 and ch. 17, pp. 238 and 242–243. NICE NG27, recommendations 1.5.25 and 1.6.1.",
+    "ref": "Hazzard 8e, ch. 42, pp. 617 and 626 and ch. 17, pp. 238 and 242–243. NICE NG27, recommendations 1.5.25 and 1.6.1",
     "images": [],
     "topic": 3,
     "law": false,
@@ -542554,34 +542554,34 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Home rehabilitation with carers.** A home package would support recovery once assistance is available, but it cannot cover her needs today."
+          "body": ". Hospital at home.** An ongoing acute illness needing hospital-level treatment could justify this service, whereas the current priority is rebuilding daily skills."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Return to previous household support.** Her usual home arrangement depended on someone who is now unavailable to provide daytime assistance."
+          "body": ". Transitional care.** Problems reconciling medicines or arranging follow-up across settings would favor this approach, but she needs repeated functional training."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Interim residential rehabilitation.** The current gap in assistance makes a short supported stay appropriate while her future needs become clearer."
+          "body": ". Home rehabilitation.** Her improving transfer performance suggests that continued skilled practice could reduce dependence further."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Permanent supported accommodation.** This could suit an informed preference after recovery, but pressure during a family crisis should not determine long-term residence."
+          "body": ". Preventive visiting.** Visits to identify hidden risks suit emerging vulnerability, whereas the new dependence is already apparent and responding to practice."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Avoid requiring a long-term residential decision during a crisis. Temporary supported care allows time for recovery when essential help is unavailable.**\n"
+        "text": "**Recoverable loss of daily skills after acute illness favors home rehabilitation. An interdisciplinary team can restore function while following medical problems.**\n"
       },
       {
         "options": [
@@ -542604,12 +542604,12 @@
         ]
       },
       {
-        "text": "\nTrap: Home rehabilitation with carers is an attractive option, but the necessary support must be in place at discharge.\n\nReference · Hazzard 8e, pp. 124, 617, 626 and NICE NG27, recommendations 1.5.11, 1.5.18, 1.5.25 and 1.6.1."
+        "text": "\nTrap: Transitional care supports patients leaving hospital, but coordination alone does not deliver the skilled practice her progress warrants.\n\nReference · Hazzard 8e, ch. 42, pp. 617 and 626 and ch. 17, pp. 238 and 242–243. NICE NG27, recommendations 1.5.25 and 1.6.1."
       }
     ],
     "sourceChecked": {
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 42",
-      "locator": "Hazzard 8e, pp. 124, 617, 626 and NICE NG27, recommendations 1.5.11, 1.5.18, 1.5.25 and 1.6.1",
+      "locator": "Hazzard 8e, ch. 42, pp. 617 and 626 and ch. 17, pp. 238 and 242–243. NICE NG27, recommendations 1.5.25 and 1.6.1",
       "outcome": "VERIFIED"
     }
   },
@@ -542617,20 +542617,20 @@
     "id": "mcq-3bb9709044e55b018d1b2ba0",
     "sourceIndex": 12283,
     "kind": "practice",
-    "q": "A 78-year-old with frailty needs assistance with transfers. Her daughter offers to cover every gap in paid care and demonstrates safe technique. She also works rotating shifts and recently stopped attending her own medical appointments. What should the clinician establish before agreeing to this plan?",
+    "q": "A 78-year-old with frailty needs help with transfers, meals and medication after discharge. Her daughter has provided this help for several weeks. During a follow-up visit the daughter says she has repeatedly missed her own medical appointments. Which addition should the team prioritize?",
     "o": [
-      "Further transfer training needs",
-      "Essential housing modifications",
-      "The caregiver's need for relief",
-      "The caregiver's willingness to help"
+      "Teach transfer skills",
+      "Train in drug management",
+      "Arrange regular respite",
+      "Organize meal delivery"
     ],
     "c": 2,
     "accepted": [
       2
     ],
     "t": "Hazzard",
-    "explanation": "**A caregiver's willingness and technical skill do not establish that the arrangement is sustainable. Review competing demands and the need for respite.**\n\n**A. Further transfer training needs.** Incorrect handling would justify more practical instruction, but she has demonstrated safe assistance.\n**B. Essential housing modifications.** An inaccessible home would warrant adaptation planning, whereas the identified threat concerns caregiver availability.\n**C. The caregiver's need for relief.** Missed personal care and rotating work commitments threaten the sustainability of a plan relying on unpaid help.\n**D. The caregiver's willingness to help.** Agreement matters, but she has already volunteered and her ability to sustain the commitment remains unresolved.\n\nTrap: Willingness to help does not resolve whether the daughter can sustain care without neglecting her own health.\n\nReference · Hazzard 8e, pp. 124, 238, 626 and NICE NG27, recommendations 1.5.18 and 1.5.30–1.5.34.",
-    "ref": "Hazzard 8e, pp. 124, 238, 626 and NICE NG27, recommendations 1.5.18 and 1.5.30–1.5.34",
+    "explanation": "**Caregiver assessment includes competing health needs. A plan that repeatedly displaces the caregiver's own medical care calls for scheduled respite.**\n\n**A. Teach transfer skills.** Difficulty handling the patient safely would call for hands-on coaching, but her missed appointments suggest a competing demand on time.\n**B. Train in drug management.** Errors administering a changed regimen would indicate a training need, whereas the emerging problem concerns the daughter's own care.\n**C. Arrange regular respite.** Relief from caring duties gives her daughter time to attend to her own health while preserving essential assistance.\n**D. Organize meal delivery.** Difficulty keeping meals available would favor prepared food, but meal provision would not cover the other duties during medical visits.\n\nTrap: Teaching transfer skills can reduce difficulty with physical care, but missed personal appointments suggest that coverage is the immediate concern.\n\nReference · Hazzard 8e, ch. 42, p. 626 and ch. 17, pp. 237 and 241 and ch. 30, p. 427. NICE NG27, recommendations 1.5.18, 1.5.31, 1.5.33 and 1.5.34.",
+    "ref": "Hazzard 8e, ch. 42, p. 626 and ch. 17, pp. 237 and 241 and ch. 30, p. 427. NICE NG27, recommendations 1.5.18, 1.5.31, 1.5.33 and 1.5.34",
     "images": [],
     "topic": 3,
     "law": false,
@@ -542642,34 +542642,34 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Further transfer training needs.** Incorrect handling would justify more practical instruction, but she has demonstrated safe assistance."
+          "body": ". Teach transfer skills.** Difficulty handling the patient safely would call for hands-on coaching, but her missed appointments suggest a competing demand on time."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Essential housing modifications.** An inaccessible home would warrant adaptation planning, whereas the identified threat concerns caregiver availability."
+          "body": ". Train in drug management.** Errors administering a changed regimen would indicate a training need, whereas the emerging problem concerns the daughter's own care."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". The caregiver's need for relief.** Missed personal care and rotating work commitments threaten the sustainability of a plan relying on unpaid help."
+          "body": ". Arrange regular respite.** Relief from caring duties gives her daughter time to attend to her own health while preserving essential assistance."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". The caregiver's willingness to help.** Agreement matters, but she has already volunteered and her ability to sustain the commitment remains unresolved."
+          "body": ". Organize meal delivery.** Difficulty keeping meals available would favor prepared food, but meal provision would not cover the other duties during medical visits."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**A caregiver's willingness and technical skill do not establish that the arrangement is sustainable. Review competing demands and the need for respite.**\n"
+        "text": "**Caregiver assessment includes competing health needs. A plan that repeatedly displaces the caregiver's own medical care calls for scheduled respite.**\n"
       },
       {
         "options": [
@@ -542692,12 +542692,12 @@
         ]
       },
       {
-        "text": "\nTrap: Willingness to help does not resolve whether the daughter can sustain care without neglecting her own health.\n\nReference · Hazzard 8e, pp. 124, 238, 626 and NICE NG27, recommendations 1.5.18 and 1.5.30–1.5.34."
+        "text": "\nTrap: Teaching transfer skills can reduce difficulty with physical care, but missed personal appointments suggest that coverage is the immediate concern.\n\nReference · Hazzard 8e, ch. 42, p. 626 and ch. 17, pp. 237 and 241 and ch. 30, p. 427. NICE NG27, recommendations 1.5.18, 1.5.31, 1.5.33 and 1.5.34."
       }
     ],
     "sourceChecked": {
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 42",
-      "locator": "Hazzard 8e, pp. 124, 238, 626 and NICE NG27, recommendations 1.5.18 and 1.5.30–1.5.34",
+      "locator": "Hazzard 8e, ch. 42, p. 626 and ch. 17, pp. 237 and 241 and ch. 30, p. 427. NICE NG27, recommendations 1.5.18, 1.5.31, 1.5.33 and 1.5.34",
       "outcome": "VERIFIED"
     }
   },
@@ -542969,20 +542969,20 @@
     "id": "mcq-65b2a279e8fc26bae5efe5a1",
     "sourceIndex": 12287,
     "kind": "practice",
-    "q": "An 86-year-old frail resident limits fluids because of slow transfers to the toilet. She is well and swallows safely despite little thirst. Measured serum osmolality is 304 mOsm/kg with normal sodium, glucose and urea. Which statement best guides initial treatment?",
+    "q": "An 86-year-old frail resident limits fluids because of slow toilet transfers. She joins usual activities and accepts tea with meals despite little thirst. Directly measured serum osmolality is 304 mOsm/kg. Which prescription should the team implement first?",
     "o": [
-      "Subcutaneous support is indicated",
-      "Preferred beverages are appropriate",
-      "Intravenous rehydration is preferred",
-      "Isotonic replacement is indicated"
+      "Subcutaneous infusion",
+      "Oral water replacement",
+      "Intravenous hydration",
+      "Oral electrolyte salts"
     ],
     "c": 1,
     "accepted": [
       1
     ],
     "t": "Hazzard",
-    "explanation": "**Osmolality above 300 mOsm/kg supports low-intake dehydration. Oral replacement with preferred drinks is appropriate while she remains well.**\n\n**A. Subcutaneous support is indicated.** A person who appears unwell despite being able to drink may need parenteral support alongside oral intake.\n**B. Preferred beverages are appropriate.** The measured value of 304 crosses the action threshold, and safe swallowing permits oral replacement.\n**C. Intravenous rehydration is preferred.** Severe dehydration requiring large replacement volumes favors intravenous treatment, unlike her stable presentation.\n**D. Isotonic replacement is indicated.** An isotonic solution treats combined salt and water losses such as diarrhea, whereas reduced intake has raised her osmolality.\n\nTrap: Subcutaneous support would fit a clinically unwell resident, but she is comfortable and can drink.\n\nReference · Hazzard 8e, ch. 42, pp. 617–618 and ch. 39, pp. 586–588 and Volkert et al., Clinical Nutrition 2022, PDF pp. 20–24, recommendations 60 and 73–77.",
-    "ref": "Hazzard 8e, ch. 42, pp. 617–618 and ch. 39, pp. 586–588 and Volkert et al., Clinical Nutrition 2022, PDF pp. 20–24, recommendations 60 and 73–77",
+    "explanation": "**Measured osmolality above 300 mOsm/kg identifies low-intake dehydration. A clinically well resident who can drink should receive more of her preferred beverages.**\n\n**A. Subcutaneous infusion.** Clinical deterioration despite being able to drink would support parenteral supplementation, whereas she remains active at her usual level.\n**B. Oral water replacement.** Increasing water intake helps lower her osmolality of 304 mOsm/kg. Preferred drinks such as tea support this goal.\n**C. Intravenous hydration.** Severe dehydration requiring large replacement volumes would favor venous access, whereas she is participating in usual activities.\n**D. Oral electrolyte salts.** Diarrhea causing combined water and electrolyte losses would support isotonic replacement, but this history points to limited drinking.\n\nTrap: Oral electrolyte salts are tempting for dehydration, but combined losses from diarrhea differ from insufficient water intake.\n\nReference · Hazzard 8e, ch. 42, pp. 617–618 and ch. 39, pp. 586–588. Volkert et al., Clinical Nutrition 2022, PDF pp. 20–24, recommendations 60 and 73–77.",
+    "ref": "Hazzard 8e, ch. 42, pp. 617–618 and ch. 39, pp. 586–588. Volkert et al., Clinical Nutrition 2022, PDF pp. 20–24, recommendations 60 and 73–77",
     "images": [],
     "topic": 3,
     "law": false,
@@ -542994,34 +542994,34 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Subcutaneous support is indicated.** A person who appears unwell despite being able to drink may need parenteral support alongside oral intake."
+          "body": ". Subcutaneous infusion.** Clinical deterioration despite being able to drink would support parenteral supplementation, whereas she remains active at her usual level."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Preferred beverages are appropriate.** The measured value of 304 crosses the action threshold, and safe swallowing permits oral replacement."
+          "body": ". Oral water replacement.** Increasing water intake helps lower her osmolality of 304 mOsm/kg. Preferred drinks such as tea support this goal."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Intravenous rehydration is preferred.** Severe dehydration requiring large replacement volumes favors intravenous treatment, unlike her stable presentation."
+          "body": ". Intravenous hydration.** Severe dehydration requiring large replacement volumes would favor venous access, whereas she is participating in usual activities."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Isotonic replacement is indicated.** An isotonic solution treats combined salt and water losses such as diarrhea, whereas reduced intake has raised her osmolality."
+          "body": ". Oral electrolyte salts.** Diarrhea causing combined water and electrolyte losses would support isotonic replacement, but this history points to limited drinking."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Osmolality above 300 mOsm/kg supports low-intake dehydration. Oral replacement with preferred drinks is appropriate while she remains well.**\n"
+        "text": "**Measured osmolality above 300 mOsm/kg identifies low-intake dehydration. A clinically well resident who can drink should receive more of her preferred beverages.**\n"
       },
       {
         "options": [
@@ -543044,12 +543044,12 @@
         ]
       },
       {
-        "text": "\nTrap: Subcutaneous support would fit a clinically unwell resident, but she is comfortable and can drink.\n\nReference · Hazzard 8e, ch. 42, pp. 617–618 and ch. 39, pp. 586–588 and Volkert et al., Clinical Nutrition 2022, PDF pp. 20–24, recommendations 60 and 73–77."
+        "text": "\nTrap: Oral electrolyte salts are tempting for dehydration, but combined losses from diarrhea differ from insufficient water intake.\n\nReference · Hazzard 8e, ch. 42, pp. 617–618 and ch. 39, pp. 586–588. Volkert et al., Clinical Nutrition 2022, PDF pp. 20–24, recommendations 60 and 73–77."
       }
     ],
     "sourceChecked": {
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 42",
-      "locator": "Hazzard 8e, ch. 42, pp. 617–618 and ch. 39, pp. 586–588 and Volkert et al., Clinical Nutrition 2022, PDF pp. 20–24, recommendations 60 and 73–77",
+      "locator": "Hazzard 8e, ch. 42, pp. 617–618 and ch. 39, pp. 586–588. Volkert et al., Clinical Nutrition 2022, PDF pp. 20–24, recommendations 60 and 73–77",
       "outcome": "VERIFIED"
     }
   },
@@ -543145,20 +543145,20 @@
     "id": "mcq-40d91b505827133efd42bc39",
     "sourceIndex": 12289,
     "kind": "practice",
-    "q": "A 78-year-old with physical frailty and mild cognitive impairment walks steadily for 20 minutes at home. In a busy market her daughter sees repeated pauses when asking about the shopping list. She resumes promptly when the conversation stops. Which deficit best explains the discrepancy?",
+    "q": "A 78-year-old with physical frailty has begun missing turns and stumbling while guiding visitors around a familiar neighborhood. Her daughter has seen her cover the same route more smoothly alone. Which clinic assessment best explores the cause of this discrepancy?",
     "o": [
-      "Limited walking endurance",
-      "Reduced transfer strength",
-      "Orthostatic intolerance",
-      "Limited divided attention"
+      "Sustained corridor walk",
+      "Timed changes of direction",
+      "Balance on uneven ground",
+      "Dual-task gait testing"
     ],
     "c": 3,
     "accepted": [
       3
     ],
     "t": "Hazzard",
-    "explanation": "**Frailty can impair performance when cognitive and physical demands coincide. Preserved uninterrupted walking with difficulty during conversation points to impaired division of attention.**\n\n**A. Limited walking endurance.** Endurance problems appear with increasing distance, whereas these pauses track conversation and resolve immediately.\n**B. Reduced transfer strength.** Difficulty lifting body weight out of a chair would point to strength loss, unlike interruptions during established walking.\n**C. Orthostatic intolerance.** An upright pressure drop can cause weakness or dizziness, but her pauses end without any change in posture.\n**D. Limited divided attention.** Recalling items while moving competes for cognitive resources, exposing difficulty absent during uninterrupted activity.\n\nTrap: Limited walking endurance sounds plausible in a large market, but the pauses follow a competing mental demand rather than distance.\n\nReference · Hazzard 8e, ch. 42, pp. 618 and 627 and ch. 45, p. 667 and Izquierdo et al., Journal of Nutrition, Health and Aging 2025, sections 2.1 and 4.1.4.",
-    "ref": "Hazzard 8e, ch. 42, pp. 618 and 627 and ch. 45, p. 667 and Izquierdo et al., Journal of Nutrition, Health and Aging 2025, sections 2.1 and 4.1.4",
+    "explanation": "**Frailty can impair performance when walking competes with a cognitive demand. Comparing gait with and without a mental task can expose difficulty missed on routine examination.**\n\n**A. Sustained corridor walk.** Progressive slowing with distance would suggest limited endurance, but performance differs on the same route.\n**B. Timed changes of direction.** Difficulty rounding corners even on solo outings would warrant testing turns, whereas her difficulties vary with the demands of guiding others.\n**C. Balance on uneven ground.** Instability on changing terrain would favor a sensory balance assessment, whereas she negotiates the same terrain better alone.\n**D. Dual-task gait testing.** Guiding visitors adds a cognitive demand to the same physical route, making divided attention worth testing during ambulation.\n\nTrap: A sustained corridor walk can reveal fatigue, but distance does not account for different performance on the same route.\n\nReference · Hazzard 8e, ch. 42, pp. 618 and 627 and ch. 55, p. 825. Izquierdo et al., Journal of Nutrition, Health and Aging 2025, sections 2.1, 2.2 and 4.1.4.",
+    "ref": "Hazzard 8e, ch. 42, pp. 618 and 627 and ch. 55, p. 825. Izquierdo et al., Journal of Nutrition, Health and Aging 2025, sections 2.1, 2.2 and 4.1.4",
     "images": [],
     "topic": 3,
     "law": false,
@@ -543170,34 +543170,34 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Limited walking endurance.** Endurance problems appear with increasing distance, whereas these pauses track conversation and resolve immediately."
+          "body": ". Sustained corridor walk.** Progressive slowing with distance would suggest limited endurance, but performance differs on the same route."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Reduced transfer strength.** Difficulty lifting body weight out of a chair would point to strength loss, unlike interruptions during established walking."
+          "body": ". Timed changes of direction.** Difficulty rounding corners even on solo outings would warrant testing turns, whereas her difficulties vary with the demands of guiding others."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Orthostatic intolerance.** An upright pressure drop can cause weakness or dizziness, but her pauses end without any change in posture."
+          "body": ". Balance on uneven ground.** Instability on changing terrain would favor a sensory balance assessment, whereas she negotiates the same terrain better alone."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Limited divided attention.** Recalling items while moving competes for cognitive resources, exposing difficulty absent during uninterrupted activity."
+          "body": ". Dual-task gait testing.** Guiding visitors adds a cognitive demand to the same physical route, making divided attention worth testing during ambulation."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Frailty can impair performance when cognitive and physical demands coincide. Preserved uninterrupted walking with difficulty during conversation points to impaired division of attention.**\n"
+        "text": "**Frailty can impair performance when walking competes with a cognitive demand. Comparing gait with and without a mental task can expose difficulty missed on routine examination.**\n"
       },
       {
         "options": [
@@ -543220,12 +543220,12 @@
         ]
       },
       {
-        "text": "\nTrap: Limited walking endurance sounds plausible in a large market, but the pauses follow a competing mental demand rather than distance.\n\nReference · Hazzard 8e, ch. 42, pp. 618 and 627 and ch. 45, p. 667 and Izquierdo et al., Journal of Nutrition, Health and Aging 2025, sections 2.1 and 4.1.4."
+        "text": "\nTrap: A sustained corridor walk can reveal fatigue, but distance does not account for different performance on the same route.\n\nReference · Hazzard 8e, ch. 42, pp. 618 and 627 and ch. 55, p. 825. Izquierdo et al., Journal of Nutrition, Health and Aging 2025, sections 2.1, 2.2 and 4.1.4."
       }
     ],
     "sourceChecked": {
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 42",
-      "locator": "Hazzard 8e, ch. 42, pp. 618 and 627 and ch. 45, p. 667 and Izquierdo et al., Journal of Nutrition, Health and Aging 2025, sections 2.1 and 4.1.4",
+      "locator": "Hazzard 8e, ch. 42, pp. 618 and 627 and ch. 55, p. 825. Izquierdo et al., Journal of Nutrition, Health and Aging 2025, sections 2.1, 2.2 and 4.1.4",
       "outcome": "VERIFIED"
     }
   },
@@ -543233,7 +543233,7 @@
     "id": "mcq-94629f7e6cf97aa92786b881",
     "sourceIndex": 12290,
     "kind": "practice",
-    "q": "An 81-year-old with physical frailty and diabetes reports episodic weakness. Her fasting glucose is 106 mg/dL, and resting sinus rate is 74 beats/min. During symptoms 45 minutes after lunch, seated pressure falls from 146/78 to 121/72 mm Hg. Which diagnosis fits?",
+    "q": "An 81-year-old with physical frailty and diabetes reports episodic weakness. During symptoms 45 minutes after lunch, her seated pressure has fallen from 146/78 to 121/72 mm Hg. At that moment her glucose is 106 mg/dL and sinus rate is 74 beats/min. Which diagnosis fits?",
     "o": [
       "Orthostatic hypotension",
       "Postprandial hypotension",
@@ -543245,8 +543245,8 @@
       1
     ],
     "t": "Hazzard",
-    "explanation": "**A seated systolic fall of at least 20 mm Hg within 2 hours of eating supports postprandial hypotension. This is a treatable contributor to apparent exhaustion.**\n\n**A. Orthostatic hypotension.** This requires a fall of at least 20 mm Hg systolic or 10 mm Hg diastolic upon standing, whereas her documented drop occurred seated.\n**B. Postprandial hypotension.** The systolic decline of 25 mm Hg within 45 minutes fits even before she stands.\n**C. Symptomatic hypoglycemia.** A glucose level below 70 mg/dL during symptoms would support this explanation. The fasting value cannot exclude it, but the observed pressure drop fits the event.\n**D. Intermittent bradyarrhythmia.** A documented slow rhythm during symptoms would support this explanation, whereas the recorded abnormality is a meal-related pressure drop.\n\nTrap: Orthostatic hypotension also causes weakness, but her pressure falls while seated after a meal rather than on standing.\n\nReference · Hazzard 8e, ch. 42, p. 618 and ch. 45, pp. 667–669, Dent et al., Journal of Nutrition, Health and Aging 2019, recommendation 3 and American Diabetes Association, Older Adults, Diabetes Care 2026, PDF p. 15.",
-    "ref": "Hazzard 8e, ch. 42, p. 618 and ch. 45, pp. 667–669, Dent et al., Journal of Nutrition, Health and Aging 2019, recommendation 3 and American Diabetes Association, Older Adults, Diabetes Care 2026, PDF p. 15",
+    "explanation": "**A seated systolic fall of at least 20 mm Hg within 2 hours of eating supports postprandial hypotension. This is a treatable contributor to apparent exhaustion.**\n\n**A. Orthostatic hypotension.** This requires a fall of at least 20 mm Hg systolic or 10 mm Hg diastolic upon standing, whereas her documented drop occurred seated.\n**B. Postprandial hypotension.** The systolic decline of 25 mm Hg within 45 minutes fits even before she stands.\n**C. Symptomatic hypoglycemia.** A glucose level below 70 mg/dL during weakness would favor this explanation, whereas her simultaneous reading is 106 mg/dL.\n**D. Intermittent bradyarrhythmia.** A documented slow rhythm during symptoms would support this explanation, whereas her sinus rate is 74 beats/min during the spell.\n\nTrap: Orthostatic hypotension also causes weakness, but her pressure falls while seated after a meal rather than on standing.\n\nReference · Hazzard 8e, ch. 42, p. 618 and ch. 45, pp. 667–669. Dent et al., Journal of Nutrition, Health and Aging 2019, recommendation 3 and American Diabetes Association, Older Adults, Diabetes Care 2026, PDF p. 15.",
+    "ref": "Hazzard 8e, ch. 42, p. 618 and ch. 45, pp. 667–669. Dent et al., Journal of Nutrition, Health and Aging 2019, recommendation 3 and American Diabetes Association, Older Adults, Diabetes Care 2026, PDF p. 15",
     "images": [],
     "topic": 3,
     "law": false,
@@ -543272,14 +543272,14 @@
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Symptomatic hypoglycemia.** A glucose level below 70 mg/dL during symptoms would support this explanation. The fasting value cannot exclude it, but the observed pressure drop fits the event."
+          "body": ". Symptomatic hypoglycemia.** A glucose level below 70 mg/dL during weakness would favor this explanation, whereas her simultaneous reading is 106 mg/dL."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Intermittent bradyarrhythmia.** A documented slow rhythm during symptoms would support this explanation, whereas the recorded abnormality is a meal-related pressure drop."
+          "body": ". Intermittent bradyarrhythmia.** A documented slow rhythm during symptoms would support this explanation, whereas her sinus rate is 74 beats/min during the spell."
         }
       ]
     ],
@@ -543308,12 +543308,12 @@
         ]
       },
       {
-        "text": "\nTrap: Orthostatic hypotension also causes weakness, but her pressure falls while seated after a meal rather than on standing.\n\nReference · Hazzard 8e, ch. 42, p. 618 and ch. 45, pp. 667–669, Dent et al., Journal of Nutrition, Health and Aging 2019, recommendation 3 and American Diabetes Association, Older Adults, Diabetes Care 2026, PDF p. 15."
+        "text": "\nTrap: Orthostatic hypotension also causes weakness, but her pressure falls while seated after a meal rather than on standing.\n\nReference · Hazzard 8e, ch. 42, p. 618 and ch. 45, pp. 667–669. Dent et al., Journal of Nutrition, Health and Aging 2019, recommendation 3 and American Diabetes Association, Older Adults, Diabetes Care 2026, PDF p. 15."
       }
     ],
     "sourceChecked": {
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 42",
-      "locator": "Hazzard 8e, ch. 42, p. 618 and ch. 45, pp. 667–669, Dent et al., Journal of Nutrition, Health and Aging 2019, recommendation 3 and American Diabetes Association, Older Adults, Diabetes Care 2026, PDF p. 15",
+      "locator": "Hazzard 8e, ch. 42, p. 618 and ch. 45, pp. 667–669. Dent et al., Journal of Nutrition, Health and Aging 2019, recommendation 3 and American Diabetes Association, Older Adults, Diabetes Care 2026, PDF p. 15",
       "outcome": "VERIFIED"
     }
   },

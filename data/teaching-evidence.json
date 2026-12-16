@@ -85482,47 +85482,47 @@
       "firstSix": "The literature is mixed on the",
       "sha256": "4f7dfe1232e77ad1a27d2ce92ca7a2abc4ed1cf5a330f449d46fcdbba7beff9b"
     },
-    "question/mcq-132cf18f1b0acaa5173922fa/opening@b5439340ff26508b975bebfb0785291f1288b7b6c05d1e0e6fac825f314b3f96": {
+    "question/mcq-132cf18f1b0acaa5173922fa/opening@5093cfd3c6ebea86010ba4de6ab859d57cba6778d9b7d355c89b542171411fc2": {
+      "source": "guidelines/NICE-NG222-2022-depression-in-adults-full-recommendations.html",
+      "locator": "section: 1.13.1",
+      "firstSix": "Consider electroconvulsive therapy ECT for the",
+      "sha256": "0c351e7d6f3a505c470c5c95a2281135788b09041f63fa09d8cfb9c8284760fd"
+    },
+    "question/mcq-132cf18f1b0acaa5173922fa/opening@e49cdc336b029756839e2b54c139d74df30f5aedf164db6bdbffdf124221a0c5": {
       "source": "guidelines/NICE-NG222-2022-depression-in-adults-full-recommendations.html",
       "locator": "section: 1.16.12",
       "firstSix": "Consider inpatient treatment for people with",
       "sha256": "dc2d1e3b63c4f9bd5ba87511183f08c9a3e81109d01636d082dc46e27f9ca3ec"
     },
-    "question/mcq-132cf18f1b0acaa5173922fa/opening@ffbcf241523df546cb8c7ef929f4fc7d6926d2af2538e61a4b2b5964f1dfabe4": {
+    "question/mcq-132cf18f1b0acaa5173922fa/option/0@a96648e21e5436977c0ced5fe25f48b2e8a7fe4f523e413b75f4825ad0ebf937": {
       "source": "guidelines/NICE-NG222-2022-depression-in-adults-full-recommendations.html",
       "locator": "section: 1.16.10",
       "firstSix": "Consider crisis resolution and home treatment",
       "sha256": "0214568de8b37b6e79d18cdf43f43b13db82fb3fcf6c4372207a184a67c016df"
     },
-    "question/mcq-132cf18f1b0acaa5173922fa/option/0@a5f57c7a07dca6457dd1d5f3729507c2044f44f5cffc9a0286d30a42c333d06a": {
+    "question/mcq-132cf18f1b0acaa5173922fa/option/1@b3ade5d1014380d4da2d603fbe501bea6759b820e4f1f8cf566a662297441053": {
+      "source": "guidelines/NICE-NG222-2022-depression-in-adults-full-recommendations.html",
+      "locator": "section: 1.16.12",
+      "firstSix": "Consider inpatient treatment for people with",
+      "sha256": "dc2d1e3b63c4f9bd5ba87511183f08c9a3e81109d01636d082dc46e27f9ca3ec"
+    },
+    "question/mcq-132cf18f1b0acaa5173922fa/option/2@d49dfc0e335287134db5afa29767d72897bf81fc0af8b87943551db7949a94d3": {
       "source": "guidelines/NICE-NG222-2022-depression-in-adults-full-recommendations.html",
       "locator": "section: 1.16.10",
       "firstSix": "Consider crisis resolution and home treatment",
       "sha256": "0214568de8b37b6e79d18cdf43f43b13db82fb3fcf6c4372207a184a67c016df"
     },
-    "question/mcq-132cf18f1b0acaa5173922fa/option/1@aebc6b232417e73c2638dcfcc2445ecb9f0425241fffa4ce69244b30fabfce73": {
+    "question/mcq-132cf18f1b0acaa5173922fa/option/3@21c674704d0bafcbb5a9da4ad72b013471de9b284fe6aba6a5480a06accc79a5": {
       "source": "guidelines/NICE-NG222-2022-depression-in-adults-full-recommendations.html",
       "locator": "section: 1.16.12",
       "firstSix": "Consider inpatient treatment for people with",
       "sha256": "dc2d1e3b63c4f9bd5ba87511183f08c9a3e81109d01636d082dc46e27f9ca3ec"
     },
-    "question/mcq-132cf18f1b0acaa5173922fa/option/2@820443561f64068d3786c2f729d16e7247fe878d80e6b06fd90b76a795f0b776": {
+    "question/mcq-132cf18f1b0acaa5173922fa/trap@72f43e64bc116084f3813edae6e462f953eb48e061c0f02ce9e9cd4bbe85618a": {
       "source": "guidelines/NICE-NG222-2022-depression-in-adults-full-recommendations.html",
-      "locator": "section: 1.16.12",
-      "firstSix": "Consider inpatient treatment for people with",
-      "sha256": "dc2d1e3b63c4f9bd5ba87511183f08c9a3e81109d01636d082dc46e27f9ca3ec"
-    },
-    "question/mcq-132cf18f1b0acaa5173922fa/option/3@1946349db2ee47c23d9c5f89b263153ad5df591173726b67c4ad949f6a7c2a2f": {
-      "source": "guidelines/NICE-NG222-2022-depression-in-adults-full-recommendations.html",
-      "locator": "section: 1.16.12",
-      "firstSix": "Consider inpatient treatment for people with",
-      "sha256": "dc2d1e3b63c4f9bd5ba87511183f08c9a3e81109d01636d082dc46e27f9ca3ec"
-    },
-    "question/mcq-132cf18f1b0acaa5173922fa/trap@7cd7598eb2a6410dff86d98325691e23e62682b88e166e130e5afd0a4b232b26": {
-      "source": "guidelines/NICE-NG222-2022-depression-in-adults-full-recommendations.html",
-      "locator": "section: 1.16.12",
-      "firstSix": "Consider inpatient treatment for people with",
-      "sha256": "dc2d1e3b63c4f9bd5ba87511183f08c9a3e81109d01636d082dc46e27f9ca3ec"
+      "locator": "section: 1.16.10",
+      "firstSix": "Consider crisis resolution and home treatment",
+      "sha256": "0214568de8b37b6e79d18cdf43f43b13db82fb3fcf6c4372207a184a67c016df"
     },
     "question/mcq-1331fd07f1fc13df98d19946/opening@4faee50f908388f26c6e573c86e45c1c606deaf95de8cf9e927ee74f0062649e": {
       "source": "exam-cited/Dementia - Agitation algorithm IPA 2023.xml",
@@ -86136,43 +86136,49 @@
       "firstSix": "Dementia within 1 y of the",
       "sha256": "7e68b23e5a6cb3e582c1e495e9ad0ce8a0002e4d33b31c5af171923f8e74357e"
     },
-    "question/mcq-1a7e15032e5248a513a9e2a4/opening@1e5ee71bc3293db7c5a29e75fa73b46ef83b854c6f11f19e54e12e0bd468e434": {
+    "question/mcq-1a7e15032e5248a513a9e2a4/opening@5010cee098c06e2e46e3e02dceb0c56a28b6b57333ba10b0ac4f3ee5aaad2af7": {
       "source": "guidelines/ESC-2021-heart-failure-guideline-McDonagh-fulltext.pdf",
       "locator": "PDF p. 37",
       "firstSix": "Provide individualized information to support self-management",
       "sha256": "f03a3ad37ec8b5d3c411f4c0cd4681c83cb5b447f834c79269e4962ad0fd352d"
     },
-    "question/mcq-1a7e15032e5248a513a9e2a4/option/0@9d5638f22fdedd53084a8cd2af73111bba2dbede3fe399c03554468395041687": {
+    "question/mcq-1a7e15032e5248a513a9e2a4/opening@e66bb7568520155e162e30c9053a70008d9fff38d3e57e45a9d373658947f92d": {
       "source": "guidelines/ESC-2021-heart-failure-guideline-McDonagh-fulltext.pdf",
       "locator": "PDF p. 37",
       "firstSix": "Provide individualized information to support self-management",
       "sha256": "f03a3ad37ec8b5d3c411f4c0cd4681c83cb5b447f834c79269e4962ad0fd352d"
     },
-    "question/mcq-1a7e15032e5248a513a9e2a4/option/0@e3a36887d14c75fd02419004c057882eb423b99c6cab417f9d671cd4ea202210": {
+    "question/mcq-1a7e15032e5248a513a9e2a4/option/0@bf797b73dff627c65f4063afb25fd2e48129407021ade54e7c1f6cb2a85b5235": {
       "source": "guidelines/ESC-2021-heart-failure-guideline-McDonagh-fulltext.pdf",
       "locator": "PDF p. 37",
       "firstSix": "Provide individualized information to support self-management",
       "sha256": "f03a3ad37ec8b5d3c411f4c0cd4681c83cb5b447f834c79269e4962ad0fd352d"
     },
-    "question/mcq-1a7e15032e5248a513a9e2a4/option/1@fff5f8ae15dea7456b950f093c596b8aadf84473a9e9edf34b2122637b96b199": {
+    "question/mcq-1a7e15032e5248a513a9e2a4/option/0@c2887fa9453105394b90a06b792d140fe150633ad90a12f34998286fd9a08d28": {
       "source": "guidelines/ESC-2021-heart-failure-guideline-McDonagh-fulltext.pdf",
       "locator": "PDF p. 37",
       "firstSix": "Provide individualized information to support self-management",
       "sha256": "f03a3ad37ec8b5d3c411f4c0cd4681c83cb5b447f834c79269e4962ad0fd352d"
     },
-    "question/mcq-1a7e15032e5248a513a9e2a4/option/2@048bf12a9f4e406836de4d1d51b4222aace0925a1c6903c9784c9d9c0c6189da": {
+    "question/mcq-1a7e15032e5248a513a9e2a4/option/1@4842f66370a97da2dd67e75d95aba44443105cf1f31793bb49ff8f9cbb232d0d": {
       "source": "guidelines/ESC-2021-heart-failure-guideline-McDonagh-fulltext.pdf",
       "locator": "PDF p. 37",
       "firstSix": "Provide individualized information to support self-management",
       "sha256": "f03a3ad37ec8b5d3c411f4c0cd4681c83cb5b447f834c79269e4962ad0fd352d"
     },
-    "question/mcq-1a7e15032e5248a513a9e2a4/option/3@4e7c3aa58363e8bf5aee53b7ca6e9d236cf2fecf93eba9fcf70c9c1ff8f2daad": {
+    "question/mcq-1a7e15032e5248a513a9e2a4/option/2@653664bb3cb4a1305a75e5cafa9a8de3e7913f2ec07cffb461b6a2bd8b1c1d8b": {
       "source": "guidelines/ESC-2021-heart-failure-guideline-McDonagh-fulltext.pdf",
       "locator": "PDF p. 37",
       "firstSix": "Provide individualized information to support self-management",
       "sha256": "f03a3ad37ec8b5d3c411f4c0cd4681c83cb5b447f834c79269e4962ad0fd352d"
     },
-    "question/mcq-1a7e15032e5248a513a9e2a4/trap@a9181ccfab5f2d3334770f7a8e058e9012e9185b79821cfc589f64927a63e98b": {
+    "question/mcq-1a7e15032e5248a513a9e2a4/option/3@d9a3797354fcadd2e4afeba6d50016240a4b12347ce7cc4c09e87c3e4eaebb6a": {
+      "source": "guidelines/ESC-2021-heart-failure-guideline-McDonagh-fulltext.pdf",
+      "locator": "PDF p. 37",
+      "firstSix": "Provide individualized information to support self-management",
+      "sha256": "f03a3ad37ec8b5d3c411f4c0cd4681c83cb5b447f834c79269e4962ad0fd352d"
+    },
+    "question/mcq-1a7e15032e5248a513a9e2a4/trap@e66c3bfcb37c456b44041924811a4a1d368fcec3828aef8928de88163d0527a0": {
       "source": "guidelines/ESC-2021-heart-failure-guideline-McDonagh-fulltext.pdf",
       "locator": "PDF p. 37",
       "firstSix": "Provide individualized information to support self-management",
@@ -88566,89 +88572,95 @@
       "firstSix": "If withdrawal symptoms happen even with",
       "sha256": "561777fd4f2450aacb82bf77ec36893808a38ea13c042456adadc8dc93e69e11"
     },
-    "question/mcq-3254a71314d6ba2bdffc5d95/opening@36cfb89218b32de7f4594495aafe37c4fa20dcd0e05873d7f45b5b975b2ab186": {
-      "source": "guidelines/PMC13411747-2026-JCDD-perioperative-ischemic-workup-2024-AHA-ACC-review-fulltext.xml",
-      "locator": "section: 2.2. Functional Capacity",
-      "firstSix": "Moderate functional capacity is defined as",
-      "sha256": "5314e47aac9144b6e352008103c0a4620ba87b03c67a84d84b1c2a8528242e9c"
-    },
-    "question/mcq-3254a71314d6ba2bdffc5d95/opening@666ac2f69d93f320e864551baa8e70d89549f78e40b1b5f94254097fb8681027": {
-      "source": "Hazzard 8e",
-      "locator": "p. 374",
-      "firstSix": "If an older adult being considered",
-      "sha256": "f3ee0efe3160efe1dd216d16d3678f04357b429879266c089d07e0916773d750"
-    },
-    "question/mcq-3254a71314d6ba2bdffc5d95/option/0@02b431ef1f064cb40384c710edf5c71f879689d9ee160ef7b4a1061a721711e4": {
-      "source": "Hazzard 8e",
-      "locator": "p. 374",
-      "firstSix": "If an older adult being considered",
-      "sha256": "f3ee0efe3160efe1dd216d16d3678f04357b429879266c089d07e0916773d750"
-    },
-    "question/mcq-3254a71314d6ba2bdffc5d95/option/1@34180913addfb95dd935a489cf7444dfbc84e0b468321688acc3480ad72ecb35": {
-      "source": "Hazzard 8e",
-      "locator": "p. 374",
-      "firstSix": "Therefore it is critical to have",
-      "sha256": "3c76a60bd50aaa87d85caa25c4f0b19041afd83127c0a7b324b7f542276398a3"
-    },
-    "question/mcq-3254a71314d6ba2bdffc5d95/option/2@4f456867b98f2872da353b1a55b9504c15d88056589cea9a9ad81ff0ef58e26e": {
+    "question/mcq-3254a71314d6ba2bdffc5d95/opening@19960e1e36910a820fab942d471cb8dd8a666845ba20f1759a822df77cd26b6c": {
       "source": "Hazzard 8e",
       "locator": "p. 373",
       "firstSix": "When an older adult has lost",
       "sha256": "c05a25cdc395c70cebb2ca061f8b808317ec295852a5806e05da521c8ac0a235"
     },
-    "question/mcq-3254a71314d6ba2bdffc5d95/option/3@cd448c68d25dfcb3f1608d7eba44d0c8d54c61a9b50c0a08dfc0ae049b0fe21c": {
-      "source": "Hazzard 8e",
-      "locator": "p. 374",
-      "firstSix": "A positive inquiry about falling should",
-      "sha256": "72838dd2ca42cc58566a83be96ff945968cbf3567d88535dd9bae2283d7c5c60"
-    },
-    "question/mcq-3254a71314d6ba2bdffc5d95/trap@1b9a28109b6b3b6abd4ce5274d0da029a3cf107b3271a1abe252b5f8f622d209": {
+    "question/mcq-3254a71314d6ba2bdffc5d95/opening@b1df49c6e8bd15edf68db2d14fb018d08bf3326bc43b2dd0aaf81f70fc7b7046": {
       "source": "Hazzard 8e",
       "locator": "p. 374",
       "firstSix": "If an older adult being considered",
       "sha256": "f3ee0efe3160efe1dd216d16d3678f04357b429879266c089d07e0916773d750"
     },
-    "question/mcq-326dd550869c47d2370c147d/opening@840aa30e8c38f6f978b72d1ae4e438241cf0412d4e5a028ffaaf5b537f70ead5": {
+    "question/mcq-3254a71314d6ba2bdffc5d95/option/0@f3f269551da7eadacd0f713b430e9a832dd64f5ff57c79639b48947e1ff81838": {
       "source": "Hazzard 8e",
-      "locator": "p. 736",
-      "firstSix": "When both low muscle mass and",
-      "sha256": "5154cf4dbe9abdc164777f1ec0ea74fd30583c4851cc6e8e08b229c60badd38d"
+      "locator": "p. 374",
+      "firstSix": "If an older adult being considered",
+      "sha256": "f3ee0efe3160efe1dd216d16d3678f04357b429879266c089d07e0916773d750"
     },
-    "question/mcq-326dd550869c47d2370c147d/opening@b08c9f6913bf6bca7ad85fab3c30d96c89d7ea6bbe791114659da2fb343efc9a": {
+    "question/mcq-3254a71314d6ba2bdffc5d95/option/1@c53eb28f421c35f0fff9619c816a8e7e2c5e12b0f1b2bfae2017eb1999357c62": {
       "source": "Hazzard 8e",
-      "locator": "p. 735",
-      "firstSix": "TABLE 49-4 CUTOFF POINTS TO DEFINE",
-      "sha256": "6b0dbcc7978195f64f68efaae9451b0a19021fd224218e5ed954f62eb500f270"
+      "locator": "p. 373",
+      "firstSix": "When an older adult has lost",
+      "sha256": "c05a25cdc395c70cebb2ca061f8b808317ec295852a5806e05da521c8ac0a235"
     },
-    "question/mcq-326dd550869c47d2370c147d/option/0@a70e11384865d389f8a00558c4a79aef86e6c5a3f7e756a193054efd1318626d": {
-      "source": "guidelines/PMC6322506-EWGSOP2-2019-sarcopenia-definition-AgeAgeing-fulltext.xml",
-      "locator": "section: Primary and secondary sarcopenia",
-      "firstSix": "Physical inactivity also contributes to development",
-      "sha256": "9d1f496eca966dd4a73fbc83234b827756f67a7a3f5b57459ba1df80d33e4b5b"
-    },
-    "question/mcq-326dd550869c47d2370c147d/option/1@55da7b3cfd4ce329d46215cd72a070b91c77807b9c38c50887efe367471e21bf": {
+    "question/mcq-3254a71314d6ba2bdffc5d95/option/2@ed61db5454e5527dd0a8da16a54979f7fd639acd08195e8d9eed8224a58aaa45": {
       "source": "Hazzard 8e",
-      "locator": "p. 736",
-      "firstSix": "When no evident cause of a",
-      "sha256": "7b2ed72529c84f1c09798e813e68a788302cb4b253cfe59dabd92879eb15f29c"
+      "locator": "p. 374",
+      "firstSix": "Therefore it is critical to have",
+      "sha256": "3c76a60bd50aaa87d85caa25c4f0b19041afd83127c0a7b324b7f542276398a3"
     },
-    "question/mcq-326dd550869c47d2370c147d/option/2@387c8883c78323fa0a8ceb11f3b0b58d899c7daaa72b06a5757ba8fa495df4c8": {
+    "question/mcq-3254a71314d6ba2bdffc5d95/option/3@6cca8baffc81388d2c53bace2f2cdea29f0f5f5fd69233c9cfbddf28e4ce267b": {
       "source": "Hazzard 8e",
-      "locator": "p. 736",
-      "firstSix": "Cachexia is a term used to",
-      "sha256": "ddf3e4517269fce82026b2cf6c091eb4fcc2c64907151df285ac4c954ae33dcc"
+      "locator": "p. 374",
+      "firstSix": "A positive inquiry about falling should",
+      "sha256": "72838dd2ca42cc58566a83be96ff945968cbf3567d88535dd9bae2283d7c5c60"
     },
-    "question/mcq-326dd550869c47d2370c147d/option/3@af6c80b2e9810b940573c556d86af95d0021273a127bb4403d5f973c31296fe4": {
-      "source": "guidelines/PMC6322506-EWGSOP2-2019-sarcopenia-definition-AgeAgeing-fulltext.xml",
-      "locator": "section: Primary and secondary sarcopenia",
-      "firstSix": "Further sarcopenia can develop as a",
-      "sha256": "56232108c287a8ba3f2f190e14d3c4a0a06f3437a185995cf4c032f499aac675"
+    "question/mcq-3254a71314d6ba2bdffc5d95/trap@267ccf7bf9d3e90230728e2c978a77ecbae477361a5585c125dc4917d7d7e2be": {
+      "source": "Hazzard 8e",
+      "locator": "p. 373",
+      "firstSix": "When an older adult has lost",
+      "sha256": "c05a25cdc395c70cebb2ca061f8b808317ec295852a5806e05da521c8ac0a235"
     },
-    "question/mcq-326dd550869c47d2370c147d/trap@0b0999972d0e3644658c5de1e764fd9b49da6b74fe616be602b20dbce264870c": {
-      "source": "guidelines/PMC6322506-EWGSOP2-2019-sarcopenia-definition-AgeAgeing-fulltext.xml",
-      "locator": "section: Primary and secondary sarcopenia",
-      "firstSix": "Physical inactivity also contributes to development",
-      "sha256": "9d1f496eca966dd4a73fbc83234b827756f67a7a3f5b57459ba1df80d33e4b5b"
+    "question/mcq-326dd550869c47d2370c147d/opening@954a8af8bb3f5c516652fd9863097bfef75e67b73391937edb2d59007a0b0ed2": {
+      "source": "Hazzard 8e",
+      "locator": "p. 737",
+      "firstSix": "When the required levels of protein",
+      "sha256": "d0ac884a68a1df5b038d3e0a8a766bf72804964fda558f7981c8c6f2a607e36d"
+    },
+    "question/mcq-326dd550869c47d2370c147d/opening@a8797d0f7f968377419ee67b141483479b69308eb36881a5c2bae5a2315fdb42": {
+      "source": "Hazzard 8e",
+      "locator": "p. 737",
+      "firstSix": "Protein intake is key to muscle",
+      "sha256": "06610a5984059f3beed4513b48c78c5b4aff0b029073d9df13183dc765fe3efe"
+    },
+    "question/mcq-326dd550869c47d2370c147d/option/0@0ed5cf5a2aee71125b37be4a8e64cf5f7a3ca9f37b448800ae84e69a8ef4fde8": {
+      "source": "Hazzard 8e",
+      "locator": "p. 737",
+      "firstSix": "Since physical exercise increases energy needs",
+      "sha256": "221c14b5bc2b5fa54c24bb7a8c7ac32df0b344194086d1d4e41617d123cafd84"
+    },
+    "question/mcq-326dd550869c47d2370c147d/option/1@193ab3ed98964d4f74a28faf4fe021d73183181a27c11b2936cda2dc5015f4d2": {
+      "source": "Hazzard 8e",
+      "locator": "p. 450",
+      "firstSix": "Additional diet modifications include a pureed",
+      "sha256": "f37a3bebbb23a4111856a4237b9d7b8210a6bef28df66175f2d69a4e2f51e7c9"
+    },
+    "question/mcq-326dd550869c47d2370c147d/option/2@561bcc73b1850b5117e8f0d878bcd88570b4691c2477ae8cd40cce7efcfc99f3": {
+      "source": "Hazzard 8e",
+      "locator": "p. 737",
+      "firstSix": "It may be useful in improving",
+      "sha256": "225f16cdf8899d75fe8040c346cd2e91aa7f4874a8ce6d0c67a835ce15728f11"
+    },
+    "question/mcq-326dd550869c47d2370c147d/option/3@663ed88792d8430351be3efda3b72f082aeb23e0113e863b42c9bd2032ef7c09": {
+      "source": "Hazzard 8e",
+      "locator": "p. 737",
+      "firstSix": "When the required levels of protein",
+      "sha256": "d0ac884a68a1df5b038d3e0a8a766bf72804964fda558f7981c8c6f2a607e36d"
+    },
+    "question/mcq-326dd550869c47d2370c147d/option/3@7e991550f89a7d4dfed279bd694ecc8e933947546ee978f65f87917e5b406617": {
+      "source": "guidelines/PMC12280515-Dent-2018-ICFSR-sarcopenia-guidelines-fulltext.xml",
+      "locator": "section: We recommend that clinicians consider protein supplementation/a protein-rich diet for older adults with sarcopenia (Grade: conditional recommendation; low certainty of evidence)",
+      "firstSix": "All experts unanimously agreed on the",
+      "sha256": "fd5dc2ac7270483024020be8d085ef0afa906ed50e39d299a25985d09f830235"
+    },
+    "question/mcq-326dd550869c47d2370c147d/trap@2ee65606c01c9c4dd79bcbe9b5e07ce364ed86e0b69e0b53d695af017383f439": {
+      "source": "Hazzard 8e",
+      "locator": "p. 737",
+      "firstSix": "Since physical exercise increases energy needs",
+      "sha256": "221c14b5bc2b5fa54c24bb7a8c7ac32df0b344194086d1d4e41617d123cafd84"
     },
     "question/mcq-32daa20d2b8170e6c34a875f/opening@b6be877ae877b5f238c11f10fa39e1d44d233fbaaebe073265b23f64df05d752": {
       "source": "guidelines/FDA-label-Cymbalta-duloxetine-Lilly-2023.pdf",
@@ -89340,47 +89352,47 @@
       "firstSix": "For treating anxiety disorders with affective",
       "sha256": "4ff428be0966824efbedd12d6e43ac35220ea4d365be7cf3d942cb5107c16172"
     },
-    "question/mcq-3864f36f45040ed1b66400bd/opening@5f9c54ac8491cb16f6ae382fcce62fdf4ddaca14ba63b7d811ba2164ec0279e9": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1359",
-      "firstSix": "Severe constipation has been reported in",
-      "sha256": "eea229f89364744c1f51395b460c5ce555b879203a086b32fc6a80e8ace1699e"
+    "question/mcq-3864f36f45040ed1b66400bd/opening@4168c4452547dc4b929260e74274563ab190146812805317920ec2e4f1af1606": {
+      "source": "guidelines/PMC11095842-Joglar-2023-ACC-AHA-ACCP-HRS-AF-guideline-Circulation-fulltext.xml",
+      "locator": "section: Specific Pharmacological Agents for Rate Control",
+      "firstSix": "Nondihydropyridine calcium channel blockers slow conduction",
+      "sha256": "c7a5e0de8a6eb58fd11b5dbcecaf633efd30fd9833de6b89a2f5cb9bb92e42d4"
     },
-    "question/mcq-3864f36f45040ed1b66400bd/opening@661e4d9aa4e8104f4f51dc5be18ab3030c3ade9a43413181fc18e0540c09cb0f": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1359",
-      "firstSix": "Severe constipation has been reported in",
-      "sha256": "eea229f89364744c1f51395b460c5ce555b879203a086b32fc6a80e8ace1699e"
-    },
-    "question/mcq-3864f36f45040ed1b66400bd/option/0@bc9ebdc68a991fd226c7448f6d73b9d1c25b2ec4a188708ef36e3487627234e6": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1359",
-      "firstSix": "Administration of iron sulfate in doses",
-      "sha256": "b57ea0c36c363bdef48c303e686b66a949d4f000ed753d84f27b41b556cbf562"
-    },
-    "question/mcq-3864f36f45040ed1b66400bd/option/1@9a8114d0ed87e17a735e5eb38cbc44fed03937952b5b7b6a79226dc4c040c05d": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1358",
-      "firstSix": "In two cross-sectional studies of nursing",
-      "sha256": "787313a97a3f3dde795606bba193ebb589a39acdcb84f0d31649b330393b438b"
-    },
-    "question/mcq-3864f36f45040ed1b66400bd/option/2@eac0325093bd914dfee0b27c4d68518a156096721ff3cf85e6b18e294ef71526": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1359",
-      "firstSix": "women the only side effect was",
-      "sha256": "815c5e5dd5de8bc26d40b77c169df82c607fc254b1379e8faa4c9a57373b7fc3"
-    },
-    "question/mcq-3864f36f45040ed1b66400bd/option/3@281643af56683226e2a0e8d8b6167f8bda2bdbf7525b730113d284d412721e21": {
+    "question/mcq-3864f36f45040ed1b66400bd/opening@bb487d9c1fb2d9654d3d14992b7699e5c9c402f9b9343ce147b78d7657e0dcdd": {
       "source": "Hazzard 8e",
       "locator": "p. 1359",
       "firstSix": "Calcium channel antagonists impair lower gut",
       "sha256": "73a1d9e009515bf428166876df0cbf36bb82f45ae2d5526dec1595e2d9ae9653"
     },
-    "question/mcq-3864f36f45040ed1b66400bd/trap@a9b1ab5ad25591e14d5ca2f080db5fb3281e4f7986f4d95889552a437ed03fe5": {
+    "question/mcq-3864f36f45040ed1b66400bd/option/0@7988dc486a734ce98a6b970445ad9ffd74205c529ac69c0dd5b96bb3894c7190": {
       "source": "Hazzard 8e",
-      "locator": "p. 1358",
-      "firstSix": "In two cross-sectional studies of nursing",
-      "sha256": "787313a97a3f3dde795606bba193ebb589a39acdcb84f0d31649b330393b438b"
+      "locator": "p. 1064",
+      "firstSix": "Patients are also at risk for",
+      "sha256": "43862981b7400ff324adf43e08ddcd3e36ad29cf7582820824dce5305c310292"
+    },
+    "question/mcq-3864f36f45040ed1b66400bd/option/1@59621b0c430ba81fb01e7dd500198f19fb7b5ccd14052d3aa948a3e5cdfd61a7": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1359",
+      "firstSix": "Administration of iron sulfate in doses",
+      "sha256": "b57ea0c36c363bdef48c303e686b66a949d4f000ed753d84f27b41b556cbf562"
+    },
+    "question/mcq-3864f36f45040ed1b66400bd/option/2@fb9bcebff1e4a1ac12fc638da1c0fbfe964eca1bed58ad40a04a784fac52ba1c": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1060",
+      "firstSix": "Thus with any opioid medication older",
+      "sha256": "da6e36e24c574e178e7ae8d402117ea0e5cc118a28d0ddbf2e5a784eb5aad037"
+    },
+    "question/mcq-3864f36f45040ed1b66400bd/option/3@067a1f66ba3a0d20b5710307e84b24a71fa39bd5994ee1b9f0e7f3ceae389ce5": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1359",
+      "firstSix": "Severe constipation has been reported in",
+      "sha256": "eea229f89364744c1f51395b460c5ce555b879203a086b32fc6a80e8ace1699e"
+    },
+    "question/mcq-3864f36f45040ed1b66400bd/trap@1979bee4b001893d3def5465ea9b477c5bf8feb3e4136cfada633a4e6cd9d764": {
+      "source": "guidelines/PMC11095842-Joglar-2023-ACC-AHA-ACCP-HRS-AF-guideline-Circulation-fulltext.xml",
+      "locator": "section: Specific Pharmacological Agents for Rate Control",
+      "firstSix": "Nondihydropyridine calcium channel blockers slow conduction",
+      "sha256": "c7a5e0de8a6eb58fd11b5dbcecaf633efd30fd9833de6b89a2f5cb9bb92e42d4"
     },
     "question/mcq-38accf1cb04548c3a20d5b90/opening@270dcbf15f9962841a89051d08ebe7471623aa0b4903f44a011685c55533fc4e": {
       "source": "guidelines/NPIAP-EPUAP-PPPIA-Quick-Reference-Guide-4th-ed-Sept-2026.pdf",
@@ -89634,47 +89646,47 @@
       "firstSix": "Studies dating as far back as",
       "sha256": "247daf851b6278c087a713e264f074c73c8c1cefde011f4de239b58ad6c45d35"
     },
-    "question/mcq-3bb9709044e55b018d1b2ba0/opening@30d3b49569d9f643766c6828dc8cb06bc2cd1b4b18b9c52e12edc443235a8d05": {
+    "question/mcq-3bb9709044e55b018d1b2ba0/opening@1c24b0408bd08e420be08059696a6be8b360dc71a6e9a1673438ab77dbd51453": {
       "source": "guidelines/NICE-NG27-2015-transition-inpatient-community-care-home-recommendations.html",
       "locator": "section: 1.5.31",
       "firstSix": "If the discharge plan involves support",
       "sha256": "15c126ce24b4a4238a8a2e26aba6fdf5400de3b39c77010e7c5cc8e1289b49de"
     },
-    "question/mcq-3bb9709044e55b018d1b2ba0/opening@dacb5471ecc50437e0e2ea81671433b67b7aaae01ab336e733df465064215df3": {
+    "question/mcq-3bb9709044e55b018d1b2ba0/opening@a3a7031de589c9148a94a75cebfa90dae842d7354a019ac95d6e76beca1a0461": {
       "source": "guidelines/NICE-NG27-2015-transition-inpatient-community-care-home-recommendations.html",
       "locator": "section: 1.5.31",
       "firstSix": "If the discharge plan involves support",
       "sha256": "15c126ce24b4a4238a8a2e26aba6fdf5400de3b39c77010e7c5cc8e1289b49de"
     },
-    "question/mcq-3bb9709044e55b018d1b2ba0/option/0@aef77e2e6d44f5c1ec76a96df52c40ac234fa15c00f24fb99e95180dbc2bf156": {
+    "question/mcq-3bb9709044e55b018d1b2ba0/option/0@ce6878334d5d3da257c90870bb10b4fca03f9262521827751c81c09fee92e01d": {
       "source": "guidelines/NICE-NG27-2015-transition-inpatient-community-care-home-recommendations.html",
       "locator": "section: 1.5.34",
       "firstSix": "The relevant multidisciplinary team should consider",
       "sha256": "e23b18a2222a57f56dfb7bfa8de0c2c87d68557491158f0d9303a3a4431e90e8"
     },
-    "question/mcq-3bb9709044e55b018d1b2ba0/option/1@d996e976320b0dc569897bc1ee5bb238253e0ca5f735ecd3b9e0ba8137154dd0": {
+    "question/mcq-3bb9709044e55b018d1b2ba0/option/1@fb1682cc3945283c49b04c4e8581082d571769b2670fb13ba943a8293ed72980": {
       "source": "guidelines/NICE-NG27-2015-transition-inpatient-community-care-home-recommendations.html",
-      "locator": "section: 1.5.18",
-      "firstSix": "The discharge coordinator should discuss the",
-      "sha256": "ad01b95b37382162d9418167ff321f021042175c6660e640691620537c8b424e"
+      "locator": "section: 1.5.33",
+      "firstSix": "Ensure that training is available to",
+      "sha256": "8abb198270d72e37a09a8ca5fb07516cd809fbb4af90dfc3b681f9463f44dcea"
     },
-    "question/mcq-3bb9709044e55b018d1b2ba0/option/2@da734d08ad5967e03f01a7dd35df053bbe74b6d7c704578cdfe188a40ab341f0": {
+    "question/mcq-3bb9709044e55b018d1b2ba0/option/2@03eacc6396a055d1228a352b99a45ead45cd4b5c222800594124fa29cdf9a2cb": {
       "source": "guidelines/NICE-NG27-2015-transition-inpatient-community-care-home-recommendations.html",
       "locator": "section: 1.5.31",
       "firstSix": "If the discharge plan involves support",
       "sha256": "15c126ce24b4a4238a8a2e26aba6fdf5400de3b39c77010e7c5cc8e1289b49de"
     },
-    "question/mcq-3bb9709044e55b018d1b2ba0/option/3@0aff9cc006f637246dd000f6ddb6ac2b81254e9a9e0e806aaee5109cc6f7a282": {
-      "source": "guidelines/NICE-NG27-2015-transition-inpatient-community-care-home-recommendations.html",
-      "locator": "section: 1.5.30",
-      "firstSix": "With the person's agreement include the",
-      "sha256": "45d9e4cf41c012a0f2d606cfc20679aea030b8a11ae604bfc95cf715bfeea75a"
+    "question/mcq-3bb9709044e55b018d1b2ba0/option/3@debcd66edc16629cfe27273cb79593bc67867e5abcf274f0766df63624f13a78": {
+      "source": "Hazzard 8e",
+      "locator": "p. 427",
+      "firstSix": "Meals on wheels Daycare Oral or",
+      "sha256": "ccc29e4a2677a1aaa8f071f80c0efa9b9952758c0bf3fc52c571645811fbe6fc"
     },
-    "question/mcq-3bb9709044e55b018d1b2ba0/trap@79edcfdf915aab20787b6987572ad519d47987bf10776fab4bb7118d9e771e26": {
+    "question/mcq-3bb9709044e55b018d1b2ba0/trap@23b4a1ef0708218c8d4af1a027dcdb940ec6990c7eee6b474c1e990c9a138a35": {
       "source": "guidelines/NICE-NG27-2015-transition-inpatient-community-care-home-recommendations.html",
-      "locator": "section: 1.5.31",
-      "firstSix": "If the discharge plan involves support",
-      "sha256": "15c126ce24b4a4238a8a2e26aba6fdf5400de3b39c77010e7c5cc8e1289b49de"
+      "locator": "section: 1.5.34",
+      "firstSix": "The relevant multidisciplinary team should consider",
+      "sha256": "e23b18a2222a57f56dfb7bfa8de0c2c87d68557491158f0d9303a3a4431e90e8"
     },
     "question/mcq-3c6da8103860b1ef497a82b1/opening@996f898701bf527521b545ccb0e67154c64b4e1b14d1daa493cb1cfa6e7e00c0": {
       "source": "Hazzard 8e",
@@ -89952,47 +89964,47 @@
       "firstSix": "Anatomy of PCA Infarction Medial thalamus",
       "sha256": "2ab6ef19ee0ec126c5916109e1071015b265ed73cae5192151186aab49eff837"
     },
-    "question/mcq-40d91b505827133efd42bc39/opening@48f2271bee9f247d0ea49c448d8f35657adb4cdd153333226fa0ac3da037a4dd": {
+    "question/mcq-40d91b505827133efd42bc39/opening@baeb2c48f735c9c1d7ca2cc26e0113350674083445c5beff620ae020a7e73c73": {
       "source": "Hazzard 8e",
       "locator": "p. 618",
       "firstSix": "Frailty is associated with leukoaraiosis as",
       "sha256": "ffa967ca6d417559fa4f55eae60ae1ce15cb5f80fe399380d63f4c82bf5249d9"
     },
-    "question/mcq-40d91b505827133efd42bc39/opening@931e7190c5fbff2a179fcd2c55b2b5be65743659787aff8916b07c7d8426dafa": {
+    "question/mcq-40d91b505827133efd42bc39/opening@f25a0cd5f6e87e6dbe2904eb866238b6d9653e6e677ddcf05c3870d4df3ceecd": {
       "source": "Hazzard 8e",
       "locator": "p. 618",
       "firstSix": "Frailty is associated with leukoaraiosis as",
       "sha256": "ffa967ca6d417559fa4f55eae60ae1ce15cb5f80fe399380d63f4c82bf5249d9"
     },
-    "question/mcq-40d91b505827133efd42bc39/option/0@6345ed0aa174d660ca0cfd5efad96b72a4da724d05d8a12bffb7c8a20bdec9a6": {
+    "question/mcq-40d91b505827133efd42bc39/option/0@2a03d799ab468a8e8227530dcb19c18b00efe17a24eb4b686ca9976cc4829fa3": {
       "source": "guidelines/PMC11812118-Izquierdo-2025-ICFSR-global-consensus-exercise-older-adults-fulltext.xml",
       "locator": "section: Principles of exercise prescription for older individuals with mobility challenges",
       "firstSix": "Finally endurance training should be incorporated",
       "sha256": "f4ae0175a6d071cc3378c2b59f0d71795e77937e5a6f9d33b87e55d2b7be3b6b"
     },
-    "question/mcq-40d91b505827133efd42bc39/option/1@f970d36d55cd246ab2f9cfe5f4abc270cf6287079191f503c525c7d5829e68d7": {
+    "question/mcq-40d91b505827133efd42bc39/option/1@1d5ffb8afa7bd0ce6cb10b3db0a57ee448a31c7ce9e7441c03615afa9f6c0a3f": {
       "source": "guidelines/PMC11812118-Izquierdo-2025-ICFSR-global-consensus-exercise-older-adults-fulltext.xml",
-      "locator": "section: Principles of exercise prescription for older individuals with mobility challenges",
-      "firstSix": "Specifically standing up requires strength and",
-      "sha256": "382f943318197527c2a201c459cdb87503391eb2581c357c965e954b025db72e"
+      "locator": "section: Gait training",
+      "firstSix": "Practical exercises for enhancing gait stability",
+      "sha256": "6d9a55eb60d2f2f36609552d5f05d437eb78803b845961a79d00087b350a19b9"
     },
-    "question/mcq-40d91b505827133efd42bc39/option/2@d94146bf59db105b5c2984d2bfdddac20d75c550e551cb9083dae2c90482b1a6": {
+    "question/mcq-40d91b505827133efd42bc39/option/2@88e33e5a317f7780d14f27132a1b260ea23922bc61a182b6b00dd69dcc7ae0d5": {
       "source": "Hazzard 8e",
-      "locator": "p. 667",
-      "firstSix": "Characteristic symptoms of OH include falls",
-      "sha256": "6e763e9ce78cc7105319a83d6c697ce66ff03aa043f85f5d4120a0ff62dd1f6d"
+      "locator": "p. 825",
+      "firstSix": "Exercises performed on altered surfaces such",
+      "sha256": "50f82146d58e9b6e8512622e33674779065ddac294c63eee31397f90ace5f9fa"
     },
-    "question/mcq-40d91b505827133efd42bc39/option/3@e8d78fc0438b62500b1254ed9d4627906ff22aa843507f1b4e42f66c6687c0ce": {
+    "question/mcq-40d91b505827133efd42bc39/option/3@996440c531de5cfefb78664dad3a21c803a8ea35428e8eae5c00bbd628338646": {
       "source": "Hazzard 8e",
       "locator": "p. 618",
       "firstSix": "Frailty is associated with leukoaraiosis as",
       "sha256": "ffa967ca6d417559fa4f55eae60ae1ce15cb5f80fe399380d63f4c82bf5249d9"
     },
-    "question/mcq-40d91b505827133efd42bc39/trap@788e3ebec5c9badc85c381b9fb00f08da14ecaf4d3b4cf16fd3955d7b9372114": {
+    "question/mcq-40d91b505827133efd42bc39/trap@3d72a155f6f5073206c369f4781c8a05e6e59c2697284a8b0b17f00589330714": {
       "source": "guidelines/PMC11812118-Izquierdo-2025-ICFSR-global-consensus-exercise-older-adults-fulltext.xml",
       "locator": "section: Principles of exercise prescription for older individuals with mobility challenges",
-      "firstSix": "Specifically standing up requires strength and",
-      "sha256": "382f943318197527c2a201c459cdb87503391eb2581c357c965e954b025db72e"
+      "firstSix": "Finally endurance training should be incorporated",
+      "sha256": "f4ae0175a6d071cc3378c2b59f0d71795e77937e5a6f9d33b87e55d2b7be3b6b"
     },
     "question/mcq-4116f9ce3900b9d2de2af20d/opening@58478323da3efffae26ed998611c82c127da1f47efb0fe6bd8bc968b40c86800": {
       "source": "guidelines/NICE-NG222-2022-depression-in-adults-full-recommendations.html",
@@ -92460,47 +92472,47 @@
       "firstSix": "Hypovolemic individuals will respond to 0.9",
       "sha256": "5d56926e29a79337e3cd8ac5efe09f780e354d429d7ba54e5ffa462a9c641c5e"
     },
-    "question/mcq-59618771f3998af274de02d0/opening@a8e540a56e12dbd66e0a4862a2eba06b4b7e3dbbd4b05a7968ffcde88f0e2f75": {
-      "source": "guidelines/NICE-NG27-2015-transition-inpatient-community-care-home-recommendations.html",
-      "locator": "section: 1.6.1",
-      "firstSix": "This might include reablement to help",
-      "sha256": "36d1b4d1d47839576f286526bc6b9fbdddb7c6f560463290d8e64bffa57240ec"
-    },
-    "question/mcq-59618771f3998af274de02d0/opening@cee1489b6daa01748fa233d0306a0cd2f6be2b838a89c8cbd7426be401fd66be": {
-      "source": "guidelines/NICE-NG27-2015-transition-inpatient-community-care-home-recommendations.html",
-      "locator": "section: 1.5.11",
-      "firstSix": "Ensure that people do not have",
-      "sha256": "e8a641f632f24546b6c2ad76058e9fd1e01c477dcafca89bb27a855059739480"
-    },
-    "question/mcq-59618771f3998af274de02d0/option/0@2fca3dc16fe7046ff7a912a93a8c4f652d2a8a7f760328a8a55b4517c3e6c3ca": {
-      "source": "guidelines/NICE-NG27-2015-transition-inpatient-community-care-home-recommendations.html",
-      "locator": "section: 1.5.25",
-      "firstSix": "Ensure that older people with identified",
-      "sha256": "d9e00008c8b003d31c69519af65893ac141d07cd3e7a8a966d439bcf47866afc"
-    },
-    "question/mcq-59618771f3998af274de02d0/option/1@adba5cf4b4347da7d9f0451c8d67c9a553c6481c2354046b74ad7b72899cf305": {
+    "question/mcq-59618771f3998af274de02d0/opening@4ab2e582b834f0384e11af11e29583d5b567064c2c30345f5ffa926bc375351d": {
       "source": "Hazzard 8e",
-      "locator": "p. 124",
-      "firstSix": "For frail older persons the availability",
-      "sha256": "2f7ad4d2e5b5c4e271d6f6fbd0d18497da0e7d5d68366b0c2a3de0d55127090b"
+      "locator": "p. 238",
+      "firstSix": "Rehabilitation-at-home provides subacute rehabilitation at home",
+      "sha256": "453d212f11e24428e7a8ae1201303df38165552a24519fcf263e71dadaec5e38"
     },
-    "question/mcq-59618771f3998af274de02d0/option/2@49e0d1a1eb9f254b5911636052d8c004573b97c2d1b081da2f7082009f03b533": {
-      "source": "guidelines/NICE-NG27-2015-transition-inpatient-community-care-home-recommendations.html",
-      "locator": "section: 1.6.1",
-      "firstSix": "This might include reablement to help",
-      "sha256": "36d1b4d1d47839576f286526bc6b9fbdddb7c6f560463290d8e64bffa57240ec"
+    "question/mcq-59618771f3998af274de02d0/opening@cebdf65c624dd1b4e775acdd3629a598026904f850800984139da475ea60c99b": {
+      "source": "Hazzard 8e",
+      "locator": "p. 242",
+      "firstSix": "In rehabilitation at home the interdisciplinary",
+      "sha256": "9dca9c38de7b3fef601f8e31827417ab64cef5ecf1fa38186041654a9eff2eb1"
     },
-    "question/mcq-59618771f3998af274de02d0/option/3@7e8ec53b18a05583bb54516185a91dfef1716fdcc5bc1c86ca76e532b076d547": {
-      "source": "guidelines/NICE-NG27-2015-transition-inpatient-community-care-home-recommendations.html",
-      "locator": "section: 1.5.11",
-      "firstSix": "Ensure that people do not have",
-      "sha256": "e8a641f632f24546b6c2ad76058e9fd1e01c477dcafca89bb27a855059739480"
+    "question/mcq-59618771f3998af274de02d0/option/0@1c7071ce6888a74dec0b82d919870e9032615c92b73de397ec2c32609939ccfc": {
+      "source": "Hazzard 8e",
+      "locator": "p. 238",
+      "firstSix": "Hospital-at-home is a care model that",
+      "sha256": "99a6468f4e1bd65be7dc0799e8deacc6756c83312d34519bed01a1412050d06c"
     },
-    "question/mcq-59618771f3998af274de02d0/trap@437ea0feb6fd9cfe22432f21a36c2b78c3f9842c88e2c1a4f4047485afe7e687": {
-      "source": "guidelines/NICE-NG27-2015-transition-inpatient-community-care-home-recommendations.html",
-      "locator": "section: 1.5.18",
-      "firstSix": "Ensure that any essential specialist equipment",
-      "sha256": "31519cc35f5b784e17c9281cc8daaa93f9f0b45c970bce2b7a167fad155055ef"
+    "question/mcq-59618771f3998af274de02d0/option/1@8b88b9ebf946d1f1bdad600b88b3f7f4894dd0d48a30c7e9b5a5c7c5f2bf59bf": {
+      "source": "Hazzard 8e",
+      "locator": "p. 243",
+      "firstSix": "Transitional care focuses on care coordination",
+      "sha256": "8c1a1a2c25024db2974655a27ff6a4bf3d885317ce4181a398d2dff78dbd817a"
+    },
+    "question/mcq-59618771f3998af274de02d0/option/2@010f308d9cd1e705ea8b416e00f1d93d014c3d89d2f36fbcb60c6ed492cbf734": {
+      "source": "Hazzard 8e",
+      "locator": "p. 242",
+      "firstSix": "In rehabilitation at home the interdisciplinary",
+      "sha256": "9dca9c38de7b3fef601f8e31827417ab64cef5ecf1fa38186041654a9eff2eb1"
+    },
+    "question/mcq-59618771f3998af274de02d0/option/3@725613db4312cd5e48ca1643926e7c64430f98606cd36785c7c3b8b0c1c79f87": {
+      "source": "Hazzard 8e",
+      "locator": "p. 238",
+      "firstSix": "Preventive home visits and home-based geriatric",
+      "sha256": "94f1a9d0b5f7864a69bf4a05ec0014bd19816accf639032d22ee9ab4768fa2e3"
+    },
+    "question/mcq-59618771f3998af274de02d0/trap@1c261fb02764d2978ba8d583651c5aeab3902de35dd0406e57052ae96edaeb9a": {
+      "source": "Hazzard 8e",
+      "locator": "p. 243",
+      "firstSix": "Transitional care focuses on care coordination",
+      "sha256": "8c1a1a2c25024db2974655a27ff6a4bf3d885317ce4181a398d2dff78dbd817a"
     },
     "question/mcq-5980997a3a7efa47f060050c/opening@76e8efb0231e5199303a5e2c8b38f8a3b06b6dd3478ba77b35db5c23e770ec55": {
       "source": "guidelines/ESC-2021-heart-failure-guideline-McDonagh-fulltext.pdf",
@@ -93702,47 +93714,47 @@
       "firstSix": "In addition concurrent use of SSRIs",
       "sha256": "deb767b1959b78a87e5dd3c308558d0686bade6354a4ee202c599a7662deb296"
     },
-    "question/mcq-644f0e046a4e607e878ab117/opening@a1514bc57cb2501d0074d8298b38b2107508bc3c58ae6048d488f5263c60503c": {
+    "question/mcq-644f0e046a4e607e878ab117/opening@5eca74b765a29b31b527eee73a1a88c1cf6392c748b78910fc2a6a2cc317b6ff": {
       "source": "guidelines/PMC11772716-DETeCD-ADRD-specialty-guideline-2024-fulltext.xml",
       "locator": "section: When should amyloid PET be considered?",
       "firstSix": "Finally the use of structural brain",
       "sha256": "779745aa735c3c85616c2f94b9016f7256ba0bda55e40d09b00498b989496412"
     },
-    "question/mcq-644f0e046a4e607e878ab117/opening@c8be9e3c38712886f068d582078bd9bb466669c83842f10b7e74311cd3da4cab": {
-      "source": "Hazzard 8e",
-      "locator": "p. 898",
-      "firstSix": "However unlike genetic mutations associated with",
-      "sha256": "6d9fd228a2eefc969fb2fadf95153a40b98359a2388a3d0860b4bc85b8e0684b"
+    "question/mcq-644f0e046a4e607e878ab117/opening@7b3ce3deba0bb5fbecca6ccf4cd94ab1ccea5ee75be0d3f0250eaf33c5c3fd86": {
+      "source": "guidelines/PMC11772716-DETeCD-ADRD-specialty-guideline-2024-fulltext.xml",
+      "locator": "section: When should genetic counseling and testing be considered?",
+      "firstSix": "However in those cases APOE genotyping",
+      "sha256": "032dee1df6c520362f643d61943e57b53b4127223a064729c14b93c581e1d30f"
     },
-    "question/mcq-644f0e046a4e607e878ab117/option/0@bff5dea7c7fb2c87f64056c2acc8c246a279191bd59faf1aaf5d1209450e977b": {
+    "question/mcq-644f0e046a4e607e878ab117/option/0@64be31bd7a7f38d51a9def557387f5aacb45d08191854784f5cea66e3c36048f": {
       "source": "Hazzard 8e",
-      "locator": "p. 895",
-      "firstSix": "bThe diagnosis of probable AD dementia",
-      "sha256": "4ca2b73dfc66672f412737b1880eb923ee2214fda9097da4832042d12d64fe45"
+      "locator": "p. 906",
+      "firstSix": "Testing for PSEN1 PSEN2 or APP",
+      "sha256": "b6b74d2193f6c3bad4dded6bcd818a769c02006540f4840d1f39e8ff293ee32b"
     },
-    "question/mcq-644f0e046a4e607e878ab117/option/1@5031f718d6e74a40afd968905987e90516b876df5909528c3c65972a5fe153f8": {
+    "question/mcq-644f0e046a4e607e878ab117/option/1@e1a18ff7f5c434600a7e41af889766d2e32503d2ebadf8e8caf47c8ad32881b2": {
       "source": "guidelines/PMC11772716-DETeCD-ADRD-specialty-guideline-2024-fulltext.xml",
       "locator": "section: When should amyloid PET be considered?",
       "firstSix": "42 134 135 136 A positive",
       "sha256": "7ecf49200c23ab534d9aaaf496e4999da0cc9b8a2aec264810f2b614d3e53d25"
     },
-    "question/mcq-644f0e046a4e607e878ab117/option/2@8581668032963d426c837a2ecf325325ccd62c52fd1c7b2f6883b9e0e8bcbc4f": {
+    "question/mcq-644f0e046a4e607e878ab117/option/2@6a07869d7d0067d2d7b0670922dc8edee1febaef54e8059a9de28f0fc356465f": {
       "source": "guidelines/PMC11772716-DETeCD-ADRD-specialty-guideline-2024-fulltext.xml",
       "locator": "section: When should FDG PET imaging be considered?",
       "firstSix": "2.8 FDG PET is a measure",
       "sha256": "c365ce487b8738bf847e78902596d3947319501fef1bcb0a29a891b09ccc839d"
     },
-    "question/mcq-644f0e046a4e607e878ab117/option/3@adda0b3f6e37c07e16bcdfd492adb67bc4a1cd1b122fdb239f863813a0a2b37d": {
-      "source": "guidelines/PMC11772716-DETeCD-ADRD-specialty-guideline-2024-fulltext.xml",
-      "locator": "section: When should genetic counseling and testing be considered?",
-      "firstSix": "Counseling and testing for APOE genotype",
-      "sha256": "82beb2ed9a4124d455502518c83c67fc247da20347075e55d87ee25a293dd2cd"
+    "question/mcq-644f0e046a4e607e878ab117/option/3@844411f7638e9fec00b0db96d510d05f133a02db724e83eef05c07649e6d85c2": {
+      "source": "exam-cited/Dementia - Lecanemab trial NEJM 2023.pdf",
+      "locator": "PDF p. 11",
+      "firstSix": "The incidences of both overall and",
+      "sha256": "1006dddad037b78115e854f78209dc0e1a7ab082195da19fc6d059985ebd37a5"
     },
-    "question/mcq-644f0e046a4e607e878ab117/trap@c52b7e704acd92c10f84011bb23a4114f7c608f9169a0b755f58cca13ab88939": {
-      "source": "guidelines/PMC11772716-DETeCD-ADRD-specialty-guideline-2024-fulltext.xml",
-      "locator": "section: When should genetic counseling and testing be considered?",
-      "firstSix": "Deterministic genetic mutations associated with AD",
-      "sha256": "9c4e591f20cc305da1e43774f9e6382e22720520474f91195bcbe87359169a52"
+    "question/mcq-644f0e046a4e607e878ab117/trap@7753c0dddd90cb55049608df46e34b885e3c4257c68a2834bc1cf7a863189eaa": {
+      "source": "Hazzard 8e",
+      "locator": "p. 895",
+      "firstSix": "bThe diagnosis of probable AD dementia",
+      "sha256": "4ca2b73dfc66672f412737b1880eb923ee2214fda9097da4832042d12d64fe45"
     },
     "question/mcq-6552ce70d208a5a905621a72/opening@8ec84bf33dc89bd01d5627acbadb68b6597347457a7c48b2524418092a95f3e2": {
       "source": "guidelines/PMC11351064-CANMAT-depression-fulltext.html",
@@ -93786,47 +93798,53 @@
       "firstSix": "For people whose depression has not",
       "sha256": "8c4da35ac561e1c6656c9730e8542dda2018b23f288a3700a7a1c7e661ff12ae"
     },
-    "question/mcq-65b2a279e8fc26bae5efe5a1/opening@670a0667a8750c722dd06175ae378d8a369efdb23d7b92c0961f814645149d23": {
+    "question/mcq-65b2a279e8fc26bae5efe5a1/opening@0cfa10b8d507a3bd82dadbbde2721e45032b012f075ce731a12834865978aac9": {
       "source": "guidelines/ESPEN-2022-practical-guideline-clinical-nutrition-hydration-geriatrics-Volkert-ClinNutr.pdf",
       "locator": "PDF p. 23",
       "firstSix": "Treatment of low-intake dehydration Fig 10",
       "sha256": "815c72d41d787ef8583d1335cc622dba95ecd47b1218d71f1f697a8ca889a283"
     },
-    "question/mcq-65b2a279e8fc26bae5efe5a1/opening@6da89f89ae4b29c60ff4ce480d70811a5c6b70f55ad4b266cdba299c75e943dc": {
+    "question/mcq-65b2a279e8fc26bae5efe5a1/opening@eb12121718d9138bc77503d38e4aab3ba0d6395e57dac24136425c351cdab341": {
       "source": "guidelines/ESPEN-2022-practical-guideline-clinical-nutrition-hydration-geriatrics-Volkert-ClinNutr.pdf",
       "locator": "PDF p. 20",
       "firstSix": "60 An action threshold of directly",
       "sha256": "995540faa49d8bbe94da8759a71baba29e7019680c6ff403374611f89c04a05d"
     },
-    "question/mcq-65b2a279e8fc26bae5efe5a1/option/0@69e13fe8cb24be5f85892c42eb2fcd487e6602c8ec5f83910d805089f84f0537": {
+    "question/mcq-65b2a279e8fc26bae5efe5a1/option/0@6b30202906e4cce8da2013cf8ab84693056bd9661f97d1c2940f07d62d66d57a": {
       "source": "guidelines/ESPEN-2022-practical-guideline-clinical-nutrition-hydration-geriatrics-Volkert-ClinNutr.pdf",
       "locator": "PDF p. 24",
       "firstSix": "74 For older adults with measured",
       "sha256": "396d7d0422d289d881fa19121af819b4825ecc9ffc1925d4340426930a2c39ea"
     },
-    "question/mcq-65b2a279e8fc26bae5efe5a1/option/1@48433e170d3316fb82d748f1331f50adf90acf3dc5d2e26f586e16001ce11e7e": {
+    "question/mcq-65b2a279e8fc26bae5efe5a1/option/1@14e7e2def333bc9665b09ac29d66f121f796c128b84f07995052b48fd5ca7b4e": {
       "source": "guidelines/ESPEN-2022-practical-guideline-clinical-nutrition-hydration-geriatrics-Volkert-ClinNutr.pdf",
       "locator": "PDF p. 23",
-      "firstSix": "Treatment of low-intake dehydration Fig 10",
-      "sha256": "815c72d41d787ef8583d1335cc622dba95ecd47b1218d71f1f697a8ca889a283"
+      "firstSix": "R71 Grade GPP strong consensus 100",
+      "sha256": "0b19a267165a684ba379cb0fe2dfd4b4fc7ebc5d0dd6342bfb68e013a67bf92c"
     },
-    "question/mcq-65b2a279e8fc26bae5efe5a1/option/2@07a694382558f84ee228dd48f6045628f424e114463a37cd2435b790d5f1cbfd": {
+    "question/mcq-65b2a279e8fc26bae5efe5a1/option/1@adc2bd6f660304813251cae07dd993fd780f4e1b06e24d3eeb0e553cdd610ac4": {
+      "source": "guidelines/ESPEN-2022-practical-guideline-clinical-nutrition-hydration-geriatrics-Volkert-ClinNutr.pdf",
+      "locator": "PDF p. 23",
+      "firstSix": "In mild dehydration older persons should",
+      "sha256": "33b94aa7ed0bf8f547c15315e0bb4108b7dce62ca85532751994498a100bfbfd"
+    },
+    "question/mcq-65b2a279e8fc26bae5efe5a1/option/2@bb4f5769a56b2aeaf6bae0201c6d672bb276ce72936296a7db70ed5f9a99bb91": {
       "source": "guidelines/ESPEN-2022-practical-guideline-clinical-nutrition-hydration-geriatrics-Volkert-ClinNutr.pdf",
       "locator": "PDF p. 24",
       "firstSix": "R73 Grade A strong consensus 95",
       "sha256": "7a48bc9332b16ddad15934231500cb63eda2c82ac82766233d00c703ab6aca7d"
     },
-    "question/mcq-65b2a279e8fc26bae5efe5a1/option/3@437e6c878f1068a3c6395b24c6984c398c1220dd1ceedfb412c1e189a25cb2c0": {
+    "question/mcq-65b2a279e8fc26bae5efe5a1/option/3@16f65b0e1ca304db549a32cf8ecfe66429f34ac1ae95339c669ff957fa0c62fb": {
+      "source": "guidelines/ESPEN-2022-practical-guideline-clinical-nutrition-hydration-geriatrics-Volkert-ClinNutr.pdf",
+      "locator": "PDF p. 24",
+      "firstSix": "Treatment of volume depletion 77 Older",
+      "sha256": "c0a7505022ea04915aeff8a16b742cded956e4d6fd5d03b0ade2f166af5bf532"
+    },
+    "question/mcq-65b2a279e8fc26bae5efe5a1/trap@dd81eeb6345d3b20e13ff291d8a18df2c1bdb976cfed4c22336a5697ec96675d": {
       "source": "guidelines/ESPEN-2022-practical-guideline-clinical-nutrition-hydration-geriatrics-Volkert-ClinNutr.pdf",
       "locator": "PDF p. 24",
       "firstSix": "R82 Grade B strong consensus 95",
       "sha256": "3e8f64ebd26a55b8a0d2fd522a8e4fc05654b4dd9429f12dbce114b044f207cd"
-    },
-    "question/mcq-65b2a279e8fc26bae5efe5a1/trap@922d052e0d7539680df32f090a9638a49f3d21c24838806e266c0e08adcd096e": {
-      "source": "guidelines/ESPEN-2022-practical-guideline-clinical-nutrition-hydration-geriatrics-Volkert-ClinNutr.pdf",
-      "locator": "PDF p. 24",
-      "firstSix": "74 For older adults with measured",
-      "sha256": "396d7d0422d289d881fa19121af819b4825ecc9ffc1925d4340426930a2c39ea"
     },
     "question/mcq-65cf6e623ad8685d9347736b/opening@bd6b991b89eb131930ca9432cbe944d1c0da3fced930343735e0b69699b8a325": {
       "source": "Hazzard 8e",
@@ -94884,47 +94902,53 @@
       "firstSix": "Neuropathic pain should be treated with",
       "sha256": "8573c83922f2307d86716113e90dea0d874549d97a6ce30782a80414cd2a8f48"
     },
-    "question/mcq-72a136f4a9ba1ace859fd966/opening@27ba621542e620966f2fbd5159892a2048d952d163b6bf484c394a8acfc4255d": {
-      "source": "guidelines/PMC6322506-EWGSOP2-2019-sarcopenia-definition-AgeAgeing-fulltext.xml",
-      "locator": "section: Lumbar 3rd vertebra imaging by computed tomography",
-      "firstSix": "For patients with cancer computed tomography",
-      "sha256": "0c8749a3bee067bb8d82fd081138bc166d8e27bc6d87e7848b1b546af4d301e6"
-    },
-    "question/mcq-72a136f4a9ba1ace859fd966/opening@faeb9eeb0f35d61af320414f30dc86d54f254a00ef45f734bf992dacd8f217ae": {
-      "source": "guidelines/PMC6322506-EWGSOP2-2019-sarcopenia-definition-AgeAgeing-fulltext.xml",
-      "locator": "section: Lumbar 3rd vertebra imaging by computed tomography",
-      "firstSix": "As a result this imaging method",
-      "sha256": "88fbda7020ee1ed49d69094268332864754e3e3ba93bc40f5774c7ba296deb10"
-    },
-    "question/mcq-72a136f4a9ba1ace859fd966/option/0@36556d78f1d4fed7cda526f5e9c6af84f192342687d168a956576c092af62fd4": {
+    "question/mcq-72a136f4a9ba1ace859fd966/opening@4d4d24b9e5634907a3037317fb92330f6041be82d0c13f9e13bfc6a11a0102d6": {
       "source": "Hazzard 8e",
-      "locator": "p. 735",
-      "firstSix": "It has the advantage that bone",
-      "sha256": "63355f84f50a7d27e0fd2b49498daf6e417443588a023c8dc1933435396faeb9"
+      "locator": "p. 1416",
+      "firstSix": "Patients should be made nonweightbearing and",
+      "sha256": "e154babd70739ad5df17649879dc77fc23f64ff56995ea3d541e413bb69759e5"
     },
-    "question/mcq-72a136f4a9ba1ace859fd966/option/1@11c11d1259df7fa30328af1e6ccb7a9debfae2e444c156c7f8f593a8721131d2": {
-      "source": "guidelines/PMC6322506-EWGSOP2-2019-sarcopenia-definition-AgeAgeing-fulltext.xml",
-      "locator": "section: Muscle quantity",
-      "firstSix": "In addition BIA measurements can also",
-      "sha256": "01315ae1b17b4aa1b973099b44d9dae40919920de1e8da182643235fade6aeee"
-    },
-    "question/mcq-72a136f4a9ba1ace859fd966/option/2@23a4ae64446b02b36cbbeccd17fe3351945d44312d802f0b00368733993e10bc": {
+    "question/mcq-72a136f4a9ba1ace859fd966/opening@a03b61f5bb671ae627a80f071acef276b6fa57144c5aa4e92a59bfc44cd19244": {
       "source": "Hazzard 8e",
-      "locator": "p. 735",
-      "firstSix": "As such images are obtained routinely",
-      "sha256": "bce1288b6f592181d30bf9b3f3a21b532e153a15dbe9f0385239f03b1a4ab158"
+      "locator": "p. 1416",
+      "firstSix": "ADVANCED DISEASE A positive bone scan",
+      "sha256": "9def9e5d0a13d3da68ced860db973ff0b73db4a8a18626b531d754eeb8a0f86d"
     },
-    "question/mcq-72a136f4a9ba1ace859fd966/option/3@89f0a24ea33ecf2c845f6a7386e5f4366ac21478a576f32fc01541469ceb4ac0": {
-      "source": "guidelines/PMC6322506-EWGSOP2-2019-sarcopenia-definition-AgeAgeing-fulltext.xml",
-      "locator": "section: Muscle quantity",
-      "firstSix": "As such calf circumference measures may",
-      "sha256": "8ed7882f761307e2254251fc49a5eb356cf9f2fc562ea45933bf9e37915eff16"
+    "question/mcq-72a136f4a9ba1ace859fd966/option/0@d51cbc876e5963234d2e59bd5440d9f12f81d60f46579683ebd7e29ae7d26728": {
+      "source": "guidelines/PMC9810134-2022-exercise-bone-metastases-fulltext.xml",
+      "locator": "section: Recommendation 5",
+      "firstSix": "It was also deemed important to",
+      "sha256": "84d48949fc3cda2c4020c10676156d613b938d3bfb54598991edca2c53829e05"
     },
-    "question/mcq-72a136f4a9ba1ace859fd966/trap@2b573448060d69a11ed7aa1ffd4befb2a1f692c9e6d4bc2064fa72f80412097b": {
-      "source": "guidelines/PMC6322506-EWGSOP2-2019-sarcopenia-definition-AgeAgeing-fulltext.xml",
-      "locator": "section: Muscle quantity",
-      "firstSix": "In addition BIA measurements can also",
-      "sha256": "01315ae1b17b4aa1b973099b44d9dae40919920de1e8da182643235fade6aeee"
+    "question/mcq-72a136f4a9ba1ace859fd966/option/1@79b16ecccc153932637c598562b5188e30aef60bf44e47c48e9362e2f707c352": {
+      "source": "guidelines/PMC9810134-2022-exercise-bone-metastases-fulltext.xml",
+      "locator": "section: Recommendation 5",
+      "firstSix": "An additional consideration is that people",
+      "sha256": "f5d3c30f443e6cc08e0c2a8e54a196dcc4f5915208e3cc27f01af9e16886a5bb"
+    },
+    "question/mcq-72a136f4a9ba1ace859fd966/option/2@5ee706dd3467db4705a74f39433b7bf084780eba687306cb33d4646468ddee62": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1416",
+      "firstSix": "ADVANCED DISEASE A positive bone scan",
+      "sha256": "9def9e5d0a13d3da68ced860db973ff0b73db4a8a18626b531d754eeb8a0f86d"
+    },
+    "question/mcq-72a136f4a9ba1ace859fd966/option/2@7a5e7116bfb76c93b7fa51eb65a53b9ed4a19b97195fb174a0d82a347842babb": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1416",
+      "firstSix": "Patients should be made nonweightbearing and",
+      "sha256": "e154babd70739ad5df17649879dc77fc23f64ff56995ea3d541e413bb69759e5"
+    },
+    "question/mcq-72a136f4a9ba1ace859fd966/option/3@2df8c4042d33b5a523a554f990fe56e2de73eba0ea31d26fdc6de6f9422d493f": {
+      "source": "Hazzard 8e",
+      "locator": "p. 825",
+      "firstSix": "Balance exercises are important for persons",
+      "sha256": "7e88cd537647f1b9ff2a99b3f07cbaacc8449be944f21f6960ba80e1b1ddb8b3"
+    },
+    "question/mcq-72a136f4a9ba1ace859fd966/trap@55047914fa0735fc8dbba26b40d897405af5758123ebcf3eb99ff24387712c98": {
+      "source": "guidelines/PMC9810134-2022-exercise-bone-metastases-fulltext.xml",
+      "locator": "section: Recommendation 5",
+      "firstSix": "It was also deemed important to",
+      "sha256": "84d48949fc3cda2c4020c10676156d613b938d3bfb54598991edca2c53829e05"
     },
     "question/mcq-735497fbb050297ce282ba34/opening@030eaca8860cd025b8a614390d875a223e5766ca78a89377fec3a225444b8bfe": {
       "source": "guidelines/KDIGO-2024-CKD-guideline.pdf",
@@ -95670,47 +95694,47 @@
       "firstSix": "As such to help clinicians individualize",
       "sha256": "5b763d42bc523cb3b45210bd65aa20ce070a5bf6471f44cd9c51c84616ecc16e"
     },
-    "question/mcq-7d309c3a25c7a401a0757cfc/opening@5744539b07d154cb5f2ce849c4c7012e96e600725c98f5c64ede3ca212c0610b": {
-      "source": "Hazzard 8e",
-      "locator": "p. 734",
-      "firstSix": "Osteoporosis and sarcopenia frequently coexist and",
-      "sha256": "e07da78ce456b53b792db7ae604bc0d9489cbefeb08a415a5ef1a4ebd33f74c9"
+    "question/mcq-7d309c3a25c7a401a0757cfc/opening@e6d3d532ac568c9af92bf05342ca3566aaf1997d5c94663aad8b657270e1f029": {
+      "source": "guidelines/NOGG-Guideline-2024-UK-fracture-prevention.pdf",
+      "locator": "PDF p. 44",
+      "firstSix": "In the presence of pain it",
+      "sha256": "6b65dfcea3dae73809ec7fa3585520c8fe0e7b1de702cc50878809b739ed8698"
     },
-    "question/mcq-7d309c3a25c7a401a0757cfc/opening@b03f396bcaa7b16f8980a8e41e07c42e346761671cdd0a23a328258d1e64e5ed": {
-      "source": "Hazzard 8e",
-      "locator": "p. 824",
-      "firstSix": "In persons with osteoporosis the amount",
-      "sha256": "bf8b54386531b767db4ed6632c9fa88191971eb80ae96e7926156ea543e046d2"
+    "question/mcq-7d309c3a25c7a401a0757cfc/option/0@41f9f6e9ccde8f18791dd3d14adf78f3d41af520c2ddd16fbd18cadf627fa00e": {
+      "source": "guidelines/NOGG-Guideline-2024-UK-fracture-prevention.pdf",
+      "locator": "PDF p. 44",
+      "firstSix": "When a patient is in pain",
+      "sha256": "62ae427b26046c7f607619b0ab1e4cbe7d6829f9b1c798d782d87e68872842e3"
     },
-    "question/mcq-7d309c3a25c7a401a0757cfc/option/0@7ac7c6e25bfa50d43b05b0a4d7d2f34403efbd6b6146721af61d0643909cd4f9": {
-      "source": "Hazzard 8e",
-      "locator": "p. 824",
-      "firstSix": "Prior to initiating a program to",
-      "sha256": "abb29f7d6b80777c31d43977ffc586764bdc81bc61ef551e2b0b43d224775308"
+    "question/mcq-7d309c3a25c7a401a0757cfc/option/0@c6748fa5c58186aa7d3f3915b710659a12fc18315fb7fc3370912dbcc4e6fe0b": {
+      "source": "guidelines/NOGG-Guideline-2024-UK-fracture-prevention.pdf",
+      "locator": "PDF p. 44",
+      "firstSix": "It is recommended that exercise programmes",
+      "sha256": "7fd2cca884d5749013a2ef7949f41efed3e4bec8fdb7e5f33d9f2ee73efd0772"
     },
-    "question/mcq-7d309c3a25c7a401a0757cfc/option/1@c4efe3d27e03d758253b3b9aa8264dc0452aad41132cfb72438e3df5306b5af2": {
-      "source": "Hazzard 8e",
-      "locator": "p. 825",
-      "firstSix": "Flexibility Exercises The goal of flexibility",
-      "sha256": "3ffafb7ece74822ce4786fe3affe825f4f39e4a1ce601b0da0bec8033655c845"
-    },
-    "question/mcq-7d309c3a25c7a401a0757cfc/option/2@0d386028388fd665abfc26fd1fa560c76e5868137a2450aba9f438a850a22063": {
-      "source": "Hazzard 8e",
-      "locator": "p. 825",
-      "firstSix": "Exercise to Improve Balance Balance defined",
-      "sha256": "4f108b4ef56de09fa80a9941d1f5fe5f84dd3b013dc1929f5674b0081c1599c9"
-    },
-    "question/mcq-7d309c3a25c7a401a0757cfc/option/3@4c5c8176a128c6879f5c49ebea3c84e109ac11c084946af1e396bb04f0d496d7": {
+    "question/mcq-7d309c3a25c7a401a0757cfc/option/1@8e51a7f7493aea854bf7735ed9654d30387c3353b5211c6c3721cf7ec7b191fe": {
       "source": "guidelines/PMC11812118-Izquierdo-2025-ICFSR-global-consensus-exercise-older-adults-fulltext.xml",
-      "locator": "section: Exercise safety and tolerance in older adults",
-      "firstSix": "This includes checking vital signs before",
-      "sha256": "b34974b12f52e5e46579a0e61ebdc85794e54f290729bc77c1db93670077338f"
+      "locator": "section: Progressive resistance training",
+      "firstSix": "Resistance training for individuals with frailty",
+      "sha256": "7808dfd6110b9dbb870f268bcf1e6a5b1f2b0587292e89b5883e2cd55f8de0cf"
     },
-    "question/mcq-7d309c3a25c7a401a0757cfc/trap@9751c54fc328df1237178d05be140f88a6a3228f96f0dbeed8e6e6561f2ffb38": {
+    "question/mcq-7d309c3a25c7a401a0757cfc/option/2@017cae55ffbd160d91fae7cb483404a06e2b5d307ed01f2f0649e3de6ad00b8e": {
       "source": "Hazzard 8e",
       "locator": "p. 825",
-      "firstSix": "Exercise to Improve Balance Balance defined",
-      "sha256": "4f108b4ef56de09fa80a9941d1f5fe5f84dd3b013dc1929f5674b0081c1599c9"
+      "firstSix": "Balance is an essential component to",
+      "sha256": "f5319b792805486ea38b113ad0cde5ce3e6bda323906fb1f5b5c64ba4f3e5271"
+    },
+    "question/mcq-7d309c3a25c7a401a0757cfc/option/3@f2aaabef012d1abc9d413820983cb942f7ebb33941ea8d419ea22d52e1033aaf": {
+      "source": "Hazzard 8e",
+      "locator": "p. 825",
+      "firstSix": "Reaching overhead requires 120 to 150",
+      "sha256": "5229fcd23c9118d4ca97c786419f85dc483ed18505a9b21017341d9aaa16a0da"
+    },
+    "question/mcq-7d309c3a25c7a401a0757cfc/trap@9a3b492719829ec8700066b734d8fd81aac5c6674beeb23f470f3a953378d8c7": {
+      "source": "guidelines/NOGG-Guideline-2024-UK-fracture-prevention.pdf",
+      "locator": "PDF p. 44",
+      "firstSix": "In the presence of pain it",
+      "sha256": "6b65dfcea3dae73809ec7fa3585520c8fe0e7b1de702cc50878809b739ed8698"
     },
     "question/mcq-7d51b68442cb67468a8f5a03/key-note@122a50b3e8527eb8ad94322a4773c3d44694e48b5b2db4b502caedf8f4398d14": {
       "source": "guidelines/PMC11157782-Parkinson-guideline-2024-fulltext.xml",
@@ -96540,47 +96564,47 @@
       "firstSix": "TABLE 31-5 MECHANISMS BY WHICH COMMON",
       "sha256": "286bb707fbb00ee1330e2b96604bf7912ea1242ec137b6e1e66117d67bcba634"
     },
-    "question/mcq-87d329c905cb99a4f4653c4b/opening@4e16b954167922aa3bef95aa03a4ceab5092efa59cb59beb009c1578846af1e8": {
+    "question/mcq-87d329c905cb99a4f4653c4b/opening@4ddf28b0a3892544f49da9cc973049356f4e1fd36277811d8df3bece359c2b9b": {
       "source": "Hazzard 8e",
       "locator": "p. 121",
-      "firstSix": "Patients who take more than 13",
-      "sha256": "092690b8d1bfdd80ea4a58f5c3e84a368b36b80d79881685a68709cffab184e6"
+      "firstSix": "The timed up and go test",
+      "sha256": "4a8ce1946987a8bcf4714c90e358bd557bdbf1925c7859cce31035cf6f683560"
     },
-    "question/mcq-87d329c905cb99a4f4653c4b/opening@69e1b7015c9e242f9dbd75cb82691f027b2e62fb5b872efd6e9c956cabb9dcd1": {
+    "question/mcq-87d329c905cb99a4f4653c4b/opening@9bf0949caa1d3c429b6ff2adf796748c2f4250fdee72ef2e911759b174da88b9": {
       "source": "guidelines/PMC9523684-World-Falls-Guidelines-2022-AgeAgeing-fulltext.xml",
       "locator": "section: Falls risk stratification and algorithm",
-      "firstSix": "For risk stratification we recommend use",
-      "sha256": "05553925e2a16dc2b03b5a2aec2b7735fea7bbefa0a2e8da223e91d08f4f2119"
+      "firstSix": "Resources with simple instructions on how",
+      "sha256": "35a514c32fc70748e3a41eeecb9a348e637c8d6dba5ee648b7db5522c3623a0c"
     },
-    "question/mcq-87d329c905cb99a4f4653c4b/option/0@cfa491aec19d57cd3e3a59bebffdd47ee1e9fdedc331a609f066ce954b1d6f07": {
+    "question/mcq-87d329c905cb99a4f4653c4b/option/0@e67021432e697c55f23c48d68ede833de7d12ef9c360583b3c7636d8b117e52e": {
       "source": "Hazzard 8e",
       "locator": "p. 121",
       "firstSix": "Quadriceps strength can be briefly assessed",
       "sha256": "bf30605ef06db697f3a2dff42cc5c32fa67d55837319c640c4e843faf550cffd"
     },
-    "question/mcq-87d329c905cb99a4f4653c4b/option/1@8f2c7a64e18d9828f95da56045733682cfc7cd17f6f5a43380adafe7a9a1cfb6": {
+    "question/mcq-87d329c905cb99a4f4653c4b/option/1@d41742c9467bbce4a95918513ef838d0fff7ecb5899f3b520b1b685e7b7f728b": {
       "source": "Hazzard 8e",
       "locator": "p. 121",
       "firstSix": "Several simple tests of balance and",
       "sha256": "a1bbba2b128e133ac6d3a8a972b7eaf7b207ec3f20fa3008106eeebaee544780"
     },
-    "question/mcq-87d329c905cb99a4f4653c4b/option/2@8c6b5e0b18edd8975c94d3d47149a74a8fbbb8d856d493a3d465a2f03ddf9d3d": {
-      "source": "Hazzard 8e",
-      "locator": "p. 121",
-      "firstSix": "The timed up and go test",
-      "sha256": "4a8ce1946987a8bcf4714c90e358bd557bdbf1925c7859cce31035cf6f683560"
-    },
-    "question/mcq-87d329c905cb99a4f4653c4b/option/3@dc3c9daf84ad5bd238e0c4bb8eb5272593c4ac09d5e0dbbdc75dcc3215d7b87b": {
+    "question/mcq-87d329c905cb99a4f4653c4b/option/2@b10e42efc412bb68265781587f7ab6b6764263a4168f3ea94308e1bf4a7aaefb": {
       "source": "Hazzard 8e",
       "locator": "p. 121",
       "firstSix": "Patients who take more than 13",
       "sha256": "092690b8d1bfdd80ea4a58f5c3e84a368b36b80d79881685a68709cffab184e6"
     },
-    "question/mcq-87d329c905cb99a4f4653c4b/trap@ad765c475ab009eb616fd5335753681f343e0390ee842254fda385ab46f791ce": {
+    "question/mcq-87d329c905cb99a4f4653c4b/option/3@2a7ed95203897849f2797ced5ac5b144c1b7b8329695b5686599148798a02bc1": {
       "source": "Hazzard 8e",
       "locator": "p. 121",
       "firstSix": "The timed up and go test",
       "sha256": "4a8ce1946987a8bcf4714c90e358bd557bdbf1925c7859cce31035cf6f683560"
+    },
+    "question/mcq-87d329c905cb99a4f4653c4b/trap@9ed8a98f907244ccb8c9ea8888cc730a3fff163af74d6e7796885a4a8d3b5156": {
+      "source": "Hazzard 8e",
+      "locator": "p. 121",
+      "firstSix": "Patients who take more than 13",
+      "sha256": "092690b8d1bfdd80ea4a58f5c3e84a368b36b80d79881685a68709cffab184e6"
     },
     "question/mcq-87d91efed73fcfa3f8b69c5f/opening@11c951981063368a1373748f26a10608756b9bdac9c42a340e4be88fc40e7ea5": {
       "source": "Hazzard 8e",
@@ -96852,47 +96876,53 @@
       "firstSix": "The core feature is excessive uncontrollable",
       "sha256": "7587681e21bf3b5e31b08b3f8e1fe7181bdcb4fb8e147fb81c302d81f59fa646"
     },
-    "question/mcq-8adcaa1ba871bc09926a4df1/opening@18fe5f935f59e9b78f64673b66f73ddda9d43d03cb8a9e28dc4202dbb3780cb2": {
-      "source": "guidelines/PMC11812118-Izquierdo-2025-ICFSR-global-consensus-exercise-older-adults-fulltext.xml",
-      "locator": "section: Considerations regarding exercise for frail individuals with cognitive impairment",
-      "firstSix": "4.1.4 The cognitive frailty construct is",
-      "sha256": "72eefdc79477a047d22a6194f628a706185f0faee3c38bac39778db9fe72cdc7"
-    },
-    "question/mcq-8adcaa1ba871bc09926a4df1/opening@d36752afd2221fa0a2253039249afa257741b3aec3a2ff9a8d600a9abfa99e2d": {
+    "question/mcq-8adcaa1ba871bc09926a4df1/opening@37cfbf1c0440c3480361b4fa6d40931be0595c2f6b7ec1380cbc0fe1344cfa53": {
       "source": "guidelines/PMC9523684-World-Falls-Guidelines-2022-AgeAgeing-fulltext.xml",
       "locator": "section: Assessment and algorithm flow",
       "firstSix": "The FP includes 5 criteria slow",
       "sha256": "7e8cc8423ce20639682dae0577ba5b3aa29bd16ec5eb22bfba68a4ff5ea48376"
     },
-    "question/mcq-8adcaa1ba871bc09926a4df1/option/0@70554c854deaf9f66d531d26a42133c4cbe17ad1a087db5861b52d1b6b4a862b": {
+    "question/mcq-8adcaa1ba871bc09926a4df1/opening@7991687c9559079f4fab35854caad78a2b6cb483e0844838efbd1a18d573867e": {
+      "source": "Hazzard 8e",
+      "locator": "p. 627",
+      "firstSix": "In particular the operational definition of",
+      "sha256": "4d31cf3a6fbe7b62901bbfe02d97030bf57b0fc007bf93614222155fa7925a01"
+    },
+    "question/mcq-8adcaa1ba871bc09926a4df1/option/0@41530569a67a74a3e183c1200d346b3f3e5251d7da50b958a9d0f7e76dc0dfb8": {
       "source": "Hazzard 8e",
       "locator": "p. 896",
       "firstSix": "The patient maintains preserved independence in",
       "sha256": "be7aa1579d0c5b795b465cd7ed9a866e4c835f1e0b8bcd260b38c76983fc2885"
     },
-    "question/mcq-8adcaa1ba871bc09926a4df1/option/1@1c4f5819b2ca8c43514d5decce8ecbecbd68c72a0a881313732c5fc2210f0684": {
+    "question/mcq-8adcaa1ba871bc09926a4df1/option/0@7300f22773c6345ae1692ed85bc4dd4e6a35ae7d3cc688ff0d3276dafc18627a": {
+      "source": "Hazzard 8e",
+      "locator": "p. 627",
+      "firstSix": "Moreover it has been suggested that",
+      "sha256": "c2bc2ee85bb7383b5a77f428f663b85e0c13c7473268060bb9208c31b14c3d0e"
+    },
+    "question/mcq-8adcaa1ba871bc09926a4df1/option/1@d009d293778ee9aceedb523c973338e086da7aaf459aff3b98f45af0c88b1bdf": {
+      "source": "Hazzard 8e",
+      "locator": "p. 896",
+      "firstSix": "There is evidence of lower performance",
+      "sha256": "0be9c9a37bdda4f8b571ec4287b29c64865e92108a553e01b4427759ed0e866a"
+    },
+    "question/mcq-8adcaa1ba871bc09926a4df1/option/2@47b49cb26d99c8b6b4f91229b14f196c099cf711a77c67cdcbc747d45f57df50": {
       "source": "Hazzard 8e",
       "locator": "p. 907",
       "firstSix": "SCD is currently defined as a",
       "sha256": "306016300973b725032a0a3ee616174de5fe5f7379119d17f2b33ffaf1e2e9bf"
     },
-    "question/mcq-8adcaa1ba871bc09926a4df1/option/2@5b2f1ddf8de825ca75f9255a92a1eae9839482f98807bb28c390a37598f4aeae": {
+    "question/mcq-8adcaa1ba871bc09926a4df1/option/3@fcda7d159309e7d3d5b299382773ddf2975f1e3e8a47c5b590ae7c5f7e3bfdf7": {
       "source": "articles/4_AA-revised-criteria-AD_Alz-Dement-2024_PMC11350039.xml",
       "locator": "section: Numeric clinical staging",
       "firstSix": "Stage 4 Dementia with mild functional",
       "sha256": "ff89a49b3f8a9ebc5b22a5f012a9705677dcff51f98e820b5373bb0fffd19dc3"
     },
-    "question/mcq-8adcaa1ba871bc09926a4df1/option/3@3bed6373e9242fe89bc109ce63d77e33bd63d08eb903a5024bd399458d253003": {
+    "question/mcq-8adcaa1ba871bc09926a4df1/trap@d6ab61fecb1c19791bc5fee0fe785816ec935c39d243178a9e75638b2e5bfc38": {
       "source": "Hazzard 8e",
-      "locator": "p. 883",
-      "firstSix": "PRESENTATION Cardinal Features Acute onset and",
-      "sha256": "c65cb5e81e96cd0b0f99ba5e8e3246cbe905476e86ee3ab0906fde75d4aa0a36"
-    },
-    "question/mcq-8adcaa1ba871bc09926a4df1/trap@b8547a14084b9369dbc9e9268ab68626482626c45a9f32804b71384515769279": {
-      "source": "Hazzard 8e",
-      "locator": "p. 896",
-      "firstSix": "The patient maintains preserved independence in",
-      "sha256": "be7aa1579d0c5b795b465cd7ed9a866e4c835f1e0b8bcd260b38c76983fc2885"
+      "locator": "p. 627",
+      "firstSix": "In particular the operational definition of",
+      "sha256": "4d31cf3a6fbe7b62901bbfe02d97030bf57b0fc007bf93614222155fa7925a01"
     },
     "question/mcq-8b2e95d188a5ddb36e006c25/opening@1cf60baa983149c02279f40812f7b05a0cfeee4896af72e99fee34f007d22acc": {
       "source": "guidelines/PMC11157782-Parkinson-guideline-2024-fulltext.xml",
@@ -97458,47 +97488,47 @@
       "firstSix": "Taken together these findings continue to",
       "sha256": "70a171d87d233252e5dee6fec84e1c5ff90c1d53bebdb46b75292f3dd56bf2fb"
     },
-    "question/mcq-8ed6c384a6d2158995ac8e76/opening@065fc0cd74c4b474d68ecff9e10b59092d62d71dd5dd83aed7d09cc6ea6f7e3d": {
+    "question/mcq-8ed6c384a6d2158995ac8e76/opening@210a02b8c2d8eb158de8755e462832275b295d52d66e410428f9d2921c197a7e": {
       "source": "Hazzard 8e",
       "locator": "p. 1370",
       "firstSix": "The recommended daily fiber intake is",
       "sha256": "a44c64d0520253873b5275f7dc7eb57a48bf5a7fd328afd1211f63baf87807e3"
     },
-    "question/mcq-8ed6c384a6d2158995ac8e76/opening@9df6fe25a70f9e9e03aa401c7e332a0d1778d74274c3ffea9e9f95f0ae4a1c9a": {
+    "question/mcq-8ed6c384a6d2158995ac8e76/opening@7c507c001566408debbc471292418a0e66500284c45a9d0c19d1b74dbf367d6c": {
       "source": "Hazzard 8e",
       "locator": "p. 1370",
       "firstSix": "The recommended daily fiber intake is",
       "sha256": "a44c64d0520253873b5275f7dc7eb57a48bf5a7fd328afd1211f63baf87807e3"
     },
-    "question/mcq-8ed6c384a6d2158995ac8e76/option/0@fa8e7d4f42c6bae1e10ffc2cd5a0a77fe98279d94d28c9fcf15f55f124bc8b61": {
+    "question/mcq-8ed6c384a6d2158995ac8e76/option/0@54e51190d1b89e1930b115079bb1b21af7a3ca3163a0e88dca7f82bc4d10093c": {
       "source": "Hazzard 8e",
-      "locator": "p. 1366",
-      "firstSix": "You should increase your fiber intake",
-      "sha256": "b6824bdd78d95ce58f40d170482848159d071377dae25854e7bb194848c60455"
+      "locator": "p. 1370",
+      "firstSix": "The recommended daily fiber intake is",
+      "sha256": "a44c64d0520253873b5275f7dc7eb57a48bf5a7fd328afd1211f63baf87807e3"
     },
-    "question/mcq-8ed6c384a6d2158995ac8e76/option/1@f61fd91146c484ed968233cf7c43e89d43f1c66ade7cc03e9f26bac3d4e039e5": {
+    "question/mcq-8ed6c384a6d2158995ac8e76/option/1@e7591873b9f2d0514cf239f2396bd6eea22507a6e30c557e95802a19583bfcf9": {
       "source": "Hazzard 8e",
-      "locator": "p. 1379",
-      "firstSix": "If the bulking agent is not",
-      "sha256": "311d0ab63af71d5b2b98b6aa4923446ffa1784099a075ea6f456177b17e629aa"
+      "locator": "p. 1370",
+      "firstSix": "The recommended daily fiber intake is",
+      "sha256": "a44c64d0520253873b5275f7dc7eb57a48bf5a7fd328afd1211f63baf87807e3"
     },
-    "question/mcq-8ed6c384a6d2158995ac8e76/option/2@9de0ef6217c5fbb8c67328c9238556bdf8fdebb29ff72be3b0cc777b670d6146": {
+    "question/mcq-8ed6c384a6d2158995ac8e76/option/2@3a29a1c675f12124bf518c126e1fce1f9119ea2249f90ba70f7bd049e5252b7f": {
       "source": "Hazzard 8e",
-      "locator": "p. 1377",
-      "firstSix": "Although research data are lacking clinically",
-      "sha256": "d0cebe1475df8e56a0d6024f9d061f352ecadb13417c5533d20e91ecbee21087"
+      "locator": "p. 1370",
+      "firstSix": "The recommended daily fiber intake is",
+      "sha256": "a44c64d0520253873b5275f7dc7eb57a48bf5a7fd328afd1211f63baf87807e3"
     },
-    "question/mcq-8ed6c384a6d2158995ac8e76/option/3@37c604b9063e47108422c8ab2b3c1dd0a66c7f0f1c1545a31bca2ebc50aec5d4": {
+    "question/mcq-8ed6c384a6d2158995ac8e76/option/3@5504e03facdebe1520b783138f698ce67f1978d1b50a3168126cec833d9ce124": {
       "source": "Hazzard 8e",
-      "locator": "p. 1376",
-      "firstSix": "In a randomized controlled trial in",
-      "sha256": "df6022df244646dfaf898d615157041f23cb87412094e8771d2761122ab467a1"
+      "locator": "p. 1370",
+      "firstSix": "The recommended daily fiber intake is",
+      "sha256": "a44c64d0520253873b5275f7dc7eb57a48bf5a7fd328afd1211f63baf87807e3"
     },
-    "question/mcq-8ed6c384a6d2158995ac8e76/trap@f3ccd173e048149b9aa3909cfb2aa31a86a6129a15f1a0c5c8a358c98a169d41": {
+    "question/mcq-8ed6c384a6d2158995ac8e76/trap@e2d7285de491b37eb890c4541e2bc0d30b165265959690f6abf95091d4ea831d": {
       "source": "Hazzard 8e",
-      "locator": "p. 1379",
-      "firstSix": "If the bulking agent is not",
-      "sha256": "311d0ab63af71d5b2b98b6aa4923446ffa1784099a075ea6f456177b17e629aa"
+      "locator": "p. 1370",
+      "firstSix": "While coarse bran rather than refined",
+      "sha256": "54d37ce38e9e7d92af7b8d756b0ea5169dab71f8b8dd604cd439146916120501"
     },
     "question/mcq-90337fd96599748cef044523/opening@21126dff98073ecbcbd9ff11280c3673e2cf016e9b71bf7feeea5975fcad85ca": {
       "source": "Hazzard 8e",
@@ -97842,19 +97872,13 @@
       "firstSix": "Postprandial hypotension PPH PPH an often",
       "sha256": "2a7e3640a9da0668a4bf114b41ca4448a36ee6dad8c276523df112cc5fe206fd"
     },
-    "question/mcq-94629f7e6cf97aa92786b881/option/2@a53d4f734c3bf65778dbd142b206a615a8196625d1db653b1eb4ee07a29ef394": {
+    "question/mcq-94629f7e6cf97aa92786b881/option/2@5e0a006983f5d43195eb5b10a910fd44df100298e1626a4d1a3dc16146fd4ed0": {
       "source": "guidelines/ADA-2026-S13-older-adults.pdf",
       "locator": "PDF p. 15",
       "firstSix": "Call a health care professional imme",
       "sha256": "c37f32e95b2d9d68def920d09ded50996644a67bfcd2342263a2cb777bf07245"
     },
-    "question/mcq-94629f7e6cf97aa92786b881/option/2@d9c23568a91317191136bc248acbd0c8abf6a61e7360864096f371683e6a2c9f": {
-      "source": "guidelines/ADA-2026-S13-older-adults.pdf",
-      "locator": "PDF p. 15",
-      "firstSix": "Call a health care professional imme",
-      "sha256": "c37f32e95b2d9d68def920d09ded50996644a67bfcd2342263a2cb777bf07245"
-    },
-    "question/mcq-94629f7e6cf97aa92786b881/option/3@c0c1468cb2f52cf52ddf2621ea061234ef34070dd249d9b0ffec9ec6b487743d": {
+    "question/mcq-94629f7e6cf97aa92786b881/option/3@99043e07c31efa5eb5c18067bd7bd7dc71f7c247168a53d2340470d3afddda0d": {
       "source": "Hazzard 8e",
       "locator": "p. 669",
       "firstSix": "Orthostatic postprandial and drug-induced hypotension as",
@@ -98358,47 +98382,47 @@
       "firstSix": "However the absence of RBD does",
       "sha256": "bf9a0e9c3c4251e1cf82658dc55cdf2b6a688a2c4691244bdf05468210fd47e8"
     },
-    "question/mcq-9ba43fc5295ca0daa28e5e91/opening@0c36f04676257a7c1a5fe24ae2ee9c153fc9cdb1e9e781beae97b95a17469a5f": {
+    "question/mcq-9ba43fc5295ca0daa28e5e91/opening@a6bd32d68b8f25ea6586355bd34fe7521fd0261869e5603287b61a023db41917": {
       "source": "Hazzard 8e",
       "locator": "p. 1372",
       "firstSix": "Senna generally induces evacuation 8 to",
       "sha256": "dfb885085a318519d580159fd5070f1ece5bb6828cc850df8013936a0a857a14"
     },
-    "question/mcq-9ba43fc5295ca0daa28e5e91/opening@5056845ec70a6c634d64de7dbb5ac697cc3751d047a0b5ac0e2a1900f6f70120": {
+    "question/mcq-9ba43fc5295ca0daa28e5e91/opening@cd69b557a50817012e166974c4329370796a85909d9a8fb6e6b831959fe3ac16": {
       "source": "guidelines/NICE-CG49-faecal-incontinence-recommendations.html",
       "locator": "section: 1.7.6",
       "firstSix": "People with limited mobility who continue",
       "sha256": "b639b62158301a1c3e707d1b5df2a11020e499859e13b621cb3649b5c9349cf3"
     },
-    "question/mcq-9ba43fc5295ca0daa28e5e91/option/0@e1371454fb6f4501294920c0e7c7b3f55b574560b5f4b25876e02901458ba101": {
+    "question/mcq-9ba43fc5295ca0daa28e5e91/option/0@a4e0351a3f29be08115a0a7fab3dd275b4bb5038a94d32a63871fc5604c38ab9": {
       "source": "Hazzard 8e",
       "locator": "p. 1372",
       "firstSix": "Senna generally induces evacuation 8 to",
       "sha256": "dfb885085a318519d580159fd5070f1ece5bb6828cc850df8013936a0a857a14"
     },
-    "question/mcq-9ba43fc5295ca0daa28e5e91/option/1@ca36fecb05e3dd5fe12ba0709015dc1e7dc960ad8a6d1ac64d9fc82d15cc058c": {
+    "question/mcq-9ba43fc5295ca0daa28e5e91/option/1@bbe01d63a24b862b2af137493b2dce59b81b28aac19362c6cf18c2c2a5a8b15c": {
       "source": "Hazzard 8e",
-      "locator": "p. 1376",
-      "firstSix": "Lactulose or the related agent lactitol",
-      "sha256": "61db7ff7ec85589f22004a8df96cb01480ea51bad53786ebbda393b93fbaab6d"
+      "locator": "p. 1372",
+      "firstSix": "Senna generally induces evacuation 8 to",
+      "sha256": "dfb885085a318519d580159fd5070f1ece5bb6828cc850df8013936a0a857a14"
     },
-    "question/mcq-9ba43fc5295ca0daa28e5e91/option/2@98223fd159395d2c325ec975d3dd8608e3baefe1342f2822d74d3b31427a5b9c": {
+    "question/mcq-9ba43fc5295ca0daa28e5e91/option/2@6a8b0fe120a8f9a1483851ebd5308bd14617fff0819a60e780fba080adb4f4a5": {
       "source": "Hazzard 8e",
-      "locator": "p. 1378",
-      "firstSix": "TABLE 87-11 PHARMACOLOGIC TREATMENT OF CONSTIPATION",
-      "sha256": "1f731f3128650f9f4f63202fad25bd6d22e1920d46f7f448f52f6c65857e10e8"
+      "locator": "p. 1372",
+      "firstSix": "Senna generally induces evacuation 8 to",
+      "sha256": "dfb885085a318519d580159fd5070f1ece5bb6828cc850df8013936a0a857a14"
     },
-    "question/mcq-9ba43fc5295ca0daa28e5e91/option/3@41a31947a076ea5df52b006e5f061d2cda9baa1dcabfb3b31aa137c98cce4fbb": {
+    "question/mcq-9ba43fc5295ca0daa28e5e91/option/3@77d21c101f8e7b8b8f05786da5911ed0244eb74e7b458dbd40ad9d2b42168e16": {
       "source": "Hazzard 8e",
-      "locator": "p. 1376",
-      "firstSix": "Some patients with poor mobility or",
-      "sha256": "d0e53980fce88c35e92ca171c1634108fdb831093dc013857dabae24e6584ed9"
+      "locator": "p. 1372",
+      "firstSix": "Senna generally induces evacuation 8 to",
+      "sha256": "dfb885085a318519d580159fd5070f1ece5bb6828cc850df8013936a0a857a14"
     },
-    "question/mcq-9ba43fc5295ca0daa28e5e91/trap@552b7fc10469309d080b2d234b31fd7c06a35dd20db1d547e7d63ebfe294d02b": {
-      "source": "guidelines/NICE-CG49-faecal-incontinence-recommendations.html",
-      "locator": "section: 1.7.6",
-      "firstSix": "People with limited mobility who continue",
-      "sha256": "b639b62158301a1c3e707d1b5df2a11020e499859e13b621cb3649b5c9349cf3"
+    "question/mcq-9ba43fc5295ca0daa28e5e91/trap@d7295e23fd07680d694b243c423181fb285a05d1b279a4906e1589616244f7cb": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1372",
+      "firstSix": "Senna generally induces evacuation 8 to",
+      "sha256": "dfb885085a318519d580159fd5070f1ece5bb6828cc850df8013936a0a857a14"
     },
     "question/mcq-9bfe80e67f293bb875043c76/opening@71dce113f7623b707fe1ed692e332438f58f90733d1be2af0d1a53b80aa26146": {
       "source": "guidelines/PMC12839495-PD-hospital-care-review-fulltext.xml",
@@ -99120,89 +99144,95 @@
       "firstSix": "Poorly controlled diabetes leads to significantly",
       "sha256": "7d5a2d3c42ff94bed757cbbc0bd1ed1562d6e98634da065e51f66e1d048bae32"
     },
-    "question/mcq-a0f55cfbfc37629308eebbb8/opening@0520d3127bdad9d20289b622e1f2a3bacaf832e5711fe6633c97218baf77eae1": {
+    "question/mcq-a0f55cfbfc37629308eebbb8/opening@3b407b989d0fe5c199e1b985bd4639bd5f78ae8bedb7826395818192ef8a1bb4": {
+      "source": "Hazzard 8e",
+      "locator": "p. 824",
+      "firstSix": "In comparison to younger adults older",
+      "sha256": "783bb9ce809921693858de9b1b14c021f1aae367574c49345643b0c179316717"
+    },
+    "question/mcq-a0f55cfbfc37629308eebbb8/opening@773f0e5000ca4335bfa10fad8940c8316dde899359da8e5d189142cbf0cf6fb9": {
+      "source": "guidelines/PMC11812118-Izquierdo-2025-ICFSR-global-consensus-exercise-older-adults-fulltext.xml",
+      "locator": "section: Progressive resistance training",
+      "firstSix": "A minimum of one day of",
+      "sha256": "8b681c2789e6644d9b230035be4feaba49af3461bfdf711f1a8ae5be8d8b4d55"
+    },
+    "question/mcq-a0f55cfbfc37629308eebbb8/option/0@8068ddff937e9338881be9ee672f2226ead81467370541434da3c1ccca5da4c8": {
+      "source": "guidelines/PMC11812118-Izquierdo-2025-ICFSR-global-consensus-exercise-older-adults-fulltext.xml",
+      "locator": "section: Multicomponent training",
+      "firstSix": "Rest 2 min between sets.Training Frequency",
+      "sha256": "dc2c4806f5a37ed92374fb6b148c7f1b7758351096d3812dd517cb2c8cc2dfcc"
+    },
+    "question/mcq-a0f55cfbfc37629308eebbb8/option/1@6a9703a87096d62e30bd1b221cf5352f56338bb3d267ba00ec4abd21702e544e": {
+      "source": "guidelines/PMC11812118-Izquierdo-2025-ICFSR-global-consensus-exercise-older-adults-fulltext.xml",
+      "locator": "section: Progressive resistance training",
+      "firstSix": "Initial training sessions can use weights",
+      "sha256": "2369d3602498d9804d11b2846bbaa5abcb661f67fb358f4314136b426e855392"
+    },
+    "question/mcq-a0f55cfbfc37629308eebbb8/option/2@36471f3b6c01578194ada6c754d554b9facdc571332138201289107f975065a5": {
       "source": "Hazzard 8e",
       "locator": "p. 737",
       "firstSix": "Compliance is key to obtain results",
       "sha256": "afa8c135ee0178fddae08765c66e515e68eac754f585ce4ded5dec841dec0600"
     },
-    "question/mcq-a0f55cfbfc37629308eebbb8/opening@d50908f246daea77a05031339a1b7df2808033c31c0f98b181761565e14e3dfb": {
-      "source": "Hazzard 8e",
-      "locator": "p. 737",
-      "firstSix": "Compliance is key to obtain results",
-      "sha256": "afa8c135ee0178fddae08765c66e515e68eac754f585ce4ded5dec841dec0600"
+    "question/mcq-a0f55cfbfc37629308eebbb8/option/3@7def42a54d5c37c18648212e49722a0212bd4d349c8486d03adddb7977dab5bb": {
+      "source": "guidelines/PMC11812118-Izquierdo-2025-ICFSR-global-consensus-exercise-older-adults-fulltext.xml",
+      "locator": "section: Progressive resistance training",
+      "firstSix": "To maximize musculoskeletal adaptations and time",
+      "sha256": "6e4aed8ff85d6f7cbdbfbf81f41a223a50d7accb519dbc71f338fb8c61755ebf"
     },
-    "question/mcq-a0f55cfbfc37629308eebbb8/option/0@ac6003235d634f7146c8e8b009bc4a2c38682b9821dd10a3ea97ccbd2dda436c": {
-      "source": "Hazzard 8e",
-      "locator": "p. 737",
-      "firstSix": "Ideally exercises should be started under",
-      "sha256": "860a394228b7cd248fde3f0905460cd323ae78dabce855bd69cf8dcb97f861c4"
+    "question/mcq-a0f55cfbfc37629308eebbb8/option/3@f6ec60ba2e863edf38877a17236d21a2557ea1b9ee40e0809486ffb68b6177f3": {
+      "source": "guidelines/PMC11812118-Izquierdo-2025-ICFSR-global-consensus-exercise-older-adults-fulltext.xml",
+      "locator": "section: Progressive resistance training",
+      "firstSix": "A minimum of one day of",
+      "sha256": "8b681c2789e6644d9b230035be4feaba49af3461bfdf711f1a8ae5be8d8b4d55"
     },
-    "question/mcq-a0f55cfbfc37629308eebbb8/option/1@9e9076d4a39e8d8ee955e80d731c3f3f8f16e0b389c79dcdd527a9a1d10d9d66": {
-      "source": "guidelines/PMC12280515-Dent-2018-ICFSR-sarcopenia-guidelines-fulltext.xml",
-      "locator": "section: In patients with sarcopenia, prescription of resistancebased training can be effective to improve muscle strength, skeletal muscle mass and physical function. (Grade: strong recommendation, moderate certainty of evidence)",
-      "firstSix": "Barriers cited to participation were cost",
-      "sha256": "5982719ee10c5366349f03b8d948a29b8431608edf1badbd16315118962829d0"
+    "question/mcq-a0f55cfbfc37629308eebbb8/trap@fa3befb594e25da99074f0caa46fe0935f0e08ba950a0643e118e8d72424830a": {
+      "source": "guidelines/PMC11812118-Izquierdo-2025-ICFSR-global-consensus-exercise-older-adults-fulltext.xml",
+      "locator": "section: Progressive resistance training",
+      "firstSix": "We recognize that delayed onset muscle",
+      "sha256": "fa2c15f228aac8407c3eb15196f5101776f0205d6ac98e0d9eb4276d01857e8e"
     },
-    "question/mcq-a0f55cfbfc37629308eebbb8/option/2@c2901c9c78fbb1be486e1ff3cc883434a8804a35cd5c68bb9704e0c1cf4fec48": {
-      "source": "Hazzard 8e",
-      "locator": "p. 737",
-      "firstSix": "Gradually the patient will be able",
-      "sha256": "7a535e260efb12d185ccca5a8549bf0fe5fb1564bdd96bcee0fac20139048be4"
+    "question/mcq-a132dcb6466e825db60524c4/opening@579f47f1c287772c784e8aa6c8635efe3155b73d5166e4abd959dbadeca423a5": {
+      "source": "guidelines/FDA-label-Relistor-methylnaltrexone-openFDA.json",
+      "locator": "section: dosage_and_administration",
+      "firstSix": "Table 2 Weight-Based Dosing in Moderate",
+      "sha256": "1b6c6760ce047a9b2e78e575a5244d4f5b9dc5ca1426c1c5d20fc7d5438d527c"
     },
-    "question/mcq-a0f55cfbfc37629308eebbb8/option/3@738414429d825cfd238d356477dfc732276e1365355c42fd1093d1267f2682a6": {
-      "source": "guidelines/PMC12280515-Dent-2018-ICFSR-sarcopenia-guidelines-fulltext.xml",
-      "locator": "section: In patients with sarcopenia, prescription of resistancebased training can be effective to improve muscle strength, skeletal muscle mass and physical function. (Grade: strong recommendation, moderate certainty of evidence)",
-      "firstSix": "Notwithstanding this it was judged important",
-      "sha256": "6b8180ffc68ba9a8b37b389e046659bf056c07e20adb47d11683802a91017165"
+    "question/mcq-a132dcb6466e825db60524c4/opening@f87fb35577a50d7c05283195c584e77ea9e821da53dc1041f576af6f7ad2c442": {
+      "source": "guidelines/FDA-label-Relistor-methylnaltrexone-openFDA.json",
+      "locator": "section: dosage_and_administration",
+      "firstSix": "2.4 Dosage in Patients with Renal",
+      "sha256": "dcc5158a0ad6cbf3ff3109b94e7c43db71737ce810d4fb1572414db92094a35d"
     },
-    "question/mcq-a0f55cfbfc37629308eebbb8/trap@ee685fd19249d94fcc7c0d046ba5300aac153667499b558746b685a0c1c4a7fe": {
-      "source": "Hazzard 8e",
-      "locator": "p. 737",
-      "firstSix": "Compliance is key to obtain results",
-      "sha256": "afa8c135ee0178fddae08765c66e515e68eac754f585ce4ded5dec841dec0600"
+    "question/mcq-a132dcb6466e825db60524c4/option/0@3da73a3798034c32a422a56414829f72bccd853bd74d8bb93200ada57450f666": {
+      "source": "guidelines/FDA-label-Relistor-methylnaltrexone-openFDA.json",
+      "locator": "section: dosage_and_administration",
+      "firstSix": "Table 2 Weight-Based Dosing in Moderate",
+      "sha256": "1b6c6760ce047a9b2e78e575a5244d4f5b9dc5ca1426c1c5d20fc7d5438d527c"
     },
-    "question/mcq-a132dcb6466e825db60524c4/opening@b3bd22e9ac6aea4284152620f81e0a3722ff83dd0849c7009f79ebe440b9d8c8": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1378",
-      "firstSix": "TABLE 87-11 PHARMACOLOGIC TREATMENT OF CONSTIPATION",
-      "sha256": "1f731f3128650f9f4f63202fad25bd6d22e1920d46f7f448f52f6c65857e10e8"
+    "question/mcq-a132dcb6466e825db60524c4/option/1@9d974fa39945f95b38761481e553386b4ab617849f262c2a123ffb68d5b0babc": {
+      "source": "guidelines/FDA-label-Relistor-methylnaltrexone-openFDA.json",
+      "locator": "section: dosage_and_administration",
+      "firstSix": "Table 2 Weight-Based Dosing in Moderate",
+      "sha256": "1b6c6760ce047a9b2e78e575a5244d4f5b9dc5ca1426c1c5d20fc7d5438d527c"
     },
-    "question/mcq-a132dcb6466e825db60524c4/opening@cc49f777796adce84083a994af78af5871abf5f1a925e04fad2a6a97b669bd2b": {
-      "source": "guidelines/NICE-CG140-strong-opioids-palliative-recommendations.html",
-      "locator": "section: 1.1.18",
-      "firstSix": "Prescribe laxative treatment to be taken",
-      "sha256": "daa5c8923176474604231d65078cc79ae8781668c735ba46cc6a8b40972acafd"
+    "question/mcq-a132dcb6466e825db60524c4/option/2@09003e98edbcf328b315a6133d56dae26fa1d010763ea473dd1ea5c82ca472fe": {
+      "source": "guidelines/FDA-label-Relistor-methylnaltrexone-openFDA.json",
+      "locator": "section: dosage_and_administration",
+      "firstSix": "Table 1 Weight-Based Dosing of RELISTOR",
+      "sha256": "a2a375aeb66657bc81d5683a36db9597b0494953bf9d10e8a98b7bdd317ac7e3"
     },
-    "question/mcq-a132dcb6466e825db60524c4/option/0@a78914b01b7bf11db88197ac614226ed9425ffb6e710dde220e85cfc70c8eaa0": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1369",
-      "firstSix": "Patients who require laxative treatment for",
-      "sha256": "97a8d77e27202d082418d1f169a305cd8811167750c75ff2e49c5eb136e1d610"
+    "question/mcq-a132dcb6466e825db60524c4/option/3@bb636abfdc81de896cdbad31e0920c9cc07e3f05c06ab519018200ddb7a3a3f7": {
+      "source": "guidelines/FDA-label-Relistor-methylnaltrexone-openFDA.json",
+      "locator": "section: dosage_and_administration",
+      "firstSix": "Table 2 Weight-Based Dosing in Moderate",
+      "sha256": "1b6c6760ce047a9b2e78e575a5244d4f5b9dc5ca1426c1c5d20fc7d5438d527c"
     },
-    "question/mcq-a132dcb6466e825db60524c4/option/1@5d5dc4720a0dd9238a153125c61a18f8c594f88920c8a4bc920b044f0dddc737": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1379",
-      "firstSix": "If the bulking agent is not",
-      "sha256": "311d0ab63af71d5b2b98b6aa4923446ffa1784099a075ea6f456177b17e629aa"
-    },
-    "question/mcq-a132dcb6466e825db60524c4/option/2@8099eaf2919a45a9a573d3ea9149752bdfccb9285d1aa1bf2dffac8e524dbd9e": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1376",
-      "firstSix": "Some patients with poor mobility or",
-      "sha256": "d0e53980fce88c35e92ca171c1634108fdb831093dc013857dabae24e6584ed9"
-    },
-    "question/mcq-a132dcb6466e825db60524c4/option/3@7e9367e4c119e236ce746d936facfcc23593cc0c5912236efe4c884c6d393eda": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1377",
-      "firstSix": "Although research data are lacking clinically",
-      "sha256": "d0cebe1475df8e56a0d6024f9d061f352ecadb13417c5533d20e91ecbee21087"
-    },
-    "question/mcq-a132dcb6466e825db60524c4/trap@3f01dc1c4a01e1b0c9ffabd791a675815a9852c6d4bee58182631d3e6a9bc7f1": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1376",
-      "firstSix": "Some patients with poor mobility or",
-      "sha256": "d0e53980fce88c35e92ca171c1634108fdb831093dc013857dabae24e6584ed9"
+    "question/mcq-a132dcb6466e825db60524c4/trap@842d9726decc2d29841e64f4264c7f9777ee51789fee3d7c864e3fb4e8780fe7": {
+      "source": "guidelines/FDA-label-Relistor-methylnaltrexone-openFDA.json",
+      "locator": "section: dosage_and_administration",
+      "firstSix": "2.4 Dosage in Patients with Renal",
+      "sha256": "dcc5158a0ad6cbf3ff3109b94e7c43db71737ce810d4fb1572414db92094a35d"
     },
     "question/mcq-a1d9848c4b75328485f810e5/opening@7ba78bd9ff75b6b574a6545056b279fff935bc42fb3e8ca95053e89eed1276d6": {
       "source": "Hazzard 8e",
@@ -99408,53 +99438,53 @@
       "firstSix": "Second the rapid irregular ventricular rate",
       "sha256": "b818d61573dc1fe1e57907c52cd4a33035ad7839ba3a0deba1fb7688ee04e7c1"
     },
-    "question/mcq-a68de385a542f021e5f4093e/opening@81be70e64016e6c1c803adff27cc53d7b9fc275d5662592911687647d8293cdf": {
+    "question/mcq-a68de385a542f021e5f4093e/opening@9a3a7afe62861665a7cbbdb5967197091468c5303cac8cff0c8adfb9c4f2b198": {
       "source": "Hazzard 8e",
-      "locator": "p. 620",
-      "firstSix": "However given the increasing prevalence of",
-      "sha256": "831a4d5205e6a6831ce38ad575669ed9fa265f4de379d6249762491091572bf3"
+      "locator": "p. 735",
+      "firstSix": "It has the advantage that bone",
+      "sha256": "63355f84f50a7d27e0fd2b49498daf6e417443588a023c8dc1933435396faeb9"
     },
-    "question/mcq-a68de385a542f021e5f4093e/opening@e4e0da44de6e062c6e43946e5ecf6d823a78922e27a9264f1e8709470c7f2a98": {
+    "question/mcq-a68de385a542f021e5f4093e/opening@aa5c3fde8f523cbef40a813ac18afe28c7d1caf97d5c67c8338fae93f9af7854": {
+      "source": "guidelines/PMC6322506-EWGSOP2-2019-sarcopenia-definition-AgeAgeing-fulltext.xml",
+      "locator": "section: Defining cut-off points for sarcopenia tests",
+      "firstSix": "Table 3.EWGSOP2 sarcopenia cut-off pointsTestCut-off points",
+      "sha256": "bdc4bcbd27e4562702cc5508b88c6f112dc9e576c37e3ef26e8f704d822115f6"
+    },
+    "question/mcq-a68de385a542f021e5f4093e/option/0@3e479fae2bfc043086da1ea832953825c044938324272ecf53b0afeac769d82a": {
+      "source": "Hazzard 8e",
+      "locator": "p. 735",
+      "firstSix": "BIA is useful as a bedside",
+      "sha256": "656581046609df497c1fe0fdfdbe18f5acb99941d194b8b50845c17bd1ad25ef"
+    },
+    "question/mcq-a68de385a542f021e5f4093e/option/1@40b4af969750fca56f2c3e77c452e4d07f5bbc457af350ed368ec69b94991071": {
       "source": "Hazzard 8e",
       "locator": "p. 735",
       "firstSix": "Usually appendicular lean mass skeletal muscle",
       "sha256": "beae9d174dad3501dea1c71a0ff8f4a46701e26f47260e7bdf3698f5720f784c"
     },
-    "question/mcq-a68de385a542f021e5f4093e/option/0@370b0932bdf92935a71f37b97addda33b1e56a29c452990c6a5e559216ae2f72": {
-      "source": "guidelines/PMC6322506-EWGSOP2-2019-sarcopenia-definition-AgeAgeing-fulltext.xml",
-      "locator": "section: Muscle strength",
-      "firstSix": "The chair stand test also called",
-      "sha256": "412969b85c5e76186f906c2707ab8e5e67c83b7c7ee7db107a11da2e8fa9ed1c"
+    "question/mcq-a68de385a542f021e5f4093e/option/1@e1e5bfd2185db050e64357558a4e42d7719d2d7005a443a9ac481e514718e245": {
+      "source": "Hazzard 8e",
+      "locator": "p. 734",
+      "firstSix": "Osteoporosis and sarcopenia frequently coexist and",
+      "sha256": "e07da78ce456b53b792db7ae604bc0d9489cbefeb08a415a5ef1a4ebd33f74c9"
     },
-    "question/mcq-a68de385a542f021e5f4093e/option/1@e0a19af074f9339e1ef8d0eaf20d1bf7271be2f5a65a1a471df601afc41fbe57": {
+    "question/mcq-a68de385a542f021e5f4093e/option/2@f0ff3c1f94807b05342791e46292273feb529b2471fd51b411fffe91cfc62078": {
       "source": "Hazzard 8e",
       "locator": "p. 735",
-      "firstSix": "The most widely used methods to",
-      "sha256": "94a6790750ec892fa779fee5eeae6fe277ba82e1548212a319703014baec73d1"
+      "firstSix": "As such images are obtained routinely",
+      "sha256": "bce1288b6f592181d30bf9b3f3a21b532e153a15dbe9f0385239f03b1a4ab158"
     },
-    "question/mcq-a68de385a542f021e5f4093e/option/2@5fea66d0c02e3dee67d39799274133a88174ffcbad0cf78ea98881dcdc865bd1": {
+    "question/mcq-a68de385a542f021e5f4093e/option/3@e8ad6878ba8bc21b064e08c3483c771a84aad61e6ca40af84d5825feb03ebb37": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1591",
+      "firstSix": "Imaging of the Skeletal Muscles Magnetic",
+      "sha256": "b159093ace69cc48d0e31c4824bd4ec316f4b7ea35bc9a059a7d0f197a9496ad"
+    },
+    "question/mcq-a68de385a542f021e5f4093e/trap@1924476ff0f6a586be3b7b175c054fd4348d0e4d34a936b60ba8445157aadaa0": {
       "source": "Hazzard 8e",
       "locator": "p. 735",
-      "firstSix": "There is no agreement yet on",
-      "sha256": "dd5b0cbb463f5aaf3ed20fb4df07e2b0491c16a2283c3e578a1e42d95e41589e"
-    },
-    "question/mcq-a68de385a542f021e5f4093e/option/3@35a3d3293768fffff08695cab57aa5750e764053053df1e0d1d3e7f2666e58a5": {
-      "source": "Hazzard 8e",
-      "locator": "p. 619",
-      "firstSix": "In particular the phenotype of frailty",
-      "sha256": "f9bef6b6a3e799cd51cc840325b72226a2254c6d375ed3701bb524fff97c5224"
-    },
-    "question/mcq-a68de385a542f021e5f4093e/trap@ab624a799954cf42bec8d15c487c079ce5136830606db38fcb7f9928944b2601": {
-      "source": "Hazzard 8e",
-      "locator": "p. 620",
-      "firstSix": "However given the increasing prevalence of",
-      "sha256": "831a4d5205e6a6831ce38ad575669ed9fa265f4de379d6249762491091572bf3"
-    },
-    "question/mcq-a6c57fcadb249c4088bc78de/opening@14e0d2d758adbee7634a7e83a828cffbd8a11bd5b611df8d4856fd0a90a9e1b6": {
-      "source": "guidelines/PMC10186802-WSES-2023-sigmoid-volvulus-consensus-fulltext.xml",
-      "locator": "section: Recommendations",
-      "firstSix": "Recommendation 2 Diagnostic imaging for sigmoid",
-      "sha256": "99ccf6904d0b59cd03072785164677b07d8518229d78d443c37c45b5a1f6915a"
+      "firstSix": "It has the advantage that bone",
+      "sha256": "63355f84f50a7d27e0fd2b49498daf6e417443588a023c8dc1933435396faeb9"
     },
     "question/mcq-a6c57fcadb249c4088bc78de/opening@80778d3540a784c59d45dac07e96cbc3a8f52d03240998b3eedaab8684ba363d": {
       "source": "Hazzard 8e",
@@ -99462,29 +99492,35 @@
       "firstSix": "More likely in constipated patients with",
       "sha256": "45940b3b6ee9580ee13a55b36c29ea91e72b066fecf9e951af5d95e4cad912d3"
     },
-    "question/mcq-a6c57fcadb249c4088bc78de/option/0@5cc8e146aa561a2f2915f0b5f3571158f6a9c27f8539069e2f5cbc2978274fea": {
+    "question/mcq-a6c57fcadb249c4088bc78de/opening@ccf77ea13d538d43089296fd3046a385f854d2b49e6164bf41bcae2ff9b5efc3": {
+      "source": "guidelines/PMC10186802-WSES-2023-sigmoid-volvulus-consensus-fulltext.xml",
+      "locator": "section: Recommendations",
+      "firstSix": "The classic finding is that of",
+      "sha256": "05e93360611cb8b771271e0e6527f8f952a61ee3e664383e85a8a0aa634b24d2"
+    },
+    "question/mcq-a6c57fcadb249c4088bc78de/option/0@b28ff3646b82f219d90c16c948c7d79edc00106bf00eb6b5ffed58e959e5348a": {
+      "source": "guidelines/PMC10186802-WSES-2023-sigmoid-volvulus-consensus-fulltext.xml",
+      "locator": "section: Recommendations",
+      "firstSix": "The classic finding is that of",
+      "sha256": "05e93360611cb8b771271e0e6527f8f952a61ee3e664383e85a8a0aa634b24d2"
+    },
+    "question/mcq-a6c57fcadb249c4088bc78de/option/1@e4828441ae84306ffa41d9ab7e29e754a102f49ba3a7946bf28f41444891d6db": {
       "source": "Hazzard 8e",
       "locator": "p. 1362",
       "firstSix": "It presents with abdominal distension and",
       "sha256": "67d6e78d7c3fbef5cd27d56282d1ce42f89a60e593e1cbf07c043e7bf0326b8c"
     },
-    "question/mcq-a6c57fcadb249c4088bc78de/option/1@861a7eb148609fb92d2c2136ed0f1df9a465fe925002a2ae0d0bd734e224c32d": {
+    "question/mcq-a6c57fcadb249c4088bc78de/option/2@2d5cae69c5ee82b1885f891f39b7432e208ac39cda4f5fedf60853d916a71bdb": {
       "source": "Hazzard 8e",
       "locator": "p. 1362",
       "firstSix": "A plain abdominal radiograph will show",
       "sha256": "bec8efbc14e35de0274ead472b715a85d88bdf3694f334882e0333ec258ddaa3"
     },
-    "question/mcq-a6c57fcadb249c4088bc78de/option/2@9cdb8ae2d8d70b5fca740abc217e1b4e2686c54a6c11822fb49a282c77ad8826": {
+    "question/mcq-a6c57fcadb249c4088bc78de/option/3@71c1b1f1d3a49475d3bebc3759e1334ba91d2f914b0e9b849fd545089a2f8809": {
       "source": "guidelines/PMC10186802-WSES-2023-sigmoid-volvulus-consensus-fulltext.xml",
       "locator": "section: Recommendations",
       "firstSix": "Other diagnoses that can mimic the",
       "sha256": "d94a8944d02f0a3d2c048bd31242954d16504a5a9ab5736946eee825df130c42"
-    },
-    "question/mcq-a6c57fcadb249c4088bc78de/option/3@c61b59b845bac901a5efd1bb895b25a126e835d0da8890c5925531472987a4d7": {
-      "source": "guidelines/PMC10186802-WSES-2023-sigmoid-volvulus-consensus-fulltext.xml",
-      "locator": "section: Recommendations",
-      "firstSix": "The classic finding is that of",
-      "sha256": "05e93360611cb8b771271e0e6527f8f952a61ee3e664383e85a8a0aa634b24d2"
     },
     "question/mcq-a6c57fcadb249c4088bc78de/trap@ecc8fc5fa669cc8c8406c60563294613c70830ac62517630abc625b632e3c15f": {
       "source": "Hazzard 8e",
@@ -99750,43 +99786,43 @@
       "firstSix": "For patients with symptomatic NYHA class",
       "sha256": "9418b19861b055c63f91b892f433e601c8f58f2ce674dce9cc4677d9e48377c9"
     },
-    "question/mcq-ac463d5cca925f4ddacb4509/opening@a0fadd910743ba3ffab0f423cfb6e94d9487beb09df25f8121c2c8072b53d3c0": {
+    "question/mcq-ac463d5cca925f4ddacb4509/opening@0648f35c76481e0e94b9ef288843ee693c156781c6d8a7ae1f20b7a82e72d88f": {
       "source": "Hazzard 8e",
       "locator": "p. 662",
       "firstSix": "When sleep efficiency has reached 80",
       "sha256": "85eeea474b04e60f8ff9eff77662e61600ac4066250c316014446ef58ecc9164"
     },
-    "question/mcq-ac463d5cca925f4ddacb4509/option/0@2640eef4f1025b3f8f1d8ea935bcd74c0e585d14d4dd277e5ac60dad08c940da": {
+    "question/mcq-ac463d5cca925f4ddacb4509/option/0@0721bc09fc8f3eb6898f12975ba8194125b4e8a0d29d5e2da04aeb4a15df337a": {
       "source": "Hazzard 8e",
       "locator": "p. 662",
       "firstSix": "This procedure should be repeated until",
       "sha256": "cb4474bbba9765083ac2be5bd2f01db2d422f05f2732ee31b1545ab4d78f5669"
     },
-    "question/mcq-ac463d5cca925f4ddacb4509/option/1@8be3468af205c4736ac6547179863c1707554e19409cdb2df40b0b02b891ca77": {
+    "question/mcq-ac463d5cca925f4ddacb4509/option/1@35711424db440040fe1423ec61046b8de4818ac730b1e8066c43d801b9fc4656": {
       "source": "Hazzard 8e",
       "locator": "p. 662",
       "firstSix": "When sleep efficiency has reached 80",
       "sha256": "85eeea474b04e60f8ff9eff77662e61600ac4066250c316014446ef58ecc9164"
     },
-    "question/mcq-ac463d5cca925f4ddacb4509/option/2@1cefde1e3873563f31d010aae5171b67f5a4bba59cde3d1f3e27e733e9d22ece": {
+    "question/mcq-ac463d5cca925f4ddacb4509/option/2@ad4b53663afebdaded62c93fefdc5e3a31af089b8e99e97be947dae9d46160cd": {
       "source": "Hazzard 8e",
       "locator": "p. 662",
-      "firstSix": "Once the patient has significantly consolidated",
-      "sha256": "01d7c8198aece8f56e20b8b741b6b9e4a2dcfe6a8d040fc7ce3079bc4893b48e"
+      "firstSix": "When sleep efficiency has reached 80",
+      "sha256": "85eeea474b04e60f8ff9eff77662e61600ac4066250c316014446ef58ecc9164"
     },
-    "question/mcq-ac463d5cca925f4ddacb4509/option/3@9671245e72a18ca452b621d85cd7627867bdad4580c417244cc5fccd5e379ea1": {
-      "source": "Hazzard 8e",
-      "locator": "p. 662",
-      "firstSix": "The amount of time the patient",
-      "sha256": "cf1f08356c5cb6f34da49310be97baf9c372d3500a43d6f4e23e26ad9baf0955"
-    },
-    "question/mcq-ac463d5cca925f4ddacb4509/option/3@ea1f0041cd3935e83ff3223509692d0c10e3e33629d1eabdec0ace92a63dd9b8": {
+    "question/mcq-ac463d5cca925f4ddacb4509/option/3@163c187e5b0ad1aceb0513199e4f93ffc73728a36de9e28b479a1da684323c8b": {
       "source": "Hazzard 8e",
       "locator": "p. 662",
       "firstSix": "The amount of time the patient",
       "sha256": "cf1f08356c5cb6f34da49310be97baf9c372d3500a43d6f4e23e26ad9baf0955"
     },
-    "question/mcq-ac463d5cca925f4ddacb4509/trap@88c40b71fff4a5468dc4fac849be816a4050cfa58cfe157ddf6e4198a798ce28": {
+    "question/mcq-ac463d5cca925f4ddacb4509/option/3@b8c0109390b3d675aacbe67aaefe9faea619de0cd899bec7ce7e72546fcb53c3": {
+      "source": "Hazzard 8e",
+      "locator": "p. 662",
+      "firstSix": "The amount of time the patient",
+      "sha256": "cf1f08356c5cb6f34da49310be97baf9c372d3500a43d6f4e23e26ad9baf0955"
+    },
+    "question/mcq-ac463d5cca925f4ddacb4509/trap@20877d8b238e4906d8758c774c03271323744f316e5deb5f44e6083be1c13d40": {
       "source": "Hazzard 8e",
       "locator": "p. 662",
       "firstSix": "The amount of time the patient",
@@ -100338,47 +100374,77 @@
       "firstSix": "On the other hand clinicians should",
       "sha256": "6b9dac28115230d84594a6dab0a70cc3f87119f535262513feefc63a273c9979"
     },
-    "question/mcq-b483cc3cc1bc7c2cc97acf7c/opening@87da0bf39e29024c9fc3cf13294196cb8df957691adaa1d7099684e2dc09f55b": {
+    "question/mcq-b483cc3cc1bc7c2cc97acf7c/key-note@0ab6c7c9791c0f7d3cbb8d537e35ba6d97d996550ad1da2578b61c43a86b304b": {
       "source": "Hazzard 8e",
-      "locator": "p. 737",
-      "firstSix": "The minimum expected time to obtain",
-      "sha256": "5498c0127cfc83457cf04711f42b4fd598b022dbf2432b8bbc3e3bf88cf630e8"
+      "locator": "p. 1578",
+      "firstSix": "Hypoglycemia",
+      "sha256": "7cb7d6a40a6cc3de445b68002c01916eed3fc212acd63296230f05b3a342fbba"
     },
-    "question/mcq-b483cc3cc1bc7c2cc97acf7c/opening@b0a756c6081115208bc121e9de5734f566bd9d15179b92d06c5ab33233e91660": {
+    "question/mcq-b483cc3cc1bc7c2cc97acf7c/key-note@37d137f89a46f60089ff181db9fabc58c2113ceb93c6b1ec4a516868663e6819": {
       "source": "Hazzard 8e",
-      "locator": "p. 737",
-      "firstSix": "The minimum expected time to obtain",
-      "sha256": "5498c0127cfc83457cf04711f42b4fd598b022dbf2432b8bbc3e3bf88cf630e8"
+      "locator": "p. 1576",
+      "firstSix": "Note that among the 12 classes",
+      "sha256": "b7d50e5043b7dfe6ee49294e1ee1c1330fdc71757c10a14d5e58a03398ec90ac"
     },
-    "question/mcq-b483cc3cc1bc7c2cc97acf7c/option/0@e53aa35f9fb41302e1e14c55c3b72969bcb848f329769458efa166a1df40bd9e": {
-      "source": "Hazzard 8e",
-      "locator": "p. 737",
-      "firstSix": "The minimum expected time to obtain",
-      "sha256": "5498c0127cfc83457cf04711f42b4fd598b022dbf2432b8bbc3e3bf88cf630e8"
+    "question/mcq-b483cc3cc1bc7c2cc97acf7c/key-note@9fdd80e777819937f4e811bcc9d7550a416f98e107e7a512e8f7ba7bcf70cd77": {
+      "source": "guidelines/ADA-2026-S13-older-adults.pdf",
+      "locator": "PDF p. 9",
+      "firstSix": "B 13.14a Deintensify hypoglycemiacausing medications e.g",
+      "sha256": "d1d4eb75eb5e33508e069f9bf295d21cda1450c9d25f04d8ae44a9a310f5da8d"
     },
-    "question/mcq-b483cc3cc1bc7c2cc97acf7c/option/1@b9c215986206e6c351769a673b67d63a97379c095f54914fc7707ecf92c67ca2": {
+    "question/mcq-b483cc3cc1bc7c2cc97acf7c/opening@3c475a4c87b9dcf6a8ecb0065a7ec1e28fa807df067a1cd4f45aaa3334e3a30d": {
       "source": "Hazzard 8e",
-      "locator": "p. 737",
-      "firstSix": "To treat sarcopenia both lower and",
-      "sha256": "5e54b9d59c3616595d6f705bcfc92573e981b1fb67ca76ecd8dff8deeb5f0f28"
+      "locator": "p. 824",
+      "firstSix": "Because increased activity typically has a",
+      "sha256": "b6a2aa73c2732f81fa8ffa629363f5bd6f1c29176ef037c193f8655e1546da5e"
     },
-    "question/mcq-b483cc3cc1bc7c2cc97acf7c/option/2@ff1f8ea6204a7719827a7e034d5bbe430b06b26877dbec83c8d1a448567c748d": {
-      "source": "Hazzard 8e",
-      "locator": "p. 737",
-      "firstSix": "Ideally exercises should be started under",
-      "sha256": "860a394228b7cd248fde3f0905460cd323ae78dabce855bd69cf8dcb97f861c4"
+    "question/mcq-b483cc3cc1bc7c2cc97acf7c/opening@4f0e1ac2eb447ee8345150cfd4b21bb6b967dc166aae7e8f603c49dc82d3b2d7": {
+      "source": "guidelines/ADA-2026-S6-glycemic-goals-hypoglycemia-crises.pdf",
+      "locator": "PDF p. 8",
+      "firstSix": "Because many people with diabe tes",
+      "sha256": "e0d898bb7fe5b851f294fa81fe10f3ad567902690a70578097d6fad136d75862"
     },
-    "question/mcq-b483cc3cc1bc7c2cc97acf7c/option/3@77d413559f1f40b0b8a2ecb91cb2d641dfcbff77cd5bf6de1b811aa848f823a0": {
-      "source": "Hazzard 8e",
-      "locator": "p. 737",
-      "firstSix": "Since physical exercise increases energy needs",
-      "sha256": "221c14b5bc2b5fa54c24bb7a8c7ac32df0b344194086d1d4e41617d123cafd84"
+    "question/mcq-b483cc3cc1bc7c2cc97acf7c/option/0@56ac07fe467aedd1546fe2c9f2bdb4dc3b6a62e9ca3bdefbe32b6dd2f84ba188": {
+      "source": "guidelines/ADA-2026-S13-older-adults.pdf",
+      "locator": "PDF p. 9",
+      "firstSix": "B 13.14a Deintensify hypoglycemiacausing medications e.g",
+      "sha256": "d1d4eb75eb5e33508e069f9bf295d21cda1450c9d25f04d8ae44a9a310f5da8d"
     },
-    "question/mcq-b483cc3cc1bc7c2cc97acf7c/trap@b25dcc1259e2a2a5c880224a740e221efaa220172abd1db87a615a839358dd5e": {
+    "question/mcq-b483cc3cc1bc7c2cc97acf7c/option/0@88ee7c6c69575403e84889dc2d7ec1f6de476bf0740e807bb0e22d767c430f50": {
       "source": "Hazzard 8e",
-      "locator": "p. 737",
-      "firstSix": "The minimum expected time to obtain",
-      "sha256": "5498c0127cfc83457cf04711f42b4fd598b022dbf2432b8bbc3e3bf88cf630e8"
+      "locator": "p. 1580",
+      "firstSix": "Both repaglinide and nateglinide act directly",
+      "sha256": "4a829b5ffa1a010782e6813a2b317417f207209bf5a3b64d72882c97262e66e0"
+    },
+    "question/mcq-b483cc3cc1bc7c2cc97acf7c/option/1@03e716ee74790abe977b77839c9fe4d4ff6d2dac60d195d6afb400cb5d17dcbd": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1576",
+      "firstSix": "Metformin rarely causes hypoglycemia when used",
+      "sha256": "f2768e05fc6110208d5f84ea712172da5fbf749b475f87819067e8e6119f613e"
+    },
+    "question/mcq-b483cc3cc1bc7c2cc97acf7c/option/1@97b3ab0de1ac99bbf5a6bcc7080e4ad3b3d9160bb2a837aa567f75d0024cfc8d": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1576",
+      "firstSix": "The most common side effect of",
+      "sha256": "709104c8923a93e17bce2264b80b8724c6b129c35d684e2b49bcc13f26161cc0"
+    },
+    "question/mcq-b483cc3cc1bc7c2cc97acf7c/option/2@68423a197db684eab4ac639aebc53c4f5b75bc1acc3c121ae31de9488dd283ee": {
+      "source": "Hazzard 8e",
+      "locator": "p. 824",
+      "firstSix": "In comparison to younger adults older",
+      "sha256": "783bb9ce809921693858de9b1b14c021f1aae367574c49345643b0c179316717"
+    },
+    "question/mcq-b483cc3cc1bc7c2cc97acf7c/option/3@4e6eef51b2043b5e85b96d6f4ea8f59ebf06a5e23aa11db772c04722dffa5ea5": {
+      "source": "Hazzard 8e",
+      "locator": "p. 824",
+      "firstSix": "For the majority of older adults",
+      "sha256": "bf65585a016d6cb259b2f0fb1f37661984f06178fecf022db53935928ea669f8"
+    },
+    "question/mcq-b483cc3cc1bc7c2cc97acf7c/trap@d4942a0f162a188b78e456d6ac2b17247eef18e57cb7fa218e3ccdfbec882d50": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1576",
+      "firstSix": "Metformin rarely causes hypoglycemia when used",
+      "sha256": "f2768e05fc6110208d5f84ea712172da5fbf749b475f87819067e8e6119f613e"
     },
     "question/mcq-b56f19ef88408264db8b55ee/opening@0ce22e57e067d27089b539c5e6224f7ea1f09ee5d7771a9e49ed085e93642773": {
       "source": "guidelines/AHA-ACC-HFSA-2022-heart-failure-guideline-Heidenreich-fulltext.pdf",
@@ -100818,47 +100884,47 @@
       "firstSix": "7 Severely Frail Completely dependent for",
       "sha256": "e89faa41b02b251195896b324a8e0406b762296469d3dc34bf18f0a32711f630"
     },
-    "question/mcq-b908f69d4209b7df1626ff41/opening@36e7e52fa7a8c2f40a87ed9b292a001303e3982b317cc6a9e669c2ca2d25f263": {
-      "source": "guidelines/PMC11812118-Izquierdo-2025-ICFSR-global-consensus-exercise-older-adults-fulltext.xml",
-      "locator": "section: Principles of exercise prescription for older individuals with mobility challenges",
-      "firstSix": "Finally endurance training should be incorporated",
-      "sha256": "f4ae0175a6d071cc3378c2b59f0d71795e77937e5a6f9d33b87e55d2b7be3b6b"
-    },
-    "question/mcq-b908f69d4209b7df1626ff41/opening@7f42b1f74529eb2bfb58aa985ff6f95c9ba2e5a82d4a8cc6605cf54bb2912faf": {
+    "question/mcq-b908f69d4209b7df1626ff41/opening@4fc691526401e4549b14c735131e9853fc05748b9bf77b67fe95d43be6aae596": {
       "source": "guidelines/ADA-2026-S13-older-adults.pdf",
-      "locator": "PDF p. 9",
-      "firstSix": "The goal of these programs is",
-      "sha256": "61818e56d311a65ecbe036b6ec45782563d5652252a66ae8d98899dbab873de5"
+      "locator": "PDF p. 8",
+      "firstSix": "Individual preference 8.0 64 mmol/mol TIR",
+      "sha256": "5a180f01596a07f5b3de883f309b8a6457ee46756393602b43fc0ebcc323be9b"
     },
-    "question/mcq-b908f69d4209b7df1626ff41/option/0@7f1e3929b94453206e7f9fb479a251d126c33d8e8795b417682d967a26fc0430": {
-      "source": "guidelines/PMC11812118-Izquierdo-2025-ICFSR-global-consensus-exercise-older-adults-fulltext.xml",
-      "locator": "section: Principles of exercise prescription for older individuals with mobility challenges",
-      "firstSix": "Finally endurance training should be incorporated",
-      "sha256": "f4ae0175a6d071cc3378c2b59f0d71795e77937e5a6f9d33b87e55d2b7be3b6b"
-    },
-    "question/mcq-b908f69d4209b7df1626ff41/option/1@48dc54479cd16ffa26db94ddce599c31aa0ef98f8641b5e2882269444cb76310": {
-      "source": "guidelines/PMC11812118-Izquierdo-2025-ICFSR-global-consensus-exercise-older-adults-fulltext.xml",
-      "locator": "section: Principles of exercise prescription for older individuals with mobility challenges",
-      "firstSix": "Therefore exercises that enhance strength should",
-      "sha256": "32df5bebbe9fa734ece5690e5f499a7f80136b097aa54b69619f854c59f75b41"
-    },
-    "question/mcq-b908f69d4209b7df1626ff41/option/2@ad7fa58c34cc7bd9e1d83ff6d8369e906bfcdc34809287e204990272f14a6a77": {
+    "question/mcq-b908f69d4209b7df1626ff41/opening@7dbd5fbd0dbcac0e58bdc58d4fc90617e400edb01b981632d86347eb88e153e7": {
       "source": "guidelines/ADA-2026-S13-older-adults.pdf",
-      "locator": "PDF p. 9",
-      "firstSix": "For nonfrail older adults with type",
-      "sha256": "3a2836cd5c9fa278fbbb7c64405e8372d407a4990f6e42b84326673c8acec12e"
+      "locator": "PDF p. 8",
+      "firstSix": "Table 13.2 Framework for considering treatment",
+      "sha256": "9fa2c3b755926517a2f9ce331f1c5a0120e1e6c3b9af357e28028d9b28bf5500"
     },
-    "question/mcq-b908f69d4209b7df1626ff41/option/3@361ceaa6dafe5d3bc17a0f4115f0002d76805a2a07be82c627c632b27084edf5": {
+    "question/mcq-b908f69d4209b7df1626ff41/option/0@d359dba72cdf05d93e053c329af425d4d49e8eada0509eff885684e1e2e13cdd": {
       "source": "guidelines/ADA-2026-S13-older-adults.pdf",
-      "locator": "PDF p. 6",
-      "firstSix": "Selection of glycemic goals should be",
-      "sha256": "387de9195762c83b8e3f65f92d8cc027a13a9c5b42282521c8ec5bcf5705d8c6"
+      "locator": "PDF p. 8",
+      "firstSix": "Individual preference 8.0 64 mmol/mol TIR",
+      "sha256": "5a180f01596a07f5b3de883f309b8a6457ee46756393602b43fc0ebcc323be9b"
     },
-    "question/mcq-b908f69d4209b7df1626ff41/trap@a6f940f16833743a71047d31ed851a99b0e63ba53a08b414beab76329955ab8a": {
-      "source": "guidelines/PMC11812118-Izquierdo-2025-ICFSR-global-consensus-exercise-older-adults-fulltext.xml",
-      "locator": "section: Principles of exercise prescription for older individuals with mobility challenges",
-      "firstSix": "Therefore exercises that enhance strength should",
-      "sha256": "32df5bebbe9fa734ece5690e5f499a7f80136b097aa54b69619f854c59f75b41"
+    "question/mcq-b908f69d4209b7df1626ff41/option/1@63504958f17018a3fe7ffe0d13f0e157f738f34c533b1f779819a5053dfbb27d": {
+      "source": "guidelines/ADA-2026-S13-older-adults.pdf",
+      "locator": "PDF p. 8",
+      "firstSix": "Individual preference 8.0 64 mmol/mol TIR",
+      "sha256": "5a180f01596a07f5b3de883f309b8a6457ee46756393602b43fc0ebcc323be9b"
+    },
+    "question/mcq-b908f69d4209b7df1626ff41/option/2@585eba5dfd5f0340c02195152f18d1017ca3005f9763b5bfdcf37f14e7fab61d": {
+      "source": "guidelines/ADA-2026-S13-older-adults.pdf",
+      "locator": "PDF p. 8",
+      "firstSix": "Individual preference 8.0 64 mmol/mol TIR",
+      "sha256": "5a180f01596a07f5b3de883f309b8a6457ee46756393602b43fc0ebcc323be9b"
+    },
+    "question/mcq-b908f69d4209b7df1626ff41/option/3@f53146894ea5e54586a963f9c40130231a754a1358390cdd6500452ffdb276ed": {
+      "source": "guidelines/ADA-2026-S13-older-adults.pdf",
+      "locator": "PDF p. 8",
+      "firstSix": "Individual preference 8.0 64 mmol/mol TIR",
+      "sha256": "5a180f01596a07f5b3de883f309b8a6457ee46756393602b43fc0ebcc323be9b"
+    },
+    "question/mcq-b908f69d4209b7df1626ff41/trap@a6e6b98e43e7bd5a1eafc933f52bca4ad10ba0ad27daa63fde93aa87d6f5aa58": {
+      "source": "guidelines/ADA-2026-S13-older-adults.pdf",
+      "locator": "PDF p. 8",
+      "firstSix": "Table 13.2 Framework for considering treatment",
+      "sha256": "9fa2c3b755926517a2f9ce331f1c5a0120e1e6c3b9af357e28028d9b28bf5500"
     },
     "question/mcq-ba5fb949a34bf322e4fee662/opening@9286da878d2751df9b11290e0e57bbfd874c388480b1b55ef078ab6eae653d9f": {
       "source": "Hazzard 8e",
@@ -102882,47 +102948,47 @@
       "firstSix": "Lack of sensation from neurologic disease",
       "sha256": "5d93e9f66f18de927ed04145e7820067930a3fae113dc813f35bd000b9ccee34"
     },
-    "question/mcq-d508d06fd10848c4c580797c/opening@3e5add9f20000e560cab9cf2ab796dbf2e515e8fd357b7191133bdda34404d01": {
+    "question/mcq-d508d06fd10848c4c580797c/opening@12042916147eeffd6f785b0c8012e22deb869dde97fb7efe6c545c4383ea9041": {
       "source": "Hazzard 8e",
-      "locator": "p. 124",
-      "firstSix": "Economic Assessment Many older adults live",
-      "sha256": "52ebda2e9ff6666e4ac861856f7a8b726f30e00ba92429086b9dada740fff070"
+      "locator": "p. 425",
+      "firstSix": "While serial weight measures remain clinically",
+      "sha256": "7c344a59120a5c8328e9930728ba1cd2175f3118c17ec0ebddffb9b27501ef1c"
     },
-    "question/mcq-d508d06fd10848c4c580797c/opening@61f2e5ff1df8bec40f5232080da9edd3f03a7350a928784506cfb8e7a9905f93": {
+    "question/mcq-d508d06fd10848c4c580797c/opening@dbfe1d3058de2d4c40f5f28295ea550a76d207c29f7fbdd550afaa3b0e3829f7": {
       "source": "Hazzard 8e",
-      "locator": "p. 125",
-      "firstSix": "clinicians feel uncomfortable assessing the economic",
-      "sha256": "5728f5c034568bc3109a677549b9e0cef08cdb179c935ba020c7ff7746040f4b"
+      "locator": "p. 120",
+      "firstSix": "Although serum albumin levels can drop",
+      "sha256": "66e5b65e082f2fb5251f8fd51bb9a3f3fb5663eda8953f0df9228d2882383761"
     },
-    "question/mcq-d508d06fd10848c4c580797c/option/0@a74c6e1307033c4168ac4fc883d94ac96bca66c033ec8d0e701ee992d3395964": {
+    "question/mcq-d508d06fd10848c4c580797c/option/0@c6ceb5d12c14a74b5e6ac04aaf2247b6a74ed90fcd0fffbb3afb9b6844674b3c": {
       "source": "Hazzard 8e",
-      "locator": "p. 124",
-      "firstSix": "Economic Assessment Many older adults live",
-      "sha256": "52ebda2e9ff6666e4ac861856f7a8b726f30e00ba92429086b9dada740fff070"
+      "locator": "p. 120",
+      "firstSix": "Intake can be also measured through",
+      "sha256": "c64be330d80375898ddf505633cfe25c1a3f2d5e23b0bceb667347e945ed047f"
     },
-    "question/mcq-d508d06fd10848c4c580797c/option/1@973e2c4d7842008c9a3e6dc444f9acf9a4681a1cb39db4c4645caa3dcbb8b912": {
+    "question/mcq-d508d06fd10848c4c580797c/option/1@80a987d726444767c797fbeca65f23f003fa896339dc268289b31c57b2958646": {
       "source": "Hazzard 8e",
-      "locator": "p. 123",
-      "firstSix": "Physical function can also be assessed",
-      "sha256": "4e341dad69ca927d558fed922bff0963715638f7a08f1523eee82ce0513fd234"
+      "locator": "p. 424",
+      "firstSix": "The close monitoring of body weight",
+      "sha256": "ec4298c59a91a9480fcaf82e14d810c9308b699a7bad4c8ff342b2ef5b1b7e9c"
     },
-    "question/mcq-d508d06fd10848c4c580797c/option/2@17a1e33725d26f6b62296428e736973d39836b6f7e8425e81dc25cf6d756949d": {
+    "question/mcq-d508d06fd10848c4c580797c/option/2@75533cb10c96b3cdc27eb84e7e90f47c958eb6fd7dd6c5c1c85215573c3f6bdf": {
       "source": "Hazzard 8e",
-      "locator": "p. 124",
-      "firstSix": "If dependency is noted during functional",
-      "sha256": "03327005c32f246211dd575f7535718b4880860f790cd133b816fbdbfa2c441d"
+      "locator": "p. 120",
+      "firstSix": "Although serum albumin levels can drop",
+      "sha256": "66e5b65e082f2fb5251f8fd51bb9a3f3fb5663eda8953f0df9228d2882383761"
     },
-    "question/mcq-d508d06fd10848c4c580797c/option/3@da4c146924e3921136f81959d2c37648c70cdb720d73d7b70e6c42b04e3937d8": {
+    "question/mcq-d508d06fd10848c4c580797c/option/3@694453517edef1e4f7e8625b43a83bd0ed81b0c2a4ac40e77869bd2710273df8": {
       "source": "Hazzard 8e",
-      "locator": "p. 313",
-      "firstSix": "Although there are an increasing number",
-      "sha256": "2bd588b4b3900f6d2c1251619f352d360baddaaeaeb010e34fac12c4d8e6cb05"
+      "locator": "p. 120",
+      "firstSix": "Height should also be measured on",
+      "sha256": "042b9edc2e3613c02f4d1c4d5327a2a163ad831c29eb184e67f7a8af7a7fe08b"
     },
-    "question/mcq-d508d06fd10848c4c580797c/trap@b37c99db45892fafcb53c6b588ae92c96237ea1d2129ace1c069224f0e12a410": {
+    "question/mcq-d508d06fd10848c4c580797c/trap@13b995ff6c18a90dd79590ddc434bbaa66ec9c370b26602282fe9eee83095246": {
       "source": "Hazzard 8e",
-      "locator": "p. 124",
-      "firstSix": "If dependency is noted during functional",
-      "sha256": "03327005c32f246211dd575f7535718b4880860f790cd133b816fbdbfa2c441d"
+      "locator": "p. 424",
+      "firstSix": "The close monitoring of body weight",
+      "sha256": "ec4298c59a91a9480fcaf82e14d810c9308b699a7bad4c8ff342b2ef5b1b7e9c"
     },
     "question/mcq-d54fb61dd6b49a1686b2e123/opening@15f8cedb1793289536e42fc76b93b1c5f41c01a810f80e15dbdd8a631faa211a": {
       "source": "guidelines/PMC11095842-Joglar-2023-ACC-AHA-ACCP-HRS-AF-guideline-Circulation-fulltext.xml",
@@ -104028,47 +104094,47 @@
       "firstSix": "TABLE 61-3 CRITERIA TO EXCLUDE THE",
       "sha256": "e1b1cdf8584784c77479d1800329cc7ca1965508c4b44c2f34bf993b1af71084"
     },
-    "question/mcq-e1c101998a9937cc6c4f62c5/opening@5f0c15022e826920f889c1b6a2c6f7affbdc0cb4029f88db5ab41d2d623809ae": {
-      "source": "guidelines/PubMed-31641726-Dent-2019-ICFSR-physical-frailty-guidelines-abstract.txt",
-      "locator": "section: METHODS",
-      "firstSix": "Recommendations for Management A comprehensive care",
-      "sha256": "6c55a9447be8141d84f3048609829fe15f57d686c15bc35f1df0c838ed67820b"
+    "question/mcq-e1c101998a9937cc6c4f62c5/opening@69a36127989cd21419fd234c64291b409ced0b4fed68acae36e2b12183158aa0": {
+      "source": "guidelines/NICE-SC1-managing-medicines-in-care-homes-recommendations.html",
+      "locator": "section: 1.13.2",
+      "firstSix": "Risk assessment should consider resident choice",
+      "sha256": "ad77afd74b8e03cacac5be2d658ce8587692313b26d51d7e0710acf1213ed7ac"
     },
-    "question/mcq-e1c101998a9937cc6c4f62c5/opening@e896166e63fc59be84d00f4f9057c7af9a12e2fc080f44e78dd40cbaa6ebd9d3": {
-      "source": "Hazzard 8e",
-      "locator": "p. 313",
-      "firstSix": "Although there are an increasing number",
-      "sha256": "2bd588b4b3900f6d2c1251619f352d360baddaaeaeb010e34fac12c4d8e6cb05"
+    "question/mcq-e1c101998a9937cc6c4f62c5/opening@89502bd200b02676ba9fa4acbe8ec4688bb33a36f974f830f9257ec3a20ec670": {
+      "source": "guidelines/NICE-SC1-managing-medicines-in-care-homes-recommendations.html",
+      "locator": "section: 1.13.2",
+      "firstSix": "Risk assessment should consider resident choice",
+      "sha256": "ad77afd74b8e03cacac5be2d658ce8587692313b26d51d7e0710acf1213ed7ac"
     },
-    "question/mcq-e1c101998a9937cc6c4f62c5/option/0@ab28a4397a336d0b40052ad9dfff080f73511d4daff933d7ed9dae866f1bd984": {
-      "source": "Hazzard 8e",
-      "locator": "p. 124",
-      "firstSix": "Economic Assessment Many older adults live",
-      "sha256": "52ebda2e9ff6666e4ac861856f7a8b726f30e00ba92429086b9dada740fff070"
-    },
-    "question/mcq-e1c101998a9937cc6c4f62c5/option/1@68070c127716c2d9d3c303d4524d61988bdf92ae431126aca473efbd0bc5b9bf": {
-      "source": "Hazzard 8e",
-      "locator": "p. 313",
-      "firstSix": "The goal should thus be to",
-      "sha256": "053459b9557ecfe3073618b6fecf086e4da141e81bdd9f1ba4f097ae017227d2"
-    },
-    "question/mcq-e1c101998a9937cc6c4f62c5/option/2@4c9640f00d15cf778341b9798c641864b9297444fd170ee303594db178c33d67": {
+    "question/mcq-e1c101998a9937cc6c4f62c5/option/0@fc76ba3b61cb49fc693eea4985a17346be03ad46e4e5a150a5e3ba63774dbd3a": {
       "source": "Hazzard 8e",
       "locator": "p. 123",
-      "firstSix": "Physical function can also be assessed",
-      "sha256": "4e341dad69ca927d558fed922bff0963715638f7a08f1523eee82ce0513fd234"
+      "firstSix": "Instrumental activities of daily living refer",
+      "sha256": "668e2c33d256ec479ae5bb50ce9c0e23f18b3ef47a80cd3e2e4da6e2efb61a41"
     },
-    "question/mcq-e1c101998a9937cc6c4f62c5/option/3@10987dbb14736fc23178c12674d4f19d79a27bf0b012b0829ffe1da89515e968": {
-      "source": "guidelines/NICE-NG27-2015-transition-inpatient-community-care-home-recommendations.html",
-      "locator": "section: 1.5.34",
-      "firstSix": "The relevant multidisciplinary team should consider",
-      "sha256": "e23b18a2222a57f56dfb7bfa8de0c2c87d68557491158f0d9303a3a4431e90e8"
+    "question/mcq-e1c101998a9937cc6c4f62c5/option/1@8f6d9dce85fd2a058519fe52f2c0a71be823f0cc61256fe7a04ef82212291594": {
+      "source": "guidelines/NICE-SC1-managing-medicines-in-care-homes-recommendations.html",
+      "locator": "section: 1.13.2",
+      "firstSix": "Risk assessment should consider resident choice",
+      "sha256": "ad77afd74b8e03cacac5be2d658ce8587692313b26d51d7e0710acf1213ed7ac"
     },
-    "question/mcq-e1c101998a9937cc6c4f62c5/trap@23b3c827aacbd11cb55674f5a3b14a66d17a82e2df9cc1a45dc5f268c1145f5c": {
+    "question/mcq-e1c101998a9937cc6c4f62c5/option/2@034a9753d3debf4a989c5761cdeeaaac627bb0bba048f0eda429325fa0d3704d": {
       "source": "Hazzard 8e",
-      "locator": "p. 313",
-      "firstSix": "Although there are an increasing number",
-      "sha256": "2bd588b4b3900f6d2c1251619f352d360baddaaeaeb010e34fac12c4d8e6cb05"
+      "locator": "p. 618",
+      "firstSix": "TABLE 42-1 CHARACTERISTICS OF FRAILTY Increased",
+      "sha256": "09779b4fa29ed7ae4f9387f50d24ce1384efc7b0961bf50e53ce1956834694ad"
+    },
+    "question/mcq-e1c101998a9937cc6c4f62c5/option/3@35b6ff27d34f4e6c5d63b3802eb475654cd5080203ac9bcdc9183766ac0fcdaf": {
+      "source": "Hazzard 8e",
+      "locator": "p. 626",
+      "firstSix": "As result of these changes declining",
+      "sha256": "0bd39d75dc467a6941c0ede42b156f6001676354d88c253bbf6e854cc829a27c"
+    },
+    "question/mcq-e1c101998a9937cc6c4f62c5/trap@d018d8a397ce6a9fe43b23fd2fd1f7428c27a10ba9fc44dc5179a6906ac43c6b": {
+      "source": "guidelines/NICE-SC1-managing-medicines-in-care-homes-recommendations.html",
+      "locator": "section: 1.13.2",
+      "firstSix": "Risk assessment should consider resident choice",
+      "sha256": "ad77afd74b8e03cacac5be2d658ce8587692313b26d51d7e0710acf1213ed7ac"
     },
     "question/mcq-e1db4269ba5e319c9ffda405/opening@0591d85df5a3be17188ebe746d86b963f4f16773d7820566f160200f6ca49318": {
       "source": "Hazzard 8e",
@@ -105252,53 +105318,53 @@
       "firstSix": "Or if parkinsonism clearly persists long",
       "sha256": "0241f6113410cdb628e21113818d1321d7f24302281730d91f471c5877bb0bdf"
     },
-    "question/mcq-f1e5d16f6095d04ef348147c/opening@23c9f4e0f388ee375bbfdb9e9e62505f56e2ed981b10888b2aabc4c53e7fc826": {
-      "source": "guidelines/PMC6322506-EWGSOP2-2019-sarcopenia-definition-AgeAgeing-fulltext.xml",
-      "locator": "section: Acute and chronic sarcopenia",
-      "firstSix": "Sarcopenia that has lasted less than",
-      "sha256": "3c86693769a9a66d9dbb98e371f9c444a200d662858f0632e39808fab7008b55"
-    },
-    "question/mcq-f1e5d16f6095d04ef348147c/opening@559aba9f0cd0d9b0a75c0422158df6a6186f438495e24e123cef7c991c722bfc": {
+    "question/mcq-f1e5d16f6095d04ef348147c/opening@6ca0d66463d62834c711723c86ea2d28855ab3f073a21a0ea92832c8800d1d33": {
       "source": "Hazzard 8e",
       "locator": "p. 1597",
-      "firstSix": "Typical findings include normal serum CK",
-      "sha256": "47374dcb775446202a0ad650a93126a28bf92324d9bf11249167c81d34346b7f"
+      "firstSix": "The myopathy is characteristically proximal in",
+      "sha256": "a7f7c2b18f31922a5fdfd4698ecbc47b814b57a10e080edd7510b44b0114a401"
     },
-    "question/mcq-f1e5d16f6095d04ef348147c/option/0@ef4d20b78180ad06338a596ccbbc195551e4ec6e165630cd65a52c07ace91ef2": {
-      "source": "guidelines/PMC6322506-EWGSOP2-2019-sarcopenia-definition-AgeAgeing-fulltext.xml",
-      "locator": "section: Primary and secondary sarcopenia",
-      "firstSix": "Physical inactivity also contributes to development",
-      "sha256": "9d1f496eca966dd4a73fbc83234b827756f67a7a3f5b57459ba1df80d33e4b5b"
-    },
-    "question/mcq-f1e5d16f6095d04ef348147c/option/1@44a8927957ff75ccdfe8e2cd173090dfd831f88b18ae7ed65e5980cc6734b06b": {
-      "source": "Hazzard 8e",
-      "locator": "p. 736",
-      "firstSix": "When both low muscle mass and",
-      "sha256": "5154cf4dbe9abdc164777f1ec0ea74fd30583c4851cc6e8e08b229c60badd38d"
-    },
-    "question/mcq-f1e5d16f6095d04ef348147c/option/2@53345e5d1218e924823f060866a7ebd1a2f88d57887714cd065479092844d4e2": {
+    "question/mcq-f1e5d16f6095d04ef348147c/opening@f1b07a0ee29d1ea8f91df2186af608484176347a68b0a7aeaeabaf6ae1f1349e": {
       "source": "Hazzard 8e",
       "locator": "p. 1597",
-      "firstSix": "Myopathy usually responds to vitamin D",
-      "sha256": "df7820311b40fd9fc381257ca198b87c8c3c36e6b7094a80d8e360898b81c1e7"
+      "firstSix": "Nonspecific bone pain and tenderness with",
+      "sha256": "c54e9b0d372b7039583af9a638b3901106465bd14f01f4d1056eb92d499bc881"
     },
-    "question/mcq-f1e5d16f6095d04ef348147c/option/3@0ba7ef2a139cb6e85ba0911ab6a58cae13ee04d08dc0c709992f3d8cae8f530f": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1597",
-      "firstSix": "Myopathy is generally seen with larger",
-      "sha256": "763eb8027ffa8f49f08e9ee4acbaed8f3e14c09f16020d1d0ed4811fd55f598b"
-    },
-    "question/mcq-f1e5d16f6095d04ef348147c/option/3@e08631edfd08ca793d2dd3ac9278630c33d67fff4081bb81d14557884b2edc83": {
+    "question/mcq-f1e5d16f6095d04ef348147c/option/0@72c9e9cfbc56681cc16de21c5c6cb21a68a62ed982ac104946c537c68ed6d7ab": {
       "source": "Hazzard 8e",
       "locator": "p. 1597",
       "firstSix": "Proximal hip girdle muscles are mainly",
       "sha256": "875ba7ca14536133af667bd6294cd6e5326d3a277e119b648139cb94ccde1a83"
     },
-    "question/mcq-f1e5d16f6095d04ef348147c/trap@7c354f788ba512fd8db113b907e39406a3515bdff2b54c198d7c09a5f24e4095": {
+    "question/mcq-f1e5d16f6095d04ef348147c/option/1@ab8105e8e6102c5214302a4291dea24405f3732e0df8804da8294c7bfb485f54": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1601",
+      "firstSix": "Clinical features and diagnostic criteria An",
+      "sha256": "7fe972d1ae0af3f5e6df205cf54f4bd0e03a79c95ba97c4598e1bcd524c5d0e6"
+    },
+    "question/mcq-f1e5d16f6095d04ef348147c/option/2@443c2371449e4a4e94663bfda4d3be1782d761667b2ce816933131fe11941b86": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1592",
+      "firstSix": "These conditions share to varying degrees",
+      "sha256": "79ac51ef3ff80362f220087aa9248a5846c9cc22b6b4c9130650952591145be4"
+    },
+    "question/mcq-f1e5d16f6095d04ef348147c/option/3@27276f06a18d7f6d0d12cab96143dcc82c9c94ff82d88df0c3e89af12030e152": {
       "source": "Hazzard 8e",
       "locator": "p. 1597",
-      "firstSix": "Myopathy is generally seen with larger",
-      "sha256": "763eb8027ffa8f49f08e9ee4acbaed8f3e14c09f16020d1d0ed4811fd55f598b"
+      "firstSix": "This disease most often affects older",
+      "sha256": "612e8775cb0b6f7eba4dbcb27abe0286cd76169060515fd18a4759a04fce7fc3"
+    },
+    "question/mcq-f1e5d16f6095d04ef348147c/option/3@bcbc1a06a6a467d29cec7e6a62ba18aa27beae55b5d7e50189d489fac853e823": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1542",
+      "firstSix": "TABLE 97-12 CAUSES OF INCREASED SERUM",
+      "sha256": "32268f0163234a55ce32c820c0cce246d3175cfca89fbdd57c098fa198769acb"
+    },
+    "question/mcq-f1e5d16f6095d04ef348147c/trap@d39b8411424ae74ad94de6f1d320afb008bced07d24ff79ceae7c5e505f9d882": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1597",
+      "firstSix": "Nonspecific bone pain and tenderness with",
+      "sha256": "c54e9b0d372b7039583af9a638b3901106465bd14f01f4d1056eb92d499bc881"
     },
     "question/mcq-f26954a7524c4367abb0bb1f/opening@15c6c88c61366563e4525e2221dd70f8817e88ae0180a37dca5107a190f4f570": {
       "source": "guidelines/IPIG-4th-ed-web-Repositioning-section.html",
@@ -105510,53 +105576,59 @@
       "firstSix": "Assess renal function to ensure that",
       "sha256": "e7975fd914cabdcd465176e9d2b4883c7d00d227efeb8d63f1966835fb8f1522"
     },
-    "question/mcq-f51c623cfb0ee12ae40816bd/opening@60a948d081595414f4ebf42d88dd1652fe3aae301f8014abb2fadcfc2365bdb8": {
+    "question/mcq-f51c623cfb0ee12ae40816bd/opening@5e282b450bfcac7e92d2f2975fc8eae1cb5280c6e6e6f5a17b713dd34cc97063": {
+      "source": "guidelines/PMC6322506-EWGSOP2-2019-sarcopenia-definition-AgeAgeing-fulltext.xml",
+      "locator": "section: Sarcopenia: operational definition",
+      "firstSix": "When low muscle strength low muscle",
+      "sha256": "d1abe434c7b5e2c90002e39ee54d10cad957dbf8ce7b05ea661d917e421fd9f8"
+    },
+    "question/mcq-f51c623cfb0ee12ae40816bd/opening@a06bda3402729286b93dded1d5adcbb878f89885fe917a5b583af1065dc42185": {
       "source": "guidelines/PMC6322506-EWGSOP2-2019-sarcopenia-definition-AgeAgeing-fulltext.xml",
       "locator": "section: Defining cut-off points for sarcopenia tests",
       "firstSix": "Table 3.EWGSOP2 sarcopenia cut-off pointsTestCut-off points",
       "sha256": "bdc4bcbd27e4562702cc5508b88c6f112dc9e576c37e3ef26e8f704d822115f6"
     },
-    "question/mcq-f51c623cfb0ee12ae40816bd/opening@a2fbe744aa56e6829c0c4bf078f8cc3339a42f56ee84dade0efea16864285d5d": {
+    "question/mcq-f51c623cfb0ee12ae40816bd/option/0@8757cde430d3c4f7be9a9e05cfa650d5299ceebe677fcc00ba3ed366087b592b": {
+      "source": "guidelines/PMC6322506-EWGSOP2-2019-sarcopenia-definition-AgeAgeing-fulltext.xml",
+      "locator": "section: Defining cut-off points for sarcopenia tests",
+      "firstSix": "Table 3.EWGSOP2 sarcopenia cut-off pointsTestCut-off points",
+      "sha256": "bdc4bcbd27e4562702cc5508b88c6f112dc9e576c37e3ef26e8f704d822115f6"
+    },
+    "question/mcq-f51c623cfb0ee12ae40816bd/option/1@40f53c33df8a852163762ac0f2d9d81ecc1baafbf0dc80c19bf968a9c3d8904c": {
+      "source": "guidelines/PMC6322506-EWGSOP2-2019-sarcopenia-definition-AgeAgeing-fulltext.xml",
+      "locator": "section: Defining cut-off points for sarcopenia tests",
+      "firstSix": "Table 3.EWGSOP2 sarcopenia cut-off pointsTestCut-off points",
+      "sha256": "bdc4bcbd27e4562702cc5508b88c6f112dc9e576c37e3ef26e8f704d822115f6"
+    },
+    "question/mcq-f51c623cfb0ee12ae40816bd/option/1@e5fceca2962c67dc8cc675894480db860908e8f495f4f19240e670f062469c9b": {
+      "source": "guidelines/PMC6322506-EWGSOP2-2019-sarcopenia-definition-AgeAgeing-fulltext.xml",
+      "locator": "section: Defining cut-off points for sarcopenia tests",
+      "firstSix": "Table 3.EWGSOP2 sarcopenia cut-off pointsTestCut-off points",
+      "sha256": "bdc4bcbd27e4562702cc5508b88c6f112dc9e576c37e3ef26e8f704d822115f6"
+    },
+    "question/mcq-f51c623cfb0ee12ae40816bd/option/2@bcd80f68c20ab043e5ced324a553cfa1ff0927529a1b07a98cade9bf6d8d5fdd": {
+      "source": "guidelines/PMC6322506-EWGSOP2-2019-sarcopenia-definition-AgeAgeing-fulltext.xml",
+      "locator": "section: Physical performance",
+      "firstSix": "For simplicity a single cut-off speed",
+      "sha256": "4500bfde25f6c886d8c44b36c412f523baf92cf40aedc0ab206ae5fd860e403f"
+    },
+    "question/mcq-f51c623cfb0ee12ae40816bd/option/3@75ea75f61e4eaf6558c8803626ee4b4e66b1842414c48c8fd712889958995de0": {
+      "source": "guidelines/PMC6322506-EWGSOP2-2019-sarcopenia-definition-AgeAgeing-fulltext.xml",
+      "locator": "section: Physical performance",
+      "firstSix": "The maximum score is 12 points",
+      "sha256": "2aaeda07d57af78bf0d459604be5bddc4af530bd738c548056a5cb99170282b4"
+    },
+    "question/mcq-f51c623cfb0ee12ae40816bd/trap@902bb2d14ee1d35802aa8354058a05328168ce8a68e8f8bfdf7d33a818e6f9ce": {
+      "source": "guidelines/PMC6322506-EWGSOP2-2019-sarcopenia-definition-AgeAgeing-fulltext.xml",
+      "locator": "section: Physical performance",
+      "firstSix": "For simplicity a single cut-off speed",
+      "sha256": "4500bfde25f6c886d8c44b36c412f523baf92cf40aedc0ab206ae5fd860e403f"
+    },
+    "question/mcq-f51c623cfb0ee12ae40816bd/trap@df2d7dc63c24d8d8965c96f127a9a6fcf1020329d3d9e1e1155b4bdb44005967": {
       "source": "Hazzard 8e",
       "locator": "p. 735",
-      "firstSix": "TABLE 49-4 CUTOFF POINTS TO DEFINE",
-      "sha256": "6b0dbcc7978195f64f68efaae9451b0a19021fd224218e5ed954f62eb500f270"
-    },
-    "question/mcq-f51c623cfb0ee12ae40816bd/option/0@9d64b98e1c2c10b6e19d9e6c6e7d2f9e57dc3efc43e4a9a73a0acf8a1143d443": {
-      "source": "guidelines/PMC6322506-EWGSOP2-2019-sarcopenia-definition-AgeAgeing-fulltext.xml",
-      "locator": "section: Physical performance",
-      "firstSix": "For simplicity a single cut-off speed",
-      "sha256": "4500bfde25f6c886d8c44b36c412f523baf92cf40aedc0ab206ae5fd860e403f"
-    },
-    "question/mcq-f51c623cfb0ee12ae40816bd/option/0@ec9970198aa7958c4f7128eaa81eac207d447a51195f08800455ed111cb7b73a": {
-      "source": "guidelines/PMC6322506-EWGSOP2-2019-sarcopenia-definition-AgeAgeing-fulltext.xml",
-      "locator": "section: Physical performance",
-      "firstSix": "For simplicity a single cut-off speed",
-      "sha256": "4500bfde25f6c886d8c44b36c412f523baf92cf40aedc0ab206ae5fd860e403f"
-    },
-    "question/mcq-f51c623cfb0ee12ae40816bd/option/1@25bf7e85c9501730924cd17a7a6615dc6c57075b75f56f8d520e96c21a868b6f": {
-      "source": "guidelines/PMC6322506-EWGSOP2-2019-sarcopenia-definition-AgeAgeing-fulltext.xml",
-      "locator": "section: Sarcopenia: operational definition",
-      "firstSix": "A sarcopenia diagnosis is confirmed by",
-      "sha256": "a9140395fabde6b99850fa6fd5da462bf7192c74332a9a87ef71a559f567749f"
-    },
-    "question/mcq-f51c623cfb0ee12ae40816bd/option/2@6decc0eb59ea952ec4c365361af0286680d57a8d848e1c115d4b844b93016fd2": {
-      "source": "guidelines/PMC6322506-EWGSOP2-2019-sarcopenia-definition-AgeAgeing-fulltext.xml",
-      "locator": "section: Defining cut-off points for sarcopenia tests",
-      "firstSix": "Table 3.EWGSOP2 sarcopenia cut-off pointsTestCut-off points",
-      "sha256": "bdc4bcbd27e4562702cc5508b88c6f112dc9e576c37e3ef26e8f704d822115f6"
-    },
-    "question/mcq-f51c623cfb0ee12ae40816bd/option/3@91a366c008a346ae860c4615b76330922eb59371ce8b552336592f2bfa035d45": {
-      "source": "guidelines/PMC6322506-EWGSOP2-2019-sarcopenia-definition-AgeAgeing-fulltext.xml",
-      "locator": "section: Sarcopenia: operational definition",
-      "firstSix": "Specifically sarcopenia is probable when low",
-      "sha256": "4402184728235997e243bc14296e9e51ded0531f0b3acb22152ba0231d0092c9"
-    },
-    "question/mcq-f51c623cfb0ee12ae40816bd/trap@bed71fe661c0d05b16284913ea1462bbb093cb4a0301589b75bbf3a4f2919fc0": {
-      "source": "guidelines/PMC6322506-EWGSOP2-2019-sarcopenia-definition-AgeAgeing-fulltext.xml",
-      "locator": "section: Physical performance",
-      "firstSix": "For simplicity a single cut-off speed",
-      "sha256": "4500bfde25f6c886d8c44b36c412f523baf92cf40aedc0ab206ae5fd860e403f"
+      "firstSix": "Gait speed has been shown to",
+      "sha256": "3172761568ef774ce615e2e0f7ba7287a30382a2e7787ce900ff400de2217342"
     },
     "question/mcq-f5a76c8f94ac2cbab52ca145/opening@59867b77fe06ca41310d78174073c4a8d7acaa883434561cf5b9af402b497c5b": {
       "source": "guidelines/ESVS-2023-carotid-vertebral-guideline-Naylor-EJVES-fulltext.pdf",
@@ -106917,8 +106989,8 @@
       "change": "0856ebeddef9dcc4707c7de17c0938a73007378645fc914b6e60759bd75eae1a"
     },
     "question/mcq-326dd550869c47d2370c147d": {
-      "issue": "rewrite-18/nutrition-related-weakness",
-      "change": "b594f2c289cc766e358708f5d42edb261025c1e39686d57fee5c90002a27ce1e"
+      "issue": "rewrite-18/nutritional-support-in-rehabilitation",
+      "change": "671f8aa9dfd9a9b9035418f5dc219d97252485c993f8022c04447e59d7c5f6c2"
     },
     "question/mcq-37766d153852fa3d12cb4d11": {
       "change": "37e92667b7abb8d1c3d0459b535b351100dd21eb8837cc4a109db67dfe15c98f",
@@ -107077,8 +107149,8 @@
       "change": "711e4725fea9edf318c58e74229bec43c7d3a891ae98d9af474daa7a169bd243"
     },
     "question/mcq-72a136f4a9ba1ace859fd966": {
-      "issue": "rewrite-18/existing-oncology-imaging",
-      "change": "9752f1ebec7ae927792e754d2d500d963c9e9fab58df4137b69b73d3cdf4089f"
+      "issue": "rewrite-18/new-pain-during-rehabilitation",
+      "change": "1d1bb8832ffa791d35e1f956c8df1180572d72df0eb6d821fe1147cfbd3259d9"
     },
     "question/mcq-7332a8989ce2a0b737f3a7c3": {
       "change": "2ca64a0006f0b2ada8d9b650de1f45d8684eb251d6f6a54f30c1909070a546cf",
@@ -107385,8 +107457,8 @@
       "change": "f5eacc8c6cf634f76d2ac05e7951671954ff938554de6e0b2cecdc0c8a196ce3"
     },
     "question/mcq-e1c101998a9937cc6c4f62c5": {
-      "issue": "rewrite-17/medication-adherence-after-screening",
-      "change": "fc3d36647a7720466aeedbe2ec378947471a62c51d85901f9afaa9b43bd6781a"
+      "issue": "rewrite-17/frailty-medication-support",
+      "change": "f0444b59836881086645245b885a1b4e3bd8b1bc5c2c1ee03e3a69e851c97c65"
     },
     "question/mcq-e293d112f35979c17664478d": {
       "change": "4ba1efb60d37bba2204571bef1baab95000bbf2a1e4b6a752ff670b6b51641ff",
@@ -107949,8 +108021,8 @@
       "change": "350869be692d62a73c0bf86328fdd0fe7761c562671f0b5868285e4a37506f2b"
     },
     "question/mcq-a0f55cfbfc37629308eebbb8": {
-      "issue": "rewrite-18/supported-home-training",
-      "change": "b3eaf636d2e979792fff7e5baa93e35727b8faf404c1b48b11861554e54d8b94"
+      "issue": "rewrite-18/postexercise-recovery",
+      "change": "deed7c64e11280d155739e7355baf3a8733f8b7f2d6298dba985a3c020249f5c"
     },
     "question/mcq-a5d2c920f5d5cc17b96e37ab": {
       "issue": "rewrite-5/parkinson-duration-recall",
@@ -107985,8 +108057,8 @@
       "issue": "depth-w17#38"
     },
     "question/mcq-ac463d5cca925f4ddacb4509": {
-      "issue": "rewrite-904/established-restricted-schedule",
-      "change": "a6a0c037536618e5c3ffde7651413824230bbd0b616ae961a55a4c72d101b89a"
+      "issue": "rewrite-904/consolidated-sleep",
+      "change": "cb224be90ebac75fc8d99ca17faba4e0d57af6ac7e0fe57d7e9e7a864226fcab"
     },
     "question/mcq-ac73d9abee3cf7cd64d43860": {
       "change": "aa2533e72a45d423176c40a869706bd2b00345959f579bc90fa0d53fb8827157",
@@ -108217,16 +108289,16 @@
       "issue": "depth-w16#38"
     },
     "question/mcq-f1e5d16f6095d04ef348147c": {
-      "issue": "rewrite-18/diagnostic-reassessment",
-      "change": "41ba5d93f6293b7cee9281566dff9085a11f5850e08d8bb3175594f8ec8fdfbf"
+      "issue": "rewrite-18/weakness-with-skeletal-pain",
+      "change": "a4db40ee4689c3ac79812e139f4f8d9b03571aea9797fd94e749fbc3c1684890"
     },
     "question/mcq-f2b8a0f0088568d835673a93": {
       "issue": "depth-d6#30",
       "change": "a21f8afadf8c4867c0f89ce0e47c940e83fe2cb97c99d6e96c4fd418b9f378eb"
     },
     "question/mcq-f51c623cfb0ee12ae40816bd": {
-      "issue": "rewrite-18/preserved-walking",
-      "change": "146151d3e20d6c666987a94efe4ab4f6b087cbb5568397e000da423ed1769cff"
+      "issue": "rewrite-18/stage-at-follow-up",
+      "change": "7969b7712d9ffcddf537612f28859a2651b7cec4ad26e9e63908fab4bc5c4066"
     },
     "question/mcq-f5c01784c8a6a219168f1236": {
       "change": "67cae9f9a6f43fe2b3cce1e39c552b010907b0e0530686b2a8a20890190dc2ea",
@@ -113029,8 +113101,8 @@
       "issue": "depth-w2#54"
     },
     "question/mcq-3864f36f45040ed1b66400bd": {
-      "issue": "rewrite-18/calcium-channel-substitution",
-      "change": "4da0b35170bb3ae3222f0f1d69de12c8bcfb36802ddd565e983f5f2dd056bda6"
+      "issue": "rewrite-18/medication-cluster",
+      "change": "6d570c23f110b6b8ccbdf7c39086dc9e918a0d9e2810c2f26352e636c8d67d46"
     },
     "question/mcq-3cb7ddba4d5a84d56620fbae": {
       "change": "816bdb66902933e14322fe118251585c8e10c0ce6c3507336421ca8adbff03ff",
@@ -113246,7 +113318,7 @@
     },
     "question/mcq-a6c57fcadb249c4088bc78de": {
       "issue": "rewrite-18/mechanical-obstruction",
-      "change": "3f5fccb1256fcb2dc9f4975991ccc068f6a420db1764d341f02fcfc823f8ac80"
+      "change": "36fbb875aeca45ebb79bae5f98f409f62ef3df7c023a72d7c4b8ee617a001bcb"
     },
     "question/mcq-bf21e07acd5b7256b808b263": {
       "change": "d8ed21455abd6a2b562b1d92b36da07e3e6e748a2316861ef4daa6d7b2964e70",
@@ -113365,8 +113437,8 @@
       "issue": "depth-w4#41"
     },
     "question/mcq-9ba43fc5295ca0daa28e5e91": {
-      "issue": "rewrite-18/predictable-toileting",
-      "change": "2f166e9e2468efae07407ed5867859d20d846472f040093418874c00077af5a0"
+      "issue": "rewrite-18/senna-and-assisted-transfers",
+      "change": "0e6ffc68a35c0daf5ddc9efc9779e2858fb5e4bdf8e0794b89565c4446edc896"
     },
     "question/mcq-9e8b34a1a6ebdbc3336f9c70": {
       "issue": "rewrite-904/reconcile-psychosis-sequence",
@@ -114037,8 +114109,8 @@
       "issue": "depth-w8#17"
     },
     "question/mcq-87d329c905cb99a4f4653c4b": {
-      "issue": "rewrite-17/frailty-assessment-after-surgery",
-      "change": "95b348947e515471adc7c268a5e3461a07192ec5b84e4e780b4b177b84486c2a"
+      "issue": "rewrite-17/discordant-mobility-screen",
+      "change": "9ccdd52686aa97398c98c93cf1e6c72c53ec6a5c2ce1a8c6cf4eb71b26707c2c"
     },
     "question/mcq-8f584ee3ce842acb33aee5ca": {
       "change": "0f661a9ec087d740d4dcfd25adaa5df1be85ba0aed0b5d3cdbd2fa3ddfe6be42",
@@ -115573,8 +115645,8 @@
       "issue": "depth-w18#26"
     },
     "question/mcq-7d309c3a25c7a401a0757cfc": {
-      "issue": "rewrite-18/exercise-with-bone-fragility",
-      "change": "1699667e5389029cf94fc929b06efedc8e1d9376b6732d9b80856bc2aef26a65"
+      "issue": "rewrite-18/movement-after-vertebral-fracture",
+      "change": "74d71b0cf3d0d3eee30c34514176d9c502f79c7a928c7f900f1bc9d066b564f8"
     },
     "question/mcq-92dbfcf6be3a2fcf5581ec19": {
       "change": "b77b1d131ffa4e9af9ffc9109931045a616ef7eb66ba769ca76f07ee03b948fa",
@@ -115885,8 +115957,8 @@
       "issue": "depth-w20#12"
     },
     "question/mcq-8ed6c384a6d2158995ac8e76": {
-      "issue": "rewrite-18/introductory-fiber",
-      "change": "03170a5021af0164423741c376d7ff9f2a0eac9793b3f32d4c499bd0c52f0791"
+      "issue": "rewrite-18/gradual-fiber-prescription",
+      "change": "3d6ebe00cdccdf74b7d00af17fb5d627dbe362a4bff271eb37448d5d10a6f137"
     },
     "question/mcq-9045174da3177fda13606848": {
       "change": "17cd94b91447c13a58e3bab2c37084a247c6946757f05d59fb7b62eedc6c2625",
@@ -116317,8 +116389,8 @@
       "change": "0f3a0451eb02e361d58f54163dd7a0724b586a3c7de9d72aee453307dddc03f5"
     },
     "question/mcq-644f0e046a4e607e878ab117": {
-      "issue": "rewrite-904/genetic-interpretation",
-      "change": "3d72eee5c4200207c24318c8586bc9b2fc56e7ff2d1199f8f2f96de06f463d18"
+      "issue": "rewrite-904/genotype-before-treatment",
+      "change": "4662ef5b55b05568c69e810fd0617e372e3ccca13c4e82674bb9aad70d32fa9c"
     },
     "question/mcq-6b9e4ede159317599df8678f": {
       "issue": "rewrite-1/end-stage-deprescribing-cue",
@@ -116345,8 +116417,8 @@
       "change": "da676ef3f3bdcd9efcab6ed66784389b23fda9c54a7ef9dc6b4ddaad99efea9b"
     },
     "question/mcq-8adcaa1ba871bc09926a4df1": {
-      "issue": "rewrite-904/cognitive-physical-frailty",
-      "change": "1bf48fb6cc1bf8a6ac120e1bd480da3aae979291654f3cbf830a390f307daaa3"
+      "issue": "rewrite-904/cognitive-and-physical-function",
+      "change": "fa8a76b28813e5c50b1e8f2546dc8e8a8efa4b4a716e3515b33b02ff9bd96e09"
     },
     "question/mcq-906dd2b6568804b1e8cc6b83": {
       "issue": "rewrite-3/low-grade-giveaway",
@@ -116877,8 +116949,8 @@
       "change": "a8d23aa0b3b07145719a0358ebac1340f6778ab6fd04b14bb540900c17ce8c7b"
     },
     "question/mcq-1a7e15032e5248a513a9e2a4": {
-      "issue": "rewrite-15/home-monitoring-in-heart-failure",
-      "change": "5f23251f694a5bacb548aaa5b03d0d1a260d4aa8fd815e310845ba216e041793"
+      "issue": "rewrite-15/weight-action-plan",
+      "change": "c7f3cf01d1b591054817af2f3ca9f8207fed9753f7a08b30ebc611cea90afb8e"
     },
     "question/mcq-1b29582500d4ee1182853621": {
       "issue": "rewrite-10/pressure-injury-feeding-decision",
@@ -117213,16 +117285,16 @@
       "change": "aab0b56594e2e1eef8f96d490c302059ed75a4e763f4942c3f7525da2dfe3378"
     },
     "question/mcq-a132dcb6466e825db60524c4": {
-      "issue": "rewrite-18/prophylaxis-treatment-goal",
-      "change": "cb904f2cbfd5bc785cb271ae8cb8fa7ee65bc5e6768bdfca0a4c89c93490949d"
+      "issue": "rewrite-18/weight-based-cancer-prescription",
+      "change": "ba6f2f0c316ff8b00a8ecd65f9bb13b4c3eaadee6ae5a38a57416d2592d47eb4"
     },
     "question/mcq-a482a6deb806b31649ea7745": {
       "issue": "rewrite-15/loss-of-atrial-contribution",
       "change": "546b0dd4976bb70c6a0f0c2fc178f35a6e50871fd83fbd3e546c24dbd41bb1a1"
     },
     "question/mcq-a68de385a542f021e5f4093e": {
-      "issue": "rewrite-18/separate-frailty-judgment",
-      "change": "1b130fbc0cefbc75dfc6cad18ea672aa0786defba9842152c0326c704be5c029"
+      "issue": "rewrite-18/fragility-with-stable-weight",
+      "change": "21791339979d9d1bd4635ab979cea239bd6815e41e29d008780881dcf77f14b9"
     },
     "question/mcq-a7174befb3bbc104a0f6fe64": {
       "issue": "rewrite-17/fitness-despite-comorbidity",
@@ -117257,8 +117329,8 @@
       "change": "780fcf7f1e0c0d98683552720c2fb89e2a1f4da151608bd5ab9501a40bd66ef7"
     },
     "question/mcq-b483cc3cc1bc7c2cc97acf7c": {
-      "issue": "rewrite-18/early-training-response",
-      "change": "c318c85fa964792fd918e9b2327fc07010440767d10f23056f33d2d1d667f7cc"
+      "issue": "rewrite-18/training-intolerance",
+      "change": "82299f3580b8baf92fa7a9c114635830d3692ca46c336263e792de2e430b90d1"
     },
     "question/mcq-b6d72dfcfb409739ec7a3740": {
       "issue": "rewrite-14/competing-stimuli",
@@ -117281,8 +117353,8 @@
       "change": "4c12b1ea2e4fed4979572aed3e4b3968e77b4da4215c09856c97b349a3458854"
     },
     "question/mcq-b908f69d4209b7df1626ff41": {
-      "issue": "rewrite-17/frailty-goals-in-diabetes",
-      "change": "bd90dbb66131febb015f08ccbce4e40a5207e2b21a544114518231d11ea46729"
+      "issue": "rewrite-17/frailty-glucose-targets",
+      "change": "329c2460940bf5fcbb269945faf760a48f0c39056a3815d3ef51421e4fa2542d"
     },
     "question/mcq-bbf6d15c81ad4515b0692293": {
       "issue": "V805-SWEEP-O-01",
@@ -117317,8 +117389,8 @@
       "change": "fe3954d1e338f678c8e57ae1f1f858d1a8a35bdae2f049a04d71f4a1228fde21"
     },
     "question/mcq-d508d06fd10848c4c580797c": {
-      "issue": "rewrite-17/paired-access-failures",
-      "change": "9594eef0b0639bbc132754977833bd4c4a697a56f194efc364b5d8aa7494385a"
+      "issue": "rewrite-17/detecting-frailty-related-nutritional-decline",
+      "change": "9ea01c4f373d75c08794cea677483a5ed652cea1016841ca4047169075814493"
     },
     "question/mcq-d575e1dd00ec9aee80aa6548": {
       "issue": "rewrite-17/cardiac-surgery-frailty-risk",
