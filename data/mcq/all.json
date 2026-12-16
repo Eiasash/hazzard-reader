@@ -524738,20 +524738,20 @@
     "id": "mcq-8f3e3af89b9264858f4b4f35",
     "sourceIndex": 7442,
     "kind": "practice",
-    "q": "A 77-year-old with moderate Alzheimer dementia completed a supervised memantine taper after 18 months of treatment. Her daughter kept a daily record of dressing ability. Which pattern most strongly supports restarting the drug?",
+    "q": "A 77-year-old with moderate Alzheimer dementia stopped donepezil after fainting with a documented sinus rate of 38 beats/min. She now needs help dressing and sometimes protests during care, but enjoys family visits. Her daughter asks about preserving daily function. Which drug best suits this goal?",
     "o": [
-      "More help needed during pneumonia",
-      "More help needed before tapering began",
-      "More help needed on moving into care",
-      "More help needed after each dose cut"
+      "Rivastigmine",
+      "Sertraline",
+      "Risperidone",
+      "Memantine"
     ],
     "c": 3,
     "accepted": [
       3
     ],
     "t": "Hazzard",
-    "explanation": "**Restart memantine for a clinically important functional decline linked to withdrawal. The timing of lost independence relative to each dose reduction helps distinguish loss of benefit from progression of the disease.**\n\n**A. More help needed during pneumonia.** Intercurrent illness offers a competing explanation for the decline, so recovery from the infection matters before attributing the change to withdrawal.\n**B. More help needed before tapering began.** A decline that preceded the first dose reduction could reflect progression despite treatment. Its onset cannot be attributed to withdrawal.\n**C. More help needed on moving into care.** A change in residence can impair function independently of medication changes, weakening the case for a drug effect.\n**D. More help needed after each dose cut.** A repeated decline in dressing ability after successive reductions supports a clinically meaningful response to withdrawal.\n\nTrap: Needing more help before tapering began suggests progression despite treatment, whereas a further loss after each reduction implicates withdrawal.\n\nReference · Hazzard 8e, Ch. 59, pp. 911, 916 and Herrmann et al., Alzheimers Dement 2022, PMC8802736, recommendations 4 and 6.",
-    "ref": "Hazzard 8e, Ch. 59, pp. 911, 916 and Herrmann et al., Alzheimers Dement 2022, PMC8802736, recommendations 4 and 6",
+    "explanation": "**Memantine is an alternative for moderate Alzheimer dementia when bradycardia precludes cholinesterase inhibitors. The aim is to slow loss of function.**\n\n**A. Rivastigmine.** This is another cholinesterase inhibitor, so switching to it retains the risk of bradycardia implicated in her syncope.\n**B. Sertraline.** A depressive syndrome would justify assessing the need for an antidepressant. Occasional protests during personal care do not establish depression.\n**C. Risperidone.** Dangerous behavior despite nonpharmacologic care might justify an antipsychotic, but occasional protests fall short of that threshold.\n**D. Memantine.** Her disease stage and intolerance of donepezil favor this treatment for maintaining daily activities.\n\nTrap: Rivastigmine looks attractive as a replacement for donepezil, but the pulse of 38 beats/min raises a safety concern shared by the class.\n\nReference · Hazzard 8e, Ch. 59, pp. 911, 915 and Hazzard 8e, Ch. 60, p. 929 and American Geriatrics Society Beers Criteria 2023, Table 3.",
+    "ref": "Hazzard 8e, Ch. 59, pp. 911, 915 and Hazzard 8e, Ch. 60, p. 929 and American Geriatrics Society Beers Criteria 2023, Table 3",
     "images": [],
     "topic": 6,
     "law": false,
@@ -524759,46 +524759,46 @@
     "chapterTitle": "Dementia Including Alzheimer Disease",
     "sourceType": "Hazzard practice",
     "sourceChecked": {
-      "source": "Hazzard 8e and Herrmann et al.",
-      "locator": "Ch. 59, pp. 911, 916 and Herrmann et al., Alzheimers Dement 2022, PMC8802736, recommendations 4 and 6",
+      "source": "Hazzard 8e and Hazzard 8e",
+      "locator": "Ch. 59, pp. 911, 915 and Hazzard 8e, Ch. 60, p. 929 and American Geriatrics Society Beers Criteria 2023, Table 3",
       "outcome": "VERIFIED",
       "route": "practice-cover",
       "release": "v806-audit",
-      "changedAt": "2026-12-16T00:39:10+00:00"
+      "changedAt": "2026-12-16T00:42:21+00:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". More help needed during pneumonia.** Intercurrent illness offers a competing explanation for the decline, so recovery from the infection matters before attributing the change to withdrawal."
+          "body": ". Rivastigmine.** This is another cholinesterase inhibitor, so switching to it retains the risk of bradycardia implicated in her syncope."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". More help needed before tapering began.** A decline that preceded the first dose reduction could reflect progression despite treatment. Its onset cannot be attributed to withdrawal."
+          "body": ". Sertraline.** A depressive syndrome would justify assessing the need for an antidepressant. Occasional protests during personal care do not establish depression."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". More help needed on moving into care.** A change in residence can impair function independently of medication changes, weakening the case for a drug effect."
+          "body": ". Risperidone.** Dangerous behavior despite nonpharmacologic care might justify an antipsychotic, but occasional protests fall short of that threshold."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". More help needed after each dose cut.** A repeated decline in dressing ability after successive reductions supports a clinically meaningful response to withdrawal."
+          "body": ". Memantine.** Her disease stage and intolerance of donepezil favor this treatment for maintaining daily activities."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Restart memantine for a clinically important functional decline linked to withdrawal. The timing of lost independence relative to each dose reduction helps distinguish loss of benefit from progression of the disease.**\n"
+        "text": "**Memantine is an alternative for moderate Alzheimer dementia when bradycardia precludes cholinesterase inhibitors. The aim is to slow loss of function.**\n"
       },
       {
         "options": [
@@ -524821,7 +524821,7 @@
         ]
       },
       {
-        "text": "\nTrap: Needing more help before tapering began suggests progression despite treatment, whereas a further loss after each reduction implicates withdrawal.\n\nReference · Hazzard 8e, Ch. 59, pp. 911, 916 and Herrmann et al., Alzheimers Dement 2022, PMC8802736, recommendations 4 and 6."
+        "text": "\nTrap: Rivastigmine looks attractive as a replacement for donepezil, but the pulse of 38 beats/min raises a safety concern shared by the class.\n\nReference · Hazzard 8e, Ch. 59, pp. 911, 915 and Hazzard 8e, Ch. 60, p. 929 and American Geriatrics Society Beers Criteria 2023, Table 3."
       }
     ],
     "content_changed": true
@@ -527298,19 +527298,19 @@
     "id": "mcq-ce02f1933ac5a32f38083672",
     "sourceIndex": 7488,
     "kind": "practice",
-    "q": "A 79-year-old with poor hearing and a urinary catheter receives an antipsychotic for postoperative delirium. After several prescriptions change, he repeatedly leaves his chair, describing an irresistible urge to walk even while comfortable in bed. Which adjustment best addresses this behavior?",
+    "q": "A 79-year-old with hearing aids and a urinary catheter receives risperidone and paracetamol after hip surgery complicated by delirium. Following dose increases, he repeatedly leaves his chair, describing an irresistible urge to walk even while comfortable in bed. Which adjustment best addresses this behavior?",
     "o": [
-      "Increase analgesia",
-      "Reduce risperidone",
-      "Adjust hearing aids",
-      "Remove the catheter"
+      "Increase pain medication",
+      "Lower neuroleptic dose",
+      "Refit the hearing aids",
+      "Remove the urinary catheter"
     ],
     "c": 1,
     "accepted": [
       1
     ],
     "t": "Hazzard",
-    "explanation": "**The urge to move after increased dopamine blockade suggests akathisia. Mistaking it for worsening agitation and escalating the antipsychotic can intensify the problem.**\n\n**A. Increase analgesia.** Guarding or grimacing during transfers would support pain as the reason he repeatedly shifts position.\n**B. Reduce risperidone.** His compelling urge to move fits antipsychotic-induced akathisia, which often improves with a dose reduction.\n**C. Adjust hearing aids.** Withdrawal from conversation and repeated misunderstanding of speech would suggest ineffective amplification requiring correction.\n**D. Remove the catheter.** Repeated pulling at unnecessary urinary tubing would favor discomfort from an avoidable tether over a generalized drive to move.\n\nTrap: Increasing analgesia is tempting after surgery, but pain with movement differs from a compelling urge to move at rest.\n\nReference · Hazzard 8e, Ch. 58, pp. 885, 888 and NICE CG103, recommendations 1.4.7, 1.4.9 and 1.4.12, and Vanegas-Arroyave et al. 2024, PMC10980662, Akathisia.",
+    "explanation": "**The urge to move after increased dopamine blockade suggests akathisia. Mistaking it for worsening agitation and escalating the antipsychotic can intensify the problem.**\n\n**A. Increase pain medication.** Guarding or grimacing during transfers would support pain as the reason he repeatedly shifts position.\n**B. Lower neuroleptic dose.** His compelling urge to move fits antipsychotic-induced akathisia, which often improves with a dose reduction.\n**C. Refit the hearing aids.** Withdrawal from conversation and repeated misunderstanding of speech would suggest ineffective amplification requiring correction.\n**D. Remove the urinary catheter.** Repeated pulling at unnecessary urinary tubing would favor discomfort from an avoidable tether over a generalized drive to move.\n\nTrap: Increasing pain relief is tempting after surgery, but pain with movement differs from a compelling urge to move at rest.\n\nReference · Hazzard 8e, Ch. 58, pp. 885, 888 and NICE CG103, recommendations 1.4.7, 1.4.9 and 1.4.12, and Vanegas-Arroyave et al. 2024, PMC10980662, Akathisia.",
     "ref": "Hazzard 8e, Ch. 58, pp. 885, 888 and NICE CG103, recommendations 1.4.7, 1.4.9 and 1.4.12, and Vanegas-Arroyave et al. 2024, PMC10980662, Akathisia",
     "images": [],
     "topic": 5,
@@ -527324,35 +527324,35 @@
       "outcome": "VERIFIED",
       "route": "practice-cover",
       "release": "v806-audit",
-      "changedAt": "2026-12-16T00:39:10+00:00"
+      "changedAt": "2026-12-16T00:42:21+00:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Increase analgesia.** Guarding or grimacing during transfers would support pain as the reason he repeatedly shifts position."
+          "body": ". Increase pain medication.** Guarding or grimacing during transfers would support pain as the reason he repeatedly shifts position."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Reduce risperidone.** His compelling urge to move fits antipsychotic-induced akathisia, which often improves with a dose reduction."
+          "body": ". Lower neuroleptic dose.** His compelling urge to move fits antipsychotic-induced akathisia, which often improves with a dose reduction."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Adjust hearing aids.** Withdrawal from conversation and repeated misunderstanding of speech would suggest ineffective amplification requiring correction."
+          "body": ". Refit the hearing aids.** Withdrawal from conversation and repeated misunderstanding of speech would suggest ineffective amplification requiring correction."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Remove the catheter.** Repeated pulling at unnecessary urinary tubing would favor discomfort from an avoidable tether over a generalized drive to move."
+          "body": ". Remove the urinary catheter.** Repeated pulling at unnecessary urinary tubing would favor discomfort from an avoidable tether over a generalized drive to move."
         }
       ]
     ],
@@ -527381,7 +527381,7 @@
         ]
       },
       {
-        "text": "\nTrap: Increasing analgesia is tempting after surgery, but pain with movement differs from a compelling urge to move at rest.\n\nReference · Hazzard 8e, Ch. 58, pp. 885, 888 and NICE CG103, recommendations 1.4.7, 1.4.9 and 1.4.12, and Vanegas-Arroyave et al. 2024, PMC10980662, Akathisia."
+        "text": "\nTrap: Increasing pain relief is tempting after surgery, but pain with movement differs from a compelling urge to move at rest.\n\nReference · Hazzard 8e, Ch. 58, pp. 885, 888 and NICE CG103, recommendations 1.4.7, 1.4.9 and 1.4.12, and Vanegas-Arroyave et al. 2024, PMC10980662, Akathisia."
       }
     ],
     "content_changed": true
