@@ -58348,30 +58348,6 @@
       "sha256": "480f0caba884227fc4bdfdd8f52a18907443dd815b1915debaf267adc8c6fe91",
       "source": "guidelines/PMC13802938-2026-Diagnostics-approach-primary-hyperparathyroidism-review-fulltext.xml"
     },
-    "question/mcq-0b42c26088729d1e1829b430/option/0@a0209a14d6eb33eab88859403bdfe432e1a4883ae2284210c0b6d2bfe00e3092": {
-      "firstSix": "The assessment of 24 h urinary",
-      "locator": "section: 8. Differential Diagnoses",
-      "sha256": "480f0caba884227fc4bdfdd8f52a18907443dd815b1915debaf267adc8c6fe91",
-      "source": "guidelines/PMC13802938-2026-Diagnostics-approach-primary-hyperparathyroidism-review-fulltext.xml"
-    },
-    "question/mcq-0b42c26088729d1e1829b430/option/1@11f885c7c2212cea005072c0517573a4b1d8be12c76f065415cab1d0c2efb64d": {
-      "firstSix": "In the first group PHPT tertiary",
-      "locator": "section: 8. Differential Diagnoses",
-      "sha256": "d8f283ff39c1d8afa4ae5282d5cc1f2b6cba09d61747781cd52bfb27e1a1c40e",
-      "source": "guidelines/PMC13802938-2026-Diagnostics-approach-primary-hyperparathyroidism-review-fulltext.xml"
-    },
-    "question/mcq-0b42c26088729d1e1829b430/option/2@6d6cc03768ec669414019d9f9739ea376bc277c38b5a6777644fc8d67f7b405f": {
-      "firstSix": "TABLE 97-9 PTH-DEPENDENT AND PTH-INDEPENDENT CAUSES",
-      "locator": "p. 1538",
-      "sha256": "0dec9ffde607f9453e103a124add801e016ea01660dd0173b0ba46056cc5462a",
-      "source": "Hazzard 8e"
-    },
-    "question/mcq-0b42c26088729d1e1829b430/option/3@6fc5f270e0260369afe0550a4d60b9c56a620de5c0319f9a1df3d922cb4b1401": {
-      "firstSix": "cancer 1 25 OH vitamin D-dependent",
-      "locator": "p. 1538",
-      "sha256": "df5cb3121fdf167b468324d5a4345b48b96feba7bace5506d516afcdc66f1ebe",
-      "source": "Hazzard 8e"
-    },
     "question/mcq-0b42c26088729d1e1829b430/trap@6218259b42493bd5d1f5d30cdc8ac45abe0d26be7512fac53750ec2833dad6c2": {
       "firstSix": "TABLE 97-9 PTH-DEPENDENT AND PTH-INDEPENDENT CAUSES",
       "locator": "p. 1538",
@@ -58804,54 +58780,6 @@
       "sha256": "31f2a4c90dfb2ce6c83c96f1a5c39dcfe5fc0a8a690c2a79c30321a55731743c",
       "source": "Hazzard 8e"
     },
-    "question/mcq-1fdc6994bdb2136bf820d29c/opening@a9df7f6c3862111ed7498ea2538f35e7640ad80dbb70b60865159294ee959aaa": {
-      "firstSix": "Ideally for patients with large macroincidentalomas",
-      "locator": "section: 1.1–1.1.1 Evidence",
-      "sha256": "c43c550b2a7e7e45c9d0378c10343a1078ce81bdcabb4fa79ef98503b60d3c22",
-      "source": "guidelines/PMC5393422-Freda-2011-ES-pituitary-incidentaloma-guideline-fulltext.xml"
-    },
-    "question/mcq-1fdc6994bdb2136bf820d29c/opening@c6e19a85b84cfd5b7d5d8675a7e8825b21ed566c9fcbf2062fa911c38b66a8b3": {
-      "firstSix": "Ideally for patients with large macroincidentalomas",
-      "locator": "section: 1.1–1.1.1 Evidence",
-      "sha256": "c43c550b2a7e7e45c9d0378c10343a1078ce81bdcabb4fa79ef98503b60d3c22",
-      "source": "guidelines/PMC5393422-Freda-2011-ES-pituitary-incidentaloma-guideline-fulltext.xml"
-    },
-    "question/mcq-1fdc6994bdb2136bf820d29c/option/0@4cf18ed3452848961f5c16fb07bc8d45c131cb963960ee1530b7c2bcc1fd71b8": {
-      "firstSix": "Ideally for patients with large macroincidentalomas",
-      "locator": "section: 1.1–1.1.1 Evidence",
-      "sha256": "c43c550b2a7e7e45c9d0378c10343a1078ce81bdcabb4fa79ef98503b60d3c22",
-      "source": "guidelines/PMC5393422-Freda-2011-ES-pituitary-incidentaloma-guideline-fulltext.xml"
-    },
-    "question/mcq-1fdc6994bdb2136bf820d29c/option/1@42cce5f8e8f27b1136aaa785a7b46d51915037a20f7e97640325951dc6976ec7": {
-      "firstSix": "Another cause of decreased clearance of",
-      "locator": "p. 1527",
-      "sha256": "58d5eba4940d944dd668650076193ae18bacf585244c0ab7b353359e30e7eed8",
-      "source": "Hazzard 8e"
-    },
-    "question/mcq-1fdc6994bdb2136bf820d29c/option/2@cd615c60f24992d0a297e852f5d31b3bacdd3e55546366653c4246c0f3ce5ee3": {
-      "firstSix": "Serum prolactin measurement should be repeated",
-      "locator": "p. 1528",
-      "sha256": "ce77e865780b0aa25f46098eecf2a5841512c204386e63dc5231d3a9e712234c",
-      "source": "Hazzard 8e"
-    },
-    "question/mcq-1fdc6994bdb2136bf820d29c/option/3@cc89dc104f2575e38b10b7ba1191d9c84422c232e641ea0d85e112a850803cda": {
-      "firstSix": "TABLE 97-2 MEDICATIONS ASSOCIATED WITH HYPERPROLACTINEMIA",
-      "locator": "p. 1528",
-      "sha256": "c03b1bc9696c528b6c62462128c0efae6ff3e868f304284f851c388be8cb1287",
-      "source": "Hazzard 8e"
-    },
-    "question/mcq-1fdc6994bdb2136bf820d29c/trap@77e44c2fb4e01112b95509017b40d73dd5e1a415f8137562b9b5a3d29089f18f": {
-      "firstSix": "Another cause of decreased clearance of",
-      "locator": "p. 1527",
-      "sha256": "58d5eba4940d944dd668650076193ae18bacf585244c0ab7b353359e30e7eed8",
-      "source": "Hazzard 8e"
-    },
-    "question/mcq-1fdc6994bdb2136bf820d29c/trap@e36d23e91267c3e84d27a0a2e61914775af8cce551275860ff21a43655650379": {
-      "firstSix": "Ideally for patients with large macroincidentalomas",
-      "locator": "section: 1.1–1.1.1 Evidence",
-      "sha256": "c43c550b2a7e7e45c9d0378c10343a1078ce81bdcabb4fa79ef98503b60d3c22",
-      "source": "guidelines/PMC5393422-Freda-2011-ES-pituitary-incidentaloma-guideline-fulltext.xml"
-    },
     "question/mcq-2076d53fe2af0cc1e467bd65/opening@786b7f01b4ee97cfaf5d9e8d9db2db3179d0b71db5fdf43b8caeeafb5e7436a5": {
       "firstSix": "After initiation in the neocortex Aβ",
       "locator": "section: Neuropathological hallmark lesions",
@@ -59219,30 +59147,6 @@
       "source": "guidelines/PMC13802938-2026-Diagnostics-approach-primary-hyperparathyroidism-review-fulltext.xml"
     },
     "question/mcq-33d8e893909c5c615bc0c7b0/opening@b9cd7f55b94ce3eea22efbaeb9139ff97d64b2f425a442d36289b61e98edd375": {
-      "firstSix": "Thus surgery is mandatory for symptomatic",
-      "locator": "section: 9.1. Surgical Treatment of Primary Hyperparathyroidism (PHPT)",
-      "sha256": "453e382aa605b8fdf51c8aa16372b5b3b4cc1ac48af76c82ffcfeba152f28b4a",
-      "source": "guidelines/PMC13802938-2026-Diagnostics-approach-primary-hyperparathyroidism-review-fulltext.xml"
-    },
-    "question/mcq-33d8e893909c5c615bc0c7b0/option/0@c9ab200427758a7bb28db1d57192b9837e1d9e65c1e8f1f5bf99885d9206c12a": {
-      "firstSix": "Thus surgery is mandatory for symptomatic",
-      "locator": "section: 9.1. Surgical Treatment of Primary Hyperparathyroidism (PHPT)",
-      "sha256": "453e382aa605b8fdf51c8aa16372b5b3b4cc1ac48af76c82ffcfeba152f28b4a",
-      "source": "guidelines/PMC13802938-2026-Diagnostics-approach-primary-hyperparathyroidism-review-fulltext.xml"
-    },
-    "question/mcq-33d8e893909c5c615bc0c7b0/option/1@b8eaaea715923f5b17213649aa1aae3be06abaa85c655c1e1f3d4151c42379e8": {
-      "firstSix": "Thus surgery is mandatory for symptomatic",
-      "locator": "section: 9.1. Surgical Treatment of Primary Hyperparathyroidism (PHPT)",
-      "sha256": "453e382aa605b8fdf51c8aa16372b5b3b4cc1ac48af76c82ffcfeba152f28b4a",
-      "source": "guidelines/PMC13802938-2026-Diagnostics-approach-primary-hyperparathyroidism-review-fulltext.xml"
-    },
-    "question/mcq-33d8e893909c5c615bc0c7b0/option/2@0d5d5a332c96bf99255523c49a52bfee5038cbdff9abcc53836a376d0ce1be8b": {
-      "firstSix": "Thus surgery is mandatory for symptomatic",
-      "locator": "section: 9.1. Surgical Treatment of Primary Hyperparathyroidism (PHPT)",
-      "sha256": "453e382aa605b8fdf51c8aa16372b5b3b4cc1ac48af76c82ffcfeba152f28b4a",
-      "source": "guidelines/PMC13802938-2026-Diagnostics-approach-primary-hyperparathyroidism-review-fulltext.xml"
-    },
-    "question/mcq-33d8e893909c5c615bc0c7b0/option/3@4c80f9a2531e6c6a84f1abf89395029e6a45af045cadeb5d995ac9f49a859ec7": {
       "firstSix": "Thus surgery is mandatory for symptomatic",
       "locator": "section: 9.1. Surgical Treatment of Primary Hyperparathyroidism (PHPT)",
       "sha256": "453e382aa605b8fdf51c8aa16372b5b3b4cc1ac48af76c82ffcfeba152f28b4a",
@@ -61156,54 +61060,6 @@
       "sha256": "90d1566d4b41f59ecc0bb82e6d1fc83082f5a00250835855a22c0db69592b76f",
       "source": "guidelines/AHRQ-Preventing-Pressure-Ulcers-Toolkit-Tools-3D-Braden-3E-Norton.html"
     },
-    "question/mcq-b2e0cd4e02dcb2bc030eed72/key-note@01a4e0b8393086b242466fb352a0cdc9d8a77f4fa0769007d5667b1cfb621d2c": {
-      "firstSix": "However it suggests no definite cutoff",
-      "locator": "section: ASSESSMENT OF MALIGNANCY RISK",
-      "sha256": "16df896f3a1592a697263e152328e870027d08044a23e8c7c776073ca6d7ba1a",
-      "source": "guidelines/PMC10475962-2023-EndocrinolMetab-adrenal-incidentaloma-guideline-updates-review-fulltext.xml"
-    },
-    "question/mcq-b2e0cd4e02dcb2bc030eed72/key-note@beec95e41baba6c2de887eb13f7fde50525c56bca415c879c7b63891079ee48d": {
-      "firstSix": "Low radiodensity due to fat content",
-      "locator": "p. 1532",
-      "sha256": "949998d168f87b9b2c78c6a564d7e462100996418619539bd1df43f42d232257",
-      "source": "Hazzard 8e"
-    },
-    "question/mcq-b2e0cd4e02dcb2bc030eed72/opening@151076f82ce294a44cf72e6fcbb0e2dc921fa35f2a7c6f147e6c7665adbcd2d5": {
-      "firstSix": "However it suggests no definite cutoff",
-      "locator": "section: ASSESSMENT OF MALIGNANCY RISK",
-      "sha256": "16df896f3a1592a697263e152328e870027d08044a23e8c7c776073ca6d7ba1a",
-      "source": "guidelines/PMC10475962-2023-EndocrinolMetab-adrenal-incidentaloma-guideline-updates-review-fulltext.xml"
-    },
-    "question/mcq-b2e0cd4e02dcb2bc030eed72/option/0@e48fa892bfad23e1ad83a05ff9e09dbd9fa051cea3398696e7c55800cfe434a7": {
-      "firstSix": "Nonfunctioning adrenal tumors with 11 to",
-      "locator": "section: ASSESSMENT OF MALIGNANCY RISK",
-      "sha256": "5ee6ba997a36d9d0b3c13500ab5a937793f957114ae79a792c380b5f2a39157b",
-      "source": "guidelines/PMC10475962-2023-EndocrinolMetab-adrenal-incidentaloma-guideline-updates-review-fulltext.xml"
-    },
-    "question/mcq-b2e0cd4e02dcb2bc030eed72/option/1@daad87a6c92d6c89201c41ad04b977d67e7fee616d44fe43c889fd57580f345f": {
-      "firstSix": "In all patients considered for surgery",
-      "locator": "section: ASSESSMENT OF HORMONE SECRETION",
-      "sha256": "76f88e545ce78a75cc270d7ec841597fe51ce5719555da5646b1972d98383fa7",
-      "source": "guidelines/PMC10475962-2023-EndocrinolMetab-adrenal-incidentaloma-guideline-updates-review-fulltext.xml"
-    },
-    "question/mcq-b2e0cd4e02dcb2bc030eed72/option/2@c099409f7d0ba06210ccde09d93b0ffdb3d1177ddad5a342d65da73ee6472e80": {
-      "firstSix": "However it suggests no definite cutoff",
-      "locator": "section: ASSESSMENT OF MALIGNANCY RISK",
-      "sha256": "16df896f3a1592a697263e152328e870027d08044a23e8c7c776073ca6d7ba1a",
-      "source": "guidelines/PMC10475962-2023-EndocrinolMetab-adrenal-incidentaloma-guideline-updates-review-fulltext.xml"
-    },
-    "question/mcq-b2e0cd4e02dcb2bc030eed72/option/3@548a1bf7991c17b75cdf0ca282ff7c8cf0b31aaeb9e459e5307cf8b912f13b18": {
-      "firstSix": "In all patients considered for surgery",
-      "locator": "section: ASSESSMENT OF HORMONE SECRETION",
-      "sha256": "76f88e545ce78a75cc270d7ec841597fe51ce5719555da5646b1972d98383fa7",
-      "source": "guidelines/PMC10475962-2023-EndocrinolMetab-adrenal-incidentaloma-guideline-updates-review-fulltext.xml"
-    },
-    "question/mcq-b2e0cd4e02dcb2bc030eed72/trap@d9063776100f95e3aeac41362302de2e5df2acbd07bdcb57955c5a2f61875575": {
-      "firstSix": "Nonfunctioning adrenal tumors with 11 to",
-      "locator": "section: ASSESSMENT OF MALIGNANCY RISK",
-      "sha256": "5ee6ba997a36d9d0b3c13500ab5a937793f957114ae79a792c380b5f2a39157b",
-      "source": "guidelines/PMC10475962-2023-EndocrinolMetab-adrenal-incidentaloma-guideline-updates-review-fulltext.xml"
-    },
     "question/mcq-b9045b6d20067c67555dbe39/opening@81bf91b52288d1fa8dae944ae949521ef5ecd0a8ca6846f577ae99a80c061b0d": {
       "firstSix": "1C Guideline 1.2.2 Monitoring of patients",
       "locator": "PDF p. 11",
@@ -61869,48 +61725,6 @@
       "locator": "p. 1532",
       "sha256": "72f47c754b3b9cb458a461c284c7101a6502ee469d2b1e3a3008112b768bd4b7",
       "source": "Hazzard 8e"
-    },
-    "question/mcq-e58e609b4c5c37b896499606/opening@b47150775ab543ca6bf6d631fa6edac185c99356522ead31afdc59935755f355": {
-      "firstSix": "However in the ESE guideline growth",
-      "locator": "section: ASSESSMENT OF MALIGNANCY RISK",
-      "sha256": "25e61ee064381ec3b35cfe46e246f5f89746b619c16e10b0a7cbd70a21020aac",
-      "source": "guidelines/PMC10475962-2023-EndocrinolMetab-adrenal-incidentaloma-guideline-updates-review-fulltext.xml"
-    },
-    "question/mcq-e58e609b4c5c37b896499606/opening@d43ef42560ec48c4fb8d51663b07b5e5d1f810dbdcea87a486f078bf8e933820": {
-      "firstSix": "However in the ESE guideline growth",
-      "locator": "section: ASSESSMENT OF MALIGNANCY RISK",
-      "sha256": "25e61ee064381ec3b35cfe46e246f5f89746b619c16e10b0a7cbd70a21020aac",
-      "source": "guidelines/PMC10475962-2023-EndocrinolMetab-adrenal-incidentaloma-guideline-updates-review-fulltext.xml"
-    },
-    "question/mcq-e58e609b4c5c37b896499606/option/0@40a88b0530087585fa06660f6c76ef984f67bf968873804c315ecd3b75abed86": {
-      "firstSix": "However in the ESE guideline growth",
-      "locator": "section: ASSESSMENT OF MALIGNANCY RISK",
-      "sha256": "25e61ee064381ec3b35cfe46e246f5f89746b619c16e10b0a7cbd70a21020aac",
-      "source": "guidelines/PMC10475962-2023-EndocrinolMetab-adrenal-incidentaloma-guideline-updates-review-fulltext.xml"
-    },
-    "question/mcq-e58e609b4c5c37b896499606/option/1@cc83111cfbaf845dc05920175bb3a2fc55083426ed904337b36ccc3f161d8235": {
-      "firstSix": "However in the ESE guideline growth",
-      "locator": "section: ASSESSMENT OF MALIGNANCY RISK",
-      "sha256": "25e61ee064381ec3b35cfe46e246f5f89746b619c16e10b0a7cbd70a21020aac",
-      "source": "guidelines/PMC10475962-2023-EndocrinolMetab-adrenal-incidentaloma-guideline-updates-review-fulltext.xml"
-    },
-    "question/mcq-e58e609b4c5c37b896499606/option/2@65264af3a13610829d07a511ba6092f2af16d86dc7afff85684fc0b23ad09319": {
-      "firstSix": "However in the ESE guideline growth",
-      "locator": "section: ASSESSMENT OF MALIGNANCY RISK",
-      "sha256": "25e61ee064381ec3b35cfe46e246f5f89746b619c16e10b0a7cbd70a21020aac",
-      "source": "guidelines/PMC10475962-2023-EndocrinolMetab-adrenal-incidentaloma-guideline-updates-review-fulltext.xml"
-    },
-    "question/mcq-e58e609b4c5c37b896499606/option/3@54458813402546992d0d9a777ea9aeeedad08d29cd8337dfc029a05fe87ddb42": {
-      "firstSix": "However in the ESE guideline growth",
-      "locator": "section: ASSESSMENT OF MALIGNANCY RISK",
-      "sha256": "25e61ee064381ec3b35cfe46e246f5f89746b619c16e10b0a7cbd70a21020aac",
-      "source": "guidelines/PMC10475962-2023-EndocrinolMetab-adrenal-incidentaloma-guideline-updates-review-fulltext.xml"
-    },
-    "question/mcq-e58e609b4c5c37b896499606/trap@6d8cab65183f700fe6280a4c58dcc9773b3c2450f50b4ad5aa47a50b1e13a67a": {
-      "firstSix": "However in the ESE guideline growth",
-      "locator": "section: ASSESSMENT OF MALIGNANCY RISK",
-      "sha256": "25e61ee064381ec3b35cfe46e246f5f89746b619c16e10b0a7cbd70a21020aac",
-      "source": "guidelines/PMC10475962-2023-EndocrinolMetab-adrenal-incidentaloma-guideline-updates-review-fulltext.xml"
     },
     "question/mcq-e5f3573850dfa51ad7e78fab/opening@44f8a175f25d57ed905afab08cc71b09b3d6ebaabb6f12eb99f8b76974cf5b5e": {
       "firstSix": "The final step is for the",
@@ -62583,30 +62397,6 @@
       "locator": "section: dosage_and_administration",
       "firstSix": "Therefore no dose adjustment is required",
       "sha256": "663df88afb7093db96f26ac9658d9a8bd0a3129269a383c0346e0c0045a8c2ec"
-    },
-    "question/mcq-02df4347afa815f96ffd12a0/option/1@b57d8bfc419e4b74740ddc72cb1f2931ea972a758d4d63e200356d96d3fa37dc": {
-      "source": "guidelines/FDA-label-Reclast-zoledronic-acid-2026-openFDA.json",
-      "locator": "section: indications_and_usage",
-      "firstSix": "Treatment is indicated in patients with",
-      "sha256": "f7799d4f1829302f7f1f4919a4f3023c7ca24b7dcc627b201d03a50cb9f334e6"
-    },
-    "question/mcq-02df4347afa815f96ffd12a0/option/2@12675d719859184cc8283601e7b1ef12509be44b148c0d055c4b5e0ec175bfcc": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1542",
-      "firstSix": "In most patients clinical remission following",
-      "sha256": "e3fedd1410385d540a5e38d08db3134ea983c91f26d639ea35a5526f42572905"
-    },
-    "question/mcq-02df4347afa815f96ffd12a0/option/2@c3793ef03d95bbe06380d65936d2e558ab93c2f6a8526ed8e3d20ee550356c3a": {
-      "source": "guidelines/FDA-label-Reclast-zoledronic-acid-2026-openFDA.json",
-      "locator": "section: dosage_and_administration",
-      "firstSix": "Re-treatment of Paget's Disease After a",
-      "sha256": "59dc7ee88fd2635f443ad3c59a6f18627e9c3c5fb0083dd0670ceca209136574"
-    },
-    "question/mcq-02df4347afa815f96ffd12a0/option/3@668418f64fe65b22c9679c94fe4d1e8dbd54d2419c9f7fee313f0ee1fa049a1f": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1542",
-      "firstSix": "The bisphosphonate zoledronic acid 5 mg",
-      "sha256": "f318504083bc421437397d19c79e4a9955e51d99554254311d8a11fc14ff06d5"
     },
     "question/mcq-02df4347afa815f96ffd12a0/trap@9c835cd2a754d258812827eece25941bf612b964180dfe539c08683bd58753a9": {
       "source": "Hazzard 8e",
@@ -139057,6 +138847,72 @@
       "firstSix": "In addition whereas AMT-4 O3DY and",
       "sha256": "64b86b3b6ef5219882e46c492838cd388e307dc650f853f1d4f7f6a08dcaa3d5"
     },
+    "question/mcq-02df4347afa815f96ffd12a0/option/1@668418f64fe65b22c9679c94fe4d1e8dbd54d2419c9f7fee313f0ee1fa049a1f": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1542",
+      "firstSix": "The bisphosphonate zoledronic acid 5 mg",
+      "sha256": "f318504083bc421437397d19c79e4a9955e51d99554254311d8a11fc14ff06d5"
+    },
+    "question/mcq-02df4347afa815f96ffd12a0/option/2@b57d8bfc419e4b74740ddc72cb1f2931ea972a758d4d63e200356d96d3fa37dc": {
+      "source": "guidelines/FDA-label-Reclast-zoledronic-acid-2026-openFDA.json",
+      "locator": "section: indications_and_usage",
+      "firstSix": "Treatment is indicated in patients with",
+      "sha256": "f7799d4f1829302f7f1f4919a4f3023c7ca24b7dcc627b201d03a50cb9f334e6"
+    },
+    "question/mcq-02df4347afa815f96ffd12a0/option/3@12675d719859184cc8283601e7b1ef12509be44b148c0d055c4b5e0ec175bfcc": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1542",
+      "firstSix": "In most patients clinical remission following",
+      "sha256": "e3fedd1410385d540a5e38d08db3134ea983c91f26d639ea35a5526f42572905"
+    },
+    "question/mcq-02df4347afa815f96ffd12a0/option/3@c3793ef03d95bbe06380d65936d2e558ab93c2f6a8526ed8e3d20ee550356c3a": {
+      "source": "guidelines/FDA-label-Reclast-zoledronic-acid-2026-openFDA.json",
+      "locator": "section: dosage_and_administration",
+      "firstSix": "Re-treatment of Paget's Disease After a",
+      "sha256": "59dc7ee88fd2635f443ad3c59a6f18627e9c3c5fb0083dd0670ceca209136574"
+    },
+    "question/mcq-0325bba664291043c78b30fa/opening@8c785c839c9f1a64ace26b8e73df2e293eeb4354e7bab3e1bd8bb286c65df4a6": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1529",
+      "firstSix": "For a large 1 cm pituitary",
+      "sha256": "e1be6296e3b4e6a1c44277cbe88c7e669c584887eca847af9ff13b4a728b5c7d"
+    },
+    "question/mcq-0325bba664291043c78b30fa/opening@9454b1110803e212e5feffb3b70a960fd63c626c663cabbf8af83e930d3ec739": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1529",
+      "firstSix": "The minimum evaluation for a solid",
+      "sha256": "f6b26604cbb62462c725304fbaae754d64c00cb00597f1d3f00c6be6ed99b9a4"
+    },
+    "question/mcq-0325bba664291043c78b30fa/option/0@e110650fb0fe6839cbc6a3f90a1b6086646114dd294326fc7dbc6e8a308f5943": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1529",
+      "firstSix": "For a large 1 cm pituitary",
+      "sha256": "e1be6296e3b4e6a1c44277cbe88c7e669c584887eca847af9ff13b4a728b5c7d"
+    },
+    "question/mcq-0325bba664291043c78b30fa/option/1@4bc89d490cc31a13c568f504c10a5e43cc90a0ef2b9af6a1d4151fd1d6c9125a": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1528",
+      "firstSix": "In general women 65 years or",
+      "sha256": "147f0014d602ff8dd3d6200712c51050d115f94851f93ddf074b52b4f6663186"
+    },
+    "question/mcq-0325bba664291043c78b30fa/option/2@5dfa9babb56dc06c65f92b13eba2d1f1a9f947c34d2dbf07d7c2065b37dc9999": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1529",
+      "firstSix": "The minimum evaluation for a solid",
+      "sha256": "f6b26604cbb62462c725304fbaae754d64c00cb00597f1d3f00c6be6ed99b9a4"
+    },
+    "question/mcq-0325bba664291043c78b30fa/option/3@bc104a8ad0c39fe4510ebdde05511076670c7de7933a01fccfd2538fd051bc6b": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1529",
+      "firstSix": "The minimum evaluation for a solid",
+      "sha256": "f6b26604cbb62462c725304fbaae754d64c00cb00597f1d3f00c6be6ed99b9a4"
+    },
+    "question/mcq-0325bba664291043c78b30fa/trap@4469b96e941a746c65ce47c3fd97cbe25c3fadad4451daceac525f0d1fabada8": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1529",
+      "firstSix": "For a large 1 cm pituitary",
+      "sha256": "e1be6296e3b4e6a1c44277cbe88c7e669c584887eca847af9ff13b4a728b5c7d"
+    },
     "question/mcq-0689d2ccd8efb6a3add776e0/opening@49d924e5edd16a4c315c9c42dd7786d5e8a933c42746f73ed39566d5e2796fcb": {
       "source": "Hazzard 8e",
       "locator": "p. 860",
@@ -139098,6 +138954,108 @@
       "locator": "p. 858",
       "firstSix": "MEMORY ATTENTION EXECUTIVE FUNCTIONS LANGUAGE VISUOSPATIAL",
       "sha256": "6cb18fd682d88304a697bcd8624543e6e93754b875430089d43664fa8e80ffb8"
+    },
+    "question/mcq-07366590cb40ed0c2a9415ec/opening@b7ac923c1b13573c55dc5c8082d52a142386ebb312ae64ae28001f595329a2f0": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1531",
+      "firstSix": "On the other hand primary hypoadrenalism",
+      "sha256": "e75c807bb025b261e79bb4286bb7aa23386d03c5ee60e5eae8a62abfcb78fd1f"
+    },
+    "question/mcq-07366590cb40ed0c2a9415ec/option/0@fd7273a5cc117bd1d5c735a594fcd0c8176f65d22ff21d4417c6e7d0c0a82afe": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1531",
+      "firstSix": "The most common cause of primary",
+      "sha256": "94b780f98c0e21b1269db3d350135f6f463e2db7cc243b818ff6884d0a7cd212"
+    },
+    "question/mcq-07366590cb40ed0c2a9415ec/option/1@ebd6120e9b009bc8939ebba14af75309d3a273a6b49c188045c26db261cad55d": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1531",
+      "firstSix": "Primary adrenal insufficiency due to tuberculosis",
+      "sha256": "fde4518f91b713ef95a9677ef4e0e83ff2d10f999891dffe52a5f604919c73b3"
+    },
+    "question/mcq-07366590cb40ed0c2a9415ec/option/2@12163a09ad09c29a9366ddcd4763333ea5a6f935d290a878121ef142cc1f899e": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1531",
+      "firstSix": "Patients with secondary adrenal insufficiency due",
+      "sha256": "4fc50053b227476ea5580646cfbd15a30fb3124a3c8d840977e09d44e75f86af"
+    },
+    "question/mcq-07366590cb40ed0c2a9415ec/option/3@18e00abca686c7c64c377ae289f4309537948b23573e207bd9c9b22a7e812bd9": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1531",
+      "firstSix": "2 Has the patient been on",
+      "sha256": "d67d5fd4d47683c486895813e555457b1cba7c19fcbbffbde887e42ea164341d"
+    },
+    "question/mcq-07366590cb40ed0c2a9415ec/trap@a41e8829749ec46d5ed720010c3ee78ddbf5733760be62df92deb4942512aa6b": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1531",
+      "firstSix": "The most common cause of primary",
+      "sha256": "94b780f98c0e21b1269db3d350135f6f463e2db7cc243b818ff6884d0a7cd212"
+    },
+    "question/mcq-0a525a13942e8f80b25d8a37/opening@044e205ab34df979ece1ea68bf96ba5bf9350dfa1e79fcf010fddbf936c60329": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1538",
+      "firstSix": "TABLE 97-9 PTH-DEPENDENT AND PTH-INDEPENDENT CAUSES",
+      "sha256": "443d0a6030eafd5b4dfb634c1c3423a655512263d33d1681d68b3d86f61bc53b"
+    },
+    "question/mcq-0a525a13942e8f80b25d8a37/opening@afd1e60654974bbaf2fc8c373d6a63c003f751c298775e325e6307045c1000bf": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1538",
+      "firstSix": "TABLE 97-9 PTH-DEPENDENT AND PTH-INDEPENDENT CAUSES",
+      "sha256": "0dec9ffde607f9453e103a124add801e016ea01660dd0173b0ba46056cc5462a"
+    },
+    "question/mcq-0a525a13942e8f80b25d8a37/option/0@180e7666b82bf84c295fa5f481323924cb9cc3d9adf6c0cb8aad413762fea62f": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1538",
+      "firstSix": "TABLE 97-9 PTH-DEPENDENT AND PTH-INDEPENDENT CAUSES",
+      "sha256": "0dec9ffde607f9453e103a124add801e016ea01660dd0173b0ba46056cc5462a"
+    },
+    "question/mcq-0a525a13942e8f80b25d8a37/option/1@547cee2b81e217c004626ad477fd333370ee9ea98cf8aed22ce79f351119e643": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1538",
+      "firstSix": "Humoral hypercalcemia of malignancy PTHrp-mediated eg",
+      "sha256": "4a01e3a3af84aa27ce6ccaae1d5906ef5960598a748641dc9014611665842da8"
+    },
+    "question/mcq-0a525a13942e8f80b25d8a37/option/2@a1825e144c1bccf54410e29d357d6353d37c2115ca0ec83dc8fc0fbbe751dc77": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1538",
+      "firstSix": "Lithium-induced hypercalcemia",
+      "sha256": "ecda9ee24941f080c2e250ee0d6bb1ec278d4d683f27dbca01fa8e4193b3eb74"
+    },
+    "question/mcq-0a525a13942e8f80b25d8a37/option/3@b74a68b73637d6553573d83f7ee23f2f0b802e0cb47b33021432f0aaa50bd1f1": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1538",
+      "firstSix": "TABLE 97-9 PTH-DEPENDENT AND PTH-INDEPENDENT CAUSES",
+      "sha256": "0dec9ffde607f9453e103a124add801e016ea01660dd0173b0ba46056cc5462a"
+    },
+    "question/mcq-0a525a13942e8f80b25d8a37/trap@30920753f438360bf8795683e48e7de13ca92fa2d0de281878ff8a6229a9f4a9": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1538",
+      "firstSix": "TABLE 97-9 PTH-DEPENDENT AND PTH-INDEPENDENT CAUSES",
+      "sha256": "0dec9ffde607f9453e103a124add801e016ea01660dd0173b0ba46056cc5462a"
+    },
+    "question/mcq-0b42c26088729d1e1829b430/option/0@11f885c7c2212cea005072c0517573a4b1d8be12c76f065415cab1d0c2efb64d": {
+      "firstSix": "In the first group PHPT tertiary",
+      "locator": "section: 8. Differential Diagnoses",
+      "sha256": "d8f283ff39c1d8afa4ae5282d5cc1f2b6cba09d61747781cd52bfb27e1a1c40e",
+      "source": "guidelines/PMC13802938-2026-Diagnostics-approach-primary-hyperparathyroidism-review-fulltext.xml"
+    },
+    "question/mcq-0b42c26088729d1e1829b430/option/1@6d6cc03768ec669414019d9f9739ea376bc277c38b5a6777644fc8d67f7b405f": {
+      "firstSix": "TABLE 97-9 PTH-DEPENDENT AND PTH-INDEPENDENT CAUSES",
+      "locator": "p. 1538",
+      "sha256": "0dec9ffde607f9453e103a124add801e016ea01660dd0173b0ba46056cc5462a",
+      "source": "Hazzard 8e"
+    },
+    "question/mcq-0b42c26088729d1e1829b430/option/2@6fc5f270e0260369afe0550a4d60b9c56a620de5c0319f9a1df3d922cb4b1401": {
+      "firstSix": "cancer 1 25 OH vitamin D-dependent",
+      "locator": "p. 1538",
+      "sha256": "df5cb3121fdf167b468324d5a4345b48b96feba7bace5506d516afcdc66f1ebe",
+      "source": "Hazzard 8e"
+    },
+    "question/mcq-0b42c26088729d1e1829b430/option/3@a0209a14d6eb33eab88859403bdfe432e1a4883ae2284210c0b6d2bfe00e3092": {
+      "firstSix": "The assessment of 24 h urinary",
+      "locator": "section: 8. Differential Diagnoses",
+      "sha256": "480f0caba884227fc4bdfdd8f52a18907443dd815b1915debaf267adc8c6fe91",
+      "source": "guidelines/PMC13802938-2026-Diagnostics-approach-primary-hyperparathyroidism-review-fulltext.xml"
     },
     "question/mcq-1106311276143090e0b74e3d/opening@deb6cdf296ea6ae13317685d2ae93e6773b030a9bd97daba735713a9209671c4": {
       "source": "Hazzard 8e",
@@ -139176,6 +139134,54 @@
       "locator": "p. 860",
       "firstSix": "Interestingly the association between cognitive impairment",
       "sha256": "2e94f9b5b6bc70678c5253328c0780a3094f29ef92d52a122bed365f071908f6"
+    },
+    "question/mcq-1fdc6994bdb2136bf820d29c/opening@121484fe1ba4c2545047c5b980762a84604470ebe878441baf24b48b1ba94b3e": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1529",
+      "firstSix": "For a large 1 cm pituitary",
+      "sha256": "e1be6296e3b4e6a1c44277cbe88c7e669c584887eca847af9ff13b4a728b5c7d"
+    },
+    "question/mcq-1fdc6994bdb2136bf820d29c/opening@8acc9123450830a3e7ba117cff2cd855cca6424695948858818bb0a03d90af15": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1529",
+      "firstSix": "Pituitary macroincidentalomas are surveilled with serial",
+      "sha256": "c00e0d3554d5d508dd18ef7e4cdb0f1866388ea2809e2a82a3b8e4b2fb720ff3"
+    },
+    "question/mcq-1fdc6994bdb2136bf820d29c/option/0@47976a0d9fd68f0bc4b386b6c6dc44f1f8186b740f3b743827e3fc9e9505cb14": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1528",
+      "firstSix": "Serum prolactin measurement should be repeated",
+      "sha256": "ce77e865780b0aa25f46098eecf2a5841512c204386e63dc5231d3a9e712234c"
+    },
+    "question/mcq-1fdc6994bdb2136bf820d29c/option/1@8e5a00dc18b58258ce94efa0910a9a7ad3d135529e224734f4e339273710828e": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1528",
+      "firstSix": "In general prolactinomas are treated with",
+      "sha256": "54a94a48a38005190c868b26acac5e6b0e82556f2cb2ccf9994a854987fcee7f"
+    },
+    "question/mcq-1fdc6994bdb2136bf820d29c/option/2@95b7e7f2f564bc8a804b0fd66c88a931da13baf8f4c0ca388551b948a45f3097": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1529",
+      "firstSix": "For a large 1 cm pituitary",
+      "sha256": "e1be6296e3b4e6a1c44277cbe88c7e669c584887eca847af9ff13b4a728b5c7d"
+    },
+    "question/mcq-1fdc6994bdb2136bf820d29c/option/3@34fe17807be9c14f4fbdc98842231ab1df5178f1195b4445c572f2d41bd325b4": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1529",
+      "firstSix": "The most common causes of chronic",
+      "sha256": "cdf3280da6bd4ac4181064f00708b23d930e203aec47f223893b8b47f9d097d6"
+    },
+    "question/mcq-1fdc6994bdb2136bf820d29c/option/3@6091d4d593c3143be1268ddda3c7703f3166743f5fe52df3c4c50d7fb1dd42dc": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1529",
+      "firstSix": "Pituitary macroincidentalomas are surveilled with serial",
+      "sha256": "c00e0d3554d5d508dd18ef7e4cdb0f1866388ea2809e2a82a3b8e4b2fb720ff3"
+    },
+    "question/mcq-1fdc6994bdb2136bf820d29c/trap@d59f04f8879bd2cee303333671f148bab7b186723e7b0e1860a30d2c539da82d": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1528",
+      "firstSix": "Serum prolactin measurement should be repeated",
+      "sha256": "ce77e865780b0aa25f46098eecf2a5841512c204386e63dc5231d3a9e712234c"
     },
     "question/mcq-1fedbad3de1497edafbdec95/opening@034e5aa8873feb8f4a500c1be3a0bb9b169bd176074c781c6e32ee7f72222fda": {
       "source": "Hazzard 8e",
@@ -139381,6 +139387,66 @@
       "firstSix": "For instance after controlling for processing",
       "sha256": "96e3dd1fe7f1354df8d5f8cd671da74d1fea0907620597bd6aac1031349c8494"
     },
+    "question/mcq-33d8e893909c5c615bc0c7b0/option/0@4c80f9a2531e6c6a84f1abf89395029e6a45af045cadeb5d995ac9f49a859ec7": {
+      "firstSix": "Thus surgery is mandatory for symptomatic",
+      "locator": "section: 9.1. Surgical Treatment of Primary Hyperparathyroidism (PHPT)",
+      "sha256": "453e382aa605b8fdf51c8aa16372b5b3b4cc1ac48af76c82ffcfeba152f28b4a",
+      "source": "guidelines/PMC13802938-2026-Diagnostics-approach-primary-hyperparathyroidism-review-fulltext.xml"
+    },
+    "question/mcq-33d8e893909c5c615bc0c7b0/option/1@c9ab200427758a7bb28db1d57192b9837e1d9e65c1e8f1f5bf99885d9206c12a": {
+      "firstSix": "Thus surgery is mandatory for symptomatic",
+      "locator": "section: 9.1. Surgical Treatment of Primary Hyperparathyroidism (PHPT)",
+      "sha256": "453e382aa605b8fdf51c8aa16372b5b3b4cc1ac48af76c82ffcfeba152f28b4a",
+      "source": "guidelines/PMC13802938-2026-Diagnostics-approach-primary-hyperparathyroidism-review-fulltext.xml"
+    },
+    "question/mcq-33d8e893909c5c615bc0c7b0/option/2@b8eaaea715923f5b17213649aa1aae3be06abaa85c655c1e1f3d4151c42379e8": {
+      "firstSix": "Thus surgery is mandatory for symptomatic",
+      "locator": "section: 9.1. Surgical Treatment of Primary Hyperparathyroidism (PHPT)",
+      "sha256": "453e382aa605b8fdf51c8aa16372b5b3b4cc1ac48af76c82ffcfeba152f28b4a",
+      "source": "guidelines/PMC13802938-2026-Diagnostics-approach-primary-hyperparathyroidism-review-fulltext.xml"
+    },
+    "question/mcq-33d8e893909c5c615bc0c7b0/option/3@0d5d5a332c96bf99255523c49a52bfee5038cbdff9abcc53836a376d0ce1be8b": {
+      "firstSix": "Thus surgery is mandatory for symptomatic",
+      "locator": "section: 9.1. Surgical Treatment of Primary Hyperparathyroidism (PHPT)",
+      "sha256": "453e382aa605b8fdf51c8aa16372b5b3b4cc1ac48af76c82ffcfeba152f28b4a",
+      "source": "guidelines/PMC13802938-2026-Diagnostics-approach-primary-hyperparathyroidism-review-fulltext.xml"
+    },
+    "question/mcq-3582ecfafbe5296673bbc430/opening@82370bd0689fe701c70b3f76a44d638937505bf556bea63f411787fcc02d05cd": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1538",
+      "firstSix": "Treatment Management of older patients with",
+      "sha256": "a27166e9afbb15517e63452cd01f16cb84b1f68adc9880faa62b55c8956a1587"
+    },
+    "question/mcq-3582ecfafbe5296673bbc430/option/0@10e85208817453052c0d59e1369cba5fff68bc652249b5f61e74b89ee1f78103": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1539",
+      "firstSix": "However cinacalcet has not been shown",
+      "sha256": "8637a094a7c0e1fa20518e45d461b399031ad8721640fa0b26286011eec472de"
+    },
+    "question/mcq-3582ecfafbe5296673bbc430/option/1@e911bc35d89151ee4c4e12b73fec097cfc6434c8114b60fe5304f705739390d9": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1538",
+      "firstSix": "Treatment Management of older patients with",
+      "sha256": "a27166e9afbb15517e63452cd01f16cb84b1f68adc9880faa62b55c8956a1587"
+    },
+    "question/mcq-3582ecfafbe5296673bbc430/option/2@79e0fcaacd61154f13e25e744cdb423b9b68c33cdf49de11681026bce1474dbe": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1538",
+      "firstSix": "Treatment Management of older patients with",
+      "sha256": "a27166e9afbb15517e63452cd01f16cb84b1f68adc9880faa62b55c8956a1587"
+    },
+    "question/mcq-3582ecfafbe5296673bbc430/option/3@a1e5f8156b6b18fc72d31e452ee1c4191d68b4f5858aa83b204c88d8e190b044": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1538",
+      "firstSix": "Finally 24-hour urine calcium and creatinine",
+      "sha256": "4564b2b5d9e638d5b730e5e8f9c27c78b01a202ba3c9c918abd8da5a6b2430e1"
+    },
+    "question/mcq-3582ecfafbe5296673bbc430/trap@4c294296bf54581fc70f822a130960e304b33506a284a8395b6bf96e95f7c6eb": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1538",
+      "firstSix": "Treatment Management of older patients with",
+      "sha256": "a27166e9afbb15517e63452cd01f16cb84b1f68adc9880faa62b55c8956a1587"
+    },
     "question/mcq-36c6ae75e01c7b34ab35e0b9/opening@18a46c58b2e7a9f3d560249b5fff3f8894109bf3ad85c1979ec2b35258f6f54c": {
       "source": "Hazzard 8e",
       "locator": "p. 867",
@@ -139422,6 +139488,252 @@
       "locator": "p. 867",
       "firstSix": "While cognitive screeners such as the",
       "sha256": "35348cefe15f72df7884e1c29653d9820830fc410eb3fb96fff55a16a3e0707f"
+    },
+    "question/mcq-44d0e8894ec754fbdeb044ce/opening@db9c1fc591d21d722095e73bc1a78464211f9f0e090024d406f7327eafa05ba7": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1531",
+      "firstSix": "Compared to patients with secondary hypoadrenalism",
+      "sha256": "de847d09508c1b77fd91c679871224114b45ee7239f0a6aebb7340f0bf52868a"
+    },
+    "question/mcq-44d0e8894ec754fbdeb044ce/opening@ecdf23aed891fa21031beb7c1cea4ebbd3b89ee754089b445580565b5107759b": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1531",
+      "firstSix": "In a properly executed corticotropin Cosyntropin",
+      "sha256": "c91ae1e478cc376e922ae7e3dbab3286abbdfb0aa11ecec82d8e8666ea25ef7c"
+    },
+    "question/mcq-44d0e8894ec754fbdeb044ce/option/0@9786b9014597e635ffcb6f3cf5a37723c4a3d5bfd859713dcb6f2296999f2302": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1531",
+      "firstSix": "Patients with secondary adrenal insufficiency due",
+      "sha256": "4fc50053b227476ea5580646cfbd15a30fb3124a3c8d840977e09d44e75f86af"
+    },
+    "question/mcq-44d0e8894ec754fbdeb044ce/option/1@c70159c4c3c165610b18cb1d7be0e0c9e76fe126b66da0c6aab65a81995d329e": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1531",
+      "firstSix": "Compared to patients with secondary hypoadrenalism",
+      "sha256": "de847d09508c1b77fd91c679871224114b45ee7239f0a6aebb7340f0bf52868a"
+    },
+    "question/mcq-44d0e8894ec754fbdeb044ce/option/2@5293200b52f8814c3c0c0ad50185d8752d19b1241b745658107ab75c9070667d": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1529",
+      "firstSix": "These physiologic changes with age predispose",
+      "sha256": "f78087e21458764121cd8a484fb203663d171542b476875a8523c79a2c1b6a32"
+    },
+    "question/mcq-44d0e8894ec754fbdeb044ce/option/3@1aa60b4b631bd66941a628ef5aa05f66ae5f6b2fe52a2b6a4e626f0c3f52b7a3": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1531",
+      "firstSix": "In a properly executed corticotropin Cosyntropin",
+      "sha256": "c91ae1e478cc376e922ae7e3dbab3286abbdfb0aa11ecec82d8e8666ea25ef7c"
+    },
+    "question/mcq-44d0e8894ec754fbdeb044ce/trap@26dbe890bb57a41293c8cc8bbf26483f5b48148f0d90a29b2f993fae0e6bcf9e": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1531",
+      "firstSix": "Patients with secondary adrenal insufficiency due",
+      "sha256": "4fc50053b227476ea5580646cfbd15a30fb3124a3c8d840977e09d44e75f86af"
+    },
+    "question/mcq-4a56c336f5d25fca7fd189bb/opening@3a55cc1a5be3b80247a66668e201355b908e196a4068a86a89e43196d7386185": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1531",
+      "firstSix": "A late dose may cause insomnia",
+      "sha256": "1f43f44b267d38cb1aee74c966740f82302ae3a1ae43d433cb5678aab7405e4c"
+    },
+    "question/mcq-4a56c336f5d25fca7fd189bb/opening@b99b2d0d8c1132b8422f1eac751daff3c9029ec108951a61789a91c421184eba": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1531",
+      "firstSix": "Total of 15 20 mg hydrocortisone",
+      "sha256": "9176ae9a1c26c7f837d22aac62504443146145ffafb9abc4a0870778aa5b2314"
+    },
+    "question/mcq-4a56c336f5d25fca7fd189bb/option/0@9eab8561ced658e59c0c695ffe2a852981d725833bc9c2c10c555d2df099d811": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1531",
+      "firstSix": "Typical regimens 20 mg once daily",
+      "sha256": "628febf229e87fdc3e462ee3dfa42b766d9ca1d1bb0461666a6fe8893adac710"
+    },
+    "question/mcq-4a56c336f5d25fca7fd189bb/option/1@be0ae94827b566a11ae4f3a85d384a3cd243d415f0dcb6c10ba5d3a93c8166fe": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1531",
+      "firstSix": "Total of 15 20 mg hydrocortisone",
+      "sha256": "9176ae9a1c26c7f837d22aac62504443146145ffafb9abc4a0870778aa5b2314"
+    },
+    "question/mcq-4a56c336f5d25fca7fd189bb/option/2@e1e9e79e9341159ae81413a1522519b3bf3dbd285d56b26c88fe346f6da49a53": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1531",
+      "firstSix": "A late dose may cause insomnia",
+      "sha256": "1f43f44b267d38cb1aee74c966740f82302ae3a1ae43d433cb5678aab7405e4c"
+    },
+    "question/mcq-4a56c336f5d25fca7fd189bb/option/3@01901a37c2fff15cebda2fbb76ad6adcbd54554861cb1d128f3445cd569d8369": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1532",
+      "firstSix": "Patients with secondary hypoadrenalism do not",
+      "sha256": "eeb33cf8b0498b1834f674ea337ad2b00e2da2c394385d5daa106305dba7c5ac"
+    },
+    "question/mcq-4a56c336f5d25fca7fd189bb/trap@b7a042b0025dcb78a5b46a07ab0773b331d502d1d9ea40e4d4fab4871e797cf1": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1532",
+      "firstSix": "20 mg daily higher dosages may",
+      "sha256": "95da69ebfa1288a9e3bdf2308110449d17dcab78aa9dbfce459aaca1c15f2794"
+    },
+    "question/mcq-50246b71cddff9305d3ab535/opening@25e769ef3c7799ec90e486193d32b18bb3580b85673c4697c87bdbed5e3dd241": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1542",
+      "firstSix": "Before administering zoledronic acid patients should",
+      "sha256": "a9eb152d82d8ad0bc6fdcd490c5d3ce9ff10c48b553413cc1433b3d659cb530c"
+    },
+    "question/mcq-50246b71cddff9305d3ab535/opening@f79a82223bca894ca4c370c9de4a3efcba216be4cb02c98377d26dafe0aa8a2e": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1542",
+      "firstSix": "Acetaminophen treatment prior to and a",
+      "sha256": "fbc644bc6630675ed93b21e107322b16f50065fd889b7daadab125704539bf21"
+    },
+    "question/mcq-50246b71cddff9305d3ab535/option/0@bcefdd987f6a457b78f148e817eb11d05392a4654356c99eee8bcea5dcb3ccf8": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1542",
+      "firstSix": "Bisphosphonates are contraindicated in patients with",
+      "sha256": "718c764f8b4dae4034c5c0d29807723244891ce11411a3e310e55a2c75cbc188"
+    },
+    "question/mcq-50246b71cddff9305d3ab535/option/1@e3639ded333f513dc5e0fdd5c81e5a4bacde27915f21a062f3abad968977aa34": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1542",
+      "firstSix": "In most patients clinical remission following",
+      "sha256": "e3fedd1410385d540a5e38d08db3134ea983c91f26d639ea35a5526f42572905"
+    },
+    "question/mcq-50246b71cddff9305d3ab535/option/2@d5b7bb70c940ef425f46ef5b0048b8f602bfc2cabdcbc922f28ac77fbbe65fb6": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1542",
+      "firstSix": "Before administering zoledronic acid patients should",
+      "sha256": "a9eb152d82d8ad0bc6fdcd490c5d3ce9ff10c48b553413cc1433b3d659cb530c"
+    },
+    "question/mcq-50246b71cddff9305d3ab535/option/3@89e7b868e61cb0523727282a3215c6e90df3e88428ddcee4edc5b5a49d54f775": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1542",
+      "firstSix": "Acetaminophen treatment prior to and a",
+      "sha256": "fbc644bc6630675ed93b21e107322b16f50065fd889b7daadab125704539bf21"
+    },
+    "question/mcq-50246b71cddff9305d3ab535/trap@fd6ff82d665d732a7bf23ff424012329577af013ac45253b460023685784bc14": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1542",
+      "firstSix": "Bisphosphonates are contraindicated in patients with",
+      "sha256": "718c764f8b4dae4034c5c0d29807723244891ce11411a3e310e55a2c75cbc188"
+    },
+    "question/mcq-5bc6d96c0ff1d1553adfc67d/opening@4cb591069a1b63c7e6fd65c8cc06ad41951439bf9109656e92408e9a874043c9": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1528",
+      "firstSix": "These patients should be referred to",
+      "sha256": "f3f6330401b9fd9667845ee8d2e12ea8de3535787f8505a4a797ecf94f6398d1"
+    },
+    "question/mcq-5bc6d96c0ff1d1553adfc67d/opening@622f7bbeaab58176abea2bfd6a282fba75ccd81327d65209273a3a215e8d1f58": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1528",
+      "firstSix": "Patients 65 years or older with",
+      "sha256": "14df7907942f4f39bb9dff52159ebc237e35ca3e801567daf19f06193126bd39"
+    },
+    "question/mcq-5bc6d96c0ff1d1553adfc67d/option/0@495052d0df5b2584dc0875db38649cc792fc81b434926d1918cdc0ef45a92c97": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1528",
+      "firstSix": "The treatment of hyperprolactinemia depends upon",
+      "sha256": "dc051c758ebc6d1adbc6d9698ca7b836865543a1c7227305c94e58908c140771"
+    },
+    "question/mcq-5bc6d96c0ff1d1553adfc67d/option/1@b6e72de0e43f0feb15a9b2e916a95554fb20d3f377e20533690449151b380c2e": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1528",
+      "firstSix": "Patients 65 years or older with",
+      "sha256": "dbdb777b6183343a630f300eb18d77c6ad1a36fe522fc4576bd599d973e2cbf7"
+    },
+    "question/mcq-5bc6d96c0ff1d1553adfc67d/option/2@c46eaca3a5234734efad601f94a4d84106db745477833687824c0612e4a2514e": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1528",
+      "firstSix": "In general prolactinomas are treated with",
+      "sha256": "54a94a48a38005190c868b26acac5e6b0e82556f2cb2ccf9994a854987fcee7f"
+    },
+    "question/mcq-5bc6d96c0ff1d1553adfc67d/option/3@b72a04b52c7f6afd312b9eab64556a30c8065d384a37ef423c8f924e1a646a76": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1528",
+      "firstSix": "These patients should be referred to",
+      "sha256": "f3f6330401b9fd9667845ee8d2e12ea8de3535787f8505a4a797ecf94f6398d1"
+    },
+    "question/mcq-5bc6d96c0ff1d1553adfc67d/trap@be4ad2e31a828bff8c0e0415de378f0fa9dc6573a4a50bbdec7d04c8420ea0af": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1528",
+      "firstSix": "Patients 65 years or older with",
+      "sha256": "14df7907942f4f39bb9dff52159ebc237e35ca3e801567daf19f06193126bd39"
+    },
+    "question/mcq-69d4d50bba156aa94898bf80/opening@dfde0860f18269fdbdbe620fba9a918bfafcebc549772cc069ee43157dd10e15": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1529",
+      "firstSix": "All patients with secondary hypoadrenalism should",
+      "sha256": "a0c14eb35dccf145538b076e36a518797f973301fdc0bfc5e45749ee67ae85b8"
+    },
+    "question/mcq-69d4d50bba156aa94898bf80/option/0@bb21ef6ba9fa6fcb2f32a70405a46b54ed76b87547ef9b8c8eecd7dffa285baf": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1529",
+      "firstSix": "It is generally not beneficial to",
+      "sha256": "e21cdac0917b1cac0204ed1735a91b26c910fd00f6989e8c7c8d61ba73747f3d"
+    },
+    "question/mcq-69d4d50bba156aa94898bf80/option/1@ccceec47089c8a918cded547b195df32ccb45f85e909d750bbb285bc7c7257b3": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1529",
+      "firstSix": "Evaluation and management The most common",
+      "sha256": "88ee0c40bcedfa4a226fe200fc762af29ccef2bd2e0c7a407a9a944b57903374"
+    },
+    "question/mcq-69d4d50bba156aa94898bf80/option/2@98b5a4e2a33136e89cca51e526748ebe63683f636fcc390ad983d7564709b3d2": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1529",
+      "firstSix": "Prolactin deficiency also does not require",
+      "sha256": "0e127419294f0429d03954a011c277cface3aa257a63e7b12ed5b285e4ba0bf9"
+    },
+    "question/mcq-69d4d50bba156aa94898bf80/option/3@8b22ac82a8232702dbefdf44ce33dc259a6669260c63c0b594d11b30cddc5651": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1532",
+      "firstSix": "Patients with secondary hypoadrenalism do not",
+      "sha256": "eeb33cf8b0498b1834f674ea337ad2b00e2da2c394385d5daa106305dba7c5ac"
+    },
+    "question/mcq-69d4d50bba156aa94898bf80/trap@1d640fe87a5a67234a1377b7d285c6d4f20d81397f4970f2939a5f00373d4b73": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1529",
+      "firstSix": "It is generally not beneficial to",
+      "sha256": "e21cdac0917b1cac0204ed1735a91b26c910fd00f6989e8c7c8d61ba73747f3d"
+    },
+    "question/mcq-6adc21349216e41d7e409fd1/opening@7545b67e7809bee53882c567c5d271407519c021bc3c30f2dc13da23536999e8": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1532",
+      "firstSix": "The management of sick days is",
+      "sha256": "509f347fba3923ce43ac8848e501c0319539fc4fd177bb464e22f4fe8df10858"
+    },
+    "question/mcq-6adc21349216e41d7e409fd1/opening@9cbc904978c9cf7e813b29a0383e155d0be403614aa3b877358434fbe0d8949c": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1532",
+      "firstSix": "The management of sick days is",
+      "sha256": "509f347fba3923ce43ac8848e501c0319539fc4fd177bb464e22f4fe8df10858"
+    },
+    "question/mcq-6adc21349216e41d7e409fd1/option/0@90fd07d65fdeadc7e1dc4111c8efd8db88c9d97b6cfb845b1c5747ef520871d9": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1532",
+      "firstSix": "The geriatrician should also reinforce the",
+      "sha256": "d6d7dcb94bdbc8c0a2e2227efef80cc1546e58a2cd86424890152c4fb21f177b"
+    },
+    "question/mcq-6adc21349216e41d7e409fd1/option/1@710796da36d03a71f915892e981eb4e39770356f2c06d6f7942269895def5b24": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1532",
+      "firstSix": "The management of sick days is",
+      "sha256": "509f347fba3923ce43ac8848e501c0319539fc4fd177bb464e22f4fe8df10858"
+    },
+    "question/mcq-6adc21349216e41d7e409fd1/option/2@b56d0bb430fdbe685dde5c133ed33efaf8f685a59f3b33cbd5e8b21df1f04951": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1532",
+      "firstSix": "The management of sick days is",
+      "sha256": "509f347fba3923ce43ac8848e501c0319539fc4fd177bb464e22f4fe8df10858"
+    },
+    "question/mcq-6adc21349216e41d7e409fd1/option/3@7db0c1820b5d42fc9f18ccd459f844511fc2862348493164ac13cf61e80a943b": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1532",
+      "firstSix": "The patient should take 100 mg",
+      "sha256": "1ee7b03b49ba4892fa2f2c0b04122b842d1b4fea49d93182e958adb03be8f2e9"
+    },
+    "question/mcq-6adc21349216e41d7e409fd1/trap@651cb58e7e0f419b0cef47f9a3b1a02e4d591b8e06c57556e1cc4c7e4e9811aa": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1532",
+      "firstSix": "The management of sick days is",
+      "sha256": "509f347fba3923ce43ac8848e501c0319539fc4fd177bb464e22f4fe8df10858"
     },
     "question/mcq-6c7845ea73ff2d69476b28cb/opening@9f9fdfd6fbf0f41346c14bfd251691cbb437fcd2c9ddfadd89b5ddb41d2b301d": {
       "source": "Hazzard 8e",
@@ -139465,6 +139777,45 @@
       "firstSix": "Recent work also suggests that insulin",
       "sha256": "fed3fe4c3df3a5cdadb3e63fcddef013acdacc1e925ccc096e7718c840915feb"
     },
+    "question/mcq-771c3d6283dd55b569c9130b/opening@0e0c68fd100f1669b9f2edcceeb9f342597503f4a45213a61564924d6ffe18a2": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1530",
+      "firstSix": "Geriatricians who suspect Cushing syndrome should",
+      "sha256": "4b5cdabe6680fc162ec09c404deb3e238706260a0ba6d1d7a5426d75a6c7c374",
+      "continues": true
+    },
+    "question/mcq-771c3d6283dd55b569c9130b/option/0@b460470b914bcad3c6194c7d73bc929db51a015b0f1cec40fa47e7ad9896feb2": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1530",
+      "firstSix": "Geriatricians who suspect Cushing syndrome should",
+      "sha256": "4b5cdabe6680fc162ec09c404deb3e238706260a0ba6d1d7a5426d75a6c7c374",
+      "continues": true
+    },
+    "question/mcq-771c3d6283dd55b569c9130b/option/1@01aba981bc53ba6444a00094593cc8f17bb9da3de7f5f78491cfd7ccb45fe39c": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1531",
+      "firstSix": "If the geriatrician suspects endogenous Cushing",
+      "sha256": "352a6196c853ec72a35f2ef412d8f055465acd20433c9c5799b31479dd04e06a"
+    },
+    "question/mcq-771c3d6283dd55b569c9130b/option/2@a256673705eca1b47eea0847c02b165c55ce720c4070d5cd246823cb2c5d12b9": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1530",
+      "firstSix": "Epidemiology and causes The most common",
+      "sha256": "970cee00019044ac2273f26e2a40b7feba730c0804b87af85688811092ec6a27"
+    },
+    "question/mcq-771c3d6283dd55b569c9130b/option/3@7c0bb43ca9ccf578a64426128f470e3e38618c293ad9176f5bff4a97f7497599": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1531",
+      "firstSix": "If the geriatrician suspects endogenous Cushing",
+      "sha256": "352a6196c853ec72a35f2ef412d8f055465acd20433c9c5799b31479dd04e06a"
+    },
+    "question/mcq-771c3d6283dd55b569c9130b/trap@fe8d052d792da61c9fd55d7ce552359c4f6fbc146b9c33dcd7da9ad90262d96a": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1530",
+      "firstSix": "Geriatricians who suspect Cushing syndrome should",
+      "sha256": "4b5cdabe6680fc162ec09c404deb3e238706260a0ba6d1d7a5426d75a6c7c374",
+      "continues": true
+    },
     "question/mcq-77963c6c887177aa8d25d331/opening@16de6dc6c911fdbf6bb19a6436a591432eed62907aa93ebc9b8162e157a03b45": {
       "source": "Hazzard 8e",
       "locator": "p. 861",
@@ -139506,6 +139857,84 @@
       "locator": "p. 861",
       "firstSix": "For example major depressive disorder is",
       "sha256": "a14bb2864e8488643a2305fe8cfb77df68a24bdfb313f089e1477e62acc2ffba"
+    },
+    "question/mcq-81d11a617d1c72c26bfc4ac9/opening@5b01f284f97e0c36e8df6120eb63ab5d94a6aa78ba01369ddb5c7f6acd88df12": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1533",
+      "firstSix": "In the occasional patient with a",
+      "sha256": "a8aaf32849bea9fb6dda277f3334f0c500a1d61d79f27eb4e2d8cfebef34f1b6"
+    },
+    "question/mcq-81d11a617d1c72c26bfc4ac9/opening@9c33b6beb950006d207263c0d6ab49165776a8563258324b5c1a9e7f26f0e977": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1533",
+      "firstSix": "Because older patients are less likely",
+      "sha256": "2c4e0b5e1e4185558dbd711b9cc7b6b217b4971ce5625a335d5e062dcb66d99f"
+    },
+    "question/mcq-81d11a617d1c72c26bfc4ac9/option/0@b07615fb2caacfc84c9558195ffa797336b7ec68ef4d7ac464fa711e8bc5382a": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1533",
+      "firstSix": "In the occasional patient with a",
+      "sha256": "a8aaf32849bea9fb6dda277f3334f0c500a1d61d79f27eb4e2d8cfebef34f1b6"
+    },
+    "question/mcq-81d11a617d1c72c26bfc4ac9/option/1@180fc4acca02c7d7d0fdb125c68ead8bf8adc7f244261210486f3bb90f1d439f": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1533",
+      "firstSix": "Because older patients are less likely",
+      "sha256": "2c4e0b5e1e4185558dbd711b9cc7b6b217b4971ce5625a335d5e062dcb66d99f"
+    },
+    "question/mcq-81d11a617d1c72c26bfc4ac9/option/2@34e80c20201758255b636c725d4137ba66e42ad4cdebf3de29160a6e32483f24": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1533",
+      "firstSix": "A pheochromocytoma should be considered in",
+      "sha256": "2f10feeba738cd31189a88c87ec3204ceba21ef8862566a9280d232b25c52f9e"
+    },
+    "question/mcq-81d11a617d1c72c26bfc4ac9/option/3@d802db594d2d4a85bd7ff8274bbf489d7e6ade19a783c397cc9023f4c24cf168": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1533",
+      "firstSix": "Because older patients are less likely",
+      "sha256": "2c4e0b5e1e4185558dbd711b9cc7b6b217b4971ce5625a335d5e062dcb66d99f"
+    },
+    "question/mcq-81d11a617d1c72c26bfc4ac9/trap@0b8096919dc522d964d472c4b7e56a4481cfebe3b47a9e48313422af3c298137": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1533",
+      "firstSix": "In the occasional patient with a",
+      "sha256": "a8aaf32849bea9fb6dda277f3334f0c500a1d61d79f27eb4e2d8cfebef34f1b6"
+    },
+    "question/mcq-86088ba3cbfe94e4866c35db/opening@250d1f183119cc8f40601894db14a6de53d0541e7cdaf5cef50551c2fb3f029e": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1539",
+      "firstSix": "In these patients monitoring should include",
+      "sha256": "2f739ceb5887f5f2d585828242c2fa63405a7eeb1a962b9a034131f8a51760c1"
+    },
+    "question/mcq-86088ba3cbfe94e4866c35db/option/0@88a1365429f466cdfa7a12f4808a6cbc999076c013a72aa2861ea8addf4bd4cc": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1539",
+      "firstSix": "In these patients monitoring should include",
+      "sha256": "2f739ceb5887f5f2d585828242c2fa63405a7eeb1a962b9a034131f8a51760c1"
+    },
+    "question/mcq-86088ba3cbfe94e4866c35db/option/1@21470fac955beefafae67db618980be7c681df4ada5922262a904e2ac6276590": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1539",
+      "firstSix": "In these patients monitoring should include",
+      "sha256": "2f739ceb5887f5f2d585828242c2fa63405a7eeb1a962b9a034131f8a51760c1"
+    },
+    "question/mcq-86088ba3cbfe94e4866c35db/option/2@06881948d8aef186816097a61e14c72513b310012db60a307c0446d70d01b86a": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1539",
+      "firstSix": "In these patients monitoring should include",
+      "sha256": "2f739ceb5887f5f2d585828242c2fa63405a7eeb1a962b9a034131f8a51760c1"
+    },
+    "question/mcq-86088ba3cbfe94e4866c35db/option/3@730e8034a083047d9e507a9952782aa174fab60d47241846db8274e4c70d2593": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1539",
+      "firstSix": "In these patients monitoring should include",
+      "sha256": "2f739ceb5887f5f2d585828242c2fa63405a7eeb1a962b9a034131f8a51760c1"
+    },
+    "question/mcq-86088ba3cbfe94e4866c35db/trap@5c66ec4af64e2207ba322db9750429f810a4290e464a4864e43941608e340178": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1539",
+      "firstSix": "In these patients monitoring should include",
+      "sha256": "2f739ceb5887f5f2d585828242c2fa63405a7eeb1a962b9a034131f8a51760c1"
     },
     "question/mcq-86c1510d1129896f985e1da2/opening@2c21f457caab96181d4249d689ca1a726389f4b379c1c83975e721d90bec4cb7": {
       "source": "Hazzard 8e",
@@ -139590,6 +140019,48 @@
       "locator": "p. 859",
       "firstSix": "Thus hypertension has been identified as",
       "sha256": "d85a6f926fbbde411dd5ee2c2c2dcb95c072f3875dd367d53eb4cd90f5a916b7"
+    },
+    "question/mcq-89d42f28ff252ae54a2b1594/opening@2ccbe19a334765e49ee46ed9852cfd8db8e90688407d5303a5d25b05caef7ecf": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1542",
+      "firstSix": "In patients with normal alkaline phosphatase",
+      "sha256": "e71f455cfc45177ae3a5d83f7a6a676fcdada27d8780b7e53c17659a0330a4d5"
+    },
+    "question/mcq-89d42f28ff252ae54a2b1594/opening@d0c39537cbfc8c6c9a7176ff571faac0cd90c30c0604c7e3b7c905d11984fa8c": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1542",
+      "firstSix": "Alkaline phosphatase may be normal or",
+      "sha256": "87de2eb0946785a6b92b0a9c7535024bec9a9c2803f629cffdde3d7f98415873"
+    },
+    "question/mcq-89d42f28ff252ae54a2b1594/option/0@ef079c8eb31f9a3a9db0629116b629e35f355a423ad76a76e0c3f1d9544995a5": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1542",
+      "firstSix": "Further evaluation of patients with Paget",
+      "sha256": "7b576208e3f4464734d530cd87ed919f382882601095872c2b886e846bd56fff"
+    },
+    "question/mcq-89d42f28ff252ae54a2b1594/option/1@2eab9c136cb105d41435a62126d85fb00501ae1c925f40c2a237214282a351cf": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1542",
+      "firstSix": "CT or MRI is not necessary",
+      "sha256": "c5072d07651e86472799b13d24f54a3e46299daab90b22715a8d6153acb3953f"
+    },
+    "question/mcq-89d42f28ff252ae54a2b1594/option/2@5d9c252d036032412fae8582aadcdca19c7cdd1e7247da1edfda5fd05a705cae": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1542",
+      "firstSix": "Alkaline phosphatase may be normal or",
+      "sha256": "87de2eb0946785a6b92b0a9c7535024bec9a9c2803f629cffdde3d7f98415873"
+    },
+    "question/mcq-89d42f28ff252ae54a2b1594/option/3@75d7348dd64f19e4819e1c0c15a8a26f430831115f71bc4c5c0e703189f27d25": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1542",
+      "firstSix": "In patients with normal alkaline phosphatase",
+      "sha256": "e71f455cfc45177ae3a5d83f7a6a676fcdada27d8780b7e53c17659a0330a4d5"
+    },
+    "question/mcq-89d42f28ff252ae54a2b1594/trap@686a885a22664268bebc6287a079e59f2d0d01483d7f175e1c1842568f1d830f": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1542",
+      "firstSix": "Alkaline phosphatase may be normal or",
+      "sha256": "87de2eb0946785a6b92b0a9c7535024bec9a9c2803f629cffdde3d7f98415873"
     },
     "question/mcq-8f17dcaf82076af1d15cd089/opening@2febf90546b6edb424384d11ad827d8d938f96dace7fe817ed1433eb48af231d": {
       "source": "Hazzard 8e",
@@ -139801,6 +140272,90 @@
       "firstSix": "Although reflexive hospital admission is probably",
       "sha256": "fafb02b5fe3ace463e90f01fe7a8bcd6c5f9fab0d98905c196b35945c8e77cc1"
     },
+    "question/mcq-9bece3a01754406090529f16/opening@2b6ee8c6dd48d9030428dc58eede3dd267b1a5004ac7db66457180e0af76daeb": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1528",
+      "firstSix": "Serum prolactin measurement should be repeated",
+      "sha256": "ce77e865780b0aa25f46098eecf2a5841512c204386e63dc5231d3a9e712234c"
+    },
+    "question/mcq-9bece3a01754406090529f16/opening@b518432ed0a5a0604a249bde9e0adde8d4bad1a00c2b0b30a011b72a18d15632": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1528",
+      "firstSix": "Patients 65 years or older with",
+      "sha256": "dbdb777b6183343a630f300eb18d77c6ad1a36fe522fc4576bd599d973e2cbf7"
+    },
+    "question/mcq-9bece3a01754406090529f16/option/0@5f21f704e9c94ae4dbe2b941ee9c8594e48a87047f65a0260d60ec2923a792df": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1528",
+      "firstSix": "The patient's medication list should be",
+      "sha256": "6835d87dcecedd16732edce71bd16674d45aa6d84e5bf9c559cd3e94e6be0643"
+    },
+    "question/mcq-9bece3a01754406090529f16/option/1@df851dd2cf6db491108f705c964af4c539fd80ed35aa27c741cc071a780e2c5b": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1528",
+      "firstSix": "Patients 65 years or older with",
+      "sha256": "14df7907942f4f39bb9dff52159ebc237e35ca3e801567daf19f06193126bd39"
+    },
+    "question/mcq-9bece3a01754406090529f16/option/2@04bdeccd87ed6eb43daa8cb7a1fe2f6787b6f92b4d5b3f898f853e6dd8558afd": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1528",
+      "firstSix": "There are no known adverse effects",
+      "sha256": "f519b07649498986092b1c4c0576e71b4baf356add11ba20ad97e95219e1cb9f"
+    },
+    "question/mcq-9bece3a01754406090529f16/option/2@06006beb5cc453b119fae8468131c72be5c6a2fc7802abfd3d931704e6e4413f": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1528",
+      "firstSix": "Women and eugonadal men 65 years",
+      "sha256": "dd028c1dd661cc720de3a4571978c636046bc28ccadd84726949b81f414d4fc3"
+    },
+    "question/mcq-9bece3a01754406090529f16/option/3@de1592303b4b60baf9e8b79511fe4f35da9fe1a1c1f245d69bfdf6342233315f": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1528",
+      "firstSix": "Women and eugonadal men 65 years",
+      "sha256": "dd028c1dd661cc720de3a4571978c636046bc28ccadd84726949b81f414d4fc3"
+    },
+    "question/mcq-9bece3a01754406090529f16/trap@b0ce43a8703b9b234603db9e4143857a0544d897064c60243ed6de0e06ed7f72": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1528",
+      "firstSix": "The patient's medication list should be",
+      "sha256": "6835d87dcecedd16732edce71bd16674d45aa6d84e5bf9c559cd3e94e6be0643"
+    },
+    "question/mcq-a23a3c6491d89e038533ec82/opening@9a917a0746ade5a065cbea3701159b175979242b1423b9c2749165a129522af2": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1533",
+      "firstSix": "Screening for pheochromocytoma is done by",
+      "sha256": "bc4771ef25e1e0dba758b17723a0c344528a7e52e223602abf222ae038862a58"
+    },
+    "question/mcq-a23a3c6491d89e038533ec82/option/0@e8a6625f34725d96c88644d37c48b2bac37ea624a2a7b9864fb7d9ea433c1cea": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1533",
+      "firstSix": "There are a number of causes",
+      "sha256": "575b09154b4db8c74e380458edf76c6767c2afe0cd0728e1dcd501f6913848b7"
+    },
+    "question/mcq-a23a3c6491d89e038533ec82/option/1@abd2464c32d9a6634cd259e017d3ab57d405dbdaf7d7f8380fd4bd4281d14393": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1532",
+      "firstSix": "All patients with an adrenal incidentaloma",
+      "sha256": "67cdd2f0b256af4929db3182ed1ad8e0d85c6fc3cb6fc7a0dec0d97f2b541361"
+    },
+    "question/mcq-a23a3c6491d89e038533ec82/option/2@977e433abfa28146422bced48a21999b4bf51a107ec19b970f64ebcaeef3f2de": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1533",
+      "firstSix": "There are a number of causes",
+      "sha256": "575b09154b4db8c74e380458edf76c6767c2afe0cd0728e1dcd501f6913848b7"
+    },
+    "question/mcq-a23a3c6491d89e038533ec82/option/3@bd5c77d395906cda8b7c04527d5c4c4a87e4a503a505ea6694164c2b54df87df": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1533",
+      "firstSix": "Screening for pheochromocytoma is done by",
+      "sha256": "bc4771ef25e1e0dba758b17723a0c344528a7e52e223602abf222ae038862a58"
+    },
+    "question/mcq-a23a3c6491d89e038533ec82/trap@35bd80d81eeb9ff64e9d6397a375c223a09c4ba9767bf240e9340075a426e051": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1533",
+      "firstSix": "There are a number of causes",
+      "sha256": "575b09154b4db8c74e380458edf76c6767c2afe0cd0728e1dcd501f6913848b7"
+    },
     "question/mcq-a3b99f2c60aa93890711b772/opening@1bc1a7ab482d7aaaf38ba6e28f11a2779f2bb8d827593784e1ca72025f82eaf5": {
       "source": "Hazzard 8e",
       "locator": "p. 860",
@@ -139842,6 +140397,54 @@
       "locator": "p. 860",
       "firstSix": "The decrease in arterial oxygen partial",
       "sha256": "70ce6026b1c50e366ddf926f7f3d0161fdd8e5a57e84de2e3235d21b00be7015"
+    },
+    "question/mcq-aa51ba345500233c2f275f11/opening@d6161121bf5a820324284c619a579cfadf7523e17015be58ac4104573cfe43b1": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1533",
+      "firstSix": "Hypokalemia that inhibits aldosterone and stimulates",
+      "sha256": "d8bda5cf6f2f89135c97dd446cb948c16c6118af0eeb7de896dba2771ad23f98"
+    },
+    "question/mcq-aa51ba345500233c2f275f11/opening@db586af50746e4eeaf3f2c1a0c23c1fa01b15d1686fa43a026e7c66f02a9fe6d": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1533",
+      "firstSix": "The only medication that must be",
+      "sha256": "4b13a8b64024a124838e2c86dd2f58587c45eb044e40ccd3cfb26059884f190e"
+    },
+    "question/mcq-aa51ba345500233c2f275f11/option/0@ad84497649ecd843d8aca2b542d3a992f59c9d7284f70d5fd4950118e7d0e268": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1533",
+      "firstSix": "The only medication that must be",
+      "sha256": "4b13a8b64024a124838e2c86dd2f58587c45eb044e40ccd3cfb26059884f190e"
+    },
+    "question/mcq-aa51ba345500233c2f275f11/option/1@64d301b48b67308273f76de4642e9027d416948d5f00cf88ac5a10476c2f75a7": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1533",
+      "firstSix": "The only medication that must be",
+      "sha256": "4b13a8b64024a124838e2c86dd2f58587c45eb044e40ccd3cfb26059884f190e"
+    },
+    "question/mcq-aa51ba345500233c2f275f11/option/2@3875b9dde098beb892e5814bf616d2153c3872ca6f08213575142c749cb24312": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1533",
+      "firstSix": "The only medication that must be",
+      "sha256": "4b13a8b64024a124838e2c86dd2f58587c45eb044e40ccd3cfb26059884f190e"
+    },
+    "question/mcq-aa51ba345500233c2f275f11/option/2@e8d2000ce581608bd5481acf1306172f465cb684b3e1bfb672703bf12369fb90": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1533",
+      "firstSix": "The patient should be instructed to",
+      "sha256": "b9c748c3c572e3ab7a090a560de790364fcf45ab963399f0481861efcea52a89"
+    },
+    "question/mcq-aa51ba345500233c2f275f11/option/3@7f24d1b305c9591e643cdf1bd836ead77e190427dec88dcf3a18389ea2858f2f": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1533",
+      "firstSix": "Ideally the blood sample is drawn",
+      "sha256": "0755624bcbf64b0861f0aaaf8a096b973f5478229d8859b6139e9dbdcd193d5e"
+    },
+    "question/mcq-aa51ba345500233c2f275f11/trap@b525299decd91d8532f6c291f27580374d22597f3636ca168f13ee8f486da8c4": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1533",
+      "firstSix": "The only medication that must be",
+      "sha256": "4b13a8b64024a124838e2c86dd2f58587c45eb044e40ccd3cfb26059884f190e"
     },
     "question/mcq-ad16a3799a05e3bbe47db7ca/opening@2ecc83d1441b0436da2728106d37ef7b86b737c59c78d046f7518d5289138713": {
       "source": "articles/5_Dementia-prevention-treatment_JAMA-IM-2024_eScholarship.pdf",
@@ -139885,6 +140488,48 @@
       "firstSix": "The use of statins to reduce",
       "sha256": "9cdca5f31429c3fa3206a632841fbc696f0c8a1ba4bf5ce79ae675ff2e860476"
     },
+    "question/mcq-adc0d0e71bdfbdca15adffe9/opening@2e19a28efc8070918fa5d695f1841944534339d7a6f74ccac399bc513c51e8e9": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1542",
+      "firstSix": "Preoperative zoledronic acid should be considered",
+      "sha256": "c69a8b030dcf5e1b1f0982c22a49ebfb8240323922c5217090e635604966d312"
+    },
+    "question/mcq-adc0d0e71bdfbdca15adffe9/opening@e99e89762eadcce38e71ac927c9150b3c7befff7af8acbfbdbda79862b6b5faa": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1542",
+      "firstSix": "Indications for treatment include symptoms of",
+      "sha256": "05877694d2104fcab8310a76137084d3c15e6f7a46b672a7750614c2b42ad1db"
+    },
+    "question/mcq-adc0d0e71bdfbdca15adffe9/option/0@96a1392fcb088421a84a9b53c964c30edf3fa8b6c0252fa8575186df8e68462f": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1542",
+      "firstSix": "The bisphosphonate zoledronic acid 5 mg",
+      "sha256": "f318504083bc421437397d19c79e4a9955e51d99554254311d8a11fc14ff06d5"
+    },
+    "question/mcq-adc0d0e71bdfbdca15adffe9/option/1@b5543620ce29a48922cc57e74db0726982f7b9efb52724855ada471724180efa": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1542",
+      "firstSix": "Indications for treatment include symptoms of",
+      "sha256": "05877694d2104fcab8310a76137084d3c15e6f7a46b672a7750614c2b42ad1db"
+    },
+    "question/mcq-adc0d0e71bdfbdca15adffe9/option/2@4be528bc0668e7b81d7bfc76286b2af6ab08d7d8b2e84c449ade3f76f5266739": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1542",
+      "firstSix": "CT or MRI is not necessary",
+      "sha256": "c5072d07651e86472799b13d24f54a3e46299daab90b22715a8d6153acb3953f"
+    },
+    "question/mcq-adc0d0e71bdfbdca15adffe9/option/3@a4b79376983a52bbd130349663fc8561240ca08d496d2fbdd04c760af8418cd7": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1542",
+      "firstSix": "Bisphosphonates are contraindicated in patients with",
+      "sha256": "718c764f8b4dae4034c5c0d29807723244891ce11411a3e310e55a2c75cbc188"
+    },
+    "question/mcq-adc0d0e71bdfbdca15adffe9/trap@ccf4c9f278fbfecf85defab1edebdc894bdf9335b56c046a8975bd8dd7367e08": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1542",
+      "firstSix": "Indications for treatment include symptoms of",
+      "sha256": "05877694d2104fcab8310a76137084d3c15e6f7a46b672a7750614c2b42ad1db"
+    },
     "question/mcq-b17fb19db982b9f85cb1ddb5/opening@47aea1a1019762a0e854066c4d8c0d3c44a131c911c8e8d34105bcc31e8f189a": {
       "source": "Hazzard 8e",
       "locator": "p. 860",
@@ -139926,6 +140571,54 @@
       "locator": "p. 860",
       "firstSix": "In addition although supplementation of vitamin",
       "sha256": "c262ae31379a3666b9654f24faad1c967930d14ece82661803a6aaf62e50cc3b"
+    },
+    "question/mcq-b2e0cd4e02dcb2bc030eed72/key-note@ddd9f56bc907ce7246c69b5d6d6a76ae5c22a41d160ac94d509219c7ffc0c563": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1532",
+      "firstSix": "Low radiodensity due to fat content",
+      "sha256": "949998d168f87b9b2c78c6a564d7e462100996418619539bd1df43f42d232257"
+    },
+    "question/mcq-b2e0cd4e02dcb2bc030eed72/key-note@e7d6ea3d545691cbb510641ccb5917e501ffa3914b6ea0ef4f558390f2373a65": {
+      "source": "guidelines/PMC10475962-2023-EndocrinolMetab-adrenal-incidentaloma-guideline-updates-review-fulltext.xml",
+      "locator": "section: ASSESSMENT OF MALIGNANCY RISK",
+      "firstSix": "However it suggests no definite cutoff",
+      "sha256": "16df896f3a1592a697263e152328e870027d08044a23e8c7c776073ca6d7ba1a"
+    },
+    "question/mcq-b2e0cd4e02dcb2bc030eed72/opening@807144ce4e53b94083559a323e8ca873c67713478aee76da76f38b0695ca86c3": {
+      "source": "guidelines/PMC10475962-2023-EndocrinolMetab-adrenal-incidentaloma-guideline-updates-review-fulltext.xml",
+      "locator": "section: ASSESSMENT OF MALIGNANCY RISK",
+      "firstSix": "However it suggests no definite cutoff",
+      "sha256": "16df896f3a1592a697263e152328e870027d08044a23e8c7c776073ca6d7ba1a"
+    },
+    "question/mcq-b2e0cd4e02dcb2bc030eed72/option/0@1aa73a50868af08f2be475494c28384d9fbfe3973a7a70d60c981f8a581084d5": {
+      "source": "guidelines/PMC10475962-2023-EndocrinolMetab-adrenal-incidentaloma-guideline-updates-review-fulltext.xml",
+      "locator": "section: ASSESSMENT OF MALIGNANCY RISK",
+      "firstSix": "However it suggests no definite cutoff",
+      "sha256": "16df896f3a1592a697263e152328e870027d08044a23e8c7c776073ca6d7ba1a"
+    },
+    "question/mcq-b2e0cd4e02dcb2bc030eed72/option/1@e4f6ff7e78c56b3d396346c9b586002f6d2a20bf9c1b11ff3fc5c7ba4f12c00b": {
+      "source": "guidelines/PMC10475962-2023-EndocrinolMetab-adrenal-incidentaloma-guideline-updates-review-fulltext.xml",
+      "locator": "section: ASSESSMENT OF MALIGNANCY RISK",
+      "firstSix": "Nonfunctioning adrenal tumors with 11 to",
+      "sha256": "5ee6ba997a36d9d0b3c13500ab5a937793f957114ae79a792c380b5f2a39157b"
+    },
+    "question/mcq-b2e0cd4e02dcb2bc030eed72/option/2@4c2d104fa2d71e06fdbe3db5603c33ffb28814c756fc44b0af32250fc7f1a5e5": {
+      "source": "guidelines/PMC10475962-2023-EndocrinolMetab-adrenal-incidentaloma-guideline-updates-review-fulltext.xml",
+      "locator": "section: ASSESSMENT OF MALIGNANCY RISK",
+      "firstSix": "Nonfunctioning adrenal tumors with 11 to",
+      "sha256": "5ee6ba997a36d9d0b3c13500ab5a937793f957114ae79a792c380b5f2a39157b"
+    },
+    "question/mcq-b2e0cd4e02dcb2bc030eed72/option/3@583d7148950d01fda59028974fd781099c50c334326b8e45739255e210758db9": {
+      "source": "guidelines/PMC10475962-2023-EndocrinolMetab-adrenal-incidentaloma-guideline-updates-review-fulltext.xml",
+      "locator": "section: ASSESSMENT OF MALIGNANCY RISK",
+      "firstSix": "Evidence indicates that values of 10",
+      "sha256": "9825f26eef5ed59e98486269b551a5b06f4cbef327b09cff9c3d76456bb17994"
+    },
+    "question/mcq-b2e0cd4e02dcb2bc030eed72/trap@d87d0925e94e45f39778b13b9cdd8182435fcc5de68f471b8825cd07de504ed8": {
+      "source": "guidelines/PMC10475962-2023-EndocrinolMetab-adrenal-incidentaloma-guideline-updates-review-fulltext.xml",
+      "locator": "section: ASSESSMENT OF MALIGNANCY RISK",
+      "firstSix": "However it suggests no definite cutoff",
+      "sha256": "16df896f3a1592a697263e152328e870027d08044a23e8c7c776073ca6d7ba1a"
     },
     "question/mcq-b737699ea742e2ac8d609885/opening@055a980741d3eeea8a44804e5004b1187f959d22bf7c6b4c9a12a7228ab92928": {
       "source": "Hazzard 8e",
@@ -140053,6 +140746,48 @@
       "firstSix": "Awareness of deficits Patients in the",
       "sha256": "2bd2a4e15bee45e21e7e2b89acfff4ec858a5fd2318787ad4d122072b91e57a3"
     },
+    "question/mcq-ba70c98d653e558c348639cd/opening@3880e82fda440bab4758740a872df4690655b3dca8f2355b4bbe825793a91e92": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1532",
+      "firstSix": "The patient should take 100 mg",
+      "sha256": "1ee7b03b49ba4892fa2f2c0b04122b842d1b4fea49d93182e958adb03be8f2e9"
+    },
+    "question/mcq-ba70c98d653e558c348639cd/opening@fc3f71d5895d271515bb988272f87d65706e0372bd8c716331ed8d571c795ba1": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1532",
+      "firstSix": "The geriatrician should also reinforce the",
+      "sha256": "d6d7dcb94bdbc8c0a2e2227efef80cc1546e58a2cd86424890152c4fb21f177b"
+    },
+    "question/mcq-ba70c98d653e558c348639cd/option/0@51352bfe4df3514e3771893e10c93dd8f1cf6632eed3c7c17842690627cf847c": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1532",
+      "firstSix": "The geriatrician should also reinforce the",
+      "sha256": "d6d7dcb94bdbc8c0a2e2227efef80cc1546e58a2cd86424890152c4fb21f177b"
+    },
+    "question/mcq-ba70c98d653e558c348639cd/option/1@f7f5bf241b7f20a94979d78f22977fbb0f654e66ba33115e07b2f66d0a159768": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1532",
+      "firstSix": "The patient should take 100 mg",
+      "sha256": "1ee7b03b49ba4892fa2f2c0b04122b842d1b4fea49d93182e958adb03be8f2e9"
+    },
+    "question/mcq-ba70c98d653e558c348639cd/option/2@55ccf05a7804ee15bebdd8e960eda629d29d83cacfbaf41bf008cb0dabd9410f": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1532",
+      "firstSix": "The geriatrician should also reinforce the",
+      "sha256": "d6d7dcb94bdbc8c0a2e2227efef80cc1546e58a2cd86424890152c4fb21f177b"
+    },
+    "question/mcq-ba70c98d653e558c348639cd/option/3@825d343f749d514971758f5fb85c45d43ea6b4e254d528b15232e23362b46530": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1531",
+      "firstSix": "In addition to being stress hormones",
+      "sha256": "226f91958c68a71c61e94f73c31c7c2aa935208d2d8411f8abe619ff686846a0"
+    },
+    "question/mcq-ba70c98d653e558c348639cd/trap@29e1836dfb82ad1ce2b8e26f5095445575e8e9c5345f297c98b51187294ca9e3": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1532",
+      "firstSix": "The geriatrician should also reinforce the",
+      "sha256": "d6d7dcb94bdbc8c0a2e2227efef80cc1546e58a2cd86424890152c4fb21f177b"
+    },
     "question/mcq-bc448c7f4bcb7a0d39df3c0d/opening@d3bbc8ce24380952f61656c08ff9fb3fe2790dd9545255ea235c988c28837fd4": {
       "source": "Hazzard 8e",
       "locator": "p. 867",
@@ -140136,6 +140871,48 @@
       "locator": "p. 139",
       "firstSix": "However the shorter the list the",
       "sha256": "97c2d22df5f55b73dcbef027858402e80aecdec483f19f543b1153a7a75052d7"
+    },
+    "question/mcq-cc4f5de50824a66716d69249/opening@0c49382b0be66665b0b1e5dda60555744cfb157344f06334fe0ed9fb0209e75c": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1532",
+      "firstSix": "Adrenal incidentalomas of higher density must",
+      "sha256": "35de989434a957c68b41dee2fe739c1a511a452912f441cf70abbfe11232fc15"
+    },
+    "question/mcq-cc4f5de50824a66716d69249/opening@cc79116b767bafd8e8e3e3fbe03f14508283d5ad86ff9f4558c283c5039c9b16": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1532",
+      "firstSix": "All patients with an adrenal incidentaloma",
+      "sha256": "67cdd2f0b256af4929db3182ed1ad8e0d85c6fc3cb6fc7a0dec0d97f2b541361"
+    },
+    "question/mcq-cc4f5de50824a66716d69249/option/0@1dd4f7c2f9c2075889687e34f1e32ba764958322f991d8526ae90ccecdc27124": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1532",
+      "firstSix": "Adrenal incidentalomas of higher density must",
+      "sha256": "35de989434a957c68b41dee2fe739c1a511a452912f441cf70abbfe11232fc15"
+    },
+    "question/mcq-cc4f5de50824a66716d69249/option/1@9694f9c872252a507ff5551dd140b0ff8adfa822318f0ad452c1fe0bee613767": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1532",
+      "firstSix": "For example a patient with adrenal",
+      "sha256": "84b2cc0bce757c883b953fff7796aa9733e5c062470591f0895bd31f61ad342f"
+    },
+    "question/mcq-cc4f5de50824a66716d69249/option/2@c12d74e6319838933ae7d78b6d3a7064e2bc0c8d07cf6bed48b937aff435b612": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1532",
+      "firstSix": "All patients with an adrenal incidentaloma",
+      "sha256": "67cdd2f0b256af4929db3182ed1ad8e0d85c6fc3cb6fc7a0dec0d97f2b541361"
+    },
+    "question/mcq-cc4f5de50824a66716d69249/option/3@ab8d7217fdb21162bed2bb84d12614e0ed4588f8a5ed4aeefdf0df230738d9fa": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1532",
+      "firstSix": "Adrenal incidentalomas are rarely catecholamine-producing pheochromocytomas",
+      "sha256": "03adf70a8c283e7214eeb7e95f1adf9e4e7033d6adf62679a6f9abd99ce393d2"
+    },
+    "question/mcq-cc4f5de50824a66716d69249/trap@dc4086dc38a7691f670d317700d7b0398da60eeab47dcf22189aa62e54003e7e": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1532",
+      "firstSix": "All patients with an adrenal incidentaloma",
+      "sha256": "67cdd2f0b256af4929db3182ed1ad8e0d85c6fc3cb6fc7a0dec0d97f2b541361"
     },
     "question/mcq-d170be7af1e6b1dd9841fc6e/opening@cdb4b5c7a54dccb33a0927edccc030f5da7bf30c32739c300b42e145effd7a92": {
       "source": "Hazzard 8e",
@@ -140227,6 +141004,96 @@
       "firstSix": "A normal forward digit span is",
       "sha256": "4d94710052767693ddc719814489f59143247c43d3e081f0d05491a8c16d4f6a"
     },
+    "question/mcq-d697c16a4910dce19a449e37/opening@2471f09ebe0de6fbaa952f7c2c6e1ce75a3c91764d690d46819a3d4e9763bb78": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1532",
+      "firstSix": "When a decision is made to",
+      "sha256": "de81bde2a6529ce1e4b127e4cf57763fdb2228870e278eb0ad69766ae1be1a01"
+    },
+    "question/mcq-d697c16a4910dce19a449e37/opening@39ebc951bcdccd46504675c285c4ba80b55acca5df81a1abf69bc1f03185f523": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1532",
+      "firstSix": "The duration of the taper is",
+      "sha256": "34a9a3ebd159ecc80d8a8b8371bcb2ba66fa0632d3c08f797eaedecd14c29d9f"
+    },
+    "question/mcq-d697c16a4910dce19a449e37/option/0@619df8dbfabec9542eb64974afef9769528e00bf03f57150395697ac422a5436": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1532",
+      "firstSix": "When a decision is made to",
+      "sha256": "de81bde2a6529ce1e4b127e4cf57763fdb2228870e278eb0ad69766ae1be1a01"
+    },
+    "question/mcq-d697c16a4910dce19a449e37/option/1@2db25666d889c41941baca2a3ffe9c93b38dc23401c00ec5f30455f56110e76c": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1532",
+      "firstSix": "When a decision is made to",
+      "sha256": "de81bde2a6529ce1e4b127e4cf57763fdb2228870e278eb0ad69766ae1be1a01"
+    },
+    "question/mcq-d697c16a4910dce19a449e37/option/2@096ba262dd453ffdb3defaa808634a5c22bccc389bdf2773144dc87cdb557b8e": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1532",
+      "firstSix": "When a decision is made to",
+      "sha256": "de81bde2a6529ce1e4b127e4cf57763fdb2228870e278eb0ad69766ae1be1a01"
+    },
+    "question/mcq-d697c16a4910dce19a449e37/option/3@361b15a66ad4899f3d0b2c37568326cc9b75bdd5f12be1d7dbdf9ac99c686693": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1531",
+      "firstSix": "Total of 15 20 mg hydrocortisone",
+      "sha256": "9176ae9a1c26c7f837d22aac62504443146145ffafb9abc4a0870778aa5b2314"
+    },
+    "question/mcq-d697c16a4910dce19a449e37/trap@64b847699ad4faa413bc99c2efb71f6f38a523fc9c4d31889540ca6cd368b23b": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1532",
+      "firstSix": "When a decision is made to",
+      "sha256": "de81bde2a6529ce1e4b127e4cf57763fdb2228870e278eb0ad69766ae1be1a01"
+    },
+    "question/mcq-e58e609b4c5c37b896499606/opening@364617ceba276132df1d7552b13d493ff0a03500670b4dbb88464fd8e8f6d200": {
+      "source": "guidelines/PMC10475962-2023-EndocrinolMetab-adrenal-incidentaloma-guideline-updates-review-fulltext.xml",
+      "locator": "section: ASSESSMENT OF MALIGNANCY RISK",
+      "firstSix": "Surgical treatment is considered if the",
+      "sha256": "7f6656ca4ba750668ef9a4faa288a29799c67c87dfcee5fe1d119d613866d77b"
+    },
+    "question/mcq-e58e609b4c5c37b896499606/opening@d3b00181c25ae9c45ea8f65223def62a20de29920fbed0a8996f3f979fef75a9": {
+      "source": "guidelines/PMC10475962-2023-EndocrinolMetab-adrenal-incidentaloma-guideline-updates-review-fulltext.xml",
+      "locator": "section: ASSESSMENT OF MALIGNANCY RISK",
+      "firstSix": "However in the ESE guideline growth",
+      "sha256": "25e61ee064381ec3b35cfe46e246f5f89746b619c16e10b0a7cbd70a21020aac"
+    },
+    "question/mcq-e58e609b4c5c37b896499606/option/0@7127ba97bfb3ac6a3936742dc649594ea16b8c41f5089c0240c5e81b36ebe2cf": {
+      "source": "guidelines/PMC10475962-2023-EndocrinolMetab-adrenal-incidentaloma-guideline-updates-review-fulltext.xml",
+      "locator": "section: ASSESSMENT OF MALIGNANCY RISK",
+      "firstSix": "If lesions grow below this threshold",
+      "sha256": "5a0650cd1fbaf66895f6522b6448fb9ea488ef9e0bc1b316e8b4594118ecc399"
+    },
+    "question/mcq-e58e609b4c5c37b896499606/option/1@3a4800c67c6b6d76db44f6d2ca3bee9a2008b636e0e88bbaaac70774b8c604ce": {
+      "source": "guidelines/PMC10475962-2023-EndocrinolMetab-adrenal-incidentaloma-guideline-updates-review-fulltext.xml",
+      "locator": "section: ASSESSMENT OF MALIGNANCY RISK",
+      "firstSix": "However in the ESE guideline growth",
+      "sha256": "25e61ee064381ec3b35cfe46e246f5f89746b619c16e10b0a7cbd70a21020aac"
+    },
+    "question/mcq-e58e609b4c5c37b896499606/option/2@6872769331d4e0a3fab18e67ece1b2c704db8965089c8d52c0936752441cfb9c": {
+      "source": "guidelines/PMC10475962-2023-EndocrinolMetab-adrenal-incidentaloma-guideline-updates-review-fulltext.xml",
+      "locator": "section: ASSESSMENT OF MALIGNANCY RISK",
+      "firstSix": "However in the ESE guideline growth",
+      "sha256": "25e61ee064381ec3b35cfe46e246f5f89746b619c16e10b0a7cbd70a21020aac"
+    },
+    "question/mcq-e58e609b4c5c37b896499606/option/2@985a9f0972767567f09163a4e6477293faf523990b9334e5f4a33c79b8ac50e8": {
+      "source": "guidelines/PMC10475962-2023-EndocrinolMetab-adrenal-incidentaloma-guideline-updates-review-fulltext.xml",
+      "locator": "section: ASSESSMENT OF MALIGNANCY RISK",
+      "firstSix": "The KES guideline defines a significant",
+      "sha256": "cee70c6bb325b089062fc0028ff5c3e1e3ee58b1625ab1dfa9b9f7e178e369de"
+    },
+    "question/mcq-e58e609b4c5c37b896499606/option/3@46f80c571575107c19e47d900ac4b1af369107cd847303da8d4dc84d28fdb97d": {
+      "source": "guidelines/PMC10475962-2023-EndocrinolMetab-adrenal-incidentaloma-guideline-updates-review-fulltext.xml",
+      "locator": "section: ASSESSMENT OF MALIGNANCY RISK",
+      "firstSix": "Surgical treatment is considered if the",
+      "sha256": "7f6656ca4ba750668ef9a4faa288a29799c67c87dfcee5fe1d119d613866d77b"
+    },
+    "question/mcq-e58e609b4c5c37b896499606/trap@0ea455087aeb3d429d033656f846ce6a846e0d2f68a3f1c5646ab4817b319c6b": {
+      "source": "guidelines/PMC10475962-2023-EndocrinolMetab-adrenal-incidentaloma-guideline-updates-review-fulltext.xml",
+      "locator": "section: ASSESSMENT OF MALIGNANCY RISK",
+      "firstSix": "If lesions grow below this threshold",
+      "sha256": "5a0650cd1fbaf66895f6522b6448fb9ea488ef9e0bc1b316e8b4594118ecc399"
+    },
     "question/mcq-e8829015d515c43ed7936ab8/opening@3ba6f8bae16d355f5b76e5633244e0d212f36d12c126e150d783304d5ed9616c": {
       "source": "Hazzard 8e",
       "locator": "p. 140",
@@ -140268,6 +141135,48 @@
       "locator": "p. 140",
       "firstSix": "Failure to comprehend commands may reflect",
       "sha256": "8e85f0f04bb8904edcb313c65f6dde24f33736f90b4d1e4d91573216c7777889"
+    },
+    "question/mcq-eb17c7f5d63e7c4c5d0792c6/opening@0f8203cd9c3dc355be0725d14c1cf70b5e459a5fc7f4f7714f95d26ec24d4092": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1530",
+      "firstSix": "Daily dosages of prednisone as low",
+      "sha256": "d3f1279fdef3185509daf3a08d953b6c35477462dace6b218eda3ecce7da3bf4"
+    },
+    "question/mcq-eb17c7f5d63e7c4c5d0792c6/opening@c8178ac1e0d3c48c619f23dbdc2d09f3e60f72de27fd518beaea0a4ebaa4013e": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1530",
+      "firstSix": "Evaluation and management Because Cushing syndrome",
+      "sha256": "d904f7f2f94f63f254c18892d822f1447fe6a91cc5aa91af0c6c2094394827ba"
+    },
+    "question/mcq-eb17c7f5d63e7c4c5d0792c6/option/0@ea003352fed67030b7c077d15ccca5e7d7e44980c33c2f33d0d0fa7ceb08aea9": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1530",
+      "firstSix": "Epidemiology and causes The most common",
+      "sha256": "970cee00019044ac2273f26e2a40b7feba730c0804b87af85688811092ec6a27"
+    },
+    "question/mcq-eb17c7f5d63e7c4c5d0792c6/option/1@6b5bffeaeeba8d233f8a9a64c8dda7027f7972d28c28fed16d4114d974eb5213": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1531",
+      "firstSix": "If the geriatrician suspects endogenous Cushing",
+      "sha256": "352a6196c853ec72a35f2ef412d8f055465acd20433c9c5799b31479dd04e06a"
+    },
+    "question/mcq-eb17c7f5d63e7c4c5d0792c6/option/2@d9837a5486e10ca6f894ae442825f1c75ae149299bdd126cddc592ec137f445a": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1530",
+      "firstSix": "Evaluation and management Because Cushing syndrome",
+      "sha256": "d904f7f2f94f63f254c18892d822f1447fe6a91cc5aa91af0c6c2094394827ba"
+    },
+    "question/mcq-eb17c7f5d63e7c4c5d0792c6/option/3@a4049fae11e4acc24eabff1d1aaf5b1b86de1bd65dead001f615cabc8bca8277": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1530",
+      "firstSix": "Commonly prescribed oral formulations of hydrocortisone",
+      "sha256": "9a85c26b99c06372289f393003b7478f66e00ad5d9224f69d06e75d7d0e59424"
+    },
+    "question/mcq-eb17c7f5d63e7c4c5d0792c6/trap@5f5a05113d75c94d84491519f034b509a98dbbb00248bb95b6ec0468cba6c0c7": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1530",
+      "firstSix": "Epidemiology and causes The most common",
+      "sha256": "970cee00019044ac2273f26e2a40b7feba730c0804b87af85688811092ec6a27"
     },
     "question/mcq-ed0985fcb8cad6513cd0a189/opening@a852485af6dfb6044feba18bb0634b4ada90768c73f0667dbc4a7f8bb9932d3f": {
       "source": "Hazzard 8e",
@@ -150326,8 +151235,8 @@
       "change": "57191f8c914100b9a9aa62c96361f5ae61f24728b433ea198bcb89819ff862f8"
     },
     "question/mcq-02df4347afa815f96ffd12a0": {
-      "issue": "rewrite-1/paget-treatment-threshold",
-      "change": "81e13ccb5feaf15f0d007c98a5c2395d08d7ef317d3e78b4488c223f00067a32"
+      "issue": "laneC-2/paget-zoledronic-trim",
+      "change": "e05e0b76fb2d82d6cbce02d90a7e493fc912c591cf18b24ca0db81607531bb7e"
     },
     "question/mcq-03581b2dba5cf0b2be22dcc9": {
       "issue": "rewrite-3/practiced-goal-echo",
@@ -152561,9 +153470,25 @@
       "issue": "laneC-1/ckd-cognition-statement",
       "change": "a6859f3246bb5a5e7483446323fbac3a34e97e28b24978be92f79512fe4b9ff9"
     },
+    "question/mcq-0b42c26088729d1e1829b430": {
+      "issue": "laneC-2/fhh-trim",
+      "change": "3b0166a58ea01177f9463d329c4242089c82b02b109ec0d2b1e57fd0f2a4efd9"
+    },
+    "question/mcq-1fdc6994bdb2136bf820d29c": {
+      "issue": "laneC-2/macroincidentaloma-workup",
+      "change": "997e2362b9a61a57ebb4fef2d06dfff45639f161e925d7a73ccc2602ea5efafe"
+    },
     "question/mcq-267d9e83001328d9cea1b4e3": {
       "issue": "laneC-1/training-spatial-memory",
       "change": "c415ac279cef80c3a648e90989dc78db35f6301473ec3ec2bff910c55798cc69"
+    },
+    "question/mcq-33d8e893909c5c615bc0c7b0": {
+      "issue": "laneC-2/phpt-criteria-trim",
+      "change": "9c50c0c3b0703b0b14ccdbdb6c4cf4a505057c8a4a48ba37db681b4fd04edba1"
+    },
+    "question/mcq-6962e6e48e89b2a27d56f6de": {
+      "issue": "laneC-2/steroid-withdrawal-trim",
+      "change": "64690c89f391ee146182fa20581b5e0bf1494b5f467abfe8f69ae3dec90609df"
     },
     "question/mcq-8f17dcaf82076af1d15cd089": {
       "issue": "laneC-1/ad-naming-cue",
@@ -152577,9 +153502,17 @@
       "issue": "laneC-1/mci-prevention-exercise",
       "change": "d61cadd7dc3585d525373a3f9858970582f7613cfe8417598e243b4fb09eb371"
     },
+    "question/mcq-b2e0cd4e02dcb2bc030eed72": {
+      "issue": "laneC-2/adrenal-density-single",
+      "change": "7bc3aba00ff306562c84aa543bd307895372e693fc5391f036bd0bf2758d0ba5"
+    },
     "question/mcq-c0fb7c71c363397e743bad51": {
       "issue": "laneC-1/cog-recognition-list",
       "change": "747e6693483513f71a8ed9fbd2a93ed773e2504024907ee52f29f1e76f0605f7"
+    },
+    "question/mcq-e58e609b4c5c37b896499606": {
+      "issue": "laneC-2/adrenal-growth-single",
+      "change": "79b86512f9fb7a206748accb8fcd00b76759665efda6f5eac6c85387673b6e9d"
     },
     "question/mcq-ed0985fcb8cad6513cd0a189": {
       "issue": "laneC-1/postcardiac-surgery-outlook",
