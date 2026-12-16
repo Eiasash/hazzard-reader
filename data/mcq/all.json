@@ -31630,20 +31630,20 @@
     "id": "mcq-46644f55b2fbd697efeaa5d0",
     "sourceIndex": 485,
     "kind": "practice",
-    "q": "Two inpatients receive zolpidem and unnecessary bladder catheters. Only the 84-year-old with dementia, poor hearing and previous stroke develops delirium. Symptoms persist after zolpidem withdrawal. Which interpretation should guide management now?",
+    "q": "An 84-year-old woman with dementia remains delirious two days after zolpidem withdrawal. She eats well and moves freely. A urethral drainage tube has no current indication; four drugs started yesterday treat active problems. What is the best next step?",
     "o": [
-      "The other patient excludes a drug effect",
-      "Residual triggers warrant reassessment",
-      "The catheter matters mainly if infected",
-      "Persistence indicates dementia progression"
+      "Release the physical wrist restraints",
+      "Remove the indwelling bladder catheter",
+      "Correct her malnutrition through feeding",
+      "Withdraw the drugs added yesterday"
     ],
     "c": 1,
     "accepted": [
       1
     ],
     "t": "Hazzard",
-    "explanation": "**Greater baseline vulnerability lowers the threshold for delirium. Removing one trigger leaves other contributors, including the catheter, to address.**\n\n**A. The other patient excludes a drug effect.** The same exposure can have different consequences because dementia increases susceptibility.\n**B. Residual triggers warrant reassessment.** Stopping zolpidem addresses one exposure, but unnecessary catheterization is an independent precipitant.\n**C. The catheter matters mainly if infected.** Catheter use itself is a validated precipitant even before a urinary infection is documented.\n**D. Persistence indicates dementia progression.** Delirium can persist beyond the initial insult, so early persistence cannot establish irreversible decline.\n\nTrap: Persistence after drug withdrawal can suggest dementia progression, but a second removable stressor remains.\n\nReference · Hazzard 8e, Ch. 58, pp. 880, 882, 883 and Tables 58-1 and 58-2 and NICE CG103, recommendations 1.4.7 and 1.7.1.",
-    "ref": "Hazzard 8e, Ch. 58, pp. 880, 882, 883 and Tables 58-1 and 58-2 and NICE CG103, recommendations 1.4.7 and 1.7.1",
+    "explanation": "**When delirium persists after one suspected trigger is withdrawn, address other precipitants. Here the indwelling bladder catheter is a removable one that serves no current purpose.**\n\n**A. Release the physical wrist restraints.** Physical restraints are a validated precipitant, but she moves freely. This would be the step if her wrists were tied.\n**B. Remove the indwelling bladder catheter.** An indwelling catheter is a validated precipitant of delirium, and hers has no current indication. Stopping zolpidem did not address this exposure.\n**C. Correct her malnutrition through feeding.** Malnutrition is a validated precipitant, but she eats well. This would fit if she were malnourished.\n**D. Withdraw the drugs added yesterday.** Adding more than three medications in a day is a validated precipitant, but these four treat active problems. Withdrawal would fit if they lacked a need and the tube were required.\n\nTrap: \"Withdraw the drugs added yesterday\" is tempting because four drugs exceed the threshold of more than three, but they treat active problems while the tube has no indication.\n\nReference · Hazzard 8e, Ch. 58, pp. 880, 882, 884.",
+    "ref": "Hazzard 8e, Ch. 58, pp. 880, 882, 884",
     "images": [],
     "topic": 5,
     "law": false,
@@ -31652,45 +31652,45 @@
     "sourceType": "Hazzard practice",
     "sourceChecked": {
       "source": "Hazzard 8e and Tables 58-1 and 58-2 and NICE CG103",
-      "locator": "Ch. 58, pp. 880, 882, 883 and Tables 58-1 and 58-2 and NICE CG103, recommendations 1.4.7 and 1.7.1",
+      "locator": "Hazzard 8e, Ch. 58, pp. 880, 882, 884",
       "outcome": "VERIFIED",
-      "release": "practice-cover-4",
-      "route": "practice-cover",
-      "changedAt": "2026-12-15T22:00:19+00:00"
+      "release": "unpark-v828",
+      "route": "unpark",
+      "changedAt": "2026-12-16T18:02:46+00:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". The other patient excludes a drug effect.** The same exposure can have different consequences because dementia increases susceptibility."
+          "body": ". Release the physical wrist restraints.** Physical restraints are a validated precipitant, but she moves freely. This would be the step if her wrists were tied."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Residual triggers warrant reassessment.** Stopping zolpidem addresses one exposure, but unnecessary catheterization is an independent precipitant."
+          "body": ". Remove the indwelling bladder catheter.** An indwelling catheter is a validated precipitant of delirium, and hers has no current indication. Stopping zolpidem did not address this exposure."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". The catheter matters mainly if infected.** Catheter use itself is a validated precipitant even before a urinary infection is documented."
+          "body": ". Correct her malnutrition through feeding.** Malnutrition is a validated precipitant, but she eats well. This would fit if she were malnourished."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Persistence indicates dementia progression.** Delirium can persist beyond the initial insult, so early persistence cannot establish irreversible decline."
+          "body": ". Withdraw the drugs added yesterday.** Adding more than three medications in a day is a validated precipitant, but these four treat active problems. Withdrawal would fit if they lacked a need and the tube were required."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Greater baseline vulnerability lowers the threshold for delirium. Removing one trigger leaves other contributors, including the catheter, to address.**\n"
+        "text": "**When delirium persists after one suspected trigger is withdrawn, address other precipitants. Here the indwelling bladder catheter is a removable one that serves no current purpose.**\n"
       },
       {
         "options": [
@@ -31713,7 +31713,7 @@
         ]
       },
       {
-        "text": "\nTrap: Persistence after drug withdrawal can suggest dementia progression, but a second removable stressor remains.\n\nReference · Hazzard 8e, Ch. 58, pp. 880, 882, 883 and Tables 58-1 and 58-2 and NICE CG103, recommendations 1.4.7 and 1.7.1."
+        "text": "\nTrap: \"Withdraw the drugs added yesterday\" is tempting because four drugs exceed the threshold of more than three, but they treat active problems while the tube has no indication.\n\nReference · Hazzard 8e, Ch. 58, pp. 880, 882, 884."
       }
     ],
     "content_changed": true
@@ -43970,11 +43970,11 @@
     "id": "mcq-e0ce5bb1476d0756e84c5f83",
     "sourceIndex": 618,
     "kind": "practice",
-    "q": "בן 84 מבין את הסיכון שבנמק ברגלו ומסרב לקטיעה. בשל סכנה חמורה נדרשת הכרעה דחופה בבקשה לטפל בניגוד לרצונו. ועדת האתיקה לא תוכל להתכנס במועד הדרוש. מי מוסמך להכריע בבקשה?",
+    "q": "בן 84 עם נמק ברגל מבין את הסכנה החמורה לו ומסרב לקטיעה שיש לבצעה בהקדם. הצוות מבקש לנתח בניגוד לרצונו. נדרשת הכרעה דחופה, אך לא ניתן לכנס את ועדת האתיקה במועד הנדרש. מי מוסמך להכריע?",
     "o": [
+      "הרופא המטפל במחלקה",
       "בית המשפט לענייני משפחה",
-      "יושב ראש ועדת האתיקה",
-      "שלושה רופאים במוסד",
+      "ועדת האתיקה המוסדית",
       "בית המשפט המחוזי"
     ],
     "c": 3,
@@ -43982,8 +43982,8 @@
       3
     ],
     "t": "Israeli law / MoH",
-    "explanation": "**כאשר נדרשת הכרעה דחופה של ועדת האתיקה ואין אפשרות לכנסה בזמן, סמכויותיה עוברות לבית המשפט המחוזי. סירוב של אדם שמבין את מצבו אינו שקול לחוסר יכולת להסכים.**\n\n**א. בית המשפט לענייני משפחה.** הליך למינוי אפוטרופוס עשוי להתאים כשאין יכולת לקבל החלטה. המחלוקת כאן היא על טיפול למרות סירוב מדעת.\n**ב. יושב ראש ועדת האתיקה.** ליושב הראש קול מכריע בתיקו בעניינים מסוימים של מסירת מידע. אין לו סמכות אישית לאשר קטיעה חרף סירוב.\n**ג. שלושה רופאים במוסד.** הסכמת רופאים רלוונטית לניתוח בחירום כשאי אפשר לקבל הסכמה מדעת. כאן המטופל מסוגל להחליט ומסרב.\n**ד. בית המשפט המחוזי.** הדחיפות והקושי לכנס את הוועדה מקנים למחוזי את סמכויותיה לדון בבקשה לטפל בניגוד לרצונו.\n\nמלכודת: שלושה רופאים במוסד יכולים לאשר ניתוח בנסיבות חירום מוגדרות. כאן נדרשת הכרעה בבקשה לגבור על סירוב מדעת.\n\nאסמכתא · חוק זכויות החולה, התשנ״ו–1996, סעיפים 15(2)–(3) ו־24(ב1)–(ג), עמ׳ 15–16 ו־23, וחוזר מנהל רפואה 10/2006, סעיף 10.1, עמ׳ 6.",
-    "ref": "חוק זכויות החולה, התשנ״ו–1996, סעיפים 15(2)–(3) ו־24(ב1)–(ג), עמ׳ 15–16 ו־23, וחוזר מנהל רפואה 10/2006, סעיף 10.1, עמ׳ 6",
+    "explanation": "**כאשר נדרשת הכרעה דחופה לטפל בניגוד לרצון המטופל ולא ניתן לכנס את ועדת האתיקה בדחיפות הנדרשת, סמכויותיה מוקנות לבית המשפט המחוזי.**\n\n**א. הרופא המטפל במחלקה.** מטופל זה מבין את מצבו ומסרב, ולכן המטפל אינו רשאי להחליט לבדו לנתח. טיפול דחוף ללא הסכמה מדעת היה אפשרי אילו נסיבות החירום ומצבו לא אפשרו לקבל את הסכמתו.\n**ב. בית המשפט לענייני משפחה.** ערכאה זו דנה בבקשות לפי נוהל האפוטרופוס הרפואי. היא הייתה המענה אילו התבקש מינוי אפוטרופוס למטופל שאינו מסוגל להחליט.\n**ג. ועדת האתיקה המוסדית.** זו הסמכות הרגילה לאשר טיפול בניגוד לרצון המטופל, לאחר ששמעה אותו. כאן לא ניתן לכנסה במועד הנדרש.\n**ד. בית המשפט המחוזי.** ההכרעה דחופה והוועדה אינה יכולה להתכנס בזמן. לכן סמכויותיה מוקנות לבית משפט זה.\n\nמלכודת: ועדת האתיקה המוסדית היא אכן הגוף שמאשר טיפול בניגוד לרצון, אבל כשלא ניתן לכנסה בדחיפות הנדרשת סמכויותיה עוברות לבית המשפט המחוזי.\n\nאסמכתא · חוק זכויות החולה, התשנ״ו–1996, סעיפים 15(2)–(3) ו־24(ג), עמ׳ 15 ו־23, וחוזר מנהל רפואה 10/2006, סעיף 10.1, עמ׳ 6.",
+    "ref": "חוק זכויות החולה, התשנ״ו–1996, סעיפים 15(2)–(3) ו־24(ג), עמ׳ 15 ו־23, וחוזר מנהל רפואה 10/2006, סעיף 10.1, עמ׳ 6",
     "images": [],
     "topic": 29,
     "law": true,
@@ -43992,45 +43992,45 @@
     "sourceType": "Hazzard practice",
     "sourceChecked": {
       "source": "חוק זכויות החולה",
-      "locator": "חוק זכויות החולה, התשנ״ו–1996, סעיפים 15(2)–(3) ו־24(ב1)–(ג), עמ׳ 15–16 ו־23, וחוזר מנהל רפואה 10/2006, סעיף 10.1, עמ׳ 6",
+      "locator": "חוק זכויות החולה, התשנ״ו–1996, סעיפים 15(2)–(3) ו־24(ג), עמ׳ 15 ו־23, וחוזר מנהל רפואה 10/2006, סעיף 10.1, עמ׳ 6",
       "outcome": "VERIFIED",
-      "release": "practice-cover-30",
-      "route": "practice-cover",
-      "changedAt": "2026-12-16T06:06:23+00:00"
+      "release": "unpark-v828",
+      "route": "unpark",
+      "changedAt": "2026-12-16T18:02:46+00:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "א",
-          "body": ". בית המשפט לענייני משפחה.** הליך למינוי אפוטרופוס עשוי להתאים כשאין יכולת לקבל החלטה. המחלוקת כאן היא על טיפול למרות סירוב מדעת."
+          "body": ". הרופא המטפל במחלקה.** מטופל זה מבין את מצבו ומסרב, ולכן המטפל אינו רשאי להחליט לבדו לנתח. טיפול דחוף ללא הסכמה מדעת היה אפשרי אילו נסיבות החירום ומצבו לא אפשרו לקבל את הסכמתו."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "ב",
-          "body": ". יושב ראש ועדת האתיקה.** ליושב הראש קול מכריע בתיקו בעניינים מסוימים של מסירת מידע. אין לו סמכות אישית לאשר קטיעה חרף סירוב."
+          "body": ". בית המשפט לענייני משפחה.** ערכאה זו דנה בבקשות לפי נוהל האפוטרופוס הרפואי. היא הייתה המענה אילו התבקש מינוי אפוטרופוס למטופל שאינו מסוגל להחליט."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "ג",
-          "body": ". שלושה רופאים במוסד.** הסכמת רופאים רלוונטית לניתוח בחירום כשאי אפשר לקבל הסכמה מדעת. כאן המטופל מסוגל להחליט ומסרב."
+          "body": ". ועדת האתיקה המוסדית.** זו הסמכות הרגילה לאשר טיפול בניגוד לרצון המטופל, לאחר ששמעה אותו. כאן לא ניתן לכנסה במועד הנדרש."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "ד",
-          "body": ". בית המשפט המחוזי.** הדחיפות והקושי לכנס את הוועדה מקנים למחוזי את סמכויותיה לדון בבקשה לטפל בניגוד לרצונו."
+          "body": ". בית המשפט המחוזי.** ההכרעה דחופה והוועדה אינה יכולה להתכנס בזמן. לכן סמכויותיה מוקנות לבית משפט זה."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**כאשר נדרשת הכרעה דחופה של ועדת האתיקה ואין אפשרות לכנסה בזמן, סמכויותיה עוברות לבית המשפט המחוזי. סירוב של אדם שמבין את מצבו אינו שקול לחוסר יכולת להסכים.**\n"
+        "text": "**כאשר נדרשת הכרעה דחופה לטפל בניגוד לרצון המטופל ולא ניתן לכנס את ועדת האתיקה בדחיפות הנדרשת, סמכויותיה מוקנות לבית המשפט המחוזי.**\n"
       },
       {
         "options": [
@@ -44053,7 +44053,7 @@
         ]
       },
       {
-        "text": "\nמלכודת: שלושה רופאים במוסד יכולים לאשר ניתוח בנסיבות חירום מוגדרות. כאן נדרשת הכרעה בבקשה לגבור על סירוב מדעת.\n\nאסמכתא · חוק זכויות החולה, התשנ״ו–1996, סעיפים 15(2)–(3) ו־24(ב1)–(ג), עמ׳ 15–16 ו־23, וחוזר מנהל רפואה 10/2006, סעיף 10.1, עמ׳ 6."
+        "text": "\nמלכודת: ועדת האתיקה המוסדית היא אכן הגוף שמאשר טיפול בניגוד לרצון, אבל כשלא ניתן לכנסה בדחיפות הנדרשת סמכויותיה עוברות לבית המשפט המחוזי.\n\nאסמכתא · חוק זכויות החולה, התשנ״ו–1996, סעיפים 15(2)–(3) ו־24(ג), עמ׳ 15 ו־23, וחוזר מנהל רפואה 10/2006, סעיף 10.1, עמ׳ 6."
       }
     ],
     "content_changed": true
@@ -51233,19 +51233,19 @@
     "id": "mcq-75fdc00ca50225501fbce7d9",
     "sourceIndex": 696,
     "kind": "practice",
-    "q": "A 79-year-old with painful knee osteoarthritis can pedal comfortably but stops after 15 m on level ground. Slowing her pace has not relieved the pain. Which exercise allows gait training with partial body weight support?",
+    "q": "A 79-year-old woman with knee osteoarthritis wants to walk to local shops again. Knee pain stops her after 15 m on level ground, even at a slow pace. Her clinic offers land and pool exercise. Which exercise best starts retraining for her goal?",
     "o": [
-      "Seated cycling at low resistance",
-      "Slow walking on a level track",
-      "Water immersion while seated",
-      "Walking in a therapeutic pool"
+      "Walking in a therapeutic pool",
+      "Walking on a level track",
+      "Cycling in a therapeutic pool",
+      "Pedaling a stationary bicycle"
     ],
-    "c": 3,
+    "c": 0,
     "accepted": [
-      3
+      0
     ],
     "t": "Hazzard",
-    "explanation": "**Buoyancy permits upright practice when pain limits walking on land. Exercise in water provides a low-impact setting for repeated steps.**\n\n**A. Seated cycling at low resistance.** Cycling trains aerobic capacity but leaves the goal of repeated upright steps unpracticed.\n**B. Slow walking on a level track.** A slower pace still leaves her carrying full weight and has already failed to extend her walking distance.\n**C. Water immersion while seated.** Immersion provides thermal effects but a seated soak omits the walking practice needed for this goal.\n**D. Walking in a therapeutic pool.** Buoyancy supports her weight while she practices the movement she hopes to sustain on land.\n\nTrap: Seated cycling is a useful endurance activity, but her immediate goal requires practicing gait under reduced load.\n\nReference · Hazzard 8e, Ch. 55, pp. 824, 826 and American College of Rheumatology and Arthritis Foundation osteoarthritis guideline 2019, Exercise, PMC11488261.",
+    "explanation": "**When pain limits walking on land and walking is the goal, practise it in a therapeutic pool, where buoyancy supports upright activity.**\n\n**A. Walking in a therapeutic pool.** Buoyancy supports her while she practises the activity she wants to regain. People limited by pain on land can often walk in a pool.\n**B. Walking on a level track.** Pain stops her after 15 m on this surface, even at a slow pace. It would be the choice if she could walk on land with tolerable pain.\n**C. Cycling in a therapeutic pool.** Water offers a low-impact setting, but pedalling does not practise walking. It would fit if her aim were aerobic fitness and pedalling on land hurt.\n**D. Pedaling a stationary bicycle.** This is continuous aerobic exercise but does not practise walking. It would fit if her aim were aerobic fitness and she could pedal comfortably on land.\n\nTrap: Walking on a level track matches her goal most directly, but knee pain currently stops her too soon on land.\n\nReference · Hazzard 8e, Ch. 55, pp. 824, 826 and American College of Rheumatology and Arthritis Foundation osteoarthritis guideline 2019, Exercise, PMC11488261.",
     "ref": "Hazzard 8e, Ch. 55, pp. 824, 826 and American College of Rheumatology and Arthritis Foundation osteoarthritis guideline 2019, Exercise, PMC11488261",
     "images": [],
     "topic": 36,
@@ -51255,45 +51255,45 @@
     "sourceType": "Hazzard practice",
     "sourceChecked": {
       "source": "Hazzard 8e and American College of Rheumatology and Arthritis Foundation osteoarthritis guideline 2019",
-      "locator": "Ch. 55, pp. 824, 826 and American College of Rheumatology and Arthritis Foundation osteoarthritis guideline 2019, Exercise, PMC11488261",
+      "locator": "Hazzard 8e, Ch. 55, pp. 824, 826 and American College of Rheumatology and Arthritis Foundation osteoarthritis guideline 2019, Exercise, PMC11488261",
       "outcome": "VERIFIED",
-      "release": "practice-cover-7",
-      "route": "practice-cover",
-      "changedAt": "2026-12-15T22:12:50+00:00"
+      "release": "unpark-v828",
+      "route": "unpark",
+      "changedAt": "2026-12-16T18:02:46+00:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Seated cycling at low resistance.** Cycling trains aerobic capacity but leaves the goal of repeated upright steps unpracticed."
+          "body": ". Walking in a therapeutic pool.** Buoyancy supports her while she practises the activity she wants to regain. People limited by pain on land can often walk in a pool."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Slow walking on a level track.** A slower pace still leaves her carrying full weight and has already failed to extend her walking distance."
+          "body": ". Walking on a level track.** Pain stops her after 15 m on this surface, even at a slow pace. It would be the choice if she could walk on land with tolerable pain."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Water immersion while seated.** Immersion provides thermal effects but a seated soak omits the walking practice needed for this goal."
+          "body": ". Cycling in a therapeutic pool.** Water offers a low-impact setting, but pedalling does not practise walking. It would fit if her aim were aerobic fitness and pedalling on land hurt."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Walking in a therapeutic pool.** Buoyancy supports her weight while she practices the movement she hopes to sustain on land."
+          "body": ". Pedaling a stationary bicycle.** This is continuous aerobic exercise but does not practise walking. It would fit if her aim were aerobic fitness and she could pedal comfortably on land."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Buoyancy permits upright practice when pain limits walking on land. Exercise in water provides a low-impact setting for repeated steps.**\n"
+        "text": "**When pain limits walking on land and walking is the goal, practise it in a therapeutic pool, where buoyancy supports upright activity.**\n"
       },
       {
         "options": [
@@ -51316,7 +51316,7 @@
         ]
       },
       {
-        "text": "\nTrap: Seated cycling is a useful endurance activity, but her immediate goal requires practicing gait under reduced load.\n\nReference · Hazzard 8e, Ch. 55, pp. 824, 826 and American College of Rheumatology and Arthritis Foundation osteoarthritis guideline 2019, Exercise, PMC11488261."
+        "text": "\nTrap: Walking on a level track matches her goal most directly, but knee pain currently stops her too soon on land.\n\nReference · Hazzard 8e, Ch. 55, pp. 824, 826 and American College of Rheumatology and Arthritis Foundation osteoarthritis guideline 2019, Exercise, PMC11488261."
       }
     ],
     "content_changed": true
@@ -51325,19 +51325,19 @@
     "id": "mcq-2b19cd57f43b9ccddde5e45a",
     "sourceIndex": 697,
     "kind": "practice",
-    "q": "An 82-year-old with ischemic cardiomyopathy reports chest pressure during gentle exercise in a warm pool. On another occasion he became lightheaded immediately after climbing out. Therapy is suspended for medical assessment. Which interpretation best accounts for these events?",
+    "q": "An 82-year-old with ischemic cardiomyopathy develops chest pressure midway through gentle exercise, while still immersed in a warm therapeutic pool. Which effect of pool therapy best explains this symptom?",
     "o": [
-      "Standing after immersion raises pressure",
-      "Vasodilation can provoke angina",
-      "Cooling on exit can explain both events",
-      "Buoyancy prevents cardiac symptoms"
+      "Postural blood pressure fall on leaving water",
+      "Vessel widening from whole-body heat gain",
+      "Buoyant support during upright movement",
+      "Return of full body weight on leaving water"
     ],
     "c": 1,
     "accepted": [
       1
     ],
     "t": "Hazzard",
-    "explanation": "**Whole-body heating can provoke chest pain in cardiac insufficiency. A postural blood pressure drop is a separate hazard on leaving the pool.**\n\n**A. Standing after immersion raises pressure.** The recognized hazard on exit is postural hypotension, which fits the timing of the lightheadedness.\n**B. Vasodilation can provoke angina.** Generalized heating dilates vessels and can provoke angina in a patient with limited cardiac reserve.\n**C. Cooling on exit can explain both events.** The chest pressure developed during immersion. Heating itself can precipitate chest symptoms before he leaves the pool.\n**D. Buoyancy prevents cardiac symptoms.** Buoyancy supports upright movement but does not prevent the vascular response to whole-body heating.\n\nTrap: Cooling on exit cannot explain the earlier chest pressure, which warrants assessment even with gentle exercise.\n\nReference · Hazzard 8e, Ch. 55, p. 826.",
+    "explanation": "**In a patient with cardiac insufficiency, chest pain during warm-pool immersion points to the significant vasodilation produced by total body heating.**\n\n**A. Postural blood pressure fall on leaving water.** This is a real hazard of pool exit, but the pressure began while the patient was still immersed. It would be the answer for lightheadedness on climbing out.\n**B. Vessel widening from whole-body heat gain.** Total body heating causes significant vasodilation, and patients with cardiac insufficiency may then experience chest pain. Ischemic cardiomyopathy and symptoms during immersion fit this effect.\n**C. Buoyant support during upright movement.** Buoyancy helps support upright activities and does not account for this chest pressure. It would be the answer if the patient managed upright exercise in the water that was not possible on land.\n**D. Return of full body weight on leaving water.** The symptom began before the patient left the water and its supporting buoyancy. This would be the answer if the legs gave way under body weight during the climb out, without dizziness.\n\nTrap: Postural blood pressure fall on leaving water is a recognized pool hazard, but it does not fit chest pressure that starts during immersion.\n\nReference · Hazzard 8e, Ch. 55, p. 826.",
     "ref": "Hazzard 8e, Ch. 55, p. 826",
     "images": [],
     "topic": 36,
@@ -51348,45 +51348,45 @@
     "topics": [],
     "sourceChecked": {
       "source": "Hazzard 8e",
-      "locator": "Ch. 55, p. 826",
+      "locator": "Hazzard 8e, Ch. 55, p. 826",
       "outcome": "VERIFIED",
-      "release": "practice-cover-7",
-      "route": "practice-cover",
-      "changedAt": "2026-12-15T22:12:50+00:00"
+      "release": "unpark-v828",
+      "route": "unpark",
+      "changedAt": "2026-12-16T18:02:46+00:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Standing after immersion raises pressure.** The recognized hazard on exit is postural hypotension, which fits the timing of the lightheadedness."
+          "body": ". Postural blood pressure fall on leaving water.** This is a real hazard of pool exit, but the pressure began while the patient was still immersed. It would be the answer for lightheadedness on climbing out."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Vasodilation can provoke angina.** Generalized heating dilates vessels and can provoke angina in a patient with limited cardiac reserve."
+          "body": ". Vessel widening from whole-body heat gain.** Total body heating causes significant vasodilation, and patients with cardiac insufficiency may then experience chest pain. Ischemic cardiomyopathy and symptoms during immersion fit this effect."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Cooling on exit can explain both events.** The chest pressure developed during immersion. Heating itself can precipitate chest symptoms before he leaves the pool."
+          "body": ". Buoyant support during upright movement.** Buoyancy helps support upright activities and does not account for this chest pressure. It would be the answer if the patient managed upright exercise in the water that was not possible on land."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Buoyancy prevents cardiac symptoms.** Buoyancy supports upright movement but does not prevent the vascular response to whole-body heating."
+          "body": ". Return of full body weight on leaving water.** The symptom began before the patient left the water and its supporting buoyancy. This would be the answer if the legs gave way under body weight during the climb out, without dizziness."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Whole-body heating can provoke chest pain in cardiac insufficiency. A postural blood pressure drop is a separate hazard on leaving the pool.**\n"
+        "text": "**In a patient with cardiac insufficiency, chest pain during warm-pool immersion points to the significant vasodilation produced by total body heating.**\n"
       },
       {
         "options": [
@@ -51409,7 +51409,7 @@
         ]
       },
       {
-        "text": "\nTrap: Cooling on exit cannot explain the earlier chest pressure, which warrants assessment even with gentle exercise.\n\nReference · Hazzard 8e, Ch. 55, p. 826."
+        "text": "\nTrap: Postural blood pressure fall on leaving water is a recognized pool hazard, but it does not fit chest pressure that starts during immersion.\n\nReference · Hazzard 8e, Ch. 55, p. 826."
       }
     ],
     "content_changed": true
@@ -52066,20 +52066,20 @@
     "id": "mcq-4df23ccce54417cd14df5f8a",
     "sourceIndex": 705,
     "kind": "practice",
-    "q": "A 74-year-old with resolving rotator cuff pain can lift objects at waist height. Active and passive shoulder flexion and abduction each stop at 110 degrees. She needs to put dishes on an overhead shelf. Which treatment best addresses the limiting impairment?",
+    "q": "A 74-year-old woman with resolving shoulder pain cannot put dishes on an overhead shelf. Active and passive flexion and abduction each stop at 110 degrees. Which exercise approach best addresses her limiting problem?",
     "o": [
-      "Brief forceful end-range stretching",
-      "Strengthening below shoulder level",
-      "Superficial heating without exercise",
-      "Sustained gentle shoulder stretching"
+      "Progressive resistance training of arm-raising muscles",
+      "High-repetition lifting to build arm endurance",
+      "Prolonged low-intensity stretching into elevation",
+      "Stepwise task practice using higher shelves"
     ],
-    "c": 3,
+    "c": 2,
     "accepted": [
-      3
+      2
     ],
     "t": "Hazzard",
-    "explanation": "**Reaching overhead generally requires 120 to 150 degrees of shoulder flexion and abduction. Both passive and active restriction support gradual flexibility work.**\n\n**A. Brief forceful end-range stretching.** The goal is motion toward 120 to 150 degrees, but prolonged low-intensity stretching is safer than forceful short efforts.\n**B. Strengthening below shoulder level.** Strength work can assist lifting, but it leaves the passive limit of 110 degrees below the 120-degree minimum for reaching.\n**C. Superficial heating without exercise.** Heat can increase tissue extensibility, but the 110-degree limit still requires directed range work toward at least 120 degrees.\n**D. Sustained gentle shoulder stretching.** Both movements stop at 110 degrees, below the 120-degree lower requirement. Sustained low-intensity stretching directly addresses the missing motion.\n\nTrap: Strengthening below shoulder level misses the passive restriction, which prevents reaching even the lower target of 120 degrees.\n\nReference · Hazzard 8e, Ch. 55, pp. 825, 826.",
-    "ref": "Hazzard 8e, Ch. 55, pp. 825, 826",
+    "explanation": "**Overhead reach requires 120 to 150 degrees of shoulder flexion and abduction. Her motion stops short of this, so the restricted range needs prolonged, low-intensity stretching.**\n\n**A. Progressive resistance training of arm-raising muscles.** Her passive motion also stops at 110 degrees, so added strength does not address the restriction. This would fit if passive motion reached 150 degrees and weakness stopped her from raising the arm actively.\n**B. High-repetition lifting to build arm endurance.** Endurance work does not target the motion missing on passive testing. This would fit if her range were sufficient but her arm tired after placing several dishes.\n**C. Prolonged low-intensity stretching into elevation.** Both movements are below the 120-degree lower requirement. A prolonged, low-intensity stretch is the most effective and safe approach for the limited joint.\n**D. Stepwise task practice using higher shelves.** Practicing the task leaves the passive restriction as the barrier to reaching. This would fit if range and strength were sufficient but she had difficulty carrying out the task itself.\n\nTrap: Progressive resistance training of arm-raising muscles is tempting because she cannot lift dishes overhead, but passive motion that also stops at 110 degrees shows a range limit.\n\nReference · Hazzard 8e, Ch. 55, p. 825.",
+    "ref": "Hazzard 8e, Ch. 55, p. 825",
     "images": [],
     "topic": 36,
     "law": false,
@@ -52088,45 +52088,45 @@
     "sourceType": "Hazzard practice",
     "sourceChecked": {
       "source": "Hazzard 8e",
-      "locator": "Ch. 55, pp. 825, 826",
+      "locator": "Hazzard 8e, Ch. 55, p. 825",
       "outcome": "VERIFIED",
-      "release": "practice-cover-7",
-      "route": "practice-cover",
-      "changedAt": "2026-12-15T22:12:50+00:00"
+      "release": "unpark-v828",
+      "route": "unpark",
+      "changedAt": "2026-12-16T18:02:46+00:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Brief forceful end-range stretching.** The goal is motion toward 120 to 150 degrees, but prolonged low-intensity stretching is safer than forceful short efforts."
+          "body": ". Progressive resistance training of arm-raising muscles.** Her passive motion also stops at 110 degrees, so added strength does not address the restriction. This would fit if passive motion reached 150 degrees and weakness stopped her from raising the arm actively."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Strengthening below shoulder level.** Strength work can assist lifting, but it leaves the passive limit of 110 degrees below the 120-degree minimum for reaching."
+          "body": ". High-repetition lifting to build arm endurance.** Endurance work does not target the motion missing on passive testing. This would fit if her range were sufficient but her arm tired after placing several dishes."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Superficial heating without exercise.** Heat can increase tissue extensibility, but the 110-degree limit still requires directed range work toward at least 120 degrees."
+          "body": ". Prolonged low-intensity stretching into elevation.** Both movements are below the 120-degree lower requirement. A prolonged, low-intensity stretch is the most effective and safe approach for the limited joint."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Sustained gentle shoulder stretching.** Both movements stop at 110 degrees, below the 120-degree lower requirement. Sustained low-intensity stretching directly addresses the missing motion."
+          "body": ". Stepwise task practice using higher shelves.** Practicing the task leaves the passive restriction as the barrier to reaching. This would fit if range and strength were sufficient but she had difficulty carrying out the task itself."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Reaching overhead generally requires 120 to 150 degrees of shoulder flexion and abduction. Both passive and active restriction support gradual flexibility work.**\n"
+        "text": "**Overhead reach requires 120 to 150 degrees of shoulder flexion and abduction. Her motion stops short of this, so the restricted range needs prolonged, low-intensity stretching.**\n"
       },
       {
         "options": [
@@ -52149,7 +52149,7 @@
         ]
       },
       {
-        "text": "\nTrap: Strengthening below shoulder level misses the passive restriction, which prevents reaching even the lower target of 120 degrees.\n\nReference · Hazzard 8e, Ch. 55, pp. 825, 826."
+        "text": "\nTrap: Progressive resistance training of arm-raising muscles is tempting because she cannot lift dishes overhead, but passive motion that also stops at 110 degrees shows a range limit.\n\nReference · Hazzard 8e, Ch. 55, p. 825."
       }
     ],
     "content_changed": true
@@ -72339,20 +72339,20 @@
     "id": "mcq-781def9f349eccefcadc2187",
     "sourceIndex": 922,
     "kind": "practice",
-    "q": "An 84-year-old previously independent woman has urinary frequency, poor intake and pyuria. She is stable and polite but repeatedly dozes and loses track of questions. Her daughter dates the change to yesterday. What should precede a decision about discharge?",
+    "q": "An 84-year-old previously independent woman has urinary frequency, poor intake and pyuria. Since yesterday she repeatedly dozes and loses track of questions. She struck her head in a fall this week. What should be arranged next?",
     "o": [
-      "Arrange outpatient testing for dementia instead",
-      "Obtain routine brain imaging before evaluation",
-      "Assess the acute change and its causes",
-      "Observe her response to oral antibiotics at home"
+      "Prescribe oral antibiotics for urinary infection",
+      "Give intravenous fluids for poor intake",
+      "Arrange computed tomography of the brain",
+      "Arrange formal neuropsychological testing"
     ],
     "c": 2,
     "accepted": [
       2
     ],
     "t": "Hazzard",
-    "explanation": "**Acute inattention and altered alertness warrant a delirium evaluation even in a calm patient. Possible infection does not exclude dehydration or other contributors.**\n\n**A. Arrange outpatient testing for dementia instead.** Abrupt deterioration from independence requires addressing delirium before attributing the change to dementia.\n**B. Obtain routine brain imaging before evaluation.** With plausible medical causes and no reported focal deficit or trauma, directed clinical evaluation takes priority.\n**C. Assess the acute change and its causes.** Quiet delirium is easily missed and carries a poor prognosis. Evaluate contributing problems before assuming home treatment is sufficient.\n**D. Observe her response to oral antibiotics at home.** Urinary symptoms warrant assessment but treating one suspected cause does not establish safety for discharge.\n\nTrap: Oral antibiotics at home might address a urinary infection but would leave the new disturbance of attention inadequately evaluated.\n\nReference · Hazzard 8e, Ch. 58, pp. 880, 883, 885 and NICE CG103, recommendations 1.6.3 and 1.7.1.",
-    "ref": "Hazzard 8e, Ch. 58, pp. 880, 883, 885 and NICE CG103, recommendations 1.6.3 and 1.7.1",
+    "explanation": "**In delirium, a history or signs of head trauma call for brain imaging, even when another possible cause, such as urinary infection, is already apparent.**\n\n**A. Prescribe oral antibiotics for urinary infection.** Infection may be one contributor, but treating it leaves the recent blow to the head unexamined. It would be the choice for urinary infection in an alert, attentive woman without head trauma.\n**B. Give intravenous fluids for poor intake.** Poor intake may contribute, but fluids do not address possible injury after a head strike. This would fit if marked dehydration were the pressing problem and there had been no trauma.\n**C. Arrange computed tomography of the brain.** Her acute drowsiness and inattention indicate delirium, and the recent head strike is a specific reason for imaging. Other contributing causes still need to be identified and managed.\n**D. Arrange formal neuropsychological testing.** An abrupt change requires managing delirium first. Such testing would fit a gradual cognitive decline with preserved alertness and attention.\n\nTrap: Oral antibiotics for urinary infection are tempting because of the frequency and pyuria, but an apparent infection does not remove the need to image the brain after head trauma.\n\nReference · Hazzard 8e, Ch. 58, pp. 883, 885 and NICE CG103, recommendations 1.6.3 and 1.7.1.",
+    "ref": "Hazzard 8e, Ch. 58, pp. 883, 885 and NICE CG103, recommendations 1.6.3 and 1.7.1",
     "images": [],
     "topic": 5,
     "law": false,
@@ -72361,45 +72361,45 @@
     "sourceType": "Hazzard practice",
     "sourceChecked": {
       "source": "Hazzard 8e and NICE CG103",
-      "locator": "Ch. 58, pp. 880, 883, 885 and NICE CG103, recommendations 1.6.3 and 1.7.1",
+      "locator": "Hazzard 8e, Ch. 58, pp. 883, 885 and NICE CG103, recommendations 1.6.3 and 1.7.1",
       "outcome": "VERIFIED",
-      "release": "practice-cover-4",
-      "route": "practice-cover",
-      "changedAt": "2026-12-15T22:00:19+00:00"
+      "release": "unpark-v828",
+      "route": "unpark",
+      "changedAt": "2026-12-16T18:02:46+00:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Arrange outpatient testing for dementia instead.** Abrupt deterioration from independence requires addressing delirium before attributing the change to dementia."
+          "body": ". Prescribe oral antibiotics for urinary infection.** Infection may be one contributor, but treating it leaves the recent blow to the head unexamined. It would be the choice for urinary infection in an alert, attentive woman without head trauma."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Obtain routine brain imaging before evaluation.** With plausible medical causes and no reported focal deficit or trauma, directed clinical evaluation takes priority."
+          "body": ". Give intravenous fluids for poor intake.** Poor intake may contribute, but fluids do not address possible injury after a head strike. This would fit if marked dehydration were the pressing problem and there had been no trauma."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Assess the acute change and its causes.** Quiet delirium is easily missed and carries a poor prognosis. Evaluate contributing problems before assuming home treatment is sufficient."
+          "body": ". Arrange computed tomography of the brain.** Her acute drowsiness and inattention indicate delirium, and the recent head strike is a specific reason for imaging. Other contributing causes still need to be identified and managed."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Observe her response to oral antibiotics at home.** Urinary symptoms warrant assessment but treating one suspected cause does not establish safety for discharge."
+          "body": ". Arrange formal neuropsychological testing.** An abrupt change requires managing delirium first. Such testing would fit a gradual cognitive decline with preserved alertness and attention."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Acute inattention and altered alertness warrant a delirium evaluation even in a calm patient. Possible infection does not exclude dehydration or other contributors.**\n"
+        "text": "**In delirium, a history or signs of head trauma call for brain imaging, even when another possible cause, such as urinary infection, is already apparent.**\n"
       },
       {
         "options": [
@@ -72422,7 +72422,7 @@
         ]
       },
       {
-        "text": "\nTrap: Oral antibiotics at home might address a urinary infection but would leave the new disturbance of attention inadequately evaluated.\n\nReference · Hazzard 8e, Ch. 58, pp. 880, 883, 885 and NICE CG103, recommendations 1.6.3 and 1.7.1."
+        "text": "\nTrap: Oral antibiotics for urinary infection are tempting because of the frequency and pyuria, but an apparent infection does not remove the need to image the brain after head trauma.\n\nReference · Hazzard 8e, Ch. 58, pp. 883, 885 and NICE CG103, recommendations 1.6.3 and 1.7.1."
       }
     ],
     "content_changed": true
@@ -101854,20 +101854,20 @@
     "id": "mcq-3efe77174f290bfdcd4c7f34",
     "sourceIndex": 1240,
     "kind": "practice",
-    "q": "An aide describes two nights of new incoherent speech and medication errors in an 82-year-old with mild dementia. At the morning visit she is alert and scores her usual 23 of 30 on a memory screen. Which interpretation should guide today's evaluation?",
+    "q": "An aide reports that an 82-year-old with mild dementia talks strangely and muddles her medications at home. These spells began two nights ago, bring unusual drowsiness and clear by morning. Which diagnosis best explains them?",
     "o": [
-      "Investigation should await another observed spell",
-      "Nighttime recurrence establishes dementia progression",
-      "Collateral history warrants an acute workup",
-      "The baseline score supports routine follow-up"
+      "Progression of dementia",
+      "A depressive disorder",
+      "An acute psychotic disorder",
+      "An episode of delirium"
     ],
-    "c": 2,
+    "c": 3,
     "accepted": [
-      2
+      3
     ],
     "t": "Hazzard",
-    "explanation": "**A lucid interval can conceal delirium superimposed on dementia. Establish the chronology with the overnight observer and assess attention and medical precipitants now.**\n\n**A. Investigation should await another observed spell.** A reliable observer can establish acuity and fluctuation without the clinician personally witnessing an episode.\n**B. Nighttime recurrence establishes dementia progression.** The change over two nights is far quicker than the usual progressive course over weeks to months.\n**C. Collateral history warrants an acute workup.** A witnessed change over hours to days requires attention testing even if the memory score has returned to baseline.\n**D. The baseline score supports routine follow-up.** A stable score during a lucid interval cannot exclude the fluctuating loss of attention characteristic of delirium.\n\nTrap: The baseline score is reassuring about current performance but cannot erase the overnight change in behavior.\n\nReference · Hazzard 8e, Ch. 58, pp. 883, 885, 886 and NICE CG103, Delirium, recommendations 1.3.1 and 1.6.3.",
-    "ref": "Hazzard 8e, Ch. 58, pp. 883, 885, 886 and NICE CG103, Delirium, recommendations 1.3.1 and 1.6.3",
+    "explanation": "**A change that starts over hours to days, fluctuates and alters alertness points to delirium, even when dementia is already present.**\n\n**A. Progression of dementia.** Dementia advances insidiously over weeks to months and is unrelenting, unlike spells that began two nights ago and clear. A gradual, persistent decline over months would make this right.\n**B. A depressive disorder.** Depression can begin acutely, but the level of consciousness stays normal. Slowed speech with reduced concentration and normal alertness would make this right.\n**C. An acute psychotic disorder.** Psychosis can start acutely, but consciousness stays normal. Complex delusions and auditory hallucinations with normal alertness and orientation would make this right.\n**D. An episode of delirium.** Acute onset, a waxing and waning course and altered consciousness fit her spells. Take the chronology from the aide and test attention, for example by asking for the months of the year backward.\n\nTrap: Progression of dementia is tempting because she already has that diagnosis, but its course does not explain an abrupt, fluctuating change with drowsiness.\n\nReference · Hazzard 8e, Ch. 58, pp. 885, 886.",
+    "ref": "Hazzard 8e, Ch. 58, pp. 885, 886",
     "images": [],
     "topic": 5,
     "law": false,
@@ -101876,45 +101876,45 @@
     "sourceType": "Hazzard practice",
     "sourceChecked": {
       "source": "Hazzard 8e and NICE CG103",
-      "locator": "Ch. 58, pp. 883, 885, 886 and NICE CG103, Delirium, recommendations 1.3.1 and 1.6.3",
+      "locator": "Hazzard 8e, Ch. 58, pp. 885, 886",
       "outcome": "VERIFIED",
-      "release": "practice-cover-4",
-      "route": "practice-cover",
-      "changedAt": "2026-12-15T22:00:19+00:00"
+      "release": "unpark-v828",
+      "route": "unpark",
+      "changedAt": "2026-12-16T18:02:46+00:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Investigation should await another observed spell.** A reliable observer can establish acuity and fluctuation without the clinician personally witnessing an episode."
+          "body": ". Progression of dementia.** Dementia advances insidiously over weeks to months and is unrelenting, unlike spells that began two nights ago and clear. A gradual, persistent decline over months would make this right."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Nighttime recurrence establishes dementia progression.** The change over two nights is far quicker than the usual progressive course over weeks to months."
+          "body": ". A depressive disorder.** Depression can begin acutely, but the level of consciousness stays normal. Slowed speech with reduced concentration and normal alertness would make this right."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Collateral history warrants an acute workup.** A witnessed change over hours to days requires attention testing even if the memory score has returned to baseline."
+          "body": ". An acute psychotic disorder.** Psychosis can start acutely, but consciousness stays normal. Complex delusions and auditory hallucinations with normal alertness and orientation would make this right."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". The baseline score supports routine follow-up.** A stable score during a lucid interval cannot exclude the fluctuating loss of attention characteristic of delirium."
+          "body": ". An episode of delirium.** Acute onset, a waxing and waning course and altered consciousness fit her spells. Take the chronology from the aide and test attention, for example by asking for the months of the year backward."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**A lucid interval can conceal delirium superimposed on dementia. Establish the chronology with the overnight observer and assess attention and medical precipitants now.**\n"
+        "text": "**A change that starts over hours to days, fluctuates and alters alertness points to delirium, even when dementia is already present.**\n"
       },
       {
         "options": [
@@ -101937,7 +101937,7 @@
         ]
       },
       {
-        "text": "\nTrap: The baseline score is reassuring about current performance but cannot erase the overnight change in behavior.\n\nReference · Hazzard 8e, Ch. 58, pp. 883, 885, 886 and NICE CG103, Delirium, recommendations 1.3.1 and 1.6.3."
+        "text": "\nTrap: Progression of dementia is tempting because she already has that diagnosis, but its course does not explain an abrupt, fluctuating change with drowsiness.\n\nReference · Hazzard 8e, Ch. 58, pp. 885, 886."
       }
     ],
     "content_changed": true
@@ -118669,19 +118669,19 @@
     "id": "mcq-850edf61e2f74862653cbfb5",
     "sourceIndex": 1421,
     "kind": "practice",
-    "q": "A 79-year-old with erosive esophagitis and creatinine clearance 26 mL/min becomes delirious after surgery. Omeprazole was replaced with standard-dose famotidine on admission, and she takes diphenhydramine for itching. Both drugs are being reviewed. Which change preserves necessary acid suppression while addressing both risks?",
+    "q": "A 79-year-old woman with erosive esophagitis had her regular omeprazole replaced with famotidine on admission for surgery. Postoperatively she is delirious; creatinine clearance is 26 mL/min. What is the best management change?",
     "o": [
-      "Resume omeprazole with bedtime diphenhydramine",
-      "Stop the antihistamine and maintain famotidine",
-      "Stop the antihistamine and restore omeprazole",
-      "Withdraw both without acid suppression"
+      "Restart omeprazole for a single eight-week course",
+      "Continue famotidine at a reduced daily dose",
+      "Restart omeprazole as ongoing maintenance therapy",
+      "Stop famotidine without a replacement drug"
     ],
     "c": 2,
     "accepted": [
       2
     ],
     "t": "Hazzard",
-    "explanation": "**Withdraw diphenhydramine and replace famotidine with the previous proton pump inhibitor. Erosive esophagitis is an exception to the usual eight-week restriction on scheduled acid suppression with that class.**\n\n**A. Resume omeprazole with bedtime diphenhydramine.** Restoring acid suppression leaves a strongly anticholinergic drug contributing to delirium risk.\n**B. Stop the antihistamine and maintain famotidine.** Her clearance is below 50 mL/min, where famotidine requires dose reduction because of mental status effects.\n**C. Stop the antihistamine and restore omeprazole.** Diphenhydramine can worsen confusion. Omeprazole can be continued for erosive esophagitis.\n**D. Withdraw both without acid suppression.** The usual eight-week limit on proton pump inhibition specifically exempts erosive esophagitis.\n\nTrap: Maintaining famotidine overlooks its mental status risk at a clearance of 26 mL/min even after the antihistamine is removed.\n\nReference · Hazzard 8e, Ch. 58, pp. 882, 883 and American Geriatrics Society Beers Criteria 2023, Tables 2, 3 and 6.",
+    "explanation": "**Famotidine should be avoided in delirium, and erosive esophagitis justifies proton pump inhibitor treatment beyond eight weeks. She should return to maintenance omeprazole.**\n\n**A. Restart omeprazole for a single eight-week course.** Her erosive esophagitis is an exception to the eight-week limit. A time-limited course would suit reflux symptoms without such a continuing indication.\n**B. Continue famotidine at a reduced daily dose.** A clearance below 50 mL/min calls for dose reduction, but delirium is a reason to avoid the drug altogether. This could suit an alert patient at the same clearance who cannot take omeprazole.\n**C. Restart omeprazole as ongoing maintenance therapy.** This removes famotidine, which can induce or worsen delirium. Erosive esophagitis supports continuing acid suppression.\n**D. Stop famotidine without a replacement drug.** This would leave her erosive esophagitis without the maintenance acid suppression it warrants. It would suit a patient with no remaining reason for acid suppression.\n\nTrap: Choosing to continue famotidine at a reduced daily dose corrects for kidney function but misses that delirium itself argues against the drug.\n\nReference · Hazzard 8e, Ch. 58, pp. 882, 883 and American Geriatrics Society Beers Criteria 2023, Tables 2, 3 and 6.",
     "ref": "Hazzard 8e, Ch. 58, pp. 882, 883 and American Geriatrics Society Beers Criteria 2023, Tables 2, 3 and 6",
     "images": [],
     "topic": 5,
@@ -118691,45 +118691,45 @@
     "sourceType": "Hazzard practice",
     "sourceChecked": {
       "source": "Hazzard 8e and American Geriatrics Society Beers Criteria 2023",
-      "locator": "Ch. 58, pp. 882, 883 and American Geriatrics Society Beers Criteria 2023, Tables 2, 3 and 6",
+      "locator": "Hazzard 8e, Ch. 58, pp. 882, 883 and American Geriatrics Society Beers Criteria 2023, Tables 2, 3 and 6",
       "outcome": "VERIFIED",
-      "release": "practice-cover-4",
-      "route": "practice-cover",
-      "changedAt": "2026-12-15T22:00:19+00:00"
+      "release": "unpark-v828",
+      "route": "unpark",
+      "changedAt": "2026-12-16T18:02:46+00:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Resume omeprazole with bedtime diphenhydramine.** Restoring acid suppression leaves a strongly anticholinergic drug contributing to delirium risk."
+          "body": ". Restart omeprazole for a single eight-week course.** Her erosive esophagitis is an exception to the eight-week limit. A time-limited course would suit reflux symptoms without such a continuing indication."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Stop the antihistamine and maintain famotidine.** Her clearance is below 50 mL/min, where famotidine requires dose reduction because of mental status effects."
+          "body": ". Continue famotidine at a reduced daily dose.** A clearance below 50 mL/min calls for dose reduction, but delirium is a reason to avoid the drug altogether. This could suit an alert patient at the same clearance who cannot take omeprazole."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Stop the antihistamine and restore omeprazole.** Diphenhydramine can worsen confusion. Omeprazole can be continued for erosive esophagitis."
+          "body": ". Restart omeprazole as ongoing maintenance therapy.** This removes famotidine, which can induce or worsen delirium. Erosive esophagitis supports continuing acid suppression."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Withdraw both without acid suppression.** The usual eight-week limit on proton pump inhibition specifically exempts erosive esophagitis."
+          "body": ". Stop famotidine without a replacement drug.** This would leave her erosive esophagitis without the maintenance acid suppression it warrants. It would suit a patient with no remaining reason for acid suppression."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Withdraw diphenhydramine and replace famotidine with the previous proton pump inhibitor. Erosive esophagitis is an exception to the usual eight-week restriction on scheduled acid suppression with that class.**\n"
+        "text": "**Famotidine should be avoided in delirium, and erosive esophagitis justifies proton pump inhibitor treatment beyond eight weeks. She should return to maintenance omeprazole.**\n"
       },
       {
         "options": [
@@ -118752,7 +118752,7 @@
         ]
       },
       {
-        "text": "\nTrap: Maintaining famotidine overlooks its mental status risk at a clearance of 26 mL/min even after the antihistamine is removed.\n\nReference · Hazzard 8e, Ch. 58, pp. 882, 883 and American Geriatrics Society Beers Criteria 2023, Tables 2, 3 and 6."
+        "text": "\nTrap: Choosing to continue famotidine at a reduced daily dose corrects for kidney function but misses that delirium itself argues against the drug.\n\nReference · Hazzard 8e, Ch. 58, pp. 882, 883 and American Geriatrics Society Beers Criteria 2023, Tables 2, 3 and 6."
       }
     ],
     "content_changed": true
@@ -124223,19 +124223,19 @@
     "id": "mcq-18a5beca552de931b04821f4",
     "sourceIndex": 1481,
     "kind": "practice",
-    "q": "A 76-year-old using mealtime insulin has glucose of 84 mg/dL before a supervised 40-minute walk. The usual insulin dose is already given. She had a symptomatic glucose fall on the same route last week. Which action best prevents recurrence today?",
+    "q": "A 76-year-old woman who injects insulin with meals took her lunchtime dose an hour ago. A supervised 40-minute walk is about to begin. Her glucose is 84 mg/dL and she feels well. What is the best next step?",
     "o": [
-      "Defer testing until the walk ends",
-      "Reserve carbohydrate for symptoms",
-      "Offer carbohydrate before walking",
-      "Reduce tomorrow's mealtime dose"
+      "Eat a carbohydrate snack, then walk",
+      "Start walking, then recheck halfway",
+      "Inject less insulin with this lunch",
+      "Inject less insulin with tonight's supper"
     ],
-    "c": 2,
+    "c": 0,
     "accepted": [
-      2
+      0
     ],
     "t": "Hazzard",
-    "explanation": "**Below 90 mg/dL, supplemental carbohydrate may be needed before exercise in insulin users. The dose is already given and the previous fall strengthens the indication.**\n\n**A. Defer testing until the walk ends.** A later reading cannot prevent a fall during activity. At 84 mg/dL, below 90 mg/dL, address carbohydrate needs before starting.\n**B. Reserve carbohydrate for symptoms.** Waiting for symptoms misses prevention at 84 mg/dL. A pre-exercise level below 90 mg/dL warrants considering carbohydrate in this setting.\n**C. Offer carbohydrate before walking.** At 84 mg/dL she is below the 90 mg/dL level for considering carbohydrate. Monitor for a fall during exercise and afterward.\n**D. Reduce tomorrow's mealtime dose.** Future adjustment may be useful, but it cannot reduce today's active insulin exposure when glucose is already below 90 mg/dL.\n\nTrap: Reserving carbohydrate for symptoms delays action despite a pre-exercise glucose below 90 mg/dL and a prior fall on this route.\n\nReference · Hazzard 8e, Ch. 55, pp. 824, 825 and ADA Standards of Care 2026, section 5, Physical Activity, Hypoglycemia.",
+    "explanation": "**With glucose below 90 mg/dL before exercise and the insulin dose already taken, she may need carbohydrate before starting.**\n\n**A. Eat a carbohydrate snack, then walk.** Her glucose of 84 mg/dL is below the 90 mg/dL level at which insulin users may need carbohydrate. Glucose should still be checked during and after the walk.\n**B. Start walking, then recheck halfway.** Monitoring during exercise is advised, but at 84 mg/dL it leaves the need for carbohydrate unaddressed at the start. This would fit a starting glucose comfortably above 90 mg/dL.\n**C. Inject less insulin with this lunch.** Her lunchtime dose was taken an hour ago, so it can no longer be lowered. This would fit if that dose had not yet been injected.\n**D. Inject less insulin with tonight's supper.** A change at supper does not raise the low starting margin for the walk about to begin. A reduced supper dose would fit a walk planned after that meal.\n\nTrap: To start walking and recheck halfway sounds careful, but a later check does not supply the carbohydrate she may need at 84 mg/dL.\n\nReference · Hazzard 8e, Ch. 55, pp. 824, 825 and ADA Standards of Care 2026, section 5, Physical Activity, Hypoglycemia.",
     "ref": "Hazzard 8e, Ch. 55, pp. 824, 825 and ADA Standards of Care 2026, section 5, Physical Activity, Hypoglycemia",
     "images": [],
     "topic": 36,
@@ -124246,45 +124246,45 @@
     "topics": [],
     "sourceChecked": {
       "source": "Hazzard 8e and ADA Standards of Care 2026",
-      "locator": "Ch. 55, pp. 824, 825 and ADA Standards of Care 2026, section 5, Physical Activity, Hypoglycemia",
+      "locator": "Hazzard 8e, Ch. 55, pp. 824, 825 and ADA Standards of Care 2026, section 5, Physical Activity, Hypoglycemia",
       "outcome": "VERIFIED",
-      "release": "practice-cover-7",
-      "route": "practice-cover",
-      "changedAt": "2026-12-15T22:12:50+00:00"
+      "release": "unpark-v828",
+      "route": "unpark",
+      "changedAt": "2026-12-16T18:02:46+00:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Defer testing until the walk ends.** A later reading cannot prevent a fall during activity. At 84 mg/dL, below 90 mg/dL, address carbohydrate needs before starting."
+          "body": ". Eat a carbohydrate snack, then walk.** Her glucose of 84 mg/dL is below the 90 mg/dL level at which insulin users may need carbohydrate. Glucose should still be checked during and after the walk."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Reserve carbohydrate for symptoms.** Waiting for symptoms misses prevention at 84 mg/dL. A pre-exercise level below 90 mg/dL warrants considering carbohydrate in this setting."
+          "body": ". Start walking, then recheck halfway.** Monitoring during exercise is advised, but at 84 mg/dL it leaves the need for carbohydrate unaddressed at the start. This would fit a starting glucose comfortably above 90 mg/dL."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Offer carbohydrate before walking.** At 84 mg/dL she is below the 90 mg/dL level for considering carbohydrate. Monitor for a fall during exercise and afterward."
+          "body": ". Inject less insulin with this lunch.** Her lunchtime dose was taken an hour ago, so it can no longer be lowered. This would fit if that dose had not yet been injected."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Reduce tomorrow's mealtime dose.** Future adjustment may be useful, but it cannot reduce today's active insulin exposure when glucose is already below 90 mg/dL."
+          "body": ". Inject less insulin with tonight's supper.** A change at supper does not raise the low starting margin for the walk about to begin. A reduced supper dose would fit a walk planned after that meal."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Below 90 mg/dL, supplemental carbohydrate may be needed before exercise in insulin users. The dose is already given and the previous fall strengthens the indication.**\n"
+        "text": "**With glucose below 90 mg/dL before exercise and the insulin dose already taken, she may need carbohydrate before starting.**\n"
       },
       {
         "options": [
@@ -124307,7 +124307,7 @@
         ]
       },
       {
-        "text": "\nTrap: Reserving carbohydrate for symptoms delays action despite a pre-exercise glucose below 90 mg/dL and a prior fall on this route.\n\nReference · Hazzard 8e, Ch. 55, pp. 824, 825 and ADA Standards of Care 2026, section 5, Physical Activity, Hypoglycemia."
+        "text": "\nTrap: To start walking and recheck halfway sounds careful, but a later check does not supply the carbohydrate she may need at 84 mg/dL.\n\nReference · Hazzard 8e, Ch. 55, pp. 824, 825 and ADA Standards of Care 2026, section 5, Physical Activity, Hypoglycemia."
       }
     ],
     "content_changed": true
@@ -129615,20 +129615,20 @@
     "id": "mcq-56773e414e88f3e9f98cd327",
     "sourceIndex": 1539,
     "kind": "practice",
-    "q": "An 86-year-old woman with delirium during pneumonia treatment sleeps through daytime visits and calls out at night. Routine observations, medicines and blood draws interrupt sleep at three separate times. She is stable enough to reschedule them. What should the ward change?",
+    "q": "An 86-year-old woman, clinically stable on pneumonia treatment, has delirium. She walks with staff twice daily but dozes afterwards. Her chart lists an antibiotic at midnight, observations at 2 a.m. and blood sampling at 4 a.m. What should the ward change first?",
     "o": [
-      "Combine rounds and encourage activity",
-      "Offer daytime naps between scheduled checks",
-      "Add melatonin and retain separate rounds",
-      "Reduce noise but keep hourly awakenings"
+      "Retime overnight clinical tasks",
+      "Reduce overnight corridor noise",
+      "Add supervised bedside exercises",
+      "Provide a portable hearing amplifier"
     ],
     "c": 0,
     "accepted": [
       0
     ],
     "t": "Hazzard",
-    "explanation": "**Combine overnight care into fewer interruptions and promote daytime activity. This addresses both sleep fragmentation and daytime inactivity.**\n\n**A. Combine rounds and encourage activity.** Consolidating nonurgent nighttime tasks protects continuous sleep while daytime mobilization counters prolonged inactivity.\n**B. Offer daytime naps between scheduled checks.** Allowing further daytime sleep leaves the separate rounds that interrupt her nights unaddressed.\n**C. Add melatonin and retain separate rounds.** Evidence for melatonin is mixed and the preventable overnight disruption would continue.\n**D. Reduce noise but keep hourly awakenings.** A quieter environment cannot preserve a continuous sleep period during repeated scheduled waking.\n\nTrap: Adding melatonin while retaining separate rounds leaves the most direct modifiable cause of fragmented sleep in place.\n\nReference · Hazzard 8e, Ch. 58, pp. 888, 889 and NICE CG103, recommendations 1.4.8 and 1.4.13.",
-    "ref": "Hazzard 8e, Ch. 58, pp. 888, 889 and NICE CG103, recommendations 1.4.8 and 1.4.13",
+    "explanation": "**In delirium, schedule medicines and procedures to protect an uninterrupted night's sleep. Her chart shows three separate tasks during sleeping hours.**\n\n**A. Retime overnight clinical tasks.** Her antibiotic, observations and blood sampling fall at midnight, 2 a.m. and 4 a.m. Since she is clinically stable, moving or regrouping them where possible targets the documented interruptions.\n**B. Reduce overnight corridor noise.** Noise reduction is part of delirium care, but no noise is described here. It would be the first change if loud corridors were waking her and no tasks were scheduled overnight.\n**C. Add supervised bedside exercises.** Early mobilization addresses immobility, and she already walks with staff twice daily. This would be the choice if she were staying in bed with no overnight interruptions.\n**D. Provide a portable hearing amplifier.** Amplifying devices address hearing impairment, which is not described. This would be right if poor hearing were preventing her from following staff.\n\nTrap: Reduce overnight corridor noise is tempting because it also protects sleep, but her chart points to scheduled tasks rather than noise.\n\nReference · Hazzard 8e, Ch. 58, p. 888 and NICE CG103, recommendation 1.4.13.",
+    "ref": "Hazzard 8e, Ch. 58, p. 888 and NICE CG103, recommendation 1.4.13",
     "images": [],
     "topic": 5,
     "law": false,
@@ -129637,45 +129637,45 @@
     "sourceType": "Hazzard practice",
     "sourceChecked": {
       "source": "Hazzard 8e and NICE CG103",
-      "locator": "Ch. 58, pp. 888, 889 and NICE CG103, recommendations 1.4.8 and 1.4.13",
+      "locator": "Hazzard 8e, Ch. 58, p. 888 and NICE CG103, recommendation 1.4.13",
       "outcome": "VERIFIED",
-      "release": "practice-cover-5",
-      "route": "practice-cover",
-      "changedAt": "2026-12-15T22:02:22+00:00"
+      "release": "unpark-v828",
+      "route": "unpark",
+      "changedAt": "2026-12-16T18:02:46+00:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Combine rounds and encourage activity.** Consolidating nonurgent nighttime tasks protects continuous sleep while daytime mobilization counters prolonged inactivity."
+          "body": ". Retime overnight clinical tasks.** Her antibiotic, observations and blood sampling fall at midnight, 2 a.m. and 4 a.m. Since she is clinically stable, moving or regrouping them where possible targets the documented interruptions."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Offer daytime naps between scheduled checks.** Allowing further daytime sleep leaves the separate rounds that interrupt her nights unaddressed."
+          "body": ". Reduce overnight corridor noise.** Noise reduction is part of delirium care, but no noise is described here. It would be the first change if loud corridors were waking her and no tasks were scheduled overnight."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Add melatonin and retain separate rounds.** Evidence for melatonin is mixed and the preventable overnight disruption would continue."
+          "body": ". Add supervised bedside exercises.** Early mobilization addresses immobility, and she already walks with staff twice daily. This would be the choice if she were staying in bed with no overnight interruptions."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Reduce noise but keep hourly awakenings.** A quieter environment cannot preserve a continuous sleep period during repeated scheduled waking."
+          "body": ". Provide a portable hearing amplifier.** Amplifying devices address hearing impairment, which is not described. This would be right if poor hearing were preventing her from following staff."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Combine overnight care into fewer interruptions and promote daytime activity. This addresses both sleep fragmentation and daytime inactivity.**\n"
+        "text": "**In delirium, schedule medicines and procedures to protect an uninterrupted night's sleep. Her chart shows three separate tasks during sleeping hours.**\n"
       },
       {
         "options": [
@@ -129698,7 +129698,7 @@
         ]
       },
       {
-        "text": "\nTrap: Adding melatonin while retaining separate rounds leaves the most direct modifiable cause of fragmented sleep in place.\n\nReference · Hazzard 8e, Ch. 58, pp. 888, 889 and NICE CG103, recommendations 1.4.8 and 1.4.13."
+        "text": "\nTrap: Reduce overnight corridor noise is tempting because it also protects sleep, but her chart points to scheduled tasks rather than noise.\n\nReference · Hazzard 8e, Ch. 58, p. 888 and NICE CG103, recommendation 1.4.13."
       }
     ],
     "content_changed": true
@@ -129707,19 +129707,19 @@
     "id": "mcq-bf6b65669c6fe9c597811d38",
     "sourceIndex": 1540,
     "kind": "practice",
-    "q": "A 74-year-old man remains intubated in intensive care after surgery. He follows commands and nods reliably but intermittently loses focus. A ward screen is positive from untestable spoken items. Which assessment should guide the next diagnostic step?",
+    "q": "A 74-year-old man is still intubated in critical care after surgery. He follows commands but intermittently loses focus. Which instrument should be used to check him for delirium?",
     "o": [
-      "A clinical diagnosis from the screening score",
-      "A nonverbal critical care screen",
-      "Deferred assessment after extubation",
-      "A repeat of the verbal ward screen"
+      "The 4AT instrument for detecting delirium",
+      "The intensive care version of the Confusion Assessment Method",
+      "Delirium Triage Screen plus Brief Confusion Assessment Method",
+      "The original four-feature Confusion Assessment Method"
     ],
     "c": 1,
     "accepted": [
       1
     ],
     "t": "Hazzard",
-    "explanation": "**Use a critical care assessment with nonverbal tasks. Inability to speak through a tube does not itself establish inattention or prevent assessment.**\n\n**A. A clinical diagnosis from the screening score.** A positive screening result requires diagnostic assessment and here the instrument was poorly matched to the setting.\n**B. A nonverbal critical care screen.** The intensive care adaptation accepts nonverbal responses, which this patient can provide now.\n**C. Deferred assessment after extubation.** The patient is responsive enough for a nonverbal assessment despite the endotracheal tube.\n**D. A repeat of the verbal ward screen.** The same mechanical barrier would remain and the critical care setting requires a different instrument.\n\nTrap: A clinical diagnosis from the screening score would mistake an obstacle to speech for observed cognitive dysfunction.\n\nReference · Hazzard 8e, Ch. 58, p. 884 and NICE CG103, recommendations 1.6.1 and 1.6.2.",
+    "explanation": "**An intubated patient in critical care needs the intensive care adaptation of the four-feature algorithm, which uses nonverbal tasks.**\n\n**A. The 4AT instrument for detecting delirium.** In critical care, a dedicated instrument is recommended instead of this one. It would be a candidate if he were speaking on a general ward.\n**B. The intensive care version of the Confusion Assessment Method.** It is recommended in critical care, and its nonverbal tasks can be used while he is intubated. If it indicates delirium, a professional with relevant expertise makes the final diagnosis.\n**C. Delirium Triage Screen plus Brief Confusion Assessment Method.** This pathway starts with a two-item triage screen and is not the adaptation for intensive care. It would be a candidate for a speaking patient outside critical care when a triage step is wanted first.\n**D. The original four-feature Confusion Assessment Method.** The intensive care version modifies this algorithm with nonverbal tasks, which this intubated man needs. The original would be a candidate if he could answer verbally outside critical care.\n\nTrap: The original four-feature Confusion Assessment Method is tempting because the algorithm is the right one, but this patient needs its version with nonverbal tasks.\n\nReference · Hazzard 8e, Ch. 58, p. 884 and NICE CG103, recommendations 1.6.1 and 1.6.2.",
     "ref": "Hazzard 8e, Ch. 58, p. 884 and NICE CG103, recommendations 1.6.1 and 1.6.2",
     "images": [],
     "topic": 5,
@@ -129729,16 +129729,16 @@
     "sourceType": "Hazzard practice",
     "sourceChecked": {
       "source": "Hazzard 8e and NICE CG103",
-      "locator": "Ch. 58, p. 884 and NICE CG103, recommendations 1.6.1 and 1.6.2",
+      "locator": "Hazzard 8e, Ch. 58, p. 884 and NICE CG103, recommendations 1.6.1 and 1.6.2",
       "outcome": "VERIFIED",
-      "release": "practice-cover-5",
-      "route": "practice-cover",
-      "changedAt": "2026-12-15T22:02:22+00:00"
+      "release": "unpark-v828",
+      "route": "unpark",
+      "changedAt": "2026-12-16T18:02:46+00:00"
     },
     "content_changed": true,
     "explanationParts": [
       {
-        "text": "**Use a critical care assessment with nonverbal tasks. Inability to speak through a tube does not itself establish inattention or prevent assessment.**\n"
+        "text": "**An intubated patient in critical care needs the intensive care adaptation of the four-feature algorithm, which uses nonverbal tasks.**\n"
       },
       {
         "options": [
@@ -129761,7 +129761,7 @@
         ]
       },
       {
-        "text": "\nTrap: A clinical diagnosis from the screening score would mistake an obstacle to speech for observed cognitive dysfunction.\n\nReference · Hazzard 8e, Ch. 58, p. 884 and NICE CG103, recommendations 1.6.1 and 1.6.2."
+        "text": "\nTrap: The original four-feature Confusion Assessment Method is tempting because the algorithm is the right one, but this patient needs its version with nonverbal tasks.\n\nReference · Hazzard 8e, Ch. 58, p. 884 and NICE CG103, recommendations 1.6.1 and 1.6.2."
       }
     ],
     "optionRationales": [
@@ -129769,28 +129769,28 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". A clinical diagnosis from the screening score.** A positive screening result requires diagnostic assessment and here the instrument was poorly matched to the setting."
+          "body": ". The 4AT instrument for detecting delirium.** In critical care, a dedicated instrument is recommended instead of this one. It would be a candidate if he were speaking on a general ward."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". A nonverbal critical care screen.** The intensive care adaptation accepts nonverbal responses, which this patient can provide now."
+          "body": ". The intensive care version of the Confusion Assessment Method.** It is recommended in critical care, and its nonverbal tasks can be used while he is intubated. If it indicates delirium, a professional with relevant expertise makes the final diagnosis."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Deferred assessment after extubation.** The patient is responsive enough for a nonverbal assessment despite the endotracheal tube."
+          "body": ". Delirium Triage Screen plus Brief Confusion Assessment Method.** This pathway starts with a two-item triage screen and is not the adaptation for intensive care. It would be a candidate for a speaking patient outside critical care when a triage step is wanted first."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". A repeat of the verbal ward screen.** The same mechanical barrier would remain and the critical care setting requires a different instrument."
+          "body": ". The original four-feature Confusion Assessment Method.** The intensive care version modifies this algorithm with nonverbal tasks, which this intubated man needs. The original would be a candidate if he could answer verbally outside critical care."
         }
       ]
     ]
@@ -132505,20 +132505,20 @@
     "id": "mcq-786946bb4f99fad83d6d571c",
     "sourceIndex": 1570,
     "kind": "practice",
-    "q": "A 76-year-old with Parkinson disease developed gambling debts on pramipexole. A supervised reduction controlled the gambling. Two attempts to stop the final low dose produced severe, prolonged withdrawal symptoms despite adequate motor control with levodopa. Which strategy best balances the competing risks?",
+    "q": "A 76-year-old with Parkinson disease developed gambling debts on pramipexole. Gradual reduction to a low dose ended the gambling, and levodopa controls movement adequately. Two attempts to stop the remaining pramipexole caused severe, prolonged withdrawal symptoms. What is the best next step?",
     "o": [
-      "Restore the previous full dose",
-      "Switch to a full-dose rotigotine patch",
-      "Use the lowest tolerated dose",
-      "Add quetiapine to permit withdrawal"
+      "Stay on the lowest agonist dose that is tolerated",
+      "Resume the taper until the agonist is stopped",
+      "Refer for levodopa-carbidopa intestinal gel therapy",
+      "Refer for cognitive behavioural therapy for gambling"
     ],
-    "c": 2,
+    "c": 0,
     "accepted": [
-      2
+      0
     ],
     "t": "Hazzard",
-    "explanation": "**When agonist withdrawal prevents complete discontinuation, aim for the lowest tolerated dose while monitoring the impulse control disorder.**\n\n**A. Restore the previous full dose.** Returning to the original exposure risks recurrence of the dose-related gambling behavior.\n**B. Switch to a full-dose rotigotine patch.** Transdermal delivery still exposes her to a dopamine agonist. Impulsive behavior is a risk across this class.\n**C. Use the lowest tolerated dose.** Further reduction has twice caused severe withdrawal, and the gambling already responded to dose reduction.\n**D. Add quetiapine to permit withdrawal.** Quetiapine lacks supporting evidence as treatment for the underlying impulse control disorder.\n\nTrap: Restoring the previous full dose could relieve withdrawal but would restore the exposure associated with gambling.\n\nReference · Hazzard 8e, ch. 61, pp. 943–944, 946. Witt et al., J Neurol 2024, Impulse control disorders and Höglinger et al., Neurol Res Pract 2024, Akinetic crisis and withdrawal syndromes.",
-    "ref": "Hazzard 8e, ch. 61, pp. 943–944, 946. Witt et al., J Neurol 2024, Impulse control disorders and Höglinger et al., Neurol Res Pract 2024, Akinetic crisis and withdrawal syndromes",
+    "explanation": "**When stopping a dopamine agonist provokes withdrawal symptoms, reduce it only to the lowest tolerated dose, here one at which the gambling has already ended.**\n\n**A. Stay on the lowest agonist dose that is tolerated.** Withdrawal symptoms block complete discontinuation, while dose reduction has ended the gambling and movement remains adequately controlled.\n**B. Resume the taper until the agonist is stopped.** Two attempts to stop have already caused severe, prolonged withdrawal symptoms. This would fit if the remaining dose could be withdrawn without such symptoms.\n**C. Refer for levodopa-carbidopa intestinal gel therapy.** This may be considered for an impulse control disorder in a patient eligible for continuous non-oral treatment. It would fit an eligible patient whose gambling persisted despite agonist reduction.\n**D. Refer for cognitive behavioural therapy for gambling.** This can treat impulse control disorders in Parkinson disease, but the gambling has already ended. It would fit if gambling urges continued despite the drug changes.\n\nTrap: Resuming the taper until the agonist is stopped follows the usual direction of treatment for gambling, but the failed attempts show that this patient does not tolerate complete withdrawal.\n\nReference · Hazzard 8e, ch. 61, pp. 944, 946. Witt et al., J Neurol 2024, Impulse control disorders and Höglinger et al., Neurol Res Pract 2024, Akinetic crisis and withdrawal syndromes.",
+    "ref": "Hazzard 8e, ch. 61, pp. 944, 946. Witt et al., J Neurol 2024, Impulse control disorders and Höglinger et al., Neurol Res Pract 2024, Akinetic crisis and withdrawal syndromes",
     "images": [],
     "topic": 40,
     "law": false,
@@ -132526,46 +132526,46 @@
     "chapterTitle": "Parkinson Disease and Related Disorders",
     "sourceType": "Hazzard practice",
     "sourceChecked": {
-      "release": "practice-rewrite-8",
-      "route": "practice-rewrite",
+      "release": "unpark-v828",
+      "route": "unpark",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 61",
-      "locator": "Hazzard 8e, ch. 61, pp. 943–944, 946. Witt et al., J Neurol 2024, Impulse control disorders and Höglinger et al., Neurol Res Pract 2024, Akinetic crisis and withdrawal syndromes",
+      "locator": "Hazzard 8e, ch. 61, pp. 944, 946. Witt et al., J Neurol 2024, Impulse control disorders and Höglinger et al., Neurol Res Pract 2024, Akinetic crisis and withdrawal syndromes",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-15T23:17:55+00:00"
+      "changedAt": "2026-12-16T18:02:46+00:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Restore the previous full dose.** Returning to the original exposure risks recurrence of the dose-related gambling behavior."
+          "body": ". Stay on the lowest agonist dose that is tolerated.** Withdrawal symptoms block complete discontinuation, while dose reduction has ended the gambling and movement remains adequately controlled."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Switch to a full-dose rotigotine patch.** Transdermal delivery still exposes her to a dopamine agonist. Impulsive behavior is a risk across this class."
+          "body": ". Resume the taper until the agonist is stopped.** Two attempts to stop have already caused severe, prolonged withdrawal symptoms. This would fit if the remaining dose could be withdrawn without such symptoms."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Use the lowest tolerated dose.** Further reduction has twice caused severe withdrawal, and the gambling already responded to dose reduction."
+          "body": ". Refer for levodopa-carbidopa intestinal gel therapy.** This may be considered for an impulse control disorder in a patient eligible for continuous non-oral treatment. It would fit an eligible patient whose gambling persisted despite agonist reduction."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Add quetiapine to permit withdrawal.** Quetiapine lacks supporting evidence as treatment for the underlying impulse control disorder."
+          "body": ". Refer for cognitive behavioural therapy for gambling.** This can treat impulse control disorders in Parkinson disease, but the gambling has already ended. It would fit if gambling urges continued despite the drug changes."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**When agonist withdrawal prevents complete discontinuation, aim for the lowest tolerated dose while monitoring the impulse control disorder.**\n"
+        "text": "**When stopping a dopamine agonist provokes withdrawal symptoms, reduce it only to the lowest tolerated dose, here one at which the gambling has already ended.**\n"
       },
       {
         "options": [
@@ -132588,7 +132588,7 @@
         ]
       },
       {
-        "text": "\nTrap: Restoring the previous full dose could relieve withdrawal but would restore the exposure associated with gambling.\n\nReference · Hazzard 8e, ch. 61, pp. 943–944, 946. Witt et al., J Neurol 2024, Impulse control disorders and Höglinger et al., Neurol Res Pract 2024, Akinetic crisis and withdrawal syndromes."
+        "text": "\nTrap: Resuming the taper until the agonist is stopped follows the usual direction of treatment for gambling, but the failed attempts show that this patient does not tolerate complete withdrawal.\n\nReference · Hazzard 8e, ch. 61, pp. 944, 946. Witt et al., J Neurol 2024, Impulse control disorders and Höglinger et al., Neurol Res Pract 2024, Akinetic crisis and withdrawal syndromes."
       }
     ],
     "content_changed": true
@@ -147753,20 +147753,20 @@
     "id": "mcq-9c8e1cf01c5a17bbddfa202f",
     "sourceIndex": 1734,
     "kind": "practice",
-    "q": "An 83-year-old man becomes intermittently drowsy and inattentive after coronary stenting. Yesterday he started aspirin, ticagrelor, atorvastatin, zolpidem and intermittent morphine. He received three analgesic doses overnight. There is no bleeding. Which medication review should accompany cardiac reassessment?",
+    "q": "An 83-year-old man is drowsy and inattentive the morning after coronary stenting. His sleeping tablet, anxiety medicine and anticholinergic bladder medicine are long-standing and unchanged. Morphine was first given yesterday, with three doses overnight. Which medication change should accompany medical assessment?",
     "o": [
-      "Interrupt ticagrelor and review the hypnotic",
-      "Reduce atorvastatin and preserve analgesia",
-      "Replace zolpidem with a benzodiazepine",
-      "Stop the hypnotic and review opioids"
+      "Minimize the sedative hypnotic",
+      "Minimize the anxiolytic agent",
+      "Minimize the anticholinergic drug",
+      "Minimize the opioid pain reliever"
     ],
     "c": 3,
     "accepted": [
       3
     ],
     "t": "Hazzard",
-    "explanation": "**Minimize newly introduced sedatives and opioids while preserving essential antiplatelet treatment. Stopping ticagrelor after coronary intervention carries ischemic risk.**\n\n**A. Interrupt ticagrelor and review the hypnotic.** Stopping ticagrelor increases ischemic risk and the case supplies no bleeding indication for interruption.\n**B. Reduce atorvastatin and preserve analgesia.** This leaves both recent psychoactive exposures unchanged despite their stronger link to delirium.\n**C. Replace zolpidem with a benzodiazepine.** Substitution retains a class of sedating drugs capable of exacerbating the acute change.\n**D. Stop the hypnotic and review opioids.** The hypnotic and repeated opioid exposure are both plausible contributors to the new drowsiness.\n\nTrap: Interrupting ticagrelor because it is new gives chronology more weight than the risks of stopping essential therapy.\n\nReference · Hazzard 8e, Ch. 58, pp. 882, 883, 885 and Ticagrelor prescribing information, section 5.2, and NICE CG103, recommendation 1.4.10.",
-    "ref": "Hazzard 8e, Ch. 58, pp. 882, 883, 885 and Ticagrelor prescribing information, section 5.2, and NICE CG103, recommendation 1.4.10",
+    "explanation": "**Psychoactive medicines should be stopped or minimized whenever possible; for this patient, start with the opioid, the exposure that is new before the acute change.**\n\n**A. Minimize the sedative hypnotic.** Sedative hypnotics are common culprits, but this one is long-standing and unchanged. It would be the first target if it, rather than morphine, had been newly started yesterday.\n**B. Minimize the anxiolytic agent.** Anxiolytics can contribute, but this treatment has not changed. It would be the answer if it were the medicine first given yesterday and morphine were long-standing.\n**C. Minimize the anticholinergic drug.** Anticholinergic activity can contribute, but the bladder medicine is unchanged. It would be preferred if it were the new exposure and morphine were a stable treatment.\n**D. Minimize the opioid pain reliever.** Morphine is a narcotic first given yesterday, with three doses overnight before this drowsiness and inattention.\n\nTrap: Choosing to minimize the sedative hypnotic is tempting because sleeping tablets are familiar culprits, but it misses that the opioid is the new exposure.\n\nReference · Hazzard 8e, Ch. 58, pp. 882, 885.",
+    "ref": "Hazzard 8e, Ch. 58, pp. 882, 885",
     "images": [],
     "topic": 5,
     "law": false,
@@ -147775,45 +147775,45 @@
     "sourceType": "Hazzard practice",
     "sourceChecked": {
       "source": "Hazzard 8e and Ticagrelor prescribing information",
-      "locator": "Ch. 58, pp. 882, 883, 885 and Ticagrelor prescribing information, section 5.2, and NICE CG103, recommendation 1.4.10",
+      "locator": "Hazzard 8e, Ch. 58, pp. 882, 885",
       "outcome": "VERIFIED",
-      "release": "practice-cover-5",
-      "route": "practice-cover",
-      "changedAt": "2026-12-15T22:02:22+00:00"
+      "release": "unpark-v828",
+      "route": "unpark",
+      "changedAt": "2026-12-16T18:02:46+00:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Interrupt ticagrelor and review the hypnotic.** Stopping ticagrelor increases ischemic risk and the case supplies no bleeding indication for interruption."
+          "body": ". Minimize the sedative hypnotic.** Sedative hypnotics are common culprits, but this one is long-standing and unchanged. It would be the first target if it, rather than morphine, had been newly started yesterday."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Reduce atorvastatin and preserve analgesia.** This leaves both recent psychoactive exposures unchanged despite their stronger link to delirium."
+          "body": ". Minimize the anxiolytic agent.** Anxiolytics can contribute, but this treatment has not changed. It would be the answer if it were the medicine first given yesterday and morphine were long-standing."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Replace zolpidem with a benzodiazepine.** Substitution retains a class of sedating drugs capable of exacerbating the acute change."
+          "body": ". Minimize the anticholinergic drug.** Anticholinergic activity can contribute, but the bladder medicine is unchanged. It would be preferred if it were the new exposure and morphine were a stable treatment."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Stop the hypnotic and review opioids.** The hypnotic and repeated opioid exposure are both plausible contributors to the new drowsiness."
+          "body": ". Minimize the opioid pain reliever.** Morphine is a narcotic first given yesterday, with three doses overnight before this drowsiness and inattention."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Minimize newly introduced sedatives and opioids while preserving essential antiplatelet treatment. Stopping ticagrelor after coronary intervention carries ischemic risk.**\n"
+        "text": "**Psychoactive medicines should be stopped or minimized whenever possible; for this patient, start with the opioid, the exposure that is new before the acute change.**\n"
       },
       {
         "options": [
@@ -147836,7 +147836,7 @@
         ]
       },
       {
-        "text": "\nTrap: Interrupting ticagrelor because it is new gives chronology more weight than the risks of stopping essential therapy.\n\nReference · Hazzard 8e, Ch. 58, pp. 882, 883, 885 and Ticagrelor prescribing information, section 5.2, and NICE CG103, recommendation 1.4.10."
+        "text": "\nTrap: Choosing to minimize the sedative hypnotic is tempting because sleeping tablets are familiar culprits, but it misses that the opioid is the new exposure.\n\nReference · Hazzard 8e, Ch. 58, pp. 882, 885."
       }
     ],
     "content_changed": true
@@ -257088,19 +257088,19 @@
     "id": "mcq-51664017e7f6736a8ab9c5a5",
     "sourceIndex": 4761,
     "kind": "practice",
-    "q": "A 76-year-old is stable after stenting for an uncomplicated myocardial infarction. Exercise testing shows low risk. He lives far from the nearest cardiac center but has access to a clinician-led remote program. Which advice applies to him?",
+    "q": "A 76-year-old man is stable and symptom-free after stenting for an uncomplicated myocardial infarction. Exercise testing shows low risk. He walks steadily and has not fallen. He cannot travel to the distant cardiac center. What is the best next step?",
     "o": [
-      "Stenting makes formal referral redundant",
-      "Center attendance improves outcomes more",
-      "Home rehabilitation is a suitable option",
-      "Exercise raises his short-term mortality"
+      "Enroll him in center-based rehabilitation",
+      "Assess coronary anatomy before rehabilitation",
+      "Enroll him in home-based rehabilitation",
+      "Assess gait and balance before rehabilitation"
     ],
     "c": 2,
     "accepted": [
       2
     ],
     "t": "Hazzard",
-    "explanation": "**A structured home cardiac rehabilitation program can offer a low-risk patient benefits comparable to those of center-based training after infarction.**\n\n**A. Stenting makes formal referral redundant.** Referral improves participation and long-term adherence even when revascularization has already taken place.\n**B. Center attendance improves outcomes more.** Structured home and center programs have produced similar benefits in patients recovering after infarction.\n**C. Home rehabilitation is a suitable option.** His low exercise risk after stenting makes a supported program at home a reasonable alternative to regular travel.\n**D. Exercise raises his short-term mortality.** In low-risk patients after infarction or stenting, exercise rehabilitation has not increased short-term mortality.\n\nTrap: Center attendance offers supervision, but a clinician-led home program can provide comparable benefits.\n\nReference · Hazzard 8e, Ch. 55, p. 830.",
+    "explanation": "**A low-risk patient who cannot travel after stenting should still be referred for exercise rehabilitation, delivered at home, which is as effective as center-based care.**\n\n**A. Enroll him in center-based rehabilitation.** He cannot travel to the center. This would suit him if he could attend and the center program were the one available to him.\n**B. Assess coronary anatomy before rehabilitation.** He is stable, symptom-free and low risk on exercise testing. New chest pain on exertion would make this the step to take first.\n**C. Enroll him in home-based rehabilitation.** Home programs are as effective as center programs, and exercise rehabilitation is safe for low-risk patients after stenting. This removes his travel barrier.\n**D. Assess gait and balance before rehabilitation.** He walks steadily and has not fallen. Recent falls with an unsteady gait would make this assessment come first.\n\nTrap: center-based rehabilitation may seem the stronger choice for an older man, but home-based programs achieve equal outcomes and he cannot travel to the center.\n\nReference · Hazzard 8e, Ch. 55, p. 830.",
     "ref": "Hazzard 8e, Ch. 55, p. 830",
     "images": [],
     "topic": 36,
@@ -257112,45 +257112,45 @@
     "drillNumber": 11,
     "sourceChecked": {
       "source": "Hazzard 8e",
-      "locator": "Ch. 55, p. 830",
+      "locator": "Hazzard 8e, Ch. 55, p. 830",
       "outcome": "VERIFIED",
-      "release": "practice-cover-7",
-      "route": "practice-cover",
-      "changedAt": "2026-12-15T22:12:50+00:00"
+      "release": "unpark-v828",
+      "route": "unpark",
+      "changedAt": "2026-12-16T18:02:46+00:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Stenting makes formal referral redundant.** Referral improves participation and long-term adherence even when revascularization has already taken place."
+          "body": ". Enroll him in center-based rehabilitation.** He cannot travel to the center. This would suit him if he could attend and the center program were the one available to him."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Center attendance improves outcomes more.** Structured home and center programs have produced similar benefits in patients recovering after infarction."
+          "body": ". Assess coronary anatomy before rehabilitation.** He is stable, symptom-free and low risk on exercise testing. New chest pain on exertion would make this the step to take first."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Home rehabilitation is a suitable option.** His low exercise risk after stenting makes a supported program at home a reasonable alternative to regular travel."
+          "body": ". Enroll him in home-based rehabilitation.** Home programs are as effective as center programs, and exercise rehabilitation is safe for low-risk patients after stenting. This removes his travel barrier."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Exercise raises his short-term mortality.** In low-risk patients after infarction or stenting, exercise rehabilitation has not increased short-term mortality."
+          "body": ". Assess gait and balance before rehabilitation.** He walks steadily and has not fallen. Recent falls with an unsteady gait would make this assessment come first."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**A structured home cardiac rehabilitation program can offer a low-risk patient benefits comparable to those of center-based training after infarction.**\n"
+        "text": "**A low-risk patient who cannot travel after stenting should still be referred for exercise rehabilitation, delivered at home, which is as effective as center-based care.**\n"
       },
       {
         "options": [
@@ -257173,7 +257173,7 @@
         ]
       },
       {
-        "text": "\nTrap: Center attendance offers supervision, but a clinician-led home program can provide comparable benefits.\n\nReference · Hazzard 8e, Ch. 55, p. 830."
+        "text": "\nTrap: center-based rehabilitation may seem the stronger choice for an older man, but home-based programs achieve equal outcomes and he cannot travel to the center.\n\nReference · Hazzard 8e, Ch. 55, p. 830."
       }
     ],
     "content_changed": true
@@ -257370,20 +257370,20 @@
     "id": "mcq-0dc69564ae915eadd12eaeda",
     "sourceIndex": 4764,
     "kind": "practice",
-    "q": "Four days after stroke an 82-year-old has a painless flaccid arm. Her hand slips off the wheelchair armrest during meals. A fitted lap tray is available. Which instruction best protects her shoulder?",
+    "q": "Four days after a stroke, an 82-year-old woman has a painless, flaccid left arm. Staff move it through its range daily. Her hand keeps slipping off the wheelchair armrest at meals. The ward stocks standard arm supports. Which measure should be added now?",
     "o": [
-      "Use the tray once pain develops",
-      "Use a sling instead at meals",
-      "Use overhead pulleys after meals",
-      "Use the tray and gentle movement"
+      "A shoulder sling for the weak side",
+      "Early range-of-motion arm exercises",
+      "A positioning plan for time in bed",
+      "A modified lap tray while seated"
     ],
     "c": 3,
     "accepted": [
       3
     ],
     "t": "Hazzard",
-    "explanation": "**Support the flaccid arm in neutral rotation during wheelchair use and introduce protected range-of-motion exercises early.**\n\n**A. Use the tray once pain develops.** Protection begins during flaccidity, before symptoms or shoulder injury prompt treatment.\n**B. Use a sling instead at meals.** Reserve a sling in the flaccid stage for situations where another form of support is unavailable.\n**C. Use overhead pulleys after meals.** Overhead pulleys are specifically discouraged for the flaccid shoulder despite the need for early movement.\n**D. Use the tray and gentle movement.** A fitted tray supports the shoulder and forearm in neutral while she sits. Early protected movement helps prevent contracture.\n\nTrap: A sling may support a flaccid arm, but the fitted tray already provides suitable support while she eats.\n\nReference · Hazzard 8e, Ch. 55, p. 831 and Canadian Stroke Best Practice Recommendations 2025, Rehabilitation Part Two, p. 24.",
-    "ref": "Hazzard 8e, Ch. 55, p. 831 and Canadian Stroke Best Practice Recommendations 2025, Rehabilitation Part Two, p. 24",
+    "explanation": "**A flaccid poststroke arm needs protection before pain appears; during wheelchair use, a modified lap tray supports the shoulder and forearm in neutral.**\n\n**A. A shoulder sling for the weak side.** A sling is considered in the flaccid stage only when no other arm support is possible. It would be the choice if a tray or other support could not be used.\n**B. Early range-of-motion arm exercises.** These help prevent contractures and spasticity, but staff already move this arm daily. They would be the next step if the arm were well supported but not being moved.\n**C. A positioning plan for time in bed.** Proper positioning helps avoid subluxation, but the problem described arises in the wheelchair. This would be the choice if the arm were unsupported while she lay in bed.\n**D. A modified lap tray while seated.** Her flaccid arm is slipping off the armrest, leaving the shoulder unprotected. The tray holds the shoulder in neutral rotation and the forearm midway between supination and pronation.\n\nTrap: A shoulder sling for the weak side seems a quick way to hold a flaccid arm, but it is reserved for when no other support is possible, and this ward can supply one.\n\nReference · Hazzard 8e, Ch. 55, p. 831; Canadian Stroke Best Practice Recommendations 2025, Rehabilitation Part Two, PDF p. 24.",
+    "ref": "Hazzard 8e, Ch. 55, p. 831; Canadian Stroke Best Practice Recommendations 2025, Rehabilitation Part Two, PDF p. 24",
     "images": [],
     "topic": 36,
     "law": false,
@@ -257394,45 +257394,45 @@
     "drillNumber": 14,
     "sourceChecked": {
       "source": "Hazzard 8e and Canadian Stroke Best Practice Recommendations 2025",
-      "locator": "Ch. 55, p. 831 and Canadian Stroke Best Practice Recommendations 2025, Rehabilitation Part Two, p. 24",
+      "locator": "Hazzard 8e, Ch. 55, p. 831; Canadian Stroke Best Practice Recommendations 2025, Rehabilitation Part Two, PDF p. 24",
       "outcome": "VERIFIED",
-      "release": "practice-cover-7",
-      "route": "practice-cover",
-      "changedAt": "2026-12-15T22:12:50+00:00"
+      "release": "unpark-v828",
+      "route": "unpark",
+      "changedAt": "2026-12-16T18:02:46+00:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Use the tray once pain develops.** Protection begins during flaccidity, before symptoms or shoulder injury prompt treatment."
+          "body": ". A shoulder sling for the weak side.** A sling is considered in the flaccid stage only when no other arm support is possible. It would be the choice if a tray or other support could not be used."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Use a sling instead at meals.** Reserve a sling in the flaccid stage for situations where another form of support is unavailable."
+          "body": ". Early range-of-motion arm exercises.** These help prevent contractures and spasticity, but staff already move this arm daily. They would be the next step if the arm were well supported but not being moved."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Use overhead pulleys after meals.** Overhead pulleys are specifically discouraged for the flaccid shoulder despite the need for early movement."
+          "body": ". A positioning plan for time in bed.** Proper positioning helps avoid subluxation, but the problem described arises in the wheelchair. This would be the choice if the arm were unsupported while she lay in bed."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Use the tray and gentle movement.** A fitted tray supports the shoulder and forearm in neutral while she sits. Early protected movement helps prevent contracture."
+          "body": ". A modified lap tray while seated.** Her flaccid arm is slipping off the armrest, leaving the shoulder unprotected. The tray holds the shoulder in neutral rotation and the forearm midway between supination and pronation."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Support the flaccid arm in neutral rotation during wheelchair use and introduce protected range-of-motion exercises early.**\n"
+        "text": "**A flaccid poststroke arm needs protection before pain appears; during wheelchair use, a modified lap tray supports the shoulder and forearm in neutral.**\n"
       },
       {
         "options": [
@@ -257455,7 +257455,7 @@
         ]
       },
       {
-        "text": "\nTrap: A sling may support a flaccid arm, but the fitted tray already provides suitable support while she eats.\n\nReference · Hazzard 8e, Ch. 55, p. 831 and Canadian Stroke Best Practice Recommendations 2025, Rehabilitation Part Two, p. 24."
+        "text": "\nTrap: A shoulder sling for the weak side seems a quick way to hold a flaccid arm, but it is reserved for when no other support is possible, and this ward can supply one.\n\nReference · Hazzard 8e, Ch. 55, p. 831; Canadian Stroke Best Practice Recommendations 2025, Rehabilitation Part Two, PDF p. 24."
       }
     ],
     "content_changed": true
@@ -267729,20 +267729,20 @@
     "id": "mcq-b4a96b767f65f19bf3afc082",
     "sourceIndex": 4874,
     "kind": "practice",
-    "q": "An ambulatory 79-year-old with an osteoporotic lumbar compression fracture returns after 8 weeks. She still needs help turning in bed because of severe midline pain. Her neurologic examination remains normal. Which step deserves priority?",
+    "q": "A 79-year-old woman with osteoporosis had a lumbar compression fracture 8 weeks ago. Her midline lumbar pain is still severe. Neurologic examination is normal. What is the most appropriate next step?",
     "o": [
-      "Advance extensor exercises",
-      "Look for a new spinal fracture",
-      "Investigate a pelvic fracture",
-      "Arrange urgent surgical review"
+      "Begin progressive back extensor strengthening",
+      "Image the spine for further fractures",
+      "Image the sacrum for an insufficiency fracture",
+      "Arrange an urgent spine surgery consultation"
     ],
     "c": 1,
     "accepted": [
       1
     ],
     "t": "Hazzard",
-    "explanation": "**Pain from an uncomplicated vertebral fracture typically improves over 4 to 6 weeks. Severe persistent pain beyond this period warrants evaluation for another fracture or a different cause.**\n\n**A. Advance extensor exercises.** Progressive strengthening suits improving pain with residual weakness. Her persistent severe pain warrants investigation before increasing the load.\n**B. Look for a new spinal fracture.** The intensity at eight weeks exceeds the usual course. Preserved leg strength does not exclude another compression fracture.\n**C. Investigate a pelvic fracture.** New buttock pain with sacral tenderness would favor a pelvic injury. Her continuing pain is centered on the lumbar spine.\n**D. Arrange urgent surgical review.** New neurologic deficits would raise concern for a fragment compressing neural tissue. Her examination shows preserved function.\n\nTrap: Advancing extensor exercises is useful during recovery. Unresolved severe pain at eight weeks calls for another diagnostic evaluation.\n\nReference · Hazzard 8e, Ch. 102, pp. 1631, 1634, 1635, 1638 and NOGG 2024, section 8, p. 44.",
-    "ref": "Hazzard 8e, Ch. 102, pp. 1631, 1634, 1635, 1638 and NOGG 2024, section 8, p. 44",
+    "explanation": "**Vertebral fracture pain typically resolves in 4 to 6 weeks; severe pain persisting at 8 weeks calls for a search for another fracture or a different cause.**\n\n**A. Begin progressive back extensor strengthening.** This belongs in exercise programmes after vertebral fracture and would be the choice if her pain had settled as expected. Severe pain at 8 weeks needs evaluation first.\n**B. Image the spine for further fractures.** Her pain has outlasted the expected healing period while still severe. This may signal an additional fracture or an alternative diagnosis.\n**C. Image the sacrum for an insufficiency fracture.** This would be right for sudden low back and buttock pain with sacral tenderness. Her pain is in the lumbar midline.\n**D. Arrange an urgent spine surgery consultation.** This would be right if findings suggested retropulsed bone fragments in the spinal canal or foramina. Her neurologic examination is normal.\n\nTrap: Beginning progressive back extensor strengthening is recommended after vertebral fracture, but severe pain persisting beyond the usual healing period must be explained.\n\nReference · Hazzard 8e, Ch. 102, pp. 1631, 1635; NOGG 2024, section 8, p. 44.",
+    "ref": "Hazzard 8e, Ch. 102, pp. 1631, 1635; NOGG 2024, section 8, p. 44",
     "images": [],
     "topic": 55,
     "law": false,
@@ -267753,45 +267753,45 @@
     "drillNumber": 2,
     "sourceChecked": {
       "source": "Hazzard 8e and NOGG 2024",
-      "locator": "Ch. 102, pp. 1631, 1634, 1635, 1638 and NOGG 2024, section 8, p. 44",
+      "locator": "Hazzard 8e, Ch. 102, pp. 1631, 1635; NOGG 2024, section 8, p. 44",
       "outcome": "VERIFIED",
-      "release": "practice-cover-27",
-      "route": "practice-cover",
-      "changedAt": "2026-12-16T04:59:35+00:00"
+      "release": "unpark-v828",
+      "route": "unpark",
+      "changedAt": "2026-12-16T18:02:46+00:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Advance extensor exercises.** Progressive strengthening suits improving pain with residual weakness. Her persistent severe pain warrants investigation before increasing the load."
+          "body": ". Begin progressive back extensor strengthening.** This belongs in exercise programmes after vertebral fracture and would be the choice if her pain had settled as expected. Severe pain at 8 weeks needs evaluation first."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Look for a new spinal fracture.** The intensity at eight weeks exceeds the usual course. Preserved leg strength does not exclude another compression fracture."
+          "body": ". Image the spine for further fractures.** Her pain has outlasted the expected healing period while still severe. This may signal an additional fracture or an alternative diagnosis."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Investigate a pelvic fracture.** New buttock pain with sacral tenderness would favor a pelvic injury. Her continuing pain is centered on the lumbar spine."
+          "body": ". Image the sacrum for an insufficiency fracture.** This would be right for sudden low back and buttock pain with sacral tenderness. Her pain is in the lumbar midline."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Arrange urgent surgical review.** New neurologic deficits would raise concern for a fragment compressing neural tissue. Her examination shows preserved function."
+          "body": ". Arrange an urgent spine surgery consultation.** This would be right if findings suggested retropulsed bone fragments in the spinal canal or foramina. Her neurologic examination is normal."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Pain from an uncomplicated vertebral fracture typically improves over 4 to 6 weeks. Severe persistent pain beyond this period warrants evaluation for another fracture or a different cause.**\n"
+        "text": "**Vertebral fracture pain typically resolves in 4 to 6 weeks; severe pain persisting at 8 weeks calls for a search for another fracture or a different cause.**\n"
       },
       {
         "options": [
@@ -267814,7 +267814,7 @@
         ]
       },
       {
-        "text": "\nTrap: Advancing extensor exercises is useful during recovery. Unresolved severe pain at eight weeks calls for another diagnostic evaluation.\n\nReference · Hazzard 8e, Ch. 102, pp. 1631, 1634, 1635, 1638 and NOGG 2024, section 8, p. 44."
+        "text": "\nTrap: Beginning progressive back extensor strengthening is recommended after vertebral fracture, but severe pain persisting beyond the usual healing period must be explained.\n\nReference · Hazzard 8e, Ch. 102, pp. 1631, 1635; NOGG 2024, section 8, p. 44."
       }
     ],
     "content_changed": true
@@ -480838,19 +480838,19 @@
     "id": "mcq-b64f95ec60157dd328312626",
     "sourceIndex": 6899,
     "kind": "practice",
-    "q": "An 80-year-old man has a blood pressure of 158/62 mm Hg on repeated readings and a normal echocardiogram apart from mild valve thickening. His 20-year-old grandson's pressure is 110/72 mm Hg. Which statement explains the older man's pressure pattern?",
+    "q": "An 80-year-old man's arterial study shows fast pulse wave velocity, with reflected pressure waves reaching the heart before the aortic valve closes. Which blood pressure reading best fits these findings?",
     "o": [
-      "Diastolic pressure rises with stiffness",
-      "His pulse pressure narrows with age",
-      "Stiff arteries raise systolic pressure",
-      "Reflected waves return after valve closure"
+      "158/96 mm Hg",
+      "122/64 mm Hg",
+      "158/64 mm Hg",
+      "122/96 mm Hg"
     ],
     "c": 2,
     "accepted": [
       2
     ],
     "t": "Hazzard",
-    "explanation": "**Age-related arterial stiffening raises systolic pressure with little effect on diastolic pressure, so pulse pressure widens. Reflected waves return before aortic valve closure and add to systolic load.**\n\n**A. Diastolic pressure rises with stiffness.** Stiffening has little effect on diastolic pressure and may lower it, as his 62 mm Hg shows.\n**B. His pulse pressure narrows with age.** Pulse pressure widens with arterial stiffening, here 96 mm Hg compared with 38 in his grandson.\n**C. Stiff arteries raise systolic pressure.** Reduced compliance and higher impedance increase systolic pressure, producing his systolic hypertension.\n**D. Reflected waves return after valve closure.** With stiffening, faster pulse waves return before aortic valve closure, adding to systolic load.\n\nTrap: Diastolic pressure rises with stiffness sounds logical for stiffer vessels, but stiffening leaves diastolic pressure unchanged or lower.\n\nReference · Hazzard 8e, ch. 73, p. 1131.",
+    "explanation": "**His stiff arteries favor a raised systolic pressure with a diastolic pressure that is not raised by stiffening and may fall, giving a wide pulse pressure.**\n\n**A. 158/96 mm Hg.** Stiffening has little or no raising effect on diastolic pressure; this reading would fit better if his diastolic pressure were also found to be high, with a pulse pressure of 62 mm Hg.\n**B. 122/64 mm Hg.** The systolic rise expected from reduced compliance and increased impedance is missing; this would fit an 80-year-old whose measured systolic pressure was not raised and whose pulse pressure was 58 mm Hg.\n**C. 158/64 mm Hg.** High systolic with low diastolic pressure gives a pulse pressure of 94 mm Hg, matching fast pulse waves and early return of reflected waves.\n**D. 122/96 mm Hg.** The pulse pressure of 26 mm Hg is narrow, opposite to the effect of stiffening; it would fit only if his measured pulse pressure were narrow with a raised diastolic pressure.\n\nTrap: 158/96 mm Hg is tempting because the systolic value is high, but the high diastolic value does not match the pattern of stiff arteries, in which pulse pressure widens without a diastolic rise.\n\nReference · Hazzard 8e, ch. 73, p. 1131.",
     "ref": "Hazzard 8e, ch. 73, p. 1131",
     "images": [],
     "topic": 81,
@@ -480859,46 +480859,46 @@
     "chapterTitle": "The Aging Cardiovascular System",
     "sourceType": "Hazzard practice",
     "sourceChecked": {
-      "release": "practice-laneC-C1",
-      "route": "practice-laneC",
+      "release": "unpark-v828",
+      "route": "unpark",
       "source": "Hazzard 8e",
-      "locator": "ch. 73, p. 1131",
+      "locator": "Hazzard 8e, ch. 73, p. 1131",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-16T08:20:19+00:00"
+      "changedAt": "2026-12-16T18:02:46+00:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Diastolic pressure rises with stiffness.** Stiffening has little effect on diastolic pressure and may lower it, as his 62 mm Hg shows."
+          "body": ". 158/96 mm Hg.** Stiffening has little or no raising effect on diastolic pressure; this reading would fit better if his diastolic pressure were also found to be high, with a pulse pressure of 62 mm Hg."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". His pulse pressure narrows with age.** Pulse pressure widens with arterial stiffening, here 96 mm Hg compared with 38 in his grandson."
+          "body": ". 122/64 mm Hg.** The systolic rise expected from reduced compliance and increased impedance is missing; this would fit an 80-year-old whose measured systolic pressure was not raised and whose pulse pressure was 58 mm Hg."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Stiff arteries raise systolic pressure.** Reduced compliance and higher impedance increase systolic pressure, producing his systolic hypertension."
+          "body": ". 158/64 mm Hg.** High systolic with low diastolic pressure gives a pulse pressure of 94 mm Hg, matching fast pulse waves and early return of reflected waves."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Reflected waves return after valve closure.** With stiffening, faster pulse waves return before aortic valve closure, adding to systolic load."
+          "body": ". 122/96 mm Hg.** The pulse pressure of 26 mm Hg is narrow, opposite to the effect of stiffening; it would fit only if his measured pulse pressure were narrow with a raised diastolic pressure."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Age-related arterial stiffening raises systolic pressure with little effect on diastolic pressure, so pulse pressure widens. Reflected waves return before aortic valve closure and add to systolic load.**\n"
+        "text": "**His stiff arteries favor a raised systolic pressure with a diastolic pressure that is not raised by stiffening and may fall, giving a wide pulse pressure.**\n"
       },
       {
         "options": [
@@ -480921,7 +480921,7 @@
         ]
       },
       {
-        "text": "\nTrap: Diastolic pressure rises with stiffness sounds logical for stiffer vessels, but stiffening leaves diastolic pressure unchanged or lower.\n\nReference · Hazzard 8e, ch. 73, p. 1131."
+        "text": "\nTrap: 158/96 mm Hg is tempting because the systolic value is high, but the high diastolic value does not match the pattern of stiff arteries, in which pulse pressure widens without a diastolic rise.\n\nReference · Hazzard 8e, ch. 73, p. 1131."
       }
     ],
     "content_changed": true
@@ -481022,20 +481022,20 @@
     "id": "mcq-fea4794b24a24e9a14a8025d",
     "sourceIndex": 6901,
     "kind": "practice",
-    "q": "A 76-year-old sedentary man with normal cardiac testing plans 6 months of supervised endurance training to make hill walking easier. He asks what the training can change. Which statement applies to him?",
+    "q": "A sedentary 76-year-old man with normal cardiac testing plans 6 months of supervised endurance training to make hill walking easier. Which training effect is most likely to serve his aim?",
     "o": [
-      "His maximal heart rate rises with fitness",
-      "Blood flow to his leg muscles improves",
-      "His diastolic stiffness will reverse",
-      "His arterial stiffness will not change"
+      "Improved left ventricular diastolic compliance",
+      "Improved arterial blood flow to the legs",
+      "Improved pulse wave velocity in the arteries",
+      "Improved resting systolic blood pressure"
     ],
     "c": 1,
     "accepted": [
       1
     ],
     "t": "Hazzard",
-    "explanation": "**In older adults, endurance training improves exercise capacity mainly through greater leg arterial blood flow. Diastolic stiffness improved with intense training in middle age but not old age.**\n\n**A. His maximal heart rate rises with fitness.** The age-related decline in maximal heart rate is not modified by vigorous exercise training.\n**B. Blood flow to his leg muscles improves.** The main mechanism of improved exercise capacity after training in older men was a large increase in leg arterial blood flow.\n**C. His diastolic stiffness will reverse.** Long, intense training improved diastolic stiffness in middle-aged adults but not in older adults.\n**D. His arterial stiffness will not change.** Marathon training lowered arterial stiffness. Older athletes also have lower pulse wave velocity than sedentary peers.\n\nTrap: His maximal heart rate rises with fitness is a common belief, but its age-related decline is not modified by training.\n\nReference · Hazzard 8e, ch. 73, pp. 1122–1123, 1129 and 1131.",
-    "ref": "Hazzard 8e, ch. 73, pp. 1122–1123, 1129 and 1131",
+    "explanation": "**For an older man who wants greater exercise capacity, the main gain from endurance training comes from a large improvement in leg arterial blood flow.**\n\n**A. Improved left ventricular diastolic compliance.** Intense training for up to 2 years improved diastolic stiffness in middle-aged but not older adults. It would fit a middle-aged man whose aim was a less stiff heart.\n**B. Improved arterial blood flow to the legs.** This was the primary mechanism of better exercise capacity after training in older subjects, which matches his aim of easier hill walking.\n**C. Improved pulse wave velocity in the arteries.** Older athletes have lower pulse wave velocity than sedentary older adults, but this measures arterial stiffness rather than the main source of his walking gain. It would fit if his aim were less stiff arteries.\n**D. Improved resting systolic blood pressure.** Training can bring modest blood pressure changes, but these are not the primary mechanism of better exercise capacity. It would fit if his aim were a lower pressure reading.\n\nTrap: Improved left ventricular diastolic compliance is tempting because the heart seems the obvious limit to exercise, but that benefit was shown in middle age and not in older age.\n\nReference · Hazzard 8e, ch. 73, pp. 1123, 1129 and 1131.",
+    "ref": "Hazzard 8e, ch. 73, pp. 1123, 1129 and 1131",
     "images": [],
     "topic": 81,
     "law": false,
@@ -481043,46 +481043,46 @@
     "chapterTitle": "The Aging Cardiovascular System",
     "sourceType": "Hazzard practice",
     "sourceChecked": {
-      "release": "practice-laneC-C1",
-      "route": "practice-laneC",
+      "release": "unpark-v828",
+      "route": "unpark",
       "source": "Hazzard 8e",
-      "locator": "ch. 73, pp. 1122–1123, 1129 and 1131",
+      "locator": "Hazzard 8e, ch. 73, pp. 1123, 1129 and 1131",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-16T08:20:19+00:00"
+      "changedAt": "2026-12-16T18:02:46+00:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". His maximal heart rate rises with fitness.** The age-related decline in maximal heart rate is not modified by vigorous exercise training."
+          "body": ". Improved left ventricular diastolic compliance.** Intense training for up to 2 years improved diastolic stiffness in middle-aged but not older adults. It would fit a middle-aged man whose aim was a less stiff heart."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Blood flow to his leg muscles improves.** The main mechanism of improved exercise capacity after training in older men was a large increase in leg arterial blood flow."
+          "body": ". Improved arterial blood flow to the legs.** This was the primary mechanism of better exercise capacity after training in older subjects, which matches his aim of easier hill walking."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". His diastolic stiffness will reverse.** Long, intense training improved diastolic stiffness in middle-aged adults but not in older adults."
+          "body": ". Improved pulse wave velocity in the arteries.** Older athletes have lower pulse wave velocity than sedentary older adults, but this measures arterial stiffness rather than the main source of his walking gain. It would fit if his aim were less stiff arteries."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". His arterial stiffness will not change.** Marathon training lowered arterial stiffness. Older athletes also have lower pulse wave velocity than sedentary peers."
+          "body": ". Improved resting systolic blood pressure.** Training can bring modest blood pressure changes, but these are not the primary mechanism of better exercise capacity. It would fit if his aim were a lower pressure reading."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**In older adults, endurance training improves exercise capacity mainly through greater leg arterial blood flow. Diastolic stiffness improved with intense training in middle age but not old age.**\n"
+        "text": "**For an older man who wants greater exercise capacity, the main gain from endurance training comes from a large improvement in leg arterial blood flow.**\n"
       },
       {
         "options": [
@@ -481105,7 +481105,7 @@
         ]
       },
       {
-        "text": "\nTrap: His maximal heart rate rises with fitness is a common belief, but its age-related decline is not modified by training.\n\nReference · Hazzard 8e, ch. 73, pp. 1122–1123, 1129 and 1131."
+        "text": "\nTrap: Improved left ventricular diastolic compliance is tempting because the heart seems the obvious limit to exercise, but that benefit was shown in middle age and not in older age.\n\nReference · Hazzard 8e, ch. 73, pp. 1123, 1129 and 1131."
       }
     ],
     "content_changed": true
@@ -490072,20 +490072,20 @@
     "id": "mcq-0689d2ccd8efb6a3add776e0",
     "sourceIndex": 7000,
     "kind": "practice",
-    "q": "A 71-year-old man with chronic kidney disease reports slower work in his shop over a year. He is alert, follows conversation well and copies a clock accurately. His wife asks what to expect. Which statement about his cognition is supported?",
+    "q": "A 71-year-old man has early-stage chronic kidney disease. His wife says he has not been quite himself in his workshop. Which deficit is cognitive testing most likely to show?",
     "o": [
-      "Memory tends to be the first to fail",
-      "Visuospatial loss tends to appear early on",
-      "Language tends to stay stable over time",
-      "It tends to improve with renal replacement"
+      "Impaired delayed recall",
+      "Impaired visuospatial function",
+      "Poorer concept formation",
+      "Slowed processing speed"
     ],
     "c": 3,
     "accepted": [
       3
     ],
     "t": "Hazzard",
-    "explanation": "**Cognitive impairment in chronic kidney disease often improves or stabilizes after dialysis or renal transplantation. Early disease mainly slows attention and processing speed.**\n\n**A. Memory tends to be the first to fail.** Immediate and delayed memory are impaired in the moderate and end stages, while attention and processing speed decline early.\n**B. Visuospatial loss tends to appear early on.** Visuospatial impairment belongs to end-stage disease, not to the early slowing he describes.\n**C. Language tends to stay stable over time.** Language may continue to decline while other domains remain stable for long periods.\n**D. It tends to improve with renal replacement.** Cognition often improves or stabilizes after dialysis or renal transplantation, which argues against vascular disease as the sole cause.\n\nTrap: Memory tends to be the first to fail in dementia, but in kidney disease attention and processing speed decline earlier.\n\nReference · Hazzard 8e, ch. 57, pp. 858 and 860, Table 57-2.",
-    "ref": "Hazzard 8e, ch. 57, pp. 858 and 860, Table 57-2",
+    "explanation": "**In early-stage chronic kidney disease, the expected changes are reduced attention and slower processing speed. Memory, executive and visuospatial deficits are described at later stages.**\n\n**A. Impaired delayed recall.** Delayed memory is impaired in moderate and end-stage disease. It would be the answer if his disease were at a moderate stage and his wife described him forgetting recent events.\n**B. Impaired visuospatial function.** Visuospatial impairment belongs to end-stage disease. It would be the answer if he had end-stage disease and new trouble judging how parts fit together.\n**C. Poorer concept formation.** Reasoning, concept formation and other executive functions are reduced at the moderate stage. It would be the answer if his disease were moderate and he struggled to reason through tasks.\n**D. Slowed processing speed.** Processing speed declines in the early stage of kidney disease, which is his stage.\n\nTrap: Impaired delayed recall is tempting because memory complaints often prompt cognitive testing, but in kidney disease this deficit is described at moderate and end stages, not in early disease.\n\nReference · Hazzard 8e, ch. 57, p. 858, Table 57-2.",
+    "ref": "Hazzard 8e, ch. 57, p. 858, Table 57-2",
     "images": [],
     "topic": 75,
     "law": false,
@@ -490093,46 +490093,46 @@
     "chapterTitle": "Cognitive Changes in Normal and Pathologic Aging",
     "sourceType": "Hazzard practice",
     "sourceChecked": {
-      "release": "practice-laneC-C1",
-      "route": "practice-laneC",
+      "release": "unpark-v828",
+      "route": "unpark",
       "source": "Hazzard 8e",
-      "locator": "ch. 57, pp. 858 and 860, Table 57-2",
+      "locator": "Hazzard 8e, ch. 57, p. 858, Table 57-2",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-16T08:20:19+00:00"
+      "changedAt": "2026-12-16T18:02:46+00:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Memory tends to be the first to fail.** Immediate and delayed memory are impaired in the moderate and end stages, while attention and processing speed decline early."
+          "body": ". Impaired delayed recall.** Delayed memory is impaired in moderate and end-stage disease. It would be the answer if his disease were at a moderate stage and his wife described him forgetting recent events."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Visuospatial loss tends to appear early on.** Visuospatial impairment belongs to end-stage disease, not to the early slowing he describes."
+          "body": ". Impaired visuospatial function.** Visuospatial impairment belongs to end-stage disease. It would be the answer if he had end-stage disease and new trouble judging how parts fit together."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Language tends to stay stable over time.** Language may continue to decline while other domains remain stable for long periods."
+          "body": ". Poorer concept formation.** Reasoning, concept formation and other executive functions are reduced at the moderate stage. It would be the answer if his disease were moderate and he struggled to reason through tasks."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". It tends to improve with renal replacement.** Cognition often improves or stabilizes after dialysis or renal transplantation, which argues against vascular disease as the sole cause."
+          "body": ". Slowed processing speed.** Processing speed declines in the early stage of kidney disease, which is his stage."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Cognitive impairment in chronic kidney disease often improves or stabilizes after dialysis or renal transplantation. Early disease mainly slows attention and processing speed.**\n"
+        "text": "**In early-stage chronic kidney disease, the expected changes are reduced attention and slower processing speed. Memory, executive and visuospatial deficits are described at later stages.**\n"
       },
       {
         "options": [
@@ -490155,7 +490155,7 @@
         ]
       },
       {
-        "text": "\nTrap: Memory tends to be the first to fail in dementia, but in kidney disease attention and processing speed decline earlier.\n\nReference · Hazzard 8e, ch. 57, pp. 858 and 860, Table 57-2."
+        "text": "\nTrap: Impaired delayed recall is tempting because memory complaints often prompt cognitive testing, but in kidney disease this deficit is described at moderate and end stages, not in early disease.\n\nReference · Hazzard 8e, ch. 57, p. 858, Table 57-2."
       }
     ],
     "content_changed": true
@@ -505230,20 +505230,20 @@
     "id": "mcq-762a15507d39a77c3ab01c33",
     "sourceIndex": 7163,
     "kind": "practice",
-    "q": "A 71-year-old receiving lecanemab for the first time develops chills, diffuse aches and transient hypertension. Oxygenation, airway and neurological examination remain normal. Symptoms clear when administration slows. He feels well at review. Which change best addresses the episode at his second visit?",
+    "q": "A 71-year-old develops chills and generalized aches during his first lecanemab infusion. These resolve, and he is well when due for his second. Which step best responds to this history?",
     "o": [
-      "Add antipyretic premedication",
-      "Extend the treatment interval",
-      "Reduce the weight-based dose",
-      "Obtain an additional brain scan"
+      "Give acetaminophen ahead of treatment",
+      "Slow the drip and treat active symptoms",
+      "Obtain an unscheduled brain scan",
+      "Recalculate the dose from current weight"
     ],
     "c": 0,
     "accepted": [
       0
     ],
     "t": "van Dyck et al., Lecanemab in Early Alzheimer’s Disease, New England Journal of Medicine 2023",
-    "explanation": "**This pattern fits a mild infusion reaction. An antipyretic may be given before the next infusion to reduce the chance of recurrence.**\n\n**A. Add antipyretic premedication.** Acetaminophen before treatment is an option after an episode with these transient systemic symptoms.\n**B. Extend the treatment interval.** The initial regimen is given every 2 weeks, and a mild reaction does not call for spacing doses further apart.\n**C. Reduce the weight-based dose.** The recommended dose is 10 mg/kg. Slowing the infusion to manage symptoms is distinct from reducing the amount delivered.\n**D. Obtain an additional brain scan.** An unscheduled magnetic resonance scan is indicated for suspected amyloid-related imaging abnormalities. Headache, confusion or visual changes would raise that concern more than isolated chills and aches.\n\nTrap: Reducing the weight-based dose can sound like the successful change made during treatment, but the team changed the rate of delivery.\n\nReference · Van Dyck et al., Lecanemab in Early Alzheimer's Disease, New England Journal of Medicine 2023, pp. 17–18, Safety and Table 3. European product information for Leqembi 2026, sections 4.2, 4.4 and 4.8, pp. 3, 5, 7 and 11.",
-    "ref": "Van Dyck et al., Lecanemab in Early Alzheimer's Disease, New England Journal of Medicine 2023, pp. 17–18, Safety and Table 3. European product information for Leqembi 2026, sections 4.2, 4.4 and 4.8, pp. 3, 5, 7 and 11",
+    "explanation": "**Chills and aches during lecanemab administration indicate an infusion-related reaction. After such a reaction, preventive medicine such as acetaminophen may be considered before future infusions.**\n\n**A. Give acetaminophen ahead of treatment.** His systemic complaints arose during the infusion, which fits an infusion-related reaction. Acetaminophen is one of the preventive options for later doses.\n**B. Slow the drip and treat active symptoms.** This would fit if the chills and aches were happening now during an infusion. His have already resolved.\n**C. Obtain an unscheduled brain scan.** This would be right for symptoms suggesting amyloid-related imaging abnormalities, such as headache, confusion or visual changes. He reported chills and aches.\n**D. Recalculate the dose from current weight.** This would matter if his body weight had changed, because the dose is 10 mg/kg. A weight change is not what caused concern here.\n\nTrap: Obtaining an unscheduled brain scan is tempting with any new complaint on lecanemab, but his chills and aches during the infusion point to an infusion-related reaction.\n\nReference · European product information for Leqembi 2026, sections 4.2, 4.4 and 4.8, PDF pp. 3, 5, 7 and 11.",
+    "ref": "European product information for Leqembi 2026, sections 4.2, 4.4 and 4.8, PDF pp. 3, 5, 7 and 11",
     "images": [],
     "topic": 6,
     "law": false,
@@ -505253,46 +505253,46 @@
     "bookChapter": "articles",
     "suppliedArticle": true,
     "sourceChecked": {
-      "release": "practice-rewrite-blind2",
-      "route": "practice-rewrite",
+      "release": "unpark-v828",
+      "route": "unpark",
       "source": "van Dyck et al., Lecanemab in Early Alzheimer’s Disease, New England Journal of Medicine 2023",
-      "locator": "Van Dyck et al., Lecanemab in Early Alzheimer's Disease, New England Journal of Medicine 2023, pp. 17–18, Safety and Table 3. European product information for Leqembi 2026, sections 4.2, 4.4 and 4.8, pp. 3, 5, 7 and 11",
+      "locator": "European product information for Leqembi 2026, sections 4.2, 4.4 and 4.8, PDF pp. 3, 5, 7 and 11",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-15T23:33:24+00:00"
+      "changedAt": "2026-12-16T18:02:46+00:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Add antipyretic premedication.** Acetaminophen before treatment is an option after an episode with these transient systemic symptoms."
+          "body": ". Give acetaminophen ahead of treatment.** His systemic complaints arose during the infusion, which fits an infusion-related reaction. Acetaminophen is one of the preventive options for later doses."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Extend the treatment interval.** The initial regimen is given every 2 weeks, and a mild reaction does not call for spacing doses further apart."
+          "body": ". Slow the drip and treat active symptoms.** This would fit if the chills and aches were happening now during an infusion. His have already resolved."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Reduce the weight-based dose.** The recommended dose is 10 mg/kg. Slowing the infusion to manage symptoms is distinct from reducing the amount delivered."
+          "body": ". Obtain an unscheduled brain scan.** This would be right for symptoms suggesting amyloid-related imaging abnormalities, such as headache, confusion or visual changes. He reported chills and aches."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Obtain an additional brain scan.** An unscheduled magnetic resonance scan is indicated for suspected amyloid-related imaging abnormalities. Headache, confusion or visual changes would raise that concern more than isolated chills and aches."
+          "body": ". Recalculate the dose from current weight.** This would matter if his body weight had changed, because the dose is 10 mg/kg. A weight change is not what caused concern here."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**This pattern fits a mild infusion reaction. An antipyretic may be given before the next infusion to reduce the chance of recurrence.**\n"
+        "text": "**Chills and aches during lecanemab administration indicate an infusion-related reaction. After such a reaction, preventive medicine such as acetaminophen may be considered before future infusions.**\n"
       },
       {
         "options": [
@@ -505315,7 +505315,7 @@
         ]
       },
       {
-        "text": "\nTrap: Reducing the weight-based dose can sound like the successful change made during treatment, but the team changed the rate of delivery.\n\nReference · Van Dyck et al., Lecanemab in Early Alzheimer's Disease, New England Journal of Medicine 2023, pp. 17–18, Safety and Table 3. European product information for Leqembi 2026, sections 4.2, 4.4 and 4.8, pp. 3, 5, 7 and 11."
+        "text": "\nTrap: Obtaining an unscheduled brain scan is tempting with any new complaint on lecanemab, but his chills and aches during the infusion point to an infusion-related reaction.\n\nReference · European product information for Leqembi 2026, sections 4.2, 4.4 and 4.8, PDF pp. 3, 5, 7 and 11."
       }
     ],
     "content_changed": true
@@ -524198,7 +524198,7 @@
     "id": "mcq-d470730d53d9dc2d11e6c3fb",
     "sourceIndex": 12004,
     "kind": "practice",
-    "q": "A 75-year-old's first depressive episode followed bereavement. His sadness, insomnia and loss of pleasure resolved. Over 9 months he initiates fewer activities and repeated testing shows worsening acquisition of new information, now below age norms. He handles all affairs accurately using reminders. Which working diagnosis fits?",
+    "q": "A 75-year-old's post-bereavement depression resolved, including sadness, insomnia and lost pleasure. Over the next 9 months he starts fewer activities, and repeated testing shows worsening learning of new information, now below age norms. He handles finances and medications accurately using lists and alarms. Which working diagnosis fits best?",
     "o": [
       "Recurrent major depressive episode",
       "Amnestic mild cognitive impairment",
@@ -524210,8 +524210,8 @@
       1
     ],
     "t": "Hazzard",
-    "explanation": "**Late-onset depression can precede neurodegeneration. Objective memory decline with preserved independence supports mild cognitive impairment and warrants follow-up.**\n\n**A. Recurrent major depressive episode.** Poor initiation can accompany depression, but it persists here without the earlier affective and sleep disturbance.\n**B. Amnestic mild cognitive impairment.** Impaired learning indicates an episodic memory deficit. He compensates with reminders and still completes his usual tasks independently.\n**C. Mild dementia of Alzheimer type.** Worsening acquisition raises concern about progression, yet he has retained his functional independence.\n**D. Subjective cognitive decline.** An informant's concern could precede measurable loss, but repeated assessment now documents a deficit.\n\nTrap: Recurrent depression is tempting when initiative fades, but the return of pleasure alongside worsening learning separates motivation from mood.\n\nReference · Hazzard 8e, ch. 57, pp. 861, 868–869, and ch. 59, pp. 905, 907.",
-    "ref": "Hazzard 8e, ch. 57, pp. 861, 868–869, and ch. 59, pp. 905, 907",
+    "explanation": "**A measurable memory deficit with preserved everyday function, after mood symptoms have resolved, indicates amnestic mild cognitive impairment.**\n\n**A. Recurrent major depressive episode.** Reduced initiative here comes without renewed sadness, insomnia or lost pleasure. A return of these mood symptoms would make this the answer.\n**B. Amnestic mild cognitive impairment.** Testing shows a deficit in learning new information, which is an episodic memory problem. He keeps his level of function by compensating with lists and alarms.\n**C. Mild dementia of Alzheimer type.** He still handles finances and medications accurately. This would be the answer if he could no longer maintain his baseline function.\n**D. Subjective cognitive decline.** Repeated testing already shows performance below age norms. This would fit a complaint of forgetfulness with test results still within those norms.\n\nTrap: A recurrent major depressive episode is tempting because he starts fewer activities after earlier depression, but lack of initiative without central mood disturbance can accompany early neurodegeneration.\n\nReference · Hazzard 8e, ch. 57, pp. 861, 869, and ch. 59, pp. 905, 907.",
+    "ref": "Hazzard 8e, ch. 57, pp. 861, 869, and ch. 59, pp. 905, 907",
     "images": [],
     "topic": 6,
     "law": false,
@@ -524223,34 +524223,34 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Recurrent major depressive episode.** Poor initiation can accompany depression, but it persists here without the earlier affective and sleep disturbance."
+          "body": ". Recurrent major depressive episode.** Reduced initiative here comes without renewed sadness, insomnia or lost pleasure. A return of these mood symptoms would make this the answer."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Amnestic mild cognitive impairment.** Impaired learning indicates an episodic memory deficit. He compensates with reminders and still completes his usual tasks independently."
+          "body": ". Amnestic mild cognitive impairment.** Testing shows a deficit in learning new information, which is an episodic memory problem. He keeps his level of function by compensating with lists and alarms."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Mild dementia of Alzheimer type.** Worsening acquisition raises concern about progression, yet he has retained his functional independence."
+          "body": ". Mild dementia of Alzheimer type.** He still handles finances and medications accurately. This would be the answer if he could no longer maintain his baseline function."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Subjective cognitive decline.** An informant's concern could precede measurable loss, but repeated assessment now documents a deficit."
+          "body": ". Subjective cognitive decline.** Repeated testing already shows performance below age norms. This would fit a complaint of forgetfulness with test results still within those norms."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Late-onset depression can precede neurodegeneration. Objective memory decline with preserved independence supports mild cognitive impairment and warrants follow-up.**\n"
+        "text": "**A measurable memory deficit with preserved everyday function, after mood symptoms have resolved, indicates amnestic mild cognitive impairment.**\n"
       },
       {
         "options": [
@@ -524273,16 +524273,16 @@
         ]
       },
       {
-        "text": "\nTrap: Recurrent depression is tempting when initiative fades, but the return of pleasure alongside worsening learning separates motivation from mood.\n\nReference · Hazzard 8e, ch. 57, pp. 861, 868–869, and ch. 59, pp. 905, 907."
+        "text": "\nTrap: A recurrent major depressive episode is tempting because he starts fewer activities after earlier depression, but lack of initiative without central mood disturbance can accompany early neurodegeneration.\n\nReference · Hazzard 8e, ch. 57, pp. 861, 869, and ch. 59, pp. 905, 907."
       }
     ],
     "sourceChecked": {
-      "release": "practice-rewrite-blind2",
-      "route": "practice-rewrite",
+      "release": "unpark-v828",
+      "route": "unpark",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 57",
-      "locator": "Hazzard 8e, ch. 57, pp. 861, 868–869, and ch. 59, pp. 905, 907",
+      "locator": "Hazzard 8e, ch. 57, pp. 861, 869, and ch. 59, pp. 905, 907",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-15T23:33:24+00:00"
+      "changedAt": "2026-12-16T18:02:46+00:00"
     },
     "content_changed": true
   },
@@ -526300,19 +526300,19 @@
     "id": "mcq-3be0b68883d9e6f697bcb80b",
     "sourceIndex": 7365,
     "kind": "practice",
-    "q": "A 74-year-old woman without respiratory symptoms has bilateral reticulation on high-resolution chest imaging. It affects 8% of each lower zone and persists on prone views. The radiologist reports no architectural distortion. What should her geriatrician arrange first?",
+    "q": "An asymptomatic 74-year-old woman has bilateral basal reticulation on chest computed tomography (CT). It involves 8% of each lower lung zone and persists on prone images. What should be arranged next?",
     "o": [
-      "Targeted autoimmune tests",
-      "A swallowing assessment",
-      "Pulmonary function tests",
-      "Bronchoalveolar lavage"
+      "Autoimmune antibody testing",
+      "Formal swallowing assessment",
+      "Pulmonary function testing",
+      "Prone-position chest CT"
     ],
     "c": 2,
     "accepted": [
       2
     ],
     "t": "Hazzard",
-    "explanation": "**Persistent bilateral reticulation affecting at least 5% of a lung zone warrants assessment even without symptoms. Baseline lung function testing can identify physiologic impairment and guide surveillance.**\n\n**A. Targeted autoimmune tests.** Skin changes, weakness or arthritis would support targeted serology. No such clues are reported with this incidental finding.\n**B. A swallowing assessment.** An aspiration pattern such as patchy opacity with branching small nodules would direct attention to swallowing. The finding here is persistent reticulation.\n**C. Pulmonary function tests.** Measure forced vital capacity, total lung capacity and gas transfer. An absence of symptoms does not establish preserved physiology.\n**D. Bronchoalveolar lavage.** Lavage can help distinguish competing causes of clinically apparent interstitial disease. This patient first needs noninvasive functional assessment.\n\nTrap: Bronchoalveolar lavage can help when a specific alternative lung disorder is suspected. Baseline physiology is more useful for this incidental abnormality.\n\nReference · Hazzard 8e, Ch. 80, pp. 1231, 1232 and Podolanczuk et al., American Thoracic Society statement 2025, Tables 1 and 2 and recommendations 6 to 8, and Choi et al., Interstitial Lung Disease 2026, Part 2, Diagnostic Approach.",
+    "explanation": "**Persistent, nondependent, bilateral reticulation involving at least 5% of a lung zone is here an interstitial lung abnormality. Even without symptoms, it calls for baseline pulmonary function testing.**\n\n**A. Autoimmune antibody testing.** Serology is considered when clinically indicated, and no such clue is reported. Dry eyes, dry mouth, arthritis, weakness or skin changes would make it the choice.\n**B. Formal swallowing assessment.** Nothing here indicates aspiration. Patchy ground-glass opacities with tree-in-bud nodules and coughing at meals would make this the choice.\n**C. Pulmonary function testing.** Her abnormality exceeds the 5% extent threshold and persists when prone. Baseline forced vital capacity, total lung capacity and gas transfer identify disease early and allow later comparison.\n**D. Prone-position chest CT.** Prone images already show that the reticulation persists. This would be the choice if it had been seen only in dependent lung on supine images, where atelectasis remained possible.\n\nTrap: Prone-position chest CT is tempting because dependent atelectasis is not an interstitial lung abnormality, but persistence on prone images has already addressed that question.\n\nReference · Hazzard 8e, Ch. 80, pp. 1231, 1232 and Podolanczuk et al., American Thoracic Society statement 2025, Tables 1 and 2 and recommendations 6 to 8, and Choi et al., Interstitial Lung Disease 2026, Part 2, Diagnostic Approach.",
     "ref": "Hazzard 8e, Ch. 80, pp. 1231, 1232 and Podolanczuk et al., American Thoracic Society statement 2025, Tables 1 and 2 and recommendations 6 to 8, and Choi et al., Interstitial Lung Disease 2026, Part 2, Diagnostic Approach",
     "images": [],
     "topic": 86,
@@ -526322,45 +526322,45 @@
     "sourceType": "Hazzard practice",
     "sourceChecked": {
       "source": "Hazzard 8e and Podolanczuk et al.",
-      "locator": "Ch. 80, pp. 1231, 1232 and Podolanczuk et al., American Thoracic Society statement 2025, Tables 1 and 2 and recommendations 6 to 8, and Choi et al., Interstitial Lung Disease 2026, Part 2, Diagnostic Approach",
+      "locator": "Hazzard 8e, Ch. 80, pp. 1231, 1232 and Podolanczuk et al., American Thoracic Society statement 2025, Tables 1 and 2 and recommendations 6 to 8, and Choi et al., Interstitial Lung Disease 2026, Part 2, Diagnostic Approach",
       "outcome": "VERIFIED",
-      "release": "practice-cover-29",
-      "route": "practice-cover",
-      "changedAt": "2026-12-16T06:03:36+00:00"
+      "release": "unpark-v828",
+      "route": "unpark",
+      "changedAt": "2026-12-16T18:02:46+00:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Targeted autoimmune tests.** Skin changes, weakness or arthritis would support targeted serology. No such clues are reported with this incidental finding."
+          "body": ". Autoimmune antibody testing.** Serology is considered when clinically indicated, and no such clue is reported. Dry eyes, dry mouth, arthritis, weakness or skin changes would make it the choice."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". A swallowing assessment.** An aspiration pattern such as patchy opacity with branching small nodules would direct attention to swallowing. The finding here is persistent reticulation."
+          "body": ". Formal swallowing assessment.** Nothing here indicates aspiration. Patchy ground-glass opacities with tree-in-bud nodules and coughing at meals would make this the choice."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Pulmonary function tests.** Measure forced vital capacity, total lung capacity and gas transfer. An absence of symptoms does not establish preserved physiology."
+          "body": ". Pulmonary function testing.** Her abnormality exceeds the 5% extent threshold and persists when prone. Baseline forced vital capacity, total lung capacity and gas transfer identify disease early and allow later comparison."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Bronchoalveolar lavage.** Lavage can help distinguish competing causes of clinically apparent interstitial disease. This patient first needs noninvasive functional assessment."
+          "body": ". Prone-position chest CT.** Prone images already show that the reticulation persists. This would be the choice if it had been seen only in dependent lung on supine images, where atelectasis remained possible."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Persistent bilateral reticulation affecting at least 5% of a lung zone warrants assessment even without symptoms. Baseline lung function testing can identify physiologic impairment and guide surveillance.**\n"
+        "text": "**Persistent, nondependent, bilateral reticulation involving at least 5% of a lung zone is here an interstitial lung abnormality. Even without symptoms, it calls for baseline pulmonary function testing.**\n"
       },
       {
         "options": [
@@ -526383,7 +526383,7 @@
         ]
       },
       {
-        "text": "\nTrap: Bronchoalveolar lavage can help when a specific alternative lung disorder is suspected. Baseline physiology is more useful for this incidental abnormality.\n\nReference · Hazzard 8e, Ch. 80, pp. 1231, 1232 and Podolanczuk et al., American Thoracic Society statement 2025, Tables 1 and 2 and recommendations 6 to 8, and Choi et al., Interstitial Lung Disease 2026, Part 2, Diagnostic Approach."
+        "text": "\nTrap: Prone-position chest CT is tempting because dependent atelectasis is not an interstitial lung abnormality, but persistence on prone images has already addressed that question.\n\nReference · Hazzard 8e, Ch. 80, pp. 1231, 1232 and Podolanczuk et al., American Thoracic Society statement 2025, Tables 1 and 2 and recommendations 6 to 8, and Choi et al., Interstitial Lung Disease 2026, Part 2, Diagnostic Approach."
       }
     ],
     "content_changed": true
@@ -526944,19 +526944,19 @@
     "id": "mcq-5a40c67e5a832a8e31e326f5",
     "sourceIndex": 7372,
     "kind": "practice",
-    "q": "A 73-year-old woman with hypersensitivity pneumonitis and established lung scarring becomes more breathless despite antigen removal. Over 10 months forced vital capacity falls from 78% to 71% predicted. Imaging is unchanged, walking saturation exceeds 92% and alternative causes have been excluded. Which treatment merits discussion?",
+    "q": "A 73-year-old woman with fibrotic hypersensitivity pneumonitis is more breathless after 10 months despite antigen removal and immunosuppression. Forced vital capacity has fallen from 78% to 71% predicted. Imaging is unchanged, walking saturation is 93%, and other causes are excluded. What is the best next step?",
     "o": [
-      "Antifibrotic therapy",
-      "Positive airway pressure",
-      "Ambulatory oxygen",
-      "Inhaled bronchodilator"
+      "Addition of nintedanib treatment",
+      "Addition of ambulatory oxygen",
+      "Addition of bronchodilators",
+      "Observation on current treatment"
     ],
     "c": 0,
     "accepted": [
       0
     ],
     "t": "Hazzard",
-    "explanation": "**Worsening symptoms and a fall of at least 5 percentage points in predicted forced vital capacity within a year establish progression. Nintedanib merits discussion after standard management fails.**\n\n**A. Antifibrotic therapy.** The seven-point decline and worsening breathlessness satisfy two domains. Antigen removal can constitute initial management for this condition.\n**B. Positive airway pressure.** Documented nocturnal obstruction would support positive airway pressure therapy. That diagnosis does not follow from her declining vital capacity.\n**C. Ambulatory oxygen.** A saturation of 88% or less on exertion would support portable oxygen. Her saturation exceeds 92% during walking.\n**D. Inhaled bronchodilator.** Coexisting obstructive airway disease could justify an inhaled bronchodilator. Her deterioration is attributed to progressive fibrosis.\n\nTrap: Ambulatory oxygen may help when exertional desaturation limits walking, but worsening breathlessness alone does not establish that indication.\n\nReference · Hazzard 8e, Ch. 80, p. 1231 and Raghu et al., ATS/ERS/JRS/ALAT guideline 2022, Table 4 and Nintedanib, Jacobs et al., ATS Home Oxygen Guideline 2020, question 5, and Choi et al. 2026, Part 2, Respiratory Diseases.",
+    "explanation": "**Fibrotic lung disease other than idiopathic pulmonary fibrosis that progresses despite standard management merits nintedanib. Her worsening breathlessness and forced vital capacity fall of at least 5 points within a year show progression.**\n\n**A. Addition of nintedanib treatment.** Her forced vital capacity fell 7 points in 10 months while breathlessness worsened, with no other explanation. This is progression after antigen removal and immunosuppression.\n**B. Addition of ambulatory oxygen.** It is suggested for severe exertional hypoxemia, defined as a saturation of 88% or less. Her walking saturation is 93%; a stable lung function with walking saturation in that low range would make this the choice.\n**C. Addition of bronchodilators.** These can be used for coexisting chronic obstructive pulmonary disease. They would be right if that disease explained her worsening, but other causes have been excluded.\n**D. Observation on current treatment.** This would suit a patient who does not meet progression criteria, for example with a smaller fall in forced vital capacity than 5 points. Her fall is larger and her symptoms are worse.\n\nTrap: Observation on current treatment is tempting because imaging is unchanged, but progression needs only two of three criteria, so stable imaging does not exclude it.\n\nReference · Hazzard 8e, Ch. 80, p. 1231 and Raghu et al., ATS/ERS/JRS/ALAT guideline 2022, Table 4 and Nintedanib, Jacobs et al., ATS Home Oxygen Guideline 2020, question 5, and Choi et al. 2026, Part 2, Respiratory Diseases.",
     "ref": "Hazzard 8e, Ch. 80, p. 1231 and Raghu et al., ATS/ERS/JRS/ALAT guideline 2022, Table 4 and Nintedanib, Jacobs et al., ATS Home Oxygen Guideline 2020, question 5, and Choi et al. 2026, Part 2, Respiratory Diseases",
     "images": [],
     "topic": 86,
@@ -526966,45 +526966,45 @@
     "sourceType": "Hazzard practice",
     "sourceChecked": {
       "source": "Hazzard 8e and Raghu et al.",
-      "locator": "Ch. 80, p. 1231 and Raghu et al., ATS/ERS/JRS/ALAT guideline 2022, Table 4 and Nintedanib, Jacobs et al., ATS Home Oxygen Guideline 2020, question 5, and Choi et al. 2026, Part 2, Respiratory Diseases",
+      "locator": "Hazzard 8e, Ch. 80, p. 1231 and Raghu et al., ATS/ERS/JRS/ALAT guideline 2022, Table 4 and Nintedanib, Jacobs et al., ATS Home Oxygen Guideline 2020, question 5, and Choi et al. 2026, Part 2, Respiratory Diseases",
       "outcome": "VERIFIED",
-      "release": "practice-cover-29",
-      "route": "practice-cover",
-      "changedAt": "2026-12-16T06:03:36+00:00"
+      "release": "unpark-v828",
+      "route": "unpark",
+      "changedAt": "2026-12-16T18:02:46+00:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Antifibrotic therapy.** The seven-point decline and worsening breathlessness satisfy two domains. Antigen removal can constitute initial management for this condition."
+          "body": ". Addition of nintedanib treatment.** Her forced vital capacity fell 7 points in 10 months while breathlessness worsened, with no other explanation. This is progression after antigen removal and immunosuppression."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Positive airway pressure.** Documented nocturnal obstruction would support positive airway pressure therapy. That diagnosis does not follow from her declining vital capacity."
+          "body": ". Addition of ambulatory oxygen.** It is suggested for severe exertional hypoxemia, defined as a saturation of 88% or less. Her walking saturation is 93%; a stable lung function with walking saturation in that low range would make this the choice."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Ambulatory oxygen.** A saturation of 88% or less on exertion would support portable oxygen. Her saturation exceeds 92% during walking."
+          "body": ". Addition of bronchodilators.** These can be used for coexisting chronic obstructive pulmonary disease. They would be right if that disease explained her worsening, but other causes have been excluded."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Inhaled bronchodilator.** Coexisting obstructive airway disease could justify an inhaled bronchodilator. Her deterioration is attributed to progressive fibrosis."
+          "body": ". Observation on current treatment.** This would suit a patient who does not meet progression criteria, for example with a smaller fall in forced vital capacity than 5 points. Her fall is larger and her symptoms are worse."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Worsening symptoms and a fall of at least 5 percentage points in predicted forced vital capacity within a year establish progression. Nintedanib merits discussion after standard management fails.**\n"
+        "text": "**Fibrotic lung disease other than idiopathic pulmonary fibrosis that progresses despite standard management merits nintedanib. Her worsening breathlessness and forced vital capacity fall of at least 5 points within a year show progression.**\n"
       },
       {
         "options": [
@@ -527027,7 +527027,7 @@
         ]
       },
       {
-        "text": "\nTrap: Ambulatory oxygen may help when exertional desaturation limits walking, but worsening breathlessness alone does not establish that indication.\n\nReference · Hazzard 8e, Ch. 80, p. 1231 and Raghu et al., ATS/ERS/JRS/ALAT guideline 2022, Table 4 and Nintedanib, Jacobs et al., ATS Home Oxygen Guideline 2020, question 5, and Choi et al. 2026, Part 2, Respiratory Diseases."
+        "text": "\nTrap: Observation on current treatment is tempting because imaging is unchanged, but progression needs only two of three criteria, so stable imaging does not exclude it.\n\nReference · Hazzard 8e, Ch. 80, p. 1231 and Raghu et al., ATS/ERS/JRS/ALAT guideline 2022, Table 4 and Nintedanib, Jacobs et al., ATS Home Oxygen Guideline 2020, question 5, and Choi et al. 2026, Part 2, Respiratory Diseases."
       }
     ],
     "content_changed": true
@@ -528046,20 +528046,20 @@
     "id": "mcq-1668e79b464e07969a73ba7b",
     "sourceIndex": 7384,
     "kind": "practice",
-    "q": "A 79-year-old newly diagnosed with idiopathic pulmonary fibrosis walks 210 meters during a six-minute test limited by knee pain. Resting saturation is normal. He asks how quickly his lung disease is progressing. Which assessment best addresses his question?",
+    "q": "A 79-year-old man had idiopathic pulmonary fibrosis confirmed last month, and baseline lung tests were recorded. He is breathless on stairs, with normal resting saturation. He asks how fast his disease is advancing. Which assessment is most appropriate?",
     "o": [
-      "Overnight oxygen recording",
-      "Serial lung function tests",
-      "Review the diagnostic scan",
-      "Repeat walking assessment"
+      "Six-minute walk with pulse oximetry",
+      "Computed tomography of the chest",
+      "Structured quality-of-life assessment",
+      "Serial spirometry and gas transfer"
     ],
-    "c": 1,
+    "c": 3,
     "accepted": [
-      1
+      3
     ],
     "t": "Hazzard",
-    "explanation": "**Follow the trajectory of spirometry and gas transfer. Testing at diagnosis, six months and twelve months helps estimate progression, with earlier repetition if deterioration accelerates.**\n\n**A. Overnight oxygen recording.** This would help investigate suspected nocturnal desaturation. Oxygen during sleep does not establish the rate of change in restriction.\n**B. Serial lung function tests.** Changes in measured lung volumes and gas transfer provide evidence of the rate of decline. His joint pain limits the interpretation of walking distance.\n**C. Review the diagnostic scan.** Reviewing the pattern helps establish the type of fibrosis. A single examination cannot measure change since diagnosis.\n**D. Repeat walking assessment.** Walking performance can guide pulmonary rehabilitation and exercise oxygen testing. Distance at diagnosis should not be used to estimate prognosis.\n\nTrap: A repeat walking assessment could help plan rehabilitation. The combination of musculoskeletal limitation and a need to estimate disease progression favors serial physiological measurements.\n\nReference · Hazzard 8e, Ch. 80, p. 1231 and NICE CG163, recommendations 1.4.1–1.4.3, 1.5.1–1.5.3 and 1.6.2.",
-    "ref": "Hazzard 8e, Ch. 80, p. 1231 and NICE CG163, recommendations 1.4.1–1.4.3, 1.5.1–1.5.3 and 1.6.2",
+    "explanation": "**When the question is how fast idiopathic pulmonary fibrosis is declining, compare spirometry and gas transfer at diagnosis, six months and twelve months.**\n\n**A. Six-minute walk with pulse oximetry.** This would be right if he asked whether his oxygen saturation falls on exertion. Walking distance at diagnosis should not be used to estimate prognosis.\n**B. Computed tomography of the chest.** This would be right if the diagnosis were still open and the pattern of fibrosis unknown. His diagnosis is already confirmed, and his question concerns change over time.\n**C. Structured quality-of-life assessment.** This would be right if he asked for the effect of the illness on his daily wellbeing to be assessed. It does not measure the rate of decline in lung function.\n**D. Serial spirometry and gas transfer.** Repeated results show the initial rate of decline, which may also predict his subsequent prognosis. His baseline tests give the starting point for comparison.\n\nTrap: A six-minute walk with pulse oximetry is tempting because he is breathless on stairs, but he is asking about the pace of his disease rather than oxygen levels during exertion.\n\nReference · Hazzard 8e, Ch. 80, p. 1231 and NICE CG163, recommendations 1.4.1, 1.4.3, 1.5.1 and 1.5.6.",
+    "ref": "Hazzard 8e, Ch. 80, p. 1231 and NICE CG163, recommendations 1.4.1, 1.4.3, 1.5.1 and 1.5.6",
     "images": [],
     "topic": 86,
     "law": false,
@@ -528068,45 +528068,45 @@
     "sourceType": "Hazzard practice",
     "sourceChecked": {
       "source": "Hazzard 8e and NICE CG163",
-      "locator": "Ch. 80, p. 1231 and NICE CG163, recommendations 1.4.1–1.4.3, 1.5.1–1.5.3 and 1.6.2",
+      "locator": "Hazzard 8e, Ch. 80, p. 1231 and NICE CG163, recommendations 1.4.1, 1.4.3, 1.5.1 and 1.5.6",
       "outcome": "VERIFIED",
-      "release": "practice-cover-29",
-      "route": "practice-cover",
-      "changedAt": "2026-12-16T06:03:36+00:00"
+      "release": "unpark-v828",
+      "route": "unpark",
+      "changedAt": "2026-12-16T18:02:46+00:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Overnight oxygen recording.** This would help investigate suspected nocturnal desaturation. Oxygen during sleep does not establish the rate of change in restriction."
+          "body": ". Six-minute walk with pulse oximetry.** This would be right if he asked whether his oxygen saturation falls on exertion. Walking distance at diagnosis should not be used to estimate prognosis."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Serial lung function tests.** Changes in measured lung volumes and gas transfer provide evidence of the rate of decline. His joint pain limits the interpretation of walking distance."
+          "body": ". Computed tomography of the chest.** This would be right if the diagnosis were still open and the pattern of fibrosis unknown. His diagnosis is already confirmed, and his question concerns change over time."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Review the diagnostic scan.** Reviewing the pattern helps establish the type of fibrosis. A single examination cannot measure change since diagnosis."
+          "body": ". Structured quality-of-life assessment.** This would be right if he asked for the effect of the illness on his daily wellbeing to be assessed. It does not measure the rate of decline in lung function."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Repeat walking assessment.** Walking performance can guide pulmonary rehabilitation and exercise oxygen testing. Distance at diagnosis should not be used to estimate prognosis."
+          "body": ". Serial spirometry and gas transfer.** Repeated results show the initial rate of decline, which may also predict his subsequent prognosis. His baseline tests give the starting point for comparison."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Follow the trajectory of spirometry and gas transfer. Testing at diagnosis, six months and twelve months helps estimate progression, with earlier repetition if deterioration accelerates.**\n"
+        "text": "**When the question is how fast idiopathic pulmonary fibrosis is declining, compare spirometry and gas transfer at diagnosis, six months and twelve months.**\n"
       },
       {
         "options": [
@@ -528129,7 +528129,7 @@
         ]
       },
       {
-        "text": "\nTrap: A repeat walking assessment could help plan rehabilitation. The combination of musculoskeletal limitation and a need to estimate disease progression favors serial physiological measurements.\n\nReference · Hazzard 8e, Ch. 80, p. 1231 and NICE CG163, recommendations 1.4.1–1.4.3, 1.5.1–1.5.3 and 1.6.2."
+        "text": "\nTrap: A six-minute walk with pulse oximetry is tempting because he is breathless on stairs, but he is asking about the pace of his disease rather than oxygen levels during exertion.\n\nReference · Hazzard 8e, Ch. 80, p. 1231 and NICE CG163, recommendations 1.4.1, 1.4.3, 1.5.1 and 1.5.6."
       }
     ],
     "content_changed": true
