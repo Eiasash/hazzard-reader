@@ -2,6 +2,13 @@
   "schema": 1,
   "releases": [
     {
+      "version": "v822",
+      "date": "2026-12-16",
+      "changes": [
+        "Lane A practice questions from batches 35-39 (endocrine, infections, gastrointestinal and other chapters) rewritten so the answer cannot be guessed from the choices: 144 rewrites and 29 new, plus 6 repaired live questions"
+      ]
+    },
+    {
       "version": "v821",
       "date": "2026-12-16",
       "changes": [
