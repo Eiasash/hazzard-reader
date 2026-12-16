@@ -521221,20 +521221,20 @@
     "id": "mcq-3a5299bcbfa73d95fe19a96c",
     "sourceIndex": 7373,
     "kind": "practice",
-    "q": "A 78-year-old woman with unclassifiable fibrotic lung disease reports worsening dyspnea. Over nine months unadjusted diffusing capacity falls from 68% to 54% predicted as hemoglobin falls from 13 to 9 g/dL. Forced vital capacity and current high-resolution imaging are stable. Which assessment takes priority?",
+    "q": "Over 9 months a 78-year-old woman with unclassifiable lung fibrosis becomes more breathless. Forced vital capacity falls from 76% to 72% predicted and hemoglobin-corrected diffusing capacity from 68% to 58%. New ground-glass opacities lack traction bronchiectasis. Honeycombing last increased 15 months ago. Alternative causes are excluded. Which change completes progression criteria?",
     "o": [
-      "Assess right heart pressures",
-      "Assess respiratory muscle strength",
-      "Obtain updated lung imaging",
-      "Correct gas transfer for anemia"
+      "Growth of cyst clusters",
+      "Increase in lung density",
+      "Fall in exhaled volume",
+      "Decline in gas transfer"
     ],
     "c": 3,
     "accepted": [
       3
     ],
     "t": "Hazzard",
-    "explanation": "**An absolute decline of at least 10 percentage points in predicted diffusing capacity counts toward progression after correction for hemoglobin. Other explanations must be excluded before attributing the change to fibrosis.**\n\n**A. Assess right heart pressures.** Disproportionate dyspnea with right ventricular hypertrophy would raise concern for pulmonary hypertension. The current result first needs adjustment for anemia.\n**B. Assess respiratory muscle strength.** Muscular weakness can lower vital capacity and confound testing. The change here involves gas transfer with preserved volumes.\n**C. Obtain updated lung imaging.** Repeat imaging is useful when declining physiology lacks a current structural comparison. Her recent scan already shows stable fibrosis.\n**D. Correct gas transfer for anemia.** The raw decline exceeds ten points, but her hemoglobin has fallen considerably. Compare values corrected for hemoglobin before inferring disease progression.\n\nTrap: Updated lung imaging often clarifies a decline in gas transfer, but her scan is current. The fall in hemoglobin complicates comparison with previous testing.\n\nReference · Hazzard 8e, Ch. 80, p. 1231 and Raghu et al., ATS/ERS/JRS/ALAT guideline 2022, Table 4 and Physiological Criteria for Progressive Pulmonary Fibrosis, Choi et al. 2026, Pulmonary hypertension, and Rodziewicz et al. 2026, Diagnostic modalities.",
-    "ref": "Hazzard 8e, Ch. 80, p. 1231 and Raghu et al., ATS/ERS/JRS/ALAT guideline 2022, Table 4 and Physiological Criteria for Progressive Pulmonary Fibrosis, Choi et al. 2026, Pulmonary hypertension, and Rodziewicz et al. 2026, Diagnostic modalities",
+    "explanation": "**Progression requires two distinct criteria within a year without another explanation. Worsening symptoms and a fall of at least 10 percentage points in hemoglobin-corrected diffusing capacity meet that standard.**\n\n**A. Growth of cyst clusters.** Increasing honeycombing is a qualifying structural change. Its last increase occurred 15 months ago, outside the one-year window.\n**B. Increase in lung density.** New ground-glass change counts when accompanied by traction bronchiectasis. Her new opacities lack that feature.\n**C. Fall in exhaled volume.** Forced vital capacity fell by 4 percentage points. The threshold is an absolute fall of at least 5 points, even if the relative decline is larger.\n**D. Decline in gas transfer.** The absolute decline from 68% to 58% predicted is exactly 10 points. This supplies the physiological criterion alongside worsening dyspnea.\n\nTrap: The fall in exhaled volume exceeds 5% relative to baseline, but its absolute size is 4 points. The gas transfer decline reaches its own threshold exactly.\n\nReference · Hazzard 8e, Ch. 80, p. 1231 and Raghu et al., 2022 international guideline on progressive pulmonary fibrosis, Table 4, Physiological Criteria for Progressive Pulmonary Fibrosis and Radiological Features of Usual Interstitial Pneumonia.",
+    "ref": "Hazzard 8e, Ch. 80, p. 1231 and Raghu et al., 2022 international guideline on progressive pulmonary fibrosis, Table 4, Physiological Criteria for Progressive Pulmonary Fibrosis and Radiological Features of Usual Interstitial Pneumonia",
     "images": [],
     "topic": 86,
     "law": false,
@@ -521243,45 +521243,45 @@
     "sourceType": "Hazzard practice",
     "sourceChecked": {
       "source": "Hazzard 8e and Raghu et al.",
-      "locator": "Ch. 80, p. 1231 and Raghu et al., ATS/ERS/JRS/ALAT guideline 2022, Table 4 and Physiological Criteria for Progressive Pulmonary Fibrosis, Choi et al. 2026, Pulmonary hypertension, and Rodziewicz et al. 2026, Diagnostic modalities",
+      "locator": "Ch. 80, p. 1231 and Raghu et al., 2022 international guideline on progressive pulmonary fibrosis, Table 4, Physiological Criteria for Progressive Pulmonary Fibrosis and Radiological Features of Usual Interstitial Pneumonia",
       "outcome": "VERIFIED",
       "release": "practice-cover-29",
       "route": "practice-cover",
-      "changedAt": "2026-12-16T06:03:36+00:00"
+      "changedAt": "2026-12-16T08:40:56+00:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Assess right heart pressures.** Disproportionate dyspnea with right ventricular hypertrophy would raise concern for pulmonary hypertension. The current result first needs adjustment for anemia."
+          "body": ". Growth of cyst clusters.** Increasing honeycombing is a qualifying structural change. Its last increase occurred 15 months ago, outside the one-year window."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Assess respiratory muscle strength.** Muscular weakness can lower vital capacity and confound testing. The change here involves gas transfer with preserved volumes."
+          "body": ". Increase in lung density.** New ground-glass change counts when accompanied by traction bronchiectasis. Her new opacities lack that feature."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Obtain updated lung imaging.** Repeat imaging is useful when declining physiology lacks a current structural comparison. Her recent scan already shows stable fibrosis."
+          "body": ". Fall in exhaled volume.** Forced vital capacity fell by 4 percentage points. The threshold is an absolute fall of at least 5 points, even if the relative decline is larger."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Correct gas transfer for anemia.** The raw decline exceeds ten points, but her hemoglobin has fallen considerably. Compare values corrected for hemoglobin before inferring disease progression."
+          "body": ". Decline in gas transfer.** The absolute decline from 68% to 58% predicted is exactly 10 points. This supplies the physiological criterion alongside worsening dyspnea."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**An absolute decline of at least 10 percentage points in predicted diffusing capacity counts toward progression after correction for hemoglobin. Other explanations must be excluded before attributing the change to fibrosis.**\n"
+        "text": "**Progression requires two distinct criteria within a year without another explanation. Worsening symptoms and a fall of at least 10 percentage points in hemoglobin-corrected diffusing capacity meet that standard.**\n"
       },
       {
         "options": [
@@ -521304,7 +521304,7 @@
         ]
       },
       {
-        "text": "\nTrap: Updated lung imaging often clarifies a decline in gas transfer, but her scan is current. The fall in hemoglobin complicates comparison with previous testing.\n\nReference · Hazzard 8e, Ch. 80, p. 1231 and Raghu et al., ATS/ERS/JRS/ALAT guideline 2022, Table 4 and Physiological Criteria for Progressive Pulmonary Fibrosis, Choi et al. 2026, Pulmonary hypertension, and Rodziewicz et al. 2026, Diagnostic modalities."
+        "text": "\nTrap: The fall in exhaled volume exceeds 5% relative to baseline, but its absolute size is 4 points. The gas transfer decline reaches its own threshold exactly.\n\nReference · Hazzard 8e, Ch. 80, p. 1231 and Raghu et al., 2022 international guideline on progressive pulmonary fibrosis, Table 4, Physiological Criteria for Progressive Pulmonary Fibrosis and Radiological Features of Usual Interstitial Pneumonia."
       }
     ],
     "content_changed": true
@@ -521497,20 +521497,20 @@
     "id": "mcq-f889959e6d6d33ef99407c9e",
     "sourceIndex": 7376,
     "kind": "practice",
-    "q": "A 72-year-old with early diffuse systemic sclerosis develops rapidly progressive interstitial lung disease. After excluding infection, her specialist prescribes prednisolone 30 mg daily. She already has hypertension and proteinuria. Which monitoring pair has special urgency because of her underlying disease?",
+    "q": "A 72-year-old woman with early diffuse cutaneous systemic sclerosis has slowly progressive inflammatory interstitial lung disease. C-reactive protein is elevated, anti-topoisomerase I antibodies are absent and fibrosis occupies 8% of the lungs. Prednisolone 12.5 mg daily has been proposed. Which initial regimen best fits her profile?",
     "o": [
-      "Height and bone density",
-      "Glucose and urine ketones",
-      "Pressure and renal function",
-      "Weight and ankle circumference"
+      "Start nintedanib",
+      "Begin prednisolone",
+      "Use mycophenolate",
+      "Choose tocilizumab"
     ],
     "c": 2,
     "accepted": [
       2
     ],
     "t": "Hazzard",
-    "explanation": "**Follow blood pressure and creatinine closely for scleroderma renal crisis. Prednisolone above 10 mg daily carries particular concern in a patient with this risk profile.**\n\n**A. Height and bone density.** Prolonged steroid therapy increases fracture risk. Skeletal surveillance would miss the early vascular and renal complication associated with her disease.\n**B. Glucose and urine ketones.** Steroids can worsen glycemia and ketones matter during suspected metabolic decompensation. The particular threat from systemic sclerosis is renal crisis.\n**C. Pressure and renal function.** Hypertension, proteinuria and early diffuse disease increase concern for renal crisis. Rapid pulmonary progression sometimes justifies steroid exposure under specialist supervision.\n**D. Weight and ankle circumference.** These help detect fluid retention during treatment. They do not directly monitor the pressure rise or kidney impairment of renal crisis.\n\nTrap: Weight and ankle circumference can reveal fluid retention. Her hypertension and proteinuria make direct monitoring for renal crisis more urgent.\n\nReference · Hazzard 8e, Ch. 80, p. 1231 and British Society for Rheumatology 2026, PMC13773556, management of systemic sclerosis associated interstitial lung disease.",
-    "ref": "Hazzard 8e, Ch. 80, p. 1231 and British Society for Rheumatology 2026, PMC13773556, management of systemic sclerosis associated interstitial lung disease",
+    "explanation": "**Mycophenolate is preferred first-line treatment for systemic sclerosis with interstitial lung disease. In patients at high risk of renal crisis, avoid prednisolone doses above 10 mg daily when possible.**\n\n**A. Start nintedanib.** This antifibrotic is an option for more extensive fibrosis. Her 8% involvement falls below the recommended minimum extent of 10%.\n**B. Begin prednisolone.** The proposed 12.5 mg daily exceeds the 10 mg caution threshold in this high-risk patient. Rapid pulmonary progression could justify higher doses after specialist assessment.\n**C. Use mycophenolate.** Her slowly progressive lung disease favors starting the preferred first-line immunosuppressant. Early diffuse skin involvement heightens concern for renal crisis with glucocorticoids.\n**D. Choose tocilizumab.** Early diffuse disease and raised inflammatory markers fit the profile for this first-line alternative. The additional criterion of anti-topoisomerase I positivity is missing.\n\nTrap: Tocilizumab is tempting because of the early skin disease and elevated inflammatory markers. The first-line profile also calls for anti-topoisomerase I antibodies.\n\nReference · Hazzard 8e, Ch. 80, p. 1231 and British Society for Rheumatology 2026, PMC13773556, Initial treatment, Recommendations for immunosuppressive treatment in systemic sclerosis and Recommendations for treatment of lung fibrosis in systemic sclerosis.",
+    "ref": "Hazzard 8e, Ch. 80, p. 1231 and British Society for Rheumatology 2026, PMC13773556, Initial treatment, Recommendations for immunosuppressive treatment in systemic sclerosis and Recommendations for treatment of lung fibrosis in systemic sclerosis",
     "images": [],
     "topic": 86,
     "law": false,
@@ -521519,45 +521519,45 @@
     "sourceType": "Hazzard practice",
     "sourceChecked": {
       "source": "Hazzard 8e and British Society for Rheumatology 2026",
-      "locator": "Ch. 80, p. 1231 and British Society for Rheumatology 2026, PMC13773556, management of systemic sclerosis associated interstitial lung disease",
+      "locator": "Ch. 80, p. 1231 and British Society for Rheumatology 2026, PMC13773556, Initial treatment, Recommendations for immunosuppressive treatment in systemic sclerosis and Recommendations for treatment of lung fibrosis in systemic sclerosis",
       "outcome": "VERIFIED",
       "release": "practice-cover-29",
       "route": "practice-cover",
-      "changedAt": "2026-12-16T06:03:36+00:00"
+      "changedAt": "2026-12-16T08:40:56+00:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Height and bone density.** Prolonged steroid therapy increases fracture risk. Skeletal surveillance would miss the early vascular and renal complication associated with her disease."
+          "body": ". Start nintedanib.** This antifibrotic is an option for more extensive fibrosis. Her 8% involvement falls below the recommended minimum extent of 10%."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Glucose and urine ketones.** Steroids can worsen glycemia and ketones matter during suspected metabolic decompensation. The particular threat from systemic sclerosis is renal crisis."
+          "body": ". Begin prednisolone.** The proposed 12.5 mg daily exceeds the 10 mg caution threshold in this high-risk patient. Rapid pulmonary progression could justify higher doses after specialist assessment."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Pressure and renal function.** Hypertension, proteinuria and early diffuse disease increase concern for renal crisis. Rapid pulmonary progression sometimes justifies steroid exposure under specialist supervision."
+          "body": ". Use mycophenolate.** Her slowly progressive lung disease favors starting the preferred first-line immunosuppressant. Early diffuse skin involvement heightens concern for renal crisis with glucocorticoids."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Weight and ankle circumference.** These help detect fluid retention during treatment. They do not directly monitor the pressure rise or kidney impairment of renal crisis."
+          "body": ". Choose tocilizumab.** Early diffuse disease and raised inflammatory markers fit the profile for this first-line alternative. The additional criterion of anti-topoisomerase I positivity is missing."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Follow blood pressure and creatinine closely for scleroderma renal crisis. Prednisolone above 10 mg daily carries particular concern in a patient with this risk profile.**\n"
+        "text": "**Mycophenolate is preferred first-line treatment for systemic sclerosis with interstitial lung disease. In patients at high risk of renal crisis, avoid prednisolone doses above 10 mg daily when possible.**\n"
       },
       {
         "options": [
@@ -521580,7 +521580,7 @@
         ]
       },
       {
-        "text": "\nTrap: Weight and ankle circumference can reveal fluid retention. Her hypertension and proteinuria make direct monitoring for renal crisis more urgent.\n\nReference · Hazzard 8e, Ch. 80, p. 1231 and British Society for Rheumatology 2026, PMC13773556, management of systemic sclerosis associated interstitial lung disease."
+        "text": "\nTrap: Tocilizumab is tempting because of the early skin disease and elevated inflammatory markers. The first-line profile also calls for anti-topoisomerase I antibodies.\n\nReference · Hazzard 8e, Ch. 80, p. 1231 and British Society for Rheumatology 2026, PMC13773556, Initial treatment, Recommendations for immunosuppressive treatment in systemic sclerosis and Recommendations for treatment of lung fibrosis in systemic sclerosis."
       }
     ],
     "content_changed": true
@@ -521870,14 +521870,14 @@
       "Add protective clothing",
       "Move doses to mealtimes",
       "Reduce the maintenance dose",
-      "Interrupt treatment now"
+      "Interrupt treatment"
     ],
     "c": 3,
     "accepted": [
       3
     ],
     "t": "Hazzard",
-    "explanation": "**Interrupt pirfenidone while investigating a severe cutaneous drug reaction. New mucosal involvement and spread beyond exposed areas change the response to a rash initially attributed to sunlight.**\n\n**A. Add protective clothing.** Covering exposed skin helps prevent photosensitivity. It cannot account for or manage the new oral lesions and generalized eruption.\n**B. Move doses to mealtimes.** Taking pirfenidone with food is appropriate for tolerability. A change in meal timing would leave exposure in place during a potentially serious skin reaction.\n**C. Reduce the maintenance dose.** Dose reduction can help a troublesome photosensitivity reaction. Possible severe mucocutaneous toxicity calls for interruption during evaluation.\n**D. Interrupt treatment now.** Suspected severe skin toxicity requires stopping exposure while the cause is established. Specialist skin assessment is indicated.\n\nTrap: Reducing the maintenance dose might suit troublesome photosensitivity after gardening. The oral erosions are the reason to interrupt treatment now.\n\nReference · Hazzard 8e, Ch. 80, p. 1231 and Pirfenidone prescribing information, sections 2.2 and 5.2–5.3.",
+    "explanation": "**Interrupt pirfenidone while investigating a severe cutaneous drug reaction. New mucosal involvement and spread beyond exposed areas change the response to a rash initially attributed to sunlight.**\n\n**A. Add protective clothing.** Covering exposed skin helps prevent photosensitivity. It cannot account for or manage the new oral lesions and generalized eruption.\n**B. Move doses to mealtimes.** Taking pirfenidone with food is appropriate for tolerability. A change in meal timing would leave exposure in place during a potentially serious skin reaction.\n**C. Reduce the maintenance dose.** Dose reduction can help a troublesome photosensitivity reaction. Possible severe mucocutaneous toxicity calls for interruption during evaluation.\n**D. Interrupt treatment.** Suspected severe skin toxicity requires stopping exposure while the cause is established. Specialist skin assessment is indicated.\n\nTrap: Reducing the maintenance dose might suit troublesome photosensitivity after gardening. The oral erosions are the reason to interrupt treatment now.\n\nReference · Hazzard 8e, Ch. 80, p. 1231 and Pirfenidone prescribing information, sections 2.2 and 5.2–5.3.",
     "ref": "Hazzard 8e, Ch. 80, p. 1231 and Pirfenidone prescribing information, sections 2.2 and 5.2–5.3",
     "images": [],
     "topic": 86,
@@ -521891,7 +521891,7 @@
       "outcome": "VERIFIED",
       "release": "practice-cover-29",
       "route": "practice-cover",
-      "changedAt": "2026-12-16T06:03:36+00:00"
+      "changedAt": "2026-12-16T08:40:56+00:00"
     },
     "optionRationales": [
       [
@@ -521919,7 +521919,7 @@
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Interrupt treatment now.** Suspected severe skin toxicity requires stopping exposure while the cause is established. Specialist skin assessment is indicated."
+          "body": ". Interrupt treatment.** Suspected severe skin toxicity requires stopping exposure while the cause is established. Specialist skin assessment is indicated."
         }
       ]
     ],
@@ -521957,19 +521957,19 @@
     "id": "mcq-e8573ac68f956ee7f23de459",
     "sourceIndex": 7381,
     "kind": "practice",
-    "q": "A 74-year-old receiving pirfenidone for pulmonary fibrosis returns from rehabilitation with severe nausea. He previously tolerated the same continuous regimen. Records show administration during breakfast, lunch and dinner and recent initiation of fluvoxamine for depression. Liver tests are normal. Which change best addresses the new intolerance?",
+    "q": "A 74-year-old with idiopathic pulmonary fibrosis missed 13 days of pirfenidone while unable to eat. He tolerated 801 mg three times daily previously. He now eats normally and requires ciprofloxacin 750 mg twice daily. Alanine aminotransferase is 2.9 times the upper limit of normal. Which pirfenidone plan is appropriate?",
     "o": [
-      "Take capsules with meals",
-      "Change the antidepressant",
-      "Stop for liver toxicity",
-      "Restart gradual titration"
+      "Repeat initial titration",
+      "Prescribe 534 mg per dose",
+      "Stop for hepatic toxicity",
+      "Prescribe 801 mg per dose"
     ],
     "c": 1,
     "accepted": [
       1
     ],
     "t": "Hazzard",
-    "explanation": "**Seek an alternative to fluvoxamine because it strongly inhibits pirfenidone metabolism. A previously tolerated dose can produce excessive exposure after this combination is started.**\n\n**A. Take capsules with meals.** Food can improve gastrointestinal tolerability. The medication record already confirms administration with meals.\n**B. Change the antidepressant.** Avoiding fluvoxamine removes a strong inhibitor of pirfenidone clearance. A dose adjustment is needed if the combination cannot be avoided.\n**C. Stop for liver toxicity.** New liver test abnormalities with symptoms could require stopping pirfenidone. His results are normal and a new interaction explains the timing.\n**D. Restart gradual titration.** An interruption of at least 14 days would require repeating titration. His treatment continued throughout rehabilitation.\n\nTrap: Taking capsules with meals often helps nausea, but that measure is already in place. The recent addition of fluvoxamine changes the effective exposure.\n\nReference · Hazzard 8e, Ch. 80, p. 1231 and Pirfenidone prescribing information, sections 2.2–2.4 and 7.1.",
+    "explanation": "**With ciprofloxacin 750 mg twice daily, reduce pirfenidone to 534 mg three times daily. The 13-day interruption is short of the 14 days that require restarting titration.**\n\n**A. Repeat initial titration.** Missing 14 days or more requires repeating the initial two-week schedule. He missed 13 days.\n**B. Prescribe 534 mg per dose.** Ciprofloxacin increases pirfenidone exposure by inhibiting its metabolism. At this antibiotic dose, use 534 mg with each of three daily meals.\n**C. Stop for hepatic toxicity.** An enzyme level above 5 times the upper limit warrants permanent discontinuation. His value of 2.9 falls below even the lower threshold of more than 3 times the upper limit for dose review.\n**D. Prescribe 801 mg per dose.** A gap shorter than 14 days ordinarily permits resuming the previous dose. The concurrent antibiotic now requires a reduction.\n\nTrap: Resuming 801 mg per dose fits the length of the interruption. It overlooks the rise in pirfenidone exposure during high-dose ciprofloxacin treatment.\n\nReference · Hazzard 8e, Ch. 80, p. 1231 and Pirfenidone prescribing information, sections 2.2–2.4 and 7.1.",
     "ref": "Hazzard 8e, Ch. 80, p. 1231 and Pirfenidone prescribing information, sections 2.2–2.4 and 7.1",
     "images": [],
     "topic": 86,
@@ -521983,41 +521983,41 @@
       "outcome": "VERIFIED",
       "release": "practice-cover-29",
       "route": "practice-cover",
-      "changedAt": "2026-12-16T06:03:36+00:00"
+      "changedAt": "2026-12-16T08:40:56+00:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Take capsules with meals.** Food can improve gastrointestinal tolerability. The medication record already confirms administration with meals."
+          "body": ". Repeat initial titration.** Missing 14 days or more requires repeating the initial two-week schedule. He missed 13 days."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Change the antidepressant.** Avoiding fluvoxamine removes a strong inhibitor of pirfenidone clearance. A dose adjustment is needed if the combination cannot be avoided."
+          "body": ". Prescribe 534 mg per dose.** Ciprofloxacin increases pirfenidone exposure by inhibiting its metabolism. At this antibiotic dose, use 534 mg with each of three daily meals."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Stop for liver toxicity.** New liver test abnormalities with symptoms could require stopping pirfenidone. His results are normal and a new interaction explains the timing."
+          "body": ". Stop for hepatic toxicity.** An enzyme level above 5 times the upper limit warrants permanent discontinuation. His value of 2.9 falls below even the lower threshold of more than 3 times the upper limit for dose review."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Restart gradual titration.** An interruption of at least 14 days would require repeating titration. His treatment continued throughout rehabilitation."
+          "body": ". Prescribe 801 mg per dose.** A gap shorter than 14 days ordinarily permits resuming the previous dose. The concurrent antibiotic now requires a reduction."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Seek an alternative to fluvoxamine because it strongly inhibits pirfenidone metabolism. A previously tolerated dose can produce excessive exposure after this combination is started.**\n"
+        "text": "**With ciprofloxacin 750 mg twice daily, reduce pirfenidone to 534 mg three times daily. The 13-day interruption is short of the 14 days that require restarting titration.**\n"
       },
       {
         "options": [
@@ -522040,7 +522040,7 @@
         ]
       },
       {
-        "text": "\nTrap: Taking capsules with meals often helps nausea, but that measure is already in place. The recent addition of fluvoxamine changes the effective exposure.\n\nReference · Hazzard 8e, Ch. 80, p. 1231 and Pirfenidone prescribing information, sections 2.2–2.4 and 7.1."
+        "text": "\nTrap: Resuming 801 mg per dose fits the length of the interruption. It overlooks the rise in pirfenidone exposure during high-dose ciprofloxacin treatment.\n\nReference · Hazzard 8e, Ch. 80, p. 1231 and Pirfenidone prescribing information, sections 2.2–2.4 and 7.1."
       }
     ],
     "content_changed": true
@@ -523429,20 +523429,20 @@
     "id": "mcq-46bb414460c9431d45edb263",
     "sourceIndex": 7397,
     "kind": "practice",
-    "q": "A 79-year-old man with hypertension is in balance on 120 mmol of sodium daily. He becomes lightheaded on standing after cutting intake to 80 mmol. During the first day he excretes 105 mmol in urine. Other losses are negligible and serum sodium is normal. Which interpretation fits?",
+    "q": "A 79-year-old inpatient with chronic kidney disease and hypertension develops lightheadedness after cutting daily sodium from 120 to 80 mmol. First-day urinary sodium is 105 mmol. Serum sodium is normal and standardized seated pressure is 132/74 mm Hg. Which step should guide further blood pressure treatment?",
     "o": [
-      "He retained 15 mmol of sodium",
-      "He reached sodium balance",
-      "He lost 40 mmol of sodium",
-      "He lost 25 mmol of sodium"
+      "Increase his antihypertensive dose",
+      "Investigate chronic renal salt wasting",
+      "Tighten dietary sodium restriction",
+      "Check orthostatic vital signs"
     ],
     "c": 3,
     "accepted": [
       3
     ],
     "t": "Hazzard",
-    "explanation": "**Renal sodium conservation has lagged behind the reduced intake. Urinary output exceeds current intake by 25 mmol, so extracellular volume can fall even with a normal serum sodium concentration.**\n\n**A. He retained 15 mmol of sodium.** The 15 mmol difference compares urinary output with his previous intake. Retention would require output below his current intake of 80 mmol.\n**B. He reached sodium balance.** Balance requires losses to match intake. Excretion still exceeds the new intake despite an unchanged serum concentration.\n**C. He lost 40 mmol of sodium.** Intake fell by 40 mmol, but excretion also fell. With an output of 105 mmol the actual deficit is 25 mmol.\n**D. He lost 25 mmol of sodium.** He took in 80 mmol and excreted 105 mmol. Delayed conservation during restriction makes older adults vulnerable to volume loss.\n\nTrap: A loss of 40 mmol would fit if urinary output remained at 120 mmol, but partial conservation has already reduced it to 105 mmol.\n\nReference · Hazzard 8e, Ch. 82, p. 1268 and Aging Biomarker Consortium 2026, A framework of biomarkers for renal aging, Decline in renal tubular function.",
-    "ref": "Hazzard 8e, Ch. 82, p. 1268 and Aging Biomarker Consortium 2026, A framework of biomarkers for renal aging, Decline in renal tubular function",
+    "explanation": "**Older kidneys may conserve sodium slowly after an abrupt dietary change. His first-day loss of 25 mmol calls for assessment of volume and standing pressure before intensifying treatment.**\n\n**A. Increase his antihypertensive dose.** The usual systolic target below 120 mm Hg applies when tolerated. His new symptoms during negative sodium balance make tolerance uncertain.\n**B. Investigate chronic renal salt wasting.** Persistent inappropriate sodium loss could suggest a tubular disorder. The first day after a reduction in intake is too early to distinguish that from delayed conservation.\n**C. Tighten dietary sodium restriction.** The usual dietary goal is below 90 mmol daily. His intake already meets it even though urinary excretion still exceeds it.\n**D. Check orthostatic vital signs.** Excretion still exceeds intake, so check for volume loss on examination. Symptomatic hypotension on standing would favor a less intensive pressure target.\n\nTrap: Increasing his antihypertensive dose based on a seated systolic pressure of 132 overlooks the sudden change in sodium balance and the need to check tolerance.\n\nReference · Hazzard 8e, Ch. 82, p. 1268 and Aging Biomarker Consortium 2026, A framework of biomarkers for renal aging, Decline in renal tubular function, KDIGO 2024 CKD guideline, recommendations 3.3.2.1 and 3.4.1 and practice point 3.4.1, and NICE CG174, recommendation 1.2.2.",
+    "ref": "Hazzard 8e, Ch. 82, p. 1268 and Aging Biomarker Consortium 2026, A framework of biomarkers for renal aging, Decline in renal tubular function, KDIGO 2024 CKD guideline, recommendations 3.3.2.1 and 3.4.1 and practice point 3.4.1, and NICE CG174, recommendation 1.2.2",
     "images": [],
     "topic": 73,
     "law": false,
@@ -523451,45 +523451,45 @@
     "sourceType": "Hazzard practice",
     "sourceChecked": {
       "source": "Hazzard 8e and Aging Biomarker Consortium 2026",
-      "locator": "Ch. 82, p. 1268 and Aging Biomarker Consortium 2026, A framework of biomarkers for renal aging, Decline in renal tubular function",
+      "locator": "Ch. 82, p. 1268 and Aging Biomarker Consortium 2026, A framework of biomarkers for renal aging, Decline in renal tubular function, KDIGO 2024 CKD guideline, recommendations 3.3.2.1 and 3.4.1 and practice point 3.4.1, and NICE CG174, recommendation 1.2.2",
       "outcome": "VERIFIED",
       "release": "practice-cover-29",
       "route": "practice-cover",
-      "changedAt": "2026-12-16T06:03:36+00:00"
+      "changedAt": "2026-12-16T08:40:56+00:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". He retained 15 mmol of sodium.** The 15 mmol difference compares urinary output with his previous intake. Retention would require output below his current intake of 80 mmol."
+          "body": ". Increase his antihypertensive dose.** The usual systolic target below 120 mm Hg applies when tolerated. His new symptoms during negative sodium balance make tolerance uncertain."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". He reached sodium balance.** Balance requires losses to match intake. Excretion still exceeds the new intake despite an unchanged serum concentration."
+          "body": ". Investigate chronic renal salt wasting.** Persistent inappropriate sodium loss could suggest a tubular disorder. The first day after a reduction in intake is too early to distinguish that from delayed conservation."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". He lost 40 mmol of sodium.** Intake fell by 40 mmol, but excretion also fell. With an output of 105 mmol the actual deficit is 25 mmol."
+          "body": ". Tighten dietary sodium restriction.** The usual dietary goal is below 90 mmol daily. His intake already meets it even though urinary excretion still exceeds it."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". He lost 25 mmol of sodium.** He took in 80 mmol and excreted 105 mmol. Delayed conservation during restriction makes older adults vulnerable to volume loss."
+          "body": ". Check orthostatic vital signs.** Excretion still exceeds intake, so check for volume loss on examination. Symptomatic hypotension on standing would favor a less intensive pressure target."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Renal sodium conservation has lagged behind the reduced intake. Urinary output exceeds current intake by 25 mmol, so extracellular volume can fall even with a normal serum sodium concentration.**\n"
+        "text": "**Older kidneys may conserve sodium slowly after an abrupt dietary change. His first-day loss of 25 mmol calls for assessment of volume and standing pressure before intensifying treatment.**\n"
       },
       {
         "options": [
@@ -523512,7 +523512,7 @@
         ]
       },
       {
-        "text": "\nTrap: A loss of 40 mmol would fit if urinary output remained at 120 mmol, but partial conservation has already reduced it to 105 mmol.\n\nReference · Hazzard 8e, Ch. 82, p. 1268 and Aging Biomarker Consortium 2026, A framework of biomarkers for renal aging, Decline in renal tubular function."
+        "text": "\nTrap: Increasing his antihypertensive dose based on a seated systolic pressure of 132 overlooks the sudden change in sodium balance and the need to check tolerance.\n\nReference · Hazzard 8e, Ch. 82, p. 1268 and Aging Biomarker Consortium 2026, A framework of biomarkers for renal aging, Decline in renal tubular function, KDIGO 2024 CKD guideline, recommendations 3.3.2.1 and 3.4.1 and practice point 3.4.1, and NICE CG174, recommendation 1.2.2."
       }
     ],
     "content_changed": true
@@ -523613,20 +523613,20 @@
     "id": "mcq-a149a2f7332586282ef5e0d8",
     "sourceIndex": 7399,
     "kind": "practice",
-    "q": "A healthy 67-year-old woman has been accepted for kidney donation. Measured filtration is 90 mL/min per 1.73 m² with equal contributions from each kidney. Which estimate is closest to the expected average total filtration one year after donation?",
+    "q": "A 67-year-old woman considering kidney donation has measured filtration of 94 mL/min per 1.73 m². Right and left kidneys measure 10.5 and 11.4 cm, with volumes of 142 and 154 mL. Radionuclide imaging assigns 44% of filtration to the right kidney. Which finding warrants discussion as abnormal?",
     "o": [
-      "About 45 mL/min per 1.73 m²",
-      "About 54 mL/min per 1.73 m²",
-      "About 63 mL/min per 1.73 m²",
-      "About 81 mL/min per 1.73 m²"
+      "The difference in volume",
+      "The combined filtration",
+      "The functional split",
+      "The difference in length"
     ],
     "c": 2,
     "accepted": [
       2
     ],
     "t": "Hazzard",
-    "explanation": "**Compensatory hyperfiltration in the remaining kidney limits the average net reduction to about 30%. From a starting rate of 90, the expected rate is therefore close to 63 mL/min per 1.73 m².**\n\n**A. About 45 mL/min per 1.73 m².** Removing one of two equally functioning kidneys removes about half the initial renal mass. The surviving nephrons increase filtration during adaptation.\n**B. About 54 mL/min per 1.73 m².** This corresponds to a decline near the upper end of the usual 25% to 40% range. The average reduction is closer to 30%.\n**C. About 63 mL/min per 1.73 m².** This reflects a net reduction of about 30% after adaptation. A donor starting at 90 generally retains at least 60 mL/min per 1.73 m² after a year.\n**D. About 81 mL/min per 1.73 m².** This value implies a reduction much smaller than the usual 25% to 40% decline after donation.\n\nTrap: About 45 mL/min per 1.73 m² reflects the original contribution of one kidney, but it ignores the compensatory rise in filtration.\n\nReference · Hazzard 8e, Ch. 82, pp. 1274–1275 and Kidney Disease: Improving Global Outcomes guideline on living kidney donors 2017, GFR after Kidney Donation.",
-    "ref": "Hazzard 8e, Ch. 82, pp. 1274–1275 and Kidney Disease: Improving Global Outcomes guideline on living kidney donors 2017, GFR after Kidney Donation",
+    "explanation": "**A contribution below 45% from one kidney implies that the other supplies more than 55%. This functional asymmetry matters when counseling a donor about the kidney she would retain.**\n\n**A. The difference in volume.** The usual volume difference suggesting asymmetry exceeds 15 mL. Here it is 12 mL.\n**B. The combined filtration.** A total filtration rate of at least 90 mL/min per 1.73 m² is acceptable on this criterion. Her total of 94 does not exclude a disparity between kidneys.\n**C. The functional split.** The split is 44% versus 56%, beyond the usual 10-point difference. If donation proceeds, the preference is to leave the better functioning kidney with the donor.\n**D. The difference in length.** A difference greater than 1.1 cm suggests asymmetry. Her kidneys differ by 0.9 cm.\n\nTrap: The difference in volume favors the left kidney, but 12 mL falls short of the usual anatomical threshold. The functional split crosses its own threshold.\n\nReference · Hazzard 8e, Ch. 82, pp. 1274–1275 and KDIGO 2017 guideline on living kidney donors, chapter 5, recommendations 5.6–5.9 and Single Kidney GFR.",
+    "ref": "Hazzard 8e, Ch. 82, pp. 1274–1275 and KDIGO 2017 guideline on living kidney donors, chapter 5, recommendations 5.6–5.9 and Single Kidney GFR",
     "images": [],
     "topic": 73,
     "law": false,
@@ -523634,46 +523634,46 @@
     "chapterTitle": "Aging of the Kidney",
     "sourceType": "Hazzard practice",
     "sourceChecked": {
-      "source": "Hazzard 8e and Kidney Disease: Improving Global Outcomes guideline on living kidney donors 2017",
-      "locator": "Ch. 82, pp. 1274–1275 and Kidney Disease: Improving Global Outcomes guideline on living kidney donors 2017, GFR after Kidney Donation",
+      "source": "Hazzard 8e and KDIGO 2017 guideline on living kidney donors",
+      "locator": "Ch. 82, pp. 1274–1275 and KDIGO 2017 guideline on living kidney donors, chapter 5, recommendations 5.6–5.9 and Single Kidney GFR",
       "outcome": "VERIFIED",
       "release": "practice-cover-29",
       "route": "practice-cover",
-      "changedAt": "2026-12-16T06:03:36+00:00"
+      "changedAt": "2026-12-16T08:40:56+00:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". About 45 mL/min per 1.73 m².** Removing one of two equally functioning kidneys removes about half the initial renal mass. The surviving nephrons increase filtration during adaptation."
+          "body": ". The difference in volume.** The usual volume difference suggesting asymmetry exceeds 15 mL. Here it is 12 mL."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". About 54 mL/min per 1.73 m².** This corresponds to a decline near the upper end of the usual 25% to 40% range. The average reduction is closer to 30%."
+          "body": ". The combined filtration.** A total filtration rate of at least 90 mL/min per 1.73 m² is acceptable on this criterion. Her total of 94 does not exclude a disparity between kidneys."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". About 63 mL/min per 1.73 m².** This reflects a net reduction of about 30% after adaptation. A donor starting at 90 generally retains at least 60 mL/min per 1.73 m² after a year."
+          "body": ". The functional split.** The split is 44% versus 56%, beyond the usual 10-point difference. If donation proceeds, the preference is to leave the better functioning kidney with the donor."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". About 81 mL/min per 1.73 m².** This value implies a reduction much smaller than the usual 25% to 40% decline after donation."
+          "body": ". The difference in length.** A difference greater than 1.1 cm suggests asymmetry. Her kidneys differ by 0.9 cm."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Compensatory hyperfiltration in the remaining kidney limits the average net reduction to about 30%. From a starting rate of 90, the expected rate is therefore close to 63 mL/min per 1.73 m².**\n"
+        "text": "**A contribution below 45% from one kidney implies that the other supplies more than 55%. This functional asymmetry matters when counseling a donor about the kidney she would retain.**\n"
       },
       {
         "options": [
@@ -523696,7 +523696,7 @@
         ]
       },
       {
-        "text": "\nTrap: About 45 mL/min per 1.73 m² reflects the original contribution of one kidney, but it ignores the compensatory rise in filtration.\n\nReference · Hazzard 8e, Ch. 82, pp. 1274–1275 and Kidney Disease: Improving Global Outcomes guideline on living kidney donors 2017, GFR after Kidney Donation."
+        "text": "\nTrap: The difference in volume favors the left kidney, but 12 mL falls short of the usual anatomical threshold. The functional split crosses its own threshold.\n\nReference · Hazzard 8e, Ch. 82, pp. 1274–1275 and KDIGO 2017 guideline on living kidney donors, chapter 5, recommendations 5.6–5.9 and Single Kidney GFR."
       }
     ],
     "content_changed": true
@@ -523797,20 +523797,20 @@
     "id": "mcq-fcb652262bab4eae401aaf35",
     "sourceIndex": 7401,
     "kind": "practice",
-    "q": "A 74-year-old man has scattered globally scarred glomeruli on biopsy. The number of functioning nephrons has fallen more than whole-kidney filtration. Which accompanying finding best supports adaptation to a higher filtered load per surviving nephron?",
+    "q": "A 74-year-old with nephrosclerosis has stable filtration of 31 mL/min per 1.73 m². Urine albumin to creatinine ratios remain near 650 mg/g without hematuria. Potassium of 5.4 mmol/L normalizes on repeat testing. Hypertension persists despite four appropriately dosed agents and verified adherence. Which finding independently warrants nephrology referral?",
     "o": [
-      "Basement membrane thickening",
-      "Interstitial fibrous expansion",
-      "Mesangial matrix expansion",
-      "Proximal tubular enlargement"
+      "The amount of albuminuria",
+      "The potassium measurements",
+      "The current filtration rate",
+      "The response to treatment"
     ],
     "c": 3,
     "accepted": [
       3
     ],
     "t": "Hazzard",
-    "explanation": "**Surviving nephrons enlarge as they take on more filtration. Tubular enlargement occurs chiefly in the proximal convoluted segments of functioning units.**\n\n**A. Basement membrane thickening.** Glomerular basement membranes can thicken with age alongside sclerosis. This is a structural change in the filtration barrier.\n**B. Interstitial fibrous expansion.** Interstitial fibrosis accompanies nephron loss. It represents replacement of lost tissue by connective tissue.\n**C. Mesangial matrix expansion.** More mesangial matrix can accompany ordinary aging. This finding need not reflect the higher workload of surviving nephrons.\n**D. Proximal tubular enlargement.** The tubules of surviving nephrons enlarge to accommodate the increased workload. This growth is most prominent in their proximal segments.\n\nTrap: Mesangial matrix expansion may accompany larger glomeruli, but proximal tubular growth directly reflects the adaptation of functioning units.\n\nReference · Hazzard 8e, Ch. 82, pp. 1268, 1272, 1274 and Aging Biomarker Consortium 2026, A framework of biomarkers for renal aging, Decline in nephron number and compensatory hypertrophy.",
-    "ref": "Hazzard 8e, Ch. 82, pp. 1268, 1272, 1274 and Aging Biomarker Consortium 2026, A framework of biomarkers for renal aging, Decline in nephron number and compensatory hypertrophy",
+    "explanation": "**Hypertension refractory to at least four agents warrants specialist kidney care. The referral criterion applies even while filtration remains above 30 mL/min per 1.73 m².**\n\n**A. The amount of albuminuria.** Persistent values above 700 mg/g qualify on their own. A ratio of 650 mg/g would meet the combined criterion if hematuria were present.\n**B. The potassium measurements.** Persistent potassium abnormalities warrant referral. The repeat result was normal, so the isolated elevation does not meet this criterion.\n**C. The current filtration rate.** The referral threshold based on filtration alone is below 30 mL/min per 1.73 m². His stable value is 31.\n**D. The response to treatment.** Blood pressure remains uncontrolled on four drugs despite confirmed adherence. That meets the treatment resistance criterion for referral.\n\nTrap: The amount of albuminuria exceeds 300 mg/g, but that lower referral threshold requires accompanying hematuria, which is absent here.\n\nReference · Hazzard 8e, Ch. 82, pp. 1272, 1275 and KDIGO 2024 guideline on chronic kidney disease, practice point 5.1.1 and Figure 48.",
+    "ref": "Hazzard 8e, Ch. 82, pp. 1272, 1275 and KDIGO 2024 guideline on chronic kidney disease, practice point 5.1.1 and Figure 48",
     "images": [],
     "topic": 73,
     "law": false,
@@ -523818,46 +523818,46 @@
     "chapterTitle": "Aging of the Kidney",
     "sourceType": "Hazzard practice",
     "sourceChecked": {
-      "source": "Hazzard 8e and Aging Biomarker Consortium 2026",
-      "locator": "Ch. 82, pp. 1268, 1272, 1274 and Aging Biomarker Consortium 2026, A framework of biomarkers for renal aging, Decline in nephron number and compensatory hypertrophy",
+      "source": "Hazzard 8e and KDIGO 2024 guideline on chronic kidney disease",
+      "locator": "Ch. 82, pp. 1272, 1275 and KDIGO 2024 guideline on chronic kidney disease, practice point 5.1.1 and Figure 48",
       "outcome": "VERIFIED",
       "release": "practice-cover-29",
       "route": "practice-cover",
-      "changedAt": "2026-12-16T06:03:36+00:00"
+      "changedAt": "2026-12-16T08:40:56+00:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Basement membrane thickening.** Glomerular basement membranes can thicken with age alongside sclerosis. This is a structural change in the filtration barrier."
+          "body": ". The amount of albuminuria.** Persistent values above 700 mg/g qualify on their own. A ratio of 650 mg/g would meet the combined criterion if hematuria were present."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Interstitial fibrous expansion.** Interstitial fibrosis accompanies nephron loss. It represents replacement of lost tissue by connective tissue."
+          "body": ". The potassium measurements.** Persistent potassium abnormalities warrant referral. The repeat result was normal, so the isolated elevation does not meet this criterion."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Mesangial matrix expansion.** More mesangial matrix can accompany ordinary aging. This finding need not reflect the higher workload of surviving nephrons."
+          "body": ". The current filtration rate.** The referral threshold based on filtration alone is below 30 mL/min per 1.73 m². His stable value is 31."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Proximal tubular enlargement.** The tubules of surviving nephrons enlarge to accommodate the increased workload. This growth is most prominent in their proximal segments."
+          "body": ". The response to treatment.** Blood pressure remains uncontrolled on four drugs despite confirmed adherence. That meets the treatment resistance criterion for referral."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Surviving nephrons enlarge as they take on more filtration. Tubular enlargement occurs chiefly in the proximal convoluted segments of functioning units.**\n"
+        "text": "**Hypertension refractory to at least four agents warrants specialist kidney care. The referral criterion applies even while filtration remains above 30 mL/min per 1.73 m².**\n"
       },
       {
         "options": [
@@ -523880,7 +523880,7 @@
         ]
       },
       {
-        "text": "\nTrap: Mesangial matrix expansion may accompany larger glomeruli, but proximal tubular growth directly reflects the adaptation of functioning units.\n\nReference · Hazzard 8e, Ch. 82, pp. 1268, 1272, 1274 and Aging Biomarker Consortium 2026, A framework of biomarkers for renal aging, Decline in nephron number and compensatory hypertrophy."
+        "text": "\nTrap: The amount of albuminuria exceeds 300 mg/g, but that lower referral threshold requires accompanying hematuria, which is absent here.\n\nReference · Hazzard 8e, Ch. 82, pp. 1272, 1275 and KDIGO 2024 guideline on chronic kidney disease, practice point 5.1.1 and Figure 48."
       }
     ],
     "content_changed": true
@@ -576057,20 +576057,20 @@
     "id": "mcq-585dce5f558f15f19ec19ad6",
     "sourceIndex": 12423,
     "kind": "practice",
-    "q": "Six weeks after a stroke a 78-year-old develops shoulder pain and swelling of the affected hand. Radiographs show no fracture. Light touch over the fingers is painful and the hand is warmer than its counterpart. Which diagnosis should the rehabilitation team investigate first?",
+    "q": "Six weeks after stroke, a 78-year-old reports persistent disproportionate hand pain, intermittent redness and difficulty making a fist. Today the affected hand shows edema, increased sweating and exaggerated pain on pinprick. Color, temperature and movement are normal. How many distinct sign categories support complex regional pain syndrome on examination?",
     "o": [
-      "Flexor spasticity of the hand",
-      "Dependent edema from immobility",
-      "Complex regional pain syndrome",
-      "Shoulder joint subluxation"
+      "One category",
+      "Three categories",
+      "Two categories",
+      "Four categories"
     ],
     "c": 2,
     "accepted": [
       2
     ],
     "t": "Hazzard",
-    "explanation": "**Suspect complex regional pain syndrome. Pain with light touch and asymmetric warmth accompanying edema warrant early specialist assessment after stroke.**\n\n**A. Flexor spasticity of the hand.** Increased tone can limit passive movement and make hand care painful. The temperature difference and pain at light touch suggest a broader process.\n**B. Dependent edema from immobility.** Limited movement can produce hand swelling after stroke. Simple dependent edema would poorly explain the abnormal sensitivity to light touch.\n**C. Complex regional pain syndrome.** Abnormal sensory responses with vasomotor change and swelling suggest a regional pain disorder. Prompt assessment matters because early treatment can reduce pain and edema.\n**D. Shoulder joint subluxation.** Loss of shoulder support can cause pain during handling of a weak arm. It does not account for distal warmth and painful skin sensitivity.\n\nTrap: Dependent edema from immobility is common in a weak arm. The painful response to touch and the side-to-side temperature difference are reasons to investigate further.\n\nReference · Hazzard 8e, Ch. 55, p. 831 and Canadian Stroke Best Practice Recommendations 2025, Rehabilitation and Recovery, Part Two, sections 2.4–2.5.",
-    "ref": "Hazzard 8e, Ch. 55, p. 831 and Canadian Stroke Best Practice Recommendations 2025, Rehabilitation and Recovery, Part Two, sections 2.4–2.5",
+    "explanation": "**The examination shows signs in 2 categories. Pinprick hyperalgesia counts as sensory, while edema and increased sweating share the same category.**\n\n**A. One category.** Swelling and sweating changes belong together, but this count overlooks the separate sensory abnormality elicited by pinprick.\n**B. Three categories.** Visible redness today would add a vasomotor sign. The patient reports episodes of redness, but the examiner finds normal color and temperature.\n**C. Two categories.** The exaggerated pinprick response establishes a sensory sign. Edema and increased sweating together supply the second category.\n**D. Four categories.** This would require objective vasomotor and motor or trophic findings as well. Neither the reported redness nor the difficulty closing the hand is evident today.\n\nTrap: Counting edema and increased sweating separately gives three categories. They belong to the same group even when the examiner observes both.\n\nReference · Hazzard 8e, Ch. 55, p. 831 and Canadian Stroke Best Practice Recommendations 2025, Rehabilitation and Recovery, Part Two, section 2.5, PDF p. 26, and Harden et al., Pain 2010, Appendix II, Budapest clinical diagnostic criteria.",
+    "ref": "Hazzard 8e, Ch. 55, p. 831 and Canadian Stroke Best Practice Recommendations 2025, Rehabilitation and Recovery, Part Two, section 2.5, PDF p. 26, and Harden et al., Pain 2010, Appendix II, Budapest clinical diagnostic criteria",
     "images": [],
     "topic": 36,
     "law": false,
@@ -576079,7 +576079,7 @@
     "sourceType": "Hazzard practice",
     "sourceChecked": {
       "source": "Hazzard 8e and Canadian Stroke Best Practice Recommendations 2025",
-      "locator": "Ch. 55, p. 831 and Canadian Stroke Best Practice Recommendations 2025, Rehabilitation and Recovery, Part Two, sections 2.4–2.5",
+      "locator": "Ch. 55, p. 831 and Canadian Stroke Best Practice Recommendations 2025, Rehabilitation and Recovery, Part Two, section 2.5, PDF p. 26, and Harden et al., Pain 2010, Appendix II, Budapest clinical diagnostic criteria",
       "outcome": "VERIFIED"
     },
     "optionRationales": [
@@ -576087,34 +576087,34 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Flexor spasticity of the hand.** Increased tone can limit passive movement and make hand care painful. The temperature difference and pain at light touch suggest a broader process."
+          "body": ". One category.** Swelling and sweating changes belong together, but this count overlooks the separate sensory abnormality elicited by pinprick."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Dependent edema from immobility.** Limited movement can produce hand swelling after stroke. Simple dependent edema would poorly explain the abnormal sensitivity to light touch."
+          "body": ". Three categories.** Visible redness today would add a vasomotor sign. The patient reports episodes of redness, but the examiner finds normal color and temperature."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Complex regional pain syndrome.** Abnormal sensory responses with vasomotor change and swelling suggest a regional pain disorder. Prompt assessment matters because early treatment can reduce pain and edema."
+          "body": ". Two categories.** The exaggerated pinprick response establishes a sensory sign. Edema and increased sweating together supply the second category."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Shoulder joint subluxation.** Loss of shoulder support can cause pain during handling of a weak arm. It does not account for distal warmth and painful skin sensitivity."
+          "body": ". Four categories.** This would require objective vasomotor and motor or trophic findings as well. Neither the reported redness nor the difficulty closing the hand is evident today."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Suspect complex regional pain syndrome. Pain with light touch and asymmetric warmth accompanying edema warrant early specialist assessment after stroke.**\n"
+        "text": "**The examination shows signs in 2 categories. Pinprick hyperalgesia counts as sensory, while edema and increased sweating share the same category.**\n"
       },
       {
         "options": [
@@ -576137,7 +576137,7 @@
         ]
       },
       {
-        "text": "\nTrap: Dependent edema from immobility is common in a weak arm. The painful response to touch and the side-to-side temperature difference are reasons to investigate further.\n\nReference · Hazzard 8e, Ch. 55, p. 831 and Canadian Stroke Best Practice Recommendations 2025, Rehabilitation and Recovery, Part Two, sections 2.4–2.5."
+        "text": "\nTrap: Counting edema and increased sweating separately gives three categories. They belong to the same group even when the examiner observes both.\n\nReference · Hazzard 8e, Ch. 55, p. 831 and Canadian Stroke Best Practice Recommendations 2025, Rehabilitation and Recovery, Part Two, section 2.5, PDF p. 26, and Harden et al., Pain 2010, Appendix II, Budapest clinical diagnostic criteria."
       }
     ]
   }
