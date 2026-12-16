@@ -105473,8 +105473,8 @@
       "change": "bb9e4f7bf535d2012181942ff822b63e359afb9283fb6f5dd3f3cef9fd9d4257"
     },
     "question/mcq-88c4378e0c63d9e3a8f15e19": {
-      "issue": "rewrite-4/drug-parkinsonism-recall",
-      "change": "03ec8260e65fb9612c9ba67ccfd236d457e1f63f6dfca40fd2218a6f8a21e361"
+      "issue": "V805-SWEEP-O-01",
+      "change": "a0fc064fcf6636054b060fb8a3d637648804c7e774233c3d1f4d07481ac07bdd"
     },
     "question/mcq-8935bc64881038952dbb8e30": {
       "change": "999e207c8e8e3d56ec9b01bf46e0db8128b2f89f7d6a89fa273611ff33920d1e",
@@ -105513,8 +105513,8 @@
       "issue": "depth-w5#51"
     },
     "question/mcq-9345f465e67567b17b3cfd29": {
-      "issue": "rewrite-4/taper-schedule-recall",
-      "change": "58d9a7f11db7c1cd01f2bb491cd945a5723ff890f27769154867dd92eac768b4"
+      "issue": "V805-SWEEP-O-01",
+      "change": "895d5624ec85a34d0e567528fcc472c244710f9577d371e1517b0a8816ff3451"
     },
     "question/mcq-93ad66707395c98cc6dc232c": {
       "change": "3b1479644bde13d6c19cb865addad7e2ae363392035e35d3c4994073ef171635",
@@ -105573,8 +105573,8 @@
       "issue": "explain-q3#5"
     },
     "question/mcq-a8403df7df9a19dbc977135a": {
-      "issue": "rewrite-4/methylphenidate-safety",
-      "change": "46aaf67d95b4109a8ef4e9b6fe4dd849fb8150727c2a20f4f85848212d57db64"
+      "issue": "V805-SWEEP-O-01",
+      "change": "5719f5a31e86e310a8ffa27c2e684a6f0b9f8e8ef7bf5f545a888b8ad598d3b1"
     },
     "question/mcq-aa7281edda3f5115f5e9031d": {
       "change": "415388223e417c1b9e1a788596edf82187aa42446dfd2741eb4fd54a824b2220",
@@ -106661,8 +106661,8 @@
       "change": "e8f17095f3508915df12c40583d83389c0ed02789598452ad5fe7ca8cd8335e4"
     },
     "question/mcq-e4b0d8550c98df03a4de5b37": {
-      "issue": "rewrite-5/hearing-care",
-      "change": "a148742401a1c6b7ddc8686f806a14b891d9f9fe60d92c1781e6d960465486c9"
+      "issue": "V805-SWEEP-O-01",
+      "change": "ac50baecc72023880b21b5c6bf2d3cf9003c924562243151600b0829fd87c0d2"
     },
     "question/mcq-e6d203726e35c79503309607": {
       "change": "53f2edd58c8096de7f22a9dc9b492772f2d3364e310b444050f65059b717930b",
@@ -112325,8 +112325,8 @@
       "issue": "depth-w13#28"
     },
     "question/mcq-36258ead3f0abd7bfd8d5f68": {
-      "issue": "rewrite-4/diagnostic-impact-of-falls",
-      "change": "2b917c29d55bc8ca04989c2e43c56bb43f88c8171fba1b7744eb2648f7516cb2"
+      "issue": "V805-SWEEP-O-01",
+      "change": "6e12af7a898e6d5f5f70ad90de136a845891e85abc1ed192764d9d3b46f575ce"
     },
     "question/mcq-367e30a2ed9b80657da3ed48": {
       "change": "657be6edab3c6c3dd38a1795699ca67fc6bbaa8e4709627d6c7bd15bce4873aa",
@@ -112653,8 +112653,8 @@
       "issue": "depth-w14#58"
     },
     "question/mcq-f112528238099ce7ce5e3a44": {
-      "issue": "rewrite-4/scan-specificity-cue",
-      "change": "5ca6c007043a0df0ebd009b20eed375cbeabbeef7386355cc3f9fd1707fe7490"
+      "issue": "V805-SWEEP-O-01",
+      "change": "76a3eca79c1b134b54b4e3a4a9353b4ac7c81300b82b9a3535d7e016518a04cd"
     },
     "question/mcq-f36a867b1cc82a728769c382": {
       "change": "d9281850ed12d2ff05023cbfcdd6d25c41c647fb6a0dac7279f652ae089fd858",
@@ -112793,8 +112793,8 @@
       "issue": "depth-w15#31"
     },
     "question/mcq-bce087569d68f1d5a050d953": {
-      "issue": "rewrite-4/premotor-stage-recall",
-      "change": "40a55b2e4a7b13fbce9968bdd605b4e2f2d69ac099c516285afe57e49c45560e"
+      "issue": "V805-SWEEP-O-01",
+      "change": "850a1d19fc4e966694690dd263bd22511f57870f728045fb8ddd0d07ea55d4d8"
     },
     "question/mcq-c35a61d0a99e0341824cca5c": {
       "change": "965e48985a786eb4b394822e1b2cad9fcf1cd24c9a23d2f9b632bc8a87afeb05",
@@ -113473,8 +113473,8 @@
       "issue": "depth-w20#31"
     },
     "question/mcq-75197ece65eb85212a855619": {
-      "issue": "rewrite-4/clozapine-monitoring-minutiae",
-      "change": "3eb71d8d89535f72859460d805def4a7f62d1473926e6a88fd4e2dd8a8b3d5c3"
+      "issue": "V805-SWEEP-O-01",
+      "change": "47e78b70347b2e401cc8562693082b0d78e9f6842c5f9c4910e07f0890ebed37"
     },
     "question/mcq-783cfde2e8c48a3d0c2ff919": {
       "issue": "rewrite-16/residual-sinus-rate",
@@ -114061,20 +114061,20 @@
       "change": "7e1ad8c7cc1ceeb0978182c58b0ca32f248c91a83dae894ed4fb7e3a9777c0b0"
     },
     "question/mcq-05ab1b928c4a878b4b1e41f6": {
-      "issue": "rewrite-5/sleep-guidance-update",
-      "change": "dd70e6df4fd917accf447d4601cf6b13238ab3bf2412eefce130b8c448f2b3da"
+      "issue": "V805-SWEEP-O-01",
+      "change": "6768afec17987d60a4b98dbb6f3ac8f6f468b885d911307fddc393b9fbbdbd6b"
     },
     "question/mcq-06f30c939a733cf53bdaa2b1": {
       "issue": "rewrite-4/mutation-clause-cue",
       "change": "f0b37f79ef110e4ab5a57816e7691311723404f50ab6f6d184de0d2176d9670d"
     },
     "question/mcq-07e47cfa5ea92afee35500ce": {
-      "issue": "rewrite-4/hypoactive-giveaway",
-      "change": "3741ecf7e36cfe738f99c01567ac563960808c526fb0c9e8c741a79856d86cf5"
+      "issue": "V805-SWEEP-O-01",
+      "change": "e6d460e52ab93befb937bb1b7bab1058ce4f4fb09eb197daefdbdf748ed637dc"
     },
     "question/mcq-0fab0a62ed2d40cd490ed1da": {
-      "issue": "rewrite-4/instrument-choice",
-      "change": "9a376dad7c924f1179467417fa4a5bfd81ff7185ab405e96a267e9a66e4a16c7"
+      "issue": "V805-SWEEP-O-01",
+      "change": "398b866b8182ae89e82e49557ebb34644190e50970beaa01ef0ac4365c8b312e"
     },
     "question/mcq-1024c2144bd4a147b802716b": {
       "issue": "rewrite-6/target-engagement",
@@ -114137,8 +114137,8 @@
       "change": "ff37214c5ffc295588a4a846c839b5ec5506ff0182e03a4db490ebca8b9591ab"
     },
     "question/mcq-44460bf756cebb943172c145": {
-      "issue": "rewrite-4/proxy-medical-scope",
-      "change": "7fed8bb612e2d8a242e91db5eb711c7e6d7ed4c2c332c8ecf0b9487828d91b02"
+      "issue": "V805-SWEEP-O-01",
+      "change": "f53961fd25c7910da80f1d00a6df72ea577622a6af349a70891b6f3222bb6a56"
     },
     "question/mcq-45faa3f3aed45862274c9663": {
       "issue": "rewrite-4/clinical-phenotype",
@@ -114173,8 +114173,8 @@
       "change": "4683caa7fa96bea2c08f9a6512849d5cd60be469814b7e2f106823bd14c067da"
     },
     "question/mcq-542eb20ceaf650cfd003d162": {
-      "issue": "rewrite-4/antipsychotic-outcome-recall",
-      "change": "47bf0519b200f0f46422758452a34cc5b6de9575da43c650657c6216b7c7e78b"
+      "issue": "V805-SWEEP-O-01",
+      "change": "988ef78add4f0dbe0a3385e81e3339a98dff75581ab417bf6f10083897066620"
     },
     "question/mcq-5668992c9f4a4271fe188616": {
       "issue": "rewrite-5/amyloid-distribution-recall",
@@ -114237,8 +114237,8 @@
       "change": "6a67d3e573e60c066ad50ba6ddfac9df036419c00ee9461641a4795b59f4a8bd"
     },
     "question/mcq-79ebe6600cedbb9346542170": {
-      "issue": "rewrite-4/autonomic-assessment",
-      "change": "aa2d77bbad69c606707eb577d1b921b4d36f6b25d79268f0d16861f69608994f"
+      "issue": "V805-SWEEP-O-01",
+      "change": "87b24ff921a957e3beded8879b5f618f535e21fcc65fddcf9b4013f5f66eb16a"
     },
     "question/mcq-7c82a270f6c106f4b2a35abf": {
       "issue": "rewrite-5/asymptomatic-amyloid-cue",
@@ -114249,8 +114249,8 @@
       "change": "ad47335e9bf016429e9df6a4118f4213ac2fc81dbae23a8ce3c6a64de573ece9"
     },
     "question/mcq-817fa9806edbdabac94edf80": {
-      "issue": "rewrite-5/mentation-list",
-      "change": "12325bd4892f1dff0aa6dfadde57c412944770f9ffb956c0cf9cf6de11a7c6c0"
+      "issue": "V805-SWEEP-O-01",
+      "change": "86ffb468d134e5c39c8c962cbc108dff37b0835a6c64c314f20fe619d574346b"
     },
     "question/mcq-8a3825f7c6be4db044c87b0f": {
       "issue": "rewrite-6/pneumonia-escalation",
@@ -114273,12 +114273,12 @@
       "change": "3914314cc40e2b28e67723027f2a9991f014ca607569b4ebc5f0096f5aeb2c28"
     },
     "question/mcq-974196f3bcdd34eefee5e9fb": {
-      "issue": "rewrite-4/eye-movement-technique",
-      "change": "0d0fb59fc12d02f7a6c76aebd2aaacf72352b3215583aec5d318161cf771432c"
+      "issue": "V805-SWEEP-O-01",
+      "change": "2dfd50f612ea9b500888592ca8cb9d9329fd0ba6d8b313d2cac0efe31b846d07"
     },
     "question/mcq-97713193f33861de8e07c13f": {
-      "issue": "rewrite-4/home-needs-study-recall",
-      "change": "7ae6cef1f3bb51a1678e48c61c3321bee4391e0e42306f5c501773ada41cc218"
+      "issue": "V805-SWEEP-O-01",
+      "change": "f572a2c9be008041c4a3dac4d58bb0bbfbd320d94205b47125368350f66f9924"
     },
     "question/mcq-9bac631a9bb0795f3a41ddcd": {
       "issue": "rewrite-5/exam-case-focus",
@@ -114293,20 +114293,20 @@
       "change": "3700799169095144e03e37bb7d58529192ac15bf8018a31bae6d16fe855306f4"
     },
     "question/mcq-a3cf84964cfc7f4f08f0426f": {
-      "issue": "rewrite-4/depression-screen-general",
-      "change": "8d8c4944aa1db9789d23cf476d546f5f1b8baf3abcc23262b51e1a714d5b95f1"
+      "issue": "V805-SWEEP-O-01",
+      "change": "e24c0f93b312bf91848a0612a8f866685a448ce072f2cf92f3a7487f17016d3e"
     },
     "question/mcq-a64c0e3f89d10e437b79fca0": {
-      "issue": "rewrite-4/support-scope",
-      "change": "63d691911d11d7d0d62104dd1b33e1becb0c76fec22f03fa999d1673b2ca695f"
+      "issue": "V805-SWEEP-O-01",
+      "change": "ec3fc7588bcdb697e0760a38169c99a5ae18ba5cf2c02ba178429b08d95ba8a4"
     },
     "question/mcq-ab90ebe37b728aa48236aac2": {
       "issue": "rewrite-6/hemorrhage-course",
       "change": "a67c592bdcc330a9eb9dc05ac80827c45bfab8805896cbe20530043acd09235b"
     },
     "question/mcq-af65114b1a5bad5efb987a9d": {
-      "issue": "rewrite-4/ssri-dose-giveaway",
-      "change": "6a28bc6c395bd302289064a797b54dbf15d2c3489891da49caebdce93ad46734"
+      "issue": "V805-SWEEP-O-01",
+      "change": "12ef6376177d0c3d9b0bcaa0b6a456b79ecc8181ae64064c3457ca1fe5bc053b"
     },
     "question/mcq-b46dee1b712ef7233b180dfd": {
       "issue": "rewrite-6/phenotype-applicability",
@@ -114413,8 +114413,8 @@
       "change": "369c1b543e74eb8e9e0a3ebf15ee02f313ebe0129751204c5c6c9b270ab308aa"
     },
     "question/mcq-f1cc13450fbfa60b3cef2c3c": {
-      "issue": "rewrite-4/imaging-recall",
-      "change": "62e592df6c4ba6252e7b371bf26621c4d574cf3b585b2282a46da76fa2c64e6c"
+      "issue": "V805-SWEEP-O-01",
+      "change": "db9a4cd1230fb01f8f8bdeff2067c2437ed2b0c2fef0085e1388629cb7151a15"
     },
     "question/mcq-f40b5e9cc34157632e3a7428": {
       "issue": "rewrite-5/exam-case-focus",
@@ -114472,6 +114472,10 @@
       "issue": "rewrite-12/home-coaching",
       "change": "3100cdf093062b36f36e7411793b8a9ba1b15028d000facc728eaaae6b5d44ac"
     },
+    "question/mcq-15e02e3cff055807237358b7": {
+      "issue": "V805-SWEEP-O-01",
+      "change": "26790691ed29c5fa214b57c972a45022a90902f4877aae4262d7bf2bf13a5990"
+    },
     "question/mcq-17f3488247c30640591d893f": {
       "issue": "rewrite-11/dementia-treatment-reassessment",
       "change": "a36558c40c34718929acb202ce68a3a89e9f0471db890f8dddbcb41489115e0f"
@@ -114519,6 +114523,10 @@
     "question/mcq-25e4fe27c7b411eb023f5473": {
       "issue": "rewrite-17/functional-training-progression",
       "change": "77ec5ec02d06247bc6cfd7a46e3b86cf96a7bccf07551a5ffad178d300f96916"
+    },
+    "question/mcq-29374aa399111adecb2de4f4": {
+      "issue": "V805-SWEEP-O-01",
+      "change": "6c3b52795e2be93fca612713db5d62bfb8d0a30f20a648ec0dba1de6c14844bd"
     },
     "question/mcq-2aca85424a91e087c7a40888": {
       "issue": "rewrite-17/valve-risk-counseling",
@@ -114603,6 +114611,10 @@
     "question/mcq-58b6dd03522fd6e50c0981dd": {
       "issue": "rewrite-12/displaced-fracture-choice",
       "change": "9446e7abbd458c34f8fd76e96effabb571878e51cbaf324fc5603e6422f9c472"
+    },
+    "question/mcq-5bf9ff59c93699ce45078935": {
+      "issue": "V805-SWEEP-O-01",
+      "change": "19bc60f86f0996d67dc79272222bc3732c9e5263a7b53bc9ab06c818ef2a5329"
     },
     "question/mcq-5c015ff511f043da1fc9ffa2": {
       "issue": "rewrite-12/short-prognosis",
@@ -114732,6 +114744,10 @@
       "issue": "rewrite-900/recurrent-conduction-toxicity",
       "change": "0debd6c3fd3cf9ba8caf97ac0ba5061847c4ca3389c20c505e0c048e4653d535"
     },
+    "question/mcq-8fe4362fa229e996c0ea7164": {
+      "issue": "V805-SWEEP-O-01",
+      "change": "f8175693bc1b449b327d526886a2b7fe3a8be99552e55482dcb9dc141a12c038"
+    },
     "question/mcq-940fd3f38c80a7b8f75ad22a": {
       "issue": "rewrite-11/collaborative-care-escalation",
       "change": "007479c3b65b8a481ff2a709e1e9f356bd2dff2934289a5feeddb3b57c852e07"
@@ -114739,6 +114755,10 @@
     "question/mcq-9c439e8f401916512f613a01": {
       "issue": "rewrite-12/dynamic-instability",
       "change": "d05ae103f9db0a61f0a1b0a9e4356dd90de6cf1f6dfce21586ad500184ef7e19"
+    },
+    "question/mcq-9d9d7f8a0956c47eb1fefc54": {
+      "issue": "V805-SWEEP-O-01",
+      "change": "90ef92c81e511f7fa2a21a480bd9bb51b9d1ab34b5b814d3f8f0f0b92a8e4be0"
     },
     "question/mcq-a06f2f2499492064230c8ca0": {
       "issue": "rewrite-17/selecting-broad-screen",
@@ -114804,6 +114824,10 @@
       "issue": "rewrite-17/metabolic-goals-in-frailty",
       "change": "f5f3d0b8fa879bc2d3427f1469143aa4f0fb02f8023e9f2619ada974e2af047f"
     },
+    "question/mcq-bbf6d15c81ad4515b0692293": {
+      "issue": "V805-SWEEP-O-01",
+      "change": "154cce73872a8c19efee686f16d427e081559b9eab9f1d40d39e5bed3a1813ed"
+    },
     "question/mcq-beff9ebce0fc3f3e57355cdf": {
       "issue": "rewrite-14/crossed-brainstem-findings",
       "change": "3237a4bb5553b214bb2a8a5c0a4f5a0366820f15943b3d0271f33798cdeb5f99"
@@ -114840,6 +114864,10 @@
       "issue": "rewrite-17/cardiac-surgery-frailty-risk",
       "change": "3ce45c0ef0c9155b679be7aa152b11ee51d40062a34814a616eab3525dd7d515"
     },
+    "question/mcq-d7d36bd3a390083f34a47649": {
+      "issue": "V805-SWEEP-O-01",
+      "change": "9b7dd794769dd29948abafafa3151bf47dcadb0d5dcc97d4c64f7db1459a778e"
+    },
     "question/mcq-d8bc8ca89e3dd8c1f8871ea6": {
       "issue": "rewrite-13/health-anxiety-differential",
       "change": "b2976be0c7c2555ba91fb17449b22e4ddcf38a1d86919a105fb37e9951b3eb85"
@@ -114871,6 +114899,10 @@
     "question/mcq-eb632e618b15f7d9c30f0214": {
       "issue": "rewrite-11/early-restlessness",
       "change": "ae66389e39fca34d3d7fea8de7f8a584eb2ebc61130a41490143afe7def0c944"
+    },
+    "question/mcq-ecca9426b723e22c342da97e": {
+      "issue": "V805-SWEEP-O-01",
+      "change": "57aee6d32c926412623914bfd3926582a2bcb3005a84013445be0ac735399bae"
     },
     "question/mcq-ee71416e707d0535be5626cd": {
       "issue": "rewrite-15/orthostatic-pressure-target",
