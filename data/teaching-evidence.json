@@ -127426,23 +127426,23 @@
       "firstSix": "Depressive symptoms of poor concentration memory",
       "sha256": "6b377f601212bcfd9845c8098f88237f32926eaa6ed6e6d24bdeacdd5bf357df"
     },
-    "question/mcq-0af171c94d8cf5fc85b42dba/option/1@2ac850ac8bf90f0df14312c0fb2e01282e4cdab9f41d54360b5ed50f9f6b1149": {
+    "question/mcq-0af171c94d8cf5fc85b42dba/option/1@9a044c409345534fab2051d4f1c6e7e8cc8a5673beb7e67dbcf7c6e86b30efd1": {
+      "source": "guidelines/PMC10363282-dementia-guidelines-tables-fulltext.html",
+      "locator": "section: 17. NIMH Provisional Diagnostic Criteria for Depression of AD",
+      "firstSix": "Three or more of the following",
+      "sha256": "db322cabca5fb587f5cface1684fcac6e081236c75e62e438bf7d733c30fb6bc"
+    },
+    "question/mcq-0af171c94d8cf5fc85b42dba/option/2@2ac850ac8bf90f0df14312c0fb2e01282e4cdab9f41d54360b5ed50f9f6b1149": {
       "source": "Hazzard 8e",
       "locator": "p. 923",
       "firstSix": "Providers should rule out delirium first",
       "sha256": "a371003d7b6eeeb437ad94290c62e5eb1eab52a93e8a8b47a8bcdfc301d6fb54"
     },
-    "question/mcq-0af171c94d8cf5fc85b42dba/option/1@d702ed044a06c52d5631a4fc04acff13151877b1c2e60f1b3929546c89967c05": {
+    "question/mcq-0af171c94d8cf5fc85b42dba/option/2@d702ed044a06c52d5631a4fc04acff13151877b1c2e60f1b3929546c89967c05": {
       "source": "Hazzard 8e",
       "locator": "p. 923",
       "firstSix": "Delirium has a wide range of",
       "sha256": "a348f95ceea1bc50c1f0bb75604253e6999c0112ca3ca1f4c837dff67bd064c8"
-    },
-    "question/mcq-0af171c94d8cf5fc85b42dba/option/2@9a044c409345534fab2051d4f1c6e7e8cc8a5673beb7e67dbcf7c6e86b30efd1": {
-      "source": "guidelines/PMC10363282-dementia-guidelines-tables-fulltext.html",
-      "locator": "section: 17. NIMH Provisional Diagnostic Criteria for Depression of AD",
-      "firstSix": "Three or more of the following",
-      "sha256": "db322cabca5fb587f5cface1684fcac6e081236c75e62e438bf7d733c30fb6bc"
     },
     "question/mcq-0af171c94d8cf5fc85b42dba/option/3@6d467bf42dbd00996fcc60de36396cafc3f19e33abd2e8f627d0e911fee4371a": {
       "source": "Hazzard 8e",
@@ -127516,17 +127516,17 @@
       "firstSix": "In a recognizable clinical off-status medication",
       "sha256": "4526fe6ddb5ab94cb798d5c6bce53350d868fdbc78c25dfb9db5e0d4c8e19890"
     },
-    "question/mcq-17f09ffd3c364a6152215ab7/option/0@cf461b4c1acb8807b12e19aff0f629c368a379c9d427c0332cbbb80fa0ca8ed5": {
-      "source": "guidelines/PMC11561078-PD-cognition-guideline-2024-fulltext.xml",
-      "locator": "section: Questions to be asked when obtaining a patient’s medical history to assess affective disorders",
-      "firstSix": "In a recognizable clinical off-status medication",
-      "sha256": "4526fe6ddb5ab94cb798d5c6bce53350d868fdbc78c25dfb9db5e0d4c8e19890"
+    "question/mcq-17f09ffd3c364a6152215ab7/option/0@51102be43229ff957965c3c90ac21c67eb2396860cb9702a38bd5ae8fdc5ffe2": {
+      "source": "Hazzard 8e",
+      "locator": "p. 123",
+      "firstSix": "In patients with underlying cognitive impairment",
+      "sha256": "1b446585aa9196dafd79d485785f29a85bc84e5fc580f606770da0154e56656c"
     },
-    "question/mcq-17f09ffd3c364a6152215ab7/option/0@fe35d6142a5f10015bf1a13c2a20483049431562acf2e2787b05976cdf0de73f": {
+    "question/mcq-17f09ffd3c364a6152215ab7/option/0@ac38dfbdd7cb05f7a9cb3fb73d5313946748b16e4c3e3e6dd630881c1e1ead72": {
       "source": "guidelines/PMC11561078-PD-cognition-guideline-2024-fulltext.xml",
       "locator": "section: Questions to be asked when obtaining a patient’s medical history to assess affective disorders",
-      "firstSix": "This means that PwPD may perceive",
-      "sha256": "08761b4ef47e03ecb20dcd94933c96b566b20404e1616a336df5ed10fcf0b1ba"
+      "firstSix": "This applies in particular to the",
+      "sha256": "694468acfa410e9a18919f8dc15841e3c7abe7a07f8ff2098aade9d02bc9a709"
     },
     "question/mcq-17f09ffd3c364a6152215ab7/option/1@60dad4a860b1f2a7b54ed8fbaeb091deff9cf7e58b7d047407397adf885608a5": {
       "source": "Hazzard 8e",
@@ -127552,77 +127552,23 @@
       "firstSix": "A higher dose of levodopa may",
       "sha256": "0d6975644ab7b58071e980c5dc5d284c2aba9c6f81b444f08c7518cb28db0d29"
     },
-    "question/mcq-17f09ffd3c364a6152215ab7/option/3@51102be43229ff957965c3c90ac21c67eb2396860cb9702a38bd5ae8fdc5ffe2": {
-      "source": "Hazzard 8e",
-      "locator": "p. 123",
-      "firstSix": "In patients with underlying cognitive impairment",
-      "sha256": "1b446585aa9196dafd79d485785f29a85bc84e5fc580f606770da0154e56656c"
-    },
-    "question/mcq-17f09ffd3c364a6152215ab7/option/3@ac38dfbdd7cb05f7a9cb3fb73d5313946748b16e4c3e3e6dd630881c1e1ead72": {
+    "question/mcq-17f09ffd3c364a6152215ab7/option/3@cf461b4c1acb8807b12e19aff0f629c368a379c9d427c0332cbbb80fa0ca8ed5": {
       "source": "guidelines/PMC11561078-PD-cognition-guideline-2024-fulltext.xml",
       "locator": "section: Questions to be asked when obtaining a patient’s medical history to assess affective disorders",
-      "firstSix": "This applies in particular to the",
-      "sha256": "694468acfa410e9a18919f8dc15841e3c7abe7a07f8ff2098aade9d02bc9a709"
+      "firstSix": "In a recognizable clinical off-status medication",
+      "sha256": "4526fe6ddb5ab94cb798d5c6bce53350d868fdbc78c25dfb9db5e0d4c8e19890"
+    },
+    "question/mcq-17f09ffd3c364a6152215ab7/option/3@fe35d6142a5f10015bf1a13c2a20483049431562acf2e2787b05976cdf0de73f": {
+      "source": "guidelines/PMC11561078-PD-cognition-guideline-2024-fulltext.xml",
+      "locator": "section: Questions to be asked when obtaining a patient’s medical history to assess affective disorders",
+      "firstSix": "This means that PwPD may perceive",
+      "sha256": "08761b4ef47e03ecb20dcd94933c96b566b20404e1616a336df5ed10fcf0b1ba"
     },
     "question/mcq-17f09ffd3c364a6152215ab7/trap@4cc3a99b50f33de24fe1e4e13677a935d0c9e02a8e4d1e163c32d6760ccd852d": {
       "source": "guidelines/PMC11561078-PD-cognition-guideline-2024-fulltext.xml",
       "locator": "section: Questions to be asked when obtaining a patient’s medical history to assess affective disorders",
       "firstSix": "In a recognizable clinical off-status medication",
       "sha256": "4526fe6ddb5ab94cb798d5c6bce53350d868fdbc78c25dfb9db5e0d4c8e19890"
-    },
-    "question/mcq-1a7e15032e5248a513a9e2a4/opening@0812e0a97a448bc7cfc15b877802c9bd10a99838b85d89b4b18f1b8a3dfaccc7": {
-      "source": "guidelines/ESC-2021-heart-failure-guideline-McDonagh-fulltext.pdf",
-      "locator": "PDF p. 37",
-      "firstSix": "Provide individualized information to support self-management",
-      "sha256": "f03a3ad37ec8b5d3c411f4c0cd4681c83cb5b447f834c79269e4962ad0fd352d"
-    },
-    "question/mcq-1a7e15032e5248a513a9e2a4/opening@f7acf00f57583476fd802c039e74bf8cad03723e72c599d2130c9e7378ee8fa9": {
-      "source": "guidelines/ESC-2021-heart-failure-guideline-McDonagh-fulltext.pdf",
-      "locator": "PDF p. 37",
-      "firstSix": "Provide individualized information to support self-management",
-      "sha256": "f03a3ad37ec8b5d3c411f4c0cd4681c83cb5b447f834c79269e4962ad0fd352d"
-    },
-    "question/mcq-1a7e15032e5248a513a9e2a4/option/0@281831e217332efae5eea6e1c384bdbb0476da4be920488a82db3ce92fddbeac": {
-      "source": "guidelines/ESC-2021-heart-failure-guideline-McDonagh-fulltext.pdf",
-      "locator": "PDF p. 37",
-      "firstSix": "Provide individualized information to support self-management",
-      "sha256": "f03a3ad37ec8b5d3c411f4c0cd4681c83cb5b447f834c79269e4962ad0fd352d"
-    },
-    "question/mcq-1a7e15032e5248a513a9e2a4/option/0@f98b52a2996c7c83f4050ba85354befab2cbd2db34ebb323bc1b133ae484d765": {
-      "source": "guidelines/ESC-2021-heart-failure-guideline-McDonagh-fulltext.pdf",
-      "locator": "PDF p. 37",
-      "firstSix": "Provide individualized information to support self-management",
-      "sha256": "f03a3ad37ec8b5d3c411f4c0cd4681c83cb5b447f834c79269e4962ad0fd352d"
-    },
-    "question/mcq-1a7e15032e5248a513a9e2a4/option/1@f77db64b0c22040f630adae29cec548122fe74ccb55d55c24e027e0d618d373b": {
-      "source": "guidelines/ESC-2021-heart-failure-guideline-McDonagh-fulltext.pdf",
-      "locator": "PDF p. 37",
-      "firstSix": "Provide individualized information to support self-management",
-      "sha256": "f03a3ad37ec8b5d3c411f4c0cd4681c83cb5b447f834c79269e4962ad0fd352d"
-    },
-    "question/mcq-1a7e15032e5248a513a9e2a4/option/2@3a39d6c5784f7598ac3917ecb50a29ee0c5aac6fa17aa1869bbeae42a4436465": {
-      "source": "guidelines/ESC-2021-heart-failure-guideline-McDonagh-fulltext.pdf",
-      "locator": "PDF p. 37",
-      "firstSix": "Provide individualized information to support self-management",
-      "sha256": "f03a3ad37ec8b5d3c411f4c0cd4681c83cb5b447f834c79269e4962ad0fd352d"
-    },
-    "question/mcq-1a7e15032e5248a513a9e2a4/option/3@2aafd2aff0fc753775a29d3c27257961e02282685d1470dc75c722508a950d68": {
-      "source": "guidelines/ESC-2021-heart-failure-guideline-McDonagh-fulltext.pdf",
-      "locator": "PDF p. 37",
-      "firstSix": "Provide individualized information to support self-management",
-      "sha256": "f03a3ad37ec8b5d3c411f4c0cd4681c83cb5b447f834c79269e4962ad0fd352d"
-    },
-    "question/mcq-1a7e15032e5248a513a9e2a4/option/3@d0da2e69a733db9f6c1861fb2a59140c237c340691b68311dd46c38456960cb8": {
-      "source": "guidelines/ESC-2021-heart-failure-guideline-McDonagh-fulltext.pdf",
-      "locator": "PDF p. 37",
-      "firstSix": "Provide individualized information to support self-management",
-      "sha256": "f03a3ad37ec8b5d3c411f4c0cd4681c83cb5b447f834c79269e4962ad0fd352d"
-    },
-    "question/mcq-1a7e15032e5248a513a9e2a4/trap@fc30322282f16d308ddccbbe12a443924432ec5cd108a5ab994bd7cc1d8add24": {
-      "source": "guidelines/ESC-2021-heart-failure-guideline-McDonagh-fulltext.pdf",
-      "locator": "PDF p. 37",
-      "firstSix": "Provide individualized information to support self-management",
-      "sha256": "f03a3ad37ec8b5d3c411f4c0cd4681c83cb5b447f834c79269e4962ad0fd352d"
     },
     "question/mcq-1fb3a71cd2f59f040167dcde/opening@7e4576c894502ec34293f443d09da1bc0f369b601ec4f13fa914451d08231a16": {
       "source": "guidelines/Canadian-Stroke-Rehabilitation-2025-part2.pdf",
@@ -128206,23 +128152,23 @@
       "firstSix": "Medications should be used only if",
       "sha256": "a342a913a02b886bd7d978e2e9e47b2cfd1a4f548e50ed4656c5f38cab3845ce"
     },
-    "question/mcq-5c015ff511f043da1fc9ffa2/option/1@54f02a1ca012ba3c53051a720c29b50d37f8585a0e95ff9be2a01b1266423449": {
-      "source": "guidelines/PMC12478568-AGS-Beers-2023-fulltext.txt",
-      "locator": "section: TABLE 2",
-      "firstSix": "Avoid Moderate Strong Non-selective peripheral alpha-1",
-      "sha256": "60f1a1b10efa90bb1569785c8bea6e9792a6941a1990b8cd3bed328c94370376"
-    },
-    "question/mcq-5c015ff511f043da1fc9ffa2/option/2@516e4f78b9f71b4143342fdcd5550612f8edf0b499a19d4d31c81d5450028241": {
+    "question/mcq-5c015ff511f043da1fc9ffa2/option/1@516e4f78b9f71b4143342fdcd5550612f8edf0b499a19d4d31c81d5450028241": {
       "source": "Hazzard 8e",
       "locator": "p. 1140",
       "firstSix": "Long-term benefits from β-blockers include management",
       "sha256": "95abe455021269c8547422e4ee377414a5bfefd17410d41db857acc62cf50296"
     },
-    "question/mcq-5c015ff511f043da1fc9ffa2/option/2@e17744e5bcd2d1cbe27d15c5b399be26cdaddccf46b4ad4c979c6a7737246633": {
+    "question/mcq-5c015ff511f043da1fc9ffa2/option/1@e17744e5bcd2d1cbe27d15c5b399be26cdaddccf46b4ad4c979c6a7737246633": {
       "source": "guidelines/OMahony-2023-STOPP-START-v3-Appendix1-criteria-ESM1.pdf",
       "locator": "PDF p. 1",
       "firstSix": "Ventricular rate-limiting drugs i.e beta blocker",
       "sha256": "501e426bc9e776a539581439c1f783368f928c808d4eb84822667448805e8c3b"
+    },
+    "question/mcq-5c015ff511f043da1fc9ffa2/option/2@54f02a1ca012ba3c53051a720c29b50d37f8585a0e95ff9be2a01b1266423449": {
+      "source": "guidelines/PMC12478568-AGS-Beers-2023-fulltext.txt",
+      "locator": "section: TABLE 2",
+      "firstSix": "Avoid Moderate Strong Non-selective peripheral alpha-1",
+      "sha256": "60f1a1b10efa90bb1569785c8bea6e9792a6941a1990b8cd3bed328c94370376"
     },
     "question/mcq-5c015ff511f043da1fc9ffa2/option/3@144d6db38741103e0ace3aba5ba960497595c18979d8d34a757971536936524d": {
       "source": "Hazzard 8e",
@@ -128535,66 +128481,6 @@
       "locator": "section: Recommendation 5",
       "firstSix": "It was also deemed important to",
       "sha256": "84d48949fc3cda2c4020c10676156d613b938d3bfb54598991edca2c53829e05"
-    },
-    "question/mcq-84400a2f0127124768d2d946/opening@3b34794391a0cda90a0f896d4e0b6fbc56bf25d2046bd7138f4d54e102a93234": {
-      "source": "Hazzard 8e",
-      "locator": "p. 373",
-      "firstSix": "When an older adult has lost",
-      "sha256": "c05a25cdc395c70cebb2ca061f8b808317ec295852a5806e05da521c8ac0a235"
-    },
-    "question/mcq-84400a2f0127124768d2d946/opening@d3692ecf28f975d61e16a03a961e70b057dd713ad8e0e5311794747133d8e276": {
-      "source": "Hazzard 8e",
-      "locator": "p. 373",
-      "firstSix": "When an older adult has lost",
-      "sha256": "c05a25cdc395c70cebb2ca061f8b808317ec295852a5806e05da521c8ac0a235"
-    },
-    "question/mcq-84400a2f0127124768d2d946/option/0@c863937bbfd0eba451a1497447f7daf4bf8c73b3aa3d3c4ea075b281d2e9c75b": {
-      "source": "Hazzard 8e",
-      "locator": "p. 424",
-      "firstSix": "Weight loss of 5 or more",
-      "sha256": "fe10780934a219e13c9b56a8a6e1dde75d3ea6abc36e303ebf246dfc0718f26d"
-    },
-    "question/mcq-84400a2f0127124768d2d946/option/0@d919072220dd5e34cc658b5e7a245fb7d3b477c8847c02369ee6bb3aa1bcf514": {
-      "source": "Hazzard 8e",
-      "locator": "p. 373",
-      "firstSix": "When an older adult has lost",
-      "sha256": "c05a25cdc395c70cebb2ca061f8b808317ec295852a5806e05da521c8ac0a235"
-    },
-    "question/mcq-84400a2f0127124768d2d946/option/1@7770bd6b8a0c1accec3c41a886b61002544817b2e0e9d64518f7a9180e91c26c": {
-      "source": "Hazzard 8e",
-      "locator": "p. 373",
-      "firstSix": "When an older adult has lost",
-      "sha256": "c05a25cdc395c70cebb2ca061f8b808317ec295852a5806e05da521c8ac0a235"
-    },
-    "question/mcq-84400a2f0127124768d2d946/option/1@79437b668c7d37164e4223f9ebd4dc873d0adb68cabe6cd9ca46c90df8eb3c4c": {
-      "source": "guidelines/PubMed-31641726-Dent-2019-ICFSR-physical-frailty-guidelines-abstract.txt",
-      "locator": "section: METHODS",
-      "firstSix": "First-line therapy for the management of",
-      "sha256": "992f6d8e3afc51503f03ceda10916697c912b151f25d86c2249c7a29713bad3c"
-    },
-    "question/mcq-84400a2f0127124768d2d946/option/2@290ecda47659ef9e44d1e656ed22ca7b58ec1862d5d01a0c86e2b76bdc002a71": {
-      "source": "Hazzard 8e",
-      "locator": "p. 373",
-      "firstSix": "Weight and muscle mass Weight loss",
-      "sha256": "4db05635c53319268693716a29c0ed5df722d7a5f08e75e58c2e4b73a1989c30"
-    },
-    "question/mcq-84400a2f0127124768d2d946/option/2@d2796d2960405621ca8c31b3e5e2ae7b87586672831198098b96b85e90657797": {
-      "source": "Hazzard 8e",
-      "locator": "p. 413",
-      "firstSix": "Interventions Targeting Obesity Given the increased",
-      "sha256": "810421da3382282e3f68552a2c82d2325f5f3804b0814cab60ec1cfc5f78a14e"
-    },
-    "question/mcq-84400a2f0127124768d2d946/option/3@c4624f600e8375cd4cf748ef63b968d57a9fa59454a8a82e62e89bc2090e9a38": {
-      "source": "Hazzard 8e",
-      "locator": "p. 373",
-      "firstSix": "When an older adult has lost",
-      "sha256": "c05a25cdc395c70cebb2ca061f8b808317ec295852a5806e05da521c8ac0a235"
-    },
-    "question/mcq-84400a2f0127124768d2d946/trap@2f3c6d0d6d3c000e606df853dbc3d2b8766e65b59c8884e107ea71d5c218a441": {
-      "source": "Hazzard 8e",
-      "locator": "p. 373",
-      "firstSix": "When an older adult has lost",
-      "sha256": "c05a25cdc395c70cebb2ca061f8b808317ec295852a5806e05da521c8ac0a235"
     },
     "question/mcq-859c7a6c1d3be06baf0dcfc7/opening@01687a01e46067fd90142faa5afa0fd2bd895a1a6a2b686780e0c5975d383fbb": {
       "source": "guidelines/FDA-label-Metamucil-psyllium-OTC-openFDA.json",
@@ -128992,66 +128878,6 @@
       "firstSix": "In a randomized controlled trial in",
       "sha256": "df6022df244646dfaf898d615157041f23cb87412094e8771d2761122ab467a1"
     },
-    "question/mcq-995f55c14ef22074fd3c91a8/opening@0087004174ae43269e75af1dc71c6437201c69a94d69a4246549d671a0b1bb7a": {
-      "source": "Hazzard 8e",
-      "locator": "p. 992",
-      "firstSix": "Concurrent cortical sensory loss is seen",
-      "sha256": "137ccd3eb1ddd83036c902d60a91ae53e5b62dd3555962b99b6f1912d0d829a7"
-    },
-    "question/mcq-995f55c14ef22074fd3c91a8/opening@dc21ba6fa5d7bef02751b232fd578feb18c6b4e3b42fe6da7fe304b5b5daace4": {
-      "source": "guidelines/PMC5516529-Hoglinger-2017-MDS-PSP-criteria-with-tables.html",
-      "locator": "section: TABLE 4.",
-      "firstSix": "C3 CBS Defined as at least",
-      "sha256": "8722d8e182f2578eb54cda913816e8b5306ba6506a83b8cbb23ad257f1547187"
-    },
-    "question/mcq-995f55c14ef22074fd3c91a8/option/0@0eb19bb484e802f278e99c2aefba581f37f47ac61685fdc38a5f41594434c426": {
-      "source": "Hazzard 8e",
-      "locator": "p. 992",
-      "firstSix": "Concurrent cortical sensory loss is seen",
-      "sha256": "137ccd3eb1ddd83036c902d60a91ae53e5b62dd3555962b99b6f1912d0d829a7"
-    },
-    "question/mcq-995f55c14ef22074fd3c91a8/option/1@47c8ccc60c9392e79275838865df063f8536a16d4eb972d2b84894184ef034f7": {
-      "source": "Hazzard 8e",
-      "locator": "p. 992",
-      "firstSix": "Concurrent cortical sensory loss is seen",
-      "sha256": "137ccd3eb1ddd83036c902d60a91ae53e5b62dd3555962b99b6f1912d0d829a7"
-    },
-    "question/mcq-995f55c14ef22074fd3c91a8/option/1@7f0e94bd421c8897274581930b14bff9c7d9f784e1d114ee11c5bcf7e4f8a9f8": {
-      "source": "guidelines/PMC5516529-Hoglinger-2017-MDS-PSP-criteria-with-tables.html",
-      "locator": "section: TABLE 4.",
-      "firstSix": "C3 CBS Defined as at least",
-      "sha256": "8722d8e182f2578eb54cda913816e8b5306ba6506a83b8cbb23ad257f1547187"
-    },
-    "question/mcq-995f55c14ef22074fd3c91a8/option/2@8140b89cad7de5a2de50740908bb70396bcd0852f8bb814eff92c8d6f982dbf8": {
-      "source": "Hazzard 8e",
-      "locator": "p. 991",
-      "firstSix": "It is now recognized that the",
-      "sha256": "3d3821d951fc2a40510d1feb57ad56c0213890f34fdf5fe4ed0e5d58c7bf8ae5"
-    },
-    "question/mcq-995f55c14ef22074fd3c91a8/option/2@f57164b360574676951eef66efc12dc8c60125ed37295a74f7ca461bd8ff77ca": {
-      "source": "Hazzard 8e",
-      "locator": "p. 991",
-      "firstSix": "It is now recognized that the",
-      "sha256": "3d3821d951fc2a40510d1feb57ad56c0213890f34fdf5fe4ed0e5d58c7bf8ae5"
-    },
-    "question/mcq-995f55c14ef22074fd3c91a8/option/3@0bac6ee9f4d799207c2a2285bfd18e43f8c195b79aacbe42713c3c2bffcce594": {
-      "source": "guidelines/PMC5516529-Hoglinger-2017-MDS-PSP-criteria-with-tables.html",
-      "locator": "section: TABLE 4.",
-      "firstSix": "Nonfluent/agrammatic variant of primaryLoss of grammar",
-      "sha256": "732c6d0fd8a85ec5ec21dc88b590f65b323c7ed0e40da47527d04abceb44c876"
-    },
-    "question/mcq-995f55c14ef22074fd3c91a8/option/3@11c3d401a075d56fcddad6a441c24163633d22fa71f4f3b0c6f044511a7be393": {
-      "source": "guidelines/PMC5516529-Hoglinger-2017-MDS-PSP-criteria-with-tables.html",
-      "locator": "section: TABLE 4.",
-      "firstSix": "Progressive apraxia of speech AOS Effortful",
-      "sha256": "9d18517ffd294b55c6c59512098c1846eadea1888885f0f026b8a6b8c9c70edc"
-    },
-    "question/mcq-995f55c14ef22074fd3c91a8/trap@638e1e5db1bd1c13e3e7e1fcd317d5ef75e7f9efb555f8070686ea4286a26811": {
-      "source": "Hazzard 8e",
-      "locator": "p. 992",
-      "firstSix": "Concurrent cortical sensory loss is seen",
-      "sha256": "137ccd3eb1ddd83036c902d60a91ae53e5b62dd3555962b99b6f1912d0d829a7"
-    },
     "question/mcq-9ba43fc5295ca0daa28e5e91/opening@52d2cef7d479a5b12856466e7528554f705fa82b8e5078c58e326eaf0c5cbe5c": {
       "source": "Hazzard 8e",
       "locator": "p. 1372",
@@ -129364,17 +129190,17 @@
       "firstSix": "bowel tone and contractility and an",
       "sha256": "c9f8de93f9bcc146c5d92debb52db69f1db80c1d0da4d0bf7c035896e5b6a4a3"
     },
-    "question/mcq-c8b71dab412201b1d909fee3/option/1@03e804088e1311f7ac7fbffe027ececaedfe16704b2fc86baf1cad02427a7ad1": {
-      "source": "guidelines/PMC5378729-Simren-2017-CurrGastroenterolRep-Rome-IV-colorectal-disorders-fulltext.xml",
-      "locator": "section: Opioid-Induced Constipation",
-      "firstSix": "Furthermore narcotic bowel syndrome or opioid-induced",
-      "sha256": "4d4b866df37cb6a3b3ff6df601c48467e400f25ce229966beb419f4457680236"
-    },
-    "question/mcq-c8b71dab412201b1d909fee3/option/2@6a43e33d492cad2aced9769e6a3478b2c5e2ecb141bce6c26e58095f7422b5cf": {
+    "question/mcq-c8b71dab412201b1d909fee3/option/1@6a43e33d492cad2aced9769e6a3478b2c5e2ecb141bce6c26e58095f7422b5cf": {
       "source": "guidelines/FDA-label-MS-Contin-morphine-ER-Rhodes-2026-openFDA.json",
       "locator": "section: warnings_and_cautions",
       "firstSix": "The morphine in MS CONTIN may",
       "sha256": "936c3ed52b61e581762466705d9cc5b1412099ac2d206a74024f5baba0f2c490"
+    },
+    "question/mcq-c8b71dab412201b1d909fee3/option/2@03e804088e1311f7ac7fbffe027ececaedfe16704b2fc86baf1cad02427a7ad1": {
+      "source": "guidelines/PMC5378729-Simren-2017-CurrGastroenterolRep-Rome-IV-colorectal-disorders-fulltext.xml",
+      "locator": "section: Opioid-Induced Constipation",
+      "firstSix": "Furthermore narcotic bowel syndrome or opioid-induced",
+      "sha256": "4d4b866df37cb6a3b3ff6df601c48467e400f25ce229966beb419f4457680236"
     },
     "question/mcq-c8b71dab412201b1d909fee3/option/3@ac81b8bcc2e00cea2eebb4d17397608c78c229befeff8cd98b9cf05d3f273d1e": {
       "source": "guidelines/PMC5378729-Simren-2017-CurrGastroenterolRep-Rome-IV-colorectal-disorders-fulltext.xml",
@@ -129513,54 +129339,6 @@
       "locator": "section: Individuals who are long term wheelchair users",
       "firstSix": "Refer individuals who have a change",
       "sha256": "149573a509e3fab4298d9fab6ecbcc370140b68af870ff2d730e6ff956fbb091"
-    },
-    "question/mcq-e1db4269ba5e319c9ffda405/opening@0ea58d76c7e2779b23530eecb583504b7542c44ba9e5766a89d2b8d169f80d54": {
-      "source": "Hazzard 8e",
-      "locator": "p. 692",
-      "firstSix": "These patients require upscaled beds side",
-      "sha256": "7eb5b4648c840df53f5fc6758491cca9f73bd61764be2e337ec451ac793c5d13"
-    },
-    "question/mcq-e1db4269ba5e319c9ffda405/opening@b47c1d8bea4a2437169955b151236715652af47906e2eb85d3c0b7b23ef4325d": {
-      "source": "guidelines/NPIAP-EPUAP-PPPIA-Quick-Reference-Guide-4th-ed-Sept-2026.pdf",
-      "locator": "PDF p. 13",
-      "firstSix": "Conditional recommendation Very low Supported by",
-      "sha256": "809d966bc9b7041961af352e7ef782bec9ca187af43144e602ea42c5cc97852e"
-    },
-    "question/mcq-e1db4269ba5e319c9ffda405/option/0@9448c3f5ff9fb7a7740b69ab0903519492749f56c50b813be9903d4fcd7077cb": {
-      "source": "Hazzard 8e",
-      "locator": "p. 692",
-      "firstSix": "These patients require upscaled beds side",
-      "sha256": "7eb5b4648c840df53f5fc6758491cca9f73bd61764be2e337ec451ac793c5d13"
-    },
-    "question/mcq-e1db4269ba5e319c9ffda405/option/1@7314bded5c87e44bb1ec4d71a7ed64c3a2086e0e06672c292b8348ccc90fa470": {
-      "source": "Hazzard 8e",
-      "locator": "p. 692",
-      "firstSix": "These patients require upscaled beds side",
-      "sha256": "7eb5b4648c840df53f5fc6758491cca9f73bd61764be2e337ec451ac793c5d13"
-    },
-    "question/mcq-e1db4269ba5e319c9ffda405/option/2@504f21dda74512ab2d35168d13732123f6c5557a3b1e6b3fa58235f7e68c95be": {
-      "source": "Hazzard 8e",
-      "locator": "p. 692",
-      "firstSix": "the patient cannot be positioned supine",
-      "sha256": "f8c567430062285d80876ffe5925cf8f685f513e6df6c5e9b5f7212563a34abf"
-    },
-    "question/mcq-e1db4269ba5e319c9ffda405/option/2@51efcd27808c961ce382e6b810954279fc3cd4690d3466adadc2ca21f18fb557": {
-      "source": "Hazzard 8e",
-      "locator": "p. 692",
-      "firstSix": "the patient cannot be positioned supine",
-      "sha256": "f8c567430062285d80876ffe5925cf8f685f513e6df6c5e9b5f7212563a34abf"
-    },
-    "question/mcq-e1db4269ba5e319c9ffda405/option/3@deb7de18a14d57b46cec785ede3d3eb66dbd2b62c7fb23ff1ff3d2d084d11ada": {
-      "source": "Hazzard 8e",
-      "locator": "p. 692",
-      "firstSix": "These patients require upscaled beds side",
-      "sha256": "7eb5b4648c840df53f5fc6758491cca9f73bd61764be2e337ec451ac793c5d13"
-    },
-    "question/mcq-e1db4269ba5e319c9ffda405/trap@089abbe8be807b2310bc9684ae7bcf0bcfc77ca35883e737400f1ec28b7dd9c5": {
-      "source": "Hazzard 8e",
-      "locator": "p. 692",
-      "firstSix": "These patients require upscaled beds side",
-      "sha256": "7eb5b4648c840df53f5fc6758491cca9f73bd61764be2e337ec451ac793c5d13"
     },
     "question/mcq-ef4f7eff887a5a2cc0e0d0fb/opening@61502a6d6452e563ee293a4c5b47ed10629dac836e385f5f9f34dfb2fa53da9e": {
       "source": "Hazzard 8e",
@@ -131450,7 +131228,7 @@
     },
     "question/mcq-c8b71dab412201b1d909fee3": {
       "issue": "coord-evfix-A4/8",
-      "change": "7fe12c33b8e563f59f7056241e60d75feb660bced37da0d612643d96244b1f50"
+      "change": "b8362bb17604998d65be59762cff4632cdc286e40c3546d89f7931f184b14d94"
     },
     "question/mcq-c95ffa5fdb0f69d4c7360e55": {
       "issue": "cover-4/clinical-decision-mcq-c95ffa5fdb0f69d4c7360e55",
@@ -141370,11 +141148,7 @@
     },
     "question/mcq-0af171c94d8cf5fc85b42dba": {
       "issue": "coord-final-A/31",
-      "change": "20f8ec89dd113e09227d73bef87f000ab24d09445fa9f855370a592a78672799"
-    },
-    "question/mcq-1a7e15032e5248a513a9e2a4": {
-      "issue": "coord-evfix-A4/14",
-      "change": "3902a7bd8f3451ed873d07008283936c31e38f96107a25e7b3286ce9e1975f74"
+      "change": "1f0f22bcb4754c25695ef77f0934e37b7d05ddfb712bc19a708708a7aebd649b"
     },
     "question/mcq-1fb3a71cd2f59f040167dcde": {
       "issue": "coord-evfix-A4/33",
@@ -141386,15 +141160,11 @@
     },
     "question/mcq-5c015ff511f043da1fc9ffa2": {
       "issue": "coord-evfix-A4/36",
-      "change": "46d54476f5c3dd7d2ae01d1bf9cee127465314cb3ea3896a9e95ea73d30f608e"
+      "change": "abb17949a36213744510a3180ca8ea2aeffe61aecdad75b7829b360b01c47272"
     },
     "question/mcq-6552ce70d208a5a905621a72": {
       "issue": "coord-final-A/37",
       "change": "0f9b628e9d0434e00d8b3ad87c990b4d3abd66c5d714fd3027adf010e59a9e49"
-    },
-    "question/mcq-84400a2f0127124768d2d946": {
-      "issue": "coord-evfix-A4/38",
-      "change": "90c13ba4a58c034531096f8e81c9c5c25e9865dd54201065601bab86b175ffbe"
     },
     "question/mcq-940fd3f38c80a7b8f75ad22a": {
       "issue": "coord-final-A/39",

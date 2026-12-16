@@ -49137,20 +49137,20 @@
     "id": "mcq-84400a2f0127124768d2d946",
     "sourceIndex": 677,
     "kind": "practice",
-    "q": "An 82-year-old awaiting elective hip replacement has a body mass index of 32 kg/m². She weighed 96 kg 5 months ago and weighs 80 kg now, an unintended change. Grip strength and walking speed are normal for her age. What should happen before surgery?",
+    "q": "An 82-year-old man awaiting elective hip replacement has lost 5 kg in 6 months without trying. His grip is weak, he feels exhausted most days, and he walks slowly and rarely goes out. His memory test is normal, and he has no chest pain. How should his operation be planned?",
     "o": [
-      "Proceed with surgery as scheduled",
-      "Resistance training before surgery",
-      "Supervised weight loss beforehand",
-      "Nutritional therapy before surgery"
+      "Cancel surgery and rely on exercise and analgesics",
+      "Proceed, with delirium prevention from admission",
+      "Proceed, with cardiac stress imaging beforehand",
+      "Proceed, with usual care after a normal memory test"
     ],
-    "c": 3,
+    "c": 1,
     "accepted": [
-      3
+      1
     ],
     "t": "Hazzard",
-    "explanation": "**Unintentional loss of more than 10% of body weight within 6 months marks malnutrition and high surgical risk, whatever the body mass index. Her fall from 96 to 80 kg in 5 months is well over 10%.**\n\n**A. Proceed with surgery as scheduled.** Proceeding fits a patient whose weight is stable or has fallen by less than 5% in 6 months. Her fall from 96 to 80 kg in 5 months raises surgical risk despite a body mass index of 32 kg/m².\n**B. Resistance training before surgery.** Resistance training before surgery suits a frail patient with weak grip and slow walking. Her strength and walking speed are normal, and training does not correct an unintended fall from 96 to 80 kg.\n**C. Supervised weight loss beforehand.** Planned weight reduction is considered for severe obesity with stable weight. She is already losing weight without trying, and further loss would deepen her malnutrition.\n**D. Nutritional therapy before surgery.** A fall from 96 to 80 kg in 5 months exceeds the 10% threshold, so her nutrition is assessed and treated before the operation.\n\nTrap: Proceed with surgery as scheduled tempts because a body mass index of 32 kg/m² looks well nourished, but an unintended fall from 96 to 80 kg in 5 months marks malnutrition at any body weight.\n\nReference · Hazzard 8e, ch. 27, pp. 372–373, Weight and muscle mass; Cederholm et al., Clinical Nutrition 2019, GLIM criteria, phenotypic criteria; and Dent et al., Journal of Nutrition, Health and Aging 2019, Recommendations for Management.",
-    "ref": "Hazzard 8e, ch. 27, pp. 372–373, Weight and muscle mass; Cederholm et al., Clinical Nutrition 2019, GLIM criteria, phenotypic criteria; and Dent et al., Journal of Nutrition, Health and Aging 2019, Recommendations for Management",
+    "explanation": "**Weight loss, weakness, exhaustion, low activity and slow walking together mean frailty. This pattern is strongly linked to delirium after surgery, so prevention should start on admission.**\n\n**A. Cancel surgery and rely on exercise and analgesics.** Frailty raises his risk but does not by itself exclude surgery. It calls for weighing benefit against risk with him and for better preparation.\n**B. Proceed, with delirium prevention from admission.** Delirium is strongly tied to his frailty pattern. Prevention covers pain control, good sleep, hearing and vision aids, few sedatives and early catheter removal.\n**C. Proceed, with cardiac stress imaging beforehand.** He has no heart symptoms, and his slow walking is part of a wider picture of frailty, so stress imaging would not address his main risk.\n**D. Proceed, with usual care after a normal memory test.** A normal memory test does not remove the risk, because frailty is also linked to delirium. Usual care would miss the chance to prevent it.\n\nTrap: Usual care is tempting because his memory test is normal, but his weight loss, weakness and exhaustion still mark him as prone to delirium.\n\nReference · Hazzard 8e, ch. 27, pp. 372, 373, 378, Tables 27-2, 27-4.",
+    "ref": "Hazzard 8e, ch. 27, pp. 372, 373, 378, Tables 27-2, 27-4",
     "images": [],
     "topic": 3,
     "law": false,
@@ -49159,46 +49159,46 @@
     "sourceType": "Hazzard practice",
     "topics": [],
     "sourceChecked": {
-      "release": "practice-rewrite-A4",
-      "route": "practice-rewrite",
-      "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 27",
-      "locator": "Hazzard 8e, ch. 27, pp. 372–373, Weight and muscle mass; Cederholm et al., Clinical Nutrition 2019, GLIM criteria, phenotypic criteria; and Dent et al., Journal of Nutrition, Health and Aging 2019, Recommendations for Management",
+      "release": "v756",
+      "route": "fix78-harden",
+      "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 27, Table 27-2",
+      "locator": "ch. 27, pp. 372, 373, 378, Tables 27-2, 27-4",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-16T03:13:43+00:00"
+      "changedAt": "2026-12-14T00:32:35+00:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Proceed with surgery as scheduled.** Proceeding fits a patient whose weight is stable or has fallen by less than 5% in 6 months. Her fall from 96 to 80 kg in 5 months raises surgical risk despite a body mass index of 32 kg/m²."
+          "body": ". Cancel surgery and rely on exercise and analgesics.** Frailty raises his risk but does not by itself exclude surgery. It calls for weighing benefit against risk with him and for better preparation."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Resistance training before surgery.** Resistance training before surgery suits a frail patient with weak grip and slow walking. Her strength and walking speed are normal, and training does not correct an unintended fall from 96 to 80 kg."
+          "body": ". Proceed, with delirium prevention from admission.** Delirium is strongly tied to his frailty pattern. Prevention covers pain control, good sleep, hearing and vision aids, few sedatives and early catheter removal."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Supervised weight loss beforehand.** Planned weight reduction is considered for severe obesity with stable weight. She is already losing weight without trying, and further loss would deepen her malnutrition."
+          "body": ". Proceed, with cardiac stress imaging beforehand.** He has no heart symptoms, and his slow walking is part of a wider picture of frailty, so stress imaging would not address his main risk."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Nutritional therapy before surgery.** A fall from 96 to 80 kg in 5 months exceeds the 10% threshold, so her nutrition is assessed and treated before the operation."
+          "body": ". Proceed, with usual care after a normal memory test.** A normal memory test does not remove the risk, because frailty is also linked to delirium. Usual care would miss the chance to prevent it."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Unintentional loss of more than 10% of body weight within 6 months marks malnutrition and high surgical risk, whatever the body mass index. Her fall from 96 to 80 kg in 5 months is well over 10%.**\n"
+        "text": "**Weight loss, weakness, exhaustion, low activity and slow walking together mean frailty. This pattern is strongly linked to delirium after surgery, so prevention should start on admission.**\n"
       },
       {
         "options": [
@@ -49221,7 +49221,7 @@
         ]
       },
       {
-        "text": "\nTrap: Proceed with surgery as scheduled tempts because a body mass index of 32 kg/m² looks well nourished, but an unintended fall from 96 to 80 kg in 5 months marks malnutrition at any body weight.\n\nReference · Hazzard 8e, ch. 27, pp. 372–373, Weight and muscle mass; Cederholm et al., Clinical Nutrition 2019, GLIM criteria, phenotypic criteria; and Dent et al., Journal of Nutrition, Health and Aging 2019, Recommendations for Management."
+        "text": "\nTrap: Usual care is tempting because his memory test is normal, but his weight loss, weakness and exhaustion still mark him as prone to delirium.\n\nReference · Hazzard 8e, ch. 27, pp. 372, 373, 378, Tables 27-2, 27-4."
       }
     ],
     "content_changed": true
@@ -149125,20 +149125,20 @@
     "id": "mcq-1a7e15032e5248a513a9e2a4",
     "sourceIndex": 1761,
     "kind": "practice",
-    "q": "An 84-year-old woman with heart failure records morning weights. Her plan says to call the team for an unexpected rise of more than 2 kg within 3 days. Breathlessness and ankle swelling are unchanged. Each entry describes a steady daily rise from stable weight. Which entry triggers the call?",
+    "q": "An 84-year-old woman with heart failure, an ejection fraction of 64% and concentric hypertrophy on echocardiography takes furosemide 40 mg daily. During 3 days of diarrhea she ate and drank little but kept taking furosemide. She now feels exhausted and light-headed; blood pressure is 96/58 mm Hg (usual 150/80), heart rate 98 beats/min in sinus rhythm, creatinine 1.7 mg/dL (baseline 1.0), and potassium 4.1 mEq/L. Her lungs are clear and her neck veins are flat. Which mechanism best explains her presentation?",
     "o": [
-      "1.8 kg over 2 days",
-      "3.2 kg over 4 days",
-      "2.6 kg over 5 days",
-      "4.2 kg over 7 days"
+      "Diuretic-induced hypokalemia weakening systolic contraction",
+      "Low diastolic volume in a stiff ventricle cutting stroke volume",
+      "Renal venous congestion from rising right-sided filling pressures",
+      "Chronotropic incompetence limiting her cardiac output"
     ],
     "c": 1,
     "accepted": [
       1
     ],
     "t": "Hazzard",
-    "explanation": "**The plan's threshold is more than 2 kg in any 3 days. With a steady rise, any 3 days carry their share of the total; only 3.2 kg over 4 days puts more than 2 kg into 3 days.**\n\n**A. 1.8 kg over 2 days.** This is the fastest pace, but the total so far is 1.8 kg, below 2 kg. One more day at this rate would pass 2 kg and trigger the call.\n**B. 3.2 kg over 4 days.** Any 3 of the 4 days carry three-quarters of 3.2 kg, which is 2.4 kg and more than 2 kg, so she should call the team.\n**C. 2.6 kg over 5 days.** The total exceeds 2 kg, but spread over 5 days any 3 days carry only three-fifths of it, which stays under 2 kg.\n**D. 4.2 kg over 7 days.** This is the largest total, but any 3 of 7 days carry three-sevenths of 4.2 kg, only 1.8 kg. The same gain concentrated in 3 days would trigger the call.\n\nTrap: 4.2 kg over 7 days looks the most alarming, but spread evenly it adds only 1.8 kg in any 3 days, below the threshold.\n\nReference · Hazzard 8e, ch. 76, p. 1177, Table 76-8, and McDonagh et al., European Heart Journal 2021, Table 12, p. 3635.",
-    "ref": "Hazzard 8e, ch. 76, p. 1177, Table 76-8, and McDonagh et al., European Heart Journal 2021, Table 12, p. 3635",
+    "explanation": "**Patients with heart failure with preserved ejection fraction are often volume sensitive, so volume contraction from poor intake or overdiuresis lowers left ventricular diastolic volume.** Stroke volume, cardiac output and blood pressure then fall, causing fatigue, relative hypotension and prerenal azotemia.\n\n**A. Diuretic-induced hypokalemia weakening systolic contraction.** Her potassium of 4.1 mEq/L is normal, so diuretic-induced hypokalemia cannot explain her weakness or the fall in pressure.\n**B. Low diastolic volume in a stiff ventricle cutting stroke volume.** Diarrhea and poor intake on furosemide contracted her volume, and a stiff, volume-sensitive ventricle responds with marked falls in stroke volume, cardiac output and blood pressure, hence prerenal azotemia.\n**C. Renal venous congestion from rising right-sided filling pressures.** Flat neck veins and clear lungs show low rather than high filling pressures, so congestion is not the cause of her rising creatinine.\n**D. Chronotropic incompetence limiting her cardiac output.** Her heart rate has risen to 98 beats/min, so the rate is responding, and the problem is too little filling volume rather than too slow a rate.\n\nTrap: Renal venous congestion tempts because creatinine rises in congestive heart failure, but flat neck veins and clear lungs point to volume contraction, which lowers stroke volume in a stiff ventricle.\n\nReference · Hazzard 8e, pp. 1170, 1186.",
+    "ref": "Hazzard 8e, pp. 1170, 1186",
     "images": [],
     "topic": 18,
     "law": false,
@@ -149146,46 +149146,46 @@
     "chapterTitle": "Heart Failure",
     "sourceType": "Hazzard practice",
     "sourceChecked": {
-      "release": "practice-rewrite-A4",
-      "route": "practice-rewrite",
+      "release": "v716",
+      "route": "fix78-harden",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 76",
-      "locator": "Hazzard 8e, ch. 76, p. 1177, Table 76-8, and McDonagh et al., European Heart Journal 2021, Table 12, p. 3635",
+      "locator": "pp. 1170, 1186",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-16T03:13:43+00:00"
+      "changedAt": "2026-12-13T18:19:00+02:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". 1.8 kg over 2 days.** This is the fastest pace, but the total so far is 1.8 kg, below 2 kg. One more day at this rate would pass 2 kg and trigger the call."
+          "body": ". Diuretic-induced hypokalemia weakening systolic contraction.** Her potassium of 4.1 mEq/L is normal, so diuretic-induced hypokalemia cannot explain her weakness or the fall in pressure."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". 3.2 kg over 4 days.** Any 3 of the 4 days carry three-quarters of 3.2 kg, which is 2.4 kg and more than 2 kg, so she should call the team."
+          "body": ". Low diastolic volume in a stiff ventricle cutting stroke volume.** Diarrhea and poor intake on furosemide contracted her volume, and a stiff, volume-sensitive ventricle responds with marked falls in stroke volume, cardiac output and blood pressure, hence prerenal azotemia."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". 2.6 kg over 5 days.** The total exceeds 2 kg, but spread over 5 days any 3 days carry only three-fifths of it, which stays under 2 kg."
+          "body": ". Renal venous congestion from rising right-sided filling pressures.** Flat neck veins and clear lungs show low rather than high filling pressures, so congestion is not the cause of her rising creatinine."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". 4.2 kg over 7 days.** This is the largest total, but any 3 of 7 days carry three-sevenths of 4.2 kg, only 1.8 kg. The same gain concentrated in 3 days would trigger the call."
+          "body": ". Chronotropic incompetence limiting her cardiac output.** Her heart rate has risen to 98 beats/min, so the rate is responding, and the problem is too little filling volume rather than too slow a rate."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**The plan's threshold is more than 2 kg in any 3 days. With a steady rise, any 3 days carry their share of the total; only 3.2 kg over 4 days puts more than 2 kg into 3 days.**\n"
+        "text": "**Patients with heart failure with preserved ejection fraction are often volume sensitive, so volume contraction from poor intake or overdiuresis lowers left ventricular diastolic volume.** Stroke volume, cardiac output and blood pressure then fall, causing fatigue, relative hypotension and prerenal azotemia.\n"
       },
       {
         "options": [
@@ -149208,7 +149208,7 @@
         ]
       },
       {
-        "text": "\nTrap: 4.2 kg over 7 days looks the most alarming, but spread evenly it adds only 1.8 kg in any 3 days, below the threshold.\n\nReference · Hazzard 8e, ch. 76, p. 1177, Table 76-8, and McDonagh et al., European Heart Journal 2021, Table 12, p. 3635."
+        "text": "\nTrap: Renal venous congestion tempts because creatinine rises in congestive heart failure, but flat neck veins and clear lungs point to volume contraction, which lowers stroke volume in a stiff ventricle.\n\nReference · Hazzard 8e, pp. 1170, 1186."
       }
     ],
     "content_changed": true
@@ -162147,16 +162147,16 @@
     "q": "A 72-year-old man takes long-term oral morphine for spinal stenosis pain. Laxatives now give daily soft, complete stools, but his colicky abdominal pain has worsened after each of his last 3 dose increases. Liver tests taken during pain and abdominal computed tomography are normal. Which diagnosis explains his pain?",
     "o": [
       "Opioid-induced constipation",
-      "Narcotic bowel syndrome",
       "Sphincter of Oddi spasm",
+      "Narcotic bowel syndrome",
       "Centrally mediated abdominal pain"
     ],
-    "c": 1,
+    "c": 2,
     "accepted": [
-      1
+      2
     ],
     "t": "Hazzard",
-    "explanation": "**Abdominal pain that worsens as opioid doses rise, with normal bowel function and no structural or biliary cause, is narcotic bowel syndrome.**\n\n**A. Opioid-induced constipation.** Constipation from opioids gives hard, infrequent or incomplete stools despite laxatives. His laxatives now give daily soft, complete stools, so constipation no longer explains the pain.\n**B. Narcotic bowel syndrome.** His pain grew after each of 3 dose increases while stools, liver tests and imaging are normal, so opioid-induced gut hyperalgesia explains it and the treatment is gradual opioid withdrawal.\n**C. Sphincter of Oddi spasm.** Opioid-induced spasm is a biliary cause of pain, but nothing here points to the biliary tree: his liver tests taken during pain and his computed tomography are normal.\n**D. Centrally mediated abdominal pain.** This functional pain is unrelated to opioid dose, so it fits pain that began before opioids and does not change when the dose changes. His pain has tracked each dose increase.\n\nTrap: Centrally mediated abdominal pain tempts because the tests are normal and the pain looks functional, but pain that worsens with each opioid dose increase points to the opioid itself.\n\nReference · Hazzard 8e, pp. 1358, 1362, 1377–1378; Simrén et al., Current Gastroenterology Reports 2017, Opioid-induced constipation; and Naveed et al., Gastrointestinal Endoscopy 2020, PDF p. 3.",
+    "explanation": "**Abdominal pain that worsens as opioid doses rise, with normal bowel function and no structural or biliary cause, is narcotic bowel syndrome.**\n\n**A. Opioid-induced constipation.** Constipation from opioids gives hard, infrequent or incomplete stools despite laxatives. His laxatives now give daily soft, complete stools, so constipation no longer explains the pain.\n**B. Sphincter of Oddi spasm.** Opioid-induced spasm is a biliary cause of pain, but nothing here points to the biliary tree: his liver tests taken during pain and his computed tomography are normal.\n**C. Narcotic bowel syndrome.** His pain grew after each of 3 dose increases while stools, liver tests and imaging are normal, so opioid-induced gut hyperalgesia explains it and the treatment is gradual opioid withdrawal.\n**D. Centrally mediated abdominal pain.** This functional pain is unrelated to opioid dose, so it fits pain that began before opioids and does not change when the dose changes. His pain has tracked each dose increase.\n\nTrap: Centrally mediated abdominal pain tempts because the tests are normal and the pain looks functional, but pain that worsens with each opioid dose increase points to the opioid itself.\n\nReference · Hazzard 8e, pp. 1358, 1362, 1377–1378; Simrén et al., Current Gastroenterology Reports 2017, Opioid-induced constipation; and Naveed et al., Gastrointestinal Endoscopy 2020, PDF p. 3.",
     "ref": "Hazzard 8e, pp. 1358, 1362, 1377–1378; Simrén et al., Current Gastroenterology Reports 2017, Opioid-induced constipation; and Naveed et al., Gastrointestinal Endoscopy 2020, PDF p. 3",
     "images": [],
     "topic": 12,
@@ -162185,14 +162185,14 @@
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Narcotic bowel syndrome.** His pain grew after each of 3 dose increases while stools, liver tests and imaging are normal, so opioid-induced gut hyperalgesia explains it and the treatment is gradual opioid withdrawal."
+          "body": ". Sphincter of Oddi spasm.** Opioid-induced spasm is a biliary cause of pain, but nothing here points to the biliary tree: his liver tests taken during pain and his computed tomography are normal."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Sphincter of Oddi spasm.** Opioid-induced spasm is a biliary cause of pain, but nothing here points to the biliary tree: his liver tests taken during pain and his computed tomography are normal."
+          "body": ". Narcotic bowel syndrome.** His pain grew after each of 3 dose increases while stools, liver tests and imaging are normal, so opioid-induced gut hyperalgesia explains it and the treatment is gradual opioid withdrawal."
         }
       ],
       [
@@ -501060,16 +501060,16 @@
     "q": "A 71-year-old man in palliative cancer care, expected to live about 10 months, takes doxazosin for hypertension and bisoprolol for angina. Blood pressure is 158/80 mm Hg seated and 134/72 after 3 minutes standing, with dizziness. Which change fits?",
     "o": [
       "Start fludrocortisone",
-      "Stop the alpha-blocker",
       "Stop the beta-blocker",
+      "Stop the alpha-blocker",
       "Withdraw cardiovascular drugs"
     ],
-    "c": 1,
+    "c": 2,
     "accepted": [
-      1
+      2
     ],
     "t": "Chen et al., Time to Clinical Benefit of Intensive Blood Pressure Lowering, JAMA Internal Medicine 2022, corrected version",
-    "explanation": "**A systolic fall of at least 20 mm Hg within 3 minutes of standing, with dizziness, is symptomatic orthostatic hypotension. The first step is to stop the likeliest culprit drug, and an alpha-blocker used for hypertension heads that list.**\n\n**A. Start fludrocortisone.** Fludrocortisone treats orthostatic hypotension that persists after culprit drugs are withdrawn, and it would raise his seated pressure of 158/80 mm Hg further. It would fit if his standing fall continued off doxazosin.\n**B. Stop the alpha-blocker.** His systolic pressure falls by 24 mm Hg on standing with dizziness, and doxazosin for hypertension carries a high risk of orthostatic hypotension, so stopping it removes the likeliest cause.\n**C. Stop the beta-blocker.** Bisoprolol controls his angina, and stopping it can worsen angina. It would be the drug to reduce if his pulse were below 50 with dizziness.\n**D. Withdraw cardiovascular drugs.** Blanket withdrawal would also remove the bisoprolol that controls his angina. With about 10 months ahead he still benefits from it, so each drug is weighed on its own.\n\nTrap: Stop the beta-blocker tempts as another drug that lowers pressure, but bisoprolol treats his angina, while doxazosin is the drug most tied to orthostatic hypotension.\n\nReference · Freeman et al., Clin Auton Res 2011, Consensus definition of orthostatic hypotension. American Geriatrics Society Beers Criteria Update Expert Panel, J Am Geriatr Soc 2023, Table 2, peripheral alpha-1 blockers.",
+    "explanation": "**A systolic fall of at least 20 mm Hg within 3 minutes of standing, with dizziness, is symptomatic orthostatic hypotension. The first step is to stop the likeliest culprit drug, and an alpha-blocker used for hypertension heads that list.**\n\n**A. Start fludrocortisone.** Fludrocortisone treats orthostatic hypotension that persists after culprit drugs are withdrawn, and it would raise his seated pressure of 158/80 mm Hg further. It would fit if his standing fall continued off doxazosin.\n**B. Stop the beta-blocker.** Bisoprolol controls his angina, and stopping it can worsen angina. It would be the drug to reduce if his pulse were below 50 with dizziness.\n**C. Stop the alpha-blocker.** His systolic pressure falls by 24 mm Hg on standing with dizziness, and doxazosin for hypertension carries a high risk of orthostatic hypotension, so stopping it removes the likeliest cause.\n**D. Withdraw cardiovascular drugs.** Blanket withdrawal would also remove the bisoprolol that controls his angina. With about 10 months ahead he still benefits from it, so each drug is weighed on its own.\n\nTrap: Stop the beta-blocker tempts as another drug that lowers pressure, but bisoprolol treats his angina, while doxazosin is the drug most tied to orthostatic hypotension.\n\nReference · Freeman et al., Clin Auton Res 2011, Consensus definition of orthostatic hypotension. American Geriatrics Society Beers Criteria Update Expert Panel, J Am Geriatr Soc 2023, Table 2, peripheral alpha-1 blockers.",
     "ref": "Freeman et al., Clin Auton Res 2011, Consensus definition of orthostatic hypotension. American Geriatrics Society Beers Criteria Update Expert Panel, J Am Geriatr Soc 2023, Table 2, peripheral alpha-1 blockers",
     "images": [],
     "topic": 19,
@@ -501099,14 +501099,14 @@
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Stop the alpha-blocker.** His systolic pressure falls by 24 mm Hg on standing with dizziness, and doxazosin for hypertension carries a high risk of orthostatic hypotension, so stopping it removes the likeliest cause."
+          "body": ". Stop the beta-blocker.** Bisoprolol controls his angina, and stopping it can worsen angina. It would be the drug to reduce if his pulse were below 50 with dizziness."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Stop the beta-blocker.** Bisoprolol controls his angina, and stopping it can worsen angina. It would be the drug to reduce if his pulse were below 50 with dizziness."
+          "body": ". Stop the alpha-blocker.** His systolic pressure falls by 24 mm Hg on standing with dizziness, and doxazosin for hypertension carries a high risk of orthostatic hypotension, so stopping it removes the likeliest cause."
         }
       ],
       [
@@ -509502,16 +509502,16 @@
     "q": "An 83-year-old woman with Alzheimer dementia has, for 3 weeks, been irritable and withdrawn and no longer enjoys family visits or her usual activities. She denies sadness. Attention is stable, medications are unchanged and medical assessment is unrevealing. Which diagnosis fits?",
     "o": [
       "Apathy syndrome in Alzheimer disease",
-      "Delirium of the hypoactive subtype",
       "Depression of Alzheimer disease",
+      "Delirium of the hypoactive subtype",
       "A major depressive episode"
     ],
-    "c": 2,
+    "c": 1,
     "accepted": [
-      2
+      1
     ],
     "t": "Hazzard",
-    "explanation": "**In Alzheimer disease, depression needs at least 3 symptoms for 2 weeks, one of them depressed mood or reduced pleasure in social contact and activities. Her lost enjoyment supplies the core symptom although she denies sadness.**\n\n**A. Apathy syndrome in Alzheimer disease.** Apathy is loss of initiative and interest without the mood change. It would fit if she were simply passive, without irritability or lost pleasure in visits.\n**B. Delirium of the hypoactive subtype.** Hypoactive delirium is an acute disturbance of attention with a medical cause. It would fit if her attention fluctuated or a new drug or illness were found, but attention is stable and assessment unrevealing.\n**C. Depression of Alzheimer disease.** Lost pleasure, social withdrawal and irritability are 3 qualifying symptoms lasting 3 weeks, so she meets the dementia-specific criteria even without reported sadness.\n**D. A major depressive episode.** A major depressive episode needs 5 symptoms for 2 weeks, and irritability and withdrawal are not among them, so she has only 1. It would fit if she also had, for example, poor sleep, weight loss, guilt and slowing.\n\nTrap: Apathy syndrome in Alzheimer disease is the nearest miss because withdrawal looks like lost initiative, but her lost enjoyment and new irritability are mood symptoms that apathy does not explain.\n\nReference · Hazzard 8e, ch. 60, pp. 921, 923 and ch. 65, pp. 1010–1011. Olin et al., Am J Geriatr Psychiatry 2002, Provisional diagnostic criteria for depression of Alzheimer disease. Patient Health Questionnaire instruction manual, PDF p. 4.",
+    "explanation": "**In Alzheimer disease, depression needs at least 3 symptoms for 2 weeks, one of them depressed mood or reduced pleasure in social contact and activities. Her lost enjoyment supplies the core symptom although she denies sadness.**\n\n**A. Apathy syndrome in Alzheimer disease.** Apathy is loss of initiative and interest without the mood change. It would fit if she were simply passive, without irritability or lost pleasure in visits.\n**B. Depression of Alzheimer disease.** Lost pleasure, social withdrawal and irritability are 3 qualifying symptoms lasting 3 weeks, so she meets the dementia-specific criteria even without reported sadness.\n**C. Delirium of the hypoactive subtype.** Hypoactive delirium is an acute disturbance of attention with a medical cause. It would fit if her attention fluctuated or a new drug or illness were found, but attention is stable and assessment unrevealing.\n**D. A major depressive episode.** A major depressive episode needs 5 symptoms for 2 weeks, and irritability and withdrawal are not among them, so she has only 1. It would fit if she also had, for example, poor sleep, weight loss, guilt and slowing.\n\nTrap: Apathy syndrome in Alzheimer disease is the nearest miss because withdrawal looks like lost initiative, but her lost enjoyment and new irritability are mood symptoms that apathy does not explain.\n\nReference · Hazzard 8e, ch. 60, pp. 921, 923 and ch. 65, pp. 1010–1011. Olin et al., Am J Geriatr Psychiatry 2002, Provisional diagnostic criteria for depression of Alzheimer disease. Patient Health Questionnaire instruction manual, PDF p. 4.",
     "ref": "Hazzard 8e, ch. 60, pp. 921, 923 and ch. 65, pp. 1010–1011. Olin et al., Am J Geriatr Psychiatry 2002, Provisional diagnostic criteria for depression of Alzheimer disease. Patient Health Questionnaire instruction manual, PDF p. 4",
     "images": [],
     "topic": 7,
@@ -509539,14 +509539,14 @@
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Delirium of the hypoactive subtype.** Hypoactive delirium is an acute disturbance of attention with a medical cause. It would fit if her attention fluctuated or a new drug or illness were found, but attention is stable and assessment unrevealing."
+          "body": ". Depression of Alzheimer disease.** Lost pleasure, social withdrawal and irritability are 3 qualifying symptoms lasting 3 weeks, so she meets the dementia-specific criteria even without reported sadness."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Depression of Alzheimer disease.** Lost pleasure, social withdrawal and irritability are 3 qualifying symptoms lasting 3 weeks, so she meets the dementia-specific criteria even without reported sadness."
+          "body": ". Delirium of the hypoactive subtype.** Hypoactive delirium is an acute disturbance of attention with a medical cause. It would fit if her attention fluctuated or a new drug or illness were found, but attention is stable and assessment unrevealing."
         }
       ],
       [
@@ -564505,17 +564505,17 @@
     "kind": "practice",
     "q": "A 75-year-old man with Parkinson disease missed his morning levodopa and is rigid, slow and anxious. He scores 11 of 15 on the Geriatric Depression Scale. Each dose lasts until the next is due, and last month he scored 28 of 30 on the Mini-Mental State Examination. What is the next step?",
     "o": [
-      "Rescore him after his levodopa dose",
+      "Use an informant-rated depression scale",
       "Start sertraline for depression",
       "Shorten his levodopa dosing interval",
-      "Use an informant-rated depression scale"
+      "Rescore him after his levodopa dose"
     ],
-    "c": 0,
+    "c": 3,
     "accepted": [
-      0
+      3
     ],
     "t": "Hazzard",
-    "explanation": "**An off state after a missed levodopa dose can bring anxiety and low mood that lift once the dose works. A depression screen taken while off is repeated in the on state before depression is diagnosed.**\n\n**A. Rescore him after his levodopa dose.** He was scored while rigid and slow after missing his morning dose, so the score may reflect an off-state fluctuation. A high score that persists once the dose works would then warrant assessment for depression.\n**B. Start sertraline for depression.** An antidepressant treats depression confirmed outside an off state. A screening score taken while off after a missed dose does not yet establish depression.\n**C. Shorten his levodopa dosing interval.** A shorter interval treats wearing off, when symptoms return before the next dose is due. His doses last until the next one, and this off state followed a missed dose.\n**D. Use an informant-rated depression scale.** An informant-rated scale helps when dementia limits reliable self-report. His Mini-Mental State score of 28 of 30 last month gives no sign of such impairment, so his own answers can be rescored once he is on.\n\nTrap: Start sertraline for depression is tempting with a score of 11 of 15, but the score was taken in an off state after a missed dose, so it may reflect a motor fluctuation rather than depression.\n\nReference · Hazzard 8e, pp. 945, 947 and Kalbe et al., J Neurol 2024, PMC11561078, Medical history in affective disorders.",
+    "explanation": "**An off state after a missed levodopa dose can bring anxiety and low mood that lift once the dose works. A depression screen taken while off is repeated in the on state before depression is diagnosed.**\n\n**A. Use an informant-rated depression scale.** An informant-rated scale helps when dementia limits reliable self-report. His Mini-Mental State score of 28 of 30 last month gives no sign of such impairment, so his own answers can be rescored once he is on.\n**B. Start sertraline for depression.** An antidepressant treats depression confirmed outside an off state. A screening score taken while off after a missed dose does not yet establish depression.\n**C. Shorten his levodopa dosing interval.** A shorter interval treats wearing off, when symptoms return before the next dose is due. His doses last until the next one, and this off state followed a missed dose.\n**D. Rescore him after his levodopa dose.** He was scored while rigid and slow after missing his morning dose, so the score may reflect an off-state fluctuation. A high score that persists once the dose works would then warrant assessment for depression.\n\nTrap: Start sertraline for depression is tempting with a score of 11 of 15, but the score was taken in an off state after a missed dose, so it may reflect a motor fluctuation rather than depression.\n\nReference · Hazzard 8e, pp. 945, 947 and Kalbe et al., J Neurol 2024, PMC11561078, Medical history in affective disorders.",
     "ref": "Hazzard 8e, pp. 945, 947 and Kalbe et al., J Neurol 2024, PMC11561078, Medical history in affective disorders",
     "images": [],
     "topic": 40,
@@ -564528,7 +564528,7 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Rescore him after his levodopa dose.** He was scored while rigid and slow after missing his morning dose, so the score may reflect an off-state fluctuation. A high score that persists once the dose works would then warrant assessment for depression."
+          "body": ". Use an informant-rated depression scale.** An informant-rated scale helps when dementia limits reliable self-report. His Mini-Mental State score of 28 of 30 last month gives no sign of such impairment, so his own answers can be rescored once he is on."
         }
       ],
       [
@@ -564549,7 +564549,7 @@
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Use an informant-rated depression scale.** An informant-rated scale helps when dementia limits reliable self-report. His Mini-Mental State score of 28 of 30 last month gives no sign of such impairment, so his own answers can be rescored once he is on."
+          "body": ". Rescore him after his levodopa dose.** He was scored while rigid and slow after missing his morning dose, so the score may reflect an off-state fluctuation. A high score that persists once the dose works would then warrant assessment for depression."
         }
       ]
     ],
@@ -564673,182 +564673,6 @@
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 46",
       "locator": "Hazzard 8e, ch. 46, pp. 685, 692. Cederholm et al., GLIM criteria for the diagnosis of malnutrition, Clin Nutr 2019, phenotypic and etiologic criteria. Wound Healing Society 2023 update, Nutrition, guideline 2.1",
       "outcome": "VERIFIED"
-    }
-  },
-  {
-    "id": "mcq-995f55c14ef22074fd3c91a8",
-    "sourceIndex": 12073,
-    "kind": "practice",
-    "q": "A 75-year-old woman has asymmetric rigidity and stimulus-sensitive jerks of the right arm. With that hand she cannot pantomime combing her hair or identify numbers traced on her palm, where light touch is also lost. Speech, behavior and visuospatial skills are normal. Which category does she meet?",
-    "o": [
-      "Probable corticobasal syndrome",
-      "Possible corticobasal syndrome",
-      "Frontal behavioral-spatial syndrome",
-      "Nonfluent aphasia variant"
-    ],
-    "c": 1,
-    "accepted": [
-      1
-    ],
-    "t": "Hazzard",
-    "explanation": "**A cortical sensory deficit counts only when primary sensation is intact. Her lost light touch leaves one cortical sign, limb apraxia, so she meets possible but not probable corticobasal syndrome.**\n\n**A. Probable corticobasal syndrome.** Probable syndrome needs more than one motor and more than one cortical sign on the same side. She has rigidity and myoclonus but only one valid cortical sign; it would be met if light touch were intact.\n**B. Possible corticobasal syndrome.** Possible syndrome needs 1 motor and 1 cortical sign. She has rigidity, myoclonus and limb apraxia, while the traced-number failure cannot count because touch is lost.\n**C. Frontal behavioral-spatial syndrome.** The frontal behavioral-spatial syndrome is built from executive dysfunction, behavioral change and visuospatial deficits. Her behavior and visuospatial skills are normal.\n**D. Nonfluent aphasia variant.** The nonfluent aphasia variant needs effortful agrammatic speech or apraxia of speech. Her speech is normal.\n\nTrap: Probable corticobasal syndrome is tempting because she fails the traced-number test, but light touch is lost in that hand, so the failure is not a cortical sensory deficit.\n\nReference · Hazzard 8e, ch. 63, pp. 991–992. Armstrong et al., Neurology 2013, Criteria for the diagnosis of corticobasal degeneration. Höglinger et al., Mov Disord 2017, Table 4, corticobasal syndrome.",
-    "ref": "Hazzard 8e, ch. 63, pp. 991–992. Armstrong et al., Neurology 2013, Criteria for the diagnosis of corticobasal degeneration. Höglinger et al., Mov Disord 2017, Table 4, corticobasal syndrome",
-    "images": [],
-    "topic": 40,
-    "law": false,
-    "chapter": "63",
-    "chapterTitle": "Other Neurodegenerative Disorders",
-    "sourceType": "Hazzard practice",
-    "optionRationales": [
-      [
-        {
-          "prefix": "**",
-          "sourceLabel": "A",
-          "body": ". Probable corticobasal syndrome.** Probable syndrome needs more than one motor and more than one cortical sign on the same side. She has rigidity and myoclonus but only one valid cortical sign; it would be met if light touch were intact."
-        }
-      ],
-      [
-        {
-          "prefix": "**",
-          "sourceLabel": "B",
-          "body": ". Possible corticobasal syndrome.** Possible syndrome needs 1 motor and 1 cortical sign. She has rigidity, myoclonus and limb apraxia, while the traced-number failure cannot count because touch is lost."
-        }
-      ],
-      [
-        {
-          "prefix": "**",
-          "sourceLabel": "C",
-          "body": ". Frontal behavioral-spatial syndrome.** The frontal behavioral-spatial syndrome is built from executive dysfunction, behavioral change and visuospatial deficits. Her behavior and visuospatial skills are normal."
-        }
-      ],
-      [
-        {
-          "prefix": "**",
-          "sourceLabel": "D",
-          "body": ". Nonfluent aphasia variant.** The nonfluent aphasia variant needs effortful agrammatic speech or apraxia of speech. Her speech is normal."
-        }
-      ]
-    ],
-    "explanationParts": [
-      {
-        "text": "**A cortical sensory deficit counts only when primary sensation is intact. Her lost light touch leaves one cortical sign, limb apraxia, so she meets possible but not probable corticobasal syndrome.**\n"
-      },
-      {
-        "options": [
-          [
-            0,
-            0
-          ],
-          [
-            1,
-            0
-          ],
-          [
-            2,
-            0
-          ],
-          [
-            3,
-            0
-          ]
-        ]
-      },
-      {
-        "text": "\nTrap: Probable corticobasal syndrome is tempting because she fails the traced-number test, but light touch is lost in that hand, so the failure is not a cortical sensory deficit.\n\nReference · Hazzard 8e, ch. 63, pp. 991–992. Armstrong et al., Neurology 2013, Criteria for the diagnosis of corticobasal degeneration. Höglinger et al., Mov Disord 2017, Table 4, corticobasal syndrome."
-      }
-    ],
-    "sourceChecked": {
-      "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 63",
-      "locator": "Hazzard 8e, ch. 63, pp. 991–992. Armstrong et al., Neurology 2013, Criteria for the diagnosis of corticobasal degeneration. Höglinger et al., Mov Disord 2017, Table 4, corticobasal syndrome",
-      "outcome": "NOT IN HAND"
-    }
-  },
-  {
-    "id": "mcq-e1db4269ba5e319c9ffda405",
-    "sourceIndex": 12132,
-    "kind": "practice",
-    "q": "An 88-year-old woman has pressure injuries over both greater trochanters and fixed hip and knee flexion. When she lies on her back, her flexed legs pull her onto one side. Her sacrum and heels are intact. Which position best offloads the wounds?",
-    "o": [
-      "30-degree side tilt on wedges",
-      "90-degree side lying, turned 2-hourly",
-      "Supine with pillows under the knees",
-      "Prone with pillows under the chest"
-    ],
-    "c": 0,
-    "accepted": [
-      0
-    ],
-    "t": "Hazzard",
-    "explanation": "**A 30-degree tilt supported by wedges keeps weight off both the trochanter and the sacrum. Full 90-degree side lying puts the weight straight onto the trochanter below.**\n\n**A. 30-degree side tilt on wedges.** At 30 degrees her weight rests on the buttock rather than on the lower trochanter, and wedges hold the tilt against the pull of her contracted legs.\n**B. 90-degree side lying, turned 2-hourly.** A 90-degree position loads the lower greater trochanter directly. It would also load the trochanter in a patient whose wounds were over the sacrum only, which is why the 30-degree tilt is preferred for everyone.\n**C. Supine with pillows under the knees.** Supine lying keeps weight off both trochanters. It would suit her if her legs straightened, but her flexed legs pull her onto one hip.\n**D. Prone with pillows under the chest.** With fixed hip and knee flexion, lying face down would rest her weight on her knees, creating new pressure points rather than offloading safely.\n\nTrap: A 90-degree side lying position, turned 2-hourly, seems the standard schedule, but each turn puts her full weight on one injured trochanter.\n\nReference · Hazzard 8e, pp. 684, 690, 692 and International Pressure Injury Guideline, 4th ed., September 2026 Quick Reference Guide, R10.1, PDF p. 13.",
-    "ref": "Hazzard 8e, pp. 684, 690, 692 and International Pressure Injury Guideline, 4th ed., September 2026 Quick Reference Guide, R10.1, PDF p. 13",
-    "images": [],
-    "topic": 10,
-    "law": false,
-    "chapter": "46",
-    "chapterTitle": "Pressure Injuries",
-    "sourceType": "Hazzard practice",
-    "optionRationales": [
-      [
-        {
-          "prefix": "**",
-          "sourceLabel": "A",
-          "body": ". 30-degree side tilt on wedges.** At 30 degrees her weight rests on the buttock rather than on the lower trochanter, and wedges hold the tilt against the pull of her contracted legs."
-        }
-      ],
-      [
-        {
-          "prefix": "**",
-          "sourceLabel": "B",
-          "body": ". 90-degree side lying, turned 2-hourly.** A 90-degree position loads the lower greater trochanter directly. It would also load the trochanter in a patient whose wounds were over the sacrum only, which is why the 30-degree tilt is preferred for everyone."
-        }
-      ],
-      [
-        {
-          "prefix": "**",
-          "sourceLabel": "C",
-          "body": ". Supine with pillows under the knees.** Supine lying keeps weight off both trochanters. It would suit her if her legs straightened, but her flexed legs pull her onto one hip."
-        }
-      ],
-      [
-        {
-          "prefix": "**",
-          "sourceLabel": "D",
-          "body": ". Prone with pillows under the chest.** With fixed hip and knee flexion, lying face down would rest her weight on her knees, creating new pressure points rather than offloading safely."
-        }
-      ]
-    ],
-    "explanationParts": [
-      {
-        "text": "**A 30-degree tilt supported by wedges keeps weight off both the trochanter and the sacrum. Full 90-degree side lying puts the weight straight onto the trochanter below.**\n"
-      },
-      {
-        "options": [
-          [
-            0,
-            0
-          ],
-          [
-            1,
-            0
-          ],
-          [
-            2,
-            0
-          ],
-          [
-            3,
-            0
-          ]
-        ]
-      },
-      {
-        "text": "\nTrap: A 90-degree side lying position, turned 2-hourly, seems the standard schedule, but each turn puts her full weight on one injured trochanter.\n\nReference · Hazzard 8e, pp. 684, 690, 692 and International Pressure Injury Guideline, 4th ed., September 2026 Quick Reference Guide, R10.1, PDF p. 13."
-      }
-    ],
-    "sourceChecked": {
-      "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 46",
-      "locator": "Hazzard 8e, pp. 684, 690, 692 and International Pressure Injury Guideline, 4th ed., September 2026 Quick Reference Guide, R10.1, PDF p. 13",
-      "outcome": "CONTRADICTED"
     }
   }
 ]
