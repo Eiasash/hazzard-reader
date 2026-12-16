@@ -88764,20 +88764,20 @@
     "id": "mcq-9ba43fc5295ca0daa28e5e91",
     "sourceIndex": 1107,
     "kind": "practice",
-    "q": "A 78-year-old woman in the clinic has hard stools twice a week despite psyllium 1 teaspoon three times daily, and senna is being added. Which instruction about when to take it is appropriate?",
+    "q": "A 78-year-old with limited mobility has soiling episodes while waiting for help with transfers. Once-daily oral senna is prescribed. An overnight carer can help her to the toilet from 03:45 until leaving at 08:15. At what time should she take senna?",
     "o": [
-      "Take it on waking because evacuation follows immediately after swallowing",
-      "Take it after each meal because its effect depends on food volume",
-      "Take it at bedtime because evacuation follows several hours after dosing",
-      "Take it at the urge to defecate because it acts locally in the rectum"
+      "18:00",
+      "20:00",
+      "22:00",
+      "00:00"
     ],
-    "c": 2,
+    "c": 1,
     "accepted": [
-      2
+      1
     ],
     "t": "Hazzard",
-    "explanation": "**Senna induces evacuation 8 to 12 hours after a dose, so it is taken at bedtime.**\n\n**A. Take it on waking because evacuation follows immediately after swallowing.** Senna generally induces evacuation 8 to 12 hours after oral dosing rather than immediately upon swallowing. Morning dosing risks unpredictable daytime urgency instead of morning bowel movement.\n**B. Take it after each meal because its effect depends on food volume.** Senna stimulates the myenteric plexus and alters intestinal electrolyte transport independently of meal volume, rather than needing food bulk like psyllium.\n**C. Take it at bedtime because evacuation follows several hours after dosing.** Because senna typically produces evacuation 8 to 12 hours after administration, taking it at bedtime yields a morning bowel movement.\n**D. Take it at the urge to defecate because it acts locally in the rectum.** Local rectal action within 5 to 45 minutes characterizes suppositories (glycerin or bisacodyl) timed after breakfast for rectal outlet delay, not oral senna.\n\nTrap: Taking it at the urge is tempting as acting when needed, but rectal action describes suppositories, whereas senna works hours later.\n\nReference · Hazzard 8e, ch. 87, pp. 1372, 1377, Table 87-11.",
-    "ref": "Hazzard 8e, ch. 87, pp. 1372, 1377, Table 87-11",
+    "explanation": "**Senna usually acts 8 to 12 hours after a dose. A dose at 20:00 places the expected response between 04:00 and 08:00, inside her assisted window.**\n\n**A. 18:00.** The expected response falls between 02:00 and 06:00, starting almost two hours before help is available.\n**B. 20:00.** The 8 to 12 hour delay places evacuation between 04:00 and 08:00, within the carer's 03:45 to 08:15 window.\n**C. 22:00.** A bedtime dose would suit help from about 06:00 to 10:00, but here the response would run past 08:15.\n**D. 00:00.** The expected response from 08:00 to 12:00 falls almost entirely after the carer leaves.\n\nTrap: Bedtime at 22:00 is the habitual senna time, but its 06:00 to 10:00 response window overruns the carer's departure at 08:15.\n\nReference · Hazzard 8e, ch. 87, pp. 1372–1374, Table 87-9. NICE CG49, recommendation 1.7.6.",
+    "ref": "Hazzard 8e, ch. 87, pp. 1372–1374, Table 87-9. NICE CG49, recommendation 1.7.6",
     "images": [],
     "topic": 12,
     "law": false,
@@ -88785,46 +88785,46 @@
     "chapterTitle": "Constipation",
     "sourceType": "Hazzard practice",
     "sourceChecked": {
-      "release": "v755",
-      "route": "fix78-harden",
+      "release": "practice-rewrite-A4",
+      "route": "practice-rewrite",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 87",
-      "locator": "ch. 87, pp. 1372, 1377, Table 87-11",
+      "locator": "Hazzard 8e, ch. 87, pp. 1372–1374, Table 87-9. NICE CG49, recommendation 1.7.6",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-13T23:57:07+00:00"
+      "changedAt": "2026-12-16T02:10:23+00:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Take it on waking because evacuation follows immediately after swallowing.** Senna generally induces evacuation 8 to 12 hours after oral dosing rather than immediately upon swallowing. Morning dosing risks unpredictable daytime urgency instead of morning bowel movement."
+          "body": ". 18:00.** The expected response falls between 02:00 and 06:00, starting almost two hours before help is available."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Take it after each meal because its effect depends on food volume.** Senna stimulates the myenteric plexus and alters intestinal electrolyte transport independently of meal volume, rather than needing food bulk like psyllium."
+          "body": ". 20:00.** The 8 to 12 hour delay places evacuation between 04:00 and 08:00, within the carer's 03:45 to 08:15 window."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Take it at bedtime because evacuation follows several hours after dosing.** Because senna typically produces evacuation 8 to 12 hours after administration, taking it at bedtime yields a morning bowel movement."
+          "body": ". 22:00.** A bedtime dose would suit help from about 06:00 to 10:00, but here the response would run past 08:15."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Take it at the urge to defecate because it acts locally in the rectum.** Local rectal action within 5 to 45 minutes characterizes suppositories (glycerin or bisacodyl) timed after breakfast for rectal outlet delay, not oral senna."
+          "body": ". 00:00.** The expected response from 08:00 to 12:00 falls almost entirely after the carer leaves."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Senna induces evacuation 8 to 12 hours after a dose, so it is taken at bedtime.**\n"
+        "text": "**Senna usually acts 8 to 12 hours after a dose. A dose at 20:00 places the expected response between 04:00 and 08:00, inside her assisted window.**\n"
       },
       {
         "options": [
@@ -88847,7 +88847,7 @@
         ]
       },
       {
-        "text": "\nTrap: Taking it at the urge is tempting as acting when needed, but rectal action describes suppositories, whereas senna works hours later.\n\nReference · Hazzard 8e, ch. 87, pp. 1372, 1377, Table 87-11."
+        "text": "\nTrap: Bedtime at 22:00 is the habitual senna time, but its 06:00 to 10:00 response window overruns the carer's departure at 08:15.\n\nReference · Hazzard 8e, ch. 87, pp. 1372–1374, Table 87-9. NICE CG49, recommendation 1.7.6."
       }
     ],
     "content_changed": true
@@ -159001,20 +159001,20 @@
     "id": "mcq-859c7a6c1d3be06baf0dcfc7",
     "sourceIndex": 1869,
     "kind": "practice",
-    "q": "An independently mobile 81-year-old man has mild to moderate chronic constipation despite lifestyle changes. He drinks well, has no suspected impaction or obstruction, and has not tried laxatives. Which initial treatment is appropriate?",
+    "q": "An independently mobile 81-year-old man has comfortable stools on one daily dose of psyllium. He mixes each dose in a full glass of water, drinks it promptly and takes his other morning prescriptions an hour later. Which change is indicated?",
     "o": [
-      "Start daily oral docusate and review the bowel response",
-      "Start daily oral psyllium and review the bowel response",
-      "Start oral magnesium citrate and review the bowel response",
-      "Start daily enema treatment and review the bowel response"
+      "Use a greater fluid volume",
+      "Increase the daily frequency",
+      "Substitute daily senna",
+      "Move the fiber to midday"
     ],
-    "c": 1,
+    "c": 3,
     "accepted": [
-      1
+      3
     ],
     "t": "Hazzard",
-    "explanation": "**A bulk laxative is the first drug for mobile older people who drink enough.**\n\n**A. Start daily oral docusate and review the bowel response.** Docusate sodium produces no effect on colonic motility and minimal laxative action even at 300 mg/day, proving significantly inferior to psyllium for softening stools and raising frequency.\n**B. Start daily oral psyllium and review the bowel response.** Daily bulk laxatives such as psyllium with adequate fluids are first-line drug therapy for ambulant older adults with mild-to-moderate constipation. Psyllium increases bowel movement frequency by a mean of 1.4 movements weekly and improves stool consistency and ease of evacuation.\n**C. Start oral magnesium citrate and review the bowel response.** Oral magnesium citrate causes forceful catharsis, risks dehydration and fecal incontinence, and can promote colonic pseudo-obstruction, making it unsuitable for older adults.\n**D. Start daily enema treatment and review the bowel response.** Enemas rely on colonic distension and lavage for acute fecal disimpaction or preventing recurrent impaction in poorly mobile neurogenic bowel patients. They are inappropriate as initial maintenance therapy for ambulant uncomplicated constipation.\n\nTrap: Daily docusate tempts as the gentlest first drug, but it was significantly inferior to psyllium; a bulk laxative with fluids comes first.\n\nReference · Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 87, pp. 1375–1376, 1378, Table 87-11",
-    "ref": "Hazzard Ch 87 — CONSTIPATION",
+    "explanation": "**Psyllium should be taken at least 2 hours apart from other oral medicines, because the bulk fiber can reduce their absorption. His one-hour gap is too short, while the rest of his regimen works.**\n\n**A. Use a greater fluid volume.** A full glass drunk promptly already meets the mixing requirement. More fluid would be right if he stirred the powder into only a little water, which risks a thick mass that can obstruct.\n**B. Increase the daily frequency.** One daily dose already gives comfortable stools, so there is nothing to escalate. A second dose would fit if his stools stayed hard or infrequent on one dose.\n**C. Substitute daily senna.** His stools are comfortable on fiber and he is mobile, so changing to a stimulant gains nothing. Senna would be the better choice if he were bedbound with poor fluid intake, when bulk fiber can worsen impaction.\n**D. Move the fiber to midday.** Taking his prescriptions only an hour after the psyllium falls short of the 2-hour separation, and a midday dose puts several hours between them.\n\nTrap: A greater fluid volume sounds like safer fiber use, but he already drinks a full glass promptly; the fault is the one-hour gap to his other medicines.\n\nReference · Hazzard 8e, ch. 87, pp. 1375, 1378, Table 87-11. Psyllium product information, Warnings, Ask a Doctor or Pharmacist and Directions.",
+    "ref": "Hazzard 8e, ch. 87, pp. 1375, 1378, Table 87-11. Psyllium product information, Warnings, Ask a Doctor or Pharmacist and Directions",
     "images": [],
     "topic": 12,
     "law": false,
@@ -159022,46 +159022,46 @@
     "chapterTitle": "Constipation",
     "sourceType": "Hazzard practice",
     "sourceChecked": {
-      "release": "v678",
-      "route": "fix70c-source-review",
-      "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed.",
-      "locator": "pp. 1375–1376, 1378, Table 87-11",
+      "release": "practice-rewrite-A4",
+      "route": "practice-rewrite",
+      "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 87",
+      "locator": "Hazzard 8e, ch. 87, pp. 1375, 1378, Table 87-11. Psyllium product information, Warnings, Ask a Doctor or Pharmacist and Directions",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-12T23:31:31+02:00"
+      "changedAt": "2026-12-16T02:10:23+00:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Start daily oral docusate and review the bowel response.** Docusate sodium produces no effect on colonic motility and minimal laxative action even at 300 mg/day, proving significantly inferior to psyllium for softening stools and raising frequency."
+          "body": ". Use a greater fluid volume.** A full glass drunk promptly already meets the mixing requirement. More fluid would be right if he stirred the powder into only a little water, which risks a thick mass that can obstruct."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Start daily oral psyllium and review the bowel response.** Daily bulk laxatives such as psyllium with adequate fluids are first-line drug therapy for ambulant older adults with mild-to-moderate constipation. Psyllium increases bowel movement frequency by a mean of 1.4 movements weekly and improves stool consistency and ease of evacuation."
+          "body": ". Increase the daily frequency.** One daily dose already gives comfortable stools, so there is nothing to escalate. A second dose would fit if his stools stayed hard or infrequent on one dose."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Start oral magnesium citrate and review the bowel response.** Oral magnesium citrate causes forceful catharsis, risks dehydration and fecal incontinence, and can promote colonic pseudo-obstruction, making it unsuitable for older adults."
+          "body": ". Substitute daily senna.** His stools are comfortable on fiber and he is mobile, so changing to a stimulant gains nothing. Senna would be the better choice if he were bedbound with poor fluid intake, when bulk fiber can worsen impaction."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Start daily enema treatment and review the bowel response.** Enemas rely on colonic distension and lavage for acute fecal disimpaction or preventing recurrent impaction in poorly mobile neurogenic bowel patients. They are inappropriate as initial maintenance therapy for ambulant uncomplicated constipation."
+          "body": ". Move the fiber to midday.** Taking his prescriptions only an hour after the psyllium falls short of the 2-hour separation, and a midday dose puts several hours between them."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**A bulk laxative is the first drug for mobile older people who drink enough.**\n"
+        "text": "**Psyllium should be taken at least 2 hours apart from other oral medicines, because the bulk fiber can reduce their absorption. His one-hour gap is too short, while the rest of his regimen works.**\n"
       },
       {
         "options": [
@@ -159084,7 +159084,7 @@
         ]
       },
       {
-        "text": "\nTrap: Daily docusate tempts as the gentlest first drug, but it was significantly inferior to psyllium; a bulk laxative with fluids comes first.\n\nReference · Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 87, pp. 1375–1376, 1378, Table 87-11"
+        "text": "\nTrap: A greater fluid volume sounds like safer fiber use, but he already drinks a full glass promptly; the fault is the one-hour gap to his other medicines.\n\nReference · Hazzard 8e, ch. 87, pp. 1375, 1378, Table 87-11. Psyllium product information, Warnings, Ask a Doctor or Pharmacist and Directions."
       }
     ],
     "content_changed": true
@@ -159093,20 +159093,20 @@
     "id": "mcq-4f79446ef4862cbe3286b78c",
     "sourceIndex": 1870,
     "kind": "practice",
-    "q": "A 77-year-old woman in the clinic has ulcerative colitis in remission on mesalamine. For 10 years she has also taken verapamil for hypertension and calcium tablets, passing a soft stool daily. Amitriptyline 10 mg at night was started 10 weeks ago for neuropathic pain. For 2 months she has strained to pass hard stools every 4 days. Her abdomen is soft. Which medicine change comes first?",
+    "q": "A 77-year-old woman with chronic constipation reports new soiling and an intermittent lump at the anus that disappears after defecation. Inspection and digital examination in the left lateral position are unrevealing. Which additional bedside maneuver best investigates the suspected cause?",
     "o": [
-      "Switch her blood-pressure tablets to another class",
-      "Switch her nerve-pain tablet to another class",
-      "Switch her calcium tablets to a calcium-rich diet",
-      "Switch her colitis tablets to another class"
+      "Examine the posterior vaginal wall",
+      "Test voluntary sphincter contraction",
+      "Observe bearing down on a commode",
+      "Elicit the cutaneous anal reflex"
     ],
-    "c": 1,
+    "c": 2,
     "accepted": [
-      1
+      2
     ],
     "t": "Hazzard",
-    "explanation": "**Anticholinergic drugs, including tricyclics such as amitriptyline, weaken gut smooth-muscle contraction, so a tricyclic started shortly before new constipation is the first drug to change.**\n\n**A. Switch her blood-pressure tablets to another class.** Verapamil can slow the lower bowel, but she passed a soft stool daily on it for 10 years, so it does not explain a change that is 2 months old.\n**B. Switch her nerve-pain tablet to another class.** Amitriptyline is the one new drug, and its antimuscarinic effect on gut muscle fits constipation that began soon after it was started.\n**C. Switch her calcium tablets to a calcium-rich diet.** Calcium supplements can constipate, but hers caused no trouble for 10 years, so stopping them leaves the new cause in place.\n**D. Switch her colitis tablets to another class.** Mesalamine is keeping her colitis in remission, and her stools stayed soft on it until the new drug was added.\n\nTrap: Switching her blood-pressure tablets is tempting because verapamil is among the most constipating calcium channel blockers, but 10 years of soft daily stools on it point to the newer drug.\n\nReference · Hazzard 8e, ch. 87, pp. 1358–1359, Table 87-5.",
-    "ref": "Hazzard 8e, ch. 87, pp. 1358–1359, Table 87-5",
+    "explanation": "**Prolonged straining can cause rectal prolapse, which leads to soiling. A small prolapse that reduces after defecation may show only when she strains seated, so she is observed bearing down on a commode.**\n\n**A. Examine the posterior vaginal wall.** A rectocele bulges into the vagina, not out through the anus. This examination would be right if she pressed on the vagina or perineum to complete emptying.\n**B. Test voluntary sphincter contraction.** A weak squeeze around the examining finger can explain soiling, but not a lump that protrudes and then disappears. It would be the right test if she soiled without any protrusion.\n**C. Observe bearing down on a commode.** Her lump has gone by the time she lies on the couch, so only straining in a seated position can reproduce the prolapse and confirm it.\n**D. Elicit the cutaneous anal reflex.** An absent reflex points to a sacral nerve lesion causing incontinence. It would be the right test if she also had perianal numbness or new bladder symptoms rather than a visible protrusion.\n\nTrap: Testing voluntary sphincter contraction is tempting because she soils, but it cannot show the protrusion; only seated straining reproduces a prolapse that reduces after defecation.\n\nReference · Hazzard 8e, ch. 87, pp. 1362, 1364–1365. NICE CG49, recommendation 1.2.3.",
+    "ref": "Hazzard 8e, ch. 87, pp. 1362, 1364–1365. NICE CG49, recommendation 1.2.3",
     "images": [],
     "topic": 12,
     "law": false,
@@ -159114,46 +159114,46 @@
     "chapterTitle": "Constipation",
     "sourceType": "Hazzard practice",
     "sourceChecked": {
-      "release": "v755",
-      "route": "fix78-harden",
+      "release": "practice-rewrite-A4",
+      "route": "practice-rewrite",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 87",
-      "locator": "ch. 87, pp. 1358–1359, Table 87-5",
+      "locator": "Hazzard 8e, ch. 87, pp. 1362, 1364–1365. NICE CG49, recommendation 1.2.3",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-14T00:28:52+00:00"
+      "changedAt": "2026-12-16T02:10:23+00:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Switch her blood-pressure tablets to another class.** Verapamil can slow the lower bowel, but she passed a soft stool daily on it for 10 years, so it does not explain a change that is 2 months old."
+          "body": ". Examine the posterior vaginal wall.** A rectocele bulges into the vagina, not out through the anus. This examination would be right if she pressed on the vagina or perineum to complete emptying."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Switch her nerve-pain tablet to another class.** Amitriptyline is the one new drug, and its antimuscarinic effect on gut muscle fits constipation that began soon after it was started."
+          "body": ". Test voluntary sphincter contraction.** A weak squeeze around the examining finger can explain soiling, but not a lump that protrudes and then disappears. It would be the right test if she soiled without any protrusion."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Switch her calcium tablets to a calcium-rich diet.** Calcium supplements can constipate, but hers caused no trouble for 10 years, so stopping them leaves the new cause in place."
+          "body": ". Observe bearing down on a commode.** Her lump has gone by the time she lies on the couch, so only straining in a seated position can reproduce the prolapse and confirm it."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Switch her colitis tablets to another class.** Mesalamine is keeping her colitis in remission, and her stools stayed soft on it until the new drug was added."
+          "body": ". Elicit the cutaneous anal reflex.** An absent reflex points to a sacral nerve lesion causing incontinence. It would be the right test if she also had perianal numbness or new bladder symptoms rather than a visible protrusion."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Anticholinergic drugs, including tricyclics such as amitriptyline, weaken gut smooth-muscle contraction, so a tricyclic started shortly before new constipation is the first drug to change.**\n"
+        "text": "**Prolonged straining can cause rectal prolapse, which leads to soiling. A small prolapse that reduces after defecation may show only when she strains seated, so she is observed bearing down on a commode.**\n"
       },
       {
         "options": [
@@ -159176,7 +159176,7 @@
         ]
       },
       {
-        "text": "\nTrap: Switching her blood-pressure tablets is tempting because verapamil is among the most constipating calcium channel blockers, but 10 years of soft daily stools on it point to the newer drug.\n\nReference · Hazzard 8e, ch. 87, pp. 1358–1359, Table 87-5."
+        "text": "\nTrap: Testing voluntary sphincter contraction is tempting because she soils, but it cannot show the protrusion; only seated straining reproduces a prolapse that reduces after defecation.\n\nReference · Hazzard 8e, ch. 87, pp. 1362, 1364–1365. NICE CG49, recommendation 1.2.3."
       }
     ],
     "content_changed": true
@@ -159461,20 +159461,20 @@
     "id": "mcq-ef4f7eff887a5a2cc0e0d0fb",
     "sourceIndex": 1874,
     "kind": "practice",
-    "q": "An 88-year-old woman in a nursing home has barely walked since a stroke. Despite daily senna, lactulose and glycerin suppositories, she has needed manual evacuation of the rectum 3 times this year, most recently yesterday. Her rectum is now empty, and her creatinine clearance is 26 mL/min. A weekly enema is planned. Which type suits her?",
+    "q": "An 88-year-old woman who had a stroke has had 3 rectal impactions despite supervised laxatives and daily suppositories. Stool softening increases leakage. After the latest evacuation, radiography shows minimal stool. Creatinine clearance is 26 mL/min. Which addition to the bowel program fits now?",
     "o": [
-      "Phosphate enema, 1 unit each week",
-      "Tap water enema, 500 mL each week",
-      "Mineral oil enema, 200 mL each week",
-      "Soapsuds enema, 1500 mL each week"
+      "Higher oral laxative doses",
+      "Weekly tap-water enemas",
+      "Oil retention enemas",
+      "Weekly phosphate enemas"
     ],
     "c": 1,
     "accepted": [
       1
     ],
     "t": "Hazzard",
-    "explanation": "**Tap water enemas, 500 mL, are the safest type for regular use, whereas regular phosphate enemas are avoided in renal impairment because phosphate can rise dangerously.** Weekly enemas help people with poor mobility whose impactions recur despite laxatives and suppositories.\n\n**A. Phosphate enema, 1 unit each week.** Her creatinine clearance of 26 mL/min makes regular phosphate enemas unsafe, because dangerous hyperphosphatemia has been reported in renal impairment.\n**B. Tap water enema, 500 mL each week.** Her impactions recur despite laxatives and suppositories, and tap water works by distending and washing out the bowel without a phosphate load.\n**C. Mineral oil enema, 200 mL each week.** Oil retention enemas are used to loosen a retained mass, and hers has already been cleared. They can also cause incontinence.\n**D. Soapsuds enema, 1500 mL each week.** Soapsuds enemas cause accumulated damage to the rectal mucosa and should be kept out of older people's care.\n\nTrap: The phosphate enema is tempting because it is quick and easy to give, but repeated doses are dangerous with her creatinine clearance of 26 mL/min.\n\nReference · Hazzard 8e, ch. 87, pp. 1374, 1376, Table 87-9.",
-    "ref": "Hazzard 8e, ch. 87, pp. 1374, 1376, Table 87-9",
+    "explanation": "**Recurrent impaction despite regular laxatives and suppositories calls for a weekly enema once the bowel is clear. With creatinine clearance of 26 mL/min, tap water is used, because phosphate accumulates when renal function is impaired.**\n\n**A. Higher oral laxative doses.** Further softening already causes leakage, so more oral laxative trades impaction for incontinence. Titration would fit if her stool stayed hard and leakage were not a problem.\n**B. Weekly tap-water enemas.** A regular enema prevents the next distal impaction after clearance, and a 500 mL tap-water enema carries no phosphate load for her reduced creatinine clearance.\n**C. Oil retention enemas.** Oil softens a hard impacted mass before it is removed. It would fit if radiography still showed impacted stool, but her bowel has just been cleared.\n**D. Weekly phosphate enemas.** Repeated phosphate enemas risk dangerous phosphate accumulation at a creatinine clearance of 26 mL/min. A phosphate enema would be a reasonable weekly choice only if her renal function were normal.\n\nTrap: Weekly phosphate enemas follow the right schedule, but her creatinine clearance of 26 mL/min makes phosphate accumulation a real hazard; tap water gives the same regular evacuation safely.\n\nReference · Hazzard 8e, ch. 87, pp. 1371, 1374, 1376, 1378, Tables 87-9 and 87-11. NICE CG49, recommendations 1.7.5 and 1.7.9.",
+    "ref": "Hazzard 8e, ch. 87, pp. 1371, 1374, 1376, 1378, Tables 87-9 and 87-11. NICE CG49, recommendations 1.7.5 and 1.7.9",
     "images": [],
     "topic": 12,
     "law": false,
@@ -159482,46 +159482,46 @@
     "chapterTitle": "Constipation",
     "sourceType": "Hazzard practice",
     "sourceChecked": {
-      "release": "v678",
-      "route": "fix78-harden",
+      "release": "practice-rewrite-A4",
+      "route": "practice-rewrite",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 87",
-      "locator": "ch. 87, pp. 1374, 1376, Table 87-9",
+      "locator": "Hazzard 8e, ch. 87, pp. 1371, 1374, 1376, 1378, Tables 87-9 and 87-11. NICE CG49, recommendations 1.7.5 and 1.7.9",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-14T00:28:52+00:00"
+      "changedAt": "2026-12-16T02:10:23+00:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Phosphate enema, 1 unit each week.** Her creatinine clearance of 26 mL/min makes regular phosphate enemas unsafe, because dangerous hyperphosphatemia has been reported in renal impairment."
+          "body": ". Higher oral laxative doses.** Further softening already causes leakage, so more oral laxative trades impaction for incontinence. Titration would fit if her stool stayed hard and leakage were not a problem."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Tap water enema, 500 mL each week.** Her impactions recur despite laxatives and suppositories, and tap water works by distending and washing out the bowel without a phosphate load."
+          "body": ". Weekly tap-water enemas.** A regular enema prevents the next distal impaction after clearance, and a 500 mL tap-water enema carries no phosphate load for her reduced creatinine clearance."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Mineral oil enema, 200 mL each week.** Oil retention enemas are used to loosen a retained mass, and hers has already been cleared. They can also cause incontinence."
+          "body": ". Oil retention enemas.** Oil softens a hard impacted mass before it is removed. It would fit if radiography still showed impacted stool, but her bowel has just been cleared."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Soapsuds enema, 1500 mL each week.** Soapsuds enemas cause accumulated damage to the rectal mucosa and should be kept out of older people's care."
+          "body": ". Weekly phosphate enemas.** Repeated phosphate enemas risk dangerous phosphate accumulation at a creatinine clearance of 26 mL/min. A phosphate enema would be a reasonable weekly choice only if her renal function were normal."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Tap water enemas, 500 mL, are the safest type for regular use, whereas regular phosphate enemas are avoided in renal impairment because phosphate can rise dangerously.** Weekly enemas help people with poor mobility whose impactions recur despite laxatives and suppositories.\n"
+        "text": "**Recurrent impaction despite regular laxatives and suppositories calls for a weekly enema once the bowel is clear. With creatinine clearance of 26 mL/min, tap water is used, because phosphate accumulates when renal function is impaired.**\n"
       },
       {
         "options": [
@@ -159544,7 +159544,7 @@
         ]
       },
       {
-        "text": "\nTrap: The phosphate enema is tempting because it is quick and easy to give, but repeated doses are dangerous with her creatinine clearance of 26 mL/min.\n\nReference · Hazzard 8e, ch. 87, pp. 1374, 1376, Table 87-9."
+        "text": "\nTrap: Weekly phosphate enemas follow the right schedule, but her creatinine clearance of 26 mL/min makes phosphate accumulation a real hazard; tap water gives the same regular evacuation safely.\n\nReference · Hazzard 8e, ch. 87, pp. 1371, 1374, 1376, 1378, Tables 87-9 and 87-11. NICE CG49, recommendations 1.7.5 and 1.7.9."
       }
     ],
     "content_changed": true
@@ -159830,20 +159830,20 @@
     "id": "mcq-264a1c8fb49bc98c4c0a2673",
     "sourceIndex": 1878,
     "kind": "practice",
-    "q": "An 84-year-old man with cognitive decline reports new constipation after a medication change. He also takes over-the-counter products. Which approach is appropriate for the initial assessment?",
+    "q": "An 84-year-old man with dementia takes laxatives but rarely senses an urge to defecate. Examination finds retained soft stool. Imaging shows a 4.8 cm rectal diameter and a maximum colonic diameter of 5.9 cm, without acute obstruction. Which interpretation best accounts for his constipation?",
     "o": [
-      "Select an empirical laxative regimen from the reported bowel-movement frequency.",
-      "Base treatment selection on stool frequency rather than difficulties with evacuation.",
-      "Review medications and diet and perform focused abdominal and rectal examinations.",
-      "Interpret watery fecal leakage as diarrhea and select a bowel-slowing treatment."
+      "Colonic transit has slowed",
+      "Acquired megacolon has developed",
+      "Distal compliance has increased",
+      "Pelvic floor contracts paradoxically"
     ],
     "c": 2,
     "accepted": [
       2
     ],
     "t": "Hazzard",
-    "explanation": "**Constipation is assessed for its predisposing causes, with abdominal and rectal examination.**\n\n**A. Select an empirical laxative regimen from the reported bowel-movement frequency.** Reduced stool frequency is an insensitive marker of constipation in older adults, as fewer than 10% pass two or fewer stools weekly and over 50% have daily movements. Empirical prescribing without examination misses medication causes and impaction.\n**B. Base treatment selection on stool frequency rather than difficulties with evacuation.** Difficulty with evacuation and rectal outlet delay are primary symptoms in older adults, with 65% reporting persistent straining and 21% having outlet delay, so relying solely on stool frequency overlooks the main problem.\n**C. Review medications and diet and perform focused abdominal and rectal examinations.** Reviewing prescribed and over-the-counter drugs and diet, then examining the abdomen and rectum, finds the cause and any impaction.\n**D. Interpret watery fecal leakage as diarrhea and select a bowel-slowing treatment.** Watery fecal leakage often represents overflow incontinence around retained stool. Giving a bowel-slowing drug before a rectal examination worsens impaction.\n\nTrap: Choosing a laxative from bowel frequency tempts as practical, but frequency is a poor marker in older people; drugs and diet are reviewed and the rectum examined first.\n\nReference · Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 87, pp. 1355, 1363–1364, Table 87-2",
-    "ref": "Hazzard Ch 87 — CONSTIPATION",
+    "explanation": "**A rectal diameter above 4 cm with soft stool he does not feel points to rectal dysmotility: a more compliant, less sensitive rectum fills without signaling an urge.**\n\n**A. Colonic transit has slowed.** Slow transit leaves stool spread through the colon with a normal-caliber rectum. It would fit if imaging showed proximal loading and the rectum were not dilated, but his retention sits in a widened rectum.\n**B. Acquired megacolon has developed.** This needs a colonic diameter above 6.5 cm without obstruction, and his maximum is 5.9 cm. A wider colon on the same film would make it the answer.\n**C. Distal compliance has increased.** A rectum stretched beyond 4 cm accommodates soft stool at low pressure, so he rarely senses an urge and stool is retained despite laxatives.\n**D. Pelvic floor contracts paradoxically.** In this disorder the patient feels the urge and strains, but the pelvic floor tightens and blocks expulsion. He rarely senses an urge at all; it would be the answer if he strained repeatedly and the anal canal tightened as he bore down on digital examination.\n\nTrap: Acquired megacolon is tempting when the bowel looks wide, but his colon at 5.9 cm stays below the 6.5 cm cutoff; only the rectum exceeds its 4 cm limit.\n\nReference · Hazzard 8e, ch. 87, pp. 1357 and 1364–1365.",
+    "ref": "Hazzard 8e, ch. 87, pp. 1357 and 1364–1365",
     "images": [],
     "topic": 12,
     "law": false,
@@ -159851,46 +159851,46 @@
     "chapterTitle": "Constipation",
     "sourceType": "Hazzard practice",
     "sourceChecked": {
-      "release": "v678",
-      "route": "fix70c-source-review",
-      "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed.",
-      "locator": "pp. 1363–1364",
+      "release": "practice-rewrite-A4",
+      "route": "practice-rewrite",
+      "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 87",
+      "locator": "Hazzard 8e, ch. 87, pp. 1357 and 1364–1365",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-12T23:31:31+02:00"
+      "changedAt": "2026-12-16T02:10:23+00:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Select an empirical laxative regimen from the reported bowel-movement frequency.** Reduced stool frequency is an insensitive marker of constipation in older adults, as fewer than 10% pass two or fewer stools weekly and over 50% have daily movements. Empirical prescribing without examination misses medication causes and impaction."
+          "body": ". Colonic transit has slowed.** Slow transit leaves stool spread through the colon with a normal-caliber rectum. It would fit if imaging showed proximal loading and the rectum were not dilated, but his retention sits in a widened rectum."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Base treatment selection on stool frequency rather than difficulties with evacuation.** Difficulty with evacuation and rectal outlet delay are primary symptoms in older adults, with 65% reporting persistent straining and 21% having outlet delay, so relying solely on stool frequency overlooks the main problem."
+          "body": ". Acquired megacolon has developed.** This needs a colonic diameter above 6.5 cm without obstruction, and his maximum is 5.9 cm. A wider colon on the same film would make it the answer."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Review medications and diet and perform focused abdominal and rectal examinations.** Reviewing prescribed and over-the-counter drugs and diet, then examining the abdomen and rectum, finds the cause and any impaction."
+          "body": ". Distal compliance has increased.** A rectum stretched beyond 4 cm accommodates soft stool at low pressure, so he rarely senses an urge and stool is retained despite laxatives."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Interpret watery fecal leakage as diarrhea and select a bowel-slowing treatment.** Watery fecal leakage often represents overflow incontinence around retained stool. Giving a bowel-slowing drug before a rectal examination worsens impaction."
+          "body": ". Pelvic floor contracts paradoxically.** In this disorder the patient feels the urge and strains, but the pelvic floor tightens and blocks expulsion. He rarely senses an urge at all; it would be the answer if he strained repeatedly and the anal canal tightened as he bore down on digital examination."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Constipation is assessed for its predisposing causes, with abdominal and rectal examination.**\n"
+        "text": "**A rectal diameter above 4 cm with soft stool he does not feel points to rectal dysmotility: a more compliant, less sensitive rectum fills without signaling an urge.**\n"
       },
       {
         "options": [
@@ -159913,9 +159913,10 @@
         ]
       },
       {
-        "text": "\nTrap: Choosing a laxative from bowel frequency tempts as practical, but frequency is a poor marker in older people; drugs and diet are reviewed and the rectum examined first.\n\nReference · Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 87, pp. 1355, 1363–1364, Table 87-2"
+        "text": "\nTrap: Acquired megacolon is tempting when the bowel looks wide, but his colon at 5.9 cm stays below the 6.5 cm cutoff; only the rectum exceeds its 4 cm limit.\n\nReference · Hazzard 8e, ch. 87, pp. 1357 and 1364–1365."
       }
-    ]
+    ],
+    "content_changed": true
   },
   {
     "id": "mcq-97a3c8e68cd7ff9065a45ca4",
@@ -261900,20 +261901,20 @@
     "id": "mcq-71c148e2566fe38e50c01d15",
     "sourceIndex": 4829,
     "kind": "practice",
-    "q": "A frail nursing-home resident has long-standing fecal incontinence with continuous soiling and fecal impaction on rectal examination. Which regimen resolved incontinence in 94% of fully adherent residents with this problem?",
+    "q": "A 79-year-old man with a conus medullaris injury has recurrent distal impaction. After clearance, soft stool reaches the rectum but is not expelled despite scheduled glycerin suppositories. Higher oral laxative doses cause leakage. Anal tone is flaccid and the anal reflex is absent. Which change best targets the residual problem?",
     "o": [
-      "Daily lactulose and suppositories with weekly enemas",
-      "Enemas until no further response, then lactulose",
-      "A stool-softener regimen of daily docusate",
-      "Pads and absorbent undergarments alone"
+      "Manual rectal evacuation",
+      "More oral lactulose",
+      "Oil retention enemas",
+      "Rectal bisacodyl therapy"
     ],
-    "c": 1,
+    "c": 0,
     "accepted": [
-      1
+      0
     ],
     "t": "Hazzard",
-    "explanation": "**Overflow incontinence from fecal impaction is treated by clearing the rectum completely and maintaining regular evacuation.**\n\n**A. Daily lactulose and suppositories with weekly enemas.** Daily lactulose with suppositories and weekly enemas resolved overflow incontinence only when complete rectal emptying was consistently achieved over 2 months. It did not match the 94% immediate disimpaction protocol.\n**B. Enemas until no further response, then lactulose.** Overflow from fecal impaction underlies 52% of long-standing fecal incontinence in frail nursing-home residents. Emptying the rectum with enemas until no further response followed by maintenance lactulose resolved incontinence completely in 94% with full adherence.\n**C. A stool-softener regimen of daily docusate.** Docusate sodium has no effect on colonic motility and little or no laxative action even at 300 mg/day. It cannot clear an established impaction.\n**D. Pads and absorbent undergarments alone.** Passive nursing containment with pads leaves overflow impaction untreated, perpetuating morbidity, isolation, and hospitalization.\n\nTrap: Daily lactulose with suppositories and weekly enemas tempts as a fuller regimen, but it worked only with complete emptying; enemas until no response, then lactulose, resolved 94%.\n\nReference · Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 87, pp. 1361, 1376",
-    "ref": "Hazzard 8e Ch 87 - p1361",
+    "explanation": "**A lower motor neuron bowel, with flaccid anal tone and no anal reflex, responds poorly to rectal stimulants. Regular manual evacuation, with stool kept firm, is the standard way to empty it.**\n\n**A. Manual rectal evacuation.** With the sacral reflex arc lost, suppositories and digital stimulation cannot reliably trigger emptying, so stool reaching his rectum is removed manually on a regular schedule.\n**B. More oral lactulose.** Soft stool already reaches the rectum, and higher oral doses have caused leakage through his flaccid sphincter. More osmotic laxative would fit only if stool were hard or slow to arrive.\n**C. Oil retention enemas.** Oil softens a hard impacted mass before removal, whereas his rectum has been cleared and the stool reaching it is soft.\n**D. Rectal bisacodyl therapy.** A bisacodyl suppository is the next step after glycerin in a reflex bowel, where the anal reflex survives an injury above the conus. In his areflexic bowel a stimulant cannot produce reflex emptying.\n\nTrap: Rectal bisacodyl is the usual step up from glycerin after spinal injury, but it works through the sacral reflex, which his flaccid tone and absent anal reflex show is lost.\n\nReference · Hazzard 8e, pp. 1376–1378, Table 87-11 and NICE CG49, recommendations 1.7.5 and 1.7.9.",
+    "ref": "Hazzard 8e, pp. 1376–1378, Table 87-11 and NICE CG49, recommendations 1.7.5 and 1.7.9",
     "images": [],
     "topic": 12,
     "law": false,
@@ -261927,34 +261928,34 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Daily lactulose and suppositories with weekly enemas.** Daily lactulose with suppositories and weekly enemas resolved overflow incontinence only when complete rectal emptying was consistently achieved over 2 months. It did not match the 94% immediate disimpaction protocol."
+          "body": ". Manual rectal evacuation.** With the sacral reflex arc lost, suppositories and digital stimulation cannot reliably trigger emptying, so stool reaching his rectum is removed manually on a regular schedule."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Enemas until no further response, then lactulose.** Overflow from fecal impaction underlies 52% of long-standing fecal incontinence in frail nursing-home residents. Emptying the rectum with enemas until no further response followed by maintenance lactulose resolved incontinence completely in 94% with full adherence."
+          "body": ". More oral lactulose.** Soft stool already reaches the rectum, and higher oral doses have caused leakage through his flaccid sphincter. More osmotic laxative would fit only if stool were hard or slow to arrive."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". A stool-softener regimen of daily docusate.** Docusate sodium has no effect on colonic motility and little or no laxative action even at 300 mg/day. It cannot clear an established impaction."
+          "body": ". Oil retention enemas.** Oil softens a hard impacted mass before removal, whereas his rectum has been cleared and the stool reaching it is soft."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Pads and absorbent undergarments alone.** Passive nursing containment with pads leaves overflow impaction untreated, perpetuating morbidity, isolation, and hospitalization."
+          "body": ". Rectal bisacodyl therapy.** A bisacodyl suppository is the next step after glycerin in a reflex bowel, where the anal reflex survives an injury above the conus. In his areflexic bowel a stimulant cannot produce reflex emptying."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Overflow incontinence from fecal impaction is treated by clearing the rectum completely and maintaining regular evacuation.**\n"
+        "text": "**A lower motor neuron bowel, with flaccid anal tone and no anal reflex, responds poorly to rectal stimulants. Regular manual evacuation, with stool kept firm, is the standard way to empty it.**\n"
       },
       {
         "options": [
@@ -261977,16 +261978,16 @@
         ]
       },
       {
-        "text": "\nTrap: Daily lactulose with suppositories and weekly enemas tempts as a fuller regimen, but it worked only with complete emptying; enemas until no response, then lactulose, resolved 94%.\n\nReference · Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 87, pp. 1361, 1376"
+        "text": "\nTrap: Rectal bisacodyl is the usual step up from glycerin after spinal injury, but it works through the sacral reflex, which his flaccid tone and absent anal reflex show is lost.\n\nReference · Hazzard 8e, pp. 1376–1378, Table 87-11 and NICE CG49, recommendations 1.7.5 and 1.7.9."
       }
     ],
     "sourceChecked": {
-      "release": "v678",
-      "route": "fix70c-source-review",
-      "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed.",
-      "locator": "pp. 1361, 1376",
+      "release": "practice-rewrite-A4",
+      "route": "practice-rewrite",
+      "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 87",
+      "locator": "Hazzard 8e, pp. 1376–1378, Table 87-11 and NICE CG49, recommendations 1.7.5 and 1.7.9",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-12T23:31:31+02:00"
+      "changedAt": "2026-12-16T02:10:23+00:00"
     },
     "content_changed": true
   },
@@ -513342,20 +513343,20 @@
     "id": "mcq-644f0e046a4e607e878ab117",
     "sourceIndex": 7317,
     "kind": "practice",
-    "q": "A 68-year-old woman has progressive amnesia, impaired planning and loss of independence over 18 months. Her mother and maternal grandfather developed similar syndromes at 57 and 59. Cerebral amyloid imaging is positive. While considering an amyloid-directed treatment she learns that she carries one apolipoprotein E epsilon 4 allele. At a family meeting, which use of this specific result is justified?",
+    "q": "A 68-year-old woman with mild Alzheimer dementia wishes to start lecanemab. Her cerebrospinal fluid shows a low amyloid-beta 42/40 ratio. Her mother developed dementia at 84. Which test should she have before treatment begins?",
     "o": [
-      "Assign definite disease by mutation",
-      "Inform the treatment risk discussion",
-      "Close the family mutation evaluation",
-      "Predict which children will be affected"
+      "Familial dementia gene panel",
+      "Cerebral amyloid imaging",
+      "Brain glucose metabolism scan",
+      "Apolipoprotein E genotyping"
     ],
-    "c": 1,
+    "c": 3,
     "accepted": [
-      1
+      3
     ],
     "t": "Hazzard",
-    "explanation": "**Apolipoprotein E genotype informs the safety discussion for amyloid-directed therapy. A single epsilon 4 allele cannot establish a deterministic cause in the family.**\n\n**A. Assign definite disease by mutation.** A pathogenic deterministic mutation can support this classification. The epsilon 4 variant does not meet that criterion.\n**B. Inform the treatment risk discussion.** The genotype can guide counseling on treatment safety even though its diagnostic role is limited.\n**C. Close the family mutation evaluation.** The pedigree still suggests dominant inheritance. Onset after 65 in the patient does not exclude that possibility.\n**D. Predict which children will be affected.** Susceptibility alleles and deterministic mutations have different implications. Inheriting epsilon 4 alone does not establish who will develop disease.\n\nTrap: Assigning definite disease by mutation requires a causal variant. The family pattern does not convert a risk allele into one.\n\nReference · Hazzard 8e, ch. 59, pp. 895, 897–898, 906 and Dickerson et al., Alzheimer’s Association specialty evaluation guideline, PMC11772716, recommendation 19 and section 2.11.",
-    "ref": "Hazzard 8e, ch. 59, pp. 895, 897–898, 906 and Dickerson et al., Alzheimer’s Association specialty evaluation guideline, PMC11772716, recommendation 19 and section 2.11",
+    "explanation": "**Before lecanemab, apolipoprotein E genotyping is advised because epsilon 4 carriers, most of all homozygotes, carry the highest risk of amyloid-related imaging abnormalities, the treatment's brain edema and microbleeds. Her amyloid status is already confirmed.**\n\n**A. Familial dementia gene panel.** Testing for causal mutations fits early-onset dementia across several relatives. Her mother's onset at 84 points to ordinary late-onset disease, and a panel would not inform treatment safety.\n**B. Cerebral amyloid imaging.** Amyloid positivity must be shown before treatment, by imaging or cerebrospinal fluid. Her low amyloid-beta 42/40 ratio already shows it; amyloid imaging would be the test if no biomarker had been done.\n**C. Brain glucose metabolism scan.** A glucose metabolism scan helps when the type of neurodegeneration is uncertain. Her diagnosis is biomarker-supported, and the scan plays no part in treatment eligibility.\n**D. Apolipoprotein E genotyping.** With amyloid confirmed, the outstanding pre-treatment question is her risk of amyloid-related imaging abnormalities, which is highest in epsilon 4 homozygotes and shapes her counseling and monitoring.\n\nTrap: Cerebral amyloid imaging is the familiar first step toward anti-amyloid treatment, but her cerebrospinal fluid has already confirmed amyloid pathology.\n\nReference · Hazzard 8e, ch. 59, pp. 895, 898 and 906. Dickerson et al., Alzheimer's Association specialty evaluation guideline 2024, sections 2.8, 2.10 and 2.11, Box 2. Van Dyck et al., New England Journal of Medicine 2023, Table 3 and Discussion, PDF pp. 9–11.",
+    "ref": "Hazzard 8e, ch. 59, pp. 895, 898 and 906. Dickerson et al., Alzheimer's Association specialty evaluation guideline 2024, sections 2.8, 2.10 and 2.11, Box 2. Van Dyck et al., New England Journal of Medicine 2023, Table 3 and Discussion, PDF pp. 9–11",
     "images": [],
     "topic": 6,
     "law": false,
@@ -513363,46 +513364,46 @@
     "chapterTitle": "Dementia Including Alzheimer Disease",
     "sourceType": "Hazzard practice",
     "sourceChecked": {
-      "release": "practice-rewrite-3",
+      "release": "practice-rewrite-A4",
       "route": "practice-rewrite",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 59",
-      "locator": "Hazzard 8e, ch. 59, pp. 895, 897–898, 906 and Dickerson et al., Alzheimer’s Association specialty evaluation guideline, PMC11772716, recommendation 19 and section 2.11",
+      "locator": "Hazzard 8e, ch. 59, pp. 895, 898 and 906. Dickerson et al., Alzheimer's Association specialty evaluation guideline 2024, sections 2.8, 2.10 and 2.11, Box 2. Van Dyck et al., New England Journal of Medicine 2023, Table 3 and Discussion, PDF pp. 9–11",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-15T21:45:30+00:00"
+      "changedAt": "2026-12-16T02:10:23+00:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Assign definite disease by mutation.** A pathogenic deterministic mutation can support this classification. The epsilon 4 variant does not meet that criterion."
+          "body": ". Familial dementia gene panel.** Testing for causal mutations fits early-onset dementia across several relatives. Her mother's onset at 84 points to ordinary late-onset disease, and a panel would not inform treatment safety."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Inform the treatment risk discussion.** The genotype can guide counseling on treatment safety even though its diagnostic role is limited."
+          "body": ". Cerebral amyloid imaging.** Amyloid positivity must be shown before treatment, by imaging or cerebrospinal fluid. Her low amyloid-beta 42/40 ratio already shows it; amyloid imaging would be the test if no biomarker had been done."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Close the family mutation evaluation.** The pedigree still suggests dominant inheritance. Onset after 65 in the patient does not exclude that possibility."
+          "body": ". Brain glucose metabolism scan.** A glucose metabolism scan helps when the type of neurodegeneration is uncertain. Her diagnosis is biomarker-supported, and the scan plays no part in treatment eligibility."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Predict which children will be affected.** Susceptibility alleles and deterministic mutations have different implications. Inheriting epsilon 4 alone does not establish who will develop disease."
+          "body": ". Apolipoprotein E genotyping.** With amyloid confirmed, the outstanding pre-treatment question is her risk of amyloid-related imaging abnormalities, which is highest in epsilon 4 homozygotes and shapes her counseling and monitoring."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Apolipoprotein E genotype informs the safety discussion for amyloid-directed therapy. A single epsilon 4 allele cannot establish a deterministic cause in the family.**\n"
+        "text": "**Before lecanemab, apolipoprotein E genotyping is advised because epsilon 4 carriers, most of all homozygotes, carry the highest risk of amyloid-related imaging abnormalities, the treatment's brain edema and microbleeds. Her amyloid status is already confirmed.**\n"
       },
       {
         "options": [
@@ -513425,7 +513426,7 @@
         ]
       },
       {
-        "text": "\nTrap: Assigning definite disease by mutation requires a causal variant. The family pattern does not convert a risk allele into one.\n\nReference · Hazzard 8e, ch. 59, pp. 895, 897–898, 906 and Dickerson et al., Alzheimer’s Association specialty evaluation guideline, PMC11772716, recommendation 19 and section 2.11."
+        "text": "\nTrap: Cerebral amyloid imaging is the familiar first step toward anti-amyloid treatment, but her cerebrospinal fluid has already confirmed amyloid pathology.\n\nReference · Hazzard 8e, ch. 59, pp. 895, 898 and 906. Dickerson et al., Alzheimer's Association specialty evaluation guideline 2024, sections 2.8, 2.10 and 2.11, Box 2. Van Dyck et al., New England Journal of Medicine 2023, Table 3 and Discussion, PDF pp. 9–11."
       }
     ],
     "content_changed": true
@@ -515698,20 +515699,20 @@
     "id": "mcq-8adcaa1ba871bc09926a4df1",
     "sourceIndex": 7343,
     "kind": "practice",
-    "q": "A 79-year-old woman in rehabilitation has weak grip, slow gait and exhaustion. After recovery from delirium, persistent memory impairment is confirmed on testing. She still pays bills correctly using reminders, although more slowly. She needs help bathing solely because of shoulder pain. Which interpretation best informs her rehabilitation plan?",
+    "q": "A 79-year-old woman has lost 5 kg unintentionally over the past year, with weak grip and slow gait. Her daughter notes forgetfulness. Memory testing is below age norms, but she manages her bills and medications using reminders. Attention is normal. Which diagnosis best describes her?",
     "o": [
-      "The decline is purely subjective",
-      "Cognitive frailty merits consideration",
-      "Her finances establish mild dementia",
-      "Bathing assistance indicates moderate dementia"
+      "Frailty with mild cognitive impairment",
+      "Frailty with subjective cognitive decline",
+      "Frailty with early-stage dementia",
+      "Frailty with hypoactive delirium"
     ],
-    "c": 1,
+    "c": 0,
     "accepted": [
-      1
+      0
     ],
     "t": "Hazzard",
-    "explanation": "**Cognitive independence is preserved despite physical dependence. Coexisting physical frailty and potentially reversible cognitive impairment without dementia fit cognitive frailty.**\n\n**A. The decline is purely subjective.** Performance below the expected range on objective testing goes beyond a subjective complaint.\n**B. Cognitive frailty merits consideration.** The three physical findings meet the frailty phenotype threshold. Potentially reversible cognitive impairment alongside frailty warrants consideration of this syndrome.\n**C. Her finances establish mild dementia.** Needing extra time and reminders is compatible with continued independence because she still manages the payments herself.\n**D. Bathing assistance indicates moderate dementia.** The need for physical help reflects shoulder pain, whereas cognitive dependence in basic care would support this stage.\n\nTrap: The slower handling of finances can look like mild dementia, but she still completes transactions correctly with compensatory aids.\n\nReference · Hazzard 8e, ch. 59, pp. 896, 907, 915, Table 59-2. Jack et al., Alzheimer's & Dementia 2024, Table 6 and Izquierdo et al., J Nutr Health Aging 2025, section 4.1.4. Montero-Odasso et al., Age Ageing 2022, Assessment and algorithm flow.",
-    "ref": "Hazzard 8e, ch. 59, pp. 896, 907, 915, Table 59-2. Jack et al., Alzheimer's & Dementia 2024, Table 6 and Izquierdo et al., J Nutr Health Aging 2025, section 4.1.4. Montero-Odasso et al., Age Ageing 2022, Assessment and algorithm flow",
+    "explanation": "**Cognitive frailty is physical frailty, at least 3 of the 5 Fried criteria, with mild cognitive impairment and no dementia. Her frailty is fixed by 3 criteria; the cognitive label turns on testing and independence.**\n\n**A. Frailty with mild cognitive impairment.** Her memory testing is objectively below age norms, and she still runs her bills and medications with reminders, which keeps her short of dementia. With weight loss, weak grip and slow gait she meets cognitive frailty.\n**B. Frailty with subjective cognitive decline.** Subjective cognitive decline is reported forgetfulness with normal test performance. It would apply if her memory testing were within age norms, but it is below them.\n**C. Frailty with early-stage dementia.** Dementia needs cognitive loss that takes away independence in daily tasks. It would apply if someone else had to take over her bills or medications, but she manages them with reminders.\n**D. Frailty with hypoactive delirium.** Delirium is an acute disturbance of attention. It would fit if her attention fluctuated after a recent illness, but her attention is normal and the change has evolved over a year.\n\nTrap: Frailty with early-stage dementia is tempting once testing is abnormal, but using reminders to keep managing her own bills and medications keeps her within mild cognitive impairment.\n\nReference · Hazzard 8e, ch. 59, pp. 896 and 907, Table 59-2 and ch. 42, p. 627. Jack et al., Alzheimer's and Dementia 2024, Table 6. Izquierdo et al., Journal of Nutrition, Health and Aging 2025, section 4.1.4 and Montero-Odasso et al., Age and Ageing 2022, Assessment and algorithm flow.",
+    "ref": "Hazzard 8e, ch. 59, pp. 896 and 907, Table 59-2 and ch. 42, p. 627. Jack et al., Alzheimer's and Dementia 2024, Table 6. Izquierdo et al., Journal of Nutrition, Health and Aging 2025, section 4.1.4 and Montero-Odasso et al., Age and Ageing 2022, Assessment and algorithm flow",
     "images": [],
     "topic": 6,
     "law": false,
@@ -515719,46 +515720,46 @@
     "chapterTitle": "Dementia Including Alzheimer Disease",
     "sourceType": "Hazzard practice",
     "sourceChecked": {
-      "release": "practice-rewrite-3",
+      "release": "practice-rewrite-A4",
       "route": "practice-rewrite",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 59",
-      "locator": "Hazzard 8e, ch. 59, pp. 896, 907, 915, Table 59-2. Jack et al., Alzheimer's & Dementia 2024, Table 6 and Izquierdo et al., J Nutr Health Aging 2025, section 4.1.4. Montero-Odasso et al., Age Ageing 2022, Assessment and algorithm flow",
+      "locator": "Hazzard 8e, ch. 59, pp. 896 and 907, Table 59-2 and ch. 42, p. 627. Jack et al., Alzheimer's and Dementia 2024, Table 6. Izquierdo et al., Journal of Nutrition, Health and Aging 2025, section 4.1.4 and Montero-Odasso et al., Age and Ageing 2022, Assessment and algorithm flow",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-15T21:55:43+00:00"
+      "changedAt": "2026-12-16T02:10:23+00:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". The decline is purely subjective.** Performance below the expected range on objective testing goes beyond a subjective complaint."
+          "body": ". Frailty with mild cognitive impairment.** Her memory testing is objectively below age norms, and she still runs her bills and medications with reminders, which keeps her short of dementia. With weight loss, weak grip and slow gait she meets cognitive frailty."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Cognitive frailty merits consideration.** The three physical findings meet the frailty phenotype threshold. Potentially reversible cognitive impairment alongside frailty warrants consideration of this syndrome."
+          "body": ". Frailty with subjective cognitive decline.** Subjective cognitive decline is reported forgetfulness with normal test performance. It would apply if her memory testing were within age norms, but it is below them."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Her finances establish mild dementia.** Needing extra time and reminders is compatible with continued independence because she still manages the payments herself."
+          "body": ". Frailty with early-stage dementia.** Dementia needs cognitive loss that takes away independence in daily tasks. It would apply if someone else had to take over her bills or medications, but she manages them with reminders."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Bathing assistance indicates moderate dementia.** The need for physical help reflects shoulder pain, whereas cognitive dependence in basic care would support this stage."
+          "body": ". Frailty with hypoactive delirium.** Delirium is an acute disturbance of attention. It would fit if her attention fluctuated after a recent illness, but her attention is normal and the change has evolved over a year."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Cognitive independence is preserved despite physical dependence. Coexisting physical frailty and potentially reversible cognitive impairment without dementia fit cognitive frailty.**\n"
+        "text": "**Cognitive frailty is physical frailty, at least 3 of the 5 Fried criteria, with mild cognitive impairment and no dementia. Her frailty is fixed by 3 criteria; the cognitive label turns on testing and independence.**\n"
       },
       {
         "options": [
@@ -515781,7 +515782,7 @@
         ]
       },
       {
-        "text": "\nTrap: The slower handling of finances can look like mild dementia, but she still completes transactions correctly with compensatory aids.\n\nReference · Hazzard 8e, ch. 59, pp. 896, 907, 915, Table 59-2. Jack et al., Alzheimer's & Dementia 2024, Table 6 and Izquierdo et al., J Nutr Health Aging 2025, section 4.1.4. Montero-Odasso et al., Age Ageing 2022, Assessment and algorithm flow."
+        "text": "\nTrap: Frailty with early-stage dementia is tempting once testing is abnormal, but using reminders to keep managing her own bills and medications keeps her within mild cognitive impairment.\n\nReference · Hazzard 8e, ch. 59, pp. 896 and 907, Table 59-2 and ch. 42, p. 627. Jack et al., Alzheimer's and Dementia 2024, Table 6. Izquierdo et al., Journal of Nutrition, Health and Aging 2025, section 4.1.4 and Montero-Odasso et al., Age and Ageing 2022, Assessment and algorithm flow."
       }
     ],
     "content_changed": true
@@ -518723,19 +518724,19 @@
     "id": "mcq-bbf6d15c81ad4515b0692293",
     "sourceIndex": 12012,
     "kind": "practice",
-    "q": "A 79-year-old with dementia and evening agitation rubs his calves while seated. He describes a compelling urge to move that eases as he paces and returns at rest. Polysomnography shows 18 periodic leg movements per hour. Which statement best applies the diagnostic criteria?",
+    "q": "A 79-year-old man with dementia has evening agitation. After supper he sits rubbing his calves, then gets up to pace, which settles him. He has no cramps, edema or arthritis, and his only medicine is donepezil. Polysomnography shows 18 periodic leg movements per hour. Which diagnosis best explains the agitation?",
     "o": [
-      "The movement count establishes a second disorder",
-      "Recorded movements confirm the sensory syndrome",
-      "Leg rubbing favors behavioral agitation alone",
-      "Walking response supports restless legs"
+      "Periodic limb movement disorder",
+      "Antipsychotic-induced akathisia",
+      "Sundowning in dementia",
+      "Restless legs syndrome"
     ],
     "c": 3,
     "accepted": [
       3
     ],
     "t": "Hazzard",
-    "explanation": "**The clinical pattern favors restless legs syndrome. Periodic movements during sleep can accompany it without establishing a separate movement disorder.**\n\n**A. The movement count establishes a second disorder.** The count exceeds 15 per hour, but the movements must cause sleep disturbance and lack a better explanation.\n**B. Recorded movements confirm the sensory syndrome.** A sleep recording can support suspicion but cannot establish the clinical urge to move.\n**C. Leg rubbing favors behavioral agitation alone.** Leg rubbing and increased evening motor activity can express physical discomfort in dementia.\n**D. Walking response supports restless legs.** Evening symptoms provoked by rest and eased by walking fit the characteristic sensory and motor complaint.\n\nTrap: The movement count suggests a second disorder, but restless legs syndrome precludes attributing these findings to a separate periodic limb movement disorder.\n\nReference · Hazzard 8e, ch. 60, pp. 921–922 and ch. 44, pp. 651–652. Gan et al., Front Neurol 2026, section 4.3.",
+    "explanation": "**In dementia, restless legs syndrome is recognised from behaviour: rubbing the legs at rest in the evening and moving to relieve it, without a mimic. Periodic leg movements then accompany it rather than define a second disorder.**\n\n**A. Periodic limb movement disorder.** A count above 15 per hour meets the periodic limb movement threshold only when no other disorder explains the movements. His 18 per hour accompany leg discomfort at rest that pacing relieves, which restless legs explains.\n**B. Antipsychotic-induced akathisia.** Akathisia is restlessness that follows starting or raising an antipsychotic. It would fit if he had recently started haloperidol or risperidone, but his only medicine is donepezil.\n**C. Sundowning in dementia.** Sundowning is evening confusion and agitation without leg-focused discomfort. It would fit if his evening agitation came without rubbing his legs at rest or relief from pacing.\n**D. Restless legs syndrome.** Rubbing his calves at rest in the evening and settling once he paces are the observed signs of restless legs in a man who cannot describe the urge, and no cramps, edema or arthritis mimic them.\n\nTrap: Periodic limb movement disorder tempts because 18 movements per hour exceeds 15, but restless legs explains the movements, so a separate disorder is not diagnosed.\n\nReference · Hazzard 8e, ch. 60, pp. 921–922 and ch. 44, pp. 651–652. Gan et al., Front Neurol 2026, section 4.3.",
     "ref": "Hazzard 8e, ch. 60, pp. 921–922 and ch. 44, pp. 651–652. Gan et al., Front Neurol 2026, section 4.3",
     "images": [],
     "topic": 6,
@@ -518748,34 +518749,34 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". The movement count establishes a second disorder.** The count exceeds 15 per hour, but the movements must cause sleep disturbance and lack a better explanation."
+          "body": ". Periodic limb movement disorder.** A count above 15 per hour meets the periodic limb movement threshold only when no other disorder explains the movements. His 18 per hour accompany leg discomfort at rest that pacing relieves, which restless legs explains."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Recorded movements confirm the sensory syndrome.** A sleep recording can support suspicion but cannot establish the clinical urge to move."
+          "body": ". Antipsychotic-induced akathisia.** Akathisia is restlessness that follows starting or raising an antipsychotic. It would fit if he had recently started haloperidol or risperidone, but his only medicine is donepezil."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Leg rubbing favors behavioral agitation alone.** Leg rubbing and increased evening motor activity can express physical discomfort in dementia."
+          "body": ". Sundowning in dementia.** Sundowning is evening confusion and agitation without leg-focused discomfort. It would fit if his evening agitation came without rubbing his legs at rest or relief from pacing."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Walking response supports restless legs.** Evening symptoms provoked by rest and eased by walking fit the characteristic sensory and motor complaint."
+          "body": ". Restless legs syndrome.** Rubbing his calves at rest in the evening and settling once he paces are the observed signs of restless legs in a man who cannot describe the urge, and no cramps, edema or arthritis mimic them."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**The clinical pattern favors restless legs syndrome. Periodic movements during sleep can accompany it without establishing a separate movement disorder.**\n"
+        "text": "**In dementia, restless legs syndrome is recognised from behaviour: rubbing the legs at rest in the evening and moving to relieve it, without a mimic. Periodic leg movements then accompany it rather than define a second disorder.**\n"
       },
       {
         "options": [
@@ -518798,14 +518799,21 @@
         ]
       },
       {
-        "text": "\nTrap: The movement count suggests a second disorder, but restless legs syndrome precludes attributing these findings to a separate periodic limb movement disorder.\n\nReference · Hazzard 8e, ch. 60, pp. 921–922 and ch. 44, pp. 651–652. Gan et al., Front Neurol 2026, section 4.3."
+        "text": "\nTrap: Periodic limb movement disorder tempts because 18 movements per hour exceeds 15, but restless legs explains the movements, so a separate disorder is not diagnosed.\n\nReference · Hazzard 8e, ch. 60, pp. 921–922 and ch. 44, pp. 651–652. Gan et al., Front Neurol 2026, section 4.3."
       }
     ],
     "sourceChecked": {
+      "release": "practice-rewrite-A4",
+      "route": "practice-rewrite",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 60",
       "locator": "Hazzard 8e, ch. 60, pp. 921–922 and ch. 44, pp. 651–652. Gan et al., Front Neurol 2026, section 4.3",
-      "outcome": "VERIFIED"
-    }
+      "outcome": "VERIFIED",
+      "changedAt": "2026-12-16T02:10:23+00:00"
+    },
+    "topics": [
+      49
+    ],
+    "content_changed": true
   },
   {
     "id": "mcq-ecca9426b723e22c342da97e",
@@ -542672,6 +542680,534 @@
     "sourceChecked": {
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 87",
       "locator": "Hazzard 8e, ch. 87, pp. 1368, 1376 and 1378. NICE CG49, recommendations 1.7.9–1.7.10",
+      "outcome": "VERIFIED"
+    }
+  },
+  {
+    "id": "mcq-4116f9ce3900b9d2de2af20d",
+    "sourceIndex": 12203,
+    "kind": "practice",
+    "q": "A 71-year-old woman with moderate depression has had 6 weekly sessions of cognitive behavioral therapy and completed every home task. Her mood and sleep have barely changed. She eats and drinks normally, has no psychotic symptoms and has never taken an antidepressant. What should be done next?",
+    "o": [
+      "Refer for electroconvulsive therapy",
+      "Add lithium to her therapy",
+      "Add sertraline to her therapy",
+      "Continue her therapy 6 more weeks"
+    ],
+    "c": 2,
+    "accepted": [
+      2
+    ],
+    "t": "Hazzard",
+    "explanation": "**When moderate depression shows little response after 4 to 6 weeks of fully delivered psychological therapy, the next step is to add an antidepressant to the therapy.**\n\n**A. Refer for electroconvulsive therapy.** Electroconvulsive therapy is for severe or life-threatening depression, such as refusal of food and fluids or psychotic features, or after other treatments fail. Her depression is moderate, she eats and drinks normally and has no psychotic symptoms.\n**B. Add lithium to her therapy.** Lithium augments an antidepressant after an inadequate response to antidepressant trials. She has never taken an antidepressant, so there is nothing yet to augment.\n**C. Add sertraline to her therapy.** Six weeks of therapy with every home task done and barely any change is a limited response to a fully delivered course, so an antidepressant is added to the therapy.\n**D. Continue her therapy 6 more weeks.** Continuing unchanged suits a partial response, with mood clearly improving by 4 to 6 weeks. Her mood and sleep have barely changed after 6 weeks.\n\nTrap: Continue her therapy 6 more weeks feels safe because she engages fully, but barely any change after 6 weeks of fully delivered therapy calls for adding an antidepressant.\n\nReference · Hazzard 8e, ch. 65, p. 1014, and NICE guideline NG222, recommendations 1.9.1 and 1.9.4, Further-line treatment, and recommendation 1.13.1.",
+    "ref": "Hazzard 8e, ch. 65, p. 1014, and NICE guideline NG222, recommendations 1.9.1 and 1.9.4, Further-line treatment, and recommendation 1.13.1",
+    "images": [],
+    "topic": 7,
+    "law": false,
+    "chapter": "65",
+    "chapterTitle": "Major Depression",
+    "sourceType": "Hazzard practice",
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Refer for electroconvulsive therapy.** Electroconvulsive therapy is for severe or life-threatening depression, such as refusal of food and fluids or psychotic features, or after other treatments fail. Her depression is moderate, she eats and drinks normally and has no psychotic symptoms."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Add lithium to her therapy.** Lithium augments an antidepressant after an inadequate response to antidepressant trials. She has never taken an antidepressant, so there is nothing yet to augment."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Add sertraline to her therapy.** Six weeks of therapy with every home task done and barely any change is a limited response to a fully delivered course, so an antidepressant is added to the therapy."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Continue her therapy 6 more weeks.** Continuing unchanged suits a partial response, with mood clearly improving by 4 to 6 weeks. Her mood and sleep have barely changed after 6 weeks."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**When moderate depression shows little response after 4 to 6 weeks of fully delivered psychological therapy, the next step is to add an antidepressant to the therapy.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Continue her therapy 6 more weeks feels safe because she engages fully, but barely any change after 6 weeks of fully delivered therapy calls for adding an antidepressant.\n\nReference · Hazzard 8e, ch. 65, p. 1014, and NICE guideline NG222, recommendations 1.9.1 and 1.9.4, Further-line treatment, and recommendation 1.13.1."
+      }
+    ],
+    "sourceChecked": {
+      "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 65",
+      "locator": "Hazzard 8e, ch. 65, p. 1014, and NICE guideline NG222, recommendations 1.9.1 and 1.9.4, Further-line treatment, and recommendation 1.13.1",
+      "outcome": "VERIFIED"
+    }
+  },
+  {
+    "id": "mcq-3254a71314d6ba2bdffc5d95",
+    "sourceIndex": 12279,
+    "kind": "practice",
+    "q": "A frail 76-year-old preparing for elective colectomy has lost 4% of her weight over six months. Her Mini-Cog score is 4 and she has not fallen. She lives alone but now sleeps in a recliner because her daughter must lift her out of bed. Which evaluation should follow?",
+    "o": [
+      "Functional status testing",
+      "Nutritional risk workup",
+      "Neuropsychological testing",
+      "Falls risk investigation"
+    ],
+    "c": 0,
+    "accepted": [
+      0
+    ],
+    "t": "Hazzard",
+    "explanation": "**New dependence with bed transfers before surgery calls for a detailed assessment of basic and instrumental daily activities. Her weight loss, cognitive screen and falls history are below their thresholds.**\n\n**A. Functional status testing.** Needing her daughter to lift her from bed is new dependence in a basic activity, which shapes her care after colectomy.\n**B. Nutritional risk workup.** Unintentional loss above 10% over six months would trigger nutritional assessment before surgery, whereas hers is 4%.\n**C. Neuropsychological testing.** A Mini-Cog score below 3 would call for further cognitive evaluation, whereas her 4 is a negative screen.\n**D. Falls risk investigation.** A fall in the past year would prompt a falls assessment, whereas she has not fallen and her problem is rising from bed.\n\nTrap: A nutritional risk workup is tempting with weight loss, but 4% over six months does not meet the preoperative escalation threshold.\n\nReference · Hazzard 8e, ch. 42, pp. 617 and 627 and ch. 27, pp. 373–374. Mohanty et al., Journal of the American College of Surgeons 2016, Optimal Perioperative Management of the Geriatric Patient.",
+    "ref": "Hazzard 8e, ch. 42, pp. 617 and 627 and ch. 27, pp. 373–374. Mohanty et al., Journal of the American College of Surgeons 2016, Optimal Perioperative Management of the Geriatric Patient",
+    "images": [],
+    "topic": 3,
+    "law": false,
+    "chapter": "42",
+    "chapterTitle": "Frailty",
+    "sourceType": "Hazzard practice",
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Functional status testing.** Needing her daughter to lift her from bed is new dependence in a basic activity, which shapes her care after colectomy."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Nutritional risk workup.** Unintentional loss above 10% over six months would trigger nutritional assessment before surgery, whereas hers is 4%."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Neuropsychological testing.** A Mini-Cog score below 3 would call for further cognitive evaluation, whereas her 4 is a negative screen."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Falls risk investigation.** A fall in the past year would prompt a falls assessment, whereas she has not fallen and her problem is rising from bed."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**New dependence with bed transfers before surgery calls for a detailed assessment of basic and instrumental daily activities. Her weight loss, cognitive screen and falls history are below their thresholds.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: A nutritional risk workup is tempting with weight loss, but 4% over six months does not meet the preoperative escalation threshold.\n\nReference · Hazzard 8e, ch. 42, pp. 617 and 627 and ch. 27, pp. 373–374. Mohanty et al., Journal of the American College of Surgeons 2016, Optimal Perioperative Management of the Geriatric Patient."
+      }
+    ],
+    "sourceChecked": {
+      "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 42",
+      "locator": "Hazzard 8e, ch. 42, pp. 617 and 627 and ch. 27, pp. 373–374. Mohanty et al., Journal of the American College of Surgeons 2016, Optimal Perioperative Management of the Geriatric Patient",
+      "outcome": "VERIFIED"
+    }
+  },
+  {
+    "id": "mcq-59618771f3998af274de02d0",
+    "sourceIndex": 12282,
+    "kind": "practice",
+    "q": "An 85-year-old with frailty is ready for discharge after pneumonia; antibiotics are complete and her medicines are unchanged. Her Barthel index was 90 before admission, fell to 50 and has risen to 65 this week. Which community service best fits her needs?",
+    "o": [
+      "Hospital at home",
+      "Transitional care",
+      "Home rehabilitation",
+      "Preventive visiting"
+    ],
+    "c": 2,
+    "accepted": [
+      2
+    ],
+    "t": "Hazzard",
+    "explanation": "**A Barthel index well below baseline but rising after acute illness shows recoverable function, which favors home rehabilitation by an interdisciplinary team.**\n\n**A. Hospital at home.** This substitutes for admission during an acute illness needing hospital-level treatment, whereas her antibiotics are complete.\n**B. Transitional care.** New or changed medicines and complex follow-up would favor this coordination, but her medicines are unchanged and coordination alone does not retrain function.\n**C. Home rehabilitation.** The rise from 50 to 65, still 25 points below her baseline of 90, shows ongoing recovery that skilled practice can extend.\n**D. Preventive visiting.** Visits to detect hidden risks suit an older person who is still independent, whereas her Barthel index of 65 shows established dependence.\n\nTrap: Transitional care supports patients leaving hospital, but with unchanged medicines her need is skilled practice to regain the 25 lost points.\n\nReference · Hazzard 8e, ch. 42, pp. 617 and 626 and ch. 17, pp. 238 and 242–243. NICE NG27, recommendations 1.5.25 and 1.6.1.",
+    "ref": "Hazzard 8e, ch. 42, pp. 617 and 626 and ch. 17, pp. 238 and 242–243. NICE NG27, recommendations 1.5.25 and 1.6.1",
+    "images": [],
+    "topic": 3,
+    "law": false,
+    "chapter": "42",
+    "chapterTitle": "Frailty",
+    "sourceType": "Hazzard practice",
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Hospital at home.** This substitutes for admission during an acute illness needing hospital-level treatment, whereas her antibiotics are complete."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Transitional care.** New or changed medicines and complex follow-up would favor this coordination, but her medicines are unchanged and coordination alone does not retrain function."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Home rehabilitation.** The rise from 50 to 65, still 25 points below her baseline of 90, shows ongoing recovery that skilled practice can extend."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Preventive visiting.** Visits to detect hidden risks suit an older person who is still independent, whereas her Barthel index of 65 shows established dependence."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**A Barthel index well below baseline but rising after acute illness shows recoverable function, which favors home rehabilitation by an interdisciplinary team.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Transitional care supports patients leaving hospital, but with unchanged medicines her need is skilled practice to regain the 25 lost points.\n\nReference · Hazzard 8e, ch. 42, pp. 617 and 626 and ch. 17, pp. 238 and 242–243. NICE NG27, recommendations 1.5.25 and 1.6.1."
+      }
+    ],
+    "sourceChecked": {
+      "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 42",
+      "locator": "Hazzard 8e, ch. 42, pp. 617 and 626 and ch. 17, pp. 238 and 242–243. NICE NG27, recommendations 1.5.25 and 1.6.1",
+      "outcome": "VERIFIED"
+    }
+  },
+  {
+    "id": "mcq-3bb9709044e55b018d1b2ba0",
+    "sourceIndex": 12283,
+    "kind": "practice",
+    "q": "A 78-year-old with frailty needs help with transfers, meals and medicines after discharge. Her daughter performs each task safely, attends a weekly carers' group and screens negative for depression. She has repeatedly missed her own medical appointments. Which addition should the team prioritize?",
+    "o": [
+      "Caregiver skills training",
+      "Counseling for low mood",
+      "Regular respite care",
+      "Carers' support group"
+    ],
+    "c": 2,
+    "accepted": [
+      2
+    ],
+    "t": "Hazzard",
+    "explanation": "**Caregiver assessment covers the carer's own health. When caring repeatedly displaces her own medical care, scheduled respite gives her protected time.**\n\n**A. Caregiver skills training.** Coaching suits a carer who handles transfers or medicines unsafely, whereas she performs each task safely.\n**B. Counseling for low mood.** This suits a carer with depressive symptoms, whereas her depression screen is negative.\n**C. Regular respite care.** Planned relief covers her mother's needs while the daughter attends her own appointments.\n**D. Carers' support group.** Peer support suits an isolated carer, whereas she already attends a weekly group.\n\nTrap: Skills training is the usual response to a stretched carer, but she performs each task safely and her problem is lack of time.\n\nReference · Hazzard 8e, ch. 42, p. 626 and ch. 17, pp. 237 and 241 and ch. 30, p. 427. NICE NG27, recommendations 1.5.18, 1.5.31, 1.5.33 and 1.5.34.",
+    "ref": "Hazzard 8e, ch. 42, p. 626 and ch. 17, pp. 237 and 241 and ch. 30, p. 427. NICE NG27, recommendations 1.5.18, 1.5.31, 1.5.33 and 1.5.34",
+    "images": [],
+    "topic": 3,
+    "law": false,
+    "chapter": "42",
+    "chapterTitle": "Frailty",
+    "sourceType": "Hazzard practice",
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Caregiver skills training.** Coaching suits a carer who handles transfers or medicines unsafely, whereas she performs each task safely."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Counseling for low mood.** This suits a carer with depressive symptoms, whereas her depression screen is negative."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Regular respite care.** Planned relief covers her mother's needs while the daughter attends her own appointments."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Carers' support group.** Peer support suits an isolated carer, whereas she already attends a weekly group."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**Caregiver assessment covers the carer's own health. When caring repeatedly displaces her own medical care, scheduled respite gives her protected time.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Skills training is the usual response to a stretched carer, but she performs each task safely and her problem is lack of time.\n\nReference · Hazzard 8e, ch. 42, p. 626 and ch. 17, pp. 237 and 241 and ch. 30, p. 427. NICE NG27, recommendations 1.5.18, 1.5.31, 1.5.33 and 1.5.34."
+      }
+    ],
+    "sourceChecked": {
+      "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 42",
+      "locator": "Hazzard 8e, ch. 42, p. 626 and ch. 17, pp. 237 and 241 and ch. 30, p. 427. NICE NG27, recommendations 1.5.18, 1.5.31, 1.5.33 and 1.5.34",
+      "outcome": "VERIFIED"
+    }
+  },
+  {
+    "id": "mcq-65b2a279e8fc26bae5efe5a1",
+    "sourceIndex": 12287,
+    "kind": "practice",
+    "q": "An 86-year-old frail nursing-home resident has blood tests at her annual review. She joins usual activities, eats her meals, takes fluids without help and has no vomiting or diarrhea. Directly measured serum osmolality is 304 mOsm/kg. Which fluid plan fits her now?",
+    "o": [
+      "Offer more preferred drinks",
+      "Keep current fluid routine",
+      "Start subcutaneous fluids",
+      "Give oral rehydration salts"
+    ],
+    "c": 0,
+    "accepted": [
+      0
+    ],
+    "t": "Hazzard",
+    "explanation": "**A directly measured serum osmolality above 300 mOsm/kg defines low-intake dehydration even in a resident who looks well. If she appears well and can drink, the first step is more of her preferred drinks.**\n\n**A. Offer more preferred drinks.** At 304 mOsm/kg she has low-intake dehydration, and because she is active and takes fluids unaided, encouraging her preferred drinks is the first measure.\n**B. Keep current fluid routine.** Her 304 mOsm/kg is above 300, so her present intake is not enough. The routine would stand if her value were below 295 mOsm/kg.\n**C. Start subcutaneous fluids.** Subcutaneous or intravenous fluids are for a dehydrated resident who appears unwell or cannot drink enough. She is active and drinks unaided.\n**D. Give oral rehydration salts.** These replace combined salt and water losses from vomiting or diarrhea, which she does not have. Low-intake dehydration is a water deficit.\n\nTrap: Keeping the current fluid routine is tempting because she looks well, but 304 mOsm/kg is above the 300 threshold, and low-intake dehydration is often clinically silent.\n\nReference · Hazzard 8e, ch. 42, pp. 617–618 and ch. 39, pp. 586–588. Volkert et al., Clinical Nutrition 2022, PDF pp. 20–24, recommendations 60 and 73–77.",
+    "ref": "Hazzard 8e, ch. 42, pp. 617–618 and ch. 39, pp. 586–588. Volkert et al., Clinical Nutrition 2022, PDF pp. 20–24, recommendations 60 and 73–77",
+    "images": [],
+    "topic": 3,
+    "law": false,
+    "chapter": "42",
+    "chapterTitle": "Frailty",
+    "sourceType": "Hazzard practice",
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Offer more preferred drinks.** At 304 mOsm/kg she has low-intake dehydration, and because she is active and takes fluids unaided, encouraging her preferred drinks is the first measure."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Keep current fluid routine.** Her 304 mOsm/kg is above 300, so her present intake is not enough. The routine would stand if her value were below 295 mOsm/kg."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Start subcutaneous fluids.** Subcutaneous or intravenous fluids are for a dehydrated resident who appears unwell or cannot drink enough. She is active and drinks unaided."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Give oral rehydration salts.** These replace combined salt and water losses from vomiting or diarrhea, which she does not have. Low-intake dehydration is a water deficit."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**A directly measured serum osmolality above 300 mOsm/kg defines low-intake dehydration even in a resident who looks well. If she appears well and can drink, the first step is more of her preferred drinks.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Keeping the current fluid routine is tempting because she looks well, but 304 mOsm/kg is above the 300 threshold, and low-intake dehydration is often clinically silent.\n\nReference · Hazzard 8e, ch. 42, pp. 617–618 and ch. 39, pp. 586–588. Volkert et al., Clinical Nutrition 2022, PDF pp. 20–24, recommendations 60 and 73–77."
+      }
+    ],
+    "sourceChecked": {
+      "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 42",
+      "locator": "Hazzard 8e, ch. 42, pp. 617–618 and ch. 39, pp. 586–588. Volkert et al., Clinical Nutrition 2022, PDF pp. 20–24, recommendations 60 and 73–77",
+      "outcome": "VERIFIED"
+    }
+  },
+  {
+    "id": "mcq-40d91b505827133efd42bc39",
+    "sourceIndex": 12289,
+    "kind": "practice",
+    "q": "A 78-year-old with physical frailty has begun stumbling and missing turns while showing visitors around her neighborhood. Alone she walks the same route steadily and carries shopping without difficulty. Her Montreal Cognitive Assessment score is 27. Which test should come next?",
+    "o": [
+      "Walking while carrying a tray",
+      "Walking while naming animals",
+      "Neuropsychological test battery",
+      "Walking on uneven surfaces"
+    ],
+    "c": 1,
+    "accepted": [
+      1
+    ],
+    "t": "Hazzard",
+    "explanation": "**Gait that falters only under a concurrent cognitive load points to a dual-task deficit, which walking with a verbal task can expose and measure.**\n\n**A. Walking while carrying a tray.** This manual dual task suits someone unsteady when carrying, whereas she carries shopping without difficulty.\n**B. Walking while naming animals.** Guiding visitors adds conversation and route planning, so walking with a verbal task reproduces the cognitive load under which she stumbles.\n**C. Neuropsychological test battery.** A Montreal Cognitive Assessment score below 26 would justify detailed cognitive testing, whereas her 27 is normal.\n**D. Walking on uneven surfaces.** Testing on rough ground suits instability on changing terrain, whereas she walks the same route steadily alone.\n\nTrap: Walking while carrying a tray is also a dual-task test, but she carries shopping safely; her difficulty appears only with a cognitive load.\n\nReference · Hazzard 8e, ch. 42, pp. 618 and 627 and ch. 55, p. 825. Montero-Odasso et al., Age and Ageing 2022, Gait and dual-task assessment. Izquierdo et al., Journal of Nutrition, Health and Aging 2025, sections 2.1, 2.2 and 4.1.4.",
+    "ref": "Hazzard 8e, ch. 42, pp. 618 and 627 and ch. 55, p. 825. Montero-Odasso et al., Age and Ageing 2022, Gait and dual-task assessment. Izquierdo et al., Journal of Nutrition, Health and Aging 2025, sections 2.1, 2.2 and 4.1.4",
+    "images": [],
+    "topic": 3,
+    "law": false,
+    "chapter": "42",
+    "chapterTitle": "Frailty",
+    "sourceType": "Hazzard practice",
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Walking while carrying a tray.** This manual dual task suits someone unsteady when carrying, whereas she carries shopping without difficulty."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Walking while naming animals.** Guiding visitors adds conversation and route planning, so walking with a verbal task reproduces the cognitive load under which she stumbles."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Neuropsychological test battery.** A Montreal Cognitive Assessment score below 26 would justify detailed cognitive testing, whereas her 27 is normal."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Walking on uneven surfaces.** Testing on rough ground suits instability on changing terrain, whereas she walks the same route steadily alone."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**Gait that falters only under a concurrent cognitive load points to a dual-task deficit, which walking with a verbal task can expose and measure.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Walking while carrying a tray is also a dual-task test, but she carries shopping safely; her difficulty appears only with a cognitive load.\n\nReference · Hazzard 8e, ch. 42, pp. 618 and 627 and ch. 55, p. 825. Montero-Odasso et al., Age and Ageing 2022, Gait and dual-task assessment. Izquierdo et al., Journal of Nutrition, Health and Aging 2025, sections 2.1, 2.2 and 4.1.4."
+      }
+    ],
+    "sourceChecked": {
+      "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 42",
+      "locator": "Hazzard 8e, ch. 42, pp. 618 and 627 and ch. 55, p. 825. Montero-Odasso et al., Age and Ageing 2022, Gait and dual-task assessment. Izquierdo et al., Journal of Nutrition, Health and Aging 2025, sections 2.1, 2.2 and 4.1.4",
       "outcome": "VERIFIED"
     }
   }
