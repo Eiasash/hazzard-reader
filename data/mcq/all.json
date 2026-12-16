@@ -584454,5 +584454,533 @@
       "locator": "ch. 96, p. 1520",
       "outcome": "VERIFIED"
     }
+  },
+  {
+    "id": "mcq-d7fe8a37f0511f9b9050daf3",
+    "sourceIndex": 30149,
+    "kind": "practice",
+    "q": "A 79-year-old woman has had a swollen right knee for 3 weeks. The knee is cool, she is afebrile, and morning stiffness lasts 15 minutes. Aspirated fluid contains 1,400 white cells/mm3, and polarized microscopy is negative. Which explanation fits the fluid?",
+    "o": [
+      "Early septic arthritis",
+      "Osteoarthritic effusion",
+      "Pseudogout crystal arthritis",
+      "Rheumatoid knee synovitis"
+    ],
+    "c": 1,
+    "accepted": [
+      1
+    ],
+    "t": "Hazzard",
+    "explanation": "**Synovial fluid in osteoarthritis often has fewer than 2000 white cells/mm3. Counts above 2000 cells/mm3 suggest an inflammatory or infectious arthritis.**\n\n**A. Early septic arthritis.** Infectious arthritis would raise the count above 2000 cells/mm3, whereas hers is 1,400.\n**B. Osteoarthritic effusion.** A count of 1,400 cells/mm3 without crystals and a cool joint fit the fluid of osteoarthritis.\n**C. Pseudogout crystal arthritis.** Crystal arthritis is suggested by crystals under polarized light, and her microscopy was negative.\n**D. Rheumatoid knee synovitis.** Stiffness lasting more than an hour suggests inflammatory arthritis, whereas hers lasts 15 minutes.\n\nTrap: Early septic arthritis must be excluded in any effusion, but a count of 1,400 cells/mm3 is below the inflammatory range.\n\nReference · Hazzard 8e, ch. 52, pp. 781 and 783.",
+    "ref": "Hazzard 8e, ch. 52, pp. 781 and 783",
+    "images": [],
+    "topic": 77,
+    "law": false,
+    "chapter": "52",
+    "chapterTitle": "Osteoarthritis",
+    "sourceType": "Hazzard practice",
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Early septic arthritis.** Infectious arthritis would raise the count above 2000 cells/mm3, whereas hers is 1,400."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Osteoarthritic effusion.** A count of 1,400 cells/mm3 without crystals and a cool joint fit the fluid of osteoarthritis."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Pseudogout crystal arthritis.** Crystal arthritis is suggested by crystals under polarized light, and her microscopy was negative."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Rheumatoid knee synovitis.** Stiffness lasting more than an hour suggests inflammatory arthritis, whereas hers lasts 15 minutes."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**Synovial fluid in osteoarthritis often has fewer than 2000 white cells/mm3. Counts above 2000 cells/mm3 suggest an inflammatory or infectious arthritis.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Early septic arthritis must be excluded in any effusion, but a count of 1,400 cells/mm3 is below the inflammatory range.\n\nReference · Hazzard 8e, ch. 52, pp. 781 and 783."
+      }
+    ],
+    "sourceChecked": {
+      "source": "Hazzard 8e",
+      "locator": "ch. 52, pp. 781 and 783",
+      "outcome": "VERIFIED"
+    }
+  },
+  {
+    "id": "mcq-24708eb889f8e79b0cf750b4",
+    "sourceIndex": 30150,
+    "kind": "practice",
+    "q": "A 74-year-old woman has had painful hands for 3 months. Morning stiffness lasts 2 hours and eases as she uses her hands, and three metacarpophalangeal joints on each hand are swollen. She has had no sudden attacks in a single joint. Which test is indicated?",
+    "o": [
+      "Serum uric acid level",
+      "Magnetic resonance of hands",
+      "Cartilage turnover markers",
+      "Rheumatoid factor testing"
+    ],
+    "c": 3,
+    "accepted": [
+      3
+    ],
+    "t": "Hazzard",
+    "explanation": "**Stiffness lasting more than an hour that improves with activity, with persistent swelling, suggests inflammatory arthritis rather than osteoarthritis. Immunologic tests such as rheumatoid factor are ordered when signs suggest inflammatory arthritis.**\n\n**A. Serum uric acid level.** Uric acid is ordered when gout is suspected, and she has had no sudden single-joint attacks.\n**B. Magnetic resonance of hands.** Magnetic resonance imaging is not necessary for diagnosis, and her clinical signs already direct testing.\n**C. Cartilage turnover markers.** The diagnostic utility of cartilage and bone turnover markers is unclear and under investigation.\n**D. Rheumatoid factor testing.** Her long stiffness and swollen metacarpophalangeal joints suggest inflammatory arthritis, the setting in which rheumatoid factor is ordered.\n\nTrap: Serum uric acid level is a common reflex for painful joints, but gout is suspected with sudden single-joint attacks, which she has not had.\n\nReference · Hazzard 8e, ch. 52, pp. 781–783.",
+    "ref": "Hazzard 8e, ch. 52, pp. 781–783",
+    "images": [],
+    "topic": 77,
+    "law": false,
+    "chapter": "52",
+    "chapterTitle": "Osteoarthritis",
+    "sourceType": "Hazzard practice",
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Serum uric acid level.** Uric acid is ordered when gout is suspected, and she has had no sudden single-joint attacks."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Magnetic resonance of hands.** Magnetic resonance imaging is not necessary for diagnosis, and her clinical signs already direct testing."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Cartilage turnover markers.** The diagnostic utility of cartilage and bone turnover markers is unclear and under investigation."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Rheumatoid factor testing.** Her long stiffness and swollen metacarpophalangeal joints suggest inflammatory arthritis, the setting in which rheumatoid factor is ordered."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**Stiffness lasting more than an hour that improves with activity, with persistent swelling, suggests inflammatory arthritis rather than osteoarthritis. Immunologic tests such as rheumatoid factor are ordered when signs suggest inflammatory arthritis.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Serum uric acid level is a common reflex for painful joints, but gout is suspected with sudden single-joint attacks, which she has not had.\n\nReference · Hazzard 8e, ch. 52, pp. 781–783."
+      }
+    ],
+    "sourceChecked": {
+      "source": "Hazzard 8e",
+      "locator": "ch. 52, pp. 781–783",
+      "outcome": "VERIFIED"
+    }
+  },
+  {
+    "id": "mcq-e9b1919d0d9fc9d10ed29abb",
+    "sourceIndex": 30151,
+    "kind": "practice",
+    "q": "A 77-year-old man has aching hands. Radiographs show isolated erosions at the first and second metacarpophalangeal joints, with no other joints affected. Morning stiffness lasts 10 minutes, and the joints are not swollen. Rheumatoid factor is negative. Which tests should come next?",
+    "o": [
+      "Antinuclear antibody titer",
+      "Serum uric acid level",
+      "Serum calcium and ferritin",
+      "Sedimentation rate"
+    ],
+    "c": 2,
+    "accepted": [
+      2
+    ],
+    "t": "Hazzard",
+    "explanation": "**Isolated erosions in the first and second metacarpophalangeal joints should prompt a search for occult calcium pyrophosphate deposition disease, hyperparathyroidism or hemochromatosis.**\n\n**A. Antinuclear antibody titer.** Immunologic tests are ordered when signs suggest inflammatory or autoimmune disease, and his joints are not swollen.\n**B. Serum uric acid level.** Uric acid is ordered when gout is suspected, whereas his erosions follow the pattern of other deposition diseases.\n**C. Serum calcium and ferritin.** Isolated first and second metacarpophalangeal erosions point to hyperparathyroidism or hemochromatosis, which these tests screen.\n**D. Sedimentation rate.** Inflammatory markers are not routine without signs of inflammatory arthritis, and his stiffness lasts 10 minutes.\n\nTrap: Serum uric acid level fits erosive crystal disease in general, but isolated first and second metacarpophalangeal erosions point elsewhere.\n\nReference · Hazzard 8e, ch. 101, p. 1612; ch. 52, p. 783.",
+    "ref": "Hazzard 8e, ch. 101, p. 1612; ch. 52, p. 783",
+    "images": [],
+    "topic": 77,
+    "law": false,
+    "chapter": "101",
+    "chapterTitle": "Rheumatoid Arthritis and Other Autoimmune Diseases",
+    "sourceType": "Hazzard practice",
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Antinuclear antibody titer.** Immunologic tests are ordered when signs suggest inflammatory or autoimmune disease, and his joints are not swollen."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Serum uric acid level.** Uric acid is ordered when gout is suspected, whereas his erosions follow the pattern of other deposition diseases."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Serum calcium and ferritin.** Isolated first and second metacarpophalangeal erosions point to hyperparathyroidism or hemochromatosis, which these tests screen."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Sedimentation rate.** Inflammatory markers are not routine without signs of inflammatory arthritis, and his stiffness lasts 10 minutes."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**Isolated erosions in the first and second metacarpophalangeal joints should prompt a search for occult calcium pyrophosphate deposition disease, hyperparathyroidism or hemochromatosis.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Serum uric acid level fits erosive crystal disease in general, but isolated first and second metacarpophalangeal erosions point elsewhere.\n\nReference · Hazzard 8e, ch. 101, p. 1612; ch. 52, p. 783."
+      }
+    ],
+    "sourceChecked": {
+      "source": "Hazzard 8e",
+      "locator": "ch. 101, p. 1612; ch. 52, p. 783",
+      "outcome": "VERIFIED"
+    }
+  },
+  {
+    "id": "mcq-2c48b29093c759936bed1099",
+    "sourceIndex": 30152,
+    "kind": "practice",
+    "q": "A 78-year-old man has had 2 weeks of sudden symmetric swelling of both hands and feet, with pitting edema over the backs of the hands and painful finger tendons. Rheumatoid factor and antinuclear antibody are negative, and sedimentation rate is 64 mm/h. Echocardiography and albumin are normal, and a wrist aspirate shows no crystals. Which treatment fits?",
+    "o": [
+      "Low-dose prednisone",
+      "Weekly methotrexate",
+      "Furosemide for the edema",
+      "Daily oral colchicine"
+    ],
+    "c": 0,
+    "accepted": [
+      0
+    ],
+    "t": "Hazzard",
+    "explanation": "**Remitting seronegative symmetric synovitis with pitting edema is a syndrome of older men with acute symmetric polyarthritis or tenosynovitis and pitting edema. Patients often have a high sedimentation rate and respond to low-dose prednisone.**\n\n**A. Low-dose prednisone.** Seronegative symmetric synovitis with pitting edema in an older man responds to low-dose prednisone.\n**B. Weekly methotrexate.** Most patients with this benign polyarthritis remit within 1 year, so long-term disease-modifying therapy is not the first step.\n**C. Furosemide for the edema.** The pitting edema reflects synovitis and tenosynovitis, and his heart and albumin are normal.\n**D. Daily oral colchicine.** Crystal arthritis is suggested by crystals in the fluid, and none were seen.\n\nTrap: Weekly methotrexate treats seronegative rheumatoid arthritis, but pitting edema marks a benign syndrome that remits and responds to low-dose prednisone.\n\nReference · Hazzard 8e, ch. 101, pp. 1610–1611; ch. 52, p. 783.",
+    "ref": "Hazzard 8e, ch. 101, pp. 1610–1611; ch. 52, p. 783",
+    "images": [],
+    "topic": 77,
+    "law": false,
+    "chapter": "101",
+    "chapterTitle": "Rheumatoid Arthritis and Other Autoimmune Diseases",
+    "sourceType": "Hazzard practice",
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Low-dose prednisone.** Seronegative symmetric synovitis with pitting edema in an older man responds to low-dose prednisone."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Weekly methotrexate.** Most patients with this benign polyarthritis remit within 1 year, so long-term disease-modifying therapy is not the first step."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Furosemide for the edema.** The pitting edema reflects synovitis and tenosynovitis, and his heart and albumin are normal."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Daily oral colchicine.** Crystal arthritis is suggested by crystals in the fluid, and none were seen."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**Remitting seronegative symmetric synovitis with pitting edema is a syndrome of older men with acute symmetric polyarthritis or tenosynovitis and pitting edema. Patients often have a high sedimentation rate and respond to low-dose prednisone.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Weekly methotrexate treats seronegative rheumatoid arthritis, but pitting edema marks a benign syndrome that remits and responds to low-dose prednisone.\n\nReference · Hazzard 8e, ch. 101, pp. 1610–1611; ch. 52, p. 783."
+      }
+    ],
+    "sourceChecked": {
+      "source": "Hazzard 8e",
+      "locator": "ch. 101, pp. 1610–1611; ch. 52, p. 783",
+      "outcome": "VERIFIED"
+    }
+  },
+  {
+    "id": "mcq-1d1eafec7583fa7fa88aeb23",
+    "sourceIndex": 30153,
+    "kind": "practice",
+    "q": "A 72-year-old man who smoked for 50 years has had 6 weeks of acute asymmetric arthritis of the left knee, right wrist and two fingers. He has lost 7 kg. Rheumatoid factor and anti-citrullinated peptide antibodies are negative, and knee fluid shows no crystals. Which test should come next?",
+    "o": [
+      "Serum uric acid level",
+      "Chest computed tomography",
+      "Repeat rheumatoid factor",
+      "Magnetic resonance of hands"
+    ],
+    "c": 1,
+    "accepted": [
+      1
+    ],
+    "t": "Hazzard",
+    "explanation": "**Carcinomatous polyarthritis can precede the diagnosis of the underlying cancer, most commonly lung cancer in men. It classically presents as an acute asymmetric seronegative polyarthritis in an older patient.**\n\n**A. Serum uric acid level.** Crystal arthritis is suggested by crystals in the fluid, and his knee fluid shows none.\n**B. Chest computed tomography.** Acute asymmetric seronegative arthritis with weight loss in a long-term smoker raises lung cancer presenting as carcinomatous polyarthritis.\n**C. Repeat rheumatoid factor.** Arthritis associated with malignancy can be misdiagnosed as rheumatoid arthritis, and his serology is already negative.\n**D. Magnetic resonance of hands.** Magnetic resonance imaging adds joint detail but does not search for the cancer his weight loss and smoking suggest.\n\nTrap: Repeat rheumatoid factor pursues rheumatoid arthritis, but malignancy-associated arthritis is often misdiagnosed that way.\n\nReference · Hazzard 8e, ch. 101, pp. 1611 and 1625; ch. 52, p. 783.",
+    "ref": "Hazzard 8e, ch. 101, pp. 1611 and 1625; ch. 52, p. 783",
+    "images": [],
+    "topic": 77,
+    "law": false,
+    "chapter": "101",
+    "chapterTitle": "Rheumatoid Arthritis and Other Autoimmune Diseases",
+    "sourceType": "Hazzard practice",
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Serum uric acid level.** Crystal arthritis is suggested by crystals in the fluid, and his knee fluid shows none."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Chest computed tomography.** Acute asymmetric seronegative arthritis with weight loss in a long-term smoker raises lung cancer presenting as carcinomatous polyarthritis."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Repeat rheumatoid factor.** Arthritis associated with malignancy can be misdiagnosed as rheumatoid arthritis, and his serology is already negative."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Magnetic resonance of hands.** Magnetic resonance imaging adds joint detail but does not search for the cancer his weight loss and smoking suggest."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**Carcinomatous polyarthritis can precede the diagnosis of the underlying cancer, most commonly lung cancer in men. It classically presents as an acute asymmetric seronegative polyarthritis in an older patient.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Repeat rheumatoid factor pursues rheumatoid arthritis, but malignancy-associated arthritis is often misdiagnosed that way.\n\nReference · Hazzard 8e, ch. 101, pp. 1611 and 1625; ch. 52, p. 783."
+      }
+    ],
+    "sourceChecked": {
+      "source": "Hazzard 8e",
+      "locator": "ch. 101, pp. 1611 and 1625; ch. 52, p. 783",
+      "outcome": "VERIFIED"
+    }
+  },
+  {
+    "id": "mcq-20e3d4358742c5eafb54ccc3",
+    "sourceIndex": 30154,
+    "kind": "practice",
+    "q": "A 73-year-old woman has bilateral knee pain. Semiflexed weight-bearing films show joint-space narrowing mainly in the lateral compartments. Bony spurs are absent, and cartilage outlines are clear. Sensation in her feet is normal. Which disease best explains the films?",
+    "o": [
+      "Primary osteoarthritis",
+      "Calcium pyrophosphate disease",
+      "Neuropathic Charcot joints",
+      "Rheumatoid arthritis"
+    ],
+    "c": 3,
+    "accepted": [
+      3
+    ],
+    "t": "Hazzard",
+    "explanation": "**Joint-space narrowing mainly in the lateral knee compartment without bony proliferation helps distinguish rheumatoid arthritis from osteoarthritis. Knee osteoarthritis typically narrows the medial tibiofemoral compartment, with osteophytes.**\n\n**A. Primary osteoarthritis.** Knee osteoarthritis typically narrows the medial compartment and forms osteophytes, whereas her films show neither.\n**B. Calcium pyrophosphate disease.** Radiographs may show calcification of cartilage in crystal disease, and her cartilage outlines are clear.\n**C. Neuropathic Charcot joints.** Neuropathic joints follow loss of sensation, and sensation in her feet is normal.\n**D. Rheumatoid arthritis.** Lateral-compartment narrowing without bony proliferation points to rheumatoid arthritis.\n\nTrap: Primary osteoarthritis is the usual cause of knee narrowing, but it favors the medial compartment and forms osteophytes.\n\nReference · Hazzard 8e, ch. 101, p. 1612; ch. 52, pp. 780 and 782.",
+    "ref": "Hazzard 8e, ch. 101, p. 1612; ch. 52, pp. 780 and 782",
+    "images": [],
+    "topic": 77,
+    "law": false,
+    "chapter": "101",
+    "chapterTitle": "Rheumatoid Arthritis and Other Autoimmune Diseases",
+    "sourceType": "Hazzard practice",
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Primary osteoarthritis.** Knee osteoarthritis typically narrows the medial compartment and forms osteophytes, whereas her films show neither."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Calcium pyrophosphate disease.** Radiographs may show calcification of cartilage in crystal disease, and her cartilage outlines are clear."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Neuropathic Charcot joints.** Neuropathic joints follow loss of sensation, and sensation in her feet is normal."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Rheumatoid arthritis.** Lateral-compartment narrowing without bony proliferation points to rheumatoid arthritis."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**Joint-space narrowing mainly in the lateral knee compartment without bony proliferation helps distinguish rheumatoid arthritis from osteoarthritis. Knee osteoarthritis typically narrows the medial tibiofemoral compartment, with osteophytes.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Primary osteoarthritis is the usual cause of knee narrowing, but it favors the medial compartment and forms osteophytes.\n\nReference · Hazzard 8e, ch. 101, p. 1612; ch. 52, pp. 780 and 782."
+      }
+    ],
+    "sourceChecked": {
+      "source": "Hazzard 8e",
+      "locator": "ch. 101, p. 1612; ch. 52, pp. 780 and 782",
+      "outcome": "VERIFIED"
+    }
   }
 ]
