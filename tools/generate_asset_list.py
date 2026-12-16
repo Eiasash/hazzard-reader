@@ -85,7 +85,9 @@ paths.update({'guide.html', 'js/standalone-display.js'})
 paths.update(path.relative_to(ROOT).as_posix() for path in (ROOT / 'guide').glob('*.webp'))
 from build_chapter_layout import build as build_chapter_layout
 paths.update(build_chapter_layout(manifest))
-paths.update(question_files)
+# The full files remain inputs for the trusted rebuild and local tools.
+# Publish the query groups only, including complete stem and option data.
+paths.update(question_files.keys() - {'data/mcq/catalog.json', 'data/mcq/search-options.json'})
 paths.update({'js/question-data.js','data/verification-registry.json'})
 # Only the current chapter's stable highlight IDs are needed at startup.
 registry = json.loads((ROOT / 'data/mark-unit-registry.json').read_text(encoding='utf-8'))
@@ -108,7 +110,7 @@ paths.update({'js/flashcards.js', 'css/flashcards.css'})
 paths.add('js/stats.js')
 paths.add('js/study-home.js')
 paths.add('js/answer-passage-aliases.js')
-paths.update({'data/search-index.json','data/search-sections.json'})
+paths.add('data/search-sections.json')
 paths.add('data/redo-history.json')
 if (ROOT / 'data/mistake-cards.json').exists():
     paths.add('data/mistake-cards.json')

@@ -406,7 +406,7 @@ window.HazzardStorage = (() => {
   }
   async function snapshotFor(key){
     const selected=recoverySnapshots.get(key);
-    const row=selected&&db&&(await rows()).find(r=>r.id===selected.id);
+    const row=selected&&snapshotsAvailable&&(await rows()).find(r=>r.id===selected.id);
     return row&&row.hash===selected.hash&&Object.hasOwn(row.storage,key)&&await usable(row)?row:null;
   }
   async function recoverLocalPlace(){
@@ -489,7 +489,13 @@ window.HazzardStorage = (() => {
   async function requestPersistence(){
     try{await navigator.storage?.persist?.();status.persisted=await navigator.storage?.persisted?.()??false;}catch{status.persisted=false;}notify();return status.persisted;
   }
-  let db=null,tail=Promise.resolve(),queuedPayload=null;
+  let snapshotsAvailable=false,tail=Promise.resolve(),queuedPayload=null;
+  const notebook=HazzardDatabase(DB_NAME,connection=>{
+    connection.createObjectStore(STORE,{keyPath:'id',autoIncrement:true});
+  },'Automatic snapshots are blocked by another tab.',()=>{queuedPayload=null;});
+  function transaction(mode,work){
+    return notebook.run(STORE,mode,tx=>work(tx.objectStore(STORE)),{durability:'strict'});
+  }
   // Retired records remain in the existing checksummed snapshots and exports.
   // Remove the active key only when its committed copy has the same raw bytes.
   const retiredKeys=new Set(['hazzard-timer-v1','hazzard-timer-v2']),archived={};
@@ -502,13 +508,11 @@ window.HazzardStorage = (() => {
   const snapshotRow=row=>row.id!==archiveId&&row.id!==screenId;
   let launchValue=null;
   function saveLaunch(value){
-    if(!installed||!db||value===launchValue)return;
-    try{
-      const tx=transaction('readwrite');
-      tx.objectStore(STORE).put({id:screenId,value});
-      launchValue=value;
-      tx.onabort=()=>{if(launchValue===value)launchValue=null;};
-    }catch{/* The original local record remains available. */}
+    if(!installed||!snapshotsAvailable||value===launchValue)return;
+    launchValue=value;
+    transaction('readwrite',store=>{
+      if(launchValue===value)store.put({id:screenId,value});
+    }).catch(()=>{if(launchValue===value)launchValue=null;});
   }
   // Android may roll back a valid localStorage write on force-stop. Only
   // recover a later reading save confirmed by BOTH the durable launch row
@@ -539,20 +543,16 @@ window.HazzardStorage = (() => {
       const raw=localStorage.getItem(key);
       if(raw!==null)active[key]=raw;
     }
-    await new Promise((resolve,reject)=>{
-      const tx=transaction('readwrite'),store=tx.objectStore(STORE),get=store.get(archiveId);
+    await transaction('readwrite',store=>{
+      const get=store.get(archiveId);
       get.onsuccess=()=>{
         const values={...get.result?.values};
         for(const key of retiredKeys)if(values[key]===undefined&&typeof previous[key]==='string')values[key]=previous[key];
         Object.assign(values,active);
         if(Object.keys(values).length)store.put({id:archiveId,values});
       };
-      tx.oncomplete=resolve;tx.onabort=()=>reject(tx.error);tx.onerror=()=>{};
     });
-    const verified=await new Promise((resolve,reject)=>{
-      const tx=transaction('readonly'),get=tx.objectStore(STORE).get(archiveId);
-      get.onsuccess=()=>resolve(get.result?.values||{});get.onerror=()=>reject(get.error);
-    });
+    const verified=(await transaction('readonly',store=>store.get(archiveId)))?.values||{};
     Object.assign(archived,verified);
     for(const [key,raw] of Object.entries(active)){
       if(verified[key]!==raw)throw Error('A historical backup value could not be verified.');
@@ -565,14 +565,14 @@ window.HazzardStorage = (() => {
     return storage;
   }
   async function hash(storage){const bytes=new TextEncoder().encode(JSON.stringify(storage));const digest=await crypto.subtle.digest('SHA-256',bytes);return [...new Uint8Array(digest)].map(n=>n.toString(16).padStart(2,'0')).join('');}
-  function transaction(mode){try{return db.transaction(STORE,mode,{durability:'strict'});}catch{return db.transaction(STORE,mode);}}
-  function rows(){return new Promise((resolve,reject)=>{const tx=transaction('readonly'),request=tx.objectStore(STORE).getAll();request.onsuccess=()=>{
+  async function rows(){
+    const all=await transaction('readonly',store=>store.getAll());
     if(installed&&!readySettled){
-      const screen=request.result.find(row=>row.id===screenId);
+      const screen=all.find(row=>row.id===screenId);
       if(typeof screen?.value==='string')launchValue=screen.value;
     }
-    resolve(request.result.filter(snapshotRow));
-  };request.onerror=()=>reject(request.error);});}
+    return all.filter(snapshotRow);
+  }
   async function usable(row){
     if(!(row?.version===1&&Number.isFinite(row.at)&&isRecord(row.storage)&&typeof row.hash==='string'))return false;
     let n=0;
@@ -605,7 +605,7 @@ window.HazzardStorage = (() => {
   function snapshotNow({preserveInvalid=false}={}){
     // Capture the whole reader state at the change, not at pagehide. Primary
     // localStorage has already acknowledged this write before we get here.
-    if(db&&[...retiredKeys].some(key=>localStorage.getItem(key)!==null)){
+    if(snapshotsAvailable&&[...retiredKeys].some(key=>localStorage.getItem(key)!==null)){
       tail=tail.then(()=>archiveRetired()).catch(error=>setError('archive','An older saved timer value could not be archived. It stays on this phone unchanged.',error));
     }
     // An unreadable store keeps its last good snapshot copy; every other store is still captured.
@@ -635,12 +635,11 @@ window.HazzardStorage = (() => {
   }
   async function commitSnapshot({storage,at}){
     const writeRow=async()=>{
-      if(!db)throw Error('Automatic local snapshots are unavailable. Manual backup still works.');
+      if(!snapshotsAvailable)throw Error('Automatic local snapshots are unavailable. Manual backup still works.');
       const digest=await hash(storage);
-      await new Promise((resolve,reject)=>{
-        const tx=transaction('readwrite'),store=tx.objectStore(STORE);store.add({version:1,at,storage,hash:digest});
+      await transaction('readwrite',store=>{
+        store.add({version:1,at,storage,hash:digest});
         const request=store.getAll();request.onsuccess=()=>{const ordered=request.result.filter(snapshotRow).sort((a,b)=>b.at-a.at||b.id-a.id);for(const row of ordered.slice(KEEP))store.delete(row.id);};
-        tx.oncomplete=resolve;tx.onabort=()=>reject(tx.error||Error('Automatic snapshot could not be written'));tx.onerror=()=>{};
       });
       await indexSnapshots();
       status.snapshotAt=at;errors.snapshot='';notify();
@@ -650,14 +649,23 @@ window.HazzardStorage = (() => {
       else await writeRow();
     }catch(error){
       if(queuedPayload===JSON.stringify(storage))queuedPayload=null;
-      if(!db)setError('snapshot',error.message);else setError('snapshot',snapshotFailure(error),error);
+      if(!snapshotsAvailable)setError('snapshot',error.message);else setError('snapshot',snapshotFailure(error),error);
     }
+  }
+  async function flush(){
+    await (turnCapture||tail);
+    // If the handle was lost or a previous write failed, capture current
+    // validated values again before any handoff. A genuine failure still
+    // sets snapshotError and prevents activation.
+    if(snapshotsAvailable&&(queuedPayload===null||errors.snapshot))await snapshot();
+    await tail;
   }
   const SLOW_START='Automatic snapshots are slow to start. Your notebook is saved on this phone.';
   let readySettled=false;
   const ready=(async()=>{
     try{
-      db=await new Promise((resolve,reject)=>{const request=indexedDB.open(DB_NAME,1);request.onupgradeneeded=()=>request.result.createObjectStore(STORE,{keyPath:'id',autoIncrement:true});request.onsuccess=()=>resolve(request.result);request.onerror=()=>reject(request.error);request.onblocked=()=>reject(Error('Automatic snapshots are blocked by another tab.'));});
+      await notebook.open();
+      snapshotsAvailable=true;
       const latest=await indexSnapshots();
       practiceRecoveryReady=true;for(const key of practiceKeys)protect(key);
       await archiveRetired(latest?.storage);
@@ -683,7 +691,7 @@ window.HazzardStorage = (() => {
       if(restoredKeys.has(HazzardPlan.KEY))dispatchEvent(new Event('hazzard-plan-change'));
       if(restoredKeys.size)dispatchEvent(new Event('hazzard-review-change'));
     }catch(error){
-      setError('recovery',db?'Automatic recovery could not finish. Your notebook is still on this phone; download a backup to be safe.':'Automatic local snapshots are unavailable. Manual backup still works.',error);
+      setError('recovery',snapshotsAvailable?'Automatic recovery could not finish. Your notebook is still on this phone; download a backup to be safe.':'Automatic local snapshots are unavailable. Manual backup still works.',error);
       practiceRecoveryReady=true;for(const key of practiceKeys)protect(key);
     }
     readySettled=true;if(errors.snapshot===SLOW_START)errors.snapshot='';
@@ -728,5 +736,5 @@ window.HazzardStorage = (() => {
   });
   // One store's state without re-checking every other store (a question redraw only needs its own place).
   const blocked=key=>protect(key);
-  return {get launchValue(){return launchValue;},saveLaunch,readingChapterId,archivedValues,colours,normalizePlaces,mergePlaces,removals,preserveUnreadable,readProtected,readStudy,invalidateStudyValues,blockedKeys,blocked,storeLabel:key=>protectedStore(key)?.label||key,recoveryHTML,startFresh,restoreSnapshot,requestPersistence,ready,readyOrTimeout,persistence,status,setError,get snapshotsAvailable(){return db!==null;},setItem,removeItem,snapshot,flush:()=>turnCapture?turnCapture.then(()=>tail):tail,validate:validateNotebookValue,owns};
+  return {get launchValue(){return launchValue;},saveLaunch,readingChapterId,archivedValues,colours,normalizePlaces,mergePlaces,removals,preserveUnreadable,readProtected,readStudy,invalidateStudyValues,blockedKeys,blocked,storeLabel:key=>protectedStore(key)?.label||key,recoveryHTML,startFresh,restoreSnapshot,requestPersistence,ready,readyOrTimeout,persistence,status,setError,get snapshotsAvailable(){return snapshotsAvailable;},setItem,removeItem,snapshot,flush,validate:validateNotebookValue,owns};
 })();
