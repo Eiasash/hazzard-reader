@@ -139350,6 +139350,18 @@
       "locator": "section: נשימה",
       "sha256": "b8b347187bf29608a28d2471184e49ce63e5f0d0cacb561fbca9751b2e1688d5",
       "source": "guidelines/MoH-MRBD-2026-12-live-manual-driving-risk-report-form-12B-Hebrew-text-export.md"
+    },
+    "study/27s/row/99e16cbbcfb3cf3b4f2e@99e16cbbcfb3cf3b4f2e1042ec0d33e465dd05167fbf9e0540ff1c4afe912bce": {
+      "firstSix": "TABLE 12 Duration of Antiplatelet Therapy",
+      "locator": "PDF p. 50",
+      "sha256": "d5bc2d19ab75a4dc154281ff1092f7ee412dce347d97d78ab7b43022088bf74e",
+      "source": "guidelines/AHA-ACC-2024-perioperative-cardiovascular-management-noncardiac-surgery-guideline-Thompson-JACC-fulltext.pdf"
+    },
+    "study/27s/row/7e67d0a4c32fb3ff4561@7e67d0a4c32fb3ff45611e6419704e5ceb03b26fa05c7d2418ff17ccdc7d45b1": {
+      "firstSix": "TABLE 12 Duration of Antiplatelet Therapy",
+      "locator": "PDF p. 50",
+      "sha256": "d5bc2d19ab75a4dc154281ff1092f7ee412dce347d97d78ab7b43022088bf74e",
+      "source": "guidelines/AHA-ACC-2024-perioperative-cardiovascular-management-noncardiac-surgery-guideline-Thompson-JACC-fulltext.pdf"
     }
   },
   "corrections": {
@@ -143722,8 +143734,8 @@
       "change": "b42b7752d17643967a627dceef523f4002d64abf2ff5cd354e0fc5d6d3d148c9"
     },
     "study/27s": {
-      "issue": "r2-pg8#71",
-      "change": "e0cd9c9e9d0db0e22b5da41b328198a7a5dbeb1747f47eafcd1518fb0bb2d220"
+      "issue": "srccheck#P1-cram27-enoxaparin-unsourced",
+      "change": "d0206babb3207bf7aa426d9f136b96054783b2ed99428a65e9ef9710d2a7f204"
     },
     "study/30s": {
       "issue": "r4-guide#119",
