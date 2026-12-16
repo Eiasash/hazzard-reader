@@ -2,6 +2,27 @@
   "schema": 1,
   "releases": [
     {
+      "version": "v821",
+      "date": "2026-12-16",
+      "changes": [
+        "Lane B practice questions (batches 27-30: kidney function and aging, guardianship and other thin topics) brought to the question standard: 117 rewrites, 48 new, 64 duplicate questions retired"
+      ]
+    },
+    {
+      "version": "v820",
+      "date": "2026-12-16",
+      "changes": [
+        "Lane C practice questions on thin high-yield topics (cognitive aging, endocrine, neurologic examination, cardiovascular aging, syncope, skin and respiratory aging): 83 new and 20 rewritten to the question standard"
+      ]
+    },
+    {
+      "version": "v819",
+      "date": "2026-12-16",
+      "changes": [
+        "Lane A practice questions from batches 26-34 rewritten so the answer cannot be guessed from the choices, and 481 duplicate or over-covered questions retired"
+      ]
+    },
+    {
       "version": "v818",
       "date": "2026-12-16",
       "changes": [
