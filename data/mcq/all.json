@@ -94811,10 +94811,10 @@
     "id": "mcq-1d921a34ae87cecff9f722b5",
     "sourceIndex": 1172,
     "kind": "practice",
-    "q": "An independent 78-year-old scheduled for day surgery feels tired most days and cannot climb one flight without resting. She has two chronic illnesses, walks three blocks unaided and eats full meals. Her weight has fallen unintentionally by 8% this year. Which statement fits?",
+    "q": "An independent 78-year-old scheduled for day surgery feels tired most days and cannot climb one flight without resting. She has two chronic illnesses, walks three blocks unaided and eats full meals. Her weight has fallen unintentionally by 8% this year. Which conclusion fits her questionnaire-based frailty screen?",
     "o": [
       "She faces higher admission risk",
-      "She meets the illness threshold",
+      "Her diagnoses add a scale point",
       "She has intermediate frailty",
       "She needs immediate feeding support"
     ],
@@ -94823,7 +94823,7 @@
       0
     ],
     "t": "Hazzard",
-    "explanation": "**Fatigue, difficulty climbing one flight and weight loss exceeding 5% meet the three criteria needed for a positive frailty screen. Frailty raises the likelihood of unplanned admission after outpatient surgery.**\n\n**A. She faces higher admission risk.** She meets the frailty threshold despite independent daily function. The team should discuss the possibility of a hospital stay.\n**B. She meets the illness threshold.** The brief frailty screen requires a substantially larger burden of disease. Two chronic conditions fall short.\n**C. She has intermediate frailty.** One or two deficits would place her in the intermediate group. The 8% loss adds a third deficit to fatigue and stair difficulty.\n**D. She needs immediate feeding support.** Intake of half her requirements or less for over seven days would warrant immediate nutritional therapy. She currently eats full meals.\n\nTrap: Intermediate frailty looks plausible given her ability to walk several blocks, but walking distance and stair climbing are separate criteria.\n\nReference · Hazzard 8e, Ch. 29, p. 400 and Hazzard 8e, Ch. 42, p. 622, Table 42-3, and ESPEN Clinical Nutrition in Surgery 2025, recommendation 9.",
+    "explanation": "**Fatigue, difficulty climbing one flight and weight loss exceeding 5% meet the three criteria needed for a positive frailty screen. Frailty raises the likelihood of unplanned admission after outpatient surgery.**\n\n**A. She faces higher admission risk.** She meets the frailty threshold despite independent daily function. The team should discuss the possibility of a hospital stay.\n**B. Her diagnoses add a scale point.** The illness item requires more than 5 conditions in this version. Her two chronic conditions do not contribute a point.\n**C. She has intermediate frailty.** One or two deficits would place her in the intermediate group. The 8% loss adds a third deficit to fatigue and stair difficulty.\n**D. She needs immediate feeding support.** Intake of half her requirements or less for over seven days would warrant immediate nutritional therapy. She currently eats full meals.\n\nTrap: Intermediate frailty looks plausible given her ability to walk several blocks, but walking distance and stair climbing are separate criteria.\n\nReference · Hazzard 8e, Ch. 29, p. 400 and Hazzard 8e, Ch. 42, p. 622, Table 42-3, and ESPEN Clinical Nutrition in Surgery 2025, recommendation 9.",
     "ref": "Hazzard 8e, Ch. 29, p. 400 and Hazzard 8e, Ch. 42, p. 622, Table 42-3, and ESPEN Clinical Nutrition in Surgery 2025, recommendation 9",
     "images": [],
     "topic": 38,
@@ -94837,7 +94837,7 @@
       "outcome": "VERIFIED",
       "release": "practice-cover-25",
       "route": "practice-cover",
-      "changedAt": "2026-12-16T04:10:22+00:00"
+      "changedAt": "2026-12-16T04:12:03+00:00"
     },
     "optionRationales": [
       [
@@ -94851,7 +94851,7 @@
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". She meets the illness threshold.** The brief frailty screen requires a substantially larger burden of disease. Two chronic conditions fall short."
+          "body": ". Her diagnoses add a scale point.** The illness item requires more than 5 conditions in this version. Her two chronic conditions do not contribute a point."
         }
       ],
       [
