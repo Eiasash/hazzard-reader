@@ -489,7 +489,7 @@ Hemiplegic shoulder pain (34–84%) | 84% | p. 831
 Poststroke depression (15–70%) | 70% | p. 831
 ```
 
-<p class="section-sources">Sources: <a href="?chapter=55#p831">Hazzard p. 831</a>, <a href="?chapter=62#p960">Ch. 62 p. 960</a>, <a href="?chapter=62#ch62-praxis">Ch 62 praxis note</a>; Stroke Rehabilitation Clinician Handbook 2020, ch. 1, pp. 6–24, ch. 2, p. 2, ch. 3, pp. 2–3, ch. 7, p. 15</p>
+<p class="section-sources">Sources: <a href="?chapter=55#p831">Hazzard p. 831</a>, <a href="?chapter=62#p960">Ch. 62 p. 960</a>, <a href="?chapter=62#ch62-praxis">Ch 62 praxis note</a>; Stroke Rehabilitation Clinician Handbook 2020, ch. 1, pp. 6–24, ch. 2, pp. 2, 46–47, ch. 3, pp. 2–3, ch. 7, p. 15</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-2bf17228f99344b4887b156b,mcq-f8e2b002ef51e8ed9620074a,mcq-de35ec8f8613614fad033467,mcq-87d97d9a7a60602c31a10797,mcq-04094d640ab7256b38fe0c81,mcq-1c216c76c7ca78a420618afe,mcq-76c3fe4d0034388d48825975,mcq-ef77c3f440fa29a46ca59282,mcq-bcae0dab35a2e9279066d221">Asked 9x · 2025, 2024, 2023, 2022, 2020</a></p>
 
 ## Parkinsonism, osteoarthritis, arthroplasty, hip fracture, sarcopenia, and postrehabilitation

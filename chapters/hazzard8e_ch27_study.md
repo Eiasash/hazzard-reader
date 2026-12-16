@@ -416,7 +416,7 @@ For glucagon-like peptide-1 (GLP-1) receptor agonists, American Society of Anest
 | --- | --- | --- |
 | Warfarin (INR 2.0–3.0) | Hazzard: 4 doses; current practice: 5 days for moderate or high bleeding risk | Continue for low bleeding risk; reverse bleeding with intravenous vitamin K + 4-factor PCC |
 | DOACs (rivaroxaban, apixaban, dabigatran) | Hazzard: 1–4 days; current practice: 1 day low, 2 days high bleeding risk (longer in kidney disease) | No heparin bridging, resume in 1–3 days |
-| Clopidogrel / Prasugrel / Ticagrelor | Clopidogrel 5–7 d, prasugrel 7 d, ticagrelor 3–5 d | Never substitute enoxaparin, continue aspirin |
+| Clopidogrel / Prasugrel / Ticagrelor | Clopidogrel 5–7 d, prasugrel 7 d, ticagrelor 3–5 d | Continue aspirin; an intravenous antiplatelet bridge only for selected high-risk patients soon after stenting |
 | Coronary stent timing | 14 d balloon, 30 d BMS, 6 mo stable DES, 12 mo ACS DES | Consider time-sensitive surgery ≥3 mo after DES |
 | SGLT2 inhibitors | Hold ≥3–4 d (≥4 d ertugliflozin, ≥3 d empagliflozin) | Prevents euglycemic ketoacidosis, restart when eating |
 | GLP-1 receptor agonists | Hold >1 wk (weekly) or 1 d (daily) | Recent data support individualized aspiration check |
@@ -460,7 +460,7 @@ Chronologic age never defines operative risk alone. Disease burden, baseline fun
 | Direct oral anticoagulant (DOAC) | Stop **1–4 days** preoperatively by bleeding, thrombosis, and renal risk (no heparin bridging) | [p. 380](?chapter=27#p380) · 2024 |
 | DVT or PE surgery timing | Wait **≥3 months** after deep vein thrombosis (DVT) or pulmonary embolism (PE), or bridge urgent warfarin with low-molecular-weight heparin (LMWH) at international normalized ratio (INR) <2.0 (stop 24 h, consider restart 24–48 h) | [p. 380](?chapter=27#p380) · 2024 |
 | Left ventricular ejection fraction (LVEF) | **<40%** raises death risk, while preserved-LVEF heart failure (2/3 of cases) also raises major adverse cardiac events (MACE) | [p. 375](?chapter=27#p375) · 2023 |
-| Clopidogrel hold | After coronary stenting: stop **5–7 days** if interrupted (or continue in selected patients), do not substitute enoxaparin, keep aspirin unless catastrophic bleeding | [AHA/ACC guideline, 2024](?chapter=27#ch27-clopidogrel) · 2022 |
+| Clopidogrel hold | After coronary stenting: stop **5–7 days** if interrupted (or continue in selected patients), intravenous antiplatelet bridge only for selected high-risk patients, keep aspirin unless catastrophic bleeding | [AHA/ACC guideline](?chapter=27#ch27-clopidogrel) · <span class="exam-chip">2022</span> |
 | Stress-testing cutoff | **<4 metabolic equivalents (METs)** or unknown + elevated risk: pharmacologic imaging only if altering care (<1% MACE or ≥4 METs proceeds) | [AHA/ACC guideline, 2024](?chapter=27#ch27-stress-imaging) · 2022 |
 | Revised Cardiac Risk Index (RCRI) | Creatinine **>2.0 mg/dL** (≈ 177 µmol/L, calculated) = 1 of 6 points, prediabetes and isolated right bundle-branch block = 0 | [Lee et al., Circulation, 1999](?chapter=27#ch27-rcri) · 2021 |
 | Padua venous thromboembolism (VTE) score | **≥4** = high risk (32-fold VTE) in hospitalized medical patients: cancer, prior VTE, immobility ≥3 d, thrombophilia (**3**), trauma or surgery ≤1 mo (**2**), age ≥70, cardiorespiratory failure, myocardial infarction or stroke, infection or rheumatologic, body mass index ≥30 (printed >30), hormones (**1**) | [p. 1522](?chapter=96#p1522) · 2021 |
