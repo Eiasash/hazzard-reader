@@ -2,6 +2,13 @@
   "schema": 1,
   "releases": [
     {
+      "version": "v811",
+      "date": "2026-12-16",
+      "changes": [
+        "If the connection drops while a question loads, the reader tries again automatically. You can keep working through the set."
+      ]
+    },
+    {
       "version": "v810",
       "date": "2026-12-16",
       "changes": [
