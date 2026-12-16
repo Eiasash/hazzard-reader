@@ -154982,11 +154982,11 @@
       "change": "fdbd3a2b8ba2095d003795889ea57f3b82a7f969e5b67980b5f6bd925e12acc8"
     },
     "question/mcq-1ecd3e443c6301b229e7ffe1": {
-      "issue": "laneC-C1/retired for over-coverage: Striatal transporter and receptor profile recall; the bedside decision (drug-induced parkinsonism) belongs to Parkinson's and drug chapters, not ch. 56.",
+      "issue": "laneC-C1/retired-over-coverage",
       "change": "ad8be18f93c27e02e4c93de5efd374713b121ffe6697d028a61dd9c73b324553"
     },
     "question/mcq-1fdb2c938fb390b33dde674c": {
-      "issue": "laneC-C1/retired for over-coverage: Asks which statistical model fits gray and white matter volume curves; imaging-research recall with no patient decision (ch. 56, p. 837).",
+      "issue": "laneC-C1/retired-over-coverage",
       "change": "7cf2e938fff3123b39bdb676efb8dd843cc22fbf5ba3679d7611000b2e84b72b"
     },
     "question/mcq-1fdc6994bdb2136bf820d29c": {
@@ -154994,7 +154994,7 @@
       "change": "d0191528f792bbc64d67f39514bd10e57213af8ea3eefa25926dd648b5af02c9"
     },
     "question/mcq-267d9e83001328d9cea1b4e3": {
-      "issue": "laneC-C1/coordinator rewrite: Two physical and two cognitive programs, so the key is no longer the odd one out; knee limit separates cycling from walking, test profile separates physical from cognitive; key moved A to D.",
+      "issue": "laneC-C1/coordinator-rewrite",
       "change": "7750ae165897f77d1d69ceb8ac73b1813e2c28a692c521d8c4b27e169b3c1652"
     },
     "question/mcq-33d8e893909c5c615bc0c7b0": {
@@ -155002,7 +155002,7 @@
       "change": "8d4eb31e08de76d70aa88aa9ff2095e6b112f7a3d82b41e83640eeadf46c1c48"
     },
     "question/mcq-64d4ad4ec18962c15d27efb3": {
-      "issue": "laneC-C1/coordinator rewrite: Replaced dead 'atrial remodeling of aging alone' with restrictive filling, which the ratio of 1.2 falls short of (2 or more), so each distractor fails one stated number.",
+      "issue": "laneC-C1/coordinator-rewrite",
       "change": "8154d4ee7644e9886b9d4573c66fdff94021fdb4f88241033437d34344281ba0"
     },
     "question/mcq-6500b42a8365a4c34807214c": {
@@ -155014,7 +155014,7 @@
       "change": "52c1b26b2d48654218589db9bf1d091823212f135c0694625232e765b742e3ba"
     },
     "question/mcq-6b184485216b623f4fda65d2": {
-      "issue": "laneC-C1/retired for over-coverage: Research recall of network connectivity in aging brains; no patient decision a geriatrician makes (ch. 56, p. 838).",
+      "issue": "laneC-C1/retired-over-coverage",
       "change": "176bee30a9559e3b9d0453438178ce8da19650b42c06197dd4b298cd8f089847"
     },
     "question/mcq-8b8bf725f6374c0ea4a140c9": {
@@ -155042,11 +155042,11 @@
       "change": "3c10f45ab4265d032efe26a85aa6a80f04ac9d60646d5ed65a0519a5f6f8c504"
     },
     "question/mcq-c0fb7c71c363397e743bad51": {
-      "issue": "laneC-C1/coordinator rewrite: Recast from choosing a protocol (key combined the modal values) to reading a 12-word list with recognition; four parallel memory patterns, each tied to one stated number.",
+      "issue": "laneC-C1/coordinator-rewrite",
       "change": "417e673baf3a0eb393c068588d7ba438f85a46f5d353cb23127c6a7526b2559e"
     },
     "question/mcq-c392804440731a05716003b5": {
-      "issue": "laneC-C1/coordinator rewrite: Key no longer restates the sensory finding: four lesion sites (two cortical, two peripheral nerves), with the finger distribution as the deciding fact.",
+      "issue": "laneC-C1/coordinator-rewrite",
       "change": "40f44ecb3da8e6b38f8a6fb76702f95333fa1251062b495ecab1b634834a31ce"
     },
     "question/mcq-e58e609b4c5c37b896499606": {
@@ -155054,7 +155054,7 @@
       "change": "894f6cc7afca6597c7515c0f97fe9f2dad2860fdf5ea4e4324654357cf355c16"
     },
     "question/mcq-e86d5e8ed80323a6edb5e6c6": {
-      "issue": "laneC-C1/coordinator rewrite: Stem no longer names the ratchety sign; it gives the distraction finding and asks the diagnosis, with reflexes, plantars and a cognitive score separating each near-miss.",
+      "issue": "laneC-C1/coordinator-rewrite",
       "change": "96f55de941fb5eed24fa9468778a410a52bd198741f10f07ac3cf7be8c663837"
     },
     "question/mcq-fea4794b24a24e9a14a8025d": {
