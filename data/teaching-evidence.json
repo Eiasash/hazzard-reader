@@ -141108,31 +141108,7 @@
       "firstSix": "The concomitant presence of S aureus",
       "sha256": "4155b31e08dc73ee7240b69c0591a5fba26fa65764eab1ae475a356c4631d7ca"
     },
-    "question/mcq-a9b57e84609ed0e85d3f8575/option/1@4a89b149d15fc25e97db5036f7fa08b5e4186643516118db484155636eca2b04": {
-      "source": "guidelines/IDSA-2015-native-vertebral-osteomyelitis-guideline-recommendations-page.html",
-      "locator": "section: Executive Summary",
-      "firstSix": "An image-guided or intraoperative aspiration or",
-      "sha256": "c4a4a021cc15ae41b68b409dbe171968e62d45f99791c3f06e78d9ed67629757"
-    },
-    "question/mcq-a9b57e84609ed0e85d3f8575/opening@f76440bb2ea65e171759efbba2b9dca59a53761d74a2f683658b7092985dd2e5": {
-      "source": "guidelines/IDSA-2015-native-vertebral-osteomyelitis-guideline-recommendations-page.html",
-      "locator": "section: Executive Summary",
-      "firstSix": "The concomitant presence of S aureus",
-      "sha256": "4155b31e08dc73ee7240b69c0591a5fba26fa65764eab1ae475a356c4631d7ca"
-    },
     "question/mcq-a9b57e84609ed0e85d3f8575/opening@1c6132df8b06d67c98abe04c0ed3f5e5f2bd64435988c449bc83be484792387b": {
-      "source": "guidelines/IDSA-2015-native-vertebral-osteomyelitis-guideline-recommendations-page.html",
-      "locator": "section: Executive Summary",
-      "firstSix": "Definitive therapy should be based on",
-      "sha256": "90170906b220323e51563237eba31c68fcd8d7a1500398f3f1904b147639b908"
-    },
-    "question/mcq-a9b57e84609ed0e85d3f8575/option/3@6a88a88a2b06a6e65f2c9debe3ab5b4de0ea6edeeda8ed22ee7f66fde8cf19f4": {
-      "source": "guidelines/IDSA-2015-native-vertebral-osteomyelitis-guideline-recommendations-page.html",
-      "locator": "section: Executive Summary",
-      "firstSix": "Native vertebral osteomyelitis NVO in adults",
-      "sha256": "a400f71efb688a83dcfa4c185a535219300cce3bd83249e7371a268180d49271"
-    },
-    "question/mcq-a9b57e84609ed0e85d3f8575/option/3@1c2f3db004df8449c0d6350bf0420abbd5f6d18a1448f1ce970317bd602b27ce": {
       "source": "guidelines/IDSA-2015-native-vertebral-osteomyelitis-guideline-recommendations-page.html",
       "locator": "section: Executive Summary",
       "firstSix": "Definitive therapy should be based on",
@@ -141144,89 +141120,11 @@
       "firstSix": "The concomitant presence of S aureus",
       "sha256": "4155b31e08dc73ee7240b69c0591a5fba26fa65764eab1ae475a356c4631d7ca"
     },
-    "question/mcq-a9b57e84609ed0e85d3f8575/option/0@bb782f7f4653f8f34506a3c23d643cdaa15bfdd197f4cf19f8757fa82b02b616": {
-      "source": "guidelines/IDSA-2015-native-vertebral-osteomyelitis-guideline-recommendations-page.html",
-      "locator": "section: Executive Summary",
-      "firstSix": "Except in septic patients or patients",
-      "sha256": "a694ca9d0884ec2c11a81745f34da9c6b33197bb8e128c99cd3594cdeef36d02"
-    },
-    "question/mcq-a9b57e84609ed0e85d3f8575/option/0@d501fe303964661294012381f90a8a2ca7bdc15cb4ed5928518c53e957292cf5": {
-      "source": "guidelines/IDSA-2015-native-vertebral-osteomyelitis-guideline-recommendations-page.html",
-      "locator": "section: Executive Summary",
-      "firstSix": "Except in septic patients or patients",
-      "sha256": "a694ca9d0884ec2c11a81745f34da9c6b33197bb8e128c99cd3594cdeef36d02"
-    },
-    "question/mcq-a9b57e84609ed0e85d3f8575/option/2@9227129d66a44d4a7bd0770f7d2cd0a2089c60439c0b7d78c683656eded96437": {
-      "source": "guidelines/IDSA-2015-native-vertebral-osteomyelitis-guideline-recommendations-page.html",
-      "locator": "section: Executive Summary",
-      "firstSix": "Indications for surgery may include the",
-      "sha256": "c7a9c9451ed4979c7150a8b8b4214ced0d36376c790f277311736a64be0867c5"
-    },
     "question/mcq-a9b57e84609ed0e85d3f8575/option/2@31970582fbaed00b20cc737935263397d0450575592f090c1f64a383431df0c3": {
       "source": "guidelines/IDSA-2015-native-vertebral-osteomyelitis-guideline-recommendations-page.html",
       "locator": "section: Executive Summary",
       "firstSix": "Indications for surgery may include the",
       "sha256": "c7a9c9451ed4979c7150a8b8b4214ced0d36376c790f277311736a64be0867c5"
-    },
-    "question/mcq-945820b54e99f6c9d18f5934/option/3@566600df95283418f15806ef18c4e8bd4cbf5b55e6d57600419b29c44a77740e": {
-      "source": "guidelines/ADA-2026-S12-retinopathy-neuropathy-foot-care-PMC12690177.html",
-      "locator": "section: Diabetic Peripheral Neuropathy",
-      "firstSix": "The involvement of large fibers may",
-      "sha256": "7e4241ed658c98c9e57ef1ca4eb679dd3cff110a3d0445a048e9a0746cf828ac"
-    },
-    "question/mcq-945820b54e99f6c9d18f5934/option/3@91ed9caccb5915343598c7c80a5a063d2fd710197082f6ddcbf5744d9e8fe1fa": {
-      "source": "guidelines/ADA-2026-S12-retinopathy-neuropathy-foot-care-PMC12690177.html",
-      "locator": "section: Diabetic Peripheral Neuropathy",
-      "firstSix": "The involvement of large fibers may",
-      "sha256": "7e4241ed658c98c9e57ef1ca4eb679dd3cff110a3d0445a048e9a0746cf828ac"
-    },
-    "question/mcq-945820b54e99f6c9d18f5934/option/1@6da2502e1e03fd2d10cb271a7a123e460bef2701b8747387ea4449c950c22dd8": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1636",
-      "firstSix": "This is because the flexion of",
-      "sha256": "2fbdaab4bfc202394ad0e66de29c26fa07eb6e721be18d06adde76b67e64b31d"
-    },
-    "question/mcq-945820b54e99f6c9d18f5934/option/1@ec4ae02360af4c1231f3be6a1413b327a777af1064d2202b35893b9de7942a0d": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1636",
-      "firstSix": "This is because the flexion of",
-      "sha256": "2fbdaab4bfc202394ad0e66de29c26fa07eb6e721be18d06adde76b67e64b31d"
-    },
-    "question/mcq-945820b54e99f6c9d18f5934/option/0@bddfeab51b12452fe2a405e9673faec86fc15e84b650b4d7c404ef6de383c807": {
-      "source": "Hazzard 8e",
-      "locator": "p. 782",
-      "firstSix": "In hip OA there may be",
-      "sha256": "bd6ceefb3e77a6ed34350e58624fdc35a13da18593a5b2484dffd2b72c6910ca"
-    },
-    "question/mcq-945820b54e99f6c9d18f5934/option/0@97a2d29b8e792688cc45d0c90c6ba0dfdfd61b6671eafd79c3b53c25d4f4013b": {
-      "source": "Hazzard 8e",
-      "locator": "p. 782",
-      "firstSix": "In hip OA there may be",
-      "sha256": "bd6ceefb3e77a6ed34350e58624fdc35a13da18593a5b2484dffd2b72c6910ca"
-    },
-    "question/mcq-945820b54e99f6c9d18f5934/option/2@4074753f3fdbbee933c737edb2ded2108f78b2cdd9d1ef1d5a5a6c28ad2d60a3": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1636",
-      "firstSix": "In contrast patients with vascular claudication",
-      "sha256": "9ef511672948bf2497429e832d36a9777aedf5831fdb632471700f25f5dc33a4"
-    },
-    "question/mcq-945820b54e99f6c9d18f5934/opening@05138923fae5d051b7c9969f4436afb6726a23a91c7ffaff989d181a3defc8c6": {
-      "source": "guidelines/PMC12782132-Gornik-2024-ACC-AHA-PAD-guideline-Circulation-fulltext.xml",
-      "locator": "section: Resting ABI and Additional Physiological Testing",
-      "firstSix": "The resting ABI should be reported",
-      "sha256": "a5d26697c26753a6f7a406f0d757a45a8c7aa7715054d9ba97f239425de3e74e"
-    },
-    "question/mcq-945820b54e99f6c9d18f5934/opening@ce355d2941d0a2b5333c0d29b5c8f9b46d3aa9b339df0e60a831b87f0d53ad0e": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1636",
-      "firstSix": "With neurogenic claudication patients have worse",
-      "sha256": "157cfd1592c1d6745b19c7f161e5f454c79fce05a3f0e690a7799c196d70111e"
-    },
-    "question/mcq-945820b54e99f6c9d18f5934/trap@4ebbb6bf77bf6bcf5e707b2c9913b96eb60bd0e112ffae2b7578978d3a6f8ea1": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1636",
-      "firstSix": "With neurogenic claudication patients have worse",
-      "sha256": "157cfd1592c1d6745b19c7f161e5f454c79fce05a3f0e690a7799c196d70111e"
     },
     "question/mcq-01c74c02d735c6062fec1fb3/option/3@a3d31346086f4bc4c5652278981795aa5912efe6a39ade2bab40e2c761cf9d61": {
       "source": "Hazzard 8e",
@@ -141624,48 +141522,6 @@
       "firstSix": "A fracture in the femoral neck",
       "sha256": "7fe0292c25d514dee0600f21e69ec768838c81f856c83085098203df531ce613"
     },
-    "question/mcq-6ddc5ba3ad8d62cb7157abdd/option/3@c6a8c69a28ad2d963041c3696d5feede996975f8eb4c94fee057afa21d3ce7fd": {
-      "source": "Hazzard 8e",
-      "locator": "p. 794",
-      "firstSix": "Less common are fractures that occur",
-      "sha256": "3331c88bf69b749c7e9474d460bf629ca540549e518ec18e28cdf0d00dc70f30"
-    },
-    "question/mcq-6ddc5ba3ad8d62cb7157abdd/opening@e8c750a6d6e3f097665e97ced19795765bc09a9d614e789b7760af5682d87cac": {
-      "source": "Hazzard 8e",
-      "locator": "p. 794",
-      "firstSix": "Less common are fractures that occur",
-      "sha256": "3331c88bf69b749c7e9474d460bf629ca540549e518ec18e28cdf0d00dc70f30"
-    },
-    "question/mcq-6ddc5ba3ad8d62cb7157abdd/opening@0062f9f92fd9c1e5c8d74f9543f9ff7565e84b9d15abf840d9348acb39b39aca": {
-      "source": "exam-cited/Hip fracture - Management NEJM 2017.pdf",
-      "locator": "PDF p. 2",
-      "firstSix": "Hip fractures are anatomically classified in",
-      "sha256": "25e4ff67974a3d2f8ffef52728f9d6324a432c857192cfc7076df731c5cf5f2e"
-    },
-    "question/mcq-6ddc5ba3ad8d62cb7157abdd/trap@4c59a441483c067b0a498dbd78eccce6172bcb4fc6bdaa1fcb63956860bdd727": {
-      "source": "Hazzard 8e",
-      "locator": "p. 794",
-      "firstSix": "Approximately half of all hip fractures",
-      "sha256": "7a4a8b65e9bb07dfe41b5b150353fb7d9833d70b72f74dc37aab3f7f82781b4b"
-    },
-    "question/mcq-6ddc5ba3ad8d62cb7157abdd/option/2@38e08ec9ff6bac1dc1cf9b1db0376c2774be47b02f3532d9a338c7b662a6fd22": {
-      "source": "Hazzard 8e",
-      "locator": "p. 794",
-      "firstSix": "Approximately half of all hip fractures",
-      "sha256": "7a4a8b65e9bb07dfe41b5b150353fb7d9833d70b72f74dc37aab3f7f82781b4b"
-    },
-    "question/mcq-6ddc5ba3ad8d62cb7157abdd/option/0@827ffe974ee3672857e1cbd074f933a4fced9c93bacd81c19bb239947811372f": {
-      "source": "exam-cited/Hip fracture - Management NEJM 2017.pdf",
-      "locator": "PDF p. 1",
-      "firstSix": "Careful review of the radiograph determines",
-      "sha256": "2cfcd8753aca1228b084885e821f10bb14be40c381a3d9c6058b8da39e5b1a26"
-    },
-    "question/mcq-6ddc5ba3ad8d62cb7157abdd/option/1@764e84d0a425378cfe0cfd1694393990ee6df9989511763147124d440119e419": {
-      "source": "exam-cited/Hip fracture - Management NEJM 2017.pdf",
-      "locator": "PDF p. 2",
-      "firstSix": "Greater trochanter Femoral head Medial circumflex",
-      "sha256": "1026f60588ee6f4eaffb1beda67a600b0d5efe781e1166f1c46c1073d52a0a05"
-    },
     "question/mcq-933036ea40a797a9394778fb/option/3@944f8fd4f583f5e6222c2c9766a46d2d7bd092d3b39e1efbbb708e350c2ebfed": {
       "source": "Hazzard 8e",
       "locator": "p. 1632",
@@ -141714,17 +141570,11 @@
       "firstSix": "Care should be taken to prescribe",
       "sha256": "a746c0edf68766f700035e6ac190a51d6b90a5c5562adad31947902ff35571b5"
     },
-    "question/mcq-c51ca824dc562703670a0b4d/option/2@080c7469460deadc8dc95c12cd6321ab1ac1e4dafd7cca68c5a0a69d2a7b99a6": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1061",
-      "firstSix": "release Opana 5 10 mg every",
-      "sha256": "50dbdbbf24a6746bcc9ea9a8aba2a6047c1755da2d5d4280aba1c2f15dab4baf"
-    },
     "question/mcq-c51ca824dc562703670a0b4d/opening@cb74e7c19424faa5aebf665054440cdf392a530dcde5184033010c0d29e88f28": {
       "source": "Hazzard 8e",
       "locator": "p. 1061",
-      "firstSix": "release Opana 5 10 mg every",
-      "sha256": "50dbdbbf24a6746bcc9ea9a8aba2a6047c1755da2d5d4280aba1c2f15dab4baf"
+      "firstSix": "Exalgo 1 2 mg every 3",
+      "sha256": "68de581cb5ab58d3bd256ec1e0415ccbdbba2ed196b5d47ac1ca0874f24e9c28"
     },
     "question/mcq-c51ca824dc562703670a0b4d/opening@8726b9bc1fb5570161edd22adf9662a637882cd7068abf0b19c683caddc30559": {
       "source": "Hazzard 8e",
@@ -141762,18 +141612,6 @@
       "firstSix": "Clinical presentation The majority 80 of",
       "sha256": "2fcda3ee1f362fe2748d3a3cf97d81e11e003c57e12e0ee81191ad0f626195e1"
     },
-    "question/mcq-0a63208e45116303a0b0cff2/opening@5e27e02a161eddb7b86598393acf810b1b539f4f53aac9fb80fe8611757c604e": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1540",
-      "firstSix": "with secondary hyperparathyroidism may have cramps",
-      "sha256": "858a6211126630992c239b6a8b43d67ad8ca872da14e9bd04008ca0304d30ebb"
-    },
-    "question/mcq-0a63208e45116303a0b0cff2/opening@7d8c0265903d7707347adb8aed25013215340e9bbbd029cefcc169c5f1dc6b3a": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1540",
-      "firstSix": "Patients with severe vitamin D deficiency",
-      "sha256": "efee5b9c4ebf1b23b795bfb3d764ba4a12a481cef2239b765074595f1a34165f"
-    },
     "question/mcq-0a63208e45116303a0b0cff2/option/0@017e3e356ab4be250b19111c12685a03c2f7adfa1d6d0b2a3592cf60a3e43375": {
       "source": "Hazzard 8e",
       "locator": "p. 798",
@@ -141788,15 +141626,15 @@
     },
     "question/mcq-0a63208e45116303a0b0cff2/trap@54f51e79b1f04e4127e9b1d155352cc6b912b58dbecea538d0c854658eb16f33": {
       "source": "Hazzard 8e",
-      "locator": "p. 1539",
-      "firstSix": "Vitamin D deficiency that results in",
-      "sha256": "defcd9003d65ce68e860710136754e22745872b8860b3bcdc7483b6fcb7800bb"
+      "locator": "p. 1537",
+      "firstSix": "A reduction in serum calcium Ca",
+      "sha256": "b2cd7599cf50261f30bd0bed6b2b03882db94b538a750483a0d80fccdb21982e"
     },
     "question/mcq-0a63208e45116303a0b0cff2/option/2@1f0d9cb761a660dfb0e698866504fddf73353344aa4a49b0921b03ca78324705": {
       "source": "Hazzard 8e",
-      "locator": "p. 1540",
-      "firstSix": "The resulting disorganized bone architecture and",
-      "sha256": "c63130971d4b54f91cc28180dce46293f5f4edec6488c3bb261b86b748cc4d14"
+      "locator": "p. 1542",
+      "firstSix": "Typically plain radiographs eg Figures 97-2",
+      "sha256": "19e0e4d26096b233a5f05dcd7b38d4f9c573a63fc0f01c3c7dfc34bc5595c4b7"
     },
     "question/mcq-cf36df531b34df478c92f653/opening@2c51eeac9421cf9c636f7f3ed54b482bb9dacd8a3df3122c0c95f819ccb27bb7": {
       "source": "Hazzard 8e",
@@ -141869,18 +141707,6 @@
       "locator": "p. 801",
       "firstSix": "These limitations and fear of recurrent",
       "sha256": "d5b48e64bbf73b5ae838b18a6d213956513e1b0664b7889a24f55b5105f2f531"
-    },
-    "question/mcq-c7b8aaa5f955c5b07624fa94/opening@9abcebab9ee27929af37fcb6ea703c98f95a80d7b5533d7a1258105387c335d7": {
-      "source": "Hazzard 8e",
-      "locator": "p. 799",
-      "firstSix": "Patients may endorse depressive symptoms during",
-      "sha256": "28227f0ef79159e7f9cef9b6a3ab575e870a7a77abe2b3c8fcffe8a8f95be934"
-    },
-    "question/mcq-c7b8aaa5f955c5b07624fa94/opening@dc3c814272099bb757b8dc405163bd6bb15eb0b0a468365b5c1bc78de0421db5": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1008",
-      "firstSix": "Two core features of geriatric depression",
-      "sha256": "8d611a77b9b8320889cf75e55202289d3bab4df74cb530bf1bda7268b25432b3"
     },
     "question/mcq-c7b8aaa5f955c5b07624fa94/option/2@e97e1ec613f199a845ce0a2fa819a0e0d49e494a93d85a2f8b69eae20d51d59d": {
       "source": "Hazzard 8e",
@@ -143718,72 +143544,6 @@
       "firstSix": "A delay in muscle relaxation after",
       "sha256": "2a910c177f03239dee5309fc14cf89a8bac809e5fc97eaa8fd8a9b9631494bc0"
     },
-    "question/mcq-079f632fa35e9504ff8b3163/opening@53f93706bb8a0a24932918c6f39c6a0b5bcdbec415ca52e918610b4a1f68bdfe": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1636",
-      "firstSix": "The diagnostic utility of CT scan",
-      "sha256": "e3367e274c3efcf0aae92d1c6091cdb433556545890f6ed4761731b6218b9547"
-    },
-    "question/mcq-079f632fa35e9504ff8b3163/opening@700d0ebfc9743c19dec52ea2e1a1db69e6a2d3aa12a57eb070dde99d56536e7b": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1636",
-      "firstSix": "CT myelography is infrequently used for",
-      "sha256": "a5a17fbccfc57dd5178924617fb044f3ea76097f4539149cb6bf339458875bbd"
-    },
-    "question/mcq-079f632fa35e9504ff8b3163/option/0@10fe7b407ce7150cd3ac26e4b31c08b41a8a4d800d8052f9329e244955764860": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1639",
-      "firstSix": "Preoperative identification of spinal instability preferably",
-      "sha256": "32f8e624e22faa67b6850315f44f3b3cea7e319e70d0d013e0962d324b0999d3"
-    },
-    "question/mcq-079f632fa35e9504ff8b3163/option/0@576968cea83e0254c0e5f5a90533113a0e64eeccdc6b6dcb0216c0554e4497aa": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1636",
-      "firstSix": "Areas of complete contrast block represent",
-      "sha256": "27edddb7598c5e7054224d308d930e8d85f8b6bcaf9dd5d42b69ed3c13e568b4"
-    },
-    "question/mcq-079f632fa35e9504ff8b3163/option/1@0fff7edf24ef503c47f8f2c6903cd17bb91a7b79790f6500aac04d21871dbe70": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1637",
-      "firstSix": "EMG identifies lower motor neuron dysfunction",
-      "sha256": "60def1f6a6156641363d09ad24ac86fe41c7e00ed5f34ae1634afb85e9566712"
-    },
-    "question/mcq-079f632fa35e9504ff8b3163/option/1@f35f1a38c451981cd23cb0066a3c2911c016ca5a8badc2305ee3b211ca2043f8": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1636",
-      "firstSix": "CT myelography is infrequently used for",
-      "sha256": "a5a17fbccfc57dd5178924617fb044f3ea76097f4539149cb6bf339458875bbd"
-    },
-    "question/mcq-079f632fa35e9504ff8b3163/option/2@4c2d82db691ebde677dbdc8c84efd69df7b37a5386ca8dfd842ef49cf9087464": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1636",
-      "firstSix": "CT myelography is infrequently used for",
-      "sha256": "a5a17fbccfc57dd5178924617fb044f3ea76097f4539149cb6bf339458875bbd"
-    },
-    "question/mcq-079f632fa35e9504ff8b3163/option/2@6d029ee48231aceb5f26d3ec4927febc280b8b67ddf875e5f67f6703ddd7b6f4": {
-      "source": "guidelines/PMC10475682-2023-fragility-fractures-of-pelvis-guidelines.xml",
-      "locator": "section: Clinical Question 20: How to Diagnose and Treat for Pelvic Insufficiency Fracture?",
-      "firstSix": "MRI and bone scintigraphy confirm the",
-      "sha256": "664f8b8f76c53eb71f0534bf3754eab389daf2c7297f890db4253ec5262f611d"
-    },
-    "question/mcq-079f632fa35e9504ff8b3163/option/3@6cf191d91cc95039df2b6ec05a34fd6c16b4d5c507de05bd47252cfa8283a0b3": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1636",
-      "firstSix": "CT myelography is infrequently used for",
-      "sha256": "a5a17fbccfc57dd5178924617fb044f3ea76097f4539149cb6bf339458875bbd"
-    },
-    "question/mcq-079f632fa35e9504ff8b3163/option/3@9737bacceeaa17b69b8673c48cd54acb048478e64fddddd45bd13dacc02f9efb": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1636",
-      "firstSix": "Areas of complete contrast block represent",
-      "sha256": "27edddb7598c5e7054224d308d930e8d85f8b6bcaf9dd5d42b69ed3c13e568b4"
-    },
-    "question/mcq-079f632fa35e9504ff8b3163/trap@b85503cb66da04084ed82e0011c9d0c832eb47a7d37435c88f78bcbd92df82da": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1639",
-      "firstSix": "Preoperative identification of spinal instability preferably",
-      "sha256": "32f8e624e22faa67b6850315f44f3b3cea7e319e70d0d013e0962d324b0999d3"
-    },
     "question/mcq-0800b04c02118b4748444946/opening@1bdc1ade8777271070990dc2575843e8150b25415d6d5dcb3e0cfde383d87e45": {
       "source": "Hazzard 8e",
       "locator": "p. 36",
@@ -144642,24 +144402,6 @@
       "firstSix": "While various sensitivities and specificities for",
       "sha256": "f299e63a4e60fd39611951c7124b278869030d167793715933719c99880f0e7f"
     },
-    "question/mcq-6f26d4d5add36217683324a6/opening@ed1808585425da6d6466cde9c9107250577f95039439b1fb5f5e4744c9d8f013": {
-      "source": "guidelines/Cuker-2018-ASH-heparin-induced-thrombocytopenia-BloodAdvances.pdf",
-      "locator": "PDF p. 3",
-      "firstSix": "In patients with an intermediate-probability 4Ts",
-      "sha256": "15f9a41b9b561795deb0edf2d8e4c414091bff542afb5141f0a63926d16654bd"
-    },
-    "question/mcq-6f26d4d5add36217683324a6/opening@f7257bc425ddc4f1293b0f402faad445bef72237b878920d733978f3219ac4e7": {
-      "source": "guidelines/NICE-NG89-2018-VTE-over-16s-reducing-risk-recommendations.html",
-      "locator": "section: 1.11.2",
-      "firstSix": "Offer VTE prophylaxis for a month",
-      "sha256": "f3931102887866044b10be40a616890016eee668bff9ea02ecc3dec805523d66"
-    },
-    "question/mcq-6f26d4d5add36217683324a6/option/0@8fe7b9fa88ac89b36273f7228223f627efa61a1f6d2519ce32a611604acdb91c": {
-      "source": "guidelines/NICE-NG89-2018-VTE-over-16s-reducing-risk-recommendations.html",
-      "locator": "section: 1.11.2",
-      "firstSix": "Offer VTE prophylaxis for a month",
-      "sha256": "f3931102887866044b10be40a616890016eee668bff9ea02ecc3dec805523d66"
-    },
     "question/mcq-6f26d4d5add36217683324a6/option/0@e95b74cdb37dcc9422f26cb37b1996be8ab37c71ef54882eef6d3bd08d0bc7e2": {
       "source": "guidelines/Cuker-2018-ASH-heparin-induced-thrombocytopenia-BloodAdvances.pdf",
       "locator": "PDF p. 3",
@@ -144702,18 +144444,6 @@
       "firstSix": "In patients with an intermediateprobability 4Ts",
       "sha256": "1666a493ca96dff60e7f584502693c7c15144759af6bb02f201f4c430ce6a845"
     },
-    "question/mcq-6f26d4d5add36217683324a6/trap@03f1e157d9a227b2630994d7e6e9d26362f8e844d67db671e52c9b54049e5887": {
-      "source": "guidelines/Cuker-2018-ASH-heparin-induced-thrombocytopenia-BloodAdvances.pdf",
-      "locator": "PDF p. 3",
-      "firstSix": "In patients with an intermediate-probability 4Ts",
-      "sha256": "15f9a41b9b561795deb0edf2d8e4c414091bff542afb5141f0a63926d16654bd"
-    },
-    "question/mcq-6f26d4d5add36217683324a6/trap@e444f52bdead22b94588e8a433b97bddeaf5d9616b0a6f194a95e28da9ca4566": {
-      "source": "guidelines/Cuker-2018-ASH-heparin-induced-thrombocytopenia-BloodAdvances.pdf",
-      "locator": "PDF p. 3",
-      "firstSix": "In patients with an intermediate-probability 4Ts",
-      "sha256": "15f9a41b9b561795deb0edf2d8e4c414091bff542afb5141f0a63926d16654bd"
-    },
     "question/mcq-713d08f49e0fb640aea37b28/opening@10c00df4f36f8a90c07ea02418827822f260017374a2944185cf3ff39b9b8bdf": {
       "source": "Hazzard 8e",
       "locator": "p. 621",
@@ -144755,72 +144485,6 @@
       "locator": "p. 736",
       "firstSix": "Thus they are distinct but overlapping",
       "sha256": "358e974d230689710c430ae891c397c2075ff4e4083eccb078c16677275ea6c3"
-    },
-    "question/mcq-7528b85991b6035040c4a9b4/opening@3258fedc68772200d2a316ab0196d57db8b4556c882404ef56f4ef29431f7692": {
-      "source": "guidelines/PubMed-24687239-hip-protectors-Cochrane-abstract.txt",
-      "locator": "section: MAIN RESULTS",
-      "firstSix": "Trials tested hard or soft hip",
-      "sha256": "00accf65dc4ee28845025ecaaf256dc45000835ccc781db03e645303d2944f05"
-    },
-    "question/mcq-7528b85991b6035040c4a9b4/opening@95e4fc5d2fe8dfb03b6f954c3ef48825486133ca4509d335bcc71f55589b7cd4": {
-      "source": "guidelines/PubMed-24687239-hip-protectors-Cochrane-abstract.txt",
-      "locator": "section: MAIN RESULTS",
-      "firstSix": "Poor acceptance and adherence by older",
-      "sha256": "cbe2cf0f288818e4de3409a94885a884d7346c2412d44611404c7be5c638e1fc"
-    },
-    "question/mcq-7528b85991b6035040c4a9b4/option/0@09beaa0767904a0f52004ef27f1e8136fc8581a246e4f43616d776f18e4f5f0d": {
-      "source": "guidelines/PubMed-24687239-hip-protectors-Cochrane-abstract.txt",
-      "locator": "section: MAIN RESULTS",
-      "firstSix": "However hip protectors may slightly increase",
-      "sha256": "ddc257dbb21f11aeb53215840d18b0c302582b78ffeef4b5841d97a48bca2c3d"
-    },
-    "question/mcq-7528b85991b6035040c4a9b4/option/0@1c89328bb2c99b93a369fd47a7ede42c0d733c7c067b26c6a38bd23a943023a9": {
-      "source": "guidelines/PubMed-24687239-hip-protectors-Cochrane-abstract.txt",
-      "locator": "section: MAIN RESULTS",
-      "firstSix": "However hip protectors may slightly increase",
-      "sha256": "ddc257dbb21f11aeb53215840d18b0c302582b78ffeef4b5841d97a48bca2c3d"
-    },
-    "question/mcq-7528b85991b6035040c4a9b4/option/1@0674c95c9fce643931a55ba34597452e7d4594a38751499b58454caef12c5456": {
-      "source": "guidelines/PubMed-24687239-hip-protectors-Cochrane-abstract.txt",
-      "locator": "section: MAIN RESULTS",
-      "firstSix": "Poor acceptance and adherence by older",
-      "sha256": "cbe2cf0f288818e4de3409a94885a884d7346c2412d44611404c7be5c638e1fc"
-    },
-    "question/mcq-7528b85991b6035040c4a9b4/option/1@231e2200d951e5e4ea7f2a73594dc30b3e36b199d04f5990c168aa5a0fa9466b": {
-      "source": "guidelines/PubMed-24687239-hip-protectors-Cochrane-abstract.txt",
-      "locator": "section: MAIN RESULTS",
-      "firstSix": "AUTHORS CONCLUSIONS Hip protectors probably reduce",
-      "sha256": "eb6c8f53e3d2a9ad0a6242e3a6c61137c4a86f5a9d3c1f142d08d8dfa726ce06"
-    },
-    "question/mcq-7528b85991b6035040c4a9b4/option/2@0caef35d989df2ae6bdb8a816c6e5b33a2c4863d6cb9eb60c2573b15f998fc7f": {
-      "source": "guidelines/PubMed-24687239-hip-protectors-Cochrane-abstract.txt",
-      "locator": "section: MAIN RESULTS",
-      "firstSix": "Trials tested hard or soft hip",
-      "sha256": "00accf65dc4ee28845025ecaaf256dc45000835ccc781db03e645303d2944f05"
-    },
-    "question/mcq-7528b85991b6035040c4a9b4/option/2@8403f34c294f59134911dab245595801378bc0b5da6a63be78d2b8328b5e74cd": {
-      "source": "guidelines/PubMed-24687239-hip-protectors-Cochrane-abstract.txt",
-      "locator": "section: MAIN RESULTS",
-      "firstSix": "Trials tested hard or soft hip",
-      "sha256": "00accf65dc4ee28845025ecaaf256dc45000835ccc781db03e645303d2944f05"
-    },
-    "question/mcq-7528b85991b6035040c4a9b4/option/3@68a5bfb4ddc3379f2aacffa849993720e051459474b78c7145fd14345e2700bd": {
-      "source": "guidelines/PubMed-24687239-hip-protectors-Cochrane-abstract.txt",
-      "locator": "section: MAIN RESULTS",
-      "firstSix": "Trials tested hard or soft hip",
-      "sha256": "00accf65dc4ee28845025ecaaf256dc45000835ccc781db03e645303d2944f05"
-    },
-    "question/mcq-7528b85991b6035040c4a9b4/option/3@87441490c659badb37472d19b382eeeb28134b2d00b74c4af2d7b560e0553aba": {
-      "source": "guidelines/PubMed-24687239-hip-protectors-Cochrane-abstract.txt",
-      "locator": "section: MAIN RESULTS",
-      "firstSix": "Trials tested hard or soft hip",
-      "sha256": "00accf65dc4ee28845025ecaaf256dc45000835ccc781db03e645303d2944f05"
-    },
-    "question/mcq-7528b85991b6035040c4a9b4/trap@954e21beb8eb54c0c86f8eba0e15e626af715d8aa4a179a82066b074d48a42f1": {
-      "source": "guidelines/PubMed-24687239-hip-protectors-Cochrane-abstract.txt",
-      "locator": "section: MAIN RESULTS",
-      "firstSix": "Trials tested hard or soft hip",
-      "sha256": "00accf65dc4ee28845025ecaaf256dc45000835ccc781db03e645303d2944f05"
     },
     "question/mcq-765f65cb4b11e77fae1161de/opening@475f7d0605aa1347ef2e9763fd35f3d868b874cb04520674007c497af760ab9a": {
       "source": "guidelines/PMC12782132-Gornik-2024-ACC-AHA-PAD-guideline-Circulation-fulltext.xml",
@@ -145416,66 +145080,6 @@
       "firstSix": "Consider an urgent direct access CT",
       "sha256": "99c86cc972c4c2a59480f6188578c290886e7dc0cb6735d36c856883f62122d6"
     },
-    "question/mcq-bc0d371199bfb320dbc9d7d5/opening@0c9a044b5c6a7ded79e8e22e28da3a16d44eec64c4bd9bab91daa2806a85eb53": {
-      "source": "guidelines/NICE-NG59-low-back-pain-and-sciatica-recommendations.html",
-      "locator": "section: 1.3.5",
-      "firstSix": "Consider epidural injections of local anaesthetic",
-      "sha256": "49219a8b03291a04f03eaeba82bf936c07db5b6f4d30c14a3144364459d78eb5"
-    },
-    "question/mcq-bc0d371199bfb320dbc9d7d5/opening@a2c93eafdd9a55ed9b2d7d2a735ed0c384ca22ec16fad5717018860c26f86581": {
-      "source": "guidelines/NICE-NG59-low-back-pain-and-sciatica-recommendations.html",
-      "locator": "section: 1.3.6",
-      "firstSix": "Do not use epidural injections for",
-      "sha256": "d389425ff04f9b046784360c4d34655549c9215be084de405c21c25543435946"
-    },
-    "question/mcq-bc0d371199bfb320dbc9d7d5/option/0@7226d302036632a4ca95c14246dca7dc6ad1a34e9f96d52d7e2f203338107552": {
-      "source": "guidelines/NICE-NG59-low-back-pain-and-sciatica-recommendations.html",
-      "locator": "section: 1.3.5",
-      "firstSix": "Consider epidural injections of local anaesthetic",
-      "sha256": "49219a8b03291a04f03eaeba82bf936c07db5b6f4d30c14a3144364459d78eb5"
-    },
-    "question/mcq-bc0d371199bfb320dbc9d7d5/option/1@02eaa133a9342b5a6fa1651a40671dbd19c4698979a86397e3c03c764deec136": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1632",
-      "firstSix": "It is often felt in the",
-      "sha256": "cd8cef0145daeb5f25a4ff519b8c74128578889902d6481241c1281b54d76703"
-    },
-    "question/mcq-bc0d371199bfb320dbc9d7d5/option/1@b2e3d1ec6d4e05e6f5526c6f1f3a0f2aee166fc6c7b95a288ee0c5f7246b0180": {
-      "source": "guidelines/NICE-NG59-low-back-pain-and-sciatica-recommendations.html",
-      "locator": "section: Acute",
-      "firstSix": "Less than 3 months duration",
-      "sha256": "bf7a9e8e69123e1a7a1e249e38233999c2c5475c78e06b4422134a065898bcf6"
-    },
-    "question/mcq-bc0d371199bfb320dbc9d7d5/option/2@388deaaf88d771a82be8b1f6452b7427f4c5b29ca1f43fa2454910ecad482eef": {
-      "source": "guidelines/PMC10882106-WFNS-2024-acute-low-back-pain-imaging.xml",
-      "locator": "section: Facet joint pain",
-      "firstSix": "Factors that can exacerbate facet-mediated pain",
-      "sha256": "d810e5601cc10b4f974b0f0f6861c366f8ddbf43a5aef8968797dbe652a8e0de"
-    },
-    "question/mcq-bc0d371199bfb320dbc9d7d5/option/2@a36f84d4d7e9047b2f74087760cfc5bd279d59100c06ea9c00e88e431177e913": {
-      "source": "guidelines/NICE-NG59-low-back-pain-and-sciatica-recommendations.html",
-      "locator": "section: 1.3.2",
-      "firstSix": "Consider referral for assessment for radiofrequency",
-      "sha256": "4fdc846cf7077891129974176c8e2ecd9d0ea781db1f3c9b12be7fa9cf616416"
-    },
-    "question/mcq-bc0d371199bfb320dbc9d7d5/option/3@2b3a0698ad5123123e2de8b6ccfbc4e5405a79b6a708ca9c2aecd978f75c04e0": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1632",
-      "firstSix": "Rarely do lower extremity symptoms follow",
-      "sha256": "1806d45674efd3242e6bd5f769b9e169808dfb4895afb294027de240394f62a0"
-    },
-    "question/mcq-bc0d371199bfb320dbc9d7d5/option/3@7afbec0a75d2ce3ba84bc3dabfb2eea44f3d44a6c4f27872ebc02f0feb522bef": {
-      "source": "guidelines/NICE-NG59-low-back-pain-and-sciatica-recommendations.html",
-      "locator": "section: 1.3.6",
-      "firstSix": "Do not use epidural injections for",
-      "sha256": "d389425ff04f9b046784360c4d34655549c9215be084de405c21c25543435946"
-    },
-    "question/mcq-bc0d371199bfb320dbc9d7d5/trap@d09e9cb153b910b7b3aef850502f0da0ea9d87d33a65a9f8d45a9232a189a24c": {
-      "source": "guidelines/NICE-NG59-low-back-pain-and-sciatica-recommendations.html",
-      "locator": "section: 1.3.6",
-      "firstSix": "Do not use epidural injections for",
-      "sha256": "d389425ff04f9b046784360c4d34655549c9215be084de405c21c25543435946"
-    },
     "question/mcq-bf3055970cdc61edd5ce3994/opening@c1062e95f1552a18167e52845b2134cdc710b4757c645106e6d57c9e80f538c1": {
       "source": "guidelines/PMC10882106-WFNS-2024-acute-low-back-pain-imaging.xml",
       "locator": "section: WFNS spine committee recommendations",
@@ -145541,78 +145145,6 @@
       "locator": "section: WFNS spine committee recommendations",
       "firstSix": "Acute LBP radiologic diagnosis 1 Patients",
       "sha256": "377f688e1473675600eb83bbf7ee52dcdcf70e12af7392150bc991d12587aaf9"
-    },
-    "question/mcq-c2a2353c0c428a539d8a4999/opening@d4b65e7d887095a4635fcfe5260bbe1a4ed67e6fe31faed9707b0313b4a91d4b": {
-      "source": "guidelines/PMC8784368-orthogeriatric-care-models-fulltext.xml",
-      "locator": "section: Conclusion",
-      "firstSix": "In this systematic review and meta-analysis",
-      "sha256": "5a7934681c97a4bc74cb9f383739310731f9acb409e38b26876be1b862445a7e"
-    },
-    "question/mcq-c2a2353c0c428a539d8a4999/opening@f4f853c20a86b766210eb72caf235ae56dcfc30d5e1162638a487ed5e7d67900": {
-      "source": "guidelines/PMC8784368-orthogeriatric-care-models-fulltext.xml",
-      "locator": "section: Conclusion",
-      "firstSix": "The evidence for an effect on",
-      "sha256": "3a837e19f348bdd5c01e5f34c05a2b576b946917bb3ce85feeedf5250adcfed5"
-    },
-    "question/mcq-c2a2353c0c428a539d8a4999/option/0@b516f3e438844e291c1bc2aa4ba35808fd099e816ea08403895945b1b2cb10d2": {
-      "source": "guidelines/PMC8784368-orthogeriatric-care-models-fulltext.xml",
-      "locator": "section: Time to Surgery (TTS)",
-      "firstSix": "In the subgroups ICM GCS and",
-      "sha256": "13638a4d0a259c2db7bce4818410b91eadeb761b91b481ee22219932da81b7f1"
-    },
-    "question/mcq-c2a2353c0c428a539d8a4999/option/0@faab0b309dc7ea0f4b887fe1008f1cd3f2d4ebcc20d820a149a637387db7c0e8": {
-      "source": "guidelines/PMC8784368-orthogeriatric-care-models-fulltext.xml",
-      "locator": "section: Time to Surgery (TTS)",
-      "firstSix": "However this result was not significant",
-      "sha256": "7ca8080348cb14684d69e8bdb1c6fdd39ef7138af9985f9212832228ca81d037"
-    },
-    "question/mcq-c2a2353c0c428a539d8a4999/option/1@08a4d2f6be94ca4b2700c428c2a1560c1fd49da3f3981a456e954a529ca5c368": {
-      "source": "guidelines/PMC8784368-orthogeriatric-care-models-fulltext.xml",
-      "locator": "section: Conclusion",
-      "firstSix": "The evidence for an effect on",
-      "sha256": "3a837e19f348bdd5c01e5f34c05a2b576b946917bb3ce85feeedf5250adcfed5"
-    },
-    "question/mcq-c2a2353c0c428a539d8a4999/option/1@122c29ef594ca4ee11e3492b1137c154a3055e413e8c6e4880279575ac82763e": {
-      "source": "guidelines/PMC8784368-orthogeriatric-care-models-fulltext.xml",
-      "locator": "section: Conclusion",
-      "firstSix": "The evidence for an effect on",
-      "sha256": "3a837e19f348bdd5c01e5f34c05a2b576b946917bb3ce85feeedf5250adcfed5"
-    },
-    "question/mcq-c2a2353c0c428a539d8a4999/option/2@25a7b9c61478e013f8620ac34a6b6ec9a7ca1924e313591f4c1da8e647506060": {
-      "source": "guidelines/PMC8784368-orthogeriatric-care-models-fulltext.xml",
-      "locator": "section: Conclusion",
-      "firstSix": "In this systematic review and meta-analysis",
-      "sha256": "5a7934681c97a4bc74cb9f383739310731f9acb409e38b26876be1b862445a7e"
-    },
-    "question/mcq-c2a2353c0c428a539d8a4999/option/2@58d41a094c28cb60e6ae6a07bd67b92370f8a87d6f8c25aca2efa61c8390d148": {
-      "source": "guidelines/PMC8784368-orthogeriatric-care-models-fulltext.xml",
-      "locator": "section: In-hospital Mortality",
-      "firstSix": "This indicates a 28 lower risk",
-      "sha256": "bb91bae0e86bf4b85826ada97800c19c5464bd2869d5f6ca43a1d2704f1a1025"
-    },
-    "question/mcq-c2a2353c0c428a539d8a4999/option/3@ab446dd4089fd1c69e62d4dbf4031af53788a4276fb6eb5507553e1aa8f447dd": {
-      "source": "guidelines/PMC8784368-orthogeriatric-care-models-fulltext.xml",
-      "locator": "section: Conclusion",
-      "firstSix": "The evidence for an effect on",
-      "sha256": "3a837e19f348bdd5c01e5f34c05a2b576b946917bb3ce85feeedf5250adcfed5"
-    },
-    "question/mcq-c2a2353c0c428a539d8a4999/option/3@af45ec7c7184a8bf6b2dee4775bae86783607c5dc22e62bd724a8f463d36d19c": {
-      "source": "guidelines/PMC8784368-orthogeriatric-care-models-fulltext.xml",
-      "locator": "section: Conclusion",
-      "firstSix": "The evidence for an effect on",
-      "sha256": "3a837e19f348bdd5c01e5f34c05a2b576b946917bb3ce85feeedf5250adcfed5"
-    },
-    "question/mcq-c2a2353c0c428a539d8a4999/trap@d6416f65cd3cba48d5eebbc62d66ee85c085a269c4b88884a47b8d36ab37aa62": {
-      "source": "guidelines/PMC8784368-orthogeriatric-care-models-fulltext.xml",
-      "locator": "section: Time to Surgery (TTS)",
-      "firstSix": "In the subgroups ICM GCS and",
-      "sha256": "13638a4d0a259c2db7bce4818410b91eadeb761b91b481ee22219932da81b7f1"
-    },
-    "question/mcq-c2a2353c0c428a539d8a4999/trap@d99bcb7be26004897ff90fab704a16c9ac579f9c1fefc0da2c91f66a43a1259c": {
-      "source": "guidelines/PMC8784368-orthogeriatric-care-models-fulltext.xml",
-      "locator": "section: Time to Surgery (TTS)",
-      "firstSix": "However this result was not significant",
-      "sha256": "7ca8080348cb14684d69e8bdb1c6fdd39ef7138af9985f9212832228ca81d037"
     },
     "question/mcq-c66d7f13095cf0c170bd32dd/opening@41653ad327aabf748c63740821c1579418d8a13ddf87dc272d547308cf063e1b": {
       "source": "guidelines/NICE-NG234-2023-spinal-metastases-MSCC-recommendations.html",
@@ -145854,18 +145386,6 @@
       "firstSix": "These limitations and fear of recurrent",
       "sha256": "d5b48e64bbf73b5ae838b18a6d213956513e1b0664b7889a24f55b5105f2f531"
     },
-    "question/mcq-d525c1464fb922b2c5f83ae9/opening@0d7ee73c94d149905f80e2c0912c6d2459f529e098c77431c40cc387c9b485f8": {
-      "source": "guidelines/PubMed-38319797-2024-hip-fracture-DOAC-consensus-abstract.xml",
-      "locator": "section: Abstract",
-      "firstSix": "Four consensus statements were achieved peripheral",
-      "sha256": "ef87e16e1179ca6749b98839924e3475e4c0312b38f97a307179f243727623c9"
-    },
-    "question/mcq-d525c1464fb922b2c5f83ae9/opening@12713d38876bc1efb16161e43fa13daa28fa41993d5c5ea1d2de80a45e90fbac": {
-      "source": "guidelines/PubMed-38319797-2024-hip-fracture-DOAC-consensus-abstract.xml",
-      "locator": "section: Abstract",
-      "firstSix": "Four consensus statements were achieved peripheral",
-      "sha256": "ef87e16e1179ca6749b98839924e3475e4c0312b38f97a307179f243727623c9"
-    },
     "question/mcq-d525c1464fb922b2c5f83ae9/option/0@a1e7e6a172932b5111458ccf3417c06f44bf8e59000b7b91d6d62d3d5aae5b6a": {
       "source": "guidelines/PubMed-38319797-2024-hip-fracture-DOAC-consensus-abstract.xml",
       "locator": "section: Abstract",
@@ -145889,18 +145409,6 @@
       "locator": "PDF p. 17",
       "firstSix": "7.0AnestheticManagement of thePatient ReceivingApixaban 7.1 We",
       "sha256": "6efa4f0cac2dbad639a9d323f1f393dcbc9a0197de21b45c61da802d521bd7a4"
-    },
-    "question/mcq-d525c1464fb922b2c5f83ae9/option/2@0bb680690542d18a8da5af2ac1af14e7196a54173c68626ac233b5ec5a37b1ab": {
-      "source": "guidelines/PubMed-38319797-2024-hip-fracture-DOAC-consensus-abstract.xml",
-      "locator": "section: Abstract",
-      "firstSix": "Four consensus statements were achieved peripheral",
-      "sha256": "ef87e16e1179ca6749b98839924e3475e4c0312b38f97a307179f243727623c9"
-    },
-    "question/mcq-d525c1464fb922b2c5f83ae9/option/2@907b2cb9c613e3f72507365116b5fe9a34d84f1f0c900d3f5e8a8e592e2eb498": {
-      "source": "guidelines/PubMed-38319797-2024-hip-fracture-DOAC-consensus-abstract.xml",
-      "locator": "section: Abstract",
-      "firstSix": "Four consensus statements were achieved peripheral",
-      "sha256": "ef87e16e1179ca6749b98839924e3475e4c0312b38f97a307179f243727623c9"
     },
     "question/mcq-d525c1464fb922b2c5f83ae9/option/3@19cc0db5bc804c83738950cabf623bda7488d7d33fce615379ac933f49a7ddf0": {
       "source": "guidelines/ASRA-2018-4th-ed-Horlocker-regional-anesthesia-antithrombotic-therapy-RAPM.pdf",
@@ -151501,6 +151009,558 @@
       "locator": "section: DATA SYNTHESIS",
       "firstSix": "Although not designed to assess incapacity",
       "sha256": "22afd7d5f64ddcc15361e4c42b01cf587afc685faac556aecc40d12d672ad357"
+    },
+    "question/mcq-a9b57e84609ed0e85d3f8575/option/3@3d7081fd836ffd2e6c790511cfca62ecb29aa548afcabac4eccb48e2ff40dde4": {
+      "source": "guidelines/IDSA-2015-native-vertebral-osteomyelitis-guideline-recommendations-page.html",
+      "locator": "section: Executive Summary",
+      "firstSix": "Native vertebral osteomyelitis NVO in adults",
+      "sha256": "a400f71efb688a83dcfa4c185a535219300cce3bd83249e7371a268180d49271"
+    },
+    "question/mcq-a9b57e84609ed0e85d3f8575/option/3@06721b7e1a603cd121d36597f3fa5e1873d5abefda1e2a7256b5d37db3e46892": {
+      "source": "guidelines/IDSA-2015-native-vertebral-osteomyelitis-guideline-recommendations-page.html",
+      "locator": "section: Executive Summary",
+      "firstSix": "Definitive therapy should be based on",
+      "sha256": "90170906b220323e51563237eba31c68fcd8d7a1500398f3f1904b147639b908"
+    },
+    "question/mcq-a9b57e84609ed0e85d3f8575/option/0@33b5bd607bc0d92778b0330e27504d369f7eab54349675794843df3b3d2a1d76": {
+      "source": "guidelines/IDSA-2015-Beribari-guideline-native-vertebral-osteomyelitis.pdf",
+      "locator": "PDF p. 8",
+      "firstSix": "A repeat examination may be warranted",
+      "sha256": "6d1bc8f77f74502d6b2e0194a3b2a5c588c17b97c6dc809791602a60b3e64957"
+    },
+    "question/mcq-a9b57e84609ed0e85d3f8575/option/0@217feae0156e9d2a957f963c269f62c50eadec25f59d6a7b38146692f58e21b2": {
+      "source": "guidelines/IDSA-2015-Beribari-guideline-native-vertebral-osteomyelitis.pdf",
+      "locator": "PDF p. 8",
+      "firstSix": "MRI when feasible should be the",
+      "sha256": "874e31e1d1ab44c7af63a6cb5e6b84b5f78757e39bb2391a5f088900041d1e06"
+    },
+    "question/mcq-a9b57e84609ed0e85d3f8575/option/2@261a7a7d75d9620e38f947cc93b5cfa6941b202c900c46f3adb98b66867e2100": {
+      "source": "guidelines/IDSA-2015-Beribari-guideline-native-vertebral-osteomyelitis.pdf",
+      "locator": "PDF p. 9",
+      "firstSix": "In patients with neurologic compromise with",
+      "sha256": "0d0b8f37819b609c3e2cb1cac37ae67bbda0fb10903126398f0d38a7f65fc445"
+    },
+    "question/mcq-a9b57e84609ed0e85d3f8575/option/1@c3e20677a95a7754ba252fde60dd00d16502af70f7b24f91697ea2fe7168d9c5": {
+      "source": "guidelines/IDSA-2015-Beribari-guideline-native-vertebral-osteomyelitis.pdf",
+      "locator": "PDF p. 9",
+      "firstSix": "We recommend an image-guided aspiration biopsy",
+      "sha256": "0f0b384aca79268cdd18e91f88dae4f4a6e72d6b81270b5c01201eafdb1576d9"
+    },
+    "question/mcq-a9b57e84609ed0e85d3f8575/opening@12cec7ae22a1ece5a53175484dbcd1da11b4126ed03339c7d5acc5505b3597f8": {
+      "source": "guidelines/IDSA-2015-native-vertebral-osteomyelitis-guideline-recommendations-page.html",
+      "locator": "section: Executive Summary",
+      "firstSix": "The concomitant presence of S aureus",
+      "sha256": "4155b31e08dc73ee7240b69c0591a5fba26fa65764eab1ae475a356c4631d7ca"
+    },
+    "question/mcq-945820b54e99f6c9d18f5934/option/1@7f0b01d551dd8b8b8ffc0e3e57a4de7ba82fa0b16895a45b4465783121a57aad": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1636",
+      "firstSix": "This is because the flexion of",
+      "sha256": "2fbdaab4bfc202394ad0e66de29c26fa07eb6e721be18d06adde76b67e64b31d"
+    },
+    "question/mcq-945820b54e99f6c9d18f5934/option/1@48ecd932a651b783fb7698966998008e6d70ddb76a3bb83b498e604571f536cc": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1632",
+      "firstSix": "Positions that extend the spine standing",
+      "sha256": "1aec7ad2d03f932a9051d6a325f8c459cef9352c6ec30007e13983169ad3c490"
+    },
+    "question/mcq-945820b54e99f6c9d18f5934/option/3@a66612c2917a552f70af0bd53b4937bb50c43baa472d207b3cfb8a28d6a0ba1f": {
+      "source": "guidelines/ADA-2026-S12-retinopathy-neuropathy-foot-care-PMC12690177.html",
+      "locator": "section: Diabetic Peripheral Neuropathy",
+      "firstSix": "The involvement of large fibers may",
+      "sha256": "7e4241ed658c98c9e57ef1ca4eb679dd3cff110a3d0445a048e9a0746cf828ac"
+    },
+    "question/mcq-945820b54e99f6c9d18f5934/option/3@2d02a7414cb4b79f95e038de6077e075e5ec1aa15b6302ff845b82ab87a00f75": {
+      "source": "guidelines/ADA-2026-S12-retinopathy-neuropathy-foot-care-PMC12690177.html",
+      "locator": "section: Diabetic Peripheral Neuropathy",
+      "firstSix": "The following clinical tests may be",
+      "sha256": "0d94cfbd0bd84766491f1e9861018ce4dfd98a38aa0983af839ccc0d89eaec13"
+    },
+    "question/mcq-945820b54e99f6c9d18f5934/trap@49ca80e4a6593e00c8f2f6ea18610d6755aa5004a0c95ad3bac79b4f51def24a": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1636",
+      "firstSix": "With neurogenic claudication patients have worse",
+      "sha256": "157cfd1592c1d6745b19c7f161e5f454c79fce05a3f0e690a7799c196d70111e"
+    },
+    "question/mcq-945820b54e99f6c9d18f5934/opening@40aa6d877808f8bc71c9b608b78434af689750872f7d1668a09b99fba6f502da": {
+      "source": "guidelines/PMC12782132-Gornik-2024-ACC-AHA-PAD-guideline-Circulation-fulltext.xml",
+      "locator": "section: Resting ABI and Additional Physiological Testing",
+      "firstSix": "The resting ABI should be reported",
+      "sha256": "a5d26697c26753a6f7a406f0d757a45a8c7aa7715054d9ba97f239425de3e74e"
+    },
+    "question/mcq-945820b54e99f6c9d18f5934/opening@254825052e030a33d1d53db952d4b5a81a2ea636fd5f8dd42ce5d34c705969fc": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1636",
+      "firstSix": "With neurogenic claudication patients have worse",
+      "sha256": "157cfd1592c1d6745b19c7f161e5f454c79fce05a3f0e690a7799c196d70111e"
+    },
+    "question/mcq-945820b54e99f6c9d18f5934/option/0@86e71d39c38662ad4a826449caeff56bd5650ca87abf9ed83378ad1e2c2c3e4e": {
+      "source": "Hazzard 8e",
+      "locator": "p. 782",
+      "firstSix": "In hip OA there may be",
+      "sha256": "bd6ceefb3e77a6ed34350e58624fdc35a13da18593a5b2484dffd2b72c6910ca"
+    },
+    "question/mcq-945820b54e99f6c9d18f5934/option/0@19070172b2c774234b447e4d2fa53682f27148730f0aa21e465951fdfaa1bb6a": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1634",
+      "firstSix": "One study demonstrated that the presence",
+      "sha256": "8fadabc6f80e7bbf5cc0625c58a7d2f8c05889fe25b341f27a904371c2e482d5"
+    },
+    "question/mcq-945820b54e99f6c9d18f5934/option/2@7624895f5d62de33a096f628c503896d34965b6f143ff28a8ae16583bd3d62a1": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1636",
+      "firstSix": "In contrast patients with vascular claudication",
+      "sha256": "9ef511672948bf2497429e832d36a9777aedf5831fdb632471700f25f5dc33a4"
+    },
+    "question/mcq-945820b54e99f6c9d18f5934/option/2@cf4329a5c2ca43c8a959a5a60cf6ccd59d3edb90451d62668ed94b3b5bad23d0": {
+      "source": "guidelines/PMC12782132-Gornik-2024-ACC-AHA-PAD-guideline-Circulation-fulltext.xml",
+      "locator": "section: Resting ABI and Additional Physiological Testing",
+      "firstSix": "The resting ABI should be reported",
+      "sha256": "a5d26697c26753a6f7a406f0d757a45a8c7aa7715054d9ba97f239425de3e74e"
+    },
+    "question/mcq-6ddc5ba3ad8d62cb7157abdd/option/0@2a0dbb3aa2d2d572948416bc863ad65967be9c27b7328cf089aba64e818f2067": {
+      "source": "guidelines/NOGG-Guideline-2024-UK-fracture-prevention.pdf",
+      "locator": "PDF p. 35",
+      "firstSix": "Longer durations of treatment for at",
+      "sha256": "e93d6e9fc1c00b735ec0e2eca3c0d1988ccf8bf9805cd844d7babf5a24d14679"
+    },
+    "question/mcq-6ddc5ba3ad8d62cb7157abdd/option/0@6d42ce9f32bfd3ec54b3731fcd3c35534cae89c289c8ee8f67deeaaee72868ae": {
+      "source": "guidelines/NOGG-Guideline-2024-UK-fracture-prevention.pdf",
+      "locator": "PDF p. 35",
+      "firstSix": "Longer durations of treatment for at",
+      "sha256": "e93d6e9fc1c00b735ec0e2eca3c0d1988ccf8bf9805cd844d7babf5a24d14679"
+    },
+    "question/mcq-6ddc5ba3ad8d62cb7157abdd/opening@d33427e4a870cd57ebf0524a22cb7e559f298d5b475dfcb3917e0e0e8e16fd22": {
+      "source": "guidelines/NOGG-Guideline-2024-UK-fracture-prevention.pdf",
+      "locator": "PDF p. 35",
+      "firstSix": "Longer durations of treatment for at",
+      "sha256": "e93d6e9fc1c00b735ec0e2eca3c0d1988ccf8bf9805cd844d7babf5a24d14679"
+    },
+    "question/mcq-6ddc5ba3ad8d62cb7157abdd/opening@8159415b8689d762d56160498b2a8bad82f9cac7be5444c50e4146e25df8a694": {
+      "source": "guidelines/NOGG-Guideline-2024-UK-fracture-prevention.pdf",
+      "locator": "PDF p. 35",
+      "firstSix": "Longer durations of treatment for at",
+      "sha256": "e93d6e9fc1c00b735ec0e2eca3c0d1988ccf8bf9805cd844d7babf5a24d14679"
+    },
+    "question/mcq-6ddc5ba3ad8d62cb7157abdd/trap@bbe5b6be427f27c996dbe99ef13e620fa8a0044b53d9f447d9ee3042bcf89544": {
+      "source": "guidelines/NOGG-Guideline-2024-UK-fracture-prevention.pdf",
+      "locator": "PDF p. 35",
+      "firstSix": "Longer durations of treatment for at",
+      "sha256": "e93d6e9fc1c00b735ec0e2eca3c0d1988ccf8bf9805cd844d7babf5a24d14679"
+    },
+    "question/mcq-6ddc5ba3ad8d62cb7157abdd/trap@85fe812e0d8736272828f01ebef4b8cda42f419927e68c6afe921c8e0d6954cd": {
+      "source": "guidelines/NOGG-Guideline-2024-UK-fracture-prevention.pdf",
+      "locator": "PDF p. 35",
+      "firstSix": "Longer durations of treatment for at",
+      "sha256": "e93d6e9fc1c00b735ec0e2eca3c0d1988ccf8bf9805cd844d7babf5a24d14679"
+    },
+    "question/mcq-6ddc5ba3ad8d62cb7157abdd/option/1@892b9f2dd3096f0c705fad5942d5e8095fdad922ea95f3130b750df063463b38": {
+      "source": "guidelines/NOGG-Guideline-2024-UK-fracture-prevention.pdf",
+      "locator": "PDF p. 35",
+      "firstSix": "Longer durations of treatment for at",
+      "sha256": "e93d6e9fc1c00b735ec0e2eca3c0d1988ccf8bf9805cd844d7babf5a24d14679"
+    },
+    "question/mcq-6ddc5ba3ad8d62cb7157abdd/option/1@90a701b3afd02530754133a09a9e7f0de361db63ffb98a722b7438131f56c805": {
+      "source": "guidelines/NOGG-Guideline-2024-UK-fracture-prevention.pdf",
+      "locator": "PDF p. 8",
+      "firstSix": "In adults approximately one in two",
+      "sha256": "f2439feef96989796bc60cdd7e0117fb2183d4838af1e0c77ce3bbfd665ce9a3"
+    },
+    "question/mcq-6ddc5ba3ad8d62cb7157abdd/option/3@b4fcfd444411b71d9dd0e71b3d1fe3a2051111de9d705e6f5063aae51e7f4bfa": {
+      "source": "guidelines/NOGG-Guideline-2024-UK-fracture-prevention.pdf",
+      "locator": "PDF p. 35",
+      "firstSix": "Longer durations of treatment for at",
+      "sha256": "e93d6e9fc1c00b735ec0e2eca3c0d1988ccf8bf9805cd844d7babf5a24d14679"
+    },
+    "question/mcq-6ddc5ba3ad8d62cb7157abdd/option/3@6be5ecb8be4b3e3e25a23511343799fbb72b0923b5c7becdaef20a2b1136b125": {
+      "source": "Hazzard 8e",
+      "locator": "p. 794",
+      "firstSix": "Approximately half of all hip fractures",
+      "sha256": "7a4a8b65e9bb07dfe41b5b150353fb7d9833d70b72f74dc37aab3f7f82781b4b"
+    },
+    "question/mcq-6ddc5ba3ad8d62cb7157abdd/option/2@9de86cdc9aa21609926579d418163da70dfd2c30c0ef6c9df313c96a97bba8e2": {
+      "source": "guidelines/NOGG-Guideline-2024-UK-fracture-prevention.pdf",
+      "locator": "PDF p. 35",
+      "firstSix": "Longer durations of treatment for at",
+      "sha256": "e93d6e9fc1c00b735ec0e2eca3c0d1988ccf8bf9805cd844d7babf5a24d14679"
+    },
+    "question/mcq-6ddc5ba3ad8d62cb7157abdd/option/2@bc5ada6490b38fee81dad3e137608784726377c2cda7f9b88bd088e2d9f4f70a": {
+      "source": "guidelines/NOGG-Guideline-2024-UK-fracture-prevention.pdf",
+      "locator": "PDF p. 35",
+      "firstSix": "Longer durations of treatment for at",
+      "sha256": "e93d6e9fc1c00b735ec0e2eca3c0d1988ccf8bf9805cd844d7babf5a24d14679"
+    },
+    "question/mcq-c51ca824dc562703670a0b4d/option/2@41b366af2e6ed2f0648c34e2ca541be4bd45b3244aa094f9b0e314c9dddbd1fd": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1061",
+      "firstSix": "Exalgo 1 2 mg every 3",
+      "sha256": "68de581cb5ab58d3bd256ec1e0415ccbdbba2ed196b5d47ac1ca0874f24e9c28"
+    },
+    "question/mcq-c51ca824dc562703670a0b4d/option/2@e34e05967a5e20e53d1697738b40e14e913ccb74309a188d5a08bc96a6118bf7": {
+      "source": "Hazzard 8e",
+      "locator": "p. 797",
+      "firstSix": "Care should be taken to prescribe",
+      "sha256": "a746c0edf68766f700035e6ac190a51d6b90a5c5562adad31947902ff35571b5"
+    },
+    "question/mcq-0a63208e45116303a0b0cff2/opening@dd00efe0ddfd6b9ac33cd11fd178ec1e88ac9c6a271110b7b3c8a0dcc93c837a": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1539",
+      "firstSix": "Based on 25-hydroxyvitamin D concentrations that",
+      "sha256": "8078e2983b1866aef7faf9c025e909c072314727d0eb617065cc0e7b83cdbd4f"
+    },
+    "question/mcq-0a63208e45116303a0b0cff2/opening@e3d251fbd6c5980c94e478fe1a6ea8ff6e882c71b69b9f0a531de31499e90b71": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1540",
+      "firstSix": "with secondary hyperparathyroidism may have cramps",
+      "sha256": "858a6211126630992c239b6a8b43d67ad8ca872da14e9bd04008ca0304d30ebb"
+    },
+    "question/mcq-c7b8aaa5f955c5b07624fa94/opening@36ff02fbe2ece93e92763ec584bf7fe67951fd9aeda9f877bb4bf55e4a601867": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1007",
+      "firstSix": "The presence of anhedonia lack of",
+      "sha256": "818c60fbef2d6bf80baed1cc0fd693431921fd765c89fca51138e8d9df30623e"
+    },
+    "question/mcq-c7b8aaa5f955c5b07624fa94/opening@8e0c7f425199b2a3e057b9a91df18c87b6c56e424c4911051dbf6ee51951c7e5": {
+      "source": "Hazzard 8e",
+      "locator": "p. 799",
+      "firstSix": "Patients may endorse depressive symptoms during",
+      "sha256": "28227f0ef79159e7f9cef9b6a3ab575e870a7a77abe2b3c8fcffe8a8f95be934"
+    },
+    "question/mcq-079f632fa35e9504ff8b3163/opening@3954453f9457452a0e76d4e10447931e9edc20c91bdd602c3ec4ae69f9742926": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1636",
+      "firstSix": "Areas of complete contrast block represent",
+      "sha256": "27edddb7598c5e7054224d308d930e8d85f8b6bcaf9dd5d42b69ed3c13e568b4"
+    },
+    "question/mcq-079f632fa35e9504ff8b3163/opening@7adc1a4612e41c6cd0e1463887753e544e7318b1e221ed7437c07b7315d0580f": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1636",
+      "firstSix": "CT myelography is infrequently used for",
+      "sha256": "a5a17fbccfc57dd5178924617fb044f3ea76097f4539149cb6bf339458875bbd"
+    },
+    "question/mcq-079f632fa35e9504ff8b3163/option/0@4b491d2f7a6cbcd677d2baf4ed64ea9e2bea9730ecf4127ce77f8662bbfba09e": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1636",
+      "firstSix": "Areas of complete contrast block represent",
+      "sha256": "27edddb7598c5e7054224d308d930e8d85f8b6bcaf9dd5d42b69ed3c13e568b4"
+    },
+    "question/mcq-079f632fa35e9504ff8b3163/option/0@9865badb0ebc013b2e4eb899885a9610988089f62a341c119992069c2f75dab3": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1639",
+      "firstSix": "Preoperative identification of spinal instability preferably",
+      "sha256": "32f8e624e22faa67b6850315f44f3b3cea7e319e70d0d013e0962d324b0999d3"
+    },
+    "question/mcq-079f632fa35e9504ff8b3163/option/1@b091443c5254ca6f55759ce75c1194e79a561b9375c50696e65fc6156231732e": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1637",
+      "firstSix": "EMG identifies lower motor neuron dysfunction",
+      "sha256": "60def1f6a6156641363d09ad24ac86fe41c7e00ed5f34ae1634afb85e9566712"
+    },
+    "question/mcq-079f632fa35e9504ff8b3163/option/1@bd8f5408eb83782449ae807c4f42ec8474772c12a5b650c3f2169bf86372a5a0": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1636",
+      "firstSix": "CT myelography is infrequently used for",
+      "sha256": "a5a17fbccfc57dd5178924617fb044f3ea76097f4539149cb6bf339458875bbd"
+    },
+    "question/mcq-079f632fa35e9504ff8b3163/option/2@3d0d8045a0269c7f90b81691be7a1d5b7a683c27d067f4d423fbfde93f97bf61": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1636",
+      "firstSix": "While CT myelography provides useful information",
+      "sha256": "76d6b41cb5a972091ac891dab4739e21b0b1956eea7890ecc280800563c08c08"
+    },
+    "question/mcq-079f632fa35e9504ff8b3163/option/2@7b1aa956241e2663f0df17b19b1732e9a79f1fa5a2b23360b871189b531b660a": {
+      "source": "guidelines/PMC12782132-Gornik-2024-ACC-AHA-PAD-guideline-Circulation-fulltext.xml",
+      "locator": "section: Resting ABI and Additional Physiological Testing",
+      "firstSix": "Patients with suspected chronic symptomatic PAD",
+      "sha256": "8f07c16b843ab3ce5221a2a5335aa2071bac40ed075bdcbdba9fdaa898c25276"
+    },
+    "question/mcq-079f632fa35e9504ff8b3163/option/3@5235ff4af8ecfaa18a7f725a8fbf70c145b486ff1f8fa28c47b01b19f4f3c679": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1636",
+      "firstSix": "While CT myelography provides useful information",
+      "sha256": "76d6b41cb5a972091ac891dab4739e21b0b1956eea7890ecc280800563c08c08"
+    },
+    "question/mcq-079f632fa35e9504ff8b3163/option/3@d69538877c64c86e357b0288ac493bc38c0def818ca7c280b010f85638f555f0": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1636",
+      "firstSix": "CT myelography is infrequently used for",
+      "sha256": "a5a17fbccfc57dd5178924617fb044f3ea76097f4539149cb6bf339458875bbd"
+    },
+    "question/mcq-079f632fa35e9504ff8b3163/trap@3e5caf4084a2c20b1c0ccfc7a3b11ec6c9685fd04796074953fdf932bf1f2ade": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1639",
+      "firstSix": "Preoperative identification of spinal instability preferably",
+      "sha256": "32f8e624e22faa67b6850315f44f3b3cea7e319e70d0d013e0962d324b0999d3"
+    },
+    "question/mcq-6f26d4d5add36217683324a6/opening@38cc87e9b4e39e30ad983befc8ec1642539abd336f9e583e770e376cb526b66b": {
+      "source": "Hazzard 8e",
+      "locator": "p. 801",
+      "firstSix": "Based on current recommendations DVT prophylaxis",
+      "sha256": "a33e090ba7b3d6de690b6c3183caddd6aaaac3813e2b7ac19aec82a6b7a868dc"
+    },
+    "question/mcq-6f26d4d5add36217683324a6/opening@c114ed654180e515bb227e104d32646356df81790ca0c0ecbff9166b07d5e4c1": {
+      "source": "guidelines/Cuker-2018-ASH-heparin-induced-thrombocytopenia-BloodAdvances.pdf",
+      "locator": "PDF p. 3",
+      "firstSix": "In patients with an intermediate-probability 4Ts",
+      "sha256": "15f9a41b9b561795deb0edf2d8e4c414091bff542afb5141f0a63926d16654bd"
+    },
+    "question/mcq-6f26d4d5add36217683324a6/option/0@cbf3762c073bffb92a9097860f0c4dd72cc274b2e8f65f4fec450cad625c9314": {
+      "source": "guidelines/NICE-NG89-2018-VTE-over-16s-reducing-risk-recommendations.html",
+      "locator": "section: 1.11.2",
+      "firstSix": "Offer VTE prophylaxis for a month",
+      "sha256": "f3931102887866044b10be40a616890016eee668bff9ea02ecc3dec805523d66"
+    },
+    "question/mcq-6f26d4d5add36217683324a6/trap@0d2c9d53160b31d5efb788407dcad2a75cf4da0f18ed2bafaac97c71f126611f": {
+      "source": "guidelines/Cuker-2018-ASH-heparin-induced-thrombocytopenia-BloodAdvances.pdf",
+      "locator": "PDF p. 3",
+      "firstSix": "In patients with an intermediate-probability 4Ts",
+      "sha256": "15f9a41b9b561795deb0edf2d8e4c414091bff542afb5141f0a63926d16654bd"
+    },
+    "question/mcq-6f26d4d5add36217683324a6/trap@df6eb4d88008772ca5ab926fdb1e57cb2b4c5889fd1617b0cada330d51f53cdc": {
+      "source": "guidelines/Cuker-2018-ASH-heparin-induced-thrombocytopenia-BloodAdvances.pdf",
+      "locator": "PDF p. 3",
+      "firstSix": "The ASH guideline panel suggests initiation",
+      "sha256": "42c69467224f9643c0a84e8b37cc6ca0df02222741f713fc8106cb6b0d17fb80"
+    },
+    "question/mcq-7528b85991b6035040c4a9b4/opening@2706ed5933a8097113aecca024946f0e47a5a894d25913f927d3bfac8c355fb7": {
+      "source": "guidelines/PMC9523684-World-Falls-Guidelines-2022-AgeAgeing-fulltext.xml",
+      "locator": "section: Exercise and physical activity interventions",
+      "firstSix": "Exercise programmes for fall prevention for",
+      "sha256": "faa36f9e31153f2a450207321d2e88f1a8b58a1d484eda3d12258ceb26f2c092"
+    },
+    "question/mcq-7528b85991b6035040c4a9b4/opening@39e548bef433e26cf58bbd940c93c489ce1781609b5faef506d4a5f8c7e8e9b8": {
+      "source": "guidelines/PMC9523684-World-Falls-Guidelines-2022-AgeAgeing-fulltext.xml",
+      "locator": "section: Exercise and physical activity interventions",
+      "firstSix": "Exercise programmes for fall prevention for",
+      "sha256": "faa36f9e31153f2a450207321d2e88f1a8b58a1d484eda3d12258ceb26f2c092"
+    },
+    "question/mcq-7528b85991b6035040c4a9b4/option/0@8652fcc8506a289f3c860f8aee6048f3f271b6979bd881c7b6c12ff3ca2ffa81": {
+      "source": "guidelines/PMC9523684-World-Falls-Guidelines-2022-AgeAgeing-fulltext.xml",
+      "locator": "section: Exercise and physical activity interventions",
+      "firstSix": "If individuals withdraw due to concurrent",
+      "sha256": "f9295d73d7ff8c3b595cfe8f894dc523e3ab8ab6c3932bb3f4f3edfe1947274a"
+    },
+    "question/mcq-7528b85991b6035040c4a9b4/option/0@b10e8c106f415cfc8928a507df1c8b3f60a9703729c1ef105e3464d8a4db651b": {
+      "source": "guidelines/PMC9523684-World-Falls-Guidelines-2022-AgeAgeing-fulltext.xml",
+      "locator": "section: Exercise and physical activity interventions",
+      "firstSix": "Exercise programmes for fall prevention for",
+      "sha256": "faa36f9e31153f2a450207321d2e88f1a8b58a1d484eda3d12258ceb26f2c092"
+    },
+    "question/mcq-7528b85991b6035040c4a9b4/option/1@27afa7cc4aa658f8c9c2aaf52901c5c4bd918fed56ce0abcd4cb12fa398353f7": {
+      "source": "guidelines/PMC9523684-World-Falls-Guidelines-2022-AgeAgeing-fulltext.xml",
+      "locator": "section: Exercise and physical activity interventions",
+      "firstSix": "Exercise programmes for fall prevention for",
+      "sha256": "faa36f9e31153f2a450207321d2e88f1a8b58a1d484eda3d12258ceb26f2c092"
+    },
+    "question/mcq-7528b85991b6035040c4a9b4/option/1@662ed95d65e4a934f72fb525c59a93120b1100ebf272de2cdf7b53c696f9d5ff": {
+      "source": "guidelines/PMC9523684-World-Falls-Guidelines-2022-AgeAgeing-fulltext.xml",
+      "locator": "section: Exercise and physical activity interventions",
+      "firstSix": "Exercise programmes for fall prevention for",
+      "sha256": "faa36f9e31153f2a450207321d2e88f1a8b58a1d484eda3d12258ceb26f2c092"
+    },
+    "question/mcq-7528b85991b6035040c4a9b4/option/2@066e3f87b6421f4d0d6c68b4c980119b6096244b7e96b380a31f17b8c8e8e4cb": {
+      "source": "guidelines/PMC9523684-World-Falls-Guidelines-2022-AgeAgeing-fulltext.xml",
+      "locator": "section: Exercise and physical activity interventions",
+      "firstSix": "Exercise programmes for fall prevention for",
+      "sha256": "faa36f9e31153f2a450207321d2e88f1a8b58a1d484eda3d12258ceb26f2c092"
+    },
+    "question/mcq-7528b85991b6035040c4a9b4/option/2@fd2e049d681d2c9212070368c7c4a01b6195c302bb7801e0413e93bbe1545da6": {
+      "source": "guidelines/PMC9523684-World-Falls-Guidelines-2022-AgeAgeing-fulltext.xml",
+      "locator": "section: Exercise and physical activity interventions",
+      "firstSix": "Exercise programmes for fall prevention for",
+      "sha256": "faa36f9e31153f2a450207321d2e88f1a8b58a1d484eda3d12258ceb26f2c092"
+    },
+    "question/mcq-7528b85991b6035040c4a9b4/option/3@4ef309b2cd595c69daca9701372158492383c6e8f141db5249efd5c92adf9010": {
+      "source": "guidelines/PMC9523684-World-Falls-Guidelines-2022-AgeAgeing-fulltext.xml",
+      "locator": "section: Exercise and physical activity interventions",
+      "firstSix": "Exercise programmes for fall prevention for",
+      "sha256": "faa36f9e31153f2a450207321d2e88f1a8b58a1d484eda3d12258ceb26f2c092"
+    },
+    "question/mcq-7528b85991b6035040c4a9b4/option/3@7238c8330c3ac5f6f3c11ad1b5dce0f187ff2ee276ebe4e727fe7de7c1b6cee3": {
+      "source": "guidelines/PMC9523684-World-Falls-Guidelines-2022-AgeAgeing-fulltext.xml",
+      "locator": "section: Exercise and physical activity interventions",
+      "firstSix": "Exercise programmes for fall prevention for",
+      "sha256": "faa36f9e31153f2a450207321d2e88f1a8b58a1d484eda3d12258ceb26f2c092"
+    },
+    "question/mcq-7528b85991b6035040c4a9b4/trap@4f401ce63a11a2c498528582743dd5df3c609c2f832c4bed766f9f75fa8008a6": {
+      "source": "guidelines/PMC9523684-World-Falls-Guidelines-2022-AgeAgeing-fulltext.xml",
+      "locator": "section: Exercise and physical activity interventions",
+      "firstSix": "If individuals withdraw due to concurrent",
+      "sha256": "f9295d73d7ff8c3b595cfe8f894dc523e3ab8ab6c3932bb3f4f3edfe1947274a"
+    },
+    "question/mcq-7528b85991b6035040c4a9b4/trap@579cc76bcb8d0d4bc233105fed91bb049edbccbdb0fe02ec56da1878558bcd8b": {
+      "source": "guidelines/PMC9523684-World-Falls-Guidelines-2022-AgeAgeing-fulltext.xml",
+      "locator": "section: Exercise and physical activity interventions",
+      "firstSix": "Exercise programmes for fall prevention for",
+      "sha256": "faa36f9e31153f2a450207321d2e88f1a8b58a1d484eda3d12258ceb26f2c092"
+    },
+    "question/mcq-bc0d371199bfb320dbc9d7d5/opening@824ac8788e158d8701bd21402761ba0bf47a7761476c71e4917f6c0027e69e53": {
+      "source": "guidelines/NICE-NG59-low-back-pain-and-sciatica-recommendations.html",
+      "locator": "section: 1.3.5",
+      "firstSix": "Consider epidural injections of local anaesthetic",
+      "sha256": "49219a8b03291a04f03eaeba82bf936c07db5b6f4d30c14a3144364459d78eb5"
+    },
+    "question/mcq-bc0d371199bfb320dbc9d7d5/opening@d0d6a802a02b567fdc838d6db0c3b5287f483b8c9dac8b47b29cc1eb02086cd7": {
+      "source": "guidelines/NICE-NG59-low-back-pain-and-sciatica-recommendations.html",
+      "locator": "section: Acute",
+      "firstSix": "Less than 3 months duration",
+      "sha256": "bf7a9e8e69123e1a7a1e249e38233999c2c5475c78e06b4422134a065898bcf6"
+    },
+    "question/mcq-bc0d371199bfb320dbc9d7d5/option/0@32c509bb2acaae8386121c5ccfaa7bfbf773706f70b401aca12c4650ccc98ec2": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1638",
+      "firstSix": "Most experts in this field suggest",
+      "sha256": "9c0a2b7aedd4622aa5b398a244885e6f7fd1b3cf323784eda94d02b289395d27"
+    },
+    "question/mcq-bc0d371199bfb320dbc9d7d5/option/0@bf0e41ee87a95d555bbc8628323c53e007fe05ef51cb76385da95c532017998e": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1632",
+      "firstSix": "It is often felt in the",
+      "sha256": "cd8cef0145daeb5f25a4ff519b8c74128578889902d6481241c1281b54d76703"
+    },
+    "question/mcq-bc0d371199bfb320dbc9d7d5/option/1@0c61ccf0b4b2fcdf01c188de995bb0425f09f1419ef059c94db757a0579f8933": {
+      "source": "guidelines/NICE-NG59-low-back-pain-and-sciatica-recommendations.html",
+      "locator": "section: Acute",
+      "firstSix": "Less than 3 months duration",
+      "sha256": "bf7a9e8e69123e1a7a1e249e38233999c2c5475c78e06b4422134a065898bcf6"
+    },
+    "question/mcq-bc0d371199bfb320dbc9d7d5/option/1@4b9887bb54ac88733536a708c688077459b987967c31e9f1e95c20d762288b75": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1632",
+      "firstSix": "It is often felt in the",
+      "sha256": "cd8cef0145daeb5f25a4ff519b8c74128578889902d6481241c1281b54d76703"
+    },
+    "question/mcq-bc0d371199bfb320dbc9d7d5/option/2@76f878d3ff59a38054296b3fc966ef1041c942d7029d6ee865cf08a54994fedb": {
+      "source": "guidelines/NICE-NG59-low-back-pain-and-sciatica-recommendations.html",
+      "locator": "section: 1.3.2",
+      "firstSix": "Consider referral for assessment for radiofrequency",
+      "sha256": "4fdc846cf7077891129974176c8e2ecd9d0ea781db1f3c9b12be7fa9cf616416"
+    },
+    "question/mcq-bc0d371199bfb320dbc9d7d5/option/2@cfd4b1b64ee67ac55f98c6f07a4a5d09c6f0646bb41006a6a18caccfdf93f709": {
+      "source": "guidelines/NICE-NG59-low-back-pain-and-sciatica-recommendations.html",
+      "locator": "section: 1.3.2",
+      "firstSix": "Consider referral for assessment for radiofrequency",
+      "sha256": "4fdc846cf7077891129974176c8e2ecd9d0ea781db1f3c9b12be7fa9cf616416"
+    },
+    "question/mcq-bc0d371199bfb320dbc9d7d5/option/3@3b0eb599e875bc63aea54c7d25e63aee22fb7b5c5ccfed9c7081cfb1c9566315": {
+      "source": "guidelines/NICE-NG59-low-back-pain-and-sciatica-recommendations.html",
+      "locator": "section: 1.3.8",
+      "firstSix": "Consider spinal decompression for people with",
+      "sha256": "b618089820ee6f1aa896f17f927597b856b664eaa8582c47f841d536ff23c77e"
+    },
+    "question/mcq-bc0d371199bfb320dbc9d7d5/option/3@da33a3a05b844654cf38e564366519e2e60476f5b761e61520a153644cfc38fd": {
+      "source": "guidelines/NICE-NG59-low-back-pain-and-sciatica-recommendations.html",
+      "locator": "section: 1.3.8",
+      "firstSix": "Consider spinal decompression for people with",
+      "sha256": "b618089820ee6f1aa896f17f927597b856b664eaa8582c47f841d536ff23c77e"
+    },
+    "question/mcq-bc0d371199bfb320dbc9d7d5/trap@348b2d0f838852b105207a40bbd478244f5f6ed8f433f65417dc217428400fcc": {
+      "source": "guidelines/NICE-NG59-low-back-pain-and-sciatica-recommendations.html",
+      "locator": "section: 1.3.5",
+      "firstSix": "Consider epidural injections of local anaesthetic",
+      "sha256": "49219a8b03291a04f03eaeba82bf936c07db5b6f4d30c14a3144364459d78eb5"
+    },
+    "question/mcq-bc0d371199bfb320dbc9d7d5/trap@6007a4fc71f1d2207ccf15f224614d1f0ff5d31b124e3e62badba8149941fe94": {
+      "source": "guidelines/NICE-NG59-low-back-pain-and-sciatica-recommendations.html",
+      "locator": "section: 1.3.2",
+      "firstSix": "Consider referral for assessment for radiofrequency",
+      "sha256": "4fdc846cf7077891129974176c8e2ecd9d0ea781db1f3c9b12be7fa9cf616416"
+    },
+    "question/mcq-c2a2353c0c428a539d8a4999/opening@5941569009b51aa07d5de5daa7d84497bd35da0a7ccda333a6676d60d3deac1a": {
+      "source": "guidelines/AAOS-2021-Management-of-Hip-Fractures-in-Older-Adults-CPG.pdf",
+      "locator": "PDF p. 40",
+      "firstSix": "40 View background material via the",
+      "sha256": "86dfafa8b596c64be1a656ff75aecd7834e35cd0162626e0af771ffcb016a9a3"
+    },
+    "question/mcq-c2a2353c0c428a539d8a4999/opening@87f76a6f77917407a5850a7c6bc9c4fbcf39771004c9c6921488c91b9da46e9d": {
+      "source": "guidelines/AAOS-2021-Management-of-Hip-Fractures-in-Older-Adults-CPG.pdf",
+      "locator": "PDF p. 40",
+      "firstSix": "Symptoms or signs that were considered",
+      "sha256": "ea275dec389683d143f4ae1a7b74e0ad45dfe758c112353c250e23556c665b93"
+    },
+    "question/mcq-c2a2353c0c428a539d8a4999/option/0@6a45e2124420928c3ea1bd272639059815eac81a2ba570e1ff6afaf53481ad22": {
+      "source": "guidelines/AAOS-2021-Management-of-Hip-Fractures-in-Older-Adults-CPG.pdf",
+      "locator": "PDF p. 40",
+      "firstSix": "Symptoms or signs that were considered",
+      "sha256": "ea275dec389683d143f4ae1a7b74e0ad45dfe758c112353c250e23556c665b93"
+    },
+    "question/mcq-c2a2353c0c428a539d8a4999/option/0@8e431319cb431ee6d601944a958ac61f3040cbd93c241371fd95d441116adad7": {
+      "source": "guidelines/PMC3743942-FOCUS-hip-fracture-delirium-2013-fulltext.xml",
+      "locator": "section: FOCUS",
+      "firstSix": "The Restrictive group received transfusion if",
+      "sha256": "a0976bd1a2db9ec50bc5559af719cd93bde75d08580f3db23eed33d602c330bd"
+    },
+    "question/mcq-c2a2353c0c428a539d8a4999/option/1@dbef9aead0112f903f997a74ac9194b0048d03cc74ca894af1cb7a6dc68fb467": {
+      "source": "guidelines/PMC3743942-FOCUS-hip-fracture-delirium-2013-fulltext.xml",
+      "locator": "section: FOCUS",
+      "firstSix": "Symptoms of anemia that were indications",
+      "sha256": "1956165f6cc7ae620906decc8987a9793b89ab8507ed2f3dd90f556aa63c2a82"
+    },
+    "question/mcq-c2a2353c0c428a539d8a4999/option/1@fa769a05257655bc41e37efe3fc9a9f13b75a0da28ab1476b095e72f0aaa0c5a": {
+      "source": "guidelines/AAOS-2021-Management-of-Hip-Fractures-in-Older-Adults-CPG.pdf",
+      "locator": "PDF p. 40",
+      "firstSix": "This study showed that a restrictive",
+      "sha256": "217c114461f42d452d62211701a5054d7787edf8817ced3c870c01e67e5696b4"
+    },
+    "question/mcq-c2a2353c0c428a539d8a4999/option/2@59bed28b2a90ae5bcaab3f6bb8018546763b05c4d07673047620cf40f8edb782": {
+      "source": "guidelines/PMC3743942-FOCUS-hip-fracture-delirium-2013-fulltext.xml",
+      "locator": "section: FOCUS",
+      "firstSix": "Symptoms of anemia that were indications",
+      "sha256": "1956165f6cc7ae620906decc8987a9793b89ab8507ed2f3dd90f556aa63c2a82"
+    },
+    "question/mcq-c2a2353c0c428a539d8a4999/option/2@e3c4e1cd91721e32a0cb417bf90ab44fcc6c54e42b851d5c9a6425f23d6b9096": {
+      "source": "guidelines/PMC3743942-FOCUS-hip-fracture-delirium-2013-fulltext.xml",
+      "locator": "section: FOCUS",
+      "firstSix": "Blood was administered one unit at",
+      "sha256": "f1afc356b50677d2d4b57b6c853043aa0b6a524b5c675b0b3da5413495c20136"
+    },
+    "question/mcq-c2a2353c0c428a539d8a4999/option/3@456c3b018d16bb127793bf708c1013f40899e7b410cc6074e8e7fb23a4f0b801": {
+      "source": "guidelines/AAOS-2021-Management-of-Hip-Fractures-in-Older-Adults-CPG.pdf",
+      "locator": "PDF p. 40",
+      "firstSix": "Symptoms or signs that were considered",
+      "sha256": "ea275dec389683d143f4ae1a7b74e0ad45dfe758c112353c250e23556c665b93"
+    },
+    "question/mcq-c2a2353c0c428a539d8a4999/option/3@727b362aea867c980cb9b4830f0df97f42b307c5069ba5a58abcd76eb5fb01d4": {
+      "source": "guidelines/AAOS-2021-Management-of-Hip-Fractures-in-Older-Adults-CPG.pdf",
+      "locator": "PDF p. 40",
+      "firstSix": "Symptoms or signs that were considered",
+      "sha256": "ea275dec389683d143f4ae1a7b74e0ad45dfe758c112353c250e23556c665b93"
+    },
+    "question/mcq-c2a2353c0c428a539d8a4999/trap@108c6e002e83c9c6b69ee83a4a34c7f6d867903d1ba278b432df7543d5fe051b": {
+      "source": "guidelines/AAOS-2021-Management-of-Hip-Fractures-in-Older-Adults-CPG.pdf",
+      "locator": "PDF p. 40",
+      "firstSix": "Symptoms or signs that were considered",
+      "sha256": "ea275dec389683d143f4ae1a7b74e0ad45dfe758c112353c250e23556c665b93"
+    },
+    "question/mcq-c2a2353c0c428a539d8a4999/trap@6e7e88edfcb648ccdbca92c003a085aa6261f33e0950b0b0d5b2a9f5bb71c837": {
+      "source": "guidelines/AAOS-2021-Management-of-Hip-Fractures-in-Older-Adults-CPG.pdf",
+      "locator": "PDF p. 40",
+      "firstSix": "Symptoms or signs that were considered",
+      "sha256": "ea275dec389683d143f4ae1a7b74e0ad45dfe758c112353c250e23556c665b93"
+    },
+    "question/mcq-d525c1464fb922b2c5f83ae9/opening@0db90e8b74e71d6b1ac33c80be6ea2c859dc706465883bce945f680ce08b36e9": {
+      "source": "guidelines/PubMed-38319797-2024-hip-fracture-DOAC-consensus-abstract.xml",
+      "locator": "section: Abstract",
+      "firstSix": "Four consensus statements were achieved peripheral",
+      "sha256": "ef87e16e1179ca6749b98839924e3475e4c0312b38f97a307179f243727623c9"
+    },
+    "question/mcq-d525c1464fb922b2c5f83ae9/opening@373a17dccb976bdeb9acf0d5a62338b56c00005c9f82b98c0268e6272075cac8": {
+      "source": "guidelines/PubMed-38319797-2024-hip-fracture-DOAC-consensus-abstract.xml",
+      "locator": "section: Abstract",
+      "firstSix": "Four consensus statements were achieved peripheral",
+      "sha256": "ef87e16e1179ca6749b98839924e3475e4c0312b38f97a307179f243727623c9"
+    },
+    "question/mcq-d525c1464fb922b2c5f83ae9/option/2@2652e99ed400196fb81fdf4cf11102f73ec4ad860efd080a196d1a561aa18054": {
+      "source": "guidelines/PubMed-38319797-2024-hip-fracture-DOAC-consensus-abstract.xml",
+      "locator": "section: Abstract",
+      "firstSix": "Each statement will need to be",
+      "sha256": "df8850730027a63b9f8b1cfd1039f880b302d328414d1504f1646d36df235e32"
+    },
+    "question/mcq-d525c1464fb922b2c5f83ae9/option/2@54947818a5a95c95e05f701848049945320b240e2f636437f0a20405ee523db2": {
+      "source": "guidelines/PubMed-38319797-2024-hip-fracture-DOAC-consensus-abstract.xml",
+      "locator": "section: Abstract",
+      "firstSix": "Four consensus statements were achieved peripheral",
+      "sha256": "ef87e16e1179ca6749b98839924e3475e4c0312b38f97a307179f243727623c9"
     }
   },
   "corrections": {
@@ -157617,8 +157677,8 @@
       "change": "3889b2db31153e41e74532f5608c16ad72f54a02bbc664eb14eac55ff5b7be4a"
     },
     "question/mcq-0a63208e45116303a0b0cff2": {
-      "issue": "clinical-review-27-mcq-0a63208e45116303a0b0cff2",
-      "change": "a3f4fb94a52a74d872d4b37298391e6b0fa5ac6f08e2ae328b26a296d312bf5e"
+      "issue": "read_cv27/mcq-0a63208e45116303a0b0cff2",
+      "change": "dcdd09e7642be7e403e04a2052826215e47498537b8e9853464bff572131f683"
     },
     "question/mcq-15cb6cf6f024d61f71bb1c94": {
       "issue": "depth-d6#11",
@@ -160625,8 +160685,8 @@
       "change": "4af5e06a5b0c6827fdfdbfa66a0e612a0e76271de1cc7f989bc2ccb3655ccdff"
     },
     "question/mcq-945820b54e99f6c9d18f5934": {
-      "issue": "clinical-review-27-mcq-945820b54e99f6c9d18f5934",
-      "change": "bd1cb242851de0048b552eff1553a716963086e7aa408060112418097b758f25"
+      "issue": "read_cv27/mcq-945820b54e99f6c9d18f5934",
+      "change": "6e6bb78e96796d5c01c13ccd186e9a9fb852ef36a7ec128dc5a80d9be21b2a5c"
     },
     "question/mcq-9a12db771d029bd14ccbaea1": {
       "issue": "rewrite-1/anticholinergic-burden",
@@ -161085,8 +161145,8 @@
       "issue": "depth-w20#29"
     },
     "question/mcq-c51ca824dc562703670a0b4d": {
-      "issue": "clinical-review-27-mcq-c51ca824dc562703670a0b4d",
-      "change": "5b3f9b9cf27235bf49b36bd27f84dc2ad0e8346c944ac85cbd4f03ab80fb179c"
+      "issue": "read_cv27/mcq-c51ca824dc562703670a0b4d",
+      "change": "c2a21a0fa6ea5f16c912a47df529b67c42ecd3eca74d23a6f5ddd74a182a3419"
     },
     "question/mcq-cd23ec181d3e2fe47822676d": {
       "issue": "review-B7-mcq-cd23ec181d3e2fe47822676d",
@@ -163977,8 +164037,8 @@
       "change": "f0d278c73df4476aff0b4eed6f8e94c7403a0f0dd1b429e0e95e2089f5665749"
     },
     "question/mcq-a9b57e84609ed0e85d3f8575": {
-      "issue": "clinical-review-27-mcq-a9b57e84609ed0e85d3f8575",
-      "change": "5ed954cfa94c853cb3f566fbd1b5933bf78930b2963dcaebd99392af720861ec"
+      "issue": "read_cv27/mcq-a9b57e84609ed0e85d3f8575",
+      "change": "510b7441cdfe2ef11a420f44527b7bbfbf8abef1fd95588a557f03fed35f5577"
     },
     "question/mcq-1a94839135489215a3ee061f": {
       "issue": "clinical-review-27-mcq-1a94839135489215a3ee061f",
@@ -163997,12 +164057,12 @@
       "change": "ac996d617c2427bb55196f9ac8c053ffbb5723a3a4cc1da08e3d12f60f189538"
     },
     "question/mcq-6ddc5ba3ad8d62cb7157abdd": {
-      "issue": "clinical-review-27-mcq-6ddc5ba3ad8d62cb7157abdd",
-      "change": "45b63fb07e9d63b17bfbe075457834d1964906410524391fbea1e07ee1ba28de"
+      "issue": "read_cv27/mcq-6ddc5ba3ad8d62cb7157abdd",
+      "change": "34f7567bc8555aa20b5e51eaaa7112d9e4895c70fa5ac66b60b02b8477186bd6"
     },
     "question/mcq-c7b8aaa5f955c5b07624fa94": {
-      "issue": "clinical-review-27-mcq-c7b8aaa5f955c5b07624fa94",
-      "change": "cdfe23bb39b34e9a1e48c2136054cf86e8b39f3431e835e36201fde04a474686"
+      "issue": "read_cv27/mcq-c7b8aaa5f955c5b07624fa94",
+      "change": "b64204cbb732b311a8ff25427b3beef409a5eeba48f418cb61468af673f0ca1e"
     },
     "question/mcq-84f17610c4848b348062ee33": {
       "issue": "clinical-review-27-mcq-84f17610c4848b348062ee33",
