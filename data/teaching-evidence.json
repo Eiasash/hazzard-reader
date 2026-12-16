@@ -139302,6 +139302,54 @@
       "locator": "p. 603",
       "sha256": "1aca3f32ede5e5b098968ea6eb374f8c3adc73f8c9430685b2aaf7786b2c63b6",
       "source": "Harrison 22e"
+    },
+    "question/mcq-b057a2ce63d661c48b469edf/opening@6b9f6fa0f6ead256441ecfdfe3101d555189b732813c06e1cbc41914e6bf6beb": {
+      "firstSix": "דמנציה ALZHEIMER'S DISEASE יש לסמן ב-X",
+      "locator": "section: עצבים שריר- שלד",
+      "sha256": "5968588402d07dcde685d38e86765a8eb2c36e5d636fabb13b1cd1ed9a45c918",
+      "source": "guidelines/MoH-MRBD-2026-12-live-manual-driving-risk-report-form-12B-Hebrew-text-export.md"
+    },
+    "question/mcq-b057a2ce63d661c48b469edf/option/3@88f97bb47f40bcce965c4d53879d9035bd485ff44f7c95268b96c04108c172cb": {
+      "firstSix": "דמנציה ALZHEIMER'S DISEASE יש לסמן ב-X",
+      "locator": "section: עצבים שריר- שלד",
+      "sha256": "5968588402d07dcde685d38e86765a8eb2c36e5d636fabb13b1cd1ed9a45c918",
+      "source": "guidelines/MoH-MRBD-2026-12-live-manual-driving-risk-report-form-12B-Hebrew-text-export.md"
+    },
+    "question/mcq-b057a2ce63d661c48b469edf/trap@9679231e8cf92409bd54be368b8ee2b742ca7f1a17b96c842591ff41f2f5e550": {
+      "firstSix": "דמנציה ALZHEIMER'S DISEASE יש לסמן ב-X",
+      "locator": "section: עצבים שריר- שלד",
+      "sha256": "5968588402d07dcde685d38e86765a8eb2c36e5d636fabb13b1cd1ed9a45c918",
+      "source": "guidelines/MoH-MRBD-2026-12-live-manual-driving-risk-report-form-12B-Hebrew-text-export.md"
+    },
+    "study/26s/sentence/5a8c1ac581a5f3a5aede@5a8c1ac581a5f3a5aede5349d26d36c32a8c0102ad25eaf671d5270120d9c199": {
+      "firstSix": "דמנציה ALZHEIMER'S DISEASE יש לסמן ב-X",
+      "locator": "section: עצבים שריר- שלד",
+      "sha256": "5968588402d07dcde685d38e86765a8eb2c36e5d636fabb13b1cd1ed9a45c918",
+      "source": "guidelines/MoH-MRBD-2026-12-live-manual-driving-risk-report-form-12B-Hebrew-text-export.md"
+    },
+    "study/26s/sentence/79a5bb8e0a297a0e7ee0@79a5bb8e0a297a0e7ee0ea9808165369573af8c2e9014c3f00d80d388c0c4146": {
+      "firstSix": "דמנציה ALZHEIMER'S DISEASE יש לסמן ב-X",
+      "locator": "section: עצבים שריר- שלד",
+      "sha256": "5968588402d07dcde685d38e86765a8eb2c36e5d636fabb13b1cd1ed9a45c918",
+      "source": "guidelines/MoH-MRBD-2026-12-live-manual-driving-risk-report-form-12B-Hebrew-text-export.md"
+    },
+    "study/26s/sentence/8d48b4da7c53cb1bbee2@8d48b4da7c53cb1bbee2036fe4c86ba9c94568ac2a0530912b053dababbcb1a0": {
+      "firstSix": "Foot drop חולשה שיתוק גפה פ",
+      "locator": "PDF p. 6",
+      "sha256": "43deb735a5a1ffd33e85565efbe9fbfa51d1754e58ec78ca4c729ce2bfca880e",
+      "source": "required-reading/10Redefiningtheobligation.pdf"
+    },
+    "study/26s/sentence/c5200bc9ace8845543fc@c5200bc9ace8845543fc013b4aa35bdda325835bb689bc9e1fe0caedfb413077": {
+      "firstSix": "דמנציה ALZHEIMER'S DISEASE יש לסמן ב-X",
+      "locator": "section: עצבים שריר- שלד",
+      "sha256": "5968588402d07dcde685d38e86765a8eb2c36e5d636fabb13b1cd1ed9a45c918",
+      "source": "guidelines/MoH-MRBD-2026-12-live-manual-driving-risk-report-form-12B-Hebrew-text-export.md"
+    },
+    "study/law/sentence/c1692eca10872ab4017c@c1692eca10872ab4017c762fd4aac98a125b266add03c0b5098f213b72e5884f": {
+      "firstSix": "אי ספיקה נשימתית המצריכה שימוש בחמצן",
+      "locator": "section: נשימה",
+      "sha256": "b8b347187bf29608a28d2471184e49ce63e5f0d0cacb561fbca9751b2e1688d5",
+      "source": "guidelines/MoH-MRBD-2026-12-live-manual-driving-risk-report-form-12B-Hebrew-text-export.md"
     }
   },
   "corrections": {
@@ -143274,8 +143322,8 @@
       "change": "b33e5c9c03d2badc74e925e88055926c7d2205b9a6e4d493582ebe3d03b778f3"
     },
     "study/26s": {
-      "change": "316b7d48290617576914042e657933fe29785fc96cafdf3930f8906d7de8ace0",
-      "issue": "numbers-n2#1"
+      "issue": "srccheck#P1-A11-driving-form-foot-drop",
+      "change": "118e41fb7aaff20070324a3e9fafce5d50fdb10496f0b38e9c904b5cb6669752"
     },
     "study/2s": {
       "change": "762010c8fc5aabe497d4a9ef394ecbdad660f503982598b380c32863b55cc31f",
@@ -151416,6 +151464,14 @@
     "question/mcq-ba1b912879fbbbce37493164": {
       "issue": "agy-live-delirium-rehab-mcq-ba1b912879fbbbce37493164",
       "change": "f6857c4f86f11ebf55d4101ffc05685f50492c963f9e0edd61bf487463f513f0"
+    },
+    "question/mcq-b057a2ce63d661c48b469edf": {
+      "issue": "srccheck#P1-A11-driving-form-foot-drop",
+      "change": "71abeb94dbf0734c2ce593e810ffb39dd20a8bbc6ef9e343c83a752cf74d78aa"
+    },
+    "study/law": {
+      "issue": "srccheck#P1-A11-driving-form-foot-drop",
+      "change": "ea775233a263c2e3131c3054d64bf37be71c7662338ec408d7dc5ca00f934964"
     }
   }
 }
