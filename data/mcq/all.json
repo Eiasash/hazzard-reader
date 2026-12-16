@@ -113743,20 +113743,20 @@
     "id": "mcq-ef261a098f8672c64662342c",
     "sourceIndex": 1377,
     "kind": "practice",
-    "q": "An 85-year-old man with Parkinson disease and prostatic enlargement is found on the floor with no memory of falling. He takes carbidopa–levodopa, tamsulosin, lisinopril and tramadol. His pressure falls from 134/76 lying to 104/60 standing. Which pairing correctly names two contributors to this fall in pressure?",
+    "q": "An 85-year-old man with Parkinson disease and prostatic enlargement was found on the floor without recall of falling. He takes carbidopa–levodopa, tamsulosin, lisinopril and tramadol. Blood pressure falls from 134/76 mm Hg lying to 104/60 mm Hg standing. What should be done first?",
     "o": [
-      "Vagal excess from Parkinson disease; beta blockade from tamsulosin",
-      "Dysautonomia from Parkinson disease; alpha blockade from tamsulosin",
-      "Cerebellar ataxia from Parkinson disease; diuresis from tamsulosin",
-      "Vestibular failure from Parkinson disease; alpha agonism from tamsulosin"
+      "Add midodrine three times daily",
+      "Start fludrocortisone 0.1 mg",
+      "Withdraw the alpha blocker",
+      "Stop the carbidopa–levodopa"
     ],
-    "c": 1,
+    "c": 2,
     "accepted": [
-      1
+      2
     ],
     "t": "Hazzard",
-    "explanation": "**Orthostatic hypotension in Parkinson disease reflects central dysautonomia compounded by dopaminergic drugs and alpha-adrenergic blockers like tamsulosin.**\n\n**A. Vagal excess from Parkinson disease; beta blockade from tamsulosin.** Parkinson disease impairs sympathetic cardioacceleratory and vasoconstrictor reflexes rather than causing vagal excess, and tamsulosin blocks alpha-adrenergic rather than beta-adrenergic receptors.\n**B. Dysautonomia from Parkinson disease; alpha blockade from tamsulosin.** Autonomic failure blunts compensatory heart rate and vessel constriction on standing, so adding tamsulosin's alpha blockade precipitates his 30 mm Hg systolic drop (134/76 to 104/60 mm Hg) and syncope.\n**C. Cerebellar ataxia from Parkinson disease; diuresis from tamsulosin.** Cerebellar ataxia causes gait instability rather than postural hypotension, and tamsulosin relaxes prostatic smooth muscle rather than acting as a diuretic.\n**D. Vestibular failure from Parkinson disease; alpha agonism from tamsulosin.** Vestibular dysfunction produces vertigo rather than orthostatic pressure drops, and tamsulosin antagonizes rather than stimulates alpha receptors.\n\nTrap: Beta blockade from tamsulosin is tempting as a hypotensive drug mechanism, yet tamsulosin is an alpha-adrenergic blocker.\n\nReference · Hazzard 8e, ch. 45, p. 668.",
-    "ref": "Hazzard 8e, ch. 45, p. 668",
+    "explanation": "**Orthostatic hypotension is a systolic fall of 20 mm Hg or more on standing, here 30 mm Hg. Offending drugs such as alpha blockers are withdrawn before drug treatment is added.**\n\n**A. Add midodrine three times daily.** Treatment starts with nonpharmacologic steps such as withdrawing culprit drugs and progresses to drugs only if necessary.\n**B. Start fludrocortisone 0.1 mg.** Fludrocortisone is a drug for severe orthostatic hypotension once offending medications have been addressed.\n**C. Withdraw the alpha blocker.** Older adults are partly beta-blocked by baroreflex impairment, so adding an alpha blocker such as tamsulosin can precipitate orthostatic hypotension and syncope.\n**D. Stop the carbidopa–levodopa.** Dopaminergic drugs contribute to orthostatic hypotension, but they treat his Parkinson disease, while tamsulosin is the more dispensable culprit.\n\nTrap: Stop the carbidopa–levodopa targets a known contributor, but his Parkinson disease needs it, whereas the alpha blocker can go.\n\nReference · Hazzard 8e, ch. 45, pp. 667–668 and 675.",
+    "ref": "Hazzard 8e, ch. 45, pp. 667–668 and 675",
     "images": [],
     "topic": 46,
     "law": false,
@@ -113765,46 +113765,46 @@
     "sourceType": "Hazzard practice",
     "topics": [],
     "sourceChecked": {
-      "release": "v750",
-      "route": "fix78-harden",
-      "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 45",
-      "locator": "ch. 45, p. 668",
+      "release": "practice-laneC-5",
+      "route": "practice-laneC",
+      "source": "Hazzard 8e",
+      "locator": "ch. 45, pp. 667–668 and 675",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-14T00:33:00+00:00"
+      "changedAt": "2026-12-16T06:56:11+00:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Vagal excess from Parkinson disease; beta blockade from tamsulosin.** Parkinson disease impairs sympathetic cardioacceleratory and vasoconstrictor reflexes rather than causing vagal excess, and tamsulosin blocks alpha-adrenergic rather than beta-adrenergic receptors."
+          "body": ". Add midodrine three times daily.** Treatment starts with nonpharmacologic steps such as withdrawing culprit drugs and progresses to drugs only if necessary."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Dysautonomia from Parkinson disease; alpha blockade from tamsulosin.** Autonomic failure blunts compensatory heart rate and vessel constriction on standing, so adding tamsulosin's alpha blockade precipitates his 30 mm Hg systolic drop (134/76 to 104/60 mm Hg) and syncope."
+          "body": ". Start fludrocortisone 0.1 mg.** Fludrocortisone is a drug for severe orthostatic hypotension once offending medications have been addressed."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Cerebellar ataxia from Parkinson disease; diuresis from tamsulosin.** Cerebellar ataxia causes gait instability rather than postural hypotension, and tamsulosin relaxes prostatic smooth muscle rather than acting as a diuretic."
+          "body": ". Withdraw the alpha blocker.** Older adults are partly beta-blocked by baroreflex impairment, so adding an alpha blocker such as tamsulosin can precipitate orthostatic hypotension and syncope."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Vestibular failure from Parkinson disease; alpha agonism from tamsulosin.** Vestibular dysfunction produces vertigo rather than orthostatic pressure drops, and tamsulosin antagonizes rather than stimulates alpha receptors."
+          "body": ". Stop the carbidopa–levodopa.** Dopaminergic drugs contribute to orthostatic hypotension, but they treat his Parkinson disease, while tamsulosin is the more dispensable culprit."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Orthostatic hypotension in Parkinson disease reflects central dysautonomia compounded by dopaminergic drugs and alpha-adrenergic blockers like tamsulosin.**\n"
+        "text": "**Orthostatic hypotension is a systolic fall of 20 mm Hg or more on standing, here 30 mm Hg. Offending drugs such as alpha blockers are withdrawn before drug treatment is added.**\n"
       },
       {
         "options": [
@@ -113827,7 +113827,7 @@
         ]
       },
       {
-        "text": "\nTrap: Beta blockade from tamsulosin is tempting as a hypotensive drug mechanism, yet tamsulosin is an alpha-adrenergic blocker.\n\nReference · Hazzard 8e, ch. 45, p. 668."
+        "text": "\nTrap: Stop the carbidopa–levodopa targets a known contributor, but his Parkinson disease needs it, whereas the alpha blocker can go.\n\nReference · Hazzard 8e, ch. 45, pp. 667–668 and 675."
       }
     ],
     "content_changed": true
@@ -579060,6 +579060,1502 @@
     "sourceChecked": {
       "source": "Hazzard 8e",
       "locator": "ch. 73, p. 1131",
+      "outcome": "VERIFIED"
+    }
+  },
+  {
+    "id": "mcq-a4cc116ceb8123bbd04a49a4",
+    "sourceIndex": 30088,
+    "kind": "practice",
+    "q": "An 80-year-old woman reports light-headedness on rising. Blood pressure is 142/80 mm Hg after 5 minutes supine, 126/72 mm Hg at 1 minute standing and 124/72 mm Hg at 3 minutes. Pulse rises from 70 to 76 beats/min. How should these readings be interpreted?",
+    "o": [
+      "Orthostatic hypotension, systolic",
+      "Orthostatic hypotension, diastolic",
+      "Hypovolemia shown by the pulse",
+      "Short of orthostatic hypotension"
+    ],
+    "c": 3,
+    "accepted": [
+      3
+    ],
+    "t": "Hazzard",
+    "explanation": "**Orthostatic hypotension needs a systolic fall of 20 mm Hg or more or a diastolic fall of 10 mm Hg or more. Her falls of 18 and 8 mm Hg fall short.**\n\n**A. Orthostatic hypotension, systolic.** A systolic diagnosis needs a fall of at least 20 mm Hg, and hers reaches 18.\n**B. Orthostatic hypotension, diastolic.** A diastolic diagnosis needs a fall of at least 10 mm Hg, and hers is 8.\n**C. Hypovolemia shown by the pulse.** A postural rise in heart rate is not a reliable indicator of hypovolemia in older adults.\n**D. Short of orthostatic hypotension.** The largest systolic fall is 18 mm Hg and the diastolic fall 8 mm Hg, both below the thresholds of 20 and 10.\n\nTrap: Orthostatic hypotension, systolic is tempting with symptoms, but an 18 mm Hg fall misses the 20 mm Hg threshold.\n\nReference · Hazzard 8e, ch. 45, pp. 667–668.",
+    "ref": "Hazzard 8e, ch. 45, pp. 667–668",
+    "images": [],
+    "topic": 46,
+    "law": false,
+    "chapter": "45",
+    "chapterTitle": "Syncope and Dizziness",
+    "sourceType": "Hazzard practice",
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Orthostatic hypotension, systolic.** A systolic diagnosis needs a fall of at least 20 mm Hg, and hers reaches 18."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Orthostatic hypotension, diastolic.** A diastolic diagnosis needs a fall of at least 10 mm Hg, and hers is 8."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Hypovolemia shown by the pulse.** A postural rise in heart rate is not a reliable indicator of hypovolemia in older adults."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Short of orthostatic hypotension.** The largest systolic fall is 18 mm Hg and the diastolic fall 8 mm Hg, both below the thresholds of 20 and 10."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**Orthostatic hypotension needs a systolic fall of 20 mm Hg or more or a diastolic fall of 10 mm Hg or more. Her falls of 18 and 8 mm Hg fall short.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Orthostatic hypotension, systolic is tempting with symptoms, but an 18 mm Hg fall misses the 20 mm Hg threshold.\n\nReference · Hazzard 8e, ch. 45, pp. 667–668."
+      }
+    ],
+    "sourceChecked": {
+      "source": "Hazzard 8e",
+      "locator": "ch. 45, pp. 667–668",
+      "outcome": "VERIFIED"
+    }
+  },
+  {
+    "id": "mcq-194e6e67331f1d1ceb838a5b",
+    "sourceIndex": 30089,
+    "kind": "practice",
+    "q": "A 79-year-old woman in a nursing home has had two falls about an hour after lunch. She takes amlodipine and lisinopril with breakfast and lunch. Blood pressure before lunch is 148/78 mm Hg and 60 minutes after it 124/70 mm Hg. Which change should be made?",
+    "o": [
+      "Stop both antihypertensive drugs",
+      "Add fludrocortisone each morning",
+      "Dose her drugs between meals",
+      "Give a larger, warmer lunch"
+    ],
+    "c": 2,
+    "accepted": [
+      2
+    ],
+    "t": "Hazzard",
+    "explanation": "**Postprandial hypotension is a systolic fall of 20 mm Hg or more within 2 hours of starting a meal, here 24 mm Hg. Antihypertensives should be given between rather than with meals.**\n\n**A. Stop both antihypertensive drugs.** Chronic treatment of hypertension may improve blood pressure regulation, so stopping both drugs is unnecessary.\n**B. Add fludrocortisone each morning.** Drug treatment is for severe forms after nonpharmacologic measures such as dose timing.\n**C. Dose her drugs between meals.** Moving her antihypertensives away from meals avoids adding their effect to postprandial splanchnic pooling.\n**D. Give a larger, warmer lunch.** Small frequent meals and cold rather than warm meals reduce postprandial falls.\n\nTrap: Stop both antihypertensive drugs seems safe after falls, but chronic treatment may improve regulation, and timing is the fix.\n\nReference · Hazzard 8e, ch. 45, pp. 668 and 675.",
+    "ref": "Hazzard 8e, ch. 45, pp. 668 and 675",
+    "images": [],
+    "topic": 46,
+    "law": false,
+    "chapter": "45",
+    "chapterTitle": "Syncope and Dizziness",
+    "sourceType": "Hazzard practice",
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Stop both antihypertensive drugs.** Chronic treatment of hypertension may improve blood pressure regulation, so stopping both drugs is unnecessary."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Add fludrocortisone each morning.** Drug treatment is for severe forms after nonpharmacologic measures such as dose timing."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Dose her drugs between meals.** Moving her antihypertensives away from meals avoids adding their effect to postprandial splanchnic pooling."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Give a larger, warmer lunch.** Small frequent meals and cold rather than warm meals reduce postprandial falls."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**Postprandial hypotension is a systolic fall of 20 mm Hg or more within 2 hours of starting a meal, here 24 mm Hg. Antihypertensives should be given between rather than with meals.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Stop both antihypertensive drugs seems safe after falls, but chronic treatment may improve regulation, and timing is the fix.\n\nReference · Hazzard 8e, ch. 45, pp. 668 and 675."
+      }
+    ],
+    "sourceChecked": {
+      "source": "Hazzard 8e",
+      "locator": "ch. 45, pp. 668 and 675",
+      "outcome": "VERIFIED"
+    }
+  },
+  {
+    "id": "mcq-fa12d74c7ad0a688dc6e7762",
+    "sourceIndex": 30090,
+    "kind": "practice",
+    "q": "An 84-year-old man with Parkinson disease has postprandial hypotension confirmed by blood pressure readings after meals. His daughter prepares his food and asks how meals should change. Which advice applies to him?",
+    "o": [
+      "One large hot meal in the middle of the day",
+      "A glass of wine with each meal",
+      "Lying flat for an hour after meals",
+      "Small frequent meals, then a short walk"
+    ],
+    "c": 3,
+    "accepted": [
+      3
+    ],
+    "t": "Hazzard",
+    "explanation": "**Postprandial hypotension improves with multiple small meals high in protein and fat, walking after meals, cold meals and avoiding alcohol.**\n\n**A. One large hot meal in the middle of the day.** Large and warm meals favor postprandial falls, whereas small, cold meals are advised.\n**B. A glass of wine with each meal.** Alcohol aggravates postprandial hypotension and should be avoided rather than taken with meals.\n**C. Lying flat for an hour after meals.** Prolonged sitting or lying reduces activity after eating, and walking after meals is the advised measure.\n**D. Small frequent meals, then a short walk.** Small frequent meals and walking after meals reduce postprandial pooling.\n\nTrap: Lying flat for an hour after meals sounds restful, but walking after meals is the measure that helps.\n\nReference · Hazzard 8e, ch. 45, p. 675.",
+    "ref": "Hazzard 8e, ch. 45, p. 675",
+    "images": [],
+    "topic": 46,
+    "law": false,
+    "chapter": "45",
+    "chapterTitle": "Syncope and Dizziness",
+    "sourceType": "Hazzard practice",
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". One large hot meal in the middle of the day.** Large and warm meals favor postprandial falls, whereas small, cold meals are advised."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". A glass of wine with each meal.** Alcohol aggravates postprandial hypotension and should be avoided rather than taken with meals."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Lying flat for an hour after meals.** Prolonged sitting or lying reduces activity after eating, and walking after meals is the advised measure."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Small frequent meals, then a short walk.** Small frequent meals and walking after meals reduce postprandial pooling."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**Postprandial hypotension improves with multiple small meals high in protein and fat, walking after meals, cold meals and avoiding alcohol.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Lying flat for an hour after meals sounds restful, but walking after meals is the measure that helps.\n\nReference · Hazzard 8e, ch. 45, p. 675."
+      }
+    ],
+    "sourceChecked": {
+      "source": "Hazzard 8e",
+      "locator": "ch. 45, p. 675",
+      "outcome": "VERIFIED"
+    }
+  },
+  {
+    "id": "mcq-086d814b1e0b652c78c1cfdf",
+    "sourceIndex": 30091,
+    "kind": "practice",
+    "q": "A 78-year-old man has black stools for 2 days and fainted at the toilet. Lying, his pulse is 78 and blood pressure 118/70 mm Hg; standing, his pulse is 84 and pressure 96/62 mm Hg. Hemoglobin is pending. How should the small pulse rise be weighed?",
+    "o": [
+      "It excludes significant bleeding",
+      "It points to a vagal faint instead",
+      "It does not exclude volume loss",
+      "It suggests autonomic neuropathy"
+    ],
+    "c": 2,
+    "accepted": [
+      2
+    ],
+    "t": "Hazzard",
+    "explanation": "**Baroreflex impairment makes a postural rise in heart rate an unreliable sign of hypovolemia in older adults. His 22 mm Hg systolic fall still meets the definition of orthostatic hypotension.**\n\n**A. It excludes significant bleeding.** Volume depletion, including bleeding, is a common cause of orthostatic hypotension, and his systolic fall is 22 mm Hg.\n**B. It points to a vagal faint instead.** Defecation can trigger situational syncope, but melena with a 22 mm Hg postural fall points to blood loss.\n**C. It does not exclude volume loss.** A blunted heart rate response is expected with age, so a rise of only 6 beats/min cannot exclude hemorrhage.\n**D. It suggests autonomic neuropathy.** Dysautonomia blunts compensation, but acute melena explains this picture better than a chronic neuropathy.\n\nTrap: It excludes significant bleeding sounds reassuring, but older adults often fail to raise heart rate when hypovolemic.\n\nReference · Hazzard 8e, ch. 45, pp. 667–669.",
+    "ref": "Hazzard 8e, ch. 45, pp. 667–669",
+    "images": [],
+    "topic": 46,
+    "law": false,
+    "chapter": "45",
+    "chapterTitle": "Syncope and Dizziness",
+    "sourceType": "Hazzard practice",
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". It excludes significant bleeding.** Volume depletion, including bleeding, is a common cause of orthostatic hypotension, and his systolic fall is 22 mm Hg."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". It points to a vagal faint instead.** Defecation can trigger situational syncope, but melena with a 22 mm Hg postural fall points to blood loss."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". It does not exclude volume loss.** A blunted heart rate response is expected with age, so a rise of only 6 beats/min cannot exclude hemorrhage."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". It suggests autonomic neuropathy.** Dysautonomia blunts compensation, but acute melena explains this picture better than a chronic neuropathy."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**Baroreflex impairment makes a postural rise in heart rate an unreliable sign of hypovolemia in older adults. His 22 mm Hg systolic fall still meets the definition of orthostatic hypotension.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: It excludes significant bleeding sounds reassuring, but older adults often fail to raise heart rate when hypovolemic.\n\nReference · Hazzard 8e, ch. 45, pp. 667–669."
+      }
+    ],
+    "sourceChecked": {
+      "source": "Hazzard 8e",
+      "locator": "ch. 45, pp. 667–669",
+      "outcome": "VERIFIED"
+    }
+  },
+  {
+    "id": "mcq-f8f97fba3bb65c5823b4e2d9",
+    "sourceIndex": 30092,
+    "kind": "practice",
+    "q": "An 81-year-old man has had three unexplained faints, one while shaving. Monitored right carotid sinus massage for 6 seconds produces 4.5 seconds of asystole and reproduces his symptoms. Which treatment is preferred?",
+    "o": [
+      "Midodrine three times daily",
+      "Surgical carotid sinus denervation",
+      "Single-chamber ventricular pacing",
+      "Dual-chamber cardiac pacing"
+    ],
+    "c": 3,
+    "accepted": [
+      3
+    ],
+    "t": "Hazzard",
+    "explanation": "**Asystole of 3 seconds or more on carotid sinus massage defines cardioinhibitory hypersensitivity. With syncope, atrioventricular sequential dual-chamber pacing is the treatment of choice.**\n\n**A. Midodrine three times daily.** Midodrine helped in vasodepressor carotid sinus syndrome, whereas his response is cardioinhibitory.\n**B. Surgical carotid sinus denervation.** Surgical denervation is an option for refractory cases, not first-line treatment.\n**C. Single-chamber ventricular pacing.** Atrioventricular sequential pacing is the treatment of choice, not ventricular pacing alone.\n**D. Dual-chamber cardiac pacing.** His 4.5 seconds of asystole with symptom reproduction is symptomatic cardioinhibitory carotid sinus syndrome, treated by dual-chamber pacing.\n\nTrap: Midodrine three times daily helps the vasodepressor form, but asystole marks the cardioinhibitory form that pacing treats.\n\nReference · Hazzard 8e, ch. 45, pp. 669 and 675.",
+    "ref": "Hazzard 8e, ch. 45, pp. 669 and 675",
+    "images": [],
+    "topic": 46,
+    "law": false,
+    "chapter": "45",
+    "chapterTitle": "Syncope and Dizziness",
+    "sourceType": "Hazzard practice",
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Midodrine three times daily.** Midodrine helped in vasodepressor carotid sinus syndrome, whereas his response is cardioinhibitory."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Surgical carotid sinus denervation.** Surgical denervation is an option for refractory cases, not first-line treatment."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Single-chamber ventricular pacing.** Atrioventricular sequential pacing is the treatment of choice, not ventricular pacing alone."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Dual-chamber cardiac pacing.** His 4.5 seconds of asystole with symptom reproduction is symptomatic cardioinhibitory carotid sinus syndrome, treated by dual-chamber pacing."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**Asystole of 3 seconds or more on carotid sinus massage defines cardioinhibitory hypersensitivity. With syncope, atrioventricular sequential dual-chamber pacing is the treatment of choice.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Midodrine three times daily helps the vasodepressor form, but asystole marks the cardioinhibitory form that pacing treats.\n\nReference · Hazzard 8e, ch. 45, pp. 669 and 675."
+      }
+    ],
+    "sourceChecked": {
+      "source": "Hazzard 8e",
+      "locator": "ch. 45, pp. 669 and 675",
+      "outcome": "VERIFIED"
+    }
+  },
+  {
+    "id": "mcq-75c8be16d00f3004903179ec",
+    "sourceIndex": 30093,
+    "kind": "practice",
+    "q": "An 83-year-old woman has had two unexplained faints without warning in 6 months. Examination, orthostatic readings, electrocardiogram and echocardiogram are normal, and a 24-hour Holter monitor showed no events. Which test should come next?",
+    "o": [
+      "An implantable loop recorder",
+      "A second 24-hour Holter monitor",
+      "Head computed tomography",
+      "Carotid artery duplex scan"
+    ],
+    "c": 0,
+    "accepted": [
+      0
+    ],
+    "t": "Hazzard",
+    "explanation": "**Implantable loop recorders have a higher diagnostic yield than 24-hour monitoring and are recommended early in unexplained syncope, especially in older patients.**\n\n**A. An implantable loop recorder.** Recording during spontaneous episodes gives the symptom-rhythm correlation that is the gold standard for cardiac syncope.\n**B. A second 24-hour Holter monitor.** A 24-hour recording has low diagnostic yield and cannot exclude a causal arrhythmia without symptoms during the recording.\n**C. Head computed tomography.** Neuroimaging has low diagnostic utility without focal neurologic findings.\n**D. Carotid artery duplex scan.** Carotid artery imaging is discouraged for syncope, because it does not address an arrhythmic cause.\n\nTrap: A second 24-hour Holter monitor is easy, but its yield is low, and a loop recorder covers the long gaps between her episodes.\n\nReference · Hazzard 8e, ch. 45, pp. 671–672.",
+    "ref": "Hazzard 8e, ch. 45, pp. 671–672",
+    "images": [],
+    "topic": 46,
+    "law": false,
+    "chapter": "45",
+    "chapterTitle": "Syncope and Dizziness",
+    "sourceType": "Hazzard practice",
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". An implantable loop recorder.** Recording during spontaneous episodes gives the symptom-rhythm correlation that is the gold standard for cardiac syncope."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". A second 24-hour Holter monitor.** A 24-hour recording has low diagnostic yield and cannot exclude a causal arrhythmia without symptoms during the recording."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Head computed tomography.** Neuroimaging has low diagnostic utility without focal neurologic findings."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Carotid artery duplex scan.** Carotid artery imaging is discouraged for syncope, because it does not address an arrhythmic cause."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**Implantable loop recorders have a higher diagnostic yield than 24-hour monitoring and are recommended early in unexplained syncope, especially in older patients.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: A second 24-hour Holter monitor is easy, but its yield is low, and a loop recorder covers the long gaps between her episodes.\n\nReference · Hazzard 8e, ch. 45, pp. 671–672."
+      }
+    ],
+    "sourceChecked": {
+      "source": "Hazzard 8e",
+      "locator": "ch. 45, pp. 671–672",
+      "outcome": "VERIFIED"
+    }
+  },
+  {
+    "id": "mcq-4ed875aa9803e48894ece1ac",
+    "sourceIndex": 30094,
+    "kind": "practice",
+    "q": "An 82-year-old man fainted while sitting watching television and recovered within a minute. In the emergency department he is alert, with blood pressure 132/74 mm Hg. His electrocardiogram shows a new bifascicular block. Which disposition is most appropriate?",
+    "o": [
+      "Admit for monitoring and evaluation",
+      "Discharge with a 24-hour Holter",
+      "Discharge home with family observation",
+      "Outpatient echocardiogram in a month"
+    ],
+    "c": 0,
+    "accepted": [
+      0
+    ],
+    "t": "Hazzard",
+    "explanation": "**Syncope while seated or supine and conduction disease such as fascicular block are high-risk features that warrant hospitalization.**\n\n**A. Admit for monitoring and evaluation.** Syncope in a sitting position with a new fascicular block marks a high risk of cardiac syncope, so he should be admitted.\n**B. Discharge with a 24-hour Holter.** Ambulatory monitoring suits low-risk patients, whereas his features call for early, intensive investigation.\n**C. Discharge home with family observation.** Home observation fits reflex or orthostatic syncope, not syncope while seated with conduction disease.\n**D. Outpatient echocardiogram in a month.** High-risk features require early and rapid investigation rather than a delayed outpatient study.\n\nTrap: Discharge home with family observation suits reflex syncope, but fainting while seated with fascicular block is high risk.\n\nReference · Hazzard 8e, ch. 45, p. 673.",
+    "ref": "Hazzard 8e, ch. 45, p. 673",
+    "images": [],
+    "topic": 46,
+    "law": false,
+    "chapter": "45",
+    "chapterTitle": "Syncope and Dizziness",
+    "sourceType": "Hazzard practice",
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Admit for monitoring and evaluation.** Syncope in a sitting position with a new fascicular block marks a high risk of cardiac syncope, so he should be admitted."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Discharge with a 24-hour Holter.** Ambulatory monitoring suits low-risk patients, whereas his features call for early, intensive investigation."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Discharge home with family observation.** Home observation fits reflex or orthostatic syncope, not syncope while seated with conduction disease."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Outpatient echocardiogram in a month.** High-risk features require early and rapid investigation rather than a delayed outpatient study."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**Syncope while seated or supine and conduction disease such as fascicular block are high-risk features that warrant hospitalization.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Discharge home with family observation suits reflex syncope, but fainting while seated with fascicular block is high risk.\n\nReference · Hazzard 8e, ch. 45, p. 673."
+      }
+    ],
+    "sourceChecked": {
+      "source": "Hazzard 8e",
+      "locator": "ch. 45, p. 673",
+      "outcome": "VERIFIED"
+    }
+  },
+  {
+    "id": "mcq-75f28438c86e57d80296d055",
+    "sourceIndex": 30095,
+    "kind": "practice",
+    "q": "A 79-year-old woman fainted after standing up quickly from the toilet and recovered fully within seconds. Neurologic examination is normal, and her pressure falls by 28 mm Hg on standing. Her son requests a head computed tomography. What should you advise?",
+    "o": [
+      "Imaging adds little without focal signs",
+      "Imaging is needed after any faint at 79",
+      "Magnetic resonance is preferable to CT",
+      "Carotid imaging should come first"
+    ],
+    "c": 0,
+    "accepted": [
+      0
+    ],
+    "t": "Hazzard",
+    "explanation": "**Neurologic imaging has low diagnostic utility for syncope without focal neurologic findings. Her 28 mm Hg postural fall already meets the definition of orthostatic hypotension.**\n\n**A. Imaging adds little without focal signs.** With a normal neurologic examination and a clear orthostatic cause, head imaging has low diagnostic utility.\n**B. Imaging is needed after any faint at 79.** Imaging for syncope is discouraged in the absence of focal neurologic signs, whatever the age.\n**C. Magnetic resonance is preferable to CT.** Neuroimaging is needed when a stroke or tumor is suspected, which is not the case here.\n**D. Carotid imaging should come first.** Carotid artery imaging is discouraged for syncope, since it rarely explains a postural faint.\n\nTrap: Imaging is needed after any faint at 79 reflects worry about stroke, but without focal signs its yield is low.\n\nReference · Hazzard 8e, ch. 45, pp. 667, 672 and 674.",
+    "ref": "Hazzard 8e, ch. 45, pp. 667, 672 and 674",
+    "images": [],
+    "topic": 46,
+    "law": false,
+    "chapter": "45",
+    "chapterTitle": "Syncope and Dizziness",
+    "sourceType": "Hazzard practice",
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Imaging adds little without focal signs.** With a normal neurologic examination and a clear orthostatic cause, head imaging has low diagnostic utility."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Imaging is needed after any faint at 79.** Imaging for syncope is discouraged in the absence of focal neurologic signs, whatever the age."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Magnetic resonance is preferable to CT.** Neuroimaging is needed when a stroke or tumor is suspected, which is not the case here."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Carotid imaging should come first.** Carotid artery imaging is discouraged for syncope, since it rarely explains a postural faint."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**Neurologic imaging has low diagnostic utility for syncope without focal neurologic findings. Her 28 mm Hg postural fall already meets the definition of orthostatic hypotension.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Imaging is needed after any faint at 79 reflects worry about stroke, but without focal signs its yield is low.\n\nReference · Hazzard 8e, ch. 45, pp. 667, 672 and 674."
+      }
+    ],
+    "sourceChecked": {
+      "source": "Hazzard 8e",
+      "locator": "ch. 45, pp. 667, 672 and 674",
+      "outcome": "VERIFIED"
+    }
+  },
+  {
+    "id": "mcq-6b3ebbeba3c2e74f5b081581",
+    "sourceIndex": 30096,
+    "kind": "practice",
+    "q": "An 84-year-old man fainted while climbing stairs. He has a new harsh systolic murmur at the right upper sternal border, and his electrocardiogram shows left ventricular hypertrophy. What is the most useful next test?",
+    "o": [
+      "Carotid sinus massage at bedside",
+      "Transthoracic echocardiography",
+      "Head-up tilt-table testing",
+      "Treadmill exercise test"
+    ],
+    "c": 1,
+    "accepted": [
+      1
+    ],
+    "t": "Hazzard",
+    "explanation": "**Exertional syncope with a new murmur suggests structural heart disease such as aortic stenosis, and echocardiography is most useful in that setting.**\n\n**A. Carotid sinus massage at bedside.** Carotid sinus massage is reserved for syncope without another identifiable cause.\n**B. Transthoracic echocardiography.** Echocardiography is indicated when a structural abnormality is suspected and is most useful for aortic stenosis.\n**C. Head-up tilt-table testing.** Echocardiography, not tilt testing, is the test when a structural cardiac abnormality is suspected.\n**D. Treadmill exercise test.** Exercise testing is indicated for exercise-induced syncope, but a possible severe aortic stenosis must be assessed first.\n\nTrap: Treadmill exercise test fits a faint during exertion, but the new murmur calls for echocardiography first.\n\nReference · Hazzard 8e, ch. 45, p. 672.",
+    "ref": "Hazzard 8e, ch. 45, p. 672",
+    "images": [],
+    "topic": 46,
+    "law": false,
+    "chapter": "45",
+    "chapterTitle": "Syncope and Dizziness",
+    "sourceType": "Hazzard practice",
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Carotid sinus massage at bedside.** Carotid sinus massage is reserved for syncope without another identifiable cause."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Transthoracic echocardiography.** Echocardiography is indicated when a structural abnormality is suspected and is most useful for aortic stenosis."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Head-up tilt-table testing.** Echocardiography, not tilt testing, is the test when a structural cardiac abnormality is suspected."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Treadmill exercise test.** Exercise testing is indicated for exercise-induced syncope, but a possible severe aortic stenosis must be assessed first."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**Exertional syncope with a new murmur suggests structural heart disease such as aortic stenosis, and echocardiography is most useful in that setting.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Treadmill exercise test fits a faint during exertion, but the new murmur calls for echocardiography first.\n\nReference · Hazzard 8e, ch. 45, p. 672."
+      }
+    ],
+    "sourceChecked": {
+      "source": "Hazzard 8e",
+      "locator": "ch. 45, p. 672",
+      "outcome": "VERIFIED"
+    }
+  },
+  {
+    "id": "mcq-6bef22d3f54a4ab9a474346a",
+    "sourceIndex": 30097,
+    "kind": "practice",
+    "q": "A 77-year-old man with hypertension has had three episodes of dizziness over a week, each lasting about 40 minutes, with double vision and slurred speech during one. Between episodes he is well. Which cause should be pursued urgently?",
+    "o": [
+      "Benign paroxysmal positional vertigo",
+      "Meniere disease of one ear",
+      "Vertebrobasilar transient ischemia",
+      "Vestibular neuronitis after a virus"
+    ],
+    "c": 2,
+    "accepted": [
+      2
+    ],
+    "t": "Hazzard",
+    "explanation": "**Episodes of 20 to 120 minutes suggest transient ischemia or migraine, and diplopia or dysarthria point to vertebrobasilar involvement.**\n\n**A. Benign paroxysmal positional vertigo.** Positional vertigo lasts less than 1 minute and is triggered by movement.\n**B. Meniere disease of one ear.** Meniere episodes last more than 120 minutes up to 2 days and bring no diplopia.\n**C. Vertebrobasilar transient ischemia.** Episodes of 40 minutes with diplopia and dysarthria fit vertebrobasilar transient ischemic attacks.\n**D. Vestibular neuronitis after a virus.** Vestibular neuronitis follows a viral infection with vertigo, not brief recurrent attacks with brain stem signs.\n\nTrap: Benign paroxysmal positional vertigo is a common cause, but its spells last under a minute.\n\nReference · Hazzard 8e, ch. 45, pp. 670 and 673.",
+    "ref": "Hazzard 8e, ch. 45, pp. 670 and 673",
+    "images": [],
+    "topic": 46,
+    "law": false,
+    "chapter": "45",
+    "chapterTitle": "Syncope and Dizziness",
+    "sourceType": "Hazzard practice",
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Benign paroxysmal positional vertigo.** Positional vertigo lasts less than 1 minute and is triggered by movement."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Meniere disease of one ear.** Meniere episodes last more than 120 minutes up to 2 days and bring no diplopia."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Vertebrobasilar transient ischemia.** Episodes of 40 minutes with diplopia and dysarthria fit vertebrobasilar transient ischemic attacks."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Vestibular neuronitis after a virus.** Vestibular neuronitis follows a viral infection with vertigo, not brief recurrent attacks with brain stem signs."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**Episodes of 20 to 120 minutes suggest transient ischemia or migraine, and diplopia or dysarthria point to vertebrobasilar involvement.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Benign paroxysmal positional vertigo is a common cause, but its spells last under a minute.\n\nReference · Hazzard 8e, ch. 45, pp. 670 and 673."
+      }
+    ],
+    "sourceChecked": {
+      "source": "Hazzard 8e",
+      "locator": "ch. 45, pp. 670 and 673",
+      "outcome": "VERIFIED"
+    }
+  },
+  {
+    "id": "mcq-e61cedf5679356db72709f29",
+    "sourceIndex": 30098,
+    "kind": "practice",
+    "q": "A 76-year-old woman has brief spinning when rolling over in bed. On Dix-Hallpike testing to the right, rotatory nystagmus begins after 3 seconds, lasts 15 seconds and weakens on repetition. Hearing is normal. What should be done next?",
+    "o": [
+      "Canalith repositioning maneuver",
+      "Meclizine whenever spinning occurs",
+      "Brain magnetic resonance imaging",
+      "Vestibular rehabilitation for 8 weeks"
+    ],
+    "c": 0,
+    "accepted": [
+      0
+    ],
+    "t": "Hazzard",
+    "explanation": "**Rotatory nystagmus after a latency of 1 to 5 seconds, lasting 10 to 20 seconds and fatiguing with repetition establishes positional vertigo. The Epley canalith repositioning procedure treats it.**\n\n**A. Canalith repositioning maneuver.** Her latency of 3 seconds, 15-second duration and fatigability meet the criteria, so repositioning toward the affected ear is indicated.\n**B. Meclizine whenever spinning occurs.** Vestibular suppressants such as meclizine are dangerous in older adults. Prolonged use can delay adaptation and prolong dizziness.\n**C. Brain magnetic resonance imaging.** Neuroimaging is reserved for vertigo with focal neurologic findings, whereas her test fits a peripheral cause.\n**D. Vestibular rehabilitation for 8 weeks.** Vestibular rehabilitation helps chronic dizziness over 6 to 8 weeks, but repositioning treats positional vertigo directly.\n\nTrap: Meclizine whenever spinning occurs seems kind, but suppressants are hazardous and the repositioning maneuver treats the cause.\n\nReference · Hazzard 8e, ch. 45, pp. 673–676.",
+    "ref": "Hazzard 8e, ch. 45, pp. 673–676",
+    "images": [],
+    "topic": 46,
+    "law": false,
+    "chapter": "45",
+    "chapterTitle": "Syncope and Dizziness",
+    "sourceType": "Hazzard practice",
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Canalith repositioning maneuver.** Her latency of 3 seconds, 15-second duration and fatigability meet the criteria, so repositioning toward the affected ear is indicated."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Meclizine whenever spinning occurs.** Vestibular suppressants such as meclizine are dangerous in older adults. Prolonged use can delay adaptation and prolong dizziness."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Brain magnetic resonance imaging.** Neuroimaging is reserved for vertigo with focal neurologic findings, whereas her test fits a peripheral cause."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Vestibular rehabilitation for 8 weeks.** Vestibular rehabilitation helps chronic dizziness over 6 to 8 weeks, but repositioning treats positional vertigo directly."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**Rotatory nystagmus after a latency of 1 to 5 seconds, lasting 10 to 20 seconds and fatiguing with repetition establishes positional vertigo. The Epley canalith repositioning procedure treats it.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Meclizine whenever spinning occurs seems kind, but suppressants are hazardous and the repositioning maneuver treats the cause.\n\nReference · Hazzard 8e, ch. 45, pp. 673–676."
+      }
+    ],
+    "sourceChecked": {
+      "source": "Hazzard 8e",
+      "locator": "ch. 45, pp. 673–676",
+      "outcome": "VERIFIED"
+    }
+  },
+  {
+    "id": "mcq-d76cf28e800078e59bdc4582",
+    "sourceIndex": 30099,
+    "kind": "practice",
+    "q": "An 80-year-old man has had constant dizziness and unsteadiness since this morning. He has vertical nystagmus that persists when he fixes his gaze on a target, and he cannot walk without support. Which imaging is preferred?",
+    "o": [
+      "Head computed tomography",
+      "Cervical spine radiographs",
+      "No imaging for a vestibular cause",
+      "Brain magnetic resonance imaging"
+    ],
+    "c": 3,
+    "accepted": [
+      3
+    ],
+    "t": "Hazzard",
+    "explanation": "**Vertical nystagmus that is not suppressed by fixation indicates a central lesion. Magnetic resonance imaging is preferred over computed tomography for its sensitivity, particularly in the brain stem.**\n\n**A. Head computed tomography.** Computed tomography is less sensitive than magnetic resonance imaging, particularly for lesions in the brain stem.\n**B. Cervical spine radiographs.** Cervical spine imaging has many false positives and does not address a central vestibular lesion.\n**C. No imaging for a vestibular cause.** Peripheral nystagmus is horizontal or rotatory and suppressed by fixation, unlike his vertical, persistent nystagmus.\n**D. Brain magnetic resonance imaging.** Suspected stroke needs neuroimaging, and magnetic resonance imaging is more sensitive for brain stem lesions.\n\nTrap: Head computed tomography is quick, but magnetic resonance imaging is more sensitive for the brain stem.\n\nReference · Hazzard 8e, ch. 45, pp. 673–674.",
+    "ref": "Hazzard 8e, ch. 45, pp. 673–674",
+    "images": [],
+    "topic": 46,
+    "law": false,
+    "chapter": "45",
+    "chapterTitle": "Syncope and Dizziness",
+    "sourceType": "Hazzard practice",
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Head computed tomography.** Computed tomography is less sensitive than magnetic resonance imaging, particularly for lesions in the brain stem."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Cervical spine radiographs.** Cervical spine imaging has many false positives and does not address a central vestibular lesion."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". No imaging for a vestibular cause.** Peripheral nystagmus is horizontal or rotatory and suppressed by fixation, unlike his vertical, persistent nystagmus."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Brain magnetic resonance imaging.** Suspected stroke needs neuroimaging, and magnetic resonance imaging is more sensitive for brain stem lesions."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**Vertical nystagmus that is not suppressed by fixation indicates a central lesion. Magnetic resonance imaging is preferred over computed tomography for its sensitivity, particularly in the brain stem.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Head computed tomography is quick, but magnetic resonance imaging is more sensitive for the brain stem.\n\nReference · Hazzard 8e, ch. 45, pp. 673–674."
+      }
+    ],
+    "sourceChecked": {
+      "source": "Hazzard 8e",
+      "locator": "ch. 45, pp. 673–674",
+      "outcome": "VERIFIED"
+    }
+  },
+  {
+    "id": "mcq-20839e2fa3d29a84ad165fe3",
+    "sourceIndex": 30100,
+    "kind": "practice",
+    "q": "A 78-year-old woman has had chronic dizziness for 8 months after vestibular neuronitis. She takes meclizine three times daily, has fallen once and avoids turning her head. What should be done?",
+    "o": [
+      "Increase meclizine and add diazepam",
+      "Taper meclizine, begin vestibular therapy",
+      "Continue the meclizine, restrict activity",
+      "Refer for vestibular nerve surgery"
+    ],
+    "c": 1,
+    "accepted": [
+      1
+    ],
+    "t": "Hazzard",
+    "explanation": "**Prolonged vestibular suppressants compromise central adaptation and prolong dizziness. Vestibular rehabilitation improves chronic dizziness, usually within 6 to 8 weeks.**\n\n**A. Increase meclizine and add diazepam.** Antihistamines and benzodiazepines are dangerous in older adults, often causing falls and confusion.\n**B. Taper meclizine, begin vestibular therapy.** Stopping the suppressant allows adaptation, and vestibular rehabilitation improves symptoms and instability in chronic dizziness.\n**C. Continue the meclizine, restrict activity.** Restricting head movement is common in vestibular dizziness, but such patients respond well to vestibular rehabilitation.\n**D. Refer for vestibular nerve surgery.** Surgery is reserved for patients who fail drugs or rehabilitation, which she has not yet tried.\n\nTrap: Continue the meclizine, restrict activity feels protective, but suppressants prolong dizziness and avoidance blocks recovery.\n\nReference · Hazzard 8e, ch. 45, pp. 673 and 675–676.",
+    "ref": "Hazzard 8e, ch. 45, pp. 673 and 675–676",
+    "images": [],
+    "topic": 46,
+    "law": false,
+    "chapter": "45",
+    "chapterTitle": "Syncope and Dizziness",
+    "sourceType": "Hazzard practice",
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Increase meclizine and add diazepam.** Antihistamines and benzodiazepines are dangerous in older adults, often causing falls and confusion."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Taper meclizine, begin vestibular therapy.** Stopping the suppressant allows adaptation, and vestibular rehabilitation improves symptoms and instability in chronic dizziness."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Continue the meclizine, restrict activity.** Restricting head movement is common in vestibular dizziness, but such patients respond well to vestibular rehabilitation."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Refer for vestibular nerve surgery.** Surgery is reserved for patients who fail drugs or rehabilitation, which she has not yet tried."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**Prolonged vestibular suppressants compromise central adaptation and prolong dizziness. Vestibular rehabilitation improves chronic dizziness, usually within 6 to 8 weeks.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Continue the meclizine, restrict activity feels protective, but suppressants prolong dizziness and avoidance blocks recovery.\n\nReference · Hazzard 8e, ch. 45, pp. 673 and 675–676."
+      }
+    ],
+    "sourceChecked": {
+      "source": "Hazzard 8e",
+      "locator": "ch. 45, pp. 673 and 675–676",
+      "outcome": "VERIFIED"
+    }
+  },
+  {
+    "id": "mcq-5665f19ec2278784b305111f",
+    "sourceIndex": 30101,
+    "kind": "practice",
+    "q": "A 77-year-old man reports dizziness and two near-falls when walking down stairs and stepping off curbs since new bifocal glasses 2 months ago. Seated, he feels fine, and orthostatic readings are normal. What should be advised?",
+    "o": [
+      "A trial of a vestibular suppressant drug",
+      "Separate glasses for distance vision",
+      "Brain imaging for posterior stroke",
+      "Stop wearing glasses outdoors"
+    ],
+    "c": 1,
+    "accepted": [
+      1
+    ],
+    "t": "Hazzard",
+    "explanation": "**Bifocal lenses can increase dizziness when worn while walking and looking down, because the near correction distorts the view of the ground. Separate glasses may be needed for near and distance vision.**\n\n**A. A trial of a vestibular suppressant drug.** Vestibular suppressants are dangerous in older adults and do not address a lens problem.\n**B. Separate glasses for distance vision.** Distance glasses for walking avoid looking at the ground through the near segment of bifocals.\n**C. Brain imaging for posterior stroke.** Neuroimaging is reserved for vertigo or focal neurologic findings, which he lacks.\n**D. Stop wearing glasses outdoors.** Vision is particularly important for balance, so walking uncorrected would worsen his stability.\n\nTrap: A trial of a vestibular suppressant drug treats the symptom, but the near segment of his bifocals is the cause.\n\nReference · Hazzard 8e, ch. 45, pp. 670 and 675.",
+    "ref": "Hazzard 8e, ch. 45, pp. 670 and 675",
+    "images": [],
+    "topic": 46,
+    "law": false,
+    "chapter": "45",
+    "chapterTitle": "Syncope and Dizziness",
+    "sourceType": "Hazzard practice",
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". A trial of a vestibular suppressant drug.** Vestibular suppressants are dangerous in older adults and do not address a lens problem."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Separate glasses for distance vision.** Distance glasses for walking avoid looking at the ground through the near segment of bifocals."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Brain imaging for posterior stroke.** Neuroimaging is reserved for vertigo or focal neurologic findings, which he lacks."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Stop wearing glasses outdoors.** Vision is particularly important for balance, so walking uncorrected would worsen his stability."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**Bifocal lenses can increase dizziness when worn while walking and looking down, because the near correction distorts the view of the ground. Separate glasses may be needed for near and distance vision.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: A trial of a vestibular suppressant drug treats the symptom, but the near segment of his bifocals is the cause.\n\nReference · Hazzard 8e, ch. 45, pp. 670 and 675."
+      }
+    ],
+    "sourceChecked": {
+      "source": "Hazzard 8e",
+      "locator": "ch. 45, pp. 670 and 675",
+      "outcome": "VERIFIED"
+    }
+  },
+  {
+    "id": "mcq-a004bb53ecc5fa41abc8dffb",
+    "sourceIndex": 30102,
+    "kind": "practice",
+    "q": "A 74-year-old woman has 1 year of unsteadiness, right-sided hearing loss and tinnitus. The right corneal reflex is absent, and she has mild right limb ataxia. Which investigation is indicated?",
+    "o": [
+      "Epley repositioning of the right ear",
+      "Electronystagmography with calorics",
+      "Vitamin B12 and thyroid blood tests alone",
+      "Magnetic resonance imaging of the brain"
+    ],
+    "c": 3,
+    "accepted": [
+      3
+    ],
+    "t": "Hazzard",
+    "explanation": "**An absent corneal reflex with unilateral hearing loss, tinnitus and cerebellar signs suggests acoustic neuroma. Neuroimaging is needed when a cerebellopontine tumor is suspected.**\n\n**A. Epley repositioning of the right ear.** Repositioning treats positional vertigo, not progressive hearing loss with cranial nerve and cerebellar signs.\n**B. Electronystagmography with calorics.** Vestibular testing abnormalities are common in older people without dizziness and would not localize a tumor.\n**C. Vitamin B12 and thyroid blood tests alone.** Routine laboratory tests look for modifiable contributors, but focal signs here demand imaging.\n**D. Magnetic resonance imaging of the brain.** Suspected cerebellopontine angle tumor requires neuroimaging, and magnetic resonance imaging is the more sensitive choice.\n\nTrap: Electronystagmography with calorics tests the vestibular system, but focal signs call for imaging.\n\nReference · Hazzard 8e, ch. 45, pp. 673–674.",
+    "ref": "Hazzard 8e, ch. 45, pp. 673–674",
+    "images": [],
+    "topic": 46,
+    "law": false,
+    "chapter": "45",
+    "chapterTitle": "Syncope and Dizziness",
+    "sourceType": "Hazzard practice",
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Epley repositioning of the right ear.** Repositioning treats positional vertigo, not progressive hearing loss with cranial nerve and cerebellar signs."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Electronystagmography with calorics.** Vestibular testing abnormalities are common in older people without dizziness and would not localize a tumor."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Vitamin B12 and thyroid blood tests alone.** Routine laboratory tests look for modifiable contributors, but focal signs here demand imaging."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Magnetic resonance imaging of the brain.** Suspected cerebellopontine angle tumor requires neuroimaging, and magnetic resonance imaging is the more sensitive choice."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**An absent corneal reflex with unilateral hearing loss, tinnitus and cerebellar signs suggests acoustic neuroma. Neuroimaging is needed when a cerebellopontine tumor is suspected.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Electronystagmography with calorics tests the vestibular system, but focal signs call for imaging.\n\nReference · Hazzard 8e, ch. 45, pp. 673–674."
+      }
+    ],
+    "sourceChecked": {
+      "source": "Hazzard 8e",
+      "locator": "ch. 45, pp. 673–674",
+      "outcome": "VERIFIED"
+    }
+  },
+  {
+    "id": "mcq-efd34e20581ebe483aa30e76",
+    "sourceIndex": 30103,
+    "kind": "practice",
+    "q": "A 72-year-old man has had episodes of vertigo lasting 3 to 6 hours with fullness and roaring in the left ear. An audiogram shows left sensorineural hearing loss. Which statement fits his likely diagnosis?",
+    "o": [
+      "A unilateral tumor causes the loss",
+      "Each episode should last under a minute",
+      "The loss is greatest at low frequencies",
+      "Conductive loss would be expected"
+    ],
+    "c": 2,
+    "accepted": [
+      2
+    ],
+    "t": "Hazzard",
+    "explanation": "**Episodes of more than 120 minutes up to 2 days suggest Meniere disease. Its sensorineural loss is greater at lower frequencies, whereas acoustic neuroma affects higher frequencies.**\n\n**A. A unilateral tumor causes the loss.** Acoustic neuroma causes greater loss at higher frequencies and does not produce hours-long episodic vertigo.\n**B. Each episode should last under a minute.** Episodes under 1 minute suggest positional vertigo, whereas his last hours.\n**C. The loss is greatest at low frequencies.** Meniere disease produces sensorineural loss that is greater in the lower frequencies.\n**D. Conductive loss would be expected.** Meniere disease causes sensorineural loss, as his audiogram shows, not conductive loss.\n\nTrap: A unilateral tumor causes the loss fits one-sided symptoms, but neuroma loss is high-frequency and its vertigo is not episodic for hours.\n\nReference · Hazzard 8e, ch. 45, pp. 670 and 674.",
+    "ref": "Hazzard 8e, ch. 45, pp. 670 and 674",
+    "images": [],
+    "topic": 46,
+    "law": false,
+    "chapter": "45",
+    "chapterTitle": "Syncope and Dizziness",
+    "sourceType": "Hazzard practice",
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". A unilateral tumor causes the loss.** Acoustic neuroma causes greater loss at higher frequencies and does not produce hours-long episodic vertigo."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Each episode should last under a minute.** Episodes under 1 minute suggest positional vertigo, whereas his last hours."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". The loss is greatest at low frequencies.** Meniere disease produces sensorineural loss that is greater in the lower frequencies."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Conductive loss would be expected.** Meniere disease causes sensorineural loss, as his audiogram shows, not conductive loss."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**Episodes of more than 120 minutes up to 2 days suggest Meniere disease. Its sensorineural loss is greater at lower frequencies, whereas acoustic neuroma affects higher frequencies.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: A unilateral tumor causes the loss fits one-sided symptoms, but neuroma loss is high-frequency and its vertigo is not episodic for hours.\n\nReference · Hazzard 8e, ch. 45, pp. 670 and 674."
+      }
+    ],
+    "sourceChecked": {
+      "source": "Hazzard 8e",
+      "locator": "ch. 45, pp. 670 and 674",
+      "outcome": "VERIFIED"
+    }
+  },
+  {
+    "id": "mcq-b33942c39cfd201e4a9ecf3d",
+    "sourceIndex": 30104,
+    "kind": "practice",
+    "q": "An 83-year-old woman with Parkinson disease has severe orthostatic hypotension despite stopping offending drugs, waist-high stockings, extra salt and head-up sleeping. Which drug regimen is appropriate?",
+    "o": [
+      "Midodrine 25 mg three times weekly",
+      "Midodrine 2.5 mg three times daily",
+      "Fludrocortisone 2 mg daily",
+      "Caffeine 250 mg each evening"
+    ],
+    "c": 1,
+    "accepted": [
+      1
+    ],
+    "t": "Hazzard",
+    "explanation": "**For severe orthostatic hypotension, midodrine 2.5 to 10 mg three times daily or fludrocortisone 0.1 to 0.5 mg daily may be used, with caffeine 250 mg in the morning.**\n\n**A. Midodrine 25 mg three times weekly.** A 25 mg dose exceeds the 10 mg upper dose, and weekly dosing departs from the three-times-daily schedule.\n**B. Midodrine 2.5 mg three times daily.** Starting midodrine at 2.5 mg three times daily lies within the 2.5 to 10 mg range.\n**C. Fludrocortisone 2 mg daily.** Fludrocortisone is dosed at 0.1 to 0.5 mg daily, so 2 mg is far too much.\n**D. Caffeine 250 mg each evening.** Caffeine 250 mg is taken in the morning, not the evening.\n\nTrap: Midodrine 25 mg three times weekly uses the right drug, but the dose exceeds the 10 mg maximum and the schedule is wrong.\n\nReference · Hazzard 8e, ch. 45, p. 675.",
+    "ref": "Hazzard 8e, ch. 45, p. 675",
+    "images": [],
+    "topic": 46,
+    "law": false,
+    "chapter": "45",
+    "chapterTitle": "Syncope and Dizziness",
+    "sourceType": "Hazzard practice",
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Midodrine 25 mg three times weekly.** A 25 mg dose exceeds the 10 mg upper dose, and weekly dosing departs from the three-times-daily schedule."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Midodrine 2.5 mg three times daily.** Starting midodrine at 2.5 mg three times daily lies within the 2.5 to 10 mg range."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Fludrocortisone 2 mg daily.** Fludrocortisone is dosed at 0.1 to 0.5 mg daily, so 2 mg is far too much."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Caffeine 250 mg each evening.** Caffeine 250 mg is taken in the morning, not the evening."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**For severe orthostatic hypotension, midodrine 2.5 to 10 mg three times daily or fludrocortisone 0.1 to 0.5 mg daily may be used, with caffeine 250 mg in the morning.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Midodrine 25 mg three times weekly uses the right drug, but the dose exceeds the 10 mg maximum and the schedule is wrong.\n\nReference · Hazzard 8e, ch. 45, p. 675."
+      }
+    ],
+    "sourceChecked": {
+      "source": "Hazzard 8e",
+      "locator": "ch. 45, p. 675",
       "outcome": "VERIFIED"
     }
   }

@@ -27380,42 +27380,6 @@
       "sha256": "17069fb1a45174dec76f2cda9c8035d6c5f511d0af5bfbe8a990485fd097d626",
       "source": "Hazzard 8e"
     },
-    "question/mcq-ef261a098f8672c64662342c/opening@6ac8da881ecfdcc2db87f8428e48bd4c0f63e09ec66fab5bf22f42bbcaf92cc3": {
-      "firstSix": "Since older adults are effectively partially",
-      "locator": "p. 668",
-      "sha256": "b6581ff46d77299e2ab881707b4a0c918f3f81f4056e8ae1a4b44370f8ba8695",
-      "source": "Hazzard 8e"
-    },
-    "question/mcq-ef261a098f8672c64662342c/option/0@ad67df3f73c7bb0b4deed8fb8a68218897b4dc3e8af51181a59073aee69e4cda": {
-      "firstSix": "Since older adults are effectively partially",
-      "locator": "p. 668",
-      "sha256": "b6581ff46d77299e2ab881707b4a0c918f3f81f4056e8ae1a4b44370f8ba8695",
-      "source": "Hazzard 8e"
-    },
-    "question/mcq-ef261a098f8672c64662342c/option/1@95f99f4eb88ee8d1015cab8ad6c72492253d1310293cb800397bba928e2fa6b4": {
-      "firstSix": "Postprandial hypotension PPH PPH an often",
-      "locator": "p. 668",
-      "sha256": "2a7e3640a9da0668a4bf114b41ca4448a36ee6dad8c276523df112cc5fe206fd",
-      "source": "Hazzard 8e"
-    },
-    "question/mcq-ef261a098f8672c64662342c/option/2@0f7d7d647cc5dc189e353d98c7be0fc483cb2b439279b2a0cad9034eabb057b4": {
-      "firstSix": "Of note in the older adult",
-      "locator": "p. 668",
-      "sha256": "ef80709a4f41ce1278ae0c922e4fc6044fc68e8c3580ccccac4a3e605ff1aa89",
-      "source": "Hazzard 8e"
-    },
-    "question/mcq-ef261a098f8672c64662342c/option/3@a84bd8166a03806c1cff10ca8350307282e4e6bcb762e9f80537314df25e2fe0": {
-      "firstSix": "Since older adults are effectively partially",
-      "locator": "p. 668",
-      "sha256": "b6581ff46d77299e2ab881707b4a0c918f3f81f4056e8ae1a4b44370f8ba8695",
-      "source": "Hazzard 8e"
-    },
-    "question/mcq-ef261a098f8672c64662342c/trap@4bb61bb264a536a3255d1a77838b30631bde78a5d47b9393b951e1710e6f153f": {
-      "firstSix": "Since older adults are effectively partially",
-      "locator": "p. 668",
-      "sha256": "b6581ff46d77299e2ab881707b4a0c918f3f81f4056e8ae1a4b44370f8ba8695",
-      "source": "Hazzard 8e"
-    },
     "question/mcq-ef4fba8f2902602352e0d03a/opening@af27b003ceaf90211987ba91912dfeed515416587746c0919a94f348f1c78f36": {
       "firstSix": "Only in older adults undergoing invasive",
       "locator": "p. 1702",
@@ -138773,6 +138737,48 @@
       "firstSix": "The most common cause of primary",
       "sha256": "94b780f98c0e21b1269db3d350135f6f463e2db7cc243b818ff6884d0a7cd212"
     },
+    "question/mcq-086d814b1e0b652c78c1cfdf/opening@6d007faaf17b2036840922b644834bd27e99494fa30a406d1db06a08b093d4b0": {
+      "source": "Hazzard 8e",
+      "locator": "p. 667",
+      "firstSix": "Orthostatic hypotension Orthostatic hypotension OH is",
+      "sha256": "5db9db534a17d72b86a206b04a8f6d1195d100cc6bc4d24ab456faa09dd3b26e"
+    },
+    "question/mcq-086d814b1e0b652c78c1cfdf/opening@f0bcb7b3da612a5d23d7a72887320daf00cd1e81fd965ede705a13c42f61b51f": {
+      "source": "Hazzard 8e",
+      "locator": "p. 668",
+      "firstSix": "Of note in the older adult",
+      "sha256": "ef80709a4f41ce1278ae0c922e4fc6044fc68e8c3580ccccac4a3e605ff1aa89"
+    },
+    "question/mcq-086d814b1e0b652c78c1cfdf/option/0@319f2699860654e6e16e88b9c43db5fbcc04f1b599efbd0a950d1228f1cc0fba": {
+      "source": "Hazzard 8e",
+      "locator": "p. 668",
+      "firstSix": "Volume depletion for any reason is",
+      "sha256": "6b41ee539a6953a81a80941e40f4916e9971e4799293b3686f8ccdd8bae8c87f"
+    },
+    "question/mcq-086d814b1e0b652c78c1cfdf/option/1@0b903eae390fa5336fe8f119715213e3a697e984b576c9a9a9edd610b64e5ab7": {
+      "source": "Hazzard 8e",
+      "locator": "p. 669",
+      "firstSix": "Some patients experience vagal responses to",
+      "sha256": "a9854473aa33040232b2c6671604c1616d362bbf05c127684555aa34faa0a65a"
+    },
+    "question/mcq-086d814b1e0b652c78c1cfdf/option/2@f74e9ed310a49a24ad6abe730d927f22f0accd34b462736060924b9dd98df04e": {
+      "source": "Hazzard 8e",
+      "locator": "p. 668",
+      "firstSix": "Of note in the older adult",
+      "sha256": "ef80709a4f41ce1278ae0c922e4fc6044fc68e8c3580ccccac4a3e605ff1aa89"
+    },
+    "question/mcq-086d814b1e0b652c78c1cfdf/option/3@c614fe675aa170005cd3426179f45eaf4a520b4577c25442e136bd3641e7d191": {
+      "source": "Hazzard 8e",
+      "locator": "p. 668",
+      "firstSix": "Dysautonomia can also result in OH",
+      "sha256": "57e18d29b93348e2c638789fe77f4f6a54c81629bca52311a065c7b16cc7c7bb"
+    },
+    "question/mcq-086d814b1e0b652c78c1cfdf/trap@f8f0f55a9731960e62b2eea4e31756898fc9b29c90edeb7b9d628ebfa0fad99d": {
+      "source": "Hazzard 8e",
+      "locator": "p. 668",
+      "firstSix": "Of note in the older adult",
+      "sha256": "ef80709a4f41ce1278ae0c922e4fc6044fc68e8c3580ccccac4a3e605ff1aa89"
+    },
     "question/mcq-0a525a13942e8f80b25d8a37/opening@044e205ab34df979ece1ea68bf96ba5bf9350dfa1e79fcf010fddbf936c60329": {
       "source": "Hazzard 8e",
       "locator": "p. 1538",
@@ -138880,6 +138886,48 @@
       "locator": "p. 211",
       "firstSix": "No 0 Yes 4 4 or",
       "sha256": "c88013da3b1317357d5379dfb3b4afeb9e94d582a47aa92689f7a800a548d87a"
+    },
+    "question/mcq-194e6e67331f1d1ceb838a5b/opening@1b4974ef571b7b22f1e2906dbfb2566db246a894af8ebcfe19a5c23d459a554e": {
+      "source": "Hazzard 8e",
+      "locator": "p. 675",
+      "firstSix": "For PPH antihypertensive medications should be",
+      "sha256": "4d22ef49e4b57e90f454aa18bdf2cb9f15d037e72d287b1eafea62e51e9d42f4"
+    },
+    "question/mcq-194e6e67331f1d1ceb838a5b/opening@71442d697b0afcb9940e46fb2f3840300f00d463aad471022554184f4276ec13": {
+      "source": "Hazzard 8e",
+      "locator": "p. 668",
+      "firstSix": "Postprandial hypotension PPH PPH an often",
+      "sha256": "2a7e3640a9da0668a4bf114b41ca4448a36ee6dad8c276523df112cc5fe206fd"
+    },
+    "question/mcq-194e6e67331f1d1ceb838a5b/option/0@e54467e898a04f9edad7e6f85955acce56599ef3ef78b01c38585dcfbd006cdb": {
+      "source": "Hazzard 8e",
+      "locator": "p. 668",
+      "firstSix": "However paradoxically the chronic treatment of",
+      "sha256": "0851b6f92230db48053d273377d7249e5a3c6f2ce106196a4e14d4d54e9220e2"
+    },
+    "question/mcq-194e6e67331f1d1ceb838a5b/option/1@5f760443b8f51b3c88f8e3074f025e1c1ca79a171ba8129b2100bb4615dab715": {
+      "source": "Hazzard 8e",
+      "locator": "p. 675",
+      "firstSix": "The treatment of OH and postprandial",
+      "sha256": "4022bc42bcea1cc8f5fad4d8da958c7934bcc06476edca7c5ad42469da2266dd"
+    },
+    "question/mcq-194e6e67331f1d1ceb838a5b/option/2@559c6ee390d0ba4a9d2b689a7d88371049c95769d39916b794667ab9fe3b67f1": {
+      "source": "Hazzard 8e",
+      "locator": "p. 675",
+      "firstSix": "For PPH antihypertensive medications should be",
+      "sha256": "4d22ef49e4b57e90f454aa18bdf2cb9f15d037e72d287b1eafea62e51e9d42f4"
+    },
+    "question/mcq-194e6e67331f1d1ceb838a5b/option/3@269d3ad87050da28db2add28a45796933db8b37df128f7a00a07548444a89d67": {
+      "source": "Hazzard 8e",
+      "locator": "p. 675",
+      "firstSix": "Avoiding alcohol use eating multiple small",
+      "sha256": "6350cf3866187d71b6db4d088118389f82c9c6d16c0665c501641ddbd4e3aaf1"
+    },
+    "question/mcq-194e6e67331f1d1ceb838a5b/trap@d3059ad4db6645c34801eca4fb96b185eb3a123e4026151666bb87b86eddfe82": {
+      "source": "Hazzard 8e",
+      "locator": "p. 668",
+      "firstSix": "However paradoxically the chronic treatment of",
+      "sha256": "0851b6f92230db48053d273377d7249e5a3c6f2ce106196a4e14d4d54e9220e2"
     },
     "question/mcq-1a4eef9f2374fa3941f94eec/opening@679e299122da2bec1728369ff98d34bf21561a711cfd703da025ad9ec847c7e9": {
       "source": "Hazzard 8e",
@@ -139126,6 +139174,48 @@
       "locator": "p. 854",
       "firstSix": "Neuropsychological test performance on executive tasks",
       "sha256": "7285ff8ca22ae48d5b8014c73c359d59bc8571a9d5d0c608960ef0a0a2e65bc1"
+    },
+    "question/mcq-20839e2fa3d29a84ad165fe3/opening@0e07fe2b945d6fcfa951919024246a9e910f89fbf8153aa96ca608410f58d1b7": {
+      "source": "Hazzard 8e",
+      "locator": "p. 676",
+      "firstSix": "Improvement is usually seen after 6",
+      "sha256": "997d69b3efa343ac5a59eec2712df6366802c46ce6a9e319df8f0ca33992e07a"
+    },
+    "question/mcq-20839e2fa3d29a84ad165fe3/opening@7a6e0631cc3433b8a0f9f6ba37568a8ba84d1772334282a788314e4ff52f390d": {
+      "source": "Hazzard 8e",
+      "locator": "p. 675",
+      "firstSix": "Their prolonged use may compromise central",
+      "sha256": "7919037b0e48561028516e8c6a9649e09bb89241656bd393766481f3012f3c07"
+    },
+    "question/mcq-20839e2fa3d29a84ad165fe3/option/0@e42e840bb6ba4709d4444f083e5785d5e73d8accd9fddaee6ce25e789968e65d": {
+      "source": "Hazzard 8e",
+      "locator": "p. 675",
+      "firstSix": "Although recommendations for the pharmacologic treatment",
+      "sha256": "03c48792c6e15808b97f295757f98e5265387ddd680e4c68a4b3488dbf333587"
+    },
+    "question/mcq-20839e2fa3d29a84ad165fe3/option/1@5d47cb595300d8009ac2e703a2f97bc44f706621dc926bbb2bfe9036b4ac056e": {
+      "source": "Hazzard 8e",
+      "locator": "p. 676",
+      "firstSix": "Vestibular rehabilitation has been shown to",
+      "sha256": "6b41d3248b5eb3ad762b130ae9f18a97f0747f4f80cef7ed74092e3e8428b8f1"
+    },
+    "question/mcq-20839e2fa3d29a84ad165fe3/option/2@cdc7058275834ecfd03063197d96ca3a374e4afafa96cfc046ad4f43b39943be": {
+      "source": "Hazzard 8e",
+      "locator": "p. 673",
+      "firstSix": "Of note patients may voluntarily restrict",
+      "sha256": "22ab18ec3a89c6cc44312a5ab240999376870c0eedfc3434b65c26864e51ee64"
+    },
+    "question/mcq-20839e2fa3d29a84ad165fe3/option/3@9efe4242094db1da4e08388b79511c5077b7480c64ae971bac5478f5f21d1837": {
+      "source": "Hazzard 8e",
+      "locator": "p. 676",
+      "firstSix": "Surgery is reserved for a small",
+      "sha256": "661ec5eab06e4b02026fe2ce07e4021605ea2f3d5b2f45f4f8b537dc74eba377"
+    },
+    "question/mcq-20839e2fa3d29a84ad165fe3/trap@c0e34f7a092eebc0b108f27f76315f0a190e5b7851030890390c9613a2c617e8": {
+      "source": "Hazzard 8e",
+      "locator": "p. 675",
+      "firstSix": "Their prolonged use may compromise central",
+      "sha256": "7919037b0e48561028516e8c6a9649e09bb89241656bd393766481f3012f3c07"
     },
     "question/mcq-267d9e83001328d9cea1b4e3/opening@8d92c12f2a2a6f44972feb28a77f725fa768026ca0687eb456bc20e457507719": {
       "source": "Hazzard 8e",
@@ -139697,6 +139787,42 @@
       "sha256": "e2d7bd63b292270933e9dd54e6a7ae8f41efff769b7f2534772fda48c87913e5",
       "source": "Hazzard 8e"
     },
+    "question/mcq-4ed875aa9803e48894ece1ac/opening@70306c4d93be8052a2f269accc66da7d03b1ef46ba26effe1bfcf5fdade8c371": {
+      "source": "Hazzard 8e",
+      "locator": "p. 673",
+      "firstSix": "Lastly those with syncope during exertion",
+      "sha256": "f4de51518ce042edac1c5ab283ea7aabdfeda69737fa6caeba5a49ea60fbfa2c"
+    },
+    "question/mcq-4ed875aa9803e48894ece1ac/option/0@f901dc2f1f493e929b42fb1c591d5978b8eefbfa79f50d72067f6f294090ac30": {
+      "source": "Hazzard 8e",
+      "locator": "p. 673",
+      "firstSix": "Additionally those with evidence of conduction",
+      "sha256": "712577a1292aa2b9192c032b98d51eef24b423fa4a9d273b530f72bb999180fa"
+    },
+    "question/mcq-4ed875aa9803e48894ece1ac/option/1@ab84c1473d867372e7732d09bb1538b1f3af686554ae7e5ecff41778e19c1c61": {
+      "source": "Hazzard 8e",
+      "locator": "p. 673",
+      "firstSix": "Hence it is crucial to identify",
+      "sha256": "7348d3c5d08afb7a8b98d9f18a4f46afc8dd4ff83cb64428b642d06db6f8c6d9"
+    },
+    "question/mcq-4ed875aa9803e48894ece1ac/option/2@cdc1dfa48c7e3f712ba56419023dd2e87e593359e6bccaeab7c197e5cf47b385": {
+      "source": "Hazzard 8e",
+      "locator": "p. 673",
+      "firstSix": "On the other hand patients with",
+      "sha256": "ca31a5d134f5eb050aea97f0903e9489566a42abc8d21e06ada8de666023188a"
+    },
+    "question/mcq-4ed875aa9803e48894ece1ac/option/3@7dd386d680404c96db183e21c5d65ada9a813112efac2da25b4749ed8da43f23": {
+      "source": "Hazzard 8e",
+      "locator": "p. 673",
+      "firstSix": "Hence it is crucial to identify",
+      "sha256": "7348d3c5d08afb7a8b98d9f18a4f46afc8dd4ff83cb64428b642d06db6f8c6d9"
+    },
+    "question/mcq-4ed875aa9803e48894ece1ac/trap@e9bb718dd50b08d5114410c24eb1956dab0b0fdaf8746060c688ed15f7af749f": {
+      "source": "Hazzard 8e",
+      "locator": "p. 673",
+      "firstSix": "On the other hand patients with",
+      "sha256": "ca31a5d134f5eb050aea97f0903e9489566a42abc8d21e06ada8de666023188a"
+    },
     "question/mcq-50246b71cddff9305d3ab535/opening@25e769ef3c7799ec90e486193d32b18bb3580b85673c4697c87bdbed5e3dd241": {
       "source": "Hazzard 8e",
       "locator": "p. 1542",
@@ -139822,6 +139948,48 @@
       "locator": "p. 1123",
       "firstSix": "In addition findings obtained in older",
       "sha256": "b4fa7f6327af7cbd4592c9c8c387eb1ffa50b98ece6ccef375c0bf6a307adc4f"
+    },
+    "question/mcq-5665f19ec2278784b305111f/opening@596f1f9b11077cb77f220dd82dbdf3636075e872ecb8a02f461ea5c5c43ddb60": {
+      "source": "Hazzard 8e",
+      "locator": "p. 675",
+      "firstSix": "Separate glasses may be needed for",
+      "sha256": "4347a1fd441c83cb39fb5006a7b0e25448ea67ece7e1a1aed2842d8c929f39d5"
+    },
+    "question/mcq-5665f19ec2278784b305111f/opening@f2d25acb20eeb3fe4491b82f3f70e02c086f68217b97a0af37014a79c0a1f466": {
+      "source": "Hazzard 8e",
+      "locator": "p. 675",
+      "firstSix": "Visual correction with bifocal lenses can",
+      "sha256": "1c498f87d87e33231b51007cd81bf7b80fb345435764b83f6260a86d892172da"
+    },
+    "question/mcq-5665f19ec2278784b305111f/option/0@044ec6cb6e9b45284d397e635962365dadf1ec38b9da3cb511a7b4dc0718fe5a": {
+      "source": "Hazzard 8e",
+      "locator": "p. 675",
+      "firstSix": "Although recommendations for the pharmacologic treatment",
+      "sha256": "03c48792c6e15808b97f295757f98e5265387ddd680e4c68a4b3488dbf333587"
+    },
+    "question/mcq-5665f19ec2278784b305111f/option/1@a82311d52f1e27858bf5cea20723a287b84022b33782148f627dee0b951a4c9b": {
+      "source": "Hazzard 8e",
+      "locator": "p. 675",
+      "firstSix": "Separate glasses may be needed for",
+      "sha256": "4347a1fd441c83cb39fb5006a7b0e25448ea67ece7e1a1aed2842d8c929f39d5"
+    },
+    "question/mcq-5665f19ec2278784b305111f/option/2@a8dc2cbc2cc4cbd7a4c26e79770fd476459b00c03e72521e2b98ea8a3d4bfa0d": {
+      "source": "Hazzard 8e",
+      "locator": "p. 675",
+      "firstSix": "Neuroimaging and specialized vestibular testing should",
+      "sha256": "ec9e33f2ed3beb26626330cc7f193922914fa184d3d4e95fc748a43df27c9857"
+    },
+    "question/mcq-5665f19ec2278784b305111f/option/3@e43a81cb3d43191173cbda42a3216b094e9d717689027d79a568fcc75fd1d8c1": {
+      "source": "Hazzard 8e",
+      "locator": "p. 670",
+      "firstSix": "Vision provides important information on spatial",
+      "sha256": "2ef61aee6380141061933f84c918a1d7398e18d7acda85a40645180c57338151"
+    },
+    "question/mcq-5665f19ec2278784b305111f/trap@f64065d249bd0da4717591a0692a62ac6baaa3fed4ce00a3cd3bc142ad8322e9": {
+      "source": "Hazzard 8e",
+      "locator": "p. 675",
+      "firstSix": "Visual correction with bifocal lenses can",
+      "sha256": "1c498f87d87e33231b51007cd81bf7b80fb345435764b83f6260a86d892172da"
     },
     "question/mcq-59d0e70be4f74886dc33c5aa/opening@dfc0fe3e3323081d28a7d622f2afa8d506c744b778fe42c7615f47fb7475da80": {
       "source": "Hazzard 8e",
@@ -140243,6 +140411,78 @@
       "firstSix": "The management of sick days is",
       "sha256": "509f347fba3923ce43ac8848e501c0319539fc4fd177bb464e22f4fe8df10858"
     },
+    "question/mcq-6b3ebbeba3c2e74f5b081581/opening@3826eb749107fc4a35eb5ec6466f297855eb6e8890aced8ef18d80b2aa4546ab": {
+      "source": "Hazzard 8e",
+      "locator": "p. 672",
+      "firstSix": "The test is of most benefit",
+      "sha256": "b5652ec023a80255cdaeace465a0246fff26e21126f3314e9f5541bc13e73e05"
+    },
+    "question/mcq-6b3ebbeba3c2e74f5b081581/option/0@b18b25fd52849f35bacf0cd19ab2b53233e4900165f52c41ca674a7cbe715c9c": {
+      "source": "Hazzard 8e",
+      "locator": "p. 672",
+      "firstSix": "It should be done in patients",
+      "sha256": "5fd0ac3fe2126ad775fc53b5a96d28a09c72b15741d7c57e2a42b0bd05ca8b79"
+    },
+    "question/mcq-6b3ebbeba3c2e74f5b081581/option/1@bed13d91eac5d35c7177518625ec0231f91ac4555b5e228e70edfd35a3e5b960": {
+      "source": "Hazzard 8e",
+      "locator": "p. 672",
+      "firstSix": "The test is of most benefit",
+      "sha256": "b5652ec023a80255cdaeace465a0246fff26e21126f3314e9f5541bc13e73e05"
+    },
+    "question/mcq-6b3ebbeba3c2e74f5b081581/option/2@c9f8057f3f1741b3de23fe4bd2595f0d765c18f6f8e2895f3094af6f4686f277": {
+      "source": "Hazzard 8e",
+      "locator": "p. 672",
+      "firstSix": "Echocardiography echo should be performed in",
+      "sha256": "eeec6acd7495600c24dd1b5d2cb6cded54e73f61a9035485f999e8a73bde8841"
+    },
+    "question/mcq-6b3ebbeba3c2e74f5b081581/option/3@3b439021eb8236d5c456ffc77dfc6fe1f29540eb906dd03ac49e26935deb896e": {
+      "source": "Hazzard 8e",
+      "locator": "p. 672",
+      "firstSix": "Exercise stress testing is indicated in",
+      "sha256": "a5768673faaa0c806f41398c4e56215698effe5ba8b02284d3d7f0e0e3c5a54e"
+    },
+    "question/mcq-6b3ebbeba3c2e74f5b081581/trap@af1a0380c44533480aa28b4de833336dcf02603eed335dd37b6482e39c291197": {
+      "source": "Hazzard 8e",
+      "locator": "p. 672",
+      "firstSix": "Exercise stress testing is indicated in",
+      "sha256": "a5768673faaa0c806f41398c4e56215698effe5ba8b02284d3d7f0e0e3c5a54e"
+    },
+    "question/mcq-6bef22d3f54a4ab9a474346a/opening@2d4faad9c1252419f77ca4c44a9ca7b0be65bc781d3b25ddd52a605361e93429": {
+      "source": "Hazzard 8e",
+      "locator": "p. 670",
+      "firstSix": "Episodic dizziness less than 1 minute",
+      "sha256": "2c58ed2d27d6ec53b72588802ae95543de0e6f0c2a4ac85e5fe6bfd2a3def9c1"
+    },
+    "question/mcq-6bef22d3f54a4ab9a474346a/option/0@c781914d7d9bb9e9f65d2dde6cb30c8fc88e0533be0af995d5c93b8ef6f039a0": {
+      "source": "Hazzard 8e",
+      "locator": "p. 670",
+      "firstSix": "Episodic dizziness less than 1 minute",
+      "sha256": "2c58ed2d27d6ec53b72588802ae95543de0e6f0c2a4ac85e5fe6bfd2a3def9c1"
+    },
+    "question/mcq-6bef22d3f54a4ab9a474346a/option/1@83fffa461dc34c367ad4f95a58721743ec489ee505dc54f356de6faeed2b2fa2": {
+      "source": "Hazzard 8e",
+      "locator": "p. 670",
+      "firstSix": "Episodic dizziness less than 1 minute",
+      "sha256": "2c58ed2d27d6ec53b72588802ae95543de0e6f0c2a4ac85e5fe6bfd2a3def9c1"
+    },
+    "question/mcq-6bef22d3f54a4ab9a474346a/option/2@81b09275fa42b41fa6f6d5b17f6b54e4f920c4a4243eae46f96fd57b38284840": {
+      "source": "Hazzard 8e",
+      "locator": "p. 673",
+      "firstSix": "In the cranial nerve examination one",
+      "sha256": "42f92eeb295d704406f52f9c2628713e31d113b2149b83c5c92c58db6b1091e5"
+    },
+    "question/mcq-6bef22d3f54a4ab9a474346a/option/3@54df174c6cecea2fd63a310a7f3eedcddb1cc9779f4502b2f24e103a82b6b5d2": {
+      "source": "Hazzard 8e",
+      "locator": "p. 670",
+      "firstSix": "Acute labyrinthitis and vestibular neuronitis commonly",
+      "sha256": "e35fe6d4e4158acd5ce3c84c4979a85941f2bef5dc8c4db7b9b18b3d5e845305"
+    },
+    "question/mcq-6bef22d3f54a4ab9a474346a/trap@9180f0445a80490527b64f2cf039f43ba5f97c89ea61f60f299c0a1c483b5561": {
+      "source": "Hazzard 8e",
+      "locator": "p. 670",
+      "firstSix": "Episodic dizziness less than 1 minute",
+      "sha256": "2c58ed2d27d6ec53b72588802ae95543de0e6f0c2a4ac85e5fe6bfd2a3def9c1"
+    },
     "question/mcq-6c7845ea73ff2d69476b28cb/opening@9f9fdfd6fbf0f41346c14bfd251691cbb437fcd2c9ddfadd89b5ddb41d2b301d": {
       "source": "Hazzard 8e",
       "locator": "p. 859",
@@ -140399,6 +140639,84 @@
       "locator": "p. 1120",
       "firstSix": "It can mimic an intracardiac tumor",
       "sha256": "a3dee97f570014bffe59ef83c5d31a72d21dc44b3f3a2fbc1a8824642f986fd7"
+    },
+    "question/mcq-75c8be16d00f3004903179ec/opening@20df8a74e57d762d2d6b32478b0effe4d30aa0d2d86a30c3d6b6d6142e8ebf53": {
+      "source": "Hazzard 8e",
+      "locator": "p. 672",
+      "firstSix": "Given their higher diagnostic yield ILRs",
+      "sha256": "f1f47b7c114f09e4676ef1250fb47fef8569229a30381e0f5deb86bc8b7cb9d7"
+    },
+    "question/mcq-75c8be16d00f3004903179ec/option/0@7caab7bae2986fcd1bff7612c72d9012a65f80432336f973dbf6117b3fc0ebb5": {
+      "source": "Hazzard 8e",
+      "locator": "p. 671",
+      "firstSix": "Cardiac Syncope The gold standard for",
+      "sha256": "b691827be84d576b7ab1918c3247a7cf223428ad78d0d1c0c83952503609c803"
+    },
+    "question/mcq-75c8be16d00f3004903179ec/option/1@584e69dd1cc16feaafd5d33c058975c76b48cdc79a77e5af9328bfaf8735a544": {
+      "source": "Hazzard 8e",
+      "locator": "p. 672",
+      "firstSix": "1 to 2 in unselected populations",
+      "sha256": "0190b107fe3f29fab2e66ce6c2546274683e2a86770bdd493cf8a6b2ea4a53e5"
+    },
+    "question/mcq-75c8be16d00f3004903179ec/option/2@6b96a0c8774e05281cafbd6637a5686c547968cd6a22bac45fd67e199dfa4d17": {
+      "source": "Hazzard 8e",
+      "locator": "p. 672",
+      "firstSix": "Neurologic imaging studies have been found",
+      "sha256": "049e10e1d3a845df005de69ff5b4b07000ca7bc367f6a2a6d610fbaeffaf6983"
+    },
+    "question/mcq-75c8be16d00f3004903179ec/option/3@860532d93541e6b4afa8d38f9f27929da469c84529eeb51a1058a7715a178c9f": {
+      "source": "Hazzard 8e",
+      "locator": "p. 672",
+      "firstSix": "The American Academy of Neurology discourages",
+      "sha256": "4afc6907edbf01e4b3c72c5e559d051fc814c5c073a6b284518641202f40bbf8"
+    },
+    "question/mcq-75c8be16d00f3004903179ec/trap@fc769b59268144a7ac66d3002683d797e827bec89ca9ed32d62c88c7c1e00b01": {
+      "source": "Hazzard 8e",
+      "locator": "p. 672",
+      "firstSix": "1 to 2 in unselected populations",
+      "sha256": "0190b107fe3f29fab2e66ce6c2546274683e2a86770bdd493cf8a6b2ea4a53e5"
+    },
+    "question/mcq-75f28438c86e57d80296d055/opening@2f3284e9bde7b0ec462d1ef9460cf1de6300f33541b671d3a75b57a69c7a791f": {
+      "source": "Hazzard 8e",
+      "locator": "p. 667",
+      "firstSix": "Orthostatic hypotension Orthostatic hypotension OH is",
+      "sha256": "5db9db534a17d72b86a206b04a8f6d1195d100cc6bc4d24ab456faa09dd3b26e"
+    },
+    "question/mcq-75f28438c86e57d80296d055/opening@9f2b0a88a1c643d05b30f6d83ae2b2cf8d88b17d9329130d7c6dc1d06f42c65f": {
+      "source": "Hazzard 8e",
+      "locator": "p. 672",
+      "firstSix": "Neurologic imaging studies have been found",
+      "sha256": "049e10e1d3a845df005de69ff5b4b07000ca7bc367f6a2a6d610fbaeffaf6983"
+    },
+    "question/mcq-75f28438c86e57d80296d055/option/0@8bac67705417cda90599d7431e6b1048d56a6e5310e50b898f2a7974a5b8eb6e": {
+      "source": "Hazzard 8e",
+      "locator": "p. 672",
+      "firstSix": "Neurologic imaging studies have been found",
+      "sha256": "049e10e1d3a845df005de69ff5b4b07000ca7bc367f6a2a6d610fbaeffaf6983"
+    },
+    "question/mcq-75f28438c86e57d80296d055/option/1@952f2612079a732b5d7cbf146c47042afe5794176f973ccdeace6410f906cbb6": {
+      "source": "Hazzard 8e",
+      "locator": "p. 672",
+      "firstSix": "The American Academy of Neurology discourages",
+      "sha256": "4afc6907edbf01e4b3c72c5e559d051fc814c5c073a6b284518641202f40bbf8"
+    },
+    "question/mcq-75f28438c86e57d80296d055/option/2@993e901d5cf63a7b1cc0a8c3c0017e48ae101f687ae6a8baedb80ae2cfead0c5": {
+      "source": "Hazzard 8e",
+      "locator": "p. 674",
+      "firstSix": "Neuroimaging is needed when a stroke",
+      "sha256": "c541dc0ad376d4f55ab80e66bfcc2411c7766364d0d122d47d82bef50963c38d"
+    },
+    "question/mcq-75f28438c86e57d80296d055/option/3@f18a098d7813ab2dc33c58839f6d89f2ffce6e98818ce503f98e7e30bd289fbf": {
+      "source": "Hazzard 8e",
+      "locator": "p. 672",
+      "firstSix": "The American Academy of Neurology discourages",
+      "sha256": "4afc6907edbf01e4b3c72c5e559d051fc814c5c073a6b284518641202f40bbf8"
+    },
+    "question/mcq-75f28438c86e57d80296d055/trap@d6f5b539b8017b37fc9603e5444f5d7ab7ccddffe359be662c62e36bb28cbae5": {
+      "source": "Hazzard 8e",
+      "locator": "p. 672",
+      "firstSix": "Neurologic imaging studies have been found",
+      "sha256": "049e10e1d3a845df005de69ff5b4b07000ca7bc367f6a2a6d610fbaeffaf6983"
     },
     "question/mcq-771c3d6283dd55b569c9130b/opening@0e0c68fd100f1669b9f2edcceeb9f342597503f4a45213a61564924d6ffe18a2": {
       "source": "Hazzard 8e",
@@ -141123,6 +141441,48 @@
       "firstSix": "The patient's medication list should be",
       "sha256": "6835d87dcecedd16732edce71bd16674d45aa6d84e5bf9c559cd3e94e6be0643"
     },
+    "question/mcq-a004bb53ecc5fa41abc8dffb/opening@9bcf36078e97b8fa8662e4e328afe4058b99ba9405a3993ff13a240a944d960b": {
+      "source": "Hazzard 8e",
+      "locator": "p. 674",
+      "firstSix": "Neuroimaging is needed when a stroke",
+      "sha256": "c541dc0ad376d4f55ab80e66bfcc2411c7766364d0d122d47d82bef50963c38d"
+    },
+    "question/mcq-a004bb53ecc5fa41abc8dffb/opening@bd0aae464d6fc100932aa9bec7f777cf786308bb90720009b34e8e3ebcb8196c": {
+      "source": "Hazzard 8e",
+      "locator": "p. 673",
+      "firstSix": "The absence of a corneal reflex",
+      "sha256": "084f768eef80d60f802ce7d97131b29b1a9e394a362c60e2559372a1fd9bb0c9"
+    },
+    "question/mcq-a004bb53ecc5fa41abc8dffb/option/0@51689b8da663aee97ba84a112eda43754eb7bd4783fdd3ffa65d843e150b863a": {
+      "source": "Hazzard 8e",
+      "locator": "p. 676",
+      "firstSix": "Patients diagnosed with BPPV can be",
+      "sha256": "c926aefddedf78c363938ec3e5abe79c658680b7cd25e47923e53d23626e4d70"
+    },
+    "question/mcq-a004bb53ecc5fa41abc8dffb/option/1@277bd5978d5dce0d9ef91fe1013a413270b960be02e9e271b37f320cb7d02afd": {
+      "source": "Hazzard 8e",
+      "locator": "p. 674",
+      "firstSix": "However one must keep in mind",
+      "sha256": "6f57036188b847efb31c5833f7d374f45ee855c5c288b1599b1a137d22edab8c"
+    },
+    "question/mcq-a004bb53ecc5fa41abc8dffb/option/2@3ed828e08aa9e31070d09d31e7516a2c6a07db73786d5fe93dfad4db4ed3722b": {
+      "source": "Hazzard 8e",
+      "locator": "p. 674",
+      "firstSix": "Baseline laboratory tests including hematocrit hemoglobin",
+      "sha256": "3f72e31c35211b744b67f33e9d2997d08dbb7a2ada9eb0232e79e473abf1efe2"
+    },
+    "question/mcq-a004bb53ecc5fa41abc8dffb/option/3@5bc05f7eec2ef0e44bacdda665d6dd4e6542e53d7932f3297e7442cc8c35cb06": {
+      "source": "Hazzard 8e",
+      "locator": "p. 674",
+      "firstSix": "Neuroimaging is needed when a stroke",
+      "sha256": "c541dc0ad376d4f55ab80e66bfcc2411c7766364d0d122d47d82bef50963c38d"
+    },
+    "question/mcq-a004bb53ecc5fa41abc8dffb/trap@d294e1c6086a78f5dfaacdc5bda124e17b2ee2cf9021e8abea839809451f6854": {
+      "source": "Hazzard 8e",
+      "locator": "p. 674",
+      "firstSix": "Neuroimaging is needed when a stroke",
+      "sha256": "c541dc0ad376d4f55ab80e66bfcc2411c7766364d0d122d47d82bef50963c38d"
+    },
     "question/mcq-a23a3c6491d89e038533ec82/opening@9a917a0746ade5a065cbea3701159b175979242b1423b9c2749165a129522af2": {
       "source": "Hazzard 8e",
       "locator": "p. 1533",
@@ -141200,6 +141560,48 @@
       "locator": "p. 860",
       "firstSix": "The decrease in arterial oxygen partial",
       "sha256": "70ce6026b1c50e366ddf926f7f3d0161fdd8e5a57e84de2e3235d21b00be7015"
+    },
+    "question/mcq-a4cc116ceb8123bbd04a49a4/opening@25ad4943383e27ed2750f87101f47d11daed724caa171b129673fdb27798a97d": {
+      "source": "Hazzard 8e",
+      "locator": "p. 667",
+      "firstSix": "Orthostatic hypotension Orthostatic hypotension OH is",
+      "sha256": "5db9db534a17d72b86a206b04a8f6d1195d100cc6bc4d24ab456faa09dd3b26e"
+    },
+    "question/mcq-a4cc116ceb8123bbd04a49a4/opening@afff187e5521487d9bab96e2fc7ef1ee60fded6309991c46b1108145c0d417e0": {
+      "source": "Hazzard 8e",
+      "locator": "p. 667",
+      "firstSix": "Orthostatic hypotension Orthostatic hypotension OH is",
+      "sha256": "5db9db534a17d72b86a206b04a8f6d1195d100cc6bc4d24ab456faa09dd3b26e"
+    },
+    "question/mcq-a4cc116ceb8123bbd04a49a4/option/0@94facdb267e0ab2e8decafbf1ae7a156b147fcc8adcf2af48804888433c6462f": {
+      "source": "Hazzard 8e",
+      "locator": "p. 667",
+      "firstSix": "Orthostatic hypotension Orthostatic hypotension OH is",
+      "sha256": "5db9db534a17d72b86a206b04a8f6d1195d100cc6bc4d24ab456faa09dd3b26e"
+    },
+    "question/mcq-a4cc116ceb8123bbd04a49a4/option/1@c9004af5b4b7b89acae5d607752b7c4b56e23f1648ac6970ff707410a70a531c": {
+      "source": "Hazzard 8e",
+      "locator": "p. 667",
+      "firstSix": "Orthostatic hypotension Orthostatic hypotension OH is",
+      "sha256": "5db9db534a17d72b86a206b04a8f6d1195d100cc6bc4d24ab456faa09dd3b26e"
+    },
+    "question/mcq-a4cc116ceb8123bbd04a49a4/option/2@5092d535bc70cee17d0182f1482c44188c42077d0290e510e916957531ddfeff": {
+      "source": "Hazzard 8e",
+      "locator": "p. 668",
+      "firstSix": "Of note in the older adult",
+      "sha256": "ef80709a4f41ce1278ae0c922e4fc6044fc68e8c3580ccccac4a3e605ff1aa89"
+    },
+    "question/mcq-a4cc116ceb8123bbd04a49a4/option/3@811519d5f14042d16a203d003ac3f9d35b9bfb0f1c6aa09a5ef0c4ab67d03a8d": {
+      "source": "Hazzard 8e",
+      "locator": "p. 667",
+      "firstSix": "Orthostatic hypotension Orthostatic hypotension OH is",
+      "sha256": "5db9db534a17d72b86a206b04a8f6d1195d100cc6bc4d24ab456faa09dd3b26e"
+    },
+    "question/mcq-a4cc116ceb8123bbd04a49a4/trap@d1c9926592c4bd58632af68212c0b2f5444f6f837db6bc647001fa54283160b8": {
+      "source": "Hazzard 8e",
+      "locator": "p. 667",
+      "firstSix": "Orthostatic hypotension Orthostatic hypotension OH is",
+      "sha256": "5db9db534a17d72b86a206b04a8f6d1195d100cc6bc4d24ab456faa09dd3b26e"
     },
     "question/mcq-aa51ba345500233c2f275f11/opening@d6161121bf5a820324284c619a579cfadf7523e17015be58ac4104573cfe43b1": {
       "source": "Hazzard 8e",
@@ -141506,6 +141908,42 @@
       "locator": "section: ASSESSMENT OF MALIGNANCY RISK",
       "firstSix": "However it suggests no definite cutoff",
       "sha256": "16df896f3a1592a697263e152328e870027d08044a23e8c7c776073ca6d7ba1a"
+    },
+    "question/mcq-b33942c39cfd201e4a9ecf3d/opening@12ddc38a34c2d03d5288d8781d13648926a34655abd0e1e3ff982c19d12893fa": {
+      "source": "Hazzard 8e",
+      "locator": "p. 675",
+      "firstSix": "Pharmacologic treatment for severe forms of",
+      "sha256": "d23fce90b0ab72587d861e20ed1f7327b4f4572ba3a93586cc9c956877d59e24"
+    },
+    "question/mcq-b33942c39cfd201e4a9ecf3d/option/0@fb2dffd0610e23aa7f5d57cde574b3832545bca80e542cddd87767997a0e3a7a": {
+      "source": "Hazzard 8e",
+      "locator": "p. 675",
+      "firstSix": "Pharmacologic treatment for severe forms of",
+      "sha256": "d23fce90b0ab72587d861e20ed1f7327b4f4572ba3a93586cc9c956877d59e24"
+    },
+    "question/mcq-b33942c39cfd201e4a9ecf3d/option/1@c8c9646530c8e81e98082b136ccfe508dc04b76443e05af1f6474449d8d7ed31": {
+      "source": "Hazzard 8e",
+      "locator": "p. 675",
+      "firstSix": "Pharmacologic treatment for severe forms of",
+      "sha256": "d23fce90b0ab72587d861e20ed1f7327b4f4572ba3a93586cc9c956877d59e24"
+    },
+    "question/mcq-b33942c39cfd201e4a9ecf3d/option/2@a55e7909177c496a7acc7bb9d2ea89ded86e41be092c8213fe59fb97fcb7fd98": {
+      "source": "Hazzard 8e",
+      "locator": "p. 675",
+      "firstSix": "Pharmacologic treatment for severe forms of",
+      "sha256": "d23fce90b0ab72587d861e20ed1f7327b4f4572ba3a93586cc9c956877d59e24"
+    },
+    "question/mcq-b33942c39cfd201e4a9ecf3d/option/3@29dd803e8e81e9cad4aa717a0e2596fb909031b28851ada909153629ea41b531": {
+      "source": "Hazzard 8e",
+      "locator": "p. 675",
+      "firstSix": "Pharmacologic treatment for severe forms of",
+      "sha256": "d23fce90b0ab72587d861e20ed1f7327b4f4572ba3a93586cc9c956877d59e24"
+    },
+    "question/mcq-b33942c39cfd201e4a9ecf3d/trap@b627b0eeb079552368a412bc2206097884fd956bb0320486e495b454ca34b60f": {
+      "source": "Hazzard 8e",
+      "locator": "p. 675",
+      "firstSix": "Pharmacologic treatment for severe forms of",
+      "sha256": "d23fce90b0ab72587d861e20ed1f7327b4f4572ba3a93586cc9c956877d59e24"
     },
     "question/mcq-b3e55e85457988c54a88cd7a/opening@20069cf3bcd41247e8aded8d174cd2497cd9523d38a5bdeb65beaf0a7abad33b": {
       "source": "Hazzard 8e",
@@ -142227,6 +142665,48 @@
       "firstSix": "When a decision is made to",
       "sha256": "de81bde2a6529ce1e4b127e4cf57763fdb2228870e278eb0ad69766ae1be1a01"
     },
+    "question/mcq-d76cf28e800078e59bdc4582/opening@343f0299deb76aa442732852d13a216e2a1396bf78926f6500e0f979887b870f": {
+      "source": "Hazzard 8e",
+      "locator": "p. 674",
+      "firstSix": "Magnetic resonance imaging MRI is preferred",
+      "sha256": "e101046c01fec7b31402779470e2b03440230c3de361d0e956e29b6f17cb37f6"
+    },
+    "question/mcq-d76cf28e800078e59bdc4582/opening@47894008464d53c5b17799915783b39814a9fcb602bb389b905fc83c6b3970cc": {
+      "source": "Hazzard 8e",
+      "locator": "p. 673",
+      "firstSix": "In central lesions nystagmus is vertical",
+      "sha256": "b04d24e1244b598537f8e37d5e14834f9e797dac5956458d4e6387f59f9ebc52"
+    },
+    "question/mcq-d76cf28e800078e59bdc4582/option/0@b3befa8504f67eeff1af9e403444b2cb453eecf6502f96d4e6f6a56d0ecc4de7": {
+      "source": "Hazzard 8e",
+      "locator": "p. 674",
+      "firstSix": "Magnetic resonance imaging MRI is preferred",
+      "sha256": "e101046c01fec7b31402779470e2b03440230c3de361d0e956e29b6f17cb37f6"
+    },
+    "question/mcq-d76cf28e800078e59bdc4582/option/1@8384b5a7bb866cc01f7d8de014edddeb5f4c30e7975bd5727514fd42617d9380": {
+      "source": "Hazzard 8e",
+      "locator": "p. 674",
+      "firstSix": "Furthermore in patients with a suspicion",
+      "sha256": "21797d5791c8fb1e6ba76b54cf2ad810a444f9a400d7b3744acb78ea4752bab9"
+    },
+    "question/mcq-d76cf28e800078e59bdc4582/option/2@3d15523e20033708a0a073c647cda8414df7719d2d61982b9016b08f7477fb52": {
+      "source": "Hazzard 8e",
+      "locator": "p. 673",
+      "firstSix": "In peripheral lesions nystagmus is horizontal",
+      "sha256": "cf0fc244bfa97e4aee597381a10a2021c2327b9ddac97097d03813ce0955afc2"
+    },
+    "question/mcq-d76cf28e800078e59bdc4582/option/3@bb15c8b43f689ffec33bfabc752c0b0729e14431b48cd9e0ab61e215469a1698": {
+      "source": "Hazzard 8e",
+      "locator": "p. 674",
+      "firstSix": "Magnetic resonance imaging MRI is preferred",
+      "sha256": "e101046c01fec7b31402779470e2b03440230c3de361d0e956e29b6f17cb37f6"
+    },
+    "question/mcq-d76cf28e800078e59bdc4582/trap@abc6a6bb18dad037ee47a16797ae114f4ba5d3f120f2d98117a147269125e71d": {
+      "source": "Hazzard 8e",
+      "locator": "p. 674",
+      "firstSix": "Magnetic resonance imaging MRI is preferred",
+      "sha256": "e101046c01fec7b31402779470e2b03440230c3de361d0e956e29b6f17cb37f6"
+    },
     "question/mcq-e0bf606631d39d978d9c5c9e/opening@385041f7555b80adc11b0e3dc212aeb437c53269a6f6916e49b1f1bf438c3ea5": {
       "source": "Hazzard 8e",
       "locator": "p. 1123",
@@ -142316,6 +142796,56 @@
       "locator": "section: ASSESSMENT OF MALIGNANCY RISK",
       "firstSix": "If lesions grow below this threshold",
       "sha256": "5a0650cd1fbaf66895f6522b6448fb9ea488ef9e0bc1b316e8b4594118ecc399"
+    },
+    "question/mcq-e61cedf5679356db72709f29/opening@4f57664a2a23698a863faa73e9cc06bb4cf2044aeb755ef2c3c63f5036a37ceb": {
+      "source": "Hazzard 8e",
+      "locator": "p. 676",
+      "firstSix": "Patients diagnosed with BPPV can be",
+      "sha256": "c926aefddedf78c363938ec3e5abe79c658680b7cd25e47923e53d23626e4d70"
+    },
+    "question/mcq-e61cedf5679356db72709f29/opening@c80e6cd46e106efcc52208f5cef87d08f6dd7473802332ad4d5658b8d6a16f28": {
+      "source": "Hazzard 8e",
+      "locator": "p. 673",
+      "firstSix": "The diagnostic criteria for BPPV are",
+      "sha256": "3fc10b189fcd1a46bd8e839d77a919a693f4e40e5486daeafd90c8cd45a26339",
+      "continues": true
+    },
+    "question/mcq-e61cedf5679356db72709f29/option/0@ffad6f940b0d92eaf3babcd308dc081785c567325dab7dcb14bd671916b01dab": {
+      "source": "Hazzard 8e",
+      "locator": "p. 673",
+      "firstSix": "The diagnostic criteria for BPPV are",
+      "sha256": "3fc10b189fcd1a46bd8e839d77a919a693f4e40e5486daeafd90c8cd45a26339",
+      "continues": true
+    },
+    "question/mcq-e61cedf5679356db72709f29/option/1@4ee62a3c4798013095bb864284fe50202b2b457a69e2d861c30e0224e9c34dd9": {
+      "source": "Hazzard 8e",
+      "locator": "p. 675",
+      "firstSix": "Although recommendations for the pharmacologic treatment",
+      "sha256": "03c48792c6e15808b97f295757f98e5265387ddd680e4c68a4b3488dbf333587"
+    },
+    "question/mcq-e61cedf5679356db72709f29/option/1@a727e5f79cce1abc5320893a9749e18e2714076958828d6362cb8d470d6b2d2e": {
+      "source": "Hazzard 8e",
+      "locator": "p. 675",
+      "firstSix": "Their prolonged use may compromise central",
+      "sha256": "7919037b0e48561028516e8c6a9649e09bb89241656bd393766481f3012f3c07"
+    },
+    "question/mcq-e61cedf5679356db72709f29/option/2@9dc837363e58c2443e033993dbd3728af64b390ea69fb8a44927294d1aa74f33": {
+      "source": "Hazzard 8e",
+      "locator": "p. 675",
+      "firstSix": "Neuroimaging and specialized vestibular testing should",
+      "sha256": "ec9e33f2ed3beb26626330cc7f193922914fa184d3d4e95fc748a43df27c9857"
+    },
+    "question/mcq-e61cedf5679356db72709f29/option/3@633445e90958c3ff08ca9ed7b6b7a509ebf01cbc99742fa8ecfd2da3ab4770f4": {
+      "source": "Hazzard 8e",
+      "locator": "p. 676",
+      "firstSix": "Improvement is usually seen after 6",
+      "sha256": "997d69b3efa343ac5a59eec2712df6366802c46ce6a9e319df8f0ca33992e07a"
+    },
+    "question/mcq-e61cedf5679356db72709f29/trap@de5580dbf74b0392fb4f861d4630b350a2bd51892a3435aabadfe3a4faff24ad": {
+      "source": "Hazzard 8e",
+      "locator": "p. 675",
+      "firstSix": "Although recommendations for the pharmacologic treatment",
+      "sha256": "03c48792c6e15808b97f295757f98e5265387ddd680e4c68a4b3488dbf333587"
     },
     "question/mcq-e86d5e8ed80323a6edb5e6c6/option/0@8883aed4088e4ace9f7edbf05fb070d2be8cd755e80a9cfef80405a3778839c6": {
       "firstSix": "When testing strength the examiner should",
@@ -142491,6 +143021,48 @@
       "firstSix": "Several reports suggest that postoperative cognitive",
       "sha256": "ba3cd4386956b6b18f9939dadd593c97ab4c041b16f0efa12a22baadb51a98e6"
     },
+    "question/mcq-ef261a098f8672c64662342c/opening@529cfe92d80f8a51e860d0deb7425567c1f1eae57a4ee6f61cc59f6a026c4228": {
+      "source": "Hazzard 8e",
+      "locator": "p. 667",
+      "firstSix": "Orthostatic hypotension Orthostatic hypotension OH is",
+      "sha256": "5db9db534a17d72b86a206b04a8f6d1195d100cc6bc4d24ab456faa09dd3b26e"
+    },
+    "question/mcq-ef261a098f8672c64662342c/opening@efeb7a242284ec579012675957f9840da122a1b86f5e82eb37391eb6c8d5ec78": {
+      "source": "Hazzard 8e",
+      "locator": "p. 675",
+      "firstSix": "For OH any offending medication should",
+      "sha256": "d8963d1ef437b755dca5964bedaef884537b1e7666a4708947a8b22d15ed93b3"
+    },
+    "question/mcq-ef261a098f8672c64662342c/option/0@b22019b68e1f3b13f1f50fc0acb533770ad609b893a21c81938e211afa2241de": {
+      "source": "Hazzard 8e",
+      "locator": "p. 675",
+      "firstSix": "The treatment of OH and postprandial",
+      "sha256": "4022bc42bcea1cc8f5fad4d8da958c7934bcc06476edca7c5ad42469da2266dd"
+    },
+    "question/mcq-ef261a098f8672c64662342c/option/1@12e67d15287cff432acbd998ef0367392067faa72aa807bf914b2f4e1230119a": {
+      "source": "Hazzard 8e",
+      "locator": "p. 675",
+      "firstSix": "Pharmacologic treatment for severe forms of",
+      "sha256": "d23fce90b0ab72587d861e20ed1f7327b4f4572ba3a93586cc9c956877d59e24"
+    },
+    "question/mcq-ef261a098f8672c64662342c/option/2@f3fd5019d99be1ed76b77d3e0f6e30733c1a391c570f505ccaf18f6c8b36b8e8": {
+      "source": "Hazzard 8e",
+      "locator": "p. 668",
+      "firstSix": "Since older adults are effectively partially",
+      "sha256": "b6581ff46d77299e2ab881707b4a0c918f3f81f4056e8ae1a4b44370f8ba8695"
+    },
+    "question/mcq-ef261a098f8672c64662342c/option/3@c7f774ccdd3f23da31b552044c0cf4d64e8e7365299990c461f71ead6a038709": {
+      "source": "Hazzard 8e",
+      "locator": "p. 668",
+      "firstSix": "OH is also a common clinical",
+      "sha256": "647dda985f562ae33d17494d51ed2f276a3fc0f7c3d8b8ab208d7873fc045ad3"
+    },
+    "question/mcq-ef261a098f8672c64662342c/trap@1932c3f18010e0e79697a79cd2874c919ed27a7cde9d8410465a7ef4e37f6850": {
+      "source": "Hazzard 8e",
+      "locator": "p. 668",
+      "firstSix": "OH is also a common clinical",
+      "sha256": "647dda985f562ae33d17494d51ed2f276a3fc0f7c3d8b8ab208d7873fc045ad3"
+    },
     "question/mcq-ef884497cc02bdaa1dd83018/opening@508e27341ede87a79cb2cbe8c57f730807debef09655c3a37af3458bd94f8f42": {
       "source": "Hazzard 8e",
       "locator": "p. 861",
@@ -142538,6 +143110,48 @@
       "locator": "p. 861",
       "firstSix": "There is some evidence that the",
       "sha256": "e7eeb0e2faec060146a63b66ab16c895b0bef24de79adbf4aa70c33f1db02900"
+    },
+    "question/mcq-efd34e20581ebe483aa30e76/opening@17a9f7caca43bd28280e88f6c76f9d6f3a0e2761a2829805bbebc9bcbfa0bc28": {
+      "source": "Hazzard 8e",
+      "locator": "p. 674",
+      "firstSix": "An audiogram will reveal sensorineural loss",
+      "sha256": "35234c25f910246d86c3a99cc89817379ad85482f67dc95bf2d326edc8d83528"
+    },
+    "question/mcq-efd34e20581ebe483aa30e76/opening@53e17c3cdac967792d1987927a9e53cd1cb15dbb86e9ca82293aa6789285ab9d": {
+      "source": "Hazzard 8e",
+      "locator": "p. 670",
+      "firstSix": "Episodic dizziness less than 1 minute",
+      "sha256": "2c58ed2d27d6ec53b72588802ae95543de0e6f0c2a4ac85e5fe6bfd2a3def9c1"
+    },
+    "question/mcq-efd34e20581ebe483aa30e76/option/0@70ac2c657f55f5a0ddeb4a8d33e86d29004be3b2ed511b5f2e11d23ad98a0732": {
+      "source": "Hazzard 8e",
+      "locator": "p. 674",
+      "firstSix": "An audiogram will reveal sensorineural loss",
+      "sha256": "35234c25f910246d86c3a99cc89817379ad85482f67dc95bf2d326edc8d83528"
+    },
+    "question/mcq-efd34e20581ebe483aa30e76/option/1@7406f12dfeb4bfa1ef187b321ed6ad440689676b620306626840a824e4847374": {
+      "source": "Hazzard 8e",
+      "locator": "p. 670",
+      "firstSix": "Episodic dizziness less than 1 minute",
+      "sha256": "2c58ed2d27d6ec53b72588802ae95543de0e6f0c2a4ac85e5fe6bfd2a3def9c1"
+    },
+    "question/mcq-efd34e20581ebe483aa30e76/option/2@2fb7cdac96d67a007b7cb07f177a7c53c247f44350f46579053fc14fab3ada03": {
+      "source": "Hazzard 8e",
+      "locator": "p. 674",
+      "firstSix": "An audiogram will reveal sensorineural loss",
+      "sha256": "35234c25f910246d86c3a99cc89817379ad85482f67dc95bf2d326edc8d83528"
+    },
+    "question/mcq-efd34e20581ebe483aa30e76/option/3@6ea9c7f5fb077c158c7b2028b4da69131b12ecf7be145a07859774a434ec8955": {
+      "source": "Hazzard 8e",
+      "locator": "p. 674",
+      "firstSix": "An audiogram will reveal sensorineural loss",
+      "sha256": "35234c25f910246d86c3a99cc89817379ad85482f67dc95bf2d326edc8d83528"
+    },
+    "question/mcq-efd34e20581ebe483aa30e76/trap@29084380650b3fdda996022da48433b3f6a838db35dc9e6440397277cd02066c": {
+      "source": "Hazzard 8e",
+      "locator": "p. 674",
+      "firstSix": "An audiogram will reveal sensorineural loss",
+      "sha256": "35234c25f910246d86c3a99cc89817379ad85482f67dc95bf2d326edc8d83528"
     },
     "question/mcq-f0a79e1322b74e2dd2825e3d/opening@0f0893b174d09d9fafc569185ad07ca2dd6402dcacf74cceade9e65ae060a3ec": {
       "source": "Hazzard 8e",
@@ -142772,6 +143386,84 @@
       "locator": "p. 143",
       "firstSix": "Isolated abducens palsies may be a",
       "sha256": "28a839809e0203f8d7b978abb486d9289e38aa503ca67c3f86241eb89f46e6af"
+    },
+    "question/mcq-f8f97fba3bb65c5823b4e2d9/opening@3c76e76b769bb209c2b50d175bbe800f81da23d5a090611a09e37cf70ff42c1d": {
+      "source": "Hazzard 8e",
+      "locator": "p. 669",
+      "firstSix": "CSH is objectively defined as asystole",
+      "sha256": "d3a82550703d4635bfd695baa903ad378b770da48df1157b517c00ce9836ae68"
+    },
+    "question/mcq-f8f97fba3bb65c5823b4e2d9/opening@6a1ac4f954e38f580bfae2ff531597b90ae2a5e0a58452ef9ade65233785dcaa": {
+      "source": "Hazzard 8e",
+      "locator": "p. 675",
+      "firstSix": "For patients with symptomatic cardioinhibitory CSS",
+      "sha256": "b68c5872692c95bbb4fab8e8c803f59285d1839c3bf79586554b5f82607bc1ed"
+    },
+    "question/mcq-f8f97fba3bb65c5823b4e2d9/option/0@88208574c50e95dbfc69b0f95bfac46aff9f8dc9be67fe7b0cabbee7caf312b6": {
+      "source": "Hazzard 8e",
+      "locator": "p. 675",
+      "firstSix": "For vasodepressor CSS a recent small",
+      "sha256": "bc53631d4a834a8ad14705b32d560aff8316d9b40c023100ff96caab2c60e1c7"
+    },
+    "question/mcq-f8f97fba3bb65c5823b4e2d9/option/1@cc31e083804e2d9656181f601050877fc5b302d8689316739d275d487193c388": {
+      "source": "Hazzard 8e",
+      "locator": "p. 675",
+      "firstSix": "Surgical denervation of the carotid sinus",
+      "sha256": "d45e1f33d05bd9f174453be93406abbabf6045a67d0f433be4b1e995f7de952e"
+    },
+    "question/mcq-f8f97fba3bb65c5823b4e2d9/option/2@9d1d14287608ef4a9df8ae8a827a6a7741d575b4192430e83a20c7d39f16d4bf": {
+      "source": "Hazzard 8e",
+      "locator": "p. 675",
+      "firstSix": "For patients with symptomatic cardioinhibitory CSS",
+      "sha256": "b68c5872692c95bbb4fab8e8c803f59285d1839c3bf79586554b5f82607bc1ed"
+    },
+    "question/mcq-f8f97fba3bb65c5823b4e2d9/option/3@c11f32a40221504cb7bdf6ff44d37f0d6a24baf28b81b0c86fddcc6d8b6307fe": {
+      "source": "Hazzard 8e",
+      "locator": "p. 675",
+      "firstSix": "For patients with symptomatic cardioinhibitory CSS",
+      "sha256": "b68c5872692c95bbb4fab8e8c803f59285d1839c3bf79586554b5f82607bc1ed"
+    },
+    "question/mcq-f8f97fba3bb65c5823b4e2d9/trap@752dec331722c340947527d384481bd1287b97a9514fd8cce6e08bb255becffa": {
+      "source": "Hazzard 8e",
+      "locator": "p. 675",
+      "firstSix": "For vasodepressor CSS a recent small",
+      "sha256": "bc53631d4a834a8ad14705b32d560aff8316d9b40c023100ff96caab2c60e1c7"
+    },
+    "question/mcq-fa12d74c7ad0a688dc6e7762/opening@8d07be5efe1df276c1dfe94a856e6bce4aba8cd09a7624821ca2e2161ea9ea4e": {
+      "source": "Hazzard 8e",
+      "locator": "p. 675",
+      "firstSix": "Avoiding alcohol use eating multiple small",
+      "sha256": "6350cf3866187d71b6db4d088118389f82c9c6d16c0665c501641ddbd4e3aaf1"
+    },
+    "question/mcq-fa12d74c7ad0a688dc6e7762/option/0@ba875b6bfd25452754bae36c09fbe64ae2a741fe6db151d31f0471043f7e1686": {
+      "source": "Hazzard 8e",
+      "locator": "p. 675",
+      "firstSix": "Avoiding alcohol use eating multiple small",
+      "sha256": "6350cf3866187d71b6db4d088118389f82c9c6d16c0665c501641ddbd4e3aaf1"
+    },
+    "question/mcq-fa12d74c7ad0a688dc6e7762/option/1@1390cd8aa59b3707c4436e5a437f20c60f47d2ab45d38a915e99f18eaca5647a": {
+      "source": "Hazzard 8e",
+      "locator": "p. 675",
+      "firstSix": "Avoiding alcohol use eating multiple small",
+      "sha256": "6350cf3866187d71b6db4d088118389f82c9c6d16c0665c501641ddbd4e3aaf1"
+    },
+    "question/mcq-fa12d74c7ad0a688dc6e7762/option/2@cafd681b954d9d82f8bc516ff182032f92f0e96bd5836e860830c5b338ca0bf9": {
+      "source": "Hazzard 8e",
+      "locator": "p. 675",
+      "firstSix": "Avoiding alcohol use eating multiple small",
+      "sha256": "6350cf3866187d71b6db4d088118389f82c9c6d16c0665c501641ddbd4e3aaf1"
+    },
+    "question/mcq-fa12d74c7ad0a688dc6e7762/option/3@b2f8cf701342da8e52ba2c0976e62b0adc25404fdf6c9a70b3138e57e028145e": {
+      "source": "Hazzard 8e",
+      "locator": "p. 675",
+      "firstSix": "Avoiding alcohol use eating multiple small",
+      "sha256": "6350cf3866187d71b6db4d088118389f82c9c6d16c0665c501641ddbd4e3aaf1"
+    },
+    "question/mcq-fa12d74c7ad0a688dc6e7762/trap@1254c3b35528fc3842251f339eef9761ba9dd10e7badd353c4fc45df36efdc63": {
+      "source": "Hazzard 8e",
+      "locator": "p. 675",
+      "firstSix": "Avoiding alcohol use eating multiple small",
+      "sha256": "6350cf3866187d71b6db4d088118389f82c9c6d16c0665c501641ddbd4e3aaf1"
     },
     "question/mcq-fea4794b24a24e9a14a8025d/opening@b898b921dff8c504661093f4fc9800cbc059946971c81585d4b555022bb0e9b5": {
       "source": "Hazzard 8e",
@@ -150102,8 +150794,8 @@
       "change": "0caaa82302d8f73b5cb45267c5969e7a689faf7d2e1b319dfb1b9578751c0f20"
     },
     "question/mcq-ef261a098f8672c64662342c": {
-      "change": "480d69d0161565226d33f076c527a1cfd323861701fc3128f03027e374989f41",
-      "issue": "depth-w5#33"
+      "issue": "laneC-5/oh-alpha-blocker",
+      "change": "570cb346fa94dcfc87d43220d8c29e39e00bccea8f83b0558c462045fa747273"
     },
     "question/mcq-ef4fba8f2902602352e0d03a": {
       "change": "b0bd35796d350cca5a4e31e794348bed21eac8f9fa0f1a651155652989847c97",
