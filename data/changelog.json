@@ -2,6 +2,13 @@
   "schema": 1,
   "releases": [
     {
+      "version": "v824",
+      "date": "2026-12-16",
+      "changes": [
+        "Practice questions not yet rewritten to the stricter standard are hidden until they are rewritten; your answers to them are kept"
+      ]
+    },
+    {
       "version": "v823",
       "date": "2026-12-16",
       "changes": [
