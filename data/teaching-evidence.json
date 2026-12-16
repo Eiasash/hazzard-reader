@@ -163225,6 +163225,72 @@
       "locator": "p. 3031",
       "firstSix": "Because TSH levels are suppressed by",
       "sha256": "e3fa2b12b1662576370a5e2b19a7725cd9a61ea33f3dd160f4356c33d57cd465"
+    },
+    "question/mcq-f841cf856a7aeaf4bfa51422/option/2@2e514d2e0fd5df574c47592d9131806ebeeb38706a2c311c775a0363bcb6d250": {
+      "firstSix": "While prognostication based on clinician judgment",
+      "locator": "p. 1051",
+      "sha256": "ea9f48cbbe4e049d97fe8adc4328765b5cc88bb5baab31146e6c3d809497f2e4",
+      "source": "Hazzard 8e"
+    },
+    "question/mcq-ce043786bc59c6dd626e32b5/option/2@2b1b66927da66fc6b65e30a05b974f1c1d20675e84bc3efa4efdfa76c16d7cad": {
+      "firstSix": "TABLE 47-14 KEY PRINCIPLES OF CHRONIC",
+      "locator": "p. 716",
+      "sha256": "a1db0cfe5facecd986079d61e54ced873c7faad385356d6d1dd001e603328b31",
+      "source": "Hazzard 8e"
+    },
+    "question/mcq-ce043786bc59c6dd626e32b5/option/0@93ad7ae4e3cc8ebca35a425c0fc24e58c93c09e6330adb744f93826754014582": {
+      "firstSix": "Weakly Recommended for Adoption Consider alternative",
+      "locator": "p. 716",
+      "sha256": "8aa99d000472bef1342262a305dc98ca936972ec86c321c3efb08a3a831fc9c4",
+      "source": "Hazzard 8e"
+    },
+    "question/mcq-ce043786bc59c6dd626e32b5/option/3@1b1a4c5426f92ccba8dfc259e897c4355679546eac60d9daacb44d8633912d09": {
+      "firstSix": "Moderately Recommended for Adoption Periodically re-educate",
+      "locator": "p. 716",
+      "sha256": "215495e8df7e0d742af7b24b655a0216d8cfc7f2a87d0764ff0deb365504b817",
+      "source": "Hazzard 8e"
+    },
+    "question/mcq-ce043786bc59c6dd626e32b5/option/1@4c9daea44119bd6face86c1654f2b00c9c65fd56843831f99dad15f9b9992806": {
+      "firstSix": "Moderately Recommended for Adoption Periodically re-educate",
+      "locator": "p. 716",
+      "sha256": "215495e8df7e0d742af7b24b655a0216d8cfc7f2a87d0764ff0deb365504b817",
+      "source": "Hazzard 8e"
+    },
+    "question/mcq-29eee3580e370c3cc663301c/option/0@afbe96b8c3f08235e644191d10aa2397c6ada57922b999fe3448c39189899a60": {
+      "firstSix": "Drug-induced neutropenia can be severe but",
+      "locator": "p. 457",
+      "sha256": "99e3cf244c00bcb93f497ef7be181c2241677c8e77c169205859e48da049c38b",
+      "source": "Harrison 22e"
+    },
+    "question/mcq-29eee3580e370c3cc663301c/option/1@d1f5ae1780a7a8f25efdbf7fbf4b9e6bb64e9b41e5b15e0994e3ebb822c5486d": {
+      "firstSix": "When the absolute neutrophil count ANC",
+      "locator": "p. 456",
+      "sha256": "0ba488307dcf607db6696c7c2a2c3960feceef7249701c42ca2f214472dfaed3",
+      "source": "Harrison 22e"
+    },
+    "question/mcq-29eee3580e370c3cc663301c/option/2@a1340e0dd5abfb8594d68f1c78dfea8b7e755bfa5956a017c61f44f0398fc18a": {
+      "firstSix": "Another important mechanism for iat rogenic",
+      "locator": "p. 457",
+      "sha256": "b0e57d412361fd8a92d2086552bd0f65d91ab198f65dea24406302b153c4c58d",
+      "source": "Harrison 22e"
+    },
+    "question/mcq-29eee3580e370c3cc663301c/option/1@4e7f08ee6e86ffe2cad20bc1d677e577f08e3c7d9175313ea139a196df6d2af6": {
+      "source": "Harrison 22e",
+      "locator": "p. 456",
+      "firstSix": "When the absolute neutrophil count ANC",
+      "sha256": "0ba488307dcf607db6696c7c2a2c3960feceef7249701c42ca2f214472dfaed3"
+    },
+    "question/mcq-29eee3580e370c3cc663301c/option/0@7e207a8d2c84ffc276b85ce8f9d5cd138c16663eeadba68af7805cda11430af8": {
+      "firstSix": "This form of drug-induced neutropenia can",
+      "locator": "p. 457",
+      "sha256": "46f039bc4378f130ac335ac7c54380d112c727c342da91e042972f1233a04d93",
+      "source": "Harrison 22e"
+    },
+    "question/mcq-29eee3580e370c3cc663301c/option/3@db1514fadf801600e6132f3ba38f0084336cf0c182bd31f6cc8c96945865b6ba": {
+      "firstSix": "This form of drug-induced neutropenia can",
+      "locator": "p. 457",
+      "sha256": "46f039bc4378f130ac335ac7c54380d112c727c342da91e042972f1233a04d93",
+      "source": "Harrison 22e"
     }
   },
   "corrections": {
@@ -164224,10 +164290,6 @@
       "issue": "rewrite-17/impaired-force-development",
       "change": "5c45efed235fb40c248aa3afce55e5d9dbe2bf1eed136bc39df101a3cbac0b79"
     },
-    "question/mcq-ce043786bc59c6dd626e32b5": {
-      "issue": "lane-A/over-coverage-later",
-      "change": "c76c4f7c41a5de8e9f698139b6d8a59f3e8f54d86923cff6c2dcdd64b39ac0e5"
-    },
     "question/mcq-d3390289fc2a7b07d4824f8f": {
       "issue": "cover-8/clinical-decision-mcq-d3390289fc2a7b07d4824f8f",
       "change": "2a6be1117138a139988b62a7e7737a44135f98f1e3b09fb9140ec4ca594059ac"
@@ -165115,10 +165177,6 @@
     "question/mcq-f5c01784c8a6a219168f1236": {
       "issue": "lane-A/over-coverage-later",
       "change": "8e798f77583cbcbeb97b7129b4eab140a11a0ab31516c4545913202b1658a7ea"
-    },
-    "question/mcq-f841cf856a7aeaf4bfa51422": {
-      "issue": "lane-A/over-coverage-later",
-      "change": "8c37b82b325246af594aec51beadfcd26f448fb297c0e8f558ef7a62c08b4df5"
     },
     "question/mcq-fc12427d6072e3e6343cc8e5": {
       "issue": "rewrite-13/metabolic-adverse-effects",
@@ -171372,10 +171430,6 @@
       "change": "17fd9d8ebcdced2f863ae0815a68e195651dd7c2c578fbbbfb4e74e99ff79c69",
       "issue": "depth-w11#3"
     },
-    "question/mcq-29eee3580e370c3cc663301c": {
-      "issue": "lane-A/approved-Harrison-basic-retirement",
-      "change": "60cc1a4a964e65b30489df3f94897667501aa236d14ee1e27748033c072c10dd"
-    },
     "question/mcq-354d74ff31d21666ea940f05": {
       "change": "73210462a1732080b4bab114a2ff2a97578a22135efa2163bec1cbca11b76f19",
       "issue": "depth-w11#22"
@@ -176372,10 +176426,6 @@
       "issue": "coordinator-34/apparent-improvement-with-ileus",
       "change": "a2cde8dc79d85a099a078ef9c38b6f06cbedd6147b5702bfab7823338fe3228d"
     },
-    "question/mcq-2961ab141bd6904c88604874": {
-      "issue": "lane-A/over-coverage-later",
-      "change": "ad7c60d34276f755c9669240a6c83d71837374ea88363425a420d719022b99cc"
-    },
     "question/mcq-29f663b5e3631c15295b9a24": {
       "issue": "coordinator-28/circulation-during-rewarming",
       "change": "4da7c44e94095e462f7cae1d0255bfff845c79486a2763947b6430101c2af79d"
@@ -176383,10 +176433,6 @@
     "question/mcq-2c7017b813b7c66ebc8cf29d": {
       "issue": "rewrite-28/ventilatory-support",
       "change": "34ec541640e7ff512b7a4661870ede2256ff775584d539f708558951295d9ad9"
-    },
-    "question/mcq-2f01bc7a4adaf43dd22d7f4b": {
-      "issue": "lane-A/over-coverage-later",
-      "change": "6513ddae890da4c8f8d8faa1bf6a66ee97ad1c2d276192501461e37fff0cc616"
     },
     "question/mcq-2f35114412a857cf7d40011a": {
       "issue": "lane-A/over-coverage-later",
@@ -176588,10 +176634,6 @@
       "issue": "coordinator-28/high-flow-gradient-before-intervention",
       "change": "9b58c2222dfc6bdb2c85ac6dd4bb5f9e8f71903957d0b3c11647e3d7d4350752"
     },
-    "question/mcq-8f757def571f676cf8a2b8cf": {
-      "issue": "lane-A/over-coverage-later",
-      "change": "56767011629af6b0799f3d8b14644cc564e34e1c315406734e537843bc2fd4d6"
-    },
     "question/mcq-8fd8a599e579acbd411273b9": {
       "issue": "lane-A/over-coverage-later",
       "change": "bf94c08cbe21bcb7fbfac095493d16e540d2363ae1e068a799a04095235c862e"
@@ -176723,10 +176765,6 @@
     "question/mcq-d79e697a99be4c891a2d61d9": {
       "issue": "rewrite-28/conflicting-resuscitation-goals",
       "change": "e8a57e18b7f1a6d92994d78a55f60e80e85b2bf9c3148efb458599e4af421768"
-    },
-    "question/mcq-d989e8f41faf9358b2743e5f": {
-      "issue": "lane-A/over-coverage-later",
-      "change": "e52a5cef3599bdddf8ca64d5ef6b18831d4c8e4cfe972fa0373407b9868c68ec"
     },
     "question/mcq-db8921d674bb0822cdbd8899": {
       "issue": "lane-A/over-coverage-later",
@@ -177184,10 +177222,6 @@
       "issue": "rewrite-34/pulmonary-toxicity",
       "change": "40fcde6b20144463cdd066e778516b4d989fa21e27fe7c7c8893fd3c1754ce1e"
     },
-    "question/pq-2ae8e0fb6330f35f": {
-      "issue": "lane-A/approved-Harrison-basic-retirement",
-      "change": "e08c3ea0f052e609b321127d66cd3c2c4e4044fec594949613e255999f44d5a4"
-    },
     "question/pq-2c0e160b8dde839f": {
       "issue": "lane-A/approved-Harrison-basic-retirement",
       "change": "ded9651b0d3dcd9188c7cd54110dc6795dc45d2871ba8d81be42603c1100e09e"
@@ -177223,10 +177257,6 @@
     "question/pq-2ed7398740eedfa4": {
       "issue": "lane-A/approved-Harrison-basic-retirement",
       "change": "3c9815eb870a9020615f64392f2b2c3a13b656e641ef05cd0cd73bc872c0fffb"
-    },
-    "question/pq-2eead04bd9fb8835": {
-      "issue": "lane-A/approved-Harrison-basic-retirement",
-      "change": "98c816ad25736208b11c551f0bfe36098e240df97d47fe7a77fc81f83a7ea26b"
     },
     "question/pq-3105a8865b405ab2": {
       "issue": "lane-A/approved-Harrison-basic-retirement",
@@ -177544,10 +177574,6 @@
       "issue": "rewrite-30/late-post-transplant-ischemia",
       "change": "b2f7932a472d9dcdb7fe66ce447848e60b84a48d51ff9c0b8a8597e94642c2ce"
     },
-    "question/pq-502386bbc93a5128": {
-      "issue": "lane-A/approved-Harrison-basic-retirement",
-      "change": "9665be060026f8f9a071e5e21f14a53db8426e0d885feb8ecbcaab0af77771ab"
-    },
     "question/pq-50aafbd32856e093": {
       "issue": "rewrite-32/rest-pain-despite-treatment",
       "change": "f82a2d44c2929f1d3d4c433e45b476f6ee9adad22f3c89da36a09c6a66660e51"
@@ -177555,10 +177581,6 @@
     "question/pq-5193c27fcc04939a": {
       "issue": "lane-A/approved-Harrison-basic-retirement",
       "change": "c0ddb74c00c43076d93d65fde032ff2c987fc954007fc49527453a6bf10371ee"
-    },
-    "question/pq-526d6d6fd6757e86": {
-      "issue": "lane-A/approved-Harrison-basic-retirement",
-      "change": "b268f379c47bc31ccd799862ce0c7e14e420bf1efe403b0d86af22b47daa9964"
     },
     "question/pq-5308f193c13fe886": {
       "issue": "coordinator-34/social-judgment-despite-testing",
@@ -177583,10 +177605,6 @@
     "question/pq-53a053f28744df75": {
       "issue": "lane-A/approved-Harrison-basic-retirement",
       "change": "8d8e9c0d21a9585312b1bbc438014574905784927e157c6aa7ab48a8637020f3"
-    },
-    "question/pq-53aae14e2760e421": {
-      "issue": "lane-A/approved-Harrison-basic-retirement",
-      "change": "4e7eddd3414549821ce9114e3594f60399d9c3b09d558e5e1af9752bbc267822"
     },
     "question/pq-54a88c585fc9be12": {
       "issue": "lane-A/approved-Harrison-basic-retirement",
@@ -177736,10 +177754,6 @@
       "issue": "lane-A/approved-Harrison-basic-retirement",
       "change": "f8b1704c3eea0118d48b354bab22c4e0f66ad94b803873c8b8f0bb54f1beea60"
     },
-    "question/pq-663fdba0ae5a32c6": {
-      "issue": "lane-A/approved-Harrison-basic-retirement",
-      "change": "a1c1bb2fd09f42a64d9822fccce065ac38720aa341c14d358ed7de35f8dafc3a"
-    },
     "question/pq-672a915daa5a2ea3": {
       "issue": "lane-A/approved-Harrison-basic-retirement",
       "change": "769e1cb6a62b34046b4d1ce1b8597a589dde25748e8e78ab8e793909034e548a"
@@ -177859,10 +177873,6 @@
     "question/pq-76488305977c3120": {
       "issue": "coordinator-34/renal-analgesic-selection",
       "change": "0ed1ed49faa0f5f24fb7d47522f7ed04588ca926f0d1373d770df76f891616f4"
-    },
-    "question/pq-76c6c561d52eb07a": {
-      "issue": "lane-A/approved-Harrison-basic-retirement",
-      "change": "637061aee7d20454e0e1f700e08a33130170d253a9c9ba8d3e2a5929664a77c0"
     },
     "question/pq-772025bc6c8e9c0e": {
       "issue": "rewrite-29/late-presentation",
@@ -178608,10 +178618,6 @@
       "issue": "coordinator-34/lymphoma-with-mixed-inflammatory-background",
       "change": "b834de43570aea41597f5018ca10b7236c7ec3f893b8cba85b132c2c4e7b5d4f"
     },
-    "question/pq-c8684eff2c8f493d": {
-      "issue": "lane-A/approved-Harrison-basic-retirement",
-      "change": "d5e200803e506f7dd103c6a78fbaf5f0ab0f5e917b54b4a2ff4059c6885c4a25"
-    },
     "question/pq-c8694c7879dcaa99": {
       "issue": "lane-A/approved-Harrison-basic-retirement",
       "change": "25da5942ca6dcd8773f12657297c4e282049bdc6b78e55c8602073d28c9da7da"
@@ -178695,10 +178701,6 @@
     "question/pq-d1db14e4cbbb8b19": {
       "issue": "lane-A/approved-Harrison-basic-retirement",
       "change": "e008bb7bc224baf5c18f66252a595e75d2282f1859e38f9d8ea939a2e39c742d"
-    },
-    "question/pq-d24b758091f534cb": {
-      "issue": "lane-A/approved-Harrison-basic-retirement",
-      "change": "e884389f71a59a6831f083ff43469a3f14b92c15031ae9383f2d4d07ca8223a7"
     },
     "question/pq-d2584173e0bcf4a7": {
       "issue": "lane-A/approved-Harrison-basic-retirement",
@@ -179179,6 +179181,18 @@
     "question/pq-ff58bd8f95416c39": {
       "issue": "lane-A/approved-Harrison-basic-retirement",
       "change": "91467066848feba50521eebf3fb1532fda61706286fe006bb309a9c4c568d8bc"
+    },
+    "question/mcq-f841cf856a7aeaf4bfa51422": {
+      "change": "d36e6a1ab7172f652fece593d5961e37000d4a232c4c75cc0e36da296785c713",
+      "issue": "explain-q4#20"
+    },
+    "question/mcq-ce043786bc59c6dd626e32b5": {
+      "change": "5250517af4ebd8941550abf480bd3993e1199fbd4647ecee2712c49b0604dab9",
+      "issue": "depth-w6#36"
+    },
+    "question/mcq-29eee3580e370c3cc663301c": {
+      "issue": "r5-held/FINDINGS.md#L30",
+      "change": "accbc2d725d7cb3e967341eb2bb30bbff187f43df606c7e0e144cb7bec6c982e"
     }
   }
 }
