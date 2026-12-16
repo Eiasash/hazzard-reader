@@ -139023,6 +139023,48 @@
       "firstSix": "While the timing severity and duration",
       "sha256": "39f38ca467f439718bbaf353045e8968a1d64974742e1c72b6654fb2f9e6b8f5"
     },
+    "question/mcq-1d1eafec7583fa7fa88aeb23/opening@0c5796a257b3d5b87f865e93fb5b19a4e260ec9e85a6efe897f6c08f47f6e591": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1625",
+      "firstSix": "The classical description is an acute-onset",
+      "sha256": "4a6c292790e20c74b0a533a16f6e19cded6a35fc419bb4a1a2a7e73054814f34"
+    },
+    "question/mcq-1d1eafec7583fa7fa88aeb23/opening@89ad52b8b831c7ef753a84ceb245dac360ae01f64ace26f75db4be09fab0b291": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1625",
+      "firstSix": "Carcinomatous polyarthritis can precede or follow",
+      "sha256": "30821a886582edd401582bfb181731aeefbbb79baff397cd18ea682587ef3bfa"
+    },
+    "question/mcq-1d1eafec7583fa7fa88aeb23/option/0@593093bf9b26266f2c8e91589565fd24307d37bd4fb02cef779a15554b39f319": {
+      "source": "Hazzard 8e",
+      "locator": "p. 783",
+      "firstSix": "The presence of gout or pseudogout",
+      "sha256": "977a47232b76e60f3497cb1b3690b29efdb5239b3b7c339f6f26a3a3da429f69"
+    },
+    "question/mcq-1d1eafec7583fa7fa88aeb23/option/1@c315bf357af95b1e8a8c4a0fe2c28da89c58c30160d9941867e4f0599fa9188d": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1625",
+      "firstSix": "Carcinomatous polyarthritis can precede or follow",
+      "sha256": "30821a886582edd401582bfb181731aeefbbb79baff397cd18ea682587ef3bfa"
+    },
+    "question/mcq-1d1eafec7583fa7fa88aeb23/option/2@4f5ff77104c9773f7bc1c689baa8e9be42739589479ece6eb4c4c63253520d3f": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1611",
+      "firstSix": "Arthritis associated with malignancy can be",
+      "sha256": "c004572f72f811b8f6befd0863026a2e595f1901001315187a55ab571340a0d4"
+    },
+    "question/mcq-1d1eafec7583fa7fa88aeb23/option/3@2250b289cd561f4e96c06648e795c128429c6564d800b4f650473dd0b894b926": {
+      "source": "Hazzard 8e",
+      "locator": "p. 783",
+      "firstSix": "It is important to remember that",
+      "sha256": "2bff048915b3174404622690c6cbc717c515d920cec09d3e069358a9b2cd4e2b"
+    },
+    "question/mcq-1d1eafec7583fa7fa88aeb23/trap@8450f42c7eb13c3bcae94449ac76a52a14ab5a8ed5807ec26aa3b1e6ba6e9040": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1611",
+      "firstSix": "Arthritis associated with malignancy can be",
+      "sha256": "c004572f72f811b8f6befd0863026a2e595f1901001315187a55ab571340a0d4"
+    },
     "question/mcq-1e199ab7c7993fefc6b2c1bd/opening@2bd5b1e37ed62d4097a04679c652abb09852b92b373205cf472749034d2d320b": {
       "source": "Hazzard 8e",
       "locator": "p. 1127",
@@ -139353,6 +139395,90 @@
       "firstSix": "Therefore if medications are needed these",
       "sha256": "51391efbeea635db6e9071b0e3f88a3e9cac9d5f83f35dd53fe39ae186f9f8c5"
     },
+    "question/mcq-20e3d4358742c5eafb54ccc3/opening@44f637dc83931dc23bf4b50cfd8740a0739fdfe155dc2a585f2b0967164f0709": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1612",
+      "firstSix": "Joint-space narrowing occurring predominantly in the",
+      "sha256": "fa39b273761af0c1b3a7d5ac57e972ce5515808ca6c8f334c2ad8a0b4d38771f"
+    },
+    "question/mcq-20e3d4358742c5eafb54ccc3/opening@54ecf2d44cfa80ff622f73e5b73dc853524b68d1c297fd94027d762b85e19232": {
+      "source": "Hazzard 8e",
+      "locator": "p. 782",
+      "firstSix": "Radiographic findings specific to knee OA",
+      "sha256": "07937e4dd5c2690a6a8dbbc72b2b19c8fde87a5a1d841818eaa4d8d42f63f00f"
+    },
+    "question/mcq-20e3d4358742c5eafb54ccc3/option/0@0375717f2a751ff69113d7d11dcc863ef36c83eee3e43930fb4f78e18b64decd": {
+      "source": "Hazzard 8e",
+      "locator": "p. 782",
+      "firstSix": "Radiographic findings specific to knee OA",
+      "sha256": "07937e4dd5c2690a6a8dbbc72b2b19c8fde87a5a1d841818eaa4d8d42f63f00f"
+    },
+    "question/mcq-20e3d4358742c5eafb54ccc3/option/1@90db67168b0c8222415d544d343fb732fa4db436e347398c2bf12bde7f22bce8": {
+      "source": "Hazzard 8e",
+      "locator": "p. 782",
+      "firstSix": "X-rays may also show calcification of",
+      "sha256": "2a282e30b2b85a6962cbf418e9577a94677efda541d5b0c01725571e12f6788a"
+    },
+    "question/mcq-20e3d4358742c5eafb54ccc3/option/2@697f1024a93fc466054f64171adf00eed8b74b4c4a815a1a5fbee1cb783dccd2": {
+      "source": "Hazzard 8e",
+      "locator": "p. 780",
+      "firstSix": "TABLE 52-1 SECONDARY CAUSES OF OSTEOARTHRITIS",
+      "sha256": "b2b337172b0a691fb1c239760f770b8e24c4265b65f8caf5829d52ff20e0900f"
+    },
+    "question/mcq-20e3d4358742c5eafb54ccc3/option/3@1d3a61b723b5f9de4d60c9935ce4e4636d4474a1adfdea19f3af567a0d6d0af9": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1612",
+      "firstSix": "Joint-space narrowing occurring predominantly in the",
+      "sha256": "fa39b273761af0c1b3a7d5ac57e972ce5515808ca6c8f334c2ad8a0b4d38771f"
+    },
+    "question/mcq-20e3d4358742c5eafb54ccc3/trap@ffb1c151104e4316315b19ee1782a0c688bd44e5edb31c09e217099ae849adfd": {
+      "source": "Hazzard 8e",
+      "locator": "p. 782",
+      "firstSix": "Radiographic findings specific to knee OA",
+      "sha256": "07937e4dd5c2690a6a8dbbc72b2b19c8fde87a5a1d841818eaa4d8d42f63f00f"
+    },
+    "question/mcq-24708eb889f8e79b0cf750b4/opening@4aa9424def66341a83e1e276f5f4b2c4e32a6d42e1746efab87f6b40899bc8a4": {
+      "source": "Hazzard 8e",
+      "locator": "p. 783",
+      "firstSix": "Inflammatory markers such as erythrocyte sedimentation",
+      "sha256": "9dbe9d54c7d725da6bb8774c0cd8cc8c7213516d477d8a456c5eb8610f05611f"
+    },
+    "question/mcq-24708eb889f8e79b0cf750b4/opening@9f23eb6328b2b5e6df055e42f1fa7e5b5a33ee61788d13c74004c9be6dd691b4": {
+      "source": "Hazzard 8e",
+      "locator": "p. 781",
+      "firstSix": "In contrast joint stiffness lasting more",
+      "sha256": "c3b89d0d425da2f8d806bef662481f5344e4be5e5290400735ca5e0b7c46573f"
+    },
+    "question/mcq-24708eb889f8e79b0cf750b4/option/0@444589c6f9efc172839acfc356f76049c8993f48671cc7bc43a7ad4d9ba5afa4": {
+      "source": "Hazzard 8e",
+      "locator": "p. 783",
+      "firstSix": "Uric acid level may be ordered",
+      "sha256": "80e135f01957a75c64cdca5e8e7d22dfdda71e9cb0a4ec612cac0aa93b8152a3"
+    },
+    "question/mcq-24708eb889f8e79b0cf750b4/option/1@7eaee392a2d43a875ba698370459315fb43af3a99cdbc8b1bbc992ee6f479bdc": {
+      "source": "Hazzard 8e",
+      "locator": "p. 783",
+      "firstSix": "It is important to remember that",
+      "sha256": "2bff048915b3174404622690c6cbc717c515d920cec09d3e069358a9b2cd4e2b"
+    },
+    "question/mcq-24708eb889f8e79b0cf750b4/option/2@ba04ac752c551f290c7f07c1089f3dda4b95664708e64f1229c1104905e80b5b": {
+      "source": "Hazzard 8e",
+      "locator": "p. 783",
+      "firstSix": "However their utility in diagnosing OA",
+      "sha256": "841ab7f186fcc1319451cdb30a4f1237ce8c1abae43d20917314f3cf26eeb01f"
+    },
+    "question/mcq-24708eb889f8e79b0cf750b4/option/3@0a842001480e8acd635b6233ad3362fa55af1680191bff65cb631c0e7f1b4750": {
+      "source": "Hazzard 8e",
+      "locator": "p. 783",
+      "firstSix": "Inflammatory markers such as erythrocyte sedimentation",
+      "sha256": "9dbe9d54c7d725da6bb8774c0cd8cc8c7213516d477d8a456c5eb8610f05611f"
+    },
+    "question/mcq-24708eb889f8e79b0cf750b4/trap@86075de1478a3320dbe0ce337348c749009ebd4db7f13fa6d696f51766793727": {
+      "source": "Hazzard 8e",
+      "locator": "p. 783",
+      "firstSix": "Uric acid level may be ordered",
+      "sha256": "80e135f01957a75c64cdca5e8e7d22dfdda71e9cb0a4ec612cac0aa93b8152a3"
+    },
     "question/mcq-267d9e83001328d9cea1b4e3/opening@8d92c12f2a2a6f44972feb28a77f725fa768026ca0687eb456bc20e457507719": {
       "source": "Hazzard 8e",
       "locator": "p. 849",
@@ -139472,6 +139598,48 @@
       "locator": "p. 1461",
       "firstSix": "Therefore while younger patients usually receive",
       "sha256": "2d7392a7071c64ea2f216716d099ab4d1dcb7dfcbe0c11fd212605644add5021"
+    },
+    "question/mcq-2c48b29093c759936bed1099/opening@557c041893361e7e702aba2fb836600d6bb4d8acf3b2264045e0f3c6434c3abb": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1610",
+      "firstSix": "Within this group can be included",
+      "sha256": "53a27920ca6aac826d94200afc0e979b622901e185800ece1f8a7104d8bd8ee9"
+    },
+    "question/mcq-2c48b29093c759936bed1099/opening@83c127939c497b302d144b6f211b634f0610842c13cabce0f1fdf42cd435938b": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1611",
+      "firstSix": "They often have high ESR and",
+      "sha256": "43c1859153894b6de638fa759c646817c453498fde58c42ae9564ddc92f6ea38"
+    },
+    "question/mcq-2c48b29093c759936bed1099/option/0@af4f57c53f0656b79617f84fb3540bd1a663d6b4e4fe31f6b17ac1ce70745bac": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1611",
+      "firstSix": "They often have high ESR and",
+      "sha256": "43c1859153894b6de638fa759c646817c453498fde58c42ae9564ddc92f6ea38"
+    },
+    "question/mcq-2c48b29093c759936bed1099/option/1@ab93be24853f42b2b3f7539742d31b3e1fddb3d4a9f7c749b1d3d29c7dba4cac": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1610",
+      "firstSix": "The disease is called benign because",
+      "sha256": "87fa28e4c081fc68c451a69eb3938a419f2a685b7e89c48e10bfce18929d74cf"
+    },
+    "question/mcq-2c48b29093c759936bed1099/option/2@df127c1994a806ad3d0003f72c2e03465b3aa639070cde57703fe562bd104d76": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1610",
+      "firstSix": "This typically affects older adult men",
+      "sha256": "4dabbd52bda56aeacae352306dbf4597646ac79e7f62edd016ed91c728e51d37"
+    },
+    "question/mcq-2c48b29093c759936bed1099/option/3@992074dd8c6586e402e658839666d5c40c977f4bc5a4e319cffbe1cfd2372ed0": {
+      "source": "Hazzard 8e",
+      "locator": "p. 783",
+      "firstSix": "The presence of gout or pseudogout",
+      "sha256": "977a47232b76e60f3497cb1b3690b29efdb5239b3b7c339f6f26a3a3da429f69"
+    },
+    "question/mcq-2c48b29093c759936bed1099/trap@1e9a156daf22cd0b2a0864744b4d343d71d1e37496170888bb70182486b11096": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1610",
+      "firstSix": "The disease is called benign because",
+      "sha256": "87fa28e4c081fc68c451a69eb3938a419f2a685b7e89c48e10bfce18929d74cf"
     },
     "question/mcq-3000e1bbf51ce0f5cca63cd5/opening@3ced8ec3218e832c1db2e64fae157018809f6c8a3d67548b4d22810585f0f6ea": {
       "source": "Hazzard 8e",
@@ -144319,6 +144487,48 @@
       "firstSix": "As such extended anticoagulant therapy 3",
       "sha256": "6a0b7e9abb1952e5d37d4ac45505a95922266059a05dab223651ed18663378b7"
     },
+    "question/mcq-d7fe8a37f0511f9b9050daf3/opening@e6ebdc1851e194fd3da31139f13d1c6250659c98f5344407b70c75befd61faf7": {
+      "source": "Hazzard 8e",
+      "locator": "p. 783",
+      "firstSix": "Counts that are greater than 2000",
+      "sha256": "4f10b6114795555de22ee2aae016d5a884e0b8c4432479ec55e987f8bce3dd12"
+    },
+    "question/mcq-d7fe8a37f0511f9b9050daf3/opening@f0e8670f6d8aa19f32fc39e4cfd385012a6dc867e70297e519604157be88c3f3": {
+      "source": "Hazzard 8e",
+      "locator": "p. 783",
+      "firstSix": "Synovial fluid findings in OA often",
+      "sha256": "410674ab868b37ef76dfdebb1b3f395db7812b96655ad8e10f3287a680f42f00"
+    },
+    "question/mcq-d7fe8a37f0511f9b9050daf3/option/0@16bd8bf1d88d076cbd665e34fc11f88bf2b13e08e6230438d384543427c4279d": {
+      "source": "Hazzard 8e",
+      "locator": "p. 783",
+      "firstSix": "Counts that are greater than 2000",
+      "sha256": "4f10b6114795555de22ee2aae016d5a884e0b8c4432479ec55e987f8bce3dd12"
+    },
+    "question/mcq-d7fe8a37f0511f9b9050daf3/option/1@30d18fcb86a4c5cf8b275022a3d3d67367b6649fe6ab8ffee31adc2b46daef30": {
+      "source": "Hazzard 8e",
+      "locator": "p. 783",
+      "firstSix": "Synovial fluid findings in OA often",
+      "sha256": "410674ab868b37ef76dfdebb1b3f395db7812b96655ad8e10f3287a680f42f00"
+    },
+    "question/mcq-d7fe8a37f0511f9b9050daf3/option/2@daf782c4a930bfd7178e46b363c1e31c0f3f04828b618634483b12c2e308d421": {
+      "source": "Hazzard 8e",
+      "locator": "p. 783",
+      "firstSix": "The presence of gout or pseudogout",
+      "sha256": "977a47232b76e60f3497cb1b3690b29efdb5239b3b7c339f6f26a3a3da429f69"
+    },
+    "question/mcq-d7fe8a37f0511f9b9050daf3/option/3@0fc8e5e5af400a798805c98fb607cf09674db25d5d8656a738bcef022b3fec42": {
+      "source": "Hazzard 8e",
+      "locator": "p. 781",
+      "firstSix": "In contrast joint stiffness lasting more",
+      "sha256": "c3b89d0d425da2f8d806bef662481f5344e4be5e5290400735ca5e0b7c46573f"
+    },
+    "question/mcq-d7fe8a37f0511f9b9050daf3/trap@3604a1e421138cd7c8ca6453cfb33eb96ad7d27046978a1c0b56cf95e1cd1373": {
+      "source": "Hazzard 8e",
+      "locator": "p. 783",
+      "firstSix": "Counts that are greater than 2000",
+      "sha256": "4f10b6114795555de22ee2aae016d5a884e0b8c4432479ec55e987f8bce3dd12"
+    },
     "question/mcq-e0bf606631d39d978d9c5c9e/opening@626101530ca347a82e5d56aabe5344bbaa2f9500be49c19ffb4fae65e3185922": {
       "source": "Hazzard 8e",
       "locator": "p. 1123",
@@ -144584,6 +144794,42 @@
       "locator": "p. 140",
       "firstSix": "Failure to comprehend commands may reflect",
       "sha256": "8e85f0f04bb8904edcb313c65f6dde24f33736f90b4d1e4d91573216c7777889"
+    },
+    "question/mcq-e9b1919d0d9fc9d10ed29abb/opening@90f5196ebc6c5c67bdfcfe4ecb9a96b1c002603f8ada4c2a01f1ad2dd875af2f": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1612",
+      "firstSix": "Isolated erosions in the first and",
+      "sha256": "cc58666a04656db538408dbb7194294796669a4c1414b50379a2307e69615ed6"
+    },
+    "question/mcq-e9b1919d0d9fc9d10ed29abb/option/0@e006787202147d76e834fe3a66fefe3698346d7f3f5b002aa58d0c7246d996ec": {
+      "source": "Hazzard 8e",
+      "locator": "p. 783",
+      "firstSix": "Inflammatory markers such as erythrocyte sedimentation",
+      "sha256": "9dbe9d54c7d725da6bb8774c0cd8cc8c7213516d477d8a456c5eb8610f05611f"
+    },
+    "question/mcq-e9b1919d0d9fc9d10ed29abb/option/1@9cf8874c04bb78bd62c04411ac5798ecd7d6a03ee9f5c3d72dcafa3bfef49270": {
+      "source": "Hazzard 8e",
+      "locator": "p. 783",
+      "firstSix": "Uric acid level may be ordered",
+      "sha256": "80e135f01957a75c64cdca5e8e7d22dfdda71e9cb0a4ec612cac0aa93b8152a3"
+    },
+    "question/mcq-e9b1919d0d9fc9d10ed29abb/option/2@39cc2c873e7e96a3fbe859a7c9d17535fb12836ceb6f23f0c2decfe82991c928": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1612",
+      "firstSix": "Isolated erosions in the first and",
+      "sha256": "cc58666a04656db538408dbb7194294796669a4c1414b50379a2307e69615ed6"
+    },
+    "question/mcq-e9b1919d0d9fc9d10ed29abb/option/3@04e1fc76ace3903b8c3b62082e28e16be35ad4543cf6ce9f96ec38fb75d16eae": {
+      "source": "Hazzard 8e",
+      "locator": "p. 783",
+      "firstSix": "Inflammatory markers such as erythrocyte sedimentation",
+      "sha256": "9dbe9d54c7d725da6bb8774c0cd8cc8c7213516d477d8a456c5eb8610f05611f"
+    },
+    "question/mcq-e9b1919d0d9fc9d10ed29abb/trap@bf49945d6556ed7c929d40d198300fece8a34197772528ef16931d0e91aeaf6f": {
+      "source": "Hazzard 8e",
+      "locator": "p. 783",
+      "firstSix": "Uric acid level may be ordered",
+      "sha256": "80e135f01957a75c64cdca5e8e7d22dfdda71e9cb0a4ec612cac0aa93b8152a3"
     },
     "question/mcq-eb17c7f5d63e7c4c5d0792c6/opening@0f8203cd9c3dc355be0725d14c1cf70b5e459a5fc7f4f7714f95d26ec24d4092": {
       "source": "Hazzard 8e",
