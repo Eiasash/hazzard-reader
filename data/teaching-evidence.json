@@ -140211,43 +140211,43 @@
       "sha256": "e2d7bd63b292270933e9dd54e6a7ae8f41efff769b7f2534772fda48c87913e5",
       "source": "Hazzard 8e"
     },
-    "question/mcq-4e5a4f8820422efa8a780dc8/opening@a31ea02c120322ce783100d6e4aa0337f058c125b9284695e17cdb6257183c01": {
-      "source": "Hazzard 8e",
-      "locator": "p. 584",
-      "firstSix": "While ECG monitoring is necessary central",
-      "sha256": "b7cd36248f2727d422ab85ee08a01c83732e62d16a6ff1d020a22d248c323498"
-    },
-    "question/mcq-4e5a4f8820422efa8a780dc8/opening@ac2cc1f32af432fafa0215f19ec125451df25b15e693d43728adc1291c12bec7": {
+    "question/mcq-4e5a4f8820422efa8a780dc8/opening@5025f30715dc3835ae9a45d1ae304d503bb80c9ae5a509aa1e3235be6ad16860": {
       "source": "Hazzard 8e",
       "locator": "p. 583",
       "firstSix": "Procedures such as chest compression or",
       "sha256": "d62eb7eec02864817a7fd9b2e684fd6c7fe160e3b2c04f1a963f3a7a67101e4d"
     },
-    "question/mcq-4e5a4f8820422efa8a780dc8/option/0@175b60dd4db055838aca754305b11a70beec18f4ad20c6232db875871b77a703": {
-      "source": "Hazzard 8e",
-      "locator": "p. 583",
-      "firstSix": "Procedures such as chest compression or",
-      "sha256": "d62eb7eec02864817a7fd9b2e684fd6c7fe160e3b2c04f1a963f3a7a67101e4d"
-    },
-    "question/mcq-4e5a4f8820422efa8a780dc8/option/1@359aa4bc1c25cf365340055ca276f34a1f52c03ce497e334b485a7512c5a6d4a": {
-      "source": "Hazzard 8e",
-      "locator": "p. 584",
-      "firstSix": "While ECG monitoring is necessary central",
-      "sha256": "b7cd36248f2727d422ab85ee08a01c83732e62d16a6ff1d020a22d248c323498"
-    },
-    "question/mcq-4e5a4f8820422efa8a780dc8/option/2@e55a62d1a13395eadb549c5019cd70445637f0c6e4e0ea09abb724013c8122d1": {
-      "source": "Hazzard 8e",
-      "locator": "p. 583",
-      "firstSix": "Procedures such as chest compression or",
-      "sha256": "d62eb7eec02864817a7fd9b2e684fd6c7fe160e3b2c04f1a963f3a7a67101e4d"
-    },
-    "question/mcq-4e5a4f8820422efa8a780dc8/option/3@62394587baaf06ddd76eb87a928c59194aacae32c61a233f81f560e672675852": {
+    "question/mcq-4e5a4f8820422efa8a780dc8/opening@8cb9f51944a54c24b0cd2245e0a8dd7800a39ba71fc71bc8537e5bfcf4722ad2": {
       "source": "Hazzard 8e",
       "locator": "p. 583",
       "firstSix": "Early cardiac monitoring is essential since",
       "sha256": "bae6d196738da04d0078d9b724f9875707427e4642be31f19c37360abacd2266"
     },
-    "question/mcq-4e5a4f8820422efa8a780dc8/trap@9c81566f80bef32066a0c77288c14a3170d9e58f2fc2357dfed74cb79f4f4c3a": {
+    "question/mcq-4e5a4f8820422efa8a780dc8/option/0@1b2854046b0d91ea62e38978ef07e9bfbe7e265f0c2c07011026bd06bde673b2": {
+      "source": "Hazzard 8e",
+      "locator": "p. 584",
+      "firstSix": "While ECG monitoring is necessary central",
+      "sha256": "b7cd36248f2727d422ab85ee08a01c83732e62d16a6ff1d020a22d248c323498"
+    },
+    "question/mcq-4e5a4f8820422efa8a780dc8/option/1@0ec37de36eda991ac8ddbe87cd3b8d903ce1d06e4b11b8d01eb7fab5c2d74bf7": {
+      "source": "Hazzard 8e",
+      "locator": "p. 583",
+      "firstSix": "Procedures such as chest compression or",
+      "sha256": "d62eb7eec02864817a7fd9b2e684fd6c7fe160e3b2c04f1a963f3a7a67101e4d"
+    },
+    "question/mcq-4e5a4f8820422efa8a780dc8/option/2@74ba69ec381fa87ddf26dc68a51ffe21677f44e5456d09730a642381578b1cd4": {
+      "source": "Hazzard 8e",
+      "locator": "p. 583",
+      "firstSix": "Procedures such as chest compression or",
+      "sha256": "d62eb7eec02864817a7fd9b2e684fd6c7fe160e3b2c04f1a963f3a7a67101e4d"
+    },
+    "question/mcq-4e5a4f8820422efa8a780dc8/option/3@cd0d9800011b6fa3920872d2b851d999cc1d5739507d2788d14b1047809c11b4": {
+      "source": "Hazzard 8e",
+      "locator": "p. 583",
+      "firstSix": "Early cardiac monitoring is essential since",
+      "sha256": "bae6d196738da04d0078d9b724f9875707427e4642be31f19c37360abacd2266"
+    },
+    "question/mcq-4e5a4f8820422efa8a780dc8/trap@8da20ecd07794711c635e385b525c209757ceda6415b96729cfda420daa75ba9": {
       "source": "Hazzard 8e",
       "locator": "p. 583",
       "firstSix": "Procedures such as chest compression or",
@@ -140385,17 +140385,17 @@
       "firstSix": "Hypothyroidism",
       "sha256": "1eb36e5abe751470563beb15cc8b5d7c700528c48f5c8f6d8b3f5c798db2df8a"
     },
-    "question/mcq-5325db78de9e1a87bab36580/option/1@72c7482cdfecd487486026132d939319cf1f4c78762e51506ec24e1494f9cbfc": {
-      "source": "Hazzard 8e",
-      "locator": "p. 583",
-      "firstSix": "Medications Alcohol Phenothiazines Barbiturates Benzodiazepines Opioids",
-      "sha256": "5ff32e96caca4268a9cabed8a9ce4cdc3940335c21156a5531a5b3bc15ef4f6d"
-    },
-    "question/mcq-5325db78de9e1a87bab36580/option/2@9b9ae2180fa13d9a0aed6c718c42f197cebaaf98ff3979b482f491b72e9871f5": {
+    "question/mcq-5325db78de9e1a87bab36580/option/1@9b9ae2180fa13d9a0aed6c718c42f197cebaaf98ff3979b482f491b72e9871f5": {
       "source": "Hazzard 8e",
       "locator": "p. 583",
       "firstSix": "Malnutrition",
       "sha256": "e537f65edc0d05f4e78ae25d6d596cbad4096d63e62f8584176fe9b3f179bea0"
+    },
+    "question/mcq-5325db78de9e1a87bab36580/option/2@72c7482cdfecd487486026132d939319cf1f4c78762e51506ec24e1494f9cbfc": {
+      "source": "Hazzard 8e",
+      "locator": "p. 583",
+      "firstSix": "Medications Alcohol Phenothiazines Barbiturates Benzodiazepines Opioids",
+      "sha256": "5ff32e96caca4268a9cabed8a9ce4cdc3940335c21156a5531a5b3bc15ef4f6d"
     },
     "question/mcq-5325db78de9e1a87bab36580/option/3@487cfea6af1f62500ded613ecb0746590a6493c437610959a367122c5053663b": {
       "source": "Hazzard 8e",
@@ -142038,43 +142038,43 @@
       "firstSix": "Alkaline phosphatase may be normal or",
       "sha256": "87de2eb0946785a6b92b0a9c7535024bec9a9c2803f629cffdde3d7f98415873"
     },
-    "question/mcq-8e2c7062a1faccda916a2639/opening@9ac2093fd8b6e4feb50827b3a5b535707d5a72a4bb48b7b0b751f0df003eb592": {
+    "question/mcq-8e2c7062a1faccda916a2639/opening@5804396c42b4c2b1973675650e8e33fcf482b4675a12a5e9f7e75e9f4127bc81": {
       "source": "Hazzard 8e",
       "locator": "p. 584",
       "firstSix": "For example maximum oxygen uptake appears",
       "sha256": "5fc6b005ad7a57a2965df21c88aafe724db2dd85407d50e8f5919daa400978e5"
     },
-    "question/mcq-8e2c7062a1faccda916a2639/opening@ee696342fcb55ce84c05c41d7c9c4050c6cf43976be9b50958c645ac974765b1": {
+    "question/mcq-8e2c7062a1faccda916a2639/opening@dd87d2fd541b6a522e5f4aabc2ee830c55d04cc2bbe7595b2aad71f39e82d658": {
       "source": "Hazzard 8e",
       "locator": "p. 584",
       "firstSix": "Moreover with increased physical activity older",
       "sha256": "ea76881c590e92c30a45965372e285b17969901609e2deec8b070fc909788fda"
     },
-    "question/mcq-8e2c7062a1faccda916a2639/option/0@b9b07e448e1a16fb2dd1198decbdd24d983bd16a4b30ec4fb48add8737d8cbcd": {
+    "question/mcq-8e2c7062a1faccda916a2639/option/0@0cece89d8565d0872c51e3f97f82c7f59b016de19e2472862eab0d4fae2160be": {
       "source": "Hazzard 8e",
       "locator": "p. 584",
       "firstSix": "For example maximum oxygen uptake appears",
       "sha256": "5fc6b005ad7a57a2965df21c88aafe724db2dd85407d50e8f5919daa400978e5"
     },
-    "question/mcq-8e2c7062a1faccda916a2639/option/1@e3e9b08b539092daaf29092765a87d7b840b4a53bc2a616c6041dd909416547b": {
+    "question/mcq-8e2c7062a1faccda916a2639/option/1@89c5c3e9a9512a53ff01a38367fbf513cde57dba429fa235ec29c09c17b6e6c6": {
+      "source": "Hazzard 8e",
+      "locator": "p. 582",
+      "firstSix": "Pathophysiology While basal body temperature remains",
+      "sha256": "cdb1acf38fee641592d3d7f58320bd5ef8614d5de741d40d3ef955176e325c7e"
+    },
+    "question/mcq-8e2c7062a1faccda916a2639/option/2@0514257c05e894d773a3a2d0855efbf0ac7d17031b7c62c484e3d9a70798d8f1": {
       "source": "Hazzard 8e",
       "locator": "p. 584",
-      "firstSix": "Moreover older adults require higher body",
-      "sha256": "a704bc3bb0e2b3a7e0269aed223001c269cf69e2082eb96bc30556b8696966fd"
+      "firstSix": "For example maximum oxygen uptake appears",
+      "sha256": "5fc6b005ad7a57a2965df21c88aafe724db2dd85407d50e8f5919daa400978e5"
     },
-    "question/mcq-8e2c7062a1faccda916a2639/option/2@49c33d733f0f571d8a91480c628b879185bad599674ca02785491ca789f8ed09": {
+    "question/mcq-8e2c7062a1faccda916a2639/option/3@a3f59acf9596c8f8a9e57c7717c45bb3393bef00ea1e6a9e3eb181b5ec2ede54": {
       "source": "Hazzard 8e",
-      "locator": "p. 584",
-      "firstSix": "In older individuals the extent and",
-      "sha256": "6566e59b2cb86575dd5195990b6c5e67d953ec61609e308b20e7e88ec74bb77a"
+      "locator": "p. 582",
+      "firstSix": "This basal activity increase is manifested",
+      "sha256": "aecacab2fedbf235b9485e4cf47de0830f18388f6977e09ca5f4bafc836bb5fc"
     },
-    "question/mcq-8e2c7062a1faccda916a2639/option/3@9db9296538a5bc232c4ed3ba90d26c90514e6eb623b904aaa25cc7a19577b41d": {
-      "source": "Hazzard 8e",
-      "locator": "p. 584",
-      "firstSix": "Moreover with increased physical activity older",
-      "sha256": "ea76881c590e92c30a45965372e285b17969901609e2deec8b070fc909788fda"
-    },
-    "question/mcq-8e2c7062a1faccda916a2639/trap@fc0322349ec79ada5e416940c76c541455a26355d72128fe3bceb55894549ac8": {
+    "question/mcq-8e2c7062a1faccda916a2639/trap@b0d6b009dab60243a83f94089c6e7c3582dc4fff745aa96232c84f0bea6c4aea": {
       "source": "Hazzard 8e",
       "locator": "p. 584",
       "firstSix": "For example maximum oxygen uptake appears",
@@ -142242,47 +142242,47 @@
       "firstSix": "Further they may incorrectly identify cognitive",
       "sha256": "4c6cbba937c0900d0fc144b31c308c37e3b023b7da31c7f867486b691f3548ee"
     },
-    "question/mcq-92fbf8740162017115965f1c/opening@6d7734398ff309454aa416a97fa2c36e7ae1be083c61e440a03987fdf1ccf01e": {
-      "source": "Hazzard 8e",
-      "locator": "p. 583",
-      "firstSix": "Abnormal J Osborne waves are relatively",
-      "sha256": "b8115771908c82770a13879138b790209e0e2a0e3f4dccac91e896fc214a6019"
-    },
-    "question/mcq-92fbf8740162017115965f1c/opening@f99e06a0f64127b98dd640760b79f14f0d164a529c6435c0e881239c66aed389": {
-      "source": "Hazzard 8e",
-      "locator": "p. 583",
-      "firstSix": "TABLE 39-4 ELECTROCARDIOGRAM CHANGES IN HYPOTHERMIA",
-      "sha256": "be205838c0b47ad83f0400d146b8cad40850c659f127eab27032db3262952739"
-    },
-    "question/mcq-92fbf8740162017115965f1c/option/0@1a4a1b2c7dd9474cb2c122d8ab40b039e344a7932357d9ab07ba9d415a27bb31": {
-      "source": "Hazzard 8e",
-      "locator": "p. 583",
-      "firstSix": "TABLE 39-4 ELECTROCARDIOGRAM CHANGES IN HYPOTHERMIA",
-      "sha256": "be205838c0b47ad83f0400d146b8cad40850c659f127eab27032db3262952739"
-    },
-    "question/mcq-92fbf8740162017115965f1c/option/1@58b3351c371719474bc9757c86d573d253a8d1172076c0d02cbaac8a53543dac": {
-      "source": "Hazzard 8e",
-      "locator": "p. 583",
-      "firstSix": "TABLE 39-4 ELECTROCARDIOGRAM CHANGES IN HYPOTHERMIA",
-      "sha256": "be205838c0b47ad83f0400d146b8cad40850c659f127eab27032db3262952739"
-    },
-    "question/mcq-92fbf8740162017115965f1c/option/2@84b6612381ae6af0286c7f1eb949d21853bc2fc4747aac4493ac6dcf59ff6b62": {
+    "question/mcq-92fbf8740162017115965f1c/opening@54c24565d6dfd2647fa71793747110716ea756842e7bb3a122aa8d5cb04b0ae4": {
       "source": "Hazzard 8e",
       "locator": "p. 583",
       "firstSix": "TABLE 39-4 ELECTROCARDIOGRAM CHANGES IN HYPOTHERMIA",
       "sha256": "42ab9a81f2ab8be7669a343035b4bfdb25c3e619b54de2e86e614f43c4da6d6c"
     },
-    "question/mcq-92fbf8740162017115965f1c/option/3@665649bd14cdaa8dffe4af56486f6be2dda970d005ac232bafdf3954c35b543a": {
+    "question/mcq-92fbf8740162017115965f1c/opening@b8115771908c82770a13879138b790209e0e2a0e3f4dccac91e896fc214a6019": {
+      "source": "Hazzard 8e",
+      "locator": "p. 583",
+      "firstSix": "Abnormal J Osborne waves are relatively",
+      "sha256": "b8115771908c82770a13879138b790209e0e2a0e3f4dccac91e896fc214a6019"
+    },
+    "question/mcq-92fbf8740162017115965f1c/option/0@2f05fde6d397d4b0db3a3522570f9241780fe971e3c3a0c464f4f82aa792e4c6": {
       "source": "Hazzard 8e",
       "locator": "p. 583",
       "firstSix": "TABLE 39-4 ELECTROCARDIOGRAM CHANGES IN HYPOTHERMIA",
       "sha256": "be205838c0b47ad83f0400d146b8cad40850c659f127eab27032db3262952739"
     },
-    "question/mcq-92fbf8740162017115965f1c/trap@1a18df5aa7b750db02509b37dac56018df5b9fc66614059194a4417028f51048": {
+    "question/mcq-92fbf8740162017115965f1c/option/1@90ece5ddf3a3f2d4e13f907794b6dfda58fff02d33b60dc36453220f26458b42": {
       "source": "Hazzard 8e",
       "locator": "p. 583",
-      "firstSix": "TABLE 39-4 ELECTROCARDIOGRAM CHANGES IN HYPOTHERMIA",
-      "sha256": "be205838c0b47ad83f0400d146b8cad40850c659f127eab27032db3262952739"
+      "firstSix": "Abnormal J Osborne waves are relatively",
+      "sha256": "b8115771908c82770a13879138b790209e0e2a0e3f4dccac91e896fc214a6019"
+    },
+    "question/mcq-92fbf8740162017115965f1c/option/2@9c9ef04ca53b2efbce34a5f4e6c18ef788d22f7b175f5a795e09541ecbbff5f1": {
+      "source": "Hazzard 8e",
+      "locator": "p. 583",
+      "firstSix": "Prolonged QT segment",
+      "sha256": "4ab343cfe14a8e7e0c2f9f59f0a7811ab43a20706c3ce8886d44d952506acc6f"
+    },
+    "question/mcq-92fbf8740162017115965f1c/option/3@8dbddbc155b35eb56c04b1ce3f12913fc6a4c7be8d6cd505fcef1984c760fb3b": {
+      "source": "Hazzard 8e",
+      "locator": "p. 583",
+      "firstSix": "Atrial fibrillation",
+      "sha256": "d7dee9a9c9cfb7ab140c4b065aaab36601f633bdd13101f089cc17846e56e213"
+    },
+    "question/mcq-92fbf8740162017115965f1c/trap@6d5c116b634ac152a77bd4ab084e7a50359c4d0a73e6beef3e979c8b49fef8be": {
+      "source": "Hazzard 8e",
+      "locator": "p. 583",
+      "firstSix": "Prolonged QT segment",
+      "sha256": "4ab343cfe14a8e7e0c2f9f59f0a7811ab43a20706c3ce8886d44d952506acc6f"
     },
     "question/mcq-93d3456b5595260525992482/opening@733f498ec193334a2ab01aa424907839a3ddf61ee2649a776f1817fc627575a2": {
       "source": "Hazzard 8e",
@@ -144571,43 +144571,43 @@
       "firstSix": "Accordingly it is preferable to use",
       "sha256": "372015ebedf79c79291c0a155f864290487f486f5eedc4ee916605ea95e91da8"
     },
-    "question/mcq-e24d400d602cdbfd19fd7089/opening@5f1786c725a1f4bee49fe6edd1875440cd6a16783bc77d48fb62ae89917ca755": {
+    "question/mcq-e24d400d602cdbfd19fd7089/opening@cb6562b079897bfd77ca73eab47245e473e10b815d174697a01ccc1c64ccf153": {
       "source": "Hazzard 8e",
       "locator": "p. 584",
       "firstSix": "Such drugs may accumulate as metabolism",
       "sha256": "c928f115389cc40167b9b32c773f1bc6570d2b5c27f1f1d47aceb3f6541d0dea"
     },
-    "question/mcq-e24d400d602cdbfd19fd7089/opening@cf8c84e0626c95c6901ca6e730fc1dcd10558699ac9cc8f28f6c3a9f3a27511e": {
+    "question/mcq-e24d400d602cdbfd19fd7089/opening@d9a6c49884011aed1afd9e1d8e95f5c35e8394dc713dda5c9cafe9429352993e": {
       "source": "Hazzard 8e",
       "locator": "p. 584",
       "firstSix": "Insulin is ineffective at temperatures below",
       "sha256": "5185f4ea1fce4ac13597a181b0645997c97b1e6493cc6044f7288954fdfc77e0"
     },
-    "question/mcq-e24d400d602cdbfd19fd7089/option/0@7932f8a1f62fa02e7ed26b8f06d3471fd771c16861c2586010418f69a5ba5b25": {
+    "question/mcq-e24d400d602cdbfd19fd7089/option/0@4d3c8fd9f73deece72060d050ce882ca6e59d1d9dd669f84b7d22a8c8450b9c5": {
       "source": "Hazzard 8e",
       "locator": "p. 584",
       "firstSix": "Insulin is ineffective at temperatures below",
       "sha256": "5185f4ea1fce4ac13597a181b0645997c97b1e6493cc6044f7288954fdfc77e0"
     },
-    "question/mcq-e24d400d602cdbfd19fd7089/option/1@cede715f6f0971b7f8dc9f8bfbb0417fc6a7608423654840fbd0e9349bc6d210": {
+    "question/mcq-e24d400d602cdbfd19fd7089/option/1@2ffa83bf9a39a133efd94a2dd429d847d92b123e4fae25aea3ea28d9bd34a946": {
       "source": "Hazzard 8e",
       "locator": "p. 584",
       "firstSix": "Such drugs may accumulate as metabolism",
       "sha256": "c928f115389cc40167b9b32c773f1bc6570d2b5c27f1f1d47aceb3f6541d0dea"
     },
-    "question/mcq-e24d400d602cdbfd19fd7089/option/2@713eaac3003f82b9478fc1a0d41688a21ad8a5373e1abf29382e5eab18d04cc8": {
+    "question/mcq-e24d400d602cdbfd19fd7089/option/2@48a2a12da97b4c16facdb2be68007adbb6aced60c5abbb62652a1c6a10d2c185": {
       "source": "Hazzard 8e",
       "locator": "p. 584",
       "firstSix": "Insulin is ineffective at temperatures below",
       "sha256": "5185f4ea1fce4ac13597a181b0645997c97b1e6493cc6044f7288954fdfc77e0"
     },
-    "question/mcq-e24d400d602cdbfd19fd7089/option/3@9b1f0b3b029b62f0833cb16c150de2555a9b350ecc6d47e06248c0e592bb13fe": {
+    "question/mcq-e24d400d602cdbfd19fd7089/option/3@11eff11d356e470c3fa461b95995ce04493756c0d04ce3d5d02837dbb9891672": {
       "source": "Hazzard 8e",
       "locator": "p. 584",
       "firstSix": "Insulin is ineffective at temperatures below",
       "sha256": "5185f4ea1fce4ac13597a181b0645997c97b1e6493cc6044f7288954fdfc77e0"
     },
-    "question/mcq-e24d400d602cdbfd19fd7089/trap@1a48f54266035dcf23773902176d4a22f9c4d4afdcccecedde3823fce71d5f52": {
+    "question/mcq-e24d400d602cdbfd19fd7089/trap@ee956ee3f0c2d67c26b0b174e8df354dfe26d05bc4fd5717639fae6d7710c997": {
       "source": "Hazzard 8e",
       "locator": "p. 584",
       "firstSix": "Insulin is ineffective at temperatures below",
