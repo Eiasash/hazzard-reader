@@ -487519,20 +487519,20 @@
     "id": "mcq-5ddc6de002298294aecf4637",
     "sourceIndex": 7030,
     "kind": "practice",
-    "q": "A 78-year-old woman is hospitalized with a painful expanding thigh hematoma and large palpable bruises that began at home. A previous colectomy and two deliveries were uneventful. Her sole medication is amlodipine. Hemoglobin has fallen from 12.4 to 8.9 g/dL, platelets are 223,000/µL, prothrombin time is 12 seconds and activated partial thromboplastin time is 78 seconds against an upper limit of 35. Which abnormality should the hematologist urgently investigate?",
+    "q": "A 78-year-old woman has a painful expanding thigh hematoma and large palpable bruises that began without injury. A colectomy and two deliveries were uneventful, and her sole medicine is amlodipine. Platelets are 223 billion/L, prothrombin time is normal and activated partial thromboplastin time is 78 seconds (upper limit 35). Which abnormality should be urgently investigated?",
     "o": [
       "A circulating lupus anticoagulant",
       "Inherited factor eleven deficiency",
-      "An inhibitor of factor eight",
-      "Inherited von Willebrand disease"
+      "Inherited von Willebrand disease",
+      "An inhibitor of factor eight"
     ],
-    "c": 2,
+    "c": 3,
     "accepted": [
-      2
+      3
     ],
     "t": "Hazzard",
-    "explanation": "**New spontaneous muscle bleeding in an older adult warrants urgent investigation for acquired hemophilia. Autoantibodies against factor eight cause the acquired form of hemophilia A.**\n\n**A. A circulating lupus anticoagulant.** This common inhibitor prolongs the assay but usually signals a thrombotic tendency rather than deep spontaneous bleeding.\n**B. Inherited factor eleven deficiency.** Bleeding with this deficiency often follows surgery, whereas her major operation was uneventful and the new bleed was spontaneous.\n**C. An inhibitor of factor eight.** An acquired antibody to factor eight explains the late presentation and intrinsic pathway abnormality.\n**D. Inherited von Willebrand disease.** A history of mucosal or obstetric bleeding would favor this diagnosis over a first deep hematoma late in life.\n\nTrap: A circulating lupus anticoagulant fits the laboratory pattern, but its usual clinical association is thrombosis.\n\nReference · Hazzard 8e, Ch. 96, p. 1512.",
-    "ref": "Hazzard 8e, Ch. 96, p. 1512",
+    "explanation": "**New spontaneous muscle bleeding in an older adult warrants urgent investigation for acquired hemophilia. Autoantibodies against factor eight cause the acquired form of hemophilia A.**\n\n**A. A circulating lupus anticoagulant.** This common inhibitor prolongs the assay but usually signals a thrombotic tendency rather than deep spontaneous bleeding.\n**B. Inherited factor eleven deficiency.** Bleeding with this deficiency often follows surgery, whereas her major operation was uneventful and the new bleed was spontaneous.\n**C. Inherited von Willebrand disease.** A history of mucosal or obstetric bleeding would favor this diagnosis over a first deep hematoma late in life.\n**D. An inhibitor of factor eight.** An acquired antibody to factor eight explains the late presentation and intrinsic pathway abnormality.\n\nTrap: A circulating lupus anticoagulant fits the laboratory pattern, but its usual clinical association is thrombosis.\n\nReference · Hazzard 8e, ch. 96, p. 1512.",
+    "ref": "Hazzard 8e, ch. 96, p. 1512",
     "images": [],
     "topic": 80,
     "law": false,
@@ -487540,9 +487540,12 @@
     "chapterTitle": "Coagulation Disorders",
     "sourceType": "Hazzard practice",
     "sourceChecked": {
+      "release": "practice-laneC-8",
+      "route": "practice-laneC",
       "source": "Hazzard 8e",
-      "locator": "Ch. 96, p. 1512",
-      "outcome": "VERIFIED"
+      "locator": "ch. 96, p. 1512",
+      "outcome": "VERIFIED",
+      "changedAt": "2026-12-16T07:46:03+00:00"
     },
     "optionRationales": [
       [
@@ -487563,14 +487566,14 @@
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". An inhibitor of factor eight.** An acquired antibody to factor eight explains the late presentation and intrinsic pathway abnormality."
+          "body": ". Inherited von Willebrand disease.** A history of mucosal or obstetric bleeding would favor this diagnosis over a first deep hematoma late in life."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Inherited von Willebrand disease.** A history of mucosal or obstetric bleeding would favor this diagnosis over a first deep hematoma late in life."
+          "body": ". An inhibitor of factor eight.** An acquired antibody to factor eight explains the late presentation and intrinsic pathway abnormality."
         }
       ]
     ],
@@ -487599,15 +487602,16 @@
         ]
       },
       {
-        "text": "\nTrap: A circulating lupus anticoagulant fits the laboratory pattern, but its usual clinical association is thrombosis.\n\nReference · Hazzard 8e, Ch. 96, p. 1512."
+        "text": "\nTrap: A circulating lupus anticoagulant fits the laboratory pattern, but its usual clinical association is thrombosis.\n\nReference · Hazzard 8e, ch. 96, p. 1512."
       }
-    ]
+    ],
+    "content_changed": true
   },
   {
     "id": "mcq-c55bf217022d2261a5544f7e",
     "sourceIndex": 7031,
     "kind": "practice",
-    "q": "A 74-year-old woman is assessed in hematology clinic after two brief nosebleeds and new leg petechiae. Her platelet count is 24 billion/L on repeat testing. Hemoglobin and leukocytes are normal, and the smear shows occasional large platelets. Medication review, metabolic testing and viral serology show no secondary cause. She weighs 80 kg, and the team agrees on an initial oral glucocorticoid course. Which initial prescription fits her weight and presentation?",
+    "q": "A 74-year-old woman has had two brief nosebleeds and new leg petechiae. Her platelet count is 24 billion/L on repeat testing, with normal hemoglobin and leukocytes and occasional large platelets on the smear. No secondary cause is found. She weighs 80 kg. Which initial glucocorticoid prescription fits?",
     "o": [
       "Prednisone 20 mg daily",
       "Prednisone 60 mg daily",
@@ -487619,8 +487623,8 @@
       1
     ],
     "t": "Hazzard",
-    "explanation": "**The isolated thrombocytopenia fits newly diagnosed immune thrombocytopenia. Below 30 billion/L with minor bleeding, prednisone can start at 0.5 to 2 mg/kg per day.**\n\n**A. Prednisone 20 mg daily.** This gives less than the recommended starting dose of 0.5 mg/kg per day at her weight.\n**B. Prednisone 60 mg daily.** At 80 kg the lower boundary is 40 mg daily, so 60 mg falls within the initial dose range.\n**C. Dexamethasone 16 mg daily.** The alternative short course uses 40 mg of dexamethasone daily for 4 days.\n**D. Dexamethasone 40 mg weekly.** The amount per dose fits, but the intended pulse is given on 4 consecutive days.\n\nTrap: Prednisone 20 mg daily may seem sufficient with minor mucosal bleeding, but her weight puts it below the starting range.\n\nReference · Hazzard 8e, Ch. 96, p. 1514.",
-    "ref": "Hazzard 8e, Ch. 96, p. 1514",
+    "explanation": "**The isolated thrombocytopenia fits newly diagnosed immune thrombocytopenia. Below 30 billion/L with minor bleeding, prednisone can start at 0.5 to 2 mg/kg per day.**\n\n**A. Prednisone 20 mg daily.** This gives less than the recommended starting dose of 0.5 mg/kg per day at her weight.\n**B. Prednisone 60 mg daily.** At 80 kg the lower boundary is 40 mg daily, so 60 mg falls within the initial dose range.\n**C. Dexamethasone 16 mg daily.** The alternative short course uses 40 mg of dexamethasone daily for 4 days.\n**D. Dexamethasone 40 mg weekly.** The amount per dose fits, but the intended pulse is given on 4 consecutive days.\n\nTrap: Prednisone 20 mg daily may seem sufficient with minor mucosal bleeding, but her weight puts it below the starting range.\n\nReference · Hazzard 8e, ch. 96, p. 1514.",
+    "ref": "Hazzard 8e, ch. 96, p. 1514",
     "images": [],
     "topic": 80,
     "law": false,
@@ -487628,9 +487632,12 @@
     "chapterTitle": "Coagulation Disorders",
     "sourceType": "Hazzard practice",
     "sourceChecked": {
+      "release": "practice-laneC-8",
+      "route": "practice-laneC",
       "source": "Hazzard 8e",
-      "locator": "Ch. 96, p. 1514",
-      "outcome": "VERIFIED"
+      "locator": "ch. 96, p. 1514",
+      "outcome": "VERIFIED",
+      "changedAt": "2026-12-16T07:46:03+00:00"
     },
     "optionRationales": [
       [
@@ -487687,9 +487694,10 @@
         ]
       },
       {
-        "text": "\nTrap: Prednisone 20 mg daily may seem sufficient with minor mucosal bleeding, but her weight puts it below the starting range.\n\nReference · Hazzard 8e, Ch. 96, p. 1514."
+        "text": "\nTrap: Prednisone 20 mg daily may seem sufficient with minor mucosal bleeding, but her weight puts it below the starting range.\n\nReference · Hazzard 8e, ch. 96, p. 1514."
       }
-    ]
+    ],
+    "content_changed": true
   },
   {
     "id": "mcq-a9b1a33f97201bc13b79f91e",
@@ -487783,20 +487791,20 @@
     "id": "mcq-f5cea15d5772e299289c6e05",
     "sourceIndex": 7033,
     "kind": "practice",
-    "q": "A 78-year-old man with a new proximal deep vein thrombosis has completed 5 days of therapeutic low-molecular-weight heparin. His leg swelling is improving, blood pressure is 134/76 mm Hg, weight is 73 kg and calculated creatinine clearance is 38 mL/min. He is entering a home program with a supervised morning medication visit and prefers a single daily dose. Which oral prescription is suitable for the next month, starting now?",
+    "q": "A 78-year-old man with a new proximal deep vein thrombosis has completed 5 days of therapeutic low-molecular-weight heparin. He weighs 73 kg, his creatinine clearance is 38 mL/min, and he prefers a single daily dose. Which oral prescription should start now?",
     "o": [
+      "Edoxaban 30 mg once daily",
       "Edoxaban 60 mg once daily",
       "Rivaroxaban 20 mg once daily",
-      "Rivaroxaban 15 mg once daily",
-      "Edoxaban 30 mg once daily"
+      "Rivaroxaban 15 mg once daily"
     ],
-    "c": 3,
+    "c": 0,
     "accepted": [
-      3
+      0
     ],
     "t": "Hazzard",
-    "explanation": "**For venous thromboembolism, edoxaban follows parenteral treatment and is reduced to 30 mg daily at a creatinine clearance of 15 to 50 mL/min.**\n\n**A. Edoxaban 60 mg once daily.** This is the usual dose after parenteral therapy, but his clearance of 38 mL/min requires a reduction.\n**B. Rivaroxaban 20 mg once daily.** The 20 mg daily regimen follows 21 days of rivaroxaban at 15 mg twice daily.\n**C. Rivaroxaban 15 mg once daily.** A 15 mg dose is used twice daily during initial treatment, followed by 20 mg daily.\n**D. Edoxaban 30 mg once daily.** He has completed the 5-day lead-in and his clearance falls within the renal dose reduction band.\n\nTrap: Edoxaban 60 mg once daily accounts for the completed lead-in but misses the renal adjustment.\n\nReference · Hazzard 8e, Ch. 96, p. 1520.",
-    "ref": "Hazzard 8e, Ch. 96, p. 1520",
+    "explanation": "**For venous thromboembolism, edoxaban follows parenteral treatment and is reduced to 30 mg daily at a creatinine clearance of 15 to 50 mL/min.**\n\n**A. Edoxaban 30 mg once daily.** He has completed the 5-day lead-in and his clearance falls within the renal dose reduction band.\n**B. Edoxaban 60 mg once daily.** This is the usual dose after parenteral therapy, but his clearance of 38 mL/min requires a reduction.\n**C. Rivaroxaban 20 mg once daily.** The 20 mg daily regimen follows 21 days of rivaroxaban at 15 mg twice daily.\n**D. Rivaroxaban 15 mg once daily.** A 15 mg dose is used twice daily during initial treatment, followed by 20 mg daily.\n\nTrap: Edoxaban 60 mg once daily accounts for the completed lead-in but misses the renal adjustment.\n\nReference · Hazzard 8e, ch. 96, p. 1520.",
+    "ref": "Hazzard 8e, ch. 96, p. 1520",
     "images": [],
     "topic": 80,
     "law": false,
@@ -487804,37 +487812,40 @@
     "chapterTitle": "Coagulation Disorders",
     "sourceType": "Hazzard practice",
     "sourceChecked": {
+      "release": "practice-laneC-8",
+      "route": "practice-laneC",
       "source": "Hazzard 8e",
-      "locator": "Ch. 96, p. 1520",
-      "outcome": "VERIFIED"
+      "locator": "ch. 96, p. 1520",
+      "outcome": "VERIFIED",
+      "changedAt": "2026-12-16T07:46:03+00:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Edoxaban 60 mg once daily.** This is the usual dose after parenteral therapy, but his clearance of 38 mL/min requires a reduction."
+          "body": ". Edoxaban 30 mg once daily.** He has completed the 5-day lead-in and his clearance falls within the renal dose reduction band."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Rivaroxaban 20 mg once daily.** The 20 mg daily regimen follows 21 days of rivaroxaban at 15 mg twice daily."
+          "body": ". Edoxaban 60 mg once daily.** This is the usual dose after parenteral therapy, but his clearance of 38 mL/min requires a reduction."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Rivaroxaban 15 mg once daily.** A 15 mg dose is used twice daily during initial treatment, followed by 20 mg daily."
+          "body": ". Rivaroxaban 20 mg once daily.** The 20 mg daily regimen follows 21 days of rivaroxaban at 15 mg twice daily."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Edoxaban 30 mg once daily.** He has completed the 5-day lead-in and his clearance falls within the renal dose reduction band."
+          "body": ". Rivaroxaban 15 mg once daily.** A 15 mg dose is used twice daily during initial treatment, followed by 20 mg daily."
         }
       ]
     ],
@@ -487863,9 +487874,10 @@
         ]
       },
       {
-        "text": "\nTrap: Edoxaban 60 mg once daily accounts for the completed lead-in but misses the renal adjustment.\n\nReference · Hazzard 8e, Ch. 96, p. 1520."
+        "text": "\nTrap: Edoxaban 60 mg once daily accounts for the completed lead-in but misses the renal adjustment.\n\nReference · Hazzard 8e, ch. 96, p. 1520."
       }
-    ]
+    ],
+    "content_changed": true
   },
   {
     "id": "mcq-1b52c8226ecfa5f2da415513",
@@ -583384,6 +583396,1062 @@
     "sourceChecked": {
       "source": "Hazzard 8e",
       "locator": "ch. 39, pp. 582–583",
+      "outcome": "VERIFIED"
+    }
+  },
+  {
+    "id": "mcq-eb262b0222becf0d8a469e15",
+    "sourceIndex": 30137,
+    "kind": "practice",
+    "q": "An 82-year-old man has 2 days of mild breathlessness, with pulse 92 beats/min and saturation 95%. His Wells score is 1.5, making embolism unlikely. D-dimer is 900 μg/L on an assay with a 500 μg/L cutoff. Creatinine clearance is 70 mL/min and he has no contrast allergy. What should be done next?",
+    "o": [
+      "Computed tomographic angiography",
+      "Discharge without any chest imaging",
+      "Ventilation-perfusion lung scan",
+      "Repeat D-dimer in one week"
+    ],
+    "c": 0,
+    "accepted": [
+      0
+    ],
+    "t": "Hazzard",
+    "explanation": "**The age-adjusted D-dimer threshold is age in years times 10 μg/L, 820 μg/L at 82. A positive D-dimer in an outpatient with low clinical probability needs imaging.**\n\n**A. Computed tomographic angiography.** It is the primary imaging test for suspected embolism, and his renal function and lack of contrast allergy permit it.\n**B. Discharge without any chest imaging.** His D-dimer of 900 μg/L exceeds his age-adjusted threshold of 820 μg/L, so embolism is not excluded.\n**C. Ventilation-perfusion lung scan.** Lung scanning is kept for renal insufficiency or contrast allergy, and he has neither.\n**D. Repeat D-dimer in one week.** A positive D-dimer result must be followed by an imaging study rather than a repeat test.\n\nTrap: Discharge without any chest imaging would be right below 820 μg/L, but his 900 μg/L exceeds the age-adjusted threshold.\n\nReference · Hazzard 8e, ch. 96, p. 1519.",
+    "ref": "Hazzard 8e, ch. 96, p. 1519",
+    "images": [],
+    "topic": 80,
+    "law": false,
+    "chapter": "96",
+    "chapterTitle": "Coagulation Disorders",
+    "sourceType": "Hazzard practice",
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Computed tomographic angiography.** It is the primary imaging test for suspected embolism, and his renal function and lack of contrast allergy permit it."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Discharge without any chest imaging.** His D-dimer of 900 μg/L exceeds his age-adjusted threshold of 820 μg/L, so embolism is not excluded."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Ventilation-perfusion lung scan.** Lung scanning is kept for renal insufficiency or contrast allergy, and he has neither."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Repeat D-dimer in one week.** A positive D-dimer result must be followed by an imaging study rather than a repeat test."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**The age-adjusted D-dimer threshold is age in years times 10 μg/L, 820 μg/L at 82. A positive D-dimer in an outpatient with low clinical probability needs imaging.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Discharge without any chest imaging would be right below 820 μg/L, but his 900 μg/L exceeds the age-adjusted threshold.\n\nReference · Hazzard 8e, ch. 96, p. 1519."
+      }
+    ],
+    "sourceChecked": {
+      "source": "Hazzard 8e",
+      "locator": "ch. 96, p. 1519",
+      "outcome": "VERIFIED"
+    }
+  },
+  {
+    "id": "mcq-003df542504723d03e5ab24c",
+    "sourceIndex": 30138,
+    "kind": "practice",
+    "q": "An 81-year-old woman admitted with pneumonia 3 days ago receives twice-daily subcutaneous injections for thrombosis prevention. Today her activated partial thromboplastin time is 44 seconds (upper limit 35) with a normal prothrombin time; both were normal on admission. She has no bleeding. What best explains the result?",
+    "o": [
+      "Lupus anticoagulant antibody",
+      "Acquired factor eight inhibitor",
+      "Dietary vitamin K deficiency",
+      "Low-dose heparin effect"
+    ],
+    "c": 3,
+    "accepted": [
+      3
+    ],
+    "t": "Hazzard",
+    "explanation": "**Subcutaneous heparin for venous thromboembolism prophylaxis is the most common cause of an isolated prolonged activated partial thromboplastin time in hospitalized patients.**\n\n**A. Lupus anticoagulant antibody.** The lupus anticoagulant is the most common acquired inhibitor, but her time was normal on admission and rose on prophylaxis.\n**B. Acquired factor eight inhibitor.** Acquired hemophilia presents with acute subcutaneous, gastrointestinal or muscle bleeding, and she has no bleeding.\n**C. Dietary vitamin K deficiency.** Vitamin K deficiency prolongs the prothrombin time, which is normal here, so it does not explain the result.\n**D. Low-dose heparin effect.** Her time rose after prophylaxis began, and subcutaneous heparin is the commonest cause of this pattern in hospital.\n\nTrap: Lupus anticoagulant antibody is the commonest acquired inhibitor, but a normal admission result that rose on prophylaxis points to heparin.\n\nReference · Hazzard 8e, ch. 96, pp. 1512–1513, Table 96-2.",
+    "ref": "Hazzard 8e, ch. 96, pp. 1512–1513, Table 96-2",
+    "images": [],
+    "topic": 80,
+    "law": false,
+    "chapter": "96",
+    "chapterTitle": "Coagulation Disorders",
+    "sourceType": "Hazzard practice",
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Lupus anticoagulant antibody.** The lupus anticoagulant is the most common acquired inhibitor, but her time was normal on admission and rose on prophylaxis."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Acquired factor eight inhibitor.** Acquired hemophilia presents with acute subcutaneous, gastrointestinal or muscle bleeding, and she has no bleeding."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Dietary vitamin K deficiency.** Vitamin K deficiency prolongs the prothrombin time, which is normal here, so it does not explain the result."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Low-dose heparin effect.** Her time rose after prophylaxis began, and subcutaneous heparin is the commonest cause of this pattern in hospital."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**Subcutaneous heparin for venous thromboembolism prophylaxis is the most common cause of an isolated prolonged activated partial thromboplastin time in hospitalized patients.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Lupus anticoagulant antibody is the commonest acquired inhibitor, but a normal admission result that rose on prophylaxis points to heparin.\n\nReference · Hazzard 8e, ch. 96, pp. 1512–1513, Table 96-2."
+      }
+    ],
+    "sourceChecked": {
+      "source": "Hazzard 8e",
+      "locator": "ch. 96, pp. 1512–1513, Table 96-2",
+      "outcome": "VERIFIED"
+    }
+  },
+  {
+    "id": "mcq-73ab0fbbb460bbe9088d9788",
+    "sourceIndex": 30139,
+    "kind": "practice",
+    "q": "An 84-year-old man has eaten little for 2 weeks in hospital after a stroke. His prothrombin time is now 18 seconds (upper limit 13) with a normal activated partial thromboplastin time; both were normal on admission. Liver enzymes and albumin are normal, and he takes no anticoagulant. What best explains the result?",
+    "o": [
+      "Heparin prophylaxis effect",
+      "Early chronic liver disease",
+      "Inherited factor seven deficiency",
+      "Dietary vitamin K deficiency"
+    ],
+    "c": 3,
+    "accepted": [
+      3
+    ],
+    "t": "Hazzard",
+    "explanation": "**Prothrombin time prolongation is commonly seen in older hospitalized patients who become vitamin K deficient from reduced intake of foods rich in vitamin K.**\n\n**A. Heparin prophylaxis effect.** Subcutaneous heparin prolongs the activated partial thromboplastin time, which is normal here.\n**B. Early chronic liver disease.** Early liver disease can prolong the prothrombin time, but his liver enzymes and albumin are normal.\n**C. Inherited factor seven deficiency.** An inherited deficiency would have prolonged the prothrombin time on admission, which was normal.\n**D. Dietary vitamin K deficiency.** Two weeks of poor intake in hospital is the classic setting for vitamin K deficiency with an isolated prolonged prothrombin time.\n\nTrap: Early chronic liver disease can prolong the prothrombin time alone, but his liver tests are normal and his intake has been poor.\n\nReference · Hazzard 8e, ch. 96, pp. 1512–1513, Table 96-2.",
+    "ref": "Hazzard 8e, ch. 96, pp. 1512–1513, Table 96-2",
+    "images": [],
+    "topic": 80,
+    "law": false,
+    "chapter": "96",
+    "chapterTitle": "Coagulation Disorders",
+    "sourceType": "Hazzard practice",
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Heparin prophylaxis effect.** Subcutaneous heparin prolongs the activated partial thromboplastin time, which is normal here."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Early chronic liver disease.** Early liver disease can prolong the prothrombin time, but his liver enzymes and albumin are normal."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Inherited factor seven deficiency.** An inherited deficiency would have prolonged the prothrombin time on admission, which was normal."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Dietary vitamin K deficiency.** Two weeks of poor intake in hospital is the classic setting for vitamin K deficiency with an isolated prolonged prothrombin time."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**Prothrombin time prolongation is commonly seen in older hospitalized patients who become vitamin K deficient from reduced intake of foods rich in vitamin K.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Early chronic liver disease can prolong the prothrombin time alone, but his liver tests are normal and his intake has been poor.\n\nReference · Hazzard 8e, ch. 96, pp. 1512–1513, Table 96-2."
+      }
+    ],
+    "sourceChecked": {
+      "source": "Hazzard 8e",
+      "locator": "ch. 96, pp. 1512–1513, Table 96-2",
+      "outcome": "VERIFIED"
+    }
+  },
+  {
+    "id": "mcq-6d06d4769bd40b5cf33c539e",
+    "sourceIndex": 30140,
+    "kind": "practice",
+    "q": "A 78-year-old woman has a platelet count of 42 billion/L on routine testing before cataract surgery. She has no bruising or bleeding. Hemoglobin, white cells and mean red cell volume are normal, and the blood film shows platelet clumps. Which test should come next?",
+    "o": [
+      "Bone marrow aspirate and biopsy",
+      "Hepatitis C virus serology",
+      "Recount in a citrate tube",
+      "Vitamin B12 and folate levels"
+    ],
+    "c": 2,
+    "accepted": [
+      2
+    ],
+    "t": "Hazzard",
+    "explanation": "**Spurious thrombocytopenia results from platelet clumping in the presence of the anticoagulant in some collection tubes. It is identified by clumps on the film and a repeat count in blood drawn into citrate.**\n\n**A. Bone marrow aspirate and biopsy.** Marrow examination is reserved for selected patients with other unexplained cytopenia, and her other counts are normal.\n**B. Hepatitis C virus serology.** Hepatitis C serology belongs to the evaluation of immune thrombocytopenia, but platelet clumps point first to a spurious count.\n**C. Recount in a citrate tube.** Platelet clumps on the film point to a spurious count, which a repeat count in citrate confirms.\n**D. Vitamin B12 and folate levels.** Nutrient deficiency lowers platelet production, but her normal red cell size and the clumps point to a spurious count.\n\nTrap: Hepatitis C virus serology fits the evaluation of immune thrombocytopenia, but platelet clumps call for a citrate recount first.\n\nReference · Hazzard 8e, ch. 96, pp. 1513–1515.",
+    "ref": "Hazzard 8e, ch. 96, pp. 1513–1515",
+    "images": [],
+    "topic": 80,
+    "law": false,
+    "chapter": "96",
+    "chapterTitle": "Coagulation Disorders",
+    "sourceType": "Hazzard practice",
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Bone marrow aspirate and biopsy.** Marrow examination is reserved for selected patients with other unexplained cytopenia, and her other counts are normal."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Hepatitis C virus serology.** Hepatitis C serology belongs to the evaluation of immune thrombocytopenia, but platelet clumps point first to a spurious count."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Recount in a citrate tube.** Platelet clumps on the film point to a spurious count, which a repeat count in citrate confirms."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Vitamin B12 and folate levels.** Nutrient deficiency lowers platelet production, but her normal red cell size and the clumps point to a spurious count."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**Spurious thrombocytopenia results from platelet clumping in the presence of the anticoagulant in some collection tubes. It is identified by clumps on the film and a repeat count in blood drawn into citrate.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Hepatitis C virus serology fits the evaluation of immune thrombocytopenia, but platelet clumps call for a citrate recount first.\n\nReference · Hazzard 8e, ch. 96, pp. 1513–1515."
+      }
+    ],
+    "sourceChecked": {
+      "source": "Hazzard 8e",
+      "locator": "ch. 96, pp. 1513–1515",
+      "outcome": "VERIFIED"
+    }
+  },
+  {
+    "id": "mcq-1b8747bd66b1e112f9580d7e",
+    "sourceIndex": 30141,
+    "kind": "practice",
+    "q": "An 80-year-old man has new leg petechiae. Six days ago he began trimethoprim-sulfamethoxazole for a urinary infection, and he has taken furosemide and amlodipine for 3 years. Platelets have fallen from 210 to 28 billion/L, with normal hemoglobin and white cells. Which step comes first?",
+    "o": [
+      "Halve the trimethoprim-sulfamethoxazole",
+      "Stop the long-term furosemide",
+      "Stop the trimethoprim-sulfamethoxazole",
+      "Start prednisone at 1 mg/kg"
+    ],
+    "c": 2,
+    "accepted": [
+      2
+    ],
+    "t": "Hazzard",
+    "explanation": "**Drug-induced thrombocytopenia is the most common cause of thrombocytopenia in older adults. It is usually evident within the first week after starting the causative drug.**\n\n**A. Halve the trimethoprim-sulfamethoxazole.** Drug-induced thrombocytopenia involves accelerated antibody-mediated clearance, so continued exposure at a lower dose keeps the cause.\n**B. Stop the long-term furosemide.** Furosemide can cause thrombocytopenia, but he has taken it for 3 years, far beyond the usual first week.\n**C. Stop the trimethoprim-sulfamethoxazole.** It was started 6 days ago, and drug-induced thrombocytopenia usually appears within the first week of a new drug.\n**D. Start prednisone at 1 mg/kg.** Primary immune thrombocytopenia is diagnosed in the absence of other causes, and a newly started drug is the likely cause here.\n\nTrap: Stop the long-term furosemide is tempting because furosemide is on the list, but timing within the first week points to the new antibiotic.\n\nReference · Hazzard 8e, ch. 96, p. 1514, Table 96-4.",
+    "ref": "Hazzard 8e, ch. 96, p. 1514, Table 96-4",
+    "images": [],
+    "topic": 80,
+    "law": false,
+    "chapter": "96",
+    "chapterTitle": "Coagulation Disorders",
+    "sourceType": "Hazzard practice",
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Halve the trimethoprim-sulfamethoxazole.** Drug-induced thrombocytopenia involves accelerated antibody-mediated clearance, so continued exposure at a lower dose keeps the cause."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Stop the long-term furosemide.** Furosemide can cause thrombocytopenia, but he has taken it for 3 years, far beyond the usual first week."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Stop the trimethoprim-sulfamethoxazole.** It was started 6 days ago, and drug-induced thrombocytopenia usually appears within the first week of a new drug."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Start prednisone at 1 mg/kg.** Primary immune thrombocytopenia is diagnosed in the absence of other causes, and a newly started drug is the likely cause here."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**Drug-induced thrombocytopenia is the most common cause of thrombocytopenia in older adults. It is usually evident within the first week after starting the causative drug.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Stop the long-term furosemide is tempting because furosemide is on the list, but timing within the first week points to the new antibiotic.\n\nReference · Hazzard 8e, ch. 96, p. 1514, Table 96-4."
+      }
+    ],
+    "sourceChecked": {
+      "source": "Hazzard 8e",
+      "locator": "ch. 96, p. 1514, Table 96-4",
+      "outcome": "VERIFIED"
+    }
+  },
+  {
+    "id": "mcq-d7ed304997c595fe2a3b0825",
+    "sourceIndex": 30142,
+    "kind": "practice",
+    "q": "A 77-year-old woman developed a proximal deep vein thrombosis 3 weeks after elective hip replacement. She has no previous thrombosis or cancer, and her bleeding risk is low. She is taking apixaban and asks how long treatment will last. What duration should be planned?",
+    "o": [
+      "Six weeks, then stop",
+      "Three months, then stop",
+      "One year, then stop",
+      "Indefinite, with review"
+    ],
+    "c": 1,
+    "accepted": [
+      1
+    ],
+    "t": "Hazzard",
+    "explanation": "**Venous thromboembolism provoked by a transient risk factor such as surgery has a low recurrence risk, and 3 months of treatment is sufficient. Extended therapy beyond 3 months is reserved for unprovoked thrombosis.**\n\n**A. Six weeks, then stop.** A provoked thrombosis is treated for 3 months, so 6 weeks falls short of the sufficient course.\n**B. Three months, then stop.** Her thrombosis was provoked by surgery, a transient risk factor, so a 3-month course is sufficient.\n**C. One year, then stop.** Treatment beyond 3 months is reserved for unprovoked thrombosis, whereas hers followed surgery.\n**D. Indefinite, with review.** Extended therapy suits unprovoked thrombosis with low to moderate bleeding risk, not a thrombosis after surgery.\n\nTrap: Indefinite, with review suits unprovoked thrombosis, but surgery was a transient trigger for hers.\n\nReference · Hazzard 8e, ch. 96, p. 1521.",
+    "ref": "Hazzard 8e, ch. 96, p. 1521",
+    "images": [],
+    "topic": 80,
+    "law": false,
+    "chapter": "96",
+    "chapterTitle": "Coagulation Disorders",
+    "sourceType": "Hazzard practice",
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Six weeks, then stop.** A provoked thrombosis is treated for 3 months, so 6 weeks falls short of the sufficient course."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Three months, then stop.** Her thrombosis was provoked by surgery, a transient risk factor, so a 3-month course is sufficient."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". One year, then stop.** Treatment beyond 3 months is reserved for unprovoked thrombosis, whereas hers followed surgery."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Indefinite, with review.** Extended therapy suits unprovoked thrombosis with low to moderate bleeding risk, not a thrombosis after surgery."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**Venous thromboembolism provoked by a transient risk factor such as surgery has a low recurrence risk, and 3 months of treatment is sufficient. Extended therapy beyond 3 months is reserved for unprovoked thrombosis.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Indefinite, with review suits unprovoked thrombosis, but surgery was a transient trigger for hers.\n\nReference · Hazzard 8e, ch. 96, p. 1521."
+      }
+    ],
+    "sourceChecked": {
+      "source": "Hazzard 8e",
+      "locator": "ch. 96, p. 1521",
+      "outcome": "VERIFIED"
+    }
+  },
+  {
+    "id": "mcq-86c6fb4c451d935ff6efb087",
+    "sourceIndex": 30143,
+    "kind": "practice",
+    "q": "An 81-year-old man with atrial fibrillation takes warfarin, with 72% of time in the therapeutic range. He takes naproxen daily for knee osteoarthritis. Blood pressure is 128/76 mm Hg, and his bleeding risk score is 3. Which change best lowers his bleeding risk?",
+    "o": [
+      "Stop warfarin due to the bleeding score",
+      "Switch warfarin to apixaban",
+      "Halve the daily naproxen dose",
+      "Replace naproxen with acetaminophen"
+    ],
+    "c": 3,
+    "accepted": [
+      3
+    ],
+    "t": "Hazzard",
+    "explanation": "**Bleeding risk scores should not exclude patients from anticoagulation but should identify and eliminate modifiable bleeding risk factors. Concomitant nonsteroidal anti-inflammatory drug use is managed by replacing the drug with acetaminophen or a selective cyclooxygenase-2 inhibitor.**\n\n**A. Stop warfarin due to the bleeding score.** Bleeding risk tools should not be used to exclude patients from anticoagulant therapy.\n**B. Switch warfarin to apixaban.** Switching is suggested for highly variable time in therapeutic range, whereas his 72% is stable.\n**C. Halve the daily naproxen dose.** A lower dose remains a nonsteroidal anti-inflammatory drug, which should be replaced rather than reduced.\n**D. Replace naproxen with acetaminophen.** Concomitant nonsteroidal anti-inflammatory drug use is a modifiable bleeding risk, and acetaminophen is the suggested replacement.\n\nTrap: Stop warfarin due to the bleeding score is a common reflex, but the score should guide correction of modifiable risks.\n\nReference · Hazzard 8e, ch. 96, pp. 1521–1522, Tables 96-8 and 96-9.",
+    "ref": "Hazzard 8e, ch. 96, pp. 1521–1522, Tables 96-8 and 96-9",
+    "images": [],
+    "topic": 80,
+    "law": false,
+    "chapter": "96",
+    "chapterTitle": "Coagulation Disorders",
+    "sourceType": "Hazzard practice",
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Stop warfarin due to the bleeding score.** Bleeding risk tools should not be used to exclude patients from anticoagulant therapy."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Switch warfarin to apixaban.** Switching is suggested for highly variable time in therapeutic range, whereas his 72% is stable."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Halve the daily naproxen dose.** A lower dose remains a nonsteroidal anti-inflammatory drug, which should be replaced rather than reduced."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Replace naproxen with acetaminophen.** Concomitant nonsteroidal anti-inflammatory drug use is a modifiable bleeding risk, and acetaminophen is the suggested replacement."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**Bleeding risk scores should not exclude patients from anticoagulation but should identify and eliminate modifiable bleeding risk factors. Concomitant nonsteroidal anti-inflammatory drug use is managed by replacing the drug with acetaminophen or a selective cyclooxygenase-2 inhibitor.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Stop warfarin due to the bleeding score is a common reflex, but the score should guide correction of modifiable risks.\n\nReference · Hazzard 8e, ch. 96, pp. 1521–1522, Tables 96-8 and 96-9."
+      }
+    ],
+    "sourceChecked": {
+      "source": "Hazzard 8e",
+      "locator": "ch. 96, pp. 1521–1522, Tables 96-8 and 96-9",
+      "outcome": "VERIFIED"
+    }
+  },
+  {
+    "id": "mcq-8e971c538dcb5e4568a3d16a",
+    "sourceIndex": 30144,
+    "kind": "practice",
+    "q": "A 76-year-old man has an unprovoked proximal deep vein thrombosis. A lupus anticoagulant test sent on the day of diagnosis is positive. He has had no previous clot or pregnancy-related history to consider. How should the positive result be handled?",
+    "o": [
+      "Repeat testing after 1 week",
+      "Repeat testing after 12 weeks",
+      "Diagnose the syndrome from this test",
+      "Dismiss it as an age-related result"
+    ],
+    "c": 1,
+    "accepted": [
+      1
+    ],
+    "t": "Hazzard",
+    "explanation": "**Antiphospholipid antibody titers may be transiently positive at the time of an acute thrombotic event. An initial positive test should be repeated after at least 12 weeks to confirm antiphospholipid syndrome.**\n\n**A. Repeat testing after 1 week.** A repeat at 1 week is too early, because confirmation requires an interval of at least 12 weeks.\n**B. Repeat testing after 12 weeks.** Confirmation needs a persistently positive test after at least 12 weeks.\n**C. Diagnose the syndrome from this test.** Antibodies may be transiently positive at the time of an acute thrombosis, so one test cannot confirm the syndrome.\n**D. Dismiss it as an age-related result.** Antibody prevalence rises with age, but he has had a thrombosis, so the result needs confirmation.\n\nTrap: Diagnose the syndrome from this test is tempting with a thrombosis, but antibodies may be transiently positive during an acute event.\n\nReference · Hazzard 8e, ch. 96, p. 1516.",
+    "ref": "Hazzard 8e, ch. 96, p. 1516",
+    "images": [],
+    "topic": 80,
+    "law": false,
+    "chapter": "96",
+    "chapterTitle": "Coagulation Disorders",
+    "sourceType": "Hazzard practice",
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Repeat testing after 1 week.** A repeat at 1 week is too early, because confirmation requires an interval of at least 12 weeks."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Repeat testing after 12 weeks.** Confirmation needs a persistently positive test after at least 12 weeks."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Diagnose the syndrome from this test.** Antibodies may be transiently positive at the time of an acute thrombosis, so one test cannot confirm the syndrome."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Dismiss it as an age-related result.** Antibody prevalence rises with age, but he has had a thrombosis, so the result needs confirmation."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**Antiphospholipid antibody titers may be transiently positive at the time of an acute thrombotic event. An initial positive test should be repeated after at least 12 weeks to confirm antiphospholipid syndrome.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Diagnose the syndrome from this test is tempting with a thrombosis, but antibodies may be transiently positive during an acute event.\n\nReference · Hazzard 8e, ch. 96, p. 1516."
+      }
+    ],
+    "sourceChecked": {
+      "source": "Hazzard 8e",
+      "locator": "ch. 96, p. 1516",
+      "outcome": "VERIFIED"
+    }
+  },
+  {
+    "id": "mcq-f8a2e497cc179c1f260067b2",
+    "sourceIndex": 30145,
+    "kind": "practice",
+    "q": "An 80-year-old woman has an acute pulmonary embolism with right ventricular dilatation on computed tomography. Blood pressure is 118/70 mm Hg against her usual 130/80, and she is alert with saturation 94% on 2 L/min oxygen. Creatinine clearance is 60 mL/min. Which initial treatment fits?",
+    "o": [
+      "Low-molecular-weight heparin",
+      "Systemic thrombolytic therapy",
+      "Catheter-directed thrombolysis",
+      "Warfarin without heparin overlap"
+    ],
+    "c": 0,
+    "accepted": [
+      0
+    ],
+    "t": "Hazzard",
+    "explanation": "**Systemic thrombolysis may be warranted with hemodynamic compromise, a systolic pressure below 90 mm Hg or a fall of 40 mm Hg or more. Patients older than 75 had significantly more major bleeding with thrombolysis.**\n\n**A. Low-molecular-weight heparin.** Without hemodynamic compromise she needs anticoagulation, and low-molecular-weight heparin has fewer complications than unfractionated heparin.\n**B. Systemic thrombolytic therapy.** Her systolic pressure of 118 mm Hg has fallen by 12, short of the compromise that warrants systemic thrombolysis.\n**C. Catheter-directed thrombolysis.** The role of thrombolysis with right ventricular dysfunction but no hemodynamic compromise is less clear, so it is not the first choice for her.\n**D. Warfarin without heparin overlap.** Warfarin must be overlapped with a parenteral anticoagulant for at least 5 days because of its delayed effect.\n\nTrap: Systemic thrombolytic therapy is tempting with a dilated right ventricle, but her pressure has not fallen by 40 mm Hg or below 90.\n\nReference · Hazzard 8e, ch. 96, pp. 1520–1521.",
+    "ref": "Hazzard 8e, ch. 96, pp. 1520–1521",
+    "images": [],
+    "topic": 80,
+    "law": false,
+    "chapter": "96",
+    "chapterTitle": "Coagulation Disorders",
+    "sourceType": "Hazzard practice",
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Low-molecular-weight heparin.** Without hemodynamic compromise she needs anticoagulation, and low-molecular-weight heparin has fewer complications than unfractionated heparin."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Systemic thrombolytic therapy.** Her systolic pressure of 118 mm Hg has fallen by 12, short of the compromise that warrants systemic thrombolysis."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Catheter-directed thrombolysis.** The role of thrombolysis with right ventricular dysfunction but no hemodynamic compromise is less clear, so it is not the first choice for her."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Warfarin without heparin overlap.** Warfarin must be overlapped with a parenteral anticoagulant for at least 5 days because of its delayed effect."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**Systemic thrombolysis may be warranted with hemodynamic compromise, a systolic pressure below 90 mm Hg or a fall of 40 mm Hg or more. Patients older than 75 had significantly more major bleeding with thrombolysis.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Systemic thrombolytic therapy is tempting with a dilated right ventricle, but her pressure has not fallen by 40 mm Hg or below 90.\n\nReference · Hazzard 8e, ch. 96, pp. 1520–1521."
+      }
+    ],
+    "sourceChecked": {
+      "source": "Hazzard 8e",
+      "locator": "ch. 96, pp. 1520–1521",
+      "outcome": "VERIFIED"
+    }
+  },
+  {
+    "id": "mcq-bcf47bd71ffca2735e5852de",
+    "sourceIndex": 30146,
+    "kind": "practice",
+    "q": "An 83-year-old man has sudden pleuritic pain and breathlessness 2 weeks after hip fracture surgery, with heart rate 108 beats/min. His Wells score is 6, making embolism likely. Creatinine clearance is 18 mL/min, and his chest radiograph is normal. Which test should come next?",
+    "o": [
+      "Computed tomography angiography",
+      "D-dimer before any imaging",
+      "Ventilation-perfusion lung scan",
+      "Repeat chest radiography"
+    ],
+    "c": 2,
+    "accepted": [
+      2
+    ],
+    "t": "Hazzard",
+    "explanation": "**Ventilation-perfusion scanning remains useful in older patients with renal insufficiency or contrast allergy. Its performance improves when paired with a normal chest radiograph and pretest probability.**\n\n**A. Computed tomography angiography.** It is the primary test except when contraindicated by severe renal insufficiency, as with his clearance of 18 mL/min.\n**B. D-dimer before any imaging.** Any patient with high clinical probability needs imaging, whatever the D-dimer result.\n**C. Ventilation-perfusion lung scan.** His severe renal insufficiency favors lung scanning, which performs better with his normal radiograph.\n**D. Repeat chest radiography.** Chest radiography mainly excludes other causes, and most radiographs are normal with embolism.\n\nTrap: Computed tomography angiography is the usual first test, but severe renal insufficiency contraindicates it.\n\nReference · Hazzard 8e, ch. 96, p. 1519, Table 96-6.",
+    "ref": "Hazzard 8e, ch. 96, p. 1519, Table 96-6",
+    "images": [],
+    "topic": 80,
+    "law": false,
+    "chapter": "96",
+    "chapterTitle": "Coagulation Disorders",
+    "sourceType": "Hazzard practice",
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Computed tomography angiography.** It is the primary test except when contraindicated by severe renal insufficiency, as with his clearance of 18 mL/min."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". D-dimer before any imaging.** Any patient with high clinical probability needs imaging, whatever the D-dimer result."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Ventilation-perfusion lung scan.** His severe renal insufficiency favors lung scanning, which performs better with his normal radiograph."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Repeat chest radiography.** Chest radiography mainly excludes other causes, and most radiographs are normal with embolism."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**Ventilation-perfusion scanning remains useful in older patients with renal insufficiency or contrast allergy. Its performance improves when paired with a normal chest radiograph and pretest probability.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Computed tomography angiography is the usual first test, but severe renal insufficiency contraindicates it.\n\nReference · Hazzard 8e, ch. 96, p. 1519, Table 96-6."
+      }
+    ],
+    "sourceChecked": {
+      "source": "Hazzard 8e",
+      "locator": "ch. 96, p. 1519, Table 96-6",
+      "outcome": "VERIFIED"
+    }
+  },
+  {
+    "id": "mcq-1662fcc9226a1cc06b398ce0",
+    "sourceIndex": 30147,
+    "kind": "practice",
+    "q": "An 82-year-old woman taking warfarin for atrial fibrillation has a subdural hematoma with falling consciousness, and the neurosurgeon plans evacuation within the hour. Her international normalized ratio is 3.4. Which reversal agent is needed now?",
+    "o": [
+      "Intravenous vitamin K infusion",
+      "Intravenous protamine sulfate",
+      "Prothrombin complex concentrate",
+      "Idarucizumab antibody fragments"
+    ],
+    "c": 2,
+    "accepted": [
+      2
+    ],
+    "t": "Hazzard",
+    "explanation": "**Warfarin can be reversed with vitamin K, which takes about 24 hours, or with four-factor prothrombin complex concentrates when immediate reversal is required.**\n\n**A. Intravenous vitamin K infusion.** Vitamin K takes about 24 hours to reverse warfarin, too slow for surgery within the hour.\n**B. Intravenous protamine sulfate.** Protamine reverses heparin and to some extent low-molecular-weight heparin, not warfarin.\n**C. Prothrombin complex concentrate.** Surgery within the hour requires immediate reversal, which four-factor concentrates provide.\n**D. Idarucizumab antibody fragments.** Idarucizumab neutralizes dabigatran, whereas she takes warfarin.\n\nTrap: Intravenous vitamin K infusion is part of warfarin reversal, but it takes about 24 hours and surgery is within the hour.\n\nReference · Hazzard 8e, ch. 96, p. 1522.",
+    "ref": "Hazzard 8e, ch. 96, p. 1522",
+    "images": [],
+    "topic": 80,
+    "law": false,
+    "chapter": "96",
+    "chapterTitle": "Coagulation Disorders",
+    "sourceType": "Hazzard practice",
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Intravenous vitamin K infusion.** Vitamin K takes about 24 hours to reverse warfarin, too slow for surgery within the hour."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Intravenous protamine sulfate.** Protamine reverses heparin and to some extent low-molecular-weight heparin, not warfarin."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Prothrombin complex concentrate.** Surgery within the hour requires immediate reversal, which four-factor concentrates provide."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Idarucizumab antibody fragments.** Idarucizumab neutralizes dabigatran, whereas she takes warfarin."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**Warfarin can be reversed with vitamin K, which takes about 24 hours, or with four-factor prothrombin complex concentrates when immediate reversal is required.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Intravenous vitamin K infusion is part of warfarin reversal, but it takes about 24 hours and surgery is within the hour.\n\nReference · Hazzard 8e, ch. 96, p. 1522."
+      }
+    ],
+    "sourceChecked": {
+      "source": "Hazzard 8e",
+      "locator": "ch. 96, p. 1522",
+      "outcome": "VERIFIED"
+    }
+  },
+  {
+    "id": "mcq-6be0a8f68c679f087329fc61",
+    "sourceIndex": 30148,
+    "kind": "practice",
+    "q": "A 77-year-old man with a proximal deep vein thrombosis is on day 6 of enoxaparin, with warfarin started on day 1. His international normalized ratio was 1.7 yesterday and 2.3 today. Which step fits today?",
+    "o": [
+      "Keep enoxaparin one more day",
+      "Stop the enoxaparin today",
+      "Keep enoxaparin 5 extra days",
+      "Raise the warfarin dose"
+    ],
+    "c": 0,
+    "accepted": [
+      0
+    ],
+    "t": "Hazzard",
+    "explanation": "**Warfarin is overlapped with a parenteral anticoagulant for at least 5 days and until the international normalized ratio exceeds 2.0 for at least 24 hours.**\n\n**A. Keep enoxaparin one more day.** Five days are complete, but his ratio has exceeded 2.0 for less than 24 hours.\n**B. Stop the enoxaparin today.** The ratio must exceed 2.0 for at least 24 hours, and his reached 2.3 only today.\n**C. Keep enoxaparin 5 extra days.** The 5-day minimum is already met, so only the 24-hour ratio condition remains.\n**D. Raise the warfarin dose.** His ratio of 2.3 lies within the therapeutic window of 2.0 to 3.0.\n\nTrap: Stop the enoxaparin today looks right with a ratio of 2.3, but it has been above 2.0 for less than 24 hours.\n\nReference · Hazzard 8e, ch. 96, p. 1520.",
+    "ref": "Hazzard 8e, ch. 96, p. 1520",
+    "images": [],
+    "topic": 80,
+    "law": false,
+    "chapter": "96",
+    "chapterTitle": "Coagulation Disorders",
+    "sourceType": "Hazzard practice",
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Keep enoxaparin one more day.** Five days are complete, but his ratio has exceeded 2.0 for less than 24 hours."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Stop the enoxaparin today.** The ratio must exceed 2.0 for at least 24 hours, and his reached 2.3 only today."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Keep enoxaparin 5 extra days.** The 5-day minimum is already met, so only the 24-hour ratio condition remains."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Raise the warfarin dose.** His ratio of 2.3 lies within the therapeutic window of 2.0 to 3.0."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**Warfarin is overlapped with a parenteral anticoagulant for at least 5 days and until the international normalized ratio exceeds 2.0 for at least 24 hours.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Stop the enoxaparin today looks right with a ratio of 2.3, but it has been above 2.0 for less than 24 hours.\n\nReference · Hazzard 8e, ch. 96, p. 1520."
+      }
+    ],
+    "sourceChecked": {
+      "source": "Hazzard 8e",
+      "locator": "ch. 96, p. 1520",
       "outcome": "VERIFIED"
     }
   }
