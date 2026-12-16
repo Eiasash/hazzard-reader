@@ -273,12 +273,14 @@ window.HazzardCreateAnswerHighlightView=({KEY, read, items, write})=>{
       const q=map.get(m.questionId),ref=evidence.questions[m.questionId];let chapter=null,sitting=null,sittingLabel='',questionNumber=null,label=m.questionId,unplaced=true,context=null;
       if(q){const hazzard=/^Hazzard(?: practice)?$/i.test(q.sourceType||'')||!q.sourceType&&(/Hazzard/i.test(q.ref||'')||/^\d+$/.test(q.chapter||'')&&!q.law&&!q.suppliedArticle);if(hazzard)chapter=(ref?.chapters?.length?ref.chapters:[q.bookChapter||q.chapter]).map(String).find(c=>/^\d+$/.test(c))||null;
         label=HazzardMCQ.sourceLabel(q);if(q.kind==='past'){sitting=ref?.sitting||q.t||null;sittingLabel=HazzardEvidence.sittingLabel(sitting);questionNumber=q.examNumber??ref?.number??null;}
-        if(!indexed.has(q.id))indexed.set(q.id,indexedRegions(canonicalRoot(q),q));
-        const regions=indexed.get(q.id),hit=locatePassage(q,regions,m);
-        unplaced=!hit;
-        if(hit){
-          const regionIx=regions.find(r=>r.option===hit.option)?.ix;
-          if(regionIx&&passage)context=passage(regionIx,hit.start,hit.end);
+        if(HazzardQuestionData.ready(q)){
+          if(!indexed.has(q.id))indexed.set(q.id,indexedRegions(canonicalRoot(q),q));
+          const regions=indexed.get(q.id),hit=locatePassage(q,regions,m);
+          unplaced=!hit;
+          if(hit){
+            const regionIx=regions.find(r=>r.option===hit.option)?.ix;
+            if(regionIx&&passage)context=passage(regionIx,hit.start,hit.end);
+          }
         }
       }
       return {...m,context,chapter,sitting,sittingLabel,questionNumber,label,unplaced};
