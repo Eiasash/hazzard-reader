@@ -148920,6 +148920,258 @@
       "locator": "section: פרק ב׳ – עקרונות יסוד",
       "firstSix": "ג תושב המעונין לעבור מקופת חולים",
       "sha256": "fd8f4fd70c63984e25534022431123edbe935054bb0044c00e7439cd78ea3324"
+    },
+    "question/mcq-290d5c9089628e6abf7b00fc/opening@330c7097c9001bfaec5cb9216279d918c8f0d0cc9f817863f72e247b62fb5dcf": {
+      "source": "guidelines/PMC5812314-Dooling-2018-ACIP-recombinant-zoster-vaccine-MMWR-fulltext.xml",
+      "locator": "section: Clinical Guidance",
+      "firstSix": "Care should be taken not to",
+      "sha256": "7ec0fd68b118c9bfb49635223a6593e1cb408d9bac16f6f84a9b06c47e04170c"
+    },
+    "question/mcq-290d5c9089628e6abf7b00fc/opening@eebb3adf432d96c4704ff6d494de383d5e0616f4cfd3f250554d8dd81a344ed5": {
+      "source": "guidelines/PMC5812314-Dooling-2018-ACIP-recombinant-zoster-vaccine-MMWR-fulltext.xml",
+      "locator": "section: Clinical Guidance",
+      "firstSix": "Two doses of the vaccine are",
+      "sha256": "ec2c00418f81b3ff8e05994132ffefe5a6bf842bf5db04fb1c92b8ea962bcf5b"
+    },
+    "question/mcq-290d5c9089628e6abf7b00fc/option/0@85f100455bde0373b20ab9e549952b8b15901ea02defc13a446be907c8d2085f": {
+      "source": "guidelines/PMC5812314-Dooling-2018-ACIP-recombinant-zoster-vaccine-MMWR-fulltext.xml",
+      "locator": "section: Clinical Guidance",
+      "firstSix": "Two doses of the vaccine are",
+      "sha256": "ec2c00418f81b3ff8e05994132ffefe5a6bf842bf5db04fb1c92b8ea962bcf5b"
+    },
+    "question/mcq-290d5c9089628e6abf7b00fc/option/0@d9269858d013101e3bc497d2b38a91a81c14256f3bae909df0941cd741a58dfc": {
+      "source": "guidelines/PMC5812314-Dooling-2018-ACIP-recombinant-zoster-vaccine-MMWR-fulltext.xml",
+      "locator": "section: Clinical Guidance",
+      "firstSix": "The vaccine series need not be",
+      "sha256": "4d746160ba025f7a548afcf8cb8c4a451caa53d57098f2eff72704563e5a17ec"
+    },
+    "question/mcq-290d5c9089628e6abf7b00fc/option/1@97ad35f01ac5ae8d1a58d1d89b9a4ccda77d84f2253f2ab474b259f8e5b5f7c4": {
+      "source": "guidelines/PMC5812314-Dooling-2018-ACIP-recombinant-zoster-vaccine-MMWR-fulltext.xml",
+      "locator": "section: Clinical Guidance",
+      "firstSix": "Following the first dose of RZV",
+      "sha256": "f38b5ef25d0a57ecee0a3cbc405dfdd961ed111eef14edb2fd6ceb3b4c842455"
+    },
+    "question/mcq-290d5c9089628e6abf7b00fc/option/1@b2852c803db6cd796ac971ac823449373358e31a05b3d7a5964b0289eb4d9452": {
+      "source": "guidelines/PMC5812314-Dooling-2018-ACIP-recombinant-zoster-vaccine-MMWR-fulltext.xml",
+      "locator": "section: Clinical Guidance",
+      "firstSix": "Care should be taken not to",
+      "sha256": "7ec0fd68b118c9bfb49635223a6593e1cb408d9bac16f6f84a9b06c47e04170c"
+    },
+    "question/mcq-290d5c9089628e6abf7b00fc/option/2@8353af068ae7c88fe06aa476e32b3feb95079e44367d1485c1105a0be5d732fc": {
+      "source": "guidelines/PMC5812314-Dooling-2018-ACIP-recombinant-zoster-vaccine-MMWR-fulltext.xml",
+      "locator": "section: Clinical Guidance",
+      "firstSix": "Based on expert opinion RZV should",
+      "sha256": "212afb4513e18c18fddbc79409833defca7e0b2e69a2e3ac745dd48ee10903d7"
+    },
+    "question/mcq-290d5c9089628e6abf7b00fc/option/2@ed36c4fa9ff6e13d51e1d000f40ac2f4bb8111dab277efa0740eeb5c3618a113": {
+      "source": "guidelines/PMC5812314-Dooling-2018-ACIP-recombinant-zoster-vaccine-MMWR-fulltext.xml",
+      "locator": "section: Clinical Guidance",
+      "firstSix": "Based on expert opinion RZV should",
+      "sha256": "212afb4513e18c18fddbc79409833defca7e0b2e69a2e3ac745dd48ee10903d7"
+    },
+    "question/mcq-290d5c9089628e6abf7b00fc/option/3@af990cc967ca44aefb88d5b9559fef92a3619e6212cb34ace3a3b8675f4b24dd": {
+      "source": "guidelines/PMC5812314-Dooling-2018-ACIP-recombinant-zoster-vaccine-MMWR-fulltext.xml",
+      "locator": "section: Clinical Guidance",
+      "firstSix": "Based on expert opinion RZV should",
+      "sha256": "212afb4513e18c18fddbc79409833defca7e0b2e69a2e3ac745dd48ee10903d7"
+    },
+    "question/mcq-290d5c9089628e6abf7b00fc/option/3@e46f327f65a89da9f9f7522e56753de5f753de3f349ef27e9366dc2591f7ed58": {
+      "source": "guidelines/PMC5812314-Dooling-2018-ACIP-recombinant-zoster-vaccine-MMWR-fulltext.xml",
+      "locator": "section: Clinical Guidance",
+      "firstSix": "Following the first dose of RZV",
+      "sha256": "f38b5ef25d0a57ecee0a3cbc405dfdd961ed111eef14edb2fd6ceb3b4c842455"
+    },
+    "question/mcq-290d5c9089628e6abf7b00fc/trap@66045876e9fd87b7e2b0d8a8280c050ff703e777dce32c7a17d6fce1c2887165": {
+      "source": "guidelines/PMC5812314-Dooling-2018-ACIP-recombinant-zoster-vaccine-MMWR-fulltext.xml",
+      "locator": "section: Clinical Guidance",
+      "firstSix": "Two doses of the vaccine are",
+      "sha256": "ec2c00418f81b3ff8e05994132ffefe5a6bf842bf5db04fb1c92b8ea962bcf5b"
+    },
+    "question/mcq-33556e3a482db3d663e9bde5/opening@71fb68b64d5a12393bd9403f0a7f482f551af5faafd9072d06ccbf24ba467205": {
+      "source": "Hazzard 8e",
+      "locator": "p. 895",
+      "firstSix": "Substantial concomitant cerebrovascular disease defined by",
+      "sha256": "2ce6f205e9fa7b078e457f8e075955567d9dabf72f41c70cabec2bf05aac104c"
+    },
+    "question/mcq-33556e3a482db3d663e9bde5/option/0@8f3b155f518e27245f7c00e4d0cd03a6f219b6005943098ec94b4b8d783b0375": {
+      "source": "Hazzard 8e",
+      "locator": "p. 895",
+      "firstSix": "Substantial concomitant cerebrovascular disease defined by",
+      "sha256": "2ce6f205e9fa7b078e457f8e075955567d9dabf72f41c70cabec2bf05aac104c"
+    },
+    "question/mcq-33556e3a482db3d663e9bde5/option/0@deb855643a89a7f50569b6854e445ad8dbcbf906aaa179e14b63930bfc1b354b": {
+      "source": "Hazzard 8e",
+      "locator": "p. 895",
+      "firstSix": "Substantial concomitant cerebrovascular disease defined by",
+      "sha256": "2ce6f205e9fa7b078e457f8e075955567d9dabf72f41c70cabec2bf05aac104c"
+    },
+    "question/mcq-33556e3a482db3d663e9bde5/option/1@1ebe6302b41cff106b7b6f2976b12d30230c7fe65a4d680888a00e33e022ddce": {
+      "source": "Hazzard 8e",
+      "locator": "p. 895",
+      "firstSix": "Core features of dementia with Lewy",
+      "sha256": "a8f13fc083a928a7dad747feb2a6deb461952fb3355c7f064a12f85bde5ae700"
+    },
+    "question/mcq-33556e3a482db3d663e9bde5/option/1@a6535928f2dc23d702e9f3de0b1a8b794c7fe04f1a34bcf7546cd5db724a9dee": {
+      "source": "Hazzard 8e",
+      "locator": "p. 895",
+      "firstSix": "Core features of dementia with Lewy",
+      "sha256": "a8f13fc083a928a7dad747feb2a6deb461952fb3355c7f064a12f85bde5ae700"
+    },
+    "question/mcq-33556e3a482db3d663e9bde5/option/2@2efc7beebbfdcc63ff1f129e2a929250580a8953cb2f07cbec34e2ebdc287d62": {
+      "source": "Hazzard 8e",
+      "locator": "p. 895",
+      "firstSix": "Substantial concomitant cerebrovascular disease defined by",
+      "sha256": "2ce6f205e9fa7b078e457f8e075955567d9dabf72f41c70cabec2bf05aac104c"
+    },
+    "question/mcq-33556e3a482db3d663e9bde5/option/2@6f100f6cf1f557e5bae9279381f310deb705998aad35ae451d48183e4d24a25d": {
+      "source": "Hazzard 8e",
+      "locator": "p. 895",
+      "firstSix": "Substantial concomitant cerebrovascular disease defined by",
+      "sha256": "2ce6f205e9fa7b078e457f8e075955567d9dabf72f41c70cabec2bf05aac104c"
+    },
+    "question/mcq-33556e3a482db3d663e9bde5/option/3@32fd342e0b48bd1cf2af5e5440837cb24f1c59add33e93cd43b5a54ca69fa329": {
+      "source": "Hazzard 8e",
+      "locator": "p. 895",
+      "firstSix": "Core features of dementia with Lewy",
+      "sha256": "a8f13fc083a928a7dad747feb2a6deb461952fb3355c7f064a12f85bde5ae700"
+    },
+    "question/mcq-33556e3a482db3d663e9bde5/option/3@7c5b90ea424952430829130d55c51b0cd24c2bfb12aa8ebc445c56f9d1528a6e": {
+      "source": "Hazzard 8e",
+      "locator": "p. 895",
+      "firstSix": "Core features of dementia with Lewy",
+      "sha256": "a8f13fc083a928a7dad747feb2a6deb461952fb3355c7f064a12f85bde5ae700"
+    },
+    "question/mcq-33556e3a482db3d663e9bde5/trap@939b40f89abd7056cf793fbe31d7ac1bd777e7c0ad57df666699a01db3c90c26": {
+      "source": "Hazzard 8e",
+      "locator": "p. 895",
+      "firstSix": "Substantial concomitant cerebrovascular disease defined by",
+      "sha256": "2ce6f205e9fa7b078e457f8e075955567d9dabf72f41c70cabec2bf05aac104c"
+    },
+    "question/mcq-6e1e1d47ac6a085842c8d600/opening@679ec97346422c6cf4fcbc1ab67b06be12e69f4652bd2d016c721a3c64bcc5a3": {
+      "source": "Hazzard 8e",
+      "locator": "p. 915",
+      "firstSix": "Until the completion of such trials",
+      "sha256": "8eeef24420d21c2595c6182bf053e1a32b56b1bc2608cb2d2e6a62f31f4f0719"
+    },
+    "question/mcq-6e1e1d47ac6a085842c8d600/opening@8ca1f3fbb081cf3ea24bbabf2bad342d0e5f2ce2d875a917d4abf4c9f1c954da": {
+      "source": "Hazzard 8e",
+      "locator": "p. 915",
+      "firstSix": "However aggressive treatment of vascular risk",
+      "sha256": "d090cbb0f2da2a9686163ef54df8d2bce7a6d166da494a31019a28d988835e6b"
+    },
+    "question/mcq-6e1e1d47ac6a085842c8d600/option/0@290498bf72d97d3a705f45e0a0926315f5f2313696a891b55466ded980a182a3": {
+      "source": "Hazzard 8e",
+      "locator": "p. 915",
+      "firstSix": "PREVENTION The Systolic Blood Pressure Intervention",
+      "sha256": "969bbf5d5cbc4a5370c62ab2c948086cbba6f66e176f90385bdc380ba01e836e"
+    },
+    "question/mcq-6e1e1d47ac6a085842c8d600/option/0@6f207cb89423ac25659acbe73280cefab5862c80679390fd596a67817bf67390": {
+      "source": "Hazzard 8e",
+      "locator": "p. 915",
+      "firstSix": "Until the completion of such trials",
+      "sha256": "8eeef24420d21c2595c6182bf053e1a32b56b1bc2608cb2d2e6a62f31f4f0719"
+    },
+    "question/mcq-6e1e1d47ac6a085842c8d600/option/1@415b338a46352e0e97fbed11e0d5c2653302be74df808800bfbe8dd75f4a8408": {
+      "source": "Hazzard 8e",
+      "locator": "p. 915",
+      "firstSix": "However aggressive treatment of vascular risk",
+      "sha256": "d090cbb0f2da2a9686163ef54df8d2bce7a6d166da494a31019a28d988835e6b"
+    },
+    "question/mcq-6e1e1d47ac6a085842c8d600/option/1@6736d96f44450bcff9d5d8c255e27fc84f716f8fcb576bd26e85d468e0a83bc3": {
+      "source": "Hazzard 8e",
+      "locator": "p. 915",
+      "firstSix": "Vascular risk factor modification has known",
+      "sha256": "7f7f27804a83a3458d5936f934c742df4f94b1a84e24e5057b78773699d57f89"
+    },
+    "question/mcq-6e1e1d47ac6a085842c8d600/option/2@1657179557c1112d7e37fae627fc3239ea53c4b9a091393d0ed47b329d917c79": {
+      "source": "Hazzard 8e",
+      "locator": "p. 915",
+      "firstSix": "Until the completion of such trials",
+      "sha256": "8eeef24420d21c2595c6182bf053e1a32b56b1bc2608cb2d2e6a62f31f4f0719"
+    },
+    "question/mcq-6e1e1d47ac6a085842c8d600/option/2@5e9bc53801aff71871d2a5ab17937bc9247ea1751c5eaa5b25a5f5d9f74680d5": {
+      "source": "Hazzard 8e",
+      "locator": "p. 915",
+      "firstSix": "Until the completion of such trials",
+      "sha256": "8eeef24420d21c2595c6182bf053e1a32b56b1bc2608cb2d2e6a62f31f4f0719"
+    },
+    "question/mcq-6e1e1d47ac6a085842c8d600/option/3@34080b4feafc950b3b396bc7d6540b3cc80793a4d155c22e19261fe29ad3ba3c": {
+      "source": "Hazzard 8e",
+      "locator": "p. 915",
+      "firstSix": "Until the completion of such trials",
+      "sha256": "8eeef24420d21c2595c6182bf053e1a32b56b1bc2608cb2d2e6a62f31f4f0719"
+    },
+    "question/mcq-6e1e1d47ac6a085842c8d600/option/3@5f2d89011d4923a0505d5799ebcfd4e4bf30a1303522cb61140b9e89eabcd768": {
+      "source": "Hazzard 8e",
+      "locator": "p. 915",
+      "firstSix": "Until the completion of such trials",
+      "sha256": "8eeef24420d21c2595c6182bf053e1a32b56b1bc2608cb2d2e6a62f31f4f0719"
+    },
+    "question/mcq-6e1e1d47ac6a085842c8d600/trap@c14a095e3606fcc1b2f3f4ec06e7f33648056478c08d358f39cfb6b58fcc31c6": {
+      "source": "Hazzard 8e",
+      "locator": "p. 915",
+      "firstSix": "Clinical trials have not conclusively shown",
+      "sha256": "bd8f4bb6e994b7fff36bb377e45c1866d63f5571b967bd8f9b18a9aebd6c0cd8"
+    },
+    "question/mcq-d82e28869794045b5f18c177/opening@64bd1663aa0e29895cb34920aa690357533992e920040d7557937874895603e4": {
+      "source": "Hazzard 8e",
+      "locator": "p. 898",
+      "firstSix": "For example presence of one copy",
+      "sha256": "b005de7164dadab30b683b0eee17a6802d97a3a68d5810b0b4bee1c3d51091b4"
+    },
+    "question/mcq-d82e28869794045b5f18c177/option/0@ba8580544e6b6aa593de9aaa72d3b4e3a3c6dfbf6ed7a892e4c7e7522fcd1f9f": {
+      "source": "Hazzard 8e",
+      "locator": "p. 898",
+      "firstSix": "However unlike genetic mutations associated with",
+      "sha256": "6d9fd228a2eefc969fb2fadf95153a40b98359a2388a3d0860b4bc85b8e0684b"
+    },
+    "question/mcq-d82e28869794045b5f18c177/option/0@df62db35269b51e8e1cac0340c463e3b1026851f9de7cc03fd1e2cef366597a3": {
+      "source": "Hazzard 8e",
+      "locator": "p. 898",
+      "firstSix": "For example presence of one copy",
+      "sha256": "b005de7164dadab30b683b0eee17a6802d97a3a68d5810b0b4bee1c3d51091b4"
+    },
+    "question/mcq-d82e28869794045b5f18c177/option/1@50754baac40810f5e7a82acc8e8c4769d7fbdab921de899d49e6b64556b69fd1": {
+      "source": "Hazzard 8e",
+      "locator": "p. 898",
+      "firstSix": "The inheritance of the ε4 allele",
+      "sha256": "fbd31f5ca4390a1ce5b6abd90e50eb7cd694d1503b427c8793f9d0abedb9bb4a"
+    },
+    "question/mcq-d82e28869794045b5f18c177/option/1@ec1188535cf21fdba3c3167d64901a050e3124c487c24d052c684ba3a1cd7acc": {
+      "source": "Hazzard 8e",
+      "locator": "p. 898",
+      "firstSix": "The inheritance of the ε4 allele",
+      "sha256": "fbd31f5ca4390a1ce5b6abd90e50eb7cd694d1503b427c8793f9d0abedb9bb4a"
+    },
+    "question/mcq-d82e28869794045b5f18c177/option/2@28123116437a1bb332fd0d046628c3841162db08eded2e72d05b8d4b6c8fb56e": {
+      "source": "Hazzard 8e",
+      "locator": "p. 898",
+      "firstSix": "For example presence of one copy",
+      "sha256": "b005de7164dadab30b683b0eee17a6802d97a3a68d5810b0b4bee1c3d51091b4"
+    },
+    "question/mcq-d82e28869794045b5f18c177/option/2@e67bd8103920655c2f1686b1b1ae735671a3aa3657cda215fa4c2b993dab5072": {
+      "source": "Hazzard 8e",
+      "locator": "p. 898",
+      "firstSix": "For example presence of one copy",
+      "sha256": "b005de7164dadab30b683b0eee17a6802d97a3a68d5810b0b4bee1c3d51091b4"
+    },
+    "question/mcq-d82e28869794045b5f18c177/option/3@05448486dd8923369361f6b2bd58b63eab9d6b2424ec425b6afbd448d1563010": {
+      "source": "Hazzard 8e",
+      "locator": "p. 898",
+      "firstSix": "The inheritance of the ε4 allele",
+      "sha256": "fbd31f5ca4390a1ce5b6abd90e50eb7cd694d1503b427c8793f9d0abedb9bb4a"
+    },
+    "question/mcq-d82e28869794045b5f18c177/option/3@26d8fcf9e66a061039b0f3f0d5ee2f7404c0c09fdd4ee199173a62bb82c0f23a": {
+      "source": "Hazzard 8e",
+      "locator": "p. 895",
+      "firstSix": "While ε4 genotype modifies an individual's",
+      "sha256": "3383be3c7b842d2fff71ac305c115bca2083db88986e5a3fa350a4d383233c35"
+    },
+    "question/mcq-d82e28869794045b5f18c177/trap@b95ec4cf9f27983c84f57096d09f00d77d37bcbcde90736875c551a5646a28c2": {
+      "source": "Hazzard 8e",
+      "locator": "p. 898",
+      "firstSix": "For example presence of one copy",
+      "sha256": "b005de7164dadab30b683b0eee17a6802d97a3a68d5810b0b4bee1c3d51091b4"
     }
   },
   "corrections": {
