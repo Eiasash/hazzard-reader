@@ -2,6 +2,13 @@
   "schema": 1,
   "releases": [
     {
+      "version": "v834",
+      "date": "2026-12-17",
+      "changes": [
+        "17 hidden practice questions on dementia, parkinsonism, pressure injuries, falls and prognosis return after a rewrite and an independent check."
+      ]
+    },
+    {
       "version": "v833",
       "date": "2026-12-16",
       "changes": [
