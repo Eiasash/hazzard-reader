@@ -131589,19 +131589,19 @@
     "id": "mcq-65fd75dea31857c1f1e96098",
     "sourceIndex": 1569,
     "kind": "practice",
-    "q": "An 84-year-old man with dementia takes oxybutynin for urge incontinence, furosemide for ankle edema, amlodipine, and haloperidol 0.5 mg nightly for a year. In a heat wave he is found confused at 40.4 °C with hot, dry skin, normal muscle tone, and blood pressure 136/78 mm Hg lying and standing. He is being cooled. Which drug should be stopped?",
+    "q": "An 84-year-old man with dementia takes oxybutynin for urge incontinence, furosemide, amlodipine, and haloperidol 0.5 mg nightly for a year. In a heat wave he is confused at 40.4 °C with hot, dry skin, normal muscle tone, and blood pressure 136/78 mm Hg lying and standing. Which drug should be stopped?",
     "o": [
       "His anticholinergic",
       "His loop diuretic",
       "His antipsychotic",
-      "His calcium blocker"
+      "His calcium antagonist"
     ],
     "c": 0,
     "accepted": [
       0
     ],
     "t": "Hazzard",
-    "explanation": "**Anticholinergic agents for urge incontinence contribute to hyperthermia by inhibiting sweating, while diuretics may lead to hypovolemia. Neuroleptics carry the rare risk of neuroleptic malignant syndrome.**\n\n**A. His anticholinergic.** Oxybutynin is an anticholinergic for urge incontinence that inhibits sweating, which fits his hot, dry skin.\n**B. His loop diuretic.** Diuretics may lead to hypovolemia, but his blood pressure is 136/78 mm Hg lying and standing.\n**C. His antipsychotic.** Neuroleptics carry the risk of neuroleptic malignant syndrome, but his muscle tone is normal after a year on a low dose.\n**D. His calcium blocker.** Other antihypertensives add to orthostatic hypotension, but his pressure does not fall on standing.\n\nTrap: His antipsychotic is the drug most linked to dangerous hyperthermia, but normal tone argues against neuroleptic malignant syndrome, and dry skin points to the anticholinergic.\n\nReference · Hazzard 8e, ch. 39, p. 585, Table 39-6.",
+    "explanation": "**Anticholinergic agents for urge incontinence contribute to hyperthermia by inhibiting sweating, while diuretics may lead to hypovolemia. Neuroleptics carry the rare risk of neuroleptic malignant syndrome.**\n\n**A. His anticholinergic.** Oxybutynin is an anticholinergic for urge incontinence that inhibits sweating, which fits his hot, dry skin.\n**B. His loop diuretic.** Diuretics may lead to hypovolemia, but his blood pressure is 136/78 mm Hg lying and standing.\n**C. His antipsychotic.** Neuroleptics carry the risk of neuroleptic malignant syndrome, but his muscle tone is normal after a year on a low dose.\n**D. His calcium antagonist.** Other antihypertensives add to orthostatic hypotension, but his pressure does not fall on standing.\n\nTrap: His antipsychotic is the drug most linked to dangerous hyperthermia, but normal tone argues against neuroleptic malignant syndrome, and dry skin points to the anticholinergic.\n\nReference · Hazzard 8e, ch. 39, p. 585, Table 39-6.",
     "ref": "Hazzard 8e, ch. 39, p. 585, Table 39-6",
     "images": [],
     "topic": 76,
@@ -131610,12 +131610,12 @@
     "chapterTitle": "HOMEOSTASIS",
     "sourceType": "Hazzard practice",
     "sourceChecked": {
-      "release": "practice-laneC-7_11",
+      "release": "practice-laneC-7_11b",
       "route": "practice-laneC",
       "source": "Hazzard 8e",
       "locator": "ch. 39, p. 585, Table 39-6",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-16T09:05:17+00:00"
+      "changedAt": "2026-12-16T09:08:01+00:00"
     },
     "optionRationales": [
       [
@@ -131643,7 +131643,7 @@
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". His calcium blocker.** Other antihypertensives add to orthostatic hypotension, but his pressure does not fall on standing."
+          "body": ". His calcium antagonist.** Other antihypertensives add to orthostatic hypotension, but his pressure does not fall on standing."
         }
       ]
     ],
@@ -489522,19 +489522,19 @@
     "id": "mcq-f5cea15d5772e299289c6e05",
     "sourceIndex": 7033,
     "kind": "practice",
-    "q": "A 78-year-old man with a new proximal deep vein thrombosis has completed 5 days of therapeutic low-molecular-weight heparin. He weighs 73 kg and his creatinine clearance is 38 mL/min. Which once-daily oral prescription should start now?",
+    "q": "A 78-year-old man with a new proximal deep vein thrombosis has completed 5 days of therapeutic low-molecular-weight heparin. He weighs 73 kg, his creatinine clearance is 38 mL/min, and he cannot attend regular blood tests. Which oral prescription should start now?",
     "o": [
       "Edoxaban 60 mg once daily",
-      "Rivaroxaban 20 mg once daily",
+      "Apixaban 5 mg twice daily",
       "Edoxaban 30 mg once daily",
-      "Rivaroxaban 15 mg once daily"
+      "Warfarin 5 mg once daily"
     ],
     "c": 2,
     "accepted": [
       2
     ],
     "t": "Hazzard",
-    "explanation": "**For venous thromboembolism, edoxaban follows parenteral treatment and is reduced to 30 mg daily at a creatinine clearance of 15 to 50 mL/min.**\n\n**A. Edoxaban 60 mg once daily.** This is the usual dose after parenteral therapy, but his clearance of 38 mL/min requires a reduction.\n**B. Rivaroxaban 20 mg once daily.** The 20 mg daily regimen follows 21 days of rivaroxaban at 15 mg twice daily.\n**C. Edoxaban 30 mg once daily.** He has completed the 5-day lead-in and his clearance falls within the renal dose reduction band.\n**D. Rivaroxaban 15 mg once daily.** A 15 mg dose is used twice daily during initial treatment, followed by 20 mg daily.\n\nTrap: Edoxaban 60 mg once daily accounts for the completed lead-in but misses the renal adjustment.\n\nReference · Hazzard 8e, ch. 96, p. 1520.",
+    "explanation": "**For venous thromboembolism, edoxaban follows parenteral treatment and is reduced to 30 mg daily at a creatinine clearance of 15 to 50 mL/min.**\n\n**A. Edoxaban 60 mg once daily.** This is the usual dose after parenteral therapy, but his clearance of 38 mL/min requires a reduction.\n**B. Apixaban 5 mg twice daily.** Apixaban starts at 10 mg twice daily for 7 days before the 5 mg twice-daily dose.\n**C. Edoxaban 30 mg once daily.** He has completed the 5-day lead-in and his clearance falls within the renal dose reduction band.\n**D. Warfarin 5 mg once daily.** Warfarin needs routine monitoring of the international normalized ratio, which he cannot attend.\n\nTrap: Edoxaban 60 mg once daily accounts for the completed lead-in but misses the renal adjustment.\n\nReference · Hazzard 8e, ch. 96, p. 1520.",
     "ref": "Hazzard 8e, ch. 96, p. 1520",
     "images": [],
     "topic": 80,
@@ -489543,12 +489543,12 @@
     "chapterTitle": "Coagulation Disorders",
     "sourceType": "Hazzard practice",
     "sourceChecked": {
-      "release": "practice-laneC-7_11",
+      "release": "practice-laneC-7_11b",
       "route": "practice-laneC",
       "source": "Hazzard 8e",
       "locator": "ch. 96, p. 1520",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-16T09:05:17+00:00"
+      "changedAt": "2026-12-16T09:08:01+00:00"
     },
     "optionRationales": [
       [
@@ -489562,7 +489562,7 @@
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Rivaroxaban 20 mg once daily.** The 20 mg daily regimen follows 21 days of rivaroxaban at 15 mg twice daily."
+          "body": ". Apixaban 5 mg twice daily.** Apixaban starts at 10 mg twice daily for 7 days before the 5 mg twice-daily dose."
         }
       ],
       [
@@ -489576,7 +489576,7 @@
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Rivaroxaban 15 mg once daily.** A 15 mg dose is used twice daily during initial treatment, followed by 20 mg daily."
+          "body": ". Warfarin 5 mg once daily.** Warfarin needs routine monitoring of the international normalized ratio, which he cannot attend."
         }
       ]
     ],
@@ -586208,8 +586208,8 @@
     "kind": "practice",
     "q": "An 87-year-old nursing home resident is found drowsy at 33.2 °C. Thyroid-stimulating hormone and glucose are normal, and her only medicine is ramipril. Her white cell count is normal and she has no cough or urinary symptoms. Cultures have been drawn. Which treatment should start now?",
     "o": [
-      "Thyroid hormone replacement",
-      "Intravenous dextrose",
+      "Thyroid hormone treatment",
+      "Intravenous dextrose bolus",
       "Broad-spectrum antibiotics",
       "Sedative withdrawal plan"
     ],
@@ -586218,7 +586218,7 @@
       2
     ],
     "t": "Hazzard",
-    "explanation": "**Infection should be strongly suspected in hypothermic older adults such as at 33.2 °C, and broad-spectrum antibiotics are given without waiting for cultures. Supportive care treats contributing conditions such as infection, hypoglycemia and hypothyroidism.**\n\n**A. Thyroid hormone replacement.** Hypothyroidism is a contributor to treat, but her thyroid-stimulating hormone is normal.\n**B. Intravenous dextrose.** Hypoglycemia is a reversible contributor, but her glucose is normal, so dextrose adds nothing.\n**C. Broad-spectrum antibiotics.** Hypothermic older adults need empiric antibiotics without waiting for cultures, even without fever or focal symptoms.\n**D. Sedative withdrawal plan.** Sedating drugs contribute to hypothermia, but her only medicine is ramipril, so there is nothing to withdraw.\n\nTrap: Thyroid hormone replacement treats a classic cause of hypothermia, but her thyroid test is normal, while occult infection must be covered now.\n\nReference · Hazzard 8e, ch. 39, pp. 583–584, Table 39-2.",
+    "explanation": "**Infection should be strongly suspected in hypothermic older adults such as at 33.2 °C, and broad-spectrum antibiotics are given without waiting for cultures. Supportive care treats contributing conditions such as infection, hypoglycemia and hypothyroidism.**\n\n**A. Thyroid hormone treatment.** Hypothyroidism is a contributor to treat, but her thyroid-stimulating hormone is normal.\n**B. Intravenous dextrose bolus.** Hypoglycemia is a reversible contributor, but her glucose is normal, so dextrose adds nothing.\n**C. Broad-spectrum antibiotics.** Hypothermic older adults need empiric antibiotics without waiting for cultures, even without fever or focal symptoms.\n**D. Sedative withdrawal plan.** Sedating drugs contribute to hypothermia, but her only medicine is ramipril, so there is nothing to withdraw.\n\nTrap: Thyroid hormone treatment treats a classic cause of hypothermia, but her thyroid test is normal, while occult infection must be covered now.\n\nReference · Hazzard 8e, ch. 39, pp. 583–584, Table 39-2.",
     "ref": "Hazzard 8e, ch. 39, pp. 583–584, Table 39-2",
     "images": [],
     "topic": 76,
@@ -586231,14 +586231,14 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Thyroid hormone replacement.** Hypothyroidism is a contributor to treat, but her thyroid-stimulating hormone is normal."
+          "body": ". Thyroid hormone treatment.** Hypothyroidism is a contributor to treat, but her thyroid-stimulating hormone is normal."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Intravenous dextrose.** Hypoglycemia is a reversible contributor, but her glucose is normal, so dextrose adds nothing."
+          "body": ". Intravenous dextrose bolus.** Hypoglycemia is a reversible contributor, but her glucose is normal, so dextrose adds nothing."
         }
       ],
       [
@@ -586281,7 +586281,7 @@
         ]
       },
       {
-        "text": "\nTrap: Thyroid hormone replacement treats a classic cause of hypothermia, but her thyroid test is normal, while occult infection must be covered now.\n\nReference · Hazzard 8e, ch. 39, pp. 583–584, Table 39-2."
+        "text": "\nTrap: Thyroid hormone treatment treats a classic cause of hypothermia, but her thyroid test is normal, while occult infection must be covered now.\n\nReference · Hazzard 8e, ch. 39, pp. 583–584, Table 39-2."
       }
     ],
     "sourceChecked": {
