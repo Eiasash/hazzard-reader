@@ -139296,6 +139296,12 @@
       "locator": "p. 889",
       "sha256": "edb8f9f41b6c91a61ca348a4ee96ed9660fc221614c454da5d6b5072c4368207",
       "source": "Hazzard 8e"
+    },
+    "study/93s/sentence/41af81de6cf5df25921a@41af81de6cf5df25921a92df98c687cc777f321d6372633b22b52498526fdcc0": {
+      "firstSix": "Patients with a 5-10 risk of",
+      "locator": "p. 603",
+      "sha256": "1aca3f32ede5e5b098968ea6eb374f8c3adc73f8c9430685b2aaf7786b2c63b6",
+      "source": "Harrison 22e"
     }
   },
   "corrections": {
@@ -143736,8 +143742,8 @@
       "change": "628a51673c0d7ed6a6c6c72f874d98b65e510cbaad5dd7222d1a2526d94069b3"
     },
     "study/93s": {
-      "issue": "r4-guide.13",
-      "change": "88344b66d287537dc7e9e045de5f74cdf6b67201c0ee177edd61076e4272c308"
+      "issue": "srccheck#P3-ch93-slnb",
+      "change": "bc66e79fc15def767fb1f816ff93c37549b473de1eab1f000a10d35a975bddef"
     },
     "study/96s": {
       "change": "f3073b57c94f6b291630724b39d91f69d897f0bd948362c83999102b73233094",
