@@ -9,6 +9,13 @@
       ]
     },
     {
+      "version": "v812",
+      "date": "2026-12-16",
+      "changes": [
+        "Held practice questions from lane A rewritten so the answer cannot be guessed from the choices, plus new questions from the same lane"
+      ]
+    },
+    {
       "version": "v811",
       "date": "2026-12-16",
       "changes": [
