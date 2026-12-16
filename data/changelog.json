@@ -2,6 +2,13 @@
   "schema": 1,
   "releases": [
     {
+      "version": "v817",
+      "date": "2026-12-16",
+      "changes": [
+        "Four lane B practice questions on bladder and bowel care rewritten after the live audit"
+      ]
+    },
+    {
       "version": "v816",
       "date": "2026-12-16",
       "changes": [
