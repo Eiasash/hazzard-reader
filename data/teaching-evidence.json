@@ -150679,6 +150679,78 @@
       "locator": "section: 1.4.12",
       "firstSix": "If women do not achieve satisfactory",
       "sha256": "e65898b0b2fa2c3aca078db5358e49b677afb713d382ad334be1ac746bb740ba"
+    },
+    "study/93s/sentence/41af81de6cf5df25921a@41af81de6cf5df25921a92df98c687cc777f321d6372633b22b52498526fdcc0": {
+      "firstSix": "Patients with a 5-10 risk of",
+      "locator": "p. 603",
+      "sha256": "1aca3f32ede5e5b098968ea6eb374f8c3adc73f8c9430685b2aaf7786b2c63b6",
+      "source": "Harrison 22e"
+    },
+    "question/mcq-b057a2ce63d661c48b469edf/opening@6b9f6fa0f6ead256441ecfdfe3101d555189b732813c06e1cbc41914e6bf6beb": {
+      "firstSix": "דמנציה ALZHEIMER'S DISEASE יש לסמן ב-X",
+      "locator": "section: עצבים שריר- שלד",
+      "sha256": "5968588402d07dcde685d38e86765a8eb2c36e5d636fabb13b1cd1ed9a45c918",
+      "source": "guidelines/MoH-MRBD-2026-12-live-manual-driving-risk-report-form-12B-Hebrew-text-export.md"
+    },
+    "question/mcq-b057a2ce63d661c48b469edf/option/3@88f97bb47f40bcce965c4d53879d9035bd485ff44f7c95268b96c04108c172cb": {
+      "firstSix": "דמנציה ALZHEIMER'S DISEASE יש לסמן ב-X",
+      "locator": "section: עצבים שריר- שלד",
+      "sha256": "5968588402d07dcde685d38e86765a8eb2c36e5d636fabb13b1cd1ed9a45c918",
+      "source": "guidelines/MoH-MRBD-2026-12-live-manual-driving-risk-report-form-12B-Hebrew-text-export.md"
+    },
+    "question/mcq-b057a2ce63d661c48b469edf/trap@9679231e8cf92409bd54be368b8ee2b742ca7f1a17b96c842591ff41f2f5e550": {
+      "firstSix": "דמנציה ALZHEIMER'S DISEASE יש לסמן ב-X",
+      "locator": "section: עצבים שריר- שלד",
+      "sha256": "5968588402d07dcde685d38e86765a8eb2c36e5d636fabb13b1cd1ed9a45c918",
+      "source": "guidelines/MoH-MRBD-2026-12-live-manual-driving-risk-report-form-12B-Hebrew-text-export.md"
+    },
+    "study/26s/sentence/5a8c1ac581a5f3a5aede@5a8c1ac581a5f3a5aede5349d26d36c32a8c0102ad25eaf671d5270120d9c199": {
+      "firstSix": "דמנציה ALZHEIMER'S DISEASE יש לסמן ב-X",
+      "locator": "section: עצבים שריר- שלד",
+      "sha256": "5968588402d07dcde685d38e86765a8eb2c36e5d636fabb13b1cd1ed9a45c918",
+      "source": "guidelines/MoH-MRBD-2026-12-live-manual-driving-risk-report-form-12B-Hebrew-text-export.md"
+    },
+    "study/26s/sentence/79a5bb8e0a297a0e7ee0@79a5bb8e0a297a0e7ee0ea9808165369573af8c2e9014c3f00d80d388c0c4146": {
+      "firstSix": "דמנציה ALZHEIMER'S DISEASE יש לסמן ב-X",
+      "locator": "section: עצבים שריר- שלד",
+      "sha256": "5968588402d07dcde685d38e86765a8eb2c36e5d636fabb13b1cd1ed9a45c918",
+      "source": "guidelines/MoH-MRBD-2026-12-live-manual-driving-risk-report-form-12B-Hebrew-text-export.md"
+    },
+    "study/26s/sentence/8d48b4da7c53cb1bbee2@8d48b4da7c53cb1bbee2036fe4c86ba9c94568ac2a0530912b053dababbcb1a0": {
+      "firstSix": "Foot drop חולשה שיתוק גפה פ",
+      "locator": "PDF p. 6",
+      "sha256": "43deb735a5a1ffd33e85565efbe9fbfa51d1754e58ec78ca4c729ce2bfca880e",
+      "source": "required-reading/10Redefiningtheobligation.pdf"
+    },
+    "study/26s/sentence/c5200bc9ace8845543fc@c5200bc9ace8845543fc013b4aa35bdda325835bb689bc9e1fe0caedfb413077": {
+      "firstSix": "דמנציה ALZHEIMER'S DISEASE יש לסמן ב-X",
+      "locator": "section: עצבים שריר- שלד",
+      "sha256": "5968588402d07dcde685d38e86765a8eb2c36e5d636fabb13b1cd1ed9a45c918",
+      "source": "guidelines/MoH-MRBD-2026-12-live-manual-driving-risk-report-form-12B-Hebrew-text-export.md"
+    },
+    "study/law/sentence/c1692eca10872ab4017c@c1692eca10872ab4017c762fd4aac98a125b266add03c0b5098f213b72e5884f": {
+      "firstSix": "אי ספיקה נשימתית המצריכה שימוש בחמצן",
+      "locator": "section: נשימה",
+      "sha256": "b8b347187bf29608a28d2471184e49ce63e5f0d0cacb561fbca9751b2e1688d5",
+      "source": "guidelines/MoH-MRBD-2026-12-live-manual-driving-risk-report-form-12B-Hebrew-text-export.md"
+    },
+    "study/27s/row/99e16cbbcfb3cf3b4f2e@99e16cbbcfb3cf3b4f2e1042ec0d33e465dd05167fbf9e0540ff1c4afe912bce": {
+      "firstSix": "TABLE 12 Duration of Antiplatelet Therapy",
+      "locator": "PDF p. 50",
+      "sha256": "d5bc2d19ab75a4dc154281ff1092f7ee412dce347d97d78ab7b43022088bf74e",
+      "source": "guidelines/AHA-ACC-2024-perioperative-cardiovascular-management-noncardiac-surgery-guideline-Thompson-JACC-fulltext.pdf"
+    },
+    "study/27s/row/7e67d0a4c32fb3ff4561@7e67d0a4c32fb3ff45611e6419704e5ceb03b26fa05c7d2418ff17ccdc7d45b1": {
+      "firstSix": "TABLE 12 Duration of Antiplatelet Therapy",
+      "locator": "PDF p. 50",
+      "sha256": "d5bc2d19ab75a4dc154281ff1092f7ee412dce347d97d78ab7b43022088bf74e",
+      "source": "guidelines/AHA-ACC-2024-perioperative-cardiovascular-management-noncardiac-surgery-guideline-Thompson-JACC-fulltext.pdf"
+    },
+    "study/articles/sentence/925e0c060a516503bc02@925e0c060a516503bc02cd4b340a083991297212cf71f434592ee5b0ab0e95ab": {
+      "firstSix": "Additionally the company has confirmed that",
+      "locator": "section: Update on the Safety of Andexxa by AstraZeneca: FDA Safety Communication",
+      "sha256": "bfc386d180f01ac3b328440cfd2a20cdf1a49a601741322df3e08f8c8237186d",
+      "source": "guidelines/FDA-2025-Andexxa-safety-communication-US-sales-end.html"
     }
   },
   "corrections": {
@@ -154651,8 +154723,8 @@
       "change": "b33e5c9c03d2badc74e925e88055926c7d2205b9a6e4d493582ebe3d03b778f3"
     },
     "study/26s": {
-      "change": "316b7d48290617576914042e657933fe29785fc96cafdf3930f8906d7de8ace0",
-      "issue": "numbers-n2#1"
+      "issue": "srccheck#P1-A11-driving-form-foot-drop",
+      "change": "118e41fb7aaff20070324a3e9fafce5d50fdb10496f0b38e9c904b5cb6669752"
     },
     "study/2s": {
       "change": "762010c8fc5aabe497d4a9ef394ecbdad660f503982598b380c32863b55cc31f",
@@ -155051,8 +155123,8 @@
       "change": "b42b7752d17643967a627dceef523f4002d64abf2ff5cd354e0fc5d6d3d148c9"
     },
     "study/27s": {
-      "issue": "r2-pg8#71",
-      "change": "e0cd9c9e9d0db0e22b5da41b328198a7a5dbeb1747f47eafcd1518fb0bb2d220"
+      "issue": "srccheck#P1-cram27-enoxaparin-unsourced",
+      "change": "d0206babb3207bf7aa426d9f136b96054783b2ed99428a65e9ef9710d2a7f204"
     },
     "study/30s": {
       "issue": "r4-guide#119",
@@ -155119,8 +155191,8 @@
       "change": "628a51673c0d7ed6a6c6c72f874d98b65e510cbaad5dd7222d1a2526d94069b3"
     },
     "study/93s": {
-      "issue": "r4-guide.13",
-      "change": "88344b66d287537dc7e9e045de5f74cdf6b67201c0ee177edd61076e4272c308"
+      "issue": "srccheck#P3-ch93-slnb",
+      "change": "bc66e79fc15def767fb1f816ff93c37549b473de1eab1f000a10d35a975bddef"
     },
     "study/96s": {
       "change": "f3073b57c94f6b291630724b39d91f69d897f0bd948362c83999102b73233094",
@@ -157011,8 +157083,8 @@
       "change": "0a910edb95d1660e4bc3f7c174a03d58a7ec851102b4ea25a6b35fdba2ca9360"
     },
     "study/articles": {
-      "issue": "r5-held-A3-A6-r4-guide#163",
-      "change": "f754f0e7681e3098ba113ac6b982db8d8507edd8b58eea9a1f7ce2c70e4826c0"
+      "issue": "srccheck#P1-B19-ch439-andexanet",
+      "change": "dcc795407ff87febee5e569108f1a1b3199c1eb3d65fe293771bd1455253da7e"
     },
     "study/40s": {
       "issue": "r4-minor#87",
@@ -163721,6 +163793,14 @@
     "question/mcq-8e209a121eb90b127a3a3025": {
       "issue": "v811-live-review-mcq-8e209a121eb90b127a3a3025",
       "change": "dfc4350326ed7bd6457f54adc7bb9a18aa47c32b52c3bdc4bff5b065be383aed"
+    },
+    "question/mcq-b057a2ce63d661c48b469edf": {
+      "issue": "srccheck#P1-A11-driving-form-foot-drop",
+      "change": "71abeb94dbf0734c2ce593e810ffb39dd20a8bbc6ef9e343c83a752cf74d78aa"
+    },
+    "study/law": {
+      "issue": "srccheck#P1-A11-driving-form-foot-drop",
+      "change": "ea775233a263c2e3131c3054d64bf37be71c7662338ec408d7dc5ca00f934964"
     }
   }
 }
