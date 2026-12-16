@@ -2,6 +2,13 @@
   "schema": 1,
   "releases": [
     {
+      "version": "v818",
+      "date": "2026-12-16",
+      "changes": [
+        "Source-checked corrections: the driving-risk report form, clopidogrel bridging before surgery, melanoma lymph-node biopsy cut-offs, andexanet withdrawal and a stroke-rehabilitation page reference"
+      ]
+    },
+    {
       "version": "v817",
       "date": "2026-12-16",
       "changes": [
