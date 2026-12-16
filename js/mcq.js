@@ -367,7 +367,7 @@ window.HazzardMCQ = (() => {
   ]);
   const excluded=id=>P005_IDS.has(currentId(id));
   // Retired IDs also stay out of due and hidden-setting counts.
-  const RETIRED_IDS=new Set(["mcq-011ced50ff0e95a7c2d36b7d", "mcq-019bf231802c4f0babcf3e65", "mcq-035772140143b94b98a3cfcc", "mcq-06686a5c7dc4ec3d4dc6d195", "mcq-073b9a7d0bcb3934f98309b1", "mcq-07d656d350160581b0bc7267", "mcq-09ff26e2548551d17575e9ed", "mcq-0f5a41d1ea056cf046c126a8", "mcq-0ffda5fbb58a859d45f59ae2", "mcq-10e277586d2f7f61487d08fa", "mcq-11cda3cf800da67d87b7ef1e", "mcq-130d97e08ddb84a7858b4c55", "mcq-14e2e5ff163e497053d7130d", "mcq-19ad34bdc28aa3fc70e9218f", "mcq-20be0cad52ddc8e488192bbf", "mcq-2104f7bc0e98089cbf014728", "mcq-239f0c13003ce65b950cb76e", "mcq-27c9522f7399889d7b6d97f2", "mcq-297fb7e6f60e37619a03938c", "mcq-2a0e19fa9b6faf6858428b34", "mcq-2adaf9f02ab22b76cfbad1a5", "mcq-2b057944259328001d2b7de2", "mcq-2c112419b704cf2ee7c61fc6", "mcq-2c327c2b9f89ad81edc2adb4", "mcq-308fd50fb061d108ca145814", "mcq-321439623b418bc450fb8b55", "mcq-33ddccb3cf8b212727819548", "mcq-34337a8c30021c8cfb10d7f7", "mcq-38bc0abf7bc576c5c5482c6c", "mcq-39dfcd43e2048d61f5739915", "mcq-3a9307f8035b13b33778beee", "mcq-3aa4068599e84cb1fc02b213", "mcq-3afbf0f9b72106238069c283", "mcq-3b739e5674dffc8044abd0f4", "mcq-3cb90368c2ed36db8f6675e3", "mcq-401fbc2cfe7b6b0384e9cb1d", "mcq-4383c4d92923a12de298515f", "mcq-445940e74ca4e81988f72948", "mcq-475269ffe6e67d4223caa928", "mcq-49cc0543456718a3076c6045", "mcq-4eb7d8c6ec78250e52740308", "mcq-4ec2588aabe3af775206f353", "mcq-52b5b64f0fdb2a8b735c0dd8", "mcq-54c5288e90331e34de673c84", "mcq-5507c165c4e52230feb53668", "mcq-5590fc958a0c9be33349042f", "mcq-59f7f6afbb89778d1f176255", "mcq-60e52c35d1bcd2882f47e4c3", "mcq-62185f4e4e3506551c73d2aa", "mcq-62ca800059668ecc4185efea", "mcq-660fc34f37f3fe1432f26a67", "mcq-66c7b713ba79de02b490ed75", "mcq-66cfb59089803f7958244223", "mcq-66df9fb2064c7277ae4c8acf", "mcq-689864a7022e7275995b1be0", "mcq-699b4273355c31992364f1f1", "mcq-6ee2eef5c88ab3ac513515a8", "mcq-6f8b4823d7eda84189604783", "mcq-74a0305090fcc330100088db", "mcq-78b26021e830fa359de80e66", "mcq-7db87995a797f5e507720fae", "mcq-8044e5976524be641141c648", "mcq-85fc106feb538a0c7bf7475a", "mcq-87ded8958c78f614611129e7", "mcq-8a2e0e6afcc4d6dfc3547d1b", "mcq-8bea8ae54a779d9c3020bb7f", "mcq-8d25fea5556f4c89b2cf5562", "mcq-90f12c9da219a8f407f8e65a", "mcq-9ab7a193bf2d0761bf9a5daf", "mcq-9ed22b7ade1cc183850a9d59", "mcq-9f3576cbe0819766129ac2e3", "mcq-9f8d7037088960a8ef814358", "mcq-a123634fe43e01ca9d3ed602", "mcq-a5e6caf253e655dda8018c77", "mcq-a70b0f47b2d732cef02426c9", "mcq-a7166eeee0950320121fee29", "mcq-a9ee28406aba3bbef8715ceb", "mcq-ab85e9f80243ed93ba23123b", "mcq-af2450a26aa2622ff6b15272", "mcq-b06df8d06b254d4a88344a1c", "mcq-b1165d1cc2f7176dcde22187", "mcq-b4f4cd298cb9dc69bfec895a", "mcq-b76c93838a260bf35155ca1f", "mcq-c2c8a32c3fc69de1efe77d40", "mcq-c34569120a71dde31a3d8c16", "mcq-c896abd73d775364b49421ad", "mcq-cb6654e5a0acd74f57b0b70e", "mcq-cd6be951aac49e6e00a15063", "mcq-cfcb08dc21c429cd1042b522", "mcq-d6e4989704d2ecdd8b9bcf09", "mcq-d83b57579731130f5223d128", "mcq-d979aae832677997cb1ec3a5", "mcq-d9e9b335f768d1e86d09bef0", "mcq-db0c9a824f90f89b3788d4ac", "mcq-db45546407640bceabe83264", "mcq-dbca0ec187cc977ffcb45a5e", "mcq-e2100ebcbca4dd2867150799", "mcq-e3f19e69e262a88b0d55fb6b", "mcq-e74765c6da8535f2c44c9733", "mcq-eb930fa58023870834e4de2a", "mcq-f30028539307c40ad42d8153", "mcq-f9f713a941f2f2e330c614bc", "mcq-fbaf9e3019b3dc8782080787", "pq-0e363d9d637d0d73", "pq-23abe77085e0962a", "pq-2ae3fd9bd316f3fb", "pq-360aa2c895cb3cd1", "pq-64bbb64fddb70eea", "pq-7a57ddb7095bc9b7", "pq-7b5c1dd727e2beae", "pq-a2fd2efdd72d7758", "pq-ae821b7a55192bb9", "pq-b3537a90293e0b50", "pq-cb14bd17ee05e7b4", "pq-dc13c51df95e9a1d", "pq-e20bf98031cf2692", "pq-e41790f43737ac03", "pq-f1a85e6715d71bd6", "pq-f6b9af67b02c2d05"]);
+  const RETIRED_IDS=new Set(["mcq-011ced50ff0e95a7c2d36b7d", "mcq-019bf231802c4f0babcf3e65", "mcq-035772140143b94b98a3cfcc", "mcq-06686a5c7dc4ec3d4dc6d195", "mcq-073b9a7d0bcb3934f98309b1", "mcq-07d656d350160581b0bc7267", "mcq-09ff26e2548551d17575e9ed", "mcq-0f5a41d1ea056cf046c126a8", "mcq-0ffda5fbb58a859d45f59ae2", "mcq-10e277586d2f7f61487d08fa", "mcq-11cda3cf800da67d87b7ef1e", "mcq-130d97e08ddb84a7858b4c55", "mcq-14e2e5ff163e497053d7130d", "mcq-19ad34bdc28aa3fc70e9218f", "mcq-20be0cad52ddc8e488192bbf", "mcq-2104f7bc0e98089cbf014728", "mcq-239f0c13003ce65b950cb76e", "mcq-27c9522f7399889d7b6d97f2", "mcq-297fb7e6f60e37619a03938c", "mcq-2a0e19fa9b6faf6858428b34", "mcq-2adaf9f02ab22b76cfbad1a5", "mcq-2b057944259328001d2b7de2", "mcq-2c112419b704cf2ee7c61fc6", "mcq-2c327c2b9f89ad81edc2adb4", "mcq-308fd50fb061d108ca145814", "mcq-321439623b418bc450fb8b55", "mcq-33ddccb3cf8b212727819548", "mcq-34337a8c30021c8cfb10d7f7", "mcq-38bc0abf7bc576c5c5482c6c", "mcq-39dfcd43e2048d61f5739915", "mcq-3a9307f8035b13b33778beee", "mcq-3aa4068599e84cb1fc02b213", "mcq-3afbf0f9b72106238069c283", "mcq-3b739e5674dffc8044abd0f4", "mcq-3cb90368c2ed36db8f6675e3", "mcq-401fbc2cfe7b6b0384e9cb1d", "mcq-4383c4d92923a12de298515f", "mcq-445940e74ca4e81988f72948", "mcq-475269ffe6e67d4223caa928", "mcq-49cc0543456718a3076c6045", "mcq-4eb7d8c6ec78250e52740308", "mcq-4ec2588aabe3af775206f353", "mcq-52b5b64f0fdb2a8b735c0dd8", "mcq-54c5288e90331e34de673c84", "mcq-5507c165c4e52230feb53668", "mcq-5590fc958a0c9be33349042f", "mcq-59f7f6afbb89778d1f176255", "mcq-60e52c35d1bcd2882f47e4c3", "mcq-62185f4e4e3506551c73d2aa", "mcq-62ca800059668ecc4185efea", "mcq-660fc34f37f3fe1432f26a67", "mcq-66c7b713ba79de02b490ed75", "mcq-66cfb59089803f7958244223", "mcq-66df9fb2064c7277ae4c8acf", "mcq-689864a7022e7275995b1be0", "mcq-699b4273355c31992364f1f1", "mcq-6ee2eef5c88ab3ac513515a8", "mcq-6f8b4823d7eda84189604783", "mcq-74a0305090fcc330100088db", "mcq-78b26021e830fa359de80e66", "mcq-7db87995a797f5e507720fae", "mcq-8044e5976524be641141c648", "mcq-85fc106feb538a0c7bf7475a", "mcq-87ded8958c78f614611129e7", "mcq-8a2e0e6afcc4d6dfc3547d1b", "mcq-8bea8ae54a779d9c3020bb7f", "mcq-8d25fea5556f4c89b2cf5562", "mcq-90f12c9da219a8f407f8e65a", "mcq-9ab7a193bf2d0761bf9a5daf", "mcq-9ed22b7ade1cc183850a9d59", "mcq-9f3576cbe0819766129ac2e3", "mcq-9f8d7037088960a8ef814358", "mcq-a123634fe43e01ca9d3ed602", "mcq-a5e6caf253e655dda8018c77", "mcq-a70b0f47b2d732cef02426c9", "mcq-a7166eeee0950320121fee29", "mcq-a9ee28406aba3bbef8715ceb", "mcq-ab85e9f80243ed93ba23123b", "mcq-af2450a26aa2622ff6b15272", "mcq-b06df8d06b254d4a88344a1c", "mcq-b1165d1cc2f7176dcde22187", "mcq-b4f4cd298cb9dc69bfec895a", "mcq-b76c93838a260bf35155ca1f", "mcq-bc3e27a0c54ceae4aa84e83f", "mcq-c2c8a32c3fc69de1efe77d40", "mcq-c34569120a71dde31a3d8c16", "mcq-c896abd73d775364b49421ad", "mcq-cb6654e5a0acd74f57b0b70e", "mcq-cd6be951aac49e6e00a15063", "mcq-cfcb08dc21c429cd1042b522", "mcq-d6e4989704d2ecdd8b9bcf09", "mcq-d83b57579731130f5223d128", "mcq-d979aae832677997cb1ec3a5", "mcq-d9e9b335f768d1e86d09bef0", "mcq-db0c9a824f90f89b3788d4ac", "mcq-db45546407640bceabe83264", "mcq-dbca0ec187cc977ffcb45a5e", "mcq-e2100ebcbca4dd2867150799", "mcq-e3f19e69e262a88b0d55fb6b", "mcq-e74765c6da8535f2c44c9733", "mcq-eb930fa58023870834e4de2a", "mcq-f30028539307c40ad42d8153", "mcq-f9f713a941f2f2e330c614bc", "mcq-fbaf9e3019b3dc8782080787", "pq-0e363d9d637d0d73", "pq-23abe77085e0962a", "pq-2ae3fd9bd316f3fb", "pq-360aa2c895cb3cd1", "pq-64bbb64fddb70eea", "pq-7a57ddb7095bc9b7", "pq-7b5c1dd727e2beae", "pq-a2fd2efdd72d7758", "pq-ae821b7a55192bb9", "pq-b3537a90293e0b50", "pq-cb14bd17ee05e7b4", "pq-dc13c51df95e9a1d", "pq-e20bf98031cf2692", "pq-e41790f43737ac03", "pq-f1a85e6715d71bd6", "pq-f6b9af67b02c2d05"]);
   const retired=id=>RETIRED_IDS.has(currentId(id));
   const STANDOUT_IDS=new Set(["mcq-06a15a9053f355094b929a71","mcq-200f8271168f1ad2caf96ecd","mcq-7b70f07311595f68ed7aa9ea","mcq-8e03aa83677e26959c3ac715","mcq-d3b0cdb450de242399ac74be"]);
   for(const id of RETIRED_IDS)STANDOUT_IDS.delete(id);
@@ -572,7 +572,9 @@ window.HazzardMCQ = (() => {
     // An English closing bracket can also connect to the next Latin atom.
     const connector = String.raw`(?<=[\p{Script=Latin}0-9)+-])[ \t]*[&–—-][ \t]*(?=[\p{Script=Latin}0-9])`;
     const plus = String.raw`(?<=[\p{Script=Latin}0-9])\++[ \t]+(?=[\p{Script=Latin}0-9]|[<>\u2264\u2265][ \t]?[0-9])`;
-    const sign = String.raw`(?:(?<![^ \t(=:])[-−](?=\d)|(?:(?<![^ \t(=:])|(?<=[\u05d0-\u05ea]-))[<>≤≥][ \t]?(?=\d)|[~≈±](?=\d))?`;
+    // A comparison belongs to its value even beside Hebrew or a right-to-left mark.
+    // Leave the mark in the surrounding prose so the signed value reads left to right.
+    const sign = String.raw`(?:(?<![^ \t(=:])[-−](?=\d)|(?:[<>]=?|[≤≥])[ \t\u00a0]*(?=\d)|[~≈±](?=\d))?`;
     const join = `(?:[.,'’°^/\\\\:+%−–<>=≤≥±×→←-]+\\u2060?|(?<=\\d);(?=\\d)|${connector})`;
     const token = `${sign}${word}(?:${join}${word})*`;
     // Only this token, not an earlier word in the run, may qualify its suffix.
@@ -672,11 +674,6 @@ window.HazzardMCQ = (() => {
       for (const match of node.data.matchAll(runs)) {
         let start = match.index, textMatch = match[0];
         if (block?.dir === 'rtl') {
-          const leadOp = /^[<>≤≥][ \t]?(?=\d)/u.exec(textMatch);
-          if (leadOp && /[\u05d0-\u05ea]["'״׳]?\s*$/u.test(node.data.slice(0, start))) {
-            start += leadOp[0].length;
-            textMatch = textMatch.slice(leadOp[0].length);
-          }
           const clause = hebrewClauseNumber(node.data.slice(0, start), textMatch);
           // The clause's own number stays one left-to-right run (a range 2–3 must not read 3–2).
           if (clause) { const number = /^\d+(?:[.,\u2013-]\u2060?\d+)*/u.exec(textMatch)[0].length, run = document.createElement('bdi'); run.dir = 'ltr'; run.textContent = textMatch.slice(0, number); fragment.append(document.createTextNode(prose(node.data.slice(end, start))), run); end = start + number; }
@@ -729,11 +726,6 @@ window.HazzardMCQ = (() => {
       const output=document.createDocumentFragment();let end=0;
       for(const m of text.matchAll(runs)){
         let start=m.index,matchText=m[0];
-        const leadOp=/^[<>≤≥][ \t]?(?=\d)/u.exec(matchText);
-        if(leadOp&&/[\u05d0-\u05ea]["'״׳]?\s*$/u.test(text.slice(0,start))){
-          start+=leadOp[0].length;
-          matchText=matchText.slice(leadOp[0].length);
-        }
         {const clause=hebrewClauseNumber(text.slice(0,start),matchText);
           // The clause's own number stays one left-to-right run (a range 2–3 must not read 3–2).
           if(clause){const number=/^\d+(?:[.,\u2013-]\u2060?\d+)*/u.exec(matchText)[0].length,bdi=document.createElement('bdi');bdi.dir='ltr';bdi.className='mcq-latin-run';if(/[\u05d0-\u05ea]/.test(text[start-1]||''))bdi.classList.add('mcq-gap-before');output.append(slice(end,start));bdi.append(slice(start,start+number));output.append(bdi);end=start+number;}
@@ -818,17 +810,19 @@ window.HazzardMCQ = (() => {
       }
       for(const bdi of block.querySelectorAll('bdi'))if(isProseNode(bdi)&&!bdi.textContent)bdi.remove();
     }
-    // Keep a journal citation's page range together without altering its text.
+    // Keep a comparison sign with its value and a journal's page range together, without changing the text.
     const rangeWalker=proseWalker(box),rangeNodes=[];
     while(rangeWalker.nextNode())rangeNodes.push(rangeWalker.currentNode);
     for(const node of rangeNodes){
-      const matches=[...node.data.matchAll(/\b\d{4};\d+(?:\(\d+\))?:(\d+[-\u2013]\d+)/g)];
+      const matches=[...node.data.matchAll(/\b\d{4};\d+(?:\(\d+\))?:(\d+[-\u2013]\d+)|(?:[<>]=?|[≤≥])[ \t\u00a0]+\d+(?:[.,]\d+)*%?/gu)];
       if(!matches.length)continue;
       const fragment=document.createDocumentFragment();let end=0;
       for(const m of matches){
-        const start=m.index+m[0].length-m[1].length;
+        const value=m[1]||m[0],start=m.index+m[0].length-value.length;
         fragment.append(document.createTextNode(node.data.slice(end,start)));
-        const span=document.createElement('span');span.className='mcq-page-range';span.textContent=m[1];fragment.append(span);end=start+m[1].length;
+        const span=document.createElement('span');
+        span.className=m[1]?'mcq-page-range':'mcq-lab-number';
+        span.textContent=value;fragment.append(span);end=start+value.length;
       }
       fragment.append(document.createTextNode(node.data.slice(end)));node.replaceWith(fragment);
     }
@@ -955,7 +949,31 @@ window.HazzardMCQ = (() => {
   }
   // The one answered rule: a recorded answer, also one given before the question was reworded (it still counts; the
   // question itself opens blank, HazzardChanged.priorAnswer). Counts, ticks and practice sets use it.
-  const answered=(q,answer)=>{const a=HazzardChanged.priorAnswer(q,answer);return a?.checked===true||a?.olderVersion===true;};
+  function answered(q,answer,currentWording=false){
+    const a=HazzardChanged.priorAnswer(q,answer);
+    return a?.checked===true||(a?.olderVersion===true&&(!currentWording||q.wording==null));
+  }
+  // Stamp only a newly committed practice grade or a timed choice.
+  function grade(q,selected,at,previous,review,entries){
+    const value={selected,checked:true,at};
+    if(q.wording!=null)value.wording=q.wording;
+    // Some saved grades predate the attempt log. Preserve exactly the
+    // existing coverage result before the new grade replaces the old one.
+    if(previous?.legacyFirst)value.legacyFirst=previous.legacyFirst;
+    else if(HazzardChanged.rewritten(q,previous)){
+      entries??=rawValue(LOG_KEY,validLog,emptyLog).items[q.id]||[];
+      if(!firstAttempt(entries))value.legacyFirst=legacyCredit(q,standing(q,previous,entries),review,entries);
+    }
+    return value;
+  }
+  function legacyCredit(q,a,r,entries,changed){
+    if(a.legacyFirst)return a.legacyFirst;
+    if(!(a.right??q.accepted.includes(a.selected)))return 'w';
+    if(!r?.unsure&&!r?.active&&!(r?.step>0)||changed&&!(r?.at>=changed))return 'c';
+    const events=entries.filter(e=>!e[5]&&(!changed||(e[0]+1)*60000>changed));
+    return !r?.unsure&&Number.isFinite(a.at)&&r?.at>a.at+60000&&events.length&&
+      events.every(e=>e[2]===0&&e[0]*60000>=a.at)?'c':'u';
+  }
   // For counts and scores only. Never put the selected option of an earlier wording on today's question.
   function standing(q,raw,entries){
     const a=HazzardChanged.priorAnswer(q,raw);
@@ -1034,11 +1052,11 @@ window.HazzardMCQ = (() => {
     }
     return result;
   }
-  // Today's new questions and Next questions (Eias 13.12): subspecialty past papers first; the weak half (one question
+  // Today's new questions and Next (including rewrites): subspecialty before Basic. The weak half (one question
   // from each weak topic in turn, weakest first) keeps its share; the rest is drawn by chapter, weighted by the chapter's
   // share of past exam questions (manifest.json examShares, so high-yield chapters come up most) and spread across
   // chapters (a required article's question takes the articles block's share); basic-track papers only once the subspecialty
-  // ones run low (fewer left than the set needs).
+  // pool runs low (fewer left than the set needs).
   function drawTodayNew(candidates,count,day,run,{weakIds,weakRank,shares={}},weakSlots=Math.round(count/2)){
     const seed=todaySeed(day,run);
     const random=seededRandom(seed),selected=[],picked=new Map();
@@ -1130,11 +1148,14 @@ window.HazzardMCQ = (() => {
       dueOrder.filter(id=>alreadyDue.has(id)&&!ownedDue.has(id)).slice(0,Math.max(0,dueCount-completedDue.size));
     const include=new Set([...completedDue,...pendingDue]);
     const dueIds=dueOrder.filter(id=>include.has(id));
-    const elsewhere=attemptedElsewhere();
-    // New: never answered in any mode (no answer, log entry, review record or unsubmitted test choice).
+    const {elsewhere,pending}=attemptedElsewhere();
+    // Next also admits an earlier practice grade once for its current
+    // wording. Unsubmitted choices and Today's assigned slots keep priority.
     const candidates=items.filter(q=>{
       const id=currentId(q.id);
-      return q.kind==='past'&&available(q)&&!alreadyDue.has(id)&&!include.has(id)&&!earlier.has(id)&&!attempted.has(id)&&
+      if(!available(q))return false;
+      if(batch.next&&HazzardChanged.rewritten(q,answers[id]))return !pending.has(id);
+      return q.kind==='past'&&!alreadyDue.has(id)&&!include.has(id)&&!earlier.has(id)&&!attempted.has(id)&&
         (oldNew.has(id)||!undone.has(id)&&!elsewhere.has(id))&&!answered(q,answers[id])&&answers[id]?.selected==null;
     });
     // Another practice attempt can replace the bank answer. Keep this run's own
@@ -1157,19 +1178,24 @@ window.HazzardMCQ = (() => {
   // Attempts kept outside the answer record and its log: a graded review record (an undone first answer leaves an
   // ungraded one), and the choices of a timed test or a past-paper sitting not yet submitted.
   function attemptedElsewhere(){
-    const ids=new Set(),add=id=>ids.add(currentId(id));
-    try{for(const [id,r] of Object.entries(rawValue(HazzardReview.KEY,HazzardReview.valid,()=>({items:{}})).items||{}))if(r?.active||r?.gradedAt>0)add(id);}catch{}
-    try{for(const [id,a] of Object.entries(JSON.parse(localStorage.getItem(PAPER_KEY))?.paper?.answers||{}))if(a?.checked||a?.selected!=null)add(id);}catch{}
-    try{for(const [id,a] of Object.entries(JSON.parse(localStorage.getItem('hazzard-exam-simulation-v1'))?.session?.answers||{}))if(a!=null)add(id);}catch{}
-    return ids;
+    const elsewhere=new Set(),pending=new Set();
+    try{for(const [id,r] of Object.entries(rawValue(HazzardReview.KEY,HazzardReview.valid,()=>({items:{}})).items||{}))if(r?.active||r?.gradedAt>0)elsewhere.add(currentId(id));}catch{}
+    try{
+      const paper=JSON.parse(localStorage.getItem(PAPER_KEY))?.paper;
+      for(const [id,a] of Object.entries(paper?.answers||{}))if(a?.checked||a?.selected!=null){
+        elsewhere.add(currentId(id));
+        if(!paper.finished)pending.add(currentId(id));
+      }
+    }catch{}
+    try{for(const [id,a] of Object.entries(JSON.parse(localStorage.getItem('hazzard-exam-simulation-v1'))?.session?.answers||{}))if(a!=null)elsewhere.add(currentId(id));}catch{}
+    return {elsewhere,pending};
   }
-  // Next questions (after Today): up to 30 new questions, drawn as Today draws its new ones, never one of the last
-  // Next set (a device cursor), so two sets in a row share none and an answered one never returns.
+  // Next keeps its open sitting and skips assignments still in use.
   const NEXT_SIZE=30;
   function nextPool(items){
     const day=HazzardReview.day(),session=todaySession(null,day);
-    const daily=todayQuestions(items,{scope:'today',day,ids:[],position:0,answers:{},extra:true},session);
-    const skip=new Set([...(readCursors().next?.ids||[]),...(session?.drawnIds||session?.newIds||[])].map(currentId));
+    const daily=todayQuestions(items,{scope:'today',day,ids:[],position:0,answers:{},extra:true,next:true},session);
+    const skip=new Set([...(readCursors().next?.ids||[]),...(session?.drawnIds||session?.newIds||[]),...(session?.reviewIds||session?.dueIds||[])].map(currentId));
     return daily.candidates.filter(q=>!skip.has(currentId(q.id)));
   }
   function drawNext(items,topicData){
@@ -1184,13 +1210,15 @@ window.HazzardMCQ = (() => {
     const flags=badItems();
     return q=>!!q&&!q.retired&&!retired(q.id)&&!flags[currentId(q.id)]?.bad&&!excluded(q.id)&&(includeHidden||!standoutHidden(q.id));
   }
-  // The questions with no recorded answer (answered, the rule every count uses), in list order. answers: a Map or an object.
-  function unanswered(rows,answers,questionOf=row=>row){
+  // Only the explicit Not answered filter includes practice rewrites.
+  // Ordinary starts, coverage, Saved and Weak spots keep lifetime credit.
+  function unanswered(rows,answers,questionOf=row=>row,currentWording=false){
     const grades=answers??readStore().answers;
     return rows.filter(row=>{
       const item=questionOf(row),q=typeof item==='string'?{id:item}:item;
       const id=currentId(q.id);
-      return !answered(q,grades instanceof Map?grades.get(id):grades[id]);
+      const a=grades instanceof Map?grades.get(id):grades[id];
+      return !answered(q,a,currentWording);
     });
   }
   const noMatches='No questions match these filters.';
@@ -1257,9 +1285,10 @@ window.HazzardMCQ = (() => {
     return {total:list.length,done,right,misses,pending};
   }
   // A save or a stale list is not permission to repeat a correct answer.
-  // Only the scheduler can make it due. A closed mistake stays closed.
-  function readyForPractice({rows,answers,allowDue=true,redo=false}){
+  // A closed mistake stays closed. The explicit wording filter is a separate choice.
+  function readyForPractice({rows,answers,allowDue=true,redo=false,unansweredOnly=false}){
     if(redo)return rows;
+    if(unansweredOnly)return unanswered(rows,answers,undefined,true);
     const grades=answers??readStore().answers;
     const review=allowDue?HazzardReview.read().items:null,today=HazzardReview.day();
     const log=mergeLog(emptyLog(),rawValue(LOG_KEY,validLog,emptyLog)).items;
@@ -1278,14 +1307,14 @@ window.HazzardMCQ = (() => {
   const pickers={
     ready:readyForPractice,
     // Keep the menu order and row identities, even for grouped and linked questions.
-    menu:({rows,unansweredOnly,answers,questionOf})=>unansweredOnly?unanswered(rows,answers,questionOf):rows,
-    // Today's new questions (and Next questions): drawTodayNew over never-attempted past questions.
+    menu:({rows,unansweredOnly,answers,questionOf})=>unansweredOnly?unanswered(rows,answers,questionOf,true):rows,
+    // Today draws never-attempted past questions.
     todayNew:({candidates,count,day,run,topics,weakSlots})=>drawTodayNew(candidates.filter(inSyllabusMix),count,day,run,topics,weakSlots),
     // Today's reviews: the due questions, topics interleaved, in the day's seeded order.
     todayReviews:({questions,day,run,previous})=>drawTodayReviews(questions.filter(inSyllabusMix),day,run,previous),
     // Today's review batch for the day (the run's own list after Start today again).
     todayBatch:({items,session})=>dailyReviewBatch(items,session),
-    // Next questions: up to 30 never-attempted questions, never one of the last Next set.
+    // Next draws up to 30, including practice wordings that have yet to be answered.
     next:({items,topics})=>drawNext(items,topics),
     // Clear overdue: every overdue review, yesterday's misses first, then oldest due.
     overdue:({items})=>HazzardReview.overdueBatch(items),
@@ -1293,9 +1322,9 @@ window.HazzardMCQ = (() => {
     review:({items,official=false,more=false})=>more?HazzardReview.nextBatch(items,official):HazzardReview.todayBatch(items,official),
     // Normal starts draw unanswered questions. A retry draws open work only (misses, and with allowDue
     // a saved question due again). Only an explicit Redo may draw every question again.
-    set:({rows,answers,redo=false,retry=false,allowDue=false,size=0,weakDrill=false})=>{
+    set:({rows,answers,redo=false,retry=false,allowDue=false,unansweredOnly=false,size=0,weakDrill=false})=>{
       if(weakDrill)rows=rows.filter(inSyllabusMix);
-      const open=redo?rows:retry?readyForPractice({rows,answers,allowDue}):unanswered(rows,answers);
+      const open=redo?rows:retry?readyForPractice({rows,answers,allowDue}):unanswered(rows,answers,undefined,unansweredOnly);
       const ids=shuffle(open).map(q=>q.id);
       return {ids:size>0?ids.slice(0,size):ids,open:redo?null:open.length};
     },
@@ -1312,7 +1341,7 @@ window.HazzardMCQ = (() => {
     },
     // Create a test: size questions from the builder's pool, one per decision group, in a fresh order.
     testCount:({rows})=>onePerDecision(rows).length,
-    test:({pool,size,redo=false})=>onePerDecision(shuffle(readyForPractice({rows:pool,redo}))).slice(0,size).map(q=>q.id)
+    test:({pool,size,redo=false,unansweredOnly=false})=>onePerDecision(shuffle(readyForPractice({rows:pool,redo,unansweredOnly}))).slice(0,size).map(q=>q.id)
   };
   function pick(kind,options){return pickers[kind](options);}
   // Count a committed attempt once by event ID. Repeating a question adds a review, never another first answer.
@@ -1395,13 +1424,13 @@ window.HazzardMCQ = (() => {
     function html(q,requested=false){
       const draft=failedNotes.get(q.id),note=draft||HazzardPlan.errorFor(q.id);
       const {dir,lang}=questionScript({q:q.explanation||q.q}),he=lang==='he';
-      const label='Note',value=note?.rule||'';
+      const label='Note',value=note?.rule||'',tag=HazzardPlan.noteTag(note);
        if(requested&&!handledArrival.has(q.id)||draft&&editing===null)editing=q.id;
       const open=editing===q.id,id='question-note-'+q.id;
       return '<button type="button" data-question-note-toggle="'+q.id+'" aria-expanded="'+open+'" aria-controls="'+id+'" lang="'+lang+'"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="m4 20 1-5 11-11 4 4L9 19zM14 6l4 4"/></svg>'+label+'</button>'+
          '<div class="question-note'+(open?' note-sheet-open':'')+'" id="'+id+'" data-error-log="'+q.id+'" dir="'+dir+'" lang="'+lang+'"'+(!open&&!value?' hidden':'')+'>'+
         '<p data-note-preview'+(open||!value?' hidden':'')+'><small>'+'My note'+'</small> <span dir="auto" data-note-text>'+escape(value)+'</span></p>'+
-         '<div data-note-editor role="group" aria-label="Question note"'+(!open?' hidden':'')+'><div class="note-sheet-title" dir="ltr"><strong>Question note</strong><small class="mcq-error-saved" role="status">'+(draft?(he?'לא נשמר':'Not saved'):'')+'</small><button type="button" data-note-done>Done</button></div><textarea rows="2" maxlength="300" dir="auto" enterkeyhint="done" data-error-rule aria-label="'+label+'" placeholder="'+'Add a note'+'">'+escape(value)+'</textarea></div></div>';
+         '<div data-note-editor role="group" aria-label="Question note"'+(!open?' hidden':'')+'><div class="note-sheet-title" dir="ltr"><strong>Question note'+(tag?' · '+escape(tag):'')+'</strong><small class="mcq-error-saved" role="status">'+(draft?(he?'לא נשמר':'Not saved'):'')+'</small><button type="button" data-note-done>Done</button></div><textarea rows="2" maxlength="300" dir="auto" enterkeyhint="done" data-error-rule aria-label="'+label+'" placeholder="'+'Add a note'+'">'+escape(value)+'</textarea></div></div>';
     }
     function flush(){
       clearTimeout(timer);
@@ -1510,7 +1539,7 @@ window.HazzardMCQ = (() => {
     EXCLUDED_NOTE,KEY,LOG_KEY,PAPER_KEY,PLACE_KEY,SAVED_KEY,VIEW_KEY,appendLog,bad,badItems,chapterLabel,choicesOf,
     clearFailedErrorNote,crossHint,showCrossed,optionRowsHTML,crossouts,currentAnswers,currentId,defaultSettings,
     mountQuestionControls,drillTier,emptyLog,escape,excluded,failedNotes,generated,includeStandout,isAnnulledOfficial,
-    json,loadAliases,logAction,matchesLevel,matchesYear,membership,studyChapter,mergeLog,mergePaperAnswers,mergeStore,migrateSaved,
+    grade,json,loadAliases,logAction,matchesLevel,matchesYear,membership,studyChapter,mergeLog,mergePaperAnswers,mergeStore,migrateSaved,
     newSeed,normalizeSource,onePerDecision,openPreview,optionOrder,persistedAnswer,plainText,practiceURL,preload,
     preview,bindSourceReturn,questionImagesHTML,questionNotes,questionScript,rawValue,readPaper,readPracticePlace,readSaved,
     savedQuestions,savedOn,readSettings,readStore,rememberPractice,retired,revealAnswerMark,revisionButtons,
@@ -1521,7 +1550,7 @@ window.HazzardMCQ = (() => {
     get activeTrack(){return activeTrack;},set activeTrack(value){activeTrack=value;},
     get initialReloadURL(){return initialReloadURL;},set initialReloadURL(value){initialReloadURL=value;}
   };
-  return {answerLabels,answered,measure,standing,firstAttempt,answeredToday,dailyScore,attemptsLabel,gradesSaved,pick,inSyllabusMix,servable,unanswered,noMatches,unansweredToggle,questionMenu,shuffle,topicName,questionNotes,overdueLine,sourceLine,bindSourceReturn,summaryPassage,chapterLabel,crossHint,showCrossed,optionRowsHTML,answerOverview,publishTodayProgress,CURSORS_KEY,get failedErrorNoteIds(){return [...failedNotes.keys()]},get failedErrorDrafts(){return Object.fromEntries([...failedNotes].filter(([,draft])=>draft))},clearFailedErrorNote,questionScript,sessionURL,setURL,openedFromList,openPreview,LOG_KEY,BAD_KEY,emptyLog,emptyBad,validLog,validBad,mergeLog,mergeBad,readBad,bad,badItems,rawValue,currentAnswers,logAction,appendLog,persistedAnswer,retired,sourceTitle,SETTINGS_KEY,PLACE_KEY,validPracticePlace,validSettings,defaultPracticeSettings,settingsFromRaw,readSettings,mergeSettings,refreshSettings,readPracticePlace,rememberPractice,practiceURL,SAVED_KEY,emptySaved,validSaved,mergeSaved,readSaved,setSaved,savedQuestions,savedOn,revisionButtons,revisionStatus,mountQuestionControls,optionOrder,linkedOptions,explanationText,explanationHTML,explanationReviewHTML,explanationSection,finishExplanation,excluded,standoutHidden,EXCLUDED_NOTE,rich,stemHTML,questionImagesHTML,membership,studyChapter,readStore,sourceLabel,KEY,PAPER_KEY,FLAGS_KEY,GENERATED_FLAGS_KEY,validGeneratedFlags,SYSTEM_KEY,VIEW_KEY,validView,mergeView,MIGRATION_KEY,loadAliases,migrateSaved,migrateValue,currentId,validSystem,mergeSystem,validStore,validPaper,validFlags,mergeStore,mergePaper,mergeFlags,readPaper,preload,createViewport,mount};
+  return {answerLabels,answered,measure,standing,firstAttempt,legacyCredit,answeredToday,dailyScore,attemptsLabel,gradesSaved,pick,inSyllabusMix,servable,unanswered,noMatches,unansweredToggle,questionMenu,shuffle,topicName,questionNotes,overdueLine,sourceLine,bindSourceReturn,summaryPassage,chapterLabel,crossHint,showCrossed,optionRowsHTML,answerOverview,publishTodayProgress,CURSORS_KEY,get failedErrorNoteIds(){return [...failedNotes.keys()]},get failedErrorDrafts(){return Object.fromEntries([...failedNotes].filter(([,draft])=>draft))},clearFailedErrorNote,questionScript,sessionURL,setURL,openedFromList,openPreview,LOG_KEY,BAD_KEY,emptyLog,emptyBad,validLog,validBad,mergeLog,mergeBad,readBad,bad,badItems,rawValue,currentAnswers,logAction,appendLog,persistedAnswer,retired,sourceTitle,SETTINGS_KEY,PLACE_KEY,validPracticePlace,validSettings,defaultPracticeSettings,settingsFromRaw,readSettings,mergeSettings,refreshSettings,readPracticePlace,rememberPractice,practiceURL,SAVED_KEY,emptySaved,validSaved,mergeSaved,readSaved,setSaved,savedQuestions,savedOn,revisionButtons,revisionStatus,mountQuestionControls,optionOrder,linkedOptions,explanationText,explanationHTML,explanationReviewHTML,explanationSection,finishExplanation,excluded,standoutHidden,EXCLUDED_NOTE,rich,stemHTML,questionImagesHTML,membership,studyChapter,readStore,sourceLabel,KEY,PAPER_KEY,FLAGS_KEY,GENERATED_FLAGS_KEY,validGeneratedFlags,SYSTEM_KEY,VIEW_KEY,validView,mergeView,MIGRATION_KEY,loadAliases,migrateSaved,migrateValue,currentId,validSystem,mergeSystem,validStore,validPaper,validFlags,mergeStore,mergePaper,mergeFlags,readPaper,preload,createViewport,mount};
 })();
 
 /* Answer-key anchors share the reader's range renderer and toolbar. Chapter

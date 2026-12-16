@@ -728,21 +728,34 @@ window.HazzardEvidence = (() => {
   function priorEditionAsides(text){return [...text.matchAll(oldEditionAside)];}
   function splitReferenceClausesWithSpans(rest,baseOffset=0){
     const parts=[];let start=0;
+    const cut=(end,next)=>{parts.push({start:baseOffset+start,end:baseOffset+end,text:rest.slice(start,end)});start=next;};
     for(let i=0;i<rest.length;i++){
       const ch=rest[i];
-      if(ch===';'||ch==='\u00b7'){parts.push({start:baseOffset+start,end:baseOffset+i,text:rest.slice(start,i)});start=i+1;continue;}
+      if(ch===';'||ch==='\u00b7'){cut(i,i+1);continue;}
+      // A named work can follow a locator with "and" or just a comma.
+      // Keep joined book locators and plain section titles in the same span.
+      if((ch===','||ch===' ')&&/\d[a-z]?$/i.test(rest.slice(start,i))){
+        const join=rest.slice(i).match(/^(?:,\s*(?:and\s+)?|\s+and\s+)(?=\p{Lu}|\d+[-\u2013]?\p{L})/u);
+        if(join){
+          const next=rest.slice(i+join[0].length);
+          const bookPart=/^(?:Hazzard|Ch(?:apter)?s?|Tables?|Fig(?:ure)?s?|Box(?:es)?|Sections?|pp?|Pages?|Printed|AccessMedicine)\b/i;
+          if(!bookPart.test(next)&&(join[0].includes('and')||/\b(?:PDF|et al\.|(?:19|20)\d{2}\b)/i.test(next.split(/[;\u00b7]/u,1)[0]))){
+            cut(i,i+join[0].length);i=start-1;continue;
+          }
+        }
+      }
       if(ch===','&&i+1<rest.length&&/^\s+\u05d5?(?:\u05d7\u05d5\u05e7|\u05d7\u05d5\u05d6\u05e8|\u05e0\u05d5\u05d4\u05dc)(?=\s|$)/.test(rest.slice(i+1))){
-        parts.push({start:baseOffset+start,end:baseOffset+i,text:rest.slice(start,i)});start=i+1;continue;
+        cut(i,i+1);continue;
       }
       if(ch==='.'&&i+1<rest.length&&/\s/.test(rest[i+1])){
         const after=rest.slice(i+1).replace(/^\s+/,'');
         if(!/^[A-Z0-9\u05d0-\u05ea]/.test(after))continue;
         const prevWord=(rest.slice(start,i).match(/([A-Za-z.]+)$/)?.[1]||'').toLowerCase();
         if(['p','pp','ch','fig','ed','al','vs','no','dr','st'].includes(prevWord))continue;
-        parts.push({start:baseOffset+start,end:baseOffset+i+1,text:rest.slice(start,i+1)});start=i+1;
+        cut(i+1,i+1);
       }
     }
-    parts.push({start:baseOffset+start,end:baseOffset+rest.length,text:rest.slice(start)});
+    cut(rest.length,rest.length);
     return parts;
   }
   function splitReferenceLine(text){
@@ -851,13 +864,16 @@ window.HazzardEvidence = (() => {
     }
     const stripped=clause.replace(/\b(?:Tables?|Fig(?:ure)?s?\.?|Box|Ch(?:apter)?\.?|\u05e4\u05e8\u05e7|\u05d8\u05d1\u05dc\u05d4|\u05d0\u05d9\u05d5\u05e8)\s*\d+(?:\s*[-–]\s*\d+[a-z]?)?(?:\s*(?:,|and|&)\s*\d+(?:\s*[-–]\s*\d+[a-z]?))*/gi,' ');
     const ranges=[],pageSet=new Set();
-    const pageListRe=new RegExp(String.raw`(?:\bpp?\.?\s*(?=\d)|\bpages?\s+(?=\d)|\u05e2\u05de[\u05f3']?\s*(?=\d)|\u05e2\u05de\u05d5\u05d3(?:\u05d9\u05dd)?\s+(?=\d))((?:`+HazzardChapterContent.PAGE_LIST+String.raw`)(?:\s+and\s+\d+(?:\s*[\u2013-]\s*\d+)?)?)`,'giu');
+    // Both sides of "and" require complete page numbers. A digit in a tool name belongs to that name.
+    const pages=HazzardChapterContent.PAGE_LIST;
+    const pageListRe=new RegExp(String.raw`(?:\bpp?\.?\s*(?=\d)|\bpages?\s+(?=\d)|\u05e2\u05de[\u05f3']?\s*(?=\d)|\u05e2\u05de\u05d5\u05d3(?:\u05d9\u05dd)?\s+(?=\d))(${pages}(?:\s+and\s+${pages})?)`,'giu');
     const chapterFor=p=>{const entry=tocChapters.find(c=>Number(c.start)<=p&&p<=Number(c.end));return entry?String(entry.chapter):null;};
     // AccessMedicine numbers restart in every chapter PDF. Only a separately identified printed page
     // can index the reader. Keep the named chapters and objects even when there is no printed page.
     const chapterPDF=/\bAccessMedicine\b/i.test(clause);
     for(const m of stripped.matchAll(pageListRe)){
-      if(chapterPDF&&!/\bprinted\s*$/i.test(stripped.slice(0,m.index)))continue;
+      const prefix=stripped.slice(0,m.index);
+      if(/\bPDF\s*$/i.test(prefix)||chapterPDF&&!/\bprinted\s*$/i.test(prefix))continue;
       for(const seg of m[1].split(/,|\band\b/i)){
         const ds=[...seg.matchAll(/\d+/g)].map(x=>Number(x[0]));
         if(!ds.length)continue;
@@ -885,6 +901,9 @@ window.HazzardEvidence = (() => {
   function resolveReferenceTarget(q,ref,tocChapters=[],practiceFallback=null){
     const parsed=parseHazzardReference(q?.explanation||'',tocChapters)||practiceFallback?.support||null;
     const hasNonHazzardRefLine=!parsed&&/^(?:Reference|\u05d0\u05e1\u05de\u05db\u05ea\u05d0)\s*\u00b7\s*/mu.test(q?.explanation||'');
+    // Retain the exam bibliography verbatim, but never turn a known
+    // citation-only page into a primary or additional reading destination.
+    const pages=(ref?.pages||[]).filter(p=>!p.citationOnly);
     const mkPageHref=p=>pageURL(p);
     const findIn=(list,pred)=>list?.find(p=>p.available&&pred(p))||null;
     // A related lesson can quote a Ministry circular or a yearbook. Only a
@@ -893,9 +912,9 @@ window.HazzardEvidence = (() => {
       const printed=tocChapters.some(c=>String(c.chapter)===String(t.chapter)&&c.start<=t.page&&t.page<=c.end);
       return {...t,available:true,page:printed?Number(t.page):0};
     });
-    const verifiedOn=pNum=>findIn(ref?.pages,p=>!p.citationOnly&&p.page===pNum)||findIn(ref?.supportPages,p=>p.page===pNum)
+    const verifiedOn=pNum=>findIn(pages,p=>p.page===pNum)||findIn(ref?.supportPages,p=>p.page===pNum)
       ||findIn(teaching,p=>p.page===pNum);
-    const verifiedInRange=(a,b)=>verifiedOn(a)||findIn(ref?.pages,p=>!p.citationOnly&&p.page>=a&&p.page<=b)||findIn(ref?.supportPages,p=>p.page>=a&&p.page<=b);
+    const verifiedInRange=(a,b)=>verifiedOn(a)||findIn(pages,p=>p.page>=a&&p.page<=b)||findIn(ref?.supportPages,p=>p.page>=a&&p.page<=b);
     let readHref='',readChapter='',readPage=0,readAnchor='',readLabel='',isBookPage=false,isChapterOnly=false,hasRelatedTeaching=false;
     const extraReadLinks=[],seenHref=new Set(),seenPage=new Set();
     const pushExtra=(href,label,kind,page=0)=>{
@@ -907,8 +926,8 @@ window.HazzardEvidence = (() => {
       // A checked practice locator or an anchored teaching passage identifies the deciding page.
       const inCitation=p=>parsed.pageSet.has(p.page);
       const preferred=(practiceFallback&&!practiceFallback.chapterStart&&inCitation(practiceFallback)?practiceFallback:null)
-        ||findIn(ref?.pages,p=>!p.citationOnly&&p.rangeText&&String(p.chapter)===String(q.chapter)&&inCitation(p))
-        ||findIn(ref?.pages,p=>!p.citationOnly&&p.passage&&inCitation(p))
+        ||findIn(pages,p=>p.rangeText&&String(p.chapter)===String(q.chapter)&&inCitation(p))
+        ||findIn(pages,p=>p.passage&&inCitation(p))
         ||findIn(ref?.supportPages,inCitation);
       const r0=parsed.ranges[0];
       const matched=preferred?(verifiedOn(preferred.page)||preferred):verifiedInRange(r0.start,r0.end);
@@ -941,7 +960,7 @@ window.HazzardEvidence = (() => {
         seenPage.add(sp.page);
         pushExtra(mkPageHref(sp),'Teaching passage · p. '+sp.page,'support',sp.page);
       }
-      for(const rp of ref?.pages||[]){
+      for(const rp of pages){
         if(!rp.available||parsed.pageSet.has(rp.page)||seenPage.has(rp.page))continue;
         seenPage.add(rp.page);
         pushExtra(mkPageHref(rp),'Official citation · p. '+rp.page,'official',rp.page);
@@ -959,7 +978,7 @@ window.HazzardEvidence = (() => {
       readLabel='Read chapter '+readChapter;
       isChapterOnly=true;
     }else{
-      const nonCit=!hasNonHazzardRefLine?findIn(ref?.pages,p=>!p.citationOnly):null;
+      const nonCit=!hasNonHazzardRefLine?findIn(pages,()=>true):null;
       const supp=!nonCit?findIn(ref?.supportPages,()=>true):null;
       const targetPage=nonCit||supp;
       if(targetPage){
@@ -985,14 +1004,6 @@ window.HazzardEvidence = (() => {
         readHref=teachingURL(t);
         readLabel='Teaching passage · '+t.label;
         hasRelatedTeaching=true;
-      }else if(!hasNonHazzardRefLine&&findIn(ref?.pages,()=>true)){
-        const anyPage=findIn(ref?.pages,()=>true);
-        readChapter=String(anyPage.readerChapter||anyPage.chapter);
-        readPage=anyPage.page;
-        readAnchor=anyPage.anchor||('p'+anyPage.page);
-        readHref=mkPageHref(anyPage);
-        readLabel='Open book passage · p. '+readPage;
-        isBookPage=true;
       }else if(ref&&['title-8e','topic-8e','chapter-only'].includes(ref.status)&&ref.chapters?.[0]){
         readChapter=String(ref.chapters[0]);
         readHref='?chapter='+encodeURIComponent(readChapter)+'&examBack=1&chapterTop=1';

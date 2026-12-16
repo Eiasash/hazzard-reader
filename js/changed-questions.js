@@ -104,7 +104,16 @@ window.HazzardChanged = (() => {
     ['mcq-caddbeea0c2ddb05d26e2f22',0],
     ['mcq-38e4e7a93de1d3642f3d9d86',2]
   ]);
+  // A practice grade identifies the wording the reader saw. Legacy grades
+  // only have a date. Numbers are release times in ms, strings identify
+  // later stems and choices that no legacy grade could have answered.
+  function rewritten(q, answer) {
+    if (q.kind !== 'practice' || q.wording == null || !answer?.checked) return false;
+    if (answer.wording != null) return answer.wording !== q.wording;
+    return typeof q.wording === 'string' || answer.at < q.wording;
+  }
   function priorAnswer(q, answer) {
+    if (q.wording != null) return rewritten(q, answer) ? {...answer,checked:false,olderVersion:true} : answer;
     // Compact chapter annotations carry only IDs and accepted indexes.
     const changedAt = q.sourceChecked?.changedAt ? Date.parse(q.sourceChecked.changedAt)
       : reorderedKeys.has(q.id) ? optionalThrough.get(q.id) : NaN;
@@ -129,5 +138,5 @@ window.HazzardChanged = (() => {
       return data;
     }).catch(error => { data = null; loading = null; throw error; });
   }
-  return {legacy, priorAnswer, wordingOnly, load};
+  return {legacy, priorAnswer, rewritten, wordingOnly, load};
 })();

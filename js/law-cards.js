@@ -18,6 +18,9 @@ window.HazzardLawCards = (() => {
     bdi.append(text.slice(at));
   }
   function isolateLocators(root,pattern=locators){
+    // Only a section sign can start a legal locator. Most bullet and
+    // source fragments have none and already received their bidi runs.
+    if(pattern===locators&&!root.textContent.includes('\u00a7'))return;
     if(!HazzardChapterContent.isProseNode(root))return;
     for(const run of root.querySelectorAll('[data-bidi-edge="both"]')){
       if(!HazzardChapterContent.isProseNode(run))continue;
@@ -29,6 +32,7 @@ window.HazzardLawCards = (() => {
     const walker=HazzardChapterContent.proseWalker(root),nodes=[],subNodes=[];
     while(walker.nextNode()){
       const n=walker.currentNode,p=n.parentElement;
+      if(pattern===locators&&!n.data.includes('\u00a7')&&!/[\u05d0-\u05ea]/u.test(n.data))continue;
       const inLtr=p.closest('bdi[dir="ltr"],[data-bidi-edge="both"]');
       if(inLtr){
         if(!p.closest('bdi[dir="rtl"]')&&/[\u05d0-\u05ea]/u.test(n.data)&&inLtr.textContent.includes('\u00a7'))subNodes.push(n);
@@ -244,6 +248,7 @@ window.HazzardLawCards = (() => {
       else p.append(bBdi);
       details.append(p);
     }
+    for(const item of details.querySelectorAll('p'))HazzardChapterContent.formatSourceItem(item);
     return details.childElementCount>1?details:null;
   }
   function formatBulletPart(part,isClinical){
@@ -274,9 +279,10 @@ window.HazzardLawCards = (() => {
           cardText(note,loc,layout);isolateLocators(note);li.append(note);
         }else{
         const cleaned=formatBulletPart(part,isClinical);
-        cardText(li,cleaned,layout);isolateLocators(li);
+        cardText(li,cleaned,layout);
         }
       }
+      isolateLocators(li);
       HazzardChapterContent.isolateMixedText(li);
       list.append(li);
     }
@@ -400,7 +406,7 @@ window.HazzardLawCards = (() => {
   let harrisonIndex;
   async function searchHarrison(match) {
     if (!harrisonIndex) {
-      const {cards} = await read();
+      const {cards} = await readingCards('harrison');
       harrisonIndex = cards.filter(c => isHarrisonCard(c) && teaches(c)).map(card => {
         const bullets = card.bullets.map(b => formatBulletPart(b.replace(/<[^>]+>/g, ''), true));
         // Listed under "Harrison lessons" with the one chapter label (HazzardChapterLabel, reader-app.js).
