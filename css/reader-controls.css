@@ -30,7 +30,9 @@ body :is(.choice-chips>button,.directory-types>button,button[data-filter-unanswe
   &::before {
     content:"";position:absolute;box-sizing:border-box;inset-inline:0;inset-block:var(--face-inset);z-index:-1;
     border:1px solid var(--toggle-border);border-radius:var(--toggle-face);
-    background:var(--toggle-fill);pointer-events:none;
+    /* Let Android count the visible face as part of its button when
+       choosing between neighbouring touch targets. */
+    background:var(--toggle-fill);pointer-events:auto;
   }
   &:is([aria-pressed=true],[aria-expanded=true],:has(>input:checked)) {
     --toggle-fill:var(--primary-blue);--toggle-border:transparent;
