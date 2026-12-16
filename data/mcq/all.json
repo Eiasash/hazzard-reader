@@ -131677,20 +131677,20 @@
     "id": "mcq-65fd75dea31857c1f1e96098",
     "sourceIndex": 1569,
     "kind": "practice",
-    "q": "An 84-year-old man with dementia takes oxybutynin for urge incontinence, furosemide, amlodipine, and haloperidol 0.5 mg nightly for a year. In a heat wave he is confused at 40.4 °C with hot, dry skin, normal muscle tone, and blood pressure 136/78 mm Hg lying and standing. Which drug should be stopped?",
+    "q": "An 84-year-old nursing-home resident with parkinsonism and dementia was started on haloperidol for agitation 3 days ago; he also takes oxybutynin for urge incontinence. During a hot week he becomes stiffer and more confused, with a temperature of 40.3°C and hot, dry skin. Which mechanisms best explain his high temperature?",
     "o": [
-      "His anticholinergic",
-      "His loop diuretic",
-      "His antipsychotic",
-      "His calcium antagonist"
+      "Serotonin excess and salt loss in sweat",
+      "Thyroid hormone excess and skin heat loss",
+      "Infection with increased evaporative cooling",
+      "Neuroleptic effect and blocked sweating"
     ],
-    "c": 0,
+    "c": 3,
     "accepted": [
-      0
+      3
     ],
     "t": "Hazzard",
-    "explanation": "**Anticholinergic agents for urge incontinence contribute to hyperthermia by inhibiting sweating, while diuretics may lead to hypovolemia. Neuroleptics carry the rare risk of neuroleptic malignant syndrome.**\n\n**A. His anticholinergic.** Oxybutynin is an anticholinergic for urge incontinence that inhibits sweating, which fits his hot, dry skin.\n**B. His loop diuretic.** Diuretics may lead to hypovolemia, but his blood pressure is 136/78 mm Hg lying and standing.\n**C. His antipsychotic.** Neuroleptics carry the risk of neuroleptic malignant syndrome, but his muscle tone is normal after a year on a low dose.\n**D. His calcium antagonist.** Other antihypertensives add to orthostatic hypotension, but his pressure does not fall on standing.\n\nTrap: His antipsychotic is the drug most linked to dangerous hyperthermia, but normal tone argues against neuroleptic malignant syndrome, and dry skin points to the anticholinergic.\n\nReference · Hazzard 8e, ch. 39, p. 585, Table 39-6.",
-    "ref": "Hazzard 8e, ch. 39, p. 585, Table 39-6",
+    "explanation": "**Anticholinergic drugs used for urge incontinence contribute to hyperthermia by inhibiting sweating, and neuroleptics carry the risk of hyperthermia in neuroleptic malignant syndrome; aging itself reduces sweating responses.**\n\n**A. Serotonin excess and salt loss in sweat.** His new drug is a neuroleptic, linked to hyperthermia through neuroleptic malignant syndrome, and his dry skin shows sweating is blocked rather than losing salt.\n**B. Thyroid hormone excess and skin heat loss.** Greater skin heat loss would lower his temperature, and his hot, dry skin shows heat is being retained.\n**C. Infection with increased evaporative cooling.** Increased evaporative cooling would lower his temperature, whereas his dry skin shows sweating is blocked.\n**D. Neuroleptic effect and blocked sweating.** Haloperidol is linked to hyperthermia in neuroleptic malignant syndrome, and the antimuscarinic inhibits normal sweating.\n\nTrap: Serotonin excess tempts as a drug cause of fever with stiffness, but his new drug is a neuroleptic, and his dry skin reflects anticholinergic inhibition of sweating.\n\nReference · Hazzard 8e, pp. 584–585, Table 39-5.",
+    "ref": "Hazzard 8e, pp. 584–585, Table 39-5",
     "images": [],
     "topic": 76,
     "law": false,
@@ -131698,46 +131698,46 @@
     "chapterTitle": "HOMEOSTASIS",
     "sourceType": "Hazzard practice",
     "sourceChecked": {
-      "release": "practice-laneC-7_11b",
-      "route": "practice-laneC",
-      "source": "Hazzard 8e",
-      "locator": "ch. 39, p. 585, Table 39-6",
+      "release": "v738",
+      "route": "fix78-harden",
+      "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 39",
+      "locator": "pp. 584–585, Table 39-5",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-16T09:08:01+00:00"
+      "changedAt": "2026-12-13T21:56:09+00:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". His anticholinergic.** Oxybutynin is an anticholinergic for urge incontinence that inhibits sweating, which fits his hot, dry skin."
+          "body": ". Serotonin excess and salt loss in sweat.** His new drug is a neuroleptic, linked to hyperthermia through neuroleptic malignant syndrome, and his dry skin shows sweating is blocked rather than losing salt."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". His loop diuretic.** Diuretics may lead to hypovolemia, but his blood pressure is 136/78 mm Hg lying and standing."
+          "body": ". Thyroid hormone excess and skin heat loss.** Greater skin heat loss would lower his temperature, and his hot, dry skin shows heat is being retained."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". His antipsychotic.** Neuroleptics carry the risk of neuroleptic malignant syndrome, but his muscle tone is normal after a year on a low dose."
+          "body": ". Infection with increased evaporative cooling.** Increased evaporative cooling would lower his temperature, whereas his dry skin shows sweating is blocked."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". His calcium antagonist.** Other antihypertensives add to orthostatic hypotension, but his pressure does not fall on standing."
+          "body": ". Neuroleptic effect and blocked sweating.** Haloperidol is linked to hyperthermia in neuroleptic malignant syndrome, and the antimuscarinic inhibits normal sweating."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Anticholinergic agents for urge incontinence contribute to hyperthermia by inhibiting sweating, while diuretics may lead to hypovolemia. Neuroleptics carry the rare risk of neuroleptic malignant syndrome.**\n"
+        "text": "**Anticholinergic drugs used for urge incontinence contribute to hyperthermia by inhibiting sweating, and neuroleptics carry the risk of hyperthermia in neuroleptic malignant syndrome; aging itself reduces sweating responses.**\n"
       },
       {
         "options": [
@@ -131760,7 +131760,7 @@
         ]
       },
       {
-        "text": "\nTrap: His antipsychotic is the drug most linked to dangerous hyperthermia, but normal tone argues against neuroleptic malignant syndrome, and dry skin points to the anticholinergic.\n\nReference · Hazzard 8e, ch. 39, p. 585, Table 39-6."
+        "text": "\nTrap: Serotonin excess tempts as a drug cause of fever with stiffness, but his new drug is a neuroleptic, and his dry skin reflects anticholinergic inhibition of sweating.\n\nReference · Hazzard 8e, pp. 584–585, Table 39-5."
       }
     ],
     "content_changed": true
@@ -489381,16 +489381,16 @@
     "q": "A 78-year-old woman has a painful expanding thigh hematoma and large palpable bruises that began without injury. A colectomy and two deliveries were uneventful, and her sole medicine is amlodipine. Platelets are 223 billion/L, prothrombin time is normal and activated partial thromboplastin time is 78 seconds (upper limit 35). Which abnormality should be urgently investigated?",
     "o": [
       "A circulating lupus anticoagulant",
+      "An inhibitor of factor eight",
       "Inherited factor eleven deficiency",
-      "Inherited von Willebrand disease",
-      "An inhibitor of factor eight"
+      "Inherited von Willebrand disease"
     ],
-    "c": 3,
+    "c": 1,
     "accepted": [
-      3
+      1
     ],
     "t": "Hazzard",
-    "explanation": "**New spontaneous muscle bleeding in an older adult warrants urgent investigation for acquired hemophilia. Autoantibodies against factor eight cause the acquired form of hemophilia A.**\n\n**A. A circulating lupus anticoagulant.** This common inhibitor prolongs the assay but usually signals a thrombotic tendency rather than deep spontaneous bleeding.\n**B. Inherited factor eleven deficiency.** Bleeding with this deficiency often follows surgery, whereas her major operation was uneventful and the new bleed was spontaneous.\n**C. Inherited von Willebrand disease.** A history of mucosal or obstetric bleeding would favor this diagnosis over a first deep hematoma late in life.\n**D. An inhibitor of factor eight.** An acquired antibody to factor eight explains the late presentation and intrinsic pathway abnormality.\n\nTrap: A circulating lupus anticoagulant fits the laboratory pattern, but its usual clinical association is thrombosis.\n\nReference · Hazzard 8e, ch. 96, p. 1512.",
+    "explanation": "**New spontaneous muscle bleeding in an older adult warrants urgent investigation for acquired hemophilia. Autoantibodies against factor eight cause the acquired form of hemophilia A.**\n\n**A. A circulating lupus anticoagulant.** This common inhibitor prolongs the assay but usually signals a thrombotic tendency rather than deep spontaneous bleeding.\n**B. An inhibitor of factor eight.** An acquired antibody to factor eight explains the late presentation and intrinsic pathway abnormality.\n**C. Inherited factor eleven deficiency.** Bleeding with this deficiency often follows surgery, whereas her major operation was uneventful and the new bleed was spontaneous.\n**D. Inherited von Willebrand disease.** A history of mucosal or obstetric bleeding would favor this diagnosis over a first deep hematoma late in life.\n\nTrap: A circulating lupus anticoagulant fits the laboratory pattern, but its usual clinical association is thrombosis.\n\nReference · Hazzard 8e, ch. 96, p. 1512.",
     "ref": "Hazzard 8e, ch. 96, p. 1512",
     "images": [],
     "topic": 80,
@@ -489399,12 +489399,12 @@
     "chapterTitle": "Coagulation Disorders",
     "sourceType": "Hazzard practice",
     "sourceChecked": {
-      "release": "practice-laneC-8",
+      "release": "practice-laneC-C2",
       "route": "practice-laneC",
       "source": "Hazzard 8e",
       "locator": "ch. 96, p. 1512",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-16T07:46:03+00:00"
+      "changedAt": "2026-12-16T09:37:14+00:00"
     },
     "optionRationales": [
       [
@@ -489418,21 +489418,21 @@
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Inherited factor eleven deficiency.** Bleeding with this deficiency often follows surgery, whereas her major operation was uneventful and the new bleed was spontaneous."
+          "body": ". An inhibitor of factor eight.** An acquired antibody to factor eight explains the late presentation and intrinsic pathway abnormality."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Inherited von Willebrand disease.** A history of mucosal or obstetric bleeding would favor this diagnosis over a first deep hematoma late in life."
+          "body": ". Inherited factor eleven deficiency.** Bleeding with this deficiency often follows surgery, whereas her major operation was uneventful and the new bleed was spontaneous."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". An inhibitor of factor eight.** An acquired antibody to factor eight explains the late presentation and intrinsic pathway abnormality."
+          "body": ". Inherited von Willebrand disease.** A history of mucosal or obstetric bleeding would favor this diagnosis over a first deep hematoma late in life."
         }
       ]
     ],
@@ -489473,16 +489473,16 @@
     "q": "A 74-year-old woman has had two brief nosebleeds and new leg petechiae. Her platelet count is 24 billion/L on repeat testing, with normal hemoglobin and leukocytes and occasional large platelets on the smear. No secondary cause is found. She weighs 80 kg. Which initial glucocorticoid prescription fits?",
     "o": [
       "Prednisone 20 mg daily",
-      "Prednisone 60 mg daily",
       "Dexamethasone 16 mg daily",
-      "Dexamethasone 40 mg weekly"
+      "Dexamethasone 40 mg weekly",
+      "Prednisone 60 mg daily"
     ],
-    "c": 1,
+    "c": 3,
     "accepted": [
-      1
+      3
     ],
     "t": "Hazzard",
-    "explanation": "**The isolated thrombocytopenia fits newly diagnosed immune thrombocytopenia. Below 30 billion/L with minor bleeding, prednisone can start at 0.5 to 2 mg/kg per day.**\n\n**A. Prednisone 20 mg daily.** This gives less than the recommended starting dose of 0.5 mg/kg per day at her weight.\n**B. Prednisone 60 mg daily.** At 80 kg the lower boundary is 40 mg daily, so 60 mg falls within the initial dose range.\n**C. Dexamethasone 16 mg daily.** The alternative short course uses 40 mg of dexamethasone daily for 4 days.\n**D. Dexamethasone 40 mg weekly.** The amount per dose fits, but the intended pulse is given on 4 consecutive days.\n\nTrap: Prednisone 20 mg daily may seem sufficient with minor mucosal bleeding, but her weight puts it below the starting range.\n\nReference · Hazzard 8e, ch. 96, p. 1514.",
+    "explanation": "**The isolated thrombocytopenia fits newly diagnosed immune thrombocytopenia. Below 30 billion/L with minor bleeding, prednisone can start at 0.5 to 2 mg/kg per day.**\n\n**A. Prednisone 20 mg daily.** This gives less than the recommended starting dose of 0.5 mg/kg per day at her weight.\n**B. Dexamethasone 16 mg daily.** The alternative short course uses 40 mg of dexamethasone daily for 4 days.\n**C. Dexamethasone 40 mg weekly.** The amount per dose fits, but the intended pulse is given on 4 consecutive days.\n**D. Prednisone 60 mg daily.** At 80 kg the lower boundary is 40 mg daily, so 60 mg falls within the initial dose range.\n\nTrap: Prednisone 20 mg daily may seem sufficient with minor mucosal bleeding, but her weight puts it below the starting range.\n\nReference · Hazzard 8e, ch. 96, p. 1514.",
     "ref": "Hazzard 8e, ch. 96, p. 1514",
     "images": [],
     "topic": 80,
@@ -489491,12 +489491,12 @@
     "chapterTitle": "Coagulation Disorders",
     "sourceType": "Hazzard practice",
     "sourceChecked": {
-      "release": "practice-laneC-8",
+      "release": "practice-laneC-C2",
       "route": "practice-laneC",
       "source": "Hazzard 8e",
       "locator": "ch. 96, p. 1514",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-16T07:46:03+00:00"
+      "changedAt": "2026-12-16T09:37:14+00:00"
     },
     "optionRationales": [
       [
@@ -489510,21 +489510,21 @@
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Prednisone 60 mg daily.** At 80 kg the lower boundary is 40 mg daily, so 60 mg falls within the initial dose range."
-        }
-      ],
-      [
-        {
-          "prefix": "**",
-          "sourceLabel": "C",
           "body": ". Dexamethasone 16 mg daily.** The alternative short course uses 40 mg of dexamethasone daily for 4 days."
         }
       ],
       [
         {
           "prefix": "**",
-          "sourceLabel": "D",
+          "sourceLabel": "C",
           "body": ". Dexamethasone 40 mg weekly.** The amount per dose fits, but the intended pulse is given on 4 consecutive days."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Prednisone 60 mg daily.** At 80 kg the lower boundary is 40 mg daily, so 60 mg falls within the initial dose range."
         }
       ]
     ],
@@ -590394,19 +590394,19 @@
     "id": "mcq-960a24f11246cdb35d74b295",
     "sourceIndex": 30122,
     "kind": "practice",
-    "q": "An 86-year-old woman is found on her kitchen floor on a winter morning, confused but breathing normally. A rectal probe reads 33.6 °C, her pulse is 58 beats/min and blood pressure 108/64 mm Hg. Which plan fits?",
+    "q": "An 86-year-old woman is found on her kitchen floor on a winter morning, confused but breathing normally. An electronic rectal probe reads 33.6 °C; pulse is 58 beats/min, blood pressure 108/64 mm Hg and glucose 6.1 mmol/L. Which plan fits?",
     "o": [
-      "Active core rewarming in intensive care",
-      "Passive rewarming with insulation",
-      "Observation without rewarming",
-      "Re-measure with a low-reading probe"
+      "Active rewarming of the core",
+      "Insulation in a warm room",
+      "Intravenous dextrose bolus",
+      "Repeat with a low-reading probe"
     ],
     "c": 1,
     "accepted": [
       1
     ],
     "t": "Hazzard",
-    "explanation": "**For core temperatures of 32 to 35 °C, passive rewarming with insulation and a warm environment generally suffices. Below 32 °C active core rewarming is necessary.**\n\n**A. Active core rewarming in intensive care.** Active core rewarming is necessary below 32 °C, and her core is 33.6 °C.\n**B. Passive rewarming with insulation.** At 33.6 °C she is in the 32 to 35 °C range, where insulation and a warm room generally suffice.\n**C. Observation without rewarming.** Hypothermia is a core temperature below 35 °C, so 33.6 °C needs rewarming.\n**D. Re-measure with a low-reading probe.** A thermometer able to record very low temperatures is essential, and her rectal probe already provides one.\n\nTrap: Active core rewarming in intensive care seems safer for a confused woman, but it is reserved for a core below 32 °C.\n\nReference · Hazzard 8e, ch. 39, pp. 582–584.",
+    "explanation": "**A core temperature of 32 to 35 °C, such as her 33.6 °C, generally responds to passive rewarming with insulation and a warm room; active core rewarming is reserved for below 32 °C.**\n\n**A. Active rewarming of the core.** Active core rewarming is necessary below 32 °C and would lead at 31 °C, but her core is 33.6 °C.\n**B. Insulation in a warm room.** At 33.6 °C she is in the 32 to 35 °C range, where insulation and a warm environment generally suffice.\n**C. Intravenous dextrose bolus.** Hypoglycemia is a reversible contributor to hypothermia that would call for dextrose, but her glucose is 6.1 mmol/L.\n**D. Repeat with a low-reading probe.** A thermometer able to record very low temperatures is essential when a standard one stops at its lowest mark, but her probe has already registered 33.6 °C.\n\nTrap: Active rewarming of the core feels safer for a confused woman found on the floor, but it is needed only below 32 °C and she is at 33.6 °C.\n\nReference · Hazzard 8e, ch. 39, pp. 582–584.",
     "ref": "Hazzard 8e, ch. 39, pp. 582–584",
     "images": [],
     "topic": 76,
@@ -590419,34 +590419,34 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Active core rewarming in intensive care.** Active core rewarming is necessary below 32 °C, and her core is 33.6 °C."
+          "body": ". Active rewarming of the core.** Active core rewarming is necessary below 32 °C and would lead at 31 °C, but her core is 33.6 °C."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Passive rewarming with insulation.** At 33.6 °C she is in the 32 to 35 °C range, where insulation and a warm room generally suffice."
+          "body": ". Insulation in a warm room.** At 33.6 °C she is in the 32 to 35 °C range, where insulation and a warm environment generally suffice."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Observation without rewarming.** Hypothermia is a core temperature below 35 °C, so 33.6 °C needs rewarming."
+          "body": ". Intravenous dextrose bolus.** Hypoglycemia is a reversible contributor to hypothermia that would call for dextrose, but her glucose is 6.1 mmol/L."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Re-measure with a low-reading probe.** A thermometer able to record very low temperatures is essential, and her rectal probe already provides one."
+          "body": ". Repeat with a low-reading probe.** A thermometer able to record very low temperatures is essential when a standard one stops at its lowest mark, but her probe has already registered 33.6 °C."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**For core temperatures of 32 to 35 °C, passive rewarming with insulation and a warm environment generally suffices. Below 32 °C active core rewarming is necessary.**\n"
+        "text": "**A core temperature of 32 to 35 °C, such as her 33.6 °C, generally responds to passive rewarming with insulation and a warm room; active core rewarming is reserved for below 32 °C.**\n"
       },
       {
         "options": [
@@ -590469,95 +590469,7 @@
         ]
       },
       {
-        "text": "\nTrap: Active core rewarming in intensive care seems safer for a confused woman, but it is reserved for a core below 32 °C.\n\nReference · Hazzard 8e, ch. 39, pp. 582–584."
-      }
-    ],
-    "sourceChecked": {
-      "source": "Hazzard 8e",
-      "locator": "ch. 39, pp. 582–584",
-      "outcome": "VERIFIED"
-    }
-  },
-  {
-    "id": "mcq-49791f7ff3bdbfde294c863f",
-    "sourceIndex": 30123,
-    "kind": "practice",
-    "q": "An 88-year-old man found outdoors overnight has a rectal probe temperature of 31.4 °C, a pulse of 44 beats/min and slow, shallow breathing. He is intubated in intensive care. Which rewarming plan fits?",
-    "o": [
-      "Active core rewarming now",
-      "Passive rewarming with insulation",
-      "Observation without rewarming",
-      "Re-measure with a low-reading probe"
-    ],
-    "c": 0,
-    "accepted": [
-      0
-    ],
-    "t": "Hazzard",
-    "explanation": "**Below 32 °C active core rewarming is necessary. Passive rewarming with insulation generally suffices only for core temperatures of 32 to 35 °C.**\n\n**A. Active core rewarming now.** At 31.4 °C he is below 32 °C, where active core rewarming is necessary.\n**B. Passive rewarming with insulation.** Passive rewarming suits a core of 32 to 35 °C, and his is 31.4 °C.\n**C. Observation without rewarming.** Hypothermia is a core temperature below 35 °C, and his 31.4 °C is well below it.\n**D. Re-measure with a low-reading probe.** A thermometer that records very low temperatures is essential, and his rectal probe already gives one.\n\nTrap: Passive rewarming with insulation is the gentle choice, but it suffices only from 32 °C upward.\n\nReference · Hazzard 8e, ch. 39, pp. 582–584.",
-    "ref": "Hazzard 8e, ch. 39, pp. 582–584",
-    "images": [],
-    "topic": 76,
-    "law": false,
-    "chapter": "39",
-    "chapterTitle": "Systems Physiology of Aging and Selected Disorders of Homeostasis",
-    "sourceType": "Hazzard practice",
-    "optionRationales": [
-      [
-        {
-          "prefix": "**",
-          "sourceLabel": "A",
-          "body": ". Active core rewarming now.** At 31.4 °C he is below 32 °C, where active core rewarming is necessary."
-        }
-      ],
-      [
-        {
-          "prefix": "**",
-          "sourceLabel": "B",
-          "body": ". Passive rewarming with insulation.** Passive rewarming suits a core of 32 to 35 °C, and his is 31.4 °C."
-        }
-      ],
-      [
-        {
-          "prefix": "**",
-          "sourceLabel": "C",
-          "body": ". Observation without rewarming.** Hypothermia is a core temperature below 35 °C, and his 31.4 °C is well below it."
-        }
-      ],
-      [
-        {
-          "prefix": "**",
-          "sourceLabel": "D",
-          "body": ". Re-measure with a low-reading probe.** A thermometer that records very low temperatures is essential, and his rectal probe already gives one."
-        }
-      ]
-    ],
-    "explanationParts": [
-      {
-        "text": "**Below 32 °C active core rewarming is necessary. Passive rewarming with insulation generally suffices only for core temperatures of 32 to 35 °C.**\n"
-      },
-      {
-        "options": [
-          [
-            0,
-            0
-          ],
-          [
-            1,
-            0
-          ],
-          [
-            2,
-            0
-          ],
-          [
-            3,
-            0
-          ]
-        ]
-      },
-      {
-        "text": "\nTrap: Passive rewarming with insulation is the gentle choice, but it suffices only from 32 °C upward.\n\nReference · Hazzard 8e, ch. 39, pp. 582–584."
+        "text": "\nTrap: Active rewarming of the core feels safer for a confused woman found on the floor, but it is needed only below 32 °C and she is at 33.6 °C.\n\nReference · Hazzard 8e, ch. 39, pp. 582–584."
       }
     ],
     "sourceChecked": {
@@ -590570,20 +590482,20 @@
     "id": "mcq-e24d400d602cdbfd19fd7089",
     "sourceIndex": 30124,
     "kind": "practice",
-    "q": "A 79-year-old woman with type 2 diabetes was admitted at 29.6 °C with blood glucose 22.9 mmol/L. After 3 hours of active core rewarming, her core temperature is 31.0 °C and glucose remains 21.5 mmol/L. How should her glucose be treated now?",
+    "q": "Four older adults with type 2 diabetes are admitted after accidental hypothermia and are being rewarmed. At the same hour each has a core temperature and blood glucose taken. Which one should start an insulin infusion now?",
     "o": [
-      "Wait until her core passes 32 °C",
-      "Wait until her core reaches 35 °C",
-      "Wait until glucose exceeds 28 mmol/L",
-      "Start an insulin infusion now"
+      "Core 29.4 °C, glucose 24.0 mmol/L",
+      "Core 33.8 °C, glucose 3.4 mmol/L",
+      "Core 32.6 °C, glucose 8.4 mmol/L",
+      "Core 31.0 °C, glucose 21.5 mmol/L"
     ],
     "c": 3,
     "accepted": [
       3
     ],
     "t": "Hazzard",
-    "explanation": "**Insulin is ineffective below 30 °C, so it is withheld until some rewarming has occurred. Drugs given during hypothermia may accumulate as metabolism is delayed.**\n\n**A. Wait until her core passes 32 °C.** Insulin is ineffective only below 30 °C, and at 31.0 °C she is already above that level.\n**B. Wait until her core reaches 35 °C.** Insulin is withheld below 30 °C, and she is already above that level.\n**C. Wait until glucose exceeds 28 mmol/L.** Her glucose is already high, and the barrier to insulin was a temperature below 30 °C, which she has passed.\n**D. Start an insulin infusion now.** At 31.0 °C she has rewarmed past the 30 °C level below which insulin is ineffective.\n\nTrap: Wait until her core passes 32 °C seems cautious, but insulin works once she is above 30 °C.\n\nReference · Hazzard 8e, ch. 39, p. 584.",
-    "ref": "Hazzard 8e, ch. 39, p. 584",
+    "explanation": "**Insulin is ineffective below a core temperature of 30 °C, so it starts once rewarming has passed 30 °C while glucose stays high, as at 31.0 °C with 21.5 mmol/L.**\n\n**A. Core 29.4 °C, glucose 24.0 mmol/L.** Her glucose is the highest, but at 29.4 °C she is below 30 °C, where insulin is ineffective and doses may accumulate until rewarming.\n**B. Core 33.8 °C, glucose 3.4 mmol/L.** At 3.4 mmol/L her glucose is in the hypoglycemic range and needs dextrose, not insulin; she would qualify if her glucose were high.\n**C. Core 32.6 °C, glucose 8.4 mmol/L.** Rewarming is past 30 °C, but inpatient insulin starts for persistent glucose of at least 10 mmol/L, and 8.4 mmol/L is below that.\n**D. Core 31.0 °C, glucose 21.5 mmol/L.** At 31.0 °C rewarming has passed the 30 °C level below which insulin is ineffective, and a glucose of 21.5 mmol/L needs treatment.\n\nTrap: Core 29.4 °C, glucose 24.0 mmol/L has the highest glucose, but insulin is ineffective below 30 °C.\n\nReference · Hazzard 8e, ch. 39, p. 584; ADA Standards of Care in Diabetes 2025, section 16.",
+    "ref": "Hazzard 8e, ch. 39, p. 584; ADA Standards of Care in Diabetes 2025, section 16",
     "images": [],
     "topic": 76,
     "law": false,
@@ -590595,34 +590507,34 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Wait until her core passes 32 °C.** Insulin is ineffective only below 30 °C, and at 31.0 °C she is already above that level."
+          "body": ". Core 29.4 °C, glucose 24.0 mmol/L.** Her glucose is the highest, but at 29.4 °C she is below 30 °C, where insulin is ineffective and doses may accumulate until rewarming."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Wait until her core reaches 35 °C.** Insulin is withheld below 30 °C, and she is already above that level."
+          "body": ". Core 33.8 °C, glucose 3.4 mmol/L.** At 3.4 mmol/L her glucose is in the hypoglycemic range and needs dextrose, not insulin; she would qualify if her glucose were high."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Wait until glucose exceeds 28 mmol/L.** Her glucose is already high, and the barrier to insulin was a temperature below 30 °C, which she has passed."
+          "body": ". Core 32.6 °C, glucose 8.4 mmol/L.** Rewarming is past 30 °C, but inpatient insulin starts for persistent glucose of at least 10 mmol/L, and 8.4 mmol/L is below that."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Start an insulin infusion now.** At 31.0 °C she has rewarmed past the 30 °C level below which insulin is ineffective."
+          "body": ". Core 31.0 °C, glucose 21.5 mmol/L.** At 31.0 °C rewarming has passed the 30 °C level below which insulin is ineffective, and a glucose of 21.5 mmol/L needs treatment."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Insulin is ineffective below 30 °C, so it is withheld until some rewarming has occurred. Drugs given during hypothermia may accumulate as metabolism is delayed.**\n"
+        "text": "**Insulin is ineffective below a core temperature of 30 °C, so it starts once rewarming has passed 30 °C while glucose stays high, as at 31.0 °C with 21.5 mmol/L.**\n"
       },
       {
         "options": [
@@ -590645,12 +590557,12 @@
         ]
       },
       {
-        "text": "\nTrap: Wait until her core passes 32 °C seems cautious, but insulin works once she is above 30 °C.\n\nReference · Hazzard 8e, ch. 39, p. 584."
+        "text": "\nTrap: Core 29.4 °C, glucose 24.0 mmol/L has the highest glucose, but insulin is ineffective below 30 °C.\n\nReference · Hazzard 8e, ch. 39, p. 584; ADA Standards of Care in Diabetes 2025, section 16."
       }
     ],
     "sourceChecked": {
       "source": "Hazzard 8e",
-      "locator": "ch. 39, p. 584",
+      "locator": "ch. 39, p. 584; ADA Standards of Care in Diabetes 2025, section 16",
       "outcome": "VERIFIED"
     }
   },
@@ -590658,19 +590570,19 @@
     "id": "mcq-a90e9ff8c65a59812523266e",
     "sourceIndex": 30125,
     "kind": "practice",
-    "q": "An 84-year-old woman with a thyroidectomy scar is admitted at 31.8 °C with bradycardia and lethargy. Thyroid-stimulating hormone is 96 mU/L and glucose 6.2 mmol/L. Her only regular medicine is amlodipine, and her body mass index is 26. Which contributing condition should be treated?",
+    "q": "An 84-year-old woman is admitted at 31.8 °C, lethargic, with a pulse of 46 beats/min and sodium 128 mmol/L. Thyroid-stimulating hormone is 96 mU/L and glucose 4.6 mmol/L. She takes amlodipine and atorvastatin. Which contributing condition should be treated?",
     "o": [
-      "Hypothyroidism with steroid cover",
-      "Hypoglycemia with intravenous dextrose",
-      "Toxicity from sedative drugs",
-      "Malnutrition with tube feeding"
+      "Hypothyroidism, with steroid cover",
+      "Hypoglycemia, with intravenous dextrose",
+      "Sedative toxicity, by drug withdrawal",
+      "Adrenal failure, with hydrocortisone"
     ],
     "c": 0,
     "accepted": [
       0
     ],
     "t": "Hazzard",
-    "explanation": "**Hypothermia such as her 31.8 °C may reflect severe hypothyroidism, so thyroid-stimulating hormone is measured and a thyroid scar may be the only clue. When thyroid hormone is given, corticosteroids may be needed to avoid inducing adrenal insufficiency.**\n\n**A. Hypothyroidism with steroid cover.** A thyroid scar and a markedly raised thyroid-stimulating hormone mark hypothyroidism, treated with corticosteroid cover.\n**B. Hypoglycemia with intravenous dextrose.** Hypoglycemia is a reversible contributor, but her glucose is 6.2 mmol/L.\n**C. Toxicity from sedative drugs.** Sedating drugs contribute to hypothermia, but her only medicine is amlodipine, so drug toxicity is unlikely.\n**D. Malnutrition with tube feeding.** Malnutrition contributes to hypothermia, but her body mass index is 26.\n\nTrap: Toxicity from sedative drugs is a common reversible cause, but she takes no sedating drug, while her thyroid hormone level is markedly raised.\n\nReference · Hazzard 8e, ch. 39, pp. 583–584, Table 39-2.",
+    "explanation": "**Hypothermia may reflect severe hypothyroidism, and her thyroid-stimulating hormone of 96 mU/L shows it; thyroid hormone is then given with corticosteroid cover to avoid inducing adrenal insufficiency.**\n\n**A. Hypothyroidism, with steroid cover.** A thyroid-stimulating hormone of 96 mU/L marks severe primary hypothyroidism, and steroid cover keeps thyroid hormone from unmasking adrenal insufficiency.\n**B. Hypoglycemia, with intravenous dextrose.** Hypoglycemia is a reversible contributor that would call for dextrose, but her glucose of 4.6 mmol/L is not in the hypoglycemic range.\n**C. Sedative toxicity, by drug withdrawal.** Sedating drugs contribute to hypothermia and would be withdrawn if she took a hypnotic, but amlodipine and atorvastatin are not sedating.\n**D. Adrenal failure, with hydrocortisone.** Adrenal insufficiency also causes hypothermia with low sodium and would lead with a low cortisol and a normal thyroid-stimulating hormone, but her value of 96 mU/L points to the thyroid.\n\nTrap: Adrenal failure, with hydrocortisone fits her low sodium, but a thyroid-stimulating hormone of 96 mU/L identifies hypothyroidism, which still gets steroid cover.\n\nReference · Hazzard 8e, ch. 39, pp. 583–584, Table 39-2.",
     "ref": "Hazzard 8e, ch. 39, pp. 583–584, Table 39-2",
     "images": [],
     "topic": 76,
@@ -590683,34 +590595,34 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Hypothyroidism with steroid cover.** A thyroid scar and a markedly raised thyroid-stimulating hormone mark hypothyroidism, treated with corticosteroid cover."
+          "body": ". Hypothyroidism, with steroid cover.** A thyroid-stimulating hormone of 96 mU/L marks severe primary hypothyroidism, and steroid cover keeps thyroid hormone from unmasking adrenal insufficiency."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Hypoglycemia with intravenous dextrose.** Hypoglycemia is a reversible contributor, but her glucose is 6.2 mmol/L."
+          "body": ". Hypoglycemia, with intravenous dextrose.** Hypoglycemia is a reversible contributor that would call for dextrose, but her glucose of 4.6 mmol/L is not in the hypoglycemic range."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Toxicity from sedative drugs.** Sedating drugs contribute to hypothermia, but her only medicine is amlodipine, so drug toxicity is unlikely."
+          "body": ". Sedative toxicity, by drug withdrawal.** Sedating drugs contribute to hypothermia and would be withdrawn if she took a hypnotic, but amlodipine and atorvastatin are not sedating."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Malnutrition with tube feeding.** Malnutrition contributes to hypothermia, but her body mass index is 26."
+          "body": ". Adrenal failure, with hydrocortisone.** Adrenal insufficiency also causes hypothermia with low sodium and would lead with a low cortisol and a normal thyroid-stimulating hormone, but her value of 96 mU/L points to the thyroid."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Hypothermia such as her 31.8 °C may reflect severe hypothyroidism, so thyroid-stimulating hormone is measured and a thyroid scar may be the only clue. When thyroid hormone is given, corticosteroids may be needed to avoid inducing adrenal insufficiency.**\n"
+        "text": "**Hypothermia may reflect severe hypothyroidism, and her thyroid-stimulating hormone of 96 mU/L shows it; thyroid hormone is then given with corticosteroid cover to avoid inducing adrenal insufficiency.**\n"
       },
       {
         "options": [
@@ -590733,7 +590645,7 @@
         ]
       },
       {
-        "text": "\nTrap: Toxicity from sedative drugs is a common reversible cause, but she takes no sedating drug, while her thyroid hormone level is markedly raised.\n\nReference · Hazzard 8e, ch. 39, pp. 583–584, Table 39-2."
+        "text": "\nTrap: Adrenal failure, with hydrocortisone fits her low sodium, but a thyroid-stimulating hormone of 96 mU/L identifies hypothyroidism, which still gets steroid cover.\n\nReference · Hazzard 8e, ch. 39, pp. 583–584, Table 39-2."
       }
     ],
     "sourceChecked": {
@@ -590746,19 +590658,19 @@
     "id": "mcq-a46b7198aaa53d0c7f0db0c5",
     "sourceIndex": 30126,
     "kind": "practice",
-    "q": "An 87-year-old nursing home resident is found drowsy at 33.2 °C. Thyroid-stimulating hormone and glucose are normal, and her only medicine is ramipril. Her white cell count is normal and she has no cough or urinary symptoms. Cultures have been drawn. Which treatment should start now?",
+    "q": "An 87-year-old nursing home resident is found drowsy at a core temperature of 33.2 °C. She is afebrile with a normal white cell count and a clear chest film. Thyroid-stimulating hormone is 6.1 mU/L with normal free thyroxine; glucose is 4.4 mmol/L. Which treatment should start now?",
     "o": [
-      "Thyroid hormone treatment",
+      "Thyroid hormone with steroid cover",
       "Intravenous dextrose bolus",
       "Broad-spectrum antibiotics",
-      "Sedative withdrawal plan"
+      "Active rewarming of the core"
     ],
     "c": 2,
     "accepted": [
       2
     ],
     "t": "Hazzard",
-    "explanation": "**Infection should be strongly suspected in hypothermic older adults such as at 33.2 °C, and broad-spectrum antibiotics are given without waiting for cultures. Supportive care treats contributing conditions such as infection, hypoglycemia and hypothyroidism.**\n\n**A. Thyroid hormone treatment.** Hypothyroidism is a contributor to treat, but her thyroid-stimulating hormone is normal.\n**B. Intravenous dextrose bolus.** Hypoglycemia is a reversible contributor, but her glucose is normal, so dextrose adds nothing.\n**C. Broad-spectrum antibiotics.** Hypothermic older adults need empiric antibiotics without waiting for cultures, even without fever or focal symptoms.\n**D. Sedative withdrawal plan.** Sedating drugs contribute to hypothermia, but her only medicine is ramipril, so there is nothing to withdraw.\n\nTrap: Thyroid hormone treatment treats a classic cause of hypothermia, but her thyroid test is normal, while occult infection must be covered now.\n\nReference · Hazzard 8e, ch. 39, pp. 583–584, Table 39-2.",
+    "explanation": "**Infection should be strongly suspected in a hypothermic older adult, so broad-spectrum antibiotics start without waiting for cultures, even with no fever and a normal white cell count.**\n\n**A. Thyroid hormone with steroid cover.** Severe hypothyroidism would call for thyroid hormone with steroid cover, but a thyroid-stimulating hormone of 6.1 mU/L with normal free thyroxine is mild and does not explain hypothermia.\n**B. Intravenous dextrose bolus.** Hypoglycemia is a reversible contributor that would call for dextrose, but her glucose of 4.4 mmol/L is not in the hypoglycemic range.\n**C. Broad-spectrum antibiotics.** At 33.2 °C she needs empiric antibiotics now, because infection must be strongly suspected in hypothermic older adults even without fever or a raised white cell count.\n**D. Active rewarming of the core.** Active core rewarming is necessary below 32 °C, but at 33.2 °C passive rewarming with insulation generally suffices.\n\nTrap: Thyroid hormone with steroid cover tempts with a raised thyroid-stimulating hormone, but 6.1 mU/L with normal free thyroxine is not the severe hypothyroidism that lowers body temperature.\n\nReference · Hazzard 8e, ch. 39, pp. 583–584, Table 39-2.",
     "ref": "Hazzard 8e, ch. 39, pp. 583–584, Table 39-2",
     "images": [],
     "topic": 76,
@@ -590771,34 +590683,34 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Thyroid hormone treatment.** Hypothyroidism is a contributor to treat, but her thyroid-stimulating hormone is normal."
+          "body": ". Thyroid hormone with steroid cover.** Severe hypothyroidism would call for thyroid hormone with steroid cover, but a thyroid-stimulating hormone of 6.1 mU/L with normal free thyroxine is mild and does not explain hypothermia."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Intravenous dextrose bolus.** Hypoglycemia is a reversible contributor, but her glucose is normal, so dextrose adds nothing."
+          "body": ". Intravenous dextrose bolus.** Hypoglycemia is a reversible contributor that would call for dextrose, but her glucose of 4.4 mmol/L is not in the hypoglycemic range."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Broad-spectrum antibiotics.** Hypothermic older adults need empiric antibiotics without waiting for cultures, even without fever or focal symptoms."
+          "body": ". Broad-spectrum antibiotics.** At 33.2 °C she needs empiric antibiotics now, because infection must be strongly suspected in hypothermic older adults even without fever or a raised white cell count."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Sedative withdrawal plan.** Sedating drugs contribute to hypothermia, but her only medicine is ramipril, so there is nothing to withdraw."
+          "body": ". Active rewarming of the core.** Active core rewarming is necessary below 32 °C, but at 33.2 °C passive rewarming with insulation generally suffices."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Infection should be strongly suspected in hypothermic older adults such as at 33.2 °C, and broad-spectrum antibiotics are given without waiting for cultures. Supportive care treats contributing conditions such as infection, hypoglycemia and hypothyroidism.**\n"
+        "text": "**Infection should be strongly suspected in a hypothermic older adult, so broad-spectrum antibiotics start without waiting for cultures, even with no fever and a normal white cell count.**\n"
       },
       {
         "options": [
@@ -590821,7 +590733,7 @@
         ]
       },
       {
-        "text": "\nTrap: Thyroid hormone treatment treats a classic cause of hypothermia, but her thyroid test is normal, while occult infection must be covered now.\n\nReference · Hazzard 8e, ch. 39, pp. 583–584, Table 39-2."
+        "text": "\nTrap: Thyroid hormone with steroid cover tempts with a raised thyroid-stimulating hormone, but 6.1 mU/L with normal free thyroxine is not the severe hypothyroidism that lowers body temperature.\n\nReference · Hazzard 8e, ch. 39, pp. 583–584, Table 39-2."
       }
     ],
     "sourceChecked": {
@@ -590831,110 +590743,22 @@
     }
   },
   {
-    "id": "mcq-4e5a4f8820422efa8a780dc8",
-    "sourceIndex": 30127,
-    "kind": "practice",
-    "q": "An 85-year-old man at a core temperature of 29.8 °C has a palpable pulse of 38 beats/min, blood pressure 84/50 mm Hg and spontaneous breathing. Active core rewarming is starting. Which measure fits now?",
-    "o": [
-      "Chest compressions started now",
-      "Intubation and ventilation",
-      "Intravenous atropine now",
-      "Continuous cardiac monitoring"
-    ],
-    "c": 3,
-    "accepted": [
-      3
-    ],
-    "t": "Hazzard",
-    "explanation": "**Early cardiac monitoring is essential in severe hypothermia because minor stimuli can trigger dysrhythmias. Chest compression and pacing are avoided while a heartbeat is detectable and breathing is spontaneous.**\n\n**A. Chest compressions started now.** Cardiopulmonary resuscitation may be required, but only when no heartbeat is detectable, and his pulse is palpable.\n**B. Intubation and ventilation.** Intubation may be required, but he is breathing spontaneously, so his airway needs no intervention now.\n**C. Intravenous atropine now.** The cold heart is relatively unresponsive to drugs, so the slow rate is treated by rewarming.\n**D. Continuous cardiac monitoring.** With a palpable pulse and spontaneous breathing he needs monitoring, because minor stimuli can trigger dysrhythmias.\n\nTrap: Chest compressions started now would be right if his pulse were lost, but a detectable heartbeat makes them harmful.\n\nReference · Hazzard 8e, ch. 39, pp. 583–584.",
-    "ref": "Hazzard 8e, ch. 39, pp. 583–584",
-    "images": [],
-    "topic": 76,
-    "law": false,
-    "chapter": "39",
-    "chapterTitle": "Systems Physiology of Aging and Selected Disorders of Homeostasis",
-    "sourceType": "Hazzard practice",
-    "optionRationales": [
-      [
-        {
-          "prefix": "**",
-          "sourceLabel": "A",
-          "body": ". Chest compressions started now.** Cardiopulmonary resuscitation may be required, but only when no heartbeat is detectable, and his pulse is palpable."
-        }
-      ],
-      [
-        {
-          "prefix": "**",
-          "sourceLabel": "B",
-          "body": ". Intubation and ventilation.** Intubation may be required, but he is breathing spontaneously, so his airway needs no intervention now."
-        }
-      ],
-      [
-        {
-          "prefix": "**",
-          "sourceLabel": "C",
-          "body": ". Intravenous atropine now.** The cold heart is relatively unresponsive to drugs, so the slow rate is treated by rewarming."
-        }
-      ],
-      [
-        {
-          "prefix": "**",
-          "sourceLabel": "D",
-          "body": ". Continuous cardiac monitoring.** With a palpable pulse and spontaneous breathing he needs monitoring, because minor stimuli can trigger dysrhythmias."
-        }
-      ]
-    ],
-    "explanationParts": [
-      {
-        "text": "**Early cardiac monitoring is essential in severe hypothermia because minor stimuli can trigger dysrhythmias. Chest compression and pacing are avoided while a heartbeat is detectable and breathing is spontaneous.**\n"
-      },
-      {
-        "options": [
-          [
-            0,
-            0
-          ],
-          [
-            1,
-            0
-          ],
-          [
-            2,
-            0
-          ],
-          [
-            3,
-            0
-          ]
-        ]
-      },
-      {
-        "text": "\nTrap: Chest compressions started now would be right if his pulse were lost, but a detectable heartbeat makes them harmful.\n\nReference · Hazzard 8e, ch. 39, pp. 583–584."
-      }
-    ],
-    "sourceChecked": {
-      "source": "Hazzard 8e",
-      "locator": "ch. 39, pp. 583–584",
-      "outcome": "VERIFIED"
-    }
-  },
-  {
     "id": "mcq-572d3f44128b205b38a74418",
     "sourceIndex": 30128,
     "kind": "practice",
-    "q": "An 89-year-old resident of an air-conditioned nursing home has become slow, apathetic and confused over 2 days. Her skin is cool, an oral digital thermometer shows 35.6 °C, she has no focal signs, and her only medicine is levothyroxine. What should be done next?",
+    "q": "An 89-year-old nursing home resident on levothyroxine has become slow, apathetic and confused over 2 days. A standard oral thermometer stops at its lowest mark, 35.0 °C. Sodium is 138 mmol/L, glucose 5.9 mmol/L and thyroid-stimulating hormone 2.1 mU/L, and she moves all limbs equally. What should be done next?",
     "o": [
-      "Serum sodium measurement",
       "Head computed tomography",
+      "Raise the levothyroxine dose",
       "Core probe temperature",
-      "Blood cultures and antibiotics"
+      "Intravenous dextrose bolus"
     ],
     "c": 2,
     "accepted": [
       2
     ],
     "t": "Hazzard",
-    "explanation": "**Hypothermia presents subtly, so a thermometer able to record very low temperatures is essential even when an oral reading such as 35.6 °C looks reassuring. Some hypothermic older patients do not shiver or feel cold.**\n\n**A. Serum sodium measurement.** Hyponatremia causes confusion and follows thiazides, but her only medicine is levothyroxine.\n**B. Head computed tomography.** A vascular event can cause hypothermia, but she has no focal signs.\n**C. Core probe temperature.** Cool skin and apathy in an air-conditioned room raise hypothermia, which needs a thermometer able to record very low temperatures.\n**D. Blood cultures and antibiotics.** Sepsis contributes to hypothermia, but hypothermia must be confirmed first with a low-reading thermometer.\n\nTrap: Blood cultures and antibiotics suit confusion with infection, but the cool skin calls for a core temperature first.\n\nReference · Hazzard 8e, ch. 39, pp. 582–583, Table 39-2.",
+    "explanation": "**Hypothermia presents subtly, and a standard thermometer stuck at its lowest mark cannot show how cold she is, so a thermometer able to record very low temperatures is essential.**\n\n**A. Head computed tomography.** A stroke can cause both confusion and hypothermia and would call for imaging with one-sided weakness, but she moves all limbs equally.\n**B. Raise the levothyroxine dose.** Under-replaced hypothyroidism would call for a higher dose with a raised thyroid-stimulating hormone, but hers is 2.1 mU/L.\n**C. Core probe temperature.** A thermometer stuck at its lowest mark of 35.0 °C may hide a much lower core temperature, so a low-reading probe must confirm or exclude hypothermia.\n**D. Intravenous dextrose bolus.** Hypoglycemia causes confusion and contributes to hypothermia, but her glucose of 5.9 mmol/L is not in the hypoglycemic range.\n\nTrap: Raise the levothyroxine dose tempts in a slow, apathetic woman on thyroid replacement, but her thyroid-stimulating hormone of 2.1 mU/L is normal.\n\nReference · Hazzard 8e, ch. 39, pp. 582–583, Table 39-2.",
     "ref": "Hazzard 8e, ch. 39, pp. 582–583, Table 39-2",
     "images": [],
     "topic": 76,
@@ -590947,34 +590771,34 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Serum sodium measurement.** Hyponatremia causes confusion and follows thiazides, but her only medicine is levothyroxine."
+          "body": ". Head computed tomography.** A stroke can cause both confusion and hypothermia and would call for imaging with one-sided weakness, but she moves all limbs equally."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Head computed tomography.** A vascular event can cause hypothermia, but she has no focal signs."
+          "body": ". Raise the levothyroxine dose.** Under-replaced hypothyroidism would call for a higher dose with a raised thyroid-stimulating hormone, but hers is 2.1 mU/L."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Core probe temperature.** Cool skin and apathy in an air-conditioned room raise hypothermia, which needs a thermometer able to record very low temperatures."
+          "body": ". Core probe temperature.** A thermometer stuck at its lowest mark of 35.0 °C may hide a much lower core temperature, so a low-reading probe must confirm or exclude hypothermia."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Blood cultures and antibiotics.** Sepsis contributes to hypothermia, but hypothermia must be confirmed first with a low-reading thermometer."
+          "body": ". Intravenous dextrose bolus.** Hypoglycemia causes confusion and contributes to hypothermia, but her glucose of 5.9 mmol/L is not in the hypoglycemic range."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Hypothermia presents subtly, so a thermometer able to record very low temperatures is essential even when an oral reading such as 35.6 °C looks reassuring. Some hypothermic older patients do not shiver or feel cold.**\n"
+        "text": "**Hypothermia presents subtly, and a standard thermometer stuck at its lowest mark cannot show how cold she is, so a thermometer able to record very low temperatures is essential.**\n"
       },
       {
         "options": [
@@ -590997,7 +590821,7 @@
         ]
       },
       {
-        "text": "\nTrap: Blood cultures and antibiotics suit confusion with infection, but the cool skin calls for a core temperature first.\n\nReference · Hazzard 8e, ch. 39, pp. 582–583, Table 39-2."
+        "text": "\nTrap: Raise the levothyroxine dose tempts in a slow, apathetic woman on thyroid replacement, but her thyroid-stimulating hormone of 2.1 mU/L is normal.\n\nReference · Hazzard 8e, ch. 39, pp. 582–583, Table 39-2."
       }
     ],
     "sourceChecked": {
@@ -591007,110 +590831,22 @@
     }
   },
   {
-    "id": "mcq-92fbf8740162017115965f1c",
-    "sourceIndex": 30129,
-    "kind": "practice",
-    "q": "An 83-year-old man is admitted at a rectal temperature of 31.2 °C after a night on the floor. He has no chest pain. His electrocardiogram shows J waves after each ventricular complex and ST changes resembling ischemia. Troponin is normal. What should be done about these changes?",
-    "o": [
-      "Urgent coronary angiography",
-      "Aspirin and heparin now",
-      "Temporary cardiac pacing now",
-      "Rewarm, then record it again"
-    ],
-    "c": 3,
-    "accepted": [
-      3
-    ],
-    "t": "Hazzard",
-    "explanation": "**J (Osborne) waves are relatively specific to hypothermia and disappear as temperature returns to normal. Changes resembling acute myocardial ischemia are listed among the nonspecific effects of hypothermia.**\n\n**A. Urgent coronary angiography.** Ischemia-like changes are a nonspecific effect of hypothermia, and he has no chest pain and normal troponin.\n**B. Aspirin and heparin now.** Treating for ischemia would fit chest pain and raised troponin, not the cold-induced pattern here.\n**C. Temporary cardiac pacing now.** Pacing is avoided while a heartbeat is detectable and he breathes spontaneously.\n**D. Rewarm, then record it again.** J waves are relatively specific to hypothermia and fade with rewarming, so the tracing is repeated after warming.\n\nTrap: Aspirin and heparin now fit a true coronary event, but the J waves and normal troponin point to hypothermia.\n\nReference · Hazzard 8e, ch. 39, p. 583, Table 39-4.",
-    "ref": "Hazzard 8e, ch. 39, p. 583, Table 39-4",
-    "images": [],
-    "topic": 76,
-    "law": false,
-    "chapter": "39",
-    "chapterTitle": "Systems Physiology of Aging and Selected Disorders of Homeostasis",
-    "sourceType": "Hazzard practice",
-    "optionRationales": [
-      [
-        {
-          "prefix": "**",
-          "sourceLabel": "A",
-          "body": ". Urgent coronary angiography.** Ischemia-like changes are a nonspecific effect of hypothermia, and he has no chest pain and normal troponin."
-        }
-      ],
-      [
-        {
-          "prefix": "**",
-          "sourceLabel": "B",
-          "body": ". Aspirin and heparin now.** Treating for ischemia would fit chest pain and raised troponin, not the cold-induced pattern here."
-        }
-      ],
-      [
-        {
-          "prefix": "**",
-          "sourceLabel": "C",
-          "body": ". Temporary cardiac pacing now.** Pacing is avoided while a heartbeat is detectable and he breathes spontaneously."
-        }
-      ],
-      [
-        {
-          "prefix": "**",
-          "sourceLabel": "D",
-          "body": ". Rewarm, then record it again.** J waves are relatively specific to hypothermia and fade with rewarming, so the tracing is repeated after warming."
-        }
-      ]
-    ],
-    "explanationParts": [
-      {
-        "text": "**J (Osborne) waves are relatively specific to hypothermia and disappear as temperature returns to normal. Changes resembling acute myocardial ischemia are listed among the nonspecific effects of hypothermia.**\n"
-      },
-      {
-        "options": [
-          [
-            0,
-            0
-          ],
-          [
-            1,
-            0
-          ],
-          [
-            2,
-            0
-          ],
-          [
-            3,
-            0
-          ]
-        ]
-      },
-      {
-        "text": "\nTrap: Aspirin and heparin now fit a true coronary event, but the J waves and normal troponin point to hypothermia.\n\nReference · Hazzard 8e, ch. 39, p. 583, Table 39-4."
-      }
-    ],
-    "sourceChecked": {
-      "source": "Hazzard 8e",
-      "locator": "ch. 39, p. 583, Table 39-4",
-      "outcome": "VERIFIED"
-    }
-  },
-  {
     "id": "mcq-5325db78de9e1a87bab36580",
     "sourceIndex": 30130,
     "kind": "practice",
     "q": "A 90-year-old woman in long-term care has had two episodes of core temperature near 34.5 °C this winter. She takes chlorpromazine for agitation, lorazepam at night and a nightly whisky. Thyroid function and glucose are normal. What is the most useful step?",
     "o": [
+      "Withdraw her sedatives and alcohol",
       "Add thyroid hormone empirically",
       "Increase her daily calorie intake",
-      "Withdraw her sedatives and alcohol",
       "Raise the room temperature at night"
     ],
-    "c": 2,
+    "c": 0,
     "accepted": [
-      2
+      0
     ],
     "t": "Hazzard",
-    "explanation": "**Phenothiazines, benzodiazepines and alcohol are potentially reversible contributors to hypothermia in older people. Reversible factors need to be addressed, not only the cold.**\n\n**A. Add thyroid hormone empirically.** Hypothyroidism is a reversible contributor, but her normal thyroid function rules it out here.\n**B. Increase her daily calorie intake.** Malnutrition contributes to hypothermia, but her sedating drugs and alcohol are the clearer culprits.\n**C. Withdraw her sedatives and alcohol.** Chlorpromazine, lorazepam and alcohol each appear among the medications that contribute to hypothermia.\n**D. Raise the room temperature at night.** Low ambient temperature matters, but warming the room leaves the drug causes in place.\n\nTrap: Raise the room temperature at night helps, but the sedating drugs that blunt thermoregulation remain.\n\nReference · Hazzard 8e, ch. 39, pp. 582–583, Table 39-2.",
+    "explanation": "**Phenothiazines, benzodiazepines and alcohol are potentially reversible contributors to hypothermia in older people. Reversible factors need to be addressed, not only the cold.**\n\n**A. Withdraw her sedatives and alcohol.** Chlorpromazine, lorazepam and alcohol each appear among the medications that contribute to hypothermia.\n**B. Add thyroid hormone empirically.** Hypothyroidism is a reversible contributor, but her normal thyroid function rules it out here.\n**C. Increase her daily calorie intake.** Malnutrition contributes to hypothermia, but her sedating drugs and alcohol are the clearer culprits.\n**D. Raise the room temperature at night.** Low ambient temperature matters, but warming the room leaves the drug causes in place.\n\nTrap: Raise the room temperature at night helps, but the sedating drugs that blunt thermoregulation remain.\n\nReference · Hazzard 8e, ch. 39, pp. 582–583, Table 39-2.",
     "ref": "Hazzard 8e, ch. 39, pp. 582–583, Table 39-2",
     "images": [],
     "topic": 76,
@@ -591123,21 +590859,21 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Add thyroid hormone empirically.** Hypothyroidism is a reversible contributor, but her normal thyroid function rules it out here."
+          "body": ". Withdraw her sedatives and alcohol.** Chlorpromazine, lorazepam and alcohol each appear among the medications that contribute to hypothermia."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Increase her daily calorie intake.** Malnutrition contributes to hypothermia, but her sedating drugs and alcohol are the clearer culprits."
+          "body": ". Add thyroid hormone empirically.** Hypothyroidism is a reversible contributor, but her normal thyroid function rules it out here."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Withdraw her sedatives and alcohol.** Chlorpromazine, lorazepam and alcohol each appear among the medications that contribute to hypothermia."
+          "body": ". Increase her daily calorie intake.** Malnutrition contributes to hypothermia, but her sedating drugs and alcohol are the clearer culprits."
         }
       ],
       [
@@ -591186,19 +590922,19 @@
     "id": "mcq-a41a713864db9ab3ceeebb62",
     "sourceIndex": 30131,
     "kind": "practice",
-    "q": "During a heat wave an 84-year-old man is found at 40.8 °C with hot, dry skin, confusion and one episode of vomiting. His lungs are clear and blood pressure is 102/60 mm Hg. Ice packs have been applied. Which fluid plan fits?",
+    "q": "During a heat wave an 84-year-old man is found at 40.8 °C with hot, dry skin, confusion and repeated vomiting. His lungs are clear and blood pressure is 102/60 mm Hg. Ice packs are in place. Which added step fits?",
     "o": [
-      "Cold oral fluids by cup",
+      "Cold drinks by the cup",
       "Cool intravenous fluids",
-      "Warm intravenous fluids",
-      "Fluids held for heart failure"
+      "Paracetamol by rectum",
+      "Restricted fluid volume"
     ],
     "c": 1,
     "accepted": [
       1
     ],
     "t": "Hazzard",
-    "explanation": "**Cool intravenous fluids should be considered in heatstroke, as oral hydration may lead to aspiration. Cooling is monitored continuously to prevent hypothermic overshoot.**\n\n**A. Cold oral fluids by cup.** Oral hydration may lead to aspiration, and he is confused and vomiting.\n**B. Cool intravenous fluids.** Confusion and vomiting make oral hydration an aspiration risk, so cool intravenous fluids are given.\n**C. Warm intravenous fluids.** Warm fluids would suit hypothermic overshoot, whereas he is still at 40.8 °C.\n**D. Fluids held for heart failure.** Careful fluid balance matters, but his lungs are clear and his pressure is 102/60 mm Hg.\n\nTrap: Cold oral fluids by cup look simplest, but a confused, vomiting man risks aspiration.\n\nReference · Hazzard 8e, ch. 39, p. 585.",
+    "explanation": "**In heatstroke cool intravenous fluids are considered because oral hydration may lead to aspiration. His confusion and vomiting make the mouth unsafe.**\n\n**A. Cold drinks by the cup.** Oral hydration may lead to aspiration, and he is confused and vomiting; drinks would suit an alert patient with heat exhaustion who keeps fluids down.\n**B. Cool intravenous fluids.** Confusion and repeated vomiting make oral intake an aspiration risk, so cool intravenous fluids are given while cooling continues.\n**C. Paracetamol by rectum.** Antipyretics do not lower heatstroke temperature because the hypothalamic set point is normal; paracetamol would suit fever from infection.\n**D. Restricted fluid volume.** Fluid limits suit heart failure with congestion, whereas his lungs are clear and his pressure is 102/60 mm Hg.\n\nTrap: Cold drinks by the cup look simplest, but a confused, vomiting man risks aspiration.\n\nReference · Hazzard 8e, ch. 39, p. 585.",
     "ref": "Hazzard 8e, ch. 39, p. 585",
     "images": [],
     "topic": 76,
@@ -591211,34 +590947,34 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Cold oral fluids by cup.** Oral hydration may lead to aspiration, and he is confused and vomiting."
+          "body": ". Cold drinks by the cup.** Oral hydration may lead to aspiration, and he is confused and vomiting; drinks would suit an alert patient with heat exhaustion who keeps fluids down."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Cool intravenous fluids.** Confusion and vomiting make oral hydration an aspiration risk, so cool intravenous fluids are given."
+          "body": ". Cool intravenous fluids.** Confusion and repeated vomiting make oral intake an aspiration risk, so cool intravenous fluids are given while cooling continues."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Warm intravenous fluids.** Warm fluids would suit hypothermic overshoot, whereas he is still at 40.8 °C."
+          "body": ". Paracetamol by rectum.** Antipyretics do not lower heatstroke temperature because the hypothalamic set point is normal; paracetamol would suit fever from infection."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Fluids held for heart failure.** Careful fluid balance matters, but his lungs are clear and his pressure is 102/60 mm Hg."
+          "body": ". Restricted fluid volume.** Fluid limits suit heart failure with congestion, whereas his lungs are clear and his pressure is 102/60 mm Hg."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Cool intravenous fluids should be considered in heatstroke, as oral hydration may lead to aspiration. Cooling is monitored continuously to prevent hypothermic overshoot.**\n"
+        "text": "**In heatstroke cool intravenous fluids are considered because oral hydration may lead to aspiration. His confusion and vomiting make the mouth unsafe.**\n"
       },
       {
         "options": [
@@ -591261,7 +590997,7 @@
         ]
       },
       {
-        "text": "\nTrap: Cold oral fluids by cup look simplest, but a confused, vomiting man risks aspiration.\n\nReference · Hazzard 8e, ch. 39, p. 585."
+        "text": "\nTrap: Cold drinks by the cup look simplest, but a confused, vomiting man risks aspiration.\n\nReference · Hazzard 8e, ch. 39, p. 585."
       }
     ],
     "sourceChecked": {
@@ -591271,110 +591007,22 @@
     }
   },
   {
-    "id": "mcq-8e2c7062a1faccda916a2639",
-    "sourceIndex": 30132,
-    "kind": "practice",
-    "q": "A sedentary 72-year-old woman with hypertension controlled on amlodipine asks in winter how to make her body cope better with next summer's heat waves. Her heart and kidneys are normal and she has no orthostatic symptoms. Which advice fits?",
-    "o": [
-      "Extra fluids on hot days",
-      "Regular aerobic exercise",
-      "Cooler rooms on hot days",
-      "Stopping her amlodipine"
-    ],
-    "c": 1,
-    "accepted": [
-      1
-    ],
-    "t": "Hazzard",
-    "explanation": "**With increased physical activity, older adults improve their physiologic responses to heat. Maximum oxygen uptake predicts sweat rate and skin blood flow better than age.**\n\n**A. Extra fluids on hot days.** Increasing fluid intake is a sensible precaution during heat, but it does not change her body's response.\n**B. Regular aerobic exercise.** Increased physical activity moves her sweating and skin blood flow toward the responses of younger adults.\n**C. Cooler rooms on hot days.** Air conditioning protects during a heat wave, but it does not improve her own heat responses.\n**D. Stopping her amlodipine.** Antihypertensives add to orthostatic hypotension, and she has no orthostatic symptoms, so amlodipine can stay.\n\nTrap: Extra fluids on hot days are sound for the heat wave itself, but only training improves her physiologic heat responses.\n\nReference · Hazzard 8e, ch. 39, pp. 584–585, Table 39-6.",
-    "ref": "Hazzard 8e, ch. 39, pp. 584–585, Table 39-6",
-    "images": [],
-    "topic": 76,
-    "law": false,
-    "chapter": "39",
-    "chapterTitle": "Systems Physiology of Aging and Selected Disorders of Homeostasis",
-    "sourceType": "Hazzard practice",
-    "optionRationales": [
-      [
-        {
-          "prefix": "**",
-          "sourceLabel": "A",
-          "body": ". Extra fluids on hot days.** Increasing fluid intake is a sensible precaution during heat, but it does not change her body's response."
-        }
-      ],
-      [
-        {
-          "prefix": "**",
-          "sourceLabel": "B",
-          "body": ". Regular aerobic exercise.** Increased physical activity moves her sweating and skin blood flow toward the responses of younger adults."
-        }
-      ],
-      [
-        {
-          "prefix": "**",
-          "sourceLabel": "C",
-          "body": ". Cooler rooms on hot days.** Air conditioning protects during a heat wave, but it does not improve her own heat responses."
-        }
-      ],
-      [
-        {
-          "prefix": "**",
-          "sourceLabel": "D",
-          "body": ". Stopping her amlodipine.** Antihypertensives add to orthostatic hypotension, and she has no orthostatic symptoms, so amlodipine can stay."
-        }
-      ]
-    ],
-    "explanationParts": [
-      {
-        "text": "**With increased physical activity, older adults improve their physiologic responses to heat. Maximum oxygen uptake predicts sweat rate and skin blood flow better than age.**\n"
-      },
-      {
-        "options": [
-          [
-            0,
-            0
-          ],
-          [
-            1,
-            0
-          ],
-          [
-            2,
-            0
-          ],
-          [
-            3,
-            0
-          ]
-        ]
-      },
-      {
-        "text": "\nTrap: Extra fluids on hot days are sound for the heat wave itself, but only training improves her physiologic heat responses.\n\nReference · Hazzard 8e, ch. 39, pp. 584–585, Table 39-6."
-      }
-    ],
-    "sourceChecked": {
-      "source": "Hazzard 8e",
-      "locator": "ch. 39, pp. 584–585, Table 39-6",
-      "outcome": "VERIFIED"
-    }
-  },
-  {
     "id": "mcq-87cb40a668e54a5b381be3d5",
     "sourceIndex": 30133,
     "kind": "practice",
-    "q": "An 88-year-old nursing home resident with mild dementia drinks little and says she is never thirsty. During a febrile illness her sodium rose to 151 mmol/L. She is now well, on donepezil only, with normal kidney function. Which plan best prevents a recurrence?",
+    "q": "An 88-year-old nursing home resident with mild dementia walks unaided and swallows normally, yet rarely asks for a drink. During a febrile illness her sodium rose to 151 mmol/L with urine osmolality 720 mOsm/kg. She is now well, on donepezil only. Which plan best prevents a recurrence?",
     "o": [
-      "Fluids offered on a schedule",
-      "Fluid restriction to 1 L daily",
-      "Stop a diuretic she takes",
-      "Extra salt with each meal"
+      "Water offered on a schedule",
+      "Water left at her bedside",
+      "Subcutaneous fluids nightly",
+      "Desmopressin at bedtime"
     ],
     "c": 0,
     "accepted": [
       0
     ],
     "t": "Hazzard",
-    "explanation": "**Aging decreases thirst even in significant dehydration, so intake cannot depend on her request. The aged kidney also concentrates urine more slowly.**\n\n**A. Fluids offered on a schedule.** Thirst is reduced even when dehydrated, so scheduled intake protects her from recurrent hypernatremia.\n**B. Fluid restriction to 1 L daily.** Fluid restriction treats hyponatremia from inability to excrete water, the opposite of her high sodium.\n**C. Stop a diuretic she takes.** Diuretics may lead to hypovolemia, but she takes only donepezil, so there is no diuretic to stop.\n**D. Extra salt with each meal.** The aged kidney handles a sodium load poorly, and her problem was too little water.\n\nTrap: Fluid restriction to 1 L daily belongs to low sodium, whereas her sodium rose because thirst is blunted.\n\nReference · Hazzard 8e, ch. 39, pp. 585–586.",
+    "explanation": "**Aging decreases thirst even in significant dehydration, so her intake cannot depend on her asking. Staff must offer water at set times.**\n\n**A. Water offered on a schedule.** Her thirst is blunted, so scheduled offers supply water she would not request, which prevents another rise in sodium.\n**B. Water left at her bedside.** Bedside water helps a thirsty resident who cannot reach it, but she walks unaided and still rarely asks for a drink.\n**C. Subcutaneous fluids nightly.** Subcutaneous fluid fits a resident who cannot swallow or refuses to drink, whereas she swallows normally.\n**D. Desmopressin at bedtime.** Desmopressin fits central diabetes insipidus with dilute urine, whereas her urine reached 720 mOsm/kg.\n\nTrap: Water left at her bedside looks enough, but blunted thirst means she will not drink it unprompted.\n\nReference · Hazzard 8e, ch. 39, pp. 585–586.",
     "ref": "Hazzard 8e, ch. 39, pp. 585–586",
     "images": [],
     "topic": 76,
@@ -591387,34 +591035,34 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Fluids offered on a schedule.** Thirst is reduced even when dehydrated, so scheduled intake protects her from recurrent hypernatremia."
+          "body": ". Water offered on a schedule.** Her thirst is blunted, so scheduled offers supply water she would not request, which prevents another rise in sodium."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Fluid restriction to 1 L daily.** Fluid restriction treats hyponatremia from inability to excrete water, the opposite of her high sodium."
+          "body": ". Water left at her bedside.** Bedside water helps a thirsty resident who cannot reach it, but she walks unaided and still rarely asks for a drink."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Stop a diuretic she takes.** Diuretics may lead to hypovolemia, but she takes only donepezil, so there is no diuretic to stop."
+          "body": ". Subcutaneous fluids nightly.** Subcutaneous fluid fits a resident who cannot swallow or refuses to drink, whereas she swallows normally."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Extra salt with each meal.** The aged kidney handles a sodium load poorly, and her problem was too little water."
+          "body": ". Desmopressin at bedtime.** Desmopressin fits central diabetes insipidus with dilute urine, whereas her urine reached 720 mOsm/kg."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Aging decreases thirst even in significant dehydration, so intake cannot depend on her request. The aged kidney also concentrates urine more slowly.**\n"
+        "text": "**Aging decreases thirst even in significant dehydration, so her intake cannot depend on her asking. Staff must offer water at set times.**\n"
       },
       {
         "options": [
@@ -591437,7 +591085,7 @@
         ]
       },
       {
-        "text": "\nTrap: Fluid restriction to 1 L daily belongs to low sodium, whereas her sodium rose because thirst is blunted.\n\nReference · Hazzard 8e, ch. 39, pp. 585–586."
+        "text": "\nTrap: Water left at her bedside looks enough, but blunted thirst means she will not drink it unprompted.\n\nReference · Hazzard 8e, ch. 39, pp. 585–586."
       }
     ],
     "sourceChecked": {
@@ -591450,7 +591098,7 @@
     "id": "mcq-94c20d134cf01e6021ba2c2c",
     "sourceIndex": 30134,
     "kind": "practice",
-    "q": "An 82-year-old man with back pain and anemia has a sodium of 128 mmol/L and a high total protein. Measured serum osmolality is normal, glucose is 5.8 mmol/L and triglycerides are normal. Which next step fits?",
+    "q": "An 82-year-old man has a sodium of 128 mmol/L on routine testing. Measured osmolality is 288 mOsm/kg, glucose 5.8 mmol/L, triglycerides 1.2 mmol/L and total protein 112 g/L. Which next step fits?",
     "o": [
       "Daily fluid restriction",
       "Glucose-corrected sodium",
@@ -591462,7 +591110,7 @@
       3
     ],
     "t": "Hazzard",
-    "explanation": "**Sodium may be falsely low with hyperproteinemia such as multiple myeloma, when measured serum osmolality is normal. Testing then targets the underlying condition.**\n\n**A. Daily fluid restriction.** Inappropriate antidiuretic hormone secretion causes true low-osmolality hyponatremia, whereas his osmolality is normal.\n**B. Glucose-corrected sodium.** Hyperglycemia lowers sodium with a high osmolality, and his glucose is 5.8 mmol/L.\n**C. Fasting triglyceride levels.** Severe hypertriglyceridemia also lowers measured sodium, but his triglycerides are normal, so a lipid profile adds nothing.\n**D. Paraprotein electrophoresis.** Low sodium with normal osmolality and high protein suggests pseudohyponatremia from a paraprotein such as myeloma.\n\nTrap: Daily fluid restriction treats the commonest cause of low sodium in older adults, but a normal osmolality points to a false reading.\n\nReference · Hazzard 8e, ch. 39, p. 586.",
+    "explanation": "**Sodium may be falsely low with hyperproteinemia, such as multiple myeloma, when measured serum osmolality is normal. A total protein of 112 g/L with osmolality 288 mOsm/kg calls for a search for a paraprotein.**\n\n**A. Daily fluid restriction.** Fluid restriction treats true low-osmolality hyponatremia such as inappropriate antidiuretic hormone secretion, whereas his osmolality is 288 mOsm/kg.\n**B. Glucose-corrected sodium.** Hyperglycemia lowers sodium with a raised osmolality, and his glucose is 5.8 mmol/L.\n**C. Fasting triglyceride levels.** Severe hypertriglyceridemia also lowers measured sodium, but his triglycerides are 1.2 mmol/L.\n**D. Paraprotein electrophoresis.** Normal osmolality with a total protein of 112 g/L marks pseudohyponatremia from excess protein, so a paraprotein such as myeloma is sought.\n\nTrap: Daily fluid restriction treats the commonest low sodium in older adults, but an osmolality of 288 mOsm/kg shows the sodium is falsely low.\n\nReference · Hazzard 8e, ch. 39, p. 586.",
     "ref": "Hazzard 8e, ch. 39, p. 586",
     "images": [],
     "topic": 76,
@@ -591475,34 +591123,34 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Daily fluid restriction.** Inappropriate antidiuretic hormone secretion causes true low-osmolality hyponatremia, whereas his osmolality is normal."
+          "body": ". Daily fluid restriction.** Fluid restriction treats true low-osmolality hyponatremia such as inappropriate antidiuretic hormone secretion, whereas his osmolality is 288 mOsm/kg."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Glucose-corrected sodium.** Hyperglycemia lowers sodium with a high osmolality, and his glucose is 5.8 mmol/L."
+          "body": ". Glucose-corrected sodium.** Hyperglycemia lowers sodium with a raised osmolality, and his glucose is 5.8 mmol/L."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Fasting triglyceride levels.** Severe hypertriglyceridemia also lowers measured sodium, but his triglycerides are normal, so a lipid profile adds nothing."
+          "body": ". Fasting triglyceride levels.** Severe hypertriglyceridemia also lowers measured sodium, but his triglycerides are 1.2 mmol/L."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Paraprotein electrophoresis.** Low sodium with normal osmolality and high protein suggests pseudohyponatremia from a paraprotein such as myeloma."
+          "body": ". Paraprotein electrophoresis.** Normal osmolality with a total protein of 112 g/L marks pseudohyponatremia from excess protein, so a paraprotein such as myeloma is sought."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Sodium may be falsely low with hyperproteinemia such as multiple myeloma, when measured serum osmolality is normal. Testing then targets the underlying condition.**\n"
+        "text": "**Sodium may be falsely low with hyperproteinemia, such as multiple myeloma, when measured serum osmolality is normal. A total protein of 112 g/L with osmolality 288 mOsm/kg calls for a search for a paraprotein.**\n"
       },
       {
         "options": [
@@ -591525,7 +591173,7 @@
         ]
       },
       {
-        "text": "\nTrap: Daily fluid restriction treats the commonest cause of low sodium in older adults, but a normal osmolality points to a false reading.\n\nReference · Hazzard 8e, ch. 39, p. 586."
+        "text": "\nTrap: Daily fluid restriction treats the commonest low sodium in older adults, but an osmolality of 288 mOsm/kg shows the sodium is falsely low.\n\nReference · Hazzard 8e, ch. 39, p. 586."
       }
     ],
     "sourceChecked": {
@@ -591541,16 +591189,16 @@
     "q": "An 86-year-old frail woman has new dizziness on standing for 5 days, with a 28 mm Hg systolic fall. Furosemide 40 mg was started 6 days ago for ankle edema. She has taken amlodipine, sertraline and quetiapine unchanged for 2 years. Which drug should be reviewed first?",
     "o": [
       "Her calcium blocker",
-      "Her loop diuretic",
       "Her antidepressant",
-      "Her antipsychotic"
+      "Her antipsychotic",
+      "Her loop diuretic"
     ],
-    "c": 1,
+    "c": 3,
     "accepted": [
-      1
+      3
     ],
     "t": "Hazzard",
-    "explanation": "**Diuretic-induced sodium depletion, antihypertensives, antidepressants and antipsychotics all add to orthostatic hypotension. Aging blunts the defense against such challenges in frail older people.**\n\n**A. Her calcium blocker.** Antihypertensives add to orthostatic risk, but hers has been unchanged for 2 years.\n**B. Her loop diuretic.** Diuretic-induced sodium depletion fits orthostatic dizziness that began a day after it was started.\n**C. Her antidepressant.** Antidepressants add to orthostatic risk, but sertraline has been unchanged for 2 years.\n**D. Her antipsychotic.** Antipsychotics add to orthostatic risk, but quetiapine has been unchanged for 2 years.\n\nTrap: Her antipsychotic is the drug most often blamed for postural falls, but the new symptoms followed the new diuretic.\n\nReference · Hazzard 8e, ch. 39, p. 585, Table 39-6.",
+    "explanation": "**Diuretic-induced sodium depletion, antihypertensives, antidepressants and antipsychotics all add to orthostatic hypotension. Aging blunts the defense against such challenges in frail older people.**\n\n**A. Her calcium blocker.** Antihypertensives add to orthostatic risk, but hers has been unchanged for 2 years.\n**B. Her antidepressant.** Antidepressants add to orthostatic risk, but sertraline has been unchanged for 2 years.\n**C. Her antipsychotic.** Antipsychotics add to orthostatic risk, but quetiapine has been unchanged for 2 years.\n**D. Her loop diuretic.** Diuretic-induced sodium depletion fits orthostatic dizziness that began a day after it was started.\n\nTrap: Her antipsychotic is the drug most often blamed for postural falls, but the new symptoms followed the new diuretic.\n\nReference · Hazzard 8e, ch. 39, p. 585, Table 39-6.",
     "ref": "Hazzard 8e, ch. 39, p. 585, Table 39-6",
     "images": [],
     "topic": 76,
@@ -591570,21 +591218,21 @@
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Her loop diuretic.** Diuretic-induced sodium depletion fits orthostatic dizziness that began a day after it was started."
-        }
-      ],
-      [
-        {
-          "prefix": "**",
-          "sourceLabel": "C",
           "body": ". Her antidepressant.** Antidepressants add to orthostatic risk, but sertraline has been unchanged for 2 years."
         }
       ],
       [
         {
           "prefix": "**",
-          "sourceLabel": "D",
+          "sourceLabel": "C",
           "body": ". Her antipsychotic.** Antipsychotics add to orthostatic risk, but quetiapine has been unchanged for 2 years."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Her loop diuretic.** Diuretic-induced sodium depletion fits orthostatic dizziness that began a day after it was started."
         }
       ]
     ],
@@ -591626,19 +591274,19 @@
     "id": "mcq-a9cda898d16a368816b2aa02",
     "sourceIndex": 30136,
     "kind": "practice",
-    "q": "A 91-year-old man with a body mass index of 16 became hypothermic in his heated apartment after a night on the floor. Thyroid-stimulating hormone and glucose are normal, he is a lifelong abstainer, and his only medicine is a laxative. Which factor should be corrected to prevent a recurrence?",
+    "q": "A 91-year-old man became hypothermic in his heated apartment after a night on the floor. He has lost 9 kg this year, and his body mass index is 16. Thyrotropin is 3.6 mU/L, glucose 5.1 mmol/L and morning cortisol 540 nmol/L. Which factor should be corrected to prevent a recurrence?",
     "o": [
       "Hypothyroidism",
       "Hypoglycemia",
       "Malnutrition",
-      "Alcohol use"
+      "Hypoadrenalism"
     ],
     "c": 2,
     "accepted": [
       2
     ],
     "t": "Hazzard",
-    "explanation": "**Malnutrition is a potentially reversible contributor to hypothermia. Low lean mass with a lower metabolic rate and low fat mass add to vulnerability.**\n\n**A. Hypothyroidism.** Hypothyroidism is a reversible contributor, but his thyroid-stimulating hormone is normal, so it is excluded.\n**B. Hypoglycemia.** Hypoglycemia is a reversible contributor, but his glucose is normal, so it is not the cause.\n**C. Malnutrition.** A body mass index of 16 marks malnutrition, which lowers heat production and insulation.\n**D. Alcohol use.** Alcohol contributes to hypothermia, but he is a lifelong abstainer, so it plays no part.\n\nTrap: Hypothyroidism is the classic hidden cause of hypothermia, but his thyroid test is normal and his body mass index is 16.\n\nReference · Hazzard 8e, ch. 39, pp. 582–583, Table 39-2.",
+    "explanation": "**Malnutrition is a potentially reversible contributor to hypothermia, since low lean mass lowers heat production and low fat mass lowers insulation. A 9 kg loss to a body mass index of 16 makes it his correctable factor.**\n\n**A. Hypothyroidism.** Hypothyroidism is a reversible contributor, but his thyrotropin of 3.6 mU/L is within range; a raised value would make it the target.\n**B. Hypoglycemia.** Hypoglycemia is a reversible contributor, but his glucose is 5.1 mmol/L after a night on the floor; a low value would make it the target.\n**C. Malnutrition.** A 9 kg loss to a body mass index of 16 marks malnutrition, which lowers heat production and insulation and can be corrected with feeding.\n**D. Hypoadrenalism.** Adrenal insufficiency is a reversible endocrine contributor, but a morning cortisol of 540 nmol/L makes it unlikely; a low value would call for testing.\n\nTrap: Hypothyroidism is the classic hidden cause of hypothermia, but a thyrotropin of 3.6 mU/L excludes it while his weight loss and body mass index of 16 point to malnutrition.\n\nReference · Hazzard 8e, ch. 39, pp. 582–583, Table 39-2.",
     "ref": "Hazzard 8e, ch. 39, pp. 582–583, Table 39-2",
     "images": [],
     "topic": 76,
@@ -591651,34 +591299,34 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Hypothyroidism.** Hypothyroidism is a reversible contributor, but his thyroid-stimulating hormone is normal, so it is excluded."
+          "body": ". Hypothyroidism.** Hypothyroidism is a reversible contributor, but his thyrotropin of 3.6 mU/L is within range; a raised value would make it the target."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Hypoglycemia.** Hypoglycemia is a reversible contributor, but his glucose is normal, so it is not the cause."
+          "body": ". Hypoglycemia.** Hypoglycemia is a reversible contributor, but his glucose is 5.1 mmol/L after a night on the floor; a low value would make it the target."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Malnutrition.** A body mass index of 16 marks malnutrition, which lowers heat production and insulation."
+          "body": ". Malnutrition.** A 9 kg loss to a body mass index of 16 marks malnutrition, which lowers heat production and insulation and can be corrected with feeding."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Alcohol use.** Alcohol contributes to hypothermia, but he is a lifelong abstainer, so it plays no part."
+          "body": ". Hypoadrenalism.** Adrenal insufficiency is a reversible endocrine contributor, but a morning cortisol of 540 nmol/L makes it unlikely; a low value would call for testing."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Malnutrition is a potentially reversible contributor to hypothermia. Low lean mass with a lower metabolic rate and low fat mass add to vulnerability.**\n"
+        "text": "**Malnutrition is a potentially reversible contributor to hypothermia, since low lean mass lowers heat production and low fat mass lowers insulation. A 9 kg loss to a body mass index of 16 makes it his correctable factor.**\n"
       },
       {
         "options": [
@@ -591701,7 +591349,7 @@
         ]
       },
       {
-        "text": "\nTrap: Hypothyroidism is the classic hidden cause of hypothermia, but his thyroid test is normal and his body mass index is 16.\n\nReference · Hazzard 8e, ch. 39, pp. 582–583, Table 39-2."
+        "text": "\nTrap: Hypothyroidism is the classic hidden cause of hypothermia, but a thyrotropin of 3.6 mU/L excludes it while his weight loss and body mass index of 16 point to malnutrition.\n\nReference · Hazzard 8e, ch. 39, pp. 582–583, Table 39-2."
       }
     ],
     "sourceChecked": {
@@ -591806,15 +591454,15 @@
     "o": [
       "Lupus anticoagulant antibody",
       "Acquired factor eight inhibitor",
-      "Low-dose heparin effect",
-      "Unrecorded warfarin dose"
+      "Unrecorded warfarin dose",
+      "Low-dose heparin effect"
     ],
-    "c": 2,
+    "c": 3,
     "accepted": [
-      2
+      3
     ],
     "t": "Hazzard",
-    "explanation": "**Subcutaneous heparin for venous thromboembolism prophylaxis is the most common cause of an isolated prolonged activated partial thromboplastin time in hospitalized patients.**\n\n**A. Lupus anticoagulant antibody.** The lupus anticoagulant is the most common acquired inhibitor, but her time was normal on admission and rose on prophylaxis.\n**B. Acquired factor eight inhibitor.** Acquired hemophilia presents with acute subcutaneous, gastrointestinal or muscle bleeding, and she has no bleeding.\n**C. Low-dose heparin effect.** Her time rose after prophylaxis began, and subcutaneous heparin is the commonest cause of this pattern in hospital.\n**D. Unrecorded warfarin dose.** Warfarin prolongs the prothrombin time, which is normal here, so it does not explain the result.\n\nTrap: Lupus anticoagulant antibody is the commonest acquired inhibitor, but a normal admission result that rose on prophylaxis points to heparin.\n\nReference · Hazzard 8e, ch. 96, pp. 1512–1513, Table 96-2.",
+    "explanation": "**Subcutaneous heparin for venous thromboembolism prophylaxis is the most common cause of an isolated prolonged activated partial thromboplastin time in hospitalized patients.**\n\n**A. Lupus anticoagulant antibody.** The lupus anticoagulant is the most common acquired inhibitor, but her time was normal on admission and rose on prophylaxis.\n**B. Acquired factor eight inhibitor.** Acquired hemophilia presents with acute subcutaneous, gastrointestinal or muscle bleeding, and she has no bleeding.\n**C. Unrecorded warfarin dose.** Warfarin prolongs the prothrombin time, which is normal here, so it does not explain the result.\n**D. Low-dose heparin effect.** Her time rose after prophylaxis began, and subcutaneous heparin is the commonest cause of this pattern in hospital.\n\nTrap: Lupus anticoagulant antibody is the commonest acquired inhibitor, but a normal admission result that rose on prophylaxis points to heparin.\n\nReference · Hazzard 8e, ch. 96, pp. 1512–1513, Table 96-2.",
     "ref": "Hazzard 8e, ch. 96, pp. 1512–1513, Table 96-2",
     "images": [],
     "topic": 80,
@@ -591841,14 +591489,14 @@
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Low-dose heparin effect.** Her time rose after prophylaxis began, and subcutaneous heparin is the commonest cause of this pattern in hospital."
+          "body": ". Unrecorded warfarin dose.** Warfarin prolongs the prothrombin time, which is normal here, so it does not explain the result."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Unrecorded warfarin dose.** Warfarin prolongs the prothrombin time, which is normal here, so it does not explain the result."
+          "body": ". Low-dose heparin effect.** Her time rose after prophylaxis began, and subcutaneous heparin is the commonest cause of this pattern in hospital."
         }
       ]
     ],
@@ -591894,15 +591542,15 @@
     "o": [
       "Heparin prophylaxis",
       "Early liver disease",
-      "Factor seven deficiency",
-      "Vitamin K deficiency"
+      "Vitamin K deficiency",
+      "Factor seven deficiency"
     ],
-    "c": 3,
+    "c": 2,
     "accepted": [
-      3
+      2
     ],
     "t": "Hazzard",
-    "explanation": "**Prothrombin time prolongation is commonly seen in older hospitalized patients who become vitamin K deficient from reduced intake of foods rich in vitamin K.**\n\n**A. Heparin prophylaxis.** Subcutaneous heparin prolongs the activated partial thromboplastin time, which is normal here.\n**B. Early liver disease.** Early liver disease can prolong the prothrombin time, but his liver enzymes and albumin are normal.\n**C. Factor seven deficiency.** An inherited deficiency would have prolonged the prothrombin time on admission, which was normal.\n**D. Vitamin K deficiency.** Two weeks of poor intake in hospital is the classic setting for vitamin K deficiency with an isolated prolonged prothrombin time.\n\nTrap: Early liver disease can prolong the prothrombin time alone, but his liver tests are normal and his intake has been poor.\n\nReference · Hazzard 8e, ch. 96, pp. 1512–1513, Table 96-2.",
+    "explanation": "**Prothrombin time prolongation is commonly seen in older hospitalized patients who become vitamin K deficient from reduced intake of foods rich in vitamin K.**\n\n**A. Heparin prophylaxis.** Subcutaneous heparin prolongs the activated partial thromboplastin time, which is normal here.\n**B. Early liver disease.** Early liver disease can prolong the prothrombin time, but his liver enzymes and albumin are normal.\n**C. Vitamin K deficiency.** Two weeks of poor intake in hospital is the classic setting for vitamin K deficiency with an isolated prolonged prothrombin time.\n**D. Factor seven deficiency.** An inherited deficiency would have prolonged the prothrombin time on admission, which was normal.\n\nTrap: Early liver disease can prolong the prothrombin time alone, but his liver tests are normal and his intake has been poor.\n\nReference · Hazzard 8e, ch. 96, pp. 1512–1513, Table 96-2.",
     "ref": "Hazzard 8e, ch. 96, pp. 1512–1513, Table 96-2",
     "images": [],
     "topic": 80,
@@ -591929,14 +591577,14 @@
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Factor seven deficiency.** An inherited deficiency would have prolonged the prothrombin time on admission, which was normal."
+          "body": ". Vitamin K deficiency.** Two weeks of poor intake in hospital is the classic setting for vitamin K deficiency with an isolated prolonged prothrombin time."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Vitamin K deficiency.** Two weeks of poor intake in hospital is the classic setting for vitamin K deficiency with an isolated prolonged prothrombin time."
+          "body": ". Factor seven deficiency.** An inherited deficiency would have prolonged the prothrombin time on admission, which was normal."
         }
       ]
     ],
@@ -591982,15 +591630,15 @@
     "o": [
       "Bone marrow aspirate and biopsy",
       "Hepatitis C virus serology",
-      "Recount in a citrate tube",
-      "Vitamin B12 and folate levels"
+      "Vitamin B12 and folate levels",
+      "Recount in a citrate tube"
     ],
-    "c": 2,
+    "c": 3,
     "accepted": [
-      2
+      3
     ],
     "t": "Hazzard",
-    "explanation": "**Spurious thrombocytopenia results from platelet clumping in the presence of the anticoagulant in some collection tubes. It is identified by clumps on the film and a repeat count in blood drawn into citrate.**\n\n**A. Bone marrow aspirate and biopsy.** Marrow examination is reserved for selected patients with other unexplained cytopenia, and her other counts are normal.\n**B. Hepatitis C virus serology.** Hepatitis C serology belongs to the evaluation of immune thrombocytopenia, but platelet clumps point first to a spurious count.\n**C. Recount in a citrate tube.** Platelet clumps on the film point to a spurious count, which a repeat count in citrate confirms.\n**D. Vitamin B12 and folate levels.** Nutrient deficiency lowers platelet production, but her normal red cell size and the clumps point to a spurious count.\n\nTrap: Hepatitis C virus serology fits the evaluation of immune thrombocytopenia, but platelet clumps call for a citrate recount first.\n\nReference · Hazzard 8e, ch. 96, pp. 1513–1515.",
+    "explanation": "**Spurious thrombocytopenia results from platelet clumping in the presence of the anticoagulant in some collection tubes. It is identified by clumps on the film and a repeat count in blood drawn into citrate.**\n\n**A. Bone marrow aspirate and biopsy.** Marrow examination is reserved for selected patients with other unexplained cytopenia, and her other counts are normal.\n**B. Hepatitis C virus serology.** Hepatitis C serology belongs to the evaluation of immune thrombocytopenia, but platelet clumps point first to a spurious count.\n**C. Vitamin B12 and folate levels.** Nutrient deficiency lowers platelet production, but her normal red cell size and the clumps point to a spurious count.\n**D. Recount in a citrate tube.** Platelet clumps on the film point to a spurious count, which a repeat count in citrate confirms.\n\nTrap: Hepatitis C virus serology fits the evaluation of immune thrombocytopenia, but platelet clumps call for a citrate recount first.\n\nReference · Hazzard 8e, ch. 96, pp. 1513–1515.",
     "ref": "Hazzard 8e, ch. 96, pp. 1513–1515",
     "images": [],
     "topic": 80,
@@ -592017,14 +591665,14 @@
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Recount in a citrate tube.** Platelet clumps on the film point to a spurious count, which a repeat count in citrate confirms."
+          "body": ". Vitamin B12 and folate levels.** Nutrient deficiency lowers platelet production, but her normal red cell size and the clumps point to a spurious count."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Vitamin B12 and folate levels.** Nutrient deficiency lowers platelet production, but her normal red cell size and the clumps point to a spurious count."
+          "body": ". Recount in a citrate tube.** Platelet clumps on the film point to a spurious count, which a repeat count in citrate confirms."
         }
       ]
     ],
@@ -592068,17 +591716,17 @@
     "kind": "practice",
     "q": "An 80-year-old man has new leg petechiae. Six days ago he began trimethoprim-sulfamethoxazole for a urinary infection, and he has taken furosemide and amlodipine for 3 years. Platelets have fallen from 210 to 28 billion/L, with normal hemoglobin and white cells. Which step comes first?",
     "o": [
-      "Stop the diuretic",
       "Stop the antibiotic",
+      "Stop the diuretic",
       "Begin prednisone 1 mg/kg",
       "Recount in a citrate tube"
     ],
-    "c": 1,
+    "c": 0,
     "accepted": [
-      1
+      0
     ],
     "t": "Hazzard",
-    "explanation": "**Drug-induced thrombocytopenia is the most common cause of thrombocytopenia in older adults. It is usually evident within the first week after starting the causative drug.**\n\n**A. Stop the diuretic.** Furosemide can cause thrombocytopenia, but he has taken it for 3 years, far beyond the usual first week.\n**B. Stop the antibiotic.** It was started 6 days ago, and drug-induced thrombocytopenia usually appears within the first week of a new drug.\n**C. Begin prednisone 1 mg/kg.** Primary immune thrombocytopenia is diagnosed in the absence of other causes, and a newly started drug is the likely cause here.\n**D. Recount in a citrate tube.** A citrate recount confirms a spurious count from clumping, whereas his petechiae show true thrombocytopenia.\n\nTrap: Stop the diuretic is tempting because furosemide is on the list, but timing within the first week points to the new antibiotic.\n\nReference · Hazzard 8e, ch. 96, pp. 1514–1515, Table 96-4.",
+    "explanation": "**Drug-induced thrombocytopenia is the most common cause of thrombocytopenia in older adults. It is usually evident within the first week after starting the causative drug.**\n\n**A. Stop the antibiotic.** It was started 6 days ago, and drug-induced thrombocytopenia usually appears within the first week of a new drug.\n**B. Stop the diuretic.** Furosemide can cause thrombocytopenia, but he has taken it for 3 years, far beyond the usual first week.\n**C. Begin prednisone 1 mg/kg.** Primary immune thrombocytopenia is diagnosed in the absence of other causes, and a newly started drug is the likely cause here.\n**D. Recount in a citrate tube.** A citrate recount confirms a spurious count from clumping, whereas his petechiae show true thrombocytopenia.\n\nTrap: Stop the diuretic is tempting because furosemide is on the list, but timing within the first week points to the new antibiotic.\n\nReference · Hazzard 8e, ch. 96, pp. 1514–1515, Table 96-4.",
     "ref": "Hazzard 8e, ch. 96, pp. 1514–1515, Table 96-4",
     "images": [],
     "topic": 80,
@@ -592091,14 +591739,14 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Stop the diuretic.** Furosemide can cause thrombocytopenia, but he has taken it for 3 years, far beyond the usual first week."
+          "body": ". Stop the antibiotic.** It was started 6 days ago, and drug-induced thrombocytopenia usually appears within the first week of a new drug."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Stop the antibiotic.** It was started 6 days ago, and drug-induced thrombocytopenia usually appears within the first week of a new drug."
+          "body": ". Stop the diuretic.** Furosemide can cause thrombocytopenia, but he has taken it for 3 years, far beyond the usual first week."
         }
       ],
       [
@@ -592154,11 +591802,11 @@
     "id": "mcq-d7ed304997c595fe2a3b0825",
     "sourceIndex": 30142,
     "kind": "practice",
-    "q": "An 86-year-old woman has a first proximal deep vein thrombosis with no provoking factor. She had a major gastric bleed this year, and her bleeding risk is judged high. She has started apixaban. How long should anticoagulation last?",
+    "q": "An 86-year-old woman has a first, unprovoked proximal deep vein thrombosis. She had a major gastric bleed this year, so her bleeding risk is high. Breast cancer was treated 8 years ago without recurrence. She has started apixaban. How long should anticoagulation last?",
     "o": [
       "Extended, reviewed yearly",
-      "Extended, as for recurrence",
-      "No anticoagulant treatment",
+      "No drug, rescan in 2 weeks",
+      "Heparin while cancer is active",
       "Three months, then stop"
     ],
     "c": 3,
@@ -592166,7 +591814,7 @@
       3
     ],
     "t": "Hazzard",
-    "explanation": "**Extended therapy beyond 3 months is reserved for unprovoked thrombosis with low to moderate bleeding risk and for recurrent unprovoked thrombosis with high bleeding risk. A 3-month course is the standard treatment length.**\n\n**A. Extended, reviewed yearly.** Extended therapy suits unprovoked thrombosis with low to moderate bleeding risk, whereas hers is high.\n**B. Extended, as for recurrence.** Recurrent unprovoked thrombosis justifies extended therapy despite high bleeding risk, but this is her first clot.\n**C. No anticoagulant treatment.** Most distal calf thromboses resolve without extending, but hers is proximal and needs treatment.\n**D. Three months, then stop.** A first unprovoked clot with high bleeding risk meets neither indication for extended therapy, so treatment stops at 3 months.\n\nTrap: Extended, reviewed yearly is the usual plan for unprovoked thrombosis, but her high bleeding risk limits it to recurrent clots.\n\nReference · Hazzard 8e, ch. 96, pp. 1518 and 1521.",
+    "explanation": "**Extended therapy for a first unprovoked thrombosis is reserved for low to moderate bleeding risk. With high bleeding risk, she receives the standard 3-month course.**\n\n**A. Extended, reviewed yearly.** Extended therapy suits a first unprovoked thrombosis with low to moderate bleeding risk, whereas her major gastric bleed this year makes her risk high.\n**B. No drug, rescan in 2 weeks.** Serial ultrasound without a drug suits an isolated distal calf thrombosis, most of which resolve without extending, whereas hers is proximal.\n**C. Heparin while cancer is active.** Anticoagulation continued while cancer is active suits cancer-associated thrombosis, whereas her breast cancer was treated 8 years ago without recurrence.\n**D. Three months, then stop.** A first unprovoked proximal clot with high bleeding risk meets no indication for extended therapy, so treatment stops at 3 months.\n\nTrap: Extended, reviewed yearly is the usual plan for an unprovoked clot, but her major gastric bleed this year makes her bleeding risk high.\n\nReference · Hazzard 8e, ch. 96, pp. 1518 and 1521.",
     "ref": "Hazzard 8e, ch. 96, pp. 1518 and 1521",
     "images": [],
     "topic": 80,
@@ -592179,34 +591827,34 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Extended, reviewed yearly.** Extended therapy suits unprovoked thrombosis with low to moderate bleeding risk, whereas hers is high."
+          "body": ". Extended, reviewed yearly.** Extended therapy suits a first unprovoked thrombosis with low to moderate bleeding risk, whereas her major gastric bleed this year makes her risk high."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Extended, as for recurrence.** Recurrent unprovoked thrombosis justifies extended therapy despite high bleeding risk, but this is her first clot."
+          "body": ". No drug, rescan in 2 weeks.** Serial ultrasound without a drug suits an isolated distal calf thrombosis, most of which resolve without extending, whereas hers is proximal."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". No anticoagulant treatment.** Most distal calf thromboses resolve without extending, but hers is proximal and needs treatment."
+          "body": ". Heparin while cancer is active.** Anticoagulation continued while cancer is active suits cancer-associated thrombosis, whereas her breast cancer was treated 8 years ago without recurrence."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Three months, then stop.** A first unprovoked clot with high bleeding risk meets neither indication for extended therapy, so treatment stops at 3 months."
+          "body": ". Three months, then stop.** A first unprovoked proximal clot with high bleeding risk meets no indication for extended therapy, so treatment stops at 3 months."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Extended therapy beyond 3 months is reserved for unprovoked thrombosis with low to moderate bleeding risk and for recurrent unprovoked thrombosis with high bleeding risk. A 3-month course is the standard treatment length.**\n"
+        "text": "**Extended therapy for a first unprovoked thrombosis is reserved for low to moderate bleeding risk. With high bleeding risk, she receives the standard 3-month course.**\n"
       },
       {
         "options": [
@@ -592229,7 +591877,7 @@
         ]
       },
       {
-        "text": "\nTrap: Extended, reviewed yearly is the usual plan for unprovoked thrombosis, but her high bleeding risk limits it to recurrent clots.\n\nReference · Hazzard 8e, ch. 96, pp. 1518 and 1521."
+        "text": "\nTrap: Extended, reviewed yearly is the usual plan for an unprovoked clot, but her major gastric bleed this year makes her bleeding risk high.\n\nReference · Hazzard 8e, ch. 96, pp. 1518 and 1521."
       }
     ],
     "sourceChecked": {
@@ -592332,17 +591980,17 @@
     "kind": "practice",
     "q": "A 74-year-old man has abdominal pain, and imaging shows portal vein thrombosis without cirrhosis or cancer. Hemoglobin is 17.8 g/dL and platelets are 720 billion/L. He has no family history of clots. Which test should be sent first?",
     "o": [
-      "Janus kinase 2 mutation",
       "Factor V Leiden mutation",
       "Prothrombin G20210A mutation",
+      "Janus kinase 2 mutation",
       "Antiphospholipid antibodies"
     ],
-    "c": 0,
+    "c": 2,
     "accepted": [
-      0
+      2
     ],
     "t": "Hazzard",
-    "explanation": "**Myeloproliferative neoplasms such as polycythemia vera and essential thrombocythemia are frequently associated with arterial and venous thrombosis. Patients with the Janus kinase 2 V617F mutation are particularly prone to splanchnic vein thrombosis, including the portal vein.**\n\n**A. Janus kinase 2 mutation.** Raised hemoglobin and platelets with portal vein thrombosis suggest a myeloproliferative neoplasm, which this mutation identifies.\n**B. Factor V Leiden mutation.** Factor V Leiden is the commonest inherited thrombophilia, but it does not explain his raised blood counts.\n**C. Prothrombin G20210A mutation.** The prothrombin G20210A mutation raises prothrombin levels by 30% but does not explain his raised blood counts.\n**D. Antiphospholipid antibodies.** Antiphospholipid syndrome can cause venous thrombosis, but his raised hemoglobin and platelets point to a marrow cause first.\n\nTrap: Factor V Leiden mutation is the commonest inherited thrombophilia, but raised hemoglobin and platelets point to a myeloproliferative neoplasm.\n\nReference · Hazzard 8e, ch. 96, p. 1516.",
+    "explanation": "**Myeloproliferative neoplasms such as polycythemia vera and essential thrombocythemia are frequently associated with arterial and venous thrombosis. Patients with the Janus kinase 2 V617F mutation are particularly prone to splanchnic vein thrombosis, including the portal vein.**\n\n**A. Factor V Leiden mutation.** Factor V Leiden is the commonest inherited thrombophilia, but it does not explain his raised blood counts.\n**B. Prothrombin G20210A mutation.** The prothrombin G20210A mutation raises prothrombin levels by 30% but does not explain his raised blood counts.\n**C. Janus kinase 2 mutation.** Raised hemoglobin and platelets with portal vein thrombosis suggest a myeloproliferative neoplasm, which this mutation identifies.\n**D. Antiphospholipid antibodies.** Antiphospholipid syndrome can cause venous thrombosis, but his raised hemoglobin and platelets point to a marrow cause first.\n\nTrap: Factor V Leiden mutation is the commonest inherited thrombophilia, but raised hemoglobin and platelets point to a myeloproliferative neoplasm.\n\nReference · Hazzard 8e, ch. 96, p. 1516.",
     "ref": "Hazzard 8e, ch. 96, p. 1516",
     "images": [],
     "topic": 80,
@@ -592355,21 +592003,21 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Janus kinase 2 mutation.** Raised hemoglobin and platelets with portal vein thrombosis suggest a myeloproliferative neoplasm, which this mutation identifies."
-        }
-      ],
-      [
-        {
-          "prefix": "**",
-          "sourceLabel": "B",
           "body": ". Factor V Leiden mutation.** Factor V Leiden is the commonest inherited thrombophilia, but it does not explain his raised blood counts."
         }
       ],
       [
         {
           "prefix": "**",
-          "sourceLabel": "C",
+          "sourceLabel": "B",
           "body": ". Prothrombin G20210A mutation.** The prothrombin G20210A mutation raises prothrombin levels by 30% but does not explain his raised blood counts."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Janus kinase 2 mutation.** Raised hemoglobin and platelets with portal vein thrombosis suggest a myeloproliferative neoplasm, which this mutation identifies."
         }
       ],
       [
@@ -592420,17 +592068,17 @@
     "kind": "practice",
     "q": "An 80-year-old woman has an acute pulmonary embolism with right ventricular dilatation on computed tomography. Blood pressure is 118/70 mm Hg against her usual 130/80, and she is alert with saturation 94% on 2 L/min oxygen. Creatinine clearance is 60 mL/min, and she has never had a major bleed. Which initial treatment fits?",
     "o": [
-      "Low-molecular-weight heparin",
       "Systemic thrombolytic therapy",
+      "Low-molecular-weight heparin",
       "Catheter-directed thrombolysis",
       "Unfractionated heparin infusion"
     ],
-    "c": 0,
+    "c": 1,
     "accepted": [
-      0
+      1
     ],
     "t": "Hazzard",
-    "explanation": "**Systemic thrombolysis may be warranted with hemodynamic compromise, a systolic pressure below 90 mm Hg or a fall of 40 mm Hg or more. Patients older than 75 had significantly more major bleeding with thrombolysis.**\n\n**A. Low-molecular-weight heparin.** Without hemodynamic compromise she needs anticoagulation, and low-molecular-weight heparin has fewer complications than unfractionated heparin.\n**B. Systemic thrombolytic therapy.** Her systolic pressure of 118 mm Hg has fallen by 12, short of the compromise that warrants systemic thrombolysis.\n**C. Catheter-directed thrombolysis.** The role of thrombolysis with right ventricular dysfunction but no hemodynamic compromise is less clear, so it is not the first choice for her.\n**D. Unfractionated heparin infusion.** Unfractionated heparin suits renal insufficiency or high bleeding risk needing rapid reversal, and she has neither.\n\nTrap: Systemic thrombolytic therapy is tempting with a dilated right ventricle, but her pressure has not fallen by 40 mm Hg or below 90.\n\nReference · Hazzard 8e, ch. 96, pp. 1520–1521.",
+    "explanation": "**Systemic thrombolysis may be warranted with hemodynamic compromise, a systolic pressure below 90 mm Hg or a fall of 40 mm Hg or more. Patients older than 75 had significantly more major bleeding with thrombolysis.**\n\n**A. Systemic thrombolytic therapy.** Her systolic pressure of 118 mm Hg has fallen by 12, short of the compromise that warrants systemic thrombolysis.\n**B. Low-molecular-weight heparin.** Without hemodynamic compromise she needs anticoagulation, and low-molecular-weight heparin has fewer complications than unfractionated heparin.\n**C. Catheter-directed thrombolysis.** The role of thrombolysis with right ventricular dysfunction but no hemodynamic compromise is less clear, so it is not the first choice for her.\n**D. Unfractionated heparin infusion.** Unfractionated heparin suits renal insufficiency or high bleeding risk needing rapid reversal, and she has neither.\n\nTrap: Systemic thrombolytic therapy is tempting with a dilated right ventricle, but her pressure has not fallen by 40 mm Hg or below 90.\n\nReference · Hazzard 8e, ch. 96, pp. 1520–1521.",
     "ref": "Hazzard 8e, ch. 96, pp. 1520–1521",
     "images": [],
     "topic": 80,
@@ -592443,14 +592091,14 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Low-molecular-weight heparin.** Without hemodynamic compromise she needs anticoagulation, and low-molecular-weight heparin has fewer complications than unfractionated heparin."
+          "body": ". Systemic thrombolytic therapy.** Her systolic pressure of 118 mm Hg has fallen by 12, short of the compromise that warrants systemic thrombolysis."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Systemic thrombolytic therapy.** Her systolic pressure of 118 mm Hg has fallen by 12, short of the compromise that warrants systemic thrombolysis."
+          "body": ". Low-molecular-weight heparin.** Without hemodynamic compromise she needs anticoagulation, and low-molecular-weight heparin has fewer complications than unfractionated heparin."
         }
       ],
       [
@@ -592506,19 +592154,19 @@
     "id": "mcq-bcf47bd71ffca2735e5852de",
     "sourceIndex": 30146,
     "kind": "practice",
-    "q": "An 83-year-old man has sudden pleuritic pain and breathlessness 2 weeks after hip fracture surgery, with heart rate 108 beats/min. His Wells score is 6, making embolism likely. Creatinine clearance is 18 mL/min, and his chest radiograph is normal. Which test should come next?",
+    "q": "An 83-year-old man has sudden pleuritic pain and breathlessness 2 weeks after hip fracture surgery. Heart rate is 108 beats/min and blood pressure 134/78 mm Hg. His Wells score is 6, creatinine clearance 18 mL/min, and chest radiograph normal. Which test should come next?",
     "o": [
       "Computed tomography angiography",
       "Ventilation-perfusion lung scan",
       "D-dimer before any imaging",
-      "Discharge without imaging"
+      "Bedside echocardiography"
     ],
     "c": 1,
     "accepted": [
       1
     ],
     "t": "Hazzard",
-    "explanation": "**Ventilation-perfusion scanning remains useful in older patients with renal insufficiency or contrast allergy. Its performance improves when paired with a normal chest radiograph and pretest probability.**\n\n**A. Computed tomography angiography.** It is the primary test except when contraindicated by severe renal insufficiency, as with his clearance of 18 mL/min.\n**B. Ventilation-perfusion lung scan.** His severe renal insufficiency favors lung scanning, which performs better with his normal radiograph.\n**C. D-dimer before any imaging.** Any patient with high clinical probability needs imaging, whatever the D-dimer result.\n**D. Discharge without imaging.** Only outpatients with low clinical probability and a negative D-dimer can safely avoid imaging, and his Wells score of 6 makes embolism likely.\n\nTrap: Computed tomography angiography is the usual first test, but severe renal insufficiency contraindicates it.\n\nReference · Hazzard 8e, ch. 96, p. 1519, Table 96-6.",
+    "explanation": "**Ventilation-perfusion scanning remains useful in older patients with renal insufficiency or contrast allergy, and it performs best with a normal chest radiograph. A clearance of 18 mL/min rules out contrast angiography here.**\n\n**A. Computed tomography angiography.** It is the primary test except when contraindicated by severe renal insufficiency, as with his clearance of 18 mL/min.\n**B. Ventilation-perfusion lung scan.** His severe renal insufficiency favors lung scanning, and his normal chest radiograph makes the scan easier to read.\n**C. D-dimer before any imaging.** A negative D-dimer excludes embolism only with low clinical probability, whereas his Wells score of 6 makes embolism likely, so he needs imaging.\n**D. Bedside echocardiography.** Bedside echocardiography guides treatment when suspected embolism comes with shock and the patient cannot go for imaging, whereas his pressure is 134/78 mm Hg.\n\nTrap: Computed tomography angiography is the usual first test, but a creatinine clearance of 18 mL/min contraindicates the contrast.\n\nReference · Hazzard 8e, ch. 96, p. 1519, Table 96-6.",
     "ref": "Hazzard 8e, ch. 96, p. 1519, Table 96-6",
     "images": [],
     "topic": 80,
@@ -592538,27 +592186,27 @@
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Ventilation-perfusion lung scan.** His severe renal insufficiency favors lung scanning, which performs better with his normal radiograph."
+          "body": ". Ventilation-perfusion lung scan.** His severe renal insufficiency favors lung scanning, and his normal chest radiograph makes the scan easier to read."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". D-dimer before any imaging.** Any patient with high clinical probability needs imaging, whatever the D-dimer result."
+          "body": ". D-dimer before any imaging.** A negative D-dimer excludes embolism only with low clinical probability, whereas his Wells score of 6 makes embolism likely, so he needs imaging."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Discharge without imaging.** Only outpatients with low clinical probability and a negative D-dimer can safely avoid imaging, and his Wells score of 6 makes embolism likely."
+          "body": ". Bedside echocardiography.** Bedside echocardiography guides treatment when suspected embolism comes with shock and the patient cannot go for imaging, whereas his pressure is 134/78 mm Hg."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Ventilation-perfusion scanning remains useful in older patients with renal insufficiency or contrast allergy. Its performance improves when paired with a normal chest radiograph and pretest probability.**\n"
+        "text": "**Ventilation-perfusion scanning remains useful in older patients with renal insufficiency or contrast allergy, and it performs best with a normal chest radiograph. A clearance of 18 mL/min rules out contrast angiography here.**\n"
       },
       {
         "options": [
@@ -592581,7 +592229,7 @@
         ]
       },
       {
-        "text": "\nTrap: Computed tomography angiography is the usual first test, but severe renal insufficiency contraindicates it.\n\nReference · Hazzard 8e, ch. 96, p. 1519, Table 96-6."
+        "text": "\nTrap: Computed tomography angiography is the usual first test, but a creatinine clearance of 18 mL/min contraindicates the contrast.\n\nReference · Hazzard 8e, ch. 96, p. 1519, Table 96-6."
       }
     ],
     "sourceChecked": {
@@ -592596,17 +592244,17 @@
     "kind": "practice",
     "q": "An 82-year-old woman taking warfarin for atrial fibrillation has a subdural hematoma with falling consciousness, and the neurosurgeon plans evacuation within the hour. Her international normalized ratio is 3.4. Which reversal agent is needed now?",
     "o": [
+      "Prothrombin complex concentrate",
       "Intravenous vitamin K infusion",
       "Intravenous protamine sulfate",
-      "Prothrombin complex concentrate",
       "Idarucizumab antibody fragments"
     ],
-    "c": 2,
+    "c": 0,
     "accepted": [
-      2
+      0
     ],
     "t": "Hazzard",
-    "explanation": "**Warfarin can be reversed with vitamin K, which takes about 24 hours, or with four-factor prothrombin complex concentrates when immediate reversal is required.**\n\n**A. Intravenous vitamin K infusion.** Vitamin K takes about 24 hours to reverse warfarin, too slow for surgery within the hour.\n**B. Intravenous protamine sulfate.** Protamine reverses heparin and to some extent low-molecular-weight heparin, not warfarin.\n**C. Prothrombin complex concentrate.** Surgery within the hour requires immediate reversal, which four-factor concentrates provide.\n**D. Idarucizumab antibody fragments.** Idarucizumab neutralizes dabigatran, whereas she takes warfarin.\n\nTrap: Intravenous vitamin K infusion is part of warfarin reversal, but it takes about 24 hours and surgery is within the hour.\n\nReference · Hazzard 8e, ch. 96, p. 1522.",
+    "explanation": "**Warfarin can be reversed with vitamin K, which takes about 24 hours, or with four-factor prothrombin complex concentrates when immediate reversal is required.**\n\n**A. Prothrombin complex concentrate.** Surgery within the hour requires immediate reversal, which four-factor concentrates provide.\n**B. Intravenous vitamin K infusion.** Vitamin K takes about 24 hours to reverse warfarin, too slow for surgery within the hour.\n**C. Intravenous protamine sulfate.** Protamine reverses heparin and to some extent low-molecular-weight heparin, not warfarin.\n**D. Idarucizumab antibody fragments.** Idarucizumab neutralizes dabigatran, whereas she takes warfarin.\n\nTrap: Intravenous vitamin K infusion is part of warfarin reversal, but it takes about 24 hours and surgery is within the hour.\n\nReference · Hazzard 8e, ch. 96, p. 1522.",
     "ref": "Hazzard 8e, ch. 96, p. 1522",
     "images": [],
     "topic": 80,
@@ -592619,21 +592267,21 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Intravenous vitamin K infusion.** Vitamin K takes about 24 hours to reverse warfarin, too slow for surgery within the hour."
+          "body": ". Prothrombin complex concentrate.** Surgery within the hour requires immediate reversal, which four-factor concentrates provide."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Intravenous protamine sulfate.** Protamine reverses heparin and to some extent low-molecular-weight heparin, not warfarin."
+          "body": ". Intravenous vitamin K infusion.** Vitamin K takes about 24 hours to reverse warfarin, too slow for surgery within the hour."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Prothrombin complex concentrate.** Surgery within the hour requires immediate reversal, which four-factor concentrates provide."
+          "body": ". Intravenous protamine sulfate.** Protamine reverses heparin and to some extent low-molecular-weight heparin, not warfarin."
         }
       ],
       [
@@ -592682,19 +592330,19 @@
     "id": "mcq-6be0a8f68c679f087329fc61",
     "sourceIndex": 30148,
     "kind": "practice",
-    "q": "A 77-year-old man with a proximal deep vein thrombosis started enoxaparin and warfarin together on day 1. His international normalized ratio was 1.7 on day 5 and is 2.3 today, day 6. If it stays above 2.0 tomorrow, on which day should enoxaparin stop?",
+    "q": "A 77-year-old man with a proximal deep vein thrombosis started enoxaparin and warfarin together on day 1. His international normalized ratio was 1.7 on day 5, 2.3 on day 6 and 2.6 on day 7. What is the earliest day enoxaparin can stop?",
     "o": [
-      "Stop it on day 7",
-      "Stop it on day 6",
-      "Stop it on day 8",
-      "Stop it on day 10"
+      "Stop on day 5",
+      "Stop on day 6",
+      "Stop on day 7",
+      "Stop on day 8"
     ],
-    "c": 0,
+    "c": 2,
     "accepted": [
-      0
+      2
     ],
     "t": "Hazzard",
-    "explanation": "**Warfarin is overlapped with a parenteral anticoagulant for at least 5 days and until the international normalized ratio exceeds 2.0 for at least 24 hours.**\n\n**A. Stop it on day 7.** Five days of overlap are complete, and by day 7 his ratio will have exceeded 2.0 for 24 hours.\n**B. Stop it on day 6.** His ratio first exceeded 2.0 today, so it has not yet stayed above 2.0 for 24 hours.\n**C. Stop it on day 8.** Both conditions are met on day 7, so a further day of enoxaparin adds bleeding risk without need.\n**D. Stop it on day 10.** Day 10 would apply if warfarin had started on day 5, whereas his 5-day overlap ends earlier.\n\nTrap: Stop it on day 6 looks right with a ratio of 2.3, but the ratio must stay above 2.0 for 24 hours.\n\nReference · Hazzard 8e, ch. 96, p. 1520.",
+    "explanation": "**Warfarin overlaps a parenteral anticoagulant for at least 5 days and until the international normalized ratio has exceeded 2.0 for 24 hours. His ratio first passed 2.0 on day 6, so day 7 meets both conditions.**\n\n**A. Stop on day 5.** Five days of overlap are complete on day 5, but his ratio was 1.7; day 5 would fit only if the ratio had already exceeded 2.0 on days 4 and 5.\n**B. Stop on day 6.** His ratio first exceeded 2.0 on day 6, so on that day it had not yet stayed above 2.0 for 24 hours.\n**C. Stop on day 7.** The ratio was 2.3 on day 6 and 2.6 on day 7, so on day 7 it has exceeded 2.0 for 24 hours after more than 5 days of overlap.\n**D. Stop on day 8.** Both conditions are met on day 7, so another day only adds bleeding risk; day 8 would fit if the ratio had first exceeded 2.0 on day 7.\n\nTrap: Stop on day 6 looks right once the ratio reaches 2.3, but the ratio must stay above 2.0 for 24 hours, which happens on day 7.\n\nReference · Hazzard 8e, ch. 96, p. 1520.",
     "ref": "Hazzard 8e, ch. 96, p. 1520",
     "images": [],
     "topic": 80,
@@ -592707,34 +592355,34 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Stop it on day 7.** Five days of overlap are complete, and by day 7 his ratio will have exceeded 2.0 for 24 hours."
+          "body": ". Stop on day 5.** Five days of overlap are complete on day 5, but his ratio was 1.7; day 5 would fit only if the ratio had already exceeded 2.0 on days 4 and 5."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Stop it on day 6.** His ratio first exceeded 2.0 today, so it has not yet stayed above 2.0 for 24 hours."
+          "body": ". Stop on day 6.** His ratio first exceeded 2.0 on day 6, so on that day it had not yet stayed above 2.0 for 24 hours."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Stop it on day 8.** Both conditions are met on day 7, so a further day of enoxaparin adds bleeding risk without need."
+          "body": ". Stop on day 7.** The ratio was 2.3 on day 6 and 2.6 on day 7, so on day 7 it has exceeded 2.0 for 24 hours after more than 5 days of overlap."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Stop it on day 10.** Day 10 would apply if warfarin had started on day 5, whereas his 5-day overlap ends earlier."
+          "body": ". Stop on day 8.** Both conditions are met on day 7, so another day only adds bleeding risk; day 8 would fit if the ratio had first exceeded 2.0 on day 7."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Warfarin is overlapped with a parenteral anticoagulant for at least 5 days and until the international normalized ratio exceeds 2.0 for at least 24 hours.**\n"
+        "text": "**Warfarin overlaps a parenteral anticoagulant for at least 5 days and until the international normalized ratio has exceeded 2.0 for 24 hours. His ratio first passed 2.0 on day 6, so day 7 meets both conditions.**\n"
       },
       {
         "options": [
@@ -592757,7 +592405,7 @@
         ]
       },
       {
-        "text": "\nTrap: Stop it on day 6 looks right with a ratio of 2.3, but the ratio must stay above 2.0 for 24 hours.\n\nReference · Hazzard 8e, ch. 96, p. 1520."
+        "text": "\nTrap: Stop on day 6 looks right once the ratio reaches 2.3, but the ratio must stay above 2.0 for 24 hours, which happens on day 7.\n\nReference · Hazzard 8e, ch. 96, p. 1520."
       }
     ],
     "sourceChecked": {
@@ -592772,17 +592420,17 @@
     "kind": "practice",
     "q": "A 79-year-old woman has had a swollen right knee for 3 weeks. It is mildly warm, her temperature is 37.6 °C, and morning stiffness lasts 40 minutes. Aspirated fluid contains 1,400 white cells/mm3, and polarized microscopy is negative. Which explanation fits the fluid?",
     "o": [
+      "Osteoarthritic effusion",
       "Rheumatoid knee synovitis",
       "Early septic arthritis",
-      "Pseudogout crystal arthritis",
-      "Osteoarthritic effusion"
+      "Pseudogout crystal arthritis"
     ],
-    "c": 3,
+    "c": 0,
     "accepted": [
-      3
+      0
     ],
     "t": "Hazzard",
-    "explanation": "**Synovial fluid in osteoarthritis often has fewer than 2000 white cells/mm3. Counts above 2000 cells/mm3 suggest an inflammatory or infectious arthritis.**\n\n**A. Rheumatoid knee synovitis.** Inflammatory arthritis raises the count above 2000 cells/mm3, whereas hers is 1,400.\n**B. Early septic arthritis.** Infection would raise the count above 2000 cells/mm3, whereas hers is 1,400 despite the low-grade temperature.\n**C. Pseudogout crystal arthritis.** Crystal arthritis is suggested by crystals under polarized light, and her microscopy was negative.\n**D. Osteoarthritic effusion.** A count of 1,400 cells/mm3 without crystals fits osteoarthritis despite the mild warmth.\n\nTrap: Early septic arthritis worries with a warm knee and 37.6 °C, but a count of 1,400 cells/mm3 is below the inflammatory range.\n\nReference · Hazzard 8e, ch. 52, p. 783.",
+    "explanation": "**Synovial fluid in osteoarthritis often has fewer than 2000 white cells/mm3. Counts above 2000 cells/mm3 suggest an inflammatory or infectious arthritis.**\n\n**A. Osteoarthritic effusion.** A count of 1,400 cells/mm3 without crystals fits osteoarthritis despite the mild warmth.\n**B. Rheumatoid knee synovitis.** Inflammatory arthritis raises the count above 2000 cells/mm3, whereas hers is 1,400.\n**C. Early septic arthritis.** Infection would raise the count above 2000 cells/mm3, whereas hers is 1,400 despite the low-grade temperature.\n**D. Pseudogout crystal arthritis.** Crystal arthritis is suggested by crystals under polarized light, and her microscopy was negative.\n\nTrap: Early septic arthritis worries with a warm knee and 37.6 °C, but a count of 1,400 cells/mm3 is below the inflammatory range.\n\nReference · Hazzard 8e, ch. 52, p. 783.",
     "ref": "Hazzard 8e, ch. 52, p. 783",
     "images": [],
     "topic": 77,
@@ -592795,28 +592443,28 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Rheumatoid knee synovitis.** Inflammatory arthritis raises the count above 2000 cells/mm3, whereas hers is 1,400."
+          "body": ". Osteoarthritic effusion.** A count of 1,400 cells/mm3 without crystals fits osteoarthritis despite the mild warmth."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Early septic arthritis.** Infection would raise the count above 2000 cells/mm3, whereas hers is 1,400 despite the low-grade temperature."
+          "body": ". Rheumatoid knee synovitis.** Inflammatory arthritis raises the count above 2000 cells/mm3, whereas hers is 1,400."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Pseudogout crystal arthritis.** Crystal arthritis is suggested by crystals under polarized light, and her microscopy was negative."
+          "body": ". Early septic arthritis.** Infection would raise the count above 2000 cells/mm3, whereas hers is 1,400 despite the low-grade temperature."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Osteoarthritic effusion.** A count of 1,400 cells/mm3 without crystals fits osteoarthritis despite the mild warmth."
+          "body": ". Pseudogout crystal arthritis.** Crystal arthritis is suggested by crystals under polarized light, and her microscopy was negative."
         }
       ]
     ],
@@ -592946,19 +592594,19 @@
     "id": "mcq-e9b1919d0d9fc9d10ed29abb",
     "sourceIndex": 30151,
     "kind": "practice",
-    "q": "A 77-year-old man has aching hands. Radiographs show isolated erosions at the first and second metacarpophalangeal joints, with no other joints affected. Morning stiffness lasts 10 minutes, and the joints are not swollen. Rheumatoid factor is negative. Which tests should come next?",
+    "q": "A 77-year-old man has aching hands. Radiographs show erosions confined to the second and third metacarpophalangeal joints, with no other joints affected. Morning stiffness lasts 10 minutes, and the joints are not swollen. Rheumatoid factor is negative. Which test should come next?",
     "o": [
+      "Transferrin saturation",
       "Antinuclear antibody titer",
       "Serum uric acid level",
-      "Serum calcium and ferritin",
       "Sedimentation rate"
     ],
-    "c": 2,
+    "c": 0,
     "accepted": [
-      2
+      0
     ],
     "t": "Hazzard",
-    "explanation": "**Isolated erosions in the first and second metacarpophalangeal joints should prompt a search for occult calcium pyrophosphate deposition disease, hyperparathyroidism or hemochromatosis.**\n\n**A. Antinuclear antibody titer.** Immunologic tests are ordered when signs suggest inflammatory or autoimmune disease, and his joints are not swollen.\n**B. Serum uric acid level.** Uric acid is ordered when gout is suspected, whereas his erosions follow the pattern of other deposition diseases.\n**C. Serum calcium and ferritin.** Isolated first and second metacarpophalangeal erosions point to hyperparathyroidism or hemochromatosis, which these tests screen.\n**D. Sedimentation rate.** Inflammatory markers are not routine without signs of inflammatory arthritis, and his stiffness lasts 10 minutes.\n\nTrap: Serum uric acid level fits erosive crystal disease in general, but isolated first and second metacarpophalangeal erosions point elsewhere.\n\nReference · Hazzard 8e, ch. 101, p. 1612; ch. 52, p. 783.",
+    "explanation": "**Erosions confined to the second and third metacarpophalangeal joints should prompt a search for hemochromatosis, hyperparathyroidism or calcium pyrophosphate disease, and transferrin saturation screens for hemochromatosis.**\n\n**A. Transferrin saturation.** Erosions limited to his second and third metacarpophalangeal joints, without swelling or prolonged stiffness, fit hemochromatosis arthropathy, which this iron test detects.\n**B. Antinuclear antibody titer.** Autoimmune serology fits inflammatory joint disease with swelling or systemic features, and his joints are not swollen.\n**C. Serum uric acid level.** Uric acid fits suspected gout, such as podagra or tophi, whereas his erosions follow the metacarpophalangeal pattern of iron or calcium deposition.\n**D. Sedimentation rate.** Inflammatory markers help when inflammatory arthritis is suspected, and his stiffness lasts only 10 minutes with no swollen joints.\n\nTrap: Serum uric acid level fits erosive crystal disease in general, but erosions confined to the second and third metacarpophalangeal joints point to hemochromatosis.\n\nReference · Hazzard 8e, ch. 101, p. 1612; ch. 52, p. 783.",
     "ref": "Hazzard 8e, ch. 101, p. 1612; ch. 52, p. 783",
     "images": [],
     "topic": 77,
@@ -592971,34 +592619,34 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Antinuclear antibody titer.** Immunologic tests are ordered when signs suggest inflammatory or autoimmune disease, and his joints are not swollen."
+          "body": ". Transferrin saturation.** Erosions limited to his second and third metacarpophalangeal joints, without swelling or prolonged stiffness, fit hemochromatosis arthropathy, which this iron test detects."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Serum uric acid level.** Uric acid is ordered when gout is suspected, whereas his erosions follow the pattern of other deposition diseases."
+          "body": ". Antinuclear antibody titer.** Autoimmune serology fits inflammatory joint disease with swelling or systemic features, and his joints are not swollen."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Serum calcium and ferritin.** Isolated first and second metacarpophalangeal erosions point to hyperparathyroidism or hemochromatosis, which these tests screen."
+          "body": ". Serum uric acid level.** Uric acid fits suspected gout, such as podagra or tophi, whereas his erosions follow the metacarpophalangeal pattern of iron or calcium deposition."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Sedimentation rate.** Inflammatory markers are not routine without signs of inflammatory arthritis, and his stiffness lasts 10 minutes."
+          "body": ". Sedimentation rate.** Inflammatory markers help when inflammatory arthritis is suspected, and his stiffness lasts only 10 minutes with no swollen joints."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Isolated erosions in the first and second metacarpophalangeal joints should prompt a search for occult calcium pyrophosphate deposition disease, hyperparathyroidism or hemochromatosis.**\n"
+        "text": "**Erosions confined to the second and third metacarpophalangeal joints should prompt a search for hemochromatosis, hyperparathyroidism or calcium pyrophosphate disease, and transferrin saturation screens for hemochromatosis.**\n"
       },
       {
         "options": [
@@ -593021,7 +592669,7 @@
         ]
       },
       {
-        "text": "\nTrap: Serum uric acid level fits erosive crystal disease in general, but isolated first and second metacarpophalangeal erosions point elsewhere.\n\nReference · Hazzard 8e, ch. 101, p. 1612; ch. 52, p. 783."
+        "text": "\nTrap: Serum uric acid level fits erosive crystal disease in general, but erosions confined to the second and third metacarpophalangeal joints point to hemochromatosis.\n\nReference · Hazzard 8e, ch. 101, p. 1612; ch. 52, p. 783."
       }
     ],
     "sourceChecked": {
@@ -593036,17 +592684,17 @@
     "kind": "practice",
     "q": "A 78-year-old man has had 2 weeks of sudden symmetric swelling of both hands and feet, with pitting edema over the backs of the hands and painful finger tendons. Rheumatoid factor and antinuclear antibody are negative, and sedimentation rate is 64 mm/h. Echocardiography and albumin are normal, and a wrist aspirate shows no crystals. Which treatment fits?",
     "o": [
-      "Low-dose prednisone",
       "Weekly methotrexate",
       "Furosemide for the edema",
-      "Daily oral colchicine"
+      "Daily oral colchicine",
+      "Low-dose prednisone"
     ],
-    "c": 0,
+    "c": 3,
     "accepted": [
-      0
+      3
     ],
     "t": "Hazzard",
-    "explanation": "**Remitting seronegative symmetric synovitis with pitting edema is a syndrome of older men with acute symmetric polyarthritis or tenosynovitis and pitting edema. Patients often have a high sedimentation rate and respond to low-dose prednisone.**\n\n**A. Low-dose prednisone.** Seronegative symmetric synovitis with pitting edema in an older man responds to low-dose prednisone.\n**B. Weekly methotrexate.** Most patients with this benign polyarthritis remit within 1 year, so long-term disease-modifying therapy is not the first step.\n**C. Furosemide for the edema.** The pitting edema reflects synovitis and tenosynovitis, and his heart and albumin are normal.\n**D. Daily oral colchicine.** Crystal arthritis is suggested by crystals in the fluid, and none were seen.\n\nTrap: Weekly methotrexate treats seronegative rheumatoid arthritis, but pitting edema marks a benign syndrome that remits and responds to low-dose prednisone.\n\nReference · Hazzard 8e, ch. 101, pp. 1610–1611; ch. 52, p. 783.",
+    "explanation": "**Remitting seronegative symmetric synovitis with pitting edema is a syndrome of older men with acute symmetric polyarthritis or tenosynovitis and pitting edema. Patients often have a high sedimentation rate and respond to low-dose prednisone.**\n\n**A. Weekly methotrexate.** Most patients with this benign polyarthritis remit within 1 year, so long-term disease-modifying therapy is not the first step.\n**B. Furosemide for the edema.** The pitting edema reflects synovitis and tenosynovitis, and his heart and albumin are normal.\n**C. Daily oral colchicine.** Crystal arthritis is suggested by crystals in the fluid, and none were seen.\n**D. Low-dose prednisone.** Seronegative symmetric synovitis with pitting edema in an older man responds to low-dose prednisone.\n\nTrap: Weekly methotrexate treats seronegative rheumatoid arthritis, but pitting edema marks a benign syndrome that remits and responds to low-dose prednisone.\n\nReference · Hazzard 8e, ch. 101, pp. 1610–1611; ch. 52, p. 783.",
     "ref": "Hazzard 8e, ch. 101, pp. 1610–1611; ch. 52, p. 783",
     "images": [],
     "topic": 77,
@@ -593059,28 +592707,28 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Low-dose prednisone.** Seronegative symmetric synovitis with pitting edema in an older man responds to low-dose prednisone."
-        }
-      ],
-      [
-        {
-          "prefix": "**",
-          "sourceLabel": "B",
           "body": ". Weekly methotrexate.** Most patients with this benign polyarthritis remit within 1 year, so long-term disease-modifying therapy is not the first step."
         }
       ],
       [
         {
           "prefix": "**",
-          "sourceLabel": "C",
+          "sourceLabel": "B",
           "body": ". Furosemide for the edema.** The pitting edema reflects synovitis and tenosynovitis, and his heart and albumin are normal."
         }
       ],
       [
         {
           "prefix": "**",
-          "sourceLabel": "D",
+          "sourceLabel": "C",
           "body": ". Daily oral colchicine.** Crystal arthritis is suggested by crystals in the fluid, and none were seen."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Low-dose prednisone.** Seronegative symmetric synovitis with pitting edema in an older man responds to low-dose prednisone."
         }
       ]
     ],
@@ -593115,182 +592763,6 @@
     "sourceChecked": {
       "source": "Hazzard 8e",
       "locator": "ch. 101, pp. 1610–1611; ch. 52, p. 783",
-      "outcome": "VERIFIED"
-    }
-  },
-  {
-    "id": "mcq-1d1eafec7583fa7fa88aeb23",
-    "sourceIndex": 30153,
-    "kind": "practice",
-    "q": "A 72-year-old man who smoked for 50 years has 6 weeks of acute asymmetric arthritis of the left knee, right wrist and two fingers, and has lost 7 kg. Rheumatoid factor and anti-citrullinated antibodies are negative. Thyroid tests last month were normal. Hemoglobin and total protein are normal, and his skin is clear. Which test should come next?",
-    "o": [
-      "Serum protein electrophoresis",
-      "Pancreatic computed tomography",
-      "Thyroid function tests",
-      "Chest computed tomography"
-    ],
-    "c": 3,
-    "accepted": [
-      3
-    ],
-    "t": "Hazzard",
-    "explanation": "**Carcinomatous polyarthritis can precede the diagnosis of the underlying cancer, most commonly lung cancer in men. It classically presents as an acute asymmetric seronegative polyarthritis in an older patient.**\n\n**A. Serum protein electrophoresis.** Myeloma-related amyloid causes a symmetric small-joint arthropathy, and his hemoglobin and total protein are normal.\n**B. Pancreatic computed tomography.** Pancreatic cancer brings panniculitis with synovitis, and his skin is clear, so there is no sign pointing to the pancreas.\n**C. Thyroid function tests.** Hypothyroidism can mimic arthritis, but his thyroid tests last month were normal, so repeating them adds little.\n**D. Chest computed tomography.** Acute asymmetric seronegative arthritis with weight loss in a long-term smoker raises lung cancer presenting as carcinomatous polyarthritis.\n\nTrap: Serum protein electrophoresis looks for a malignant cause too, but myeloma arthropathy is symmetric and his blood counts and protein are normal.\n\nReference · Hazzard 8e, ch. 101, pp. 1611 and 1625–1626.",
-    "ref": "Hazzard 8e, ch. 101, pp. 1611 and 1625–1626",
-    "images": [],
-    "topic": 77,
-    "law": false,
-    "chapter": "101",
-    "chapterTitle": "Rheumatoid Arthritis and Other Autoimmune Diseases",
-    "sourceType": "Hazzard practice",
-    "optionRationales": [
-      [
-        {
-          "prefix": "**",
-          "sourceLabel": "A",
-          "body": ". Serum protein electrophoresis.** Myeloma-related amyloid causes a symmetric small-joint arthropathy, and his hemoglobin and total protein are normal."
-        }
-      ],
-      [
-        {
-          "prefix": "**",
-          "sourceLabel": "B",
-          "body": ". Pancreatic computed tomography.** Pancreatic cancer brings panniculitis with synovitis, and his skin is clear, so there is no sign pointing to the pancreas."
-        }
-      ],
-      [
-        {
-          "prefix": "**",
-          "sourceLabel": "C",
-          "body": ". Thyroid function tests.** Hypothyroidism can mimic arthritis, but his thyroid tests last month were normal, so repeating them adds little."
-        }
-      ],
-      [
-        {
-          "prefix": "**",
-          "sourceLabel": "D",
-          "body": ". Chest computed tomography.** Acute asymmetric seronegative arthritis with weight loss in a long-term smoker raises lung cancer presenting as carcinomatous polyarthritis."
-        }
-      ]
-    ],
-    "explanationParts": [
-      {
-        "text": "**Carcinomatous polyarthritis can precede the diagnosis of the underlying cancer, most commonly lung cancer in men. It classically presents as an acute asymmetric seronegative polyarthritis in an older patient.**\n"
-      },
-      {
-        "options": [
-          [
-            0,
-            0
-          ],
-          [
-            1,
-            0
-          ],
-          [
-            2,
-            0
-          ],
-          [
-            3,
-            0
-          ]
-        ]
-      },
-      {
-        "text": "\nTrap: Serum protein electrophoresis looks for a malignant cause too, but myeloma arthropathy is symmetric and his blood counts and protein are normal.\n\nReference · Hazzard 8e, ch. 101, pp. 1611 and 1625–1626."
-      }
-    ],
-    "sourceChecked": {
-      "source": "Hazzard 8e",
-      "locator": "ch. 101, pp. 1611 and 1625–1626",
-      "outcome": "VERIFIED"
-    }
-  },
-  {
-    "id": "mcq-20e3d4358742c5eafb54ccc3",
-    "sourceIndex": 30154,
-    "kind": "practice",
-    "q": "A 74-year-old woman with rheumatoid arthritis for 12 years has worsening right knee pain on walking. Her team wants to measure how much cartilage the knee has lost before a surgical referral. Which imaging should be ordered?",
-    "o": [
-      "Knee magnetic resonance",
-      "Semiflexed weight-bearing films",
-      "Knee ultrasound for synovitis",
-      "Cervical spine flexion radiographs"
-    ],
-    "c": 1,
-    "accepted": [
-      1
-    ],
-    "t": "Hazzard",
-    "explanation": "**To assess joint-space narrowing of the knees, semiflexed weight-bearing films are requested. In the knee, rheumatoid arthritis typically causes cartilage loss and joint-space narrowing.**\n\n**A. Knee magnetic resonance.** Magnetic resonance detects early or mild synovitis, not the joint-space narrowing her team wants to measure.\n**B. Semiflexed weight-bearing films.** Joint-space narrowing, the measure of cartilage loss, is assessed on semiflexed weight-bearing films.\n**C. Knee ultrasound for synovitis.** Ultrasound detects subtle synovitis, whereas the question is cartilage loss.\n**D. Cervical spine flexion radiographs.** Long-standing disease risks atlantoaxial instability before intubation, but the question here is her knee.\n\nTrap: Knee magnetic resonance seems the most detailed test, but its role is detecting synovitis, while narrowing is measured on weight-bearing films.\n\nReference · Hazzard 8e, ch. 101, p. 1612.",
-    "ref": "Hazzard 8e, ch. 101, p. 1612",
-    "images": [],
-    "topic": 77,
-    "law": false,
-    "chapter": "101",
-    "chapterTitle": "Rheumatoid Arthritis and Other Autoimmune Diseases",
-    "sourceType": "Hazzard practice",
-    "optionRationales": [
-      [
-        {
-          "prefix": "**",
-          "sourceLabel": "A",
-          "body": ". Knee magnetic resonance.** Magnetic resonance detects early or mild synovitis, not the joint-space narrowing her team wants to measure."
-        }
-      ],
-      [
-        {
-          "prefix": "**",
-          "sourceLabel": "B",
-          "body": ". Semiflexed weight-bearing films.** Joint-space narrowing, the measure of cartilage loss, is assessed on semiflexed weight-bearing films."
-        }
-      ],
-      [
-        {
-          "prefix": "**",
-          "sourceLabel": "C",
-          "body": ". Knee ultrasound for synovitis.** Ultrasound detects subtle synovitis, whereas the question is cartilage loss."
-        }
-      ],
-      [
-        {
-          "prefix": "**",
-          "sourceLabel": "D",
-          "body": ". Cervical spine flexion radiographs.** Long-standing disease risks atlantoaxial instability before intubation, but the question here is her knee."
-        }
-      ]
-    ],
-    "explanationParts": [
-      {
-        "text": "**To assess joint-space narrowing of the knees, semiflexed weight-bearing films are requested. In the knee, rheumatoid arthritis typically causes cartilage loss and joint-space narrowing.**\n"
-      },
-      {
-        "options": [
-          [
-            0,
-            0
-          ],
-          [
-            1,
-            0
-          ],
-          [
-            2,
-            0
-          ],
-          [
-            3,
-            0
-          ]
-        ]
-      },
-      {
-        "text": "\nTrap: Knee magnetic resonance seems the most detailed test, but its role is detecting synovitis, while narrowing is measured on weight-bearing films.\n\nReference · Hazzard 8e, ch. 101, p. 1612."
-      }
-    ],
-    "sourceChecked": {
-      "source": "Hazzard 8e",
-      "locator": "ch. 101, p. 1612",
       "outcome": "VERIFIED"
     }
   },
@@ -593914,7 +593386,7 @@
     "id": "mcq-457cc41a43e7f6668b933c42",
     "sourceIndex": 30162,
     "kind": "practice",
-    "q": "A 74-year-old woman with radiographic knee osteoarthritis has 2 months of medial knee pain on stairs. Pressure about 5 cm below the medial joint line reproduces it; the joint line is not tender, the knee has no effusion, and hip rotation is painless. Four weeks of rest and oral naproxen have not helped. What should be done next?",
+    "q": "A 74-year-old woman with radiographic knee osteoarthritis has 2 months of medial knee pain on stairs. Pressure 5 cm below the medial joint line reproduces it; the joint line is nontender, there is no effusion, and hip rotation is painless. Four weeks of rest and naproxen have failed. What should be done next?",
     "o": [
       "Topical anti-inflammatory gel",
       "Knee replacement referral",
@@ -593926,7 +593398,7 @@
       3
     ],
     "t": "Harrison 22e",
-    "explanation": "**Anserine bursitis affects the bursa over the medial tibia just below the knee. Pain on stairs and on pressure about 5 cm below the medial joint line marks it.**\n\n**A. Topical anti-inflammatory gel.** Topical or systemic anti-inflammatory drugs are early treatment, and 4 weeks of oral naproxen have already failed.\n**B. Knee replacement referral.** Periarticular pain must be differentiated from pain within the joint, and her joint line is not tender.\n**C. Hip examination and films.** Hip pain can be referred to the knee, but her hip rotation is painless and the tender point is below the knee.\n**D. Glucocorticoid into the bursa.** Tenderness 5 cm below the joint line localizes the pain to the anserine bursa, and local injection follows failed rest and anti-inflammatory drugs.\n\nTrap: Knee replacement referral seems logical with radiographic osteoarthritis, but her pain comes from the bursa, not the joint.\n\nReference · Harrison 22e, Ch. 387, p. 2973; Hazzard 8e, ch. 52, p. 781.",
+    "explanation": "**Anserine bursitis, with tenderness about 5 cm below the medial joint line, is treated first with rest and anti-inflammatory drugs and then with a local glucocorticoid injection when these fail.**\n\n**A. Topical anti-inflammatory gel.** Topical or oral anti-inflammatory drugs are first-line treatment, and 4 weeks of oral naproxen have already failed; the gel would fit before any anti-inflammatory trial.\n**B. Knee replacement referral.** Replacement treats pain from within the joint, and her joint line is nontender with no effusion despite radiographic osteoarthritis.\n**C. Hip examination and films.** Hip disease can refer pain to the knee, but her hip rotation is painless and the tender point lies below the knee; hip films would fit if rotation reproduced the pain.\n**D. Glucocorticoid into the bursa.** Tenderness 5 cm below the medial joint line places the pain in the anserine bursa, and injection is the next step after 4 weeks of failed rest and naproxen.\n\nTrap: Knee replacement referral seems logical with radiographic osteoarthritis, but her pain comes from the bursa, since the joint line is not tender.\n\nReference · Harrison 22e, Ch. 387, p. 2973; Hazzard 8e, ch. 52, p. 781.",
     "ref": "Harrison 22e, Ch. 387, p. 2973; Hazzard 8e, ch. 52, p. 781",
     "images": [],
     "topic": 77,
@@ -593939,34 +593411,34 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Topical anti-inflammatory gel.** Topical or systemic anti-inflammatory drugs are early treatment, and 4 weeks of oral naproxen have already failed."
+          "body": ". Topical anti-inflammatory gel.** Topical or oral anti-inflammatory drugs are first-line treatment, and 4 weeks of oral naproxen have already failed; the gel would fit before any anti-inflammatory trial."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Knee replacement referral.** Periarticular pain must be differentiated from pain within the joint, and her joint line is not tender."
+          "body": ". Knee replacement referral.** Replacement treats pain from within the joint, and her joint line is nontender with no effusion despite radiographic osteoarthritis."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Hip examination and films.** Hip pain can be referred to the knee, but her hip rotation is painless and the tender point is below the knee."
+          "body": ". Hip examination and films.** Hip disease can refer pain to the knee, but her hip rotation is painless and the tender point lies below the knee; hip films would fit if rotation reproduced the pain."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Glucocorticoid into the bursa.** Tenderness 5 cm below the joint line localizes the pain to the anserine bursa, and local injection follows failed rest and anti-inflammatory drugs."
+          "body": ". Glucocorticoid into the bursa.** Tenderness 5 cm below the medial joint line places the pain in the anserine bursa, and injection is the next step after 4 weeks of failed rest and naproxen."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Anserine bursitis affects the bursa over the medial tibia just below the knee. Pain on stairs and on pressure about 5 cm below the medial joint line marks it.**\n"
+        "text": "**Anserine bursitis, with tenderness about 5 cm below the medial joint line, is treated first with rest and anti-inflammatory drugs and then with a local glucocorticoid injection when these fail.**\n"
       },
       {
         "options": [
@@ -593989,7 +593461,7 @@
         ]
       },
       {
-        "text": "\nTrap: Knee replacement referral seems logical with radiographic osteoarthritis, but her pain comes from the bursa, not the joint.\n\nReference · Harrison 22e, Ch. 387, p. 2973; Hazzard 8e, ch. 52, p. 781."
+        "text": "\nTrap: Knee replacement referral seems logical with radiographic osteoarthritis, but her pain comes from the bursa, since the joint line is not tender.\n\nReference · Harrison 22e, Ch. 387, p. 2973; Hazzard 8e, ch. 52, p. 781."
       }
     ],
     "sourceChecked": {
@@ -594083,94 +593555,6 @@
     "sourceChecked": {
       "source": "Harrison 22e",
       "locator": "Ch. 387, p. 2974; Hazzard 8e, ch. 52, p. 782",
-      "outcome": "VERIFIED"
-    }
-  },
-  {
-    "id": "mcq-0a289a9969564ba4d651fead",
-    "sourceIndex": 30164,
-    "kind": "practice",
-    "q": "A 68-year-old woman has had 3 days of sudden severe right shoulder pain without injury. A radiograph shows a calcium deposit in the supraspinatus tendon. She has not yet had any treatment. What is the first treatment?",
-    "o": [
-      "Physical therapy and naproxen",
-      "Needle aspiration and lavage",
-      "Extracorporeal shock wave therapy",
-      "Subacromial steroid injection"
-    ],
-    "c": 0,
-    "accepted": [
-      0
-    ],
-    "t": "Harrison 22e",
-    "explanation": "**Most cases of calcific tendinitis are self-limited and respond to physical therapy and anti-inflammatory drugs. Needle aspiration and lavage, shock wave therapy or surgery is used for refractory pain.**\n\n**A. Physical therapy and naproxen.** Most cases are self-limited and respond to physical therapy and anti-inflammatory drugs, and she has had no treatment yet.\n**B. Needle aspiration and lavage.** Ultrasound-guided aspiration and lavage is used for refractory pain, not as the first treatment.\n**C. Extracorporeal shock wave therapy.** Shock wave therapy is used for refractory pain after conservative care, and she has had none.\n**D. Subacromial steroid injection.** Local injection relieves rotator cuff tendinitis with impingement, whereas her calcific tendinitis usually settles with conservative care.\n\nTrap: Needle aspiration and lavage removes the deposit, but it is kept for pain that does not respond to conservative care.\n\nReference · Harrison 22e, Ch. 387, p. 2974.",
-    "ref": "Harrison 22e, Ch. 387, p. 2974",
-    "images": [],
-    "topic": 77,
-    "law": false,
-    "chapter": "ima-harrison-22e-ch387",
-    "chapterTitle": "Harrison 22e ch. 387 – Periarticular Disorders of the Extremities",
-    "sourceType": "Hazzard practice",
-    "optionRationales": [
-      [
-        {
-          "prefix": "**",
-          "sourceLabel": "A",
-          "body": ". Physical therapy and naproxen.** Most cases are self-limited and respond to physical therapy and anti-inflammatory drugs, and she has had no treatment yet."
-        }
-      ],
-      [
-        {
-          "prefix": "**",
-          "sourceLabel": "B",
-          "body": ". Needle aspiration and lavage.** Ultrasound-guided aspiration and lavage is used for refractory pain, not as the first treatment."
-        }
-      ],
-      [
-        {
-          "prefix": "**",
-          "sourceLabel": "C",
-          "body": ". Extracorporeal shock wave therapy.** Shock wave therapy is used for refractory pain after conservative care, and she has had none."
-        }
-      ],
-      [
-        {
-          "prefix": "**",
-          "sourceLabel": "D",
-          "body": ". Subacromial steroid injection.** Local injection relieves rotator cuff tendinitis with impingement, whereas her calcific tendinitis usually settles with conservative care."
-        }
-      ]
-    ],
-    "explanationParts": [
-      {
-        "text": "**Most cases of calcific tendinitis are self-limited and respond to physical therapy and anti-inflammatory drugs. Needle aspiration and lavage, shock wave therapy or surgery is used for refractory pain.**\n"
-      },
-      {
-        "options": [
-          [
-            0,
-            0
-          ],
-          [
-            1,
-            0
-          ],
-          [
-            2,
-            0
-          ],
-          [
-            3,
-            0
-          ]
-        ]
-      },
-      {
-        "text": "\nTrap: Needle aspiration and lavage removes the deposit, but it is kept for pain that does not respond to conservative care.\n\nReference · Harrison 22e, Ch. 387, p. 2974."
-      }
-    ],
-    "sourceChecked": {
-      "source": "Harrison 22e",
-      "locator": "Ch. 387, p. 2974",
       "outcome": "VERIFIED"
     }
   }
