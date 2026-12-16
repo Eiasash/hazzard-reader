@@ -2,6 +2,13 @@
   "schema": 1,
   "releases": [
     {
+      "version": "v816",
+      "date": "2026-12-16",
+      "changes": [
+        "Lane A practice questions on infections, constipation, sleep and earlier audit findings rewritten so the answer cannot be guessed from the choices, plus new questions"
+      ]
+    },
+    {
       "version": "v815",
       "date": "2026-12-16",
       "changes": [
