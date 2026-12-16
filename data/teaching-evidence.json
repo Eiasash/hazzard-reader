@@ -147162,6 +147162,684 @@
       "locator": "PDF p. 11",
       "firstSix": "כל הפעולות שלהלן ובלבד שהמטופל אינו",
       "sha256": "19ac5c9d87779f2b962b31b3c753c9b7806a56843e7d0908229e6361a9d1d18a"
+    },
+    "question/mcq-0c729c0be03c0ef5873d498a/opening@130efa3dd2f297cfbd8903267a4df1acb996e5d9bb228e23fb6292ab58846dc3": {
+      "source": "required-reading/9Procedurefortreatingelderly.pdf",
+      "locator": "PDF p. 2",
+      "firstSix": "פרק ג בחוק הגנה על שלומו",
+      "sha256": "720d2fbe918cea6a8e58e8e60fdaa272dc68ddab4f75704e95d0978f8d118e60"
+    },
+    "question/mcq-0c729c0be03c0ef5873d498a/opening@7c0e471b3e9198eb4490b122ea2d179ed8d5fc0726adf64abedd91b2ae64433d": {
+      "source": "required-reading/9Procedurefortreatingelderly.pdf",
+      "locator": "PDF p. 2",
+      "firstSix": "הבסיס החוקי 1.1 חוק הגנה על",
+      "sha256": "43a77bf722ffad105562615455dfb077490d46c91d2f55a3c64c9560adb116fe"
+    },
+    "question/mcq-0c729c0be03c0ef5873d498a/option/0@3270d1413a18baa1d6a7069a7d63c302621c26e319ba2c5b595454f2484c1685": {
+      "source": "required-reading/9Procedurefortreatingelderly.pdf",
+      "locator": "PDF p. 2",
+      "firstSix": "הבסיס החוקי 1.1 חוק הגנה על",
+      "sha256": "43a77bf722ffad105562615455dfb077490d46c91d2f55a3c64c9560adb116fe"
+    },
+    "question/mcq-0c729c0be03c0ef5873d498a/option/1@494d3727b6fab751e1046df128b97d8ff41200bcfe0bf56909a6495832f3a8ab": {
+      "source": "required-reading/9Procedurefortreatingelderly.pdf",
+      "locator": "PDF p. 3",
+      "firstSix": "חוק זה מציע הגנה לאוכלוסיה רחבה",
+      "sha256": "cd84ba930124b4a30a0d8621bab956e9bff6b22c506b3d6d01aec6615120b08a"
+    },
+    "question/mcq-0c729c0be03c0ef5873d498a/option/1@cef0c9e5742082ef5104e0f74cb9713f14084c4cb68980fcaf413821b790d71f": {
+      "source": "required-reading/9Procedurefortreatingelderly.pdf",
+      "locator": "PDF p. 3",
+      "firstSix": "חוק זה מציע הגנה לאוכלוסיה רחבה",
+      "sha256": "cd84ba930124b4a30a0d8621bab956e9bff6b22c506b3d6d01aec6615120b08a"
+    },
+    "question/mcq-0c729c0be03c0ef5873d498a/option/2@62c4f7e21b361ca9051134abedcb0b5034f6b20c09f7e57482a5a6951372c4d0": {
+      "source": "required-reading/9Procedurefortreatingelderly.pdf",
+      "locator": "PDF p. 2",
+      "firstSix": "הבסיס החוקי 1.1 חוק הגנה על",
+      "sha256": "43a77bf722ffad105562615455dfb077490d46c91d2f55a3c64c9560adb116fe"
+    },
+    "question/mcq-0c729c0be03c0ef5873d498a/option/2@6c6240c1911e4506ce8a4a9c460e776149d1c49893c76e651ca27a093c962c49": {
+      "source": "required-reading/9Procedurefortreatingelderly.pdf",
+      "locator": "PDF p. 2",
+      "firstSix": "הבסיס החוקי 1.1 חוק הגנה על",
+      "sha256": "43a77bf722ffad105562615455dfb077490d46c91d2f55a3c64c9560adb116fe"
+    },
+    "question/mcq-0c729c0be03c0ef5873d498a/option/3@dcd9415b496cccf84ba2a69d0c7cdc7fd2687c60eeff4a45989d056b7db21927": {
+      "source": "required-reading/9Procedurefortreatingelderly.pdf",
+      "locator": "PDF p. 3",
+      "firstSix": "חוק זה מציע הגנה לאוכלוסיה רחבה",
+      "sha256": "cd84ba930124b4a30a0d8621bab956e9bff6b22c506b3d6d01aec6615120b08a"
+    },
+    "question/mcq-0c729c0be03c0ef5873d498a/option/3@eda050f278cbd5a13d14aae11326ff1d2cc98c32903ff744dd2033e18c693bf3": {
+      "source": "required-reading/9Procedurefortreatingelderly.pdf",
+      "locator": "PDF p. 3",
+      "firstSix": "חוק זה מציע הגנה לאוכלוסיה רחבה",
+      "sha256": "cd84ba930124b4a30a0d8621bab956e9bff6b22c506b3d6d01aec6615120b08a"
+    },
+    "question/mcq-0c729c0be03c0ef5873d498a/trap@b238419c4b2f7fde47ef4e1d615c6dd26c13b3b0f0896085e49d61e3412e78f4": {
+      "source": "required-reading/9Procedurefortreatingelderly.pdf",
+      "locator": "PDF p. 2",
+      "firstSix": "הבסיס החוקי 1.1 חוק הגנה על",
+      "sha256": "43a77bf722ffad105562615455dfb077490d46c91d2f55a3c64c9560adb116fe"
+    },
+    "question/mcq-34586eb54c92e78d40ca0e18/opening@75fca6d5f34aed498c0709e3821e1aab8a7ec2317589b1122acfaf0abc09edda": {
+      "source": "required-reading/9Procedurefortreatingelderly.pdf",
+      "locator": "PDF p. 3",
+      "firstSix": "חוק זה מציע הגנה לאוכלוסיה רחבה",
+      "sha256": "cd84ba930124b4a30a0d8621bab956e9bff6b22c506b3d6d01aec6615120b08a"
+    },
+    "question/mcq-34586eb54c92e78d40ca0e18/option/0@c6d41402e7c38dfaddeeec9a849b6cf3c5d31deaa485f96bbb6880656f1184c1": {
+      "source": "required-reading/9Procedurefortreatingelderly.pdf",
+      "locator": "PDF p. 6",
+      "firstSix": "הגנה על הנפגע זקן שקיים לגביו",
+      "sha256": "706c4d34ca7c28e414a623202b80f3cc10acd86ceaaa2ae59baefef9f7c5be5c"
+    },
+    "question/mcq-34586eb54c92e78d40ca0e18/option/0@f1ee433663ca020aef165d1d5b2da1a3e8888632785ad557d5c67972bf6ea558": {
+      "source": "required-reading/9Procedurefortreatingelderly.pdf",
+      "locator": "PDF p. 6",
+      "firstSix": "הגנה על הנפגע זקן שקיים לגביו",
+      "sha256": "706c4d34ca7c28e414a623202b80f3cc10acd86ceaaa2ae59baefef9f7c5be5c"
+    },
+    "question/mcq-34586eb54c92e78d40ca0e18/option/1@08e0e5e1c2b5528e7ed26ff0ba65106b8988c224522143ba56026faf90d1e521": {
+      "source": "required-reading/9Procedurefortreatingelderly.pdf",
+      "locator": "PDF p. 3",
+      "firstSix": "דרכי דיווח מתעורר אצל האחראי על",
+      "sha256": "595720557375c5bd13b75382efb5d5917b01798cff4306f99425b9cbd2615eea"
+    },
+    "question/mcq-34586eb54c92e78d40ca0e18/option/1@5588233e4e77fb31de0740fb3cea8d9aeb84cba0811bbfc37c3e43707b2bb113": {
+      "source": "required-reading/9Procedurefortreatingelderly.pdf",
+      "locator": "PDF p. 3",
+      "firstSix": "דרכי דיווח מתעורר אצל האחראי על",
+      "sha256": "595720557375c5bd13b75382efb5d5917b01798cff4306f99425b9cbd2615eea"
+    },
+    "question/mcq-34586eb54c92e78d40ca0e18/option/2@071bdd12aeb2c0c3cdfa8709a118db9e26721666663c83d405a618e237f12524": {
+      "source": "required-reading/9Procedurefortreatingelderly.pdf",
+      "locator": "PDF p. 3",
+      "firstSix": "תוקפו של צו הגנה לא יעלה",
+      "sha256": "88b8189481b81ca1271300beb88e3a13c0a6a187afdb3d4f5a51eff6c68dbe9a"
+    },
+    "question/mcq-34586eb54c92e78d40ca0e18/option/2@c7f984d41a963ba3983f14e1042fa1184bb4530aa124056bc24a70ee2b25af48": {
+      "source": "required-reading/9Procedurefortreatingelderly.pdf",
+      "locator": "PDF p. 3",
+      "firstSix": "חוק זה מציע הגנה לאוכלוסיה רחבה",
+      "sha256": "cd84ba930124b4a30a0d8621bab956e9bff6b22c506b3d6d01aec6615120b08a"
+    },
+    "question/mcq-34586eb54c92e78d40ca0e18/option/3@c2483b26d29d80d2f2194eb1171e4c2ca841adca4c3eafffe8ffabdd5b3d9715": {
+      "source": "required-reading/9Procedurefortreatingelderly.pdf",
+      "locator": "PDF p. 6",
+      "firstSix": "10.2 תימסר הודעה לשרותי רווחה בתאום",
+      "sha256": "67111f9bf506c51b40d8b0af6aa04d5e15d63580d92ee458ddff40b256b7a80a"
+    },
+    "question/mcq-34586eb54c92e78d40ca0e18/option/3@c8defb0974e243e63aaddce0090f45088f5c02781056641178415ae0fb4d8855": {
+      "source": "required-reading/9Procedurefortreatingelderly.pdf",
+      "locator": "PDF p. 6",
+      "firstSix": "10.2 תימסר הודעה לשרותי רווחה בתאום",
+      "sha256": "67111f9bf506c51b40d8b0af6aa04d5e15d63580d92ee458ddff40b256b7a80a"
+    },
+    "question/mcq-34586eb54c92e78d40ca0e18/trap@bf78b7b88512a5f9eef3a5fcdef918bf5db9edb84e6ce606d80d047e0639554b": {
+      "source": "required-reading/9Procedurefortreatingelderly.pdf",
+      "locator": "PDF p. 3",
+      "firstSix": "חוק זה מציע הגנה לאוכלוסיה רחבה",
+      "sha256": "cd84ba930124b4a30a0d8621bab956e9bff6b22c506b3d6d01aec6615120b08a"
+    },
+    "question/mcq-37d1f2edd35d2d25f28ba507/opening@e3b70d40dd3fa0f5d05946388eb6471a44bd71e0f454b727b696dbb150a2b3e4": {
+      "source": "required-reading/9Procedurefortreatingelderly.pdf",
+      "locator": "PDF p. 2",
+      "firstSix": "פרק ג בחוק הגנה על שלומו",
+      "sha256": "720d2fbe918cea6a8e58e8e60fdaa272dc68ddab4f75704e95d0978f8d118e60"
+    },
+    "question/mcq-37d1f2edd35d2d25f28ba507/option/0@3612b354f288ed60341a8213c80ea79ebacd879ed78e59c818a664b419ccbd28": {
+      "source": "required-reading/9Procedurefortreatingelderly.pdf",
+      "locator": "PDF p. 3",
+      "firstSix": "חוק זה מציע הגנה לאוכלוסיה רחבה",
+      "sha256": "cd84ba930124b4a30a0d8621bab956e9bff6b22c506b3d6d01aec6615120b08a"
+    },
+    "question/mcq-37d1f2edd35d2d25f28ba507/option/0@c8b26a4df6dfbfa6c21e08c0a8f342a243208107b4dfcde9a5c19cd17528ed81": {
+      "source": "required-reading/9Procedurefortreatingelderly.pdf",
+      "locator": "PDF p. 3",
+      "firstSix": "חוק זה מציע הגנה לאוכלוסיה רחבה",
+      "sha256": "cd84ba930124b4a30a0d8621bab956e9bff6b22c506b3d6d01aec6615120b08a"
+    },
+    "question/mcq-37d1f2edd35d2d25f28ba507/option/1@579c5c6fdd4b5a5357950f6e59f7b04555f2881e0a8fd050b787f7a1a8d60a5d": {
+      "source": "required-reading/9Procedurefortreatingelderly.pdf",
+      "locator": "PDF p. 2",
+      "firstSix": "פרק ג בחוק הגנה על שלומו",
+      "sha256": "720d2fbe918cea6a8e58e8e60fdaa272dc68ddab4f75704e95d0978f8d118e60"
+    },
+    "question/mcq-37d1f2edd35d2d25f28ba507/option/2@141d75b668a00807531611b756663e5fa5a535d2eda63f18ec5386a0475ebaf5": {
+      "source": "required-reading/9Procedurefortreatingelderly.pdf",
+      "locator": "PDF p. 3",
+      "firstSix": "דרכי דיווח מתעורר אצל האחראי על",
+      "sha256": "595720557375c5bd13b75382efb5d5917b01798cff4306f99425b9cbd2615eea"
+    },
+    "question/mcq-37d1f2edd35d2d25f28ba507/option/2@69d0b5cb1cb6ed9b475e2b27545d9c31793a9466bb370bb4c9fb3ff2dc9c1460": {
+      "source": "required-reading/9Procedurefortreatingelderly.pdf",
+      "locator": "PDF p. 3",
+      "firstSix": "דרכי דיווח מתעורר אצל האחראי על",
+      "sha256": "595720557375c5bd13b75382efb5d5917b01798cff4306f99425b9cbd2615eea"
+    },
+    "question/mcq-37d1f2edd35d2d25f28ba507/option/3@475e7ad9926d1ca4754293797f64672977ebd5296ae55cb81d3907e6523602b7": {
+      "source": "required-reading/9Procedurefortreatingelderly.pdf",
+      "locator": "PDF p. 6",
+      "firstSix": "8.5 כאשר הפגיעה בחסר ישע היא",
+      "sha256": "69eedf47461fc8e5a6619558680345401109f4fe9618cec0f483368e58fc1ff1"
+    },
+    "question/mcq-37d1f2edd35d2d25f28ba507/option/3@5c47a83b73dbfb1f1622bda84718abd49ab3e3b2560fff78ebdf705c31742148": {
+      "source": "required-reading/9Procedurefortreatingelderly.pdf",
+      "locator": "PDF p. 2",
+      "firstSix": "1.2 חוק העונשין התשמ ט 1989",
+      "sha256": "dde06e964707032c06cdd35b7c4a79259f986fd8ac3968d4469e57a7d4f40cf0"
+    },
+    "question/mcq-37d1f2edd35d2d25f28ba507/trap@d108e4e6d927e2ebd1c014f17b80576fd68c8b972e2ffd49bd648c2f322d0443": {
+      "source": "required-reading/9Procedurefortreatingelderly.pdf",
+      "locator": "PDF p. 2",
+      "firstSix": "פרק ג בחוק הגנה על שלומו",
+      "sha256": "720d2fbe918cea6a8e58e8e60fdaa272dc68ddab4f75704e95d0978f8d118e60"
+    },
+    "question/mcq-3c0c33108b39c507fcdbfd72/opening@294bbd076fe60aa7cd594fd34ef5e889e424d8e850e07e1a04401dda249a7afc": {
+      "source": "required-reading/9Procedurefortreatingelderly.pdf",
+      "locator": "PDF p. 8",
+      "firstSix": "קשיי שינה או שינה מוגברת שינויים",
+      "sha256": "d35c1f02757e221f0e32070d4aa33495a98af3a1ca37c2850378e6114ca51a94"
+    },
+    "question/mcq-3c0c33108b39c507fcdbfd72/opening@32640f124677d8be50de2ee5fc314b5312288434a7e6be8c30102a0fa9ebeddf": {
+      "source": "required-reading/9Procedurefortreatingelderly.pdf",
+      "locator": "PDF p. 8",
+      "firstSix": "התייחסות לזקן כאל ילד הדבקת כינויים",
+      "sha256": "a3837f85673b08b34938642b9ca85433b86bb3016ea27a61c6385de2b494800f"
+    },
+    "question/mcq-3c0c33108b39c507fcdbfd72/option/0@13370e59e63420a22167fd9c8f9cf795bbfd4c39a02535f86063bcc09e944316": {
+      "source": "required-reading/9Procedurefortreatingelderly.pdf",
+      "locator": "PDF p. 4",
+      "firstSix": "5.8 התעמרות פיזית פגיעה בגוף ע",
+      "sha256": "1c69015f487e48cf8269d257d843b5ab5a89befce0df35c01253fd43e9e20a53"
+    },
+    "question/mcq-3c0c33108b39c507fcdbfd72/option/0@b4aea6137685908eddcc9b6d50481387a4fbbcec6682ce589ab3dab9ac648874": {
+      "source": "required-reading/9Procedurefortreatingelderly.pdf",
+      "locator": "PDF p. 8",
+      "firstSix": "סימנים סימני חבלה בלתי מוסברים באיזורים",
+      "sha256": "4090d2efc497ed402fcd390a93c55d41a4265ab2e1a333d65422c0840fd4567d"
+    },
+    "question/mcq-3c0c33108b39c507fcdbfd72/option/1@0e852c61264bc9091ed5a5ecc05a88475d45f0918bfdaf8dd24281a2278b7548": {
+      "source": "required-reading/9Procedurefortreatingelderly.pdf",
+      "locator": "PDF p. 9",
+      "firstSix": "הזנחה אקטיבית מניעה מכוונת של קשרים",
+      "sha256": "5fd0238e158bd77fbb02008e758045446dba266ba58f479a614f5dafbc0efd1f"
+    },
+    "question/mcq-3c0c33108b39c507fcdbfd72/option/1@eaa4fd57e74263d52620bb730c55762751124d059247b5a68ec79333e52930ef": {
+      "source": "required-reading/9Procedurefortreatingelderly.pdf",
+      "locator": "PDF p. 9",
+      "firstSix": "הזנחה אקטיבית מניעה מכוונת של קשרים",
+      "sha256": "5fd0238e158bd77fbb02008e758045446dba266ba58f479a614f5dafbc0efd1f"
+    },
+    "question/mcq-3c0c33108b39c507fcdbfd72/option/2@0ab4c3ab7fe35ed1c5f4a5c5206cdbe100b243972e813d72e99f3b0bcb321ed8": {
+      "source": "required-reading/9Procedurefortreatingelderly.pdf",
+      "locator": "PDF p. 9",
+      "firstSix": "הזנחה פסיבית התעלמות אי אספקת צרכים",
+      "sha256": "84c70bf48fab8965fcc2eb9b9ef7168a1cba50ec70f99cfb48393e40879c4ccb"
+    },
+    "question/mcq-3c0c33108b39c507fcdbfd72/option/2@598071a559b7902290e60ea975b0467d597c9632e3347d01f68ba9ad8d40f21b": {
+      "source": "required-reading/9Procedurefortreatingelderly.pdf",
+      "locator": "PDF p. 9",
+      "firstSix": "הזנחה פסיבית התעלמות אי אספקת צרכים",
+      "sha256": "84c70bf48fab8965fcc2eb9b9ef7168a1cba50ec70f99cfb48393e40879c4ccb"
+    },
+    "question/mcq-3c0c33108b39c507fcdbfd72/option/3@60a377ddd02f33359095d4cd922bef5b0ade12fcfca77f07ecd395a3f8574783": {
+      "source": "required-reading/9Procedurefortreatingelderly.pdf",
+      "locator": "PDF p. 8",
+      "firstSix": "קשיי שינה או שינה מוגברת שינויים",
+      "sha256": "d35c1f02757e221f0e32070d4aa33495a98af3a1ca37c2850378e6114ca51a94"
+    },
+    "question/mcq-3c0c33108b39c507fcdbfd72/option/3@61970ba4a006a32fd729c2931b3ba6eff06aaea6678418560a7399b4a2ee26b5": {
+      "source": "required-reading/9Procedurefortreatingelderly.pdf",
+      "locator": "PDF p. 4",
+      "firstSix": "5.8 התעמרות פיזית פגיעה בגוף ע",
+      "sha256": "1c69015f487e48cf8269d257d843b5ab5a89befce0df35c01253fd43e9e20a53"
+    },
+    "question/mcq-3c0c33108b39c507fcdbfd72/trap@f94f4dbf3f66fa87bcde43d1528577a60234c350c6d587d5880a1cc063699825": {
+      "source": "required-reading/9Procedurefortreatingelderly.pdf",
+      "locator": "PDF p. 9",
+      "firstSix": "הזנחה אקטיבית מניעה מכוונת של קשרים",
+      "sha256": "5fd0238e158bd77fbb02008e758045446dba266ba58f479a614f5dafbc0efd1f"
+    },
+    "question/mcq-3df5cb7b6908f625553110c5/opening@92eebd2c2ff7493565024e56b3de38234769281b55a83795596004b721b7af9e": {
+      "source": "required-reading/9Procedurefortreatingelderly.pdf",
+      "locator": "PDF p. 2",
+      "firstSix": "1.2 חוק העונשין התשמ ט 1989",
+      "sha256": "dde06e964707032c06cdd35b7c4a79259f986fd8ac3968d4469e57a7d4f40cf0"
+    },
+    "question/mcq-3df5cb7b6908f625553110c5/option/0@c0fb7b9544bc0be0ea8cc44d0a4791ee42b6840cb9501c6dc6b3f24599e25e3e": {
+      "source": "required-reading/9Procedurefortreatingelderly.pdf",
+      "locator": "PDF p. 6",
+      "firstSix": "10.2 תימסר הודעה לשרותי רווחה בתאום",
+      "sha256": "67111f9bf506c51b40d8b0af6aa04d5e15d63580d92ee458ddff40b256b7a80a"
+    },
+    "question/mcq-3df5cb7b6908f625553110c5/option/0@f393d7719675c5ef4619ab85aeaabd4a5fb874e30ab8080a97d9ab012c9498e3": {
+      "source": "required-reading/9Procedurefortreatingelderly.pdf",
+      "locator": "PDF p. 6",
+      "firstSix": "10.2 תימסר הודעה לשרותי רווחה בתאום",
+      "sha256": "67111f9bf506c51b40d8b0af6aa04d5e15d63580d92ee458ddff40b256b7a80a"
+    },
+    "question/mcq-3df5cb7b6908f625553110c5/option/1@a79f516514fa661d6ef94a00f8057f0a8f6f092ae7bb7569cb01a69df06d894d": {
+      "source": "required-reading/9Procedurefortreatingelderly.pdf",
+      "locator": "PDF p. 3",
+      "firstSix": "חוק זה מציע הגנה לאוכלוסיה רחבה",
+      "sha256": "cd84ba930124b4a30a0d8621bab956e9bff6b22c506b3d6d01aec6615120b08a"
+    },
+    "question/mcq-3df5cb7b6908f625553110c5/option/1@b4f8a6b0d32ace4a98efbe4e9b014a362dd08b2c58c68fcb32eb4ba0f20c6aba": {
+      "source": "required-reading/9Procedurefortreatingelderly.pdf",
+      "locator": "PDF p. 3",
+      "firstSix": "חוק זה מציע הגנה לאוכלוסיה רחבה",
+      "sha256": "cd84ba930124b4a30a0d8621bab956e9bff6b22c506b3d6d01aec6615120b08a"
+    },
+    "question/mcq-3df5cb7b6908f625553110c5/option/2@d22e383e42a3439c8fa807f1550f6aed38a580c2b028090d04606cd87985517c": {
+      "source": "required-reading/9Procedurefortreatingelderly.pdf",
+      "locator": "PDF p. 6",
+      "firstSix": "8.5 כאשר הפגיעה בחסר ישע היא",
+      "sha256": "69eedf47461fc8e5a6619558680345401109f4fe9618cec0f483368e58fc1ff1"
+    },
+    "question/mcq-3df5cb7b6908f625553110c5/option/2@d3da4666464c279f3fe99a25b60768b4fb207debbd76b60e5d4c1ad735ec7906": {
+      "source": "required-reading/9Procedurefortreatingelderly.pdf",
+      "locator": "PDF p. 4",
+      "firstSix": "5.2 חסר ישע מי שמחמת גילו",
+      "sha256": "09fe3625d8f24a50040c740762329939f231bb9dd3cd4cef7e2c7ec6c026159c"
+    },
+    "question/mcq-3df5cb7b6908f625553110c5/option/3@7d46f9001dca3d2e89f7528653b4accaabc061a9db8a04d44baa7586aa0cd58b": {
+      "source": "required-reading/9Procedurefortreatingelderly.pdf",
+      "locator": "PDF p. 2",
+      "firstSix": "פרק ג בחוק הגנה על שלומו",
+      "sha256": "720d2fbe918cea6a8e58e8e60fdaa272dc68ddab4f75704e95d0978f8d118e60"
+    },
+    "question/mcq-3df5cb7b6908f625553110c5/option/3@7f75d6cddcf52444061a72bba0622bbdefd3b6e936085672d85b1f6597a29c47": {
+      "source": "required-reading/9Procedurefortreatingelderly.pdf",
+      "locator": "PDF p. 2",
+      "firstSix": "פרק ג בחוק הגנה על שלומו",
+      "sha256": "720d2fbe918cea6a8e58e8e60fdaa272dc68ddab4f75704e95d0978f8d118e60"
+    },
+    "question/mcq-3df5cb7b6908f625553110c5/trap@f941a5e2b2a4ddfd32881c1283801c6cc4a85bb855cb20d37530bc102348cf5a": {
+      "source": "required-reading/9Procedurefortreatingelderly.pdf",
+      "locator": "PDF p. 2",
+      "firstSix": "1.2 חוק העונשין התשמ ט 1989",
+      "sha256": "dde06e964707032c06cdd35b7c4a79259f986fd8ac3968d4469e57a7d4f40cf0"
+    },
+    "question/mcq-6efa24d560c4df1b871e045b/opening@548153279a57a8778843d6a70da70a18d34c9114a0a142b7752016029233c79d": {
+      "source": "required-reading/9Procedurefortreatingelderly.pdf",
+      "locator": "PDF p. 9",
+      "firstSix": "הזנחה אקטיבית מניעה מכוונת של קשרים",
+      "sha256": "5fd0238e158bd77fbb02008e758045446dba266ba58f479a614f5dafbc0efd1f"
+    },
+    "question/mcq-6efa24d560c4df1b871e045b/opening@d2f500564ab53d0d34055aafc1e773e5ad68e37835882115616c7bf63d7fce88": {
+      "source": "required-reading/9Procedurefortreatingelderly.pdf",
+      "locator": "PDF p. 9",
+      "firstSix": "הזנחה אקטיבית מניעה מכוונת של קשרים",
+      "sha256": "5fd0238e158bd77fbb02008e758045446dba266ba58f479a614f5dafbc0efd1f"
+    },
+    "question/mcq-6efa24d560c4df1b871e045b/option/0@092623fcb92c9a2f0cfebe21d73d02b39478423da8098da354f4316ff8d304c2": {
+      "source": "required-reading/9Procedurefortreatingelderly.pdf",
+      "locator": "PDF p. 9",
+      "firstSix": "הזנחה אקטיבית מניעה מכוונת של קשרים",
+      "sha256": "5fd0238e158bd77fbb02008e758045446dba266ba58f479a614f5dafbc0efd1f"
+    },
+    "question/mcq-6efa24d560c4df1b871e045b/option/0@f15cfa17699aa35eaeac18c831b161a89d9a12bebddd87b0b2fc2a70c0f8846a": {
+      "source": "required-reading/9Procedurefortreatingelderly.pdf",
+      "locator": "PDF p. 9",
+      "firstSix": "הזנחה אקטיבית מניעה מכוונת של קשרים",
+      "sha256": "5fd0238e158bd77fbb02008e758045446dba266ba58f479a614f5dafbc0efd1f"
+    },
+    "question/mcq-6efa24d560c4df1b871e045b/option/1@1600acc393da9d6f7ac2d2bd6c95ec0efe068f485d713da5e3f00065f1dad35d": {
+      "source": "required-reading/9Procedurefortreatingelderly.pdf",
+      "locator": "PDF p. 4",
+      "firstSix": "5.8 התעמרות פיזית פגיעה בגוף ע",
+      "sha256": "1c69015f487e48cf8269d257d843b5ab5a89befce0df35c01253fd43e9e20a53"
+    },
+    "question/mcq-6efa24d560c4df1b871e045b/option/1@2afe11752024613edbe2564f96b30ae566d2c9106b9a759db2c7973e3cae2e89": {
+      "source": "required-reading/9Procedurefortreatingelderly.pdf",
+      "locator": "PDF p. 8",
+      "firstSix": "התייחסות לזקן כאל ילד הדבקת כינויים",
+      "sha256": "a3837f85673b08b34938642b9ca85433b86bb3016ea27a61c6385de2b494800f"
+    },
+    "question/mcq-6efa24d560c4df1b871e045b/option/2@38e1d1fb683b6154fb29f5465b276016c0d9a7a59719a87c6015b3c3a4ed8274": {
+      "source": "required-reading/9Procedurefortreatingelderly.pdf",
+      "locator": "PDF p. 9",
+      "firstSix": "הזנחה פסיבית התעלמות אי אספקת צרכים",
+      "sha256": "84c70bf48fab8965fcc2eb9b9ef7168a1cba50ec70f99cfb48393e40879c4ccb"
+    },
+    "question/mcq-6efa24d560c4df1b871e045b/option/2@bcd96e9afa537b9a7ecd5369c86fc5e202883353a5bea32830c97ee16fd2eb19": {
+      "source": "required-reading/9Procedurefortreatingelderly.pdf",
+      "locator": "PDF p. 9",
+      "firstSix": "הזנחה פסיבית התעלמות אי אספקת צרכים",
+      "sha256": "84c70bf48fab8965fcc2eb9b9ef7168a1cba50ec70f99cfb48393e40879c4ccb"
+    },
+    "question/mcq-6efa24d560c4df1b871e045b/option/3@3c6377e337c7472e0cea5a97b4e972e443aa7cbfa9bea38966bbdba55dd7f6b7": {
+      "source": "required-reading/9Procedurefortreatingelderly.pdf",
+      "locator": "PDF p. 8",
+      "firstSix": "התעללות פיזית הגדרה גרימת כאב או",
+      "sha256": "5f2dfacbe868ea736669f5c340dd261081dd856a6177d66d79e781301c562e28"
+    },
+    "question/mcq-6efa24d560c4df1b871e045b/option/3@7350c670bef5ab3950cc5fd7204f897ab134d119e062639c298e8f8cd6234b48": {
+      "source": "required-reading/9Procedurefortreatingelderly.pdf",
+      "locator": "PDF p. 4",
+      "firstSix": "5.8 התעמרות פיזית פגיעה בגוף ע",
+      "sha256": "1c69015f487e48cf8269d257d843b5ab5a89befce0df35c01253fd43e9e20a53"
+    },
+    "question/mcq-6efa24d560c4df1b871e045b/trap@a738536808bc0836ff0e764cea3adc68151c7a394718545c175cd92bbfdd4cc8": {
+      "source": "required-reading/9Procedurefortreatingelderly.pdf",
+      "locator": "PDF p. 9",
+      "firstSix": "הזנחה אקטיבית מניעה מכוונת של קשרים",
+      "sha256": "5fd0238e158bd77fbb02008e758045446dba266ba58f479a614f5dafbc0efd1f"
+    },
+    "question/mcq-8789f92501af10e8280afc49/opening@fb6059500501995221c60333caa58682680c07f764247935ffac718487c78b63": {
+      "source": "required-reading/9Procedurefortreatingelderly.pdf",
+      "locator": "PDF p. 8",
+      "firstSix": "נשיכה שטפי דם שריטות שיניים שבורות",
+      "sha256": "88fe99b2d0b3524f9cd07f79adc9437f863f10ebb4a218c8162174747983893f"
+    },
+    "question/mcq-8789f92501af10e8280afc49/option/0@02efecdd9f3c75c7758234bb49dfb0a50d909daeb4a853e05e2d5cfe14e30bb5": {
+      "source": "required-reading/9Procedurefortreatingelderly.pdf",
+      "locator": "PDF p. 4",
+      "firstSix": "נספח מס 1 ב כנ ל",
+      "sha256": "aa1fff43aaa19f277e7af1e896938f68254a65fa669224923870783a3073cdcd"
+    },
+    "question/mcq-8789f92501af10e8280afc49/option/0@55e5375b7aac9098f5218f1d2490ce74cbb687085f6f923238b2084f6e3c7419": {
+      "source": "required-reading/9Procedurefortreatingelderly.pdf",
+      "locator": "PDF p. 4",
+      "firstSix": "נספח מס 1 ב כנ ל",
+      "sha256": "aa1fff43aaa19f277e7af1e896938f68254a65fa669224923870783a3073cdcd"
+    },
+    "question/mcq-8789f92501af10e8280afc49/option/1@42714d3dd00be44afb3e32055f90b0e72c1469ea353b2ab76c56d3f713ecaece": {
+      "source": "required-reading/9Procedurefortreatingelderly.pdf",
+      "locator": "PDF p. 8",
+      "firstSix": "נשיכה שטפי דם שריטות שיניים שבורות",
+      "sha256": "88fe99b2d0b3524f9cd07f79adc9437f863f10ebb4a218c8162174747983893f"
+    },
+    "question/mcq-8789f92501af10e8280afc49/option/1@e41dc0c2a012a4d2a8806621a04d9558a651e16297c92a974c827c893684a05d": {
+      "source": "required-reading/9Procedurefortreatingelderly.pdf",
+      "locator": "PDF p. 8",
+      "firstSix": "נשיכה שטפי דם שריטות שיניים שבורות",
+      "sha256": "88fe99b2d0b3524f9cd07f79adc9437f863f10ebb4a218c8162174747983893f"
+    },
+    "question/mcq-8789f92501af10e8280afc49/option/2@0d12bcc1d5b672f3b67de9d65e23e6a95743bfa71f3d356bdb44af0691d92be7": {
+      "source": "required-reading/9Procedurefortreatingelderly.pdf",
+      "locator": "PDF p. 9",
+      "firstSix": "הזנחה אקטיבית מניעה מכוונת של קשרים",
+      "sha256": "5fd0238e158bd77fbb02008e758045446dba266ba58f479a614f5dafbc0efd1f"
+    },
+    "question/mcq-8789f92501af10e8280afc49/option/2@3e5149a8c2534b8c102e5b4cac669749b16d5382af1c44359b6184688e75bdf1": {
+      "source": "required-reading/9Procedurefortreatingelderly.pdf",
+      "locator": "PDF p. 9",
+      "firstSix": "הזנחה הגדרה כשל או סירוב למלא",
+      "sha256": "374dd5a6003dfb9ddc074b7751f49cfa672d8a55d4aeef703baff8d9ccd8f897"
+    },
+    "question/mcq-8789f92501af10e8280afc49/option/3@39aea3c490b361c20a4e7747a5a59646a288b62ee6d860b3a775c29972acfa5b": {
+      "source": "required-reading/9Procedurefortreatingelderly.pdf",
+      "locator": "PDF p. 8",
+      "firstSix": "התייחסות לזקן כאל ילד הדבקת כינויים",
+      "sha256": "a3837f85673b08b34938642b9ca85433b86bb3016ea27a61c6385de2b494800f"
+    },
+    "question/mcq-8789f92501af10e8280afc49/option/3@9a54f23ad2eac2b1d69b758f7da54a1fdf1ab0510263f6a4c147a34b1b82810a": {
+      "source": "required-reading/9Procedurefortreatingelderly.pdf",
+      "locator": "PDF p. 4",
+      "firstSix": "5.8 התעמרות פיזית פגיעה בגוף ע",
+      "sha256": "1c69015f487e48cf8269d257d843b5ab5a89befce0df35c01253fd43e9e20a53"
+    },
+    "question/mcq-8789f92501af10e8280afc49/trap@d1eb1ca4df1764ebb82fccb67530a8337fc3cdfc5476c2ed8f2ebaede4c77443": {
+      "source": "required-reading/9Procedurefortreatingelderly.pdf",
+      "locator": "PDF p. 8",
+      "firstSix": "נשיכה שטפי דם שריטות שיניים שבורות",
+      "sha256": "88fe99b2d0b3524f9cd07f79adc9437f863f10ebb4a218c8162174747983893f"
+    },
+    "question/mcq-92f16c89e1580d869ecb67c6/opening@13f8767b06e21079c37f90840433a992bb7b96f65c3bd4f0f738a13f7f377961": {
+      "source": "required-reading/9Procedurefortreatingelderly.pdf",
+      "locator": "PDF p. 9",
+      "firstSix": "הזנחה פסיבית התעלמות אי אספקת צרכים",
+      "sha256": "84c70bf48fab8965fcc2eb9b9ef7168a1cba50ec70f99cfb48393e40879c4ccb"
+    },
+    "question/mcq-92f16c89e1580d869ecb67c6/opening@eb0b6275524b98bba1694c18cd856a75f0a53b65f5dc2a2083cf345be5556589": {
+      "source": "required-reading/9Procedurefortreatingelderly.pdf",
+      "locator": "PDF p. 9",
+      "firstSix": "הזנחה אקטיבית מניעה מכוונת של קשרים",
+      "sha256": "5fd0238e158bd77fbb02008e758045446dba266ba58f479a614f5dafbc0efd1f"
+    },
+    "question/mcq-92f16c89e1580d869ecb67c6/option/0@1ca4475556e23f1686d2fa931b28f70bc8bc803f638e8fc4b01627517530281c": {
+      "source": "required-reading/9Procedurefortreatingelderly.pdf",
+      "locator": "PDF p. 9",
+      "firstSix": "הזנחה אקטיבית מניעה מכוונת של קשרים",
+      "sha256": "5fd0238e158bd77fbb02008e758045446dba266ba58f479a614f5dafbc0efd1f"
+    },
+    "question/mcq-92f16c89e1580d869ecb67c6/option/0@b70d4cd82c4bc6336ad351159af8564544f8fb8fed3c1d1331666e05ea2af0d2": {
+      "source": "required-reading/9Procedurefortreatingelderly.pdf",
+      "locator": "PDF p. 9",
+      "firstSix": "הזנחה אקטיבית מניעה מכוונת של קשרים",
+      "sha256": "5fd0238e158bd77fbb02008e758045446dba266ba58f479a614f5dafbc0efd1f"
+    },
+    "question/mcq-92f16c89e1580d869ecb67c6/option/1@cee27be6d7f3c68d35574f8b7be508a10724e376b8d458e2c50284a85c937be1": {
+      "source": "required-reading/9Procedurefortreatingelderly.pdf",
+      "locator": "PDF p. 9",
+      "firstSix": "הזנחה פסיבית התעלמות אי אספקת צרכים",
+      "sha256": "84c70bf48fab8965fcc2eb9b9ef7168a1cba50ec70f99cfb48393e40879c4ccb"
+    },
+    "question/mcq-92f16c89e1580d869ecb67c6/option/1@edffcc030b4c007adf9ae95d061b610886f3b054bebd5c937ef1a7f48270b91e": {
+      "source": "required-reading/9Procedurefortreatingelderly.pdf",
+      "locator": "PDF p. 9",
+      "firstSix": "הזנחה פסיבית התעלמות אי אספקת צרכים",
+      "sha256": "84c70bf48fab8965fcc2eb9b9ef7168a1cba50ec70f99cfb48393e40879c4ccb"
+    },
+    "question/mcq-92f16c89e1580d869ecb67c6/option/2@6d95f1541f49bcade148d2fb84d18047d7ff6224eab407006a24332943c1b7fc": {
+      "source": "required-reading/9Procedurefortreatingelderly.pdf",
+      "locator": "PDF p. 4",
+      "firstSix": "5.8 התעמרות פיזית פגיעה בגוף ע",
+      "sha256": "1c69015f487e48cf8269d257d843b5ab5a89befce0df35c01253fd43e9e20a53"
+    },
+    "question/mcq-92f16c89e1580d869ecb67c6/option/2@a7df9bd2059f70021fb488739705b5d63a1cfbc4a8961ff6b08e3016701a97f2": {
+      "source": "required-reading/9Procedurefortreatingelderly.pdf",
+      "locator": "PDF p. 8",
+      "firstSix": "התייחסות לזקן כאל ילד הדבקת כינויים",
+      "sha256": "a3837f85673b08b34938642b9ca85433b86bb3016ea27a61c6385de2b494800f"
+    },
+    "question/mcq-92f16c89e1580d869ecb67c6/option/3@2f3d0821b4f8b030a36bc8437f40c9d3f4e790043da7001d57a01308a5ba8564": {
+      "source": "required-reading/9Procedurefortreatingelderly.pdf",
+      "locator": "PDF p. 4",
+      "firstSix": "5.8 התעמרות פיזית פגיעה בגוף ע",
+      "sha256": "1c69015f487e48cf8269d257d843b5ab5a89befce0df35c01253fd43e9e20a53"
+    },
+    "question/mcq-92f16c89e1580d869ecb67c6/option/3@548cb48ba12aebef915b8650a3b900816bf428fba134a709d6b3def81a848284": {
+      "source": "required-reading/9Procedurefortreatingelderly.pdf",
+      "locator": "PDF p. 8",
+      "firstSix": "סימנים סימני חבלה בלתי מוסברים באיזורים",
+      "sha256": "4090d2efc497ed402fcd390a93c55d41a4265ab2e1a333d65422c0840fd4567d"
+    },
+    "question/mcq-92f16c89e1580d869ecb67c6/trap@f6bd7e07841d17e795142d90ee85d5d9eb6cc12da5283919ac2654f0e2f0386e": {
+      "source": "required-reading/9Procedurefortreatingelderly.pdf",
+      "locator": "PDF p. 9",
+      "firstSix": "הזנחה אקטיבית מניעה מכוונת של קשרים",
+      "sha256": "5fd0238e158bd77fbb02008e758045446dba266ba58f479a614f5dafbc0efd1f"
+    },
+    "question/mcq-aeef1f41598bb8f5f7cd9e5c/opening@56ab4db04da423d47f888f99fbcbc8f91f81f5a1e47866bfd4e869ba4eba5d31": {
+      "source": "required-reading/9Procedurefortreatingelderly.pdf",
+      "locator": "PDF p. 6",
+      "firstSix": "שחרור מבית החולים 10.1 שחרור הזקן",
+      "sha256": "20ce1cbf069aa1e40cc02b00a1948a7c1162dae7cbcf347ca2f95292229e2ca2"
+    },
+    "question/mcq-aeef1f41598bb8f5f7cd9e5c/option/0@41b12b2efe412b00457de135398d657239f32243f05e4c40695c096bc9cda24f": {
+      "source": "required-reading/9Procedurefortreatingelderly.pdf",
+      "locator": "PDF p. 6",
+      "firstSix": "שחרור מבית החולים 10.1 שחרור הזקן",
+      "sha256": "20ce1cbf069aa1e40cc02b00a1948a7c1162dae7cbcf347ca2f95292229e2ca2"
+    },
+    "question/mcq-aeef1f41598bb8f5f7cd9e5c/option/0@8957efeb53c6ba4bf486080c468c9d52912bfb68b3239ee7f855892b146101ab": {
+      "source": "required-reading/9Procedurefortreatingelderly.pdf",
+      "locator": "PDF p. 6",
+      "firstSix": "שחרור מבית החולים 10.1 שחרור הזקן",
+      "sha256": "20ce1cbf069aa1e40cc02b00a1948a7c1162dae7cbcf347ca2f95292229e2ca2"
+    },
+    "question/mcq-aeef1f41598bb8f5f7cd9e5c/option/1@8739d1f7d8987076031037a9b2c68ae6933f64ac2bc1596fefa730cb1cc52829": {
+      "source": "required-reading/9Procedurefortreatingelderly.pdf",
+      "locator": "PDF p. 6",
+      "firstSix": "שחרור מבית החולים 10.1 שחרור הזקן",
+      "sha256": "20ce1cbf069aa1e40cc02b00a1948a7c1162dae7cbcf347ca2f95292229e2ca2"
+    },
+    "question/mcq-aeef1f41598bb8f5f7cd9e5c/option/1@cca5bc8a76ad35e39c7b1a82c0b118e79542c53acdfda12d6a74d7fceea37f07": {
+      "source": "required-reading/9Procedurefortreatingelderly.pdf",
+      "locator": "PDF p. 6",
+      "firstSix": "שחרור מבית החולים 10.1 שחרור הזקן",
+      "sha256": "20ce1cbf069aa1e40cc02b00a1948a7c1162dae7cbcf347ca2f95292229e2ca2"
+    },
+    "question/mcq-aeef1f41598bb8f5f7cd9e5c/option/2@678d2e2e76c6f799d60e8dd8d34eff03b6334048156847b9c49232c88c950c71": {
+      "source": "required-reading/9Procedurefortreatingelderly.pdf",
+      "locator": "PDF p. 6",
+      "firstSix": "שחרור מבית החולים 10.1 שחרור הזקן",
+      "sha256": "20ce1cbf069aa1e40cc02b00a1948a7c1162dae7cbcf347ca2f95292229e2ca2"
+    },
+    "question/mcq-aeef1f41598bb8f5f7cd9e5c/option/2@ff38bfe68948db1015a5a556f07391a792e2e9f5a9298cb7c2ecc368d4454a06": {
+      "source": "required-reading/9Procedurefortreatingelderly.pdf",
+      "locator": "PDF p. 6",
+      "firstSix": "10.2 תימסר הודעה לשרותי רווחה בתאום",
+      "sha256": "67111f9bf506c51b40d8b0af6aa04d5e15d63580d92ee458ddff40b256b7a80a"
+    },
+    "question/mcq-aeef1f41598bb8f5f7cd9e5c/option/3@2d72061ea174c6b0eccbe700bf6506d3d8966480e8f49ee2e7fb04b731958ae9": {
+      "source": "required-reading/9Procedurefortreatingelderly.pdf",
+      "locator": "PDF p. 3",
+      "firstSix": "חוק זה מציע הגנה לאוכלוסיה רחבה",
+      "sha256": "cd84ba930124b4a30a0d8621bab956e9bff6b22c506b3d6d01aec6615120b08a"
+    },
+    "question/mcq-aeef1f41598bb8f5f7cd9e5c/option/3@c94a87abe4c0846f9927d2074a2f223b392035e49d10a94adf23416b8addcae9": {
+      "source": "required-reading/9Procedurefortreatingelderly.pdf",
+      "locator": "PDF p. 3",
+      "firstSix": "חוק זה מציע הגנה לאוכלוסיה רחבה",
+      "sha256": "cd84ba930124b4a30a0d8621bab956e9bff6b22c506b3d6d01aec6615120b08a"
+    },
+    "question/mcq-aeef1f41598bb8f5f7cd9e5c/trap@c5a97148e6e42b860908673ad9e2ecff400d7c3fe2ae6ab2af5c63598af7ccf3": {
+      "source": "required-reading/9Procedurefortreatingelderly.pdf",
+      "locator": "PDF p. 6",
+      "firstSix": "שחרור מבית החולים 10.1 שחרור הזקן",
+      "sha256": "20ce1cbf069aa1e40cc02b00a1948a7c1162dae7cbcf347ca2f95292229e2ca2"
+    },
+    "question/mcq-b8332cff1974cd8dc3a6c141/opening@b54567cf1290bfe647ba85affed57fd568caa0c8897f710ac39fb6ef1666d0cb": {
+      "source": "required-reading/9Procedurefortreatingelderly.pdf",
+      "locator": "PDF p. 9",
+      "firstSix": "הזנחה אקטיבית מניעה מכוונת של קשרים",
+      "sha256": "5fd0238e158bd77fbb02008e758045446dba266ba58f479a614f5dafbc0efd1f"
+    },
+    "question/mcq-b8332cff1974cd8dc3a6c141/option/0@df5bab4a2f68c87ac4d0413d135e737d0ef62ad833b962256ad8c30ed832d2b4": {
+      "source": "required-reading/9Procedurefortreatingelderly.pdf",
+      "locator": "PDF p. 8",
+      "firstSix": "התעללות פיזית הגדרה גרימת כאב או",
+      "sha256": "5f2dfacbe868ea736669f5c340dd261081dd856a6177d66d79e781301c562e28"
+    },
+    "question/mcq-b8332cff1974cd8dc3a6c141/option/0@ff063f5a7a9b19857ade04c41d07c1b045bccf43467a0167db1908eb7c353100": {
+      "source": "required-reading/9Procedurefortreatingelderly.pdf",
+      "locator": "PDF p. 4",
+      "firstSix": "5.8 התעמרות פיזית פגיעה בגוף ע",
+      "sha256": "1c69015f487e48cf8269d257d843b5ab5a89befce0df35c01253fd43e9e20a53"
+    },
+    "question/mcq-b8332cff1974cd8dc3a6c141/option/1@33b08c5a20a21fac6b9c8bad7c36c52bd6285ad7fa0b5397900bcb46cee229be": {
+      "source": "required-reading/9Procedurefortreatingelderly.pdf",
+      "locator": "PDF p. 4",
+      "firstSix": "5.8 התעמרות פיזית פגיעה בגוף ע",
+      "sha256": "1c69015f487e48cf8269d257d843b5ab5a89befce0df35c01253fd43e9e20a53"
+    },
+    "question/mcq-b8332cff1974cd8dc3a6c141/option/1@c22df360cdef3d3d4b2391bfd02e8633bac4c3300caf9924cbc30ab0707fb2e7": {
+      "source": "required-reading/9Procedurefortreatingelderly.pdf",
+      "locator": "PDF p. 4",
+      "firstSix": "נספח מס 1 ב כנ ל",
+      "sha256": "aa1fff43aaa19f277e7af1e896938f68254a65fa669224923870783a3073cdcd"
+    },
+    "question/mcq-b8332cff1974cd8dc3a6c141/option/2@0b9e6482de3d7f423082092556889ecf1e40fd7675cd6a3c9cc82ba86984242e": {
+      "source": "required-reading/9Procedurefortreatingelderly.pdf",
+      "locator": "PDF p. 4",
+      "firstSix": "נספח מס 1 ב כנ ל",
+      "sha256": "aa1fff43aaa19f277e7af1e896938f68254a65fa669224923870783a3073cdcd"
+    },
+    "question/mcq-b8332cff1974cd8dc3a6c141/option/2@67bc279f53ff371f108538446f11ec224b77001116be6439cba7e86799c3a77f": {
+      "source": "required-reading/9Procedurefortreatingelderly.pdf",
+      "locator": "PDF p. 4",
+      "firstSix": "נספח מס 1 ב כנ ל",
+      "sha256": "aa1fff43aaa19f277e7af1e896938f68254a65fa669224923870783a3073cdcd"
+    },
+    "question/mcq-b8332cff1974cd8dc3a6c141/option/3@10cc9102729e31c979dd35f8501baf2d33d6a987588b573bae28508389134a2f": {
+      "source": "required-reading/9Procedurefortreatingelderly.pdf",
+      "locator": "PDF p. 8",
+      "firstSix": "התייחסות לזקן כאל ילד הדבקת כינויים",
+      "sha256": "a3837f85673b08b34938642b9ca85433b86bb3016ea27a61c6385de2b494800f"
+    },
+    "question/mcq-b8332cff1974cd8dc3a6c141/option/3@57611b8a7d229f993d61f189242c9f78dc343553a7314599d74d86a3298f2449": {
+      "source": "required-reading/9Procedurefortreatingelderly.pdf",
+      "locator": "PDF p. 9",
+      "firstSix": "הזנחה אקטיבית מניעה מכוונת של קשרים",
+      "sha256": "5fd0238e158bd77fbb02008e758045446dba266ba58f479a614f5dafbc0efd1f"
+    },
+    "question/mcq-b8332cff1974cd8dc3a6c141/trap@ff73b50190e120a42e8d79bb2458ce47f57319f784d0cf738eb6a6426d157171": {
+      "source": "required-reading/9Procedurefortreatingelderly.pdf",
+      "locator": "PDF p. 9",
+      "firstSix": "הזנחה אקטיבית מניעה מכוונת של קשרים",
+      "sha256": "5fd0238e158bd77fbb02008e758045446dba266ba58f479a614f5dafbc0efd1f"
+    },
+    "question/mcq-c8b8bd78ba431224f319d57f/opening@5ff36492d622a80d8a9b38588f2d52bbe4f91332ea95e44e05836a8ed41ae89f": {
+      "source": "required-reading/9Procedurefortreatingelderly.pdf",
+      "locator": "PDF p. 9",
+      "firstSix": "התעמרות המסגרת חריגה מן הנהלים הקיימים",
+      "sha256": "0613398fc0328230df0fe1cc83e047c5fe64cfd2483fd3e1403196ef9404e4ef"
+    },
+    "question/mcq-c8b8bd78ba431224f319d57f/opening@c8dadcfb3561f18672de1072ee8347d3d1be1709d1863a7260bf6cdc0ff401e7": {
+      "source": "required-reading/9Procedurefortreatingelderly.pdf",
+      "locator": "PDF p. 9",
+      "firstSix": "התעמרות המסגרת חריגה מן הנהלים הקיימים",
+      "sha256": "0613398fc0328230df0fe1cc83e047c5fe64cfd2483fd3e1403196ef9404e4ef"
+    },
+    "question/mcq-c8b8bd78ba431224f319d57f/option/0@86c27b8172ddb1b01dd8b7f7a67407c8738f6b42619690a1bea8ed1ac405fbcf": {
+      "source": "required-reading/9Procedurefortreatingelderly.pdf",
+      "locator": "PDF p. 8",
+      "firstSix": "התייחסות לזקן כאל ילד הדבקת כינויים",
+      "sha256": "a3837f85673b08b34938642b9ca85433b86bb3016ea27a61c6385de2b494800f"
+    },
+    "question/mcq-c8b8bd78ba431224f319d57f/option/0@f6edba2eeb42dc21746d62b6e0989cf1c1f6b5feff1bd38289a324affd0b3ab6": {
+      "source": "required-reading/9Procedurefortreatingelderly.pdf",
+      "locator": "PDF p. 8",
+      "firstSix": "סירוב לדבר ולשתף פעולה",
+      "sha256": "238791c52d8e3d2695aacd8f1e3bcfe1b706c0bc89677e12d79076df2e99fe77"
+    },
+    "question/mcq-c8b8bd78ba431224f319d57f/option/1@9ea1cc9ed505c19248389a4cd4026774c6a797c43d8a1ca614b94add86c5a829": {
+      "source": "required-reading/9Procedurefortreatingelderly.pdf",
+      "locator": "PDF p. 9",
+      "firstSix": "סימנים תנועות חריגות בחשבון הבנק ובמידע",
+      "sha256": "ab6b3673d8fa6ce71e81f7bb43f9c4dec6535ce41d4518230508d22180a389dd"
+    },
+    "question/mcq-c8b8bd78ba431224f319d57f/option/1@d156725f25b49f86bb4af065732eb9421a26770043ff35fbe3d4857896b17ef8": {
+      "source": "required-reading/9Procedurefortreatingelderly.pdf",
+      "locator": "PDF p. 4",
+      "firstSix": "נספח מס 1 ב כנ ל",
+      "sha256": "aa1fff43aaa19f277e7af1e896938f68254a65fa669224923870783a3073cdcd"
+    },
+    "question/mcq-c8b8bd78ba431224f319d57f/option/2@8626cd45b64e155ac6a362bdfebe21c8a2874c9364dad4e42be6ac9a53b89a95": {
+      "source": "required-reading/9Procedurefortreatingelderly.pdf",
+      "locator": "PDF p. 9",
+      "firstSix": "התעמרות המסגרת חריגה מן הנהלים הקיימים",
+      "sha256": "0613398fc0328230df0fe1cc83e047c5fe64cfd2483fd3e1403196ef9404e4ef"
+    },
+    "question/mcq-c8b8bd78ba431224f319d57f/option/2@aeeb0492108189d9114a669b9cb4a81867f835468dfc8badf41c653427b99c80": {
+      "source": "required-reading/9Procedurefortreatingelderly.pdf",
+      "locator": "PDF p. 9",
+      "firstSix": "התעמרות המסגרת חריגה מן הנהלים הקיימים",
+      "sha256": "0613398fc0328230df0fe1cc83e047c5fe64cfd2483fd3e1403196ef9404e4ef"
+    },
+    "question/mcq-c8b8bd78ba431224f319d57f/option/3@6873204a6786d3aa3a17a1b3d6a4f6152c5a6da26030c8dbf119f9ed0ba06c6b": {
+      "source": "required-reading/9Procedurefortreatingelderly.pdf",
+      "locator": "PDF p. 9",
+      "firstSix": "הזנחה פסיבית התעלמות אי אספקת צרכים",
+      "sha256": "84c70bf48fab8965fcc2eb9b9ef7168a1cba50ec70f99cfb48393e40879c4ccb"
+    },
+    "question/mcq-c8b8bd78ba431224f319d57f/option/3@714ef9f247a62a6cc533716f00ea6960100a0e4732bf94f9617254f52304d2fc": {
+      "source": "required-reading/9Procedurefortreatingelderly.pdf",
+      "locator": "PDF p. 9",
+      "firstSix": "הזנחה פסיבית התעלמות אי אספקת צרכים",
+      "sha256": "84c70bf48fab8965fcc2eb9b9ef7168a1cba50ec70f99cfb48393e40879c4ccb"
+    },
+    "question/mcq-c8b8bd78ba431224f319d57f/trap@3d37e42478b84639b039cceeb57f94a755ee47ac94b4ae0c87b7ff1d3f8e0417": {
+      "source": "required-reading/9Procedurefortreatingelderly.pdf",
+      "locator": "PDF p. 9",
+      "firstSix": "התעמרות המסגרת חריגה מן הנהלים הקיימים",
+      "sha256": "0613398fc0328230df0fe1cc83e047c5fe64cfd2483fd3e1403196ef9404e4ef"
     }
   },
   "corrections": {
