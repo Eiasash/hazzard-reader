@@ -2,6 +2,13 @@
   "schema": 1,
   "releases": [
     {
+      "version": "v827",
+      "date": "2026-12-16",
+      "changes": [
+        "158 new practice questions on internal medicine topics from Harrison, kidney and acid-base disorders, liver disease and headache join the bank after a check against the question standard."
+      ]
+    },
+    {
       "version": "v826",
       "date": "2026-12-16",
       "changes": [
