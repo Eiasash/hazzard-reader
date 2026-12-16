@@ -49161,42 +49161,6 @@
       "sha256": "62717b346ebe6597ef89d84e24aa07f3c63e0dfab0314dad35a702dd7ec82fc8",
       "source": "Harrison 22e"
     },
-    "question/mcq-0689d2ccd8efb6a3add776e0/opening@a3455893375ff62fb45e74471d91b70d3bd153b6161e25472273c1d85cf0f7ba": {
-      "firstSix": "MEMORY ATTENTION EXECUTIVE FUNCTIONS LANGUAGE VISUOSPATIAL",
-      "locator": "p. 858",
-      "sha256": "6cb18fd682d88304a697bcd8624543e6e93754b875430089d43664fa8e80ffb8",
-      "source": "Hazzard 8e"
-    },
-    "question/mcq-0689d2ccd8efb6a3add776e0/option/0@6373c04c70af94bd4094a65920829b8e35f1b701d21eb95656c9b4a40fa4da3a": {
-      "firstSix": "MEMORY ATTENTION EXECUTIVE FUNCTIONS LANGUAGE VISUOSPATIAL",
-      "locator": "p. 858",
-      "sha256": "6cb18fd682d88304a697bcd8624543e6e93754b875430089d43664fa8e80ffb8",
-      "source": "Hazzard 8e"
-    },
-    "question/mcq-0689d2ccd8efb6a3add776e0/option/1@c9b49bbd5e273d433e9a56a14929b696ba8567ec63db2e95df8d262d23ab770b": {
-      "firstSix": "MEMORY ATTENTION EXECUTIVE FUNCTIONS LANGUAGE VISUOSPATIAL",
-      "locator": "p. 858",
-      "sha256": "6cb18fd682d88304a697bcd8624543e6e93754b875430089d43664fa8e80ffb8",
-      "source": "Hazzard 8e"
-    },
-    "question/mcq-0689d2ccd8efb6a3add776e0/option/2@ab0a014dc371fbc7fdfe1d28cdc8f1b03952d09426825431a0ce9359784e41fd": {
-      "firstSix": "MEMORY ATTENTION EXECUTIVE FUNCTIONS LANGUAGE VISUOSPATIAL",
-      "locator": "p. 858",
-      "sha256": "6cb18fd682d88304a697bcd8624543e6e93754b875430089d43664fa8e80ffb8",
-      "source": "Hazzard 8e"
-    },
-    "question/mcq-0689d2ccd8efb6a3add776e0/option/3@9ca6ae27f61c0c1667298b32512733c7d376d962da045adcde704fba887b3a38": {
-      "firstSix": "MEMORY ATTENTION EXECUTIVE FUNCTIONS LANGUAGE VISUOSPATIAL",
-      "locator": "p. 858",
-      "sha256": "6cb18fd682d88304a697bcd8624543e6e93754b875430089d43664fa8e80ffb8",
-      "source": "Hazzard 8e"
-    },
-    "question/mcq-0689d2ccd8efb6a3add776e0/trap@cc8645c7afe8150114a040dcf95287719b12c958bf17fe2ac46f5e6f59178967": {
-      "firstSix": "MEMORY ATTENTION EXECUTIVE FUNCTIONS LANGUAGE VISUOSPATIAL",
-      "locator": "p. 858",
-      "sha256": "6cb18fd682d88304a697bcd8624543e6e93754b875430089d43664fa8e80ffb8",
-      "source": "Hazzard 8e"
-    },
     "question/mcq-09875ce7a5b2918984b251b9/opening@541302aae8fcc83334e906a0828225ea0571f7e2016290145979c9e6e9abd59e": {
       "firstSix": "Shorr et al proposed a scale",
       "locator": "p. 1683",
@@ -50179,42 +50143,6 @@
       "firstSix": "In general hepatitis attributed to antituberculous",
       "locator": "p. 1696",
       "sha256": "5b254068b8964d07cd75a82d91fb3b952457c13bc009e7d7a189238af4bcddd4",
-      "source": "Hazzard 8e"
-    },
-    "question/mcq-267d9e83001328d9cea1b4e3/opening@f9c622cfb5497a8c63420e64598a65b8d9212c45a6cbb413f5cce544371fcd8b": {
-      "firstSix": "However physical training appears to be",
-      "locator": "p. 849",
-      "sha256": "bae8b072afe5314c9913aae785cc6be690baf1942198e650c91990e8a04033cc",
-      "source": "Hazzard 8e"
-    },
-    "question/mcq-267d9e83001328d9cea1b4e3/option/0@b01434d8ff4db6b2c630bf30645019a2d46ceddc78085d5d59ce1541dc259cd2": {
-      "firstSix": "However physical training appears to be",
-      "locator": "p. 849",
-      "sha256": "bae8b072afe5314c9913aae785cc6be690baf1942198e650c91990e8a04033cc",
-      "source": "Hazzard 8e"
-    },
-    "question/mcq-267d9e83001328d9cea1b4e3/option/1@0e757b654a7a4e475084f68bb08f03a643ebe3f4a733679365d972fbb6ed14ed": {
-      "firstSix": "However physical training appears to be",
-      "locator": "p. 849",
-      "sha256": "bae8b072afe5314c9913aae785cc6be690baf1942198e650c91990e8a04033cc",
-      "source": "Hazzard 8e"
-    },
-    "question/mcq-267d9e83001328d9cea1b4e3/option/2@cfbfb74f318b1136986b5bf1cbbc54bb3941622df7c802a0a615cc440f521e7d": {
-      "firstSix": "However physical training appears to be",
-      "locator": "p. 849",
-      "sha256": "bae8b072afe5314c9913aae785cc6be690baf1942198e650c91990e8a04033cc",
-      "source": "Hazzard 8e"
-    },
-    "question/mcq-267d9e83001328d9cea1b4e3/option/3@609ce53add9005071f0279d25a1442043abb66ea8a2731658e488b5908d0b127": {
-      "firstSix": "When studying changes within specific cognitive",
-      "locator": "p. 849",
-      "sha256": "e330bfef66537dfb64d5ef66789f3e51b0569825410dd5fb86e383ac8e367038",
-      "source": "Hazzard 8e"
-    },
-    "question/mcq-267d9e83001328d9cea1b4e3/trap@1319f5b19c343754980d1247b48fd50d69f010cff8d295b4378330d9d81ab2f4": {
-      "firstSix": "However physical training appears to be",
-      "locator": "p. 849",
-      "sha256": "bae8b072afe5314c9913aae785cc6be690baf1942198e650c91990e8a04033cc",
       "source": "Hazzard 8e"
     },
     "question/mcq-285c7971b6051b8dfad8d054/opening@77c31364af279718c2dc8ee18c93112d12a623ec78013f2a3d8b6e9000f8b3a5": {
@@ -52642,48 +52570,6 @@
       "sha256": "2cde3799f7cfe39e8f3f8293f41736bfd1335c429a41975dd9b91b9a795bdf66",
       "source": "Hazzard 8e"
     },
-    "question/mcq-8f17dcaf82076af1d15cd089/opening@cfa6346ba238f9c27f0375b4c520b36206d03ddaf963d98f5d5394e30c518b62": {
-      "firstSix": "Patients are generally impaired on tasks",
-      "locator": "p. 867",
-      "sha256": "328c28ffe2b277135941e929bda30c36fdc9f420843aa932e35f8d2357c3be64",
-      "source": "Hazzard 8e"
-    },
-    "question/mcq-8f17dcaf82076af1d15cd089/option/0@aa88eaa58f267ada505ee10e26bd555d34c334abbb0673b07b11c7f0f749ad47": {
-      "firstSix": "In contrast to the dysnomia that",
-      "locator": "p. 856",
-      "sha256": "87ef6c7e1c5b266f645e873b825aeb2755ef6ac0c06e214a51166131311e0500",
-      "source": "Hazzard 8e"
-    },
-    "question/mcq-8f17dcaf82076af1d15cd089/option/0@b6acdb839d8934ba4db571be9c94e63dcbec218d40648687ef6aa51b3285bb8a": {
-      "firstSix": "TABLE 57-1 COGNITIVE EFFECTS OF NORMAL",
-      "locator": "p. 854",
-      "sha256": "918ea8be84cec88a5e186ff612d3506ad688a0233af23d560071518b7537eb69",
-      "source": "Hazzard 8e"
-    },
-    "question/mcq-8f17dcaf82076af1d15cd089/option/1@884c5af96984a6df5eed428eeed49839fd26dc1284b9e93e02bf99879b0789ab": {
-      "firstSix": "Patients are generally impaired on tasks",
-      "locator": "p. 867",
-      "sha256": "328c28ffe2b277135941e929bda30c36fdc9f420843aa932e35f8d2357c3be64",
-      "source": "Hazzard 8e"
-    },
-    "question/mcq-8f17dcaf82076af1d15cd089/option/2@8487b46c97be5c09dcd44d8c534d0f346cbd60c7fc324fb55513a01cbbd9787d": {
-      "firstSix": "For example patients with early AD",
-      "locator": "p. 867",
-      "sha256": "6382ab98c02e07bac02b48c1631f27e27f7a49ddaf2b6467bc5706ebfb371829",
-      "source": "Hazzard 8e"
-    },
-    "question/mcq-8f17dcaf82076af1d15cd089/option/3@4d977efee5dde7e0e5eb190fea4dd750fbb01bd4cd50eb6570bffea59598283a": {
-      "firstSix": "Syntactic processing in contrast to semantic",
-      "locator": "p. 867",
-      "sha256": "043317bcafb7024f924b4394cb15fda3f13b18a11723afe67ea93c6ed0244d3f",
-      "source": "Hazzard 8e"
-    },
-    "question/mcq-8f17dcaf82076af1d15cd089/trap@a87748e0dfe8d5a37e9e4260eb7814ab82a698d4238cec58b75cc996bd893372": {
-      "firstSix": "TABLE 57-1 COGNITIVE EFFECTS OF NORMAL",
-      "locator": "p. 854",
-      "sha256": "918ea8be84cec88a5e186ff612d3506ad688a0233af23d560071518b7537eb69",
-      "source": "Hazzard 8e"
-    },
     "question/mcq-8fcd23af176e7bcdb7c86095/opening@27ed16dad631ba57d3181b62c71238349f6e2e35a91a37754b223cb9e0574df7": {
       "firstSix": "Older adults appear to adhere more",
       "locator": "p. 1721",
@@ -52760,54 +52646,6 @@
       "firstSix": "aInterpretation complicated by vaccination",
       "locator": "p. 1735",
       "sha256": "3b90a15d71ae553a94ca828ec6cce50c2f8727fdb1f1a3610bbb952872e6ad9a",
-      "source": "Hazzard 8e"
-    },
-    "question/mcq-93d3456b5595260525992482/opening@06efebf2b76d9d9d5e8ee08f2d5477adeba2254becf80425b1c082b23a340c08": {
-      "firstSix": "Of surviving shunt cases 5 years",
-      "locator": "p. 876",
-      "sha256": "a4714b14ce5ba07e28ce977171ae216076f319bbd46363fb5bb4cff4d24e8292",
-      "source": "Hazzard 8e"
-    },
-    "question/mcq-93d3456b5595260525992482/option/0@151f21b60fc22326a834348b5c5855df911d2205fb25e1ae9cc1e25f1ef9fa45": {
-      "firstSix": "Recently findings from a 5-year follow-up",
-      "locator": "p. 876",
-      "sha256": "ae0ac400e814376e5239f6b08c46785ffbbc0028e78c5dfc90d993fcb8f392a5",
-      "source": "Hazzard 8e"
-    },
-    "question/mcq-93d3456b5595260525992482/option/0@83aa13985109eb5359b5e3dd0151f34abb003b98b94295f072bf94a982f0d007": {
-      "firstSix": "Of surviving shunt cases 5 years",
-      "locator": "p. 876",
-      "sha256": "a4714b14ce5ba07e28ce977171ae216076f319bbd46363fb5bb4cff4d24e8292",
-      "source": "Hazzard 8e"
-    },
-    "question/mcq-93d3456b5595260525992482/option/1@4739bb02e2a0f86b3b7cb6be7a8e7c7fe1b05777a261571a5b741bd3c8c32b4a": {
-      "firstSix": "Recently findings from a 5-year follow-up",
-      "locator": "p. 876",
-      "sha256": "ae0ac400e814376e5239f6b08c46785ffbbc0028e78c5dfc90d993fcb8f392a5",
-      "source": "Hazzard 8e"
-    },
-    "question/mcq-93d3456b5595260525992482/option/2@6cd781447b90e2c797a0dcf3cc324dfe14fb10887618a245754c572845bf0087": {
-      "firstSix": "Of surviving shunt cases 5 years",
-      "locator": "p. 876",
-      "sha256": "a4714b14ce5ba07e28ce977171ae216076f319bbd46363fb5bb4cff4d24e8292",
-      "source": "Hazzard 8e"
-    },
-    "question/mcq-93d3456b5595260525992482/option/3@8341cb226f6338edd08752377863499bf667f6152631d97c32579b0e1bf60c23": {
-      "firstSix": "Of surviving shunt cases 5 years",
-      "locator": "p. 876",
-      "sha256": "a4714b14ce5ba07e28ce977171ae216076f319bbd46363fb5bb4cff4d24e8292",
-      "source": "Hazzard 8e"
-    },
-    "question/mcq-93d3456b5595260525992482/option/3@ad3830a2d51f38eb78b268643c409bb9a8734a6a945e1f2b2790c01b2696224b": {
-      "firstSix": "Recently findings from a 5-year follow-up",
-      "locator": "p. 876",
-      "sha256": "ae0ac400e814376e5239f6b08c46785ffbbc0028e78c5dfc90d993fcb8f392a5",
-      "source": "Hazzard 8e"
-    },
-    "question/mcq-93d3456b5595260525992482/trap@997ae24dcd0d6c8eaab980113ec4ddd2cdec9f683b60c19a5409fd177bba979a": {
-      "firstSix": "Recently findings from a 5-year follow-up",
-      "locator": "p. 876",
-      "sha256": "ae0ac400e814376e5239f6b08c46785ffbbc0028e78c5dfc90d993fcb8f392a5",
       "source": "Hazzard 8e"
     },
     "question/mcq-962f9a2a700574cc4be972ba/opening@c6ed4dfb17c62e994e63a800fda21edd67f9b88d75706cfe54186bbbc2b2cab7": {
@@ -54082,36 +53920,6 @@
       "sha256": "5190d289ddf045e172f6f1fe83c0a6deb0239fa2ccda02d101a0b26367672bcf",
       "source": "Hazzard 8e"
     },
-    "question/mcq-c0fb7c71c363397e743bad51/opening@f6d0e345588819b4c0b0924ca6c0766882904c71d67c63e59afd1794896259f3": {
-      "firstSix": "To satisfactorily assess a person's true",
-      "locator": "p. 867",
-      "sha256": "7d0e74c164ed0da1662399d56e5409e4c846d0c306f1e45773a986bc5accbd46",
-      "source": "Hazzard 8e"
-    },
-    "question/mcq-c0fb7c71c363397e743bad51/option/0@93c8614d6c1572946819ab566810faf008c9954c90883d7463a73f80abd53368": {
-      "firstSix": "To satisfactorily assess a person's true",
-      "locator": "p. 867",
-      "sha256": "7d0e74c164ed0da1662399d56e5409e4c846d0c306f1e45773a986bc5accbd46",
-      "source": "Hazzard 8e"
-    },
-    "question/mcq-c0fb7c71c363397e743bad51/option/1@0418c79c680e56427438e2badf28cf6f55291a351e90e739c6326e1fd8c78dcf": {
-      "firstSix": "To satisfactorily assess a person's true",
-      "locator": "p. 867",
-      "sha256": "7d0e74c164ed0da1662399d56e5409e4c846d0c306f1e45773a986bc5accbd46",
-      "source": "Hazzard 8e"
-    },
-    "question/mcq-c0fb7c71c363397e743bad51/option/2@fa9f776ea11966f73eecdf270e34b662e6587efbb5c31cce2501e7f8068f5669": {
-      "firstSix": "To satisfactorily assess a person's true",
-      "locator": "p. 867",
-      "sha256": "7d0e74c164ed0da1662399d56e5409e4c846d0c306f1e45773a986bc5accbd46",
-      "source": "Hazzard 8e"
-    },
-    "question/mcq-c0fb7c71c363397e743bad51/trap@cdb091855e3069003816f9d78f0cc579fc9bcce9d44df10f9b421133149487f0": {
-      "firstSix": "To satisfactorily assess a person's true",
-      "locator": "p. 867",
-      "sha256": "7d0e74c164ed0da1662399d56e5409e4c846d0c306f1e45773a986bc5accbd46",
-      "source": "Hazzard 8e"
-    },
     "question/mcq-c1ae3a28da534dc2156324ef/opening@737162ab5e563a3c8fc31b6d2a300324699d39864f6be05ff6f99eeeb9ef5c63": {
       "firstSix": "Finally antibiotics can only reach tissues",
       "locator": "p. 1670",
@@ -54820,42 +54628,6 @@
       "sha256": "34579559d98d06d518095337eed631cace037c3595c33a0ede12aaaf60819f63",
       "source": "Hazzard 8e"
     },
-    "question/mcq-ed0985fcb8cad6513cd0a189/opening@a6bbe820dc76edffbbf0cbd4a7d109b3304f78300aa4385e06e2f1747201d245": {
-      "firstSix": "However the prevalence of cognitive dysfunction",
-      "locator": "p. 859",
-      "sha256": "e4a477939e705f5c48bcedc0e57105aee5bbc0c4811783947afec5834e82b076",
-      "source": "Hazzard 8e"
-    },
-    "question/mcq-ed0985fcb8cad6513cd0a189/option/0@8959834bee6699e3aee2878d8d8556755300bbb39b3bbf40490dcf119aff4b11": {
-      "firstSix": "Cardiac surgery In addition to the",
-      "locator": "p. 859",
-      "sha256": "2a7b409b849d4b9a7f8cc5086dd2fe1f9bc7730459185bbb0e97b4b93bf8f629",
-      "source": "Hazzard 8e"
-    },
-    "question/mcq-ed0985fcb8cad6513cd0a189/option/1@b7f67696ad2df96d949a53d292e17e38be6b4ec5335492f0aace98bda4ca1751": {
-      "firstSix": "However the prevalence of cognitive dysfunction",
-      "locator": "p. 859",
-      "sha256": "e4a477939e705f5c48bcedc0e57105aee5bbc0c4811783947afec5834e82b076",
-      "source": "Hazzard 8e"
-    },
-    "question/mcq-ed0985fcb8cad6513cd0a189/option/2@356015558b228b3924b13db8caa24e0c81cf03fb0d5649eb10a78b84806531d6": {
-      "firstSix": "A wide range of cognitive deficits",
-      "locator": "p. 859",
-      "sha256": "49c7a78429de7aee31687a7132981883d1d836c65a5b4251515858d2717e84a3",
-      "source": "Hazzard 8e"
-    },
-    "question/mcq-ed0985fcb8cad6513cd0a189/option/3@5c27581d15f5f113594ae33e7d4201c23add81738b033e111b97da540f5af72a": {
-      "firstSix": "However the prevalence of cognitive dysfunction",
-      "locator": "p. 859",
-      "sha256": "e4a477939e705f5c48bcedc0e57105aee5bbc0c4811783947afec5834e82b076",
-      "source": "Hazzard 8e"
-    },
-    "question/mcq-ed0985fcb8cad6513cd0a189/trap@f62a2fa0f7d8a6a4b7755763668833e22469486f0953c33772fd75507809004d": {
-      "firstSix": "Cardiac surgery In addition to the",
-      "locator": "p. 859",
-      "sha256": "2a7b409b849d4b9a7f8cc5086dd2fe1f9bc7730459185bbb0e97b4b93bf8f629",
-      "source": "Hazzard 8e"
-    },
     "question/mcq-eec33179ae088ec1b9105a86/opening@f94a5b471d4112515b85118a3c757aca7f9eb6706b61cbfb7466c6aa4549f153": {
       "firstSix": "Cefepime IV 2 g/8 h 30",
       "locator": "p. 1689",
@@ -55388,18 +55160,6 @@
       "firstSix": "English 1 6-month ED returns Readmission",
       "locator": "p. 217",
       "sha256": "37d73bdc789498ec65070f7ee369e04b71ad6910dc4f1f469bfc30c542f4d68b",
-      "source": "Hazzard 8e"
-    },
-    "question/mcq-c0fb7c71c363397e743bad51/option/3@676eecc4199af0417ff1e3541a44762a483fae4e34e33538e06590781361fe86": {
-      "firstSix": "In order to adequately evaluate short-term",
-      "locator": "p. 867",
-      "sha256": "419f220868019c9f8e87dd9ab180af59f2114081aa552d893cf0aa5391c9279b",
-      "source": "Hazzard 8e"
-    },
-    "question/mcq-c0fb7c71c363397e743bad51/option/3@2f768c989f0691dd96dd4caf2424f764ac9924d5821ee273fbeeaa8064f6075c": {
-      "firstSix": "To satisfactorily assess a person's true",
-      "locator": "p. 867",
-      "sha256": "7d0e74c164ed0da1662399d56e5409e4c846d0c306f1e45773a986bc5accbd46",
       "source": "Hazzard 8e"
     },
     "study/50s/sentence/4dd1010a1582b3f852c4@4dd1010a1582b3f852c499d2e307f8f430d14c99e245cff56a0d733c299af4dc": {
@@ -57075,42 +56835,6 @@
       "locator": "PDF p. 55",
       "sha256": "5dd0e877dea30a4b67d0485afcd21850d2269f82906821930fbe32d0cd1b1a8f",
       "source": "exam-cited/Dementia - Lancet Commission 2024 (NEWEST).pdf"
-    },
-    "question/mcq-ad16a3799a05e3bbe47db7ca/opening@395020c72a8b418d2c916a94906e8d1108224320470ede05a6a3c2e6350ff9db": {
-      "firstSix": "Moreover observational studies generally have not",
-      "locator": "PDF p. 4",
-      "sha256": "9d0c9fe94051e5d8bc6ecb55f5948a28e9032d41abadcf3f28004da5976eafd1",
-      "source": "articles/5_Dementia-prevention-treatment_JAMA-IM-2024_eScholarship.pdf"
-    },
-    "question/mcq-ad16a3799a05e3bbe47db7ca/option/0@75c5f6d7ced2af3eae7353080589940dc3114effae05149814889d12e93f6563": {
-      "firstSix": "Moreover observational studies generally have not",
-      "locator": "PDF p. 4",
-      "sha256": "9d0c9fe94051e5d8bc6ecb55f5948a28e9032d41abadcf3f28004da5976eafd1",
-      "source": "articles/5_Dementia-prevention-treatment_JAMA-IM-2024_eScholarship.pdf"
-    },
-    "question/mcq-ad16a3799a05e3bbe47db7ca/option/1@5b82e030def0897344f122b2f5753b3616e2f6c86eb037c029caaa3a011dda5a": {
-      "firstSix": "The use of statins to reduce",
-      "locator": "PDF p. 3",
-      "sha256": "9cdca5f31429c3fa3206a632841fbc696f0c8a1ba4bf5ce79ae675ff2e860476",
-      "source": "articles/5_Dementia-prevention-treatment_JAMA-IM-2024_eScholarship.pdf"
-    },
-    "question/mcq-ad16a3799a05e3bbe47db7ca/option/2@b5cb74757b3bd12c845247f6d6c810a229c8ccb4a46e0f09048e4ea72f876c54": {
-      "firstSix": "The use of statins to reduce",
-      "locator": "PDF p. 3",
-      "sha256": "9cdca5f31429c3fa3206a632841fbc696f0c8a1ba4bf5ce79ae675ff2e860476",
-      "source": "articles/5_Dementia-prevention-treatment_JAMA-IM-2024_eScholarship.pdf"
-    },
-    "question/mcq-ad16a3799a05e3bbe47db7ca/option/3@8eb0942abaed80089744ffd96bea1e797b94852b50ace54b05b450839217987d": {
-      "firstSix": "Moreover observational studies generally have not",
-      "locator": "PDF p. 4",
-      "sha256": "9d0c9fe94051e5d8bc6ecb55f5948a28e9032d41abadcf3f28004da5976eafd1",
-      "source": "articles/5_Dementia-prevention-treatment_JAMA-IM-2024_eScholarship.pdf"
-    },
-    "question/mcq-ad16a3799a05e3bbe47db7ca/trap@4453e17f81ac1dede69e30e82206fcb6ec4557f3e2d9d2d17b0928ce38f9c53e": {
-      "firstSix": "The use of statins to reduce",
-      "locator": "PDF p. 3",
-      "sha256": "9cdca5f31429c3fa3206a632841fbc696f0c8a1ba4bf5ce79ae675ff2e860476",
-      "source": "articles/5_Dementia-prevention-treatment_JAMA-IM-2024_eScholarship.pdf"
     },
     "question/mcq-b071358798ef4f1891b3016b/opening@381d3f03826aa6bec7fe0e2aab21a0a58ed00b9240349dea34b703bf95bbc04c": {
       "firstSix": "Time to Surgery Guidelines recommend that",
@@ -139296,6 +139020,1428 @@
       "locator": "p. 889",
       "sha256": "edb8f9f41b6c91a61ca348a4ee96ed9660fc221614c454da5d6b5072c4368207",
       "source": "Hazzard 8e"
+    },
+    "question/mcq-02b149504ce27c8218f4a7db/opening@636c727b3698c689f14b3d5796d6353e485ddf11d2d0ec121f0d295511511496": {
+      "source": "Hazzard 8e",
+      "locator": "p. 212",
+      "firstSix": "Correct Incorrect A single incorrect response",
+      "sha256": "156c71956bab727700f03ed985a1098eb5366bdce6c6a28eafbebf7a32ab3081"
+    },
+    "question/mcq-02b149504ce27c8218f4a7db/option/0@f681ca8189149d9ba01de9561d8dd6c06e0dac1f813d22b7b88d56c973e61a43": {
+      "source": "Hazzard 8e",
+      "locator": "p. 213",
+      "firstSix": "In addition whereas AMT-4 O3DY and",
+      "sha256": "64b86b3b6ef5219882e46c492838cd388e307dc650f853f1d4f7f6a08dcaa3d5"
+    },
+    "question/mcq-02b149504ce27c8218f4a7db/option/1@21b5762d3a39980b66bc4bdfb116a3d3837af2697726692dca7f58549319de9c": {
+      "source": "Hazzard 8e",
+      "locator": "p. 212",
+      "firstSix": "While eight dementia screening instruments have",
+      "sha256": "b0c71c0e23a8561f6b7fab662d38c339ed94e426af9132619fc9b199f5f2b2e5"
+    },
+    "question/mcq-02b149504ce27c8218f4a7db/option/2@c73c99a3375066ec21dab510d419693577996e31ab27a231a358b1ed24646570": {
+      "source": "Hazzard 8e",
+      "locator": "p. 212",
+      "firstSix": "Correct Incorrect A single incorrect response",
+      "sha256": "156c71956bab727700f03ed985a1098eb5366bdce6c6a28eafbebf7a32ab3081"
+    },
+    "question/mcq-02b149504ce27c8218f4a7db/option/3@ad41f88f2072d214898baacf5c2e4666a128d4586b63af4467d00d4a00911308": {
+      "source": "Hazzard 8e",
+      "locator": "p. 212",
+      "firstSix": "Correct Incorrect A single incorrect response",
+      "sha256": "156c71956bab727700f03ed985a1098eb5366bdce6c6a28eafbebf7a32ab3081"
+    },
+    "question/mcq-02b149504ce27c8218f4a7db/trap@9937f681685c2b09f4655d313d57271fa7611adf9889b70646fe51870dcbc5d2": {
+      "source": "Hazzard 8e",
+      "locator": "p. 213",
+      "firstSix": "In addition whereas AMT-4 O3DY and",
+      "sha256": "64b86b3b6ef5219882e46c492838cd388e307dc650f853f1d4f7f6a08dcaa3d5"
+    },
+    "question/mcq-0689d2ccd8efb6a3add776e0/opening@49d924e5edd16a4c315c9c42dd7786d5e8a933c42746f73ed39566d5e2796fcb": {
+      "source": "Hazzard 8e",
+      "locator": "p. 860",
+      "firstSix": "However as cognition often improves or",
+      "sha256": "b54521208cb40939e2fcdb444cfe6e388d0a8ddf49d82cc15e43e81d1111a92b"
+    },
+    "question/mcq-0689d2ccd8efb6a3add776e0/opening@f5be49d634f50ba50ef43fd5a8ed3840a7270f2f2deb281f3f7bdc2f134bc306": {
+      "source": "Hazzard 8e",
+      "locator": "p. 858",
+      "firstSix": "MEMORY ATTENTION EXECUTIVE FUNCTIONS LANGUAGE VISUOSPATIAL",
+      "sha256": "6cb18fd682d88304a697bcd8624543e6e93754b875430089d43664fa8e80ffb8"
+    },
+    "question/mcq-0689d2ccd8efb6a3add776e0/option/0@802bb4b9d53ffe18249c8365a71dc9a2fbacb1e8b7f10d26df8f6461f94b4f35": {
+      "source": "Hazzard 8e",
+      "locator": "p. 860",
+      "firstSix": "However as cognition often improves or",
+      "sha256": "b54521208cb40939e2fcdb444cfe6e388d0a8ddf49d82cc15e43e81d1111a92b"
+    },
+    "question/mcq-0689d2ccd8efb6a3add776e0/option/1@1d3fdcbfa74f7312f2ce6562242e07071d155cfcfe108066452bfbb7125e2c3a": {
+      "source": "Hazzard 8e",
+      "locator": "p. 858",
+      "firstSix": "MEMORY ATTENTION EXECUTIVE FUNCTIONS LANGUAGE VISUOSPATIAL",
+      "sha256": "6cb18fd682d88304a697bcd8624543e6e93754b875430089d43664fa8e80ffb8"
+    },
+    "question/mcq-0689d2ccd8efb6a3add776e0/option/2@6fa87ef0674f3af34e5aebe06cc1d7dcd12ce34e0f3c6fdd491c8c98f1d092c5": {
+      "source": "Hazzard 8e",
+      "locator": "p. 858",
+      "firstSix": "MEMORY ATTENTION EXECUTIVE FUNCTIONS LANGUAGE VISUOSPATIAL",
+      "sha256": "6cb18fd682d88304a697bcd8624543e6e93754b875430089d43664fa8e80ffb8"
+    },
+    "question/mcq-0689d2ccd8efb6a3add776e0/option/3@dd300c79706fa5df653261e402d8f33d7125fcec9678f4f5469854fca65b87e6": {
+      "source": "Hazzard 8e",
+      "locator": "p. 860",
+      "firstSix": "For example language may continue to",
+      "sha256": "261cc83903d60a984f8c3af38de98a851b9fd204387d972e311d058e63108d63"
+    },
+    "question/mcq-0689d2ccd8efb6a3add776e0/trap@a9b6edfe0c87a24731de803e4d4d9f10bae18098403d899055423c865d600f7e": {
+      "source": "Hazzard 8e",
+      "locator": "p. 858",
+      "firstSix": "MEMORY ATTENTION EXECUTIVE FUNCTIONS LANGUAGE VISUOSPATIAL",
+      "sha256": "6cb18fd682d88304a697bcd8624543e6e93754b875430089d43664fa8e80ffb8"
+    },
+    "question/mcq-1106311276143090e0b74e3d/opening@deb6cdf296ea6ae13317685d2ae93e6773b030a9bd97daba735713a9209671c4": {
+      "source": "Hazzard 8e",
+      "locator": "p. 211",
+      "firstSix": "No 0 Yes 4 4 or",
+      "sha256": "c88013da3b1317357d5379dfb3b4afeb9e94d582a47aa92689f7a800a548d87a"
+    },
+    "question/mcq-1106311276143090e0b74e3d/option/0@3a42ac50296c03f03fb4bde5729e941a913ee75db656f282706b826839ec3f2e": {
+      "source": "Hazzard 8e",
+      "locator": "p. 211",
+      "firstSix": "No 0 Yes 4 4 or",
+      "sha256": "c88013da3b1317357d5379dfb3b4afeb9e94d582a47aa92689f7a800a548d87a"
+    },
+    "question/mcq-1106311276143090e0b74e3d/option/1@26617330fed7e87e851e5f0c1e69d94fad1e33211c0dbedc9b4bd5a3abe8d76b": {
+      "source": "Hazzard 8e",
+      "locator": "p. 211",
+      "firstSix": "No mistakes 0 1 mistake 1",
+      "sha256": "134d1620a5fbb6aef7d382ff1049432b945bea22938ec8b95927063863ee08ad"
+    },
+    "question/mcq-1106311276143090e0b74e3d/option/1@54ae2f9d270695f39f744eb68959923824bf8ccc11fb30a61248a2d6ab350c49": {
+      "source": "Hazzard 8e",
+      "locator": "p. 211",
+      "firstSix": "No 0 Yes 4 4 or",
+      "sha256": "c88013da3b1317357d5379dfb3b4afeb9e94d582a47aa92689f7a800a548d87a"
+    },
+    "question/mcq-1106311276143090e0b74e3d/option/2@05006ba4fd2de94337c2b97eab1c214c857b74128ff03a8feff2fa7781957758": {
+      "source": "Hazzard 8e",
+      "locator": "p. 211",
+      "firstSix": "No 0 Yes 4 4 or",
+      "sha256": "c88013da3b1317357d5379dfb3b4afeb9e94d582a47aa92689f7a800a548d87a"
+    },
+    "question/mcq-1106311276143090e0b74e3d/option/3@b3639afd95346e21354eefefb740f78e9a6ef2cc3c1592ef7184ca31e120cd31": {
+      "source": "Hazzard 8e",
+      "locator": "p. 211",
+      "firstSix": "Months of the year backward Achieves",
+      "sha256": "c2b47793170b824152c36a876557122e6c9adc3d9fc727e877d571bce59496d7"
+    },
+    "question/mcq-1106311276143090e0b74e3d/trap@89a6b0dffb477331372bbb8550027a06b396fa81d63a352b5d131b7ac7c7abb6": {
+      "source": "Hazzard 8e",
+      "locator": "p. 211",
+      "firstSix": "No 0 Yes 4 4 or",
+      "sha256": "c88013da3b1317357d5379dfb3b4afeb9e94d582a47aa92689f7a800a548d87a"
+    },
+    "question/mcq-1a4eef9f2374fa3941f94eec/opening@679e299122da2bec1728369ff98d34bf21561a711cfd703da025ad9ec847c7e9": {
+      "source": "Hazzard 8e",
+      "locator": "p. 860",
+      "firstSix": "In older adults OSA may have",
+      "sha256": "4ae1c71d4a62e94a1258ef5ed6ae0b642f3ae5dec1282924ab678fa97ce8b48c"
+    },
+    "question/mcq-1a4eef9f2374fa3941f94eec/option/0@ee2fa8b5ccac45191d0f580ca00eb2e8401df0d12ca931bad614e72c31fc39a8": {
+      "source": "Hazzard 8e",
+      "locator": "p. 860",
+      "firstSix": "Interestingly the association between cognitive impairment",
+      "sha256": "2e94f9b5b6bc70678c5253328c0780a3094f29ef92d52a122bed365f071908f6"
+    },
+    "question/mcq-1a4eef9f2374fa3941f94eec/option/1@458bf6586dd809421179b3482f6e098ea15ac0185efe573c01d72d30ef3bd749": {
+      "source": "Hazzard 8e",
+      "locator": "p. 860",
+      "firstSix": "In older adults OSA may have",
+      "sha256": "4ae1c71d4a62e94a1258ef5ed6ae0b642f3ae5dec1282924ab678fa97ce8b48c"
+    },
+    "question/mcq-1a4eef9f2374fa3941f94eec/option/2@5bf3b0961c6b861f8ea3836a134ceefe9cde7cb49e52389da82efd5a89a02e67": {
+      "source": "Hazzard 8e",
+      "locator": "p. 860",
+      "firstSix": "Continuous positive airway pressure treatment may",
+      "sha256": "c07163df5f930bedb36ed1c351712a6d38d289527db355447f929b0f92dfba83"
+    },
+    "question/mcq-1a4eef9f2374fa3941f94eec/option/3@cc8a8e9d50a9d6f99525f19b56f9f4e8f9e67e6799d5aab88a88b8843b0aef41": {
+      "source": "Hazzard 8e",
+      "locator": "p. 860",
+      "firstSix": "Cognitive changes in OSA can be",
+      "sha256": "58c58e6ea5ea74efb3d80065011dfd92edb9e7cc3edb842381adda83baa645a0"
+    },
+    "question/mcq-1a4eef9f2374fa3941f94eec/trap@4179a75636db0497750fa588151a20cf6ec1d6b04da25da2d296ce0e1fc13746": {
+      "source": "Hazzard 8e",
+      "locator": "p. 860",
+      "firstSix": "Interestingly the association between cognitive impairment",
+      "sha256": "2e94f9b5b6bc70678c5253328c0780a3094f29ef92d52a122bed365f071908f6"
+    },
+    "question/mcq-1fedbad3de1497edafbdec95/opening@034e5aa8873feb8f4a500c1be3a0bb9b169bd176074c781c6e32ee7f72222fda": {
+      "source": "Hazzard 8e",
+      "locator": "p. 854",
+      "firstSix": "Thus it is important to assess",
+      "sha256": "c10537285f6cb43ef9958050f4dd85b9ed3fd47ab8f012fb20408d152abb8896"
+    },
+    "question/mcq-1fedbad3de1497edafbdec95/opening@1ae527d8b4badfa0da286ff5c70a9af185bb6589984d081a71b37f26ef64718f": {
+      "source": "Hazzard 8e",
+      "locator": "p. 854",
+      "firstSix": "Neuropsychological test performance on executive tasks",
+      "sha256": "7285ff8ca22ae48d5b8014c73c359d59bc8571a9d5d0c608960ef0a0a2e65bc1"
+    },
+    "question/mcq-1fedbad3de1497edafbdec95/option/0@cc715918da060bb9e0ade484647e7ca779ae87b7a83b248b2128cde4ff6e5216": {
+      "source": "Hazzard 8e",
+      "locator": "p. 854",
+      "firstSix": "In fact successful aging appears to",
+      "sha256": "778636e72cd6553be3f1aa93af71d3650e68f10a1e9ea4fad7b715dcb5b61f95"
+    },
+    "question/mcq-1fedbad3de1497edafbdec95/option/1@5199873d74867401d8b7ec70b880aac2cee473a0a5420a66ca46414faf679a62": {
+      "source": "Hazzard 8e",
+      "locator": "p. 869",
+      "firstSix": "On these types of assessments scores",
+      "sha256": "fefc7bab7647f85a0ed221ba36d331f065f937b0189f3296f488c3c72636eae2"
+    },
+    "question/mcq-1fedbad3de1497edafbdec95/option/2@1e65a47b64aafd6b7dc4422a93ab1eccb42e6663c1a4dcf1b52cefd3ba63d1e0": {
+      "source": "Hazzard 8e",
+      "locator": "p. 869",
+      "firstSix": "However these criteria are not yet",
+      "sha256": "fb0abcdf4183ec44ce486e499920050e8fa5c77b7dec2fbfc8e007e3940113e1"
+    },
+    "question/mcq-1fedbad3de1497edafbdec95/option/3@2c4fea5f4d538755634361e06093187f05ec5df1f1a05d3256cefc44d989d955": {
+      "source": "Hazzard 8e",
+      "locator": "p. 854",
+      "firstSix": "Alternatively many have suggested that a",
+      "sha256": "66e07ab3489ff5d35368044fb59826e2cd20a6da706ef755ec58aca21d5aff68"
+    },
+    "question/mcq-1fedbad3de1497edafbdec95/trap@58426fe4c1e13fc771a21054ccd381b8f6fa8a79cf4195b81c688336764bac82": {
+      "source": "Hazzard 8e",
+      "locator": "p. 854",
+      "firstSix": "Neuropsychological test performance on executive tasks",
+      "sha256": "7285ff8ca22ae48d5b8014c73c359d59bc8571a9d5d0c608960ef0a0a2e65bc1"
+    },
+    "question/mcq-267d9e83001328d9cea1b4e3/opening@8d92c12f2a2a6f44972feb28a77f725fa768026ca0687eb456bc20e457507719": {
+      "source": "Hazzard 8e",
+      "locator": "p. 849",
+      "firstSix": "However physical training appears to be",
+      "sha256": "bae8b072afe5314c9913aae785cc6be690baf1942198e650c91990e8a04033cc"
+    },
+    "question/mcq-267d9e83001328d9cea1b4e3/option/0@ed199f290e62b471a1b58dd1f0c916238bf401fd57403b847c2d94c8b34e3774": {
+      "source": "Hazzard 8e",
+      "locator": "p. 849",
+      "firstSix": "However physical training appears to be",
+      "sha256": "bae8b072afe5314c9913aae785cc6be690baf1942198e650c91990e8a04033cc"
+    },
+    "question/mcq-267d9e83001328d9cea1b4e3/option/1@102c5ee468f2fcb5a3959861d39e31627f7a7bf97b808c38a2acc62648bfc9bb": {
+      "source": "Hazzard 8e",
+      "locator": "p. 849",
+      "firstSix": "However the effects of such antioxidants",
+      "sha256": "c7c7b6879719804d1404fdd17e678c2800e4e23f05f484ee9b41db816cc2bd52"
+    },
+    "question/mcq-267d9e83001328d9cea1b4e3/option/2@65feeb0ae14b204e0e454bb8decfef711d8f14ff58d69e633af0cc1647925c1f": {
+      "source": "Hazzard 8e",
+      "locator": "p. 849",
+      "firstSix": "However physical training appears to be",
+      "sha256": "bae8b072afe5314c9913aae785cc6be690baf1942198e650c91990e8a04033cc"
+    },
+    "question/mcq-267d9e83001328d9cea1b4e3/option/3@05610637db835cc79fbe1934ea217c3bcac7687f130964ecab5c0b0952445b8e": {
+      "source": "Hazzard 8e",
+      "locator": "p. 849",
+      "firstSix": "However physical training appears to be",
+      "sha256": "bae8b072afe5314c9913aae785cc6be690baf1942198e650c91990e8a04033cc"
+    },
+    "question/mcq-267d9e83001328d9cea1b4e3/trap@3db0ce931456c0741dfb1176c7f888a89b90a2ff35f8cb5d6d6d9c34353f33f9": {
+      "source": "Hazzard 8e",
+      "locator": "p. 849",
+      "firstSix": "However physical training appears to be",
+      "sha256": "bae8b072afe5314c9913aae785cc6be690baf1942198e650c91990e8a04033cc"
+    },
+    "question/mcq-26e987c8c112a6aed081ad07/opening@0eed754ef6fce0757e2f85225f2fc8a203be35cc2790269fcff4ecd4111e2c7b": {
+      "source": "Hazzard 8e",
+      "locator": "p. 855",
+      "firstSix": "Although patients recall less information at",
+      "sha256": "b6fb35be1ca83871b0f2833cd7eee3747ed4c0fcee46f6c196ae91392bd3cfdf"
+    },
+    "question/mcq-26e987c8c112a6aed081ad07/opening@1947b39dcf91e799d026cdfb47d35643b14b4ce30f30a3389272c34b6d857a20": {
+      "source": "Hazzard 8e",
+      "locator": "p. 867",
+      "firstSix": "Memory The hallmark of AD and",
+      "sha256": "7eef7deb7792b37983410889b97fc231c7aee3574827f7bfeba35d2fee3307ca"
+    },
+    "question/mcq-26e987c8c112a6aed081ad07/option/0@6961cdeb090a6fa91fc49cc00040dfd581f178102813f843192288606c94a31e": {
+      "source": "Hazzard 8e",
+      "locator": "p. 867",
+      "firstSix": "Memory The hallmark of AD and",
+      "sha256": "7eef7deb7792b37983410889b97fc231c7aee3574827f7bfeba35d2fee3307ca"
+    },
+    "question/mcq-26e987c8c112a6aed081ad07/option/1@0615c4c2d285813f77876659af822c8c06debabe7489b47b8e9ddeb7e184333f": {
+      "source": "Hazzard 8e",
+      "locator": "p. 855",
+      "firstSix": "Although patients recall less information at",
+      "sha256": "b6fb35be1ca83871b0f2833cd7eee3747ed4c0fcee46f6c196ae91392bd3cfdf"
+    },
+    "question/mcq-26e987c8c112a6aed081ad07/option/2@0258e8f9f4e143cd7e46297096d84a46c74db173980aec5b8e15a7ee6a81ed11": {
+      "source": "Hazzard 8e",
+      "locator": "p. 141",
+      "firstSix": "Patients with executive dysfunction manifest perseveration",
+      "sha256": "cf9c3fbee171bc8dbaa372175add2458b4d8bf6230e5906ea63353f739806050"
+    },
+    "question/mcq-26e987c8c112a6aed081ad07/option/3@987a2fede809744f764b8cedbf3bddfb3a5199ce0172be1635bfbb3b3ea89b0f": {
+      "source": "Hazzard 8e",
+      "locator": "p. 139",
+      "firstSix": "Prompting and clues will not aide",
+      "sha256": "9e5ddf846727166f1f68bcfd8814381e90ef6588f674cb0a69c7f5b5d861ef7b"
+    },
+    "question/mcq-26e987c8c112a6aed081ad07/trap@c3ba2ff7176620bb87311a113fc1b88cae3a8e3c8c78d23e9c79525a53f53b16": {
+      "source": "Hazzard 8e",
+      "locator": "p. 855",
+      "firstSix": "Although patients recall less information at",
+      "sha256": "b6fb35be1ca83871b0f2833cd7eee3747ed4c0fcee46f6c196ae91392bd3cfdf"
+    },
+    "question/mcq-3000e1bbf51ce0f5cca63cd5/opening@de39be3e982c0e1f2a81cbc6d34a44aaa395e0c30869c5a61ea9e93fa714a791": {
+      "source": "Hazzard 8e",
+      "locator": "p. 139",
+      "firstSix": "A normal forward digit span is",
+      "sha256": "4d94710052767693ddc719814489f59143247c43d3e081f0d05491a8c16d4f6a"
+    },
+    "question/mcq-3000e1bbf51ce0f5cca63cd5/option/0@f7312f19a63ff395eb956a3a4de2ec073cb3cfcc89208d6a9c895a0ac02b0197": {
+      "source": "Hazzard 8e",
+      "locator": "p. 139",
+      "firstSix": "Asking the patient to remember three",
+      "sha256": "7cb28bc6c8ccd556243c001ba35ee6146a9e2b8cf4ec3bf04541e5821907e40d"
+    },
+    "question/mcq-3000e1bbf51ce0f5cca63cd5/option/1@192cbf2b17ec6a2a81c044c1bc27d702ad6587feedd59aff0767f56155935eba": {
+      "source": "Hazzard 8e",
+      "locator": "p. 139",
+      "firstSix": "A normal forward digit span is",
+      "sha256": "4d94710052767693ddc719814489f59143247c43d3e081f0d05491a8c16d4f6a"
+    },
+    "question/mcq-3000e1bbf51ce0f5cca63cd5/option/2@6f4e98058340d93837a768d6bcc295c08f457250f365476715a9e66b4407a3e7": {
+      "source": "Hazzard 8e",
+      "locator": "p. 139",
+      "firstSix": "Prompting and clues will not aide",
+      "sha256": "9e5ddf846727166f1f68bcfd8814381e90ef6588f674cb0a69c7f5b5d861ef7b"
+    },
+    "question/mcq-3000e1bbf51ce0f5cca63cd5/option/3@1b50ce97a915e4baa067b723a7dcb075e92e502410d9ad622bc41ca5a708ebb0": {
+      "source": "Hazzard 8e",
+      "locator": "p. 139",
+      "firstSix": "Distractible patients tend to lose track",
+      "sha256": "a2afcf637b7b7bf4e2ef0fe46358c896ed80737475e446429abd7fac93d4cf13"
+    },
+    "question/mcq-3000e1bbf51ce0f5cca63cd5/option/3@3246eca3a05f836397763e42bc1d74777b429f2bc90795d0fcde1881f7f92d5b": {
+      "source": "Hazzard 8e",
+      "locator": "p. 139",
+      "firstSix": "A normal forward digit span is",
+      "sha256": "4d94710052767693ddc719814489f59143247c43d3e081f0d05491a8c16d4f6a"
+    },
+    "question/mcq-3000e1bbf51ce0f5cca63cd5/trap@7f901ea3daf619e70fee7f8b3bfe579a65d1859607b1768bc7cbc7974e239948": {
+      "source": "Hazzard 8e",
+      "locator": "p. 139",
+      "firstSix": "A normal forward digit span is",
+      "sha256": "4d94710052767693ddc719814489f59143247c43d3e081f0d05491a8c16d4f6a"
+    },
+    "question/mcq-311c94117f86c61caaf32188/opening@7020409edcb4e30245fe90c06753b689313017e5251b30028c2a548f50f8863c": {
+      "source": "Hazzard 8e",
+      "locator": "p. 856",
+      "firstSix": "Therefore performance on tests of visuospatial",
+      "sha256": "9a908cf3d78a650d1eaebd1643f934d21715165baa148c0ec77b8cf3aa14fa78"
+    },
+    "question/mcq-311c94117f86c61caaf32188/opening@d4ae594531d8b80c354a83904acac98abae8b2316eb55051188ff1baf1a691cb": {
+      "source": "Hazzard 8e",
+      "locator": "p. 856",
+      "firstSix": "This body of literature suggests that",
+      "sha256": "ac6a11ee95e173e8608fe364daa35e969ab0125d17676f33d49b809b326193cb"
+    },
+    "question/mcq-311c94117f86c61caaf32188/option/0@176d19e7474c3a5f28863d5ec7191b0aa0488849a33b7e14b468266708042198": {
+      "source": "Hazzard 8e",
+      "locator": "p. 862",
+      "firstSix": "The initial cognitive symptoms may be",
+      "sha256": "ad0ce0a3ab79d1a7f75269c7d3919485b06604054520eff00872a860ae2265bf"
+    },
+    "question/mcq-311c94117f86c61caaf32188/option/1@f09a1c54abdb1ce6f4643154a0e88993f5e3ab2bfdbe3b0f92dd3a0faad88e71": {
+      "source": "Hazzard 8e",
+      "locator": "p. 868",
+      "firstSix": "The presence of constructional apraxia early",
+      "sha256": "7fb6c316a24835db6df998fa2c4c9796f57343c837c5f3de3ed98db579211d86"
+    },
+    "question/mcq-311c94117f86c61caaf32188/option/2@495a2abcee2d29b0eac415894c82043a9007887fa8fbab4a8f1890592821c936": {
+      "source": "Hazzard 8e",
+      "locator": "p. 140",
+      "firstSix": "Patients with executive dysfunction may draw",
+      "sha256": "8f16d127a866562c2eaeeb8d70165b56a68735563f78c881316cb8202a30f249"
+    },
+    "question/mcq-311c94117f86c61caaf32188/option/3@89cb1b3a3e5dd3163dd09d419b6f80aa51ca90a59cf77cd9c6950a42551e7747": {
+      "source": "Hazzard 8e",
+      "locator": "p. 856",
+      "firstSix": "For instance after controlling for processing",
+      "sha256": "96e3dd1fe7f1354df8d5f8cd671da74d1fea0907620597bd6aac1031349c8494"
+    },
+    "question/mcq-311c94117f86c61caaf32188/trap@9a12f66a8414694db1ec87183771e5c578d74f59b7c11be063804523c4242a91": {
+      "source": "Hazzard 8e",
+      "locator": "p. 856",
+      "firstSix": "For instance after controlling for processing",
+      "sha256": "96e3dd1fe7f1354df8d5f8cd671da74d1fea0907620597bd6aac1031349c8494"
+    },
+    "question/mcq-36c6ae75e01c7b34ab35e0b9/opening@18a46c58b2e7a9f3d560249b5fff3f8894109bf3ad85c1979ec2b35258f6f54c": {
+      "source": "Hazzard 8e",
+      "locator": "p. 867",
+      "firstSix": "Given the extensive variation in rate",
+      "sha256": "89dea05a65ff503a92b19e7545541003ba1e886d2176ae22a2b7659468ad5a91"
+    },
+    "question/mcq-36c6ae75e01c7b34ab35e0b9/opening@35c183bcb665064ffded2a6797c135c911e32b6bdee0047fb6bde1e332c71bab": {
+      "source": "Hazzard 8e",
+      "locator": "p. 867",
+      "firstSix": "Given the extensive variation in rate",
+      "sha256": "89dea05a65ff503a92b19e7545541003ba1e886d2176ae22a2b7659468ad5a91"
+    },
+    "question/mcq-36c6ae75e01c7b34ab35e0b9/option/0@2d3b42237808ae45a8956677cbdca1df35462a468a31e3167af4e6989b384764": {
+      "source": "Hazzard 8e",
+      "locator": "p. 867",
+      "firstSix": "Given the extensive variation in rate",
+      "sha256": "89dea05a65ff503a92b19e7545541003ba1e886d2176ae22a2b7659468ad5a91"
+    },
+    "question/mcq-36c6ae75e01c7b34ab35e0b9/option/1@ac55066bb823c7f80a3836285c0b586d814e1f0f5efd673de4c0a8c9efea43cd": {
+      "source": "Hazzard 8e",
+      "locator": "p. 862",
+      "firstSix": "Currently cerebrospinal fluid CSF β-amyloid and",
+      "sha256": "791e61f6e74f776267ed5452502f39f485f5e15f274af7bc007c168a0def70cc"
+    },
+    "question/mcq-36c6ae75e01c7b34ab35e0b9/option/2@9d4f1757a82d29c80c6ebce29e22abc866630e19b3c2b875c4f72c63dc7b5fbb": {
+      "source": "Hazzard 8e",
+      "locator": "p. 867",
+      "firstSix": "While cognitive screeners such as the",
+      "sha256": "35348cefe15f72df7884e1c29653d9820830fc410eb3fb96fff55a16a3e0707f"
+    },
+    "question/mcq-36c6ae75e01c7b34ab35e0b9/option/3@5f784774ad496b5d67a3853a32d49d1eeacda3a61f9e63c9b60b59914c8e9354": {
+      "source": "Hazzard 8e",
+      "locator": "p. 862",
+      "firstSix": "Currently in development several blood-based biomarkers",
+      "sha256": "5f041bf7d74eb18662d2bfaec65fc133ffb6862450ab9f1474967b58e03df2bd"
+    },
+    "question/mcq-36c6ae75e01c7b34ab35e0b9/trap@ee92cfc152c6ea5438fa3be49c89e0c39e79cd821d402256969dc5afb47afb9e": {
+      "source": "Hazzard 8e",
+      "locator": "p. 867",
+      "firstSix": "While cognitive screeners such as the",
+      "sha256": "35348cefe15f72df7884e1c29653d9820830fc410eb3fb96fff55a16a3e0707f"
+    },
+    "question/mcq-6c7845ea73ff2d69476b28cb/opening@9f9fdfd6fbf0f41346c14bfd251691cbb437fcd2c9ddfadd89b5ddb41d2b301d": {
+      "source": "Hazzard 8e",
+      "locator": "p. 859",
+      "firstSix": "Complex attentional impairment is most common",
+      "sha256": "0ad77ae989c205e1825a3b2b41c8a6aaf52d320f82f3fec95d0e5795128dbd11"
+    },
+    "question/mcq-6c7845ea73ff2d69476b28cb/opening@d979766726ca0074d3152623385b9752080e56f4a4625abf4740df061544ba73": {
+      "source": "Hazzard 8e",
+      "locator": "p. 860",
+      "firstSix": "Notably successful treatment of T2DM has",
+      "sha256": "6793d6539056f154f6aff5612ea9ae72e88168de3daf9a499f6540a893e5486b"
+    },
+    "question/mcq-6c7845ea73ff2d69476b28cb/option/0@26d1ddec820eaab1859c1092a0a8cc47f274d2c8a33650a2f85b68c70017eb53": {
+      "source": "Hazzard 8e",
+      "locator": "p. 859",
+      "firstSix": "Verbal memory deficits typically affect the",
+      "sha256": "fc1b52e61291f7aa86f0f242896851ec971a6f495439d50576b5e4b5a76f9968"
+    },
+    "question/mcq-6c7845ea73ff2d69476b28cb/option/1@20f71c9b72f82aa76084f251c463fdfaeef85dfe3b38ac5c4eb5500cf49c2992": {
+      "source": "Hazzard 8e",
+      "locator": "p. 859",
+      "firstSix": "Complex attentional impairment is most common",
+      "sha256": "0ad77ae989c205e1825a3b2b41c8a6aaf52d320f82f3fec95d0e5795128dbd11"
+    },
+    "question/mcq-6c7845ea73ff2d69476b28cb/option/2@f89e26a9355a272a4f73598a02958ae009c459062a0e0aa20c27af7e45b390d3": {
+      "source": "Hazzard 8e",
+      "locator": "p. 860",
+      "firstSix": "Recent work also suggests that insulin",
+      "sha256": "fed3fe4c3df3a5cdadb3e63fcddef013acdacc1e925ccc096e7718c840915feb"
+    },
+    "question/mcq-6c7845ea73ff2d69476b28cb/option/3@35d6ee48eaeae56e4583f655f9c70bd646a555982448ed4ca93a10d3c9446ca0": {
+      "source": "Hazzard 8e",
+      "locator": "p. 860",
+      "firstSix": "Notably successful treatment of T2DM has",
+      "sha256": "6793d6539056f154f6aff5612ea9ae72e88168de3daf9a499f6540a893e5486b"
+    },
+    "question/mcq-6c7845ea73ff2d69476b28cb/trap@0988fd0a727434061a82479f2c7eb1a851ee834f64fe3ed41133418b781e9066": {
+      "source": "Hazzard 8e",
+      "locator": "p. 860",
+      "firstSix": "Recent work also suggests that insulin",
+      "sha256": "fed3fe4c3df3a5cdadb3e63fcddef013acdacc1e925ccc096e7718c840915feb"
+    },
+    "question/mcq-77963c6c887177aa8d25d331/opening@16de6dc6c911fdbf6bb19a6436a591432eed62907aa93ebc9b8162e157a03b45": {
+      "source": "Hazzard 8e",
+      "locator": "p. 861",
+      "firstSix": "Depressive symptoms may thus represent a",
+      "sha256": "c3fe6d0ffa6230c563ff165c6f844b65f4d5633bfb1b229db4f2e390f8cc468d"
+    },
+    "question/mcq-77963c6c887177aa8d25d331/opening@84e0a7ffe6f80822878dd483f33dccbad2235ff6dc8051bb6d642ec645aa9b6f": {
+      "source": "Hazzard 8e",
+      "locator": "p. 861",
+      "firstSix": "For example major depressive disorder is",
+      "sha256": "a14bb2864e8488643a2305fe8cfb77df68a24bdfb313f089e1477e62acc2ffba"
+    },
+    "question/mcq-77963c6c887177aa8d25d331/option/0@406bd52c33770dea42ca6c3addf34bd9e6515ad51fbd8074038bb4d06712d1f8": {
+      "source": "articles/5_Dementia-prevention-treatment_JAMA-IM-2024_eScholarship.pdf",
+      "locator": "PDF p. 4",
+      "firstSix": "Moreover observational studies generally have not",
+      "sha256": "9d0c9fe94051e5d8bc6ecb55f5948a28e9032d41abadcf3f28004da5976eafd1"
+    },
+    "question/mcq-77963c6c887177aa8d25d331/option/1@4f53d3ce281acc76ebb6225a82dbf3a302ae98233b6e663145125972e043bba2": {
+      "source": "Hazzard 8e",
+      "locator": "p. 861",
+      "firstSix": "Continued monitoring of the cognitive status",
+      "sha256": "808d48e9140e46e01087d8dac0e347e813126b691c5e32100ca6728ab89a13fb"
+    },
+    "question/mcq-77963c6c887177aa8d25d331/option/2@f69e6a0fb307b369ac7d6afe4355dce4514cc65c5436b681e49df19b9dca5c1e": {
+      "source": "Hazzard 8e",
+      "locator": "p. 861",
+      "firstSix": "For example major depressive disorder is",
+      "sha256": "a14bb2864e8488643a2305fe8cfb77df68a24bdfb313f089e1477e62acc2ffba"
+    },
+    "question/mcq-77963c6c887177aa8d25d331/option/3@7d897d2686f22faa85fae03c3e8968d30299516b37c137c4223a38256ca3659b": {
+      "source": "Hazzard 8e",
+      "locator": "p. 861",
+      "firstSix": "Late-onset depression is also an independent",
+      "sha256": "df3cf2fe2aa9af5d01690b32c051f4eb25a70003828cc566bf29977aa63e7201"
+    },
+    "question/mcq-77963c6c887177aa8d25d331/trap@5201cb7bfef28c28a448772d69f287c90bd35f8478ef5e74971db59fce6d3cbb": {
+      "source": "Hazzard 8e",
+      "locator": "p. 861",
+      "firstSix": "For example major depressive disorder is",
+      "sha256": "a14bb2864e8488643a2305fe8cfb77df68a24bdfb313f089e1477e62acc2ffba"
+    },
+    "question/mcq-86c1510d1129896f985e1da2/opening@2c21f457caab96181d4249d689ca1a726389f4b379c1c83975e721d90bec4cb7": {
+      "source": "Hazzard 8e",
+      "locator": "p. 213",
+      "firstSix": "In addition whereas AMT-4 O3DY and",
+      "sha256": "64b86b3b6ef5219882e46c492838cd388e307dc650f853f1d4f7f6a08dcaa3d5"
+    },
+    "question/mcq-86c1510d1129896f985e1da2/opening@a6d7e017c2138028349a70f27282a6bcd26ddc5c6d0be57631555bd9eff9ee00": {
+      "source": "Hazzard 8e",
+      "locator": "p. 213",
+      "firstSix": "In addition whereas AMT-4 O3DY and",
+      "sha256": "64b86b3b6ef5219882e46c492838cd388e307dc650f853f1d4f7f6a08dcaa3d5"
+    },
+    "question/mcq-86c1510d1129896f985e1da2/option/0@75f15afe5b958269fceda3fd01c81d800272efa9922fb6d6d1a28015d068a0f2": {
+      "source": "Hazzard 8e",
+      "locator": "p. 213",
+      "firstSix": "In addition whereas AMT-4 O3DY and",
+      "sha256": "64b86b3b6ef5219882e46c492838cd388e307dc650f853f1d4f7f6a08dcaa3d5"
+    },
+    "question/mcq-86c1510d1129896f985e1da2/option/1@c1749968be7579e5701835357f43bbeeff59de2168533bc338e3f73625f24b9c": {
+      "source": "Hazzard 8e",
+      "locator": "p. 210",
+      "firstSix": "Delirium screening instruments in the emergency",
+      "sha256": "946bc649aa99521356074e3045bcab062d7126284f0e76f2f3e8182a03bdbc66"
+    },
+    "question/mcq-86c1510d1129896f985e1da2/option/2@7fe463969917e00105a0fb5b668dd536a178212a5d9b71137eee90ac8c7f1ae8": {
+      "source": "Hazzard 8e",
+      "locator": "p. 213",
+      "firstSix": "In addition whereas AMT-4 O3DY and",
+      "sha256": "64b86b3b6ef5219882e46c492838cd388e307dc650f853f1d4f7f6a08dcaa3d5"
+    },
+    "question/mcq-86c1510d1129896f985e1da2/option/3@36bf6bb5a65a2d797b4fa98988301a492d7eb7e5bc2047c68e880458908b57d8": {
+      "source": "Hazzard 8e",
+      "locator": "p. 211",
+      "firstSix": "Months of the year backward Achieves",
+      "sha256": "c2b47793170b824152c36a876557122e6c9adc3d9fc727e877d571bce59496d7"
+    },
+    "question/mcq-86c1510d1129896f985e1da2/trap@87ca35719d7b8d4dba78ae5a6500b8b2a7860a4e3965ba58c5d75214d5d4139b": {
+      "source": "Hazzard 8e",
+      "locator": "p. 213",
+      "firstSix": "In addition whereas AMT-4 O3DY and",
+      "sha256": "64b86b3b6ef5219882e46c492838cd388e307dc650f853f1d4f7f6a08dcaa3d5"
+    },
+    "question/mcq-8820a019cfbbc7e7b2f1f53a/opening@5306240af85c6475d3a00bdd4ae98dad39eea7296e32a30686de39e6996e77c1": {
+      "source": "Hazzard 8e",
+      "locator": "p. 859",
+      "firstSix": "Thus careful monitoring of blood pressure",
+      "sha256": "1553a567db960db6ada2e083ea22d219925565e7f5a45f3f131979657426bdbb"
+    },
+    "question/mcq-8820a019cfbbc7e7b2f1f53a/opening@985c015636103c4752c53bc27fc73c7c2e1d73cf41d81be7edd7d52573ca8050": {
+      "source": "Hazzard 8e",
+      "locator": "p. 859",
+      "firstSix": "In addition sudden aggressive lowering of",
+      "sha256": "d80d3caff5d7e5eb43bfaf0a8136043cdaa5dcabdf028315514ca1eba10d5f03"
+    },
+    "question/mcq-8820a019cfbbc7e7b2f1f53a/option/0@757cf541cc947a67e687e6132fa0ce0006c1c2cb4f7b00868e6d202670cea437": {
+      "source": "Hazzard 8e",
+      "locator": "p. 859",
+      "firstSix": "In addition sudden aggressive lowering of",
+      "sha256": "d80d3caff5d7e5eb43bfaf0a8136043cdaa5dcabdf028315514ca1eba10d5f03"
+    },
+    "question/mcq-8820a019cfbbc7e7b2f1f53a/option/1@84988e0ef4355a0efc457aa3c99c79999db0700bb16353e2f0b1c0948aa93898": {
+      "source": "Hazzard 8e",
+      "locator": "p. 859",
+      "firstSix": "In addition sudden aggressive lowering of",
+      "sha256": "d80d3caff5d7e5eb43bfaf0a8136043cdaa5dcabdf028315514ca1eba10d5f03"
+    },
+    "question/mcq-8820a019cfbbc7e7b2f1f53a/option/2@bf7b6eaa14c891167cb9c11405bd86e102ba281e78e0e87d762ef266fa7ee8ad": {
+      "source": "Hazzard 8e",
+      "locator": "p. 859",
+      "firstSix": "Thus hypertension has been identified as",
+      "sha256": "d85a6f926fbbde411dd5ee2c2c2dcb95c072f3875dd367d53eb4cd90f5a916b7"
+    },
+    "question/mcq-8820a019cfbbc7e7b2f1f53a/option/3@2203e6f20af94312a83842b62336deae3efc0dc147acb065397f64f0796f03cb": {
+      "source": "Hazzard 8e",
+      "locator": "p. 859",
+      "firstSix": "Uncontrolled hypertension may impact cognition and",
+      "sha256": "2532cb278be09c479ae2e8057bc2b6c0051dade95a762fe62dfb287a5737364f"
+    },
+    "question/mcq-8820a019cfbbc7e7b2f1f53a/trap@3c1ed1ce00c5dafc188f82a3e74cb0690bea87425594f63964d869efc19ab769": {
+      "source": "Hazzard 8e",
+      "locator": "p. 859",
+      "firstSix": "Thus hypertension has been identified as",
+      "sha256": "d85a6f926fbbde411dd5ee2c2c2dcb95c072f3875dd367d53eb4cd90f5a916b7"
+    },
+    "question/mcq-8f17dcaf82076af1d15cd089/opening@2febf90546b6edb424384d11ad827d8d938f96dace7fe817ed1433eb48af231d": {
+      "source": "Hazzard 8e",
+      "locator": "p. 867",
+      "firstSix": "Patients are generally impaired on tasks",
+      "sha256": "328c28ffe2b277135941e929bda30c36fdc9f420843aa932e35f8d2357c3be64"
+    },
+    "question/mcq-8f17dcaf82076af1d15cd089/opening@8285353415c21f3ccec6be057161884823da4ddb4d54f3d89e44032b9447b6cc": {
+      "source": "Hazzard 8e",
+      "locator": "p. 856",
+      "firstSix": "In contrast to the dysnomia that",
+      "sha256": "87ef6c7e1c5b266f645e873b825aeb2755ef6ac0c06e214a51166131311e0500"
+    },
+    "question/mcq-8f17dcaf82076af1d15cd089/option/0@695f67223a332e1a33635f0edd50cfb8b434fccdb91c73c4da7256e9b61e3dd5": {
+      "source": "Hazzard 8e",
+      "locator": "p. 856",
+      "firstSix": "In contrast to the dysnomia that",
+      "sha256": "87ef6c7e1c5b266f645e873b825aeb2755ef6ac0c06e214a51166131311e0500"
+    },
+    "question/mcq-8f17dcaf82076af1d15cd089/option/1@d12862c3cf817f18ce2df403b9f07fbd90fbc14c3f7f1cfd6227f4ff346f466f": {
+      "source": "Hazzard 8e",
+      "locator": "p. 867",
+      "firstSix": "For example patients with early AD",
+      "sha256": "6382ab98c02e07bac02b48c1631f27e27f7a49ddaf2b6467bc5706ebfb371829"
+    },
+    "question/mcq-8f17dcaf82076af1d15cd089/option/2@5c74d66235351e935c1f78ae7c3da83c60eee9c8dbe9154fe2b71e777e492f30": {
+      "source": "Hazzard 8e",
+      "locator": "p. 867",
+      "firstSix": "Patients are generally impaired on tasks",
+      "sha256": "328c28ffe2b277135941e929bda30c36fdc9f420843aa932e35f8d2357c3be64"
+    },
+    "question/mcq-8f17dcaf82076af1d15cd089/option/3@75d4efec0cf4ed8523db18a36764b9230b837bc2e0bab4e614e32be2c289502c": {
+      "source": "Hazzard 8e",
+      "locator": "p. 867",
+      "firstSix": "Syntactic processing in contrast to semantic",
+      "sha256": "043317bcafb7024f924b4394cb15fda3f13b18a11723afe67ea93c6ed0244d3f"
+    },
+    "question/mcq-8f17dcaf82076af1d15cd089/trap@4b0ad84754d1bb7fd07610e2fcc0adccf6ca0cf58f2c208c535e01ec360cff93": {
+      "source": "Hazzard 8e",
+      "locator": "p. 856",
+      "firstSix": "In contrast to the dysnomia that",
+      "sha256": "87ef6c7e1c5b266f645e873b825aeb2755ef6ac0c06e214a51166131311e0500"
+    },
+    "question/mcq-925ea2479f06aa84aff8245f/opening@1ab3f9d114092085f524378c2eee459cb178046e5c66812830edd01b789978a3": {
+      "source": "Hazzard 8e",
+      "locator": "p. 869",
+      "firstSix": "Further they may incorrectly identify cognitive",
+      "sha256": "4c6cbba937c0900d0fc144b31c308c37e3b023b7da31c7f867486b691f3548ee"
+    },
+    "question/mcq-925ea2479f06aa84aff8245f/opening@8508e97c6fdc5fec2c3cb07172d9ad1fd0ddb9209ad9679d1394d14400e2a1fa": {
+      "source": "Hazzard 8e",
+      "locator": "p. 867",
+      "firstSix": "Results are compared to normative data",
+      "sha256": "fe8b56b00ee738347df408ce736608a7f6808d3111b8e6f93eccd4f0f0bed4bf"
+    },
+    "question/mcq-925ea2479f06aa84aff8245f/option/0@4205a78cec5dea6799091180a30ee455c04a4797bad45a873970de60215b1dc0": {
+      "source": "Hazzard 8e",
+      "locator": "p. 868",
+      "firstSix": "Current NIA/AA criteria for MCI due",
+      "sha256": "5137a2d0342bcdb47b491553e43ef637385722f8180a4bbc11799cac59baa643"
+    },
+    "question/mcq-925ea2479f06aa84aff8245f/option/1@c0fcd8b7caa4f4a5a76a25357ad5b47361444b843bf4b19881620034a09b72da": {
+      "source": "Hazzard 8e",
+      "locator": "p. 869",
+      "firstSix": "Further they may incorrectly identify cognitive",
+      "sha256": "4c6cbba937c0900d0fc144b31c308c37e3b023b7da31c7f867486b691f3548ee"
+    },
+    "question/mcq-925ea2479f06aa84aff8245f/option/2@188cdb2bc1e2e6143b86687cc6ee35440dedd5b6638e8954c60be50d741acafe": {
+      "source": "Hazzard 8e",
+      "locator": "p. 867",
+      "firstSix": "Results are compared to normative data",
+      "sha256": "fe8b56b00ee738347df408ce736608a7f6808d3111b8e6f93eccd4f0f0bed4bf"
+    },
+    "question/mcq-925ea2479f06aa84aff8245f/option/3@1d5455fb90b6e48fdd0b718b981a584ef1240242f789a5ffd2bec606dfa3081e": {
+      "source": "Hazzard 8e",
+      "locator": "p. 869",
+      "firstSix": "Further they may incorrectly identify cognitive",
+      "sha256": "4c6cbba937c0900d0fc144b31c308c37e3b023b7da31c7f867486b691f3548ee"
+    },
+    "question/mcq-925ea2479f06aa84aff8245f/trap@81e0c439454819c28c930b7bf7b618889af95707e101a4754a033943d230515b": {
+      "source": "Hazzard 8e",
+      "locator": "p. 869",
+      "firstSix": "Further they may incorrectly identify cognitive",
+      "sha256": "4c6cbba937c0900d0fc144b31c308c37e3b023b7da31c7f867486b691f3548ee"
+    },
+    "question/mcq-93d3456b5595260525992482/opening@733f498ec193334a2ab01aa424907839a3ddf61ee2649a776f1817fc627575a2": {
+      "source": "Hazzard 8e",
+      "locator": "p. 876",
+      "firstSix": "Gait problems show the most frequent",
+      "sha256": "26e98fef5135446359d324073b2956374e3a7c6bd430170acf725c136c050caa"
+    },
+    "question/mcq-93d3456b5595260525992482/opening@9a8a11f8766aeaba9a6195c6e5891e9930c2f5e13215987ae385b5b218c8031f": {
+      "source": "Hazzard 8e",
+      "locator": "p. 876",
+      "firstSix": "Patients with the full triad of",
+      "sha256": "69e50990457dd7cc0f209167dccb717b982a747f5844081e2b275fc04867493c"
+    },
+    "question/mcq-93d3456b5595260525992482/option/0@0df5a79b6d265d1478a03d6591ef54d1684b3b518ae49c911c84ca4c721afd62": {
+      "source": "Hazzard 8e",
+      "locator": "p. 876",
+      "firstSix": "Gait problems show the most frequent",
+      "sha256": "26e98fef5135446359d324073b2956374e3a7c6bd430170acf725c136c050caa"
+    },
+    "question/mcq-93d3456b5595260525992482/option/1@f208fe449e83080367b536d8c1a0518e8b2c1dfe008f478d9153303fe877f1ca": {
+      "source": "Hazzard 8e",
+      "locator": "p. 876",
+      "firstSix": "Gait problems show the most frequent",
+      "sha256": "26e98fef5135446359d324073b2956374e3a7c6bd430170acf725c136c050caa"
+    },
+    "question/mcq-93d3456b5595260525992482/option/2@c51616bd69674ca4e2de3735f0954a15cc31595ad6f920dfc5b7a1f05f71dcde": {
+      "source": "Hazzard 8e",
+      "locator": "p. 876",
+      "firstSix": "A wide variety of success rates",
+      "sha256": "768d922507be0b0d1909a37d2889c67fc1dd4b2b461c3ca4dd37af3c468d3128"
+    },
+    "question/mcq-93d3456b5595260525992482/option/3@324d837d7ea43a64f680550221f8888bb990edc47e9381b8998a1379c533f141": {
+      "source": "Hazzard 8e",
+      "locator": "p. 876",
+      "firstSix": "Patients with the full triad of",
+      "sha256": "69e50990457dd7cc0f209167dccb717b982a747f5844081e2b275fc04867493c"
+    },
+    "question/mcq-93d3456b5595260525992482/trap@5b8ab85b34df6bed4b611ee802b0c462041d6d673add16dd013f69fe5cf3c10f": {
+      "source": "Hazzard 8e",
+      "locator": "p. 876",
+      "firstSix": "Gait problems show the most frequent",
+      "sha256": "26e98fef5135446359d324073b2956374e3a7c6bd430170acf725c136c050caa"
+    },
+    "question/mcq-94410de3b4439193da686348/opening@1e50cec2e778a3b4a974e26406606e415dd554e554429530bdb93bb9cbb2954b": {
+      "source": "Hazzard 8e",
+      "locator": "p. 140",
+      "firstSix": "Patients with executive dysfunction may draw",
+      "sha256": "8f16d127a866562c2eaeeb8d70165b56a68735563f78c881316cb8202a30f249"
+    },
+    "question/mcq-94410de3b4439193da686348/opening@d6d30dc88fad5f7e572285df71bbd54cd52330483839373852b7ff3762a514ba": {
+      "source": "Hazzard 8e",
+      "locator": "p. 140",
+      "firstSix": "Patients with executive dysfunction may draw",
+      "sha256": "8f16d127a866562c2eaeeb8d70165b56a68735563f78c881316cb8202a30f249"
+    },
+    "question/mcq-94410de3b4439193da686348/option/0@1996fdb5bb0828c138302d699948f2f0570089ef70cac024e2b3b4568abb48fb": {
+      "source": "Hazzard 8e",
+      "locator": "p. 140",
+      "firstSix": "Patients with executive dysfunction may draw",
+      "sha256": "8f16d127a866562c2eaeeb8d70165b56a68735563f78c881316cb8202a30f249"
+    },
+    "question/mcq-94410de3b4439193da686348/option/1@51d8ca5fb1d4770fcb53f25625aae66cddbb1f920062196bbd9d4b52c16b23ae": {
+      "source": "Hazzard 8e",
+      "locator": "p. 140",
+      "firstSix": "Patients with executive dysfunction may draw",
+      "sha256": "8f16d127a866562c2eaeeb8d70165b56a68735563f78c881316cb8202a30f249"
+    },
+    "question/mcq-94410de3b4439193da686348/option/2@006bf8b514e1e4d0fa98e844cef40e2eef01a87432c51618fcbeb390b37d29b9": {
+      "source": "Hazzard 8e",
+      "locator": "p. 140",
+      "firstSix": "Abnormalities include failures to reproduce the",
+      "sha256": "abe30275e65ad17307a3f16f15ae885a70f9b783b2c6583258ef47f18a0133ca"
+    },
+    "question/mcq-94410de3b4439193da686348/option/3@b7490da45781f54bea02f84dc77622f4772c43c7d7ae3ee9ff9dc39f1e10a03c": {
+      "source": "Hazzard 8e",
+      "locator": "p. 139",
+      "firstSix": "Bilateral temporal lobe atrophy and hypoperfusion",
+      "sha256": "989469a9d1bc82209f7b8fc2e77f822a033c555d78836390de931a14ec2cb93c"
+    },
+    "question/mcq-94410de3b4439193da686348/trap@b495b1aa0e238cd84907dde2f817717b5b92f74fe477278928fdc7ca4dbfd1f7": {
+      "source": "Hazzard 8e",
+      "locator": "p. 140",
+      "firstSix": "Patients with executive dysfunction may draw",
+      "sha256": "8f16d127a866562c2eaeeb8d70165b56a68735563f78c881316cb8202a30f249"
+    },
+    "question/mcq-99d5de6d8c025ce4f56d86ee/opening@6062b9aaf47ee60fff6b3b7ac5d48e9f99ca84757a7a10815a8a70ed2c77f3f6": {
+      "source": "Hazzard 8e",
+      "locator": "p. 213",
+      "firstSix": "First these screening tools are not",
+      "sha256": "6b10d45f81aad9322830d0d45e1aa16966603f76bcda01c5b8ea5122323dd31e"
+    },
+    "question/mcq-99d5de6d8c025ce4f56d86ee/opening@aaedf8c367b1e7d2e8ef1feb3bf082bb6dbbd308929187d0146726b892d5c4b0": {
+      "source": "Hazzard 8e",
+      "locator": "p. 213",
+      "firstSix": "Although reflexive hospital admission is probably",
+      "sha256": "fafb02b5fe3ace463e90f01fe7a8bcd6c5f9fab0d98905c196b35945c8e77cc1"
+    },
+    "question/mcq-99d5de6d8c025ce4f56d86ee/option/0@9ac17e302e6d68ac609e8e3397179c64481fcc4dfb093499bfdd6a1a192bf671": {
+      "source": "Hazzard 8e",
+      "locator": "p. 213",
+      "firstSix": "Although reflexive hospital admission is probably",
+      "sha256": "fafb02b5fe3ace463e90f01fe7a8bcd6c5f9fab0d98905c196b35945c8e77cc1"
+    },
+    "question/mcq-99d5de6d8c025ce4f56d86ee/option/1@0c93e8eb66e42880ff380780796521d5fdf82044245b51e2d88f4058ae1f28ab": {
+      "source": "Hazzard 8e",
+      "locator": "p. 213",
+      "firstSix": "Although reflexive hospital admission is probably",
+      "sha256": "fafb02b5fe3ace463e90f01fe7a8bcd6c5f9fab0d98905c196b35945c8e77cc1"
+    },
+    "question/mcq-99d5de6d8c025ce4f56d86ee/option/2@e124543ed603d9e39623f90bff977c5d6940b4de5b5b78764edcbc08f63cd93c": {
+      "source": "Hazzard 8e",
+      "locator": "p. 213",
+      "firstSix": "First these screening tools are not",
+      "sha256": "6b10d45f81aad9322830d0d45e1aa16966603f76bcda01c5b8ea5122323dd31e"
+    },
+    "question/mcq-99d5de6d8c025ce4f56d86ee/option/3@14eb576e500da99917302f0dd8ee7df83111e961465dd5dbdefdae84aba74039": {
+      "source": "Hazzard 8e",
+      "locator": "p. 212",
+      "firstSix": "Whether recognized or not ED patients",
+      "sha256": "9f5299ca5b2743a4192eb8239ad450ffe6bd5306c272c46b9d1492f61dac4423"
+    },
+    "question/mcq-99d5de6d8c025ce4f56d86ee/trap@70300be040dba445514853f706b49a4968a5342a1625f9828d2b89e3c9251bf2": {
+      "source": "Hazzard 8e",
+      "locator": "p. 213",
+      "firstSix": "Although reflexive hospital admission is probably",
+      "sha256": "fafb02b5fe3ace463e90f01fe7a8bcd6c5f9fab0d98905c196b35945c8e77cc1"
+    },
+    "question/mcq-a3b99f2c60aa93890711b772/opening@1bc1a7ab482d7aaaf38ba6e28f11a2779f2bb8d827593784e1ca72025f82eaf5": {
+      "source": "Hazzard 8e",
+      "locator": "p. 860",
+      "firstSix": "The decrease in arterial oxygen partial",
+      "sha256": "70ce6026b1c50e366ddf926f7f3d0161fdd8e5a57e84de2e3235d21b00be7015"
+    },
+    "question/mcq-a3b99f2c60aa93890711b772/opening@4cfc7d82d969d8fdde91ec4580180a8aecef2815df8d9067b886d0d497e999ee": {
+      "source": "Hazzard 8e",
+      "locator": "p. 860",
+      "firstSix": "These changes in cognition appear to",
+      "sha256": "70b6e086b290d3247807fd22c75356e2a56beb21d9c69dfd41a944a4b5f6ffd3"
+    },
+    "question/mcq-a3b99f2c60aa93890711b772/option/0@c6279d97fd27815fcc6fec972ec7e838afd1021f69e9affe26ca0d2d9db28d0d": {
+      "source": "Hazzard 8e",
+      "locator": "p. 860",
+      "firstSix": "Deficits in verbal and visual memory",
+      "sha256": "6401d2d8f79f0db3f7a29661559997a1d03c66af075ce5f1754324ca8c8fd5d6"
+    },
+    "question/mcq-a3b99f2c60aa93890711b772/option/1@937e2895e913eda3fe76a3c15ecc987206be0c926f048bbddbb779159cadf839": {
+      "source": "Hazzard 8e",
+      "locator": "p. 860",
+      "firstSix": "However a diagnosis of COPD especially",
+      "sha256": "9e050f676306ccb1afbd967727ac6571f71c35de8f5b192cab068e94322866a7"
+    },
+    "question/mcq-a3b99f2c60aa93890711b772/option/2@4ed732236e261083761a7fc6531e094d0da9038fee972c069083ea1fad9833aa": {
+      "source": "Hazzard 8e",
+      "locator": "p. 860",
+      "firstSix": "The decrease in arterial oxygen partial",
+      "sha256": "70ce6026b1c50e366ddf926f7f3d0161fdd8e5a57e84de2e3235d21b00be7015"
+    },
+    "question/mcq-a3b99f2c60aa93890711b772/option/3@70a739e936514c2d22a6539f1d7fbc13e20da9fa062963a49283e8de6307236f": {
+      "source": "Hazzard 8e",
+      "locator": "p. 860",
+      "firstSix": "The decrease in arterial oxygen partial",
+      "sha256": "70ce6026b1c50e366ddf926f7f3d0161fdd8e5a57e84de2e3235d21b00be7015"
+    },
+    "question/mcq-a3b99f2c60aa93890711b772/trap@380e062fc577638ea540450bb4b6673993a1ed18ca29080180282878ee55c635": {
+      "source": "Hazzard 8e",
+      "locator": "p. 860",
+      "firstSix": "The decrease in arterial oxygen partial",
+      "sha256": "70ce6026b1c50e366ddf926f7f3d0161fdd8e5a57e84de2e3235d21b00be7015"
+    },
+    "question/mcq-ad16a3799a05e3bbe47db7ca/opening@2ecc83d1441b0436da2728106d37ef7b86b737c59c78d046f7518d5289138713": {
+      "source": "articles/5_Dementia-prevention-treatment_JAMA-IM-2024_eScholarship.pdf",
+      "locator": "PDF p. 4",
+      "firstSix": "Midlife physical activity has not been",
+      "sha256": "d4770db8d15ad92be94839d67b74de97b80b835b016edd932c23f808d434baf5"
+    },
+    "question/mcq-ad16a3799a05e3bbe47db7ca/opening@37a50d400231476369fbd583d7ad347f4a41adb3bfcec8c0ef3f140756cfeeae": {
+      "source": "articles/5_Dementia-prevention-treatment_JAMA-IM-2024_eScholarship.pdf",
+      "locator": "PDF p. 3",
+      "firstSix": "Evidence Behind Preventive Measures for Cognitive",
+      "sha256": "6032b0d30b3e9e8e8366661bdcd9a387b25ecc1831f7b20853bd3eea1f2cbe4e"
+    },
+    "question/mcq-ad16a3799a05e3bbe47db7ca/option/0@817d1b357c64ca7a41d71bb18c29b97ac206743a38ece0fcf2b650a38e899e12": {
+      "source": "articles/5_Dementia-prevention-treatment_JAMA-IM-2024_eScholarship.pdf",
+      "locator": "PDF p. 3",
+      "firstSix": "The use of statins to reduce",
+      "sha256": "9cdca5f31429c3fa3206a632841fbc696f0c8a1ba4bf5ce79ae675ff2e860476"
+    },
+    "question/mcq-ad16a3799a05e3bbe47db7ca/option/1@1c92af1adcd19f24a0e09aba8a9f7850c84afd2721b0309a3c66ab418f9cfb53": {
+      "source": "articles/5_Dementia-prevention-treatment_JAMA-IM-2024_eScholarship.pdf",
+      "locator": "PDF p. 4",
+      "firstSix": "Midlife physical activity has not been",
+      "sha256": "d4770db8d15ad92be94839d67b74de97b80b835b016edd932c23f808d434baf5"
+    },
+    "question/mcq-ad16a3799a05e3bbe47db7ca/option/2@4fa578742c6c6001c8fdcf08bd4013e7666295a3c8b13366c76af66a64baca09": {
+      "source": "articles/5_Dementia-prevention-treatment_JAMA-IM-2024_eScholarship.pdf",
+      "locator": "PDF p. 3",
+      "firstSix": "The use of statins to reduce",
+      "sha256": "9cdca5f31429c3fa3206a632841fbc696f0c8a1ba4bf5ce79ae675ff2e860476"
+    },
+    "question/mcq-ad16a3799a05e3bbe47db7ca/option/3@2f0b96b228607ecf8ac660e0fcea2c68b2d957eae3c52e53f13ce60f7fc03d9f": {
+      "source": "articles/5_Dementia-prevention-treatment_JAMA-IM-2024_eScholarship.pdf",
+      "locator": "PDF p. 4",
+      "firstSix": "Midlife physical activity has not been",
+      "sha256": "d4770db8d15ad92be94839d67b74de97b80b835b016edd932c23f808d434baf5"
+    },
+    "question/mcq-ad16a3799a05e3bbe47db7ca/trap@82195245e0fa2ec5d7d6266593527ad89afc186ceca0f71e50bd97f2babfb85c": {
+      "source": "articles/5_Dementia-prevention-treatment_JAMA-IM-2024_eScholarship.pdf",
+      "locator": "PDF p. 3",
+      "firstSix": "The use of statins to reduce",
+      "sha256": "9cdca5f31429c3fa3206a632841fbc696f0c8a1ba4bf5ce79ae675ff2e860476"
+    },
+    "question/mcq-b17fb19db982b9f85cb1ddb5/opening@47aea1a1019762a0e854066c4d8c0d3c44a131c911c8e8d34105bcc31e8f189a": {
+      "source": "Hazzard 8e",
+      "locator": "p. 860",
+      "firstSix": "Nonetheless among older adults with cognitive",
+      "sha256": "14a5a2cd25da3cc73d49461b9d941ea7922f1ff54502cc92ead1732ee13d3a13"
+    },
+    "question/mcq-b17fb19db982b9f85cb1ddb5/opening@55a824c7bc2464a37a4dadfd07b5739df727d805d26d26aee99f9f0c7763f43c": {
+      "source": "Hazzard 8e",
+      "locator": "p. 860",
+      "firstSix": "In addition although supplementation of vitamin",
+      "sha256": "c262ae31379a3666b9654f24faad1c967930d14ece82661803a6aaf62e50cc3b"
+    },
+    "question/mcq-b17fb19db982b9f85cb1ddb5/option/0@de56e4b5f4d8513c774298dce92b9b620dd2b4c615201b62b8f53cf2b733e9a4": {
+      "source": "Hazzard 8e",
+      "locator": "p. 861",
+      "firstSix": "Unfortunately vitamin D supplementation has not",
+      "sha256": "4215381322ed81dd121d64a578bf69da22599f38930abcd8206482b4d47d03d3"
+    },
+    "question/mcq-b17fb19db982b9f85cb1ddb5/option/1@4bacc7586d77e8ddd2771242c493a766733c2da2b53b42a1ba5f760486ceb9e9": {
+      "source": "Hazzard 8e",
+      "locator": "p. 860",
+      "firstSix": "Nonetheless among older adults with cognitive",
+      "sha256": "14a5a2cd25da3cc73d49461b9d941ea7922f1ff54502cc92ead1732ee13d3a13"
+    },
+    "question/mcq-b17fb19db982b9f85cb1ddb5/option/2@74d13c1f5bfd14adcdec63a4b7c4529439744523d2b7539ba546dc88c02fd594": {
+      "source": "Hazzard 8e",
+      "locator": "p. 860",
+      "firstSix": "In addition although supplementation of vitamin",
+      "sha256": "c262ae31379a3666b9654f24faad1c967930d14ece82661803a6aaf62e50cc3b"
+    },
+    "question/mcq-b17fb19db982b9f85cb1ddb5/option/3@985c1a6124dfec9f2e83cbb64882bd04bffd0e9ab0560644220b98454dedeb6a": {
+      "source": "Hazzard 8e",
+      "locator": "p. 860",
+      "firstSix": "Overall there is little evidence that",
+      "sha256": "f1f2341b7e438301ec727ed4c1afe01fa32e6bbdb803fbf735f4b268a2a80b5a"
+    },
+    "question/mcq-b17fb19db982b9f85cb1ddb5/trap@aa6f166c300a5ea5747c9dbcb9ee5ec8ea129cc634a3a86d4ec8db81c438f1da": {
+      "source": "Hazzard 8e",
+      "locator": "p. 860",
+      "firstSix": "In addition although supplementation of vitamin",
+      "sha256": "c262ae31379a3666b9654f24faad1c967930d14ece82661803a6aaf62e50cc3b"
+    },
+    "question/mcq-b737699ea742e2ac8d609885/opening@055a980741d3eeea8a44804e5004b1187f959d22bf7c6b4c9a12a7228ab92928": {
+      "source": "Hazzard 8e",
+      "locator": "p. 139",
+      "firstSix": "Psychogenic memory loss may include variable",
+      "sha256": "63c272a3d336bff155b2472a722ff420008e16e143bc5ced8aa9daa1fd89ded7"
+    },
+    "question/mcq-b737699ea742e2ac8d609885/opening@dfaf6e537db60325c891ce6158bc6f634273317a4a96d2283e04ef073a1520ca": {
+      "source": "Hazzard 8e",
+      "locator": "p. 139",
+      "firstSix": "Amnestic syndromes such as dementias usually",
+      "sha256": "4a7c95611e6eb40adecb85e857b33b83bc3520bd3f088de860532d1c6fbb97d2"
+    },
+    "question/mcq-b737699ea742e2ac8d609885/option/0@9e82df5c18f55824efafd22f5405a15911aa0d9261994d1547c5eef3836c9d8a": {
+      "source": "Hazzard 8e",
+      "locator": "p. 867",
+      "firstSix": "In contrast to impaired episodic recall",
+      "sha256": "e5049e60b33288b3cbb0cb77211556d314cc4b31d228de7769c882339916e6c2"
+    },
+    "question/mcq-b737699ea742e2ac8d609885/option/1@43c4b3c11e16bf30c41585bf07f7b4b3f510e44e4f6284cdfc7d9b42a5e8731d": {
+      "source": "Hazzard 8e",
+      "locator": "p. 139",
+      "firstSix": "Psychogenic memory loss may include variable",
+      "sha256": "63c272a3d336bff155b2472a722ff420008e16e143bc5ced8aa9daa1fd89ded7"
+    },
+    "question/mcq-b737699ea742e2ac8d609885/option/2@996139eed36e9d61c76a28841b12db39acbdfdaf96947abc2e654a5df6876528": {
+      "source": "Hazzard 8e",
+      "locator": "p. 139",
+      "firstSix": "Amnestic syndromes such as dementias usually",
+      "sha256": "4a7c95611e6eb40adecb85e857b33b83bc3520bd3f088de860532d1c6fbb97d2"
+    },
+    "question/mcq-b737699ea742e2ac8d609885/option/3@11830de8e92302bb956da82e980002c9addcf282474b31715fdb5c72a7cbe9f2": {
+      "source": "Hazzard 8e",
+      "locator": "p. 139",
+      "firstSix": "Bilateral temporal lobe atrophy and hypoperfusion",
+      "sha256": "989469a9d1bc82209f7b8fc2e77f822a033c555d78836390de931a14ec2cb93c"
+    },
+    "question/mcq-b737699ea742e2ac8d609885/trap@97544401570de9cb211505f81a617e0ff2bf336d88e3a749fe426da933d0e583": {
+      "source": "Hazzard 8e",
+      "locator": "p. 867",
+      "firstSix": "In contrast to impaired episodic recall",
+      "sha256": "e5049e60b33288b3cbb0cb77211556d314cc4b31d228de7769c882339916e6c2"
+    },
+    "question/mcq-b785da2cffaa6a443fb5eaf3/opening@1da852026737af357037754ea91e16adcdeab2455db4c97892b4b6de61201964": {
+      "source": "Hazzard 8e",
+      "locator": "p. 869",
+      "firstSix": "education 3 preserved independence in functional",
+      "sha256": "a54b3e1fa553fdaa5d12f7b199bcf5a4631b6bd5caaa4aa0fa4ff9bc3a97992a"
+    },
+    "question/mcq-b785da2cffaa6a443fb5eaf3/opening@318e5a5fc8d55612dd3587d7de35287c719087c65887ac145d70ccb0e2bbad9e": {
+      "source": "Hazzard 8e",
+      "locator": "p. 869",
+      "firstSix": "On these types of assessments scores",
+      "sha256": "fefc7bab7647f85a0ed221ba36d331f065f937b0189f3296f488c3c72636eae2"
+    },
+    "question/mcq-b785da2cffaa6a443fb5eaf3/option/0@d7bd7e1700ff916b6d2b170caa5ae045acfa9a78636af84d955bf6a5d332e889": {
+      "source": "Hazzard 8e",
+      "locator": "p. 862",
+      "firstSix": "The NIA/AA criteria for AD dementia",
+      "sha256": "34c1d33c1b3e598c0bc6ced76533ee1c47e561de83fe378f117cb0ef6121fba3"
+    },
+    "question/mcq-b785da2cffaa6a443fb5eaf3/option/1@cd6f33bfbaf2df94b392b0e71076c559e9a1766706b39d43397c39d7d39d559b": {
+      "source": "Hazzard 8e",
+      "locator": "p. 869",
+      "firstSix": "On these types of assessments scores",
+      "sha256": "fefc7bab7647f85a0ed221ba36d331f065f937b0189f3296f488c3c72636eae2"
+    },
+    "question/mcq-b785da2cffaa6a443fb5eaf3/option/2@4686639706554b9c43ce143704fc3746aec338b48d1c9c47fd732a4cd072b29f": {
+      "source": "Hazzard 8e",
+      "locator": "p. 868",
+      "firstSix": "Current NIA/AA criteria for MCI due",
+      "sha256": "5137a2d0342bcdb47b491553e43ef637385722f8180a4bbc11799cac59baa643"
+    },
+    "question/mcq-b785da2cffaa6a443fb5eaf3/option/3@59dd307f126f7dbcdc44f0bd5082d7657fe6dee5d159f8ede5f6765b32c7b3a3": {
+      "source": "Hazzard 8e",
+      "locator": "p. 869",
+      "firstSix": "education 3 preserved independence in functional",
+      "sha256": "a54b3e1fa553fdaa5d12f7b199bcf5a4631b6bd5caaa4aa0fa4ff9bc3a97992a"
+    },
+    "question/mcq-b785da2cffaa6a443fb5eaf3/trap@a23d61e6d2a03305caf424f93256412f8dc2f630c3932d5d1022235a1df4cf0a": {
+      "source": "Hazzard 8e",
+      "locator": "p. 869",
+      "firstSix": "education 3 preserved independence in functional",
+      "sha256": "a54b3e1fa553fdaa5d12f7b199bcf5a4631b6bd5caaa4aa0fa4ff9bc3a97992a"
+    },
+    "question/mcq-b9238f5e82e19b34227ea5a3/opening@2e68cc16369969db19d087408ff915eb7851916320489b51a17131be29e09795": {
+      "source": "Hazzard 8e",
+      "locator": "p. 862",
+      "firstSix": "However more complex daily tasks including",
+      "sha256": "966d8205116c8c8ad19c26b63c247cf213114dffd8e1016a2a5a3f45baf10dc7"
+    },
+    "question/mcq-b9238f5e82e19b34227ea5a3/opening@74fa153b0601f6627a1dcf516baa73f38b3c3f2cf8ea187e96b07d8095506832": {
+      "source": "Hazzard 8e",
+      "locator": "p. 862",
+      "firstSix": "Such a history should be obtained",
+      "sha256": "c0149781388d7409d8c0d45471ae52ff8524d5f5ee0a74525b273f83b7849b25"
+    },
+    "question/mcq-b9238f5e82e19b34227ea5a3/option/0@c379e4e3ce72d29a9aecaca0327b62371f7a4e4558f163f3acb19b3305b4b060": {
+      "source": "Hazzard 8e",
+      "locator": "p. 868",
+      "firstSix": "Awareness of deficits Patients in the",
+      "sha256": "2bd2a4e15bee45e21e7e2b89acfff4ec858a5fd2318787ad4d122072b91e57a3"
+    },
+    "question/mcq-b9238f5e82e19b34227ea5a3/option/1@a7b5239043053334c1637db5e001c5e24be1562bfbf893b8aa7adceebc815178": {
+      "source": "Hazzard 8e",
+      "locator": "p. 862",
+      "firstSix": "Structural brain scans such as CT",
+      "sha256": "58cda01da7d4cfbd566bee2321af22f814ddf425ffcb26a6561ea4c0343b2909"
+    },
+    "question/mcq-b9238f5e82e19b34227ea5a3/option/2@c043fa4b46c48abc2d2abdbd3aecc5aaed4afd811145ab5c331f1573b9420c18": {
+      "source": "Hazzard 8e",
+      "locator": "p. 862",
+      "firstSix": "Such a history should be obtained",
+      "sha256": "c0149781388d7409d8c0d45471ae52ff8524d5f5ee0a74525b273f83b7849b25"
+    },
+    "question/mcq-b9238f5e82e19b34227ea5a3/option/3@6abe4c42190c3deda9bbc3b7b269a0c7e5def34290df41f3244e092d5cf64323": {
+      "source": "Hazzard 8e",
+      "locator": "p. 862",
+      "firstSix": "The NIA/AA criteria for AD dementia",
+      "sha256": "34c1d33c1b3e598c0bc6ced76533ee1c47e561de83fe378f117cb0ef6121fba3"
+    },
+    "question/mcq-b9238f5e82e19b34227ea5a3/trap@ace1fa897f88cd7a819349156f16386015a045bce3ea0acd995fb621d6a88ca8": {
+      "source": "Hazzard 8e",
+      "locator": "p. 868",
+      "firstSix": "Awareness of deficits Patients in the",
+      "sha256": "2bd2a4e15bee45e21e7e2b89acfff4ec858a5fd2318787ad4d122072b91e57a3"
+    },
+    "question/mcq-bc448c7f4bcb7a0d39df3c0d/opening@d3bbc8ce24380952f61656c08ff9fb3fe2790dd9545255ea235c988c28837fd4": {
+      "source": "Hazzard 8e",
+      "locator": "p. 867",
+      "firstSix": "Patients are generally impaired on tasks",
+      "sha256": "328c28ffe2b277135941e929bda30c36fdc9f420843aa932e35f8d2357c3be64"
+    },
+    "question/mcq-bc448c7f4bcb7a0d39df3c0d/opening@f19fa8b6dd2353c191a6338e21e71ecbb2c7379ffa3e2fad21af2cd423ed8f85": {
+      "source": "Hazzard 8e",
+      "locator": "p. 856",
+      "firstSix": "In contrast to the dysnomia that",
+      "sha256": "87ef6c7e1c5b266f645e873b825aeb2755ef6ac0c06e214a51166131311e0500"
+    },
+    "question/mcq-bc448c7f4bcb7a0d39df3c0d/option/0@459f036dd22a987e6af985fb6ae988c1de9e2b0b4c003f3810484a3a58000d1b": {
+      "source": "Hazzard 8e",
+      "locator": "p. 867",
+      "firstSix": "Patients are generally impaired on tasks",
+      "sha256": "328c28ffe2b277135941e929bda30c36fdc9f420843aa932e35f8d2357c3be64"
+    },
+    "question/mcq-bc448c7f4bcb7a0d39df3c0d/option/1@9d7661ce3be8bd219542318ecfc3640215e4067e86d6f585ba3b983a119acd67": {
+      "source": "Hazzard 8e",
+      "locator": "p. 856",
+      "firstSix": "In contrast to the dysnomia that",
+      "sha256": "87ef6c7e1c5b266f645e873b825aeb2755ef6ac0c06e214a51166131311e0500"
+    },
+    "question/mcq-bc448c7f4bcb7a0d39df3c0d/option/2@d2333b603e36b7830da92387544c60dfa97125915aa32ec0e95431b70659146e": {
+      "source": "Hazzard 8e",
+      "locator": "p. 139",
+      "firstSix": "Progressive nonfluent aphasia involves primarily unilateral",
+      "sha256": "3f6946d36f4c0c6d745236b3bea773d0f08128d613c1ba7fe2e38d50f4f4eada"
+    },
+    "question/mcq-bc448c7f4bcb7a0d39df3c0d/option/3@317107063d7cba4e015d58257fd00e963ea8e2e72c579c0154294d27f7448df8": {
+      "source": "Hazzard 8e",
+      "locator": "p. 856",
+      "firstSix": "increase in vocabulary knowledge throughout middleadulthood",
+      "sha256": "61fb802d0f9850786641c94995d960a06e04e4308f01b9399d7e76d1d5a32dc8"
+    },
+    "question/mcq-bc448c7f4bcb7a0d39df3c0d/trap@41456efb94d1f477c63b5be699afdad65b320667a79a2ed2ee467f06ad064f4a": {
+      "source": "Hazzard 8e",
+      "locator": "p. 867",
+      "firstSix": "Patients are generally impaired on tasks",
+      "sha256": "328c28ffe2b277135941e929bda30c36fdc9f420843aa932e35f8d2357c3be64"
+    },
+    "question/mcq-c0fb7c71c363397e743bad51/opening@19558dc730c63a93ba497eb0301c1d7d66a8f0ff3791f3f2fb1be530e76c08f6": {
+      "source": "Hazzard 8e",
+      "locator": "p. 867",
+      "firstSix": "To satisfactorily assess a person's true",
+      "sha256": "7d0e74c164ed0da1662399d56e5409e4c846d0c306f1e45773a986bc5accbd46"
+    },
+    "question/mcq-c0fb7c71c363397e743bad51/opening@949bef15381cf53ebbd0488e8dc01344e43f1064c2aa5f86f551f8d37501752e": {
+      "source": "Hazzard 8e",
+      "locator": "p. 867",
+      "firstSix": "While cognitive screeners such as the",
+      "sha256": "35348cefe15f72df7884e1c29653d9820830fc410eb3fb96fff55a16a3e0707f"
+    },
+    "question/mcq-c0fb7c71c363397e743bad51/option/0@dcd83ab54ee2dd4219106d8bcbe95e1e43340654190047404623a3025b9df824": {
+      "source": "Hazzard 8e",
+      "locator": "p. 139",
+      "firstSix": "However the shorter the list the",
+      "sha256": "97c2d22df5f55b73dcbef027858402e80aecdec483f19f543b1153a7a75052d7"
+    },
+    "question/mcq-c0fb7c71c363397e743bad51/option/1@1249d3a0bd1ed20cc1da2ac82f87c72bea85dd0d058f7f08efaa707a8919a6b5": {
+      "source": "Hazzard 8e",
+      "locator": "p. 867",
+      "firstSix": "To satisfactorily assess a person's true",
+      "sha256": "7d0e74c164ed0da1662399d56e5409e4c846d0c306f1e45773a986bc5accbd46"
+    },
+    "question/mcq-c0fb7c71c363397e743bad51/option/2@21af93689635eb8b2c546a6835f022de6c346d237529896f83c8854bb263733b": {
+      "source": "Hazzard 8e",
+      "locator": "p. 139",
+      "firstSix": "A normal forward digit span is",
+      "sha256": "4d94710052767693ddc719814489f59143247c43d3e081f0d05491a8c16d4f6a"
+    },
+    "question/mcq-c0fb7c71c363397e743bad51/option/3@abadbc51625c656159a2384de18a1b9a0eba8319d2721a1e6c179daf119b9f24": {
+      "source": "Hazzard 8e",
+      "locator": "p. 139",
+      "firstSix": "Serial subtraction can also be used",
+      "sha256": "c6f036a976204f4738ac630fd059a9621d0e12c8e737aca778a75173a38135d2"
+    },
+    "question/mcq-c0fb7c71c363397e743bad51/trap@92d09df5397e0cfce748a41027b18c1c7b724001b0c880ff6d4cf92998409001": {
+      "source": "Hazzard 8e",
+      "locator": "p. 139",
+      "firstSix": "However the shorter the list the",
+      "sha256": "97c2d22df5f55b73dcbef027858402e80aecdec483f19f543b1153a7a75052d7"
+    },
+    "question/mcq-d170be7af1e6b1dd9841fc6e/opening@cdb4b5c7a54dccb33a0927edccc030f5da7bf30c32739c300b42e145effd7a92": {
+      "source": "Hazzard 8e",
+      "locator": "p. 869",
+      "firstSix": "Progression to AD is also thought",
+      "sha256": "6729bb6eeb53736d07a75dd25ea5d1bad7811432d04b3d6c77c3be4414e4514b"
+    },
+    "question/mcq-d170be7af1e6b1dd9841fc6e/opening@d8e0f0cbbd5443bb6a37ee398c7a28025d33543531e1bd0ca3d072ed24810b45": {
+      "source": "Hazzard 8e",
+      "locator": "p. 869",
+      "firstSix": "Because of the heterogeneity inherent to",
+      "sha256": "bb04e36e74af01a23922eb65ab74d9e2bbc76ba6842c8920af95dc983d0cb4d3"
+    },
+    "question/mcq-d170be7af1e6b1dd9841fc6e/option/0@5df43841ac750cd42fd3f2e30e53fb78adfc876d990e65e806bd27c359a90c68": {
+      "source": "Hazzard 8e",
+      "locator": "p. 869",
+      "firstSix": "Amnestic forms of MCI are more",
+      "sha256": "e7dd4660a567b0a3e7d3b60b395e260751523700b897215f151444b301b9a12b"
+    },
+    "question/mcq-d170be7af1e6b1dd9841fc6e/option/1@1c231146f30eb9308aef08b5081b0fb7add5b5d7820b86ce07ad82a6fa70f9c4": {
+      "source": "Hazzard 8e",
+      "locator": "p. 869",
+      "firstSix": "Because of the heterogeneity inherent to",
+      "sha256": "bb04e36e74af01a23922eb65ab74d9e2bbc76ba6842c8920af95dc983d0cb4d3"
+    },
+    "question/mcq-d170be7af1e6b1dd9841fc6e/option/2@d8810cab6f4e09f1f79082b56d1e8d0bbcac820e671c0ad4998da6fb6d57de1d": {
+      "source": "Hazzard 8e",
+      "locator": "p. 869",
+      "firstSix": "Progression to AD is also thought",
+      "sha256": "6729bb6eeb53736d07a75dd25ea5d1bad7811432d04b3d6c77c3be4414e4514b"
+    },
+    "question/mcq-d170be7af1e6b1dd9841fc6e/option/3@ccf18c8deb59a480ae52800134139d198992e22175446fa45fa53b7cd0a434e2": {
+      "source": "Hazzard 8e",
+      "locator": "p. 869",
+      "firstSix": "In addition to converting to AD",
+      "sha256": "8d513a1a9408baf9a54b4c10cc7167b09adea765c664139022914e920fd2f75e"
+    },
+    "question/mcq-d170be7af1e6b1dd9841fc6e/trap@b9e2d7d1025b0b1753abbb67711b4bd1f68e3f3d42172289db8fe97af8c14438": {
+      "source": "Hazzard 8e",
+      "locator": "p. 869",
+      "firstSix": "Amnestic forms of MCI are more",
+      "sha256": "e7dd4660a567b0a3e7d3b60b395e260751523700b897215f151444b301b9a12b"
+    },
+    "question/mcq-d5188f3d1d54958ee181b4dc/opening@a24bf410fb1299caa33aca4f73702ddfa0d9c363b75b5d1cc673e017199250a6": {
+      "source": "Hazzard 8e",
+      "locator": "p. 141",
+      "firstSix": "A normal digit span in reverse",
+      "sha256": "0f1875dd9353438fc15556cc6ed1dda42b714be3162b8f1bec00d0079bf51090"
+    },
+    "question/mcq-d5188f3d1d54958ee181b4dc/opening@ed56b1a0a643a001de6ff6b05d2270d0f564ba2855dea281f143a7add2bbcba9": {
+      "source": "Hazzard 8e",
+      "locator": "p. 139",
+      "firstSix": "A normal forward digit span is",
+      "sha256": "4d94710052767693ddc719814489f59143247c43d3e081f0d05491a8c16d4f6a"
+    },
+    "question/mcq-d5188f3d1d54958ee181b4dc/option/0@7fdc2979c28e5968fc31a57d1839bec3c8f08adde0d84a8bc23b0ea4aea65502": {
+      "source": "Hazzard 8e",
+      "locator": "p. 139",
+      "firstSix": "A normal forward digit span is",
+      "sha256": "4d94710052767693ddc719814489f59143247c43d3e081f0d05491a8c16d4f6a"
+    },
+    "question/mcq-d5188f3d1d54958ee181b4dc/option/1@d3cd31b357b360fc769e9dc0ff2712db1d345a4bfc6790df2ad83ba459ab394e": {
+      "source": "Hazzard 8e",
+      "locator": "p. 139",
+      "firstSix": "Amnestic deficits are thought to be",
+      "sha256": "f1bad6116c9f7eaf2c19bbbaf6f6da9d454d27c3d927111a63ede1b595275dbd"
+    },
+    "question/mcq-d5188f3d1d54958ee181b4dc/option/2@aa04c6fa4cdc58727579e3e2868bd0dbbaaf682164c774a1cabed7e73f597a85": {
+      "source": "Hazzard 8e",
+      "locator": "p. 141",
+      "firstSix": "A normal digit span in reverse",
+      "sha256": "0f1875dd9353438fc15556cc6ed1dda42b714be3162b8f1bec00d0079bf51090"
+    },
+    "question/mcq-d5188f3d1d54958ee181b4dc/option/3@7ce232cbaf0d3f3f2251c368d6d9b2d17a0844c5093b039b904de8d775688ff8": {
+      "source": "Hazzard 8e",
+      "locator": "p. 141",
+      "firstSix": "These abnormalities are common following head",
+      "sha256": "5833c4c010c5c35998daab78a537d47d5930207a48089d5e0a20900267aee71f"
+    },
+    "question/mcq-d5188f3d1d54958ee181b4dc/option/3@ae3b9f65117896dafa09688cb6f2eee5bf9bd7f1c81d516f43be7751a29e06e4": {
+      "source": "Hazzard 8e",
+      "locator": "p. 141",
+      "firstSix": "A normal digit span in reverse",
+      "sha256": "0f1875dd9353438fc15556cc6ed1dda42b714be3162b8f1bec00d0079bf51090"
+    },
+    "question/mcq-d5188f3d1d54958ee181b4dc/trap@c3cb364e77f1a2b5b6b9b75401b1cce9366552970fdbd690366303d27c22d43d": {
+      "source": "Hazzard 8e",
+      "locator": "p. 139",
+      "firstSix": "A normal forward digit span is",
+      "sha256": "4d94710052767693ddc719814489f59143247c43d3e081f0d05491a8c16d4f6a"
+    },
+    "question/mcq-e8829015d515c43ed7936ab8/opening@3ba6f8bae16d355f5b76e5633244e0d212f36d12c126e150d783304d5ed9616c": {
+      "source": "Hazzard 8e",
+      "locator": "p. 140",
+      "firstSix": "Failure to comprehend commands may reflect",
+      "sha256": "8e85f0f04bb8904edcb313c65f6dde24f33736f90b4d1e4d91573216c7777889"
+    },
+    "question/mcq-e8829015d515c43ed7936ab8/opening@7e5777cbd8bde22226eea6fd0ba2540effde4ce7762b67db7a903f10c0bd2063": {
+      "source": "Hazzard 8e",
+      "locator": "p. 140",
+      "firstSix": "In older adults it is important",
+      "sha256": "745d4df7a9028f277bb67370784468431c5e1ce9543b641f56f57939b9d4e7c0"
+    },
+    "question/mcq-e8829015d515c43ed7936ab8/option/0@85ee9985b70ec34466e0cf03fd8a5e47f8e313c1517400556d3a1ecad380652d": {
+      "source": "Hazzard 8e",
+      "locator": "p. 140",
+      "firstSix": "Impaired comprehension usually implies dysfunction of",
+      "sha256": "29e4dc245d3f202e565a5f526e8b127b8c56a4435855d45db48e6c5353a85a0e"
+    },
+    "question/mcq-e8829015d515c43ed7936ab8/option/1@a3d48ba760d02e8deb3eebe7f2c5425b2e5cfcd462a5ebd0a16419c4cca043a4": {
+      "source": "Hazzard 8e",
+      "locator": "p. 139",
+      "firstSix": "Fluent aphasias are characterized by empty",
+      "sha256": "7c160bd4aa06d28640fb22fc8d48267910cfbf01db3ed57167a2ab40bfe2dbc2"
+    },
+    "question/mcq-e8829015d515c43ed7936ab8/option/2@49fc86ed3d0d8b8a499904a2a3bf855011e8b70938665e35fb19121d967d74e1": {
+      "source": "Hazzard 8e",
+      "locator": "p. 140",
+      "firstSix": "In older adults it is important",
+      "sha256": "745d4df7a9028f277bb67370784468431c5e1ce9543b641f56f57939b9d4e7c0"
+    },
+    "question/mcq-e8829015d515c43ed7936ab8/option/3@e9c1583fd5e77c9c603d896dc3c23d75b80ffdec96b5b8f184f753b6f4f3c8d2": {
+      "source": "Hazzard 8e",
+      "locator": "p. 855",
+      "firstSix": "Therefore this should be assessed and",
+      "sha256": "13277d1435e68acbcacefef09fbe9da9e54f9ceef93d1b01c0926f724038bf41"
+    },
+    "question/mcq-e8829015d515c43ed7936ab8/trap@9a640de466dad0d3d917e17c1772e4141ba8d07c560d8caee8ac5aa0cdecfe99": {
+      "source": "Hazzard 8e",
+      "locator": "p. 140",
+      "firstSix": "Failure to comprehend commands may reflect",
+      "sha256": "8e85f0f04bb8904edcb313c65f6dde24f33736f90b4d1e4d91573216c7777889"
+    },
+    "question/mcq-ed0985fcb8cad6513cd0a189/opening@a852485af6dfb6044feba18bb0634b4ada90768c73f0667dbc4a7f8bb9932d3f": {
+      "source": "Hazzard 8e",
+      "locator": "p. 859",
+      "firstSix": "Post CABG neurocognitive status is related",
+      "sha256": "c17aa8dd2c29b389338127890a18f934227ad7cb0fc571860a48b95ffca4cf06"
+    },
+    "question/mcq-ed0985fcb8cad6513cd0a189/opening@c1a031c8dc583d6d6aaa9d1d8e8129131f339e9462a52b091f06ade3215bbb45": {
+      "source": "Hazzard 8e",
+      "locator": "p. 859",
+      "firstSix": "Several reports suggest that postoperative cognitive",
+      "sha256": "ba3cd4386956b6b18f9939dadd593c97ab4c041b16f0efa12a22baadb51a98e6"
+    },
+    "question/mcq-ed0985fcb8cad6513cd0a189/option/0@46602816494420130b3e613a655df7ce4fcf98ed06547d24ac1244b9d3ddb78d": {
+      "source": "Hazzard 8e",
+      "locator": "p. 859",
+      "firstSix": "Several reports suggest that postoperative cognitive",
+      "sha256": "ba3cd4386956b6b18f9939dadd593c97ab4c041b16f0efa12a22baadb51a98e6"
+    },
+    "question/mcq-ed0985fcb8cad6513cd0a189/option/1@388fb58031cb0fc96ee9e06fc8cd7eba4dbc086173c7f6f275093875cccaf185": {
+      "source": "Hazzard 8e",
+      "locator": "p. 859",
+      "firstSix": "A wide range of cognitive deficits",
+      "sha256": "49c7a78429de7aee31687a7132981883d1d836c65a5b4251515858d2717e84a3"
+    },
+    "question/mcq-ed0985fcb8cad6513cd0a189/option/2@63dd22eec9393071155bbd2ec50e3039706aa50acbc98f5ce001ef9e27f37ac2": {
+      "source": "Hazzard 8e",
+      "locator": "p. 859",
+      "firstSix": "Factors that increase the risk of",
+      "sha256": "15c6ba4e689dccf6990b0235c95cb65fa0d97d15cf8b6cabd1a73eb6c6a504bf"
+    },
+    "question/mcq-ed0985fcb8cad6513cd0a189/option/3@0b4a5299cb4599468655c3e443616c508ceff042de0f5addf18a9017955866a6": {
+      "source": "Hazzard 8e",
+      "locator": "p. 859",
+      "firstSix": "However the prevalence of cognitive dysfunction",
+      "sha256": "e4a477939e705f5c48bcedc0e57105aee5bbc0c4811783947afec5834e82b076"
+    },
+    "question/mcq-ed0985fcb8cad6513cd0a189/trap@c6fea39c04dad8429b22a19da3c1961984a7af5a8fd02f58028cf146d72cd3b2": {
+      "source": "Hazzard 8e",
+      "locator": "p. 859",
+      "firstSix": "Several reports suggest that postoperative cognitive",
+      "sha256": "ba3cd4386956b6b18f9939dadd593c97ab4c041b16f0efa12a22baadb51a98e6"
+    },
+    "question/mcq-ef884497cc02bdaa1dd83018/opening@508e27341ede87a79cb2cbe8c57f730807debef09655c3a37af3458bd94f8f42": {
+      "source": "Hazzard 8e",
+      "locator": "p. 861",
+      "firstSix": "There is some evidence that the",
+      "sha256": "e7eeb0e2faec060146a63b66ab16c895b0bef24de79adbf4aa70c33f1db02900"
+    },
+    "question/mcq-ef884497cc02bdaa1dd83018/opening@5be21636eb24bbe74a85920630d11c021f0106062f7310c56d0b4072270a0e17": {
+      "source": "Hazzard 8e",
+      "locator": "p. 861",
+      "firstSix": "Overall however thyroid hormone abnormalities occur",
+      "sha256": "3610f2c9e8753c00e985d8bcfe00ac2c6cc2a1abef79f61e5a9cc82658cde1dc"
+    },
+    "question/mcq-ef884497cc02bdaa1dd83018/option/0@5b5db7a72bda111ea2c774d89290dff5faf1110d508a5ef84496ff350e90c8c2": {
+      "source": "Hazzard 8e",
+      "locator": "p. 869",
+      "firstSix": "However these criteria are not yet",
+      "sha256": "fb0abcdf4183ec44ce486e499920050e8fa5c77b7dec2fbfc8e007e3940113e1"
+    },
+    "question/mcq-ef884497cc02bdaa1dd83018/option/1@18fc68d66564ec0ea7c9bf0936c02b29aa153fc6cc54b2fc4bde9e56fb8593ee": {
+      "source": "Hazzard 8e",
+      "locator": "p. 862",
+      "firstSix": "Laboratory blood tests such as complete",
+      "sha256": "a03b147f8a9fe5ad67f8e38e8f7caa2d7a12120c111452234291f864b433450d"
+    },
+    "question/mcq-ef884497cc02bdaa1dd83018/option/2@9a1a26ec96da75a7ba40053d4250642718b2bc6367d30fcf5fb1662cfd3b9598": {
+      "source": "Hazzard 8e",
+      "locator": "p. 861",
+      "firstSix": "Thyroid replacement therapy frequently improves cognitive",
+      "sha256": "314cac8ce60b6cb39b9de2fa53610feb59836b2120a74afcb62cc4a85a2e912e"
+    },
+    "question/mcq-ef884497cc02bdaa1dd83018/option/2@d5da8bb4414b792ff141b67e15bb054ff3c3df6fb05d91f791c1c3a2d95f8c27": {
+      "source": "Hazzard 8e",
+      "locator": "p. 861",
+      "firstSix": "There is some evidence that the",
+      "sha256": "e7eeb0e2faec060146a63b66ab16c895b0bef24de79adbf4aa70c33f1db02900"
+    },
+    "question/mcq-ef884497cc02bdaa1dd83018/option/3@8500b8127e7a42b3752329ade61e283e72fbaca1ff05c79808ab06ea1d87b303": {
+      "source": "Hazzard 8e",
+      "locator": "p. 862",
+      "firstSix": "Structural brain scans such as CT",
+      "sha256": "58cda01da7d4cfbd566bee2321af22f814ddf425ffcb26a6561ea4c0343b2909"
+    },
+    "question/mcq-ef884497cc02bdaa1dd83018/trap@179b6e0f9787a9862df91a313064bb618bfc7f0f757f511bafdb77940e17e09f": {
+      "source": "Hazzard 8e",
+      "locator": "p. 861",
+      "firstSix": "There is some evidence that the",
+      "sha256": "e7eeb0e2faec060146a63b66ab16c895b0bef24de79adbf4aa70c33f1db02900"
+    },
+    "question/mcq-f3c558308e36bb347ceecfab/opening@581275073485c7db3914b399dead3ff53ca5abcdf6223a1a9d082e487c002d30": {
+      "source": "Hazzard 8e",
+      "locator": "p. 861",
+      "firstSix": "As a result changes in cognitive",
+      "sha256": "72f55013f04e467edb770e7bc15335e33ef44ad3e0119b24343423f951c0700d"
+    },
+    "question/mcq-f3c558308e36bb347ceecfab/opening@831fd39b519c7d5ff80e6deb209558d52f4cd8f1209283e1b2a7887f21761fa8": {
+      "source": "Hazzard 8e",
+      "locator": "p. 861",
+      "firstSix": "Anticholinergic medications used to treat a",
+      "sha256": "42798d82e1c21a805f5e64846ec9e31149ce132f3a483574b24c3c73676645f7"
+    },
+    "question/mcq-f3c558308e36bb347ceecfab/option/0@cce95e2513d83aaf794878cb94520d4e3fc4995142e5eae51596ec8776a33471": {
+      "source": "Hazzard 8e",
+      "locator": "p. 861",
+      "firstSix": "Anticholinergic medications used to treat a",
+      "sha256": "42798d82e1c21a805f5e64846ec9e31149ce132f3a483574b24c3c73676645f7"
+    },
+    "question/mcq-f3c558308e36bb347ceecfab/option/1@da4e826ddb789b713486d4463a4e512d5528c89d34adf34d1d85e61a90e7aaac": {
+      "source": "Hazzard 8e",
+      "locator": "p. 861",
+      "firstSix": "As a result changes in cognitive",
+      "sha256": "72f55013f04e467edb770e7bc15335e33ef44ad3e0119b24343423f951c0700d"
+    },
+    "question/mcq-f3c558308e36bb347ceecfab/option/2@6e98a79fb4b758e4882a021d2c98a91da0d2375092419ad8f6ac0d65b2c42406": {
+      "source": "Hazzard 8e",
+      "locator": "p. 861",
+      "firstSix": "As a result changes in cognitive",
+      "sha256": "72f55013f04e467edb770e7bc15335e33ef44ad3e0119b24343423f951c0700d"
+    },
+    "question/mcq-f3c558308e36bb347ceecfab/option/3@8f338113502502a3495a21a56b760da5101872a670ed9f8672b995fb6771d0cc": {
+      "source": "Hazzard 8e",
+      "locator": "p. 861",
+      "firstSix": "Medications known to adversely affect cognitive",
+      "sha256": "11c979b23823c4c4aa08b712cdcee7ca36f2aa38c5198dceb91b4547aedbc31b"
+    },
+    "question/mcq-f3c558308e36bb347ceecfab/trap@a26d62f7e4c0b9ad5b9ae1f0b1510cd89504ae4087231f7d4f6e6a28a3a93f7b": {
+      "source": "Hazzard 8e",
+      "locator": "p. 861",
+      "firstSix": "As a result changes in cognitive",
+      "sha256": "72f55013f04e467edb770e7bc15335e33ef44ad3e0119b24343423f951c0700d"
+    },
+    "question/mcq-ff70ebeab4256b893740f8f0/opening@33d3d56bd7aca5be12e172b0f837e06b01a982574aa34b0f25de7bff3e00b20e": {
+      "source": "Hazzard 8e",
+      "locator": "p. 862",
+      "firstSix": "Medical examination An important goal of",
+      "sha256": "f044dc27285f0169ec2e1321099ea659140797ac92b7ea1cb051a42ad4016b0c"
+    },
+    "question/mcq-ff70ebeab4256b893740f8f0/opening@bd5cda28775eac960a26f21e4827f1988a81045f59f3accbd2b3e59845d9f6af": {
+      "source": "Hazzard 8e",
+      "locator": "p. 862",
+      "firstSix": "Laboratory blood tests such as complete",
+      "sha256": "a03b147f8a9fe5ad67f8e38e8f7caa2d7a12120c111452234291f864b433450d"
+    },
+    "question/mcq-ff70ebeab4256b893740f8f0/option/0@2f505ca35b050f104a0d7108943191ed6ff58f6ea5e7b3932eec4c87f4be1cba": {
+      "source": "Hazzard 8e",
+      "locator": "p. 862",
+      "firstSix": "Laboratory blood tests such as complete",
+      "sha256": "a03b147f8a9fe5ad67f8e38e8f7caa2d7a12120c111452234291f864b433450d"
+    },
+    "question/mcq-ff70ebeab4256b893740f8f0/option/1@c521dc1b611639ce702bc52a87695206dfc962b20563ab0b58b42a85977fc003": {
+      "source": "Hazzard 8e",
+      "locator": "p. 869",
+      "firstSix": "However these criteria are not yet",
+      "sha256": "fb0abcdf4183ec44ce486e499920050e8fa5c77b7dec2fbfc8e007e3940113e1"
+    },
+    "question/mcq-ff70ebeab4256b893740f8f0/option/2@c04db847001ab1aca5c5c9c377dcbb64ddd9ed4ac8a208160cea101feb532de7": {
+      "source": "Hazzard 8e",
+      "locator": "p. 862",
+      "firstSix": "Currently in development several blood-based biomarkers",
+      "sha256": "5f041bf7d74eb18662d2bfaec65fc133ffb6862450ab9f1474967b58e03df2bd"
+    },
+    "question/mcq-ff70ebeab4256b893740f8f0/option/3@cff0867a2c095fc6166c7d8f7178cc86c8c24e5059fbde20de2593d2de02afcc": {
+      "source": "Hazzard 8e",
+      "locator": "p. 869",
+      "firstSix": "However these criteria are not yet",
+      "sha256": "fb0abcdf4183ec44ce486e499920050e8fa5c77b7dec2fbfc8e007e3940113e1"
+    },
+    "question/mcq-ff70ebeab4256b893740f8f0/trap@c9ffae416aa0ddebced4cb11274fb1ab4ba722869751d1f64d0317ed2e086ec0": {
+      "source": "Hazzard 8e",
+      "locator": "p. 869",
+      "firstSix": "However these criteria are not yet",
+      "sha256": "fb0abcdf4183ec44ce486e499920050e8fa5c77b7dec2fbfc8e007e3940113e1"
     }
   },
   "corrections": {
@@ -151410,6 +152556,34 @@
     "question/mcq-ba1b912879fbbbce37493164": {
       "issue": "agy-live-delirium-rehab-mcq-ba1b912879fbbbce37493164",
       "change": "f6857c4f86f11ebf55d4101ffc05685f50492c963f9e0edd61bf487463f513f0"
+    },
+    "question/mcq-0689d2ccd8efb6a3add776e0": {
+      "issue": "laneC-1/ckd-cognition-statement",
+      "change": "a6859f3246bb5a5e7483446323fbac3a34e97e28b24978be92f79512fe4b9ff9"
+    },
+    "question/mcq-267d9e83001328d9cea1b4e3": {
+      "issue": "laneC-1/training-spatial-memory",
+      "change": "c415ac279cef80c3a648e90989dc78db35f6301473ec3ec2bff910c55798cc69"
+    },
+    "question/mcq-8f17dcaf82076af1d15cd089": {
+      "issue": "laneC-1/ad-naming-cue",
+      "change": "0e2829d370df168e1ab12c0b07ab3c895d4fca223521e52ee1b695c8486a8f05"
+    },
+    "question/mcq-93d3456b5595260525992482": {
+      "issue": "laneC-1/nph-shunt-counselling",
+      "change": "d33c5c7d520227db40f2b92ed9ee63e741b1211cfc46489ccdc8129d1d140a7b"
+    },
+    "question/mcq-ad16a3799a05e3bbe47db7ca": {
+      "issue": "laneC-1/mci-prevention-exercise",
+      "change": "d61cadd7dc3585d525373a3f9858970582f7613cfe8417598e243b4fb09eb371"
+    },
+    "question/mcq-c0fb7c71c363397e743bad51": {
+      "issue": "laneC-1/cog-recognition-list",
+      "change": "747e6693483513f71a8ed9fbd2a93ed773e2504024907ee52f29f1e76f0605f7"
+    },
+    "question/mcq-ed0985fcb8cad6513cd0a189": {
+      "issue": "laneC-1/postcardiac-surgery-outlook",
+      "change": "2501afe4918973de62a05f5e56551fed752c058d38a90d6a98f15ef34688d9ca"
     }
   }
 }

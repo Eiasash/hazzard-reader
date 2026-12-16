@@ -484311,20 +484311,20 @@
     "id": "mcq-c0fb7c71c363397e743bad51",
     "sourceIndex": 6995,
     "kind": "practice",
-    "q": "A 76-year-old retired judge attends a memory clinic after asking repeatedly about a property sale. He gives a precise account of older cases and scores 29 of 30 on a brief screen. He repeats 7 digits forward and recalls all 3 screening words. Which protocol best tests for a storage deficit beyond his immediate span?",
+    "q": "A 76-year-old retired judge has repeated questions about a property sale for 6 months, his wife reports. He scores 29 of 30 on a brief screen, repeats 7 digits forward and recalls all 3 screening words. Which memory test should follow?",
     "o": [
-      "10 words, delayed recall and recognition",
-      "6 words, delayed recall with recognition",
-      "12 words, immediate plus delayed recall",
-      "15 words, one immediate recall trial"
+      "Three words recalled after 3 minutes",
+      "List of 10 words with recognition",
+      "Forward digit span up to 9 digits",
+      "Serial subtraction of 7 from 100"
     ],
-    "c": 0,
+    "c": 1,
     "accepted": [
-      0
+      1
     ],
     "t": "Hazzard",
-    "explanation": "**A demanding list of at least 10 items with recognition testing can reveal memory impairment missed by a brief screen.**\n\n**A. 10 words, delayed recall and recognition.** This list exceeds his span and tests whether he can identify material he cannot freely retrieve.\n**B. 6 words, delayed recall with recognition.** The recognition trial helps, but the list is shorter than his span and below the recommended 10 items.\n**C. 12 words, immediate plus delayed recall.** Comparing acquisition and retention is useful, but this protocol omits the recognition trial needed here.\n**D. 15 words, one immediate recall trial.** A 15-word list exceeds his span, but recalling it immediately measures initial learning. The protocol omits the recognition trial needed to assess storage.\n\nTrap: Immediate plus delayed recall of 12 words challenges memory capacity, but omits the recognition trial that helps interpret poor performance.\n\nReference · Hazzard 8e, Ch. 57, p. 867.",
-    "ref": "Hazzard 8e, Ch. 57, p. 867",
+    "explanation": "**Brief screens are not adequate for memory in a high-functioning patient. A test that exceeds the primary span, with at least 10 items and a recognition component, is needed.**\n\n**A. Three words recalled after 3 minutes.** Short lists are easy to remember, particularly for high-functioning people, so 3 words is too few to challenge him.\n**B. List of 10 words with recognition.** A 10-word list exceeds his span of 7 digits, and its recognition trial separates storage failure from poor retrieval.\n**C. Forward digit span up to 9 digits.** Forward digit span measures attention, and his span of 7 is already normal.\n**D. Serial subtraction of 7 from 100.** Serial subtraction tests concentration and depends heavily on education and mathematical ability, not on storage of new material.\n\nTrap: Three words recalled after 3 minutes is the usual bedside check, but he already recalled all 3, and a short list cannot challenge a high-functioning memory.\n\nReference · Hazzard 8e, ch. 57, p. 867; ch. 9, p. 139.",
+    "ref": "Hazzard 8e, ch. 57, p. 867; ch. 9, p. 139",
     "images": [],
     "topic": 75,
     "law": false,
@@ -484332,43 +484332,46 @@
     "chapterTitle": "Cognitive Changes in Normal and Pathologic Aging",
     "sourceType": "Hazzard practice",
     "sourceChecked": {
+      "release": "practice-laneC-1",
+      "route": "practice-laneC",
       "source": "Hazzard 8e",
-      "locator": "Ch. 57, p. 867",
-      "outcome": "VERIFIED"
+      "locator": "ch. 57, p. 867; ch. 9, p. 139",
+      "outcome": "VERIFIED",
+      "changedAt": "2026-12-16T06:21:34+00:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". 10 words, delayed recall and recognition.** This list exceeds his span and tests whether he can identify material he cannot freely retrieve."
+          "body": ". Three words recalled after 3 minutes.** Short lists are easy to remember, particularly for high-functioning people, so 3 words is too few to challenge him."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". 6 words, delayed recall with recognition.** The recognition trial helps, but the list is shorter than his span and below the recommended 10 items."
+          "body": ". List of 10 words with recognition.** A 10-word list exceeds his span of 7 digits, and its recognition trial separates storage failure from poor retrieval."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". 12 words, immediate plus delayed recall.** Comparing acquisition and retention is useful, but this protocol omits the recognition trial needed here."
+          "body": ". Forward digit span up to 9 digits.** Forward digit span measures attention, and his span of 7 is already normal."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". 15 words, one immediate recall trial.** A 15-word list exceeds his span, but recalling it immediately measures initial learning. The protocol omits the recognition trial needed to assess storage."
+          "body": ". Serial subtraction of 7 from 100.** Serial subtraction tests concentration and depends heavily on education and mathematical ability, not on storage of new material."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**A demanding list of at least 10 items with recognition testing can reveal memory impairment missed by a brief screen.**\n"
+        "text": "**Brief screens are not adequate for memory in a high-functioning patient. A test that exceeds the primary span, with at least 10 items and a recognition component, is needed.**\n"
       },
       {
         "options": [
@@ -484391,9 +484394,10 @@
         ]
       },
       {
-        "text": "\nTrap: Immediate plus delayed recall of 12 words challenges memory capacity, but omits the recognition trial that helps interpret poor performance.\n\nReference · Hazzard 8e, Ch. 57, p. 867."
+        "text": "\nTrap: Three words recalled after 3 minutes is the usual bedside check, but he already recalled all 3, and a short list cannot challenge a high-functioning memory.\n\nReference · Hazzard 8e, ch. 57, p. 867; ch. 9, p. 139."
       }
-    ]
+    ],
+    "content_changed": true
   },
   {
     "id": "mcq-6d946dc50b7a8031a5e1f7dd",
@@ -484667,20 +484671,20 @@
     "id": "mcq-93d3456b5595260525992482",
     "sourceIndex": 6999,
     "kind": "practice",
-    "q": "A 79-year-old woman returns to neurosurgery 6 months after shunting for ventricular enlargement, gait initiation difficulty, incontinence and impaired planning. Her walking speed has increased from 0.5 to 0.9 m/s, and her memory score has improved. Her son asks how often these benefits persist. Which figures best describe improvement among survivors at 5 years in a longitudinal cohort?",
+    "q": "A 79-year-old woman has a broad-based gait, urinary incontinence and slowed planning. Imaging shows enlarged ventricles, and she is referred for a shunt. Her son asks what to expect after surgery. Which counselling statement is accurate for her?",
     "o": [
-      "Gait 83%, cognition about 39%",
-      "Gait 83%, cognition about 46%",
-      "Gait 39%, cognition below 10%",
-      "Gait 46%, cognition below 10%"
+      "Her gait is the most likely to improve",
+      "Her planning is the most likely to improve",
+      "Benefit grows with longer follow-up",
+      "Patients lacking incontinence respond best"
     ],
-    "c": 2,
+    "c": 0,
     "accepted": [
-      2
+      0
     ],
     "t": "Hazzard",
-    "explanation": "**After shunting for normal pressure hydrocephalus, 39% of survivors retained gait improvement at 5 years and fewer than 10% retained cognitive improvement.**\n\n**A. Gait 83%, cognition about 39%.** The gait estimate comes from the 6-month assessment. The later figure of 39% describes gait improvement.\n**B. Gait 83%, cognition about 46%.** These figures describe gait and memory at 6 months, close to the time of her current visit.\n**C. Gait 39%, cognition below 10%.** These are the long-term proportions among survivors, where gait benefit was more often sustained.\n**D. Gait 46%, cognition below 10%.** The 46% figure refers to memory improvement at 6 months. The cognitive estimate fits long-term survivors, but gait improvement persisted in 39%.\n\nTrap: Gait 83% and cognition about 46% describe early response, so her current gains should not be projected unchanged to long-term follow-up.\n\nReference · Hazzard 8e, Ch. 57, p. 876.",
-    "ref": "Hazzard 8e, Ch. 57, p. 876",
+    "explanation": "**After shunting for normal pressure hydrocephalus, gait improves most often and cognition least often. Patients with the full triad respond best.**\n\n**A. Her gait is the most likely to improve.** Gait problems show the most frequent improvement, so walking is the realistic main goal for her.\n**B. Her planning is the most likely to improve.** Cognitive function improves in the fewest patients, so slowed planning is the symptom least likely to respond.\n**C. Benefit grows with longer follow-up.** Better outcomes are reported after shorter follow-up periods, so benefit tends to wane rather than grow.\n**D. Patients lacking incontinence respond best.** Patients with the full triad of gait disturbance, incontinence and cognitive deficits appear to respond best.\n\nTrap: Improvement in her planning is what the family hopes for, but cognition improves in the fewest patients after shunting.\n\nReference · Hazzard 8e, ch. 57, p. 876.",
+    "ref": "Hazzard 8e, ch. 57, p. 876",
     "images": [],
     "topic": 75,
     "law": false,
@@ -484688,43 +484692,46 @@
     "chapterTitle": "Cognitive Changes in Normal and Pathologic Aging",
     "sourceType": "Hazzard practice",
     "sourceChecked": {
+      "release": "practice-laneC-1",
+      "route": "practice-laneC",
       "source": "Hazzard 8e",
-      "locator": "Ch. 57, p. 876",
-      "outcome": "VERIFIED"
+      "locator": "ch. 57, p. 876",
+      "outcome": "VERIFIED",
+      "changedAt": "2026-12-16T06:21:34+00:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Gait 83%, cognition about 39%.** The gait estimate comes from the 6-month assessment. The later figure of 39% describes gait improvement."
+          "body": ". Her gait is the most likely to improve.** Gait problems show the most frequent improvement, so walking is the realistic main goal for her."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Gait 83%, cognition about 46%.** These figures describe gait and memory at 6 months, close to the time of her current visit."
+          "body": ". Her planning is the most likely to improve.** Cognitive function improves in the fewest patients, so slowed planning is the symptom least likely to respond."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Gait 39%, cognition below 10%.** These are the long-term proportions among survivors, where gait benefit was more often sustained."
+          "body": ". Benefit grows with longer follow-up.** Better outcomes are reported after shorter follow-up periods, so benefit tends to wane rather than grow."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Gait 46%, cognition below 10%.** The 46% figure refers to memory improvement at 6 months. The cognitive estimate fits long-term survivors, but gait improvement persisted in 39%."
+          "body": ". Patients lacking incontinence respond best.** Patients with the full triad of gait disturbance, incontinence and cognitive deficits appear to respond best."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**After shunting for normal pressure hydrocephalus, 39% of survivors retained gait improvement at 5 years and fewer than 10% retained cognitive improvement.**\n"
+        "text": "**After shunting for normal pressure hydrocephalus, gait improves most often and cognition least often. Patients with the full triad respond best.**\n"
       },
       {
         "options": [
@@ -484747,28 +484754,29 @@
         ]
       },
       {
-        "text": "\nTrap: Gait 83% and cognition about 46% describe early response, so her current gains should not be projected unchanged to long-term follow-up.\n\nReference · Hazzard 8e, Ch. 57, p. 876."
+        "text": "\nTrap: Improvement in her planning is what the family hopes for, but cognition improves in the fewest patients after shunting.\n\nReference · Hazzard 8e, ch. 57, p. 876."
       }
-    ]
+    ],
+    "content_changed": true
   },
   {
     "id": "mcq-0689d2ccd8efb6a3add776e0",
     "sourceIndex": 7000,
     "kind": "practice",
-    "q": "A 71-year-old man with chronic kidney disease reports slower work in his small shop. He has persistent albuminuria and an estimated glomerular filtration rate of 78 mL/min per 1.73 m² over 2 years. He is alert, follows the interview well and copies a clock accurately. To track the earliest cognitive effects associated with his renal disease, which pair should the clinic prioritize?",
+    "q": "A 71-year-old man with chronic kidney disease reports slower work in his shop over a year. He is alert, follows conversation well and copies a clock accurately. His wife asks what to expect. Which statement about his cognition is supported?",
     "o": [
-      "Reasoning and concept formation",
-      "Visual construction and recall",
-      "Immediate and delayed memory",
-      "Attention and processing speed"
+      "It tends to improve with renal replacement",
+      "Memory tends to be the first domain to fail",
+      "Visuospatial loss tends to appear early on",
+      "Language tends to stay stable as it advances"
     ],
-    "c": 3,
+    "c": 0,
     "accepted": [
-      3
+      0
     ],
     "t": "Hazzard",
-    "explanation": "**Attention and processing speed can decline early in chronic kidney disease, before prominent memory and visuospatial deficits.**\n\n**A. Reasoning and concept formation.** These executive deficits become more evident in moderate disease and can miss the earlier slowing.\n**B. Visual construction and recall.** Visuospatial impairment is associated particularly with end-stage disease, while memory deficits also tend to emerge later.\n**C. Immediate and delayed memory.** These deficits are more characteristic of moderate and end-stage disease than of the earliest changes.\n**D. Attention and processing speed.** Both can fall early, which could explain slower work despite an unremarkable conversation and clock drawing.\n\nTrap: Reasoning and concept formation sound relevant to his work, but the earlier pattern affects attention and speed.\n\nReference · Hazzard 8e, Ch. 57, p. 858.",
-    "ref": "Hazzard 8e, Ch. 57, p. 858",
+    "explanation": "**Cognitive impairment in chronic kidney disease often improves or stabilizes after dialysis or renal transplantation. Early disease mainly slows attention and processing speed.**\n\n**A. It tends to improve with renal replacement.** Cognition often improves or stabilizes after dialysis or renal transplantation, which argues against vascular disease as the sole cause.\n**B. Memory tends to be the first domain to fail.** Immediate and delayed memory are impaired in the moderate and end stages, while attention and processing speed decline early.\n**C. Visuospatial loss tends to appear early on.** Visuospatial impairment belongs to end-stage disease, not to the early slowing he describes.\n**D. Language tends to stay stable as it advances.** Language may continue to decline while other domains remain stable for long periods.\n\nTrap: Memory tends to be the first domain to fail in dementia, but in kidney disease attention and processing speed decline earlier.\n\nReference · Hazzard 8e, ch. 57, pp. 858 and 860, Table 57-2.",
+    "ref": "Hazzard 8e, ch. 57, pp. 858 and 860, Table 57-2",
     "images": [],
     "topic": 75,
     "law": false,
@@ -484776,43 +484784,46 @@
     "chapterTitle": "Cognitive Changes in Normal and Pathologic Aging",
     "sourceType": "Hazzard practice",
     "sourceChecked": {
+      "release": "practice-laneC-1",
+      "route": "practice-laneC",
       "source": "Hazzard 8e",
-      "locator": "Ch. 57, p. 858",
-      "outcome": "VERIFIED"
+      "locator": "ch. 57, pp. 858 and 860, Table 57-2",
+      "outcome": "VERIFIED",
+      "changedAt": "2026-12-16T06:21:34+00:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Reasoning and concept formation.** These executive deficits become more evident in moderate disease and can miss the earlier slowing."
+          "body": ". It tends to improve with renal replacement.** Cognition often improves or stabilizes after dialysis or renal transplantation, which argues against vascular disease as the sole cause."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Visual construction and recall.** Visuospatial impairment is associated particularly with end-stage disease, while memory deficits also tend to emerge later."
+          "body": ". Memory tends to be the first domain to fail.** Immediate and delayed memory are impaired in the moderate and end stages, while attention and processing speed decline early."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Immediate and delayed memory.** These deficits are more characteristic of moderate and end-stage disease than of the earliest changes."
+          "body": ". Visuospatial loss tends to appear early on.** Visuospatial impairment belongs to end-stage disease, not to the early slowing he describes."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Attention and processing speed.** Both can fall early, which could explain slower work despite an unremarkable conversation and clock drawing."
+          "body": ". Language tends to stay stable as it advances.** Language may continue to decline while other domains remain stable for long periods."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Attention and processing speed can decline early in chronic kidney disease, before prominent memory and visuospatial deficits.**\n"
+        "text": "**Cognitive impairment in chronic kidney disease often improves or stabilizes after dialysis or renal transplantation. Early disease mainly slows attention and processing speed.**\n"
       },
       {
         "options": [
@@ -484835,9 +484846,10 @@
         ]
       },
       {
-        "text": "\nTrap: Reasoning and concept formation sound relevant to his work, but the earlier pattern affects attention and speed.\n\nReference · Hazzard 8e, Ch. 57, p. 858."
+        "text": "\nTrap: Memory tends to be the first domain to fail in dementia, but in kidney disease attention and processing speed decline earlier.\n\nReference · Hazzard 8e, ch. 57, pp. 858 and 860, Table 57-2."
       }
-    ]
+    ],
+    "content_changed": true
   },
   {
     "id": "mcq-6e23758a7adc54e35a06ebd1",
@@ -484935,20 +484947,20 @@
     "id": "mcq-ed0985fcb8cad6513cd0a189",
     "sourceIndex": 7002,
     "kind": "practice",
-    "q": "A 69-year-old engineer in cardiac rehabilitation lost speed and accuracy on design tasks immediately after bypass surgery. He is attentive and fully oriented, but his symbol coding and figure organization remain below baseline at 6 weeks. He plans to stop cognitive follow-up if he returns to work. Which estimate best supports the follow-up discussion about patients overall a year after surgery?",
+    "q": "A 69-year-old engineer lost speed and accuracy on design tasks after coronary bypass surgery. At 6 weeks he is attentive and oriented, but coding and figure organization remain below baseline. He wants to stop follow-up once back at work. Which statement about his outlook is accurate?",
     "o": [
-      "30% to 70% show cognitive dysfunction",
-      "15% to 25% show cognitive dysfunction",
-      "30% to 70% develop an amnestic syndrome",
-      "15% to 25% develop vascular dementia"
+      "His deficits are usually permanent by a year",
+      "Attention is typically spared after surgery",
+      "Bypass time does not affect his risk",
+      "He is at higher risk of later dementia"
     ],
-    "c": 1,
+    "c": 3,
     "accepted": [
-      1
+      3
     ],
     "t": "Hazzard",
-    "explanation": "**Postoperative deficits can improve, yet 15% to 25% of patients show cognitive dysfunction at 12 months after cardiac surgery.**\n\n**A. 30% to 70% show cognitive dysfunction.** This prevalence was reported at discharge, when early postoperative deficits are more common.\n**B. 15% to 25% show cognitive dysfunction.** Persistent deficits at this frequency warrant surveillance even after an apparent functional recovery.\n**C. 30% to 70% develop an amnestic syndrome.** The early postoperative pattern can involve speed, attention and spatial function, so a memory syndrome is too narrow.\n**D. 15% to 25% develop vascular dementia.** The estimate covers cognitive dysfunction broadly, while vascular dementia is a possible subsequent outcome.\n\nTrap: The 30% to 70% estimate for cognitive dysfunction describes discharge testing, not the risk at a year.\n\nReference · Hazzard 8e, Ch. 57, p. 859.",
-    "ref": "Hazzard 8e, Ch. 57, p. 859",
+    "explanation": "**Cognition often stabilizes or improves about 12 months after cardiac surgery, yet affected patients remain at higher risk of later decline. Close cognitive monitoring in the following years is recommended.**\n\n**A. His deficits are usually permanent by a year.** Postoperative cognitive function stabilizes or even improves after about 12 months in those with initial decline.\n**B. Attention is typically spared after surgery.** Problems with attention and concentration are among the deficits noted immediately after surgery.\n**C. Bypass time does not affect his risk.** Longer cardiopulmonary bypass time is one of the factors that increase the risk of postoperative decline.\n**D. He is at higher risk of later dementia.** Patients with early postoperative decline are at higher risk for continued deterioration and for several dementia types.\n\nTrap: Permanent deficits by a year sound plausible after slow early recovery, but function often stabilizes or improves around 12 months.\n\nReference · Hazzard 8e, ch. 57, p. 859.",
+    "ref": "Hazzard 8e, ch. 57, p. 859",
     "images": [],
     "topic": 75,
     "law": false,
@@ -484956,43 +484968,46 @@
     "chapterTitle": "Cognitive Changes in Normal and Pathologic Aging",
     "sourceType": "Hazzard practice",
     "sourceChecked": {
+      "release": "practice-laneC-1",
+      "route": "practice-laneC",
       "source": "Hazzard 8e",
-      "locator": "Ch. 57, p. 859",
-      "outcome": "VERIFIED"
+      "locator": "ch. 57, p. 859",
+      "outcome": "VERIFIED",
+      "changedAt": "2026-12-16T06:21:34+00:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". 30% to 70% show cognitive dysfunction.** This prevalence was reported at discharge, when early postoperative deficits are more common."
+          "body": ". His deficits are usually permanent by a year.** Postoperative cognitive function stabilizes or even improves after about 12 months in those with initial decline."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". 15% to 25% show cognitive dysfunction.** Persistent deficits at this frequency warrant surveillance even after an apparent functional recovery."
+          "body": ". Attention is typically spared after surgery.** Problems with attention and concentration are among the deficits noted immediately after surgery."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". 30% to 70% develop an amnestic syndrome.** The early postoperative pattern can involve speed, attention and spatial function, so a memory syndrome is too narrow."
+          "body": ". Bypass time does not affect his risk.** Longer cardiopulmonary bypass time is one of the factors that increase the risk of postoperative decline."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". 15% to 25% develop vascular dementia.** The estimate covers cognitive dysfunction broadly, while vascular dementia is a possible subsequent outcome."
+          "body": ". He is at higher risk of later dementia.** Patients with early postoperative decline are at higher risk for continued deterioration and for several dementia types."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Postoperative deficits can improve, yet 15% to 25% of patients show cognitive dysfunction at 12 months after cardiac surgery.**\n"
+        "text": "**Cognition often stabilizes or improves about 12 months after cardiac surgery, yet affected patients remain at higher risk of later decline. Close cognitive monitoring in the following years is recommended.**\n"
       },
       {
         "options": [
@@ -485015,9 +485030,10 @@
         ]
       },
       {
-        "text": "\nTrap: The 30% to 70% estimate for cognitive dysfunction describes discharge testing, not the risk at a year.\n\nReference · Hazzard 8e, Ch. 57, p. 859."
+        "text": "\nTrap: Permanent deficits by a year sound plausible after slow early recovery, but function often stabilizes or improves around 12 months.\n\nReference · Hazzard 8e, ch. 57, p. 859."
       }
-    ]
+    ],
+    "content_changed": true
   },
   {
     "id": "mcq-7ff5e87e900c75388d3c70d9",
@@ -485207,20 +485223,20 @@
     "id": "mcq-8f17dcaf82076af1d15cd089",
     "sourceIndex": 7005,
     "kind": "practice",
-    "q": "A 77-year-old translator presents to a memory clinic after 2 years of misplacing contracts and repeating questions. She makes semantic substitutions on picture naming and recalls 1 of 12 words after a delay, with many false recognitions. Conversation remains fluent. Which additional test pattern would support the same disease process over usual age-related word-finding difficulty?",
+    "q": "A 77-year-old translator has misplaced contracts and repeated questions for 2 years. On picture naming she makes word substitutions, and she recalls 1 of 12 words after a delay. Conversation stays fluent. Which further finding would favor Alzheimer disease over normal aging?",
     "o": [
-      "Reduced speed of spontaneous word finding",
-      "Little benefit from an initial sound cue",
-      "Early failure to repeat short sentences",
-      "Marked loss of grammatical understanding"
+      "Slower spontaneous word finding",
+      "Early failure to repeat a sentence",
+      "Little gain from a first-sound cue",
+      "Loss of grammatical understanding"
     ],
-    "c": 1,
+    "c": 2,
     "accepted": [
-      1
+      2
     ],
     "t": "Hazzard",
-    "explanation": "**In early Alzheimer disease, an initial sound often fails to rescue picture naming.**\n\n**A. Reduced speed of spontaneous word finding.** Slower spontaneous retrieval is common in normal aging. Prompting can still restore the word.\n**B. Little benefit from an initial sound cue.** Naming in Alzheimer disease often remains impaired even when the examiner supplies the first sound.\n**C. Early failure to repeat short sentences.** Repetition is usually preserved early in typical Alzheimer disease, even when naming is impaired.\n**D. Marked loss of grammatical understanding.** Syntactic processing is generally spared in mild Alzheimer disease despite impaired semantic access.\n\nTrap: Reduced speed of spontaneous word finding also occurs in normal aging, but response to a cue helps distinguish the mechanisms.\n\nReference · Hazzard 8e, Ch. 57, pp. 854, 856, 867.",
-    "ref": "Hazzard 8e, Ch. 57, pp. 854, 856, 867",
+    "explanation": "**In Alzheimer disease, confrontation naming is not rescued by phonemic cues. The word-finding pauses of normal aging improve markedly when cues are given.**\n\n**A. Slower spontaneous word finding.** Spontaneous word-finding difficulty also occurs in normal aging, where retrieval rather than storage fails.\n**B. Early failure to repeat a sentence.** Repetition and fluent speech typically remain unimpaired in early Alzheimer disease, unlike naming.\n**C. Little gain from a first-sound cue.** Unlike age-related changes, naming errors in Alzheimer disease are not helped by giving the sound the word starts with.\n**D. Loss of grammatical understanding.** Syntactic processing is typically unaffected in mild Alzheimer disease, even for complex sentences.\n\nTrap: Slower spontaneous word finding is common in Alzheimer disease, but it is just as common with age, where cues still help.\n\nReference · Hazzard 8e, ch. 57, pp. 856 and 867.",
+    "ref": "Hazzard 8e, ch. 57, pp. 856 and 867",
     "images": [],
     "topic": 75,
     "law": false,
@@ -485228,43 +485244,46 @@
     "chapterTitle": "Cognitive Changes in Normal and Pathologic Aging",
     "sourceType": "Hazzard practice",
     "sourceChecked": {
+      "release": "practice-laneC-1",
+      "route": "practice-laneC",
       "source": "Hazzard 8e",
-      "locator": "Ch. 57, pp. 854, 856, 867",
-      "outcome": "VERIFIED"
+      "locator": "ch. 57, pp. 856 and 867",
+      "outcome": "VERIFIED",
+      "changedAt": "2026-12-16T06:21:34+00:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Reduced speed of spontaneous word finding.** Slower spontaneous retrieval is common in normal aging. Prompting can still restore the word."
+          "body": ". Slower spontaneous word finding.** Spontaneous word-finding difficulty also occurs in normal aging, where retrieval rather than storage fails."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Little benefit from an initial sound cue.** Naming in Alzheimer disease often remains impaired even when the examiner supplies the first sound."
+          "body": ". Early failure to repeat a sentence.** Repetition and fluent speech typically remain unimpaired in early Alzheimer disease, unlike naming."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Early failure to repeat short sentences.** Repetition is usually preserved early in typical Alzheimer disease, even when naming is impaired."
+          "body": ". Little gain from a first-sound cue.** Unlike age-related changes, naming errors in Alzheimer disease are not helped by giving the sound the word starts with."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Marked loss of grammatical understanding.** Syntactic processing is generally spared in mild Alzheimer disease despite impaired semantic access."
+          "body": ". Loss of grammatical understanding.** Syntactic processing is typically unaffected in mild Alzheimer disease, even for complex sentences."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**In early Alzheimer disease, an initial sound often fails to rescue picture naming.**\n"
+        "text": "**In Alzheimer disease, confrontation naming is not rescued by phonemic cues. The word-finding pauses of normal aging improve markedly when cues are given.**\n"
       },
       {
         "options": [
@@ -485287,9 +485306,10 @@
         ]
       },
       {
-        "text": "\nTrap: Reduced speed of spontaneous word finding also occurs in normal aging, but response to a cue helps distinguish the mechanisms.\n\nReference · Hazzard 8e, Ch. 57, pp. 854, 856, 867."
+        "text": "\nTrap: Slower spontaneous word finding is common in Alzheimer disease, but it is just as common with age, where cues still help.\n\nReference · Hazzard 8e, ch. 57, pp. 856 and 867."
       }
-    ]
+    ],
+    "content_changed": true
   },
   {
     "id": "mcq-b75876f6594beb483f5f5e32",
@@ -486275,20 +486295,20 @@
     "id": "mcq-267d9e83001328d9cea1b4e3",
     "sourceIndex": 7017,
     "kind": "practice",
-    "q": "A 73-year-old retired surveyor attends a healthy aging clinic after difficulty remembering layouts in unfamiliar buildings. His verbal recall and performance switching between two tasks remain near the median, but delayed spatial memory is at the 12th percentile. He is fit enough for either of two supervised programs. Which pairing of program and outcome best targets his selective deficit?",
+    "q": "A 73-year-old retired surveyor keeps losing his way in unfamiliar buildings. Testing shows delayed spatial memory at the 12th percentile, with verbal recall and task switching near the median. He asks which program would best target his weak area. What should you advise?",
     "o": [
-      "Aerobic training with location recall as the outcome",
-      "Cognitive training with divided tasks as the outcome",
-      "Cognitive training with route recall as the outcome",
-      "Aerobic training with word retention as the outcome"
+      "Computerized training in multitasking",
+      "A daily ginkgo biloba supplement",
+      "Supervised aerobic exercise training",
+      "Weekly problem-solving workshops"
     ],
-    "c": 0,
+    "c": 2,
     "accepted": [
-      0
+      2
     ],
     "t": "Hazzard",
-    "explanation": "**Physical training has shown a relative advantage for spatial memory, whereas cognitive training has an advantage for multitasking and problem solving.**\n\n**A. Aerobic training with location recall as the outcome.** The affected domain is spatial memory, where physical training appears more effective in direct comparisons.\n**B. Cognitive training with divided tasks as the outcome.** This pairing targets multitasking, an area of relative strength on the current assessment.\n**C. Cognitive training with route recall as the outcome.** Route recall fits the complaint, but cognitive training has its clearer comparative advantage in problem solving and multitasking.\n**D. Aerobic training with word retention as the outcome.** Both approaches can improve memory, but verbal retention is relatively preserved in his examination.\n\nTrap: Cognitive training with route recall addresses the right symptom, but the comparative advantage for spatial performance favors physical training.\n\nReference · Hazzard 8e, Ch. 56, p. 849.",
-    "ref": "Hazzard 8e, Ch. 56, p. 849",
+    "explanation": "**Physical training appears more effective for spatial and speed memory, whereas cognitive training is more effective for problem solving and multitasking.**\n\n**A. Computerized training in multitasking.** Cognitive training has its advantage in multitasking, a skill that is near the median on his testing.\n**B. A daily ginkgo biloba supplement.** Antioxidant supplements such as ginkgo biloba have relatively subtle effects compared with dietary restriction.\n**C. Supervised aerobic exercise training.** His isolated deficit is spatial memory, the domain where physical training appears more effective than cognitive training.\n**D. Weekly problem-solving workshops.** Problem solving is where cognitive training has the edge, so workshops target a skill he has not lost.\n\nTrap: Computerized training in multitasking sounds targeted, but cognitive training helps multitasking, not his spatial deficit.\n\nReference · Hazzard 8e, ch. 56, p. 849.",
+    "ref": "Hazzard 8e, ch. 56, p. 849",
     "images": [],
     "topic": 75,
     "law": false,
@@ -486296,43 +486316,46 @@
     "chapterTitle": "The Aging Brain",
     "sourceType": "Hazzard practice",
     "sourceChecked": {
+      "release": "practice-laneC-1",
+      "route": "practice-laneC",
       "source": "Hazzard 8e",
-      "locator": "Ch. 56, p. 849",
-      "outcome": "VERIFIED"
+      "locator": "ch. 56, p. 849",
+      "outcome": "VERIFIED",
+      "changedAt": "2026-12-16T06:21:34+00:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Aerobic training with location recall as the outcome.** The affected domain is spatial memory, where physical training appears more effective in direct comparisons."
+          "body": ". Computerized training in multitasking.** Cognitive training has its advantage in multitasking, a skill that is near the median on his testing."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Cognitive training with divided tasks as the outcome.** This pairing targets multitasking, an area of relative strength on the current assessment."
+          "body": ". A daily ginkgo biloba supplement.** Antioxidant supplements such as ginkgo biloba have relatively subtle effects compared with dietary restriction."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Cognitive training with route recall as the outcome.** Route recall fits the complaint, but cognitive training has its clearer comparative advantage in problem solving and multitasking."
+          "body": ". Supervised aerobic exercise training.** His isolated deficit is spatial memory, the domain where physical training appears more effective than cognitive training."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Aerobic training with word retention as the outcome.** Both approaches can improve memory, but verbal retention is relatively preserved in his examination."
+          "body": ". Weekly problem-solving workshops.** Problem solving is where cognitive training has the edge, so workshops target a skill he has not lost."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Physical training has shown a relative advantage for spatial memory, whereas cognitive training has an advantage for multitasking and problem solving.**\n"
+        "text": "**Physical training appears more effective for spatial and speed memory, whereas cognitive training is more effective for problem solving and multitasking.**\n"
       },
       {
         "options": [
@@ -486355,9 +486378,10 @@
         ]
       },
       {
-        "text": "\nTrap: Cognitive training with route recall addresses the right symptom, but the comparative advantage for spatial performance favors physical training.\n\nReference · Hazzard 8e, Ch. 56, p. 849."
+        "text": "\nTrap: Computerized training in multitasking sounds targeted, but cognitive training helps multitasking, not his spatial deficit.\n\nReference · Hazzard 8e, ch. 56, p. 849."
       }
-    ]
+    ],
+    "content_changed": true
   },
   {
     "id": "mcq-6b184485216b623f4fda65d2",
@@ -491515,20 +491539,20 @@
     "id": "mcq-ad16a3799a05e3bbe47db7ca",
     "sourceIndex": 7074,
     "kind": "practice",
-    "q": "A 72-year-old man with obesity, type 2 diabetes and major depression is assessed before a course of antidepressant treatment. He manages medicines independently. He is slow on timed symbol substitution, recalls 3 of 10 words after a delay and loses track of a sustained attention task. The family wants to track the cognitive effects of treating his mood. Which measures should the team repeat to capture the specific improvements reported with that intervention?",
+    "q": "A 74-year-old woman with mild cognitive impairment asks what she can start this month to help her thinking. She takes metformin and a statin, and her blood pressure is controlled. Which measure should you recommend?",
     "o": [
-      "Psychomotor speed and delayed recall",
-      "Sustained attention and memory performance",
-      "Global cognition and brain imaging findings",
-      "Delayed recall and subsequent dementia risk"
+      "Daily low-dose aspirin for prevention",
+      "Tighter glucose targets with metformin",
+      "A Mediterranean hybrid diet with calorie limits",
+      "Exercise sessions with strength training"
     ],
-    "c": 0,
+    "c": 3,
     "accepted": [
-      0
+      3
     ],
     "t": "Reuben et al., Dementia Prevention and Treatment, JAMA Internal Medicine 2024",
-    "explanation": "**Treatment of major depression can improve psychomotor speed and delayed recall without establishing prevention of dementia.**\n\n**A. Psychomotor speed and delayed recall.** His timed performance and recall after a delay match the two domains that improved with antidepressants.\n**B. Sustained attention and memory performance.** Attention and memory improved in weight-loss studies conducted mainly in middle age, a different intervention and population.\n**C. Global cognition and brain imaging findings.** A dietary trial examined this combination and found no group difference at 3 years, a different comparison from treatment of depression.\n**D. Delayed recall and subsequent dementia risk.** Improved recall does not establish prevention of dementia, for which randomized treatment evidence is lacking.\n\nTrap: Attention and memory are plausible given his obesity, but that pairing comes from weight reduction studies.\n\nReference · Reuben et al., Dementia Prevention and Treatment, JAMA Internal Medicine 2024, Depression, Diet and Table 2, PDF pp. 3–4.",
-    "ref": "Reuben et al., Dementia Prevention and Treatment, JAMA Internal Medicine 2024, Depression, Diet and Table 2, PDF pp. 3–4",
+    "explanation": "**A multicomponent exercise intervention including strength training improved cognition in a randomized trial, especially in mild cognitive impairment. Aspirin, intensive glucose control and a Mediterranean hybrid diet showed no such benefit.**\n\n**A. Daily low-dose aspirin for prevention.** Aspirin was not protective against dementia in a large clinical trial.\n**B. Tighter glucose targets with metformin.** Intensive diabetes control gave no benefit over standard management for cognitive decline at 5 years.\n**C. A Mediterranean hybrid diet with calorie limits.** Three years of a Mediterranean hybrid diet with mild calorie restriction did not change global cognition compared with control.\n**D. Exercise sessions with strength training.** A multicomponent program including strength training improved cognition, particularly in people with mild cognitive impairment.\n\nTrap: A Mediterranean hybrid diet with calorie limits sounds evidence based, but its trial showed no difference in global cognition.\n\nReference · Reuben et al., Dementia Prevention and Treatment, JAMA Internal Medicine 2024, PDF pp. 3–4.",
+    "ref": "Reuben et al., Dementia Prevention and Treatment, JAMA Internal Medicine 2024, PDF pp. 3–4",
     "images": [],
     "topic": 75,
     "law": false,
@@ -491538,43 +491562,46 @@
     "bookChapter": "articles",
     "suppliedArticle": true,
     "sourceChecked": {
-      "source": "Reuben et al., Dementia Prevention and Treatment, JAMA Internal Medicine 2024",
-      "locator": "Depression, Diet and Table 2, PDF pp. 3–4",
-      "outcome": "VERIFIED"
+      "release": "practice-laneC-1",
+      "route": "practice-laneC",
+      "source": "Reuben et al.",
+      "locator": "Reuben et al., Dementia Prevention and Treatment, JAMA Internal Medicine 2024, PDF pp. 3–4",
+      "outcome": "VERIFIED",
+      "changedAt": "2026-12-16T06:21:34+00:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Psychomotor speed and delayed recall.** His timed performance and recall after a delay match the two domains that improved with antidepressants."
+          "body": ". Daily low-dose aspirin for prevention.** Aspirin was not protective against dementia in a large clinical trial."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Sustained attention and memory performance.** Attention and memory improved in weight-loss studies conducted mainly in middle age, a different intervention and population."
+          "body": ". Tighter glucose targets with metformin.** Intensive diabetes control gave no benefit over standard management for cognitive decline at 5 years."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Global cognition and brain imaging findings.** A dietary trial examined this combination and found no group difference at 3 years, a different comparison from treatment of depression."
+          "body": ". A Mediterranean hybrid diet with calorie limits.** Three years of a Mediterranean hybrid diet with mild calorie restriction did not change global cognition compared with control."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Delayed recall and subsequent dementia risk.** Improved recall does not establish prevention of dementia, for which randomized treatment evidence is lacking."
+          "body": ". Exercise sessions with strength training.** A multicomponent program including strength training improved cognition, particularly in people with mild cognitive impairment."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Treatment of major depression can improve psychomotor speed and delayed recall without establishing prevention of dementia.**\n"
+        "text": "**A multicomponent exercise intervention including strength training improved cognition in a randomized trial, especially in mild cognitive impairment. Aspirin, intensive glucose control and a Mediterranean hybrid diet showed no such benefit.**\n"
       },
       {
         "options": [
@@ -491597,9 +491624,10 @@
         ]
       },
       {
-        "text": "\nTrap: Attention and memory are plausible given his obesity, but that pairing comes from weight reduction studies.\n\nReference · Reuben et al., Dementia Prevention and Treatment, JAMA Internal Medicine 2024, Depression, Diet and Table 2, PDF pp. 3–4."
+        "text": "\nTrap: A Mediterranean hybrid diet with calorie limits sounds evidence based, but its trial showed no difference in global cognition.\n\nReference · Reuben et al., Dementia Prevention and Treatment, JAMA Internal Medicine 2024, PDF pp. 3–4."
       }
-    ]
+    ],
+    "content_changed": true
   },
   {
     "id": "mcq-74628953771900ca63df669a",
@@ -571310,5 +571338,2381 @@
         "text": "\nמלכודת: משדר מצוקה הגיע ליותר זכאים מטיפול אישי במרכז יום, אך לפחות זכאים ממוצרי ספיגה.\n\nאסמכתא · מכון מאיירס־ג׳וינט־ברוקדייל, בני 65+ בישראל, שנתון סטטיסטי 2024, לוח 4.6 והערות 1–3, עמ׳ 291."
       }
     ]
+  },
+  {
+    "id": "mcq-3000e1bbf51ce0f5cca63cd5",
+    "sourceIndex": 30001,
+    "kind": "practice",
+    "q": "An 81-year-old woman is muddled on the second day after hip surgery. She repeats only 4 digits forward, loses track saying the months backward from December, and recalls all 3 words after 3 minutes. Which interpretation fits these findings?",
+    "o": [
+      "Amnestic storage deficit of early dementia",
+      "Normal attention span for her age",
+      "Retrieval deficit of subcortical disease",
+      "Impaired attention of a confusional state"
+    ],
+    "c": 3,
+    "accepted": [
+      3
+    ],
+    "t": "Hazzard",
+    "explanation": "**A forward digit span below 5 is abnormal, and impaired attention is the hallmark of confusional states such as delirium.**\n\n**A. Amnestic storage deficit of early dementia.** She recalled all 3 words after a delay, so new learning is not the failing step.\n**B. Normal attention span for her age.** A normal forward span is 7 digits, so 4 is well below what age alone explains.\n**C. Retrieval deficit of subcortical disease.** Recall was intact without clues, so there is no retrieval failure to explain.\n**D. Impaired attention of a confusional state.** Her span of 4 digits is below the abnormal cutoff of 5. Losing track of the months backward shows poor concentration as well.\n\nTrap: Normal attention span for her age is tempting in an older patient, but a forward span of 4 is abnormal at any age.\n\nReference · Hazzard 8e, ch. 9, p. 139.",
+    "ref": "Hazzard 8e, ch. 9, p. 139",
+    "images": [],
+    "topic": 75,
+    "law": false,
+    "chapter": "9",
+    "chapterTitle": "Mental Status and Neurologic Examination",
+    "sourceType": "Hazzard practice",
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Amnestic storage deficit of early dementia.** She recalled all 3 words after a delay, so new learning is not the failing step."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Normal attention span for her age.** A normal forward span is 7 digits, so 4 is well below what age alone explains."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Retrieval deficit of subcortical disease.** Recall was intact without clues, so there is no retrieval failure to explain."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Impaired attention of a confusional state.** Her span of 4 digits is below the abnormal cutoff of 5. Losing track of the months backward shows poor concentration as well."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**A forward digit span below 5 is abnormal, and impaired attention is the hallmark of confusional states such as delirium.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Normal attention span for her age is tempting in an older patient, but a forward span of 4 is abnormal at any age.\n\nReference · Hazzard 8e, ch. 9, p. 139."
+      }
+    ],
+    "sourceChecked": {
+      "source": "Hazzard 8e",
+      "locator": "ch. 9, p. 139",
+      "outcome": "VERIFIED"
+    }
+  },
+  {
+    "id": "mcq-94410de3b4439193da686348",
+    "sourceIndex": 30002,
+    "kind": "practice",
+    "q": "A 76-year-old man is asked to draw a clock showing ten past eleven. He starts with a very small circle, then crowds the numbers so several spill outside it. All 12 numbers appear on both sides. What does this drawing most suggest?",
+    "o": [
+      "Executive dysfunction with poor planning",
+      "Neglect of one half of the clock face",
+      "Perseveration on one repeated element",
+      "Semantic loss of what a clock looks like"
+    ],
+    "c": 0,
+    "accepted": [
+      0
+    ],
+    "t": "Hazzard",
+    "explanation": "**A clock face too small to hold the numbers reflects poor planning from executive dysfunction. Unilateral neglect instead leaves half of the clock face empty.**\n\n**A. Executive dysfunction with poor planning.** Drawing a face too small for its numbers is the planning error typical of executive dysfunction.\n**B. Neglect of one half of the clock face.** Neglect makes the patient ignore half of the clock face, whereas his numbers appear on both sides.\n**C. Perseveration on one repeated element.** Perseveration repeats parts of a figure, while his error is a face too small for its contents.\n**D. Semantic loss of what a clock looks like.** Semantic loss erodes knowledge about objects, but he knows exactly which numbers a clock needs.\n\nTrap: Neglect of one half of the clock face comes to mind with crowded numbers, but neglect leaves one side empty.\n\nReference · Hazzard 8e, ch. 9, pp. 139–140.",
+    "ref": "Hazzard 8e, ch. 9, pp. 139–140",
+    "images": [],
+    "topic": 75,
+    "law": false,
+    "chapter": "9",
+    "chapterTitle": "Mental Status and Neurologic Examination",
+    "sourceType": "Hazzard practice",
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Executive dysfunction with poor planning.** Drawing a face too small for its numbers is the planning error typical of executive dysfunction."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Neglect of one half of the clock face.** Neglect makes the patient ignore half of the clock face, whereas his numbers appear on both sides."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Perseveration on one repeated element.** Perseveration repeats parts of a figure, while his error is a face too small for its contents."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Semantic loss of what a clock looks like.** Semantic loss erodes knowledge about objects, but he knows exactly which numbers a clock needs."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**A clock face too small to hold the numbers reflects poor planning from executive dysfunction. Unilateral neglect instead leaves half of the clock face empty.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Neglect of one half of the clock face comes to mind with crowded numbers, but neglect leaves one side empty.\n\nReference · Hazzard 8e, ch. 9, pp. 139–140."
+      }
+    ],
+    "sourceChecked": {
+      "source": "Hazzard 8e",
+      "locator": "ch. 9, pp. 139–140",
+      "outcome": "VERIFIED"
+    }
+  },
+  {
+    "id": "mcq-e8829015d515c43ed7936ab8",
+    "sourceIndex": 30003,
+    "kind": "practice",
+    "q": "An 84-year-old man in clinic fails to follow two-step spoken commands, though his speech is fluent and well formed and he names objects correctly. His daughter reports that he turns the television up loudly. What should come next?",
+    "o": [
+      "Brain imaging for a left parietotemporal lesion",
+      "Referral to speech therapy for aphasia",
+      "Test his hearing before rescoring comprehension",
+      "Full neuropsychological testing battery"
+    ],
+    "c": 2,
+    "accepted": [
+      2
+    ],
+    "t": "Hazzard",
+    "explanation": "**Failure to follow commands in an older adult may reflect hearing loss rather than impaired comprehension. Hearing must be established before comprehension is tested.**\n\n**A. Brain imaging for a left parietotemporal lesion.** Impaired comprehension usually implies left parietotemporal dysfunction, but that inference needs intact hearing first.\n**B. Referral to speech therapy for aphasia.** Fluent aphasia brings empty speech, whereas his speech is well formed and his naming is correct.\n**C. Test his hearing before rescoring comprehension.** His television habit suggests hearing loss, which can mimic a comprehension deficit and must be excluded first.\n**D. Full neuropsychological testing battery.** Hearing loss should be ruled out as a contributor to comprehension difficulty before formal testing interprets it.\n\nTrap: Brain imaging for a left parietotemporal lesion fits a true comprehension deficit, but hearing loss can mimic one.\n\nReference · Hazzard 8e, ch. 9, pp. 139–140; ch. 57, p. 855.",
+    "ref": "Hazzard 8e, ch. 9, pp. 139–140; ch. 57, p. 855",
+    "images": [],
+    "topic": 75,
+    "law": false,
+    "chapter": "9",
+    "chapterTitle": "Mental Status and Neurologic Examination",
+    "sourceType": "Hazzard practice",
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Brain imaging for a left parietotemporal lesion.** Impaired comprehension usually implies left parietotemporal dysfunction, but that inference needs intact hearing first."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Referral to speech therapy for aphasia.** Fluent aphasia brings empty speech, whereas his speech is well formed and his naming is correct."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Test his hearing before rescoring comprehension.** His television habit suggests hearing loss, which can mimic a comprehension deficit and must be excluded first."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Full neuropsychological testing battery.** Hearing loss should be ruled out as a contributor to comprehension difficulty before formal testing interprets it."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**Failure to follow commands in an older adult may reflect hearing loss rather than impaired comprehension. Hearing must be established before comprehension is tested.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Brain imaging for a left parietotemporal lesion fits a true comprehension deficit, but hearing loss can mimic one.\n\nReference · Hazzard 8e, ch. 9, pp. 139–140; ch. 57, p. 855."
+      }
+    ],
+    "sourceChecked": {
+      "source": "Hazzard 8e",
+      "locator": "ch. 9, pp. 139–140; ch. 57, p. 855",
+      "outcome": "VERIFIED"
+    }
+  },
+  {
+    "id": "mcq-b737699ea742e2ac8d609885",
+    "sourceIndex": 30004,
+    "kind": "practice",
+    "q": "A 66-year-old woman is brought after a family crisis. She cannot recall her wedding or the births of her children, yet she describes this week's appointments accurately and learns 8 of 10 new words. Which diagnosis best fits?",
+    "o": [
+      "Early Alzheimer disease",
+      "Psychogenic memory loss",
+      "Post-traumatic retrograde amnesia",
+      "Semantic variant dementia"
+    ],
+    "c": 1,
+    "accepted": [
+      1
+    ],
+    "t": "Hazzard",
+    "explanation": "**Loss of major remote life events with intact recent memory and learning suggests psychogenic memory loss. Organic amnesia spares remote memory beyond the retrograde period.**\n\n**A. Early Alzheimer disease.** Alzheimer disease impairs recent episodic recall first, while remote memory remains relatively intact until later stages.\n**B. Psychogenic memory loss.** Not recalling a marriage or the births of children while recent memory works is the variable pattern of psychogenic memory loss.\n**C. Post-traumatic retrograde amnesia.** Retrograde amnesia covers a period around the onset, with intact remote memory beyond it, rather than lifelong milestones.\n**D. Semantic variant dementia.** Semantic dementia erodes knowledge of objects, people, facts and words, not personal milestones with intact learning.\n\nTrap: Early Alzheimer disease is the usual worry, but it impairs new learning first and spares remote memory until later.\n\nReference · Hazzard 8e, ch. 9, p. 139; ch. 57, p. 867.",
+    "ref": "Hazzard 8e, ch. 9, p. 139; ch. 57, p. 867",
+    "images": [],
+    "topic": 75,
+    "law": false,
+    "chapter": "9",
+    "chapterTitle": "Mental Status and Neurologic Examination",
+    "sourceType": "Hazzard practice",
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Early Alzheimer disease.** Alzheimer disease impairs recent episodic recall first, while remote memory remains relatively intact until later stages."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Psychogenic memory loss.** Not recalling a marriage or the births of children while recent memory works is the variable pattern of psychogenic memory loss."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Post-traumatic retrograde amnesia.** Retrograde amnesia covers a period around the onset, with intact remote memory beyond it, rather than lifelong milestones."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Semantic variant dementia.** Semantic dementia erodes knowledge of objects, people, facts and words, not personal milestones with intact learning."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**Loss of major remote life events with intact recent memory and learning suggests psychogenic memory loss. Organic amnesia spares remote memory beyond the retrograde period.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Early Alzheimer disease is the usual worry, but it impairs new learning first and spares remote memory until later.\n\nReference · Hazzard 8e, ch. 9, p. 139; ch. 57, p. 867."
+      }
+    ],
+    "sourceChecked": {
+      "source": "Hazzard 8e",
+      "locator": "ch. 9, p. 139; ch. 57, p. 867",
+      "outcome": "VERIFIED"
+    }
+  },
+  {
+    "id": "mcq-d5188f3d1d54958ee181b4dc",
+    "sourceIndex": 30005,
+    "kind": "practice",
+    "q": "A 68-year-old man had a frontal head injury in a fall a year ago. His wife reports poor judgment and repetitive actions. He repeats 6 digits forward but only 2 backward, and his memory recall is normal. What do these results show?",
+    "o": [
+      "Reduced simple attention span",
+      "Hippocampal failure of memory storage",
+      "Normal span performance for age",
+      "Executive and mental control deficit"
+    ],
+    "c": 3,
+    "accepted": [
+      3
+    ],
+    "t": "Hazzard",
+    "explanation": "**A backward digit span below 3 is abnormal and reflects impaired mental control and executive function. A forward span of 6 keeps simple attention in the normal range.**\n\n**A. Reduced simple attention span.** Simple attention is judged by forward span, abnormal below 5, and his 6 digits are normal.\n**B. Hippocampal failure of memory storage.** His recall is normal, so there is no storage failure of the hippocampal-thalamic circuit.\n**C. Normal span performance for age.** A normal backward span is 5 digits, so 2 is well below what age explains.\n**D. Executive and mental control deficit.** Only 2 digits backward falls below the abnormal threshold of 3. Head trauma is a common cause of executive dysfunction.\n\nTrap: Reduced simple attention span seems likely after any brain injury, but his forward span of 6 is normal.\n\nReference · Hazzard 8e, ch. 9, pp. 139 and 141.",
+    "ref": "Hazzard 8e, ch. 9, pp. 139 and 141",
+    "images": [],
+    "topic": 75,
+    "law": false,
+    "chapter": "9",
+    "chapterTitle": "Mental Status and Neurologic Examination",
+    "sourceType": "Hazzard practice",
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Reduced simple attention span.** Simple attention is judged by forward span, abnormal below 5, and his 6 digits are normal."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Hippocampal failure of memory storage.** His recall is normal, so there is no storage failure of the hippocampal-thalamic circuit."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Normal span performance for age.** A normal backward span is 5 digits, so 2 is well below what age explains."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Executive and mental control deficit.** Only 2 digits backward falls below the abnormal threshold of 3. Head trauma is a common cause of executive dysfunction."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**A backward digit span below 3 is abnormal and reflects impaired mental control and executive function. A forward span of 6 keeps simple attention in the normal range.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Reduced simple attention span seems likely after any brain injury, but his forward span of 6 is normal.\n\nReference · Hazzard 8e, ch. 9, pp. 139 and 141."
+      }
+    ],
+    "sourceChecked": {
+      "source": "Hazzard 8e",
+      "locator": "ch. 9, pp. 139 and 141",
+      "outcome": "VERIFIED"
+    }
+  },
+  {
+    "id": "mcq-1106311276143090e0b74e3d",
+    "sourceIndex": 30006,
+    "kind": "practice",
+    "q": "An 83-year-old man in the emergency department is fully alert. On the 4AT he gives his age and birth date but misnames the hospital and the year, and stops after 5 months backward. His son reports no change over 2 weeks. What does the score indicate?",
+    "o": [
+      "Possible delirium needing a cause",
+      "Possible cognitive impairment",
+      "Delirium or impairment unlikely",
+      "Untestable owing to inattention"
+    ],
+    "c": 1,
+    "accepted": [
+      1
+    ],
+    "t": "Hazzard",
+    "explanation": "**His 4AT total is 3, which falls in the range of 1 to 3 for possible cognitive impairment.**\n\n**A. Possible delirium needing a cause.** A total of 4 or more is needed to flag possible delirium, and his score is 3 with no acute change.\n**B. Possible cognitive impairment.** Two AMT4 errors score 2 and stopping at 5 months scores 1, for a total of 3. That total lies in the range of 1 to 3 for possible cognitive impairment.\n**C. Delirium or impairment unlikely.** A score of 0 would make delirium or cognitive impairment unlikely, but he lost 3 points.\n**D. Untestable owing to inattention.** Untestable applies to a patient who cannot start because unwell, drowsy or inattentive, whereas he started and reached 5 months.\n\nTrap: Possible delirium needing a cause is tempting in an emergency patient, but the delirium range starts at 4 and his son reports no acute change.\n\nReference · Hazzard 8e, ch. 15, p. 211, Figure 15-2.",
+    "ref": "Hazzard 8e, ch. 15, p. 211, Figure 15-2",
+    "images": [],
+    "topic": 75,
+    "law": false,
+    "chapter": "15",
+    "chapterTitle": "Emergency Department Care",
+    "sourceType": "Hazzard practice",
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Possible delirium needing a cause.** A total of 4 or more is needed to flag possible delirium, and his score is 3 with no acute change."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Possible cognitive impairment.** Two AMT4 errors score 2 and stopping at 5 months scores 1, for a total of 3. That total lies in the range of 1 to 3 for possible cognitive impairment."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Delirium or impairment unlikely.** A score of 0 would make delirium or cognitive impairment unlikely, but he lost 3 points."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Untestable owing to inattention.** Untestable applies to a patient who cannot start because unwell, drowsy or inattentive, whereas he started and reached 5 months."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**His 4AT total is 3, which falls in the range of 1 to 3 for possible cognitive impairment.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Possible delirium needing a cause is tempting in an emergency patient, but the delirium range starts at 4 and his son reports no acute change.\n\nReference · Hazzard 8e, ch. 15, p. 211, Figure 15-2."
+      }
+    ],
+    "sourceChecked": {
+      "source": "Hazzard 8e",
+      "locator": "ch. 15, p. 211, Figure 15-2",
+      "outcome": "VERIFIED"
+    }
+  },
+  {
+    "id": "mcq-02b149504ce27c8218f4a7db",
+    "sourceIndex": 30007,
+    "kind": "practice",
+    "q": "A 77-year-old woman is seen in the emergency department after a minor fall, with delirium excluded. On the Ottawa 3DY she names the day and year and spells the word backward perfectly, but gives the date as the 14th when it is the 15th. How should this screen be read?",
+    "o": [
+      "Normal for her age and schooling",
+      "Suggestive of delirium instead",
+      "Indeterminate until a second error",
+      "Consistent with possible dementia"
+    ],
+    "c": 3,
+    "accepted": [
+      3
+    ],
+    "t": "Hazzard",
+    "explanation": "**On the Ottawa 3DY, a single incorrect response on any of its four items is consistent with dementia.**\n\n**A. Normal for her age and schooling.** Education does not excuse the error, and screens of this kind miss dementia in highly educated people rather than overcall it.\n**B. Suggestive of delirium instead.** Delirium has already been excluded, and this instrument is a dementia screen, not a delirium screen.\n**C. Indeterminate until a second error.** There is no need for a second error, because a single incorrect response already makes the screen positive.\n**D. Consistent with possible dementia.** Her single error is enough, since any incorrect response on the four items is consistent with dementia.\n\nTrap: Normal for her age and schooling seems fair for a near-perfect performance, but any single error counts on this screen.\n\nReference · Hazzard 8e, ch. 15, pp. 212–213, Figure 15-3.",
+    "ref": "Hazzard 8e, ch. 15, pp. 212–213, Figure 15-3",
+    "images": [],
+    "topic": 75,
+    "law": false,
+    "chapter": "15",
+    "chapterTitle": "Emergency Department Care",
+    "sourceType": "Hazzard practice",
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Normal for her age and schooling.** Education does not excuse the error, and screens of this kind miss dementia in highly educated people rather than overcall it."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Suggestive of delirium instead.** Delirium has already been excluded, and this instrument is a dementia screen, not a delirium screen."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Indeterminate until a second error.** There is no need for a second error, because a single incorrect response already makes the screen positive."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Consistent with possible dementia.** Her single error is enough, since any incorrect response on the four items is consistent with dementia."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**On the Ottawa 3DY, a single incorrect response on any of its four items is consistent with dementia.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Normal for her age and schooling seems fair for a near-perfect performance, but any single error counts on this screen.\n\nReference · Hazzard 8e, ch. 15, pp. 212–213, Figure 15-3."
+      }
+    ],
+    "sourceChecked": {
+      "source": "Hazzard 8e",
+      "locator": "ch. 15, pp. 212–213, Figure 15-3",
+      "outcome": "VERIFIED"
+    }
+  },
+  {
+    "id": "mcq-86c1510d1129896f985e1da2",
+    "sourceIndex": 30008,
+    "kind": "practice",
+    "q": "A 75-year-old retired professor in the emergency department answers every item of the Abbreviated Mental Test (AMT-4) correctly. Delirium has been excluded. His wife, who sees him daily, says he now repeats stories and misses appointments. Which screen should be used next?",
+    "o": [
+      "The Ottawa 3DY questions",
+      "The 4AT delirium screen",
+      "The caregiver-completed AD8",
+      "Months of the year backward"
+    ],
+    "c": 2,
+    "accepted": [
+      2
+    ],
+    "t": "Hazzard",
+    "explanation": "**Performance screens such as the Abbreviated Mental Test (AMT-4) and Ottawa 3DY often miss dementia in highly educated people. The caregiver AD8 avoids this by asking a care partner about change from baseline.**\n\n**A. The Ottawa 3DY questions.** The Ottawa 3DY is another performance test of the patient and shares the false negatives seen in highly educated people.\n**B. The 4AT delirium screen.** The 4AT screens for delirium, which has already been excluded in this patient.\n**C. The caregiver-completed AD8.** A knowledgeable care partner reports change from baseline, so the caregiver AD8 does not lose sensitivity with high education.\n**D. Months of the year backward.** Months backward test attention, the domain of delirium screens, and cannot capture the change his wife describes.\n\nTrap: The Ottawa 3DY questions are quick, but like the AMT-4 they test the patient and miss dementia in highly educated people.\n\nReference · Hazzard 8e, ch. 15, pp. 210–213, Figures 15-2 and 15-3.",
+    "ref": "Hazzard 8e, ch. 15, pp. 210–213, Figures 15-2 and 15-3",
+    "images": [],
+    "topic": 75,
+    "law": false,
+    "chapter": "15",
+    "chapterTitle": "Emergency Department Care",
+    "sourceType": "Hazzard practice",
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". The Ottawa 3DY questions.** The Ottawa 3DY is another performance test of the patient and shares the false negatives seen in highly educated people."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". The 4AT delirium screen.** The 4AT screens for delirium, which has already been excluded in this patient."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". The caregiver-completed AD8.** A knowledgeable care partner reports change from baseline, so the caregiver AD8 does not lose sensitivity with high education."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Months of the year backward.** Months backward test attention, the domain of delirium screens, and cannot capture the change his wife describes."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**Performance screens such as the Abbreviated Mental Test (AMT-4) and Ottawa 3DY often miss dementia in highly educated people. The caregiver AD8 avoids this by asking a care partner about change from baseline.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: The Ottawa 3DY questions are quick, but like the AMT-4 they test the patient and miss dementia in highly educated people.\n\nReference · Hazzard 8e, ch. 15, pp. 210–213, Figures 15-2 and 15-3."
+      }
+    ],
+    "sourceChecked": {
+      "source": "Hazzard 8e",
+      "locator": "ch. 15, pp. 210–213, Figures 15-2 and 15-3",
+      "outcome": "VERIFIED"
+    }
+  },
+  {
+    "id": "mcq-99d5de6d8c025ce4f56d86ee",
+    "sourceIndex": 30009,
+    "kind": "practice",
+    "q": "An 80-year-old woman is ready for discharge from the emergency department after treatment of cellulitis. Delirium is excluded, but her caregiver AD8 score is 3 and she misstates the year. She lives with her daughter. What is the best next step?",
+    "o": [
+      "Discharge with adapted transition planning",
+      "Admission for an inpatient dementia workup",
+      "Discharge with a diagnosis of dementia",
+      "Routine discharge, as delirium is excluded"
+    ],
+    "c": 0,
+    "accepted": [
+      0
+    ],
+    "t": "Hazzard",
+    "explanation": "**A positive emergency dementia screen calls for adapted transitions of care rather than reflexive admission. These screens are not diagnostic of dementia.**\n\n**A. Discharge with adapted transition planning.** Her positive screen warrants adapting the handover and follow-up for suspected cognitive dysfunction.\n**B. Admission for an inpatient dementia workup.** Reflexive hospital admission is probably not the appropriate response to suspected cognitive dysfunction.\n**C. Discharge with a diagnosis of dementia.** Emergency screening tools are not diagnostic for dementia and need later formal evaluation.\n**D. Routine discharge, as delirium is excluded.** Cognitive dysfunction without delirium is still linked to falls, return visits and readmissions.\n\nTrap: Admission for an inpatient dementia workup feels thorough, but reflexive admission is not the appropriate response to a positive screen.\n\nReference · Hazzard 8e, ch. 15, pp. 212–213.",
+    "ref": "Hazzard 8e, ch. 15, pp. 212–213",
+    "images": [],
+    "topic": 75,
+    "law": false,
+    "chapter": "15",
+    "chapterTitle": "Emergency Department Care",
+    "sourceType": "Hazzard practice",
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Discharge with adapted transition planning.** Her positive screen warrants adapting the handover and follow-up for suspected cognitive dysfunction."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Admission for an inpatient dementia workup.** Reflexive hospital admission is probably not the appropriate response to suspected cognitive dysfunction."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Discharge with a diagnosis of dementia.** Emergency screening tools are not diagnostic for dementia and need later formal evaluation."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Routine discharge, as delirium is excluded.** Cognitive dysfunction without delirium is still linked to falls, return visits and readmissions."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**A positive emergency dementia screen calls for adapted transitions of care rather than reflexive admission. These screens are not diagnostic of dementia.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Admission for an inpatient dementia workup feels thorough, but reflexive admission is not the appropriate response to a positive screen.\n\nReference · Hazzard 8e, ch. 15, pp. 212–213."
+      }
+    ],
+    "sourceChecked": {
+      "source": "Hazzard 8e",
+      "locator": "ch. 15, pp. 212–213",
+      "outcome": "VERIFIED"
+    }
+  },
+  {
+    "id": "mcq-bc448c7f4bcb7a0d39df3c0d",
+    "sourceIndex": 30010,
+    "kind": "practice",
+    "q": "A 72-year-old accountant worries about dementia because names escape her mid-sentence. The word usually comes once a friend gives the first sound, and she remains fully independent. Her vocabulary and delayed recall are normal for age. Which explanation fits best?",
+    "o": [
+      "Storage loss of early Alzheimer disease",
+      "Retrieval slowing of normal aging",
+      "Primary progressive aphasia",
+      "Semantic loss of word meaning"
+    ],
+    "c": 1,
+    "accepted": [
+      1
+    ],
+    "t": "Hazzard",
+    "explanation": "**Spontaneous word-finding failure in normal aging reflects retrieval rather than storage, so cues produce marked improvement. Alzheimer naming errors are not rescued by phonemic cues.**\n\n**A. Storage loss of early Alzheimer disease.** In Alzheimer disease, phonemic cues rarely help naming, and her delayed recall is normal.\n**B. Retrieval slowing of normal aging.** Cue-responsive word-finding pauses with stable vocabulary match the tip-of-the-tongue retrieval problem of normal aging.\n**C. Primary progressive aphasia.** Progressive nonfluent aphasia brings agrammatism, paraphasias and anomia rather than isolated cue-responsive pauses.\n**D. Semantic loss of word meaning.** Loss of word meaning would erode vocabulary, which stays stable in later years and is normal in her.\n\nTrap: Storage loss of early Alzheimer disease is her fear, but cues fail in that condition and help her.\n\nReference · Hazzard 8e, ch. 57, pp. 856 and 867; ch. 9, p. 139.",
+    "ref": "Hazzard 8e, ch. 57, pp. 856 and 867; ch. 9, p. 139",
+    "images": [],
+    "topic": 75,
+    "law": false,
+    "chapter": "57",
+    "chapterTitle": "Cognitive Changes in Normal and Pathologic Aging",
+    "sourceType": "Hazzard practice",
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Storage loss of early Alzheimer disease.** In Alzheimer disease, phonemic cues rarely help naming, and her delayed recall is normal."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Retrieval slowing of normal aging.** Cue-responsive word-finding pauses with stable vocabulary match the tip-of-the-tongue retrieval problem of normal aging."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Primary progressive aphasia.** Progressive nonfluent aphasia brings agrammatism, paraphasias and anomia rather than isolated cue-responsive pauses."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Semantic loss of word meaning.** Loss of word meaning would erode vocabulary, which stays stable in later years and is normal in her."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**Spontaneous word-finding failure in normal aging reflects retrieval rather than storage, so cues produce marked improvement. Alzheimer naming errors are not rescued by phonemic cues.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Storage loss of early Alzheimer disease is her fear, but cues fail in that condition and help her.\n\nReference · Hazzard 8e, ch. 57, pp. 856 and 867; ch. 9, p. 139."
+      }
+    ],
+    "sourceChecked": {
+      "source": "Hazzard 8e",
+      "locator": "ch. 57, pp. 856 and 867; ch. 9, p. 139",
+      "outcome": "VERIFIED"
+    }
+  },
+  {
+    "id": "mcq-1fedbad3de1497edafbdec95",
+    "sourceIndex": 30011,
+    "kind": "practice",
+    "q": "A 78-year-old retired bank manager scores slightly below average on a timed card-sorting task during a research visit. He manages his own finances, drives and organizes family events without help. His daughter asks whether he has a dementing illness. What is the best next step?",
+    "o": [
+      "Judge him by his real-world function",
+      "Diagnose mild cognitive impairment",
+      "Order amyloid imaging to settle this",
+      "Repeat the sorting task untimed"
+    ],
+    "c": 0,
+    "accepted": [
+      0
+    ],
+    "t": "Hazzard",
+    "explanation": "**Executive test scores decline slightly with normal aging, but real-world executive function is little affected. Actual functional abilities must be assessed alongside the test results.**\n\n**A. Judge him by his real-world function.** His independence in finances, driving and planning shows intact real-world executive function, which outweighs a slightly low score.\n**B. Diagnose mild cognitive impairment.** Scores are usually considered abnormal at 1 to 1.5 standard deviations below the mean, not slightly below average.\n**C. Order amyloid imaging to settle this.** Biomarker criteria are not yet recommended or widely used for clinical diagnosis.\n**D. Repeat the sorting task untimed.** Slower processing speed may explain lower executive scores, but retesting still ignores how he functions day to day.\n\nTrap: Diagnose mild cognitive impairment sounds prudent after a low score, but normal aging lowers executive scores slightly while daily function stays intact.\n\nReference · Hazzard 8e, ch. 57, pp. 854 and 869.",
+    "ref": "Hazzard 8e, ch. 57, pp. 854 and 869",
+    "images": [],
+    "topic": 75,
+    "law": false,
+    "chapter": "57",
+    "chapterTitle": "Cognitive Changes in Normal and Pathologic Aging",
+    "sourceType": "Hazzard practice",
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Judge him by his real-world function.** His independence in finances, driving and planning shows intact real-world executive function, which outweighs a slightly low score."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Diagnose mild cognitive impairment.** Scores are usually considered abnormal at 1 to 1.5 standard deviations below the mean, not slightly below average."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Order amyloid imaging to settle this.** Biomarker criteria are not yet recommended or widely used for clinical diagnosis."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Repeat the sorting task untimed.** Slower processing speed may explain lower executive scores, but retesting still ignores how he functions day to day."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**Executive test scores decline slightly with normal aging, but real-world executive function is little affected. Actual functional abilities must be assessed alongside the test results.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Diagnose mild cognitive impairment sounds prudent after a low score, but normal aging lowers executive scores slightly while daily function stays intact.\n\nReference · Hazzard 8e, ch. 57, pp. 854 and 869."
+      }
+    ],
+    "sourceChecked": {
+      "source": "Hazzard 8e",
+      "locator": "ch. 57, pp. 854 and 869",
+      "outcome": "VERIFIED"
+    }
+  },
+  {
+    "id": "mcq-26e987c8c112a6aed081ad07",
+    "sourceIndex": 30012,
+    "kind": "practice",
+    "q": "A 74-year-old woman acquires a 12-word list over 5 trials, reaching 8 words, fewer than younger adults. After 30 minutes she recalls 7 of the 8 words she acquired and recognizes the rest. Her daily function is intact. Which interpretation fits best?",
+    "o": [
+      "Rapid forgetting of new material",
+      "Slow learning with normal retention",
+      "Retrieval failure from executive loss",
+      "Storage loss of amnestic impairment"
+    ],
+    "c": 1,
+    "accepted": [
+      1
+    ],
+    "t": "Hazzard",
+    "explanation": "**Healthy older adults learn more slowly but keep a stable proportion of what they learned, here 7 of 8 words at delayed recall. Rapid forgetting is the hallmark of Alzheimer disease.**\n\n**A. Rapid forgetting of new material.** Rapid forgetting would erode most of what she learned within the delay, whereas she kept 7 of 8 words.\n**B. Slow learning with normal retention.** She retained 7 of the 8 words she learned, a stable proportion, while her learning curve was slower, as expected with age.\n**C. Retrieval failure from executive loss.** Abnormal recall with intact recognition marks executive dysfunction, but her free recall after the delay was nearly complete.\n**D. Storage loss of amnestic impairment.** Storage loss is not helped by clues or recognition, whereas she recognized every word she missed.\n\nTrap: Rapid forgetting of new material is suggested by her low total, but the deciding measure is the proportion retained after the delay.\n\nReference · Hazzard 8e, ch. 57, pp. 855 and 867; ch. 9, pp. 139 and 141.",
+    "ref": "Hazzard 8e, ch. 57, pp. 855 and 867; ch. 9, pp. 139 and 141",
+    "images": [],
+    "topic": 75,
+    "law": false,
+    "chapter": "57",
+    "chapterTitle": "Cognitive Changes in Normal and Pathologic Aging",
+    "sourceType": "Hazzard practice",
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Rapid forgetting of new material.** Rapid forgetting would erode most of what she learned within the delay, whereas she kept 7 of 8 words."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Slow learning with normal retention.** She retained 7 of the 8 words she learned, a stable proportion, while her learning curve was slower, as expected with age."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Retrieval failure from executive loss.** Abnormal recall with intact recognition marks executive dysfunction, but her free recall after the delay was nearly complete."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Storage loss of amnestic impairment.** Storage loss is not helped by clues or recognition, whereas she recognized every word she missed."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**Healthy older adults learn more slowly but keep a stable proportion of what they learned, here 7 of 8 words at delayed recall. Rapid forgetting is the hallmark of Alzheimer disease.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Rapid forgetting of new material is suggested by her low total, but the deciding measure is the proportion retained after the delay.\n\nReference · Hazzard 8e, ch. 57, pp. 855 and 867; ch. 9, pp. 139 and 141."
+      }
+    ],
+    "sourceChecked": {
+      "source": "Hazzard 8e",
+      "locator": "ch. 57, pp. 855 and 867; ch. 9, pp. 139 and 141",
+      "outcome": "VERIFIED"
+    }
+  },
+  {
+    "id": "mcq-ef884497cc02bdaa1dd83018",
+    "sourceIndex": 30013,
+    "kind": "practice",
+    "q": "A 70-year-old woman reports 6 months of fatigue, weight gain and forgetfulness. She recalls 3 of 10 words after a delay but recognizes 9 of the 10 on a list. Speech and vocabulary are normal. Which test should be checked first?",
+    "o": [
+      "Amyloid positron emission tomography",
+      "Electroencephalogram for seizures",
+      "Thyroid-stimulating hormone level",
+      "Brain magnetic resonance imaging"
+    ],
+    "c": 2,
+    "accepted": [
+      2
+    ],
+    "t": "Hazzard",
+    "explanation": "**Hypothyroid memory loss affects retrieval, so recognition of 9 of 10 words can outstrip free recall of 3. Thyroid abnormalities are treatable contributors that should be routinely checked in cognitive decline.**\n\n**A. Amyloid positron emission tomography.** Amyloid imaging probes Alzheimer pathology, and biomarker criteria are not yet used in routine clinical diagnosis.\n**B. Electroencephalogram for seizures.** Systemic illness is ruled out with laboratory blood tests, and nothing here suggests seizures.\n**C. Thyroid-stimulating hormone level.** Fatigue and weight gain with poor recall but preserved recognition fit hypothyroid retrieval failure. Replacement therapy frequently improves cognition.\n**D. Brain magnetic resonance imaging.** Structural imaging looks for stroke, tumor or hydrocephalus, but her profile points to a treatable systemic cause first.\n\nTrap: Amyloid positron emission tomography targets the dreaded diagnosis, but her intact recognition points to retrieval failure rather than Alzheimer storage loss.\n\nReference · Hazzard 8e, ch. 57, pp. 861–862 and 869.",
+    "ref": "Hazzard 8e, ch. 57, pp. 861–862 and 869",
+    "images": [],
+    "topic": 75,
+    "law": false,
+    "chapter": "57",
+    "chapterTitle": "Cognitive Changes in Normal and Pathologic Aging",
+    "sourceType": "Hazzard practice",
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Amyloid positron emission tomography.** Amyloid imaging probes Alzheimer pathology, and biomarker criteria are not yet used in routine clinical diagnosis."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Electroencephalogram for seizures.** Systemic illness is ruled out with laboratory blood tests, and nothing here suggests seizures."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Thyroid-stimulating hormone level.** Fatigue and weight gain with poor recall but preserved recognition fit hypothyroid retrieval failure. Replacement therapy frequently improves cognition."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Brain magnetic resonance imaging.** Structural imaging looks for stroke, tumor or hydrocephalus, but her profile points to a treatable systemic cause first."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**Hypothyroid memory loss affects retrieval, so recognition of 9 of 10 words can outstrip free recall of 3. Thyroid abnormalities are treatable contributors that should be routinely checked in cognitive decline.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Amyloid positron emission tomography targets the dreaded diagnosis, but her intact recognition points to retrieval failure rather than Alzheimer storage loss.\n\nReference · Hazzard 8e, ch. 57, pp. 861–862 and 869."
+      }
+    ],
+    "sourceChecked": {
+      "source": "Hazzard 8e",
+      "locator": "ch. 57, pp. 861–862 and 869",
+      "outcome": "VERIFIED"
+    }
+  },
+  {
+    "id": "mcq-77963c6c887177aa8d25d331",
+    "sourceIndex": 30014,
+    "kind": "practice",
+    "q": "A 76-year-old man has 4 months of poor concentration, slowed thinking and lack of initiation, without sadness or a recent loss. He scores low on memory testing. His wife asks how to interpret his low mood symptoms. Which statement fits him?",
+    "o": [
+      "Antidepressants prevent later dementia",
+      "Improvement ends the need for follow-up",
+      "His pattern typifies major depression",
+      "Late-onset symptoms raise dementia risk"
+    ],
+    "c": 3,
+    "accepted": [
+      3
+    ],
+    "t": "Hazzard",
+    "explanation": "**Late-onset depressive symptoms without situational triggers may represent a dementia prodrome. Predominantly cognitive and motivational symptoms without affective disturbance favor early dementia.**\n\n**A. Antidepressants prevent later dementia.** Antidepressants can improve psychomotor speed and delayed recall, but no randomized trial has shown that treating depression prevents dementia.\n**B. Improvement ends the need for follow-up.** Continued monitoring of cognition in depressed older patients is essential to detect progressive decline.\n**C. His pattern typifies major depression.** Major depression brings affective and vegetative symptoms, whereas his are cognitive and motivational without sadness.\n**D. Late-onset symptoms raise dementia risk.** Late-onset depression is an independent risk factor for Alzheimer, vascular and Lewy body dementia.\n\nTrap: His pattern typifies major depression is the comfortable reading, but central affective symptoms are missing.\n\nReference · Hazzard 8e, ch. 57, p. 861; Reuben et al., Dementia Prevention and Treatment, JAMA Internal Medicine 2024, PDF p. 4.",
+    "ref": "Hazzard 8e, ch. 57, p. 861; Reuben et al., Dementia Prevention and Treatment, JAMA Internal Medicine 2024, PDF p. 4",
+    "images": [],
+    "topic": 75,
+    "law": false,
+    "chapter": "57",
+    "chapterTitle": "Cognitive Changes in Normal and Pathologic Aging",
+    "sourceType": "Hazzard practice",
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Antidepressants prevent later dementia.** Antidepressants can improve psychomotor speed and delayed recall, but no randomized trial has shown that treating depression prevents dementia."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Improvement ends the need for follow-up.** Continued monitoring of cognition in depressed older patients is essential to detect progressive decline."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". His pattern typifies major depression.** Major depression brings affective and vegetative symptoms, whereas his are cognitive and motivational without sadness."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Late-onset symptoms raise dementia risk.** Late-onset depression is an independent risk factor for Alzheimer, vascular and Lewy body dementia."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**Late-onset depressive symptoms without situational triggers may represent a dementia prodrome. Predominantly cognitive and motivational symptoms without affective disturbance favor early dementia.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: His pattern typifies major depression is the comfortable reading, but central affective symptoms are missing.\n\nReference · Hazzard 8e, ch. 57, p. 861; Reuben et al., Dementia Prevention and Treatment, JAMA Internal Medicine 2024, PDF p. 4."
+      }
+    ],
+    "sourceChecked": {
+      "source": "Hazzard 8e",
+      "locator": "ch. 57, p. 861; Reuben et al., Dementia Prevention and Treatment, JAMA Internal Medicine 2024, PDF p. 4",
+      "outcome": "VERIFIED"
+    }
+  },
+  {
+    "id": "mcq-f3c558308e36bb347ceecfab",
+    "sourceIndex": 30015,
+    "kind": "practice",
+    "q": "A 78-year-old woman reports 3 months of slower thinking and misplacing items. Oxybutynin was started 4 months ago for urge incontinence, and she takes nightly diphenhydramine for sleep. Examination and blood tests are normal. What is the best next step?",
+    "o": [
+      "Withdraw both anticholinergic drugs",
+      "Start a cholinesterase inhibitor",
+      "Refer for neuropsychological testing",
+      "Add melatonin and keep the others"
+    ],
+    "c": 0,
+    "accepted": [
+      0
+    ],
+    "t": "Hazzard",
+    "explanation": "**Cognitive change must be interpreted against the medication profile. Anticholinergic drugs for bladder spasm and insomnia impair cognition and are linked to dementia risk.**\n\n**A. Withdraw both anticholinergic drugs.** Both drugs are anticholinergic and began just before her symptoms, so stopping them is the first test of a reversible cause.\n**B. Start a cholinesterase inhibitor.** Drug treatment for dementia is premature while a reversible medication effect explains her change.\n**C. Refer for neuropsychological testing.** Testing during anticholinergic exposure would measure the drug effect rather than her baseline ability.\n**D. Add melatonin and keep the others.** Antihistamines used for sleep are among the medications that impair cognition, so keeping diphenhydramine leaves a cause in place.\n\nTrap: Refer for neuropsychological testing sounds thorough, but medications known to impair cognition should be addressed before her ability is judged.\n\nReference · Hazzard 8e, ch. 57, p. 861.",
+    "ref": "Hazzard 8e, ch. 57, p. 861",
+    "images": [],
+    "topic": 75,
+    "law": false,
+    "chapter": "57",
+    "chapterTitle": "Cognitive Changes in Normal and Pathologic Aging",
+    "sourceType": "Hazzard practice",
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Withdraw both anticholinergic drugs.** Both drugs are anticholinergic and began just before her symptoms, so stopping them is the first test of a reversible cause."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Start a cholinesterase inhibitor.** Drug treatment for dementia is premature while a reversible medication effect explains her change."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Refer for neuropsychological testing.** Testing during anticholinergic exposure would measure the drug effect rather than her baseline ability."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Add melatonin and keep the others.** Antihistamines used for sleep are among the medications that impair cognition, so keeping diphenhydramine leaves a cause in place."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**Cognitive change must be interpreted against the medication profile. Anticholinergic drugs for bladder spasm and insomnia impair cognition and are linked to dementia risk.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Refer for neuropsychological testing sounds thorough, but medications known to impair cognition should be addressed before her ability is judged.\n\nReference · Hazzard 8e, ch. 57, p. 861."
+      }
+    ],
+    "sourceChecked": {
+      "source": "Hazzard 8e",
+      "locator": "ch. 57, p. 861",
+      "outcome": "VERIFIED"
+    }
+  },
+  {
+    "id": "mcq-a3b99f2c60aa93890711b772",
+    "sourceIndex": 30016,
+    "kind": "practice",
+    "q": "A 77-year-old man with chronic obstructive pulmonary disease has slower thinking and poorer memory over a year. His resting arterial oxygen tension is low, and he is not yet on oxygen. His daughter asks about his cognition. Which statement applies to him?",
+    "o": [
+      "Memory is the one domain affected",
+      "His dementia risk equals his peers'",
+      "Hypoxemia drives his cognitive loss",
+      "Treatment cannot alter his cognition"
+    ],
+    "c": 2,
+    "accepted": [
+      2
+    ],
+    "t": "Hazzard",
+    "explanation": "**Cognitive dysfunction in chronic obstructive pulmonary disease is broad and appears due to hypoxemia. Oxygen therapy brings modest improvement in most studies.**\n\n**A. Memory is the one domain affected.** Deficits are broad and diffuse, involving memory, attention, abstraction and processing speed.\n**B. His dementia risk equals his peers'.** Chronic obstructive pulmonary disease, especially at midlife, raises the risk of later mild cognitive impairment and dementia.\n**C. Hypoxemia drives his cognitive loss.** Falling arterial oxygen tension correlates with neuropsychological impairment, and the deficits are attributed to hypoxemia.\n**D. Treatment cannot alter his cognition.** Most studies show that oxygen therapy improves cognition modestly.\n\nTrap: Treatment cannot alter his cognition sounds realistic in chronic disease, but oxygen therapy brings modest improvement.\n\nReference · Hazzard 8e, ch. 57, p. 860.",
+    "ref": "Hazzard 8e, ch. 57, p. 860",
+    "images": [],
+    "topic": 75,
+    "law": false,
+    "chapter": "57",
+    "chapterTitle": "Cognitive Changes in Normal and Pathologic Aging",
+    "sourceType": "Hazzard practice",
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Memory is the one domain affected.** Deficits are broad and diffuse, involving memory, attention, abstraction and processing speed."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". His dementia risk equals his peers'.** Chronic obstructive pulmonary disease, especially at midlife, raises the risk of later mild cognitive impairment and dementia."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Hypoxemia drives his cognitive loss.** Falling arterial oxygen tension correlates with neuropsychological impairment, and the deficits are attributed to hypoxemia."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Treatment cannot alter his cognition.** Most studies show that oxygen therapy improves cognition modestly."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**Cognitive dysfunction in chronic obstructive pulmonary disease is broad and appears due to hypoxemia. Oxygen therapy brings modest improvement in most studies.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Treatment cannot alter his cognition sounds realistic in chronic disease, but oxygen therapy brings modest improvement.\n\nReference · Hazzard 8e, ch. 57, p. 860."
+      }
+    ],
+    "sourceChecked": {
+      "source": "Hazzard 8e",
+      "locator": "ch. 57, p. 860",
+      "outcome": "VERIFIED"
+    }
+  },
+  {
+    "id": "mcq-1a4eef9f2374fa3941f94eec",
+    "sourceIndex": 30017,
+    "kind": "practice",
+    "q": "An 81-year-old woman with newly diagnosed obstructive sleep apnea asks whether it explains her mild forgetfulness. Her husband reports loud snoring and daytime sleepiness. She lives independently. Which statement applies to her?",
+    "o": [
+      "The cognitive link is strongest at her age",
+      "It raises her later risk of dementia",
+      "Positive airway pressure reverses it fully",
+      "Its effects are limited to attention"
+    ],
+    "c": 1,
+    "accepted": [
+      1
+    ],
+    "t": "Hazzard",
+    "explanation": "**In older adults, sleep apnea has a weaker link to specific cognitive deficits than in younger adults, but it raises later risk of mild cognitive impairment and dementia.**\n\n**A. The cognitive link is strongest at her age.** The association between sleep apnea and cognitive impairment is stronger in younger and middle-aged adults.\n**B. It raises her later risk of dementia.** Over time, sleep apnea carries an increased risk of mild cognitive impairment, Alzheimer disease and vascular dementia.\n**C. Positive airway pressure reverses it fully.** Continuous positive airway pressure may improve some aspects of cognition in some patients, not reverse the deficit fully.\n**D. Its effects are limited to attention.** Cognitive changes can involve global cognition, processing speed, executive function and memory, not attention alone.\n\nTrap: The cognitive link is strongest at her age sounds intuitive, but the association is stronger in younger and middle-aged adults.\n\nReference · Hazzard 8e, ch. 57, p. 860.",
+    "ref": "Hazzard 8e, ch. 57, p. 860",
+    "images": [],
+    "topic": 75,
+    "law": false,
+    "chapter": "57",
+    "chapterTitle": "Cognitive Changes in Normal and Pathologic Aging",
+    "sourceType": "Hazzard practice",
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". The cognitive link is strongest at her age.** The association between sleep apnea and cognitive impairment is stronger in younger and middle-aged adults."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". It raises her later risk of dementia.** Over time, sleep apnea carries an increased risk of mild cognitive impairment, Alzheimer disease and vascular dementia."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Positive airway pressure reverses it fully.** Continuous positive airway pressure may improve some aspects of cognition in some patients, not reverse the deficit fully."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Its effects are limited to attention.** Cognitive changes can involve global cognition, processing speed, executive function and memory, not attention alone."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**In older adults, sleep apnea has a weaker link to specific cognitive deficits than in younger adults, but it raises later risk of mild cognitive impairment and dementia.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: The cognitive link is strongest at her age sounds intuitive, but the association is stronger in younger and middle-aged adults.\n\nReference · Hazzard 8e, ch. 57, p. 860."
+      }
+    ],
+    "sourceChecked": {
+      "source": "Hazzard 8e",
+      "locator": "ch. 57, p. 860",
+      "outcome": "VERIFIED"
+    }
+  },
+  {
+    "id": "mcq-8820a019cfbbc7e7b2f1f53a",
+    "sourceIndex": 30018,
+    "kind": "practice",
+    "q": "An 82-year-old man with 30 years of hypertension has early cognitive slowing. Clinic blood pressure is 168/88 mm Hg on one drug. He asks whether lowering it quickly would protect his thinking. What approach should you take?",
+    "o": [
+      "Bring it to target within one week",
+      "Titrate slowly with frequent checks",
+      "Stop treatment to protect perfusion",
+      "Keep his current regimen unchanged"
+    ],
+    "c": 1,
+    "accepted": [
+      1
+    ],
+    "t": "Hazzard",
+    "explanation": "**Sudden aggressive lowering of long-standing hypertension can cause cerebral hypoperfusion. Blood pressure should be lowered by gradual titration with careful monitoring.**\n\n**A. Bring it to target within one week.** Rapid lowering against chronically raised cerebral vascular resistance can cause hypoperfusion.\n**B. Titrate slowly with frequent checks.** Gradual titration lowers his pressure while avoiding hypoperfusion in a circulation adapted to raised vascular resistance.\n**C. Stop treatment to protect perfusion.** Hypertension is a major modifiable dementia risk factor, so stopping treatment discards a protective measure.\n**D. Keep his current regimen unchanged.** Uncontrolled hypertension may affect cognition and raise dementia risk, so leaving 168/88 mm Hg untreated is not neutral.\n\nTrap: Stop treatment to protect perfusion overcorrects the concern, since hypertension remains a modifiable dementia risk factor.\n\nReference · Hazzard 8e, ch. 57, p. 859.",
+    "ref": "Hazzard 8e, ch. 57, p. 859",
+    "images": [],
+    "topic": 75,
+    "law": false,
+    "chapter": "57",
+    "chapterTitle": "Cognitive Changes in Normal and Pathologic Aging",
+    "sourceType": "Hazzard practice",
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Bring it to target within one week.** Rapid lowering against chronically raised cerebral vascular resistance can cause hypoperfusion."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Titrate slowly with frequent checks.** Gradual titration lowers his pressure while avoiding hypoperfusion in a circulation adapted to raised vascular resistance."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Stop treatment to protect perfusion.** Hypertension is a major modifiable dementia risk factor, so stopping treatment discards a protective measure."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Keep his current regimen unchanged.** Uncontrolled hypertension may affect cognition and raise dementia risk, so leaving 168/88 mm Hg untreated is not neutral."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**Sudden aggressive lowering of long-standing hypertension can cause cerebral hypoperfusion. Blood pressure should be lowered by gradual titration with careful monitoring.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Stop treatment to protect perfusion overcorrects the concern, since hypertension remains a modifiable dementia risk factor.\n\nReference · Hazzard 8e, ch. 57, p. 859."
+      }
+    ],
+    "sourceChecked": {
+      "source": "Hazzard 8e",
+      "locator": "ch. 57, p. 859",
+      "outcome": "VERIFIED"
+    }
+  },
+  {
+    "id": "mcq-b785da2cffaa6a443fb5eaf3",
+    "sourceIndex": 30019,
+    "kind": "practice",
+    "q": "A 74-year-old retired teacher scores 1.3 standard deviations below age and education norms on memory testing, with other domains normal. She now needs her son's help with tax forms but cooks, drives and shops alone. Which diagnosis fits?",
+    "o": [
+      "Mild dementia due to Alzheimer disease",
+      "Normal age-related memory change",
+      "Subjective cognitive decline",
+      "Amnestic mild cognitive impairment"
+    ],
+    "c": 3,
+    "accepted": [
+      3
+    ],
+    "t": "Hazzard",
+    "explanation": "**Scores 1 to 1.5 standard deviations below matched peers are usually considered abnormal. With independence preserved apart from complex tasks, this is mild cognitive impairment.**\n\n**A. Mild dementia due to Alzheimer disease.** Dementia requires symptoms that interfere with independent daily activities in at least two domains, while only memory is affected here.\n**B. Normal age-related memory change.** A deficit of 1.3 standard deviations lies within the 1 to 1.5 range usually considered abnormal, beyond normal aging.\n**C. Subjective cognitive decline.** Subjective decline lacks objective impairment, whereas her testing shows a measurable deficit.\n**D. Amnestic mild cognitive impairment.** Objective memory impairment with preserved independence, apart from help with complex finances, meets the criteria for mild cognitive impairment.\n\nTrap: Mild dementia due to Alzheimer disease is tempting given her new need for help, but help limited to complex finances is allowed within mild cognitive impairment.\n\nReference · Hazzard 8e, ch. 57, pp. 862 and 868–869.",
+    "ref": "Hazzard 8e, ch. 57, pp. 862 and 868–869",
+    "images": [],
+    "topic": 75,
+    "law": false,
+    "chapter": "57",
+    "chapterTitle": "Cognitive Changes in Normal and Pathologic Aging",
+    "sourceType": "Hazzard practice",
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Mild dementia due to Alzheimer disease.** Dementia requires symptoms that interfere with independent daily activities in at least two domains, while only memory is affected here."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Normal age-related memory change.** A deficit of 1.3 standard deviations lies within the 1 to 1.5 range usually considered abnormal, beyond normal aging."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Subjective cognitive decline.** Subjective decline lacks objective impairment, whereas her testing shows a measurable deficit."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Amnestic mild cognitive impairment.** Objective memory impairment with preserved independence, apart from help with complex finances, meets the criteria for mild cognitive impairment."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**Scores 1 to 1.5 standard deviations below matched peers are usually considered abnormal. With independence preserved apart from complex tasks, this is mild cognitive impairment.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Mild dementia due to Alzheimer disease is tempting given her new need for help, but help limited to complex finances is allowed within mild cognitive impairment.\n\nReference · Hazzard 8e, ch. 57, pp. 862 and 868–869."
+      }
+    ],
+    "sourceChecked": {
+      "source": "Hazzard 8e",
+      "locator": "ch. 57, pp. 862 and 868–869",
+      "outcome": "VERIFIED"
+    }
+  },
+  {
+    "id": "mcq-925ea2479f06aa84aff8245f",
+    "sourceIndex": 30020,
+    "kind": "practice",
+    "q": "A 79-year-old woman who left school after 4 years scores 21 of 30 on a cognitive screen ordered by her family doctor. She manages her household, medications and bus travel independently, and her daughter has seen no decline. What should you do next?",
+    "o": [
+      "Diagnose mild cognitive impairment now",
+      "Start a cholinesterase inhibitor",
+      "Testing against education norms",
+      "Repeat the same screen in 6 months"
+    ],
+    "c": 2,
+    "accepted": [
+      2
+    ],
+    "t": "Hazzard",
+    "explanation": "**Cognitive screens can misidentify impairment in people with little education. Neuropsychological testing compares performance with age and education norms and estimated premorbid ability.**\n\n**A. Diagnose mild cognitive impairment now.** Mild cognitive impairment needs a reported change in cognition, and her daughter has seen no decline.\n**B. Start a cholinesterase inhibitor.** Drug treatment presumes a diagnosis that a single screen in a person with little education cannot establish.\n**C. Testing against education norms.** Testing against age and education norms and her estimated premorbid ability can separate low schooling from true decline.\n**D. Repeat the same screen in 6 months.** Repeating the same screen keeps the education bias that produced the low score.\n\nTrap: Diagnose mild cognitive impairment now follows the low score, but screens overcall impairment in people with little education.\n\nReference · Hazzard 8e, ch. 57, pp. 867 and 869.",
+    "ref": "Hazzard 8e, ch. 57, pp. 867 and 869",
+    "images": [],
+    "topic": 75,
+    "law": false,
+    "chapter": "57",
+    "chapterTitle": "Cognitive Changes in Normal and Pathologic Aging",
+    "sourceType": "Hazzard practice",
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Diagnose mild cognitive impairment now.** Mild cognitive impairment needs a reported change in cognition, and her daughter has seen no decline."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Start a cholinesterase inhibitor.** Drug treatment presumes a diagnosis that a single screen in a person with little education cannot establish."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Testing against education norms.** Testing against age and education norms and her estimated premorbid ability can separate low schooling from true decline."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Repeat the same screen in 6 months.** Repeating the same screen keeps the education bias that produced the low score."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**Cognitive screens can misidentify impairment in people with little education. Neuropsychological testing compares performance with age and education norms and estimated premorbid ability.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Diagnose mild cognitive impairment now follows the low score, but screens overcall impairment in people with little education.\n\nReference · Hazzard 8e, ch. 57, pp. 867 and 869."
+      }
+    ],
+    "sourceChecked": {
+      "source": "Hazzard 8e",
+      "locator": "ch. 57, pp. 867 and 869",
+      "outcome": "VERIFIED"
+    }
+  },
+  {
+    "id": "mcq-d170be7af1e6b1dd9841fc6e",
+    "sourceIndex": 30021,
+    "kind": "practice",
+    "q": "A 73-year-old man is diagnosed with mild cognitive impairment after testing shows deficits in memory, word retrieval and planning. Daily life is unaffected. His wife asks what lies ahead. Which counselling statement is accurate for him?",
+    "o": [
+      "Nonamnestic forms progress fastest",
+      "He cannot revert to normal testing",
+      "More affected domains raise his risk",
+      "Any decline would be Alzheimer disease"
+    ],
+    "c": 2,
+    "accepted": [
+      2
+    ],
+    "t": "Hazzard",
+    "explanation": "**Progression of mild cognitive impairment to Alzheimer disease is more likely when memory is involved and several domains are affected. Some patients revert to normal performance.**\n\n**A. Nonamnestic forms progress fastest.** Amnestic forms are more likely than executive or language forms to progress to Alzheimer disease.\n**B. He cannot revert to normal testing.** A proportion of people with this diagnosis later perform in the normal range on testing.\n**C. More affected domains raise his risk.** Amnestic multi-domain impairment carries a greater likelihood of progression to Alzheimer disease.\n**D. Any decline would be Alzheimer disease.** Both single-domain and multi-domain impairment may progress to vascular or Lewy body dementia instead.\n\nTrap: Nonamnestic forms progress fastest sounds plausible with his planning deficits, but amnestic forms are the more likely to progress.\n\nReference · Hazzard 8e, ch. 57, p. 869.",
+    "ref": "Hazzard 8e, ch. 57, p. 869",
+    "images": [],
+    "topic": 75,
+    "law": false,
+    "chapter": "57",
+    "chapterTitle": "Cognitive Changes in Normal and Pathologic Aging",
+    "sourceType": "Hazzard practice",
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Nonamnestic forms progress fastest.** Amnestic forms are more likely than executive or language forms to progress to Alzheimer disease."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". He cannot revert to normal testing.** A proportion of people with this diagnosis later perform in the normal range on testing."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". More affected domains raise his risk.** Amnestic multi-domain impairment carries a greater likelihood of progression to Alzheimer disease."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Any decline would be Alzheimer disease.** Both single-domain and multi-domain impairment may progress to vascular or Lewy body dementia instead."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**Progression of mild cognitive impairment to Alzheimer disease is more likely when memory is involved and several domains are affected. Some patients revert to normal performance.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Nonamnestic forms progress fastest sounds plausible with his planning deficits, but amnestic forms are the more likely to progress.\n\nReference · Hazzard 8e, ch. 57, p. 869."
+      }
+    ],
+    "sourceChecked": {
+      "source": "Hazzard 8e",
+      "locator": "ch. 57, p. 869",
+      "outcome": "VERIFIED"
+    }
+  },
+  {
+    "id": "mcq-6c7845ea73ff2d69476b28cb",
+    "sourceIndex": 30022,
+    "kind": "practice",
+    "q": "A 75-year-old woman with type 2 diabetes has trouble following conversations in noisy rooms and forgets new instructions. Her glycated hemoglobin is 9.1%, and she misses insulin doses. Which statement applies to her cognition?",
+    "o": [
+      "Her memory loss is a retrieval failure",
+      "Simple attention is the main deficit",
+      "Raising insulin doses is the preferred aim",
+      "Successful treatment would improve it"
+    ],
+    "c": 3,
+    "accepted": [
+      3
+    ],
+    "t": "Hazzard",
+    "explanation": "**Type 2 diabetes impairs complex attention and the encoding of new verbal information. Successful treatment has been shown to improve cognitive function.**\n\n**A. Her memory loss is a retrieval failure.** Verbal memory deficits in diabetes affect encoding of new information rather than retrieval.\n**B. Simple attention is the main deficit.** Complex attention, handling several streams of information or competing stimuli, is the most common impairment.\n**C. Raising insulin doses is the preferred aim.** Strategies that improve insulin sensitivity may be preferable to those that augment insulin levels.\n**D. Successful treatment would improve it.** Successful treatment of type 2 diabetes has been shown to improve cognition, and her poor control is a target.\n\nTrap: Raising insulin doses is the preferred aim seems logical with missed doses, but improving insulin sensitivity may be preferable for the brain.\n\nReference · Hazzard 8e, ch. 57, pp. 859–860.",
+    "ref": "Hazzard 8e, ch. 57, pp. 859–860",
+    "images": [],
+    "topic": 75,
+    "law": false,
+    "chapter": "57",
+    "chapterTitle": "Cognitive Changes in Normal and Pathologic Aging",
+    "sourceType": "Hazzard practice",
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Her memory loss is a retrieval failure.** Verbal memory deficits in diabetes affect encoding of new information rather than retrieval."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Simple attention is the main deficit.** Complex attention, handling several streams of information or competing stimuli, is the most common impairment."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Raising insulin doses is the preferred aim.** Strategies that improve insulin sensitivity may be preferable to those that augment insulin levels."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Successful treatment would improve it.** Successful treatment of type 2 diabetes has been shown to improve cognition, and her poor control is a target."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**Type 2 diabetes impairs complex attention and the encoding of new verbal information. Successful treatment has been shown to improve cognitive function.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Raising insulin doses is the preferred aim seems logical with missed doses, but improving insulin sensitivity may be preferable for the brain.\n\nReference · Hazzard 8e, ch. 57, pp. 859–860."
+      }
+    ],
+    "sourceChecked": {
+      "source": "Hazzard 8e",
+      "locator": "ch. 57, pp. 859–860",
+      "outcome": "VERIFIED"
+    }
+  },
+  {
+    "id": "mcq-b17fb19db982b9f85cb1ddb5",
+    "sourceIndex": 30023,
+    "kind": "practice",
+    "q": "A 79-year-old man with mild cognitive deficits has a low vitamin B12 level, a raised homocysteine and a low vitamin D level. His daughter asks what supplements will do for his thinking. Which statement is supported?",
+    "o": [
+      "Vitamin D will restore his cognition",
+      "Replete his B vitamins despite mixed data",
+      "Lowering homocysteine reliably helps thinking",
+      "Vitamin E is proven to prevent decline"
+    ],
+    "c": 1,
+    "accepted": [
+      1
+    ],
+    "t": "Hazzard",
+    "explanation": "**Among older adults with cognitive deficits, routine laboratory testing and repletion of B vitamins are recommended where applicable. Cognitive benefit from B vitamin supplements has not been clearly shown.**\n\n**A. Vitamin D will restore his cognition.** Vitamin D supplementation has not been strongly associated with improved cognition in older adults.\n**B. Replete his B vitamins despite mixed data.** Repletion of B vitamins is recommended for cognitive deficits, although evidence linking low B12 to cognition is mixed.\n**C. Lowering homocysteine reliably helps thinking.** Vitamin B supplements lower homocysteine, but concurrent cognitive benefits have not been widely reported.\n**D. Vitamin E is proven to prevent decline.** There is little evidence that vitamin E supplementation reduces the risk of cognitive decline.\n\nTrap: Lowering homocysteine reliably helps thinking sounds mechanistic, but lowering it with B vitamins has not shown clear cognitive gains.\n\nReference · Hazzard 8e, ch. 57, pp. 860–861.",
+    "ref": "Hazzard 8e, ch. 57, pp. 860–861",
+    "images": [],
+    "topic": 75,
+    "law": false,
+    "chapter": "57",
+    "chapterTitle": "Cognitive Changes in Normal and Pathologic Aging",
+    "sourceType": "Hazzard practice",
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Vitamin D will restore his cognition.** Vitamin D supplementation has not been strongly associated with improved cognition in older adults."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Replete his B vitamins despite mixed data.** Repletion of B vitamins is recommended for cognitive deficits, although evidence linking low B12 to cognition is mixed."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Lowering homocysteine reliably helps thinking.** Vitamin B supplements lower homocysteine, but concurrent cognitive benefits have not been widely reported."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Vitamin E is proven to prevent decline.** There is little evidence that vitamin E supplementation reduces the risk of cognitive decline."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**Among older adults with cognitive deficits, routine laboratory testing and repletion of B vitamins are recommended where applicable. Cognitive benefit from B vitamin supplements has not been clearly shown.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Lowering homocysteine reliably helps thinking sounds mechanistic, but lowering it with B vitamins has not shown clear cognitive gains.\n\nReference · Hazzard 8e, ch. 57, pp. 860–861."
+      }
+    ],
+    "sourceChecked": {
+      "source": "Hazzard 8e",
+      "locator": "ch. 57, pp. 860–861",
+      "outcome": "VERIFIED"
+    }
+  },
+  {
+    "id": "mcq-ff70ebeab4256b893740f8f0",
+    "sourceIndex": 30024,
+    "kind": "practice",
+    "q": "A 77-year-old woman has 1 year of gradually worsening memory confirmed by her husband. She still dresses and bathes herself but has stopped managing bills. Examination is unremarkable. Which test should be done first?",
+    "o": [
+      "Complete blood count and metabolic panel",
+      "Amyloid positron emission tomography scan",
+      "Plasma phosphorylated tau181 assay",
+      "Cerebrospinal fluid tau and amyloid"
+    ],
+    "c": 0,
+    "accepted": [
+      0
+    ],
+    "t": "Hazzard",
+    "explanation": "**The first evaluation of cognitive decline seeks reversible causes with blood tests such as a blood count, metabolic panel and B12. Excluding medical causes comes before biomarker testing.**\n\n**A. Complete blood count and metabolic panel.** Routine blood tests rule out systemic illness, vitamin deficiency or organ malfunction before a neurodegenerative label is applied.\n**B. Amyloid positron emission tomography scan.** Amyloid imaging can support an Alzheimer diagnosis, but biomarker criteria are not yet recommended in routine clinical diagnosis.\n**C. Plasma phosphorylated tau181 assay.** Plasma phosphorylated tau181 is promising but still in development as a diagnostic tool.\n**D. Cerebrospinal fluid tau and amyloid.** Cerebrospinal fluid biomarkers support research criteria that are not yet widely used in routine clinical diagnosis.\n\nTrap: Amyloid positron emission tomography scan seems definitive, but biomarker criteria are not yet recommended for routine clinical diagnosis.\n\nReference · Hazzard 8e, ch. 57, pp. 862 and 869.",
+    "ref": "Hazzard 8e, ch. 57, pp. 862 and 869",
+    "images": [],
+    "topic": 75,
+    "law": false,
+    "chapter": "57",
+    "chapterTitle": "Cognitive Changes in Normal and Pathologic Aging",
+    "sourceType": "Hazzard practice",
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Complete blood count and metabolic panel.** Routine blood tests rule out systemic illness, vitamin deficiency or organ malfunction before a neurodegenerative label is applied."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Amyloid positron emission tomography scan.** Amyloid imaging can support an Alzheimer diagnosis, but biomarker criteria are not yet recommended in routine clinical diagnosis."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Plasma phosphorylated tau181 assay.** Plasma phosphorylated tau181 is promising but still in development as a diagnostic tool."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Cerebrospinal fluid tau and amyloid.** Cerebrospinal fluid biomarkers support research criteria that are not yet widely used in routine clinical diagnosis."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**The first evaluation of cognitive decline seeks reversible causes with blood tests such as a blood count, metabolic panel and B12. Excluding medical causes comes before biomarker testing.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Amyloid positron emission tomography scan seems definitive, but biomarker criteria are not yet recommended for routine clinical diagnosis.\n\nReference · Hazzard 8e, ch. 57, pp. 862 and 869."
+      }
+    ],
+    "sourceChecked": {
+      "source": "Hazzard 8e",
+      "locator": "ch. 57, pp. 862 and 869",
+      "outcome": "VERIFIED"
+    }
+  },
+  {
+    "id": "mcq-311c94117f86c61caaf32188",
+    "sourceIndex": 30025,
+    "kind": "practice",
+    "q": "A 77-year-old retired architect scores at the 10th percentile on a timed block design task. Given unlimited time, he completes every design accurately. He drives, manages his finances and reads maps with ease. Which interpretation fits best?",
+    "o": [
+      "Posterior cortical atrophy variant",
+      "Early constructional apraxia",
+      "Right hemisphere visual neglect",
+      "Processing slowing of normal aging"
+    ],
+    "c": 3,
+    "accepted": [
+      3
+    ],
+    "t": "Hazzard",
+    "explanation": "**Timed visuospatial scores in older adults are confounded by general slowing. When speed is removed, accurate construction points away from a true visuospatial deficit.**\n\n**A. Posterior cortical atrophy variant.** Posterior cortical atrophy presents with initial visuospatial deficits, not accurate designs once time is allowed.\n**B. Early constructional apraxia.** Early constructional apraxia signals visual-processing pathology, but his untimed constructions are accurate.\n**C. Right hemisphere visual neglect.** Unilateral neglect ignores half of a figure, whereas he completes every design accurately.\n**D. Processing slowing of normal aging.** Accurate performance once time is unlimited shows that his low score reflects speed rather than construction.\n\nTrap: Posterior cortical atrophy variant comes to mind with a 10th percentile score, but his constructions are accurate once time is unlimited.\n\nReference · Hazzard 8e, ch. 57, pp. 856, 862 and 868; ch. 9, p. 140.",
+    "ref": "Hazzard 8e, ch. 57, pp. 856, 862 and 868; ch. 9, p. 140",
+    "images": [],
+    "topic": 75,
+    "law": false,
+    "chapter": "57",
+    "chapterTitle": "Cognitive Changes in Normal and Pathologic Aging",
+    "sourceType": "Hazzard practice",
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Posterior cortical atrophy variant.** Posterior cortical atrophy presents with initial visuospatial deficits, not accurate designs once time is allowed."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Early constructional apraxia.** Early constructional apraxia signals visual-processing pathology, but his untimed constructions are accurate."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Right hemisphere visual neglect.** Unilateral neglect ignores half of a figure, whereas he completes every design accurately."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Processing slowing of normal aging.** Accurate performance once time is unlimited shows that his low score reflects speed rather than construction."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**Timed visuospatial scores in older adults are confounded by general slowing. When speed is removed, accurate construction points away from a true visuospatial deficit.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Posterior cortical atrophy variant comes to mind with a 10th percentile score, but his constructions are accurate once time is unlimited.\n\nReference · Hazzard 8e, ch. 57, pp. 856, 862 and 868; ch. 9, p. 140."
+      }
+    ],
+    "sourceChecked": {
+      "source": "Hazzard 8e",
+      "locator": "ch. 57, pp. 856, 862 and 868; ch. 9, p. 140",
+      "outcome": "VERIFIED"
+    }
+  },
+  {
+    "id": "mcq-b9238f5e82e19b34227ea5a3",
+    "sourceIndex": 30026,
+    "kind": "practice",
+    "q": "A 71-year-old widower attends alone at his doctor's request after neighbors noticed unpaid bills. He says his memory is fine and scores 26 of 30 on a brief screen. He is well groomed and fully oriented. What is the most useful next step?",
+    "o": [
+      "Accept his account and recheck in a year",
+      "Order brain magnetic resonance imaging",
+      "Interview someone who sees him regularly",
+      "Start a trial of a cholinesterase drug"
+    ],
+    "c": 2,
+    "accepted": [
+      2
+    ],
+    "t": "Hazzard",
+    "explanation": "**The history in suspected dementia should come from both the patient and a reliable informant who observes daily function regularly. Early Alzheimer disease spares self-care but affects complex tasks such as finances.**\n\n**A. Accept his account and recheck in a year.** Patients in early disease vary in awareness of their deficits, so his reassurance does not settle the concern raised by neighbors.\n**B. Order brain magnetic resonance imaging.** Imaging looks for stroke, tumor or hydrocephalus, but the history that defines the problem is still missing.\n**C. Interview someone who sees him regularly.** An informant with regular contact can report the decline in complex tasks such as bill paying that he may not recognize.\n**D. Start a trial of a cholinesterase drug.** Treatment presumes a dementia diagnosis, which requires decline that interferes with daily activities to be established first.\n\nTrap: Accept his account and recheck in a year respects his view, but awareness of deficits often fails early in Alzheimer disease.\n\nReference · Hazzard 8e, ch. 57, pp. 862 and 868.",
+    "ref": "Hazzard 8e, ch. 57, pp. 862 and 868",
+    "images": [],
+    "topic": 75,
+    "law": false,
+    "chapter": "57",
+    "chapterTitle": "Cognitive Changes in Normal and Pathologic Aging",
+    "sourceType": "Hazzard practice",
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Accept his account and recheck in a year.** Patients in early disease vary in awareness of their deficits, so his reassurance does not settle the concern raised by neighbors."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Order brain magnetic resonance imaging.** Imaging looks for stroke, tumor or hydrocephalus, but the history that defines the problem is still missing."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Interview someone who sees him regularly.** An informant with regular contact can report the decline in complex tasks such as bill paying that he may not recognize."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Start a trial of a cholinesterase drug.** Treatment presumes a dementia diagnosis, which requires decline that interferes with daily activities to be established first."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**The history in suspected dementia should come from both the patient and a reliable informant who observes daily function regularly. Early Alzheimer disease spares self-care but affects complex tasks such as finances.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Accept his account and recheck in a year respects his view, but awareness of deficits often fails early in Alzheimer disease.\n\nReference · Hazzard 8e, ch. 57, pp. 862 and 868."
+      }
+    ],
+    "sourceChecked": {
+      "source": "Hazzard 8e",
+      "locator": "ch. 57, pp. 862 and 868",
+      "outcome": "VERIFIED"
+    }
+  },
+  {
+    "id": "mcq-36c6ae75e01c7b34ab35e0b9",
+    "sourceIndex": 30027,
+    "kind": "practice",
+    "q": "A 70-year-old woman was diagnosed with early Alzheimer disease after a full cognitive assessment. She lives alone and drives. Her family wants to plan for safety over the next year as her abilities change. Which measure will best guide them?",
+    "o": [
+      "Serial neuropsychological testing",
+      "Yearly amyloid imaging to track spread",
+      "Yearly brief screen scores alone",
+      "Plasma tau levels every 6 months"
+    ],
+    "c": 0,
+    "accepted": [
+      0
+    ],
+    "t": "Hazzard",
+    "explanation": "**Successive neuropsychological examinations early in Alzheimer disease show the individual rate of progression and remaining strengths. That information guides advice on safety.**\n\n**A. Serial neuropsychological testing.** Serial testing reveals her rate of progression and remaining cognitive strengths, the information needed for advice on driving and living alone.\n**B. Yearly amyloid imaging to track spread.** Amyloid imaging shows pathology, not the functional change in cognition that safety advice depends on.\n**C. Yearly brief screen scores alone.** Brief screeners assess general mental status and orientation but are not adequate for a full understanding of memory impairment.\n**D. Plasma tau levels every 6 months.** Plasma phosphorylated tau is still in development as a diagnostic and staging tool.\n\nTrap: Yearly brief screen scores alone are simple to obtain, but screeners are not adequate to understand her memory impairment.\n\nReference · Hazzard 8e, ch. 57, pp. 862 and 867.",
+    "ref": "Hazzard 8e, ch. 57, pp. 862 and 867",
+    "images": [],
+    "topic": 75,
+    "law": false,
+    "chapter": "57",
+    "chapterTitle": "Cognitive Changes in Normal and Pathologic Aging",
+    "sourceType": "Hazzard practice",
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Serial neuropsychological testing.** Serial testing reveals her rate of progression and remaining cognitive strengths, the information needed for advice on driving and living alone."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Yearly amyloid imaging to track spread.** Amyloid imaging shows pathology, not the functional change in cognition that safety advice depends on."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Yearly brief screen scores alone.** Brief screeners assess general mental status and orientation but are not adequate for a full understanding of memory impairment."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Plasma tau levels every 6 months.** Plasma phosphorylated tau is still in development as a diagnostic and staging tool."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**Successive neuropsychological examinations early in Alzheimer disease show the individual rate of progression and remaining strengths. That information guides advice on safety.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Yearly brief screen scores alone are simple to obtain, but screeners are not adequate to understand her memory impairment.\n\nReference · Hazzard 8e, ch. 57, pp. 862 and 867."
+      }
+    ],
+    "sourceChecked": {
+      "source": "Hazzard 8e",
+      "locator": "ch. 57, pp. 862 and 867",
+      "outcome": "VERIFIED"
+    }
   }
 ]
