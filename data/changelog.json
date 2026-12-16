@@ -2,6 +2,13 @@
   "schema": 1,
   "releases": [
     {
+      "version": "v829",
+      "date": "2026-12-16",
+      "changes": [
+        "18 hidden practice questions on delirium, dementia care, vision loss, cancer care and continence return after a rewrite and an independent check."
+      ]
+    },
+    {
       "version": "v828",
       "date": "2026-12-16",
       "changes": [
