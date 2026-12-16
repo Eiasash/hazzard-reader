@@ -489658,20 +489658,20 @@
     "id": "mcq-5ddc6de002298294aecf4637",
     "sourceIndex": 7030,
     "kind": "practice",
-    "q": "A 78-year-old woman is hospitalized with a painful expanding thigh hematoma and large palpable bruises that began at home. A previous colectomy and two deliveries were uneventful. Her sole medication is amlodipine. Hemoglobin has fallen from 12.4 to 8.9 g/dL, platelets are 223,000/µL, prothrombin time is 12 seconds and activated partial thromboplastin time is 78 seconds against an upper limit of 35. Which abnormality should the hematologist urgently investigate?",
+    "q": "A 78-year-old woman has a painful expanding thigh hematoma and large palpable bruises that began without injury. A colectomy and two deliveries were uneventful, and her sole medicine is amlodipine. Platelets are 223 billion/L, prothrombin time is normal and activated partial thromboplastin time is 78 seconds (upper limit 35). Which abnormality should be urgently investigated?",
     "o": [
       "A circulating lupus anticoagulant",
-      "Inherited factor eleven deficiency",
       "An inhibitor of factor eight",
+      "Inherited factor eleven deficiency",
       "Inherited von Willebrand disease"
     ],
-    "c": 2,
+    "c": 1,
     "accepted": [
-      2
+      1
     ],
     "t": "Hazzard",
-    "explanation": "**New spontaneous muscle bleeding in an older adult warrants urgent investigation for acquired hemophilia. Autoantibodies against factor eight cause the acquired form of hemophilia A.**\n\n**A. A circulating lupus anticoagulant.** This common inhibitor prolongs the assay but usually signals a thrombotic tendency rather than deep spontaneous bleeding.\n**B. Inherited factor eleven deficiency.** Bleeding with this deficiency often follows surgery, whereas her major operation was uneventful and the new bleed was spontaneous.\n**C. An inhibitor of factor eight.** An acquired antibody to factor eight explains the late presentation and intrinsic pathway abnormality.\n**D. Inherited von Willebrand disease.** A history of mucosal or obstetric bleeding would favor this diagnosis over a first deep hematoma late in life.\n\nTrap: A circulating lupus anticoagulant fits the laboratory pattern, but its usual clinical association is thrombosis.\n\nReference · Hazzard 8e, Ch. 96, p. 1512.",
-    "ref": "Hazzard 8e, Ch. 96, p. 1512",
+    "explanation": "**New spontaneous muscle bleeding in an older adult warrants urgent investigation for acquired hemophilia. Autoantibodies against factor eight cause the acquired form of hemophilia A.**\n\n**A. A circulating lupus anticoagulant.** This common inhibitor prolongs the assay but usually signals a thrombotic tendency rather than deep spontaneous bleeding.\n**B. An inhibitor of factor eight.** An acquired antibody to factor eight explains the late presentation and intrinsic pathway abnormality.\n**C. Inherited factor eleven deficiency.** Bleeding with this deficiency often follows surgery, whereas her major operation was uneventful and the new bleed was spontaneous.\n**D. Inherited von Willebrand disease.** A history of mucosal or obstetric bleeding would favor this diagnosis over a first deep hematoma late in life.\n\nTrap: A circulating lupus anticoagulant fits the laboratory pattern, but its usual clinical association is thrombosis.\n\nReference · Hazzard 8e, ch. 96, p. 1512.",
+    "ref": "Hazzard 8e, ch. 96, p. 1512",
     "images": [],
     "topic": 80,
     "law": false,
@@ -489679,9 +489679,12 @@
     "chapterTitle": "Coagulation Disorders",
     "sourceType": "Hazzard practice",
     "sourceChecked": {
+      "release": "practice-laneC-C2",
+      "route": "practice-laneC",
       "source": "Hazzard 8e",
-      "locator": "Ch. 96, p. 1512",
-      "outcome": "VERIFIED"
+      "locator": "ch. 96, p. 1512",
+      "outcome": "VERIFIED",
+      "changedAt": "2026-12-16T09:37:14+00:00"
     },
     "optionRationales": [
       [
@@ -489695,14 +489698,14 @@
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Inherited factor eleven deficiency.** Bleeding with this deficiency often follows surgery, whereas her major operation was uneventful and the new bleed was spontaneous."
+          "body": ". An inhibitor of factor eight.** An acquired antibody to factor eight explains the late presentation and intrinsic pathway abnormality."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". An inhibitor of factor eight.** An acquired antibody to factor eight explains the late presentation and intrinsic pathway abnormality."
+          "body": ". Inherited factor eleven deficiency.** Bleeding with this deficiency often follows surgery, whereas her major operation was uneventful and the new bleed was spontaneous."
         }
       ],
       [
@@ -489738,28 +489741,29 @@
         ]
       },
       {
-        "text": "\nTrap: A circulating lupus anticoagulant fits the laboratory pattern, but its usual clinical association is thrombosis.\n\nReference · Hazzard 8e, Ch. 96, p. 1512."
+        "text": "\nTrap: A circulating lupus anticoagulant fits the laboratory pattern, but its usual clinical association is thrombosis.\n\nReference · Hazzard 8e, ch. 96, p. 1512."
       }
-    ]
+    ],
+    "content_changed": true
   },
   {
     "id": "mcq-c55bf217022d2261a5544f7e",
     "sourceIndex": 7031,
     "kind": "practice",
-    "q": "A 74-year-old woman is assessed in hematology clinic after two brief nosebleeds and new leg petechiae. Her platelet count is 24 billion/L on repeat testing. Hemoglobin and leukocytes are normal, and the smear shows occasional large platelets. Medication review, metabolic testing and viral serology show no secondary cause. She weighs 80 kg, and the team agrees on an initial oral glucocorticoid course. Which initial prescription fits her weight and presentation?",
+    "q": "A 74-year-old woman has had two brief nosebleeds and new leg petechiae. Her platelet count is 24 billion/L on repeat testing, with normal hemoglobin and leukocytes and occasional large platelets on the smear. No secondary cause is found. She weighs 80 kg. Which initial glucocorticoid prescription fits?",
     "o": [
       "Prednisone 20 mg daily",
-      "Prednisone 60 mg daily",
       "Dexamethasone 16 mg daily",
-      "Dexamethasone 40 mg weekly"
+      "Dexamethasone 40 mg weekly",
+      "Prednisone 60 mg daily"
     ],
-    "c": 1,
+    "c": 3,
     "accepted": [
-      1
+      3
     ],
     "t": "Hazzard",
-    "explanation": "**The isolated thrombocytopenia fits newly diagnosed immune thrombocytopenia. Below 30 billion/L with minor bleeding, prednisone can start at 0.5 to 2 mg/kg per day.**\n\n**A. Prednisone 20 mg daily.** This gives less than the recommended starting dose of 0.5 mg/kg per day at her weight.\n**B. Prednisone 60 mg daily.** At 80 kg the lower boundary is 40 mg daily, so 60 mg falls within the initial dose range.\n**C. Dexamethasone 16 mg daily.** The alternative short course uses 40 mg of dexamethasone daily for 4 days.\n**D. Dexamethasone 40 mg weekly.** The amount per dose fits, but the intended pulse is given on 4 consecutive days.\n\nTrap: Prednisone 20 mg daily may seem sufficient with minor mucosal bleeding, but her weight puts it below the starting range.\n\nReference · Hazzard 8e, Ch. 96, p. 1514.",
-    "ref": "Hazzard 8e, Ch. 96, p. 1514",
+    "explanation": "**The isolated thrombocytopenia fits newly diagnosed immune thrombocytopenia. Below 30 billion/L with minor bleeding, prednisone can start at 0.5 to 2 mg/kg per day.**\n\n**A. Prednisone 20 mg daily.** This gives less than the recommended starting dose of 0.5 mg/kg per day at her weight.\n**B. Dexamethasone 16 mg daily.** The alternative short course uses 40 mg of dexamethasone daily for 4 days.\n**C. Dexamethasone 40 mg weekly.** The amount per dose fits, but the intended pulse is given on 4 consecutive days.\n**D. Prednisone 60 mg daily.** At 80 kg the lower boundary is 40 mg daily, so 60 mg falls within the initial dose range.\n\nTrap: Prednisone 20 mg daily may seem sufficient with minor mucosal bleeding, but her weight puts it below the starting range.\n\nReference · Hazzard 8e, ch. 96, p. 1514.",
+    "ref": "Hazzard 8e, ch. 96, p. 1514",
     "images": [],
     "topic": 80,
     "law": false,
@@ -489767,9 +489771,12 @@
     "chapterTitle": "Coagulation Disorders",
     "sourceType": "Hazzard practice",
     "sourceChecked": {
+      "release": "practice-laneC-C2",
+      "route": "practice-laneC",
       "source": "Hazzard 8e",
-      "locator": "Ch. 96, p. 1514",
-      "outcome": "VERIFIED"
+      "locator": "ch. 96, p. 1514",
+      "outcome": "VERIFIED",
+      "changedAt": "2026-12-16T09:37:14+00:00"
     },
     "optionRationales": [
       [
@@ -489783,21 +489790,21 @@
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Prednisone 60 mg daily.** At 80 kg the lower boundary is 40 mg daily, so 60 mg falls within the initial dose range."
-        }
-      ],
-      [
-        {
-          "prefix": "**",
-          "sourceLabel": "C",
           "body": ". Dexamethasone 16 mg daily.** The alternative short course uses 40 mg of dexamethasone daily for 4 days."
         }
       ],
       [
         {
           "prefix": "**",
-          "sourceLabel": "D",
+          "sourceLabel": "C",
           "body": ". Dexamethasone 40 mg weekly.** The amount per dose fits, but the intended pulse is given on 4 consecutive days."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Prednisone 60 mg daily.** At 80 kg the lower boundary is 40 mg daily, so 60 mg falls within the initial dose range."
         }
       ]
     ],
@@ -489826,9 +489833,10 @@
         ]
       },
       {
-        "text": "\nTrap: Prednisone 20 mg daily may seem sufficient with minor mucosal bleeding, but her weight puts it below the starting range.\n\nReference · Hazzard 8e, Ch. 96, p. 1514."
+        "text": "\nTrap: Prednisone 20 mg daily may seem sufficient with minor mucosal bleeding, but her weight puts it below the starting range.\n\nReference · Hazzard 8e, ch. 96, p. 1514."
       }
-    ]
+    ],
+    "content_changed": true
   },
   {
     "id": "mcq-a9b1a33f97201bc13b79f91e",
@@ -489922,20 +489930,20 @@
     "id": "mcq-f5cea15d5772e299289c6e05",
     "sourceIndex": 7033,
     "kind": "practice",
-    "q": "A 78-year-old man with a new proximal deep vein thrombosis has completed 5 days of therapeutic low-molecular-weight heparin. His leg swelling is improving, blood pressure is 134/76 mm Hg, weight is 73 kg and calculated creatinine clearance is 38 mL/min. He is entering a home program with a supervised morning medication visit and prefers a single daily dose. Which oral prescription is suitable for the next month, starting now?",
+    "q": "A 78-year-old man with a new proximal deep vein thrombosis has completed 5 days of therapeutic low-molecular-weight heparin. He weighs 73 kg, his creatinine clearance is 38 mL/min, and he cannot attend regular blood tests. Which oral prescription should start now?",
     "o": [
       "Edoxaban 60 mg once daily",
-      "Rivaroxaban 20 mg once daily",
-      "Rivaroxaban 15 mg once daily",
-      "Edoxaban 30 mg once daily"
+      "Apixaban 5 mg twice daily",
+      "Edoxaban 30 mg once daily",
+      "Warfarin 5 mg once daily"
     ],
-    "c": 3,
+    "c": 2,
     "accepted": [
-      3
+      2
     ],
     "t": "Hazzard",
-    "explanation": "**For venous thromboembolism, edoxaban follows parenteral treatment and is reduced to 30 mg daily at a creatinine clearance of 15 to 50 mL/min.**\n\n**A. Edoxaban 60 mg once daily.** This is the usual dose after parenteral therapy, but his clearance of 38 mL/min requires a reduction.\n**B. Rivaroxaban 20 mg once daily.** The 20 mg daily regimen follows 21 days of rivaroxaban at 15 mg twice daily.\n**C. Rivaroxaban 15 mg once daily.** A 15 mg dose is used twice daily during initial treatment, followed by 20 mg daily.\n**D. Edoxaban 30 mg once daily.** He has completed the 5-day lead-in and his clearance falls within the renal dose reduction band.\n\nTrap: Edoxaban 60 mg once daily accounts for the completed lead-in but misses the renal adjustment.\n\nReference · Hazzard 8e, Ch. 96, p. 1520.",
-    "ref": "Hazzard 8e, Ch. 96, p. 1520",
+    "explanation": "**For venous thromboembolism, edoxaban follows parenteral treatment and is reduced to 30 mg daily at a creatinine clearance of 15 to 50 mL/min.**\n\n**A. Edoxaban 60 mg once daily.** This is the usual dose after parenteral therapy, but his clearance of 38 mL/min requires a reduction.\n**B. Apixaban 5 mg twice daily.** Apixaban starts at 10 mg twice daily for 7 days before the 5 mg twice-daily dose.\n**C. Edoxaban 30 mg once daily.** He has completed the 5-day lead-in and his clearance falls within the renal dose reduction band.\n**D. Warfarin 5 mg once daily.** Warfarin needs routine monitoring of the international normalized ratio, which he cannot attend.\n\nTrap: Edoxaban 60 mg once daily accounts for the completed lead-in but misses the renal adjustment.\n\nReference · Hazzard 8e, ch. 96, p. 1520.",
+    "ref": "Hazzard 8e, ch. 96, p. 1520",
     "images": [],
     "topic": 80,
     "law": false,
@@ -489943,9 +489951,12 @@
     "chapterTitle": "Coagulation Disorders",
     "sourceType": "Hazzard practice",
     "sourceChecked": {
+      "release": "practice-laneC-7_11b",
+      "route": "practice-laneC",
       "source": "Hazzard 8e",
-      "locator": "Ch. 96, p. 1520",
-      "outcome": "VERIFIED"
+      "locator": "ch. 96, p. 1520",
+      "outcome": "VERIFIED",
+      "changedAt": "2026-12-16T09:08:01+00:00"
     },
     "optionRationales": [
       [
@@ -489959,21 +489970,21 @@
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Rivaroxaban 20 mg once daily.** The 20 mg daily regimen follows 21 days of rivaroxaban at 15 mg twice daily."
+          "body": ". Apixaban 5 mg twice daily.** Apixaban starts at 10 mg twice daily for 7 days before the 5 mg twice-daily dose."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Rivaroxaban 15 mg once daily.** A 15 mg dose is used twice daily during initial treatment, followed by 20 mg daily."
+          "body": ". Edoxaban 30 mg once daily.** He has completed the 5-day lead-in and his clearance falls within the renal dose reduction band."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Edoxaban 30 mg once daily.** He has completed the 5-day lead-in and his clearance falls within the renal dose reduction band."
+          "body": ". Warfarin 5 mg once daily.** Warfarin needs routine monitoring of the international normalized ratio, which he cannot attend."
         }
       ]
     ],
@@ -490002,9 +490013,10 @@
         ]
       },
       {
-        "text": "\nTrap: Edoxaban 60 mg once daily accounts for the completed lead-in but misses the renal adjustment.\n\nReference · Hazzard 8e, Ch. 96, p. 1520."
+        "text": "\nTrap: Edoxaban 60 mg once daily accounts for the completed lead-in but misses the renal adjustment.\n\nReference · Hazzard 8e, ch. 96, p. 1520."
       }
-    ]
+    ],
+    "content_changed": true
   },
   {
     "id": "mcq-1b52c8226ecfa5f2da415513",
@@ -593243,6 +593255,3174 @@
     "sourceChecked": {
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 86",
       "locator": "Hazzard 8e, ch. 86, p. 1342, autoimmune hepatitis and cholangiopathies. Harrison 22e, Ch. 352, pp. 2694–2696",
+      "outcome": "VERIFIED"
+    }
+  },
+  {
+    "id": "mcq-960a24f11246cdb35d74b295",
+    "sourceIndex": 30122,
+    "kind": "practice",
+    "q": "An 86-year-old woman is found on her kitchen floor on a winter morning, confused but breathing normally. An electronic rectal probe reads 33.6 °C; pulse is 58 beats/min, blood pressure 108/64 mm Hg and glucose 6.1 mmol/L. Which plan fits?",
+    "o": [
+      "Active rewarming of the core",
+      "Insulation in a warm room",
+      "Intravenous dextrose bolus",
+      "Repeat with a low-reading probe"
+    ],
+    "c": 1,
+    "accepted": [
+      1
+    ],
+    "t": "Hazzard",
+    "explanation": "**A core temperature of 32 to 35 °C, such as her 33.6 °C, generally responds to passive rewarming with insulation and a warm room; active core rewarming is reserved for below 32 °C.**\n\n**A. Active rewarming of the core.** Active core rewarming is necessary below 32 °C and would lead at 31 °C, but her core is 33.6 °C.\n**B. Insulation in a warm room.** At 33.6 °C she is in the 32 to 35 °C range, where insulation and a warm environment generally suffice.\n**C. Intravenous dextrose bolus.** Hypoglycemia is a reversible contributor to hypothermia that would call for dextrose, but her glucose is 6.1 mmol/L.\n**D. Repeat with a low-reading probe.** A thermometer able to record very low temperatures is essential when a standard one stops at its lowest mark, but her probe has already registered 33.6 °C.\n\nTrap: Active rewarming of the core feels safer for a confused woman found on the floor, but it is needed only below 32 °C and she is at 33.6 °C.\n\nReference · Hazzard 8e, ch. 39, pp. 582–584.",
+    "ref": "Hazzard 8e, ch. 39, pp. 582–584",
+    "images": [],
+    "topic": 76,
+    "law": false,
+    "chapter": "39",
+    "chapterTitle": "Systems Physiology of Aging and Selected Disorders of Homeostasis",
+    "sourceType": "Hazzard practice",
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Active rewarming of the core.** Active core rewarming is necessary below 32 °C and would lead at 31 °C, but her core is 33.6 °C."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Insulation in a warm room.** At 33.6 °C she is in the 32 to 35 °C range, where insulation and a warm environment generally suffice."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Intravenous dextrose bolus.** Hypoglycemia is a reversible contributor to hypothermia that would call for dextrose, but her glucose is 6.1 mmol/L."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Repeat with a low-reading probe.** A thermometer able to record very low temperatures is essential when a standard one stops at its lowest mark, but her probe has already registered 33.6 °C."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**A core temperature of 32 to 35 °C, such as her 33.6 °C, generally responds to passive rewarming with insulation and a warm room; active core rewarming is reserved for below 32 °C.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Active rewarming of the core feels safer for a confused woman found on the floor, but it is needed only below 32 °C and she is at 33.6 °C.\n\nReference · Hazzard 8e, ch. 39, pp. 582–584."
+      }
+    ],
+    "sourceChecked": {
+      "source": "Hazzard 8e",
+      "locator": "ch. 39, pp. 582–584",
+      "outcome": "VERIFIED"
+    }
+  },
+  {
+    "id": "mcq-e24d400d602cdbfd19fd7089",
+    "sourceIndex": 30124,
+    "kind": "practice",
+    "q": "Four older adults with type 2 diabetes are admitted after accidental hypothermia and are being rewarmed. At the same hour each has a core temperature and blood glucose taken. Which one should start an insulin infusion now?",
+    "o": [
+      "Core 29.4 °C, glucose 24.0 mmol/L",
+      "Core 33.8 °C, glucose 3.4 mmol/L",
+      "Core 32.6 °C, glucose 8.4 mmol/L",
+      "Core 31.0 °C, glucose 21.5 mmol/L"
+    ],
+    "c": 3,
+    "accepted": [
+      3
+    ],
+    "t": "Hazzard",
+    "explanation": "**Insulin is ineffective below a core temperature of 30 °C, so it starts once rewarming has passed 30 °C while glucose stays high, as at 31.0 °C with 21.5 mmol/L.**\n\n**A. Core 29.4 °C, glucose 24.0 mmol/L.** Her glucose is the highest, but at 29.4 °C she is below 30 °C, where insulin is ineffective and doses may accumulate until rewarming.\n**B. Core 33.8 °C, glucose 3.4 mmol/L.** At 3.4 mmol/L her glucose is in the hypoglycemic range and needs dextrose, not insulin; she would qualify if her glucose were high.\n**C. Core 32.6 °C, glucose 8.4 mmol/L.** Rewarming is past 30 °C, but inpatient insulin starts for persistent glucose of at least 10 mmol/L, and 8.4 mmol/L is below that.\n**D. Core 31.0 °C, glucose 21.5 mmol/L.** At 31.0 °C rewarming has passed the 30 °C level below which insulin is ineffective, and a glucose of 21.5 mmol/L needs treatment.\n\nTrap: Core 29.4 °C, glucose 24.0 mmol/L has the highest glucose, but insulin is ineffective below 30 °C.\n\nReference · Hazzard 8e, ch. 39, p. 584; ADA Standards of Care in Diabetes 2025, section 16.",
+    "ref": "Hazzard 8e, ch. 39, p. 584; ADA Standards of Care in Diabetes 2025, section 16",
+    "images": [],
+    "topic": 76,
+    "law": false,
+    "chapter": "39",
+    "chapterTitle": "Systems Physiology of Aging and Selected Disorders of Homeostasis",
+    "sourceType": "Hazzard practice",
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Core 29.4 °C, glucose 24.0 mmol/L.** Her glucose is the highest, but at 29.4 °C she is below 30 °C, where insulin is ineffective and doses may accumulate until rewarming."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Core 33.8 °C, glucose 3.4 mmol/L.** At 3.4 mmol/L her glucose is in the hypoglycemic range and needs dextrose, not insulin; she would qualify if her glucose were high."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Core 32.6 °C, glucose 8.4 mmol/L.** Rewarming is past 30 °C, but inpatient insulin starts for persistent glucose of at least 10 mmol/L, and 8.4 mmol/L is below that."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Core 31.0 °C, glucose 21.5 mmol/L.** At 31.0 °C rewarming has passed the 30 °C level below which insulin is ineffective, and a glucose of 21.5 mmol/L needs treatment."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**Insulin is ineffective below a core temperature of 30 °C, so it starts once rewarming has passed 30 °C while glucose stays high, as at 31.0 °C with 21.5 mmol/L.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Core 29.4 °C, glucose 24.0 mmol/L has the highest glucose, but insulin is ineffective below 30 °C.\n\nReference · Hazzard 8e, ch. 39, p. 584; ADA Standards of Care in Diabetes 2025, section 16."
+      }
+    ],
+    "sourceChecked": {
+      "source": "Hazzard 8e",
+      "locator": "ch. 39, p. 584; ADA Standards of Care in Diabetes 2025, section 16",
+      "outcome": "VERIFIED"
+    }
+  },
+  {
+    "id": "mcq-a90e9ff8c65a59812523266e",
+    "sourceIndex": 30125,
+    "kind": "practice",
+    "q": "An 84-year-old woman is admitted at 31.8 °C, lethargic, with a pulse of 46 beats/min and sodium 128 mmol/L. Thyroid-stimulating hormone is 96 mU/L and glucose 4.6 mmol/L. She takes amlodipine and atorvastatin. Which contributing condition should be treated?",
+    "o": [
+      "Hypothyroidism, with steroid cover",
+      "Hypoglycemia, with intravenous dextrose",
+      "Sedative toxicity, by drug withdrawal",
+      "Adrenal failure, with hydrocortisone"
+    ],
+    "c": 0,
+    "accepted": [
+      0
+    ],
+    "t": "Hazzard",
+    "explanation": "**Hypothermia may reflect severe hypothyroidism, and her thyroid-stimulating hormone of 96 mU/L shows it; thyroid hormone is then given with corticosteroid cover to avoid inducing adrenal insufficiency.**\n\n**A. Hypothyroidism, with steroid cover.** A thyroid-stimulating hormone of 96 mU/L marks severe primary hypothyroidism, and steroid cover keeps thyroid hormone from unmasking adrenal insufficiency.\n**B. Hypoglycemia, with intravenous dextrose.** Hypoglycemia is a reversible contributor that would call for dextrose, but her glucose of 4.6 mmol/L is not in the hypoglycemic range.\n**C. Sedative toxicity, by drug withdrawal.** Sedating drugs contribute to hypothermia and would be withdrawn if she took a hypnotic, but amlodipine and atorvastatin are not sedating.\n**D. Adrenal failure, with hydrocortisone.** Adrenal insufficiency also causes hypothermia with low sodium and would lead with a low cortisol and a normal thyroid-stimulating hormone, but her value of 96 mU/L points to the thyroid.\n\nTrap: Adrenal failure, with hydrocortisone fits her low sodium, but a thyroid-stimulating hormone of 96 mU/L identifies hypothyroidism, which still gets steroid cover.\n\nReference · Hazzard 8e, ch. 39, pp. 583–584, Table 39-2.",
+    "ref": "Hazzard 8e, ch. 39, pp. 583–584, Table 39-2",
+    "images": [],
+    "topic": 76,
+    "law": false,
+    "chapter": "39",
+    "chapterTitle": "Systems Physiology of Aging and Selected Disorders of Homeostasis",
+    "sourceType": "Hazzard practice",
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Hypothyroidism, with steroid cover.** A thyroid-stimulating hormone of 96 mU/L marks severe primary hypothyroidism, and steroid cover keeps thyroid hormone from unmasking adrenal insufficiency."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Hypoglycemia, with intravenous dextrose.** Hypoglycemia is a reversible contributor that would call for dextrose, but her glucose of 4.6 mmol/L is not in the hypoglycemic range."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Sedative toxicity, by drug withdrawal.** Sedating drugs contribute to hypothermia and would be withdrawn if she took a hypnotic, but amlodipine and atorvastatin are not sedating."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Adrenal failure, with hydrocortisone.** Adrenal insufficiency also causes hypothermia with low sodium and would lead with a low cortisol and a normal thyroid-stimulating hormone, but her value of 96 mU/L points to the thyroid."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**Hypothermia may reflect severe hypothyroidism, and her thyroid-stimulating hormone of 96 mU/L shows it; thyroid hormone is then given with corticosteroid cover to avoid inducing adrenal insufficiency.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Adrenal failure, with hydrocortisone fits her low sodium, but a thyroid-stimulating hormone of 96 mU/L identifies hypothyroidism, which still gets steroid cover.\n\nReference · Hazzard 8e, ch. 39, pp. 583–584, Table 39-2."
+      }
+    ],
+    "sourceChecked": {
+      "source": "Hazzard 8e",
+      "locator": "ch. 39, pp. 583–584, Table 39-2",
+      "outcome": "VERIFIED"
+    }
+  },
+  {
+    "id": "mcq-a46b7198aaa53d0c7f0db0c5",
+    "sourceIndex": 30126,
+    "kind": "practice",
+    "q": "An 87-year-old nursing home resident is found drowsy at a core temperature of 33.2 °C. She is afebrile with a normal white cell count and a clear chest film. Thyroid-stimulating hormone is 6.1 mU/L with normal free thyroxine; glucose is 4.4 mmol/L. Which treatment should start now?",
+    "o": [
+      "Thyroid hormone with steroid cover",
+      "Intravenous dextrose bolus",
+      "Broad-spectrum antibiotics",
+      "Active rewarming of the core"
+    ],
+    "c": 2,
+    "accepted": [
+      2
+    ],
+    "t": "Hazzard",
+    "explanation": "**Infection should be strongly suspected in a hypothermic older adult, so broad-spectrum antibiotics start without waiting for cultures, even with no fever and a normal white cell count.**\n\n**A. Thyroid hormone with steroid cover.** Severe hypothyroidism would call for thyroid hormone with steroid cover, but a thyroid-stimulating hormone of 6.1 mU/L with normal free thyroxine is mild and does not explain hypothermia.\n**B. Intravenous dextrose bolus.** Hypoglycemia is a reversible contributor that would call for dextrose, but her glucose of 4.4 mmol/L is not in the hypoglycemic range.\n**C. Broad-spectrum antibiotics.** At 33.2 °C she needs empiric antibiotics now, because infection must be strongly suspected in hypothermic older adults even without fever or a raised white cell count.\n**D. Active rewarming of the core.** Active core rewarming is necessary below 32 °C, but at 33.2 °C passive rewarming with insulation generally suffices.\n\nTrap: Thyroid hormone with steroid cover tempts with a raised thyroid-stimulating hormone, but 6.1 mU/L with normal free thyroxine is not the severe hypothyroidism that lowers body temperature.\n\nReference · Hazzard 8e, ch. 39, pp. 583–584, Table 39-2.",
+    "ref": "Hazzard 8e, ch. 39, pp. 583–584, Table 39-2",
+    "images": [],
+    "topic": 76,
+    "law": false,
+    "chapter": "39",
+    "chapterTitle": "Systems Physiology of Aging and Selected Disorders of Homeostasis",
+    "sourceType": "Hazzard practice",
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Thyroid hormone with steroid cover.** Severe hypothyroidism would call for thyroid hormone with steroid cover, but a thyroid-stimulating hormone of 6.1 mU/L with normal free thyroxine is mild and does not explain hypothermia."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Intravenous dextrose bolus.** Hypoglycemia is a reversible contributor that would call for dextrose, but her glucose of 4.4 mmol/L is not in the hypoglycemic range."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Broad-spectrum antibiotics.** At 33.2 °C she needs empiric antibiotics now, because infection must be strongly suspected in hypothermic older adults even without fever or a raised white cell count."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Active rewarming of the core.** Active core rewarming is necessary below 32 °C, but at 33.2 °C passive rewarming with insulation generally suffices."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**Infection should be strongly suspected in a hypothermic older adult, so broad-spectrum antibiotics start without waiting for cultures, even with no fever and a normal white cell count.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Thyroid hormone with steroid cover tempts with a raised thyroid-stimulating hormone, but 6.1 mU/L with normal free thyroxine is not the severe hypothyroidism that lowers body temperature.\n\nReference · Hazzard 8e, ch. 39, pp. 583–584, Table 39-2."
+      }
+    ],
+    "sourceChecked": {
+      "source": "Hazzard 8e",
+      "locator": "ch. 39, pp. 583–584, Table 39-2",
+      "outcome": "VERIFIED"
+    }
+  },
+  {
+    "id": "mcq-572d3f44128b205b38a74418",
+    "sourceIndex": 30128,
+    "kind": "practice",
+    "q": "An 89-year-old nursing home resident on levothyroxine has become slow, apathetic and confused over 2 days. A standard oral thermometer stops at its lowest mark, 35.0 °C. Sodium is 138 mmol/L, glucose 5.9 mmol/L and thyroid-stimulating hormone 2.1 mU/L, and she moves all limbs equally. What should be done next?",
+    "o": [
+      "Head computed tomography",
+      "Raise the levothyroxine dose",
+      "Core probe temperature",
+      "Intravenous dextrose bolus"
+    ],
+    "c": 2,
+    "accepted": [
+      2
+    ],
+    "t": "Hazzard",
+    "explanation": "**Hypothermia presents subtly, and a standard thermometer stuck at its lowest mark cannot show how cold she is, so a thermometer able to record very low temperatures is essential.**\n\n**A. Head computed tomography.** A stroke can cause both confusion and hypothermia and would call for imaging with one-sided weakness, but she moves all limbs equally.\n**B. Raise the levothyroxine dose.** Under-replaced hypothyroidism would call for a higher dose with a raised thyroid-stimulating hormone, but hers is 2.1 mU/L.\n**C. Core probe temperature.** A thermometer stuck at its lowest mark of 35.0 °C may hide a much lower core temperature, so a low-reading probe must confirm or exclude hypothermia.\n**D. Intravenous dextrose bolus.** Hypoglycemia causes confusion and contributes to hypothermia, but her glucose of 5.9 mmol/L is not in the hypoglycemic range.\n\nTrap: Raise the levothyroxine dose tempts in a slow, apathetic woman on thyroid replacement, but her thyroid-stimulating hormone of 2.1 mU/L is normal.\n\nReference · Hazzard 8e, ch. 39, pp. 582–583, Table 39-2.",
+    "ref": "Hazzard 8e, ch. 39, pp. 582–583, Table 39-2",
+    "images": [],
+    "topic": 76,
+    "law": false,
+    "chapter": "39",
+    "chapterTitle": "Systems Physiology of Aging and Selected Disorders of Homeostasis",
+    "sourceType": "Hazzard practice",
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Head computed tomography.** A stroke can cause both confusion and hypothermia and would call for imaging with one-sided weakness, but she moves all limbs equally."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Raise the levothyroxine dose.** Under-replaced hypothyroidism would call for a higher dose with a raised thyroid-stimulating hormone, but hers is 2.1 mU/L."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Core probe temperature.** A thermometer stuck at its lowest mark of 35.0 °C may hide a much lower core temperature, so a low-reading probe must confirm or exclude hypothermia."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Intravenous dextrose bolus.** Hypoglycemia causes confusion and contributes to hypothermia, but her glucose of 5.9 mmol/L is not in the hypoglycemic range."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**Hypothermia presents subtly, and a standard thermometer stuck at its lowest mark cannot show how cold she is, so a thermometer able to record very low temperatures is essential.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Raise the levothyroxine dose tempts in a slow, apathetic woman on thyroid replacement, but her thyroid-stimulating hormone of 2.1 mU/L is normal.\n\nReference · Hazzard 8e, ch. 39, pp. 582–583, Table 39-2."
+      }
+    ],
+    "sourceChecked": {
+      "source": "Hazzard 8e",
+      "locator": "ch. 39, pp. 582–583, Table 39-2",
+      "outcome": "VERIFIED"
+    }
+  },
+  {
+    "id": "mcq-5325db78de9e1a87bab36580",
+    "sourceIndex": 30130,
+    "kind": "practice",
+    "q": "A 90-year-old woman in long-term care has had two episodes of core temperature near 34.5 °C this winter. She takes chlorpromazine for agitation, lorazepam at night and a nightly whisky. Thyroid function and glucose are normal. What is the most useful step?",
+    "o": [
+      "Withdraw her sedatives and alcohol",
+      "Add thyroid hormone empirically",
+      "Increase her daily calorie intake",
+      "Raise the room temperature at night"
+    ],
+    "c": 0,
+    "accepted": [
+      0
+    ],
+    "t": "Hazzard",
+    "explanation": "**Phenothiazines, benzodiazepines and alcohol are potentially reversible contributors to hypothermia in older people. Reversible factors need to be addressed, not only the cold.**\n\n**A. Withdraw her sedatives and alcohol.** Chlorpromazine, lorazepam and alcohol each appear among the medications that contribute to hypothermia.\n**B. Add thyroid hormone empirically.** Hypothyroidism is a reversible contributor, but her normal thyroid function rules it out here.\n**C. Increase her daily calorie intake.** Malnutrition contributes to hypothermia, but her sedating drugs and alcohol are the clearer culprits.\n**D. Raise the room temperature at night.** Low ambient temperature matters, but warming the room leaves the drug causes in place.\n\nTrap: Raise the room temperature at night helps, but the sedating drugs that blunt thermoregulation remain.\n\nReference · Hazzard 8e, ch. 39, pp. 582–583, Table 39-2.",
+    "ref": "Hazzard 8e, ch. 39, pp. 582–583, Table 39-2",
+    "images": [],
+    "topic": 76,
+    "law": false,
+    "chapter": "39",
+    "chapterTitle": "Systems Physiology of Aging and Selected Disorders of Homeostasis",
+    "sourceType": "Hazzard practice",
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Withdraw her sedatives and alcohol.** Chlorpromazine, lorazepam and alcohol each appear among the medications that contribute to hypothermia."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Add thyroid hormone empirically.** Hypothyroidism is a reversible contributor, but her normal thyroid function rules it out here."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Increase her daily calorie intake.** Malnutrition contributes to hypothermia, but her sedating drugs and alcohol are the clearer culprits."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Raise the room temperature at night.** Low ambient temperature matters, but warming the room leaves the drug causes in place."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**Phenothiazines, benzodiazepines and alcohol are potentially reversible contributors to hypothermia in older people. Reversible factors need to be addressed, not only the cold.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Raise the room temperature at night helps, but the sedating drugs that blunt thermoregulation remain.\n\nReference · Hazzard 8e, ch. 39, pp. 582–583, Table 39-2."
+      }
+    ],
+    "sourceChecked": {
+      "source": "Hazzard 8e",
+      "locator": "ch. 39, pp. 582–583, Table 39-2",
+      "outcome": "VERIFIED"
+    }
+  },
+  {
+    "id": "mcq-a41a713864db9ab3ceeebb62",
+    "sourceIndex": 30131,
+    "kind": "practice",
+    "q": "During a heat wave an 84-year-old man is found at 40.8 °C with hot, dry skin, confusion and repeated vomiting. His lungs are clear and blood pressure is 102/60 mm Hg. Ice packs are in place. Which added step fits?",
+    "o": [
+      "Cold drinks by the cup",
+      "Cool intravenous fluids",
+      "Paracetamol by rectum",
+      "Restricted fluid volume"
+    ],
+    "c": 1,
+    "accepted": [
+      1
+    ],
+    "t": "Hazzard",
+    "explanation": "**In heatstroke cool intravenous fluids are considered because oral hydration may lead to aspiration. His confusion and vomiting make the mouth unsafe.**\n\n**A. Cold drinks by the cup.** Oral hydration may lead to aspiration, and he is confused and vomiting; drinks would suit an alert patient with heat exhaustion who keeps fluids down.\n**B. Cool intravenous fluids.** Confusion and repeated vomiting make oral intake an aspiration risk, so cool intravenous fluids are given while cooling continues.\n**C. Paracetamol by rectum.** Antipyretics do not lower heatstroke temperature because the hypothalamic set point is normal; paracetamol would suit fever from infection.\n**D. Restricted fluid volume.** Fluid limits suit heart failure with congestion, whereas his lungs are clear and his pressure is 102/60 mm Hg.\n\nTrap: Cold drinks by the cup look simplest, but a confused, vomiting man risks aspiration.\n\nReference · Hazzard 8e, ch. 39, p. 585.",
+    "ref": "Hazzard 8e, ch. 39, p. 585",
+    "images": [],
+    "topic": 76,
+    "law": false,
+    "chapter": "39",
+    "chapterTitle": "Systems Physiology of Aging and Selected Disorders of Homeostasis",
+    "sourceType": "Hazzard practice",
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Cold drinks by the cup.** Oral hydration may lead to aspiration, and he is confused and vomiting; drinks would suit an alert patient with heat exhaustion who keeps fluids down."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Cool intravenous fluids.** Confusion and repeated vomiting make oral intake an aspiration risk, so cool intravenous fluids are given while cooling continues."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Paracetamol by rectum.** Antipyretics do not lower heatstroke temperature because the hypothalamic set point is normal; paracetamol would suit fever from infection."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Restricted fluid volume.** Fluid limits suit heart failure with congestion, whereas his lungs are clear and his pressure is 102/60 mm Hg."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**In heatstroke cool intravenous fluids are considered because oral hydration may lead to aspiration. His confusion and vomiting make the mouth unsafe.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Cold drinks by the cup look simplest, but a confused, vomiting man risks aspiration.\n\nReference · Hazzard 8e, ch. 39, p. 585."
+      }
+    ],
+    "sourceChecked": {
+      "source": "Hazzard 8e",
+      "locator": "ch. 39, p. 585",
+      "outcome": "VERIFIED"
+    }
+  },
+  {
+    "id": "mcq-87cb40a668e54a5b381be3d5",
+    "sourceIndex": 30133,
+    "kind": "practice",
+    "q": "An 88-year-old nursing home resident with mild dementia walks unaided and swallows normally, yet rarely asks for a drink. During a febrile illness her sodium rose to 151 mmol/L with urine osmolality 720 mOsm/kg. She is now well, on donepezil only. Which plan best prevents a recurrence?",
+    "o": [
+      "Water offered on a schedule",
+      "Water left at her bedside",
+      "Subcutaneous fluids nightly",
+      "Desmopressin at bedtime"
+    ],
+    "c": 0,
+    "accepted": [
+      0
+    ],
+    "t": "Hazzard",
+    "explanation": "**Aging decreases thirst even in significant dehydration, so her intake cannot depend on her asking. Staff must offer water at set times.**\n\n**A. Water offered on a schedule.** Her thirst is blunted, so scheduled offers supply water she would not request, which prevents another rise in sodium.\n**B. Water left at her bedside.** Bedside water helps a thirsty resident who cannot reach it, but she walks unaided and still rarely asks for a drink.\n**C. Subcutaneous fluids nightly.** Subcutaneous fluid fits a resident who cannot swallow or refuses to drink, whereas she swallows normally.\n**D. Desmopressin at bedtime.** Desmopressin fits central diabetes insipidus with dilute urine, whereas her urine reached 720 mOsm/kg.\n\nTrap: Water left at her bedside looks enough, but blunted thirst means she will not drink it unprompted.\n\nReference · Hazzard 8e, ch. 39, pp. 585–586.",
+    "ref": "Hazzard 8e, ch. 39, pp. 585–586",
+    "images": [],
+    "topic": 76,
+    "law": false,
+    "chapter": "39",
+    "chapterTitle": "Systems Physiology of Aging and Selected Disorders of Homeostasis",
+    "sourceType": "Hazzard practice",
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Water offered on a schedule.** Her thirst is blunted, so scheduled offers supply water she would not request, which prevents another rise in sodium."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Water left at her bedside.** Bedside water helps a thirsty resident who cannot reach it, but she walks unaided and still rarely asks for a drink."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Subcutaneous fluids nightly.** Subcutaneous fluid fits a resident who cannot swallow or refuses to drink, whereas she swallows normally."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Desmopressin at bedtime.** Desmopressin fits central diabetes insipidus with dilute urine, whereas her urine reached 720 mOsm/kg."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**Aging decreases thirst even in significant dehydration, so her intake cannot depend on her asking. Staff must offer water at set times.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Water left at her bedside looks enough, but blunted thirst means she will not drink it unprompted.\n\nReference · Hazzard 8e, ch. 39, pp. 585–586."
+      }
+    ],
+    "sourceChecked": {
+      "source": "Hazzard 8e",
+      "locator": "ch. 39, pp. 585–586",
+      "outcome": "VERIFIED"
+    }
+  },
+  {
+    "id": "mcq-94c20d134cf01e6021ba2c2c",
+    "sourceIndex": 30134,
+    "kind": "practice",
+    "q": "An 82-year-old man has a sodium of 128 mmol/L on routine testing. Measured osmolality is 288 mOsm/kg, glucose 5.8 mmol/L, triglycerides 1.2 mmol/L and total protein 112 g/L. Which next step fits?",
+    "o": [
+      "Daily fluid restriction",
+      "Glucose-corrected sodium",
+      "Fasting triglyceride levels",
+      "Paraprotein electrophoresis"
+    ],
+    "c": 3,
+    "accepted": [
+      3
+    ],
+    "t": "Hazzard",
+    "explanation": "**Sodium may be falsely low with hyperproteinemia, such as multiple myeloma, when measured serum osmolality is normal. A total protein of 112 g/L with osmolality 288 mOsm/kg calls for a search for a paraprotein.**\n\n**A. Daily fluid restriction.** Fluid restriction treats true low-osmolality hyponatremia such as inappropriate antidiuretic hormone secretion, whereas his osmolality is 288 mOsm/kg.\n**B. Glucose-corrected sodium.** Hyperglycemia lowers sodium with a raised osmolality, and his glucose is 5.8 mmol/L.\n**C. Fasting triglyceride levels.** Severe hypertriglyceridemia also lowers measured sodium, but his triglycerides are 1.2 mmol/L.\n**D. Paraprotein electrophoresis.** Normal osmolality with a total protein of 112 g/L marks pseudohyponatremia from excess protein, so a paraprotein such as myeloma is sought.\n\nTrap: Daily fluid restriction treats the commonest low sodium in older adults, but an osmolality of 288 mOsm/kg shows the sodium is falsely low.\n\nReference · Hazzard 8e, ch. 39, p. 586.",
+    "ref": "Hazzard 8e, ch. 39, p. 586",
+    "images": [],
+    "topic": 76,
+    "law": false,
+    "chapter": "39",
+    "chapterTitle": "Systems Physiology of Aging and Selected Disorders of Homeostasis",
+    "sourceType": "Hazzard practice",
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Daily fluid restriction.** Fluid restriction treats true low-osmolality hyponatremia such as inappropriate antidiuretic hormone secretion, whereas his osmolality is 288 mOsm/kg."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Glucose-corrected sodium.** Hyperglycemia lowers sodium with a raised osmolality, and his glucose is 5.8 mmol/L."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Fasting triglyceride levels.** Severe hypertriglyceridemia also lowers measured sodium, but his triglycerides are 1.2 mmol/L."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Paraprotein electrophoresis.** Normal osmolality with a total protein of 112 g/L marks pseudohyponatremia from excess protein, so a paraprotein such as myeloma is sought."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**Sodium may be falsely low with hyperproteinemia, such as multiple myeloma, when measured serum osmolality is normal. A total protein of 112 g/L with osmolality 288 mOsm/kg calls for a search for a paraprotein.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Daily fluid restriction treats the commonest low sodium in older adults, but an osmolality of 288 mOsm/kg shows the sodium is falsely low.\n\nReference · Hazzard 8e, ch. 39, p. 586."
+      }
+    ],
+    "sourceChecked": {
+      "source": "Hazzard 8e",
+      "locator": "ch. 39, p. 586",
+      "outcome": "VERIFIED"
+    }
+  },
+  {
+    "id": "mcq-1f34f9ed1241e5a03fc48961",
+    "sourceIndex": 30135,
+    "kind": "practice",
+    "q": "An 86-year-old frail woman has new dizziness on standing for 5 days, with a 28 mm Hg systolic fall. Furosemide 40 mg was started 6 days ago for ankle edema. She has taken amlodipine, sertraline and quetiapine unchanged for 2 years. Which drug should be reviewed first?",
+    "o": [
+      "Her calcium blocker",
+      "Her antidepressant",
+      "Her antipsychotic",
+      "Her loop diuretic"
+    ],
+    "c": 3,
+    "accepted": [
+      3
+    ],
+    "t": "Hazzard",
+    "explanation": "**Diuretic-induced sodium depletion, antihypertensives, antidepressants and antipsychotics all add to orthostatic hypotension. Aging blunts the defense against such challenges in frail older people.**\n\n**A. Her calcium blocker.** Antihypertensives add to orthostatic risk, but hers has been unchanged for 2 years.\n**B. Her antidepressant.** Antidepressants add to orthostatic risk, but sertraline has been unchanged for 2 years.\n**C. Her antipsychotic.** Antipsychotics add to orthostatic risk, but quetiapine has been unchanged for 2 years.\n**D. Her loop diuretic.** Diuretic-induced sodium depletion fits orthostatic dizziness that began a day after it was started.\n\nTrap: Her antipsychotic is the drug most often blamed for postural falls, but the new symptoms followed the new diuretic.\n\nReference · Hazzard 8e, ch. 39, p. 585, Table 39-6.",
+    "ref": "Hazzard 8e, ch. 39, p. 585, Table 39-6",
+    "images": [],
+    "topic": 76,
+    "law": false,
+    "chapter": "39",
+    "chapterTitle": "Systems Physiology of Aging and Selected Disorders of Homeostasis",
+    "sourceType": "Hazzard practice",
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Her calcium blocker.** Antihypertensives add to orthostatic risk, but hers has been unchanged for 2 years."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Her antidepressant.** Antidepressants add to orthostatic risk, but sertraline has been unchanged for 2 years."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Her antipsychotic.** Antipsychotics add to orthostatic risk, but quetiapine has been unchanged for 2 years."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Her loop diuretic.** Diuretic-induced sodium depletion fits orthostatic dizziness that began a day after it was started."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**Diuretic-induced sodium depletion, antihypertensives, antidepressants and antipsychotics all add to orthostatic hypotension. Aging blunts the defense against such challenges in frail older people.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Her antipsychotic is the drug most often blamed for postural falls, but the new symptoms followed the new diuretic.\n\nReference · Hazzard 8e, ch. 39, p. 585, Table 39-6."
+      }
+    ],
+    "sourceChecked": {
+      "source": "Hazzard 8e",
+      "locator": "ch. 39, p. 585, Table 39-6",
+      "outcome": "VERIFIED"
+    }
+  },
+  {
+    "id": "mcq-a9cda898d16a368816b2aa02",
+    "sourceIndex": 30136,
+    "kind": "practice",
+    "q": "A 91-year-old man became hypothermic in his heated apartment after a night on the floor. He has lost 9 kg this year, and his body mass index is 16. Thyrotropin is 3.6 mU/L, glucose 5.1 mmol/L and morning cortisol 540 nmol/L. Which factor should be corrected to prevent a recurrence?",
+    "o": [
+      "Hypothyroidism",
+      "Hypoglycemia",
+      "Malnutrition",
+      "Hypoadrenalism"
+    ],
+    "c": 2,
+    "accepted": [
+      2
+    ],
+    "t": "Hazzard",
+    "explanation": "**Malnutrition is a potentially reversible contributor to hypothermia, since low lean mass lowers heat production and low fat mass lowers insulation. A 9 kg loss to a body mass index of 16 makes it his correctable factor.**\n\n**A. Hypothyroidism.** Hypothyroidism is a reversible contributor, but his thyrotropin of 3.6 mU/L is within range; a raised value would make it the target.\n**B. Hypoglycemia.** Hypoglycemia is a reversible contributor, but his glucose is 5.1 mmol/L after a night on the floor; a low value would make it the target.\n**C. Malnutrition.** A 9 kg loss to a body mass index of 16 marks malnutrition, which lowers heat production and insulation and can be corrected with feeding.\n**D. Hypoadrenalism.** Adrenal insufficiency is a reversible endocrine contributor, but a morning cortisol of 540 nmol/L makes it unlikely; a low value would call for testing.\n\nTrap: Hypothyroidism is the classic hidden cause of hypothermia, but a thyrotropin of 3.6 mU/L excludes it while his weight loss and body mass index of 16 point to malnutrition.\n\nReference · Hazzard 8e, ch. 39, pp. 582–583, Table 39-2.",
+    "ref": "Hazzard 8e, ch. 39, pp. 582–583, Table 39-2",
+    "images": [],
+    "topic": 76,
+    "law": false,
+    "chapter": "39",
+    "chapterTitle": "Systems Physiology of Aging and Selected Disorders of Homeostasis",
+    "sourceType": "Hazzard practice",
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Hypothyroidism.** Hypothyroidism is a reversible contributor, but his thyrotropin of 3.6 mU/L is within range; a raised value would make it the target."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Hypoglycemia.** Hypoglycemia is a reversible contributor, but his glucose is 5.1 mmol/L after a night on the floor; a low value would make it the target."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Malnutrition.** A 9 kg loss to a body mass index of 16 marks malnutrition, which lowers heat production and insulation and can be corrected with feeding."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Hypoadrenalism.** Adrenal insufficiency is a reversible endocrine contributor, but a morning cortisol of 540 nmol/L makes it unlikely; a low value would call for testing."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**Malnutrition is a potentially reversible contributor to hypothermia, since low lean mass lowers heat production and low fat mass lowers insulation. A 9 kg loss to a body mass index of 16 makes it his correctable factor.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Hypothyroidism is the classic hidden cause of hypothermia, but a thyrotropin of 3.6 mU/L excludes it while his weight loss and body mass index of 16 point to malnutrition.\n\nReference · Hazzard 8e, ch. 39, pp. 582–583, Table 39-2."
+      }
+    ],
+    "sourceChecked": {
+      "source": "Hazzard 8e",
+      "locator": "ch. 39, pp. 582–583, Table 39-2",
+      "outcome": "VERIFIED"
+    }
+  },
+  {
+    "id": "mcq-eb262b0222becf0d8a469e15",
+    "sourceIndex": 30137,
+    "kind": "practice",
+    "q": "An 82-year-old man has 2 days of mild breathlessness, with pulse 92 beats/min, saturation 95%, no fever and clear lungs. His Wells score is 1.5, making embolism unlikely. D-dimer is 900 μg/L on an assay with a 500 μg/L cutoff. Creatinine clearance is 70 mL/min and he has no contrast allergy. What should be done next?",
+    "o": [
+      "Discharge without any chest imaging",
+      "Computed tomographic angiography",
+      "Ventilation-perfusion lung scan",
+      "Chest radiograph for pneumonia"
+    ],
+    "c": 1,
+    "accepted": [
+      1
+    ],
+    "t": "Hazzard",
+    "explanation": "**The age-adjusted D-dimer threshold is age in years times 10 μg/L, 820 μg/L at 82. A positive D-dimer in an outpatient with low clinical probability needs imaging.**\n\n**A. Discharge without any chest imaging.** His D-dimer of 900 μg/L exceeds his age-adjusted threshold of 820 μg/L, so embolism is not excluded.\n**B. Computed tomographic angiography.** It is the primary imaging test for suspected embolism, and his renal function and lack of contrast allergy permit it.\n**C. Ventilation-perfusion lung scan.** Lung scanning is kept for renal insufficiency or contrast allergy, and he has neither.\n**D. Chest radiograph for pneumonia.** Chest radiography mainly excludes pneumonia or pneumothorax, which his clear lungs and lack of fever make unlikely, and it cannot exclude embolism.\n\nTrap: Discharge without any chest imaging would be right below 820 μg/L, but his 900 μg/L exceeds the age-adjusted threshold.\n\nReference · Hazzard 8e, ch. 96, p. 1519.",
+    "ref": "Hazzard 8e, ch. 96, p. 1519",
+    "images": [],
+    "topic": 80,
+    "law": false,
+    "chapter": "96",
+    "chapterTitle": "Coagulation Disorders",
+    "sourceType": "Hazzard practice",
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Discharge without any chest imaging.** His D-dimer of 900 μg/L exceeds his age-adjusted threshold of 820 μg/L, so embolism is not excluded."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Computed tomographic angiography.** It is the primary imaging test for suspected embolism, and his renal function and lack of contrast allergy permit it."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Ventilation-perfusion lung scan.** Lung scanning is kept for renal insufficiency or contrast allergy, and he has neither."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Chest radiograph for pneumonia.** Chest radiography mainly excludes pneumonia or pneumothorax, which his clear lungs and lack of fever make unlikely, and it cannot exclude embolism."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**The age-adjusted D-dimer threshold is age in years times 10 μg/L, 820 μg/L at 82. A positive D-dimer in an outpatient with low clinical probability needs imaging.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Discharge without any chest imaging would be right below 820 μg/L, but his 900 μg/L exceeds the age-adjusted threshold.\n\nReference · Hazzard 8e, ch. 96, p. 1519."
+      }
+    ],
+    "sourceChecked": {
+      "source": "Hazzard 8e",
+      "locator": "ch. 96, p. 1519",
+      "outcome": "VERIFIED"
+    }
+  },
+  {
+    "id": "mcq-003df542504723d03e5ab24c",
+    "sourceIndex": 30138,
+    "kind": "practice",
+    "q": "An 81-year-old woman admitted with pneumonia 3 days ago receives twice-daily subcutaneous injections for thrombosis prevention. Today her activated partial thromboplastin time is 44 seconds (upper limit 35) with a normal prothrombin time; both were normal on admission. She has no bleeding. What best explains the result?",
+    "o": [
+      "Lupus anticoagulant antibody",
+      "Acquired factor eight inhibitor",
+      "Unrecorded warfarin dose",
+      "Low-dose heparin effect"
+    ],
+    "c": 3,
+    "accepted": [
+      3
+    ],
+    "t": "Hazzard",
+    "explanation": "**Subcutaneous heparin for venous thromboembolism prophylaxis is the most common cause of an isolated prolonged activated partial thromboplastin time in hospitalized patients.**\n\n**A. Lupus anticoagulant antibody.** The lupus anticoagulant is the most common acquired inhibitor, but her time was normal on admission and rose on prophylaxis.\n**B. Acquired factor eight inhibitor.** Acquired hemophilia presents with acute subcutaneous, gastrointestinal or muscle bleeding, and she has no bleeding.\n**C. Unrecorded warfarin dose.** Warfarin prolongs the prothrombin time, which is normal here, so it does not explain the result.\n**D. Low-dose heparin effect.** Her time rose after prophylaxis began, and subcutaneous heparin is the commonest cause of this pattern in hospital.\n\nTrap: Lupus anticoagulant antibody is the commonest acquired inhibitor, but a normal admission result that rose on prophylaxis points to heparin.\n\nReference · Hazzard 8e, ch. 96, pp. 1512–1513, Table 96-2.",
+    "ref": "Hazzard 8e, ch. 96, pp. 1512–1513, Table 96-2",
+    "images": [],
+    "topic": 80,
+    "law": false,
+    "chapter": "96",
+    "chapterTitle": "Coagulation Disorders",
+    "sourceType": "Hazzard practice",
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Lupus anticoagulant antibody.** The lupus anticoagulant is the most common acquired inhibitor, but her time was normal on admission and rose on prophylaxis."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Acquired factor eight inhibitor.** Acquired hemophilia presents with acute subcutaneous, gastrointestinal or muscle bleeding, and she has no bleeding."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Unrecorded warfarin dose.** Warfarin prolongs the prothrombin time, which is normal here, so it does not explain the result."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Low-dose heparin effect.** Her time rose after prophylaxis began, and subcutaneous heparin is the commonest cause of this pattern in hospital."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**Subcutaneous heparin for venous thromboembolism prophylaxis is the most common cause of an isolated prolonged activated partial thromboplastin time in hospitalized patients.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Lupus anticoagulant antibody is the commonest acquired inhibitor, but a normal admission result that rose on prophylaxis points to heparin.\n\nReference · Hazzard 8e, ch. 96, pp. 1512–1513, Table 96-2."
+      }
+    ],
+    "sourceChecked": {
+      "source": "Hazzard 8e",
+      "locator": "ch. 96, pp. 1512–1513, Table 96-2",
+      "outcome": "VERIFIED"
+    }
+  },
+  {
+    "id": "mcq-73ab0fbbb460bbe9088d9788",
+    "sourceIndex": 30139,
+    "kind": "practice",
+    "q": "An 84-year-old man has eaten little for 2 weeks in hospital after a stroke. His prothrombin time is now 18 seconds (upper limit 13) with a normal activated partial thromboplastin time; both were normal on admission. Liver enzymes and albumin are normal, and he takes no anticoagulant. What best explains the result?",
+    "o": [
+      "Heparin prophylaxis",
+      "Early liver disease",
+      "Vitamin K deficiency",
+      "Factor seven deficiency"
+    ],
+    "c": 2,
+    "accepted": [
+      2
+    ],
+    "t": "Hazzard",
+    "explanation": "**Prothrombin time prolongation is commonly seen in older hospitalized patients who become vitamin K deficient from reduced intake of foods rich in vitamin K.**\n\n**A. Heparin prophylaxis.** Subcutaneous heparin prolongs the activated partial thromboplastin time, which is normal here.\n**B. Early liver disease.** Early liver disease can prolong the prothrombin time, but his liver enzymes and albumin are normal.\n**C. Vitamin K deficiency.** Two weeks of poor intake in hospital is the classic setting for vitamin K deficiency with an isolated prolonged prothrombin time.\n**D. Factor seven deficiency.** An inherited deficiency would have prolonged the prothrombin time on admission, which was normal.\n\nTrap: Early liver disease can prolong the prothrombin time alone, but his liver tests are normal and his intake has been poor.\n\nReference · Hazzard 8e, ch. 96, pp. 1512–1513, Table 96-2.",
+    "ref": "Hazzard 8e, ch. 96, pp. 1512–1513, Table 96-2",
+    "images": [],
+    "topic": 80,
+    "law": false,
+    "chapter": "96",
+    "chapterTitle": "Coagulation Disorders",
+    "sourceType": "Hazzard practice",
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Heparin prophylaxis.** Subcutaneous heparin prolongs the activated partial thromboplastin time, which is normal here."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Early liver disease.** Early liver disease can prolong the prothrombin time, but his liver enzymes and albumin are normal."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Vitamin K deficiency.** Two weeks of poor intake in hospital is the classic setting for vitamin K deficiency with an isolated prolonged prothrombin time."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Factor seven deficiency.** An inherited deficiency would have prolonged the prothrombin time on admission, which was normal."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**Prothrombin time prolongation is commonly seen in older hospitalized patients who become vitamin K deficient from reduced intake of foods rich in vitamin K.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Early liver disease can prolong the prothrombin time alone, but his liver tests are normal and his intake has been poor.\n\nReference · Hazzard 8e, ch. 96, pp. 1512–1513, Table 96-2."
+      }
+    ],
+    "sourceChecked": {
+      "source": "Hazzard 8e",
+      "locator": "ch. 96, pp. 1512–1513, Table 96-2",
+      "outcome": "VERIFIED"
+    }
+  },
+  {
+    "id": "mcq-6d06d4769bd40b5cf33c539e",
+    "sourceIndex": 30140,
+    "kind": "practice",
+    "q": "A 78-year-old woman has a platelet count of 42 billion/L on routine testing before cataract surgery. She has no bruising or bleeding. Hemoglobin, white cells and mean red cell volume are normal, and the blood film shows platelet clumps. Which test should come next?",
+    "o": [
+      "Bone marrow aspirate and biopsy",
+      "Hepatitis C virus serology",
+      "Vitamin B12 and folate levels",
+      "Recount in a citrate tube"
+    ],
+    "c": 3,
+    "accepted": [
+      3
+    ],
+    "t": "Hazzard",
+    "explanation": "**Spurious thrombocytopenia results from platelet clumping in the presence of the anticoagulant in some collection tubes. It is identified by clumps on the film and a repeat count in blood drawn into citrate.**\n\n**A. Bone marrow aspirate and biopsy.** Marrow examination is reserved for selected patients with other unexplained cytopenia, and her other counts are normal.\n**B. Hepatitis C virus serology.** Hepatitis C serology belongs to the evaluation of immune thrombocytopenia, but platelet clumps point first to a spurious count.\n**C. Vitamin B12 and folate levels.** Nutrient deficiency lowers platelet production, but her normal red cell size and the clumps point to a spurious count.\n**D. Recount in a citrate tube.** Platelet clumps on the film point to a spurious count, which a repeat count in citrate confirms.\n\nTrap: Hepatitis C virus serology fits the evaluation of immune thrombocytopenia, but platelet clumps call for a citrate recount first.\n\nReference · Hazzard 8e, ch. 96, pp. 1513–1515.",
+    "ref": "Hazzard 8e, ch. 96, pp. 1513–1515",
+    "images": [],
+    "topic": 80,
+    "law": false,
+    "chapter": "96",
+    "chapterTitle": "Coagulation Disorders",
+    "sourceType": "Hazzard practice",
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Bone marrow aspirate and biopsy.** Marrow examination is reserved for selected patients with other unexplained cytopenia, and her other counts are normal."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Hepatitis C virus serology.** Hepatitis C serology belongs to the evaluation of immune thrombocytopenia, but platelet clumps point first to a spurious count."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Vitamin B12 and folate levels.** Nutrient deficiency lowers platelet production, but her normal red cell size and the clumps point to a spurious count."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Recount in a citrate tube.** Platelet clumps on the film point to a spurious count, which a repeat count in citrate confirms."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**Spurious thrombocytopenia results from platelet clumping in the presence of the anticoagulant in some collection tubes. It is identified by clumps on the film and a repeat count in blood drawn into citrate.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Hepatitis C virus serology fits the evaluation of immune thrombocytopenia, but platelet clumps call for a citrate recount first.\n\nReference · Hazzard 8e, ch. 96, pp. 1513–1515."
+      }
+    ],
+    "sourceChecked": {
+      "source": "Hazzard 8e",
+      "locator": "ch. 96, pp. 1513–1515",
+      "outcome": "VERIFIED"
+    }
+  },
+  {
+    "id": "mcq-1b8747bd66b1e112f9580d7e",
+    "sourceIndex": 30141,
+    "kind": "practice",
+    "q": "An 80-year-old man has new leg petechiae. Six days ago he began trimethoprim-sulfamethoxazole for a urinary infection, and he has taken furosemide and amlodipine for 3 years. Platelets have fallen from 210 to 28 billion/L, with normal hemoglobin and white cells. Which step comes first?",
+    "o": [
+      "Stop the antibiotic",
+      "Stop the diuretic",
+      "Begin prednisone 1 mg/kg",
+      "Recount in a citrate tube"
+    ],
+    "c": 0,
+    "accepted": [
+      0
+    ],
+    "t": "Hazzard",
+    "explanation": "**Drug-induced thrombocytopenia is the most common cause of thrombocytopenia in older adults. It is usually evident within the first week after starting the causative drug.**\n\n**A. Stop the antibiotic.** It was started 6 days ago, and drug-induced thrombocytopenia usually appears within the first week of a new drug.\n**B. Stop the diuretic.** Furosemide can cause thrombocytopenia, but he has taken it for 3 years, far beyond the usual first week.\n**C. Begin prednisone 1 mg/kg.** Primary immune thrombocytopenia is diagnosed in the absence of other causes, and a newly started drug is the likely cause here.\n**D. Recount in a citrate tube.** A citrate recount confirms a spurious count from clumping, whereas his petechiae show true thrombocytopenia.\n\nTrap: Stop the diuretic is tempting because furosemide is on the list, but timing within the first week points to the new antibiotic.\n\nReference · Hazzard 8e, ch. 96, pp. 1514–1515, Table 96-4.",
+    "ref": "Hazzard 8e, ch. 96, pp. 1514–1515, Table 96-4",
+    "images": [],
+    "topic": 80,
+    "law": false,
+    "chapter": "96",
+    "chapterTitle": "Coagulation Disorders",
+    "sourceType": "Hazzard practice",
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Stop the antibiotic.** It was started 6 days ago, and drug-induced thrombocytopenia usually appears within the first week of a new drug."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Stop the diuretic.** Furosemide can cause thrombocytopenia, but he has taken it for 3 years, far beyond the usual first week."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Begin prednisone 1 mg/kg.** Primary immune thrombocytopenia is diagnosed in the absence of other causes, and a newly started drug is the likely cause here."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Recount in a citrate tube.** A citrate recount confirms a spurious count from clumping, whereas his petechiae show true thrombocytopenia."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**Drug-induced thrombocytopenia is the most common cause of thrombocytopenia in older adults. It is usually evident within the first week after starting the causative drug.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Stop the diuretic is tempting because furosemide is on the list, but timing within the first week points to the new antibiotic.\n\nReference · Hazzard 8e, ch. 96, pp. 1514–1515, Table 96-4."
+      }
+    ],
+    "sourceChecked": {
+      "source": "Hazzard 8e",
+      "locator": "ch. 96, pp. 1514–1515, Table 96-4",
+      "outcome": "VERIFIED"
+    }
+  },
+  {
+    "id": "mcq-d7ed304997c595fe2a3b0825",
+    "sourceIndex": 30142,
+    "kind": "practice",
+    "q": "An 86-year-old woman has a first, unprovoked proximal deep vein thrombosis. She had a major gastric bleed this year, so her bleeding risk is high. Breast cancer was treated 8 years ago without recurrence. She has started apixaban. How long should anticoagulation last?",
+    "o": [
+      "Extended, reviewed yearly",
+      "No drug, rescan in 2 weeks",
+      "Heparin while cancer is active",
+      "Three months, then stop"
+    ],
+    "c": 3,
+    "accepted": [
+      3
+    ],
+    "t": "Hazzard",
+    "explanation": "**Extended therapy for a first unprovoked thrombosis is reserved for low to moderate bleeding risk. With high bleeding risk, she receives the standard 3-month course.**\n\n**A. Extended, reviewed yearly.** Extended therapy suits a first unprovoked thrombosis with low to moderate bleeding risk, whereas her major gastric bleed this year makes her risk high.\n**B. No drug, rescan in 2 weeks.** Serial ultrasound without a drug suits an isolated distal calf thrombosis, most of which resolve without extending, whereas hers is proximal.\n**C. Heparin while cancer is active.** Anticoagulation continued while cancer is active suits cancer-associated thrombosis, whereas her breast cancer was treated 8 years ago without recurrence.\n**D. Three months, then stop.** A first unprovoked proximal clot with high bleeding risk meets no indication for extended therapy, so treatment stops at 3 months.\n\nTrap: Extended, reviewed yearly is the usual plan for an unprovoked clot, but her major gastric bleed this year makes her bleeding risk high.\n\nReference · Hazzard 8e, ch. 96, pp. 1518 and 1521.",
+    "ref": "Hazzard 8e, ch. 96, pp. 1518 and 1521",
+    "images": [],
+    "topic": 80,
+    "law": false,
+    "chapter": "96",
+    "chapterTitle": "Coagulation Disorders",
+    "sourceType": "Hazzard practice",
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Extended, reviewed yearly.** Extended therapy suits a first unprovoked thrombosis with low to moderate bleeding risk, whereas her major gastric bleed this year makes her risk high."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". No drug, rescan in 2 weeks.** Serial ultrasound without a drug suits an isolated distal calf thrombosis, most of which resolve without extending, whereas hers is proximal."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Heparin while cancer is active.** Anticoagulation continued while cancer is active suits cancer-associated thrombosis, whereas her breast cancer was treated 8 years ago without recurrence."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Three months, then stop.** A first unprovoked proximal clot with high bleeding risk meets no indication for extended therapy, so treatment stops at 3 months."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**Extended therapy for a first unprovoked thrombosis is reserved for low to moderate bleeding risk. With high bleeding risk, she receives the standard 3-month course.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Extended, reviewed yearly is the usual plan for an unprovoked clot, but her major gastric bleed this year makes her bleeding risk high.\n\nReference · Hazzard 8e, ch. 96, pp. 1518 and 1521."
+      }
+    ],
+    "sourceChecked": {
+      "source": "Hazzard 8e",
+      "locator": "ch. 96, pp. 1518 and 1521",
+      "outcome": "VERIFIED"
+    }
+  },
+  {
+    "id": "mcq-86c6fb4c451d935ff6efb087",
+    "sourceIndex": 30143,
+    "kind": "practice",
+    "q": "An 81-year-old man with atrial fibrillation takes apixaban and daily naproxen for knee osteoarthritis. Blood pressure is 128/76 mm Hg, his gait is steady and he has never bled from the gut. His bleeding risk score is 3. Which change best lowers his bleeding risk?",
+    "o": [
+      "Acetaminophen for knee pain",
+      "Add a proton pump inhibitor",
+      "Referral to a falls clinic",
+      "Lower blood pressure target"
+    ],
+    "c": 0,
+    "accepted": [
+      0
+    ],
+    "t": "Hazzard",
+    "explanation": "**Bleeding risk scores should not exclude patients from anticoagulation but should identify and eliminate modifiable bleeding risk factors. Concomitant nonsteroidal anti-inflammatory drug use is managed by replacing the drug with acetaminophen or a selective cyclooxygenase-2 inhibitor.**\n\n**A. Acetaminophen for knee pain.** His daily naproxen is a modifiable bleeding risk, and acetaminophen is the suggested replacement.\n**B. Add a proton pump inhibitor.** Acid suppression is suggested after gastrointestinal bleeding, which he has never had.\n**C. Referral to a falls clinic.** Falls clinic evaluation is suggested for frequent falls or high fall risk, whereas his gait is steady.\n**D. Lower blood pressure target.** Blood pressure control is suggested when hypertension is uncontrolled, and his is 128/76 mm Hg.\n\nTrap: Add a proton pump inhibitor protects the stomach, but it is suggested after gastrointestinal bleeding, while his naproxen is the risk to remove.\n\nReference · Hazzard 8e, ch. 96, pp. 1521–1522, Tables 96-8 and 96-9.",
+    "ref": "Hazzard 8e, ch. 96, pp. 1521–1522, Tables 96-8 and 96-9",
+    "images": [],
+    "topic": 80,
+    "law": false,
+    "chapter": "96",
+    "chapterTitle": "Coagulation Disorders",
+    "sourceType": "Hazzard practice",
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Acetaminophen for knee pain.** His daily naproxen is a modifiable bleeding risk, and acetaminophen is the suggested replacement."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Add a proton pump inhibitor.** Acid suppression is suggested after gastrointestinal bleeding, which he has never had."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Referral to a falls clinic.** Falls clinic evaluation is suggested for frequent falls or high fall risk, whereas his gait is steady."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Lower blood pressure target.** Blood pressure control is suggested when hypertension is uncontrolled, and his is 128/76 mm Hg."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**Bleeding risk scores should not exclude patients from anticoagulation but should identify and eliminate modifiable bleeding risk factors. Concomitant nonsteroidal anti-inflammatory drug use is managed by replacing the drug with acetaminophen or a selective cyclooxygenase-2 inhibitor.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Add a proton pump inhibitor protects the stomach, but it is suggested after gastrointestinal bleeding, while his naproxen is the risk to remove.\n\nReference · Hazzard 8e, ch. 96, pp. 1521–1522, Tables 96-8 and 96-9."
+      }
+    ],
+    "sourceChecked": {
+      "source": "Hazzard 8e",
+      "locator": "ch. 96, pp. 1521–1522, Tables 96-8 and 96-9",
+      "outcome": "VERIFIED"
+    }
+  },
+  {
+    "id": "mcq-8e971c538dcb5e4568a3d16a",
+    "sourceIndex": 30144,
+    "kind": "practice",
+    "q": "A 74-year-old man has abdominal pain, and imaging shows portal vein thrombosis without cirrhosis or cancer. Hemoglobin is 17.8 g/dL and platelets are 720 billion/L. He has no family history of clots. Which test should be sent first?",
+    "o": [
+      "Factor V Leiden mutation",
+      "Prothrombin G20210A mutation",
+      "Janus kinase 2 mutation",
+      "Antiphospholipid antibodies"
+    ],
+    "c": 2,
+    "accepted": [
+      2
+    ],
+    "t": "Hazzard",
+    "explanation": "**Myeloproliferative neoplasms such as polycythemia vera and essential thrombocythemia are frequently associated with arterial and venous thrombosis. Patients with the Janus kinase 2 V617F mutation are particularly prone to splanchnic vein thrombosis, including the portal vein.**\n\n**A. Factor V Leiden mutation.** Factor V Leiden is the commonest inherited thrombophilia, but it does not explain his raised blood counts.\n**B. Prothrombin G20210A mutation.** The prothrombin G20210A mutation raises prothrombin levels by 30% but does not explain his raised blood counts.\n**C. Janus kinase 2 mutation.** Raised hemoglobin and platelets with portal vein thrombosis suggest a myeloproliferative neoplasm, which this mutation identifies.\n**D. Antiphospholipid antibodies.** Antiphospholipid syndrome can cause venous thrombosis, but his raised hemoglobin and platelets point to a marrow cause first.\n\nTrap: Factor V Leiden mutation is the commonest inherited thrombophilia, but raised hemoglobin and platelets point to a myeloproliferative neoplasm.\n\nReference · Hazzard 8e, ch. 96, p. 1516.",
+    "ref": "Hazzard 8e, ch. 96, p. 1516",
+    "images": [],
+    "topic": 80,
+    "law": false,
+    "chapter": "96",
+    "chapterTitle": "Coagulation Disorders",
+    "sourceType": "Hazzard practice",
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Factor V Leiden mutation.** Factor V Leiden is the commonest inherited thrombophilia, but it does not explain his raised blood counts."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Prothrombin G20210A mutation.** The prothrombin G20210A mutation raises prothrombin levels by 30% but does not explain his raised blood counts."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Janus kinase 2 mutation.** Raised hemoglobin and platelets with portal vein thrombosis suggest a myeloproliferative neoplasm, which this mutation identifies."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Antiphospholipid antibodies.** Antiphospholipid syndrome can cause venous thrombosis, but his raised hemoglobin and platelets point to a marrow cause first."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**Myeloproliferative neoplasms such as polycythemia vera and essential thrombocythemia are frequently associated with arterial and venous thrombosis. Patients with the Janus kinase 2 V617F mutation are particularly prone to splanchnic vein thrombosis, including the portal vein.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Factor V Leiden mutation is the commonest inherited thrombophilia, but raised hemoglobin and platelets point to a myeloproliferative neoplasm.\n\nReference · Hazzard 8e, ch. 96, p. 1516."
+      }
+    ],
+    "sourceChecked": {
+      "source": "Hazzard 8e",
+      "locator": "ch. 96, p. 1516",
+      "outcome": "VERIFIED"
+    }
+  },
+  {
+    "id": "mcq-f8a2e497cc179c1f260067b2",
+    "sourceIndex": 30145,
+    "kind": "practice",
+    "q": "An 80-year-old woman has an acute pulmonary embolism with right ventricular dilatation on computed tomography. Blood pressure is 118/70 mm Hg against her usual 130/80, and she is alert with saturation 94% on 2 L/min oxygen. Creatinine clearance is 60 mL/min, and she has never had a major bleed. Which initial treatment fits?",
+    "o": [
+      "Systemic thrombolytic therapy",
+      "Low-molecular-weight heparin",
+      "Catheter-directed thrombolysis",
+      "Unfractionated heparin infusion"
+    ],
+    "c": 1,
+    "accepted": [
+      1
+    ],
+    "t": "Hazzard",
+    "explanation": "**Systemic thrombolysis may be warranted with hemodynamic compromise, a systolic pressure below 90 mm Hg or a fall of 40 mm Hg or more. Patients older than 75 had significantly more major bleeding with thrombolysis.**\n\n**A. Systemic thrombolytic therapy.** Her systolic pressure of 118 mm Hg has fallen by 12, short of the compromise that warrants systemic thrombolysis.\n**B. Low-molecular-weight heparin.** Without hemodynamic compromise she needs anticoagulation, and low-molecular-weight heparin has fewer complications than unfractionated heparin.\n**C. Catheter-directed thrombolysis.** The role of thrombolysis with right ventricular dysfunction but no hemodynamic compromise is less clear, so it is not the first choice for her.\n**D. Unfractionated heparin infusion.** Unfractionated heparin suits renal insufficiency or high bleeding risk needing rapid reversal, and she has neither.\n\nTrap: Systemic thrombolytic therapy is tempting with a dilated right ventricle, but her pressure has not fallen by 40 mm Hg or below 90.\n\nReference · Hazzard 8e, ch. 96, pp. 1520–1521.",
+    "ref": "Hazzard 8e, ch. 96, pp. 1520–1521",
+    "images": [],
+    "topic": 80,
+    "law": false,
+    "chapter": "96",
+    "chapterTitle": "Coagulation Disorders",
+    "sourceType": "Hazzard practice",
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Systemic thrombolytic therapy.** Her systolic pressure of 118 mm Hg has fallen by 12, short of the compromise that warrants systemic thrombolysis."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Low-molecular-weight heparin.** Without hemodynamic compromise she needs anticoagulation, and low-molecular-weight heparin has fewer complications than unfractionated heparin."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Catheter-directed thrombolysis.** The role of thrombolysis with right ventricular dysfunction but no hemodynamic compromise is less clear, so it is not the first choice for her."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Unfractionated heparin infusion.** Unfractionated heparin suits renal insufficiency or high bleeding risk needing rapid reversal, and she has neither."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**Systemic thrombolysis may be warranted with hemodynamic compromise, a systolic pressure below 90 mm Hg or a fall of 40 mm Hg or more. Patients older than 75 had significantly more major bleeding with thrombolysis.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Systemic thrombolytic therapy is tempting with a dilated right ventricle, but her pressure has not fallen by 40 mm Hg or below 90.\n\nReference · Hazzard 8e, ch. 96, pp. 1520–1521."
+      }
+    ],
+    "sourceChecked": {
+      "source": "Hazzard 8e",
+      "locator": "ch. 96, pp. 1520–1521",
+      "outcome": "VERIFIED"
+    }
+  },
+  {
+    "id": "mcq-bcf47bd71ffca2735e5852de",
+    "sourceIndex": 30146,
+    "kind": "practice",
+    "q": "An 83-year-old man has sudden pleuritic pain and breathlessness 2 weeks after hip fracture surgery. Heart rate is 108 beats/min and blood pressure 134/78 mm Hg. His Wells score is 6, creatinine clearance 18 mL/min, and chest radiograph normal. Which test should come next?",
+    "o": [
+      "Computed tomography angiography",
+      "Ventilation-perfusion lung scan",
+      "D-dimer before any imaging",
+      "Bedside echocardiography"
+    ],
+    "c": 1,
+    "accepted": [
+      1
+    ],
+    "t": "Hazzard",
+    "explanation": "**Ventilation-perfusion scanning remains useful in older patients with renal insufficiency or contrast allergy, and it performs best with a normal chest radiograph. A clearance of 18 mL/min rules out contrast angiography here.**\n\n**A. Computed tomography angiography.** It is the primary test except when contraindicated by severe renal insufficiency, as with his clearance of 18 mL/min.\n**B. Ventilation-perfusion lung scan.** His severe renal insufficiency favors lung scanning, and his normal chest radiograph makes the scan easier to read.\n**C. D-dimer before any imaging.** A negative D-dimer excludes embolism only with low clinical probability, whereas his Wells score of 6 makes embolism likely, so he needs imaging.\n**D. Bedside echocardiography.** Bedside echocardiography guides treatment when suspected embolism comes with shock and the patient cannot go for imaging, whereas his pressure is 134/78 mm Hg.\n\nTrap: Computed tomography angiography is the usual first test, but a creatinine clearance of 18 mL/min contraindicates the contrast.\n\nReference · Hazzard 8e, ch. 96, p. 1519, Table 96-6.",
+    "ref": "Hazzard 8e, ch. 96, p. 1519, Table 96-6",
+    "images": [],
+    "topic": 80,
+    "law": false,
+    "chapter": "96",
+    "chapterTitle": "Coagulation Disorders",
+    "sourceType": "Hazzard practice",
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Computed tomography angiography.** It is the primary test except when contraindicated by severe renal insufficiency, as with his clearance of 18 mL/min."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Ventilation-perfusion lung scan.** His severe renal insufficiency favors lung scanning, and his normal chest radiograph makes the scan easier to read."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". D-dimer before any imaging.** A negative D-dimer excludes embolism only with low clinical probability, whereas his Wells score of 6 makes embolism likely, so he needs imaging."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Bedside echocardiography.** Bedside echocardiography guides treatment when suspected embolism comes with shock and the patient cannot go for imaging, whereas his pressure is 134/78 mm Hg."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**Ventilation-perfusion scanning remains useful in older patients with renal insufficiency or contrast allergy, and it performs best with a normal chest radiograph. A clearance of 18 mL/min rules out contrast angiography here.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Computed tomography angiography is the usual first test, but a creatinine clearance of 18 mL/min contraindicates the contrast.\n\nReference · Hazzard 8e, ch. 96, p. 1519, Table 96-6."
+      }
+    ],
+    "sourceChecked": {
+      "source": "Hazzard 8e",
+      "locator": "ch. 96, p. 1519, Table 96-6",
+      "outcome": "VERIFIED"
+    }
+  },
+  {
+    "id": "mcq-1662fcc9226a1cc06b398ce0",
+    "sourceIndex": 30147,
+    "kind": "practice",
+    "q": "An 82-year-old woman taking warfarin for atrial fibrillation has a subdural hematoma with falling consciousness, and the neurosurgeon plans evacuation within the hour. Her international normalized ratio is 3.4. Which reversal agent is needed now?",
+    "o": [
+      "Prothrombin complex concentrate",
+      "Intravenous vitamin K infusion",
+      "Intravenous protamine sulfate",
+      "Idarucizumab antibody fragments"
+    ],
+    "c": 0,
+    "accepted": [
+      0
+    ],
+    "t": "Hazzard",
+    "explanation": "**Warfarin can be reversed with vitamin K, which takes about 24 hours, or with four-factor prothrombin complex concentrates when immediate reversal is required.**\n\n**A. Prothrombin complex concentrate.** Surgery within the hour requires immediate reversal, which four-factor concentrates provide.\n**B. Intravenous vitamin K infusion.** Vitamin K takes about 24 hours to reverse warfarin, too slow for surgery within the hour.\n**C. Intravenous protamine sulfate.** Protamine reverses heparin and to some extent low-molecular-weight heparin, not warfarin.\n**D. Idarucizumab antibody fragments.** Idarucizumab neutralizes dabigatran, whereas she takes warfarin.\n\nTrap: Intravenous vitamin K infusion is part of warfarin reversal, but it takes about 24 hours and surgery is within the hour.\n\nReference · Hazzard 8e, ch. 96, p. 1522.",
+    "ref": "Hazzard 8e, ch. 96, p. 1522",
+    "images": [],
+    "topic": 80,
+    "law": false,
+    "chapter": "96",
+    "chapterTitle": "Coagulation Disorders",
+    "sourceType": "Hazzard practice",
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Prothrombin complex concentrate.** Surgery within the hour requires immediate reversal, which four-factor concentrates provide."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Intravenous vitamin K infusion.** Vitamin K takes about 24 hours to reverse warfarin, too slow for surgery within the hour."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Intravenous protamine sulfate.** Protamine reverses heparin and to some extent low-molecular-weight heparin, not warfarin."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Idarucizumab antibody fragments.** Idarucizumab neutralizes dabigatran, whereas she takes warfarin."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**Warfarin can be reversed with vitamin K, which takes about 24 hours, or with four-factor prothrombin complex concentrates when immediate reversal is required.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Intravenous vitamin K infusion is part of warfarin reversal, but it takes about 24 hours and surgery is within the hour.\n\nReference · Hazzard 8e, ch. 96, p. 1522."
+      }
+    ],
+    "sourceChecked": {
+      "source": "Hazzard 8e",
+      "locator": "ch. 96, p. 1522",
+      "outcome": "VERIFIED"
+    }
+  },
+  {
+    "id": "mcq-6be0a8f68c679f087329fc61",
+    "sourceIndex": 30148,
+    "kind": "practice",
+    "q": "A 77-year-old man with a proximal deep vein thrombosis started enoxaparin and warfarin together on day 1. His international normalized ratio was 1.7 on day 5, 2.3 on day 6 and 2.6 on day 7. What is the earliest day enoxaparin can stop?",
+    "o": [
+      "Stop on day 5",
+      "Stop on day 6",
+      "Stop on day 7",
+      "Stop on day 8"
+    ],
+    "c": 2,
+    "accepted": [
+      2
+    ],
+    "t": "Hazzard",
+    "explanation": "**Warfarin overlaps a parenteral anticoagulant for at least 5 days and until the international normalized ratio has exceeded 2.0 for 24 hours. His ratio first passed 2.0 on day 6, so day 7 meets both conditions.**\n\n**A. Stop on day 5.** Five days of overlap are complete on day 5, but his ratio was 1.7; day 5 would fit only if the ratio had already exceeded 2.0 on days 4 and 5.\n**B. Stop on day 6.** His ratio first exceeded 2.0 on day 6, so on that day it had not yet stayed above 2.0 for 24 hours.\n**C. Stop on day 7.** The ratio was 2.3 on day 6 and 2.6 on day 7, so on day 7 it has exceeded 2.0 for 24 hours after more than 5 days of overlap.\n**D. Stop on day 8.** Both conditions are met on day 7, so another day only adds bleeding risk; day 8 would fit if the ratio had first exceeded 2.0 on day 7.\n\nTrap: Stop on day 6 looks right once the ratio reaches 2.3, but the ratio must stay above 2.0 for 24 hours, which happens on day 7.\n\nReference · Hazzard 8e, ch. 96, p. 1520.",
+    "ref": "Hazzard 8e, ch. 96, p. 1520",
+    "images": [],
+    "topic": 80,
+    "law": false,
+    "chapter": "96",
+    "chapterTitle": "Coagulation Disorders",
+    "sourceType": "Hazzard practice",
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Stop on day 5.** Five days of overlap are complete on day 5, but his ratio was 1.7; day 5 would fit only if the ratio had already exceeded 2.0 on days 4 and 5."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Stop on day 6.** His ratio first exceeded 2.0 on day 6, so on that day it had not yet stayed above 2.0 for 24 hours."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Stop on day 7.** The ratio was 2.3 on day 6 and 2.6 on day 7, so on day 7 it has exceeded 2.0 for 24 hours after more than 5 days of overlap."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Stop on day 8.** Both conditions are met on day 7, so another day only adds bleeding risk; day 8 would fit if the ratio had first exceeded 2.0 on day 7."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**Warfarin overlaps a parenteral anticoagulant for at least 5 days and until the international normalized ratio has exceeded 2.0 for 24 hours. His ratio first passed 2.0 on day 6, so day 7 meets both conditions.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Stop on day 6 looks right once the ratio reaches 2.3, but the ratio must stay above 2.0 for 24 hours, which happens on day 7.\n\nReference · Hazzard 8e, ch. 96, p. 1520."
+      }
+    ],
+    "sourceChecked": {
+      "source": "Hazzard 8e",
+      "locator": "ch. 96, p. 1520",
+      "outcome": "VERIFIED"
+    }
+  },
+  {
+    "id": "mcq-d7fe8a37f0511f9b9050daf3",
+    "sourceIndex": 30149,
+    "kind": "practice",
+    "q": "A 79-year-old woman has had a swollen right knee for 3 weeks. It is mildly warm, her temperature is 37.6 °C, and morning stiffness lasts 40 minutes. Aspirated fluid contains 1,400 white cells/mm3, and polarized microscopy is negative. Which explanation fits the fluid?",
+    "o": [
+      "Osteoarthritic effusion",
+      "Rheumatoid knee synovitis",
+      "Early septic arthritis",
+      "Pseudogout crystal arthritis"
+    ],
+    "c": 0,
+    "accepted": [
+      0
+    ],
+    "t": "Hazzard",
+    "explanation": "**Synovial fluid in osteoarthritis often has fewer than 2000 white cells/mm3. Counts above 2000 cells/mm3 suggest an inflammatory or infectious arthritis.**\n\n**A. Osteoarthritic effusion.** A count of 1,400 cells/mm3 without crystals fits osteoarthritis despite the mild warmth.\n**B. Rheumatoid knee synovitis.** Inflammatory arthritis raises the count above 2000 cells/mm3, whereas hers is 1,400.\n**C. Early septic arthritis.** Infection would raise the count above 2000 cells/mm3, whereas hers is 1,400 despite the low-grade temperature.\n**D. Pseudogout crystal arthritis.** Crystal arthritis is suggested by crystals under polarized light, and her microscopy was negative.\n\nTrap: Early septic arthritis worries with a warm knee and 37.6 °C, but a count of 1,400 cells/mm3 is below the inflammatory range.\n\nReference · Hazzard 8e, ch. 52, p. 783.",
+    "ref": "Hazzard 8e, ch. 52, p. 783",
+    "images": [],
+    "topic": 77,
+    "law": false,
+    "chapter": "52",
+    "chapterTitle": "Osteoarthritis",
+    "sourceType": "Hazzard practice",
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Osteoarthritic effusion.** A count of 1,400 cells/mm3 without crystals fits osteoarthritis despite the mild warmth."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Rheumatoid knee synovitis.** Inflammatory arthritis raises the count above 2000 cells/mm3, whereas hers is 1,400."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Early septic arthritis.** Infection would raise the count above 2000 cells/mm3, whereas hers is 1,400 despite the low-grade temperature."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Pseudogout crystal arthritis.** Crystal arthritis is suggested by crystals under polarized light, and her microscopy was negative."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**Synovial fluid in osteoarthritis often has fewer than 2000 white cells/mm3. Counts above 2000 cells/mm3 suggest an inflammatory or infectious arthritis.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Early septic arthritis worries with a warm knee and 37.6 °C, but a count of 1,400 cells/mm3 is below the inflammatory range.\n\nReference · Hazzard 8e, ch. 52, p. 783."
+      }
+    ],
+    "sourceChecked": {
+      "source": "Hazzard 8e",
+      "locator": "ch. 52, p. 783",
+      "outcome": "VERIFIED"
+    }
+  },
+  {
+    "id": "mcq-24708eb889f8e79b0cf750b4",
+    "sourceIndex": 30150,
+    "kind": "practice",
+    "q": "A 74-year-old woman has had painful hands for 3 months. Morning stiffness lasts 2 hours and eases as she uses her hands, and three metacarpophalangeal joints on each hand are swollen. She has had no sudden single-joint attacks, rash or mouth ulcers. Which test is indicated?",
+    "o": [
+      "Serum uric acid level",
+      "Rheumatoid factor testing",
+      "Antinuclear antibody test",
+      "No blood tests needed"
+    ],
+    "c": 1,
+    "accepted": [
+      1
+    ],
+    "t": "Hazzard",
+    "explanation": "**Stiffness lasting more than an hour that improves with activity, with persistent swelling, suggests inflammatory arthritis rather than osteoarthritis. Suspected rheumatoid arthritis is tested with rheumatoid factor and anti-cyclic citrullinated peptide antibodies.**\n\n**A. Serum uric acid level.** Uric acid is ordered when gout is suspected, and she has had no sudden single-joint attacks.\n**B. Rheumatoid factor testing.** Long stiffness and swollen metacarpophalangeal joints suggest rheumatoid arthritis, for which rheumatoid factor is tested.\n**C. Antinuclear antibody test.** Antinuclear antibodies are ordered when signs suggest autoimmune disease, and she has no rash or mouth ulcers.\n**D. No blood tests needed.** Laboratory tests are skipped in typical osteoarthritis, but her 2-hour stiffness and swelling suggest inflammatory arthritis.\n\nTrap: No blood tests needed fits typical osteoarthritis, but stiffness of 2 hours with swollen knuckles points to inflammatory arthritis.\n\nReference · Hazzard 8e, ch. 52, pp. 781 and 783; ch. 101, p. 1611.",
+    "ref": "Hazzard 8e, ch. 52, pp. 781 and 783; ch. 101, p. 1611",
+    "images": [],
+    "topic": 77,
+    "law": false,
+    "chapter": "52",
+    "chapterTitle": "Osteoarthritis",
+    "sourceType": "Hazzard practice",
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Serum uric acid level.** Uric acid is ordered when gout is suspected, and she has had no sudden single-joint attacks."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Rheumatoid factor testing.** Long stiffness and swollen metacarpophalangeal joints suggest rheumatoid arthritis, for which rheumatoid factor is tested."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Antinuclear antibody test.** Antinuclear antibodies are ordered when signs suggest autoimmune disease, and she has no rash or mouth ulcers."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". No blood tests needed.** Laboratory tests are skipped in typical osteoarthritis, but her 2-hour stiffness and swelling suggest inflammatory arthritis."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**Stiffness lasting more than an hour that improves with activity, with persistent swelling, suggests inflammatory arthritis rather than osteoarthritis. Suspected rheumatoid arthritis is tested with rheumatoid factor and anti-cyclic citrullinated peptide antibodies.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: No blood tests needed fits typical osteoarthritis, but stiffness of 2 hours with swollen knuckles points to inflammatory arthritis.\n\nReference · Hazzard 8e, ch. 52, pp. 781 and 783; ch. 101, p. 1611."
+      }
+    ],
+    "sourceChecked": {
+      "source": "Hazzard 8e",
+      "locator": "ch. 52, pp. 781 and 783; ch. 101, p. 1611",
+      "outcome": "VERIFIED"
+    }
+  },
+  {
+    "id": "mcq-e9b1919d0d9fc9d10ed29abb",
+    "sourceIndex": 30151,
+    "kind": "practice",
+    "q": "A 77-year-old man has aching hands. Radiographs show erosions confined to the second and third metacarpophalangeal joints, with no other joints affected. Morning stiffness lasts 10 minutes, and the joints are not swollen. Rheumatoid factor is negative. Which test should come next?",
+    "o": [
+      "Transferrin saturation",
+      "Antinuclear antibody titer",
+      "Serum uric acid level",
+      "Sedimentation rate"
+    ],
+    "c": 0,
+    "accepted": [
+      0
+    ],
+    "t": "Hazzard",
+    "explanation": "**Erosions confined to the second and third metacarpophalangeal joints should prompt a search for hemochromatosis, hyperparathyroidism or calcium pyrophosphate disease, and transferrin saturation screens for hemochromatosis.**\n\n**A. Transferrin saturation.** Erosions limited to his second and third metacarpophalangeal joints, without swelling or prolonged stiffness, fit hemochromatosis arthropathy, which this iron test detects.\n**B. Antinuclear antibody titer.** Autoimmune serology fits inflammatory joint disease with swelling or systemic features, and his joints are not swollen.\n**C. Serum uric acid level.** Uric acid fits suspected gout, such as podagra or tophi, whereas his erosions follow the metacarpophalangeal pattern of iron or calcium deposition.\n**D. Sedimentation rate.** Inflammatory markers help when inflammatory arthritis is suspected, and his stiffness lasts only 10 minutes with no swollen joints.\n\nTrap: Serum uric acid level fits erosive crystal disease in general, but erosions confined to the second and third metacarpophalangeal joints point to hemochromatosis.\n\nReference · Hazzard 8e, ch. 101, p. 1612; ch. 52, p. 783.",
+    "ref": "Hazzard 8e, ch. 101, p. 1612; ch. 52, p. 783",
+    "images": [],
+    "topic": 77,
+    "law": false,
+    "chapter": "101",
+    "chapterTitle": "Rheumatoid Arthritis and Other Autoimmune Diseases",
+    "sourceType": "Hazzard practice",
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Transferrin saturation.** Erosions limited to his second and third metacarpophalangeal joints, without swelling or prolonged stiffness, fit hemochromatosis arthropathy, which this iron test detects."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Antinuclear antibody titer.** Autoimmune serology fits inflammatory joint disease with swelling or systemic features, and his joints are not swollen."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Serum uric acid level.** Uric acid fits suspected gout, such as podagra or tophi, whereas his erosions follow the metacarpophalangeal pattern of iron or calcium deposition."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Sedimentation rate.** Inflammatory markers help when inflammatory arthritis is suspected, and his stiffness lasts only 10 minutes with no swollen joints."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**Erosions confined to the second and third metacarpophalangeal joints should prompt a search for hemochromatosis, hyperparathyroidism or calcium pyrophosphate disease, and transferrin saturation screens for hemochromatosis.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Serum uric acid level fits erosive crystal disease in general, but erosions confined to the second and third metacarpophalangeal joints point to hemochromatosis.\n\nReference · Hazzard 8e, ch. 101, p. 1612; ch. 52, p. 783."
+      }
+    ],
+    "sourceChecked": {
+      "source": "Hazzard 8e",
+      "locator": "ch. 101, p. 1612; ch. 52, p. 783",
+      "outcome": "VERIFIED"
+    }
+  },
+  {
+    "id": "mcq-2c48b29093c759936bed1099",
+    "sourceIndex": 30152,
+    "kind": "practice",
+    "q": "A 78-year-old man has had 2 weeks of sudden symmetric swelling of both hands and feet, with pitting edema over the backs of the hands and painful finger tendons. Rheumatoid factor and antinuclear antibody are negative, and sedimentation rate is 64 mm/h. Echocardiography and albumin are normal, and a wrist aspirate shows no crystals. Which treatment fits?",
+    "o": [
+      "Weekly methotrexate",
+      "Furosemide for the edema",
+      "Daily oral colchicine",
+      "Low-dose prednisone"
+    ],
+    "c": 3,
+    "accepted": [
+      3
+    ],
+    "t": "Hazzard",
+    "explanation": "**Remitting seronegative symmetric synovitis with pitting edema is a syndrome of older men with acute symmetric polyarthritis or tenosynovitis and pitting edema. Patients often have a high sedimentation rate and respond to low-dose prednisone.**\n\n**A. Weekly methotrexate.** Most patients with this benign polyarthritis remit within 1 year, so long-term disease-modifying therapy is not the first step.\n**B. Furosemide for the edema.** The pitting edema reflects synovitis and tenosynovitis, and his heart and albumin are normal.\n**C. Daily oral colchicine.** Crystal arthritis is suggested by crystals in the fluid, and none were seen.\n**D. Low-dose prednisone.** Seronegative symmetric synovitis with pitting edema in an older man responds to low-dose prednisone.\n\nTrap: Weekly methotrexate treats seronegative rheumatoid arthritis, but pitting edema marks a benign syndrome that remits and responds to low-dose prednisone.\n\nReference · Hazzard 8e, ch. 101, pp. 1610–1611; ch. 52, p. 783.",
+    "ref": "Hazzard 8e, ch. 101, pp. 1610–1611; ch. 52, p. 783",
+    "images": [],
+    "topic": 77,
+    "law": false,
+    "chapter": "101",
+    "chapterTitle": "Rheumatoid Arthritis and Other Autoimmune Diseases",
+    "sourceType": "Hazzard practice",
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Weekly methotrexate.** Most patients with this benign polyarthritis remit within 1 year, so long-term disease-modifying therapy is not the first step."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Furosemide for the edema.** The pitting edema reflects synovitis and tenosynovitis, and his heart and albumin are normal."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Daily oral colchicine.** Crystal arthritis is suggested by crystals in the fluid, and none were seen."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Low-dose prednisone.** Seronegative symmetric synovitis with pitting edema in an older man responds to low-dose prednisone."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**Remitting seronegative symmetric synovitis with pitting edema is a syndrome of older men with acute symmetric polyarthritis or tenosynovitis and pitting edema. Patients often have a high sedimentation rate and respond to low-dose prednisone.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Weekly methotrexate treats seronegative rheumatoid arthritis, but pitting edema marks a benign syndrome that remits and responds to low-dose prednisone.\n\nReference · Hazzard 8e, ch. 101, pp. 1610–1611; ch. 52, p. 783."
+      }
+    ],
+    "sourceChecked": {
+      "source": "Hazzard 8e",
+      "locator": "ch. 101, pp. 1610–1611; ch. 52, p. 783",
+      "outcome": "VERIFIED"
+    }
+  },
+  {
+    "id": "mcq-dd5191fb5e0d6188c245a9c2",
+    "sourceIndex": 30155,
+    "kind": "practice",
+    "q": "An 81-year-old man becomes pale and limp in a dentist's chair kept upright after a local anesthetic injection. His arms jerk for about 5 seconds, and he is fully oriented within a minute, without muscle aching. No focal deficits follow. Which explanation fits the jerking?",
+    "o": [
+      "Syncope with convulsive jerks",
+      "Generalized tonic-clonic seizure",
+      "Focal impaired-awareness seizure",
+      "Basilar artery ischemic attack"
+    ],
+    "c": 0,
+    "accepted": [
+      0
+    ],
+    "t": "Harrison 22e",
+    "explanation": "**A brief period of 1 to 10 seconds of convulsive motor activity is often seen at the onset of syncope, especially if the patient stays upright. Confusion and disorientation are much less prominent after syncope than after a seizure.**\n\n**A. Syncope with convulsive jerks.** Jerks of about 5 seconds while kept upright in a chair fit convulsive syncope, because cerebral perfusion stays low.\n**B. Generalized tonic-clonic seizure.** A seizure brings motor activity lasting more than 15 seconds and postictal disorientation, whereas his jerks lasted 5 seconds.\n**C. Focal impaired-awareness seizure.** Seizures are followed by disorientation and sleepiness for many minutes to hours, whereas he was oriented within a minute.\n**D. Basilar artery ischemic attack.** Basilar transient ischemia appears in the differential of seizures, but he had no focal deficits.\n\nTrap: Generalized tonic-clonic seizure is the reflex reading of jerking, but seizure movements last more than 15 seconds and leave disorientation.\n\nReference · Harrison 22e, Ch. 436, pp. 3418–3419.",
+    "ref": "Harrison 22e, Ch. 436, pp. 3418–3419",
+    "images": [],
+    "topic": 79,
+    "law": false,
+    "chapter": "ima-harrison-22e-ch436",
+    "chapterTitle": "Harrison 22e ch. 436 – Seizures and Epilepsy",
+    "sourceType": "Hazzard practice",
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Syncope with convulsive jerks.** Jerks of about 5 seconds while kept upright in a chair fit convulsive syncope, because cerebral perfusion stays low."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Generalized tonic-clonic seizure.** A seizure brings motor activity lasting more than 15 seconds and postictal disorientation, whereas his jerks lasted 5 seconds."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Focal impaired-awareness seizure.** Seizures are followed by disorientation and sleepiness for many minutes to hours, whereas he was oriented within a minute."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Basilar artery ischemic attack.** Basilar transient ischemia appears in the differential of seizures, but he had no focal deficits."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**A brief period of 1 to 10 seconds of convulsive motor activity is often seen at the onset of syncope, especially if the patient stays upright. Confusion and disorientation are much less prominent after syncope than after a seizure.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Generalized tonic-clonic seizure is the reflex reading of jerking, but seizure movements last more than 15 seconds and leave disorientation.\n\nReference · Harrison 22e, Ch. 436, pp. 3418–3419."
+      }
+    ],
+    "sourceChecked": {
+      "source": "Harrison 22e",
+      "locator": "Ch. 436, pp. 3418–3419",
+      "outcome": "VERIFIED"
+    }
+  },
+  {
+    "id": "mcq-a4e2b13e90c8decf3ea85990",
+    "sourceIndex": 30156,
+    "kind": "practice",
+    "q": "A 79-year-old woman with a prior stroke has had two unprovoked focal seizures with impaired awareness. She takes warfarin, has osteoporosis, a sodium of 131 mmol/L and platelets of 95 billion/L. Which antiseizure drug suits her best?",
+    "o": [
+      "Carbamazepine",
+      "Phenytoin",
+      "Levetiracetam",
+      "Valproic acid"
+    ],
+    "c": 2,
+    "accepted": [
+      2
+    ],
+    "t": "Harrison 22e",
+    "explanation": "**Levetiracetam has no known clinically relevant drug interactions, making it especially useful in older adults and patients on other medications. Long-term use of some antiseizure drugs, especially in older adults, can lead to osteoporosis.**\n\n**A. Carbamazepine.** Carbamazepine can cause hyponatremia, and her sodium is already 131 mmol/L.\n**B. Phenytoin.** Phenytoin lacks the interaction-free profile that makes levetiracetam useful with drugs such as warfarin. Long-term use can also lead to osteoporosis, which she already has.\n**C. Levetiracetam.** It has no known clinically relevant drug interactions, which suits a woman taking warfarin.\n**D. Valproic acid.** Valproic acid can cause thrombocytopenia, and her platelets are already 95 billion/L while she takes warfarin.\n\nTrap: Carbamazepine is a standard first-line drug for focal seizures, but it can lower her sodium further.\n\nReference · Harrison 22e, Ch. 436, pp. 3420–3423.",
+    "ref": "Harrison 22e, Ch. 436, pp. 3420–3423",
+    "images": [],
+    "topic": 79,
+    "law": false,
+    "chapter": "ima-harrison-22e-ch436",
+    "chapterTitle": "Harrison 22e ch. 436 – Seizures and Epilepsy",
+    "sourceType": "Hazzard practice",
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Carbamazepine.** Carbamazepine can cause hyponatremia, and her sodium is already 131 mmol/L."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Phenytoin.** Phenytoin lacks the interaction-free profile that makes levetiracetam useful with drugs such as warfarin. Long-term use can also lead to osteoporosis, which she already has."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Levetiracetam.** It has no known clinically relevant drug interactions, which suits a woman taking warfarin."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Valproic acid.** Valproic acid can cause thrombocytopenia, and her platelets are already 95 billion/L while she takes warfarin."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**Levetiracetam has no known clinically relevant drug interactions, making it especially useful in older adults and patients on other medications. Long-term use of some antiseizure drugs, especially in older adults, can lead to osteoporosis.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Carbamazepine is a standard first-line drug for focal seizures, but it can lower her sodium further.\n\nReference · Harrison 22e, Ch. 436, pp. 3420–3423."
+      }
+    ],
+    "sourceChecked": {
+      "source": "Harrison 22e",
+      "locator": "Ch. 436, pp. 3420–3423",
+      "outcome": "VERIFIED"
+    }
+  },
+  {
+    "id": "mcq-7d6ba9d8796ba1f38fad8afe",
+    "sourceIndex": 30157,
+    "kind": "practice",
+    "q": "A 76-year-old woman had a first generalized tonic-clonic seizure at home 6 hours ago. She is back to her baseline, afebrile, without neck stiffness or focal deficits, and her glucose and electrolytes are normal. She has had no previous spells. Which investigation plan fits?",
+    "o": [
+      "Emergency computed tomography",
+      "Lumbar puncture tonight",
+      "Video-electroencephalography",
+      "Magnetic resonance within days"
+    ],
+    "c": 3,
+    "accepted": [
+      3
+    ],
+    "t": "Harrison 22e",
+    "explanation": "**Almost all patients with new-onset seizures should have brain imaging to look for a structural cause. Without suspected infection or mass lesion, magnetic resonance imaging within a few days of the initial evaluation is usually appropriate.**\n\n**A. Emergency computed tomography.** Emergency computed tomography is for suspected infection or mass lesion when magnetic resonance is not available, and she is afebrile without focal deficits.\n**B. Lumbar puncture tonight.** Lumbar puncture is indicated with any suspicion of meningitis or encephalitis, and she is afebrile without neck stiffness.\n**C. Video-electroencephalography.** Video monitoring is for poorly characterized events or seizures that are hard to control, and this was a single clear seizure.\n**D. Magnetic resonance within days.** Without suspected infection or mass, magnetic resonance imaging within a few days is appropriate, and it is superior to computed tomography.\n\nTrap: Emergency computed tomography feels safest, but it is for suspected infection or mass lesion, which her recovery and examination do not suggest.\n\nReference · Harrison 22e, Ch. 436, pp. 3417–3418.",
+    "ref": "Harrison 22e, Ch. 436, pp. 3417–3418",
+    "images": [],
+    "topic": 79,
+    "law": false,
+    "chapter": "ima-harrison-22e-ch436",
+    "chapterTitle": "Harrison 22e ch. 436 – Seizures and Epilepsy",
+    "sourceType": "Hazzard practice",
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Emergency computed tomography.** Emergency computed tomography is for suspected infection or mass lesion when magnetic resonance is not available, and she is afebrile without focal deficits."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Lumbar puncture tonight.** Lumbar puncture is indicated with any suspicion of meningitis or encephalitis, and she is afebrile without neck stiffness."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Video-electroencephalography.** Video monitoring is for poorly characterized events or seizures that are hard to control, and this was a single clear seizure."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Magnetic resonance within days.** Without suspected infection or mass, magnetic resonance imaging within a few days is appropriate, and it is superior to computed tomography."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**Almost all patients with new-onset seizures should have brain imaging to look for a structural cause. Without suspected infection or mass lesion, magnetic resonance imaging within a few days of the initial evaluation is usually appropriate.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Emergency computed tomography feels safest, but it is for suspected infection or mass lesion, which her recovery and examination do not suggest.\n\nReference · Harrison 22e, Ch. 436, pp. 3417–3418."
+      }
+    ],
+    "sourceChecked": {
+      "source": "Harrison 22e",
+      "locator": "Ch. 436, pp. 3417–3418",
+      "outcome": "VERIFIED"
+    }
+  },
+  {
+    "id": "mcq-e5fc2601027857606d1b2629",
+    "sourceIndex": 30158,
+    "kind": "practice",
+    "q": "An 80-year-old man has been seizure-free for 2 months on levetiracetam after a stroke-related seizure. Since starting it he has become irritable and anxious, with no new stressors, infection or other medicine changes. He has osteoporosis, and his sodium is 129 mmol/L. Which change fits?",
+    "o": [
+      "Switch to carbamazepine",
+      "Switch to lamotrigine",
+      "Switch to phenytoin",
+      "Continue levetiracetam"
+    ],
+    "c": 1,
+    "accepted": [
+      1
+    ],
+    "t": "Harrison 22e",
+    "explanation": "**Many patients taking levetiracetam develop irritability, anxiety and other psychiatric symptoms. Lamotrigine tends to be well tolerated and has mood-stabilizing properties.**\n\n**A. Switch to carbamazepine.** Carbamazepine can cause hyponatremia, and his sodium is already 129 mmol/L.\n**B. Switch to lamotrigine.** Lamotrigine is well tolerated and has mood-stabilizing properties, suiting a man made irritable by levetiracetam.\n**C. Switch to phenytoin.** Long-term use of older agents can lead to osteoporosis in older adults, and he already has osteoporosis.\n**D. Continue levetiracetam.** Irritability and anxiety are recognized effects of levetiracetam, and his began with it.\n\nTrap: Continue levetiracetam keeps his seizure control, but his irritability and anxiety are a recognized drug effect.\n\nReference · Harrison 22e, Ch. 436, pp. 3420–3423.",
+    "ref": "Harrison 22e, Ch. 436, pp. 3420–3423",
+    "images": [],
+    "topic": 79,
+    "law": false,
+    "chapter": "ima-harrison-22e-ch436",
+    "chapterTitle": "Harrison 22e ch. 436 – Seizures and Epilepsy",
+    "sourceType": "Hazzard practice",
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Switch to carbamazepine.** Carbamazepine can cause hyponatremia, and his sodium is already 129 mmol/L."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Switch to lamotrigine.** Lamotrigine is well tolerated and has mood-stabilizing properties, suiting a man made irritable by levetiracetam."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Switch to phenytoin.** Long-term use of older agents can lead to osteoporosis in older adults, and he already has osteoporosis."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Continue levetiracetam.** Irritability and anxiety are recognized effects of levetiracetam, and his began with it."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**Many patients taking levetiracetam develop irritability, anxiety and other psychiatric symptoms. Lamotrigine tends to be well tolerated and has mood-stabilizing properties.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Continue levetiracetam keeps his seizure control, but his irritability and anxiety are a recognized drug effect.\n\nReference · Harrison 22e, Ch. 436, pp. 3420–3423."
+      }
+    ],
+    "sourceChecked": {
+      "source": "Harrison 22e",
+      "locator": "Ch. 436, pp. 3420–3423",
+      "outcome": "VERIFIED"
+    }
+  },
+  {
+    "id": "mcq-9841ff8ed5ed9289a06a7baf",
+    "sourceIndex": 30159,
+    "kind": "practice",
+    "q": "A 78-year-old woman weighing 60 kg has had a generalized tonic-clonic seizure for 7 minutes without regaining consciousness. Paramedics placed an intravenous line but gave no drugs. Glucose is 6.1 mmol/L. What should be given first?",
+    "o": [
+      "Intravenous lorazepam 0.1 mg/kg",
+      "Intravenous levetiracetam 20 mg/kg",
+      "Intravenous propofol 2 mg/kg",
+      "Intravenous dextrose bolus"
+    ],
+    "c": 0,
+    "accepted": [
+      0
+    ],
+    "t": "Harrison 22e",
+    "explanation": "**Generalized tonic-clonic status epilepticus is treated first with an intravenous benzodiazepine, such as lorazepam 0.1 mg/kg, followed by an intravenous antiseizure drug if seizures continue.**\n\n**A. Intravenous lorazepam 0.1 mg/kg.** No drug has been given yet, and an intravenous benzodiazepine is the first step for convulsive status epilepticus.\n**B. Intravenous levetiracetam 20 mg/kg.** Levetiracetam at 20 to 30 mg/kg follows the benzodiazepine when seizures continue.\n**C. Intravenous propofol 2 mg/kg.** Propofol belongs to refractory status epilepticus after a benzodiazepine and an antiseizure drug have failed.\n**D. Intravenous dextrose bolus.** Glucose is checked in every adult with a seizure, and hers is 6.1 mmol/L, so dextrose is not needed.\n\nTrap: Intravenous levetiracetam 20 mg/kg is a valid status drug, but it follows the benzodiazepine, which she has not yet received.\n\nReference · Harrison 22e, Ch. 436, pp. 3416 and 3426, Figures 436-2 and 436-5.",
+    "ref": "Harrison 22e, Ch. 436, pp. 3416 and 3426, Figures 436-2 and 436-5",
+    "images": [],
+    "topic": 79,
+    "law": false,
+    "chapter": "ima-harrison-22e-ch436",
+    "chapterTitle": "Harrison 22e ch. 436 – Seizures and Epilepsy",
+    "sourceType": "Hazzard practice",
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Intravenous lorazepam 0.1 mg/kg.** No drug has been given yet, and an intravenous benzodiazepine is the first step for convulsive status epilepticus."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Intravenous levetiracetam 20 mg/kg.** Levetiracetam at 20 to 30 mg/kg follows the benzodiazepine when seizures continue."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Intravenous propofol 2 mg/kg.** Propofol belongs to refractory status epilepticus after a benzodiazepine and an antiseizure drug have failed."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Intravenous dextrose bolus.** Glucose is checked in every adult with a seizure, and hers is 6.1 mmol/L, so dextrose is not needed."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**Generalized tonic-clonic status epilepticus is treated first with an intravenous benzodiazepine, such as lorazepam 0.1 mg/kg, followed by an intravenous antiseizure drug if seizures continue.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Intravenous levetiracetam 20 mg/kg is a valid status drug, but it follows the benzodiazepine, which she has not yet received.\n\nReference · Harrison 22e, Ch. 436, pp. 3416 and 3426, Figures 436-2 and 436-5."
+      }
+    ],
+    "sourceChecked": {
+      "source": "Harrison 22e",
+      "locator": "Ch. 436, pp. 3416 and 3426, Figures 436-2 and 436-5",
+      "outcome": "VERIFIED"
+    }
+  },
+  {
+    "id": "mcq-4b779c7432ed1777f8789ad3",
+    "sourceIndex": 30160,
+    "kind": "practice",
+    "q": "A 77-year-old man has had three gout flares this year; the last resolved 3 weeks ago. His estimated glomerular filtration rate is 25 mL/min and serum creatinine 212 μmol/L. He has never taken urate-lowering therapy. Which urate-lowering start fits?",
+    "o": [
+      "Allopurinol 100 mg daily",
+      "Allopurinol 50 mg daily",
+      "Probenecid 250 mg twice daily",
+      "Pegloticase infusion"
+    ],
+    "c": 1,
+    "accepted": [
+      1
+    ],
+    "t": "Harrison 22e",
+    "explanation": "**With an estimated glomerular filtration rate below 30 mL/min, allopurinol starts at 50 mg daily and is titrated slowly. A low starting dose reduces severe cutaneous reactions and flares from rapid urate lowering.**\n\n**A. Allopurinol 100 mg daily.** The starting dose is lowered according to kidney function, and below 30 mL/min it is 50 mg daily.\n**B. Allopurinol 50 mg daily.** His filtration rate of 25 mL/min calls for a 50 mg start with slow titration.\n**C. Probenecid 250 mg twice daily.** Probenecid is generally not effective when serum creatinine is raised, and his is 212 μmol/L.\n**D. Pegloticase infusion.** Pegloticase is for patients who do not tolerate or fail full doses of other treatments.\n\nTrap: Allopurinol 100 mg daily is a common cautious start, but below 30 mL/min the start is 50 mg daily.\n\nReference · Harrison 22e, Ch. 384, p. 2960.",
+    "ref": "Harrison 22e, Ch. 384, p. 2960",
+    "images": [],
+    "topic": 77,
+    "law": false,
+    "chapter": "ima-harrison-22e-ch384",
+    "chapterTitle": "Harrison 22e ch. 384 – Gout and Other Crystal-Associated Arthropathies",
+    "sourceType": "Hazzard practice",
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Allopurinol 100 mg daily.** The starting dose is lowered according to kidney function, and below 30 mL/min it is 50 mg daily."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Allopurinol 50 mg daily.** His filtration rate of 25 mL/min calls for a 50 mg start with slow titration."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Probenecid 250 mg twice daily.** Probenecid is generally not effective when serum creatinine is raised, and his is 212 μmol/L."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Pegloticase infusion.** Pegloticase is for patients who do not tolerate or fail full doses of other treatments."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**With an estimated glomerular filtration rate below 30 mL/min, allopurinol starts at 50 mg daily and is titrated slowly. A low starting dose reduces severe cutaneous reactions and flares from rapid urate lowering.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Allopurinol 100 mg daily is a common cautious start, but below 30 mL/min the start is 50 mg daily.\n\nReference · Harrison 22e, Ch. 384, p. 2960."
+      }
+    ],
+    "sourceChecked": {
+      "source": "Harrison 22e",
+      "locator": "Ch. 384, p. 2960",
+      "outcome": "VERIFIED"
+    }
+  },
+  {
+    "id": "mcq-d42641a47e039513bd5ae1b9",
+    "sourceIndex": 30161,
+    "kind": "practice",
+    "q": "A 76-year-old man has 2 days of swelling over the back of his right elbow. The swelling is red and warm, and elbow motion is preserved. He leans on his elbows at his desk and has had gout in a toe. Temperature is 37.9 °C. What should be done first?",
+    "o": [
+      "Glucocorticoid injection now",
+      "Aspirate the bursa now",
+      "Rest and oral naproxen",
+      "Plain elbow radiograph"
+    ],
+    "c": 1,
+    "accepted": [
+      1
+    ],
+    "t": "Harrison 22e",
+    "explanation": "**When the olecranon bursa is acutely inflamed with redness or warmth, infection or gout should be excluded by aspiration, with Gram stain, culture and a search for urate crystals.**\n\n**A. Glucocorticoid injection now.** Infection must be excluded first in a red, warm bursa, so an injection would come before the diagnosis.\n**B. Aspirate the bursa now.** Redness and warmth call for aspiration with Gram stain, culture and crystal examination to exclude infection or gout.\n**C. Rest and oral naproxen.** Rest and anti-inflammatory drugs treat bursitis, but redness and warmth require excluding infection first.\n**D. Plain elbow radiograph.** Bursitis is diagnosed by history and examination, and a radiograph cannot exclude infection or gout in the fluid.\n\nTrap: Rest and oral naproxen suit pressure bursitis from leaning, but a red, warm bursa needs aspiration first.\n\nReference · Harrison 22e, Ch. 387, p. 2973.",
+    "ref": "Harrison 22e, Ch. 387, p. 2973",
+    "images": [],
+    "topic": 77,
+    "law": false,
+    "chapter": "ima-harrison-22e-ch387",
+    "chapterTitle": "Harrison 22e ch. 387 – Periarticular Disorders of the Extremities",
+    "sourceType": "Hazzard practice",
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Glucocorticoid injection now.** Infection must be excluded first in a red, warm bursa, so an injection would come before the diagnosis."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Aspirate the bursa now.** Redness and warmth call for aspiration with Gram stain, culture and crystal examination to exclude infection or gout."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Rest and oral naproxen.** Rest and anti-inflammatory drugs treat bursitis, but redness and warmth require excluding infection first."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Plain elbow radiograph.** Bursitis is diagnosed by history and examination, and a radiograph cannot exclude infection or gout in the fluid."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**When the olecranon bursa is acutely inflamed with redness or warmth, infection or gout should be excluded by aspiration, with Gram stain, culture and a search for urate crystals.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Rest and oral naproxen suit pressure bursitis from leaning, but a red, warm bursa needs aspiration first.\n\nReference · Harrison 22e, Ch. 387, p. 2973."
+      }
+    ],
+    "sourceChecked": {
+      "source": "Harrison 22e",
+      "locator": "Ch. 387, p. 2973",
+      "outcome": "VERIFIED"
+    }
+  },
+  {
+    "id": "mcq-457cc41a43e7f6668b933c42",
+    "sourceIndex": 30162,
+    "kind": "practice",
+    "q": "A 74-year-old woman with radiographic knee osteoarthritis has 2 months of medial knee pain on stairs. Pressure 5 cm below the medial joint line reproduces it; the joint line is nontender, there is no effusion, and hip rotation is painless. Four weeks of rest and naproxen have failed. What should be done next?",
+    "o": [
+      "Topical anti-inflammatory gel",
+      "Knee replacement referral",
+      "Hip examination and films",
+      "Glucocorticoid into the bursa"
+    ],
+    "c": 3,
+    "accepted": [
+      3
+    ],
+    "t": "Harrison 22e",
+    "explanation": "**Anserine bursitis, with tenderness about 5 cm below the medial joint line, is treated first with rest and anti-inflammatory drugs and then with a local glucocorticoid injection when these fail.**\n\n**A. Topical anti-inflammatory gel.** Topical or oral anti-inflammatory drugs are first-line treatment, and 4 weeks of oral naproxen have already failed; the gel would fit before any anti-inflammatory trial.\n**B. Knee replacement referral.** Replacement treats pain from within the joint, and her joint line is nontender with no effusion despite radiographic osteoarthritis.\n**C. Hip examination and films.** Hip disease can refer pain to the knee, but her hip rotation is painless and the tender point lies below the knee; hip films would fit if rotation reproduced the pain.\n**D. Glucocorticoid into the bursa.** Tenderness 5 cm below the medial joint line places the pain in the anserine bursa, and injection is the next step after 4 weeks of failed rest and naproxen.\n\nTrap: Knee replacement referral seems logical with radiographic osteoarthritis, but her pain comes from the bursa, since the joint line is not tender.\n\nReference · Harrison 22e, Ch. 387, p. 2973; Hazzard 8e, ch. 52, p. 781.",
+    "ref": "Harrison 22e, Ch. 387, p. 2973; Hazzard 8e, ch. 52, p. 781",
+    "images": [],
+    "topic": 77,
+    "law": false,
+    "chapter": "ima-harrison-22e-ch387",
+    "chapterTitle": "Harrison 22e ch. 387 – Periarticular Disorders of the Extremities",
+    "sourceType": "Hazzard practice",
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Topical anti-inflammatory gel.** Topical or oral anti-inflammatory drugs are first-line treatment, and 4 weeks of oral naproxen have already failed; the gel would fit before any anti-inflammatory trial."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Knee replacement referral.** Replacement treats pain from within the joint, and her joint line is nontender with no effusion despite radiographic osteoarthritis."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Hip examination and films.** Hip disease can refer pain to the knee, but her hip rotation is painless and the tender point lies below the knee; hip films would fit if rotation reproduced the pain."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Glucocorticoid into the bursa.** Tenderness 5 cm below the medial joint line places the pain in the anserine bursa, and injection is the next step after 4 weeks of failed rest and naproxen."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**Anserine bursitis, with tenderness about 5 cm below the medial joint line, is treated first with rest and anti-inflammatory drugs and then with a local glucocorticoid injection when these fail.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Knee replacement referral seems logical with radiographic osteoarthritis, but her pain comes from the bursa, since the joint line is not tender.\n\nReference · Harrison 22e, Ch. 387, p. 2973; Hazzard 8e, ch. 52, p. 781."
+      }
+    ],
+    "sourceChecked": {
+      "source": "Harrison 22e",
+      "locator": "Ch. 387, p. 2973; Hazzard 8e, ch. 52, p. 781",
+      "outcome": "VERIFIED"
+    }
+  },
+  {
+    "id": "mcq-6ee9713a83b15ebc8ea941a3",
+    "sourceIndex": 30163,
+    "kind": "practice",
+    "q": "A 72-year-old man fell on his outstretched right arm 1 week ago. He cannot hold the arm when it is lowered from 90° of abduction, and external rotation is weak. Neck movements are painless, sensation over the shoulder is normal, and radiographs show no fracture. Which test should come next?",
+    "o": [
+      "Repeat shoulder radiograph",
+      "Cervical spine imaging",
+      "Shoulder ultrasound",
+      "Nerve conduction studies"
+    ],
+    "c": 2,
+    "accepted": [
+      2
+    ],
+    "t": "Harrison 22e",
+    "explanation": "**Failure to control shoulder adduction on the drop arm test and weak external rotation suggest a torn rotator cuff. The diagnosis is established by ultrasound or magnetic resonance imaging.**\n\n**A. Repeat shoulder radiograph.** Radiographs show fractures and calcific deposits, and his films already exclude a fracture.\n**B. Cervical spine imaging.** Cervical spine disease can cause shoulder and radicular pain, but his neck movements are painless.\n**C. Shoulder ultrasound.** A fall with a positive drop arm test and weak external rotation suggests a tear, which ultrasound establishes.\n**D. Nerve conduction studies.** His weakness of abduction and external rotation after a fall fits a cuff tear, and normal shoulder sensation argues against nerve injury.\n\nTrap: Repeat shoulder radiograph is a reflex after a fall, but his films are clear and a cuff tear needs ultrasound.\n\nReference · Harrison 22e, Ch. 387, p. 2974; Hazzard 8e, ch. 52, p. 782.",
+    "ref": "Harrison 22e, Ch. 387, p. 2974; Hazzard 8e, ch. 52, p. 782",
+    "images": [],
+    "topic": 77,
+    "law": false,
+    "chapter": "ima-harrison-22e-ch387",
+    "chapterTitle": "Harrison 22e ch. 387 – Periarticular Disorders of the Extremities",
+    "sourceType": "Hazzard practice",
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Repeat shoulder radiograph.** Radiographs show fractures and calcific deposits, and his films already exclude a fracture."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Cervical spine imaging.** Cervical spine disease can cause shoulder and radicular pain, but his neck movements are painless."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Shoulder ultrasound.** A fall with a positive drop arm test and weak external rotation suggests a tear, which ultrasound establishes."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Nerve conduction studies.** His weakness of abduction and external rotation after a fall fits a cuff tear, and normal shoulder sensation argues against nerve injury."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**Failure to control shoulder adduction on the drop arm test and weak external rotation suggest a torn rotator cuff. The diagnosis is established by ultrasound or magnetic resonance imaging.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Repeat shoulder radiograph is a reflex after a fall, but his films are clear and a cuff tear needs ultrasound.\n\nReference · Harrison 22e, Ch. 387, p. 2974; Hazzard 8e, ch. 52, p. 782."
+      }
+    ],
+    "sourceChecked": {
+      "source": "Harrison 22e",
+      "locator": "Ch. 387, p. 2974; Hazzard 8e, ch. 52, p. 782",
       "outcome": "VERIFIED"
     }
   }
