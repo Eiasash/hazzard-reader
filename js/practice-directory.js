@@ -262,6 +262,10 @@ window.HazzardPracticeDirectory = (() => {
     showPool?.(pool);
     return topicRows(pool,topics,chapterMembers);
   }
+  // The one topic membership for the directory, chapter Questions and timed tests. Questions filed to a
+  // Harrison chapter also sit under their topic tags, the names Weak spots ranks (data/mcq/topics.json),
+  // so every question in the pool belongs to at least one topic.
+  const harrisonFiled=q=>/^ima-harrison-/.test(String(q.chapter));
   function chapterMembership(context){
     const map=new Map(Object.entries(context.evidence.currentChapters||{}).map(([id,ids])=>[id,new Set(ids)]));
     for(const [id,collection] of [['law','israeliLawEthics'],['articles','suppliedArticles']])
@@ -270,12 +274,24 @@ window.HazzardPracticeDirectory = (() => {
       const chapter=HazzardMCQ.studyChapter(q);
       if(chapter!=null)map.get(String(chapter))?.add(q.id);
     }
+    for(const q of context.catalog){
+      if(!harrisonFiled(q))continue;
+      for(const tag of HazzardMCQ.membership(q)){
+        const name=context.topics?.[tag];
+        if(name==null)continue;
+        const key='h'+tag;
+        if(!map.has(key))map.set(key,Object.assign(new Set(),{title:'Harrison · '+HazzardMCQ.topicName(name).replace(/^Harrison:\s*/,'')}));
+        map.get(key).add(q.id);
+      }
+    }
     return map;
   }
-  function topicOptions(toc){
+  function topicOptions(toc,members){
+    const harrison=[...members||[]].filter(([key])=>/^h\d+$/.test(key)).map(([key,ids])=>['ch:'+key,ids.title])
+      .sort((a,b)=>a[1].localeCompare(b[1]));
     return [
       ...toc.map(c=>['ch:'+c.chapter,'Chapter '+c.chapter+' · '+c.title]),
-      ['ch:law','Israeli law'],['ch:articles','Required articles']
+      ['ch:law','Israeli law'],['ch:articles','Required articles'],...harrison
     ];
   }
   // Chapter study sets can also include Harrison reviews, official questions
@@ -284,9 +300,9 @@ window.HazzardPracticeDirectory = (() => {
     let own=0,harrison=0;
     for(const q of rows){
       if(String(q.chapter)===chapter)own++;
-      else if(/^ima-harrison-/.test(q.chapter))harrison++;
+      else if(harrisonFiled(q))harrison++;
     }
-    if(own===rows.length)return '';
+    if(own===rows.length||/^h\d+$/.test(chapter))return '';
     const related=rows.length-own-harrison;
     const source=chapter==='law'?'in law':chapter==='articles'?'in articles':'in chapter';
     return [own&&own+' '+source,harrison&&harrison+' Harrison',related&&related+' related'].filter(Boolean).join(' · ');
@@ -316,9 +332,10 @@ window.HazzardPracticeDirectory = (() => {
       const mark=element('span','sheet-check');mark.innerHTML=HazzardIcon('check');
       label.append(checkbox,mark,text,total);
       list.append(label);
+      // From All topics one tap chooses that topic; later taps add or remove.
       checkbox.onchange=()=>{
-        const selected=state.topics.length?state.topics:topics.map(([key])=>key);
-        const next=checkbox.checked?[...selected.filter(key=>key!==NO_TOPICS),id]:selected.filter(key=>key!==id);
+        if(!state.topics.length)return change([id]);
+        const next=checkbox.checked?[...state.topics.filter(key=>key!==NO_TOPICS),id]:state.topics.filter(key=>key!==id);
         change(next);
       };
       return {label,checkbox,id,name,total,breakdown};
@@ -609,7 +626,7 @@ window.HazzardPracticeDirectory = (() => {
     const candidates=ordered(context.catalog.filter(m.servable()));
     const members=chapterMembership(context);
     return mount(bank.querySelector('[data-bank]'),candidates,{
-      chapter:'bank',topics:topicOptions(context.toc.chapters),
+      chapter:'bank',topics:topicOptions(context.toc.chapters,members),
       members,answers,saved:m.readSaved(),signal,scroller:host,timed:bank.querySelector('[data-timed-test]'),lists:true
     }).ready;
   }
