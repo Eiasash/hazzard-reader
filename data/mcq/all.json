@@ -127511,7 +127511,10 @@
         "text": "\nTrap: Galantamine is tempting after intolerance to the usual agents, but the association with bradycardic syncope applies to this drug too.\n\nReference · Hazzard 8e, ch. 60, pp. 924, 928, and ch. 61, p. 947, NICE dementia guideline NG97, recommendations 1.5.10–1.5.13 and 1.7.4, and American Geriatrics Society Beers Criteria 2023, Table 3, PDF p. 14."
       }
     ],
-    "content_changed": true
+    "content_changed": true,
+    "topics": [
+      49
+    ]
   },
   {
     "id": "mcq-2deb2b89be8bf4225f4a13d5",
@@ -130746,6 +130749,9 @@
       {
         "text": "\nמלכודת: הדרישה מהבנק להמתין לאישורו נראית כאמצעי הגנה, אך מינוי תומך כשלעצמו אינו מקנה זכות וטו.\n\nאסמכתא · חוק הכשרות המשפטית והאפוטרופסות, התשכ״ב–1962, סעיף 67ב, עמ׳ 61–62. תקנות הכשרות המשפטית והאפוטרופסות (קבלת החלטות נתמכת), התשפ״ד–2024, תקנות 10(ז), 11 ו־16, עמ׳ 2378, 2380."
       }
+    ],
+    "topics": [
+      32
     ]
   },
   {
@@ -130772,7 +130778,9 @@
     "chapter": "44",
     "chapterTitle": "Sleep Disorders",
     "sourceType": "Hazzard practice",
-    "topics": [],
+    "topics": [
+      13
+    ],
     "sourceChecked": {
       "release": "practice-rewrite-5",
       "route": "practice-rewrite",
@@ -133362,7 +133370,10 @@
     "chapter": "law",
     "chapterTitle": "Israeli law & ethics",
     "sourceType": "Hazzard practice",
-    "topics": [],
+    "topics": [
+      32,
+      33
+    ],
     "optionRationales": [
       [
         {
@@ -135547,7 +135558,10 @@
         "text": "\nTrap: Bedtime mirtazapine looks attractive for insomnia, but evidence in dementia does not establish better sleep duration.\n\nReference · Hazzard 8e, ch. 60, pp. 930–931, and Mintzer et al., JAMA Neurology 2021, Adverse Events and Safety Monitoring."
       }
     ],
-    "content_changed": true
+    "content_changed": true,
+    "topics": [
+      49
+    ]
   },
   {
     "id": "mcq-228cc867c0ebfb1bbd219b20",
@@ -246235,7 +246249,10 @@
         "text": "\nTrap: Setting the first review at 4 months would leave the current indication unchecked beyond the 6-week interval.\n\nReference · Hazzard 8e, ch. 60, p. 927, NICE dementia guideline NG97, recommendations 1.7.6–1.7.7, and Reus et al., American Journal of Psychiatry 2016, statements 10, 12 and 13."
       }
     ],
-    "content_changed": true
+    "content_changed": true,
+    "topics": [
+      49
+    ]
   },
   {
     "id": "mcq-07e47cfa5ea92afee35500ce",
@@ -246329,7 +246346,11 @@
       "outcome": "VERIFIED",
       "changedAt": "2026-12-15T21:58:22+00:00"
     },
-    "content_changed": true
+    "content_changed": true,
+    "topics": [
+      49,
+      5
+    ]
   },
   {
     "id": "mcq-a3cf84964cfc7f4f08f0426f",
@@ -246423,7 +246444,11 @@
         "text": "\nTrap: Probable depression at both assessments would overstate the initial severity because intermittent findings earn just 1 point each.\n\nReference · Hazzard 8e, ch. 60, pp. 921, 923, Table 60-1 and Atri et al., Alzheimers Dement, PMC11772712, History of mood and behavioral symptoms, Depression instruments."
       }
     ],
-    "content_changed": true
+    "content_changed": true,
+    "topics": [
+      49,
+      7
+    ]
   },
   {
     "id": "mcq-97713193f33861de8e07c13f",
@@ -246517,7 +246542,10 @@
         "text": "\nTrap: A medical coordinator seems necessary with diabetes, but a social care professional can hold that role.\n\nReference · Hazzard 8e, ch. 60, pp. 924–925, Table 60-5 and NICE dementia guideline NG97, recommendations 1.1.9 and 1.3.1–1.3.2, PDF pp. 13, 20."
       }
     ],
-    "content_changed": true
+    "content_changed": true,
+    "topics": [
+      49
+    ]
   },
   {
     "id": "mcq-9345f465e67567b17b3cfd29",
@@ -246611,7 +246639,10 @@
         "text": "\nTrap: Switching to review as needed would count the taper months toward the minimum, but only 3 months have passed since withdrawal.\n\nReference · Hazzard 8e, ch. 60, p. 927 and American Psychiatric Association dementia antipsychotic guideline 2016, statement 13, PDF pp. 12, 27."
       }
     ],
-    "content_changed": true
+    "content_changed": true,
+    "topics": [
+      49
+    ]
   },
   {
     "id": "mcq-542eb20ceaf650cfd003d162",
@@ -246705,7 +246736,10 @@
         "text": "\nTrap: Withdrawal for nonresponse mistakes a persistent belief for continued distress or aggression.\n\nReference · Hazzard 8e, ch. 60, pp. 927–928, Table 60-8 and American Psychiatric Association dementia antipsychotic guideline 2016, PDF pp. 12, 27."
       }
     ],
-    "content_changed": true
+    "content_changed": true,
+    "topics": [
+      49
+    ]
   },
   {
     "id": "mcq-af65114b1a5bad5efb987a9d",
@@ -246799,7 +246833,11 @@
       "outcome": "VERIFIED",
       "changedAt": "2026-12-15T21:58:22+00:00"
     },
-    "content_changed": true
+    "content_changed": true,
+    "topics": [
+      49,
+      7
+    ]
   },
   {
     "id": "mcq-36258ead3f0abd7bfd8d5f68",
@@ -246893,7 +246931,10 @@
         "text": "\nTrap: Clinically established Parkinson disease requires two supporting features, but the early falls still prevent that level of certainty.\n\nReference · Hazzard 8e, ch. 61, pp. 940–941 and Postuma et al., Mov Disord 2015, clinical diagnostic criteria, Table 1, PDF p. 6."
       }
     ],
-    "content_changed": true
+    "content_changed": true,
+    "topics": [
+      40
+    ]
   },
   {
     "id": "mcq-f112528238099ce7ce5e3a44",
@@ -246987,7 +247028,10 @@
         "text": "\nTrap: Two supportive findings could offset two red flags. The eye movement abnormality is an exclusion instead.\n\nReference · Hazzard 8e, ch. 61, pp. 938, 940–941 and Postuma et al., Mov Disord 2015, Table 1, PDF p. 6."
       }
     ],
-    "content_changed": true
+    "content_changed": true,
+    "topics": [
+      40
+    ]
   },
   {
     "id": "mcq-bce087569d68f1d5a050d953",
@@ -247081,7 +247125,10 @@
       "outcome": "VERIFIED",
       "changedAt": "2026-12-15T21:58:22+00:00"
     },
-    "content_changed": true
+    "content_changed": true,
+    "topics": [
+      40
+    ]
   },
   {
     "id": "mcq-88c4378e0c63d9e3a8f15e19",
@@ -247175,7 +247222,10 @@
         "text": "\nTrap: The 30% improvement rule establishes strong support, but absence of that response at this dose cannot exclude disease.\n\nReference · Hazzard 8e, ch. 61, pp. 940–942 and Postuma et al., Mov Disord 2015, Table 1 and absolute exclusion criteria, PDF pp. 6–8."
       }
     ],
-    "content_changed": true
+    "content_changed": true,
+    "topics": [
+      40
+    ]
   },
   {
     "id": "mcq-72296826b63625a72baab975",
@@ -256813,7 +256863,10 @@
       "outcome": "VERIFIED",
       "changedAt": "2026-12-15T22:18:09+00:00"
     },
-    "content_changed": true
+    "content_changed": true,
+    "topics": [
+      40
+    ]
   },
   {
     "id": "mcq-f1cc13450fbfa60b3cef2c3c",
@@ -256907,7 +256960,10 @@
       "outcome": "VERIFIED",
       "changedAt": "2026-12-15T21:58:22+00:00"
     },
-    "content_changed": true
+    "content_changed": true,
+    "topics": [
+      40
+    ]
   },
   {
     "id": "mcq-47d08ffa501e75a45ba8faa6",
@@ -257478,7 +257534,10 @@
         "text": "\nTrap: Delayed initiation can make the response look slow, but the decisive feature is the velocity once movement begins.\n\nReference · Hazzard 8e, ch. 63, p. 992 and Höglinger et al., Mov Disord 2017, Table 4, ocular motor dysfunction."
       }
     ],
-    "content_changed": true
+    "content_changed": true,
+    "topics": [
+      40
+    ]
   },
   {
     "id": "mcq-47cb073e7ec63afa3fecf5b9",
@@ -468117,7 +468176,10 @@
         "text": "\nTrap: Waiting for the annual visit overlooks the separate indication for assessment when symptoms arise.\n\nReference · Hazzard 8e, ch. 12, pp. 175–176 and Patient Health Questionnaire Instruction Manual, Ultra-brief screeners, PDF p. 2."
       }
     ],
-    "content_changed": true
+    "content_changed": true,
+    "topics": [
+      7
+    ]
   },
   {
     "id": "mcq-ae86b347f3e0b410ccbd4ae6",
@@ -470417,7 +470479,10 @@
         "text": "\nTrap: Moving the hearing aid to the right changes the amplified side but still leaves her relying on one device.\n\nReference · Hazzard 8e, ch. 21, pp. 287–288 and NICE NG98, Hearing loss in adults, recommendations 1.5.2, 1.6.1–1.6.2 and 1.6.5."
       }
     ],
-    "content_changed": true
+    "content_changed": true,
+    "topics": [
+      37
+    ]
   },
   {
     "id": "mcq-5038f5d00c6f713bc6547f79",
@@ -518489,7 +518554,10 @@
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 60",
       "locator": "Hazzard 8e, ch. 60, pp. 920, 922 and ch. 63, pp. 993–994",
       "outcome": "VERIFIED"
-    }
+    },
+    "topics": [
+      49
+    ]
   },
   {
     "id": "mcq-9d9d7f8a0956c47eb1fefc54",
@@ -518577,7 +518645,10 @@
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 60",
       "locator": "Hazzard 8e, ch. 60, pp. 920, 923 and Cummings et al., Am J Geriatr Psychiatry 2020, revised psychosis criteria, Table 3",
       "outcome": "VERIFIED"
-    }
+    },
+    "topics": [
+      49
+    ]
   },
   {
     "id": "mcq-5bf9ff59c93699ce45078935",
@@ -518665,7 +518736,10 @@
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 60",
       "locator": "Hazzard 8e, ch. 60, pp. 920, 922, 926 and Gan et al., Front Neurol 2026, sections 4.1, 4.4 and 6.1",
       "outcome": "VERIFIED"
-    }
+    },
+    "topics": [
+      49
+    ]
   },
   {
     "id": "mcq-bbf6d15c81ad4515b0692293",
@@ -518753,7 +518827,10 @@
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 60",
       "locator": "Hazzard 8e, ch. 60, pp. 921–922 and ch. 44, pp. 651–652. Gan et al., Front Neurol 2026, section 4.3",
       "outcome": "VERIFIED"
-    }
+    },
+    "topics": [
+      49
+    ]
   },
   {
     "id": "mcq-ecca9426b723e22c342da97e",
@@ -518841,7 +518918,10 @@
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 60",
       "locator": "Hazzard 8e, ch. 60, pp. 921, 923 and ch. 63, p. 983. Cummings et al., Am J Geriatr Psychiatry 2020, Table 3",
       "outcome": "VERIFIED"
-    }
+    },
+    "topics": [
+      49
+    ]
   },
   {
     "id": "mcq-d7d36bd3a390083f34a47649",
@@ -518929,7 +519009,10 @@
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 60",
       "locator": "Hazzard 8e, ch. 60, pp. 922, 926, Tables 60-2 and 60-6 and Kales et al., J Am Geriatr Soc 2014, Create",
       "outcome": "VERIFIED"
-    }
+    },
+    "topics": [
+      49
+    ]
   },
   {
     "id": "mcq-8fe4362fa229e996c0ea7164",
@@ -519017,7 +519100,10 @@
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 60",
       "locator": "Hazzard 8e, ch. 60, pp. 920, 922 and ch. 68, p. 1058. Horgas and Miller, Am J Nurs 2008, PMID 18580131, abstract",
       "outcome": "VERIFIED"
-    }
+    },
+    "topics": [
+      49
+    ]
   },
   {
     "id": "mcq-15e02e3cff055807237358b7",
@@ -519105,7 +519191,10 @@
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 60",
       "locator": "Hazzard 8e, ch. 60, pp. 924–925. Kales et al., J Am Geriatr Soc 2014, Evaluate and Cummings et al., Int Psychogeriatr 2023, Agitation in the Nursing Home. Livingston et al., Lancet 2024, Management, PDF p. 57",
       "outcome": "VERIFIED"
-    }
+    },
+    "topics": [
+      49
+    ]
   },
   {
     "id": "mcq-072e464ecf2e61d67f8d2df8",
