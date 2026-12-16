@@ -139362,6 +139362,12 @@
       "locator": "PDF p. 50",
       "sha256": "d5bc2d19ab75a4dc154281ff1092f7ee412dce347d97d78ab7b43022088bf74e",
       "source": "guidelines/AHA-ACC-2024-perioperative-cardiovascular-management-noncardiac-surgery-guideline-Thompson-JACC-fulltext.pdf"
+    },
+    "study/articles/sentence/925e0c060a516503bc02@925e0c060a516503bc02cd4b340a083991297212cf71f434592ee5b0ab0e95ab": {
+      "firstSix": "Additionally the company has confirmed that",
+      "locator": "section: Update on the Safety of Andexxa by AstraZeneca: FDA Safety Communication",
+      "sha256": "bfc386d180f01ac3b328440cfd2a20cdf1a49a601741322df3e08f8c8237186d",
+      "source": "guidelines/FDA-2025-Andexxa-safety-communication-US-sales-end.html"
     }
   },
   "corrections": {
@@ -145694,8 +145700,8 @@
       "change": "0a910edb95d1660e4bc3f7c174a03d58a7ec851102b4ea25a6b35fdba2ca9360"
     },
     "study/articles": {
-      "issue": "r5-held-A3-A6-r4-guide#163",
-      "change": "f754f0e7681e3098ba113ac6b982db8d8507edd8b58eea9a1f7ce2c70e4826c0"
+      "issue": "srccheck#P1-B19-ch439-andexanet",
+      "change": "dcc795407ff87febee5e569108f1a1b3199c1eb3d65fe293771bd1455253da7e"
     },
     "study/40s": {
       "issue": "r4-minor#87",
