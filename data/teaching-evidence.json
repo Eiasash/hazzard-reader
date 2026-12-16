@@ -113446,54 +113446,6 @@
       "firstSix": "Practical considerations A complete medical assessment",
       "sha256": "cb522825150dd305a893257ad53291b87576b8a7ce011704d70fcd7544fba345"
     },
-    "question/mcq-63b5261b256797d5f7e138f9/trap@9f050be34295b5abcdb79553a877bd0f64121aa621d629b4ebc58138d7b8849d": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1357",
-      "firstSix": "Rectal sensation does not alter with",
-      "sha256": "a066b5a75caa2afa24b19e5e79e13585c9590c53abc9a341bdc5e3dc80eb6f0e"
-    },
-    "question/mcq-63b5261b256797d5f7e138f9/option/1@e3562733d1501443ad76dd3dfa70a65f3d32eae7295fde4fb80ef23966fa9404": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1357",
-      "firstSix": "Rectal sensation does not alter with",
-      "sha256": "a066b5a75caa2afa24b19e5e79e13585c9590c53abc9a341bdc5e3dc80eb6f0e"
-    },
-    "question/mcq-63b5261b256797d5f7e138f9/option/3@443acaa137fe494150da02e2a15ca5841eeffb9d3f5421b153af6cca52838542": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1364",
-      "firstSix": "A dilated rectum with diminished sensation",
-      "sha256": "9607c4374efd56a1954ec9961aa5683968b7653b3e3387dee7cd11d665e4820d"
-    },
-    "question/mcq-63b5261b256797d5f7e138f9/option/3@9ae26305ed186c6b9982bdd2b6a7f4cd9148fd53726cfbe20c059d42674f51e5": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1363",
-      "firstSix": "Overflow fecal incontinence typically presents as",
-      "sha256": "c2a1d8330181b5c45514dfbdbca8149f16863d2bf497ca29e2095ac6e163f670"
-    },
-    "question/mcq-63b5261b256797d5f7e138f9/option/2@15255a76cd2f2d47c00f2f9c34e4d1dc5d27f40c05550aaa420b07ca9f84ea05": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1364",
-      "firstSix": "Absent cutaneous-anal reflex gentle scratching of",
-      "sha256": "419fbbaab714d3e195e10f6fde38aa6f406acda3bda8170ead147ef53d97c3d9"
-    },
-    "question/mcq-63b5261b256797d5f7e138f9/option/2@a0a22a5088314cade5ca38535622cc2ec224d45fda8d40fe0d96d070a5ac797a": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1364",
-      "firstSix": "Absent cutaneous-anal reflex gentle scratching of",
-      "sha256": "419fbbaab714d3e195e10f6fde38aa6f406acda3bda8170ead147ef53d97c3d9"
-    },
-    "question/mcq-63b5261b256797d5f7e138f9/option/0@dac6c6592c6778f586c83b8eb37b097de3610b76d23a77b06abd09043ea7c832": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1364",
-      "firstSix": "A dilated rectum with diminished sensation",
-      "sha256": "9607c4374efd56a1954ec9961aa5683968b7653b3e3387dee7cd11d665e4820d"
-    },
-    "question/mcq-63b5261b256797d5f7e138f9/opening@04fc811ff2865667f05ee60cd1093d879a0c609924edfa3860a9cfa0a6293da7": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1357",
-      "firstSix": "Anorectal Dysfunction in Older Persons The",
-      "sha256": "6aeb8b20a25b7823201f60d3f45ecbfe42fe1a219b15e80f409615bbb1d3541c"
-    },
     "question/mcq-413d3e0dbdfd7b412154d731/option/3@aa9e68bc406593c2a226885cd8793f7c4714a0cc38976728ebbecd6409d0115b": {
       "source": "guidelines/NICE-NG123-2019-urinary-incontinence-prolapse-women-recommendations.html",
       "locator": "section: 1.4.4",
@@ -114081,60 +114033,6 @@
       "locator": "section: Conclusions",
       "firstSix": "Improving calcium and protein intakes by",
       "sha256": "edcaa106b12a78782b326ffdbc2a0bdf27794136ee8bf6e3353f381ad1ea00cd"
-    },
-    "question/mcq-58b328e4cbe6658e1392e2ee/option/0@d7b865dd837ed49ca2f68abc1c9363813e0eab46d1fb849ab7ad814af87ffc1a": {
-      "source": "Hazzard 8e",
-      "locator": "p. 712",
-      "firstSix": "Patch Oxytrol 3.9 mg qd Patch",
-      "sha256": "739f6a46b99f644686334344489cc8f8228703265f1c38b96ce590a8730dec62"
-    },
-    "question/mcq-58b328e4cbe6658e1392e2ee/option/0@9594f3cc1d6a5d24b9159ae5343b424c1bebd2517cef29896979b2b5666facd5": {
-      "source": "guidelines/PMC12478568-AGS-Beers-2023-fulltext.txt",
-      "locator": "section: TABLE 5",
-      "firstSix": "Moderate Strong Anticholinergic Anticholinergic Use of",
-      "sha256": "07e1e5e7e3aadeb0339b775c6cc82de2d454fc900738c0d48c1a8c90ad7d8142"
-    },
-    "question/mcq-58b328e4cbe6658e1392e2ee/opening@21272e1cb69f6b79e995b34f5abc9083c3ed3f4b2cf615f72e809b087d3b7756": {
-      "source": "guidelines/PMC12478568-AGS-Beers-2023-fulltext.txt",
-      "locator": "section: TABLE 5",
-      "firstSix": "Moderate Strong Anticholinergic Anticholinergic Use of",
-      "sha256": "07e1e5e7e3aadeb0339b775c6cc82de2d454fc900738c0d48c1a8c90ad7d8142"
-    },
-    "question/mcq-58b328e4cbe6658e1392e2ee/option/2@2342e3db8adc859a947fd78d90d28089abb7634359b5a7688b30f9bcd7b8d41e": {
-      "source": "Hazzard 8e",
-      "locator": "p. 911",
-      "firstSix": "Three FDA-approved AChEIs are actively prescribed",
-      "sha256": "61b2b40e3e41da8305b38bea6d8508cc10fa25323618ebebbdc82bdff00e9d85"
-    },
-    "question/mcq-58b328e4cbe6658e1392e2ee/option/2@75342d68aaebe83bc189b1ffc80f9be156be935583a7b22f64205a2691ebf779": {
-      "source": "Hazzard 8e",
-      "locator": "p. 305",
-      "firstSix": "TABLE 22-2 EXAMPLES OF PRESCRIBING CASCADES",
-      "sha256": "888ee2ba725f5bf87f353027c4733f8f59518200c71d86e6fe5d950704176829"
-    },
-    "question/mcq-58b328e4cbe6658e1392e2ee/trap@ac83ab3b212991969ba6c85fd91063f8459eaef7d1f5cdfb1ee611419ac452a1": {
-      "source": "guidelines/PMC12478568-AGS-Beers-2023-fulltext.txt",
-      "locator": "section: TABLE 7",
-      "firstSix": "Antidepressants Amitriptyline Amoxapine Clomipramine Desipramine Doxepin",
-      "sha256": "78ad471780b8df0c93706312ceeffd88539c614b0c6371fcae5e7071233f2809"
-    },
-    "question/mcq-58b328e4cbe6658e1392e2ee/option/3@3e5d9fd7b92c2afb0056f5b9e062a6dc5703ab39bb45b394c62a00019753b79a": {
-      "source": "guidelines/AUA-SUFU-2024-overactive-bladder-guideline-unabridged.pdf",
-      "locator": "PDF p. 28",
-      "firstSix": "In patients with OAB who experience",
-      "sha256": "4c18ffea84503b91b11988f5417111d745cfea18a8ac81636a41d5573b5a796e"
-    },
-    "question/mcq-58b328e4cbe6658e1392e2ee/option/3@3921905e9775e31dc42aa58c2e00ea97e8ba9e7c4e3bd56e97455edf9065cc25": {
-      "source": "guidelines/PMC12478568-AGS-Beers-2023-fulltext.txt",
-      "locator": "section: TABLE 7",
-      "firstSix": "Antidepressants Amitriptyline Amoxapine Clomipramine Desipramine Doxepin",
-      "sha256": "78ad471780b8df0c93706312ceeffd88539c614b0c6371fcae5e7071233f2809"
-    },
-    "question/mcq-58b328e4cbe6658e1392e2ee/option/1@ec6e53d8614f81b31922551b53a516b6f8de2b6d8ae3dccb450e7915021309c6": {
-      "source": "Hazzard 8e",
-      "locator": "p. 710",
-      "firstSix": "Patients are taught pelvic muscle exercises",
-      "sha256": "018e696334fa1441531cabf7fc6b1d2a91b8707d5470cef5f9662c48ec6e7003"
     },
     "question/mcq-4e7209fa700b6bc5585ce9c3/option/0@8734091871a0901a6b03519713e3c71cf5c2531f3d9c929fda1f3a3de75cacd4": {
       "source": "Hazzard 8e",
@@ -114814,60 +114712,6 @@
       "firstSix": "Circular bruising especially bilaterally from forcibly",
       "sha256": "58aa30320b69859b1a1d6631ddc23df7cee8e9698438baa5384bf256ac78554e"
     },
-    "question/mcq-8e209a121eb90b127a3a3025/opening@5ea04fcf3f2f8c7ac58c4bbc582784109f822ba4ec262d2d3e630a006fed4a8e": {
-      "source": "guidelines/AUA-SUFU-2024-overactive-bladder-guideline-unabridged.pdf",
-      "locator": "PDF p. 34",
-      "firstSix": "Clinicians should discontinue oral medications in",
-      "sha256": "d264861484c1a9ba07c79c57bc440c5d76402c56d0856de6d17897b01747d62d"
-    },
-    "question/mcq-8e209a121eb90b127a3a3025/option/0@1342daa67294997939381975ed6c8517ad6f1bd124d1c684626134b4fdc67f40": {
-      "source": "guidelines/AUA-SUFU-2024-overactive-bladder-guideline-unabridged.pdf",
-      "locator": "PDF p. 26",
-      "firstSix": "47 Although rare antimuscarinic medication use",
-      "sha256": "841eebda3ef81360b09ff0525ca52e3b0580b417721ec274cce8abd0f10b997a"
-    },
-    "question/mcq-8e209a121eb90b127a3a3025/option/0@61be0ff9ed979d935ac0f5fa619df7ea5288b4280fe9c7e0cb46c99a4ab0380f": {
-      "source": "guidelines/AUA-SUFU-2024-overactive-bladder-guideline-unabridged.pdf",
-      "locator": "PDF p. 34",
-      "firstSix": "Clinicians should discontinue oral medications in",
-      "sha256": "d264861484c1a9ba07c79c57bc440c5d76402c56d0856de6d17897b01747d62d"
-    },
-    "question/mcq-8e209a121eb90b127a3a3025/option/1@10b6e7fa17dcf7897a7561d5709ca953414f334dd7cd59f63c107623c6520ab8": {
-      "source": "guidelines/AUA-SUFU-2024-overactive-bladder-guideline-unabridged.pdf",
-      "locator": "PDF p. 34",
-      "firstSix": "Clinicians should discontinue oral medications in",
-      "sha256": "d264861484c1a9ba07c79c57bc440c5d76402c56d0856de6d17897b01747d62d"
-    },
-    "question/mcq-8e209a121eb90b127a3a3025/option/2@0c20519a635c685e6da6a2f27bb453c3ea7bc3ce9b7b6108733a10ca457d39cd": {
-      "source": "guidelines/AUA-SUFU-2024-overactive-bladder-guideline-unabridged.pdf",
-      "locator": "PDF p. 34",
-      "firstSix": "Clinicians should discontinue oral medications in",
-      "sha256": "d264861484c1a9ba07c79c57bc440c5d76402c56d0856de6d17897b01747d62d"
-    },
-    "question/mcq-8e209a121eb90b127a3a3025/option/2@74e68852114d8480ed5db45e37867b3bbf451a5fed547bf64f7450ed3d81f343": {
-      "source": "guidelines/NICE-NG123-2019-urinary-incontinence-prolapse-women-recommendations.html",
-      "locator": "section: 1.4.38",
-      "firstSix": "Ask the woman if she is",
-      "sha256": "fbefc228608c5563d972915a8ab4e75ec3353e52989e1c286836e8ba6f330342"
-    },
-    "question/mcq-8e209a121eb90b127a3a3025/option/3@53881805c29a02bb8099f1eac1837e6c192dbf735ce7d101b569214edf72113b": {
-      "source": "guidelines/AUA-SUFU-2024-overactive-bladder-guideline-unabridged.pdf",
-      "locator": "PDF p. 26",
-      "firstSix": "Overall side-effects associated with antimuscarinic medications",
-      "sha256": "1aaa06d40dbba02d17d7cd6ffa1e901ff3d1c1d82201ab6e1c433e9e6cf18a19"
-    },
-    "question/mcq-8e209a121eb90b127a3a3025/option/3@ea1cecd6bdf09a28ec01bac6d878566f3d7503b8c28776cb1ff0b3970fb55c3b": {
-      "source": "guidelines/AUA-SUFU-2024-overactive-bladder-guideline-unabridged.pdf",
-      "locator": "PDF p. 27",
-      "firstSix": "Based on these drug characteristics it",
-      "sha256": "cacaffc7246cf0498fe6a32a5bb62d1bccc7c59902d73979e80422ce7888001f"
-    },
-    "question/mcq-8e209a121eb90b127a3a3025/trap@52ef03ab7cfcd984157218fdfd53103ad8a354ec98bc1fb7b31d9747c7b565a2": {
-      "source": "guidelines/AUA-SUFU-2024-overactive-bladder-guideline-unabridged.pdf",
-      "locator": "PDF p. 34",
-      "firstSix": "Clinicians should discontinue oral medications in",
-      "sha256": "d264861484c1a9ba07c79c57bc440c5d76402c56d0856de6d17897b01747d62d"
-    },
     "question/mcq-9d87ea43ac9ecc5d38f89c9f/opening@0d5be8f4096d652e14065e2d63a092c1499c242ab2133de81e5ae6371e9e4bfb": {
       "source": "guidelines/BTL-long-term-care-ADL-assessment-Hebrew.html",
       "locator": "section: בדיקת יכולת התפקוד תתאפשר במספר דרכים:",
@@ -115293,54 +115137,6 @@
       "locator": "section: 2.2. Pseudo-Relapses",
       "sha256": "f28c6a9afc8a2a9f70424b75adc4437e8f2fd3a87ee0d0f7ec6d37b4ff745c3f",
       "source": "guidelines/PMC8780774-MS-relapse-diagnosis-treatment-fulltext.xml"
-    },
-    "question/mcq-7e829106d3fe239fb104491c/option/3@b4411640230c2f43843aeee5054ce9b67afcb2296f66e00797363b8ff1e2a078": {
-      "firstSix": "Precipitating factors for delirium in hospitalized",
-      "locator": "p. 882",
-      "sha256": "e778e3a4fab775782cd7040e3a2ea98f5f35d06eff7f0b1b3f57687502171b63",
-      "source": "Hazzard 8e"
-    },
-    "question/mcq-7e829106d3fe239fb104491c/option/3@51b2b7ee3fe2d3c9aff684dadc0b91499cd9d6deb7b8b00d570f208714535a4b": {
-      "firstSix": "Precipitating factors for delirium in hospitalized",
-      "locator": "p. 882",
-      "sha256": "e778e3a4fab775782cd7040e3a2ea98f5f35d06eff7f0b1b3f57687502171b63",
-      "source": "Hazzard 8e"
-    },
-    "question/mcq-7e829106d3fe239fb104491c/option/0@04df6a93e5a5da956d2297849524c3e67c56c8a0a8f0e12c5603de53e748c2ba": {
-      "firstSix": "Precipitating factors were identified in a",
-      "locator": "PDF p. 77",
-      "sha256": "dc993a3d3177143180cc2be42fa2803951714e7606886b62a6c749c19955991d",
-      "source": "guidelines/Institute-Palliative-Medicine-BCCPM-Manual-2022.pdf"
-    },
-    "question/mcq-7e829106d3fe239fb104491c/option/2@2de03553b836d70e6679df303ab4e6f6cd4dce19760364a42c5a2da4fec65d19": {
-      "firstSix": "Precipitating factors were identified in a",
-      "locator": "PDF p. 77",
-      "sha256": "dc993a3d3177143180cc2be42fa2803951714e7606886b62a6c749c19955991d",
-      "source": "guidelines/Institute-Palliative-Medicine-BCCPM-Manual-2022.pdf"
-    },
-    "question/mcq-7e829106d3fe239fb104491c/option/1@9040c173c65e56ef03fc8a7fffec2a8e6d188e84f25c5b2a75fdbf6b16d99f9b": {
-      "firstSix": "Precipitating factors for delirium in hospitalized",
-      "locator": "p. 882",
-      "sha256": "e778e3a4fab775782cd7040e3a2ea98f5f35d06eff7f0b1b3f57687502171b63",
-      "source": "Hazzard 8e"
-    },
-    "question/mcq-7e829106d3fe239fb104491c/opening@22b3dc5264527718b41e3c5f0b19a38d65cfa87176aa0cc77ec11101424bf058": {
-      "firstSix": "Precipitating factors for delirium in hospitalized",
-      "locator": "p. 882",
-      "sha256": "e778e3a4fab775782cd7040e3a2ea98f5f35d06eff7f0b1b3f57687502171b63",
-      "source": "Hazzard 8e"
-    },
-    "question/mcq-7e829106d3fe239fb104491c/opening@26cbb97e6b1af0662695a1774739b994ecd3fa82d7a61dc82628015a242fcfcc": {
-      "firstSix": "Five independent precipitating factors for delirium",
-      "locator": "section: RESULTS",
-      "sha256": "175db27d0f01c91995aecbe2772257f6f9e2d8c81e8f5930aa00db3362c6eb8a",
-      "source": "guidelines/PubMed-8596223-Inouye-Charpentier-1996-JAMA-precipitating-factors-abstract.txt"
-    },
-    "question/mcq-7e829106d3fe239fb104491c/trap@21299b3a314b12f6fb0627aa45cbbc763430bfec8a82bfb58bd11b914c65028e": {
-      "firstSix": "Precipitating factors were identified in a",
-      "locator": "PDF p. 77",
-      "sha256": "dc993a3d3177143180cc2be42fa2803951714e7606886b62a6c749c19955991d",
-      "source": "guidelines/Institute-Palliative-Medicine-BCCPM-Manual-2022.pdf"
     },
     "question/mcq-afc4667059de4d2f80e0eb11/option/1@36762e905dc1841544d2b6173cfeec95e0ce52feb0e435de16b59f58a384e707": {
       "firstSix": "In accordance with the restrictive strategy",
@@ -129970,24 +129766,6 @@
       "firstSix": "Offer a review in primary care",
       "sha256": "8d66ae5d1966365dc4438d1caf323bb28ca6c19d06a4ce171ed6d3b622400fbc"
     },
-    "question/mcq-d8e5f7837ad3358c5a4da4dc/option/1@b2050a1453906791fd669d9067faf38d7acb1e2b2d5af2b3c298b8e205c5b814": {
-      "source": "guidelines/NICE-NG123-2019-urinary-incontinence-prolapse-women-recommendations.html",
-      "locator": "section: 1.4.42",
-      "firstSix": "Offer a review in primary care",
-      "sha256": "8d66ae5d1966365dc4438d1caf323bb28ca6c19d06a4ce171ed6d3b622400fbc"
-    },
-    "question/mcq-d8e5f7837ad3358c5a4da4dc/option/3@442601c20d4ac620e213c9cab278781dc2e2297defb414249ea5a524f57d2af3": {
-      "source": "guidelines/NICE-NG123-2019-urinary-incontinence-prolapse-women-recommendations.html",
-      "locator": "section: 1.4.40",
-      "firstSix": "Refer women who have tried taking",
-      "sha256": "cba9992b7f7ef0fb2805c7273157954da902c9284ca226b28f882ada64bf8cdb"
-    },
-    "question/mcq-d8e5f7837ad3358c5a4da4dc/option/3@972214cb95e47b155b7ec4c8853f2bebed381d082bab9fe95dad12505438c09d": {
-      "source": "guidelines/NICE-NG123-2019-urinary-incontinence-prolapse-women-recommendations.html",
-      "locator": "section: 1.4.40",
-      "firstSix": "Refer women who have tried taking",
-      "sha256": "cba9992b7f7ef0fb2805c7273157954da902c9284ca226b28f882ada64bf8cdb"
-    },
     "question/mcq-d8e5f7837ad3358c5a4da4dc/opening@f2f49858f141dbe50077cddf344f5f13178ebd5d36b3b49c8bd747903eb1fe16": {
       "source": "guidelines/AUA-SUFU-2024-overactive-bladder-guideline-unabridged.pdf",
       "locator": "PDF p. 26",
@@ -130690,18 +130468,6 @@
       "firstSix": "Intermittent catheterization can help in the",
       "sha256": "93ad396459c24ed7a3c6654647b012a77d4906bd7d5179ea626db8826bbe3c73"
     },
-    "question/mcq-91774f31cea353009ae41738/option/0@d30eb72dd89a3b8963fe2af4999c812592b1744e2d1f8889235a0054b74612cb": {
-      "source": "Hazzard 8e",
-      "locator": "p. 712",
-      "firstSix": "Patch Oxytrol 3.9 mg qd Patch",
-      "sha256": "739f6a46b99f644686334344489cc8f8228703265f1c38b96ce590a8730dec62"
-    },
-    "question/mcq-91774f31cea353009ae41738/option/0@e3d3582df1ff0a55827cfd3b7e6d82688c5a2e2c4cd659270ea1d3b893e96ed1": {
-      "source": "guidelines/DailyMed-oxybutynin-Oxytrol-patch-2024.pdf",
-      "locator": "PDF p. 3",
-      "firstSix": "5 WARNINGS AND PRECAUTIONS 5.1 Urinary",
-      "sha256": "df6fbc563cacbd7e45199a396769e5343528bdd46bf639273288baebe21ec75f"
-    },
     "question/mcq-91774f31cea353009ae41738/option/1@7716ba63566164a83a52722c4e0cd9a72f31810f1ff5b92e0d5f10e96471bf5e": {
       "source": "guidelines/EMA-Betmiga-mirabegron-EPAR-product-information.pdf",
       "locator": "PDF p. 4",
@@ -130731,18 +130497,6 @@
       "locator": "PDF p. 4",
       "firstSix": "Severe uncontrolled hypertension defined as systolic",
       "sha256": "e99358d9391039a87ae63159198bab7a715ecf6a2311af8dd904b2e684329e9c"
-    },
-    "question/mcq-91774f31cea353009ae41738/option/2@882f7398420c2a51fa757953a5336aee3be3ef10b15f5a3d868f6755cd1acde7": {
-      "source": "guidelines/NICE-NG123-2019-urinary-incontinence-prolapse-women-recommendations.html",
-      "locator": "section: 1.4.11",
-      "firstSix": "Offer bladder training lasting for a",
-      "sha256": "3f3c73c70443495f0609cdfefbfb0a7749504cef448a4af954019a2af271b3a2"
-    },
-    "question/mcq-91774f31cea353009ae41738/option/2@69760fcab58d9b2be4cffc5719598e4eaf59c7cbea9cb3e31b215a75159dae48": {
-      "source": "guidelines/NICE-NG123-2019-urinary-incontinence-prolapse-women-recommendations.html",
-      "locator": "section: 1.4.12",
-      "firstSix": "If women do not achieve satisfactory",
-      "sha256": "e65898b0b2fa2c3aca078db5358e49b677afb713d382ad334be1ac746bb740ba"
     },
     "question/mcq-e2a9f5ace31e635c39772ebc/opening@4cc02c55c426e5b3708549f4e84248c9a135b7bebd04b07b0cd8aaf528477827": {
       "source": "guidelines/NICE-NG123-2019-urinary-incontinence-prolapse-women-recommendations.html",
@@ -131422,12 +131176,6 @@
       "firstSix": "With practice a pelvic floor muscle",
       "sha256": "8028b8a2e62f5c632ac306525e52cc685685822906656c567554cfc3cd061594"
     },
-    "question/mcq-dadaa773e1ea18be3bb9bdee/option/2@2e16df7cea9fa6922c8af2eb3de3f55d01ecc42cc61bed134d3c8f5b9fef4beb": {
-      "source": "Hazzard 8e",
-      "locator": "p. 710",
-      "firstSix": "With practice a pelvic floor muscle",
-      "sha256": "8028b8a2e62f5c632ac306525e52cc685685822906656c567554cfc3cd061594"
-    },
     "question/mcq-dadaa773e1ea18be3bb9bdee/opening@d05b16cab116cc59e546f5ab5b6178957396d78590a1acf9369c21c803fef795": {
       "source": "Hazzard 8e",
       "locator": "p. 710",
@@ -131439,12 +131187,6 @@
       "locator": "p. 710",
       "firstSix": "With practice a pelvic floor muscle",
       "sha256": "8028b8a2e62f5c632ac306525e52cc685685822906656c567554cfc3cd061594"
-    },
-    "question/mcq-dadaa773e1ea18be3bb9bdee/option/0@fa03bd3e3920713d7c8ee667f7ce16441f504ab3440730f635067621f0fbed82": {
-      "source": "Hazzard 8e",
-      "locator": "p. 711",
-      "firstSix": "Instruct the patient on techniques to",
-      "sha256": "7ea50d0cfeaeabd2ac10404f1dcf28b1c55caef942357c5e0318a3b249c746c5"
     },
     "question/mcq-96c6542f0ceaff50b3d58829/option/2@dd5ba2b91b176532034be66a5b20a3adac6512cab05ea36e9f379c0309f828a1": {
       "source": "guidelines/Canadian-Stroke-Rehabilitation-2025-part2.pdf",
@@ -150667,6 +150409,276 @@
       "locator": "section: כשהאדם יוצא מהבית באופן עצמאי",
       "firstSix": "דאגו שתמיד יהיה לכם בהישג יד",
       "sha256": "b201926f46c9b525254d02012dc58f499a96eff01102095df950b79d8aa326a9"
+    },
+    "question/mcq-58b328e4cbe6658e1392e2ee/option/3@5fc261546e6c08c246d824b6ca1fba472edd2fc9e16f2c776443b4a5c4007409": {
+      "source": "Hazzard 8e",
+      "locator": "p. 714",
+      "firstSix": "Beta-3agonists could potentially lead to elevated",
+      "sha256": "53f4e940c62c51d7b323530a253b9ff7cee18418cc00ebe0d9037af70c161f91"
+    },
+    "question/mcq-58b328e4cbe6658e1392e2ee/option/3@7909401859e0fb68861f79559181faf2102784ca5e66e220123611fca491740a": {
+      "source": "Hazzard 8e",
+      "locator": "p. 710",
+      "firstSix": "There is some evidence that these",
+      "sha256": "43fb74fc1e84fba868dc45b79c53373af8b78983a6455ff95edf7376da0d109e"
+    },
+    "question/mcq-58b328e4cbe6658e1392e2ee/option/1@2004e0fce0d455fe29e6c4c229b36dcaba163a67bf8cc4059641ac0b60a8736f": {
+      "source": "Hazzard 8e",
+      "locator": "p. 710",
+      "firstSix": "Patients are taught pelvic muscle exercises",
+      "sha256": "018e696334fa1441531cabf7fc6b1d2a91b8707d5470cef5f9662c48ec6e7003"
+    },
+    "question/mcq-58b328e4cbe6658e1392e2ee/trap@42b15cb622c3d9db1a9bb714536f86a48020d273d8c080beafe9b0a1bafcf724": {
+      "source": "Hazzard 8e",
+      "locator": "p. 710",
+      "firstSix": "There is some evidence that these",
+      "sha256": "43fb74fc1e84fba868dc45b79c53373af8b78983a6455ff95edf7376da0d109e"
+    },
+    "question/mcq-58b328e4cbe6658e1392e2ee/option/0@4b4baaef74042cd8f28572964fe9c583c23cd5cf7b8aa2e5fa894916840d62fb": {
+      "source": "Hazzard 8e",
+      "locator": "p. 713",
+      "firstSix": "generic or Cardura 1 8 mg",
+      "sha256": "5986b258fa26480086f67a65fc0e747bf069f9958969a585b063c4bcad56ef91"
+    },
+    "question/mcq-58b328e4cbe6658e1392e2ee/option/0@a79ce70a63965eeca202eca099ebbf647edd786862329bb8d58c19e41d7cc382": {
+      "source": "Hazzard 8e",
+      "locator": "p. 713",
+      "firstSix": "Duloxetine Cymbalta 30 60 mg daily",
+      "sha256": "ba1d3f110ef6f14a3aa948021dbf4ff5901ad2aea2c40299f402c79c272b1c7e"
+    },
+    "question/mcq-58b328e4cbe6658e1392e2ee/option/2@8069d88241a11a5a2c61a6b121dacb0c26806ad89e9f455ed360c7d5dc86dc01": {
+      "source": "Hazzard 8e",
+      "locator": "p. 710",
+      "firstSix": "There is some evidence that these",
+      "sha256": "43fb74fc1e84fba868dc45b79c53373af8b78983a6455ff95edf7376da0d109e"
+    },
+    "question/mcq-58b328e4cbe6658e1392e2ee/option/2@5991581f2fb669777b9fa9501d37d5c0d4b6ec3bfa34f7a0144f36c5544542d7": {
+      "source": "Hazzard 8e",
+      "locator": "p. 710",
+      "firstSix": "TABLE 47-10 EXAMPLES OF BEHAVIORAL INTERVENTIONS",
+      "sha256": "4e2a042bb6c2a66c34667550ae514b9114d8d1953e886cdac8832ebf82426593"
+    },
+    "question/mcq-58b328e4cbe6658e1392e2ee/opening@3e424640890db47f3e15aafcc4fc044ac2111857c5409217080ae42746d776d0": {
+      "source": "guidelines/PMC12478568-AGS-Beers-2023-fulltext.txt",
+      "locator": "section: TABLE 7",
+      "firstSix": "Oxybutynin has the best evidence for",
+      "sha256": "36ff8b5783e0c348fc981a09951ac000ab142f80f8cf94a8e49cd17013bb14e2"
+    },
+    "question/mcq-8e209a121eb90b127a3a3025/opening@f66ac8d6ae543ce32b70796acf038250c88c6a13918a0a56d2759c87d0ee447d": {
+      "source": "Hazzard 8e",
+      "locator": "p. 713",
+      "firstSix": "Antimuscarinic drugs may have recognizable bothersome",
+      "sha256": "d2661da1db25413e28472d6ebc9720991c2d38099503e3c51753b2b85a2de458"
+    },
+    "question/mcq-8e209a121eb90b127a3a3025/trap@d61fbb1df3edddbe2831b723d2fd0b9bc42a9b123128e0d24f18c8b18966ae98": {
+      "source": "guidelines/AUA-SUFU-2024-overactive-bladder-guideline-unabridged.pdf",
+      "locator": "PDF p. 26",
+      "firstSix": "et al.189 reported that efficacy outcomes",
+      "sha256": "546574cbc03fa6509230994b94d4e670124f87d1d750d705552ef85041f19d2c"
+    },
+    "question/mcq-8e209a121eb90b127a3a3025/option/0@eb9b1ed1080b498ec491da5ecb52e7f4af8b87ed95742663a86f82f652026c73": {
+      "source": "Hazzard 8e",
+      "locator": "p. 714",
+      "firstSix": "Beta-3agonists could potentially lead to elevated",
+      "sha256": "53f4e940c62c51d7b323530a253b9ff7cee18418cc00ebe0d9037af70c161f91"
+    },
+    "question/mcq-8e209a121eb90b127a3a3025/option/0@ae2e84a56d82ae5c163086672c80daf848980898dbb32853391e344afbff3f84": {
+      "source": "Hazzard 8e",
+      "locator": "p. 713",
+      "firstSix": "Antimuscarinic drugs may have recognizable bothersome",
+      "sha256": "d2661da1db25413e28472d6ebc9720991c2d38099503e3c51753b2b85a2de458"
+    },
+    "question/mcq-8e209a121eb90b127a3a3025/option/1@ad312af7e6a0dbe2a4a6eb12eeb3912f5edb4bfd1a4e74ae0660c3feb5d1a7f3": {
+      "source": "Hazzard 8e",
+      "locator": "p. 713",
+      "firstSix": "Antimuscarinic drugs may have recognizable bothersome",
+      "sha256": "d2661da1db25413e28472d6ebc9720991c2d38099503e3c51753b2b85a2de458"
+    },
+    "question/mcq-8e209a121eb90b127a3a3025/option/2@7f624ae49f0f600b563f3eb7f52e875ac001c9a2a20ef981810554f9b3d388fc": {
+      "source": "guidelines/AUA-SUFU-2024-overactive-bladder-guideline-unabridged.pdf",
+      "locator": "PDF p. 34",
+      "firstSix": "Clinicians should discontinue oral medications in",
+      "sha256": "d264861484c1a9ba07c79c57bc440c5d76402c56d0856de6d17897b01747d62d"
+    },
+    "question/mcq-8e209a121eb90b127a3a3025/option/2@7326309f226c9dc4adc6fbd14676acba6852e404fcca4dd6025628df9e6047bc": {
+      "source": "guidelines/AUA-SUFU-2024-overactive-bladder-guideline-unabridged.pdf",
+      "locator": "PDF p. 26",
+      "firstSix": "et al.189 reported that efficacy outcomes",
+      "sha256": "546574cbc03fa6509230994b94d4e670124f87d1d750d705552ef85041f19d2c"
+    },
+    "question/mcq-8e209a121eb90b127a3a3025/option/3@a7c40fd029fa0c0e0a817cc855923e148c0d2d9d51262362c8ad766bf810b38f": {
+      "source": "Hazzard 8e",
+      "locator": "p. 714",
+      "firstSix": "Bladder relaxants may also be used",
+      "sha256": "5bf6585d9a331b8e0506b07f5f273e788f21d54a38369944133a973dbb6a935e"
+    },
+    "question/mcq-8e209a121eb90b127a3a3025/option/3@0f90c5fb1e54d76288fd57f77843098806371459a05074b67851e03d2a15e9eb": {
+      "source": "Hazzard 8e",
+      "locator": "p. 713",
+      "firstSix": "Antimuscarinic drugs may have recognizable bothersome",
+      "sha256": "d2661da1db25413e28472d6ebc9720991c2d38099503e3c51753b2b85a2de458"
+    },
+    "question/mcq-7e829106d3fe239fb104491c/trap@b319558cf5d0c02c5716597de64bd5cce63bc26fa7a18c96b13b8c4b2f456687": {
+      "source": "guidelines/Institute-Palliative-Medicine-BCCPM-Manual-2022.pdf",
+      "locator": "PDF p. 77",
+      "firstSix": "Precipitating factors were identified in a",
+      "sha256": "dc993a3d3177143180cc2be42fa2803951714e7606886b62a6c749c19955991d"
+    },
+    "question/mcq-7e829106d3fe239fb104491c/option/0@2caecb89309ba0c02956ce29d6b44e48fafeccaff18fcd940f6737399a13d8a6": {
+      "source": "guidelines/PMC6135993-2018-hypoalbuminemia-clinical-strata.xml",
+      "locator": "section: Serum albumin and incidence of hypoalbuminemia",
+      "firstSix": "The distribution of patients presenting with",
+      "sha256": "ee5c5306af9ee3142a8deabcb52e16e2b908db674d3e294a4615db4ab5d06fc2"
+    },
+    "question/mcq-7e829106d3fe239fb104491c/option/0@80adf05031d115e127c7563435993c3242bf5ffb6f713dd31a8d6c92e64375e2": {
+      "source": "guidelines/Institute-Palliative-Medicine-BCCPM-Manual-2022.pdf",
+      "locator": "PDF p. 77",
+      "firstSix": "Precipitating factors were identified in a",
+      "sha256": "dc993a3d3177143180cc2be42fa2803951714e7606886b62a6c749c19955991d"
+    },
+    "question/mcq-7e829106d3fe239fb104491c/option/1@70e0c7bbc5f3b38ee5122f3c41b4a55a094ab818b4e0c135c322d364ee1d1c8a": {
+      "source": "guidelines/PubMed-8596223-Inouye-Charpentier-1996-JAMA-precipitating-factors-abstract.txt",
+      "locator": "section: RESULTS",
+      "firstSix": "Five independent precipitating factors for delirium",
+      "sha256": "175db27d0f01c91995aecbe2772257f6f9e2d8c81e8f5930aa00db3362c6eb8a"
+    },
+    "question/mcq-7e829106d3fe239fb104491c/option/1@4c4ec6d9340766863e5ef9addb1797f0ec034da472babb3c2e8f7ca112be3579": {
+      "source": "guidelines/PubMed-8596223-Inouye-Charpentier-1996-JAMA-precipitating-factors-abstract.txt",
+      "locator": "section: RESULTS",
+      "firstSix": "Five independent precipitating factors for delirium",
+      "sha256": "175db27d0f01c91995aecbe2772257f6f9e2d8c81e8f5930aa00db3362c6eb8a"
+    },
+    "question/mcq-7e829106d3fe239fb104491c/option/3@990154aa9d9646d79f2259c35379eb8aa4330d7f576e762cf34ebc8d8d270645": {
+      "source": "Hazzard 8e",
+      "locator": "p. 882",
+      "firstSix": "Precipitating factors for delirium in hospitalized",
+      "sha256": "e778e3a4fab775782cd7040e3a2ea98f5f35d06eff7f0b1b3f57687502171b63"
+    },
+    "question/mcq-7e829106d3fe239fb104491c/option/3@45647be046b9bece6f96f79dffbe1954002f17ff42aedb40185e50bb90ec5e14": {
+      "source": "Hazzard 8e",
+      "locator": "p. 882",
+      "firstSix": "Precipitating factors for delirium in hospitalized",
+      "sha256": "e778e3a4fab775782cd7040e3a2ea98f5f35d06eff7f0b1b3f57687502171b63"
+    },
+    "question/mcq-7e829106d3fe239fb104491c/opening@d91ff096ac1eea8dccf92d038f3f6da3dc4f7a3ad11a4ce9ede82a5e2749798d": {
+      "source": "guidelines/Institute-Palliative-Medicine-BCCPM-Manual-2022.pdf",
+      "locator": "PDF p. 77",
+      "firstSix": "Precipitating factors were identified in a",
+      "sha256": "dc993a3d3177143180cc2be42fa2803951714e7606886b62a6c749c19955991d"
+    },
+    "question/mcq-7e829106d3fe239fb104491c/option/2@8c11787ecfd276ae3d98d058ceba568ff1fd425b1642e747fed8c148cb27e23e": {
+      "source": "Hazzard 8e",
+      "locator": "p. 882",
+      "firstSix": "Precipitating factors for delirium in hospitalized",
+      "sha256": "e778e3a4fab775782cd7040e3a2ea98f5f35d06eff7f0b1b3f57687502171b63"
+    },
+    "question/mcq-63b5261b256797d5f7e138f9/option/2@2d90495caa25bfc0a2d05b3da039a12018133acaaa31efb96530e5a39f111596": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1364",
+      "firstSix": "Absent cutaneous-anal reflex gentle scratching of",
+      "sha256": "419fbbaab714d3e195e10f6fde38aa6f406acda3bda8170ead147ef53d97c3d9"
+    },
+    "question/mcq-63b5261b256797d5f7e138f9/option/2@e07146e8442adc78c47c294edba9233002aae6166246929318397f0c33a6bfaf": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1364",
+      "firstSix": "Absent cutaneous-anal reflex gentle scratching of",
+      "sha256": "419fbbaab714d3e195e10f6fde38aa6f406acda3bda8170ead147ef53d97c3d9"
+    },
+    "question/mcq-63b5261b256797d5f7e138f9/opening@506b71952a0ee5d6404042e05b611e07a7290518ca99508867c92100757cdf72": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1357",
+      "firstSix": "Anorectal Dysfunction in Older Persons The",
+      "sha256": "6aeb8b20a25b7823201f60d3f45ecbfe42fe1a219b15e80f409615bbb1d3541c"
+    },
+    "question/mcq-63b5261b256797d5f7e138f9/option/3@3c5c65c77e8141b5289d397a96652b12136fea9dd029c565a51ff34c13f68d9b": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1364",
+      "firstSix": "Anal sphincter weakness should prompt 1",
+      "sha256": "715ca9b25e04c76063af07ab9873ecbeaed469391174dd0b26b6ee0bf9cf5f3c"
+    },
+    "question/mcq-63b5261b256797d5f7e138f9/option/3@9e984cb5bb26323cc54762438299892cb51554c1504f8639032957fd5e299200": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1357",
+      "firstSix": "Rectal sensation does not alter with",
+      "sha256": "a066b5a75caa2afa24b19e5e79e13585c9590c53abc9a341bdc5e3dc80eb6f0e"
+    },
+    "question/mcq-63b5261b256797d5f7e138f9/trap@6293a8241f1de7463469dbcc433189e163b96327495c57cf1c9a2529ca1707d0": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1357",
+      "firstSix": "Rectal sensation does not alter with",
+      "sha256": "a066b5a75caa2afa24b19e5e79e13585c9590c53abc9a341bdc5e3dc80eb6f0e"
+    },
+    "question/mcq-63b5261b256797d5f7e138f9/option/1@0c9e1c5ad10cb81f088ebe094da93ec4928a740569cce8426f42b41c5be18180": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1364",
+      "firstSix": "Retained stool in rectal impaction does",
+      "sha256": "f549d848205e489315f6ab8f3dc6ff4c2600524aa684e9194785592aba002344"
+    },
+    "question/mcq-63b5261b256797d5f7e138f9/option/1@4c382f6ed0b9fe4a1f44ecbd0b6dee9d546719c0a9dfaf7e3bf210272e39216f": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1364",
+      "firstSix": "A dilated rectum with diminished sensation",
+      "sha256": "9607c4374efd56a1954ec9961aa5683968b7653b3e3387dee7cd11d665e4820d"
+    },
+    "question/mcq-63b5261b256797d5f7e138f9/option/0@e5fa641fabf1769a8187c07968e68f676540c42efe2edab818a994ad514ba049": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1364",
+      "firstSix": "A dilated rectum with diminished sensation",
+      "sha256": "9607c4374efd56a1954ec9961aa5683968b7653b3e3387dee7cd11d665e4820d"
+    },
+    "question/mcq-d8e5f7837ad3358c5a4da4dc/option/3@b2050a1453906791fd669d9067faf38d7acb1e2b2d5af2b3c298b8e205c5b814": {
+      "source": "guidelines/NICE-NG123-2019-urinary-incontinence-prolapse-women-recommendations.html",
+      "locator": "section: 1.4.42",
+      "firstSix": "Offer a review in primary care",
+      "sha256": "8d66ae5d1966365dc4438d1caf323bb28ca6c19d06a4ce171ed6d3b622400fbc"
+    },
+    "question/mcq-d8e5f7837ad3358c5a4da4dc/option/1@442601c20d4ac620e213c9cab278781dc2e2297defb414249ea5a524f57d2af3": {
+      "source": "guidelines/NICE-NG123-2019-urinary-incontinence-prolapse-women-recommendations.html",
+      "locator": "section: 1.4.40",
+      "firstSix": "Refer women who have tried taking",
+      "sha256": "cba9992b7f7ef0fb2805c7273157954da902c9284ca226b28f882ada64bf8cdb"
+    },
+    "question/mcq-d8e5f7837ad3358c5a4da4dc/option/1@972214cb95e47b155b7ec4c8853f2bebed381d082bab9fe95dad12505438c09d": {
+      "source": "guidelines/NICE-NG123-2019-urinary-incontinence-prolapse-women-recommendations.html",
+      "locator": "section: 1.4.40",
+      "firstSix": "Refer women who have tried taking",
+      "sha256": "cba9992b7f7ef0fb2805c7273157954da902c9284ca226b28f882ada64bf8cdb"
+    },
+    "question/mcq-dadaa773e1ea18be3bb9bdee/option/0@2e16df7cea9fa6922c8af2eb3de3f55d01ecc42cc61bed134d3c8f5b9fef4beb": {
+      "source": "Hazzard 8e",
+      "locator": "p. 710",
+      "firstSix": "With practice a pelvic floor muscle",
+      "sha256": "8028b8a2e62f5c632ac306525e52cc685685822906656c567554cfc3cd061594"
+    },
+    "question/mcq-dadaa773e1ea18be3bb9bdee/option/2@fa03bd3e3920713d7c8ee667f7ce16441f504ab3440730f635067621f0fbed82": {
+      "source": "Hazzard 8e",
+      "locator": "p. 711",
+      "firstSix": "Instruct the patient on techniques to",
+      "sha256": "7ea50d0cfeaeabd2ac10404f1dcf28b1c55caef942357c5e0318a3b249c746c5"
+    },
+    "question/mcq-91774f31cea353009ae41738/option/2@d30eb72dd89a3b8963fe2af4999c812592b1744e2d1f8889235a0054b74612cb": {
+      "source": "Hazzard 8e",
+      "locator": "p. 712",
+      "firstSix": "Patch Oxytrol 3.9 mg qd Patch",
+      "sha256": "739f6a46b99f644686334344489cc8f8228703265f1c38b96ce590a8730dec62"
+    },
+    "question/mcq-91774f31cea353009ae41738/option/2@e3d3582df1ff0a55827cfd3b7e6d82688c5a2e2c4cd659270ea1d3b893e96ed1": {
+      "source": "guidelines/DailyMed-oxybutynin-Oxytrol-patch-2024.pdf",
+      "locator": "PDF p. 3",
+      "firstSix": "5 WARNINGS AND PRECAUTIONS 5.1 Urinary",
+      "sha256": "df6fbc563cacbd7e45199a396769e5343528bdd46bf639273288baebe21ec75f"
+    },
+    "question/mcq-91774f31cea353009ae41738/option/0@882f7398420c2a51fa757953a5336aee3be3ef10b15f5a3d868f6755cd1acde7": {
+      "source": "guidelines/NICE-NG123-2019-urinary-incontinence-prolapse-women-recommendations.html",
+      "locator": "section: 1.4.11",
+      "firstSix": "Offer bladder training lasting for a",
+      "sha256": "3f3c73c70443495f0609cdfefbfb0a7749504cef448a4af954019a2af271b3a2"
+    },
+    "question/mcq-91774f31cea353009ae41738/option/0@69760fcab58d9b2be4cffc5719598e4eaf59c7cbea9cb3e31b215a75159dae48": {
+      "source": "guidelines/NICE-NG123-2019-urinary-incontinence-prolapse-women-recommendations.html",
+      "locator": "section: 1.4.12",
+      "firstSix": "If women do not achieve satisfactory",
+      "sha256": "e65898b0b2fa2c3aca078db5358e49b677afb713d382ad334be1ac746bb740ba"
     }
   },
   "corrections": {
@@ -152151,8 +152163,8 @@
       "change": "073d171a042d56dbf4013899e6838527ebb806b0f3792034c8fa1b08bf83c7bc"
     },
     "question/mcq-7e829106d3fe239fb104491c": {
-      "issue": "agy-live-delirium-rehab-mcq-7e829106d3fe239fb104491c",
-      "change": "cd6de51d9404862268e1aebfdf3781777b75b0bf2a6a2f521b1c7d00193c1250"
+      "issue": "v811-live-review-mcq-7e829106d3fe239fb104491c",
+      "change": "5196c0b8d0f2362b2a1374138b3f7bdb4960f92cb8e8c1044335a065bfd9a228"
     },
     "question/mcq-7ff91cbaabdeca004df817ed": {
       "issue": "rewrite-1/memantine-mild-stage-recall",
@@ -159307,8 +159319,8 @@
       "issue": "depth-w14#26"
     },
     "question/mcq-91774f31cea353009ae41738": {
-      "issue": "review-B7-mcq-91774f31cea353009ae41738",
-      "change": "60465188a19cc2c14f982aa6636fa6db1bf4778b3c6dbe71f3f2c26e22a6d612"
+      "issue": "v811-key-balance-mcq-91774f31cea353009ae41738",
+      "change": "5a49ac48173f6229f6f0aa317c041cbc745c1b1ab03a1976c72fe87c0effe303"
     },
     "question/mcq-97a3c8e68cd7ff9065a45ca4": {
       "issue": "rewrite-19/distal-impaction",
@@ -159343,8 +159355,8 @@
       "issue": "depth-w14#4"
     },
     "question/mcq-d8e5f7837ad3358c5a4da4dc": {
-      "issue": "review-B7-mcq-d8e5f7837ad3358c5a4da4dc",
-      "change": "6c67f51c7ba22c5ffd9b7d2ecbe71cccecc17700b3730113f11fbf6632cccd67"
+      "issue": "v811-key-balance-mcq-d8e5f7837ad3358c5a4da4dc",
+      "change": "2525d430f7068576381905f849ead5c49407a66bf7f1ac46152e6a295b9794f8"
     },
     "question/mcq-dc8106f603658454fb8dba52": {
       "issue": "rewrite-20/exercise-limited-by-pain",
@@ -162047,8 +162059,8 @@
       "change": "689c4330c493da2cdeef76a4f53e3b0b2d6a6d6d9339d12d792e9653adcaaca3"
     },
     "question/mcq-dadaa773e1ea18be3bb9bdee": {
-      "issue": "review-B7-mcq-dadaa773e1ea18be3bb9bdee",
-      "change": "d1e146c00391c90502abe9b34eae5e59901e2b8f484012340264eda5124485a5"
+      "issue": "v811-key-balance-mcq-dadaa773e1ea18be3bb9bdee",
+      "change": "611b9ebc50273ca29067e2fe1c669667c856d73456b56151f94d1ace764bd06f"
     },
     "question/mcq-1b0192a332196e360df7c59d": {
       "issue": "cover-12/clinical-decision-mcq-1b0192a332196e360df7c59d",
@@ -162443,8 +162455,8 @@
       "change": "a4199075847bd1d346cbd65b4fb03991b3127e5f3fa9b03ae77334e2b87aba46"
     },
     "question/mcq-63b5261b256797d5f7e138f9": {
-      "issue": "coordinator-final-B-mcq-63b5261b256797d5f7e138f9",
-      "change": "51491f8898264ebe73d5b5302638472af03d385d3877b546f4e0e6c3fc298961"
+      "issue": "v811-live-review-mcq-63b5261b256797d5f7e138f9",
+      "change": "7b230931c2bee2c1d760c4efce9ee9b7b247ea6396b6304b94a59670d82826af"
     },
     "question/mcq-413d3e0dbdfd7b412154d731": {
       "issue": "coordinator-final-B-mcq-413d3e0dbdfd7b412154d731",
@@ -162479,8 +162491,8 @@
       "change": "9cfc3b7e09697104584eec0dfe8c9881d0c5425031621b7f96b9e8c407072ede"
     },
     "question/mcq-58b328e4cbe6658e1392e2ee": {
-      "issue": "coordinator-final-B-mcq-58b328e4cbe6658e1392e2ee",
-      "change": "e3c578ed500cd995079fd25bc649082d3b750de29fbcc6060efa23df65139d3d"
+      "issue": "v811-live-review-mcq-58b328e4cbe6658e1392e2ee",
+      "change": "e1d4089a03dec32caf75787996cb6c3f01996ea988954f489d0747c2c130fda4"
     },
     "question/mcq-4e7209fa700b6bc5585ce9c3": {
       "issue": "coordinator-final-B-mcq-4e7209fa700b6bc5585ce9c3",
@@ -163705,6 +163717,10 @@
     "question/mcq-fab7116e5c448b82605061d6": {
       "issue": "coord-agy809-A/19",
       "change": "24a346ef73c75a26c89de3be7ac687d61aed06ae30ca285435837d109d917db4"
+    },
+    "question/mcq-8e209a121eb90b127a3a3025": {
+      "issue": "v811-live-review-mcq-8e209a121eb90b127a3a3025",
+      "change": "dfc4350326ed7bd6457f54adc7bb9a18aa47c32b52c3bdc4bff5b065be383aed"
     }
   }
 }
