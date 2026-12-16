@@ -628,22 +628,50 @@ function sizeStudyCitations(block,inNested,skip){
   }
   const ranges=[];
   for(const m of full.matchAll(citationAsides)){
-    if(isCitationAside(m[0]))ranges.push([m.index,m.index+m[0].length]);
+    if(isCitationAside(m[0]))ranges.push([m.index,m.index+m[0].length,m[0]]);
   }
   for(const m of full.matchAll(sourceInText)){
-    if(!ranges.some(([a,b])=>a<=m.index&&m.index<b))ranges.push([m.index,m.index+m[0].length]);
+    if(!ranges.some(([a,b])=>a<=m.index&&m.index<b))ranges.push([m.index,m.index+m[0].length,m[0]]);
   }
+  wrapCiteRanges(segments,ranges,{label:true});
+}
+// Each text piece of a matched range gets its own citation-size span, so a range across highlight or unit spans keeps them.
+// label: every piece of a split range names the whole range, so it is listed once as a source.
+function wrapCiteRanges(segments,ranges,{label,hide}={}){
   if(!ranges.length)return;
   ranges.sort((a,b)=>b[0]-a[0]);
   for(const {node,offset} of segments){
-    for(const [start,end] of ranges){
+    for(const [start,end,text] of ranges){
       const a=Math.max(0,start-offset),b=Math.min(node.length,end-offset);
       if(a>=b)continue;
       if(b<node.length)node.splitText(b);
       const part=a?node.splitText(a):node;
-      const span=document.createElement('span');span.className='study-source-cite';part.before(span);span.append(part);
+      const span=document.createElement('span');
+      if(hide){span.hidden=true;span.dataset.printMark='';}
+      else{span.className='study-source-cite';if(label&&text!==part.data)span.setAttribute('aria-label',text.replace(/^[([]\s*(.*?)\s*[)\]]$/su,'$1'));}
+      part.before(span);span.append(part);
     }
   }
+}
+// A bare printed-page mark ("[p. 1210]") still on the page after anchors become page markers, in prose, a table, a bold
+// run, a Trap or self-check box or after "Harrison", is a page reference like "(p. 1210)": it takes the citation size and
+// moves to the Sources fold with the other cites. In the book itself it is a print mark without its anchor, so it is
+// hidden. Display only; the text and its units stay as they are.
+const bareMark=/\[\s*pp?\.\s*\d+(?:\s*[–—−-]\s*\d+)?\s*\]/gu;
+function sizePageMarks(root,{book=false}={}){
+  if(!root)return;
+  const walker=proseWalker(root),segments=[];
+  let full='',owner=null;
+  while(walker.nextNode()){
+    const node=walker.currentNode,parent=node.parentElement;
+    const block=parent.closest('p,li,td,th,dd,dt,blockquote,figcaption,summary,h1,h2,h3,h4,h5,h6,div,section,details');
+    if(block!==owner){full+='\u0000';owner=block;}
+    if(parent.closest('a,.study-source-cite,.inline-cite-group,.reading-source-former')){full+='\u0000';continue;}
+    segments.push({node,offset:full.length});full+=node.data;
+  }
+  // "Harrison [p. 2565]" lists as Harrison's page, never as a bare page that reads like the book's own.
+  const named=m=>/\bHarrison(?:['’]s)?(?:\s+22e)?[,:]?\s*$/.test(full.slice(Math.max(0,m.index-30),m.index))?'Harrison '+m[0]:m[0];
+  wrapCiteRanges(segments,[...full.matchAll(bareMark)].map(m=>[m.index,m.index+m[0].length,named(m)]),{label:true,hide:book});
 }
 function wrapInlineCitations(root,opts={}){
   if(!root)return;
@@ -885,6 +913,6 @@ function decorateBlocks(root){
   }
   markTraps(root);
 }
-  return {nonProseSelector,isProseNode,isProseRange,proseWalker,formatHebrewReferences,formatSourceItem,tidyBrackets,isolateMixedText,renderMarkdown,prepareMarkdown,smoothPageMarkers,searchText,searchBlocks,textKey,applyLayout,formatReadEndMatter,placeOpeningPage,presentChapter,headingLabel,wrapInlineCitations,isCitationAside,withoutCitationAsides,PAGE_LIST,
+  return {nonProseSelector,isProseNode,isProseRange,proseWalker,formatHebrewReferences,formatSourceItem,tidyBrackets,isolateMixedText,renderMarkdown,prepareMarkdown,smoothPageMarkers,searchText,searchBlocks,textKey,applyLayout,formatReadEndMatter,placeOpeningPage,presentChapter,headingLabel,wrapInlineCitations,sizePageMarks,isCitationAside,withoutCitationAsides,PAGE_LIST,
     BLOCK_LABEL,PRACTICE_LABEL,blockLead,textDir,disclosure,practiceFold,sourceText,foldPractice,decorateBlocks};
 })();

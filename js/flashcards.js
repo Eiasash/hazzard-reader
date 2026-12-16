@@ -307,8 +307,11 @@ window.HazzardFlashcards = (() => {
     } else {
       if(daily&&dailyState().done){HazzardRouter.go('?chapter=bank&review=1&today=1',{replace:true});return;}
       const inScope=catalog.filter(item=>session.scope==='all'||item.chapter===session.scope);
-      const emptyDue=!daily&&!session.ids.length&&session.order==='due';
-      const unseen=emptyDue?inScope.filter(item=>!records[item.id]).slice(0,10).map(item=>item.id):[];
+      // A due deck with nothing left due today, whether it opened empty or was just finished.
+      const today=HazzardReview.day(),graded=inScope.map(item=>records[item.id]).filter(r=>r&&!r.removed);
+      const noneDue=!daily&&session.order==='due'&&!graded.some(r=>dueDay(r,today)<=today);
+      const unseen=noneDue?inScope.filter(item=>!records[item.id]).slice(0,10).map(item=>item.id):[];
+      const nextDue=noneDue?graded.map(r=>dueDay(r,today)).filter(day=>day>today).sort()[0]:'';
       const again=session.ids.filter(id=>records[id]?.grade==='again'),know=session.ids.filter(id=>records[id]?.grade==='know').length;
       element('flashcardCount').textContent = modeLabel + chapterName(session.scope);
       const choose=(label,order,ids)=>({label,attrs:'data-flash-next="'+order+'"',order,ids});
@@ -317,10 +320,13 @@ window.HazzardFlashcards = (() => {
       const steps=daily?[]:[
         unseen.length?choose('Learn '+unseen.length+(unseen.length===1?' new card':' new cards'),'new',unseen):null,
         again.length?choose('Repeat cards marked Again ('+again.length+')',session.order,again):null,
+        noneDue&&inScope.length?choose('All cards','all'):null,
         origin()||(/^(?:\d+|law)$/.test(base)?back('the chapter','?chapter='+base+'s'):practice()),
         session.ids.length?choose('Repeat this deck',session.order,session.ids):null];
+      const dueLabel=nextDue===HazzardReview.plus(today,1)?'tomorrow':nextDue.slice(8,10)+'.'+nextDue.slice(5,7)+'.'+nextDue.slice(0,4);
       const root=HazzardSetComplete.mount(completion,{title:daily?'Memory hook':session.ids.length?'Deck complete':session.order==='due'?'No flashcards due today':'No flashcards in this selection',
-        score:!daily&&session.ids.length?know+' known · '+again.length+' to practice again':'',steps});
+        score:!daily&&session.ids.length?know+' known · '+again.length+' to practice again':'',
+        notes:nextDue?'<p class="meta">Next cards due: '+dueLabel+'.</p>':'',steps});
       for(const button of root.querySelectorAll('[data-flash-next]'))button.onclick=()=>{
         const step=steps.find(step=>step?.label===button.textContent);restart(step.order,step.ids);
       };
