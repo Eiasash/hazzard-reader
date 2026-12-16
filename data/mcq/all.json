@@ -247627,20 +247627,20 @@
     "id": "mcq-07e47cfa5ea92afee35500ce",
     "sourceIndex": 4662,
     "kind": "practice",
-    "q": "An 82-year-old with dementia develops fluctuating inattention during pneumonia. Restlessness and wandering occurred 30 hours ago. Over the last 24 hours she has remained alert but speaks less and moves slowly, without overactivity. Which subtype fits the 11-item delirium motor scale?",
+    "q": "An 82-year-old woman with dementia has pneumonia. Since yesterday she has been withdrawn and lethargic, with attention that comes and goes. She has had no agitation or hallucinations. What best explains this change?",
     "o": [
       "Hypoactive delirium",
-      "Mixed motor delirium",
-      "Hyperactive delirium",
-      "No motor subtype"
+      "Mixed-type delirium",
+      "Depressive disorder",
+      "Apathy of dementia"
     ],
     "c": 0,
     "accepted": [
       0
     ],
     "t": "Hazzard",
-    "explanation": "**Motor classification uses the preceding 24 hours. Reduced speech output and slower actions meet the two-feature threshold for the hypoactive subtype.**\n\n**A. Hypoactive delirium.** Reduced speech and slow actions count separately, so the threshold is met despite preserved alertness.\n**B. Mixed motor delirium.** A mixed pattern needs both hyperactive and hypoactive features in the rating period. The restless wandering occurred 30 hours ago.\n**C. Hyperactive delirium.** Restlessness and wandering would satisfy the hyperactive threshold together. Neither occurred in the last 24 hours.\n**D. No motor subtype.** This category applies when neither subtype is present. Her two current findings suffice without drowsiness.\n\nTrap: Mixed motor delirium would combine observations from different days, but the rating window covers only the most recent 24 hours.\n\nReference · Hazzard 8e, ch. 60, pp. 922–923 and Kim et al., Psychiatry Investig 2018, PMC5795032, Methods, Korean Delirium Motor Subtype Scale.",
-    "ref": "Hazzard 8e, ch. 60, pp. 922–923 and Kim et al., Psychiatry Investig 2018, PMC5795032, Methods, Korean Delirium Motor Subtype Scale",
+    "explanation": "**Acute, fluctuating inattention during an infection indicates delirium; lethargy and withdrawal without agitation make it the hypoactive form.**\n\n**A. Hypoactive delirium.** Her change began over a day, her attention fluctuates and pneumonia is a possible cause. Lethargy and withdrawal are typical features of this form.\n**B. Mixed-type delirium.** This requires features of both the quiet and the overactive forms. It would fit if she also had agitation or psychosis during this episode.\n**C. Depressive disorder.** Depression in dementia is more likely to present with agitation, irritability and anxiety. It would fit better with such symptoms or sleep disturbance while her attention stayed stable.\n**D. Apathy of dementia.** Apathy is common in dementia, but it does not account for an abrupt, fluctuating loss of attention. It would fit a loss of interest without that acute change.\n\nTrap: Apathy of dementia is tempting in a quiet patient with known dementia, but a sudden change with fluctuating attention calls for ruling out delirium first.\n\nReference · Hazzard 8e, ch. 60, pp. 922–923.",
+    "ref": "Hazzard 8e, ch. 60, pp. 922–923",
     "images": [],
     "topic": 6,
     "law": false,
@@ -247654,34 +247654,34 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Hypoactive delirium.** Reduced speech and slow actions count separately, so the threshold is met despite preserved alertness."
+          "body": ". Hypoactive delirium.** Her change began over a day, her attention fluctuates and pneumonia is a possible cause. Lethargy and withdrawal are typical features of this form."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Mixed motor delirium.** A mixed pattern needs both hyperactive and hypoactive features in the rating period. The restless wandering occurred 30 hours ago."
+          "body": ". Mixed-type delirium.** This requires features of both the quiet and the overactive forms. It would fit if she also had agitation or psychosis during this episode."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Hyperactive delirium.** Restlessness and wandering would satisfy the hyperactive threshold together. Neither occurred in the last 24 hours."
+          "body": ". Depressive disorder.** Depression in dementia is more likely to present with agitation, irritability and anxiety. It would fit better with such symptoms or sleep disturbance while her attention stayed stable."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". No motor subtype.** This category applies when neither subtype is present. Her two current findings suffice without drowsiness."
+          "body": ". Apathy of dementia.** Apathy is common in dementia, but it does not account for an abrupt, fluctuating loss of attention. It would fit a loss of interest without that acute change."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Motor classification uses the preceding 24 hours. Reduced speech output and slower actions meet the two-feature threshold for the hypoactive subtype.**\n"
+        "text": "**Acute, fluctuating inattention during an infection indicates delirium; lethargy and withdrawal without agitation make it the hypoactive form.**\n"
       },
       {
         "options": [
@@ -247704,43 +247704,41 @@
         ]
       },
       {
-        "text": "\nTrap: Mixed motor delirium would combine observations from different days, but the rating window covers only the most recent 24 hours.\n\nReference · Hazzard 8e, ch. 60, pp. 922–923 and Kim et al., Psychiatry Investig 2018, PMC5795032, Methods, Korean Delirium Motor Subtype Scale."
+        "text": "\nTrap: Apathy of dementia is tempting in a quiet patient with known dementia, but a sudden change with fluctuating attention calls for ruling out delirium first.\n\nReference · Hazzard 8e, ch. 60, pp. 922–923."
       }
     ],
     "sourceChecked": {
-      "release": "practice-rewrite-4",
-      "route": "practice-rewrite",
+      "release": "drill-v834",
+      "route": "unpark",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 60",
-      "locator": "Hazzard 8e, ch. 60, pp. 922–923 and Kim et al., Psychiatry Investig 2018, PMC5795032, Methods, Korean Delirium Motor Subtype Scale",
+      "locator": "Hazzard 8e, ch. 60, pp. 922–923",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-15T21:58:22+00:00"
+      "changedAt": "2026-12-16T21:56:23+00:00"
     },
     "content_changed": true,
     "topics": [
       49,
       5
-    ],
-    "retired": true,
-    "retiredReason": "Parked 16.12.2026 by Eias: not yet re-checked under the raised question standard; returns once rewritten."
+    ]
   },
   {
     "id": "mcq-a3cf84964cfc7f4f08f0426f",
     "sourceIndex": 4663,
     "kind": "practice",
-    "q": "An 80-year-old with Alzheimer dementia and unreliable self-report has irritability and early waking. Her husband's account helps complete a 19-item depression assessment. Two symptoms are severe, five intermittent and the rest absent. At follow-up three intermittent symptoms are now severe. Which interpretation fits?",
+    "q": "An 81-year-old woman with Alzheimer dementia has been restless for a month, falls asleep late and repeatedly asks her daughter for reassurance. She now calls herself a failure who deserves punishment. Which syndrome best explains this change?",
     "o": [
-      "Both screens suggest depression",
-      "Both totals remain below threshold",
-      "Reliable self-report is required",
-      "The second screen becomes positive"
+      "Generalized anxiety disorder",
+      "Posttraumatic stress disorder",
+      "Delusional psychotic disorder",
+      "Major depressive disorder"
     ],
     "c": 3,
     "accepted": [
       3
     ],
     "t": "Hazzard",
-    "explanation": "**The Cornell score crosses the threshold at follow-up. A total above 11 suggests probable depression.**\n\n**A. Both screens suggest depression.** Two severe findings and five intermittent findings give an initial score of 9, below the cutoff.\n**B. Both totals remain below threshold.** Counting severe symptoms alone misses the point for each intermittent symptom, leaving the follow-up total artificially low.\n**C. Reliable self-report is required.** The 19-item instrument can be completed with care partner information even when a patient cannot answer reliably.\n**D. The second screen becomes positive.** Five severe findings earn 10 points and two intermittent findings add 2. The new total exceeds 11.\n\nTrap: Probable depression at both assessments would overstate the initial severity because intermittent findings earn just 1 point each.\n\nReference · Hazzard 8e, ch. 60, pp. 921, 923, Table 60-1 and Atri et al., Alzheimers Dement, PMC11772712, History of mood and behavioral symptoms, Depression instruments.",
-    "ref": "Hazzard 8e, ch. 60, pp. 921, 923, Table 60-1 and Atri et al., Alzheimers Dement, PMC11772712, History of mood and behavioral symptoms, Depression instruments",
+    "explanation": "**In dementia, depression often presents with agitation and anxiety. Her new view of herself as a failure who deserves punishment points to major depressive disorder.**\n\n**A. Generalized anxiety disorder.** Reassurance seeking suggests anxiety, but it often accompanies depression and does not account for her self-condemnation. It would fit if she instead worried about planned events and felt tense and unable to relax.\n**B. Posttraumatic stress disorder.** No trauma or re-experiencing is described. It would fit if her agitation came in episodes of reliving a painful past event.\n**C. Delusional psychotic disorder.** A negative judgment about herself is listed among depressive symptoms. This choice would fit a fixed false belief, such as that her family planned to abandon her.\n**D. Major depressive disorder.** Negative thoughts about herself, together with a change in sleep, are features of depression. In dementia, restlessness and anxious behavior can be part of the same picture.\n\nTrap: Generalized anxiety disorder is tempting because of the repeated requests for reassurance, but her feelings of failure and deserved punishment point to depression.\n\nReference · Hazzard 8e, ch. 60, pp. 921, 923, Table 60-1.",
+    "ref": "Hazzard 8e, ch. 60, pp. 921, 923, Table 60-1",
     "images": [],
     "topic": 6,
     "law": false,
@@ -247750,46 +247748,46 @@
     "source": "drill",
     "drillNumber": 3,
     "sourceChecked": {
-      "release": "practice-rewrite-4",
-      "route": "practice-rewrite",
+      "release": "drill-v834",
+      "route": "unpark",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 60",
-      "locator": "Hazzard 8e, ch. 60, pp. 921, 923, Table 60-1 and Atri et al., Alzheimers Dement, PMC11772712, History of mood and behavioral symptoms, Depression instruments",
+      "locator": "Hazzard 8e, ch. 60, pp. 921, 923, Table 60-1",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-15T21:58:22+00:00"
+      "changedAt": "2026-12-16T21:56:23+00:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Both screens suggest depression.** Two severe findings and five intermittent findings give an initial score of 9, below the cutoff."
+          "body": ". Generalized anxiety disorder.** Reassurance seeking suggests anxiety, but it often accompanies depression and does not account for her self-condemnation. It would fit if she instead worried about planned events and felt tense and unable to relax."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Both totals remain below threshold.** Counting severe symptoms alone misses the point for each intermittent symptom, leaving the follow-up total artificially low."
+          "body": ". Posttraumatic stress disorder.** No trauma or re-experiencing is described. It would fit if her agitation came in episodes of reliving a painful past event."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Reliable self-report is required.** The 19-item instrument can be completed with care partner information even when a patient cannot answer reliably."
+          "body": ". Delusional psychotic disorder.** A negative judgment about herself is listed among depressive symptoms. This choice would fit a fixed false belief, such as that her family planned to abandon her."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". The second screen becomes positive.** Five severe findings earn 10 points and two intermittent findings add 2. The new total exceeds 11."
+          "body": ". Major depressive disorder.** Negative thoughts about herself, together with a change in sleep, are features of depression. In dementia, restlessness and anxious behavior can be part of the same picture."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**The Cornell score crosses the threshold at follow-up. A total above 11 suggests probable depression.**\n"
+        "text": "**In dementia, depression often presents with agitation and anxiety. Her new view of herself as a failure who deserves punishment points to major depressive disorder.**\n"
       },
       {
         "options": [
@@ -247812,35 +247810,33 @@
         ]
       },
       {
-        "text": "\nTrap: Probable depression at both assessments would overstate the initial severity because intermittent findings earn just 1 point each.\n\nReference · Hazzard 8e, ch. 60, pp. 921, 923, Table 60-1 and Atri et al., Alzheimers Dement, PMC11772712, History of mood and behavioral symptoms, Depression instruments."
+        "text": "\nTrap: Generalized anxiety disorder is tempting because of the repeated requests for reassurance, but her feelings of failure and deserved punishment point to depression.\n\nReference · Hazzard 8e, ch. 60, pp. 921, 923, Table 60-1."
       }
     ],
     "content_changed": true,
     "topics": [
       49,
       7
-    ],
-    "retired": true,
-    "retiredReason": "Parked 16.12.2026 by Eias: not yet re-checked under the raised question standard; returns once rewritten."
+    ]
   },
   {
     "id": "mcq-97713193f33861de8e07c13f",
     "sourceIndex": 4664,
     "kind": "practice",
-    "q": "An 81-year-old widower with mild Alzheimer dementia receives home support for diabetes and medication errors. His daughter attends reviews by agreement. The team has recorded his goals, named a social worker to coordinate services and set quarterly reviews. Which statement should guide the next review?",
+    "q": "An 81-year-old widower with mild Alzheimer dementia lives alone. His daughter has noticed new scrapes on his car that he cannot explain. A recent eye examination was normal. What should be arranged next?",
     "o": [
-      "Change to a medical coordinator",
-      "Transfer goal review to his daughter",
-      "Include progress on comorbidities",
-      "Replace reviews with an offer to call"
+      "Home safety evaluation",
+      "Specialist hearing evaluation",
+      "Formal driving evaluation",
+      "Specialist vision evaluation"
     ],
     "c": 2,
     "accepted": [
       2
     ],
     "t": "Hazzard",
-    "explanation": "**A dementia care review should document progress toward the agreed goals, including those for coexisting illnesses.**\n\n**A. Change to a medical coordinator.** A named social care professional can coordinate services, so the current appointment is appropriate.\n**B. Transfer goal review to his daughter.** Family involvement complements the patient's own participation when agreeing and reviewing the plan.\n**C. Include progress on comorbidities.** The plan covers comorbidities, and progress on agreed objectives should be assessed and recorded at each review.\n**D. Replace reviews with an offer to call.** That offer is intended for people declining appointments and using no other services, whereas he receives ongoing care.\n\nTrap: A medical coordinator seems necessary with diabetes, but a social care professional can hold that role.\n\nReference · Hazzard 8e, ch. 60, pp. 924–925, Table 60-5 and NICE dementia guideline NG97, recommendations 1.1.9 and 1.3.1–1.3.2, PDF pp. 13, 20.",
-    "ref": "Hazzard 8e, ch. 60, pp. 924–925, Table 60-5 and NICE dementia guideline NG97, recommendations 1.1.9 and 1.3.1–1.3.2, PDF pp. 13, 20",
+    "explanation": "**Unexplained new damage to the car of a person with dementia raises a driving safety concern, so his fitness to drive should be formally evaluated.**\n\n**A. Home safety evaluation.** It is reasonable to consider for someone with dementia who lives alone, but the new warning sign here is on the road. It would be the next step if he had been tripping over loose rugs at home.\n**B. Specialist hearing evaluation.** Hearing follow-up is part of managing coexisting problems, but it does not address the unexplained scrapes. It would fit if he often missed spoken questions.\n**C. Formal driving evaluation.** Driving is a specific safety need in dementia, and unexplained scrapes are a reason to assess it now.\n**D. Specialist vision evaluation.** His recent eye examination was normal, so another eye assessment leaves the concern open. It would fit if he had new trouble reading and no recent eye check.\n\nTrap: A home safety evaluation is tempting because he lives alone, but the scrapes on his car point to a risk outside the home.\n\nReference · Hazzard 8e, ch. 60, p. 925, Table 60-5.",
+    "ref": "Hazzard 8e, ch. 60, p. 925, Table 60-5",
     "images": [],
     "topic": 6,
     "law": false,
@@ -247850,46 +247846,46 @@
     "source": "drill",
     "drillNumber": 6,
     "sourceChecked": {
-      "release": "practice-rewrite-4",
-      "route": "practice-rewrite",
+      "release": "drill-v834",
+      "route": "unpark",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 60",
-      "locator": "Hazzard 8e, ch. 60, pp. 924–925, Table 60-5 and NICE dementia guideline NG97, recommendations 1.1.9 and 1.3.1–1.3.2, PDF pp. 13, 20",
+      "locator": "Hazzard 8e, ch. 60, p. 925, Table 60-5",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-15T21:58:22+00:00"
+      "changedAt": "2026-12-16T21:56:23+00:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Change to a medical coordinator.** A named social care professional can coordinate services, so the current appointment is appropriate."
+          "body": ". Home safety evaluation.** It is reasonable to consider for someone with dementia who lives alone, but the new warning sign here is on the road. It would be the next step if he had been tripping over loose rugs at home."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Transfer goal review to his daughter.** Family involvement complements the patient's own participation when agreeing and reviewing the plan."
+          "body": ". Specialist hearing evaluation.** Hearing follow-up is part of managing coexisting problems, but it does not address the unexplained scrapes. It would fit if he often missed spoken questions."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Include progress on comorbidities.** The plan covers comorbidities, and progress on agreed objectives should be assessed and recorded at each review."
+          "body": ". Formal driving evaluation.** Driving is a specific safety need in dementia, and unexplained scrapes are a reason to assess it now."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Replace reviews with an offer to call.** That offer is intended for people declining appointments and using no other services, whereas he receives ongoing care."
+          "body": ". Specialist vision evaluation.** His recent eye examination was normal, so another eye assessment leaves the concern open. It would fit if he had new trouble reading and no recent eye check."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**A dementia care review should document progress toward the agreed goals, including those for coexisting illnesses.**\n"
+        "text": "**Unexplained new damage to the car of a person with dementia raises a driving safety concern, so his fitness to drive should be formally evaluated.**\n"
       },
       {
         "options": [
@@ -247912,15 +247908,13 @@
         ]
       },
       {
-        "text": "\nTrap: A medical coordinator seems necessary with diabetes, but a social care professional can hold that role.\n\nReference · Hazzard 8e, ch. 60, pp. 924–925, Table 60-5 and NICE dementia guideline NG97, recommendations 1.1.9 and 1.3.1–1.3.2, PDF pp. 13, 20."
+        "text": "\nTrap: A home safety evaluation is tempting because he lives alone, but the scrapes on his car point to a risk outside the home.\n\nReference · Hazzard 8e, ch. 60, p. 925, Table 60-5."
       }
     ],
     "content_changed": true,
     "topics": [
       49
-    ],
-    "retired": true,
-    "retiredReason": "Parked 16.12.2026 by Eias: not yet re-checked under the raised question standard; returns once rewritten."
+    ]
   },
   {
     "id": "mcq-9345f465e67567b17b3cfd29",
@@ -248519,20 +248513,20 @@
     "id": "mcq-88c4378e0c63d9e3a8f15e19",
     "sourceIndex": 4671,
     "kind": "practice",
-    "q": "A 74-year-old woman developed bradykinesia and rigidity during risperidone treatment. Both progressed for 2 years after complete withdrawal. Striatal transporter uptake is reduced, and she reports little improvement on levodopa 450 mg daily. Which step best clarifies her diagnosis?",
+    "q": "A 74-year-old woman has taken metoclopramide for 8 months and now has slowness and limb rigidity. Eye movements, coordination, blood pressure and cognition are normal. Which test would best help clarify the cause of her signs?",
     "o": [
-      "Diagnose persistent drug effects",
-      "Classify the syndrome by imaging",
-      "Apply the 30% rule for exclusion",
-      "Check adequacy of the drug trial"
+      "Dopamine transporter imaging",
+      "Scratch-and-sniff smell identification",
+      "Overnight polysomnography in a sleep unit",
+      "Magnetic resonance imaging of the brain"
     ],
-    "c": 3,
+    "c": 0,
     "accepted": [
-      3
+      0
     ],
     "t": "Hazzard",
-    "explanation": "**Persistent symptoms after withdrawal may reflect previously latent Parkinson disease. A levodopa trial below 600 mg daily cannot establish the nonresponse exclusion.**\n\n**A. Diagnose persistent drug effects.** A long interval of progression after withdrawal raises concern that treatment unmasked underlying disease.\n**B. Classify the syndrome by imaging.** Reduced uptake occurs in both idiopathic and atypical degenerative syndromes, so it cannot separate them.\n**C. Apply the 30% rule for exclusion.** Improvement exceeding 30% can document a supportive response, but falling short is not itself an exclusion.\n**D. Check adequacy of the drug trial.** The current 450 mg falls short of 600 mg daily. The exclusion also requires at least moderately severe motor signs.\n\nTrap: The 30% improvement rule establishes strong support, but absence of that response at this dose cannot exclude disease.\n\nReference · Hazzard 8e, ch. 61, pp. 940–942 and Postuma et al., Mov Disord 2015, Table 1 and absolute exclusion criteria, PDF pp. 6–8.",
-    "ref": "Hazzard 8e, ch. 61, pp. 940–942 and Postuma et al., Mov Disord 2015, Table 1 and absolute exclusion criteria, PDF pp. 6–8",
+    "explanation": "**When metoclopramide exposure could explain parkinsonism, dopamine transporter imaging helps distinguish drug-induced parkinsonism from Parkinson disease.**\n\n**A. Dopamine transporter imaging.** It gives molecular evidence of whether nigrostriatal nerve terminals have been lost, which addresses the question raised by her metoclopramide exposure.\n**B. Scratch-and-sniff smell identification.** Impaired smell supports Parkinson disease but also occurs in other neurodegenerative conditions. It would be the choice if a quick test, completed and scored in the clinic at this visit, were required.\n**C. Overnight polysomnography in a sleep unit.** She has no dream enactment or dementia to investigate. It would be the choice in progressive dementia with suspected rapid eye movement sleep behavior disorder, as a test supporting dementia with Lewy bodies.\n**D. Magnetic resonance imaging of the brain.** She has no stroke history or abnormal eye movements or coordination pointing to a structural or atypical cause. It would be the choice if her signs had begun after a stroke, to look for lacunar infarcts.\n\nTrap: Scratch-and-sniff smell identification is tempting because smell loss accompanies Parkinson disease, but it is indirect evidence and does not show whether nigrostriatal terminals are lost.\n\nReference · Hazzard 8e, ch. 61, pp. 940–942.",
+    "ref": "Hazzard 8e, ch. 61, pp. 940–942",
     "images": [],
     "topic": 6,
     "law": false,
@@ -248542,46 +248536,46 @@
     "source": "drill",
     "drillNumber": 9,
     "sourceChecked": {
-      "release": "practice-rewrite-4",
-      "route": "practice-rewrite",
+      "release": "drill-v834",
+      "route": "unpark",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 61",
-      "locator": "Hazzard 8e, ch. 61, pp. 940–942 and Postuma et al., Mov Disord 2015, Table 1 and absolute exclusion criteria, PDF pp. 6–8",
+      "locator": "Hazzard 8e, ch. 61, pp. 940–942",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-15T21:58:22+00:00"
+      "changedAt": "2026-12-16T21:56:23+00:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Diagnose persistent drug effects.** A long interval of progression after withdrawal raises concern that treatment unmasked underlying disease."
+          "body": ". Dopamine transporter imaging.** It gives molecular evidence of whether nigrostriatal nerve terminals have been lost, which addresses the question raised by her metoclopramide exposure."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Classify the syndrome by imaging.** Reduced uptake occurs in both idiopathic and atypical degenerative syndromes, so it cannot separate them."
+          "body": ". Scratch-and-sniff smell identification.** Impaired smell supports Parkinson disease but also occurs in other neurodegenerative conditions. It would be the choice if a quick test, completed and scored in the clinic at this visit, were required."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Apply the 30% rule for exclusion.** Improvement exceeding 30% can document a supportive response, but falling short is not itself an exclusion."
+          "body": ". Overnight polysomnography in a sleep unit.** She has no dream enactment or dementia to investigate. It would be the choice in progressive dementia with suspected rapid eye movement sleep behavior disorder, as a test supporting dementia with Lewy bodies."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Check adequacy of the drug trial.** The current 450 mg falls short of 600 mg daily. The exclusion also requires at least moderately severe motor signs."
+          "body": ". Magnetic resonance imaging of the brain.** She has no stroke history or abnormal eye movements or coordination pointing to a structural or atypical cause. It would be the choice if her signs had begun after a stroke, to look for lacunar infarcts."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Persistent symptoms after withdrawal may reflect previously latent Parkinson disease. A levodopa trial below 600 mg daily cannot establish the nonresponse exclusion.**\n"
+        "text": "**When metoclopramide exposure could explain parkinsonism, dopamine transporter imaging helps distinguish drug-induced parkinsonism from Parkinson disease.**\n"
       },
       {
         "options": [
@@ -248604,15 +248598,13 @@
         ]
       },
       {
-        "text": "\nTrap: The 30% improvement rule establishes strong support, but absence of that response at this dose cannot exclude disease.\n\nReference · Hazzard 8e, ch. 61, pp. 940–942 and Postuma et al., Mov Disord 2015, Table 1 and absolute exclusion criteria, PDF pp. 6–8."
+        "text": "\nTrap: Scratch-and-sniff smell identification is tempting because smell loss accompanies Parkinson disease, but it is indirect evidence and does not show whether nigrostriatal terminals are lost.\n\nReference · Hazzard 8e, ch. 61, pp. 940–942."
       }
     ],
     "content_changed": true,
     "topics": [
       40
-    ],
-    "retired": true,
-    "retiredReason": "Parked 16.12.2026 by Eias: not yet re-checked under the raised question standard; returns once rewritten."
+    ]
   },
   {
     "id": "mcq-72296826b63625a72baab975",
@@ -249273,19 +249265,19 @@
     "id": "mcq-7e9c8c91fe0d9495c3538d2a",
     "sourceIndex": 4679,
     "kind": "practice",
-    "q": "A 77-year-old woman living at home tripped on her stairs 5 months ago. Today she needs 14 seconds to complete eight alternating steps onto an 18-cm step, and 11 seconds for five chair rises. Which next step is most appropriate?",
+    "q": "An 81-year-old woman living at home fell 4 months ago. In clinic, eight alternating steps onto an 18-cm step take 9 seconds, and five chair rises take 14 seconds. Which statement best describes her screening results?",
     "o": [
-      "Reassure her because her chair-rise time is normal",
-      "Confirm her risk with a Timed Up and Go cutoff",
-      "Assess her deficits to build an individual plan",
-      "Repeat both tests if she falls again"
+      "Stepping is impaired; chair rising is not",
+      "Neither stepping nor chair rising is impaired",
+      "Chair rising is impaired; stepping is not",
+      "Stepping and chair rising are both impaired"
     ],
     "c": 2,
     "accepted": [
       2
     ],
     "t": "Hazzard",
-    "explanation": "**An older person at home with a fall in the past year who performs poorly on a simple balance test needs further assessment of the underlying deficits to build an individualized plan.** Eight alternating steps taking more than 10 seconds is impaired, even when five chair rises take less than 12 seconds.\n\n**A. Reassure her because her chair-rise time is normal.** Her chair-rise time of 11 seconds is within the 12-second limit, but 14 seconds for eight alternating steps exceeds the 10-second limit, so one test is already impaired.\n**B. Confirm her risk with a Timed Up and Go cutoff.** A systematic review of 25 studies found the Timed Up and Go of limited predictive value in community-dwellers, with no cut-point that could be recommended.\n**C. Assess her deficits to build an individual plan.** Assessment tools give detailed information on the deficits behind her risk, across vision, strength, coordination, balance and gait, and those findings should guide the interventions.\n**D. Repeat both tests if she falls again.** One fall in the past year with an impaired balance test already calls for assessment, and a previous fall is one of the strongest predictors of falling again.\n\nTrap: Reassurance tempts because her five chair rises fall within the normal time, but eight alternating steps in 14 seconds exceed the 10-second limit, and one impaired test after a recent fall calls for assessment.\n\nReference · Hazzard 8e, Ch. 43, p. 637, Table 43-2.",
+    "explanation": "**Five chair rises are impaired above 12 seconds and eight alternating steps above 10 seconds. After her recent fall, the slow chair rising warrants further assessment.**\n\n**A. Stepping is impaired; chair rising is not.** This reverses her results, since 9 seconds for stepping is within the 10-second limit and 14 seconds for chair rises exceeds 12. It would fit if stepping took more than 10 seconds and chair rising no more than 12.\n**B. Neither stepping nor chair rising is impaired.** Her chair-rise time of 14 seconds exceeds the 12-second limit. This would fit if the five rises took no more than 12 seconds.\n**C. Chair rising is impaired; stepping is not.** Her five chair rises exceed 12 seconds, while her eight steps take less than 10. A fall in the past year with poor performance on a simple test calls for further assessment and an individualized prevention plan.\n**D. Stepping and chair rising are both impaired.** Her stepping time of 9 seconds does not exceed the 10-second limit. This would fit if the eight steps took more than 10 seconds.\n\nTrap: \"Stepping and chair rising are both impaired\" tempts because 9 seconds is close to the stepping limit, but stepping counts as impaired when it takes more than 10 seconds.\n\nReference · Hazzard 8e, Ch. 43, p. 637, Table 43-2.",
     "ref": "Hazzard 8e, Ch. 43, p. 637, Table 43-2",
     "images": [],
     "topic": 4,
@@ -249296,46 +249288,46 @@
     "source": "drill",
     "drillNumber": 8,
     "sourceChecked": {
-      "release": "v717",
-      "route": "fix78-harden",
+      "release": "drill-v834",
+      "route": "unpark",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 43",
-      "locator": "p. 637, Table 43-2",
+      "locator": "Hazzard 8e, Ch. 43, p. 637, Table 43-2",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-13T18:26:00+02:00"
+      "changedAt": "2026-12-16T21:56:23+00:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Reassure her because her chair-rise time is normal.** Her chair-rise time of 11 seconds is within the 12-second limit, but 14 seconds for eight alternating steps exceeds the 10-second limit, so one test is already impaired."
+          "body": ". Stepping is impaired; chair rising is not.** This reverses her results, since 9 seconds for stepping is within the 10-second limit and 14 seconds for chair rises exceeds 12. It would fit if stepping took more than 10 seconds and chair rising no more than 12."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Confirm her risk with a Timed Up and Go cutoff.** A systematic review of 25 studies found the Timed Up and Go of limited predictive value in community-dwellers, with no cut-point that could be recommended."
+          "body": ". Neither stepping nor chair rising is impaired.** Her chair-rise time of 14 seconds exceeds the 12-second limit. This would fit if the five rises took no more than 12 seconds."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Assess her deficits to build an individual plan.** Assessment tools give detailed information on the deficits behind her risk, across vision, strength, coordination, balance and gait, and those findings should guide the interventions."
+          "body": ". Chair rising is impaired; stepping is not.** Her five chair rises exceed 12 seconds, while her eight steps take less than 10. A fall in the past year with poor performance on a simple test calls for further assessment and an individualized prevention plan."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Repeat both tests if she falls again.** One fall in the past year with an impaired balance test already calls for assessment, and a previous fall is one of the strongest predictors of falling again."
+          "body": ". Stepping and chair rising are both impaired.** Her stepping time of 9 seconds does not exceed the 10-second limit. This would fit if the eight steps took more than 10 seconds."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**An older person at home with a fall in the past year who performs poorly on a simple balance test needs further assessment of the underlying deficits to build an individualized plan.** Eight alternating steps taking more than 10 seconds is impaired, even when five chair rises take less than 12 seconds.\n"
+        "text": "**Five chair rises are impaired above 12 seconds and eight alternating steps above 10 seconds. After her recent fall, the slow chair rising warrants further assessment.**\n"
       },
       {
         "options": [
@@ -249358,12 +249350,10 @@
         ]
       },
       {
-        "text": "\nTrap: Reassurance tempts because her five chair rises fall within the normal time, but eight alternating steps in 14 seconds exceed the 10-second limit, and one impaired test after a recent fall calls for assessment.\n\nReference · Hazzard 8e, Ch. 43, p. 637, Table 43-2."
+        "text": "\nTrap: \"Stepping and chair rising are both impaired\" tempts because 9 seconds is close to the stepping limit, but stepping counts as impaired when it takes more than 10 seconds.\n\nReference · Hazzard 8e, Ch. 43, p. 637, Table 43-2."
       }
     ],
-    "content_changed": true,
-    "retired": true,
-    "retiredReason": "Parked 16.12.2026 by Eias: not yet re-checked under the raised question standard; returns once rewritten."
+    "content_changed": true
   },
   {
     "id": "mcq-8080400e2eba97bdb3c8cedd",
@@ -250013,20 +250003,20 @@
     "id": "mcq-8cb584efa048fffc9c3cb9d1",
     "sourceIndex": 4687,
     "kind": "practice",
-    "q": "A 74-year-old man on day 5 of invasive ventilation has four new lesions conforming to device contact points. The tube has eroded the inner lip. Its holder has exposed moist pink dermis on the cheek. Behind the ear, intact skin under a strap is red and fails to blanch. An ankle splint has left a blood-filled blister over a persistently maroon patch. How many of these pressure injuries should receive a numerical stage at this examination?",
+    "q": "A 74-year-old man on day 5 of invasive ventilation has an open cheek wound under his tube holder. Its base is moist, pink and viable, without visible fat or granulation tissue or palpable deeper structures. How should it be staged?",
     "o": [
-      "Two lesions",
-      "One lesion",
-      "Three lesions",
-      "Four lesions"
+      "Stage 1 pressure injury",
+      "Stage 2 pressure injury",
+      "Stage 3 pressure injury",
+      "Stage 4 pressure injury"
     ],
-    "c": 0,
+    "c": 1,
     "accepted": [
-      0
+      1
     ],
     "t": "Hazzard",
-    "explanation": "**A numerical skin stage applies to the nonblanching red ear lesion and the cheek wound with viable dermis. The current count is two.**\n\n**A. Two lesions.** Intact nonblanching erythema behind the ear qualifies for stage 1. The partial-thickness cheek wound qualifies for stage 2.\n**B. One lesion.** Restricting the count to open skin would miss the intact ear lesion, which remains eligible for staging despite its device origin.\n**C. Three lesions.** Counting the inner lip as a second shallow skin wound would misapply the dermal staging system to oral mucosa.\n**D. Four lesions.** In addition to the mucosal exception, the maroon blood blister belongs to the separate deep tissue pressure injury category.\n\nTrap: Three lesions is tempting if the inner lip is treated like the cheek, but a mucosal erosion cannot receive a skin stage.\n\nReference · Hazzard 8e, ch. 46, pp. 687–688, Figure 46-1. National Pressure Injury Advisory Panel, Pressure Injury Stages 2016, pp. 1–2 and International Pressure Injury Guideline, 4th edition, September 2026, Classification, PDF p. 8.",
-    "ref": "Hazzard 8e, ch. 46, pp. 687–688, Figure 46-1. National Pressure Injury Advisory Panel, Pressure Injury Stages 2016, pp. 1–2 and International Pressure Injury Guideline, 4th edition, September 2026, Classification, PDF p. 8",
+    "explanation": "**An open skin wound with a viable, moist, pink base and no visible fat or deeper tissue is partial-thickness loss, which makes this cheek injury stage 2.**\n\n**A. Stage 1 pressure injury.** This stage requires intact skin with nonblanchable redness, but his cheek is open. It would fit if the holder had left such redness without a break in the skin.\n**B. Stage 2 pressure injury.** The moist, pink, viable base without fat or granulation tissue indicates exposed dermis with partial-thickness skin loss. A device on the skin of the cheek does not prevent staging.\n**C. Stage 3 pressure injury.** This stage means full-thickness skin loss, which his findings do not show. It would fit if fat were visible in the wound and no deeper structure were exposed or palpable.\n**D. Stage 4 pressure injury.** Nothing deeper is exposed or felt in this wound. It would fit if fascia, muscle, tendon, ligament, cartilage or bone were exposed or directly palpable.\n\nTrap: Stage 3 pressure injury is tempting because the wound is open and was caused by a hard device, but the cause does not set the stage and no full-thickness loss is shown.\n\nReference · Hazzard 8e, ch. 46, pp. 687–688, Figure 46-1.",
+    "ref": "Hazzard 8e, ch. 46, pp. 687–688, Figure 46-1",
     "images": [],
     "topic": 10,
     "law": false,
@@ -250036,46 +250026,46 @@
     "source": "drill",
     "drillNumber": 2,
     "sourceChecked": {
-      "release": "practice-rewrite-2",
-      "route": "practice-rewrite",
+      "release": "drill-v834",
+      "route": "unpark",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 46",
-      "locator": "Hazzard 8e, ch. 46, pp. 687–688, Figure 46-1. National Pressure Injury Advisory Panel, Pressure Injury Stages 2016, pp. 1–2 and International Pressure Injury Guideline, 4th edition, September 2026, Classification, PDF p. 8",
+      "locator": "Hazzard 8e, ch. 46, pp. 687–688, Figure 46-1",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-15T21:30:03+00:00"
+      "changedAt": "2026-12-16T21:56:23+00:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Two lesions.** Intact nonblanching erythema behind the ear qualifies for stage 1. The partial-thickness cheek wound qualifies for stage 2."
+          "body": ". Stage 1 pressure injury.** This stage requires intact skin with nonblanchable redness, but his cheek is open. It would fit if the holder had left such redness without a break in the skin."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". One lesion.** Restricting the count to open skin would miss the intact ear lesion, which remains eligible for staging despite its device origin."
+          "body": ". Stage 2 pressure injury.** The moist, pink, viable base without fat or granulation tissue indicates exposed dermis with partial-thickness skin loss. A device on the skin of the cheek does not prevent staging."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Three lesions.** Counting the inner lip as a second shallow skin wound would misapply the dermal staging system to oral mucosa."
+          "body": ". Stage 3 pressure injury.** This stage means full-thickness skin loss, which his findings do not show. It would fit if fat were visible in the wound and no deeper structure were exposed or palpable."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Four lesions.** In addition to the mucosal exception, the maroon blood blister belongs to the separate deep tissue pressure injury category."
+          "body": ". Stage 4 pressure injury.** Nothing deeper is exposed or felt in this wound. It would fit if fascia, muscle, tendon, ligament, cartilage or bone were exposed or directly palpable."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**A numerical skin stage applies to the nonblanching red ear lesion and the cheek wound with viable dermis. The current count is two.**\n"
+        "text": "**An open skin wound with a viable, moist, pink base and no visible fat or deeper tissue is partial-thickness loss, which makes this cheek injury stage 2.**\n"
       },
       {
         "options": [
@@ -250098,12 +250088,10 @@
         ]
       },
       {
-        "text": "\nTrap: Three lesions is tempting if the inner lip is treated like the cheek, but a mucosal erosion cannot receive a skin stage.\n\nReference · Hazzard 8e, ch. 46, pp. 687–688, Figure 46-1. National Pressure Injury Advisory Panel, Pressure Injury Stages 2016, pp. 1–2 and International Pressure Injury Guideline, 4th edition, September 2026, Classification, PDF p. 8."
+        "text": "\nTrap: Stage 3 pressure injury is tempting because the wound is open and was caused by a hard device, but the cause does not set the stage and no full-thickness loss is shown.\n\nReference · Hazzard 8e, ch. 46, pp. 687–688, Figure 46-1."
       }
     ],
-    "content_changed": true,
-    "retired": true,
-    "retiredReason": "Parked 16.12.2026 by Eias: not yet re-checked under the raised question standard; returns once rewritten."
+    "content_changed": true
   },
   {
     "id": "mcq-d83b57579731130f5223d128",
@@ -250196,20 +250184,20 @@
     "id": "mcq-d03f4f9a09bf98c280eabd51",
     "sourceIndex": 4689,
     "kind": "practice",
-    "q": "A 70-year-old man with paraplegia returns to rehabilitation after a year without an open pressure wound. There are scars from previous full-thickness injuries over his sacrum and left greater trochanter. His right ischium and heel have never ulcerated. He begins each wheelchair session upright, but after 20 minutes his pelvis slides forward and his trunk slouches backward. Which site now combines the characteristic loading pattern of this posture with the tissue deficit that increases recurrence risk?",
+    "q": "A 70-year-old man with paraplegia has healed full-thickness pressure injuries at all four sites below. During wheelchair sessions, his pelvis gradually slides forward and his trunk slouches. Which site is now at greatest risk of recurrence from this posture?",
     "o": [
-      "The left hip scar",
-      "The right ischium",
-      "The right heel",
-      "The sacral scar"
+      "Skin over one trochanter",
+      "Skin over one ischium",
+      "Skin over one heel",
+      "Skin over the sacrum"
     ],
     "c": 3,
     "accepted": [
       3
     ],
     "t": "Hazzard",
-    "explanation": "**Slouching shifts high seated pressure toward the sacrum. The scar there retains about 40% of the tensile strength of native tissue.**\n\n**A. The left hip scar.** The trochanter bears particularly high loading in side-lying, whereas he is slouched in a wheelchair.\n**B. The right ischium.** The ischial tuberosities are particularly loaded in erect sitting, and this site lacks the prior full-thickness injury.\n**C. The right heel.** The heel is vulnerable in a semireclined position, but it has intact native tissue rather than a previous full-thickness scar.\n**D. The sacral scar.** A healed full-thickness defect remains vulnerable to renewed pressure and shear. This site bears high pressure in a slouched chair position.\n\nTrap: The left hip scar shares the reduced tissue reserve, but its characteristic pressure exposure occurs in side-lying.\n\nReference · Hazzard 8e, ch. 46, pp. 681–682, 684 and National Pressure Ulcer Advisory Panel, The Facts about Reverse Staging, 2000, p. 1.",
-    "ref": "Hazzard 8e, ch. 46, pp. 681–682, 684 and National Pressure Ulcer Advisory Panel, The Facts about Reverse Staging, 2000, p. 1",
+    "explanation": "**Slouched sitting puts extremely high pressure on the sacrum. A healed full-thickness injury there remains vulnerable to renewed pressure and shear.**\n\n**A. Skin over one trochanter.** The trochanters are loaded in side-lying, not by slouching in a chair. This would be the answer if he spent these periods lying on that side.\n**B. Skin over one ischium.** The ischial tuberosities carry the highest pressure in erect sitting. This would be the answer if he stayed upright in the wheelchair.\n**C. Skin over one heel.** The heel is a high-pressure area in the semi-reclined position. This would be the answer if he were semi-reclined in bed with the sacrum kept free of pressure.\n**D. Skin over the sacrum.** A slouched seated position loads the sacrum heavily. Scar tissue there has about 40% of the tensile strength of native tissue.\n\nTrap: Skin over one ischium is tempting because he is in a wheelchair, but the ischial pattern belongs to erect sitting and his posture becomes slouched.\n\nReference · Hazzard 8e, ch. 46, pp. 681–682, 684.",
+    "ref": "Hazzard 8e, ch. 46, pp. 681–682, 684",
     "images": [],
     "topic": 10,
     "law": false,
@@ -250223,34 +250211,34 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". The left hip scar.** The trochanter bears particularly high loading in side-lying, whereas he is slouched in a wheelchair."
+          "body": ". Skin over one trochanter.** The trochanters are loaded in side-lying, not by slouching in a chair. This would be the answer if he spent these periods lying on that side."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". The right ischium.** The ischial tuberosities are particularly loaded in erect sitting, and this site lacks the prior full-thickness injury."
+          "body": ". Skin over one ischium.** The ischial tuberosities carry the highest pressure in erect sitting. This would be the answer if he stayed upright in the wheelchair."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". The right heel.** The heel is vulnerable in a semireclined position, but it has intact native tissue rather than a previous full-thickness scar."
+          "body": ". Skin over one heel.** The heel is a high-pressure area in the semi-reclined position. This would be the answer if he were semi-reclined in bed with the sacrum kept free of pressure."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". The sacral scar.** A healed full-thickness defect remains vulnerable to renewed pressure and shear. This site bears high pressure in a slouched chair position."
+          "body": ". Skin over the sacrum.** A slouched seated position loads the sacrum heavily. Scar tissue there has about 40% of the tensile strength of native tissue."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Slouching shifts high seated pressure toward the sacrum. The scar there retains about 40% of the tensile strength of native tissue.**\n"
+        "text": "**Slouched sitting puts extremely high pressure on the sacrum. A healed full-thickness injury there remains vulnerable to renewed pressure and shear.**\n"
       },
       {
         "options": [
@@ -250273,39 +250261,37 @@
         ]
       },
       {
-        "text": "\nTrap: The left hip scar shares the reduced tissue reserve, but its characteristic pressure exposure occurs in side-lying.\n\nReference · Hazzard 8e, ch. 46, pp. 681–682, 684 and National Pressure Ulcer Advisory Panel, The Facts about Reverse Staging, 2000, p. 1."
+        "text": "\nTrap: Skin over one ischium is tempting because he is in a wheelchair, but the ischial pattern belongs to erect sitting and his posture becomes slouched.\n\nReference · Hazzard 8e, ch. 46, pp. 681–682, 684."
       }
     ],
     "sourceChecked": {
-      "release": "practice-rewrite-2",
-      "route": "practice-rewrite",
+      "release": "drill-v834",
+      "route": "unpark",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 46",
-      "locator": "Hazzard 8e, ch. 46, pp. 681–682, 684 and National Pressure Ulcer Advisory Panel, The Facts about Reverse Staging, 2000, p. 1",
+      "locator": "Hazzard 8e, ch. 46, pp. 681–682, 684",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-15T21:30:03+00:00"
+      "changedAt": "2026-12-16T21:56:23+00:00"
     },
-    "content_changed": true,
-    "retired": true,
-    "retiredReason": "Parked 16.12.2026 by Eias: not yet re-checked under the raised question standard; returns once rewritten."
+    "content_changed": true
   },
   {
     "id": "mcq-eb01001e6c2833dff7aa4824",
     "sourceIndex": 4690,
     "kind": "practice",
-    "q": "An 86-year-old nursing home resident with limited mobility has four intact patches of blanchable redness, each 2 cm across. Infrared imaging compares each patch with adjacent normal skin. The right heel measures 29.4 °C against 28.7 °C, the left heel 29.8 °C against 29.8 °C, the right hip 31.6 °C against 32.5 °C and the sacrum 33.4 °C against 32.2 °C. While unloading every site, which area warrants particular surveillance for necrotic ulceration over the next week?",
+    "q": "An 86-year-old nursing home resident has four blanchable red patches. Thermography readings, patch versus adjacent skin (°C): right heel 29.4 versus 28.7; left hip 33.4 versus 32.2; right hip 31.6 versus 32.5; left heel 29.8 versus 29.8. Which patch most warrants surveillance for necrosis this week?",
     "o": [
-      "Right hip lesion",
-      "Right heel lesion",
-      "Left heel lesion",
-      "Sacral lesion"
+      "Right hip patch",
+      "Right heel patch",
+      "Left heel patch",
+      "Left hip patch"
     ],
     "c": 0,
     "accepted": [
       0
     ],
     "t": "Hazzard",
-    "explanation": "**Blanchable erythema cooler than adjacent skin was associated with necrotic ulceration within 7 days. The right hip is cooler despite the lower absolute heel temperatures.**\n\n**A. Right hip lesion.** Its temperature is 0.9 °C below the local control, matching the pattern associated with subsequent necrosis.\n**B. Right heel lesion.** Its absolute reading is lowest, but thermography compares local surface temperatures. The patch is 0.7 °C warmer than its surroundings.\n**C. Left heel lesion.** Identical readings of 29.8 °C show no local cooling despite the low absolute temperature.\n**D. Sacral lesion.** The largest difference is an increase of 1.2 °C, which can accompany inflammation rather than reduced perfusion.\n\nTrap: The right heel has the lowest absolute reading, but the concerning finding is cooling relative to neighboring skin.\n\nReference · Hazzard 8e, ch. 46, pp. 685–686 and International Pressure Injury Guideline, 4th edition, September 2026, Skin and Tissue Assessment, PDF pp. 7–8.",
-    "ref": "Hazzard 8e, ch. 46, pp. 685–686 and International Pressure Injury Guideline, 4th edition, September 2026, Skin and Tissue Assessment, PDF pp. 7–8",
+    "explanation": "**In a nursing home resident, blanchable redness that is cooler than adjacent skin is more likely to become necrotic within 7 days. Only the right hip patch is cooler.**\n\n**A. Right hip patch.** It reads 0.9 °C below its adjacent skin. Cooler blanchable erythema was associated with necrotic ulcers at 7 days.\n**B. Right heel patch.** Its absolute reading is the lowest, but it is 0.7 °C warmer than its adjacent skin. It would be the choice if it, rather than the right hip, showed the local cooling.\n**C. Left heel patch.** It matches its adjacent skin at 29.8 °C, so the low reading is not local cooling. It would be the choice if it alone were cooler than the skin around it.\n**D. Left hip patch.** It is 1.2 °C warmer than its adjacent skin, the largest gap but in the opposite direction. It would be the choice if its two readings were reversed and the right hip were not cooler.\n\nTrap: The right heel patch tempts because its absolute reading is the lowest, but the deciding comparison is with the adjacent skin, and that patch is warmer.\n\nReference · Hazzard 8e, ch. 46, pp. 685–686.",
+    "ref": "Hazzard 8e, ch. 46, pp. 685–686",
     "images": [],
     "topic": 10,
     "law": false,
@@ -250315,46 +250301,46 @@
     "source": "drill",
     "drillNumber": 5,
     "sourceChecked": {
-      "release": "practice-rewrite-2",
-      "route": "practice-rewrite",
+      "release": "drill-v834",
+      "route": "unpark",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 46",
-      "locator": "Hazzard 8e, ch. 46, pp. 685–686 and International Pressure Injury Guideline, 4th edition, September 2026, Skin and Tissue Assessment, PDF pp. 7–8",
+      "locator": "Hazzard 8e, ch. 46, pp. 685–686",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-15T21:30:03+00:00"
+      "changedAt": "2026-12-16T21:56:23+00:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Right hip lesion.** Its temperature is 0.9 °C below the local control, matching the pattern associated with subsequent necrosis."
+          "body": ". Right hip patch.** It reads 0.9 °C below its adjacent skin. Cooler blanchable erythema was associated with necrotic ulcers at 7 days."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Right heel lesion.** Its absolute reading is lowest, but thermography compares local surface temperatures. The patch is 0.7 °C warmer than its surroundings."
+          "body": ". Right heel patch.** Its absolute reading is the lowest, but it is 0.7 °C warmer than its adjacent skin. It would be the choice if it, rather than the right hip, showed the local cooling."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Left heel lesion.** Identical readings of 29.8 °C show no local cooling despite the low absolute temperature."
+          "body": ". Left heel patch.** It matches its adjacent skin at 29.8 °C, so the low reading is not local cooling. It would be the choice if it alone were cooler than the skin around it."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Sacral lesion.** The largest difference is an increase of 1.2 °C, which can accompany inflammation rather than reduced perfusion."
+          "body": ". Left hip patch.** It is 1.2 °C warmer than its adjacent skin, the largest gap but in the opposite direction. It would be the choice if its two readings were reversed and the right hip were not cooler."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Blanchable erythema cooler than adjacent skin was associated with necrotic ulceration within 7 days. The right hip is cooler despite the lower absolute heel temperatures.**\n"
+        "text": "**In a nursing home resident, blanchable redness that is cooler than adjacent skin is more likely to become necrotic within 7 days. Only the right hip patch is cooler.**\n"
       },
       {
         "options": [
@@ -250377,31 +250363,29 @@
         ]
       },
       {
-        "text": "\nTrap: The right heel has the lowest absolute reading, but the concerning finding is cooling relative to neighboring skin.\n\nReference · Hazzard 8e, ch. 46, pp. 685–686 and International Pressure Injury Guideline, 4th edition, September 2026, Skin and Tissue Assessment, PDF pp. 7–8."
+        "text": "\nTrap: The right heel patch tempts because its absolute reading is the lowest, but the deciding comparison is with the adjacent skin, and that patch is warmer.\n\nReference · Hazzard 8e, ch. 46, pp. 685–686."
       }
     ],
-    "content_changed": true,
-    "retired": true,
-    "retiredReason": "Parked 16.12.2026 by Eias: not yet re-checked under the raised question standard; returns once rewritten."
+    "content_changed": true
   },
   {
     "id": "mcq-8eb8b877b7ec8d9eedcebfe2",
     "sourceIndex": 4691,
     "kind": "practice",
-    "q": "A 78-year-old woman spent 10 hours on the floor before rescue. She is kept off her sacrum after admission. The skin remains intact, but a handheld device applied lightly for 6 seconds records increasing surface electrical capacitance over the sacrum compared with adjacent skin. The team suspects further damage as blood flow returns. Which process links the new vascular insult to the abnormal bedside measurement?",
+    "q": "A 78-year-old woman lay on the floor for 10 hours. Since rescue, her sacrum has been fully offloaded and its skin is intact. Handheld surface electrical capacitance readings there now rise. Which process best explains further tissue injury during this period?",
     "o": [
-      "Reactive hyperemia and nutrient delivery",
-      "Lateral vascular distortion from shear",
-      "Edema from acidosis during local ischemia",
-      "Edema due to oxidative endothelial injury"
+      "Muscle cell membrane rupture from deformation",
+      "Sideways vessel displacement by shear force",
+      "Acidosis from retained anaerobic by-products",
+      "Oxygen free radicals damaging the endothelium"
     ],
     "c": 3,
     "accepted": [
       3
     ],
     "t": "Hazzard",
-    "explanation": "**Reoxygenation generates reactive oxygen species that damage the microvascular endothelium. Capacitance detects the resulting increase in subepidermal water.**\n\n**A. Reactive hyperemia and nutrient delivery.** This is the protective response to relief before critical ischemia develops, whereas the rising reading suggests evolving tissue injury.\n**B. Lateral vascular distortion from shear.** This mechanism requires a parallel force stretching tissue and displacing vessels, rather than the restoration of blood flow.\n**C. Edema from acidosis during local ischemia.** Sustained pressure can interrupt blood flow and trap waste. The resulting acidosis and swelling arise during oxygen deprivation rather than on reoxygenation.\n**D. Edema due to oxidative endothelial injury.** Reperfusion disrupts microvascular integrity. Increased permeability permits rapid passage of electrical charge through injured tissue.\n\nTrap: Reactive hyperemia also follows unloading, but it restores tissue nutrition after brief compression. Prolonged ischemia can make returning oxygen a source of further injury.\n\nReference · Hazzard 8e, ch. 46, pp. 681, 685–686 and International Pressure Injury Guideline, 4th edition, September 2026, Technologies to Assess Skin and Tissue, recommendation STA3, PDF p. 8.",
-    "ref": "Hazzard 8e, ch. 46, pp. 681, 685–686 and International Pressure Injury Guideline, 4th edition, September 2026, Technologies to Assess Skin and Tissue, recommendation STA3, PDF p. 8",
+    "explanation": "**After prolonged pressure is relieved, returning oxygen releases free radicals that injure small-vessel lining. The rising capacitance reading is consistent with resulting tissue edema.**\n\n**A. Muscle cell membrane rupture from deformation.** This is direct mechanical damage under high-magnitude compression, as while she lay on the floor. It would be the answer for injury produced during that loading, not after offloading.\n**B. Sideways vessel displacement by shear force.** Shear is a parallel force that stretches tissue and displaces vessels laterally. It would fit if she were now sliding down in a semi-reclined bed.\n**C. Acidosis from retained anaerobic by-products.** This arises while unrelieved pressure deprives tissue of oxygen and waste removal. It would be the answer if her sacrum were still compressed.\n**D. Oxygen free radicals damaging the endothelium.** Reperfusion of previously ischemic tissue causes new endothelial damage and lowers microvascular integrity. Capacitance devices detect the water that accumulates in injured tissue.\n\nTrap: Acidosis from retained anaerobic by-products also leads to edema, but it belongs to the period of ongoing ischemia. Her sacrum has been offloaded, so the further insult comes with returning blood flow.\n\nReference · Hazzard 8e, ch. 46, pp. 681, 685–686.",
+    "ref": "Hazzard 8e, ch. 46, pp. 681, 685–686",
     "images": [],
     "topic": 10,
     "law": false,
@@ -250411,46 +250395,46 @@
     "source": "drill",
     "drillNumber": 6,
     "sourceChecked": {
-      "release": "practice-rewrite-2",
-      "route": "practice-rewrite",
+      "release": "drill-v834",
+      "route": "unpark",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 46",
-      "locator": "Hazzard 8e, ch. 46, pp. 681, 685–686 and International Pressure Injury Guideline, 4th edition, September 2026, Technologies to Assess Skin and Tissue, recommendation STA3, PDF p. 8",
+      "locator": "Hazzard 8e, ch. 46, pp. 681, 685–686",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-15T21:30:03+00:00"
+      "changedAt": "2026-12-16T21:56:23+00:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Reactive hyperemia and nutrient delivery.** This is the protective response to relief before critical ischemia develops, whereas the rising reading suggests evolving tissue injury."
+          "body": ". Muscle cell membrane rupture from deformation.** This is direct mechanical damage under high-magnitude compression, as while she lay on the floor. It would be the answer for injury produced during that loading, not after offloading."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Lateral vascular distortion from shear.** This mechanism requires a parallel force stretching tissue and displacing vessels, rather than the restoration of blood flow."
+          "body": ". Sideways vessel displacement by shear force.** Shear is a parallel force that stretches tissue and displaces vessels laterally. It would fit if she were now sliding down in a semi-reclined bed."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Edema from acidosis during local ischemia.** Sustained pressure can interrupt blood flow and trap waste. The resulting acidosis and swelling arise during oxygen deprivation rather than on reoxygenation."
+          "body": ". Acidosis from retained anaerobic by-products.** This arises while unrelieved pressure deprives tissue of oxygen and waste removal. It would be the answer if her sacrum were still compressed."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Edema due to oxidative endothelial injury.** Reperfusion disrupts microvascular integrity. Increased permeability permits rapid passage of electrical charge through injured tissue."
+          "body": ". Oxygen free radicals damaging the endothelium.** Reperfusion of previously ischemic tissue causes new endothelial damage and lowers microvascular integrity. Capacitance devices detect the water that accumulates in injured tissue."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Reoxygenation generates reactive oxygen species that damage the microvascular endothelium. Capacitance detects the resulting increase in subepidermal water.**\n"
+        "text": "**After prolonged pressure is relieved, returning oxygen releases free radicals that injure small-vessel lining. The rising capacitance reading is consistent with resulting tissue edema.**\n"
       },
       {
         "options": [
@@ -250473,12 +250457,10 @@
         ]
       },
       {
-        "text": "\nTrap: Reactive hyperemia also follows unloading, but it restores tissue nutrition after brief compression. Prolonged ischemia can make returning oxygen a source of further injury.\n\nReference · Hazzard 8e, ch. 46, pp. 681, 685–686 and International Pressure Injury Guideline, 4th edition, September 2026, Technologies to Assess Skin and Tissue, recommendation STA3, PDF p. 8."
+        "text": "\nTrap: Acidosis from retained anaerobic by-products also leads to edema, but it belongs to the period of ongoing ischemia. Her sacrum has been offloaded, so the further insult comes with returning blood flow.\n\nReference · Hazzard 8e, ch. 46, pp. 681, 685–686."
       }
     ],
-    "content_changed": true,
-    "retired": true,
-    "retiredReason": "Parked 16.12.2026 by Eias: not yet re-checked under the raised question standard; returns once rewritten."
+    "content_changed": true
   },
   {
     "id": "mcq-5590fc958a0c9be33349042f",
@@ -250754,20 +250736,20 @@
     "id": "mcq-bd175f8f5331733c4720b315",
     "sourceIndex": 4695,
     "kind": "practice",
-    "q": "An 86-year-old nursing home resident has persistent yellow slough in a well-perfused stage 3 pressure injury. She is afebrile with normal surrounding skin. The nurse applies collagenase once daily on sterile gauze after removing an ionic silver dressing and wiping the surface dry. The wound pH is 7.8, and the ointment is kept at 24 °C. At the 2-week review, which change best addresses a reversible cause of poor enzymatic activity?",
+    "q": "An 86-year-old nursing home resident has a well-perfused stage 3 sacral pressure injury without infection. Yellow slough is unchanged after 2 weeks of daily collagenase. At each visit, the nurse also paints the wound bed with iodine solution. What is the best next step?",
     "o": [
-      "Adjust the wound pH toward 7",
-      "Apply directly instead of on gauze",
-      "Rinse repeatedly with saline",
-      "Move the tube to cooler storage"
+      "Surgically excise the nonviable tissue widely",
+      "Replace the enzyme with an occlusive dressing",
+      "Remove the antiseptic and continue the enzyme",
+      "Assess arterial supply before further debridement"
     ],
     "c": 2,
     "accepted": [
       2
     ],
     "t": "Hazzard",
-    "explanation": "**Residual silver ions can inhibit collagenase. Repeated saline washes before application help remove the interfering material.**\n\n**A. Adjust the wound pH toward 7.** The optimal range is 6 to 8, and the measured value of 7.8 already lies inside it.\n**B. Apply directly instead of on gauze.** Both direct application and transfer on sterile gauze are acceptable, so the current carrier is suitable.\n**C. Rinse repeatedly with saline.** The preceding silver dressing makes residual metal ions a concern, so a dry wipe alone is insufficient.\n**D. Move the tube to cooler storage.** The upper storage limit is 25 °C, above the documented temperature of 24 °C.\n\nTrap: Adjusting the wound pH toward 7 seems attractive, but collagenase retains its optimal range up to pH 8.\n\nReference · Hazzard 8e, ch. 46, pp. 689, 696, and Collagenase Santyl prescribing information, Precautions, Dosage and Administration and How Supplied, PDF pp. 1–2.",
-    "ref": "Hazzard 8e, ch. 46, pp. 689, 696, and Collagenase Santyl prescribing information, Precautions, Dosage and Administration and How Supplied, PDF pp. 1–2",
+    "explanation": "**Iodine inhibits collagenase. In this uninfected, well-perfused injury that has not improved, the interfering antiseptic should be removed so the enzyme can act.**\n\n**A. Surgically excise the nonviable tissue widely.** No urgent reason for wide excision is described, and a correctable cause of enzyme failure is present. It would be the choice if advancing cellulitis developed around the injury.\n**B. Replace the enzyme with an occlusive dressing.** This relies on autolysis, which is slower than enzymatic debridement. It would be reasonable if collagenase could not be obtained.\n**C. Remove the antiseptic and continue the enzyme.** The iodine applied at each visit inhibits collagenase activity, so the enzyme has not had a fair trial.\n**D. Assess arterial supply before further debridement.** This sacral injury is already described as well perfused. It would be the step for a heel injury whose circulation had not been assessed.\n\nTrap: Replacing the enzyme with an occlusive dressing is tempting after 2 weeks without progress, but it abandons a faster method before its inhibitor has been removed.\n\nReference · Hazzard 8e, ch. 46, pp. 689, 696.",
+    "ref": "Hazzard 8e, ch. 46, pp. 689, 696",
     "images": [],
     "topic": 10,
     "law": false,
@@ -250777,46 +250759,46 @@
     "source": "drill",
     "drillNumber": 14,
     "sourceChecked": {
-      "release": "practice-rewrite-2",
-      "route": "practice-rewrite",
+      "release": "drill-v834",
+      "route": "unpark",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 46",
-      "locator": "Hazzard 8e, ch. 46, pp. 689, 696, and Collagenase Santyl prescribing information, Precautions, Dosage and Administration and How Supplied, PDF pp. 1–2",
+      "locator": "Hazzard 8e, ch. 46, pp. 689, 696",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-15T21:30:03+00:00"
+      "changedAt": "2026-12-16T21:56:23+00:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Adjust the wound pH toward 7.** The optimal range is 6 to 8, and the measured value of 7.8 already lies inside it."
+          "body": ". Surgically excise the nonviable tissue widely.** No urgent reason for wide excision is described, and a correctable cause of enzyme failure is present. It would be the choice if advancing cellulitis developed around the injury."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Apply directly instead of on gauze.** Both direct application and transfer on sterile gauze are acceptable, so the current carrier is suitable."
+          "body": ". Replace the enzyme with an occlusive dressing.** This relies on autolysis, which is slower than enzymatic debridement. It would be reasonable if collagenase could not be obtained."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Rinse repeatedly with saline.** The preceding silver dressing makes residual metal ions a concern, so a dry wipe alone is insufficient."
+          "body": ". Remove the antiseptic and continue the enzyme.** The iodine applied at each visit inhibits collagenase activity, so the enzyme has not had a fair trial."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Move the tube to cooler storage.** The upper storage limit is 25 °C, above the documented temperature of 24 °C."
+          "body": ". Assess arterial supply before further debridement.** This sacral injury is already described as well perfused. It would be the step for a heel injury whose circulation had not been assessed."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Residual silver ions can inhibit collagenase. Repeated saline washes before application help remove the interfering material.**\n"
+        "text": "**Iodine inhibits collagenase. In this uninfected, well-perfused injury that has not improved, the interfering antiseptic should be removed so the enzyme can act.**\n"
       },
       {
         "options": [
@@ -250839,12 +250821,10 @@
         ]
       },
       {
-        "text": "\nTrap: Adjusting the wound pH toward 7 seems attractive, but collagenase retains its optimal range up to pH 8.\n\nReference · Hazzard 8e, ch. 46, pp. 689, 696, and Collagenase Santyl prescribing information, Precautions, Dosage and Administration and How Supplied, PDF pp. 1–2."
+        "text": "\nTrap: Replacing the enzyme with an occlusive dressing is tempting after 2 weeks without progress, but it abandons a faster method before its inhibitor has been removed.\n\nReference · Hazzard 8e, ch. 46, pp. 689, 696."
       }
     ],
-    "content_changed": true,
-    "retired": true,
-    "retiredReason": "Parked 16.12.2026 by Eias: not yet re-checked under the raised question standard; returns once rewritten."
+    "content_changed": true
   },
   {
     "id": "mcq-2e93d7899b1c2036b45aa3c5",
@@ -254518,20 +254498,20 @@
     "id": "mcq-7bc64cabbc6021884c23286e",
     "sourceIndex": 4735,
     "kind": "practice",
-    "q": "A frail 86-year-old woman is on the ward before hip fracture surgery. She weighs 41 kg, and her serum creatinine has been 0.9 mg/dL for 3 days, reported as normal. She will need several drugs that the kidneys excrete. How should the doses be chosen?",
+    "q": "An 83-year-old man's serum creatinine rises from 1.0 to 1.9 mg/dL by the morning after emergency colectomy. He had a contrast scan and one antibiotic dose beforehand. Anesthetic records show systolic pressure of 70 mm Hg for 40 minutes. What most likely caused the rise?",
     "o": [
-      "Set them by her serum creatinine of 0.9 mg/dL",
-      "Set them by her body weight of 41 kg",
-      "Set them by her age of 86 years",
-      "Set them by a clearance near 29 mL/min"
+      "Contrast dye toxicity",
+      "Intraoperative hypotension",
+      "Antimicrobial drug toxicity",
+      "Preoperative dehydration"
     ],
-    "c": 3,
+    "c": 1,
     "accepted": [
-      3
+      1
     ],
     "t": "Hazzard",
-    "explanation": "**Little muscle makes little creatinine, so a normal level can hide poor kidney function in a small, frail woman. Her calculated clearance guides the doses.**\n\n**A. Set them by her serum creatinine of 0.9 mg/dL.** A creatinine of 0.9 mg/dL looks normal because she has little muscle to produce it. Doses based on it would be too high and could build up.\n**B. Set them by her body weight of 41 kg.** Her weight allows for body size, but it does not show how slowly her kidneys remove a drug.\n**C. Set them by her age of 86 years.** Organ reserve differs widely between people of the same age, so being 86 does not tell how well her kidneys work.\n**D. Set them by a clearance near 29 mL/min.** Her age, weight, sex and creatinine together give a clearance of about 29 mL/min. The true value may be lower still, because the formula tends to overestimate in frail women with little muscle.\n\nTrap: Her serum creatinine is tempting because the laboratory reports it as normal, but with so little muscle the same level means much weaker kidneys.\n\nReference · Hazzard 8e, ch. 27, pp. 372, 376; ch. 82, p. 1268.",
-    "ref": "Hazzard 8e, ch. 27, pp. 372, 376; ch. 82, p. 1268",
+    "explanation": "**A marked fall in blood pressure during surgery makes acute tubular necrosis, the most frequent cause of postoperative kidney dysfunction, the likeliest explanation for this older man's rise.**\n\n**A. Contrast dye toxicity.** Contrast dye can contribute to kidney injury, but the recorded 40 minutes of low pressure is a stronger explanation here. It would be the answer if his pressure had stayed stable during surgery.\n**B. Intraoperative hypotension.** His systolic pressure of 70 mm Hg for 40 minutes exposed an aging kidney to poor perfusion. Older adults are susceptible to this insult, which is associated with acute tubular necrosis.\n**C. Antimicrobial drug toxicity.** Kidney toxicity is a concern with antimicrobials, particularly the extended courses that significant infections often need, whereas he had one dose. It would be the answer if a long course had preceded the rise after stable surgery.\n**D. Preoperative dehydration.** Dehydration also predisposes older adults to tubular necrosis, but nothing here shows that he arrived dry. It would be the answer if he had come in after days of poor drinking and then had stable surgery.\n\nTrap: Contrast dye toxicity is tempting because he had a scan shortly before surgery, but the prolonged fall in pressure is the more likely cause.\n\nReference · Hazzard 8e, ch. 27, p. 376.",
+    "ref": "Hazzard 8e, ch. 27, p. 376",
     "images": [],
     "topic": 38,
     "law": false,
@@ -254541,12 +254521,12 @@
     "source": "drill",
     "drillNumber": 6,
     "sourceChecked": {
-      "release": "v756",
-      "route": "fix78-harden",
+      "release": "drill-v834",
+      "route": "unpark",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 27 and Ch. 82",
-      "locator": "ch. 27, pp. 372, 376; ch. 82, p. 1268",
+      "locator": "Hazzard 8e, ch. 27, p. 376",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-14T00:32:35+00:00"
+      "changedAt": "2026-12-16T21:56:23+00:00"
     },
     "content_changed": true,
     "optionRationales": [
@@ -254554,34 +254534,34 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Set them by her serum creatinine of 0.9 mg/dL.** A creatinine of 0.9 mg/dL looks normal because she has little muscle to produce it. Doses based on it would be too high and could build up."
+          "body": ". Contrast dye toxicity.** Contrast dye can contribute to kidney injury, but the recorded 40 minutes of low pressure is a stronger explanation here. It would be the answer if his pressure had stayed stable during surgery."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Set them by her body weight of 41 kg.** Her weight allows for body size, but it does not show how slowly her kidneys remove a drug."
+          "body": ". Intraoperative hypotension.** His systolic pressure of 70 mm Hg for 40 minutes exposed an aging kidney to poor perfusion. Older adults are susceptible to this insult, which is associated with acute tubular necrosis."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Set them by her age of 86 years.** Organ reserve differs widely between people of the same age, so being 86 does not tell how well her kidneys work."
+          "body": ". Antimicrobial drug toxicity.** Kidney toxicity is a concern with antimicrobials, particularly the extended courses that significant infections often need, whereas he had one dose. It would be the answer if a long course had preceded the rise after stable surgery."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Set them by a clearance near 29 mL/min.** Her age, weight, sex and creatinine together give a clearance of about 29 mL/min. The true value may be lower still, because the formula tends to overestimate in frail women with little muscle."
+          "body": ". Preoperative dehydration.** Dehydration also predisposes older adults to tubular necrosis, but nothing here shows that he arrived dry. It would be the answer if he had come in after days of poor drinking and then had stable surgery."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Little muscle makes little creatinine, so a normal level can hide poor kidney function in a small, frail woman. Her calculated clearance guides the doses.**\n"
+        "text": "**A marked fall in blood pressure during surgery makes acute tubular necrosis, the most frequent cause of postoperative kidney dysfunction, the likeliest explanation for this older man's rise.**\n"
       },
       {
         "options": [
@@ -254604,11 +254584,9 @@
         ]
       },
       {
-        "text": "\nTrap: Her serum creatinine is tempting because the laboratory reports it as normal, but with so little muscle the same level means much weaker kidneys.\n\nReference · Hazzard 8e, ch. 27, pp. 372, 376; ch. 82, p. 1268."
+        "text": "\nTrap: Contrast dye toxicity is tempting because he had a scan shortly before surgery, but the prolonged fall in pressure is the more likely cause.\n\nReference · Hazzard 8e, ch. 27, p. 376."
       }
-    ],
-    "retired": true,
-    "retiredReason": "Parked 16.12.2026 by Eias: not yet re-checked under the raised question standard; returns once rewritten."
+    ]
   },
   {
     "id": "mcq-6e25b4e577a28afb4e4b15c3",
@@ -256407,19 +256385,19 @@
     "id": "mcq-c51ca824dc562703670a0b4d",
     "sourceIndex": 4755,
     "kind": "practice",
-    "q": "An 83-year-old woman had hip fracture repair yesterday after a femoral nerve block placed in the emergency department. She is alert and starts physical therapy this afternoon. Which analgesic plan is appropriate?",
+    "q": "An 83-year-old woman had hip fracture repair yesterday after a femoral nerve block. She is alert and rests comfortably, but pain halted this morning's physical therapy. Which addition to her analgesia is best?",
     "o": [
-      "Scheduled intravenous opioids for 2 days, then oral doses as needed",
-      "Analgesics as needed, relying on the block for early pain",
-      "Scheduled oral analgesia from day 1, plus a dose before therapy",
-      "Opioids titrated to rest pain, reduced on therapy days"
+      "Regular doses spread over the day",
+      "A dose ahead of planned exercise",
+      "A larger dose given at bedtime",
+      "A dose whenever she reports pain"
     ],
-    "c": 2,
+    "c": 1,
     "accepted": [
-      2
+      1
     ],
     "t": "Hazzard",
-    "explanation": "**The preoperative nerve block often helps postoperative pain, so intravenous pain medicine is not required, and the regimen gives sustained relief and anticipates pain with therapy.**\n\n**A. Scheduled intravenous opioids for 2 days, then oral doses as needed.** A preoperative femoral nerve block controls early postoperative pain well enough that routine intravenous opioids are unnecessary and only add delirium-provoking sedation.\n**B. Analgesics as needed, relying on the block for early pain.** Waiting for as-needed requests leaves breakthrough pain gaps once the regional nerve block wears off, delaying same-day or day 1 mobilization.\n**C. Scheduled oral analgesia from day 1, plus a dose before therapy.** Sustained oral analgesia started on day 1 with an anticipatory dose before physical therapy minimizes sedation and maximizes mobilization to reduce delirium, pneumonia, thromboembolism, and pressure ulcers.\n**D. Opioids titrated to rest pain, reduced on therapy days.** Physical therapy creates predictable episodic pain surges, so analgesia must anticipate therapy rather than decrease on therapy days.\n\nTrap: Relying on the block is tempting at first, but it leaves gaps when the block wears off.\n\nReference · Hazzard 8e, ch. 53, p. 797.",
+    "explanation": "**Her pain is controlled at rest but stops therapy, so analgesia should anticipate this activity-related surge to support participation and mobility.**\n\n**A. Regular doses spread over the day.** She is already comfortable at rest, so the unmet need is the surge with activity. This would fit if pain persisted through the day while she lay still.\n**B. A dose ahead of planned exercise.** Her pain rises predictably with therapy, and treating it beforehand helps her take part and move more.\n**C. A larger dose given at bedtime.** Her limiting pain occurs during daytime therapy, and extra medicine should not add needless sedation. This would fit if pain at night were the problem.\n**D. A dose whenever she reports pain.** Waiting for a complaint does not anticipate a foreseeable surge. This would fit if pain flares were occasional and unpredictable.\n\nTrap: Regular doses spread over the day are tempting because early relief should be sustained, but her rest is already comfortable and the gap is during activity.\n\nReference · Hazzard 8e, ch. 53, p. 797.",
     "ref": "Hazzard 8e, ch. 53, p. 797",
     "images": [],
     "topic": 48,
@@ -256434,34 +256412,34 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Scheduled intravenous opioids for 2 days, then oral doses as needed.** A preoperative femoral nerve block controls early postoperative pain well enough that routine intravenous opioids are unnecessary and only add delirium-provoking sedation."
+          "body": ". Regular doses spread over the day.** She is already comfortable at rest, so the unmet need is the surge with activity. This would fit if pain persisted through the day while she lay still."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Analgesics as needed, relying on the block for early pain.** Waiting for as-needed requests leaves breakthrough pain gaps once the regional nerve block wears off, delaying same-day or day 1 mobilization."
+          "body": ". A dose ahead of planned exercise.** Her pain rises predictably with therapy, and treating it beforehand helps her take part and move more."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Scheduled oral analgesia from day 1, plus a dose before therapy.** Sustained oral analgesia started on day 1 with an anticipatory dose before physical therapy minimizes sedation and maximizes mobilization to reduce delirium, pneumonia, thromboembolism, and pressure ulcers."
+          "body": ". A larger dose given at bedtime.** Her limiting pain occurs during daytime therapy, and extra medicine should not add needless sedation. This would fit if pain at night were the problem."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Opioids titrated to rest pain, reduced on therapy days.** Physical therapy creates predictable episodic pain surges, so analgesia must anticipate therapy rather than decrease on therapy days."
+          "body": ". A dose whenever she reports pain.** Waiting for a complaint does not anticipate a foreseeable surge. This would fit if pain flares were occasional and unpredictable."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**The preoperative nerve block often helps postoperative pain, so intravenous pain medicine is not required, and the regimen gives sustained relief and anticipates pain with therapy.**\n"
+        "text": "**Her pain is controlled at rest but stops therapy, so analgesia should anticipate this activity-related surge to support participation and mobility.**\n"
       },
       {
         "options": [
@@ -256484,20 +256462,18 @@
         ]
       },
       {
-        "text": "\nTrap: Relying on the block is tempting at first, but it leaves gaps when the block wears off.\n\nReference · Hazzard 8e, ch. 53, p. 797."
+        "text": "\nTrap: Regular doses spread over the day are tempting because early relief should be sustained, but her rest is already comfortable and the gap is during activity.\n\nReference · Hazzard 8e, ch. 53, p. 797."
       }
     ],
     "sourceChecked": {
-      "release": "v749",
-      "route": "fix78-harden",
+      "release": "drill-v834",
+      "route": "unpark",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 53",
-      "locator": "ch. 53, p. 797",
+      "locator": "Hazzard 8e, ch. 53, p. 797",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-14T00:02:02+00:00"
+      "changedAt": "2026-12-16T21:56:23+00:00"
     },
-    "content_changed": true,
-    "retired": true,
-    "retiredReason": "Parked 16.12.2026 by Eias: not yet re-checked under the raised question standard; returns once rewritten."
+    "content_changed": true
   },
   {
     "id": "mcq-0a63208e45116303a0b0cff2",
@@ -258289,20 +258265,20 @@
     "id": "mcq-f1cc13450fbfa60b3cef2c3c",
     "sourceIndex": 4775,
     "kind": "practice",
-    "q": "A 72-year-old man has progressive gait and limb incoordination, urinary retention and stridor. Magnetic resonance imaging shows cruciform pontine hyperintensity. His father and sister developed similar gait disorders in middle age. Which next step best addresses the remaining diagnostic uncertainty?",
+    "q": "A 62-year-old man has 2 years of worsening unsteady gait, clumsy hands and slurred speech. Magnetic resonance imaging shows a cruciform pontine signal. His father and sister developed similar problems in middle age. Which diagnosis should be investigated next?",
     "o": [
-      "Classify established multiple system atrophy",
-      "Request anal sphincter electromyography",
-      "Test for inherited spinocerebellar ataxias",
-      "Repeat imaging to confirm putaminal atrophy"
+      "Cerebellar multiple system atrophy",
+      "Paraneoplastic cerebellar syndrome",
+      "Hereditary spinocerebellar ataxias",
+      "Progressive supranuclear palsy"
     ],
     "c": 2,
     "accepted": [
       2
     ],
     "t": "Hazzard",
-    "explanation": "**A familial ataxia warrants genetic evaluation. The pontine hot cross bun sign can occur in spinocerebellar ataxia as well as multiple system atrophy.**\n\n**A. Classify established multiple system atrophy.** An imaging marker does not override a plausible alternative genetic cause that still needs assessment.\n**B. Request anal sphincter electromyography.** Sphincter abnormalities can accompany multiple system atrophy but do not resolve the familial cerebellar presentation.\n**C. Test for inherited spinocerebellar ataxias.** The cerebellar presentation and family history make an inherited disorder a specific alternative to investigate.\n**D. Repeat imaging to confirm putaminal atrophy.** A cruciform pontine signal already qualifies as an imaging marker, so a second marker is unnecessary.\n\nTrap: Classifying established multiple system atrophy from the pontine sign overlooks its occurrence in spinocerebellar ataxia types 2 and 3.\n\nReference · Hazzard 8e, ch. 63, pp. 985–986, 993, Table 63-5 and Wenning et al., Mov Disord 2022, Brain MRI Markers and Exclusion Features.",
-    "ref": "Hazzard 8e, ch. 63, pp. 985–986, 993, Table 63-5 and Wenning et al., Mov Disord 2022, Brain MRI Markers and Exclusion Features",
+    "explanation": "**A similar illness in relatives points away from sporadic multiple system atrophy. This man's familial cerebellar syndrome calls for investigating a hereditary ataxia despite the pontine sign.**\n\n**A. Cerebellar multiple system atrophy.** This sporadic disease fits the gait, speech and imaging findings, but the affected relatives call for an alternative. It would lead if the family history were negative and autonomic failure accompanied these findings.\n**B. Paraneoplastic cerebellar syndrome.** This process should be considered when cerebellar dysfunction is subacute, whereas his has advanced over 2 years. It would be the choice for a subacute onset without affected relatives.\n**C. Hereditary spinocerebellar ataxias.** Progressive cerebellar disability is a common feature of these syndromes, and two close relatives had similar problems. Onset can extend into older ages, so his age does not exclude it.\n**D. Progressive supranuclear palsy.** This diagnosis is suggested by early falls, impaired vertical gaze and axial rigidity, none of which is described. Those findings without the family history and cerebellar picture would make it the answer.\n\nTrap: Cerebellar multiple system atrophy is tempting because of the cruciform pontine signal, but that sign has limited specificity and does not outweigh similar illness in relatives.\n\nReference · Hazzard 8e, ch. 63, pp. 985–986 and 993, Table 63-5.",
+    "ref": "Hazzard 8e, ch. 63, pp. 985–986 and 993, Table 63-5",
     "images": [],
     "topic": 6,
     "law": false,
@@ -258316,34 +258292,34 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Classify established multiple system atrophy.** An imaging marker does not override a plausible alternative genetic cause that still needs assessment."
+          "body": ". Cerebellar multiple system atrophy.** This sporadic disease fits the gait, speech and imaging findings, but the affected relatives call for an alternative. It would lead if the family history were negative and autonomic failure accompanied these findings."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Request anal sphincter electromyography.** Sphincter abnormalities can accompany multiple system atrophy but do not resolve the familial cerebellar presentation."
+          "body": ". Paraneoplastic cerebellar syndrome.** This process should be considered when cerebellar dysfunction is subacute, whereas his has advanced over 2 years. It would be the choice for a subacute onset without affected relatives."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Test for inherited spinocerebellar ataxias.** The cerebellar presentation and family history make an inherited disorder a specific alternative to investigate."
+          "body": ". Hereditary spinocerebellar ataxias.** Progressive cerebellar disability is a common feature of these syndromes, and two close relatives had similar problems. Onset can extend into older ages, so his age does not exclude it."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Repeat imaging to confirm putaminal atrophy.** A cruciform pontine signal already qualifies as an imaging marker, so a second marker is unnecessary."
+          "body": ". Progressive supranuclear palsy.** This diagnosis is suggested by early falls, impaired vertical gaze and axial rigidity, none of which is described. Those findings without the family history and cerebellar picture would make it the answer."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**A familial ataxia warrants genetic evaluation. The pontine hot cross bun sign can occur in spinocerebellar ataxia as well as multiple system atrophy.**\n"
+        "text": "**A similar illness in relatives points away from sporadic multiple system atrophy. This man's familial cerebellar syndrome calls for investigating a hereditary ataxia despite the pontine sign.**\n"
       },
       {
         "options": [
@@ -258366,23 +258342,21 @@
         ]
       },
       {
-        "text": "\nTrap: Classifying established multiple system atrophy from the pontine sign overlooks its occurrence in spinocerebellar ataxia types 2 and 3.\n\nReference · Hazzard 8e, ch. 63, pp. 985–986, 993, Table 63-5 and Wenning et al., Mov Disord 2022, Brain MRI Markers and Exclusion Features."
+        "text": "\nTrap: Cerebellar multiple system atrophy is tempting because of the cruciform pontine signal, but that sign has limited specificity and does not outweigh similar illness in relatives.\n\nReference · Hazzard 8e, ch. 63, pp. 985–986 and 993, Table 63-5."
       }
     ],
     "sourceChecked": {
-      "release": "practice-rewrite-4",
-      "route": "practice-rewrite",
+      "release": "drill-v834",
+      "route": "unpark",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 63",
-      "locator": "Hazzard 8e, ch. 63, pp. 985–986, 993, Table 63-5 and Wenning et al., Mov Disord 2022, Brain MRI Markers and Exclusion Features",
+      "locator": "Hazzard 8e, ch. 63, pp. 985–986 and 993, Table 63-5",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-15T21:58:22+00:00"
+      "changedAt": "2026-12-16T21:56:23+00:00"
     },
     "content_changed": true,
     "topics": [
       40
-    ],
-    "retired": true,
-    "retiredReason": "Parked 16.12.2026 by Eias: not yet re-checked under the raised question standard; returns once rewritten."
+    ]
   },
   {
     "id": "mcq-47d08ffa501e75a45ba8faa6",
@@ -258482,20 +258456,20 @@
     "id": "mcq-f8e0859aaeffa8d21512a809",
     "sourceIndex": 4777,
     "kind": "practice",
-    "q": "A 57-year-old engineer was referred 5 years ago for new tactlessness, compulsive routines and excessive sweet eating. His family reports the behaviors remain unchanged. He still manages complex contracts accurately. Serial cognitive testing, structural imaging and frontal metabolism remain normal. Which diagnostic formulation best fits this course?",
+    "q": "A 62-year-old manager has 18 months of disinhibition, lost empathy and sweet craving. Relatives also report forgetfulness, and the clinic team is weighing a frontotemporal syndrome against Alzheimer disease. Which investigation would best separate the two?",
     "o": [
-      "A nonprogressive behavioral phenocopy",
-      "Possible behavioral frontotemporal dementia",
-      "Probable behavioral frontotemporal dementia",
-      "Nonamnestic mild cognitive impairment"
+      "Amyloid positron emission tomography",
+      "Structural magnetic resonance imaging",
+      "Genetic testing for a causative mutation",
+      "Neuropsychological executive testing"
     ],
     "c": 0,
     "accepted": [
       0
     ],
     "t": "Hazzard",
-    "explanation": "**A stable behavioral syndrome with preserved function and normal imaging suggests a frontotemporal dementia phenocopy.**\n\n**A. A nonprogressive behavioral phenocopy.** Persistent symptoms without functional decline or imaging abnormalities fit a mimic of the degenerative syndrome.\n**B. Possible behavioral frontotemporal dementia.** The symptom count reaches three. Even possible disease requires progressive deterioration.\n**C. Probable behavioral frontotemporal dementia.** The required functional decline and supportive regional imaging changes are both missing.\n**D. Nonamnestic mild cognitive impairment.** This category requires objective performance below expectations in a cognitive domain, whereas serial testing remains normal.\n\nTrap: Possible behavioral frontotemporal dementia is tempting from the symptom count, but the stable course fails the prerequisite of progression.\n\nReference · Hazzard 8e, ch. 63, pp. 982, 989, and ch. 59, p. 896. Rascovsky et al., Brain 2011, Table 3 and Appendix, Probable behavioral variant frontotemporal dementia.",
-    "ref": "Hazzard 8e, ch. 63, pp. 982, 989, and ch. 59, p. 896. Rascovsky et al., Brain 2011, Table 3 and Appendix, Probable behavioral variant frontotemporal dementia",
+    "explanation": "**When Alzheimer disease competes with behavioral variant frontotemporal dementia, amyloid imaging helps separate them, particularly before age 70.**\n\n**A. Amyloid positron emission tomography.** At 62, the presence of amyloid is not highly prevalent, so this test is especially useful for deciding whether Alzheimer disease explains the picture.\n**B. Structural magnetic resonance imaging.** Frontotemporal atrophy raises possible behavioral variant disease to probable. It would be the choice if the question were whether that supporting atrophy is present.\n**C. Genetic testing for a causative mutation.** A known causative mutation also supports probable disease. It would fit if the aim were that classification in a patient without atrophy but with a suspected inherited cause.\n**D. Neuropsychological executive testing.** Executive deficits can occur early in Alzheimer disease too. This testing would fit if the aim were to document an additional supporting feature of the frontotemporal syndrome.\n\nTrap: Structural magnetic resonance imaging is tempting because atrophy supports probable frontotemporal disease, but the question here is whether Alzheimer disease is the cause, which amyloid imaging addresses.\n\nReference · Hazzard 8e, ch. 63, pp. 982 and 989.",
+    "ref": "Hazzard 8e, ch. 63, pp. 982 and 989",
     "images": [],
     "topic": 6,
     "law": false,
@@ -258505,46 +258479,46 @@
     "source": "drill",
     "drillNumber": 7,
     "sourceChecked": {
-      "release": "practice-rewrite-4",
-      "route": "practice-rewrite",
+      "release": "drill-v834",
+      "route": "unpark",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 63",
-      "locator": "Hazzard 8e, ch. 63, pp. 982, 989, and ch. 59, p. 896. Rascovsky et al., Brain 2011, Table 3 and Appendix, Probable behavioral variant frontotemporal dementia",
+      "locator": "Hazzard 8e, ch. 63, pp. 982 and 989",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-15T21:58:22+00:00"
+      "changedAt": "2026-12-16T21:56:23+00:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". A nonprogressive behavioral phenocopy.** Persistent symptoms without functional decline or imaging abnormalities fit a mimic of the degenerative syndrome."
+          "body": ". Amyloid positron emission tomography.** At 62, the presence of amyloid is not highly prevalent, so this test is especially useful for deciding whether Alzheimer disease explains the picture."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Possible behavioral frontotemporal dementia.** The symptom count reaches three. Even possible disease requires progressive deterioration."
+          "body": ". Structural magnetic resonance imaging.** Frontotemporal atrophy raises possible behavioral variant disease to probable. It would be the choice if the question were whether that supporting atrophy is present."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Probable behavioral frontotemporal dementia.** The required functional decline and supportive regional imaging changes are both missing."
+          "body": ". Genetic testing for a causative mutation.** A known causative mutation also supports probable disease. It would fit if the aim were that classification in a patient without atrophy but with a suspected inherited cause."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Nonamnestic mild cognitive impairment.** This category requires objective performance below expectations in a cognitive domain, whereas serial testing remains normal."
+          "body": ". Neuropsychological executive testing.** Executive deficits can occur early in Alzheimer disease too. This testing would fit if the aim were to document an additional supporting feature of the frontotemporal syndrome."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**A stable behavioral syndrome with preserved function and normal imaging suggests a frontotemporal dementia phenocopy.**\n"
+        "text": "**When Alzheimer disease competes with behavioral variant frontotemporal dementia, amyloid imaging helps separate them, particularly before age 70.**\n"
       },
       {
         "options": [
@@ -258567,31 +258541,29 @@
         ]
       },
       {
-        "text": "\nTrap: Possible behavioral frontotemporal dementia is tempting from the symptom count, but the stable course fails the prerequisite of progression.\n\nReference · Hazzard 8e, ch. 63, pp. 982, 989, and ch. 59, p. 896. Rascovsky et al., Brain 2011, Table 3 and Appendix, Probable behavioral variant frontotemporal dementia."
+        "text": "\nTrap: Structural magnetic resonance imaging is tempting because atrophy supports probable frontotemporal disease, but the question here is whether Alzheimer disease is the cause, which amyloid imaging addresses.\n\nReference · Hazzard 8e, ch. 63, pp. 982 and 989."
       }
     ],
-    "content_changed": true,
-    "retired": true,
-    "retiredReason": "Parked 16.12.2026 by Eias: not yet re-checked under the raised question standard; returns once rewritten."
+    "content_changed": true
   },
   {
     "id": "mcq-45faa3f3aed45862274c9663",
     "sourceIndex": 4778,
     "kind": "practice",
-    "q": "A 68-year-old woman has progressive naming difficulty and loss of word meaning despite fluent speech. She regularizes irregular spellings when reading aloud. Imaging shows left anterior temporal atrophy. Her husband describes compulsive sorting of objects. Which statement best guides counseling?",
+    "q": "A 68-year-old woman has had 2 years of fluent, grammatical speech, increasingly calling objects \"things\". Told that one is a kettle, she still does not know what it is. Which further finding is most expected?",
     "o": [
-      "Loss of word meaning favors right-sided onset",
-      "Rituals fit the evolving language disorder",
-      "Recent memory is typically lost before remote memory",
-      "Impaired phrase retention explains her reading"
+      "Loss of parts of long phrases on repetition",
+      "Mispronunciation of irregularly spelled words",
+      "Inconsistent sound errors in multisyllable words",
+      "Poorer recall of recent than of remote events"
     ],
     "c": 1,
     "accepted": [
       1
     ],
     "t": "Hazzard",
-    "explanation": "**Fluent speech with loss of word meaning suggests semantic variant primary progressive aphasia. Compulsions can emerge as part of the same syndrome.**\n\n**A. Loss of word meaning favors right-sided onset.** Left-sided onset favors early language impairment, while right-sided disease can first impair recognition of familiar people.\n**B. Rituals fit the evolving language disorder.** Compulsions occur in semantic disease and can accompany progression beyond language symptoms.\n**C. Recent memory is typically lost before remote memory.** When memory becomes involved, remote knowledge can be more impaired than recall of recent events.\n**D. Impaired phrase retention explains her reading.** Poor retention of long phrases characterizes the logopenic syndrome, whereas she misreads irregular words.\n\nTrap: Impaired phrase retention can affect repetition, but her error on individual irregular words represents surface dyslexia.\n\nReference · Hazzard 8e, ch. 63, pp. 987–988 and Gorno-Tempini et al., Neurology 2011, Semantic variant.",
-    "ref": "Hazzard 8e, ch. 63, pp. 987–988 and Gorno-Tempini et al., Neurology 2011, Semantic variant",
+    "explanation": "**Fluent, grammatical speech with lost knowledge of objects indicates semantic variant primary progressive aphasia, in which irregularly spelled words are typically mispronounced (surface dyslexia).**\n\n**A. Loss of parts of long phrases on repetition.** This reflects the short-term phonologic memory deficit of the logopenic variant, whereas repetition is preserved in the semantic variant. It would be expected with slow, reduced speech and impaired syntactic comprehension.\n**B. Mispronunciation of irregularly spelled words.** Her loss of word and object meaning places her in the semantic variant, which shows surface dyslexia. Words that do not follow standard sound rules are hard for her to pronounce.\n**C. Inconsistent sound errors in multisyllable words.** This is apraxia of speech, typical of the nonfluent variant. It would be expected if her speech were labored and agrammatic with preserved understanding of single words.\n**D. Poorer recall of recent than of remote events.** When memory is involved, many patients with the semantic variant have greater deficits for remote than for recent memory. This choice would fit better if the presentation pointed to Alzheimer disease with predominant memory complaints.\n\nTrap: Loss of parts of long phrases is tempting because naming is also impaired in the logopenic variant, but that variant has slow, reduced speech rather than fluent speech with lost meaning.\n\nReference · Hazzard 8e, ch. 63, pp. 987–988.",
+    "ref": "Hazzard 8e, ch. 63, pp. 987–988",
     "images": [],
     "topic": 6,
     "law": false,
@@ -258605,34 +258577,34 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Loss of word meaning favors right-sided onset.** Left-sided onset favors early language impairment, while right-sided disease can first impair recognition of familiar people."
+          "body": ". Loss of parts of long phrases on repetition.** This reflects the short-term phonologic memory deficit of the logopenic variant, whereas repetition is preserved in the semantic variant. It would be expected with slow, reduced speech and impaired syntactic comprehension."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Rituals fit the evolving language disorder.** Compulsions occur in semantic disease and can accompany progression beyond language symptoms."
+          "body": ". Mispronunciation of irregularly spelled words.** Her loss of word and object meaning places her in the semantic variant, which shows surface dyslexia. Words that do not follow standard sound rules are hard for her to pronounce."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Recent memory is typically lost before remote memory.** When memory becomes involved, remote knowledge can be more impaired than recall of recent events."
+          "body": ". Inconsistent sound errors in multisyllable words.** This is apraxia of speech, typical of the nonfluent variant. It would be expected if her speech were labored and agrammatic with preserved understanding of single words."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Impaired phrase retention explains her reading.** Poor retention of long phrases characterizes the logopenic syndrome, whereas she misreads irregular words."
+          "body": ". Poorer recall of recent than of remote events.** When memory is involved, many patients with the semantic variant have greater deficits for remote than for recent memory. This choice would fit better if the presentation pointed to Alzheimer disease with predominant memory complaints."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Fluent speech with loss of word meaning suggests semantic variant primary progressive aphasia. Compulsions can emerge as part of the same syndrome.**\n"
+        "text": "**Fluent, grammatical speech with lost knowledge of objects indicates semantic variant primary progressive aphasia, in which irregularly spelled words are typically mispronounced (surface dyslexia).**\n"
       },
       {
         "options": [
@@ -258655,21 +258627,19 @@
         ]
       },
       {
-        "text": "\nTrap: Impaired phrase retention can affect repetition, but her error on individual irregular words represents surface dyslexia.\n\nReference · Hazzard 8e, ch. 63, pp. 987–988 and Gorno-Tempini et al., Neurology 2011, Semantic variant."
+        "text": "\nTrap: Loss of parts of long phrases is tempting because naming is also impaired in the logopenic variant, but that variant has slow, reduced speech rather than fluent speech with lost meaning.\n\nReference · Hazzard 8e, ch. 63, pp. 987–988."
       }
     ],
     "sourceOptionOrder": true,
     "sourceChecked": {
-      "release": "practice-rewrite-4",
-      "route": "practice-rewrite",
+      "release": "drill-v834",
+      "route": "unpark",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 63",
-      "locator": "Hazzard 8e, ch. 63, pp. 987–988 and Gorno-Tempini et al., Neurology 2011, Semantic variant",
+      "locator": "Hazzard 8e, ch. 63, pp. 987–988",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-15T21:58:22+00:00"
+      "changedAt": "2026-12-16T21:56:23+00:00"
     },
-    "content_changed": true,
-    "retired": true,
-    "retiredReason": "Parked 16.12.2026 by Eias: not yet re-checked under the raised question standard; returns once rewritten."
+    "content_changed": true
   },
   {
     "id": "mcq-06f30c939a733cf53bdaa2b1",
@@ -258970,20 +258940,20 @@
     "id": "mcq-47cb073e7ec63afa3fecf5b9",
     "sourceIndex": 4782,
     "kind": "practice",
-    "q": "An 80-year-old with cognitive impairment has a spontaneous parietal hemorrhage. Magnetic resonance imaging shows 11 small bilateral subcortical white matter hyperintensities and no other hemorrhagic lesions. Alternative bleeding causes have been excluded. How should the team classify cerebral amyloid angiopathy using the multispot criterion?",
+    "q": "An 80-year-old with hypertension and memory decline has a new seizure. Imaging shows an acute parietal cortical hemorrhage and several small cortical microbleeds. She is afebrile and has no known malignancy. Which underlying cause is most likely?",
     "o": [
-      "Probable disease by combined markers",
-      "Possible disease from a solitary bleed",
-      "Probable disease with tissue support",
-      "Definite disease by lobar distribution"
+      "Septic cerebral emboli",
+      "Hypertensive vascular disease",
+      "Metastatic brain tumor",
+      "Cerebral amyloid angiopathy"
     ],
-    "c": 0,
+    "c": 3,
     "accepted": [
-      0
+      3
     ],
     "t": "Hazzard",
-    "explanation": "**One lobar hemorrhage plus a qualifying white matter pattern supports probable cerebral amyloid angiopathy. The count exceeds 10 subcortical lesions.**\n\n**A. Probable disease by combined markers.** The lobar hemorrhage and multispot white matter pattern provide the required combination of hemorrhagic and nonhemorrhagic markers.\n**B. Possible disease from a solitary bleed.** This would fit one qualifying lesion in isolation, but her 11 subcortical spots add a second marker.\n**C. Probable disease with tissue support.** This designation requires biopsy evidence from a specimen containing vessels, which imaging cannot provide.\n**D. Definite disease by lobar distribution.** The highest category requires postmortem examination even when the clinical imaging pattern is characteristic.\n\nTrap: Possible disease from a solitary bleed overlooks the more than 10 subcortical lesions that meet the multispot criterion.\n\nReference · Hazzard 8e, ch. 63, pp. 993–994 and Boston criteria version 2.0, PMC11592298, sections 2 and 5.2.2.",
-    "ref": "Hazzard 8e, ch. 63, pp. 993–994 and Boston criteria version 2.0, PMC11592298, sections 2 and 5.2.2",
+    "explanation": "**In an older adult, a cortical hemorrhage with microbleeds points to cerebral amyloid angiopathy, even with coexisting hypertension, which generally causes bleeding in deep brain structures.**\n\n**A. Septic cerebral emboli.** This would be favored by fever with endocarditis, for example after cardiac surgery or with valvular heart disease.\n**B. Hypertensive vascular disease.** Hypertension is a common cause of hemorrhagic stroke, but it would be favored if the hemorrhage were in deep brain structures rather than the cortex.\n**C. Metastatic brain tumor.** Metastases are a common cause of seizures in older adults and would be favored if imaging showed a tumor in a patient with lung, breast or kidney cancer.\n**D. Cerebral amyloid angiopathy.** Amyloid deposits in small brain and leptomeningeal vessels predispose to microbleeds and larger hemorrhages, and cortical hemorrhage is common in this disorder.\n\nTrap: Hypertensive vascular disease is tempting because this patient has hypertension, but the cortical location of the bleeding argues for another cause.\n\nReference · Hazzard 8e, ch. 63, p. 994.",
+    "ref": "Hazzard 8e, ch. 63, p. 994",
     "images": [],
     "topic": 6,
     "law": false,
@@ -258993,12 +258963,12 @@
     "source": "drill",
     "drillNumber": 15,
     "sourceChecked": {
-      "release": "practice-rewrite-4",
-      "route": "practice-rewrite",
+      "release": "drill-v834",
+      "route": "unpark",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 63",
-      "locator": "Hazzard 8e, ch. 63, pp. 993–994 and Boston criteria version 2.0, PMC11592298, sections 2 and 5.2.2",
+      "locator": "Hazzard 8e, ch. 63, p. 994",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-15T21:58:22+00:00"
+      "changedAt": "2026-12-16T21:56:23+00:00"
     },
     "content_changed": true,
     "optionRationales": [
@@ -259006,34 +258976,34 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Probable disease by combined markers.** The lobar hemorrhage and multispot white matter pattern provide the required combination of hemorrhagic and nonhemorrhagic markers."
+          "body": ". Septic cerebral emboli.** This would be favored by fever with endocarditis, for example after cardiac surgery or with valvular heart disease."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Possible disease from a solitary bleed.** This would fit one qualifying lesion in isolation, but her 11 subcortical spots add a second marker."
+          "body": ". Hypertensive vascular disease.** Hypertension is a common cause of hemorrhagic stroke, but it would be favored if the hemorrhage were in deep brain structures rather than the cortex."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Probable disease with tissue support.** This designation requires biopsy evidence from a specimen containing vessels, which imaging cannot provide."
+          "body": ". Metastatic brain tumor.** Metastases are a common cause of seizures in older adults and would be favored if imaging showed a tumor in a patient with lung, breast or kidney cancer."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Definite disease by lobar distribution.** The highest category requires postmortem examination even when the clinical imaging pattern is characteristic."
+          "body": ". Cerebral amyloid angiopathy.** Amyloid deposits in small brain and leptomeningeal vessels predispose to microbleeds and larger hemorrhages, and cortical hemorrhage is common in this disorder."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**One lobar hemorrhage plus a qualifying white matter pattern supports probable cerebral amyloid angiopathy. The count exceeds 10 subcortical lesions.**\n"
+        "text": "**In an older adult, a cortical hemorrhage with microbleeds points to cerebral amyloid angiopathy, even with coexisting hypertension, which generally causes bleeding in deep brain structures.**\n"
       },
       {
         "options": [
@@ -259056,11 +259026,9 @@
         ]
       },
       {
-        "text": "\nTrap: Possible disease from a solitary bleed overlooks the more than 10 subcortical lesions that meet the multispot criterion.\n\nReference · Hazzard 8e, ch. 63, pp. 993–994 and Boston criteria version 2.0, PMC11592298, sections 2 and 5.2.2."
+        "text": "\nTrap: Hypertensive vascular disease is tempting because this patient has hypertension, but the cortical location of the bleeding argues for another cause.\n\nReference · Hazzard 8e, ch. 63, p. 994."
       }
-    ],
-    "retired": true,
-    "retiredReason": "Parked 16.12.2026 by Eias: not yet re-checked under the raised question standard; returns once rewritten."
+    ]
   },
   {
     "id": "mcq-17f3488247c30640591d893f",
@@ -259808,19 +259776,19 @@
     "id": "mcq-2f01bc7a4adaf43dd22d7f4b",
     "sourceIndex": 4791,
     "kind": "practice",
-    "q": "An 83-year-old man with advanced heart failure and chronic kidney disease is offered an elective procedure whose benefit appears only after about 2 years. His physician, who knows him well, judges from clinical experience that he has about 2 years to live. How should this estimate be read before deciding?",
+    "q": "A frail 81-year-old woman with heart failure and kidney disease is offered a preventive treatment that pays off after about 3 years. Her doctor's bedside impression is that she will live about 10 years. What is the best next step?",
     "o": [
-      "Unrelated to actual survival and best set aside",
-      "Too short; actual survival may be 3 to 5 times as long",
-      "Accurate on average, since clinical judgment tracks survival",
-      "Too long; actual survival may be a third to a fifth of it"
+      "Start the preventive treatment now",
+      "Ask her permission to share that figure",
+      "Advise her to forgo that treatment",
+      "Check it against a prognostic index"
     ],
     "c": 3,
     "accepted": [
       3
     ],
     "t": "Hazzard",
-    "explanation": "**Clinician judgment correlates with actual survival but is biased: clinicians tend to overestimate survival by a factor of 3 to 5, so a 2-year estimate may mean well under 1 year.** Prognostic indices that add age, multimorbidity and function improve accuracy and help match interventions to those likely to live long enough to benefit.\n\n**A. Unrelated to actual survival and best set aside.** Clinician estimates correlate with actual survival and so carry information; the remedy for their bias is a prognostic index, not discarding them.\n**B. Too short; actual survival may be 3 to 5 times as long.** The bias runs the other way: clinicians tend to overestimate survival, not underestimate it.\n**C. Accurate on average, since clinical judgment tracks survival.** Clinical judgment does correlate with actual survival, but it carries a systematic optimistic bias, so it is not accurate on average.\n**D. Too long; actual survival may be a third to a fifth of it.** Overestimation by a factor of 3 to 5 puts his likely survival at roughly 5 to 8 months, well short of the 2 years the procedure needs.\n\nTrap: Too short tempts because physicians are thought to be cautious, but clinician estimates overestimate survival by a factor of 3 to 5.\n\nReference · Hazzard 8e, pp. 1050–1051.",
+    "explanation": "**A bedside survival estimate tends to be too optimistic, by a factor of 3 to 5. Test it with a prognostic index when this bias could erase the margin over the time to benefit.**\n\n**A. Start the preventive treatment now.** The apparent margin rests on clinical impression alone and may not be real. Starting would suit her if a prognostic index gave about 10 years and she had discussed this and wanted treatment.\n**B. Ask her permission to share that figure.** Permission is the right opening for a prognosis talk, but this figure is not yet reliable enough to convey. It would be next if a prognostic index had produced it and it had not been discussed.\n**C. Advise her to forgo that treatment.** The bias makes benefit doubtful but does not settle it, since a third of 10 years still slightly exceeds 3 years. This would be right if a prognostic index gave less than the time to benefit.\n**D. Check it against a prognostic index.** Overestimation could put her survival at about a fifth to a third of 10 years, on either side of the 3 years needed. Indices using age, multimorbidity and function may be more accurate than clinician judgment alone.\n\nTrap: Start the preventive treatment now tempts because 10 years far exceeds 3 years, but that figure is a bedside impression, which is prone to overestimation.\n\nReference · Hazzard 8e, pp. 1050–1051.",
     "ref": "Hazzard 8e, pp. 1050–1051",
     "images": [],
     "topic": 28,
@@ -259835,34 +259803,34 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Unrelated to actual survival and best set aside.** Clinician estimates correlate with actual survival and so carry information; the remedy for their bias is a prognostic index, not discarding them."
+          "body": ". Start the preventive treatment now.** The apparent margin rests on clinical impression alone and may not be real. Starting would suit her if a prognostic index gave about 10 years and she had discussed this and wanted treatment."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Too short; actual survival may be 3 to 5 times as long.** The bias runs the other way: clinicians tend to overestimate survival, not underestimate it."
+          "body": ". Ask her permission to share that figure.** Permission is the right opening for a prognosis talk, but this figure is not yet reliable enough to convey. It would be next if a prognostic index had produced it and it had not been discussed."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Accurate on average, since clinical judgment tracks survival.** Clinical judgment does correlate with actual survival, but it carries a systematic optimistic bias, so it is not accurate on average."
+          "body": ". Advise her to forgo that treatment.** The bias makes benefit doubtful but does not settle it, since a third of 10 years still slightly exceeds 3 years. This would be right if a prognostic index gave less than the time to benefit."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Too long; actual survival may be a third to a fifth of it.** Overestimation by a factor of 3 to 5 puts his likely survival at roughly 5 to 8 months, well short of the 2 years the procedure needs."
+          "body": ". Check it against a prognostic index.** Overestimation could put her survival at about a fifth to a third of 10 years, on either side of the 3 years needed. Indices using age, multimorbidity and function may be more accurate than clinician judgment alone."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Clinician judgment correlates with actual survival but is biased: clinicians tend to overestimate survival by a factor of 3 to 5, so a 2-year estimate may mean well under 1 year.** Prognostic indices that add age, multimorbidity and function improve accuracy and help match interventions to those likely to live long enough to benefit.\n"
+        "text": "**A bedside survival estimate tends to be too optimistic, by a factor of 3 to 5. Test it with a prognostic index when this bias could erase the margin over the time to benefit.**\n"
       },
       {
         "options": [
@@ -259885,20 +259853,18 @@
         ]
       },
       {
-        "text": "\nTrap: Too short tempts because physicians are thought to be cautious, but clinician estimates overestimate survival by a factor of 3 to 5.\n\nReference · Hazzard 8e, pp. 1050–1051."
+        "text": "\nTrap: Start the preventive treatment now tempts because 10 years far exceeds 3 years, but that figure is a bedside impression, which is prone to overestimation.\n\nReference · Hazzard 8e, pp. 1050–1051."
       }
     ],
     "content_changed": true,
     "sourceChecked": {
-      "release": "v736",
-      "route": "fix78-harden",
+      "release": "drill-v834",
+      "route": "unpark",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 67",
-      "locator": "pp. 1050–1051",
+      "locator": "Hazzard 8e, pp. 1050–1051",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-13T23:56:58+02:00"
-    },
-    "retired": true,
-    "retiredReason": "Parked 16.12.2026 by Eias: not yet re-checked under the raised question standard; returns once rewritten."
+      "changedAt": "2026-12-16T21:56:23+00:00"
+    }
   },
   {
     "id": "mcq-af1c88c8c99826135bc03eb4",
