@@ -2,7 +2,7 @@
 :root {
   --toggle-type:calc(14px * var(--fs,1));
   --toggle-face:max(25px,calc(28px * var(--fs,1)));
-  --toggle-hit:max(34px,calc(var(--toggle-face) + 8px));
+  --toggle-hit:max(var(--tap-min,44px),calc(var(--toggle-face) + 8px));
   --sheet-floor:calc(var(--vv-bottom-gap,0px) + var(--nav-bar-height,calc(52px + env(safe-area-inset-bottom))));
   --sheet-edge:color-mix(in srgb,var(--rule) 48%,transparent);
 }

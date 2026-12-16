@@ -271,6 +271,11 @@ body #panel [data-pane=tools] .settings-exam-date.settings-active-section>#examD
 @media(min-width:900px) {
   :root {--app-gutter:24px}
   body #desk .dashboard-intro {max-width:none}
+  /* Keep the outer column and panel space. Centre the reading surface
+     at a measure that scales with the selected body type. */
+  body :is(.reading-copy:not(.drug-index),#mcqViewport .mcq-question) {
+    max-inline-size:calc(40 * var(--type-body));margin-inline:auto;
+  }
 }
 /* One reading column on wide screens (Eias: about 1,100-1,200 CSS px), the same for every page. */
 @media (min-width:1200px) {
