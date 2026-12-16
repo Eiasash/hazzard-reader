@@ -1,20 +1,66 @@
+// A tab can survive the browser closing its IndexedDB connections.
+// Share opens, not transactions or data, between callers of each database.
+self.HazzardDatabase = (name, create, blocked, disconnected) => {
+  let current, opening;
+  function forget(db) {
+    if (current !== db) return;
+    current = null;
+    db.close();
+    disconnected?.();
+  }
+  function open() {
+    if (current) return Promise.resolve(current);
+    return opening ||= new Promise((resolve, reject) => {
+      const req = indexedDB.open(name, 1);
+      let cancelled = false;
+      req.onupgradeneeded = () => create(req.result);
+      req.onerror = () => reject(req.error);
+      if (blocked) req.onblocked = () => { cancelled = true; reject(Error(blocked)); };
+      req.onsuccess = () => {
+        const db = req.result;
+        if (cancelled) { db.close(); return; }
+        db.onclose = db.onversionchange = () => forget(db);
+        current = db;
+        resolve(db);
+      };
+    }).finally(() => { opening = null; });
+  }
+  async function run(stores, mode, work, options) {
+    for (let attempt = 0; ; attempt++) {
+      const db = current || await open();
+      try {
+        let tx;
+        try { tx = db.transaction(stores, mode, options); }
+        catch (error) {
+          if (!options || error.name !== 'TypeError') throw error;
+          tx = db.transaction(stores, mode);
+        }
+        return await new Promise((resolve, reject) => {
+          let result;
+          tx.oncomplete = () => resolve(result?.result);
+          tx.onabort = () => reject(tx.error || new DOMException('Transaction aborted', 'AbortError'));
+          try { result = work(tx); }
+          catch (error) { tx.abort(); reject(error); }
+        });
+      } catch (error) {
+        // A failed/aborted transaction has not committed. Retry once on
+        // a new connection. Never turn a quota or data failure into success.
+        if (attempt || !['InvalidStateError', 'AbortError'].includes(error.name)) throw error;
+        forget(db);
+      }
+    }
+  }
+  return {open, run};
+};
+
 /* Content-free diagnostics shared by the page and service worker. */
 self.HazzardHealth = (() => {
-  let connection;
   const now = () => new Date().toISOString();
-  function database() {
-    if (!connection) connection = new Promise((resolve,reject) => {
-      const req=indexedDB.open('hazzard-reader-diagnostics-v1',1);
-      req.onupgradeneeded=()=>{
-        req.result.createObjectStore('releases',{keyPath:'version'});
-        req.result.createObjectStore('errors',{autoIncrement:true});
-        req.result.createObjectStore('last');
-      };
-      req.onsuccess=()=>{const db=req.result;db.onversionchange=()=>{db.close();connection=null};resolve(db)};
-      req.onerror=()=>reject(req.error);
-    }).catch(e=>{connection=null;throw e});
-    return connection;
-  }
+  const database = HazzardDatabase('hazzard-reader-diagnostics-v1',db=>{
+    db.createObjectStore('releases',{keyPath:'version'});
+    db.createObjectStore('errors',{autoIncrement:true});
+    db.createObjectStore('last');
+  });
   function errorType(e) {
     const name=e?.name;
     return ['TypeError','ReferenceError','SyntaxError','RangeError','AbortError','QuotaExceededError','NotFoundError','InvalidStateError','NetworkError','SecurityError','DataError','TimeoutError'].includes(name)?name:'Error';
@@ -33,11 +79,7 @@ self.HazzardHealth = (() => {
   }
   async function write(store,operation) {
     try{
-      const db=await database();
-      await new Promise((resolve,reject)=>{
-        const tx=db.transaction(store,'readwrite');tx.oncomplete=resolve;tx.onabort=()=>reject(tx.error);
-        operation(tx.objectStore(store));
-      });
+      await database.run(store,'readwrite',tx=>operation(tx.objectStore(store)));
     }catch{} // Diagnostics storage is optional.
   }
   // Keep code locations only. Never persist the exception text, function names or a URL's query or hash.
@@ -171,10 +213,7 @@ self.HazzardHealth = (() => {
   async function release(current,via){
     if(!version(current))return;
     try{
-      const db=await database();
-      await new Promise((resolve,reject)=>{
-        const tx=db.transaction(['releases','errors','last'],'readwrite');
-        tx.oncomplete=resolve;tx.onabort=()=>reject(tx.error);
+      await database.run(['releases','errors','last'],'readwrite',tx=>{
         const history=tx.objectStore('releases'),errors=tx.objectStore('errors'),last=tx.objectStore('last');
         const list=history.getAll();
         list.onsuccess=()=>{
@@ -213,8 +252,7 @@ self.HazzardHealth = (() => {
     return {errors:errors.length,releases:releases.length,updateEvents:updates.length,lastUpdateError:!!failure};
   }
   async function rows(name){
-    const db=await database();
-    const list=await new Promise((resolve,reject)=>{const r=db.transaction(name).objectStore(name).getAll();r.onsuccess=()=>resolve(r.result);r.onerror=()=>reject(r.error)});
+    const list=await database.run(name,'readonly',tx=>tx.objectStore(name).getAll());
     return name==='errors'?list.map(cleanError):list;
   }
   // Plain sentences for the screen. Raw browser text stays out of view; callers log the cause with error().

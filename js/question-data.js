@@ -18,7 +18,8 @@ window.HazzardQuestionData = (() => {
     return assignment?{...q,chapter:assignment[0],chapterTitle:assignment[1]}:q;
   });}
   function readerRows(path){return Promise.all([json(path),assignments()]).then(([rows,chapters])=>placed(rows,chapters));}
-  // The two tracks share a date. Reuse any paper already opened in full.
+  // Chapter and sitting lists cache just the stems. Both tracks can also
+  // reuse a paper already opened in full.
   const sittings=new Map(),stems=new Map();
   const sittingKey=name=>name.replace(/-(?:Subspec|Basic)$/,'');
   function sittingStems(key){
@@ -30,6 +31,7 @@ window.HazzardQuestionData = (() => {
     }
     return stems.get(key);
   }
+  const chapterStems=chapter=>sittingStems('chapter-'+chapter);
   function sittingRows(name){
     const key=sittingKey(name);
     if(!sittings.has(key))sittings.set(key,readerRows('data/mcq/sittings/'+encodeURIComponent(key)+'.json')
@@ -37,8 +39,28 @@ window.HazzardQuestionData = (() => {
       .catch(error=>{sittings.delete(key);throw error;}));
     return sittings.get(key);
   }
+  // The same ordered files serve the full directory and individual chapter
+  // searches. Each row pairs its placed catalogue entry with its choices.
+  const searchFiles=new Map();
+  function searchPart(key){
+    if(!searchFiles.has(key)){
+      const request=json('data/mcq/search/'+key+'.json').catch(error=>{searchFiles.delete(key);throw error;});
+      searchFiles.set(key,request);
+    }
+    return searchFiles.get(key);
+  }
+  let searchRows;
+  function allRows(){
+    return searchRows ||= searchPart('parts')
+      .then(({count})=>Promise.all(Array.from({length:count},(_,i)=>searchPart(i))))
+      .then(parts=>parts.flat()).catch(error=>{searchRows=null;throw error;});
+  }
+  async function searchOptions(){
+    return Object.fromEntries((await allRows()).filter(([,options])=>options).map(([q,options])=>[q.id,options]));
+  }
   function catalog(){
-    return catalogPromise ||= readerRows('data/mcq/catalog.json').then(items=>{
+    return catalogPromise ||= allRows().then(rows=>{
+      const items=rows.map(([q])=>({...q}));
       byId=new Map(items.map(q=>[q.id,q]));
       for(const [id,question] of bodies)if(byId.has(id))Object.assign(byId.get(id),question);
       return items;
@@ -92,7 +114,7 @@ window.HazzardQuestionData = (() => {
   function loadSearchText(){
     return searchTextPromise ||= Promise.all([
       catalog(),
-      json('data/mcq/search-options.json'),
+      searchOptions(),
       fetch('data/mcq/search-text.json').then(r=>r.ok?r.json():null).catch(()=>null)
     ]).then(([items,options,extra])=>{
       const extraById=new Map();
@@ -116,5 +138,5 @@ window.HazzardQuestionData = (() => {
     }).catch(e=>{searchTextPromise=null;throw e;});
   }
   async function full(){return hydrate(await catalog());}
-  return {catalog,hydrate,ready,full,loadStems,loadSearchText,sittingKey,sittingRows,sittingStems};
+  return {catalog,searchOptions,searchPart,hydrate,ready,full,loadStems,loadSearchText,sittingKey,sittingRows,sittingStems,chapterStems};
 })();

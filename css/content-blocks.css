@@ -95,7 +95,7 @@ body :is(#reader #copy,#mcqViewport,#flashcardView,#panel #cramBody,#panel #revi
   border-inline-start:3px solid var(--note-edge);padding:.55em var(--reading-inset);
   margin-inline:0;font:var(--content-text,400 var(--type-body)/1.5 var(--reading));
   &:is(details) {
-    background:transparent;border-inline-start-color:var(--control);padding-block:0 .35em;
+    padding-block:0 .35em;
     & > :not(summary) {background:none;border:0;padding:0;margin:0 0 .35em}
   }
 }
@@ -263,7 +263,11 @@ body #reader #copy.reading-copy details.reading-table>summary.reading-table-titl
 }
 .reading-table-count {white-space:nowrap}
 .reading-table-count::before {content:"·";margin-inline-end:.42em}
-.reading-table-subject {display:block;overflow-wrap:anywhere;text-align:start}
+body #reader #copy.reading-copy details.reading-table>summary.reading-table-title>.reading-table-subject {
+  display:block;overflow-wrap:anywhere;text-align:start;margin:0;padding:0;
+  font:inherit!important;color:inherit;
+  & > p {padding:0;margin:0;font:inherit;color:inherit}
+}
 body #reader #copy.reading-copy .reading-table-frame :is(button,summary):focus-visible {outline-offset:-3px}
 body #reader #copy.reading-copy details.reading-table>table {
   box-sizing:border-box;inline-size:100%;min-inline-size:0;margin:0;border:0;border-collapse:collapse;

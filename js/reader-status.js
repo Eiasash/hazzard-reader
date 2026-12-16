@@ -1,7 +1,6 @@
 /* Release status is transient UI only; it never writes notebook data. */
 (() => {
-  const VERSION = 'v801', RELEASED = '15.12.2026';
-  window.HazzardRelease = Object.freeze({version:VERSION});
+  const VERSION = 'v809', RELEASED = '16.12.2026';
   function isSlowNet() {
     const conn = navigator.connection;
     if (conn?.saveData || conn?.type === 'cellular') return true;
@@ -209,9 +208,11 @@
     }
     function requestStatus() {
       const message={type:'HAZZARD_OFFLINE_STATUS'};
-      sw?.controller?.postMessage(message);
-      const next=registration?.waiting;
-      if(next?.state==='installed'&&!checked.has(next))next.postMessage(message);
+      try{
+        sw?.controller?.postMessage(message);
+        const next=registration?.waiting;
+        if(next?.state==='installed'&&!checked.has(next))next.postMessage(message);
+      }catch{retryWhenVisible();}
       render();
     }
     function confirmedOffline(worker) {
@@ -233,10 +234,11 @@
         // No reply in time means unknown (the worker may be busy), not "missing": null never starts a fresh download.
         const timer=setTimeout(()=>finish(null),3000);
         sw.addEventListener('message',receive);
-        try {worker.postMessage({type:'HAZZARD_OFFLINE_STATUS'});} catch {finish(false);}
+        try {worker.postMessage({type:'HAZZARD_OFFLINE_STATUS'});} catch {finish(null);retryWhenVisible();}
       });
     }
     function prepareCold(fresh=false) {
+      retryWhenVisible();
       return new Promise((resolve,reject) => {
         const loader=new Worker(new URL('sw.js?prepare='+encodeURIComponent(VERSION)+(fresh?'&fresh=1':''),location.href));
         const fail=error=>{loader.terminate();reject(error);};
@@ -253,7 +255,7 @@
           if(data.nextVersion){
             loader.terminate();
             trace('release changed',{nextVersion:data.nextVersion});
-            checkReplacement();
+            checkReplacement(data.nextVersion);
             resolve();return;
           }
           if(data.error){
@@ -320,18 +322,19 @@
         // Use fresh worker dependencies on new installations. Already installed
         // copies are protected by the release-specific import in sw.js.
         const reg=prior||await sw.register('sw.js',{updateViaCache:'none'});
-        if(prior)prior.update().catch(()=>{});
+        if(prior&&!prior.installing&&!prior.waiting)prior.update().catch(()=>{});
         if(!reg)throw Object.assign(Error('This browser cannot keep an offline copy.'),{offlineUnsupported:true});
-        registration=reg;
-        reg.onupdatefound=()=>watch(reg.installing);
-        watch(reg.installing);
-        watch(reg.waiting);
+        track(reg);
         requestStatus();
-        const readyReg=await sw.ready.catch(()=>null);
-        const worker=sw.controller||readyReg?.active;
+        const worker=sw.controller||reg.active;
+        // A lost or superseded first install can leave sw.ready pending
+        // forever. On first claim controllerchange resumes registration.
+        if(!worker){retryWhenVisible();return;}
         await handoffFirstVisit?.(worker,slowNet);
         step='status';
         const alreadyReady=await confirmedOffline(worker);
+        probeAgain=alreadyReady==null&&!switched(worker);
+        if(probeAgain)retryWhenVisible();
         // sw.ready can precede clients.claim on first install. Only an actual different controller rules out this worker.
         const eligible=()=>navigator.onLine&&!complete&&!switched(worker)&&(!sw.controller||sw.controller===worker)&&!reg.waiting&&!(reg.installing&&prior?.active);
         if((alreadyReady===false||manual&&!alreadyReady)&&!slowNet&&eligible()){
@@ -342,7 +345,6 @@
           preparing=true;progress=0;render();
           step='download';
           await prepareCold();
-          await sw.ready.catch(()=>{});
           requestStatus();
         }
       })().catch(error=>{
@@ -353,26 +355,68 @@
       render();
       return starting;
     }
-    // Let the obsolete worker finish failing before asking Chrome for the replacement.
-    let replacing=false;
-    function checkReplacement(){
-      if(replacing||!registration||!navigator.onLine)return;
-      replacing=true;
-      const pending=registration.installing;
-      const retry=()=>{
-        if(pending?.state==='installing')return;
-        pending?.removeEventListener('statechange',retry);
-        registration.update().catch(error=>HazzardHealth.error('update check',error)).finally(()=>{replacing=false;});
-      };
-      pending?.addEventListener('statechange',retry);
-      retry();
+    // Losing the controlling worker can also invalidate the registration
+    // held by this page. Always resolve the current registration by scope.
+    let rollover='', recoveryTimer, retryDelay=3000, probeAgain=false;
+    function track(reg){
+      registration=reg;
+      reg.onupdatefound=()=>watch(reg.installing);
+      watch(reg.installing);
+      watch(reg.waiting);
+    }
+    function retryWhenVisible(delay=retryDelay){
+      clearTimeout(recoveryTimer);
+      if(!sw||!navigator.onLine||document.hidden||applying||saveError||updateError)return;
+      recoveryTimer=setTimeout(reconcile,delay);
+    }
+    function checkReplacement(target){
+      rollover=workerIsNewer(target)?target:rollover||VERSION;
+      retryWhenVisible(0);
+    }
+    async function reconcile(){
+      if(!sw||!navigator.onLine||document.hidden||applying)return;
+      if(reloadOnly()||rollover&&waiting()){
+        // Never replace an answer screen or an editor under the reader.
+        if(document.querySelector('#readerViewport:not([hidden]):not([inert]) #mcqViewport.question-run:not([hidden]),#markBar:not([hidden]),#highlightEditor:not([hidden])')||
+           document.activeElement?.matches('input,textarea,[contenteditable=true]')){
+          retryWhenVisible(5000);
+          return;
+        }
+        if(!saveError&&!updateError)await applyUpdate(null);
+        return;
+      }
+      try{
+        const current=await sw.getRegistration();
+        if(!current||!(current.active||current.installing||current.waiting)){
+          if(registration)rollover ||= VERSION;
+          registration=null;
+          complete=false;
+          if(!starting)registerReader();
+        }else{
+          if(current!==registration)track(current);
+          if(!current.installing&&!current.waiting&&!starting&&!switched()){
+            if(probeAgain||!complete&&!prepareError&&!isSlowNet())registerReader();
+            else if(rollover)await current.update();
+          }
+          requestStatus();
+        }
+      }catch(error){HazzardHealth.error('update check',error);}
+      if(rollover||installing()||!sw.controller||preparing||probeAgain){
+        retryDelay=Math.min(30000,retryDelay*2);
+        retryWhenVisible();
+      }
     }
     function watch(worker) {
       if (!worker || watched.has(worker)) return;
       watched.add(worker);
-      if(worker.state==='installing')progress=null;
+      if(worker.state==='installing'){
+        progress=null;
+        if(preparing)rollover ||= VERSION;
+        retryWhenVisible();
+      }
       worker.addEventListener('statechange', () => {
         if(worker.state==='redundant')progress=null;
+        if(!sw.controller||rollover)retryWhenVisible();
         requestStatus();
       });
       render();
@@ -471,11 +515,13 @@
     addEventListener('online', () => { updateError = ''; requestStatus(); if (!retryRebuild) registerReader(); });
     addEventListener('offline', requestStatus);
     addEventListener('hazzard-storage-status', render);
+    document.addEventListener('reader-route-ready',()=>{if(rollover)retryWhenVisible(0);});
     document.addEventListener('visibilitychange', () => {
       if(document.hidden||applying)return;
-      if(registerWhenVisible)registerReader();
+      if(registerWhenVisible||!sw?.controller||!registration?.active)registerReader();
+      else if(navigator.onLine)registration.update().catch(()=>retryWhenVisible());
       requestStatus();
-      if(navigator.onLine)registration?.update().catch(()=>{});
+      if(rollover)retryWhenVisible(0);
     });
     if (sw) {
       sw.addEventListener('message', async event => {
@@ -483,11 +529,14 @@
         const source=event.source;
         if(!source?.scriptURL||new URL(source.scriptURL).origin!==location.origin||new URL(source.scriptURL).pathname!==new URL('sw.js',location.href).pathname)return;
         if(data?.type==='HAZZARD_ERROR_CONTEXT'){event.ports[0]?.postMessage(HazzardHealth.context());return;}
-        if(data?.type==='HAZZARD_RELEASE_CHANGED'){checkReplacement();return;}
+        if(data?.type==='HAZZARD_RELEASE_CHANGED'){checkReplacement(data.nextVersion);return;}
         if(data?.type!=='HAZZARD_OFFLINE_STATUS')return;
         if(/^v\d+$/.test(data.version))versions.set(source,data.version);
         if(!Number.isFinite(data.progress) && source.state==='installed'){
-          if(!registration)registration=await sw.getRegistration();
+          if(source!==registration?.waiting){
+            const reg=await sw.getRegistration();
+            if(reg)track(reg);
+          }
           if(source===registration?.waiting)checked.add(source);
         }
         if(Number.isFinite(data.progress)){
@@ -502,8 +551,13 @@
           complete = !rebuilding && data.version === VERSION && data.complete === true;
           if(complete&&!registration?.installing)progress=null;
           otherCopyReady = data.version !== VERSION && data.complete === true;
+          if(workerIsNewer(data.version))rollover=data.version;
+          else if(complete&&!workerIsNewer(rollover)&&!registration?.installing&&!registration?.waiting){
+            rollover='';retryDelay=3000;probeAgain=false;
+          }
         }
         render();
+        if(rollover&&(waiting()||reloadOnly()))retryWhenVisible(0);
         if(source===refreshWorker&&typeof data.refreshReady==='boolean'){
           refreshWorker=null;
           if(data.complete===true&&data.refreshReady&&workerIsNewer(data.version)&&source.state==='installed')applyUpdate(null,source);
@@ -518,7 +572,15 @@
         refreshWorker=worker;
         worker.postMessage({type:'HAZZARD_OFFLINE_STATUS',reloadStartedAt:performance.timeOrigin});
       }).catch(()=>{refreshWorker=null;});
-      sw.addEventListener('controllerchange', () => { trace('controller changed');complete = false; otherCopyReady=false; requestStatus(); });
+      sw.addEventListener('controllerchange', () => {
+        trace('controller changed');complete=false;otherCopyReady=false;
+        if(!sw.controller)checkReplacement();
+        else if(!applying){
+          requestStatus();
+          if(!starting)registerReader();
+          else retryWhenVisible();
+        }
+      });
       document.getElementById('redownloadOffline')?.addEventListener('click',downloadAgain);
       document.getElementById('downloadOffline')?.addEventListener('click',()=>retryRebuild?downloadAgain():registerReader(true));
       navigator.connection?.addEventListener('change', () => { render(); if (!complete && !preparing && !starting && !isSlowNet()) registerReader(); });

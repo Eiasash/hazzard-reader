@@ -274,13 +274,12 @@ window.HazzardCreateNotebook=reader=>{
           }
         }
       }catch{problem(data,'Some question details could not be loaded.');}
-      const tags=new Map(HazzardPlan.TAGS);
       function question(qid,item,kind){
         const id=HazzardMCQ.currentId(qid),q=byId.get(id);
         const [ch,title]=notebookQuestionGroup(q,articles,sources);
         const heading=description(q);
         add(ch,{kind,ch,item,id:item.id,qid:id,heading,unplaced:!!q?.retired,
-          title:kind==='note'?[item.rule,tags.get(item.tag)].filter(Boolean).join(' · '):''},title);
+          title:kind==='note'?[item.rule,HazzardPlan.noteTag(item)].filter(Boolean).join(' · '):''},title);
       }
       for(const item of answers)question(item.questionId,item,'answer');
       for(const item of errors)question(item.id,item,'note');
@@ -349,7 +348,7 @@ window.HazzardCreateNotebook=reader=>{
   function destination(r){
     const m=r.item,base='?chapter='+encodeURIComponent(r.ch);
     const source=typeOf(r),focus=source==='Summary'?'&focus=full':source==='Revision'?'&focus=revision':'';
-    if(r.kind==='note')return HazzardEvidence.questionURL(r.qid);
+    if(r.kind==='note')return HazzardEvidence.questionURL(r.qid)+'&errorNote=1';
     if(r.kind==='answer')return HazzardEvidence.questionURL(r.qid)+'&answerHighlight='+encodeURIComponent(r.id);
     if(r.kind==='table')return '?'+m.route+'&savedTable='+encodeURIComponent(m.tableId);
     if(r.kind==='place')return base+focus+'#bm-'+m.at;

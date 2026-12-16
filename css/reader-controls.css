@@ -2,7 +2,7 @@
 :root {
   --toggle-type:calc(14px * var(--fs,1));
   --toggle-face:max(25px,calc(28px * var(--fs,1)));
-  --toggle-hit:max(34px,calc(var(--toggle-face) + 8px));
+  --toggle-hit:max(var(--tap-min,44px),calc(var(--toggle-face) + 8px));
   --sheet-floor:calc(var(--vv-bottom-gap,0px) + var(--nav-bar-height,calc(52px + env(safe-area-inset-bottom))));
   --sheet-edge:color-mix(in srgb,var(--rule) 48%,transparent);
 }
@@ -41,6 +41,7 @@ body :is(.choice-chips>button,.directory-types>button,button[data-filter-unanswe
   &:is(.directory-topic-list label) {
     inline-size:100%;justify-content:flex-start;white-space:normal;
     & bdi {flex:1;min-width:0}
+    & .sheet-detail:not([hidden]) {display:block;font-weight:400;margin-block-start:2px}
     & small {font:inherit;font-variant-numeric:tabular-nums}
     &:has(>input:checked) {--toggle-fill:var(--accent-soft);color:var(--ink);font-weight:600}
     &::before {border-radius:10px}
@@ -56,6 +57,18 @@ body :is(#copy,#tableViewer) :is(.reading-asked,.exam-count-toggle,.asked-questi
   margin-inline-start:.28em;
 }
 body button[data-filter-unanswered] {justify-self:start;align-self:center}
+/* A checked row has the same visible mark in light and dark themes.
+   The native checkbox owns keyboard state and the entire row hit area. */
+.sheet-list .sheet-check {
+  display:grid;place-items:center;flex:none;box-sizing:border-box;
+  inline-size:1.3em;block-size:1.3em;border:1px solid var(--muted);border-radius:4px;
+  color:var(--primary-text);pointer-events:none;
+  & svg.ic {visibility:hidden;width:1.12em;height:1.12em;stroke-width:3}
+}
+.sheet-list input:checked + .sheet-check {
+  background:var(--primary-blue);border-color:var(--primary-blue);
+  & svg.ic {visibility:visible}
+}
 .directory-topic-selection {flex:1;text-align:end}
 .directory-topic-actions button:last-child {margin-inline-start:auto}
 body #statsViewport div.topic-performance-row>span {font-weight:400;color:var(--muted)}

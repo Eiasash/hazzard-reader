@@ -1,60 +1,31 @@
 window.HazzardCreateChapterSearch=reader=>{
   const {$,$$,examYieldRank,manifestChapters,macroYield,baseChapterId,orderedChapters,ensureChapterRows,readingJSON,cleanSearchSnippet,searchLabel,scrollPositions,snippetDirection,notebookElement,notebookTitle,notebookQuestionGroup,scripts,searchWord}=reader;
- let fullTextIndex=null,bankTextIndex=null,searchTicket=0,searchTimer;
- const indexedChapters=new Map();
- const indexListeners=new Set();
- async function chapterIndex(){
-   function accept([id,blocks,kinds={},tables=[]]){
-     const entry=manifestChapters.find(e=>String(e.number)===String(id));
-     if(!entry)return;
-     const chapter={entry,blocks,kinds,tables};
-     indexedChapters.set(id,chapter);
-     for(const notify of indexListeners)notify(chapter);
+let searchTicket=0,searchTimer;
+const chapters=new Map(manifestChapters.map(entry=>[String(entry.number),entry]));
+// Use the longest necessary run in the query and its clinical alias. A
+// candidate group still has to pass the ordinary matcher. If no complete
+// matches exist, look up substrings in the same directory for partial hits.
+const anchor=text=>(text.match(/[0-9a-z_\u05d0-\u05ea]+/g)||[]).sort((a,b)=>b.length-a.length)[0];
+async function searchParts(read,query,partial){
+  const {count,buckets}=await read('parts');
+  const key=anchor(query);
+  if(!key)return Array.from({length:count},(_,i)=>i);
+  const found=new Set();
+  if(partial){
+    const parts=await Promise.all(Array.from({length:buckets},(_,i)=>read('terms-'+i)));
+    for(const part of parts)for(const word in part){
+      if(word.includes(key))for(const i of part[word])found.add(i);
+    }
+  }else{
+    const alias=clinicalAliases.get(query)?.term;
+    for(const word of [key,alias&&anchor(alias)]){
+      if(!word)continue;
+      const group=(word.charCodeAt(0)+word.charCodeAt(word.length-1)+word.length)%buckets;
+      const terms=await read('terms-'+group);
+      if(Object.hasOwn(terms,word))for(const i of terms[word])found.add(i);
+    }
   }
-  return fullTextIndex ||= fetch('data/search-index.json').then(async response=>{
-    if(!response.ok)throw Error('Search index unavailable');
-    if(!response.body||!window.TextDecoderStream){
-      (await response.json()).forEach(accept);
-    }else{
-      // Each complete child array is a chapter. Ignore brackets inside JSON strings.
-      const reader=response.body.pipeThrough(new TextDecoderStream()).getReader();
-      let depth=0,quoted=false,escaped=false,partial='';
-      for(;;){
-        const {value,done}=await reader.read();if(done)break;
-        let start=0;
-        for(let i=0;i<value.length;i++){
-          const c=value[i];
-          if(quoted){if(escaped)escaped=false;else if(c==='\\')escaped=true;else if(c==='"')quoted=false;continue;}
-          if(c==='"')quoted=true;
-          else if(c==='['){if(++depth===2)start=i;}
-          else if(c===']'&&--depth===1){accept(JSON.parse(partial+value.slice(start,i+1)));partial='';}
-        }
-        if(depth>=2)partial+=value.slice(start);
-      }
-      if(depth||quoted||!indexedChapters.size)throw Error('Incomplete search index');
-    }
-    return {failed:[]};
-  }).catch(()=>{fullTextIndex=null;return {failed:manifestChapters.filter(e=>!indexedChapters.has(String(e.number)))};});
-}
-const yieldToReader=macroYield;
-function bankSearchIndex(){
-  return bankTextIndex ||= Promise.all([
-    HazzardQuestionData.catalog(),readingJSON('data/mcq/search-options.json'),
-    readingJSON('data/mcq/reader-chapters.json').catch(()=>({}))
-  ]).then(async ([catalog,options,chapters])=>{
-    const rows=[];let slice=performance.now();
-    for(const item of catalog){
-      if(item.retired)continue;
-      const choices=options[item.id];
-      if(!choices)continue;
-      const stem=item.q;
-      const chapter=chapters[item.id];
-      rows.push({item:chapter?{...item,chapter:chapter[0],chapterTitle:chapter[1]}:item,
-        fields:[stem,...choices,item.id].map(cleanSearchSnippet)});
-      if(performance.now()-slice>12){await yieldToReader();slice=performance.now();}
-    }
-    return rows;
-  }).catch(error=>{bankTextIndex=null;throw error;});
+  return [...found];
 }
 // The heading and the term to search in the text for each clinical alias.
 const clinicalAliases = new Map([
@@ -153,6 +124,7 @@ function libraryMatcher(query,includePartial){
   function match(text,title=false){
     if(!text)return null;
     const lower=text.toLowerCase();
+    if(!lower.includes(words[0])&&(!alias||!lower.includes(alias)))return null;
     function find(term,partial){
       let first=null;
       for(let at=lower.indexOf(term);at>=0;at=lower.indexOf(term,at+term.length)){
@@ -268,7 +240,8 @@ function showLibrarySearch(active){
   status.hidden=!query;status.textContent=query?'Searching…':'';
   showLibrarySearch(!!query);
   if(!query)return;
-  await scripts(['chapter-content','exam-evidence','search-terms','question-data']);
+  const sections=chapterOnly?null:readingJSON('data/search-sections.json').catch(()=>({}));
+  await scripts(['chapter-content','search-terms']);
   if(ticket!==searchTicket)return;
    const match=libraryMatcher(query,true),rows=[],seen=new Set(),problems=[];
    const bookOrder=(a,b)=>Number(!/^\d+$/.test(a))-Number(!/^\d+$/.test(b))||String(a).localeCompare(String(b),'en',{numeric:true});
@@ -294,8 +267,6 @@ function showLibrarySearch(active){
     const chapter=baseChapterId(entry.number);
     return {chapter,label:notebookTitle(chapter)};
   };
-  const sources=[];
-  const load=(name,fn)=>sources.push(Promise.resolve().then(fn).catch(()=>problems.push(name+' unavailable.')));
   if(wants('summary')||wants('book')){
     const term=HazzardSearchTerms.compile(query),preferred=clinicalAliases.get(term.text)?.chapter;
     for(const entry of orderedChapters){
@@ -316,10 +287,34 @@ function showLibrarySearch(active){
     }
    }
    if(!chapterOnly)showFirstMatches();
-   if(!chapterOnly&&(wants('summary')||wants('book')||wants('table')||wants('question')))load('Book and summary search',async ()=>{
-     const loadingIndex=chapterIndex();
-     const testSections=await readingJSON('data/search-sections.json').catch(()=>({}));
+   if(!chapterOnly){
+     // Let a title or clinical alias open immediately, even on a slow connection.
+     if(earlyMatchCount)await macroYield();
      if(ticket!==searchTicket)return;
+     const literal=query.toLowerCase(),tasks=[];
+     const testSections=await sections;
+     if(ticket!==searchTicket)return;
+     function source(name,read,scan){
+       const visited=new Set();
+       const run=async partial=>{
+         const ids=await searchParts(read,literal,partial);
+         const consume=async()=>{
+           let slice=performance.now();
+           while(ticket===searchTicket&&ids.length){
+             const id=ids.shift();
+             if(visited.has(id))continue;
+             visited.add(id);
+             const rows=await read(id);
+             if(ticket!==searchTicket)return;
+             scan(rows);
+             showFirstMatches();
+             if(performance.now()-slice>12){await macroYield();slice=performance.now();}
+           }
+         };
+         await Promise.all(Array.from({length:Math.min(4,ids.length)},consume));
+       };
+       tasks.push(partial=>run(partial).catch(()=>problems.push(name+' unavailable.')));
+     }
      function scanChapter({entry,blocks,kinds,tables}){
        const id=String(entry.number),info=place(entry),summary=entry.kind==='study'||id==='articles';
        const hasText=wants(summary?'summary':'book'),tests=testSections[id]||[];
@@ -356,63 +351,54 @@ function showLibrarySearch(active){
           heading:true,number:true,source:'Table',href:'?chapter='+encodeURIComponent(id)+'#search-'+encodeURIComponent(JSON.stringify(dest)),tableCaption:true});
       }
      }
-     const pending=new Set(indexedChapters.values());
-     let wake;
-     const notify=chapter=>{pending.add(chapter);wake?.();};
-     indexListeners.add(notify);
-     let done=false;
-     loadingIndex.then(loaded=>{
-       done=true;
-       if(loaded.failed.length)problems.push('Some book or summary passages are unavailable.');
-       wake?.();
-     });
-     try{
-       let slice=performance.now();
-       while(ticket===searchTicket){
-         const chapter=pending.values().next().value;
-         if(!chapter){
-           if(done)break;
-           await new Promise(resolve=>{wake=resolve;});wake=null;
-           continue;
-         }
-         pending.delete(chapter);
-         scanChapter(chapter);
-         if(performance.now()-slice>12){
-           showFirstMatches();
-           await yieldToReader();slice=performance.now();
-         }
+     source('Book and summary search',key=>readingJSON('data/search/'+key+'.json'),pages=>{
+       for(const [id,blocks,kinds,tables] of pages){
+         const entry=chapters.get(id);
+         if(entry)scanChapter({entry,blocks,kinds,tables});
        }
-       showFirstMatches();
-     }finally{
-       indexListeners.delete(notify);
+     });
+     if(wants('question')){
+       const unansweredOnly=libraryQuestions?.state.unansweredOnly;
+       const ready=scripts(['exam-evidence','question-data',...(unansweredOnly?['changed-questions']:[])]);
+       const articles=new Set(),sources=new Map();
+       source('Question search',async key=>{await ready;return HazzardQuestionData.searchPart(key);},rows=>{
+         for(const [item,choices] of HazzardMCQ.pick('menu',{rows,unansweredOnly,questionOf:row=>row[0]})){
+           if(item.retired||!choices)continue;
+           let best=null;
+           for(const value of [item.q,...choices,item.id]){
+             const text=cleanSearchSnippet(value),hit=match(text);
+             if(hit&&(!best||best.hit.partial&&!hit.partial||!hit.partial&&hit.exact&&!best.hit.exact))best={text,hit};
+             if(best?.hit.exact)break;
+           }
+           if(!best)continue;
+           const [chapter,groupLabel]=notebookQuestionGroup(item,articles,sources),exam=item.kind==='past';
+           add({...best,chapter,label:groupLabel,source:'Question',exam,title:exam?HazzardMCQ.sourceLabel(item):'',
+             href:HazzardEvidence.questionURL(item.id)+'&findText='+encodeURIComponent(best.hit.term)});
+         }
+       });
      }
-  });
-  if(!chapterOnly&&wants('question'))load('Question search',async ()=>{
-    const unansweredOnly=libraryQuestions?.state.unansweredOnly;
-    const [rows]=await Promise.all([bankSearchIndex(),unansweredOnly&&HazzardLoadScript('js/changed-questions.js')]);
-    if(ticket!==searchTicket)return;
-    for(const {item,fields} of HazzardMCQ.pick('menu',{rows,unansweredOnly,questionOf:row=>row.item})){
-      if(ticket!==searchTicket)return;
-      let best=null;
-      for(const text of fields){
-        const hit=match(text);
-        if(hit&&(!best||best.hit.partial&&!hit.partial||!hit.partial&&hit.exact&&!best.hit.exact))best={text,hit};
-        if(best?.hit.exact)break;
-      }
-      if(!best)continue;
-      const [chapter,groupLabel]=notebookQuestionGroup(item,new Set(),new Map());
-      const exam=item.kind==='past';
-      add({...best,chapter,label:groupLabel,source:'Question',exam,title:exam?HazzardMCQ.sourceLabel(item):'',
-        href:HazzardEvidence.questionURL(item.id)+'&findText='+encodeURIComponent(best.hit.term)});
-    }
-  });
-  if(!chapterOnly&&wants('book'))load('Harrison search',async ()=>{
-    await HazzardLoadScript('js/law-cards.js');
-    for(const row of await HazzardLawCards.searchHarrison(match)){
-      add({...row,chapter:'harrison',label:'Harrison lessons',source:'Book'});
-    }
-  });
-  await Promise.all(sources);
+     const search=partial=>Promise.all(tasks.map(task=>task(partial)));
+     const harrison=async()=>{
+       if(!wants('book'))return;
+       try{
+         await HazzardLoadScript('js/law-cards.js');
+         for(const row of await HazzardLawCards.searchHarrison(match)){
+           add({...row,chapter:'harrison',label:'Harrison lessons',source:'Book'});
+         }
+         showFirstMatches();
+       }catch{problems.push('Harrison search unavailable.');}
+     };
+     // Give the top matching book or question group the connection
+     // first when the title did not already answer the query.
+     if(earlyMatchCount)await Promise.all([search(false),harrison()]);
+     else{
+       await search(false);
+       if(ticket!==searchTicket)return;
+       await harrison();
+     }
+     if(ticket!==searchTicket)return;
+     if(!rows.some(row=>!row.hit.partial))await search(true);
+   }
   if(ticket!==searchTicket)return;
    rows.sort(compare);
    const whole=rows.filter(row=>!row.hit.partial);
@@ -421,7 +407,6 @@ function showLibrarySearch(active){
   const count=whole.length===1?'1 match':whole.length+' matches';
   status.textContent=[whole.length?count:rows.length?'No exact matches - showing partial matches':'No matches.',...new Set(problems)].join(' ');
 }
-$('#chapterSearch').addEventListener('focus',()=>chapterIndex(),{once:true});
 $('#chapterSearch').oninput=()=>{
   ++searchTicket;clearTimeout(searchTimer);
   $('#chapterResults').replaceChildren();

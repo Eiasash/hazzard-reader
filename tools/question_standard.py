@@ -219,6 +219,26 @@ ABSOLUTE = re.compile(
     r"\b(?:always|never|only|all|none|must|exclusively|regardless|impossible|every patient)\b"
     r"|(?:^|\s)(?:תמיד|לעולם|אף פעם|בשום|אסור בכל|בכל מקרה|לחלוטין|אך ורק)\b", re.I)
 HEDGE = re.compile(r"\b(?:may|can|usually|often|generally|some|might|typically)\b|בדרך כלל|לרוב|עשוי|ייתכן|לפעמים|עלול", re.I)
+# Additional commitment cues for choices.hedge only. Keep the original
+# whole-option test and the independent absolute-choice rules intact.
+CAUTIOUS = re.compile(
+    HEDGE.pattern +
+    r"|\b(?:could|possibly|probably|likely|plausible|consider|discuss|review|reassess(?:ment)?|"
+    r"evaluat(?:e|ion)|assess(?:ment)?|merits?|warrants?|remains?|still|uncertain|unclear|"
+    r"caution|cautious(?:ly)?|individuali[sz]e|favou?rs?|suggests?|supports?|contributing|"
+    r"depends|tailor|weigh|monitor|explore|if possible|undermines?)\b"
+    r"|\b(?:ו?ש?(?:רשאי(?:ת|ם)?|רשאיות|מותר(?:ת|ים|ות)?|ניתן|יוכל|תוכל|אפשר|לאפשר|לשקול|שקילת|בחינת)"
+    r"|ו?[בלמכ]?הערכה)\b", re.I)
+COMMITTED = re.compile(
+    ABSOLUTE.pattern +
+    r"|\b(?:requires?|required|establish(?:es)?|proves?|confirms?|excludes?|rules?\s+out|"
+    r"sufficient|removes?|eliminates?|entire(?:ly)?|cannot|by itself|alone)\b"
+    r"|\bו?ש?(?:חובה|חייב(?:ת|ים|ות)?|נדרש(?:ת|ים|ות)?|אסור(?:ה|ים|ות)?)\b", re.I)
+# A distinctive close can give away the answer even after a long first
+# action. Keep concrete follow-up after starting a treatment out of this.
+FOLLOW_UP = re.compile(
+    r"\band\s+(?:reassess(?:\s+(?:him|her))?\s*[.!]?$|tailor\b)"
+    r"|^(?:stop|hold|withhold|defer|withdraw|pause|discontinue)\b.*\band\s+(?:reassess|monitor)\b", re.I)
 SELF_REASON = re.compile(
     r",\s*(?:as\s+(?!(?:far|soon|needed|required|appropriate|tolerated|well|long|part)\b)"
     r"|since\s+(?!\d)|for\s+this\s+reason\b)|\bbecause\b|"
@@ -291,6 +311,27 @@ def converges(options, key):
     return varying >= 2 and candidates == {key}
 
 
+def hedge_cue(options, key):
+    """Detect a unique hedge, a cautious opening or follow-up, or a contrast with firm alternatives."""
+    answer = options[key]
+    if not CAUTIOUS.search(answer):
+        return False
+    others = [text for i, text in enumerate(options) if i != key]
+    if HEDGE.search(answer) and not any(HEDGE.search(t) for t in others):
+        return True
+
+    if FOLLOW_UP.search(answer) and not any(FOLLOW_UP.search(t) for t in others):
+        return True
+
+    def opens_cautiously(text):
+        # A follow-up after a firm first action is not a cautious opening.
+        opening = re.split(r"[;:]|\s+(?:and|then|but)\s+", text, maxsplit=1, flags=re.I)[0]
+        return CAUTIOUS.search(" ".join(opening.split()[:3]))
+
+    return (opens_cautiously(answer) and not any(map(opens_cautiously, others))
+            or sum(bool(COMMITTED.search(t)) for t in others) >= 2)
+
+
 def choice_rules(q):
     stem, opts, key = q["q"], q["o"], q["c"]
     faults = set()
@@ -307,7 +348,7 @@ def choice_rules(q):
         faults.add("choices.longest-key")
     if numbers[key] > max(numbers[i] for i in others):
         faults.add("choices.numeric-key")
-    if HEDGE.search(opts[key]) and not any(HEDGE.search(opts[i]) for i in others):
+    if hedge_cue(opts, key):
         faults.add("choices.hedge")
     if any(GIVEAWAY.search(t) for t in opts):
         faults.add("choices.giveaway")
@@ -918,7 +959,7 @@ def compare(old, bank, observed, *, approvals=None, additions=None):
         if q.get("retired"):
             continue
         if q["kind"] == "practice":
-            edited[qid].add("choices.convergence")
+            edited[qid].update(("choices.convergence", "choices.hedge"))
         if fields & EXPLANATION:
             edited[qid].add("explanation")
         if q["kind"] == "practice" and (fields & WORDING or former.get("retired")):
@@ -1011,11 +1052,11 @@ def check(root=ROOT, *, base_root=None, base_ref=None, write_pending=False):
     previous = pending_map(previous)
     # Install the stricter rule from the trusted bank only. Once cleared,
     # a clean base cannot grant a new or reintroduced item an exception.
-    installing = "choices.convergence" in observed and "choices.convergence" not in previous
+    installing = {"choices.convergence", "choices.hedge"} & (observed.keys() - previous.keys())
     if installing:
-        previous["choices.convergence"] = sorted(
-            q["id"] for q in old if q["kind"] == "practice" and not q.get("retired")
-            and converges(q["o"], q["c"]))
+        baseline = observed if old == bank else scan(old, old_refs, previous=old)
+        for rule in installing:
+            previous[rule] = baseline.get(rule, [])
     issues.extend(difference(observed, previous, "new violation of"))
     if write_pending:
         if not issues:
@@ -1026,8 +1067,8 @@ def check(root=ROOT, *, base_root=None, base_ref=None, write_pending=False):
     # The previous checker rejects a new pending rule in the installation
     # PR. Allow its omission until the first --write-pending materializes it.
     # The comparison above still rejects every new violation.
-    if installing and "choices.convergence" not in saved:
-        saved["choices.convergence"] = observed["choices.convergence"]
+    for rule in installing:
+        saved.setdefault(rule, observed[rule])
     issues.extend(difference(observed, saved, "unlisted violation of"))
     issues.extend(difference(saved, observed, "remove resolved or unrecognized pending entry for"))
     return issues
