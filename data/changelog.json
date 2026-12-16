@@ -2,6 +2,13 @@
   "schema": 1,
   "releases": [
     {
+      "version": "v831",
+      "date": "2026-12-16",
+      "changes": [
+        "14 hidden practice questions on Israeli law return after a rewrite: patient rights, the dying patient, guardianship, driving reports, nursing definitions and reporting abuse."
+      ]
+    },
+    {
       "version": "v830",
       "date": "2026-12-16",
       "changes": [
