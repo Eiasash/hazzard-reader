@@ -1662,18 +1662,6 @@
       "sha256": "ec0a6612232d7ab4ebb49196f73a9375726d7d63192fbb72d83aaab9fb029d87",
       "source": "Hazzard 8e"
     },
-    "question/mcq-c20bfd8f3c78d3b8b8c85f02/option/1@653d80e229e4f07dbeb76084116cad6d187f0282694a19d035700b36f9107f7a": {
-      "firstSix": "In addition there are a number",
-      "locator": "p. 1294",
-      "sha256": "117c923cadd88f1a0c3e82799ae06929c6b15bcebbb3dea9caa76aa4c820b3a7",
-      "source": "Hazzard 8e"
-    },
-    "question/mcq-c20bfd8f3c78d3b8b8c85f02/option/1@df8482e4a56a589fd661a760c43d7a5da9ff22116d95c6f14d9e135b6d9497c8": {
-      "firstSix": "On the other hand the A1C",
-      "locator": "p. 1561",
-      "sha256": "d6696df5e213e992972cbef16f5be80c0385695c25eaaed528672fe233e48e22",
-      "source": "Hazzard 8e"
-    },
     "question/mcq-cb17c35c722f778617411a6e/key-note@07bd9aa8ca0f5651987addefb029e7f2dc37f510f7dc93c9d312c6210122812b": {
       "firstSix": "The FDA has reduced the maximum",
       "locator": "p. 787",
@@ -2338,12 +2326,6 @@
       "sha256": "caa11004c9fa7f2690846ca093fb5059d86523cf7c6241d0e27bca44500bb677",
       "source": "required-reading/2MedicalDirectorCircular.pdf"
     },
-    "question/mcq-944856ded0c76511b507a98f/option/0@a48af8c65a6364bdf9d3e9929bc2ded6a36d8f10cc403a1596dfeba63f9cdb72": {
-      "firstSix": "A patient with a score of",
-      "locator": "p. 1608",
-      "sha256": "d1721f24e96afb65d64fd5ea8218bcb4b915ab250f7c766214187a1f5b5d2784",
-      "source": "Hazzard 8e"
-    },
     "question/mcq-a15ae14bc110c0be99260e45/opening@bfabb963bec8469d6f145231fbf7e3c30b6ab68f215b9fbb3f5b67cc0adef16e": {
       "firstSix": "א67 אפוטרופסו ישתפו בכל עניין והחלטה",
       "locator": "PDF p. 67",
@@ -2632,18 +2614,6 @@
       "locator": "PDF p. 23",
       "sha256": "b82035d9bec8411a19f34a52c917c4b89c60e2661f6bb8981b77b2135d80b259",
       "source": "law/חוק זכויות החולה, תשנ_ו-1996.pdf"
-    },
-    "question/mcq-e0d4a0676133ca433fd6a245/option/1@8f2d529f8e8e90eff9f291ad00afbcee762bd2a82784ee5f413289d78d552ebe": {
-      "firstSix": "Hypogammaglobulinemia and loss of autoantibodies may",
-      "locator": "p. 1626",
-      "sha256": "e1f94879f714aa22ac6694bc3432e6f9caa2bf9342b51c67e79b550b6951aeff",
-      "source": "Hazzard 8e"
-    },
-    "question/mcq-e0d4a0676133ca433fd6a245/trap@014244186475e5f3b062113d22b2aad0dfa08eedb5cede8995ccb548a1c60da6": {
-      "firstSix": "Hypogammaglobulinemia and loss of autoantibodies may",
-      "locator": "p. 1626",
-      "sha256": "e1f94879f714aa22ac6694bc3432e6f9caa2bf9342b51c67e79b550b6951aeff",
-      "source": "Hazzard 8e"
     },
     "question/mcq-e25e4aabace92dfb737c4053/option/2@340a3e1c008c1fa4d9d3326f30b11358f309902d685392cd6f0fc219e74da64e": {
       "firstSix": "Occasionally the serum glucose is only",
@@ -20089,48 +20059,6 @@
       "sha256": "c35b687fb01b731b29eba677a1b73345fce36e567048380281dab4463fdc237e",
       "source": "Hazzard 8e"
     },
-    "question/mcq-31ecf9b8f51a46f23c556d36/opening@e3cd3795f580744b2154a0a16309ce6db676ef9cebfb823d4e8d5f416f8052db": {
-      "firstSix": "source with catheter 3rd gen cephalosporin",
-      "locator": "p. 1672",
-      "sha256": "a3d632f3a19e83ad5c9dc474773417e207d7dc5906d7328b90d742254531a335",
-      "source": "Hazzard 8e"
-    },
-    "question/mcq-31ecf9b8f51a46f23c556d36/option/0@f655e838bd29cd8c37d9c386d22888603a1bbdcdfcb2b4b3fd77ff8736c2a460": {
-      "firstSix": "catheter 3rd gen cephalosporin or FQ",
-      "locator": "p. 1672",
-      "sha256": "be39cf860bc3ab0e7a19b2d8560e4fb9fb11f268ed11bf2efd1df7b3d0a8b732",
-      "source": "Hazzard 8e"
-    },
-    "question/mcq-31ecf9b8f51a46f23c556d36/option/1@2fda3e182b03f004765b5232e4c98ef3b97882e7eb7752b88c5db1bb6107cf8e": {
-      "firstSix": "source with catheter 3rd gen cephalosporin",
-      "locator": "p. 1672",
-      "sha256": "a3d632f3a19e83ad5c9dc474773417e207d7dc5906d7328b90d742254531a335",
-      "source": "Hazzard 8e"
-    },
-    "question/mcq-31ecf9b8f51a46f23c556d36/option/2@ca79551ab26d714cae9383aa8aeee9ea7b4441fda7ede6a7f03fc506618d4c56": {
-      "firstSix": "source with catheter 3rd gen cephalosporin",
-      "locator": "p. 1672",
-      "sha256": "a3d632f3a19e83ad5c9dc474773417e207d7dc5906d7328b90d742254531a335",
-      "source": "Hazzard 8e"
-    },
-    "question/mcq-31ecf9b8f51a46f23c556d36/option/3@74605bee39f90b975e71e3c333f856c7edf5408712554c883c2575da93a206bc": {
-      "firstSix": "Early catheter exchange improves outcome Acute",
-      "locator": "p. 1672",
-      "sha256": "c79b0ad09c0489de500adf4babbb5d270be808c010f3a1f348d562bed203dc10",
-      "source": "Hazzard 8e"
-    },
-    "question/mcq-31ecf9b8f51a46f23c556d36/option/3@adaca415807f32af604cccf6ed1a143f461bbdeaf92dd72e10a20a1fea30598a": {
-      "firstSix": "source with catheter 3rd gen cephalosporin",
-      "locator": "p. 1672",
-      "sha256": "a3d632f3a19e83ad5c9dc474773417e207d7dc5906d7328b90d742254531a335",
-      "source": "Hazzard 8e"
-    },
-    "question/mcq-31ecf9b8f51a46f23c556d36/trap@22ea65a75363d8708e3bf49dd69990892199bdd7b3883f7a77fde7a39c39ad67": {
-      "firstSix": "source with catheter 3rd gen cephalosporin",
-      "locator": "p. 1672",
-      "sha256": "a3d632f3a19e83ad5c9dc474773417e207d7dc5906d7328b90d742254531a335",
-      "source": "Hazzard 8e"
-    },
     "question/mcq-372ee0c239b0866b869ae17a/opening@8866b2337bb14f26e0e8dcfe396ade607a9ffef9f78b18b0c6f1c74d8942bf79": {
       "firstSix": "The maximum total daily dose of",
       "locator": "p. 1062",
@@ -21713,36 +21641,6 @@
       "firstSix": "Other risk factors include patient characteristics",
       "locator": "p. 1598",
       "sha256": "e44c578c1775445cbb4afd5ec31fe998edc3866c2d04f66d6e68ca30c3cedbda",
-      "source": "Hazzard 8e"
-    },
-    "question/mcq-77bd3f4ed50251ea9aadb9f2/option/0@90027424735cbff8dfc4a82228315e11c3a6f6241aa9c9c1c925e35664153e56": {
-      "firstSix": "Further temperature increases in response to",
-      "locator": "p. 1669",
-      "sha256": "ffa739f34711ae663617621d4c9bb1d8761b437f6d8cdcd0f91ed885e8297504",
-      "source": "Hazzard 8e"
-    },
-    "question/mcq-77bd3f4ed50251ea9aadb9f2/option/1@0f06ddaee652cb063efd2790a342ee943a9675d1acb600c9109c46d8ec54f50e": {
-      "firstSix": "Older adults particularly frail older adults",
-      "locator": "p. 1669",
-      "sha256": "8c71f775915b374eb8710ff57ec686208accde95180e31b19c11b23a4a993c38",
-      "source": "Hazzard 8e"
-    },
-    "question/mcq-77bd3f4ed50251ea9aadb9f2/option/2@55ce088bfbee06c67c4da6bab70f987c2fdd08e55ab88dd2e0a1b747c7f86cea": {
-      "firstSix": "Exacerbations of underlying illness or nonspecific",
-      "locator": "p. 1669",
-      "sha256": "370f01c729fa6ed98cd599f1f701f4e1b0168d0eca7a02f323fc87d0c56dc76c",
-      "source": "Hazzard 8e"
-    },
-    "question/mcq-77bd3f4ed50251ea9aadb9f2/option/2@63881d3101c2022a0a71436245679f6776f831024f24e962947db6f3113199d4": {
-      "firstSix": "PRESENTATION OF INFECTION IN SENIORS Even",
-      "locator": "p. 1669",
-      "sha256": "75e051e60ec09e89bc1212d4bde5d3434fdf621c225847b374aaa08611d0904b",
-      "source": "Hazzard 8e"
-    },
-    "question/mcq-77bd3f4ed50251ea9aadb9f2/option/3@739965c5049fd6ee3da016b5de90b0577e07e58430ce1b5b8cb4d2933bdb1eed": {
-      "firstSix": "For example subtle symptoms often lead",
-      "locator": "p. 1669",
-      "sha256": "f1895d50d2705a23eb0903b5a7702d5b4fb2cea609f2bf8449cb8e0b5fefa948",
       "source": "Hazzard 8e"
     },
     "question/mcq-7990457bdd5558b7430bddd2/option/0@d50ef3b2ee2e8c6b37273a6470e01c90677fe699a1d3a1b7bbf14944de0b4bb2": {
@@ -30450,18 +30348,6 @@
       "sha256": "487d1a900031e452266f075cf1e3783cbabd699e48b116e21feadb46a512951b",
       "source": "Hazzard 8e"
     },
-    "question/mcq-e0d4a0676133ca433fd6a245/option/0@520bd8434164f9417950e5d6365b5187835e3d109e4fa34de2233c1727d4b8c1": {
-      "firstSix": "These tumors are almost exclusively B-cell",
-      "locator": "p. 1626",
-      "sha256": "3201d6ed566d93a0b7098ad32a87a029680031696f2bbba11123060cfe443a9b",
-      "source": "Hazzard 8e"
-    },
-    "question/mcq-e0d4a0676133ca433fd6a245/option/3@15084704a600c5b1548a295da617c4c02cff187df6dc54cf1c351257a6ceb16b": {
-      "firstSix": "In some of these patients there",
-      "locator": "p. 1626",
-      "sha256": "289157a5d44646df5ae2ecd6b9728c764186a58b9405a1fbc480170bc22dc19b",
-      "source": "Hazzard 8e"
-    },
     "question/mcq-ef77c3f440fa29a46ca59282/option/0@a4cc9c16a2d15288642c5f156e5b2f5dab977b98d6cf9863f2ac556974d95c0d": {
       "firstSix": "Treatment involves proper positioning to avoid",
       "locator": "p. 831",
@@ -31312,42 +31198,6 @@
       "firstSix": "TABLE 99-15 RISK FACTORS FOR HYPOGLYCEMIA",
       "locator": "p. 1584",
       "sha256": "0ba2b5a7094bf05d97b1f17766bd0f442095a1c490ed6fd3f764fc8653a40439",
-      "source": "Hazzard 8e"
-    },
-    "question/mcq-19200b160f41788c44c397e6/option/0@521c8412893a306b034152358a7ea76ae2b16717d779f60c0623d7626c92f4ce": {
-      "firstSix": "Oral phosphate binders such as calcium",
-      "locator": "p. 1280",
-      "sha256": "1071aec65b53113e7c3e8ca82c8c8c6387ce93ce5a5a79cb6f51a1b42d9b97b4",
-      "source": "Hazzard 8e"
-    },
-    "question/mcq-19200b160f41788c44c397e6/option/0@f1a5ddccfe80ba97bc4050ab1a5fce5a784a10368c2191b0985b8faf9d6cd707": {
-      "firstSix": "Decreased 25-OH-vitamin D levels should be",
-      "locator": "p. 1280",
-      "sha256": "f7755d5681327d63a7c95b376c765f2c99b62fcfd4ec2239a2f4a89ac2d744f4",
-      "source": "Hazzard 8e"
-    },
-    "question/mcq-19200b160f41788c44c397e6/option/1@1632fd701ffdbfbf8d1f837d9388945dad6f5171f19558f1c44f084f9d6f4b79": {
-      "firstSix": "Hyperphosphatemia is treated with a low-phosphate",
-      "locator": "p. 1295",
-      "sha256": "a6a02d4d3c18d45a75c7a8e25b5165ba563d4b02a27f2d06b2d584e417f8673f",
-      "source": "Hazzard 8e"
-    },
-    "question/mcq-19200b160f41788c44c397e6/option/2@ba4ae4109b249973a20e17bc08b59fcc2e5d32aad7473cd1cbce33022c206e64": {
-      "firstSix": "Significantly elevated PTH levels unresponsive to",
-      "locator": "p. 1280",
-      "sha256": "f788653e24ca139bd0041a0ab85f96f3f0a290e1e1c71ba796756ed8f1d540c6",
-      "source": "Hazzard 8e"
-    },
-    "question/mcq-19200b160f41788c44c397e6/option/3@28de7e0867b6f603f724856c3222a035d86189075caa1a73ac83df85bddd5623": {
-      "firstSix": "Hyperphosphatemia can be managed by low-phosphate",
-      "locator": "p. 1280",
-      "sha256": "b3e2b946ed5e1722cbc1918c2285271c1c17491b265603775f1fbb9da44e7800",
-      "source": "Hazzard 8e"
-    },
-    "question/mcq-19200b160f41788c44c397e6/option/3@b0d3466554e9c061a6210055e184b4c327a449c580f0d13ea33a8a85bac7cd25": {
-      "firstSix": "Refractory hyperparathyroidism can be treated with",
-      "locator": "p. 1295",
-      "sha256": "e6cf52f7a0a762b180315dc863fba895c2e1e53b82e69af4c7a21da4ea6ad20a",
       "source": "Hazzard 8e"
     },
     "question/mcq-28b6d2af7cf87462379ebe90/option/0@22257393279d5bc29a88ee397aaf2c2d929bec5e56b8bf6745add14234a6d37c": {
@@ -32962,54 +32812,6 @@
       "sha256": "3b19d499c8af613a9906ef241866ad334287007d53342d06e7384c874d05015d",
       "source": "Hazzard 8e"
     },
-    "question/mcq-6c8fdecc2d703bfc5a14daf7/opening@afa185bfe485b619bc85872054b3f0935e761474610be634d08218cc5fd534fa": {
-      "firstSix": "Prerenal volume depletion is treated with",
-      "locator": "p. 1283",
-      "sha256": "e4509d2bf8a9379a85822eabf014a4363da7a946af93cca050da1d98bace41ce",
-      "source": "Hazzard 8e"
-    },
-    "question/mcq-6c8fdecc2d703bfc5a14daf7/option/0@505bc1f5de70469d84a8e1cb6f3f8cd282a28b6d6857a4eb8f0450b38978fa26": {
-      "firstSix": "If creatinine is found to be",
-      "locator": "p. 1283",
-      "sha256": "52765d50fe298865c278c68f5bbfdc10915ddb45b7b419192d7e314a142be1e2",
-      "source": "Hazzard 8e"
-    },
-    "question/mcq-6c8fdecc2d703bfc5a14daf7/option/0@b627a9aa0e76d6da965423207d0311cfffa00e5b78b5fa2b6752b8eb6ac8ea39": {
-      "firstSix": "If creatinine is found to be",
-      "locator": "p. 1283",
-      "sha256": "52765d50fe298865c278c68f5bbfdc10915ddb45b7b419192d7e314a142be1e2",
-      "source": "Hazzard 8e"
-    },
-    "question/mcq-6c8fdecc2d703bfc5a14daf7/option/1@55cc7cc5657c7a38f0145b2ab55948caa3b56d80ff424dfa0f8d000f159b8021": {
-      "firstSix": "Dialysis initiation is determined by the",
-      "locator": "p. 1283",
-      "sha256": "5e6802c35cff1b42bf54dd6a0659b13fbf9f68fbf08de114fd1e1a662cf66067",
-      "source": "Hazzard 8e"
-    },
-    "question/mcq-6c8fdecc2d703bfc5a14daf7/option/1@a8cf84288baa44672580c61dc357f19e3a2854c3d8df76cbf7b43f4d8c88cd01": {
-      "firstSix": "Prerenal volume depletion is supported by",
-      "locator": "p. 1283",
-      "sha256": "e1ce5c6bafe7d67d4f828c76fa1998f8da7baf0a9fc6fae6f690fe678ecc5e22",
-      "source": "Hazzard 8e"
-    },
-    "question/mcq-6c8fdecc2d703bfc5a14daf7/option/2@40c69b251ee03bd42682e4f2e8aeb01f2b1ba37ced0b34f2959b091eb86adc78": {
-      "firstSix": "Prerenal volume depletion is treated with",
-      "locator": "p. 1283",
-      "sha256": "e4509d2bf8a9379a85822eabf014a4363da7a946af93cca050da1d98bace41ce",
-      "source": "Hazzard 8e"
-    },
-    "question/mcq-6c8fdecc2d703bfc5a14daf7/option/3@2dbe83f24baafe749def5ee34e0b508563930b598bfd8a5f682c2bdea5d53b38": {
-      "firstSix": "If creatinine is found to be",
-      "locator": "p. 1283",
-      "sha256": "52765d50fe298865c278c68f5bbfdc10915ddb45b7b419192d7e314a142be1e2",
-      "source": "Hazzard 8e"
-    },
-    "question/mcq-6c8fdecc2d703bfc5a14daf7/trap@ad33995468523b881f7263cc89316ba3e5a0cb5de89fec0739d6e474727cd6ba": {
-      "firstSix": "Diuretics can be used if needed",
-      "locator": "p. 1283",
-      "sha256": "9c9cb229ec9cda3deccb16da0ba5c6fb85941a3d8cd725edf6f97d7121bf547f",
-      "source": "Hazzard 8e"
-    },
     "question/mcq-72e3ae0b41e7da23ee8ad9df/option/0@6b7156aeab33f8a875bbdf753e4640fcd4a06dbc96225fa235b2b2fdb68cb483": {
       "firstSix": "Using these methods one can calculate",
       "locator": "p. 1231",
@@ -34582,36 +34384,6 @@
       "sha256": "0875f16a125d78198e1dcf1561206c3cad1e93c9528f8e4c4392771c695c8c4c",
       "source": "Harrison 22e"
     },
-    "question/mcq-e817bdda20dbd2e4a2124856/option/0@605efc3a5e9544050e9b04cfacb6e9afd494294587c32357070f806bd3f5dc7a": {
-      "firstSix": "Metformin is contraindicated in patients with",
-      "locator": "p. 1576",
-      "sha256": "61ee25f6c1f7f7146491ff62d8739fedb39a2f57a7cddb6485ce09bbdc8c8c26",
-      "source": "Hazzard 8e"
-    },
-    "question/mcq-e817bdda20dbd2e4a2124856/option/1@b7fe06ad4b40cd81d95fa747217f9582294a1acc5ea73e6eb0fc33a47c414ac9": {
-      "firstSix": "Behavioral changes unexplained impaired cognition adult",
-      "locator": "p. 1291",
-      "sha256": "6859c8c82cd280a46903494619430ea279686f4b9a01deb90b7dff407257e888",
-      "source": "Hazzard 8e"
-    },
-    "question/mcq-e817bdda20dbd2e4a2124856/option/2@1ce7d6f03b47c2c0d6c6f30e406a48e7d381e65a69e6df509b864d94267fda88": {
-      "firstSix": "Metformin is contraindicated in patients with",
-      "locator": "p. 1576",
-      "sha256": "61ee25f6c1f7f7146491ff62d8739fedb39a2f57a7cddb6485ce09bbdc8c8c26",
-      "source": "Hazzard 8e"
-    },
-    "question/mcq-e817bdda20dbd2e4a2124856/option/3@48a7bca01e56a0c599e78113ae65930f2b43509b055b895ead9b5e3db916850b": {
-      "firstSix": "Metformin is contraindicated in patients with",
-      "locator": "p. 1576",
-      "sha256": "61ee25f6c1f7f7146491ff62d8739fedb39a2f57a7cddb6485ce09bbdc8c8c26",
-      "source": "Hazzard 8e"
-    },
-    "question/mcq-e817bdda20dbd2e4a2124856/option/3@a77f56ce4daf1cdc93d38f3857aa4e4b82d85d84875fd30afd31030b791572e4": {
-      "firstSix": "Behavioral changes unexplained impaired cognition adult",
-      "locator": "p. 1291",
-      "sha256": "6859c8c82cd280a46903494619430ea279686f4b9a01deb90b7dff407257e888",
-      "source": "Hazzard 8e"
-    },
     "question/mcq-06ed2999f88c1ab0c78b66e4/option/0@2c50c5cbdf85e4d708b9644e86b12754ad643b9ed4a5dbf850ae43bc66ce809f": {
       "firstSix": "Weight reduction has been shown to",
       "locator": "p. 786",
@@ -35242,48 +35014,6 @@
       "sha256": "17559f605a59c49de9a72bb05ba6ca53b87240323087ef807bb56b5a8a19bd3a",
       "source": "Hazzard 8e"
     },
-    "question/mcq-a0d3ff23f69690ed51088758/option/0@4a24c323a7d746d84280837fb7404f24ad5a6730eb3da0a0ea99ecdb6a3cb062": {
-      "firstSix": "TABLE 83-1 ACUTE RENAL FAILURE IN",
-      "locator": "p. 1281",
-      "sha256": "75ea8ec074532d14ed4df83a342171052a3c11d6d738e8420835c643960e5ee8",
-      "source": "Hazzard 8e"
-    },
-    "question/mcq-a0d3ff23f69690ed51088758/option/0@dfb20dd62f5382224ce8c73c285967371e672d3955693c3ff3c3209f0b30eb94": {
-      "firstSix": "Thus diuretics should be used to",
-      "locator": "p. 1283",
-      "sha256": "a9084867987f4cc7933f6f49185d80e1992e2364834973a1d377abbfbed0e37b",
-      "source": "Hazzard 8e"
-    },
-    "question/mcq-a0d3ff23f69690ed51088758/option/1@a9dfefccf8df2107c7744740633de48db6a86f32eeb991dd0fbf656e08fca236": {
-      "firstSix": "Postrenal causes acutely require placement of",
-      "locator": "p. 1283",
-      "sha256": "3d1ec674e601430f313faadbaee43a446a32552249638c7574c8d65210672106",
-      "source": "Hazzard 8e"
-    },
-    "question/mcq-a0d3ff23f69690ed51088758/option/1@e864aeaad30b1189baffcf06dcea1f21471edd93095123b3af70056b7277c4c0": {
-      "firstSix": "Prerenal volume depletion is supported by",
-      "locator": "p. 1283",
-      "sha256": "e1ce5c6bafe7d67d4f828c76fa1998f8da7baf0a9fc6fae6f690fe678ecc5e22",
-      "source": "Hazzard 8e"
-    },
-    "question/mcq-a0d3ff23f69690ed51088758/option/2@0263f580bef9323b97e2ffb06725ed2391d74ff95991ce877c872ecaeed3c83f": {
-      "firstSix": "TABLE 83-1 ACUTE RENAL FAILURE IN",
-      "locator": "p. 1281",
-      "sha256": "75ea8ec074532d14ed4df83a342171052a3c11d6d738e8420835c643960e5ee8",
-      "source": "Hazzard 8e"
-    },
-    "question/mcq-a0d3ff23f69690ed51088758/option/2@0f62b126bed0958359bffab85e350bda5d7da6a1cb726cb2dd7a74476d768653": {
-      "firstSix": "TABLE 83-1 ACUTE RENAL FAILURE IN",
-      "locator": "p. 1281",
-      "sha256": "75ea8ec074532d14ed4df83a342171052a3c11d6d738e8420835c643960e5ee8",
-      "source": "Hazzard 8e"
-    },
-    "question/mcq-a0d3ff23f69690ed51088758/option/3@ed30ae60706cb1313226d0ffcc207dd9da9c4eccf039fe111cb37b3e2f198a9b": {
-      "firstSix": "Postrenal causes acutely require placement of",
-      "locator": "p. 1283",
-      "sha256": "3d1ec674e601430f313faadbaee43a446a32552249638c7574c8d65210672106",
-      "source": "Hazzard 8e"
-    },
     "question/mcq-ab8aa14b6cb35dc299bb7f20/option/0@b1fc51bbac6ebd504ef709837cb9ec16994c3ee47612ccba2b27ace381b93cd8": {
       "firstSix": "While insulin should be provided as",
       "locator": "p. 1585",
@@ -35804,30 +35534,6 @@
       "firstSix": "Bradycardia atrioventricular AV nodal block and",
       "locator": "p. 911",
       "sha256": "45a88caf52fa761d6d00272c8b9227fce1cce0e8cdeff8a55d562e9430a6b036",
-      "source": "Hazzard 8e"
-    },
-    "question/mcq-aa7281edda3f5115f5e9031d/option/0@3f34eb5502dc8fd3559b9713e2f0d2ce6baffeb15a4e353ca8c2eec9cfff679e": {
-      "firstSix": "In the Cardiovascular Outcomes in Renal",
-      "locator": "p. 1289",
-      "sha256": "6fc139eebf4f0844e034ef88a3a91601a4e3ed3a890b311e51c59a3a43ea3dba",
-      "source": "Hazzard 8e"
-    },
-    "question/mcq-aa7281edda3f5115f5e9031d/option/1@8db65562012a35553507092bcaed31cfb88d71c21e16540be1c01efe694e9835": {
-      "firstSix": "In the Cardiovascular Outcomes in Renal",
-      "locator": "p. 1289",
-      "sha256": "6fc139eebf4f0844e034ef88a3a91601a4e3ed3a890b311e51c59a3a43ea3dba",
-      "source": "Hazzard 8e"
-    },
-    "question/mcq-aa7281edda3f5115f5e9031d/option/2@fa8269fd5b9dffa2c8cd0042cb6370eb1b3dc2523ee1bd943b981c314c7ef889": {
-      "firstSix": "Unlike cases with total renal occlusion",
-      "locator": "p. 1289",
-      "sha256": "d25623488468437e3898bb1818b8c6a14bb2a4b783da9598654d8ff860bbf88a",
-      "source": "Hazzard 8e"
-    },
-    "question/mcq-aa7281edda3f5115f5e9031d/option/3@84f60aeba187ba7de5c5ea4bace640c0ce7fd5307b077029db5c3e9f46c69a54": {
-      "firstSix": "ACE inhibitors and ARBs have improved",
-      "locator": "p. 1289",
-      "sha256": "b54068d08d62a26161c5e70a101e7280cbe8ff1aa8c665d85b7751ea740e974a",
       "source": "Hazzard 8e"
     },
     "question/mcq-bec9f7bc700b6732cb9a08cd/opening@f978525b245df327e5ea9694dcffaa8c3de3ae3f4590386250c3d8a746a8d4ec": {
@@ -42078,48 +41784,6 @@
       "sha256": "5aca71b7c7693220749d2ddb4f97f7e5c2beed2aa3e4dccecd884dad0c8eaed0",
       "source": "Hazzard 8e"
     },
-    "question/mcq-1fe337b10d1224a6d320cfd3/opening@5c0383bb7fb52c8439b566a0059f738d22b63d4f146f8127386b725bcac7889a": {
-      "firstSix": "Continuation of rituximab for patients at",
-      "locator": "p. 1616",
-      "sha256": "da0e7532e436f706d020029c008389129fa92340c05849fddeb900dfea982fdd",
-      "source": "Hazzard 8e"
-    },
-    "question/mcq-1fe337b10d1224a6d320cfd3/opening@a47d52358c073a32f0004a41bcb84c2b335ef5b9a38fb8dce30ea23b1804f687": {
-      "firstSix": "Addition of csDMARD recommended over bDMARD",
-      "locator": "p. 1616",
-      "sha256": "6ec67c93012496a8d046b971cf609cac30737d2f65705575c12295fe46aeeb69",
-      "source": "Hazzard 8e"
-    },
-    "question/mcq-1fe337b10d1224a6d320cfd3/option/0@43e776f4e1af82f93e7416b42571e86fd1eeb344eba987f935c1221c16f89ef6": {
-      "firstSix": "Addition of csDMARD recommended over bDMARD",
-      "locator": "p. 1616",
-      "sha256": "6ec67c93012496a8d046b971cf609cac30737d2f65705575c12295fe46aeeb69",
-      "source": "Hazzard 8e"
-    },
-    "question/mcq-1fe337b10d1224a6d320cfd3/option/1@c6deb367715fb9b6b5a739ba8fba72b78871b9cbd07cc75545be719f01d80302": {
-      "firstSix": "Addition of csDMARD recommended over bDMARD",
-      "locator": "p. 1616",
-      "sha256": "6ec67c93012496a8d046b971cf609cac30737d2f65705575c12295fe46aeeb69",
-      "source": "Hazzard 8e"
-    },
-    "question/mcq-1fe337b10d1224a6d320cfd3/option/2@18b43304c4d21e472170d440ff6943f35667baff9d882d7ff8c617b98ddc5d2d": {
-      "firstSix": "Avoid initiation/dose escalation of glucocorticoids Nontuberculosis",
-      "locator": "p. 1616",
-      "sha256": "7bc9fb6bd8f14bebd4db0e0931f828d3d64ba5009b51f8197db4dccde11256a3",
-      "source": "Hazzard 8e"
-    },
-    "question/mcq-1fe337b10d1224a6d320cfd3/option/3@91e1242ed0c36ed22928f436ae4a748874f27108c0cd553269166b1c8cad7e25": {
-      "firstSix": "Addition of csDMARD recommended over bDMARD",
-      "locator": "p. 1616",
-      "sha256": "6ec67c93012496a8d046b971cf609cac30737d2f65705575c12295fe46aeeb69",
-      "source": "Hazzard 8e"
-    },
-    "question/mcq-1fe337b10d1224a6d320cfd3/trap@cf447ec1402cf4cb805b5fc2191d0fe65f3c69cc64a10961b0da0dbf77dc5485": {
-      "firstSix": "Continuation of rituximab for patients at",
-      "locator": "p. 1616",
-      "sha256": "da0e7532e436f706d020029c008389129fa92340c05849fddeb900dfea982fdd",
-      "source": "Hazzard 8e"
-    },
     "question/mcq-24d4d1429ff810b9501a6ae3/opening@4c74ce9f3ac67333eafcbd95772b3dfd2034ffdeb733304a1222b6462effed7f": {
       "firstSix": "The mainstay of treatment is to",
       "locator": "p. 1599",
@@ -42468,43 +42132,7 @@
       "sha256": "b02842d157cc02b89b5b7eeec99d441beacb1051dd0825daa5e4c10f8a49f8de",
       "source": "Hazzard 8e"
     },
-    "question/mcq-4c18a1afb10f38950e8cbc03/opening@4b57e064c6b162edb9de2d47b5d874dc5189510ef8a5ec3b50d19c91f6ac53d8": {
-      "firstSix": "In addition amyloid infiltration in the",
-      "locator": "p. 1625",
-      "sha256": "3b9f246ca2a12a39e461d1f00d176268bb42393fbdf4940c82b181a9c13dc180",
-      "source": "Hazzard 8e"
-    },
-    "question/mcq-4c18a1afb10f38950e8cbc03/opening@64f4d6ca7783323620f6e6c38f0a2a4e7a3f3099c76e396792b9da18a10b07ef": {
-      "firstSix": "Light-chain amyloidosis occurs in 15 of",
-      "locator": "p. 1625",
-      "sha256": "71c9fd11a332a0820dfe634a030cc56f788713ac144b3aa79d9afa80d61861b3",
-      "source": "Hazzard 8e"
-    },
-    "question/mcq-4c18a1afb10f38950e8cbc03/option/0@69d86c7d29739c7553372956fb0c0e0f5fdac1d0caa80912cf1eb27aa85e36eb": {
-      "firstSix": "In addition amyloid infiltration in the",
-      "locator": "p. 1625",
-      "sha256": "3b9f246ca2a12a39e461d1f00d176268bb42393fbdf4940c82b181a9c13dc180",
-      "source": "Hazzard 8e"
-    },
     "question/mcq-4c18a1afb10f38950e8cbc03/option/1@6fd63d90c0ea28637a92555fb02692807a4240b331f66b64e65a879051915f16": {
-      "firstSix": "Large joints eg knee and hip",
-      "locator": "p. 1625",
-      "sha256": "d202bbd8d381734c67ee26a25ca65f6ac45fdba6ebaffdd6d3580686d55a93c5",
-      "source": "Hazzard 8e"
-    },
-    "question/mcq-4c18a1afb10f38950e8cbc03/option/2@26a77c55902cdae822aa3a23bd74f3473db7a1e0c8f40005304ca294eb7e4e1f": {
-      "firstSix": "The classical description is an acute-onset",
-      "locator": "p. 1625",
-      "sha256": "4a6c292790e20c74b0a533a16f6e19cded6a35fc419bb4a1a2a7e73054814f34",
-      "source": "Hazzard 8e"
-    },
-    "question/mcq-4c18a1afb10f38950e8cbc03/option/3@5382f7b59c8d1f8a870f034967d97a5ded84cc8f824c003794719e4e43edef67": {
-      "firstSix": "Hyperuricemia and gout may develop in",
-      "locator": "p. 1625",
-      "sha256": "f5163d4c9033d332c8167f20470be01f487812d1c9568e9aab433911439a30f7",
-      "source": "Hazzard 8e"
-    },
-    "question/mcq-4c18a1afb10f38950e8cbc03/trap@e41a1701041aa67eb0666ab10c804ed7709e360592cd73b79b53c56e1e7e1ce4": {
       "firstSix": "Large joints eg knee and hip",
       "locator": "p. 1625",
       "sha256": "d202bbd8d381734c67ee26a25ca65f6ac45fdba6ebaffdd6d3580686d55a93c5",
@@ -43074,42 +42702,6 @@
       "sha256": "aa17807b4bd618147433b6e4d0cf5103d50baa098d4aec8149acc51f5eb9c604",
       "source": "Hazzard 8e"
     },
-    "question/mcq-72d1c2e051e8228f0ee8098c/opening@781551f04915273c61e690d23781cdc1e5cfde2f680fb80f1bae5ccbd0907a54": {
-      "firstSix": "Biopsy of the parotid rather than",
-      "locator": "p. 1622",
-      "sha256": "c5b61c0e7d95962bdddebded6265d0beccb0ac5b4f275d81bc904ebaaf29d91e",
-      "source": "Hazzard 8e"
-    },
-    "question/mcq-72d1c2e051e8228f0ee8098c/option/0@3e35bf96ce97ead6819abc546c602cbf5d7cb7a0667ea3b2766f854a316acf00": {
-      "firstSix": "Biopsy of the parotid rather than",
-      "locator": "p. 1622",
-      "sha256": "c5b61c0e7d95962bdddebded6265d0beccb0ac5b4f275d81bc904ebaaf29d91e",
-      "source": "Hazzard 8e"
-    },
-    "question/mcq-72d1c2e051e8228f0ee8098c/option/1@ae43f90d0fe0065256ff5c27b386a69e23441e9254c81dc458f1dbe9664a4eca": {
-      "firstSix": "Parotid sialography and salivary gland scintigraphy",
-      "locator": "p. 1622",
-      "sha256": "8c38030821ace22c6517bfd67544480bc8ebf00f203b5d30e4762f7fd7f47980",
-      "source": "Hazzard 8e"
-    },
-    "question/mcq-72d1c2e051e8228f0ee8098c/option/2@db113f8d47e9fedfc268c4d7364fe52eb3491993c6c6729c1cc5971b476fb9d3": {
-      "firstSix": "Minor salivary gland biopsy is the",
-      "locator": "p. 1622",
-      "sha256": "4b28cf558289836ea3ea3500e5859930ba7f6354eff41be144504d5e716ca976",
-      "source": "Hazzard 8e"
-    },
-    "question/mcq-72d1c2e051e8228f0ee8098c/option/3@d30397d9a8940f0dd0e0b1bab9e51ba5cdc5a65fd9b1faad80824172febeee78": {
-      "firstSix": "Parotid sialography and salivary gland scintigraphy",
-      "locator": "p. 1622",
-      "sha256": "8c38030821ace22c6517bfd67544480bc8ebf00f203b5d30e4762f7fd7f47980",
-      "source": "Hazzard 8e"
-    },
-    "question/mcq-72d1c2e051e8228f0ee8098c/trap@292859246e2ac64b408284fe3238317d25236dea0241a03565c5ded89469d978": {
-      "firstSix": "Biopsy of the parotid rather than",
-      "locator": "p. 1622",
-      "sha256": "c5b61c0e7d95962bdddebded6265d0beccb0ac5b4f275d81bc904ebaaf29d91e",
-      "source": "Hazzard 8e"
-    },
     "question/mcq-79c4f647ea3389912d89996d/opening@f443a8a5a604b6b7993b6fc265c15ed95e492382c21fa22deef85db318868935": {
       "firstSix": "Patients with executive dysfunction manifest perseveration",
       "locator": "p. 141",
@@ -43561,48 +43153,6 @@
       "sha256": "775ffcc03f9f900c7fe2218f55c751c94ff68b995f4c5dca0e35c86c614703dd",
       "source": "Hazzard 8e"
     },
-    "question/mcq-9bd9e607a72a8b73782ee4c1/opening@c78dab51d92ec822468f9f2e58dbd6ab6ebf8c7e82b70c266b057eae7c1961cc": {
-      "firstSix": "Bilateral palmar fasciitis with or without",
-      "locator": "p. 1626",
-      "sha256": "f8f379acb59a8ac80c07f31ec8acfaaed9b4f99ccd58c4af0bef17e51e8fa4c0",
-      "source": "Hazzard 8e"
-    },
-    "question/mcq-9bd9e607a72a8b73782ee4c1/option/0@84d37d00bbd41c10633034a764d2f053149afade0befa8c4bec27616d38bd14b": {
-      "firstSix": "Panniculitis with synovitis and serositis is",
-      "locator": "p. 1626",
-      "sha256": "8b7fb5662480e1244bb8e7c6798f561a7ec2920aedd5ee778c9a21f3e9230729",
-      "source": "Hazzard 8e"
-    },
-    "question/mcq-9bd9e607a72a8b73782ee4c1/option/1@f47c9ecc9a53294e997fe64be28dff29b5b74f351e380fe1dc952df805770f73": {
-      "firstSix": "Carcinomatous polyarthritis can precede or follow",
-      "locator": "p. 1625",
-      "sha256": "30821a886582edd401582bfb181731aeefbbb79baff397cd18ea682587ef3bfa",
-      "source": "Hazzard 8e"
-    },
-    "question/mcq-9bd9e607a72a8b73782ee4c1/option/2@4d7b0d35cb2226596597ca76bfb0ee15259575755d3228d4645f5f28fa4d2608": {
-      "firstSix": "Light-chain amyloidosis occurs in 15 of",
-      "locator": "p. 1625",
-      "sha256": "71c9fd11a332a0820dfe634a030cc56f788713ac144b3aa79d9afa80d61861b3",
-      "source": "Hazzard 8e"
-    },
-    "question/mcq-9bd9e607a72a8b73782ee4c1/option/3@e27a5cff5b73c4964f928f96e933f52b770bd99f4a86313897f9f797a71b8821": {
-      "firstSix": "Bilateral palmar fasciitis with or without",
-      "locator": "p. 1626",
-      "sha256": "f8f379acb59a8ac80c07f31ec8acfaaed9b4f99ccd58c4af0bef17e51e8fa4c0",
-      "source": "Hazzard 8e"
-    },
-    "question/mcq-9bd9e607a72a8b73782ee4c1/trap@78bf102d824564d594c6db123283c53f0b1cfdc49b26a1ecebf2876209764cc3": {
-      "firstSix": "Carcinomatous polyarthritis can precede or follow",
-      "locator": "p. 1625",
-      "sha256": "30821a886582edd401582bfb181731aeefbbb79baff397cd18ea682587ef3bfa",
-      "source": "Hazzard 8e"
-    },
-    "question/mcq-9bd9e607a72a8b73782ee4c1/trap@f452e4ac8cc651af30feaf0c2237203471c690e44538a24769a838509e872da3": {
-      "firstSix": "Bilateral palmar fasciitis with or without",
-      "locator": "p. 1626",
-      "sha256": "f8f379acb59a8ac80c07f31ec8acfaaed9b4f99ccd58c4af0bef17e51e8fa4c0",
-      "source": "Hazzard 8e"
-    },
     "question/mcq-9ccce5d3c50c709719031840/opening@26f64dd2f98f40a3c0bbd6b2fa04d5caf02f5d4c91d7199b7b50f4b2a06238e5": {
       "firstSix": "IPF does have a classical presentation",
       "locator": "p. 1231",
@@ -43739,84 +43289,6 @@
       "firstSix": "Interstitial lung disease ILD can be",
       "locator": "p. 1593",
       "sha256": "aa17807b4bd618147433b6e4d0cf5103d50baa098d4aec8149acc51f5eb9c604",
-      "source": "Hazzard 8e"
-    },
-    "question/mcq-9e7264a30baa030e77b4634e/opening@73200145fb1095f5624a04f737f2ee0fac4cc6bc0adb82410c782dde0350f1a3": {
-      "firstSix": "Older RA patients in Canada mean",
-      "locator": "p. 1618",
-      "sha256": "7465d0a46cc853573ab8a240bb0bf4fe3a3cd315d3d9efe3dc44a6a28e88d759",
-      "source": "Hazzard 8e"
-    },
-    "question/mcq-9e7264a30baa030e77b4634e/option/0@3cf6310089fe6b19621743d134793d6e30789fe99abe1aa4ab4f5a29146ec508": {
-      "firstSix": "Older RA patients in Canada mean",
-      "locator": "p. 1618",
-      "sha256": "7465d0a46cc853573ab8a240bb0bf4fe3a3cd315d3d9efe3dc44a6a28e88d759",
-      "source": "Hazzard 8e"
-    },
-    "question/mcq-9e7264a30baa030e77b4634e/option/1@a51f788e4afb58b021ea119e1c767cf0b50808c60a11e0b6c77cfd84a18f8741": {
-      "firstSix": "Older RA patients in Canada mean",
-      "locator": "p. 1618",
-      "sha256": "7465d0a46cc853573ab8a240bb0bf4fe3a3cd315d3d9efe3dc44a6a28e88d759",
-      "source": "Hazzard 8e"
-    },
-    "question/mcq-9e7264a30baa030e77b4634e/option/2@87e3b4272467c3c7f9d9f92dee6185d395e19b82f1218d37b29d6593618068fc": {
-      "firstSix": "Older RA patients in Canada mean",
-      "locator": "p. 1618",
-      "sha256": "7465d0a46cc853573ab8a240bb0bf4fe3a3cd315d3d9efe3dc44a6a28e88d759",
-      "source": "Hazzard 8e"
-    },
-    "question/mcq-9e7264a30baa030e77b4634e/option/3@448e0c15caa06368b791dfbcabd05359ee2a1f66981515d172d6c195071acde6": {
-      "firstSix": "Older RA patients in Canada mean",
-      "locator": "p. 1618",
-      "sha256": "7465d0a46cc853573ab8a240bb0bf4fe3a3cd315d3d9efe3dc44a6a28e88d759",
-      "source": "Hazzard 8e"
-    },
-    "question/mcq-9e7264a30baa030e77b4634e/trap@4e4fbf5fbfbbf862fc3cffa5138b1d4783a4bed39554cbc343bccccc07742f55": {
-      "firstSix": "Older RA patients in Canada mean",
-      "locator": "p. 1618",
-      "sha256": "7465d0a46cc853573ab8a240bb0bf4fe3a3cd315d3d9efe3dc44a6a28e88d759",
-      "source": "Hazzard 8e"
-    },
-    "question/mcq-9e857283e14cec1c77d25a43/opening@1ab9db60094453d2dfa07d4bdd5c1c9a21168e6f702e1590a25cfbbffb78884c": {
-      "firstSix": "Antimalarials see above are useful for",
-      "locator": "p. 1621",
-      "sha256": "3051f820da830ed58d63f60b50b1680ca6be951be33994f59559368be8e94618",
-      "source": "Hazzard 8e"
-    },
-    "question/mcq-9e857283e14cec1c77d25a43/opening@372a08dcac2473d1d9881a376587c478a175fe863e7285db49e88b6c7048eea0": {
-      "firstSix": "Quinacrine available from many compounding pharmacists",
-      "locator": "p. 1621",
-      "sha256": "efbfc71907fef97d3792a4186ed03e5843346fbd14496886e88f64984e17e46c",
-      "source": "Hazzard 8e"
-    },
-    "question/mcq-9e857283e14cec1c77d25a43/option/0@dbd6607f958a91b5699633afd3f14e8ab4f1e8495c3e5548d3c467f1f9f3f4e4": {
-      "firstSix": "Retinal macular toxicity and reversible corneal",
-      "locator": "p. 1614",
-      "sha256": "918e2f1be9cb00d50a960b1f9e91d565920161e378db90355809ce2b54e869e9",
-      "source": "Hazzard 8e"
-    },
-    "question/mcq-9e857283e14cec1c77d25a43/option/1@c67e3d06a03c85d2fa210c0a00328f56431b3ac5f9effc58a2ae9cff7785ab2f": {
-      "firstSix": "Quinacrine available from many compounding pharmacists",
-      "locator": "p. 1621",
-      "sha256": "efbfc71907fef97d3792a4186ed03e5843346fbd14496886e88f64984e17e46c",
-      "source": "Hazzard 8e"
-    },
-    "question/mcq-9e857283e14cec1c77d25a43/option/2@209b267d12827076ae6ea1140c2b7ce44acfb6da3c7880b70c2d20b3e67b5b66": {
-      "firstSix": "Local corticosteroid treatments such as shortterm",
-      "locator": "p. 1621",
-      "sha256": "2a33d8e15b0b1866399f43f6c95f07e9a98441412afa41b8f8dc82926e4e49a0",
-      "source": "Hazzard 8e"
-    },
-    "question/mcq-9e857283e14cec1c77d25a43/option/3@2b200ae76674b07acdb9f729fed828cb62846c63d00fbfc06a58229c070eb625": {
-      "firstSix": "Retinal macular toxicity and reversible corneal",
-      "locator": "p. 1614",
-      "sha256": "918e2f1be9cb00d50a960b1f9e91d565920161e378db90355809ce2b54e869e9",
-      "source": "Hazzard 8e"
-    },
-    "question/mcq-9e857283e14cec1c77d25a43/trap@fe5032876bb861a89bb445ac702e64e9515947989205efe0cbb379a35f6c5642": {
-      "firstSix": "Retinal macular toxicity and reversible corneal",
-      "locator": "p. 1614",
-      "sha256": "918e2f1be9cb00d50a960b1f9e91d565920161e378db90355809ce2b54e869e9",
       "source": "Hazzard 8e"
     },
     "question/mcq-a137f6d97b3ee01aa90f21b4/opening@336e8302ba76debab07e367571df9366d3175e06569d4eb779807ad64b38b25d": {
@@ -44467,60 +43939,6 @@
       "sha256": "77496366ced3e5a4131735da73c6d64aba990a37a3d54599cdbb54f30382ec95",
       "source": "guidelines/PubMed-24836312-ASCEND-2014-NEJM-pirfenidone-IPF-abstract.txt"
     },
-    "question/mcq-dffacdb95596045469bc0cd3/opening@41fede3d38fdcd4fa469b8826731c31d8e4f15f314fe5fa418167f70b81d388f": {
-      "firstSix": "Avoid initiation/dose escalation of glucocorticoids Nontuberculosis",
-      "locator": "p. 1616",
-      "sha256": "7bc9fb6bd8f14bebd4db0e0931f828d3d64ba5009b51f8197db4dccde11256a3",
-      "source": "Hazzard 8e"
-    },
-    "question/mcq-dffacdb95596045469bc0cd3/opening@96e7b0e4b94746f114ca6ce457a4cbdef730652d07c50de0333e4de4c69ca227": {
-      "firstSix": "Abatacept recommended over other bDMARDs and",
-      "locator": "p. 1616",
-      "sha256": "55418b4ed2b73a64028fe1ec606fe09b8a9663fc7230dd88a464d6791712f3d4",
-      "source": "Hazzard 8e"
-    },
-    "question/mcq-dffacdb95596045469bc0cd3/option/0@aa3196545e11926c7fd641a58a550bb0098d6ccaae0b1db9d09231a3961a8ae2": {
-      "firstSix": "Abatacept recommended over other bDMARDs and",
-      "locator": "p. 1616",
-      "sha256": "55418b4ed2b73a64028fe1ec606fe09b8a9663fc7230dd88a464d6791712f3d4",
-      "source": "Hazzard 8e"
-    },
-    "question/mcq-dffacdb95596045469bc0cd3/option/1@3616bbd421c504cd29d09ed9e978f424903b30a0ea6b07c0291c7819d303d38f": {
-      "firstSix": "Switching to a non-TNF inhibitor bDMARD",
-      "locator": "p. 1616",
-      "sha256": "1f9e2a4893e2fd2a2948b43f5a3bc46f36d044b49013143f5da03560cbc0ee4c",
-      "source": "Hazzard 8e"
-    },
-    "question/mcq-dffacdb95596045469bc0cd3/option/1@997eeb3070ea17b113b56c0bc72eba553f72da468a9c7d1dcb046bfb7a4a6b2f": {
-      "firstSix": "Rituximab recommended over other DMARDs Hepatitis",
-      "locator": "p. 1616",
-      "sha256": "01bdbf9a3ed36d768f9e10d07985df46de0b54c04889eea55ac62b2cb7943eb9",
-      "source": "Hazzard 8e"
-    },
-    "question/mcq-dffacdb95596045469bc0cd3/option/2@106da8fddd357dac3e4a68ae93a24493d4f72291ed12f471b360c1a2d25b5e1a": {
-      "firstSix": "The most important risk associated with",
-      "locator": "p. 1617",
-      "sha256": "4d9859bc37e7c24df8711d3a60e7c43e52854216cc8f32a1466cb471abbe4b3e",
-      "source": "Hazzard 8e"
-    },
-    "question/mcq-dffacdb95596045469bc0cd3/option/2@eb9ae44eb614ef86ad9b89bd33d4b271cbf5805ae603127a0970d94a741072bb": {
-      "firstSix": "Humanized monoclonal antibody targeting IL-6",
-      "locator": "p. 1615",
-      "sha256": "02b71dfed9a6d1a6b8f68ad478a1ada2682556d0b3f9357489be03b396004996",
-      "source": "Hazzard 8e"
-    },
-    "question/mcq-dffacdb95596045469bc0cd3/option/3@343cd3c12cc9f185d63cb1e00a1a69d26088cea6b8870b7785c1ed5e278d2114": {
-      "firstSix": "The most important risk associated with",
-      "locator": "p. 1617",
-      "sha256": "4d9859bc37e7c24df8711d3a60e7c43e52854216cc8f32a1466cb471abbe4b3e",
-      "source": "Hazzard 8e"
-    },
-    "question/mcq-dffacdb95596045469bc0cd3/trap@e0c4af53681aab4aab09ab847aba60b6e97e7a669677468de49c6d2a7e19ee8e": {
-      "firstSix": "The most important risk associated with",
-      "locator": "p. 1617",
-      "sha256": "4d9859bc37e7c24df8711d3a60e7c43e52854216cc8f32a1466cb471abbe4b3e",
-      "source": "Hazzard 8e"
-    },
     "question/mcq-e86d5e8ed80323a6edb5e6c6/opening@41d30480840dc00328afbd19f2883cdb40a8765bde2689a68da767291e85eb73": {
       "firstSix": "This is particularly useful in patients",
       "locator": "p. 146",
@@ -44783,42 +44201,6 @@
       "firstSix": "Edoxaban 60 mg daily AFTER 5",
       "locator": "p. 1520",
       "sha256": "7232354f338059b83ef11ff9a83438de19d74b309305027f79acfda5a85f0563",
-      "source": "Hazzard 8e"
-    },
-    "question/mcq-fa0581d6f44912ccf4d1f0f5/opening@15604aabdef7c6f0ad87afd8523d8cf755fbe91927fc961c64011f64ed3a9486": {
-      "firstSix": "The presence of antibodies to infliximab",
-      "locator": "p. 1625",
-      "sha256": "3ae7a28026879a08656e3588aadba0fe3e43c2b24573e6618035d25b2d849ba9",
-      "source": "Hazzard 8e"
-    },
-    "question/mcq-fa0581d6f44912ccf4d1f0f5/option/0@513c03f28eecb25b5b2c8c2ef1ecf45a019351f2da3e273db158aa6e17326c1e": {
-      "firstSix": "The presence of antibodies to infliximab",
-      "locator": "p. 1625",
-      "sha256": "3ae7a28026879a08656e3588aadba0fe3e43c2b24573e6618035d25b2d849ba9",
-      "source": "Hazzard 8e"
-    },
-    "question/mcq-fa0581d6f44912ccf4d1f0f5/option/1@47659373ed8c6a16319e33b245ac1600f8ada9962158402bcceb35aa41bafd2d": {
-      "firstSix": "However there is clear discordance between",
-      "locator": "p. 1625",
-      "sha256": "366aa6e3771abd1ea535b3aba86ed4c0cb54b141d91a5ab5c1145d77c0210c15",
-      "source": "Hazzard 8e"
-    },
-    "question/mcq-fa0581d6f44912ccf4d1f0f5/option/2@a3de62001509bc0fc5d7060a303eaa73ae5cf5708c0ac4fa1eeb638d12e3e27a": {
-      "firstSix": "The presence of antibodies to infliximab",
-      "locator": "p. 1625",
-      "sha256": "3ae7a28026879a08656e3588aadba0fe3e43c2b24573e6618035d25b2d849ba9",
-      "source": "Hazzard 8e"
-    },
-    "question/mcq-fa0581d6f44912ccf4d1f0f5/option/3@aadeb82b3f0b738924997d3319fd10da61536c9f8ef0770b219469c8f35898f7": {
-      "firstSix": "The presence of antibodies to infliximab",
-      "locator": "p. 1625",
-      "sha256": "3ae7a28026879a08656e3588aadba0fe3e43c2b24573e6618035d25b2d849ba9",
-      "source": "Hazzard 8e"
-    },
-    "question/mcq-fa0581d6f44912ccf4d1f0f5/trap@4a793ae08cb07299a581a71bf828e11574f7d2b09582670e0dec19f69aa60e50": {
-      "firstSix": "The presence of antibodies to infliximab",
-      "locator": "p. 1625",
-      "sha256": "3ae7a28026879a08656e3588aadba0fe3e43c2b24573e6618035d25b2d849ba9",
       "source": "Hazzard 8e"
     },
     "question/mcq-fea4794b24a24e9a14a8025d/opening@43ad888d2162d95b0d8883791bfc4316bb4e615fbf601d0b2a662d61aea92ad0": {
@@ -47215,48 +46597,6 @@
       "sha256": "9711bac7df3644c544946ba527bfb580c92695496cd9f3ede8ba69bc101aefb9",
       "source": "guidelines/PMC10175862-Yun-2023-hypernatremia-fulltext.xml"
     },
-    "question/mcq-0805c358c57a63e0fe6d63aa/opening@99c374a74c5220f07dafc25dc4370137306c69b9e2746a85aa375201bf1313bb": {
-      "firstSix": "In patients with suspected PAD toe",
-      "locator": "section: Resting ABI and Additional Physiological Testing",
-      "sha256": "49c0586e60581e9b36aba2e8f7094a56c8e03205ebc10490a81bbe5f12ad85cd",
-      "source": "guidelines/PMC12782132-Gornik-2024-ACC-AHA-PAD-guideline-Circulation-fulltext.xml"
-    },
-    "question/mcq-0805c358c57a63e0fe6d63aa/opening@9b9fe908c8b56c3d4bab9cefac609e017588d82006fb50c2dfbf3713aa45cb8c": {
-      "firstSix": "Recommendation-Specific Supportive TextThe resting ABI is",
-      "locator": "section: Resting ABI and Additional Physiological Testing",
-      "sha256": "72d86a0cb828fd559a6976ded35130500bcbadc70d849186cfe9af9602b90b86",
-      "source": "guidelines/PMC12782132-Gornik-2024-ACC-AHA-PAD-guideline-Circulation-fulltext.xml"
-    },
-    "question/mcq-0805c358c57a63e0fe6d63aa/option/0@812ad00d3d21ba46f7ede18a040825b8607bd2dd4d265530f380b0643746d08c": {
-      "firstSix": "Recommendation-Specific Supportive TextThe resting ABI is",
-      "locator": "section: Resting ABI and Additional Physiological Testing",
-      "sha256": "72d86a0cb828fd559a6976ded35130500bcbadc70d849186cfe9af9602b90b86",
-      "source": "guidelines/PMC12782132-Gornik-2024-ACC-AHA-PAD-guideline-Circulation-fulltext.xml"
-    },
-    "question/mcq-0805c358c57a63e0fe6d63aa/option/1@6ec21ed5dcb50d43ab7d2e393fd7b83176e5bbf69f47d9d58c7a8940953cbc1c": {
-      "firstSix": "Patients with suspected chronic symptomatic PAD",
-      "locator": "section: Resting ABI and Additional Physiological Testing",
-      "sha256": "8f07c16b843ab3ce5221a2a5335aa2071bac40ed075bdcbdba9fdaa898c25276",
-      "source": "guidelines/PMC12782132-Gornik-2024-ACC-AHA-PAD-guideline-Circulation-fulltext.xml"
-    },
-    "question/mcq-0805c358c57a63e0fe6d63aa/option/2@0d7006e1e4542c0f5328874d2d010a5d73fae23be3d3504dc7aeb07244c1f211": {
-      "firstSix": "Recommendation-Specific Supportive TextThe resting ABI is",
-      "locator": "section: Resting ABI and Additional Physiological Testing",
-      "sha256": "72d86a0cb828fd559a6976ded35130500bcbadc70d849186cfe9af9602b90b86",
-      "source": "guidelines/PMC12782132-Gornik-2024-ACC-AHA-PAD-guideline-Circulation-fulltext.xml"
-    },
-    "question/mcq-0805c358c57a63e0fe6d63aa/option/3@3748c2522c088cb96000c47a31028f052002807f7001b9d94aa2957692b219d8": {
-      "firstSix": "In patients with suspected PAD toe",
-      "locator": "section: Resting ABI and Additional Physiological Testing",
-      "sha256": "49c0586e60581e9b36aba2e8f7094a56c8e03205ebc10490a81bbe5f12ad85cd",
-      "source": "guidelines/PMC12782132-Gornik-2024-ACC-AHA-PAD-guideline-Circulation-fulltext.xml"
-    },
-    "question/mcq-0805c358c57a63e0fe6d63aa/trap@280a95e0c0af484367b084174a9bc9110fbcbdd330f4b6c3d0bc0f0564b4d648": {
-      "firstSix": "Patients with suspected chronic symptomatic PAD",
-      "locator": "section: Resting ABI and Additional Physiological Testing",
-      "sha256": "8f07c16b843ab3ce5221a2a5335aa2071bac40ed075bdcbdba9fdaa898c25276",
-      "source": "guidelines/PMC12782132-Gornik-2024-ACC-AHA-PAD-guideline-Circulation-fulltext.xml"
-    },
     "question/mcq-09b7aaaa8e7485ef4a35af04/opening@8df860c610c43bd91192609384810faca8bd725e6160bd0bd615e4e34e5b5517": {
       "firstSix": "7 Total infused amount of water/day",
       "locator": "section: TREATMENT OF HYPERNATREMIA",
@@ -47340,48 +46680,6 @@
       "locator": "p. 1538",
       "sha256": "0dec9ffde607f9453e103a124add801e016ea01660dd0173b0ba46056cc5462a",
       "source": "Hazzard 8e"
-    },
-    "question/mcq-0d2f460da84ffe9787e50a63/opening@9c6f6dc2e0a6b592d5ef55e459750d9b855f70c5114773ef80a9d5b163ad6977": {
-      "firstSix": "If eGFRcr-cys is expected to be",
-      "locator": "PDF p. 36",
-      "sha256": "ba5abf7862432e3b78a71f6071e7b70b115be862bcc5930d2530972390de6d96",
-      "source": "guidelines/KDIGO-2024-CKD-guideline.pdf"
-    },
-    "question/mcq-0d2f460da84ffe9787e50a63/opening@fac0569fb760e23544cf6422e4b04f1667a5928922374fc535d9ae0e2ce1a431": {
-      "firstSix": "Sources of error in eGFRcr-cys include",
-      "locator": "PDF p. 36",
-      "sha256": "9d6c0be7f7cc4912a61fb310bad73eafc4ccc2c06e3cd64379ad7e4220688462",
-      "source": "guidelines/KDIGO-2024-CKD-guideline.pdf"
-    },
-    "question/mcq-0d2f460da84ffe9787e50a63/option/0@6d4023d465f0df20ac2cc98e2e3230d135e37db70d26f384239209b3ba3d85ec": {
-      "firstSix": "Sources of error in eGFRcr-cys include",
-      "locator": "PDF p. 36",
-      "sha256": "9d6c0be7f7cc4912a61fb310bad73eafc4ccc2c06e3cd64379ad7e4220688462",
-      "source": "guidelines/KDIGO-2024-CKD-guideline.pdf"
-    },
-    "question/mcq-0d2f460da84ffe9787e50a63/option/1@e30ee104cf0492385f8d4ea2f59d03b2e0302589a1bf09cae9fdfaaa86eeadb4": {
-      "firstSix": "If eGFRcr-cys is expected to be",
-      "locator": "PDF p. 36",
-      "sha256": "ba5abf7862432e3b78a71f6071e7b70b115be862bcc5930d2530972390de6d96",
-      "source": "guidelines/KDIGO-2024-CKD-guideline.pdf"
-    },
-    "question/mcq-0d2f460da84ffe9787e50a63/option/2@07e8298732ee53b30204a19fb99ad7a6179f1c79629a063c805d2c1441bf830f": {
-      "firstSix": "Initial test may be estimated GFR",
-      "locator": "PDF p. 36",
-      "sha256": "05cdf1dfcb5d3aa7d11d87ffb8230f3ed40b09530218ccc6eac760c1e66f04ad",
-      "source": "guidelines/KDIGO-2024-CKD-guideline.pdf"
-    },
-    "question/mcq-0d2f460da84ffe9787e50a63/option/3@79272012cc10fe1ff5da0e5365369d966268af360d0d1a89b74e0468d352489d": {
-      "firstSix": "Consider eGFRcys rather than eGFRcr-cys in",
-      "locator": "PDF p. 36",
-      "sha256": "1e23462760b0b4818a4c5539bfd754ad92cd6e54f66fdc7ff3d2e1672324fe4a",
-      "source": "guidelines/KDIGO-2024-CKD-guideline.pdf"
-    },
-    "question/mcq-0d2f460da84ffe9787e50a63/trap@3fe37fe82af83ea958fe61d5c43f1c43bc774df9a5220c617f7767b39790cb21": {
-      "firstSix": "If eGFRcr-cys is expected to be",
-      "locator": "PDF p. 36",
-      "sha256": "ba5abf7862432e3b78a71f6071e7b70b115be862bcc5930d2530972390de6d96",
-      "source": "guidelines/KDIGO-2024-CKD-guideline.pdf"
     },
     "question/mcq-0de6708ff9a20447ed9eb748/key-note@a4526fcacb77a9ce4ae3a95b08d4996e0f1075c251d75c1778e3249110fd3343": {
       "firstSix": "a A triaging test refers to",
@@ -47551,48 +46849,6 @@
       "sha256": "f233e942ec043ea6280b13b8203aefa7c15be247261b827b5ad89b6759bd9b90",
       "source": "guidelines/AHRQ-Preventing-Pressure-Ulcers-Toolkit-Tools-3D-Braden-3E-Norton.html"
     },
-    "question/mcq-1c09720da724c448454914ad/opening@4bba9ff334b60ad03e4411b033647d45d80e03825ab3d710a8908c4284066201": {
-      "firstSix": "Geriatric guidelines recommend protein intakes of",
-      "locator": "PDF p. 96",
-      "sha256": "71a84d50e6e97d329b215d299d308192f08b807abc4219409bb009b7fae9172c",
-      "source": "guidelines/KDIGO-2024-CKD-guideline.pdf"
-    },
-    "question/mcq-1c09720da724c448454914ad/opening@e15a74a2e767c8091a4b732bb5be369b3a85a81eeab366188a4b10b4a860aeda": {
-      "firstSix": "Geriatric guidelines recommend protein intakes of",
-      "locator": "PDF p. 96",
-      "sha256": "71a84d50e6e97d329b215d299d308192f08b807abc4219409bb009b7fae9172c",
-      "source": "guidelines/KDIGO-2024-CKD-guideline.pdf"
-    },
-    "question/mcq-1c09720da724c448454914ad/option/0@c1f73e6aaf1148f96e965e0d3adbc0ff60dece96efa8165e38b7d39d038c6385": {
-      "firstSix": "On the other hand protein restriction",
-      "locator": "PDF p. 96",
-      "sha256": "f5cb9b269f25a6a1181ae1fbd4e6f1abd2e8f42e5acbb47583d42b86eb0dd7df",
-      "source": "guidelines/KDIGO-2024-CKD-guideline.pdf"
-    },
-    "question/mcq-1c09720da724c448454914ad/option/1@5a34484c53e68b4c8e5aeccd7e2baa1c90fa7f201e43ca9519b85e1d6a78fd84": {
-      "firstSix": "Practice Point 3.3.1.1 Avoid high protein",
-      "locator": "PDF p. 42",
-      "sha256": "19eb371582fe6555f39966ac39fa26cda0765a2516e1cd7b90e225d801a7b2b9",
-      "source": "guidelines/KDIGO-2024-CKD-guideline.pdf"
-    },
-    "question/mcq-1c09720da724c448454914ad/option/2@7f7e99f3a86c88b6e7278aa70c294a3382b43849c88148c49fd50a2b124165c0": {
-      "firstSix": "Geriatric guidelines recommend protein intakes of",
-      "locator": "PDF p. 96",
-      "sha256": "71a84d50e6e97d329b215d299d308192f08b807abc4219409bb009b7fae9172c",
-      "source": "guidelines/KDIGO-2024-CKD-guideline.pdf"
-    },
-    "question/mcq-1c09720da724c448454914ad/option/3@83dde39f13a0cacc45a54a07cd54b639dd73186f820c5332b242bbdfd5cfd5fb": {
-      "firstSix": "3.3.1 Protein intake Recommendation 3.3.1.1 We",
-      "locator": "PDF p. 42",
-      "sha256": "66e247e50f77cf9092a44b8d13542fc488ee6b6c577c1dc39f446524abf13a81",
-      "source": "guidelines/KDIGO-2024-CKD-guideline.pdf"
-    },
-    "question/mcq-1c09720da724c448454914ad/trap@95340c19db5be4241c15bcc1d3bd4b15436bd1e36cb5049575b984e5799c2a10": {
-      "firstSix": "Practice Point 3.3.1.5 In older adults",
-      "locator": "PDF p. 96",
-      "sha256": "fec4b3cc9c2a8a421e64bb07bb2b8736f3864dc7f407e53590d7482519b80f95",
-      "source": "guidelines/KDIGO-2024-CKD-guideline.pdf"
-    },
     "question/mcq-1eff23df984fabb21e2a1e36/opening@b026d9cd72a1a8d751362222edff8d8ae9213193067578e5778dcc28a254ab4e": {
       "firstSix": "Extension of the lumbar spine causes",
       "locator": "p. 1632",
@@ -47737,48 +46993,6 @@
       "sha256": "f7df562d2733f6d342b27b304b506b27cc62b2a1d07dc5abae14463eadd8222c",
       "source": "guidelines/PMC11907863-Thal-neuropathology-2025-fulltext.xml"
     },
-    "question/mcq-21e18b570b5b3542fddef0af/opening@092b98c69c0d6e43064446cb71aadee34397d67356798df48e2dd6dd686992cb": {
-      "firstSix": "Practice Point 2.2.3 A 2-year kidney",
-      "locator": "PDF p. 41",
-      "sha256": "684f030ace6c33d64e411cac93ad719c8d0c7a46cf985b35aad4a059c52138a6",
-      "source": "guidelines/KDIGO-2024-CKD-guideline.pdf"
-    },
-    "question/mcq-21e18b570b5b3542fddef0af/opening@993062fcde53aca3b548207aa6353537d325c71b5f28e4a1c54f5dfd79e489ac": {
-      "firstSix": "Practice Point 2.2.2 A 2-year kidney",
-      "locator": "PDF p. 41",
-      "sha256": "75738e8b6096c9f04b0550762bb2b0fb61fc09563924ffb4411c5f2c7d313307",
-      "source": "guidelines/KDIGO-2024-CKD-guideline.pdf"
-    },
-    "question/mcq-21e18b570b5b3542fddef0af/option/0@dbe71fcc02873ad907157dc9684de1279ab5a0883b6c6cb99cb58732906fe550": {
-      "firstSix": "Practice Point 2.2.3 A 2-year kidney",
-      "locator": "PDF p. 41",
-      "sha256": "684f030ace6c33d64e411cac93ad719c8d0c7a46cf985b35aad4a059c52138a6",
-      "source": "guidelines/KDIGO-2024-CKD-guideline.pdf"
-    },
-    "question/mcq-21e18b570b5b3542fddef0af/option/1@2229312a61912c20a80bf2694e06300b43bc50d0439f06e0cb2f5a0e7f3a8a21": {
-      "firstSix": "Practice Point 2.2.3 A 2-year kidney",
-      "locator": "PDF p. 41",
-      "sha256": "684f030ace6c33d64e411cac93ad719c8d0c7a46cf985b35aad4a059c52138a6",
-      "source": "guidelines/KDIGO-2024-CKD-guideline.pdf"
-    },
-    "question/mcq-21e18b570b5b3542fddef0af/option/2@aa2a21835a5ae34f4f50a1c9935a9ed3eca54ccc576d45ff0436b0576211332c": {
-      "firstSix": "5.4 Timing the initiation of dialysis",
-      "locator": "PDF p. 53",
-      "sha256": "80ed91c8fa3cce3a6532c889ae3d3dee44a3eed5b4f26eccdbdf3e09f91debd3",
-      "source": "guidelines/KDIGO-2024-CKD-guideline.pdf"
-    },
-    "question/mcq-21e18b570b5b3542fddef0af/option/3@f826e05eb44763bda78bd5010e771e59c1fbca3ed10abdd6db4cdaf93522cc23": {
-      "firstSix": "Practice Point 2.2.2 A 2-year kidney",
-      "locator": "PDF p. 41",
-      "sha256": "75738e8b6096c9f04b0550762bb2b0fb61fc09563924ffb4411c5f2c7d313307",
-      "source": "guidelines/KDIGO-2024-CKD-guideline.pdf"
-    },
-    "question/mcq-21e18b570b5b3542fddef0af/trap@afb829cc5eb8df8c7289ade112bd7c19f8106c1a2a04179a503c0ac87d8ab92b": {
-      "firstSix": "Practice Point 2.2.3 A 2-year kidney",
-      "locator": "PDF p. 41",
-      "sha256": "684f030ace6c33d64e411cac93ad719c8d0c7a46cf985b35aad4a059c52138a6",
-      "source": "guidelines/KDIGO-2024-CKD-guideline.pdf"
-    },
     "question/mcq-2a19dfcf163024a297f6349b/opening@10585640220ae9a4830d29d5badeed8aa6ea5eeec659c01a1c596bc6c6fa8d97": {
       "firstSix": "One study demonstrated that the presence",
       "locator": "p. 1634",
@@ -47820,48 +47034,6 @@
       "locator": "p. 1634",
       "sha256": "029fe91e9d8490c772505546f55c0fd4299b4f6fb07e92dbfd65b6a4d21ccae5",
       "source": "Hazzard 8e"
-    },
-    "question/mcq-2b3adbf681949a5e84e1f567/opening@98e24e0b4f361d1df5741f61557e653ade3d0a4e7ce70937d308907c39adc7da": {
-      "firstSix": "Practice Point 2.1.5 For albuminuria monitoring",
-      "locator": "PDF p. 40",
-      "sha256": "8b31235f3ae6ce03071f456903ed9bf58b0f725cf00224c3afee9054e85a871e",
-      "source": "guidelines/KDIGO-2024-CKD-guideline.pdf"
-    },
-    "question/mcq-2b3adbf681949a5e84e1f567/opening@c34f3a00305910dedf818c79a8fd1d568c7aa0ba71f840d191ea4bb0fecda0e1": {
-      "firstSix": "Practice Point 2.1.3 For people with",
-      "locator": "PDF p. 40",
-      "sha256": "956c78ff830484d0ac9c4317b50d5917cd3028daba653394865abb9ff6ac482c",
-      "source": "guidelines/KDIGO-2024-CKD-guideline.pdf"
-    },
-    "question/mcq-2b3adbf681949a5e84e1f567/option/0@9ed9609f214329d0b8ab030cfcdc9adc54ab53a7cb9066c85507a8d9b80a098b": {
-      "firstSix": "Practice Point 2.1.5 For albuminuria monitoring",
-      "locator": "PDF p. 40",
-      "sha256": "8b31235f3ae6ce03071f456903ed9bf58b0f725cf00224c3afee9054e85a871e",
-      "source": "guidelines/KDIGO-2024-CKD-guideline.pdf"
-    },
-    "question/mcq-2b3adbf681949a5e84e1f567/option/1@cc9d60bbe639d535317091eb3374e99a925a422bda1efa0dcd00fafb993a652b": {
-      "firstSix": "Normal or high GFR categories mL/min/1.73",
-      "locator": "p. 1279",
-      "sha256": "3cb5c82a42e85a5d1909a34b92a8bdf213287fa7f1bcbe2fd5f2dae9a0eb8421",
-      "source": "Hazzard 8e"
-    },
-    "question/mcq-2b3adbf681949a5e84e1f567/option/2@c2740a57e2813861e27755ff8496ca497a9f50d558a0af6d3939d535a7cfad35": {
-      "firstSix": "Normal or high GFR categories mL/min/1.73",
-      "locator": "p. 1279",
-      "sha256": "3cb5c82a42e85a5d1909a34b92a8bdf213287fa7f1bcbe2fd5f2dae9a0eb8421",
-      "source": "Hazzard 8e"
-    },
-    "question/mcq-2b3adbf681949a5e84e1f567/option/3@1dabde8d0415b105ccfff1a02f6fc05963d69869997f2ec06c250dc801e2c011": {
-      "firstSix": "Practice Point 2.1.3 For people with",
-      "locator": "PDF p. 40",
-      "sha256": "956c78ff830484d0ac9c4317b50d5917cd3028daba653394865abb9ff6ac482c",
-      "source": "guidelines/KDIGO-2024-CKD-guideline.pdf"
-    },
-    "question/mcq-2b3adbf681949a5e84e1f567/trap@b87a9ab035a1b5690d098e4879d2ddaaaf730e7e065e329be70eb8581f51ce25": {
-      "firstSix": "Practice Point 2.1.3 For people with",
-      "locator": "PDF p. 40",
-      "sha256": "956c78ff830484d0ac9c4317b50d5917cd3028daba653394865abb9ff6ac482c",
-      "source": "guidelines/KDIGO-2024-CKD-guideline.pdf"
     },
     "question/mcq-2c0594cb1875dcc3a11e9cd1/opening@251cd8a872ae5286681966631179e761e11d4b28ed3d87b56e1ef3e790fa8825": {
       "firstSix": "Table 5General recommendations for fluid restriction",
@@ -50208,48 +49380,6 @@
       "locator": "section: How do I score the MoCA-Blind?",
       "sha256": "fef265e51f12ba5da26d9384d9cb13a9e7b3b6df637eb957ff9b845d1d0e698e",
       "source": "guidelines/MoCA-official-site-FAQ-mocacognition-2026.html"
-    },
-    "question/mcq-e718011092a4a8db429757b0/opening@3e1802924539947a7a8442eaf4fd398116c710087d0aeb1501df626db07d027f": {
-      "firstSix": "Practice Point 3.6.4 Continue ACEi or",
-      "locator": "PDF p. 44",
-      "sha256": "8ac0b3c6b0f35da038e97d074e338b11c600dbf2a5f5a75341a2b46d01563b80",
-      "source": "guidelines/KDIGO-2024-CKD-guideline.pdf"
-    },
-    "question/mcq-e718011092a4a8db429757b0/opening@ad128d7dc2199c87d7ff38d4ebfb7389c9a0622c035dea099000d7000cdc30e8": {
-      "firstSix": "Practice Point 3.6.7 Continue ACEi or",
-      "locator": "PDF p. 44",
-      "sha256": "931ee420845ba27e56bada86cabcbd396eeaf7e0f90039eb138fadaab78211e5",
-      "source": "guidelines/KDIGO-2024-CKD-guideline.pdf"
-    },
-    "question/mcq-e718011092a4a8db429757b0/option/0@246943c8836e00ca490a35648cb3c896fdabcd19bb0eafb7e13227fe22939628": {
-      "firstSix": "Practice Point 3.6.7 Continue ACEi or",
-      "locator": "PDF p. 44",
-      "sha256": "931ee420845ba27e56bada86cabcbd396eeaf7e0f90039eb138fadaab78211e5",
-      "source": "guidelines/KDIGO-2024-CKD-guideline.pdf"
-    },
-    "question/mcq-e718011092a4a8db429757b0/option/1@11b1dde166dde0e17b808d57eeb6296ba0177bcd7646cae66f5779537054b81f": {
-      "firstSix": "Practice Point 2.1.3 For people with",
-      "locator": "PDF p. 40",
-      "sha256": "956c78ff830484d0ac9c4317b50d5917cd3028daba653394865abb9ff6ac482c",
-      "source": "guidelines/KDIGO-2024-CKD-guideline.pdf"
-    },
-    "question/mcq-e718011092a4a8db429757b0/option/2@5d256dafa7714b4f60b427796a4827fd504426f995367cae6be0baa42cf8de2f": {
-      "firstSix": "Practice Point 3.6.4 Continue ACEi or",
-      "locator": "PDF p. 44",
-      "sha256": "8ac0b3c6b0f35da038e97d074e338b11c600dbf2a5f5a75341a2b46d01563b80",
-      "source": "guidelines/KDIGO-2024-CKD-guideline.pdf"
-    },
-    "question/mcq-e718011092a4a8db429757b0/option/3@0e6d75cb65e3fef033ea717541067ea7e932670158d28a1596c1be5514982a64": {
-      "firstSix": "Practice Point 3.6.5 Consider reducing the",
-      "locator": "PDF p. 44",
-      "sha256": "9e8b907a759a0430167e8f6a0d67bcd343446a96979fdbd97fabb86e7eab2652",
-      "source": "guidelines/KDIGO-2024-CKD-guideline.pdf"
-    },
-    "question/mcq-e718011092a4a8db429757b0/trap@9a2902f25c4ce91b46ec44e76f8c219ecb2dcb672d3ce66c0bfb5855b9438010": {
-      "firstSix": "Practice Point 3.6.7 Continue ACEi or",
-      "locator": "PDF p. 44",
-      "sha256": "931ee420845ba27e56bada86cabcbd396eeaf7e0f90039eb138fadaab78211e5",
-      "source": "guidelines/KDIGO-2024-CKD-guideline.pdf"
     },
     "question/mcq-e76cce955733e7d119886e6c/opening@2b79e34c79a978b502f38f7dfc83e4a3cc21d4975c1539ea7e7e94c810963338": {
       "firstSix": "4 Possible cognitive impairment Copyright 1999",
@@ -161696,6 +160826,54 @@
       "firstSix": "TABLE 97-9 PTH-DEPENDENT AND PTH-INDEPENDENT CAUSES",
       "sha256": "0dec9ffde607f9453e103a124add801e016ea01660dd0173b0ba46056cc5462a"
     },
+    "question/mcq-0805c358c57a63e0fe6d63aa/opening@13d6cab19bb3d0e5f03bb297bd71c3cb8780c6b9a7b937bbb70737f3d95d897e": {
+      "source": "guidelines/PMC12782132-Gornik-2024-ACC-AHA-PAD-guideline-Circulation-fulltext.xml",
+      "locator": "section: Resting ABI and Additional Physiological Testing",
+      "firstSix": "In patients with suspected PAD toe",
+      "sha256": "49c0586e60581e9b36aba2e8f7094a56c8e03205ebc10490a81bbe5f12ad85cd"
+    },
+    "question/mcq-0805c358c57a63e0fe6d63aa/opening@c3c8c937766e132daa1818f7630ee163b6efc7edb1f6a7c81c474223e28c2a2e": {
+      "source": "guidelines/PMC12782132-Gornik-2024-ACC-AHA-PAD-guideline-Circulation-fulltext.xml",
+      "locator": "section: Resting ABI and Additional Physiological Testing",
+      "firstSix": "Recommendation-Specific Supportive TextThe resting ABI is",
+      "sha256": "72d86a0cb828fd559a6976ded35130500bcbadc70d849186cfe9af9602b90b86"
+    },
+    "question/mcq-0805c358c57a63e0fe6d63aa/option/0@9e4bc1be42b9eb5b1dc050fc9db8071b17ac472488f6b0151bb41270156cd14c": {
+      "source": "guidelines/PMC12782132-Gornik-2024-ACC-AHA-PAD-guideline-Circulation-fulltext.xml",
+      "locator": "section: Resting ABI and Additional Physiological Testing",
+      "firstSix": "In patients with CLTI with nonhealing",
+      "sha256": "9091e4a48b48c1c1385e084c1c8ddb9329b0c9a900b20828dd6f400d33bfa44b"
+    },
+    "question/mcq-0805c358c57a63e0fe6d63aa/option/1@0bb3167a5e2c33d2c5467b5f309ae6164d9d8abca8e0b2fe376eace3e4b887f3": {
+      "source": "guidelines/PMC12782132-Gornik-2024-ACC-AHA-PAD-guideline-Circulation-fulltext.xml",
+      "locator": "section: Resting ABI and Additional Physiological Testing",
+      "firstSix": "Patients with suspected chronic symptomatic PAD",
+      "sha256": "8f07c16b843ab3ce5221a2a5335aa2071bac40ed075bdcbdba9fdaa898c25276"
+    },
+    "question/mcq-0805c358c57a63e0fe6d63aa/option/2@cda65ff6f1d407a83b6c1293dc725a04f9b0b834a7004c4004fa852a643433c0": {
+      "source": "guidelines/PMC12782132-Gornik-2024-ACC-AHA-PAD-guideline-Circulation-fulltext.xml",
+      "locator": "section: Resting ABI and Additional Physiological Testing",
+      "firstSix": "In patients with chronic symptomatic PAD",
+      "sha256": "cfb3c281f3c6461af8109be4ed9462a1071fcce044b2c59fb7b915e5864a66a5"
+    },
+    "question/mcq-0805c358c57a63e0fe6d63aa/option/3@8d233cfdac1dec450f622afefde5a93ffed5deab9c6cd31164f2fd34e615db21": {
+      "source": "guidelines/PMC12782132-Gornik-2024-ACC-AHA-PAD-guideline-Circulation-fulltext.xml",
+      "locator": "section: Resting ABI and Additional Physiological Testing",
+      "firstSix": "In patients with suspected PAD toe",
+      "sha256": "49c0586e60581e9b36aba2e8f7094a56c8e03205ebc10490a81bbe5f12ad85cd"
+    },
+    "question/mcq-0805c358c57a63e0fe6d63aa/trap@28c31802ff0f98899af68766807a4afe5ae7dba485ce428c51e4b3a6af8690f8": {
+      "source": "guidelines/PMC12782132-Gornik-2024-ACC-AHA-PAD-guideline-Circulation-fulltext.xml",
+      "locator": "section: Resting ABI and Additional Physiological Testing",
+      "firstSix": "In patients with suspected PAD toe",
+      "sha256": "49c0586e60581e9b36aba2e8f7094a56c8e03205ebc10490a81bbe5f12ad85cd"
+    },
+    "question/mcq-0805c358c57a63e0fe6d63aa/trap@ae0d1c7f1804ec4a3b9aaa9c4a4a087492517cbc00d99120eeb1d9aa494274b5": {
+      "source": "guidelines/PMC12782132-Gornik-2024-ACC-AHA-PAD-guideline-Circulation-fulltext.xml",
+      "locator": "section: Resting ABI and Additional Physiological Testing",
+      "firstSix": "Recommendation-Specific Supportive TextThe resting ABI is",
+      "sha256": "72d86a0cb828fd559a6976ded35130500bcbadc70d849186cfe9af9602b90b86"
+    },
     "question/mcq-08f5833539b1c0810cbdd594/opening@4833b22aa8732e8f3f88a39445782de90e80a3dd0443b96780da85c3e6f6905f": {
       "source": "Harrison 22e",
       "locator": "p. 2746",
@@ -161779,6 +160957,66 @@
       "locator": "p. 1328",
       "firstSix": "Cannot distinguish between active and past",
       "sha256": "9ad6db0cbee51fa7cfca2ee8521565b8a56f09647b336a7c273890bf4d0a0262"
+    },
+    "question/mcq-0d2f460da84ffe9787e50a63/opening@51c911fc7e551526f7e5d711834aa39b241001e0fdfac9f9160b9683bb48a7bc": {
+      "source": "guidelines/KDIGO-2024-CKD-guideline.pdf",
+      "locator": "PDF p. 36",
+      "firstSix": "Practice Point 1.2.2.2 Where more accurate",
+      "sha256": "d20569ba171e00b7b2f52a048c462ed9b97959efd8cdf4bdc06162311ad40572"
+    },
+    "question/mcq-0d2f460da84ffe9787e50a63/opening@6c3a335b1228b0dbc562a12b8e31f475258712b80ab1890bd9ce72ee5a479775": {
+      "source": "guidelines/KDIGO-2024-CKD-guideline.pdf",
+      "locator": "PDF p. 36",
+      "firstSix": "Sources of error in eGFRcr-cys include",
+      "sha256": "9d6c0be7f7cc4912a61fb310bad73eafc4ccc2c06e3cd64379ad7e4220688462"
+    },
+    "question/mcq-0d2f460da84ffe9787e50a63/option/0@67d64805a13aecbb11557a12f9a07f6bd9dcbf6d269123d7f4b55beafdbae8d3": {
+      "source": "guidelines/KDIGO-2024-CKD-guideline.pdf",
+      "locator": "PDF p. 36",
+      "firstSix": "Consider eGFRcys rather than eGFRcr-cys in",
+      "sha256": "1e23462760b0b4818a4c5539bfd754ad92cd6e54f66fdc7ff3d2e1672324fe4a"
+    },
+    "question/mcq-0d2f460da84ffe9787e50a63/option/0@bf02dacd3d31d4f203bf451490c0d32414aeac1e7d8f951b512c5f24fcbb4993": {
+      "source": "guidelines/KDIGO-2024-CKD-guideline.pdf",
+      "locator": "PDF p. 66",
+      "firstSix": "The most important sources of error",
+      "sha256": "7edcdbeaf314a551002b5acfd6c1cf93718985ead5b265de9ede4fde1f5aa647"
+    },
+    "question/mcq-0d2f460da84ffe9787e50a63/option/1@552586dda1c4426a8f2c03ba659ec850080a1e8997f616c5234afa172f107d35": {
+      "source": "guidelines/KDIGO-2024-CKD-guideline.pdf",
+      "locator": "PDF p. 38",
+      "firstSix": "Practice Point 1.2.2.8 Consider timed urine",
+      "sha256": "684db509c1b7b93031affeeaf10ef087b9a828205019d67ca11b1f39f02dbb1c"
+    },
+    "question/mcq-0d2f460da84ffe9787e50a63/option/2@5adfb551629ed4d88b1748c700d4687f5c0b02f442de985bf8a76bde86c10591": {
+      "source": "guidelines/KDIGO-2024-CKD-guideline.pdf",
+      "locator": "PDF p. 63",
+      "firstSix": "Urinary or plasma clearance of exogenous",
+      "sha256": "07889c93d22df4ed4c23c02a467329517802d80e30e34eaf21abcd43ad192a52"
+    },
+    "question/mcq-0d2f460da84ffe9787e50a63/option/2@6dcd23e0a8cf7ea925251170dd0cb0b636c87a7b1456a2cce7a9a5543f768584": {
+      "source": "guidelines/KDIGO-2024-CKD-guideline.pdf",
+      "locator": "PDF p. 36",
+      "firstSix": "If eGFRcr-cys is expected to be",
+      "sha256": "ba5abf7862432e3b78a71f6071e7b70b115be862bcc5930d2530972390de6d96"
+    },
+    "question/mcq-0d2f460da84ffe9787e50a63/option/3@78bdc8d3fe34372b25d59dbe3e3db9f53ce6b71eb84db5e80c450fb636485d89": {
+      "source": "guidelines/KDIGO-2024-CKD-guideline.pdf",
+      "locator": "PDF p. 36",
+      "firstSix": "Sources of error in eGFRcr-cys include",
+      "sha256": "9d6c0be7f7cc4912a61fb310bad73eafc4ccc2c06e3cd64379ad7e4220688462"
+    },
+    "question/mcq-0d2f460da84ffe9787e50a63/option/3@d098c763fd30f5e86b0200c55c5980ea93ca26a31804a878bed97d31e06e1b5a": {
+      "source": "guidelines/KDIGO-2024-CKD-guideline.pdf",
+      "locator": "PDF p. 36",
+      "firstSix": "If eGFRcr is expected to be",
+      "sha256": "9ecc909e604011a5acca2aca4b4b47e39d500d6c856a9acf021aff1bdc83eaee"
+    },
+    "question/mcq-0d2f460da84ffe9787e50a63/trap@f273854d16f3cf5a787e80ebf68f3d7f5a87af8e83d92046c79869281fefc1ea": {
+      "source": "guidelines/KDIGO-2024-CKD-guideline.pdf",
+      "locator": "PDF p. 36",
+      "firstSix": "Sources of error in eGFRcr-cys include",
+      "sha256": "9d6c0be7f7cc4912a61fb310bad73eafc4ccc2c06e3cd64379ad7e4220688462"
     },
     "question/mcq-0d63b5da2847f201476da280/opening@2f4cebabf0359ba3fc8a272a65468080ac20824c33ec19310aef0ebb6429b93e": {
       "source": "Hazzard 8e",
@@ -161918,6 +161156,258 @@
       "firstSix": "CT enterography also may follow a",
       "sha256": "3a42554881f129a91eeb7f9f9aac5008ebff5b1fc825c3f70f8e97d416592fed"
     },
+    "question/mcq-19200b160f41788c44c397e6/opening@6952839114b6f94b3e62dd1e7e0dd0bc30044a1dd5ebb94f75b3198c8e975486": {
+      "source": "guidelines/PMC6340919-KDIGO-2017-CKD-MBD-guideline-update-fulltext.xml",
+      "locator": "section: Summary and comparison of 2017 updated and 2009 KDIGO CKD-MBD recommendations",
+      "firstSix": "However we suggest that patients with",
+      "sha256": "84b3f91d6b71752b9928c9cf66671576ac4ceb108b1905a65df9eaa35fce46c9"
+    },
+    "question/mcq-19200b160f41788c44c397e6/opening@fdd52fb2f28ae826812187873c66eabc7d67dd45ceae0f1e5c3bdeec2a6b41e3": {
+      "source": "guidelines/PMC6340919-KDIGO-2017-CKD-MBD-guideline-update-fulltext.xml",
+      "locator": "section: Summary and comparison of 2017 updated and 2009 KDIGO CKD-MBD recommendations",
+      "firstSix": "In adult patients with CKD G3a",
+      "sha256": "de83ff260abdf83d59f1e93988cc1cac820bbb32e1aaac8b39e4b4204616b7f4"
+    },
+    "question/mcq-19200b160f41788c44c397e6/option/0@82cffc6326b8b55664a14630e4047c565ceef1fd1df1bde5905904b44888ad0e": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1280",
+      "firstSix": "Significantly elevated PTH levels unresponsive to",
+      "sha256": "f788653e24ca139bd0041a0ab85f96f3f0a290e1e1c71ba796756ed8f1d540c6"
+    },
+    "question/mcq-19200b160f41788c44c397e6/option/1@22127d123e4400c3dddad50dde25eadeebdd517536d7038d386094e50fe14f8b": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1280",
+      "firstSix": "Oral phosphate binders such as calcium",
+      "sha256": "1071aec65b53113e7c3e8ca82c8c8c6387ce93ce5a5a79cb6f51a1b42d9b97b4"
+    },
+    "question/mcq-19200b160f41788c44c397e6/option/1@e905c6bc0f6e4c6d1b11aa4928e72a8f0439e68e05816b8b54ee1416d582bf3c": {
+      "source": "guidelines/PMC6340919-KDIGO-2017-CKD-MBD-guideline-update-fulltext.xml",
+      "locator": "section: Summary and comparison of 2017 updated and 2009 KDIGO CKD-MBD recommendations",
+      "firstSix": "In patients with CKD G3a G5D",
+      "sha256": "3e9ed925dd2c825b4dd673d3a3b13f44389ff8bc47c054dcb2a103dfaf1dcd17"
+    },
+    "question/mcq-19200b160f41788c44c397e6/option/2@98d669b69b357fb469ca23fc0fc9eb6ce1fb17ac2d0382b7f7584649c0200a38": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1280",
+      "firstSix": "Oral phosphate binders such as calcium",
+      "sha256": "1071aec65b53113e7c3e8ca82c8c8c6387ce93ce5a5a79cb6f51a1b42d9b97b4"
+    },
+    "question/mcq-19200b160f41788c44c397e6/option/2@e31f9fc2a0656799f58e135857d516d14a08218c03c27863ab34ef795257c6f4": {
+      "source": "guidelines/PMC6340919-KDIGO-2017-CKD-MBD-guideline-update-fulltext.xml",
+      "locator": "section: Summary and comparison of 2017 updated and 2009 KDIGO CKD-MBD recommendations",
+      "firstSix": "In adult patients with CKD G3a",
+      "sha256": "de83ff260abdf83d59f1e93988cc1cac820bbb32e1aaac8b39e4b4204616b7f4"
+    },
+    "question/mcq-19200b160f41788c44c397e6/option/3@34d3b951c2bfc2e2b00797af09cd888e1fd7de84216660745d5e5d55948795ce": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1280",
+      "firstSix": "Decreased 25-OH-vitamin D levels should be",
+      "sha256": "f7755d5681327d63a7c95b376c765f2c99b62fcfd4ec2239a2f4a89ac2d744f4"
+    },
+    "question/mcq-19200b160f41788c44c397e6/trap@a1ae7f5c6ce038fcd89146ed5457f41bb8e9389e4c1f7a6b3acb1c66cab73e97": {
+      "source": "guidelines/PMC6340919-KDIGO-2017-CKD-MBD-guideline-update-fulltext.xml",
+      "locator": "section: Summary and comparison of 2017 updated and 2009 KDIGO CKD-MBD recommendations",
+      "firstSix": "In patients with CKD G3a G5D",
+      "sha256": "3e9ed925dd2c825b4dd673d3a3b13f44389ff8bc47c054dcb2a103dfaf1dcd17"
+    },
+    "question/mcq-1c09720da724c448454914ad/opening@18fb08e1947f3a0371a95eba0b8cd3e1a1126a923160854722500419f76761d0": {
+      "source": "guidelines/KDIGO-2024-CKD-guideline.pdf",
+      "locator": "PDF p. 93",
+      "firstSix": "3.3.1 Protein intake Recommendation 3.3.1.1 We",
+      "sha256": "66e247e50f77cf9092a44b8d13542fc488ee6b6c577c1dc39f446524abf13a81"
+    },
+    "question/mcq-1c09720da724c448454914ad/opening@511eaa6530d5c11f284b5a49bf880e23ee7ac5af399e52153b0d26980ca7ab93": {
+      "source": "guidelines/KDIGO-2024-CKD-guideline.pdf",
+      "locator": "PDF p. 96",
+      "firstSix": "In older adults protein targets should",
+      "sha256": "5594d213e0f18f8ff72f6f2923d528f7e23b851752c209c4737e5db2c9b3e630"
+    },
+    "question/mcq-1c09720da724c448454914ad/option/0@e599356b9ecde754abd6b76e5e8353211de9d054e7a36b3248d3ccd7d2ce6246": {
+      "source": "guidelines/KDIGO-2024-CKD-guideline.pdf",
+      "locator": "PDF p. 42",
+      "firstSix": "Practice Point 3.3.1.2 In adults with",
+      "sha256": "8ab54535240ee34096dc0799423d3acec8e385891924483b9036d1fb691d77a4"
+    },
+    "question/mcq-1c09720da724c448454914ad/option/1@e63e0742a54044ad428c325b778e72ad3111abeb88ba4c03fd28c5fcd6991793": {
+      "source": "guidelines/KDIGO-2024-CKD-guideline.pdf",
+      "locator": "PDF p. 93",
+      "firstSix": "Compared with animal-based protein a plant-based",
+      "sha256": "826edd95d65c54aee49f119544ede1ca3ccdeadf87a0dcd6afeddf8c7bb33eee"
+    },
+    "question/mcq-1c09720da724c448454914ad/option/2@b1116bebbeb9e7ba2541c1180fb90c3d430ff31c49b1b8f46fbaa75ad12381f4": {
+      "source": "guidelines/KDIGO-2024-CKD-guideline.pdf",
+      "locator": "PDF p. 96",
+      "firstSix": "Geriatric guidelines recommend protein intakes of",
+      "sha256": "71a84d50e6e97d329b215d299d308192f08b807abc4219409bb009b7fae9172c"
+    },
+    "question/mcq-1c09720da724c448454914ad/option/3@d0bf6c7f85b03b5f94dfe4d568b17e237fcdc212b60f384104af9dd6e0a83409": {
+      "source": "guidelines/KDIGO-2024-CKD-guideline.pdf",
+      "locator": "PDF p. 42",
+      "firstSix": "Practice Point 3.3.1.1 Avoid high protein",
+      "sha256": "19eb371582fe6555f39966ac39fa26cda0765a2516e1cd7b90e225d801a7b2b9"
+    },
+    "question/mcq-1c09720da724c448454914ad/trap@efcf2d3d00937f794b5df3f19ae31c6d916080c576c8e706a3e552ab788bcc43": {
+      "source": "guidelines/KDIGO-2024-CKD-guideline.pdf",
+      "locator": "PDF p. 96",
+      "firstSix": "Geriatric guidelines recommend protein intakes of",
+      "sha256": "71a84d50e6e97d329b215d299d308192f08b807abc4219409bb009b7fae9172c"
+    },
+    "question/mcq-1fe337b10d1224a6d320cfd3/opening@6c431234a52530ca3f50095140135a2c9cb3f71760ecbd357b27c5b9918f4844": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1616",
+      "firstSix": "Addition of csDMARD recommended over bDMARD",
+      "sha256": "6ec67c93012496a8d046b971cf609cac30737d2f65705575c12295fe46aeeb69"
+    },
+    "question/mcq-1fe337b10d1224a6d320cfd3/opening@d0a576eafeec1cc1dad5a237fe0f0efed583449d540ef8ed0158a39191b2a1e7": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1616",
+      "firstSix": "Continuation of rituximab for patients at",
+      "sha256": "da0e7532e436f706d020029c008389129fa92340c05849fddeb900dfea982fdd"
+    },
+    "question/mcq-1fe337b10d1224a6d320cfd3/option/0@21be61bb1ee50351fcceb88c73e43eb483d937e8dd97a0b983e4e211bea2b031": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1616",
+      "firstSix": "Continuation of rituximab for patients at",
+      "sha256": "da0e7532e436f706d020029c008389129fa92340c05849fddeb900dfea982fdd"
+    },
+    "question/mcq-1fe337b10d1224a6d320cfd3/option/0@b3260883b8b78310ee597a4ae82b6c7eb54623f616f892cd34f4dd75efac1d29": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1615",
+      "firstSix": "For RA patients not at target",
+      "sha256": "162ab0db9dcacfc3a75842bc64eba8ef50d453898fe428a31879e22e9e9d7117"
+    },
+    "question/mcq-1fe337b10d1224a6d320cfd3/option/1@042d0d553861a6317564a2a46474fbcc60e4029aa47bfb84355c8be88b81e177": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1614",
+      "firstSix": "Avoid in those with sulfa drug",
+      "sha256": "011bf04e46c6f88a2dd99d2bc46097572a2632139f361e5a90f9101adc40006d"
+    },
+    "question/mcq-1fe337b10d1224a6d320cfd3/option/2@77283264abf0efab2284d923f4273eadfc5b9c8669526ce79d726df77a240b47": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1616",
+      "firstSix": "Addition of csDMARD recommended over bDMARD",
+      "sha256": "6ec67c93012496a8d046b971cf609cac30737d2f65705575c12295fe46aeeb69"
+    },
+    "question/mcq-1fe337b10d1224a6d320cfd3/option/2@c2c6ee770a589785c68ea1d1ed8d0992c9ecdaa388e215c95ef07deda56c354b": {
+      "source": "Harrison 22e",
+      "locator": "p. 2849",
+      "firstSix": "In clinical practice hydroxychloroquine is generally",
+      "sha256": "796859d01247a97d0147757cecf4271fdd5dd0be7012fe76e4bed3528e371fdd"
+    },
+    "question/mcq-1fe337b10d1224a6d320cfd3/option/3@60f06e1ec63bdde10fdfb61ced417d63837987f6ad439eae546e21836b95b7cc": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1616",
+      "firstSix": "Avoid initiation/dose escalation of glucocorticoids Nontuberculosis",
+      "sha256": "7bc9fb6bd8f14bebd4db0e0931f828d3d64ba5009b51f8197db4dccde11256a3"
+    },
+    "question/mcq-1fe337b10d1224a6d320cfd3/option/3@d6bb784d05ce60cc4dbca637202cc88a901b0d22f53abc554ffd5370cba4deb4": {
+      "source": "guidelines/PubMed-32956604-George-2020-AnnInternMed-GC-infection-RA-abstract.xml",
+      "locator": "section: CONCLUSION",
+      "firstSix": "In patients with RA receiving stable",
+      "sha256": "53f0767fdd888d43a04423914fb52aec0f41ee8d93776cae7da7033c43ed19d9"
+    },
+    "question/mcq-1fe337b10d1224a6d320cfd3/trap@198e66ab4db465f434c4416cb501427480af847f55f01453abb07007ef2a46fb": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1614",
+      "firstSix": "Avoid in those with sulfa drug",
+      "sha256": "011bf04e46c6f88a2dd99d2bc46097572a2632139f361e5a90f9101adc40006d"
+    },
+    "question/mcq-21e18b570b5b3542fddef0af/opening@54c2316d2f5cd6eda355dc8d244b33846075e62461d250ef9e3c5d3ced9468bc": {
+      "source": "guidelines/KDIGO-2024-CKD-guideline.pdf",
+      "locator": "PDF p. 41",
+      "firstSix": "Practice Point 2.2.3 A 2-year kidney",
+      "sha256": "684f030ace6c33d64e411cac93ad719c8d0c7a46cf985b35aad4a059c52138a6"
+    },
+    "question/mcq-21e18b570b5b3542fddef0af/opening@a62cef1e4d071747bc40b8f6c42620f9732ef3864ff8fb2b9c2a822100b81c7a": {
+      "source": "guidelines/KDIGO-2024-CKD-guideline.pdf",
+      "locator": "PDF p. 41",
+      "firstSix": "Practice Point 2.2.2 A 2-year kidney",
+      "sha256": "75738e8b6096c9f04b0550762bb2b0fb61fc09563924ffb4411c5f2c7d313307"
+    },
+    "question/mcq-21e18b570b5b3542fddef0af/option/0@bd91f3644a3a4bd95a50f3c1410959fd3b72a62131b64182b769943ef0ea0d60": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1291",
+      "firstSix": "However progressive dementia can be confused",
+      "sha256": "23d7faf70495c2f10fef911088a4aef3ce1a1202732a5ee5469d69ef557c39d6"
+    },
+    "question/mcq-21e18b570b5b3542fddef0af/option/1@c1b9625f3ef933b26cd41cc1ffbe6130637b9721c6fb76a6d158f85113f18d91": {
+      "source": "guidelines/KDIGO-2024-CKD-guideline.pdf",
+      "locator": "PDF p. 41",
+      "firstSix": "Practice Point 2.2.3 A 2-year kidney",
+      "sha256": "684f030ace6c33d64e411cac93ad719c8d0c7a46cf985b35aad4a059c52138a6"
+    },
+    "question/mcq-21e18b570b5b3542fddef0af/option/2@6fe0b00a48dd1ad4ca5d6a2fa1a32d085e3b6b9edfc86df534f4685018cd7d16": {
+      "source": "guidelines/KDIGO-2024-CKD-guideline.pdf",
+      "locator": "PDF p. 53",
+      "firstSix": "Table 41 Indications for the initiation",
+      "sha256": "61341169011611c25be8a9e4916c3a2ebdd934a942034867120befd552199354"
+    },
+    "question/mcq-21e18b570b5b3542fddef0af/option/3@de3aa17e9cf4a47bf8b2f223ff41705bde12d01f156e5f9cc568b7283b496eaa": {
+      "source": "guidelines/KDIGO-2024-CKD-guideline.pdf",
+      "locator": "PDF p. 87",
+      "firstSix": "A risk threshold risk of 10",
+      "sha256": "3d88b43f284fb065a42c81193fee28dd32e20e5b81ef907604315023c241d0a4"
+    },
+    "question/mcq-21e18b570b5b3542fddef0af/trap@085f169a5a999746a0d64d6e7837cbaecf9ec32866d22cf76f010e9832dc6013": {
+      "source": "guidelines/KDIGO-2024-CKD-guideline.pdf",
+      "locator": "PDF p. 53",
+      "firstSix": "Practice Point 5.4.3 Consider planning for",
+      "sha256": "31c594e632b3c9d1f76d53caa609dc4845188f1f6e911dc492082bb92feed0ae"
+    },
+    "question/mcq-274b9aac5f85ca97943ab06b/opening@ba3e987e52235290f323793a9a391feb57b6ea9a96b447238572b8dc214db69e": {
+      "source": "Harrison 22e",
+      "locator": "p. 340",
+      "firstSix": "Microscopic examination of a urine sediment",
+      "sha256": "8af01eaf4de93467a42ed7434873ac2831d0a7bdd848d8a1d1d923dca79bff71"
+    },
+    "question/mcq-274b9aac5f85ca97943ab06b/opening@c296d142cbeb596f0f9cec03bf6aaeaf6e72e82ca3ddc1412aca158704d797a1": {
+      "source": "Harrison 22e",
+      "locator": "p. 340",
+      "firstSix": "Prolonged renal hypoperfusion may lead to",
+      "sha256": "c0b686f5dba33da7e6b027f2ec358e9e4d7c89ab94443775bbb933edcb17cfe0"
+    },
+    "question/mcq-274b9aac5f85ca97943ab06b/option/0@bfb75ba71a1a888873dab74dfe31aad90159fa7bd24b9cbfc0df8291cb1247fe": {
+      "source": "Harrison 22e",
+      "locator": "p. 340",
+      "firstSix": "Microscopic examination of a urine sediment",
+      "sha256": "8af01eaf4de93467a42ed7434873ac2831d0a7bdd848d8a1d1d923dca79bff71"
+    },
+    "question/mcq-274b9aac5f85ca97943ab06b/option/1@7b9d9198253296992bea4487743105394e012e0c8835efe7e962e90ea48e3e59": {
+      "source": "Harrison 22e",
+      "locator": "p. 340",
+      "firstSix": "The prerenal urine sediment is usually",
+      "sha256": "281563b3e00c606d3bdafde54693806241ab825fc296ca345399a6a2e9d463d5"
+    },
+    "question/mcq-274b9aac5f85ca97943ab06b/option/1@e92831f92fd9a5ffc73cb3ea073d7fc2b81d69b78a6e503ef87474b67784b470": {
+      "source": "Harrison 22e",
+      "locator": "p. 340",
+      "firstSix": "In pre renal conditions the tubules",
+      "sha256": "87ce6136bca3d1bfbd7424563bebe41f0c3943319d758ab69658b3b3152e97f8"
+    },
+    "question/mcq-274b9aac5f85ca97943ab06b/option/2@3fd8ebf3f5339c251badde541fd70fad0c311921b3385f787a2d30778902a2c0": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1287",
+      "firstSix": "Even though virtually any drug can",
+      "sha256": "d3877dc80d78dedaf2da106a03c5a157c44e323b57576adba61a4ac4008d36ad"
+    },
+    "question/mcq-274b9aac5f85ca97943ab06b/option/2@f804144290b44651dc6a59e7f0971c3959236475ae5056d31e797fed1a415e70": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1287",
+      "firstSix": "In the urine sediment white cells",
+      "sha256": "f1800fefe35082c2adf9f719380826b43c4f44e39e7c7a8bbd640107638219f3"
+    },
+    "question/mcq-274b9aac5f85ca97943ab06b/option/3@30fab2d32552809ad94ae68ee8d74cdb75b00982385095bf58c01b0e1bfa5a17": {
+      "source": "Harrison 22e",
+      "locator": "p. 2381",
+      "firstSix": "Glomerulonephritis may lead to dysmorphic red",
+      "sha256": "b376557f27d895582c56b3e6fe9014a2168174d84b77dbbb22c09251b61f24f4"
+    },
+    "question/mcq-274b9aac5f85ca97943ab06b/trap@44d1367317c7dc1aa8ab3cee0adaa46fb184566167f831d7eefd9aa4bc55d701": {
+      "source": "Harrison 22e",
+      "locator": "p. 340",
+      "firstSix": "In pre renal conditions the tubules",
+      "sha256": "87ce6136bca3d1bfbd7424563bebe41f0c3943319d758ab69658b3b3152e97f8"
+    },
     "question/mcq-2a4c33efd5c2e9a7d2ead2f2/opening@12a6601ef98154ee9e534a9c9af80f45f2b8f293d38d0d378bb03089269f1cb6": {
       "source": "guidelines/PMC11180513-ESE-ES-2024-glucocorticoid-induced-adrenal-insufficiency-guideline-fulltext.xml",
       "locator": "section: Recommendations",
@@ -161965,6 +161455,48 @@
       "locator": "p. 3057",
       "firstSix": "Generally plaama ACTH levels are suppressed",
       "sha256": "e7bedb29c1960b1d16699df436694e6a6752881aff0ceb09f047741515cc40ca"
+    },
+    "question/mcq-2b3adbf681949a5e84e1f567/opening@1044826f73f0a84f901cc856aa6aae4414bd9ef8e5199df49b52ecd0f974a915": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1279",
+      "firstSix": "Normal or high GFR categories mL/min/1.73",
+      "sha256": "3cb5c82a42e85a5d1909a34b92a8bdf213287fa7f1bcbe2fd5f2dae9a0eb8421"
+    },
+    "question/mcq-2b3adbf681949a5e84e1f567/opening@3db77395a0f8d2e1b6c46be8b90da6a79cbdf08a5b8ffcdd02a0c71553fad918": {
+      "source": "guidelines/KDIGO-2024-CKD-guideline.pdf",
+      "locator": "PDF p. 40",
+      "firstSix": "Practice Point 2.1.5 For albuminuria monitoring",
+      "sha256": "8b31235f3ae6ce03071f456903ed9bf58b0f725cf00224c3afee9054e85a871e"
+    },
+    "question/mcq-2b3adbf681949a5e84e1f567/option/0@7fe1f6b327478fcc7f4aeac122efb400d9fb7efce810b785efe6a6f65ed1e007": {
+      "source": "guidelines/KDIGO-2024-CKD-guideline.pdf",
+      "locator": "PDF p. 40",
+      "firstSix": "Practice Point 2.1.5 For albuminuria monitoring",
+      "sha256": "8b31235f3ae6ce03071f456903ed9bf58b0f725cf00224c3afee9054e85a871e"
+    },
+    "question/mcq-2b3adbf681949a5e84e1f567/option/1@bde56be9ffbf591835e0b7c464545a43c51269ea1d44057150d4f789ced8ce03": {
+      "source": "guidelines/KDIGO-2024-CKD-guideline.pdf",
+      "locator": "PDF p. 40",
+      "firstSix": "Practice Point 2.1.3 For people with",
+      "sha256": "956c78ff830484d0ac9c4317b50d5917cd3028daba653394865abb9ff6ac482c"
+    },
+    "question/mcq-2b3adbf681949a5e84e1f567/option/2@16b3052ffd84c92576780a20da64067661bf0b6caeb6a15e96393208c6702870": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1279",
+      "firstSix": "Normal or high GFR categories mL/min/1.73",
+      "sha256": "3cb5c82a42e85a5d1909a34b92a8bdf213287fa7f1bcbe2fd5f2dae9a0eb8421"
+    },
+    "question/mcq-2b3adbf681949a5e84e1f567/option/3@8c06fc668f2678743216ba4dd761c012c0fc30c4e992a4c1bc9730b1b58fc81b": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1279",
+      "firstSix": "Normal or high GFR categories mL/min/1.73",
+      "sha256": "3cb5c82a42e85a5d1909a34b92a8bdf213287fa7f1bcbe2fd5f2dae9a0eb8421"
+    },
+    "question/mcq-2b3adbf681949a5e84e1f567/trap@48dce16d1767aaebf8cf62b6d8282e552abf9ad3ea599b1d2d674967a326f7fd": {
+      "source": "guidelines/KDIGO-2024-CKD-guideline.pdf",
+      "locator": "PDF p. 40",
+      "firstSix": "Practice Point 2.1.3 For people with",
+      "sha256": "956c78ff830484d0ac9c4317b50d5917cd3028daba653394865abb9ff6ac482c"
     },
     "question/mcq-2c468ebb49f79d75b150a1e5/opening@54ecb2769fbebef5af4454c116092cd06ba0f4b0f2f710a5b0bc071d8630ed69": {
       "source": "Harrison 22e",
@@ -162163,6 +161695,54 @@
       "locator": "p. 1580",
       "firstSix": "Current GLP-1 agonists require injection except",
       "sha256": "0490a843b03da66728e71e65489771a4afddc7f4011765923b8e00f815e52134"
+    },
+    "question/mcq-31ecf9b8f51a46f23c556d36/opening@9f7694b0535e6f99b868d0e00b2a55db810bdfb5d7af4371adbb9269d8eac15d": {
+      "source": "guidelines/IDSA-2019-asymptomatic-bacteriuria-guideline-page.html",
+      "locator": "section: Recommendations (Abridged)",
+      "firstSix": "In patients who will undergo endoscopic",
+      "sha256": "75c45f6986568ce9f2071e19ebcaab6bd127cec779247cd1fce97aa8f688a1e8"
+    },
+    "question/mcq-31ecf9b8f51a46f23c556d36/opening@de154e1a073eba8a3496e0cd03d25c8c11564fbacc70d72a5bbe24c79fd176a9": {
+      "source": "guidelines/IDSA-2019-asymptomatic-bacteriuria-guideline-page.html",
+      "locator": "section: Recommendations (Abridged)",
+      "firstSix": "Remarks Antimicrobial therapy should be initiated",
+      "sha256": "e21ecc88d31bb6009ff02b4d07022e184671032b3e6b06ba386b3c8c4ab972c2"
+    },
+    "question/mcq-31ecf9b8f51a46f23c556d36/option/0@274acb1b95fa687d874aeaedc068dba116a03b58c0333a39aa72ae2f79038553": {
+      "source": "guidelines/IDSA-2019-asymptomatic-bacteriuria-guideline-page.html",
+      "locator": "section: Recommendations (Abridged)",
+      "firstSix": "In patients with ASB who will",
+      "sha256": "91007ab9a63c01897b45f606254fc1a568625251dd74dffec4326c391043913d"
+    },
+    "question/mcq-31ecf9b8f51a46f23c556d36/option/1@7ff7064f001a4a8c4fe00479cbe0b7df9dfb921351dcd58848ab634e22df5afe": {
+      "source": "guidelines/IDSA-2019-asymptomatic-bacteriuria-guideline-page.html",
+      "locator": "section: Recommendations (Abridged)",
+      "firstSix": "Remarks Antimicrobial therapy should be initiated",
+      "sha256": "e21ecc88d31bb6009ff02b4d07022e184671032b3e6b06ba386b3c8c4ab972c2"
+    },
+    "question/mcq-31ecf9b8f51a46f23c556d36/option/2@cf201c52d5ba382976f25d56bb1e5f119391111ebcf1076c22161c08911b4ed9": {
+      "source": "guidelines/IDSA-2019-asymptomatic-bacteriuria-guideline-page.html",
+      "locator": "section: Recommendations (Abridged)",
+      "firstSix": "In patients who will undergo endoscopic",
+      "sha256": "75c45f6986568ce9f2071e19ebcaab6bd127cec779247cd1fce97aa8f688a1e8"
+    },
+    "question/mcq-31ecf9b8f51a46f23c556d36/option/3@ce126253d5004a969b3fe0d3c9fad87663d59236f0626ae1a13234e3bba83c1a": {
+      "source": "guidelines/IDSA-2019-asymptomatic-bacteriuria-guideline-page.html",
+      "locator": "section: Recommendations (Abridged)",
+      "firstSix": "Remarks Antimicrobial therapy should be initiated",
+      "sha256": "e21ecc88d31bb6009ff02b4d07022e184671032b3e6b06ba386b3c8c4ab972c2"
+    },
+    "question/mcq-31ecf9b8f51a46f23c556d36/trap@676b4319250bf6d62571d2832b16b22ae9664761932adf50a08f4dc8d17db537": {
+      "source": "guidelines/IDSA-2019-asymptomatic-bacteriuria-guideline-page.html",
+      "locator": "section: Recommendations (Abridged)",
+      "firstSix": "In patients who will undergo endoscopic",
+      "sha256": "75c45f6986568ce9f2071e19ebcaab6bd127cec779247cd1fce97aa8f688a1e8"
+    },
+    "question/mcq-31ecf9b8f51a46f23c556d36/trap@a261cc2097e7a2fb3dbba3cc9d4378a344ec5e74c3dc5ca54c3c2c0b83e174af": {
+      "source": "guidelines/IDSA-2019-asymptomatic-bacteriuria-guideline-page.html",
+      "locator": "section: Recommendations (Abridged)",
+      "firstSix": "In patients with long-term indwelling catheters",
+      "sha256": "63b180ce754deef4ddbe1ac554df4d9a1c3c3e64cb5b310602b9b85338b34b42"
     },
     "question/mcq-3267f1e72ff278ca86ea06bb/opening@5052204903bdce980df0ec3b2d4af131279e150a1e3c376e99925af77e2c63ce": {
       "source": "Hazzard 8e",
@@ -162398,6 +161978,54 @@
       "firstSix": "In a patient in whom the",
       "sha256": "a37076e34a78a9b1b91cd4d42e59d36158a1933ed453842dbed53f95c8366326"
     },
+    "question/mcq-40b47298ce126cf107bce372/opening@381fcf4b0be8e0774b8e642d261f68bef18ca8c6846c8c20450f09ccedf8d66c": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1291",
+      "firstSix": "It may take as long as",
+      "sha256": "86e3af3e4aa72a68d76cd965dc0744fbd7638acef994bc308fd3a3312babaa97"
+    },
+    "question/mcq-40b47298ce126cf107bce372/opening@c1ee8bdbcd553337c359e2d5996d0a637dc8d2693e474fdc5540643e08008a75": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1293",
+      "firstSix": "If a trial of dialysis is",
+      "sha256": "2c36e3379d57fac7c4a42a50d8c955d5fe4ba6867d03596ef48cc3a4eb712faa"
+    },
+    "question/mcq-40b47298ce126cf107bce372/option/0@0ceb7c91f13b344363427cbb49343c64fa62af7e09bf0b8e0305d4136089c32f": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1293",
+      "firstSix": "Time-Limited Trial of Dialysis One of",
+      "sha256": "16b66c8d1b2cfc6c17791c61c295fd49ed630b466b5a444d4a245ff6d531581e"
+    },
+    "question/mcq-40b47298ce126cf107bce372/option/1@d6db2803cd317c5d2323a751fbf449c4898615f37e440d371600e7ef9a279db6": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1293",
+      "firstSix": "Time-Limited Trial of Dialysis One of",
+      "sha256": "16b66c8d1b2cfc6c17791c61c295fd49ed630b466b5a444d4a245ff6d531581e"
+    },
+    "question/mcq-40b47298ce126cf107bce372/option/2@c303559aa27d82c8845c3ac4b1e47c6fc78f7bf8b0b55788030fac38d42eece9": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1291",
+      "firstSix": "However progressive dementia can be confused",
+      "sha256": "23d7faf70495c2f10fef911088a4aef3ce1a1202732a5ee5469d69ef557c39d6"
+    },
+    "question/mcq-40b47298ce126cf107bce372/option/3@0dbab2c30db0971f00a42137d792c5dcfc57403bdbdc5de7107e7aa0e142313a": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1291",
+      "firstSix": "It may take as long as",
+      "sha256": "86e3af3e4aa72a68d76cd965dc0744fbd7638acef994bc308fd3a3312babaa97"
+    },
+    "question/mcq-40b47298ce126cf107bce372/option/3@1f1ee9449015c3ca2c87b5e4e22626eab9fd0ff43e023b673a2c9ba65d69b2d0": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1293",
+      "firstSix": "Time-Limited Trial of Dialysis One of",
+      "sha256": "16b66c8d1b2cfc6c17791c61c295fd49ed630b466b5a444d4a245ff6d531581e"
+    },
+    "question/mcq-40b47298ce126cf107bce372/trap@50862eaf7d876b62b25863baff026843e68d3aad5e047a5c9ff781be5306d100": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1291",
+      "firstSix": "It may take as long as",
+      "sha256": "86e3af3e4aa72a68d76cd965dc0744fbd7638acef994bc308fd3a3312babaa97"
+    },
     "question/mcq-440f9940a350293fc7593968/opening@88b326fd05257397fb173dc63f9c9d929fe6c961d35962d8efab70d5bc0f99cc": {
       "source": "Hazzard 8e",
       "locator": "p. 1324",
@@ -162619,6 +162247,48 @@
       "locator": "p. 687",
       "firstSix": "These PI cannot be staged using",
       "sha256": "32f727a30f1c3aef20709c5e897e98868bcbd21d7370411a5be357731d64ccd6"
+    },
+    "question/mcq-4c18a1afb10f38950e8cbc03/opening@2fb9db7b1675edfe2025dbe6a50ee231e985edb5ab90bbf80210ee55ad3d2b87": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1625",
+      "firstSix": "In addition amyloid infiltration in the",
+      "sha256": "3b9f246ca2a12a39e461d1f00d176268bb42393fbdf4940c82b181a9c13dc180"
+    },
+    "question/mcq-4c18a1afb10f38950e8cbc03/opening@5b2ea0f2cb5c51a18134f93d855f636b8243cf4aaf4da74d982f53ae7264f34a": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1625",
+      "firstSix": "Light-chain amyloidosis occurs in 15 of",
+      "sha256": "71c9fd11a332a0820dfe634a030cc56f788713ac144b3aa79d9afa80d61861b3"
+    },
+    "question/mcq-4c18a1afb10f38950e8cbc03/option/0@63899068c6b1916e3b6e307752c89e677bf4acb53d338ed8c67382c2f8f3c44e": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1625",
+      "firstSix": "Hyperuricemia and gout may develop in",
+      "sha256": "f5163d4c9033d332c8167f20470be01f487812d1c9568e9aab433911439a30f7"
+    },
+    "question/mcq-4c18a1afb10f38950e8cbc03/option/2@f5af506bd99f088e44ec7d25fb79fe736a8025b2d937d1a47e14644b7432013d": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1625",
+      "firstSix": "The classical description is an acute-onset",
+      "sha256": "4a6c292790e20c74b0a533a16f6e19cded6a35fc419bb4a1a2a7e73054814f34"
+    },
+    "question/mcq-4c18a1afb10f38950e8cbc03/option/3@5733f2e0710b20cfa2c2c10bd4da3597ee0d5fb3e3658f637bbbf40ee8773230": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1625",
+      "firstSix": "In addition amyloid infiltration in the",
+      "sha256": "3b9f246ca2a12a39e461d1f00d176268bb42393fbdf4940c82b181a9c13dc180"
+    },
+    "question/mcq-4c18a1afb10f38950e8cbc03/trap@27008ea3db4a6ff392a51d4efde035e87311107f44216027e3d6bceebd9d58ce": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1625",
+      "firstSix": "In addition amyloid infiltration in the",
+      "sha256": "3b9f246ca2a12a39e461d1f00d176268bb42393fbdf4940c82b181a9c13dc180"
+    },
+    "question/mcq-4c18a1afb10f38950e8cbc03/trap@b5b1b89c0d6111a782d5db0b61ef456e3ed4633e7402603d393e02c7219f735d": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1625",
+      "firstSix": "Hyperuricemia and gout may develop in",
+      "sha256": "f5163d4c9033d332c8167f20470be01f487812d1c9568e9aab433911439a30f7"
     },
     "question/mcq-53d555f41fa25adae7ebf24b/opening@98e12c8943f269e1ada3f749def95501b52298455960528652485041b6c78566": {
       "source": "Hazzard 8e",
@@ -163208,6 +162878,54 @@
       "firstSix": "Diuresis should not be discontinued prematurely",
       "sha256": "458f8a0c2bd2f41de3cb15ddea22cda61cedb4013251786e9bdbe62adbc5a3d4"
     },
+    "question/mcq-6c8fdecc2d703bfc5a14daf7/opening@08cc4b8ff58566f8fb01037708eba3e4ba2dfb48e27cf9592167b096dc5fbd25": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1283",
+      "firstSix": "Prerenal volume depletion is treated with",
+      "sha256": "e4509d2bf8a9379a85822eabf014a4363da7a946af93cca050da1d98bace41ce"
+    },
+    "question/mcq-6c8fdecc2d703bfc5a14daf7/opening@c1aadf63320abd175d90e2f2cc4eb8723848fe097e8b6fa942f017e52a715db4": {
+      "source": "guidelines/NICE-CG174-intravenous-fluid-therapy-in-hospital.html",
+      "locator": "section: 1.2.1",
+      "firstSix": "Indicators that a patient may need",
+      "sha256": "a50a1dca696f2ad130fc0ed6cdd779ba09cc926beba649740ab623ba4db8b595"
+    },
+    "question/mcq-6c8fdecc2d703bfc5a14daf7/option/0@81dd7b474775a4cea5c9efb56035c520cd7036664962d4bb08de94f5adc08ee1": {
+      "source": "guidelines/NICE-CG174-intravenous-fluid-therapy-in-hospital.html",
+      "locator": "section: 1.2.1",
+      "firstSix": "Indicators that a patient may need",
+      "sha256": "a50a1dca696f2ad130fc0ed6cdd779ba09cc926beba649740ab623ba4db8b595"
+    },
+    "question/mcq-6c8fdecc2d703bfc5a14daf7/option/0@db82031678e3214263a1686fafb793396b81b82c494fa389b1cd650d49639a71": {
+      "source": "guidelines/NICE-CG174-intravenous-fluid-therapy-in-hospital.html",
+      "locator": "section: 1.2.1",
+      "firstSix": "Indicators that a patient may need",
+      "sha256": "a50a1dca696f2ad130fc0ed6cdd779ba09cc926beba649740ab623ba4db8b595"
+    },
+    "question/mcq-6c8fdecc2d703bfc5a14daf7/option/1@1249b425a0191e2a39afced993381bcaeccedfa3c905a95be44583dddaabc20b": {
+      "source": "guidelines/NICE-CG174-intravenous-fluid-therapy-in-hospital.html",
+      "locator": "section: 1.2.1",
+      "firstSix": "Indicators that a patient may need",
+      "sha256": "a50a1dca696f2ad130fc0ed6cdd779ba09cc926beba649740ab623ba4db8b595"
+    },
+    "question/mcq-6c8fdecc2d703bfc5a14daf7/option/2@fd0616737ad05ffd9eb95aecc6b34415f45e76334d77ea68b77be970d75970bf": {
+      "source": "guidelines/NICE-CG174-intravenous-fluid-therapy-in-hospital.html",
+      "locator": "section: 1.2.1",
+      "firstSix": "Indicators that a patient may need",
+      "sha256": "a50a1dca696f2ad130fc0ed6cdd779ba09cc926beba649740ab623ba4db8b595"
+    },
+    "question/mcq-6c8fdecc2d703bfc5a14daf7/option/3@64206a5873e5e475163e93889bd189b32f956bcab3459b96df9a80eb4334e1ee": {
+      "source": "guidelines/NICE-CG174-intravenous-fluid-therapy-in-hospital.html",
+      "locator": "section: 1.2.1",
+      "firstSix": "Indicators that a patient may need",
+      "sha256": "a50a1dca696f2ad130fc0ed6cdd779ba09cc926beba649740ab623ba4db8b595"
+    },
+    "question/mcq-6c8fdecc2d703bfc5a14daf7/trap@83bc91070ab1a320c7319f98c47b331eb452a0af6f91f8e93060ea278049adb5": {
+      "source": "guidelines/NICE-CG174-intravenous-fluid-therapy-in-hospital.html",
+      "locator": "section: 1.2.1",
+      "firstSix": "Indicators that a patient may need",
+      "sha256": "a50a1dca696f2ad130fc0ed6cdd779ba09cc926beba649740ab623ba4db8b595"
+    },
     "question/mcq-6f28148135257446abfb6753/opening@0f0a750a76becc6a5281a5e11427fadf0997d8f6be0b1345650e49b63a717f16": {
       "source": "Hazzard 8e",
       "locator": "p. 775",
@@ -163261,6 +162979,66 @@
       "locator": "section: Overview of treatment options",
       "firstSix": "Most drugs listed in Table 5",
       "sha256": "a8c1043e2d0ea4ec7a2ee39a20c3cbc0fb0290920bbd1e657b2b80b7ea8f05d1"
+    },
+    "question/mcq-72d1c2e051e8228f0ee8098c/key-note@28d1d396e5e9b524682c337f4046c5ade4c5b15b1bebc4204faf79829fe6e6f0": {
+      "source": "guidelines/PubMed-27785888-Shiboski-2017-ACR-EULAR-2016-Sjogren-criteria-abstract.xml",
+      "locator": "section: RESULTS",
+      "firstSix": "The final classification criteria are based",
+      "sha256": "c6c987fe348e28290b7212668972e9d19417817f0e19c80ef28ca9fe78ffb1d8"
+    },
+    "question/mcq-72d1c2e051e8228f0ee8098c/key-note@bbab1e9307a10e2ef3ba0046d59df156602d6048ae4a6e536caed0cfcde87abc": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1622",
+      "firstSix": "The test is considered positive when",
+      "sha256": "97fe776d3e2db766e5d4a9f8c0385fcb90e21f187e3fd74d802d53b5d7b9bc46"
+    },
+    "question/mcq-72d1c2e051e8228f0ee8098c/key-note@fb47ae3d750dbcbc4a18c088ecfb0e0e6c8b559d8cc545c1a1d256da88132752": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1622",
+      "firstSix": "The Schirmer test in which a",
+      "sha256": "7dd5db0fc12fc4a299732203d1d90f3e91d7c25e55cb9522a2b29023812d734b"
+    },
+    "question/mcq-72d1c2e051e8228f0ee8098c/opening@3618b336e3b1e1667e81f768863367e5dfa9582388d0fca5d7fc0b4c18291a81": {
+      "source": "guidelines/PubMed-27785888-Shiboski-2017-ACR-EULAR-2016-Sjogren-criteria-abstract.xml",
+      "locator": "section: RESULTS",
+      "firstSix": "The final classification criteria are based",
+      "sha256": "c6c987fe348e28290b7212668972e9d19417817f0e19c80ef28ca9fe78ffb1d8"
+    },
+    "question/mcq-72d1c2e051e8228f0ee8098c/opening@ec8158cce3d80fad97dc781df69622edea4cec8a04e824e59d48235bb749b114": {
+      "source": "guidelines/PubMed-27785888-Shiboski-2017-ACR-EULAR-2016-Sjogren-criteria-abstract.xml",
+      "locator": "section: RESULTS",
+      "firstSix": "Individuals with signs and/or symptoms suggestive",
+      "sha256": "685649d794a24cd5fb17b77fa426f86505362d2e74db474dc534904db1ded7f6"
+    },
+    "question/mcq-72d1c2e051e8228f0ee8098c/option/0@0b1e0f68e2dee380e2b868a90f2b745051fd13f4424eeafb56cf54c8fd449048": {
+      "source": "guidelines/PubMed-27785888-Shiboski-2017-ACR-EULAR-2016-Sjogren-criteria-abstract.xml",
+      "locator": "section: RESULTS",
+      "firstSix": "The final classification criteria are based",
+      "sha256": "c6c987fe348e28290b7212668972e9d19417817f0e19c80ef28ca9fe78ffb1d8"
+    },
+    "question/mcq-72d1c2e051e8228f0ee8098c/option/1@b5c61e1a0a88a6f8b4bd20da01cb0c9010eefe4db74b75065221c8f1163968ea": {
+      "source": "guidelines/PubMed-27785888-Shiboski-2017-ACR-EULAR-2016-Sjogren-criteria-abstract.xml",
+      "locator": "section: RESULTS",
+      "firstSix": "The final classification criteria are based",
+      "sha256": "c6c987fe348e28290b7212668972e9d19417817f0e19c80ef28ca9fe78ffb1d8"
+    },
+    "question/mcq-72d1c2e051e8228f0ee8098c/option/2@01a00535818324259191b5b4f93f521556538e37ebb4e2f65271d1dc1e6060bc": {
+      "source": "guidelines/PubMed-27785888-Shiboski-2017-ACR-EULAR-2016-Sjogren-criteria-abstract.xml",
+      "locator": "section: RESULTS",
+      "firstSix": "The final classification criteria are based",
+      "sha256": "c6c987fe348e28290b7212668972e9d19417817f0e19c80ef28ca9fe78ffb1d8"
+    },
+    "question/mcq-72d1c2e051e8228f0ee8098c/option/3@fe1f3136b4e55c2417e90fa6b58a14571a6b19728a31fd166ff48ffa00c10ea2": {
+      "source": "guidelines/PubMed-27785888-Shiboski-2017-ACR-EULAR-2016-Sjogren-criteria-abstract.xml",
+      "locator": "section: RESULTS",
+      "firstSix": "The final classification criteria are based",
+      "sha256": "c6c987fe348e28290b7212668972e9d19417817f0e19c80ef28ca9fe78ffb1d8"
+    },
+    "question/mcq-72d1c2e051e8228f0ee8098c/trap@1c9c7af4e82f3f057247852edaaea1f3829ba51c7a4b042282455e8ee662bb78": {
+      "source": "guidelines/PubMed-27785888-Shiboski-2017-ACR-EULAR-2016-Sjogren-criteria-abstract.xml",
+      "locator": "section: RESULTS",
+      "firstSix": "The final classification criteria are based",
+      "sha256": "c6c987fe348e28290b7212668972e9d19417817f0e19c80ef28ca9fe78ffb1d8"
     },
     "question/mcq-72e57bfdf225764c5f926837/opening@1a216e8b6d7282f1c2a990a799dd4f68f617c4e1cd3d660c4550117ee9bc378d": {
       "source": "guidelines/PMC11180513-ESE-ES-2024-glucocorticoid-induced-adrenal-insufficiency-guideline-fulltext.xml",
@@ -163351,6 +163129,42 @@
       "locator": "section: CONCLUSIONS",
       "firstSix": "We recommend against starting T therapy",
       "sha256": "167ecb2c7abd53f3057ec66349267f87d72dbed301398bc9553d1f4834691a7f"
+    },
+    "question/mcq-77bd3f4ed50251ea9aadb9f2/opening@bd42764927778b43d942e333faebf4ee0e36a4b4cab6b3c2f525be178aef8973": {
+      "source": "guidelines/SSC-2026-Surviving-Sepsis-Campaign-international-guidelines-sepsis-septic-shock-IntensiveCareMed-52-863-fulltext.pdf",
+      "locator": "PDF p. 19",
+      "firstSix": "For adults with possible sepsis without",
+      "sha256": "76f9b77001391e0f7ae4499d0278be7e7fac77dce3f93822eed74de16e171cb6"
+    },
+    "question/mcq-77bd3f4ed50251ea9aadb9f2/option/0@5a8b4d4aa3767b0e29a53488837711c7ff21a752ea1540b73f40503f3b936712": {
+      "source": "guidelines/SSC-2026-Surviving-Sepsis-Campaign-international-guidelines-sepsis-septic-shock-IntensiveCareMed-52-863-fulltext.pdf",
+      "locator": "PDF p. 19",
+      "firstSix": "For adults with possible sepsis without",
+      "sha256": "76f9b77001391e0f7ae4499d0278be7e7fac77dce3f93822eed74de16e171cb6"
+    },
+    "question/mcq-77bd3f4ed50251ea9aadb9f2/option/1@cfcc8ed4486b0dddff3699abd8960c9a320971a063a533fea66ffc35e10c63fc": {
+      "source": "guidelines/SSC-2026-Surviving-Sepsis-Campaign-international-guidelines-sepsis-septic-shock-IntensiveCareMed-52-863-fulltext.pdf",
+      "locator": "PDF p. 19",
+      "firstSix": "For adults with probable or definite",
+      "sha256": "cb1e64dd3e9bd74bcd3d143169e2538f228adde141b53938f13798eba96c9aa5"
+    },
+    "question/mcq-77bd3f4ed50251ea9aadb9f2/option/2@e71a768adef1e06da8ace50008d20d579eda665ab4378804b067ce9e33166eaa": {
+      "source": "guidelines/SSC-2026-Surviving-Sepsis-Campaign-international-guidelines-sepsis-septic-shock-IntensiveCareMed-52-863-fulltext.pdf",
+      "locator": "PDF p. 19",
+      "firstSix": "For adults with possible sepsis without",
+      "sha256": "76f9b77001391e0f7ae4499d0278be7e7fac77dce3f93822eed74de16e171cb6"
+    },
+    "question/mcq-77bd3f4ed50251ea9aadb9f2/option/3@1cbda0c88713d840900040795541207a575bb720eef9dfd98b510f8e28c46858": {
+      "source": "guidelines/SSC-2026-Surviving-Sepsis-Campaign-international-guidelines-sepsis-septic-shock-IntensiveCareMed-52-863-fulltext.pdf",
+      "locator": "PDF p. 19",
+      "firstSix": "For adults with probable or definite",
+      "sha256": "cb1e64dd3e9bd74bcd3d143169e2538f228adde141b53938f13798eba96c9aa5"
+    },
+    "question/mcq-77bd3f4ed50251ea9aadb9f2/trap@6320da9a32dbd0aa40304c84d4b2f0a86478c9dd90de5c8631d5a50da96f7241": {
+      "source": "guidelines/SSC-2026-Surviving-Sepsis-Campaign-international-guidelines-sepsis-septic-shock-IntensiveCareMed-52-863-fulltext.pdf",
+      "locator": "PDF p. 19",
+      "firstSix": "For adults with possible sepsis without",
+      "sha256": "76f9b77001391e0f7ae4499d0278be7e7fac77dce3f93822eed74de16e171cb6"
     },
     "question/mcq-7ac998c065cbac7f1d4c6877/opening@3846c165bb39e6670d844e058f2590b410b4611752fc41b36f4810d698e77e5e": {
       "source": "Harrison 22e",
@@ -163453,6 +163267,60 @@
       "locator": "section: 1.6.6",
       "firstSix": "For people with centre-involving diabetic macular",
       "sha256": "d7d40af68bc5d7460daf726f8939d2b04bd5dfac1ee9ab8124e8a42f3a7b3fcd"
+    },
+    "question/mcq-7c9f2acf34dd73d71de69a94/opening@2729eb03f0b7059418be7af9621738069075d7a3543958f613d9a60147ba0416": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1289",
+      "firstSix": "Improvement in renal function is frequently",
+      "sha256": "6b1208e21c9b9e1fa79b13f22e32867045373a7d9c60d9beec61c8797e2490e9"
+    },
+    "question/mcq-7c9f2acf34dd73d71de69a94/opening@ccfe9a9810a1589b07f5be650849ee032d76801e39cf0dfc8dae563b79307b92": {
+      "source": "Harrison 22e",
+      "locator": "p. 2152",
+      "firstSix": "TABLE 289-2 Clinical Factors That Determine",
+      "sha256": "3076933973b18e5bba4a032c3f09f9c4c359ff682bcaa7c0cd79dd105eb472e9"
+    },
+    "question/mcq-7c9f2acf34dd73d71de69a94/option/0@459f458da1b5204b55e43d498853d0545ff260af489652e4445bd30d128f1364": {
+      "source": "guidelines/KDIGO-2024-CKD-guideline.pdf",
+      "locator": "PDF p. 53",
+      "firstSix": "Practice Point 5.4.3 Consider planning for",
+      "sha256": "31c594e632b3c9d1f76d53caa609dc4845188f1f6e911dc492082bb92feed0ae"
+    },
+    "question/mcq-7c9f2acf34dd73d71de69a94/option/1@cf7f46240fbcad60b65675d4baac8d96303f3eecc996232a39dabb0c3cba9452": {
+      "source": "Harrison 22e",
+      "locator": "p. 2152",
+      "firstSix": "TABLE 289-2 Clinical Factors That Determine",
+      "sha256": "3076933973b18e5bba4a032c3f09f9c4c359ff682bcaa7c0cd79dd105eb472e9"
+    },
+    "question/mcq-7c9f2acf34dd73d71de69a94/option/2@423184a2eb2ef3ad84cb6efc42f41498cf70f8546f7a39028a814597cffee66f": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1284",
+      "firstSix": "The presence of hematuria and proteinuria",
+      "sha256": "5829888431a83deecec59695ec8bfb3363784d13e3a70628681b209134a0af9f"
+    },
+    "question/mcq-7c9f2acf34dd73d71de69a94/option/2@7f3335471393fd9899a5a41e276c893a7ee51dbcbf7a84fdc6bcb25977dee4a5": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1284",
+      "firstSix": "Depending on those results a kidney",
+      "sha256": "40c7b702d1ab76c93943d05bc35996bdf229fcf8077a2cdb15820446440f4ea2"
+    },
+    "question/mcq-7c9f2acf34dd73d71de69a94/option/3@fcde57545f90b694925a1b9878e2e18d8c8bca5b70980ff38088448e7aef7a24": {
+      "source": "Harrison 22e",
+      "locator": "p. 2152",
+      "firstSix": "TABLE 289-2 Clinical Factors That Determine",
+      "sha256": "3076933973b18e5bba4a032c3f09f9c4c359ff682bcaa7c0cd79dd105eb472e9"
+    },
+    "question/mcq-7c9f2acf34dd73d71de69a94/trap@5a57a65a7f16484c41db19f568ca048fed4f640af68195f0915868446097aa70": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1289",
+      "firstSix": "The second scenario is bilateral stenosis",
+      "sha256": "37fabfacae9bd7aa808c86c05dd241967c7c316906005f06fba374d10faffd1f"
+    },
+    "question/mcq-7c9f2acf34dd73d71de69a94/trap@7d2e878d59fe1e61a109cc4a78106ea5cb583b8b9b67b0bd3df2da648dafd2ab": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1289",
+      "firstSix": "In the presence of unilateral renal",
+      "sha256": "f0739713a6d07b4100d345477b98dcf9dd29e286fdc99975a813a0bb028fe675"
     },
     "question/mcq-7f60dc6ab9c4c85df4cf3761/opening@7966fb193b59637c061114600026ea8fa4194830e623b19ae30af4218eed942d": {
       "source": "Hazzard 8e",
@@ -163970,6 +163838,66 @@
       "firstSix": "Although azathioprine and MP are usually",
       "sha256": "2fac4e4a44d2b61de56e86d9e83350592c3579bcce289298b9a7d0f3ffdcf63d"
     },
+    "question/mcq-90507ce1829dae10f6d7ca4a/opening@8413b20055e05fa234177cfd9f3beb49c7641f32535585c31df47c4d9b8af334": {
+      "source": "guidelines/KDIGO-2024-CKD-guideline.pdf",
+      "locator": "PDF p. 43",
+      "firstSix": "Key recommendations and practice points are",
+      "sha256": "eadf106632a7bdfc42f0cac2bfdb6fabd3c03ad3888765f96cb6f7d51e5f6e9f"
+    },
+    "question/mcq-90507ce1829dae10f6d7ca4a/opening@da995c688d2cca4b9e09a189878779f46b2706c8a7ccdb82c996fa77a4b7c2c1": {
+      "source": "guidelines/KDIGO-2024-CKD-guideline.pdf",
+      "locator": "PDF p. 44",
+      "firstSix": "Practice Point 3.6.1 RASi ACEi or",
+      "sha256": "e3fc86c75ac69851639564b48e738658296c09d79bacee5c9538d9cc8bec6ca8"
+    },
+    "question/mcq-90507ce1829dae10f6d7ca4a/option/0@5d56cc655ab757aa11a8a6dadd5d8a062adbcc432f347be1fc803498a0fbd3d0": {
+      "source": "guidelines/KDIGO-2024-CKD-guideline.pdf",
+      "locator": "PDF p. 44",
+      "firstSix": "Practice Point 3.6.1 RASi ACEi or",
+      "sha256": "e3fc86c75ac69851639564b48e738658296c09d79bacee5c9538d9cc8bec6ca8"
+    },
+    "question/mcq-90507ce1829dae10f6d7ca4a/option/0@b4c94c51b850b9d718a2a685db09e7bc23a049890c8b6e875ea243f426a9f4de": {
+      "source": "guidelines/NICE-NG136-hypertension-in-adults-recommendations.html",
+      "locator": "section: 1.4.41",
+      "firstSix": "If hypertension is not controlled in",
+      "sha256": "36bef0d65f7ac57d6374f2f982b2240eb55f26fefa169a434dd4838df6615633"
+    },
+    "question/mcq-90507ce1829dae10f6d7ca4a/option/1@f9a0a66adee6993ab5e66c4d8f39019b31a0f8f87d4b6e0b87f046977960199b": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1279",
+      "firstSix": "Combination of ACEI and ARB is",
+      "sha256": "f69e379c13d33502e9866c29e09f5c9d1c250a0e1c2bdf86f21de0b226981fa5"
+    },
+    "question/mcq-90507ce1829dae10f6d7ca4a/option/2@79549fc4a45c5a3c3d340f167bf506fdf86b17a0a75db9c37a31cc6221b0f4a3": {
+      "source": "guidelines/KDIGO-2024-CKD-guideline.pdf",
+      "locator": "PDF p. 44",
+      "firstSix": "Practice Point 3.6.1 RASi ACEi or",
+      "sha256": "e3fc86c75ac69851639564b48e738658296c09d79bacee5c9538d9cc8bec6ca8"
+    },
+    "question/mcq-90507ce1829dae10f6d7ca4a/option/2@ae62c1cd721068b51966780539b12e458e2ec89ab5ed04b70a1bb1bd6fdb3602": {
+      "source": "guidelines/KDIGO-2024-CKD-guideline.pdf",
+      "locator": "PDF p. 44",
+      "firstSix": "Practice Point 3.6.2 Changes in BP",
+      "sha256": "ac8f78f8ed4e5c8f516ff5e7bba090a6b2adcfd197fe30f4a1aab2c42d171128"
+    },
+    "question/mcq-90507ce1829dae10f6d7ca4a/option/3@71cdc6aaadda856093868626b4ea53a52fd44f8a51348ef5b543cd4682c7d9b5": {
+      "source": "guidelines/NICE-NG136-hypertension-in-adults-recommendations.html",
+      "locator": "section: 1.4.41",
+      "firstSix": "If hypertension is not controlled in",
+      "sha256": "36bef0d65f7ac57d6374f2f982b2240eb55f26fefa169a434dd4838df6615633"
+    },
+    "question/mcq-90507ce1829dae10f6d7ca4a/option/3@98147a887b049a97300c9b9345e9c8384e9ce7aa2ea8f7adfd3908a25483f6ad": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1279",
+      "firstSix": "Blockade of the renin-angiotensin system RAS",
+      "sha256": "3a90613e7a3edefe22cafa03bd72c57556202b7a79d049d098d9b10c43467fb6"
+    },
+    "question/mcq-90507ce1829dae10f6d7ca4a/trap@320214e6caa5e00eca7b5d91478cc7ff1fd6de21c63d5cfcd9e3a9db4e601212": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1279",
+      "firstSix": "Combination of ACEI and ARB is",
+      "sha256": "f69e379c13d33502e9866c29e09f5c9d1c250a0e1c2bdf86f21de0b226981fa5"
+    },
     "question/mcq-907c10f93ee7a50e89d9071c/opening@7a81bc9a053d2f66011b84b72f94d37931e2976d1c52135fea8797a9eb43091f": {
       "source": "guidelines/PMC10186802-WSES-2023-sigmoid-volvulus-consensus-fulltext.xml",
       "locator": "section: Recommendations",
@@ -164011,6 +163939,108 @@
       "locator": "section: Recommendations",
       "firstSix": "Recommendation 6 For patients with successful",
       "sha256": "e9ab631043321d80c96241fdcd77f00b486bfb4c7042bb37af1c541b2a658d4f"
+    },
+    "question/mcq-944856ded0c76511b507a98f/opening@61ecdb7b28607e5a5d42d1b3f8ff3640ffd22adfa30f5e65554633f4a2683028": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1608",
+      "firstSix": "TABLE 101-1 THE 2010 AMERICAN COLLEGE",
+      "sha256": "71fa195fdabf78e5ed9efa90b438518fc6416be1f0f411a7436e3c0b1ea7548f"
+    },
+    "question/mcq-944856ded0c76511b507a98f/opening@c1e2162cd60e4cdbdcdc2be4d1fa275f0547c9199af4c381672bc1bfbcaa7e6a": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1608",
+      "firstSix": "TABLE 101-1 THE 2010 AMERICAN COLLEGE",
+      "sha256": "71fa195fdabf78e5ed9efa90b438518fc6416be1f0f411a7436e3c0b1ea7548f"
+    },
+    "question/mcq-944856ded0c76511b507a98f/option/0@dacb27e934af1795b1d908156b77c2bb8de37aa80fca13b6eb9db4848a27b124": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1608",
+      "firstSix": "TABLE 101-1 THE 2010 AMERICAN COLLEGE",
+      "sha256": "71fa195fdabf78e5ed9efa90b438518fc6416be1f0f411a7436e3c0b1ea7548f"
+    },
+    "question/mcq-944856ded0c76511b507a98f/option/0@dbcaa260f023cd73ff42d54f82902a79390d916e0bf464f04d125b1f8408d788": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1608",
+      "firstSix": "involvement of large joints 3 10",
+      "sha256": "fccdc942af53e055e6241665f2cd479cbee927846f75346d13b42d880be160a1"
+    },
+    "question/mcq-944856ded0c76511b507a98f/option/1@391381b36947ba6b5a23a7bc6dd6dcb8748d232fbcee102863ded2d0af80311c": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1608",
+      "firstSix": "TABLE 101-1 THE 2010 AMERICAN COLLEGE",
+      "sha256": "71fa195fdabf78e5ed9efa90b438518fc6416be1f0f411a7436e3c0b1ea7548f"
+    },
+    "question/mcq-944856ded0c76511b507a98f/option/2@c07044c4f787bc96cf11152501666284c801581bc7f9431c40cf0a279266d8d2": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1607",
+      "firstSix": "It should be noted that the",
+      "sha256": "560a444c2f0e3a585397c6c27f48939238d3aeceee03ef3f0f2753eef6a0952e"
+    },
+    "question/mcq-944856ded0c76511b507a98f/option/3@17bbc0faf6978bc7f313339d42046e54cb85a0c76aa86428c7b49b5df19a52e9": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1608",
+      "firstSix": "involvement of large joints 3 10",
+      "sha256": "fccdc942af53e055e6241665f2cd479cbee927846f75346d13b42d880be160a1"
+    },
+    "question/mcq-944856ded0c76511b507a98f/option/3@98a12182436604b32875b961fb6e2c71628503753c73fe0f2b7cfa9a4a1b62a3": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1608",
+      "firstSix": "TABLE 101-1 THE 2010 AMERICAN COLLEGE",
+      "sha256": "71fa195fdabf78e5ed9efa90b438518fc6416be1f0f411a7436e3c0b1ea7548f"
+    },
+    "question/mcq-944856ded0c76511b507a98f/trap@87196ee3bfba9c4df4486ed154c1bca438dabf86ad087a3ab9bb7dc214abf2ca": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1608",
+      "firstSix": "TABLE 101-1 THE 2010 AMERICAN COLLEGE",
+      "sha256": "71fa195fdabf78e5ed9efa90b438518fc6416be1f0f411a7436e3c0b1ea7548f"
+    },
+    "question/mcq-947ad90823b9ad3a52a1b672/opening@40ef904dc9637a35acbc18dba70a9daaf5d7e158e4e6323f04ab088f2241a634": {
+      "source": "Harrison 22e",
+      "locator": "p. 2847",
+      "firstSix": "0 involvement 2-10 large joints 1",
+      "sha256": "2ab655be8441dbe28d9749e2c35cf0f69302ee831e2a968e0e230cc07fe02460"
+    },
+    "question/mcq-947ad90823b9ad3a52a1b672/opening@eaa9a28d232a233415af5ae52dbdb16bd60e1f148c3139e9f72ccb8f6b56238d": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1608",
+      "firstSix": "involvement of large joints 3 10",
+      "sha256": "fccdc942af53e055e6241665f2cd479cbee927846f75346d13b42d880be160a1"
+    },
+    "question/mcq-947ad90823b9ad3a52a1b672/option/0@6edb0ce1dc13b93a7910cee72b4a2046ffd346ff4a13a8c53596e12301310fa1": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1608",
+      "firstSix": "involvement of large joints 3 10",
+      "sha256": "fccdc942af53e055e6241665f2cd479cbee927846f75346d13b42d880be160a1"
+    },
+    "question/mcq-947ad90823b9ad3a52a1b672/option/1@965d2536683221448ee5a213ec3c5661f2721ca3d92a11839e27224779a78cbe": {
+      "source": "Harrison 22e",
+      "locator": "p. 2847",
+      "firstSix": "0 involvement 2-10 large joints 1",
+      "sha256": "2ab655be8441dbe28d9749e2c35cf0f69302ee831e2a968e0e230cc07fe02460"
+    },
+    "question/mcq-947ad90823b9ad3a52a1b672/option/2@38b3fcb94d8a810b5191d7379d7cb01cdb03cf832fb8477556d7adaf57160030": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1608",
+      "firstSix": "involvement of large joints 3 10",
+      "sha256": "fccdc942af53e055e6241665f2cd479cbee927846f75346d13b42d880be160a1"
+    },
+    "question/mcq-947ad90823b9ad3a52a1b672/option/3@e50ac5ff373d47fab9ef7656ac2496202eb299d80d53766b3db442b95838b520": {
+      "source": "Harrison 22e",
+      "locator": "p. 2847",
+      "firstSix": "0 involvement 2-10 large joints 1",
+      "sha256": "2ab655be8441dbe28d9749e2c35cf0f69302ee831e2a968e0e230cc07fe02460"
+    },
+    "question/mcq-947ad90823b9ad3a52a1b672/trap@55b13380db2a53ff712d3e556189cfa6cdc92daa68d6488f060a4d19d9b61bde": {
+      "source": "Harrison 22e",
+      "locator": "p. 2847",
+      "firstSix": "0 involvement 2-10 large joints 1",
+      "sha256": "2ab655be8441dbe28d9749e2c35cf0f69302ee831e2a968e0e230cc07fe02460"
+    },
+    "question/mcq-947ad90823b9ad3a52a1b672/trap@a51e8e34dbe63dd78bc8a8905263d8140fb7ca7d7650930120aa18b569925e84": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1608",
+      "firstSix": "involvement of large joints 3 10",
+      "sha256": "fccdc942af53e055e6241665f2cd479cbee927846f75346d13b42d880be160a1"
     },
     "question/mcq-9703271a3822b475e3b6d38d/opening@0d58db62d90c67d7510be55c012a19b6ffe02ba8f5a108182f47a7e69dc8105a": {
       "source": "Harrison 22e",
@@ -164186,6 +164216,300 @@
       "firstSix": "In patients who are AMA negative",
       "sha256": "ea9b896573236b3fd6960e6e4ff28d6476f5c7de325ca25784bb218970468523"
     },
+    "question/mcq-9bd9e607a72a8b73782ee4c1/opening@aa7eed0d1d923a64d9e832842f4337acdd02ca87f507292a32102128d1c6cd54": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1626",
+      "firstSix": "Bilateral palmar fasciitis with or without",
+      "sha256": "f8f379acb59a8ac80c07f31ec8acfaaed9b4f99ccd58c4af0bef17e51e8fa4c0"
+    },
+    "question/mcq-9bd9e607a72a8b73782ee4c1/option/0@e1fdc01bf8239000d88ec68b0561d62122fe1496ca09af0991f71030efc1a5bf": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1626",
+      "firstSix": "Bilateral palmar fasciitis with or without",
+      "sha256": "f8f379acb59a8ac80c07f31ec8acfaaed9b4f99ccd58c4af0bef17e51e8fa4c0"
+    },
+    "question/mcq-9bd9e607a72a8b73782ee4c1/option/1@bcf86d1fd4baabfbd0fb9a37c8f4dc0e879f33f363ae02aba53ec61e156a084c": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1626",
+      "firstSix": "Panniculitis with synovitis and serositis is",
+      "sha256": "8b7fb5662480e1244bb8e7c6798f561a7ec2920aedd5ee778c9a21f3e9230729"
+    },
+    "question/mcq-9bd9e607a72a8b73782ee4c1/option/2@45e8c74d6941b869012d163bc1d0afa3acc96fbadcf8b75451f9c651295f44bd": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1625",
+      "firstSix": "The classical description is an acute-onset",
+      "sha256": "4a6c292790e20c74b0a533a16f6e19cded6a35fc419bb4a1a2a7e73054814f34"
+    },
+    "question/mcq-9bd9e607a72a8b73782ee4c1/option/2@c25837183971c2ea29591bdfa3f27cb34edfe429f724cd717f71432ffc625d26": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1625",
+      "firstSix": "Carcinomatous polyarthritis can precede or follow",
+      "sha256": "30821a886582edd401582bfb181731aeefbbb79baff397cd18ea682587ef3bfa"
+    },
+    "question/mcq-9bd9e607a72a8b73782ee4c1/option/3@1532afe8d371ea31c6b06b9b9c609abfab4eff023fa181d120c22a29100e0a77": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1625",
+      "firstSix": "Light-chain amyloidosis occurs in 15 of",
+      "sha256": "71c9fd11a332a0820dfe634a030cc56f788713ac144b3aa79d9afa80d61861b3"
+    },
+    "question/mcq-9bd9e607a72a8b73782ee4c1/option/3@3bead6ed7ed1bcafc8ac0e446df76fde8059b4306ff40a385891022f045f84d1": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1625",
+      "firstSix": "In addition amyloid infiltration in the",
+      "sha256": "3b9f246ca2a12a39e461d1f00d176268bb42393fbdf4940c82b181a9c13dc180"
+    },
+    "question/mcq-9bd9e607a72a8b73782ee4c1/trap@1404b247f2f9410f85238e2b8614c5c2e8173dba874a7f74b97ed7c4d4c0ef19": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1626",
+      "firstSix": "Bilateral palmar fasciitis with or without",
+      "sha256": "f8f379acb59a8ac80c07f31ec8acfaaed9b4f99ccd58c4af0bef17e51e8fa4c0"
+    },
+    "question/mcq-9bd9e607a72a8b73782ee4c1/trap@b70c0e7b6ac875ee6054704843a252622ff63124052e89e5d6664755a32707d4": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1625",
+      "firstSix": "Carcinomatous polyarthritis can precede or follow",
+      "sha256": "30821a886582edd401582bfb181731aeefbbb79baff397cd18ea682587ef3bfa"
+    },
+    "question/mcq-9e7264a30baa030e77b4634e/opening@6ca43f53c3e8d795782c066183f58407e9b9ed2eb27557d7d49d65fde416a1df": {
+      "source": "guidelines/PMC10291822-ACR-2022-vaccinations-RMD-guideline-Bass-ArthritisCareRes-fulltext.xml",
+      "locator": "section: Glucocorticoids",
+      "firstSix": "For patients with RMD taking the",
+      "sha256": "222ef46ea8c79ce6af0613cbaafc8f716ad8ab0fc5b2c2e3321f3b4c3e217b13"
+    },
+    "question/mcq-9e7264a30baa030e77b4634e/opening@8a046f63eb34f546b66f605a37adf11d7c3a00b3cec594002149b14525bc0bd3": {
+      "source": "guidelines/PMC10291822-ACR-2022-vaccinations-RMD-guideline-Bass-ArthritisCareRes-fulltext.xml",
+      "locator": "section: Glucocorticoids",
+      "firstSix": "For patients with RMD who are",
+      "sha256": "57967ed6e07052d67db54542f4fbf50d2f5017963c807ac9038cdfdfdb1c0aef"
+    },
+    "question/mcq-9e7264a30baa030e77b4634e/option/0@320cc7412972db4a9bb2bb0427292e3fbe7eca75ea5be0d2903de55d36f5f688": {
+      "source": "guidelines/PMC10291822-ACR-2022-vaccinations-RMD-guideline-Bass-ArthritisCareRes-fulltext.xml",
+      "locator": "section: Glucocorticoids",
+      "firstSix": "For patients with RMD taking the",
+      "sha256": "222ef46ea8c79ce6af0613cbaafc8f716ad8ab0fc5b2c2e3321f3b4c3e217b13"
+    },
+    "question/mcq-9e7264a30baa030e77b4634e/option/1@678a856a60c850f2c37b89efa5d974c9b164aefdec1c63ec7e6b53544bccf83e": {
+      "source": "guidelines/PMC10291822-ACR-2022-vaccinations-RMD-guideline-Bass-ArthritisCareRes-fulltext.xml",
+      "locator": "section: Glucocorticoids",
+      "firstSix": "For patients with RMD who are",
+      "sha256": "57967ed6e07052d67db54542f4fbf50d2f5017963c807ac9038cdfdfdb1c0aef"
+    },
+    "question/mcq-9e7264a30baa030e77b4634e/option/2@c5bedbd9b8dad4218b3e4d75e570457ba2bbaeaf1478651cce97561204f67bc4": {
+      "source": "guidelines/PMC10291822-ACR-2022-vaccinations-RMD-guideline-Bass-ArthritisCareRes-fulltext.xml",
+      "locator": "section: Glucocorticoids",
+      "firstSix": "Several studies that defined high-dose glucocorticoids",
+      "sha256": "c8b0940ebd278c81f647c1c4d346e0c0ee6275479b9f56ebef8f21eb1c42b6ad"
+    },
+    "question/mcq-9e7264a30baa030e77b4634e/option/3@3a38a7f5552cba00afb934273f74398a99ff0d601684abe860999018307d8019": {
+      "source": "guidelines/PMC10291822-ACR-2022-vaccinations-RMD-guideline-Bass-ArthritisCareRes-fulltext.xml",
+      "locator": "section: Glucocorticoids",
+      "firstSix": "For patients with RMD who are",
+      "sha256": "57967ed6e07052d67db54542f4fbf50d2f5017963c807ac9038cdfdfdb1c0aef"
+    },
+    "question/mcq-9e7264a30baa030e77b4634e/trap@3f530e1e46e6279cc5628a5ac385c9f7a80e72c62f3ee56e581e66f50e9ffb77": {
+      "source": "guidelines/PMC10291822-ACR-2022-vaccinations-RMD-guideline-Bass-ArthritisCareRes-fulltext.xml",
+      "locator": "section: Expanded indications for specific vaccines in patients with RMDs receiving immunosuppression",
+      "firstSix": "Recombinant varicella-zoster virus VZV vaccinationFor patients",
+      "sha256": "5a4460847d78870ffd67155c59de5e9d960c16f80d4837e175b4de9c2aab7c6a"
+    },
+    "question/mcq-9e7264a30baa030e77b4634e/trap@e40705ccb365ef9e63887f4a83917c1030736ee0eabe5d22e3c52a29c85c22cc": {
+      "source": "guidelines/PMC10291822-ACR-2022-vaccinations-RMD-guideline-Bass-ArthritisCareRes-fulltext.xml",
+      "locator": "section: Glucocorticoids",
+      "firstSix": "For patients with RMD who are",
+      "sha256": "57967ed6e07052d67db54542f4fbf50d2f5017963c807ac9038cdfdfdb1c0aef"
+    },
+    "question/mcq-9e7eddcbdf67f83af6ca4bec/opening@35839cd1aea2c154cd481c2c6675aca54bd8aa3ee0eb97a9d60c831bf900d530": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1686",
+      "firstSix": "Systolic BP 90 mm Hg or",
+      "sha256": "4df14735906ef32b4e923e16fe39c716a5b46ad2e23fb1c573578385dc7b08c7"
+    },
+    "question/mcq-9e7eddcbdf67f83af6ca4bec/opening@e5e3b07dcca077d7325a905f1054a2b8d26ff33c9a95ab61ef558ab698b27da1": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1686",
+      "firstSix": "Systolic BP 90 mm Hg or",
+      "sha256": "4df14735906ef32b4e923e16fe39c716a5b46ad2e23fb1c573578385dc7b08c7"
+    },
+    "question/mcq-9e7eddcbdf67f83af6ca4bec/option/0@69ec366b07d99151d83491e5cb8f3f5a9eacad73c21504596b3e9132fc86c712": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1686",
+      "firstSix": "Systolic BP 90 mm Hg or",
+      "sha256": "4df14735906ef32b4e923e16fe39c716a5b46ad2e23fb1c573578385dc7b08c7"
+    },
+    "question/mcq-9e7eddcbdf67f83af6ca4bec/option/1@7f52f3b7e2b920be9e8f549eeb83204b266b5505ee961b0d196ad324a14f200f": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1686",
+      "firstSix": "Systolic BP 90 mm Hg or",
+      "sha256": "4df14735906ef32b4e923e16fe39c716a5b46ad2e23fb1c573578385dc7b08c7"
+    },
+    "question/mcq-9e7eddcbdf67f83af6ca4bec/option/2@e438f6ef93802307036240e74efd0ac4370cdf9e13bf002be69bec5f484a7658": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1686",
+      "firstSix": "TABLE 105-4 PROGNOSTIC SCALES CURB-65 A",
+      "sha256": "579ab5b14d111855486242c7cd662da450e7b68c2976896d2d47d0c0ec97902f"
+    },
+    "question/mcq-9e7eddcbdf67f83af6ca4bec/option/3@cc92c0c5b57ef755972bf984211102e6b9d5780c249ba5f3b626a1abaf5c668b": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1686",
+      "firstSix": "TABLE 105-4 PROGNOSTIC SCALES CURB-65 A",
+      "sha256": "579ab5b14d111855486242c7cd662da450e7b68c2976896d2d47d0c0ec97902f"
+    },
+    "question/mcq-9e7eddcbdf67f83af6ca4bec/trap@105892021195aa65c062bc3e91f36b1c109534416f9f47ebf8fdc459a0ffc0af": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1686",
+      "firstSix": "Systolic BP 90 mm Hg or",
+      "sha256": "4df14735906ef32b4e923e16fe39c716a5b46ad2e23fb1c573578385dc7b08c7"
+    },
+    "question/mcq-9e857283e14cec1c77d25a43/opening@7d38457b479a382f2b2a76be7104aa9d3f8ac4e7d854491d0641c4ef2c68b37c": {
+      "source": "guidelines/PubMed-41232611-AAO-2025-hydroxychloroquine-retinopathy-abstract.xml",
+      "locator": "section: RISK FACTORS",
+      "firstSix": "Beyond dose and duration concurrent renal",
+      "sha256": "8645553d12c5fef854cef5419a0334b4447af03d014bc5df3e4c8982369be459"
+    },
+    "question/mcq-9e857283e14cec1c77d25a43/opening@cd819e885f4d2ae4a357946180eef5a327b7839d27f003e549b35f1e51af949f": {
+      "source": "guidelines/PubMed-41232611-AAO-2025-hydroxychloroquine-retinopathy-abstract.xml",
+      "locator": "section: DOSAGE",
+      "firstSix": "The recommended daily dosage remains unchanged",
+      "sha256": "5fca087ee43d022c4ee621c3e63700987c3c4c7c5d77a06c134e73f3689e3e52"
+    },
+    "question/mcq-9e857283e14cec1c77d25a43/option/0@014c7bec3e48938fe926f54b1a2ee36f136b91012856697b85b9e62d928ae166": {
+      "source": "guidelines/PubMed-41232611-AAO-2025-hydroxychloroquine-retinopathy-abstract.xml",
+      "locator": "section: SCREENING",
+      "firstSix": "A baseline screening examination including fundus",
+      "sha256": "3a554ca0a67fa4ba3b80b59053aeed9bcbe7e3b3e4ee4f338132a57a0a7a9657"
+    },
+    "question/mcq-9e857283e14cec1c77d25a43/option/1@9aa41713421d84187aeb606ec6ce5418bef0510ff474a733d8a260b5dc56738d": {
+      "source": "guidelines/PubMed-41232611-AAO-2025-hydroxychloroquine-retinopathy-abstract.xml",
+      "locator": "section: DOSAGE",
+      "firstSix": "The recommended daily dosage remains unchanged",
+      "sha256": "5fca087ee43d022c4ee621c3e63700987c3c4c7c5d77a06c134e73f3689e3e52"
+    },
+    "question/mcq-9e857283e14cec1c77d25a43/option/2@84fa3a8ea7cab7549221903951208d4f74ad5fa64c591812d29b1af60a35e159": {
+      "source": "guidelines/PubMed-41232611-AAO-2025-hydroxychloroquine-retinopathy-abstract.xml",
+      "locator": "section: CLINICAL TESTS",
+      "firstSix": "Visual field VF and multifocal electroretinography",
+      "sha256": "b848172620dc0640d83028ddefec4c12b8692b5138fdabe7950c34952c564944"
+    },
+    "question/mcq-9e857283e14cec1c77d25a43/option/3@7b57fb839a6eec24f3796db186ea3ff5b369e3af61f5f63971f3bc7380a96a83": {
+      "source": "guidelines/PubMed-41232611-AAO-2025-hydroxychloroquine-retinopathy-abstract.xml",
+      "locator": "section: SCREENING",
+      "firstSix": "Annual screening with OCT and FAF",
+      "sha256": "8eaffdf97212fb31096a51035c82e7a1bf6aefeb656ae02f57b4275ede0b8d99"
+    },
+    "question/mcq-9e857283e14cec1c77d25a43/trap@7d501881bf9c9077f10cc2af2482359c47e8927ca1d3ce1be00a453ecca2a509": {
+      "source": "guidelines/PubMed-41232611-AAO-2025-hydroxychloroquine-retinopathy-abstract.xml",
+      "locator": "section: SCREENING",
+      "firstSix": "Annual screening with OCT and FAF",
+      "sha256": "8eaffdf97212fb31096a51035c82e7a1bf6aefeb656ae02f57b4275ede0b8d99"
+    },
+    "question/mcq-a06aada7d4008649524d7b5e/opening@2a62d51c9b1965001c73d37c031c4f2e86cb3a17f507d2fb074066e57e05208c": {
+      "source": "guidelines/KDIGO-2024-CKD-guideline.pdf",
+      "locator": "PDF p. 53",
+      "firstSix": "Table 41 Indications for the initiation",
+      "sha256": "61341169011611c25be8a9e4916c3a2ebdd934a942034867120befd552199354"
+    },
+    "question/mcq-a06aada7d4008649524d7b5e/opening@a116ff578dc2ffa92afd9e063214570fecb769be1f501b6c94e2988591e472db": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1291",
+      "firstSix": "Behavioral changes unexplained impaired cognition adult",
+      "sha256": "6859c8c82cd280a46903494619430ea279686f4b9a01deb90b7dff407257e888"
+    },
+    "question/mcq-a06aada7d4008649524d7b5e/option/0@885f06a478b325676b74a15406b115e904d0f291e495f8ff3ac38029bf5d3108": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1291",
+      "firstSix": "Behavioral changes unexplained impaired cognition adult",
+      "sha256": "6859c8c82cd280a46903494619430ea279686f4b9a01deb90b7dff407257e888"
+    },
+    "question/mcq-a06aada7d4008649524d7b5e/option/1@3bc7baf42fcbc6f11a4c975528ec3571e9ea5205e1e83142daf4ef85e1563f6b": {
+      "source": "guidelines/KDIGO-2024-CKD-guideline.pdf",
+      "locator": "PDF p. 53",
+      "firstSix": "5.4 Timing the initiation of dialysis",
+      "sha256": "80ed91c8fa3cce3a6532c889ae3d3dee44a3eed5b4f26eccdbdf3e09f91debd3"
+    },
+    "question/mcq-a06aada7d4008649524d7b5e/option/1@c4607194cfe8c621add941529e4e8ba72cdacf7d4ffe42254ce0331c41e2c2b7": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1291",
+      "firstSix": "While timely initiation of RRT avoids",
+      "sha256": "a3005e6858f7371a14aa1e1171bc6700c72c2bbb60f814d089d1f8828eb02978"
+    },
+    "question/mcq-a06aada7d4008649524d7b5e/option/2@c99277deee3716a89b8c10ebfb0a11f78148611b7b4712dd79ae05e23a045bbd": {
+      "source": "guidelines/KDIGO-2024-CKD-guideline.pdf",
+      "locator": "PDF p. 53",
+      "firstSix": "Table 41 Indications for the initiation",
+      "sha256": "61341169011611c25be8a9e4916c3a2ebdd934a942034867120befd552199354"
+    },
+    "question/mcq-a06aada7d4008649524d7b5e/option/2@f0ec7dfa2d6f01668bc9658a7d2702bd47f8f1db243fa912e75ee5c2a19ab352": {
+      "source": "guidelines/KDIGO-2024-CKD-guideline.pdf",
+      "locator": "PDF p. 53",
+      "firstSix": "Table 41 Indications for the initiation",
+      "sha256": "61341169011611c25be8a9e4916c3a2ebdd934a942034867120befd552199354"
+    },
+    "question/mcq-a06aada7d4008649524d7b5e/option/3@545cd2689607be991fece3ca37bf0f9570ff0ee801f374a36b6c58eba552e6f1": {
+      "source": "guidelines/KDIGO-2024-CKD-guideline.pdf",
+      "locator": "PDF p. 53",
+      "firstSix": "Table 41 Indications for the initiation",
+      "sha256": "61341169011611c25be8a9e4916c3a2ebdd934a942034867120befd552199354"
+    },
+    "question/mcq-a06aada7d4008649524d7b5e/trap@c448c84076bb4f6dcb5bad61a068bf7114da6ad8cec891118b990ad29a697426": {
+      "source": "guidelines/KDIGO-2024-CKD-guideline.pdf",
+      "locator": "PDF p. 53",
+      "firstSix": "5.4 Timing the initiation of dialysis",
+      "sha256": "80ed91c8fa3cce3a6532c889ae3d3dee44a3eed5b4f26eccdbdf3e09f91debd3"
+    },
+    "question/mcq-a0d3ff23f69690ed51088758/opening@7c96ff0d88703d5d3aa9999928c621acd2853ac4f7810aa0faecb6b56e56e34e": {
+      "source": "guidelines/NICE-CG97-male-LUTS-management-recommendations.html",
+      "locator": "section: 1.7.2",
+      "firstSix": "Offer an alpha blocker to men",
+      "sha256": "269d3dc244c18ef462afbd2834ea76e8a6e3b6dfb133661689e883228b8b6e08"
+    },
+    "question/mcq-a0d3ff23f69690ed51088758/opening@a129327d5cd2e9b4e42264e7f75ff0d93f9e43e0653ae6a12e7c371185d5ae6d": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1283",
+      "firstSix": "Postrenal causes acutely require placement of",
+      "sha256": "3d1ec674e601430f313faadbaee43a446a32552249638c7574c8d65210672106"
+    },
+    "question/mcq-a0d3ff23f69690ed51088758/option/0@91a24b081397d3e8598d5da89d813a18d869572fe8a9be6349a4034b1098a3d6": {
+      "source": "guidelines/EAU-2026-non-neurogenic-male-LUTS-ch5-disease-management-web.html",
+      "locator": "section: 5.2.2.5α-reductase inhibitors",
+      "firstSix": "Efficacy Clinical effects relative to placebo",
+      "sha256": "3992f64ec6d19131c99c61c8b703af0aa82ec5083c1c469883470f257d817324"
+    },
+    "question/mcq-a0d3ff23f69690ed51088758/option/1@411df4d5c7cc04d14c0ce6cda607c2163ddf11500c0caf63e91c0ebc944863ea": {
+      "source": "guidelines/EAU-2026-non-neurogenic-male-LUTS-ch5-disease-management-web.html",
+      "locator": "section: 5.2.1.α1-Adrenoceptor antagonists (α1-blockers)",
+      "firstSix": "However evidence suggests that the use",
+      "sha256": "a9748ec3968ce0c169110da0bd14b117cd47c11d40823c45e291493782c6878a"
+    },
+    "question/mcq-a0d3ff23f69690ed51088758/option/2@b3f8b224cad52e34bc8a57917a0e781923107c55e31b084df941f2fe32d6b822": {
+      "source": "guidelines/EAU-2026-non-neurogenic-male-LUTS-ch5-disease-management-web.html",
+      "locator": "section: 5.2.3. Muscarinic receptor antagonists",
+      "firstSix": "The following muscarinic receptor antagonists are",
+      "sha256": "66d335bddeb4949e9f87bdab57668202689cd4a302f92d7510f9f3b45f9b14c4"
+    },
+    "question/mcq-a0d3ff23f69690ed51088758/option/2@fc2d894451c3d7b9e90ce1842efb7a600dff31dde100a38e87f80bc54ec44de9": {
+      "source": "Hazzard 8e",
+      "locator": "p. 714",
+      "firstSix": "Bladder relaxants may rarely precipitate urinary",
+      "sha256": "aa31dd5746b0f2b10dd379ef694f055dca2ff853ead8b336d35b5aaa98cfb0cd"
+    },
+    "question/mcq-a0d3ff23f69690ed51088758/option/3@044f96617f6d40711b4b05e7ad6a124b645055b2be41f410444fce818435a5c6": {
+      "source": "guidelines/NICE-CG97-male-LUTS-management-recommendations.html",
+      "locator": "section: 1.7.2",
+      "firstSix": "Offer an alpha blocker to men",
+      "sha256": "269d3dc244c18ef462afbd2834ea76e8a6e3b6dfb133661689e883228b8b6e08"
+    },
+    "question/mcq-a0d3ff23f69690ed51088758/option/3@78aa87029422a06f1ddb588eedbc6ff962f203b411c062bb6f2ffa5b219fcfc9": {
+      "source": "guidelines/EAU-2026-non-neurogenic-male-LUTS-ch5-disease-management-web.html",
+      "locator": "section: 5.2.5. Phosphodiesterase type 5 inhibitors",
+      "firstSix": "Practical considerations To date only tadalafil",
+      "sha256": "39132d9bf8493f60177a3563cacc9bcd74b918bc45c107ad11972fb514de002c"
+    },
+    "question/mcq-a0d3ff23f69690ed51088758/trap@d7635821b6e2f8a64e4db14c200a98287df72de8b5ff86985e1774d65e499cec": {
+      "source": "guidelines/EAU-2026-non-neurogenic-male-LUTS-ch5-disease-management-web.html",
+      "locator": "section: 5.2.2.5α-reductase inhibitors",
+      "firstSix": "Efficacy Clinical effects relative to placebo",
+      "sha256": "3992f64ec6d19131c99c61c8b703af0aa82ec5083c1c469883470f257d817324"
+    },
     "question/mcq-a17e1b5f2b30d989aac28f8d/opening@2a929f167c2e0ed183ca85f52a909ac22baf782494614964769c8a64aeeb508a": {
       "source": "guidelines/PMC7878331-Peery-2021-AGA-CPU-diverticulitis-fulltext.json",
       "locator": "section: BEST PRACTICE ADVICE 3:",
@@ -164281,6 +164605,60 @@
       "locator": "p. 637",
       "firstSix": "However a systematic review involving 25",
       "sha256": "271c6b764995e8fe674ed72ec0c94c54b224234daa68ee6b7d0555fbc3903ddb"
+    },
+    "question/mcq-aa7281edda3f5115f5e9031d/opening@db19224d44ec932380103b9dcb98d2603ee91cf850bafadc12b06a25d8b0a317": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1289",
+      "firstSix": "Special Issues Patient preference Even though",
+      "sha256": "4c6eb12341edf839820c991a71c89b908f93a2e5b878d6faf91aeb81f6154c75"
+    },
+    "question/mcq-aa7281edda3f5115f5e9031d/option/0@0a3a470cc6a1fd819a464d4fc6fa46b259a0d8b55098bdd64c61fa22bb9b3668": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1289",
+      "firstSix": "Special Issues Patient preference Even though",
+      "sha256": "4c6eb12341edf839820c991a71c89b908f93a2e5b878d6faf91aeb81f6154c75"
+    },
+    "question/mcq-aa7281edda3f5115f5e9031d/option/0@45e926d334bbc4ba71714981aae02218a078d64e4a6590db0e5b90b8038eb88b": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1289",
+      "firstSix": "Special Issues Patient preference Even though",
+      "sha256": "4c6eb12341edf839820c991a71c89b908f93a2e5b878d6faf91aeb81f6154c75"
+    },
+    "question/mcq-aa7281edda3f5115f5e9031d/option/1@46be46f52a9455f7c5910a1b440653af6d81b6ea61a970c3ef5010afa0d37b29": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1289",
+      "firstSix": "In the presence of unilateral renal",
+      "sha256": "f0739713a6d07b4100d345477b98dcf9dd29e286fdc99975a813a0bb028fe675"
+    },
+    "question/mcq-aa7281edda3f5115f5e9031d/option/2@6db92bafb58ce11f85370282a84e56b250e567705181df1938e10b171e8f700a": {
+      "source": "guidelines/PubMed-24245566-Cooper-2014-NEJM-CORAL-renal-artery-stenting-abstract.txt",
+      "locator": "section: RESULTS",
+      "firstSix": "There were also no significant differences",
+      "sha256": "7b88c3c3edd031d04dc63f796c39975db8adf2f68f9b2007c2ae025d9edd6975"
+    },
+    "question/mcq-aa7281edda3f5115f5e9031d/option/2@9d8f1e6980b3212562bcfca26737a8a45ed70e284f7bd534de486e6f2a3edadc": {
+      "source": "guidelines/PubMed-24245566-Cooper-2014-NEJM-CORAL-renal-artery-stenting-abstract.txt",
+      "locator": "section: METHODS",
+      "firstSix": "Participants were followed for the occurrence",
+      "sha256": "a91e2335ec8e2203d282eeb61ff88f5c3639218e30194b896b3bcf3cb5c690e9"
+    },
+    "question/mcq-aa7281edda3f5115f5e9031d/option/3@52319bce5b7ab57757304945aad47f4d8095b320a93eb93f9e8c1a3eebfcc494": {
+      "source": "guidelines/PubMed-24245566-Cooper-2014-NEJM-CORAL-renal-artery-stenting-abstract.txt",
+      "locator": "section: RESULTS",
+      "firstSix": "There were also no significant differences",
+      "sha256": "7b88c3c3edd031d04dc63f796c39975db8adf2f68f9b2007c2ae025d9edd6975"
+    },
+    "question/mcq-aa7281edda3f5115f5e9031d/option/3@65cf6d5e237849932daba8a269d3621074786bdea6388c7fd53627798fefc6ff": {
+      "source": "guidelines/PubMed-24245566-Cooper-2014-NEJM-CORAL-renal-artery-stenting-abstract.txt",
+      "locator": "section: METHODS",
+      "firstSix": "Participants were followed for the occurrence",
+      "sha256": "a91e2335ec8e2203d282eeb61ff88f5c3639218e30194b896b3bcf3cb5c690e9"
+    },
+    "question/mcq-aa7281edda3f5115f5e9031d/trap@444253851e8d5b997f93b9ade7761743f23939c18604620e8ec554a04b4632e0": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1289",
+      "firstSix": "In the presence of unilateral renal",
+      "sha256": "f0739713a6d07b4100d345477b98dcf9dd29e286fdc99975a813a0bb028fe675"
     },
     "question/mcq-aca1e2c9c8f8532281712101/opening@a53f2c3d1bba487a5f3fb82389de790f213401440f31d8459698623519ceecfa": {
       "source": "Hazzard 8e",
@@ -164635,6 +165013,54 @@
       "locator": "p. 1313",
       "firstSix": "Tagged red blood cell scans can",
       "sha256": "cd450b6c2533f565cc96cfb7c3c7506816692da77c37bd9acdaf69a48cab526b"
+    },
+    "question/mcq-c20bfd8f3c78d3b8b8c85f02/opening@35f51158b3a51cc308bd66ec96945874354614b0c206fee7b3b8db8da08d68c4": {
+      "source": "guidelines/KDIGO-2026-anemia-in-CKD-guideline-fulltext.pdf",
+      "locator": "PDF p. 24",
+      "firstSix": "3.2 ESA initiation Recommendation 3.2.1 In",
+      "sha256": "31be05720c373f5d37e2c845f92c986fcde377b6a9fc0904334fe1a75f635af2"
+    },
+    "question/mcq-c20bfd8f3c78d3b8b8c85f02/opening@95245aefcd060540304da5ce15fd31baf60d98f59ce162f113cb976321cd2e0b": {
+      "source": "guidelines/KDIGO-2026-anemia-in-CKD-guideline-fulltext.pdf",
+      "locator": "PDF p. 23",
+      "firstSix": "Recommendation 3.1.1 In people with anemia",
+      "sha256": "d07822c821d7cb360ed80bfe970e9bcddc43ef0181d0fc160b0189edd053327f"
+    },
+    "question/mcq-c20bfd8f3c78d3b8b8c85f02/option/0@fed96c29199b5ed24157311672776abee072e6d4352855d066213331c43e4693": {
+      "source": "guidelines/KDIGO-2026-anemia-in-CKD-guideline-fulltext.pdf",
+      "locator": "PDF p. 27",
+      "firstSix": "Practice Point 3.7.2 In people with",
+      "sha256": "f87a52fba09ab6afefe2dbc44a98102740dd91658d773f4188652f8ad3283aa1"
+    },
+    "question/mcq-c20bfd8f3c78d3b8b8c85f02/option/1@fccf52b3f567a98cda6b4915ff7c8d46a7ff941663f86feeb87a55b7272ada91": {
+      "source": "guidelines/KDIGO-2026-anemia-in-CKD-guideline-fulltext.pdf",
+      "locator": "PDF p. 20",
+      "firstSix": "Chapter 2 Use of iron to",
+      "sha256": "f31c0516e676ae9af231c74dc1445893eb2ac7269dfc29bd81eba591c1db4d9a"
+    },
+    "question/mcq-c20bfd8f3c78d3b8b8c85f02/option/2@17a16b7529c1dddac2a97bc21cd127c88d86aa175a24ce77987357a9c6e1f8f6": {
+      "source": "guidelines/KDIGO-2026-anemia-in-CKD-guideline-fulltext.pdf",
+      "locator": "PDF p. 28",
+      "firstSix": "Practice Point 4.5 In people with",
+      "sha256": "5b8e207371af943184be32df29afcf4406c899dcafe5da1f2099e7460a72ec0a"
+    },
+    "question/mcq-c20bfd8f3c78d3b8b8c85f02/option/3@9a6e8ad0e10c0a6b3648e4c155747acb16c4988624e289a279eb09b8975c4798": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1294",
+      "firstSix": "The lack of erythropoietin production is",
+      "sha256": "1a91e29917a9e4ebfa05e64461d950c01e791c6753e0b005ff41dc7e44700024"
+    },
+    "question/mcq-c20bfd8f3c78d3b8b8c85f02/option/3@a6b56a9083173897daaeb7d7140d10c877da6e3d4abdc0a070f1c4714491de5d": {
+      "source": "guidelines/KDIGO-2026-anemia-in-CKD-guideline-fulltext.pdf",
+      "locator": "PDF p. 24",
+      "firstSix": "3.2 ESA initiation Recommendation 3.2.1 In",
+      "sha256": "31be05720c373f5d37e2c845f92c986fcde377b6a9fc0904334fe1a75f635af2"
+    },
+    "question/mcq-c20bfd8f3c78d3b8b8c85f02/trap@6133e245fe3584bf9cc4ac5d1abda9911c8dae4d4454743ec6820313fbb1d76a": {
+      "source": "guidelines/KDIGO-2026-anemia-in-CKD-guideline-fulltext.pdf",
+      "locator": "PDF p. 20",
+      "firstSix": "Chapter 2 Use of iron to",
+      "sha256": "f31c0516e676ae9af231c74dc1445893eb2ac7269dfc29bd81eba591c1db4d9a"
     },
     "question/mcq-c35a61d0a99e0341824cca5c/opening@01168c63956c53a78abeaf4f28bd2e1e159ec23d4f53c4ab0efac890f08d7f39": {
       "source": "Hazzard 8e",
@@ -165344,6 +165770,66 @@
       "firstSix": "Routine oxygen therapy is not recommended",
       "sha256": "b227d8e75dc00733f994c18dd8b715796c0601614a783b545ea81511a3f1d6b7"
     },
+    "question/mcq-d92ff85c8ea558635f9c9190/opening@38a9b0108f22a61a131cda22e3db3b1bcc7795d1cb697c466565f1eeb8a95050": {
+      "source": "Harrison 22e",
+      "locator": "p. 2840",
+      "firstSix": "Atlantoaxial involvement of the cervical spine",
+      "sha256": "6cf736ed5c4198ce02e9c2266f4b191a2ba9c51d6b19b06c7b05df2ed304a436"
+    },
+    "question/mcq-d92ff85c8ea558635f9c9190/opening@e1958e86a412c8699626f0a550c8b509cf5765736a58c8f8db916c71706ca54d": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1612",
+      "firstSix": "Older patients with RA for more",
+      "sha256": "7f124f16ae14e08c32116da76e009ead49d874a4043e584a374515e7cfc5f81a"
+    },
+    "question/mcq-d92ff85c8ea558635f9c9190/option/0@66277f5119de1a5268b64f6ca5d7345267b17cebda5879d919859f910c3993db": {
+      "source": "Harrison 22e",
+      "locator": "p. 3560",
+      "firstSix": "Lesions that transect the descending corticospinal",
+      "sha256": "bd34d8da27bd08e4e3d50181057b81c560046046ead527db396680019ff13b8f"
+    },
+    "question/mcq-d92ff85c8ea558635f9c9190/option/0@f2eef2ef779db926ccf6efd5a066e876d6fc2a5b2003eb423d40052ead317f6c": {
+      "source": "Hazzard 8e",
+      "locator": "p. 782",
+      "firstSix": "Cervical spine OA typically causes neck",
+      "sha256": "02d2404d4ac7142770bac45c0b205e3fcafb0a3ec4ab31dbf5e5ce45f54a536f"
+    },
+    "question/mcq-d92ff85c8ea558635f9c9190/option/1@51c2abd3e2087408b06c6c45601eb9e60b3a7f09cd28bcfc6083a544698b8412": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1612",
+      "firstSix": "This is an important consideration before",
+      "sha256": "160499e0d3f736436dd66e6b858534e92bcbae4574d9d73498290650dd589e70"
+    },
+    "question/mcq-d92ff85c8ea558635f9c9190/option/1@622ebb2e828bc9e662db1b910fefcb5c6ffd2c262e8725439ab11de88bdc9cb8": {
+      "source": "Harrison 22e",
+      "locator": "p. 2840",
+      "firstSix": "Atlantoaxial involvement of the cervical spine",
+      "sha256": "6cf736ed5c4198ce02e9c2266f4b191a2ba9c51d6b19b06c7b05df2ed304a436"
+    },
+    "question/mcq-d92ff85c8ea558635f9c9190/option/2@7ef53515b7deeda5685cf168bc13d944d231d7d565b5f4d3313a369bddba64a3": {
+      "source": "Hazzard 8e",
+      "locator": "p. 782",
+      "firstSix": "Lumbar facet joint osteophytes can lead",
+      "sha256": "5739cfb8f26ae03d5b6cfacbbe4ae86e6a029918699bfbaa516d282ed0210da2"
+    },
+    "question/mcq-d92ff85c8ea558635f9c9190/option/3@07a42cf37489ebfce88bcd773f39c1005b667d13c96327967ac240cc738a2119": {
+      "source": "Harrison 22e",
+      "locator": "p. 3560",
+      "firstSix": "Lesions that transect the descending corticospinal",
+      "sha256": "bd34d8da27bd08e4e3d50181057b81c560046046ead527db396680019ff13b8f"
+    },
+    "question/mcq-d92ff85c8ea558635f9c9190/option/3@0a357a932ebbc0b99f45d324a952b8f5a2232d34a0353edea30bf56b4581d792": {
+      "source": "Harrison 22e",
+      "locator": "p. 2841",
+      "firstSix": "Sensorimotor polyneuropathies such as mononeuritis multiplex",
+      "sha256": "724e479c88c3e2277ecfe7ca98a557b20bfa4b81a27b6cc0848630601c118579"
+    },
+    "question/mcq-d92ff85c8ea558635f9c9190/trap@08d584966e70032c366e756448659653872c2b63ca4655709c5113543d97aeba": {
+      "source": "Harrison 22e",
+      "locator": "p. 3560",
+      "firstSix": "Lesions that transect the descending corticospinal",
+      "sha256": "bd34d8da27bd08e4e3d50181057b81c560046046ead527db396680019ff13b8f"
+    },
     "question/mcq-df45b8ee3b6e39a35924494f/opening@617103ceef5b9152be7a802c1dca4cbf538cbde447c532276ed81ca8b314b1c9": {
       "source": "guidelines/PMC8754510-Katz-2022-ACG-GERD-guideline-fulltext.xml",
       "locator": "section: Surgical and Endoscopic Options for GERD",
@@ -165385,6 +165871,174 @@
       "locator": "p. 1317",
       "firstSix": "In older patients its major use",
       "sha256": "08b7ccb485360a5f20f364d12727b6368c97ae27f22ae5f96d790c0d76875226"
+    },
+    "question/mcq-dfbcc1e7f5f986311e45a0ec/opening@42d0c1770c1a352d3f12ecb1ae31b9a593ba0c3885c9ef411e4c92a313af6094": {
+      "source": "Hazzard 8e",
+      "locator": "p. 376",
+      "firstSix": "The age-associated reduction in skeletal muscle",
+      "sha256": "546934b7aac5539d7ac1ab8cbda9a41a06e2a74c9f4ef7141a75c7c530da287f"
+    },
+    "question/mcq-dfbcc1e7f5f986311e45a0ec/opening@ac6d61e9d0a0c906fd54d69235a18e172b2f24eaabafcc3cb673e24b53a1b897": {
+      "source": "guidelines/KDIGO-2024-CKD-guideline.pdf",
+      "locator": "PDF p. 37",
+      "firstSix": "Suggest eGFRcr-cys in those with comorbid",
+      "sha256": "cf7fbd37f73a40c4a355b0d31a0cd2451ffacdde93be78290c50e87c4c0066fe"
+    },
+    "question/mcq-dfbcc1e7f5f986311e45a0ec/option/0@b2c852b9a0bcbf00e8f7cadbbc464d3f003c20b97003e5c24aa6bc57cb0f249a": {
+      "source": "guidelines/KDIGO-2024-CKD-guideline.pdf",
+      "locator": "PDF p. 36",
+      "firstSix": "If eGFRcr-cys is expected to be",
+      "sha256": "ba5abf7862432e3b78a71f6071e7b70b115be862bcc5930d2530972390de6d96"
+    },
+    "question/mcq-dfbcc1e7f5f986311e45a0ec/option/1@256f74172872c899a3e07f4e02fdf440e98c0016267198db549ede18abb8427a": {
+      "source": "guidelines/KDIGO-2024-CKD-guideline.pdf",
+      "locator": "PDF p. 36",
+      "firstSix": "The initial test for the evaluation",
+      "sha256": "fc7976128f99da86a95a9844ffe584053b0821b4acb7b467015e2b006c9ec6b7"
+    },
+    "question/mcq-dfbcc1e7f5f986311e45a0ec/option/2@ffa99d4ae8209c32638733226aee341e634b649e0ae89d09af6673d6579d63cb": {
+      "source": "guidelines/KDIGO-2024-CKD-guideline.pdf",
+      "locator": "PDF p. 37",
+      "firstSix": "Above-knee amputation128 Non-GFR determinants of SCr",
+      "sha256": "ffb955255889fead40b3717c3de27fc87ec6517e2a9f2a0053280ea94c911460"
+    },
+    "question/mcq-dfbcc1e7f5f986311e45a0ec/option/3@a2513f26efe9b0be93eae9664360be65050acb338ac13d2fdb4f4128de20a8c3": {
+      "source": "guidelines/KDIGO-2024-CKD-guideline.pdf",
+      "locator": "PDF p. 37",
+      "firstSix": "Suggest eGFRcr-cys in those with comorbid",
+      "sha256": "cf7fbd37f73a40c4a355b0d31a0cd2451ffacdde93be78290c50e87c4c0066fe"
+    },
+    "question/mcq-dfbcc1e7f5f986311e45a0ec/trap@40fbaa52bffd43cdbfd9f193fef93769747247a204e6ed605edcdcbb4cb578b7": {
+      "source": "guidelines/KDIGO-2024-CKD-guideline.pdf",
+      "locator": "PDF p. 37",
+      "firstSix": "Above-knee amputation128 Non-GFR determinants of SCr",
+      "sha256": "ffb955255889fead40b3717c3de27fc87ec6517e2a9f2a0053280ea94c911460"
+    },
+    "question/mcq-dfbcc1e7f5f986311e45a0ec/trap@6fbf81b611b7752efb204bbc693829db65f195008f4177238f5e91b7478b621e": {
+      "source": "guidelines/KDIGO-2024-CKD-guideline.pdf",
+      "locator": "PDF p. 37",
+      "firstSix": "Suggest eGFRcr-cys in those with comorbid",
+      "sha256": "cf7fbd37f73a40c4a355b0d31a0cd2451ffacdde93be78290c50e87c4c0066fe"
+    },
+    "question/mcq-dffacdb95596045469bc0cd3/opening@2f12ae0cfea27a6a0bc2bbadef6bd2ba481cffc4906ffac01c298f3ad772d90f": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1616",
+      "firstSix": "Abatacept recommended over other bDMARDs and",
+      "sha256": "55418b4ed2b73a64028fe1ec606fe09b8a9663fc7230dd88a464d6791712f3d4"
+    },
+    "question/mcq-dffacdb95596045469bc0cd3/opening@5d5c0c06a36a007cb367b5b931dae8161534a976b2096f95f7f33d56b2a47ea0": {
+      "source": "Harrison 22e",
+      "locator": "p. 1417",
+      "firstSix": "A positive diagnosis requires the growth",
+      "sha256": "e3d3a5c6aac4786945363025cc8ca5b67fdf0c9b06386c8fcc6fd65576f4b443"
+    },
+    "question/mcq-dffacdb95596045469bc0cd3/option/0@c3a16d8a89fc7c9461d04e9772ad1f335e56136b9749c85e763c19bd8a245598": {
+      "source": "Harrison 22e",
+      "locator": "p. 2851",
+      "firstSix": "It inhibits the co-stimulation of T",
+      "sha256": "75c143566631808ca587a8015f2b7ecb7bfb004aa410cc693b4a2ad084933a77"
+    },
+    "question/mcq-dffacdb95596045469bc0cd3/option/0@d010665f74aa5bb84e7a782cec09e45ed5c34295d97243648f1af2db546b08a7": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1616",
+      "firstSix": "Abatacept recommended over other bDMARDs and",
+      "sha256": "55418b4ed2b73a64028fe1ec606fe09b8a9663fc7230dd88a464d6791712f3d4"
+    },
+    "question/mcq-dffacdb95596045469bc0cd3/option/1@e321d2a3e0bec6101707b10604084b9565b30a2b393360ac9c79cf5afe269a84": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1616",
+      "firstSix": "Rituximab recommended over other DMARDs Hepatitis",
+      "sha256": "01bdbf9a3ed36d768f9e10d07985df46de0b54c04889eea55ac62b2cb7943eb9"
+    },
+    "question/mcq-dffacdb95596045469bc0cd3/option/2@3bb3ec16d43ddc7f9cef927d3b16eed5428e9ec5615e53ef3e9419c34f0e6ed3": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1616",
+      "firstSix": "Abatacept recommended over other bDMARDs and",
+      "sha256": "55418b4ed2b73a64028fe1ec606fe09b8a9663fc7230dd88a464d6791712f3d4"
+    },
+    "question/mcq-dffacdb95596045469bc0cd3/option/2@a7b7c74b9e9a4644503481665381b23095479b18cc806759344ef7a04e9a2d73": {
+      "source": "Harrison 22e",
+      "locator": "p. 2851",
+      "firstSix": "Tocili zumab and sarilumab are both",
+      "sha256": "3e0bd59ae7bdee647abb45bf399d36a08d19bca26e1b4a62081e33cc01084886"
+    },
+    "question/mcq-dffacdb95596045469bc0cd3/option/3@25dc7440c496f872e9b0e66474fae75a9f2124ef56b71fa279f4e4d260cdaae3": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1617",
+      "firstSix": "The most important risk associated with",
+      "sha256": "4d9859bc37e7c24df8711d3a60e7c43e52854216cc8f32a1466cb471abbe4b3e"
+    },
+    "question/mcq-dffacdb95596045469bc0cd3/option/3@aa11e06426cc414b592a96fb4a4b135bbf4236890dc92e7c58deb90ffabdd9ad": {
+      "source": "Harrison 22e",
+      "locator": "p. 2851",
+      "firstSix": "Patients with RA who have an",
+      "sha256": "30a3eed71fab370b9874b0c86e3b10c803454c801ad06e66c890651210f460ce"
+    },
+    "question/mcq-dffacdb95596045469bc0cd3/trap@53a4e0f8a1f8caa5778fff7f1ceaac7b84c35ed80fa4b91bdf85c52e1afb8b43": {
+      "source": "Harrison 22e",
+      "locator": "p. 2851",
+      "firstSix": "Tocili zumab and sarilumab are both",
+      "sha256": "3e0bd59ae7bdee647abb45bf399d36a08d19bca26e1b4a62081e33cc01084886"
+    },
+    "question/mcq-dffacdb95596045469bc0cd3/trap@c317024d3c3c75a7cf31a4cc4af55cc89ccbb2f05b62b66b3a38d61035e123f5": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1616",
+      "firstSix": "Abatacept recommended over other bDMARDs and",
+      "sha256": "55418b4ed2b73a64028fe1ec606fe09b8a9663fc7230dd88a464d6791712f3d4"
+    },
+    "question/mcq-e0d4a0676133ca433fd6a245/opening@c620ddba5559e8bfb29a503d16a032ff7bbcd0fe12b2c60d1437bddbd388db81": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1626",
+      "firstSix": "The presence of a monoclonal IgM",
+      "sha256": "4f407bb311ab1cb0afe60239d734d694b51d40eedb64f252e97d18ef9c55a713"
+    },
+    "question/mcq-e0d4a0676133ca433fd6a245/opening@f0967924388c84d6af10b4796f4ab42af767e1cc61b6816fb4af806ede8ccc7b": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1626",
+      "firstSix": "Hypogammaglobulinemia and loss of autoantibodies may",
+      "sha256": "e1f94879f714aa22ac6694bc3432e6f9caa2bf9342b51c67e79b550b6951aeff"
+    },
+    "question/mcq-e0d4a0676133ca433fd6a245/option/0@30d355338bb1db4f90296e81af644f12fcd1714ebb5835232bcf968707c9d946": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1623",
+      "firstSix": "Patients with Sjögren syndrome often have",
+      "sha256": "f1d47ca18bc0a5cd8b25cc05602be6ed58762d470c2eb5cfb51e237aa7eb7949"
+    },
+    "question/mcq-e0d4a0676133ca433fd6a245/option/1@26754631c868f3c2780b658453a259feeb19822d07838a3e5dddff0630ba14da": {
+      "source": "guidelines/PMC12013823-BSR-2025-Sjogren-disease-guideline-fulltext.xml",
+      "locator": "section: 4a. In people with confirmed SD are there any measurable biomarkers that can predict development of lymphoma?",
+      "firstSix": "In children with jSD MALT lymphomas",
+      "sha256": "c97259499c3585ef6e2538a4bcee5e463c671dd92f9c0f6617279838b9d5475e"
+    },
+    "question/mcq-e0d4a0676133ca433fd6a245/option/1@3e4079ace4b1aa39e4fb4b1f4fddc6460a69d03f8b7870265639bb3694957328": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1626",
+      "firstSix": "The malignant transformation is likely the",
+      "sha256": "46c974d6ecd73f91953631ae26161f173a742b19ec408852cd26e163f933f97a"
+    },
+    "question/mcq-e0d4a0676133ca433fd6a245/option/2@22c8821da7f444eb070ad203c32dd31c0867332b7ec17e7d1866733962192e10": {
+      "source": "Harrison 22e",
+      "locator": "p. 2877",
+      "firstSix": "Immune complex-mediated disease is expressed with",
+      "sha256": "cf01f4d1bf29e89729d6a5812b65e23016353e15eb5593afce0c2c091cba6b5b"
+    },
+    "question/mcq-e0d4a0676133ca433fd6a245/option/3@e3c7a263f40a0769ae88a6cc426fa790fcc5d64346430c3737a2cbb21b320c95": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1502",
+      "firstSix": "Absent 10 y for first 5",
+      "sha256": "9de5c0c5ff947e64a518c1f4955303770c6fa07b58d453d5d7a97d75e56d044e"
+    },
+    "question/mcq-e0d4a0676133ca433fd6a245/trap@48f0397c448f7640e8c37a9ad65b15f0ab1b06503241ec0dba8be5c002b5a7ed": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1626",
+      "firstSix": "Hypogammaglobulinemia and loss of autoantibodies may",
+      "sha256": "e1f94879f714aa22ac6694bc3432e6f9caa2bf9342b51c67e79b550b6951aeff"
+    },
+    "question/mcq-e0d4a0676133ca433fd6a245/trap@9d7942562c2198e51d7e85d19cbc1b43e725c6d1ce39f556f956505d7fa6b189": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1623",
+      "firstSix": "Patients with Sjögren syndrome often have",
+      "sha256": "f1d47ca18bc0a5cd8b25cc05602be6ed58762d470c2eb5cfb51e237aa7eb7949"
     },
     "question/mcq-e342561cb1cc43ebb250c076/opening@65e5f49758937af0435faf6fdf583b13f3510311d09ba715697625a2d045a94f": {
       "source": "guidelines/FDA-label-Keppra-levetiracetam-UCB-2026-openFDA.json",
@@ -165583,6 +166237,102 @@
       "locator": "p. 1553",
       "firstSix": "Treatment with thyroid hormone without hydrocortisone",
       "sha256": "70ed2e5dc5cd1f88be777aba09e5a5e9a81550cf314e6a2cd751d1ecc7b8ee99"
+    },
+    "question/mcq-e718011092a4a8db429757b0/opening@32835122e5bb49e51af265d04fbd53d0eb487794630be95161002e5750428a43": {
+      "source": "guidelines/KDIGO-2024-CKD-guideline.pdf",
+      "locator": "PDF p. 44",
+      "firstSix": "Practice Point 3.6.4 Continue ACEi or",
+      "sha256": "8ac0b3c6b0f35da038e97d074e338b11c600dbf2a5f5a75341a2b46d01563b80"
+    },
+    "question/mcq-e718011092a4a8db429757b0/opening@72d1ece6840e84bf7dc12deedcd37b9e7d568611fed7263c5d0ac742faf16319": {
+      "source": "guidelines/KDIGO-2024-CKD-guideline.pdf",
+      "locator": "PDF p. 44",
+      "firstSix": "Practice Point 3.6.4 Continue ACEi or",
+      "sha256": "8ac0b3c6b0f35da038e97d074e338b11c600dbf2a5f5a75341a2b46d01563b80"
+    },
+    "question/mcq-e718011092a4a8db429757b0/option/0@b785ea501ebc513b3b90f878d9d1b25a873acb56e0919f8bc1aa705206b35779": {
+      "source": "guidelines/KDIGO-2024-CKD-guideline.pdf",
+      "locator": "PDF p. 44",
+      "firstSix": "Practice Point 3.6.5 Consider reducing the",
+      "sha256": "9e8b907a759a0430167e8f6a0d67bcd343446a96979fdbd97fabb86e7eab2652"
+    },
+    "question/mcq-e718011092a4a8db429757b0/option/1@80d5ebdd2fd1ff80bfb60e2b594f2139afc34486c8f2a5fab04f2328aacd7259": {
+      "source": "guidelines/KDIGO-2024-CKD-guideline.pdf",
+      "locator": "PDF p. 40",
+      "firstSix": "Practice Point 2.1.4 Among people with",
+      "sha256": "b900068673e33b10b06aebaf3f7364ab9be6e0a5f1f62f494c5dafe4d3dac2cb"
+    },
+    "question/mcq-e718011092a4a8db429757b0/option/2@32d1b07e24c15035ca143a8ed0e8038aae6080298e0ad0db313d5efa2f02e990": {
+      "source": "guidelines/KDIGO-2024-CKD-guideline.pdf",
+      "locator": "PDF p. 44",
+      "firstSix": "Practice Point 3.6.4 Continue ACEi or",
+      "sha256": "8ac0b3c6b0f35da038e97d074e338b11c600dbf2a5f5a75341a2b46d01563b80"
+    },
+    "question/mcq-e718011092a4a8db429757b0/option/3@7879d036d4dcc73f143ec72c603e295d3c2be17eb828fedb52e5a3d09ed41d08": {
+      "source": "guidelines/KDIGO-2024-CKD-guideline.pdf",
+      "locator": "PDF p. 44",
+      "firstSix": "Practice Point 3.6.5 Consider reducing the",
+      "sha256": "9e8b907a759a0430167e8f6a0d67bcd343446a96979fdbd97fabb86e7eab2652"
+    },
+    "question/mcq-e718011092a4a8db429757b0/trap@eb21e6afc7c550655090c06991c1dae227556da7c7e3dc0dd8b2aaf9db30eecb": {
+      "source": "guidelines/KDIGO-2024-CKD-guideline.pdf",
+      "locator": "PDF p. 44",
+      "firstSix": "Practice Point 3.6.7 Continue ACEi or",
+      "sha256": "931ee420845ba27e56bada86cabcbd396eeaf7e0f90039eb138fadaab78211e5"
+    },
+    "question/mcq-e817bdda20dbd2e4a2124856/opening@03504c3746de4f717ce98b26114de0e9760a0fc6784368fb68b807a876b635ae": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1279",
+      "firstSix": "Normal or high GFR categories mL/min/1.73",
+      "sha256": "3cb5c82a42e85a5d1909a34b92a8bdf213287fa7f1bcbe2fd5f2dae9a0eb8421"
+    },
+    "question/mcq-e817bdda20dbd2e4a2124856/opening@e5d2cb0c62f6f0bfe0476b8849dd7b695699d26020acc559c24b16c0303abd0e": {
+      "source": "guidelines/EMA-metformin-Article31-referral-AnnexIII.pdf",
+      "locator": "PDF p. 2",
+      "firstSix": "30-44 1000 mg 30 Metformin is",
+      "sha256": "f7ec0e8b07c8f5a0a07225be3dba5e35f3619849d69a2655898b8e53a255ea59"
+    },
+    "question/mcq-e817bdda20dbd2e4a2124856/option/0@0e56d1629522114e6abe7a00eebfec97a5d745aa66172cfc4a16fb340572918a": {
+      "source": "guidelines/EMA-metformin-Article31-referral-AnnexIII.pdf",
+      "locator": "PDF p. 2",
+      "firstSix": "30-44 1000 mg 30 Metformin is",
+      "sha256": "f7ec0e8b07c8f5a0a07225be3dba5e35f3619849d69a2655898b8e53a255ea59"
+    },
+    "question/mcq-e817bdda20dbd2e4a2124856/option/1@28f477471f1757faaa8094687fae91bb6305353aab27ec667248155e8d205434": {
+      "source": "guidelines/KDIGO-2022-diabetes-CKD.pdf",
+      "locator": "PDF p. 81",
+      "firstSix": "The maximum dose should be halved",
+      "sha256": "6515e56c8e8d60ebee1d5c231255fdfae2a4bead5e7c6f48f483fff4a218f9bb"
+    },
+    "question/mcq-e817bdda20dbd2e4a2124856/option/1@3f97276c754509fc0f86a8e7a455d0cb7bafd3d39becd78dcb9dfdf46389a6b9": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1576",
+      "firstSix": "Metformin is contraindicated in patients with",
+      "sha256": "61ee25f6c1f7f7146491ff62d8739fedb39a2f57a7cddb6485ce09bbdc8c8c26"
+    },
+    "question/mcq-e817bdda20dbd2e4a2124856/option/2@a2184c6f0449fea9dc2a5535036f632cba59d9af336a50e6249f0b34853b652a": {
+      "source": "guidelines/EMA-metformin-Article31-referral-AnnexIII.pdf",
+      "locator": "PDF p. 2",
+      "firstSix": "45-59 2000 mg Factors that may",
+      "sha256": "5846d9dac8a35243d171162d57a5baa20d49dc65809016ef193c4a4ab8161b52"
+    },
+    "question/mcq-e817bdda20dbd2e4a2124856/option/3@cde9e82269286633afce6c42e6975083fff76db241688038b29f770e9d20028b": {
+      "source": "guidelines/EMA-metformin-Article31-referral-AnnexIII.pdf",
+      "locator": "PDF p. 2",
+      "firstSix": "GFR mL/min Total maximum daily dose",
+      "sha256": "bdb382d36a24344f54b6b270b0eba41f0e223873bb2e0ef94f3ad2610a16d6e0"
+    },
+    "question/mcq-e817bdda20dbd2e4a2124856/trap@4f46a9855db092fdc8e8ff44b3b2de4e4e442e7b5878be0807ac2d2bc79c9b65": {
+      "source": "guidelines/EMA-metformin-Article31-referral-AnnexIII.pdf",
+      "locator": "PDF p. 2",
+      "firstSix": "45-59 2000 mg Factors that may",
+      "sha256": "5846d9dac8a35243d171162d57a5baa20d49dc65809016ef193c4a4ab8161b52"
+    },
+    "question/mcq-e817bdda20dbd2e4a2124856/trap@da8f719030eb80f0d48d2865abfa17908795c6da995d2233614277c1ba9c1278": {
+      "source": "guidelines/EMA-metformin-Article31-referral-AnnexIII.pdf",
+      "locator": "PDF p. 2",
+      "firstSix": "45-59 2000 mg Factors that may",
+      "sha256": "5846d9dac8a35243d171162d57a5baa20d49dc65809016ef193c4a4ab8161b52"
     },
     "question/mcq-e90d509a57689336480c3b2f/opening@22ffadc862676746cbabb2dd92ea32c7ce5829377879a479608044dca317f5d8": {
       "source": "Harrison 22e",
@@ -165979,6 +166729,48 @@
       "locator": "section: What tests should be used for pancreatic surveillance?",
       "firstSix": "Nonetheless given the higher risk of",
       "sha256": "b94a20a26b1cea027840ea4a9febf4e18cff1cb32ca650925b8a1b1d8994662c"
+    },
+    "question/mcq-fa0581d6f44912ccf4d1f0f5/opening@b2b8e4617522149f4d9d2a9ec9ad7389ea2d36444e1e9cb9bb3fe4b9d60c7029": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1625",
+      "firstSix": "The presence of antibodies to infliximab",
+      "sha256": "3ae7a28026879a08656e3588aadba0fe3e43c2b24573e6618035d25b2d849ba9"
+    },
+    "question/mcq-fa0581d6f44912ccf4d1f0f5/opening@bcfb1c4fb24d777d5208ab925ddeae190e277d975d60ccb4f27ad0a27f308365": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1625",
+      "firstSix": "However there is clear discordance between",
+      "sha256": "366aa6e3771abd1ea535b3aba86ed4c0cb54b141d91a5ab5c1145d77c0210c15"
+    },
+    "question/mcq-fa0581d6f44912ccf4d1f0f5/option/0@1674cd13e5078247f9d689972807dd08f7752a6487dc95f9a86a11bf621fe589": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1625",
+      "firstSix": "However there is clear discordance between",
+      "sha256": "366aa6e3771abd1ea535b3aba86ed4c0cb54b141d91a5ab5c1145d77c0210c15"
+    },
+    "question/mcq-fa0581d6f44912ccf4d1f0f5/option/1@9528963df94b7755176228cbd448399195b2cf753ec5f8fb9d350d6b5b68b54d": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1625",
+      "firstSix": "The presence of antibodies to infliximab",
+      "sha256": "3ae7a28026879a08656e3588aadba0fe3e43c2b24573e6618035d25b2d849ba9"
+    },
+    "question/mcq-fa0581d6f44912ccf4d1f0f5/option/2@3a980b9760f51ec3944e9b42bee6502099ff2d8f8df466ab4c29555c00d52d87": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1625",
+      "firstSix": "Patients receiving concurrent immunosuppressants such as",
+      "sha256": "c0b85db166576089f94c9f2aaf4c52ef617fe298062249cf20c97ffb70bd361c"
+    },
+    "question/mcq-fa0581d6f44912ccf4d1f0f5/option/3@9314103f9e1c593fae3b94a75e3e8387fdfddf26ddb174dc8b71f952b217d414": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1625",
+      "firstSix": "The presence of antibodies to infliximab",
+      "sha256": "3ae7a28026879a08656e3588aadba0fe3e43c2b24573e6618035d25b2d849ba9"
+    },
+    "question/mcq-fa0581d6f44912ccf4d1f0f5/trap@3fda3a1385d31ac1b643c4e6a454ce83f606c987773230e4555989c6c8a0bac5": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1625",
+      "firstSix": "However there is clear discordance between",
+      "sha256": "366aa6e3771abd1ea535b3aba86ed4c0cb54b141d91a5ab5c1145d77c0210c15"
     },
     "question/mcq-fc0025120aef5554430c287d/opening@418417a4348f7163ed8f3ed96006235b6ee3f66d88c99ce7fedda3fbd1c02a56": {
       "source": "Hazzard 8e",
@@ -170727,8 +171519,8 @@
       "change": "2a8d348a5e581d9ed75081ae3df8c5e018475230c322c25f6251cfab8aaf2619"
     },
     "question/mcq-aa7281edda3f5115f5e9031d": {
-      "change": "415388223e417c1b9e1a788596edf82187aa42446dfd2741eb4fd54a824b2220",
-      "issue": "depth-w18#50"
+      "issue": "rewrite-39/individualized-renovascular-referral",
+      "change": "eea2428dda2bbd6e8468ee22c42e20e08e13221cf3eb2799f6b42ef61ec7a9e3"
     },
     "question/mcq-aaaff8a7e448bd8cbc4f3b98": {
       "issue": "agy-v806-section-1-row-29",
@@ -170835,8 +171627,8 @@
       "issue": "explain-q4#68"
     },
     "question/mcq-c20bfd8f3c78d3b8b8c85f02": {
-      "change": "f9d7f3db9f0dd2d39eb8795c0563c63017314c1eb15da6fc094f3f778650ec5b",
-      "issue": "explain-q4#66"
+      "issue": "rewrite-39/anemia-treatment-on-dialysis",
+      "change": "0e17966fe8e29b4fb67eb12bd36f5cdcc63c1ece2605dfa5e65c0ed1e928c85a"
     },
     "question/mcq-c3fddc2dc78844cbab2818cb": {
       "issue": "B6-reviewed-mcq-c3fddc2dc78844cbab2818cb",
@@ -170963,8 +171755,8 @@
       "issue": "explain-q4#10"
     },
     "question/mcq-e817bdda20dbd2e4a2124856": {
-      "change": "db3312f2489be7f26318d7d385658e79df4f97124358b200f386424e6aa114d7",
-      "issue": "depth-w16#50"
+      "issue": "rewrite-39/metformin-dose-after-filtration-decline",
+      "change": "92f7e449da4770999ae85c41c4e25ab07c6631fd6563f30c8e6d3a55128ce556"
     },
     "question/mcq-edabde6a768fcad04a392998": {
       "issue": "coordinator-28/limited-primary-prevention-benefit",
@@ -171555,12 +172347,12 @@
       "issue": "depth-w8#63"
     },
     "question/mcq-944856ded0c76511b507a98f": {
-      "change": "35fe23556176c4e20f9e8e720dc26e7bc5a24ad08a36c6878c293891b4e1e76d",
-      "issue": "explain-q5#16"
+      "issue": "rewrite-39/classification-entry-after-crystal-flare",
+      "change": "950a937b9d08b92083d329ae5fee1ff59f2160136e706e1a8aa7851fc4afcaa8"
     },
     "question/mcq-947ad90823b9ad3a52a1b672": {
-      "change": "05cb8cc44cb1e81dd00db05a5a82d52b57eea11fc8c2ce30e4adaeff6302fbf9",
-      "issue": "explain-q5#73"
+      "issue": "rewrite-39/borderline-serology-in-shoulder-presentation",
+      "change": "edfbe55c10e903bc1f9964ad1cd56c75e2f5c8693e4ac39c40c1e93f8999b5d9"
     },
     "question/mcq-96abb64790d26ee96534dede": {
       "issue": "review-B7-mcq-96abb64790d26ee96534dede",
@@ -171599,8 +172391,8 @@
       "change": "22cbd2a77b1391637e26b12faaeec78bc763769cc388e2de4102829f2e158272"
     },
     "question/mcq-a0d3ff23f69690ed51088758": {
-      "change": "d9f97ddf854c213d266ac1b9bd3d1c03e670402198f4c7721847835bac810226",
-      "issue": "depth-w17#50"
+      "issue": "rewrite-39/drug-before-catheter-removal",
+      "change": "f4c1adf17995f4449b722a41365b46d8b258f348c15241e4cf4a1224b4a36d4e"
     },
     "question/mcq-a15ae14bc110c0be99260e45": {
       "change": "974c35c32181c6843757d5b2f8e54413ecd1b15b14e8596890bb63fd052b1cb0",
@@ -171799,8 +172591,8 @@
       "issue": "explain-p1#23"
     },
     "question/mcq-e0d4a0676133ca433fd6a245": {
-      "change": "0b70b3e0347a21770655486ce3256111ca0ab554fdd308b4606f4311fe4d0540",
-      "issue": "depth-w12#24"
+      "issue": "rewrite-39/loss-of-autoantibodies-with-new-paraprotein",
+      "change": "92c3644c95b7c3520592f92dc0fb93a10380571a2935e87230eda0bf299296be"
     },
     "question/mcq-e25e4aabace92dfb737c4053": {
       "issue": "depth-d8#44",
@@ -175595,8 +176387,8 @@
       "issue": "depth-w1#6"
     },
     "question/mcq-31ecf9b8f51a46f23c556d36": {
-      "change": "dc42e1646176b773d075b158daacbc826679b3547ca20fb4f44a4ba677947d41",
-      "issue": "depth-w1#25"
+      "issue": "rewrite-39/bacteriuria-procedure-timing",
+      "change": "d04a9aa9da6e6b8cfa2da60f377c522612d1a716a3f78519fa6d5506d832150e"
     },
     "question/mcq-325096d72c37b9208dc17622": {
       "issue": "cover-8/clinical-decision-mcq-325096d72c37b9208dc17622",
@@ -175827,8 +176619,8 @@
       "issue": "depth-w2#0"
     },
     "question/mcq-77bd3f4ed50251ea9aadb9f2": {
-      "change": "781bf032a62a4ccf00a01670b7b5de28e69cbc70f8e0063b77b0595076bc1add",
-      "issue": "depth-w2#25"
+      "issue": "rewrite-39/sepsis-recognition-clock",
+      "change": "aa2dd76bb6cd656c91c512a279bf56e1372c64a4d1b96c7ec5627751f07e9205"
     },
     "question/mcq-7990457bdd5558b7430bddd2": {
       "issue": "r5-held/FINDINGS.md#L35",
@@ -177655,8 +178447,8 @@
       "issue": "depth-w14#19"
     },
     "question/mcq-19200b160f41788c44c397e6": {
-      "change": "1399c0eaf212b71bbfc6cb567f73218f8015bb9ea37c2fc549d3841384ae9fcc",
-      "issue": "depth-w14#50"
+      "issue": "rewrite-39/mineral-treatment-with-recurrent-hypercalcemia",
+      "change": "a8c6a96451caa0290405295a68a9003dfbc083236bed4d0a06b731762f51fb60"
     },
     "question/mcq-24bedb4fc2743f9050842ceb": {
       "issue": "review-B7-mcq-24bedb4fc2743f9050842ceb",
@@ -177899,8 +178691,8 @@
       "issue": "depth-w15#16"
     },
     "question/mcq-6c8fdecc2d703bfc5a14daf7": {
-      "change": "39e72ecee57a1422c793dd1c19f6d584ea5ba354fbda9faae888b63fb96be871",
-      "issue": "depth-w15#50"
+      "issue": "rewrite-39/resuscitation-threshold-after-fluid-loss",
+      "change": "dd075f2515a46ee83c159bba8b367f3584de5ca5a2f5ea1899957944b2bf09a0"
     },
     "question/mcq-6d7c2dda73e45af20c4bd7df": {
       "issue": "lane-A/over-coverage-later",
@@ -185054,13 +185846,41 @@
       "issue": "lane-A/approved-Harrison-basic-retirement",
       "change": "91467066848feba50521eebf3fb1532fda61706286fe006bb309a9c4c568d8bc"
     },
+    "question/mcq-0805c358c57a63e0fe6d63aa": {
+      "issue": "rewrite-39/calcified-vessels-with-lumbar-stenosis",
+      "change": "ae38162852b34c0afdd1c94ed0e6c993bef1728cc72500c3307e13f956970ec1"
+    },
     "question/mcq-09b034a05cd83a61b90183c8": {
       "issue": "rewrite-37/misleading-negative-biopsy",
       "change": "8e706e535d17346d21336943100000e47b99faaff9fd8da28772c7497bcbe94b"
     },
+    "question/mcq-0d2f460da84ffe9787e50a63": {
+      "issue": "rewrite-39/discordant-estimates-during-steroid-treatment",
+      "change": "199389a52e3c34abff4e82f8da7ecdf3e42554dcdd5ce2dce46752e6297a2a3a"
+    },
     "question/mcq-0d63b5da2847f201476da280": {
       "issue": "rewrite-37/autoimmune-gastritis-follow-up",
       "change": "1ff103d49bc50e432ffd53bce8d32b306134e2041f3b9bbe0c253ba8a428e4ca"
+    },
+    "question/mcq-1c09720da724c448454914ad": {
+      "issue": "rewrite-39/protein-in-progressive-kidney-disease",
+      "change": "50af3834808baad5f13f5016e5fe58cc720af4f75c4e05846e7ab74b85b91588"
+    },
+    "question/mcq-1fe337b10d1224a6d320cfd3": {
+      "issue": "rewrite-39/serious-infection-with-drug-allergy",
+      "change": "114a071874179574a2be90d0e72dac6faed0b50ded814ea53506f54d1460fd9e"
+    },
+    "question/mcq-21e18b570b5b3542fddef0af": {
+      "issue": "rewrite-39/timing-of-kidney-team-care",
+      "change": "baabc19b846c30fb53b223d3ae276c6d1ca62296eb6706d001f8a1d1fa394492"
+    },
+    "question/mcq-274b9aac5f85ca97943ab06b": {
+      "issue": "rewrite-39/injury-after-perfusion-restored",
+      "change": "b3ad00c120dc686c2656ced248a8641f1663c70147e2988ac8682894af0aa681"
+    },
+    "question/mcq-2b3adbf681949a5e84e1f567": {
+      "issue": "rewrite-39/rising-albumin-within-one-category",
+      "change": "9f11158d780e92d319add95b88582bd0f4590b4113f1103251195243fb3d20d7"
     },
     "question/mcq-2f30dbb60a4c495e8d92f22d": {
       "issue": "rewrite-37/acid-inhibitor-interaction",
@@ -185074,6 +185894,10 @@
       "issue": "rewrite-37/persistent-infection-after-bismuth",
       "change": "de55d06424bb82b5df8e417cf6b7fd368bbe1310c90a46f0359f16cab165e643"
     },
+    "question/mcq-40b47298ce126cf107bce372": {
+      "issue": "rewrite-39/trial-goal-versus-early-tolerance",
+      "change": "66d028056ac827bc9b59c0cbd19cb17e078e69f281f66a70a2c817bcfad37c91"
+    },
     "question/mcq-440f9940a350293fc7593968": {
       "issue": "read-rw37/clopidogrel-after-bleeding-ulcer",
       "change": "8c36b6fcac0f7843520e3784cefccad06aa4a0b7c710d0a7f06d11722f23af78"
@@ -185081,6 +185905,10 @@
     "question/mcq-44bb36bce555c870dfffd878": {
       "issue": "rewrite-38/injury-clock-versus-arrival",
       "change": "83996bfe7290a245c94240e1a7effadf09967b5dfb88706b7103fb7ecd1ceb1c"
+    },
+    "question/mcq-4c18a1afb10f38950e8cbc03": {
+      "issue": "rewrite-39/distribution-of-malignancy-arthropathy",
+      "change": "cb26c8c79075e620a919ac0341453274eecfa24db9157253bc05ca9ee1ca9704"
     },
     "question/mcq-53d555f41fa25adae7ebf24b": {
       "issue": "rewrite-37/posthemostatic-treatment",
@@ -185102,9 +185930,17 @@
       "issue": "rewrite-38/decongestion-creatinine-rise",
       "change": "6d743c60b3678a60e4201592af9c47dcd8d8577d7bbc97a835acb44db8b9d403"
     },
+    "question/mcq-72d1c2e051e8228f0ee8098c": {
+      "issue": "rewrite-39/borderline-sicca-classification",
+      "change": "52f16a2c6542234a9d3f6ef41e65d205c3d2db9878a41404d3b4c0be123ca68b"
+    },
     "question/mcq-72e57bfdf225764c5f926837": {
       "issue": "rewrite-38/perioperative-steroid-coverage",
       "change": "471c457fb32b13fb57898418c336995cd36da623c35db9d495963ee1233ee0d2"
+    },
+    "question/mcq-7c9f2acf34dd73d71de69a94": {
+      "issue": "rewrite-39/declining-filtration-in-solitary-kidney",
+      "change": "43b172484dc8d55f25b425744c183856362e39dfae7ba7ad8372508074ed0b68"
     },
     "question/mcq-8316e2fc95e543f3f26c8898": {
       "issue": "rewrite-36/dyspnea-after-drainage",
@@ -185118,9 +185954,33 @@
       "issue": "rewrite-37/transfusion-after-hemostasis",
       "change": "7c5968db3495a06e42b69f22cb30aabe2056772e0a9c5c45ea286763aa68bc9c"
     },
+    "question/mcq-90507ce1829dae10f6d7ca4a": {
+      "issue": "rewrite-39/proteinuria-dose-escalation",
+      "change": "d24bae9daee93e76a3852e1a6ad03a8e0ecf8be6042ddc078cafcd5d9219943f"
+    },
     "question/mcq-972e076c866a224901bfd4bd": {
       "issue": "read-rw36/crystals-with-possible-infection",
       "change": "594daf4a73212a67f3d792937608c268994e65294b77018dfa666e04306255f9"
+    },
+    "question/mcq-9bd9e607a72a8b73782ee4c1": {
+      "issue": "rewrite-39/palmar-contractures-and-cancer",
+      "change": "aa68c65cf49affcd0273f9f072785f0b6c047edc89fc2ccee6abe9d77e58b496"
+    },
+    "question/mcq-9e7264a30baa030e77b4634e": {
+      "issue": "rewrite-39/prednisone-vaccine-exception",
+      "change": "c9309797f501340dd2525f80253672b1dc743ed2df57ab12bd6d3bcf6a058a58"
+    },
+    "question/mcq-9e7eddcbdf67f83af6ca4bec": {
+      "issue": "rewrite-39/pneumonia-risk-diastolic-boundary",
+      "change": "23af1492295dd1c87938d6104e60e3f8bae580f8401db71a69ab2490ceba0905"
+    },
+    "question/mcq-9e857283e14cec1c77d25a43": {
+      "issue": "rewrite-39/retinal-risk-on-weight-based-therapy",
+      "change": "2f0d785485d4c796fce51191962b4df125bc4a0a5d421c3fb055656a2140e4e7"
+    },
+    "question/mcq-a06aada7d4008649524d7b5e": {
+      "issue": "rewrite-39/dialysis-indication-beyond-access-planning",
+      "change": "2effbc39dc0ddfd85f37173caba80e1fb7b157a23770fc2980f66e8eab31d0bf"
     },
     "question/mcq-a2b9273cef40f7553f70b104": {
       "issue": "rewrite-38/discordant-mobility-tests",
@@ -185158,13 +186018,29 @@
       "issue": "read-rw36/refractory-breathlessness-in-hospice",
       "change": "562fe018af830f3e503c9ce0afd0caf0cf82d9b6aff4871122ce0a457571db05"
     },
+    "question/mcq-d92ff85c8ea558635f9c9190": {
+      "issue": "rewrite-39/occult-cord-risk-before-surgery",
+      "change": "32116f58f5489c5e30dcb98310255f9d9aa2e59f9e8c87b730eb245ebf38c987"
+    },
     "question/mcq-df45b8ee3b6e39a35924494f": {
       "issue": "rewrite-37/referral-after-medical-treatment",
       "change": "96fe21e58d0e8abeae823894a72f7c59050b991bdb4a3cb941d8bd454dac9eb0"
     },
+    "question/mcq-dfbcc1e7f5f986311e45a0ec": {
+      "issue": "rewrite-39/preoperative-filtration-after-limb-loss",
+      "change": "53c2f36e6bb9266993ef29853e2a83c7a1dfa316bbd9759b03bdde491ba973c6"
+    },
+    "question/mcq-dffacdb95596045469bc0cd3": {
+      "issue": "rewrite-39/biologic-after-pulmonary-culture-review",
+      "change": "3441d6c185af8ba85980cfbce59cadfc6ead0001ecde57ad8ea297e639a74045"
+    },
     "question/mcq-e342561cb1cc43ebb250c076": {
       "issue": "rewrite-38/antiseizure-replacement-after-dialysis",
       "change": "93b271f651ffe272b0884cef05cea63d89c5aedb1e04885ee0d25b9cb9c32a35"
+    },
+    "question/mcq-e718011092a4a8db429757b0": {
+      "issue": "rewrite-39/creatinine-after-starting-treatment",
+      "change": "3d07f32da0f95a0cb2e03b7bae4a70e453c0efd75487ab3e97bd329b7c96cbcb"
     },
     "question/mcq-ea89c3b5f39ac4b0255bd2d4": {
       "issue": "rewrite-37/bleeding-risk-with-resumed-therapy",
@@ -185173,6 +186049,10 @@
     "question/mcq-f3046b242760ef7b0aeed272": {
       "issue": "rewrite-38/contraindication-after-cardiac-recovery",
       "change": "496c0f59ee7f8a1bd76a945389be115b1d0142f94d1894bc90e627988e7feeec"
+    },
+    "question/mcq-fa0581d6f44912ccf4d1f0f5": {
+      "issue": "rewrite-39/drug-binding-versus-autoimmunity",
+      "change": "6714a003c2dcc5bd670d9b50fa5e48b064a2772801d8babc40115b04194c0469"
     },
     "question/mcq-fc3d71d52fdf19e14152b394": {
       "issue": "read-rw37/persistent-regurgitation-despite-adherence",
