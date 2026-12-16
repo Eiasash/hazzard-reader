@@ -19145,20 +19145,20 @@
     "id": "mcq-90507ce1829dae10f6d7ca4a",
     "sourceIndex": 237,
     "kind": "practice",
-    "q": "An 80-year-old man takes low-dose losartan for hypertension. He has no diabetes. Blood pressure averages 148/76 mm Hg without postural symptoms. His urine albumin-to-creatinine ratio remains 460 mg/g, filtration is stable at 27 mL/min per 1.73 m² and potassium is 4.4 mmol/L. Which adjustment best targets both pressure and albuminuria?",
+    "q": "An 80-year-old with severe albuminuria takes losartan. Three weeks after titration, creatinine has stabilized at 1.9 mg/dL from 1.5, filtration is 28 mL/min per 1.73 m² and potassium is 4.9 mmol/L after dietary intervention. He repeatedly becomes dizzy as pressure falls to 94/58 standing. Which finding supports dose reduction?",
     "o": [
-      "Add indapamide to losartan",
-      "Add lisinopril to losartan",
-      "Increase his losartan dose",
-      "Substitute amlodipine"
+      "The creatinine change",
+      "The potassium response",
+      "The postural symptoms",
+      "The filtration category"
     ],
     "c": 2,
     "accepted": [
       2
     ],
     "t": "Hazzard",
-    "explanation": "**Severe albuminuria favors renin–angiotensin blockade even in stage 4 kidney disease. Increase the dose of a single agent toward the highest tolerated approved dose.**\n\n**A. Add indapamide to losartan.** A thiazide-like drug can lower pressure further when a receptor blocker is insufficient. His existing kidney-protective agent has yet to be titrated.\n**B. Add lisinopril to losartan.** Dual blockade increases complications despite the appeal of reducing residual proteinuria.\n**C. Increase his losartan dose.** He tolerates a low dose and still has high pressure and albuminuria. Recheck pressure, potassium and creatinine within 2 to 4 weeks of titration.\n**D. Substitute amlodipine.** A calcium channel blocker can help control pressure. Replacing a tolerated receptor blocker sacrifices its antiproteinuric effect.\n\nTrap: Adding lisinopril may appear to strengthen kidney protection, but the combination increases complications.\n\nReference · Hazzard 8e, Ch. 83, p. 1279. KDIGO 2024 Chronic Kidney Disease guideline, recommendation 3.6.1 and practice points 3.6.1, 3.6.2 and 3.6.7. NICE NG136, recommendation 1.4.41.",
-    "ref": "Hazzard 8e, Ch. 83, p. 1279. KDIGO 2024 Chronic Kidney Disease guideline, recommendation 3.6.1 and practice points 3.6.1, 3.6.2 and 3.6.7. NICE NG136, recommendation 1.4.41",
+    "explanation": "**Symptomatic hypotension can justify reducing a receptor blocker despite its benefit in severe albuminuria. Dizziness at 94/58 mm Hg demonstrates poor tolerance.**\n\n**A. The creatinine change.** A rise above 30% within 4 weeks warrants reassessment. His increase from 1.5 to 1.9 mg/dL falls short of that threshold.\n**B. The potassium response.** Potassium improved with dietary treatment. Persistent elevation despite treatment would favor dose reduction.\n**C. The postural symptoms.** His symptoms limit treatment because the goal is the highest tolerated dose, not the highest available dose.\n**D. The filtration category.** Filtration below 30 mL/min per 1.73 m² does not by itself require withdrawal of a tolerated receptor blocker.\n\nTrap: The creatinine change looks substantial, but an increase from 1.5 to 1.9 mg/dL is less than 30%.\n\nReference · Hazzard 8e, Ch. 83, p. 1279. KDIGO Chronic Kidney Disease guideline 2024, practice points 3.6.1 and 3.6.3–3.6.7.",
+    "ref": "Hazzard 8e, Ch. 83, p. 1279. KDIGO Chronic Kidney Disease guideline 2024, practice points 3.6.1 and 3.6.3–3.6.7",
     "images": [],
     "topic": 19,
     "law": false,
@@ -19166,46 +19166,46 @@
     "chapterTitle": "Kidney Diseases",
     "sourceType": "Hazzard practice",
     "sourceChecked": {
-      "release": "practice-rewrite-39",
+      "release": "practice-rewrite-39-fix",
       "route": "practice-rewrite",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 83",
-      "locator": "Hazzard 8e, Ch. 83, p. 1279. KDIGO 2024 Chronic Kidney Disease guideline, recommendation 3.6.1 and practice points 3.6.1, 3.6.2 and 3.6.7. NICE NG136, recommendation 1.4.41",
+      "locator": "Hazzard 8e, Ch. 83, p. 1279. KDIGO Chronic Kidney Disease guideline 2024, practice points 3.6.1 and 3.6.3–3.6.7",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-16T08:55:41+00:00"
+      "changedAt": "2026-12-16T09:22:22+00:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Add indapamide to losartan.** A thiazide-like drug can lower pressure further when a receptor blocker is insufficient. His existing kidney-protective agent has yet to be titrated."
+          "body": ". The creatinine change.** A rise above 30% within 4 weeks warrants reassessment. His increase from 1.5 to 1.9 mg/dL falls short of that threshold."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Add lisinopril to losartan.** Dual blockade increases complications despite the appeal of reducing residual proteinuria."
+          "body": ". The potassium response.** Potassium improved with dietary treatment. Persistent elevation despite treatment would favor dose reduction."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Increase his losartan dose.** He tolerates a low dose and still has high pressure and albuminuria. Recheck pressure, potassium and creatinine within 2 to 4 weeks of titration."
+          "body": ". The postural symptoms.** His symptoms limit treatment because the goal is the highest tolerated dose, not the highest available dose."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Substitute amlodipine.** A calcium channel blocker can help control pressure. Replacing a tolerated receptor blocker sacrifices its antiproteinuric effect."
+          "body": ". The filtration category.** Filtration below 30 mL/min per 1.73 m² does not by itself require withdrawal of a tolerated receptor blocker."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Severe albuminuria favors renin–angiotensin blockade even in stage 4 kidney disease. Increase the dose of a single agent toward the highest tolerated approved dose.**\n"
+        "text": "**Symptomatic hypotension can justify reducing a receptor blocker despite its benefit in severe albuminuria. Dizziness at 94/58 mm Hg demonstrates poor tolerance.**\n"
       },
       {
         "options": [
@@ -19228,7 +19228,7 @@
         ]
       },
       {
-        "text": "\nTrap: Adding lisinopril may appear to strengthen kidney protection, but the combination increases complications.\n\nReference · Hazzard 8e, Ch. 83, p. 1279. KDIGO 2024 Chronic Kidney Disease guideline, recommendation 3.6.1 and practice points 3.6.1, 3.6.2 and 3.6.7. NICE NG136, recommendation 1.4.41."
+        "text": "\nTrap: The creatinine change looks substantial, but an increase from 1.5 to 1.9 mg/dL is less than 30%.\n\nReference · Hazzard 8e, Ch. 83, p. 1279. KDIGO Chronic Kidney Disease guideline 2024, practice points 3.6.1 and 3.6.3–3.6.7."
       }
     ],
     "content_changed": true
@@ -25395,20 +25395,20 @@
     "id": "mcq-31ecf9b8f51a46f23c556d36",
     "sourceIndex": 419,
     "kind": "practice",
-    "q": "A 79-year-old with a long-term urinary catheter feels well and is afebrile. A preoperative urine culture is positive. She will undergo endoscopic bladder tumor resection at 14:00. Which plan best addresses the isolate?",
+    "q": "A 79-year-old woman with a chronic urinary catheter feels well and has no fever or local symptoms. A preoperative urine culture shows bacteriuria. Which planned procedure warrants giving 1 or 2 doses directed at the isolate?",
     "o": [
-      "Begin a week of treatment today",
-      "Targeted prophylaxis at 13:15",
-      "Treat if symptoms develop",
-      "Postoperative coverage at 14:30"
+      "Uncomplicated catheter exchange",
+      "Ureteroscopic lithotripsy",
+      "Cystoscopic stent removal",
+      "Elective knee replacement"
     ],
     "c": 1,
     "accepted": [
       1
     ],
     "t": "Hazzard",
-    "explanation": "**Endoscopic resection breaches the urinary mucosa, making asymptomatic bacteriuria an indication for targeted treatment. Begin 30 to 60 minutes before the procedure.**\n\n**A. Begin a week of treatment today.** For asymptomatic bacteriuria before this procedure, a short course of 1 or 2 doses is preferred.\n**B. Targeted prophylaxis at 13:15.** This places active therapy in the recommended window before mucosal injury.\n**C. Treat if symptoms develop.** That approach would fit routine catheter colonization, but resection introduces a risk of postoperative sepsis.\n**D. Postoperative coverage at 14:30.** Starting after resection misses the recommended preoperative interval.\n\nTrap: Waiting to treat until symptoms develop is appropriate for most long-term catheter users. Planned trauma to the urinary mucosa creates an exception.\n\nReference · Hazzard 8e, Ch. 104, pp. 1669, 1672. Nicolle et al., Clinical Infectious Diseases 2019, asymptomatic bacteriuria guideline, sections XI and XIII.",
-    "ref": "Hazzard 8e, Ch. 104, pp. 1669, 1672. Nicolle et al., Clinical Infectious Diseases 2019, asymptomatic bacteriuria guideline, sections XI and XIII",
+    "explanation": "**Ureteroscopic lithotripsy risks urinary mucosal injury, making asymptomatic bacteriuria a reason for treatment. Start the selected antibiotic 30 to 60 minutes beforehand.**\n\n**A. Uncomplicated catheter exchange.** Long-term catheter colonization alone needs no treatment, and an uncomplicated exchange carries little risk of mucosal injury.\n**B. Ureteroscopic lithotripsy.** Breaking a stone during ureteroscopy puts her at risk of postoperative sepsis from the colonized tract. A course of 1 or 2 doses is generally sufficient.\n**C. Cystoscopic stent removal.** Removing an internal stent at uncomplicated cystoscopy carries less risk than instrumentation that breaches the urinary lining.\n**D. Elective knee replacement.** The new prosthesis raises concern, but elective surgery outside the urinary tract does not justify treating asymptomatic bacteriuria.\n\nTrap: Cystoscopic stent removal also involves urinary instrumentation, but uncomplicated removal lacks the mucosal injury risk of treating the stone.\n\nReference · Hazzard 8e, Ch. 104, p. 1669 and Ch. 106, pp. 1707–1708. Nicolle et al., Clinical Infectious Diseases 2019, asymptomatic bacteriuria guideline, sections XI–XIII, Evidence Summary.",
+    "ref": "Hazzard 8e, Ch. 104, p. 1669 and Ch. 106, pp. 1707–1708. Nicolle et al., Clinical Infectious Diseases 2019, asymptomatic bacteriuria guideline, sections XI–XIII, Evidence Summary",
     "images": [],
     "topic": 39,
     "law": false,
@@ -25416,46 +25416,46 @@
     "chapterTitle": "Infection and Appropriate Antimicrobial Selection",
     "sourceType": "Hazzard practice",
     "sourceChecked": {
-      "release": "practice-rewrite-39",
+      "release": "practice-rewrite-39-fix",
       "route": "practice-rewrite",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 104",
-      "locator": "Hazzard 8e, Ch. 104, pp. 1669, 1672. Nicolle et al., Clinical Infectious Diseases 2019, asymptomatic bacteriuria guideline, sections XI and XIII",
+      "locator": "Hazzard 8e, Ch. 104, p. 1669 and Ch. 106, pp. 1707–1708. Nicolle et al., Clinical Infectious Diseases 2019, asymptomatic bacteriuria guideline, sections XI–XIII, Evidence Summary",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-16T08:55:41+00:00"
+      "changedAt": "2026-12-16T09:22:22+00:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Begin a week of treatment today.** For asymptomatic bacteriuria before this procedure, a short course of 1 or 2 doses is preferred."
+          "body": ". Uncomplicated catheter exchange.** Long-term catheter colonization alone needs no treatment, and an uncomplicated exchange carries little risk of mucosal injury."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Targeted prophylaxis at 13:15.** This places active therapy in the recommended window before mucosal injury."
+          "body": ". Ureteroscopic lithotripsy.** Breaking a stone during ureteroscopy puts her at risk of postoperative sepsis from the colonized tract. A course of 1 or 2 doses is generally sufficient."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Treat if symptoms develop.** That approach would fit routine catheter colonization, but resection introduces a risk of postoperative sepsis."
+          "body": ". Cystoscopic stent removal.** Removing an internal stent at uncomplicated cystoscopy carries less risk than instrumentation that breaches the urinary lining."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Postoperative coverage at 14:30.** Starting after resection misses the recommended preoperative interval."
+          "body": ". Elective knee replacement.** The new prosthesis raises concern, but elective surgery outside the urinary tract does not justify treating asymptomatic bacteriuria."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Endoscopic resection breaches the urinary mucosa, making asymptomatic bacteriuria an indication for targeted treatment. Begin 30 to 60 minutes before the procedure.**\n"
+        "text": "**Ureteroscopic lithotripsy risks urinary mucosal injury, making asymptomatic bacteriuria a reason for treatment. Start the selected antibiotic 30 to 60 minutes beforehand.**\n"
       },
       {
         "options": [
@@ -25478,7 +25478,7 @@
         ]
       },
       {
-        "text": "\nTrap: Waiting to treat until symptoms develop is appropriate for most long-term catheter users. Planned trauma to the urinary mucosa creates an exception.\n\nReference · Hazzard 8e, Ch. 104, pp. 1669, 1672. Nicolle et al., Clinical Infectious Diseases 2019, asymptomatic bacteriuria guideline, sections XI and XIII."
+        "text": "\nTrap: Cystoscopic stent removal also involves urinary instrumentation, but uncomplicated removal lacks the mucosal injury risk of treating the stone.\n\nReference · Hazzard 8e, Ch. 104, p. 1669 and Ch. 106, pp. 1707–1708. Nicolle et al., Clinical Infectious Diseases 2019, asymptomatic bacteriuria guideline, sections XI–XIII, Evidence Summary."
       }
     ],
     "content_changed": true
@@ -26497,11 +26497,11 @@
     "id": "mcq-dfbcc1e7f5f986311e45a0ec",
     "sourceIndex": 431,
     "kind": "practice",
-    "q": "An 82-year-old with diabetes and a remote above-knee amputation is preparing for elective colectomy. Her stable creatinine looks reassuring, but routine perioperative medication dosing depends on kidney function. Which assessment best refines her initial filtration estimate?",
+    "q": "An 82-year-old woman with class 3 obesity and a remote above-knee amputation is preparing for elective colectomy. Kidney function is stable. The anesthetist wants a more accurate estimate for routine perioperative drug dosing than the initial creatinine result provides. Which approach is preferred?",
     "o": [
-      "Exogenous marker clearance",
-      "Creatinine equation alone",
+      "Repeat creatinine estimate",
       "Cystatin C equation alone",
+      "Exogenous marker clearance",
       "Combined marker equation"
     ],
     "c": 3,
@@ -26509,7 +26509,7 @@
       3
     ],
     "t": "Hazzard",
-    "explanation": "**Limb loss reduces creatinine generation. After major amputation with comorbidity, the combined creatinine and cystatin C equation is preferred.**\n\n**A. Exogenous marker clearance.** Direct measurement is useful when the combined estimate remains suspect or exceptional precision is needed, neither of which is established here.\n**B. Creatinine equation alone.** This is the initial estimate, but reduced muscle mass limits its reliability for dosing.\n**C. Cystatin C equation alone.** This approach suits isolated limb loss in an otherwise healthy person, whereas she also has diabetes.\n**D. Combined marker equation.** Coexisting diabetes favors estimating filtration with both markers rather than treating limb loss as her only condition.\n\nTrap: Cystatin C alone seems attractive because muscle mass is reduced. Her comorbidity favors using both markers.\n\nReference · Hazzard 8e, Ch. 27, p. 376. Kidney Disease Improving Global Outcomes 2024 chronic kidney disease guideline, Figure 11 and Table 8, PDF pp. 36–37.",
+    "explanation": "**Limb loss makes creatinine alone unreliable. In class 3 obesity, an equation using both creatinine and cystatin C has shown the best accuracy.**\n\n**A. Repeat creatinine estimate.** Repeating this marker leaves the bias from reduced muscle mass because limb loss lowers creatinine production.\n**B. Cystatin C equation alone.** This can suit an otherwise healthy person after major amputation, whereas her class 3 obesity also affects marker performance.\n**C. Exogenous marker clearance.** Direct measurement is useful when the combined estimate remains unreliable or the treatment needs exceptional precision beyond routine dosing.\n**D. Combined marker equation.** Amputation with comorbid illness favors using both markers. Severe obesity independently supports this choice.\n\nTrap: Cystatin C alone is tempting after limb loss. Severe obesity shifts the choice toward the more accurate combined estimate.\n\nReference · Hazzard 8e, Ch. 27, p. 376. Kidney Disease Improving Global Outcomes 2024 chronic kidney disease guideline, Figure 11 and Table 8, PDF pp. 36–37.",
     "ref": "Hazzard 8e, Ch. 27, p. 376. Kidney Disease Improving Global Outcomes 2024 chronic kidney disease guideline, Figure 11 and Table 8, PDF pp. 36–37",
     "images": [],
     "topic": 24,
@@ -26519,46 +26519,46 @@
     "sourceType": "Hazzard practice",
     "topics": [],
     "sourceChecked": {
-      "release": "practice-rewrite-39",
+      "release": "practice-rewrite-39-fix",
       "route": "practice-rewrite",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 27",
       "locator": "Hazzard 8e, Ch. 27, p. 376. Kidney Disease Improving Global Outcomes 2024 chronic kidney disease guideline, Figure 11 and Table 8, PDF pp. 36–37",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-16T08:55:41+00:00"
+      "changedAt": "2026-12-16T09:22:22+00:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Exogenous marker clearance.** Direct measurement is useful when the combined estimate remains suspect or exceptional precision is needed, neither of which is established here."
+          "body": ". Repeat creatinine estimate.** Repeating this marker leaves the bias from reduced muscle mass because limb loss lowers creatinine production."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Creatinine equation alone.** This is the initial estimate, but reduced muscle mass limits its reliability for dosing."
+          "body": ". Cystatin C equation alone.** This can suit an otherwise healthy person after major amputation, whereas her class 3 obesity also affects marker performance."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Cystatin C equation alone.** This approach suits isolated limb loss in an otherwise healthy person, whereas she also has diabetes."
+          "body": ". Exogenous marker clearance.** Direct measurement is useful when the combined estimate remains unreliable or the treatment needs exceptional precision beyond routine dosing."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Combined marker equation.** Coexisting diabetes favors estimating filtration with both markers rather than treating limb loss as her only condition."
+          "body": ". Combined marker equation.** Amputation with comorbid illness favors using both markers. Severe obesity independently supports this choice."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Limb loss reduces creatinine generation. After major amputation with comorbidity, the combined creatinine and cystatin C equation is preferred.**\n"
+        "text": "**Limb loss makes creatinine alone unreliable. In class 3 obesity, an equation using both creatinine and cystatin C has shown the best accuracy.**\n"
       },
       {
         "options": [
@@ -26581,7 +26581,7 @@
         ]
       },
       {
-        "text": "\nTrap: Cystatin C alone seems attractive because muscle mass is reduced. Her comorbidity favors using both markers.\n\nReference · Hazzard 8e, Ch. 27, p. 376. Kidney Disease Improving Global Outcomes 2024 chronic kidney disease guideline, Figure 11 and Table 8, PDF pp. 36–37."
+        "text": "\nTrap: Cystatin C alone is tempting after limb loss. Severe obesity shifts the choice toward the more accurate combined estimate.\n\nReference · Hazzard 8e, Ch. 27, p. 376. Kidney Disease Improving Global Outcomes 2024 chronic kidney disease guideline, Figure 11 and Table 8, PDF pp. 36–37."
       }
     ],
     "content_changed": true
@@ -30386,7 +30386,7 @@
     "id": "mcq-9e7eddcbdf67f83af6ca4bec",
     "sourceIndex": 473,
     "kind": "practice",
-    "q": "A 78-year-old is admitted from home with a new pulmonary infiltrate and productive cough. He is alert and oriented. Temperature is 37.5 °C, respiratory rate 29 per minute, blood pressure 118/61 mm Hg and blood urea nitrogen 19 mg/dL. What is his pneumonia score using confusion, urea, respiratory rate, pressure and age?",
+    "q": "A 78-year-old is admitted from home with productive cough and a new pulmonary infiltrate. He is alert and oriented. Respiratory rate is 29 per minute, blood pressure 118/61 mm Hg and serum urea 7.0 mmol/L. What is his pneumonia score using confusion, urea, breathing, pressure and age?",
     "o": [
       "1 point",
       "2 points",
@@ -30398,8 +30398,8 @@
       0
     ],
     "t": "Hazzard",
-    "explanation": "**Age earns the sole point. His diastolic pressure of 61 mm Hg is just above the qualifying boundary of 60 mm Hg.**\n\n**A. 1 point.** At 78 he meets the age criterion, while neither component of his blood pressure qualifies.\n**B. 2 points.** A diastolic reading of 60 mm Hg would add a point, but his reading is 61 mm Hg.\n**C. 3 points.** Counting low pressure and rapid breathing would overstate risk because the respiratory threshold is 30 breaths per minute.\n**D. 4 points.** An additional urea point would require blood urea nitrogen above 20 mg/dL, whereas his value is 19 mg/dL.\n\nTrap: A score of 2 points is tempting with a low diastolic pressure, but 61 mm Hg misses the cutoff by 1 mm Hg.\n\nReference · Hazzard 8e, Ch. 104, pp. 1669 and 1672, and Ch. 105, pp. 1684–1686, Table 105-4. NICE NG250, 2025, recommendation 1.2.7.",
-    "ref": "Hazzard 8e, Ch. 104, pp. 1669 and 1672, and Ch. 105, pp. 1684–1686, Table 105-4. NICE NG250, 2025, recommendation 1.2.7",
+    "explanation": "**Age earns the sole point. Urea must exceed 7 mmol/L, and his respiratory rate and diastolic pressure each miss their cutoffs by one.**\n\n**A. 1 point.** He qualifies by age at least 65, remains oriented and meets none of the other four criteria.\n**B. 2 points.** A diastolic pressure of 60 mm Hg would add a point, but his value is 61 and systolic pressure is above 90.\n**C. 3 points.** Counting pressure and breathing in addition to age would require low pressure and at least 30 breaths per minute, whereas neither qualifies.\n**D. 4 points.** This counts low pressure, rapid breathing and elevated urea in addition to age. Neither vital sign crosses its boundary and urea equals rather than exceeds 7 mmol/L.\n\nTrap: A score of 2 points is tempting if the urea cutoff is treated as inclusive, but 7.0 mmol/L earns nothing.\n\nReference · Hazzard 8e, Ch. 104, p. 1669 and Ch. 105, pp. 1684–1686, Table 105-4. NICE NG250, 2025, recommendation 1.2.8, Box 2.",
+    "ref": "Hazzard 8e, Ch. 104, p. 1669 and Ch. 105, pp. 1684–1686, Table 105-4. NICE NG250, 2025, recommendation 1.2.8, Box 2",
     "images": [],
     "topic": 39,
     "law": false,
@@ -30407,46 +30407,46 @@
     "chapterTitle": "Infection and Appropriate Antimicrobial Selection",
     "sourceType": "Hazzard practice",
     "sourceChecked": {
-      "release": "practice-rewrite-39",
+      "release": "practice-rewrite-39-fix",
       "route": "practice-rewrite",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 104",
-      "locator": "Hazzard 8e, Ch. 104, pp. 1669 and 1672, and Ch. 105, pp. 1684–1686, Table 105-4. NICE NG250, 2025, recommendation 1.2.7",
+      "locator": "Hazzard 8e, Ch. 104, p. 1669 and Ch. 105, pp. 1684–1686, Table 105-4. NICE NG250, 2025, recommendation 1.2.8, Box 2",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-16T08:55:41+00:00"
+      "changedAt": "2026-12-16T09:22:22+00:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". 1 point.** At 78 he meets the age criterion, while neither component of his blood pressure qualifies."
+          "body": ". 1 point.** He qualifies by age at least 65, remains oriented and meets none of the other four criteria."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". 2 points.** A diastolic reading of 60 mm Hg would add a point, but his reading is 61 mm Hg."
+          "body": ". 2 points.** A diastolic pressure of 60 mm Hg would add a point, but his value is 61 and systolic pressure is above 90."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". 3 points.** Counting low pressure and rapid breathing would overstate risk because the respiratory threshold is 30 breaths per minute."
+          "body": ". 3 points.** Counting pressure and breathing in addition to age would require low pressure and at least 30 breaths per minute, whereas neither qualifies."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". 4 points.** An additional urea point would require blood urea nitrogen above 20 mg/dL, whereas his value is 19 mg/dL."
+          "body": ". 4 points.** This counts low pressure, rapid breathing and elevated urea in addition to age. Neither vital sign crosses its boundary and urea equals rather than exceeds 7 mmol/L."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Age earns the sole point. His diastolic pressure of 61 mm Hg is just above the qualifying boundary of 60 mm Hg.**\n"
+        "text": "**Age earns the sole point. Urea must exceed 7 mmol/L, and his respiratory rate and diastolic pressure each miss their cutoffs by one.**\n"
       },
       {
         "options": [
@@ -30469,7 +30469,7 @@
         ]
       },
       {
-        "text": "\nTrap: A score of 2 points is tempting with a low diastolic pressure, but 61 mm Hg misses the cutoff by 1 mm Hg.\n\nReference · Hazzard 8e, Ch. 104, pp. 1669 and 1672, and Ch. 105, pp. 1684–1686, Table 105-4. NICE NG250, 2025, recommendation 1.2.7."
+        "text": "\nTrap: A score of 2 points is tempting if the urea cutoff is treated as inclusive, but 7.0 mmol/L earns nothing.\n\nReference · Hazzard 8e, Ch. 104, p. 1669 and Ch. 105, pp. 1684–1686, Table 105-4. NICE NG250, 2025, recommendation 1.2.8, Box 2."
       }
     ],
     "content_changed": true
@@ -87130,7 +87130,7 @@
       1
     ],
     "t": "Hazzard",
-    "explanation": "**The decline from 54 to 38 moves her from stage 3a to stage 3b. A filtration rate of 30 to 44 mL/min limits metformin to 1000 mg daily.**\n\n**A. 500 mg.** This would be half the daily ceiling at 38 mL/min rather than the maximum allowed.\n**B. 1000 mg.** Her former dose must be halved at this level of kidney function. Discontinuation for low filtration is required below 30 mL/min per 1.73 m².\n**C. 2000 mg.** Her previous rate of 54 mL/min permitted this amount, but her current rate is below 45.\n**D. 3000 mg.** This ceiling applies to immediate-release treatment at 60 to 89 mL/min, well above her current filtration.\n\nTrap: Continuing 2000 mg daily uses the previous filtration category. The sustained decline has moved her below 45 mL/min.\n\nReference · Hazzard 8e, Ch. 83, p. 1279 and Ch. 99, p. 1576. European Medicines Agency, Metformin Article 31 referral, Annex III, p. 2, Renal impairment. KDIGO 2022 Diabetes Management in Chronic Kidney Disease, practice point 4.1.3.",
+    "explanation": "**The decline from 54 to 38 moves her from stage 3a to stage 3b. A filtration rate of 30 to 44 mL/min limits metformin to 1000 mg daily.**\n\n**A. 500 mg.** When starting metformin in this range, the initial dose is at most half the daily maximum. The 500 mg starting ceiling does not apply to her established treatment.\n**B. 1000 mg.** Her former dose must be halved at this level of kidney function. Discontinuation for low filtration is required below 30 mL/min per 1.73 m².\n**C. 2000 mg.** Her previous rate of 54 mL/min permitted this amount, but her current rate is below 45.\n**D. 3000 mg.** This ceiling applies to immediate-release treatment at 60 to 89 mL/min, well above her current filtration.\n\nTrap: Continuing 2000 mg daily uses the previous filtration category. The sustained decline has moved her below 45 mL/min.\n\nReference · Hazzard 8e, Ch. 83, p. 1279 and Ch. 99, p. 1576. European Medicines Agency, Metformin Article 31 referral, Annex III, p. 2, Renal impairment. KDIGO 2022 Diabetes Management in Chronic Kidney Disease, practice point 4.1.3.",
     "ref": "Hazzard 8e, Ch. 83, p. 1279 and Ch. 99, p. 1576. European Medicines Agency, Metformin Article 31 referral, Annex III, p. 2, Renal impairment. KDIGO 2022 Diabetes Management in Chronic Kidney Disease, practice point 4.1.3",
     "images": [],
     "topic": 24,
@@ -87139,19 +87139,19 @@
     "chapterTitle": "Kidney Diseases",
     "sourceType": "Hazzard practice",
     "sourceChecked": {
-      "release": "practice-rewrite-39",
+      "release": "practice-rewrite-39-fix",
       "route": "practice-rewrite",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 83",
       "locator": "Hazzard 8e, Ch. 83, p. 1279 and Ch. 99, p. 1576. European Medicines Agency, Metformin Article 31 referral, Annex III, p. 2, Renal impairment. KDIGO 2022 Diabetes Management in Chronic Kidney Disease, practice point 4.1.3",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-16T08:55:41+00:00"
+      "changedAt": "2026-12-16T09:22:22+00:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". 500 mg.** This would be half the daily ceiling at 38 mL/min rather than the maximum allowed."
+          "body": ". 500 mg.** When starting metformin in this range, the initial dose is at most half the daily maximum. The 500 mg starting ceiling does not apply to her established treatment."
         }
       ],
       [
@@ -95798,20 +95798,20 @@
     "id": "mcq-40b47298ce126cf107bce372",
     "sourceIndex": 1182,
     "kind": "practice",
-    "q": "A 79-year-old man with kidney failure and possible dementia chooses time-limited dialysis to see whether he can converse with family again. After 12 days he tolerates treatment and his nausea has resolved, but confusion is unchanged. Which interpretation should guide the family discussion?",
+    "q": "A 79-year-old man with kidney failure develops nausea and confusion. His family wants to distinguish progressive dementia from a reversible complication. He chooses a time-limited dialysis trial and tolerates it well. Which outcome and timing best address the family's question at the planned final review?",
     "o": [
-      "Tolerance justifies a fistula",
-      "Nausea relief marks success",
-      "His course favors dementia",
-      "The trial merits more time"
+      "Mental clarity at week 2",
+      "Nausea relief at week 5",
+      "Nausea relief at week 2",
+      "Mental clarity at week 5"
     ],
     "c": 3,
     "accepted": [
       3
     ],
     "t": "Hazzard",
-    "explanation": "**Uremic symptoms can take 3 to 4 weeks to clear. A time-limited dialysis trial usually has an agreed assessment period of 4 to 6 weeks.**\n\n**A. Tolerance justifies a fistula.** Safe delivery matters, but it does not establish whether dialysis restores the function he values.\n**B. Nausea relief marks success.** Symptom relief matters, but the outcome he selected was renewed interaction with family.\n**C. His course favors dementia.** Uremic delirium can resemble progressive dementia, so early persistence cannot establish the underlying diagnosis.\n**D. The trial merits more time.** At 12 days a reversible component may still be present. Review his ability to converse at the agreed endpoint.\n\nTrap: Persistent confusion may suggest dementia, but 12 days is too early to exclude a response to dialysis.\n\nReference · Hazzard 8e, Ch. 83, pp. 1291 and 1293, Time-Limited Trial of Dialysis. KDIGO 2024 Chronic Kidney Disease guideline, practice point 5.4.1.",
-    "ref": "Hazzard 8e, Ch. 83, pp. 1291 and 1293, Time-Limited Trial of Dialysis. KDIGO 2024 Chronic Kidney Disease guideline, practice point 5.4.1",
+    "explanation": "**Cognitive recovery from uremia can take 3 to 4 weeks. A planned trial usually lasts 4 to 6 weeks.**\n\n**A. Mental clarity at week 2.** The outcome is appropriate, but persistent confusion at 2 weeks could still clear with treatment.\n**B. Nausea relief at week 5.** Nausea can improve as uremia resolves. Relief at the planned endpoint would answer a symptom-control question rather than a cognitive one.\n**C. Nausea relief at week 2.** This would be an early measure of symptom relief. It cannot settle whether confusion will improve over the full trial.\n**D. Mental clarity at week 5.** Improvement would support a reversible contribution to his confusion. Week 5 falls within the usual trial period.\n\nTrap: Mental clarity at week 2 is worth tracking, but lack of improvement then is too early to exclude a reversible component.\n\nReference · Hazzard 8e, Ch. 83, pp. 1291 and 1293, Time-Limited Trial of Dialysis. KDIGO Chronic Kidney Disease guideline 2024, practice point 5.4.1.",
+    "ref": "Hazzard 8e, Ch. 83, pp. 1291 and 1293, Time-Limited Trial of Dialysis. KDIGO Chronic Kidney Disease guideline 2024, practice point 5.4.1",
     "images": [],
     "topic": 24,
     "law": false,
@@ -95819,46 +95819,46 @@
     "chapterTitle": "Kidney Diseases",
     "sourceType": "Hazzard practice",
     "sourceChecked": {
-      "release": "practice-rewrite-39",
+      "release": "practice-rewrite-39-fix",
       "route": "practice-rewrite",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 83",
-      "locator": "Hazzard 8e, Ch. 83, pp. 1291 and 1293, Time-Limited Trial of Dialysis. KDIGO 2024 Chronic Kidney Disease guideline, practice point 5.4.1",
+      "locator": "Hazzard 8e, Ch. 83, pp. 1291 and 1293, Time-Limited Trial of Dialysis. KDIGO Chronic Kidney Disease guideline 2024, practice point 5.4.1",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-16T08:55:41+00:00"
+      "changedAt": "2026-12-16T09:22:22+00:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Tolerance justifies a fistula.** Safe delivery matters, but it does not establish whether dialysis restores the function he values."
+          "body": ". Mental clarity at week 2.** The outcome is appropriate, but persistent confusion at 2 weeks could still clear with treatment."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Nausea relief marks success.** Symptom relief matters, but the outcome he selected was renewed interaction with family."
+          "body": ". Nausea relief at week 5.** Nausea can improve as uremia resolves. Relief at the planned endpoint would answer a symptom-control question rather than a cognitive one."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". His course favors dementia.** Uremic delirium can resemble progressive dementia, so early persistence cannot establish the underlying diagnosis."
+          "body": ". Nausea relief at week 2.** This would be an early measure of symptom relief. It cannot settle whether confusion will improve over the full trial."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". The trial merits more time.** At 12 days a reversible component may still be present. Review his ability to converse at the agreed endpoint."
+          "body": ". Mental clarity at week 5.** Improvement would support a reversible contribution to his confusion. Week 5 falls within the usual trial period."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Uremic symptoms can take 3 to 4 weeks to clear. A time-limited dialysis trial usually has an agreed assessment period of 4 to 6 weeks.**\n"
+        "text": "**Cognitive recovery from uremia can take 3 to 4 weeks. A planned trial usually lasts 4 to 6 weeks.**\n"
       },
       {
         "options": [
@@ -95881,7 +95881,7 @@
         ]
       },
       {
-        "text": "\nTrap: Persistent confusion may suggest dementia, but 12 days is too early to exclude a response to dialysis.\n\nReference · Hazzard 8e, Ch. 83, pp. 1291 and 1293, Time-Limited Trial of Dialysis. KDIGO 2024 Chronic Kidney Disease guideline, practice point 5.4.1."
+        "text": "\nTrap: Mental clarity at week 2 is worth tracking, but lack of improvement then is too early to exclude a reversible component.\n\nReference · Hazzard 8e, Ch. 83, pp. 1291 and 1293, Time-Limited Trial of Dialysis. KDIGO Chronic Kidney Disease guideline 2024, practice point 5.4.1."
       }
     ],
     "content_changed": true
@@ -101446,20 +101446,20 @@
     "id": "mcq-f095835ae3e5fd7f0ec7b26b",
     "sourceIndex": 1243,
     "kind": "practice",
-    "q": "A 78-year-old develops symptomatic sinus bradycardia after starting fluoxetine. A home medication review uncovers long-standing timolol eye drops for glaucoma. The antidepressant is his only oral medication. Which interaction best explains the change?",
+    "q": "A 78-year-old taking aspirin and alprazolam starts fluoxetine and has two near-falls. Medication reconciliation uncovers timolol eye drops. During a spell he remains alert, with a regular sinus rate of 42 per minute. Which drug effect best explains the spells?",
     "o": [
-      "Inhibition of drug metabolism",
-      "Additive beta receptor blockade",
-      "Depletion of catecholamine stores",
-      "Concurrent calcium channel blockade"
+      "Enhanced systemic beta blockade",
+      "Accumulation of alprazolam",
+      "Impaired platelet aggregation",
+      "Delayed ventricular repolarization"
     ],
     "c": 0,
     "accepted": [
       0
     ],
     "t": "Hazzard",
-    "explanation": "**Fluoxetine inhibits the metabolism of timolol. Greater systemic beta blockade from the eye drops can slow the pulse.**\n\n**A. Inhibition of drug metabolism.** The new antidepressant can potentiate systemic beta blockade even though timolol is given topically.\n**B. Additive beta receptor blockade.** A second beta blocker taken orally could add directly to the effect of the drops, whereas his tablet is fluoxetine.\n**C. Depletion of catecholamine stores.** Reserpine could amplify bradycardia through depletion, but there is no such drug in his regimen.\n**D. Concurrent calcium channel blockade.** A calcium antagonist could compound conduction slowing, whereas the new prescription is an antidepressant.\n\nTrap: Additive beta receptor blockade would require a second blocker. Fluoxetine instead inhibits a drug-metabolizing enzyme.\n\nReference · Hazzard 8e, Ch. 22, p. 313. Timolol maleate ophthalmic solution, DailyMed 2024, Drug Interactions. Prozac prescribing information 2026, section 7.7.",
-    "ref": "Hazzard 8e, Ch. 22, p. 313. Timolol maleate ophthalmic solution, DailyMed 2024, Drug Interactions. Prozac prescribing information 2026, section 7.7",
+    "explanation": "**Fluoxetine inhibits drug metabolism. With ophthalmic timolol this can intensify systemic beta blockade enough to slow the sinus rate.**\n\n**A. Enhanced systemic beta blockade.** The slow sinus rhythm during symptoms points to potentiation of the eye drops by the new antidepressant.\n**B. Accumulation of alprazolam.** Fluoxetine can increase alprazolam levels and impair coordination, but that would explain psychomotor slowing better than his sinus bradycardia.\n**C. Impaired platelet aggregation.** Aspirin with fluoxetine increases bleeding risk, but platelet effects do not explain the recorded sinus slowing.\n**D. Delayed ventricular repolarization.** Fluoxetine can prolong the QT interval, but the recorded abnormality during symptoms is a slow sinus rate.\n\nTrap: Accumulation of alprazolam could cause a fall through impaired coordination. The pulse during the spell instead implicates systemic activity of the glaucoma drops.\n\nReference · Hazzard 8e, Ch. 22, p. 313. Timolol maleate ophthalmic solution, DailyMed 2024, Drug Interactions. Prozac prescribing information 2026, sections 7.4 and 7.7.",
+    "ref": "Hazzard 8e, Ch. 22, p. 313. Timolol maleate ophthalmic solution, DailyMed 2024, Drug Interactions. Prozac prescribing information 2026, sections 7.4 and 7.7",
     "images": [],
     "topic": 37,
     "law": false,
@@ -101467,46 +101467,46 @@
     "chapterTitle": "MEDICATION PRESCRIBING AND DE-PRESCRIBING",
     "sourceType": "Hazzard practice",
     "sourceChecked": {
-      "release": "practice-rewrite-38",
+      "release": "practice-rewrite-38-fix",
       "route": "practice-rewrite",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 22",
-      "locator": "Hazzard 8e, Ch. 22, p. 313. Timolol maleate ophthalmic solution, DailyMed 2024, Drug Interactions. Prozac prescribing information 2026, section 7.7",
+      "locator": "Hazzard 8e, Ch. 22, p. 313. Timolol maleate ophthalmic solution, DailyMed 2024, Drug Interactions. Prozac prescribing information 2026, sections 7.4 and 7.7",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-16T08:32:10+00:00"
+      "changedAt": "2026-12-16T09:22:22+00:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Inhibition of drug metabolism.** The new antidepressant can potentiate systemic beta blockade even though timolol is given topically."
+          "body": ". Enhanced systemic beta blockade.** The slow sinus rhythm during symptoms points to potentiation of the eye drops by the new antidepressant."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Additive beta receptor blockade.** A second beta blocker taken orally could add directly to the effect of the drops, whereas his tablet is fluoxetine."
+          "body": ". Accumulation of alprazolam.** Fluoxetine can increase alprazolam levels and impair coordination, but that would explain psychomotor slowing better than his sinus bradycardia."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Depletion of catecholamine stores.** Reserpine could amplify bradycardia through depletion, but there is no such drug in his regimen."
+          "body": ". Impaired platelet aggregation.** Aspirin with fluoxetine increases bleeding risk, but platelet effects do not explain the recorded sinus slowing."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Concurrent calcium channel blockade.** A calcium antagonist could compound conduction slowing, whereas the new prescription is an antidepressant."
+          "body": ". Delayed ventricular repolarization.** Fluoxetine can prolong the QT interval, but the recorded abnormality during symptoms is a slow sinus rate."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Fluoxetine inhibits the metabolism of timolol. Greater systemic beta blockade from the eye drops can slow the pulse.**\n"
+        "text": "**Fluoxetine inhibits drug metabolism. With ophthalmic timolol this can intensify systemic beta blockade enough to slow the sinus rate.**\n"
       },
       {
         "options": [
@@ -101529,7 +101529,7 @@
         ]
       },
       {
-        "text": "\nTrap: Additive beta receptor blockade would require a second blocker. Fluoxetine instead inhibits a drug-metabolizing enzyme.\n\nReference · Hazzard 8e, Ch. 22, p. 313. Timolol maleate ophthalmic solution, DailyMed 2024, Drug Interactions. Prozac prescribing information 2026, section 7.7."
+        "text": "\nTrap: Accumulation of alprazolam could cause a fall through impaired coordination. The pulse during the spell instead implicates systemic activity of the glaucoma drops.\n\nReference · Hazzard 8e, Ch. 22, p. 313. Timolol maleate ophthalmic solution, DailyMed 2024, Drug Interactions. Prozac prescribing information 2026, sections 7.4 and 7.7."
       }
     ],
     "content_changed": true
@@ -126775,20 +126775,20 @@
     "id": "mcq-907c10f93ee7a50e89d9071c",
     "sourceIndex": 1517,
     "kind": "practice",
-    "q": "A 79-year-old with constipation is admitted for the first time with distension and a coffee-bean loop on radiography. Endoscopy passes two transition points, restores patency and shows viable mucosa. Symptoms resolve and operative risk is acceptable. Which plan should the geriatrician recommend?",
+    "q": "A 79-year-old with chronic constipation develops distension and obstipation. A plain film shows a coffee-bean loop reaching the upper abdomen. While awaiting treatment he develops worsening focal pain and tenderness. Blood pressure is stable, lactate is normal and there is no guarding. Which investigation should now precede decompression?",
     "o": [
-      "Arrange another endoscopic reduction",
-      "Request immediate emergency resection",
-      "Refer for endoscopic fixation",
-      "Plan resection during this admission"
+      "Water-soluble contrast enema",
+      "Immediate flexible sigmoidoscopy",
+      "Upright chest radiography",
+      "Contrast-enhanced tomography"
     ],
     "c": 3,
     "accepted": [
       3
     ],
     "t": "Hazzard",
-    "explanation": "**Sigmoid volvulus frequently recurs after successful decompression, warranting surgical referral for planned resection during the first admission.**\n\n**A. Arrange another endoscopic reduction.** Detorsion treats an ongoing uncomplicated obstruction, whereas the obstruction has already resolved.\n**B. Request immediate emergency resection.** Failed decompression or nonviable bowel would require emergency surgery, whereas patency and viability are established.\n**C. Refer for endoscopic fixation.** This alternative suits prohibitive operative risk, which the assessment here excludes.\n**D. Plan resection during this admission.** The bowel has recovered, but the risk of another twist with ischemia justifies early definitive treatment.\n\nTrap: Emergency resection is tempting after acute obstruction, but decompression succeeded and the bowel is viable. The indication for surgery now is prevention of recurrence.\n\nReference · Hazzard 8e, Ch. 87, p. 1362. Tian et al., World Journal of Emergency Surgery 2023, recommendations 2, 4–6 and 8.",
-    "ref": "Hazzard 8e, Ch. 87, p. 1362. Tian et al., World Journal of Emergency Surgery 2023, recommendations 2, 4–6 and 8",
+    "explanation": "**Worsening pain in suspected sigmoid volvulus raises concern for ischemia and warrants urgent computed tomography. A normal lactate cannot exclude bowel injury.**\n\n**A. Water-soluble contrast enema.** An enema can clarify the site of twisting when the diagnosis is uncertain, but the new question concerns perfusion.\n**B. Immediate flexible sigmoidoscopy.** Endoscopy is first line for uncomplicated volvulus, whereas the change in pain raises concern for ischemia.\n**C. Upright chest radiography.** A chest film can reveal free air from perforation, but the concern here is compromised blood flow before perforation.\n**D. Contrast-enhanced tomography.** Intravenous contrast helps assess bowel perfusion when new tenderness raises concern about viability.\n\nTrap: Immediate sigmoidoscopy is tempting because guarding is absent, but ischemia can precede peritonitis. The initial endoscopic approach assumes viable bowel.\n\nReference · Hazzard 8e, Ch. 87, p. 1362. Tian et al., World Journal of Emergency Surgery 2023, sigmoid volvulus consensus, recommendations 1–4.",
+    "ref": "Hazzard 8e, Ch. 87, p. 1362. Tian et al., World Journal of Emergency Surgery 2023, sigmoid volvulus consensus, recommendations 1–4",
     "images": [],
     "topic": 39,
     "law": false,
@@ -126796,46 +126796,46 @@
     "chapterTitle": "Constipation",
     "sourceType": "Hazzard practice",
     "sourceChecked": {
-      "release": "practice-rewrite-38",
+      "release": "practice-rewrite-38-fix",
       "route": "practice-rewrite",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 87",
-      "locator": "Hazzard 8e, Ch. 87, p. 1362. Tian et al., World Journal of Emergency Surgery 2023, recommendations 2, 4–6 and 8",
+      "locator": "Hazzard 8e, Ch. 87, p. 1362. Tian et al., World Journal of Emergency Surgery 2023, sigmoid volvulus consensus, recommendations 1–4",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-16T08:32:10+00:00"
+      "changedAt": "2026-12-16T09:22:22+00:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Arrange another endoscopic reduction.** Detorsion treats an ongoing uncomplicated obstruction, whereas the obstruction has already resolved."
+          "body": ". Water-soluble contrast enema.** An enema can clarify the site of twisting when the diagnosis is uncertain, but the new question concerns perfusion."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Request immediate emergency resection.** Failed decompression or nonviable bowel would require emergency surgery, whereas patency and viability are established."
+          "body": ". Immediate flexible sigmoidoscopy.** Endoscopy is first line for uncomplicated volvulus, whereas the change in pain raises concern for ischemia."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Refer for endoscopic fixation.** This alternative suits prohibitive operative risk, which the assessment here excludes."
+          "body": ". Upright chest radiography.** A chest film can reveal free air from perforation, but the concern here is compromised blood flow before perforation."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Plan resection during this admission.** The bowel has recovered, but the risk of another twist with ischemia justifies early definitive treatment."
+          "body": ". Contrast-enhanced tomography.** Intravenous contrast helps assess bowel perfusion when new tenderness raises concern about viability."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Sigmoid volvulus frequently recurs after successful decompression, warranting surgical referral for planned resection during the first admission.**\n"
+        "text": "**Worsening pain in suspected sigmoid volvulus raises concern for ischemia and warrants urgent computed tomography. A normal lactate cannot exclude bowel injury.**\n"
       },
       {
         "options": [
@@ -126858,7 +126858,7 @@
         ]
       },
       {
-        "text": "\nTrap: Emergency resection is tempting after acute obstruction, but decompression succeeded and the bowel is viable. The indication for surgery now is prevention of recurrence.\n\nReference · Hazzard 8e, Ch. 87, p. 1362. Tian et al., World Journal of Emergency Surgery 2023, recommendations 2, 4–6 and 8."
+        "text": "\nTrap: Immediate sigmoidoscopy is tempting because guarding is absent, but ischemia can precede peritonitis. The initial endoscopic approach assumes viable bowel.\n\nReference · Hazzard 8e, Ch. 87, p. 1362. Tian et al., World Journal of Emergency Surgery 2023, sigmoid volvulus consensus, recommendations 1–4."
       }
     ],
     "content_changed": true
@@ -133915,20 +133915,20 @@
     "id": "mcq-e342561cb1cc43ebb250c076",
     "sourceIndex": 1594,
     "kind": "practice",
-    "q": "An 80-year-old woman with focal seizures and anuria takes immediate-release levetiracetam each morning. Today she received her usual dose before a 4-hour hemodialysis session. What is the largest recommended supplemental dose immediately afterward?",
+    "q": "An 80-year-old woman with anuria takes immediate-release levetiracetam 750 mg daily for focal epilepsy. Since starting hemodialysis she has brief episodes of staring with speech arrest immediately after each 4-hour session. She feels well between sessions. Which change best targets this pattern?",
     "o": [
-      "500 mg",
-      "750 mg",
-      "1000 mg",
-      "1500 mg"
+      "Add a postdialysis supplement",
+      "Raise the daily maintenance dose",
+      "Use twice-daily maintenance dosing",
+      "Switch gradually to lamotrigine"
     ],
     "c": 0,
     "accepted": [
       0
     ],
     "t": "Hazzard",
-    "explanation": "**Standard 4-hour hemodialysis removes about half the levetiracetam in the body. The replacement dose after dialysis ranges from 250 to 500 mg.**\n\n**A. 500 mg.** She already received her maintenance medication, so the upper limit for the separate supplement is 500 mg.\n**B. 750 mg.** This is the per-dose ceiling in moderate renal impairment. It exceeds the replacement range after dialysis.\n**C. 1000 mg.** This is the upper end of maintenance dosing for patients receiving dialysis, whereas the supplement is smaller.\n**D. 1500 mg.** This is the per-dose ceiling with normal renal function, not the amount used to replace dialysis losses.\n\nTrap: The 1000 mg ceiling applies to maintenance therapy in dialysis patients, but the supplemental dose is capped at 500 mg.\n\nReference · Hazzard 8e, Ch. 63, p. 994. Keppra prescribing information 2026, sections 2.5, Table 1, and 12.3, Renal Impairment.",
-    "ref": "Hazzard 8e, Ch. 63, p. 994. Keppra prescribing information 2026, sections 2.5, Table 1, and 12.3, Renal Impairment",
+    "explanation": "**The stereotyped spells suggest breakthrough focal seizures. Four hours of hemodialysis removes about half the levetiracetam in the body.**\n\n**A. Add a postdialysis supplement.** The timing favors replacing the drug removed during treatment with a separate 250 to 500 mg supplement.\n**B. Raise the daily maintenance dose.** Seizures throughout the week could prompt adjustment within the maintenance range. Her spells cluster after a procedure that removes the drug.\n**C. Use twice-daily maintenance dosing.** Twice-daily administration fits renal impairment without dialysis. This patient needs replacement specifically after treatment.\n**D. Switch gradually to lamotrigine.** New aggression or irritability could prompt a change for intolerance. She tolerates levetiracetam and the spells follow dialysis.\n\nTrap: Raising the daily maintenance dose would affect days without dialysis, whereas drug removal during the session explains the timing.\n\nReference · Hazzard 8e, Ch. 63, p. 994. Keppra prescribing information 2026, sections 2.5, Table 1, 5.1 and 12.3.",
+    "ref": "Hazzard 8e, Ch. 63, p. 994. Keppra prescribing information 2026, sections 2.5, Table 1, 5.1 and 12.3",
     "images": [],
     "topic": 39,
     "law": false,
@@ -133936,46 +133936,46 @@
     "chapterTitle": "Other Neurodegenerative Disorders",
     "sourceType": "Hazzard practice",
     "sourceChecked": {
-      "release": "practice-rewrite-38",
+      "release": "practice-rewrite-38-fix",
       "route": "practice-rewrite",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 63",
-      "locator": "Hazzard 8e, Ch. 63, p. 994. Keppra prescribing information 2026, sections 2.5, Table 1, and 12.3, Renal Impairment",
+      "locator": "Hazzard 8e, Ch. 63, p. 994. Keppra prescribing information 2026, sections 2.5, Table 1, 5.1 and 12.3",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-16T08:32:10+00:00"
+      "changedAt": "2026-12-16T09:22:22+00:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". 500 mg.** She already received her maintenance medication, so the upper limit for the separate supplement is 500 mg."
+          "body": ". Add a postdialysis supplement.** The timing favors replacing the drug removed during treatment with a separate 250 to 500 mg supplement."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". 750 mg.** This is the per-dose ceiling in moderate renal impairment. It exceeds the replacement range after dialysis."
+          "body": ". Raise the daily maintenance dose.** Seizures throughout the week could prompt adjustment within the maintenance range. Her spells cluster after a procedure that removes the drug."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". 1000 mg.** This is the upper end of maintenance dosing for patients receiving dialysis, whereas the supplement is smaller."
+          "body": ". Use twice-daily maintenance dosing.** Twice-daily administration fits renal impairment without dialysis. This patient needs replacement specifically after treatment."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". 1500 mg.** This is the per-dose ceiling with normal renal function, not the amount used to replace dialysis losses."
+          "body": ". Switch gradually to lamotrigine.** New aggression or irritability could prompt a change for intolerance. She tolerates levetiracetam and the spells follow dialysis."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Standard 4-hour hemodialysis removes about half the levetiracetam in the body. The replacement dose after dialysis ranges from 250 to 500 mg.**\n"
+        "text": "**The stereotyped spells suggest breakthrough focal seizures. Four hours of hemodialysis removes about half the levetiracetam in the body.**\n"
       },
       {
         "options": [
@@ -133998,7 +133998,7 @@
         ]
       },
       {
-        "text": "\nTrap: The 1000 mg ceiling applies to maintenance therapy in dialysis patients, but the supplemental dose is capped at 500 mg.\n\nReference · Hazzard 8e, Ch. 63, p. 994. Keppra prescribing information 2026, sections 2.5, Table 1, and 12.3, Renal Impairment."
+        "text": "\nTrap: Raising the daily maintenance dose would affect days without dialysis, whereas drug removal during the session explains the timing.\n\nReference · Hazzard 8e, Ch. 63, p. 994. Keppra prescribing information 2026, sections 2.5, Table 1, 5.1 and 12.3."
       }
     ],
     "content_changed": true
@@ -147411,20 +147411,20 @@
     "id": "mcq-aa7281edda3f5115f5e9031d",
     "sourceIndex": 1740,
     "kind": "practice",
-    "q": "A 76-year-old woman has 75% unilateral atherosclerotic renal artery narrowing and stable filtration of 41 mL/min per 1.73 m². Despite several substitutions, the only regimen controlling her pressure causes disabling postural dizziness. Which rationale best supports discussing revascularization with a specialist?",
+    "q": "A 76-year-old woman has 75% unilateral atherosclerotic renal artery stenosis and stable filtration of 41 mL/min per 1.73 m². Blood pressure averages 128/72 mm Hg, but several effective regimens have caused disabling postural dizziness. Which potential benefit best supports discussing revascularization?",
     "o": [
-      "She could need fewer medications",
-      "She could regain normal filtration",
-      "She could prevent a heart attack",
-      "She could delay starting dialysis"
+      "Reducing medication burden",
+      "Restoring kidney function",
+      "Controlling resistant hypertension",
+      "Preventing recurrent lung edema"
     ],
     "c": 0,
     "accepted": [
       0
     ],
     "t": "Hazzard",
-    "explanation": "**When effective blood pressure treatment causes disabling adverse effects, selected patients may consider revascularization to reduce medication burden and improve quality of life.**\n\n**A. She could need fewer medications.** Persistent dizziness limits the treatment that controls her pressure. Needing less medication could improve her daily function.\n**B. She could regain normal filtration.** Intervention seldom improves moderately reduced filtration when narrowing affects just one renal artery.\n**C. She could prevent a heart attack.** Heart attacks were among the cardiovascular outcomes evaluated. Stenting added to medical therapy showed no significant reduction in this outcome.\n**D. She could delay starting dialysis.** The need for kidney replacement was assessed separately. Adding a stent showed no significant advantage for that outcome.\n\nTrap: Regaining normal filtration is appealing with a 75% narrowing, but unilateral disease and stable kidney function make that benefit unlikely.\n\nReference · Hazzard 8e, Ch. 83, pp. 1288–1289, Patient preference. Cooper et al., New England Journal of Medicine 2014, CORAL, PMID 24245566, Methods and Results.",
-    "ref": "Hazzard 8e, Ch. 83, pp. 1288–1289, Patient preference. Cooper et al., New England Journal of Medicine 2014, CORAL, PMID 24245566, Methods and Results",
+    "explanation": "**When effective pressure treatment causes disabling adverse effects, selected patients may consider revascularization to reduce medication burden and improve quality of life.**\n\n**A. Reducing medication burden.** Control has come at the cost of disabling dizziness. Needing less medication could improve her daily function.\n**B. Restoring kidney function.** A greater chance of recovery would be expected if the entire functioning renal mass were threatened. Her stable unilateral disease rarely shows improved filtration after intervention.\n**C. Controlling resistant hypertension.** Failure to reach pressure goals on optimal therapy would favor intervention. Her pressure already averages 128/72 mm Hg.\n**D. Preventing recurrent lung edema.** Recurrent heart failure unexplained by ventricular dysfunction can justify vascular assessment. Her limiting problem is medication intolerance.\n\nTrap: Restoring kidney function is an attractive goal with a tight lesion, but the narrowing affects one artery and filtration is stable.\n\nReference · Hazzard 8e, Ch. 83, pp. 1288–1289, Patient preference. Harrison 22e, Ch. 289, pp. 2151–2152, Table 289-2.",
+    "ref": "Hazzard 8e, Ch. 83, pp. 1288–1289, Patient preference. Harrison 22e, Ch. 289, pp. 2151–2152, Table 289-2",
     "images": [],
     "topic": 19,
     "law": false,
@@ -147432,46 +147432,46 @@
     "chapterTitle": "Kidney Diseases",
     "sourceType": "Hazzard practice",
     "sourceChecked": {
-      "release": "practice-rewrite-39",
+      "release": "practice-rewrite-39-fix",
       "route": "practice-rewrite",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 83",
-      "locator": "Hazzard 8e, Ch. 83, pp. 1288–1289, Patient preference. Cooper et al., New England Journal of Medicine 2014, CORAL, PMID 24245566, Methods and Results",
+      "locator": "Hazzard 8e, Ch. 83, pp. 1288–1289, Patient preference. Harrison 22e, Ch. 289, pp. 2151–2152, Table 289-2",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-16T08:55:41+00:00"
+      "changedAt": "2026-12-16T09:22:22+00:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". She could need fewer medications.** Persistent dizziness limits the treatment that controls her pressure. Needing less medication could improve her daily function."
+          "body": ". Reducing medication burden.** Control has come at the cost of disabling dizziness. Needing less medication could improve her daily function."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". She could regain normal filtration.** Intervention seldom improves moderately reduced filtration when narrowing affects just one renal artery."
+          "body": ". Restoring kidney function.** A greater chance of recovery would be expected if the entire functioning renal mass were threatened. Her stable unilateral disease rarely shows improved filtration after intervention."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". She could prevent a heart attack.** Heart attacks were among the cardiovascular outcomes evaluated. Stenting added to medical therapy showed no significant reduction in this outcome."
+          "body": ". Controlling resistant hypertension.** Failure to reach pressure goals on optimal therapy would favor intervention. Her pressure already averages 128/72 mm Hg."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". She could delay starting dialysis.** The need for kidney replacement was assessed separately. Adding a stent showed no significant advantage for that outcome."
+          "body": ". Preventing recurrent lung edema.** Recurrent heart failure unexplained by ventricular dysfunction can justify vascular assessment. Her limiting problem is medication intolerance."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**When effective blood pressure treatment causes disabling adverse effects, selected patients may consider revascularization to reduce medication burden and improve quality of life.**\n"
+        "text": "**When effective pressure treatment causes disabling adverse effects, selected patients may consider revascularization to reduce medication burden and improve quality of life.**\n"
       },
       {
         "options": [
@@ -147494,7 +147494,7 @@
         ]
       },
       {
-        "text": "\nTrap: Regaining normal filtration is appealing with a 75% narrowing, but unilateral disease and stable kidney function make that benefit unlikely.\n\nReference · Hazzard 8e, Ch. 83, pp. 1288–1289, Patient preference. Cooper et al., New England Journal of Medicine 2014, CORAL, PMID 24245566, Methods and Results."
+        "text": "\nTrap: Restoring kidney function is an attractive goal with a tight lesion, but the narrowing affects one artery and filtration is stable.\n\nReference · Hazzard 8e, Ch. 83, pp. 1288–1289, Patient preference. Harrison 22e, Ch. 289, pp. 2151–2152, Table 289-2."
       }
     ],
     "content_changed": true
@@ -153410,20 +153410,20 @@
     "id": "mcq-67c458af53bc98c9fc6c684e",
     "sourceIndex": 1805,
     "kind": "practice",
-    "q": "A 79-year-old man hospitalized with hypertensive heart failure loses 2 kg in 48 hours on intravenous furosemide. Breathlessness is improving, but neck veins remain distended and edema persists. Blood pressure is 118/70 mm Hg without dizziness. Creatinine rose from 1.2 to 1.4 mg/dL. Which plan is best today?",
+    "q": "A 79-year-old man with hypertensive heart failure, pulmonary fibrosis and venous insufficiency loses 2 kg on intravenous furosemide. Breathing improves and creatinine rises from 1.2 to 1.4 mg/dL. Which finding carries the most weight in favor of further decongestion?",
     "o": [
-      "Double the intravenous dose",
-      "Switch to oral maintenance",
-      "Add low-dose metolazone",
-      "Keep the present dose"
+      "Persistent bibasilar crackles",
+      "Persistent bilateral ankle edema",
+      "Limited exercise tolerance",
+      "Positive abdominojugular reflux"
     ],
     "c": 3,
     "accepted": [
       3
     ],
     "t": "Hazzard",
-    "explanation": "**A creatinine rise of 0.2 mg/dL during effective diuresis need not interrupt treatment. Residual congestion still needs relief.**\n\n**A. Double the intravenous dose.** Doubling the dose is an escalation strategy for inadequate diuresis. His weight and symptoms are improving on the present dose.\n**B. Switch to oral maintenance.** The lowest effective maintenance dose is the goal after fluid excess resolves. His neck veins remain distended.\n**C. Add low-dose metolazone.** Adding a thiazide-like agent is reserved for poor response to substantial loop doses. He has already lost 2 kg.\n**D. Keep the present dose.** Weight loss and easier breathing show a response, but venous distension indicates persistent congestion. Follow renal function and electrolytes daily.\n\nTrap: Switching to maintenance because creatinine rose can leave congestion untreated. Resolution of hemodilution can account for a small increase.\n\nReference · Hazzard 8e, Ch. 76, p. 1182. AHA/ACC/HFSA Guideline for the Management of Heart Failure 2022, sections 7.2, 9.2 and 9.3.",
-    "ref": "Hazzard 8e, Ch. 76, p. 1182. AHA/ACC/HFSA Guideline for the Management of Heart Failure 2022, sections 7.2, 9.2 and 9.3",
+    "explanation": "**Jugular venous distension with abdominal pressure strongly supports residual congestion. A creatinine rise of 0.2 mg/dL during effective diuresis need not interrupt treatment.**\n\n**A. Persistent bibasilar crackles.** Crackles can reflect pulmonary congestion, but chronic lung disease provides a competing explanation here.\n**B. Persistent bilateral ankle edema.** Ankle edema may reflect fluid overload. Venous insufficiency can sustain it even after cardiac filling pressures improve.\n**C. Limited exercise tolerance.** Reduced exercise tolerance is common in heart failure. A positive abdominal compression test is more specific for the current examination.\n**D. Positive abdominojugular reflux.** A sustained venous rise during abdominal compression is a specific sign of heart failure in older adults.\n\nTrap: Persistent bibasilar crackles could suggest fluid in the lungs, but fibrosis makes that sign less discriminating.\n\nReference · Hazzard 8e, Ch. 76, pp. 1173 and 1182. AHA/ACC/HFSA Guideline for the Management of Heart Failure 2022, section 9.3.",
+    "ref": "Hazzard 8e, Ch. 76, pp. 1173 and 1182. AHA/ACC/HFSA Guideline for the Management of Heart Failure 2022, section 9.3",
     "images": [],
     "topic": 19,
     "law": false,
@@ -153431,46 +153431,46 @@
     "chapterTitle": "Heart Failure",
     "sourceType": "Hazzard practice",
     "sourceChecked": {
-      "release": "practice-rewrite-38",
+      "release": "practice-rewrite-38-fix",
       "route": "practice-rewrite",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 76",
-      "locator": "Hazzard 8e, Ch. 76, p. 1182. AHA/ACC/HFSA Guideline for the Management of Heart Failure 2022, sections 7.2, 9.2 and 9.3",
+      "locator": "Hazzard 8e, Ch. 76, pp. 1173 and 1182. AHA/ACC/HFSA Guideline for the Management of Heart Failure 2022, section 9.3",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-16T08:32:10+00:00"
+      "changedAt": "2026-12-16T09:22:22+00:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Double the intravenous dose.** Doubling the dose is an escalation strategy for inadequate diuresis. His weight and symptoms are improving on the present dose."
+          "body": ". Persistent bibasilar crackles.** Crackles can reflect pulmonary congestion, but chronic lung disease provides a competing explanation here."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Switch to oral maintenance.** The lowest effective maintenance dose is the goal after fluid excess resolves. His neck veins remain distended."
+          "body": ". Persistent bilateral ankle edema.** Ankle edema may reflect fluid overload. Venous insufficiency can sustain it even after cardiac filling pressures improve."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Add low-dose metolazone.** Adding a thiazide-like agent is reserved for poor response to substantial loop doses. He has already lost 2 kg."
+          "body": ". Limited exercise tolerance.** Reduced exercise tolerance is common in heart failure. A positive abdominal compression test is more specific for the current examination."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Keep the present dose.** Weight loss and easier breathing show a response, but venous distension indicates persistent congestion. Follow renal function and electrolytes daily."
+          "body": ". Positive abdominojugular reflux.** A sustained venous rise during abdominal compression is a specific sign of heart failure in older adults."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**A creatinine rise of 0.2 mg/dL during effective diuresis need not interrupt treatment. Residual congestion still needs relief.**\n"
+        "text": "**Jugular venous distension with abdominal pressure strongly supports residual congestion. A creatinine rise of 0.2 mg/dL during effective diuresis need not interrupt treatment.**\n"
       },
       {
         "options": [
@@ -153493,7 +153493,7 @@
         ]
       },
       {
-        "text": "\nTrap: Switching to maintenance because creatinine rose can leave congestion untreated. Resolution of hemodilution can account for a small increase.\n\nReference · Hazzard 8e, Ch. 76, p. 1182. AHA/ACC/HFSA Guideline for the Management of Heart Failure 2022, sections 7.2, 9.2 and 9.3."
+        "text": "\nTrap: Persistent bibasilar crackles could suggest fluid in the lungs, but fibrosis makes that sign less discriminating.\n\nReference · Hazzard 8e, Ch. 76, pp. 1173 and 1182. AHA/ACC/HFSA Guideline for the Management of Heart Failure 2022, section 9.3."
       }
     ],
     "content_changed": true
@@ -166557,19 +166557,19 @@
     "id": "mcq-c7bbcea8aa31e52ae0d187e5",
     "sourceIndex": 1949,
     "kind": "practice",
-    "q": "A 77-year-old with breast cancer stopped zoledronate at week 0. A molar was extracted at week 6. A persistent fistula first probed to jawbone at week 9. Bone became visible at week 17. There is no jaw irradiation or metastasis. At week 20, what duration counts toward medication-related osteonecrosis?",
+    "q": "Four women aged 71 to 82 in an oral medicine clinic previously received zoledronate for breast cancer. Each has a persistent jaw lesion after extraction and no jaw metastasis. Their radiotherapy fields and persistent oral findings are listed below. Which patient can be diagnosed with medication-related jaw osteonecrosis now?",
     "o": [
-      "3 weeks",
-      "11 weeks",
-      "14 weeks",
-      "20 weeks"
+      "Jaw field, exposed bone persists for 12 weeks",
+      "Breast field, fistula reaches bone for 10 weeks",
+      "Breast field, exposed bone persists for 7 weeks",
+      "Jaw field, fistula reaches bone for 11 weeks"
     ],
     "c": 1,
     "accepted": [
       1
     ],
     "t": "Hazzard",
-    "explanation": "**Bone accessible through a fistula counts even before it becomes visible. Her 11 weeks of involvement exceed the required 8 weeks.**\n\n**A. 3 weeks.** This measures visible exposure alone and misses the preceding period of access through the fistula.\n**B. 11 weeks.** Bone has been reachable since week 9, giving 11 weeks of continuous involvement.\n**C. 14 weeks.** Extraction increases risk, but the procedure date does not establish when the bone lesion began.\n**D. 20 weeks.** Prior treatment qualifies as drug exposure, but stopping the drug does not establish the duration of the lesion.\n\nTrap: Counting 3 weeks would delay diagnosis by ignoring the earlier finding of bone on probing.\n\nKey note: Hazzard describes persistent exposed necrotic bone. The oncology definition also accepts bone that can be probed through a fistula.\n\nReference · Hazzard 8e, Ch. 51, p. 777. Yarom et al., Journal of Clinical Oncology 2019, PMID 31329513, Recommendations.",
+    "explanation": "**A fistula probing to bone for more than 8 weeks qualifies after prior zoledronate exposure if the jaws were neither irradiated nor involved by metastasis.**\n\n**A. Jaw field, exposed bone persists for 12 weeks.** The duration qualifies, but radiation to the affected jaw precludes this medication-related classification.\n**B. Breast field, fistula reaches bone for 10 weeks.** A probe has reached jawbone through the fistula for longer than 8 weeks, and the breast field spares the jaws.\n**C. Breast field, exposed bone persists for 7 weeks.** The radiation field is acceptable, but the exposure has yet to persist beyond 8 weeks.\n**D. Jaw field, fistula reaches bone for 11 weeks.** Probing establishes access to bone for long enough, but the irradiated jaw fails the exclusion criterion.\n\nTrap: Visible bone for 12 weeks looks convincing, but prior jaw irradiation excludes that patient despite the longer interval.\n\nKey note: Hazzard describes persistent exposed necrotic bone. The oncology definition also accepts a fistula probing to bone.\n\nReference · Hazzard 8e, Ch. 51, p. 777. Yarom et al., Journal of Clinical Oncology 2019, PMID 31329513, Recommendations.",
     "ref": "Hazzard 8e, Ch. 51, p. 777. Yarom et al., Journal of Clinical Oncology 2019, PMID 31329513, Recommendations",
     "images": [],
     "topic": 26,
@@ -166578,46 +166578,46 @@
     "chapterTitle": "Osteoporosis",
     "sourceType": "Hazzard practice",
     "sourceChecked": {
-      "release": "practice-rewrite-38",
+      "release": "practice-rewrite-38-fix",
       "route": "practice-rewrite",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 51",
       "locator": "Hazzard 8e, Ch. 51, p. 777. Yarom et al., Journal of Clinical Oncology 2019, PMID 31329513, Recommendations",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-16T08:32:10+00:00"
+      "changedAt": "2026-12-16T09:22:22+00:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". 3 weeks.** This measures visible exposure alone and misses the preceding period of access through the fistula."
+          "body": ". Jaw field, exposed bone persists for 12 weeks.** The duration qualifies, but radiation to the affected jaw precludes this medication-related classification."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". 11 weeks.** Bone has been reachable since week 9, giving 11 weeks of continuous involvement."
+          "body": ". Breast field, fistula reaches bone for 10 weeks.** A probe has reached jawbone through the fistula for longer than 8 weeks, and the breast field spares the jaws."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". 14 weeks.** Extraction increases risk, but the procedure date does not establish when the bone lesion began."
+          "body": ". Breast field, exposed bone persists for 7 weeks.** The radiation field is acceptable, but the exposure has yet to persist beyond 8 weeks."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". 20 weeks.** Prior treatment qualifies as drug exposure, but stopping the drug does not establish the duration of the lesion."
+          "body": ". Jaw field, fistula reaches bone for 11 weeks.** Probing establishes access to bone for long enough, but the irradiated jaw fails the exclusion criterion."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Bone accessible through a fistula counts even before it becomes visible. Her 11 weeks of involvement exceed the required 8 weeks.**\n"
+        "text": "**A fistula probing to bone for more than 8 weeks qualifies after prior zoledronate exposure if the jaws were neither irradiated nor involved by metastasis.**\n"
       },
       {
         "options": [
@@ -166640,7 +166640,7 @@
         ]
       },
       {
-        "text": "\nTrap: Counting 3 weeks would delay diagnosis by ignoring the earlier finding of bone on probing.\n\nKey note: Hazzard describes persistent exposed necrotic bone. The oncology definition also accepts bone that can be probed through a fistula.\n\nReference · Hazzard 8e, Ch. 51, p. 777. Yarom et al., Journal of Clinical Oncology 2019, PMID 31329513, Recommendations."
+        "text": "\nTrap: Visible bone for 12 weeks looks convincing, but prior jaw irradiation excludes that patient despite the longer interval.\n\nKey note: Hazzard describes persistent exposed necrotic bone. The oncology definition also accepts a fistula probing to bone.\n\nReference · Hazzard 8e, Ch. 51, p. 777. Yarom et al., Journal of Clinical Oncology 2019, PMID 31329513, Recommendations."
       }
     ],
     "content_changed": true
@@ -173871,20 +173871,20 @@
     "id": "mcq-e6f1e4eac23c567a4fc25228",
     "sourceIndex": 2028,
     "kind": "practice",
-    "q": "An 82-year-old with coronary disease stopped thyroid replacement months ago. During pneumonia she becomes drowsy but answers questions. Temperature is 34 °C and respirations are shallow. Free thyroxine is profoundly low. Blood has been drawn for cortisol. Which statement guides initial treatment?",
+    "q": "An 82-year-old woman with coronary disease stopped thyroid replacement months ago. During pneumonia she becomes drowsy but answers questions. Temperature is 34 °C, breathing is shallow and free thyroxine is profoundly low. Intravenous hydrocortisone has been given. Which initial levothyroxine order best fits?",
     "o": [
-      "Oral levothyroxine suits the initial phase",
-      "The loading dose should favor 400 micrograms",
-      "Hydrocortisone precedes levothyroxine",
-      "Liothyronine is preferred for rapid replacement"
+      "25 micrograms by mouth",
+      "100 micrograms by mouth",
+      "200 micrograms by vein",
+      "400 micrograms by vein"
     ],
     "c": 2,
     "accepted": [
       2
     ],
     "t": "Hazzard",
-    "explanation": "**Myxedema coma can present while the patient still answers questions. Give intravenous stress-dose glucocorticoid before levothyroxine.**\n\n**A. Oral levothyroxine suits the initial phase.** The switch to oral treatment belongs after clinical recovery begins, whereas her breathing and alertness are deteriorating.\n**B. The loading dose should favor 400 micrograms.** Age and coronary disease favor the lower end of the 200 to 400 microgram range for levothyroxine.\n**C. Hydrocortisone precedes levothyroxine.** Her adrenal reserve is uncertain during this decompensation, so cover her while cortisol is pending.\n**D. Liothyronine is preferred for rapid replacement.** Its faster action carries acute cardiac risk in an older patient with coronary disease.\n\nTrap: Oral levothyroxine may seem adequate because she responds to questions, but giving thyroid hormone before adrenal coverage can precipitate crisis.\n\nReference · Hazzard 8e, Ch. 98, pp. 1552–1553. Jonklaas et al., Thyroid 2014, Myxedema Coma, recommendations 21a–21c.",
-    "ref": "Hazzard 8e, Ch. 98, pp. 1552–1553. Jonklaas et al., Thyroid 2014, Myxedema Coma, recommendations 21a–21c",
+    "explanation": "**Responsiveness does not exclude myxedema coma. Her age and coronary disease favor the low end of the 200 to 400 microgram loading range.**\n\n**A. 25 micrograms by mouth.** A small oral starting dose suits stable hypothyroidism in an older adult. Her hypothermia and shallow breathing indicate acute decompensation.\n**B. 100 micrograms by mouth.** A dose of 100 micrograms fits daily maintenance after loading. Oral therapy becomes appropriate once she improves clinically.\n**C. 200 micrograms by vein.** Hypothermia and hypoventilation with altered alertness call for intravenous replacement. A 200 microgram loading dose accounts for her coronary risk.\n**D. 400 micrograms by vein.** The upper end of the loading range better suits a younger patient without coronary disease or arrhythmia.\n\nTrap: Giving 25 micrograms by mouth is tempting in coronary disease, but being able to answer questions does not exclude severe decompensation. Cardiac risk favors a smaller loading dose.\n\nReference · Hazzard 8e, ch. 98, pp. 1552–1553. Jonklaas et al., Thyroid 2014, Myxedema Coma, recommendations 21a and 21b.",
+    "ref": "Hazzard 8e, ch. 98, pp. 1552–1553. Jonklaas et al., Thyroid 2014, Myxedema Coma, recommendations 21a and 21b",
     "images": [],
     "topic": 39,
     "law": false,
@@ -173892,46 +173892,46 @@
     "chapterTitle": "Thyroid Diseases",
     "sourceType": "Hazzard practice",
     "sourceChecked": {
-      "release": "practice-rewrite-38",
+      "release": "practice-rewrite-38-fix",
       "route": "practice-rewrite",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 98",
-      "locator": "Hazzard 8e, Ch. 98, pp. 1552–1553. Jonklaas et al., Thyroid 2014, Myxedema Coma, recommendations 21a–21c",
+      "locator": "Hazzard 8e, ch. 98, pp. 1552–1553. Jonklaas et al., Thyroid 2014, Myxedema Coma, recommendations 21a and 21b",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-16T08:32:10+00:00"
+      "changedAt": "2026-12-16T09:22:22+00:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Oral levothyroxine suits the initial phase.** The switch to oral treatment belongs after clinical recovery begins, whereas her breathing and alertness are deteriorating."
+          "body": ". 25 micrograms by mouth.** A small oral starting dose suits stable hypothyroidism in an older adult. Her hypothermia and shallow breathing indicate acute decompensation."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". The loading dose should favor 400 micrograms.** Age and coronary disease favor the lower end of the 200 to 400 microgram range for levothyroxine."
+          "body": ". 100 micrograms by mouth.** A dose of 100 micrograms fits daily maintenance after loading. Oral therapy becomes appropriate once she improves clinically."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Hydrocortisone precedes levothyroxine.** Her adrenal reserve is uncertain during this decompensation, so cover her while cortisol is pending."
+          "body": ". 200 micrograms by vein.** Hypothermia and hypoventilation with altered alertness call for intravenous replacement. A 200 microgram loading dose accounts for her coronary risk."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Liothyronine is preferred for rapid replacement.** Its faster action carries acute cardiac risk in an older patient with coronary disease."
+          "body": ". 400 micrograms by vein.** The upper end of the loading range better suits a younger patient without coronary disease or arrhythmia."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Myxedema coma can present while the patient still answers questions. Give intravenous stress-dose glucocorticoid before levothyroxine.**\n"
+        "text": "**Responsiveness does not exclude myxedema coma. Her age and coronary disease favor the low end of the 200 to 400 microgram loading range.**\n"
       },
       {
         "options": [
@@ -173954,7 +173954,7 @@
         ]
       },
       {
-        "text": "\nTrap: Oral levothyroxine may seem adequate because she responds to questions, but giving thyroid hormone before adrenal coverage can precipitate crisis.\n\nReference · Hazzard 8e, Ch. 98, pp. 1552–1553. Jonklaas et al., Thyroid 2014, Myxedema Coma, recommendations 21a–21c."
+        "text": "\nTrap: Giving 25 micrograms by mouth is tempting in coronary disease, but being able to answer questions does not exclude severe decompensation. Cardiac risk favors a smaller loading dose.\n\nReference · Hazzard 8e, ch. 98, pp. 1552–1553. Jonklaas et al., Thyroid 2014, Myxedema Coma, recommendations 21a and 21b."
       }
     ],
     "content_changed": true
@@ -224062,9 +224062,9 @@
     "id": "mcq-35ce8804ea8a133da8e8dddd",
     "sourceIndex": 3649,
     "kind": "practice",
-    "q": "A 72-year-old man has used testosterone gel for 3 years. His annual hematocrit in January was 46%. The dose rose in April for persistently low levels. At review in May he feels well. Which appointment fits his next routine hematocrit check?",
+    "q": "A 72-year-old man was prescribed testosterone gel in January but began using it on 1 April. Hematocrit immediately before his first dose was 46%. He feels well at review in May. Which appointment fits the first routine hematocrit check on treatment?",
     "o": [
-      "August this year",
+      "July this year",
       "June this year",
       "January next year",
       "April next year"
@@ -224074,8 +224074,8 @@
       0
     ],
     "t": "Hazzard",
-    "explanation": "**A dose increase calls for another hematocrit in 3 to 6 months, even during established treatment.**\n\n**A. August this year.** August falls within the 3 to 6 months after the April increase when erythrocytosis should be checked.\n**B. June this year.** June would fit an increase in January, but it is just two months after the actual dose change.\n**C. January next year.** January follows his previous annual schedule, but it leaves nine months after the increase without a check.\n**D. April next year.** Counting a full year from the dose increase skips the earlier safety check that the increase requires.\n\nTrap: January next year preserves the annual appointment, but the April dose change brings the next blood count forward.\n\nReference · Hazzard 8e, ch. 97, pp. 1526, 1535–1536. Bhasin et al., Endocrine Society guideline, 2018, Monitoring of Testosterone Replacement Therapy.",
-    "ref": "Hazzard 8e, ch. 97, pp. 1526, 1535–1536. Bhasin et al., Endocrine Society guideline, 2018, Monitoring of Testosterone Replacement Therapy",
+    "explanation": "**Check hematocrit 3 to 6 months after starting testosterone to detect erythrocytosis. Count from his first dose in April.**\n\n**A. July this year.** July is three months after he began using the gel, within the initial monitoring window.\n**B. June this year.** June would fit a January start, but it is just two months after his first dose in April.\n**C. January next year.** An annual visit from the prescription date leaves nine months of treatment before the first safety check, beyond the recommended window.\n**D. April next year.** An annual interval fits later surveillance, whereas the first check is due within 6 months of starting treatment.\n\nTrap: June this year falls within 6 months of the prescription, but the 3-month minimum runs from actual use.\n\nReference · Hazzard 8e, ch. 97, p. 1535. Bhasin et al., Endocrine Society guideline, Journal of Clinical Endocrinology and Metabolism 2018, section 3, Monitoring of Testosterone Replacement Therapy.",
+    "ref": "Hazzard 8e, ch. 97, p. 1535. Bhasin et al., Endocrine Society guideline, Journal of Clinical Endocrinology and Metabolism 2018, section 3, Monitoring of Testosterone Replacement Therapy",
     "images": [],
     "topic": 43,
     "law": false,
@@ -224083,46 +224083,46 @@
     "chapterTitle": "Aging of the Endocrine System and Non-Thyroid Endocrine Disorders",
     "sourceType": "Hazzard practice",
     "sourceChecked": {
-      "release": "practice-rewrite-38",
+      "release": "practice-rewrite-38-fix",
       "route": "practice-rewrite",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 97",
-      "locator": "Hazzard 8e, ch. 97, pp. 1526, 1535–1536. Bhasin et al., Endocrine Society guideline, 2018, Monitoring of Testosterone Replacement Therapy",
+      "locator": "Hazzard 8e, ch. 97, p. 1535. Bhasin et al., Endocrine Society guideline, Journal of Clinical Endocrinology and Metabolism 2018, section 3, Monitoring of Testosterone Replacement Therapy",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-16T08:32:10+00:00"
+      "changedAt": "2026-12-16T09:22:22+00:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". August this year.** August falls within the 3 to 6 months after the April increase when erythrocytosis should be checked."
+          "body": ". July this year.** July is three months after he began using the gel, within the initial monitoring window."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". June this year.** June would fit an increase in January, but it is just two months after the actual dose change."
+          "body": ". June this year.** June would fit a January start, but it is just two months after his first dose in April."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". January next year.** January follows his previous annual schedule, but it leaves nine months after the increase without a check."
+          "body": ". January next year.** An annual visit from the prescription date leaves nine months of treatment before the first safety check, beyond the recommended window."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". April next year.** Counting a full year from the dose increase skips the earlier safety check that the increase requires."
+          "body": ". April next year.** An annual interval fits later surveillance, whereas the first check is due within 6 months of starting treatment."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**A dose increase calls for another hematocrit in 3 to 6 months, even during established treatment.**\n"
+        "text": "**Check hematocrit 3 to 6 months after starting testosterone to detect erythrocytosis. Count from his first dose in April.**\n"
       },
       {
         "options": [
@@ -224145,7 +224145,7 @@
         ]
       },
       {
-        "text": "\nTrap: January next year preserves the annual appointment, but the April dose change brings the next blood count forward.\n\nReference · Hazzard 8e, ch. 97, pp. 1526, 1535–1536. Bhasin et al., Endocrine Society guideline, 2018, Monitoring of Testosterone Replacement Therapy."
+        "text": "\nTrap: June this year falls within 6 months of the prescription, but the 3-month minimum runs from actual use.\n\nReference · Hazzard 8e, ch. 97, p. 1535. Bhasin et al., Endocrine Society guideline, Journal of Clinical Endocrinology and Metabolism 2018, section 3, Monitoring of Testosterone Replacement Therapy."
       }
     ],
     "content_changed": true
@@ -224524,20 +224524,20 @@
     "id": "mcq-2cbf8556de75fa3fc6be3685",
     "sourceIndex": 3654,
     "kind": "practice",
-    "q": "A 76-year-old man with diabetes and obesity has unexplained anemia but preserved libido and erections. Fasting morning total and free testosterone are unequivocally low on two separate days while well. Which assessment best guides the next step?",
+    "q": "A 76-year-old man with obesity and diabetes has unexplained anemia but preserved libido and erections. Total and accurately calculated free testosterone are unequivocally low on two fasting mornings while well. Which blood test should guide the next stage of evaluation?",
     "o": [
-      "The results establish testicular failure",
-      "Gonadotropins will localize the defect",
-      "Reduced binding explains the low levels",
-      "The low values still lack confirmation"
+      "Prolactin after quiet rest",
+      "Serum gonadotropin levels",
+      "Repeat morning testosterone",
+      "Free level by equilibrium dialysis"
     ],
     "c": 1,
     "accepted": [
       1
     ],
     "t": "Hazzard",
-    "explanation": "**Anemia can be a sign of androgen deficiency despite preserved sexual function. With low levels confirmed, gonadotropins help identify the cause.**\n\n**A. The results establish testicular failure.** Primary failure would produce elevated gonadotropins, whereas low testosterone alone does not localize the defect.\n**B. Gonadotropins will localize the defect.** Unexplained anemia can signal deficiency even when sexual function is preserved. Measuring gonadotropins distinguishes testicular failure from central suppression.\n**C. Reduced binding explains the low levels.** Obesity can alter hormone binding, but an isolated change in binding would leave free testosterone preserved.\n**D. The low values still lack confirmation.** A single morning result would require confirmation, but both total and free levels were low on separate mornings.\n\nTrap: Reduced binding can explain a low total concentration in obesity, but his free testosterone is also low.\n\nReference · Hazzard 8e, ch. 97, pp. 1533–1534, Table 97-4. Bhasin et al., Endocrine Society guideline, 2018, recommendations 1.1, 1.3 and 2.4.",
-    "ref": "Hazzard 8e, ch. 97, pp. 1533–1534, Table 97-4. Bhasin et al., Endocrine Society guideline, 2018, recommendations 1.1, 1.3 and 2.4",
+    "explanation": "**Unexplained anemia can signal androgen deficiency despite preserved sexual function. Once low testosterone is confirmed, gonadotropins distinguish testicular failure from central suppression.**\n\n**A. Prolactin after quiet rest.** Prolactin helps investigate suspected central hypogonadism, whereas the site of dysfunction has yet to be determined here.\n**B. Serum gonadotropin levels.** With repeatedly low testosterone, elevated luteinizing and follicle-stimulating hormones indicate testicular failure, whereas low or inappropriately normal values indicate a central cause.\n**C. Repeat morning testosterone.** A single low value needs confirmation, but he has two unequivocally low fasting morning measurements.\n**D. Free level by equilibrium dialysis.** Equilibrium dialysis can clarify a misleading total level in obesity, but an accurate calculation has already confirmed low free testosterone.\n\nTrap: Free hormone by dialysis is tempting because obesity can alter binding, but an accurate calculated free value is also acceptable.\n\nReference · Hazzard 8e, ch. 97, pp. 1528 and 1533–1534, Table 97-4. Bhasin et al., Endocrine Society guideline, 2018, recommendations 1.1, 1.3 and 2.4 and Conclusions, PMID 29562364.",
+    "ref": "Hazzard 8e, ch. 97, pp. 1528 and 1533–1534, Table 97-4. Bhasin et al., Endocrine Society guideline, 2018, recommendations 1.1, 1.3 and 2.4 and Conclusions, PMID 29562364",
     "images": [],
     "topic": 43,
     "law": false,
@@ -224545,46 +224545,46 @@
     "chapterTitle": "Aging of the Endocrine System and Non-Thyroid Endocrine Disorders",
     "sourceType": "Hazzard practice",
     "sourceChecked": {
-      "release": "practice-rewrite-38",
+      "release": "practice-rewrite-38-fix",
       "route": "practice-rewrite",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 97",
-      "locator": "Hazzard 8e, ch. 97, pp. 1533–1534, Table 97-4. Bhasin et al., Endocrine Society guideline, 2018, recommendations 1.1, 1.3 and 2.4",
+      "locator": "Hazzard 8e, ch. 97, pp. 1528 and 1533–1534, Table 97-4. Bhasin et al., Endocrine Society guideline, 2018, recommendations 1.1, 1.3 and 2.4 and Conclusions, PMID 29562364",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-16T08:32:10+00:00"
+      "changedAt": "2026-12-16T09:22:22+00:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". The results establish testicular failure.** Primary failure would produce elevated gonadotropins, whereas low testosterone alone does not localize the defect."
+          "body": ". Prolactin after quiet rest.** Prolactin helps investigate suspected central hypogonadism, whereas the site of dysfunction has yet to be determined here."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Gonadotropins will localize the defect.** Unexplained anemia can signal deficiency even when sexual function is preserved. Measuring gonadotropins distinguishes testicular failure from central suppression."
+          "body": ". Serum gonadotropin levels.** With repeatedly low testosterone, elevated luteinizing and follicle-stimulating hormones indicate testicular failure, whereas low or inappropriately normal values indicate a central cause."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Reduced binding explains the low levels.** Obesity can alter hormone binding, but an isolated change in binding would leave free testosterone preserved."
+          "body": ". Repeat morning testosterone.** A single low value needs confirmation, but he has two unequivocally low fasting morning measurements."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". The low values still lack confirmation.** A single morning result would require confirmation, but both total and free levels were low on separate mornings."
+          "body": ". Free level by equilibrium dialysis.** Equilibrium dialysis can clarify a misleading total level in obesity, but an accurate calculation has already confirmed low free testosterone."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Anemia can be a sign of androgen deficiency despite preserved sexual function. With low levels confirmed, gonadotropins help identify the cause.**\n"
+        "text": "**Unexplained anemia can signal androgen deficiency despite preserved sexual function. Once low testosterone is confirmed, gonadotropins distinguish testicular failure from central suppression.**\n"
       },
       {
         "options": [
@@ -224607,7 +224607,7 @@
         ]
       },
       {
-        "text": "\nTrap: Reduced binding can explain a low total concentration in obesity, but his free testosterone is also low.\n\nReference · Hazzard 8e, ch. 97, pp. 1533–1534, Table 97-4. Bhasin et al., Endocrine Society guideline, 2018, recommendations 1.1, 1.3 and 2.4."
+        "text": "\nTrap: Free hormone by dialysis is tempting because obesity can alter binding, but an accurate calculated free value is also acceptable.\n\nReference · Hazzard 8e, ch. 97, pp. 1528 and 1533–1534, Table 97-4. Bhasin et al., Endocrine Society guideline, 2018, recommendations 1.1, 1.3 and 2.4 and Conclusions, PMID 29562364."
       }
     ],
     "content_changed": true
@@ -224709,20 +224709,20 @@
     "id": "mcq-c35a61d0a99e0341824cca5c",
     "sourceIndex": 3656,
     "kind": "practice",
-    "q": "A 68-year-old man reports months of low libido. During admission for an asthma exacerbation treated with high-dose prednisone, two fasting morning samples show mildly low total and free testosterone with low-normal gonadotropins. What should be done next?",
+    "q": "A 68-year-old man with low libido has mildly low fasting morning testosterone twice during a February asthma admission on prednisone. After recovery off steroids, levels are unequivocally low in March after lunch, then fasting at 08:00 in April and June. When is persistent biochemical deficiency first confirmed?",
     "o": [
-      "Investigate central hypogonadism now",
-      "Investigate primary testicular failure",
-      "Begin long-term androgen replacement",
-      "Retest at his usual state of health"
+      "February review",
+      "March review",
+      "April review",
+      "June review"
     ],
     "c": 3,
     "accepted": [
       3
     ],
     "t": "Hazzard",
-    "explanation": "**Recheck mild hormonal abnormalities after recovery. Glucocorticoids can temporarily suppress pituitary stimulation of testosterone production.**\n\n**A. Investigate central hypogonadism now.** Low-normal gonadotropins would suggest a central defect if the low testosterone persisted. Mild abnormalities found during illness need confirmation after recovery.\n**B. Investigate primary testicular failure.** Primary failure would raise gonadotropins, whereas his values are near the lower end of normal.\n**C. Begin long-term androgen replacement.** Replacement can help persistent symptomatic deficiency. His glucocorticoid exposure offers a potentially reversible explanation for these low levels.\n**D. Retest at his usual state of health.** Both samples reflect the same acute illness, so they cannot establish whether the mild abnormalities persist when well.\n\nTrap: Long-term androgen replacement looks reasonable after two low results, but central suppression can reverse as the illness resolves.\n\nReference · Hazzard 8e, ch. 97, pp. 1526, 1533–1534, Table 97-5. Bhasin et al., Endocrine Society guideline, 2018, Diagnosis of Hypogonadism in Men.",
-    "ref": "Hazzard 8e, ch. 97, pp. 1526, 1533–1534, Table 97-5. Bhasin et al., Endocrine Society guideline, 2018, Diagnosis of Hypogonadism in Men",
+    "explanation": "**Mild abnormalities during acute illness need reassessment after recovery. April and June provide the two low morning measurements while well.**\n\n**A. February review.** Glucocorticoids can reversibly suppress gonadotropin and testosterone production. Both readings came during illness and need confirmation when well.\n**B. March review.** The first sample after recovery was taken after lunch, whereas diagnosis requires a fasting morning measurement.\n**C. April review.** April provides the first suitable fasting morning sample after recovery, so a second result is still needed.\n**D. June review.** The June fasting result confirms the low April morning result on a separate day after recovery.\n\nTrap: The April review seems to confirm the March result, but the post-lunch sample cannot count as a fasting morning measurement.\n\nReference · Hazzard 8e, ch. 97, pp. 1526 and 1533–1534, Table 97-5. Bhasin et al., Endocrine Society guideline, 2018, Diagnosis of Hypogonadism in Men and Conclusions, PMID 29562364.",
+    "ref": "Hazzard 8e, ch. 97, pp. 1526 and 1533–1534, Table 97-5. Bhasin et al., Endocrine Society guideline, 2018, Diagnosis of Hypogonadism in Men and Conclusions, PMID 29562364",
     "images": [],
     "topic": 43,
     "law": false,
@@ -224730,46 +224730,46 @@
     "chapterTitle": "Aging of the Endocrine System and Non-Thyroid Endocrine Disorders",
     "sourceType": "Hazzard practice",
     "sourceChecked": {
-      "release": "practice-rewrite-38",
+      "release": "practice-rewrite-38-fix",
       "route": "practice-rewrite",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 97",
-      "locator": "Hazzard 8e, ch. 97, pp. 1526, 1533–1534, Table 97-5. Bhasin et al., Endocrine Society guideline, 2018, Diagnosis of Hypogonadism in Men",
+      "locator": "Hazzard 8e, ch. 97, pp. 1526 and 1533–1534, Table 97-5. Bhasin et al., Endocrine Society guideline, 2018, Diagnosis of Hypogonadism in Men and Conclusions, PMID 29562364",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-16T08:32:10+00:00"
+      "changedAt": "2026-12-16T09:22:22+00:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Investigate central hypogonadism now.** Low-normal gonadotropins would suggest a central defect if the low testosterone persisted. Mild abnormalities found during illness need confirmation after recovery."
+          "body": ". February review.** Glucocorticoids can reversibly suppress gonadotropin and testosterone production. Both readings came during illness and need confirmation when well."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Investigate primary testicular failure.** Primary failure would raise gonadotropins, whereas his values are near the lower end of normal."
+          "body": ". March review.** The first sample after recovery was taken after lunch, whereas diagnosis requires a fasting morning measurement."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Begin long-term androgen replacement.** Replacement can help persistent symptomatic deficiency. His glucocorticoid exposure offers a potentially reversible explanation for these low levels."
+          "body": ". April review.** April provides the first suitable fasting morning sample after recovery, so a second result is still needed."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Retest at his usual state of health.** Both samples reflect the same acute illness, so they cannot establish whether the mild abnormalities persist when well."
+          "body": ". June review.** The June fasting result confirms the low April morning result on a separate day after recovery."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Recheck mild hormonal abnormalities after recovery. Glucocorticoids can temporarily suppress pituitary stimulation of testosterone production.**\n"
+        "text": "**Mild abnormalities during acute illness need reassessment after recovery. April and June provide the two low morning measurements while well.**\n"
       },
       {
         "options": [
@@ -224792,7 +224792,7 @@
         ]
       },
       {
-        "text": "\nTrap: Long-term androgen replacement looks reasonable after two low results, but central suppression can reverse as the illness resolves.\n\nReference · Hazzard 8e, ch. 97, pp. 1526, 1533–1534, Table 97-5. Bhasin et al., Endocrine Society guideline, 2018, Diagnosis of Hypogonadism in Men."
+        "text": "\nTrap: The April review seems to confirm the March result, but the post-lunch sample cannot count as a fasting morning measurement.\n\nReference · Hazzard 8e, ch. 97, pp. 1526 and 1533–1534, Table 97-5. Bhasin et al., Endocrine Society guideline, 2018, Diagnosis of Hypogonadism in Men and Conclusions, PMID 29562364."
       }
     ],
     "content_changed": true
@@ -225911,20 +225911,20 @@
     "id": "mcq-aca1e2c9c8f8532281712101",
     "sourceIndex": 3669,
     "kind": "practice",
-    "q": "An 81-year-old with dementia needs help rising after hip fracture repair. She wants to use her own bathroom again. Alert throughout therapy, she completes a full session and transfers with her usual rail but forgets a new sequence by the next visit. Which team plan fits best?",
+    "q": "An 81-year-old with dementia completes full rehabilitation sessions after hip fracture repair. She rises unaided from a raised toilet on the ward. Twice during weekend leave she needed lifting despite using the prescribed attachment. On return she again transfers independently. What should the team arrange first?",
     "o": [
-      "Defer training until attention improves",
-      "Divide therapy into brief visits",
-      "Rehearse a familiar routine",
-      "Prioritize comfort during assisted care"
+      "Extra leg strengthening sessions",
+      "Shorter bouts of supervised practice",
+      "A therapist visit to her flat",
+      "A trial of a taller seat on the ward"
     ],
     "c": 2,
     "accepted": [
       2
     ],
     "t": "Hazzard",
-    "explanation": "**Poor retention despite sustained participation favors practicing a familiar transfer that she can reproduce without learning a new sequence.**\n\n**A. Defer training until attention improves.** Delirium can prevent participation, but she remains alert and engages throughout treatment.\n**B. Divide therapy into brief visits.** Short bouts suit poor endurance, whereas she tolerates the whole session and loses the sequence between visits.\n**C. Rehearse a familiar routine.** The rail lets her use a skill she retains between sessions, directly serving her bathroom goal.\n**D. Prioritize comfort during assisted care.** Comfort and caregiver burden take priority in terminal illness, whereas she has a reproducible transfer to build on.\n\nTrap: Brief visits would help if fatigue stopped her practice. She finishes each session but cannot carry new learning into the next.\n\nReference · Hazzard 8e, Ch. 55, pp. 821–822, Tables 55-2 and 55-3. Geriatric rehabilitation goals, 2024, PMC11277607, section 3.3.",
-    "ref": "Hazzard 8e, Ch. 55, pp. 821–822, Tables 55-2 and 55-3. Geriatric rehabilitation goals, 2024, PMC11277607, section 3.3",
+    "explanation": "**A transfer that fails in one setting warrants checking the equipment where the difficulty occurs. For a patient with dementia, adapting the surroundings can preserve a skill she already has.**\n\n**A. Extra leg strengthening sessions.** Consistent weakness on rising would favor resistance training, whereas she repeatedly stands without help on the ward.\n**B. Shorter bouts of supervised practice.** Brief sessions help when endurance limits participation, but she completes full sessions and the difficulty varies by location.\n**C. A therapist visit to her flat.** Observing how the attachment fits and how she uses it there can reveal a barrier missed during successful practice elsewhere.\n**D. A trial of a taller seat on the ward.** Increasing seat height can help someone who struggles to rise from a low surface. Her ward transfer already succeeds, so the other setting needs assessment.\n\nTrap: A taller seat could help if the surface is too low. Testing another one on the ward would miss the circumstances in which she needs lifting.\n\nReference · Hazzard 8e, ch. 55, pp. 821, 824, 827 and 829, Tables 55-2 and 55-3. Geriatric rehabilitation goals, 2024, PMC11277607, section 3.3.",
+    "ref": "Hazzard 8e, ch. 55, pp. 821, 824, 827 and 829, Tables 55-2 and 55-3. Geriatric rehabilitation goals, 2024, PMC11277607, section 3.3",
     "images": [],
     "topic": 45,
     "law": false,
@@ -225932,46 +225932,46 @@
     "chapterTitle": "Rehabilitation",
     "sourceType": "Hazzard practice",
     "sourceChecked": {
-      "release": "practice-rewrite-38",
+      "release": "practice-rewrite-38-fix",
       "route": "practice-rewrite",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 55",
-      "locator": "Hazzard 8e, Ch. 55, pp. 821–822, Tables 55-2 and 55-3. Geriatric rehabilitation goals, 2024, PMC11277607, section 3.3",
+      "locator": "Hazzard 8e, ch. 55, pp. 821, 824, 827 and 829, Tables 55-2 and 55-3. Geriatric rehabilitation goals, 2024, PMC11277607, section 3.3",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-16T08:32:10+00:00"
+      "changedAt": "2026-12-16T09:22:22+00:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Defer training until attention improves.** Delirium can prevent participation, but she remains alert and engages throughout treatment."
+          "body": ". Extra leg strengthening sessions.** Consistent weakness on rising would favor resistance training, whereas she repeatedly stands without help on the ward."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Divide therapy into brief visits.** Short bouts suit poor endurance, whereas she tolerates the whole session and loses the sequence between visits."
+          "body": ". Shorter bouts of supervised practice.** Brief sessions help when endurance limits participation, but she completes full sessions and the difficulty varies by location."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Rehearse a familiar routine.** The rail lets her use a skill she retains between sessions, directly serving her bathroom goal."
+          "body": ". A therapist visit to her flat.** Observing how the attachment fits and how she uses it there can reveal a barrier missed during successful practice elsewhere."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Prioritize comfort during assisted care.** Comfort and caregiver burden take priority in terminal illness, whereas she has a reproducible transfer to build on."
+          "body": ". A trial of a taller seat on the ward.** Increasing seat height can help someone who struggles to rise from a low surface. Her ward transfer already succeeds, so the other setting needs assessment."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Poor retention despite sustained participation favors practicing a familiar transfer that she can reproduce without learning a new sequence.**\n"
+        "text": "**A transfer that fails in one setting warrants checking the equipment where the difficulty occurs. For a patient with dementia, adapting the surroundings can preserve a skill she already has.**\n"
       },
       {
         "options": [
@@ -225994,7 +225994,7 @@
         ]
       },
       {
-        "text": "\nTrap: Brief visits would help if fatigue stopped her practice. She finishes each session but cannot carry new learning into the next.\n\nReference · Hazzard 8e, Ch. 55, pp. 821–822, Tables 55-2 and 55-3. Geriatric rehabilitation goals, 2024, PMC11277607, section 3.3."
+        "text": "\nTrap: A taller seat could help if the surface is too low. Testing another one on the ward would miss the circumstances in which she needs lifting.\n\nReference · Hazzard 8e, ch. 55, pp. 821, 824, 827 and 829, Tables 55-2 and 55-3. Geriatric rehabilitation goals, 2024, PMC11277607, section 3.3."
       }
     ],
     "content_changed": true
@@ -261677,20 +261677,20 @@
     "id": "mcq-7c9f2acf34dd73d71de69a94",
     "sourceIndex": 4823,
     "kind": "practice",
-    "q": "A 74-year-old man has 85% atherosclerotic stenosis of the artery supplying his solitary kidney. Despite blood pressure of 132/74 mm Hg on treatment, filtration fell from 48 to 27 mL/min/1.73 m² over 5 months. Urinary sediment is bland and protein excretion minimal. Which assessment best guides management?",
+    "q": "A 74-year-old man has 85% atherosclerotic stenosis of the artery supplying his solitary kidney. Despite blood pressure of 132/74 mm Hg on treatment, filtration fell from 48 to 27 mL/min per 1.73 m² over 5 months. Urinary sediment is bland and protein excretion minimal. Which referral takes priority?",
     "o": [
-      "Filtration meets the access threshold",
-      "Medical surveillance should suffice",
-      "A glomerular disorder is most likely",
-      "Referral for revascularization is due"
+      "Resistant hypertension service",
+      "Glomerular biopsy assessment",
+      "Dialysis access planning",
+      "Renal revascularization"
     ],
     "c": 3,
     "accepted": [
       3
     ],
     "t": "Hazzard",
-    "explanation": "**Revascularization can preserve function when stenosis threatens a solitary kidney. Progressive loss of filtration despite blood pressure control favors referral.**\n\n**A. Filtration meets the access threshold.** Filtration below 15 to 20 mL/min/1.73 m² could support access planning, whereas his value of 27 leaves a potentially reversible vascular cause to address.\n**B. Medical surveillance should suffice.** Controlled pressure favors surveillance when kidney function is stable, whereas filtration has fallen from 48 to 27.\n**C. A glomerular disorder is most likely.** Hematuria with proteinuria would raise concern for glomerular disease. The bland sediment and minimal protein loss argue against pursuing that explanation first.\n**D. Referral for revascularization is due.** Filtration has nearly halved despite pressure control, so the stenosis threatens his remaining kidney function.\n\nTrap: Medical surveillance fits many patients with stable unilateral disease. Here the stenosis affects the entire functioning renal mass.\n\nReference · Hazzard 8e, ch. 83, pp. 1284 and 1288–1289. Harrison 22e, ch. 289, pp. 2150 and 2152, Table 289-2. KDIGO 2024 chronic kidney disease guideline, practice point 5.4.3, PDF p. 53.",
-    "ref": "Hazzard 8e, ch. 83, pp. 1284 and 1288–1289. Harrison 22e, ch. 289, pp. 2150 and 2152, Table 289-2. KDIGO 2024 chronic kidney disease guideline, practice point 5.4.3, PDF p. 53",
+    "explanation": "**Stenosis in a solitary kidney threatens the entire functioning renal mass. Progressive filtration loss despite pressure control favors assessment for revascularization.**\n\n**A. Resistant hypertension service.** Failure to control pressure despite optimal treatment would favor this pathway. His pressure is already controlled at 132/74 mm Hg.\n**B. Glomerular biopsy assessment.** Hematuria and substantial proteinuria would support evaluation for glomerulonephritis. The bland sediment and minimal protein loss weaken the case for biopsy.\n**C. Dialysis access planning.** Filtration below 15 to 20 mL/min per 1.73 m² could support access planning, whereas his value is 27 and there is a potentially reversible cause.\n**D. Renal revascularization.** Filtration has nearly halved during treatment, so the narrowing now threatens function even though pressure is controlled.\n\nTrap: Dialysis access planning anticipates further decline, but filtration has yet to reach the usual planning range.\n\nReference · Hazzard 8e, Ch. 83, pp. 1284 and 1288–1289. Harrison 22e, Ch. 289, pp. 2150–2152, Table 289-2. KDIGO Chronic Kidney Disease guideline 2024, practice point 5.4.3.",
+    "ref": "Hazzard 8e, Ch. 83, pp. 1284 and 1288–1289. Harrison 22e, Ch. 289, pp. 2150–2152, Table 289-2. KDIGO Chronic Kidney Disease guideline 2024, practice point 5.4.3",
     "images": [],
     "topic": 24,
     "law": false,
@@ -261700,46 +261700,46 @@
     "source": "drill",
     "drillNumber": 12,
     "sourceChecked": {
-      "release": "practice-rewrite-39",
+      "release": "practice-rewrite-39-fix",
       "route": "practice-rewrite",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 83",
-      "locator": "Hazzard 8e, ch. 83, pp. 1284 and 1288–1289. Harrison 22e, ch. 289, pp. 2150 and 2152, Table 289-2. KDIGO 2024 chronic kidney disease guideline, practice point 5.4.3, PDF p. 53",
+      "locator": "Hazzard 8e, Ch. 83, pp. 1284 and 1288–1289. Harrison 22e, Ch. 289, pp. 2150–2152, Table 289-2. KDIGO Chronic Kidney Disease guideline 2024, practice point 5.4.3",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-16T08:55:41+00:00"
+      "changedAt": "2026-12-16T09:22:22+00:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Filtration meets the access threshold.** Filtration below 15 to 20 mL/min/1.73 m² could support access planning, whereas his value of 27 leaves a potentially reversible vascular cause to address."
+          "body": ". Resistant hypertension service.** Failure to control pressure despite optimal treatment would favor this pathway. His pressure is already controlled at 132/74 mm Hg."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Medical surveillance should suffice.** Controlled pressure favors surveillance when kidney function is stable, whereas filtration has fallen from 48 to 27."
+          "body": ". Glomerular biopsy assessment.** Hematuria and substantial proteinuria would support evaluation for glomerulonephritis. The bland sediment and minimal protein loss weaken the case for biopsy."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". A glomerular disorder is most likely.** Hematuria with proteinuria would raise concern for glomerular disease. The bland sediment and minimal protein loss argue against pursuing that explanation first."
+          "body": ". Dialysis access planning.** Filtration below 15 to 20 mL/min per 1.73 m² could support access planning, whereas his value is 27 and there is a potentially reversible cause."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Referral for revascularization is due.** Filtration has nearly halved despite pressure control, so the stenosis threatens his remaining kidney function."
+          "body": ". Renal revascularization.** Filtration has nearly halved during treatment, so the narrowing now threatens function even though pressure is controlled."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Revascularization can preserve function when stenosis threatens a solitary kidney. Progressive loss of filtration despite blood pressure control favors referral.**\n"
+        "text": "**Stenosis in a solitary kidney threatens the entire functioning renal mass. Progressive filtration loss despite pressure control favors assessment for revascularization.**\n"
       },
       {
         "options": [
@@ -261762,7 +261762,7 @@
         ]
       },
       {
-        "text": "\nTrap: Medical surveillance fits many patients with stable unilateral disease. Here the stenosis affects the entire functioning renal mass.\n\nReference · Hazzard 8e, ch. 83, pp. 1284 and 1288–1289. Harrison 22e, ch. 289, pp. 2150 and 2152, Table 289-2. KDIGO 2024 chronic kidney disease guideline, practice point 5.4.3, PDF p. 53."
+        "text": "\nTrap: Dialysis access planning anticipates further decline, but filtration has yet to reach the usual planning range.\n\nReference · Hazzard 8e, Ch. 83, pp. 1284 and 1288–1289. Harrison 22e, Ch. 289, pp. 2150–2152, Table 289-2. KDIGO Chronic Kidney Disease guideline 2024, practice point 5.4.3."
       }
     ],
     "content_changed": true
@@ -265992,19 +265992,19 @@
     "id": "mcq-944856ded0c76511b507a98f",
     "sourceIndex": 4869,
     "kind": "practice",
-    "q": "A 78-year-old woman has 7 weeks of tenderness at four proximal interphalangeal joints. Her only swollen joint is a knee with crystal-proven gout explaining the effusion. Rheumatoid factor is weakly positive, sedimentation rate elevated and C-reactive protein normal. Which detail determines eligibility for the 2010 rheumatoid arthritis score?",
+    "q": "Four women aged 74 to 81 have otherwise unexplained synovitis, low-positive rheumatoid factor, negative antibodies to cyclic citrullinated peptide and elevated sedimentation rates. All affected finger joints are proximal interphalangeal. Which distribution and duration earn the highest 2010 rheumatoid arthritis classification score?",
     "o": [
-      "The duration of her symptoms",
-      "The number of tender joints",
-      "The cause of the swelling",
-      "The antibody concentration"
+      "2 wrists and an ankle for 8 weeks",
+      "6 finger joints and 2 shoulders for 5 weeks",
+      "4 finger joints and a knee for 6 weeks",
+      "1 wrist and 2 finger joints for 7 weeks"
     ],
     "c": 2,
     "accepted": [
       2
     ],
     "t": "Hazzard",
-    "explanation": "**The score requires clinical synovitis in at least 1 joint without a better explanation. The gout attack cannot supply that entry finding.**\n\n**A. The duration of her symptoms.** Her 7 weeks exceed the 6-week cutoff for a duration point. That point becomes relevant only once an eligible swollen joint has been identified.\n**B. The number of tender joints.** Pain on examination of four finger joints cannot substitute for definite clinical synovitis at an eligible site.\n**C. The cause of the swelling.** Gout accounts for the one clinically inflamed joint, so the scoring system cannot yet be applied.\n**D. The antibody concentration.** Low positivity would contribute 2 points for serology. It cannot substitute for unexplained synovitis.\n\nTrap: Counting the tender joints is tempting, but the only swollen joint has an alternative explanation and the score cannot yet be used.\n\nReference · Hazzard 8e, ch. 101, pp. 1607–1608, Table 101-1. Harrison 22e, ch. 370, p. 2847, Table 370-1.",
+    "explanation": "**Low-positive serology and an elevated sedimentation rate give every patient the same 3 points. Four to 10 small joints add 3, and symptoms lasting at least 6 weeks add 1.**\n\n**A. 2 wrists and an ankle for 8 weeks.** The wrists count as 2 small joints and the ankle cannot raise that count. Duration adds 1 point to the 2 for distribution.\n**B. 6 finger joints and 2 shoulders for 5 weeks.** This pattern earns 3 joint points, but 5 weeks falls short of the duration threshold.\n**C. 4 finger joints and a knee for 6 weeks.** The four small joints earn 3 points. Exactly 6 weeks adds 1, giving her the highest combined score.\n**D. 1 wrist and 2 finger joints for 7 weeks.** The three small joints earn 2 points. Seven weeks adds 1, still leaving the total a point short of the leading case.\n\nTrap: The 6 finger joints and 2 shoulders look more extensive, but this remains the same 3-point joint category and the symptoms have lasted just 5 weeks.\n\nReference · Hazzard 8e, ch. 101, pp. 1607–1608, Table 101-1. Harrison 22e, ch. 370, p. 2847, Table 370-1.",
     "ref": "Hazzard 8e, ch. 101, pp. 1607–1608, Table 101-1. Harrison 22e, ch. 370, p. 2847, Table 370-1",
     "images": [],
     "topic": 54,
@@ -266015,46 +266015,46 @@
     "source": "drill",
     "drillNumber": 1,
     "sourceChecked": {
-      "release": "practice-rewrite-39",
+      "release": "practice-rewrite-39-fix",
       "route": "practice-rewrite",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 101",
       "locator": "Hazzard 8e, ch. 101, pp. 1607–1608, Table 101-1. Harrison 22e, ch. 370, p. 2847, Table 370-1",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-16T08:55:41+00:00"
+      "changedAt": "2026-12-16T09:22:22+00:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". The duration of her symptoms.** Her 7 weeks exceed the 6-week cutoff for a duration point. That point becomes relevant only once an eligible swollen joint has been identified."
+          "body": ". 2 wrists and an ankle for 8 weeks.** The wrists count as 2 small joints and the ankle cannot raise that count. Duration adds 1 point to the 2 for distribution."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". The number of tender joints.** Pain on examination of four finger joints cannot substitute for definite clinical synovitis at an eligible site."
+          "body": ". 6 finger joints and 2 shoulders for 5 weeks.** This pattern earns 3 joint points, but 5 weeks falls short of the duration threshold."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". The cause of the swelling.** Gout accounts for the one clinically inflamed joint, so the scoring system cannot yet be applied."
+          "body": ". 4 finger joints and a knee for 6 weeks.** The four small joints earn 3 points. Exactly 6 weeks adds 1, giving her the highest combined score."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". The antibody concentration.** Low positivity would contribute 2 points for serology. It cannot substitute for unexplained synovitis."
+          "body": ". 1 wrist and 2 finger joints for 7 weeks.** The three small joints earn 2 points. Seven weeks adds 1, still leaving the total a point short of the leading case."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**The score requires clinical synovitis in at least 1 joint without a better explanation. The gout attack cannot supply that entry finding.**\n"
+        "text": "**Low-positive serology and an elevated sedimentation rate give every patient the same 3 points. Four to 10 small joints add 3, and symptoms lasting at least 6 weeks add 1.**\n"
       },
       {
         "options": [
@@ -266077,7 +266077,7 @@
         ]
       },
       {
-        "text": "\nTrap: Counting the tender joints is tempting, but the only swollen joint has an alternative explanation and the score cannot yet be used.\n\nReference · Hazzard 8e, ch. 101, pp. 1607–1608, Table 101-1. Harrison 22e, ch. 370, p. 2847, Table 370-1."
+        "text": "\nTrap: The 6 finger joints and 2 shoulders look more extensive, but this remains the same 3-point joint category and the symptoms have lasted just 5 weeks.\n\nReference · Hazzard 8e, ch. 101, pp. 1607–1608, Table 101-1. Harrison 22e, ch. 370, p. 2847, Table 370-1."
       }
     ],
     "content_changed": true
@@ -482448,8 +482448,8 @@
       0
     ],
     "t": "Hazzard",
-    "explanation": "**Growth in 2 of 3 sputum samples supports nontuberculous mycobacterial disease in this setting. When a biologic is necessary, abatacept is conditionally preferred.**\n\n**A. Abatacept.** This drug blocks T-cell costimulation. His treated mycobacterial lung disease remains the reason to prefer it over the other biologics.\n**B. Rituximab.** A previous lymphoproliferative disorder responsive to this drug would favor B-cell depletion, whereas the relevant history here is chronic pulmonary infection.\n**C. Tocilizumab.** It blocks the interleukin 6 receptor rather than tumor necrosis factor. That distinction does not confer the specific preference given to abatacept in this lung disease.\n**D. Adalimumab.** Tumor necrosis factor inhibition is a common escalation after methotrexate failure. Atypical mycobacterial infection makes this choice particularly concerning.\n\nTrap: Tocilizumab avoids tumor necrosis factor blockade. That alone does not make it the preferred biologic for this specific lung infection.\n\nReference · Hazzard 8e, ch. 101, pp. 1614–1617, Tables 101-4 and 101-5. Harrison 22e, ch. 185, p. 1417 and ch. 370, p. 2851.",
-    "ref": "Hazzard 8e, ch. 101, pp. 1614–1617, Tables 101-4 and 101-5. Harrison 22e, ch. 185, p. 1417 and ch. 370, p. 2851",
+    "explanation": "**Growth in 2 of 3 sputum samples supports nontuberculous mycobacterial disease in this setting. When a biologic is necessary, abatacept is conditionally preferred.**\n\n**A. Abatacept.** This drug blocks T-cell costimulation. His treated mycobacterial lung disease remains the reason to prefer it over the other biologics.\n**B. Rituximab.** A previous lymphoproliferative disorder responsive to this drug would favor B-cell depletion, whereas the relevant history here is chronic pulmonary infection.\n**C. Tocilizumab.** Coexisting relapsing giant cell arteritis would favor this steroid-sparing agent. His pulmonary infection instead raises concern about cytokine blockade.\n**D. Adalimumab.** Tumor necrosis factor inhibition is a common escalation after methotrexate failure. Atypical mycobacterial infection makes this choice particularly concerning.\n\nTrap: Tocilizumab would also treat giant cell arteritis. His second disease is a mycobacterial infection, a specific concern with cytokine blockade.\n\nReference · Hazzard 8e, ch. 101, pp. 1614–1617, Tables 101-4 and 101-5 and ch. 100, p. 1605. Harrison 22e, ch. 185, p. 1417 and ch. 370, p. 2851. Tocilizumab prescribing information, December 2025, sections 1.1–1.2.",
+    "ref": "Hazzard 8e, ch. 101, pp. 1614–1617, Tables 101-4 and 101-5 and ch. 100, p. 1605. Harrison 22e, ch. 185, p. 1417 and ch. 370, p. 2851. Tocilizumab prescribing information, December 2025, sections 1.1–1.2",
     "images": [],
     "topic": 54,
     "law": false,
@@ -482457,12 +482457,12 @@
     "chapterTitle": "Rheumatoid Arthritis and Other Autoimmune Diseases",
     "sourceType": "Hazzard practice",
     "sourceChecked": {
-      "release": "practice-rewrite-39",
+      "release": "practice-rewrite-39-fix",
       "route": "practice-rewrite",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 101",
-      "locator": "Hazzard 8e, ch. 101, pp. 1614–1617, Tables 101-4 and 101-5. Harrison 22e, ch. 185, p. 1417 and ch. 370, p. 2851",
+      "locator": "Hazzard 8e, ch. 101, pp. 1614–1617, Tables 101-4 and 101-5 and ch. 100, p. 1605. Harrison 22e, ch. 185, p. 1417 and ch. 370, p. 2851. Tocilizumab prescribing information, December 2025, sections 1.1–1.2",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-16T08:55:41+00:00"
+      "changedAt": "2026-12-16T09:22:22+00:00"
     },
     "optionRationales": [
       [
@@ -482483,7 +482483,7 @@
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Tocilizumab.** It blocks the interleukin 6 receptor rather than tumor necrosis factor. That distinction does not confer the specific preference given to abatacept in this lung disease."
+          "body": ". Tocilizumab.** Coexisting relapsing giant cell arteritis would favor this steroid-sparing agent. His pulmonary infection instead raises concern about cytokine blockade."
         }
       ],
       [
@@ -482519,7 +482519,7 @@
         ]
       },
       {
-        "text": "\nTrap: Tocilizumab avoids tumor necrosis factor blockade. That alone does not make it the preferred biologic for this specific lung infection.\n\nReference · Hazzard 8e, ch. 101, pp. 1614–1617, Tables 101-4 and 101-5. Harrison 22e, ch. 185, p. 1417 and ch. 370, p. 2851."
+        "text": "\nTrap: Tocilizumab would also treat giant cell arteritis. His second disease is a mycobacterial infection, a specific concern with cytokine blockade.\n\nReference · Hazzard 8e, ch. 101, pp. 1614–1617, Tables 101-4 and 101-5 and ch. 100, p. 1605. Harrison 22e, ch. 185, p. 1417 and ch. 370, p. 2851. Tocilizumab prescribing information, December 2025, sections 1.1–1.2."
       }
     ],
     "content_changed": true
@@ -482708,7 +482708,7 @@
     "id": "mcq-72d1c2e051e8228f0ee8098c",
     "sourceIndex": 6954,
     "kind": "practice",
-    "q": "A 75-year-old with dry mouth has no exclusion condition for primary Sjögren syndrome. Antibodies to Ro are absent. A lip biopsy shows focal lymphocytic sialadenitis with one focus per 4 mm². Schirmer testing wets 5 mm in 5 minutes, ocular staining scores 4 and unstimulated saliva is 0.12 mL/min. Which classification score applies?",
+    "q": "A 75-year-old woman with persistent dry mouth lacks anti-Ro antibodies. Lip biopsy shows focal lymphocytic sialadenitis with 1 focus per 4 mm². Both eyes have Schirmer wetting of 5 mm in 5 minutes and van Bijsterveld scores of 3. Unstimulated saliva is 0.12 mL/min. What is her Sjögren classification score?",
     "o": [
       "1 point",
       "3 points",
@@ -482720,8 +482720,8 @@
       2
     ],
     "t": "Hazzard",
-    "explanation": "**The biopsy earns 3 points and the tear test adds 1. Her total reaches the classification threshold of 4 despite negative serology.**\n\n**A. 1 point.** Counting the tear test alone would discard the biopsy even though its focus score reaches the threshold.\n**B. 3 points.** The biopsy alone earns this total, but the tear result also qualifies at the boundary.\n**C. 4 points.** A focus score of 1 qualifies, and exactly 5 mm of wetting meets the tear criterion.\n**D. 5 points.** An additional point would require ocular staining of at least 5 or salivary flow no higher than 0.1 mL/min, and neither qualifies.\n\nTrap: A total of 3 points misses the inclusive cutoff for tear production.\n\nKey note: Hazzard describes wetting below 5 mm. Its biopsy description requires more than one focus. The classification criteria include equality at both boundaries.\n\nReference · Hazzard 8e, Ch. 101, p. 1622. Shiboski et al., Arthritis and Rheumatology 2017, PMID 27785888, Results.",
-    "ref": "Hazzard 8e, Ch. 101, p. 1622. Shiboski et al., Arthritis and Rheumatology 2017, PMID 27785888, Results",
+    "explanation": "**The biopsy earns 3 points and the tear test adds 1. Absent exclusions, her total reaches the classification threshold of 4 despite negative serology.**\n\n**A. 1 point.** Counting the tear test alone would discard the biopsy even though its focus score reaches the threshold of 1.\n**B. 3 points.** The biopsy alone earns this total, but the tear result also qualifies at the boundary of 5 mm.\n**C. 4 points.** A focus score of 1 qualifies, and exactly 5 mm of wetting meets the tear criterion.\n**D. 5 points.** An extra point would require a van Bijsterveld score of at least 4 or salivary flow no higher than 0.1 mL/min. Her values of 3 and 0.12 mL/min meet neither criterion.\n\nTrap: A total of 3 points misses the inclusive Schirmer cutoff of 5 mm in 5 minutes.\n\nKey note: Hazzard describes wetting below 5 mm. Its biopsy description requires more than one focus. The classification criteria include equality at both boundaries.\n\nReference · Hazzard 8e, ch. 101, p. 1622. Shiboski et al., Arthritis and Rheumatology 2017, PMID 27785888, Results.",
+    "ref": "Hazzard 8e, ch. 101, p. 1622. Shiboski et al., Arthritis and Rheumatology 2017, PMID 27785888, Results",
     "images": [],
     "topic": 54,
     "law": false,
@@ -482729,26 +482729,26 @@
     "chapterTitle": "Rheumatoid Arthritis and Other Autoimmune Diseases",
     "sourceType": "Hazzard practice",
     "sourceChecked": {
-      "release": "practice-rewrite-39",
+      "release": "practice-rewrite-39-fix",
       "route": "practice-rewrite",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 101",
-      "locator": "Hazzard 8e, Ch. 101, p. 1622. Shiboski et al., Arthritis and Rheumatology 2017, PMID 27785888, Results",
+      "locator": "Hazzard 8e, ch. 101, p. 1622. Shiboski et al., Arthritis and Rheumatology 2017, PMID 27785888, Results",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-16T08:55:41+00:00"
+      "changedAt": "2026-12-16T09:22:22+00:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". 1 point.** Counting the tear test alone would discard the biopsy even though its focus score reaches the threshold."
+          "body": ". 1 point.** Counting the tear test alone would discard the biopsy even though its focus score reaches the threshold of 1."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". 3 points.** The biopsy alone earns this total, but the tear result also qualifies at the boundary."
+          "body": ". 3 points.** The biopsy alone earns this total, but the tear result also qualifies at the boundary of 5 mm."
         }
       ],
       [
@@ -482762,13 +482762,13 @@
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". 5 points.** An additional point would require ocular staining of at least 5 or salivary flow no higher than 0.1 mL/min, and neither qualifies."
+          "body": ". 5 points.** An extra point would require a van Bijsterveld score of at least 4 or salivary flow no higher than 0.1 mL/min. Her values of 3 and 0.12 mL/min meet neither criterion."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**The biopsy earns 3 points and the tear test adds 1. Her total reaches the classification threshold of 4 despite negative serology.**\n"
+        "text": "**The biopsy earns 3 points and the tear test adds 1. Absent exclusions, her total reaches the classification threshold of 4 despite negative serology.**\n"
       },
       {
         "options": [
@@ -482791,7 +482791,7 @@
         ]
       },
       {
-        "text": "\nTrap: A total of 3 points misses the inclusive cutoff for tear production.\n\nKey note: Hazzard describes wetting below 5 mm. Its biopsy description requires more than one focus. The classification criteria include equality at both boundaries.\n\nReference · Hazzard 8e, Ch. 101, p. 1622. Shiboski et al., Arthritis and Rheumatology 2017, PMID 27785888, Results."
+        "text": "\nTrap: A total of 3 points misses the inclusive Schirmer cutoff of 5 mm in 5 minutes.\n\nKey note: Hazzard describes wetting below 5 mm. Its biopsy description requires more than one focus. The classification criteria include equality at both boundaries.\n\nReference · Hazzard 8e, ch. 101, p. 1622. Shiboski et al., Arthritis and Rheumatology 2017, PMID 27785888, Results."
       }
     ],
     "content_changed": true
@@ -482888,20 +482888,20 @@
     "id": "mcq-fa0581d6f44912ccf4d1f0f5",
     "sourceIndex": 6956,
     "kind": "practice",
-    "q": "A 73-year-old with rheumatoid arthritis has received infliximab monotherapy for 9 months. His joints are quiet and examination is otherwise normal. Antinuclear antibodies have appeared, and a separate assay detects antibodies against his biologic. Which statement should guide counseling?",
+    "q": "A 73-year-old taking infliximab with methotrexate for rheumatoid arthritis first reached remission 3 months ago. He remains well between doses, with a normal examination. Antinuclear antibodies have appeared and a separate assay detects antibodies against infliximab. Which statement should guide counseling?",
     "o": [
-      "The antinuclear result establishes clinical lupus",
-      "His risk during the next infusion is higher",
-      "Methotrexate use would favor drug antibodies",
-      "The two tests predict the same complication"
+      "His findings favor drug-induced lupus",
+      "His infusion reaction risk has risen",
+      "His arthritis warrants a class switch",
+      "He meets the time criterion for tapering"
     ],
     "c": 1,
     "accepted": [
       1
     ],
     "t": "Hazzard",
-    "explanation": "**Antibodies against infliximab increase the risk of an infusion reaction. New antinuclear antibodies can remain clinically silent.**\n\n**A. The antinuclear result establishes clinical lupus.** The new serology is compatible with treatment, but he lacks clinical manifestations of lupus.\n**B. His risk during the next infusion is higher.** The drug-specific antibodies increase the chance of a reaction even with well-controlled arthritis.\n**C. Methotrexate use would favor drug antibodies.** Concurrent immunosuppression reduces the likelihood of antibodies against infliximab, whereas he receives monotherapy.\n**D. The two tests predict the same complication.** The drug-binding antibodies inform infusion risk and do not predict the emergence of lupus.\n\nTrap: Clinical lupus is tempting after seroconversion, but the absence of symptoms separates the laboratory finding from clinical disease.\n\nReference · Hazzard 8e, Ch. 101, p. 1625, drug-induced lupus and infliximab.",
-    "ref": "Hazzard 8e, Ch. 101, p. 1625, drug-induced lupus and infliximab",
+    "explanation": "**Antibodies against infliximab increase the risk of an infusion reaction. New antinuclear antibodies can remain clinically silent.**\n\n**A. His findings favor drug-induced lupus.** A new compatible rash would raise concern for clinical lupus, whereas he feels well and has a normal examination.\n**B. His infusion reaction risk has risen.** The drug-specific antibodies increase the chance of a reaction even with well-controlled arthritis.\n**C. His arthritis warrants a class switch.** A switch could follow recurrent synovitis despite therapy, but disease control persists between doses.\n**D. He meets the time criterion for tapering.** Dose reduction is considered after at least 6 months at target. His 3 months fall short even before weighing the risk of relapse.\n\nTrap: Drug-induced lupus is tempting after seroconversion, but he lacks clinical manifestations. The separate drug-binding antibodies signal the risk of a reaction during treatment.\n\nReference · Hazzard 8e, ch. 101, pp. 1615–1616, Table 101-5 and p. 1625. Harrison 22e, ch. 337, p. 2566, antibodies to infliximab.",
+    "ref": "Hazzard 8e, ch. 101, pp. 1615–1616, Table 101-5 and p. 1625. Harrison 22e, ch. 337, p. 2566, antibodies to infliximab",
     "images": [],
     "topic": 54,
     "law": false,
@@ -482909,40 +482909,40 @@
     "chapterTitle": "Rheumatoid Arthritis and Other Autoimmune Diseases",
     "sourceType": "Hazzard practice",
     "sourceChecked": {
-      "release": "practice-rewrite-39",
+      "release": "practice-rewrite-39-fix",
       "route": "practice-rewrite",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 101",
-      "locator": "Hazzard 8e, Ch. 101, p. 1625, drug-induced lupus and infliximab",
+      "locator": "Hazzard 8e, ch. 101, pp. 1615–1616, Table 101-5 and p. 1625. Harrison 22e, ch. 337, p. 2566, antibodies to infliximab",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-16T08:55:41+00:00"
+      "changedAt": "2026-12-16T09:22:22+00:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". The antinuclear result establishes clinical lupus.** The new serology is compatible with treatment, but he lacks clinical manifestations of lupus."
+          "body": ". His findings favor drug-induced lupus.** A new compatible rash would raise concern for clinical lupus, whereas he feels well and has a normal examination."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". His risk during the next infusion is higher.** The drug-specific antibodies increase the chance of a reaction even with well-controlled arthritis."
+          "body": ". His infusion reaction risk has risen.** The drug-specific antibodies increase the chance of a reaction even with well-controlled arthritis."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Methotrexate use would favor drug antibodies.** Concurrent immunosuppression reduces the likelihood of antibodies against infliximab, whereas he receives monotherapy."
+          "body": ". His arthritis warrants a class switch.** A switch could follow recurrent synovitis despite therapy, but disease control persists between doses."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". The two tests predict the same complication.** The drug-binding antibodies inform infusion risk and do not predict the emergence of lupus."
+          "body": ". He meets the time criterion for tapering.** Dose reduction is considered after at least 6 months at target. His 3 months fall short even before weighing the risk of relapse."
         }
       ]
     ],
@@ -482971,7 +482971,7 @@
         ]
       },
       {
-        "text": "\nTrap: Clinical lupus is tempting after seroconversion, but the absence of symptoms separates the laboratory finding from clinical disease.\n\nReference · Hazzard 8e, Ch. 101, p. 1625, drug-induced lupus and infliximab."
+        "text": "\nTrap: Drug-induced lupus is tempting after seroconversion, but he lacks clinical manifestations. The separate drug-binding antibodies signal the risk of a reaction during treatment.\n\nReference · Hazzard 8e, ch. 101, pp. 1615–1616, Table 101-5 and p. 1625. Harrison 22e, ch. 337, p. 2566, antibodies to infliximab."
       }
     ],
     "content_changed": true
@@ -483256,11 +483256,11 @@
     "id": "mcq-9e857283e14cec1c77d25a43",
     "sourceIndex": 6960,
     "kind": "practice",
-    "q": "A 70-year-old woman weighing 62 kg takes hydroxychloroquine 300 mg daily for cutaneous lupus. Her baseline eye examination was normal. She also takes tamoxifen. At the end of her first year, which statement best guides surveillance?",
+    "q": "A 70-year-old woman weighing 62 kg has completed a year of hydroxychloroquine 300 mg daily for cutaneous lupus. She also takes tamoxifen. Baseline eye examination was normal and she reports unchanged vision. Which statement should guide surveillance now?",
     "o": [
-      "Normal initial tests allow a five-year delay",
+      "Multifocal electroretinography is due",
       "Her dose exceeds the weight-based limit",
-      "Visual fields are the primary screening test",
+      "Visual fields should clarify the images",
       "Annual retinal imaging is due now"
     ],
     "c": 3,
@@ -483268,8 +483268,8 @@
       3
     ],
     "t": "Hazzard",
-    "explanation": "**Her daily dose falls below 5 mg/kg of actual weight. Tamoxifen and initiation at an older age increase retinal risk despite that dose.**\n\n**A. Normal initial tests allow a five-year delay.** The initial images document preexisting disease and provide a comparison, but cannot erase her ongoing risk factors.\n**B. Her dose exceeds the weight-based limit.** Her 300 mg daily divided by 62 kg falls below the ceiling of 5 mg/kg.\n**C. Visual fields are the primary screening test.** Fields help confirm suspicious findings, whereas optical coherence tomography and fundus autofluorescence are the primary tools.\n**D. Annual retinal imaging is due now.** Deferral during the first 5 years is reserved for patients without significant risk factors, whereas she takes tamoxifen.\n\nTrap: A five-year delay is tempting after normal initial tests, but tamoxifen places her outside the low-risk group.\n\nReference · Hazzard 8e, Ch. 101, pp. 1614, 1621. Marmor et al., American Academy of Ophthalmology screening recommendations, 2025 revision, PMID 41232611, Dosage, Risk Factors, Clinical Tests and Screening.",
-    "ref": "Hazzard 8e, Ch. 101, pp. 1614, 1621. Marmor et al., American Academy of Ophthalmology screening recommendations, 2025 revision, PMID 41232611, Dosage, Risk Factors, Clinical Tests and Screening",
+    "explanation": "**Tamoxifen increases retinal toxicity risk during hydroxychloroquine treatment. Annual imaging is indicated even during the first 5 years.**\n\n**A. Multifocal electroretinography is due.** Multifocal electroretinography helps confirm suspicious screening findings, whereas she is due for routine surveillance.\n**B. Her dose exceeds the weight-based limit.** Her 300 mg daily divided by 62 kg is below the ceiling of 5 mg/kg.\n**C. Visual fields should clarify the images.** Fields can help clarify suspicious imaging, but her baseline examination was normal and she needs routine screening now.\n**D. Annual retinal imaging is due now.** Concurrent tamoxifen places her outside the low-risk group eligible for deferred screening. The primary tests are optical coherence tomography and wide-pattern fundus autofluorescence.\n\nTrap: Visual fields would help confirm an abnormal image, but she is due for the next screening images first.\n\nReference · Hazzard 8e, ch. 101, pp. 1614 and 1621. Marmor et al., American Academy of Ophthalmology screening recommendations, 2025 revision, PMID 41232611, Dosage, Risk Factors, Clinical Tests and Screening.",
+    "ref": "Hazzard 8e, ch. 101, pp. 1614 and 1621. Marmor et al., American Academy of Ophthalmology screening recommendations, 2025 revision, PMID 41232611, Dosage, Risk Factors, Clinical Tests and Screening",
     "images": [],
     "topic": 54,
     "law": false,
@@ -483277,46 +483277,46 @@
     "chapterTitle": "Rheumatoid Arthritis and Other Autoimmune Diseases",
     "sourceType": "Hazzard practice",
     "sourceChecked": {
-      "release": "practice-rewrite-39",
+      "release": "practice-rewrite-39-fix",
       "route": "practice-rewrite",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 101",
-      "locator": "Hazzard 8e, Ch. 101, pp. 1614, 1621. Marmor et al., American Academy of Ophthalmology screening recommendations, 2025 revision, PMID 41232611, Dosage, Risk Factors, Clinical Tests and Screening",
+      "locator": "Hazzard 8e, ch. 101, pp. 1614 and 1621. Marmor et al., American Academy of Ophthalmology screening recommendations, 2025 revision, PMID 41232611, Dosage, Risk Factors, Clinical Tests and Screening",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-16T08:55:41+00:00"
+      "changedAt": "2026-12-16T09:22:22+00:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Normal initial tests allow a five-year delay.** The initial images document preexisting disease and provide a comparison, but cannot erase her ongoing risk factors."
+          "body": ". Multifocal electroretinography is due.** Multifocal electroretinography helps confirm suspicious screening findings, whereas she is due for routine surveillance."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Her dose exceeds the weight-based limit.** Her 300 mg daily divided by 62 kg falls below the ceiling of 5 mg/kg."
+          "body": ". Her dose exceeds the weight-based limit.** Her 300 mg daily divided by 62 kg is below the ceiling of 5 mg/kg."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Visual fields are the primary screening test.** Fields help confirm suspicious findings, whereas optical coherence tomography and fundus autofluorescence are the primary tools."
+          "body": ". Visual fields should clarify the images.** Fields can help clarify suspicious imaging, but her baseline examination was normal and she needs routine screening now."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Annual retinal imaging is due now.** Deferral during the first 5 years is reserved for patients without significant risk factors, whereas she takes tamoxifen."
+          "body": ". Annual retinal imaging is due now.** Concurrent tamoxifen places her outside the low-risk group eligible for deferred screening. The primary tests are optical coherence tomography and wide-pattern fundus autofluorescence."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Her daily dose falls below 5 mg/kg of actual weight. Tamoxifen and initiation at an older age increase retinal risk despite that dose.**\n"
+        "text": "**Tamoxifen increases retinal toxicity risk during hydroxychloroquine treatment. Annual imaging is indicated even during the first 5 years.**\n"
       },
       {
         "options": [
@@ -483339,7 +483339,7 @@
         ]
       },
       {
-        "text": "\nTrap: A five-year delay is tempting after normal initial tests, but tamoxifen places her outside the low-risk group.\n\nReference · Hazzard 8e, Ch. 101, pp. 1614, 1621. Marmor et al., American Academy of Ophthalmology screening recommendations, 2025 revision, PMID 41232611, Dosage, Risk Factors, Clinical Tests and Screening."
+        "text": "\nTrap: Visual fields would help confirm an abnormal image, but she is due for the next screening images first.\n\nReference · Hazzard 8e, ch. 101, pp. 1614 and 1621. Marmor et al., American Academy of Ophthalmology screening recommendations, 2025 revision, PMID 41232611, Dosage, Risk Factors, Clinical Tests and Screening."
       }
     ],
     "content_changed": true
@@ -505908,20 +505908,20 @@
     "id": "mcq-cbdf3ecf7746789d4606de43",
     "sourceIndex": 7207,
     "kind": "practice",
-    "q": "An 81-year-old woman with primary hyperparathyroidism cannot undergo surgery. Cinacalcet normalized calcium, but her hip T-score fell to −2.9. Kidney function and swallowing are normal. Daily calcium intake is 1000 mg and 25-hydroxyvitamin D is 34 ng/mL. Which statement applies to her?",
+    "q": "An 81-year-old woman with primary hyperparathyroidism cannot undergo surgery. Cinacalcet normalized calcium, but her hip T-score fell to −2.9. Kidney function and swallowing are normal. Dietary calcium intake is 1200 mg daily and 25-hydroxyvitamin D is 34 ng/mL. Which change is indicated?",
     "o": [
-      "Vitamin D needs repletion",
-      "Cinacalcet needs escalation",
-      "Alendronate is indicated",
-      "Calcium intake is inadequate"
+      "Give vitamin D repletion",
+      "Increase cinacalcet dose",
+      "Start oral alendronate",
+      "Add a calcium supplement"
     ],
     "c": 2,
     "accepted": [
       2
     ],
     "t": "Hazzard",
-    "explanation": "**Cinacalcet controls serum calcium without improving bone density. Adding alendronate addresses the progressive hip bone loss.**\n\n**A. Vitamin D needs repletion.** Repletion would help below the target of 30 ng/mL, which she already exceeds at 34 ng/mL.\n**B. Cinacalcet needs escalation.** More calcium lowering would address persistent hypercalcemia, whereas her calcium is normal and the drug lacks a bone density benefit.\n**C. Alendronate is indicated.** Combined treatment preserves the calcium response. Alendronate specifically targets the low bone density at her hip.\n**D. Calcium intake is inadequate.** Supplementation helps when dietary intake is insufficient, whereas she already reaches the recommended 1000 mg daily.\n\nTrap: Increasing cinacalcet is tempting as the bone loss progresses, but its calcium effect does not extend to improving bone density.\n\nReference · Hazzard 8e, ch. 97, p. 1539. Fraga et al., Diagnostics 2026, section 9.3.",
-    "ref": "Hazzard 8e, ch. 97, p. 1539. Fraga et al., Diagnostics 2026, section 9.3",
+    "explanation": "**Cinacalcet controls serum calcium without improving bone density. Adding alendronate addresses her progressive bone loss.**\n\n**A. Give vitamin D repletion.** Repletion would help below the target of 30 ng/mL, which she already exceeds at 34 ng/mL.\n**B. Increase cinacalcet dose.** More calcium lowering would address persistent hypercalcemia, whereas her calcium is normal and the drug lacks a bone density benefit.\n**C. Start oral alendronate.** She can continue cinacalcet for calcium control. Alendronate targets her low bone density, now reflected in a hip T-score of −2.9.\n**D. Add a calcium supplement.** Supplementation can fill a dietary shortfall. Her diet already provides 1200 mg daily, the upper end of the usual intake range.\n\nTrap: Increasing cinacalcet is tempting as the bone loss progresses, but its calcium effect does not extend to improving bone density.\n\nReference · Hazzard 8e, ch. 97, pp. 1539–1540. Fraga et al., Diagnostics 2026, section 9.3, Clinical Treatment of Primary Hyperparathyroidism.",
+    "ref": "Hazzard 8e, ch. 97, pp. 1539–1540. Fraga et al., Diagnostics 2026, section 9.3, Clinical Treatment of Primary Hyperparathyroidism",
     "images": [],
     "topic": 71,
     "law": false,
@@ -505929,46 +505929,46 @@
     "chapterTitle": "Aging of the Endocrine System and Non-Thyroid Endocrine Disorders",
     "sourceType": "Hazzard practice",
     "sourceChecked": {
-      "release": "practice-rewrite-38",
+      "release": "practice-rewrite-38-fix",
       "route": "practice-rewrite",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 97",
-      "locator": "Hazzard 8e, ch. 97, p. 1539. Fraga et al., Diagnostics 2026, section 9.3",
+      "locator": "Hazzard 8e, ch. 97, pp. 1539–1540. Fraga et al., Diagnostics 2026, section 9.3, Clinical Treatment of Primary Hyperparathyroidism",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-16T08:32:10+00:00"
+      "changedAt": "2026-12-16T09:22:22+00:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Vitamin D needs repletion.** Repletion would help below the target of 30 ng/mL, which she already exceeds at 34 ng/mL."
+          "body": ". Give vitamin D repletion.** Repletion would help below the target of 30 ng/mL, which she already exceeds at 34 ng/mL."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Cinacalcet needs escalation.** More calcium lowering would address persistent hypercalcemia, whereas her calcium is normal and the drug lacks a bone density benefit."
+          "body": ". Increase cinacalcet dose.** More calcium lowering would address persistent hypercalcemia, whereas her calcium is normal and the drug lacks a bone density benefit."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Alendronate is indicated.** Combined treatment preserves the calcium response. Alendronate specifically targets the low bone density at her hip."
+          "body": ". Start oral alendronate.** She can continue cinacalcet for calcium control. Alendronate targets her low bone density, now reflected in a hip T-score of −2.9."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Calcium intake is inadequate.** Supplementation helps when dietary intake is insufficient, whereas she already reaches the recommended 1000 mg daily."
+          "body": ". Add a calcium supplement.** Supplementation can fill a dietary shortfall. Her diet already provides 1200 mg daily, the upper end of the usual intake range."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Cinacalcet controls serum calcium without improving bone density. Adding alendronate addresses the progressive hip bone loss.**\n"
+        "text": "**Cinacalcet controls serum calcium without improving bone density. Adding alendronate addresses her progressive bone loss.**\n"
       },
       {
         "options": [
@@ -505991,7 +505991,7 @@
         ]
       },
       {
-        "text": "\nTrap: Increasing cinacalcet is tempting as the bone loss progresses, but its calcium effect does not extend to improving bone density.\n\nReference · Hazzard 8e, ch. 97, p. 1539. Fraga et al., Diagnostics 2026, section 9.3."
+        "text": "\nTrap: Increasing cinacalcet is tempting as the bone loss progresses, but its calcium effect does not extend to improving bone density.\n\nReference · Hazzard 8e, ch. 97, pp. 1539–1540. Fraga et al., Diagnostics 2026, section 9.3, Clinical Treatment of Primary Hyperparathyroidism."
       }
     ],
     "content_changed": true
@@ -507084,20 +507084,20 @@
     "id": "mcq-2fb468c34a135e8ff668c304",
     "sourceIndex": 7220,
     "kind": "practice",
-    "q": "A 78-year-old woman with long-standing diabetes develops early satiety after changing oral therapy. Endoscopy is normal. A 4-hour solid-meal scan shows delayed emptying. Which tablet, if confirmed on medication reconciliation, could directly explain the abnormal scan before a diagnosis of autonomic neuropathy?",
+    "q": "A 78-year-old woman with long-standing diabetes has early satiety and vomits recognizable food from the previous evening. Symptoms persist months after semaglutide withdrawal. Endoscopy is normal and a 4-hour solid-meal study confirms delayed transit. Which dietary change best addresses her symptoms?",
     "o": [
-      "Repaglinide",
-      "Sitagliptin",
-      "Empagliflozin",
-      "Semaglutide"
+      "Reduce rapidly absorbed sugars",
+      "Reduce fermentable carbohydrates",
+      "Substitute lactose-free foods",
+      "Use finely blended meals"
     ],
     "c": 3,
     "accepted": [
       3
     ],
     "t": "Hazzard",
-    "explanation": "**Semaglutide slows gastric emptying. A medication effect must be excluded before attributing this finding to diabetic autonomic neuropathy.**\n\n**A. Repaglinide.** It acts around meals by rapidly stimulating pancreatic insulin secretion rather than slowing gastric transit.\n**B. Sitagliptin.** This drug prolongs the action of endogenous incretins rather than directly stimulating the receptor that slows gastric emptying.\n**C. Empagliflozin.** Its glucose-lowering effect depends on urinary glucose loss rather than delaying delivery of food to the intestine.\n**D. Semaglutide.** An oral formulation is available. Its effect on gastric transit could account for the delay that appeared after her treatment change.\n\nTrap: Sitagliptin also acts through incretins, but its target is the enzyme that breaks them down. Oral therapy does not exclude a receptor agonist.\n\nReference · Hazzard 8e, Ch. 99, pp. 1573 and 1577–1580, Table 99-11. American Diabetes Association, Standards of Care 2026, section 12, Gastrointestinal Neuropathies.",
-    "ref": "Hazzard 8e, Ch. 99, pp. 1573 and 1577–1580, Table 99-11. American Diabetes Association, Standards of Care 2026, section 12, Gastrointestinal Neuropathies",
+    "explanation": "**Persistent food retention with early satiety suggests diabetic gastroparesis. The prolonged solid-meal study documents delayed emptying.**\n\n**A. Reduce rapidly absorbed sugars.** Carbohydrate restriction targets dumping syndrome, whereas her solid meal empties slowly.\n**B. Reduce fermentable carbohydrates.** This approach can relieve irritable bowel symptoms. Her dominant problem is retention of food in the stomach.\n**C. Substitute lactose-free foods.** Lactose restriction treats lactase deficiency. The delayed transit here favors impaired gastric motility instead.\n**D. Use finely blended meals.** Smaller food particles can relieve symptoms of gastroparesis. Small frequent meals low in fat and fiber are easier to digest.\n\nTrap: Reducing rapidly absorbed sugars targets rapid delivery of nutrients in dumping syndrome, but the measured delay points in the other direction.\n\nReference · Hazzard 8e, Ch. 99, p. 1573. American Diabetes Association, Standards of Care 2026, section 12, Gastrointestinal Neuropathies and Gastroparesis Management. Harrison 22e, pp. 298, 2463 and 3227.",
+    "ref": "Hazzard 8e, Ch. 99, p. 1573. American Diabetes Association, Standards of Care 2026, section 12, Gastrointestinal Neuropathies and Gastroparesis Management. Harrison 22e, pp. 298, 2463 and 3227",
     "images": [],
     "topic": 22,
     "law": false,
@@ -507105,46 +507105,46 @@
     "chapterTitle": "Diabetes Mellitus",
     "sourceType": "Hazzard practice",
     "sourceChecked": {
-      "release": "practice-rewrite-38",
+      "release": "practice-rewrite-38-fix",
       "route": "practice-rewrite",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 99",
-      "locator": "Hazzard 8e, Ch. 99, pp. 1573 and 1577–1580, Table 99-11. American Diabetes Association, Standards of Care 2026, section 12, Gastrointestinal Neuropathies",
+      "locator": "Hazzard 8e, Ch. 99, p. 1573. American Diabetes Association, Standards of Care 2026, section 12, Gastrointestinal Neuropathies and Gastroparesis Management. Harrison 22e, pp. 298, 2463 and 3227",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-16T08:32:10+00:00"
+      "changedAt": "2026-12-16T09:22:22+00:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Repaglinide.** It acts around meals by rapidly stimulating pancreatic insulin secretion rather than slowing gastric transit."
+          "body": ". Reduce rapidly absorbed sugars.** Carbohydrate restriction targets dumping syndrome, whereas her solid meal empties slowly."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Sitagliptin.** This drug prolongs the action of endogenous incretins rather than directly stimulating the receptor that slows gastric emptying."
+          "body": ". Reduce fermentable carbohydrates.** This approach can relieve irritable bowel symptoms. Her dominant problem is retention of food in the stomach."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Empagliflozin.** Its glucose-lowering effect depends on urinary glucose loss rather than delaying delivery of food to the intestine."
+          "body": ". Substitute lactose-free foods.** Lactose restriction treats lactase deficiency. The delayed transit here favors impaired gastric motility instead."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Semaglutide.** An oral formulation is available. Its effect on gastric transit could account for the delay that appeared after her treatment change."
+          "body": ". Use finely blended meals.** Smaller food particles can relieve symptoms of gastroparesis. Small frequent meals low in fat and fiber are easier to digest."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Semaglutide slows gastric emptying. A medication effect must be excluded before attributing this finding to diabetic autonomic neuropathy.**\n"
+        "text": "**Persistent food retention with early satiety suggests diabetic gastroparesis. The prolonged solid-meal study documents delayed emptying.**\n"
       },
       {
         "options": [
@@ -507167,7 +507167,7 @@
         ]
       },
       {
-        "text": "\nTrap: Sitagliptin also acts through incretins, but its target is the enzyme that breaks them down. Oral therapy does not exclude a receptor agonist.\n\nReference · Hazzard 8e, Ch. 99, pp. 1573 and 1577–1580, Table 99-11. American Diabetes Association, Standards of Care 2026, section 12, Gastrointestinal Neuropathies."
+        "text": "\nTrap: Reducing rapidly absorbed sugars targets rapid delivery of nutrients in dumping syndrome, but the measured delay points in the other direction.\n\nReference · Hazzard 8e, Ch. 99, p. 1573. American Diabetes Association, Standards of Care 2026, section 12, Gastrointestinal Neuropathies and Gastroparesis Management. Harrison 22e, pp. 298, 2463 and 3227."
       }
     ],
     "content_changed": true
@@ -507452,20 +507452,20 @@
     "id": "mcq-21e18b570b5b3542fddef0af",
     "sourceIndex": 7224,
     "kind": "practice",
-    "q": "A 76-year-old man sees a nephrologist for progressive kidney disease. Filtration is 23 mL/min/1.73 m² and validated kidney failure risk is 18% over 2 years and 46% over 5 years. Nutrition, cognition, electrolytes and volume status remain stable. Which assessment applies at this visit?",
+    "q": "Four older clinic patients have stable chronic kidney disease and no uremic symptoms. Estimated filtration is in mL/min per 1.73 m². Which combination of validated 2-year kidney failure risk and filtration supports adding a multidisciplinary team while remaining below the usual triggers for access planning?",
     "o": [
-      "A diagnostic dialysis trial is justified",
-      "Referral for access planning is now due",
-      "Maintenance dialysis is indicated",
-      "He qualifies for multidisciplinary care"
+      "Risk 9%, filtration 26",
+      "Risk 42%, filtration 24",
+      "Risk 19%, filtration 14",
+      "Risk 18%, filtration 23"
     ],
     "c": 3,
     "accepted": [
       3
     ],
     "t": "Hazzard",
-    "explanation": "**A 2-year risk above 10% supports multidisciplinary kidney care. The threshold above 40% for vascular access planning uses the same 2-year horizon.**\n\n**A. A diagnostic dialysis trial is justified.** A trial could help if cognitive decline might represent uremia, whereas his cognition remains stable.\n**B. Referral for access planning is now due.** The 46% risk exceeds 40% over 5 years, whereas the relevant 2-year estimate is 18%.\n**C. Maintenance dialysis is indicated.** Refractory electrolyte or volume disturbances could justify dialysis, but both remain controlled.\n**D. He qualifies for multidisciplinary care.** His 2-year risk of 18% supports coordinated care with a renal dietitian, pharmacist and nurse alongside his nephrologist.\n\nTrap: Access planning is tempting at a risk of 46%, but the 2-year risk is below 40% and filtration remains above the range of 15 to 20 mL/min/1.73 m².\n\nReference · Hazzard 8e, ch. 83, p. 1291. KDIGO 2024 chronic kidney disease guideline, practice points 2.2.2–2.2.3 and 5.4.1–5.4.3, Table 41, PDF pp. 41, 53 and 87.",
-    "ref": "Hazzard 8e, ch. 83, p. 1291. KDIGO 2024 chronic kidney disease guideline, practice points 2.2.2–2.2.3 and 5.4.1–5.4.3, Table 41, PDF pp. 41, 53 and 87",
+    "explanation": "**A 2-year kidney failure risk above 10% supports multidisciplinary care. A risk above 40% supports preparation for kidney replacement.**\n\n**A. Risk 9%, filtration 26.** The 9% estimate falls below the threshold for adding a full multidisciplinary team on the risk estimate itself.\n**B. Risk 42%, filtration 24.** This patient crosses the 40% risk threshold for access planning despite filtration remaining above 20.\n**C. Risk 19%, filtration 14.** This patient's filtration is below 15, so access planning can be considered even with risk below 40%.\n**D. Risk 18%, filtration 23.** The 18% estimate exceeds 10%. Filtration is above the 15 to 20 planning range and the 2-year risk is below 40%.\n\nTrap: A risk of 19% looks suitable, but filtration of 14 independently supports planning for kidney replacement.\n\nReference · Hazzard 8e, Ch. 83, p. 1280. KDIGO Chronic Kidney Disease guideline 2024, practice points 2.2.2–2.2.3 and 5.4.3.",
+    "ref": "Hazzard 8e, Ch. 83, p. 1280. KDIGO Chronic Kidney Disease guideline 2024, practice points 2.2.2–2.2.3 and 5.4.3",
     "images": [],
     "topic": 24,
     "law": false,
@@ -507473,46 +507473,46 @@
     "chapterTitle": "Kidney Diseases",
     "sourceType": "Hazzard practice",
     "sourceChecked": {
-      "release": "practice-rewrite-39",
+      "release": "practice-rewrite-39-fix",
       "route": "practice-rewrite",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 83",
-      "locator": "Hazzard 8e, ch. 83, p. 1291. KDIGO 2024 chronic kidney disease guideline, practice points 2.2.2–2.2.3 and 5.4.1–5.4.3, Table 41, PDF pp. 41, 53 and 87",
+      "locator": "Hazzard 8e, Ch. 83, p. 1280. KDIGO Chronic Kidney Disease guideline 2024, practice points 2.2.2–2.2.3 and 5.4.3",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-16T08:55:41+00:00"
+      "changedAt": "2026-12-16T09:22:22+00:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". A diagnostic dialysis trial is justified.** A trial could help if cognitive decline might represent uremia, whereas his cognition remains stable."
+          "body": ". Risk 9%, filtration 26.** The 9% estimate falls below the threshold for adding a full multidisciplinary team on the risk estimate itself."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Referral for access planning is now due.** The 46% risk exceeds 40% over 5 years, whereas the relevant 2-year estimate is 18%."
+          "body": ". Risk 42%, filtration 24.** This patient crosses the 40% risk threshold for access planning despite filtration remaining above 20."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Maintenance dialysis is indicated.** Refractory electrolyte or volume disturbances could justify dialysis, but both remain controlled."
+          "body": ". Risk 19%, filtration 14.** This patient's filtration is below 15, so access planning can be considered even with risk below 40%."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". He qualifies for multidisciplinary care.** His 2-year risk of 18% supports coordinated care with a renal dietitian, pharmacist and nurse alongside his nephrologist."
+          "body": ". Risk 18%, filtration 23.** The 18% estimate exceeds 10%. Filtration is above the 15 to 20 planning range and the 2-year risk is below 40%."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**A 2-year risk above 10% supports multidisciplinary kidney care. The threshold above 40% for vascular access planning uses the same 2-year horizon.**\n"
+        "text": "**A 2-year kidney failure risk above 10% supports multidisciplinary care. A risk above 40% supports preparation for kidney replacement.**\n"
       },
       {
         "options": [
@@ -507535,7 +507535,7 @@
         ]
       },
       {
-        "text": "\nTrap: Access planning is tempting at a risk of 46%, but the 2-year risk is below 40% and filtration remains above the range of 15 to 20 mL/min/1.73 m².\n\nReference · Hazzard 8e, ch. 83, p. 1291. KDIGO 2024 chronic kidney disease guideline, practice points 2.2.2–2.2.3 and 5.4.1–5.4.3, Table 41, PDF pp. 41, 53 and 87."
+        "text": "\nTrap: A risk of 19% looks suitable, but filtration of 14 independently supports planning for kidney replacement.\n\nReference · Hazzard 8e, Ch. 83, p. 1280. KDIGO Chronic Kidney Disease guideline 2024, practice points 2.2.2–2.2.3 and 5.4.3."
       }
     ],
     "content_changed": true
