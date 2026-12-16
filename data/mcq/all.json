@@ -131498,20 +131498,20 @@
     "id": "mcq-65fd75dea31857c1f1e96098",
     "sourceIndex": 1569,
     "kind": "practice",
-    "q": "An 84-year-old nursing-home resident with parkinsonism and dementia was started on haloperidol for agitation 3 days ago; he also takes oxybutynin for urge incontinence. During a hot week he becomes stiffer and more confused, with a temperature of 40.3°C and hot, dry skin. Which mechanisms best explain his high temperature?",
+    "q": "An 84-year-old nursing home resident with parkinsonism and dementia started haloperidol for agitation 3 days ago and takes oxybutynin for urge incontinence. During a hot week he becomes stiffer and more confused, with a temperature of 40.3 °C and hot, dry skin. What should be done first?",
     "o": [
-      "Serotonin excess and salt loss in sweat",
-      "Thyroid hormone excess and skin heat loss",
-      "Infection with increased evaporative cooling",
-      "Neuroleptic effect and blocked sweating"
+      "Acetaminophen and continued haloperidol",
+      "Oral fluids and a bedside fan",
+      "Cool him and stop both culprit drugs",
+      "Antibiotics and repeat temperature"
     ],
-    "c": 3,
+    "c": 2,
     "accepted": [
-      3
+      2
     ],
     "t": "Hazzard",
-    "explanation": "**Anticholinergic drugs used for urge incontinence contribute to hyperthermia by inhibiting sweating, and neuroleptics carry the risk of hyperthermia in neuroleptic malignant syndrome; aging itself reduces sweating responses.**\n\n**A. Serotonin excess and salt loss in sweat.** His new drug is a neuroleptic, linked to hyperthermia through neuroleptic malignant syndrome, and his dry skin shows sweating is blocked rather than losing salt.\n**B. Thyroid hormone excess and skin heat loss.** Greater skin heat loss would lower his temperature, and his hot, dry skin shows heat is being retained.\n**C. Infection with increased evaporative cooling.** Increased evaporative cooling would lower his temperature, whereas his dry skin shows sweating is blocked.\n**D. Neuroleptic effect and blocked sweating.** Haloperidol is linked to hyperthermia in neuroleptic malignant syndrome, and the antimuscarinic inhibits normal sweating.\n\nTrap: Serotonin excess tempts as a drug cause of fever with stiffness, but his new drug is a neuroleptic, and his dry skin reflects anticholinergic inhibition of sweating.\n\nReference · Hazzard 8e, pp. 584–585, Table 39-5.",
-    "ref": "Hazzard 8e, pp. 584–585, Table 39-5",
+    "explanation": "**Neuroleptics risk hyperthermia through neuroleptic malignant syndrome, and anticholinergic drugs inhibit sweating. With hot, dry skin above 40 °C, rapid cooling and withdrawal of both drugs are needed.**\n\n**A. Acetaminophen and continued haloperidol.** Antipyretics do not correct thermoregulatory failure, and continuing haloperidol leaves a cause of hyperthermia in place.\n**B. Oral fluids and a bedside fan.** Oral hydration may lead to aspiration in a confused patient, and a fan is too slow when speed is essential.\n**C. Cool him and stop both culprit drugs.** Oxybutynin blocks sweating and haloperidol risks neuroleptic malignant syndrome, so both go while he is cooled rapidly.\n**D. Antibiotics and repeat temperature.** Infection should be considered, but cooling cannot wait, because speed is essential in heatstroke.\n\nTrap: Acetaminophen and continued haloperidol treat the fever, but the drug driving the hyperthermia stays and cooling is delayed.\n\nReference · Hazzard 8e, ch. 39, p. 585, Table 39-5.",
+    "ref": "Hazzard 8e, ch. 39, p. 585, Table 39-5",
     "images": [],
     "topic": 76,
     "law": false,
@@ -131519,46 +131519,46 @@
     "chapterTitle": "HOMEOSTASIS",
     "sourceType": "Hazzard practice",
     "sourceChecked": {
-      "release": "v738",
-      "route": "fix78-harden",
-      "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 39",
-      "locator": "pp. 584–585, Table 39-5",
+      "release": "practice-laneC-7",
+      "route": "practice-laneC",
+      "source": "Hazzard 8e",
+      "locator": "ch. 39, p. 585, Table 39-5",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-13T21:56:09+00:00"
+      "changedAt": "2026-12-16T07:09:35+00:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Serotonin excess and salt loss in sweat.** His new drug is a neuroleptic, linked to hyperthermia through neuroleptic malignant syndrome, and his dry skin shows sweating is blocked rather than losing salt."
+          "body": ". Acetaminophen and continued haloperidol.** Antipyretics do not correct thermoregulatory failure, and continuing haloperidol leaves a cause of hyperthermia in place."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Thyroid hormone excess and skin heat loss.** Greater skin heat loss would lower his temperature, and his hot, dry skin shows heat is being retained."
+          "body": ". Oral fluids and a bedside fan.** Oral hydration may lead to aspiration in a confused patient, and a fan is too slow when speed is essential."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Infection with increased evaporative cooling.** Increased evaporative cooling would lower his temperature, whereas his dry skin shows sweating is blocked."
+          "body": ". Cool him and stop both culprit drugs.** Oxybutynin blocks sweating and haloperidol risks neuroleptic malignant syndrome, so both go while he is cooled rapidly."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Neuroleptic effect and blocked sweating.** Haloperidol is linked to hyperthermia in neuroleptic malignant syndrome, and the antimuscarinic inhibits normal sweating."
+          "body": ". Antibiotics and repeat temperature.** Infection should be considered, but cooling cannot wait, because speed is essential in heatstroke."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Anticholinergic drugs used for urge incontinence contribute to hyperthermia by inhibiting sweating, and neuroleptics carry the risk of hyperthermia in neuroleptic malignant syndrome; aging itself reduces sweating responses.**\n"
+        "text": "**Neuroleptics risk hyperthermia through neuroleptic malignant syndrome, and anticholinergic drugs inhibit sweating. With hot, dry skin above 40 °C, rapid cooling and withdrawal of both drugs are needed.**\n"
       },
       {
         "options": [
@@ -131581,7 +131581,7 @@
         ]
       },
       {
-        "text": "\nTrap: Serotonin excess tempts as a drug cause of fever with stiffness, but his new drug is a neuroleptic, and his dry skin reflects anticholinergic inhibition of sweating.\n\nReference · Hazzard 8e, pp. 584–585, Table 39-5."
+        "text": "\nTrap: Acetaminophen and continued haloperidol treat the fever, but the drug driving the hyperthermia stays and cooling is delayed.\n\nReference · Hazzard 8e, ch. 39, p. 585, Table 39-5."
       }
     ],
     "content_changed": true
@@ -582064,6 +582064,1326 @@
     "sourceChecked": {
       "source": "Hazzard 8e",
       "locator": "ch. 80, p. 1231",
+      "outcome": "VERIFIED"
+    }
+  },
+  {
+    "id": "mcq-960a24f11246cdb35d74b295",
+    "sourceIndex": 30122,
+    "kind": "practice",
+    "q": "An 86-year-old woman is found on her kitchen floor on a winter morning, confused but breathing normally. Rectal temperature is 33.6 °C, pulse 58 beats/min and blood pressure 108/64 mm Hg. Which approach to warming her is appropriate?",
+    "o": [
+      "Passive rewarming with insulation",
+      "Electric blankets and hot bottles",
+      "Warm peritoneal dialysis fluid",
+      "Immersion in a warm water bath"
+    ],
+    "c": 0,
+    "accepted": [
+      0
+    ],
+    "t": "Hazzard",
+    "explanation": "**Mild hypothermia of 32 to 35 °C generally needs only passive rewarming with insulation and a warm environment. Active external rewarming can cause vasodilatory shock.**\n\n**A. Passive rewarming with insulation.** At 33.6 °C she is mildly hypothermic, so insulating materials and a warm room generally suffice.\n**B. Electric blankets and hot bottles.** Active external rewarming is generally unnecessary and can precipitate hypovolemic shock through peripheral vasodilatation.\n**C. Warm peritoneal dialysis fluid.** Active core rewarming is for core temperatures under 32 °C, below her reading.\n**D. Immersion in a warm water bath.** Warm water baths are active external rewarming, which risks shock in vulnerable older people.\n\nTrap: Electric blankets and hot bottles feel kind, but active external warming can drop her blood pressure through vasodilatation.\n\nReference · Hazzard 8e, ch. 39, p. 584.",
+    "ref": "Hazzard 8e, ch. 39, p. 584",
+    "images": [],
+    "topic": 76,
+    "law": false,
+    "chapter": "39",
+    "chapterTitle": "Systems Physiology of Aging and Selected Disorders of Homeostasis",
+    "sourceType": "Hazzard practice",
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Passive rewarming with insulation.** At 33.6 °C she is mildly hypothermic, so insulating materials and a warm room generally suffice."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Electric blankets and hot bottles.** Active external rewarming is generally unnecessary and can precipitate hypovolemic shock through peripheral vasodilatation."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Warm peritoneal dialysis fluid.** Active core rewarming is for core temperatures under 32 °C, below her reading."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Immersion in a warm water bath.** Warm water baths are active external rewarming, which risks shock in vulnerable older people."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**Mild hypothermia of 32 to 35 °C generally needs only passive rewarming with insulation and a warm environment. Active external rewarming can cause vasodilatory shock.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Electric blankets and hot bottles feel kind, but active external warming can drop her blood pressure through vasodilatation.\n\nReference · Hazzard 8e, ch. 39, p. 584."
+      }
+    ],
+    "sourceChecked": {
+      "source": "Hazzard 8e",
+      "locator": "ch. 39, p. 584",
+      "outcome": "VERIFIED"
+    }
+  },
+  {
+    "id": "mcq-49791f7ff3bdbfde294c863f",
+    "sourceIndex": 30123,
+    "kind": "practice",
+    "q": "An 88-year-old man found outdoors overnight has a core temperature of 30.4 °C, a pulse of 44 beats/min and slow, shallow breathing. He is intubated and monitored in intensive care. Which rewarming method should be used?",
+    "o": [
+      "Active core rewarming techniques",
+      "Passive rewarming with blankets",
+      "Immersion in a warm water bath",
+      "Heating pads placed on his chest"
+    ],
+    "c": 0,
+    "accepted": [
+      0
+    ],
+    "t": "Hazzard",
+    "explanation": "**Below 32 °C active core rewarming is necessary. Warm peritoneal dialysate is the most practical method in most institutions.**\n\n**A. Active core rewarming techniques.** At 30.4 °C he has severe hypothermia, which requires active core rewarming such as warm peritoneal dialysis.\n**B. Passive rewarming with blankets.** Passive rewarming suits mild hypothermia of 32 to 35 °C, above his core temperature.\n**C. Immersion in a warm water bath.** External warming risks vasodilatory shock and does not provide the core rewarming he needs.\n**D. Heating pads placed on his chest.** Heating pads are active external rewarming, which can cause hypovolemic shock through vasodilatation.\n\nTrap: Passive rewarming with blankets is safe for mild cases, but severe hypothermia below 32 °C needs core rewarming.\n\nReference · Hazzard 8e, ch. 39, p. 584.",
+    "ref": "Hazzard 8e, ch. 39, p. 584",
+    "images": [],
+    "topic": 76,
+    "law": false,
+    "chapter": "39",
+    "chapterTitle": "Systems Physiology of Aging and Selected Disorders of Homeostasis",
+    "sourceType": "Hazzard practice",
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Active core rewarming techniques.** At 30.4 °C he has severe hypothermia, which requires active core rewarming such as warm peritoneal dialysis."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Passive rewarming with blankets.** Passive rewarming suits mild hypothermia of 32 to 35 °C, above his core temperature."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Immersion in a warm water bath.** External warming risks vasodilatory shock and does not provide the core rewarming he needs."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Heating pads placed on his chest.** Heating pads are active external rewarming, which can cause hypovolemic shock through vasodilatation."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**Below 32 °C active core rewarming is necessary. Warm peritoneal dialysate is the most practical method in most institutions.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Passive rewarming with blankets is safe for mild cases, but severe hypothermia below 32 °C needs core rewarming.\n\nReference · Hazzard 8e, ch. 39, p. 584."
+      }
+    ],
+    "sourceChecked": {
+      "source": "Hazzard 8e",
+      "locator": "ch. 39, p. 584",
+      "outcome": "VERIFIED"
+    }
+  },
+  {
+    "id": "mcq-e24d400d602cdbfd19fd7089",
+    "sourceIndex": 30124,
+    "kind": "practice",
+    "q": "A 79-year-old woman with type 2 diabetes is brought in with a core temperature of 29.6 °C and blood glucose of 412 mg/dL. Active core rewarming has begun. When should insulin be given?",
+    "o": [
+      "Immediately as an intravenous bolus",
+      "At double the usual dose now",
+      "After she has warmed a little",
+      "When glucose rises above 500 mg/dL"
+    ],
+    "c": 2,
+    "accepted": [
+      2
+    ],
+    "t": "Hazzard",
+    "explanation": "**Insulin is ineffective below 30 °C and should not be given until some rewarming has occurred. Drugs given during hypothermia can accumulate and act as the body warms.**\n\n**A. Immediately as an intravenous bolus.** An immediate bolus would not work below 30 °C, so it should wait for some rewarming.\n**B. At double the usual dose now.** Escalating doses during hypothermia accumulate and can cause problems as responsiveness returns with warming.\n**C. After she has warmed a little.** At 29.6 °C insulin would be ineffective, so it waits until rewarming has raised her temperature.\n**D. When glucose rises above 500 mg/dL.** The timing depends on a core temperature below 30 °C, not on a higher glucose value.\n\nTrap: Immediately as an intravenous bolus treats the high glucose, but insulin is ineffective below 30 °C.\n\nReference · Hazzard 8e, ch. 39, p. 584.",
+    "ref": "Hazzard 8e, ch. 39, p. 584",
+    "images": [],
+    "topic": 76,
+    "law": false,
+    "chapter": "39",
+    "chapterTitle": "Systems Physiology of Aging and Selected Disorders of Homeostasis",
+    "sourceType": "Hazzard practice",
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Immediately as an intravenous bolus.** An immediate bolus would not work below 30 °C, so it should wait for some rewarming."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". At double the usual dose now.** Escalating doses during hypothermia accumulate and can cause problems as responsiveness returns with warming."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". After she has warmed a little.** At 29.6 °C insulin would be ineffective, so it waits until rewarming has raised her temperature."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". When glucose rises above 500 mg/dL.** The timing depends on a core temperature below 30 °C, not on a higher glucose value."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**Insulin is ineffective below 30 °C and should not be given until some rewarming has occurred. Drugs given during hypothermia can accumulate and act as the body warms.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Immediately as an intravenous bolus treats the high glucose, but insulin is ineffective below 30 °C.\n\nReference · Hazzard 8e, ch. 39, p. 584."
+      }
+    ],
+    "sourceChecked": {
+      "source": "Hazzard 8e",
+      "locator": "ch. 39, p. 584",
+      "outcome": "VERIFIED"
+    }
+  },
+  {
+    "id": "mcq-a90e9ff8c65a59812523266e",
+    "sourceIndex": 30125,
+    "kind": "practice",
+    "q": "An 84-year-old woman with a thyroidectomy scar is admitted with a core temperature of 31.8 °C, bradycardia and lethargy. Thyroid-stimulating hormone is markedly raised, and myxedema is diagnosed. Thyroid hormone is to be started. What should accompany it?",
+    "o": [
+      "Potassium in the fluids",
+      "Rapid external warming",
+      "Prompt central venous line",
+      "Corticosteroid cover"
+    ],
+    "c": 3,
+    "accepted": [
+      3
+    ],
+    "t": "Hazzard",
+    "explanation": "**Hypothermia may reflect severe hypothyroidism, so thyroid-stimulating hormone is measured. When thyroid hormone is given, corticosteroids may be needed to avoid inducing adrenal insufficiency.**\n\n**A. Potassium in the fluids.** Intravenous fluids for hypothermia are given without potassium.\n**B. Rapid external warming.** At 31.8 °C she needs core rather than external warming, which risks vasodilatory shock.\n**C. Prompt central venous line.** Central lines should be avoided because of cardiac irritability in hypothermia.\n**D. Corticosteroid cover.** Corticosteroids given with thyroid hormone avoid inducing adrenal insufficiency.\n\nTrap: Prompt central venous line seems standard in intensive care, but the cold heart is irritable and central lines should be avoided.\n\nReference · Hazzard 8e, ch. 39, pp. 583–584.",
+    "ref": "Hazzard 8e, ch. 39, pp. 583–584",
+    "images": [],
+    "topic": 76,
+    "law": false,
+    "chapter": "39",
+    "chapterTitle": "Systems Physiology of Aging and Selected Disorders of Homeostasis",
+    "sourceType": "Hazzard practice",
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Potassium in the fluids.** Intravenous fluids for hypothermia are given without potassium."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Rapid external warming.** At 31.8 °C she needs core rather than external warming, which risks vasodilatory shock."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Prompt central venous line.** Central lines should be avoided because of cardiac irritability in hypothermia."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Corticosteroid cover.** Corticosteroids given with thyroid hormone avoid inducing adrenal insufficiency."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**Hypothermia may reflect severe hypothyroidism, so thyroid-stimulating hormone is measured. When thyroid hormone is given, corticosteroids may be needed to avoid inducing adrenal insufficiency.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Prompt central venous line seems standard in intensive care, but the cold heart is irritable and central lines should be avoided.\n\nReference · Hazzard 8e, ch. 39, pp. 583–584."
+      }
+    ],
+    "sourceChecked": {
+      "source": "Hazzard 8e",
+      "locator": "ch. 39, pp. 583–584",
+      "outcome": "VERIFIED"
+    }
+  },
+  {
+    "id": "mcq-a46b7198aaa53d0c7f0db0c5",
+    "sourceIndex": 30126,
+    "kind": "practice",
+    "q": "An 87-year-old nursing home resident is found drowsy with a core temperature of 33.2 °C. Cultures have been drawn and the white cell count is normal. She has no cough or urinary symptoms. What should be done about infection?",
+    "o": [
+      "Wait for culture results first",
+      "Treat if fever later develops",
+      "Give antibiotics after full rewarming",
+      "Start broad-spectrum antibiotics now"
+    ],
+    "c": 3,
+    "accepted": [
+      3
+    ],
+    "t": "Hazzard",
+    "explanation": "**Infection should be strongly suspected in hypothermic older adults, and broad-spectrum antibiotics are given without waiting for cultures.**\n\n**A. Wait for culture results first.** Waiting for cultures delays treatment, whereas antibiotics should be started empirically in hypothermic older adults.\n**B. Treat if fever later develops.** Fever is often absent, and hypothermia itself can be the presentation of severe sepsis.\n**C. Give antibiotics after full rewarming.** Treatment of contributing infection is part of supportive care from the start, not after rewarming.\n**D. Start broad-spectrum antibiotics now.** Sepsis is a reversible cause of hypothermia, and empiric antibiotics should not wait for confirmatory cultures.\n\nTrap: Wait for culture results first is usual practice, but hypothermic older adults need antibiotics without waiting.\n\nReference · Hazzard 8e, ch. 39, pp. 583–584.",
+    "ref": "Hazzard 8e, ch. 39, pp. 583–584",
+    "images": [],
+    "topic": 76,
+    "law": false,
+    "chapter": "39",
+    "chapterTitle": "Systems Physiology of Aging and Selected Disorders of Homeostasis",
+    "sourceType": "Hazzard practice",
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Wait for culture results first.** Waiting for cultures delays treatment, whereas antibiotics should be started empirically in hypothermic older adults."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Treat if fever later develops.** Fever is often absent, and hypothermia itself can be the presentation of severe sepsis."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Give antibiotics after full rewarming.** Treatment of contributing infection is part of supportive care from the start, not after rewarming."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Start broad-spectrum antibiotics now.** Sepsis is a reversible cause of hypothermia, and empiric antibiotics should not wait for confirmatory cultures."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**Infection should be strongly suspected in hypothermic older adults, and broad-spectrum antibiotics are given without waiting for cultures.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Wait for culture results first is usual practice, but hypothermic older adults need antibiotics without waiting.\n\nReference · Hazzard 8e, ch. 39, pp. 583–584."
+      }
+    ],
+    "sourceChecked": {
+      "source": "Hazzard 8e",
+      "locator": "ch. 39, pp. 583–584",
+      "outcome": "VERIFIED"
+    }
+  },
+  {
+    "id": "mcq-4e5a4f8820422efa8a780dc8",
+    "sourceIndex": 30127,
+    "kind": "practice",
+    "q": "An 85-year-old man with severe hypothermia has a slow but palpable pulse and spontaneous breathing. The resident asks about procedures while he is rewarmed. Which statement applies to his care?",
+    "o": [
+      "No compressions while the heart beats",
+      "A central line should be placed early",
+      "A pacemaker should be placed for bradycardia",
+      "Cardiac monitoring can wait until he is warm"
+    ],
+    "c": 0,
+    "accepted": [
+      0
+    ],
+    "t": "Hazzard",
+    "explanation": "**Chest compressions and pacemaker placement are avoided while a heartbeat is detectable and breathing is spontaneous. Central lines are avoided because of cardiac irritability.**\n\n**A. No compressions while the heart beats.** With a detectable heartbeat and spontaneous breathing, chest compression should be avoided because minor stimuli can trigger dysrhythmias.\n**B. A central line should be placed early.** Central lines should be avoided, given the cardiac irritability of hypothermic patients.\n**C. A pacemaker should be placed for bradycardia.** Pacemaker placement should be avoided while a heartbeat is detectable, even if it is slow.\n**D. Cardiac monitoring can wait until he is warm.** Early cardiac monitoring is essential because even minor stimuli can trigger dysrhythmias.\n\nTrap: A pacemaker should be placed for bradycardia sounds logical, but procedures are avoided while a heartbeat is detectable.\n\nReference · Hazzard 8e, ch. 39, pp. 583–584.",
+    "ref": "Hazzard 8e, ch. 39, pp. 583–584",
+    "images": [],
+    "topic": 76,
+    "law": false,
+    "chapter": "39",
+    "chapterTitle": "Systems Physiology of Aging and Selected Disorders of Homeostasis",
+    "sourceType": "Hazzard practice",
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". No compressions while the heart beats.** With a detectable heartbeat and spontaneous breathing, chest compression should be avoided because minor stimuli can trigger dysrhythmias."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". A central line should be placed early.** Central lines should be avoided, given the cardiac irritability of hypothermic patients."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". A pacemaker should be placed for bradycardia.** Pacemaker placement should be avoided while a heartbeat is detectable, even if it is slow."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Cardiac monitoring can wait until he is warm.** Early cardiac monitoring is essential because even minor stimuli can trigger dysrhythmias."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**Chest compressions and pacemaker placement are avoided while a heartbeat is detectable and breathing is spontaneous. Central lines are avoided because of cardiac irritability.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: A pacemaker should be placed for bradycardia sounds logical, but procedures are avoided while a heartbeat is detectable.\n\nReference · Hazzard 8e, ch. 39, pp. 583–584."
+      }
+    ],
+    "sourceChecked": {
+      "source": "Hazzard 8e",
+      "locator": "ch. 39, pp. 583–584",
+      "outcome": "VERIFIED"
+    }
+  },
+  {
+    "id": "mcq-572d3f44128b205b38a74418",
+    "sourceIndex": 30128,
+    "kind": "practice",
+    "q": "An 89-year-old nursing home resident in an air-conditioned room has become slow, confused and apathetic over 2 days. An oral digital thermometer reads low. She does not shiver or complain of cold. What should be done next?",
+    "o": [
+      "Treat as delirium from infection",
+      "Repeat the oral reading in an hour",
+      "Start an antipsychotic for her confusion",
+      "Measure core temperature with a probe"
+    ],
+    "c": 3,
+    "accepted": [
+      3
+    ],
+    "t": "Hazzard",
+    "explanation": "**Hypothermia may present subtly without shivering, so a thermometer able to record very low temperatures is essential. Hypothermia is a core temperature below 35 °C on tympanic, rectal or esophageal probes.**\n\n**A. Treat as delirium from infection.** Confusion and apathy are features of early hypothermia, which must be confirmed before attributing them to delirium.\n**B. Repeat the oral reading in an hour.** A standard oral thermometer may not record very low temperatures, so repeating it adds little.\n**C. Start an antipsychotic for her confusion.** Neuroleptics and phenothiazines are among drugs that contribute to hypothermia and would worsen her state.\n**D. Measure core temperature with a probe.** A rectal, tympanic or esophageal probe that records low values is needed to confirm hypothermia.\n\nTrap: Repeat the oral reading in an hour delays diagnosis, because a thermometer capable of recording very low temperatures is essential.\n\nReference · Hazzard 8e, ch. 39, pp. 582–583.",
+    "ref": "Hazzard 8e, ch. 39, pp. 582–583",
+    "images": [],
+    "topic": 76,
+    "law": false,
+    "chapter": "39",
+    "chapterTitle": "Systems Physiology of Aging and Selected Disorders of Homeostasis",
+    "sourceType": "Hazzard practice",
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Treat as delirium from infection.** Confusion and apathy are features of early hypothermia, which must be confirmed before attributing them to delirium."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Repeat the oral reading in an hour.** A standard oral thermometer may not record very low temperatures, so repeating it adds little."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Start an antipsychotic for her confusion.** Neuroleptics and phenothiazines are among drugs that contribute to hypothermia and would worsen her state."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Measure core temperature with a probe.** A rectal, tympanic or esophageal probe that records low values is needed to confirm hypothermia."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**Hypothermia may present subtly without shivering, so a thermometer able to record very low temperatures is essential. Hypothermia is a core temperature below 35 °C on tympanic, rectal or esophageal probes.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Repeat the oral reading in an hour delays diagnosis, because a thermometer capable of recording very low temperatures is essential.\n\nReference · Hazzard 8e, ch. 39, pp. 582–583."
+      }
+    ],
+    "sourceChecked": {
+      "source": "Hazzard 8e",
+      "locator": "ch. 39, pp. 582–583",
+      "outcome": "VERIFIED"
+    }
+  },
+  {
+    "id": "mcq-92fbf8740162017115965f1c",
+    "sourceIndex": 30129,
+    "kind": "practice",
+    "q": "An 83-year-old man is brought in with a core temperature of 31.5 °C. His electrocardiogram shows bradycardia, a long QT interval and a small positive notch after each ventricular complex (QRS). Which finding is most specific for hypothermia?",
+    "o": [
+      "Sinus bradycardia",
+      "The prolonged QT interval",
+      "The J (Osborne) wave",
+      "A prolonged PR interval"
+    ],
+    "c": 2,
+    "accepted": [
+      2
+    ],
+    "t": "Hazzard",
+    "explanation": "**Abnormal J (Osborne) waves after each ventricular complex are relatively specific to hypothermia and disappear with rewarming. Bradycardia and prolonged intervals are nonspecific.**\n\n**A. Sinus bradycardia.** Bradycardia occurs in hypothermia but is a nonspecific change seen in many conditions.\n**B. The prolonged QT interval.** A prolonged QT segment is a nonspecific change of hypothermia, unlike the J wave.\n**C. The J (Osborne) wave.** The J wave following each ventricular complex is the specific change of hypothermia.\n**D. A prolonged PR interval.** PR prolongation also appears among nonspecific changes, unlike the J wave.\n\nTrap: The prolonged QT interval is striking on the tracing, but it is nonspecific, unlike the J wave.\n\nReference · Hazzard 8e, ch. 39, p. 583, Table 39-4.",
+    "ref": "Hazzard 8e, ch. 39, p. 583, Table 39-4",
+    "images": [],
+    "topic": 76,
+    "law": false,
+    "chapter": "39",
+    "chapterTitle": "Systems Physiology of Aging and Selected Disorders of Homeostasis",
+    "sourceType": "Hazzard practice",
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Sinus bradycardia.** Bradycardia occurs in hypothermia but is a nonspecific change seen in many conditions."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". The prolonged QT interval.** A prolonged QT segment is a nonspecific change of hypothermia, unlike the J wave."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". The J (Osborne) wave.** The J wave following each ventricular complex is the specific change of hypothermia."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". A prolonged PR interval.** PR prolongation also appears among nonspecific changes, unlike the J wave."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**Abnormal J (Osborne) waves after each ventricular complex are relatively specific to hypothermia and disappear with rewarming. Bradycardia and prolonged intervals are nonspecific.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: The prolonged QT interval is striking on the tracing, but it is nonspecific, unlike the J wave.\n\nReference · Hazzard 8e, ch. 39, p. 583, Table 39-4."
+      }
+    ],
+    "sourceChecked": {
+      "source": "Hazzard 8e",
+      "locator": "ch. 39, p. 583, Table 39-4",
+      "outcome": "VERIFIED"
+    }
+  },
+  {
+    "id": "mcq-5325db78de9e1a87bab36580",
+    "sourceIndex": 30130,
+    "kind": "practice",
+    "q": "A 90-year-old woman in long-term care has had two episodes of core temperature near 34.5 °C this winter. She takes chlorpromazine for agitation, lorazepam at night and a nightly whisky. Thyroid function and glucose are normal. What is the most useful step?",
+    "o": [
+      "Add thyroid hormone empirically",
+      "Withdraw her sedating drugs and alcohol",
+      "Increase her daily caloric intake alone",
+      "Raise the room temperature at night"
+    ],
+    "c": 1,
+    "accepted": [
+      1
+    ],
+    "t": "Hazzard",
+    "explanation": "**Phenothiazines, benzodiazepines and alcohol are potentially reversible contributors to hypothermia in older people. Reversible factors need to be addressed, not only the cold.**\n\n**A. Add thyroid hormone empirically.** Hypothyroidism is a reversible contributor, but her normal thyroid function rules it out here.\n**B. Withdraw her sedating drugs and alcohol.** Chlorpromazine, lorazepam and alcohol each appear among the medications that contribute to hypothermia.\n**C. Increase her daily caloric intake alone.** Malnutrition contributes to hypothermia, but her sedating drugs and alcohol are the clearer culprits.\n**D. Raise the room temperature at night.** Low ambient temperature matters, but warming the room leaves the drug causes in place.\n\nTrap: Raise the room temperature at night helps, but the sedating drugs that blunt thermoregulation remain.\n\nReference · Hazzard 8e, ch. 39, pp. 582–583, Table 39-2.",
+    "ref": "Hazzard 8e, ch. 39, pp. 582–583, Table 39-2",
+    "images": [],
+    "topic": 76,
+    "law": false,
+    "chapter": "39",
+    "chapterTitle": "Systems Physiology of Aging and Selected Disorders of Homeostasis",
+    "sourceType": "Hazzard practice",
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Add thyroid hormone empirically.** Hypothyroidism is a reversible contributor, but her normal thyroid function rules it out here."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Withdraw her sedating drugs and alcohol.** Chlorpromazine, lorazepam and alcohol each appear among the medications that contribute to hypothermia."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Increase her daily caloric intake alone.** Malnutrition contributes to hypothermia, but her sedating drugs and alcohol are the clearer culprits."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Raise the room temperature at night.** Low ambient temperature matters, but warming the room leaves the drug causes in place."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**Phenothiazines, benzodiazepines and alcohol are potentially reversible contributors to hypothermia in older people. Reversible factors need to be addressed, not only the cold.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Raise the room temperature at night helps, but the sedating drugs that blunt thermoregulation remain.\n\nReference · Hazzard 8e, ch. 39, pp. 582–583, Table 39-2."
+      }
+    ],
+    "sourceChecked": {
+      "source": "Hazzard 8e",
+      "locator": "ch. 39, pp. 582–583, Table 39-2",
+      "outcome": "VERIFIED"
+    }
+  },
+  {
+    "id": "mcq-a41a713864db9ab3ceeebb62",
+    "sourceIndex": 30131,
+    "kind": "practice",
+    "q": "During a heat wave, an 84-year-old man living alone is found confused, with hot, dry skin and a core temperature of 40.8 °C. He vomited once. Which immediate management is most appropriate?",
+    "o": [
+      "Acetaminophen and close observation",
+      "Oral rehydration with cold drinks",
+      "Rapid cooling with intravenous fluids",
+      "Broad-spectrum antibiotics before cooling"
+    ],
+    "c": 2,
+    "accepted": [
+      2
+    ],
+    "t": "Hazzard",
+    "explanation": "**Heatstroke is a core temperature above 40 °C with hot, dry skin and central nervous system change, and it needs rapid cooling. Cool intravenous fluids are preferred because oral hydration may lead to aspiration.**\n\n**A. Acetaminophen and close observation.** Antipyretics act on a reset thermostat, whereas heatstroke is thermoregulatory failure that needs rapid cooling.\n**B. Oral rehydration with cold drinks.** Oral hydration may lead to aspiration, so cool intravenous fluids are preferred.\n**C. Rapid cooling with intravenous fluids.** Cooling the skin with cold water or ice packs and giving cool intravenous fluids addresses thermoregulatory failure quickly.\n**D. Broad-spectrum antibiotics before cooling.** Speed of cooling is essential, so it should not wait for other treatment.\n\nTrap: Acetaminophen and close observation treat fever, but heatstroke is a failure of thermoregulation rather than a reset set point.\n\nReference · Hazzard 8e, ch. 39, p. 585.",
+    "ref": "Hazzard 8e, ch. 39, p. 585",
+    "images": [],
+    "topic": 76,
+    "law": false,
+    "chapter": "39",
+    "chapterTitle": "Systems Physiology of Aging and Selected Disorders of Homeostasis",
+    "sourceType": "Hazzard practice",
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Acetaminophen and close observation.** Antipyretics act on a reset thermostat, whereas heatstroke is thermoregulatory failure that needs rapid cooling."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Oral rehydration with cold drinks.** Oral hydration may lead to aspiration, so cool intravenous fluids are preferred."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Rapid cooling with intravenous fluids.** Cooling the skin with cold water or ice packs and giving cool intravenous fluids addresses thermoregulatory failure quickly."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Broad-spectrum antibiotics before cooling.** Speed of cooling is essential, so it should not wait for other treatment."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**Heatstroke is a core temperature above 40 °C with hot, dry skin and central nervous system change, and it needs rapid cooling. Cool intravenous fluids are preferred because oral hydration may lead to aspiration.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Acetaminophen and close observation treat fever, but heatstroke is a failure of thermoregulation rather than a reset set point.\n\nReference · Hazzard 8e, ch. 39, p. 585."
+      }
+    ],
+    "sourceChecked": {
+      "source": "Hazzard 8e",
+      "locator": "ch. 39, p. 585",
+      "outcome": "VERIFIED"
+    }
+  },
+  {
+    "id": "mcq-8e2c7062a1faccda916a2639",
+    "sourceIndex": 30132,
+    "kind": "practice",
+    "q": "A 72-year-old woman with controlled hypertension walks 5 km briskly every day and asks whether she is as vulnerable as her sedentary 70-year-old neighbor during summer heat waves. Which statement applies?",
+    "o": [
+      "Age alone sets both women's risk",
+      "Sweating starts earlier in older adults",
+      "Older skin sheds heat more readily",
+      "Her fitness improves her heat responses"
+    ],
+    "c": 3,
+    "accepted": [
+      3
+    ],
+    "t": "Hazzard",
+    "explanation": "**Fitness predicts sweating and skin blood flow during heat better than age. Physical activity moves older adults' heat responses toward those of the young.**\n\n**A. Age alone sets both women's risk.** Maximum oxygen uptake predicts sweat rate better than chronological age, so their risks differ.\n**B. Sweating starts earlier in older adults.** Older adults need higher core temperatures before sweating begins.\n**C. Older skin sheds heat more readily.** Older adults shunt blood to the skin less effectively because of lower cardiac output and weaker vasodilatation.\n**D. Her fitness improves her heat responses.** With increased physical activity, older adults improve their physiologic responses to heat challenge.\n\nTrap: Age alone sets both women's risk sounds fair, but fitness predicts heat responses better than chronological age.\n\nReference · Hazzard 8e, ch. 39, p. 584.",
+    "ref": "Hazzard 8e, ch. 39, p. 584",
+    "images": [],
+    "topic": 76,
+    "law": false,
+    "chapter": "39",
+    "chapterTitle": "Systems Physiology of Aging and Selected Disorders of Homeostasis",
+    "sourceType": "Hazzard practice",
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Age alone sets both women's risk.** Maximum oxygen uptake predicts sweat rate better than chronological age, so their risks differ."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Sweating starts earlier in older adults.** Older adults need higher core temperatures before sweating begins."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Older skin sheds heat more readily.** Older adults shunt blood to the skin less effectively because of lower cardiac output and weaker vasodilatation."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Her fitness improves her heat responses.** With increased physical activity, older adults improve their physiologic responses to heat challenge."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**Fitness predicts sweating and skin blood flow during heat better than age. Physical activity moves older adults' heat responses toward those of the young.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Age alone sets both women's risk sounds fair, but fitness predicts heat responses better than chronological age.\n\nReference · Hazzard 8e, ch. 39, p. 584."
+      }
+    ],
+    "sourceChecked": {
+      "source": "Hazzard 8e",
+      "locator": "ch. 39, p. 584",
+      "outcome": "VERIFIED"
+    }
+  },
+  {
+    "id": "mcq-87cb40a668e54a5b381be3d5",
+    "sourceIndex": 30133,
+    "kind": "practice",
+    "q": "An 88-year-old nursing home resident with mild dementia drinks little and says she is never thirsty. During a febrile illness her sodium rose to 151 mmol/L. Which preventive measure should follow her recovery?",
+    "o": [
+      "Fluids whenever she asks for them",
+      "A scheduled fluid intake plan",
+      "Salt tablets with each meal",
+      "A nightly diuretic dose"
+    ],
+    "c": 1,
+    "accepted": [
+      1
+    ],
+    "t": "Hazzard",
+    "explanation": "**Aging blunts thirst even in significant dehydration, so intake cannot rely on her request. Older adults also concentrate urine more slowly when deprived of water and salt.**\n\n**A. Fluids whenever she asks for them.** Waiting for requests relies on thirst, which aging impairs even in significant dehydration.\n**B. A scheduled fluid intake plan.** Because thirst is reduced even when dehydrated, scheduled intake protects her from repeated hypernatremia.\n**C. Salt tablets with each meal.** Salt loading worsens hypernatremia, and the aged kidney handles a sodium load poorly.\n**D. A nightly diuretic dose.** Diuretics can lead to hypovolemia, which would add to her risk of dehydration.\n\nTrap: Fluids whenever she asks for them respects her autonomy, but her thirst response is blunted.\n\nReference · Hazzard 8e, ch. 39, pp. 585–586.",
+    "ref": "Hazzard 8e, ch. 39, pp. 585–586",
+    "images": [],
+    "topic": 76,
+    "law": false,
+    "chapter": "39",
+    "chapterTitle": "Systems Physiology of Aging and Selected Disorders of Homeostasis",
+    "sourceType": "Hazzard practice",
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Fluids whenever she asks for them.** Waiting for requests relies on thirst, which aging impairs even in significant dehydration."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". A scheduled fluid intake plan.** Because thirst is reduced even when dehydrated, scheduled intake protects her from repeated hypernatremia."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Salt tablets with each meal.** Salt loading worsens hypernatremia, and the aged kidney handles a sodium load poorly."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". A nightly diuretic dose.** Diuretics can lead to hypovolemia, which would add to her risk of dehydration."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**Aging blunts thirst even in significant dehydration, so intake cannot rely on her request. Older adults also concentrate urine more slowly when deprived of water and salt.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Fluids whenever she asks for them respects her autonomy, but her thirst response is blunted.\n\nReference · Hazzard 8e, ch. 39, pp. 585–586."
+      }
+    ],
+    "sourceChecked": {
+      "source": "Hazzard 8e",
+      "locator": "ch. 39, pp. 585–586",
+      "outcome": "VERIFIED"
+    }
+  },
+  {
+    "id": "mcq-94c20d134cf01e6021ba2c2c",
+    "sourceIndex": 30134,
+    "kind": "practice",
+    "q": "A 90-year-old woman and her 60-year-old daughter both lose 1.5 L of water during a hot day out. The mother becomes confused while the daughter feels well. Which statement explains the difference?",
+    "o": [
+      "Her kidneys concentrate urine more quickly",
+      "Less body water, so osmolality rises more",
+      "Her thirst response is stronger",
+      "Her body water fraction is higher"
+    ],
+    "c": 1,
+    "accepted": [
+      1
+    ],
+    "t": "Hazzard",
+    "explanation": "**With aging, total body water and plasma volume fall, so an equal water loss causes a greater rise in osmolality. Thirst perception is also impaired.**\n\n**A. Her kidneys concentrate urine more quickly.** The aged kidney takes longer to concentrate urine in response to deficits.\n**B. Less body water, so osmolality rises more.** Declining fluid compartments with age mean the same water loss produces a larger rise in osmolality.\n**C. Her thirst response is stronger.** Aging impairs thirst perception, even in significant dehydration.\n**D. Her body water fraction is higher.** Body fat rises and total body water falls with aging, the reverse of this statement.\n\nTrap: Her kidneys concentrate urine more quickly sounds protective, but the aged kidney concentrates more slowly.\n\nReference · Hazzard 8e, ch. 39, p. 586.",
+    "ref": "Hazzard 8e, ch. 39, p. 586",
+    "images": [],
+    "topic": 76,
+    "law": false,
+    "chapter": "39",
+    "chapterTitle": "Systems Physiology of Aging and Selected Disorders of Homeostasis",
+    "sourceType": "Hazzard practice",
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Her kidneys concentrate urine more quickly.** The aged kidney takes longer to concentrate urine in response to deficits."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Less body water, so osmolality rises more.** Declining fluid compartments with age mean the same water loss produces a larger rise in osmolality."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Her thirst response is stronger.** Aging impairs thirst perception, even in significant dehydration."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Her body water fraction is higher.** Body fat rises and total body water falls with aging, the reverse of this statement."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**With aging, total body water and plasma volume fall, so an equal water loss causes a greater rise in osmolality. Thirst perception is also impaired.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Her kidneys concentrate urine more quickly sounds protective, but the aged kidney concentrates more slowly.\n\nReference · Hazzard 8e, ch. 39, p. 586."
+      }
+    ],
+    "sourceChecked": {
+      "source": "Hazzard 8e",
+      "locator": "ch. 39, p. 586",
+      "outcome": "VERIFIED"
+    }
+  },
+  {
+    "id": "mcq-1f34f9ed1241e5a03fc48961",
+    "sourceIndex": 30135,
+    "kind": "practice",
+    "q": "An 87-year-old woman who lives independently develops delirium, a fall and 3 weeks of disability after a simple urinary infection that her 65-year-old neighbor shook off in 2 days. Which concept best describes her response?",
+    "o": [
+      "Accumulated allostatic load",
+      "Narrowed homeostatic capacity",
+      "Loss of structural complexity",
+      "More heterogeneity in old age"
+    ],
+    "c": 1,
+    "accepted": [
+      1
+    ],
+    "t": "Hazzard",
+    "explanation": "**Homeostenosis is a narrowing of the capacity to maintain homeostasis, so stressors that normally pose no difficulty overwhelm the aged system.**\n\n**A. Accumulated allostatic load.** Allostatic load describes wear and tear from repeated or chronic stress that resets the homeostatic set point.\n**B. Narrowed homeostatic capacity.** A minor infection overwhelmed her narrowed homeostatic capacity and left delayed recovery with new disability.\n**C. Loss of structural complexity.** Loss of complexity refers to structural declines such as simpler dendritic arborization and bone architecture.\n**D. More heterogeneity in old age.** Heterogeneity describes increased variability among older people rather than one person's response to a stressor.\n\nTrap: Accumulated allostatic load is also about stress, but it describes wear from repeated stressors rather than narrowed capacity to handle one.\n\nReference · Hazzard 8e, ch. 39, pp. 576 and 578.",
+    "ref": "Hazzard 8e, ch. 39, pp. 576 and 578",
+    "images": [],
+    "topic": 76,
+    "law": false,
+    "chapter": "39",
+    "chapterTitle": "Systems Physiology of Aging and Selected Disorders of Homeostasis",
+    "sourceType": "Hazzard practice",
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Accumulated allostatic load.** Allostatic load describes wear and tear from repeated or chronic stress that resets the homeostatic set point."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Narrowed homeostatic capacity.** A minor infection overwhelmed her narrowed homeostatic capacity and left delayed recovery with new disability."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Loss of structural complexity.** Loss of complexity refers to structural declines such as simpler dendritic arborization and bone architecture."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". More heterogeneity in old age.** Heterogeneity describes increased variability among older people rather than one person's response to a stressor."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**Homeostenosis is a narrowing of the capacity to maintain homeostasis, so stressors that normally pose no difficulty overwhelm the aged system.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Accumulated allostatic load is also about stress, but it describes wear from repeated stressors rather than narrowed capacity to handle one.\n\nReference · Hazzard 8e, ch. 39, pp. 576 and 578."
+      }
+    ],
+    "sourceChecked": {
+      "source": "Hazzard 8e",
+      "locator": "ch. 39, pp. 576 and 578",
+      "outcome": "VERIFIED"
+    }
+  },
+  {
+    "id": "mcq-a9cda898d16a368816b2aa02",
+    "sourceIndex": 30136,
+    "kind": "practice",
+    "q": "A 91-year-old man with orthostatic hypotension and low body weight became hypothermic in a heated apartment after a night on the floor. His son doubts this is possible indoors. Which statement explains his vulnerability?",
+    "o": [
+      "Cold defenses such as shivering fail",
+      "His basal temperature runs lower with age",
+      "Older adults sense cold more acutely",
+      "Low body fat speeds his heat generation"
+    ],
+    "c": 0,
+    "accepted": [
+      0
+    ],
+    "t": "Hazzard",
+    "explanation": "**Basal temperature is unchanged with aging, but sensing and responding to cold decline. Older adults may become hypothermic even without exposure to extremely cold temperatures.**\n\n**A. Cold defenses such as shivering fail.** Declines in shivering intensity, thermogenesis and vasoconstriction reduce his defense against cold.\n**B. His basal temperature runs lower with age.** Basal body temperature does not change with aging, so a low set point does not explain it.\n**C. Older adults sense cold more acutely.** Older adults have a decreased sensation of cold, which delays protective behavior.\n**D. Low body fat speeds his heat generation.** Low fat mass provides less insulation against heat loss, adding to his risk.\n\nTrap: His basal temperature runs lower with age is a common belief, but basal temperature is unchanged and the defenses against cold are what fail.\n\nReference · Hazzard 8e, ch. 39, pp. 582–583.",
+    "ref": "Hazzard 8e, ch. 39, pp. 582–583",
+    "images": [],
+    "topic": 76,
+    "law": false,
+    "chapter": "39",
+    "chapterTitle": "Systems Physiology of Aging and Selected Disorders of Homeostasis",
+    "sourceType": "Hazzard practice",
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Cold defenses such as shivering fail.** Declines in shivering intensity, thermogenesis and vasoconstriction reduce his defense against cold."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". His basal temperature runs lower with age.** Basal body temperature does not change with aging, so a low set point does not explain it."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Older adults sense cold more acutely.** Older adults have a decreased sensation of cold, which delays protective behavior."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Low body fat speeds his heat generation.** Low fat mass provides less insulation against heat loss, adding to his risk."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**Basal temperature is unchanged with aging, but sensing and responding to cold decline. Older adults may become hypothermic even without exposure to extremely cold temperatures.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: His basal temperature runs lower with age is a common belief, but basal temperature is unchanged and the defenses against cold are what fail.\n\nReference · Hazzard 8e, ch. 39, pp. 582–583."
+      }
+    ],
+    "sourceChecked": {
+      "source": "Hazzard 8e",
+      "locator": "ch. 39, pp. 582–583",
       "outcome": "VERIFIED"
     }
   }
