@@ -264,7 +264,7 @@ window.HazzardPracticeDirectory = (() => {
   }
   // The one topic membership for the directory, chapter Questions and timed tests. Questions filed to a
   // Harrison chapter also sit under their topic tags, the names Weak spots ranks (data/mcq/topics.json),
-  // so every question in the pool belongs to at least one topic.
+  // so every question in the pool belongs to at least one topic. A tag whose questions are all retired is no topic.
   const harrisonFiled=q=>/^ima-harrison-/.test(String(q.chapter));
   function chapterMembership(context){
     const map=new Map(Object.entries(context.evidence.currentChapters||{}).map(([id,ids])=>[id,new Set(ids)]));
@@ -275,7 +275,7 @@ window.HazzardPracticeDirectory = (() => {
       if(chapter!=null)map.get(String(chapter))?.add(q.id);
     }
     for(const q of context.catalog){
-      if(!harrisonFiled(q))continue;
+      if(!harrisonFiled(q)||q.retired||HazzardMCQ.retired(q.id))continue;
       for(const tag of HazzardMCQ.membership(q)){
         const name=context.topics?.[tag];
         if(name==null)continue;
