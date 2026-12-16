@@ -148860,6 +148860,66 @@
       "locator": "p. 982",
       "firstSix": "For probable bvFTD in addition to",
       "sha256": "60955022a1426985d76d626dcbd8ff6da46947875dc59ee490fe24bd21eb0477"
+    },
+    "question/mcq-d3b0cdb450de242399ac74be/opening@87506973e853807ed9d425a03a5aa7c79c8e9d52a31654cd3ce5f53869c159f6": {
+      "source": "guidelines/Israel-National-Health-Insurance-Law-1994-consolidated-wikisource-2026-12-07.htm",
+      "locator": "section: פרק ב׳ – עקרונות יסוד",
+      "firstSix": "ג תושב המעונין לעבור מקופת חולים",
+      "sha256": "fd8f4fd70c63984e25534022431123edbe935054bb0044c00e7439cd78ea3324"
+    },
+    "question/mcq-d3b0cdb450de242399ac74be/opening@af77a674355b358777d0af31b683829fefffb13351752d979bd21610379d8a01": {
+      "source": "guidelines/Israel-National-Health-Insurance-Law-1994-consolidated-wikisource-2026-12-07.htm",
+      "locator": "section: פרק ב׳ – עקרונות יסוד",
+      "firstSix": "ג תושב המעונין לעבור מקופת חולים",
+      "sha256": "fd8f4fd70c63984e25534022431123edbe935054bb0044c00e7439cd78ea3324"
+    },
+    "question/mcq-d3b0cdb450de242399ac74be/option/0@58ef2f38deede0f19470cb6fbf703d3ca74677e0650e9de517e7815893ea8fee": {
+      "source": "guidelines/Israel-National-Health-Insurance-Law-1994-consolidated-wikisource-2026-12-07.htm",
+      "locator": "section: פרק ב׳ – עקרונות יסוד",
+      "firstSix": "ג תושב המעונין לעבור מקופת חולים",
+      "sha256": "fd8f4fd70c63984e25534022431123edbe935054bb0044c00e7439cd78ea3324"
+    },
+    "question/mcq-d3b0cdb450de242399ac74be/option/0@7c7315e118f4f427de12e0d7ab636839c696196e8ed45a632c53f970072a5d70": {
+      "source": "guidelines/Israel-National-Health-Insurance-Law-1994-consolidated-wikisource-2026-12-07.htm",
+      "locator": "section: פרק ב׳ – עקרונות יסוד",
+      "firstSix": "ג תושב המעונין לעבור מקופת חולים",
+      "sha256": "fd8f4fd70c63984e25534022431123edbe935054bb0044c00e7439cd78ea3324"
+    },
+    "question/mcq-d3b0cdb450de242399ac74be/option/1@79459b850eab60a4713689480860ebea6db810ec989d2935e35dbdb964e5cc6b": {
+      "source": "guidelines/Israel-National-Health-Insurance-Law-1994-consolidated-wikisource-2026-12-07.htm",
+      "locator": "section: פרק ב׳ – עקרונות יסוד",
+      "firstSix": "ג תושב המעונין לעבור מקופת חולים",
+      "sha256": "fd8f4fd70c63984e25534022431123edbe935054bb0044c00e7439cd78ea3324"
+    },
+    "question/mcq-d3b0cdb450de242399ac74be/option/2@5fe9af0040e297ea707802462fe4e7e36bb490b3e820e9ca55d7542ea50e06c4": {
+      "source": "guidelines/Israel-National-Health-Insurance-Law-1994-consolidated-wikisource-2026-12-07.htm",
+      "locator": "section: פרק ב׳ – עקרונות יסוד",
+      "firstSix": "ג תושב המעונין לעבור מקופת חולים",
+      "sha256": "fd8f4fd70c63984e25534022431123edbe935054bb0044c00e7439cd78ea3324"
+    },
+    "question/mcq-d3b0cdb450de242399ac74be/option/2@ebe5da1134a73a631ab0457be1602db0bff069b6fdfae70494ec3d8736336ae2": {
+      "source": "guidelines/Israel-National-Health-Insurance-Law-1994-consolidated-wikisource-2026-12-07.htm",
+      "locator": "section: פרק ב׳ – עקרונות יסוד",
+      "firstSix": "ג תושב המעונין לעבור מקופת חולים",
+      "sha256": "fd8f4fd70c63984e25534022431123edbe935054bb0044c00e7439cd78ea3324"
+    },
+    "question/mcq-d3b0cdb450de242399ac74be/option/3@5c422ce39e7e51b7cd8f0ea27c8fd7941af3c35706c86b5947ad0007a43ce507": {
+      "source": "guidelines/Israel-National-Health-Insurance-Law-1994-consolidated-wikisource-2026-12-07.htm",
+      "locator": "section: פרק ב׳ – עקרונות יסוד",
+      "firstSix": "ג תושב המעונין לעבור מקופת חולים",
+      "sha256": "fd8f4fd70c63984e25534022431123edbe935054bb0044c00e7439cd78ea3324"
+    },
+    "question/mcq-d3b0cdb450de242399ac74be/option/3@d7f78c955ca61c03d5a25eeb8b26c2d996b6f2b14233247e576af2f6bac19ca0": {
+      "source": "guidelines/Israel-National-Health-Insurance-Law-1994-consolidated-wikisource-2026-12-07.htm",
+      "locator": "section: פרק ב׳ – עקרונות יסוד",
+      "firstSix": "ג תושב המעונין לעבור מקופת חולים",
+      "sha256": "fd8f4fd70c63984e25534022431123edbe935054bb0044c00e7439cd78ea3324"
+    },
+    "question/mcq-d3b0cdb450de242399ac74be/trap@f99380fbf99e03d81c05aaae6dd589567379657dacde296d2a7caad71099a73c": {
+      "source": "guidelines/Israel-National-Health-Insurance-Law-1994-consolidated-wikisource-2026-12-07.htm",
+      "locator": "section: פרק ב׳ – עקרונות יסוד",
+      "firstSix": "ג תושב המעונין לעבור מקופת חולים",
+      "sha256": "fd8f4fd70c63984e25534022431123edbe935054bb0044c00e7439cd78ea3324"
     }
   },
   "corrections": {
