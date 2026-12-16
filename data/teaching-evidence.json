@@ -114382,12 +114382,6 @@
       "firstSix": "Minimizing immobilizing equipment eg restraints bladder",
       "sha256": "fc24f4ab2aa792dc7ebab78a88a15e361a975fe85581018b5b30280d462545f8"
     },
-    "question/mcq-ce02f1933ac5a32f38083672/trap@c08c867ff518e00dedcb6d4f3634c121c759f1dcb7ff199d817e372f0fda07c7": {
-      "source": "guidelines/PMC10980662-2024-drug-induced-movement-disorders-fulltext.xml",
-      "locator": "section: Akathisia",
-      "firstSix": "Patients with akathisia usually experience overwhelming",
-      "sha256": "b754a13b164f81719d02a231f5dcce0de824dae501becaa7867acd9179126f72"
-    },
     "question/mcq-ce02f1933ac5a32f38083672/option/0@14e28c1a9b502b06c57e842607ee753d8f68e9ad1697267a67b011513b118867": {
       "source": "guidelines/NICE-CG103-delirium-recommendations-2023-update.html",
       "locator": "section: 1.4.9",
@@ -115342,54 +115336,6 @@
       "firstSix": "Resistance training should be considered for",
       "sha256": "38858da9a3be59393a0b7216720a4e91f7382ca5e62ff13878a517c7af22f11d"
     },
-    "question/mcq-8f3e3af89b9264858f4b4f35/option/2@911b285c13309f9e2991289e2bb53cc637e81f15e5409cf5caa900abcad50691": {
-      "source": "guidelines/PMC8802736-CCCDTD5-deprescribing-2022-fulltext.xml",
-      "locator": "section: RESULTS",
-      "firstSix": "Recommendation 4 For individuals taking memantine",
-      "sha256": "1bb58952643d7802f5f9dc7396a4623514dbacf6f0aebef8803d9aa22dfc97ea"
-    },
-    "question/mcq-8f3e3af89b9264858f4b4f35/opening@c71d00d096a11fa36a1a8c5807d4366d024016b93cff0919ea8f02eff876652f": {
-      "source": "guidelines/PMC8802736-CCCDTD5-deprescribing-2022-fulltext.xml",
-      "locator": "section: RESULTS",
-      "firstSix": "35 Therefore it is recommended that",
-      "sha256": "0f9b46b3f8ed2dfb3d1fcdfc0b3884ed8ad238cf1679f479501c382151a92dc3"
-    },
-    "question/mcq-8f3e3af89b9264858f4b4f35/opening@53680852557f7570c718eca11b824fbd8922296cbd3f5aea541e1f01938ba335": {
-      "source": "guidelines/PMC8802736-CCCDTD5-deprescribing-2022-fulltext.xml",
-      "locator": "section: RESULTS",
-      "firstSix": "Recommendation 6 Deprescribing of ChEIs or",
-      "sha256": "f961d06fcb6273e9b38134bd3636fa0717b847c3cb85cd3b5fffa78fec53e041"
-    },
-    "question/mcq-8f3e3af89b9264858f4b4f35/option/1@2bfb78cc90d11ed862df1df027f021b366c63763ee1e958b53831de2a238dc16": {
-      "source": "guidelines/PMC8802736-CCCDTD5-deprescribing-2022-fulltext.xml",
-      "locator": "section: RESULTS",
-      "firstSix": "Recommendation 4 For individuals taking memantine",
-      "sha256": "1bb58952643d7802f5f9dc7396a4623514dbacf6f0aebef8803d9aa22dfc97ea"
-    },
-    "question/mcq-8f3e3af89b9264858f4b4f35/option/1@4160d963e5166149d01862a7d68dcafc84b45133c234403920fc3ced953a6cb2": {
-      "source": "guidelines/PMC8802736-CCCDTD5-deprescribing-2022-fulltext.xml",
-      "locator": "section: RESULTS",
-      "firstSix": "Recommendation 6 Deprescribing of ChEIs or",
-      "sha256": "f961d06fcb6273e9b38134bd3636fa0717b847c3cb85cd3b5fffa78fec53e041"
-    },
-    "question/mcq-8f3e3af89b9264858f4b4f35/trap@4911e64c409758c1fa6df28f4cf7782fbcd8661e3da1ba65479f398641234d22": {
-      "source": "guidelines/PMC8802736-CCCDTD5-deprescribing-2022-fulltext.xml",
-      "locator": "section: RESULTS",
-      "firstSix": "Recommendation 6 Deprescribing of ChEIs or",
-      "sha256": "f961d06fcb6273e9b38134bd3636fa0717b847c3cb85cd3b5fffa78fec53e041"
-    },
-    "question/mcq-8f3e3af89b9264858f4b4f35/option/3@b120badffcedcea1b3c8b5383402fc96b3b92dfdaf6d7bb559f370acdb0ea668": {
-      "source": "guidelines/PMC8802736-CCCDTD5-deprescribing-2022-fulltext.xml",
-      "locator": "section: RESULTS",
-      "firstSix": "35 Therefore it is recommended that",
-      "sha256": "0f9b46b3f8ed2dfb3d1fcdfc0b3884ed8ad238cf1679f479501c382151a92dc3"
-    },
-    "question/mcq-8f3e3af89b9264858f4b4f35/option/0@947f2ac922146c1c68f90a86bbbe5a2f50fe786f5fb0014b86095fac9da116c0": {
-      "source": "guidelines/PMC8802736-CCCDTD5-deprescribing-2022-fulltext.xml",
-      "locator": "section: RESULTS",
-      "firstSix": "Recommendation 4 For individuals taking memantine",
-      "sha256": "1bb58952643d7802f5f9dc7396a4623514dbacf6f0aebef8803d9aa22dfc97ea"
-    },
     "question/mcq-705a7dd63bd2b53167291138/option/2@155000c913e534e7fcdf608a6da3f651955c31166f16188b76869c0ecd8e094a": {
       "source": "guidelines/PMC5496518-McKeith-2017-DLB-fourth-consensus-fulltext.xml",
       "locator": "section: Neuropsychiatric symptoms.",
@@ -115983,6 +115929,60 @@
       "locator": "section: Introduction",
       "firstSix": "Prolonged immobilization usually after a fall",
       "sha256": "51d68ced688d56edd4945c98281f4c495587fab9c04578fe9ac25b8b0ddf8655"
+    },
+    "question/mcq-ce02f1933ac5a32f38083672/trap@3bc68ef6158266e17c758d152c837ceed95abb6f30ce1f5510802df1c453b44a": {
+      "source": "guidelines/PMC10980662-2024-drug-induced-movement-disorders-fulltext.xml",
+      "locator": "section: Akathisia",
+      "firstSix": "Patients with akathisia usually experience overwhelming",
+      "sha256": "b754a13b164f81719d02a231f5dcce0de824dae501becaa7867acd9179126f72"
+    },
+    "question/mcq-8f3e3af89b9264858f4b4f35/opening@dc1ff8c4e84eb5be4034a856e903192b68ade96ba66a82d0469ad476a51b1757": {
+      "source": "Hazzard 8e",
+      "locator": "p. 911",
+      "firstSix": "With use of either AChEIs or",
+      "sha256": "ecf029f1e9d3dabf590da8f46c5c6199756fcb957efd123716cadb45ce1fcd1a"
+    },
+    "question/mcq-8f3e3af89b9264858f4b4f35/opening@1aed1e2b8353c6e21a8b748b1699b6b7de5c13169bcc4114266fb0187a7f5ffe": {
+      "source": "Hazzard 8e",
+      "locator": "p. 911",
+      "firstSix": "In patients who do not tolerate",
+      "sha256": "7e4d76957726f332b05b5f642de02897fab4f239b3fcb64825e8ba6cb2a1716a"
+    },
+    "question/mcq-8f3e3af89b9264858f4b4f35/trap@d9560e9c4350f9a81b30a7158f53bb8ecd75cb1684186e1921b3a05777a59b3e": {
+      "source": "guidelines/PMC12478568-AGS-Beers-2023-fulltext.txt",
+      "locator": "section: TABLE 3",
+      "firstSix": "AChEIs cause bradycardia and should be",
+      "sha256": "eaa75d05e73107ec0bdc84e24f4261468dfa98666d91c3145fc7f2c20681e53d"
+    },
+    "question/mcq-8f3e3af89b9264858f4b4f35/option/1@a5dddc8381d4290d057210be344e46481caf84b2f581806c94d9ef3a6acb0f48": {
+      "source": "Hazzard 8e",
+      "locator": "p. 915",
+      "firstSix": "Behavioral Management Noncognitive neuropsychiatric symptoms of",
+      "sha256": "732f6d6d0ead960147f012bd9f246e841e77979c6cc905e4c139c615b14ae53e"
+    },
+    "question/mcq-8f3e3af89b9264858f4b4f35/option/1@5f563bf1ad5be1dee6548179456450afd51b717dc0f82440444fedee1d09221b": {
+      "source": "Hazzard 8e",
+      "locator": "p. 929",
+      "firstSix": "They are considered first-line therapy for",
+      "sha256": "4ea6794426b7928aa934d65a2dc0bde6e23aa76aab7ea0991e86ad21b151e4f4"
+    },
+    "question/mcq-8f3e3af89b9264858f4b4f35/option/2@c7ed9fc32ad39ec346b122bf0ea86bf58370b379b51789519c2b48095ff0d5d7": {
+      "source": "guidelines/PMC12478568-AGS-Beers-2023-fulltext.txt",
+      "locator": "section: TABLE 3",
+      "firstSix": "Avoid antipsychotics for behavioral problems of",
+      "sha256": "66123922209482439c664451d56a2ff81882c37e5e81c255ecd8f497a8d026b1"
+    },
+    "question/mcq-8f3e3af89b9264858f4b4f35/option/0@817e1b0805a5bde7b2a84fee61808c996cdd7ebe1a8efcae612e7f19755cc286": {
+      "source": "guidelines/PMC12478568-AGS-Beers-2023-fulltext.txt",
+      "locator": "section: TABLE 3",
+      "firstSix": "AChEIs cause bradycardia and should be",
+      "sha256": "eaa75d05e73107ec0bdc84e24f4261468dfa98666d91c3145fc7f2c20681e53d"
+    },
+    "question/mcq-8f3e3af89b9264858f4b4f35/option/3@a77ee98e01ace05f692aaa31f5bddf9902608beffb2df024e2f2db629eb574be": {
+      "source": "Hazzard 8e",
+      "locator": "p. 911",
+      "firstSix": "In addition studies support that use",
+      "sha256": "4ff6045b19c8753a8617826d94453d642458f6979e16c4189e9a76d98f60148b"
     }
   },
   "corrections": {
@@ -127268,7 +127268,7 @@
     },
     "question/mcq-ce02f1933ac5a32f38083672": {
       "issue": "agy-v806-section-1-row-16",
-      "change": "5d58ffd1e90546a557cd6845ce6a3789354e002233fb9e9a0f77d68a976edb3a"
+      "change": "58ceaae6220d6f5860b5e344ee0efce4412ad749d2916dbfb90de8b9e62cfaa8"
     },
     "question/mcq-28b7bd2d4e19e9a651ad0a6c": {
       "issue": "agy-v806-section-1-row-18",
@@ -127284,7 +127284,7 @@
     },
     "question/mcq-8f3e3af89b9264858f4b4f35": {
       "issue": "agy-v806-section-1-row-34",
-      "change": "1e9664e428bbc1829be26f7bdbbdbf7eb8e9505d266fdfc3aac55a2bcfec0679"
+      "change": "57b3b160626be8deafe9246c7cf8415928cd9204fc5b75a452ad97a54ed96601"
     },
     "question/mcq-705a7dd63bd2b53167291138": {
       "issue": "agy-v806-section-1-row-35",
