@@ -24888,7 +24888,7 @@
       "past": 0,
       "resolved": 0,
       "fallback": 0,
-      "practice": 4,
+      "practice": 5,
       "chapterLinked": 0
     },
     "6": {
@@ -24945,7 +24945,7 @@
       "past": 1,
       "resolved": 1,
       "fallback": 0,
-      "practice": 8,
+      "practice": 4,
       "chapterLinked": 0
     },
     "11": {
@@ -24980,7 +24980,7 @@
       "past": 0,
       "resolved": 0,
       "fallback": 0,
-      "practice": 5,
+      "practice": 6,
       "chapterLinked": 0
     },
     "14": {
@@ -25017,7 +25017,7 @@
       "past": 1,
       "resolved": 1,
       "fallback": 0,
-      "practice": 7,
+      "practice": 9,
       "chapterLinked": 0
     },
     "17": {
@@ -25485,7 +25485,7 @@
       "past": 8,
       "resolved": 6,
       "fallback": 0,
-      "practice": 25,
+      "practice": 40,
       "chapterLinked": 2
     },
     "50": {
@@ -25558,7 +25558,7 @@
       "past": 13,
       "resolved": 5,
       "fallback": 5,
-      "practice": 23,
+      "practice": 34,
       "chapterLinked": 3
     },
     "54": {
@@ -25597,7 +25597,7 @@
       "past": 20,
       "resolved": 10,
       "fallback": 4,
-      "practice": 103,
+      "practice": 104,
       "chapterLinked": 6
     },
     "56": {
@@ -25920,7 +25920,7 @@
       "past": 5,
       "resolved": 4,
       "fallback": 0,
-      "practice": 18,
+      "practice": 17,
       "chapterLinked": 1
     },
     "68": {
@@ -25980,7 +25980,7 @@
       "past": 0,
       "resolved": 0,
       "fallback": 0,
-      "practice": 5,
+      "practice": 4,
       "chapterLinked": 0
     },
     "72": {
@@ -25992,7 +25992,7 @@
       "past": 2,
       "resolved": 1,
       "fallback": 1,
-      "practice": 11,
+      "practice": 5,
       "chapterLinked": 0
     },
     "73": {
@@ -26199,7 +26199,7 @@
       "past": 8,
       "resolved": 5,
       "fallback": 0,
-      "practice": 41,
+      "practice": 44,
       "chapterLinked": 3
     },
     "83": {
@@ -26564,7 +26564,7 @@
       "past": 10,
       "resolved": 5,
       "fallback": 0,
-      "practice": 17,
+      "practice": 30,
       "chapterLinked": 5
     },
     "103": {
