@@ -2,6 +2,13 @@
   "schema": 1,
   "releases": [
     {
+      "version": "v821",
+      "date": "2026-12-16",
+      "changes": [
+        "Lane B practice questions (batches 27-30: kidney function and aging, guardianship and other thin topics) brought to the question standard: 117 rewrites, 48 new, 64 duplicate questions retired"
+      ]
+    },
+    {
       "version": "v820",
       "date": "2026-12-16",
       "changes": [
