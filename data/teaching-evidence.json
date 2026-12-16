@@ -45546,12 +45546,6 @@
       "sha256": "7232354f338059b83ef11ff9a83438de19d74b309305027f79acfda5a85f0563",
       "source": "Hazzard 8e"
     },
-    "question/mcq-f5cea15d5772e299289c6e05/option/1@36b262248bb8b942623bd1b4648c1e81650c0f00fd1d2dc07270429593a573ca": {
-      "firstSix": "Rivaroxaban 15 mg BID for 21",
-      "locator": "p. 1520",
-      "sha256": "bd100a9d78aea39e47ac36c7981dd4908481e4f72b1eba4500e829df8b399b18",
-      "source": "Hazzard 8e"
-    },
     "question/mcq-f5cea15d5772e299289c6e05/trap@22e703e77587779939f62380eaec87a341585de4f1029790067acc5b30d27c9a": {
       "firstSix": "Edoxaban 60 mg daily AFTER 5",
       "locator": "p. 1520",
@@ -168112,7 +168106,7 @@
       "firstSix": "Medications Alcohol Phenothiazines Barbiturates Benzodiazepines Opioids",
       "sha256": "5ff32e96caca4268a9cabed8a9ce4cdc3940335c21156a5531a5b3bc15ef4f6d"
     },
-    "question/mcq-a46b7198aaa53d0c7f0db0c5/trap@8f7d8d6e116baf8684ea98af1305ed53a3bab700fb76c6d97b28b244ae261954": {
+    "question/mcq-a46b7198aaa53d0c7f0db0c5/trap@1feb8476c27b59581982dc03b27b72b63ea47609d312bd20a7eec6e8fb6b7b79": {
       "source": "Hazzard 8e",
       "locator": "p. 584",
       "firstSix": "Clinicians need to have a high",
@@ -168616,17 +168610,23 @@
       "firstSix": "The age-adjusted threshold is equal to",
       "sha256": "7b9201bb6e8afce48671ce9f582e6b0cbfd501221e23ac266fba64cbfc890422"
     },
+    "question/mcq-f5cea15d5772e299289c6e05/option/1@c72f7527f3e6e12dc7d30209d00bf845f1c4c6e464f700333d8970cc21db5dd4": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1520",
+      "firstSix": "Apixaban 10 mg BID for 7",
+      "sha256": "5fb2a84458ab71d39af86cb62733b51c45e551fedef1023da39b0d6513154dc4"
+    },
     "question/mcq-f5cea15d5772e299289c6e05/option/2@bcbff36334ad7eb169ad57289a8ddf68e2d60b49837234a74cd6db2e6098aad2": {
       "firstSix": "Edoxaban 60 mg daily AFTER 5",
       "locator": "p. 1520",
       "sha256": "7232354f338059b83ef11ff9a83438de19d74b309305027f79acfda5a85f0563",
       "source": "Hazzard 8e"
     },
-    "question/mcq-f5cea15d5772e299289c6e05/option/3@b984073e691fbccd70b617e50e10d73c44ac20d557a8d687653a5fc4ad5099dd": {
-      "firstSix": "Rivaroxaban 15 mg BID for 21",
+    "question/mcq-f5cea15d5772e299289c6e05/option/3@085a2a835841617e518f893f8a65b424e2f2498c1847d7f7e9c7f63cb2193618": {
+      "source": "Hazzard 8e",
       "locator": "p. 1520",
-      "sha256": "bd100a9d78aea39e47ac36c7981dd4908481e4f72b1eba4500e829df8b399b18",
-      "source": "Hazzard 8e"
+      "firstSix": "Warfarin's narrow therapeutic window INR 2.0",
+      "sha256": "ddfc20fb302d22a23f0a873fc447be7202cc555e3f28d0fbca6f06056136e113"
     },
     "question/mcq-f8a2e497cc179c1f260067b2/opening@36ac7ac4b6560304e3b332a1181764fe025ea0485eff16821442a55cbd496528": {
       "source": "Hazzard 8e",
@@ -184661,16 +184661,16 @@
       "change": "25fab83b99e4c6d267affd9df2000d4efdcf9f42b61cc940d68a3daf6bbb4dd9"
     },
     "question/mcq-65fd75dea31857c1f1e96098": {
-      "issue": "laneC-7_11/fix7-heat-drug",
-      "change": "40dfaf1baa9dd0c96280fcda4b7b107a0b14d6a616c352b022dfa8ed7c334527"
+      "issue": "laneC-7_11b/fix7-heat-drug",
+      "change": "4fa983e2cfc9bed0c985c52673279297945dbaa76519b038980e5c81e7562f12"
     },
     "question/mcq-c55bf217022d2261a5544f7e": {
       "issue": "laneC-8/trim-itp-prednisone",
       "change": "e17b64ce76c2fd593e40d43f57ddee1ea16f849fb04add3816c1dc3e6f1817ea"
     },
     "question/mcq-f5cea15d5772e299289c6e05": {
-      "issue": "laneC-7_11/fix8-edoxaban-wording",
-      "change": "6851a34dc17d992df111b4b9173b0060e4ebfcede67eead2b4ff2555857da915"
+      "issue": "laneC-7_11b/fix8-edoxaban-wording",
+      "change": "5f8dab2e54038449f4bbe622d37dd8650e4e691bc649782d5c91502588b0debe"
     }
   }
 }
