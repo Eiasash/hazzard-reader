@@ -2,6 +2,13 @@
   "schema": 1,
   "releases": [
     {
+      "version": "v823",
+      "date": "2026-12-16",
+      "changes": [
+        "Lane C practice questions on thin topics (physiologic reserve, coagulation, joint disorders, seizures): 36 new and 3 rewritten to the question standard"
+      ]
+    },
+    {
       "version": "v822",
       "date": "2026-12-16",
       "changes": [
