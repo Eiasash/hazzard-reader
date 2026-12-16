@@ -2,6 +2,13 @@
   "schema": 1,
   "releases": [
     {
+      "version": "v807",
+      "date": "2026-12-16",
+      "changes": [
+        "Hebrew questions keep comparison signs with their numbers. Guideline pages no longer open unrelated book chapters. Chapter lists and past papers download less when they open. What’s new loads once."
+      ]
+    },
+    {
       "version": "v806",
       "date": "2026-12-16",
       "changes": [
