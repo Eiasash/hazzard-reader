@@ -509460,20 +509460,20 @@
     "id": "mcq-12ca30e551ce7a1a86471d9c",
     "sourceIndex": 7271,
     "kind": "practice",
-    "q": "An 80-year-old with persistent Alzheimer agitation is being considered for dextromethorphan with bupropion. Her filtration rate is 48 mL/min/1.73 m². She finished a gradual benzodiazepine taper last month, stopped phenelzine 21 days ago and recovered from bulimia decades ago. Which finding precludes treatment?",
+    "q": "An 81-year-old woman with Alzheimer dementia, epilepsy and depression develops headache and vomiting after several prescriptions change. The ophthalmologist treating her urgently reports an intraocular pressure of 48 mmHg with closure of the drainage angle. Which medication is the likely precipitant?",
     "o": [
-      "Recent sedative taper",
-      "Reduced renal function",
-      "Antidepressant washout",
-      "Past eating disorder"
+      "Memantine",
+      "Valproic acid",
+      "Rivastigmine",
+      "Escitalopram"
     ],
     "c": 3,
     "accepted": [
       3
     ],
     "t": "Hazzard",
-    "explanation": "**A prior diagnosis of bulimia contraindicates the bupropion combination because of seizure risk, even after recovery. Moderate renal impairment changes the regimen but does not remove this contraindication.**\n\n**A. Recent sedative taper.** Abrupt benzodiazepine discontinuation would raise seizure risk. She completed a gradual taper a month earlier.\n**B. Reduced renal function.** A filtration rate of 48 falls in the 30 to 59 mL/min/1.73 m² band requiring adjustment. Treatment is not recommended in severe impairment at 15 to 29 mL/min/1.73 m².\n**C. Antidepressant washout.** At least 14 days must elapse after stopping a monoamine oxidase inhibitor. The 21 days since phenelzine exceed that interval.\n**D. Past eating disorder.** Her bulimia remains relevant despite decades of remission because the contraindication includes both previous and current diagnoses.\n\nTrap: Antidepressant washout matters because of serious interaction risk, but the required 14 days have already elapsed.\n\nReference · Hazzard 8e, Ch. 60, pp. 925, 927 and FDA dextromethorphan hydrobromide and bupropion hydrochloride extended-release prescribing information 2026, sections 1.2, 2.4, 2.7 and 4.",
-    "ref": "Hazzard 8e, Ch. 60, pp. 925, 927 and FDA dextromethorphan hydrobromide and bupropion hydrochloride extended-release prescribing information 2026, sections 1.2, 2.4, 2.7 and 4",
+    "explanation": "**Escitalopram can dilate the pupil and precipitate acute angle closure in susceptible eyes. Obstructed drainage accounts for the abrupt increase in intraocular pressure.**\n\n**A. Memantine.** Headache accompanied by confusion and constipation would fit this drug better than an acute rise in ocular pressure.\n**B. Valproic acid.** New ataxia with a falling platelet count would implicate the antiseizure treatment. The decisive finding here is ocular.\n**C. Rivastigmine.** Vomiting accompanied by new heart block would point to excess cholinergic activity. This would not explain closure of the drainage angle.\n**D. Escitalopram.** An antidepressant that dilates the pupil can provoke this attack in someone with an anatomically narrow drainage angle.\n\nTrap: Rivastigmine can cause both headache and vomiting, but these familiar adverse effects leave the acute glaucoma unexplained.\n\nReference · Hazzard 8e, Ch. 60, pp. 929, 930, 931 and Hazzard 8e, Ch. 33, p. 474, and FDA escitalopram prescribing information, section 5.9.",
+    "ref": "Hazzard 8e, Ch. 60, pp. 929, 930, 931 and Hazzard 8e, Ch. 33, p. 474, and FDA escitalopram prescribing information, section 5.9",
     "images": [],
     "topic": 8,
     "law": false,
@@ -509481,46 +509481,46 @@
     "chapterTitle": "Behavioral Symptoms of Dementia and Psychoactive Drug Therapy",
     "sourceType": "Hazzard practice",
     "sourceChecked": {
-      "source": "Hazzard 8e and FDA dextromethorphan hydrobromide and bupropion hydrochloride extended-release prescribing information 2026",
-      "locator": "Ch. 60, pp. 925, 927 and FDA dextromethorphan hydrobromide and bupropion hydrochloride extended-release prescribing information 2026, sections 1.2, 2.4, 2.7 and 4",
+      "source": "Hazzard 8e and Hazzard 8e",
+      "locator": "Ch. 60, pp. 929, 930, 931 and Hazzard 8e, Ch. 33, p. 474, and FDA escitalopram prescribing information, section 5.9",
       "outcome": "VERIFIED",
-      "release": "practice-cover-24",
       "route": "practice-cover",
-      "changedAt": "2026-12-16T03:54:44+00:00"
+      "release": "practice-cover-24",
+      "changedAt": "2026-12-16T04:00:26+00:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Recent sedative taper.** Abrupt benzodiazepine discontinuation would raise seizure risk. She completed a gradual taper a month earlier."
+          "body": ". Memantine.** Headache accompanied by confusion and constipation would fit this drug better than an acute rise in ocular pressure."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Reduced renal function.** A filtration rate of 48 falls in the 30 to 59 mL/min/1.73 m² band requiring adjustment. Treatment is not recommended in severe impairment at 15 to 29 mL/min/1.73 m²."
+          "body": ". Valproic acid.** New ataxia with a falling platelet count would implicate the antiseizure treatment. The decisive finding here is ocular."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Antidepressant washout.** At least 14 days must elapse after stopping a monoamine oxidase inhibitor. The 21 days since phenelzine exceed that interval."
+          "body": ". Rivastigmine.** Vomiting accompanied by new heart block would point to excess cholinergic activity. This would not explain closure of the drainage angle."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Past eating disorder.** Her bulimia remains relevant despite decades of remission because the contraindication includes both previous and current diagnoses."
+          "body": ". Escitalopram.** An antidepressant that dilates the pupil can provoke this attack in someone with an anatomically narrow drainage angle."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**A prior diagnosis of bulimia contraindicates the bupropion combination because of seizure risk, even after recovery. Moderate renal impairment changes the regimen but does not remove this contraindication.**\n"
+        "text": "**Escitalopram can dilate the pupil and precipitate acute angle closure in susceptible eyes. Obstructed drainage accounts for the abrupt increase in intraocular pressure.**\n"
       },
       {
         "options": [
@@ -509543,7 +509543,7 @@
         ]
       },
       {
-        "text": "\nTrap: Antidepressant washout matters because of serious interaction risk, but the required 14 days have already elapsed.\n\nReference · Hazzard 8e, Ch. 60, pp. 925, 927 and FDA dextromethorphan hydrobromide and bupropion hydrochloride extended-release prescribing information 2026, sections 1.2, 2.4, 2.7 and 4."
+        "text": "\nTrap: Rivastigmine can cause both headache and vomiting, but these familiar adverse effects leave the acute glaucoma unexplained.\n\nReference · Hazzard 8e, Ch. 60, pp. 929, 930, 931 and Hazzard 8e, Ch. 33, p. 474, and FDA escitalopram prescribing information, section 5.9."
       }
     ],
     "content_changed": true
