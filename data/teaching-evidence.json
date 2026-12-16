@@ -139230,6 +139230,72 @@
       "locator": "PDF p. 293",
       "firstSix": "מערכת השירותים לבני65 291 לוח6.4 זכאים",
       "sha256": "c298373b12f608b09858887bedb42c713263c1cd19e21e7eb4c7fc2d4eee0a86"
+    },
+    "question/mcq-ba1b912879fbbbce37493164/option/3@027692217ee47342928655a7ebd9293af543f2a0fe4da3d8820b95ecf90f6695": {
+      "firstSix": "Address pain by assessing for pain",
+      "locator": "section: 1.4.9",
+      "sha256": "ad175a6156127d5d078fc255e57d5eca3744c6c1a134801398f164e9bfb6d83c",
+      "source": "guidelines/NICE-CG103-delirium-recommendations-2023-update.html"
+    },
+    "question/mcq-ba1b912879fbbbce37493164/option/1@a20761dd354428e0885403bffb0e675eed5f20d7a15f6774a6cfcaea1fd8b794": {
+      "firstSix": "If a person with delirium is",
+      "locator": "section: 1.7.4",
+      "sha256": "d6abc13ce0476765fbb95614080e8a41b2e7d7962a7b871d0fda286426945d83",
+      "source": "guidelines/NICE-CG103-delirium-recommendations-2023-update.html"
+    },
+    "question/mcq-ba1b912879fbbbce37493164/option/0@77788d974088e7f3586ad40fd8859e0f2d265727bdbe91e3edf1e86b767c835b": {
+      "firstSix": "Medications with potential for withdrawal should",
+      "locator": "p. 885",
+      "sha256": "e36fbce26300a4af31c729c759b4e69d59a3d52d884168236c01a717f2df5eeb",
+      "source": "Hazzard 8e"
+    },
+    "question/mcq-ba1b912879fbbbce37493164/opening@9ba98cf8756c4c0d806fa971a5271fa968ee329064245c29787cedcd9c72c383": {
+      "firstSix": "However they remain the treatment of",
+      "locator": "p. 889",
+      "sha256": "edb8f9f41b6c91a61ca348a4ee96ed9660fc221614c454da5d6b5072c4368207",
+      "source": "Hazzard 8e"
+    },
+    "question/mcq-ba1b912879fbbbce37493164/trap@7314835b6569deed7aecd9cc467502f8ad9f8213bb8fef4dcfb6d79926d872de": {
+      "firstSix": "However they remain the treatment of",
+      "locator": "p. 889",
+      "sha256": "edb8f9f41b6c91a61ca348a4ee96ed9660fc221614c454da5d6b5072c4368207",
+      "source": "Hazzard 8e"
+    },
+    "question/mcq-ba1b912879fbbbce37493164/opening@17f81ef846cfec9066d03da19b6a27b1c420d8c837a012a92ce97296f8accb70": {
+      "firstSix": "Table 4Common Benzodiazepine Withdrawal Signs and",
+      "locator": "section: The Tapering Process",
+      "sha256": "18a9848fadcb659fb75e8dee48e840e6c5f1cb46e35845384556451d5fd10945",
+      "source": "guidelines/PMC12463801-ASAM-2025-JGIM-benzodiazepine-tapering-guideline-fulltext.xml"
+    },
+    "question/mcq-ba1b912879fbbbce37493164/option/2@346f9969de0ed268f43c3d1f7a58f4811b113320a3a2ec565978fe5c94be8489": {
+      "firstSix": "Parkinson disease Antiemetics Metoclopramide Prochlorperazine Promethazine",
+      "locator": "PDF p. 16",
+      "sha256": "1509b673768211cfef8d268a0379bf5238983b5fb9c8c286713ba737277cecbf",
+      "source": "articles/1_AGS-Beers-2023.pdf"
+    },
+    "question/mcq-ba1b912879fbbbce37493164/option/0@b4ee82ff63016968ae0464fab72393f94573539aa51ca8c1304c49017be28b3d": {
+      "firstSix": "Guidelines that recommend transitioning to a",
+      "locator": "section: Transitioning to a Longer-Acting Benzodiazepine",
+      "sha256": "52d51846a9eb1b902db484c84c5729f1c89a9404ab3ddd39dc3d5e3b1cde23b1",
+      "source": "guidelines/PMC12463801-ASAM-2025-JGIM-benzodiazepine-tapering-guideline-fulltext.xml"
+    },
+    "question/mcq-ba1b912879fbbbce37493164/option/3@c2bffb75a9637ca2d031e253343a13b1cfe0f23fb5b9cbd1bd59e10a313db278": {
+      "firstSix": "Opioid dosing needs to be properly",
+      "locator": "section: PHARMACOLOGIC TREATMENTS/INTERVENTIONS USED PERIOPERATIVELY TO PREVENT POSTOPERATIVE DELIRIUM IN OLDER SURGICAL PATIENTS",
+      "sha256": "d5f9f6092a94efe3cfe42dac2412fa711b2193af931e8ef46177e302aac81dce",
+      "source": "guidelines/PMC5901697-AGS-2015-postoperative-delirium-guideline-fulltext.xml"
+    },
+    "question/mcq-ba1b912879fbbbce37493164/option/1@4a7c282d269f7d52089f5772725e7fe4f3535866b491a3989837abaec25b4f8f": {
+      "firstSix": "receiving anticonvulsant medications with a history",
+      "locator": "section: results[0].precautions",
+      "sha256": "2530ce36ed06a80c482be401641a79a8be1ee381b366954a1bccbab352e4abf1",
+      "source": "guidelines/FDA-label-haloperidol-lactate-injection-2026-openFDA.json"
+    },
+    "question/mcq-ba1b912879fbbbce37493164/option/2@9f1380ce973416504249680033f6f427a06834fe6fa28e7e648f201dcb1626fa": {
+      "firstSix": "However they remain the treatment of",
+      "locator": "p. 889",
+      "sha256": "edb8f9f41b6c91a61ca348a4ee96ed9660fc221614c454da5d6b5072c4368207",
+      "source": "Hazzard 8e"
     }
   },
   "corrections": {
@@ -140928,10 +140994,6 @@
     "question/mcq-b86076711664f2f0a3dc54d5": {
       "change": "cd7b7ed142d908fe590f4a3447ee561503e3f67de2710490aafdaa7ed1b2571a",
       "issue": "depth-w2#46"
-    },
-    "question/mcq-ba1b912879fbbbce37493164": {
-      "issue": "polypharmacy-over-coverage-mcq-ba1b912879fbbbce37493164",
-      "change": "a40d0305638b4ec4888ebd5e659197b564566d14fce740d6f56f4371d7e4c7cb"
     },
     "question/mcq-baa689278d944175f77ff81b": {
       "issue": "polypharmacy-over-coverage-mcq-baa689278d944175f77ff81b",
@@ -151344,6 +151406,10 @@
     "question/mcq-bedd0dd0b4be5b1ae8b176b3": {
       "issue": "polypharmacy-over-coverage-mcq-bedd0dd0b4be5b1ae8b176b3",
       "change": "17b0431fd9541e1a65056ed00ae071dc2b902034cfbd87a5cc52eb3dfa887418"
+    },
+    "question/mcq-ba1b912879fbbbce37493164": {
+      "issue": "agy-live-delirium-rehab-mcq-ba1b912879fbbbce37493164",
+      "change": "f6857c4f86f11ebf55d4101ffc05685f50492c963f9e0edd61bf487463f513f0"
     }
   }
 }
