@@ -44515,17 +44515,17 @@
     "kind": "practice",
     "q": "בן 69 לאחר שבץ לפני חודשיים זקוק לעזרה רבה ברחצה ובהלבשה. הוא גר בדירה בדיור מוגן, הכנסתו נמוכה, והוא מבקש מטפלת שתסייע לו בדירתו. מהו מסלול המימון המתאים?",
     "o": [
-      "קצבת שירותים מיוחדים",
-      "קוד לאשפוז סיעודי ממושך",
       "גמלת סיעוד בקהילה",
+      "קוד לאשפוז סיעודי ממושך",
+      "קצבת שירותים מיוחדים",
       "מימון במעון לתשושים"
     ],
-    "c": 2,
+    "c": 0,
     "accepted": [
-      2
+      0
     ],
     "t": "Israeli law / MoH",
-    "explanation": "**גמלת סיעוד ניתנת למי שהגיע לגיל הפרישה, 67 לגבר, ומתגורר בקהילה, כולל דיור מוגן. קצבת שירותים מיוחדים מיועדת למי שנזקק לעזרה לפני גיל הפרישה.**\n\n**א. קצבת שירותים מיוחדים.** הקצבה ניתנת מגיל 18 ועד גיל הפרישה, ומי שפונה אחרי גיל זה זכאי רק אם התקיימו בו התנאים לפניו. היא הייתה רלוונטית אילו השבץ אירע לפני גיל 67 והוא מקבל קצבת נכות כללית.\n**ב. קוד לאשפוז סיעודי ממושך.** הקוד מממן אשפוז במחלקה סיעודית כשאי אפשר לטפל באדם בקהילה. הוא מבקש עזרה אישית בדירתו, שבה אפשר לתת לו אותה.\n**ג. גמלת סיעוד בקהילה.** הוא בן 69, מעל גיל הפרישה לגבר, וזקוק לעזרה רבה בפעולות היומיום. דיור מוגן נחשב מגורים בקהילה לעניין הגמלה, והכנסתו הנמוכה עומדת במבחן ההכנסה.\n**ד. מימון במעון לתשושים.** מסלול זה, דרך לשכת הרווחה, מממן מגורים במחלקת תשושים במעון. הוא היה מתאים אילו נזקק למסגרת מוסדית, ואילו כאן הוא נשאר בדירתו בדיור מוגן.\n\nמלכודת: קצבת שירותים מיוחדים נשמעת מתאימה לנכות לאחר שבץ, אך הוא כבר עבר את גיל הפרישה, ובגיל זה המסלול הוא גמלת סיעוד.\n\nאסמכתא · המוסד לביטוח לאומי, תנאי זכאות לגמלת סיעוד, סעיפים 1, 3 ו־4, וגיל הפרישה לגברים, ותנאי זכאות לקצבת שירותים מיוחדים, וכן משרד הבריאות, טבלת מטופלים שאינם מתאימים לאשפוז סיעודי, עמ׳ 1.",
+    "explanation": "**גמלת סיעוד ניתנת למי שהגיע לגיל הפרישה, 67 לגבר, ומתגורר בקהילה, כולל דיור מוגן. קצבת שירותים מיוחדים מיועדת למי שנזקק לעזרה לפני גיל הפרישה.**\n\n**א. גמלת סיעוד בקהילה.** הוא בן 69, מעל גיל הפרישה לגבר, וזקוק לעזרה רבה בפעולות היומיום. דיור מוגן נחשב מגורים בקהילה לעניין הגמלה, והכנסתו הנמוכה עומדת במבחן ההכנסה.\n**ב. קוד לאשפוז סיעודי ממושך.** הקוד מממן אשפוז במחלקה סיעודית כשאי אפשר לטפל באדם בקהילה. הוא מבקש עזרה אישית בדירתו, שבה אפשר לתת לו אותה.\n**ג. קצבת שירותים מיוחדים.** הקצבה ניתנת מגיל 18 ועד גיל הפרישה, ומי שפונה אחרי גיל זה זכאי רק אם התקיימו בו התנאים לפניו. היא הייתה רלוונטית אילו השבץ אירע לפני גיל 67 והוא מקבל קצבת נכות כללית.\n**ד. מימון במעון לתשושים.** מסלול זה, דרך לשכת הרווחה, מממן מגורים במחלקת תשושים במעון. הוא היה מתאים אילו נזקק למסגרת מוסדית, ואילו כאן הוא נשאר בדירתו בדיור מוגן.\n\nמלכודת: קצבת שירותים מיוחדים נשמעת מתאימה לנכות לאחר שבץ, אך הוא כבר עבר את גיל הפרישה, ובגיל זה המסלול הוא גמלת סיעוד.\n\nאסמכתא · המוסד לביטוח לאומי, תנאי זכאות לגמלת סיעוד, סעיפים 1, 3 ו־4, וגיל הפרישה לגברים, ותנאי זכאות לקצבת שירותים מיוחדים, וכן משרד הבריאות, טבלת מטופלים שאינם מתאימים לאשפוז סיעודי, עמ׳ 1.",
     "ref": "המוסד לביטוח לאומי, תנאי זכאות לגמלת סיעוד, סעיפים 1, 3 ו־4, וגיל הפרישה לגברים, ותנאי זכאות לקצבת שירותים מיוחדים, וכן משרד הבריאות, טבלת מטופלים שאינם מתאימים לאשפוז סיעודי, עמ׳ 1",
     "images": [],
     "topic": 35,
@@ -44546,7 +44546,7 @@
         {
           "prefix": "**",
           "sourceLabel": "א",
-          "body": ". קצבת שירותים מיוחדים.** הקצבה ניתנת מגיל 18 ועד גיל הפרישה, ומי שפונה אחרי גיל זה זכאי רק אם התקיימו בו התנאים לפניו. היא הייתה רלוונטית אילו השבץ אירע לפני גיל 67 והוא מקבל קצבת נכות כללית."
+          "body": ". גמלת סיעוד בקהילה.** הוא בן 69, מעל גיל הפרישה לגבר, וזקוק לעזרה רבה בפעולות היומיום. דיור מוגן נחשב מגורים בקהילה לעניין הגמלה, והכנסתו הנמוכה עומדת במבחן ההכנסה."
         }
       ],
       [
@@ -44560,7 +44560,7 @@
         {
           "prefix": "**",
           "sourceLabel": "ג",
-          "body": ". גמלת סיעוד בקהילה.** הוא בן 69, מעל גיל הפרישה לגבר, וזקוק לעזרה רבה בפעולות היומיום. דיור מוגן נחשב מגורים בקהילה לעניין הגמלה, והכנסתו הנמוכה עומדת במבחן ההכנסה."
+          "body": ". קצבת שירותים מיוחדים.** הקצבה ניתנת מגיל 18 ועד גיל הפרישה, ומי שפונה אחרי גיל זה זכאי רק אם התקיימו בו התנאים לפניו. היא הייתה רלוונטית אילו השבץ אירע לפני גיל 67 והוא מקבל קצבת נכות כללית."
         }
       ],
       [
@@ -226564,17 +226564,17 @@
     "kind": "practice",
     "q": "After posterior hip replacement, a 78-year-old cognitively intact woman manages transfers and stairs. Her surgeon limits hip flexion to 90 degrees. At home she can put on trousers but needs help with socks. Who should take on this problem?",
     "o": [
-      "Occupational therapist",
       "Physical therapist",
+      "Occupational therapist",
       "Prosthetist-orthotist",
       "Home care support worker"
     ],
-    "c": 0,
+    "c": 1,
     "accepted": [
-      0
+      1
     ],
     "t": "Hazzard",
-    "explanation": "**Putting on socks under a hip precaution is an adaptive dressing problem.** Occupational therapy combines assessment of self-care with training in assistive devices such as a sock aid.\n\n**A. Occupational therapist.** A sock aid lets her dress without bending past the prescribed 90 degrees, and selecting it and training her in its use is occupational therapy. She is cognitively intact, so she can learn the device.\n**B. Physical therapist.** Physical therapy would lead if transfers, gait or stairs were still limited. She manages them, leaving a self-care task that needs adaptive equipment.\n**C. Prosthetist-orthotist.** Braces, orthoses and shoe inserts fall within this role, for example after foot drop. She needs a dressing aid, not an orthosis.\n**D. Home care support worker.** A home care support worker would take on daily dressing help if she could not learn to use a device, as in moderate dementia. She is cognitively intact, so training restores her independence.\n\nTrap: Physical therapist tempts after hip replacement, but her transfers and stairs are adequate and the remaining limit is dressing within a hip precaution.\n\nReference · Hazzard 8e, Ch. 55, pp. 822, 823, 829, 832.",
+    "explanation": "**Putting on socks under a hip precaution is an adaptive dressing problem.** Occupational therapy combines assessment of self-care with training in assistive devices such as a sock aid.\n\n**A. Physical therapist.** Physical therapy would lead if transfers, gait or stairs were still limited. She manages them, leaving a self-care task that needs adaptive equipment.\n**B. Occupational therapist.** A sock aid lets her dress without bending past the prescribed 90 degrees, and selecting it and training her in its use is occupational therapy. She is cognitively intact, so she can learn the device.\n**C. Prosthetist-orthotist.** Braces, orthoses and shoe inserts fall within this role, for example after foot drop. She needs a dressing aid, not an orthosis.\n**D. Home care support worker.** A home care support worker would take on daily dressing help if she could not learn to use a device, as in moderate dementia. She is cognitively intact, so training restores her independence.\n\nTrap: Physical therapist tempts after hip replacement, but her transfers and stairs are adequate and the remaining limit is dressing within a hip precaution.\n\nReference · Hazzard 8e, Ch. 55, pp. 822, 823, 829, 832.",
     "ref": "Hazzard 8e, Ch. 55, pp. 822, 823, 829, 832",
     "images": [],
     "topic": 36,
@@ -226596,14 +226596,14 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Occupational therapist.** A sock aid lets her dress without bending past the prescribed 90 degrees, and selecting it and training her in its use is occupational therapy. She is cognitively intact, so she can learn the device."
+          "body": ". Physical therapist.** Physical therapy would lead if transfers, gait or stairs were still limited. She manages them, leaving a self-care task that needs adaptive equipment."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Physical therapist.** Physical therapy would lead if transfers, gait or stairs were still limited. She manages them, leaving a self-care task that needs adaptive equipment."
+          "body": ". Occupational therapist.** A sock aid lets her dress without bending past the prescribed 90 degrees, and selecting it and training her in its use is occupational therapy. She is cognitively intact, so she can learn the device."
         }
       ],
       [
