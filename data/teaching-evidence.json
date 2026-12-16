@@ -146610,6 +146610,558 @@
       "locator": "PDF p. 6",
       "firstSix": "בהעדר הנחיות או החלטות כמפורט בסעיף",
       "sha256": "f8406347202df9a15c91361186a2150d795a57924c6a345c7ae78e83975c78e5"
+    },
+    "question/mcq-1a5043271168d2731eaef882/opening@60e03df6227d4421a335a1d97e356cc0efc45dc0353fc4a6b46a1ad5140a58f9": {
+      "source": "law/חוק זכויות החולה, תשנ_ו-1996.pdf",
+      "locator": "PDF p. 12",
+      "firstSix": "א14 בגיר של המטופל לפי סדר",
+      "sha256": "0ec7a253e01c20e6c1e1c438861bcdec71e9679aedbc0804ae97ea3b7607de54"
+    },
+    "question/mcq-1a5043271168d2731eaef882/option/0@08e3647a10747fc9b91bdd9923c3484b0d2e6e20a959f97a3715d0fee1f8c149": {
+      "source": "law/חוק זכויות החולה, תשנ_ו-1996.pdf",
+      "locator": "PDF p. 12",
+      "firstSix": "א14 בגיר של המטופל לפי סדר",
+      "sha256": "0ec7a253e01c20e6c1e1c438861bcdec71e9679aedbc0804ae97ea3b7607de54"
+    },
+    "question/mcq-1a5043271168d2731eaef882/option/0@15389311c56e68487f91adc03453233614000c16bd2f388500f830fb17ab29c8": {
+      "source": "law/חוק זכויות החולה, תשנ_ו-1996.pdf",
+      "locator": "PDF p. 12",
+      "firstSix": "א14 בגיר של המטופל לפי סדר",
+      "sha256": "0ec7a253e01c20e6c1e1c438861bcdec71e9679aedbc0804ae97ea3b7607de54"
+    },
+    "question/mcq-1a5043271168d2731eaef882/option/1@280dcc8fdf6cc3fcf3627090247e29633c1ab6fa7c792e9162e46a7fff0cf719": {
+      "source": "law/חוק זכויות החולה, תשנ_ו-1996.pdf",
+      "locator": "PDF p. 10",
+      "firstSix": "של קופת החולים או מי שהוא",
+      "sha256": "dfbf685074915a9ba8dc080acbcdb1a5ab99e044748a1f2a34e8f38421cb8bdc"
+    },
+    "question/mcq-1a5043271168d2731eaef882/option/1@482d8905241544d610b658efcaa0cf6b88aa521d9aea3d2f341df15db404afeb": {
+      "source": "law/חוק זכויות החולה, תשנ_ו-1996.pdf",
+      "locator": "PDF p. 13",
+      "firstSix": "על אף האמור בסעיף קטן א",
+      "sha256": "1f199f21fd56e1f786cd84bd8e3693799843e220b0ecbf9ab1ee3b4f72a67c69"
+    },
+    "question/mcq-1a5043271168d2731eaef882/option/2@2783d490cddb063c6d146157a6cf44f8db6a7b04f747a98323a2184b7c895760": {
+      "source": "law/חוק זכויות החולה, תשנ_ו-1996.pdf",
+      "locator": "PDF p. 13",
+      "firstSix": "על אף האמור בסעיף קטן א",
+      "sha256": "1f199f21fd56e1f786cd84bd8e3693799843e220b0ecbf9ab1ee3b4f72a67c69"
+    },
+    "question/mcq-1a5043271168d2731eaef882/option/2@984bcc6286f71309dacade067873de2d61cb7ad110a0cbf61859583321eb323c": {
+      "source": "law/חוק זכויות החולה, תשנ_ו-1996.pdf",
+      "locator": "PDF p. 13",
+      "firstSix": "על אף האמור בסעיף קטן א",
+      "sha256": "1f199f21fd56e1f786cd84bd8e3693799843e220b0ecbf9ab1ee3b4f72a67c69"
+    },
+    "question/mcq-1a5043271168d2731eaef882/option/3@153129b6e5f517da77808f79e0b8d46d13aef0c22b26e9df386d5b48f6a5ad4d": {
+      "source": "law/חוק זכויות החולה, תשנ_ו-1996.pdf",
+      "locator": "PDF p. 12",
+      "firstSix": "א14 בגיר של המטופל לפי סדר",
+      "sha256": "0ec7a253e01c20e6c1e1c438861bcdec71e9679aedbc0804ae97ea3b7607de54"
+    },
+    "question/mcq-1a5043271168d2731eaef882/option/3@7b04d177dbb6c5c9e5848dd5f339c776c1d17e61f2e215d1acaefb8656090fc0": {
+      "source": "law/חוק זכויות החולה, תשנ_ו-1996.pdf",
+      "locator": "PDF p. 12",
+      "firstSix": "א14 בגיר של המטופל לפי סדר",
+      "sha256": "0ec7a253e01c20e6c1e1c438861bcdec71e9679aedbc0804ae97ea3b7607de54"
+    },
+    "question/mcq-1a5043271168d2731eaef882/trap@91f2cb4fcfa7e32725c6b7b9feb76fb26916e23514f20050a7bf54ce6f60977a": {
+      "source": "law/חוק זכויות החולה, תשנ_ו-1996.pdf",
+      "locator": "PDF p. 12",
+      "firstSix": "א14 בגיר של המטופל לפי סדר",
+      "sha256": "0ec7a253e01c20e6c1e1c438861bcdec71e9679aedbc0804ae97ea3b7607de54"
+    },
+    "question/mcq-28be1a814555faa576b30703/opening@4068ec9bd028f03989de0f2cdad9716ab695df6532289eaa1e0fcabfe97bc0da": {
+      "source": "required-reading/10Redefiningtheobligation.pdf",
+      "locator": "PDF p. 3",
+      "firstSix": "במקביל לדיווח יש להבהיר לנבדק כי",
+      "sha256": "74630c464080e7d64d708a9f45b6aea443eccae5130e9f2069fc637ad4f6f51d"
+    },
+    "question/mcq-28be1a814555faa576b30703/option/0@828660f5d9f5e8a4d011f79adce71ac780d7f4aab072b7f2a83bc86cde3c02f5": {
+      "source": "required-reading/10Redefiningtheobligation.pdf",
+      "locator": "PDF p. 4",
+      "firstSix": "נדרש דיווח ר ק כאשר קיימת",
+      "sha256": "31a4957b2d9cc8ef1d2b457d25ee9eb5a7bd8acf90b455d6fbc29d98cd83b5b1"
+    },
+    "question/mcq-28be1a814555faa576b30703/option/0@cc75c940ce1430163923ad25872cf86f79299212e76447ee3d864990681423ad": {
+      "source": "required-reading/10Redefiningtheobligation.pdf",
+      "locator": "PDF p. 3",
+      "firstSix": "במקביל לדיווח יש להבהיר לנבדק כי",
+      "sha256": "74630c464080e7d64d708a9f45b6aea443eccae5130e9f2069fc637ad4f6f51d"
+    },
+    "question/mcq-28be1a814555faa576b30703/option/1@a9bc61b70e2eb8f5a0635bcbee0a5fa71c7f205d724a52c2273ccf395835da58": {
+      "source": "required-reading/10Redefiningtheobligation.pdf",
+      "locator": "PDF p. 3",
+      "firstSix": "תחילת נטילת תרופה עם השפעה זמנית",
+      "sha256": "bbb0e2af1448b43608fcb3617b44c3bfe179aad938fd0608ce0095431244a698"
+    },
+    "question/mcq-28be1a814555faa576b30703/option/1@fd9a6b9f4a08bde922ceecd862035b96bb8a013545ec2871749a30aa749555a6": {
+      "source": "required-reading/10Redefiningtheobligation.pdf",
+      "locator": "PDF p. 3",
+      "firstSix": "במקביל לדיווח יש להבהיר לנבדק כי",
+      "sha256": "74630c464080e7d64d708a9f45b6aea443eccae5130e9f2069fc637ad4f6f51d"
+    },
+    "question/mcq-28be1a814555faa576b30703/option/2@155162114da30914f62ec59cc8bca97aa88c4dc5f294a816100ca512122e54b6": {
+      "source": "required-reading/10Redefiningtheobligation.pdf",
+      "locator": "PDF p. 4",
+      "firstSix": "נדרש דיווח ר ק כאשר קיימת",
+      "sha256": "31a4957b2d9cc8ef1d2b457d25ee9eb5a7bd8acf90b455d6fbc29d98cd83b5b1"
+    },
+    "question/mcq-28be1a814555faa576b30703/option/2@d79167bd833d1531ad34d56edb72def234734979a60f439829aae389c4a386c8": {
+      "source": "required-reading/10Redefiningtheobligation.pdf",
+      "locator": "PDF p. 4",
+      "firstSix": "נדרש דיווח ר ק כאשר קיימת",
+      "sha256": "31a4957b2d9cc8ef1d2b457d25ee9eb5a7bd8acf90b455d6fbc29d98cd83b5b1"
+    },
+    "question/mcq-28be1a814555faa576b30703/option/3@2b087c4d26c3d0453b259c6047d9aa04a550b088d613827fa6b6bc3936852cd4": {
+      "source": "required-reading/10Redefiningtheobligation.pdf",
+      "locator": "PDF p. 4",
+      "firstSix": "נדרש דיווח ר ק כאשר קיימת",
+      "sha256": "31a4957b2d9cc8ef1d2b457d25ee9eb5a7bd8acf90b455d6fbc29d98cd83b5b1"
+    },
+    "question/mcq-28be1a814555faa576b30703/option/3@a180b69cc8d52911cebba1ff716b42c16d358a0f4231590d1e646bf9dc653906": {
+      "source": "required-reading/10Redefiningtheobligation.pdf",
+      "locator": "PDF p. 3",
+      "firstSix": "במקביל לדיווח יש להבהיר לנבדק כי",
+      "sha256": "74630c464080e7d64d708a9f45b6aea443eccae5130e9f2069fc637ad4f6f51d"
+    },
+    "question/mcq-28be1a814555faa576b30703/trap@598fef8b14d81649760f9364b071fafe31e840d2645e583ea19ccb92bbdd550c": {
+      "source": "required-reading/10Redefiningtheobligation.pdf",
+      "locator": "PDF p. 3",
+      "firstSix": "במקביל לדיווח יש להבהיר לנבדק כי",
+      "sha256": "74630c464080e7d64d708a9f45b6aea443eccae5130e9f2069fc637ad4f6f51d"
+    },
+    "question/mcq-4329469d273f6fae840602f5/opening@b9a3aead8654756eeea985058dccd1001f2289a1674ac073ecb8e8cd13e4ce29": {
+      "source": "required-reading/10Redefiningtheobligation.pdf",
+      "locator": "PDF p. 3",
+      "firstSix": "במידה והחליט הרופא על הצורך ב",
+      "sha256": "a8c9111c924976383e58f47617a115913e0e30774c89cc2f300299c8dae89534"
+    },
+    "question/mcq-4329469d273f6fae840602f5/option/0@2c047bb694628d2c197ac81438eb5888d7d8131b2d3cdad16b0e2349ac14a07d": {
+      "source": "required-reading/10Redefiningtheobligation.pdf",
+      "locator": "PDF p. 3",
+      "firstSix": "יש לדווח על מצבים כרוניים קבועים",
+      "sha256": "e22d4655f2b3994146da04b30bcc237f76b205fa18382dba36ae63981a141b43"
+    },
+    "question/mcq-4329469d273f6fae840602f5/option/0@328c2ff176d30ea8579b4421b82b95635e214aeacc596aae4fe21501c8009c09": {
+      "source": "required-reading/10Redefiningtheobligation.pdf",
+      "locator": "PDF p. 3",
+      "firstSix": "אם אושפז אדם בבית חולים במחלקה",
+      "sha256": "ad10404feb666a8dfdf55d358ea4bacb841fafb855ab51314fc5af647eff99bc"
+    },
+    "question/mcq-4329469d273f6fae840602f5/option/1@90b833a412c5b1b97560215e390f420926fa5b53e886f935d0321c5c3cc6d130": {
+      "source": "required-reading/10Redefiningtheobligation.pdf",
+      "locator": "PDF p. 3",
+      "firstSix": "במקביל לדיווח יש להבהיר לנבדק כי",
+      "sha256": "74630c464080e7d64d708a9f45b6aea443eccae5130e9f2069fc637ad4f6f51d"
+    },
+    "question/mcq-4329469d273f6fae840602f5/option/1@d2fa55d985d9d9bd6cb0464417d5428bee5b959cbc37aef52bc41d7000650a6a": {
+      "source": "required-reading/10Redefiningtheobligation.pdf",
+      "locator": "PDF p. 3",
+      "firstSix": "במידה והחליט הרופא על הצורך ב",
+      "sha256": "a8c9111c924976383e58f47617a115913e0e30774c89cc2f300299c8dae89534"
+    },
+    "question/mcq-4329469d273f6fae840602f5/option/2@0e07f5fc06c38032e760c1bcb3871215cf6989196d43d55350c23b08f08d4077": {
+      "source": "required-reading/10Redefiningtheobligation.pdf",
+      "locator": "PDF p. 3",
+      "firstSix": "יש לדווח על מצבים כרוניים קבועים",
+      "sha256": "e22d4655f2b3994146da04b30bcc237f76b205fa18382dba36ae63981a141b43"
+    },
+    "question/mcq-4329469d273f6fae840602f5/option/2@9b8f7e2c57b81d93541da34dff3be0ef803edb11e15fc8735f8ea6be7d7394eb": {
+      "source": "required-reading/10Redefiningtheobligation.pdf",
+      "locator": "PDF p. 3",
+      "firstSix": "תחילת נטילת תרופה עם השפעה זמנית",
+      "sha256": "bbb0e2af1448b43608fcb3617b44c3bfe179aad938fd0608ce0095431244a698"
+    },
+    "question/mcq-4329469d273f6fae840602f5/option/3@8ac78a9aeea70e4b2b4ffe1671631d55ff8994248bee93c2c4a735cfe969dfce": {
+      "source": "required-reading/10Redefiningtheobligation.pdf",
+      "locator": "PDF p. 4",
+      "firstSix": "נדרש דיווח ר ק כאשר קיימת",
+      "sha256": "31a4957b2d9cc8ef1d2b457d25ee9eb5a7bd8acf90b455d6fbc29d98cd83b5b1"
+    },
+    "question/mcq-4329469d273f6fae840602f5/option/3@ffe17d185e7ebb7fbfb7bcb21b33372d41c33682efdce76e918e009db5507f23": {
+      "source": "required-reading/10Redefiningtheobligation.pdf",
+      "locator": "PDF p. 4",
+      "firstSix": "נדרש דיווח ר ק כאשר קיימת",
+      "sha256": "31a4957b2d9cc8ef1d2b457d25ee9eb5a7bd8acf90b455d6fbc29d98cd83b5b1"
+    },
+    "question/mcq-4329469d273f6fae840602f5/trap@bb0c982cb73a6d18f2a183a6f60e4c98699b3a1745e093bd93b1535c52aa06d7": {
+      "source": "required-reading/10Redefiningtheobligation.pdf",
+      "locator": "PDF p. 3",
+      "firstSix": "במקביל לדיווח יש להבהיר לנבדק כי",
+      "sha256": "74630c464080e7d64d708a9f45b6aea443eccae5130e9f2069fc637ad4f6f51d"
+    },
+    "question/mcq-80a2c96e90ddae880ce92af4/opening@62857b8c2264d0e13d095a0d15fde1e307579fd8af436293cf0f466857bd18d8": {
+      "source": "law/חוק זכויות החולה, תשנ_ו-1996.pdf",
+      "locator": "PDF p. 15",
+      "firstSix": "13 על אף הוראות סעיף 15",
+      "sha256": "39175d21fb9c95468f2b1192e15fb36c39bc612826eab02815894119eb2ce5e0"
+    },
+    "question/mcq-80a2c96e90ddae880ce92af4/option/0@1d0f86097fa5652ea44c5fa3203bd01ede4b6518afd9602bcfc233e493fbb716": {
+      "source": "law/חוק זכויות החולה, תשנ_ו-1996.pdf",
+      "locator": "PDF p. 8",
+      "firstSix": "לא יינתן טיפול רפואי למטופל אלא",
+      "sha256": "04c3de9eedc6eac5bb3972755bc6760b496b8f3ab90c6f72a724945ada37b289"
+    },
+    "question/mcq-80a2c96e90ddae880ce92af4/option/0@8f0b39c04fb126e48a33833478de5534cff63369beeae25cac3484908bd1b83d": {
+      "source": "law/חוק זכויות החולה, תשנ_ו-1996.pdf",
+      "locator": "PDF p. 15",
+      "firstSix": "13 על אף הוראות סעיף 15",
+      "sha256": "39175d21fb9c95468f2b1192e15fb36c39bc612826eab02815894119eb2ce5e0"
+    },
+    "question/mcq-80a2c96e90ddae880ce92af4/option/1@de484d0d1c95d2cda9e3d7fd05dbd418697a2d234ed706f639f5330f0f37326a": {
+      "source": "law/חוק זכויות החולה, תשנ_ו-1996.pdf",
+      "locator": "PDF p. 15",
+      "firstSix": "13 על אף הוראות סעיף 15",
+      "sha256": "39175d21fb9c95468f2b1192e15fb36c39bc612826eab02815894119eb2ce5e0"
+    },
+    "question/mcq-80a2c96e90ddae880ce92af4/option/1@e52f20abd5649aea79860df95bcd144a712bacc8b15116d5cd7998fa0b57a60d": {
+      "source": "law/חוק זכויות החולה, תשנ_ו-1996.pdf",
+      "locator": "PDF p. 15",
+      "firstSix": "13 על אף הוראות סעיף 15",
+      "sha256": "39175d21fb9c95468f2b1192e15fb36c39bc612826eab02815894119eb2ce5e0"
+    },
+    "question/mcq-80a2c96e90ddae880ce92af4/option/2@2d19eb4ec9716ab589e4b4030815c773e589feb3e0b827293580988491892b24": {
+      "source": "law/חוק זכויות החולה, תשנ_ו-1996.pdf",
+      "locator": "PDF p. 2",
+      "firstSix": "מטופל חולה וכל המבקש או המקבל",
+      "sha256": "8561a2dc1de7b1022478ea17dd302361fcfe58189cb88a8ee6d9e288f5dfc375"
+    },
+    "question/mcq-80a2c96e90ddae880ce92af4/option/2@47b207fe9e102cd865fcdf16956afdc111aaa85eb278b8c4b868aa6a557f1a17": {
+      "source": "law/חוק זכויות החולה, תשנ_ו-1996.pdf",
+      "locator": "PDF p. 15",
+      "firstSix": "13 על אף הוראות סעיף 15",
+      "sha256": "39175d21fb9c95468f2b1192e15fb36c39bc612826eab02815894119eb2ce5e0"
+    },
+    "question/mcq-80a2c96e90ddae880ce92af4/option/3@30eab090032ed7062f04b6b5172f89e756c469644682ca10489b18d77b73c356": {
+      "source": "law/חוק זכויות החולה, תשנ_ו-1996.pdf",
+      "locator": "PDF p. 8",
+      "firstSix": "לא יינתן טיפול רפואי למטופל אלא",
+      "sha256": "04c3de9eedc6eac5bb3972755bc6760b496b8f3ab90c6f72a724945ada37b289"
+    },
+    "question/mcq-80a2c96e90ddae880ce92af4/option/3@87fddfaad252b2624e2dcf54b7e7ff5acf74ab1c0619634b3447f2ed2307bffb": {
+      "source": "law/חוק זכויות החולה, תשנ_ו-1996.pdf",
+      "locator": "PDF p. 8",
+      "firstSix": "לא יינתן טיפול רפואי למטופל אלא",
+      "sha256": "04c3de9eedc6eac5bb3972755bc6760b496b8f3ab90c6f72a724945ada37b289"
+    },
+    "question/mcq-80a2c96e90ddae880ce92af4/trap@a0f4705b01a78aaebc30aea16b773bee61d6f558d23a846fd32982db248b0bd0": {
+      "source": "law/חוק זכויות החולה, תשנ_ו-1996.pdf",
+      "locator": "PDF p. 15",
+      "firstSix": "13 על אף הוראות סעיף 15",
+      "sha256": "39175d21fb9c95468f2b1192e15fb36c39bc612826eab02815894119eb2ce5e0"
+    },
+    "question/mcq-8de67b970bb8294ae6d6bd8c/opening@a8d093f71601efa91e93121c51976ae454e0530bee9613055e0bfd4eebef2280": {
+      "source": "required-reading/10Redefiningtheobligation.pdf",
+      "locator": "PDF p. 6",
+      "firstSix": "פרטי הרופא המדווח פרטי הנבדק שם",
+      "sha256": "c267867342b2bba60a540810d2cd5b0e7648cf9afbe50febb595b9f330915350"
+    },
+    "question/mcq-8de67b970bb8294ae6d6bd8c/option/0@15b0a81869dedc7b0180dab4729ef0aafe3f02b2a9e5dc823ae6b74d8eee9500": {
+      "source": "required-reading/10Redefiningtheobligation.pdf",
+      "locator": "PDF p. 6",
+      "firstSix": "פרטי הרופא המדווח פרטי הנבדק שם",
+      "sha256": "c267867342b2bba60a540810d2cd5b0e7648cf9afbe50febb595b9f330915350"
+    },
+    "question/mcq-8de67b970bb8294ae6d6bd8c/option/0@4a4f31f668fe6a076d296ec9263e64109edfb586f74b9e6ee7e4b036e1b7ee40": {
+      "source": "required-reading/10Redefiningtheobligation.pdf",
+      "locator": "PDF p. 6",
+      "firstSix": "פרטי הרופא המדווח פרטי הנבדק שם",
+      "sha256": "c267867342b2bba60a540810d2cd5b0e7648cf9afbe50febb595b9f330915350"
+    },
+    "question/mcq-8de67b970bb8294ae6d6bd8c/option/1@4bf8f3ed1c16e837c17c016bad6c7060b2bef9aed3c5c85ced4bf16821f21105": {
+      "source": "required-reading/10Redefiningtheobligation.pdf",
+      "locator": "PDF p. 6",
+      "firstSix": "Foot drop חולשה שיתוק גפה פ",
+      "sha256": "43deb735a5a1ffd33e85565efbe9fbfa51d1754e58ec78ca4c729ce2bfca880e"
+    },
+    "question/mcq-8de67b970bb8294ae6d6bd8c/option/1@83e7ddfa7956b7b8aad436790e2e96446b237b0862bba7c426bd9168fa9a3c21": {
+      "source": "required-reading/10Redefiningtheobligation.pdf",
+      "locator": "PDF p. 6",
+      "firstSix": "Foot drop חולשה שיתוק גפה פ",
+      "sha256": "43deb735a5a1ffd33e85565efbe9fbfa51d1754e58ec78ca4c729ce2bfca880e"
+    },
+    "question/mcq-8de67b970bb8294ae6d6bd8c/option/2@3d4dbb1f9bacbbf93ef571867afd648291365dbcaf266fd06b6a8f8e3e8bbe6f": {
+      "source": "required-reading/10Redefiningtheobligation.pdf",
+      "locator": "PDF p. 6",
+      "firstSix": "פרטי הרופא המדווח פרטי הנבדק שם",
+      "sha256": "c267867342b2bba60a540810d2cd5b0e7648cf9afbe50febb595b9f330915350"
+    },
+    "question/mcq-8de67b970bb8294ae6d6bd8c/option/2@b78410fbacaa2e9e50135824c4e0403828b6caefdc0c1c4a25257dcaf58b3d2a": {
+      "source": "required-reading/10Redefiningtheobligation.pdf",
+      "locator": "PDF p. 4",
+      "firstSix": "דיווח מפורט ו נרחב ככ ל",
+      "sha256": "5840c8bb79e70b5a9ef93563f75ad4fe5bde19b8c7eb95a7bdbefe48c58e963c"
+    },
+    "question/mcq-8de67b970bb8294ae6d6bd8c/option/3@2504186c6941bddd32a1465538206b4285903fb965138e06de8da56534fb24e8": {
+      "source": "required-reading/10Redefiningtheobligation.pdf",
+      "locator": "PDF p. 6",
+      "firstSix": "פרטי הרופא המדווח פרטי הנבדק שם",
+      "sha256": "c267867342b2bba60a540810d2cd5b0e7648cf9afbe50febb595b9f330915350"
+    },
+    "question/mcq-8de67b970bb8294ae6d6bd8c/option/3@3a9f329f9920605e94950a6fa6388d6eff9e35b4d98c830a2d5af755f9f7672e": {
+      "source": "required-reading/10Redefiningtheobligation.pdf",
+      "locator": "PDF p. 3",
+      "firstSix": "במקביל לדיווח יש להבהיר לנבדק כי",
+      "sha256": "74630c464080e7d64d708a9f45b6aea443eccae5130e9f2069fc637ad4f6f51d"
+    },
+    "question/mcq-8de67b970bb8294ae6d6bd8c/trap@c9d34da2dc12de67e45239baadae72813acc894f4a80c98ace01514c192106a8": {
+      "source": "required-reading/10Redefiningtheobligation.pdf",
+      "locator": "PDF p. 5",
+      "firstSix": "5 לעיתים עולה הצורך בקבלת מידע",
+      "sha256": "5ac0ce4f36fff15ba795da4806ca9932c73bd28f01f520457e8839812d291d18"
+    },
+    "question/mcq-a3ae86ca78bbde23da4b622d/opening@59cea10567da3d3374e8ca38fb817c13871984689ceb0834f14010551dcb0a46": {
+      "source": "exam-cited/Dementia - Lancet Commission 2024 (NEWEST).pdf",
+      "locator": "PDF p. 3",
+      "firstSix": "We have added the new additional",
+      "sha256": "c2c49cf753e5277f869eb9e372220e8045ad2ab25d64e95b7a0fdd9756a0cf56"
+    },
+    "question/mcq-a3ae86ca78bbde23da4b622d/opening@d690a509b752f0a31b85c891c47f3c83c579e2925de64e255ad30322f0786fe0": {
+      "source": "exam-cited/Dementia - Lancet Commission 2024 (NEWEST).pdf",
+      "locator": "PDF p. 3",
+      "firstSix": "We have added the new additional",
+      "sha256": "c2c49cf753e5277f869eb9e372220e8045ad2ab25d64e95b7a0fdd9756a0cf56"
+    },
+    "question/mcq-a3ae86ca78bbde23da4b622d/option/0@55eaafc5cb346e1ca0afca01046a85024dfc7a383a6683a0f7343223aca8fba4": {
+      "source": "exam-cited/Dementia - Lancet Commission 2024 (NEWEST).pdf",
+      "locator": "PDF p. 3",
+      "firstSix": "The evidence that treating hearing loss",
+      "sha256": "a2f2a8636cb5a3352b0251f18f55ff04d8205e73716cf45f9fbc55970ce2a3ad"
+    },
+    "question/mcq-a3ae86ca78bbde23da4b622d/option/0@de08391d51a5a1b3cda7599b80c22349356f1e691793d46b0f953ae5679463bf": {
+      "source": "exam-cited/Dementia - Lancet Commission 2024 (NEWEST).pdf",
+      "locator": "PDF p. 3",
+      "firstSix": "There is growing and stronger evidence",
+      "sha256": "dd939c7c9af0071ae7c820d7773d693cbceb1a798d75d5202423bbd701ba57c1"
+    },
+    "question/mcq-a3ae86ca78bbde23da4b622d/option/1@1916e5599fa1a6a0929fbb024e7232b9a202bbd6a71d4feaf008ab99e02164a4": {
+      "source": "exam-cited/Dementia - Lancet Commission 2024 (NEWEST).pdf",
+      "locator": "PDF p. 22",
+      "firstSix": "153 A study of 1 189",
+      "sha256": "2395fbc766f0740e38cb0d7b2b3f854a87ec94cd2ba137bda3ee9a4753ccf824"
+    },
+    "question/mcq-a3ae86ca78bbde23da4b622d/option/1@85849355507d4e637b05e4e3ad68994f6e21cad77fd62a5526cac657ac948e5e": {
+      "source": "exam-cited/Dementia - Lancet Commission 2024 (NEWEST).pdf",
+      "locator": "PDF p. 22",
+      "firstSix": "153 A study of 1 189",
+      "sha256": "2395fbc766f0740e38cb0d7b2b3f854a87ec94cd2ba137bda3ee9a4753ccf824"
+    },
+    "question/mcq-a3ae86ca78bbde23da4b622d/option/2@2fdb2064d0fe232c5045a73f2f2e1269fdedc60cce39deb681353b6c4e052672": {
+      "source": "exam-cited/Dementia - Lancet Commission 2024 (NEWEST).pdf",
+      "locator": "PDF p. 3",
+      "firstSix": "There is also new evidence that",
+      "sha256": "ea09f98f6a8995d287ce7869128a2a442fa4252b7151a2928cf0799744373cac"
+    },
+    "question/mcq-a3ae86ca78bbde23da4b622d/option/2@e5a4dedc733a98d053c4ceb97522d74d97d57739b0e16aeb8f1c0506689dd7e3": {
+      "source": "exam-cited/Dementia - Lancet Commission 2024 (NEWEST).pdf",
+      "locator": "PDF p. 4",
+      "firstSix": "New evidence supports adding vision impairment",
+      "sha256": "a12314de3b762e4e2ce238544eea312fb2859040b7a749a14339243d07611444"
+    },
+    "question/mcq-a3ae86ca78bbde23da4b622d/option/3@2fc36fac9c91e61d6bd824b49e4d9b41a6e0ff00c6981c1f6cb26883dc4d45f6": {
+      "source": "exam-cited/Dementia - Lancet Commission 2024 (NEWEST).pdf",
+      "locator": "PDF p. 3",
+      "firstSix": "3 Executive summary The 2024 update",
+      "sha256": "2caa56e808c9e48adcdfb7f02d0fd5f6529edb17ab0da987f44d4826f570405c"
+    },
+    "question/mcq-a3ae86ca78bbde23da4b622d/option/3@c46ce78b8d1dda6d66697448c1fde86f6f52c57b6a23c612726e22b682d8ce95": {
+      "source": "exam-cited/Dementia - Lancet Commission 2024 (NEWEST).pdf",
+      "locator": "PDF p. 3",
+      "firstSix": "We have added the new additional",
+      "sha256": "c2c49cf753e5277f869eb9e372220e8045ad2ab25d64e95b7a0fdd9756a0cf56"
+    },
+    "question/mcq-a3ae86ca78bbde23da4b622d/trap@03e879bb47e492df07ed54ab057ef2a7e3aab19ddef62b41bba3fd0badd1a2f8": {
+      "source": "exam-cited/Dementia - Lancet Commission 2024 (NEWEST).pdf",
+      "locator": "PDF p. 22",
+      "firstSix": "153 A study of 1 189",
+      "sha256": "2395fbc766f0740e38cb0d7b2b3f854a87ec94cd2ba137bda3ee9a4753ccf824"
+    },
+    "question/mcq-c26e8b54a7e95e8eee3e43f6/opening@7bf932e2ba74781b711484660fc587b28cd4267ebf1c9144b85e345508d22a98": {
+      "source": "exam-cited/Dementia - Lancet Commission 2024 (NEWEST).pdf",
+      "locator": "PDF p. 26",
+      "firstSix": "Excessive alcohol consumption In the previous",
+      "sha256": "91cff8270e604b93732f5d6e1f260c8253b5f6038f2ddcc9ceafde91f620816e"
+    },
+    "question/mcq-c26e8b54a7e95e8eee3e43f6/opening@812474f7d05ccee6367f8dcbfec42c641fd7ff005f07296664c9e01a415cc497": {
+      "source": "exam-cited/Dementia - Lancet Commission 2024 (NEWEST).pdf",
+      "locator": "PDF p. 26",
+      "firstSix": "Excessive alcohol consumption In the previous",
+      "sha256": "91cff8270e604b93732f5d6e1f260c8253b5f6038f2ddcc9ceafde91f620816e"
+    },
+    "question/mcq-c26e8b54a7e95e8eee3e43f6/option/0@cf859a338708819e39998efecfa328c2e36700d666eb04608afd89f2c1603ece": {
+      "source": "exam-cited/Dementia - Lancet Commission 2024 (NEWEST).pdf",
+      "locator": "PDF p. 26",
+      "firstSix": "Excessive alcohol consumption In the previous",
+      "sha256": "91cff8270e604b93732f5d6e1f260c8253b5f6038f2ddcc9ceafde91f620816e"
+    },
+    "question/mcq-c26e8b54a7e95e8eee3e43f6/option/0@f1a55afc8af0664a618a1f003b2456892274429ee94fda971cde1c92fbb5f76b": {
+      "source": "exam-cited/Dementia - Lancet Commission 2024 (NEWEST).pdf",
+      "locator": "PDF p. 26",
+      "firstSix": "Excessive alcohol consumption In the previous",
+      "sha256": "91cff8270e604b93732f5d6e1f260c8253b5f6038f2ddcc9ceafde91f620816e"
+    },
+    "question/mcq-c26e8b54a7e95e8eee3e43f6/option/1@8d46b35c5e04d19daa8531b9e7e501880ddee9cdd7ba99c41b9ac2d1a7201914": {
+      "source": "exam-cited/Dementia - Lancet Commission 2024 (NEWEST).pdf",
+      "locator": "PDF p. 26",
+      "firstSix": "Excessive alcohol consumption In the previous",
+      "sha256": "91cff8270e604b93732f5d6e1f260c8253b5f6038f2ddcc9ceafde91f620816e"
+    },
+    "question/mcq-c26e8b54a7e95e8eee3e43f6/option/2@7f5f13b20a1969f6aeaba72d5abf641f76e60d7a359e4373bad67d83af9914e8": {
+      "source": "exam-cited/Dementia - Lancet Commission 2024 (NEWEST).pdf",
+      "locator": "PDF p. 26",
+      "firstSix": "Excessive alcohol consumption In the previous",
+      "sha256": "91cff8270e604b93732f5d6e1f260c8253b5f6038f2ddcc9ceafde91f620816e"
+    },
+    "question/mcq-c26e8b54a7e95e8eee3e43f6/option/2@a33355d5d53d74fff0be13a2d9c2304157a6f9ac4717dcc9689670578a9b3253": {
+      "source": "exam-cited/Dementia - Lancet Commission 2024 (NEWEST).pdf",
+      "locator": "PDF p. 26",
+      "firstSix": "Excessive alcohol consumption In the previous",
+      "sha256": "91cff8270e604b93732f5d6e1f260c8253b5f6038f2ddcc9ceafde91f620816e"
+    },
+    "question/mcq-c26e8b54a7e95e8eee3e43f6/option/3@7f95903eb1db882e5518ecfc4346dbcb978bd4093cd8912b8c7daac45e3b87b4": {
+      "source": "exam-cited/Dementia - Lancet Commission 2024 (NEWEST).pdf",
+      "locator": "PDF p. 26",
+      "firstSix": "Excessive alcohol consumption In the previous",
+      "sha256": "91cff8270e604b93732f5d6e1f260c8253b5f6038f2ddcc9ceafde91f620816e"
+    },
+    "question/mcq-c26e8b54a7e95e8eee3e43f6/option/3@ccb53aa552ddeedbf244878c31b468e87f74a5228d152d1363db5cec36f9e969": {
+      "source": "exam-cited/Dementia - Lancet Commission 2024 (NEWEST).pdf",
+      "locator": "PDF p. 26",
+      "firstSix": "Excessive alcohol consumption In the previous",
+      "sha256": "91cff8270e604b93732f5d6e1f260c8253b5f6038f2ddcc9ceafde91f620816e"
+    },
+    "question/mcq-c26e8b54a7e95e8eee3e43f6/trap@67d4f668feff0533841b7c19ea07904ce6ff819c48bf08fc72760c853d21d465": {
+      "source": "exam-cited/Dementia - Lancet Commission 2024 (NEWEST).pdf",
+      "locator": "PDF p. 26",
+      "firstSix": "Excessive alcohol consumption In the previous",
+      "sha256": "91cff8270e604b93732f5d6e1f260c8253b5f6038f2ddcc9ceafde91f620816e"
+    },
+    "question/mcq-e015d220187c01e2ae21cf23/opening@acb4be36e2a4d1a8ab4497e6f7b8dd46995dadc4a1df46b46163bd86ebbdcaf0": {
+      "source": "exam-cited/Hearing - Age-related hearing loss NEJM 2024.pdf",
+      "locator": "PDF p. 2",
+      "firstSix": "Symptoms and signs accompanying hearing loss",
+      "sha256": "1f822f8a2491669329473e7152281e6157ae0d036fa27d7d27287b8d1b924006"
+    },
+    "question/mcq-e015d220187c01e2ae21cf23/option/0@78ff3725fe8cd5b9d8ac6f59e55d5a43e3ff54f47d96696f606a422f5eddd602": {
+      "source": "exam-cited/Hearing - Age-related hearing loss NEJM 2024.pdf",
+      "locator": "PDF p. 2",
+      "firstSix": "Symptoms and signs accompanying hearing loss",
+      "sha256": "1f822f8a2491669329473e7152281e6157ae0d036fa27d7d27287b8d1b924006"
+    },
+    "question/mcq-e015d220187c01e2ae21cf23/option/0@ce9ad211a6450f710fcaac8def96579489c9baa749ccdc1f1c54f3ba2d5e6b9a": {
+      "source": "exam-cited/Hearing - Age-related hearing loss NEJM 2024.pdf",
+      "locator": "PDF p. 2",
+      "firstSix": "Symptoms and signs accompanying hearing loss",
+      "sha256": "1f822f8a2491669329473e7152281e6157ae0d036fa27d7d27287b8d1b924006"
+    },
+    "question/mcq-e015d220187c01e2ae21cf23/option/1@03e91524c09d3faf9fea5b37ecc99f1aada9e81dae244a0df4a55848cabb705e": {
+      "source": "exam-cited/Hearing - Age-related hearing loss NEJM 2024.pdf",
+      "locator": "PDF p. 5",
+      "firstSix": "Beginning on October 17 2022 the",
+      "sha256": "2d6353158a86f6e588beac0914bb7b1341badc9b14e4a753a8682e7cb9996e32"
+    },
+    "question/mcq-e015d220187c01e2ae21cf23/option/1@e9af107d143ef41fb8625ba6f635ab7cc6d514867917646fdbdc28549d5724b5": {
+      "source": "exam-cited/Hearing - Age-related hearing loss NEJM 2024.pdf",
+      "locator": "PDF p. 5",
+      "firstSix": "Beginning on October 17 2022 the",
+      "sha256": "2d6353158a86f6e588beac0914bb7b1341badc9b14e4a753a8682e7cb9996e32"
+    },
+    "question/mcq-e015d220187c01e2ae21cf23/option/2@8f142e5f53d91a71df37099451acc5fed7605b66e895abeef9d74c0bccc17c41": {
+      "source": "exam-cited/Hearing - Age-related hearing loss NEJM 2024.pdf",
+      "locator": "PDF p. 7",
+      "firstSix": "Persons who have hearing loss of",
+      "sha256": "9730ddcb92b39033a6ea058403100685b8f2c15c67243dc80436135e7a675fbf"
+    },
+    "question/mcq-e015d220187c01e2ae21cf23/option/2@f7b4aa65eecbf277134a6a79e8143b2aa578a61a590902a70ecfd1902e2ebc97": {
+      "source": "exam-cited/Hearing - Age-related hearing loss NEJM 2024.pdf",
+      "locator": "PDF p. 6",
+      "firstSix": "Prices for a pair of hearing",
+      "sha256": "3fad5fd69fb1ee73d51fd77522ac6c73e83459bfe5e264081369750b35deea39"
+    },
+    "question/mcq-e015d220187c01e2ae21cf23/option/3@3eadf5847452519dcdca5b2c4b628a2643612b873ee23b9b79c47d336560b29b": {
+      "source": "exam-cited/Hearing - Age-related hearing loss NEJM 2024.pdf",
+      "locator": "PDF p. 5",
+      "firstSix": "Beginning on October 17 2022 the",
+      "sha256": "2d6353158a86f6e588beac0914bb7b1341badc9b14e4a753a8682e7cb9996e32"
+    },
+    "question/mcq-e015d220187c01e2ae21cf23/option/3@802306369a3cf1a1131508b7a893d9dee2844d228ffc6067e65ff674a447db61": {
+      "source": "exam-cited/Hearing - Age-related hearing loss NEJM 2024.pdf",
+      "locator": "PDF p. 2",
+      "firstSix": "Symptoms and signs accompanying hearing loss",
+      "sha256": "1f822f8a2491669329473e7152281e6157ae0d036fa27d7d27287b8d1b924006"
+    },
+    "question/mcq-e015d220187c01e2ae21cf23/trap@d2c78183d954b0f1f9a3b90f59f7071bd0c96ff015341df402c8e5c5a644020f": {
+      "source": "exam-cited/Hearing - Age-related hearing loss NEJM 2024.pdf",
+      "locator": "PDF p. 2",
+      "firstSix": "Symptoms and signs accompanying hearing loss",
+      "sha256": "1f822f8a2491669329473e7152281e6157ae0d036fa27d7d27287b8d1b924006"
+    },
+    "question/mcq-e1fe50f3b66f8a0d41d1a999/opening@598c388049a0f60dc13952798eb26fff58508c7f76308198cc40b6dd7dd61bbc": {
+      "source": "law/חוק זכויות החולה, תשנ_ו-1996.pdf",
+      "locator": "PDF p. 5",
+      "firstSix": "א6 בחירתו להלן מלווה יהיה נוכח",
+      "sha256": "1fd245b26d07bcd3f91551c0f2e64c3267e0486e365c59f068c0cd041bf22823"
+    },
+    "question/mcq-e1fe50f3b66f8a0d41d1a999/opening@7a70cd3dd44c4d50fab9726e4313241fe334fc066bf949e711c0c7c3801256b6": {
+      "source": "law/חוק זכויות החולה, תשנ_ו-1996.pdf",
+      "locator": "PDF p. 5",
+      "firstSix": "א6 בחירתו להלן מלווה יהיה נוכח",
+      "sha256": "1fd245b26d07bcd3f91551c0f2e64c3267e0486e365c59f068c0cd041bf22823"
+    },
+    "question/mcq-e1fe50f3b66f8a0d41d1a999/option/0@220a5034f9caeff486c1c0a72cccf7abc446027c1b27a2edb435c70332883a17": {
+      "source": "law/חוק זכויות החולה, תשנ_ו-1996.pdf",
+      "locator": "PDF p. 9",
+      "firstSix": "הסכמה מדעת לטיפול רפואי המנוי בתוספת",
+      "sha256": "84d200ac24b870fe93ba6f33e3b22d9b0788759faabda5d62c619a497dad9095"
+    },
+    "question/mcq-e1fe50f3b66f8a0d41d1a999/option/0@dcfdcc6de47b548c089ffc8a96e22edafd8dccc7025794eca6236c27c18d9f1e": {
+      "source": "law/חוק זכויות החולה, תשנ_ו-1996.pdf",
+      "locator": "PDF p. 18",
+      "firstSix": "העתקה המתייחסת אליו חבר בצוות המטפל",
+      "sha256": "b609202a44db0e7585391afd16874731ba2f841438bdec30ca1d2368b49e8f62"
+    },
+    "question/mcq-e1fe50f3b66f8a0d41d1a999/option/1@608b2a9d6e4ac162db8f7f03800280f4c7b29a46e171138da49200ffb9bbaa30": {
+      "source": "law/חוק זכויות החולה, תשנ_ו-1996.pdf",
+      "locator": "PDF p. 5",
+      "firstSix": "א6 בחירתו להלן מלווה יהיה נוכח",
+      "sha256": "1fd245b26d07bcd3f91551c0f2e64c3267e0486e365c59f068c0cd041bf22823"
+    },
+    "question/mcq-e1fe50f3b66f8a0d41d1a999/option/1@6a25a1a1b013cb46852e33855ae6f476fa1729c8a07a1bd239cd689622f3b944": {
+      "source": "law/חוק זכויות החולה, תשנ_ו-1996.pdf",
+      "locator": "PDF p. 19",
+      "firstSix": "חלה על המטפל או על המוסד",
+      "sha256": "7928bd7550ee8ffff2a81b563a25a182d2d0e2c8ef7a4a5f2381a083776b32fd"
+    },
+    "question/mcq-e1fe50f3b66f8a0d41d1a999/option/2@1b48ac4b076bae196f367f8e103f9ac0c02f6aaf9bf1fdebe739dda4b95f7781": {
+      "source": "law/חוק זכויות החולה, תשנ_ו-1996.pdf",
+      "locator": "PDF p. 15",
+      "firstSix": "13 על אף הוראות סעיף 15",
+      "sha256": "39175d21fb9c95468f2b1192e15fb36c39bc612826eab02815894119eb2ce5e0"
+    },
+    "question/mcq-e1fe50f3b66f8a0d41d1a999/option/2@7b6832c5b536b0180c4741ec5499f0b8e5062ec11f00418c36049c7e204ba7f1": {
+      "source": "law/חוק זכויות החולה, תשנ_ו-1996.pdf",
+      "locator": "PDF p. 7",
+      "firstSix": "א12 רפואית בידי רופא מצא הרופא",
+      "sha256": "56ef6130efdf5806a318bea89febd2c98b6b8d348d891b7f285e564996b300df"
+    },
+    "question/mcq-e1fe50f3b66f8a0d41d1a999/option/3@47ca6341232dab019f0f023e3fdac57ae6df985473d5ff31daa7cb7365089b87": {
+      "source": "law/חוק זכויות החולה, תשנ_ו-1996.pdf",
+      "locator": "PDF p. 5",
+      "firstSix": "א6 בחירתו להלן מלווה יהיה נוכח",
+      "sha256": "1fd245b26d07bcd3f91551c0f2e64c3267e0486e365c59f068c0cd041bf22823"
+    },
+    "question/mcq-e1fe50f3b66f8a0d41d1a999/option/3@4929eaa2334cb904208155ca770d305c8cf3de28a36b8c8faae57afeec845268": {
+      "source": "law/חוק זכויות החולה, תשנ_ו-1996.pdf",
+      "locator": "PDF p. 18",
+      "firstSix": "א20 רפואי לאחר בכל אחד מאלה",
+      "sha256": "116f824de62af276459874a8a339fb8423c17751e2d9b8a6436afe8d37a5e430"
+    },
+    "question/mcq-e1fe50f3b66f8a0d41d1a999/trap@192fc35bf4cb602b57b188b90c1ad118e70583d9202879b55fe635fbdc683105": {
+      "source": "law/חוק זכויות החולה, תשנ_ו-1996.pdf",
+      "locator": "PDF p. 11",
+      "firstSix": "כל הפעולות שלהלן ובלבד שהמטופל אינו",
+      "sha256": "19ac5c9d87779f2b962b31b3c753c9b7806a56843e7d0908229e6361a9d1d18a"
     }
   },
   "corrections": {
