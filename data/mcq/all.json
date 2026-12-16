@@ -227027,20 +227027,20 @@
     "id": "mcq-290d5c9089628e6abf7b00fc",
     "sourceIndex": 3670,
     "kind": "practice",
-    "q": "A 68-year-old immunocompetent man had chickenpox as a teenager and received live zoster vaccine 2 years ago. What zoster vaccination is advised?",
+    "q": "A 68-year-old immunocompetent man reports that his only zoster vaccination was a single subcutaneous injection 2 years ago. Which recombinant zoster vaccine regimen is most appropriate?",
     "o": [
-      "Give the two-dose recombinant vaccine anyway",
-      "Skip the recombinant vaccine after live vaccine",
-      "Wait for an episode of shingles first",
-      "Test for varicella immunity first"
+      "One dose, given at the present visit",
+      "One dose, given after a wait of 2 months",
+      "Two doses, the first after a wait of 2 months",
+      "Two doses, the first at the present visit"
     ],
-    "c": 0,
+    "c": 3,
     "accepted": [
-      0
+      3
     ],
     "t": "Hazzard",
-    "explanation": "**The two-dose recombinant zoster vaccine is recommended from age 50, including after live vaccine. At 70 or older it prevents about 91% of zoster.** Against postherpetic neuralgia, trial efficacy was 88.8% at 70 or older.\n\n**A. Give the two-dose recombinant vaccine anyway.** Two doses of recombinant vaccine are recommended from age 50 even after live vaccine, which prevents only 38% of zoster in adults aged 70 or older.\n**B. Skip the recombinant vaccine after live vaccine.** Prior live vaccine does not exclude him, because recombinant vaccine is recommended for those who previously received live vaccine.\n**C. Wait for an episode of shingles first.** Vaccination aims to prevent zoster, which carries a 30% lifetime risk and complications such as postherpetic neuralgia, rather than to follow it.\n**D. Test for varicella immunity first.** Screening for a history of varicella, verbally or by serology, is not recommended before zoster vaccination, so no test precedes it.\n\nTrap: Skipping the recombinant vaccine after live vaccine tempts because he is already vaccinated, but live vaccine prevents far less zoster, so the recombinant series is still given.\n\nReference · Hazzard 8e, ch. 11, p. 165; Recommendations of the Advisory Committee on Immunization Practices for Use of Herpes Zoster Vaccines, MMWR Morb Mortal Wkly Rep 2018;67(3):103–108.",
-    "ref": "CDC ACIP 2018",
+    "explanation": "**A subcutaneous zoster injection was the live vaccine, which does not reduce the recombinant requirement. This immunocompetent man needs two recombinant doses, and after 2 years he can start now.**\n\n**A. One dose, given at the present visit.** This would be right if the earlier injection had been a first recombinant dose, given intramuscularly, because a delay beyond 6 months does not require restarting the series. His subcutaneous injection was live vaccine, so a single recombinant dose would leave the series incomplete.\n**B. One dose, given after a wait of 2 months.** This would fit a first recombinant dose received this week, because the second is due 2 to 6 months after the first. He has had no recombinant dose.\n**C. Two doses, the first after a wait of 2 months.** This would be right if the live vaccine had been given this week, because expert opinion advises against recombinant vaccine less than 2 months after it. His injection was 2 years ago, so this wait is not needed.\n**D. Two doses, the first at the present visit.** Two recombinant doses are necessary despite earlier live vaccine, with the second given 2 to 6 months after the first. The recommended minimum of 2 months since live vaccine has long passed.\n\nTrap: One dose, given at the present visit, tempts because he has already had one zoster injection, but that subcutaneous injection was live vaccine, so both recombinant doses are still needed.\n\nReference · Hazzard 8e, ch. 11, p. 165; Recommendations of the Advisory Committee on Immunization Practices for Use of Herpes Zoster Vaccines, MMWR Morb Mortal Wkly Rep 2018;67(3):103–108.",
+    "ref": "Hazzard 8e, ch. 11, p. 165; Recommendations of the Advisory Committee on Immunization Practices for Use of Herpes Zoster Vaccines, MMWR Morb Mortal Wkly Rep 2018;67(3):103–108",
     "images": [],
     "topic": 44,
     "law": false,
@@ -227048,46 +227048,46 @@
     "chapterTitle": "PREVENTION AND SCREENING",
     "sourceType": "Hazzard practice",
     "sourceChecked": {
-      "release": "v677",
-      "route": "fix70a-book-check",
+      "release": "v835",
+      "route": "unpark",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 11",
-      "locator": "p. 165",
+      "locator": "Hazzard 8e, ch. 11, p. 165; Recommendations of the Advisory Committee on Immunization Practices for Use of Herpes Zoster Vaccines, MMWR Morb Mortal Wkly Rep 2018;67(3):103–108",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-12T22:40:00+02:00"
+      "changedAt": "2026-12-16T23:08:24+00:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Give the two-dose recombinant vaccine anyway.** Two doses of recombinant vaccine are recommended from age 50 even after live vaccine, which prevents only 38% of zoster in adults aged 70 or older."
+          "body": ". One dose, given at the present visit.** This would be right if the earlier injection had been a first recombinant dose, given intramuscularly, because a delay beyond 6 months does not require restarting the series. His subcutaneous injection was live vaccine, so a single recombinant dose would leave the series incomplete."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Skip the recombinant vaccine after live vaccine.** Prior live vaccine does not exclude him, because recombinant vaccine is recommended for those who previously received live vaccine."
+          "body": ". One dose, given after a wait of 2 months.** This would fit a first recombinant dose received this week, because the second is due 2 to 6 months after the first. He has had no recombinant dose."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Wait for an episode of shingles first.** Vaccination aims to prevent zoster, which carries a 30% lifetime risk and complications such as postherpetic neuralgia, rather than to follow it."
+          "body": ". Two doses, the first after a wait of 2 months.** This would be right if the live vaccine had been given this week, because expert opinion advises against recombinant vaccine less than 2 months after it. His injection was 2 years ago, so this wait is not needed."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Test for varicella immunity first.** Screening for a history of varicella, verbally or by serology, is not recommended before zoster vaccination, so no test precedes it."
+          "body": ". Two doses, the first at the present visit.** Two recombinant doses are necessary despite earlier live vaccine, with the second given 2 to 6 months after the first. The recommended minimum of 2 months since live vaccine has long passed."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**The two-dose recombinant zoster vaccine is recommended from age 50, including after live vaccine. At 70 or older it prevents about 91% of zoster.** Against postherpetic neuralgia, trial efficacy was 88.8% at 70 or older.\n"
+        "text": "**A subcutaneous zoster injection was the live vaccine, which does not reduce the recombinant requirement. This immunocompetent man needs two recombinant doses, and after 2 years he can start now.**\n"
       },
       {
         "options": [
@@ -227110,12 +227110,10 @@
         ]
       },
       {
-        "text": "\nTrap: Skipping the recombinant vaccine after live vaccine tempts because he is already vaccinated, but live vaccine prevents far less zoster, so the recombinant series is still given.\n\nReference · Hazzard 8e, ch. 11, p. 165; Recommendations of the Advisory Committee on Immunization Practices for Use of Herpes Zoster Vaccines, MMWR Morb Mortal Wkly Rep 2018;67(3):103–108."
+        "text": "\nTrap: One dose, given at the present visit, tempts because he has already had one zoster injection, but that subcutaneous injection was live vaccine, so both recombinant doses are still needed.\n\nReference · Hazzard 8e, ch. 11, p. 165; Recommendations of the Advisory Committee on Immunization Practices for Use of Herpes Zoster Vaccines, MMWR Morb Mortal Wkly Rep 2018;67(3):103–108."
       }
     ],
-    "content_changed": true,
-    "retired": true,
-    "retiredReason": "Parked 16.12.2026 by Eias: not yet re-checked under the raised question standard; returns once rewritten."
+    "content_changed": true
   },
   {
     "id": "mcq-5e73c67331c7ed6f086df2c6",
@@ -246760,20 +246758,20 @@
     "id": "mcq-6e1e1d47ac6a085842c8d600",
     "sourceIndex": 4653,
     "kind": "practice",
-    "q": "A 72-year-old man with type 2 diabetes attends a memory clinic for a vascular risk review. Objective testing confirms mild cognitive impairment, but he still manages medications independently with reminders. He tolerates antihypertensive treatment without dizziness or falls and has no advanced organ disease. His glycated hemoglobin is 7.8%, fasting glucose averages 146 mg/dL and bedtime glucose averages 176 mg/dL. Repeated seated pressure averages 132/76 mm Hg. Which measurement lies outside the usual treatment goal for his health category?",
+    "q": "A fit 72-year-old man attends a memory clinic for vascular risk review. Recall is below that expected for his age, but reminders keep him independent. He takes every dose of one blood pressure drug, without dizziness or falls; home readings average 152/86 mm Hg. What is the most appropriate management?",
     "o": [
-      "Hemoglobin A1c level",
-      "Systolic blood pressure",
-      "Fasting glucose average",
-      "Bedtime glucose average"
+      "Accept his current readings as a suitably lenient goal",
+      "Add a second antihypertensive drug and titrate to goal",
+      "Arrange ambulatory monitoring before altering his treatment",
+      "Replace the present drug with a different single agent"
     ],
     "c": 1,
     "accepted": [
       1
     ],
     "t": "Hazzard",
-    "explanation": "**Mild cognitive impairment places him in the intermediate group despite independence. Systolic pressure exceeds the usual goal below 130 mm Hg.**\n\n**A. Hemoglobin A1c level.** His 7.8% remains below the intermediate group's goal of 8.0%.\n**B. Systolic blood pressure.** A systolic average of 132 mm Hg exceeds the target despite a diastolic value below 80 mm Hg.\n**C. Fasting glucose average.** His 146 mg/dL falls within the fasting range of 90 to 150 mg/dL.\n**D. Bedtime glucose average.** At 176 mg/dL he remains inside the bedtime range of 100 to 180 mg/dL.\n\nTrap: The fasting glucose average exceeds the ceiling of 130 mg/dL for healthy older adults, but that category requires intact cognition.\n\nReference · Hazzard 8e, ch. 59, pp. 896, 915 and American Diabetes Association, Older Adults, Diabetes Care 2026, recommendation 13.9 and Table 13.2, PDF pp. 6, 8.",
-    "ref": "Hazzard 8e, ch. 59, pp. 896, 915 and American Diabetes Association, Older Adults, Diabetes Care 2026, recommendation 13.9 and Table 13.2, PDF pp. 6, 8",
+    "explanation": "**Memory complaints alone are no reason to relax vascular care. This fit man's pressure remains high, so treatment is intensified in line with cardiovascular prevention, allowing for comorbidity, quality of life, cost and life expectancy.**\n\n**A. Accept his current readings as a suitably lenient goal.** His systolic average of 152 mm Hg is above even the 140 mm Hg goal that was the earlier standard. A lenient goal would suit a man whose advanced comorbidity and short life expectancy outweighed the benefit.\n**B. Add a second antihypertensive drug and titrate to goal.** His pressure stays high despite full adherence, and he has no dizziness or falls. Vascular risk treatment has known cardiovascular benefits that may reduce stroke and other contributors to cognitive decline.\n**C. Arrange ambulatory monitoring before altering his treatment.** His home readings already show a raised average, so this step would mainly delay treatment. It would come first if the only high value were a single clinic reading.\n**D. Replace the present drug with a different single agent.** Nothing suggests that the present drug is harming him, and his problem is inadequate control. A replacement would suit a troublesome adverse effect from that drug when pressure was already at goal.\n\nTrap: Accepting a suitably lenient goal is tempting because trials have not conclusively shown that treating vascular risk delays Alzheimer disease, but the cardiovascular benefits are known and this man is fit.\n\nReference · Hazzard 8e, ch. 59, pp. 896, 915.",
+    "ref": "Hazzard 8e, ch. 59, pp. 896, 915",
     "images": [],
     "topic": 6,
     "law": false,
@@ -246783,46 +246781,46 @@
     "source": "drill",
     "drillNumber": 1,
     "sourceChecked": {
-      "release": "practice-rewrite-1",
-      "route": "practice-rewrite",
+      "release": "v835",
+      "route": "unpark",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 59",
-      "locator": "Hazzard 8e, ch. 59, pp. 896, 915 and American Diabetes Association, Older Adults, Diabetes Care 2026, recommendation 13.9 and Table 13.2, PDF pp. 6, 8",
+      "locator": "Hazzard 8e, ch. 59, pp. 896, 915",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-15T21:40:42+00:00"
+      "changedAt": "2026-12-16T23:08:24+00:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Hemoglobin A1c level.** His 7.8% remains below the intermediate group's goal of 8.0%."
+          "body": ". Accept his current readings as a suitably lenient goal.** His systolic average of 152 mm Hg is above even the 140 mm Hg goal that was the earlier standard. A lenient goal would suit a man whose advanced comorbidity and short life expectancy outweighed the benefit."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Systolic blood pressure.** A systolic average of 132 mm Hg exceeds the target despite a diastolic value below 80 mm Hg."
+          "body": ". Add a second antihypertensive drug and titrate to goal.** His pressure stays high despite full adherence, and he has no dizziness or falls. Vascular risk treatment has known cardiovascular benefits that may reduce stroke and other contributors to cognitive decline."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Fasting glucose average.** His 146 mg/dL falls within the fasting range of 90 to 150 mg/dL."
+          "body": ". Arrange ambulatory monitoring before altering his treatment.** His home readings already show a raised average, so this step would mainly delay treatment. It would come first if the only high value were a single clinic reading."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Bedtime glucose average.** At 176 mg/dL he remains inside the bedtime range of 100 to 180 mg/dL."
+          "body": ". Replace the present drug with a different single agent.** Nothing suggests that the present drug is harming him, and his problem is inadequate control. A replacement would suit a troublesome adverse effect from that drug when pressure was already at goal."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Mild cognitive impairment places him in the intermediate group despite independence. Systolic pressure exceeds the usual goal below 130 mm Hg.**\n"
+        "text": "**Memory complaints alone are no reason to relax vascular care. This fit man's pressure remains high, so treatment is intensified in line with cardiovascular prevention, allowing for comorbidity, quality of life, cost and life expectancy.**\n"
       },
       {
         "options": [
@@ -246845,12 +246843,10 @@
         ]
       },
       {
-        "text": "\nTrap: The fasting glucose average exceeds the ceiling of 130 mg/dL for healthy older adults, but that category requires intact cognition.\n\nReference · Hazzard 8e, ch. 59, pp. 896, 915 and American Diabetes Association, Older Adults, Diabetes Care 2026, recommendation 13.9 and Table 13.2, PDF pp. 6, 8."
+        "text": "\nTrap: Accepting a suitably lenient goal is tempting because trials have not conclusively shown that treating vascular risk delays Alzheimer disease, but the cardiovascular benefits are known and this man is fit.\n\nReference · Hazzard 8e, ch. 59, pp. 896, 915."
       }
     ],
-    "content_changed": true,
-    "retired": true,
-    "retiredReason": "Parked 16.12.2026 by Eias: not yet re-checked under the raised question standard; returns once rewritten."
+    "content_changed": true
   },
   {
     "id": "mcq-5e4d7a03b9fecb19946ba0df",
@@ -247048,20 +247044,20 @@
     "id": "mcq-d82e28869794045b5f18c177",
     "sourceIndex": 4656,
     "kind": "practice",
-    "q": "A man developed amnestic Alzheimer dementia at 79. His four children, aged 61 to 68, join a familial risk study. All have abnormal amyloid imaging and tau uptake confined to the medial temporal region. His sons aged 61 and 65 carry two apolipoprotein E epsilon 4 alleles each. His daughters aged 63 and 68 each carry one. A loss-of-function variant in the gene SORL1 is present in both daughters and the youngest sibling. Formal testing is normal in three participants. The eldest has impaired memory but remains independent. Under a clinical-biological approach, which relative qualifies as presymptomatic on genetic grounds?",
+    "q": "A cognitively normal 58-year-old woman, whose mother developed Alzheimer dementia at 80, asks about her genetic result. Testing detects the apolipoprotein E epsilon 4 allele, inherited from both parents. Which best describes her risk of Alzheimer disease?",
     "o": [
-      "The man aged 65",
-      "The woman aged 63",
-      "The man aged 61",
-      "The woman aged 68"
+      "About 12 times the baseline risk",
+      "Reduced below the baseline risk",
+      "About 4 times the baseline risk",
+      "Unchanged from the baseline risk"
     ],
-    "c": 2,
+    "c": 0,
     "accepted": [
-      2
+      0
     ],
     "t": "Hazzard",
-    "explanation": "**Combined epsilon 4 homozygosity and loss of SORL1 function support a presymptomatic designation in a cognitively normal person. The epsilon 4 genotype alone confers susceptibility.**\n\n**A. The man aged 65.** Tau confined to medial temporal regions with amyloid positivity fits an at-risk profile. He lacks the additional variant required for this genetic combination.\n**B. The woman aged 63.** She carries the loss-of-function variant but has just one epsilon 4 allele, short of the homozygosity requirement.\n**C. The man aged 61.** He has two epsilon 4 alleles plus a loss-of-function variant in SORL1 and remains cognitively intact.\n**D. The woman aged 68.** Her objective memory impairment with preserved independence places her in the prodromal group rather than a presymptomatic category.\n\nTrap: The woman aged 63 carries the same additional variant, but the high-risk combination requires two epsilon 4 alleles.\n\nReference · Hazzard 8e, ch. 59, pp. 895, 897–898 and Dubois et al., JAMA Neurol 2024, International Working Group lexicon, Box, PDF p. 3.",
-    "ref": "Hazzard 8e, ch. 59, pp. 895, 897–898 and Dubois et al., JAMA Neurol 2024, International Working Group lexicon, Box, PDF p. 3",
+    "explanation": "**Receiving apolipoprotein E epsilon 4 from both parents means two copies, which raise the risk of Alzheimer disease about 12-fold, although the genotype alone does not cause the disease.**\n\n**A. About 12 times the baseline risk.** Inheritance from both parents gives her two epsilon 4 alleles, the genotype linked to this increase. Unlike a familial Alzheimer mutation, it is insufficient by itself to cause the disease.\n**B. Reduced below the baseline risk.** Protection is linked to the epsilon 2 allele, whereas both of her copies are epsilon 4. This would fit a woman who carried epsilon 2 and no epsilon 4.\n**C. About 4 times the baseline risk.** This increase applies to a single copy of epsilon 4. It would be right if one parent had passed on epsilon 4 and the other epsilon 3.\n**D. Unchanged from the baseline risk.** Epsilon 4 raises susceptibility, so her result does change her risk. This would fit two epsilon 3 alleles, with neither the risk allele nor the protective one.\n\nTrap: About 4 times the baseline risk is the tempting figure for this allele, but it describes one copy, and she received a copy from each parent.\n\nReference · Hazzard 8e, ch. 59, pp. 895, 898.",
+    "ref": "Hazzard 8e, ch. 59, pp. 895, 898",
     "images": [],
     "topic": 6,
     "law": false,
@@ -247075,34 +247071,34 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". The man aged 65.** Tau confined to medial temporal regions with amyloid positivity fits an at-risk profile. He lacks the additional variant required for this genetic combination."
+          "body": ". About 12 times the baseline risk.** Inheritance from both parents gives her two epsilon 4 alleles, the genotype linked to this increase. Unlike a familial Alzheimer mutation, it is insufficient by itself to cause the disease."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". The woman aged 63.** She carries the loss-of-function variant but has just one epsilon 4 allele, short of the homozygosity requirement."
+          "body": ". Reduced below the baseline risk.** Protection is linked to the epsilon 2 allele, whereas both of her copies are epsilon 4. This would fit a woman who carried epsilon 2 and no epsilon 4."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". The man aged 61.** He has two epsilon 4 alleles plus a loss-of-function variant in SORL1 and remains cognitively intact."
+          "body": ". About 4 times the baseline risk.** This increase applies to a single copy of epsilon 4. It would be right if one parent had passed on epsilon 4 and the other epsilon 3."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". The woman aged 68.** Her objective memory impairment with preserved independence places her in the prodromal group rather than a presymptomatic category."
+          "body": ". Unchanged from the baseline risk.** Epsilon 4 raises susceptibility, so her result does change her risk. This would fit two epsilon 3 alleles, with neither the risk allele nor the protective one."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Combined epsilon 4 homozygosity and loss of SORL1 function support a presymptomatic designation in a cognitively normal person. The epsilon 4 genotype alone confers susceptibility.**\n"
+        "text": "**Receiving apolipoprotein E epsilon 4 from both parents means two copies, which raise the risk of Alzheimer disease about 12-fold, although the genotype alone does not cause the disease.**\n"
       },
       {
         "options": [
@@ -247125,20 +247121,18 @@
         ]
       },
       {
-        "text": "\nTrap: The woman aged 63 carries the same additional variant, but the high-risk combination requires two epsilon 4 alleles.\n\nReference · Hazzard 8e, ch. 59, pp. 895, 897–898 and Dubois et al., JAMA Neurol 2024, International Working Group lexicon, Box, PDF p. 3."
+        "text": "\nTrap: About 4 times the baseline risk is the tempting figure for this allele, but it describes one copy, and she received a copy from each parent.\n\nReference · Hazzard 8e, ch. 59, pp. 895, 898."
       }
     ],
     "sourceChecked": {
-      "release": "practice-rewrite-1",
-      "route": "practice-rewrite",
+      "release": "v835",
+      "route": "unpark",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 59",
-      "locator": "Hazzard 8e, ch. 59, pp. 895, 897–898 and Dubois et al., JAMA Neurol 2024, International Working Group lexicon, Box, PDF p. 3",
+      "locator": "Hazzard 8e, ch. 59, pp. 895, 898",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-15T21:40:42+00:00"
+      "changedAt": "2026-12-16T23:08:24+00:00"
     },
-    "content_changed": true,
-    "retired": true,
-    "retiredReason": "Parked 16.12.2026 by Eias: not yet re-checked under the raised question standard; returns once rewritten."
+    "content_changed": true
   },
   {
     "id": "mcq-0ae873b6b487cff2c570ddef",
@@ -247432,20 +247426,20 @@
     "id": "mcq-33556e3a482db3d663e9bde5",
     "sourceIndex": 4660,
     "kind": "practice",
-    "q": "A 76-year-old woman attends a stroke clinic 5 months after a small left thalamic infarct. For 2 years before the event her daughter recorded increasingly frequent repetition and errors managing bills. Testing already showed impaired learning and planning, and her daughter had taken over payments. At the infarct she abruptly lost the ability to follow multistep instructions. Attention and processing speed remain substantially below her previous scores. The remainder of the scan shows mild white matter change. Which clinical formulation best accounts for the entire course?",
+    "q": "A 76-year-old woman has had 2 years of worsening recall and increasing trouble paying bills. Five months ago she had a small left thalamic infarct. Since that day she has been newly unable to follow multistep instructions. Which diagnosis best explains her course?",
     "o": [
-      "Probable Alzheimer dementia with progression",
-      "Combined Alzheimer and vascular dementia",
-      "Possible Alzheimer dementia of abrupt onset",
-      "Dementia attributable to the infarct alone"
+      "Probable dementia due to Alzheimer disease",
+      "Probable dementia due to Lewy body disease",
+      "Mixed dementia, Alzheimer and vascular",
+      "Mixed dementia, Lewy body and vascular"
     ],
-    "c": 1,
+    "c": 2,
     "accepted": [
-      1
+      2
     ],
     "t": "Hazzard",
-    "explanation": "**Combined Alzheimer and vascular dementia best explains progressive amnesia followed by a persistent stroke-related decline. A single strategically placed infarct can contribute.**\n\n**A. Probable Alzheimer dementia with progression.** A stroke linked to worsening cognition precludes this level of clinical certainty even with limited white matter change.\n**B. Combined Alzheimer and vascular dementia.** The earlier amnestic syndrome is complicated by a new deficit temporally linked to a thalamic infarct. Persistence at 5 months exceeds the 3-month interval for the vascular deficit.\n**C. Possible Alzheimer dementia of abrupt onset.** This category fits sudden onset of the cognitive syndrome. Her progressive learning and planning problems were already evident for 2 years before the abrupt step.\n**D. Dementia attributable to the infarct alone.** The infarct fails to explain the gradual decline that preceded it. Dependence for finances already established functional interference before the stroke.\n\nTrap: Probable Alzheimer dementia with progression overlooks the timing of the step down, which matters even with a single infarct.\n\nReference · Hazzard 8e, ch. 59, pp. 895, 904, 908, Table 59-1 and Figure 59-3. McKhann et al., Alzheimers Dement 2011, sections 4–5 and VasCog-2-WSO criteria, JAMA Neurol 2025, Box 2, PDF p. 5.",
-    "ref": "Hazzard 8e, ch. 59, pp. 895, 904, 908, Table 59-1 and Figure 59-3. McKhann et al., Alzheimers Dement 2011, sections 4–5 and VasCog-2-WSO criteria, JAMA Neurol 2025, Box 2, PDF p. 5",
+    "explanation": "**Gradual decline in memory and complex tasks, followed by a new deficit dating from a stroke, points to mixed dementia: Alzheimer disease plus vascular injury.**\n\n**A. Probable dementia due to Alzheimer disease.** Her first 2 years fit, but this label is not applied when a stroke is temporally related to worsening cognition. It would be right if no new deficit had followed the infarct.\n**B. Probable dementia due to Lewy body disease.** No fluctuating cognition, recurrent visual hallucinations or parkinsonism is described. It would be right if these features accompanied her gradual decline and there had been no infarct or sudden change.\n**C. Mixed dementia, Alzheimer and vascular.** Insidious loss of recall and difficulty with complex tasks preceded the infarct, and a new deficit dates from it. Gradual symptoms before a temporally related stroke point to both processes.\n**D. Mixed dementia, Lewy body and vascular.** A vascular contribution fits, but nothing suggests Lewy body disease as the gradual process. It would be right if recurrent visual hallucinations and parkinsonism were part of this history.\n\nTrap: Probable dementia due to Alzheimer disease is tempting because the early course is typical, but a stroke temporally related to worsening excludes that label, even when the infarct is single and small.\n\nReference · Hazzard 8e, ch. 59, Table 59-1, p. 895; Figure 59-3, p. 904; Table 59-5, p. 908.",
+    "ref": "Hazzard 8e, ch. 59, Table 59-1, p. 895; Figure 59-3, p. 904; Table 59-5, p. 908",
     "images": [],
     "topic": 6,
     "law": false,
@@ -247455,46 +247449,46 @@
     "source": "drill",
     "drillNumber": 15,
     "sourceChecked": {
-      "release": "practice-rewrite-1",
-      "route": "practice-rewrite",
+      "release": "v835",
+      "route": "unpark",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 59",
-      "locator": "Hazzard 8e, ch. 59, pp. 895, 904, 908, Table 59-1 and Figure 59-3. McKhann et al., Alzheimers Dement 2011, sections 4–5 and VasCog-2-WSO criteria, JAMA Neurol 2025, Box 2, PDF p. 5",
+      "locator": "Hazzard 8e, ch. 59, Table 59-1, p. 895; Figure 59-3, p. 904; Table 59-5, p. 908",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-15T21:40:42+00:00"
+      "changedAt": "2026-12-16T23:08:24+00:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Probable Alzheimer dementia with progression.** A stroke linked to worsening cognition precludes this level of clinical certainty even with limited white matter change."
+          "body": ". Probable dementia due to Alzheimer disease.** Her first 2 years fit, but this label is not applied when a stroke is temporally related to worsening cognition. It would be right if no new deficit had followed the infarct."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Combined Alzheimer and vascular dementia.** The earlier amnestic syndrome is complicated by a new deficit temporally linked to a thalamic infarct. Persistence at 5 months exceeds the 3-month interval for the vascular deficit."
+          "body": ". Probable dementia due to Lewy body disease.** No fluctuating cognition, recurrent visual hallucinations or parkinsonism is described. It would be right if these features accompanied her gradual decline and there had been no infarct or sudden change."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Possible Alzheimer dementia of abrupt onset.** This category fits sudden onset of the cognitive syndrome. Her progressive learning and planning problems were already evident for 2 years before the abrupt step."
+          "body": ". Mixed dementia, Alzheimer and vascular.** Insidious loss of recall and difficulty with complex tasks preceded the infarct, and a new deficit dates from it. Gradual symptoms before a temporally related stroke point to both processes."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Dementia attributable to the infarct alone.** The infarct fails to explain the gradual decline that preceded it. Dependence for finances already established functional interference before the stroke."
+          "body": ". Mixed dementia, Lewy body and vascular.** A vascular contribution fits, but nothing suggests Lewy body disease as the gradual process. It would be right if recurrent visual hallucinations and parkinsonism were part of this history."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Combined Alzheimer and vascular dementia best explains progressive amnesia followed by a persistent stroke-related decline. A single strategically placed infarct can contribute.**\n"
+        "text": "**Gradual decline in memory and complex tasks, followed by a new deficit dating from a stroke, points to mixed dementia: Alzheimer disease plus vascular injury.**\n"
       },
       {
         "options": [
@@ -247517,12 +247511,10 @@
         ]
       },
       {
-        "text": "\nTrap: Probable Alzheimer dementia with progression overlooks the timing of the step down, which matters even with a single infarct.\n\nReference · Hazzard 8e, ch. 59, pp. 895, 904, 908, Table 59-1 and Figure 59-3. McKhann et al., Alzheimers Dement 2011, sections 4–5 and VasCog-2-WSO criteria, JAMA Neurol 2025, Box 2, PDF p. 5."
+        "text": "\nTrap: Probable dementia due to Alzheimer disease is tempting because the early course is typical, but a stroke temporally related to worsening excludes that label, even when the infarct is single and small.\n\nReference · Hazzard 8e, ch. 59, Table 59-1, p. 895; Figure 59-3, p. 904; Table 59-5, p. 908."
       }
     ],
-    "content_changed": true,
-    "retired": true,
-    "retiredReason": "Parked 16.12.2026 by Eias: not yet re-checked under the raised question standard; returns once rewritten."
+    "content_changed": true
   },
   {
     "id": "mcq-0fab0a62ed2d40cd490ed1da",
