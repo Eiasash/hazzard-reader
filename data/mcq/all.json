@@ -584982,5 +584982,445 @@
       "locator": "ch. 101, p. 1612; ch. 52, pp. 780 and 782",
       "outcome": "VERIFIED"
     }
+  },
+  {
+    "id": "mcq-dd5191fb5e0d6188c245a9c2",
+    "sourceIndex": 30155,
+    "kind": "practice",
+    "q": "An 81-year-old man becomes pale and limp in a dentist's chair kept upright after a local anesthetic injection. His arms jerk for about 5 seconds, and he is fully oriented within a minute, without muscle aching. No focal deficits follow. Which explanation fits the jerking?",
+    "o": [
+      "Syncope with convulsive jerks",
+      "Generalized tonic-clonic seizure",
+      "Focal impaired-awareness seizure",
+      "Basilar artery ischemic attack"
+    ],
+    "c": 0,
+    "accepted": [
+      0
+    ],
+    "t": "Harrison 22e",
+    "explanation": "**A brief period of 1 to 10 seconds of convulsive motor activity is often seen at the onset of syncope, especially if the patient stays upright. Confusion and disorientation are much less prominent after syncope than after a seizure.**\n\n**A. Syncope with convulsive jerks.** Jerks of about 5 seconds while kept upright in a chair fit convulsive syncope, because cerebral perfusion stays low.\n**B. Generalized tonic-clonic seizure.** A seizure brings motor activity lasting more than 15 seconds and postictal disorientation, whereas his jerks lasted 5 seconds.\n**C. Focal impaired-awareness seizure.** Seizures are followed by disorientation and sleepiness for many minutes to hours, whereas he was oriented within a minute.\n**D. Basilar artery ischemic attack.** Basilar transient ischemia appears in the differential of seizures, but he had no focal deficits.\n\nTrap: Generalized tonic-clonic seizure is the reflex reading of jerking, but seizure movements last more than 15 seconds and leave disorientation.\n\nReference · Harrison 22e, Ch. 436, pp. 3418–3419.",
+    "ref": "Harrison 22e, Ch. 436, pp. 3418–3419",
+    "images": [],
+    "topic": 79,
+    "law": false,
+    "chapter": "ima-harrison-22e-ch436",
+    "chapterTitle": "Harrison 22e ch. 436 – Seizures and Epilepsy",
+    "sourceType": "Hazzard practice",
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Syncope with convulsive jerks.** Jerks of about 5 seconds while kept upright in a chair fit convulsive syncope, because cerebral perfusion stays low."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Generalized tonic-clonic seizure.** A seizure brings motor activity lasting more than 15 seconds and postictal disorientation, whereas his jerks lasted 5 seconds."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Focal impaired-awareness seizure.** Seizures are followed by disorientation and sleepiness for many minutes to hours, whereas he was oriented within a minute."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Basilar artery ischemic attack.** Basilar transient ischemia appears in the differential of seizures, but he had no focal deficits."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**A brief period of 1 to 10 seconds of convulsive motor activity is often seen at the onset of syncope, especially if the patient stays upright. Confusion and disorientation are much less prominent after syncope than after a seizure.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Generalized tonic-clonic seizure is the reflex reading of jerking, but seizure movements last more than 15 seconds and leave disorientation.\n\nReference · Harrison 22e, Ch. 436, pp. 3418–3419."
+      }
+    ],
+    "sourceChecked": {
+      "source": "Harrison 22e",
+      "locator": "Ch. 436, pp. 3418–3419",
+      "outcome": "VERIFIED"
+    }
+  },
+  {
+    "id": "mcq-a4e2b13e90c8decf3ea85990",
+    "sourceIndex": 30156,
+    "kind": "practice",
+    "q": "A 79-year-old woman with a prior stroke has had two unprovoked focal seizures with impaired awareness. She takes warfarin, has osteoporosis, a sodium of 131 mmol/L and platelets of 95 billion/L. Which antiseizure drug suits her best?",
+    "o": [
+      "Carbamazepine",
+      "Phenytoin",
+      "Levetiracetam",
+      "Valproic acid"
+    ],
+    "c": 2,
+    "accepted": [
+      2
+    ],
+    "t": "Harrison 22e",
+    "explanation": "**Levetiracetam has no known clinically relevant drug interactions, making it especially useful in older adults and patients on other medications. Long-term use of some antiseizure drugs, especially in older adults, can lead to osteoporosis.**\n\n**A. Carbamazepine.** Carbamazepine can cause hyponatremia, and her sodium is already 131 mmol/L.\n**B. Phenytoin.** Long-term use of older agents can lead to osteoporosis in older adults, and she already has osteoporosis.\n**C. Levetiracetam.** It has no known clinically relevant drug interactions, which suits her warfarin, low sodium and low platelets.\n**D. Valproic acid.** Valproic acid can cause thrombocytopenia, and her platelets are already 95 billion/L while she takes warfarin.\n\nTrap: Carbamazepine is a standard first-line drug for focal seizures, but it can lower her sodium further.\n\nReference · Harrison 22e, Ch. 436, pp. 3420–3423.",
+    "ref": "Harrison 22e, Ch. 436, pp. 3420–3423",
+    "images": [],
+    "topic": 79,
+    "law": false,
+    "chapter": "ima-harrison-22e-ch436",
+    "chapterTitle": "Harrison 22e ch. 436 – Seizures and Epilepsy",
+    "sourceType": "Hazzard practice",
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Carbamazepine.** Carbamazepine can cause hyponatremia, and her sodium is already 131 mmol/L."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Phenytoin.** Long-term use of older agents can lead to osteoporosis in older adults, and she already has osteoporosis."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Levetiracetam.** It has no known clinically relevant drug interactions, which suits her warfarin, low sodium and low platelets."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Valproic acid.** Valproic acid can cause thrombocytopenia, and her platelets are already 95 billion/L while she takes warfarin."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**Levetiracetam has no known clinically relevant drug interactions, making it especially useful in older adults and patients on other medications. Long-term use of some antiseizure drugs, especially in older adults, can lead to osteoporosis.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Carbamazepine is a standard first-line drug for focal seizures, but it can lower her sodium further.\n\nReference · Harrison 22e, Ch. 436, pp. 3420–3423."
+      }
+    ],
+    "sourceChecked": {
+      "source": "Harrison 22e",
+      "locator": "Ch. 436, pp. 3420–3423",
+      "outcome": "VERIFIED"
+    }
+  },
+  {
+    "id": "mcq-7d6ba9d8796ba1f38fad8afe",
+    "sourceIndex": 30157,
+    "kind": "practice",
+    "q": "A 76-year-old woman had a first generalized tonic-clonic seizure at home 6 hours ago. She is now back to her baseline, afebrile, without neck stiffness or focal deficits. Glucose, electrolytes, calcium and magnesium are normal. Which brain imaging plan fits?",
+    "o": [
+      "Emergency computed tomography tonight",
+      "No brain imaging is needed",
+      "Positron emission tomography",
+      "Brain magnetic resonance within days"
+    ],
+    "c": 3,
+    "accepted": [
+      3
+    ],
+    "t": "Harrison 22e",
+    "explanation": "**Almost all patients with new-onset seizures should have brain imaging to look for a structural cause. Without suspected infection or mass lesion, magnetic resonance imaging within a few days of the initial evaluation is usually appropriate.**\n\n**A. Emergency computed tomography tonight.** Emergency computed tomography is for suspected infection or mass lesion when magnetic resonance is not available, and she is afebrile without focal deficits.\n**B. No brain imaging is needed.** Almost all patients with new-onset seizures should have brain imaging to find an underlying structural cause.\n**C. Positron emission tomography.** Functional imaging is used for medically refractory seizures, not a first seizure.\n**D. Brain magnetic resonance within days.** Without suspected infection or mass, magnetic resonance imaging within a few days is appropriate, and it is superior to computed tomography.\n\nTrap: Emergency computed tomography tonight feels safest, but it is for suspected infection or mass lesion, which her recovery and examination do not suggest.\n\nReference · Harrison 22e, Ch. 436, p. 3418.",
+    "ref": "Harrison 22e, Ch. 436, p. 3418",
+    "images": [],
+    "topic": 79,
+    "law": false,
+    "chapter": "ima-harrison-22e-ch436",
+    "chapterTitle": "Harrison 22e ch. 436 – Seizures and Epilepsy",
+    "sourceType": "Hazzard practice",
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Emergency computed tomography tonight.** Emergency computed tomography is for suspected infection or mass lesion when magnetic resonance is not available, and she is afebrile without focal deficits."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". No brain imaging is needed.** Almost all patients with new-onset seizures should have brain imaging to find an underlying structural cause."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Positron emission tomography.** Functional imaging is used for medically refractory seizures, not a first seizure."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Brain magnetic resonance within days.** Without suspected infection or mass, magnetic resonance imaging within a few days is appropriate, and it is superior to computed tomography."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**Almost all patients with new-onset seizures should have brain imaging to look for a structural cause. Without suspected infection or mass lesion, magnetic resonance imaging within a few days of the initial evaluation is usually appropriate.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Emergency computed tomography tonight feels safest, but it is for suspected infection or mass lesion, which her recovery and examination do not suggest.\n\nReference · Harrison 22e, Ch. 436, p. 3418."
+      }
+    ],
+    "sourceChecked": {
+      "source": "Harrison 22e",
+      "locator": "Ch. 436, p. 3418",
+      "outcome": "VERIFIED"
+    }
+  },
+  {
+    "id": "mcq-e5fc2601027857606d1b2629",
+    "sourceIndex": 30158,
+    "kind": "practice",
+    "q": "An 80-year-old man has been seizure-free for 2 months on levetiracetam after a stroke-related seizure. Since starting it he has become irritable and anxious, with no new stressors, infection or other medicine changes. He has osteoporosis, and his sodium is 129 mmol/L. Which change fits?",
+    "o": [
+      "Switch to carbamazepine",
+      "Switch to lamotrigine",
+      "Switch to phenytoin",
+      "Continue levetiracetam"
+    ],
+    "c": 1,
+    "accepted": [
+      1
+    ],
+    "t": "Harrison 22e",
+    "explanation": "**Many patients taking levetiracetam develop irritability, anxiety and other psychiatric symptoms. Lamotrigine tends to be well tolerated and has mood-stabilizing properties.**\n\n**A. Switch to carbamazepine.** Carbamazepine can cause hyponatremia, and his sodium is already 129 mmol/L.\n**B. Switch to lamotrigine.** Lamotrigine is well tolerated and has mood-stabilizing properties, suiting a man made irritable by levetiracetam.\n**C. Switch to phenytoin.** Long-term use of older agents can lead to osteoporosis in older adults, and he already has osteoporosis.\n**D. Continue levetiracetam.** Irritability and anxiety are recognized effects of levetiracetam, and his began with it.\n\nTrap: Continue levetiracetam keeps his seizure control, but his irritability and anxiety are a recognized drug effect.\n\nReference · Harrison 22e, Ch. 436, pp. 3420–3423.",
+    "ref": "Harrison 22e, Ch. 436, pp. 3420–3423",
+    "images": [],
+    "topic": 79,
+    "law": false,
+    "chapter": "ima-harrison-22e-ch436",
+    "chapterTitle": "Harrison 22e ch. 436 – Seizures and Epilepsy",
+    "sourceType": "Hazzard practice",
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Switch to carbamazepine.** Carbamazepine can cause hyponatremia, and his sodium is already 129 mmol/L."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Switch to lamotrigine.** Lamotrigine is well tolerated and has mood-stabilizing properties, suiting a man made irritable by levetiracetam."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Switch to phenytoin.** Long-term use of older agents can lead to osteoporosis in older adults, and he already has osteoporosis."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Continue levetiracetam.** Irritability and anxiety are recognized effects of levetiracetam, and his began with it."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**Many patients taking levetiracetam develop irritability, anxiety and other psychiatric symptoms. Lamotrigine tends to be well tolerated and has mood-stabilizing properties.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Continue levetiracetam keeps his seizure control, but his irritability and anxiety are a recognized drug effect.\n\nReference · Harrison 22e, Ch. 436, pp. 3420–3423."
+      }
+    ],
+    "sourceChecked": {
+      "source": "Harrison 22e",
+      "locator": "Ch. 436, pp. 3420–3423",
+      "outcome": "VERIFIED"
+    }
+  },
+  {
+    "id": "mcq-9841ff8ed5ed9289a06a7baf",
+    "sourceIndex": 30159,
+    "kind": "practice",
+    "q": "A 78-year-old woman weighing 60 kg has had a generalized tonic-clonic seizure for 7 minutes without regaining consciousness. Paramedics placed an intravenous line but gave no drugs. Glucose is 6.1 mmol/L. What should be given first?",
+    "o": [
+      "Intravenous lorazepam 0.1 mg/kg",
+      "Intravenous levetiracetam first",
+      "Propofol infusion now",
+      "Electroencephalogram first"
+    ],
+    "c": 0,
+    "accepted": [
+      0
+    ],
+    "t": "Harrison 22e",
+    "explanation": "**Generalized tonic-clonic status epilepticus is treated first with an intravenous benzodiazepine, such as lorazepam 0.1 mg/kg, followed by an intravenous antiseizure drug if seizures continue.**\n\n**A. Intravenous lorazepam 0.1 mg/kg.** No drug has been given yet, and an intravenous benzodiazepine is the first step for convulsive status epilepticus.\n**B. Intravenous levetiracetam first.** Levetiracetam at 20 to 30 mg/kg follows the benzodiazepine when seizures continue.\n**C. Propofol infusion now.** Propofol belongs to refractory status epilepticus after a benzodiazepine and an antiseizure drug have failed.\n**D. Electroencephalogram first.** An electroencephalogram is used when overt seizures stop but coma persists, not before treating ongoing convulsions.\n\nTrap: Intravenous levetiracetam first is a valid status drug, but it follows the benzodiazepine, which she has not yet received.\n\nReference · Harrison 22e, Ch. 436, p. 3426, Figure 436-5.",
+    "ref": "Harrison 22e, Ch. 436, p. 3426, Figure 436-5",
+    "images": [],
+    "topic": 79,
+    "law": false,
+    "chapter": "ima-harrison-22e-ch436",
+    "chapterTitle": "Harrison 22e ch. 436 – Seizures and Epilepsy",
+    "sourceType": "Hazzard practice",
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Intravenous lorazepam 0.1 mg/kg.** No drug has been given yet, and an intravenous benzodiazepine is the first step for convulsive status epilepticus."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Intravenous levetiracetam first.** Levetiracetam at 20 to 30 mg/kg follows the benzodiazepine when seizures continue."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Propofol infusion now.** Propofol belongs to refractory status epilepticus after a benzodiazepine and an antiseizure drug have failed."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Electroencephalogram first.** An electroencephalogram is used when overt seizures stop but coma persists, not before treating ongoing convulsions."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**Generalized tonic-clonic status epilepticus is treated first with an intravenous benzodiazepine, such as lorazepam 0.1 mg/kg, followed by an intravenous antiseizure drug if seizures continue.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Intravenous levetiracetam first is a valid status drug, but it follows the benzodiazepine, which she has not yet received.\n\nReference · Harrison 22e, Ch. 436, p. 3426, Figure 436-5."
+      }
+    ],
+    "sourceChecked": {
+      "source": "Harrison 22e",
+      "locator": "Ch. 436, p. 3426, Figure 436-5",
+      "outcome": "VERIFIED"
+    }
   }
 ]

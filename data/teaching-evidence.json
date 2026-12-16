@@ -141672,6 +141672,48 @@
       "firstSix": "While atherosclerosis is a disease process",
       "sha256": "51d98bb555c08d1d69daff54e0286a2a467a6992db05a5884402240cfb988161"
     },
+    "question/mcq-7d6ba9d8796ba1f38fad8afe/opening@6d927e469edde350f2c29a296807f85e103b610f0aac03718a3707da26834fa3": {
+      "source": "Harrison 22e",
+      "locator": "p. 3418",
+      "firstSix": "E BRAIN IMAGING Almost all patients",
+      "sha256": "ea5894c7ee0ec4885a65f66ffd07b00262a157387570faba1a922f034bbcfe68"
+    },
+    "question/mcq-7d6ba9d8796ba1f38fad8afe/opening@c6b08f634632e547b9792b591cae80988e3f6d066252dfb75711273833265679": {
+      "source": "Harrison 22e",
+      "locator": "p. 3418",
+      "firstSix": "Otherwise it is usually appropriate to",
+      "sha256": "6e0eb68890c6fbd242f8add124d2723e110822d4d5bfa0280faa637f3bb91061"
+    },
+    "question/mcq-7d6ba9d8796ba1f38fad8afe/option/0@7c8e82d691e8d095a4637a485fbfd31b7dcebebb9e04261cc2f9768abc27746d": {
+      "source": "Harrison 22e",
+      "locator": "p. 3418",
+      "firstSix": "In the patient with a suspected",
+      "sha256": "871a515f4a0a220f36acd7b7ab29fc4932c7540d5534ddd9de3d031ce2d154a8"
+    },
+    "question/mcq-7d6ba9d8796ba1f38fad8afe/option/1@0fff85536caeaeaa70fd8f374d90dbc9cbd1132cbf645a155eeb164fe8ad6e77": {
+      "source": "Harrison 22e",
+      "locator": "p. 3418",
+      "firstSix": "E BRAIN IMAGING Almost all patients",
+      "sha256": "ea5894c7ee0ec4885a65f66ffd07b00262a157387570faba1a922f034bbcfe68"
+    },
+    "question/mcq-7d6ba9d8796ba1f38fad8afe/option/2@0159c4aad7ccdc12c12c659d19c0af1aed1d44f4b7238504039d7d2f1fe1f77b": {
+      "source": "Harrison 22e",
+      "locator": "p. 3418",
+      "firstSix": "Functional imaging procedures such as positron",
+      "sha256": "75244cd2790da165a4963386b09644a61ac4f311d8f52e60c23204b39e61e255"
+    },
+    "question/mcq-7d6ba9d8796ba1f38fad8afe/option/3@92d23cfb8276472a5566f3b5ffc0dd87c85aee8e29efc63090789d41cf93acb6": {
+      "source": "Harrison 22e",
+      "locator": "p. 3418",
+      "firstSix": "Otherwise it is usually appropriate to",
+      "sha256": "6e0eb68890c6fbd242f8add124d2723e110822d4d5bfa0280faa637f3bb91061"
+    },
+    "question/mcq-7d6ba9d8796ba1f38fad8afe/trap@2241d9394011bfddf76179bbff8919a771b31a8cc0ea0b47f3a35e191bbf63e4": {
+      "source": "Harrison 22e",
+      "locator": "p. 3418",
+      "firstSix": "In the patient with a suspected",
+      "sha256": "871a515f4a0a220f36acd7b7ab29fc4932c7540d5534ddd9de3d031ce2d154a8"
+    },
     "question/mcq-7eda65d5c5c91a584db965d2/opening@6d4c27d45ae2f3753fbd514355fc5b679fc70ad84888dc2a8caedd2f0aa6c120": {
       "source": "Hazzard 8e",
       "locator": "p. 1122",
@@ -142494,6 +142536,42 @@
       "firstSix": "A biopsy should be obtained however",
       "sha256": "a37842b942f64abe9f51dce7e1c28d4c11fea6cc5144619c52c11c312b08f8ed"
     },
+    "question/mcq-9841ff8ed5ed9289a06a7baf/opening@ab5c3b77d20811b82296f6047d97abe2769201df0204dd629176253d3cd54ba9": {
+      "source": "Harrison 22e",
+      "locator": "p. 3426",
+      "firstSix": "There is IV benzodiazepine LZP 0.1",
+      "sha256": "7f3ba4d2cbc9b4b9b08af6edc3c2ecf19ecf7b2b62f4f39f51aaee541a7d0f0a"
+    },
+    "question/mcq-9841ff8ed5ed9289a06a7baf/option/0@d6067fb49eabb100a561003d85bea7d9fd3e372e8dd37a7dd2c8ec599ed8b6e6": {
+      "source": "Harrison 22e",
+      "locator": "p. 3426",
+      "firstSix": "There is IV benzodiazepine LZP 0.1",
+      "sha256": "7f3ba4d2cbc9b4b9b08af6edc3c2ecf19ecf7b2b62f4f39f51aaee541a7d0f0a"
+    },
+    "question/mcq-9841ff8ed5ed9289a06a7baf/option/1@62a19754a71d9ca3a0d2e5efa3ed724c4a64b37b6e8534ac624adbf97d4a29d2": {
+      "source": "Harrison 22e",
+      "locator": "p. 3426",
+      "firstSix": "There is IV benzodiazepine LZP 0.1",
+      "sha256": "7f3ba4d2cbc9b4b9b08af6edc3c2ecf19ecf7b2b62f4f39f51aaee541a7d0f0a"
+    },
+    "question/mcq-9841ff8ed5ed9289a06a7baf/option/2@3ddacaf724288d9fd46a9aa5310111a589bfd53233bd655fa8ab4f0d51ba1a2f": {
+      "source": "Harrison 22e",
+      "locator": "p. 3426",
+      "firstSix": "There is IV benzodiazepine LZP 0.1",
+      "sha256": "7f3ba4d2cbc9b4b9b08af6edc3c2ecf19ecf7b2b62f4f39f51aaee541a7d0f0a"
+    },
+    "question/mcq-9841ff8ed5ed9289a06a7baf/option/3@aab5fbad034ad55b8c9aecc4ba063dda8859fe225dae3bdfc2c0a161d760099c": {
+      "source": "Harrison 22e",
+      "locator": "p. 3426",
+      "firstSix": "Thus if the patient stops having",
+      "sha256": "093b3cb6dae3619731c57e1b37c889fdf5e9dfdee8a0d52b7dbf143fc16acccf"
+    },
+    "question/mcq-9841ff8ed5ed9289a06a7baf/trap@7d898a62d415822659eda84caaac93decfa4b19a7a57b9ab116793a1ea43d5e3": {
+      "source": "Harrison 22e",
+      "locator": "p. 3426",
+      "firstSix": "There is IV benzodiazepine LZP 0.1",
+      "sha256": "7f3ba4d2cbc9b4b9b08af6edc3c2ecf19ecf7b2b62f4f39f51aaee541a7d0f0a"
+    },
     "question/mcq-994c2413561bc1de271faa79/opening@3f7a9067eff299e48be75e7dc9207900daf5a921f6bdd5874fff802c649afa41": {
       "source": "Hazzard 8e",
       "locator": "p. 1229",
@@ -142853,6 +142931,48 @@
       "locator": "p. 667",
       "firstSix": "Orthostatic hypotension Orthostatic hypotension OH is",
       "sha256": "5db9db534a17d72b86a206b04a8f6d1195d100cc6bc4d24ab456faa09dd3b26e"
+    },
+    "question/mcq-a4e2b13e90c8decf3ea85990/opening@62e2692eddd297d7182a16a2d76ac5a713dbf141b0f0149e4669526c548a9ce5": {
+      "source": "Harrison 22e",
+      "locator": "p. 3423",
+      "firstSix": "Levetiracetam has the advantage of having",
+      "sha256": "a7d2ccb9f0e99c58a0717d329b7fb9aa8a53999eb61bba543637e20b93d32ab7"
+    },
+    "question/mcq-a4e2b13e90c8decf3ea85990/opening@c5eb3c95a7362eb27a10df3a7b31567743612e30ad23bd07f21f683262b1e324": {
+      "source": "Harrison 22e",
+      "locator": "p. 3420",
+      "firstSix": "Long-term use of some agents in",
+      "sha256": "0c2baffd0f26e4aec002c9428f78b99e81fbe4f610cb835a854a644fa414a549"
+    },
+    "question/mcq-a4e2b13e90c8decf3ea85990/option/0@3c73679ce0ec3ac34f50a7402f7b5a56a9f680c84a8beaef08d05eef55e56cf7": {
+      "source": "Harrison 22e",
+      "locator": "p. 3421",
+      "firstSix": "capsules or complete p opa aas",
+      "sha256": "bf3f657e0858a70d852ce30d359adb280a9667e4bb8096c5648845abf76c3e94"
+    },
+    "question/mcq-a4e2b13e90c8decf3ea85990/option/1@84f6c3572398df8100ce7612f10746b9501b9aba9b800aea247ffb378990eba6": {
+      "source": "Harrison 22e",
+      "locator": "p. 3420",
+      "firstSix": "Long-term use of some agents in",
+      "sha256": "0c2baffd0f26e4aec002c9428f78b99e81fbe4f610cb835a854a644fa414a549"
+    },
+    "question/mcq-a4e2b13e90c8decf3ea85990/option/2@36da3a01861c38cf36141e8821ac3f4a51e942672e661b1e138c2155dca26fa9": {
+      "source": "Harrison 22e",
+      "locator": "p. 3423",
+      "firstSix": "Levetiracetam has the advantage of having",
+      "sha256": "a7d2ccb9f0e99c58a0717d329b7fb9aa8a53999eb61bba543637e20b93d32ab7"
+    },
+    "question/mcq-a4e2b13e90c8decf3ea85990/option/3@9cb6d74102e3108a96d2187ef9c5a443b748b151062a4915d70cff2445c6c8b3": {
+      "source": "Harrison 22e",
+      "locator": "p. 3423",
+      "firstSix": "antiepileptic drug 7-9 h without Spression",
+      "sha256": "c71f3d6f7922a4031275d918fb9a7cbebd0aab0d1a8b85a1a49f7e1b648e5533"
+    },
+    "question/mcq-a4e2b13e90c8decf3ea85990/trap@25a353e17c022c233718e6103281d8303266caa49157766a790fbbb30865ce3a": {
+      "source": "Harrison 22e",
+      "locator": "p. 3421",
+      "firstSix": "capsules or complete p opa aas",
+      "sha256": "bf3f657e0858a70d852ce30d359adb280a9667e4bb8096c5648845abf76c3e94"
     },
     "question/mcq-a6230b4b327051be74bbb3d4/opening@a70cdeecc16d33d471fd919d99e95fd1eb42d23eeb5305ffff816b5767534f86": {
       "source": "Hazzard 8e",
@@ -144529,6 +144649,48 @@
       "firstSix": "Counts that are greater than 2000",
       "sha256": "4f10b6114795555de22ee2aae016d5a884e0b8c4432479ec55e987f8bce3dd12"
     },
+    "question/mcq-dd5191fb5e0d6188c245a9c2/opening@197531a2c73e4a69e98a685c13f139cdccd7d9a88da6ab777ce5f1d6c988681e": {
+      "source": "Harrison 22e",
+      "locator": "p. 3419",
+      "firstSix": "A brief period i.e 1-10 s",
+      "sha256": "e073ec94a70ec04e68d6c413368098e2580b48016b87a2468321de1d101e2048"
+    },
+    "question/mcq-dd5191fb5e0d6188c245a9c2/opening@66e1f80478501351bc69dfdcb634dc2a14768d15fae2e141313822439d57759a": {
+      "source": "Harrison 22e",
+      "locator": "p. 3419",
+      "firstSix": "Postictal symptoms can be helpful when",
+      "sha256": "f716db8751fa3cf530208c3916ffb3b295507a7f2c217b91ceeb00fb7320ab55"
+    },
+    "question/mcq-dd5191fb5e0d6188c245a9c2/option/0@203c7353d60daaae961dcd6ccffb4b7d6559dd3ab28b91053d41a059bd73ff7b": {
+      "source": "Harrison 22e",
+      "locator": "p. 3419",
+      "firstSix": "A brief period i.e 1-10 s",
+      "sha256": "e073ec94a70ec04e68d6c413368098e2580b48016b87a2468321de1d101e2048"
+    },
+    "question/mcq-dd5191fb5e0d6188c245a9c2/option/1@f72959ffc040637c7569dc2135110d0f13a0885b09873a4e4fa289f2b5ed7acc": {
+      "source": "Harrison 22e",
+      "locator": "p. 3418",
+      "firstSix": "Characteristics of a seizure include the",
+      "sha256": "aeda5dbbc7e95f62af9d7f116c7691fe105f5650ac747b24a0bcc55fa684f03f"
+    },
+    "question/mcq-dd5191fb5e0d6188c245a9c2/option/2@d8042b29aeab0c32dd91046b8ffb657d26af581e973616e705145f184604f857": {
+      "source": "Harrison 22e",
+      "locator": "p. 3419",
+      "firstSix": "Duration of unconsciousness Minutes Seconds Duration",
+      "sha256": "eed11005923897137fbfbef92911e9c3063d8cc6959cb6857a62827c161bdd33"
+    },
+    "question/mcq-dd5191fb5e0d6188c245a9c2/option/3@cb9df2103c1d5593c0239db952bffd71274a3f3ee4a975c50fdf0703a1042e12": {
+      "source": "Harrison 22e",
+      "locator": "p. 3419",
+      "firstSix": "TABLE 436-6 Differential Diagnosis of Seizures",
+      "sha256": "f0e05e1055eda862e1541b6e5de04f961fd28dffa7a1650271c1c47901f3535c"
+    },
+    "question/mcq-dd5191fb5e0d6188c245a9c2/trap@d3970ae7a79feb6422fae2419a7fe4f101c7ea682f44f25adbace4be9e807e4a": {
+      "source": "Harrison 22e",
+      "locator": "p. 3418",
+      "firstSix": "Characteristics of a seizure include the",
+      "sha256": "aeda5dbbc7e95f62af9d7f116c7691fe105f5650ac747b24a0bcc55fa684f03f"
+    },
     "question/mcq-e0bf606631d39d978d9c5c9e/opening@626101530ca347a82e5d56aabe5344bbaa2f9500be49c19ffb4fae65e3185922": {
       "source": "Hazzard 8e",
       "locator": "p. 1123",
@@ -144660,6 +144822,48 @@
       "locator": "section: ASSESSMENT OF MALIGNANCY RISK",
       "firstSix": "If lesions grow below this threshold",
       "sha256": "5a0650cd1fbaf66895f6522b6448fb9ea488ef9e0bc1b316e8b4594118ecc399"
+    },
+    "question/mcq-e5fc2601027857606d1b2629/opening@3611ec281177924d3efd7bac4b56e7220beb42cc91806330a942473515ea0105": {
+      "source": "Harrison 22e",
+      "locator": "p. 3423",
+      "firstSix": "However a significant number of patients",
+      "sha256": "e02f99c2e8f8b251aa20d906db712bfec588b7d0cbaf56e70594a8907b2e2bb2"
+    },
+    "question/mcq-e5fc2601027857606d1b2629/opening@a7ff8a86cf623011d693cbebd884e25823058fea6d44ee1d94e1a45d9cad7cc8": {
+      "source": "Harrison 22e",
+      "locator": "p. 3423",
+      "firstSix": "Lamotrigine tends to be well tolerated",
+      "sha256": "81bedaa47a41ccb535b772696988a164589ee9a8215a5f12fdb533ae6533795a"
+    },
+    "question/mcq-e5fc2601027857606d1b2629/option/0@b95c47fffcfdf631b1cee66a9a247a1e4bac46fb0746af6f8277ec1f407ef9ae": {
+      "source": "Harrison 22e",
+      "locator": "p. 3421",
+      "firstSix": "capsules or complete p opa aas",
+      "sha256": "bf3f657e0858a70d852ce30d359adb280a9667e4bb8096c5648845abf76c3e94"
+    },
+    "question/mcq-e5fc2601027857606d1b2629/option/1@3b459a5bb5b069f0f834f732ef75b3ec2b8658bcc1b71635ed9fee19c27feaed": {
+      "source": "Harrison 22e",
+      "locator": "p. 3423",
+      "firstSix": "Lamotrigine tends to be well tolerated",
+      "sha256": "81bedaa47a41ccb535b772696988a164589ee9a8215a5f12fdb533ae6533795a"
+    },
+    "question/mcq-e5fc2601027857606d1b2629/option/2@57c2783f6ce4288fe60fa92bf41a3ec423997f3834b85ec62c8e9ddc9ec79b04": {
+      "source": "Harrison 22e",
+      "locator": "p. 3420",
+      "firstSix": "Long-term use of some agents in",
+      "sha256": "0c2baffd0f26e4aec002c9428f78b99e81fbe4f610cb835a854a644fa414a549"
+    },
+    "question/mcq-e5fc2601027857606d1b2629/option/3@7278dbf1e33921c0d5238658044ef4d263e242a09761216d1a3ff426afdd6da3": {
+      "source": "Harrison 22e",
+      "locator": "p. 3423",
+      "firstSix": "However a significant number of patients",
+      "sha256": "e02f99c2e8f8b251aa20d906db712bfec588b7d0cbaf56e70594a8907b2e2bb2"
+    },
+    "question/mcq-e5fc2601027857606d1b2629/trap@19d8cd5a3b8af82247a8e3fbe0ac138cb2f1a844eae6212d474ea30c0f9052f8": {
+      "source": "Harrison 22e",
+      "locator": "p. 3423",
+      "firstSix": "However a significant number of patients",
+      "sha256": "e02f99c2e8f8b251aa20d906db712bfec588b7d0cbaf56e70594a8907b2e2bb2"
     },
     "question/mcq-e61cedf5679356db72709f29/opening@4f57664a2a23698a863faa73e9cc06bb4cf2044aeb755ef2c3c63f5036a37ceb": {
       "source": "Hazzard 8e",
