@@ -159016,8 +159016,8 @@
       2
     ],
     "t": "Hazzard",
-    "explanation": "**Separate psyllium from other oral drugs by at least 2 hours. The bulk laxative can affect how other medicines work.**\n\n**A. Use a greater fluid volume.** A thickening mixture calls for added fluid, whereas he promptly drinks a full glass.\n**B. Increase the daily frequency.** Gradual escalation suits persistent symptoms, but one daily dose already produces comfortable stools.\n**C. Move the fiber to midday.** His current interval of one hour is shorter than the recommended separation from morning prescriptions.\n**D. Substitute daily senna.** Swallowing difficulty would make this powder unsuitable, whereas he swallows it without difficulty.\n\nTrap: A greater fluid volume might improve dilution, but a full glass already meets the mixing requirement and does not address timing.\n\nReference · Hazzard 8e, ch. 87, pp. 1375, 1378, Table 87-11. Psyllium product information, Warnings, Ask a Doctor or Pharmacist and Directions.",
-    "ref": "Hazzard 8e, ch. 87, pp. 1375, 1378, Table 87-11. Psyllium product information, Warnings, Ask a Doctor or Pharmacist and Directions",
+    "explanation": "**Separate psyllium from other oral drugs by at least 2 hours. The bulk laxative can affect how other medicines work.**\n\n**A. Use a greater fluid volume.** A thickening mixture calls for added fluid, whereas he promptly drinks a full glass.\n**B. Increase the daily frequency.** Gradual escalation suits persistent symptoms, but one daily dose already produces comfortable stools.\n**C. Move the fiber to midday.** His current interval of one hour is shorter than the recommended separation from morning prescriptions.\n**D. Substitute daily senna.** Senna is a suitable replacement when psyllium is ineffective or poorly tolerated, whereas he tolerates psyllium and passes stool comfortably.\n\nTrap: A greater fluid volume might improve dilution, but a full glass already meets the mixing requirement and does not address timing.\n\nReference · Hazzard 8e, ch. 87, pp. 1375 and 1378–1379, Table 87-11. Psyllium product information, Warnings, Ask a Doctor or Pharmacist and Directions.",
+    "ref": "Hazzard 8e, ch. 87, pp. 1375 and 1378–1379, Table 87-11. Psyllium product information, Warnings, Ask a Doctor or Pharmacist and Directions",
     "images": [],
     "topic": 12,
     "law": false,
@@ -159028,9 +159028,9 @@
       "release": "practice-rewrite-19",
       "route": "practice-rewrite",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 87",
-      "locator": "Hazzard 8e, ch. 87, pp. 1375, 1378, Table 87-11. Psyllium product information, Warnings, Ask a Doctor or Pharmacist and Directions",
+      "locator": "Hazzard 8e, ch. 87, pp. 1375 and 1378–1379, Table 87-11. Psyllium product information, Warnings, Ask a Doctor or Pharmacist and Directions",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-16T00:38:49+00:00"
+      "changedAt": "2026-12-16T00:56:38+00:00"
     },
     "optionRationales": [
       [
@@ -159058,7 +159058,7 @@
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Substitute daily senna.** Swallowing difficulty would make this powder unsuitable, whereas he swallows it without difficulty."
+          "body": ". Substitute daily senna.** Senna is a suitable replacement when psyllium is ineffective or poorly tolerated, whereas he tolerates psyllium and passes stool comfortably."
         }
       ]
     ],
@@ -159087,7 +159087,7 @@
         ]
       },
       {
-        "text": "\nTrap: A greater fluid volume might improve dilution, but a full glass already meets the mixing requirement and does not address timing.\n\nReference · Hazzard 8e, ch. 87, pp. 1375, 1378, Table 87-11. Psyllium product information, Warnings, Ask a Doctor or Pharmacist and Directions."
+        "text": "\nTrap: A greater fluid volume might improve dilution, but a full glass already meets the mixing requirement and does not address timing.\n\nReference · Hazzard 8e, ch. 87, pp. 1375 and 1378–1379, Table 87-11. Psyllium product information, Warnings, Ask a Doctor or Pharmacist and Directions."
       }
     ],
     "content_changed": true
@@ -159096,7 +159096,7 @@
     "id": "mcq-4f79446ef4862cbe3286b78c",
     "sourceIndex": 1870,
     "kind": "practice",
-    "q": "A 77-year-old with chronic constipation reports new soiling and an intermittent lump at the anus that disappears after defecation. Inspection and digital examination in the lateral position are unrevealing. Which additional bedside maneuver best investigates the suspected cause?",
+    "q": "A 77-year-old woman with chronic constipation reports new soiling and an intermittent lump at the anus that disappears after defecation. Inspection and digital examination in the lateral position are unrevealing. Which additional bedside maneuver best investigates the suspected cause?",
     "o": [
       "Examine the posterior vaginal wall",
       "Test voluntary sphincter contraction",
@@ -159122,7 +159122,7 @@
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 87",
       "locator": "Hazzard 8e, ch. 87, pp. 1362, 1364–1365. NICE CG49, recommendation 1.2.3",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-16T00:38:49+00:00"
+      "changedAt": "2026-12-16T00:56:38+00:00"
     },
     "optionRationales": [
       [
@@ -159469,15 +159469,15 @@
       "Higher oral laxative doses",
       "Weekly tap-water enemas",
       "Oil retention enemas",
-      "Pelvic floor strengthening"
+      "Regular phosphate enemas"
     ],
     "c": 1,
     "accepted": [
       1
     ],
     "t": "Hazzard",
-    "explanation": "**Recurrent impaction despite regular laxatives and suppositories warrants a weekly enema. A 500 mL tap-water enema is suitable for this patient.**\n\n**A. Higher oral laxative doses.** Further titration suits persistently hard or infrequent stool, whereas additional softening already causes leakage.\n**B. Weekly tap-water enemas.** Repeated impactions call for a regular enema, and tap water is preferred for repeated use. Her impaired renal function increases the hazard of phosphate accumulation.\n**C. Oil retention enemas.** These help loosen an existing colonic impaction rather than prevent repeated distal impactions after clearance.\n**D. Pelvic floor strengthening.** This targets excessive pelvic descent during straining, whereas her recurrent problem is impaction despite a supervised bowel regimen.\n\nTrap: Oil retention enemas are useful for an existing mass, but her bowel has already been cleared.\n\nReference · Hazzard 8e, ch. 87, pp. 1371, 1374, 1376, 1378, Tables 87-9 and 87-11. NICE CG49, recommendations 1.7.5 and 1.7.9.",
-    "ref": "Hazzard 8e, ch. 87, pp. 1371, 1374, 1376, 1378, Tables 87-9 and 87-11. NICE CG49, recommendations 1.7.5 and 1.7.9",
+    "explanation": "**Recurrent impaction despite regular laxatives and suppositories warrants a weekly enema. A 500 mL tap-water enema is suitable for this patient.**\n\n**A. Higher oral laxative doses.** Further titration suits persistently hard or infrequent stool, whereas additional softening already causes leakage.\n**B. Weekly tap-water enemas.** Repeated impactions call for a regular enema, and tap water is preferred for repeated use. Her impaired renal function increases the hazard of phosphate accumulation.\n**C. Oil retention enemas.** These help loosen an existing colonic impaction rather than prevent repeated distal impactions after clearance.\n**D. Regular phosphate enemas.** A phosphate enema can aid initial clearance, but regular use risks dangerous phosphate accumulation at a clearance of 26 mL/min.\n\nTrap: Regular phosphate enemas would also induce evacuation, but her renal impairment makes repeated phosphate exposure hazardous.\n\nReference · Hazzard 8e, ch. 87, pp. 1374, 1376, 1378, Tables 87-9 and 87-11. NICE CG49, recommendations 1.7.5 and 1.7.9.",
+    "ref": "Hazzard 8e, ch. 87, pp. 1374, 1376, 1378, Tables 87-9 and 87-11. NICE CG49, recommendations 1.7.5 and 1.7.9",
     "images": [],
     "topic": 12,
     "law": false,
@@ -159488,9 +159488,9 @@
       "release": "practice-rewrite-19",
       "route": "practice-rewrite",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 87",
-      "locator": "Hazzard 8e, ch. 87, pp. 1371, 1374, 1376, 1378, Tables 87-9 and 87-11. NICE CG49, recommendations 1.7.5 and 1.7.9",
+      "locator": "Hazzard 8e, ch. 87, pp. 1374, 1376, 1378, Tables 87-9 and 87-11. NICE CG49, recommendations 1.7.5 and 1.7.9",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-16T00:38:49+00:00"
+      "changedAt": "2026-12-16T00:56:38+00:00"
     },
     "optionRationales": [
       [
@@ -159518,7 +159518,7 @@
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Pelvic floor strengthening.** This targets excessive pelvic descent during straining, whereas her recurrent problem is impaction despite a supervised bowel regimen."
+          "body": ". Regular phosphate enemas.** A phosphate enema can aid initial clearance, but regular use risks dangerous phosphate accumulation at a clearance of 26 mL/min."
         }
       ]
     ],
@@ -159547,7 +159547,7 @@
         ]
       },
       {
-        "text": "\nTrap: Oil retention enemas are useful for an existing mass, but her bowel has already been cleared.\n\nReference · Hazzard 8e, ch. 87, pp. 1371, 1374, 1376, 1378, Tables 87-9 and 87-11. NICE CG49, recommendations 1.7.5 and 1.7.9."
+        "text": "\nTrap: Regular phosphate enemas would also induce evacuation, but her renal impairment makes repeated phosphate exposure hazardous.\n\nReference · Hazzard 8e, ch. 87, pp. 1374, 1376, 1378, Tables 87-9 and 87-11. NICE CG49, recommendations 1.7.5 and 1.7.9."
       }
     ],
     "content_changed": true
@@ -159833,7 +159833,7 @@
     "id": "mcq-264a1c8fb49bc98c4c0a2673",
     "sourceIndex": 1878,
     "kind": "practice",
-    "q": "An 84-year-old with dementia takes laxatives but rarely senses an urge. Examination finds retained soft stool. Imaging shows a 4.8 cm rectal diameter and a maximum colonic diameter of 5.9 cm, without acute obstruction. Which interpretation best accounts for his constipation?",
+    "q": "An 84-year-old with dementia takes laxatives but rarely senses an urge. Soft stool is retained. Anal pressure falls during straining. Imaging shows a 4.8 cm rectal diameter and a maximum colonic diameter of 5.9 cm, without acute obstruction. Which interpretation best accounts for his constipation?",
     "o": [
       "Proximal transit has slowed",
       "He has developed acquired megacolon",
@@ -159845,8 +159845,8 @@
       2
     ],
     "t": "Hazzard",
-    "explanation": "**A rectal diameter over 4 cm suggests impaired evacuation. Reduced awareness of retained stool points to rectal dysmotility.**\n\n**A. Proximal transit has slowed.** Heavy proximal loading or stool in the cecum would favor delayed transit, whereas retention here is distal.\n**B. He has developed acquired megacolon.** A colonic diameter above 6.5 cm without acute obstruction would suggest this diagnosis, but his maximum is 5.9 cm.\n**C. Distal compliance has increased.** Increased compliance can leave him unaware of retained soft stool despite the dilated vault.\n**D. His pelvic floor contracts on effort.** Paradoxical contraction during attempted evacuation would support this alternative more directly than absent awareness of stool.\n\nTrap: Acquired megacolon is tempting when the lower bowel looks enlarged, but it is the rectum that exceeds its diameter cutoff.\n\nReference · Hazzard 8e, ch. 87, pp. 1357 and 1364–1365.",
-    "ref": "Hazzard 8e, ch. 87, pp. 1357 and 1364–1365",
+    "explanation": "**A rectal diameter over 4 cm suggests impaired evacuation. Reduced awareness of retained stool points to rectal dysmotility.**\n\n**A. Proximal transit has slowed.** Heavy proximal loading or stool in the cecum would favor delayed transit, whereas retention here is distal.\n**B. He has developed acquired megacolon.** A colonic diameter above 6.5 cm without acute obstruction would suggest this diagnosis, but his maximum is 5.9 cm.\n**C. Distal compliance has increased.** A more compliant rectum can hold soft stool without generating an effective urge to evacuate.\n**D. His pelvic floor contracts on effort.** A paradoxical pressure rise during attempted evacuation would support dyssynergia, but his anal pressure falls on straining.\n\nTrap: Acquired megacolon is tempting when the lower bowel looks enlarged, but it is the rectum that exceeds its diameter cutoff.\n\nReference · Hazzard 8e, ch. 87, pp. 1357 and 1365. Rao et al., Neurogastroenterology and Motility 2015, Biofeedback therapy for dyssynergic defecation.",
+    "ref": "Hazzard 8e, ch. 87, pp. 1357 and 1365. Rao et al., Neurogastroenterology and Motility 2015, Biofeedback therapy for dyssynergic defecation",
     "images": [],
     "topic": 12,
     "law": false,
@@ -159857,9 +159857,9 @@
       "release": "practice-rewrite-19",
       "route": "practice-rewrite",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 87",
-      "locator": "Hazzard 8e, ch. 87, pp. 1357 and 1364–1365",
+      "locator": "Hazzard 8e, ch. 87, pp. 1357 and 1365. Rao et al., Neurogastroenterology and Motility 2015, Biofeedback therapy for dyssynergic defecation",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-16T00:38:49+00:00"
+      "changedAt": "2026-12-16T00:56:38+00:00"
     },
     "optionRationales": [
       [
@@ -159880,14 +159880,14 @@
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Distal compliance has increased.** Increased compliance can leave him unaware of retained soft stool despite the dilated vault."
+          "body": ". Distal compliance has increased.** A more compliant rectum can hold soft stool without generating an effective urge to evacuate."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". His pelvic floor contracts on effort.** Paradoxical contraction during attempted evacuation would support this alternative more directly than absent awareness of stool."
+          "body": ". His pelvic floor contracts on effort.** A paradoxical pressure rise during attempted evacuation would support dyssynergia, but his anal pressure falls on straining."
         }
       ]
     ],
@@ -159916,7 +159916,7 @@
         ]
       },
       {
-        "text": "\nTrap: Acquired megacolon is tempting when the lower bowel looks enlarged, but it is the rectum that exceeds its diameter cutoff.\n\nReference · Hazzard 8e, ch. 87, pp. 1357 and 1364–1365."
+        "text": "\nTrap: Acquired megacolon is tempting when the lower bowel looks enlarged, but it is the rectum that exceeds its diameter cutoff.\n\nReference · Hazzard 8e, ch. 87, pp. 1357 and 1365. Rao et al., Neurogastroenterology and Motility 2015, Biofeedback therapy for dyssynergic defecation."
       }
     ],
     "content_changed": true
@@ -160203,20 +160203,20 @@
     "id": "mcq-28deb3d15cc25d27870a9371",
     "sourceIndex": 1882,
     "kind": "practice",
-    "q": "An 81-year-old with chronic kidney disease presents with constipation, weakness and oliguria. His caregiver reports using a 118 mL commercial saline enema twice in 6 hours with minimal evacuation. Which abnormality should the team anticipate during urgent assessment?",
+    "q": "An 81-year-old with advanced chronic kidney disease presents with weakness and persistent constipation. His caregiver gave two adult saline laxative enemas, each delivering 118 mL, within 6 hours. Little fluid returned. Which electrolyte elevation is most directly attributable to the administered solute load?",
     "o": [
-      "Phosphate accumulates",
-      "Magnesium accumulates",
-      "Potassium is depleted",
-      "Calcium levels increase"
+      "Serum phosphate",
+      "Serum magnesium",
+      "Serum potassium",
+      "Serum calcium"
     ],
     "c": 0,
     "accepted": [
       0
     ],
     "t": "Hazzard",
-    "explanation": "**Phosphate enemas can cause dangerous phosphate accumulation in renal impairment. Giving more than one enema in 24 hours compounds the risk.**\n\n**A. Phosphate accumulates.** The saline product delivers 118 mL containing sodium phosphate salts. Repeated exposure with impaired renal function can raise serum phosphate dangerously.\n**B. Magnesium accumulates.** This would be a concern after repeated oral magnesium laxatives, rather than the rectal product used here.\n**C. Potassium is depleted.** Potassium depletion can follow laxative-induced diarrhea, whereas the family reports minimal stool output.\n**D. Calcium levels increase.** Excessive vitamin D replacement could cause hypercalcemia, whereas this rectal product delivers phosphate.\n\nTrap: Magnesium accumulates with some saline laxatives, but it points toward an oral magnesium preparation rather than this enema.\n\nReference · Hazzard 8e, ch. 87, pp. 1374–1376, Table 87-9 and ch. 97, p. 1538, Table 97-9, and sodium phosphate saline enema prescribing information, Active ingredients and Warnings, and lactulose prescribing information, Adverse reactions.",
-    "ref": "Hazzard 8e, ch. 87, pp. 1374–1376, Table 87-9 and ch. 97, p. 1538, Table 97-9, and sodium phosphate saline enema prescribing information, Active ingredients and Warnings, and lactulose prescribing information, Adverse reactions",
+    "explanation": "**This 118 mL saline laxative delivers sodium phosphate salts. Renal impairment increases the risk of dangerous phosphate accumulation.**\n\n**A. Serum phosphate.** The two doses exceed the limit of one enema in 24 hours. Poor renal clearance compounds the phosphate load.\n**B. Serum magnesium.** This would be a particular concern after repeated oral magnesium hydroxide, a different saline laxative.\n**C. Serum potassium.** Potassium-sparing treatment can promote potassium retention in kidney disease. The active salts in this enema deliver phosphate and sodium, not potassium.\n**D. Serum calcium.** Excess vitamin D or milk-alkali syndrome could raise calcium, whereas neither explains the administered phosphate load.\n\nTrap: Serum magnesium is tempting because some saline laxatives contain magnesium, but that concern fits a different preparation.\n\nReference · Hazzard 8e, ch. 87, pp. 1374–1376, Table 87-9, ch. 76, p. 1181, and ch. 97, p. 1538, Table 97-9. Sodium phosphate saline enema prescribing information, Active Ingredients and Warnings.",
+    "ref": "Hazzard 8e, ch. 87, pp. 1374–1376, Table 87-9, ch. 76, p. 1181, and ch. 97, p. 1538, Table 97-9. Sodium phosphate saline enema prescribing information, Active Ingredients and Warnings",
     "images": [],
     "topic": 12,
     "law": false,
@@ -160227,43 +160227,43 @@
       "release": "practice-rewrite-19",
       "route": "practice-rewrite",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 87",
-      "locator": "Hazzard 8e, ch. 87, pp. 1374–1376, Table 87-9 and ch. 97, p. 1538, Table 97-9, and sodium phosphate saline enema prescribing information, Active ingredients and Warnings, and lactulose prescribing information, Adverse reactions",
+      "locator": "Hazzard 8e, ch. 87, pp. 1374–1376, Table 87-9, ch. 76, p. 1181, and ch. 97, p. 1538, Table 97-9. Sodium phosphate saline enema prescribing information, Active Ingredients and Warnings",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-16T00:38:49+00:00"
+      "changedAt": "2026-12-16T00:56:38+00:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Phosphate accumulates.** The saline product delivers 118 mL containing sodium phosphate salts. Repeated exposure with impaired renal function can raise serum phosphate dangerously."
+          "body": ". Serum phosphate.** The two doses exceed the limit of one enema in 24 hours. Poor renal clearance compounds the phosphate load."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Magnesium accumulates.** This would be a concern after repeated oral magnesium laxatives, rather than the rectal product used here."
+          "body": ". Serum magnesium.** This would be a particular concern after repeated oral magnesium hydroxide, a different saline laxative."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Potassium is depleted.** Potassium depletion can follow laxative-induced diarrhea, whereas the family reports minimal stool output."
+          "body": ". Serum potassium.** Potassium-sparing treatment can promote potassium retention in kidney disease. The active salts in this enema deliver phosphate and sodium, not potassium."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Calcium levels increase.** Excessive vitamin D replacement could cause hypercalcemia, whereas this rectal product delivers phosphate."
+          "body": ". Serum calcium.** Excess vitamin D or milk-alkali syndrome could raise calcium, whereas neither explains the administered phosphate load."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Phosphate enemas can cause dangerous phosphate accumulation in renal impairment. Giving more than one enema in 24 hours compounds the risk.**\n"
+        "text": "**This 118 mL saline laxative delivers sodium phosphate salts. Renal impairment increases the risk of dangerous phosphate accumulation.**\n"
       },
       {
         "options": [
@@ -160286,7 +160286,7 @@
         ]
       },
       {
-        "text": "\nTrap: Magnesium accumulates with some saline laxatives, but it points toward an oral magnesium preparation rather than this enema.\n\nReference · Hazzard 8e, ch. 87, pp. 1374–1376, Table 87-9 and ch. 97, p. 1538, Table 97-9, and sodium phosphate saline enema prescribing information, Active ingredients and Warnings, and lactulose prescribing information, Adverse reactions."
+        "text": "\nTrap: Serum magnesium is tempting because some saline laxatives contain magnesium, but that concern fits a different preparation.\n\nReference · Hazzard 8e, ch. 87, pp. 1374–1376, Table 87-9, ch. 76, p. 1181, and ch. 97, p. 1538, Table 97-9. Sodium phosphate saline enema prescribing information, Active Ingredients and Warnings."
       }
     ],
     "content_changed": true
@@ -161215,20 +161215,20 @@
     "id": "mcq-c89cbd99f0f30325b1a3514f",
     "sourceIndex": 1894,
     "kind": "practice",
-    "q": "A 79-year-old with Parkinson disease has completed treatment for fecal impaction. She now has urgent watery leakage after her oral regimen was intensified. Anal squeeze is weak. Examination and imaging confirm satisfactory clearance. Which interpretation best explains her new incontinence?",
+    "q": "A 79-year-old woman with Parkinson disease has completed treatment for fecal impaction. Her diary now records regular formed stools with intermittent soiling. Gentle traction at the anal margin produces gaping. Which addition to her bowel program most directly addresses this finding?",
     "o": [
-      "Recurrent retention is causing overflow",
-      "She cannot perceive a full rectum",
-      "Treatment has softened stool excessively",
-      "Paradoxical contraction impedes emptying"
+      "Faster toilet transfers",
+      "Laxative dose reduction",
+      "Sphincter strengthening",
+      "Scheduled weekly enemas"
     ],
     "c": 2,
     "accepted": [
       2
     ],
     "t": "Hazzard",
-    "explanation": "**When sphincter strength is poor, excessive stool softening can provoke leakage. Review laxative intensity before prescribing further clearance.**\n\n**A. Recurrent retention is causing overflow.** Passive leakage with stool still retained would favor overflow, but both examination and imaging show successful clearance.\n**B. She cannot perceive a full rectum.** Failure to perceive retained stool would suggest rectal dysmotility, whereas her episodes are accompanied by urgency.\n**C. Treatment has softened stool excessively.** The recent escalation has made stool difficult to retain, particularly with weak anal squeeze.\n**D. Paradoxical contraction impedes emptying.** Paradoxical contraction with prolonged straining would support an evacuation problem, unlike new urgency after treatment escalation.\n\nTrap: Recurrent retention is tempting given her history, but current assessment does not demonstrate retained stool.\n\nReference · Hazzard 8e, ch. 87, pp. 1357 and 1363–1365.",
-    "ref": "Hazzard 8e, ch. 87, pp. 1357 and 1363–1365",
+    "explanation": "**Gaping on gentle traction indicates low internal anal tone. Teach sphincter strengthening exercises to improve continence.**\n\n**A. Faster toilet transfers.** Leakage while struggling to reach the toilet would make access the primary target, whereas gaping points to a closure problem.\n**B. Laxative dose reduction.** Loss of loose stool would favor reducing excessive laxative effects, but the diary records formed bowel movements.\n**C. Sphincter strengthening.** The examination localizes the problem to weak anal closure, for which strengthening is a conservative treatment.\n**D. Scheduled weekly enemas.** Recurrent impaction despite oral agents and suppositories could warrant regular washouts, whereas the current finding concerns anal tone.\n\nTrap: Laxative dose reduction can improve leakage during laxative treatment, but formed stools and poor closure point to a different target.\n\nReference · Hazzard 8e, ch. 87, pp. 1364, 1368, 1371 and 1376.",
+    "ref": "Hazzard 8e, ch. 87, pp. 1364, 1368, 1371 and 1376",
     "images": [],
     "topic": 12,
     "law": false,
@@ -161239,43 +161239,43 @@
       "release": "practice-rewrite-19",
       "route": "practice-rewrite",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 87",
-      "locator": "Hazzard 8e, ch. 87, pp. 1357 and 1363–1365",
+      "locator": "Hazzard 8e, ch. 87, pp. 1364, 1368, 1371 and 1376",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-16T00:38:49+00:00"
+      "changedAt": "2026-12-16T00:56:38+00:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Recurrent retention is causing overflow.** Passive leakage with stool still retained would favor overflow, but both examination and imaging show successful clearance."
+          "body": ". Faster toilet transfers.** Leakage while struggling to reach the toilet would make access the primary target, whereas gaping points to a closure problem."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". She cannot perceive a full rectum.** Failure to perceive retained stool would suggest rectal dysmotility, whereas her episodes are accompanied by urgency."
+          "body": ". Laxative dose reduction.** Loss of loose stool would favor reducing excessive laxative effects, but the diary records formed bowel movements."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Treatment has softened stool excessively.** The recent escalation has made stool difficult to retain, particularly with weak anal squeeze."
+          "body": ". Sphincter strengthening.** The examination localizes the problem to weak anal closure, for which strengthening is a conservative treatment."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Paradoxical contraction impedes emptying.** Paradoxical contraction with prolonged straining would support an evacuation problem, unlike new urgency after treatment escalation."
+          "body": ". Scheduled weekly enemas.** Recurrent impaction despite oral agents and suppositories could warrant regular washouts, whereas the current finding concerns anal tone."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**When sphincter strength is poor, excessive stool softening can provoke leakage. Review laxative intensity before prescribing further clearance.**\n"
+        "text": "**Gaping on gentle traction indicates low internal anal tone. Teach sphincter strengthening exercises to improve continence.**\n"
       },
       {
         "options": [
@@ -161298,7 +161298,7 @@
         ]
       },
       {
-        "text": "\nTrap: Recurrent retention is tempting given her history, but current assessment does not demonstrate retained stool.\n\nReference · Hazzard 8e, ch. 87, pp. 1357 and 1363–1365."
+        "text": "\nTrap: Laxative dose reduction can improve leakage during laxative treatment, but formed stools and poor closure point to a different target.\n\nReference · Hazzard 8e, ch. 87, pp. 1364, 1368, 1371 and 1376."
       }
     ],
     "content_changed": true
@@ -161319,7 +161319,7 @@
       2
     ],
     "t": "Hazzard",
-    "explanation": "**His initial cecal diameter of 11 cm exceeded the 10 cm threshold typical of acute colonic pseudo-obstruction. After resolution, polyethylene glycol reduces recurrence.**\n\n**A. Intravenous neostigmine.** Persistent dilation despite conservative care would justify this step if cardiac status permits.\n**B. Rectal tube drainage.** This is an initial response to active uncomplicated dilation, whereas bowel caliber is now normal.\n**C. Oral polyethylene glycol.** Restored caliber and oral intake put him in the prevention phase after successful decompression.\n**D. Manual rectal evacuation.** A large firm mass in the rectum would require removal, a different process from resolved functional dilation.\n\nTrap: Intravenous neostigmine helps active disease that has failed conservative measures, but he has already decompressed.\n\nReference · Hazzard 8e, ch. 87, pp. 1362 and 1376 and Naveed et al., Gastrointestinal Endoscopy 2020, PDF p. 5.",
+    "explanation": "**After successful decompression of acute colonic pseudo-obstruction, oral polyethylene glycol reduces the risk of recurrent dilation.**\n\n**A. Intravenous neostigmine.** Persistent dilation despite conservative care would justify this step if cardiac status permits.\n**B. Rectal tube drainage.** This is an initial response to active uncomplicated dilation, whereas bowel caliber is now normal.\n**C. Oral polyethylene glycol.** Restored caliber and oral intake put him in the prevention phase after successful decompression.\n**D. Manual rectal evacuation.** A large firm mass in the rectum would require removal, a different process from resolved functional dilation.\n\nTrap: Intravenous neostigmine helps active disease that has failed conservative measures, but he has already decompressed.\n\nReference · Hazzard 8e, ch. 87, pp. 1362 and 1376 and Naveed et al., Gastrointestinal Endoscopy 2020, PDF p. 5.",
     "ref": "Hazzard 8e, ch. 87, pp. 1362 and 1376 and Naveed et al., Gastrointestinal Endoscopy 2020, PDF p. 5",
     "images": [],
     "topic": 12,
@@ -161334,7 +161334,7 @@
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 87",
       "locator": "Hazzard 8e, ch. 87, pp. 1362 and 1376 and Naveed et al., Gastrointestinal Endoscopy 2020, PDF p. 5",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-16T00:38:49+00:00"
+      "changedAt": "2026-12-16T00:56:38+00:00"
     },
     "optionRationales": [
       [
@@ -161368,7 +161368,7 @@
     ],
     "explanationParts": [
       {
-        "text": "**His initial cecal diameter of 11 cm exceeded the 10 cm threshold typical of acute colonic pseudo-obstruction. After resolution, polyethylene glycol reduces recurrence.**\n"
+        "text": "**After successful decompression of acute colonic pseudo-obstruction, oral polyethylene glycol reduces the risk of recurrent dilation.**\n"
       },
       {
         "options": [
@@ -162140,20 +162140,20 @@
     "id": "mcq-c8b71dab412201b1d909fee3",
     "sourceIndex": 1904,
     "kind": "practice",
-    "q": "A 72-year-old receiving long-term morphine develops constipation and abdominal pain. Laxatives restore daily soft, complete evacuations. Despite this, each opioid increase produces progressively worse abdominal pain. Examination and computed tomography show neither retained stool nor dilation. Which diagnosis should guide the next analgesic review?",
+    "q": "A 72-year-old taking morphine, oral iron and naldemedine enters stroke rehabilitation. Her diary shows three weekly movements until rifampicin is added. She now strains with hard stools every 5 days. Which explanation for the relapse should guide treatment?",
     "o": [
-      "Opioid-induced visceral hyperalgesia",
-      "Refractory opioid-induced constipation",
-      "Proximal colonic impaction",
-      "Acute colonic pseudo-obstruction"
+      "Loss of antagonist effect",
+      "Impaired rectal sensation",
+      "Pelvic floor dyssynergia",
+      "Iron-related constipation"
     ],
     "c": 0,
     "accepted": [
       0
     ],
     "t": "Hazzard",
-    "explanation": "**Narcotic bowel syndrome causes paradoxically worsening abdominal pain during sustained or escalating opioid therapy.**\n\n**A. Opioid-induced visceral hyperalgesia.** The key feature is increasing abdominal pain despite higher analgesic doses and restoration of comfortable evacuation.\n**B. Refractory opioid-induced constipation.** The original constipation responded to laxatives, with daily soft stools and complete evacuation despite persistent pain.\n**C. Proximal colonic impaction.** An empty rectum could miss more proximal stool, but imaging also shows no retained fecal burden.\n**D. Acute colonic pseudo-obstruction.** This requires marked colonic dilation, whereas his imaging and bowel pattern do not indicate acute dilation.\n\nTrap: Refractory opioid-induced constipation would explain persistent stool symptoms, but here the bowel problem improved while pain worsened.\n\nReference · Hazzard 8e, pp. 1358, 1362, 1377–1378, Simrén et al., Current Gastroenterology Reports 2017, Opioid-induced constipation and Naveed et al., Gastrointestinal Endoscopy 2020, PDF p. 3.",
-    "ref": "Hazzard 8e, pp. 1358, 1362, 1377–1378, Simrén et al., Current Gastroenterology Reports 2017, Opioid-induced constipation and Naveed et al., Gastrointestinal Endoscopy 2020, PDF p. 3",
+    "explanation": "**Rifampicin induces drug metabolism and can lower naldemedine concentrations enough to compromise its effect. Avoid combining them.**\n\n**A. Loss of antagonist effect.** Less circulating naldemedine weakens its effect against opioid-related constipation. The return of hard infrequent stools after an effective regimen fits loss of that protection.\n**B. Impaired rectal sensation.** Unrecognized retention in a dilated rectum would support sensory impairment, but the clearest change coincides with the new prescription.\n**C. Pelvic floor dyssynergia.** A pattern of obstructed evacuation despite adequate stool delivery would favor impaired outlet coordination over the recurrent infrequent hard stools here.\n**D. Iron-related constipation.** An increase in the iron dose could worsen constipation, but her diary documents effective bowel treatment on iron before rifampicin was added.\n\nTrap: Pelvic floor dyssynergia could explain persistent straining with soft stool, but it would not account as well for the timing of the relapse after rifampicin.\n\nReference · Hazzard 8e, pp. 1359, 1364–1365, 1377–1378, Rao et al., Neurogastroenterology and Motility 2015, Biofeedback for dyssynergic defecation, and naldemedine prescribing information 2025, Table 3.",
+    "ref": "Hazzard 8e, pp. 1359, 1364–1365, 1377–1378, Rao et al., Neurogastroenterology and Motility 2015, Biofeedback for dyssynergic defecation, and naldemedine prescribing information 2025, Table 3",
     "images": [],
     "topic": 12,
     "law": false,
@@ -162165,43 +162165,43 @@
       "release": "practice-rewrite-19",
       "route": "practice-rewrite",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 87",
-      "locator": "Hazzard 8e, pp. 1358, 1362, 1377–1378, Simrén et al., Current Gastroenterology Reports 2017, Opioid-induced constipation and Naveed et al., Gastrointestinal Endoscopy 2020, PDF p. 3",
+      "locator": "Hazzard 8e, pp. 1359, 1364–1365, 1377–1378, Rao et al., Neurogastroenterology and Motility 2015, Biofeedback for dyssynergic defecation, and naldemedine prescribing information 2025, Table 3",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-16T00:38:49+00:00"
+      "changedAt": "2026-12-16T00:56:38+00:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Opioid-induced visceral hyperalgesia.** The key feature is increasing abdominal pain despite higher analgesic doses and restoration of comfortable evacuation."
+          "body": ". Loss of antagonist effect.** Less circulating naldemedine weakens its effect against opioid-related constipation. The return of hard infrequent stools after an effective regimen fits loss of that protection."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Refractory opioid-induced constipation.** The original constipation responded to laxatives, with daily soft stools and complete evacuation despite persistent pain."
+          "body": ". Impaired rectal sensation.** Unrecognized retention in a dilated rectum would support sensory impairment, but the clearest change coincides with the new prescription."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Proximal colonic impaction.** An empty rectum could miss more proximal stool, but imaging also shows no retained fecal burden."
+          "body": ". Pelvic floor dyssynergia.** A pattern of obstructed evacuation despite adequate stool delivery would favor impaired outlet coordination over the recurrent infrequent hard stools here."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Acute colonic pseudo-obstruction.** This requires marked colonic dilation, whereas his imaging and bowel pattern do not indicate acute dilation."
+          "body": ". Iron-related constipation.** An increase in the iron dose could worsen constipation, but her diary documents effective bowel treatment on iron before rifampicin was added."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Narcotic bowel syndrome causes paradoxically worsening abdominal pain during sustained or escalating opioid therapy.**\n"
+        "text": "**Rifampicin induces drug metabolism and can lower naldemedine concentrations enough to compromise its effect. Avoid combining them.**\n"
       },
       {
         "options": [
@@ -162224,7 +162224,7 @@
         ]
       },
       {
-        "text": "\nTrap: Refractory opioid-induced constipation would explain persistent stool symptoms, but here the bowel problem improved while pain worsened.\n\nReference · Hazzard 8e, pp. 1358, 1362, 1377–1378, Simrén et al., Current Gastroenterology Reports 2017, Opioid-induced constipation and Naveed et al., Gastrointestinal Endoscopy 2020, PDF p. 3."
+        "text": "\nTrap: Pelvic floor dyssynergia could explain persistent straining with soft stool, but it would not account as well for the timing of the relapse after rifampicin.\n\nReference · Hazzard 8e, pp. 1359, 1364–1365, 1377–1378, Rao et al., Neurogastroenterology and Motility 2015, Biofeedback for dyssynergic defecation, and naldemedine prescribing information 2025, Table 3."
       }
     ],
     "content_changed": true
@@ -261545,20 +261545,20 @@
     "id": "mcq-995c9f4b3aebdd750558e07c",
     "sourceIndex": 4825,
     "kind": "practice",
-    "q": "An 80-year-old reports a bowel movement every 6 days, but his daughter recalls several each week. He struggles to describe consistency or straining. Weight and blood counts are stable, screening is current and abdominal and rectal examinations are normal. Which assessment should precede laxative escalation?",
+    "q": "An 80-year-old has longstanding constipation despite fiber and regular osmotic therapy. A diary documents one hard stool weekly. He promptly expels a rectal balloon with coordinated anal relaxation. Plain films show substantial stool loading in the ascending and transverse colon. Which test best directs further treatment?",
     "o": [
-      "Plain abdominal radiography",
-      "Radiopaque marker transit testing",
-      "A prospective stool diary",
-      "Anorectal function testing"
+      "Dynamic defecography",
+      "Endoanal ultrasonography",
+      "Radiopaque marker study",
+      "Diagnostic colonoscopy"
     ],
     "c": 2,
     "accepted": [
       2
     ],
     "t": "Hazzard",
-    "explanation": "**People reporting constipation may underestimate evacuation frequency. A week of contemporaneous recording clarifies stool form and associated symptoms as well as frequency.**\n\n**A. Plain abdominal radiography.** Radiography helps assess suspected loading, but his current problem is an uncertain history without clinical evidence of retention.\n**B. Radiopaque marker transit testing.** Transit measurement can characterize delayed passage once the bowel complaint is established, whereas even his symptom pattern is unclear.\n**C. A prospective stool diary.** Recording actual passages, consistency and effort distinguishes infrequent stool from difficult evacuation despite regular movements.\n**D. Anorectal function testing.** Testing for an evacuation disorder usually follows persistent outlet symptoms or failed treatment, neither established in this history.\n\nTrap: Marker transit testing measures passage through the colon but does not document the difficulty or symptoms accompanying each evacuation.\n\nReference · Hazzard 8e, pp. 1355, 1363–1365, 1368 and Simrén et al., Current Gastroenterology Reports 2017, Functional constipation.",
-    "ref": "Hazzard 8e, pp. 1355, 1363–1365, 1368 and Simrén et al., Current Gastroenterology Reports 2017, Functional constipation",
+    "explanation": "**Right-sided fecal loading suggests delayed passage through the colon. After satisfactory outlet testing, a transit study distinguishes slow transit from constipation with preserved transit.**\n\n**A. Dynamic defecography.** This clarifies discordant outlet tests or a suspected structural problem, whereas both tests here point toward effective evacuation.\n**B. Endoanal ultrasonography.** This defines suspected sphincter damage in a patient losing formed stool, whereas the documented problem is infrequent hard stool.\n**C. Radiopaque marker study.** Effective balloon evacuation and anal relaxation shift attention to colonic propulsion. Markers track how rapidly contents traverse the colon.\n**D. Diagnostic colonoscopy.** Chronic constipation by itself does not justify diagnostic colonoscopy. Bleeding or unexplained anemia would redirect the investigation toward a neoplasm.\n\nTrap: Dynamic defecography can resolve an uncertain outlet diagnosis, but it cannot establish how slowly stool crosses the proximal colon.\n\nReference · Hazzard 8e, pp. 1363–1365, 1368, Figures 87-3 and 87-4 and Rao et al., Neurogastroenterology and Motility 2015, Biofeedback for dyssynergic defecation.",
+    "ref": "Hazzard 8e, pp. 1363–1365, 1368, Figures 87-3 and 87-4 and Rao et al., Neurogastroenterology and Motility 2015, Biofeedback for dyssynergic defecation",
     "images": [],
     "topic": 12,
     "law": false,
@@ -261572,34 +261572,34 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Plain abdominal radiography.** Radiography helps assess suspected loading, but his current problem is an uncertain history without clinical evidence of retention."
+          "body": ". Dynamic defecography.** This clarifies discordant outlet tests or a suspected structural problem, whereas both tests here point toward effective evacuation."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Radiopaque marker transit testing.** Transit measurement can characterize delayed passage once the bowel complaint is established, whereas even his symptom pattern is unclear."
+          "body": ". Endoanal ultrasonography.** This defines suspected sphincter damage in a patient losing formed stool, whereas the documented problem is infrequent hard stool."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". A prospective stool diary.** Recording actual passages, consistency and effort distinguishes infrequent stool from difficult evacuation despite regular movements."
+          "body": ". Radiopaque marker study.** Effective balloon evacuation and anal relaxation shift attention to colonic propulsion. Markers track how rapidly contents traverse the colon."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Anorectal function testing.** Testing for an evacuation disorder usually follows persistent outlet symptoms or failed treatment, neither established in this history."
+          "body": ". Diagnostic colonoscopy.** Chronic constipation by itself does not justify diagnostic colonoscopy. Bleeding or unexplained anemia would redirect the investigation toward a neoplasm."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**People reporting constipation may underestimate evacuation frequency. A week of contemporaneous recording clarifies stool form and associated symptoms as well as frequency.**\n"
+        "text": "**Right-sided fecal loading suggests delayed passage through the colon. After satisfactory outlet testing, a transit study distinguishes slow transit from constipation with preserved transit.**\n"
       },
       {
         "options": [
@@ -261622,16 +261622,16 @@
         ]
       },
       {
-        "text": "\nTrap: Marker transit testing measures passage through the colon but does not document the difficulty or symptoms accompanying each evacuation.\n\nReference · Hazzard 8e, pp. 1355, 1363–1365, 1368 and Simrén et al., Current Gastroenterology Reports 2017, Functional constipation."
+        "text": "\nTrap: Dynamic defecography can resolve an uncertain outlet diagnosis, but it cannot establish how slowly stool crosses the proximal colon.\n\nReference · Hazzard 8e, pp. 1363–1365, 1368, Figures 87-3 and 87-4 and Rao et al., Neurogastroenterology and Motility 2015, Biofeedback for dyssynergic defecation."
       }
     ],
     "sourceChecked": {
       "release": "practice-rewrite-19",
       "route": "practice-rewrite",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 87",
-      "locator": "Hazzard 8e, pp. 1355, 1363–1365, 1368 and Simrén et al., Current Gastroenterology Reports 2017, Functional constipation",
+      "locator": "Hazzard 8e, pp. 1363–1365, 1368, Figures 87-3 and 87-4 and Rao et al., Neurogastroenterology and Motility 2015, Biofeedback for dyssynergic defecation",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-16T00:38:49+00:00"
+      "changedAt": "2026-12-16T00:56:38+00:00"
     },
     "content_changed": true
   },
@@ -261813,7 +261813,7 @@
     "id": "mcq-367c9917f42ad2586ee40196",
     "sourceIndex": 4828,
     "kind": "practice",
-    "q": "An 80-year-old with chronic kidney disease and iron deficiency reports less constipation after the pharmacy changed her replacement preparation. Despite supervised administration and control of bleeding, hemoglobin is unchanged after 10 weeks and ferritin remains 14 ng/mL. Which prescription feature best explains both observations?",
+    "q": "An 80-year-old with chronic kidney disease and iron deficiency reports less constipation after the pharmacy changed her tablets. Despite supervised oral dosing and control of bleeding, hemoglobin is unchanged after 10 weeks and ferritin remains 14 ng/mL. Which prescription feature best explains both observations?",
     "o": [
       "An alternate-day schedule",
       "A slow-release formulation",
@@ -261825,7 +261825,7 @@
       1
     ],
     "t": "Hazzard",
-    "explanation": "**Delayed iron release can reduce constipation while carrying iron beyond the proximal duodenum, where absorption is most efficient.**\n\n**A. An alternate-day schedule.** Daily iron raises hepcidin for up to 24 hours. Spacing doses can improve absorption, so it would fit improved repletion better.\n**B. A slow-release formulation.** The improvement in bowel tolerance alongside persistent deficiency suggests less iron is reaching the primary absorption site.\n**C. A higher daily sulfate dose.** Increasing ferrous sulfate above 325 mg daily adds little absorption but typically increases gastrointestinal effects, unlike the improved bowel pattern.\n**D. A switch to intravenous iron.** This would relieve gastrointestinal intolerance. It bypasses impaired absorption and is used when optimal oral therapy has failed for 1 to 3 months.\n\nTrap: Intravenous iron would explain easier bowel movements but bypasses the intestinal absorption problem suggested by the persistent deficiency.\n\nReference · Hazzard 8e, ch. 87, pp. 1358–1359, and ch. 94, p. 1480. KDIGO anemia in chronic kidney disease guideline 2026, PDF p. 46, practice point 2.7.",
+    "explanation": "**Delayed iron release can reduce constipation while carrying iron beyond the proximal duodenum, where absorption is most efficient.**\n\n**A. An alternate-day schedule.** Daily iron raises hepcidin for up to 24 hours. Spacing doses can improve absorption, so it would fit better repletion.\n**B. A slow-release formulation.** Less constipation despite persistent deficiency fits reduced absorption because iron is delivered beyond its main absorption site.\n**C. A higher daily sulfate dose.** Increasing ferrous sulfate above 325 mg daily adds little absorption but typically increases gastrointestinal effects, unlike the improved bowel pattern.\n**D. A switch to intravenous iron.** Intravenous replacement would bypass the gut and help replenish stores after oral treatment failure. Her supervised doses were oral and ferritin remains low, making intravenous iron a potential next step.\n\nTrap: Increasing the sulfate dose can leave the anemia unimproved, but the improvement in constipation points toward delayed release.\n\nReference · Hazzard 8e, ch. 87, pp. 1358–1359, and ch. 94, p. 1480. KDIGO anemia in chronic kidney disease guideline 2026, PDF p. 46, practice point 2.7.",
     "ref": "Hazzard 8e, ch. 87, pp. 1358–1359, and ch. 94, p. 1480. KDIGO anemia in chronic kidney disease guideline 2026, PDF p. 46, practice point 2.7",
     "images": [],
     "topic": 12,
@@ -261841,21 +261841,21 @@
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 87",
       "locator": "Hazzard 8e, ch. 87, pp. 1358–1359, and ch. 94, p. 1480. KDIGO anemia in chronic kidney disease guideline 2026, PDF p. 46, practice point 2.7",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-16T00:38:49+00:00"
+      "changedAt": "2026-12-16T00:56:38+00:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". An alternate-day schedule.** Daily iron raises hepcidin for up to 24 hours. Spacing doses can improve absorption, so it would fit improved repletion better."
+          "body": ". An alternate-day schedule.** Daily iron raises hepcidin for up to 24 hours. Spacing doses can improve absorption, so it would fit better repletion."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". A slow-release formulation.** The improvement in bowel tolerance alongside persistent deficiency suggests less iron is reaching the primary absorption site."
+          "body": ". A slow-release formulation.** Less constipation despite persistent deficiency fits reduced absorption because iron is delivered beyond its main absorption site."
         }
       ],
       [
@@ -261869,7 +261869,7 @@
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". A switch to intravenous iron.** This would relieve gastrointestinal intolerance. It bypasses impaired absorption and is used when optimal oral therapy has failed for 1 to 3 months."
+          "body": ". A switch to intravenous iron.** Intravenous replacement would bypass the gut and help replenish stores after oral treatment failure. Her supervised doses were oral and ferritin remains low, making intravenous iron a potential next step."
         }
       ]
     ],
@@ -261898,7 +261898,7 @@
         ]
       },
       {
-        "text": "\nTrap: Intravenous iron would explain easier bowel movements but bypasses the intestinal absorption problem suggested by the persistent deficiency.\n\nReference · Hazzard 8e, ch. 87, pp. 1358–1359, and ch. 94, p. 1480. KDIGO anemia in chronic kidney disease guideline 2026, PDF p. 46, practice point 2.7."
+        "text": "\nTrap: Increasing the sulfate dose can leave the anemia unimproved, but the improvement in constipation points toward delayed release.\n\nReference · Hazzard 8e, ch. 87, pp. 1358–1359, and ch. 94, p. 1480. KDIGO anemia in chronic kidney disease guideline 2026, PDF p. 46, practice point 2.7."
       }
     ],
     "content_changed": true
@@ -261907,20 +261907,20 @@
     "id": "mcq-71c148e2566fe38e50c01d15",
     "sourceIndex": 4829,
     "kind": "practice",
-    "q": "A 79-year-old with spinal cord injury has recurrent distal impaction. After clearance, soft stool reaches the ampulla but evacuation remains difficult despite scheduled glycerin suppositories. Higher oral laxative doses produce leakage. Examination excludes current impaction. Which change best targets the residual problem?",
+    "q": "A 79-year-old with a low spinal cord injury has passive leakage between scheduled bowel sessions. Despite individualized oral and rectal laxatives followed by digital stimulation, each session ends with substantial soft stool still palpable in the rectum. Which intervention should be added next?",
     "o": [
-      "Manual rectal evacuation",
-      "More oral lactulose",
+      "Additional oral lactulose",
       "Oil retention enemas",
-      "Rectal bisacodyl therapy"
+      "Anal strengthening exercises",
+      "Assisted manual evacuation"
     ],
     "c": 3,
     "accepted": [
       3
     ],
     "t": "Hazzard",
-    "explanation": "**Impaired rectal motility after repeated impaction supports regular rectal treatment. Bisacodyl suppositories are the next option after glycerin fails.**\n\n**A. Manual rectal evacuation.** Manual evacuation targets a firm retained mass, whereas examination shows the previous impaction has cleared.\n**B. More oral lactulose.** Greater osmotic treatment can help inadequate colonic delivery, but soft stool is already reaching the rectum.\n**C. Oil retention enemas.** Oil helps loosen an established colonic impaction, whereas his rectum has been cleared and ongoing emptying is the challenge.\n**D. Rectal bisacodyl therapy.** Bisacodyl suppositories have evidence in severe constipation after spinal injury and act at the site of failed evacuation.\n\nTrap: Increasing oral lactulose is tempting after repeated impaction, but higher oral doses have already caused leakage.\n\nReference · Hazzard 8e, pp. 1376–1378, Table 87-11 and NICE CG49, recommendations 1.7.5 and 1.7.9.",
-    "ref": "Hazzard 8e, pp. 1376–1378, Table 87-11 and NICE CG49, recommendations 1.7.5 and 1.7.9",
+    "explanation": "**Incomplete evacuation after digital stimulation in a lower spinal injury supports manual stool removal. Significant retained stool may be soft.**\n\n**A. Additional oral lactulose.** More osmotic treatment can help when hard stool impedes passage. Further softening stool already reaching the rectum can aggravate leakage.\n**B. Oil retention enemas.** Oil helps loosen a compacted mass, whereas this examination identifies soft material that the patient cannot evacuate.\n**C. Anal strengthening exercises.** Training can target sphincter weakness. Losing formed stool despite documented rectal clearance would favor that approach over further emptying treatment.\n**D. Assisted manual evacuation.** Stimulation has failed to empty the rectum within the planned session, so direct removal addresses the persistent reservoir for leakage.\n\nTrap: Oil retention enemas seem attractive when stool remains palpable, but the soft material already present needs removal rather than lubrication.\n\nReference · Hazzard 8e, pp. 1364–1365, 1368, 1376–1377 and NICE fecal incontinence guidance CG49, recommendation 1.7.9.",
+    "ref": "Hazzard 8e, pp. 1364–1365, 1368, 1376–1377 and NICE fecal incontinence guidance CG49, recommendation 1.7.9",
     "images": [],
     "topic": 12,
     "law": false,
@@ -261934,34 +261934,34 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Manual rectal evacuation.** Manual evacuation targets a firm retained mass, whereas examination shows the previous impaction has cleared."
+          "body": ". Additional oral lactulose.** More osmotic treatment can help when hard stool impedes passage. Further softening stool already reaching the rectum can aggravate leakage."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". More oral lactulose.** Greater osmotic treatment can help inadequate colonic delivery, but soft stool is already reaching the rectum."
+          "body": ". Oil retention enemas.** Oil helps loosen a compacted mass, whereas this examination identifies soft material that the patient cannot evacuate."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Oil retention enemas.** Oil helps loosen an established colonic impaction, whereas his rectum has been cleared and ongoing emptying is the challenge."
+          "body": ". Anal strengthening exercises.** Training can target sphincter weakness. Losing formed stool despite documented rectal clearance would favor that approach over further emptying treatment."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Rectal bisacodyl therapy.** Bisacodyl suppositories have evidence in severe constipation after spinal injury and act at the site of failed evacuation."
+          "body": ". Assisted manual evacuation.** Stimulation has failed to empty the rectum within the planned session, so direct removal addresses the persistent reservoir for leakage."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Impaired rectal motility after repeated impaction supports regular rectal treatment. Bisacodyl suppositories are the next option after glycerin fails.**\n"
+        "text": "**Incomplete evacuation after digital stimulation in a lower spinal injury supports manual stool removal. Significant retained stool may be soft.**\n"
       },
       {
         "options": [
@@ -261984,16 +261984,16 @@
         ]
       },
       {
-        "text": "\nTrap: Increasing oral lactulose is tempting after repeated impaction, but higher oral doses have already caused leakage.\n\nReference · Hazzard 8e, pp. 1376–1378, Table 87-11 and NICE CG49, recommendations 1.7.5 and 1.7.9."
+        "text": "\nTrap: Oil retention enemas seem attractive when stool remains palpable, but the soft material already present needs removal rather than lubrication.\n\nReference · Hazzard 8e, pp. 1364–1365, 1368, 1376–1377 and NICE fecal incontinence guidance CG49, recommendation 1.7.9."
       }
     ],
     "sourceChecked": {
       "release": "practice-rewrite-19",
       "route": "practice-rewrite",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 87",
-      "locator": "Hazzard 8e, pp. 1376–1378, Table 87-11 and NICE CG49, recommendations 1.7.5 and 1.7.9",
+      "locator": "Hazzard 8e, pp. 1364–1365, 1368, 1376–1377 and NICE fecal incontinence guidance CG49, recommendation 1.7.9",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-16T00:38:49+00:00"
+      "changedAt": "2026-12-16T00:56:38+00:00"
     },
     "content_changed": true
   },
