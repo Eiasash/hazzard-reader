@@ -88,13 +88,7 @@ def _extract_study_passages(src, manifest, toc_chapters, positions):
     return out
 
 
-def _reading_files(src, out, paths, catalog, collections, evidence, manifest):
-    def write(name, data):
-        path = out / name
-        path.parent.mkdir(parents=True, exist_ok=True)
-        path.write_text(json.dumps(data, ensure_ascii=False, separators=(",", ":")) + "\n", encoding="utf-8", newline="\n")
-        paths.add(name)
-
+def _reading_files(src, catalog, collections, evidence, manifest, write):
     # Descriptions are for indexing and publishing. Every route uses the
     # same chapter metadata and exam ranking without those long snippets.
     write("data/reader-manifest.json", {**manifest, "chapters": [
@@ -142,7 +136,8 @@ def _reading_files(src, out, paths, catalog, collections, evidence, manifest):
         stems = {q["id"]: q["q"] for q in catalog if q["id"] in members or q.get("chapter") == chapter}
         official = {qid: {"sitting": ref["sitting"], "number": ref["number"]}
                     for qid, ref in evidence["questions"].items() if qid in members}
-        write(f"data/reader-references/{chapter}.json", {"directoryStems": stems,
+        write(f"data/reader-stems/chapter-{chapter}.json", stems)
+        write(f"data/reader-references/{chapter}.json", {
               "study": {chapter: {"ids": list(official)}}, "questions": official})
 
     # Keep companion links in source order. A historical Harrison quote may
@@ -228,7 +223,14 @@ def generate(out, paths):
         (out / aid_part).write_text(json.dumps(items, ensure_ascii=False, separators=(",", ":")) + "\n", encoding="utf-8", newline="\n")
         paths.add(aid_part)
     catalog = [dict(q, chapter=assignments[q["id"]][0], chapterTitle=assignments[q["id"]][1]) if q["id"] in assignments else q for q in catalog]
-    _reading_files(src, out, paths, catalog, collections, evidence, manifest)
+
+    def write(name, data):
+        path = out / name
+        path.parent.mkdir(parents=True, exist_ok=True)
+        path.write_text(json.dumps(data, ensure_ascii=False, separators=(",", ":")) + "\n", encoding="utf-8", newline="\n")
+        paths.add(name)
+
+    _reading_files(src, catalog, collections, evidence, manifest, write)
     positions = {q["id"]: i for i, q in enumerate(catalog)}
     chapters = {}
     for i, q in enumerate(catalog):
@@ -256,12 +258,10 @@ def generate(out, paths):
         subset = {"accepted": {qid: catalog[positions[qid]]["accepted"] for qid in sorted(ids) if qid in positions},
                   "study": {chapter: membership}, "currentChapters": {chapter: current},
                   "questions": {qid: record for qid, record in evidence["questions"].items() if qid in ids}}
-        # The chapter Questions directory needs the stems already covered by its visible teaching.
-        subset["directoryStems"] = {qid: catalog[positions[qid]]["q"] for qid in current if qid in positions}
-        path = f"data/reader-references/{chapter}.json"
-        (out / path).parent.mkdir(parents=True, exist_ok=True)
-        (out / path).write_text(json.dumps(subset, ensure_ascii=False, separators=(",", ":")), encoding="utf-8", newline="\n")
-        paths.add(path)
+        # A reading page needs citation targets. The Questions list adds the stems.
+        write(f"data/reader-stems/chapter-{chapter}.json",
+              {qid: catalog[positions[qid]]["q"] for qid in current if qid in positions})
+        write(f"data/reader-references/{chapter}.json", subset)
     # Home needs the score inputs only. The placement index serves actual
     # study routes. Parallel columns compress repeated values and omit
     # repeated JSON keys. A shared digest rejects mixed releases.
@@ -299,7 +299,6 @@ def generate(out, paths):
     compact["articles"] = [positions[k] for k in collections["suppliedArticles"]["ids"] if k in positions]
     # Share the official sitting directory with the chooser. Question bodies are
     # fetched only for the sitting the reader actually opens.
-    compact["examNumbers"] = [q.get("examNumber") if q["kind"] == "past" else None for q in catalog]
     sittings = {}
     for question in json.loads((src / "data/mcq/all.json").read_text(encoding="utf-8")):
         if question["kind"] == "past" and question.get("examNumber"):
@@ -328,15 +327,15 @@ def generate(out, paths):
     score["changeDates"] = unique_dates
     score["changed"] = [date_id.get(dates.get(q["id"])) for q in catalog]
     score["former"] = [[qid, date_id[date]] for qid, date in dates.items() if qid not in positions]
-    pair = hashlib.sha256(json.dumps([score, compact], separators=(",", ":")).encode()).hexdigest()
-    # The ring and first meter use official papers only. Keep each record in
+    # The ring and the sitting chooser only need official papers. Keep each record in
     # one file. Empty slots in the full sequence preserve the bank order.
     past = []
     for index, question in enumerate(score["questions"]):
         if question[1]:
-            past.append([question, score["t"][index], score["c"][index]])
+            past.append([question, score["t"][index], score["c"][index], catalog[index]["examNumber"]])
             score["questions"][index] = None
             score["t"][index] = score["c"][index] = None
+    pair = hashlib.sha256(json.dumps([past, score, compact], separators=(",", ":")).encode()).hexdigest()
     for name, data in (("data/home-first.json", {"past": past}),
                        ("data/home-question-summary.json", score),
                        ("data/reader-question-index.json", compact)):

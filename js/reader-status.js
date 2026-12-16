@@ -1,7 +1,6 @@
 /* Release status is transient UI only; it never writes notebook data. */
 (() => {
-  const VERSION = 'v806', RELEASED = '16.12.2026';
-  window.HazzardRelease = Object.freeze({version:VERSION});
+  const VERSION = 'v807', RELEASED = '16.12.2026';
   function isSlowNet() {
     const conn = navigator.connection;
     if (conn?.saveData || conn?.type === 'cellular') return true;

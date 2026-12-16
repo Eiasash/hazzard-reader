@@ -47,8 +47,8 @@ window.HazzardStudyHome = (() => {
     if(!response.ok)throw Error('Question summary unavailable');
     return response.json();
   }
-  function scoreRow([id,past,accepted,flags],t,c){
-    return {id,kind:past?'past':'practice',accepted,retired:!!(flags&1),content_changed:!!(flags&2),t,c};
+  function scoreRow([id,past,accepted,flags],t,c,examNumber){
+    return {id,kind:past?'past':'practice',accepted,retired:!!(flags&1),content_changed:!!(flags&2),t,c,examNumber};
   }
   function firstScore(){
     return firstLoad ||= Promise.all([json('data/home-first.json'),HazzardLoadScript('js/changed-questions.js')])
@@ -79,7 +79,6 @@ window.HazzardStudyHome = (() => {
         sourceIndex=data.sourceIndex[i]??sourceIndex+1;
         Object.assign(item,{topic:cols.topic[i],chapter:cols.chapter[i],sourceIndex,law:cols.law[i]});
         for(const key of ['topics','source','mockEligible','studyChapter','wording'])if(cols[key][i]!=null)item[key]=cols[key][i];
-        if(data.examNumbers[i]!=null)item.examNumber=data.examNumbers[i];
       }
       const ids=indexes=>indexes.map(i=>catalog[i].id);
       const currentChapters=Object.fromEntries(Object.entries(data.chapters).map(([key,indexes])=>[key,ids(indexes)]));
@@ -94,6 +93,12 @@ window.HazzardStudyHome = (() => {
     }).catch(error=>{studyLoad=null;throw error;});
   }
   function catalog(){return window.HazzardHomeSummary?summary().then(x=>x.catalog):HazzardQuestionData.catalog();}
+  // A sitting fills its rows from that paper on demand. Keep the score
+  // rows separate so a visit cannot overwrite chapter or progress data.
+  async function paperCatalog(){
+    if(!window.HazzardHomeSummary)return (await catalog()).filter(q=>q.kind==='past');
+    return (await firstScore()).catalog.map(q=>({...q}));
+  }
   async function libraryStats(){
     if(window.HazzardHomeSummary){
       const home=await summary();
@@ -154,5 +159,5 @@ window.HazzardStudyHome = (() => {
     }
   }
 
-  return {refresh, showProgress, catalog, libraryStats, readingCounts, set readingSource(source){readingSource=source;},statsData:()=>summary().then(x=>({all:x.catalog,topics:x.review.topics,collections:x.review.collections,changes:x.changes})),reviewContext:()=>summary().then(x=>x.review)};
+  return {refresh, showProgress, catalog, paperCatalog, libraryStats, readingCounts, set readingSource(source){readingSource=source;},statsData:()=>summary().then(x=>({all:x.catalog,topics:x.review.topics,collections:x.review.collections,changes:x.changes})),reviewContext:()=>summary().then(x=>x.review)};
 })();

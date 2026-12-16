@@ -14,7 +14,7 @@ window.HazzardSimulation = (() => {
   const currentSession=v=>v.session?.status==='submitted'&&!Object.hasOwn(v.history,v.session.id)?null:v.session;
   function write(v){if(!valid(v))throw Error('Exam results could not be saved.');HazzardStorage.setItem(KEY,JSON.stringify(v));dispatchEvent(new Event('hazzard-simulation-change'));return v;}
   let bankPromise,checking=false,backgroundError='';
-  function bank(){return bankPromise ||= HazzardStudyHome.catalog().then(rows=>rows.filter(q=>q.kind==='past')).catch(e=>{bankPromise=null;throw e;});}
+  function bank(){return bankPromise ||= HazzardStudyHome.paperCatalog().catch(e=>{bankPromise=null;throw e;});}
   const sittingLoads=new Map(),readySittings=new Set();
   function loadSitting(sitting,all){
     if(!sittingLoads.has(sitting)){

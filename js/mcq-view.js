@@ -175,9 +175,9 @@ window.HazzardMCQView = function({chapter,viewport,readerScroll,onShow,onNotes,o
     const practiceSetRun=!mockMode&&!reviewMode&&params.get('set')==='1';
     // setOpenWork: the Saved and Weak spots filters start open work, as the Questions panel counts it.
     let setPool=null,setAllAnswered=false,setOpenWork={allowDue:false,unansweredOnly:params.get('unanswered')==='1'};
-    const browsing=!mockMode&&!reviewMode&&!conceptsMode&&!conceptCardId&&!params.has('q')&&!location.hash&&
-      (params.has('browse')||!['session','sitting','practiceResume','openFilters','startPractice','focus','quick','saved','concepts','concept','today'].some(k=>params.has(k))&&
-        (!bankMode||(!history.state?.mcqView?.id&&!history.state?.hazzardPracticeTab?.id&&!(history.state?.hazzardSnapshot?.mcq?.id&&!history.state?.hazzardSnapshot?.mcq?.browsing))));
+    const browsing=!mockMode&&!reviewMode&&!conceptsMode&&!conceptCardId&&readerListRequest(params)&&
+      (params.has('browse')||!bankMode||(!history.state?.mcqView?.id&&!history.state?.hazzardPracticeTab?.id&&
+       !(history.state?.hazzardSnapshot?.mcq?.id&&!history.state?.hazzardSnapshot?.mcq?.browsing)));
      let directoryRows=null,directoryRemember,directoryMembers;
     function directoryURL(){
       const url=new URL(location.href);
@@ -1401,7 +1401,9 @@ window.HazzardMCQView = function({chapter,viewport,readerScroll,onShow,onNotes,o
          let toc,context;
          const lawChapter=chapter==='law',articleChapter=chapter==='articles';
          const crossChapter=bankMode&&(browsing||directoryPick&&params.has('topics'));
-        const chapterData=window.HazzardHomeSummary&&(/^\d+$/.test(chapter)||(lawChapter||articleChapter)&&(browsing||directoryPick||directoryRun))?await HazzardEvidence.forChapter(chapter):null;
+        const [chapterData,previews]=window.HazzardHomeSummary&&(/^\d+$/.test(chapter)||(lawChapter||articleChapter)&&(browsing||directoryPick||directoryRun))?await Promise.all([
+          HazzardEvidence.forChapter(chapter),browsing||directoryPick||directoryRun?HazzardQuestionData.chapterStems(chapter):null
+        ]):[];
         const compactBank=(bankMode||mockMode||lawChapter||articleChapter)&&window.HazzardHomeSummary;
         const chapterIds=chapterData?.currentChapters?.[chapter];
         if(chapterIds||compactBank){
@@ -1492,7 +1494,7 @@ window.HazzardMCQView = function({chapter,viewport,readerScroll,onShow,onNotes,o
          if(browsing||directoryPick||directoryRun){
            const directory=HazzardPracticeDirectory;
            const candidates=directory.ordered(items.filter(servable()));
-           directory.addStems(candidates,chapterData?.directoryStems);
+           directory.addStems(candidates,previews);
           if(lifetime.signal.aborted)return;
           if(browsing){
             loaded=true;host.classList.add('is-directory');onHeader?.(bankMode?'Questions':null,!bankMode&&candidates.length>0);
