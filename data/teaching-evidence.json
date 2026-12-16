@@ -49695,96 +49695,6 @@
       "sha256": "f5ee76c0d29081528f4a63f5526181e72784ed973fedff2dc61151f00d7333c5",
       "source": "Hazzard 8e"
     },
-    "question/mcq-1e199ab7c7993fefc6b2c1bd/opening@0dc090f0ea25e789892a2f072b24d0f5a30fa37c628955e9a981a9828b6646a7": {
-      "firstSix": "Administration of sympathomimetic agents to healthy",
-      "locator": "p. 1122",
-      "sha256": "04d79ffc61fa123499bdf9d0d93946ad31a8fdb5b544da8c0022c72ec10150b5",
-      "source": "Hazzard 8e"
-    },
-    "question/mcq-1e199ab7c7993fefc6b2c1bd/opening@8c072eef9e06b7a3a7a6f8ba580673939190a15a3228b643cd43668c540e2a3d": {
-      "firstSix": "As would be expected the increase",
-      "locator": "p. 1122",
-      "sha256": "599f990bc8d5f4f592fb5048916015a4dc075af77470a80cbd28d818d8ad040b",
-      "source": "Hazzard 8e"
-    },
-    "question/mcq-1e199ab7c7993fefc6b2c1bd/option/0@3deaf795bb7c95925d39a8ef4e407f669520d100cb51718fcfc87828e4a6ac2d": {
-      "firstSix": "As would be expected the increase",
-      "locator": "p. 1122",
-      "sha256": "599f990bc8d5f4f592fb5048916015a4dc075af77470a80cbd28d818d8ad040b",
-      "source": "Hazzard 8e"
-    },
-    "question/mcq-1e199ab7c7993fefc6b2c1bd/option/0@682a5b7aba5ed600abe5908231c9a10f086a3fc908237112440a2d0ce1788404": {
-      "firstSix": "Administration of sympathomimetic agents to healthy",
-      "locator": "p. 1122",
-      "sha256": "04d79ffc61fa123499bdf9d0d93946ad31a8fdb5b544da8c0022c72ec10150b5",
-      "source": "Hazzard 8e"
-    },
-    "question/mcq-1e199ab7c7993fefc6b2c1bd/option/1@193829a0293b4c8131d5c227a29272b84b04608302f82909162698a659573e82": {
-      "firstSix": "At doses that increased heart rate",
-      "locator": "p. 1122",
-      "sha256": "bd53cf1b24df2fa09c68e30500737a7e455fa6043221e6e6078cc67f9bd5798a",
-      "source": "Hazzard 8e"
-    },
-    "question/mcq-1e199ab7c7993fefc6b2c1bd/option/2@8529404c76eb8f4e6169f7dc9555b6d18176e7dc455d3932e51f61fcc6734ad9": {
-      "firstSix": "As would be expected the increase",
-      "locator": "p. 1122",
-      "sha256": "599f990bc8d5f4f592fb5048916015a4dc075af77470a80cbd28d818d8ad040b",
-      "source": "Hazzard 8e"
-    },
-    "question/mcq-1e199ab7c7993fefc6b2c1bd/option/3@b93a7d178988ecb9b46d08f68dcbc7b67d94d22c8ac4ba43739baf83d4c6afa1": {
-      "firstSix": "With aging circulating catecholamine levels increase",
-      "locator": "p. 1118",
-      "sha256": "2424c0546d741af790412ee7bae4307a05765d38f59eff8123c55467a9855cfe",
-      "source": "Hazzard 8e"
-    },
-    "question/mcq-1e199ab7c7993fefc6b2c1bd/trap@f8c549f1a9e05fe411fb29a964414ead350c593243d0b1a877856f400349223d": {
-      "firstSix": "With aging circulating catecholamine levels increase",
-      "locator": "p. 1118",
-      "sha256": "2424c0546d741af790412ee7bae4307a05765d38f59eff8123c55467a9855cfe",
-      "source": "Hazzard 8e"
-    },
-    "question/mcq-1ebb77982c5c789ab11dac6d/opening@d39e37892fba088f8dfb81571241641cdaa75a1b86cdc76ced744c9fce4c98d4": {
-      "firstSix": "As FMD is essentially NO-dependent and",
-      "locator": "p. 1130",
-      "sha256": "8ca17b9e8ba39ac336c05656388c23f2fd1ad534cc0173c07a26503168aadf39",
-      "source": "Hazzard 8e"
-    },
-    "question/mcq-1ebb77982c5c789ab11dac6d/option/0@d8c48a35aa430d2f30a3db192b15db7934a6b1fbd728e2d07e7dcf291415f335": {
-      "firstSix": "The decline in endothelium-dependent dilation of",
-      "locator": "p. 1130",
-      "sha256": "d59c4b584c468e9193ac853636b37a1ed56b33440f41eb8b0e1e8879708bd264",
-      "source": "Hazzard 8e"
-    },
-    "question/mcq-1ebb77982c5c789ab11dac6d/option/1@fb7ec7e1930c9d59a105aaedb5514bb9d81b388feabe04174c9d0cd896dfffd7": {
-      "firstSix": "As the response to direct-acting agents",
-      "locator": "p. 1130",
-      "sha256": "2e2abf5b2c0b6d0928567ceae724ad42354964ebb47d287dc75adbaaf9d27734",
-      "source": "Hazzard 8e"
-    },
-    "question/mcq-1ebb77982c5c789ab11dac6d/option/2@c34d55b8853a42fcb9b9beade011b9bef9fcd87bdf12953921a0afb4fbbd1250": {
-      "firstSix": "This explains in part the relatively",
-      "locator": "p. 1130",
-      "sha256": "81b8196ac286fe10c1bf46d78e6b25b8202a9cba7435121586e385a96acaf82b",
-      "source": "Hazzard 8e"
-    },
-    "question/mcq-1ebb77982c5c789ab11dac6d/option/2@ff2c10a04fc24015db54e931622ff171118f065b19964263df285e9aff77f5a3": {
-      "firstSix": "As FMD is essentially NO-dependent and",
-      "locator": "p. 1130",
-      "sha256": "8ca17b9e8ba39ac336c05656388c23f2fd1ad534cc0173c07a26503168aadf39",
-      "source": "Hazzard 8e"
-    },
-    "question/mcq-1ebb77982c5c789ab11dac6d/option/3@2199266d04de3508227a3854ee7a81bc3138bf835bb61981c5bd13726d4618f1": {
-      "firstSix": "Tonically contracted arteries are partially due",
-      "locator": "p. 1130",
-      "sha256": "d0c7bbdc0b86ebc3f3502d21e0e6466800d3eafefc72c37667250ae02d6df68d",
-      "source": "Hazzard 8e"
-    },
-    "question/mcq-1ebb77982c5c789ab11dac6d/trap@06dc3010b6c45d4a0ac02afb9d588e064cd20aa44c9859e84244b80fb676aa90": {
-      "firstSix": "As the response to direct-acting agents",
-      "locator": "p. 1130",
-      "sha256": "2e2abf5b2c0b6d0928567ceae724ad42354964ebb47d287dc75adbaaf9d27734",
-      "source": "Hazzard 8e"
-    },
     "question/mcq-1ecd3e443c6301b229e7ffe1/opening@527d1312f4df25ee11ab3fc4c1c1b604c0f82e08bd2eaa6d26c2a57fd5dde329": {
       "firstSix": "These changes in dopaminergic signaling likely",
       "locator": "p. 842",
@@ -51015,18 +50925,6 @@
       "sha256": "ae8ea0c0ea1bd5f928132cb805a94a733975ff173110d295e0e52893c1535c5e",
       "source": "Hazzard 8e"
     },
-    "question/mcq-4e2417775585d9f2c69c5ea2/option/1@68f50ba4e080aa727c9576d78052cacbba1f0fc1445b83afbc99ae23f14a64f7": {
-      "firstSix": "However age-related LA dilation likely has",
-      "locator": "p. 1118",
-      "sha256": "e2d7bd63b292270933e9dd54e6a7ae8f41efff769b7f2534772fda48c87913e5",
-      "source": "Hazzard 8e"
-    },
-    "question/mcq-4e2417775585d9f2c69c5ea2/option/2@8c6a7e1146a66c90cc86b9c05a89e503bd3c56a95891358a1759fc1e98f52480": {
-      "firstSix": "It is often associated with AV",
-      "locator": "p. 1119",
-      "sha256": "70b695afb19e6e3da349753564ad691ccbccfcb4d9f24c25ade9f4c1e75335b1",
-      "source": "Hazzard 8e"
-    },
     "question/mcq-4e2417775585d9f2c69c5ea2/option/3@8847b5f3a4cb5c6902cfd8bc6c05c4443d1f169eb38bebcfb2fad090b96b1fd0": {
       "firstSix": "It is often associated with AV",
       "locator": "p. 1119",
@@ -51487,24 +51385,6 @@
       "firstSix": "The age-related changes in diastolic LV",
       "locator": "p. 1123",
       "sha256": "6778c30ab60cd40d1e7c19d33819a7612cdf4d67ee146c9621196e1c84aa706c",
-      "source": "Hazzard 8e"
-    },
-    "question/mcq-64d4ad4ec18962c15d27efb3/option/1@0ac8eef4b3c55dc3a302d2be00517de6975b7b5857abeb32ce2aadcc47e9af6f": {
-      "firstSix": "Systolic function In healthy humans no",
-      "locator": "p. 1123",
-      "sha256": "ad12568c2c385152dd8b9007e6b3350b24e98f11bd0ce1c95dcc3e4921511536",
-      "source": "Hazzard 8e"
-    },
-    "question/mcq-64d4ad4ec18962c15d27efb3/option/2@2fe15e5d0b8d79fb07f9209c1f17905e84608dc05d99620c6d3c5770d808aef3": {
-      "firstSix": "Therefore LA volume may not be",
-      "locator": "p. 1118",
-      "sha256": "e7eb2c21e0cddbf2ee9407ebfeeb343c42648777d39752a9f9e410646db20585",
-      "source": "Hazzard 8e"
-    },
-    "question/mcq-64d4ad4ec18962c15d27efb3/option/3@b48667ddeb900a12cae7da7e42f4398a7c2d2d3c05746d9b1beabb80b94431cc": {
-      "firstSix": "However as things worsen LA pressures",
-      "locator": "p. 1123",
-      "sha256": "35c0e531fa92e737b6d7c6afc1300b51fd2ee183d6cf9e5818a8e881385c3f0a",
       "source": "Hazzard 8e"
     },
     "question/mcq-64d4ad4ec18962c15d27efb3/trap@60b9e69ac6b9a9a9e0fd7a0e03f7c2ef9cf4c21418cf13631477389b1687cecc": {
@@ -53542,48 +53422,6 @@
       "sha256": "a5b542ead62c1ca3b3c09e6ae075838cd832f7e45738e914c8c0154b9dbf7e41",
       "source": "Hazzard 8e"
     },
-    "question/mcq-b3e55e85457988c54a88cd7a/opening@7dabe5d897f3d7d5307b744e7d02b2759abf60206ef47695b4b1adaf6c26502e": {
-      "firstSix": "In the presence of the β-adrenergic",
-      "locator": "p. 1121",
-      "sha256": "02e1379219afd449ba8046bf4880142e7de69c7cc0fea8dcd357246a4f00124f",
-      "source": "Hazzard 8e"
-    },
-    "question/mcq-b3e55e85457988c54a88cd7a/opening@e96081e0d3339f19df69c5bcaa4d3d119ea405a75d8493da4cf879c11a0ab433": {
-      "firstSix": "Intrinsic heart rate decreases by 5",
-      "locator": "p. 1121",
-      "sha256": "3df3a95f0c0969eea6bac1c41172af1ea660e36051f68ac9a07646bde1fdf30b",
-      "source": "Hazzard 8e"
-    },
-    "question/mcq-b3e55e85457988c54a88cd7a/option/0@53b2856696eaa9835d78d0d0c0076b7d28fe2cb1b2d9024f647898a66809122a": {
-      "firstSix": "Intrinsic heart rate decreases by 5",
-      "locator": "p. 1121",
-      "sha256": "3df3a95f0c0969eea6bac1c41172af1ea660e36051f68ac9a07646bde1fdf30b",
-      "source": "Hazzard 8e"
-    },
-    "question/mcq-b3e55e85457988c54a88cd7a/option/1@d287a2028d0560e0a7c41658647f6989bc39fc0c43de48eac96851b70e993576": {
-      "firstSix": "Intrinsic heart rate decreases by 5",
-      "locator": "p. 1121",
-      "sha256": "3df3a95f0c0969eea6bac1c41172af1ea660e36051f68ac9a07646bde1fdf30b",
-      "source": "Hazzard 8e"
-    },
-    "question/mcq-b3e55e85457988c54a88cd7a/option/2@d15b955bfe63aaf50287767e99042ed1290b91aea62fdeb219f78cb17cea03a8": {
-      "firstSix": "Intrinsic heart rate decreases by 5",
-      "locator": "p. 1121",
-      "sha256": "3df3a95f0c0969eea6bac1c41172af1ea660e36051f68ac9a07646bde1fdf30b",
-      "source": "Hazzard 8e"
-    },
-    "question/mcq-b3e55e85457988c54a88cd7a/option/3@d04290d6ac8035fd4bd771398aff07f57617a1a6228f22c9c7c36af1f72bbcf1": {
-      "firstSix": "Heart rate and rhythm There is",
-      "locator": "p. 1121",
-      "sha256": "af0d318a4fe1313f2c8cade7d4e93735f251717a58bafc6f25d93fdffa8b797c",
-      "source": "Hazzard 8e"
-    },
-    "question/mcq-b3e55e85457988c54a88cd7a/trap@6abcb01c05c34918a85e910bbe1410d501b2c2785683f5c2960cbd97ca4c2523": {
-      "firstSix": "Heart rate and rhythm There is",
-      "locator": "p. 1121",
-      "sha256": "af0d318a4fe1313f2c8cade7d4e93735f251717a58bafc6f25d93fdffa8b797c",
-      "source": "Hazzard 8e"
-    },
     "question/mcq-b3f8469270186ece3d815403/opening@cf100e46913d4139c5186c0bf21e5f21606383b8030cc6938296bd5d78dd7d22": {
       "firstSix": "Once remission is achieved after initial",
       "locator": "p. 1601",
@@ -53654,42 +53492,6 @@
       "firstSix": "Has anyone tried to force you",
       "locator": "p. 214",
       "sha256": "0b8baaa73c68ad641ad0078eb41647267edd234156dab2e0a49a2c1e05d2a58c",
-      "source": "Hazzard 8e"
-    },
-    "question/mcq-b64f95ec60157dd328312626/opening@d5eb3be5d62a82882f09e2a173a77b766100e086671e8fec91d05935dc356418": {
-      "firstSix": "Augmentation index a more direct measure",
-      "locator": "p. 1131",
-      "sha256": "4c866a53069ed1224b13b8675de0411bf35050c39273af548a832942f7e1ce26",
-      "source": "Hazzard 8e"
-    },
-    "question/mcq-b64f95ec60157dd328312626/option/0@d6aaf7d105a901fe2508aec80f9b48fa925744ba33e27c4c7f35aa752951299b": {
-      "firstSix": "Aging is an important determinant of",
-      "locator": "p. 1130",
-      "sha256": "43ac7c3b4b393ee8143ec36d282f41569697cc53993e7034d9841b6fddf9587f",
-      "source": "Hazzard 8e"
-    },
-    "question/mcq-b64f95ec60157dd328312626/option/1@356f69437b26a8fd3c0c04441d5d89395bbeb8d402d82c60e8bed8c580aee40d": {
-      "firstSix": "Augmentation index a more direct measure",
-      "locator": "p. 1131",
-      "sha256": "4c866a53069ed1224b13b8675de0411bf35050c39273af548a832942f7e1ce26",
-      "source": "Hazzard 8e"
-    },
-    "question/mcq-b64f95ec60157dd328312626/option/2@84be0d6f086a8e4565f26b1b10f3664a043a6ffddae24a8c0d94e4514cc0d337": {
-      "firstSix": "Augmentation index a more direct measure",
-      "locator": "p. 1131",
-      "sha256": "4c866a53069ed1224b13b8675de0411bf35050c39273af548a832942f7e1ce26",
-      "source": "Hazzard 8e"
-    },
-    "question/mcq-b64f95ec60157dd328312626/option/3@92ea884ad72a2b94b7128fc9e609c8a03a8157c065a953b79777c4db18eda540": {
-      "firstSix": "Aging is an important determinant of",
-      "locator": "p. 1130",
-      "sha256": "43ac7c3b4b393ee8143ec36d282f41569697cc53993e7034d9841b6fddf9587f",
-      "source": "Hazzard 8e"
-    },
-    "question/mcq-b64f95ec60157dd328312626/trap@83217c4977b7bd7bc2e848cb79f6357949ac90cdb51d8122feab6d5436597e0e": {
-      "firstSix": "Arterial wall stiffness can be assessed",
-      "locator": "p. 1130",
-      "sha256": "aa71fa61c9cf86e262a7788e793d11fe9847c8c3cd0b39d88346e9332b6f009c",
       "source": "Hazzard 8e"
     },
     "question/mcq-b877b108904a8f858b22a076/opening@e944884e5a692cd4a14d733f0d7a4013481d6a5c88902cc528c32b25fa2db830": {
@@ -54718,48 +54520,6 @@
       "sha256": "62a401e645edc9323d72aa3f25565f2d15f2e3d7fdae439c3ca3e3d9c2d7d2e4",
       "source": "Hazzard 8e"
     },
-    "question/mcq-f38c7ddac35cf3704155870e/opening@951b402b52fe348ad0775c6ac92d5e1347c0634f4f4824540a44fa6d51260564": {
-      "firstSix": "Cardiac index L/m2/min 3.0 0.8 3.0",
-      "locator": "p. 1126",
-      "sha256": "939af963ff2097b776d1a650ee77fb58e5630cc6f5f22578805281ddb94f9e5f",
-      "source": "Hazzard 8e"
-    },
-    "question/mcq-f38c7ddac35cf3704155870e/opening@a5794adb26b94c1c7ffc5c18175ae173bbd6c05483fa96252e4a2f7c4d1d8783": {
-      "firstSix": "Cardiac index L/m2/min 3.0 0.8 3.0",
-      "locator": "p. 1126",
-      "sha256": "939af963ff2097b776d1a650ee77fb58e5630cc6f5f22578805281ddb94f9e5f",
-      "source": "Hazzard 8e"
-    },
-    "question/mcq-f38c7ddac35cf3704155870e/option/0@c9274237afb5076b2278eb2a86b323dff49f6b23849504d165ae891f9ec903b8": {
-      "firstSix": "Cardiac index L/m2/min 3.0 0.8 3.0",
-      "locator": "p. 1126",
-      "sha256": "939af963ff2097b776d1a650ee77fb58e5630cc6f5f22578805281ddb94f9e5f",
-      "source": "Hazzard 8e"
-    },
-    "question/mcq-f38c7ddac35cf3704155870e/option/1@5ece39adb5eca6e150ce01641613cbd360e4b762268c671305c0bf1834e28145": {
-      "firstSix": "Cardiac index L/m2/min 3.0 0.8 3.0",
-      "locator": "p. 1126",
-      "sha256": "939af963ff2097b776d1a650ee77fb58e5630cc6f5f22578805281ddb94f9e5f",
-      "source": "Hazzard 8e"
-    },
-    "question/mcq-f38c7ddac35cf3704155870e/option/2@9d7fc1b254d751c88d51942460c2d788e94a61fbd044df8818a2880a85583ef3": {
-      "firstSix": "Cardiac index L/m2/min 3.0 0.8 3.0",
-      "locator": "p. 1126",
-      "sha256": "939af963ff2097b776d1a650ee77fb58e5630cc6f5f22578805281ddb94f9e5f",
-      "source": "Hazzard 8e"
-    },
-    "question/mcq-f38c7ddac35cf3704155870e/option/3@73cd8452432bbaf5827434d73114e51cfb3b42ede81063bc2b5924e8df2b0228": {
-      "firstSix": "Cardiac index L/m2/min 3.0 0.8 3.0",
-      "locator": "p. 1126",
-      "sha256": "939af963ff2097b776d1a650ee77fb58e5630cc6f5f22578805281ddb94f9e5f",
-      "source": "Hazzard 8e"
-    },
-    "question/mcq-f38c7ddac35cf3704155870e/trap@9eda347668620d314c699a07259c0ad76756a1cda35db58aa0e42916c213e6d1": {
-      "firstSix": "Cardiac index L/m2/min 3.0 0.8 3.0",
-      "locator": "p. 1126",
-      "sha256": "939af963ff2097b776d1a650ee77fb58e5630cc6f5f22578805281ddb94f9e5f",
-      "source": "Hazzard 8e"
-    },
     "question/mcq-f439df01393cd37b54a8f8d7/opening@25925ce9d7ecb12a0472e7e2dec3c5d3580ee729568096b42b9a52de4c71fb34": {
       "firstSix": "In Gerstmann syndrome agraphia acalculia right-left",
       "locator": "p. 140",
@@ -55034,42 +54794,6 @@
       "firstSix": "Diagnosis of AAG is based on",
       "locator": "p. 1335",
       "sha256": "080bb709dbbd24a4278c984e8b278988089af4994ad37f89c56d1341f3c6d9c3",
-      "source": "Hazzard 8e"
-    },
-    "question/mcq-fea4794b24a24e9a14a8025d/opening@43ad888d2162d95b0d8883791bfc4316bb4e615fbf601d0b2a662d61aea92ad0": {
-      "firstSix": "Furthermore they found that the primary",
-      "locator": "p. 1129",
-      "sha256": "f85a39f510f8b2ab311ce6490faa48235aca0b9c0e6f37f3ec427512cb564e1f",
-      "source": "Hazzard 8e"
-    },
-    "question/mcq-fea4794b24a24e9a14a8025d/option/0@fdf3caf430fdde311e674dd9924bc38b64385975e4029e01c0af31d8de12a88b": {
-      "firstSix": "Training for a marathon with thrice-weekly",
-      "locator": "p. 1131",
-      "sha256": "ef45abf7b1740690b63466b70ef15c79bf6a0ef4ec855e49f7c6e5d3c96b83ce",
-      "source": "Hazzard 8e"
-    },
-    "question/mcq-fea4794b24a24e9a14a8025d/option/1@7ca65f6c4ac579aa40ce93d8119f0c6ffbe418d4e209d89e2826cbbc7b0df337": {
-      "firstSix": "Furthermore they found that the primary",
-      "locator": "p. 1129",
-      "sha256": "f85a39f510f8b2ab311ce6490faa48235aca0b9c0e6f37f3ec427512cb564e1f",
-      "source": "Hazzard 8e"
-    },
-    "question/mcq-fea4794b24a24e9a14a8025d/option/2@41cae034571a96556fe6b412bdf6145ae7d5eb3ea8d65bd76dfe46615f56e5b5": {
-      "firstSix": "Furthermore recent exercise training studies in",
-      "locator": "p. 1123",
-      "sha256": "41d4ab6f79fd5070d60f2593fc6c45dca2a67579a7df2dd0fb93d2e0f4bde981",
-      "source": "Hazzard 8e"
-    },
-    "question/mcq-fea4794b24a24e9a14a8025d/option/3@fba851ae5a99c50927441852a9f9b71e60dad4451b43c011a0887b6ea66fe684": {
-      "firstSix": "Supporting the decline in maximal heart",
-      "locator": "p. 1122",
-      "sha256": "a002b523313c131b3251dbcc019411d582cff90955093a5501660f8f9ffd96ab",
-      "source": "Hazzard 8e"
-    },
-    "question/mcq-fea4794b24a24e9a14a8025d/trap@3181988f215fadbb2538cc16c756bfd696f3779ed30f1455dc7cbab552e19a2f": {
-      "firstSix": "Furthermore recent exercise training studies in",
-      "locator": "p. 1123",
-      "sha256": "41d4ab6f79fd5070d60f2593fc6c45dca2a67579a7df2dd0fb93d2e0f4bde981",
       "source": "Hazzard 8e"
     },
     "question/mcq-5aca2351516a23f4ec4d5484/option/2@4df7aef595ef1cb73b6f660cc8be5859ec494a609b15ef3bcd513950e9dfc80b": {
@@ -138787,6 +138511,52 @@
       "sha256": "edb8f9f41b6c91a61ca348a4ee96ed9660fc221614c454da5d6b5072c4368207",
       "source": "Hazzard 8e"
     },
+    "question/mcq-027eec91f0682e861b012f93/opening@b2631d79e4333d5ee42b3f0e70565776f0f2795dfc5ac900acf84bff2748998c": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1123",
+      "firstSix": "Wall motion abnormalities should not be",
+      "sha256": "b2631d79e4333d5ee42b3f0e70565776f0f2795dfc5ac900acf84bff2748998c",
+      "continues": true
+    },
+    "question/mcq-027eec91f0682e861b012f93/opening@c2e63e37260f950b56290a87fd71c8656fe3fab4b07df8a0b93ea220bad64a0f": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1124",
+      "firstSix": "In the CHS the prevalence of",
+      "sha256": "b839b7119a6dffb47f357b522a5b65926decf389188ab58123e396c7f3b6a8fc"
+    },
+    "question/mcq-027eec91f0682e861b012f93/option/0@4db1565c4985a95a2c0bce4adf0d19202c5eeab804774d64bd59f07870c0a48d": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1123",
+      "firstSix": "Wall motion abnormalities should not be",
+      "sha256": "b2631d79e4333d5ee42b3f0e70565776f0f2795dfc5ac900acf84bff2748998c",
+      "continues": true
+    },
+    "question/mcq-027eec91f0682e861b012f93/option/1@d643de51ad886db064df30d2cf308b53e03bf7d79f6f21bbac0c750ec94d836e": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1124",
+      "firstSix": "In the CHS the prevalence of",
+      "sha256": "b839b7119a6dffb47f357b522a5b65926decf389188ab58123e396c7f3b6a8fc"
+    },
+    "question/mcq-027eec91f0682e861b012f93/option/2@78512e18a42589d11f4fa4434fc200506f418029200b536dc6f66e169d82660b": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1123",
+      "firstSix": "Wall motion abnormalities should not be",
+      "sha256": "b2631d79e4333d5ee42b3f0e70565776f0f2795dfc5ac900acf84bff2748998c",
+      "continues": true
+    },
+    "question/mcq-027eec91f0682e861b012f93/option/3@655d83c7b89ab3a7a4dc0faca6087e37d2108f0d0c2065e9be83a85297619fd1": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1124",
+      "firstSix": "The contraction and relaxation of the",
+      "sha256": "be0e27e49c7406718660f3eae2e77bfba3111188f60d7f46eca603dfb1df4c22"
+    },
+    "question/mcq-027eec91f0682e861b012f93/trap@fe5f7ed2e3f302f56a958894692a71dd580bf6b77b5773f38622ec1380bedcd5": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1123",
+      "firstSix": "Wall motion abnormalities should not be",
+      "sha256": "b2631d79e4333d5ee42b3f0e70565776f0f2795dfc5ac900acf84bff2748998c",
+      "continues": true
+    },
     "question/mcq-02b149504ce27c8218f4a7db/opening@636c727b3698c689f14b3d5796d6353e485ddf11d2d0ec121f0d295511511496": {
       "source": "Hazzard 8e",
       "locator": "p. 212",
@@ -139147,6 +138917,90 @@
       "firstSix": "Interestingly the association between cognitive impairment",
       "sha256": "2e94f9b5b6bc70678c5253328c0780a3094f29ef92d52a122bed365f071908f6"
     },
+    "question/mcq-1e199ab7c7993fefc6b2c1bd/opening@2bd5b1e37ed62d4097a04679c652abb09852b92b373205cf472749034d2d320b": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1127",
+      "firstSix": "However the development of wall motion",
+      "sha256": "6414962c29add14c7119684a44e23d88ee3724bcdd8523f535f7e6aee9cf393b"
+    },
+    "question/mcq-1e199ab7c7993fefc6b2c1bd/opening@432e62269525c5aada5e372a48ee359b4e9654eebdf7b2d7d45900b8628c828d": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1127",
+      "firstSix": "In fact a flat response in",
+      "sha256": "518f9f88e3bc3eca34fbd89c5bc538b3aa0aab021dbc4fcfb18c7540645be412"
+    },
+    "question/mcq-1e199ab7c7993fefc6b2c1bd/option/0@a635c4ade225540fefba4e2c2ca839d7e3ff4275c07f39e7caaf098e14069a23": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1127",
+      "firstSix": "However the development of wall motion",
+      "sha256": "6414962c29add14c7119684a44e23d88ee3724bcdd8523f535f7e6aee9cf393b"
+    },
+    "question/mcq-1e199ab7c7993fefc6b2c1bd/option/1@aaed8f940368714b0dce236508764b22d2b7ec1c7e416b6c96b300b3d58bbfe1": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1123",
+      "firstSix": "Systolic function In healthy humans no",
+      "sha256": "ad12568c2c385152dd8b9007e6b3350b24e98f11bd0ce1c95dcc3e4921511536"
+    },
+    "question/mcq-1e199ab7c7993fefc6b2c1bd/option/2@188c022e9c6bc201678e400dbd42828b9acbce663d47fd6bbc1d214ad1b16127": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1127",
+      "firstSix": "In fact a flat response in",
+      "sha256": "518f9f88e3bc3eca34fbd89c5bc538b3aa0aab021dbc4fcfb18c7540645be412"
+    },
+    "question/mcq-1e199ab7c7993fefc6b2c1bd/option/3@1603693681ac291cbb7f7782555c24172c0fcbbd4f63141d3284f10098bf2865": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1127",
+      "firstSix": "In fact a flat response in",
+      "sha256": "518f9f88e3bc3eca34fbd89c5bc538b3aa0aab021dbc4fcfb18c7540645be412"
+    },
+    "question/mcq-1e199ab7c7993fefc6b2c1bd/trap@cbf9509b63dd0c67416b2b82f51190da03472be86e21b5e7640e19741ae3c986": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1127",
+      "firstSix": "In fact a flat response in",
+      "sha256": "518f9f88e3bc3eca34fbd89c5bc538b3aa0aab021dbc4fcfb18c7540645be412"
+    },
+    "question/mcq-1ebb77982c5c789ab11dac6d/opening@4a903fc7fc8dc3a1cc601f2cd1403920423ceac5e8484cce14a718f86aedc340": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1122",
+      "firstSix": "Therefore the increases in ectopy of",
+      "sha256": "03e697e5b2d5bfc1df5f2403c62dcbee62d383c5f61e5ca5fc5917e862f42fd9"
+    },
+    "question/mcq-1ebb77982c5c789ab11dac6d/opening@b497e49886684370e0097f44141ad81adbd076eaa87cfdf8ae5934e0c6650df9": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1122",
+      "firstSix": "Because there is no association with",
+      "sha256": "0dcd23be3969deddde84818b16aa999501bcedee7da4d9208e1dfaf7094aca7e"
+    },
+    "question/mcq-1ebb77982c5c789ab11dac6d/option/0@3fcba6f40fef78db9b9d4e59b09c61c90d07dde149fb4de24bd4efaa2f5e8120": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1122",
+      "firstSix": "Because there is no association with",
+      "sha256": "0dcd23be3969deddde84818b16aa999501bcedee7da4d9208e1dfaf7094aca7e"
+    },
+    "question/mcq-1ebb77982c5c789ab11dac6d/option/1@75f8d7adfd3e17426a05778ab17f88234643b1ad4e62e86a9e4a9df23736afd3": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1122",
+      "firstSix": "Therefore the increases in ectopy of",
+      "sha256": "03e697e5b2d5bfc1df5f2403c62dcbee62d383c5f61e5ca5fc5917e862f42fd9"
+    },
+    "question/mcq-1ebb77982c5c789ab11dac6d/option/2@1fd9c97274fbda3b73063f7926347c1a44fd54cf27445ebde8eddbb4b105381b": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1122",
+      "firstSix": "Because there is no association with",
+      "sha256": "0dcd23be3969deddde84818b16aa999501bcedee7da4d9208e1dfaf7094aca7e"
+    },
+    "question/mcq-1ebb77982c5c789ab11dac6d/option/3@340c2258535cd0d8fe5cfad44fba406822ce482f7e5bbebf1ec511a81714b0dc": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1122",
+      "firstSix": "Because there is no association with",
+      "sha256": "0dcd23be3969deddde84818b16aa999501bcedee7da4d9208e1dfaf7094aca7e"
+    },
+    "question/mcq-1ebb77982c5c789ab11dac6d/trap@652f99ffe9380ecdfd9281cbcef542067969a0484057659858cd35dd773fb235": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1122",
+      "firstSix": "Therefore the increases in ectopy of",
+      "sha256": "03e697e5b2d5bfc1df5f2403c62dcbee62d383c5f61e5ca5fc5917e862f42fd9"
+    },
     "question/mcq-1f671ed621d2dad16c2b9289/opening@b864f31fa5c808f98deee88f273743725ed858d77313ef374eb081ff87c47be0": {
       "source": "Hazzard 8e",
       "locator": "p. 144",
@@ -139435,6 +139289,48 @@
       "firstSix": "For instance after controlling for processing",
       "sha256": "96e3dd1fe7f1354df8d5f8cd671da74d1fea0907620597bd6aac1031349c8494"
     },
+    "question/mcq-334be4db216745567fa1d574/opening@bab214722768f396ddaccb514202c6b6796f4390073ec1390b7a929b4358dbe2": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1116",
+      "firstSix": "Left ventricular cavity size decreases shortening",
+      "sha256": "beaf0f1d0fbbcd2bbdc729bf77560ef4eb5761f0952ca297e14c7d1522a08b19"
+    },
+    "question/mcq-334be4db216745567fa1d574/opening@eba91e87b4da98fe46e58eb7579908f92f9da834293b51659a2d15b692b8986e": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1123",
+      "firstSix": "Systolic function In healthy humans no",
+      "sha256": "ad12568c2c385152dd8b9007e6b3350b24e98f11bd0ce1c95dcc3e4921511536"
+    },
+    "question/mcq-334be4db216745567fa1d574/option/0@ffb1a2967e9655aaddde42faa5df97f3b8b98d8285124fb3579e4f345a4137bf": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1116",
+      "firstSix": "Left ventricular cavity size decreases shortening",
+      "sha256": "beaf0f1d0fbbcd2bbdc729bf77560ef4eb5761f0952ca297e14c7d1522a08b19"
+    },
+    "question/mcq-334be4db216745567fa1d574/option/1@cd42167f8ff7aa6e97f3d84efb2fa33667602a4e498afacabcf8ca3a98375c1a": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1123",
+      "firstSix": "Systolic function In healthy humans no",
+      "sha256": "ad12568c2c385152dd8b9007e6b3350b24e98f11bd0ce1c95dcc3e4921511536"
+    },
+    "question/mcq-334be4db216745567fa1d574/option/2@9d986f296339c1069ad5d8ca5156cb18c3099c279ddfeb4caef21823aef8514b": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1124",
+      "firstSix": "No significant differences in RV size",
+      "sha256": "e57956fff0674bea0f69928208ea295fa4a8d18fb42067182781a6592bda94b0"
+    },
+    "question/mcq-334be4db216745567fa1d574/option/3@5db565af3b89b36c66612608a047200e2e03ab271d326e66d239857940b34e21": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1116",
+      "firstSix": "Left ventricular cavity size decreases shortening",
+      "sha256": "beaf0f1d0fbbcd2bbdc729bf77560ef4eb5761f0952ca297e14c7d1522a08b19"
+    },
+    "question/mcq-334be4db216745567fa1d574/trap@1b0902f27bc676b12abdcd0479452de8e59fb04d5bfe649e4beb4e207352d2ce": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1116",
+      "firstSix": "Left ventricular cavity size decreases shortening",
+      "sha256": "beaf0f1d0fbbcd2bbdc729bf77560ef4eb5761f0952ca297e14c7d1522a08b19"
+    },
     "question/mcq-33d8e893909c5c615bc0c7b0/option/0@4c80f9a2531e6c6a84f1abf89395029e6a45af045cadeb5d995ac9f49a859ec7": {
       "firstSix": "Thus surgery is mandatory for symptomatic",
       "locator": "section: 9.1. Surgical Treatment of Primary Hyperparathyroidism (PHPT)",
@@ -139573,6 +139469,48 @@
       "firstSix": "TABLE 9-4 CHARACTERISTICS OF APHASIAS FEATURE",
       "sha256": "182f0649aacca004f50f52d14753ceb735de8e75cac39b3addd0b601e294f7a7"
     },
+    "question/mcq-41fbbe7385e4a123c7bc4926/opening@2affe9dc7d1394fd2620f27a9c0bf30250181a582bbaab6efe253f03320dcc6d": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1121",
+      "firstSix": "Prolongation of PR QRS QT left",
+      "sha256": "8656f6f0f1a3a0645dcdbbb473053bdd61722c0a376de9e4a3f620ebdb1177ef"
+    },
+    "question/mcq-41fbbe7385e4a123c7bc4926/opening@fc28dca24db7d20ddb291862d847716916a5f98c48f0ae34fa21a5b59964a8dd": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1121",
+      "firstSix": "Prolongation of PR QRS QT left",
+      "sha256": "8656f6f0f1a3a0645dcdbbb473053bdd61722c0a376de9e4a3f620ebdb1177ef"
+    },
+    "question/mcq-41fbbe7385e4a123c7bc4926/option/0@765fcb275de9c46da8d87f0daf98e11fded773ae968967d218b2a6573e536536": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1121",
+      "firstSix": "Prolongation of PR QRS QT left",
+      "sha256": "8656f6f0f1a3a0645dcdbbb473053bdd61722c0a376de9e4a3f620ebdb1177ef"
+    },
+    "question/mcq-41fbbe7385e4a123c7bc4926/option/1@7f6a1a6008d2cd9f39a6fa63e51d6613a6750eaa01c9e57780715164ecbf94c4": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1121",
+      "firstSix": "Prolongation of PR QRS QT left",
+      "sha256": "8656f6f0f1a3a0645dcdbbb473053bdd61722c0a376de9e4a3f620ebdb1177ef"
+    },
+    "question/mcq-41fbbe7385e4a123c7bc4926/option/2@ede8cc15d6cb3338be524394776b23cb0a62fa8253f0f0355b6901bb2b31aead": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1121",
+      "firstSix": "Prolongation of PR QRS QT left",
+      "sha256": "8656f6f0f1a3a0645dcdbbb473053bdd61722c0a376de9e4a3f620ebdb1177ef"
+    },
+    "question/mcq-41fbbe7385e4a123c7bc4926/option/3@75b1d7b7a36bfa11abede4754929364b9d317ea831b2d79ab5c93d144d376925": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1121",
+      "firstSix": "Prolongation of PR QRS QT left",
+      "sha256": "8656f6f0f1a3a0645dcdbbb473053bdd61722c0a376de9e4a3f620ebdb1177ef"
+    },
+    "question/mcq-41fbbe7385e4a123c7bc4926/trap@1b9b05530a5cc3138104ac30495b52114e755b064df90a96991694b43a7e1d3c": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1121",
+      "firstSix": "Prolongation of PR QRS QT left",
+      "sha256": "8656f6f0f1a3a0645dcdbbb473053bdd61722c0a376de9e4a3f620ebdb1177ef"
+    },
     "question/mcq-44d0e8894ec754fbdeb044ce/opening@db9c1fc591d21d722095e73bc1a78464211f9f0e090024d406f7327eafa05ba7": {
       "source": "Hazzard 8e",
       "locator": "p. 1531",
@@ -139615,6 +139553,54 @@
       "firstSix": "Patients with secondary adrenal insufficiency due",
       "sha256": "4fc50053b227476ea5580646cfbd15a30fb3124a3c8d840977e09d44e75f86af"
     },
+    "question/mcq-46e08d5861d37eee70f8426c/opening@0b8eef6b720b17750e78a9920c1c59ba8c8b1b3ea1ccddcc687c26255f575307": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1117",
+      "firstSix": "Senile cardiac amyloid deposition is seen",
+      "sha256": "e6c125656aff820a67fe6f0dad2e2b83f94abd2c84d46dde4ff33753ba1af1c2"
+    },
+    "question/mcq-46e08d5861d37eee70f8426c/opening@b65198976420fee2f0ef2deb838f627000db198da272e2a1858adde17b9c74bc": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1117",
+      "firstSix": "SSA is far less common than",
+      "sha256": "26b84f7c3867e76e379310ad1910aa483c091dfb454d5006bfde76511671b886"
+    },
+    "question/mcq-46e08d5861d37eee70f8426c/option/0@2d4e317f38173095606262082dcbd0fb27f3829c4a45e6c203403b5ed11b0a76": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1117",
+      "firstSix": "Senile cardiac amyloid deposition is seen",
+      "sha256": "e6c125656aff820a67fe6f0dad2e2b83f94abd2c84d46dde4ff33753ba1af1c2"
+    },
+    "question/mcq-46e08d5861d37eee70f8426c/option/1@2e985344fa62ac1f57b69eef807c60de5300988e281717033cdaa992e191fe56": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1117",
+      "firstSix": "It is easily recognized at autopsy",
+      "sha256": "16486b6c1c97308cceebc8854b5aa44e4955ae6c107d95733ac4e4ea593ad561"
+    },
+    "question/mcq-46e08d5861d37eee70f8426c/option/1@99e64fe796a44d1bcc38d8950cba80902b0ea1e1ab8407525d8d5244c612be31": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1117",
+      "firstSix": "SSA is far less common than",
+      "sha256": "26b84f7c3867e76e379310ad1910aa483c091dfb454d5006bfde76511671b886"
+    },
+    "question/mcq-46e08d5861d37eee70f8426c/option/2@7c1a0e1da06afe4a245dfa02692bfdc6d89861f9c9f9cccc0aff746b8b9e72d0": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1117",
+      "firstSix": "In some cases amyloid deposition occurs",
+      "sha256": "af95a424abcb617b2f89dcddeb0c369e9bd08602a8e9fc96e72a7bda2652927a"
+    },
+    "question/mcq-46e08d5861d37eee70f8426c/option/3@02b90e448df20adfd15e0dff856207853f4bcb2a6a4f2212ee33a8527d83d34e": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1117",
+      "firstSix": "Senile cardiac amyloid deposition is seen",
+      "sha256": "e6c125656aff820a67fe6f0dad2e2b83f94abd2c84d46dde4ff33753ba1af1c2"
+    },
+    "question/mcq-46e08d5861d37eee70f8426c/trap@05227dc387b86d2b956dfeaf5657a809f1bf1b5c665031179ad20c5f4a3c1f1b": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1117",
+      "firstSix": "SSA is far less common than",
+      "sha256": "26b84f7c3867e76e379310ad1910aa483c091dfb454d5006bfde76511671b886"
+    },
     "question/mcq-4a56c336f5d25fca7fd189bb/opening@3a55cc1a5be3b80247a66668e201355b908e196a4068a86a89e43196d7386185": {
       "source": "Hazzard 8e",
       "locator": "p. 1531",
@@ -139656,6 +139642,60 @@
       "locator": "p. 1532",
       "firstSix": "20 mg daily higher dosages may",
       "sha256": "95da69ebfa1288a9e3bdf2308110449d17dcab78aa9dbfce459aaca1c15f2794"
+    },
+    "question/mcq-4b42c4c63da8f2b01ef453f6/opening@5751fc227f916673617392e2edddfaa17c815a31f7fc27bf237ead9df7ae9881": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1118",
+      "firstSix": "However frankly increased LA volume before",
+      "sha256": "4669d4018ef296acdde1a62f3665411aed7d2c01a892fe3603d89df4dd566d49"
+    },
+    "question/mcq-4b42c4c63da8f2b01ef453f6/opening@6d6f056a6adbba63dbd523e80904d8e565c75f440bf12b66106670c6914b2560": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1118",
+      "firstSix": "Serial echocardiographic measurements of LA size",
+      "sha256": "427b882b993840bb9628afa28f681bc76f5941e3113351a055da72717b955ca1"
+    },
+    "question/mcq-4b42c4c63da8f2b01ef453f6/option/0@d3606724d0e4c9a505424ea751e91f49f2b5af9da83f450ee662ede3cda28d6b": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1118",
+      "firstSix": "However frankly increased LA volume before",
+      "sha256": "4669d4018ef296acdde1a62f3665411aed7d2c01a892fe3603d89df4dd566d49"
+    },
+    "question/mcq-4b42c4c63da8f2b01ef453f6/option/1@83dd641921aa0d9bf7f1f9512dd1e8798622ecbb9b67d43b8caf6d41e4f07aa1": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1118",
+      "firstSix": "However frankly increased LA volume before",
+      "sha256": "4669d4018ef296acdde1a62f3665411aed7d2c01a892fe3603d89df4dd566d49"
+    },
+    "question/mcq-4b42c4c63da8f2b01ef453f6/option/2@939c2fff115dd0116f23d6bc639bff71d1ed8b3619a8e48d4d5c6e1ce50f3003": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1118",
+      "firstSix": "However frankly increased LA volume before",
+      "sha256": "4669d4018ef296acdde1a62f3665411aed7d2c01a892fe3603d89df4dd566d49"
+    },
+    "question/mcq-4b42c4c63da8f2b01ef453f6/option/3@1fc5a30d08a2c3ec6e411423c586f8402db554f573cb82b56b451a8585b0049b": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1118",
+      "firstSix": "Further in population-based cohorts LA size",
+      "sha256": "365915948743a2a14c38159061e09b9305ebf9706bcfdedf86815b0dd9264652"
+    },
+    "question/mcq-4b42c4c63da8f2b01ef453f6/trap@d0e4a1d44804188b245f59dab1f9008253028b2e384703b13ac75bb6f386496b": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1118",
+      "firstSix": "However frankly increased LA volume before",
+      "sha256": "4669d4018ef296acdde1a62f3665411aed7d2c01a892fe3603d89df4dd566d49"
+    },
+    "question/mcq-4e2417775585d9f2c69c5ea2/option/1@8c6a7e1146a66c90cc86b9c05a89e503bd3c56a95891358a1759fc1e98f52480": {
+      "firstSix": "It is often associated with AV",
+      "locator": "p. 1119",
+      "sha256": "70b695afb19e6e3da349753564ad691ccbccfcb4d9f24c25ade9f4c1e75335b1",
+      "source": "Hazzard 8e"
+    },
+    "question/mcq-4e2417775585d9f2c69c5ea2/option/2@68f50ba4e080aa727c9576d78052cacbba1f0fc1445b83afbc99ae23f14a64f7": {
+      "firstSix": "However age-related LA dilation likely has",
+      "locator": "p. 1118",
+      "sha256": "e2d7bd63b292270933e9dd54e6a7ae8f41efff769b7f2534772fda48c87913e5",
+      "source": "Hazzard 8e"
     },
     "question/mcq-50246b71cddff9305d3ab535/opening@25e769ef3c7799ec90e486193d32b18bb3580b85673c4697c87bdbed5e3dd241": {
       "source": "Hazzard 8e",
@@ -139741,6 +139781,48 @@
       "firstSix": "If the problem is due to",
       "sha256": "12629ebe46907519f620abf71e3101b92bb14737846ca779cb5dce7cac450213"
     },
+    "question/mcq-5368e6801e608fd6d7401c21/opening@39e3850888612f2d57352ced7bcf3e8bd7df0ca2f8f6931ff71760a6a9720b6e": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1123",
+      "firstSix": "In addition findings obtained in older",
+      "sha256": "b4fa7f6327af7cbd4592c9c8c387eb1ffa50b98ece6ccef375c0bf6a307adc4f"
+    },
+    "question/mcq-5368e6801e608fd6d7401c21/opening@76b17c679e69fcc9b30009b0f9751f3cdf53187312c0bdc82c03fdb7895ba6b0": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1123",
+      "firstSix": "Certain patterns such as the pseudonormalized",
+      "sha256": "bf7fb773e898343c2f0d591bba7667d9a419c1abb880fdd8f122ecc803114589"
+    },
+    "question/mcq-5368e6801e608fd6d7401c21/option/0@49b2fa5e41ec2197068962dfaf9f5718869b5aa0838bca2c0ac27181fb7e881c": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1123",
+      "firstSix": "The age-related changes in diastolic LV",
+      "sha256": "6778c30ab60cd40d1e7c19d33819a7612cdf4d67ee146c9621196e1c84aa706c"
+    },
+    "question/mcq-5368e6801e608fd6d7401c21/option/1@67e18883cc35f21f26d421f9f538b68b98b913dfb21bb72f5824562b3d468e32": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1123",
+      "firstSix": "Certain patterns such as the pseudonormalized",
+      "sha256": "bf7fb773e898343c2f0d591bba7667d9a419c1abb880fdd8f122ecc803114589"
+    },
+    "question/mcq-5368e6801e608fd6d7401c21/option/2@d8bcac7f2159045ec0308e6927f2581836be5df4261e3e11590d98921a63ddb5": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1118",
+      "firstSix": "Therefore LA volume may not be",
+      "sha256": "e7eb2c21e0cddbf2ee9407ebfeeb343c42648777d39752a9f9e410646db20585"
+    },
+    "question/mcq-5368e6801e608fd6d7401c21/option/3@86e728c58ba07eebea81eaa4dc1a2398e7a42d1c742ebd36175d3600dba9b74b": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1123",
+      "firstSix": "In addition findings obtained in older",
+      "sha256": "b4fa7f6327af7cbd4592c9c8c387eb1ffa50b98ece6ccef375c0bf6a307adc4f"
+    },
+    "question/mcq-5368e6801e608fd6d7401c21/trap@70e14199c1fa825f0acc996bcf784c4f7e525a7cb205c03b0ce5bc76199bed8a": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1123",
+      "firstSix": "In addition findings obtained in older",
+      "sha256": "b4fa7f6327af7cbd4592c9c8c387eb1ffa50b98ece6ccef375c0bf6a307adc4f"
+    },
     "question/mcq-59d0e70be4f74886dc33c5aa/opening@dfc0fe3e3323081d28a7d622f2afa8d506c744b778fe42c7615f47fb7475da80": {
       "source": "Hazzard 8e",
       "locator": "p. 144",
@@ -139819,6 +139901,90 @@
       "firstSix": "Patients 65 years or older with",
       "sha256": "14df7907942f4f39bb9dff52159ebc237e35ca3e801567daf19f06193126bd39"
     },
+    "question/mcq-5f67fdb56e7f304741751590/opening@b058bfa5e293a5abc9bab5deafef9158fbe566a129e6475a5d113dd8bfd9e8f0": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1123",
+      "firstSix": "Taken together these findings suggest that",
+      "sha256": "20ed07d8f1741c9e79c3c9ca6d34751359eecc5b9e93c53f5be0a63f95c339cb"
+    },
+    "question/mcq-5f67fdb56e7f304741751590/opening@ed7c0f3f69b76ccd1f9821252fae9a945168b170474106b3b8b594664520fe1c": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1123",
+      "firstSix": "Furthermore intentional weight loss interventions have",
+      "sha256": "a22abaafd60eac60cc3d89324c41629ad25500030d63d2081077fa1e81aec500"
+    },
+    "question/mcq-5f67fdb56e7f304741751590/option/0@0e6b41277b6b7127aa68037bd1bbbe2913e7f723c440661c55c97d314a14386c": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1123",
+      "firstSix": "Furthermore recent exercise training studies in",
+      "sha256": "41d4ab6f79fd5070d60f2593fc6c45dca2a67579a7df2dd0fb93d2e0f4bde981"
+    },
+    "question/mcq-5f67fdb56e7f304741751590/option/1@1fcc44803b66a3bed9d8534a99ddad98da9b70c858b9eecd3c961d22b1ef8516": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1123",
+      "firstSix": "In mechanistic hemodynamic studies among humans",
+      "sha256": "dadcd7358ac313785407674213237fd9098e4530ee7c2c02f5a5fddae3d339f6"
+    },
+    "question/mcq-5f67fdb56e7f304741751590/option/2@ae3418d9c74abf65b918602be3bc4b885a525f22c98c71e45d45c6529c89b3f5": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1123",
+      "firstSix": "Furthermore intentional weight loss interventions have",
+      "sha256": "a22abaafd60eac60cc3d89324c41629ad25500030d63d2081077fa1e81aec500"
+    },
+    "question/mcq-5f67fdb56e7f304741751590/option/3@101ed601492a5507b9ca0e2202060990569475a276355e26b1a20b8c0a0af8c2": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1123",
+      "firstSix": "Taken together these findings suggest that",
+      "sha256": "20ed07d8f1741c9e79c3c9ca6d34751359eecc5b9e93c53f5be0a63f95c339cb"
+    },
+    "question/mcq-5f67fdb56e7f304741751590/trap@e228159e807aed1cfbcc71d3c44f8f07b974a80f059fedf55bd9192a5dad9efe": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1123",
+      "firstSix": "Furthermore recent exercise training studies in",
+      "sha256": "41d4ab6f79fd5070d60f2593fc6c45dca2a67579a7df2dd0fb93d2e0f4bde981"
+    },
+    "question/mcq-5fcf82247dbafa3e79bda559/opening@649dba6eadd17fa1ad0baf1cddbcf5ee3037d2aa63f5c3651883ad4be643f677": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1119",
+      "firstSix": "This has been called sigmoid ventricular",
+      "sha256": "b9d8878c23381c5f8139682d94c04f95fbe9318c0c4c778d19b0db79517cfe9f"
+    },
+    "question/mcq-5fcf82247dbafa3e79bda559/opening@eef71261a8ac78c2b9fee03a74d0b58a21c7b018404fbb3b55e3990ea46b4bf0": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1119",
+      "firstSix": "The septal thickening may reflect hypertension",
+      "sha256": "f6dae30decda4f8914cdd42e184c3cfed8a6d88dba7948e9ba2f92410823c647"
+    },
+    "question/mcq-5fcf82247dbafa3e79bda559/option/0@b43e8a2c2a00e651bd579d01190e7ddba8d957d3e600b2775415e2905178ce20": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1119",
+      "firstSix": "This has been called sigmoid ventricular",
+      "sha256": "b9d8878c23381c5f8139682d94c04f95fbe9318c0c4c778d19b0db79517cfe9f"
+    },
+    "question/mcq-5fcf82247dbafa3e79bda559/option/1@0481fc99efb6ca8bffc176d9ff341e9aea1af2cff88912e5f48cac4a56f0736a": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1119",
+      "firstSix": "This has been called sigmoid ventricular",
+      "sha256": "b9d8878c23381c5f8139682d94c04f95fbe9318c0c4c778d19b0db79517cfe9f"
+    },
+    "question/mcq-5fcf82247dbafa3e79bda559/option/2@4e52d98f59e5f8b40201d4ee6648f5cf1b0bdec7d25ced40351e007c90f76001": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1117",
+      "firstSix": "SSA is far less common than",
+      "sha256": "26b84f7c3867e76e379310ad1910aa483c091dfb454d5006bfde76511671b886"
+    },
+    "question/mcq-5fcf82247dbafa3e79bda559/option/3@74ee0fa6a446a3b1ab13ed8c848023b4d17fcce3e8e9581ba08a3a5308f2ffd3": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1120",
+      "firstSix": "It can mimic an intracardiac tumor",
+      "sha256": "a3dee97f570014bffe59ef83c5d31a72d21dc44b3f3a2fbc1a8824642f986fd7"
+    },
+    "question/mcq-5fcf82247dbafa3e79bda559/trap@c875b197035d27a8d0e347d7074c82b78a8052c06de3ca227e7a7bba31b6ef7e": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1119",
+      "firstSix": "This has been called sigmoid ventricular",
+      "sha256": "b9d8878c23381c5f8139682d94c04f95fbe9318c0c4c778d19b0db79517cfe9f"
+    },
     "question/mcq-628a5b6e18582c043dda575d/opening@c784b4d060ce3057e0f2b1f3eef18a9b95a7bee799d2fe71d1ed052c8f0a98ba": {
       "source": "Hazzard 8e",
       "locator": "p. 137",
@@ -139896,6 +140062,24 @@
       "locator": "p. 142",
       "firstSix": "Up to a 1-mm difference in",
       "sha256": "38be424449274f85be46617fb08e0bf06d15512f578e259f190bfdc6bb818ed5"
+    },
+    "question/mcq-64d4ad4ec18962c15d27efb3/option/1@b48667ddeb900a12cae7da7e42f4398a7c2d2d3c05746d9b1beabb80b94431cc": {
+      "firstSix": "However as things worsen LA pressures",
+      "locator": "p. 1123",
+      "sha256": "35c0e531fa92e737b6d7c6afc1300b51fd2ee183d6cf9e5818a8e881385c3f0a",
+      "source": "Hazzard 8e"
+    },
+    "question/mcq-64d4ad4ec18962c15d27efb3/option/2@0ac8eef4b3c55dc3a302d2be00517de6975b7b5857abeb32ce2aadcc47e9af6f": {
+      "firstSix": "Systolic function In healthy humans no",
+      "locator": "p. 1123",
+      "sha256": "ad12568c2c385152dd8b9007e6b3350b24e98f11bd0ce1c95dcc3e4921511536",
+      "source": "Hazzard 8e"
+    },
+    "question/mcq-64d4ad4ec18962c15d27efb3/option/3@2fe15e5d0b8d79fb07f9209c1f17905e84608dc05d99620c6d3c5770d808aef3": {
+      "firstSix": "Therefore LA volume may not be",
+      "locator": "p. 1118",
+      "sha256": "e7eb2c21e0cddbf2ee9407ebfeeb343c42648777d39752a9f9e410646db20585",
+      "source": "Hazzard 8e"
     },
     "question/mcq-658be1839003f4c09b57fb15/opening@d9e80c100cd42d8a730bcf80791c1bf14eff9773afb10ac497310291fbbb691a": {
       "source": "Hazzard 8e",
@@ -140101,6 +140285,48 @@
       "firstSix": "Recent work also suggests that insulin",
       "sha256": "fed3fe4c3df3a5cdadb3e63fcddef013acdacc1e925ccc096e7718c840915feb"
     },
+    "question/mcq-6ce2e65265343bb36510369e/opening@815c4a2113d216ed2580a0ee78d43c024315efc2d1ac3efeb7b6fa39785d4013": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1123",
+      "firstSix": "The decrease in rapid cardiac relaxation",
+      "sha256": "5b4c321a8f5709211332097ad4fef2babbc573d47d1a33ee397db5aef60065fc"
+    },
+    "question/mcq-6ce2e65265343bb36510369e/opening@e1eca61ce3113921cdba3c53e240f8e53be635f6ed9eeb80e1a92645037eec38": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1123",
+      "firstSix": "Age-related alterations in LV diastolic function",
+      "sha256": "cd3e3ba20a15e9c8bcb94b953b472317dc9dfbaeaac1dfeb6b2dacfc0a61aefd"
+    },
+    "question/mcq-6ce2e65265343bb36510369e/option/0@862ce6ccf6fdb8b4f0c2df675c84efd966e2f75fdb35588958528672f07e64fd": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1123",
+      "firstSix": "Systolic function In healthy humans no",
+      "sha256": "ad12568c2c385152dd8b9007e6b3350b24e98f11bd0ce1c95dcc3e4921511536"
+    },
+    "question/mcq-6ce2e65265343bb36510369e/option/1@7ce3b561a6fe5b55b6c68927ae10edda9790c8be3a4b79c6fa0a8d4d2b126a0e": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1123",
+      "firstSix": "This pseudonormalization of LV filling is",
+      "sha256": "0660b317ba596e0326f10342bba2f732f4315459d174b6cccf058bf2cdcc85ba"
+    },
+    "question/mcq-6ce2e65265343bb36510369e/option/2@a96daca86caa19b86214a4f3965432ec7b84dfbcefb1193b4f2cc08f60ffc87a": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1123",
+      "firstSix": "Age-related alterations in LV diastolic function",
+      "sha256": "cd3e3ba20a15e9c8bcb94b953b472317dc9dfbaeaac1dfeb6b2dacfc0a61aefd"
+    },
+    "question/mcq-6ce2e65265343bb36510369e/option/3@4dc1061ba97c07fbb6f3843ab8f646bd029ea4b3c74b27ba7b7bae2c3b43f274": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1127",
+      "firstSix": "However the development of wall motion",
+      "sha256": "6414962c29add14c7119684a44e23d88ee3724bcdd8523f535f7e6aee9cf393b"
+    },
+    "question/mcq-6ce2e65265343bb36510369e/trap@6dcc136e5a9147c509081b33b29f0b0a95362387881b9615b3b34604bb966c79": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1123",
+      "firstSix": "Age-related alterations in LV diastolic function",
+      "sha256": "cd3e3ba20a15e9c8bcb94b953b472317dc9dfbaeaac1dfeb6b2dacfc0a61aefd"
+    },
     "question/mcq-7169d508fbc7c3516da73bc7/opening@1f19843e27787a4ebb94dd3cc3ac908a6a7229bd007dd5bfd318839dee8bbc77": {
       "source": "Hazzard 8e",
       "locator": "p. 146",
@@ -140136,6 +140362,43 @@
       "locator": "p. 146",
       "firstSix": "Patients are asked to stick their",
       "sha256": "5e583d91246c02a7307affc02a9dc9bc831cd1e08c89f3ed20588da90ec40b6e"
+    },
+    "question/mcq-73c9df244f6fb4c4b5cdbdff/opening@cb962d156bfd4bef48672f7ef2681716cd71df61bb41fd36eadcd992409aa133": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1120",
+      "firstSix": "It can mimic an intracardiac tumor",
+      "sha256": "a3dee97f570014bffe59ef83c5d31a72d21dc44b3f3a2fbc1a8824642f986fd7"
+    },
+    "question/mcq-73c9df244f6fb4c4b5cdbdff/option/0@01ad175369fc37f72c49a13bc84afc80f96abd67b3660f5700f157c0703f3ac7": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1120",
+      "firstSix": "It can mimic an intracardiac tumor",
+      "sha256": "a3dee97f570014bffe59ef83c5d31a72d21dc44b3f3a2fbc1a8824642f986fd7"
+    },
+    "question/mcq-73c9df244f6fb4c4b5cdbdff/option/1@ecb32225786d01431616e75b0c6b4dafbdd01eecc843ce0c0d16ca8989611f5e": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1120",
+      "firstSix": "It can mimic an intracardiac tumor",
+      "sha256": "a3dee97f570014bffe59ef83c5d31a72d21dc44b3f3a2fbc1a8824642f986fd7"
+    },
+    "question/mcq-73c9df244f6fb4c4b5cdbdff/option/2@1970912b1994e2ddd243eacf7f912661cf7ca5efdac68c2757572544ad1a53e7": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1117",
+      "firstSix": "With aging adipose deposits particularly in",
+      "sha256": "a6148191f14224287e3591de2650cb2e577de5c47b20ab41466c6ada637c5997",
+      "continues": true
+    },
+    "question/mcq-73c9df244f6fb4c4b5cdbdff/option/3@00bbb98a188b0e009b132901bb11c285fa3d355e7009cff79f8a4bf1a67b5afe": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1120",
+      "firstSix": "It can mimic an intracardiac tumor",
+      "sha256": "a3dee97f570014bffe59ef83c5d31a72d21dc44b3f3a2fbc1a8824642f986fd7"
+    },
+    "question/mcq-73c9df244f6fb4c4b5cdbdff/trap@d0f9b3bc549aa3d30feb4973c7f83d59159d188e1d790c2e52498058ff27560d": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1120",
+      "firstSix": "It can mimic an intracardiac tumor",
+      "sha256": "a3dee97f570014bffe59ef83c5d31a72d21dc44b3f3a2fbc1a8824642f986fd7"
     },
     "question/mcq-771c3d6283dd55b569c9130b/opening@0e0c68fd100f1669b9f2edcceeb9f342597503f4a45213a61564924d6ffe18a2": {
       "source": "Hazzard 8e",
@@ -140175,6 +140438,42 @@
       "firstSix": "Geriatricians who suspect Cushing syndrome should",
       "sha256": "4b5cdabe6680fc162ec09c404deb3e238706260a0ba6d1d7a5426d75a6c7c374",
       "continues": true
+    },
+    "question/mcq-776c784b622bacf4d656cd8c/opening@56b3ddda95837bc969154476ec2067345e0bcbc8a5b39ff2bf50f2fcd7f5a2b2": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1120",
+      "firstSix": "Because of this injection of venous-agitated",
+      "sha256": "5f0f51755c9e960b86119ed4d34b12397d1bd9b97c9b2e459b5861e825f2a3f2"
+    },
+    "question/mcq-776c784b622bacf4d656cd8c/option/0@777d4d5701be77f35792b3bfcad2be329e71fcb6cacbfc3ddca8d0a4f8f8c582": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1120",
+      "firstSix": "While paradoxical embolism is usually considered",
+      "sha256": "db2b1b05e3b04929c3d9f930725a0e481a66159c026fea9ed624c318d6925a13"
+    },
+    "question/mcq-776c784b622bacf4d656cd8c/option/1@6c2e4e53bf9ac6f7fd1b1375c8f74ad7e18d707701cc15de6ad9a32d57efcbc7": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1120",
+      "firstSix": "Because of this injection of venous-agitated",
+      "sha256": "5f0f51755c9e960b86119ed4d34b12397d1bd9b97c9b2e459b5861e825f2a3f2"
+    },
+    "question/mcq-776c784b622bacf4d656cd8c/option/2@58bc4f4c9f4b6e4aff0bed0cb464fb6c0c3c4995b40759c77f63f876770dca71": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1120",
+      "firstSix": "A patent foramen ovale is seen",
+      "sha256": "c7b5b2140972a7e62418e1ae7beee59b352030f235bd78926b2b7dcdcd57a397"
+    },
+    "question/mcq-776c784b622bacf4d656cd8c/option/3@e276947e0621a38a8edad0720790191fb7b4bd89bd38610551f557e1529e135e": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1120",
+      "firstSix": "While paradoxical embolism is usually considered",
+      "sha256": "db2b1b05e3b04929c3d9f930725a0e481a66159c026fea9ed624c318d6925a13"
+    },
+    "question/mcq-776c784b622bacf4d656cd8c/trap@43b94ab0dac94a07b461b1f4c2e70047499ac2fc62160e2ca79470cefe93ba64": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1120",
+      "firstSix": "While paradoxical embolism is usually considered",
+      "sha256": "db2b1b05e3b04929c3d9f930725a0e481a66159c026fea9ed624c318d6925a13"
     },
     "question/mcq-77963c6c887177aa8d25d331/opening@16de6dc6c911fdbf6bb19a6436a591432eed62907aa93ebc9b8162e157a03b45": {
       "source": "Hazzard 8e",
@@ -140217,6 +140516,78 @@
       "locator": "p. 861",
       "firstSix": "For example major depressive disorder is",
       "sha256": "a14bb2864e8488643a2305fe8cfb77df68a24bdfb313f089e1477e62acc2ffba"
+    },
+    "question/mcq-78f8d8d37c9927806327c1e2/opening@a300660befb2b8cac191eaa6ed55eb633b071dd03a69c735b6643f7edf66880f": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1120",
+      "firstSix": "These age-related changes could contribute to",
+      "sha256": "13fa89fabfaa2349f7fc14c5fa072209298aae74104ff8524d7fbd08bbf9e97f"
+    },
+    "question/mcq-78f8d8d37c9927806327c1e2/option/0@512349c4d1b487bbbdd05b7426125df193b4853d9158b2f75871821ad0e4ad42": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1120",
+      "firstSix": "These age-related changes could contribute to",
+      "sha256": "13fa89fabfaa2349f7fc14c5fa072209298aae74104ff8524d7fbd08bbf9e97f"
+    },
+    "question/mcq-78f8d8d37c9927806327c1e2/option/1@d7068e527265c40b679a3329c859676a5eb0b8198856aa052927fb0cf33d1073": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1120",
+      "firstSix": "These age-related changes could contribute to",
+      "sha256": "13fa89fabfaa2349f7fc14c5fa072209298aae74104ff8524d7fbd08bbf9e97f"
+    },
+    "question/mcq-78f8d8d37c9927806327c1e2/option/2@4e935e3c312fb2ee9bc53d1ca77dbcfeaf0fbd3e6544413a20d49649229b075e": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1120",
+      "firstSix": "These age-related changes could contribute to",
+      "sha256": "13fa89fabfaa2349f7fc14c5fa072209298aae74104ff8524d7fbd08bbf9e97f"
+    },
+    "question/mcq-78f8d8d37c9927806327c1e2/option/3@87febee2f98a48d1748f4cfb89e14ec49f756da1817773d3ac515bc7496c21db": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1120",
+      "firstSix": "These age-related changes could contribute to",
+      "sha256": "13fa89fabfaa2349f7fc14c5fa072209298aae74104ff8524d7fbd08bbf9e97f"
+    },
+    "question/mcq-78f8d8d37c9927806327c1e2/trap@6e76f83c242cb18afacd018ed0d007c5651e20f87c92804526acba996978ae01": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1120",
+      "firstSix": "These age-related changes could contribute to",
+      "sha256": "13fa89fabfaa2349f7fc14c5fa072209298aae74104ff8524d7fbd08bbf9e97f"
+    },
+    "question/mcq-7eda65d5c5c91a584db965d2/opening@400c8010f006d88e077b0dd47c18a24815334da42524841e82ffdacc121e899e": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1122",
+      "firstSix": "At exercise testing isolated ventricular ectopic",
+      "sha256": "ae8ea0c0ea1bd5f928132cb805a94a733975ff173110d295e0e52893c1535c5e"
+    },
+    "question/mcq-7eda65d5c5c91a584db965d2/option/0@aa68ebeb051fade87a1ea06201bb9b0287b33f5e65185973bf03174b82fe736a": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1122",
+      "firstSix": "At exercise testing isolated ventricular ectopic",
+      "sha256": "ae8ea0c0ea1bd5f928132cb805a94a733975ff173110d295e0e52893c1535c5e"
+    },
+    "question/mcq-7eda65d5c5c91a584db965d2/option/1@19351b1f1cfe79a74fd7bc57605af01e235a18fdea9c169886856843df713376": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1122",
+      "firstSix": "Therefore the increases in ectopy of",
+      "sha256": "03e697e5b2d5bfc1df5f2403c62dcbee62d383c5f61e5ca5fc5917e862f42fd9"
+    },
+    "question/mcq-7eda65d5c5c91a584db965d2/option/2@589d9d332504d441caa759d173a402c1ddd7b160f13da6fe9cfd1fe53b26c913": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1122",
+      "firstSix": "At exercise testing isolated ventricular ectopic",
+      "sha256": "ae8ea0c0ea1bd5f928132cb805a94a733975ff173110d295e0e52893c1535c5e"
+    },
+    "question/mcq-7eda65d5c5c91a584db965d2/option/3@72c41f7aea08457f1946d4cd5b1d877ba081cf9f31e1d8336ab8b0038027c0d0": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1122",
+      "firstSix": "Therefore the increases in ectopy of",
+      "sha256": "03e697e5b2d5bfc1df5f2403c62dcbee62d383c5f61e5ca5fc5917e862f42fd9"
+    },
+    "question/mcq-7eda65d5c5c91a584db965d2/trap@dd5e0701a914eff81292bcc680c5c86d1542aee0a3050cf778dd18a273e6d3fb": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1122",
+      "firstSix": "At exercise testing isolated ventricular ectopic",
+      "sha256": "ae8ea0c0ea1bd5f928132cb805a94a733975ff173110d295e0e52893c1535c5e"
     },
     "question/mcq-81d11a617d1c72c26bfc4ac9/opening@5b01f284f97e0c36e8df6120eb63ab5d94a6aa78ba01369ddb5c7f6acd88df12": {
       "source": "Hazzard 8e",
@@ -141136,6 +141507,54 @@
       "firstSix": "However it suggests no definite cutoff",
       "sha256": "16df896f3a1592a697263e152328e870027d08044a23e8c7c776073ca6d7ba1a"
     },
+    "question/mcq-b3e55e85457988c54a88cd7a/opening@20069cf3bcd41247e8aded8d174cd2497cd9523d38a5bdeb65beaf0a7abad33b": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1121",
+      "firstSix": "Heart rate and rhythm There is",
+      "sha256": "af0d318a4fe1313f2c8cade7d4e93735f251717a58bafc6f25d93fdffa8b797c"
+    },
+    "question/mcq-b3e55e85457988c54a88cd7a/opening@c71d893b3582fe4306358cf97574716c9cc068b92e93f87237d3e20ca287e583": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1121",
+      "firstSix": "However as will be discussed in",
+      "sha256": "304ea1bdc35b9b716be90eabd60ba5f5ee5a889a228930af866aab51dcb18be9"
+    },
+    "question/mcq-b3e55e85457988c54a88cd7a/option/0@2e8091bbc0122da589172cd1780dca3ef5db348beb0effae11fb8cb5218a290c": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1121",
+      "firstSix": "Heart rate and rhythm There is",
+      "sha256": "af0d318a4fe1313f2c8cade7d4e93735f251717a58bafc6f25d93fdffa8b797c"
+    },
+    "question/mcq-b3e55e85457988c54a88cd7a/option/1@0c512ea04f40d09d029a3be8be6314cd3ea97da2e10c5ad2bd75ecdc058c5c45": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1122",
+      "firstSix": "Supporting the decline in maximal heart",
+      "sha256": "a002b523313c131b3251dbcc019411d582cff90955093a5501660f8f9ffd96ab"
+    },
+    "question/mcq-b3e55e85457988c54a88cd7a/option/2@b3d66d6d3efb7d37e44376285e181801b9c22f8d3428d9473a2dd10eb2f90290": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1121",
+      "firstSix": "Heart rate and rhythm There is",
+      "sha256": "af0d318a4fe1313f2c8cade7d4e93735f251717a58bafc6f25d93fdffa8b797c"
+    },
+    "question/mcq-b3e55e85457988c54a88cd7a/option/2@ddbc957f084c30d2ab221f5b6ce11719df307b83d86f423c6b18c6f449a88ced": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1117",
+      "firstSix": "The number of pacemaker cells is",
+      "sha256": "34ac3baca5ed27ebccabec7a7d897fcaf7d2e69771198b813b1d9e38d65942ce"
+    },
+    "question/mcq-b3e55e85457988c54a88cd7a/option/3@1267f55a287683d3cb83e35d42c1f760f296af7f6e85077b527d9c7b0660cd6e": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1121",
+      "firstSix": "Heart rate and rhythm There is",
+      "sha256": "af0d318a4fe1313f2c8cade7d4e93735f251717a58bafc6f25d93fdffa8b797c"
+    },
+    "question/mcq-b3e55e85457988c54a88cd7a/trap@fa246437cefb2439b8d7eff665776a04a7f0efe172676511cd6b99cd78c66da3": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1121",
+      "firstSix": "Heart rate and rhythm There is",
+      "sha256": "af0d318a4fe1313f2c8cade7d4e93735f251717a58bafc6f25d93fdffa8b797c"
+    },
     "question/mcq-b5f6d4498f34492ead1b6fcb/opening@06a1583f35a6db8b69f277c95bc004578641dc2f3af1bda2bee492499663c00d": {
       "source": "Hazzard 8e",
       "locator": "p. 143",
@@ -141177,6 +141596,48 @@
       "locator": "p. 143",
       "firstSix": "The eyelid is usually not severely",
       "sha256": "d04cc980baa79c5fd72ec38ec5e6f08044b1a48668aded034648b4ae708826b7"
+    },
+    "question/mcq-b64f95ec60157dd328312626/opening@402bd5d8316e83d4a2f4f4defce65facd806d8a795e587ba53c6d82d37e24c80": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1131",
+      "firstSix": "With aging and arterial stiffening PWV",
+      "sha256": "b185f23047ee0e091d187840d648681077ea88e787ab84d08d250dccce799760"
+    },
+    "question/mcq-b64f95ec60157dd328312626/opening@74bc7e5e3f7e27e6512976d7cac6b2811d71b0bd5b69f750dcd40e2c8cc3ec61": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1131",
+      "firstSix": "The net result of these changes",
+      "sha256": "cd4a67920ee21a25d5ed3c0bb7bd3d6de7d49d4ad43b0d24ddda8dd20c4e1949"
+    },
+    "question/mcq-b64f95ec60157dd328312626/option/0@b3f572b817c0ea37112145ef82c4590dd9a35abfa92e71d2900f0da9734c71fb": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1131",
+      "firstSix": "With aging and arterial stiffening PWV",
+      "sha256": "b185f23047ee0e091d187840d648681077ea88e787ab84d08d250dccce799760"
+    },
+    "question/mcq-b64f95ec60157dd328312626/option/1@6538e7c77f40a7d41150478cb55830e4276b9b4bfe77306d6dd26c9b77287631": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1131",
+      "firstSix": "The net result of these changes",
+      "sha256": "cd4a67920ee21a25d5ed3c0bb7bd3d6de7d49d4ad43b0d24ddda8dd20c4e1949"
+    },
+    "question/mcq-b64f95ec60157dd328312626/option/2@7cfb831fc3054b136058a1717604f4a1f1dae43b75104e6c4b35d1d14229f83d": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1131",
+      "firstSix": "With aging and arterial stiffening PWV",
+      "sha256": "b185f23047ee0e091d187840d648681077ea88e787ab84d08d250dccce799760"
+    },
+    "question/mcq-b64f95ec60157dd328312626/option/3@185fd50b52c3e1b44693480db541472e9cc00e2639539d76571266add8ff742f": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1131",
+      "firstSix": "The net result of these changes",
+      "sha256": "cd4a67920ee21a25d5ed3c0bb7bd3d6de7d49d4ad43b0d24ddda8dd20c4e1949"
+    },
+    "question/mcq-b64f95ec60157dd328312626/trap@00b32445229cf67e8bdabcb7e06aab05609aff3f3b098e6e73c8becde9cbe455": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1131",
+      "firstSix": "The net result of these changes",
+      "sha256": "cd4a67920ee21a25d5ed3c0bb7bd3d6de7d49d4ad43b0d24ddda8dd20c4e1949"
     },
     "question/mcq-b737699ea742e2ac8d609885/opening@055a980741d3eeea8a44804e5004b1187f959d22bf7c6b4c9a12a7228ab92928": {
       "source": "Hazzard 8e",
@@ -141345,6 +141806,48 @@
       "locator": "p. 1532",
       "firstSix": "The geriatrician should also reinforce the",
       "sha256": "d6d7dcb94bdbc8c0a2e2227efef80cc1546e58a2cd86424890152c4fb21f177b"
+    },
+    "question/mcq-bb6596e9f7c10ec7ccaf8647/opening@31e9286ff31902d039425f8822dd9bf03290b9077ada481af89ff7d8cdbcd923": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1119",
+      "firstSix": "In those subjects most affected this",
+      "sha256": "3ded070797ba97bd1e58bd9dffe45998ac35ea16c77248f4c434911638cd0513"
+    },
+    "question/mcq-bb6596e9f7c10ec7ccaf8647/opening@5464c9ef6ec2dc15fa2a2417ca4ee9ad77210ef4300548804a39b05ff2c7227a": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1119",
+      "firstSix": "The relationship between age-related degenerative changes",
+      "sha256": "daef89acf92f20c82df382e42330cd6889aac1e4675c19b5cf4048e089884d81"
+    },
+    "question/mcq-bb6596e9f7c10ec7ccaf8647/option/0@d972b18202dbc12908eff505fc5e102829d6c977a49366aee555641cb5d0dc96": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1119",
+      "firstSix": "The relationship between age-related degenerative changes",
+      "sha256": "daef89acf92f20c82df382e42330cd6889aac1e4675c19b5cf4048e089884d81"
+    },
+    "question/mcq-bb6596e9f7c10ec7ccaf8647/option/1@495e4ad52551af0bad0fb110cb1012456379f7d6e4e989c5b891a3b818293aeb": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1119",
+      "firstSix": "The relationship between age-related degenerative changes",
+      "sha256": "daef89acf92f20c82df382e42330cd6889aac1e4675c19b5cf4048e089884d81"
+    },
+    "question/mcq-bb6596e9f7c10ec7ccaf8647/option/2@344f6101bd47d9f766a15d3fb9ae6c2fabcb24f5bb8edf4079df319746f7d7d0": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1119",
+      "firstSix": "The relationship between near-universal age-related thickening",
+      "sha256": "a163be8f0ae8f98137a4fd813601db35df707227450050328eb48fc34af310fd"
+    },
+    "question/mcq-bb6596e9f7c10ec7ccaf8647/option/3@2a59da278db1d1f18c21b167e249adb7315f8ac6b53ead47f117b1d1a47c9712": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1119",
+      "firstSix": "Age-related degenerative calcification of an otherwise",
+      "sha256": "b223924790251ea5c227190cd1c0076cd85e7f025afb23ab05e696d083c436e6"
+    },
+    "question/mcq-bb6596e9f7c10ec7ccaf8647/trap@0db82216ec2c10775397b225ea06d9d1407025b4f4ee5c33ad81422eacbe14b6": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1119",
+      "firstSix": "The relationship between age-related degenerative changes",
+      "sha256": "daef89acf92f20c82df382e42330cd6889aac1e4675c19b5cf4048e089884d81"
     },
     "question/mcq-bc448c7f4bcb7a0d39df3c0d/opening@d3bbc8ce24380952f61656c08ff9fb3fe2790dd9545255ea235c988c28837fd4": {
       "source": "Hazzard 8e",
@@ -141598,6 +142101,42 @@
       "firstSix": "Amnestic forms of MCI are more",
       "sha256": "e7dd4660a567b0a3e7d3b60b395e260751523700b897215f151444b301b9a12b"
     },
+    "question/mcq-d3768b0e2279716ce67b14d8/opening@f98cd20582e8ad9328b6c80ac1244162b3cbc7678942062f203e24266cd092b5": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1131",
+      "firstSix": "Older athletes have lower systolic pressures",
+      "sha256": "7ee55b6ed6143521e1400af3b7ebd8f5dfd231070b3c952ba3f2d5502a4be9d6"
+    },
+    "question/mcq-d3768b0e2279716ce67b14d8/option/0@78ab0237a6b897ff6057b0dd3881748c0284036543eb9f41bcd00a4d551b71cb": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1131",
+      "firstSix": "Older athletes have lower systolic pressures",
+      "sha256": "7ee55b6ed6143521e1400af3b7ebd8f5dfd231070b3c952ba3f2d5502a4be9d6"
+    },
+    "question/mcq-d3768b0e2279716ce67b14d8/option/1@612c26daff448aa98db819d6cc59232764e8ae5c9fbe476fb24a5df29bd2da83": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1131",
+      "firstSix": "Older athletes have lower systolic pressures",
+      "sha256": "7ee55b6ed6143521e1400af3b7ebd8f5dfd231070b3c952ba3f2d5502a4be9d6"
+    },
+    "question/mcq-d3768b0e2279716ce67b14d8/option/2@1017d191abdf61df0ea4fec038fe531c855dbf2fe0387e5656039be48b7c3992": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1131",
+      "firstSix": "Older athletes have lower systolic pressures",
+      "sha256": "7ee55b6ed6143521e1400af3b7ebd8f5dfd231070b3c952ba3f2d5502a4be9d6"
+    },
+    "question/mcq-d3768b0e2279716ce67b14d8/option/3@d59340e5b631ba987454d91bdc07fd46eab3448100e79a0a6f05522215d02c38": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1131",
+      "firstSix": "Training for a marathon with thrice-weekly",
+      "sha256": "ef45abf7b1740690b63466b70ef15c79bf6a0ef4ec855e49f7c6e5d3c96b83ce"
+    },
+    "question/mcq-d3768b0e2279716ce67b14d8/trap@5856fb88a121a0c13562c63089e188c63fed1faf991c74bb7850951a30b5d0a9": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1131",
+      "firstSix": "Older athletes have lower systolic pressures",
+      "sha256": "7ee55b6ed6143521e1400af3b7ebd8f5dfd231070b3c952ba3f2d5502a4be9d6"
+    },
     "question/mcq-d5188f3d1d54958ee181b4dc/opening@a24bf410fb1299caa33aca4f73702ddfa0d9c363b75b5d1cc673e017199250a6": {
       "source": "Hazzard 8e",
       "locator": "p. 141",
@@ -141687,6 +142226,48 @@
       "locator": "p. 1532",
       "firstSix": "When a decision is made to",
       "sha256": "de81bde2a6529ce1e4b127e4cf57763fdb2228870e278eb0ad69766ae1be1a01"
+    },
+    "question/mcq-e0bf606631d39d978d9c5c9e/opening@385041f7555b80adc11b0e3dc212aeb437c53269a6f6916e49b1f1bf438c3ea5": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1123",
+      "firstSix": "Thus Doppler diastolic filling patterns within",
+      "sha256": "0ef31fbc9caacf5ae752d01f20fd8a976c8b4b4ef8dba5cd9d846ff48a94575c"
+    },
+    "question/mcq-e0bf606631d39d978d9c5c9e/opening@e11e4e0ad6bbaa229ee4b40d5ef7f3a7df877ea9113322ee66479bb5b2b26139": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1123",
+      "firstSix": "Accordingly it is preferable to use",
+      "sha256": "372015ebedf79c79291c0a155f864290487f486f5eedc4ee916605ea95e91da8"
+    },
+    "question/mcq-e0bf606631d39d978d9c5c9e/option/0@82fd6600467db82c371fdd3040551fbc38684bfbefc62d8fdf55acbc344daa2f": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1123",
+      "firstSix": "Accordingly it is preferable to use",
+      "sha256": "372015ebedf79c79291c0a155f864290487f486f5eedc4ee916605ea95e91da8"
+    },
+    "question/mcq-e0bf606631d39d978d9c5c9e/option/1@086babe4d3cd538e0d957fbd62c6520beb817c0798cfef23cfa4117f59fdb529": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1123",
+      "firstSix": "Thus Doppler diastolic filling patterns within",
+      "sha256": "0ef31fbc9caacf5ae752d01f20fd8a976c8b4b4ef8dba5cd9d846ff48a94575c"
+    },
+    "question/mcq-e0bf606631d39d978d9c5c9e/option/2@2555449258392afc90f15cb521ca86270d310d21479a9bf13de0a1705dcb0da6": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1123",
+      "firstSix": "Thus Doppler diastolic filling patterns within",
+      "sha256": "0ef31fbc9caacf5ae752d01f20fd8a976c8b4b4ef8dba5cd9d846ff48a94575c"
+    },
+    "question/mcq-e0bf606631d39d978d9c5c9e/option/3@1896eabb53d9666c705133b818292b906410995088c8e3fe6b05ad4f5f786b4e": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1123",
+      "firstSix": "However as things worsen LA pressures",
+      "sha256": "35c0e531fa92e737b6d7c6afc1300b51fd2ee183d6cf9e5818a8e881385c3f0a"
+    },
+    "question/mcq-e0bf606631d39d978d9c5c9e/trap@c3e5041c45b36cc8a4bb6bdee1d555192715c80d5a357619b58f344eae7bf0e2": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1123",
+      "firstSix": "Accordingly it is preferable to use",
+      "sha256": "372015ebedf79c79291c0a155f864290487f486f5eedc4ee916605ea95e91da8"
     },
     "question/mcq-e58e609b4c5c37b896499606/opening@364617ceba276132df1d7552b13d493ff0a03500670b4dbb88464fd8e8f6d200": {
       "source": "guidelines/PMC10475962-2023-EndocrinolMetab-adrenal-incidentaloma-guideline-updates-review-fulltext.xml",
@@ -141958,6 +142539,84 @@
       "firstSix": "There is some evidence that the",
       "sha256": "e7eeb0e2faec060146a63b66ab16c895b0bef24de79adbf4aa70c33f1db02900"
     },
+    "question/mcq-f0a79e1322b74e2dd2825e3d/opening@0f0893b174d09d9fafc569185ad07ca2dd6402dcacf74cceade9e65ae060a3ec": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1124",
+      "firstSix": "The abnormalities in RV systolic and",
+      "sha256": "d7f7c81b1a3eb41c4a7eb8f77007845f5562f0f7d6add91d6312a53a1f2c9e56"
+    },
+    "question/mcq-f0a79e1322b74e2dd2825e3d/opening@36e83ac48afe6ede81c0c6c9f3238ae71c7fd7c7b5c3de49c195769499f528c6": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1124",
+      "firstSix": "RV ejection fraction is relatively preserved",
+      "sha256": "6848c61861725b5594650a5da0d8deb1c928c2899d73d8370d40cf062e8968ad"
+    },
+    "question/mcq-f0a79e1322b74e2dd2825e3d/option/0@d67eb1f45ed18dc9c1d2e2e96ceda47c09bccc03e4dd51325e61fddc8b0b39c0": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1124",
+      "firstSix": "The abnormalities in RV systolic and",
+      "sha256": "d7f7c81b1a3eb41c4a7eb8f77007845f5562f0f7d6add91d6312a53a1f2c9e56"
+    },
+    "question/mcq-f0a79e1322b74e2dd2825e3d/option/1@31ea94db2002fb0b4da95fee26ce0e514bf0635ac38f589d23d51fc4463511f7": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1124",
+      "firstSix": "RV ejection fraction is relatively preserved",
+      "sha256": "6848c61861725b5594650a5da0d8deb1c928c2899d73d8370d40cf062e8968ad"
+    },
+    "question/mcq-f0a79e1322b74e2dd2825e3d/option/2@0a47cf58b10cfd6338b9c8ecca7fe288cad08bd3d1c6679a829ab5619296a23d": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1124",
+      "firstSix": "In human cohort studies cross-sectional comparison",
+      "sha256": "784c83e57fe435e3b773b65cd1c5d38a6f730f6d6072fd143537207f840d1f73"
+    },
+    "question/mcq-f0a79e1322b74e2dd2825e3d/option/3@4be330abe9e22bb321a51497d8a2fd8e317ce6408091d323976df73d1f6dcfb9": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1124",
+      "firstSix": "No significant differences in RV size",
+      "sha256": "e57956fff0674bea0f69928208ea295fa4a8d18fb42067182781a6592bda94b0"
+    },
+    "question/mcq-f0a79e1322b74e2dd2825e3d/trap@c137e7312aecff6b349b53ac8cd4c98c3944a011dde7cb820ce256494d3696ea": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1124",
+      "firstSix": "The abnormalities in RV systolic and",
+      "sha256": "d7f7c81b1a3eb41c4a7eb8f77007845f5562f0f7d6add91d6312a53a1f2c9e56"
+    },
+    "question/mcq-f38c7ddac35cf3704155870e/opening@e7ecf3ca833d9f7d931c5ec849f4a86a33ee370f16369edbd938d936c9844638": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1121",
+      "firstSix": "For healthy adults the equation 208",
+      "sha256": "b03c6ef4033fb889c24ca53d1f713a4170d0a9dba0b92e7127ef46f906aad2cd"
+    },
+    "question/mcq-f38c7ddac35cf3704155870e/option/0@8bda9c503ad2ba779fde7284ada21a02a1bc5d9a554e52bc0d8fca8c448d5ced": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1121",
+      "firstSix": "For healthy adults the equation 208",
+      "sha256": "b03c6ef4033fb889c24ca53d1f713a4170d0a9dba0b92e7127ef46f906aad2cd"
+    },
+    "question/mcq-f38c7ddac35cf3704155870e/option/1@84686ffd3442d1c3d2bedb1625e4e53479da5e519cf2bf3ff7c5cdef4b5c2998": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1121",
+      "firstSix": "However as will be discussed in",
+      "sha256": "304ea1bdc35b9b716be90eabd60ba5f5ee5a889a228930af866aab51dcb18be9"
+    },
+    "question/mcq-f38c7ddac35cf3704155870e/option/2@169fdfecf94d162edca45a50bd9affebba559e3300e3f11ac560b7fdffb72704": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1121",
+      "firstSix": "However as will be discussed in",
+      "sha256": "304ea1bdc35b9b716be90eabd60ba5f5ee5a889a228930af866aab51dcb18be9"
+    },
+    "question/mcq-f38c7ddac35cf3704155870e/option/3@65614ec8659ceb06ccefde8e656cee452230aef464d46e820544587c194140e3": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1121",
+      "firstSix": "For healthy adults the equation 208",
+      "sha256": "b03c6ef4033fb889c24ca53d1f713a4170d0a9dba0b92e7127ef46f906aad2cd"
+    },
+    "question/mcq-f38c7ddac35cf3704155870e/trap@26d5ce5b1b5cbc25345387fa3b9e68e8456bc5af7ed7279165ef644809622b8d": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1121",
+      "firstSix": "For healthy adults the equation 208",
+      "sha256": "b03c6ef4033fb889c24ca53d1f713a4170d0a9dba0b92e7127ef46f906aad2cd"
+    },
     "question/mcq-f3c558308e36bb347ceecfab/opening@581275073485c7db3914b399dead3ff53ca5abcdf6223a1a9d082e487c002d30": {
       "source": "Hazzard 8e",
       "locator": "p. 861",
@@ -142000,6 +142659,78 @@
       "firstSix": "As a result changes in cognitive",
       "sha256": "72f55013f04e467edb770e7bc15335e33ef44ad3e0119b24343423f951c0700d"
     },
+    "question/mcq-f4fe246d5e8c312840aaa26b/opening@e397ada9b598b64a7987211e18b8f18dd8c0817755eb091fd80c3bd01bbaa6d6": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1121",
+      "firstSix": "Valvular regurgitation develops",
+      "sha256": "d68f621b7a109125daeb534709476dd6a95ca427e295d1f1c72b5ecd0f1f3e7d"
+    },
+    "question/mcq-f4fe246d5e8c312840aaa26b/option/0@0fb630e4ab1a6876d90a2eee60dacc6ae03cf1923b9d8584333023710b2ba554": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1121",
+      "firstSix": "Valvular regurgitation develops",
+      "sha256": "d68f621b7a109125daeb534709476dd6a95ca427e295d1f1c72b5ecd0f1f3e7d"
+    },
+    "question/mcq-f4fe246d5e8c312840aaa26b/option/1@6bb66dde14276ee6bb3eb165103c72eebcc718635fd776f52d2dbacc5d2cc06e": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1121",
+      "firstSix": "Valvular regurgitation develops",
+      "sha256": "d68f621b7a109125daeb534709476dd6a95ca427e295d1f1c72b5ecd0f1f3e7d"
+    },
+    "question/mcq-f4fe246d5e8c312840aaa26b/option/2@c9439a47cce38f53b7c896d8fb713e2337e05a33746da95f806cdc64f10d9e43": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1121",
+      "firstSix": "Valvular regurgitation develops",
+      "sha256": "d68f621b7a109125daeb534709476dd6a95ca427e295d1f1c72b5ecd0f1f3e7d"
+    },
+    "question/mcq-f4fe246d5e8c312840aaa26b/option/3@429d97fb79fab1a556b3ebaf49c3d3550fc553f289f74e80819aa2b80fa17ebf": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1121",
+      "firstSix": "Valvular regurgitation develops",
+      "sha256": "d68f621b7a109125daeb534709476dd6a95ca427e295d1f1c72b5ecd0f1f3e7d"
+    },
+    "question/mcq-f4fe246d5e8c312840aaa26b/trap@df878cb5f4e9ae7cee6e50143c662cbdb8c8e28c48c27faeedceb078186b0afd": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1121",
+      "firstSix": "Valvular regurgitation develops",
+      "sha256": "d68f621b7a109125daeb534709476dd6a95ca427e295d1f1c72b5ecd0f1f3e7d"
+    },
+    "question/mcq-f5b1ceda59b12245f1ad5425/opening@746f905102c6a9786a9dc937a82fe99174b76d0c686fbbdb26e613754a0f1d78": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1123",
+      "firstSix": "The decrease in rapid cardiac relaxation",
+      "sha256": "5b4c321a8f5709211332097ad4fef2babbc573d47d1a33ee397db5aef60065fc"
+    },
+    "question/mcq-f5b1ceda59b12245f1ad5425/option/0@ef837bcbef5a3cc72a60f08f454b2538cea609f4303ddda60f0ce8131d6e2d4e": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1117",
+      "firstSix": "The number of pacemaker cells is",
+      "sha256": "34ac3baca5ed27ebccabec7a7d897fcaf7d2e69771198b813b1d9e38d65942ce"
+    },
+    "question/mcq-f5b1ceda59b12245f1ad5425/option/1@799fdb432492e616d0ee393ca2873c313286cea8095c8803764dd804e2a0dc2b": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1123",
+      "firstSix": "The decrease in rapid cardiac relaxation",
+      "sha256": "5b4c321a8f5709211332097ad4fef2babbc573d47d1a33ee397db5aef60065fc"
+    },
+    "question/mcq-f5b1ceda59b12245f1ad5425/option/2@704ec636a05a2df25bcdc7c68622898be5b1b37a34e61d978adca16a2ec2882a": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1118",
+      "firstSix": "This explains the reduced β-adrenergic responsivity",
+      "sha256": "fdf5f1f456d04c6495b944a6cf62fb582a94c8aabe746fe8ae0ee2f1c3422c1e"
+    },
+    "question/mcq-f5b1ceda59b12245f1ad5425/option/3@25f5c64405c53708c2131b15b1b6f2850a36bd0e0c4cdc2b86eebef65b3bd368": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1123",
+      "firstSix": "Systolic function In healthy humans no",
+      "sha256": "ad12568c2c385152dd8b9007e6b3350b24e98f11bd0ce1c95dcc3e4921511536"
+    },
+    "question/mcq-f5b1ceda59b12245f1ad5425/trap@c50875462d7a8ef32ee1f600172231a0edc861d230a53f71b527ff8fde5c8acf": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1118",
+      "firstSix": "This explains the reduced β-adrenergic responsivity",
+      "sha256": "fdf5f1f456d04c6495b944a6cf62fb582a94c8aabe746fe8ae0ee2f1c3422c1e"
+    },
     "question/mcq-f779540fe0e0a119768488df/opening@5b5d529cdd603c1815d91bd0e294b02618c7a025f99d299c86a1e15dafac9e90": {
       "source": "Hazzard 8e",
       "locator": "p. 143",
@@ -142041,6 +142772,54 @@
       "locator": "p. 143",
       "firstSix": "Isolated abducens palsies may be a",
       "sha256": "28a839809e0203f8d7b978abb486d9289e38aa503ca67c3f86241eb89f46e6af"
+    },
+    "question/mcq-fea4794b24a24e9a14a8025d/opening@b898b921dff8c504661093f4fc9800cbc059946971c81585d4b555022bb0e9b5": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1123",
+      "firstSix": "Furthermore recent exercise training studies in",
+      "sha256": "41d4ab6f79fd5070d60f2593fc6c45dca2a67579a7df2dd0fb93d2e0f4bde981"
+    },
+    "question/mcq-fea4794b24a24e9a14a8025d/opening@eafdf4b31a57de2adf7b2f4e4140cbfe2e1743a433c22a726c934d6f341694e0": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1129",
+      "firstSix": "Furthermore they found that the primary",
+      "sha256": "f85a39f510f8b2ab311ce6490faa48235aca0b9c0e6f37f3ec427512cb564e1f"
+    },
+    "question/mcq-fea4794b24a24e9a14a8025d/option/0@9a539192854cf2471231ce8f27b459425e2a67572d01228e844ca06b3180141a": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1129",
+      "firstSix": "Furthermore they found that the primary",
+      "sha256": "f85a39f510f8b2ab311ce6490faa48235aca0b9c0e6f37f3ec427512cb564e1f"
+    },
+    "question/mcq-fea4794b24a24e9a14a8025d/option/1@fbd9266078b7ddff74f1e24e83a734a3f927eeb458ab8fcbadf85afaa919f640": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1122",
+      "firstSix": "Supporting the decline in maximal heart",
+      "sha256": "a002b523313c131b3251dbcc019411d582cff90955093a5501660f8f9ffd96ab"
+    },
+    "question/mcq-fea4794b24a24e9a14a8025d/option/2@0e6b41277b6b7127aa68037bd1bbbe2913e7f723c440661c55c97d314a14386c": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1123",
+      "firstSix": "Furthermore recent exercise training studies in",
+      "sha256": "41d4ab6f79fd5070d60f2593fc6c45dca2a67579a7df2dd0fb93d2e0f4bde981"
+    },
+    "question/mcq-fea4794b24a24e9a14a8025d/option/3@7a525ca78a04accd292b87cccd8679b14c4b26257e4f697c0d788fff24530317": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1131",
+      "firstSix": "Training for a marathon with thrice-weekly",
+      "sha256": "ef45abf7b1740690b63466b70ef15c79bf6a0ef4ec855e49f7c6e5d3c96b83ce"
+    },
+    "question/mcq-fea4794b24a24e9a14a8025d/option/3@fd612763b40515f0361dcc0f567d5f324574dd5c61dc9cdcc5fa5a70db4e3587": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1131",
+      "firstSix": "Older athletes have lower systolic pressures",
+      "sha256": "7ee55b6ed6143521e1400af3b7ebd8f5dfd231070b3c952ba3f2d5502a4be9d6"
+    },
+    "question/mcq-fea4794b24a24e9a14a8025d/trap@09f8872832072edc2f93e8caf59a5fba745ecfd3b33b6f8f83c947f420093bb0": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1122",
+      "firstSix": "Supporting the decline in maximal heart",
+      "sha256": "a002b523313c131b3251dbcc019411d582cff90955093a5501660f8f9ffd96ab"
     },
     "question/mcq-ff70ebeab4256b893740f8f0/opening@33d3d56bd7aca5be12e172b0f837e06b01a982574aa34b0f25de7bff3e00b20e": {
       "source": "Hazzard 8e",
@@ -154206,6 +154985,14 @@
       "issue": "laneC-2/fhh-trim",
       "change": "3b0166a58ea01177f9463d329c4242089c82b02b109ec0d2b1e57fd0f2a4efd9"
     },
+    "question/mcq-1e199ab7c7993fefc6b2c1bd": {
+      "issue": "laneC-4/stress-echo-flat-ef",
+      "change": "01da63af9ff2cc0db7ab372f4b45205ab8786b0a5efa7900f240bb87b341e902"
+    },
+    "question/mcq-1ebb77982c5c789ab11dac6d": {
+      "issue": "laneC-4/atrial-ectopy-holter",
+      "change": "2aa954a24d23dcf4ff22080f5afdfc73ce49323284f64a9704f314109dda91a9"
+    },
     "question/mcq-1fdc6994bdb2136bf820d29c": {
       "issue": "laneC-2/macroincidentaloma-workup",
       "change": "997e2362b9a61a57ebb4fef2d06dfff45639f161e925d7a73ccc2602ea5efafe"
@@ -154218,9 +155005,21 @@
       "issue": "laneC-2/phpt-criteria-trim",
       "change": "9c50c0c3b0703b0b14ccdbdb6c4cf4a505057c8a4a48ba37db681b4fd04edba1"
     },
+    "question/mcq-4e2417775585d9f2c69c5ea2": {
+      "issue": "laneC-4/mitral-annulus-trim",
+      "change": "41aa78f47809fd5a1e98fb5cbfde0f9546a8e20465c309eddbf3895c8ba1d6fe"
+    },
+    "question/mcq-64d4ad4ec18962c15d27efb3": {
+      "issue": "laneC-4/pseudonormal-trim",
+      "change": "bd43777480be48ad15f09c45e8a382ce38ac841e9347bc1016e0c97eaeba27d3"
+    },
     "question/mcq-6962e6e48e89b2a27d56f6de": {
       "issue": "laneC-2/steroid-withdrawal-trim",
       "change": "64690c89f391ee146182fa20581b5e0bf1494b5f467abfe8f69ae3dec90609df"
+    },
+    "question/mcq-8b8bf725f6374c0ea4a140c9": {
+      "issue": "laneC-4/fat-stripe-trim",
+      "change": "b267631acad9c1003370d160de9b93efcc30f38277b426378f6ec6ab49387743"
     },
     "question/mcq-8f17dcaf82076af1d15cd089": {
       "issue": "laneC-1/ad-naming-cue",
@@ -154237,6 +155036,14 @@
     "question/mcq-b2e0cd4e02dcb2bc030eed72": {
       "issue": "laneC-2/adrenal-density-single",
       "change": "7bc3aba00ff306562c84aa543bd307895372e693fc5391f036bd0bf2758d0ba5"
+    },
+    "question/mcq-b3e55e85457988c54a88cd7a": {
+      "issue": "laneC-4/resting-bradycardia",
+      "change": "3303021e4ab57ed8ec8109f52125935b56629c7a5fb877cc193a47de3ffa5fda"
+    },
+    "question/mcq-b64f95ec60157dd328312626": {
+      "issue": "laneC-4/systolic-hypertension-stiffness",
+      "change": "dae72f8a40c32d8a6f01d4faad0c7fed398efd98d0232527e6684f85190abe73"
     },
     "question/mcq-c0fb7c71c363397e743bad51": {
       "issue": "laneC-1/cog-recognition-list",
@@ -154257,6 +155064,14 @@
     "question/mcq-ed0985fcb8cad6513cd0a189": {
       "issue": "laneC-1/postcardiac-surgery-outlook",
       "change": "2501afe4918973de62a05f5e56551fed752c058d38a90d6a98f15ef34688d9ca"
+    },
+    "question/mcq-f38c7ddac35cf3704155870e": {
+      "issue": "laneC-4/max-heart-rate-equation",
+      "change": "9a92391c12539e3c93ff5c8a9907f206ddf73056ab99ce1dbc9dfb8889e64b8c"
+    },
+    "question/mcq-fea4794b24a24e9a14a8025d": {
+      "issue": "laneC-4/training-counselling",
+      "change": "3ddaf99b79b8c6738671dd8cce09e6bbacc10b71f694059686041a5114a28008"
     }
   }
 }
