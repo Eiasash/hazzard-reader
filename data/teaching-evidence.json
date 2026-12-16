@@ -138657,6 +138657,48 @@
       "firstSix": "Some patients experience vagal responses to",
       "sha256": "a9854473aa33040232b2c6671604c1616d362bbf05c127684555aa34faa0a65a"
     },
+    "question/mcq-0a289a9969564ba4d651fead/opening@654260fe582a5ac2b5e29e58f6cc98516112f6fb6b46eb881684395f378b10fd": {
+      "source": "Harrison 22e",
+      "locator": "p. 2974",
+      "firstSix": "Most cases are self-limited and respond",
+      "sha256": "f8854cde13d30d92a88db1fe721beb27db437d69c1f167211d79557567c74a59"
+    },
+    "question/mcq-0a289a9969564ba4d651fead/opening@f9a68c47f9c0b6d18c4cec63eaeb671d5b1d0b63b870239910492333cc0a92bc": {
+      "source": "Harrison 22e",
+      "locator": "p. 2974",
+      "firstSix": "For patients with refractory pain ultrasound-guided",
+      "sha256": "e0c5e478638806c7a3d9b5a5129b54630c8b1d9368307e254c472a591ffefacf"
+    },
+    "question/mcq-0a289a9969564ba4d651fead/option/0@47e21409f9209d24a1991b1d4561a4aaed3592adadb6c99307c5d16dd38fe039": {
+      "source": "Harrison 22e",
+      "locator": "p. 2974",
+      "firstSix": "For patients with refractory pain ultrasound-guided",
+      "sha256": "e0c5e478638806c7a3d9b5a5129b54630c8b1d9368307e254c472a591ffefacf"
+    },
+    "question/mcq-0a289a9969564ba4d651fead/option/1@10dc62909d9a8961f65c02d69d9328481da78de5671979681c755224def7bc27": {
+      "source": "Harrison 22e",
+      "locator": "p. 2974",
+      "firstSix": "For patients with refractory pain ultrasound-guided",
+      "sha256": "e0c5e478638806c7a3d9b5a5129b54630c8b1d9368307e254c472a591ffefacf"
+    },
+    "question/mcq-0a289a9969564ba4d651fead/option/2@072f5b8428cc59943fa1c50e254022f433eea9a97593d2f3ad2fe458414d0588": {
+      "source": "Harrison 22e",
+      "locator": "p. 2974",
+      "firstSix": "Most cases are self-limited and respond",
+      "sha256": "f8854cde13d30d92a88db1fe721beb27db437d69c1f167211d79557567c74a59"
+    },
+    "question/mcq-0a289a9969564ba4d651fead/option/3@3290600baf611075c37e35288f6678b0bbaaaded7a90e988ae6fbd11eb86d8df": {
+      "source": "Harrison 22e",
+      "locator": "p. 2974",
+      "firstSix": "Diag nosis of calcific tendinitis can",
+      "sha256": "569decf5ea3db38a7670baf487b3550737b26bc8d1c554fe2897c15d847e1668"
+    },
+    "question/mcq-0a289a9969564ba4d651fead/trap@8d5e8bd1944d16a39f1cf249ce5d8bcd6f0f6ca00a6deab9a5fb2942383ef8e8": {
+      "source": "Harrison 22e",
+      "locator": "p. 2974",
+      "firstSix": "For patients with refractory pain ultrasound-guided",
+      "sha256": "e0c5e478638806c7a3d9b5a5129b54630c8b1d9368307e254c472a591ffefacf"
+    },
     "question/mcq-0a525a13942e8f80b25d8a37/opening@60df902ff50bf3b9696de930f8a105fcba65a9147d5e2392e7f5e2793c24e910": {
       "source": "Hazzard 8e",
       "locator": "p. 1538",
@@ -140025,6 +140067,48 @@
       "firstSix": "Patients with secondary adrenal insufficiency due",
       "sha256": "4fc50053b227476ea5580646cfbd15a30fb3124a3c8d840977e09d44e75f86af"
     },
+    "question/mcq-457cc41a43e7f6668b933c42/opening@9ef31ab02b4b9f09451b00792c8139556d5c39d8a8218a493347dbf4394c7dc1": {
+      "source": "Harrison 22e",
+      "locator": "p. 2973",
+      "firstSix": "Anserine bursitis is an inflamma tion",
+      "sha256": "466e555d79195cf91ad3a9058d9d9cab83db53de4149359b1cb396741f080b7d"
+    },
+    "question/mcq-457cc41a43e7f6668b933c42/opening@d8e62b3daa56ca212c4e5eebe1c0eabe33739df0c3937139005f812a3396285c": {
+      "source": "Harrison 22e",
+      "locator": "p. 2973",
+      "firstSix": "Pain can be elicited on climbing",
+      "sha256": "31e5d4d79886ce319e7089dc86969609de88f57557231d3b8c786f417bfcdca6"
+    },
+    "question/mcq-457cc41a43e7f6668b933c42/option/0@685ba8b8391965e010fad46d98992895da65be0ec80253c1c894de5b7bee6130": {
+      "source": "Harrison 22e",
+      "locator": "p. 2973",
+      "firstSix": "Treatment of bursitis consists of prevention",
+      "sha256": "c4a2013c3ff1715ef078e540bb93fca3288d89616845c457b72efd64776ac098"
+    },
+    "question/mcq-457cc41a43e7f6668b933c42/option/1@efa1ca1f841d50070b9d4e739f0d627a41f5745d555e8c52725a067dcc89e21e": {
+      "source": "Harrison 22e",
+      "locator": "p. 2973",
+      "firstSix": "Pain can be elicited on climbing",
+      "sha256": "31e5d4d79886ce319e7089dc86969609de88f57557231d3b8c786f417bfcdca6"
+    },
+    "question/mcq-457cc41a43e7f6668b933c42/option/2@5dc103fb4ff6ea8bdf5dd790305ee82af16333f0872a74d88da22a2d357c1186": {
+      "source": "Harrison 22e",
+      "locator": "p. 2973",
+      "firstSix": "Patients experience pain over the area",
+      "sha256": "ca408e9d3306cb7431427d6884c01f3bb454746cffd7769e4d7544eb2bfdf2f0"
+    },
+    "question/mcq-457cc41a43e7f6668b933c42/option/3@646dd425fea5572edf3258f6ed31e2d5be72af2e769487a6711a42d20729b2d7": {
+      "source": "Harrison 22e",
+      "locator": "p. 2973",
+      "firstSix": "Bursitis is typically diag nosed by",
+      "sha256": "5bd7eff960f72ff87a71afd616a73b95fa6f37879df6fd3f92ae53571e7c762e"
+    },
+    "question/mcq-457cc41a43e7f6668b933c42/trap@9187e95f65bc071426cc0356a19e109dd728d4e7898e3f22b84150aad11e2325": {
+      "source": "Harrison 22e",
+      "locator": "p. 2973",
+      "firstSix": "Pain can be elicited on climbing",
+      "sha256": "31e5d4d79886ce319e7089dc86969609de88f57557231d3b8c786f417bfcdca6"
+    },
     "question/mcq-46e08d5861d37eee70f8426c/opening@ce9b901c3cd6b387233093ccd41a984dc0739b8566ccf7f9fecb8263c28c2f09": {
       "source": "Hazzard 8e",
       "locator": "p. 1117",
@@ -140192,6 +140276,48 @@
       "locator": "p. 1118",
       "firstSix": "However frankly increased LA volume before",
       "sha256": "4669d4018ef296acdde1a62f3665411aed7d2c01a892fe3603d89df4dd566d49"
+    },
+    "question/mcq-4b779c7432ed1777f8789ad3/opening@a50c8a83fa7d84e45b1fdd473edcd51c6f5b3bdcc343cf5a81232dd3ca884f35": {
+      "source": "Harrison 22e",
+      "locator": "p. 2960",
+      "firstSix": "Starting at a low dose and",
+      "sha256": "b8dc8105d2453194ff15674b31c0e6c3a5b66ecf32c5ea2545d9aa2e9c02f07b"
+    },
+    "question/mcq-4b779c7432ed1777f8789ad3/opening@dc726bed60d9098f1a1d54d1997004e7f08c6724ce23e0bfcd0e71dec8d89d53": {
+      "source": "Harrison 22e",
+      "locator": "p. 2960",
+      "firstSix": "2960 5 te 5 Ev A",
+      "sha256": "0ef5d05fd62e5f264ac776241dc02ba31f60ed15cf0da413d35aed9519c2e0ed"
+    },
+    "question/mcq-4b779c7432ed1777f8789ad3/option/0@13ab6f044a0141a12e00f5edd74353a194512ea28073730dd15a1f76a9ac7cc9": {
+      "source": "Harrison 22e",
+      "locator": "p. 2960",
+      "firstSix": "2960 5 te 5 Ev A",
+      "sha256": "0ef5d05fd62e5f264ac776241dc02ba31f60ed15cf0da413d35aed9519c2e0ed"
+    },
+    "question/mcq-4b779c7432ed1777f8789ad3/option/1@ff0590312358e5096f9bb9a5b2258228301d9ac854eb1b0eba4d345173409a95": {
+      "source": "Harrison 22e",
+      "locator": "p. 2960",
+      "firstSix": "Presence of CKD higher allopurinol initial",
+      "sha256": "e42c274a61abc4a55f7bd14a152f2fa92e8d502445a166cc9eb9826bff546e8f"
+    },
+    "question/mcq-4b779c7432ed1777f8789ad3/option/2@bdb55936799ebc349397fe59d4ef16a9a14e562a76cdd6c4f5b69c13b4443afa": {
+      "source": "Harrison 22e",
+      "locator": "p. 2960",
+      "firstSix": "Proben ecid is generally not effective",
+      "sha256": "eff92a4c14efd6c53caba18d714527581b8b22f18ea3df0fae7c1f72963f3a6b"
+    },
+    "question/mcq-4b779c7432ed1777f8789ad3/option/3@7cd76124b2109d1626456e1a4266f1996006b9546b92655178e8abcdf206d1d1": {
+      "source": "Harrison 22e",
+      "locator": "p. 2960",
+      "firstSix": "Pegloticase is a pegylated uricase that",
+      "sha256": "e99d306fa8acecbb063b32423e9123a12f7228e3bb4de301c3e03a7e54747578"
+    },
+    "question/mcq-4b779c7432ed1777f8789ad3/trap@282373275f317629fcb38f9464120fda97997c3b8405323e9fd6e5df885d0aeb": {
+      "source": "Harrison 22e",
+      "locator": "p. 2960",
+      "firstSix": "Presence of CKD higher allopurinol initial",
+      "sha256": "e42c274a61abc4a55f7bd14a152f2fa92e8d502445a166cc9eb9826bff546e8f"
     },
     "question/mcq-4e2417775585d9f2c69c5ea2/option/0@8c6a7e1146a66c90cc86b9c05a89e503bd3c56a95891358a1759fc1e98f52480": {
       "firstSix": "It is often associated with AV",
@@ -141326,6 +141452,48 @@
       "locator": "p. 1514",
       "firstSix": "Although there is no test that",
       "sha256": "7041c6e46a3c10a6fbba40fffb95147be9b80b69f5858b941e17276b3daf0d4a"
+    },
+    "question/mcq-6ee9713a83b15ebc8ea941a3/opening@0e39c837269b939c7357ca3eb9559db4fa34e8464e0619d2615adf9f0a05b96a": {
+      "source": "Harrison 22e",
+      "locator": "p. 2974",
+      "firstSix": "The diagnosis is established by ultrasound",
+      "sha256": "a4260f1c54b19c509cedd7ab4941e57ce695b2bcb0c5f04ef2714970ddba38b5"
+    },
+    "question/mcq-6ee9713a83b15ebc8ea941a3/opening@f0c065453dc526ed634488326a63b1e68fd61a21da0f3d5e0eaa660a068db5c2": {
+      "source": "Harrison 22e",
+      "locator": "p. 2974",
+      "firstSix": "There is no single examination finding",
+      "sha256": "8adca6fba6265c4f6805bb3546afc345535a8a84ae276cf3987c0feaa44c1fea"
+    },
+    "question/mcq-6ee9713a83b15ebc8ea941a3/option/0@d809aa68ba913968df35426ee6735aac7b6bfb1a7d00b40ca8f345d42bba598b": {
+      "source": "Harrison 22e",
+      "locator": "p. 2974",
+      "firstSix": "NSAIDs local glucocorticoid injection and physical",
+      "sha256": "843489703dbb90ac879137490cc42ca9c730b7bd2410349c24f079e13ba011bb"
+    },
+    "question/mcq-6ee9713a83b15ebc8ea941a3/option/1@a2b54f3fe59ab85850b3b599170eb935e07042c663c9f05b61ca032da90e7b4b": {
+      "source": "Harrison 22e",
+      "locator": "p. 2974",
+      "firstSix": "Surgical referral should be pursued in",
+      "sha256": "4e6731d1b2ad2a4e986adb8e619b0b82fab704b5f57fbd8a3e2a4d2add103e15"
+    },
+    "question/mcq-6ee9713a83b15ebc8ea941a3/option/2@840629a679274cb0280f431835734a9e87ec927b4db5972e3d7d46665cc33741": {
+      "source": "Harrison 22e",
+      "locator": "p. 2974",
+      "firstSix": "Surgical referral should be pursued in",
+      "sha256": "4e6731d1b2ad2a4e986adb8e619b0b82fab704b5f57fbd8a3e2a4d2add103e15"
+    },
+    "question/mcq-6ee9713a83b15ebc8ea941a3/option/3@5bb208e189d595d3ea94f61b98f24a783d85543b875f18b1491201c8ea97e64a": {
+      "source": "Harrison 22e",
+      "locator": "p. 2974",
+      "firstSix": "The diagnosis is established by ultrasound",
+      "sha256": "a4260f1c54b19c509cedd7ab4941e57ce695b2bcb0c5f04ef2714970ddba38b5"
+    },
+    "question/mcq-6ee9713a83b15ebc8ea941a3/trap@9c8eca5e0671eedfa5aa4af13cc6a3bab45fd33941f00fae02ef1cb89a5d8ca6": {
+      "source": "Harrison 22e",
+      "locator": "p. 2974",
+      "firstSix": "NSAIDs local glucocorticoid injection and physical",
+      "sha256": "843489703dbb90ac879137490cc42ca9c730b7bd2410349c24f079e13ba011bb"
     },
     "question/mcq-7169d508fbc7c3516da73bc7/opening@cc9256d469caf64b468ed793883bfd32659cec36135eefedeef434756ca81b26": {
       "source": "Hazzard 8e",
@@ -144396,6 +144564,42 @@
       "locator": "p. 1131",
       "firstSix": "Older athletes have lower systolic pressures",
       "sha256": "7ee55b6ed6143521e1400af3b7ebd8f5dfd231070b3c952ba3f2d5502a4be9d6"
+    },
+    "question/mcq-d42641a47e039513bd5ae1b9/opening@9a94fd41fb70ab84678b3b6c6b50d80a35dc3a345eae1fe6b5a94d6319178c32": {
+      "source": "Harrison 22e",
+      "locator": "p. 2973",
+      "firstSix": "In settings where this area becomes",
+      "sha256": "ec63bb9bed4f9e2c55fee834dc831f73cff60a8af37b6f03bd9ace7a56b1a83f"
+    },
+    "question/mcq-d42641a47e039513bd5ae1b9/option/0@7b64f43aba1a768ab9dc26ce90208a2ca3a74760668443759936c37a336c4ca4": {
+      "source": "Harrison 22e",
+      "locator": "p. 2973",
+      "firstSix": "In settings where this area becomes",
+      "sha256": "ec63bb9bed4f9e2c55fee834dc831f73cff60a8af37b6f03bd9ace7a56b1a83f"
+    },
+    "question/mcq-d42641a47e039513bd5ae1b9/option/1@386c6a27e6be3f5586ced5872acc0dcad0e3c775e5aa621573af756d8a5ce2a8": {
+      "source": "Harrison 22e",
+      "locator": "p. 2973",
+      "firstSix": "In settings where this area becomes",
+      "sha256": "ec63bb9bed4f9e2c55fee834dc831f73cff60a8af37b6f03bd9ace7a56b1a83f"
+    },
+    "question/mcq-d42641a47e039513bd5ae1b9/option/2@2406a6adda4b88ec12c82b08251fa64cb9394abc1679fa086bcb058c32ed538e": {
+      "source": "Harrison 22e",
+      "locator": "p. 2973",
+      "firstSix": "Treatment of bursitis consists of prevention",
+      "sha256": "c4a2013c3ff1715ef078e540bb93fca3288d89616845c457b72efd64776ac098"
+    },
+    "question/mcq-d42641a47e039513bd5ae1b9/option/3@dfbe99e566dc204ac457b62e04f70cbd1e1d2c8f61ae212b90a70982a000caaa": {
+      "source": "Harrison 22e",
+      "locator": "p. 2973",
+      "firstSix": "Bursitis is typically diag nosed by",
+      "sha256": "5bd7eff960f72ff87a71afd616a73b95fa6f37879df6fd3f92ae53571e7c762e"
+    },
+    "question/mcq-d42641a47e039513bd5ae1b9/trap@96e1cb2351358750c584785c2ec84a9ee96eda0f00421e2c32287dbc43292b43": {
+      "source": "Harrison 22e",
+      "locator": "p. 2973",
+      "firstSix": "Treatment of bursitis consists of prevention",
+      "sha256": "c4a2013c3ff1715ef078e540bb93fca3288d89616845c457b72efd64776ac098"
     },
     "question/mcq-d490f92f9dd07f33046527c3/opening@1d6fa904daca0ddeb1246b34b687ae395ee1ca44bea3c68e1e5f512e1a9ff07c": {
       "source": "Hazzard 8e",

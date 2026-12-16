@@ -585422,5 +585422,445 @@
       "locator": "Ch. 436, p. 3426, Figure 436-5",
       "outcome": "VERIFIED"
     }
+  },
+  {
+    "id": "mcq-4b779c7432ed1777f8789ad3",
+    "sourceIndex": 30160,
+    "kind": "practice",
+    "q": "A 77-year-old man has had three gout flares this year; the last resolved 3 weeks ago. His estimated glomerular filtration rate is 25 mL/min and serum creatinine 212 μmol/L. He has never taken urate-lowering therapy. Which urate-lowering start fits?",
+    "o": [
+      "Allopurinol 50 mg daily",
+      "Allopurinol 300 mg daily",
+      "Probenecid 250 mg twice daily",
+      "Pegloticase infusion"
+    ],
+    "c": 0,
+    "accepted": [
+      0
+    ],
+    "t": "Harrison 22e",
+    "explanation": "**With an estimated glomerular filtration rate below 30 mL/min, allopurinol starts at 50 mg daily and is titrated slowly. A low starting dose reduces severe cutaneous reactions and flares from rapid urate lowering.**\n\n**A. Allopurinol 50 mg daily.** His filtration rate of 25 mL/min calls for a 50 mg start with slow titration.\n**B. Allopurinol 300 mg daily.** Initial doses above 100 mg daily in kidney disease are a risk factor for severe cutaneous reactions.\n**C. Probenecid 250 mg twice daily.** Probenecid is generally not effective when serum creatinine is raised, and his is 212 μmol/L.\n**D. Pegloticase infusion.** Pegloticase is for patients who do not tolerate or fail full doses of other treatments.\n\nTrap: Allopurinol 300 mg daily is a familiar dose, but in kidney disease a start above 100 mg raises the risk of severe skin reactions.\n\nReference · Harrison 22e, Ch. 384, p. 2960.",
+    "ref": "Harrison 22e, Ch. 384, p. 2960",
+    "images": [],
+    "topic": 77,
+    "law": false,
+    "chapter": "ima-harrison-22e-ch384",
+    "chapterTitle": "Harrison 22e ch. 384 – Gout and Other Crystal-Associated Arthropathies",
+    "sourceType": "Hazzard practice",
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Allopurinol 50 mg daily.** His filtration rate of 25 mL/min calls for a 50 mg start with slow titration."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Allopurinol 300 mg daily.** Initial doses above 100 mg daily in kidney disease are a risk factor for severe cutaneous reactions."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Probenecid 250 mg twice daily.** Probenecid is generally not effective when serum creatinine is raised, and his is 212 μmol/L."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Pegloticase infusion.** Pegloticase is for patients who do not tolerate or fail full doses of other treatments."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**With an estimated glomerular filtration rate below 30 mL/min, allopurinol starts at 50 mg daily and is titrated slowly. A low starting dose reduces severe cutaneous reactions and flares from rapid urate lowering.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Allopurinol 300 mg daily is a familiar dose, but in kidney disease a start above 100 mg raises the risk of severe skin reactions.\n\nReference · Harrison 22e, Ch. 384, p. 2960."
+      }
+    ],
+    "sourceChecked": {
+      "source": "Harrison 22e",
+      "locator": "Ch. 384, p. 2960",
+      "outcome": "VERIFIED"
+    }
+  },
+  {
+    "id": "mcq-d42641a47e039513bd5ae1b9",
+    "sourceIndex": 30161,
+    "kind": "practice",
+    "q": "A 76-year-old man has 2 days of swelling over the back of his right elbow. The swelling is red and warm, and elbow motion is preserved. He leans on his elbows at his desk and has had gout in a toe. Temperature is 37.9 °C. What should be done first?",
+    "o": [
+      "Glucocorticoid injection now",
+      "Aspirate the bursa now",
+      "Rest and oral naproxen",
+      "Plain elbow radiograph"
+    ],
+    "c": 1,
+    "accepted": [
+      1
+    ],
+    "t": "Harrison 22e",
+    "explanation": "**When the olecranon bursa is acutely inflamed with redness or warmth, infection or gout should be excluded by aspiration, with Gram stain, culture and a search for urate crystals.**\n\n**A. Glucocorticoid injection now.** Infection must be excluded first in a red, warm bursa, so an injection would come before the diagnosis.\n**B. Aspirate the bursa now.** Redness and warmth call for aspiration with Gram stain, culture and crystal examination to exclude infection or gout.\n**C. Rest and oral naproxen.** Rest and anti-inflammatory drugs treat bursitis, but redness and warmth require excluding infection first.\n**D. Plain elbow radiograph.** Bursitis is diagnosed by history and examination, and a radiograph cannot exclude infection or gout in the fluid.\n\nTrap: Rest and oral naproxen suit pressure bursitis from leaning, but a red, warm bursa needs aspiration first.\n\nReference · Harrison 22e, Ch. 387, p. 2973.",
+    "ref": "Harrison 22e, Ch. 387, p. 2973",
+    "images": [],
+    "topic": 77,
+    "law": false,
+    "chapter": "ima-harrison-22e-ch387",
+    "chapterTitle": "Harrison 22e ch. 387 – Periarticular Disorders of the Extremities",
+    "sourceType": "Hazzard practice",
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Glucocorticoid injection now.** Infection must be excluded first in a red, warm bursa, so an injection would come before the diagnosis."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Aspirate the bursa now.** Redness and warmth call for aspiration with Gram stain, culture and crystal examination to exclude infection or gout."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Rest and oral naproxen.** Rest and anti-inflammatory drugs treat bursitis, but redness and warmth require excluding infection first."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Plain elbow radiograph.** Bursitis is diagnosed by history and examination, and a radiograph cannot exclude infection or gout in the fluid."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**When the olecranon bursa is acutely inflamed with redness or warmth, infection or gout should be excluded by aspiration, with Gram stain, culture and a search for urate crystals.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Rest and oral naproxen suit pressure bursitis from leaning, but a red, warm bursa needs aspiration first.\n\nReference · Harrison 22e, Ch. 387, p. 2973."
+      }
+    ],
+    "sourceChecked": {
+      "source": "Harrison 22e",
+      "locator": "Ch. 387, p. 2973",
+      "outcome": "VERIFIED"
+    }
+  },
+  {
+    "id": "mcq-457cc41a43e7f6668b933c42",
+    "sourceIndex": 30162,
+    "kind": "practice",
+    "q": "A 74-year-old woman with radiographic knee osteoarthritis has 2 months of new medial knee pain on stairs. Pressure about 5 cm below the medial joint line reproduces the pain, while the joint line itself is not tender and the knee has no effusion. Rest and naproxen have not helped. Which treatment fits?",
+    "o": [
+      "Glucocorticoid into the bursa",
+      "Glucocorticoid into the joint",
+      "Referral for knee replacement",
+      "Knee magnetic resonance"
+    ],
+    "c": 0,
+    "accepted": [
+      0
+    ],
+    "t": "Harrison 22e",
+    "explanation": "**Anserine bursitis affects the bursa over the medial tibia just below the knee. Pain on stairs and on pressure about 5 cm below the medial joint line marks it.**\n\n**A. Glucocorticoid into the bursa.** Tenderness 5 cm below the joint line localizes the pain to the anserine bursa, which local glucocorticoid injection can treat.\n**B. Glucocorticoid into the joint.** Her joint line is not tender and the knee has no effusion, so the pain does not come from the joint.\n**C. Referral for knee replacement.** Periarticular pain must be differentiated from pain within the joint before treating the joint.\n**D. Knee magnetic resonance.** Bursitis is typically diagnosed by history and examination.\n\nTrap: Glucocorticoid into the joint targets her osteoarthritis, but the tender point lies 5 cm below the joint line.\n\nReference · Harrison 22e, Ch. 387, p. 2973.",
+    "ref": "Harrison 22e, Ch. 387, p. 2973",
+    "images": [],
+    "topic": 77,
+    "law": false,
+    "chapter": "ima-harrison-22e-ch387",
+    "chapterTitle": "Harrison 22e ch. 387 – Periarticular Disorders of the Extremities",
+    "sourceType": "Hazzard practice",
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Glucocorticoid into the bursa.** Tenderness 5 cm below the joint line localizes the pain to the anserine bursa, which local glucocorticoid injection can treat."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Glucocorticoid into the joint.** Her joint line is not tender and the knee has no effusion, so the pain does not come from the joint."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Referral for knee replacement.** Periarticular pain must be differentiated from pain within the joint before treating the joint."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Knee magnetic resonance.** Bursitis is typically diagnosed by history and examination."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**Anserine bursitis affects the bursa over the medial tibia just below the knee. Pain on stairs and on pressure about 5 cm below the medial joint line marks it.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Glucocorticoid into the joint targets her osteoarthritis, but the tender point lies 5 cm below the joint line.\n\nReference · Harrison 22e, Ch. 387, p. 2973."
+      }
+    ],
+    "sourceChecked": {
+      "source": "Harrison 22e",
+      "locator": "Ch. 387, p. 2973",
+      "outcome": "VERIFIED"
+    }
+  },
+  {
+    "id": "mcq-6ee9713a83b15ebc8ea941a3",
+    "sourceIndex": 30163,
+    "kind": "practice",
+    "q": "A 72-year-old man fell on his outstretched right arm 1 week ago. He cannot hold the arm when it is lowered from 90° of abduction, and external rotation is weak. Radiographs show no fracture. He wants to keep gardening. What should be done next?",
+    "o": [
+      "Subacromial steroid injection",
+      "Physical therapy for 6 weeks",
+      "Repeat review in 3 months",
+      "Shoulder ultrasound imaging"
+    ],
+    "c": 3,
+    "accepted": [
+      3
+    ],
+    "t": "Harrison 22e",
+    "explanation": "**Failure to control shoulder adduction on the drop arm test and weak external rotation suggest a torn rotator cuff. The diagnosis is established by ultrasound or magnetic resonance imaging.**\n\n**A. Subacromial steroid injection.** Local injection relieves rotator cuff tendinitis, whereas his weakness after a fall suggests a tear.\n**B. Physical therapy for 6 weeks.** Acute moderate to severe tears with functional loss warrant surgical referral, so the tear must be defined first.\n**C. Repeat review in 3 months.** Delay is unsuitable for an acute tear with functional loss, which warrants prompt assessment for surgery.\n**D. Shoulder ultrasound imaging.** A fall with a positive drop arm test and weak external rotation suggests a tear, which ultrasound establishes.\n\nTrap: Subacromial steroid injection suits impingement, but weakness after a fall points to a tear that needs imaging.\n\nReference · Harrison 22e, Ch. 387, p. 2974.",
+    "ref": "Harrison 22e, Ch. 387, p. 2974",
+    "images": [],
+    "topic": 77,
+    "law": false,
+    "chapter": "ima-harrison-22e-ch387",
+    "chapterTitle": "Harrison 22e ch. 387 – Periarticular Disorders of the Extremities",
+    "sourceType": "Hazzard practice",
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Subacromial steroid injection.** Local injection relieves rotator cuff tendinitis, whereas his weakness after a fall suggests a tear."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Physical therapy for 6 weeks.** Acute moderate to severe tears with functional loss warrant surgical referral, so the tear must be defined first."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Repeat review in 3 months.** Delay is unsuitable for an acute tear with functional loss, which warrants prompt assessment for surgery."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Shoulder ultrasound imaging.** A fall with a positive drop arm test and weak external rotation suggests a tear, which ultrasound establishes."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**Failure to control shoulder adduction on the drop arm test and weak external rotation suggest a torn rotator cuff. The diagnosis is established by ultrasound or magnetic resonance imaging.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Subacromial steroid injection suits impingement, but weakness after a fall points to a tear that needs imaging.\n\nReference · Harrison 22e, Ch. 387, p. 2974."
+      }
+    ],
+    "sourceChecked": {
+      "source": "Harrison 22e",
+      "locator": "Ch. 387, p. 2974",
+      "outcome": "VERIFIED"
+    }
+  },
+  {
+    "id": "mcq-0a289a9969564ba4d651fead",
+    "sourceIndex": 30164,
+    "kind": "practice",
+    "q": "A 68-year-old woman has had 3 days of sudden severe right shoulder pain without injury. A radiograph shows a calcium deposit in the supraspinatus tendon. She has not yet had any treatment. What is the first treatment?",
+    "o": [
+      "Needle aspiration and lavage",
+      "Surgical removal of the deposit",
+      "Physical therapy and naproxen",
+      "Shoulder magnetic resonance"
+    ],
+    "c": 2,
+    "accepted": [
+      2
+    ],
+    "t": "Harrison 22e",
+    "explanation": "**Most cases of calcific tendinitis are self-limited and respond to physical therapy and anti-inflammatory drugs. Needle aspiration and lavage, shock wave therapy or surgery is used for refractory pain.**\n\n**A. Needle aspiration and lavage.** Ultrasound-guided aspiration and lavage is used for refractory pain, not as the first treatment.\n**B. Surgical removal of the deposit.** Surgery is used for refractory pain after conservative treatment has failed.\n**C. Physical therapy and naproxen.** Most cases are self-limited and respond to physical therapy and anti-inflammatory drugs, and she has had no treatment yet.\n**D. Shoulder magnetic resonance.** Calcific tendinitis is diagnosed by radiograph or ultrasound, and her radiograph already shows the deposit.\n\nTrap: Needle aspiration and lavage removes the deposit, but it is kept for pain that does not respond to conservative care.\n\nReference · Harrison 22e, Ch. 387, p. 2974.",
+    "ref": "Harrison 22e, Ch. 387, p. 2974",
+    "images": [],
+    "topic": 77,
+    "law": false,
+    "chapter": "ima-harrison-22e-ch387",
+    "chapterTitle": "Harrison 22e ch. 387 – Periarticular Disorders of the Extremities",
+    "sourceType": "Hazzard practice",
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Needle aspiration and lavage.** Ultrasound-guided aspiration and lavage is used for refractory pain, not as the first treatment."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Surgical removal of the deposit.** Surgery is used for refractory pain after conservative treatment has failed."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Physical therapy and naproxen.** Most cases are self-limited and respond to physical therapy and anti-inflammatory drugs, and she has had no treatment yet."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Shoulder magnetic resonance.** Calcific tendinitis is diagnosed by radiograph or ultrasound, and her radiograph already shows the deposit."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**Most cases of calcific tendinitis are self-limited and respond to physical therapy and anti-inflammatory drugs. Needle aspiration and lavage, shock wave therapy or surgery is used for refractory pain.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Needle aspiration and lavage removes the deposit, but it is kept for pain that does not respond to conservative care.\n\nReference · Harrison 22e, Ch. 387, p. 2974."
+      }
+    ],
+    "sourceChecked": {
+      "source": "Harrison 22e",
+      "locator": "Ch. 387, p. 2974",
+      "outcome": "VERIFIED"
+    }
   }
 ]
