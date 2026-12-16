@@ -485847,19 +485847,19 @@
     "id": "mcq-c392804440731a05716003b5",
     "sourceIndex": 7012,
     "kind": "practice",
-    "q": "A 70-year-old woman with diabetes is assessed on the neurology ward after new difficulty handling fasteners. With eyes closed she correctly identifies 1 of 5 objects in the left hand and 5 of 5 in the right. Pinprick and touch are profoundly impaired in the left fingers, and the hands are equally strong. How should these findings guide localization of the object recognition problem?",
+    "q": "A 70-year-old woman with diabetes struggles with buttons. With eyes closed she identifies 1 of 5 objects in the left hand and 5 of 5 in the right. Touch and pinprick are profoundly reduced in the left fingers, and grip is equal. How should the object recognition result be read?",
     "o": [
       "Right parietal deficit from asymmetric performance",
-      "Insufficient sensory input for interpretation",
       "Preserved cortical function if both hands suffice",
+      "Insufficient sensory input for interpretation",
       "Parietal deficit if palm tracing also fails"
     ],
-    "c": 1,
+    "c": 2,
     "accepted": [
-      1
+      2
     ],
     "t": "Hazzard",
-    "explanation": "**Severe primary sensory loss makes stereognosis uninterpretable even when the deficit appears strikingly asymmetric.**\n\n**A. Right parietal deficit from asymmetric performance.** Isolated impaired stereognosis supports a contralateral parietal lesion. Prominent loss of touch prevents that inference in this examination.\n**B. Insufficient sensory input for interpretation.** Cortical recognition depends on primary sensation, which is substantially impaired on the poorly performing side.\n**C. Preserved cortical function if both hands suffice.** Each limb must be tested independently to preserve the lateralizing information sought from the examination.\n**D. Parietal deficit if palm tracing also fails.** Graphesthesia is another cortical sensory task. It shares the same limitation when elementary sensation is markedly impaired.\n\nTrap: Palm tracing changes the stimulus but still requires adequate sensation in the affected hand.\n\nReference · Hazzard 8e, Ch. 9, pp. 147, 148.",
+    "explanation": "**Severe primary sensory loss makes stereognosis uninterpretable even when the deficit appears strikingly asymmetric.**\n\n**A. Right parietal deficit from asymmetric performance.** Isolated impaired stereognosis supports a contralateral parietal lesion. Prominent loss of touch prevents that inference in this examination.\n**B. Preserved cortical function if both hands suffice.** Each limb must be tested independently to preserve the lateralizing information sought from the examination.\n**C. Insufficient sensory input for interpretation.** Cortical recognition depends on primary sensation, which is substantially impaired on the poorly performing side.\n**D. Parietal deficit if palm tracing also fails.** Graphesthesia is another cortical sensory task. It shares the same limitation when elementary sensation is markedly impaired.\n\nTrap: Palm tracing changes the stimulus but still requires adequate sensation in the affected hand.\n\nReference · Hazzard 8e, Ch. 9, pp. 147, 148.",
     "ref": "Hazzard 8e, Ch. 9, pp. 147, 148",
     "images": [],
     "topic": 78,
@@ -485868,9 +485868,12 @@
     "chapterTitle": "Mental Status and Neurologic Examination",
     "sourceType": "Hazzard practice",
     "sourceChecked": {
+      "release": "practice-laneC-3",
+      "route": "practice-laneC",
       "source": "Hazzard 8e",
       "locator": "Ch. 9, pp. 147, 148",
-      "outcome": "VERIFIED"
+      "outcome": "VERIFIED",
+      "changedAt": "2026-12-16T06:41:16+00:00"
     },
     "optionRationales": [
       [
@@ -485884,14 +485887,14 @@
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Insufficient sensory input for interpretation.** Cortical recognition depends on primary sensation, which is substantially impaired on the poorly performing side."
+          "body": ". Preserved cortical function if both hands suffice.** Each limb must be tested independently to preserve the lateralizing information sought from the examination."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Preserved cortical function if both hands suffice.** Each limb must be tested independently to preserve the lateralizing information sought from the examination."
+          "body": ". Insufficient sensory input for interpretation.** Cortical recognition depends on primary sensation, which is substantially impaired on the poorly performing side."
         }
       ],
       [
@@ -485929,7 +485932,8 @@
       {
         "text": "\nTrap: Palm tracing changes the stimulus but still requires adequate sensation in the affected hand.\n\nReference · Hazzard 8e, Ch. 9, pp. 147, 148."
       }
-    ]
+    ],
+    "content_changed": true
   },
   {
     "id": "mcq-79c4f647ea3389912d89996d",
@@ -486023,19 +486027,19 @@
     "id": "mcq-e86d5e8ed80323a6edb5e6c6",
     "sourceIndex": 7014,
     "kind": "practice",
-    "q": "A 78-year-old man at a geriatric clinic has taken progressively longer to dress over 9 months. His left arm swings less on walking. Strength is full, reflexes are symmetric and the resistance felt at the left wrist is difficult to reproduce when he watches. Which examination maneuver best distinguishes subtle rigidity from slowness or weakness in this setting?",
+    "q": "A 78-year-old man has taken longer to dress over 9 months, and his left arm swings less. Strength is full and reflexes symmetric, but resistance at the left wrist is hard to reproduce when he watches. Which maneuver best brings out rigidity?",
     "o": [
-      "Rotate the left wrist while he circles the right hand",
       "Compare thumb abduction against resistance bilaterally",
+      "Rotate the left wrist while he circles the right hand",
       "Time alternating movements of the wrist and forearm",
       "Observe both wrists while he holds his arms outstretched"
     ],
-    "c": 0,
+    "c": 1,
     "accepted": [
-      0
+      1
     ],
     "t": "Hazzard",
-    "explanation": "**Have him make circles with his right hand during passive examination of the left wrist. Contralateral activity helps bring out cogwheel rigidity.**\n\n**A. Rotate the left wrist while he circles the right hand.** Using the opposite hand to distract him improves assessment of passive resistance on the symptomatic side.\n**B. Compare thumb abduction against resistance bilaterally.** This can reveal focal weakness missed by grip testing, but he has preserved power and the uncertainty concerns passive resistance.\n**C. Time alternating movements of the wrist and forearm.** Rapid alternating movements test coordination, which cannot establish whether passive resistance is increased.\n**D. Observe both wrists while he holds his arms outstretched.** Sustained posture can reveal an action tremor but provides no direct assessment of rigidity at the wrist.\n\nTrap: Alternating forearm movements can reveal a coordination deficit, but they test active coordination instead of passive resistance.\n\nReference · Hazzard 8e, Ch. 9, pp. 146, 147.",
+    "explanation": "**Have him make circles with his right hand during passive examination of the left wrist. Contralateral activity helps bring out cogwheel rigidity.**\n\n**A. Compare thumb abduction against resistance bilaterally.** This can reveal focal weakness missed by grip testing, but he has preserved power and the uncertainty concerns passive resistance.\n**B. Rotate the left wrist while he circles the right hand.** Using the opposite hand to distract him improves assessment of passive resistance on the symptomatic side.\n**C. Time alternating movements of the wrist and forearm.** Rapid alternating movements test coordination, which cannot establish whether passive resistance is increased.\n**D. Observe both wrists while he holds his arms outstretched.** Sustained posture can reveal an action tremor but provides no direct assessment of rigidity at the wrist.\n\nTrap: Alternating forearm movements can reveal a coordination deficit, but they test active coordination instead of passive resistance.\n\nReference · Hazzard 8e, Ch. 9, pp. 146, 147.",
     "ref": "Hazzard 8e, Ch. 9, pp. 146, 147",
     "images": [],
     "topic": 78,
@@ -486044,23 +486048,26 @@
     "chapterTitle": "Mental Status and Neurologic Examination",
     "sourceType": "Hazzard practice",
     "sourceChecked": {
+      "release": "practice-laneC-3",
+      "route": "practice-laneC",
       "source": "Hazzard 8e",
       "locator": "Ch. 9, pp. 146, 147",
-      "outcome": "VERIFIED"
+      "outcome": "VERIFIED",
+      "changedAt": "2026-12-16T06:41:16+00:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Rotate the left wrist while he circles the right hand.** Using the opposite hand to distract him improves assessment of passive resistance on the symptomatic side."
+          "body": ". Compare thumb abduction against resistance bilaterally.** This can reveal focal weakness missed by grip testing, but he has preserved power and the uncertainty concerns passive resistance."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Compare thumb abduction against resistance bilaterally.** This can reveal focal weakness missed by grip testing, but he has preserved power and the uncertainty concerns passive resistance."
+          "body": ". Rotate the left wrist while he circles the right hand.** Using the opposite hand to distract him improves assessment of passive resistance on the symptomatic side."
         }
       ],
       [
@@ -486105,7 +486112,8 @@
       {
         "text": "\nTrap: Alternating forearm movements can reveal a coordination deficit, but they test active coordination instead of passive resistance.\n\nReference · Hazzard 8e, Ch. 9, pp. 146, 147."
       }
-    ]
+    ],
+    "content_changed": true
   },
   {
     "id": "mcq-e4c58541f823384b6cf465b6",
@@ -575672,6 +575680,1678 @@
     "sourceChecked": {
       "source": "Hazzard 8e",
       "locator": "ch. 97, pp. 1531–1532",
+      "outcome": "VERIFIED"
+    }
+  },
+  {
+    "id": "mcq-b5f6d4498f34492ead1b6fcb",
+    "sourceIndex": 30050,
+    "kind": "practice",
+    "q": "An 80-year-old man woke with a drooping right mouth and drooling. He wrinkles both sides of his forehead and closes both eyes tightly. His right hand grip is slightly weak. What is the next step?",
+    "o": [
+      "Oral prednisone for Bell palsy",
+      "Urgent brain imaging for a stroke",
+      "Reassure him that it is age related",
+      "Valacyclovir for herpes zoster"
+    ],
+    "c": 1,
+    "accepted": [
+      1
+    ],
+    "t": "Hazzard",
+    "explanation": "**Forehead and eyelid sparing points to a central facial lesion. Peripheral palsies such as Bell palsy prevent eye closure and forehead wrinkling.**\n\n**A. Oral prednisone for Bell palsy.** Bell palsy is a peripheral lesion in which the patient cannot close the eye or wrinkle the forehead, unlike him.\n**B. Urgent brain imaging for a stroke.** Lower facial weakness with a spared forehead and eyelid, plus hand weakness, suggests a central lesion such as stroke.\n**C. Reassure him that it is age related.** Focal weakness should alert the clinician to a neuropathologic disorder rather than aging.\n**D. Valacyclovir for herpes zoster.** Herpes zoster causes a peripheral facial palsy, the Ramsay Hunt syndrome, which would also stop eye closure.\n\nTrap: Oral prednisone for Bell palsy is the reflex choice for facial droop, but forehead sparing marks a central lesion.\n\nReference · Hazzard 8e, ch. 9, pp. 143–144, 146 and 149.",
+    "ref": "Hazzard 8e, ch. 9, pp. 143–144, 146 and 149",
+    "images": [],
+    "topic": 78,
+    "law": false,
+    "chapter": "9",
+    "chapterTitle": "Mental Status and Neurologic Examination",
+    "sourceType": "Hazzard practice",
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Oral prednisone for Bell palsy.** Bell palsy is a peripheral lesion in which the patient cannot close the eye or wrinkle the forehead, unlike him."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Urgent brain imaging for a stroke.** Lower facial weakness with a spared forehead and eyelid, plus hand weakness, suggests a central lesion such as stroke."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Reassure him that it is age related.** Focal weakness should alert the clinician to a neuropathologic disorder rather than aging."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Valacyclovir for herpes zoster.** Herpes zoster causes a peripheral facial palsy, the Ramsay Hunt syndrome, which would also stop eye closure."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**Forehead and eyelid sparing points to a central facial lesion. Peripheral palsies such as Bell palsy prevent eye closure and forehead wrinkling.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Oral prednisone for Bell palsy is the reflex choice for facial droop, but forehead sparing marks a central lesion.\n\nReference · Hazzard 8e, ch. 9, pp. 143–144, 146 and 149."
+      }
+    ],
+    "sourceChecked": {
+      "source": "Hazzard 8e",
+      "locator": "ch. 9, pp. 143–144, 146 and 149",
+      "outcome": "VERIFIED"
+    }
+  },
+  {
+    "id": "mcq-1f671ed621d2dad16c2b9289",
+    "sourceIndex": 30051,
+    "kind": "practice",
+    "q": "A 77-year-old woman has 2 days of right ear pain and now cannot close her right eye or wrinkle the right forehead. Vesicles are seen in the right ear canal, and she reports dizziness and reduced hearing on that side. Which diagnosis fits?",
+    "o": [
+      "Herpes zoster of the facial nerve",
+      "Brain stem lacunar infarction",
+      "Idiopathic Bell palsy alone",
+      "An acoustic schwannoma at the angle"
+    ],
+    "c": 0,
+    "accepted": [
+      0
+    ],
+    "t": "Hazzard",
+    "explanation": "**Peripheral facial palsy after 2 days of ear pain, with vesicles in the ear canal and eighth nerve symptoms, indicates herpes zoster, the Ramsay Hunt syndrome.**\n\n**A. Herpes zoster of the facial nerve.** Vesicles in the auditory canal with facial and eighth nerve involvement fit herpes zoster.\n**B. Brain stem lacunar infarction.** A brain stem infarct is a rare cause of facial palsy and would not produce vesicles in the ear canal.\n**C. Idiopathic Bell palsy alone.** Bell palsy is often idiopathic, but vesicles in the ear canal identify a specific viral cause.\n**D. An acoustic schwannoma at the angle.** A cerebellopontine angle tumor causes sensorineural loss with ataxia and other cranial nerve signs, not ear vesicles.\n\nTrap: Idiopathic Bell palsy alone explains the facial weakness, but the ear vesicles point to herpes zoster.\n\nReference · Hazzard 8e, ch. 9, pp. 144–145, Tables 9-8 and 9-10.",
+    "ref": "Hazzard 8e, ch. 9, pp. 144–145, Tables 9-8 and 9-10",
+    "images": [],
+    "topic": 78,
+    "law": false,
+    "chapter": "9",
+    "chapterTitle": "Mental Status and Neurologic Examination",
+    "sourceType": "Hazzard practice",
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Herpes zoster of the facial nerve.** Vesicles in the auditory canal with facial and eighth nerve involvement fit herpes zoster."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Brain stem lacunar infarction.** A brain stem infarct is a rare cause of facial palsy and would not produce vesicles in the ear canal."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Idiopathic Bell palsy alone.** Bell palsy is often idiopathic, but vesicles in the ear canal identify a specific viral cause."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". An acoustic schwannoma at the angle.** A cerebellopontine angle tumor causes sensorineural loss with ataxia and other cranial nerve signs, not ear vesicles."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**Peripheral facial palsy after 2 days of ear pain, with vesicles in the ear canal and eighth nerve symptoms, indicates herpes zoster, the Ramsay Hunt syndrome.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Idiopathic Bell palsy alone explains the facial weakness, but the ear vesicles point to herpes zoster.\n\nReference · Hazzard 8e, ch. 9, pp. 144–145, Tables 9-8 and 9-10."
+      }
+    ],
+    "sourceChecked": {
+      "source": "Hazzard 8e",
+      "locator": "ch. 9, pp. 144–145, Tables 9-8 and 9-10",
+      "outcome": "VERIFIED"
+    }
+  },
+  {
+    "id": "mcq-be6093638e033fc82bb1afc0",
+    "sourceIndex": 30052,
+    "kind": "practice",
+    "q": "A 76-year-old man has right arm weakness after a stroke. Seated, he cannot lift the forearm against gravity, but with the arm resting sideways on a table he flexes the elbow through its full range. How is his elbow flexion graded?",
+    "o": [
+      "Grade 1 of 5",
+      "Grade 3 of 5",
+      "Grade 4 of 5",
+      "Grade 2 of 5"
+    ],
+    "c": 3,
+    "accepted": [
+      3
+    ],
+    "t": "Hazzard",
+    "explanation": "**Muscle strength is graded 2 when the limb moves with gravity eliminated and 3 when it moves against gravity.**\n\n**A. Grade 1 of 5.** Grade 1 is a visible contraction without limb movement, whereas he moves the elbow through its full range.\n**B. Grade 3 of 5.** Grade 3 requires movement against gravity, which he cannot achieve when seated.\n**C. Grade 4 of 5.** Grade 4 needs movement against partial resistance, beyond even lifting against gravity.\n**D. Grade 2 of 5.** Full movement with the arm supported on the table means gravity is eliminated, which is grade 2.\n\nTrap: Grade 3 of 5 is tempting because the elbow moves fully, but that movement occurred with gravity eliminated.\n\nReference · Hazzard 8e, ch. 9, p. 146.",
+    "ref": "Hazzard 8e, ch. 9, p. 146",
+    "images": [],
+    "topic": 78,
+    "law": false,
+    "chapter": "9",
+    "chapterTitle": "Mental Status and Neurologic Examination",
+    "sourceType": "Hazzard practice",
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Grade 1 of 5.** Grade 1 is a visible contraction without limb movement, whereas he moves the elbow through its full range."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Grade 3 of 5.** Grade 3 requires movement against gravity, which he cannot achieve when seated."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Grade 4 of 5.** Grade 4 needs movement against partial resistance, beyond even lifting against gravity."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Grade 2 of 5.** Full movement with the arm supported on the table means gravity is eliminated, which is grade 2."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**Muscle strength is graded 2 when the limb moves with gravity eliminated and 3 when it moves against gravity.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Grade 3 of 5 is tempting because the elbow moves fully, but that movement occurred with gravity eliminated.\n\nReference · Hazzard 8e, ch. 9, p. 146."
+      }
+    ],
+    "sourceChecked": {
+      "source": "Hazzard 8e",
+      "locator": "ch. 9, p. 146",
+      "outcome": "VERIFIED"
+    }
+  },
+  {
+    "id": "mcq-838d1bf742812ac873400164",
+    "sourceIndex": 30053,
+    "kind": "practice",
+    "q": "A 70-year-old woman reports a weak right leg after a stressful week. She cannot lift it from the couch, yet when she flexes her left hip against resistance, her right hip extends firmly into the examiner's hand. Reflexes and tone are normal. Which conclusion fits?",
+    "o": [
+      "Compression of a right lumbar nerve root",
+      "Early left hemisphere stroke",
+      "Functional weakness of the right leg",
+      "Proximal right leg myopathy"
+    ],
+    "c": 2,
+    "accepted": [
+      2
+    ],
+    "t": "Hazzard",
+    "explanation": "**In the Hoover test, weak voluntary hip extension with normal involuntary extension during contralateral hip flexion points to functional weakness.**\n\n**A. Compression of a right lumbar nerve root.** Nerve root disorders reduce the stretch reflexes, whereas hers are normal.\n**B. Early left hemisphere stroke.** A pyramidal lesion would bring lateralized hyperactive reflexes and spasticity, not normal tone with preserved involuntary power.\n**C. Functional weakness of the right leg.** Her right hip extends strongly when she flexes the left hip against resistance, the discrepancy of a positive Hoover sign.\n**D. Proximal right leg myopathy.** Primary muscle disease causes proximal weakness that would also weaken involuntary hip extension.\n\nTrap: Early left hemisphere stroke must be considered with sudden leg weakness, but normal tone and reflexes and a positive Hoover sign point elsewhere.\n\nReference · Hazzard 8e, ch. 9, pp. 146–147.",
+    "ref": "Hazzard 8e, ch. 9, pp. 146–147",
+    "images": [],
+    "topic": 78,
+    "law": false,
+    "chapter": "9",
+    "chapterTitle": "Mental Status and Neurologic Examination",
+    "sourceType": "Hazzard practice",
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Compression of a right lumbar nerve root.** Nerve root disorders reduce the stretch reflexes, whereas hers are normal."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Early left hemisphere stroke.** A pyramidal lesion would bring lateralized hyperactive reflexes and spasticity, not normal tone with preserved involuntary power."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Functional weakness of the right leg.** Her right hip extends strongly when she flexes the left hip against resistance, the discrepancy of a positive Hoover sign."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Proximal right leg myopathy.** Primary muscle disease causes proximal weakness that would also weaken involuntary hip extension."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**In the Hoover test, weak voluntary hip extension with normal involuntary extension during contralateral hip flexion points to functional weakness.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Early left hemisphere stroke must be considered with sudden leg weakness, but normal tone and reflexes and a positive Hoover sign point elsewhere.\n\nReference · Hazzard 8e, ch. 9, pp. 146–147."
+      }
+    ],
+    "sourceChecked": {
+      "source": "Hazzard 8e",
+      "locator": "ch. 9, pp. 146–147",
+      "outcome": "VERIFIED"
+    }
+  },
+  {
+    "id": "mcq-658be1839003f4c09b57fb15",
+    "sourceIndex": 30054,
+    "kind": "practice",
+    "q": "An 86-year-old woman has a routine examination before cataract surgery. Ankle reflexes are absent on both sides, knee reflexes are present and symmetric, and vibration is mildly reduced at the toes. She walks independently. Which statement about these findings is supported?",
+    "o": [
+      "They are consistent with normal aging",
+      "They indicate an upper motor neuron lesion",
+      "Her knee reflexes should also be absent",
+      "They require nerve conduction studies"
+    ],
+    "c": 0,
+    "accepted": [
+      0
+    ],
+    "t": "Hazzard",
+    "explanation": "**Ankle reflexes may be absent in normal aging, but knee reflexes persist. Subtle loss of vibration sense may also occur with age.**\n\n**A. They are consistent with normal aging.** Absent ankle jerks with preserved knee jerks and mild distal vibration loss fit expected aging changes.\n**B. They indicate an upper motor neuron lesion.** Upper motor neuron lesions increase reflexes, the opposite of her finding.\n**C. Her knee reflexes should also be absent.** Knee reflexes persist in normal aging even when the ankle reflexes are lost.\n**D. They require nerve conduction studies.** Subtle deficits such as these can be anticipated with age, whereas marked sensory loss would justify further testing.\n\nTrap: They require nerve conduction studies sounds thorough, but absent ankle reflexes with preserved knee reflexes are expected in normal aging.\n\nReference · Hazzard 8e, ch. 9, pp. 147 and 149.",
+    "ref": "Hazzard 8e, ch. 9, pp. 147 and 149",
+    "images": [],
+    "topic": 78,
+    "law": false,
+    "chapter": "9",
+    "chapterTitle": "Mental Status and Neurologic Examination",
+    "sourceType": "Hazzard practice",
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". They are consistent with normal aging.** Absent ankle jerks with preserved knee jerks and mild distal vibration loss fit expected aging changes."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". They indicate an upper motor neuron lesion.** Upper motor neuron lesions increase reflexes, the opposite of her finding."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Her knee reflexes should also be absent.** Knee reflexes persist in normal aging even when the ankle reflexes are lost."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". They require nerve conduction studies.** Subtle deficits such as these can be anticipated with age, whereas marked sensory loss would justify further testing."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**Ankle reflexes may be absent in normal aging, but knee reflexes persist. Subtle loss of vibration sense may also occur with age.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: They require nerve conduction studies sounds thorough, but absent ankle reflexes with preserved knee reflexes are expected in normal aging.\n\nReference · Hazzard 8e, ch. 9, pp. 147 and 149."
+      }
+    ],
+    "sourceChecked": {
+      "source": "Hazzard 8e",
+      "locator": "ch. 9, pp. 147 and 149",
+      "outcome": "VERIFIED"
+    }
+  },
+  {
+    "id": "mcq-90189a593ed667705eac0a1d",
+    "sourceIndex": 30055,
+    "kind": "practice",
+    "q": "A 74-year-old man with new left arm clumsiness has a palmomental response on stroking the left thenar eminence that persists with every repeated stroke. Stroking the right palm produces no response. How should this sign be interpreted?",
+    "o": [
+      "Normal for age, a frequent finding",
+      "Pathological if a Babinski sign coexists",
+      "Significant when a grasp reflex coexists",
+      "Abnormal, being one-sided and lasting"
+    ],
+    "c": 3,
+    "accepted": [
+      3
+    ],
+    "t": "Hazzard",
+    "explanation": "**The palmomental reflex can occur in normal older adults and is regarded as pathologic when unilateral or when it does not fatigue with repeated stimulation.**\n\n**A. Normal for age, a frequent finding.** The reflex can be seen in normal aging, but only when it is bilateral and fatigues.\n**B. Pathological if a Babinski sign coexists.** The Babinski sign marks upper motor neuron lesions, but the palmomental reflex is judged by its own laterality and fatigue.\n**C. Significant when a grasp reflex coexists.** The grasp reflex points to medial frontal disease, but the palmomental reflex does not need it to be abnormal.\n**D. Abnormal, being one-sided and lasting.** His response is unilateral and fails to fatigue, both features that mark the reflex as pathologic.\n\nTrap: A frequent finding in normal aging is tempting, but a normal palmomental response is bilateral and fatigues.\n\nReference · Hazzard 8e, ch. 9, p. 147.",
+    "ref": "Hazzard 8e, ch. 9, p. 147",
+    "images": [],
+    "topic": 78,
+    "law": false,
+    "chapter": "9",
+    "chapterTitle": "Mental Status and Neurologic Examination",
+    "sourceType": "Hazzard practice",
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Normal for age, a frequent finding.** The reflex can be seen in normal aging, but only when it is bilateral and fatigues."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Pathological if a Babinski sign coexists.** The Babinski sign marks upper motor neuron lesions, but the palmomental reflex is judged by its own laterality and fatigue."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Significant when a grasp reflex coexists.** The grasp reflex points to medial frontal disease, but the palmomental reflex does not need it to be abnormal."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Abnormal, being one-sided and lasting.** His response is unilateral and fails to fatigue, both features that mark the reflex as pathologic."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**The palmomental reflex can occur in normal older adults and is regarded as pathologic when unilateral or when it does not fatigue with repeated stimulation.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: A frequent finding in normal aging is tempting, but a normal palmomental response is bilateral and fatigues.\n\nReference · Hazzard 8e, ch. 9, p. 147."
+      }
+    ],
+    "sourceChecked": {
+      "source": "Hazzard 8e",
+      "locator": "ch. 9, p. 147",
+      "outcome": "VERIFIED"
+    }
+  },
+  {
+    "id": "mcq-697f53771064687e448aa41a",
+    "sourceIndex": 30056,
+    "kind": "practice",
+    "q": "A 78-year-old woman is examined after two falls. Tapping between her eyes produces blinking that continues after 10 taps. Her ankle reflexes are absent, upward gaze is mildly limited and her pupils are small and sluggish. Which finding points to a basal ganglia disorder?",
+    "o": [
+      "The response to glabellar taps",
+      "Absent ankle reflexes on both sides",
+      "Mildly limited upward gaze",
+      "Small, sluggishly reacting pupils"
+    ],
+    "c": 0,
+    "accepted": [
+      0
+    ],
+    "t": "Hazzard",
+    "explanation": "**Blinking that continues after 10 glabellar taps is seen in Parkinson disease and other basal ganglia disorders. Small sluggish pupils and the other findings here can occur in normal aging.**\n\n**A. The response to glabellar taps.** Healthy people suppress blinking after a few taps, so blinking that continues after 10 taps points to basal ganglia disease.\n**B. Absent ankle reflexes on both sides.** Ankle reflexes may be absent in normal aging while knee reflexes persist.\n**C. Mildly limited upward gaze.** Limitation of conjugate upward gaze is seen in normal older adults and does not localize disease.\n**D. Small, sluggishly reacting pupils.** Small, sluggishly reactive pupils develop with normal aging and do not point to basal ganglia disease.\n\nTrap: Absent ankle reflexes on both sides look abnormal, but they are common in normal aging.\n\nReference · Hazzard 8e, ch. 9, pp. 142 and 147.",
+    "ref": "Hazzard 8e, ch. 9, pp. 142 and 147",
+    "images": [],
+    "topic": 78,
+    "law": false,
+    "chapter": "9",
+    "chapterTitle": "Mental Status and Neurologic Examination",
+    "sourceType": "Hazzard practice",
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". The response to glabellar taps.** Healthy people suppress blinking after a few taps, so blinking that continues after 10 taps points to basal ganglia disease."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Absent ankle reflexes on both sides.** Ankle reflexes may be absent in normal aging while knee reflexes persist."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Mildly limited upward gaze.** Limitation of conjugate upward gaze is seen in normal older adults and does not localize disease."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Small, sluggishly reacting pupils.** Small, sluggishly reactive pupils develop with normal aging and do not point to basal ganglia disease."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**Blinking that continues after 10 glabellar taps is seen in Parkinson disease and other basal ganglia disorders. Small sluggish pupils and the other findings here can occur in normal aging.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Absent ankle reflexes on both sides look abnormal, but they are common in normal aging.\n\nReference · Hazzard 8e, ch. 9, pp. 142 and 147."
+      }
+    ],
+    "sourceChecked": {
+      "source": "Hazzard 8e",
+      "locator": "ch. 9, pp. 142 and 147",
+      "outcome": "VERIFIED"
+    }
+  },
+  {
+    "id": "mcq-5250ef21fa9703182cd2cd82",
+    "sourceIndex": 30057,
+    "kind": "practice",
+    "q": "A 79-year-old man has unsteadiness that is worse in the dark. He stands steadily with feet together and eyes open but sways and steps when he closes them. Toe position sense is lost. Which test should be sent first?",
+    "o": [
+      "Thyroid function tests",
+      "Serum cobalamin level",
+      "Creatine kinase level",
+      "Head computed tomography"
+    ],
+    "c": 1,
+    "accepted": [
+      1
+    ],
+    "t": "Hazzard",
+    "explanation": "**A positive Romberg sign with lost position sense indicates a proprioceptive, dorsal column deficit. Vitamin B12 deficiency is among its treatable causes.**\n\n**A. Thyroid function tests.** Hypothyroidism is listed among treatable causes of cognitive decline, not of isolated dorsal column loss.\n**B. Serum cobalamin level.** Cobalamin deficiency causes position sense loss and a positive Romberg sign, and it is treatable.\n**C. Creatine kinase level.** Creatine kinase looks for muscle disease, which weakens proximal muscles rather than position sense.\n**D. Head computed tomography.** His correction with eyes open points to a proprioceptive deficit rather than a cerebellar or cerebral one.\n\nTrap: Head computed tomography seems prudent for unsteadiness, but steadiness with eyes open points to proprioceptive loss.\n\nReference · Hazzard 8e, ch. 9, pp. 146–148.",
+    "ref": "Hazzard 8e, ch. 9, pp. 146–148",
+    "images": [],
+    "topic": 78,
+    "law": false,
+    "chapter": "9",
+    "chapterTitle": "Mental Status and Neurologic Examination",
+    "sourceType": "Hazzard practice",
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Thyroid function tests.** Hypothyroidism is listed among treatable causes of cognitive decline, not of isolated dorsal column loss."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Serum cobalamin level.** Cobalamin deficiency causes position sense loss and a positive Romberg sign, and it is treatable."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Creatine kinase level.** Creatine kinase looks for muscle disease, which weakens proximal muscles rather than position sense."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Head computed tomography.** His correction with eyes open points to a proprioceptive deficit rather than a cerebellar or cerebral one."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**A positive Romberg sign with lost position sense indicates a proprioceptive, dorsal column deficit. Vitamin B12 deficiency is among its treatable causes.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Head computed tomography seems prudent for unsteadiness, but steadiness with eyes open points to proprioceptive loss.\n\nReference · Hazzard 8e, ch. 9, pp. 146–148."
+      }
+    ],
+    "sourceChecked": {
+      "source": "Hazzard 8e",
+      "locator": "ch. 9, pp. 146–148",
+      "outcome": "VERIFIED"
+    }
+  },
+  {
+    "id": "mcq-ae8157ca1f5779538de2d87a",
+    "sourceIndex": 30058,
+    "kind": "practice",
+    "q": "A 75-year-old retired teacher has an 8-year tremor of both hands that spills her tea and eases after a glass of wine. It is absent at rest and present with arms outstretched. Her gait and facial expression are normal. Which diagnosis fits?",
+    "o": [
+      "Essential postural tremor",
+      "Parkinsonian rest tremor",
+      "Cerebellar intention tremor",
+      "Drug-induced action tremor"
+    ],
+    "c": 0,
+    "accepted": [
+      0
+    ],
+    "t": "Hazzard",
+    "explanation": "**An 8-year postural and action tremor that improves with a small amount of alcohol suggests essential tremor, whereas parkinsonian tremor occurs at rest.**\n\n**A. Essential postural tremor.** Her long-standing bilateral postural tremor improves after a small amount of alcohol, typical of essential tremor.\n**B. Parkinsonian rest tremor.** Parkinsonian tremor is a slow pill-rolling tremor at rest, whereas hers is absent at rest.\n**C. Cerebellar intention tremor.** Cerebellar tremor is coarse and worsens in the terminal third of a movement toward a target.\n**D. Drug-induced action tremor.** Drugs can cause action tremor, but an 8-year course with alcohol response fits essential tremor better.\n\nTrap: Drug-induced action tremor is worth excluding, but an 8-year course with alcohol response points to essential tremor.\n\nReference · Hazzard 8e, ch. 9, pp. 137 and 146–147, Table 9-3.",
+    "ref": "Hazzard 8e, ch. 9, pp. 137 and 146–147, Table 9-3",
+    "images": [],
+    "topic": 78,
+    "law": false,
+    "chapter": "9",
+    "chapterTitle": "Mental Status and Neurologic Examination",
+    "sourceType": "Hazzard practice",
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Essential postural tremor.** Her long-standing bilateral postural tremor improves after a small amount of alcohol, typical of essential tremor."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Parkinsonian rest tremor.** Parkinsonian tremor is a slow pill-rolling tremor at rest, whereas hers is absent at rest."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Cerebellar intention tremor.** Cerebellar tremor is coarse and worsens in the terminal third of a movement toward a target."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Drug-induced action tremor.** Drugs can cause action tremor, but an 8-year course with alcohol response fits essential tremor better."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**An 8-year postural and action tremor that improves with a small amount of alcohol suggests essential tremor, whereas parkinsonian tremor occurs at rest.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Drug-induced action tremor is worth excluding, but an 8-year course with alcohol response points to essential tremor.\n\nReference · Hazzard 8e, ch. 9, pp. 137 and 146–147, Table 9-3."
+      }
+    ],
+    "sourceChecked": {
+      "source": "Hazzard 8e",
+      "locator": "ch. 9, pp. 137 and 146–147, Table 9-3",
+      "outcome": "VERIFIED"
+    }
+  },
+  {
+    "id": "mcq-ebc121a677a9b0662abbb08f",
+    "sourceIndex": 30059,
+    "kind": "practice",
+    "q": "A 76-year-old man is examined after a fall. When pulled firmly backward at the shoulders, he takes 4 steps backward before the examiner catches him. Arm swing is reduced on the right. Which interpretation fits the pull test?",
+    "o": [
+      "Normal response for his age",
+      "Sign of cerebellar ataxia",
+      "Impaired postural stability",
+      "Sign of proximal muscle weakness"
+    ],
+    "c": 2,
+    "accepted": [
+      2
+    ],
+    "t": "Hazzard",
+    "explanation": "**On the pull test, one or two steps of retropulsion are normal, so 4 steps indicate impaired postural stability.**\n\n**A. Normal response for his age.** Older adults may take one or two steps before recovering, not 4.\n**B. Sign of cerebellar ataxia.** Cerebellar ataxia produces a wide-based gait with dysmetria, not isolated retropulsion with reduced arm swing.\n**C. Impaired postural stability.** Four steps backward exceeds the normal one or two, showing a defective righting response.\n**D. Sign of proximal muscle weakness.** Proximal weakness causes difficulty rising from a chair with arm use, not excessive retropulsion.\n\nTrap: Normal response for his age reflects the leeway given to older adults, but that leeway is one or two steps.\n\nReference · Hazzard 8e, ch. 9, pp. 147–148.",
+    "ref": "Hazzard 8e, ch. 9, pp. 147–148",
+    "images": [],
+    "topic": 78,
+    "law": false,
+    "chapter": "9",
+    "chapterTitle": "Mental Status and Neurologic Examination",
+    "sourceType": "Hazzard practice",
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Normal response for his age.** Older adults may take one or two steps before recovering, not 4."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Sign of cerebellar ataxia.** Cerebellar ataxia produces a wide-based gait with dysmetria, not isolated retropulsion with reduced arm swing."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Impaired postural stability.** Four steps backward exceeds the normal one or two, showing a defective righting response."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Sign of proximal muscle weakness.** Proximal weakness causes difficulty rising from a chair with arm use, not excessive retropulsion."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**On the pull test, one or two steps of retropulsion are normal, so 4 steps indicate impaired postural stability.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Normal response for his age reflects the leeway given to older adults, but that leeway is one or two steps.\n\nReference · Hazzard 8e, ch. 9, pp. 147–148."
+      }
+    ],
+    "sourceChecked": {
+      "source": "Hazzard 8e",
+      "locator": "ch. 9, pp. 147–148",
+      "outcome": "VERIFIED"
+    }
+  },
+  {
+    "id": "mcq-59d0e70be4f74886dc33c5aa",
+    "sourceIndex": 30060,
+    "kind": "practice",
+    "q": "A 78-year-old woman reports muffled hearing in the right ear for 2 weeks. With a 512-Hz tuning fork, the Weber test lateralizes to the right, and on the right bone conduction outlasts air conduction. What does this pattern indicate?",
+    "o": [
+      "Middle ear loss on the right side",
+      "Sensorineural loss in the right ear",
+      "Sensorineural loss in the left ear",
+      "Presbycusis from normal aging"
+    ],
+    "c": 0,
+    "accepted": [
+      0
+    ],
+    "t": "Hazzard",
+    "explanation": "**With a 512-Hz fork, in conductive deafness the Weber test lateralizes to the affected ear and bone conduction exceeds air conduction there.**\n\n**A. Middle ear loss on the right side.** Lateralization to the right with bone conduction outlasting air conduction on that side places a conductive loss in the right ear.\n**B. Sensorineural loss in the right ear.** With right sensorineural loss, Weber would lateralize to the normal left ear, and air conduction would still exceed bone conduction.\n**C. Sensorineural loss in the left ear.** A left sensorineural loss also sends Weber to the right, but air conduction on the right would then remain better than bone.\n**D. Presbycusis from normal aging.** Age-related hearing loss mainly affects high-pitched sounds and does not make bone conduction exceed air conduction.\n\nTrap: Sensorineural loss in the left ear also sends the Weber test to the right, but it would leave right air conduction better than bone.\n\nReference · Hazzard 8e, ch. 9, p. 144.",
+    "ref": "Hazzard 8e, ch. 9, p. 144",
+    "images": [],
+    "topic": 78,
+    "law": false,
+    "chapter": "9",
+    "chapterTitle": "Mental Status and Neurologic Examination",
+    "sourceType": "Hazzard practice",
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Middle ear loss on the right side.** Lateralization to the right with bone conduction outlasting air conduction on that side places a conductive loss in the right ear."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Sensorineural loss in the right ear.** With right sensorineural loss, Weber would lateralize to the normal left ear, and air conduction would still exceed bone conduction."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Sensorineural loss in the left ear.** A left sensorineural loss also sends Weber to the right, but air conduction on the right would then remain better than bone."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Presbycusis from normal aging.** Age-related hearing loss mainly affects high-pitched sounds and does not make bone conduction exceed air conduction."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**With a 512-Hz fork, in conductive deafness the Weber test lateralizes to the affected ear and bone conduction exceeds air conduction there.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Sensorineural loss in the left ear also sends the Weber test to the right, but it would leave right air conduction better than bone.\n\nReference · Hazzard 8e, ch. 9, p. 144."
+      }
+    ],
+    "sourceChecked": {
+      "source": "Hazzard 8e",
+      "locator": "ch. 9, p. 144",
+      "outcome": "VERIFIED"
+    }
+  },
+  {
+    "id": "mcq-63cabae188fc92a9e479ee33",
+    "sourceIndex": 30061,
+    "kind": "practice",
+    "q": "An 81-year-old woman has a sudden severe headache and a drooping left eyelid. The left pupil is 5 mm and unreactive, the right 3 mm and brisk, and the left eye rests down and out. Which cause must be excluded urgently?",
+    "o": [
+      "Physiological anisocoria of old age",
+      "Compression of the left third nerve",
+      "Left-sided Horner syndrome",
+      "Ocular myasthenia gravis"
+    ],
+    "c": 1,
+    "accepted": [
+      1
+    ],
+    "t": "Hazzard",
+    "explanation": "**A dilated unreactive pupil with ptosis and an eye resting down and out signals oculomotor nerve compression. A pupil difference of up to 1 mm is normal.**\n\n**A. Physiological anisocoria of old age.** A difference of 2 mm with an unreactive pupil exceeds the 1 mm accepted as normal.\n**B. Compression of the left third nerve.** Ptosis and a dilated unreactive pupil match the oculomotor nerve, which supplies the eyelid levator and the pupil.\n**C. Left-sided Horner syndrome.** Horner syndrome constricts the pupil, whereas her affected pupil is dilated.\n**D. Ocular myasthenia gravis.** Myasthenia is a myopathic cause of ptosis, but a dilated unreactive pupil points to the oculomotor nerve.\n\nTrap: Physiological anisocoria of old age is common, but a 2 mm difference with an unreactive pupil is beyond the normal 1 mm.\n\nReference · Hazzard 8e, ch. 9, pp. 142–144, Tables 9-5 and 9-7.",
+    "ref": "Hazzard 8e, ch. 9, pp. 142–144, Tables 9-5 and 9-7",
+    "images": [],
+    "topic": 78,
+    "law": false,
+    "chapter": "9",
+    "chapterTitle": "Mental Status and Neurologic Examination",
+    "sourceType": "Hazzard practice",
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Physiological anisocoria of old age.** A difference of 2 mm with an unreactive pupil exceeds the 1 mm accepted as normal."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Compression of the left third nerve.** Ptosis and a dilated unreactive pupil match the oculomotor nerve, which supplies the eyelid levator and the pupil."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Left-sided Horner syndrome.** Horner syndrome constricts the pupil, whereas her affected pupil is dilated."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Ocular myasthenia gravis.** Myasthenia is a myopathic cause of ptosis, but a dilated unreactive pupil points to the oculomotor nerve."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**A dilated unreactive pupil with ptosis and an eye resting down and out signals oculomotor nerve compression. A pupil difference of up to 1 mm is normal.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Physiological anisocoria of old age is common, but a 2 mm difference with an unreactive pupil is beyond the normal 1 mm.\n\nReference · Hazzard 8e, ch. 9, pp. 142–144, Tables 9-5 and 9-7."
+      }
+    ],
+    "sourceChecked": {
+      "source": "Hazzard 8e",
+      "locator": "ch. 9, pp. 142–144, Tables 9-5 and 9-7",
+      "outcome": "VERIFIED"
+    }
+  },
+  {
+    "id": "mcq-f779540fe0e0a119768488df",
+    "sourceIndex": 30062,
+    "kind": "practice",
+    "q": "A 77-year-old man has 3 weeks of morning headaches and horizontal double vision. His left eye cannot move outward, and other eye movements, pupils and eyelids are normal. Which examination finding should be sought next?",
+    "o": [
+      "Square-wave jerks on fixation",
+      "Fatigable ptosis on sustained upgaze",
+      "Vesicles in the external ear canal",
+      "Swollen optic discs on fundoscopy"
+    ],
+    "c": 3,
+    "accepted": [
+      3
+    ],
+    "t": "Hazzard",
+    "explanation": "**An isolated abducens palsy may signal raised intracranial pressure, because the sixth nerve has the longest intracranial course. Papilledema then supports the diagnosis.**\n\n**A. Square-wave jerks on fixation.** Square-wave jerks interfering with fixation point to progressive supranuclear palsy, not a single abducens palsy.\n**B. Fatigable ptosis on sustained upgaze.** Myasthenia causes ptosis, whereas his eyelids are normal and abduction alone fails.\n**C. Vesicles in the external ear canal.** Ear canal vesicles accompany herpes zoster of the seventh and eighth nerves, not an isolated sixth nerve palsy.\n**D. Swollen optic discs on fundoscopy.** Papilledema, with blurred disc margins and lost venous pulsations, reflects the raised intracranial pressure suggested by his morning headaches.\n\nTrap: Fatigable ptosis on sustained upgaze is worth checking in diplopia, but his eyelids are normal and morning headaches point to raised pressure.\n\nReference · Hazzard 8e, ch. 9, pp. 142–145.",
+    "ref": "Hazzard 8e, ch. 9, pp. 142–145",
+    "images": [],
+    "topic": 78,
+    "law": false,
+    "chapter": "9",
+    "chapterTitle": "Mental Status and Neurologic Examination",
+    "sourceType": "Hazzard practice",
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Square-wave jerks on fixation.** Square-wave jerks interfering with fixation point to progressive supranuclear palsy, not a single abducens palsy."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Fatigable ptosis on sustained upgaze.** Myasthenia causes ptosis, whereas his eyelids are normal and abduction alone fails."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Vesicles in the external ear canal.** Ear canal vesicles accompany herpes zoster of the seventh and eighth nerves, not an isolated sixth nerve palsy."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Swollen optic discs on fundoscopy.** Papilledema, with blurred disc margins and lost venous pulsations, reflects the raised intracranial pressure suggested by his morning headaches."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**An isolated abducens palsy may signal raised intracranial pressure, because the sixth nerve has the longest intracranial course. Papilledema then supports the diagnosis.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Fatigable ptosis on sustained upgaze is worth checking in diplopia, but his eyelids are normal and morning headaches point to raised pressure.\n\nReference · Hazzard 8e, ch. 9, pp. 142–145."
+      }
+    ],
+    "sourceChecked": {
+      "source": "Hazzard 8e",
+      "locator": "ch. 9, pp. 142–145",
+      "outcome": "VERIFIED"
+    }
+  },
+  {
+    "id": "mcq-af88d11e35e5d3ce556ba469",
+    "sourceIndex": 30063,
+    "kind": "practice",
+    "q": "An 84-year-old man is examined for slowly progressive memory complaints. He has mildly limited upward gaze, restricted convergence and small pupils that react sluggishly. Horizontal gaze and eyelids are normal. Which statement about his eye findings applies?",
+    "o": [
+      "They point to progressive supranuclear palsy",
+      "They are expected in normal aging",
+      "They indicate a dorsal midbrain lesion",
+      "They require urgent brain imaging"
+    ],
+    "c": 1,
+    "accepted": [
+      1
+    ],
+    "t": "Hazzard",
+    "explanation": "**Restricted convergence, limited upward gaze and small sluggish pupils are nonspecific findings of normal aging. New diplopia or pupillary asymmetry would instead raise concern.**\n\n**A. They point to progressive supranuclear palsy.** Progressive supranuclear palsy is suggested by square-wave jerks interfering with fixation, which he does not show.\n**B. They are expected in normal aging.** Normal older adults can show restricted convergence and limited upgaze. Small, sluggishly reactive pupils also develop with age.\n**C. They indicate a dorsal midbrain lesion.** Dorsal midbrain disease dilates the pupils rather than leaving them small and sluggish.\n**D. They require urgent brain imaging.** Urgent concern arises with new diplopia, pupillary asymmetry or nystagmus, none of which he has.\n\nTrap: They point to progressive supranuclear palsy because upgaze is limited, but limited upgaze is common in normal aging.\n\nReference · Hazzard 8e, ch. 9, pp. 142–144.",
+    "ref": "Hazzard 8e, ch. 9, pp. 142–144",
+    "images": [],
+    "topic": 78,
+    "law": false,
+    "chapter": "9",
+    "chapterTitle": "Mental Status and Neurologic Examination",
+    "sourceType": "Hazzard practice",
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". They point to progressive supranuclear palsy.** Progressive supranuclear palsy is suggested by square-wave jerks interfering with fixation, which he does not show."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". They are expected in normal aging.** Normal older adults can show restricted convergence and limited upgaze. Small, sluggishly reactive pupils also develop with age."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". They indicate a dorsal midbrain lesion.** Dorsal midbrain disease dilates the pupils rather than leaving them small and sluggish."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". They require urgent brain imaging.** Urgent concern arises with new diplopia, pupillary asymmetry or nystagmus, none of which he has."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**Restricted convergence, limited upward gaze and small sluggish pupils are nonspecific findings of normal aging. New diplopia or pupillary asymmetry would instead raise concern.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: They point to progressive supranuclear palsy because upgaze is limited, but limited upgaze is common in normal aging.\n\nReference · Hazzard 8e, ch. 9, pp. 142–144."
+      }
+    ],
+    "sourceChecked": {
+      "source": "Hazzard 8e",
+      "locator": "ch. 9, pp. 142–144",
+      "outcome": "VERIFIED"
+    }
+  },
+  {
+    "id": "mcq-7169d508fbc7c3516da73bc7",
+    "sourceIndex": 30064,
+    "kind": "practice",
+    "q": "A 72-year-old man had neck surgery 3 months ago. When he protrudes his tongue it deviates to the right, and the right side is wasted. Speech and swallowing are otherwise normal. Where is the lesion?",
+    "o": [
+      "The left hypoglossal nerve",
+      "The right glossopharyngeal nerve",
+      "The right hypoglossal nerve",
+      "The right recurrent laryngeal nerve"
+    ],
+    "c": 2,
+    "accepted": [
+      2
+    ],
+    "t": "Hazzard",
+    "explanation": "**A protruded tongue deviates toward the side of a hypoglossal lesion, and wasting marks the affected side.**\n\n**A. The left hypoglossal nerve.** A left lesion would push the tongue to the left, the side of the lesion.\n**B. The right glossopharyngeal nerve.** Glossopharyngeal lesions cause asymmetric palate elevation and uvular deviation, not tongue deviation.\n**C. The right hypoglossal nerve.** Deviation to the right with right-sided wasting places the lesion on the right hypoglossal nerve.\n**D. The right recurrent laryngeal nerve.** Vagal lesions cause hoarseness, aphonia and dysphagia, which he does not have.\n\nTrap: The left hypoglossal nerve is tempting if the tongue is thought to be pushed away, but it deviates toward the weak side.\n\nReference · Hazzard 8e, ch. 9, pp. 145–146.",
+    "ref": "Hazzard 8e, ch. 9, pp. 145–146",
+    "images": [],
+    "topic": 78,
+    "law": false,
+    "chapter": "9",
+    "chapterTitle": "Mental Status and Neurologic Examination",
+    "sourceType": "Hazzard practice",
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". The left hypoglossal nerve.** A left lesion would push the tongue to the left, the side of the lesion."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". The right glossopharyngeal nerve.** Glossopharyngeal lesions cause asymmetric palate elevation and uvular deviation, not tongue deviation."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". The right hypoglossal nerve.** Deviation to the right with right-sided wasting places the lesion on the right hypoglossal nerve."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". The right recurrent laryngeal nerve.** Vagal lesions cause hoarseness, aphonia and dysphagia, which he does not have."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**A protruded tongue deviates toward the side of a hypoglossal lesion, and wasting marks the affected side.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: The left hypoglossal nerve is tempting if the tongue is thought to be pushed away, but it deviates toward the weak side.\n\nReference · Hazzard 8e, ch. 9, pp. 145–146."
+      }
+    ],
+    "sourceChecked": {
+      "source": "Hazzard 8e",
+      "locator": "ch. 9, pp. 145–146",
+      "outcome": "VERIFIED"
+    }
+  },
+  {
+    "id": "mcq-caa040d3600925f84b7f73e7",
+    "sourceIndex": 30065,
+    "kind": "practice",
+    "q": "A 74-year-old man with diabetes has numb feet. Pinprick is reduced symmetrically over both feet and lower shins and over the fingertips, while thigh and trunk sensation is normal. Which process best explains this pattern?",
+    "o": [
+      "Bilateral lumbar radiculopathy",
+      "Sensory loss from aging alone",
+      "Parietal cortical sensory loss",
+      "Length-dependent neuropathy"
+    ],
+    "c": 3,
+    "accepted": [
+      3
+    ],
+    "t": "Hazzard",
+    "explanation": "**Pain loss from a metabolic or toxic peripheral neuropathy follows a stocking-glove pattern, while radiculopathy follows a dermatome.**\n\n**A. Bilateral lumbar radiculopathy.** Radiculopathy follows defined dermatomes, not a symmetric distal pattern in feet and hands.\n**B. Sensory loss from aging alone.** Subtle sensory deficits can occur with age, but marked loss like his points to pathology.\n**C. Parietal cortical sensory loss.** Cortical sensory loss is unilateral, whereas his is bilateral and symmetric.\n**D. Length-dependent neuropathy.** Symmetric loss over the feet, shins and fingertips is the stocking-glove pattern of a metabolic neuropathy such as diabetes.\n\nTrap: Bilateral lumbar radiculopathy can affect both legs, but it follows dermatomes and spares the fingertips.\n\nReference · Hazzard 8e, ch. 9, pp. 146 and 149.",
+    "ref": "Hazzard 8e, ch. 9, pp. 146 and 149",
+    "images": [],
+    "topic": 78,
+    "law": false,
+    "chapter": "9",
+    "chapterTitle": "Mental Status and Neurologic Examination",
+    "sourceType": "Hazzard practice",
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Bilateral lumbar radiculopathy.** Radiculopathy follows defined dermatomes, not a symmetric distal pattern in feet and hands."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Sensory loss from aging alone.** Subtle sensory deficits can occur with age, but marked loss like his points to pathology."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Parietal cortical sensory loss.** Cortical sensory loss is unilateral, whereas his is bilateral and symmetric."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Length-dependent neuropathy.** Symmetric loss over the feet, shins and fingertips is the stocking-glove pattern of a metabolic neuropathy such as diabetes."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**Pain loss from a metabolic or toxic peripheral neuropathy follows a stocking-glove pattern, while radiculopathy follows a dermatome.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Bilateral lumbar radiculopathy can affect both legs, but it follows dermatomes and spares the fingertips.\n\nReference · Hazzard 8e, ch. 9, pp. 146 and 149."
+      }
+    ],
+    "sourceChecked": {
+      "source": "Hazzard 8e",
+      "locator": "ch. 9, pp. 146 and 149",
+      "outcome": "VERIFIED"
+    }
+  },
+  {
+    "id": "mcq-628a5b6e18582c043dda575d",
+    "sourceIndex": 30066,
+    "kind": "practice",
+    "q": "A 79-year-old woman is found unable to move or speak after sudden vertigo. Her eyes are open, she blinks twice for yes and once for no accurately, and she tracks people with vertical eye movements. Which diagnosis fits?",
+    "o": [
+      "Akinetic mutism from frontal injury",
+      "Vegetative state after brain injury",
+      "Catatonic unresponsiveness",
+      "Locked-in state from pontine damage"
+    ],
+    "c": 3,
+    "accepted": [
+      3
+    ],
+    "t": "Hazzard",
+    "explanation": "**Bilateral pontine lesions cause locked-in syndrome, with mutism and paralysis but intact intellect and communication by eye movements or blinks.**\n\n**A. Akinetic mutism from frontal injury.** Akinetic mutism brings alert-appearing immobility after frontal or cingulate damage, not reliable coded answers.\n**B. Vegetative state after brain injury.** A vegetative state has sleep-wake cycles with open eyes, without the purposeful signaling she shows.\n**C. Catatonic unresponsiveness.** Catatonia is a psychiatric cause of mutism and would not follow sudden vertigo with paralysis.\n**D. Locked-in state from pontine damage.** Accurate yes-no answers by blinking show intact cognition despite paralysis, the hallmark of a pontine locked-in syndrome.\n\nTrap: Vegetative state after brain injury fits open eyes without speech, but accurate blink answers show preserved cognition.\n\nReference · Hazzard 8e, ch. 9, p. 137.",
+    "ref": "Hazzard 8e, ch. 9, p. 137",
+    "images": [],
+    "topic": 78,
+    "law": false,
+    "chapter": "9",
+    "chapterTitle": "Mental Status and Neurologic Examination",
+    "sourceType": "Hazzard practice",
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Akinetic mutism from frontal injury.** Akinetic mutism brings alert-appearing immobility after frontal or cingulate damage, not reliable coded answers."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Vegetative state after brain injury.** A vegetative state has sleep-wake cycles with open eyes, without the purposeful signaling she shows."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Catatonic unresponsiveness.** Catatonia is a psychiatric cause of mutism and would not follow sudden vertigo with paralysis."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Locked-in state from pontine damage.** Accurate yes-no answers by blinking show intact cognition despite paralysis, the hallmark of a pontine locked-in syndrome."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**Bilateral pontine lesions cause locked-in syndrome, with mutism and paralysis but intact intellect and communication by eye movements or blinks.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Vegetative state after brain injury fits open eyes without speech, but accurate blink answers show preserved cognition.\n\nReference · Hazzard 8e, ch. 9, p. 137."
+      }
+    ],
+    "sourceChecked": {
+      "source": "Hazzard 8e",
+      "locator": "ch. 9, p. 137",
+      "outcome": "VERIFIED"
+    }
+  },
+  {
+    "id": "mcq-371bf418e3f805a360d5f82f",
+    "sourceIndex": 30067,
+    "kind": "practice",
+    "q": "A 76-year-old man after a left hemisphere stroke speaks fluently with occasional wrong words and follows spoken commands well. He cannot repeat short phrases such as 'no ifs, ands or buts'. Which aphasia is this?",
+    "o": [
+      "Conduction aphasia",
+      "Wernicke's aphasia",
+      "Anomic aphasia",
+      "Global aphasia"
+    ],
+    "c": 0,
+    "accepted": [
+      0
+    ],
+    "t": "Hazzard",
+    "explanation": "**Fluent speech and good comprehension with impaired repetition define conduction aphasia, from a lesion of the arcuate fasciculus.**\n\n**A. Conduction aphasia.** Impaired repetition with fluent speech, occasional wrong words and good comprehension matches conduction aphasia.\n**B. Wernicke's aphasia.** Wernicke aphasia also impairs repetition but brings abnormal comprehension of speech, unlike his.\n**C. Anomic aphasia.** Pure anomia leaves repetition normal, whereas he cannot repeat phrases.\n**D. Global aphasia.** Global aphasia is nonfluent with poor comprehension, whereas he speaks fluently and understands commands.\n\nTrap: Wernicke's aphasia is the classic fluent aphasia, but his comprehension of spoken commands is good.\n\nReference · Hazzard 8e, ch. 9, p. 138, Table 9-4.",
+    "ref": "Hazzard 8e, ch. 9, p. 138, Table 9-4",
+    "images": [],
+    "topic": 78,
+    "law": false,
+    "chapter": "9",
+    "chapterTitle": "Mental Status and Neurologic Examination",
+    "sourceType": "Hazzard practice",
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Conduction aphasia.** Impaired repetition with fluent speech, occasional wrong words and good comprehension matches conduction aphasia."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Wernicke's aphasia.** Wernicke aphasia also impairs repetition but brings abnormal comprehension of speech, unlike his."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Anomic aphasia.** Pure anomia leaves repetition normal, whereas he cannot repeat phrases."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Global aphasia.** Global aphasia is nonfluent with poor comprehension, whereas he speaks fluently and understands commands."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**Fluent speech and good comprehension with impaired repetition define conduction aphasia, from a lesion of the arcuate fasciculus.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Wernicke's aphasia is the classic fluent aphasia, but his comprehension of spoken commands is good.\n\nReference · Hazzard 8e, ch. 9, p. 138, Table 9-4."
+      }
+    ],
+    "sourceChecked": {
+      "source": "Hazzard 8e",
+      "locator": "ch. 9, p. 138, Table 9-4",
+      "outcome": "VERIFIED"
+    }
+  },
+  {
+    "id": "mcq-02e3654d2d0a63b1ea1c432f",
+    "sourceIndex": 30068,
+    "kind": "practice",
+    "q": "A 74-year-old man has lost his sense of smell over a year, and his wife reports new apathy and disinhibition. He identifies neither coffee nor cinnamon with either nostril. Which step should follow?",
+    "o": [
+      "Reassure him that smell fades with age",
+      "Zinc and vitamin A supplements",
+      "Brain imaging for a frontal lobe tumor",
+      "Repeat testing with ammonia vapor"
+    ],
+    "c": 2,
+    "accepted": [
+      2
+    ],
+    "t": "Hazzard",
+    "explanation": "**Loss of smell can be nonspecific in aging, but with frontal behavioral change it raises concern for a frontal tumor such as an olfactory groove meningioma.**\n\n**A. Reassure him that smell fades with age.** Smell loss alone may be insignificant in aging, but frontal behavioral change makes it significant.\n**B. Zinc and vitamin A supplements.** Zinc and vitamin A deficiency can impair smell but would not explain his personality change.\n**C. Brain imaging for a frontal lobe tumor.** Anosmia with apathy and disinhibition suggests frontal lobe disease, and olfactory groove meningioma is a recognized cause.\n**D. Repeat testing with ammonia vapor.** Noxious agents such as ammonia should not be used for smell testing, so this retest would not be valid.\n\nTrap: Reassure him that smell fades with age fits isolated anosmia, but his behavioral change points to frontal disease.\n\nReference · Hazzard 8e, ch. 9, p. 142.",
+    "ref": "Hazzard 8e, ch. 9, p. 142",
+    "images": [],
+    "topic": 78,
+    "law": false,
+    "chapter": "9",
+    "chapterTitle": "Mental Status and Neurologic Examination",
+    "sourceType": "Hazzard practice",
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Reassure him that smell fades with age.** Smell loss alone may be insignificant in aging, but frontal behavioral change makes it significant."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Zinc and vitamin A supplements.** Zinc and vitamin A deficiency can impair smell but would not explain his personality change."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Brain imaging for a frontal lobe tumor.** Anosmia with apathy and disinhibition suggests frontal lobe disease, and olfactory groove meningioma is a recognized cause."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Repeat testing with ammonia vapor.** Noxious agents such as ammonia should not be used for smell testing, so this retest would not be valid."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**Loss of smell can be nonspecific in aging, but with frontal behavioral change it raises concern for a frontal tumor such as an olfactory groove meningioma.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Reassure him that smell fades with age fits isolated anosmia, but his behavioral change points to frontal disease.\n\nReference · Hazzard 8e, ch. 9, p. 142."
+      }
+    ],
+    "sourceChecked": {
+      "source": "Hazzard 8e",
+      "locator": "ch. 9, p. 142",
       "outcome": "VERIFIED"
     }
   }
