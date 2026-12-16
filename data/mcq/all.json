@@ -583495,15 +583495,15 @@
     "o": [
       "Lupus anticoagulant antibody",
       "Acquired factor eight inhibitor",
-      "Dietary vitamin K deficiency",
-      "Low-dose heparin effect"
+      "Low-dose heparin effect",
+      "Unrecorded warfarin dose"
     ],
-    "c": 3,
+    "c": 2,
     "accepted": [
-      3
+      2
     ],
     "t": "Hazzard",
-    "explanation": "**Subcutaneous heparin for venous thromboembolism prophylaxis is the most common cause of an isolated prolonged activated partial thromboplastin time in hospitalized patients.**\n\n**A. Lupus anticoagulant antibody.** The lupus anticoagulant is the most common acquired inhibitor, but her time was normal on admission and rose on prophylaxis.\n**B. Acquired factor eight inhibitor.** Acquired hemophilia presents with acute subcutaneous, gastrointestinal or muscle bleeding, and she has no bleeding.\n**C. Dietary vitamin K deficiency.** Vitamin K deficiency prolongs the prothrombin time, which is normal here, so it does not explain the result.\n**D. Low-dose heparin effect.** Her time rose after prophylaxis began, and subcutaneous heparin is the commonest cause of this pattern in hospital.\n\nTrap: Lupus anticoagulant antibody is the commonest acquired inhibitor, but a normal admission result that rose on prophylaxis points to heparin.\n\nReference · Hazzard 8e, ch. 96, pp. 1512–1513, Table 96-2.",
+    "explanation": "**Subcutaneous heparin for venous thromboembolism prophylaxis is the most common cause of an isolated prolonged activated partial thromboplastin time in hospitalized patients.**\n\n**A. Lupus anticoagulant antibody.** The lupus anticoagulant is the most common acquired inhibitor, but her time was normal on admission and rose on prophylaxis.\n**B. Acquired factor eight inhibitor.** Acquired hemophilia presents with acute subcutaneous, gastrointestinal or muscle bleeding, and she has no bleeding.\n**C. Low-dose heparin effect.** Her time rose after prophylaxis began, and subcutaneous heparin is the commonest cause of this pattern in hospital.\n**D. Unrecorded warfarin dose.** Warfarin prolongs the prothrombin time, which is normal here, so it does not explain the result.\n\nTrap: Lupus anticoagulant antibody is the commonest acquired inhibitor, but a normal admission result that rose on prophylaxis points to heparin.\n\nReference · Hazzard 8e, ch. 96, pp. 1512–1513, Table 96-2.",
     "ref": "Hazzard 8e, ch. 96, pp. 1512–1513, Table 96-2",
     "images": [],
     "topic": 80,
@@ -583530,14 +583530,14 @@
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Dietary vitamin K deficiency.** Vitamin K deficiency prolongs the prothrombin time, which is normal here, so it does not explain the result."
+          "body": ". Low-dose heparin effect.** Her time rose after prophylaxis began, and subcutaneous heparin is the commonest cause of this pattern in hospital."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Low-dose heparin effect.** Her time rose after prophylaxis began, and subcutaneous heparin is the commonest cause of this pattern in hospital."
+          "body": ". Unrecorded warfarin dose.** Warfarin prolongs the prothrombin time, which is normal here, so it does not explain the result."
         }
       ]
     ],
@@ -583757,18 +583757,18 @@
     "kind": "practice",
     "q": "An 80-year-old man has new leg petechiae. Six days ago he began trimethoprim-sulfamethoxazole for a urinary infection, and he has taken furosemide and amlodipine for 3 years. Platelets have fallen from 210 to 28 billion/L, with normal hemoglobin and white cells. Which step comes first?",
     "o": [
-      "Halve the trimethoprim-sulfamethoxazole",
+      "Stop the new antibiotic",
       "Stop the long-term furosemide",
-      "Stop the trimethoprim-sulfamethoxazole",
-      "Start prednisone at 1 mg/kg"
+      "Begin prednisone at 1 mg/kg",
+      "Recount in a citrate tube"
     ],
-    "c": 2,
+    "c": 0,
     "accepted": [
-      2
+      0
     ],
     "t": "Hazzard",
-    "explanation": "**Drug-induced thrombocytopenia is the most common cause of thrombocytopenia in older adults. It is usually evident within the first week after starting the causative drug.**\n\n**A. Halve the trimethoprim-sulfamethoxazole.** Drug-induced thrombocytopenia involves accelerated antibody-mediated clearance, so continued exposure at a lower dose keeps the cause.\n**B. Stop the long-term furosemide.** Furosemide can cause thrombocytopenia, but he has taken it for 3 years, far beyond the usual first week.\n**C. Stop the trimethoprim-sulfamethoxazole.** It was started 6 days ago, and drug-induced thrombocytopenia usually appears within the first week of a new drug.\n**D. Start prednisone at 1 mg/kg.** Primary immune thrombocytopenia is diagnosed in the absence of other causes, and a newly started drug is the likely cause here.\n\nTrap: Stop the long-term furosemide is tempting because furosemide is on the list, but timing within the first week points to the new antibiotic.\n\nReference · Hazzard 8e, ch. 96, p. 1514, Table 96-4.",
-    "ref": "Hazzard 8e, ch. 96, p. 1514, Table 96-4",
+    "explanation": "**Drug-induced thrombocytopenia is the most common cause of thrombocytopenia in older adults. It is usually evident within the first week after starting the causative drug.**\n\n**A. Stop the new antibiotic.** It was started 6 days ago, and drug-induced thrombocytopenia usually appears within the first week of a new drug.\n**B. Stop the long-term furosemide.** Furosemide can cause thrombocytopenia, but he has taken it for 3 years, far beyond the usual first week.\n**C. Begin prednisone at 1 mg/kg.** Primary immune thrombocytopenia is diagnosed in the absence of other causes, and a newly started drug is the likely cause here.\n**D. Recount in a citrate tube.** A citrate recount confirms a spurious count from clumping, whereas his petechiae show true thrombocytopenia.\n\nTrap: Stop the long-term furosemide is tempting because furosemide is on the list, but timing within the first week points to the new antibiotic.\n\nReference · Hazzard 8e, ch. 96, pp. 1514–1515, Table 96-4.",
+    "ref": "Hazzard 8e, ch. 96, pp. 1514–1515, Table 96-4",
     "images": [],
     "topic": 80,
     "law": false,
@@ -583780,7 +583780,7 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Halve the trimethoprim-sulfamethoxazole.** Drug-induced thrombocytopenia involves accelerated antibody-mediated clearance, so continued exposure at a lower dose keeps the cause."
+          "body": ". Stop the new antibiotic.** It was started 6 days ago, and drug-induced thrombocytopenia usually appears within the first week of a new drug."
         }
       ],
       [
@@ -583794,14 +583794,14 @@
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Stop the trimethoprim-sulfamethoxazole.** It was started 6 days ago, and drug-induced thrombocytopenia usually appears within the first week of a new drug."
+          "body": ". Begin prednisone at 1 mg/kg.** Primary immune thrombocytopenia is diagnosed in the absence of other causes, and a newly started drug is the likely cause here."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Start prednisone at 1 mg/kg.** Primary immune thrombocytopenia is diagnosed in the absence of other causes, and a newly started drug is the likely cause here."
+          "body": ". Recount in a citrate tube.** A citrate recount confirms a spurious count from clumping, whereas his petechiae show true thrombocytopenia."
         }
       ]
     ],
@@ -583830,12 +583830,12 @@
         ]
       },
       {
-        "text": "\nTrap: Stop the long-term furosemide is tempting because furosemide is on the list, but timing within the first week points to the new antibiotic.\n\nReference · Hazzard 8e, ch. 96, p. 1514, Table 96-4."
+        "text": "\nTrap: Stop the long-term furosemide is tempting because furosemide is on the list, but timing within the first week points to the new antibiotic.\n\nReference · Hazzard 8e, ch. 96, pp. 1514–1515, Table 96-4."
       }
     ],
     "sourceChecked": {
       "source": "Hazzard 8e",
-      "locator": "ch. 96, p. 1514, Table 96-4",
+      "locator": "ch. 96, pp. 1514–1515, Table 96-4",
       "outcome": "VERIFIED"
     }
   },
@@ -583845,7 +583845,7 @@
     "kind": "practice",
     "q": "A 77-year-old woman developed a proximal deep vein thrombosis 3 weeks after elective hip replacement. She has no previous thrombosis or cancer, and her bleeding risk is low. She is taking apixaban and asks how long treatment will last. What duration should be planned?",
     "o": [
-      "Six weeks, then stop",
+      "Six months, then stop",
       "Three months, then stop",
       "One year, then stop",
       "Indefinite, with review"
@@ -583855,7 +583855,7 @@
       1
     ],
     "t": "Hazzard",
-    "explanation": "**Venous thromboembolism provoked by a transient risk factor such as surgery has a low recurrence risk, and 3 months of treatment is sufficient. Extended therapy beyond 3 months is reserved for unprovoked thrombosis.**\n\n**A. Six weeks, then stop.** A provoked thrombosis is treated for 3 months, so 6 weeks falls short of the sufficient course.\n**B. Three months, then stop.** Her thrombosis was provoked by surgery, a transient risk factor, so a 3-month course is sufficient.\n**C. One year, then stop.** Treatment beyond 3 months is reserved for unprovoked thrombosis, whereas hers followed surgery.\n**D. Indefinite, with review.** Extended therapy suits unprovoked thrombosis with low to moderate bleeding risk, not a thrombosis after surgery.\n\nTrap: Indefinite, with review suits unprovoked thrombosis, but surgery was a transient trigger for hers.\n\nReference · Hazzard 8e, ch. 96, p. 1521.",
+    "explanation": "**Venous thromboembolism provoked by a transient risk factor such as surgery has a low recurrence risk, and 3 months of treatment is sufficient. Extended therapy beyond 3 months is reserved for unprovoked thrombosis.**\n\n**A. Six months, then stop.** Treatment beyond 3 months is reserved for unprovoked thrombosis, so 6 months exceeds what her provoked clot needs.\n**B. Three months, then stop.** Her thrombosis was provoked by surgery, a transient risk factor, so a 3-month course is sufficient.\n**C. One year, then stop.** Treatment beyond 3 months is reserved for unprovoked thrombosis, whereas hers followed surgery.\n**D. Indefinite, with review.** Extended therapy suits unprovoked thrombosis with low to moderate bleeding risk, not a thrombosis after surgery.\n\nTrap: Indefinite, with review suits unprovoked thrombosis, but surgery was a transient trigger for hers.\n\nReference · Hazzard 8e, ch. 96, p. 1521.",
     "ref": "Hazzard 8e, ch. 96, p. 1521",
     "images": [],
     "topic": 80,
@@ -583868,7 +583868,7 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Six weeks, then stop.** A provoked thrombosis is treated for 3 months, so 6 weeks falls short of the sufficient course."
+          "body": ". Six months, then stop.** Treatment beyond 3 months is reserved for unprovoked thrombosis, so 6 months exceeds what her provoked clot needs."
         }
       ],
       [
@@ -584019,19 +584019,19 @@
     "id": "mcq-8e971c538dcb5e4568a3d16a",
     "sourceIndex": 30144,
     "kind": "practice",
-    "q": "A 76-year-old man has an unprovoked proximal deep vein thrombosis. A lupus anticoagulant test sent on the day of diagnosis is positive. He has had no previous clot or pregnancy-related history to consider. How should the positive result be handled?",
+    "q": "A 74-year-old man has abdominal pain, and imaging shows portal vein thrombosis without cirrhosis or cancer. Hemoglobin is 17.8 g/dL and platelets are 720 billion/L. He has no family history of clots. Which test should be sent first?",
     "o": [
-      "Repeat testing after 1 week",
-      "Repeat testing after 12 weeks",
-      "Diagnose the syndrome from this test",
-      "Dismiss it as an age-related result"
+      "Factor V Leiden mutation",
+      "Prothrombin G20210A mutation",
+      "Antiphospholipid antibodies",
+      "Janus kinase 2 mutation"
     ],
-    "c": 1,
+    "c": 3,
     "accepted": [
-      1
+      3
     ],
     "t": "Hazzard",
-    "explanation": "**Antiphospholipid antibody titers may be transiently positive at the time of an acute thrombotic event. An initial positive test should be repeated after at least 12 weeks to confirm antiphospholipid syndrome.**\n\n**A. Repeat testing after 1 week.** A repeat at 1 week is too early, because confirmation requires an interval of at least 12 weeks.\n**B. Repeat testing after 12 weeks.** Confirmation needs a persistently positive test after at least 12 weeks.\n**C. Diagnose the syndrome from this test.** Antibodies may be transiently positive at the time of an acute thrombosis, so one test cannot confirm the syndrome.\n**D. Dismiss it as an age-related result.** Antibody prevalence rises with age, but he has had a thrombosis, so the result needs confirmation.\n\nTrap: Diagnose the syndrome from this test is tempting with a thrombosis, but antibodies may be transiently positive during an acute event.\n\nReference · Hazzard 8e, ch. 96, p. 1516.",
+    "explanation": "**Myeloproliferative neoplasms such as polycythemia vera and essential thrombocythemia are frequently associated with arterial and venous thrombosis. Patients with the Janus kinase 2 V617F mutation are particularly prone to splanchnic vein thrombosis, including the portal vein.**\n\n**A. Factor V Leiden mutation.** Factor V Leiden is the commonest inherited thrombophilia, but it does not explain his raised blood counts.\n**B. Prothrombin G20210A mutation.** The prothrombin G20210A mutation raises prothrombin levels by 30% but does not explain his raised blood counts.\n**C. Antiphospholipid antibodies.** Routine antiphospholipid screening is not recommended in older adults, and his high counts point to a marrow cause.\n**D. Janus kinase 2 mutation.** Raised hemoglobin and platelets with portal vein thrombosis suggest a myeloproliferative neoplasm, which this mutation identifies.\n\nTrap: Factor V Leiden mutation is the commonest inherited thrombophilia, but raised hemoglobin and platelets point to a myeloproliferative neoplasm.\n\nReference · Hazzard 8e, ch. 96, p. 1516.",
     "ref": "Hazzard 8e, ch. 96, p. 1516",
     "images": [],
     "topic": 80,
@@ -584044,34 +584044,34 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Repeat testing after 1 week.** A repeat at 1 week is too early, because confirmation requires an interval of at least 12 weeks."
+          "body": ". Factor V Leiden mutation.** Factor V Leiden is the commonest inherited thrombophilia, but it does not explain his raised blood counts."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Repeat testing after 12 weeks.** Confirmation needs a persistently positive test after at least 12 weeks."
+          "body": ". Prothrombin G20210A mutation.** The prothrombin G20210A mutation raises prothrombin levels by 30% but does not explain his raised blood counts."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Diagnose the syndrome from this test.** Antibodies may be transiently positive at the time of an acute thrombosis, so one test cannot confirm the syndrome."
+          "body": ". Antiphospholipid antibodies.** Routine antiphospholipid screening is not recommended in older adults, and his high counts point to a marrow cause."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Dismiss it as an age-related result.** Antibody prevalence rises with age, but he has had a thrombosis, so the result needs confirmation."
+          "body": ". Janus kinase 2 mutation.** Raised hemoglobin and platelets with portal vein thrombosis suggest a myeloproliferative neoplasm, which this mutation identifies."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Antiphospholipid antibody titers may be transiently positive at the time of an acute thrombotic event. An initial positive test should be repeated after at least 12 weeks to confirm antiphospholipid syndrome.**\n"
+        "text": "**Myeloproliferative neoplasms such as polycythemia vera and essential thrombocythemia are frequently associated with arterial and venous thrombosis. Patients with the Janus kinase 2 V617F mutation are particularly prone to splanchnic vein thrombosis, including the portal vein.**\n"
       },
       {
         "options": [
@@ -584094,7 +584094,7 @@
         ]
       },
       {
-        "text": "\nTrap: Diagnose the syndrome from this test is tempting with a thrombosis, but antibodies may be transiently positive during an acute event.\n\nReference · Hazzard 8e, ch. 96, p. 1516."
+        "text": "\nTrap: Factor V Leiden mutation is the commonest inherited thrombophilia, but raised hemoglobin and platelets point to a myeloproliferative neoplasm.\n\nReference · Hazzard 8e, ch. 96, p. 1516."
       }
     ],
     "sourceChecked": {
@@ -584107,19 +584107,19 @@
     "id": "mcq-f8a2e497cc179c1f260067b2",
     "sourceIndex": 30145,
     "kind": "practice",
-    "q": "An 80-year-old woman has an acute pulmonary embolism with right ventricular dilatation on computed tomography. Blood pressure is 118/70 mm Hg against her usual 130/80, and she is alert with saturation 94% on 2 L/min oxygen. Creatinine clearance is 60 mL/min. Which initial treatment fits?",
+    "q": "An 80-year-old woman has an acute pulmonary embolism with right ventricular dilatation on computed tomography. Blood pressure is 118/70 mm Hg against her usual 130/80, and she is alert with saturation 94% on 2 L/min oxygen. Creatinine clearance is 60 mL/min, and she has never had a major bleed. Which initial treatment fits?",
     "o": [
       "Low-molecular-weight heparin",
       "Systemic thrombolytic therapy",
       "Catheter-directed thrombolysis",
-      "Warfarin without heparin overlap"
+      "Unfractionated heparin infusion"
     ],
     "c": 0,
     "accepted": [
       0
     ],
     "t": "Hazzard",
-    "explanation": "**Systemic thrombolysis may be warranted with hemodynamic compromise, a systolic pressure below 90 mm Hg or a fall of 40 mm Hg or more. Patients older than 75 had significantly more major bleeding with thrombolysis.**\n\n**A. Low-molecular-weight heparin.** Without hemodynamic compromise she needs anticoagulation, and low-molecular-weight heparin has fewer complications than unfractionated heparin.\n**B. Systemic thrombolytic therapy.** Her systolic pressure of 118 mm Hg has fallen by 12, short of the compromise that warrants systemic thrombolysis.\n**C. Catheter-directed thrombolysis.** The role of thrombolysis with right ventricular dysfunction but no hemodynamic compromise is less clear, so it is not the first choice for her.\n**D. Warfarin without heparin overlap.** Warfarin must be overlapped with a parenteral anticoagulant for at least 5 days because of its delayed effect.\n\nTrap: Systemic thrombolytic therapy is tempting with a dilated right ventricle, but her pressure has not fallen by 40 mm Hg or below 90.\n\nReference · Hazzard 8e, ch. 96, pp. 1520–1521.",
+    "explanation": "**Systemic thrombolysis may be warranted with hemodynamic compromise, a systolic pressure below 90 mm Hg or a fall of 40 mm Hg or more. Patients older than 75 had significantly more major bleeding with thrombolysis.**\n\n**A. Low-molecular-weight heparin.** Without hemodynamic compromise she needs anticoagulation, and low-molecular-weight heparin has fewer complications than unfractionated heparin.\n**B. Systemic thrombolytic therapy.** Her systolic pressure of 118 mm Hg has fallen by 12, short of the compromise that warrants systemic thrombolysis.\n**C. Catheter-directed thrombolysis.** The role of thrombolysis with right ventricular dysfunction but no hemodynamic compromise is less clear, so it is not the first choice for her.\n**D. Unfractionated heparin infusion.** Unfractionated heparin suits renal insufficiency or high bleeding risk needing rapid reversal, and she has neither.\n\nTrap: Systemic thrombolytic therapy is tempting with a dilated right ventricle, but her pressure has not fallen by 40 mm Hg or below 90.\n\nReference · Hazzard 8e, ch. 96, pp. 1520–1521.",
     "ref": "Hazzard 8e, ch. 96, pp. 1520–1521",
     "images": [],
     "topic": 80,
@@ -584153,7 +584153,7 @@
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Warfarin without heparin overlap.** Warfarin must be overlapped with a parenteral anticoagulant for at least 5 days because of its delayed effect."
+          "body": ". Unfractionated heparin infusion.** Unfractionated heparin suits renal insufficiency or high bleeding risk needing rapid reversal, and she has neither."
         }
       ]
     ],
@@ -584373,17 +584373,17 @@
     "kind": "practice",
     "q": "A 77-year-old man with a proximal deep vein thrombosis is on day 6 of enoxaparin, with warfarin started on day 1. His international normalized ratio was 1.7 yesterday and 2.3 today. Which step fits today?",
     "o": [
-      "Keep enoxaparin one more day",
       "Stop the enoxaparin today",
-      "Keep enoxaparin 5 extra days",
+      "Keep enoxaparin a day more",
+      "Hold tonight's warfarin dose",
       "Raise the warfarin dose"
     ],
-    "c": 0,
+    "c": 1,
     "accepted": [
-      0
+      1
     ],
     "t": "Hazzard",
-    "explanation": "**Warfarin is overlapped with a parenteral anticoagulant for at least 5 days and until the international normalized ratio exceeds 2.0 for at least 24 hours.**\n\n**A. Keep enoxaparin one more day.** Five days are complete, but his ratio has exceeded 2.0 for less than 24 hours.\n**B. Stop the enoxaparin today.** The ratio must exceed 2.0 for at least 24 hours, and his reached 2.3 only today.\n**C. Keep enoxaparin 5 extra days.** The 5-day minimum is already met, so only the 24-hour ratio condition remains.\n**D. Raise the warfarin dose.** His ratio of 2.3 lies within the therapeutic window of 2.0 to 3.0.\n\nTrap: Stop the enoxaparin today looks right with a ratio of 2.3, but it has been above 2.0 for less than 24 hours.\n\nReference · Hazzard 8e, ch. 96, p. 1520.",
+    "explanation": "**Warfarin is overlapped with a parenteral anticoagulant for at least 5 days and until the international normalized ratio exceeds 2.0 for at least 24 hours.**\n\n**A. Stop the enoxaparin today.** The ratio must exceed 2.0 for at least 24 hours, and his reached 2.3 only today.\n**B. Keep enoxaparin a day more.** Five days are complete, but his ratio has exceeded 2.0 for less than 24 hours.\n**C. Hold tonight's warfarin dose.** His ratio of 2.3 lies within the therapeutic window of 2.0 to 3.0, so no dose needs holding.\n**D. Raise the warfarin dose.** His ratio of 2.3 lies within the therapeutic window of 2.0 to 3.0.\n\nTrap: Stop the enoxaparin today looks right with a ratio of 2.3, but it has been above 2.0 for less than 24 hours.\n\nReference · Hazzard 8e, ch. 96, p. 1520.",
     "ref": "Hazzard 8e, ch. 96, p. 1520",
     "images": [],
     "topic": 80,
@@ -584396,21 +584396,21 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Keep enoxaparin one more day.** Five days are complete, but his ratio has exceeded 2.0 for less than 24 hours."
-        }
-      ],
-      [
-        {
-          "prefix": "**",
-          "sourceLabel": "B",
           "body": ". Stop the enoxaparin today.** The ratio must exceed 2.0 for at least 24 hours, and his reached 2.3 only today."
         }
       ],
       [
         {
           "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Keep enoxaparin a day more.** Five days are complete, but his ratio has exceeded 2.0 for less than 24 hours."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Keep enoxaparin 5 extra days.** The 5-day minimum is already met, so only the 24-hour ratio condition remains."
+          "body": ". Hold tonight's warfarin dose.** His ratio of 2.3 lies within the therapeutic window of 2.0 to 3.0, so no dose needs holding."
         }
       ],
       [
