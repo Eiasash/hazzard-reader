@@ -475687,283 +475687,295 @@
     "id": "mcq-f38c7ddac35cf3704155870e",
     "sourceIndex": 6897,
     "kind": "practice",
-    "q": "A 72-year-old man has slowed on long climbs despite a normal examination and unchanged resting ventricular function. During upright bicycle testing his cardiac index is 4.3 L/min/m² at 50 W and 6.4 L/min/m² at exhaustion. Pulmonary capillary wedge pressure at peak effort is 8 mm Hg. The laboratory flags low forward flow using healthy adults under 40 as its reference. Which comparison with the appropriate older adult mean should replace that flag for the final stage?",
+    "q": "An 80-year-old man without cardiac symptoms has treadmill testing before joining a supervised exercise program. The technician asks which predicted maximum heart rate to use for him. Which value fits healthy adults of his age?",
     "o": [
-      "Lower by 2.9 L/min/m²",
-      "Higher by 0.6 L/min/m²",
-      "Higher by 2.4 L/min/m²",
-      "Lower by 1.8 L/min/m²"
-    ],
-    "c": 1,
-    "accepted": [
-      1
-    ],
-    "t": "Hazzard",
-    "explanation": "**The mean peak cardiac index after age 60 is 5.8 L/min/m² during upright exercise. His measured value lies slightly above that mean.**\n\n**A. Lower by 2.9 L/min/m².** This comparison reproduces the original error by applying the young adult peak mean of 9.3 L/min/m².\n**B. Higher by 0.6 L/min/m².** His 6.4 L/min/m² exceeds the peak mean of 5.8 L/min/m² for adults over 60 by 0.6 L/min/m².\n**C. Higher by 2.4 L/min/m².** This comparison uses the older group's 50 W mean of 4.0 L/min/m² despite the higher workload at exhaustion.\n**D. Lower by 1.8 L/min/m².** The peak mean of 8.2 L/min/m² belongs to the middle age group, whose reserve exceeds that of the older group.\n\nTrap: Reporting a lower result against the young adult reference ignores the age dependence of peak cardiac index.\n\nReference · Hazzard 8e, Ch. 73, p. 1126.",
-    "ref": "Hazzard 8e, Ch. 73, p. 1126",
-    "images": [],
-    "topic": 81,
-    "law": false,
-    "chapter": "73",
-    "chapterTitle": "The Aging Cardiovascular System",
-    "sourceType": "Hazzard practice",
-    "sourceChecked": {
-      "source": "Hazzard 8e",
-      "locator": "Ch. 73, p. 1126",
-      "outcome": "VERIFIED"
-    },
-    "optionRationales": [
-      [
-        {
-          "prefix": "**",
-          "sourceLabel": "A",
-          "body": ". Lower by 2.9 L/min/m².** This comparison reproduces the original error by applying the young adult peak mean of 9.3 L/min/m²."
-        }
-      ],
-      [
-        {
-          "prefix": "**",
-          "sourceLabel": "B",
-          "body": ". Higher by 0.6 L/min/m².** His 6.4 L/min/m² exceeds the peak mean of 5.8 L/min/m² for adults over 60 by 0.6 L/min/m²."
-        }
-      ],
-      [
-        {
-          "prefix": "**",
-          "sourceLabel": "C",
-          "body": ". Higher by 2.4 L/min/m².** This comparison uses the older group's 50 W mean of 4.0 L/min/m² despite the higher workload at exhaustion."
-        }
-      ],
-      [
-        {
-          "prefix": "**",
-          "sourceLabel": "D",
-          "body": ". Lower by 1.8 L/min/m².** The peak mean of 8.2 L/min/m² belongs to the middle age group, whose reserve exceeds that of the older group."
-        }
-      ]
-    ],
-    "explanationParts": [
-      {
-        "text": "**The mean peak cardiac index after age 60 is 5.8 L/min/m² during upright exercise. His measured value lies slightly above that mean.**\n"
-      },
-      {
-        "options": [
-          [
-            0,
-            0
-          ],
-          [
-            1,
-            0
-          ],
-          [
-            2,
-            0
-          ],
-          [
-            3,
-            0
-          ]
-        ]
-      },
-      {
-        "text": "\nTrap: Reporting a lower result against the young adult reference ignores the age dependence of peak cardiac index.\n\nReference · Hazzard 8e, Ch. 73, p. 1126."
-      }
-    ]
-  },
-  {
-    "id": "mcq-b3e55e85457988c54a88cd7a",
-    "sourceIndex": 6898,
-    "kind": "practice",
-    "q": "An 80-year-old woman with a resting pulse of 69 beats/min brings records from an exercise physiology program she joined at age 30. Her resting rate was 71 beats/min then. Current examination shows a regular rhythm and normal exercise blood pressure. During both assessments the investigators also measured her rate after combined propranolol and atropine. Which change between those paired measurements would fit healthy aging despite nearly identical resting rates?",
-    "o": [
-      "A decline of 25 to 30 beats/min",
-      "A decline of 5 to 6 beats/min",
-      "A decline of 10 to 15 beats/min",
-      "A decline of 0 to 2 beats/min"
-    ],
-    "c": 0,
-    "accepted": [
-      0
-    ],
-    "t": "Hazzard",
-    "explanation": "**Combined sympathetic and parasympathetic blockade reveals the intrinsic heart rate. It declines about 5 to 6 beats/min per decade even when the resting rate changes little.**\n\n**A. A decline of 25 to 30 beats/min.** Five decades of intrinsic pacemaker slowing at 5 to 6 beats/min per decade give this range.\n**B. A decline of 5 to 6 beats/min.** This is the change expected over one decade rather than the entire observation period.\n**C. A decline of 10 to 15 beats/min.** Even the top of this range represents just 3 decades of decline at 5 beats/min per decade.\n**D. A decline of 0 to 2 beats/min.** The nearly stable resting rate is typical of aging under intact autonomic control.\n\nTrap: A decline of 0 to 2 beats/min fits her resting measurements, which retain autonomic influences.\n\nReference · Hazzard 8e, Ch. 73, p. 1121.",
-    "ref": "Hazzard 8e, Ch. 73, p. 1121",
-    "images": [],
-    "topic": 81,
-    "law": false,
-    "chapter": "73",
-    "chapterTitle": "The Aging Cardiovascular System",
-    "sourceType": "Hazzard practice",
-    "sourceChecked": {
-      "source": "Hazzard 8e",
-      "locator": "Ch. 73, p. 1121",
-      "outcome": "VERIFIED"
-    },
-    "optionRationales": [
-      [
-        {
-          "prefix": "**",
-          "sourceLabel": "A",
-          "body": ". A decline of 25 to 30 beats/min.** Five decades of intrinsic pacemaker slowing at 5 to 6 beats/min per decade give this range."
-        }
-      ],
-      [
-        {
-          "prefix": "**",
-          "sourceLabel": "B",
-          "body": ". A decline of 5 to 6 beats/min.** This is the change expected over one decade rather than the entire observation period."
-        }
-      ],
-      [
-        {
-          "prefix": "**",
-          "sourceLabel": "C",
-          "body": ". A decline of 10 to 15 beats/min.** Even the top of this range represents just 3 decades of decline at 5 beats/min per decade."
-        }
-      ],
-      [
-        {
-          "prefix": "**",
-          "sourceLabel": "D",
-          "body": ". A decline of 0 to 2 beats/min.** The nearly stable resting rate is typical of aging under intact autonomic control."
-        }
-      ]
-    ],
-    "explanationParts": [
-      {
-        "text": "**Combined sympathetic and parasympathetic blockade reveals the intrinsic heart rate. It declines about 5 to 6 beats/min per decade even when the resting rate changes little.**\n"
-      },
-      {
-        "options": [
-          [
-            0,
-            0
-          ],
-          [
-            1,
-            0
-          ],
-          [
-            2,
-            0
-          ],
-          [
-            3,
-            0
-          ]
-        ]
-      },
-      {
-        "text": "\nTrap: A decline of 0 to 2 beats/min fits her resting measurements, which retain autonomic influences.\n\nReference · Hazzard 8e, Ch. 73, p. 1121."
-      }
-    ]
-  },
-  {
-    "id": "mcq-b64f95ec60157dd328312626",
-    "sourceIndex": 6899,
-    "kind": "practice",
-    "q": "An 80-year-old man has a resting pressure of 158/62 mm Hg, a forceful apical impulse and normal valve motion. Arterial tonometry shows a prominent late systolic shoulder. His 20-year-old grandson has a pressure of 110/72 mm Hg. Which measurement and approximate age-related change best quantify the contribution of the returning pressure wave to the older man's systolic load?",
-    "o": [
-      "A fourfold rise in pulse wave velocity",
-      "A twofold rise in augmentation index",
-      "A fourfold rise in augmentation index",
-      "A twofold rise in pulse wave velocity"
-    ],
-    "c": 2,
-    "accepted": [
-      2
-    ],
-    "t": "Hazzard",
-    "explanation": "**The augmentation index measures the pressure added by reflected waves and rises about fourfold between ages 20 and 80.**\n\n**A. A fourfold rise in pulse wave velocity.** This overstates the doubling of wave velocity and substitutes the speed of travel for a measure of added pressure.\n**B. A twofold rise in augmentation index.** This selects the appropriate measurement but underestimates its approximately fourfold increase.\n**C. A fourfold rise in augmentation index.** The index directly captures how much returning waves contribute to systolic pressure as the arterial tree stiffens.\n**D. A twofold rise in pulse wave velocity.** Wave velocity approximately doubles over this age span but measures propagation speed rather than the added pressure.\n\nTrap: Pulse wave velocity is a useful stiffness measure, but it quantifies how fast the wave moves along the arterial wall.\n\nReference · Hazzard 8e, Ch. 73, pp. 1130, 1131.",
-    "ref": "Hazzard 8e, Ch. 73, pp. 1130, 1131",
-    "images": [],
-    "topic": 81,
-    "law": false,
-    "chapter": "73",
-    "chapterTitle": "The Aging Cardiovascular System",
-    "sourceType": "Hazzard practice",
-    "sourceChecked": {
-      "source": "Hazzard 8e",
-      "locator": "Ch. 73, pp. 1130, 1131",
-      "outcome": "VERIFIED"
-    },
-    "optionRationales": [
-      [
-        {
-          "prefix": "**",
-          "sourceLabel": "A",
-          "body": ". A fourfold rise in pulse wave velocity.** This overstates the doubling of wave velocity and substitutes the speed of travel for a measure of added pressure."
-        }
-      ],
-      [
-        {
-          "prefix": "**",
-          "sourceLabel": "B",
-          "body": ". A twofold rise in augmentation index.** This selects the appropriate measurement but underestimates its approximately fourfold increase."
-        }
-      ],
-      [
-        {
-          "prefix": "**",
-          "sourceLabel": "C",
-          "body": ". A fourfold rise in augmentation index.** The index directly captures how much returning waves contribute to systolic pressure as the arterial tree stiffens."
-        }
-      ],
-      [
-        {
-          "prefix": "**",
-          "sourceLabel": "D",
-          "body": ". A twofold rise in pulse wave velocity.** Wave velocity approximately doubles over this age span but measures propagation speed rather than the added pressure."
-        }
-      ]
-    ],
-    "explanationParts": [
-      {
-        "text": "**The augmentation index measures the pressure added by reflected waves and rises about fourfold between ages 20 and 80.**\n"
-      },
-      {
-        "options": [
-          [
-            0,
-            0
-          ],
-          [
-            1,
-            0
-          ],
-          [
-            2,
-            0
-          ],
-          [
-            3,
-            0
-          ]
-        ]
-      },
-      {
-        "text": "\nTrap: Pulse wave velocity is a useful stiffness measure, but it quantifies how fast the wave moves along the arterial wall.\n\nReference · Hazzard 8e, Ch. 73, pp. 1130, 1131."
-      }
-    ]
-  },
-  {
-    "id": "mcq-64d4ad4ec18962c15d27efb3",
-    "sourceIndex": 6900,
-    "kind": "practice",
-    "q": "A 79-year-old woman returns with breathlessness and ankle swelling after several years of stable hypertension. Examination shows elevated jugular venous pressure and basal crackles. Her ejection fraction remains 63%. In sinus rhythm, the ratio of early to late transmitral filling has risen from 0.65 to 1.2, while early annular velocity remains low and left atrial volume has increased. How should the apparent improvement in inflow be interpreted?",
-    "o": [
-      "Expected evolution of healthy aging",
-      "Recovery of resting systolic function",
-      "Isolated age-related atrial remodeling",
-      "Pressure-driven pseudonormalization"
+      "140 beats/min",
+      "160 beats/min",
+      "172 beats/min",
+      "152 beats/min"
     ],
     "c": 3,
     "accepted": [
       3
     ],
     "t": "Hazzard",
-    "explanation": "**Rising atrial pressure can increase early filling again despite impaired relaxation. This pseudonormal pattern supports progression to heart failure.**\n\n**A. Expected evolution of healthy aging.** Healthy aging shifts filling toward atrial contraction and away from rapid early filling, opposite to this serial change.\n**B. Recovery of resting systolic function.** Resting ejection fraction was preserved throughout and provides little evidence for a new contractile improvement.\n**C. Isolated age-related atrial remodeling.** Atrial volume alone cannot distinguish causes of elevated pressure, especially with a changing inflow pattern and new congestion.\n**D. Pressure-driven pseudonormalization.** Rising filling pressure can restore the early wave despite persistent relaxation abnormalities and increasing congestion.\n\nTrap: Attributing this to healthy aging misses the usual shift toward greater late filling in older adults.\n\nReference · Hazzard 8e, Ch. 73, pp. 1118, 1123.",
+    "explanation": "**For healthy adults the predicted maximum heart rate is 208 minus 0.7 times age, which for him is 152 beats/min.**\n\n**A. 140 beats/min.** A value of 140 beats/min does not follow the recommended equation of 208 minus 0.7 times age.\n**B. 160 beats/min.** A value of 160 beats/min overstates the prediction, since maximum heart rate falls steadily with age.\n**C. 172 beats/min.** A value of 172 beats/min ignores the marked, predictable decline in maximum heart rate with age.\n**D. 152 beats/min.** At 80 years, 0.7 times age is 56, and 208 minus 56 gives 152 beats/min.\n\nTrap: 140 beats/min is tempting from the familiar age-based rule, but the equation for healthy adults is 208 minus 0.7 times age.\n\nReference · Hazzard 8e, ch. 73, p. 1121.",
+    "ref": "Hazzard 8e, ch. 73, p. 1121",
+    "images": [],
+    "topic": 81,
+    "law": false,
+    "chapter": "73",
+    "chapterTitle": "The Aging Cardiovascular System",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "release": "practice-laneC-4",
+      "route": "practice-laneC",
+      "source": "Hazzard 8e",
+      "locator": "ch. 73, p. 1121",
+      "outcome": "VERIFIED",
+      "changedAt": "2026-12-16T06:50:24+00:00"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". 140 beats/min.** A value of 140 beats/min does not follow the recommended equation of 208 minus 0.7 times age."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". 160 beats/min.** A value of 160 beats/min overstates the prediction, since maximum heart rate falls steadily with age."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". 172 beats/min.** A value of 172 beats/min ignores the marked, predictable decline in maximum heart rate with age."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". 152 beats/min.** At 80 years, 0.7 times age is 56, and 208 minus 56 gives 152 beats/min."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**For healthy adults the predicted maximum heart rate is 208 minus 0.7 times age, which for him is 152 beats/min.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: 140 beats/min is tempting from the familiar age-based rule, but the equation for healthy adults is 208 minus 0.7 times age.\n\nReference · Hazzard 8e, ch. 73, p. 1121."
+      }
+    ],
+    "content_changed": true
+  },
+  {
+    "id": "mcq-b3e55e85457988c54a88cd7a",
+    "sourceIndex": 6898,
+    "kind": "practice",
+    "q": "An 82-year-old woman has a resting pulse of 44 beats/min on a routine visit and tires easily on stairs. She takes no rate-slowing drugs, and the rhythm is regular. Her daughter assumes a slow pulse is normal at her age. What is the best next step?",
+    "o": [
+      "Reassure that aging slows the pulse",
+      "Start an exercise program to raise it",
+      "Investigate for sinus node disease",
+      "Recheck the pulse in 12 months"
+    ],
+    "c": 2,
+    "accepted": [
+      2
+    ],
+    "t": "Hazzard",
+    "explanation": "**Resting heart rate does not change with healthy aging, so a resting rate of 44 beats/min needs evaluation. Aging lowers the maximum rate, not the resting rate.**\n\n**A. Reassure that aging slows the pulse.** Healthy aging leaves the resting heart rate unchanged, so her rate cannot be attributed to age.\n**B. Start an exercise program to raise it.** Training does not modify the age-related decline in maximal rate and would not address a slow resting rate.\n**C. Investigate for sinus node disease.** A slow resting rate is not explained by healthy aging. Pacemaker cell loss in the sinoatrial node makes nodal disease the concern.\n**D. Recheck the pulse in 12 months.** Because resting rate is unchanged by aging, 44 beats/min with fatigue should not simply be rechecked a year later.\n\nTrap: Reassure that aging slows the pulse sounds intuitive, but aging lowers the maximal rate while the resting rate stays the same.\n\nReference · Hazzard 8e, ch. 73, pp. 1117 and 1121–1122.",
+    "ref": "Hazzard 8e, ch. 73, pp. 1117 and 1121–1122",
+    "images": [],
+    "topic": 81,
+    "law": false,
+    "chapter": "73",
+    "chapterTitle": "The Aging Cardiovascular System",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "release": "practice-laneC-4",
+      "route": "practice-laneC",
+      "source": "Hazzard 8e",
+      "locator": "ch. 73, pp. 1117 and 1121–1122",
+      "outcome": "VERIFIED",
+      "changedAt": "2026-12-16T06:50:24+00:00"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Reassure that aging slows the pulse.** Healthy aging leaves the resting heart rate unchanged, so her rate cannot be attributed to age."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Start an exercise program to raise it.** Training does not modify the age-related decline in maximal rate and would not address a slow resting rate."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Investigate for sinus node disease.** A slow resting rate is not explained by healthy aging. Pacemaker cell loss in the sinoatrial node makes nodal disease the concern."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Recheck the pulse in 12 months.** Because resting rate is unchanged by aging, 44 beats/min with fatigue should not simply be rechecked a year later."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**Resting heart rate does not change with healthy aging, so a resting rate of 44 beats/min needs evaluation. Aging lowers the maximum rate, not the resting rate.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Reassure that aging slows the pulse sounds intuitive, but aging lowers the maximal rate while the resting rate stays the same.\n\nReference · Hazzard 8e, ch. 73, pp. 1117 and 1121–1122."
+      }
+    ],
+    "content_changed": true
+  },
+  {
+    "id": "mcq-b64f95ec60157dd328312626",
+    "sourceIndex": 6899,
+    "kind": "practice",
+    "q": "An 80-year-old man has a blood pressure of 158/62 mm Hg on repeated readings and a normal echocardiogram apart from mild valve thickening. His 20-year-old grandson's pressure is 110/72 mm Hg. Which statement explains the older man's pressure pattern?",
+    "o": [
+      "Diastolic pressure rises with stiffness",
+      "His pulse pressure narrows with age",
+      "Reflected waves return after valve closure",
+      "Stiff arteries raise systolic pressure"
+    ],
+    "c": 3,
+    "accepted": [
+      3
+    ],
+    "t": "Hazzard",
+    "explanation": "**Age-related arterial stiffening raises systolic pressure with little effect on diastolic pressure, so pulse pressure widens. Reflected waves return before aortic valve closure and add to systolic load.**\n\n**A. Diastolic pressure rises with stiffness.** Stiffening has little effect on diastolic pressure and may lower it, as his 62 mm Hg shows.\n**B. His pulse pressure narrows with age.** Pulse pressure widens with arterial stiffening, here 96 mm Hg compared with 38 in his grandson.\n**C. Reflected waves return after valve closure.** With stiffening, faster pulse waves return before aortic valve closure, adding to systolic load.\n**D. Stiff arteries raise systolic pressure.** Reduced compliance and higher impedance increase systolic pressure, producing his systolic hypertension.\n\nTrap: Diastolic pressure rises with stiffness sounds logical for stiffer vessels, but stiffening leaves diastolic pressure unchanged or lower.\n\nReference · Hazzard 8e, ch. 73, p. 1131.",
+    "ref": "Hazzard 8e, ch. 73, p. 1131",
+    "images": [],
+    "topic": 81,
+    "law": false,
+    "chapter": "73",
+    "chapterTitle": "The Aging Cardiovascular System",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "release": "practice-laneC-4",
+      "route": "practice-laneC",
+      "source": "Hazzard 8e",
+      "locator": "ch. 73, p. 1131",
+      "outcome": "VERIFIED",
+      "changedAt": "2026-12-16T06:50:24+00:00"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Diastolic pressure rises with stiffness.** Stiffening has little effect on diastolic pressure and may lower it, as his 62 mm Hg shows."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". His pulse pressure narrows with age.** Pulse pressure widens with arterial stiffening, here 96 mm Hg compared with 38 in his grandson."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Reflected waves return after valve closure.** With stiffening, faster pulse waves return before aortic valve closure, adding to systolic load."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Stiff arteries raise systolic pressure.** Reduced compliance and higher impedance increase systolic pressure, producing his systolic hypertension."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**Age-related arterial stiffening raises systolic pressure with little effect on diastolic pressure, so pulse pressure widens. Reflected waves return before aortic valve closure and add to systolic load.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Diastolic pressure rises with stiffness sounds logical for stiffer vessels, but stiffening leaves diastolic pressure unchanged or lower.\n\nReference · Hazzard 8e, ch. 73, p. 1131."
+      }
+    ],
+    "content_changed": true
+  },
+  {
+    "id": "mcq-64d4ad4ec18962c15d27efb3",
+    "sourceIndex": 6900,
+    "kind": "practice",
+    "q": "A 79-year-old woman with long-standing hypertension has new breathlessness, ankle edema, raised neck veins and basal crackles. Ejection fraction is 63%. Her early-to-late mitral inflow ratio has risen from 0.65 to 1.2, with low early annular velocity and a larger left atrium. How should the change be interpreted?",
+    "o": [
+      "Expected evolution of healthy aging",
+      "Pressure-driven pseudonormalization",
+      "Recovery of resting systolic function",
+      "Isolated age-related atrial remodeling"
+    ],
+    "c": 1,
+    "accepted": [
+      1
+    ],
+    "t": "Hazzard",
+    "explanation": "**Rising atrial pressure can increase early filling again despite impaired relaxation. This pseudonormal pattern supports progression to heart failure.**\n\n**A. Expected evolution of healthy aging.** Healthy aging shifts filling toward atrial contraction and away from rapid early filling, opposite to this serial change.\n**B. Pressure-driven pseudonormalization.** Rising filling pressure can restore the early wave despite persistent relaxation abnormalities and increasing congestion.\n**C. Recovery of resting systolic function.** Resting ejection fraction was preserved throughout and provides little evidence for a new contractile improvement.\n**D. Isolated age-related atrial remodeling.** Atrial volume alone cannot distinguish causes of elevated pressure, especially with a changing inflow pattern and new congestion.\n\nTrap: Attributing this to healthy aging misses the usual shift toward greater late filling in older adults.\n\nReference · Hazzard 8e, Ch. 73, pp. 1118, 1123.",
     "ref": "Hazzard 8e, Ch. 73, pp. 1118, 1123",
     "images": [],
     "topic": 81,
@@ -475972,9 +475984,12 @@
     "chapterTitle": "The Aging Cardiovascular System",
     "sourceType": "Hazzard practice",
     "sourceChecked": {
+      "release": "practice-laneC-4",
+      "route": "practice-laneC",
       "source": "Hazzard 8e",
       "locator": "Ch. 73, pp. 1118, 1123",
-      "outcome": "VERIFIED"
+      "outcome": "VERIFIED",
+      "changedAt": "2026-12-16T06:50:24+00:00"
     },
     "optionRationales": [
       [
@@ -475988,21 +476003,21 @@
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Recovery of resting systolic function.** Resting ejection fraction was preserved throughout and provides little evidence for a new contractile improvement."
+          "body": ". Pressure-driven pseudonormalization.** Rising filling pressure can restore the early wave despite persistent relaxation abnormalities and increasing congestion."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Isolated age-related atrial remodeling.** Atrial volume alone cannot distinguish causes of elevated pressure, especially with a changing inflow pattern and new congestion."
+          "body": ". Recovery of resting systolic function.** Resting ejection fraction was preserved throughout and provides little evidence for a new contractile improvement."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Pressure-driven pseudonormalization.** Rising filling pressure can restore the early wave despite persistent relaxation abnormalities and increasing congestion."
+          "body": ". Isolated age-related atrial remodeling.** Atrial volume alone cannot distinguish causes of elevated pressure, especially with a changing inflow pattern and new congestion."
         }
       ]
     ],
@@ -476033,26 +476048,27 @@
       {
         "text": "\nTrap: Attributing this to healthy aging misses the usual shift toward greater late filling in older adults.\n\nReference · Hazzard 8e, Ch. 73, pp. 1118, 1123."
       }
-    ]
+    ],
+    "content_changed": true
   },
   {
     "id": "mcq-fea4794b24a24e9a14a8025d",
     "sourceIndex": 6901,
     "kind": "practice",
-    "q": "A 76-year-old man reports that endurance training has made stair climbing easier. His examination is normal. Supervised exercise testing confirms a rise in maximal oxygen uptake from 20 to 24 mL/kg/min, while peak heart rate and central hemodynamic measurements change little. Which adaptation is most likely to account for his gain, based on invasive exercise measurements in older men?",
+    "q": "A 76-year-old sedentary man with normal cardiac testing plans 6 months of supervised endurance training to make hill walking easier. He asks what the training can change. Which statement applies to him?",
     "o": [
-      "Reduced stiffness of the thoracic aorta",
-      "Greater perfusion of active leg muscle",
-      "Reversal of ventricular diastolic stiffness",
-      "Recovery of intrinsic rate reserve"
+      "Blood flow to his leg muscles improves",
+      "Maximal heart rate rises with fitness",
+      "Diastolic stiffness reverses in months",
+      "Arterial stiffness is unaffected by it"
     ],
-    "c": 1,
+    "c": 0,
     "accepted": [
-      1
+      0
     ],
     "t": "Hazzard",
-    "explanation": "**A major increase in arterial blood flow to exercising legs can account for training gains in older men despite little change in central measurements.**\n\n**A. Reduced stiffness of the thoracic aorta.** Endurance training can reduce arterial stiffness, but that observation alone does not identify the main mechanism of improved oxygen delivery here.\n**B. Greater perfusion of active leg muscle.** Invasive measurements identified greater arterial leg flow as the main contributor to improved exercise capacity after training.\n**C. Reversal of ventricular diastolic stiffness.** Intensive training improved invasively measured stiffness in middle age, but older starters did not show the same response.\n**D. Recovery of intrinsic rate reserve.** Vigorous training does little to reverse the biological decline in maximal rate, consistent with his repeat test.\n\nTrap: Reversal of ventricular diastolic stiffness extrapolates the response of middle-aged trainees to someone starting later in life.\n\nReference · Hazzard 8e, Ch. 73, pp. 1122, 1123, 1129, 1131.",
-    "ref": "Hazzard 8e, Ch. 73, pp. 1122, 1123, 1129, 1131",
+    "explanation": "**In older adults, endurance training improves exercise capacity mainly through greater leg arterial blood flow. Diastolic stiffness improved with intense training in middle age but not old age.**\n\n**A. Blood flow to his leg muscles improves.** The main mechanism of improved exercise capacity after training in older men was a large increase in leg arterial blood flow.\n**B. Maximal heart rate rises with fitness.** The age-related decline in maximal heart rate is not modified by vigorous exercise training.\n**C. Diastolic stiffness reverses in months.** Long, intense training improved diastolic stiffness in middle-aged adults but not in older adults.\n**D. Arterial stiffness is unaffected by it.** Marathon training lowered arterial stiffness. Older athletes also have lower pulse wave velocity than sedentary peers.\n\nTrap: Maximal heart rate rises with fitness is a common belief, but its age-related decline is not modified by training.\n\nReference · Hazzard 8e, ch. 73, pp. 1122–1123, 1129 and 1131.",
+    "ref": "Hazzard 8e, ch. 73, pp. 1122–1123, 1129 and 1131",
     "images": [],
     "topic": 81,
     "law": false,
@@ -476060,43 +476076,46 @@
     "chapterTitle": "The Aging Cardiovascular System",
     "sourceType": "Hazzard practice",
     "sourceChecked": {
+      "release": "practice-laneC-4",
+      "route": "practice-laneC",
       "source": "Hazzard 8e",
-      "locator": "Ch. 73, pp. 1122, 1123, 1129, 1131",
-      "outcome": "VERIFIED"
+      "locator": "ch. 73, pp. 1122–1123, 1129 and 1131",
+      "outcome": "VERIFIED",
+      "changedAt": "2026-12-16T06:50:24+00:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Reduced stiffness of the thoracic aorta.** Endurance training can reduce arterial stiffness, but that observation alone does not identify the main mechanism of improved oxygen delivery here."
+          "body": ". Blood flow to his leg muscles improves.** The main mechanism of improved exercise capacity after training in older men was a large increase in leg arterial blood flow."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Greater perfusion of active leg muscle.** Invasive measurements identified greater arterial leg flow as the main contributor to improved exercise capacity after training."
+          "body": ". Maximal heart rate rises with fitness.** The age-related decline in maximal heart rate is not modified by vigorous exercise training."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Reversal of ventricular diastolic stiffness.** Intensive training improved invasively measured stiffness in middle age, but older starters did not show the same response."
+          "body": ". Diastolic stiffness reverses in months.** Long, intense training improved diastolic stiffness in middle-aged adults but not in older adults."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Recovery of intrinsic rate reserve.** Vigorous training does little to reverse the biological decline in maximal rate, consistent with his repeat test."
+          "body": ". Arterial stiffness is unaffected by it.** Marathon training lowered arterial stiffness. Older athletes also have lower pulse wave velocity than sedentary peers."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**A major increase in arterial blood flow to exercising legs can account for training gains in older men despite little change in central measurements.**\n"
+        "text": "**In older adults, endurance training improves exercise capacity mainly through greater leg arterial blood flow. Diastolic stiffness improved with intense training in middle age but not old age.**\n"
       },
       {
         "options": [
@@ -476119,18 +476138,19 @@
         ]
       },
       {
-        "text": "\nTrap: Reversal of ventricular diastolic stiffness extrapolates the response of middle-aged trainees to someone starting later in life.\n\nReference · Hazzard 8e, Ch. 73, pp. 1122, 1123, 1129, 1131."
+        "text": "\nTrap: Maximal heart rate rises with fitness is a common belief, but its age-related decline is not modified by training.\n\nReference · Hazzard 8e, ch. 73, pp. 1122–1123, 1129 and 1131."
       }
-    ]
+    ],
+    "content_changed": true
   },
   {
     "id": "mcq-8b8bf725f6374c0ea4a140c9",
     "sourceIndex": 6902,
     "kind": "practice",
-    "q": "A 78-year-old woman with obesity is referred for intermittent palpitations. Blood pressure is 132/70 mm Hg, her pulse is regular and jugular venous pressure is normal. An outside echocardiogram describes a slowly enlarging clear stripe over the right ventricle and along the atrioventricular groove. A second reader notes stable chamber dimensions. Which interpretation should be considered before attributing the finding to a new fluid collection?",
+    "q": "A 78-year-old woman with obesity has intermittent palpitations. Blood pressure is 132/70 mm Hg and neck veins are normal. Her echocardiogram shows a slowly enlarging clear stripe over the right ventricle and atrioventricular groove, with stable chamber sizes. What should this be attributed to before calling it an effusion?",
     "o": [
       "Lipomatous hypertrophy of the septum",
-      "Intramyocardial triglyceride deposition",
+      "Intramyocardial triglyceride buildup",
       "Fibrotic thickening of the pericardium",
       "Expansion of epicardial adipose tissue"
     ],
@@ -476139,7 +476159,7 @@
       3
     ],
     "t": "Hazzard",
-    "explanation": "**Increasing epicardial and pericardial fat can mimic an effusion on echocardiography in older adults.**\n\n**A. Lipomatous hypertrophy of the septum.** This focal fatty change involves the partition between the atria rather than a stripe along the ventricular surface.\n**B. Intramyocardial triglyceride deposition.** Obesity accentuates age-related lipid accumulation within muscle, a different location from the apparent surface collection.\n**C. Fibrotic thickening of the pericardium.** Aging thickens and stiffens the collagenous sac itself, whereas the observed space lies against the heart surface.\n**D. Expansion of epicardial adipose tissue.** The right ventricular surface and atrioventricular groove are favored sites of age-related fat deposition.\n\nTrap: Lipomatous hypertrophy fits the patient's age, but the typical site is the atrial septum.\n\nReference · Hazzard 8e, Ch. 73, pp. 1117, 1118, 1120.",
+    "explanation": "**Increasing epicardial and pericardial fat can mimic an effusion on echocardiography in older adults.**\n\n**A. Lipomatous hypertrophy of the septum.** This focal fatty change involves the partition between the atria rather than a stripe along the ventricular surface.\n**B. Intramyocardial triglyceride buildup.** Obesity accentuates age-related lipid accumulation within muscle, a different location from the apparent surface collection.\n**C. Fibrotic thickening of the pericardium.** Aging thickens and stiffens the collagenous sac itself, whereas the observed space lies against the heart surface.\n**D. Expansion of epicardial adipose tissue.** The right ventricular surface and atrioventricular groove are favored sites of age-related fat deposition.\n\nTrap: Lipomatous hypertrophy fits the patient's age, but the typical site is the atrial septum.\n\nReference · Hazzard 8e, Ch. 73, pp. 1117, 1118, 1120.",
     "ref": "Hazzard 8e, Ch. 73, pp. 1117, 1118, 1120",
     "images": [],
     "topic": 81,
@@ -476148,9 +476168,12 @@
     "chapterTitle": "The Aging Cardiovascular System",
     "sourceType": "Hazzard practice",
     "sourceChecked": {
+      "release": "practice-laneC-4",
+      "route": "practice-laneC",
       "source": "Hazzard 8e",
       "locator": "Ch. 73, pp. 1117, 1118, 1120",
-      "outcome": "VERIFIED"
+      "outcome": "VERIFIED",
+      "changedAt": "2026-12-16T06:50:24+00:00"
     },
     "optionRationales": [
       [
@@ -476164,7 +476187,7 @@
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Intramyocardial triglyceride deposition.** Obesity accentuates age-related lipid accumulation within muscle, a different location from the apparent surface collection."
+          "body": ". Intramyocardial triglyceride buildup.** Obesity accentuates age-related lipid accumulation within muscle, a different location from the apparent surface collection."
         }
       ],
       [
@@ -476209,114 +476232,27 @@
       {
         "text": "\nTrap: Lipomatous hypertrophy fits the patient's age, but the typical site is the atrial septum.\n\nReference · Hazzard 8e, Ch. 73, pp. 1117, 1118, 1120."
       }
-    ]
+    ],
+    "content_changed": true
   },
   {
     "id": "mcq-1ebb77982c5c789ab11dac6d",
     "sourceIndex": 6903,
     "kind": "practice",
-    "q": "A 74-year-old man with declining hill-climbing speed volunteers for vascular assessment. He has warm hands and symmetric radial pulses. His brachial artery enlarges by only 2% after cuff release, and infused acetylcholine produces little additional forearm flow. The response to sodium nitroprusside is preserved. Oral supplementation with the precursor of nitric oxide produces little improvement. Which process best explains both the vascular findings and the response to supplementation?",
+    "q": "A 79-year-old man had a 24-hour Holter recording for brief dizziness, which proved to be positional. It shows sinus rhythm with frequent isolated atrial premature beats and no pauses. His echocardiogram is normal. How should the atrial ectopy be managed?",
     "o": [
-      "Loss of elasticity in proximal conduit arteries",
-      "Reduced smooth muscle response to nitric oxide",
-      "Increased competition for endothelial arginine",
-      "Increased constrictor endothelin receptor activity"
-    ],
-    "c": 2,
-    "accepted": [
-      2
-    ],
-    "t": "Hazzard",
-    "explanation": "**Greater endothelial arginase activity reduces the arginine available for nitric oxide production, limiting flow-mediated dilation with age.**\n\n**A. Loss of elasticity in proximal conduit arteries.** Mechanical stiffening generally precedes impaired endothelial dilation, making the two abnormalities separable.\n**B. Reduced smooth muscle response to nitric oxide.** Preserved dilation to a direct donor indicates that the downstream response remains available.\n**C. Increased competition for endothelial arginine.** Arginase consumes substrate needed to generate the vasodilator. This competition can limit the benefit of supplementation.\n**D. Increased constrictor endothelin receptor activity.** The receptor shift contributes to higher resting vascular tone but does not explain competition for the precursor of nitric oxide.\n\nTrap: Reduced smooth muscle responsiveness would also blunt the response to the direct donor, which remains intact here.\n\nReference · Hazzard 8e, Ch. 73, p. 1130.",
-    "ref": "Hazzard 8e, Ch. 73, p. 1130",
-    "images": [],
-    "topic": 81,
-    "law": false,
-    "chapter": "73",
-    "chapterTitle": "The Aging Cardiovascular System",
-    "sourceType": "Hazzard practice",
-    "sourceChecked": {
-      "source": "Hazzard 8e",
-      "locator": "Ch. 73, p. 1130",
-      "outcome": "VERIFIED"
-    },
-    "optionRationales": [
-      [
-        {
-          "prefix": "**",
-          "sourceLabel": "A",
-          "body": ". Loss of elasticity in proximal conduit arteries.** Mechanical stiffening generally precedes impaired endothelial dilation, making the two abnormalities separable."
-        }
-      ],
-      [
-        {
-          "prefix": "**",
-          "sourceLabel": "B",
-          "body": ". Reduced smooth muscle response to nitric oxide.** Preserved dilation to a direct donor indicates that the downstream response remains available."
-        }
-      ],
-      [
-        {
-          "prefix": "**",
-          "sourceLabel": "C",
-          "body": ". Increased competition for endothelial arginine.** Arginase consumes substrate needed to generate the vasodilator. This competition can limit the benefit of supplementation."
-        }
-      ],
-      [
-        {
-          "prefix": "**",
-          "sourceLabel": "D",
-          "body": ". Increased constrictor endothelin receptor activity.** The receptor shift contributes to higher resting vascular tone but does not explain competition for the precursor of nitric oxide."
-        }
-      ]
-    ],
-    "explanationParts": [
-      {
-        "text": "**Greater endothelial arginase activity reduces the arginine available for nitric oxide production, limiting flow-mediated dilation with age.**\n"
-      },
-      {
-        "options": [
-          [
-            0,
-            0
-          ],
-          [
-            1,
-            0
-          ],
-          [
-            2,
-            0
-          ],
-          [
-            3,
-            0
-          ]
-        ]
-      },
-      {
-        "text": "\nTrap: Reduced smooth muscle responsiveness would also blunt the response to the direct donor, which remains intact here.\n\nReference · Hazzard 8e, Ch. 73, p. 1130."
-      }
-    ]
-  },
-  {
-    "id": "mcq-1e199ab7c7993fefc6b2c1bd",
-    "sourceIndex": 6904,
-    "kind": "practice",
-    "q": "A 75-year-old retired swimmer with a resting pulse of 68 beats/min reports slower sprint times. Examination and resting ventricular function are normal. During bicycle testing his heart rate rises less than in younger swimmers despite a greater rise in circulating norepinephrine. On separate visits he receives atropine and an adrenergic challenge as part of a physiology study. Which response is expected compared with younger adults?",
-    "o": [
-      "Smaller rate increases with both challenges",
-      "Preserved rate increases with both challenges",
-      "Greater acceleration with vagal blockade",
-      "Greater acceleration with adrenergic stimulation"
+      "No treatment or further testing",
+      "Start a beta-blocker to suppress it",
+      "Coronary angiography for ischemia",
+      "Repeat monitoring for 30 days"
     ],
     "c": 0,
     "accepted": [
       0
     ],
     "t": "Hazzard",
-    "explanation": "**Aging reduces acceleration after vagal blockade. It also attenuates the rate response to sympathetic agonists.**\n\n**A. Smaller rate increases with both challenges.** Removing vagal restraint causes less acceleration in older adults. Direct adrenergic stimulation also has less effect.\n**B. Preserved rate increases with both challenges.** A dose producing a 25 beats/min rise in young men produced an increase of 10 beats/min or less in older adults.\n**C. Greater acceleration with vagal blockade.** This would suggest a stronger vagal brake, whereas the increase after atropine diminishes with aging.\n**D. Greater acceleration with adrenergic stimulation.** Rising catecholamine levels accompany weaker coupling of beta receptors to adenylyl cyclase, limiting the response to stimulation.\n\nTrap: Greater acceleration with adrenergic stimulation confuses a stronger circulating signal with greater receptor responsiveness.\n\nReference · Hazzard 8e, Ch. 73, pp. 1118, 1122.",
-    "ref": "Hazzard 8e, Ch. 73, pp. 1118, 1122",
+    "explanation": "**Atrial premature beats are found in most healthy older adults on ambulatory monitoring and carry no added cardiac risk. Increased atrial ectopy is considered part of normal aging.**\n\n**A. No treatment or further testing.** In screened older adults atrial premature beats were nearly universal and were not linked to cardiac risk over the next decade.\n**B. Start a beta-blocker to suppress it.** Atrial ectopy of this kind is considered a normal aging process, so it is not a treatment target.\n**C. Coronary angiography for ischemia.** Atrial premature beats are not thought to reflect subclinical coronary artery disease.\n**D. Repeat monitoring for 30 days.** Longer monitoring would add nothing, because isolated atrial ectopy carries no risk association.\n\nTrap: Start a beta-blocker to suppress it treats the tracing, but atrial premature beats are normal in older adults.\n\nReference · Hazzard 8e, ch. 73, p. 1122.",
+    "ref": "Hazzard 8e, ch. 73, p. 1122",
     "images": [],
     "topic": 81,
     "law": false,
@@ -476324,43 +476260,46 @@
     "chapterTitle": "The Aging Cardiovascular System",
     "sourceType": "Hazzard practice",
     "sourceChecked": {
+      "release": "practice-laneC-4",
+      "route": "practice-laneC",
       "source": "Hazzard 8e",
-      "locator": "Ch. 73, pp. 1118, 1122",
-      "outcome": "VERIFIED"
+      "locator": "ch. 73, p. 1122",
+      "outcome": "VERIFIED",
+      "changedAt": "2026-12-16T06:50:24+00:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Smaller rate increases with both challenges.** Removing vagal restraint causes less acceleration in older adults. Direct adrenergic stimulation also has less effect."
+          "body": ". No treatment or further testing.** In screened older adults atrial premature beats were nearly universal and were not linked to cardiac risk over the next decade."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Preserved rate increases with both challenges.** A dose producing a 25 beats/min rise in young men produced an increase of 10 beats/min or less in older adults."
+          "body": ". Start a beta-blocker to suppress it.** Atrial ectopy of this kind is considered a normal aging process, so it is not a treatment target."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Greater acceleration with vagal blockade.** This would suggest a stronger vagal brake, whereas the increase after atropine diminishes with aging."
+          "body": ". Coronary angiography for ischemia.** Atrial premature beats are not thought to reflect subclinical coronary artery disease."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Greater acceleration with adrenergic stimulation.** Rising catecholamine levels accompany weaker coupling of beta receptors to adenylyl cyclase, limiting the response to stimulation."
+          "body": ". Repeat monitoring for 30 days.** Longer monitoring would add nothing, because isolated atrial ectopy carries no risk association."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Aging reduces acceleration after vagal blockade. It also attenuates the rate response to sympathetic agonists.**\n"
+        "text": "**Atrial premature beats are found in most healthy older adults on ambulatory monitoring and carry no added cardiac risk. Increased atrial ectopy is considered part of normal aging.**\n"
       },
       {
         "options": [
@@ -476383,27 +476322,120 @@
         ]
       },
       {
-        "text": "\nTrap: Greater acceleration with adrenergic stimulation confuses a stronger circulating signal with greater receptor responsiveness.\n\nReference · Hazzard 8e, Ch. 73, pp. 1118, 1122."
+        "text": "\nTrap: Start a beta-blocker to suppress it treats the tracing, but atrial premature beats are normal in older adults.\n\nReference · Hazzard 8e, ch. 73, p. 1122."
       }
-    ]
+    ],
+    "content_changed": true
   },
   {
-    "id": "mcq-4e2417775585d9f2c69c5ea2",
-    "sourceIndex": 6905,
+    "id": "mcq-1e199ab7c7993fefc6b2c1bd",
+    "sourceIndex": 6904,
     "kind": "practice",
-    "q": "An 86-year-old woman with recurrent near-syncope has a pulse of 64 beats/min between episodes, an apical systolic murmur and a normal standing pressure. Imaging reveals a dense posterior mitral ring with acoustic shadowing, a small regurgitant jet and a mean inflow gradient of 3 mm Hg. Her resting tracing shows delayed conduction but no explanation for the spells. Which associated abnormality should be sought during an episode?",
+    "q": "A 77-year-old man with atypical chest discomfort has exercise echocardiography. Ejection fraction is 62% at rest and 63% at peak, and no regional wall motion abnormality appears. Exercise tolerance is good. How should the ejection fraction result be read?",
     "o": [
-      "Isolated ventricular premature beats",
-      "Paroxysmal atrial fibrillation",
-      "Intermittent atrioventricular block",
-      "Hemodynamically important mitral stenosis"
+      "Ischemia until proven otherwise",
+      "Early systolic heart failure",
+      "Normal response for his age",
+      "Inconclusive without a rise of 5%"
     ],
     "c": 2,
     "accepted": [
       2
     ],
     "t": "Hazzard",
-    "explanation": "**Gross mitral annular calcification is associated with atrioventricular and bundle branch block, while important mitral obstruction is uncommon.**\n\n**A. Isolated ventricular premature beats.** Single ventricular ectopic beats during exertion are common even in screened adults over 80 and have limited specificity.\n**B. Paroxysmal atrial fibrillation.** Atrial enlargement can predispose to this rhythm, whereas the prominent structural finding here is annular calcium.\n**C. Intermittent atrioventricular block.** The conspicuous annular deposit makes associated conduction block particularly relevant in a patient with transient symptoms.\n**D. Hemodynamically important mitral stenosis.** Extensive annular calcium rarely produces significant obstruction and the low gradient gives little support for it.\n\nTrap: Important mitral stenosis seems plausible with extensive calcium, but modest regurgitation and conduction defects are more typical.\n\nReference · Hazzard 8e, Ch. 73, pp. 1118, 1119, 1122.",
+    "explanation": "**In healthy older men the ejection fraction rises little from rest to peak exercise, and a flat response is normal. New wall motion abnormalities would be abnormal at any age.**\n\n**A. Ischemia until proven otherwise.** New wall motion abnormalities would indicate ischemia, and none appeared during peak exercise.\n**B. Early systolic heart failure.** Resting systolic function does not decline with healthy aging, and his resting value is normal.\n**C. Normal response for his age.** A flat ejection fraction response in an older man without wall motion abnormalities is expected with aging.\n**D. Inconclusive without a rise of 5%.** No minimum rise is required in older men, in whom a flat response is considered normal.\n\nTrap: Ischemia until proven otherwise reflects the rise expected in young adults, but older men normally show a flat response.\n\nReference · Hazzard 8e, ch. 73, pp. 1123 and 1127.",
+    "ref": "Hazzard 8e, ch. 73, pp. 1123 and 1127",
+    "images": [],
+    "topic": 81,
+    "law": false,
+    "chapter": "73",
+    "chapterTitle": "The Aging Cardiovascular System",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "release": "practice-laneC-4",
+      "route": "practice-laneC",
+      "source": "Hazzard 8e",
+      "locator": "ch. 73, pp. 1123 and 1127",
+      "outcome": "VERIFIED",
+      "changedAt": "2026-12-16T06:50:24+00:00"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Ischemia until proven otherwise.** New wall motion abnormalities would indicate ischemia, and none appeared during peak exercise."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Early systolic heart failure.** Resting systolic function does not decline with healthy aging, and his resting value is normal."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Normal response for his age.** A flat ejection fraction response in an older man without wall motion abnormalities is expected with aging."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Inconclusive without a rise of 5%.** No minimum rise is required in older men, in whom a flat response is considered normal."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**In healthy older men the ejection fraction rises little from rest to peak exercise, and a flat response is normal. New wall motion abnormalities would be abnormal at any age.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Ischemia until proven otherwise reflects the rise expected in young adults, but older men normally show a flat response.\n\nReference · Hazzard 8e, ch. 73, pp. 1123 and 1127."
+      }
+    ],
+    "content_changed": true
+  },
+  {
+    "id": "mcq-4e2417775585d9f2c69c5ea2",
+    "sourceIndex": 6905,
+    "kind": "practice",
+    "q": "An 86-year-old woman has recurrent near-syncope, a pulse of 64 beats/min and an apical systolic murmur. Echocardiography shows dense posterior mitral annular calcium, a small regurgitant jet and a mean inflow gradient of 3 mm Hg. Her resting tracing shows delayed conduction. Which abnormality should be sought during an episode?",
+    "o": [
+      "Isolated ventricular premature beats",
+      "Intermittent atrioventricular block",
+      "Paroxysmal atrial fibrillation",
+      "Hemodynamically important mitral stenosis"
+    ],
+    "c": 1,
+    "accepted": [
+      1
+    ],
+    "t": "Hazzard",
+    "explanation": "**Gross mitral annular calcification is associated with atrioventricular and bundle branch block, while important mitral obstruction is uncommon.**\n\n**A. Isolated ventricular premature beats.** Single ventricular ectopic beats during exertion are common even in screened adults over 80 and have limited specificity.\n**B. Intermittent atrioventricular block.** The conspicuous annular deposit makes associated conduction block particularly relevant in a patient with transient symptoms.\n**C. Paroxysmal atrial fibrillation.** Atrial enlargement can predispose to this rhythm, whereas the prominent structural finding here is annular calcium.\n**D. Hemodynamically important mitral stenosis.** Extensive annular calcium rarely produces significant obstruction and the low gradient gives little support for it.\n\nTrap: Important mitral stenosis seems plausible with extensive calcium, but modest regurgitation and conduction defects are more typical.\n\nReference · Hazzard 8e, Ch. 73, pp. 1118, 1119, 1122.",
     "ref": "Hazzard 8e, Ch. 73, pp. 1118, 1119, 1122",
     "images": [],
     "topic": 81,
@@ -476412,9 +476444,12 @@
     "chapterTitle": "The Aging Cardiovascular System",
     "sourceType": "Hazzard practice",
     "sourceChecked": {
+      "release": "practice-laneC-4",
+      "route": "practice-laneC",
       "source": "Hazzard 8e",
       "locator": "Ch. 73, pp. 1118, 1119, 1122",
-      "outcome": "VERIFIED"
+      "outcome": "VERIFIED",
+      "changedAt": "2026-12-16T06:50:24+00:00"
     },
     "optionRationales": [
       [
@@ -476428,14 +476463,14 @@
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Paroxysmal atrial fibrillation.** Atrial enlargement can predispose to this rhythm, whereas the prominent structural finding here is annular calcium."
+          "body": ". Intermittent atrioventricular block.** The conspicuous annular deposit makes associated conduction block particularly relevant in a patient with transient symptoms."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Intermittent atrioventricular block.** The conspicuous annular deposit makes associated conduction block particularly relevant in a patient with transient symptoms."
+          "body": ". Paroxysmal atrial fibrillation.** Atrial enlargement can predispose to this rhythm, whereas the prominent structural finding here is annular calcium."
         }
       ],
       [
@@ -476473,7 +476508,8 @@
       {
         "text": "\nTrap: Important mitral stenosis seems plausible with extensive calcium, but modest regurgitation and conduction defects are more typical.\n\nReference · Hazzard 8e, Ch. 73, pp. 1118, 1119, 1122."
       }
-    ]
+    ],
+    "content_changed": true
   },
   {
     "id": "mcq-cac62ce10f741134936725a9",
@@ -577352,6 +577388,1678 @@
     "sourceChecked": {
       "source": "Hazzard 8e",
       "locator": "ch. 9, p. 142",
+      "outcome": "VERIFIED"
+    }
+  },
+  {
+    "id": "mcq-4b42c4c63da8f2b01ef453f6",
+    "sourceIndex": 30069,
+    "kind": "practice",
+    "q": "A 64-year-old man has a moderately dilated left atrium on an echocardiogram ordered for a murmur. Valves and ejection fraction are normal, and he has no symptoms. The report calls the atrial size an age-related change. How should the finding be handled?",
+    "o": [
+      "Look for hypertension and diastolic disease",
+      "Accept it as a normal change for his age",
+      "Repeat the echocardiogram at age 70",
+      "Start anticoagulation because of stroke risk"
+    ],
+    "c": 0,
+    "accepted": [
+      0
+    ],
+    "t": "Hazzard",
+    "explanation": "**A larger left atrium can come from aging alone after 70, but frank enlargement before 70 may reflect disease. Age and disease add to left atrial size over time.**\n\n**A. Look for hypertension and diastolic disease.** At 64 a frankly dilated left atrium may reflect disease, so causes of raised filling pressure such as hypertension are sought.\n**B. Accept it as a normal change for his age.** Aging alone explains a larger left atrium after 70, not frank dilation at 64.\n**C. Repeat the echocardiogram at age 70.** Waiting for age 70 misreads the threshold, which separates likely disease before 70 from possible aging after it.\n**D. Start anticoagulation because of stroke risk.** Left atrial size is associated with stroke risk, yet the first task is to find the cause of the dilation.\n\nTrap: Accept it as a normal change for his age follows the report, but frank dilation before 70 may reflect disease.\n\nReference · Hazzard 8e, ch. 73, p. 1118.",
+    "ref": "Hazzard 8e, ch. 73, p. 1118",
+    "images": [],
+    "topic": 81,
+    "law": false,
+    "chapter": "73",
+    "chapterTitle": "The Aging Cardiovascular System",
+    "sourceType": "Hazzard practice",
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Look for hypertension and diastolic disease.** At 64 a frankly dilated left atrium may reflect disease, so causes of raised filling pressure such as hypertension are sought."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Accept it as a normal change for his age.** Aging alone explains a larger left atrium after 70, not frank dilation at 64."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Repeat the echocardiogram at age 70.** Waiting for age 70 misreads the threshold, which separates likely disease before 70 from possible aging after it."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Start anticoagulation because of stroke risk.** Left atrial size is associated with stroke risk, yet the first task is to find the cause of the dilation."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**A larger left atrium can come from aging alone after 70, but frank enlargement before 70 may reflect disease. Age and disease add to left atrial size over time.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Accept it as a normal change for his age follows the report, but frank dilation before 70 may reflect disease.\n\nReference · Hazzard 8e, ch. 73, p. 1118."
+      }
+    ],
+    "sourceChecked": {
+      "source": "Hazzard 8e",
+      "locator": "ch. 73, p. 1118",
+      "outcome": "VERIFIED"
+    }
+  },
+  {
+    "id": "mcq-5fcf82247dbafa3e79bda559",
+    "sourceIndex": 30070,
+    "kind": "practice",
+    "q": "An 84-year-old woman with treated hypertension has an echocardiogram after a fall. It shows mild disproportionate thickening of the basal interventricular wall with a normal resting outflow gradient. She has no relatives with heart muscle disease. How should this finding be described?",
+    "o": [
+      "Sigmoid septum of old age",
+      "Hypertrophic cardiomyopathy",
+      "Infiltrative amyloid cardiomyopathy",
+      "Lipomatous septal hypertrophy"
+    ],
+    "c": 0,
+    "accepted": [
+      0
+    ],
+    "t": "Hazzard",
+    "explanation": "**Mild disproportionate thickening of the basal septum is common in older hearts and is called a sigmoid or senile septum. It can confound the diagnosis of hypertrophic cardiomyopathy and may reflect hypertension.**\n\n**A. Sigmoid septum of old age.** Mild basal septal thickening without obstruction in an older person is the sigmoid septum, which may reflect her hypertension.\n**B. Hypertrophic cardiomyopathy.** The sigmoid septum can mimic hypertrophic cardiomyopathy, but mild basal thickening without a family history favors the age-related form.\n**C. Infiltrative amyloid cardiomyopathy.** Systemic amyloid infiltration is far less common than amyloid limited to the atria and leads to progressive heart failure.\n**D. Lipomatous septal hypertrophy.** Lipomatous hypertrophy affects the atrial septum with a characteristic dumbbell shape, not the basal ventricular septum.\n\nTrap: Hypertrophic cardiomyopathy is the familiar label for septal thickening, but the sigmoid septum of older hearts can mimic it.\n\nReference · Hazzard 8e, ch. 73, pp. 1117 and 1119–1120.",
+    "ref": "Hazzard 8e, ch. 73, pp. 1117 and 1119–1120",
+    "images": [],
+    "topic": 81,
+    "law": false,
+    "chapter": "73",
+    "chapterTitle": "The Aging Cardiovascular System",
+    "sourceType": "Hazzard practice",
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Sigmoid septum of old age.** Mild basal septal thickening without obstruction in an older person is the sigmoid septum, which may reflect her hypertension."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Hypertrophic cardiomyopathy.** The sigmoid septum can mimic hypertrophic cardiomyopathy, but mild basal thickening without a family history favors the age-related form."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Infiltrative amyloid cardiomyopathy.** Systemic amyloid infiltration is far less common than amyloid limited to the atria and leads to progressive heart failure."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Lipomatous septal hypertrophy.** Lipomatous hypertrophy affects the atrial septum with a characteristic dumbbell shape, not the basal ventricular septum."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**Mild disproportionate thickening of the basal septum is common in older hearts and is called a sigmoid or senile septum. It can confound the diagnosis of hypertrophic cardiomyopathy and may reflect hypertension.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Hypertrophic cardiomyopathy is the familiar label for septal thickening, but the sigmoid septum of older hearts can mimic it.\n\nReference · Hazzard 8e, ch. 73, pp. 1117 and 1119–1120."
+      }
+    ],
+    "sourceChecked": {
+      "source": "Hazzard 8e",
+      "locator": "ch. 73, pp. 1117 and 1119–1120",
+      "outcome": "VERIFIED"
+    }
+  },
+  {
+    "id": "mcq-f4fe246d5e8c312840aaa26b",
+    "sourceIndex": 30071,
+    "kind": "practice",
+    "q": "An 82-year-old man has an echocardiogram before hip surgery. It shows trace mitral and tricuspid regurgitation and a normal ejection fraction. He walks daily and has no symptoms. What should be done about these findings?",
+    "o": [
+      "Serial echocardiograms every year",
+      "Treat as early valvular heart disease",
+      "Cardiology review before the surgery",
+      "No specific valve follow-up"
+    ],
+    "c": 3,
+    "accepted": [
+      3
+    ],
+    "t": "Hazzard",
+    "explanation": "**Mild valvular regurgitation develops with normal aging and needs no specific follow-up, unlike stenosis or significant regurgitation.**\n\n**A. Serial echocardiograms every year.** Annual imaging suits progressive valve disease, whereas trace regurgitation is an age-related change.\n**B. Treat as early valvular heart disease.** Valvular regurgitation develops as part of aging, unlike stenosis, which reflects disease.\n**C. Cardiology review before the surgery.** Mild regurgitation is an expected age-related change, so it is no reason to delay surgery for cardiac review.\n**D. No specific valve follow-up.** Trace regurgitation of the mitral and tricuspid valves is among the expected age-related changes in cardiac function.\n\nTrap: Serial echocardiograms every year feel safe, but trace regurgitation is an expected change of aging.\n\nReference · Hazzard 8e, ch. 73, p. 1121, Table 73-2.",
+    "ref": "Hazzard 8e, ch. 73, p. 1121, Table 73-2",
+    "images": [],
+    "topic": 81,
+    "law": false,
+    "chapter": "73",
+    "chapterTitle": "The Aging Cardiovascular System",
+    "sourceType": "Hazzard practice",
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Serial echocardiograms every year.** Annual imaging suits progressive valve disease, whereas trace regurgitation is an age-related change."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Treat as early valvular heart disease.** Valvular regurgitation develops as part of aging, unlike stenosis, which reflects disease."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Cardiology review before the surgery.** Mild regurgitation is an expected age-related change, so it is no reason to delay surgery for cardiac review."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". No specific valve follow-up.** Trace regurgitation of the mitral and tricuspid valves is among the expected age-related changes in cardiac function."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**Mild valvular regurgitation develops with normal aging and needs no specific follow-up, unlike stenosis or significant regurgitation.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Serial echocardiograms every year feel safe, but trace regurgitation is an expected change of aging.\n\nReference · Hazzard 8e, ch. 73, p. 1121, Table 73-2."
+      }
+    ],
+    "sourceChecked": {
+      "source": "Hazzard 8e",
+      "locator": "ch. 73, p. 1121, Table 73-2",
+      "outcome": "VERIFIED"
+    }
+  },
+  {
+    "id": "mcq-41fbbe7385e4a123c7bc4926",
+    "sourceIndex": 30072,
+    "kind": "practice",
+    "q": "An 85-year-old woman has a preoperative electrocardiogram showing sinus rhythm at 68 beats/min, a mildly prolonged PR interval, a slightly wider ventricular complex (QRS) and left axis deviation. She has no syncope or chest pain. What do these findings call for?",
+    "o": [
+      "Ambulatory rhythm monitoring",
+      "No action beyond routine care",
+      "Referral for a pacemaker",
+      "An echocardiogram for heart disease"
+    ],
+    "c": 1,
+    "accepted": [
+      1
+    ],
+    "t": "Hazzard",
+    "explanation": "**Mild prolongation of the PR and QT intervals, a wider ventricular complex (QRS) and left axis deviation are age-related changes. Without symptoms they need no further action.**\n\n**A. Ambulatory rhythm monitoring.** Monitoring is for symptoms such as syncope, whereas these interval changes are expected with age.\n**B. No action beyond routine care.** Each finding is among the age-related changes in cardiovascular physiology, and she has no symptoms suggesting conduction disease.\n**C. Referral for a pacemaker.** Age-related interval prolongation and left axis deviation are expected findings, not indications for pacing.\n**D. An echocardiogram for heart disease.** Left axis deviation is an expected age-related change rather than a marker of structural disease.\n\nTrap: Ambulatory rhythm monitoring seems cautious, but these changes are part of normal aging.\n\nReference · Hazzard 8e, ch. 73, p. 1121, Table 73-2.",
+    "ref": "Hazzard 8e, ch. 73, p. 1121, Table 73-2",
+    "images": [],
+    "topic": 81,
+    "law": false,
+    "chapter": "73",
+    "chapterTitle": "The Aging Cardiovascular System",
+    "sourceType": "Hazzard practice",
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Ambulatory rhythm monitoring.** Monitoring is for symptoms such as syncope, whereas these interval changes are expected with age."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". No action beyond routine care.** Each finding is among the age-related changes in cardiovascular physiology, and she has no symptoms suggesting conduction disease."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Referral for a pacemaker.** Age-related interval prolongation and left axis deviation are expected findings, not indications for pacing."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". An echocardiogram for heart disease.** Left axis deviation is an expected age-related change rather than a marker of structural disease."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**Mild prolongation of the PR and QT intervals, a wider ventricular complex (QRS) and left axis deviation are age-related changes. Without symptoms they need no further action.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Ambulatory rhythm monitoring seems cautious, but these changes are part of normal aging.\n\nReference · Hazzard 8e, ch. 73, p. 1121, Table 73-2."
+      }
+    ],
+    "sourceChecked": {
+      "source": "Hazzard 8e",
+      "locator": "ch. 73, p. 1121, Table 73-2",
+      "outcome": "VERIFIED"
+    }
+  },
+  {
+    "id": "mcq-6ce2e65265343bb36510369e",
+    "sourceIndex": 30073,
+    "kind": "practice",
+    "q": "An 81-year-old man attending a fitness assessment has a soft fourth heart sound at the apex. Blood pressure is 128/74 mm Hg, there are no murmurs, and he walks 3 km daily without symptoms. How should the fourth heart sound be interpreted?",
+    "o": [
+      "Early systolic heart failure",
+      "Pseudonormal filling from high pressure",
+      "Greater reliance on atrial filling",
+      "Active ischemia of the left ventricle"
+    ],
+    "c": 2,
+    "accepted": [
+      2
+    ],
+    "t": "Hazzard",
+    "explanation": "**After age 75 a fourth heart sound reflects the increased contribution of atrial contraction to ventricular filling. Slower early relaxation makes filling depend more on late atrial systole.**\n\n**A. Early systolic heart failure.** Systolic function at rest is unchanged by aging, and he has no symptoms of heart failure.\n**B. Pseudonormal filling from high pressure.** Pseudonormal filling marks raised atrial pressure tipping into heart failure, unlike his symptom-free fitness.\n**C. Greater reliance on atrial filling.** Slower early relaxation shifts filling toward atrial contraction, and an atrial gallop is its examination sign after 75.\n**D. Active ischemia of the left ventricle.** Ischemia is shown by new wall motion abnormalities or symptoms, whereas he is active and symptom free.\n\nTrap: Early systolic heart failure is tempting for an extra heart sound, but a fourth sound after 75 reflects normal atrial dependence.\n\nReference · Hazzard 8e, ch. 73, pp. 1123 and 1127.",
+    "ref": "Hazzard 8e, ch. 73, pp. 1123 and 1127",
+    "images": [],
+    "topic": 81,
+    "law": false,
+    "chapter": "73",
+    "chapterTitle": "The Aging Cardiovascular System",
+    "sourceType": "Hazzard practice",
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Early systolic heart failure.** Systolic function at rest is unchanged by aging, and he has no symptoms of heart failure."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Pseudonormal filling from high pressure.** Pseudonormal filling marks raised atrial pressure tipping into heart failure, unlike his symptom-free fitness."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Greater reliance on atrial filling.** Slower early relaxation shifts filling toward atrial contraction, and an atrial gallop is its examination sign after 75."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Active ischemia of the left ventricle.** Ischemia is shown by new wall motion abnormalities or symptoms, whereas he is active and symptom free."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**After age 75 a fourth heart sound reflects the increased contribution of atrial contraction to ventricular filling. Slower early relaxation makes filling depend more on late atrial systole.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Early systolic heart failure is tempting for an extra heart sound, but a fourth sound after 75 reflects normal atrial dependence.\n\nReference · Hazzard 8e, ch. 73, pp. 1123 and 1127."
+      }
+    ],
+    "sourceChecked": {
+      "source": "Hazzard 8e",
+      "locator": "ch. 73, pp. 1123 and 1127",
+      "outcome": "VERIFIED"
+    }
+  },
+  {
+    "id": "mcq-e0bf606631d39d978d9c5c9e",
+    "sourceIndex": 30074,
+    "kind": "practice",
+    "q": "An 80-year-old woman with no cardiac symptoms has an echocardiogram after a transient ischemic attack. Ejection fraction is 64%, filling pressures are normal, and late atrial filling exceeds early filling within the range for healthy people her age. The draft report calls it diastolic dysfunction. How should it be reported?",
+    "o": [
+      "Grade 1 diastolic dysfunction",
+      "Delayed relaxation, normal for age",
+      "Heart failure with preserved fraction",
+      "Pseudonormal filling pattern"
+    ],
+    "c": 1,
+    "accepted": [
+      1
+    ],
+    "t": "Hazzard",
+    "explanation": "**Doppler filling within the normative range for age should be considered normal. Describe it as delayed relaxation or normal for age, because terms denoting abnormality are inconsistent with aging principles.**\n\n**A. Grade 1 diastolic dysfunction.** Labeling an age-normal pattern as dysfunction denotes abnormality, which is inconsistent with aging principles.\n**B. Delayed relaxation, normal for age.** Her pattern lies within the normative range for her age, so it is described as delayed relaxation or normal for age.\n**C. Heart failure with preserved fraction.** Her filling pattern lies within the normal range for her age, and she has no congestion to suggest heart failure.\n**D. Pseudonormal filling pattern.** Pseudonormal filling shows early filling rising again under high atrial pressure, not dominant late filling.\n\nTrap: Grade 1 diastolic dysfunction is common report wording, but it labels an age-normal pattern as abnormal.\n\nReference · Hazzard 8e, ch. 73, p. 1123.",
+    "ref": "Hazzard 8e, ch. 73, p. 1123",
+    "images": [],
+    "topic": 81,
+    "law": false,
+    "chapter": "73",
+    "chapterTitle": "The Aging Cardiovascular System",
+    "sourceType": "Hazzard practice",
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Grade 1 diastolic dysfunction.** Labeling an age-normal pattern as dysfunction denotes abnormality, which is inconsistent with aging principles."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Delayed relaxation, normal for age.** Her pattern lies within the normative range for her age, so it is described as delayed relaxation or normal for age."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Heart failure with preserved fraction.** Her filling pattern lies within the normal range for her age, and she has no congestion to suggest heart failure."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Pseudonormal filling pattern.** Pseudonormal filling shows early filling rising again under high atrial pressure, not dominant late filling."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**Doppler filling within the normative range for age should be considered normal. Describe it as delayed relaxation or normal for age, because terms denoting abnormality are inconsistent with aging principles.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Grade 1 diastolic dysfunction is common report wording, but it labels an age-normal pattern as abnormal.\n\nReference · Hazzard 8e, ch. 73, p. 1123."
+      }
+    ],
+    "sourceChecked": {
+      "source": "Hazzard 8e",
+      "locator": "ch. 73, p. 1123",
+      "outcome": "VERIFIED"
+    }
+  },
+  {
+    "id": "mcq-5368e6801e608fd6d7401c21",
+    "sourceIndex": 30075,
+    "kind": "practice",
+    "q": "A 78-year-old man has exertional breathlessness and leg swelling for 3 months. His echocardiogram shows a restrictive mitral filling pattern, well outside the normal range for his age, with a preserved ejection fraction. Which interpretation fits?",
+    "o": [
+      "Expected filling pattern of old age",
+      "Diastolic disease, not normal aging",
+      "Age-related atrial remodeling alone",
+      "Benign finding needing no follow-up"
+    ],
+    "c": 1,
+    "accepted": [
+      1
+    ],
+    "t": "Hazzard",
+    "explanation": "**Filling patterns outside the age-specific normal range are abnormal regardless of age. Restrictive and pseudonormal patterns differ more from the expected pattern and are more specific for disease in older patients.**\n\n**A. Expected filling pattern of old age.** Healthy aging shifts filling toward late atrial contraction, which differs from a restrictive pattern.\n**B. Diastolic disease, not normal aging.** A restrictive pattern outside his age range with congestion indicates disease, here heart failure with preserved ejection fraction.\n**C. Age-related atrial remodeling alone.** Atrial size alone cannot discriminate types of cardiac dysfunction, and his filling pattern is itself abnormal.\n**D. Benign finding needing no follow-up.** Findings outside the normal range for age are abnormal regardless of age and need evaluation.\n\nTrap: Expected filling pattern of old age is a safe reading for delayed relaxation, but a restrictive pattern is abnormal at any age.\n\nReference · Hazzard 8e, ch. 73, pp. 1118 and 1123.",
+    "ref": "Hazzard 8e, ch. 73, pp. 1118 and 1123",
+    "images": [],
+    "topic": 81,
+    "law": false,
+    "chapter": "73",
+    "chapterTitle": "The Aging Cardiovascular System",
+    "sourceType": "Hazzard practice",
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Expected filling pattern of old age.** Healthy aging shifts filling toward late atrial contraction, which differs from a restrictive pattern."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Diastolic disease, not normal aging.** A restrictive pattern outside his age range with congestion indicates disease, here heart failure with preserved ejection fraction."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Age-related atrial remodeling alone.** Atrial size alone cannot discriminate types of cardiac dysfunction, and his filling pattern is itself abnormal."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Benign finding needing no follow-up.** Findings outside the normal range for age are abnormal regardless of age and need evaluation."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**Filling patterns outside the age-specific normal range are abnormal regardless of age. Restrictive and pseudonormal patterns differ more from the expected pattern and are more specific for disease in older patients.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Expected filling pattern of old age is a safe reading for delayed relaxation, but a restrictive pattern is abnormal at any age.\n\nReference · Hazzard 8e, ch. 73, pp. 1118 and 1123."
+      }
+    ],
+    "sourceChecked": {
+      "source": "Hazzard 8e",
+      "locator": "ch. 73, pp. 1118 and 1123",
+      "outcome": "VERIFIED"
+    }
+  },
+  {
+    "id": "mcq-7eda65d5c5c91a584db965d2",
+    "sourceIndex": 30076,
+    "kind": "practice",
+    "q": "An 83-year-old woman without cardiac history has a treadmill test before an exercise program. At peak exercise she has several isolated ventricular premature beats, with no ST changes or symptoms. Resting echocardiography is normal. What is the next step?",
+    "o": [
+      "Coronary angiography before training",
+      "Start a beta-blocker and retest",
+      "Implant a loop recorder for ectopy",
+      "Let her start training as planned"
+    ],
+    "c": 3,
+    "accepted": [
+      3
+    ],
+    "t": "Hazzard",
+    "explanation": "**Isolated ventricular ectopic beats during exercise occur in more than half of healthy adults older than 80 and are considered part of normal aging.**\n\n**A. Coronary angiography before training.** Ventricular ectopy at exercise is common in healthy screened older adults, so it alone does not justify invasive testing.\n**B. Start a beta-blocker and retest.** Ectopy of this kind is a normal aging process rather than a treatment target.\n**C. Implant a loop recorder for ectopy.** Long-term rhythm monitoring is unnecessary for ectopy that occurs in most healthy people of her age.\n**D. Let her start training as planned.** Isolated ventricular ectopy at peak exercise is a normal finding at her age, so the program can go ahead.\n\nTrap: Coronary angiography before training seems cautious, but isolated exercise ectopy is common in healthy people over 80.\n\nReference · Hazzard 8e, ch. 73, p. 1122.",
+    "ref": "Hazzard 8e, ch. 73, p. 1122",
+    "images": [],
+    "topic": 81,
+    "law": false,
+    "chapter": "73",
+    "chapterTitle": "The Aging Cardiovascular System",
+    "sourceType": "Hazzard practice",
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Coronary angiography before training.** Ventricular ectopy at exercise is common in healthy screened older adults, so it alone does not justify invasive testing."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Start a beta-blocker and retest.** Ectopy of this kind is a normal aging process rather than a treatment target."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Implant a loop recorder for ectopy.** Long-term rhythm monitoring is unnecessary for ectopy that occurs in most healthy people of her age."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Let her start training as planned.** Isolated ventricular ectopy at peak exercise is a normal finding at her age, so the program can go ahead."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**Isolated ventricular ectopic beats during exercise occur in more than half of healthy adults older than 80 and are considered part of normal aging.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Coronary angiography before training seems cautious, but isolated exercise ectopy is common in healthy people over 80.\n\nReference · Hazzard 8e, ch. 73, p. 1122."
+      }
+    ],
+    "sourceChecked": {
+      "source": "Hazzard 8e",
+      "locator": "ch. 73, p. 1122",
+      "outcome": "VERIFIED"
+    }
+  },
+  {
+    "id": "mcq-027eec91f0682e861b012f93",
+    "sourceIndex": 30077,
+    "kind": "practice",
+    "q": "An 81-year-old man with leg edema has an echocardiogram. It shows an akinetic inferior wall with an ejection fraction of 50%. He has diabetes, smoked for years and has never had chest pain. How should the wall motion finding be handled?",
+    "o": [
+      "Attribute it to normal cardiac aging",
+      "Repeat the echocardiogram in a year",
+      "Investigate for coronary heart disease",
+      "Nonuniform contraction of the aged heart"
+    ],
+    "c": 2,
+    "accepted": [
+      2
+    ],
+    "t": "Hazzard",
+    "explanation": "**Wall motion abnormalities should not be considered normal, even in very old adults. An akinetic wall with an ejection fraction of 50% is rarely found without coronary heart disease.**\n\n**A. Attribute it to normal cardiac aging.** Wall motion abnormalities are not considered normal, even in very old adults.\n**B. Repeat the echocardiogram in a year.** Delaying a year leaves a likely coronary cause unexamined, because unexpected abnormalities are rare without coronary disease.\n**C. Investigate for coronary heart disease.** An akinetic segment is not an aging change and, with diabetes and smoking, points to coronary heart disease.\n**D. Nonuniform contraction of the aged heart.** Aging makes contraction and relaxation less uniform across segments, but it does not produce an akinetic wall.\n\nTrap: Attribute it to normal cardiac aging is tempting at 81, but wall motion abnormalities are not normal at any age.\n\nReference · Hazzard 8e, ch. 73, pp. 1123–1124.",
+    "ref": "Hazzard 8e, ch. 73, pp. 1123–1124",
+    "images": [],
+    "topic": 81,
+    "law": false,
+    "chapter": "73",
+    "chapterTitle": "The Aging Cardiovascular System",
+    "sourceType": "Hazzard practice",
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Attribute it to normal cardiac aging.** Wall motion abnormalities are not considered normal, even in very old adults."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Repeat the echocardiogram in a year.** Delaying a year leaves a likely coronary cause unexamined, because unexpected abnormalities are rare without coronary disease."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Investigate for coronary heart disease.** An akinetic segment is not an aging change and, with diabetes and smoking, points to coronary heart disease."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Nonuniform contraction of the aged heart.** Aging makes contraction and relaxation less uniform across segments, but it does not produce an akinetic wall."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**Wall motion abnormalities should not be considered normal, even in very old adults. An akinetic wall with an ejection fraction of 50% is rarely found without coronary heart disease.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Attribute it to normal cardiac aging is tempting at 81, but wall motion abnormalities are not normal at any age.\n\nReference · Hazzard 8e, ch. 73, pp. 1123–1124."
+      }
+    ],
+    "sourceChecked": {
+      "source": "Hazzard 8e",
+      "locator": "ch. 73, pp. 1123–1124",
+      "outcome": "VERIFIED"
+    }
+  },
+  {
+    "id": "mcq-5f67fdb56e7f304741751590",
+    "sourceIndex": 30078,
+    "kind": "practice",
+    "q": "A 74-year-old woman with obesity, hypertension and heart failure with preserved ejection fraction is breathless on exertion despite controlled blood pressure. Invasive testing showed raised left-sided filling pressures. She asks what she can do herself. Which measure targets her filling pressures?",
+    "o": [
+      "Two years of intense endurance training",
+      "Avoiding exercise to spare the heart",
+      "A supervised program of weight loss",
+      "Waiting, as aging stiffness is fixed"
+    ],
+    "c": 2,
+    "accepted": [
+      2
+    ],
+    "t": "Hazzard",
+    "explanation": "**Intentional weight loss lowers invasively measured left-sided filling pressures. Age-related diastolic impairment may be modifiable with lifestyle interventions.**\n\n**A. Two years of intense endurance training.** Long, intense training improved diastolic stiffness in middle-aged adults but not in older adults.\n**B. Avoiding exercise to spare the heart.** Greater lifetime exercise is linked to more favorable diastolic function, so avoiding activity is counterproductive.\n**C. A supervised program of weight loss.** Intentional weight loss reduces invasively measured left-sided filling pressures, the abnormality limiting her.\n**D. Waiting, as aging stiffness is fixed.** Age-related diastolic impairment may be modifiable with lifestyle interventions, so waiting is not justified.\n\nTrap: Two years of intense endurance training sounds powerful, but it improved stiffness in middle age, not in older adults.\n\nReference · Hazzard 8e, ch. 73, p. 1123.",
+    "ref": "Hazzard 8e, ch. 73, p. 1123",
+    "images": [],
+    "topic": 81,
+    "law": false,
+    "chapter": "73",
+    "chapterTitle": "The Aging Cardiovascular System",
+    "sourceType": "Hazzard practice",
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Two years of intense endurance training.** Long, intense training improved diastolic stiffness in middle-aged adults but not in older adults."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Avoiding exercise to spare the heart.** Greater lifetime exercise is linked to more favorable diastolic function, so avoiding activity is counterproductive."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". A supervised program of weight loss.** Intentional weight loss reduces invasively measured left-sided filling pressures, the abnormality limiting her."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Waiting, as aging stiffness is fixed.** Age-related diastolic impairment may be modifiable with lifestyle interventions, so waiting is not justified."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**Intentional weight loss lowers invasively measured left-sided filling pressures. Age-related diastolic impairment may be modifiable with lifestyle interventions.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Two years of intense endurance training sounds powerful, but it improved stiffness in middle age, not in older adults.\n\nReference · Hazzard 8e, ch. 73, p. 1123."
+      }
+    ],
+    "sourceChecked": {
+      "source": "Hazzard 8e",
+      "locator": "ch. 73, p. 1123",
+      "outcome": "VERIFIED"
+    }
+  },
+  {
+    "id": "mcq-f5b1ceda59b12245f1ad5425",
+    "sourceIndex": 30079,
+    "kind": "practice",
+    "q": "An 86-year-old woman with hypertension was stable until new atrial fibrillation began 2 days ago. She is now breathless at rest with crackles, although her rate is 95 beats/min and ejection fraction 60%. Which age-related change best explains her decompensation?",
+    "o": [
+      "Loss of sinoatrial pacemaker cells",
+      "Reliance on late diastolic filling",
+      "Reduced beta-adrenergic response",
+      "Decline in resting ejection fraction"
+    ],
+    "c": 1,
+    "accepted": [
+      1
+    ],
+    "t": "Hazzard",
+    "explanation": "**Slower early relaxation makes the older ventricle depend on atrial contraction in late diastole, a contribution lost in atrial fibrillation.**\n\n**A. Loss of sinoatrial pacemaker cells.** Pacemaker cell loss affects the sinoatrial node and rate, not filling during atrial fibrillation.\n**B. Reliance on late diastolic filling.** With reduced early filling, her ventricle relied on atrial systole, and atrial fibrillation removed it.\n**C. Reduced beta-adrenergic response.** Blunted adrenergic response limits heart rate rises, but her rate is already 95 beats/min.\n**D. Decline in resting ejection fraction.** Resting ejection fraction does not decline with healthy aging, and hers is 60%.\n\nTrap: Reduced beta-adrenergic response is real in older hearts, but it does not explain congestion at a rate of 95 beats/min.\n\nReference · Hazzard 8e, ch. 73, pp. 1117–1118 and 1123.",
+    "ref": "Hazzard 8e, ch. 73, pp. 1117–1118 and 1123",
+    "images": [],
+    "topic": 81,
+    "law": false,
+    "chapter": "73",
+    "chapterTitle": "The Aging Cardiovascular System",
+    "sourceType": "Hazzard practice",
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Loss of sinoatrial pacemaker cells.** Pacemaker cell loss affects the sinoatrial node and rate, not filling during atrial fibrillation."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Reliance on late diastolic filling.** With reduced early filling, her ventricle relied on atrial systole, and atrial fibrillation removed it."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Reduced beta-adrenergic response.** Blunted adrenergic response limits heart rate rises, but her rate is already 95 beats/min."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Decline in resting ejection fraction.** Resting ejection fraction does not decline with healthy aging, and hers is 60%."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**Slower early relaxation makes the older ventricle depend on atrial contraction in late diastole, a contribution lost in atrial fibrillation.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Reduced beta-adrenergic response is real in older hearts, but it does not explain congestion at a rate of 95 beats/min.\n\nReference · Hazzard 8e, ch. 73, pp. 1117–1118 and 1123."
+      }
+    ],
+    "sourceChecked": {
+      "source": "Hazzard 8e",
+      "locator": "ch. 73, pp. 1117–1118 and 1123",
+      "outcome": "VERIFIED"
+    }
+  },
+  {
+    "id": "mcq-334be4db216745567fa1d574",
+    "sourceIndex": 30080,
+    "kind": "practice",
+    "q": "An 83-year-old man has an echocardiogram after a fall. The left ventricle is dilated with an ejection fraction of 40%, and he reports reduced exercise tolerance over a year. His daughter suggests the heart simply enlarges with age. Which response is correct?",
+    "o": [
+      "Aging enlarges the ventricle this way",
+      "Aging lowers ejection fraction to 40%",
+      "Aging dilates both ventricles equally",
+      "Aging shrinks rather than enlarges it"
+    ],
+    "c": 3,
+    "accepted": [
+      3
+    ],
+    "t": "Hazzard",
+    "explanation": "**Left ventricular cavity size decreases with aging, and resting ejection fraction is unchanged. A dilated ventricle with an ejection fraction of 40% indicates disease.**\n\n**A. Aging enlarges the ventricle this way.** Aging decreases left ventricular cavity size and shortens the long axis.\n**B. Aging lowers ejection fraction to 40%.** Healthy aging does not reduce resting ejection fraction, so 40% indicates systolic dysfunction.\n**C. Aging dilates both ventricles equally.** Right ventricular size shows no significant difference with aging, and the left ventricle becomes smaller.\n**D. Aging shrinks rather than enlarges it.** The left ventricular cavity becomes smaller with age, so dilation points to cardiomyopathy or ischemic disease.\n\nTrap: Aging enlarges the ventricle this way echoes the daughter's belief, but the aged ventricle is smaller, not larger.\n\nReference · Hazzard 8e, ch. 73, pp. 1116 and 1123–1124.",
+    "ref": "Hazzard 8e, ch. 73, pp. 1116 and 1123–1124",
+    "images": [],
+    "topic": 81,
+    "law": false,
+    "chapter": "73",
+    "chapterTitle": "The Aging Cardiovascular System",
+    "sourceType": "Hazzard practice",
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Aging enlarges the ventricle this way.** Aging decreases left ventricular cavity size and shortens the long axis."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Aging lowers ejection fraction to 40%.** Healthy aging does not reduce resting ejection fraction, so 40% indicates systolic dysfunction."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Aging dilates both ventricles equally.** Right ventricular size shows no significant difference with aging, and the left ventricle becomes smaller."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Aging shrinks rather than enlarges it.** The left ventricular cavity becomes smaller with age, so dilation points to cardiomyopathy or ischemic disease."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**Left ventricular cavity size decreases with aging, and resting ejection fraction is unchanged. A dilated ventricle with an ejection fraction of 40% indicates disease.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Aging enlarges the ventricle this way echoes the daughter's belief, but the aged ventricle is smaller, not larger.\n\nReference · Hazzard 8e, ch. 73, pp. 1116 and 1123–1124."
+      }
+    ],
+    "sourceChecked": {
+      "source": "Hazzard 8e",
+      "locator": "ch. 73, pp. 1116 and 1123–1124",
+      "outcome": "VERIFIED"
+    }
+  },
+  {
+    "id": "mcq-78f8d8d37c9927806327c1e2",
+    "sourceIndex": 30081,
+    "kind": "practice",
+    "q": "A 79-year-old woman asks whether a coronary calcium score should guide her statin decision. She has calcified aortic cusps and mitral annulus on a prior echocardiogram and has never had chest pain. What should she be told about the score at her age?",
+    "o": [
+      "It is the best test at her age",
+      "Its specificity falls in old age",
+      "Its specificity rises with age",
+      "It mainly measures valve calcium"
+    ],
+    "c": 1,
+    "accepted": [
+      1
+    ],
+    "t": "Hazzard",
+    "explanation": "**Age-related cardiac calcification, including the senile calcification syndrome, may reduce the specificity of the coronary calcium score after age 75.**\n\n**A. It is the best test at her age.** Age-related calcification erodes the score's specificity after 75, making it a weaker test at her age.\n**B. Its specificity falls in old age.** Calcification of the aortic cusps, mitral annulus and coronary arteries with age lowers the score's specificity beyond 75.\n**C. Its specificity rises with age.** Specificity falls rather than rises, because calcification accumulates with age.\n**D. It mainly measures valve calcium.** The score measures coronary calcium, but age-related calcification in older hearts blurs its link to disease.\n\nTrap: It is the best test at her age sounds reassuring, but age-related calcification lowers its specificity after 75.\n\nReference · Hazzard 8e, ch. 73, p. 1120.",
+    "ref": "Hazzard 8e, ch. 73, p. 1120",
+    "images": [],
+    "topic": 81,
+    "law": false,
+    "chapter": "73",
+    "chapterTitle": "The Aging Cardiovascular System",
+    "sourceType": "Hazzard practice",
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". It is the best test at her age.** Age-related calcification erodes the score's specificity after 75, making it a weaker test at her age."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Its specificity falls in old age.** Calcification of the aortic cusps, mitral annulus and coronary arteries with age lowers the score's specificity beyond 75."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Its specificity rises with age.** Specificity falls rather than rises, because calcification accumulates with age."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". It mainly measures valve calcium.** The score measures coronary calcium, but age-related calcification in older hearts blurs its link to disease."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**Age-related cardiac calcification, including the senile calcification syndrome, may reduce the specificity of the coronary calcium score after age 75.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: It is the best test at her age sounds reassuring, but age-related calcification lowers its specificity after 75.\n\nReference · Hazzard 8e, ch. 73, p. 1120."
+      }
+    ],
+    "sourceChecked": {
+      "source": "Hazzard 8e",
+      "locator": "ch. 73, p. 1120",
+      "outcome": "VERIFIED"
+    }
+  },
+  {
+    "id": "mcq-776c784b622bacf4d656cd8c",
+    "sourceIndex": 30082,
+    "kind": "practice",
+    "q": "An 81-year-old man has an embolic-pattern stroke without atrial fibrillation on prolonged monitoring or carotid disease. His transthoracic echocardiogram looks normal. What should be added to the echocardiographic study?",
+    "o": [
+      "Coronary artery calcium scoring",
+      "Exercise stress echocardiography",
+      "Agitated saline bubble contrast",
+      "No further testing at his age"
+    ],
+    "c": 2,
+    "accepted": [
+      2
+    ],
+    "t": "Hazzard",
+    "explanation": "**Paradoxical embolism through a patent foramen ovale can contribute to stroke in older adults, so agitated saline contrast is used even in older patients with atypical stroke.**\n\n**A. Coronary artery calcium scoring.** Calcium scoring addresses coronary risk, not a route for paradoxical embolism.\n**B. Exercise stress echocardiography.** Stress imaging looks for ischemia rather than a right-to-left shunt.\n**C. Agitated saline bubble contrast.** A patent foramen ovale persists in about a fifth of 80-year-olds and is larger in older people, so a bubble study is warranted.\n**D. No further testing at his age.** Paradoxical embolism can contribute to strokes among older adults, not only those under 55.\n\nTrap: No further testing at his age assumes paradoxical embolism is a disease of the young, but it can contribute to stroke in older adults.\n\nReference · Hazzard 8e, ch. 73, p. 1120.",
+    "ref": "Hazzard 8e, ch. 73, p. 1120",
+    "images": [],
+    "topic": 81,
+    "law": false,
+    "chapter": "73",
+    "chapterTitle": "The Aging Cardiovascular System",
+    "sourceType": "Hazzard practice",
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Coronary artery calcium scoring.** Calcium scoring addresses coronary risk, not a route for paradoxical embolism."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Exercise stress echocardiography.** Stress imaging looks for ischemia rather than a right-to-left shunt."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Agitated saline bubble contrast.** A patent foramen ovale persists in about a fifth of 80-year-olds and is larger in older people, so a bubble study is warranted."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". No further testing at his age.** Paradoxical embolism can contribute to strokes among older adults, not only those under 55."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**Paradoxical embolism through a patent foramen ovale can contribute to stroke in older adults, so agitated saline contrast is used even in older patients with atypical stroke.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: No further testing at his age assumes paradoxical embolism is a disease of the young, but it can contribute to stroke in older adults.\n\nReference · Hazzard 8e, ch. 73, p. 1120."
+      }
+    ],
+    "sourceChecked": {
+      "source": "Hazzard 8e",
+      "locator": "ch. 73, p. 1120",
+      "outcome": "VERIFIED"
+    }
+  },
+  {
+    "id": "mcq-73c9df244f6fb4c4b5cdbdff",
+    "sourceIndex": 30083,
+    "kind": "practice",
+    "q": "An 84-year-old woman with obesity has a transthoracic echocardiogram that shows dumbbell-shaped thickening of the interatrial septum. She has no fever, emboli or weight loss. Which explanation is most likely?",
+    "o": [
+      "Lipomatous septal hypertrophy",
+      "A left atrial myxoma on the septum",
+      "Epicardial fat seen as a mass",
+      "A metastatic cardiac tumor"
+    ],
+    "c": 0,
+    "accepted": [
+      0
+    ],
+    "t": "Hazzard",
+    "explanation": "**Lipomatous hypertrophy is an exaggerated age-related fatty infiltration of the atrial septum that can mimic a tumor but has a characteristic dumbbell shape.**\n\n**A. Lipomatous septal hypertrophy.** Dumbbell-shaped septal thickening in an older, obese woman is the typical appearance of lipomatous hypertrophy.\n**B. A left atrial myxoma on the septum.** A tumor is the main mimic, but the dumbbell shape identifies fatty septal infiltration.\n**C. Epicardial fat seen as a mass.** Epicardial fat collects over the right ventricle and atrioventricular groove, not within the atrial septum.\n**D. A metastatic cardiac tumor.** A metastatic tumor is unlikely without systemic features, and the dumbbell shape fits fatty infiltration.\n\nTrap: A left atrial myxoma on the septum is the classic septal mass, but a dumbbell shape marks lipomatous hypertrophy.\n\nReference · Hazzard 8e, ch. 73, pp. 1117–1118 and 1120.",
+    "ref": "Hazzard 8e, ch. 73, pp. 1117–1118 and 1120",
+    "images": [],
+    "topic": 81,
+    "law": false,
+    "chapter": "73",
+    "chapterTitle": "The Aging Cardiovascular System",
+    "sourceType": "Hazzard practice",
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Lipomatous septal hypertrophy.** Dumbbell-shaped septal thickening in an older, obese woman is the typical appearance of lipomatous hypertrophy."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". A left atrial myxoma on the septum.** A tumor is the main mimic, but the dumbbell shape identifies fatty septal infiltration."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Epicardial fat seen as a mass.** Epicardial fat collects over the right ventricle and atrioventricular groove, not within the atrial septum."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". A metastatic cardiac tumor.** A metastatic tumor is unlikely without systemic features, and the dumbbell shape fits fatty infiltration."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**Lipomatous hypertrophy is an exaggerated age-related fatty infiltration of the atrial septum that can mimic a tumor but has a characteristic dumbbell shape.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: A left atrial myxoma on the septum is the classic septal mass, but a dumbbell shape marks lipomatous hypertrophy.\n\nReference · Hazzard 8e, ch. 73, pp. 1117–1118 and 1120."
+      }
+    ],
+    "sourceChecked": {
+      "source": "Hazzard 8e",
+      "locator": "ch. 73, pp. 1117–1118 and 1120",
+      "outcome": "VERIFIED"
+    }
+  },
+  {
+    "id": "mcq-bb6596e9f7c10ec7ccaf8647",
+    "sourceIndex": 30084,
+    "kind": "practice",
+    "q": "A 78-year-old man with hypertension has aortic valve thickening without significant obstruction on echocardiography. He has no symptoms and asks whether this matters. Which statement about his valve finding applies?",
+    "o": [
+      "It is linked to cardiovascular mortality",
+      "It is a harmless feature of normal aging",
+      "A statin will halt its progression",
+      "It cannot progress to stenosis"
+    ],
+    "c": 0,
+    "accepted": [
+      0
+    ],
+    "t": "Hazzard",
+    "explanation": "**Aortic sclerosis is valve thickening without significant obstruction. It is independently associated with increased cardiovascular mortality, which questions whether it is a normal aging change.**\n\n**A. It is linked to cardiovascular mortality.** Aortic sclerosis is independently associated with increased cardiovascular mortality, so it is not simply benign.\n**B. It is a harmless feature of normal aging.** The independent mortality association calls into question whether aortic sclerosis is a normal age-related change.\n**C. A statin will halt its progression.** Statins have not modified the natural history toward calcific aortic stenosis, so typical atherosclerosis is unlikely to drive it.\n**D. It cannot progress to stenosis.** Degenerative calcification of a normal-appearing valve can progress to aortic stenosis requiring replacement.\n\nTrap: It is a harmless feature of normal aging sounds reassuring, but aortic sclerosis carries an independent mortality risk.\n\nReference · Hazzard 8e, ch. 73, p. 1119.",
+    "ref": "Hazzard 8e, ch. 73, p. 1119",
+    "images": [],
+    "topic": 81,
+    "law": false,
+    "chapter": "73",
+    "chapterTitle": "The Aging Cardiovascular System",
+    "sourceType": "Hazzard practice",
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". It is linked to cardiovascular mortality.** Aortic sclerosis is independently associated with increased cardiovascular mortality, so it is not simply benign."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". It is a harmless feature of normal aging.** The independent mortality association calls into question whether aortic sclerosis is a normal age-related change."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". A statin will halt its progression.** Statins have not modified the natural history toward calcific aortic stenosis, so typical atherosclerosis is unlikely to drive it."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". It cannot progress to stenosis.** Degenerative calcification of a normal-appearing valve can progress to aortic stenosis requiring replacement."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**Aortic sclerosis is valve thickening without significant obstruction. It is independently associated with increased cardiovascular mortality, which questions whether it is a normal aging change.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: It is a harmless feature of normal aging sounds reassuring, but aortic sclerosis carries an independent mortality risk.\n\nReference · Hazzard 8e, ch. 73, p. 1119."
+      }
+    ],
+    "sourceChecked": {
+      "source": "Hazzard 8e",
+      "locator": "ch. 73, p. 1119",
+      "outcome": "VERIFIED"
+    }
+  },
+  {
+    "id": "mcq-46e08d5861d37eee70f8426c",
+    "sourceIndex": 30085,
+    "kind": "practice",
+    "q": "A 93-year-old woman has slowly progressive heart failure with preserved ejection fraction. Her daughter read that heart amyloid is common in the very old. Which statement about amyloid in this age group applies?",
+    "o": [
+      "It is common before the age of 60",
+      "It is usually spread through both ventricles",
+      "Deposits usually cause heart failure",
+      "Some deposition is found in most hearts"
+    ],
+    "c": 3,
+    "accepted": [
+      3
+    ],
+    "t": "Hazzard",
+    "explanation": "**Amyloid deposition is found in most hearts after 90 but is uncommon before 60. Atrium-restricted deposits are far more common than the systemic form that causes progressive heart failure.**\n\n**A. It is common before the age of 60.** Senile cardiac amyloid is uncommon before 60 and becomes nearly universal after 90.\n**B. It is usually spread through both ventricles.** Deposits are most easily seen along the left atrial endocardium. Atrium-restricted amyloid is far more common than the systemic form.\n**C. Deposits usually cause heart failure.** Only some deposition reaches a level that causes progressive heart failure, defined as systemic senile amyloidosis.\n**D. Some deposition is found in most hearts.** Senile cardiac amyloid is seen to varying degrees in the majority of hearts from people older than 90.\n\nTrap: Deposits usually cause heart failure sounds alarming, but most deposits stay limited to the atria without clinical failure.\n\nReference · Hazzard 8e, ch. 73, p. 1117.",
+    "ref": "Hazzard 8e, ch. 73, p. 1117",
+    "images": [],
+    "topic": 81,
+    "law": false,
+    "chapter": "73",
+    "chapterTitle": "The Aging Cardiovascular System",
+    "sourceType": "Hazzard practice",
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". It is common before the age of 60.** Senile cardiac amyloid is uncommon before 60 and becomes nearly universal after 90."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". It is usually spread through both ventricles.** Deposits are most easily seen along the left atrial endocardium. Atrium-restricted amyloid is far more common than the systemic form."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Deposits usually cause heart failure.** Only some deposition reaches a level that causes progressive heart failure, defined as systemic senile amyloidosis."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Some deposition is found in most hearts.** Senile cardiac amyloid is seen to varying degrees in the majority of hearts from people older than 90."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**Amyloid deposition is found in most hearts after 90 but is uncommon before 60. Atrium-restricted deposits are far more common than the systemic form that causes progressive heart failure.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Deposits usually cause heart failure sounds alarming, but most deposits stay limited to the atria without clinical failure.\n\nReference · Hazzard 8e, ch. 73, p. 1117."
+      }
+    ],
+    "sourceChecked": {
+      "source": "Hazzard 8e",
+      "locator": "ch. 73, p. 1117",
+      "outcome": "VERIFIED"
+    }
+  },
+  {
+    "id": "mcq-f0a79e1322b74e2dd2825e3d",
+    "sourceIndex": 30086,
+    "kind": "practice",
+    "q": "An 85-year-old man without lung disease has an echocardiogram after a fall. Tricuspid annular plane systolic excursion is slightly lower than in young adults, right ventricular size and ejection fraction are normal, and pulmonary pressure is mildly higher. How should the right ventricular findings be interpreted?",
+    "o": [
+      "Early pulmonary hypertension disease",
+      "Right ventricular infarction",
+      "Expected effects of aging",
+      "Arrhythmogenic cardiomyopathy"
+    ],
+    "c": 2,
+    "accepted": [
+      2
+    ],
+    "t": "Hazzard",
+    "explanation": "**Aging lowers right ventricular longitudinal function as pulmonary arterial stiffness raises afterload. Right ventricular ejection fraction is relatively preserved.**\n\n**A. Early pulmonary hypertension disease.** Pulmonary pressure rises mildly with arterial stiffening in aging, so a mild rise alone does not establish disease.\n**B. Right ventricular infarction.** Infarction would impair right ventricular function, whereas ejection fraction is relatively preserved with aging and normal in him.\n**C. Expected effects of aging.** Slightly lower annular excursion with normal size and ejection fraction matches age-related right ventricular change.\n**D. Arrhythmogenic cardiomyopathy.** Right ventricular size does not change with aging, and his normal size argues against a cardiomyopathy.\n\nTrap: Early pulmonary hypertension disease is a reasonable worry, but mildly higher pulmonary pressure is part of aging.\n\nReference · Hazzard 8e, ch. 73, p. 1124.",
+    "ref": "Hazzard 8e, ch. 73, p. 1124",
+    "images": [],
+    "topic": 81,
+    "law": false,
+    "chapter": "73",
+    "chapterTitle": "The Aging Cardiovascular System",
+    "sourceType": "Hazzard practice",
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Early pulmonary hypertension disease.** Pulmonary pressure rises mildly with arterial stiffening in aging, so a mild rise alone does not establish disease."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Right ventricular infarction.** Infarction would impair right ventricular function, whereas ejection fraction is relatively preserved with aging and normal in him."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Expected effects of aging.** Slightly lower annular excursion with normal size and ejection fraction matches age-related right ventricular change."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Arrhythmogenic cardiomyopathy.** Right ventricular size does not change with aging, and his normal size argues against a cardiomyopathy."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**Aging lowers right ventricular longitudinal function as pulmonary arterial stiffness raises afterload. Right ventricular ejection fraction is relatively preserved.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Early pulmonary hypertension disease is a reasonable worry, but mildly higher pulmonary pressure is part of aging.\n\nReference · Hazzard 8e, ch. 73, p. 1124."
+      }
+    ],
+    "sourceChecked": {
+      "source": "Hazzard 8e",
+      "locator": "ch. 73, p. 1124",
+      "outcome": "VERIFIED"
+    }
+  },
+  {
+    "id": "mcq-d3768b0e2279716ce67b14d8",
+    "sourceIndex": 30087,
+    "kind": "practice",
+    "q": "A 78-year-old man has run marathons for 30 years. His blood pressure is 128/72 mm Hg. He asks how his arteries compare with those of other people. Which statement applies to him?",
+    "o": [
+      "Less stiff than idle peers, not young",
+      "As compliant as those of young adults",
+      "As stiff as those of sedentary peers",
+      "Stiffer than those of sedentary peers"
+    ],
+    "c": 0,
+    "accepted": [
+      0
+    ],
+    "t": "Hazzard",
+    "explanation": "**Older athletes have lower systolic pressure and pulse wave velocity than sedentary older adults, but higher than young people.**\n\n**A. Less stiff than idle peers, not young.** His long-term running places his arterial stiffness below that of sedentary peers but above that of young adults.\n**B. As compliant as those of young adults.** Athletes keep higher pulse wave velocity than young people, so his arteries are not as compliant.\n**C. As stiff as those of sedentary peers.** Endurance training lowers arterial stiffness, so older athletes have lower pulse wave velocity than sedentary peers.\n**D. Stiffer than those of sedentary peers.** Training lowers arterial stiffness, so a lifelong runner is not stiffer than sedentary peers.\n\nTrap: As compliant as the young flatters him, but athletes' pulse wave velocity remains higher than in young people.\n\nReference · Hazzard 8e, ch. 73, p. 1131.",
+    "ref": "Hazzard 8e, ch. 73, p. 1131",
+    "images": [],
+    "topic": 81,
+    "law": false,
+    "chapter": "73",
+    "chapterTitle": "The Aging Cardiovascular System",
+    "sourceType": "Hazzard practice",
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Less stiff than idle peers, not young.** His long-term running places his arterial stiffness below that of sedentary peers but above that of young adults."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". As compliant as those of young adults.** Athletes keep higher pulse wave velocity than young people, so his arteries are not as compliant."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". As stiff as those of sedentary peers.** Endurance training lowers arterial stiffness, so older athletes have lower pulse wave velocity than sedentary peers."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Stiffer than those of sedentary peers.** Training lowers arterial stiffness, so a lifelong runner is not stiffer than sedentary peers."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**Older athletes have lower systolic pressure and pulse wave velocity than sedentary older adults, but higher than young people.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: As compliant as the young flatters him, but athletes' pulse wave velocity remains higher than in young people.\n\nReference · Hazzard 8e, ch. 73, p. 1131."
+      }
+    ],
+    "sourceChecked": {
+      "source": "Hazzard 8e",
+      "locator": "ch. 73, p. 1131",
       "outcome": "VERIFIED"
     }
   }
