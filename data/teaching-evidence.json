@@ -87648,13 +87648,13 @@
       "firstSix": "Dilatation of the colon 6.5 cm",
       "sha256": "e79e8d53c5dd0ca207849210d5434957c2dbf62bbc4174afe1e0bc55eff9d324"
     },
-    "question/mcq-264a1c8fb49bc98c4c0a2673/option/2@eeec0f45f5abdd40513019d67ebef7ee5769fca45ac952e31dde570853f8fe88": {
+    "question/mcq-264a1c8fb49bc98c4c0a2673/option/2@796204072e2a8db52b53acfa6d39c98e5f7b9c12b1eb199e3e46743690bde62e": {
       "source": "Hazzard 8e",
       "locator": "p. 1357",
       "firstSix": "Anorectal Dysfunction in Older Persons The",
       "sha256": "6aeb8b20a25b7823201f60d3f45ecbfe42fe1a219b15e80f409615bbb1d3541c"
     },
-    "question/mcq-264a1c8fb49bc98c4c0a2673/option/3@d95e60cb4fadc0bbcd72c6cb48117318fee869d9b76122537349d72853081e55": {
+    "question/mcq-264a1c8fb49bc98c4c0a2673/option/3@40428b5bfc2e38875ca9636036d89a42ae1e6ac6527317fcf8bcff865bd72a11": {
       "source": "Hazzard 8e",
       "locator": "p. 1357",
       "firstSix": "This is caused by paradoxical contraction",
@@ -87708,49 +87708,55 @@
       "firstSix": "TABLE 31-6 HISTORICAL DATA USED FOR",
       "sha256": "29dc450a5981f4220f3cfb54c5f3785e3e1d481c4abae4f0abdb7a72202b2df6"
     },
-    "question/mcq-28deb3d15cc25d27870a9371/opening@2c157a59909e136fc3d5020139dd518fa38dd80a916ef7be405df87e10f16a63": {
-      "source": "guidelines/FDA-label-Fleet-saline-enema-sodium-phosphate-OTC-openFDA.json",
-      "locator": "section: warnings",
-      "firstSix": "Warnings Dosage warning Using more than",
-      "sha256": "3044b476a8c12d9b49610fc00ed33a9c356ee4b0767e1ed2f964cb9db78238ab"
-    },
-    "question/mcq-28deb3d15cc25d27870a9371/opening@d832fe0bc4f57b9bccf7f2cdc85bf2779326e8d410e44c4bee99d0156917f6e1": {
+    "question/mcq-28deb3d15cc25d27870a9371/opening@4adc81aa6e707b475d57cc671a9908c2dce913f1d267a68bf2bb00e910ab48d1": {
       "source": "Hazzard 8e",
       "locator": "p. 1376",
       "firstSix": "Regular use of phosphate enemas should",
       "sha256": "b79f9a62b844359d73060d7afa796e88d977e1d7ab84670b2ff5662c330acfcc"
     },
-    "question/mcq-28deb3d15cc25d27870a9371/option/0@393d36e9f3b71556aca3c843ccb43ae25a61795daedd8b6ed6d84fd4cf53a06b": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1376",
-      "firstSix": "Regular use of phosphate enemas should",
-      "sha256": "b79f9a62b844359d73060d7afa796e88d977e1d7ab84670b2ff5662c330acfcc"
-    },
-    "question/mcq-28deb3d15cc25d27870a9371/option/0@5043ea46a8557f8f558f5c0360a2f0ce78874c6cb5d0c3a4943c049f8ae3ff14": {
+    "question/mcq-28deb3d15cc25d27870a9371/opening@556de8149d4204ad9666ad27e25e26c53b45bea70537b9fcdc5175dc6d18f17e": {
       "source": "guidelines/FDA-label-Fleet-saline-enema-sodium-phosphate-OTC-openFDA.json",
       "locator": "section: active_ingredient",
       "firstSix": "Active ingredients in each 118 mL",
       "sha256": "a82a7868c3297ca3276bafd4a7973a975a832213fca2238ed9ffd103ac9ce717"
     },
-    "question/mcq-28deb3d15cc25d27870a9371/option/1@96701042486f338cf3704a84ea0638d45017706c3be3154d20b1e7ce0993f1a5": {
+    "question/mcq-28deb3d15cc25d27870a9371/option/0@756717b3a7312544266e4eaf50e44fc4e1661387056717b2d172aa1075de0cd3": {
+      "source": "guidelines/FDA-label-Fleet-saline-enema-sodium-phosphate-OTC-openFDA.json",
+      "locator": "section: warnings",
+      "firstSix": "Warnings Dosage warning Using more than",
+      "sha256": "3044b476a8c12d9b49610fc00ed33a9c356ee4b0767e1ed2f964cb9db78238ab"
+    },
+    "question/mcq-28deb3d15cc25d27870a9371/option/0@e620619e7c100853026e8a29d60c5eb39d86d95e97637477630f61c59b2e023f": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1376",
+      "firstSix": "Regular use of phosphate enemas should",
+      "sha256": "b79f9a62b844359d73060d7afa796e88d977e1d7ab84670b2ff5662c330acfcc"
+    },
+    "question/mcq-28deb3d15cc25d27870a9371/option/1@6105a8f24eb26ac14f414f39566f8ad376f64d12df2ebdeab54f85abb8552cba": {
       "source": "Hazzard 8e",
       "locator": "p. 1376",
       "firstSix": "Furthermore magnesium levels should be monitored",
       "sha256": "eb405fd6efe79a4619664fd7a4e93b06eb20171bdceb33381a80523594edaf02"
     },
-    "question/mcq-28deb3d15cc25d27870a9371/option/2@7af5496316533db9193cf9d552be20a0e237f241289932d9136c1d5bed722cba": {
-      "source": "guidelines/FDA-label-lactulose-oral-solution-Rx-openFDA.json",
-      "locator": "section: adverse_reactions",
-      "firstSix": "Excessive dosage can lead to diarrhea",
-      "sha256": "caee55ef57abdda69f85d7676fd6cdc6737ccbb5ba2ba21bf4acacb54305d30e"
+    "question/mcq-28deb3d15cc25d27870a9371/option/2@2371d88da6c7779a9d289121f370a38cfac8007b739ea74ddeff258394de56cc": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1181",
+      "firstSix": "Mineralocorticoid receptor antagonists MRA The MRAs",
+      "sha256": "2793d61a849bf68482547949503143ce0bde1ea71dbbf37fc6beee4021071a88"
     },
-    "question/mcq-28deb3d15cc25d27870a9371/option/3@eeaebf26f14f5648d0695dc2f3dbf87447e4dfe7e72cae1406a77fa0f3d545b7": {
+    "question/mcq-28deb3d15cc25d27870a9371/option/2@7824ec0c3cda8972d1b86fd2a0b5e6541714a95274c218c4877e744223ca77d6": {
+      "source": "guidelines/FDA-label-Fleet-saline-enema-sodium-phosphate-OTC-openFDA.json",
+      "locator": "section: active_ingredient",
+      "firstSix": "Active ingredients in each 118 mL",
+      "sha256": "a82a7868c3297ca3276bafd4a7973a975a832213fca2238ed9ffd103ac9ce717"
+    },
+    "question/mcq-28deb3d15cc25d27870a9371/option/3@e5cabc57c739ac790b3691c134b610cdf627883980be8e044ea7bb28e9469056": {
       "source": "Hazzard 8e",
       "locator": "p. 1538",
       "firstSix": "cancer 1 25 OH vitamin D-dependent",
       "sha256": "df5cb3121fdf167b468324d5a4345b48b96feba7bace5506d516afcdc66f1ebe"
     },
-    "question/mcq-28deb3d15cc25d27870a9371/trap@b685a2ae9f02f3682a6ae0524b21e2e8433edf3267eb67a976a955bb423d0c18": {
+    "question/mcq-28deb3d15cc25d27870a9371/trap@1c71da7369875174b1c4e9d7b1c7a1349fd6433df84c6b958d26589b876b5367": {
       "source": "Hazzard 8e",
       "locator": "p. 1376",
       "firstSix": "Furthermore magnesium levels should be monitored",
@@ -89100,19 +89106,19 @@
       "firstSix": "Slow-release preparations have a lesser impact",
       "sha256": "a647fd9de3db6fdeecea2501bd0e719a8c6c2a01fe4927cd18c7048e1093cbe0"
     },
+    "question/mcq-367c9917f42ad2586ee40196/option/0@0241c6f02e16efb1b80e58e21aaf1e6145542f729cba9e32768219754bf70636": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1480",
+      "firstSix": "Thus every-other-day dosing of oral iron",
+      "sha256": "80f52ce6f719353063228d81bc6a6a358f79dbe88f1515b300bbc70c4d918224"
+    },
     "question/mcq-367c9917f42ad2586ee40196/option/0@69dbdce6cccdfe9e6b4a2c8c6189cb1abe7b74b636fbdafb9a784d2a21a2e888": {
       "source": "Hazzard 8e",
       "locator": "p. 1480",
       "firstSix": "However the efficacy of daily dosing",
       "sha256": "08447678dc65b1741dbe072b9d81c991b82d276be94ccf346299b1756dc5aece"
     },
-    "question/mcq-367c9917f42ad2586ee40196/option/0@ddeb2eebe53963b4cf537211ba5b492b4b29d7aa82f1d78bcb4dfdd15dbc8204": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1480",
-      "firstSix": "Thus every-other-day dosing of oral iron",
-      "sha256": "80f52ce6f719353063228d81bc6a6a358f79dbe88f1515b300bbc70c4d918224"
-    },
-    "question/mcq-367c9917f42ad2586ee40196/option/1@41058f6116eaf2255690707b7cbd59c1c74aa182a6b269808a692be8da65ed08": {
+    "question/mcq-367c9917f42ad2586ee40196/option/1@7d7e53b959f731d4b3236ec357ae4c2c8f14e39b03feab2762f686c9b8b4169c": {
       "source": "Hazzard 8e",
       "locator": "p. 1359",
       "firstSix": "Slow-release preparations have a lesser impact",
@@ -89124,23 +89130,23 @@
       "firstSix": "Administration of iron sulfate in doses",
       "sha256": "b57ea0c36c363bdef48c303e686b66a949d4f000ed753d84f27b41b556cbf562"
     },
-    "question/mcq-367c9917f42ad2586ee40196/option/3@2aa53173a3b6a15595600f9021631073830a251a42b693446aad8fdde87358b3": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1359",
-      "firstSix": "Intravenous iron does not cause constipation",
-      "sha256": "dda237748cbfc8c31b7b8a3cfd71f4f4baa330f25a16617019e651a732d3ab8c"
-    },
-    "question/mcq-367c9917f42ad2586ee40196/option/3@eb90ed67ec173768510ef78ab4b10bb42cdab836fbf313174fafb3fb5337545c": {
+    "question/mcq-367c9917f42ad2586ee40196/option/3@086582abf1c9e108c919a3a46736d1ed2cbd9f5a72b1f8fe826db5e65433015c": {
       "source": "guidelines/KDIGO-2026-anemia-in-CKD-guideline-fulltext.pdf",
       "locator": "PDF p. 46",
       "firstSix": "Practice Point 2.7 Switch from oral",
       "sha256": "cd6712d99ea3f6250ebcb35cf80fef5d6d8fdcefc824995c217ac33a1abbf6d2"
     },
-    "question/mcq-367c9917f42ad2586ee40196/trap@93ae9184bdfe3b0d259529f19f65d44adade9638e62c2959bd42f7b263aaf4a1": {
+    "question/mcq-367c9917f42ad2586ee40196/option/3@fd14cc561a051451f80bf7ad30dbd11e4c0eadc488e81966c425e360dd00c907": {
       "source": "Hazzard 8e",
       "locator": "p. 1359",
       "firstSix": "Intravenous iron does not cause constipation",
       "sha256": "dda237748cbfc8c31b7b8a3cfd71f4f4baa330f25a16617019e651a732d3ab8c"
+    },
+    "question/mcq-367c9917f42ad2586ee40196/trap@690338ad717baf4cdf05a6f87fc0557ad00ac50cc2947055e0c5666b4313a09a": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1359",
+      "firstSix": "Slow-release preparations have a lesser impact",
+      "sha256": "a647fd9de3db6fdeecea2501bd0e719a8c6c2a01fe4927cd18c7048e1093cbe0"
     },
     "question/mcq-36aba4286d58157915b3cd43/opening@65006d356ea6fd3fd2beaac8a9ffbc4a3981bb3e675d12c8e035b6fd42b91d19": {
       "source": "Hazzard 8e",
@@ -94824,47 +94830,59 @@
       "firstSix": "Patients with a device-detected AHRE lasting",
       "sha256": "e8bf8ab24b52d138585db5ec10e2c5fee4b9555b5e7304f902390c0b2dcfa443"
     },
-    "question/mcq-71c148e2566fe38e50c01d15/opening@daa37360224e4baadd31743c925e9c97abee6d63f6e1e1bfdab7cd84c9232924": {
+    "question/mcq-71c148e2566fe38e50c01d15/opening@031815d2646cedb82430ec0da4fca5adfd5ac10f383ad082881b7793189a6a6d": {
       "source": "Hazzard 8e",
-      "locator": "p. 1377",
-      "firstSix": "Regular use of suppositories is indicated",
-      "sha256": "b51dc304bf488a8320132acd36849e9a42622dca55cb1c7a2c56d01c97658231"
+      "locator": "p. 1364",
+      "firstSix": "Retained stool in rectal impaction does",
+      "sha256": "f549d848205e489315f6ab8f3dc6ff4c2600524aa684e9194785592aba002344"
     },
-    "question/mcq-71c148e2566fe38e50c01d15/opening@e9d76e56b87bb1d9f93a21ad19f08d195223ecfafe0607d2faee50d89908aa68": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1377",
-      "firstSix": "If ineffective bisacodyl suppositories in PEG",
-      "sha256": "b1e878efdda46dc6fe6c0ca758843ad8d6ebcea853cf3f3b3f5d6254f867e7a9"
+    "question/mcq-71c148e2566fe38e50c01d15/opening@cc818a22c37b91f8bee0dfbef2703fd2fce5a7c559a611082730d07fd5acd33e": {
+      "source": "guidelines/NICE-CG49-faecal-incontinence-recommendations.html",
+      "locator": "section: 1.7.9",
+      "firstSix": "Management should involve progressing through the",
+      "sha256": "b0dde6cd9a11cc38ba4f4fc19fe22e8a06f024164619b4cfc2eb55fce4e9d403"
     },
-    "question/mcq-71c148e2566fe38e50c01d15/option/0@5bf35e4af5974e8aaab70cbb2a512cf5a68fddc59b6a1d7cd9abbbf7b434be6d": {
+    "question/mcq-71c148e2566fe38e50c01d15/option/0@00b0f65b7ce22a0af1d80d2406c0c24403809d56c224082adce13b6a9704f8ce": {
       "source": "Hazzard 8e",
       "locator": "p. 1376",
-      "firstSix": "In patients who have a firm",
-      "sha256": "c537c700730a278e8c14802b53fa2a6bf9db470d299bde65e6589ae1eb421ef4"
+      "firstSix": "Lactulose or the related agent lactitol",
+      "sha256": "61db7ff7ec85589f22004a8df96cb01480ea51bad53786ebbda393b93fbaab6d"
     },
-    "question/mcq-71c148e2566fe38e50c01d15/option/1@34e0b608ecbaf3ed328167b7922cd6ef7da735d3cf96303f98651af658baba97": {
+    "question/mcq-71c148e2566fe38e50c01d15/option/0@e63867e814d9a3f982416a64818c231231726e3470df3af87bd0978bdf7a3c40": {
       "source": "Hazzard 8e",
-      "locator": "p. 1378",
-      "firstSix": "TABLE 87-11 PHARMACOLOGIC TREATMENT OF CONSTIPATION",
-      "sha256": "1f731f3128650f9f4f63202fad25bd6d22e1920d46f7f448f52f6c65857e10e8"
+      "locator": "p. 1364",
+      "firstSix": "Anal sphincter weakness should prompt 1",
+      "sha256": "715ca9b25e04c76063af07ab9873ecbeaed469391174dd0b26b6ee0bf9cf5f3c"
     },
-    "question/mcq-71c148e2566fe38e50c01d15/option/2@6360a6f25c1699f2ea0704534f407421edeaaed3cdf52526f9b14443c303e454": {
+    "question/mcq-71c148e2566fe38e50c01d15/option/1@4ef53936b41dec971f34a7415b8121a76d1d83c6ea3e48a390655fdcd257657f": {
       "source": "Hazzard 8e",
       "locator": "p. 1376",
       "firstSix": "Arachis oil retention enemas are particularly",
       "sha256": "14420cc3a4511760e228863610e18591b1767c2fd6819655331bfa3cd7ca7ee5"
     },
-    "question/mcq-71c148e2566fe38e50c01d15/option/3@cfcc61324117141467a9df2927426c5b0425a1965fc9d6089b3a7256e20debf9": {
+    "question/mcq-71c148e2566fe38e50c01d15/option/2@09ee310e6183c9bbaa610cd32e06f4313465bd9abe3f41ffb87511f74174397f": {
       "source": "Hazzard 8e",
-      "locator": "p. 1377",
-      "firstSix": "Bisacodyl suppositories have been shown to",
-      "sha256": "4a07d3a0eb6f926d9d29f2f9fdc128286ec69fedacaf7805d0ea7a8f2027995c"
+      "locator": "p. 1365",
+      "firstSix": "Another indication is fecal incontinence of",
+      "sha256": "b936afa39854fd183252144c3ac480be9610616beaaa929401d0a99c38d08399"
     },
-    "question/mcq-71c148e2566fe38e50c01d15/trap@e93c521059e166ab0fa9614bc46d64ed2d5ac59f5d8b78caa66c263218fb3bfe": {
+    "question/mcq-71c148e2566fe38e50c01d15/option/2@2f6a14b6e9cebf00ace435348c0a7a301bc364c51df63ff58bc3208f1835da94": {
       "source": "Hazzard 8e",
-      "locator": "p. 1378",
-      "firstSix": "TABLE 87-11 PHARMACOLOGIC TREATMENT OF CONSTIPATION",
-      "sha256": "1f731f3128650f9f4f63202fad25bd6d22e1920d46f7f448f52f6c65857e10e8"
+      "locator": "p. 1368",
+      "firstSix": "Anorectal tests including endoanal ultrasound can",
+      "sha256": "a0cf84247732a863f872a693df9bed3bc32d3822a54136fd8b27605382a1beca"
+    },
+    "question/mcq-71c148e2566fe38e50c01d15/option/3@7979a34bf96d2a14912ec1782877fd71c9d7a17478fde6a93244f4496913bff7": {
+      "source": "guidelines/NICE-CG49-faecal-incontinence-recommendations.html",
+      "locator": "section: 1.7.9",
+      "firstSix": "Management should involve progressing through the",
+      "sha256": "b0dde6cd9a11cc38ba4f4fc19fe22e8a06f024164619b4cfc2eb55fce4e9d403"
+    },
+    "question/mcq-71c148e2566fe38e50c01d15/trap@13d3262e6d548e590dc18648e07cc17bab177149edbb52c13fbc01c2cd0ef396": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1364",
+      "firstSix": "Retained stool in rectal impaction does",
+      "sha256": "f549d848205e489315f6ab8f3dc6ff4c2600524aa684e9194785592aba002344"
     },
     "question/mcq-728f5c6f61cfaecf6bb6fc38/opening@a42f3f5e388c58391403dbff902264f4be781909ce6c888fc91ecaa873e4c107": {
       "source": "guidelines/PMC11157782-Parkinson-guideline-2024-fulltext.xml",
@@ -96378,11 +96396,11 @@
       "firstSix": "Take this product 2 or more",
       "sha256": "750f6b0f10e438e3da14d805bcb458aac48d32b09f22a6f1e50178f35a921bd7"
     },
-    "question/mcq-859c7a6c1d3be06baf0dcfc7/option/3@e2b85850f54f07aea1e93531b5efcb33f9b6ab4a2e28a1320dccbca21d66724d": {
-      "source": "guidelines/FDA-label-Metamucil-psyllium-OTC-openFDA.json",
-      "locator": "section: warnings",
-      "firstSix": "Do not take this product if",
-      "sha256": "ddea758c2abefc0e524d619fa669ea873bebeafaa62345f3f62b647f90a7bbed"
+    "question/mcq-859c7a6c1d3be06baf0dcfc7/option/3@a76e5893bf5f74a8e5f51daea9a40b8304d8f867b0150497234de20631d044dc": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1379",
+      "firstSix": "If the bulking agent is not",
+      "sha256": "311d0ab63af71d5b2b98b6aa4923446ffa1784099a075ea6f456177b17e629aa"
     },
     "question/mcq-859c7a6c1d3be06baf0dcfc7/trap@0b6d94ea81a00ba8bdd44321039158c045e5b949e60842c26fe748c023009f73": {
       "source": "guidelines/FDA-label-Metamucil-psyllium-OTC-openFDA.json",
@@ -96606,17 +96624,11 @@
       "firstSix": "Patients who take more than 13",
       "sha256": "092690b8d1bfdd80ea4a58f5c3e84a368b36b80d79881685a68709cffab184e6"
     },
-    "question/mcq-87d91efed73fcfa3f8b69c5f/opening@11c951981063368a1373748f26a10608756b9bdac9c42a340e4be88fc40e7ea5": {
+    "question/mcq-87d91efed73fcfa3f8b69c5f/opening@740d35d1acdf81c922b2ffd58ea35e4e1fd63b0f4b8586b470392ba36697fb52": {
       "source": "Hazzard 8e",
       "locator": "p. 1362",
       "firstSix": "Administration of polyethylene glycol after initial",
       "sha256": "45c8ee079fa46f2e35c62f35b8bd4bc012bc1e3e8df5c62afbf310a26dee4554"
-    },
-    "question/mcq-87d91efed73fcfa3f8b69c5f/opening@3f1945ed362e58358854fed891db559c28927cf39393ac7b372ff0b92d01578f": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1362",
-      "firstSix": "It presents with abdominal distension and",
-      "sha256": "67d6e78d7c3fbef5cd27d56282d1ce42f89a60e593e1cbf07c043e7bf0326b8c"
     },
     "question/mcq-87d91efed73fcfa3f8b69c5f/option/0@d2289ccc67d41bf5b2d2be3e639f4312e6d55a8bc7b825fe0cc3eff213621b45": {
       "source": "Hazzard 8e",
@@ -96631,10 +96643,10 @@
       "sha256": "f49dd8dc1d509f03dce932c3c138852670dbd38bec57e261af7516d633f708f7"
     },
     "question/mcq-87d91efed73fcfa3f8b69c5f/option/2@e3a5972293c7231d2b656015c82615067625e8e3336c846a8b9f2e54162b3a4c": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1362",
-      "firstSix": "Administration of polyethylene glycol after initial",
-      "sha256": "45c8ee079fa46f2e35c62f35b8bd4bc012bc1e3e8df5c62afbf310a26dee4554"
+      "source": "guidelines/ASGE-2020-ACPO-volvulus-guideline-Naveed-GIE-fulltext.pdf",
+      "locator": "PDF p. 5",
+      "firstSix": "Cohort studies provide contradictory data on",
+      "sha256": "5ddeeb1959b8319f9c740ccc173aaa8775e36097219df749c1019ee2a14d9bc5"
     },
     "question/mcq-87d91efed73fcfa3f8b69c5f/option/3@97be3c416e096113a39e8df77c742e5101ef6a87589e599013dd392babbda32a": {
       "source": "Hazzard 8e",
@@ -98220,47 +98232,59 @@
       "firstSix": "Postprandial hypotension is defined as a",
       "sha256": "7202357a544566cc418d5d3313d0aca275acfd687c840cdb70b8e5addd6d4c3e"
     },
-    "question/mcq-995c9f4b3aebdd750558e07c/opening@5e65fc638913495fef6419463579750563fc209ac863f395dc1be8882332c0f7": {
+    "question/mcq-995c9f4b3aebdd750558e07c/opening@6d0f9a1f6de1d846835f4a2a66a609e35f96870e341f501feb86494bd714f872": {
       "source": "Hazzard 8e",
-      "locator": "p. 1363",
-      "firstSix": "Thus it may be helpful to",
-      "sha256": "dab850df9f71e2cb377700d423b5955d1f33fb94b92408d39bb7031d14c5a9a0"
+      "locator": "p. 1368",
+      "firstSix": "Colonic transit studies are useful to",
+      "sha256": "ae171124fc1cdcd163f65af67ecbcce00e6b7c7288c6a854a1c462b9af4870d9"
     },
-    "question/mcq-995c9f4b3aebdd750558e07c/opening@6c02706d335dc62a1281457d0ac1cc9a12951f865d7e240ee4d2592944dfe33d": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1363",
-      "firstSix": "Although constipation may be underestimated in",
-      "sha256": "58eae8872111fb970b9641239ca91026be88bf19cd374b87effe10c4362a7c8b"
-    },
-    "question/mcq-995c9f4b3aebdd750558e07c/option/0@9f204055a15e19579bcdaa93bcef96a628a0c5bda7bca9b0f6ea54a8680d66fc": {
+    "question/mcq-995c9f4b3aebdd750558e07c/opening@84b01ecd726e1a4e32743e0efc53b248f112f3c1177eb781e30eb6003e0a4866": {
       "source": "Hazzard 8e",
       "locator": "p. 1365",
-      "firstSix": "However a plain abdominal radiograph is",
-      "sha256": "ff277e75757d03f9b19753c397dc02e8c06c8c76945cb3771dd991b200ab53a3"
+      "firstSix": "Marked fecal loading in the ascending",
+      "sha256": "0d313667dea3731ed00f7d7e22d4605154085d2a5b978814600f5bea9f72ddd0"
     },
-    "question/mcq-995c9f4b3aebdd750558e07c/option/1@09a3a1900fb843e2cd5e0cf7d71f5a08b89e27e92e6831d1c4d06c3ce811d93b": {
+    "question/mcq-995c9f4b3aebdd750558e07c/option/0@37298998a164c1256a893425c30aaaa1f225cc973dbb60bcc3cb67f5e2ee8921": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1368",
+      "firstSix": "Defecography should be used when the",
+      "sha256": "ec18ccd651dd17fdb7feef1e958426a08cfc9db3a19826d90bdec02f0042a77d"
+    },
+    "question/mcq-995c9f4b3aebdd750558e07c/option/1@fcb430661d7f0cfb247d556a744e4333186084d712c6515d6ef3b043a0e01d8f": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1368",
+      "firstSix": "Anorectal tests including endoanal ultrasound can",
+      "sha256": "a0cf84247732a863f872a693df9bed3bc32d3822a54136fd8b27605382a1beca"
+    },
+    "question/mcq-995c9f4b3aebdd750558e07c/option/2@1d5ed7087fde6478856fbdb72632f5858c6b02a68317a0b3f07d8b62c5757287": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1364",
+      "firstSix": "Interview and physical examination Therapeutic trial",
+      "sha256": "2ae92634aa986eff8c5e80d3852ca2134c2065c180897b44ff9e3ab17cf51694"
+    },
+    "question/mcq-995c9f4b3aebdd750558e07c/option/2@6d449347aa543b1b4b37dad8ac974014b1e298e65790f24c469ea2312aba800c": {
       "source": "Hazzard 8e",
       "locator": "p. 1368",
       "firstSix": "The most common and inexpensive measurement",
       "sha256": "f56ae419308d5274176e901ea1868b3fbcc45178d9262b69346e9170d3bdea86"
     },
-    "question/mcq-995c9f4b3aebdd750558e07c/option/2@82f0715bf8ba30871e46e7aeb5d5b20f228632287bbd9c23ffbdbcffcb836afe": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1363",
-      "firstSix": "Thus it may be helpful to",
-      "sha256": "dab850df9f71e2cb377700d423b5955d1f33fb94b92408d39bb7031d14c5a9a0"
-    },
-    "question/mcq-995c9f4b3aebdd750558e07c/option/3@74e10624c84ebb7836f95c77f9a9c340783ec3ec2ed3daa7e563421c9eb5a70f": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1365",
-      "firstSix": "Anorectal manometry and balloon expulsion should",
-      "sha256": "6455820b49d8fc728ec97f4e55b245d1574c6a4baeb81d062e49b51e5a804684"
-    },
-    "question/mcq-995c9f4b3aebdd750558e07c/trap@796eb22cee8fc3e52ce84f57fb6ec96fbb8d287ea321962cba0c912ad86c09e8": {
+    "question/mcq-995c9f4b3aebdd750558e07c/option/3@0f173777a9b370cb9f8d7d82e60fe7303967689339cdfb53a2a83fac6c4df6d8": {
       "source": "Hazzard 8e",
       "locator": "p. 1368",
-      "firstSix": "The most common and inexpensive measurement",
-      "sha256": "f56ae419308d5274176e901ea1868b3fbcc45178d9262b69346e9170d3bdea86"
+      "firstSix": "Colonoscopy Chronic constipation alone is not",
+      "sha256": "43a3538b22a9f7d1d197c733b98fccdeb75f824134cf1b28ea3e6d0e7001386c"
+    },
+    "question/mcq-995c9f4b3aebdd750558e07c/option/3@156d704568119c0cdf29e59d3f382564316aff6aa1055b0b719cfb72983815c4": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1363",
+      "firstSix": "Abdominal pain rectal bleeding and certainly",
+      "sha256": "d5d6f750e09b4b61e1a0ab3e57bcb9a1f71f093a7060a2b55dc9e282253ad323"
+    },
+    "question/mcq-995c9f4b3aebdd750558e07c/trap@22edbcdeadd36d1e3bfe476c019e12470d50b092d1e0a6e6db006add0d540c8d": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1368",
+      "firstSix": "Defecography should be used when the",
+      "sha256": "ec18ccd651dd17fdb7feef1e958426a08cfc9db3a19826d90bdec02f0042a77d"
     },
     "question/mcq-995f55c14ef22074fd3c91a8/opening@d462cc533dabfbd0b07afc7e58f0655651323b786ad2959f15ffcd8b988e5ff4": {
       "source": "Hazzard 8e",
@@ -101862,83 +101886,95 @@
       "firstSix": "SGLT2 in hibitors may cause clinically",
       "sha256": "920c06c2f0e6cbc14b7434baee9521dd859afa314b47a0e90c42c0dd40dfb405"
     },
-    "question/mcq-c89cbd99f0f30325b1a3514f/opening@3f57593d1bcb4c18965b23cf6d607acafae697a4f30d580e1cf6477b73c0811a": {
+    "question/mcq-c89cbd99f0f30325b1a3514f/opening@9db330779652cfdd7cb5c13fedfe5c4073cb07ef8496d74ad9be31eb41714425": {
       "source": "Hazzard 8e",
       "locator": "p. 1364",
       "firstSix": "Anal sphincter weakness should prompt 1",
       "sha256": "715ca9b25e04c76063af07ab9873ecbeaed469391174dd0b26b6ee0bf9cf5f3c"
     },
-    "question/mcq-c89cbd99f0f30325b1a3514f/opening@886dbe4ea6a8059a541b49a265d61328d7d83f76d5e850276480412082384db9": {
+    "question/mcq-c89cbd99f0f30325b1a3514f/opening@e3567f4287e320430d5ddab7888c534254a79b523f4ca96799384c097fe05c59": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1364",
+      "firstSix": "Indicators of reduced internal anal tone",
+      "sha256": "ff9653437fa860aeaf22b539fcaa402baed32d9c2ed6b32f10faf0b5a0abea53"
+    },
+    "question/mcq-c89cbd99f0f30325b1a3514f/option/0@301c9089e4db5df56f58e280ec5bd327bd5c6c889b648a87f22591c67baf81d2": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1371",
+      "firstSix": "Toilet access should be assessed and",
+      "sha256": "12222858c44d51abb1a63cbcb22518ad75209fa1dab08be95b638a80584634c6"
+    },
+    "question/mcq-c89cbd99f0f30325b1a3514f/option/1@32dcbed0691dadc9fc61bf5b2bbc1e386b4fa730044ee8658c75e10afb624cd9": {
       "source": "Hazzard 8e",
       "locator": "p. 1364",
       "firstSix": "Anal sphincter weakness should prompt 1",
       "sha256": "715ca9b25e04c76063af07ab9873ecbeaed469391174dd0b26b6ee0bf9cf5f3c"
     },
-    "question/mcq-c89cbd99f0f30325b1a3514f/option/0@7ec56e022c3ad84b3aa0c5041d467a20f3bb2c59f598aa363c33695364a4f133": {
+    "question/mcq-c89cbd99f0f30325b1a3514f/option/2@8ee1b0e2e2bc789ead9d50db0f70b2f1fa3561537249433f09551428e37cf399": {
       "source": "Hazzard 8e",
-      "locator": "p. 1363",
-      "firstSix": "Overflow fecal incontinence typically presents as",
-      "sha256": "c2a1d8330181b5c45514dfbdbca8149f16863d2bf497ca29e2095ac6e163f670"
+      "locator": "p. 1368",
+      "firstSix": "Anorectal tests including endoanal ultrasound can",
+      "sha256": "a0cf84247732a863f872a693df9bed3bc32d3822a54136fd8b27605382a1beca"
     },
-    "question/mcq-c89cbd99f0f30325b1a3514f/option/1@482753804edd03c59fd3bc0e3c71ec337145760882f2081b94f22b60b1bfbef3": {
+    "question/mcq-c89cbd99f0f30325b1a3514f/option/3@eda261c3292e36b23189ce27289ebdb8729227c11799fcd224f6006985053190": {
       "source": "Hazzard 8e",
-      "locator": "p. 1357",
-      "firstSix": "Anorectal Dysfunction in Older Persons The",
-      "sha256": "6aeb8b20a25b7823201f60d3f45ecbfe42fe1a219b15e80f409615bbb1d3541c"
+      "locator": "p. 1376",
+      "firstSix": "Some patients with poor mobility or",
+      "sha256": "d0e53980fce88c35e92ca171c1634108fdb831093dc013857dabae24e6584ed9"
     },
-    "question/mcq-c89cbd99f0f30325b1a3514f/option/2@9b70d92107985e2b2868f85e9d6affff0a4eb75571700aa38c320556d319a395": {
+    "question/mcq-c89cbd99f0f30325b1a3514f/trap@b2882c47d1b5b2ae745d240ee48b89d61932980009b2f3022c382efbe2d742d4": {
       "source": "Hazzard 8e",
       "locator": "p. 1364",
       "firstSix": "Anal sphincter weakness should prompt 1",
       "sha256": "715ca9b25e04c76063af07ab9873ecbeaed469391174dd0b26b6ee0bf9cf5f3c"
     },
-    "question/mcq-c89cbd99f0f30325b1a3514f/option/3@ec866ebcc323bab629b14f8be48cc9aef82ee4d7f1f136b9978d935abf4957cc": {
+    "question/mcq-c8b71dab412201b1d909fee3/opening@d8d82819764bbe9053658a5a2a91ae26e603b2b22c55a7f2456090cf1d03136e": {
+      "source": "guidelines/FDA-label-Symproic-naldemedine-openFDA.json",
+      "locator": "section: drug_interactions",
+      "firstSix": "John's Wort Clinical Impact Significant decrease",
+      "sha256": "81f28ddd000b41a976883eaa6af34238bf06a16edab979380ca517588a9257cb"
+    },
+    "question/mcq-c8b71dab412201b1d909fee3/opening@f7765dad7b62c35ca44f0361a556a2a912ba443c1909a552eeb572ba66dcb085": {
+      "source": "guidelines/FDA-label-Symproic-naldemedine-openFDA.json",
+      "locator": "section: drug_interactions",
+      "firstSix": "Table 3 Clinically Relevant Interactions Affecting",
+      "sha256": "f9a19dc3b4015260e2b01f32c1c6930e6d64630e6d40a7858f9b865172c1cfc6"
+    },
+    "question/mcq-c8b71dab412201b1d909fee3/option/0@a5ec8856d4e7e222adba00e0c104d36ea7b16e5c13e561a719aa3cac7c332c02": {
+      "source": "guidelines/FDA-label-Symproic-naldemedine-openFDA.json",
+      "locator": "section: drug_interactions",
+      "firstSix": "John's Wort Clinical Impact Significant decrease",
+      "sha256": "81f28ddd000b41a976883eaa6af34238bf06a16edab979380ca517588a9257cb"
+    },
+    "question/mcq-c8b71dab412201b1d909fee3/option/0@e3d72c236ff25922c3037e75b4b3f2e6fdfa0a3b8c033254488f73be7e72a7cc": {
       "source": "Hazzard 8e",
-      "locator": "p. 1357",
-      "firstSix": "This is caused by paradoxical contraction",
-      "sha256": "58e3f84e58ced8e0b340c4b08a81bd93754b67f98acf2def26ddf75ab988a734"
+      "locator": "p. 1378",
+      "firstSix": "In case of refractory constipation peripherally",
+      "sha256": "c7c035b5e2786ed2eca8f59e4579e1e2b12a2437a40eb58e0bc3961fefa74fac"
     },
-    "question/mcq-c89cbd99f0f30325b1a3514f/trap@8c07e245d393ac2a6f0b39bdca5f298c0e01ce44e6958b029759d6eb89954996": {
+    "question/mcq-c8b71dab412201b1d909fee3/option/1@89607e9b1bd0f42518be733cabd1a831b0b4ff2857c69a80d88fcd85fe020c1a": {
       "source": "Hazzard 8e",
-      "locator": "p. 1363",
-      "firstSix": "Fecal impaction must be ruled out",
-      "sha256": "d3d7f254d71d79ca58e15f3d49292a16f32ccaf8947ffa3896cf94cc5e16cf12"
+      "locator": "p. 1364",
+      "firstSix": "A dilated rectum with diminished sensation",
+      "sha256": "9607c4374efd56a1954ec9961aa5683968b7653b3e3387dee7cd11d665e4820d"
     },
-    "question/mcq-c8b71dab412201b1d909fee3/opening@555b25bc02247b73df154844a11e3feefb169c0bda9914b049fbd36e1a8180ac": {
-      "source": "guidelines/PMC5378729-Simren-2017-CurrGastroenterolRep-Rome-IV-colorectal-disorders-fulltext.xml",
-      "locator": "section: Opioid-Induced Constipation",
-      "firstSix": "Furthermore narcotic bowel syndrome or opioid-induced",
-      "sha256": "4d4b866df37cb6a3b3ff6df601c48467e400f25ce229966beb419f4457680236"
+    "question/mcq-c8b71dab412201b1d909fee3/option/2@0c33c0295b51abda2aebcd78845f1f8da4091b4355348532eb5d9f248d13ce5d": {
+      "source": "guidelines/PMC4409469-Rao-2015-ANMS-ESNM-biofeedback-anorectal-disorders-fulltext.xml",
+      "locator": "section: BIOFEEDBACK THERAPY FOR DYSSYNERGIC DEFECATION",
+      "firstSix": "Physiologic testing may demonstrate one or",
+      "sha256": "d5c09b155db73a870b99f1b731e7bb774fdbb713bb2994254a0f41384e43dcae"
     },
-    "question/mcq-c8b71dab412201b1d909fee3/option/0@bca6b0bcff41c25a52b2d7941213190f5859da05236c77a4e9fb74eee5de8efe": {
-      "source": "guidelines/PMC5378729-Simren-2017-CurrGastroenterolRep-Rome-IV-colorectal-disorders-fulltext.xml",
-      "locator": "section: Opioid-Induced Constipation",
-      "firstSix": "Furthermore narcotic bowel syndrome or opioid-induced",
-      "sha256": "4d4b866df37cb6a3b3ff6df601c48467e400f25ce229966beb419f4457680236"
-    },
-    "question/mcq-c8b71dab412201b1d909fee3/option/1@88db648435e7e9bd6272b19854a037b81f29ff9b090f3e74d3a207d7d252b6d6": {
-      "source": "guidelines/PMC5378729-Simren-2017-CurrGastroenterolRep-Rome-IV-colorectal-disorders-fulltext.xml",
-      "locator": "section: Opioid-Induced Constipation",
-      "firstSix": "OIC is defined in Rome IV",
-      "sha256": "274465ac72da0512804edcc9230477ced78a66f38d7ffd5a469c97a0e8b768eb"
-    },
-    "question/mcq-c8b71dab412201b1d909fee3/option/2@8e6ef13e843e8d033899d073657290bf9b67de11de8307c1e08b22aa4879d892": {
+    "question/mcq-c8b71dab412201b1d909fee3/option/3@6c7253b78c3a26ed37c30ee2e77542cbc02c9453f931dff36f5b759671cea333": {
       "source": "Hazzard 8e",
-      "locator": "p. 1362",
-      "firstSix": "A plain abdominal radiograph will show",
-      "sha256": "bec8efbc14e35de0274ead472b715a85d88bdf3694f334882e0333ec258ddaa3"
+      "locator": "p. 1359",
+      "firstSix": "Administration of iron sulfate in doses",
+      "sha256": "b57ea0c36c363bdef48c303e686b66a949d4f000ed753d84f27b41b556cbf562"
     },
-    "question/mcq-c8b71dab412201b1d909fee3/option/3@7dfd0e989248e433c9d313a1bddae74208502b9000a0582c196a48b6a35908e1": {
-      "source": "guidelines/ASGE-2020-ACPO-volvulus-guideline-Naveed-GIE-fulltext.pdf",
-      "locator": "PDF p. 3",
-      "firstSix": "ACUTE COLONIC PSEUDO-OBSTRUCTION Etiology and clinical",
-      "sha256": "8b4f0d73dfcfc8f356a1b9baa17e7f4059e6428521b8f1ab47de460abcc7c9c9"
-    },
-    "question/mcq-c8b71dab412201b1d909fee3/trap@9fc937e0128df09391fa04c26f1c7cbef9061f0fa8c3b51eb51bff86ea40e8e2": {
-      "source": "guidelines/PMC5378729-Simren-2017-CurrGastroenterolRep-Rome-IV-colorectal-disorders-fulltext.xml",
-      "locator": "section: Opioid-Induced Constipation",
-      "firstSix": "OIC is defined in Rome IV",
-      "sha256": "274465ac72da0512804edcc9230477ced78a66f38d7ffd5a469c97a0e8b768eb"
+    "question/mcq-c8b71dab412201b1d909fee3/trap@1b8104f9ea47e3d67d73b8ae3346f25daa455d1d494e080adaf1e6cf322cd74c": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1365",
+      "firstSix": "They may be indicated in patients",
+      "sha256": "c5bd18fd5bb4a41639f718299800e6b11c17ba0863d3618b6534f31d4e64c380"
     },
     "question/mcq-c8c88cc2225f0a98231bf72c/opening@4fe7408026edf608b39d8f71919ab6b8effc2e37f222b29f584a99f3015ffca0": {
       "source": "Hazzard 8e",
@@ -105048,17 +105084,17 @@
       "firstSix": "Arachis oil retention enemas are particularly",
       "sha256": "14420cc3a4511760e228863610e18591b1767c2fd6819655331bfa3cd7ca7ee5"
     },
-    "question/mcq-ef4f7eff887a5a2cc0e0d0fb/option/3@2c34dfb2332daf71bdf5a152cecb0b55bb5cfdda487f97b6f23420769bde663a": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1371",
-      "firstSix": "Where rectal outlet delay and/or persistent",
-      "sha256": "b0c4b2a9585f27c089bb5bcf313d491e03d37a717090dba26f3cef3a8a60ce54"
-    },
-    "question/mcq-ef4f7eff887a5a2cc0e0d0fb/trap@dc8eb35f9600c3fa4084772e20ee2058ae737dd82a1e8f97ff6cf670be2a4d8b": {
+    "question/mcq-ef4f7eff887a5a2cc0e0d0fb/option/3@1bee76530da5445a26bdb165e530e95f75a5d40c7df617b50427b930f96ed23b": {
       "source": "Hazzard 8e",
       "locator": "p. 1376",
-      "firstSix": "Arachis oil retention enemas are particularly",
-      "sha256": "14420cc3a4511760e228863610e18591b1767c2fd6819655331bfa3cd7ca7ee5"
+      "firstSix": "Regular use of phosphate enemas should",
+      "sha256": "b79f9a62b844359d73060d7afa796e88d977e1d7ab84670b2ff5662c330acfcc"
+    },
+    "question/mcq-ef4f7eff887a5a2cc0e0d0fb/trap@d6ae2de4dce9f680be439b7eed21348f03cc18d23d6dc1523c8ed41cec4449c5": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1376",
+      "firstSix": "Regular use of phosphate enemas should",
+      "sha256": "b79f9a62b844359d73060d7afa796e88d977e1d7ab84670b2ff5662c330acfcc"
     },
     "question/mcq-efbcae8d8042c4f2d5d4cf57/opening@f6f16361eaea882d5c4e4ed4d92a86a5c7b52bc0e5c6e6040049b67e2c54b676": {
       "source": "guidelines/KDIGO-2024-CKD-guideline.pdf",
@@ -107654,7 +107690,7 @@
     },
     "question/mcq-264a1c8fb49bc98c4c0a2673": {
       "issue": "rewrite-19/impaired-emptying",
-      "change": "79064c428a908c16cbd54caeebdbb732c3b29427234eb9d0ff27c168a4eec928"
+      "change": "aed49a066061e9fee5d3b25922d063be374b93013a281ed9389306e589552b97"
     },
     "question/mcq-273e3161b622c7fe9ba93bab": {
       "change": "0761eaa400ff5347466e073b9a41f28182bb814557797c23c2cd22b6646da261",
@@ -108173,12 +108209,12 @@
       "issue": "depth-w18#49"
     },
     "question/mcq-c89cbd99f0f30325b1a3514f": {
-      "issue": "rewrite-19/leakage-after-treatment",
-      "change": "47a12dfe3e2a6de42aca80b5ed2677d2bcf0f159b2ee62e7d339ecc6d814b869"
+      "issue": "rewrite-19/continence-retraining",
+      "change": "7def862272025e53e0d8395a7f43c341120b30f0315ea53ff1ad72e7180f16cc"
     },
     "question/mcq-c8b71dab412201b1d909fee3": {
-      "issue": "rewrite-19/pain-after-escalation",
-      "change": "0a12e506db431cb62e29b5d9b72e2f1d5ebfd15b87114e3c99faceb1f7ce10cb"
+      "issue": "rewrite-19/loss-of-bowel-response",
+      "change": "10d069c5f31964cc923e1cbead7c9035b82a8f61392fd41b031f078629a9b734"
     },
     "question/mcq-c95ffa5fdb0f69d4c7360e55": {
       "change": "781e9007925c06bead8c784a29d39fa8eda7b1ca0a371e764a52a48ef5234b16",
@@ -114238,7 +114274,7 @@
     },
     "question/mcq-859c7a6c1d3be06baf0dcfc7": {
       "issue": "rewrite-19/safe-fiber-prescribing",
-      "change": "e94d338c2c0bcc95d4be4ab94eb857c7242c96dacc46591f1a092d31875a83ff"
+      "change": "64a95fa3c9a2993b56fe15f123cc945c516ed8d0787821f74a1d65bc2bd4a23e"
     },
     "question/mcq-8cd19dd9523ee82cc7c316c6": {
       "change": "de69f88439fd37439ce8de1df45cf687331559710ff831170656c1473336721e",
@@ -114853,8 +114889,8 @@
       "issue": "depth-w13#44"
     },
     "question/mcq-995c9f4b3aebdd750558e07c": {
-      "issue": "rewrite-19/unreliable-frequency",
-      "change": "bd7e2c938b026ec66e1452a078b696b6f0aaea5e03fcce8509313b71689d79d9"
+      "issue": "rewrite-19/persistent-infrequent-stool",
+      "change": "36c883d758adcdb6b0324df0b88a8dd3ac182cdc8df471fe530ddd9f1d4ed545"
     },
     "question/mcq-9cfc9f6fbc5c41c58b2ffa5a": {
       "change": "96cf4694166020df82cfa792850a4814cee7a7327534e6140d054bd2e61d7f2e",
@@ -115033,8 +115069,8 @@
       "issue": "depth-w14#30"
     },
     "question/mcq-71c148e2566fe38e50c01d15": {
-      "issue": "rewrite-19/persistent-distal-retention",
-      "change": "2bf79c8077dc5c28e2a8e237b2110a282649ee29999e122e0d6ed8cefcfaeb1f"
+      "issue": "rewrite-19/neurogenic-bowel-emptying",
+      "change": "3fd4e5f220ce5a2cb80fe9fa322115678b3b89ad99ef60bca1f07f458006b1f5"
     },
     "question/mcq-804b6ad2cccaa569c0b6acaf": {
       "change": "eb5293108978be0e63528c70999bfcb29053a8eb7ad59069520d9cfd0836f6b4",
@@ -115329,8 +115365,8 @@
       "issue": "depth-w16#26"
     },
     "question/mcq-28deb3d15cc25d27870a9371": {
-      "issue": "rewrite-19/phosphate-exposure",
-      "change": "4dce3fbc17da9521fcb30f163881e5e29d2ebc10e4aeb9031adaec73afc55239"
+      "issue": "rewrite-19/absorbed-enema-solute",
+      "change": "23eeb15a545c0945834d15e2db732d5a998805168d3583ac8e39470acba33315"
     },
     "question/mcq-5687d58f50abb0a5affaee3d": {
       "change": "0da581a322d7f51cf88297feb0a842fe3e52912b167d1615161d856842ebedb8",
@@ -115950,7 +115986,7 @@
     },
     "question/mcq-87d91efed73fcfa3f8b69c5f": {
       "issue": "rewrite-19/after-dilation",
-      "change": "965559e721e6b34e960159c6208a5c39f9d7dcbbb06e247a2b6df90f956b6feb"
+      "change": "f2e0afb9a19be60de10a569b9cc6a0b4755c10111ebc9db2bb41542707ff06d9"
     },
     "question/mcq-899b765d3570c519f87c4cd6": {
       "change": "46cf08699c6f0f61c893ba04ed24c6b57158d534e9f1ffe2dcae115494d968c2",
@@ -117021,8 +117057,8 @@
       "change": "6b75d060051de050c7b521effc20d82e6ab43360c08edbaa19be1c54ef9a191c"
     },
     "question/mcq-367c9917f42ad2586ee40196": {
-      "issue": "rewrite-19/oral-iron-absorption",
-      "change": "b7ccbbfd0e173f2aafbe1737603368a85e7d942579865357d70cdeb8e95e3a26"
+      "issue": "rewrite-19/absorption-and-bowel-symptoms",
+      "change": "4b244ed6fd4c6fff549de6fc78ab10eab5e1a492bc9282fc3e60bfb91c42f057"
     },
     "question/mcq-39dfd7c64b4d0f8ce8709375": {
       "issue": "rewrite-17/exhaustion-threshold",
@@ -117070,7 +117106,7 @@
     },
     "question/mcq-4f79446ef4862cbe3286b78c": {
       "issue": "rewrite-19/dynamic-prolapse-exam",
-      "change": "f0d3a5c01f9ef535b2c01228ea5a8ea0ba19f19eb8574ad91c0cc8a52102b3d1"
+      "change": "d18ba8fbdc527bf01b7bc48acb62502dc9b20043fcaeb19d25f5286de9e665c3"
     },
     "question/mcq-4fdd5fdf5c49f8ed80df1462": {
       "issue": "rewrite-15/transthyretin-treatment",
@@ -117450,7 +117486,7 @@
     },
     "question/mcq-ef4f7eff887a5a2cc0e0d0fb": {
       "issue": "rewrite-19/preventing-distal-recurrence",
-      "change": "348034154c2ba7f756ad6325cebfcdf6a470b5b9cac4d5a0545eb0750c7c1b76"
+      "change": "833fe35cda371bb8c234f9c992af2ec3e8a7bc411b0538a1669c2555e29cc1eb"
     },
     "question/mcq-f2b2f0b759bc2f35930412a8": {
       "issue": "rewrite-12/reduced-intake",
