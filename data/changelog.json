@@ -2,6 +2,20 @@
   "schema": 1,
   "releases": [
     {
+      "version": "v812",
+      "date": "2026-12-16",
+      "changes": [
+        "Held practice questions from lane A rewritten so the answer cannot be guessed from the choices, plus new questions from the same lane"
+      ]
+    },
+    {
+      "version": "v811",
+      "date": "2026-12-16",
+      "changes": [
+        "Practice questions on delirium, rehabilitation and Israeli care settings rewritten so the answer cannot be guessed from the choices, plus new questions from the same lane"
+      ]
+    },
+    {
       "version": "v810",
       "date": "2026-12-16",
       "changes": [
