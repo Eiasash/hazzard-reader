@@ -142194,18 +142194,6 @@
       "firstSix": "This is to be distinguished from",
       "sha256": "9c6223125dd5f65013372e85c9ae18e1670e15a1856b4c5e9683c08d5dd414f1"
     },
-    "question/mcq-a533ac5bd0025811debe4b52/option/0@4ab3263a3fdaa2af97a1f16be9f989dfb7f08d118eb1082aa0efc885afc8a27b": {
-      "source": "guidelines/NICE-CG124-hip-fracture-management-2023-recommendations.html",
-      "locator": "section: 1.8.4",
-      "firstSix": "Consider early supported discharge as part",
-      "sha256": "06dc19812deaaf732dd6edffcf7655cd3c78d190209fdad96e61517496d32cc9"
-    },
-    "question/mcq-a533ac5bd0025811debe4b52/opening@501b60c8d3edfff97659357cb6e983bc3a6db033e9eb8259adb5801b01394836": {
-      "source": "guidelines/NICE-CG124-hip-fracture-management-2023-recommendations.html",
-      "locator": "section: 1.8.4",
-      "firstSix": "Consider early supported discharge as part",
-      "sha256": "06dc19812deaaf732dd6edffcf7655cd3c78d190209fdad96e61517496d32cc9"
-    },
     "question/mcq-a533ac5bd0025811debe4b52/opening@0d8cb8c500a649178460f725822c223095931d4f4eddd7f9da16c3c67df8ecaa": {
       "source": "guidelines/NICE-CG124-hip-fracture-management-2023-recommendations.html",
       "locator": "section: 1.8.6",
@@ -142380,12 +142368,6 @@
       "firstSix": "Aging-associated physiological changes such as the",
       "sha256": "716da9b30df4508c07272c5a445ffd9e2f8d4f29804c410e535d3db96d4f4640"
     },
-    "question/mcq-8ba021289aab0877428a7f10/option/1@5a7f479bf189ff5f37c9c004500c468b76ccea93179dcb95503e5017419350a6": {
-      "source": "guidelines/PMC11812118-Izquierdo-2025-ICFSR-global-consensus-exercise-older-adults-fulltext.xml",
-      "locator": "section: Exercise to maintain or increase muscle mass and strength",
-      "firstSix": "Generally strength gains after exercise far",
-      "sha256": "fc72653721febd829bc8f61f88638500ac531337de69155f3f6cd23dbf07163f"
-    },
     "question/mcq-8ba021289aab0877428a7f10/option/3@8e41584a2a178a8c16c393e5f0bc887e1940373e7660e51cb39a4ef5522998fd": {
       "source": "guidelines/PMC11812118-Izquierdo-2025-ICFSR-global-consensus-exercise-older-adults-fulltext.xml",
       "locator": "section: Exercise to maintain or increase muscle mass and strength",
@@ -142409,24 +142391,6 @@
       "locator": "p. 737",
       "firstSix": "When the required levels of protein",
       "sha256": "d0ac884a68a1df5b038d3e0a8a766bf72804964fda558f7981c8c6f2a607e36d"
-    },
-    "question/mcq-8ba021289aab0877428a7f10/trap@91f8476362eb776f4a60c5033164357ff48c5615f9bacbd059521421427c434f": {
-      "source": "guidelines/PMC11812118-Izquierdo-2025-ICFSR-global-consensus-exercise-older-adults-fulltext.xml",
-      "locator": "section: Exercise to maintain or increase muscle mass and strength",
-      "firstSix": "Generally strength gains after exercise far",
-      "sha256": "fc72653721febd829bc8f61f88638500ac531337de69155f3f6cd23dbf07163f"
-    },
-    "question/mcq-8ba021289aab0877428a7f10/opening@a38782b5e5524461b720eaffbf15f6be415825f598f2ca337941eda37f9c40d7": {
-      "source": "guidelines/PMC11812118-Izquierdo-2025-ICFSR-global-consensus-exercise-older-adults-fulltext.xml",
-      "locator": "section: Exercise to maintain or increase muscle mass and strength",
-      "firstSix": "Generally strength gains after exercise far",
-      "sha256": "fc72653721febd829bc8f61f88638500ac531337de69155f3f6cd23dbf07163f"
-    },
-    "question/mcq-8ba021289aab0877428a7f10/opening@b115152281b5287053c8aef0978028fc56804647dc13df11c9e07ab43670983e": {
-      "source": "Hazzard 8e",
-      "locator": "p. 735",
-      "firstSix": "TABLE 49-4 CUTOFF POINTS TO DEFINE",
-      "sha256": "6b0dbcc7978195f64f68efaae9451b0a19021fd224218e5ed954f62eb500f270"
     },
     "question/mcq-8ba021289aab0877428a7f10/option/2@8554bd7c5b374e4155764edd09895339eeb5f94774b357b93d301df40d53ebae": {
       "source": "guidelines/PMC6322506-EWGSOP2-2019-sarcopenia-definition-AgeAgeing-fulltext.xml",
@@ -142913,72 +142877,6 @@
       "locator": "p. 1282",
       "firstSix": "intravascular volume depletion due to fluid",
       "sha256": "5378ebccfd802b06a6177fb8ccaa07169674e2530170c6522efcb687e473bab5"
-    },
-    "question/mcq-376038432d200b30e0b61d20/trap@87de8bcfc3929a4da89c3a8b00239748cfc7ae0430dbc796f5ecb0e72ba643c3": {
-      "source": "guidelines/UKKA-2026-July-hyperkalaemia-in-adults-guideline.pdf",
-      "locator": "PDF p. 15",
-      "firstSix": "1C Guideline 18.3 Hyperkalaemia Treatment in",
-      "sha256": "af684ac1a9791a32dee53312f59e3ae544dd2e1a81699815ecaa72487ece6538"
-    },
-    "question/mcq-376038432d200b30e0b61d20/option/2@882f390f301d886405eaab70ff7414901288c1fc2d4ffccb5c4299bc33b651c4": {
-      "source": "guidelines/UKKA-2026-July-hyperkalaemia-in-adults-guideline.pdf",
-      "locator": "PDF p. 15",
-      "firstSix": "1C Guideline 18.1 Hyperkalaemia Treatment in",
-      "sha256": "224bfbc481e79fdcceff87ab0d435e03810f79b70e15259828d178e5688c79bc"
-    },
-    "question/mcq-376038432d200b30e0b61d20/option/2@ebc4b76ea791b6021146f3de7c95223dfb3539159d4d5e21d8333508df61fde8": {
-      "source": "guidelines/UKKA-2026-July-hyperkalaemia-in-adults-guideline.pdf",
-      "locator": "PDF p. 16",
-      "firstSix": "UKKA Clinical Practice Guideline Management of",
-      "sha256": "cca8c424680436c7d505bd7a17361c980e8d225c41527e20aa2ac5285bf8c99d"
-    },
-    "question/mcq-376038432d200b30e0b61d20/option/0@d712a8baef0d78b09532db39b498265d2002c5ac3cf6d3508723b7d2ce81f9ac": {
-      "source": "guidelines/UKKA-2026-July-hyperkalaemia-in-adults-guideline.pdf",
-      "locator": "PDF p. 15",
-      "firstSix": "1A Guideline 18.2 Hyperkalaemia Treatment in",
-      "sha256": "5f386a7eca3b9d333bd2ac8f25d735108fb0464767599567f4fbf6a23ab09408"
-    },
-    "question/mcq-376038432d200b30e0b61d20/option/0@7e554c5968f59b4029ddcde4e25b59e58b5cf30734d7ccf1d50b17f3552ddcac": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1271",
-      "firstSix": "This effect is essentially immediate but",
-      "sha256": "50c7e2291e78a41ce6b771dbb6fa89b39745ce0ade0c9b69fa988258887b1d37"
-    },
-    "question/mcq-376038432d200b30e0b61d20/option/1@a5c536604ee2aa6548ff786b4d858140ee827ce306e39560070539f96328f94f": {
-      "source": "guidelines/UKKA-2026-July-hyperkalaemia-in-adults-guideline.pdf",
-      "locator": "PDF p. 15",
-      "firstSix": "1C Guideline 18.1 Hyperkalaemia Treatment in",
-      "sha256": "224bfbc481e79fdcceff87ab0d435e03810f79b70e15259828d178e5688c79bc"
-    },
-    "question/mcq-376038432d200b30e0b61d20/option/1@beac10349879bd074e578398bb789809c6c13030331d31bf48510388693a553b": {
-      "source": "guidelines/UKKA-2026-July-hyperkalaemia-in-adults-guideline.pdf",
-      "locator": "PDF p. 15",
-      "firstSix": "1C Guideline 18.1 Hyperkalaemia Treatment in",
-      "sha256": "224bfbc481e79fdcceff87ab0d435e03810f79b70e15259828d178e5688c79bc"
-    },
-    "question/mcq-376038432d200b30e0b61d20/option/3@2f4a67cf4fa2d7f804abcea7f0e0bb44f95d127af6874932c84d4f4e7204a3cd": {
-      "source": "guidelines/UKKA-2026-July-hyperkalaemia-in-adults-guideline.pdf",
-      "locator": "PDF p. 15",
-      "firstSix": "1C Guideline 18.3 Hyperkalaemia Treatment in",
-      "sha256": "af684ac1a9791a32dee53312f59e3ae544dd2e1a81699815ecaa72487ece6538"
-    },
-    "question/mcq-376038432d200b30e0b61d20/option/3@9978b08d7045ebbadc6d819f66a07d49012ffff631c1ade4179534230c66e5d3": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1271",
-      "firstSix": "Intravenous insulin inhaled β-agonists and if",
-      "sha256": "17683a8e3b81bec4117fa88d38b0578ee1cc69bd54eaa1a50dd3923777e624a6"
-    },
-    "question/mcq-376038432d200b30e0b61d20/opening@42bedef1f4a08f91766e5a93cbad394121fb02d3aa3bbaa47f3eb0f16ed829e5": {
-      "source": "guidelines/UKKA-2026-July-hyperkalaemia-in-adults-guideline.pdf",
-      "locator": "PDF p. 15",
-      "firstSix": "1C Guideline 18.1 Hyperkalaemia Treatment in",
-      "sha256": "224bfbc481e79fdcceff87ab0d435e03810f79b70e15259828d178e5688c79bc"
-    },
-    "question/mcq-376038432d200b30e0b61d20/opening@0a1a2f7b3b593550bff302cb676c8099f64729d5a163f1d68bbe5308c2e6f1c9": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1271",
-      "firstSix": "This effect is essentially immediate but",
-      "sha256": "50c7e2291e78a41ce6b771dbb6fa89b39745ce0ade0c9b69fa988258887b1d37"
     },
     "question/mcq-f3c3cfbad3254296e764170b/trap@ac7e430dfe0adb5ee9b93dbe641d1e9d30977401bb130b5d3c57b43740ffe5c4": {
       "source": "guidelines/EMA-Aclasta-zoledronic-acid-EPAR-product-information.pdf",
@@ -143868,48 +143766,6 @@
       "firstSix": "The SPPB is a composite test",
       "sha256": "544b5c1c8292cdde5199c127223a3e98321655467db8542cd41ee53603a6c7fc"
     },
-    "question/mcq-437446d00c520969f2909fc0/opening@51c70b59ef656ab1bf877d2ef1eaecf9ce6a7359ef36b34c5aa769a78601a8dd": {
-      "source": "guidelines/PubMed-35227529-Donini-2022-ESPEN-EASO-sarcopenic-obesity-definition-abstract.txt",
-      "locator": "section: AIMS AND METHODS",
-      "firstSix": "The jointly appointed international expert panel",
-      "sha256": "81894110976a8eaca862f1f3969c2a3932e76580625aad438fd732e0cedb3546"
-    },
-    "question/mcq-437446d00c520969f2909fc0/opening@73e83c59b8eb6bb4ebb7f9ffac5f74c59e148962996421383ee27e603fd122d4": {
-      "source": "Hazzard 8e",
-      "locator": "p. 733",
-      "firstSix": "Patients with sarcopenic obesity have high",
-      "sha256": "1350b22c8ec46c9e92d472e09e77226849a22ce297dd90a6584b48aea1e985de"
-    },
-    "question/mcq-437446d00c520969f2909fc0/option/0@aca8fc1ddc6409943863f8e90c6e232bdf9da2df7e19516f187f2d250bfde2a5": {
-      "source": "Hazzard 8e",
-      "locator": "p. 736",
-      "firstSix": "Cachexia is a term used to",
-      "sha256": "ddf3e4517269fce82026b2cf6c091eb4fcc2c64907151df285ac4c954ae33dcc"
-    },
-    "question/mcq-437446d00c520969f2909fc0/option/1@ec579d48338620da18bff8eeab0ffb0d69b42728a7a2b16da9cf3fc398895fdc": {
-      "source": "guidelines/PubMed-35227529-Donini-2022-ESPEN-EASO-sarcopenic-obesity-definition-abstract.txt",
-      "locator": "section: AIMS AND METHODS",
-      "firstSix": "Diagnostic procedures should initially include assessment",
-      "sha256": "dfb3a8bacb46bbd68449a8022af7553113e0dae0a1eb05b844c64a6d23ec7c87"
-    },
-    "question/mcq-437446d00c520969f2909fc0/option/2@820aaea1bc5dbc8111535f923094db8d37c4bdf4cff4edaa2e03242ab823b6f7": {
-      "source": "Hazzard 8e",
-      "locator": "p. 736",
-      "firstSix": "DIFFERENTIAL DIAGNOSIS WITH CACHEXIA MALNUTRITION AND",
-      "sha256": "c584b5a6cd411213e4859b8e94944d1355a02f9539823db29432d6b961c4e087"
-    },
-    "question/mcq-437446d00c520969f2909fc0/option/3@bf45c752f8d0fa45b3b3f83826b12d27c79dfa87233e864e7b013eb3ffa25102": {
-      "source": "guidelines/PubMed-35227529-Donini-2022-ESPEN-EASO-sarcopenic-obesity-definition-abstract.txt",
-      "locator": "section: AIMS AND METHODS",
-      "firstSix": "The jointly appointed international expert panel",
-      "sha256": "81894110976a8eaca862f1f3969c2a3932e76580625aad438fd732e0cedb3546"
-    },
-    "question/mcq-437446d00c520969f2909fc0/trap@e119d0a1fdba5db9d26e3a6b32a945db36c4d9c7f6711ec6cd85c559a1b7be26": {
-      "source": "guidelines/PubMed-35227529-Donini-2022-ESPEN-EASO-sarcopenic-obesity-definition-abstract.txt",
-      "locator": "section: AIMS AND METHODS",
-      "firstSix": "Diagnostic procedures should initially include assessment",
-      "sha256": "dfb3a8bacb46bbd68449a8022af7553113e0dae0a1eb05b844c64a6d23ec7c87"
-    },
     "question/mcq-441d85d95d4bc133bc780392/opening@417e6c6b80387f45532ded91407d4b7d84da7a48ef5eeaf1cdbb861ab4f78032": {
       "source": "guidelines/PMC5087909-2016-electrodiagnostic-tests-radiculopathy.xml",
       "locator": "section: Application of test result to this patient",
@@ -144047,78 +143903,6 @@
       "locator": "section: 1.8.6",
       "firstSix": "People admitted from care or nursing",
       "sha256": "ae9aa28b98830a22b32d024adca52b1153f1e983f63cace19bd756ddb7cc2864"
-    },
-    "question/mcq-4c2ee2825cbcf68bad92c734/opening@7e9d71aedb979d8c17942853ed9f78c23a8a4a100ae17ed5980f526bbd66a24b": {
-      "source": "guidelines/NICE-NG56-multimorbidity-recommendations.html",
-      "locator": "section: 1.4.5",
-      "firstSix": "When assessing frailty in hospital outpatient",
-      "sha256": "b1ea43306233cd7559a5782a9568657a0ea7b6b59f3e14f5951ed89c5090f107"
-    },
-    "question/mcq-4c2ee2825cbcf68bad92c734/opening@b8968a1d0287d29eb90bfe97b3ec5cf4cd2ab8ce02817e9df20c48925ef26533": {
-      "source": "guidelines/NICE-NG56-multimorbidity-recommendations.html",
-      "locator": "section: 1.4.5",
-      "firstSix": "When assessing frailty in hospital outpatient",
-      "sha256": "b1ea43306233cd7559a5782a9568657a0ea7b6b59f3e14f5951ed89c5090f107"
-    },
-    "question/mcq-4c2ee2825cbcf68bad92c734/option/0@44f9e4ec24c0347c07753766b89fef2f121453b3895cae64542ade894a243497": {
-      "source": "guidelines/NICE-NG56-multimorbidity-recommendations.html",
-      "locator": "section: 1.4.5",
-      "firstSix": "When assessing frailty in hospital outpatient",
-      "sha256": "b1ea43306233cd7559a5782a9568657a0ea7b6b59f3e14f5951ed89c5090f107"
-    },
-    "question/mcq-4c2ee2825cbcf68bad92c734/option/0@ee310ed90d0c6987864e40c413a7241c5176cd9886690a37d107d83869072fdc": {
-      "source": "guidelines/NICE-NG56-multimorbidity-recommendations.html",
-      "locator": "section: 1.4.5",
-      "firstSix": "When assessing frailty in hospital outpatient",
-      "sha256": "b1ea43306233cd7559a5782a9568657a0ea7b6b59f3e14f5951ed89c5090f107"
-    },
-    "question/mcq-4c2ee2825cbcf68bad92c734/option/1@2704f8e529ebc55ddce1ae17b864c26b2a8ab4e1b87f06e06a620687f60c5c09": {
-      "source": "guidelines/NICE-NG56-multimorbidity-recommendations.html",
-      "locator": "section: 1.4.5",
-      "firstSix": "When assessing frailty in hospital outpatient",
-      "sha256": "b1ea43306233cd7559a5782a9568657a0ea7b6b59f3e14f5951ed89c5090f107"
-    },
-    "question/mcq-4c2ee2825cbcf68bad92c734/option/1@3c2b91079b19bd6fcfad64b2a8efc7eb7fd04bb7ac732c3cc7c2aaa2cc564e98": {
-      "source": "guidelines/NICE-NG56-multimorbidity-recommendations.html",
-      "locator": "section: 1.4.5",
-      "firstSix": "When assessing frailty in hospital outpatient",
-      "sha256": "b1ea43306233cd7559a5782a9568657a0ea7b6b59f3e14f5951ed89c5090f107"
-    },
-    "question/mcq-4c2ee2825cbcf68bad92c734/option/2@00110e7e63888430a4f196c5bdab4f3197c240cbbf39cbfb5509ddeb47bce44f": {
-      "source": "guidelines/NICE-NG56-multimorbidity-recommendations.html",
-      "locator": "section: 1.4.5",
-      "firstSix": "When assessing frailty in hospital outpatient",
-      "sha256": "b1ea43306233cd7559a5782a9568657a0ea7b6b59f3e14f5951ed89c5090f107"
-    },
-    "question/mcq-4c2ee2825cbcf68bad92c734/option/2@1ff94d511d5f4d5364c4a71dc2dfa69759884c2a1a1de37cbb76a4966ec9bf92": {
-      "source": "guidelines/NICE-NG56-multimorbidity-recommendations.html",
-      "locator": "section: 1.4.5",
-      "firstSix": "When assessing frailty in hospital outpatient",
-      "sha256": "b1ea43306233cd7559a5782a9568657a0ea7b6b59f3e14f5951ed89c5090f107"
-    },
-    "question/mcq-4c2ee2825cbcf68bad92c734/option/3@2e329b31b6b2ce2b70fc42557416292138c3a74ab42b5f72ea722ed534f7301a": {
-      "source": "guidelines/NICE-NG56-multimorbidity-recommendations.html",
-      "locator": "section: 1.4.5",
-      "firstSix": "When assessing frailty in hospital outpatient",
-      "sha256": "b1ea43306233cd7559a5782a9568657a0ea7b6b59f3e14f5951ed89c5090f107"
-    },
-    "question/mcq-4c2ee2825cbcf68bad92c734/option/3@f5841ab9610e5d3971850e1fa91b94758a6299b9a5da9156d1873a2fb5e9f60a": {
-      "source": "guidelines/NICE-NG56-multimorbidity-recommendations.html",
-      "locator": "section: 1.4.5",
-      "firstSix": "When assessing frailty in hospital outpatient",
-      "sha256": "b1ea43306233cd7559a5782a9568657a0ea7b6b59f3e14f5951ed89c5090f107"
-    },
-    "question/mcq-4c2ee2825cbcf68bad92c734/trap@164e866bd21b0a2ccb732a33e17db25b97391b8f632b67592b580a846ffe14a9": {
-      "source": "guidelines/NICE-NG56-multimorbidity-recommendations.html",
-      "locator": "section: 1.4.5",
-      "firstSix": "When assessing frailty in hospital outpatient",
-      "sha256": "b1ea43306233cd7559a5782a9568657a0ea7b6b59f3e14f5951ed89c5090f107"
-    },
-    "question/mcq-4c2ee2825cbcf68bad92c734/trap@d87ccfababfe70477c001ddf0beb68dddb3ec52517e78927f3ef009df9f47fa9": {
-      "source": "guidelines/NICE-NG56-multimorbidity-recommendations.html",
-      "locator": "section: 1.4.5",
-      "firstSix": "When assessing frailty in hospital outpatient",
-      "sha256": "b1ea43306233cd7559a5782a9568657a0ea7b6b59f3e14f5951ed89c5090f107"
     },
     "question/mcq-4f87042272f12527c78cbfeb/opening@83613dddc62a3d8fcb7fedd01fa4c4bcd47e0c6982052bcdcfa2e6f93306fd5a": {
       "source": "guidelines/PMC6130102-DGOU-2018-ankylosed-spine-injury-recommendations.xml",
@@ -144293,48 +144077,6 @@
       "locator": "p. 1632",
       "firstSix": "In contrast to neurogenic claudication which",
       "sha256": "12d0ef1059db5a7bce20dbb011fc31abe6021c47e023cdabf18834c0e959c829"
-    },
-    "question/mcq-62274d99849c753fb23e26ba/opening@200108a8a2624b4601accd047eb9620f3bd5377b2fdf005e81fac028dc40f337": {
-      "source": "guidelines/PMC11812118-Izquierdo-2025-ICFSR-global-consensus-exercise-older-adults-fulltext.xml",
-      "locator": "section: Principles of exercise prescription for older individuals with mobility challenges",
-      "firstSix": "For instance if triceps strength is",
-      "sha256": "7cc3157ddb1ea32350a4e9a0ab5d36a745d0b3c69e2dbc8f5cef25a331e23bb7"
-    },
-    "question/mcq-62274d99849c753fb23e26ba/opening@55a7545e44935057b06f131fb3d2022f489540e4f1c903932a088f6dd5602365": {
-      "source": "guidelines/PMC11812118-Izquierdo-2025-ICFSR-global-consensus-exercise-older-adults-fulltext.xml",
-      "locator": "section: Principles of exercise prescription for older individuals with mobility challenges",
-      "firstSix": "Specificity of training Tailor exercise programs",
-      "sha256": "36f663477cd3e1170c3cb54d3886d97906d801b2281b017b3bff19d75c911c51"
-    },
-    "question/mcq-62274d99849c753fb23e26ba/option/0@4465b2a0b5f451205b4fb3d1da69ffa4e824a630510320bcbcce820a299d1c82": {
-      "source": "Hazzard 8e",
-      "locator": "p. 825",
-      "firstSix": "Exercise to Improve Balance Balance defined",
-      "sha256": "4f108b4ef56de09fa80a9941d1f5fe5f84dd3b013dc1929f5674b0081c1599c9"
-    },
-    "question/mcq-62274d99849c753fb23e26ba/option/1@ec646fafbe3150ebca1ac5fbb45ba55c91f3567631af373076c99434c0949167": {
-      "source": "guidelines/PMC11812118-Izquierdo-2025-ICFSR-global-consensus-exercise-older-adults-fulltext.xml",
-      "locator": "section: Principles of exercise prescription for older individuals with mobility challenges",
-      "firstSix": "For instance if triceps strength is",
-      "sha256": "7cc3157ddb1ea32350a4e9a0ab5d36a745d0b3c69e2dbc8f5cef25a331e23bb7"
-    },
-    "question/mcq-62274d99849c753fb23e26ba/option/2@b67fd2f781428dbf5442e7fac2a035c8073a8fafa006ff1c38f195c375fa6dbf": {
-      "source": "guidelines/PMC6322506-EWGSOP2-2019-sarcopenia-definition-AgeAgeing-fulltext.xml",
-      "locator": "section: Muscle strength",
-      "firstSix": "The chair stand test also called",
-      "sha256": "412969b85c5e76186f906c2707ab8e5e67c83b7c7ee7db107a11da2e8fa9ed1c"
-    },
-    "question/mcq-62274d99849c753fb23e26ba/option/3@21096ef782b9107be5402c7656c23c665c2cc836c49ee06cca8ce6848f930012": {
-      "source": "Hazzard 8e",
-      "locator": "p. 824",
-      "firstSix": "Exercise to Increase Aerobic Capacity Exercise",
-      "sha256": "814b551bdc1d18944aeea4c7ba1e4694bb8560970e2921baead0aa6547290d09"
-    },
-    "question/mcq-62274d99849c753fb23e26ba/trap@bf639cca001a63d4117dd13c05a8a01a4dd3861993b572ecca10b8276f1ceeb1": {
-      "source": "guidelines/PMC11812118-Izquierdo-2025-ICFSR-global-consensus-exercise-older-adults-fulltext.xml",
-      "locator": "section: Principles of exercise prescription for older individuals with mobility challenges",
-      "firstSix": "For instance if triceps strength is",
-      "sha256": "7cc3157ddb1ea32350a4e9a0ab5d36a745d0b3c69e2dbc8f5cef25a331e23bb7"
     },
     "question/mcq-6e39609830c55795461c7278/opening@7a8de8618783149bb465ae75f2d5bbd3248a52f26d85ac9d12302adfeb50342c": {
       "source": "guidelines/PMC10882106-WFNS-2024-acute-low-back-pain-imaging.xml",
@@ -144639,8 +144381,8 @@
     "question/mcq-7a9f3769d1614b4c8504df9c/option/1@11824af4a8e6a8fb6f3cbc48a291128fa5a21161719c259904ebdd3f8f6cac9e": {
       "source": "guidelines/PMC9134787-Lai-2021-AASLD-malnutrition-frailty-sarcopenia-cirrhosis-guidance-fulltext.xml",
       "locator": "section: Protein Intake",
-      "firstSix": "Several studies have demonstrated the benefits",
-      "sha256": "d485abc874d806aae954b35aa31b8697e98d522d424491105567f45771c806c1"
+      "firstSix": "However patients should be encouraged to",
+      "sha256": "e37c27870426cb879de62d8eaf2a7c9159e8bec09aa3e05252c02822af1a98e0"
     },
     "question/mcq-7a9f3769d1614b4c8504df9c/option/2@6f6665b8cfe3060e58262db8b96e4d5c61f5fd7c757e735f93bdfeba41401343": {
       "source": "guidelines/PMC9134787-Lai-2021-AASLD-malnutrition-frailty-sarcopenia-cirrhosis-guidance-fulltext.xml",
@@ -144654,12 +144396,6 @@
       "firstSix": "Prolonged periods of fasting should be",
       "sha256": "3bcf797f0800721fc8271c6e3bfff758bbb328727434f36f8e32a1b5bbafa810"
     },
-    "question/mcq-7a9f3769d1614b4c8504df9c/trap@2ef993d6ede21f5b17e9429dea503849833c88366b46358e386b2dd6098a9118": {
-      "source": "guidelines/PMC9134787-Lai-2021-AASLD-malnutrition-frailty-sarcopenia-cirrhosis-guidance-fulltext.xml",
-      "locator": "section: Protein Intake",
-      "firstSix": "Studies dating as far back as",
-      "sha256": "247daf851b6278c087a713e264f074c73c8c1cefde011f4de239b58ad6c45d35"
-    },
     "question/mcq-96fe5f176c7b5f13c964a023/opening@241c6ea2329b9ab5060e0c610d613db3b7f8352de8b9a66c19b2497004e28234": {
       "source": "guidelines/PMC11812118-Izquierdo-2025-ICFSR-global-consensus-exercise-older-adults-fulltext.xml",
       "locator": "section: Progressive resistance training",
@@ -144671,24 +144407,6 @@
       "locator": "section: Progressive resistance training",
       "firstSix": "Importantly if only the initial 1RM",
       "sha256": "7b1eeea8da183d97311ebb47cf73c7a1bee66e44ab75cf94f22ef54817edcd4a"
-    },
-    "question/mcq-96fe5f176c7b5f13c964a023/option/0@455ebe716a667de4aed0ddcc1a4b87920fa60d115aa4ecdc31b20aa8442f0010": {
-      "source": "Hazzard 8e",
-      "locator": "p. 737",
-      "firstSix": "Since physical exercise increases energy needs",
-      "sha256": "221c14b5bc2b5fa54c24bb7a8c7ac32df0b344194086d1d4e41617d123cafd84"
-    },
-    "question/mcq-96fe5f176c7b5f13c964a023/option/1@c915c9ed2999f0e0d553bb4921b7f774bb69d07ac5945670d39ed1a1245dbb2e": {
-      "source": "guidelines/PMC11812118-Izquierdo-2025-ICFSR-global-consensus-exercise-older-adults-fulltext.xml",
-      "locator": "section: Progressive resistance training",
-      "firstSix": "A minimum of one day of",
-      "sha256": "8b681c2789e6644d9b230035be4feaba49af3461bfdf711f1a8ae5be8d8b4d55"
-    },
-    "question/mcq-96fe5f176c7b5f13c964a023/option/2@cbfe953d37a39b02cdf5f103ca9259402f64b23ba5bef5e5552af2568c7f7a7e": {
-      "source": "Hazzard 8e",
-      "locator": "p. 737",
-      "firstSix": "Compliance is key to obtain results",
-      "sha256": "afa8c135ee0178fddae08765c66e515e68eac754f585ce4ded5dec841dec0600"
     },
     "question/mcq-96fe5f176c7b5f13c964a023/option/3@3a65562ec5dcb41fa2630833b4966051827f519df7f495aa058120f9f82559ac": {
       "source": "guidelines/PMC11812118-Izquierdo-2025-ICFSR-global-consensus-exercise-older-adults-fulltext.xml",
@@ -144720,18 +144438,6 @@
       "firstSix": "Older adults can experience loneliness irrespective",
       "sha256": "9e29fd51071c7ab703bf0599afce6d6aa0898762dc18f3190617df878fc66588"
     },
-    "question/mcq-9b55b93965293da51ba9a115/option/0@317effb976911e15175c32eb8bfc92a604c86642566ec608408737800730930b": {
-      "source": "Hazzard 8e",
-      "locator": "p. 44",
-      "firstSix": "The health benefits vary by intensity",
-      "sha256": "394e0cbf04019200dbfee6e6ae9c4703dd5a244e41bd6b8dc9420bd96ab58b4e"
-    },
-    "question/mcq-9b55b93965293da51ba9a115/option/0@f377dbd14b6174e9aaee65db99097f471aecaec94eb5728d297b9055a81dc164": {
-      "source": "Hazzard 8e",
-      "locator": "p. 44",
-      "firstSix": "Scales such as the UCLA Loneliness",
-      "sha256": "d762a87bd74a1f0cbe79b04c4633e4a7070dd26741b1851af1e8f23d83b9ee7b"
-    },
     "question/mcq-9b55b93965293da51ba9a115/option/1@74ccf92ed923004eaf6bf49dc395d67647d862da311ae756a099a9c189852e52": {
       "source": "Hazzard 8e",
       "locator": "p. 44",
@@ -144755,18 +144461,6 @@
       "locator": "p. 44",
       "firstSix": "The Berkman-Syme Social Network Index assesses",
       "sha256": "0c7b3885326e8d5f8e19a8bf1cb4337da74504ae0fe7ebcb99c2c86104dc69f4"
-    },
-    "question/mcq-9b55b93965293da51ba9a115/option/3@952a13644110f924ec84aca8b8d30315efb3243c4e5034f5f0b39d8f41a1b3c5": {
-      "source": "Hazzard 8e",
-      "locator": "p. 44",
-      "firstSix": "Researchers use psychometric scales such as",
-      "sha256": "e30b89af6e640d0faef40d93a86f4d536d816ed33683260011b7a7b33114a2c7"
-    },
-    "question/mcq-9b55b93965293da51ba9a115/option/3@a1c8fae3c1250f362d84db2e38e7e970e4c08158cfd070c6085f747709b8265c": {
-      "source": "Hazzard 8e",
-      "locator": "p. 44",
-      "firstSix": "Researchers use psychometric scales such as",
-      "sha256": "e30b89af6e640d0faef40d93a86f4d536d816ed33683260011b7a7b33114a2c7"
     },
     "question/mcq-9b55b93965293da51ba9a115/trap@d85ad5d320bcf31963da6b791240178b738593757c9c243bd436c169783a4a03": {
       "source": "Hazzard 8e",
@@ -144845,66 +144539,6 @@
       "locator": "p. 797",
       "firstSix": "Preoperative regional anesthetic with a nerve",
       "sha256": "dee37dd7788888e23075663d13fb2ad9ab21e558d3a69c164b0623e8a098418d"
-    },
-    "question/mcq-a906544e9f250d1e873a5621/opening@2c95c519a92e04f7b530d737ef27186f616ede1a27b94bce44eb999816da7809": {
-      "source": "guidelines/IMA-2023-iodinated-contrast-kidney-disease.pdf",
-      "locator": "PDF p. 9",
-      "firstSix": "מטופלים עם כלייה בודדת אצל מטופלים",
-      "sha256": "01e1fe4676fd5c4ee739b6da4003d2bfb0de16a112d157767073905f7266a20a"
-    },
-    "question/mcq-a906544e9f250d1e873a5621/opening@30828cc0a54b73af489ba41eaef9f5582c135c4b7a1ddb748d52e5ef9700f1ed": {
-      "source": "guidelines/IMA-2023-iodinated-contrast-kidney-disease.pdf",
-      "locator": "PDF p. 7",
-      "firstSix": "וללא גורמי סיכון נוספים ניתן להזריק",
-      "sha256": "025513ba2351f56d9eecbd0be7be1e1e3191afbf3e1c4a4ceaeef99e2112ebc1"
-    },
-    "question/mcq-a906544e9f250d1e873a5621/option/0@5117aa7989d0d01e957b336b2dc65082177b0549331c77598b1902567e8930a2": {
-      "source": "guidelines/IMA-2023-iodinated-contrast-kidney-disease.pdf",
-      "locator": "PDF p. 6",
-      "firstSix": "3 עד למטופלים לא מאושפזים שעות",
-      "sha256": "154b19bcd022a7af9a75fe45944adce77f2e325c1c91c9d324bbeb97a42cf5c5"
-    },
-    "question/mcq-a906544e9f250d1e873a5621/option/0@54f1c5a95ad13dd3c5e24d7e4dfd34a659eab1e1afea65a725a3d3e0b62389e5": {
-      "source": "guidelines/IMA-2023-iodinated-contrast-kidney-disease.pdf",
-      "locator": "PDF p. 6",
-      "firstSix": "3 עד למטופלים לא מאושפזים שעות",
-      "sha256": "154b19bcd022a7af9a75fe45944adce77f2e325c1c91c9d324bbeb97a42cf5c5"
-    },
-    "question/mcq-a906544e9f250d1e873a5621/option/1@2b901bb0dd20c6c12ac2c81a014f23538ea8abe5242ee563183e63ad5c79e325": {
-      "source": "guidelines/IMA-2023-iodinated-contrast-kidney-disease.pdf",
-      "locator": "PDF p. 7",
-      "firstSix": "וללא גורמי סיכון נוספים ניתן להזריק",
-      "sha256": "025513ba2351f56d9eecbd0be7be1e1e3191afbf3e1c4a4ceaeef99e2112ebc1"
-    },
-    "question/mcq-a906544e9f250d1e873a5621/option/2@758355aaaf5c460237ecf3c19e1bcbdcae15235e3db7d000db3a55ec21226f72": {
-      "source": "guidelines/IMA-2023-iodinated-contrast-kidney-disease.pdf",
-      "locator": "PDF p. 11",
-      "firstSix": "30 מתחת ל מ ל/דקה עם",
-      "sha256": "84a2af4c27e67877d4d12e28b30cefaa272dc7f8a482aeea9286a2c4ecf179b2"
-    },
-    "question/mcq-a906544e9f250d1e873a5621/option/2@b97a3fc3c396a1885f376ad6fa6db549281cc122ac41d6d32e1acd9293c9cb82": {
-      "source": "guidelines/IMA-2023-iodinated-contrast-kidney-disease.pdf",
-      "locator": "PDF p. 11",
-      "firstSix": "30 מתחת ל מ ל/דקה עם",
-      "sha256": "84a2af4c27e67877d4d12e28b30cefaa272dc7f8a482aeea9286a2c4ecf179b2"
-    },
-    "question/mcq-a906544e9f250d1e873a5621/option/3@01102cc2e5d0ccb776cb920ca87c61fad998db2feb05fb9b0eb2afe89ab71754": {
-      "source": "guidelines/IMA-2023-iodinated-contrast-kidney-disease.pdf",
-      "locator": "PDF p. 9",
-      "firstSix": "מושתלי/ות כלייה אין מדובר בקונטרה אינדיקציה",
-      "sha256": "600fe6cc9b90121c527f8f2deb73a60f6f4e05fd381d68afb0fe50429995e60a"
-    },
-    "question/mcq-a906544e9f250d1e873a5621/option/3@497f3cb9949f5e63860177ad411a2d952d3d151b9bae27662f8acf8c2df2e574": {
-      "source": "guidelines/IMA-2023-iodinated-contrast-kidney-disease.pdf",
-      "locator": "PDF p. 9",
-      "firstSix": "מושתלי/ות כלייה אין מדובר בקונטרה אינדיקציה",
-      "sha256": "600fe6cc9b90121c527f8f2deb73a60f6f4e05fd381d68afb0fe50429995e60a"
-    },
-    "question/mcq-a906544e9f250d1e873a5621/trap@5e2ce5098c04d19a7b2ee2858372c59457cc0d881b44edccc60bb75cbaf3c7a8": {
-      "source": "guidelines/IMA-2023-iodinated-contrast-kidney-disease.pdf",
-      "locator": "PDF p. 9",
-      "firstSix": "מטופלים עם כלייה בודדת אצל מטופלים",
-      "sha256": "01e1fe4676fd5c4ee739b6da4003d2bfb0de16a112d157767073905f7266a20a"
     },
     "question/mcq-abf27eb343ecbd6a83c7d6e1/opening@be7cb503cf0fc7e514c60fd84797a345640da3164537d5a5a6c6bde1d108e381": {
       "source": "Hazzard 8e",
@@ -151561,6 +151195,408 @@
       "locator": "section: Abstract",
       "firstSix": "Four consensus statements were achieved peripheral",
       "sha256": "ef87e16e1179ca6749b98839924e3475e4c0312b38f97a307179f243727623c9"
+    },
+    "question/mcq-a533ac5bd0025811debe4b52/opening@3830ff62846de031af536b874bacd4ca931d95c07b158433c3edad57e2cece72": {
+      "source": "guidelines/NICE-CG124-hip-fracture-management-2023-recommendations.html",
+      "locator": "section: 1.8.4",
+      "firstSix": "Consider early supported discharge as part",
+      "sha256": "06dc19812deaaf732dd6edffcf7655cd3c78d190209fdad96e61517496d32cc9"
+    },
+    "question/mcq-a533ac5bd0025811debe4b52/option/0@d57f60be1710b74bfda92f6c3748be76441fec183ae561528d8cae0d270b657b": {
+      "source": "guidelines/NICE-CG124-hip-fracture-management-2023-recommendations.html",
+      "locator": "section: 1.8.4",
+      "firstSix": "Consider early supported discharge as part",
+      "sha256": "06dc19812deaaf732dd6edffcf7655cd3c78d190209fdad96e61517496d32cc9"
+    },
+    "question/mcq-8ba021289aab0877428a7f10/option/1@1066c70b6ce52fe7551607740f90c13fc957f76e9b5e093a64ac8e84e7919300": {
+      "source": "guidelines/PMC11812118-Izquierdo-2025-ICFSR-global-consensus-exercise-older-adults-fulltext.xml",
+      "locator": "section: Exercise to maintain or increase muscle mass and strength",
+      "firstSix": "Generally strength gains after exercise far",
+      "sha256": "fc72653721febd829bc8f61f88638500ac531337de69155f3f6cd23dbf07163f"
+    },
+    "question/mcq-8ba021289aab0877428a7f10/opening@a8d75e6489808953b00fea9840ca9b2d3dc230fd4d2a8e8ae8b5121025bf8824": {
+      "source": "guidelines/PMC11812118-Izquierdo-2025-ICFSR-global-consensus-exercise-older-adults-fulltext.xml",
+      "locator": "section: Exercise to maintain or increase muscle mass and strength",
+      "firstSix": "Generally strength gains after exercise far",
+      "sha256": "fc72653721febd829bc8f61f88638500ac531337de69155f3f6cd23dbf07163f"
+    },
+    "question/mcq-8ba021289aab0877428a7f10/trap@5af02e932378dcec9522098f07ea8f8e1cc2de104ebebb8e8630ffbfe2b98185": {
+      "source": "guidelines/PMC11812118-Izquierdo-2025-ICFSR-global-consensus-exercise-older-adults-fulltext.xml",
+      "locator": "section: Exercise to maintain or increase muscle mass and strength",
+      "firstSix": "Generally strength gains after exercise far",
+      "sha256": "fc72653721febd829bc8f61f88638500ac531337de69155f3f6cd23dbf07163f"
+    },
+    "question/mcq-376038432d200b30e0b61d20/opening@500464de8aa468281b864cde00df341540c18a03bbe6b54aa6edfbbf9bf84dec": {
+      "source": "guidelines/UKKA-2026-July-hyperkalaemia-in-adults-guideline.pdf",
+      "locator": "PDF p. 15",
+      "firstSix": "2C Guideline 17.2 Hyperkalaemia STEP 4",
+      "sha256": "71c80b43a59b60721ca39ef2114ce0ea92d2d9cefe8a317d5394e335c3520404"
+    },
+    "question/mcq-376038432d200b30e0b61d20/opening@8c835c983ae57fa9674b6e9d163c5a25a2c92f802db0768b791fda67bfde81ce": {
+      "source": "guidelines/UKKA-2026-July-hyperkalaemia-in-adults-guideline.pdf",
+      "locator": "PDF p. 14",
+      "firstSix": "2C Guideline 16.3.3 Hyperkalaemia STEP 2",
+      "sha256": "bfa0fa6cb823c807ebcf6172fdeea5cd334c301062896218fe27e88e5551c27f"
+    },
+    "question/mcq-376038432d200b30e0b61d20/trap@92a55fcf7720820eae1bc5906ae0f9e9864a242fda08486596739e1d079233ac": {
+      "source": "guidelines/UKKA-2026-July-hyperkalaemia-in-adults-guideline.pdf",
+      "locator": "PDF p. 15",
+      "firstSix": "2C Guideline 17.2 Hyperkalaemia STEP 4",
+      "sha256": "71c80b43a59b60721ca39ef2114ce0ea92d2d9cefe8a317d5394e335c3520404"
+    },
+    "question/mcq-376038432d200b30e0b61d20/option/0@bd08e1b1e967c734bd6c59cc1af71441ff0aad8a7979ebe3c0c1e519df36b0ba": {
+      "source": "guidelines/UKKA-2026-July-hyperkalaemia-in-adults-guideline.pdf",
+      "locator": "PDF p. 15",
+      "firstSix": "2C Guideline 17.2 Hyperkalaemia STEP 4",
+      "sha256": "71c80b43a59b60721ca39ef2114ce0ea92d2d9cefe8a317d5394e335c3520404"
+    },
+    "question/mcq-376038432d200b30e0b61d20/option/0@a46ae53d9fe842e9ca637ec131aaeb366f5f2e4044af4cd44406b0c344cc4780": {
+      "source": "guidelines/UKKA-2026-July-hyperkalaemia-in-adults-guideline.pdf",
+      "locator": "PDF p. 14",
+      "firstSix": "2C Guideline 16.3.3 Hyperkalaemia STEP 2",
+      "sha256": "bfa0fa6cb823c807ebcf6172fdeea5cd334c301062896218fe27e88e5551c27f"
+    },
+    "question/mcq-376038432d200b30e0b61d20/option/2@bf5c95c472e2817fc4fb534f0dd68f9fc5a90394aa12182eef5e2d94802651c5": {
+      "source": "guidelines/UKKA-2026-July-hyperkalaemia-in-adults-guideline.pdf",
+      "locator": "PDF p. 14",
+      "firstSix": "2C Guideline 16.3.3 Hyperkalaemia STEP 2",
+      "sha256": "bfa0fa6cb823c807ebcf6172fdeea5cd334c301062896218fe27e88e5551c27f"
+    },
+    "question/mcq-376038432d200b30e0b61d20/option/2@ec68da3e50799d6f235c142e2c964f4d1c3fc4090d10b06359570f9b9b638ad1": {
+      "source": "guidelines/UKKA-2026-July-hyperkalaemia-in-adults-guideline.pdf",
+      "locator": "PDF p. 14",
+      "firstSix": "2C Guideline 16.3.3 Hyperkalaemia STEP 2",
+      "sha256": "bfa0fa6cb823c807ebcf6172fdeea5cd334c301062896218fe27e88e5551c27f"
+    },
+    "question/mcq-376038432d200b30e0b61d20/option/1@95dc0e98f349fe3d2b80f6d950bdb8b60e36fea1afea30a682dcaadd89f6ded5": {
+      "source": "guidelines/UKKA-2026-July-hyperkalaemia-in-adults-guideline.pdf",
+      "locator": "PDF p. 15",
+      "firstSix": "2C Guideline 17.2 Hyperkalaemia STEP 4",
+      "sha256": "71c80b43a59b60721ca39ef2114ce0ea92d2d9cefe8a317d5394e335c3520404"
+    },
+    "question/mcq-376038432d200b30e0b61d20/option/1@590ff054ad03d23efdd6db7d9220cf1cda6f2b55bfc19c21089b50d1015caa9f": {
+      "source": "guidelines/UKKA-2026-July-hyperkalaemia-in-adults-guideline.pdf",
+      "locator": "PDF p. 14",
+      "firstSix": "2C Guideline 16.3.3 Hyperkalaemia STEP 2",
+      "sha256": "bfa0fa6cb823c807ebcf6172fdeea5cd334c301062896218fe27e88e5551c27f"
+    },
+    "question/mcq-376038432d200b30e0b61d20/option/3@ad311a7d808cc8984c75ba0e5c7ba2287647613d922e3e4c39d279cec5484305": {
+      "source": "guidelines/UKKA-2026-July-hyperkalaemia-in-adults-guideline.pdf",
+      "locator": "PDF p. 15",
+      "firstSix": "2C Guideline 17.2 Hyperkalaemia STEP 4",
+      "sha256": "71c80b43a59b60721ca39ef2114ce0ea92d2d9cefe8a317d5394e335c3520404"
+    },
+    "question/mcq-437446d00c520969f2909fc0/opening@f266e658e3519c0c36abf0a30b4d838df735bba6f7af51a5e1e8103ae9ea49f2": {
+      "source": "guidelines/PubMed-35227529-Donini-2022-ESPEN-EASO-sarcopenic-obesity-definition-abstract.txt",
+      "locator": "section: AIMS AND METHODS",
+      "firstSix": "Diagnostic procedures should initially include assessment",
+      "sha256": "dfb3a8bacb46bbd68449a8022af7553113e0dae0a1eb05b844c64a6d23ec7c87"
+    },
+    "question/mcq-437446d00c520969f2909fc0/opening@fbc3c13b71119adf554693c34dc622e7bf61c64eaefa67fad7299df3e15ee420": {
+      "source": "Hazzard 8e",
+      "locator": "p. 735",
+      "firstSix": "TABLE 49-4 CUTOFF POINTS TO DEFINE",
+      "sha256": "6b0dbcc7978195f64f68efaae9451b0a19021fd224218e5ed954f62eb500f270"
+    },
+    "question/mcq-437446d00c520969f2909fc0/option/0@e3e5fc68f66538b5e7375413c56d5845e09fa9b1e2bfe566b6467c10297adc8b": {
+      "source": "guidelines/PubMed-35227529-Donini-2022-ESPEN-EASO-sarcopenic-obesity-definition-abstract.txt",
+      "locator": "section: AIMS AND METHODS",
+      "firstSix": "Diagnostic procedures should initially include assessment",
+      "sha256": "dfb3a8bacb46bbd68449a8022af7553113e0dae0a1eb05b844c64a6d23ec7c87"
+    },
+    "question/mcq-437446d00c520969f2909fc0/option/1@21eb2c7ea32103aa84737b013980f98d36296ae7ac5461f7751b9b3b35ce1b90": {
+      "source": "guidelines/PubMed-35227529-Donini-2022-ESPEN-EASO-sarcopenic-obesity-definition-abstract.txt",
+      "locator": "section: AIMS AND METHODS",
+      "firstSix": "Diagnostic procedures should initially include assessment",
+      "sha256": "dfb3a8bacb46bbd68449a8022af7553113e0dae0a1eb05b844c64a6d23ec7c87"
+    },
+    "question/mcq-437446d00c520969f2909fc0/option/1@8207ccb5f3010c883e35bd76ef21abc8fbdae6ccd22d0ecd9f84ac832183c9ee": {
+      "source": "Hazzard 8e",
+      "locator": "p. 735",
+      "firstSix": "TABLE 49-4 CUTOFF POINTS TO DEFINE",
+      "sha256": "6b0dbcc7978195f64f68efaae9451b0a19021fd224218e5ed954f62eb500f270"
+    },
+    "question/mcq-437446d00c520969f2909fc0/option/2@b6381b6222df06085fb909ae263bee1b9131bb3a795f8888d0575dba740aebb1": {
+      "source": "guidelines/PubMed-35227529-Donini-2022-ESPEN-EASO-sarcopenic-obesity-definition-abstract.txt",
+      "locator": "section: AIMS AND METHODS",
+      "firstSix": "Diagnostic procedures should initially include assessment",
+      "sha256": "dfb3a8bacb46bbd68449a8022af7553113e0dae0a1eb05b844c64a6d23ec7c87"
+    },
+    "question/mcq-437446d00c520969f2909fc0/option/3@c348c46bcc7173c344826a5e416086eb06da9ed8e9c00a358bdf243cc859993c": {
+      "source": "Hazzard 8e",
+      "locator": "p. 735",
+      "firstSix": "TABLE 49-4 CUTOFF POINTS TO DEFINE",
+      "sha256": "6b0dbcc7978195f64f68efaae9451b0a19021fd224218e5ed954f62eb500f270"
+    },
+    "question/mcq-437446d00c520969f2909fc0/trap@c8e09169f1a8c469b2ce1852277e9f5c5558cddef7d3533f968930b400c52b83": {
+      "source": "Hazzard 8e",
+      "locator": "p. 735",
+      "firstSix": "TABLE 49-4 CUTOFF POINTS TO DEFINE",
+      "sha256": "6b0dbcc7978195f64f68efaae9451b0a19021fd224218e5ed954f62eb500f270"
+    },
+    "question/mcq-4c2ee2825cbcf68bad92c734/opening@57166048697f0cf0bffd0d6525fae369442137aed4873f82dd3f8613e505b3a2": {
+      "source": "guidelines/NICE-NG56-multimorbidity-recommendations.html",
+      "locator": "section: 1.4.5",
+      "firstSix": "When assessing frailty in hospital outpatient",
+      "sha256": "b1ea43306233cd7559a5782a9568657a0ea7b6b59f3e14f5951ed89c5090f107"
+    },
+    "question/mcq-4c2ee2825cbcf68bad92c734/opening@594d414a6d1a1a61c2341c04c9d719065820251664c5c52368718bf33f54f99e": {
+      "source": "guidelines/NICE-NG56-multimorbidity-recommendations.html",
+      "locator": "section: 1.4.5",
+      "firstSix": "When assessing frailty in hospital outpatient",
+      "sha256": "b1ea43306233cd7559a5782a9568657a0ea7b6b59f3e14f5951ed89c5090f107"
+    },
+    "question/mcq-4c2ee2825cbcf68bad92c734/option/0@9e50c1c9d3232e45e9158e0b34659e9e59c2ea5bf854d466a3f13a2fd3c2b4a7": {
+      "source": "guidelines/NICE-NG56-multimorbidity-recommendations.html",
+      "locator": "section: 1.4.5",
+      "firstSix": "When assessing frailty in hospital outpatient",
+      "sha256": "b1ea43306233cd7559a5782a9568657a0ea7b6b59f3e14f5951ed89c5090f107"
+    },
+    "question/mcq-4c2ee2825cbcf68bad92c734/option/1@500cbda9fa2647c252d4192597f80d1f9af5d687cf438de8ca04afef97c3269c": {
+      "source": "guidelines/NICE-NG56-multimorbidity-recommendations.html",
+      "locator": "section: 1.4.5",
+      "firstSix": "When assessing frailty in hospital outpatient",
+      "sha256": "b1ea43306233cd7559a5782a9568657a0ea7b6b59f3e14f5951ed89c5090f107"
+    },
+    "question/mcq-4c2ee2825cbcf68bad92c734/option/1@732212ace9888ed0265f1dc1e36fccc3506ac55059d9f28d1f16f2d62a86a80d": {
+      "source": "guidelines/NICE-NG56-multimorbidity-recommendations.html",
+      "locator": "section: 1.4.5",
+      "firstSix": "When assessing frailty in hospital outpatient",
+      "sha256": "b1ea43306233cd7559a5782a9568657a0ea7b6b59f3e14f5951ed89c5090f107"
+    },
+    "question/mcq-4c2ee2825cbcf68bad92c734/option/2@5e65e9145cff84a97e8c4f49606170f2365e38d67eb0a50231b5e4903568f545": {
+      "source": "guidelines/NICE-NG56-multimorbidity-recommendations.html",
+      "locator": "section: 1.4.5",
+      "firstSix": "When assessing frailty in hospital outpatient",
+      "sha256": "b1ea43306233cd7559a5782a9568657a0ea7b6b59f3e14f5951ed89c5090f107"
+    },
+    "question/mcq-4c2ee2825cbcf68bad92c734/option/2@e885cd315a1bd99e797fc3021a2a58b16d5fc954e86fd106954654f4dec61b7e": {
+      "source": "guidelines/NICE-NG56-multimorbidity-recommendations.html",
+      "locator": "section: 1.4.5",
+      "firstSix": "When assessing frailty in hospital outpatient",
+      "sha256": "b1ea43306233cd7559a5782a9568657a0ea7b6b59f3e14f5951ed89c5090f107"
+    },
+    "question/mcq-4c2ee2825cbcf68bad92c734/option/3@55cc9dd198cd59a11b68d1c0926b85edcefd3d8f3c6e464a797344fce125a407": {
+      "source": "guidelines/NICE-NG56-multimorbidity-recommendations.html",
+      "locator": "section: 1.4.5",
+      "firstSix": "When assessing frailty in hospital outpatient",
+      "sha256": "b1ea43306233cd7559a5782a9568657a0ea7b6b59f3e14f5951ed89c5090f107"
+    },
+    "question/mcq-4c2ee2825cbcf68bad92c734/option/3@f47c3c1fdd7ea0c73009a1a29943b4d65586c49995a8db5fc26a43a40dbb1d50": {
+      "source": "guidelines/NICE-NG56-multimorbidity-recommendations.html",
+      "locator": "section: 1.4.5",
+      "firstSix": "When assessing frailty in hospital outpatient",
+      "sha256": "b1ea43306233cd7559a5782a9568657a0ea7b6b59f3e14f5951ed89c5090f107"
+    },
+    "question/mcq-4c2ee2825cbcf68bad92c734/trap@3d3542fc830ce3f4aa60c3133e94ace2fba1bfae6b4e12af45658408356f27d0": {
+      "source": "guidelines/NICE-NG56-multimorbidity-recommendations.html",
+      "locator": "section: 1.4.5",
+      "firstSix": "When assessing frailty in hospital outpatient",
+      "sha256": "b1ea43306233cd7559a5782a9568657a0ea7b6b59f3e14f5951ed89c5090f107"
+    },
+    "question/mcq-4c2ee2825cbcf68bad92c734/trap@dc3dcfa7a49752412016b996215a0fc6a3a8aaf2ca0bc084726b749f1e60969f": {
+      "source": "guidelines/NICE-NG56-multimorbidity-recommendations.html",
+      "locator": "section: 1.4.5",
+      "firstSix": "When assessing frailty in hospital outpatient",
+      "sha256": "b1ea43306233cd7559a5782a9568657a0ea7b6b59f3e14f5951ed89c5090f107"
+    },
+    "question/mcq-62274d99849c753fb23e26ba/opening@6fa75cbbed0ba2a056f3173c98e369c79f637ed082c71c5efc6bbcf63a856d71": {
+      "source": "guidelines/PMC11812118-Izquierdo-2025-ICFSR-global-consensus-exercise-older-adults-fulltext.xml",
+      "locator": "section: Principles of exercise prescription for older individuals with mobility challenges",
+      "firstSix": "For instance if triceps strength is",
+      "sha256": "7cc3157ddb1ea32350a4e9a0ab5d36a745d0b3c69e2dbc8f5cef25a331e23bb7"
+    },
+    "question/mcq-62274d99849c753fb23e26ba/opening@bb0b75159fb15c9e722cc08828e834fbf6f137b158b9c8333c715d46a5e99925": {
+      "source": "guidelines/PMC11812118-Izquierdo-2025-ICFSR-global-consensus-exercise-older-adults-fulltext.xml",
+      "locator": "section: Principles of exercise prescription for older individuals with mobility challenges",
+      "firstSix": "Specificity of training Tailor exercise programs",
+      "sha256": "36f663477cd3e1170c3cb54d3886d97906d801b2281b017b3bff19d75c911c51"
+    },
+    "question/mcq-62274d99849c753fb23e26ba/option/0@5fead3dfdc05e7dda6a2b031d3f087d948980d72e9cef9bbb8482d209836968d": {
+      "source": "guidelines/PMC6322506-EWGSOP2-2019-sarcopenia-definition-AgeAgeing-fulltext.xml",
+      "locator": "section: Muscle strength",
+      "firstSix": "Grip strength correlates moderately with strength",
+      "sha256": "3fbc1e1a349ea4824badf95e5218798bc24cc6eaea1b0dfed771495f2683369a"
+    },
+    "question/mcq-62274d99849c753fb23e26ba/option/0@d2600f2a4570724a550a9de84ae75b6ea2558a592575977b29a1e7f312917f3b": {
+      "source": "guidelines/PMC11812118-Izquierdo-2025-ICFSR-global-consensus-exercise-older-adults-fulltext.xml",
+      "locator": "section: Principles of exercise prescription for older individuals with mobility challenges",
+      "firstSix": "Specificity of training Tailor exercise programs",
+      "sha256": "36f663477cd3e1170c3cb54d3886d97906d801b2281b017b3bff19d75c911c51"
+    },
+    "question/mcq-62274d99849c753fb23e26ba/option/1@9c0dd5309dbe3b265fa910da696b9736745ad27d39e676fb123cb1ca8f0f7fc7": {
+      "source": "guidelines/PMC11812118-Izquierdo-2025-ICFSR-global-consensus-exercise-older-adults-fulltext.xml",
+      "locator": "section: Principles of exercise prescription for older individuals with mobility challenges",
+      "firstSix": "For instance if triceps strength is",
+      "sha256": "7cc3157ddb1ea32350a4e9a0ab5d36a745d0b3c69e2dbc8f5cef25a331e23bb7"
+    },
+    "question/mcq-62274d99849c753fb23e26ba/option/1@c705a7d3eb70e67151cc4f61f4bfbf9a6d4ef664cc9bb909830125437a4ff6f7": {
+      "source": "guidelines/PMC11812118-Izquierdo-2025-ICFSR-global-consensus-exercise-older-adults-fulltext.xml",
+      "locator": "section: Principles of exercise prescription for older individuals with mobility challenges",
+      "firstSix": "For instance if triceps strength is",
+      "sha256": "7cc3157ddb1ea32350a4e9a0ab5d36a745d0b3c69e2dbc8f5cef25a331e23bb7"
+    },
+    "question/mcq-62274d99849c753fb23e26ba/option/2@bf8a231bc95c3f320976f24d8504052976804b33231607b6356a5de3884bd61d": {
+      "source": "Hazzard 8e",
+      "locator": "p. 820",
+      "firstSix": "For example lifting a heavy book",
+      "sha256": "4a0f6686dba9aa95fc61ca6adf77cbc9c6ad1921dd77345d3394f0410bf19153"
+    },
+    "question/mcq-62274d99849c753fb23e26ba/option/2@ffcd7dd5b3a92772c7855c0b2d9e756ec9c0f40c4218313f664a09e18074fbd9": {
+      "source": "guidelines/PMC11812118-Izquierdo-2025-ICFSR-global-consensus-exercise-older-adults-fulltext.xml",
+      "locator": "section: Principles of exercise prescription for older individuals with mobility challenges",
+      "firstSix": "Specificity of training Tailor exercise programs",
+      "sha256": "36f663477cd3e1170c3cb54d3886d97906d801b2281b017b3bff19d75c911c51"
+    },
+    "question/mcq-62274d99849c753fb23e26ba/option/3@6dbdb467419fc99c8b770efe61ac7c7961d8979d00f0524f484bd39f2b14ced1": {
+      "source": "guidelines/PMC11812118-Izquierdo-2025-ICFSR-global-consensus-exercise-older-adults-fulltext.xml",
+      "locator": "section: Principles of exercise prescription for older individuals with mobility challenges",
+      "firstSix": "Specificity of training Tailor exercise programs",
+      "sha256": "36f663477cd3e1170c3cb54d3886d97906d801b2281b017b3bff19d75c911c51"
+    },
+    "question/mcq-62274d99849c753fb23e26ba/option/3@baf4193a5c6e0e02124201ced5c640798be02a2d4d695c46fc2b9e4ae2004523": {
+      "source": "Hazzard 8e",
+      "locator": "p. 820",
+      "firstSix": "TABLE 55-1 PHYSICAL PERFORMANCE TESTS USED",
+      "sha256": "af08222ba3050c24b33a0d0b3cdaf32cfc93cfe4dbae8015acbebfa63835d5ea"
+    },
+    "question/mcq-62274d99849c753fb23e26ba/trap@6c32eadeac59b6757bfc9fb72b418b660a41aeb77c34d41d5e3b159c198f3c24": {
+      "source": "guidelines/PMC11812118-Izquierdo-2025-ICFSR-global-consensus-exercise-older-adults-fulltext.xml",
+      "locator": "section: Principles of exercise prescription for older individuals with mobility challenges",
+      "firstSix": "For instance if triceps strength is",
+      "sha256": "7cc3157ddb1ea32350a4e9a0ab5d36a745d0b3c69e2dbc8f5cef25a331e23bb7"
+    },
+    "question/mcq-7a9f3769d1614b4c8504df9c/trap@31ffb5b2ad9617d08f77a248633b1653c18cad6dc45a1b02bfe51148e7621f80": {
+      "source": "guidelines/PMC9134787-Lai-2021-AASLD-malnutrition-frailty-sarcopenia-cirrhosis-guidance-fulltext.xml",
+      "locator": "section: Protein Intake",
+      "firstSix": "Studies dating as far back as",
+      "sha256": "247daf851b6278c087a713e264f074c73c8c1cefde011f4de239b58ad6c45d35"
+    },
+    "question/mcq-7a9f3769d1614b4c8504df9c/trap@d34af86b4b613f41d2c4aca35d8534d1d25a8729a78e3f2d143653496dc3b88f": {
+      "source": "guidelines/PMC9134787-Lai-2021-AASLD-malnutrition-frailty-sarcopenia-cirrhosis-guidance-fulltext.xml",
+      "locator": "section: Protein Intake",
+      "firstSix": "Studies dating as far back as",
+      "sha256": "247daf851b6278c087a713e264f074c73c8c1cefde011f4de239b58ad6c45d35"
+    },
+    "question/mcq-96fe5f176c7b5f13c964a023/option/0@61b74993e72e5e1292b0f69768976990f57bb4e2eaf2302f19351fb4edf8ab5d": {
+      "source": "Hazzard 8e",
+      "locator": "p. 737",
+      "firstSix": "Since physical exercise increases energy needs",
+      "sha256": "221c14b5bc2b5fa54c24bb7a8c7ac32df0b344194086d1d4e41617d123cafd84"
+    },
+    "question/mcq-96fe5f176c7b5f13c964a023/option/1@0add5f01b3a2bd7810317d2c3a33153f8778b8baf99112fc0a173d2d5426e393": {
+      "source": "guidelines/PMC11812118-Izquierdo-2025-ICFSR-global-consensus-exercise-older-adults-fulltext.xml",
+      "locator": "section: Progressive resistance training",
+      "firstSix": "We recognize that delayed onset muscle",
+      "sha256": "fa2c15f228aac8407c3eb15196f5101776f0205d6ac98e0d9eb4276d01857e8e"
+    },
+    "question/mcq-96fe5f176c7b5f13c964a023/option/1@cdac99b74d78e65b5f503e53ddaba945b9256f414bc4851fbe5f053f58046eda": {
+      "source": "guidelines/PMC11812118-Izquierdo-2025-ICFSR-global-consensus-exercise-older-adults-fulltext.xml",
+      "locator": "section: Progressive resistance training",
+      "firstSix": "A minimum of one day of",
+      "sha256": "8b681c2789e6644d9b230035be4feaba49af3461bfdf711f1a8ae5be8d8b4d55"
+    },
+    "question/mcq-96fe5f176c7b5f13c964a023/option/2@bbbc9a106ff7516323c6d7ccb814cfd52e1b674530db0b9b321c57087afeedd8": {
+      "source": "guidelines/PMC11812118-Izquierdo-2025-ICFSR-global-consensus-exercise-older-adults-fulltext.xml",
+      "locator": "section: Progressive resistance training",
+      "firstSix": "To maximize musculoskeletal adaptations and time",
+      "sha256": "6e4aed8ff85d6f7cbdbfbf81f41a223a50d7accb519dbc71f338fb8c61755ebf"
+    },
+    "question/mcq-9b55b93965293da51ba9a115/option/0@28ff88cccece44366894406b9e0d10ea5382d6fc5c6e284b189096bb29d9b7fd": {
+      "source": "Hazzard 8e",
+      "locator": "p. 44",
+      "firstSix": "Older adults can experience loneliness irrespective",
+      "sha256": "9e29fd51071c7ab703bf0599afce6d6aa0898762dc18f3190617df878fc66588"
+    },
+    "question/mcq-9b55b93965293da51ba9a115/option/0@991d882eb4bed7fd5879a7503534ac0ed98e4e08b5e84e1fa2054d7fd3b62087": {
+      "source": "Hazzard 8e",
+      "locator": "p. 44",
+      "firstSix": "Scales such as the UCLA Loneliness",
+      "sha256": "d762a87bd74a1f0cbe79b04c4633e4a7070dd26741b1851af1e8f23d83b9ee7b"
+    },
+    "question/mcq-9b55b93965293da51ba9a115/option/3@855c2015d678d029d6583c3ebe87a070d680424ceb32a806a2a539ce4f227e47": {
+      "source": "Hazzard 8e",
+      "locator": "p. 44",
+      "firstSix": "Expressions of empathy tangible aid and",
+      "sha256": "ef5a96d47a606f2731f21ada44b86a485f7c70f62f4a78afc22c8b69ef78572b"
+    },
+    "question/mcq-9b55b93965293da51ba9a115/option/3@cc502d11057ba551b4dd9aff9bc2c79fdd93f722f8582ce6c6148cff238d48ac": {
+      "source": "Hazzard 8e",
+      "locator": "p. 44",
+      "firstSix": "Expressions of empathy tangible aid and",
+      "sha256": "ef5a96d47a606f2731f21ada44b86a485f7c70f62f4a78afc22c8b69ef78572b"
+    },
+    "question/mcq-a906544e9f250d1e873a5621/opening@6c769a2a23399fbae7b35dbe9264f6578e8cfe7f60f2220f1820f1ff0710fed4": {
+      "source": "guidelines/IMA-2023-iodinated-contrast-kidney-disease.pdf",
+      "locator": "PDF p. 6",
+      "firstSix": "3 עד למטופלים לא מאושפזים שעות",
+      "sha256": "154b19bcd022a7af9a75fe45944adce77f2e325c1c91c9d324bbeb97a42cf5c5"
+    },
+    "question/mcq-a906544e9f250d1e873a5621/opening@73c5a6a7b1371959b59bdaf4b4740225c986e2df836b6a1010ecfc16c4da9fd5": {
+      "source": "guidelines/IMA-2023-iodinated-contrast-kidney-disease.pdf",
+      "locator": "PDF p. 6",
+      "firstSix": "3 עד למטופלים לא מאושפזים שעות",
+      "sha256": "154b19bcd022a7af9a75fe45944adce77f2e325c1c91c9d324bbeb97a42cf5c5"
+    },
+    "question/mcq-a906544e9f250d1e873a5621/option/0@da8374611bf144d1885e175667027ecc3d8e4143a581f2d9257160c936c01f44": {
+      "source": "guidelines/IMA-2023-iodinated-contrast-kidney-disease.pdf",
+      "locator": "PDF p. 9",
+      "firstSix": "מטופלים עם כלייה בודדת אצל מטופלים",
+      "sha256": "01e1fe4676fd5c4ee739b6da4003d2bfb0de16a112d157767073905f7266a20a"
+    },
+    "question/mcq-a906544e9f250d1e873a5621/option/0@e8d1c70d4d8a6208fae758a428cc79f7a0cc279a5d8ae563a729f96cc42bd618": {
+      "source": "guidelines/IMA-2023-iodinated-contrast-kidney-disease.pdf",
+      "locator": "PDF p. 11",
+      "firstSix": "לפני ביצוע בדיקה למטופלי דיאליזה ולמושתלי",
+      "sha256": "6a2638c9a0170f30e467fc1d8b78b943cc08bb2286cf65b14da6c079f57dd3b0"
+    },
+    "question/mcq-a906544e9f250d1e873a5621/option/1@266262df36e1f84e0a820424a40c7356bfe1784ad81393c51981d55511b5a9e9": {
+      "source": "guidelines/IMA-2023-iodinated-contrast-kidney-disease.pdf",
+      "locator": "PDF p. 6",
+      "firstSix": "3 עד למטופלים לא מאושפזים שעות",
+      "sha256": "154b19bcd022a7af9a75fe45944adce77f2e325c1c91c9d324bbeb97a42cf5c5"
+    },
+    "question/mcq-a906544e9f250d1e873a5621/option/1@d80669c8fabba9ad0e9eb8e32146519a4785500a019347cee2ca3f46aff171df": {
+      "source": "guidelines/IMA-2023-iodinated-contrast-kidney-disease.pdf",
+      "locator": "PDF p. 6",
+      "firstSix": "רקע של מחלת כלייה כולל מחלת",
+      "sha256": "5d73d5630d4de55be405429c983306bef50f3b236ce56313299be5a7bd45614d"
+    },
+    "question/mcq-a906544e9f250d1e873a5621/option/2@acfb79ad1d675e109318db4baa01627345a09b74d87df775eb06761e213f71fc": {
+      "source": "guidelines/IMA-2023-iodinated-contrast-kidney-disease.pdf",
+      "locator": "PDF p. 9",
+      "firstSix": "כאמור ישנה אינדיקציה לטיפול מניעתי במטופלים",
+      "sha256": "bae62e67c35b452c71d7cbaec4c122770cc911924dbb98f6726fcceca3a49e66"
+    },
+    "question/mcq-a906544e9f250d1e873a5621/option/2@cfafdbf18d46b4688a3d1873e7ac81a6d0b0353dac06f4bbdbeb9bc9bad73109": {
+      "source": "guidelines/IMA-2023-iodinated-contrast-kidney-disease.pdf",
+      "locator": "PDF p. 7",
+      "firstSix": "וללא גורמי סיכון נוספים ניתן להזריק",
+      "sha256": "025513ba2351f56d9eecbd0be7be1e1e3191afbf3e1c4a4ceaeef99e2112ebc1"
+    },
+    "question/mcq-a906544e9f250d1e873a5621/option/3@3d46e1faf6abc8e8de586394d218dd60abf631fc2dd403ae600601d11ed02742": {
+      "source": "guidelines/IMA-2023-iodinated-contrast-kidney-disease.pdf",
+      "locator": "PDF p. 6",
+      "firstSix": "3 עד למטופלים לא מאושפזים שעות",
+      "sha256": "154b19bcd022a7af9a75fe45944adce77f2e325c1c91c9d324bbeb97a42cf5c5"
+    },
+    "question/mcq-a906544e9f250d1e873a5621/option/3@679b704fd620b521dd8a53915924fe2f94843be6f6cfcc556d2b7c96b451f34f": {
+      "source": "guidelines/IMA-2023-iodinated-contrast-kidney-disease.pdf",
+      "locator": "PDF p. 11",
+      "firstSix": "יש להתייעץ עם הרופא/ה המטפל/ת לגבי",
+      "sha256": "7b0fb364190d202028b5ddc9ba2c98f28c0f2178320d47fb925831b39eeedcfd"
+    },
+    "question/mcq-a906544e9f250d1e873a5621/trap@26e0f4ec6e95480e1dd43585de737992e7261a0b7b27888958edfeb0ff2ff125": {
+      "source": "guidelines/IMA-2023-iodinated-contrast-kidney-disease.pdf",
+      "locator": "PDF p. 9",
+      "firstSix": "מטופלים עם כלייה בודדת אצל מטופלים",
+      "sha256": "01e1fe4676fd5c4ee739b6da4003d2bfb0de16a112d157767073905f7266a20a"
+    },
+    "question/mcq-a906544e9f250d1e873a5621/trap@ac755ce6bafaea57a41c7522a862ac096d70e79aaeb22b7e4c60da69afb83c2f": {
+      "source": "guidelines/IMA-2023-iodinated-contrast-kidney-disease.pdf",
+      "locator": "PDF p. 9",
+      "firstSix": "מטופלים עם כלייה בודדת אצל מטופלים",
+      "sha256": "01e1fe4676fd5c4ee739b6da4003d2bfb0de16a112d157767073905f7266a20a"
     }
   },
   "corrections": {
@@ -152393,8 +152429,8 @@
       "change": "1b4e0f0ed52053c97e1f3679a9b1812b52241f743c5fb02462b5b215df2b869b"
     },
     "question/mcq-8ba021289aab0877428a7f10": {
-      "issue": "clinical-review-28-mcq-8ba021289aab0877428a7f10",
-      "change": "6dddb14e9c4275a7a40e414db83425bae739479e16ce9d3e6ecdd04e4ab63c2b"
+      "issue": "read_cv28/mcq-8ba021289aab0877428a7f10",
+      "change": "0b7d8e817a74f8f30122fba8d18c15f94c8bdef9932611fdeb2d969a02b2382b"
     },
     "question/mcq-8c0e42a8041e973c89123e3e": {
       "change": "e89a67a071dfe1e2c657afbf00b64e4d31316d7a3c7f5f401fb45c7b82b3afd3",
@@ -161305,8 +161341,8 @@
       "change": "f6bdc99b8598768017acb0563e5a10b1973109ac97ae8cbf75821cf80aed4901"
     },
     "question/mcq-376038432d200b30e0b61d20": {
-      "issue": "clinical-review-28-mcq-376038432d200b30e0b61d20",
-      "change": "94bab07931826402be7ddf595e066acbbc6982d866d24cabe38231d7a7e0e85f"
+      "issue": "read_cv28/mcq-376038432d200b30e0b61d20",
+      "change": "b96079273f037736f72421185bb32075758e8d49c6e9fb886649a775b6a126c9"
     },
     "question/mcq-432e69e7294ba1333bbb87f6": {
       "issue": "r5-held/A4-34",
@@ -164105,8 +164141,8 @@
       "change": "9eea924e24707c1a375d809179a99aabea74d091847a0e162283380e625e19bf"
     },
     "question/mcq-a533ac5bd0025811debe4b52": {
-      "issue": "clinical-review-28-mcq-a533ac5bd0025811debe4b52",
-      "change": "0d08e49346ed9a187370d7c3c0c10c9e256e99a34a1041d67bfdb65b98ae1e0c"
+      "issue": "read_cv28/mcq-a533ac5bd0025811debe4b52",
+      "change": "0a4fa490dd24cf5b74402538680175e14cae3ddd9833d0efa20d686ccd6bccf3"
     },
     "question/mcq-7a9040756ef9905402192678": {
       "issue": "clinical-review-28-mcq-7a9040756ef9905402192678",

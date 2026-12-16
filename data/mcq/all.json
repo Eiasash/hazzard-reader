@@ -48768,7 +48768,7 @@
     "id": "mcq-8ba021289aab0877428a7f10",
     "sourceIndex": 673,
     "kind": "practice",
-    "q": "A 76-year-old man with sarcopenia starts resistance training after nutritional treatment. Four weeks later grip strength has risen from 21 to 30 kg on repeat testing. Lean mass is unchanged. He walks at 1.1 m/s and eats 1.2 g/kg of protein daily. Which statement fits?",
+    "q": "An otherwise healthy 76-year-old man with sarcopenia starts resistance training. After 12 weeks his grip strength has risen from 21 to 25 kg on repeat testing. Lean mass is unchanged. He walks at 1.1 m/s and eats 1.2 g/kg of protein daily. Which statement fits?",
     "o": [
       "Protein intake warrants supplements",
       "The gain fits neural adaptation",
@@ -48780,7 +48780,7 @@
       1
     ],
     "t": "Hazzard",
-    "explanation": "**Early strength gains can reflect improved neural recruitment before measurable muscle enlargement. His grip of 30 kg now exceeds the European male weakness threshold of 27 kg.**\n\n**A. Protein intake warrants supplements.** Supplementation helps when usual food cannot meet protein requirements. He already reaches the upper end of the usual healthy older adult range of 1 to 1.2 g/kg daily.\n**B. The gain fits neural adaptation.** Training can improve force production without comparable growth in muscle size, particularly during the first weeks.\n**C. Walking speed indicates severe disease.** With confirmed sarcopenia, gait speed of 0.8 m/s or below supports severe disease. His measured speed is 1.1 m/s.\n**D. There has been muscle enlargement.** A rise in measured muscle mass would support hypertrophy as a major contributor. The repeated measurement is unchanged.\n\nTrap: Muscle enlargement is a familiar response to loading, but improved recruitment can account for early strength gains despite unchanged size.\n\nReference · Hazzard 8e, Ch. 49, pp. 734, 735, 737 and Izquierdo et al., Global consensus on exercise recommendations for older adults 2025, Exercise to maintain or increase muscle mass and strength, and Cruz-Jentoft et al. 2019, Table 3.",
+    "explanation": "**Early strength gains can reflect neural adaptation before measurable muscle enlargement.**\n\n**A. Protein intake warrants supplements.** Supplementation helps when usual food cannot meet protein requirements. He already reaches the upper end of the usual healthy older adult range of 1 to 1.2 g/kg daily.\n**B. The gain fits neural adaptation.** Training can improve force production without comparable growth in muscle size, particularly early in the program.\n**C. Walking speed indicates severe disease.** With confirmed sarcopenia, gait speed of 0.8 m/s or below supports severe disease. His measured speed is 1.1 m/s.\n**D. There has been muscle enlargement.** A rise in measured muscle mass would support hypertrophy as a major contributor. The repeated measurement is unchanged.\n\nTrap: Muscle enlargement is a familiar response to training, but neural adaptation can explain the rise in grip strength despite unchanged lean mass.\n\nReference · Hazzard 8e, Ch. 49, pp. 734, 735, 737 and Izquierdo et al., Global consensus on exercise recommendations for older adults 2025, Exercise to maintain or increase muscle mass and strength, and Cruz-Jentoft et al. 2019, Table 3.",
     "ref": "Hazzard 8e, Ch. 49, pp. 734, 735, 737 and Izquierdo et al., Global consensus on exercise recommendations for older adults 2025, Exercise to maintain or increase muscle mass and strength, and Cruz-Jentoft et al. 2019, Table 3",
     "images": [],
     "topic": 47,
@@ -48795,7 +48795,7 @@
       "outcome": "VERIFIED",
       "release": "practice-cover-28",
       "route": "practice-cover",
-      "changedAt": "2026-12-16T05:39:15+00:00"
+      "changedAt": "2026-12-16T08:39:21+00:00"
     },
     "optionRationales": [
       [
@@ -48809,7 +48809,7 @@
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". The gain fits neural adaptation.** Training can improve force production without comparable growth in muscle size, particularly during the first weeks."
+          "body": ". The gain fits neural adaptation.** Training can improve force production without comparable growth in muscle size, particularly early in the program."
         }
       ],
       [
@@ -48829,7 +48829,7 @@
     ],
     "explanationParts": [
       {
-        "text": "**Early strength gains can reflect improved neural recruitment before measurable muscle enlargement. His grip of 30 kg now exceeds the European male weakness threshold of 27 kg.**\n"
+        "text": "**Early strength gains can reflect neural adaptation before measurable muscle enlargement.**\n"
       },
       {
         "options": [
@@ -48852,7 +48852,7 @@
         ]
       },
       {
-        "text": "\nTrap: Muscle enlargement is a familiar response to loading, but improved recruitment can account for early strength gains despite unchanged size.\n\nReference · Hazzard 8e, Ch. 49, pp. 734, 735, 737 and Izquierdo et al., Global consensus on exercise recommendations for older adults 2025, Exercise to maintain or increase muscle mass and strength, and Cruz-Jentoft et al. 2019, Table 3."
+        "text": "\nTrap: Muscle enlargement is a familiar response to training, but neural adaptation can explain the rise in grip strength despite unchanged lean mass.\n\nReference · Hazzard 8e, Ch. 49, pp. 734, 735, 737 and Izquierdo et al., Global consensus on exercise recommendations for older adults 2025, Exercise to maintain or increase muscle mass and strength, and Cruz-Jentoft et al. 2019, Table 3."
       }
     ],
     "content_changed": true
@@ -163596,20 +163596,20 @@
     "id": "mcq-376038432d200b30e0b61d20",
     "sourceIndex": 1918,
     "kind": "practice",
-    "q": "An 81-year-old man on maintenance hemodialysis has a serum potassium of 6.8 mmol/L. Intravenous calcium corrects his bradycardia and conduction delay. His fistula works and a station is available now. Which treatment takes priority?",
+    "q": "At 08:00 an 81-year-old on hemodialysis presents with potassium 6.8 mmol/L. While awaiting urgent dialysis he receives insulin with glucose at 08:30. His pretreatment glucose was 6.7 mmol/L, so a five-hour glucose infusion follows. When is the last scheduled glucose check for this insulin dose?",
     "o": [
-      "Give further calcium",
-      "Start urgent dialysis",
-      "Start an oral binder",
-      "Give insulin with glucose"
+      "At 13:30",
+      "At 14:30",
+      "At 13:00",
+      "At 14:00"
     ],
     "c": 1,
     "accepted": [
       1
     ],
     "t": "Hazzard",
-    "explanation": "**Calcium stabilizes the myocardium transiently without lowering potassium. A patient on maintenance hemodialysis with potassium at or above 6.5 mmol/L needs urgent dialysis.**\n\n**A. Give further calcium.** Calcium is appropriate for toxic cardiac changes. His conduction has recovered, and additional calcium would not remove potassium.\n**B. Start urgent dialysis.** At 6.8 mmol/L, his potassium exceeds the severe threshold of 6.5. Definitive removal can begin immediately despite the reassuring repeat tracing.\n**C. Start an oral binder.** Binders can help reduce the risk of potassium accumulation between treatments. They cannot replace immediate dialysis at 6.8 mmol/L.\n**D. Give insulin with glucose.** Insulin temporarily shifts potassium into cells. This is particularly important if dialysis is delayed, but the unit is ready now.\n\nTrap: Insulin with glucose is an important emergency option when definitive treatment is delayed, but dialysis is immediately available here.\n\nReference · Hazzard 8e, Ch. 82, p. 1271 and United Kingdom Kidney Association, Management of Hyperkalaemia in Adults, July 2026, guidelines 16.3.1 and 18.1 to 18.4.",
-    "ref": "Hazzard 8e, Ch. 82, p. 1271 and United Kingdom Kidney Association, Management of Hyperkalaemia in Adults, July 2026, guidelines 16.3.1 and 18.1 to 18.4",
+    "explanation": "**Monitor glucose for 6 hours after insulin given for hyperkalemia. The extra glucose infusion for a starting level below 7 mmol/L ends an hour before the final scheduled check.**\n\n**A. At 13:30.** This is when the extra glucose infusion ends. A further measurement at 6 hours is still due.\n**B. At 14:30.** The six-hour interval starts with insulin at 08:30. Glucose surveillance continues beyond the five-hour infusion.\n**C. At 13:00.** This counts five hours from arrival. The five-hour duration applies to supplemental glucose and monitoring starts with insulin.\n**D. At 14:00.** Six hours have elapsed since presentation, but insulin was given half an hour later.\n\nTrap: At 13:30 the supplemental glucose stops, but the monitoring schedule includes a check at 360 minutes after insulin.\n\nReference · Hazzard 8e, Ch. 82, p. 1271 and United Kingdom Kidney Association, Management of Hyperkalaemia in Adults, July 2026, guidelines 16.3.1, 16.3.3, 17.2 and 18.1–18.3.",
+    "ref": "Hazzard 8e, Ch. 82, p. 1271 and United Kingdom Kidney Association, Management of Hyperkalaemia in Adults, July 2026, guidelines 16.3.1, 16.3.3, 17.2 and 18.1–18.3",
     "images": [],
     "topic": 73,
     "law": false,
@@ -163619,45 +163619,45 @@
     "topics": [],
     "sourceChecked": {
       "source": "Hazzard 8e and United Kingdom Kidney Association",
-      "locator": "Ch. 82, p. 1271 and United Kingdom Kidney Association, Management of Hyperkalaemia in Adults, July 2026, guidelines 16.3.1 and 18.1 to 18.4",
+      "locator": "Ch. 82, p. 1271 and United Kingdom Kidney Association, Management of Hyperkalaemia in Adults, July 2026, guidelines 16.3.1, 16.3.3, 17.2 and 18.1–18.3",
       "outcome": "VERIFIED",
       "release": "practice-cover-28",
       "route": "practice-cover",
-      "changedAt": "2026-12-16T05:39:15+00:00"
+      "changedAt": "2026-12-16T08:39:21+00:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Give further calcium.** Calcium is appropriate for toxic cardiac changes. His conduction has recovered, and additional calcium would not remove potassium."
+          "body": ". At 13:30.** This is when the extra glucose infusion ends. A further measurement at 6 hours is still due."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Start urgent dialysis.** At 6.8 mmol/L, his potassium exceeds the severe threshold of 6.5. Definitive removal can begin immediately despite the reassuring repeat tracing."
+          "body": ". At 14:30.** The six-hour interval starts with insulin at 08:30. Glucose surveillance continues beyond the five-hour infusion."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Start an oral binder.** Binders can help reduce the risk of potassium accumulation between treatments. They cannot replace immediate dialysis at 6.8 mmol/L."
+          "body": ". At 13:00.** This counts five hours from arrival. The five-hour duration applies to supplemental glucose and monitoring starts with insulin."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Give insulin with glucose.** Insulin temporarily shifts potassium into cells. This is particularly important if dialysis is delayed, but the unit is ready now."
+          "body": ". At 14:00.** Six hours have elapsed since presentation, but insulin was given half an hour later."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Calcium stabilizes the myocardium transiently without lowering potassium. A patient on maintenance hemodialysis with potassium at or above 6.5 mmol/L needs urgent dialysis.**\n"
+        "text": "**Monitor glucose for 6 hours after insulin given for hyperkalemia. The extra glucose infusion for a starting level below 7 mmol/L ends an hour before the final scheduled check.**\n"
       },
       {
         "options": [
@@ -163680,7 +163680,7 @@
         ]
       },
       {
-        "text": "\nTrap: Insulin with glucose is an important emergency option when definitive treatment is delayed, but dialysis is immediately available here.\n\nReference · Hazzard 8e, Ch. 82, p. 1271 and United Kingdom Kidney Association, Management of Hyperkalaemia in Adults, July 2026, guidelines 16.3.1 and 18.1 to 18.4."
+        "text": "\nTrap: At 13:30 the supplemental glucose stops, but the monitoring schedule includes a check at 360 minutes after insulin.\n\nReference · Hazzard 8e, Ch. 82, p. 1271 and United Kingdom Kidney Association, Management of Hyperkalaemia in Adults, July 2026, guidelines 16.3.1, 16.3.3, 17.2 and 18.1–18.3."
       }
     ],
     "content_changed": true
@@ -469111,7 +469111,7 @@
     "id": "mcq-a533ac5bd0025811debe4b52",
     "sourceIndex": 6824,
     "kind": "practice",
-    "q": "A hip fracture ward has four medically stable patients who can transfer to a chair. The same team can continue therapy wherever they live. Who is ready for early supported discharge?",
+    "q": "A hip fracture ward has four medically stable patients who can transfer from bed to chair. Who is ready for early supported discharge?",
     "o": [
       "Man walking to meals, unable to follow cues",
       "Former cyclist standing, awaiting first steps",
@@ -469123,7 +469123,7 @@
       3
     ],
     "t": "Hazzard",
-    "explanation": "**Early supported discharge requires participation, transfers, short-distance mobility and further recovery goals. A previous nursing home address does not exclude an otherwise suitable patient.**\n\n**A. Man walking to meals, unable to follow cues.** Mobility alone is insufficient while inattention prevents participation in the continuing programme.\n**B. Former cyclist standing, awaiting first steps.** He can transfer, but must also be able to mobilize a short distance before this transition.\n**C. Former hiker back to baseline, goals completed.** He can mobilize but has already achieved his rehabilitation goals, leaving no continuing target for the service.\n**D. Care-home resident walking, practicing stairs.** Indoor walking demonstrates short-distance mobility and stair practice remains a functional goal. Previous residence does not preclude further rehabilitation.\n\nTrap: The cyclist can transfer, but a safe transfer alone does not establish the short-distance mobility required for early supported discharge.\n\nReference · Hazzard 8e, Ch. 13, pp. 180, 181, 186, 189 and NICE CG124, Hip fracture management, recommendations 1.8.1 and 1.8.4 to 1.8.6.",
+    "explanation": "**Early supported discharge requires continued team involvement, medical stability, participation, transfers, short-distance mobility and further recovery goals. A previous nursing home address does not exclude an otherwise suitable patient.**\n\n**A. Man walking to meals, unable to follow cues.** He can walk to meals but cannot follow the instructions needed to participate in further rehabilitation.\n**B. Former cyclist standing, awaiting first steps.** He can transfer, but must also be able to mobilize a short distance before this transition.\n**C. Former hiker back to baseline, goals completed.** He can mobilize but has already achieved his rehabilitation goals, leaving no continuing target for the service.\n**D. Care-home resident walking, practicing stairs.** Indoor walking demonstrates short-distance mobility and stair practice remains a functional goal. Previous residence does not preclude further rehabilitation.\n\nTrap: The cyclist can transfer, but a safe transfer alone does not establish the short-distance mobility required for early supported discharge.\n\nReference · Hazzard 8e, Ch. 13, pp. 180, 181, 186, 189 and NICE CG124, Hip fracture management, recommendations 1.8.1 and 1.8.4 to 1.8.6.",
     "ref": "Hazzard 8e, Ch. 13, pp. 180, 181, 186, 189 and NICE CG124, Hip fracture management, recommendations 1.8.1 and 1.8.4 to 1.8.6",
     "images": [],
     "topic": 1,
@@ -469135,16 +469135,16 @@
       "source": "Hazzard 8e and NICE CG124",
       "locator": "Ch. 13, pp. 180, 181, 186, 189 and NICE CG124, Hip fracture management, recommendations 1.8.1 and 1.8.4 to 1.8.6",
       "outcome": "VERIFIED",
+      "release": "practice-cover-28",
       "route": "practice-cover",
-      "release": "practice-cover-review-21",
-      "changedAt": "2026-12-16T03:38:56+00:00"
+      "changedAt": "2026-12-16T08:39:21+00:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Man walking to meals, unable to follow cues.** Mobility alone is insufficient while inattention prevents participation in the continuing programme."
+          "body": ". Man walking to meals, unable to follow cues.** He can walk to meals but cannot follow the instructions needed to participate in further rehabilitation."
         }
       ],
       [
@@ -469171,7 +469171,7 @@
     ],
     "explanationParts": [
       {
-        "text": "**Early supported discharge requires participation, transfers, short-distance mobility and further recovery goals. A previous nursing home address does not exclude an otherwise suitable patient.**\n"
+        "text": "**Early supported discharge requires continued team involvement, medical stability, participation, transfers, short-distance mobility and further recovery goals. A previous nursing home address does not exclude an otherwise suitable patient.**\n"
       },
       {
         "options": [
@@ -573945,20 +573945,20 @@
     "id": "mcq-437446d00c520969f2909fc0",
     "sourceIndex": 12399,
     "kind": "practice",
-    "q": "A 74-year-old woman with diabetes maintains the same weight but needs a larger waistband. Grip strength has fallen below normal. Absorptiometry shows reduced appendicular lean tissue and a body fat percentage above normal. Which diagnosis best captures the change?",
+    "q": "A 74-year-old woman with diabetes and a large waist reports difficulty climbing stairs. Her clinic flags body fat above 43% and appendicular lean mass below 19.4% of body weight. Which profile would confirm sarcopenic obesity using the European grip threshold?",
     "o": [
-      "Disease-related cachexia",
-      "Sarcopenic obesity",
-      "Nutritional depletion",
-      "Isolated adiposity"
+      "Grip 14 kg, fat 42%, limb lean mass 18.7%",
+      "Grip 15 kg, fat 45%, limb lean mass 19.1%",
+      "Grip 13 kg, fat 46%, limb lean mass 19.8%",
+      "Grip 16 kg, fat 47%, limb lean mass 18.2%"
     ],
     "c": 1,
     "accepted": [
       1
     ],
     "t": "Hazzard",
-    "explanation": "**Sarcopenic obesity combines excess adiposity with impaired muscle function and reduced muscle mass. Stable weight can conceal opposing changes in fat and muscle.**\n\n**A. Disease-related cachexia.** Severe involuntary wasting with a major catabolic illness would suggest cachexia, whereas her weight is stable.\n**B. Sarcopenic obesity.** Her excess fat, low grip strength and reduced muscle mass fulfill the combined phenotype despite stable body weight.\n**C. Nutritional depletion.** Poor intake or malabsorption could explain reduced muscle mass, but the evidence here directly establishes excess fat with weakness.\n**D. Isolated adiposity.** Excess fat with preserved muscle function and mass would support obesity alone, but both muscle measures have declined.\n\nTrap: Isolated adiposity overlooks reduced strength, which makes the change clinically important even without a fall in body weight.\n\nReference · Hazzard 8e, Ch. 49, pp. 733, 736 and Donini et al., ESPEN and EASO consensus on sarcopenic obesity, Clinical Nutrition 2022, Aims and Methods.",
-    "ref": "Hazzard 8e, Ch. 49, pp. 733, 736 and Donini et al., ESPEN and EASO consensus on sarcopenic obesity, Clinical Nutrition 2022, Aims and Methods",
+    "explanation": "**Sarcopenic obesity requires low muscle function, reduced muscle mass and excess adiposity. In women, grip strength below 16 kg establishes weakness.**\n\n**A. Grip 14 kg, fat 42%, limb lean mass 18.7%.** The large waist prompted screening, but measured fat of 42% falls short of the clinic’s threshold for excess adiposity.\n**B. Grip 15 kg, fat 45%, limb lean mass 19.1%.** Grip is below 16 kg. Fat exceeds the clinic’s 43% threshold and limb lean mass falls below 19.4% of weight.\n**C. Grip 13 kg, fat 46%, limb lean mass 19.8%.** Weakness and excess fat are present, but 19.8% exceeds the upper limit for low appendicular lean mass.\n**D. Grip 16 kg, fat 47%, limb lean mass 18.2%.** The composition findings qualify, but grip at exactly 16 kg falls outside the definition of weakness.\n\nTrap: The profile with 47% body fat shows particularly low limb lean mass, but a grip of 16 kg misses the strength criterion.\n\nReference · Hazzard 8e, Ch. 49, pp. 733, 735 and Donini et al., ESPEN and EASO consensus on sarcopenic obesity, Clinical Nutrition 2022, Aims and Methods, and The Diagnosis and Treatment of Sarcopenia and Sarcopenic Obesity, PMC12452630, eTable 2.",
+    "ref": "Hazzard 8e, Ch. 49, pp. 733, 735 and Donini et al., ESPEN and EASO consensus on sarcopenic obesity, Clinical Nutrition 2022, Aims and Methods, and The Diagnosis and Treatment of Sarcopenia and Sarcopenic Obesity, PMC12452630, eTable 2",
     "images": [],
     "topic": 47,
     "law": false,
@@ -573967,7 +573967,7 @@
     "sourceType": "Hazzard practice",
     "sourceChecked": {
       "source": "Hazzard 8e and Donini et al.",
-      "locator": "Ch. 49, pp. 733, 736 and Donini et al., ESPEN and EASO consensus on sarcopenic obesity, Clinical Nutrition 2022, Aims and Methods",
+      "locator": "Ch. 49, pp. 733, 735 and Donini et al., ESPEN and EASO consensus on sarcopenic obesity, Clinical Nutrition 2022, Aims and Methods, and The Diagnosis and Treatment of Sarcopenia and Sarcopenic Obesity, PMC12452630, eTable 2",
       "outcome": "VERIFIED"
     },
     "optionRationales": [
@@ -573975,34 +573975,34 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Disease-related cachexia.** Severe involuntary wasting with a major catabolic illness would suggest cachexia, whereas her weight is stable."
+          "body": ". Grip 14 kg, fat 42%, limb lean mass 18.7%.** The large waist prompted screening, but measured fat of 42% falls short of the clinic’s threshold for excess adiposity."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Sarcopenic obesity.** Her excess fat, low grip strength and reduced muscle mass fulfill the combined phenotype despite stable body weight."
+          "body": ". Grip 15 kg, fat 45%, limb lean mass 19.1%.** Grip is below 16 kg. Fat exceeds the clinic’s 43% threshold and limb lean mass falls below 19.4% of weight."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Nutritional depletion.** Poor intake or malabsorption could explain reduced muscle mass, but the evidence here directly establishes excess fat with weakness."
+          "body": ". Grip 13 kg, fat 46%, limb lean mass 19.8%.** Weakness and excess fat are present, but 19.8% exceeds the upper limit for low appendicular lean mass."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Isolated adiposity.** Excess fat with preserved muscle function and mass would support obesity alone, but both muscle measures have declined."
+          "body": ". Grip 16 kg, fat 47%, limb lean mass 18.2%.** The composition findings qualify, but grip at exactly 16 kg falls outside the definition of weakness."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Sarcopenic obesity combines excess adiposity with impaired muscle function and reduced muscle mass. Stable weight can conceal opposing changes in fat and muscle.**\n"
+        "text": "**Sarcopenic obesity requires low muscle function, reduced muscle mass and excess adiposity. In women, grip strength below 16 kg establishes weakness.**\n"
       },
       {
         "options": [
@@ -574025,7 +574025,7 @@
         ]
       },
       {
-        "text": "\nTrap: Isolated adiposity overlooks reduced strength, which makes the change clinically important even without a fall in body weight.\n\nReference · Hazzard 8e, Ch. 49, pp. 733, 736 and Donini et al., ESPEN and EASO consensus on sarcopenic obesity, Clinical Nutrition 2022, Aims and Methods."
+        "text": "\nTrap: The profile with 47% body fat shows particularly low limb lean mass, but a grip of 16 kg misses the strength criterion.\n\nReference · Hazzard 8e, Ch. 49, pp. 733, 735 and Donini et al., ESPEN and EASO consensus on sarcopenic obesity, Clinical Nutrition 2022, Aims and Methods, and The Diagnosis and Treatment of Sarcopenia and Sarcopenic Obesity, PMC12452630, eTable 2."
       }
     ]
   },
@@ -574121,7 +574121,7 @@
     "id": "mcq-2db46543a4a6c16f79a087c4",
     "sourceIndex": 12401,
     "kind": "practice",
-    "q": "A 77-year-old with sarcopenia has normal walking speed. His wife still steadies him at the sink and helps him out of low seats. Which assessment best clarifies both limitations?",
+    "q": "A 77-year-old man with sarcopenia has normal walking speed in clinic. At home his wife steadies him at the sink and helps him out of low seats. Which assessment should the geriatrician add?",
     "o": [
       "Dynamometer measurement of grip",
       "Timed Up and Go mobility testing",
@@ -574133,8 +574133,8 @@
       3
     ],
     "t": "Hazzard",
-    "explanation": "**The Short Physical Performance Battery adds standing balance and repeated chair rises to walking speed. Those components address both difficulties reported at home.**\n\n**A. Dynamometer measurement of grip.** Grip is a useful first measure of muscle strength but does not directly assess balance or transfers.\n**B. Timed Up and Go mobility testing.** A continuous rise, walk, turn and return tests integrated mobility but does not separately assess static balance.\n**C. Long-distance endurance assessment.** An endurance assessment would fit fatigue on extended walks, whereas his difficulties involve standing still and rising.\n**D. Short Physical Performance Battery.** Separate measures of standing stability and chair transfer performance can reveal deficits despite good straight-line walking.\n\nTrap: The Timed Up and Go includes rising and turning, but separate standing balance assessment is important for someone needing support at the sink.\n\nReference · Hazzard 8e, Ch. 49, pp. 735, 736 and Cruz-Jentoft et al., Age and Ageing 2019, Physical performance.",
-    "ref": "Hazzard 8e, Ch. 49, pp. 735, 736 and Cruz-Jentoft et al., Age and Ageing 2019, Physical performance",
+    "explanation": "**The Short Physical Performance Battery adds standing balance and repeated chair rises to walking speed. Those components address both difficulties reported at home.**\n\n**A. Dynamometer measurement of grip.** Grip is a useful first measure of muscle strength but does not directly assess balance or transfers.\n**B. Timed Up and Go mobility testing.** A continuous rise, walk, turn and return tests integrated mobility but does not separately assess static balance.\n**C. Long-distance endurance assessment.** An endurance assessment would fit fatigue on extended walks, whereas his difficulties involve standing still and rising.\n**D. Short Physical Performance Battery.** Separate measures of standing stability and chair transfer performance can reveal deficits despite good straight-line walking.\n\nTrap: The Timed Up and Go includes rising and turning, but separate standing balance assessment is important for someone needing support at the sink.\n\nReference · Hazzard 8e, Ch. 49, pp. 734, 735 and Cruz-Jentoft et al., Age and Ageing 2019, Muscle strength and Physical performance.",
+    "ref": "Hazzard 8e, Ch. 49, pp. 734, 735 and Cruz-Jentoft et al., Age and Ageing 2019, Muscle strength and Physical performance",
     "images": [],
     "topic": 47,
     "law": false,
@@ -574143,7 +574143,7 @@
     "sourceType": "Hazzard practice",
     "sourceChecked": {
       "source": "Hazzard 8e and Cruz-Jentoft et al.",
-      "locator": "Ch. 49, pp. 735, 736 and Cruz-Jentoft et al., Age and Ageing 2019, Physical performance",
+      "locator": "Ch. 49, pp. 734, 735 and Cruz-Jentoft et al., Age and Ageing 2019, Muscle strength and Physical performance",
       "outcome": "VERIFIED"
     },
     "optionRationales": [
@@ -574201,7 +574201,7 @@
         ]
       },
       {
-        "text": "\nTrap: The Timed Up and Go includes rising and turning, but separate standing balance assessment is important for someone needing support at the sink.\n\nReference · Hazzard 8e, Ch. 49, pp. 735, 736 and Cruz-Jentoft et al., Age and Ageing 2019, Physical performance."
+        "text": "\nTrap: The Timed Up and Go includes rising and turning, but separate standing balance assessment is important for someone needing support at the sink.\n\nReference · Hazzard 8e, Ch. 49, pp. 734, 735 and Cruz-Jentoft et al., Age and Ageing 2019, Muscle strength and Physical performance."
       }
     ]
   },
@@ -574473,20 +574473,20 @@
     "id": "mcq-62274d99849c753fb23e26ba",
     "sourceIndex": 12405,
     "kind": "practice",
-    "q": "An 80-year-old wheelchair user with sarcopenia wants to transfer to bed independently. She positions her feet correctly and maintains trunk control. During push-off both elbows buckle and she cannot lift her weight off the seat. Which training priority best fits this difficulty?",
+    "q": "An 80-year-old wheelchair user with sarcopenia has limited overhead reach, slow finger movements and reduced grip strength. During transfers she operates the brakes, reaches the bed rail and grasps it securely. Pressing down on the armrests fails to lift her off the seat. Which training takes priority?",
     "o": [
-      "Seated postural control",
-      "Triceps strengthening",
-      "Knee extensor strength",
-      "Sustained aerobic capacity"
+      "Grip strengthening drills",
+      "Triceps strength drills",
+      "Shoulder mobility drills",
+      "Hand coordination drills"
     ],
     "c": 1,
     "accepted": [
       1
     ],
     "t": "Hazzard",
-    "explanation": "**Weak triceps can prevent a wheelchair user from lifting the body during transfers. Training should target the muscle group limiting that particular task.**\n\n**A. Seated postural control.** Balance training is indicated when the trunk falls outside the base of support, whereas she stays upright.\n**B. Triceps strengthening.** The arms give way as she pushes down, indicating a need for upper-limb resistance training.\n**C. Knee extensor strength.** Leg training would take priority if her knees buckled while accepting weight, but she fails during the initial push.\n**D. Sustained aerobic capacity.** Endurance work addresses fatigue over repeated efforts, but she cannot generate the force needed for the initial lift.\n\nTrap: Knee extensor strength matters when rising, but the point at which her arms give way identifies a different limitation.\n\nReference · Hazzard 8e, Ch. 49, pp. 737, 738 and Hazzard 8e, pp. 824–825, and Izquierdo et al., Global Consensus on Optimal Exercise Recommendations 2025, Principles of exercise prescription for older individuals with mobility challenges.",
-    "ref": "Hazzard 8e, Ch. 49, pp. 737, 738 and Hazzard 8e, pp. 824–825, and Izquierdo et al., Global Consensus on Optimal Exercise Recommendations 2025, Principles of exercise prescription for older individuals with mobility challenges",
+    "explanation": "**Exercise should target the impairment limiting the transfer. Difficulty lifting the body from a wheelchair during push-off points to triceps weakness.**\n\n**A. Grip strengthening drills.** Low grip strength would be decisive if she lost her hold on the rail. Her grasp remains secure during the transfer.\n**B. Triceps strength drills.** She reaches and holds the rail but cannot raise her weight through her arms. Triceps resistance exercises target this phase of the transfer.\n**C. Shoulder mobility drills.** A restricted reach that prevented access to the rail would make shoulder mobility a priority. Her overhead limitation still allows her to reach the support.\n**D. Hand coordination drills.** Slow finger movements would matter more if they prevented her from operating the brakes. She completes that step independently.\n\nTrap: Grip strengthening seems appropriate given the low measurement, but her hold is secure when she fails to lift herself.\n\nReference · Hazzard 8e, Ch. 49, p. 737 and Hazzard 8e, Ch. 55, Table 55-1, p. 820, and Izquierdo et al., Global Consensus on Optimal Exercise Recommendations 2025, Principles of exercise prescription for older individuals with mobility challenges.",
+    "ref": "Hazzard 8e, Ch. 49, p. 737 and Hazzard 8e, Ch. 55, Table 55-1, p. 820, and Izquierdo et al., Global Consensus on Optimal Exercise Recommendations 2025, Principles of exercise prescription for older individuals with mobility challenges",
     "images": [],
     "topic": 47,
     "law": false,
@@ -574495,7 +574495,7 @@
     "sourceType": "Hazzard practice",
     "sourceChecked": {
       "source": "Hazzard 8e and Hazzard 8e",
-      "locator": "Ch. 49, pp. 737, 738 and Hazzard 8e, pp. 824–825, and Izquierdo et al., Global Consensus on Optimal Exercise Recommendations 2025, Principles of exercise prescription for older individuals with mobility challenges",
+      "locator": "Ch. 49, p. 737 and Hazzard 8e, Ch. 55, Table 55-1, p. 820, and Izquierdo et al., Global Consensus on Optimal Exercise Recommendations 2025, Principles of exercise prescription for older individuals with mobility challenges",
       "outcome": "VERIFIED"
     },
     "optionRationales": [
@@ -574503,34 +574503,34 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Seated postural control.** Balance training is indicated when the trunk falls outside the base of support, whereas she stays upright."
+          "body": ". Grip strengthening drills.** Low grip strength would be decisive if she lost her hold on the rail. Her grasp remains secure during the transfer."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Triceps strengthening.** The arms give way as she pushes down, indicating a need for upper-limb resistance training."
+          "body": ". Triceps strength drills.** She reaches and holds the rail but cannot raise her weight through her arms. Triceps resistance exercises target this phase of the transfer."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Knee extensor strength.** Leg training would take priority if her knees buckled while accepting weight, but she fails during the initial push."
+          "body": ". Shoulder mobility drills.** A restricted reach that prevented access to the rail would make shoulder mobility a priority. Her overhead limitation still allows her to reach the support."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Sustained aerobic capacity.** Endurance work addresses fatigue over repeated efforts, but she cannot generate the force needed for the initial lift."
+          "body": ". Hand coordination drills.** Slow finger movements would matter more if they prevented her from operating the brakes. She completes that step independently."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Weak triceps can prevent a wheelchair user from lifting the body during transfers. Training should target the muscle group limiting that particular task.**\n"
+        "text": "**Exercise should target the impairment limiting the transfer. Difficulty lifting the body from a wheelchair during push-off points to triceps weakness.**\n"
       },
       {
         "options": [
@@ -574553,7 +574553,7 @@
         ]
       },
       {
-        "text": "\nTrap: Knee extensor strength matters when rising, but the point at which her arms give way identifies a different limitation.\n\nReference · Hazzard 8e, Ch. 49, pp. 737, 738 and Hazzard 8e, pp. 824–825, and Izquierdo et al., Global Consensus on Optimal Exercise Recommendations 2025, Principles of exercise prescription for older individuals with mobility challenges."
+        "text": "\nTrap: Grip strengthening seems appropriate given the low measurement, but her hold is secure when she fails to lift herself.\n\nReference · Hazzard 8e, Ch. 49, p. 737 and Hazzard 8e, Ch. 55, Table 55-1, p. 820, and Izquierdo et al., Global Consensus on Optimal Exercise Recommendations 2025, Principles of exercise prescription for older individuals with mobility challenges."
       }
     ]
   },
@@ -574573,7 +574573,7 @@
       2
     ],
     "t": "Hazzard",
-    "explanation": "**Adults with cirrhosis generally need 1.2 to 1.5 g/kg of protein daily using ideal weight. Restriction accelerates protein breakdown without improving encephalopathy.**\n\n**A. Increase nonprotein calories.** Additional energy can be useful when training produces an energy deficit, but his current calories are adequate.\n**B. Select a different protein mix.** Offering dairy and vegetable proteins can improve variety, but changing their mix leaves the daily amount inadequate.\n**C. Raise daily protein intake.** Adequate protein helps preserve muscle and the prior encephalopathy does not justify continuing a restricted intake.\n**D. Shorten the overnight fast.** A late snack can reduce fasting in cirrhosis, but that measure is already in place.\n\nTrap: Increasing nonprotein calories would not correct his specific deficit, and previous encephalopathy is no reason to maintain it.\n\nReference · Hazzard 8e, Ch. 49, pp. 733, 736, 737 and Lai et al., AASLD guidance on malnutrition, frailty and sarcopenia in cirrhosis 2021, Protein Intake and Timing of Nutritional Intake.",
+    "explanation": "**Adults with cirrhosis generally need 1.2 to 1.5 g/kg of protein daily using ideal weight. Restriction accelerates protein breakdown without improving encephalopathy.**\n\n**A. Increase nonprotein calories.** Additional energy can be useful when training produces an energy deficit, but his current calories are adequate.\n**B. Select a different protein mix.** Offering dairy and vegetable proteins can improve variety, but changing their mix leaves the daily amount inadequate.\n**C. Raise daily protein intake.** Adequate protein helps preserve muscle and the prior encephalopathy does not justify continuing a restricted intake.\n**D. Shorten the overnight fast.** A late snack can reduce fasting in cirrhosis, but that measure is already in place.\n\nTrap: Increasing nonprotein calories would leave his protein deficit uncorrected. Previous encephalopathy does not justify maintaining a restricted protein intake.\n\nReference · Hazzard 8e, Ch. 49, pp. 733, 736, 737 and Lai et al., AASLD guidance on malnutrition, frailty and sarcopenia in cirrhosis 2021, Protein Intake and Timing of Nutritional Intake.",
     "ref": "Hazzard 8e, Ch. 49, pp. 733, 736, 737 and Lai et al., AASLD guidance on malnutrition, frailty and sarcopenia in cirrhosis 2021, Protein Intake and Timing of Nutritional Intake",
     "images": [],
     "topic": 47,
@@ -574641,7 +574641,7 @@
         ]
       },
       {
-        "text": "\nTrap: Increasing nonprotein calories would not correct his specific deficit, and previous encephalopathy is no reason to maintain it.\n\nReference · Hazzard 8e, Ch. 49, pp. 733, 736, 737 and Lai et al., AASLD guidance on malnutrition, frailty and sarcopenia in cirrhosis 2021, Protein Intake and Timing of Nutritional Intake."
+        "text": "\nTrap: Increasing nonprotein calories would leave his protein deficit uncorrected. Previous encephalopathy does not justify maintaining a restricted protein intake.\n\nReference · Hazzard 8e, Ch. 49, pp. 733, 736, 737 and Lai et al., AASLD guidance on malnutrition, frailty and sarcopenia in cirrhosis 2021, Protein Intake and Timing of Nutritional Intake."
       }
     ]
   },
@@ -574825,7 +574825,7 @@
     "id": "mcq-96fe5f176c7b5f13c964a023",
     "sourceIndex": 12409,
     "kind": "practice",
-    "q": "An 81-year-old with sarcopenia lives alone and sometimes misses meals. Strength gains have stalled. He travels some weekends, reports occasional soreness and performs sets of ten leg presses at 16 kg. At reassessment he can press 40 kg once. Which interpretation should guide the next prescription?",
+    "q": "An 81-year-old with sarcopenia sometimes misses meals but maintains his weight. Strength gains have stalled. Despite weekend travel he attends twice weekly, with soreness resolving between visits. He performs sets of ten leg presses at 16 kg and can press 40 kg once. Which interpretation should guide the next prescription?",
     "o": [
       "Dietary energy limits adaptation",
       "Recovery between sessions is limited",
@@ -574837,7 +574837,7 @@
       3
     ],
     "t": "Hazzard",
-    "explanation": "**The current load is 40% of his measured maximum. Progressive training requires recalibration as strength improves, using his present capacity and tolerance to guide the increase.**\n\n**A. Dietary energy limits adaptation.** Missed meals warrant review, but weight loss would support an energy deficit more strongly than occasional missed meals alone.\n**B. Recovery between sessions is limited.** Persistent fatigue at the start of each visit would support inadequate recovery more than occasional soreness.\n**C. Irregular practice limits progress.** Repeated missed visits could reduce training exposure, but the observed workload already provides a specific explanation for a plateau.\n**D. The training load has become too low.** The load is 40% of his current maximum. Loads around 70 to 80% can produce greater strength gains when reached safely under supervision.\n\nTrap: Limited recovery can stall progress, but his measured maximum suggests a need to review the current load.\n\nReference · Hazzard 8e, Ch. 49, p. 737 and Izquierdo et al., Global Consensus on Optimal Exercise Recommendations 2025, Progressive resistance training.",
+    "explanation": "**The current load is 40% of his measured maximum. Progressive training requires recalibration as strength improves, using his present capacity and tolerance to guide the increase.**\n\n**A. Dietary energy limits adaptation.** Missed meals warrant review, but his stable weight gives less support to an energy deficit than progressive weight loss would.\n**B. Recovery between sessions is limited.** Persistent fatigue at the next session would suggest inadequate recovery. His soreness resolves between visits.\n**C. Irregular practice limits progress.** Missed sessions could limit training benefits, but he attends twice weekly despite his travel.\n**D. The training load has become too low.** The load is 40% of his current maximum. Loads around 70 to 80% can produce greater strength gains when reached safely under supervision.\n\nTrap: Limited recovery can stall progress, but his measured maximum suggests a need to review the current load.\n\nReference · Hazzard 8e, Ch. 49, p. 737 and Izquierdo et al., Global Consensus on Optimal Exercise Recommendations 2025, Progressive resistance training.",
     "ref": "Hazzard 8e, Ch. 49, p. 737 and Izquierdo et al., Global Consensus on Optimal Exercise Recommendations 2025, Progressive resistance training",
     "images": [],
     "topic": 47,
@@ -574855,21 +574855,21 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Dietary energy limits adaptation.** Missed meals warrant review, but weight loss would support an energy deficit more strongly than occasional missed meals alone."
+          "body": ". Dietary energy limits adaptation.** Missed meals warrant review, but his stable weight gives less support to an energy deficit than progressive weight loss would."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Recovery between sessions is limited.** Persistent fatigue at the start of each visit would support inadequate recovery more than occasional soreness."
+          "body": ". Recovery between sessions is limited.** Persistent fatigue at the next session would suggest inadequate recovery. His soreness resolves between visits."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Irregular practice limits progress.** Repeated missed visits could reduce training exposure, but the observed workload already provides a specific explanation for a plateau."
+          "body": ". Irregular practice limits progress.** Missed sessions could limit training benefits, but he attends twice weekly despite his travel."
         }
       ],
       [
@@ -575177,20 +575177,20 @@
     "id": "mcq-9b55b93965293da51ba9a115",
     "sourceIndex": 12413,
     "kind": "practice",
-    "q": "A 79-year-old widower now eats at a day center five days a week. He knows everyone there but says he has nobody to confide in. His daughter wants to increase visits. Which measure would best show whether extra visits help with his stated concern?",
+    "q": "After his wife died, a 79-year-old started eating at a day center five days a week. He knows everyone there and gets help with shopping, yet often feels left out. His daughter plans more visits. Which measure would best show whether the visits relieve his distress?",
     "o": [
       "A loneliness questionnaire",
       "A weekly attendance record",
       "A social network inventory",
-      "A community cohesion scale"
+      "A diary of practical help"
     ],
     "c": 0,
     "accepted": [
       0
     ],
     "t": "Hazzard",
-    "explanation": "**Measure perceived loneliness directly. Contact with many people and frequent participation in group activities can coexist with a lack of meaningful connection.**\n\n**A. A loneliness questionnaire.** The patient's experience of the relationships is the clinical outcome of interest. Direct questioning can detect change even if the number of contacts stays fixed.\n**B. A weekly attendance record.** Attendance measures opportunities for interaction. It would document exposure to the program without determining whether he feels less alone.\n**C. A social network inventory.** This describes the sources of social ties and support. He already reports many contacts, which does not tell us whether those contacts feel adequate.\n**D. A community cohesion scale.** This captures how connected residents feel to their local community. His concern is the lack of a confidant within an active social life.\n\nTrap: A social network inventory is useful for finding people who could help. It can miss the distress of having many acquaintances without a close relationship.\n\nReference · Hazzard 8e, Ch. 2, pp. 43, 44.",
-    "ref": "Hazzard 8e, Ch. 2, pp. 43, 44",
+    "explanation": "**Measure perceived loneliness directly. Contact with many people and frequent participation in group activities can coexist with a lack of meaningful connection.**\n\n**A. A loneliness questionnaire.** He feels excluded despite frequent contact. Asking how often he feels isolated can detect improvement even if his network stays the same size.\n**B. A weekly attendance record.** Attendance measures opportunities for interaction. It would document exposure to the program without determining whether he feels less alone.\n**C. A social network inventory.** This describes the sources of social ties and support. He already reports many contacts, which does not tell us whether those contacts feel adequate.\n**D. A diary of practical help.** This would show whether he receives more assistance with tasks such as shopping. The distress he describes persists despite that help.\n\nTrap: A social network inventory is useful for finding people who could help. It can miss the distress of having many acquaintances without a close relationship.\n\nReference · Hazzard 8e, Ch. 2, p. 44.",
+    "ref": "Hazzard 8e, Ch. 2, p. 44",
     "images": [],
     "topic": 1,
     "law": false,
@@ -575199,7 +575199,7 @@
     "sourceType": "Hazzard practice",
     "sourceChecked": {
       "source": "Hazzard 8e",
-      "locator": "Ch. 2, pp. 43, 44",
+      "locator": "Ch. 2, p. 44",
       "outcome": "VERIFIED"
     },
     "optionRationales": [
@@ -575207,7 +575207,7 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". A loneliness questionnaire.** The patient's experience of the relationships is the clinical outcome of interest. Direct questioning can detect change even if the number of contacts stays fixed."
+          "body": ". A loneliness questionnaire.** He feels excluded despite frequent contact. Asking how often he feels isolated can detect improvement even if his network stays the same size."
         }
       ],
       [
@@ -575228,7 +575228,7 @@
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". A community cohesion scale.** This captures how connected residents feel to their local community. His concern is the lack of a confidant within an active social life."
+          "body": ". A diary of practical help.** This would show whether he receives more assistance with tasks such as shopping. The distress he describes persists despite that help."
         }
       ]
     ],
@@ -575257,7 +575257,7 @@
         ]
       },
       {
-        "text": "\nTrap: A social network inventory is useful for finding people who could help. It can miss the distress of having many acquaintances without a close relationship.\n\nReference · Hazzard 8e, Ch. 2, pp. 43, 44."
+        "text": "\nTrap: A social network inventory is useful for finding people who could help. It can miss the distress of having many acquaintances without a close relationship.\n\nReference · Hazzard 8e, Ch. 2, p. 44."
       }
     ]
   },
@@ -575353,7 +575353,7 @@
     "id": "mcq-4c2ee2825cbcf68bad92c734",
     "sourceIndex": 12415,
     "kind": "practice",
-    "q": "A hospital clinic screens for frailty. A stable 77-year-old woman with multimorbidity rates her health 8 out of 10, walks 4 meters in 4 seconds and completes the Timed Up and Go in 10 seconds. Her Physical Activity Scale for the Elderly score is 54. Which result is positive?",
+    "q": "A stable 77-year-old woman with multimorbidity attends a hospital outpatient clinic. She rates her health 7 out of 10, walks 4 meters in 5 seconds and completes the Timed Up and Go in 12 seconds. Her Physical Activity Scale for the Elderly score is 58. Which finding flags frailty?",
     "o": [
       "The survey of daily habits",
       "The usual walking speed",
@@ -575365,8 +575365,8 @@
       0
     ],
     "t": "Hazzard",
-    "explanation": "**The activity score of 54 falls below the outpatient screening threshold of 59 or less for women. Her faster performance on brief tasks does not cancel that result.**\n\n**A. The survey of daily habits.** A score of 59 or less in women flags frailty in this setting. The score of 54 meets that criterion.\n**B. The usual walking speed.** A time over 5 seconds to cover 4 meters would be slow enough to flag frailty. She took 4 seconds.\n**C. The timed mobility test.** The Timed Up and Go flags frailty above 12 seconds. She completed it in 10 seconds.\n**D. The personal health rating.** A self-rating of 6 or less on this scale is concerning. She rates her health at 8.\n\nTrap: The timed mobility test is a familiar screen, but her 10 seconds fall below the positive threshold. Low activity over time can still merit assessment.\n\nReference · Hazzard 8e, Ch. 13, pp. 180, 181 and NICE NG56, Multimorbidity, recommendations 1.4.1–1.4.5.",
-    "ref": "Hazzard 8e, Ch. 13, pp. 180, 181 and NICE NG56, Multimorbidity, recommendations 1.4.1–1.4.5",
+    "explanation": "**The outpatient activity cutoff is 59 or less for women and 56 or less for men. Her score of 58 meets the threshold for women.**\n\n**A. The survey of daily habits.** Her activity score of 58 qualifies even though it exceeds the cutoff of 56 used for men.\n**B. The usual walking speed.** The threshold is more than 5 seconds over 4 meters. She covers the distance in exactly 5 seconds.\n**C. The timed mobility test.** The Timed Up and Go must take more than 12 seconds to flag frailty. Her time is exactly 12 seconds.\n**D. The personal health rating.** A self-rating of 6 or less on the 10-point scale flags frailty. She rates her health at 7.\n\nTrap: The timed mobility test is right at 12 seconds. Counting that result as positive would turn a strict time threshold into an inclusive one.\n\nReference · Hazzard 8e, Ch. 13, pp. 180–181 and NICE NG56, Multimorbidity, recommendation 1.4.5, Hospital outpatient settings.",
+    "ref": "Hazzard 8e, Ch. 13, pp. 180–181 and NICE NG56, Multimorbidity, recommendation 1.4.5, Hospital outpatient settings",
     "images": [],
     "topic": 1,
     "law": false,
@@ -575375,7 +575375,7 @@
     "sourceType": "Hazzard practice",
     "sourceChecked": {
       "source": "Hazzard 8e and NICE NG56",
-      "locator": "Ch. 13, pp. 180, 181 and NICE NG56, Multimorbidity, recommendations 1.4.1–1.4.5",
+      "locator": "Ch. 13, pp. 180–181 and NICE NG56, Multimorbidity, recommendation 1.4.5, Hospital outpatient settings",
       "outcome": "VERIFIED"
     },
     "optionRationales": [
@@ -575383,34 +575383,34 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". The survey of daily habits.** A score of 59 or less in women flags frailty in this setting. The score of 54 meets that criterion."
+          "body": ". The survey of daily habits.** Her activity score of 58 qualifies even though it exceeds the cutoff of 56 used for men."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". The usual walking speed.** A time over 5 seconds to cover 4 meters would be slow enough to flag frailty. She took 4 seconds."
+          "body": ". The usual walking speed.** The threshold is more than 5 seconds over 4 meters. She covers the distance in exactly 5 seconds."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". The timed mobility test.** The Timed Up and Go flags frailty above 12 seconds. She completed it in 10 seconds."
+          "body": ". The timed mobility test.** The Timed Up and Go must take more than 12 seconds to flag frailty. Her time is exactly 12 seconds."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". The personal health rating.** A self-rating of 6 or less on this scale is concerning. She rates her health at 8."
+          "body": ". The personal health rating.** A self-rating of 6 or less on the 10-point scale flags frailty. She rates her health at 7."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**The activity score of 54 falls below the outpatient screening threshold of 59 or less for women. Her faster performance on brief tasks does not cancel that result.**\n"
+        "text": "**The outpatient activity cutoff is 59 or less for women and 56 or less for men. Her score of 58 meets the threshold for women.**\n"
       },
       {
         "options": [
@@ -575433,7 +575433,7 @@
         ]
       },
       {
-        "text": "\nTrap: The timed mobility test is a familiar screen, but her 10 seconds fall below the positive threshold. Low activity over time can still merit assessment.\n\nReference · Hazzard 8e, Ch. 13, pp. 180, 181 and NICE NG56, Multimorbidity, recommendations 1.4.1–1.4.5."
+        "text": "\nTrap: The timed mobility test is right at 12 seconds. Counting that result as positive would turn a strict time threshold into an inclusive one.\n\nReference · Hazzard 8e, Ch. 13, pp. 180–181 and NICE NG56, Multimorbidity, recommendation 1.4.5, Hospital outpatient settings."
       }
     ]
   },
@@ -575617,19 +575617,19 @@
     "id": "mcq-a906544e9f250d1e873a5621",
     "sourceIndex": 12418,
     "kind": "practice",
-    "q": "A 78-year-old Israeli outpatient who underwent nephrectomy years ago needs elective imaging with intravenous iodinated contrast. His filtration rate has remained near 54 mL/min/1.73 m², most recently two weeks ago. He is clinically stable without additional renal risk factors. Which statement fits?",
+    "q": "A 78-year-old Israeli outpatient with a remote nephrectomy had stable filtration of 54 mL/min/1.73 m² two weeks ago. He has since been admitted for rehabilitation and needs intravenous iodinated contrast. His medication list is empty and he remains stable. Which order is indicated for this scan?",
     "o": [
-      "He needs a new creatinine test",
-      "Usual hydration is sufficient",
-      "He needs prophylactic saline",
-      "He merits nephrology advice"
+      "Arrange a nephrology consultation",
+      "Repeat creatinine before imaging",
+      "Give preventive intravenous saline",
+      "Recheck blood tests 48 hours later"
     ],
     "c": 1,
     "accepted": [
       1
     ],
     "t": "Hazzard",
-    "explanation": "**A solitary functioning kidney after nephrectomy does not independently determine contrast risk. Stable filtration above 30 mL/min/1.73 m² without additional risk factors permits routine preparation.**\n\n**A. He needs a new creatinine test.** The outpatient assessment can be up to three months old in stable patients. His test was two weeks ago.\n**B. Usual hydration is sufficient.** His stable filtration of 54 and lack of additional risks support proceeding without special preventive intravenous fluids.\n**C. He needs prophylactic saline.** Acute kidney injury or a filtration rate below 30 mL/min/1.73 m² would support prophylaxis. He has neither.\n**D. He merits nephrology advice.** Consultation with the treating nephrologist is recommended before contrast in a transplant recipient. His solitary kidney reflects prior removal of the other kidney.\n\nTrap: Prophylactic saline may seem prudent after nephrectomy, but the decision depends on current kidney function and other clinical risks.\n\nReference · Hazzard 8e, Ch. 82, pp. 1270, 1275 and Israeli Medical Association, Iodinated Contrast in Patients with Kidney Disease 2023, pp. 6, 7, 9 and 11.",
+    "explanation": "**For an inpatient, assess kidney function within the three days before contrast. The result that would be valid for up to 3 months as an outpatient is now too old.**\n\n**A. Arrange a nephrology consultation.** A transplant recipient warrants consultation with the treating nephrologist. Prior nephrectomy does not carry that indication by itself.\n**B. Repeat creatinine before imaging.** Previous renal surgery warrants screening. Two weeks is longer than the three days allowed for an inpatient.\n**C. Give preventive intravenous saline.** Prophylaxis is reserved for higher risk, including acute kidney injury or filtration below 30 mL/min/1.73 m². His last value was 54 and he remains stable.\n**D. Recheck blood tests 48 hours later.** This follow-up is advised for patients receiving nephrotoxic drugs. He is taking none and the outstanding test is needed before contrast.\n\nTrap: Preventive intravenous saline may seem prudent with a solitary kidney. Risk assessment after nephrectomy follows the same principles as for two kidneys.\n\nReference · Hazzard 8e, Ch. 82, pp. 1270, 1275 and Israeli Medical Association, Iodinated Contrast in Patients with Kidney Disease 2023, pp. 6, 7, 9 and 11.",
     "ref": "Hazzard 8e, Ch. 82, pp. 1270, 1275 and Israeli Medical Association, Iodinated Contrast in Patients with Kidney Disease 2023, pp. 6, 7, 9 and 11",
     "images": [],
     "topic": 73,
@@ -575647,34 +575647,34 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". He needs a new creatinine test.** The outpatient assessment can be up to three months old in stable patients. His test was two weeks ago."
+          "body": ". Arrange a nephrology consultation.** A transplant recipient warrants consultation with the treating nephrologist. Prior nephrectomy does not carry that indication by itself."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Usual hydration is sufficient.** His stable filtration of 54 and lack of additional risks support proceeding without special preventive intravenous fluids."
+          "body": ". Repeat creatinine before imaging.** Previous renal surgery warrants screening. Two weeks is longer than the three days allowed for an inpatient."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". He needs prophylactic saline.** Acute kidney injury or a filtration rate below 30 mL/min/1.73 m² would support prophylaxis. He has neither."
+          "body": ". Give preventive intravenous saline.** Prophylaxis is reserved for higher risk, including acute kidney injury or filtration below 30 mL/min/1.73 m². His last value was 54 and he remains stable."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". He merits nephrology advice.** Consultation with the treating nephrologist is recommended before contrast in a transplant recipient. His solitary kidney reflects prior removal of the other kidney."
+          "body": ". Recheck blood tests 48 hours later.** This follow-up is advised for patients receiving nephrotoxic drugs. He is taking none and the outstanding test is needed before contrast."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**A solitary functioning kidney after nephrectomy does not independently determine contrast risk. Stable filtration above 30 mL/min/1.73 m² without additional risk factors permits routine preparation.**\n"
+        "text": "**For an inpatient, assess kidney function within the three days before contrast. The result that would be valid for up to 3 months as an outpatient is now too old.**\n"
       },
       {
         "options": [
@@ -575697,7 +575697,7 @@
         ]
       },
       {
-        "text": "\nTrap: Prophylactic saline may seem prudent after nephrectomy, but the decision depends on current kidney function and other clinical risks.\n\nReference · Hazzard 8e, Ch. 82, pp. 1270, 1275 and Israeli Medical Association, Iodinated Contrast in Patients with Kidney Disease 2023, pp. 6, 7, 9 and 11."
+        "text": "\nTrap: Preventive intravenous saline may seem prudent with a solitary kidney. Risk assessment after nephrectomy follows the same principles as for two kidneys.\n\nReference · Hazzard 8e, Ch. 82, pp. 1270, 1275 and Israeli Medical Association, Iodinated Contrast in Patients with Kidney Disease 2023, pp. 6, 7, 9 and 11."
       }
     ]
   },
